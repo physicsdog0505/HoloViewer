@@ -1,0 +1,543 @@
+'use strict';
+(function(root){
+ const Core=root.HoloViewerGrid24Core;
+ if(!Core)return;
+
+ function el(tag,cls,text){
+  const node=document.createElement(tag);
+  if(cls)node.className=cls;
+  if(text!==undefined)node.textContent=text;
+  return node;
+ }
+
+ function createController(deps){
+  const {
+   workspace,
+   pttPanel,
+   toolbarMount,
+   getStreams,
+   getPlayerCards,
+   getPlayers,
+   getPttContext,
+   isSidebarHidden,
+   onImportHolodex,
+   onLayoutChanged
+  }=deps;
+
+  let active=false;
+  let editMode=false;
+  let cells=[];
+  const extraChatNodes=new Map();
+  let ghostEl=null;
+  let dragState=null;
+  let toolbarEl=null;
+  let editBtn=null;
+  let presetSelect=null;
+  let importPopover=null;
+  let importInput=null;
+  let importPreview=null;
+  let copyHolodexBtn=null;
+  let copyTimer=null;
+
+  function currentVideoIds(){
+   return (getStreams()||[]).map(s=>String(s?.videoId||'')).filter(Boolean);
+  }
+
+  function ensureToolbar(){
+   if(toolbarEl||!toolbarMount)return toolbarEl;
+   toolbarEl=el('div','grid24-toolbar');
+   toolbarEl.id='grid24Toolbar';
+   toolbarEl.hidden=true;
+
+   editBtn=el('button','grid24-btn grid24-edit-toggle','編輯版面');
+   editBtn.type='button';
+   editBtn.setAttribute('aria-pressed','false');
+   editBtn.title='開啟後可拖拉移動、互換位置與縮放每個視窗';
+   editBtn.addEventListener('click',()=>setEditMode(!editMode));
+
+   presetSelect=el('select','grid24-select');
+   presetSelect.setAttribute('aria-label','套用自由版型預設');
+   [
+    ['','套用預設…'],
+    ['auto','均分＋右側 PTT'],
+    ['focus-ptt','1 大＋副窗與 PTT'],
+    ['dualchat-5','5 窗＋雙聊天室'],
+    ['equal-full','全畫面等分（無聊天室）']
+   ].forEach(([val,label])=>{
+    const opt=document.createElement('option');
+    opt.value=val;opt.textContent=label;
+    presetSelect.append(opt);
+   });
+   presetSelect.addEventListener('change',()=>{
+    const val=presetSelect.value;
+    if(!val)return;
+    applyPreset(val);
+    presetSelect.value='';
+   });
+
+   const addChatBtn=el('button','grid24-btn','＋聊天室');
+   addChatBtn.type='button';
+   addChatBtn.title='新增一個額外的 YouTube 聊天室格';
+   addChatBtn.addEventListener('click',()=>{
+    cells=Core.addExtraChatCell(cells,currentVideoIds().length);
+    if(!editMode)setEditMode(true);
+    render();
+    notifyChanged();
+   });
+
+   const importWrap=el('div','grid24-import-wrap');
+   const importBtn=el('button','grid24-btn','匯入 Holodex');
+   importBtn.type='button';
+   importBtn.title='貼上 Holodex Multiview 分享網址直接套用版面';
+
+   importPopover=el('div','grid24-import-popover');
+   importPopover.hidden=true;
+   const popTitle=el('div','grid24-import-title','貼上 Holodex Multiview 分享網址');
+   importInput=el('input','grid24-import-input');
+   importInput.type='text';
+   importInput.placeholder='https://holodex.net/multiview/AAIM...';
+   importPreview=el('div','grid24-import-preview','支援完整網址或版面編碼字串');
+   const popActions=el('div','grid24-import-actions');
+   const applyBtn=el('button','grid24-btn grid24-btn-primary','套用版面');
+   applyBtn.type='button';
+   const cancelBtn=el('button','grid24-btn','取消');
+   cancelBtn.type='button';
+   popActions.append(applyBtn,cancelBtn);
+   importPopover.append(popTitle,importInput,importPreview,popActions);
+
+   importInput.addEventListener('input',()=>{
+    const res=Core.parseHolodexMultiview(importInput.value);
+    if(!importInput.value.trim()){
+     importPreview.textContent='支援完整網址或版面編碼字串';
+     importPreview.dataset.state='';
+     return;
+    }
+    if(!res.ok){
+     importPreview.textContent='無法解析，請確認貼入的是 Holodex 分享連結';
+     importPreview.dataset.state='error';
+     return;
+    }
+    const chatCount=res.cells.filter(c=>c.kind==='ptt'||c.kind==='chat').length;
+    importPreview.textContent=`解析成功：${res.videoIds.length} 支影片、${chatCount} 個聊天室`;
+    importPreview.dataset.state='ok';
+   });
+
+   applyBtn.addEventListener('click',()=>{
+    const res=Core.parseHolodexMultiview(importInput.value);
+    if(!res.ok){
+     importPreview.textContent='無法解析，請確認貼入的是 Holodex 分享連結';
+     importPreview.dataset.state='error';
+     return;
+    }
+    importPopover.hidden=true;
+    importInput.value='';
+    cells=res.cells;
+    if(typeof onImportHolodex==='function'){
+     onImportHolodex(res.videoIds,cells);
+    }else{
+     render();
+     notifyChanged();
+    }
+   });
+   cancelBtn.addEventListener('click',()=>{importPopover.hidden=true});
+   importBtn.addEventListener('click',()=>{
+    importPopover.hidden=!importPopover.hidden;
+    if(!importPopover.hidden)importInput.focus();
+   });
+   importWrap.append(importBtn,importPopover);
+
+   copyHolodexBtn=el('button','grid24-btn','複製 Holodex 網址');
+   copyHolodexBtn.type='button';
+   copyHolodexBtn.title='匯出相容的 Holodex Multiview 分享網址';
+   copyHolodexBtn.addEventListener('click',async()=>{
+    const url=Core.toHolodexUrl(cells);
+    if(!url)return;
+    let ok=false;
+    try{await navigator.clipboard.writeText(url);ok=true}catch{}
+    if(!ok){
+     try{
+      const ta=document.createElement('textarea');
+      ta.value=url;ta.style.position='fixed';ta.style.opacity='0';
+      document.body.append(ta);ta.select();ok=document.execCommand('copy');ta.remove();
+     }catch{}
+    }
+    clearTimeout(copyTimer);
+    copyHolodexBtn.textContent=ok?'已複製 Holodex 網址':'複製失敗';
+    copyTimer=setTimeout(()=>{copyHolodexBtn.textContent='複製 Holodex 網址'},2000);
+   });
+
+   toolbarEl.append(editBtn,presetSelect,addChatBtn,importWrap,copyHolodexBtn);
+   if(typeof toolbarMount==='function'){
+    toolbarMount(toolbarEl);
+   }else{
+    toolbarMount.append(toolbarEl);
+   }
+   return toolbarEl;
+  }
+
+  function setEditMode(on){
+   editMode=Boolean(on)&&active;
+   workspace.classList.toggle('grid24-editing',editMode);
+   if(editBtn){
+    editBtn.classList.toggle('active',editMode);
+    editBtn.setAttribute('aria-pressed',String(editMode));
+    editBtn.textContent=editMode?'完成編輯':'編輯版面';
+   }
+  }
+
+  function notifyChanged(){
+   if(typeof onLayoutChanged==='function')onLayoutChanged(cells);
+  }
+
+  function ensureCellChrome(node,cell,labelText,{removable=false}={}){
+   if(!node)return;
+   let handle=node.querySelector(':scope > .grid24-drag-handle');
+   if(!handle){
+    handle=el('div','grid24-drag-handle');
+    const title=el('span','grid24-handle-title');
+    const sizeBadge=el('span','grid24-handle-size');
+    handle.append(title,sizeBadge);
+    if(removable){
+     const rm=el('button','grid24-handle-remove','×');
+     rm.type='button';
+     rm.title='移除此聊天室格';
+     rm.addEventListener('pointerdown',e=>e.stopPropagation());
+     rm.addEventListener('click',e=>{
+      e.stopPropagation();
+      cells=Core.removeCell(cells,node.dataset.grid24Id||'');
+      render();
+      notifyChanged();
+     });
+     handle.append(rm);
+    }
+    handle.addEventListener('pointerdown',e=>beginPointerOp(e,'move',node.dataset.grid24Id||''));
+    node.append(handle);
+   }
+   node.dataset.grid24Id=cell.id;
+   const titleEl=handle.querySelector('.grid24-handle-title');
+   const sizeEl=handle.querySelector('.grid24-handle-size');
+   if(titleEl)titleEl.textContent=labelText;
+   if(sizeEl)sizeEl.textContent=`${cell.w}×${cell.h}`;
+
+   let resize=node.querySelector(':scope > .grid24-resize-handle');
+   if(!resize){
+    resize=el('div','grid24-resize-handle');
+    resize.title='拖拉調整視窗大小';
+    resize.addEventListener('pointerdown',e=>beginPointerOp(e,'resize',node.dataset.grid24Id||''));
+    node.append(resize);
+   }
+  }
+
+  function applyCellBox(node,cell){
+   if(!node)return;
+   node.style.setProperty('--g24-x',String(cell.x));
+   node.style.setProperty('--g24-y',String(cell.y));
+   node.style.setProperty('--g24-w',String(cell.w));
+   node.style.setProperty('--g24-h',String(cell.h));
+   node.classList.add('grid24-cell');
+  }
+
+  function clearCellBox(node){
+   if(!node)return;
+   node.style.removeProperty('--g24-x');
+   node.style.removeProperty('--g24-y');
+   node.style.removeProperty('--g24-w');
+   node.style.removeProperty('--g24-h');
+   node.classList.remove('grid24-cell');
+   delete node.dataset.grid24Id;
+  }
+
+  function buildExtraChatUrl(stream){
+   if(!stream||!stream.videoId)return '';
+   const ctx=typeof getPttContext==='function'?getPttContext():{mode:'live'};
+   const mode=ctx?.mode==='vod'?'vod':'live';
+   let seekSeconds=0;
+   if(mode==='vod'){
+    const streams=getStreams()||[];
+    const idx=streams.findIndex(s=>s.videoId===stream.videoId);
+    const players=getPlayers()||[];
+    try{seekSeconds=Number(players[idx]?.getCurrentTime?.())||0}catch{}
+   }
+   if(root.HoloViewerYouTubeChat?.buildUrl){
+    const built=root.HoloViewerYouTubeChat.buildUrl({
+     videoId:String(stream.videoId),
+     channelId:String(stream.channelId||''),
+     mode,
+     seekSeconds
+    });
+    if(built)return built;
+   }
+   const domain=encodeURIComponent(location.hostname||'localhost');
+   return `https://www.youtube.com/live_chat?v=${encodeURIComponent(stream.videoId)}&embed_domain=${domain}`;
+  }
+
+  function ensureExtraChatCard(cell){
+   const streams=getStreams()||[];
+   let card=extraChatNodes.get(cell.id);
+   if(!card){
+    card=el('aside','grid24-extra-chat');
+    const head=el('div','grid24-extra-chat-head');
+    const badge=el('span','grid24-extra-chat-badge','YT Chat');
+    const select=el('select','grid24-extra-chat-select');
+    select.setAttribute('aria-label','選擇聊天室對應影片');
+    select.addEventListener('change',()=>{
+     const target=cells.find(c=>c.id===cell.id);
+     if(target){
+      target.videoIndex=Number(select.value)||0;
+      refreshExtraChatIframe(card,target);
+     }
+    });
+    head.append(badge,select);
+    const frame=document.createElement('iframe');
+    frame.className='grid24-extra-chat-frame';
+    frame.title='YouTube Chat';
+    frame.referrerPolicy='strict-origin-when-cross-origin';
+    card.append(head,frame);
+    workspace.append(card);
+    extraChatNodes.set(cell.id,card);
+   }
+   const select=card.querySelector('.grid24-extra-chat-select');
+   const selectedIdx=Math.max(0,Math.min(Math.max(0,streams.length-1),Number(cell.videoIndex)||0));
+   cell.videoIndex=selectedIdx;
+   const optionsKey=streams.map(s=>`${s.videoId}:${s.label||s.videoId}`).join('|');
+   if(select.dataset.optionsKey!==optionsKey){
+    select.replaceChildren();
+    streams.forEach((s,i)=>{
+     const opt=document.createElement('option');
+     opt.value=String(i);
+     opt.textContent=s.label||s.videoId;
+     select.append(opt);
+    });
+    select.dataset.optionsKey=optionsKey;
+   }
+   select.value=String(selectedIdx);
+   refreshExtraChatIframe(card,cell);
+   return card;
+  }
+
+  function refreshExtraChatIframe(card,cell){
+   const streams=getStreams()||[];
+   const stream=streams[Number(cell.videoIndex)||0]||streams[0]||null;
+   const frame=card.querySelector('.grid24-extra-chat-frame');
+   if(!frame)return;
+   const nextUrl=buildExtraChatUrl(stream);
+   if(nextUrl&&frame.dataset.chatSrc!==nextUrl){
+    frame.dataset.chatSrc=nextUrl;
+    frame.src=nextUrl;
+   }else if(!nextUrl&&frame.dataset.chatSrc){
+    delete frame.dataset.chatSrc;
+    frame.removeAttribute('src');
+   }
+  }
+
+  function cleanupUnusedExtraChats(activeIds){
+   for(const [id,node] of extraChatNodes.entries()){
+    if(!activeIds.has(id)){
+     node.remove();
+     extraChatNodes.delete(id);
+    }
+   }
+  }
+
+  function ensureGhost(){
+   if(!ghostEl){
+    ghostEl=el('div','grid24-ghost');
+    ghostEl.hidden=true;
+    workspace.append(ghostEl);
+   }
+   return ghostEl;
+  }
+
+  function beginPointerOp(event,type,cellId){
+   if(!active||!editMode||event.button!==0)return;
+   const cell=cells.find(c=>c.id===cellId);
+   if(!cell)return;
+   event.preventDefault();
+   event.stopPropagation();
+
+   const rect=workspace.getBoundingClientRect();
+   if(!rect.width||!rect.height)return;
+   const ghost=ensureGhost();
+   ghost.hidden=false;
+   ghost.dataset.state='move';
+   applyCellBox(ghost,cell);
+
+   dragState={
+    type,
+    cellId,
+    pointerId:event.pointerId,
+    startX:event.clientX,
+    startY:event.clientY,
+    colW:rect.width/Core.GRID_COLS,
+    rowH:rect.height/Core.GRID_ROWS,
+    orig:{...cell},
+    preview:{...cell},
+    action:'none'
+   };
+   document.body.classList.add('grid24-interacting');
+   window.addEventListener('pointermove',onPointerMove);
+   window.addEventListener('pointerup',onPointerEnd);
+   window.addEventListener('pointercancel',onPointerEnd);
+  }
+
+  function onPointerMove(event){
+   if(!dragState)return;
+   const dxCols=Math.round((event.clientX-dragState.startX)/dragState.colW);
+   const dyRows=Math.round((event.clientY-dragState.startY)/dragState.rowH);
+   const ghost=ensureGhost();
+
+   if(dragState.type==='move'){
+    const nx=dragState.orig.x+dxCols;
+    const ny=dragState.orig.y+dyRows;
+    const res=Core.moveOrSwapCell(cells,dragState.cellId,nx,ny);
+    const updated=res.cells.find(c=>c.id===dragState.cellId)||dragState.orig;
+    dragState.preview=updated;
+    dragState.action=res.action;
+    applyCellBox(ghost,updated);
+    ghost.dataset.state=res.action==='swap'?'swap':(res.action==='blocked'?'blocked':'move');
+   }else{
+    const nw=dragState.orig.w+dxCols;
+    const nh=dragState.orig.h+dyRows;
+    const res=Core.resizeCell(cells,dragState.cellId,nw,nh);
+    const updated=res.cells.find(c=>c.id===dragState.cellId)||dragState.orig;
+    dragState.preview=updated;
+    dragState.action=res.changed?'resize':'blocked';
+    applyCellBox(ghost,updated);
+    ghost.dataset.state=res.changed?'move':'blocked';
+   }
+  }
+
+  function onPointerEnd(){
+   if(!dragState)return;
+   window.removeEventListener('pointermove',onPointerMove);
+   window.removeEventListener('pointerup',onPointerEnd);
+   window.removeEventListener('pointercancel',onPointerEnd);
+   document.body.classList.remove('grid24-interacting');
+   if(ghostEl)ghostEl.hidden=true;
+
+   const {type,cellId,preview,orig}=dragState;
+   dragState=null;
+
+   if(type==='move'){
+    const res=Core.moveOrSwapCell(cells,cellId,preview.x,preview.y);
+    if(res.action==='move'||res.action==='swap'){
+     cells=res.cells;
+     render();
+     notifyChanged();
+    }
+   }else{
+    const res=Core.resizeCell(cells,cellId,preview.w,preview.h);
+    if(res.changed&&(preview.w!==orig.w||preview.h!==orig.h)){
+     cells=res.cells;
+     render();
+     notifyChanged();
+    }
+   }
+  }
+
+  function render(){
+   if(!active)return;
+   const streams=getStreams()||[];
+   const cards=getPlayerCards()||[];
+   const videoIds=currentVideoIds();
+   const includePtt=!isSidebarHidden();
+   cells=Core.syncCellsWithStreams(cells,videoIds,{includePtt});
+
+   const cardByVideo=new Map();
+   streams.forEach((s,i)=>{if(s?.videoId&&cards[i])cardByVideo.set(s.videoId,cards[i])});
+
+   const activeExtraIds=new Set();
+   let pttPlaced=false;
+
+   for(const cell of cells){
+    if(cell.kind==='video'){
+     const card=cardByVideo.get(cell.videoId);
+     if(card){
+      card.hidden=false;
+      card.classList.remove('viewer-hidden');
+      applyCellBox(card,cell);
+      const stream=streams.find(s=>s.videoId===cell.videoId);
+      ensureCellChrome(card,cell,stream?.label||cell.videoId,{removable:false});
+     }
+    }else if(cell.kind==='ptt'){
+     if(pttPanel&&!isSidebarHidden()){
+      pttPlaced=true;
+      pttPanel.hidden=false;
+      applyCellBox(pttPanel,cell);
+      ensureCellChrome(pttPanel,cell,'PTT / 主討論欄',{removable:false});
+     }
+    }else if(cell.kind==='chat'){
+     activeExtraIds.add(cell.id);
+     const chatCard=ensureExtraChatCard(cell);
+     applyCellBox(chatCard,cell);
+     ensureCellChrome(chatCard,cell,`聊天室 #${cell.chatIndex}`,{removable:true});
+    }
+   }
+
+   if(pttPanel&&!pttPlaced){
+    clearCellBox(pttPanel);
+    pttPanel.hidden=true;
+   }
+   cleanupUnusedExtraChats(activeExtraIds);
+  }
+
+  function applyPreset(presetName){
+   cells=Core.buildDefaultLayout(currentVideoIds(),{
+    includePtt:presetName!=='equal-full'&&!isSidebarHidden(),
+    preset:presetName
+   });
+   render();
+   notifyChanged();
+  }
+
+  function activate({initialEncoded=''}={}){
+   active=true;
+   ensureToolbar();
+   if(toolbarEl)toolbarEl.hidden=false;
+   if(initialEncoded){
+    const parsed=Core.parseHolodexMultiview(initialEncoded);
+    if(parsed.ok)cells=parsed.cells;
+   }
+   if(!cells.length){
+    cells=Core.buildDefaultLayout(currentVideoIds(),{includePtt:!isSidebarHidden(),preset:'auto'});
+   }
+   render();
+  }
+
+  function deactivate(){
+   if(!active&&!extraChatNodes.size)return;
+   active=false;
+   setEditMode(false);
+   if(toolbarEl)toolbarEl.hidden=true;
+   if(importPopover)importPopover.hidden=true;
+   const cards=getPlayerCards()||[];
+   cards.forEach(c=>clearCellBox(c));
+   if(pttPanel)clearCellBox(pttPanel);
+   cleanupUnusedExtraChats(new Set());
+  }
+
+  function getEncodedParam(){
+   return cells.length?Core.encodeHolodexMultiview(cells,{holodexCompat:false}):'';
+  }
+
+  function setCells(nextCells){
+   if(Array.isArray(nextCells)&&nextCells.length){
+    cells=nextCells.map(c=>Core.clampCell(c));
+   }
+  }
+
+  return Object.freeze({
+   activate,
+   deactivate,
+   render,
+   applyPreset,
+   setEditMode,
+   setCells,
+   getCells:()=>cells.map(c=>({...c})),
+   getEncodedParam,
+   isActive:()=>active
+  });
+ }
+
+ root.HoloViewerGrid24UI=Object.freeze({createController});
+})(typeof globalThis!=='undefined'?globalThis:window);

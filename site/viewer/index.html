@@ -21,6 +21,7 @@
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="stylesheet" href="/assets/shared-shell.css">
 <link rel="stylesheet" href="/assets/viewer-standalone.css">
+<link rel="stylesheet" href="/assets/multiview-grid24.css">
 <link rel="stylesheet" href="/assets/ptt-links.css">
 <link rel="stylesheet" href="/assets/feedback-fab.css">
 <script src="/assets/site-theme.js"></script><link rel="stylesheet" href="/assets/site-dark.css"></head>
@@ -80,6 +81,7 @@
       <div class="layout-segment" id="layoutGroup" role="group" aria-label="觀看版型">
         <button type="button" data-layout-preset="equal" aria-pressed="false">預設</button>
         <button type="button" data-layout-preset="primary" aria-pressed="false">輪播</button>
+        <button type="button" data-layout-preset="grid24" aria-pressed="false" title="24×24 自由多窗（支援拖拉縮放與匯入 Holodex 網址）">自由多窗</button>
       </div>
       <div class="layout-segment" id="equalAudioGroup" role="group" aria-label="聲音模式" hidden>
         <button type="button" data-equal-audio="single" aria-pressed="true" title="只保留一個主視角的聲音">單台發聲</button>
@@ -212,6 +214,8 @@
 <script src="/assets/viewing-timeline-viewer-adapter.js"></script>
 <script src="https://www.youtube.com/iframe_api"></script>
 <script src="/assets/youtube-embed-policy.js"></script>
+<script src="/assets/multiview-grid24-core.js"></script>
+<script src="/assets/multiview-grid24-ui.js"></script>
 <script src="/assets/viewer-standalone.js" defer></script>
 <script src="/assets/feedback-fab.js" defer></script>
 <script src="/assets/clarity-loader.js" defer></script>

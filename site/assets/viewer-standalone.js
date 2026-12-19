@@ -20,7 +20,15 @@ const rawStreamParams=[
  ...params.getAll('streams').flatMap(v=>String(v||'').split(','))
 ];
 const streams=[...new Set(rawStreamParams.map(s=>String(s||'').trim()).filter(id=>/^[A-Za-z0-9_-]{11}$/.test(id)))].map(id=>({videoId:id,label:id,channelId:''}));
-let layout=['equal','primary'].includes(params.get('layout'))?params.get('layout'):'equal';
+const initialGridParam=String(params.get('grid')||params.get('holodex')||'').trim();
+let pendingInitialGridParam=initialGridParam;
+if(!streams.length&&initialGridParam&&window.HoloViewerGrid24Core){
+ const parsedInit=window.HoloViewerGrid24Core.parseHolodexMultiview(initialGridParam);
+ if(parsedInit.ok){
+  parsedInit.videoIds.forEach(id=>streams.push({videoId:id,label:id,channelId:''}));
+ }
+}
+let layout=['equal','primary','grid24'].includes(params.get('layout'))?params.get('layout'):(initialGridParam?'grid24':'equal');
 let workspaceLayout=['sidebar','focus'].includes(params.get('workspace'))?params.get('workspace'):'sidebar';
 let primaryIndex=Math.max(0,Math.min(Math.max(0,streams.length-1),Number(params.get('primary'))||0));
 const rawAudioParam=params.get('audio');
@@ -156,6 +164,56 @@ const viewerSubtitleReportLink=document.getElementById('viewerSubtitleReportLink
 
 const players=[];
 const playerCards=[];
+const grid24Controller=window.HoloViewerGrid24UI?.createController?.({
+ workspace,
+ pttPanel,
+ toolbarMount:(bar)=>{
+  const mainEl=document.querySelector('.viewer-main');
+  if(mainEl&&mainEl.parentNode)mainEl.parentNode.insertBefore(bar,mainEl);
+  else controls?.append(bar);
+ },
+ getStreams:()=>streams,
+ getPlayerCards:()=>playerCards,
+ getPlayers:()=>players,
+ getPttContext:()=>pttContext,
+ isSidebarHidden:()=>isSidebarEffectivelyHidden(),
+ onImportHolodex:(videoIds,importedCells)=>{
+  if(!Array.isArray(videoIds)||!videoIds.length)return;
+  if(videoIds.length>1&&watchMode!=='multi'){
+   watchMode='multi';
+   applyModeClass();
+  }
+  const wanted=new Set(videoIds);
+  for(let i=streams.length-1;i>=0;i--){
+   if(!wanted.has(streams[i].videoId)){
+    removeMultiStreamInternal(i,{allowEmpty:true,deferUi:true});
+   }
+  }
+  videoIds.forEach(vid=>{
+   if(!streams.some(s=>s.videoId===vid)){
+    const row=catalogRows.find(item=>String(item?.video_id||'')===vid)||{video_id:vid,title:vid};
+    appendMultiStream(row,{focusExisting:false,deferUi:true});
+   }
+  });
+  if(primaryIndex>=streams.length)primaryIndex=0;
+  if(audioMaster>=streams.length)audioMaster=0;
+  layout='grid24';
+  lockedIndex=null;
+  grid24Controller?.setCells(importedCells);
+  renderControls();
+  applyLayout();
+  if(window.YT?.Player){
+   streams.forEach((_,idx)=>{if(!players[idx])mountPlayerAt(idx,false)});
+  }
+  renderLiveRail(catalogRows);
+  resolvePrimaryPtt();
+  updateUrl();
+ },
+ onLayoutChanged:()=>{
+  updateUrl();
+  if(pttFollowing)repinPttAfterLayout({force:true});
+ }
+})||null;
 const viewerLocalSubtitleSlots={A:null,B:null};
 const viewerVodSubtitleCache=new Map();
 let viewerVodSubtitle=null;
@@ -352,7 +410,7 @@ function applyFocusAccent(button,stream){
  }
 }
 function currentLayoutPreset(){
- if(layout==='equal')return 'equal';
+ if(layout==='equal'||layout==='grid24')return 'equal';
  return lockedIndex!==null?'focus':'primary';
 }
 function setLayoutPreset(preset){
@@ -363,14 +421,15 @@ function setLayoutPreset(preset){
  pttLayoutTransitionDepth+=1;
  try{
   if(preset==='equal'){layout='equal';lockedIndex=null}
+  else if(preset==='grid24'){layout='grid24';lockedIndex=null}
   else if(preset==='focus'){layout='primary';lockedIndex=primaryIndex;equalAudioAll=false;equalAudioMutedIds.clear()}
   else{layout='primary';lockedIndex=null;equalAudioAll=false;equalAudioMutedIds.clear()}
   workspaceLayout='sidebar';
-  carousel.checked=preset!=='equal';
+  carousel.checked=preset!=='equal'&&preset!=='grid24';
   secondaryOffset=0;
   renderControls();
   applyLayout();
-  if(preset!=='equal')setAudioMaster(primaryIndex);
+  if(preset!=='equal'&&preset!=='grid24')setAudioMaster(primaryIndex);
   startCarousel();
  }finally{
   pttLayoutTransitionDepth=Math.max(0,pttLayoutTransitionDepth-1);
@@ -409,6 +468,10 @@ function buildViewerQuery({includeTimestamp=false,timestampSeconds=null}={}){
  const resolvedPttMode=pttContext.mode==='live'?'live':(pttContext.mode==='vod'?'video':requestedPttMode);
  const preserveArchiveWindows=collabManaged||streams.length>1||resolvedPttMode==='video';
  if(layout!=='equal')q.set('layout',layout);
+ if(layout==='grid24'&&grid24Controller){
+  const encodedGrid=grid24Controller.getEncodedParam();
+  if(encodedGrid)q.set('grid',encodedGrid);
+ }
  if(preset!=='sidebar')q.set('workspace',preset);
  if(resolvedPttMode&&resolvedPttMode!=='live')q.set('ptt',resolvedPttMode);
  if(preserveArchiveWindows&&archiveWindows.size){
@@ -831,7 +894,12 @@ function renderControls(){
 function refreshControlState(){
  document.querySelectorAll('[data-layout-preset]').forEach(button=>{
   const preset=currentLayoutPreset();
-  const active=button.dataset.layoutPreset===preset||(button.dataset.layoutPreset==='primary'&&preset==='focus');
+  const target=button.dataset.layoutPreset;
+  const active=target==='grid24'
+   ?layout==='grid24'
+   :target==='equal'
+    ?layout==='equal'
+    :(target==='primary'&&(preset==='primary'||preset==='focus'));
   button.classList.toggle('active',active);
   button.setAttribute('aria-pressed',String(active));
  });
@@ -879,7 +947,23 @@ function refreshControlState(){
 function applyLayout(){
  const wasFollowing=pttFollowing||pttAtBottom();
  const count=Math.max(0,streams.filter((_,index)=>viewingPovVisible(index)).length);
- const effective=watchMode==='multi'&&count>1?layout:'equal';
+ const useGrid24=layout==='grid24'&&count>=1&&!mobileViewerMedia.matches&&Boolean(grid24Controller);
+ if(useGrid24){
+  const wasEditing=workspace.classList.contains('grid24-editing');
+  stage.className='viewer-stage layout-grid24 count-'+Math.max(1,count);
+  workspace.className='viewer-workspace layout-grid24 count-'+Math.max(1,count)+(wasEditing?' grid24-editing':'');
+  refreshControlState();
+  grid24Controller.activate({initialEncoded:pendingInitialGridParam});
+  pendingInitialGridParam='';
+  updateUrl();
+  if(wasFollowing){
+   pttFollowing=true;
+   repinPttAfterLayout({force:true});
+  }
+  return;
+ }
+ if(grid24Controller?.isActive())grid24Controller.deactivate();
+ const effective=watchMode==='multi'&&count>1?(layout==='grid24'?'equal':layout):'equal';
  const geometryCount=effective==='primary'?Math.min(FOCUS_VISIBLE_SLOTS,count):count;
  stage.className='viewer-stage layout-'+effective+' count-'+Math.max(1,geometryCount);
  workspace.className='viewer-workspace workspace-sidebar layout-'+effective+' count-'+Math.max(1,geometryCount);
@@ -3413,6 +3497,7 @@ function setSidebarHidden(hidden){
  sidebarHidden=next;
  document.body.classList.toggle('sidebar-hidden',sidebarHidden);
  syncSidebarToggleButtons();
+ if(grid24Controller?.isActive())grid24Controller.render();
  if(!isSidebarEffectivelyHidden()&&wasFollowing){
   pttFollowing=true;
   repinPttAfterLayout({force:true});

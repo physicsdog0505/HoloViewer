@@ -1,0 +1,307 @@
+/* HoloViewer 24x24 Free Multiview (Holodex-compatible layout mode) */
+
+.viewer-workspace.layout-grid24{
+ display:grid;
+ grid-template-columns:repeat(24,minmax(0,1fr));
+ grid-template-rows:repeat(24,minmax(0,1fr));
+ gap:4px;
+ position:relative;
+ width:100%;
+ height:100%;
+}
+.viewer-workspace.layout-grid24 .viewer-stage{
+ display:contents;
+}
+.viewer-workspace.layout-grid24 .grid24-cell{
+ grid-column:calc(var(--g24-x,0) + 1) / span var(--g24-w,8);
+ grid-row:calc(var(--g24-y,0) + 1) / span var(--g24-h,12);
+ position:relative;
+ min-width:0;
+ min-height:0;
+}
+
+/* Subtle 24x24 grid background while editing */
+.viewer-workspace.layout-grid24.grid24-editing{
+ background-image:
+  linear-gradient(to right,rgba(111,174,201,.14) 1px,transparent 1px),
+  linear-gradient(to bottom,rgba(111,174,201,.14) 1px,transparent 1px);
+ background-size:calc(100% / 24) calc(100% / 24);
+}
+
+/* Prevent YouTube iframes from swallowing pointer events during drag/resize */
+body.grid24-interacting .viewer-workspace.layout-grid24 iframe{
+ pointer-events:none!important;
+}
+body.grid24-interacting{
+ user-select:none;
+}
+
+/* Per-cell edit chrome (hidden unless editing) */
+.grid24-drag-handle,
+.grid24-resize-handle{
+ display:none;
+}
+.viewer-workspace.layout-grid24.grid24-editing .grid24-drag-handle{
+ display:flex;
+ align-items:center;
+ gap:6px;
+ position:absolute;
+ top:0;
+ left:0;
+ right:0;
+ height:28px;
+ padding:0 8px;
+ background:rgba(15,23,42,.88);
+ border-bottom:1px solid rgba(111,174,201,.45);
+ color:#e2e8f0;
+ font-size:12px;
+ cursor:grab;
+ z-index:25;
+ user-select:none;
+}
+.viewer-workspace.layout-grid24.grid24-editing .grid24-drag-handle:active{
+ cursor:grabbing;
+}
+.grid24-handle-title{
+ flex:1;
+ overflow:hidden;
+ text-overflow:ellipsis;
+ white-space:nowrap;
+ font-weight:600;
+}
+.grid24-handle-size{
+ font-variant-numeric:tabular-nums;
+ opacity:.78;
+ font-size:11px;
+}
+.grid24-handle-remove{
+ appearance:none;
+ border:0;
+ background:rgba(239,68,68,.22);
+ color:#fecaca;
+ width:20px;
+ height:20px;
+ border-radius:4px;
+ cursor:pointer;
+ line-height:1;
+ font-size:14px;
+ padding:0;
+}
+.grid24-handle-remove:hover{
+ background:rgba(239,68,68,.45);
+}
+
+.viewer-workspace.layout-grid24.grid24-editing .grid24-resize-handle{
+ display:block;
+ position:absolute;
+ right:2px;
+ bottom:2px;
+ width:18px;
+ height:18px;
+ cursor:nwse-resize;
+ z-index:26;
+ background:linear-gradient(135deg,transparent 50%,rgba(111,174,201,.85) 50%,rgba(111,174,201,.85) 65%,transparent 65%,transparent 75%,rgba(111,174,201,.85) 75%);
+ border-radius:2px;
+}
+
+/* Ghost preview box during drag/resize */
+.grid24-ghost{
+ grid-column:calc(var(--g24-x,0) + 1) / span var(--g24-w,8);
+ grid-row:calc(var(--g24-y,0) + 1) / span var(--g24-h,12);
+ z-index:30;
+ pointer-events:none;
+ border-radius:8px;
+ border:2px dashed #38bdf8;
+ background:rgba(56,189,248,.2);
+ transition:background-color .1s,border-color .1s;
+}
+.grid24-ghost[data-state="swap"]{
+ border-color:#f59e0b;
+ background:rgba(245,158,11,.24);
+}
+.grid24-ghost[data-state="blocked"]{
+ border-color:#ef4444;
+ background:rgba(239,68,68,.22);
+}
+
+/* Extra YouTube Chat cell */
+.grid24-extra-chat{
+ display:flex;
+ flex-direction:column;
+ min-width:0;
+ min-height:0;
+ background:#0c0d0f;
+ border:1px solid #303238;
+ border-radius:10px;
+ overflow:hidden;
+ color:#eee;
+}
+.grid24-extra-chat-head{
+ display:flex;
+ align-items:center;
+ gap:6px;
+ padding:5px 8px;
+ background:#14161a;
+ border-bottom:1px solid #262930;
+ font-size:12px;
+}
+.grid24-extra-chat-badge{
+ font-weight:700;
+ color:#93c5fd;
+ white-space:nowrap;
+}
+.grid24-extra-chat-select{
+ flex:1;
+ min-width:0;
+ background:#1e2128;
+ color:#f1f5f9;
+ border:1px solid #334155;
+ border-radius:6px;
+ padding:2px 6px;
+ font-size:12px;
+}
+.grid24-extra-chat-frame{
+ flex:1;
+ width:100%;
+ height:100%;
+ border:0;
+ background:#0c0d0f;
+}
+
+/* Grid24 dedicated slim toolbar right below .viewer-topbar */
+.grid24-toolbar{
+ flex:0 0 auto;
+ display:flex;
+ align-items:center;
+ gap:8px;
+ flex-wrap:wrap;
+ padding:5px 12px;
+ background:rgba(247,245,242,.96);
+ border-bottom:1px solid var(--line,#e2ddd6);
+ color:var(--text,#242321);
+ font-size:12px;
+ position:relative;
+ z-index:45;
+}
+.grid24-toolbar[hidden],
+body.immersive .grid24-toolbar{
+ display:none;
+}
+html[data-theme="dark"] .grid24-toolbar{
+ background:rgba(18,20,24,.96);
+ border-bottom-color:rgba(255,255,255,.1);
+ color:#e5e7eb;
+}
+html[data-theme="dark"] .grid24-btn,
+html[data-theme="dark"] .grid24-select{
+ background:#1b1e24;
+ color:#e5e7eb;
+ border-color:rgba(255,255,255,.16);
+}
+html[data-theme="dark"] .grid24-btn.active,
+html[data-theme="dark"] .grid24-btn-primary{
+ background:#2563eb;
+ border-color:#3b82f6;
+ color:#fff;
+}
+.grid24-btn,
+.grid24-select{
+ appearance:none;
+ min-height:30px;
+ background:var(--surface,#fff);
+ color:var(--text,#242321);
+ border:1px solid var(--line,#d6d1c9);
+ border-radius:8px;
+ padding:3px 10px;
+ font-size:12px;
+ line-height:1.4;
+ cursor:pointer;
+ white-space:nowrap;
+}
+.grid24-btn:hover,
+.grid24-select:hover{
+ background:var(--surface-2,#f1ede7);
+}
+.grid24-btn.active,
+.grid24-btn-primary{
+ background:#242321;
+ border-color:#242321;
+ color:#fff;
+}
+.grid24-btn.active:hover,
+.grid24-btn-primary:hover{
+ background:#3a3835;
+}
+
+/* Holodex URL import popover */
+.grid24-import-wrap{
+ position:relative;
+}
+.grid24-import-popover{
+ position:absolute;
+ top:calc(100% + 6px);
+ left:0;
+ width:min(380px,85vw);
+ padding:10px;
+ background:#111827;
+ color:#f8fafc;
+ border:1px solid rgba(148,163,184,.4);
+ border-radius:10px;
+ box-shadow:0 12px 28px rgba(0,0,0,.45);
+ z-index:60;
+ display:flex;
+ flex-direction:column;
+ gap:8px;
+}
+.grid24-import-popover[hidden]{
+ display:none;
+}
+.grid24-import-title{
+ font-size:12px;
+ font-weight:700;
+}
+.grid24-import-input{
+ width:100%;
+ box-sizing:border-box;
+ padding:6px 8px;
+ border-radius:6px;
+ border:1px solid #334155;
+ background:#0f172a;
+ color:#f8fafc;
+ font-size:12px;
+}
+.grid24-import-preview{
+ font-size:11px;
+ color:#94a3b8;
+}
+.grid24-import-preview[data-state="ok"]{
+ color:#4ade80;
+}
+.grid24-import-preview[data-state="error"]{
+ color:#f87171;
+}
+.grid24-import-actions{
+ display:flex;
+ justify-content:flex-end;
+ gap:6px;
+}
+
+/* Mobile fallback: keep existing mobile stacked layout */
+@media (max-width: 900px){
+ .viewer-workspace.layout-grid24{
+  display:grid;
+  grid-template-columns:1fr;
+  grid-template-rows:none;
+  height:auto;
+ }
+ .viewer-workspace.layout-grid24 .viewer-stage{
+  display:grid;
+ }
+ .viewer-workspace.layout-grid24 .grid24-cell{
+  grid-column:1!important;
+  grid-row:auto!important;
+ }
+ .grid24-toolbar{
+  display:none!important;
+ }
+}

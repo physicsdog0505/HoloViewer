@@ -1,0 +1,69 @@
+'use strict';
+const assert=require('assert');
+const Core=require('./site/assets/multiview-grid24-core.js');
+
+// 1. Parse real user-provided Holodex Multiview URL (5 videos + 2 side-by-side chats)
+const sampleUrl='https://holodex.net/multiview/AAIMoNNxUcxpXcM%2CAMIMiJqQojGuZGM%2CIAIMN2ceXGfhRto%2CIMEMchat0%2CMMEMchat1%2CQAIMHhYw2jQ3D_I%2CQMIMKwch3yTEk98';
+const parsed=Core.parseHolodexMultiview(sampleUrl);
+assert.strictEqual(parsed.ok,true,'Should parse valid Holodex URL');
+assert.strictEqual(parsed.cells.length,7,'Should decode 7 cells');
+assert.deepStrictEqual(parsed.videoIds,['oNNxUcxpXcM','iJqQojGuZGM','N2ceXGfhRto','HhYw2jQ3D_I','Kwch3yTEk98']);
+
+const v1=parsed.cells.find(c=>c.videoId==='oNNxUcxpXcM');
+assert.deepStrictEqual({x:v1.x,y:v1.y,w:v1.w,h:v1.h},{x:0,y:0,w:8,h:12});
+
+const ptt0=parsed.cells.find(c=>c.kind==='ptt');
+assert.ok(ptt0,'chat0 should map to primary ptt0 cell');
+assert.deepStrictEqual({x:ptt0.x,y:ptt0.y,w:ptt0.w,h:ptt0.h},{x:8,y:12,w:4,h:12});
+
+const chat1=parsed.cells.find(c=>c.kind==='chat');
+assert.ok(chat1,'chat1 should map to extra chat cell');
+assert.deepStrictEqual({x:chat1.x,y:chat1.y,w:chat1.w,h:chat1.h},{x:12,y:12,w:4,h:12});
+
+// 2. Round-trip encode (Holodex-compatible & internal)
+const holodexUrl=Core.toHolodexUrl(parsed.cells);
+assert.ok(holodexUrl.startsWith('https://holodex.net/multiview/'));
+const reparsed=Core.parseHolodexMultiview(holodexUrl);
+assert.strictEqual(reparsed.ok,true);
+assert.strictEqual(reparsed.cells.length,7);
+assert.deepStrictEqual(reparsed.videoIds,parsed.videoIds);
+
+const internalEncoded=Core.encodeHolodexMultiview(parsed.cells,{holodexCompat:false});
+assert.ok(internalEncoded.includes('IMEMptt0'),'Internal encoding preserves ptt0');
+assert.ok(internalEncoded.includes('MMEMchat1'),'Internal encoding preserves chat1');
+
+// 3. Swap cells by dragging center onto another cell
+const swapRes=Core.moveOrSwapCell(parsed.cells,'video:oNNxUcxpXcM',16,0);
+assert.strictEqual(swapRes.action,'swap');
+assert.strictEqual(swapRes.swappedWith,'video:HhYw2jQ3D_I');
+const movedV1=swapRes.cells.find(c=>c.videoId==='oNNxUcxpXcM');
+const movedV4=swapRes.cells.find(c=>c.videoId==='HhYw2jQ3D_I');
+assert.deepStrictEqual({x:movedV1.x,y:movedV1.y,w:movedV1.w,h:movedV1.h},{x:16,y:0,w:8,h:12});
+assert.deepStrictEqual({x:movedV4.x,y:movedV4.y,w:movedV4.w,h:movedV4.h},{x:0,y:0,w:8,h:12});
+
+// 4. Resize cell without overlapping neighbors
+const twoCells=[
+ {id:'video:aaaaaaaaaaa',kind:'video',videoId:'aaaaaaaaaaa',x:0,y:0,w:10,h:12},
+ {id:'ptt0',kind:'ptt',chatIndex:0,x:14,y:0,w:6,h:24}
+];
+const resizeRes=Core.resizeCell(twoCells,'video:aaaaaaaaaaa',18,16);
+assert.strictEqual(resizeRes.changed,true);
+const resizedA=resizeRes.cells.find(c=>c.id==='video:aaaaaaaaaaa');
+assert.strictEqual(resizedA.w,14,'Width must clamp at neighbor x=14');
+assert.strictEqual(resizedA.h,16,'Height can grow freely to 16');
+
+// 5. Add extra chat cell & sync streams
+const baseLayout=Core.buildDefaultLayout(['aaaaaaaaaaa','bbbbbbbbbbb'],{includePtt:true,preset:'auto'});
+assert.strictEqual(baseLayout.length,3);
+const withExtra=Core.addExtraChatCell(baseLayout,2);
+assert.strictEqual(withExtra.length,4,'Should split PTT or find space for extra chat');
+assert.ok(withExtra.some(c=>c.kind==='chat'));
+
+const synced=Core.syncCellsWithStreams(baseLayout,['aaaaaaaaaaa','bbbbbbbbbbb','ccccccccccc'],{includePtt:true});
+assert.strictEqual(synced.filter(c=>c.kind==='video').length,3,'Should auto-place new video');
+
+// 6. Invalid URL safety
+assert.strictEqual(Core.parseHolodexMultiview('https://holodex.net/multiview').ok,false);
+assert.strictEqual(Core.parseHolodexMultiview('').ok,false);
+
+console.log('test_multiview_grid24_core.js: ALL PASSED');
