@@ -629,7 +629,21 @@
   }
 
   function applyPreset(presetName){
-   activeFamily=(presetName==='focus-2'||presetName==='focus-4'||presetName==='focus')?'focus':(presetName==='equal-full'?'equal-full':'auto');
+   activeFamily=presetName||'auto';
+   const avail=allAvailableVideoIds();
+   if(presetName==='focus-2'||presetName==='focus-4'){
+    const cap=presetName==='focus-2'?3:5;
+    standbyVideoIds.clear();
+    const players=getPlayers()||[];
+    const streams=getStreams()||[];
+    avail.slice(cap).forEach(vid=>{
+     standbyVideoIds.add(vid);
+     const idx=streams.findIndex(s=>s.videoId===vid);
+     if(idx>=0){try{players[idx]?.pauseVideo?.()}catch{}}
+    });
+   }else if(presetName==='auto'||presetName==='equal-full'){
+    standbyVideoIds.clear();
+   }
    cells=Core.buildDefaultLayout(currentVideoIds(),{
     includePtt:presetName!=='equal-full'&&!isSidebarHidden(),
     preset:presetName
