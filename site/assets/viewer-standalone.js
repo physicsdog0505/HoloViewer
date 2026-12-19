@@ -465,7 +465,7 @@ function applyModeClass(){
  document.body.classList.toggle('mode-multi',watchMode==='multi');
  if(watchMode==='single'){
   hideSettings();
- }else if(!settingsTouchedByUser&&streams.length>1&&desktopSidebarMedia.matches){
+ }else if(!settingsTouchedByUser&&streams.length>=1&&desktopSidebarMedia.matches){
   showSettings();
  }
 }
@@ -871,7 +871,12 @@ function renderControls(){
   const remove=card?.querySelector('.player-remove');if(remove)remove.hidden=!multi;
   const audioPick=card?.querySelector('.player-audio-pick');if(audioPick)audioPick.hidden=!multi;
  });
- document.getElementById('layoutGroup').hidden=!multi;
+ const layoutGroupEl=document.getElementById('layoutGroup');
+ if(layoutGroupEl){
+  layoutGroupEl.hidden=watchMode!=='multi';
+  const primaryBtn=layoutGroupEl.querySelector('[data-layout-preset="primary"]');
+  if(primaryBtn)primaryBtn.hidden=!multi;
+ }
  document.getElementById('focusGroup').hidden=!focusMode;
  if(equalAudioGroup){
   const showEqualAudio=multi&&!focusMode;
