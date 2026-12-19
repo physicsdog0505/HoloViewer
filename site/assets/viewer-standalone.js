@@ -188,6 +188,25 @@ const grid24Controller=window.HoloViewerGrid24UI?.createController?.({
    syncSidebarToggleButtons();
   }
  },
+ onStreamActivated:(idx)=>{
+  if(idx<0||idx>=streams.length)return;
+  const player=players[idx];
+  if(!player){
+   if(window.YT?.Player)mountPlayerAt(idx,true);
+   return;
+  }
+  try{
+   const shouldUnmute=equalAudioAll&&currentLayoutPreset()==='equal'
+    ?!equalAudioMutedIds.has(String(streams[idx]?.videoId||''))
+    :idx===audioMaster;
+   if(shouldUnmute){if(player.isMuted?.()!==false)player.unMute();}
+   else{if(player.isMuted?.()!==true)player.mute();}
+   if(window.YT?.PlayerState){
+    syncExpected.set(player,{state:YT.PlayerState.PLAYING,until:Date.now()+1200});
+   }
+   player.playVideo?.();
+  }catch{}
+ },
  onImportHolodex:(videoIds,importedCells)=>{
   if(!Array.isArray(videoIds)||!videoIds.length)return;
   if(videoIds.length>1&&watchMode!=='multi'){

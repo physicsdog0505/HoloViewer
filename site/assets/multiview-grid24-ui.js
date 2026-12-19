@@ -23,6 +23,7 @@
    isStreamTimelineVisible,
    isSidebarHidden,
    onSyncSidebarHidden,
+   onStreamActivated,
    onImportHolodex,
    onLayoutChanged
   }=deps;
@@ -108,11 +109,19 @@
       standbyVideoIds.add(vid);
       const players=getPlayers()||[];
       try{players[idx]?.pauseVideo?.()}catch{}
+      render();
+      notifyChanged();
      }else{
       standbyVideoIds.delete(vid);
+      render();
+      if(typeof onStreamActivated==='function'){
+       onStreamActivated(idx);
+      }else{
+       const players=getPlayers()||[];
+       try{players[idx]?.playVideo?.()}catch{}
+      }
+      notifyChanged();
      }
-     render();
-     notifyChanged();
     });
     rosterEl.append(btn);
    });
