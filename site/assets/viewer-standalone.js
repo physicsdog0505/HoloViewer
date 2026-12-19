@@ -162,6 +162,7 @@ let viewerVodSubtitle=null;
 let viewerLocalSubtitleMode='holodocchi';
 let viewerLocalSubtitleTimer=null;
 let staticVodMetaIndexPromise=null;
+let staticChannelProfilesPromise=null;
 let catalogRows=[];
 const syncExpected=new WeakMap();
 const focusResumePlayers=new WeakSet();
@@ -3540,19 +3541,34 @@ async function hydrateVodStreamMetadata(){
    }));
   }catch{}
  }
- // 2. Batch-hydrate canonical channel profiles (avatar_url + member_accent) in one API call.
+ // 2. Hydrate canonical channel profiles (avatar_url + member_accent) from static snapshot first, falling back to API only for unknown IDs.
  const channelIds=[...new Set(streams.map(s=>String(s.channelId||rowById.get(s.videoId)?.channel_id||'')).filter(id=>/^UC[A-Za-z0-9_-]{22}$/.test(id)))];
  const profiles=new Map();
- if(channelIds.length&&API_BASE&&/^https:\/\//.test(API_BASE)){
+ if(channelIds.length){
   try{
-   const q=new URLSearchParams();
-   channelIds.slice(0,100).forEach(id=>q.append('id',id));
-   const data=await api('/v1/channels/profiles?'+q.toString());
-   for(const p of Array.isArray(data?.profiles)?data.profiles:[]){
+   if(!staticChannelProfilesPromise){
+    staticChannelProfilesPromise=fetch('/data/channels/profiles.v1.json',{credentials:'same-origin',headers:{Accept:'application/json'}})
+     .then(r=>r.ok?r.json():null)
+     .catch(()=>{staticChannelProfilesPromise=null;return null});
+   }
+   const staticData=await staticChannelProfilesPromise;
+   for(const p of Array.isArray(staticData?.profiles)?staticData.profiles:[]){
     const cid=String(p?.channel_id||'');
-    if(cid)profiles.set(cid,p);
+    if(cid&&(p.channel_name||p.display_name||p.avatar_url))profiles.set(cid,p);
    }
   }catch{}
+  const missingIds=channelIds.filter(id=>!profiles.has(id));
+  if(missingIds.length&&API_BASE&&/^https:\/\//.test(API_BASE)){
+   try{
+    const q=new URLSearchParams();
+    missingIds.slice(0,100).forEach(id=>q.append('id',id));
+    const data=await api('/v1/channels/profiles?'+q.toString());
+    for(const p of Array.isArray(data?.profiles)?data.profiles:[]){
+     const cid=String(p?.channel_id||'');
+     if(cid&&(p.channel_name||p.display_name||p.avatar_url))profiles.set(cid,p);
+    }
+   }catch{}
+  }
  }
  let updated=false;
  streams.forEach((stream,index)=>{

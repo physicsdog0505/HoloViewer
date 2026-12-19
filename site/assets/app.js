@@ -554,7 +554,9 @@ function homeDisplayMetadataByChannel(rows){
  }
  return byChannel;
 }
+const STATIC_CHANNEL_PROFILES_PATH='/data/channels/profiles.v1.json';
 const canonicalChannelProfileCache=new Map();
+let staticChannelProfilesPromise=null;
 let canonicalChannelProfilesBatchInFlight=null;
 function normalizeCanonicalChannelProfile(profile){
  if(!profile||typeof profile!=='object')return null;
@@ -572,11 +574,33 @@ function normalizeCanonicalChannelProfile(profile){
   support_color_source:profile.support_color_source||null
  };
 }
+function hasCanonicalProfilePresentation(profile){
+ return Boolean(profile&&(profile.channel_name||profile.channel_title||profile.avatar_url));
+}
+async function loadStaticChannelProfiles(){
+ if(staticChannelProfilesPromise)return staticChannelProfilesPromise;
+ staticChannelProfilesPromise=fetch(STATIC_CHANNEL_PROFILES_PATH,{credentials:'same-origin',headers:{Accept:'application/json'}})
+  .then(res=>res.ok?res.json():null)
+  .then(data=>{
+   const rows=Array.isArray(data?.profiles)?data.profiles:[];
+   for(const raw of rows){
+    const profile=normalizeCanonicalChannelProfile(raw);
+    if(hasCanonicalProfilePresentation(profile))canonicalChannelProfileCache.set(profile.channel_id,profile);
+   }
+   return rows.length>0;
+  })
+  .catch(()=>{
+   staticChannelProfilesPromise=null;
+   return false;
+  });
+ return staticChannelProfilesPromise;
+}
 async function loadCanonicalChannelProfiles(channelIds){
- if(!config.apiBase)return new Map();
  const ids=[...new Set((Array.isArray(channelIds)?channelIds:[]).map(String).filter(id=>/^UC[A-Za-z0-9_-]{22}$/.test(id)))];
+ if(!ids.length)return new Map();
+ await loadStaticChannelProfiles();
  const missing=ids.filter(id=>!canonicalChannelProfileCache.has(id));
- if(missing.length){
+ if(missing.length&&config.apiBase){
   if(canonicalChannelProfilesBatchInFlight)await canonicalChannelProfilesBatchInFlight;
   const stillMissing=missing.filter(id=>!canonicalChannelProfileCache.has(id));
   if(stillMissing.length){
@@ -586,7 +610,7 @@ async function loadCanonicalChannelProfiles(channelIds){
     .then(data=>{
      for(const raw of Array.isArray(data?.profiles)?data.profiles:[]){
       const profile=normalizeCanonicalChannelProfile(raw);
-      if(profile)canonicalChannelProfileCache.set(profile.channel_id,profile);
+      if(hasCanonicalProfilePresentation(profile))canonicalChannelProfileCache.set(profile.channel_id,profile);
      }
     })
     .catch(()=>{})
