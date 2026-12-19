@@ -40,6 +40,11 @@ USER_AGENT = (
 )
 
 CHANNEL_ID_RE = re.compile(r"^UC[A-Za-z0-9_-]{22}$")
+EXTRA_GROUP_OVERRIDES = {
+    "UC3OH5FKQ3qtl4uRme_vZTgA": "mekpark",  # UNIT B (Pre-Debut) - mekPark
+    "UChpRPsAeSZn5DistGacR3iA": "mekpark",  # ACHRORA - mekPark
+    "UCLGFMR7JOmPUuLXRh0hliTQ": "mekpark",  # mekPark official
+}
 SAFE_AVATAR_HOSTS = {"yt3.ggpht.com", "yt3.googleusercontent.com", "i.ytimg.com"}
 OG_TITLE_RE = re.compile(r'<meta\s+property="og:title"\s+content="([^"]+)"', re.I)
 OG_IMAGE_RE = re.compile(r'<meta\s+property="og:image"\s+content="([^"]+)"', re.I)
@@ -248,7 +253,8 @@ def normalize_profile(
         or safe_avatar_url(existing.get("avatar_url"))
     )
     group = (
-        str(canonical.get("group") or "").strip()
+        EXTRA_GROUP_OVERRIDES.get(cid)
+        or str(canonical.get("group") or "").strip()
         or str(existing.get("group") or "").strip()
         or "other"
     )
@@ -307,7 +313,7 @@ def main() -> int:
     yt_static_ids = collect_youtube_static_channel_ids(max_months=args.max_months)
     today_ids = collect_today_catalog_channel_ids()
 
-    all_ids = sorted(set(existing.keys()) | time_hub_ids | yt_static_ids | today_ids)
+    all_ids = sorted(set(existing.keys()) | time_hub_ids | yt_static_ids | today_ids | set(EXTRA_GROUP_OVERRIDES.keys()))
     print(
         f"Collected {len(all_ids)} unique channel IDs "
         f"(existing={len(existing)}, time_hub={len(time_hub_ids)}, "
