@@ -62,7 +62,17 @@ assert.ok(withExtra.some(c=>c.kind==='chat'));
 const synced=Core.syncCellsWithStreams(baseLayout,['aaaaaaaaaaa','bbbbbbbbbbb','ccccccccccc'],{includePtt:true});
 assert.strictEqual(synced.filter(c=>c.kind==='video').length,3,'Should auto-place new video');
 
-// 6. Invalid URL safety
+// 6. Video-only 7-stream Holodex URL (fills 100% of 24x24, 0 chats) + adding PTT back
+const sevenVideoUrl='https://holodex.net/multiview/AAJMoNNxUcxpXcM%2CAMJMiJqQojGuZGM%2CJAJMN2ceXGfhRto%2CJMJMHhYw2jQ3D_I%2CSAGIKwch3yTEk98%2CSIGIPZT_3RynGKY%2CSQGIm8jVzrmn2U4';
+const parsed7=Core.parseHolodexMultiview(sevenVideoUrl);
+assert.strictEqual(parsed7.ok,true);
+assert.strictEqual(parsed7.cells.length,7);
+assert.strictEqual(parsed7.cells.some(c=>c.kind==='ptt'||c.kind==='chat'),false);
+const withPttAdded=Core.addExtraChatCell(parsed7.cells,7);
+assert.strictEqual(withPttAdded.length,8);
+assert.ok(withPttAdded.some(c=>c.kind==='ptt'),'First added chat cell on video-only layout should restore ptt0');
+
+// 7. Invalid URL safety
 assert.strictEqual(Core.parseHolodexMultiview('https://holodex.net/multiview').ok,false);
 assert.strictEqual(Core.parseHolodexMultiview('').ok,false);
 

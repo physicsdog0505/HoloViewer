@@ -146,9 +146,9 @@
    });
    importWrap.append(importBtn,importPopover);
 
-   copyHolodexBtn=el('button','grid24-btn','複製 Holodex 網址');
+   copyHolodexBtn=el('button','grid24-btn','匯出 Holodex');
    copyHolodexBtn.type='button';
-   copyHolodexBtn.title='匯出相容的 Holodex Multiview 分享網址';
+   copyHolodexBtn.title='匯出相容的 Holodex Multiview 分享網址並複製';
    copyHolodexBtn.addEventListener('click',async()=>{
     const url=Core.toHolodexUrl(cells);
     if(!url)return;
@@ -162,8 +162,8 @@
      }catch{}
     }
     clearTimeout(copyTimer);
-    copyHolodexBtn.textContent=ok?'已複製 Holodex 網址':'複製失敗';
-    copyTimer=setTimeout(()=>{copyHolodexBtn.textContent='複製 Holodex 網址'},2000);
+    copyHolodexBtn.textContent=ok?'已複製匯出網址':'匯出失敗';
+    copyTimer=setTimeout(()=>{copyHolodexBtn.textContent='匯出 Holodex'},2000);
    });
 
    toolbarEl.append(editBtn,presetSelect,addChatBtn,importWrap,copyHolodexBtn);

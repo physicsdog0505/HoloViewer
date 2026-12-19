@@ -324,10 +324,16 @@
 
  function addExtraChatCell(cells,videoCount=1){
   const list=cells.map(c=>({...c}));
-  const usedChatIndexes=new Set(list.filter(c=>c.kind==='chat'||c.kind==='ptt').map(c=>Number(c.chatIndex)||0));
-  let idx=1;
-  while(usedChatIndexes.has(idx))idx++;
-  const newCell={id:'chat'+idx,kind:'chat',chatIndex:idx,videoIndex:Math.min(idx,Math.max(0,videoCount-1))};
+  const hasPtt=list.some(c=>c.kind==='ptt');
+  let newCell;
+  if(!hasPtt){
+   newCell={id:'ptt0',kind:'ptt',chatIndex:0};
+  }else{
+   const usedChatIndexes=new Set(list.filter(c=>c.kind==='chat'||c.kind==='ptt').map(c=>Number(c.chatIndex)||0));
+   let idx=1;
+   while(usedChatIndexes.has(idx))idx++;
+   newCell={id:'chat'+idx,kind:'chat',chatIndex:idx,videoIndex:Math.min(idx,Math.max(0,videoCount-1))};
+  }
   const free=findFreeSlot(list,4,12);
   if(free){
    list.push({...newCell,...free});
