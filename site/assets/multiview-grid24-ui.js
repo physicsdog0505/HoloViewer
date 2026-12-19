@@ -150,24 +150,13 @@
    });
    importWrap.append(importBtn,importPopover);
 
-   copyHolodexBtn=el('button','grid24-btn','匯出 Holodex');
+   copyHolodexBtn=el('button','grid24-btn','在 Holodex 開啟');
    copyHolodexBtn.type='button';
-   copyHolodexBtn.title='匯出相容的 Holodex Multiview 分享網址並複製';
-   copyHolodexBtn.addEventListener('click',async()=>{
+   copyHolodexBtn.title='將目前版面匯出並另開分頁在 Holodex Multiview 開啟';
+   copyHolodexBtn.addEventListener('click',()=>{
     const url=Core.toHolodexUrl(cells);
     if(!url)return;
-    let ok=false;
-    try{await navigator.clipboard.writeText(url);ok=true}catch{}
-    if(!ok){
-     try{
-      const ta=document.createElement('textarea');
-      ta.value=url;ta.style.position='fixed';ta.style.opacity='0';
-      document.body.append(ta);ta.select();ok=document.execCommand('copy');ta.remove();
-     }catch{}
-    }
-    clearTimeout(copyTimer);
-    copyHolodexBtn.textContent=ok?'已複製匯出網址':'匯出失敗';
-    copyTimer=setTimeout(()=>{copyHolodexBtn.textContent='匯出 Holodex'},2000);
+    window.open(url,'_blank','noopener,noreferrer');
    });
 
    toolbarEl.append(editBtn,presetSelect,pttToggleBtn,importWrap,copyHolodexBtn);
