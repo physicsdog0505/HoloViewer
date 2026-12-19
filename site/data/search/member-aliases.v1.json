@@ -5,7 +5,7 @@
   "status": "seed_for_owner_review",
   "scope": {
     "source": "site/assets/app.js TIME_HUB_MEMBERS",
-    "identity_count": 69,
+    "identity_count": 72,
     "note": "V1 covers the 69 identities currently present in the frontend member registry. It is not yet a complete historical-channel registry; #50 must reconcile this against YouTube Static manifest channel_indexes before treating coverage as complete."
   },
   "normalization_contract": {
@@ -3311,6 +3311,244 @@
         },
         {
           "value": "キョーコ",
+          "type": "alias",
+          "strength": "strong",
+          "source": "community_seed",
+          "enabled": true
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "channel_id": "UC3OH5FKQ3qtl4uRme_vZTgA",
+      "canonical_name": "UNIT B (Pre-Debut) - mekPark",
+      "aliases": [
+        {
+          "value": "UNIT B (Pre-Debut) - mekPark",
+          "type": "canonical",
+          "strength": "strong",
+          "source": "canonical",
+          "enabled": true
+        },
+        {
+          "value": "UNIT B",
+          "type": "alias",
+          "strength": "strong",
+          "source": "community_seed",
+          "enabled": true
+        },
+        {
+          "value": "UNIT_B",
+          "type": "alias",
+          "strength": "strong",
+          "source": "community_seed",
+          "enabled": true
+        },
+        {
+          "value": "宵凪ネオン",
+          "type": "alias",
+          "strength": "strong",
+          "source": "community_seed",
+          "enabled": true
+        },
+        {
+          "value": "Yoinagi Neon",
+          "type": "alias",
+          "strength": "strong",
+          "source": "community_seed",
+          "enabled": true
+        },
+        {
+          "value": "宵凪霓虹",
+          "type": "alias",
+          "strength": "strong",
+          "source": "community_seed",
+          "enabled": true
+        },
+        {
+          "value": "玲銘ミラ",
+          "type": "alias",
+          "strength": "strong",
+          "source": "community_seed",
+          "enabled": true
+        },
+        {
+          "value": "Reimei Mira",
+          "type": "alias",
+          "strength": "strong",
+          "source": "community_seed",
+          "enabled": true
+        },
+        {
+          "value": "玲銘米拉",
+          "type": "alias",
+          "strength": "strong",
+          "source": "community_seed",
+          "enabled": true
+        },
+        {
+          "value": "玲铭米拉",
+          "type": "alias",
+          "strength": "strong",
+          "source": "community_seed",
+          "enabled": true
+        },
+        {
+          "value": "清澄ライラ",
+          "type": "alias",
+          "strength": "strong",
+          "source": "community_seed",
+          "enabled": true
+        },
+        {
+          "value": "Kiyosumi Lyra",
+          "type": "alias",
+          "strength": "strong",
+          "source": "community_seed",
+          "enabled": true
+        },
+        {
+          "value": "清澄萊拉",
+          "type": "alias",
+          "strength": "strong",
+          "source": "community_seed",
+          "enabled": true
+        },
+        {
+          "value": "清澄莱拉",
+          "type": "alias",
+          "strength": "strong",
+          "source": "community_seed",
+          "enabled": true
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "channel_id": "UChpRPsAeSZn5DistGacR3iA",
+      "canonical_name": "ACHRORA - mekPark",
+      "aliases": [
+        {
+          "value": "ACHRORA - mekPark",
+          "type": "canonical",
+          "strength": "strong",
+          "source": "canonical",
+          "enabled": true
+        },
+        {
+          "value": "ACHRORA",
+          "type": "alias",
+          "strength": "strong",
+          "source": "community_seed",
+          "enabled": true
+        },
+        {
+          "value": "UNIT A",
+          "type": "alias",
+          "strength": "strong",
+          "source": "community_seed",
+          "enabled": true
+        },
+        {
+          "value": "墨汐さやな",
+          "type": "alias",
+          "strength": "strong",
+          "source": "community_seed",
+          "enabled": true
+        },
+        {
+          "value": "Sumishio Sayana",
+          "type": "alias",
+          "strength": "strong",
+          "source": "community_seed",
+          "enabled": true
+        },
+        {
+          "value": "墨汐紗耶奈",
+          "type": "alias",
+          "strength": "strong",
+          "source": "community_seed",
+          "enabled": true
+        },
+        {
+          "value": "墨汐纱耶奈",
+          "type": "alias",
+          "strength": "strong",
+          "source": "community_seed",
+          "enabled": true
+        },
+        {
+          "value": "琉海垣りらら",
+          "type": "alias",
+          "strength": "strong",
+          "source": "community_seed",
+          "enabled": true
+        },
+        {
+          "value": "Rumigaki Rirara",
+          "type": "alias",
+          "strength": "strong",
+          "source": "community_seed",
+          "enabled": true
+        },
+        {
+          "value": "琉海垣莉菈菈",
+          "type": "alias",
+          "strength": "strong",
+          "source": "community_seed",
+          "enabled": true
+        },
+        {
+          "value": "琉海垣莉拉拉",
+          "type": "alias",
+          "strength": "strong",
+          "source": "community_seed",
+          "enabled": true
+        },
+        {
+          "value": "由比河ひなみ",
+          "type": "alias",
+          "strength": "strong",
+          "source": "community_seed",
+          "enabled": true
+        },
+        {
+          "value": "Yuikawa Hinami",
+          "type": "alias",
+          "strength": "strong",
+          "source": "community_seed",
+          "enabled": true
+        },
+        {
+          "value": "由比河日南",
+          "type": "alias",
+          "strength": "strong",
+          "source": "community_seed",
+          "enabled": true
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "channel_id": "UCLGFMR7JOmPUuLXRh0hliTQ",
+      "canonical_name": "mekPark",
+      "aliases": [
+        {
+          "value": "mekPark",
+          "type": "canonical",
+          "strength": "strong",
+          "source": "canonical",
+          "enabled": true
+        },
+        {
+          "value": "めくぱ",
+          "type": "alias",
+          "strength": "strong",
+          "source": "community_seed",
+          "enabled": true
+        },
+        {
+          "value": "めくぱーく",
           "type": "alias",
           "strength": "strong",
           "source": "community_seed",
