@@ -476,8 +476,8 @@ function buildViewerQuery({includeTimestamp=false,timestampSeconds=null}={}){
  const preset=currentLayoutPreset()==='focus'?'focus':'sidebar';
  const resolvedPttMode=pttContext.mode==='live'?'live':(pttContext.mode==='vod'?'video':requestedPttMode);
  const preserveArchiveWindows=collabManaged||streams.length>1||resolvedPttMode==='video';
- if(layout!=='equal')q.set('layout',layout);
- if(layout==='grid24'&&grid24Controller){
+ if(watchMode==='multi'&&layout!=='equal')q.set('layout',layout);
+ if(watchMode==='multi'&&layout==='grid24'&&grid24Controller){
   const encodedGrid=grid24Controller.getEncodedParam();
   if(encodedGrid)q.set('grid',encodedGrid);
  }
@@ -961,7 +961,7 @@ function refreshControlState(){
 function applyLayout(){
  const wasFollowing=pttFollowing||pttAtBottom();
  const count=Math.max(0,streams.filter((_,index)=>viewingPovVisible(index)).length);
- const useGrid24=layout==='grid24'&&count>=1&&!mobileViewerMedia.matches&&Boolean(grid24Controller);
+ const useGrid24=watchMode==='multi'&&layout==='grid24'&&count>=1&&!mobileViewerMedia.matches&&Boolean(grid24Controller);
  if(useGrid24){
   const wasEditing=workspace.classList.contains('grid24-editing');
   stage.className='viewer-stage layout-grid24 count-'+Math.max(1,count);
