@@ -160,6 +160,7 @@ const mobileSubtitleBody=document.getElementById('mobileSubtitleBody');
 const mobileSubtitleText=document.getElementById('mobileSubtitleText');
 const mobileSubtitleAiBar=document.getElementById('mobileSubtitleAiBar');
 const mobileSubtitleReportLink=document.getElementById('mobileSubtitleReportLink');
+const viewerLocalSubtitlePanel=document.getElementById('viewerLocalSubtitlePanel');
 const viewerSubtitleReportLink=document.getElementById('viewerSubtitleReportLink');
 const viewerMemberChatsToggle=document.getElementById('viewerMemberChatsToggle');
 const viewerMemberChatsTimeline=document.getElementById('viewerMemberChatsTimeline');
@@ -3275,9 +3276,14 @@ function subtitleReportHref(videoId){
  return '/discuss/?'+q.toString();
 }
 function refreshMobileSubtitleAvailability(){
- if(!mobileSubtitlePanel)return;
  const videoId=viewerPrimaryVideoId();
  const selection=mobileSubtitleSelection(videoId);
+ if(viewerLocalSubtitlePanel){
+  const hasSub=Boolean(selection);
+  viewerLocalSubtitlePanel.hidden=!hasSub;
+  if(!hasSub)viewerLocalSubtitlePanel.open=false;
+ }
+ if(!mobileSubtitlePanel)return;
  const available=Boolean(mobilePortraitMedia.matches&&selection);
  if(mobileSubtitleControl)mobileSubtitleControl.hidden=!available;
  mobileSubtitlePanel.hidden=!(available&&mobileSubtitleOpen);
