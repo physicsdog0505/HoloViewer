@@ -80,7 +80,18 @@ assert.deepStrictEqual({x:afterRemovePtt[0].x,y:afterRemovePtt[0].y,w:afterRemov
 const syncedAfterRemove=Core.syncCellsWithStreams(afterRemovePtt,parsed7.videoIds,{includePtt:true});
 assert.strictEqual(syncedAfterRemove.some(c=>c.kind==='ptt'),false,'syncCellsWithStreams must not resurrect removed chat panel');
 
-// 7. Invalid URL safety
+// 7. focus-2 and focus-4 presets must have zero overlaps even with 7 videos
+for(const presetName of ['focus-2','focus-4']){
+ const pCells=Core.buildDefaultLayout(parsed7.videoIds,{includePtt:true,preset:presetName});
+ assert.strictEqual(pCells.length,8,`${presetName} with 7 videos + chat should have 8 cells`);
+ for(let i=0;i<pCells.length;i++){
+  for(let j=i+1;j<pCells.length;j++){
+   assert.strictEqual(Core.rectsOverlap(pCells[i],pCells[j]),false,`${presetName}: ${pCells[i].id} and ${pCells[j].id} must not overlap`);
+  }
+ }
+}
+
+// 8. Invalid URL safety
 assert.strictEqual(Core.parseHolodexMultiview('https://holodex.net/multiview').ok,false);
 assert.strictEqual(Core.parseHolodexMultiview('').ok,false);
 

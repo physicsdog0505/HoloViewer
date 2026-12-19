@@ -33,7 +33,7 @@
   let toolbarEl=null;
   let editBtn=null;
   let pttToggleBtn=null;
-  let presetSelect=null;
+  let presetPopover=null;
   let importPopover=null;
   let importInput=null;
   let importPreview=null;
@@ -56,24 +56,77 @@
    editBtn.title='開啟後可拖拉移動、互換位置與縮放每個視窗';
    editBtn.addEventListener('click',()=>setEditMode(!editMode));
 
-   presetSelect=el('select','grid24-select');
-   presetSelect.setAttribute('aria-label','套用自由版型預設');
-   [
-    ['','套用預設…'],
-    ['auto','均分＋右側聊天室'],
-    ['focus-ptt','1 大＋副窗與聊天室'],
-    ['equal-full','全畫面等分（無聊天室）']
-   ].forEach(([val,label])=>{
-    const opt=document.createElement('option');
-    opt.value=val;opt.textContent=label;
-    presetSelect.append(opt);
+   const presetWrap=el('div','grid24-preset-wrap');
+   const presetBtn=el('button','grid24-btn','套用預設 ▾');
+   presetBtn.type='button';
+   presetBtn.title='選擇版面示意圖快速套用';
+
+   presetPopover=el('div','grid24-preset-popover');
+   presetPopover.hidden=true;
+   const presetGrid=el('div','grid24-preset-grid');
+   const PRESET_CARDS=[
+    {
+     id:'auto',
+     label:'自動滿版＋聊天室',
+     boxes:[
+      {x:0,y:0,w:8,h:12,t:'v'},{x:8,y:0,w:8,h:12,t:'v'},{x:16,y:0,w:8,h:12,t:'v'},
+      {x:0,y:12,w:8,h:12,t:'v'},{x:8,y:12,w:8,h:12,t:'v'},{x:16,y:12,w:8,h:12,t:'c'}
+     ]
+    },
+    {
+     id:'focus-2',
+     label:'1 大＋2 小＋聊天室',
+     boxes:[
+      {x:0,y:0,w:17,h:24,t:'m'},
+      {x:17,y:0,w:7,h:7,t:'v'},{x:17,y:7,w:7,h:7,t:'v'},
+      {x:17,y:14,w:7,h:10,t:'c'}
+     ]
+    },
+    {
+     id:'focus-4',
+     label:'1 大＋4 小＋聊天室',
+     boxes:[
+      {x:0,y:0,w:16,h:24,t:'m'},
+      {x:16,y:0,w:4,h:7,t:'v'},{x:20,y:0,w:4,h:7,t:'v'},
+      {x:16,y:7,w:4,h:7,t:'v'},{x:20,y:7,w:4,h:7,t:'v'},
+      {x:16,y:14,w:8,h:10,t:'c'}
+     ]
+    },
+    {
+     id:'equal-full',
+     label:'全畫面等分（無聊天室）',
+     boxes:[
+      {x:0,y:0,w:12,h:12,t:'v'},{x:12,y:0,w:12,h:12,t:'v'},
+      {x:0,y:12,w:12,h:12,t:'v'},{x:12,y:12,w:12,h:12,t:'v'}
+     ]
+    }
+   ];
+
+   PRESET_CARDS.forEach(item=>{
+    const card=el('button','grid24-preset-card');
+    card.type='button';
+    const thumb=el('div','grid24-preset-thumb');
+    item.boxes.forEach(b=>{
+     const cell=el('span','grid24-thumb-cell is-'+b.t);
+     cell.style.gridColumn=`${b.x+1} / span ${b.w}`;
+     cell.style.gridRow=`${b.y+1} / span ${b.h}`;
+     if(b.t==='c')cell.textContent='聊';
+     thumb.append(cell);
+    });
+    const caption=el('span','grid24-preset-label',item.label);
+    card.append(thumb,caption);
+    card.addEventListener('click',()=>{
+     presetPopover.hidden=true;
+     applyPreset(item.id);
+    });
+    presetGrid.append(card);
    });
-   presetSelect.addEventListener('change',()=>{
-    const val=presetSelect.value;
-    if(!val)return;
-    applyPreset(val);
-    presetSelect.value='';
+   presetPopover.append(presetGrid);
+   presetBtn.addEventListener('click',()=>{
+    if(importPopover)importPopover.hidden=true;
+    presetPopover.hidden=!presetPopover.hidden;
    });
+   presetWrap.append(presetBtn,presetPopover);
 
    pttToggleBtn=el('button','grid24-btn','＋聊天室');
    pttToggleBtn.type='button';
@@ -145,6 +198,7 @@
    });
    cancelBtn.addEventListener('click',()=>{importPopover.hidden=true});
    importBtn.addEventListener('click',()=>{
+    if(presetPopover)presetPopover.hidden=true;
     importPopover.hidden=!importPopover.hidden;
     if(!importPopover.hidden)importInput.focus();
    });
@@ -159,7 +213,7 @@
     window.open(url,'_blank','noopener,noreferrer');
    });
 
-   toolbarEl.append(editBtn,presetSelect,pttToggleBtn,importWrap,copyHolodexBtn);
+   toolbarEl.append(editBtn,presetWrap,pttToggleBtn,importWrap,copyHolodexBtn);
    if(typeof toolbarMount==='function'){
     toolbarMount(toolbarEl);
    }else{
@@ -509,6 +563,7 @@
    active=false;
    setEditMode(false);
    if(toolbarEl)toolbarEl.hidden=true;
+   if(presetPopover)presetPopover.hidden=true;
    if(importPopover)importPopover.hidden=true;
    const cards=getPlayerCards()||[];
    cards.forEach(c=>clearCellBox(c));

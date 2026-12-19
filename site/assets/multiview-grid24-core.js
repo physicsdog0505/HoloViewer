@@ -182,15 +182,56 @@
   const vids=(Array.isArray(videoIds)?videoIds:[]).filter(id=>VIDEO_ID_RE.test(String(id||'')));
   const cells=[];
 
-  if(preset==='focus-ptt'&&vids.length>=2){
-   const mainW=17,sideW=7;
-   cells.push({id:'video:'+vids[0],kind:'video',videoId:vids[0],x:0,y:0,w:mainW,h:24});
-   const rest=vids.slice(1);
+  if((preset==='focus-2'||preset==='focus-4'||preset==='focus-ptt')&&vids.length>=1){
+   const isFour=preset==='focus-4';
+   const maxRightSmall=isFour?4:2;
+   const sideW=isFour?8:7;
+   const mainW=GRID_COLS-sideW;
    const pttH=includePtt?10:0;
-   const sideVidH=24-pttH;
-   const sideRects=splitGridArea(rest.length,mainW,0,sideW,sideVidH);
-   rest.forEach((vid,i)=>cells.push({id:'video:'+vid,kind:'video',videoId:vid,...sideRects[i]}));
-   if(includePtt)cells.push({id:'ptt0',kind:'ptt',chatIndex:0,x:mainW,y:sideVidH,w:sideW,h:pttH});
+   const sideVidH=GRID_ROWS-pttH;
+   const rightVids=vids.slice(1,1+maxRightSmall);
+   const overflowVids=vids.slice(1+maxRightSmall);
+
+   if(overflowVids.length){
+    const mainH=17;
+    const bottomH=GRID_ROWS-mainH;
+    cells.push({id:'video:'+vids[0],kind:'video',videoId:vids[0],x:0,y:0,w:mainW,h:mainH});
+    // Single horizontal row for bottom strip so rows never collide with MIN_H
+    const n=overflowVids.length;
+    overflowVids.forEach((vid,i)=>{
+     const x0=Math.floor((i*mainW)/n);
+     const x1=Math.floor(((i+1)*mainW)/n);
+     cells.push({id:'video:'+vid,kind:'video',videoId:vid,x:x0,y:mainH,w:Math.max(1,x1-x0),h:bottomH});
+    });
+   }else{
+    cells.push({id:'video:'+vids[0],kind:'video',videoId:vids[0],x:0,y:0,w:mainW,h:GRID_ROWS});
+   }
+
+   if(rightVids.length){
+    if(isFour){
+     // Clean 2x2 grid inside sideW=8 (each cell 4x7, zero overlap)
+     const halfW=Math.floor(sideW/2);
+     const rows=rightVids.length<=2?1:2;
+     const rowH=Math.floor(sideVidH/rows);
+     rightVids.forEach((vid,i)=>{
+      const r=Math.floor(i/2),c=i%2;
+      const w=c===0?halfW:(sideW-halfW);
+      const h=r===rows-1?(sideVidH-rowH*r):rowH;
+      cells.push({id:'video:'+vid,kind:'video',videoId:vid,x:mainW+(c===0?0:halfW),y:r*rowH,w,h});
+     });
+    }else{
+     // Clean vertical stack of up to 2 small videos inside sideW=7
+     const count=rightVids.length;
+     const rowH=Math.floor(sideVidH/count);
+     rightVids.forEach((vid,i)=>{
+      const h=i===count-1?(sideVidH-rowH*i):rowH;
+      cells.push({id:'video:'+vid,kind:'video',videoId:vid,x:mainW,y:i*rowH,w:sideW,h});
+     });
+    }
+   }
+   if(includePtt){
+    cells.push({id:'ptt0',kind:'ptt',chatIndex:0,x:mainW,y:sideVidH,w:sideW,h:pttH});
+   }
    return cells;
   }
 
@@ -200,7 +241,6 @@
   }
 
   // Default 'auto': treat PTT chat as one equal cell in the N-cell Holodex auto-grid
-  // (for 1 video + 1 chat, keep classic 18:6 wide video + sidebar ratio)
   if(vids.length===1&&includePtt){
    return [
     {id:'video:'+vids[0],kind:'video',videoId:vids[0],x:0,y:0,w:18,h:24},
