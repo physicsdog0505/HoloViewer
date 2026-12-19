@@ -91,7 +91,37 @@ for(const presetName of ['focus-2','focus-4']){
  }
 }
 
-// 8. Invalid URL safety
+// 8. Smooth Focus family progression (3 -> 4 -> 5 videos) and custom layout protection
+const f3=Core.buildDefaultLayout(['aaaaaaaaaaa','bbbbbbbbbbb','ccccccccccc'],{includePtt:true,preset:'focus'});
+assert.strictEqual(f3.length,4,'focus with 3 vids + chat = 4 cells (1+2+chat)');
+const f4=Core.syncCellsWithStreams(f3,['aaaaaaaaaaa','bbbbbbbbbbb','ccccccccccc','ddddddddddd'],{includePtt:true,family:'focus'});
+assert.strictEqual(f4.length,5,'focus 3->4 vids + chat = 5 cells (1+3+chat)');
+assert.strictEqual(f4[0].w,16,'focus 1+3+chat keeps main video wide on left');
+for(let i=0;i<f4.length;i++){
+ for(let j=i+1;j<f4.length;j++){
+  assert.strictEqual(Core.rectsOverlap(f4[i],f4[j]),false,'focus 1+3+chat must not overlap');
+ }
+}
+const customBase=[
+ {id:'video:aaaaaaaaaaa',kind:'video',videoId:'aaaaaaaaaaa',x:0,y:0,w:12,h:24},
+ {id:'ptt0',kind:'ptt',chatIndex:0,x:18,y:0,w:6,h:24}
+];
+const customAdded=Core.syncCellsWithStreams(customBase,['aaaaaaaaaaa','bbbbbbbbbbb'],{includePtt:true,family:'custom'});
+assert.deepStrictEqual({x:customAdded[0].x,y:customAdded[0].y,w:customAdded[0].w,h:customAdded[0].h},{x:0,y:0,w:12,h:24},'custom mode preserves existing manual cell');
+const customNew=customAdded.find(c=>c.videoId==='bbbbbbbbbbb');
+assert.strictEqual(customNew.x,12,'custom mode places new video in existing free space');
+
+// 9. 14-stream Minecraft collab stress test (zero overlaps in auto)
+const mc14=['HhYw2jQ3D_I','5CumhTtWF-Y','dabPXAppHa8','fDHG1c-OzPw','FFSQWjZnH1A','fzOmYrKDHJg','hReJcn6vJdg','ifGSIlYODVA','LWOM6SrxCdQ','M6-VCnoeq-4','QxCB_K8as94','Y68SoknZFv4','ykQg3EKKTaA','z2Gdu35dSiI'];
+const mcLayout=Core.buildDefaultLayout(mc14,{includePtt:true,preset:'auto'});
+assert.strictEqual(mcLayout.length,15,'14 videos + 1 chat = 15 cells');
+for(let i=0;i<mcLayout.length;i++){
+ for(let j=i+1;j<mcLayout.length;j++){
+  assert.strictEqual(Core.rectsOverlap(mcLayout[i],mcLayout[j]),false,'14-stream layout must not overlap');
+ }
+}
+
+// 10. Invalid URL safety
 assert.strictEqual(Core.parseHolodexMultiview('https://holodex.net/multiview').ok,false);
 assert.strictEqual(Core.parseHolodexMultiview('').ok,false);
 

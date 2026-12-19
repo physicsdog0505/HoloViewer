@@ -19,6 +19,8 @@
    getPlayerCards,
    getPlayers,
    getPttContext,
+   getStreamAvatarUrl,
+   isStreamTimelineVisible,
    isSidebarHidden,
    onImportHolodex,
    onLayoutChanged
@@ -26,11 +28,14 @@
 
   let active=false;
   let editMode=false;
+  let activeFamily='auto';
+  const standbyVideoIds=new Set();
   let cells=[];
   const extraChatNodes=new Map();
   let ghostEl=null;
   let dragState=null;
   let toolbarEl=null;
+  let rosterEl=null;
   let editBtn=null;
   let pttToggleBtn=null;
   let presetPopover=null;
@@ -40,8 +45,77 @@
   let copyHolodexBtn=null;
   let copyTimer=null;
 
+  function allAvailableVideoIds(){
+   const streams=getStreams()||[];
+   return streams.filter((s,i)=>{
+    if(!s?.videoId)return false;
+    if(typeof isStreamTimelineVisible==='function'&&!isStreamTimelineVisible(i))return false;
+    return true;
+   }).map(s=>String(s.videoId));
+  }
+
   function currentVideoIds(){
-   return (getStreams()||[]).map(s=>String(s?.videoId||'')).filter(Boolean);
+   const avail=allAvailableVideoIds();
+   const visible=avail.filter(id=>!standbyVideoIds.has(id));
+   return visible.length?visible:avail.slice(0,1);
+  }
+
+  function renderRoster(){
+   if(!rosterEl)return;
+   const streams=getStreams()||[];
+   if(streams.length<=1){
+    rosterEl.hidden=true;
+    rosterEl.replaceChildren();
+    return;
+   }
+   rosterEl.hidden=false;
+   const activeSet=new Set(currentVideoIds());
+   rosterEl.replaceChildren();
+
+   const countBadge=el('span','grid24-roster-count',`${activeSet.size}/${streams.length}`);
+   countBadge.title='目前顯示中／全部成員數（點擊頭像可開關視窗）';
+   rosterEl.append(countBadge);
+
+   streams.forEach((stream,idx)=>{
+    const vid=String(stream?.videoId||'');
+    if(!vid)return;
+    const timelineOk=typeof isStreamTimelineVisible==='function'?isStreamTimelineVisible(idx):true;
+    const isOn=timelineOk&&activeSet.has(vid);
+    const btn=el('button','grid24-roster-avatar'+(isOn?' is-on':' is-off'));
+    btn.type='button';
+    btn.disabled=!timelineOk;
+    const label=stream?.label||vid;
+    btn.title=!timelineOk
+     ?`${label}（此時間點尚未開播／已結束）`
+     :(isOn?`先收起：${label}`:`加入畫面：${label}`);
+    btn.setAttribute('aria-pressed',String(isOn));
+
+    const avatarUrl=typeof getStreamAvatarUrl==='function'?getStreamAvatarUrl(stream):'';
+    if(avatarUrl){
+     const img=document.createElement('img');
+     img.src=avatarUrl;
+     img.alt='';
+     btn.append(img);
+    }else{
+     btn.append(el('span','grid24-roster-fallback',[...String(label)][0]||'H'));
+    }
+
+    btn.addEventListener('click',()=>{
+     if(!timelineOk)return;
+     const currentlyOn=activeSet.has(vid);
+     if(currentlyOn){
+      if(activeSet.size<=1)return; // keep at least 1 visible video
+      standbyVideoIds.add(vid);
+      const players=getPlayers()||[];
+      try{players[idx]?.pauseVideo?.()}catch{}
+     }else{
+      standbyVideoIds.delete(vid);
+     }
+     render();
+     notifyChanged();
+    });
+    rosterEl.append(btn);
+   });
   }
 
   function ensureToolbar(){
@@ -130,13 +204,13 @@
 
    pttToggleBtn=el('button','grid24-btn','＋聊天室');
    pttToggleBtn.type='button';
-   pttToggleBtn.title='在右側加入完整直欄聊天室（內建 PTT／YouTube Chat 切換），或移除聊天室';
+   pttToggleBtn.title='加入或移除聊天室（內建 PTT／YouTube Chat 切換）';
    pttToggleBtn.addEventListener('click',()=>{
     const hasPtt=cells.some(c=>c.kind==='ptt');
     if(hasPtt){
-     cells=Core.removeCell(cells,'ptt0');
+     cells=Core.removeCell(cells,'ptt0',{family:activeFamily});
     }else{
-     cells=Core.addPttColumn(cells,6);
+     cells=Core.addPttColumn(cells,{family:activeFamily});
     }
     render();
     notifyChanged();
@@ -188,6 +262,8 @@
     }
     importPopover.hidden=true;
     importInput.value='';
+    standbyVideoIds.clear();
+    activeFamily='custom';
     cells=res.cells;
     if(typeof onImportHolodex==='function'){
      onImportHolodex(res.videoIds,cells);
@@ -213,7 +289,10 @@
     window.open(url,'_blank','noopener,noreferrer');
    });
 
-   toolbarEl.append(editBtn,presetWrap,pttToggleBtn,importWrap,copyHolodexBtn);
+   rosterEl=el('div','grid24-roster');
+   rosterEl.id='grid24Roster';
+   rosterEl.hidden=true;
+   toolbarEl.append(editBtn,presetWrap,pttToggleBtn,importWrap,copyHolodexBtn,rosterEl);
    if(typeof toolbarMount==='function'){
     toolbarMount(toolbarEl);
    }else{
@@ -251,7 +330,7 @@
      rm.addEventListener('pointerdown',e=>e.stopPropagation());
      rm.addEventListener('click',e=>{
       e.stopPropagation();
-      cells=Core.removeCell(cells,node.dataset.grid24Id||'');
+      cells=Core.removeCell(cells,node.dataset.grid24Id||'',{family:activeFamily});
       render();
       notifyChanged();
      });
@@ -476,6 +555,7 @@
    if(type==='move'){
     const res=Core.moveOrSwapCell(cells,cellId,preview.x,preview.y);
     if(res.action==='move'||res.action==='swap'){
+     activeFamily='custom';
      cells=res.cells;
      render();
      notifyChanged();
@@ -483,6 +563,7 @@
    }else{
     const res=Core.resizeCell(cells,cellId,preview.w,preview.h);
     if(res.changed&&(preview.w!==orig.w||preview.h!==orig.h)){
+     activeFamily='custom';
      cells=res.cells;
      render();
      notifyChanged();
@@ -496,18 +577,19 @@
    const cards=getPlayerCards()||[];
    const videoIds=currentVideoIds();
    const includePtt=!isSidebarHidden();
-   cells=Core.syncCellsWithStreams(cells,videoIds,{includePtt});
+   cells=Core.syncCellsWithStreams(cells,videoIds,{includePtt,family:activeFamily});
 
    const cardByVideo=new Map();
    streams.forEach((s,i)=>{if(s?.videoId&&cards[i])cardByVideo.set(s.videoId,cards[i])});
+   const placedVideos=new Set();
 
-   const activeExtraIds=new Set();
    let pttPlaced=false;
 
    for(const cell of cells){
     if(cell.kind==='video'){
      const card=cardByVideo.get(cell.videoId);
      if(card){
+      placedVideos.add(cell.videoId);
       card.hidden=false;
       card.classList.remove('viewer-hidden');
       applyCellBox(card,cell);
@@ -524,6 +606,16 @@
     }
    }
 
+   // Hide any standby / unplaced video cards cleanly without destroying their iframes
+   streams.forEach((s,i)=>{
+    const card=cards[i];
+    if(!card||!s?.videoId)return;
+    if(!placedVideos.has(s.videoId)){
+     clearCellBox(card);
+     card.hidden=true;
+    }
+   });
+
    if(pttPanel&&!pttPlaced){
     clearCellBox(pttPanel);
     pttPanel.hidden=true;
@@ -532,10 +624,12 @@
     pttToggleBtn.textContent=pttPlaced?'移除聊天室':'＋聊天室';
     pttToggleBtn.classList.toggle('active',pttPlaced);
    }
+   renderRoster();
    cleanupUnusedExtraChats(new Set());
   }
 
   function applyPreset(presetName){
+   activeFamily=(presetName==='focus-2'||presetName==='focus-4'||presetName==='focus')?'focus':(presetName==='equal-full'?'equal-full':'auto');
    cells=Core.buildDefaultLayout(currentVideoIds(),{
     includePtt:presetName!=='equal-full'&&!isSidebarHidden(),
     preset:presetName
@@ -550,9 +644,13 @@
    if(toolbarEl)toolbarEl.hidden=false;
    if(initialEncoded){
     const parsed=Core.parseHolodexMultiview(initialEncoded);
-    if(parsed.ok)cells=parsed.cells;
+    if(parsed.ok){
+     cells=parsed.cells;
+     activeFamily='custom';
+    }
    }
    if(!cells.length){
+    activeFamily='auto';
     cells=Core.buildDefaultLayout(currentVideoIds(),{includePtt:!isSidebarHidden(),preset:'auto'});
    }
    render();

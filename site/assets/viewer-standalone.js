@@ -176,6 +176,8 @@ const grid24Controller=window.HoloViewerGrid24UI?.createController?.({
  getPlayerCards:()=>playerCards,
  getPlayers:()=>players,
  getPttContext:()=>pttContext,
+ getStreamAvatarUrl:(stream)=>streamAvatarUrl(stream),
+ isStreamTimelineVisible:(idx)=>viewingPovVisible(idx),
  isSidebarHidden:()=>isSidebarEffectivelyHidden(),
  onImportHolodex:(videoIds,importedCells)=>{
   if(!Array.isArray(videoIds)||!videoIds.length)return;

@@ -254,6 +254,69 @@ html[data-theme="dark"] .grid24-btn-primary{
  background:#3a3835;
 }
 
+/* Live & VOD member avatar roster inside grid24 toolbar */
+.grid24-roster{
+ display:inline-flex;
+ align-items:center;
+ gap:5px;
+ margin-left:auto;
+ max-width:52%;
+ overflow-x:auto;
+ scrollbar-width:none;
+ padding:1px 2px;
+}
+.grid24-roster::-webkit-scrollbar{
+ display:none;
+}
+.grid24-roster[hidden]{
+ display:none;
+}
+.grid24-roster-count{
+ font-size:11px;
+ font-weight:700;
+ opacity:.72;
+ white-space:nowrap;
+ padding-right:2px;
+}
+.grid24-roster-avatar{
+ appearance:none;
+ position:relative;
+ flex:0 0 auto;
+ width:30px;
+ height:30px;
+ padding:0;
+ border-radius:50%;
+ border:2px solid #2563eb;
+ background:#fff;
+ color:#1e293b;
+ overflow:hidden;
+ cursor:pointer;
+ display:grid;
+ place-items:center;
+ transition:opacity .15s,filter .15s,transform .12s;
+}
+.grid24-roster-avatar:hover:not(:disabled){
+ transform:scale(1.08);
+}
+.grid24-roster-avatar.is-off{
+ opacity:.42;
+ filter:grayscale(85%);
+ border-color:rgba(148,163,184,.6);
+}
+.grid24-roster-avatar:disabled{
+ opacity:.25;
+ cursor:not-allowed;
+}
+.grid24-roster-avatar img{
+ width:100%;
+ height:100%;
+ object-fit:cover;
+}
+.grid24-roster-fallback{
+ font-size:11px;
+ font-weight:800;
+}
+
 /* Visual preset picker popover */
 .grid24-preset-wrap{
  position:relative;

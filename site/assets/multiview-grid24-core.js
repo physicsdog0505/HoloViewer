@@ -182,21 +182,32 @@
   const vids=(Array.isArray(videoIds)?videoIds:[]).filter(id=>VIDEO_ID_RE.test(String(id||'')));
   const cells=[];
 
-  if((preset==='focus-2'||preset==='focus-4'||preset==='focus-ptt')&&vids.length>=1){
-   const isFour=preset==='focus-4';
-   const maxRightSmall=isFour?4:2;
-   const sideW=isFour?8:7;
+  if((preset==='focus'||preset==='focus-2'||preset==='focus-4'||preset==='focus-ptt')&&vids.length>=1){
+   const smallCount=vids.length-1;
+   if(smallCount===0){
+    if(includePtt){
+     return [
+      {id:'video:'+vids[0],kind:'video',videoId:vids[0],x:0,y:0,w:18,h:24},
+      {id:'ptt0',kind:'ptt',chatIndex:0,x:18,y:0,w:6,h:24}
+     ];
+    }
+    return [{id:'video:'+vids[0],kind:'video',videoId:vids[0],x:0,y:0,w:24,h:24}];
+   }
+
+   // Smooth Focus family progression: 1+1 -> 1+2 -> 1+3 -> 1+4 -> 1+4+bottom
+   const maxRightSmall=preset==='focus-2'?2:4;
+   const rightVids=vids.slice(1,1+maxRightSmall);
+   const overflowVids=vids.slice(1+maxRightSmall);
+   const useTwoColRight=preset==='focus-4'||rightVids.length>=3;
+   const sideW=useTwoColRight?8:7;
    const mainW=GRID_COLS-sideW;
    const pttH=includePtt?10:0;
    const sideVidH=GRID_ROWS-pttH;
-   const rightVids=vids.slice(1,1+maxRightSmall);
-   const overflowVids=vids.slice(1+maxRightSmall);
 
    if(overflowVids.length){
     const mainH=17;
     const bottomH=GRID_ROWS-mainH;
     cells.push({id:'video:'+vids[0],kind:'video',videoId:vids[0],x:0,y:0,w:mainW,h:mainH});
-    // Single horizontal row for bottom strip so rows never collide with MIN_H
     const n=overflowVids.length;
     overflowVids.forEach((vid,i)=>{
      const x0=Math.floor((i*mainW)/n);
@@ -207,28 +218,42 @@
     cells.push({id:'video:'+vids[0],kind:'video',videoId:vids[0],x:0,y:0,w:mainW,h:GRID_ROWS});
    }
 
-   if(rightVids.length){
-    if(isFour){
-     // Clean 2x2 grid inside sideW=8 (each cell 4x7, zero overlap)
-     const halfW=Math.floor(sideW/2);
-     const rows=rightVids.length<=2?1:2;
-     const rowH=Math.floor(sideVidH/rows);
-     rightVids.forEach((vid,i)=>{
-      const r=Math.floor(i/2),c=i%2;
-      const w=c===0?halfW:(sideW-halfW);
-      const h=r===rows-1?(sideVidH-rowH*r):rowH;
-      cells.push({id:'video:'+vid,kind:'video',videoId:vid,x:mainW+(c===0?0:halfW),y:r*rowH,w,h});
-     });
-    }else{
-     // Clean vertical stack of up to 2 small videos inside sideW=7
-     const count=rightVids.length;
-     const rowH=Math.floor(sideVidH/count);
-     rightVids.forEach((vid,i)=>{
-      const h=i===count-1?(sideVidH-rowH*i):rowH;
-      cells.push({id:'video:'+vid,kind:'video',videoId:vid,x:mainW,y:i*rowH,w:sideW,h});
-     });
-    }
+   if(!useTwoColRight){
+    // 1 or 2 small videos stacked cleanly on the right
+    const count=rightVids.length;
+    const rowH=Math.floor(sideVidH/count);
+    rightVids.forEach((vid,i)=>{
+     const h=i===count-1?(sideVidH-rowH*i):rowH;
+     cells.push({id:'video:'+vid,kind:'video',videoId:vid,x:mainW,y:i*rowH,w:sideW,h});
+    });
+   }else if(rightVids.length===3&&!includePtt){
+    // 1 big + 3 small stacked full height (zero chat)
+    const rowH=Math.floor(GRID_ROWS/3);
+    rightVids.forEach((vid,i)=>{
+     const h=i===2?(GRID_ROWS-rowH*2):rowH;
+     cells.push({id:'video:'+vid,kind:'video',videoId:vid,x:mainW,y:i*rowH,w:sideW,h});
+    });
+   }else if(rightVids.length===3){
+    // 1 big + 3 small + chat: top row 2 small (4x7 x2), mid row 1 small (8x7), bottom chat (8x10)
+    const halfW=Math.floor(sideW/2);
+    const hTop=Math.floor(sideVidH/2);
+    const hMid=sideVidH-hTop;
+    cells.push({id:'video:'+rightVids[0],kind:'video',videoId:rightVids[0],x:mainW,y:0,w:halfW,h:hTop});
+    cells.push({id:'video:'+rightVids[1],kind:'video',videoId:rightVids[1],x:mainW+halfW,y:0,w:sideW-halfW,h:hTop});
+    cells.push({id:'video:'+rightVids[2],kind:'video',videoId:rightVids[2],x:mainW,y:hTop,w:sideW,h:hMid});
+   }else{
+    // 4 small videos in clean 2x2 grid inside sideW=8
+    const halfW=Math.floor(sideW/2);
+    const rows=rightVids.length<=2?1:2;
+    const rowH=Math.floor(sideVidH/rows);
+    rightVids.forEach((vid,i)=>{
+     const r=Math.floor(i/2),c=i%2;
+     const w=c===0?halfW:(sideW-halfW);
+     const h=r===rows-1?(sideVidH-rowH*r):rowH;
+     cells.push({id:'video:'+vid,kind:'video',videoId:vid,x:mainW+(c===0?0:halfW),y:r*rowH,w,h});
+    });
    }
+
    if(includePtt){
     cells.push({id:'ptt0',kind:'ptt',chatIndex:0,x:mainW,y:sideVidH,w:sideW,h:pttH});
    }
@@ -355,37 +380,64 @@
   return null;
  }
 
- function syncCellsWithStreams(cells,videoIds,{includePtt=true}={}){
-  const validIds=new Set((Array.isArray(videoIds)?videoIds:[]).filter(id=>VIDEO_ID_RE.test(String(id||''))));
+ function syncCellsWithStreams(cells,videoIds,{includePtt=true,family='auto'}={}){
+  const validList=(Array.isArray(videoIds)?videoIds:[]).filter(id=>VIDEO_ID_RE.test(String(id||'')));
+  const validIds=new Set(validList);
   if(!Array.isArray(cells)||!cells.length){
-   return buildDefaultLayout([...validIds],{includePtt});
+   return buildDefaultLayout(validList,{includePtt,preset:family==='custom'?'auto':family});
   }
   const existingVideos=cells.filter(c=>c.kind==='video').map(c=>c.videoId);
+  const hasPtt=cells.some(c=>c.kind==='ptt');
   const removedAny=existingVideos.some(id=>!validIds.has(id));
-  const addedAny=[...validIds].some(id=>!existingVideos.includes(id));
+  const addedAny=validList.some(id=>!existingVideos.includes(id));
   let next=cells.filter(c=>c.kind==='ptt'||(c.kind==='video'&&validIds.has(c.videoId))).map(c=>({...c}));
   if(!removedAny&&!addedAny)return next;
 
-  const presentVideos=new Set(next.filter(c=>c.kind==='video').map(c=>c.videoId));
-  for(const vid of validIds){
-   if(!presentVideos.has(vid)){
-    next.push({id:'video:'+vid,kind:'video',videoId:vid,x:0,y:0,w:6,h:6});
+  // Custom manually-edited layout: preserve user positions (use free space or split largest cell)
+  if(family==='custom'){
+   const presentVideos=new Set(next.filter(c=>c.kind==='video').map(c=>c.videoId));
+   for(const vid of validList){
+    if(presentVideos.has(vid))continue;
+    const free=findFreeSlot(next,6,8);
+    if(free){
+     next.push({id:'video:'+vid,kind:'video',videoId:vid,...free});
+    }else{
+     const split=splitLargestCellForNew(next,{id:'video:'+vid,kind:'video',videoId:vid});
+     if(split)next=split;
+     else next.push(clampCell({id:'video:'+vid,kind:'video',videoId:vid,x:0,y:0,w:6,h:6}));
+    }
    }
+   return next;
   }
-  return reflowCells(next);
+
+  // Preset family evolution (auto / focus / equal-full): preserve order & reflow smoothly
+  const orderedVideos=[...existingVideos.filter(id=>validIds.has(id)),...validList.filter(id=>!existingVideos.includes(id))];
+  return buildDefaultLayout(orderedVideos,{includePtt:hasPtt,preset:family});
  }
 
- function addPttColumn(cells){
+ function addPttColumn(cells,{family='auto'}={}){
   const list=cells.map(c=>({...c}));
   if(list.some(c=>c.kind==='ptt'))return list;
-  list.push({id:'ptt0',kind:'ptt',chatIndex:0,x:0,y:0,w:6,h:8});
-  return reflowCells(list);
+  if(family==='custom'){
+   const free=findFreeSlot(list,6,12);
+   if(free){
+    list.push({id:'ptt0',kind:'ptt',chatIndex:0,...free});
+    return list;
+   }
+   const split=splitLargestCellForNew(list,{id:'ptt0',kind:'ptt',chatIndex:0});
+   if(split)return split;
+  }
+  const vids=list.filter(c=>c.kind==='video').map(c=>c.videoId);
+  return buildDefaultLayout(vids,{includePtt:true,preset:family==='equal-full'?'auto':family});
  }
 
- function removeCell(cells,id){
+ function removeCell(cells,id,{family='auto'}={}){
   const remaining=cells.filter(c=>c.id!==id).map(c=>({...c}));
   if(!remaining.length)return [];
-  return reflowCells(remaining);
+  if(family==='custom')return remaining;
+  const vids=remaining.filter(c=>c.kind==='video').map(c=>c.videoId);
+  const hasPtt=remaining.some(c=>c.kind==='ptt');
+  return buildDefaultLayout(vids,{includePtt:hasPtt,preset:family});
  }
 
  return Object.freeze({
