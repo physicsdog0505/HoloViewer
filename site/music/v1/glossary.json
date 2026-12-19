@@ -1,7 +1,7 @@
 {
   "schema_version": "holodocchi.music.glossary.v1",
-  "generated_at": "2026-12-19T01:30:37Z",
-  "song_count": 7572,
+  "generated_at": "2026-12-19T07:30:45Z",
+  "song_count": 7597,
   "songs": {
     "song_0016f34e66": {
       "song_id": "song_0016f34e66",
@@ -58,7 +58,7 @@
       ],
       "performance_count": 4,
       "first_seen_at": "2026-12-14T05:33:30Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_00280cffc0": {
       "song_id": "song_00280cffc0",
@@ -189,7 +189,7 @@
       ],
       "performance_count": 20,
       "first_seen_at": "2026-12-13T14:50:16Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_004746b587": {
       "song_id": "song_004746b587",
@@ -294,7 +294,7 @@
       ],
       "performance_count": 4,
       "first_seen_at": "2026-12-13T14:50:16Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_005c2648cc": {
       "song_id": "song_005c2648cc",
@@ -340,6 +340,18 @@
       "performance_count": 1,
       "first_seen_at": "2026-12-13T19:13:52Z",
       "updated_at": "2026-12-13T19:13:52Z"
+    },
+    "song_0065af8f2a": {
+      "song_id": "song_0065af8f2a",
+      "canonical_key": "渚のシンドバッドピンクレディー||",
+      "title_canonical": "渚のシンドバッド/ピンク・レディー",
+      "original_artist": null,
+      "aliases": [
+        "渚のシンドバッド/ピンク・レディー"
+      ],
+      "performance_count": 1,
+      "first_seen_at": "2026-12-19T07:30:28Z",
+      "updated_at": "2026-12-19T07:30:28Z"
     },
     "song_006aac56ba": {
       "song_id": "song_006aac56ba",
@@ -761,7 +773,7 @@
       ],
       "performance_count": 2,
       "first_seen_at": "2026-12-14T05:33:30Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_0155dd2d8b": {
       "song_id": "song_0155dd2d8b",
@@ -972,7 +984,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-13T19:13:52Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_01bd7ba551": {
       "song_id": "song_01bd7ba551",
@@ -1091,7 +1103,7 @@
       ],
       "performance_count": 21,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_01e1aac453": {
       "song_id": "song_01e1aac453",
@@ -1159,7 +1171,7 @@
       ],
       "performance_count": 4,
       "first_seen_at": "2026-12-13T19:13:52Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_01fa37e5d4": {
       "song_id": "song_01fa37e5d4",
@@ -1194,7 +1206,7 @@
       ],
       "performance_count": 97,
       "first_seen_at": "2026-12-13T14:50:16Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_020b08e5e1": {
       "song_id": "song_020b08e5e1",
@@ -1595,7 +1607,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_02c808dae8": {
       "song_id": "song_02c808dae8",
@@ -1716,7 +1728,7 @@
       ],
       "performance_count": 2,
       "first_seen_at": "2026-12-13T19:13:52Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_02ef89a1c9": {
       "song_id": "song_02ef89a1c9",
@@ -1731,7 +1743,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-13T19:13:52Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_02f142d936": {
       "song_id": "song_02f142d936",
@@ -1998,6 +2010,19 @@
       "first_seen_at": "2026-12-14T12:06:29Z",
       "updated_at": "2026-12-14T12:06:29Z"
     },
+    "song_039ed5d809": {
+      "song_id": "song_039ed5d809",
+      "canonical_key": "ルバート||ヨルシカ",
+      "title_canonical": "ルバート",
+      "original_artist": "ヨルシカ",
+      "aliases": [
+        "ルバート",
+        "ヨルシカ"
+      ],
+      "performance_count": 1,
+      "first_seen_at": "2026-12-19T07:30:28Z",
+      "updated_at": "2026-12-19T07:30:28Z"
+    },
     "song_039ee87361": {
       "song_id": "song_039ee87361",
       "canonical_key": "if||dapump",
@@ -2209,7 +2234,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_03f9e54932": {
       "song_id": "song_03f9e54932",
@@ -2294,7 +2319,7 @@
       ],
       "performance_count": 34,
       "first_seen_at": "2026-12-13T18:28:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_042cf4ad1d": {
       "song_id": "song_042cf4ad1d",
@@ -2382,7 +2407,7 @@
       ],
       "performance_count": 56,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_043c7a4059": {
       "song_id": "song_043c7a4059",
@@ -2873,7 +2898,7 @@
       ],
       "performance_count": 2,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_04efd43be6": {
       "song_id": "song_04efd43be6",
@@ -2972,7 +2997,7 @@
       ],
       "performance_count": 16,
       "first_seen_at": "2026-12-14T05:33:30Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_05395fce0e": {
       "song_id": "song_05395fce0e",
@@ -3023,7 +3048,7 @@
       ],
       "performance_count": 2,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_0574f24634": {
       "song_id": "song_0574f24634",
@@ -3096,7 +3121,7 @@
       ],
       "performance_count": 5,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_0581f1fba5": {
       "song_id": "song_0581f1fba5",
@@ -3177,7 +3202,7 @@
       ],
       "performance_count": 25,
       "first_seen_at": "2026-12-13T14:34:54Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_058fef3a1d": {
       "song_id": "song_058fef3a1d",
@@ -3618,7 +3643,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_063b44b9ff": {
       "song_id": "song_063b44b9ff",
@@ -3652,7 +3677,7 @@
       ],
       "performance_count": 2,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_0641136fb7": {
       "song_id": "song_0641136fb7",
@@ -3733,6 +3758,18 @@
       "performance_count": 1,
       "first_seen_at": "2026-12-14T05:33:30Z",
       "updated_at": "2026-12-14T05:33:30Z"
+    },
+    "song_06599dba63": {
+      "song_id": "song_06599dba63",
+      "canonical_key": "秋桜山口百恵||",
+      "title_canonical": "秋桜/山口百恵",
+      "original_artist": null,
+      "aliases": [
+        "秋桜/山口百恵"
+      ],
+      "performance_count": 1,
+      "first_seen_at": "2026-12-19T07:30:28Z",
+      "updated_at": "2026-12-19T07:30:28Z"
     },
     "song_065c441c06": {
       "song_id": "song_065c441c06",
@@ -3894,7 +3931,7 @@
       ],
       "performance_count": 13,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_06b54b1505": {
       "song_id": "song_06b54b1505",
@@ -4032,7 +4069,7 @@
       ],
       "performance_count": 4,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_06eb8b31ce": {
       "song_id": "song_06eb8b31ce",
@@ -4512,7 +4549,7 @@
       ],
       "performance_count": 3,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_08131f0461": {
       "song_id": "song_08131f0461",
@@ -4569,7 +4606,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-13T19:13:52Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_081b294987": {
       "song_id": "song_081b294987",
@@ -4587,7 +4624,7 @@
       ],
       "performance_count": 7,
       "first_seen_at": "2026-12-13T18:28:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_081b464443": {
       "song_id": "song_081b464443",
@@ -4671,7 +4708,7 @@
       ],
       "performance_count": 41,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_084d81af9a": {
       "song_id": "song_084d81af9a",
@@ -4743,6 +4780,18 @@
       "first_seen_at": "2026-12-14T13:24:51Z",
       "updated_at": "2026-12-14T13:24:51Z"
     },
+    "song_0884e2d095": {
+      "song_id": "song_0884e2d095",
+      "canonical_key": "ヤングボーイ河合奈保子||",
+      "title_canonical": "ヤング・ボーイ/河合奈保子",
+      "original_artist": null,
+      "aliases": [
+        "ヤング・ボーイ/河合奈保子"
+      ],
+      "performance_count": 1,
+      "first_seen_at": "2026-12-19T07:30:28Z",
+      "updated_at": "2026-12-19T07:30:28Z"
+    },
     "song_088d001bae": {
       "song_id": "song_088d001bae",
       "canonical_key": "musicwizardofoz||osterproject",
@@ -4803,7 +4852,7 @@
       ],
       "performance_count": 8,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_089fae41de": {
       "song_id": "song_089fae41de",
@@ -5124,7 +5173,7 @@
       ],
       "performance_count": 17,
       "first_seen_at": "2026-12-13T18:28:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_096bc12757": {
       "song_id": "song_096bc12757",
@@ -5314,7 +5363,7 @@
       ],
       "performance_count": 10,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_09aabae76c": {
       "song_id": "song_09aabae76c",
@@ -5334,7 +5383,7 @@
         "Yonezu Kenshi",
         "LOSER / 米津玄師"
       ],
-      "performance_count": 19,
+      "performance_count": 20,
       "first_seen_at": "2026-12-14T01:48:35Z",
       "updated_at": "2026-12-14T12:06:29Z"
     },
@@ -5654,7 +5703,7 @@
       ],
       "performance_count": 3,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_0a65581d56": {
       "song_id": "song_0a65581d56",
@@ -5674,7 +5723,7 @@
       ],
       "performance_count": 10,
       "first_seen_at": "2026-12-13T14:50:16Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_0a6fdd9f71": {
       "song_id": "song_0a6fdd9f71",
@@ -6547,7 +6596,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_0c504e6fed": {
       "song_id": "song_0c504e6fed",
@@ -6972,7 +7021,7 @@
         "Kyuukurarin",
         "きゅうくらりん / Kyuukurarin"
       ],
-      "performance_count": 23,
+      "performance_count": 25,
       "first_seen_at": "2026-12-13T18:28:13Z",
       "updated_at": "2026-12-14T12:06:29Z"
     },
@@ -7082,7 +7131,7 @@
       ],
       "performance_count": 26,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_0d543d9fe6": {
       "song_id": "song_0d543d9fe6",
@@ -7480,7 +7529,7 @@
       ],
       "performance_count": 11,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_0e73498d26": {
       "song_id": "song_0e73498d26",
@@ -7880,7 +7929,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_0f7e8527b1": {
       "song_id": "song_0f7e8527b1",
@@ -7924,7 +7973,7 @@
       ],
       "performance_count": 42,
       "first_seen_at": "2026-12-13T14:50:16Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_0f93c53653": {
       "song_id": "song_0f93c53653",
@@ -8410,7 +8459,7 @@
       ],
       "performance_count": 2,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_106453ebf8": {
       "song_id": "song_106453ebf8",
@@ -8619,7 +8668,7 @@
       ],
       "performance_count": 6,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_10bb5de250": {
       "song_id": "song_10bb5de250",
@@ -9100,7 +9149,7 @@
       ],
       "performance_count": 3,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_118a5e4a16": {
       "song_id": "song_118a5e4a16",
@@ -9136,7 +9185,7 @@
       ],
       "performance_count": 10,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_1197b912ca": {
       "song_id": "song_1197b912ca",
@@ -9179,7 +9228,7 @@
       ],
       "performance_count": 22,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_11b48c0abc": {
       "song_id": "song_11b48c0abc",
@@ -9229,7 +9278,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_11bc348783": {
       "song_id": "song_11bc348783",
@@ -9313,7 +9362,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T05:33:30Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_11e3683b69": {
       "song_id": "song_11e3683b69",
@@ -9553,7 +9602,7 @@
         "花になって / Hana ni Natte",
         "花になって / Be a flower"
       ],
-      "performance_count": 42,
+      "performance_count": 43,
       "first_seen_at": "2026-12-13T18:28:13Z",
       "updated_at": "2026-12-14T12:06:29Z"
     },
@@ -9610,7 +9659,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_125b9e8918": {
       "song_id": "song_125b9e8918",
@@ -9693,7 +9742,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_12c2e38bca": {
       "song_id": "song_12c2e38bca",
@@ -9909,7 +9958,7 @@
       ],
       "performance_count": 5,
       "first_seen_at": "2026-12-13T19:13:52Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_1336620345": {
       "song_id": "song_1336620345",
@@ -9991,7 +10040,7 @@
       ],
       "performance_count": 26,
       "first_seen_at": "2026-12-13T18:28:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_133ed9c3e1": {
       "song_id": "song_133ed9c3e1",
@@ -10067,7 +10116,7 @@
       ],
       "performance_count": 50,
       "first_seen_at": "2026-12-13T14:50:16Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_1352c04018": {
       "song_id": "song_1352c04018",
@@ -10325,7 +10374,7 @@
       ],
       "performance_count": 4,
       "first_seen_at": "2026-12-14T05:33:30Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_1425ab445e": {
       "song_id": "song_1425ab445e",
@@ -10411,7 +10460,7 @@
       ],
       "performance_count": 3,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_1463625ff8": {
       "song_id": "song_1463625ff8",
@@ -10436,7 +10485,7 @@
       ],
       "performance_count": 13,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_1467892536": {
       "song_id": "song_1467892536",
@@ -10550,7 +10599,7 @@
       ],
       "performance_count": 3,
       "first_seen_at": "2026-12-14T05:33:30Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_14952efe6a": {
       "song_id": "song_14952efe6a",
@@ -10763,7 +10812,7 @@
       ],
       "performance_count": 18,
       "first_seen_at": "2026-12-14T05:33:30Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_14e2455062": {
       "song_id": "song_14e2455062",
@@ -10783,7 +10832,7 @@
       ],
       "performance_count": 9,
       "first_seen_at": "2026-12-13T19:13:52Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_14e7af9e93": {
       "song_id": "song_14e7af9e93",
@@ -11605,7 +11654,7 @@
       ],
       "performance_count": 7,
       "first_seen_at": "2026-12-13T18:28:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_1680bad72d": {
       "song_id": "song_1680bad72d",
@@ -12030,7 +12079,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_17606bcb9c": {
       "song_id": "song_17606bcb9c",
@@ -12044,7 +12093,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T05:33:30Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_17649d800d": {
       "song_id": "song_17649d800d",
@@ -12439,7 +12488,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_1813a047f8": {
       "song_id": "song_1813a047f8",
@@ -12486,7 +12535,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_18387c4471": {
       "song_id": "song_18387c4471",
@@ -12621,7 +12670,7 @@
       ],
       "performance_count": 2,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_185bbc1419": {
       "song_id": "song_185bbc1419",
@@ -12772,7 +12821,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-13T18:28:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_18b372b01b": {
       "song_id": "song_18b372b01b",
@@ -13210,7 +13259,7 @@
         "デイズ",
         "陽炎計畫"
       ],
-      "performance_count": 2,
+      "performance_count": 3,
       "first_seen_at": "2026-12-14T01:48:35Z",
       "updated_at": "2026-12-14T05:33:30Z"
     },
@@ -13271,7 +13320,7 @@
       ],
       "performance_count": 28,
       "first_seen_at": "2026-12-13T14:50:16Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_19f0257913": {
       "song_id": "song_19f0257913",
@@ -13701,7 +13750,7 @@
       ],
       "performance_count": 104,
       "first_seen_at": "2026-12-13T14:50:16Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_1acab5c8a7": {
       "song_id": "song_1acab5c8a7",
@@ -13805,7 +13854,7 @@
       ],
       "performance_count": 3,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_1b04685326": {
       "song_id": "song_1b04685326",
@@ -13922,7 +13971,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_1b3a724374": {
       "song_id": "song_1b3a724374",
@@ -13935,7 +13984,19 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
+    },
+    "song_1b3eedb7c7": {
+      "song_id": "song_1b3eedb7c7",
+      "canonical_key": "ラブレター河合奈保子||",
+      "title_canonical": "ラブレター/河合奈保子",
+      "original_artist": null,
+      "aliases": [
+        "ラブレター/河合奈保子"
+      ],
+      "performance_count": 1,
+      "first_seen_at": "2026-12-19T07:30:28Z",
+      "updated_at": "2026-12-19T07:30:28Z"
     },
     "song_1b3f34025f": {
       "song_id": "song_1b3f34025f",
@@ -14043,7 +14104,7 @@
       ],
       "performance_count": 2,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_1b7d006d61": {
       "song_id": "song_1b7d006d61",
@@ -14141,7 +14202,7 @@
       ],
       "performance_count": 3,
       "first_seen_at": "2026-12-14T05:33:30Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_1bd4397d85": {
       "song_id": "song_1bd4397d85",
@@ -14360,7 +14421,7 @@
       ],
       "performance_count": 4,
       "first_seen_at": "2026-12-13T19:13:52Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_1c493f168b": {
       "song_id": "song_1c493f168b",
@@ -14424,7 +14485,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_1c615fcb2b": {
       "song_id": "song_1c615fcb2b",
@@ -14543,7 +14604,7 @@
       ],
       "performance_count": 5,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_1cb5a53f25": {
       "song_id": "song_1cb5a53f25",
@@ -14909,7 +14970,7 @@
       ],
       "performance_count": 7,
       "first_seen_at": "2026-12-14T05:33:30Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_1db7a03abd": {
       "song_id": "song_1db7a03abd",
@@ -15553,7 +15614,7 @@
       ],
       "performance_count": 12,
       "first_seen_at": "2026-12-14T05:33:30Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_1ed1ad4b63": {
       "song_id": "song_1ed1ad4b63",
@@ -15958,7 +16019,7 @@
       ],
       "performance_count": 2,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_1f89e9239a": {
       "song_id": "song_1f89e9239a",
@@ -16061,7 +16122,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T05:33:30Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_1fe7d7c334": {
       "song_id": "song_1fe7d7c334",
@@ -16204,6 +16265,18 @@
       "performance_count": 1,
       "first_seen_at": "2026-12-14T12:06:29Z",
       "updated_at": "2026-12-14T12:06:29Z"
+    },
+    "song_2018f6ace4": {
+      "song_id": "song_2018f6ace4",
+      "canonical_key": "17才河合奈保子||",
+      "title_canonical": "17才/河合奈保子",
+      "original_artist": null,
+      "aliases": [
+        "17才/河合奈保子"
+      ],
+      "performance_count": 1,
+      "first_seen_at": "2026-12-19T07:30:28Z",
+      "updated_at": "2026-12-19T07:30:28Z"
     },
     "song_201bbee4ad": {
       "song_id": "song_201bbee4ad",
@@ -16398,7 +16471,7 @@
       ],
       "performance_count": 30,
       "first_seen_at": "2026-12-13T14:50:16Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_208f6cd166": {
       "song_id": "song_208f6cd166",
@@ -16883,7 +16956,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-13T18:28:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_2165954aba": {
       "song_id": "song_2165954aba",
@@ -16933,7 +17006,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_218a1d82fa": {
       "song_id": "song_218a1d82fa",
@@ -16980,7 +17053,7 @@
       ],
       "performance_count": 54,
       "first_seen_at": "2026-12-13T14:50:16Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_21984d39f3": {
       "song_id": "song_21984d39f3",
@@ -17111,7 +17184,7 @@
       ],
       "performance_count": 9,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_21d250c75c": {
       "song_id": "song_21d250c75c",
@@ -17528,7 +17601,7 @@
         "米津玄師",
         "DUNE"
       ],
-      "performance_count": 4,
+      "performance_count": 5,
       "first_seen_at": "2026-12-14T01:48:35Z",
       "updated_at": "2026-12-14T12:06:29Z"
     },
@@ -17585,7 +17658,7 @@
       ],
       "performance_count": 9,
       "first_seen_at": "2026-12-13T19:13:52Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_22cf5ec024": {
       "song_id": "song_22cf5ec024",
@@ -17759,7 +17832,7 @@
         "べのむ",
         "猛毒"
       ],
-      "performance_count": 18,
+      "performance_count": 19,
       "first_seen_at": "2026-12-14T01:48:35Z",
       "updated_at": "2026-12-14T12:06:29Z"
     },
@@ -18232,7 +18305,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_2436564cc4": {
       "song_id": "song_2436564cc4",
@@ -18573,7 +18646,7 @@
         "Junky メランコリック",
         "鏡音リン メランコリック"
       ],
-      "performance_count": 38,
+      "performance_count": 39,
       "first_seen_at": "2026-12-13T18:28:13Z",
       "updated_at": "2026-12-14T12:06:29Z"
     },
@@ -18723,7 +18796,7 @@
       ],
       "performance_count": 4,
       "first_seen_at": "2026-12-13T18:28:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_254dd78a25": {
       "song_id": "song_254dd78a25",
@@ -19023,7 +19096,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_25e4e912c5": {
       "song_id": "song_25e4e912c5",
@@ -19084,7 +19157,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_25ec048265": {
       "song_id": "song_25ec048265",
@@ -19396,7 +19469,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_2676a19bc8": {
       "song_id": "song_2676a19bc8",
@@ -20347,7 +20420,7 @@
         "Vocaloid",
         "DECO*27 Monitoring"
       ],
-      "performance_count": 47,
+      "performance_count": 48,
       "first_seen_at": "2026-12-13T14:34:54Z",
       "updated_at": "2026-12-14T05:33:30Z"
     },
@@ -20682,7 +20755,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_285e8438b1": {
       "song_id": "song_285e8438b1",
@@ -20736,7 +20809,7 @@
       ],
       "performance_count": 3,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_2891ec143b": {
       "song_id": "song_2891ec143b",
@@ -20883,7 +20956,7 @@
       ],
       "performance_count": 4,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_28de26e148": {
       "song_id": "song_28de26e148",
@@ -20953,7 +21026,7 @@
         "第六感/Reol",
         "第六感 / Reol"
       ],
-      "performance_count": 22,
+      "performance_count": 23,
       "first_seen_at": "2026-12-13T18:28:13Z",
       "updated_at": "2026-12-14T12:06:29Z"
     },
@@ -21028,7 +21101,7 @@
       ],
       "performance_count": 2,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_292cb7fc45": {
       "song_id": "song_292cb7fc45",
@@ -21089,7 +21162,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_29452a0240": {
       "song_id": "song_29452a0240",
@@ -21222,7 +21295,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_2986338006": {
       "song_id": "song_2986338006",
@@ -21345,7 +21418,7 @@
       ],
       "performance_count": 6,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_29d597a2a0": {
       "song_id": "song_29d597a2a0",
@@ -21408,7 +21481,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_29f7186b07": {
       "song_id": "song_29f7186b07",
@@ -22048,7 +22121,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T05:33:30Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_2b5dc0c225": {
       "song_id": "song_2b5dc0c225",
@@ -22067,7 +22140,7 @@
       ],
       "performance_count": 5,
       "first_seen_at": "2026-12-13T14:50:16Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_2b70e4e197": {
       "song_id": "song_2b70e4e197",
@@ -22165,7 +22238,7 @@
       ],
       "performance_count": 51,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_2ba83abf13": {
       "song_id": "song_2ba83abf13",
@@ -22410,7 +22483,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_2c10bec3a9": {
       "song_id": "song_2c10bec3a9",
@@ -22603,9 +22676,9 @@
         "K-ON! 輕音部",
         "どんとせいれいじー"
       ],
-      "performance_count": 52,
+      "performance_count": 53,
       "first_seen_at": "2026-12-13T14:50:16Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_2c50072e79": {
       "song_id": "song_2c50072e79",
@@ -22768,7 +22841,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_2cd6a2054b": {
       "song_id": "song_2cd6a2054b",
@@ -22994,7 +23067,7 @@
       ],
       "performance_count": 8,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_2d4ed9990b": {
       "song_id": "song_2d4ed9990b",
@@ -23080,7 +23153,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T05:33:30Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_2d6898ce87": {
       "song_id": "song_2d6898ce87",
@@ -23950,7 +24023,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T05:33:30Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_2fb29c63c1": {
       "song_id": "song_2fb29c63c1",
@@ -23981,7 +24054,7 @@
       ],
       "performance_count": 6,
       "first_seen_at": "2026-12-13T14:50:16Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_2fb988e891": {
       "song_id": "song_2fb988e891",
@@ -24198,7 +24271,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-13T18:28:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_300709181a": {
       "song_id": "song_300709181a",
@@ -24607,7 +24680,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_30b1129fca": {
       "song_id": "song_30b1129fca",
@@ -24860,7 +24933,7 @@
       ],
       "performance_count": 90,
       "first_seen_at": "2026-12-13T14:50:16Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_30fe454b73": {
       "song_id": "song_30fe454b73",
@@ -25172,7 +25245,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T05:33:30Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_31c2fe63ef": {
       "song_id": "song_31c2fe63ef",
@@ -25439,7 +25512,7 @@
       ],
       "performance_count": 10,
       "first_seen_at": "2026-12-14T05:33:30Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_3240e58c3f": {
       "song_id": "song_3240e58c3f",
@@ -25763,7 +25836,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-13T19:13:52Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_331f1214c3": {
       "song_id": "song_331f1214c3",
@@ -26033,7 +26106,7 @@
       ],
       "performance_count": 2,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_337dfb4b48": {
       "song_id": "song_337dfb4b48",
@@ -26073,7 +26146,7 @@
       ],
       "performance_count": 2,
       "first_seen_at": "2026-12-13T19:13:52Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_3395590115": {
       "song_id": "song_3395590115",
@@ -26209,7 +26282,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_33f7fd0d55": {
       "song_id": "song_33f7fd0d55",
@@ -26846,6 +26919,18 @@
       "first_seen_at": "2026-12-13T18:28:35Z",
       "updated_at": "2026-12-14T05:33:30Z"
     },
+    "song_354bc7acbd": {
+      "song_id": "song_354bc7acbd",
+      "canonical_key": "いい日旅立ち山口百恵||",
+      "title_canonical": "いい日旅立ち/山口百恵",
+      "original_artist": null,
+      "aliases": [
+        "いい日旅立ち/山口百恵"
+      ],
+      "performance_count": 1,
+      "first_seen_at": "2026-12-19T07:30:28Z",
+      "updated_at": "2026-12-19T07:30:28Z"
+    },
     "song_354c130cbc": {
       "song_id": "song_354c130cbc",
       "canonical_key": "オーケストラ||bish",
@@ -27000,7 +27085,7 @@
       ],
       "performance_count": 6,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_35a30715b3": {
       "song_id": "song_35a30715b3",
@@ -27188,7 +27273,7 @@
       ],
       "performance_count": 2,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_3600808bea": {
       "song_id": "song_3600808bea",
@@ -27267,7 +27352,7 @@
       ],
       "performance_count": 2,
       "first_seen_at": "2026-12-13T14:50:16Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_36616dbde2": {
       "song_id": "song_36616dbde2",
@@ -27316,7 +27401,7 @@
       ],
       "performance_count": 5,
       "first_seen_at": "2026-12-13T19:13:52Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_367e1af65f": {
       "song_id": "song_367e1af65f",
@@ -27348,7 +27433,7 @@
       ],
       "performance_count": 4,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_369ea78115": {
       "song_id": "song_369ea78115",
@@ -27465,7 +27550,7 @@
       ],
       "performance_count": 2,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_36dd5f8e63": {
       "song_id": "song_36dd5f8e63",
@@ -27565,7 +27650,7 @@
       ],
       "performance_count": 16,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_3708a2dc32": {
       "song_id": "song_3708a2dc32",
@@ -27626,7 +27711,7 @@
       ],
       "performance_count": 9,
       "first_seen_at": "2026-12-13T18:28:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_3726e94cf4": {
       "song_id": "song_3726e94cf4",
@@ -27724,7 +27809,7 @@
       ],
       "performance_count": 34,
       "first_seen_at": "2026-12-13T14:50:16Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_37621d79ec": {
       "song_id": "song_37621d79ec",
@@ -27825,7 +27910,7 @@
       ],
       "performance_count": 3,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_377dea6749": {
       "song_id": "song_377dea6749",
@@ -27915,7 +28000,7 @@
       ],
       "performance_count": 3,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_37aaa935f1": {
       "song_id": "song_37aaa935f1",
@@ -28385,7 +28470,7 @@
       ],
       "performance_count": 6,
       "first_seen_at": "2026-12-13T19:13:52Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_387ca93626": {
       "song_id": "song_387ca93626",
@@ -28517,7 +28602,7 @@
       ],
       "performance_count": 12,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_38f768e0b4": {
       "song_id": "song_38f768e0b4",
@@ -28672,7 +28757,7 @@
       ],
       "performance_count": 3,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_393b5965a8": {
       "song_id": "song_393b5965a8",
@@ -28716,7 +28801,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-13T18:28:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_395684cc42": {
       "song_id": "song_395684cc42",
@@ -28884,7 +28969,7 @@
         "Hirano Aya",
         "God knows... / 涼宮ハルヒ (CV: 平野綾)"
       ],
-      "performance_count": 86,
+      "performance_count": 87,
       "first_seen_at": "2026-12-13T14:50:16Z",
       "updated_at": "2026-12-14T13:24:51Z"
     },
@@ -28901,7 +28986,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_39b16b7001": {
       "song_id": "song_39b16b7001",
@@ -29574,7 +29659,7 @@
       ],
       "performance_count": 11,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_3b489e91df": {
       "song_id": "song_3b489e91df",
@@ -30063,7 +30148,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_3c2afc7cfe": {
       "song_id": "song_3c2afc7cfe",
@@ -30314,7 +30399,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_3ca12f323a": {
       "song_id": "song_3ca12f323a",
@@ -30435,7 +30520,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_3ce0dde440": {
       "song_id": "song_3ce0dde440",
@@ -30671,7 +30756,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_3d5280a8fe": {
       "song_id": "song_3d5280a8fe",
@@ -30755,7 +30840,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T05:33:30Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_3d87e835d0": {
       "song_id": "song_3d87e835d0",
@@ -30979,7 +31064,7 @@
       ],
       "performance_count": 11,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_3dead3967d": {
       "song_id": "song_3dead3967d",
@@ -31079,7 +31164,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_3e1b9310ae": {
       "song_id": "song_3e1b9310ae",
@@ -31322,6 +31407,19 @@
       "performance_count": 7,
       "first_seen_at": "2026-12-13T18:28:35Z",
       "updated_at": "2026-12-14T12:06:29Z"
+    },
+    "song_3e9bcc2a31": {
+      "song_id": "song_3e9bcc2a31",
+      "canonical_key": "爱丽丝||米津玄師",
+      "title_canonical": "爱丽丝",
+      "original_artist": "米津玄師",
+      "aliases": [
+        "爱丽丝",
+        "米津玄師"
+      ],
+      "performance_count": 1,
+      "first_seen_at": "2026-12-19T07:30:28Z",
+      "updated_at": "2026-12-19T07:30:28Z"
     },
     "song_3e9e8f7099": {
       "song_id": "song_3e9e8f7099",
@@ -31834,7 +31932,7 @@
       ],
       "performance_count": 17,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_3f9905dd0d": {
       "song_id": "song_3f9905dd0d",
@@ -31864,7 +31962,7 @@
       ],
       "performance_count": 4,
       "first_seen_at": "2026-12-13T18:28:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_3fa81ebcb0": {
       "song_id": "song_3fa81ebcb0",
@@ -31988,7 +32086,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_3ffbfcee22": {
       "song_id": "song_3ffbfcee22",
@@ -32071,7 +32169,7 @@
       ],
       "performance_count": 2,
       "first_seen_at": "2026-12-14T05:33:30Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_404513169e": {
       "song_id": "song_404513169e",
@@ -32148,7 +32246,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_4076b087d3": {
       "song_id": "song_4076b087d3",
@@ -32944,7 +33042,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T05:33:30Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_41c996683a": {
       "song_id": "song_41c996683a",
@@ -33117,7 +33215,7 @@
       ],
       "performance_count": 13,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_421919bdc0": {
       "song_id": "song_421919bdc0",
@@ -33181,7 +33279,7 @@
       ],
       "performance_count": 6,
       "first_seen_at": "2026-12-13T14:50:16Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_4228a0eb8a": {
       "song_id": "song_4228a0eb8a",
@@ -33935,7 +34033,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_437b8b93dc": {
       "song_id": "song_437b8b93dc",
@@ -34032,7 +34130,7 @@
       ],
       "performance_count": 5,
       "first_seen_at": "2026-12-14T05:33:30Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_439315fe54": {
       "song_id": "song_439315fe54",
@@ -34275,7 +34373,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_4459641d1d": {
       "song_id": "song_4459641d1d",
@@ -34471,7 +34569,7 @@
       ],
       "performance_count": 9,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_44daf04f06": {
       "song_id": "song_44daf04f06",
@@ -34597,7 +34695,7 @@
       ],
       "performance_count": 14,
       "first_seen_at": "2026-12-13T18:28:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_451d86e8ce": {
       "song_id": "song_451d86e8ce",
@@ -34877,7 +34975,7 @@
       ],
       "performance_count": 21,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_45975784d8": {
       "song_id": "song_45975784d8",
@@ -35017,7 +35115,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_45d2fcf406": {
       "song_id": "song_45d2fcf406",
@@ -35033,7 +35131,7 @@
       ],
       "performance_count": 3,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_45d33a6e2e": {
       "song_id": "song_45d33a6e2e",
@@ -35124,6 +35222,18 @@
       "first_seen_at": "2026-12-14T01:48:35Z",
       "updated_at": "2026-12-14T01:48:35Z"
     },
+    "song_460ffc8ba6": {
+      "song_id": "song_460ffc8ba6",
+      "canonical_key": "ufoピンクレディー||",
+      "title_canonical": "UFO/ピンク・レディー",
+      "original_artist": null,
+      "aliases": [
+        "UFO/ピンク・レディー"
+      ],
+      "performance_count": 1,
+      "first_seen_at": "2026-12-19T07:30:28Z",
+      "updated_at": "2026-12-19T07:30:28Z"
+    },
     "song_4611035d5a": {
       "song_id": "song_4611035d5a",
       "canonical_key": "ギフト||もさを",
@@ -35158,7 +35268,7 @@
       ],
       "performance_count": 13,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_461b47b87d": {
       "song_id": "song_461b47b87d",
@@ -35227,7 +35337,7 @@
       ],
       "performance_count": 2,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_4647cf69cb": {
       "song_id": "song_4647cf69cb",
@@ -35458,7 +35568,7 @@
         "さくらんぼ / cherry - Otsuka Ai",
         "Cherry"
       ],
-      "performance_count": 36,
+      "performance_count": 37,
       "first_seen_at": "2026-12-13T18:28:13Z",
       "updated_at": "2026-12-14T12:06:29Z"
     },
@@ -35571,7 +35681,7 @@
       ],
       "performance_count": 2,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_472556c34c": {
       "song_id": "song_472556c34c",
@@ -35616,7 +35726,7 @@
       ],
       "performance_count": 2,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_473c9e5033": {
       "song_id": "song_473c9e5033",
@@ -35895,7 +36005,7 @@
       ],
       "performance_count": 9,
       "first_seen_at": "2026-12-14T05:33:30Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_4791275b9f": {
       "song_id": "song_4791275b9f",
@@ -35940,7 +36050,7 @@
       ],
       "performance_count": 2,
       "first_seen_at": "2026-12-14T05:33:30Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_479e20000a": {
       "song_id": "song_479e20000a",
@@ -36033,7 +36143,7 @@
       ],
       "performance_count": 2,
       "first_seen_at": "2026-12-13T18:28:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_47bd0d2029": {
       "song_id": "song_47bd0d2029",
@@ -36386,7 +36496,7 @@
       ],
       "performance_count": 4,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_483d0c621d": {
       "song_id": "song_483d0c621d",
@@ -36846,7 +36956,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_48ff07c713": {
       "song_id": "song_48ff07c713",
@@ -36961,7 +37071,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_494bf833b1": {
       "song_id": "song_494bf833b1",
@@ -37069,7 +37179,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_496ccf3338": {
       "song_id": "song_496ccf3338",
@@ -37136,7 +37246,7 @@
       ],
       "performance_count": 18,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_49970a6362": {
       "song_id": "song_49970a6362",
@@ -37257,7 +37367,7 @@
       ],
       "performance_count": 7,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_49cac6b054": {
       "song_id": "song_49cac6b054",
@@ -37294,7 +37404,7 @@
       ],
       "performance_count": 2,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_49e040352e": {
       "song_id": "song_49e040352e",
@@ -37499,7 +37609,7 @@
       ],
       "performance_count": 5,
       "first_seen_at": "2026-12-14T05:33:30Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_4a2dd333b5": {
       "song_id": "song_4a2dd333b5",
@@ -37544,7 +37654,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_4a409ef18e": {
       "song_id": "song_4a409ef18e",
@@ -38028,7 +38138,7 @@
       ],
       "performance_count": 3,
       "first_seen_at": "2026-12-14T05:33:30Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_4b1b5805d3": {
       "song_id": "song_4b1b5805d3",
@@ -38285,7 +38395,7 @@
       ],
       "performance_count": 3,
       "first_seen_at": "2026-12-13T18:28:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_4b644d6551": {
       "song_id": "song_4b644d6551",
@@ -38910,7 +39020,7 @@
       ],
       "performance_count": 11,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_4c7f2bd47b": {
       "song_id": "song_4c7f2bd47b",
@@ -39183,7 +39293,7 @@
       ],
       "performance_count": 4,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_4d11e1064a": {
       "song_id": "song_4d11e1064a",
@@ -39214,7 +39324,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T13:24:51Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_4d1c2b80ff": {
       "song_id": "song_4d1c2b80ff",
@@ -39351,7 +39461,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_4d40c693a5": {
       "song_id": "song_4d40c693a5",
@@ -39617,7 +39727,7 @@
       ],
       "performance_count": 45,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_4da657219c": {
       "song_id": "song_4da657219c",
@@ -39819,7 +39929,7 @@
       ],
       "performance_count": 23,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_4de04631c9": {
       "song_id": "song_4de04631c9",
@@ -39920,7 +40030,7 @@
       ],
       "performance_count": 2,
       "first_seen_at": "2026-12-14T05:33:30Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_4e112a379b": {
       "song_id": "song_4e112a379b",
@@ -40048,7 +40158,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_4e3e46f784": {
       "song_id": "song_4e3e46f784",
@@ -40980,7 +41090,7 @@
       ],
       "performance_count": 7,
       "first_seen_at": "2026-12-13T19:13:52Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_506d375e20": {
       "song_id": "song_506d375e20",
@@ -41057,7 +41167,7 @@
       ],
       "performance_count": 2,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_509346329a": {
       "song_id": "song_509346329a",
@@ -41242,7 +41352,7 @@
       ],
       "performance_count": 2,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_511a67e3ec": {
       "song_id": "song_511a67e3ec",
@@ -41492,7 +41602,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_51ad4f305a": {
       "song_id": "song_51ad4f305a",
@@ -41520,7 +41630,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_51c3c8ffc1": {
       "song_id": "song_51c3c8ffc1",
@@ -41779,7 +41889,7 @@
       ],
       "performance_count": 7,
       "first_seen_at": "2026-12-13T19:13:52Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_5208350b5f": {
       "song_id": "song_5208350b5f",
@@ -42353,7 +42463,7 @@
       ],
       "performance_count": 2,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_52fe56f5e5": {
       "song_id": "song_52fe56f5e5",
@@ -42929,7 +43039,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T05:33:30Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_53e886924a": {
       "song_id": "song_53e886924a",
@@ -43307,7 +43417,7 @@
       ],
       "performance_count": 14,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_54b0b80851": {
       "song_id": "song_54b0b80851",
@@ -43891,7 +44001,7 @@
       ],
       "performance_count": 4,
       "first_seen_at": "2026-12-14T05:33:30Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_5607d3621c": {
       "song_id": "song_5607d3621c",
@@ -43958,7 +44068,7 @@
       ],
       "performance_count": 5,
       "first_seen_at": "2026-12-13T19:13:52Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_561babb084": {
       "song_id": "song_561babb084",
@@ -44008,9 +44118,9 @@
         "アイドル(Idol)/YOASOBI",
         "我推的孩子 OP"
       ],
-      "performance_count": 118,
+      "performance_count": 120,
       "first_seen_at": "2026-12-13T14:34:54Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_56285f51ec": {
       "song_id": "song_56285f51ec",
@@ -44025,7 +44135,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_562ec4974a": {
       "song_id": "song_562ec4974a",
@@ -44088,7 +44198,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-13T14:50:16Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_5643806a2e": {
       "song_id": "song_5643806a2e",
@@ -44117,7 +44227,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_56680bf984": {
       "song_id": "song_56680bf984",
@@ -44138,7 +44248,7 @@
       ],
       "performance_count": 8,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_566baf6b29": {
       "song_id": "song_566baf6b29",
@@ -44292,7 +44402,7 @@
       ],
       "performance_count": 2,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_56971f5c81": {
       "song_id": "song_56971f5c81",
@@ -44388,7 +44498,7 @@
       ],
       "performance_count": 20,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_56b937b1b8": {
       "song_id": "song_56b937b1b8",
@@ -44551,7 +44661,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T05:33:30Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_56f2fe50ff": {
       "song_id": "song_56f2fe50ff",
@@ -44589,7 +44699,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_57001e50a9": {
       "song_id": "song_57001e50a9",
@@ -44803,7 +44913,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_575843e797": {
       "song_id": "song_575843e797",
@@ -44861,7 +44971,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_576c9652e0": {
       "song_id": "song_576c9652e0",
@@ -44875,7 +44985,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_576e9ed57e": {
       "song_id": "song_576e9ed57e",
@@ -45001,6 +45111,19 @@
       "performance_count": 1,
       "first_seen_at": "2026-12-14T13:24:51Z",
       "updated_at": "2026-12-14T13:24:51Z"
+    },
+    "song_57c6c6f1b4": {
+      "song_id": "song_57c6c6f1b4",
+      "canonical_key": "有心論||ずっと真夜中でいいのに原曲radwimps",
+      "title_canonical": "有心論",
+      "original_artist": "ずっと真夜中でいいのに。（原曲：RADWIMPS）",
+      "aliases": [
+        "有心論",
+        "ずっと真夜中でいいのに。(原曲:RADWIMPS)"
+      ],
+      "performance_count": 1,
+      "first_seen_at": "2026-12-19T07:30:28Z",
+      "updated_at": "2026-12-19T07:30:28Z"
     },
     "song_57c86663c1": {
       "song_id": "song_57c86663c1",
@@ -45420,7 +45543,7 @@
       ],
       "performance_count": 36,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_5892ca91b5": {
       "song_id": "song_5892ca91b5",
@@ -45504,7 +45627,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_58c42efc67": {
       "song_id": "song_58c42efc67",
@@ -46643,7 +46766,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T13:24:51Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_5b7a6d7454": {
       "song_id": "song_5b7a6d7454",
@@ -47325,7 +47448,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_5ce20b371e": {
       "song_id": "song_5ce20b371e",
@@ -47363,7 +47486,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_5cfb223abe": {
       "song_id": "song_5cfb223abe",
@@ -47566,7 +47689,7 @@
       ],
       "performance_count": 25,
       "first_seen_at": "2026-12-13T19:13:52Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_5d74c72860": {
       "song_id": "song_5d74c72860",
@@ -47598,7 +47721,7 @@
       ],
       "performance_count": 16,
       "first_seen_at": "2026-12-13T19:13:52Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_5d94df6300": {
       "song_id": "song_5d94df6300",
@@ -47976,7 +48099,7 @@
       ],
       "performance_count": 3,
       "first_seen_at": "2026-12-13T14:50:16Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_5e54cce457": {
       "song_id": "song_5e54cce457",
@@ -48233,7 +48356,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T05:33:30Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_5ee906380a": {
       "song_id": "song_5ee906380a",
@@ -48631,7 +48754,7 @@
       ],
       "performance_count": 3,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_5fe3385175": {
       "song_id": "song_5fe3385175",
@@ -48704,7 +48827,7 @@
       ],
       "performance_count": 17,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_5ffca808cb": {
       "song_id": "song_5ffca808cb",
@@ -48726,7 +48849,7 @@
         "スピッツ - ロビンソン",
         "草蜢"
       ],
-      "performance_count": 26,
+      "performance_count": 27,
       "first_seen_at": "2026-12-13T18:28:35Z",
       "updated_at": "2026-12-14T12:06:29Z"
     },
@@ -48884,7 +49007,7 @@
       ],
       "performance_count": 39,
       "first_seen_at": "2026-12-13T14:50:16Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_60ba7e9f13": {
       "song_id": "song_60ba7e9f13",
@@ -49910,7 +50033,7 @@
       ],
       "performance_count": 9,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_62b5594451": {
       "song_id": "song_62b5594451",
@@ -50081,7 +50204,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_630061120a": {
       "song_id": "song_630061120a",
@@ -50256,7 +50379,7 @@
       ],
       "performance_count": 10,
       "first_seen_at": "2026-12-13T19:13:52Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_6325733ee9": {
       "song_id": "song_6325733ee9",
@@ -50688,7 +50811,7 @@
       ],
       "performance_count": 2,
       "first_seen_at": "2026-12-14T05:33:30Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_63b8fb73c3": {
       "song_id": "song_63b8fb73c3",
@@ -50703,7 +50826,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_63c8d9371f": {
       "song_id": "song_63c8d9371f",
@@ -50722,7 +50845,7 @@
       ],
       "performance_count": 18,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_63e668986f": {
       "song_id": "song_63e668986f",
@@ -50974,7 +51097,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T05:33:30Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_645a346eec": {
       "song_id": "song_645a346eec",
@@ -51326,7 +51449,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-13T19:13:52Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_65171a91fc": {
       "song_id": "song_65171a91fc",
@@ -51345,7 +51468,7 @@
       ],
       "performance_count": 5,
       "first_seen_at": "2026-12-13T19:13:52Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_6517ddda10": {
       "song_id": "song_6517ddda10",
@@ -51750,7 +51873,7 @@
       ],
       "performance_count": 2,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_6605b4810c": {
       "song_id": "song_6605b4810c",
@@ -51786,7 +51909,7 @@
       ],
       "performance_count": 8,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_660b704a5a": {
       "song_id": "song_660b704a5a",
@@ -52231,7 +52354,7 @@
       ],
       "performance_count": 4,
       "first_seen_at": "2026-12-13T19:13:52Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_66e89bbc15": {
       "song_id": "song_66e89bbc15",
@@ -52398,7 +52521,7 @@
       ],
       "performance_count": 5,
       "first_seen_at": "2026-12-13T18:28:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_67247d290a": {
       "song_id": "song_67247d290a",
@@ -53270,7 +53393,7 @@
       ],
       "performance_count": 3,
       "first_seen_at": "2026-12-14T05:33:30Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_68bea94a91": {
       "song_id": "song_68bea94a91",
@@ -53394,7 +53517,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T13:24:51Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_68edf49e21": {
       "song_id": "song_68edf49e21",
@@ -53442,7 +53565,7 @@
       ],
       "performance_count": 4,
       "first_seen_at": "2026-12-13T18:28:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_6902205daa": {
       "song_id": "song_6902205daa",
@@ -53475,7 +53598,7 @@
       ],
       "performance_count": 6,
       "first_seen_at": "2026-12-14T05:33:30Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_6906d89dfb": {
       "song_id": "song_6906d89dfb",
@@ -53693,7 +53816,7 @@
       ],
       "performance_count": 11,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_69922eb54f": {
       "song_id": "song_69922eb54f",
@@ -53754,7 +53877,7 @@
       ],
       "performance_count": 2,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_69aaba50c9": {
       "song_id": "song_69aaba50c9",
@@ -54203,7 +54326,7 @@
       ],
       "performance_count": 3,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_6a8488b7b0": {
       "song_id": "song_6a8488b7b0",
@@ -54527,7 +54650,7 @@
       ],
       "performance_count": 10,
       "first_seen_at": "2026-12-13T14:50:16Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_6b33e7978c": {
       "song_id": "song_6b33e7978c",
@@ -54602,7 +54725,7 @@
         "鏡音リン・レン",
         "ギガP"
       ],
-      "performance_count": 11,
+      "performance_count": 12,
       "first_seen_at": "2026-12-13T19:13:52Z",
       "updated_at": "2026-12-14T12:06:29Z"
     },
@@ -54739,7 +54862,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_6b814d9338": {
       "song_id": "song_6b814d9338",
@@ -54866,7 +54989,7 @@
       ],
       "performance_count": 5,
       "first_seen_at": "2026-12-13T19:13:52Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_6bc6312467": {
       "song_id": "song_6bc6312467",
@@ -55096,7 +55219,7 @@
       ],
       "performance_count": 8,
       "first_seen_at": "2026-12-13T14:50:16Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_6c213073fa": {
       "song_id": "song_6c213073fa",
@@ -55160,7 +55283,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_6c4c854993": {
       "song_id": "song_6c4c854993",
@@ -55334,7 +55457,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_6cb1ca4449": {
       "song_id": "song_6cb1ca4449",
@@ -55504,7 +55627,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_6d1969efd3": {
       "song_id": "song_6d1969efd3",
@@ -55707,9 +55830,9 @@
         "アイリス・アウト",
         "IRIS OUT / 米津玄師(IRIS OUT / Yonezu Kenshi)"
       ],
-      "performance_count": 66,
+      "performance_count": 67,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_6d8309e6cb": {
       "song_id": "song_6d8309e6cb",
@@ -55847,7 +55970,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_6dbeb0d032": {
       "song_id": "song_6dbeb0d032",
@@ -55933,7 +56056,7 @@
       ],
       "performance_count": 3,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_6de8d41d69": {
       "song_id": "song_6de8d41d69",
@@ -56013,7 +56136,7 @@
         "航海王",
         "ONE PIECE"
       ],
-      "performance_count": 1,
+      "performance_count": 2,
       "first_seen_at": "2026-12-14T01:48:35Z",
       "updated_at": "2026-12-14T01:48:35Z"
     },
@@ -56167,7 +56290,7 @@
       ],
       "performance_count": 2,
       "first_seen_at": "2026-12-14T05:33:30Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_6ea02c6c38": {
       "song_id": "song_6ea02c6c38",
@@ -56497,7 +56620,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_6f50273864": {
       "song_id": "song_6f50273864",
@@ -56585,7 +56708,7 @@
       ],
       "performance_count": 13,
       "first_seen_at": "2026-12-14T05:33:30Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_6f7bcad833": {
       "song_id": "song_6f7bcad833",
@@ -56956,7 +57079,7 @@
         "墮天使",
         "Dadadada Angel"
       ],
-      "performance_count": 58,
+      "performance_count": 60,
       "first_seen_at": "2026-12-13T18:28:13Z",
       "updated_at": "2026-12-14T12:06:29Z"
     },
@@ -57361,7 +57484,7 @@
       ],
       "performance_count": 5,
       "first_seen_at": "2026-12-14T05:33:30Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_7097130725": {
       "song_id": "song_7097130725",
@@ -57447,7 +57570,7 @@
       ],
       "performance_count": 3,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_70a47bfeab": {
       "song_id": "song_70a47bfeab",
@@ -57500,7 +57623,7 @@
       ],
       "performance_count": 8,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_70b4fe4651": {
       "song_id": "song_70b4fe4651",
@@ -57532,7 +57655,7 @@
       ],
       "performance_count": 9,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_70bc258a67": {
       "song_id": "song_70bc258a67",
@@ -57676,7 +57799,7 @@
       ],
       "performance_count": 6,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_70ec3bba4c": {
       "song_id": "song_70ec3bba4c",
@@ -57716,7 +57839,7 @@
       ],
       "performance_count": 6,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_711688ee7e": {
       "song_id": "song_711688ee7e",
@@ -57812,7 +57935,7 @@
       ],
       "performance_count": 3,
       "first_seen_at": "2026-12-14T05:33:30Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_714cd8daad": {
       "song_id": "song_714cd8daad",
@@ -58272,7 +58395,7 @@
       ],
       "performance_count": 33,
       "first_seen_at": "2026-12-13T14:34:54Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_721f9b2850": {
       "song_id": "song_721f9b2850",
@@ -58364,7 +58487,7 @@
       ],
       "performance_count": 3,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_7263b89acc": {
       "song_id": "song_7263b89acc",
@@ -58462,7 +58585,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_7288deccf7": {
       "song_id": "song_7288deccf7",
@@ -58602,7 +58725,7 @@
       ],
       "performance_count": 6,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_72c3cc529d": {
       "song_id": "song_72c3cc529d",
@@ -58655,7 +58778,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T05:33:30Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_72f22d6ccc": {
       "song_id": "song_72f22d6ccc",
@@ -58880,7 +59003,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-13T19:13:52Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_7338fe6e8d": {
       "song_id": "song_7338fe6e8d",
@@ -58936,7 +59059,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_7358b9c33c": {
       "song_id": "song_7358b9c33c",
@@ -58997,7 +59120,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_7373eedc4f": {
       "song_id": "song_7373eedc4f",
@@ -59065,7 +59188,7 @@
       ],
       "performance_count": 34,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_7382447800": {
       "song_id": "song_7382447800",
@@ -59535,7 +59658,7 @@
       ],
       "performance_count": 6,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_74cc14b837": {
       "song_id": "song_74cc14b837",
@@ -59645,7 +59768,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_74f415ce6f": {
       "song_id": "song_74f415ce6f",
@@ -59734,7 +59857,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_750a79265d": {
       "song_id": "song_750a79265d",
@@ -59848,7 +59971,7 @@
       ],
       "performance_count": 22,
       "first_seen_at": "2026-12-13T19:13:52Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_753382d235": {
       "song_id": "song_753382d235",
@@ -59915,7 +60038,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_7581f258f9": {
       "song_id": "song_7581f258f9",
@@ -60100,7 +60223,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T05:33:30Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_75c9490da1": {
       "song_id": "song_75c9490da1",
@@ -60116,7 +60239,7 @@
       ],
       "performance_count": 7,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_75ccd93452": {
       "song_id": "song_75ccd93452",
@@ -61051,7 +61174,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T05:33:30Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_7785038979": {
       "song_id": "song_7785038979",
@@ -61139,7 +61262,7 @@
       ],
       "performance_count": 7,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_779bc037da": {
       "song_id": "song_779bc037da",
@@ -61336,7 +61459,7 @@
       ],
       "performance_count": 13,
       "first_seen_at": "2026-12-14T05:33:30Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_77e474681f": {
       "song_id": "song_77e474681f",
@@ -61582,7 +61705,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_7863738c4e": {
       "song_id": "song_7863738c4e",
@@ -61915,7 +62038,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T05:33:30Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_78f5373706": {
       "song_id": "song_78f5373706",
@@ -62418,7 +62541,7 @@
       ],
       "performance_count": 125,
       "first_seen_at": "2026-12-13T14:34:54Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_79ea29a8e7": {
       "song_id": "song_79ea29a8e7",
@@ -62497,7 +62620,7 @@
       ],
       "performance_count": 2,
       "first_seen_at": "2026-12-13T19:13:52Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_7a0f0f0f10": {
       "song_id": "song_7a0f0f0f10",
@@ -63804,7 +63927,7 @@
       ],
       "performance_count": 23,
       "first_seen_at": "2026-12-13T14:50:16Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_7d72364805": {
       "song_id": "song_7d72364805",
@@ -63818,7 +63941,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_7d73bb9dab": {
       "song_id": "song_7d73bb9dab",
@@ -64058,7 +64181,7 @@
       ],
       "performance_count": 47,
       "first_seen_at": "2026-12-13T14:50:16Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_7df8d38cb5": {
       "song_id": "song_7df8d38cb5",
@@ -64204,7 +64327,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_7e28c4f9c7": {
       "song_id": "song_7e28c4f9c7",
@@ -64465,7 +64588,7 @@
       ],
       "performance_count": 3,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_7e7666bf30": {
       "song_id": "song_7e7666bf30",
@@ -64678,7 +64801,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-13T19:13:52Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_7ee25673ba": {
       "song_id": "song_7ee25673ba",
@@ -64900,7 +65023,7 @@
       ],
       "performance_count": 9,
       "first_seen_at": "2026-12-13T19:13:52Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_7f34f43870": {
       "song_id": "song_7f34f43870",
@@ -65209,7 +65332,7 @@
       ],
       "performance_count": 2,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_7fc2f32a3b": {
       "song_id": "song_7fc2f32a3b",
@@ -65258,7 +65381,7 @@
       ],
       "performance_count": 4,
       "first_seen_at": "2026-12-14T05:33:30Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_7fc93d4d68": {
       "song_id": "song_7fc93d4d68",
@@ -65850,7 +65973,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_80ccd20b92": {
       "song_id": "song_80ccd20b92",
@@ -65939,7 +66062,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_80ddc89d0d": {
       "song_id": "song_80ddc89d0d",
@@ -65956,7 +66079,7 @@
       ],
       "performance_count": 4,
       "first_seen_at": "2026-12-13T18:28:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_80e7558aac": {
       "song_id": "song_80e7558aac",
@@ -66086,7 +66209,7 @@
       ],
       "performance_count": 3,
       "first_seen_at": "2026-12-14T05:33:30Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_811683a708": {
       "song_id": "song_811683a708",
@@ -66631,7 +66754,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T05:33:30Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_821e66b357": {
       "song_id": "song_821e66b357",
@@ -66931,7 +67054,7 @@
       ],
       "performance_count": 4,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_82c5322626": {
       "song_id": "song_82c5322626",
@@ -67058,6 +67181,18 @@
       "first_seen_at": "2026-12-13T18:28:35Z",
       "updated_at": "2026-12-14T12:06:29Z"
     },
+    "song_830cd24cbe": {
+      "song_id": "song_830cd24cbe",
+      "canonical_key": "夏のヒロイン河合奈保子||",
+      "title_canonical": "夏のヒロイン/河合奈保子",
+      "original_artist": null,
+      "aliases": [
+        "夏のヒロイン/河合奈保子"
+      ],
+      "performance_count": 1,
+      "first_seen_at": "2026-12-19T07:30:28Z",
+      "updated_at": "2026-12-19T07:30:28Z"
+    },
     "song_831179fd0c": {
       "song_id": "song_831179fd0c",
       "canonical_key": "秘密のドアから会いにきて||田村ゆかり",
@@ -67167,7 +67302,7 @@
       ],
       "performance_count": 4,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_8347f8b337": {
       "song_id": "song_8347f8b337",
@@ -67983,6 +68118,18 @@
       "first_seen_at": "2026-12-14T01:48:35Z",
       "updated_at": "2026-12-14T18:23:04Z"
     },
+    "song_84e24f5839": {
+      "song_id": "song_84e24f5839",
+      "canonical_key": "desire情熱中森明菜||",
+      "title_canonical": "DESIRE-情熱-/中森明菜",
+      "original_artist": null,
+      "aliases": [
+        "DESIRE-情熱-/中森明菜"
+      ],
+      "performance_count": 1,
+      "first_seen_at": "2026-12-19T07:30:28Z",
+      "updated_at": "2026-12-19T07:30:28Z"
+    },
     "song_84e29af042": {
       "song_id": "song_84e29af042",
       "canonical_key": "道標||",
@@ -67994,7 +68141,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_84e8be40b6": {
       "song_id": "song_84e8be40b6",
@@ -68010,7 +68157,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_84ebd7dcb2": {
       "song_id": "song_84ebd7dcb2",
@@ -68162,7 +68309,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_855b2014bb": {
       "song_id": "song_855b2014bb",
@@ -68197,7 +68344,7 @@
       ],
       "performance_count": 5,
       "first_seen_at": "2026-12-14T05:33:30Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_856d78efc4": {
       "song_id": "song_856d78efc4",
@@ -68291,6 +68438,19 @@
       "performance_count": 1,
       "first_seen_at": "2026-12-14T12:06:29Z",
       "updated_at": "2026-12-14T12:06:29Z"
+    },
+    "song_85adaac8df": {
+      "song_id": "song_85adaac8df",
+      "canonical_key": "空想フォレスト||じんfeatia",
+      "title_canonical": "空想フォレスト",
+      "original_artist": "じん feat. IA",
+      "aliases": [
+        "空想フォレスト",
+        "じん feat. IA"
+      ],
+      "performance_count": 1,
+      "first_seen_at": "2026-12-19T07:30:28Z",
+      "updated_at": "2026-12-19T07:30:28Z"
     },
     "song_85bd6b3dc6": {
       "song_id": "song_85bd6b3dc6",
@@ -68476,7 +68636,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-13T19:13:52Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_8609f0a1f5": {
       "song_id": "song_8609f0a1f5",
@@ -68505,7 +68665,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_860db8484a": {
       "song_id": "song_860db8484a",
@@ -68666,7 +68826,7 @@
       ],
       "performance_count": 7,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_86910e2527": {
       "song_id": "song_86910e2527",
@@ -68682,7 +68842,7 @@
       ],
       "performance_count": 2,
       "first_seen_at": "2026-12-13T19:13:52Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_869a7e4f59": {
       "song_id": "song_869a7e4f59",
@@ -68915,7 +69075,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-13T18:28:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_870ba1d6e2": {
       "song_id": "song_870ba1d6e2",
@@ -69109,7 +69269,7 @@
       ],
       "performance_count": 2,
       "first_seen_at": "2026-12-13T19:13:52Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_877874cfd2": {
       "song_id": "song_877874cfd2",
@@ -69438,7 +69598,7 @@
       ],
       "performance_count": 2,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_8805ffdee9": {
       "song_id": "song_8805ffdee9",
@@ -69693,7 +69853,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_886d911570": {
       "song_id": "song_886d911570",
@@ -70063,7 +70223,7 @@
       ],
       "performance_count": 4,
       "first_seen_at": "2026-12-13T19:13:52Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_8940284b13": {
       "song_id": "song_8940284b13",
@@ -70078,7 +70238,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T05:33:30Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_8952bfe6dc": {
       "song_id": "song_8952bfe6dc",
@@ -70324,7 +70484,7 @@
       ],
       "performance_count": 3,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_898bb5f6e7": {
       "song_id": "song_898bb5f6e7",
@@ -70615,7 +70775,7 @@
       ],
       "performance_count": 4,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_8a0c8dad1b": {
       "song_id": "song_8a0c8dad1b",
@@ -70821,7 +70981,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_8a8860c2f3": {
       "song_id": "song_8a8860c2f3",
@@ -70875,7 +71035,7 @@
       ],
       "performance_count": 6,
       "first_seen_at": "2026-12-13T19:13:52Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_8a9e146e0a": {
       "song_id": "song_8a9e146e0a",
@@ -70938,7 +71098,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_8aa8656932": {
       "song_id": "song_8aa8656932",
@@ -71226,7 +71386,7 @@
       ],
       "performance_count": 5,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_8b45af73e9": {
       "song_id": "song_8b45af73e9",
@@ -71345,7 +71505,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_8bb8619c7f": {
       "song_id": "song_8bb8619c7f",
@@ -71448,7 +71608,7 @@
       ],
       "performance_count": 7,
       "first_seen_at": "2026-12-13T18:28:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_8c199ca2c2": {
       "song_id": "song_8c199ca2c2",
@@ -71478,7 +71638,7 @@
       ],
       "performance_count": 58,
       "first_seen_at": "2026-12-13T18:28:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_8c1d72a8bc": {
       "song_id": "song_8c1d72a8bc",
@@ -71589,7 +71749,7 @@
         "Zutto Issho",
         "ずうっといっしょ! / キタニタツヤ"
       ],
-      "performance_count": 15,
+      "performance_count": 16,
       "first_seen_at": "2026-12-13T14:50:16Z",
       "updated_at": "2026-12-14T05:33:30Z"
     },
@@ -71718,7 +71878,7 @@
       ],
       "performance_count": 2,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_8c86a0abaf": {
       "song_id": "song_8c86a0abaf",
@@ -71896,7 +72056,7 @@
       ],
       "performance_count": 2,
       "first_seen_at": "2026-12-13T18:28:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_8cd481fefe": {
       "song_id": "song_8cd481fefe",
@@ -71915,6 +72075,18 @@
       "performance_count": 2,
       "first_seen_at": "2026-12-14T12:06:29Z",
       "updated_at": "2026-12-14T12:06:29Z"
+    },
+    "song_8cd61ead29": {
+      "song_id": "song_8cd61ead29",
+      "canonical_key": "プレイバックpart2山口百恵||",
+      "title_canonical": "プレイバックpart2/山口百恵",
+      "original_artist": null,
+      "aliases": [
+        "プレイバックpart2/山口百恵"
+      ],
+      "performance_count": 1,
+      "first_seen_at": "2026-12-19T07:30:28Z",
+      "updated_at": "2026-12-19T07:30:28Z"
     },
     "song_8cf0183da1": {
       "song_id": "song_8cf0183da1",
@@ -72032,7 +72204,7 @@
         "閃閃發亮",
         "きらきら"
       ],
-      "performance_count": 56,
+      "performance_count": 57,
       "first_seen_at": "2026-12-13T19:13:52Z",
       "updated_at": "2026-12-14T12:06:29Z"
     },
@@ -72193,7 +72365,7 @@
       ],
       "performance_count": 7,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_8d4776c923": {
       "song_id": "song_8d4776c923",
@@ -72222,7 +72394,7 @@
       ],
       "performance_count": 2,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_8d6b937ebe": {
       "song_id": "song_8d6b937ebe",
@@ -72290,7 +72462,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T05:33:30Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_8d8b0d907e": {
       "song_id": "song_8d8b0d907e",
@@ -72386,7 +72558,19 @@
       ],
       "performance_count": 8,
       "first_seen_at": "2026-12-14T05:33:30Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
+    },
+    "song_8dd45c1f55": {
+      "song_id": "song_8dd45c1f55",
+      "canonical_key": "赤いスイートピー松田聖子||",
+      "title_canonical": "赤いスイートピー/松田聖子",
+      "original_artist": null,
+      "aliases": [
+        "赤いスイートピー/松田聖子"
+      ],
+      "performance_count": 1,
+      "first_seen_at": "2026-12-19T07:30:28Z",
+      "updated_at": "2026-12-19T07:30:28Z"
     },
     "song_8df9e9b444": {
       "song_id": "song_8df9e9b444",
@@ -72401,7 +72585,7 @@
       ],
       "performance_count": 2,
       "first_seen_at": "2026-12-14T05:33:30Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_8e056662ae": {
       "song_id": "song_8e056662ae",
@@ -72416,7 +72600,7 @@
       ],
       "performance_count": 5,
       "first_seen_at": "2026-12-13T19:13:52Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_8e0c01e3d0": {
       "song_id": "song_8e0c01e3d0",
@@ -72830,7 +73014,7 @@
       ],
       "performance_count": 5,
       "first_seen_at": "2026-12-13T18:28:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_8f2b1ff3e9": {
       "song_id": "song_8f2b1ff3e9",
@@ -73019,7 +73203,7 @@
       ],
       "performance_count": 5,
       "first_seen_at": "2026-12-13T19:13:52Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_8f8c88ba13": {
       "song_id": "song_8f8c88ba13",
@@ -73647,6 +73831,18 @@
       "first_seen_at": "2026-12-14T12:06:29Z",
       "updated_at": "2026-12-14T12:06:29Z"
     },
+    "song_90e707052b": {
+      "song_id": "song_90e707052b",
+      "canonical_key": "飾りじゃないのよ涙は中森明菜||",
+      "title_canonical": "飾りじゃないのよ涙は/中森明菜",
+      "original_artist": null,
+      "aliases": [
+        "飾りじゃないのよ涙は/中森明菜"
+      ],
+      "performance_count": 1,
+      "first_seen_at": "2026-12-19T07:30:28Z",
+      "updated_at": "2026-12-19T07:30:28Z"
+    },
     "song_90e86b4610": {
       "song_id": "song_90e86b4610",
       "canonical_key": "息もできない||zard",
@@ -73828,7 +74024,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-13T19:13:52Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_914fcfc75f": {
       "song_id": "song_914fcfc75f",
@@ -74333,7 +74529,7 @@
       ],
       "performance_count": 11,
       "first_seen_at": "2026-12-13T14:50:16Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_9262b36ed8": {
       "song_id": "song_9262b36ed8",
@@ -74492,7 +74688,7 @@
       ],
       "performance_count": 7,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_92cf4fc770": {
       "song_id": "song_92cf4fc770",
@@ -74653,7 +74849,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_933c7ff4e0": {
       "song_id": "song_933c7ff4e0",
@@ -74717,7 +74913,7 @@
       ],
       "performance_count": 8,
       "first_seen_at": "2026-12-13T18:28:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_9364901b3c": {
       "song_id": "song_9364901b3c",
@@ -75120,7 +75316,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_945757fbe6": {
       "song_id": "song_945757fbe6",
@@ -75331,7 +75527,7 @@
       ],
       "performance_count": 7,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_94f7fd6380": {
       "song_id": "song_94f7fd6380",
@@ -75562,7 +75758,7 @@
       ],
       "performance_count": 3,
       "first_seen_at": "2026-12-13T18:28:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_954eceed43": {
       "song_id": "song_954eceed43",
@@ -75768,7 +75964,7 @@
       ],
       "performance_count": 3,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_95a73e4b93": {
       "song_id": "song_95a73e4b93",
@@ -75850,7 +76046,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_95da6125db": {
       "song_id": "song_95da6125db",
@@ -76084,7 +76280,7 @@
       ],
       "performance_count": 4,
       "first_seen_at": "2026-12-14T05:33:30Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_9644b8b88c": {
       "song_id": "song_9644b8b88c",
@@ -76103,7 +76299,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T05:33:30Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_9645eff9d4": {
       "song_id": "song_9645eff9d4",
@@ -76304,7 +76500,7 @@
       ],
       "performance_count": 6,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_967f23efed": {
       "song_id": "song_967f23efed",
@@ -76342,7 +76538,7 @@
       ],
       "performance_count": 5,
       "first_seen_at": "2026-12-13T14:34:54Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_96946e6845": {
       "song_id": "song_96946e6845",
@@ -76374,7 +76570,7 @@
       ],
       "performance_count": 21,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_96a51fd5b9": {
       "song_id": "song_96a51fd5b9",
@@ -76464,7 +76660,7 @@
       ],
       "performance_count": 2,
       "first_seen_at": "2026-12-14T05:33:30Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_96ccf67510": {
       "song_id": "song_96ccf67510",
@@ -76534,7 +76730,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_96ffafcf46": {
       "song_id": "song_96ffafcf46",
@@ -76821,7 +77017,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_978e2152cf": {
       "song_id": "song_978e2152cf",
@@ -77057,7 +77253,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-13T19:13:52Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_97dbe23109": {
       "song_id": "song_97dbe23109",
@@ -77355,7 +77551,7 @@
       ],
       "performance_count": 3,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_989f4ad18d": {
       "song_id": "song_989f4ad18d",
@@ -77445,7 +77641,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-13T14:50:16Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_98db6eeba1": {
       "song_id": "song_98db6eeba1",
@@ -77459,7 +77655,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T05:33:30Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_98e97da964": {
       "song_id": "song_98e97da964",
@@ -77510,9 +77706,9 @@
         "ビビデバ / BIBBIDIBA - 星街すいせい",
         "ビビデバ [BIBBIDIBA] / Hoshimachi Suisei"
       ],
-      "performance_count": 97,
+      "performance_count": 99,
       "first_seen_at": "2026-12-13T14:34:54Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_98f5c1913f": {
       "song_id": "song_98f5c1913f",
@@ -77588,6 +77784,18 @@
       "performance_count": 3,
       "first_seen_at": "2026-12-13T18:28:35Z",
       "updated_at": "2026-12-14T12:06:29Z"
+    },
+    "song_9935548d65": {
+      "song_id": "song_9935548d65",
+      "canonical_key": "けんかをやめて河合奈保子||",
+      "title_canonical": "けんかをやめて/河合奈保子",
+      "original_artist": null,
+      "aliases": [
+        "けんかをやめて/河合奈保子"
+      ],
+      "performance_count": 1,
+      "first_seen_at": "2026-12-19T07:30:28Z",
+      "updated_at": "2026-12-19T07:30:28Z"
     },
     "song_99363f05e3": {
       "song_id": "song_99363f05e3",
@@ -77752,7 +77960,7 @@
       ],
       "performance_count": 4,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_996cc6c155": {
       "song_id": "song_996cc6c155",
@@ -77767,7 +77975,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T05:33:30Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_996d7d4d07": {
       "song_id": "song_996d7d4d07",
@@ -77858,7 +78066,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_99c254935b": {
       "song_id": "song_99c254935b",
@@ -78011,7 +78219,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_9a0c31d123": {
       "song_id": "song_9a0c31d123",
@@ -78772,7 +78980,7 @@
       ],
       "performance_count": 12,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_9bb372e9b1": {
       "song_id": "song_9bb372e9b1",
@@ -79113,7 +79321,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T05:33:30Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_9c497cdff2": {
       "song_id": "song_9c497cdff2",
@@ -79323,7 +79531,7 @@
       ],
       "performance_count": 7,
       "first_seen_at": "2026-12-13T19:13:52Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_9cb609174d": {
       "song_id": "song_9cb609174d",
@@ -79424,7 +79632,7 @@
       ],
       "performance_count": 16,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_9d04555368": {
       "song_id": "song_9d04555368",
@@ -79439,7 +79647,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T05:33:30Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_9d0cb8b328": {
       "song_id": "song_9d0cb8b328",
@@ -79752,7 +79960,7 @@
       ],
       "performance_count": 4,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_9d7413f557": {
       "song_id": "song_9d7413f557",
@@ -80363,7 +80571,7 @@
       ],
       "performance_count": 6,
       "first_seen_at": "2026-12-14T05:33:30Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_9ecf4fc255": {
       "song_id": "song_9ecf4fc255",
@@ -80482,7 +80690,7 @@
       ],
       "performance_count": 17,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_9efd6b47d4": {
       "song_id": "song_9efd6b47d4",
@@ -80563,7 +80771,7 @@
       ],
       "performance_count": 11,
       "first_seen_at": "2026-12-13T19:13:52Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_9f4d7df44d": {
       "song_id": "song_9f4d7df44d",
@@ -81015,7 +81223,7 @@
       ],
       "performance_count": 17,
       "first_seen_at": "2026-12-13T14:50:16Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_a037f7d4d6": {
       "song_id": "song_a037f7d4d6",
@@ -81058,7 +81266,7 @@
       ],
       "performance_count": 36,
       "first_seen_at": "2026-12-13T14:34:54Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_a0458c94cb": {
       "song_id": "song_a0458c94cb",
@@ -81110,7 +81318,7 @@
         "All Alone With You",
         "PSYCHO-PASS心靈判官片尾曲"
       ],
-      "performance_count": 50,
+      "performance_count": 52,
       "first_seen_at": "2026-12-13T18:28:13Z",
       "updated_at": "2026-12-14T13:24:51Z"
     },
@@ -81127,7 +81335,7 @@
       ],
       "performance_count": 2,
       "first_seen_at": "2026-12-13T14:50:16Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_a054e19ef0": {
       "song_id": "song_a054e19ef0",
@@ -81548,7 +81756,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T05:33:30Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_a142ef2163": {
       "song_id": "song_a142ef2163",
@@ -81570,7 +81778,7 @@
       ],
       "performance_count": 35,
       "first_seen_at": "2026-12-13T18:28:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_a1467661ff": {
       "song_id": "song_a1467661ff",
@@ -81617,7 +81825,7 @@
       ],
       "performance_count": 3,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_a15b1278d2": {
       "song_id": "song_a15b1278d2",
@@ -81681,7 +81889,7 @@
       ],
       "performance_count": 28,
       "first_seen_at": "2026-12-13T19:13:52Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_a179123606": {
       "song_id": "song_a179123606",
@@ -81824,7 +82032,7 @@
       ],
       "performance_count": 8,
       "first_seen_at": "2026-12-14T05:33:30Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_a1b0ad0411": {
       "song_id": "song_a1b0ad0411",
@@ -82117,7 +82325,7 @@
       ],
       "performance_count": 63,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_a23b66c956": {
       "song_id": "song_a23b66c956",
@@ -82236,7 +82444,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_a26f8a8fcf": {
       "song_id": "song_a26f8a8fcf",
@@ -82291,7 +82499,7 @@
       ],
       "performance_count": 3,
       "first_seen_at": "2026-12-13T19:13:52Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_a2726cb51e": {
       "song_id": "song_a2726cb51e",
@@ -82507,7 +82715,7 @@
         "Magic Kaito 1412",
         "神偷怪盜OP"
       ],
-      "performance_count": 24,
+      "performance_count": 25,
       "first_seen_at": "2026-12-13T18:28:35Z",
       "updated_at": "2026-12-14T12:06:29Z"
     },
@@ -82936,7 +83144,7 @@
       ],
       "performance_count": 169,
       "first_seen_at": "2026-12-13T14:34:54Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_a3c3f3d2f1": {
       "song_id": "song_a3c3f3d2f1",
@@ -82957,7 +83165,7 @@
       ],
       "performance_count": 23,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_a3cbf04d4f": {
       "song_id": "song_a3cbf04d4f",
@@ -83255,7 +83463,7 @@
       ],
       "performance_count": 2,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_a454da241e": {
       "song_id": "song_a454da241e",
@@ -83284,7 +83492,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_a4719cb581": {
       "song_id": "song_a4719cb581",
@@ -83300,7 +83508,7 @@
       ],
       "performance_count": 6,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_a47aaf4c29": {
       "song_id": "song_a47aaf4c29",
@@ -83334,7 +83542,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_a47d1b70c6": {
       "song_id": "song_a47d1b70c6",
@@ -83745,7 +83953,7 @@
       ],
       "performance_count": 4,
       "first_seen_at": "2026-12-14T05:33:30Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_a55f43588d": {
       "song_id": "song_a55f43588d",
@@ -83877,7 +84085,7 @@
       ],
       "performance_count": 31,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_a58ef6fa31": {
       "song_id": "song_a58ef6fa31",
@@ -83895,7 +84103,7 @@
       ],
       "performance_count": 2,
       "first_seen_at": "2026-12-13T14:50:16Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_a591f15f8d": {
       "song_id": "song_a591f15f8d",
@@ -83930,7 +84138,7 @@
       ],
       "performance_count": 2,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_a5b47a1a2a": {
       "song_id": "song_a5b47a1a2a",
@@ -84077,7 +84285,7 @@
       ],
       "performance_count": 2,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_a601e84c5e": {
       "song_id": "song_a601e84c5e",
@@ -84408,7 +84616,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_a6a07576de": {
       "song_id": "song_a6a07576de",
@@ -84519,7 +84727,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T05:33:30Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_a6daf986f4": {
       "song_id": "song_a6daf986f4",
@@ -84994,7 +85202,7 @@
       ],
       "performance_count": 6,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_a7cb38d72d": {
       "song_id": "song_a7cb38d72d",
@@ -85169,7 +85377,7 @@
       ],
       "performance_count": 2,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_a821145ea8": {
       "song_id": "song_a821145ea8",
@@ -85436,7 +85644,7 @@
       ],
       "performance_count": 10,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_a873668091": {
       "song_id": "song_a873668091",
@@ -85499,7 +85707,7 @@
       ],
       "performance_count": 25,
       "first_seen_at": "2026-12-13T14:50:16Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_a877647fdc": {
       "song_id": "song_a877647fdc",
@@ -85596,7 +85804,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_a8c7de22dd": {
       "song_id": "song_a8c7de22dd",
@@ -85657,7 +85865,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_a8f0290705": {
       "song_id": "song_a8f0290705",
@@ -85745,7 +85953,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_a9017236ee": {
       "song_id": "song_a9017236ee",
@@ -85759,7 +85967,7 @@
       ],
       "performance_count": 2,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_a9042baf52": {
       "song_id": "song_a9042baf52",
@@ -86171,7 +86379,7 @@
         "糖果歌曲與苦澀步驟",
         "血界戰線 ED1"
       ],
-      "performance_count": 150,
+      "performance_count": 151,
       "first_seen_at": "2026-12-13T14:34:54Z",
       "updated_at": "2026-12-14T13:24:51Z"
     },
@@ -86278,7 +86486,7 @@
       ],
       "performance_count": 9,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_a9aa6d8a72": {
       "song_id": "song_a9aa6d8a72",
@@ -86420,7 +86628,7 @@
       ],
       "performance_count": 4,
       "first_seen_at": "2026-12-13T19:13:52Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_aa17565bb8": {
       "song_id": "song_aa17565bb8",
@@ -86502,7 +86710,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_aa4f2188f7": {
       "song_id": "song_aa4f2188f7",
@@ -86517,7 +86725,7 @@
       ],
       "performance_count": 5,
       "first_seen_at": "2026-12-13T18:28:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_aa60535a44": {
       "song_id": "song_aa60535a44",
@@ -86532,7 +86740,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_aa69d0fa0f": {
       "song_id": "song_aa69d0fa0f",
@@ -87177,7 +87385,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_abaf746844": {
       "song_id": "song_abaf746844",
@@ -87440,7 +87648,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_ac003d50ff": {
       "song_id": "song_ac003d50ff",
@@ -87475,7 +87683,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_ac0f4dea3a": {
       "song_id": "song_ac0f4dea3a",
@@ -88225,7 +88433,7 @@
       ],
       "performance_count": 9,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_ad2b1f00f9": {
       "song_id": "song_ad2b1f00f9",
@@ -88415,7 +88623,7 @@
       ],
       "performance_count": 6,
       "first_seen_at": "2026-12-13T18:28:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_ad967fccad": {
       "song_id": "song_ad967fccad",
@@ -88836,7 +89044,7 @@
       ],
       "performance_count": 2,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_ae893f2439": {
       "song_id": "song_ae893f2439",
@@ -88955,7 +89163,7 @@
         "Innocence 冤罪律師",
         "白日 - King Gnu"
       ],
-      "performance_count": 69,
+      "performance_count": 70,
       "first_seen_at": "2026-12-13T14:50:16Z",
       "updated_at": "2026-12-14T12:06:29Z"
     },
@@ -89035,7 +89243,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_af30656284": {
       "song_id": "song_af30656284",
@@ -89413,7 +89621,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_aff223870c": {
       "song_id": "song_aff223870c",
@@ -89480,7 +89688,7 @@
       ],
       "performance_count": 12,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_b01522012a": {
       "song_id": "song_b01522012a",
@@ -89502,7 +89710,7 @@
       ],
       "performance_count": 14,
       "first_seen_at": "2026-12-13T19:13:52Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_b02018175e": {
       "song_id": "song_b02018175e",
@@ -89713,7 +89921,7 @@
       ],
       "performance_count": 2,
       "first_seen_at": "2026-12-14T05:33:30Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_b06a6a3682": {
       "song_id": "song_b06a6a3682",
@@ -89903,7 +90111,7 @@
       ],
       "performance_count": 2,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_b09d7a5c99": {
       "song_id": "song_b09d7a5c99",
@@ -89937,7 +90145,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T05:33:30Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_b0a89f6721": {
       "song_id": "song_b0a89f6721",
@@ -90149,7 +90357,7 @@
       ],
       "performance_count": 2,
       "first_seen_at": "2026-12-14T05:33:30Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_b14de443b9": {
       "song_id": "song_b14de443b9",
@@ -90212,7 +90420,7 @@
       ],
       "performance_count": 4,
       "first_seen_at": "2026-12-13T19:13:52Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_b169964a2a": {
       "song_id": "song_b169964a2a",
@@ -90343,7 +90551,7 @@
       ],
       "performance_count": 5,
       "first_seen_at": "2026-12-14T05:33:30Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_b1b0ef1d06": {
       "song_id": "song_b1b0ef1d06",
@@ -90677,7 +90885,7 @@
       ],
       "performance_count": 2,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_b2619c4fef": {
       "song_id": "song_b2619c4fef",
@@ -90811,7 +91019,7 @@
       ],
       "performance_count": 2,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_b28a3e63f2": {
       "song_id": "song_b28a3e63f2",
@@ -90943,7 +91151,7 @@
       ],
       "performance_count": 2,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_b2cedbfff5": {
       "song_id": "song_b2cedbfff5",
@@ -91228,7 +91436,7 @@
       ],
       "performance_count": 2,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_b34bd69347": {
       "song_id": "song_b34bd69347",
@@ -91245,7 +91453,7 @@
       ],
       "performance_count": 4,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_b352332038": {
       "song_id": "song_b352332038",
@@ -91275,7 +91483,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_b36eea6275": {
       "song_id": "song_b36eea6275",
@@ -91581,7 +91789,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_b41da843c8": {
       "song_id": "song_b41da843c8",
@@ -91856,7 +92064,7 @@
       ],
       "performance_count": 64,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_b487a211cd": {
       "song_id": "song_b487a211cd",
@@ -92126,7 +92334,7 @@
       ],
       "performance_count": 2,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_b514e64e9c": {
       "song_id": "song_b514e64e9c",
@@ -92242,7 +92450,7 @@
       ],
       "performance_count": 6,
       "first_seen_at": "2026-12-13T19:13:52Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_b54ad22e0e": {
       "song_id": "song_b54ad22e0e",
@@ -92890,7 +93098,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-13T14:34:54Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_b649e4c2bd": {
       "song_id": "song_b649e4c2bd",
@@ -92973,7 +93181,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T05:33:30Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_b66430def1": {
       "song_id": "song_b66430def1",
@@ -92991,7 +93199,7 @@
       ],
       "performance_count": 7,
       "first_seen_at": "2026-12-14T05:33:30Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_b6678b0567": {
       "song_id": "song_b6678b0567",
@@ -93058,7 +93266,7 @@
       ],
       "performance_count": 35,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_b67fcc09aa": {
       "song_id": "song_b67fcc09aa",
@@ -93285,7 +93493,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_b6ef176af9": {
       "song_id": "song_b6ef176af9",
@@ -93309,7 +93517,7 @@
       ],
       "performance_count": 35,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_b6f393eb00": {
       "song_id": "song_b6f393eb00",
@@ -93611,7 +93819,7 @@
       ],
       "performance_count": 5,
       "first_seen_at": "2026-12-14T05:33:30Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_b7838757b4": {
       "song_id": "song_b7838757b4",
@@ -93930,7 +94138,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T05:33:30Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_b8314409d2": {
       "song_id": "song_b8314409d2",
@@ -94036,7 +94244,7 @@
       ],
       "performance_count": 10,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_b84bca372b": {
       "song_id": "song_b84bca372b",
@@ -94102,7 +94310,7 @@
       ],
       "performance_count": 2,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_b861eddf0d": {
       "song_id": "song_b861eddf0d",
@@ -94197,7 +94405,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_b8892c9c69": {
       "song_id": "song_b8892c9c69",
@@ -94250,7 +94458,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_b8a6ba38fd": {
       "song_id": "song_b8a6ba38fd",
@@ -94320,7 +94528,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-13T19:13:52Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_b8d1bac5b9": {
       "song_id": "song_b8d1bac5b9",
@@ -94391,7 +94599,7 @@
       ],
       "performance_count": 2,
       "first_seen_at": "2026-12-14T05:33:30Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_b8de08465d": {
       "song_id": "song_b8de08465d",
@@ -94426,7 +94634,7 @@
       ],
       "performance_count": 8,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_b908789b26": {
       "song_id": "song_b908789b26",
@@ -94620,7 +94828,7 @@
         "千石撫子 (花澤香菜) - 恋愛サーキュレーション",
         "恋愛サーキュレーション - 花澤 香菜"
       ],
-      "performance_count": 30,
+      "performance_count": 32,
       "first_seen_at": "2026-12-13T18:28:13Z",
       "updated_at": "2026-12-14T13:24:51Z"
     },
@@ -94888,7 +95096,7 @@
       ],
       "performance_count": 4,
       "first_seen_at": "2026-12-14T05:33:30Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_b9b1d4ee3a": {
       "song_id": "song_b9b1d4ee3a",
@@ -95588,7 +95796,7 @@
       ],
       "performance_count": 15,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_bb01bee3ed": {
       "song_id": "song_bb01bee3ed",
@@ -95748,7 +95956,7 @@
       ],
       "performance_count": 6,
       "first_seen_at": "2026-12-13T18:28:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_bb441fe076": {
       "song_id": "song_bb441fe076",
@@ -95836,7 +96044,7 @@
       ],
       "performance_count": 20,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_bb650c2037": {
       "song_id": "song_bb650c2037",
@@ -96334,7 +96542,7 @@
       ],
       "performance_count": 4,
       "first_seen_at": "2026-12-13T19:13:52Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_bc41bc8849": {
       "song_id": "song_bc41bc8849",
@@ -96583,7 +96791,7 @@
       ],
       "performance_count": 2,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_bcc4b4a921": {
       "song_id": "song_bcc4b4a921",
@@ -96655,7 +96863,7 @@
       ],
       "performance_count": 64,
       "first_seen_at": "2026-12-13T14:50:16Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_bcdd65620a": {
       "song_id": "song_bcdd65620a",
@@ -96673,7 +96881,7 @@
       ],
       "performance_count": 5,
       "first_seen_at": "2026-12-13T19:13:52Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_bced51085e": {
       "song_id": "song_bced51085e",
@@ -96980,7 +97188,7 @@
         "1.酔いどれ知らず",
         "酔いどれ知らず / Kanaria【GUMI】"
       ],
-      "performance_count": 54,
+      "performance_count": 56,
       "first_seen_at": "2026-12-13T18:28:13Z",
       "updated_at": "2026-12-14T12:06:29Z"
     },
@@ -97015,7 +97223,7 @@
       ],
       "performance_count": 6,
       "first_seen_at": "2026-12-14T05:33:30Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_bdb13e3b25": {
       "song_id": "song_bdb13e3b25",
@@ -97092,7 +97300,7 @@
         "UNDEAD - YOASOBI (2024)",
         "Ayase"
       ],
-      "performance_count": 36,
+      "performance_count": 37,
       "first_seen_at": "2026-12-13T14:34:54Z",
       "updated_at": "2026-12-14T05:33:30Z"
     },
@@ -97151,7 +97359,7 @@
       ],
       "performance_count": 5,
       "first_seen_at": "2026-12-14T05:33:30Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_bdc717aaf2": {
       "song_id": "song_bdc717aaf2",
@@ -97167,7 +97375,7 @@
       ],
       "performance_count": 2,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_bdcb347542": {
       "song_id": "song_bdcb347542",
@@ -97182,7 +97390,7 @@
       ],
       "performance_count": 2,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_bdce431cb9": {
       "song_id": "song_bdce431cb9",
@@ -97254,7 +97462,7 @@
       ],
       "performance_count": 3,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_bdf8925564": {
       "song_id": "song_bdf8925564",
@@ -97664,7 +97872,7 @@
       ],
       "performance_count": 28,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_be9132c6fa": {
       "song_id": "song_be9132c6fa",
@@ -97710,7 +97918,7 @@
       ],
       "performance_count": 189,
       "first_seen_at": "2026-12-13T14:50:16Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_be996bac3b": {
       "song_id": "song_be996bac3b",
@@ -97914,7 +98122,7 @@
         "目隱都市的演繹者",
         "Kagerou Project"
       ],
-      "performance_count": 5,
+      "performance_count": 6,
       "first_seen_at": "2026-12-13T18:28:13Z",
       "updated_at": "2026-12-14T12:06:29Z"
     },
@@ -97943,7 +98151,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_bef89f8baf": {
       "song_id": "song_bef89f8baf",
@@ -98414,7 +98622,7 @@
       ],
       "performance_count": 2,
       "first_seen_at": "2026-12-13T19:13:52Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_bfdaf98ac9": {
       "song_id": "song_bfdaf98ac9",
@@ -98486,7 +98694,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_bff1945627": {
       "song_id": "song_bff1945627",
@@ -98809,7 +99017,7 @@
       ],
       "performance_count": 3,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_c07a9c6f06": {
       "song_id": "song_c07a9c6f06",
@@ -98945,6 +99153,18 @@
       "performance_count": 1,
       "first_seen_at": "2026-12-14T01:48:35Z",
       "updated_at": "2026-12-14T01:48:35Z"
+    },
+    "song_c0e4651a81": {
+      "song_id": "song_c0e4651a81",
+      "canonical_key": "スマイルフォーミー河合奈保子||",
+      "title_canonical": "スマイル・フォー・ミー/河合奈保子",
+      "original_artist": null,
+      "aliases": [
+        "スマイル・フォー・ミー/河合奈保子"
+      ],
+      "performance_count": 1,
+      "first_seen_at": "2026-12-19T07:30:28Z",
+      "updated_at": "2026-12-19T07:30:28Z"
     },
     "song_c0edd73a43": {
       "song_id": "song_c0edd73a43",
@@ -99215,7 +99435,7 @@
       ],
       "performance_count": 8,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_c13a75ff9a": {
       "song_id": "song_c13a75ff9a",
@@ -99942,7 +100162,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T05:33:30Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_c2e571f13a": {
       "song_id": "song_c2e571f13a",
@@ -100005,7 +100225,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T13:24:51Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_c30bf8d4c0": {
       "song_id": "song_c30bf8d4c0",
@@ -100416,7 +100636,7 @@
       ],
       "performance_count": 4,
       "first_seen_at": "2026-12-14T05:33:30Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_c3fce88dd7": {
       "song_id": "song_c3fce88dd7",
@@ -100499,7 +100719,7 @@
       ],
       "performance_count": 2,
       "first_seen_at": "2026-12-13T19:13:52Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_c41100a12b": {
       "song_id": "song_c41100a12b",
@@ -100537,7 +100757,7 @@
       ],
       "performance_count": 11,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_c4174d88ed": {
       "song_id": "song_c4174d88ed",
@@ -100802,7 +101022,7 @@
       ],
       "performance_count": 4,
       "first_seen_at": "2026-12-13T19:13:52Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_c4991536c8": {
       "song_id": "song_c4991536c8",
@@ -100929,6 +101149,18 @@
       "performance_count": 1,
       "first_seen_at": "2026-12-14T05:33:30Z",
       "updated_at": "2026-12-14T05:33:30Z"
+    },
+    "song_c4f6aa5761": {
+      "song_id": "song_c4f6aa5761",
+      "canonical_key": "青い珊瑚礁松田聖子||",
+      "title_canonical": "青い珊瑚礁/松田聖子",
+      "original_artist": null,
+      "aliases": [
+        "青い珊瑚礁/松田聖子"
+      ],
+      "performance_count": 1,
+      "first_seen_at": "2026-12-19T07:30:28Z",
+      "updated_at": "2026-12-19T07:30:28Z"
     },
     "song_c5046e63eb": {
       "song_id": "song_c5046e63eb",
@@ -101253,7 +101485,7 @@
       ],
       "performance_count": 2,
       "first_seen_at": "2026-12-14T13:24:51Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_c5dcd9d5f6": {
       "song_id": "song_c5dcd9d5f6",
@@ -101338,7 +101570,7 @@
       ],
       "performance_count": 6,
       "first_seen_at": "2026-12-13T19:13:52Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_c5fc1f8995": {
       "song_id": "song_c5fc1f8995",
@@ -101412,7 +101644,7 @@
       ],
       "performance_count": 10,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_c6183901ce": {
       "song_id": "song_c6183901ce",
@@ -101489,7 +101721,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-13T19:13:52Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_c64bcf994f": {
       "song_id": "song_c64bcf994f",
@@ -101550,7 +101782,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_c65dc6989b": {
       "song_id": "song_c65dc6989b",
@@ -101654,7 +101886,7 @@
       ],
       "performance_count": 99,
       "first_seen_at": "2026-12-13T14:50:16Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_c68b1108b1": {
       "song_id": "song_c68b1108b1",
@@ -101772,7 +102004,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T05:33:30Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_c6bee835be": {
       "song_id": "song_c6bee835be",
@@ -101932,7 +102164,7 @@
       ],
       "performance_count": 42,
       "first_seen_at": "2026-12-13T14:50:16Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_c6fbfe98e4": {
       "song_id": "song_c6fbfe98e4",
@@ -102272,7 +102504,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_c7cf4096aa": {
       "song_id": "song_c7cf4096aa",
@@ -102367,7 +102599,7 @@
       ],
       "performance_count": 16,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_c80976f0e6": {
       "song_id": "song_c80976f0e6",
@@ -102545,7 +102777,7 @@
       ],
       "performance_count": 3,
       "first_seen_at": "2026-12-14T05:33:30Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_c856f249c3": {
       "song_id": "song_c856f249c3",
@@ -102918,7 +103150,7 @@
       ],
       "performance_count": 3,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_c95b74f339": {
       "song_id": "song_c95b74f339",
@@ -103123,7 +103355,7 @@
       ],
       "performance_count": 7,
       "first_seen_at": "2026-12-13T19:13:52Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_c9a04e32da": {
       "song_id": "song_c9a04e32da",
@@ -103185,7 +103417,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_c9a80c4470": {
       "song_id": "song_c9a80c4470",
@@ -103219,7 +103451,7 @@
       ],
       "performance_count": 6,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_c9b6f519e2": {
       "song_id": "song_c9b6f519e2",
@@ -103538,7 +103770,7 @@
       ],
       "performance_count": 3,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_ca9320b0d8": {
       "song_id": "song_ca9320b0d8",
@@ -104407,7 +104639,7 @@
       ],
       "performance_count": 4,
       "first_seen_at": "2026-12-13T18:28:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_cc4fbdab92": {
       "song_id": "song_cc4fbdab92",
@@ -104966,7 +105198,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T05:33:30Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_cd476d8056": {
       "song_id": "song_cd476d8056",
@@ -105517,7 +105749,7 @@
       ],
       "performance_count": 3,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_cdf6e2ff5f": {
       "song_id": "song_cdf6e2ff5f",
@@ -105559,7 +105791,7 @@
       ],
       "performance_count": 7,
       "first_seen_at": "2026-12-13T19:13:52Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_ce14339887": {
       "song_id": "song_ce14339887",
@@ -106027,7 +106259,7 @@
       ],
       "performance_count": 4,
       "first_seen_at": "2026-12-13T19:13:52Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_cf05cf2025": {
       "song_id": "song_cf05cf2025",
@@ -106183,7 +106415,7 @@
       ],
       "performance_count": 12,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_cf699af3fd": {
       "song_id": "song_cf699af3fd",
@@ -106788,7 +107020,7 @@
       ],
       "performance_count": 19,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_d06fad15f5": {
       "song_id": "song_d06fad15f5",
@@ -107068,7 +107300,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_d12436907d": {
       "song_id": "song_d12436907d",
@@ -107122,7 +107354,7 @@
       ],
       "performance_count": 7,
       "first_seen_at": "2026-12-13T19:13:52Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_d1371034e6": {
       "song_id": "song_d1371034e6",
@@ -107215,6 +107447,18 @@
       "performance_count": 4,
       "first_seen_at": "2026-12-14T01:48:35Z",
       "updated_at": "2026-12-14T01:48:35Z"
+    },
+    "song_d16a20b11d": {
+      "song_id": "song_d16a20b11d",
+      "canonical_key": "エスカレーション河合奈保子||",
+      "title_canonical": "エスカレーション/河合奈保子",
+      "original_artist": null,
+      "aliases": [
+        "エスカレーション/河合奈保子"
+      ],
+      "performance_count": 1,
+      "first_seen_at": "2026-12-19T07:30:28Z",
+      "updated_at": "2026-12-19T07:30:28Z"
     },
     "song_d16a564084": {
       "song_id": "song_d16a564084",
@@ -107315,7 +107559,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_d180de058d": {
       "song_id": "song_d180de058d",
@@ -107861,7 +108105,7 @@
       ],
       "performance_count": 30,
       "first_seen_at": "2026-12-14T05:33:30Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_d2b6a3b9df": {
       "song_id": "song_d2b6a3b9df",
@@ -107984,7 +108228,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_d2e967b476": {
       "song_id": "song_d2e967b476",
@@ -108017,7 +108261,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_d2fce07df7": {
       "song_id": "song_d2fce07df7",
@@ -108557,7 +108801,7 @@
       ],
       "performance_count": 11,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_d3cdd657ee": {
       "song_id": "song_d3cdd657ee",
@@ -108818,7 +109062,7 @@
       ],
       "performance_count": 8,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_d4c2afb180": {
       "song_id": "song_d4c2afb180",
@@ -108870,7 +109114,7 @@
       ],
       "performance_count": 10,
       "first_seen_at": "2026-12-14T05:33:30Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_d4d18f5b4e": {
       "song_id": "song_d4d18f5b4e",
@@ -108906,7 +109150,7 @@
       ],
       "performance_count": 9,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_d4db97e68a": {
       "song_id": "song_d4db97e68a",
@@ -108920,7 +109164,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T05:33:30Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_d4df2ba057": {
       "song_id": "song_d4df2ba057",
@@ -109112,7 +109356,7 @@
       ],
       "performance_count": 3,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_d50e922ed2": {
       "song_id": "song_d50e922ed2",
@@ -109170,7 +109414,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_d537bc66c3": {
       "song_id": "song_d537bc66c3",
@@ -109310,7 +109554,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_d56c3fb19e": {
       "song_id": "song_d56c3fb19e",
@@ -109465,7 +109709,7 @@
       ],
       "performance_count": 3,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_d5bc0fc321": {
       "song_id": "song_d5bc0fc321",
@@ -109793,7 +110037,7 @@
       ],
       "performance_count": 19,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_d63bcaa5e9": {
       "song_id": "song_d63bcaa5e9",
@@ -110511,7 +110755,7 @@
       ],
       "performance_count": 32,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_d79539107d": {
       "song_id": "song_d79539107d",
@@ -110605,7 +110849,7 @@
       ],
       "performance_count": 4,
       "first_seen_at": "2026-12-13T19:13:52Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_d7bc964bb9": {
       "song_id": "song_d7bc964bb9",
@@ -110665,7 +110909,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_d805434cb7": {
       "song_id": "song_d805434cb7",
@@ -110769,7 +111013,7 @@
       ],
       "performance_count": 4,
       "first_seen_at": "2026-12-14T05:33:30Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_d82d2847a8": {
       "song_id": "song_d82d2847a8",
@@ -110888,7 +111132,7 @@
       ],
       "performance_count": 5,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_d89a125bbe": {
       "song_id": "song_d89a125bbe",
@@ -111063,7 +111307,7 @@
       ],
       "performance_count": 2,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_d8ec43e1a8": {
       "song_id": "song_d8ec43e1a8",
@@ -111099,7 +111343,7 @@
       ],
       "performance_count": 5,
       "first_seen_at": "2026-12-14T05:33:30Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_d915ed7d19": {
       "song_id": "song_d915ed7d19",
@@ -111654,7 +111898,7 @@
       ],
       "performance_count": 7,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_da2cbea087": {
       "song_id": "song_da2cbea087",
@@ -111720,7 +111964,7 @@
       ],
       "performance_count": 4,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_da398fba34": {
       "song_id": "song_da398fba34",
@@ -111752,11 +111996,12 @@
         "ZERA",
         "LOLUET",
         "biz × ZERA feat. LOLUET",
-        "ラビット"
+        "ラビット",
+        "biz×ZERA feat LOLUET"
       ],
-      "performance_count": 3,
+      "performance_count": 4,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-14T12:06:29Z"
+      "updated_at": "2026-12-19T07:30:28Z"
     },
     "song_da4f76e9a7": {
       "song_id": "song_da4f76e9a7",
@@ -111806,7 +112051,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-13T19:13:52Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_da5eb275bc": {
       "song_id": "song_da5eb275bc",
@@ -111910,7 +112155,7 @@
       ],
       "performance_count": 2,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_daad2947ea": {
       "song_id": "song_daad2947ea",
@@ -112035,7 +112280,7 @@
         "我心裡危險的東西",
         "斜陽 - ヨルシカ (2023)"
       ],
-      "performance_count": 21,
+      "performance_count": 22,
       "first_seen_at": "2026-12-13T18:28:13Z",
       "updated_at": "2026-12-14T12:06:29Z"
     },
@@ -112181,7 +112426,7 @@
       ],
       "performance_count": 2,
       "first_seen_at": "2026-12-14T05:33:30Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_db61f2bb3d": {
       "song_id": "song_db61f2bb3d",
@@ -112925,7 +113170,7 @@
         "Aimer Zankyou Sanka",
         "残響散歌 (Zankyosanka) / Aimer"
       ],
-      "performance_count": 96,
+      "performance_count": 97,
       "first_seen_at": "2026-12-13T14:50:16Z",
       "updated_at": "2026-12-14T12:06:29Z"
     },
@@ -113228,7 +113473,7 @@
       ],
       "performance_count": 18,
       "first_seen_at": "2026-12-13T19:13:52Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_dd9f9781fe": {
       "song_id": "song_dd9f9781fe",
@@ -113241,7 +113486,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_ddaa3625e1": {
       "song_id": "song_ddaa3625e1",
@@ -113697,7 +113942,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_de07dcc5cb": {
       "song_id": "song_de07dcc5cb",
@@ -113962,7 +114207,7 @@
       ],
       "performance_count": 9,
       "first_seen_at": "2026-12-13T19:13:52Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_de74bb0f69": {
       "song_id": "song_de74bb0f69",
@@ -114326,7 +114571,7 @@
       ],
       "performance_count": 11,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_def0f49036": {
       "song_id": "song_def0f49036",
@@ -114522,7 +114767,7 @@
       ],
       "performance_count": 60,
       "first_seen_at": "2026-12-13T18:28:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_df6bfd4719": {
       "song_id": "song_df6bfd4719",
@@ -114681,7 +114926,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-13T19:13:52Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_dfc196231b": {
       "song_id": "song_dfc196231b",
@@ -115002,7 +115247,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_e052a3ad34": {
       "song_id": "song_e052a3ad34",
@@ -115856,7 +116101,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_e1d9fa2666": {
       "song_id": "song_e1d9fa2666",
@@ -116144,7 +116389,7 @@
       ],
       "performance_count": 9,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_e23d266d17": {
       "song_id": "song_e23d266d17",
@@ -116303,7 +116548,7 @@
       ],
       "performance_count": 4,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_e271dc6444": {
       "song_id": "song_e271dc6444",
@@ -116453,7 +116698,7 @@
       ],
       "performance_count": 157,
       "first_seen_at": "2026-12-13T14:50:16Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_e2930ce9bb": {
       "song_id": "song_e2930ce9bb",
@@ -116674,7 +116919,7 @@
       ],
       "performance_count": 6,
       "first_seen_at": "2026-12-14T05:33:30Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_e34b4cd03d": {
       "song_id": "song_e34b4cd03d",
@@ -116759,7 +117004,7 @@
       ],
       "performance_count": 4,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_e373330edc": {
       "song_id": "song_e373330edc",
@@ -117141,6 +117386,18 @@
       "first_seen_at": "2026-12-14T01:48:35Z",
       "updated_at": "2026-12-14T12:06:29Z"
     },
+    "song_e4511040fe": {
+      "song_id": "song_e4511040fe",
+      "canonical_key": "さよならの向う側山口百恵||",
+      "title_canonical": "さよならの向う側/山口百恵",
+      "original_artist": null,
+      "aliases": [
+        "さよならの向う側/山口百恵"
+      ],
+      "performance_count": 1,
+      "first_seen_at": "2026-12-19T07:30:28Z",
+      "updated_at": "2026-12-19T07:30:28Z"
+    },
     "song_e4587d4ab3": {
       "song_id": "song_e4587d4ab3",
       "canonical_key": "rumblinghearts||栗林みな実",
@@ -117225,7 +117482,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T05:33:30Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_e4b0426c78": {
       "song_id": "song_e4b0426c78",
@@ -117285,7 +117542,7 @@
       ],
       "performance_count": 4,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_e4d6fbf25d": {
       "song_id": "song_e4d6fbf25d",
@@ -117362,6 +117619,19 @@
       "performance_count": 1,
       "first_seen_at": "2026-12-14T12:06:29Z",
       "updated_at": "2026-12-14T12:06:29Z"
+    },
+    "song_e4f380c493": {
+      "song_id": "song_e4f380c493",
+      "canonical_key": "kisetsuwatsugitsugishindeiku||amazarashi",
+      "title_canonical": "Kisetsu wa Tsugitsugi Shindeiku",
+      "original_artist": "amazarashi",
+      "aliases": [
+        "Kisetsu wa Tsugitsugi Shindeiku",
+        "amazarashi"
+      ],
+      "performance_count": 1,
+      "first_seen_at": "2026-12-19T07:30:28Z",
+      "updated_at": "2026-12-19T07:30:28Z"
     },
     "song_e4f6a22dbf": {
       "song_id": "song_e4f6a22dbf",
@@ -117586,7 +117856,7 @@
       ],
       "performance_count": 5,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_e547c3e8bb": {
       "song_id": "song_e547c3e8bb",
@@ -117898,7 +118168,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_e5f27bc953": {
       "song_id": "song_e5f27bc953",
@@ -117993,7 +118263,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_e621fe42f2": {
       "song_id": "song_e621fe42f2",
@@ -118254,7 +118524,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_e6a77b339e": {
       "song_id": "song_e6a77b339e",
@@ -118269,7 +118539,7 @@
       ],
       "performance_count": 2,
       "first_seen_at": "2026-12-13T19:13:52Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_e6aa1af623": {
       "song_id": "song_e6aa1af623",
@@ -118418,7 +118688,7 @@
       ],
       "performance_count": 2,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_e73b1d107f": {
       "song_id": "song_e73b1d107f",
@@ -118479,7 +118749,7 @@
       ],
       "performance_count": 9,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_e7573b05c9": {
       "song_id": "song_e7573b05c9",
@@ -118639,7 +118909,7 @@
       ],
       "performance_count": 4,
       "first_seen_at": "2026-12-13T19:13:52Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_e7e3341925": {
       "song_id": "song_e7e3341925",
@@ -118733,7 +119003,7 @@
       ],
       "performance_count": 3,
       "first_seen_at": "2026-12-13T14:50:16Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_e80a988c0a": {
       "song_id": "song_e80a988c0a",
@@ -119104,7 +119374,7 @@
       ],
       "performance_count": 2,
       "first_seen_at": "2026-12-14T05:33:30Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_e8d7d7fa87": {
       "song_id": "song_e8d7d7fa87",
@@ -119266,7 +119536,7 @@
       ],
       "performance_count": 16,
       "first_seen_at": "2026-12-13T18:28:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_e935dfbc95": {
       "song_id": "song_e935dfbc95",
@@ -119371,7 +119641,7 @@
       ],
       "performance_count": 3,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_e97a6c645d": {
       "song_id": "song_e97a6c645d",
@@ -119484,7 +119754,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-13T19:13:52Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_e99ee68ae8": {
       "song_id": "song_e99ee68ae8",
@@ -119527,7 +119797,7 @@
       ],
       "performance_count": 25,
       "first_seen_at": "2026-12-13T14:50:16Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_e9a5fa562e": {
       "song_id": "song_e9a5fa562e",
@@ -119708,7 +119978,7 @@
       ],
       "performance_count": 4,
       "first_seen_at": "2026-12-13T19:13:52Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_e9ef3b7a2d": {
       "song_id": "song_e9ef3b7a2d",
@@ -119723,7 +119993,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_e9f0e49b58": {
       "song_id": "song_e9f0e49b58",
@@ -119792,7 +120062,7 @@
       ],
       "performance_count": 8,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_ea0114c6c5": {
       "song_id": "song_ea0114c6c5",
@@ -119844,7 +120114,7 @@
       ],
       "performance_count": 8,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_ea2d616684": {
       "song_id": "song_ea2d616684",
@@ -120275,7 +120545,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_eb473a10e2": {
       "song_id": "song_eb473a10e2",
@@ -120292,7 +120562,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_eb4bd51fac": {
       "song_id": "song_eb4bd51fac",
@@ -120406,7 +120676,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_eb76075216": {
       "song_id": "song_eb76075216",
@@ -120473,7 +120743,7 @@
       ],
       "performance_count": 18,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_eb7e61e975": {
       "song_id": "song_eb7e61e975",
@@ -120521,7 +120791,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_eb8c9f4310": {
       "song_id": "song_eb8c9f4310",
@@ -120662,7 +120932,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_ebcf5e2744": {
       "song_id": "song_ebcf5e2744",
@@ -121263,7 +121533,7 @@
       ],
       "performance_count": 6,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_ecd4b2c830": {
       "song_id": "song_ecd4b2c830",
@@ -121398,6 +121668,19 @@
       "first_seen_at": "2026-12-14T01:48:35Z",
       "updated_at": "2026-12-14T01:48:35Z"
     },
+    "song_ed170bf558": {
+      "song_id": "song_ed170bf558",
+      "canonical_key": "猫リセット||ずっと真夜中でいいのに",
+      "title_canonical": "猫リセット",
+      "original_artist": "ずっと真夜中でいいのに。",
+      "aliases": [
+        "猫リセット",
+        "ずっと真夜中でいいのに。"
+      ],
+      "performance_count": 1,
+      "first_seen_at": "2026-12-19T07:30:28Z",
+      "updated_at": "2026-12-19T07:30:28Z"
+    },
     "song_ed26a02772": {
       "song_id": "song_ed26a02772",
       "canonical_key": "初恋サイダー||buono",
@@ -121472,7 +121755,7 @@
       ],
       "performance_count": 4,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_ed41981ec0": {
       "song_id": "song_ed41981ec0",
@@ -121842,7 +122125,7 @@
       ],
       "performance_count": 4,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_ee159fdf55": {
       "song_id": "song_ee159fdf55",
@@ -121888,7 +122171,7 @@
       ],
       "performance_count": 3,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_ee23852b47": {
       "song_id": "song_ee23852b47",
@@ -122040,7 +122323,7 @@
       ],
       "performance_count": 3,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_ee755f9da2": {
       "song_id": "song_ee755f9da2",
@@ -122322,7 +122605,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_eeeacb7e10": {
       "song_id": "song_eeeacb7e10",
@@ -122430,7 +122713,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T05:33:30Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_ef1530af20": {
       "song_id": "song_ef1530af20",
@@ -122528,7 +122811,7 @@
       ],
       "performance_count": 7,
       "first_seen_at": "2026-12-13T18:28:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_ef25f3313a": {
       "song_id": "song_ef25f3313a",
@@ -122755,7 +123038,7 @@
       ],
       "performance_count": 4,
       "first_seen_at": "2026-12-13T18:28:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_ef7b6830f0": {
       "song_id": "song_ef7b6830f0",
@@ -123620,7 +123903,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_f1598a7694": {
       "song_id": "song_f1598a7694",
@@ -123790,7 +124073,7 @@
         "アールピージー",
         "蠟筆小新劇場版"
       ],
-      "performance_count": 11,
+      "performance_count": 12,
       "first_seen_at": "2026-12-14T01:48:35Z",
       "updated_at": "2026-12-14T12:06:29Z"
     },
@@ -124022,7 +124305,7 @@
       ],
       "performance_count": 2,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_f21fab6cec": {
       "song_id": "song_f21fab6cec",
@@ -124202,7 +124485,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_f29a89d1e9": {
       "song_id": "song_f29a89d1e9",
@@ -124308,7 +124591,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-13T18:28:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_f2e8a6ccca": {
       "song_id": "song_f2e8a6ccca",
@@ -124465,7 +124748,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T05:33:30Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_f31d1f4edb": {
       "song_id": "song_f31d1f4edb",
@@ -124512,7 +124795,7 @@
       ],
       "performance_count": 2,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_f325fddef5": {
       "song_id": "song_f325fddef5",
@@ -124759,7 +125042,7 @@
       ],
       "performance_count": 90,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_f3c2c4aff6": {
       "song_id": "song_f3c2c4aff6",
@@ -124992,7 +125275,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_f44f7d0a58": {
       "song_id": "song_f44f7d0a58",
@@ -125343,7 +125626,7 @@
       ],
       "performance_count": 14,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_f50f9caf92": {
       "song_id": "song_f50f9caf92",
@@ -125478,7 +125761,7 @@
       ],
       "performance_count": 2,
       "first_seen_at": "2026-12-13T14:50:16Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_f53536087f": {
       "song_id": "song_f53536087f",
@@ -125537,7 +125820,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T05:33:30Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_f54b411f05": {
       "song_id": "song_f54b411f05",
@@ -125551,7 +125834,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_f54c5f3a90": {
       "song_id": "song_f54c5f3a90",
@@ -125956,7 +126239,7 @@
       ],
       "performance_count": 46,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_f6226b3443": {
       "song_id": "song_f6226b3443",
@@ -126346,7 +126629,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-13T19:13:52Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_f6c248c74a": {
       "song_id": "song_f6c248c74a",
@@ -126528,7 +126811,7 @@
       ],
       "performance_count": 16,
       "first_seen_at": "2026-12-14T05:33:30Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_f72ad2073c": {
       "song_id": "song_f72ad2073c",
@@ -127435,7 +127718,7 @@
         "西沢さんP - 夜もすがら君想ふ",
         "終夜想你"
       ],
-      "performance_count": 44,
+      "performance_count": 45,
       "first_seen_at": "2026-12-13T19:13:52Z",
       "updated_at": "2026-12-14T13:24:51Z"
     },
@@ -127690,6 +127973,18 @@
       "performance_count": 1,
       "first_seen_at": "2026-12-14T12:06:29Z",
       "updated_at": "2026-12-14T12:06:29Z"
+    },
+    "song_f9b1e0aa1e": {
+      "song_id": "song_f9b1e0aa1e",
+      "canonical_key": "愛してます河合奈保子||",
+      "title_canonical": "愛してます/河合奈保子",
+      "original_artist": null,
+      "aliases": [
+        "愛してます/河合奈保子"
+      ],
+      "performance_count": 1,
+      "first_seen_at": "2026-12-19T07:30:28Z",
+      "updated_at": "2026-12-19T07:30:28Z"
     },
     "song_f9b2e69fee": {
       "song_id": "song_f9b2e69fee",
@@ -128052,7 +128347,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_fa688c1285": {
       "song_id": "song_fa688c1285",
@@ -128245,7 +128540,7 @@
       ],
       "performance_count": 7,
       "first_seen_at": "2026-12-13T18:28:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_fad7a450de": {
       "song_id": "song_fad7a450de",
@@ -128279,7 +128574,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-13T14:50:16Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_faed8017f8": {
       "song_id": "song_faed8017f8",
@@ -129171,6 +129466,18 @@
       "first_seen_at": "2026-12-14T05:33:30Z",
       "updated_at": "2026-12-14T05:33:30Z"
     },
+    "song_fc786efc8e": {
+      "song_id": "song_fc786efc8e",
+      "canonical_key": "大きな森の小さなお家河合奈保子||",
+      "title_canonical": "大きな森の小さなお家/河合奈保子",
+      "original_artist": null,
+      "aliases": [
+        "大きな森の小さなお家/河合奈保子"
+      ],
+      "performance_count": 1,
+      "first_seen_at": "2026-12-19T07:30:28Z",
+      "updated_at": "2026-12-19T07:30:28Z"
+    },
     "song_fc78f52ece": {
       "song_id": "song_fc78f52ece",
       "canonical_key": "ツキヨミ||phatmansafterschool",
@@ -129376,7 +129683,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_fcda343dc7": {
       "song_id": "song_fcda343dc7",
@@ -129551,7 +129858,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_fd17fe6e44": {
       "song_id": "song_fd17fe6e44",
@@ -129875,7 +130182,7 @@
       ],
       "performance_count": 7,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_fdbb344456": {
       "song_id": "song_fdbb344456",
@@ -130028,7 +130335,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_fe0fa6a53d": {
       "song_id": "song_fe0fa6a53d",
@@ -130062,7 +130369,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_fe1bd27822": {
       "song_id": "song_fe1bd27822",
@@ -130221,7 +130528,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_fe8a793828": {
       "song_id": "song_fe8a793828",
@@ -130352,7 +130659,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_feddbdcff2": {
       "song_id": "song_feddbdcff2",
@@ -130847,7 +131154,7 @@
       ],
       "performance_count": 33,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_ff99752a69": {
       "song_id": "song_ff99752a69",
@@ -130875,7 +131182,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-13T14:50:16Z",
-      "updated_at": "2026-12-19T01:30:37Z"
+      "updated_at": "2026-12-19T07:30:45Z"
     },
     "song_ffa4089d15": {
       "song_id": "song_ffa4089d15",
