@@ -83,6 +83,25 @@ process.stdout.write(JSON.stringify(mod.deriveDigestCollabEvents(digest,metadata
         b = self.run_case(second, metadata)
         self.assertEqual(a[0]["event_id"], b[0]["event_id"])
 
+    def test_mixed_story_extracts_coherent_overlap_and_expands_dominant_hashtag(self):
+        digest = self.base_digest(["AAAAAAAAAAA", "BBBBBBBBBBB", "CCCCCCCCCCC"])
+        metadata = [
+            {"video_id": "AAAAAAAAAAA", "channel_id": "ch-a", "title": "【#ホロ年末CUP2026】本番A", "lifecycle_state": "ended",
+             "actual_start": "2026-12-18T09:30:00Z", "actual_end": "2026-12-18T12:48:00Z"},
+            {"video_id": "BBBBBBBBBBB", "channel_id": "ch-b", "title": "【＃ホロ年末CUP2026】本番B", "lifecycle_state": "ended",
+             "actual_start": "2026-12-18T10:15:00Z", "actual_end": "2026-12-18T12:52:00Z"},
+            # Morning solo practice in same story must NOT kill the evening collab
+            {"video_id": "CCCCCCCCCCC", "channel_id": "ch-c", "title": "朝練 #ホロ年末CUP2026", "lifecycle_state": "ended",
+             "actual_start": "2026-12-17T23:00:00Z", "actual_end": "2026-12-18T00:24:00Z"},
+            # Additional overlapping POV from same event in monthly metadata gets expanded in
+            {"video_id": "DDDDDDDDDDD", "channel_id": "ch-d", "title": "【#ホロ年末CUP2026】本番D", "lifecycle_state": "ended",
+             "actual_start": "2026-12-18T09:40:00Z", "actual_end": "2026-12-18T12:30:00Z"},
+        ]
+        events = self.run_case(digest, metadata)
+        self.assertEqual(len(events), 1)
+        self.assertEqual(sorted(r["video_id"] for r in events[0]["streams"]), ["AAAAAAAAAAA", "BBBBBBBBBBB", "DDDDDDDDDDD"])
+        self.assertEqual(events[0]["sync"], {"available": True})
+
 
 if __name__ == "__main__":
     unittest.main()
