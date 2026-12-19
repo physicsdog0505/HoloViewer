@@ -531,7 +531,9 @@ function historyDurationLabel(item){
  return hours?(hours+'小時'+(rest?rest+'分':'')):(minutes+'分');
 }
 function homeAvatarUrl(item){
- const raw=String(item.avatar_url||'');
+ const cid=String(item?.channel_id||'');
+ const staticUrl=cid?String(canonicalChannelProfileCache.get(cid)?.avatar_url||''):'';
+ const raw=staticUrl||String(item?.avatar_url||'');
  try{
   const u=new URL(raw);
   if(u.protocol!=='https:'||u.username||u.password||u.port)return '';
@@ -989,8 +991,8 @@ function acceptHomeCatalogRows(rows){
 }
 function requestHomeCatalogRows(){
  if(homeCatalogPromise)return homeCatalogPromise;
- homeCatalogPromise=api('/v1/catalog/today')
-  .then(data=>acceptHomeCatalogRows(data.streams||data.items))
+ homeCatalogPromise=Promise.all([api('/v1/catalog/today'),loadStaticChannelProfiles()])
+  .then(([data])=>acceptHomeCatalogRows(data.streams||data.items))
   .finally(()=>{homeCatalogPromise=null});
  return homeCatalogPromise;
 }
@@ -1074,7 +1076,7 @@ function homeBuckets(rows){
 }
 async function loadHomeCollab(){
  try{
-  const collabData=await api('/v1/collab/live');
+  const [collabData]=await Promise.all([api('/v1/collab/live'),loadStaticChannelProfiles()]);
   setHomeCollabEvents(collabData);
   if(homeCatalogRows.length)renderHomeRows(homeCatalogRows);
  }catch{}

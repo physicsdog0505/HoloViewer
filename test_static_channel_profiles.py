@@ -40,11 +40,16 @@ class StaticChannelProfilesTests(unittest.TestCase):
         app_js = (ROOT / "site/assets/app.js").read_text(encoding="utf-8")
         self.assertIn("const STATIC_CHANNEL_PROFILES_PATH='/data/channels/profiles.v1.json';", app_js)
         self.assertIn("await loadStaticChannelProfiles();", app_js)
+        self.assertIn("const staticUrl=cid?String(canonicalChannelProfileCache.get(cid)?.avatar_url||''):'';", app_js)
+        self.assertIn("Promise.all([api('/v1/catalog/today'),loadStaticChannelProfiles()])", app_js)
+        self.assertIn("Promise.all([api('/v1/collab/live'),loadStaticChannelProfiles()])", app_js)
         self.assertIn("if(hasCanonicalProfilePresentation(profile))canonicalChannelProfileCache.set(profile.channel_id,profile);", app_js)
 
         viewer_js = (ROOT / "site/assets/viewer-standalone.js").read_text(encoding="utf-8")
         self.assertIn("let staticChannelProfilesPromise=null;", viewer_js)
+        self.assertIn("['yt3.ggpht.com','yt3.googleusercontent.com','i.ytimg.com']", viewer_js)
         self.assertIn("fetch('/data/channels/profiles.v1.json'", viewer_js)
+        self.assertIn("Promise.all([api('/v1/catalog/today'),loadStaticChannelProfilesMap()])", viewer_js)
         self.assertIn("const missingIds=channelIds.filter(id=>!profiles.has(id));", viewer_js)
 
     def test_sync_normalize_profile_preserves_colors_and_refreshes_avatar(self):

@@ -277,7 +277,7 @@ function node(tag,text,className){
 function safeAvatar(raw){
  try{
   const u=new URL(String(raw||''));
-  return u.protocol==='https:'&&!u.username&&!u.password&&!u.port&&['yt3.ggpht.com','i.ytimg.com'].includes(u.hostname)?u.href:'';
+  return u.protocol==='https:'&&!u.username&&!u.password&&!u.port&&['yt3.ggpht.com','yt3.googleusercontent.com','i.ytimg.com'].includes(u.hostname)?u.href:'';
  }catch{return ''}
 }
 function catalogName(row){return String(row?.channel_title||row?.channel_name||row?.title||row?.video_id||'Hololive')}
@@ -1991,11 +1991,39 @@ function renderLiveRail(rows){
  liveRail.hidden=!liveList.childElementCount;
 }
 window.addEventListener('storage',event=>{if(event.key===HOME_FILTER_KEY)renderLiveRail(catalogRows)});
+async function loadStaticChannelProfilesMap(){
+ if(!staticChannelProfilesPromise){
+  staticChannelProfilesPromise=fetch('/data/channels/profiles.v1.json',{credentials:'same-origin',headers:{Accept:'application/json'}})
+   .then(r=>r.ok?r.json():null)
+   .then(data=>{
+    const map=new Map();
+    for(const p of Array.isArray(data?.profiles)?data.profiles:[]){
+     const cid=String(p?.channel_id||'');
+     if(cid&&(p.channel_name||p.display_name||p.avatar_url))map.set(cid,p);
+    }
+    return map;
+   })
+   .catch(()=>{staticChannelProfilesPromise=null;return new Map()});
+ }
+ return staticChannelProfilesPromise;
+}
 async function loadCatalog(){
  try{
-  const data=await api('/v1/catalog/today');
-  const rows=data.streams||data.items;
-  if(!Array.isArray(rows))throw new Error('資料格式錯誤');
+  const [data,staticProfiles]=await Promise.all([api('/v1/catalog/today'),loadStaticChannelProfilesMap()]);
+  const rawRows=data.streams||data.items;
+  if(!Array.isArray(rawRows))throw new Error('資料格式錯誤');
+  const rows=rawRows.map(row=>{
+   const cid=String(row?.channel_id||'');
+   const p=cid?staticProfiles.get(cid):null;
+   if(!p)return row;
+   return {
+    ...row,
+    avatar_url:p.avatar_url||row.avatar_url||'',
+    member_accent:row.member_accent||p.member_accent||'',
+    member_accent_dual:Array.isArray(row.member_accent_dual)&&row.member_accent_dual.length?row.member_accent_dual:(p.member_accent_dual||[]),
+    support_mode:row.support_mode||p.support_mode||''
+   };
+  });
   catalogRows=rows;
   const byId=new Map(rows.map(row=>[String(row.video_id||''),row]));
   streams.forEach((stream,index)=>{
@@ -3546,15 +3574,10 @@ async function hydrateVodStreamMetadata(){
  const profiles=new Map();
  if(channelIds.length){
   try{
-   if(!staticChannelProfilesPromise){
-    staticChannelProfilesPromise=fetch('/data/channels/profiles.v1.json',{credentials:'same-origin',headers:{Accept:'application/json'}})
-     .then(r=>r.ok?r.json():null)
-     .catch(()=>{staticChannelProfilesPromise=null;return null});
-   }
-   const staticData=await staticChannelProfilesPromise;
-   for(const p of Array.isArray(staticData?.profiles)?staticData.profiles:[]){
-    const cid=String(p?.channel_id||'');
-    if(cid&&(p.channel_name||p.display_name||p.avatar_url))profiles.set(cid,p);
+   const staticProfiles=await loadStaticChannelProfilesMap();
+   for(const cid of channelIds){
+    const p=staticProfiles.get(cid);
+    if(p)profiles.set(cid,p);
    }
   }catch{}
   const missingIds=channelIds.filter(id=>!profiles.has(id));
