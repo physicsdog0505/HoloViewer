@@ -322,24 +322,41 @@
   return next;
  }
 
+ function scaleCellsHorizontally(cells,fromW,toW){
+  if(!cells.length||fromW<=0||toW<=0)return cells.map(c=>({...c}));
+  return cells.map(c=>{
+   const x0=Math.round((c.x*toW)/fromW);
+   const x1=Math.round(((c.x+c.w)*toW)/fromW);
+   return clampCell({...c,x:x0,w:Math.max(MIN_W,x1-x0)});
+  });
+ }
+
+ function addPttColumn(cells,colW=6){
+  const list=cells.map(c=>({...c}));
+  if(list.some(c=>c.kind==='ptt'))return list;
+  const free=findFreeSlot(list,colW,GRID_ROWS)||findFreeSlot(list,4,12);
+  if(free){
+   list.push({id:'ptt0',kind:'ptt',chatIndex:0,...free});
+   return list;
+  }
+  const targetW=GRID_COLS-colW;
+  const scaled=scaleCellsHorizontally(list,GRID_COLS,targetW);
+  scaled.push({id:'ptt0',kind:'ptt',chatIndex:0,x:targetW,y:0,w:colW,h:GRID_ROWS});
+  return scaled;
+ }
+
  function addExtraChatCell(cells,videoCount=1){
   const list=cells.map(c=>({...c}));
-  const hasPtt=list.some(c=>c.kind==='ptt');
-  let newCell;
-  if(!hasPtt){
-   newCell={id:'ptt0',kind:'ptt',chatIndex:0};
-  }else{
-   const usedChatIndexes=new Set(list.filter(c=>c.kind==='chat'||c.kind==='ptt').map(c=>Number(c.chatIndex)||0));
-   let idx=1;
-   while(usedChatIndexes.has(idx))idx++;
-   newCell={id:'chat'+idx,kind:'chat',chatIndex:idx,videoIndex:Math.min(idx,Math.max(0,videoCount-1))};
-  }
+  const usedChatIndexes=new Set(list.filter(c=>c.kind==='chat'||c.kind==='ptt').map(c=>Number(c.chatIndex)||0));
+  let idx=1;
+  while(usedChatIndexes.has(idx))idx++;
+  const newCell={id:'chat'+idx,kind:'chat',chatIndex:idx,videoIndex:Math.min(idx,Math.max(0,videoCount-1))};
   const free=findFreeSlot(list,4,12);
   if(free){
    list.push({...newCell,...free});
    return list;
   }
-  // Prefer splitting the PTT panel vertically/horizontally if large enough, else largest cell
+  // Prefer splitting the PTT panel if large enough, else largest cell
   const pttIdx=list.findIndex(c=>c.kind==='ptt'&&(c.w>=MIN_W*2||c.h>=MIN_H*2));
   if(pttIdx>=0){
    const host=list[pttIdx];
@@ -359,7 +376,15 @@
  }
 
  function removeCell(cells,id){
-  return cells.filter(c=>c.id!==id).map(c=>({...c}));
+  const removed=cells.find(c=>c.id===id);
+  const remaining=cells.filter(c=>c.id!==id).map(c=>({...c}));
+  if(removed&&remaining.length&&removed.y===0&&removed.h===GRID_ROWS&&removed.x+removed.w===GRID_COLS){
+   const allLeft=remaining.every(c=>c.x+c.w<=removed.x);
+   if(allLeft&&removed.x>0){
+    return scaleCellsHorizontally(remaining,removed.x,GRID_COLS);
+   }
+  }
+  return remaining;
  }
 
  return Object.freeze({
@@ -376,6 +401,7 @@
   moveOrSwapCell,
   resizeCell,
   syncCellsWithStreams,
+  addPttColumn,
   addExtraChatCell,
   removeCell
  });
