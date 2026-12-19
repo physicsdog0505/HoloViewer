@@ -31,12 +31,12 @@
 
 ## 04　さくらみこ ／ 35P
 
-卡牌・粉絲 · 待繪 · [hBP03-107_P](https://hololive-official-cardgame.com/cardlist/?id=823) · [原圖](https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBP03-107_P.png)
+卡牌・粉絲 · [V3](static/mascot_04_35p.svg) · [hBP03-107_P](https://hololive-official-cardgame.com/cardlist/?id=823) · [原圖](https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBP03-107_P.png)
 
 灰白尖耳貓形，額心有藍綠色捲紋，嘴邊有兩瓣圓鬍鬚。
 
-- **縮圖**　額頭捲紋、尖耳、雙瓣口鼻。
-- **留意**　卡圖有粉色舞台光。祭典服與螢光棒可省，勿用櫻花取代額紋。
+- **縮圖**　V3 採用無腳的扁圓白糰、小尖耳、淡藍額紋、瞇眼、粉頰與吐舌。
+- **留意**　以 35P Project 2020 的白糰參考造型為準。保留額紋，不加腳、服裝、螢光棒或櫻花。
 
 ## 05　星街すいせい ／ たこやき
 
@@ -139,12 +139,12 @@
 
 ## 16　兎田ぺこら ／ 野うさぎ同盟
 
-卡牌・粉絲 · 待繪 · [hBP01-123_C_02](https://hololive-official-cardgame.com/cardlist/?id=164) · [原圖](https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP01/hBP01-123_C_02.png)
+卡牌・粉絲 · [V3](static/mascot_16_nousagi.svg) · [hBP01-123_C_02](https://hololive-official-cardgame.com/cardlist/?id=164) · [原圖](https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP01/hBP01-123_C_02.png)
 
 白色圓球、兩隻直立圓耳，每側耳根各有一根橙色胡蘿蔔，綠葉在外側。
 
-- **縮圖**　白球、雙耳、左右兩根橙綠胡蘿蔔。
-- **留意**　胡蘿蔔位置固定在耳根，移除胸前單根及藍色內耳。
+- **縮圖**　V3 保留白球、直立雙耳和耳根兩根橙綠胡蘿蔔，嘴角與底線相接成 U 型微笑。
+- **留意**　嘴角和底線要共邊，避免小尺寸下出現斷點。綠葉朝外，不加胸前胡蘿蔔或藍色內耳。
 
 ## 17　不知火フレア ／ エルフレンド
 
