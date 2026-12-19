@@ -182,6 +182,84 @@
   const vids=(Array.isArray(videoIds)?videoIds:[]).filter(id=>VIDEO_ID_RE.test(String(id||'')));
   const cells=[];
 
+  // 1. Dual side-by-side main videos + full-height right chat (ideal for 2-person collab)
+  if(preset==='dual-chat'&&vids.length>=1){
+   const pttW=includePtt?6:0;
+   const areaW=GRID_COLS-pttW;
+   const shown=vids.slice(0,2);
+   if(shown.length===1){
+    cells.push({id:'video:'+shown[0],kind:'video',videoId:shown[0],x:0,y:0,w:areaW,h:GRID_ROWS});
+   }else{
+    const w1=Math.floor(areaW/2),w2=areaW-w1;
+    cells.push({id:'video:'+shown[0],kind:'video',videoId:shown[0],x:0,y:0,w:w1,h:GRID_ROWS});
+    cells.push({id:'video:'+shown[1],kind:'video',videoId:shown[1],x:w1,y:0,w:w2,h:GRID_ROWS});
+   }
+   if(includePtt)cells.push({id:'ptt0',kind:'ptt',chatIndex:0,x:areaW,y:0,w:pttW,h:GRID_ROWS});
+   return cells;
+  }
+
+  // 2. Stage + bottom strip + full-height right chat (1 big top-left, 2-4 small bottom-left, 6x24 chat right)
+  if(preset==='stage-strip'&&vids.length>=1){
+   const pttW=includePtt?6:0;
+   const areaW=GRID_COLS-pttW;
+   const rest=vids.slice(1);
+   if(!rest.length){
+    cells.push({id:'video:'+vids[0],kind:'video',videoId:vids[0],x:0,y:0,w:areaW,h:GRID_ROWS});
+   }else{
+    const mainH=16,stripH=GRID_ROWS-mainH;
+    cells.push({id:'video:'+vids[0],kind:'video',videoId:vids[0],x:0,y:0,w:areaW,h:mainH});
+    const n=rest.length;
+    rest.forEach((vid,i)=>{
+     const x0=Math.floor((i*areaW)/n);
+     const x1=Math.floor(((i+1)*areaW)/n);
+     cells.push({id:'video:'+vid,kind:'video',videoId:vid,x:x0,y:mainH,w:Math.max(1,x1-x0),h:stripH});
+    });
+   }
+   if(includePtt)cells.push({id:'ptt0',kind:'ptt',chatIndex:0,x:areaW,y:0,w:pttW,h:GRID_ROWS});
+   return cells;
+  }
+
+  // 3. Twin 2-main + up to 4 sub-streams + full-height right chat (tournament / multi-POV)
+  if(preset==='twin-4'&&vids.length>=1){
+   const pttW=includePtt?6:0;
+   const areaW=GRID_COLS-pttW;
+   const mainVids=vids.slice(0,2);
+   const subVids=vids.slice(2);
+   if(!subVids.length){
+    const rects=splitGridArea(mainVids.length,0,0,areaW,GRID_ROWS);
+    mainVids.forEach((vid,i)=>cells.push({id:'video:'+vid,kind:'video',videoId:vid,...rects[i]}));
+   }else{
+    const mainW=includePtt?12:15;
+    const subW=areaW-mainW;
+    const mainH=Math.floor(GRID_ROWS/mainVids.length);
+    mainVids.forEach((vid,i)=>{
+     const h=i===mainVids.length-1?(GRID_ROWS-mainH*i):mainH;
+     cells.push({id:'video:'+vid,kind:'video',videoId:vid,x:0,y:i*mainH,w:mainW,h});
+    });
+    const subH=Math.floor(GRID_ROWS/subVids.length);
+    subVids.forEach((vid,i)=>{
+     const h=i===subVids.length-1?(GRID_ROWS-subH*i):subH;
+     cells.push({id:'video:'+vid,kind:'video',videoId:vid,x:mainW,y:i*subH,w:subW,h});
+    });
+   }
+   if(includePtt)cells.push({id:'ptt0',kind:'ptt',chatIndex:0,x:areaW,y:0,w:pttW,h:GRID_ROWS});
+   return cells;
+  }
+
+  // 4. Classic 5 videos + center-bottom chat (3x2 grid, chat at middle-bottom 8x12)
+  if(preset==='grid-5-center'&&vids.length>=1){
+   const slots=[
+    {x:0,y:0,w:8,h:12},
+    {x:0,y:12,w:8,h:12},
+    {x:8,y:0,w:8,h:12},
+    {x:16,y:0,w:8,h:12},
+    {x:16,y:12,w:8,h:12}
+   ];
+   vids.slice(0,5).forEach((vid,i)=>cells.push({id:'video:'+vid,kind:'video',videoId:vid,...slots[i]}));
+   if(includePtt)cells.push({id:'ptt0',kind:'ptt',chatIndex:0,x:8,y:12,w:8,h:12});
+   return cells;
+  }
+
   if((preset==='focus'||preset==='focus-2'||preset==='focus-4'||preset==='focus-ptt')&&vids.length>=1){
    const smallCount=vids.length-1;
    if(smallCount===0){

@@ -177,6 +177,41 @@
      ]
     },
     {
+     id:'stage-strip',
+     label:'1 大＋底排小窗＋右側聊天室',
+     boxes:[
+      {x:0,y:0,w:18,h:16,t:'m'},
+      {x:0,y:16,w:6,h:8,t:'v'},{x:6,y:16,w:6,h:8,t:'v'},{x:12,y:16,w:6,h:8,t:'v'},
+      {x:18,y:0,w:6,h:24,t:'c'}
+     ]
+    },
+    {
+     id:'dual-chat',
+     label:'雙主畫面＋右側聊天室',
+     boxes:[
+      {x:0,y:0,w:9,h:24,t:'m'},{x:9,y:0,w:9,h:24,t:'m'},
+      {x:18,y:0,w:6,h:24,t:'c'}
+     ]
+    },
+    {
+     id:'twin-4',
+     label:'2 大＋4 小＋右側聊天室',
+     boxes:[
+      {x:0,y:0,w:12,h:12,t:'m'},{x:0,y:12,w:12,h:12,t:'m'},
+      {x:12,y:0,w:6,h:6,t:'v'},{x:12,y:6,w:6,h:6,t:'v'},
+      {x:12,y:12,w:6,h:6,t:'v'},{x:12,y:18,w:6,h:6,t:'v'},
+      {x:18,y:0,w:6,h:24,t:'c'}
+     ]
+    },
+    {
+     id:'grid-5-center',
+     label:'5 窗＋中下聊天室',
+     boxes:[
+      {x:0,y:0,w:8,h:12,t:'v'},{x:8,y:0,w:8,h:12,t:'v'},{x:16,y:0,w:8,h:12,t:'v'},
+      {x:0,y:12,w:8,h:12,t:'v'},{x:8,y:12,w:8,h:12,t:'c'},{x:16,y:12,w:8,h:12,t:'v'}
+     ]
+    },
+    {
      id:'equal-full',
      label:'全畫面等分（無聊天室）',
      boxes:[
@@ -626,11 +661,20 @@
    cleanupUnusedExtraChats(new Set());
   }
 
+  const PRESET_CAPS={
+   'dual-chat':2,
+   'focus-2':3,
+   'focus-4':5,
+   'stage-strip':5,
+   'grid-5-center':5,
+   'twin-4':6
+  };
+
   function applyPreset(presetName){
    activeFamily=presetName||'auto';
    const avail=allAvailableVideoIds();
-   if(presetName==='focus-2'||presetName==='focus-4'){
-    const cap=presetName==='focus-2'?3:5;
+   if(PRESET_CAPS[presetName]){
+    const cap=PRESET_CAPS[presetName];
     standbyVideoIds.clear();
     const players=getPlayers()||[];
     const streams=getStreams()||[];

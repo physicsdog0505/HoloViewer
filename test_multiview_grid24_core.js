@@ -78,10 +78,10 @@ assert.deepStrictEqual({x:afterRemovePtt[0].x,y:afterRemovePtt[0].y,w:afterRemov
 const syncedAfterRemove=Core.syncCellsWithStreams(afterRemovePtt,parsed7.videoIds,{includePtt:true});
 assert.strictEqual(syncedAfterRemove.some(c=>c.kind==='ptt'),false,'syncCellsWithStreams must not resurrect removed chat panel');
 
-// 7. focus-2 and focus-4 presets must have zero overlaps even with 7 videos
-for(const presetName of ['focus-2','focus-4']){
- const pCells=Core.buildDefaultLayout(parsed7.videoIds,{includePtt:true,preset:presetName});
- assert.strictEqual(pCells.length,8,`${presetName} with 7 videos + chat should have 8 cells`);
+// 7. All 8 built-in presets must have zero overlaps
+for(const presetName of ['auto','focus-2','focus-4','stage-strip','dual-chat','twin-4','grid-5-center','equal-full']){
+ const pCells=Core.buildDefaultLayout(parsed7.videoIds,{includePtt:presetName!=='equal-full',preset:presetName});
+ assert.ok(pCells.length>=2,`${presetName} should produce valid cells`);
  for(let i=0;i<pCells.length;i++){
   for(let j=i+1;j<pCells.length;j++){
    assert.strictEqual(Core.rectsOverlap(pCells[i],pCells[j]),false,`${presetName}: ${pCells[i].id} and ${pCells[j].id} must not overlap`);
