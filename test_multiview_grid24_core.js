@@ -2,35 +2,30 @@
 const assert=require('assert');
 const Core=require('./site/assets/multiview-grid24-core.js');
 
-// 1. Parse real user-provided Holodex Multiview URL (5 videos + 2 side-by-side chats)
+// 1. Parse real user-provided Holodex Multiview URL (5 videos + 2 adjacent chats merged into 1 unified panel)
 const sampleUrl='https://holodex.net/multiview/AAIMoNNxUcxpXcM%2CAMIMiJqQojGuZGM%2CIAIMN2ceXGfhRto%2CIMEMchat0%2CMMEMchat1%2CQAIMHhYw2jQ3D_I%2CQMIMKwch3yTEk98';
 const parsed=Core.parseHolodexMultiview(sampleUrl);
 assert.strictEqual(parsed.ok,true,'Should parse valid Holodex URL');
-assert.strictEqual(parsed.cells.length,7,'Should decode 7 cells');
+assert.strictEqual(parsed.cells.length,6,'Should decode 5 videos + 1 merged unified chat panel');
 assert.deepStrictEqual(parsed.videoIds,['oNNxUcxpXcM','iJqQojGuZGM','N2ceXGfhRto','HhYw2jQ3D_I','Kwch3yTEk98']);
 
 const v1=parsed.cells.find(c=>c.videoId==='oNNxUcxpXcM');
 assert.deepStrictEqual({x:v1.x,y:v1.y,w:v1.w,h:v1.h},{x:0,y:0,w:8,h:12});
 
 const ptt0=parsed.cells.find(c=>c.kind==='ptt');
-assert.ok(ptt0,'chat0 should map to primary ptt0 cell');
-assert.deepStrictEqual({x:ptt0.x,y:ptt0.y,w:ptt0.w,h:ptt0.h},{x:8,y:12,w:4,h:12});
-
-const chat1=parsed.cells.find(c=>c.kind==='chat');
-assert.ok(chat1,'chat1 should map to extra chat cell');
-assert.deepStrictEqual({x:chat1.x,y:chat1.y,w:chat1.w,h:chat1.h},{x:12,y:12,w:4,h:12});
+assert.ok(ptt0,'Adjacent chat0+chat1 should merge into one unified ptt0 cell');
+assert.deepStrictEqual({x:ptt0.x,y:ptt0.y,w:ptt0.w,h:ptt0.h},{x:8,y:12,w:8,h:12});
 
 // 2. Round-trip encode (Holodex-compatible & internal)
 const holodexUrl=Core.toHolodexUrl(parsed.cells);
 assert.ok(holodexUrl.startsWith('https://holodex.net/multiview/'));
 const reparsed=Core.parseHolodexMultiview(holodexUrl);
 assert.strictEqual(reparsed.ok,true);
-assert.strictEqual(reparsed.cells.length,7);
+assert.strictEqual(reparsed.cells.length,6);
 assert.deepStrictEqual(reparsed.videoIds,parsed.videoIds);
 
 const internalEncoded=Core.encodeHolodexMultiview(parsed.cells,{holodexCompat:false});
-assert.ok(internalEncoded.includes('IMEMptt0'),'Internal encoding preserves ptt0');
-assert.ok(internalEncoded.includes('MMEMchat1'),'Internal encoding preserves chat1');
+assert.ok(internalEncoded.includes('IMIMptt0'),'Internal encoding preserves merged ptt0');
 
 // 3. Swap cells by dragging center onto another cell
 const swapRes=Core.moveOrSwapCell(parsed.cells,'video:oNNxUcxpXcM',16,0);
@@ -83,6 +78,9 @@ for(let i=0;i<withPttCol.length;i++){
 const afterRemovePtt=Core.removeCell(withPttCol,'ptt0');
 assert.strictEqual(afterRemovePtt.length,7);
 assert.strictEqual(Math.max(...afterRemovePtt.map(c=>c.x+c.w)),24,'Removing full-height right PTT column should expand videos back to 24 cols');
+// Verify syncCellsWithStreams does NOT resurrect removed ptt0
+const syncedAfterRemove=Core.syncCellsWithStreams(afterRemovePtt,parsed7.videoIds,{includePtt:true});
+assert.strictEqual(syncedAfterRemove.some(c=>c.kind==='ptt'),false,'syncCellsWithStreams must not resurrect removed chat panel');
 
 // 7. Invalid URL safety
 assert.strictEqual(Core.parseHolodexMultiview('https://holodex.net/multiview').ok,false);

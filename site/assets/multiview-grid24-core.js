@@ -65,25 +65,18 @@
 
    const pttMatch=PTT_ID_RE.exec(payload);
    const chatMatch=CHAT_ID_RE.exec(payload);
-   if(pttMatch){
+   if(pttMatch||chatMatch){
     if(!hasPrimaryPanel){
      hasPrimaryPanel=true;
      cells.push(clampCell({id:'ptt0',kind:'ptt',chatIndex:0,x,y,w,h}));
     }else{
-     const idx=nextExtraChatIdx++;
-     cells.push(clampCell({id:'chat'+idx,kind:'chat',chatIndex:idx,videoIndex:idx,x,y,w,h}));
-    }
-    continue;
-   }
-   if(chatMatch){
-    const rawIdx=chatMatch[1]?Number(chatMatch[1]):0;
-    if(!hasPrimaryPanel&&rawIdx===0){
-     hasPrimaryPanel=true;
-     cells.push(clampCell({id:'ptt0',kind:'ptt',chatIndex:0,x,y,w,h}));
-    }else{
-     const idx=Math.max(nextExtraChatIdx,rawIdx||nextExtraChatIdx);
-     nextExtraChatIdx=idx+1;
-     cells.push(clampCell({id:'chat'+idx,kind:'chat',chatIndex:idx,videoIndex:rawIdx,x,y,w,h}));
+     // Single unified chat panel mode: merge adjacent chat slots so no gap is left
+     const pttCell=cells.find(c=>c.kind==='ptt');
+     if(pttCell&&pttCell.y===y&&pttCell.h===h&&pttCell.x+pttCell.w===x){
+      pttCell.w=Math.min(GRID_COLS-pttCell.x,pttCell.w+w);
+     }else if(pttCell&&pttCell.x===x&&pttCell.w===w&&pttCell.y+pttCell.h===y){
+      pttCell.h=Math.min(GRID_ROWS-pttCell.y,pttCell.h+h);
+     }
     }
     continue;
    }
@@ -302,7 +295,7 @@
   if(!Array.isArray(cells)||!cells.length){
    return buildDefaultLayout([...validIds],{includePtt});
   }
-  let next=cells.filter(c=>c.kind!=='video'||validIds.has(c.videoId)).map(c=>({...c}));
+  let next=cells.filter(c=>c.kind==='ptt'||(c.kind==='video'&&validIds.has(c.videoId))).map(c=>({...c}));
   const presentVideos=new Set(next.filter(c=>c.kind==='video').map(c=>c.videoId));
   for(const vid of validIds){
    if(presentVideos.has(vid))continue;
@@ -314,10 +307,6 @@
     if(split)next=split;
     else next.push(clampCell({id:'video:'+vid,kind:'video',videoId:vid,x:0,y:0,w:6,h:6}));
    }
-  }
-  if(includePtt&&!next.some(c=>c.kind==='ptt')){
-   const free=findFreeSlot(next,6,12);
-   if(free)next.push({id:'ptt0',kind:'ptt',chatIndex:0,...free});
   }
   return next;
  }

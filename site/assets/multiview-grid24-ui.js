@@ -60,9 +60,8 @@
    presetSelect.setAttribute('aria-label','套用自由版型預設');
    [
     ['','套用預設…'],
-    ['auto','均分＋右側 PTT'],
-    ['focus-ptt','1 大＋副窗與 PTT'],
-    ['dualchat-5','5 窗＋雙聊天室'],
+    ['auto','均分＋右側聊天室'],
+    ['focus-ptt','1 大＋副窗與聊天室'],
     ['equal-full','全畫面等分（無聊天室）']
    ].forEach(([val,label])=>{
     const opt=document.createElement('option');
@@ -76,9 +75,9 @@
     presetSelect.value='';
    });
 
-   pttToggleBtn=el('button','grid24-btn','＋PTT 欄');
+   pttToggleBtn=el('button','grid24-btn','＋聊天室');
    pttToggleBtn.type='button';
-   pttToggleBtn.title='在右側加入完整直欄 PTT 討論區，或移除 PTT 欄';
+   pttToggleBtn.title='在右側加入完整直欄聊天室（內建 PTT／YouTube Chat 切換），或移除聊天室';
    pttToggleBtn.addEventListener('click',()=>{
     const hasPtt=cells.some(c=>c.kind==='ptt');
     if(hasPtt){
@@ -86,15 +85,6 @@
     }else{
      cells=Core.addPttColumn(cells,6);
     }
-    render();
-    notifyChanged();
-   });
-
-   const addChatBtn=el('button','grid24-btn','＋YT 聊天室');
-   addChatBtn.type='button';
-   addChatBtn.title='新增一個額外的 YouTube 聊天室格';
-   addChatBtn.addEventListener('click',()=>{
-    cells=Core.addExtraChatCell(cells,currentVideoIds().length);
     render();
     notifyChanged();
    });
@@ -180,7 +170,7 @@
     copyTimer=setTimeout(()=>{copyHolodexBtn.textContent='匯出 Holodex'},2000);
    });
 
-   toolbarEl.append(editBtn,presetSelect,pttToggleBtn,addChatBtn,importWrap,copyHolodexBtn);
+   toolbarEl.append(editBtn,presetSelect,pttToggleBtn,importWrap,copyHolodexBtn);
    if(typeof toolbarMount==='function'){
     toolbarMount(toolbarEl);
    }else{
@@ -486,13 +476,8 @@
       pttPlaced=true;
       pttPanel.hidden=false;
       applyCellBox(pttPanel,cell);
-      ensureCellChrome(pttPanel,cell,'PTT / 主討論欄',{removable:true});
+      ensureCellChrome(pttPanel,cell,'聊天室（PTT / YT）',{removable:true});
      }
-    }else if(cell.kind==='chat'){
-     activeExtraIds.add(cell.id);
-     const chatCard=ensureExtraChatCard(cell);
-     applyCellBox(chatCard,cell);
-     ensureCellChrome(chatCard,cell,`聊天室 #${cell.chatIndex}`,{removable:true});
     }
    }
 
@@ -501,10 +486,10 @@
     pttPanel.hidden=true;
    }
    if(pttToggleBtn){
-    pttToggleBtn.textContent=pttPlaced?'移除 PTT 欄':'＋PTT 欄';
+    pttToggleBtn.textContent=pttPlaced?'移除聊天室':'＋聊天室';
     pttToggleBtn.classList.toggle('active',pttPlaced);
    }
-   cleanupUnusedExtraChats(activeExtraIds);
+   cleanupUnusedExtraChats(new Set());
   }
 
   function applyPreset(presetName){
