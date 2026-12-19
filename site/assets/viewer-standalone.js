@@ -3499,7 +3499,7 @@ function setSidebarHidden(hidden){
  sidebarHidden=next;
  document.body.classList.toggle('sidebar-hidden',sidebarHidden);
  syncSidebarToggleButtons();
- if(grid24Controller?.isActive())grid24Controller.render();
+ if(grid24Controller?.isActive())grid24Controller.handleSidebarToggle(isSidebarEffectivelyHidden());
  if(!isSidebarEffectivelyHidden()&&wasFollowing){
   pttFollowing=true;
   repinPttAfterLayout({force:true});

@@ -693,6 +693,17 @@
    }
   }
 
+  function handleSidebarToggle(hidden){
+   if(!active)return;
+   if(hidden){
+    cells=Core.removeCell(cells,'ptt0',{family:activeFamily});
+   }else{
+    cells=Core.addPttColumn(cells,{family:activeFamily});
+   }
+   render();
+   notifyChanged();
+  }
+
   return Object.freeze({
    activate,
    deactivate,
@@ -700,6 +711,7 @@
    applyPreset,
    setEditMode,
    setCells,
+   handleSidebarToggle,
    getCells:()=>cells.map(c=>({...c})),
    getEncodedParam,
    isActive:()=>active
