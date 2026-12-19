@@ -1066,7 +1066,11 @@ function setAudioMaster(index){
  audioMaster=index;
  players.forEach((player,i)=>{
   if(!player)return;
-  try{if(i===audioMaster)player.unMute();else player.mute();}catch{}
+  try{
+   const muted=typeof player.isMuted==='function'?player.isMuted():null;
+   if(i===audioMaster){if(muted!==false)player.unMute();}
+   else{if(muted!==true)player.mute();}
+  }catch{}
  });
  syncAudioVisualState();
  updateUrl();
@@ -1283,6 +1287,13 @@ function mountPlayerAt(index,autoplay=false,seekSeconds=null){
     if(index===primaryIndex&&pttVodMode())setTimeout(()=>syncVodPttTimeline({forceFollow:true}),0);
     if(focusConcealsIndex(index)){
      try{if(index!==audioMaster)event.target.mute()}catch{}
+     if(prewarmedIndexes.has(index)&&autoplay&&multiPlaybackIntent!==false){
+      try{
+       syncExpected.set(event.target,{state:YT.PlayerState.PLAYING,until:Date.now()+1200});
+       event.target.playVideo();
+      }catch{}
+      return;
+     }
      pauseViewerIfConcealed(event.target,{armResume:Boolean(autoplay)});
      return;
     }
@@ -3042,7 +3053,24 @@ function prewarmUpcomingCarouselPlayers(){
  prewarmedIndexes.clear();
  upcoming.forEach(index=>prewarmedIndexes.add(index));
  for(const index of upcoming){
-  if(players[index]||!streams[index])continue;
+  if(!streams[index])continue;
+  if(players[index]){
+   // Resume already-mounted concealed player muted 5s ahead so YouTube's play/pause
+   // overlay fades out off-screen before the carousel rotates it into view.
+   if(multiPlaybackIntent!==false&&focusResumePlayers.has(players[index])){
+    try{
+     const p=players[index];
+     if(typeof p.isMuted!=='function'||!p.isMuted())p.mute();
+     const st=readViewerPlayerState(p);
+     if(st!==YT.PlayerState.PLAYING&&st!==YT.PlayerState.BUFFERING){
+      syncExpected.set(p,{state:YT.PlayerState.PLAYING,until:Date.now()+1200});
+      p.playVideo();
+     }
+     focusResumePlayers.delete(p);
+    }catch{}
+   }
+   continue;
+  }
   const opts=desiredMountOptions(index);
   mountPlayerAt(index,opts.autoplay,opts.seekSeconds);
  }
