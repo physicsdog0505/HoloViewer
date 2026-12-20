@@ -282,15 +282,14 @@
       controls.append(transport, skipBtn);
       paneEl.appendChild(controls);
 
+      const list = document.createElement("div");
+      list.className = "vod-music-list";
       if (currentChapters && currentChapters.overview) {
         const overviewBox = document.createElement("div");
         overviewBox.className = "vod-chapters-overview";
         overviewBox.textContent = currentChapters.overview;
-        paneEl.appendChild(overviewBox);
+        list.appendChild(overviewBox);
       }
-
-      const list = document.createElement("div");
-      list.className = "vod-music-list";
       const chapterList = (currentChapters && currentChapters.chapters) || [];
       const mergedItems = mergeTimelineItems(tracks, chapterList);
       mergedItems.forEach((entry) => {

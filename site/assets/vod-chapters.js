@@ -270,29 +270,18 @@
       if (!paneEl || !currentDetail) return;
       paneEl.innerHTML = "";
 
-      const header = document.createElement("div");
-      header.className = "vod-chapters-header";
-      const heading = document.createElement("span");
-      heading.className = "vod-chapters-heading";
-      heading.textContent = "直播章節摘要";
-      const countPill = document.createElement("span");
-      countPill.className = "vod-chapters-count";
-      countPill.textContent = `${currentDetail.chapters.length} 章節`;
-      header.append(heading, countPill);
-      paneEl.appendChild(header);
-
-      if (currentDetail.overview) {
-        const overviewBox = document.createElement("div");
-        overviewBox.className = "vod-chapters-overview";
-        overviewBox.textContent = currentDetail.overview;
-        paneEl.appendChild(overviewBox);
-      }
-
       const list = document.createElement("div");
       list.className = "vod-chapters-list";
       list.addEventListener("scroll", () => {
         userScrolledUntil = Date.now() + 4000;
       }, { passive: true });
+
+      if (currentDetail.overview) {
+        const overviewBox = document.createElement("div");
+        overviewBox.className = "vod-chapters-overview";
+        overviewBox.textContent = currentDetail.overview;
+        list.appendChild(overviewBox);
+      }
 
       currentDetail.chapters.forEach((ch, idx) => {
         const item = document.createElement("button");
