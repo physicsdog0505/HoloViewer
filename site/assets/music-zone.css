@@ -1388,12 +1388,22 @@ body.has-pocket-overlay .mz-browse-view {
 
 /* Contextual return pill when arriving from a Talent Zone (e.g. /ayame/) */
 .mz-talent-origin-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
   text-decoration: none;
   border-color: rgba(164, 61, 88, 0.36);
   background: rgba(164, 61, 88, 0.1);
   color: #8f2b46;
   font-weight: 700;
   white-space: nowrap;
+}
+.mz-talent-origin-pill .talent-origin-pill-ico {
+  width: 18px;
+  height: 18px;
+  object-fit: contain;
+  display: block;
+  flex: 0 0 auto;
 }
 .mz-talent-origin-pill:hover {
   background: rgba(164, 61, 88, 0.18);

@@ -6,10 +6,16 @@
     ayame: {
       href: "/ayame/",
       channelId: "UC7fk0CB07ly8oSl0aqKkqFg",
+      icon: "/assets/talent/ayame/poyoyo.svg",
       label: {
         zh: "← 百鬼專區",
         ja: "← 百鬼あやめ専区",
         en: "← Ayame Zone",
+      },
+      ariaLabel: {
+        zh: "返回百鬼組集散地",
+        ja: "百鬼あやめ専区へ戻る",
+        en: "Back to Ayame Zone",
       },
     },
   };
@@ -61,7 +67,6 @@
     } catch {
       // ignore
     }
-    document.body.classList.remove("has-talent-origin");
     document.querySelectorAll("[data-talent-origin-pill]").forEach((el) => el.remove());
   }
 
@@ -79,15 +84,41 @@
     a.href = cfg.href;
     a.className = extraClass;
     a.setAttribute("data-talent-origin-pill", "1");
+    if (cfg.icon) {
+      const img = document.createElement("img");
+      img.src = cfg.icon;
+      img.alt = "";
+      img.className = "talent-origin-pill-ico";
+      img.setAttribute("aria-hidden", "true");
+      a.appendChild(img);
+    }
     const lang = getLang();
-    a.textContent = (cfg.label && cfg.label[lang]) || cfg.label.zh;
+    const txt = document.createElement("span");
+    txt.textContent = (cfg.label && cfg.label[lang]) || cfg.label.zh;
+    a.appendChild(txt);
     return a;
+  }
+
+  function swapMobileHomeToTalent(cfg) {
+    const homeLink = document.querySelector('.mobile-bottom-dock a[data-mobile-dock-route="home"]');
+    if (!homeLink || homeLink.classList.contains("is-talent-home")) return;
+    const lang = getLang();
+    homeLink.href = cfg.href;
+    homeLink.classList.add("is-talent-home");
+    homeLink.setAttribute("aria-label", (cfg.ariaLabel && cfg.ariaLabel[lang]) || cfg.ariaLabel.zh);
+    homeLink.innerHTML = "";
+    const img = document.createElement("img");
+    img.src = cfg.icon;
+    img.alt = "";
+    img.className = "dock-mascot-icon";
+    img.setAttribute("aria-hidden", "true");
+    homeLink.appendChild(img);
   }
 
   function mountPills() {
     const path = String(location.pathname || "/");
 
-    // 1. Inside a talent zone -> record origin for this tab
+    // 1. Inside a talent zone -> record origin for this tab (mobile dock stays normal Home 🏠)
     for (const [slug, cfg] of Object.entries(TALENTS)) {
       if (path === cfg.href || path === cfg.href.replace(/\/$/, "")) {
         setOrigin(slug);
@@ -95,7 +126,7 @@
       }
     }
 
-    // 2. Viewer or Music Zone -> show contextual back-pill if originated from a talent zone
+    // 2. Viewer or Music Zone -> show contextual return control
     const isViewer = path.startsWith("/viewer");
     const isMusic = path === "/m" || path.startsWith("/m/");
     if (isViewer || isMusic) {
@@ -105,18 +136,14 @@
       if (!cfg) return;
 
       if (isViewer) {
-        document.body.classList.add("has-talent-origin");
+        // Desktop topbar pill
         const topbar = document.querySelector(".viewer-topbar");
         if (topbar && !topbar.querySelector("[data-talent-origin-pill]")) {
           topbar.insertBefore(buildPill(cfg, "talent-origin-pill"), topbar.firstChild);
         }
-        const shell = document.querySelector(".viewer-shell");
-        if (shell && !shell.querySelector(".talent-origin-mobile-bar")) {
-          const bar = document.createElement("div");
-          bar.className = "talent-origin-mobile-bar";
-          bar.setAttribute("data-talent-origin-pill", "1");
-          bar.appendChild(buildPill(cfg, "talent-origin-pill talent-origin-pill--mobile"));
-          shell.insertBefore(bar, shell.firstChild);
+        // Mobile bottom dock: swap Home 🏠 to talent mascot icon (zero extra vertical chrome!)
+        if (cfg.icon) {
+          swapMobileHomeToTalent(cfg);
         }
       } else if (isMusic) {
         const actions = document.querySelector(".mz-topbar-actions");

@@ -218,4 +218,38 @@ button,input,select{font:inherit}
     letter-spacing:-.03em;
     line-height:1
   }
+  .mobile-bottom-dock a[data-mobile-dock-route="music"] span{
+    width:36px;
+    height:36px;
+    border-radius:999px;
+    background:linear-gradient(135deg,#d15684 0%,#8f67d6 55%,#5299e6 100%);
+    color:#fff;
+    font-size:20px;
+    font-weight:800;
+    border:1.5px solid rgba(255,255,255,.72);
+    box-shadow:0 3px 10px rgba(143,103,214,.32),inset 0 1px 0 rgba(255,255,255,.35);
+    transition:transform .15s ease,box-shadow .15s ease
+  }
+  .mobile-bottom-dock a[data-mobile-dock-route="music"]:active span{
+    transform:scale(.94)
+  }
+  html[data-theme="dark"] .mobile-bottom-dock a[data-mobile-dock-route="music"] span{
+    border-color:rgba(255,255,255,.26);
+    box-shadow:0 3px 12px rgba(143,103,214,.42),inset 0 1px 0 rgba(255,255,255,.28)
+  }
+  .mobile-bottom-dock a.is-talent-home{
+    background:rgba(164,61,88,.10);
+    border:1px solid rgba(164,61,88,.24);
+  }
+  html[data-theme="dark"] .mobile-bottom-dock a.is-talent-home{
+    background:rgba(232,126,154,.14);
+    border-color:rgba(232,126,154,.30);
+  }
+  .mobile-bottom-dock .dock-mascot-icon{
+    width:32px;
+    height:32px;
+    object-fit:contain;
+    display:block;
+    filter:drop-shadow(0 1px 2px rgba(0,0,0,.18))
+  }
 }
