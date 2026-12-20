@@ -6,6 +6,8 @@
 
 ## 給 AI 助手的完整功能與操作規範
 - [HoloDocchi 完整功能與使用指南（Full AI Reference）](https://holodocchi.com/llms-full.txt): 包含全站所有公開功能、網址規則、操作步驟、搜尋語法、分享參數與使用邊界。
+- [今日直播與進行中連動速查表](https://holodocchi.com/ai/v1/today.json): 回傳今日正在直播、即將開始與進行中多人連動的精簡 JSON（含現成單窗與多視窗觀看網址），邊緣快取 2 分鐘，不需開啟瀏覽器即可快速組裝今日多視窗連結。
+- [公開系統體檢與資料新鮮度摘要](https://holodocchi.com/ai/v1/status.json): 回傳今日直播更新時間、今日 PTT 專串狀態（ok／empty／unavailable）、歷史直播涵蓋月份區間、中文字幕影片總數與歌回成員數，邊緣快取 3 分鐘，用於快速排查「今天 PTT 是否停更」「資料涵蓋範圍」等客服問題。
 
 ## 主要功能入口
 - [今日直播（首頁）](https://holodocchi.com/): 即時查看 Hololive、HOLOSTARS、mekPark 正在直播、即將開始與已結束的節目，含月份生日／紀念日行程表與卡片單擊多選開啟多視角。

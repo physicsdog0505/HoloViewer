@@ -10,6 +10,8 @@
 
 const MUSIC_ROUTE_RE = /^\/m\/([A-Za-z0-9_-]{11})(?:\/(\d+))?\/?$/;
 const VIEWER_VIDEO_ID_RE = /^[A-Za-z0-9_-]{11}$/;
+const PUBLIC_API_BASE = "https://holoviewer-public-api.singlebagel.workers.dev";
+const YOUTUBE_STATIC_BASE = "https://holoviewer-youtube-static-assets.singlebagel.workers.dev";
 const VOD_SUBTITLE_BASE = "https://holoviewer-vod-subtitles-static-assets.singlebagel.workers.dev";
 const SEARCH_ENGINE_BOT_RE = /\b(googlebot|bingbot|slurp|baiduspider|yandexbot|duckduckbot|sogou|applebot(?!-extended))\b/i;
 const AI_AGENT_UA_RE = /\b(chatgpt-user|oai-searchbot|gptbot|claude-user|claudebot|claude-web|anthropic-ai|perplexity-user|perplexitybot|google-extended|gemini-deep-research|mistralai-user|deepseek|meta-externalagent|meta-externalfetcher|cohere-ai|youbot|duckassistbot|diffbot|firecrawl|jina|tavily|exa)\b/i;
@@ -24,6 +26,207 @@ export function isAiAgentOrMarkdownRequest(request) {
     return false;
   }
   return AI_AGENT_UA_RE.test(ua);
+}
+
+function taipeiTodayYmd() {
+  try {
+    return new Intl.DateTimeFormat("en-CA", {
+      timeZone: "Asia/Taipei",
+      year: "numeric",
+      month: "2-digit",
+      day: "2-digit",
+    }).format(new Date());
+  } catch {
+    return new Date(Date.now() + 8 * 3600 * 1000).toISOString().slice(0, 10);
+  }
+}
+
+async function fetchUpstreamJson(targetUrl, timeoutMs = 4500) {
+  const res = await fetch(targetUrl, {
+    headers: { accept: "application/json", "user-agent": "HoloDocchi-AI-Summary/1" },
+    signal: AbortSignal.timeout(timeoutMs),
+  });
+  if (!res.ok) return null;
+  return res.json();
+}
+
+function jsonResponse(payload, maxAgeSec, sMaxAgeSec, isHead = false) {
+  return new Response(isHead ? null : JSON.stringify(payload), {
+    status: 200,
+    headers: {
+      "content-type": "application/json; charset=utf-8",
+      "cache-control": `public, max-age=${maxAgeSec}, s-maxage=${sMaxAgeSec}`,
+      "x-content-type-options": "nosniff",
+      "access-control-allow-origin": "*",
+    },
+  });
+}
+
+async function withEdgeCache(request, url, ctx, ttlMaxAge, ttlSMaxAge, producer) {
+  const isHead = request.method === "HEAD";
+  const cache = typeof caches !== "undefined" && caches?.default ? caches.default : null;
+  const cacheKey = new Request(`${url.origin}${url.pathname}`, { method: "GET" });
+  if (cache) {
+    const hit = await cache.match(cacheKey);
+    if (hit) {
+      return isHead ? new Response(null, { status: hit.status, headers: hit.headers }) : hit;
+    }
+  }
+  const payload = await producer();
+  const fullRes = jsonResponse(payload, ttlMaxAge, ttlSMaxAge, false);
+  if (cache) {
+    const putPromise = cache.put(cacheKey, fullRes.clone());
+    if (ctx && typeof ctx.waitUntil === "function") ctx.waitUntil(putPromise);
+    else await putPromise;
+  }
+  return isHead ? new Response(null, { status: fullRes.status, headers: fullRes.headers }) : fullRes;
+}
+
+function compactStream(s, origin) {
+  const id = String(s?.video_id || "").trim();
+  if (!VIEWER_VIDEO_ID_RE.test(id)) return null;
+  return {
+    video_id: id,
+    title: cleanOneLine(s?.title || "", 120),
+    channel_name: cleanOneLine(s?.channel_name || "", 60),
+    group: String(s?.group || "").toLowerCase() || "other",
+    state: String(s?.lifecycle_state || s?.state || "").toLowerCase() || "unknown",
+    start_at: s?.start_at || s?.actual_start || s?.scheduled_start || null,
+    viewer_url: `${origin}/viewer/?stream=${id}`,
+  };
+}
+
+async function handleAiToday(request, url, ctx) {
+  const origin = "https://holodocchi.com";
+  return withEdgeCache(request, url, ctx, 60, 120, async () => {
+    const today = taipeiTodayYmd();
+    const [catalogRes, collabRes] = await Promise.allSettled([
+      fetchUpstreamJson(`${PUBLIC_API_BASE}/v1/catalog/today`, 4500),
+      fetchUpstreamJson(`${PUBLIC_API_BASE}/v1/collab/live`, 4500),
+    ]);
+    const catalog = catalogRes.status === "fulfilled" ? catalogRes.value : null;
+    const collab = collabRes.status === "fulfilled" ? collabRes.value : null;
+    const allStreams = Array.isArray(catalog?.streams) ? catalog.streams : [];
+    const live = [];
+    const upcoming = [];
+    let endedCount = 0;
+    for (const raw of allStreams) {
+      const item = compactStream(raw, origin);
+      if (!item) continue;
+      if (item.state === "live") live.push(item);
+      else if (item.state === "upcoming" || item.state === "waiting") upcoming.push(item);
+      else if (item.state === "ended") endedCount += 1;
+    }
+    const activeCollabs = [];
+    for (const ev of Array.isArray(collab?.events) ? collab.events : []) {
+      const ids = (Array.isArray(ev?.streams) ? ev.streams : [])
+        .map((st) => String(st?.video_id || "").trim())
+        .filter((id) => VIEWER_VIDEO_ID_RE.test(id));
+      const uniqueIds = [...new Set(ids)];
+      if (uniqueIds.length < 2) continue;
+      activeCollabs.push({
+        label: cleanOneLine(ev?.label || "多人連動", 80),
+        channels: (Array.isArray(ev?.streams) ? ev.streams : [])
+          .map((st) => cleanOneLine(st?.channel_name || "", 40))
+          .filter(Boolean),
+        video_ids: uniqueIds,
+        multiview_url: `${origin}/viewer/?streams=${uniqueIds.join(",")}`,
+      });
+    }
+    return {
+      schema_version: 1,
+      day: today,
+      generated_at: new Date().toISOString(),
+      source_as_of: catalog?.as_of || null,
+      status: catalog ? "ok" : "unavailable",
+      counts: {
+        live: live.length,
+        upcoming: upcoming.length,
+        ended: endedCount,
+        active_collabs: activeCollabs.length,
+      },
+      live,
+      upcoming: upcoming.slice(0, 40),
+      active_collabs: activeCollabs,
+      multiview_tip: "可任選多個 video_id 組成 https://holodocchi.com/viewer/?streams={id1},{id2},...",
+    };
+  });
+}
+
+async function handleAiStatus(request, url, env, ctx) {
+  return withEdgeCache(request, url, ctx, 60, 180, async () => {
+    const today = taipeiTodayYmd();
+    const [catalogRes, pttRes, ytRes, subRes, musicRes] = await Promise.allSettled([
+      fetchUpstreamJson(`${PUBLIC_API_BASE}/v1/catalog/today`, 4000),
+      fetchUpstreamJson(`${PUBLIC_API_BASE}/v1/ptt/today?day=${encodeURIComponent(today)}&limit=1`, 4000),
+      fetchUpstreamJson(`${YOUTUBE_STATIC_BASE}/youtube/v1/manifest.json`, 4000),
+      fetchUpstreamJson(`${VOD_SUBTITLE_BASE}/data/subtitles/index.json`, 4000),
+      env.ASSETS.fetch(new Request(new URL("/music/v1/index/members.json", url.origin)))
+        .then((r) => (r.ok ? r.json() : null)),
+    ]);
+
+    const catalog = catalogRes.status === "fulfilled" ? catalogRes.value : null;
+    const ptt = pttRes.status === "fulfilled" ? pttRes.value : null;
+    const yt = ytRes.status === "fulfilled" ? ytRes.value : null;
+    const sub = subRes.status === "fulfilled" ? subRes.value : null;
+    const music = musicRes.status === "fulfilled" ? musicRes.value : null;
+
+    const months = Array.isArray(yt?.months)
+      ? yt.months.map((m) => String(m?.month || "")).filter((m) => /^\d{4}-\d{2}$/.test(m)).sort()
+      : [];
+    const pttPushes = Array.isArray(ptt?.pushes) ? ptt.pushes : [];
+
+    return {
+      schema_version: 1,
+      day: today,
+      generated_at: new Date().toISOString(),
+      surfaces: {
+        live_catalog: catalog
+          ? {
+              status: String(catalog?.freshness?.status || "ok"),
+              as_of: catalog?.as_of || null,
+              last_success_at: catalog?.freshness?.last_success_at || null,
+              stream_count: Array.isArray(catalog?.streams) ? catalog.streams.length : 0,
+            }
+          : { status: "unavailable" },
+        ptt_today: ptt
+          ? {
+              status: pttPushes.length > 0 ? String(ptt?.freshness?.status || "ok") : "empty",
+              day: ptt?.day || today,
+              as_of: ptt?.as_of || null,
+              last_success_at: ptt?.freshness?.last_success_at || null,
+              has_pushes: pttPushes.length > 0,
+            }
+          : { status: "unavailable", day: today },
+        history_streams: months.length
+          ? {
+              status: "ok",
+              first_month: months[0],
+              latest_month: months[months.length - 1],
+              month_count: months.length,
+            }
+          : { status: "unavailable" },
+        zh_subtitles: sub
+          ? {
+              status: "ok",
+              video_count: Number(sub?.video_count || (Array.isArray(sub?.videos) ? sub.videos.length : 0)),
+            }
+          : { status: "unavailable" },
+        music: music
+          ? {
+              status: "ok",
+              member_count: Array.isArray(music?.members) ? music.members.length : 0,
+            }
+          : { status: "unavailable" },
+      },
+      data_state_definitions: {
+        organized: "站內已有完整整理資料",
+        pending: "剛開播或剛結束，資料尚未同步完成",
+        not_found: "目前索引中查無紀錄（不等於主播沒開播，可能為箱外頻道或別名差異）",
+        source_restricted: "原 YouTube 影片為私人、會員限定或已刪除，本站無法播放",
+      },
+    };
+  });
 }
 
 function cleanOneLine(text, maxLen) {
@@ -364,11 +567,21 @@ function rewriteHtml(htmlRes, meta) {
 }
 
 export default {
-  async fetch(request, env) {
+  async fetch(request, env, ctx) {
     const url = new URL(request.url);
 
-    // -2. Explicit UTF-8 content-types for /llms.txt, /llms-full.txt, /robots.txt, /sitemap.xml
-    //     so browsers render Traditional Chinese without mojibake and never hit SPA fallback.
+    // -3. Edge-cached lightweight AI quick-lookup endpoints (/ai/v1/today.json, /ai/v1/status.json)
+    if (request.method === "GET" || request.method === "HEAD") {
+      if (url.pathname === "/ai/v1/today.json") {
+        return handleAiToday(request, url, ctx);
+      }
+      if (url.pathname === "/ai/v1/status.json") {
+        return handleAiStatus(request, url, env, ctx);
+      }
+    }
+
+    // -2. Explicit UTF-8 content-types & CDN caching for /llms.txt, /llms-full.txt, /robots.txt, /sitemap.xml
+    //     so browsers render Traditional Chinese without mojibake and CDN absorbs repeat AI fetches.
     if (
       (request.method === "GET" || request.method === "HEAD") &&
       (url.pathname === "/llms.txt" ||
@@ -384,6 +597,7 @@ export default {
             ? "application/xml; charset=utf-8"
             : "text/plain; charset=utf-8";
         headers.set("content-type", ct);
+        headers.set("cache-control", "public, max-age=300, s-maxage=3600");
         headers.set("x-content-type-options", "nosniff");
         return new Response(request.method === "HEAD" ? null : assetRes.body, {
           status: 200,

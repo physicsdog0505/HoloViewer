@@ -365,6 +365,104 @@ console.log("CROSS_YEAR_LOOKUP_OK");
         self.assertEqual(res.returncode, 0, f"Cross-year lookup test failed:\n{res.stderr}")
         self.assertIn("CROSS_YEAR_LOOKUP_OK", res.stdout)
 
+    def test_external_collab_aliases_and_ai_v1_worker_endpoints(self):
+        aliases = json.loads(
+            (ROOT / "site/assets/search/history-content-aliases.v1.json").read_text(encoding="utf-8")
+        )
+        groups = aliases["groups"]
+        self.assertTrue(
+            any("96貓" in g and "96猫" in g and "くろちゃん" in g for g in groups),
+            "Missing 96neko/くろちゃん alias group",
+        )
+
+        worker_test = r"""
+import assert from "node:assert/strict";
+import worker from "./cloudflare/worker.js";
+
+const origFetch = globalThis.fetch;
+globalThis.fetch = async (url) => {
+  const s = String(url);
+  if (s.includes("/v1/catalog/today")) {
+    return new Response(JSON.stringify({
+      as_of: "2026-12-20T06:40:00Z",
+      freshness: { status: "fresh", last_success_at: "2026-12-20T06:39:00Z" },
+      streams: [
+        { video_id: "AbCdEfGhIj1", title: "Live 1", channel_name: "百鬼あやめ", group: "hololive", lifecycle_state: "live", start_at: "2026-12-20T05:00:00Z" },
+        { video_id: "AbCdEfGhIj2", title: "Up 1", channel_name: "兎田ぺこら", group: "hololive", lifecycle_state: "upcoming", start_at: "2026-12-20T12:00:00Z" },
+      ],
+    }), { status: 200, headers: { "content-type": "application/json" } });
+  }
+  if (s.includes("/v1/collab/live")) {
+    return new Response(JSON.stringify({
+      events: [{ label: "APEX 連動", streams: [
+        { video_id: "AbCdEfGhIj1", channel_name: "百鬼あやめ" },
+        { video_id: "AbCdEfGhIj3", channel_name: "大空スバル" },
+      ]}],
+    }), { status: 200, headers: { "content-type": "application/json" } });
+  }
+  if (s.includes("/v1/ptt/today")) {
+    return new Response(JSON.stringify({
+      day: "2026-12-20",
+      as_of: "2026-12-20T06:40:00Z",
+      freshness: { status: "fresh", last_success_at: "2026-12-20T06:40:00Z" },
+      pushes: [{ push_id: "p1", content: "secret-should-not-leak" }],
+    }), { status: 200, headers: { "content-type": "application/json" } });
+  }
+  if (s.includes("/youtube/v1/manifest.json")) {
+    return new Response(JSON.stringify({
+      months: [{ month: "2017-09" }, { month: "2026-12" }],
+    }), { status: 200, headers: { "content-type": "application/json" } });
+  }
+  if (s.includes("/data/subtitles/index.json")) {
+    return new Response(JSON.stringify({ video_count: 1509 }), { status: 200, headers: { "content-type": "application/json" } });
+  }
+  return new Response("{}", { status: 404 });
+};
+
+const mockEnv = {
+  ASSETS: {
+    async fetch(req) {
+      if (new URL(req.url).pathname === "/music/v1/index/members.json") {
+        return new Response(JSON.stringify({ members: [{ id: 1 }, { id: 2 }] }), { status: 200 });
+      }
+      return new Response("not found", { status: 404 });
+    },
+  },
+};
+
+try {
+  const todayRes = await worker.fetch(new Request("https://holodocchi.com/ai/v1/today.json"), mockEnv, {});
+  assert.equal(todayRes.status, 200);
+  assert.match(todayRes.headers.get("cache-control"), /s-maxage=120/);
+  const todayText = await todayRes.text();
+  assert.ok(!todayText.includes("workers.dev"), "today.json must not leak internal workers.dev URLs");
+  const todayJson = JSON.parse(todayText);
+  assert.equal(todayJson.counts.live, 1);
+  assert.equal(todayJson.counts.upcoming, 1);
+  assert.equal(todayJson.counts.active_collabs, 1);
+  assert.equal(todayJson.active_collabs[0].multiview_url, "https://holodocchi.com/viewer/?streams=AbCdEfGhIj1,AbCdEfGhIj3");
+
+  const statusRes = await worker.fetch(new Request("https://holodocchi.com/ai/v1/status.json"), mockEnv, {});
+  assert.equal(statusRes.status, 200);
+  assert.match(statusRes.headers.get("cache-control"), /s-maxage=180/);
+  const statusText = await statusRes.text();
+  assert.ok(!statusText.includes("workers.dev"), "status.json must not leak internal workers.dev URLs");
+  assert.ok(!statusText.includes("secret-should-not-leak"), "status.json must not leak PTT push contents");
+  const statusJson = JSON.parse(statusText);
+  assert.equal(statusJson.surfaces.ptt_today.has_pushes, true);
+  assert.equal(statusJson.surfaces.history_streams.first_month, "2017-09");
+  assert.equal(statusJson.surfaces.zh_subtitles.video_count, 1509);
+  assert.equal(statusJson.surfaces.music.member_count, 2);
+
+  console.log("AI_V1_ENDPOINTS_OK");
+} finally {
+  globalThis.fetch = origFetch;
+}
+"""
+        r = subprocess.run(["node", "--input-type=module", "-e", worker_test], cwd=ROOT, capture_output=True, text=True)
+        self.assertEqual(r.returncode, 0, f"AI v1 endpoint test failed:\n{r.stderr}")
+        self.assertIn("AI_V1_ENDPOINTS_OK", r.stdout)
+
     def test_local_release_ai_guide_gate_passes_on_synced_repo(self):
         res = ai_guide_gate(ROOT)
         self.assertEqual(res["status"], "PASS")

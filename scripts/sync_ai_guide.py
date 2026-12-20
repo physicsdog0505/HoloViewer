@@ -76,6 +76,10 @@ def render_llms_txt(data: dict) -> str:
         "",
         "## 給 AI 助手的完整功能與操作規範",
         f"- [{site['name']} 完整功能與使用指南（Full AI Reference）]({site['llms_full_url']}): 包含全站所有公開功能、網址規則、操作步驟、搜尋語法、分享參數與使用邊界。",
+    ])
+    for ep in data.get("ai_endpoints") or []:
+        lines.append(f"- [{ep['title']}]({ep['url']}): {ep['summary']}")
+    lines.extend([
         "",
         "## 主要功能入口",
     ])
@@ -111,6 +115,13 @@ def render_llms_full_txt(data: dict) -> str:
         lines.append("## 給 AI 助手的指示（客服模式）")
         for item in instructions:
             lines.append(f"- {item}")
+        lines.append("")
+
+    ai_endpoints = data.get("ai_endpoints") or []
+    if ai_endpoints:
+        lines.append("## AI 專用輕量速查端點（免開瀏覽器，邊緣快取）")
+        for ep in ai_endpoints:
+            lines.append(f"- **{ep['title']}**：`{ep['url']}` — {ep['summary']}")
         lines.append("")
 
     lines.extend([

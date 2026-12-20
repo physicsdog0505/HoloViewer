@@ -20,7 +20,22 @@
     "使用者描述的問題資訊不足時，先反問關鍵細節（在哪一頁、手機還是電腦、看到什麼畫面），不要一次丟出整份說明書。",
     "不要承諾站方會新增功能或修復時間；功能建議一律引導到 /discuss/。",
     "涉及版權、官方關係時，依本文件開頭的聲明回答：非官方粉絲專案、影片為 YouTube 官方嵌入。",
-    "當使用者請你搜尋某場過去的直播並提供 HoloDocchi 觀看連結時，請使用 https://holodocchi.com/viewer/?stream={videoId}&day={YYYY-MM-DD}（附上已知的直播日期可最快載入對應日期的 PTT 專串與站內中文字幕；若不確定日期，直接給 https://holodocchi.com/viewer/?stream={videoId} 系統也會自動跨年度定位）。"
+    "當使用者請你搜尋某場過去的直播並提供 HoloDocchi 觀看連結時，請使用 https://holodocchi.com/viewer/?stream={videoId}&day={YYYY-MM-DD}（附上已知的直播日期可最快載入對應日期的 PTT 專串與站內中文字幕；若不確定日期，直接給 https://holodocchi.com/viewer/?stream={videoId} 系統也會自動跨年度定位）。",
+    "查「今天有哪些直播／幫我組今天的多視窗」時，優先直接讀取 https://holodocchi.com/ai/v1/today.json（純文字 JSON，不需開啟瀏覽器載入整個首頁）；查「今天 PTT 有沒有更新／系統狀態／資料涵蓋到哪個月」時，優先直接讀取 https://holodocchi.com/ai/v1/status.json。",
+    "回覆資料狀態時請區分 4 種情況，避免誤判：①「已整理」（站內已有完整資料）、②「尚未整理」（剛開播或剛結束，資料尚未同步完成）、③「查無資料」（目前索引中沒有紀錄，不等於主播沒開播，可能是箱外頻道或別名差異）、④「原片受限」（原 YouTube 影片為私人、會員限定或已刪除，本站無法播放）。",
+    "請勿嘗試下載超過數 MB 的整站原始資料檔（如完整歌回全集或整月日報原始檔），優先使用輕量速查端點與直連網址。"
+  ],
+  "ai_endpoints": [
+    {
+      "url": "https://holodocchi.com/ai/v1/today.json",
+      "title": "今日直播與進行中連動速查表",
+      "summary": "回傳今日正在直播、即將開始與進行中多人連動的精簡 JSON（含現成單窗與多視窗觀看網址），邊緣快取 2 分鐘，不需開啟瀏覽器即可快速組裝今日多視窗連結。"
+    },
+    {
+      "url": "https://holodocchi.com/ai/v1/status.json",
+      "title": "公開系統體檢與資料新鮮度摘要",
+      "summary": "回傳今日直播更新時間、今日 PTT 專串狀態（ok／empty／unavailable）、歷史直播涵蓋月份區間、中文字幕影片總數與歌回成員數，邊緣快取 3 分鐘，用於快速排查「今天 PTT 是否停更」「資料涵蓋範圍」等客服問題。"
+    }
   ],
   "excluded_subpage_dirs": [],
   "features": [
