@@ -367,6 +367,32 @@ export default {
   async fetch(request, env) {
     const url = new URL(request.url);
 
+    // -2. Explicit UTF-8 content-types for /llms.txt, /llms-full.txt, /robots.txt, /sitemap.xml
+    //     so browsers render Traditional Chinese without mojibake and never hit SPA fallback.
+    if (
+      (request.method === "GET" || request.method === "HEAD") &&
+      (url.pathname === "/llms.txt" ||
+        url.pathname === "/llms-full.txt" ||
+        url.pathname === "/robots.txt" ||
+        url.pathname === "/sitemap.xml")
+    ) {
+      const assetRes = await env.ASSETS.fetch(request);
+      if (assetRes.ok) {
+        const headers = new Headers(assetRes.headers);
+        const ct =
+          url.pathname === "/sitemap.xml"
+            ? "application/xml; charset=utf-8"
+            : "text/plain; charset=utf-8";
+        headers.set("content-type", ct);
+        headers.set("x-content-type-options", "nosniff");
+        return new Response(request.method === "HEAD" ? null : assetRes.body, {
+          status: 200,
+          headers,
+        });
+      }
+      return assetRes;
+    }
+
     // -1. Homepage AI guide negotiation: serve /llms-full.txt directly to AI fetchers
     //     or `Accept: text/markdown` clients, while keeping human browsers & search bots untouched.
     if (

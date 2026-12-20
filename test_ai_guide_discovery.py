@@ -54,7 +54,7 @@ class AiGuideDiscoveryTests(unittest.TestCase):
     def test_homepage_contains_invisible_ai_metadata_and_valid_json_ld(self):
         html = (ROOT / "site/index.html").read_text(encoding="utf-8")
         self.assertIn(
-            '<link rel="alternate" type="text/markdown" href="/llms.txt" title="HoloDocchi AI Guide">',
+            '<link rel="alternate" type="text/markdown" href="/llms.txt" title="HoloDocchi AI Reference">',
             html,
         )
         self.assertIn(
@@ -196,6 +196,90 @@ console.log("WORKER_AI_NEGOTIATION_OK");
             f"Node worker test failed:\nSTDOUT:\n{result.stdout}\nSTDERR:\n{result.stderr}",
         )
         self.assertIn("WORKER_AI_NEGOTIATION_OK", result.stdout)
+
+    def test_all_pages_have_llms_alternate_link_and_ai_help_assets(self):
+        pages = [ROOT / "site/index.html"] + sorted((ROOT / "site").glob("*/index.html"))
+        self.assertGreaterEqual(len(pages), 11)
+        for p in pages:
+            text = p.read_text(encoding="utf-8")
+            self.assertIn(
+                '<link rel="alternate" type="text/markdown" href="/llms.txt" title="HoloDocchi AI Reference">',
+                text,
+                f"Missing AI Reference link in {p.relative_to(ROOT)}",
+            )
+            self.assertIn("/assets/ai-help.css", text, f"Missing ai-help.css in {p.relative_to(ROOT)}")
+            self.assertIn("/assets/ai-help.js", text, f"Missing ai-help.js in {p.relative_to(ROOT)}")
+
+        js = (ROOT / "site/assets/ai-help.js").read_text(encoding="utf-8")
+        self.assertIn("請先讀 https://holodocchi.com/llms-full.txt，然後當 HoloDocchi 的客服，用繁體中文回答我操作上的問題。", js)
+        for bad in ("eval(", "document.write(", "innerHTML"):
+            self.assertNotIn(bad, js)
+        res = subprocess.run(["node", "--check", "site/assets/ai-help.js"], cwd=ROOT, capture_output=True, text=True)
+        self.assertEqual(res.returncode, 0, res.stderr)
+
+    def test_robots_sitemap_utf8_and_ai_guide_enhancements(self):
+        robots = (ROOT / "site/robots.txt").read_text(encoding="utf-8")
+        self.assertIn("https://holodocchi.com/llms.txt", robots)
+        self.assertIn("Sitemap: https://holodocchi.com/sitemap.xml", robots)
+
+        sitemap = (ROOT / "site/sitemap.xml").read_text(encoding="utf-8")
+        self.assertIn("<urlset", sitemap)
+        self.assertIn("https://holodocchi.com/llms-full.txt", sitemap)
+
+        llms = (ROOT / "site/llms.txt").read_text(encoding="utf-8")
+        full = (ROOT / "site/llms-full.txt").read_text(encoding="utf-8")
+        self.assertIn("文件更新日期：", llms)
+        self.assertIn("文件更新日期", full)
+        self.assertIn("## 給 AI 助手的指示（客服模式）", full)
+        self.assertLess(full.index("## 給 AI 助手的指示（客服模式）"), full.index("## 1. "))
+        for faq_q in (
+            "影片播不了／黑畫面？",
+            "中文字幕沒出現？",
+            "多視角聲音疊在一起？",
+            "點卡片沒有直接開始看？",
+            "同時視聽對不齊？",
+            "歌回跳過雜談跳錯位置？",
+        ):
+            self.assertIn(faq_q, full)
+        # Item 6: no 「收錄」 anywhere in AI guide outputs
+        self.assertNotIn("收錄", llms)
+        self.assertNotIn("收錄", full)
+        self.assertNotIn("收錄", (ROOT / "data/ai_guide.v1.json").read_text(encoding="utf-8"))
+
+        # Worker returns explicit UTF-8 for llms.txt, llms-full.txt, robots.txt, sitemap.xml
+        check_script = r"""
+import assert from "node:assert/strict";
+import fs from "node:fs";
+import path from "node:path";
+import worker from "./cloudflare/worker.js";
+const siteDir = path.resolve("./site");
+const mockEnv = {
+  ASSETS: {
+    async fetch(req) {
+      const u = new URL(req.url);
+      const rel = u.pathname.replace(/^\/+/, "");
+      return new Response(fs.readFileSync(path.join(siteDir, rel)), {
+        status: 200,
+        headers: { "content-type": "text/plain" },
+      });
+    },
+  },
+};
+for (const [p, expectedCt] of [
+  ["/llms.txt", "text/plain; charset=utf-8"],
+  ["/llms-full.txt", "text/plain; charset=utf-8"],
+  ["/robots.txt", "text/plain; charset=utf-8"],
+  ["/sitemap.xml", "application/xml; charset=utf-8"],
+]) {
+  const res = await worker.fetch(new Request("https://holodocchi.com" + p), mockEnv);
+  assert.equal(res.status, 200);
+  assert.equal(res.headers.get("content-type"), expectedCt);
+}
+console.log("UTF8_STATIC_OK");
+"""
+        r = subprocess.run(["node", "--input-type=module", "-e", check_script], cwd=ROOT, capture_output=True, text=True)
+        self.assertEqual(r.returncode, 0, r.stderr)
+        self.assertIn("UTF8_STATIC_OK", r.stdout)
 
     def test_local_release_ai_guide_gate_passes_on_synced_repo(self):
         res = ai_guide_gate(ROOT)

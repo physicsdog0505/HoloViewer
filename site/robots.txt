@@ -1,0 +1,8 @@
+# HoloDocchi robots.txt
+# AI Reference: https://holodocchi.com/llms.txt
+# Full AI Reference: https://holodocchi.com/llms-full.txt
+
+User-agent: *
+Allow: /
+
+Sitemap: https://holodocchi.com/sitemap.xml

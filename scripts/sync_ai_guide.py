@@ -63,16 +63,22 @@ def find_uncovered_subpages(repo: Path, data: dict) -> list[str]:
 def render_llms_txt(data: dict) -> str:
     site = data["site"]
     base = site["url"].rstrip("/")
+    updated_at = site.get("updated_at", "")
     lines = [
         f"# {site['name']}",
         "",
+    ]
+    if updated_at:
+        lines.append(f"文件更新日期：{updated_at}")
+        lines.append("")
+    lines.extend([
         f"> {site['tagline']}",
         "",
         "## 給 AI 助手的完整功能與操作規範",
         f"- [{site['name']} 完整功能與使用指南（Full AI Reference）]({site['llms_full_url']}): 包含全站所有公開功能、網址規則、操作步驟、搜尋語法、分享參數與使用邊界。",
         "",
         "## 主要功能入口",
-    ]
+    ])
     for feat in data["features"]:
         route = feat["route"]
         full_url = f"{base}{route}" if route.startswith("/") else route
@@ -84,18 +90,33 @@ def render_llms_txt(data: dict) -> str:
 def render_llms_full_txt(data: dict) -> str:
     site = data["site"]
     base = site["url"].rstrip("/")
+    updated_at = site.get("updated_at", "")
     lines = [
         f"# {site['name']} — 全站公開功能、操作指南與使用規範（Full AI Reference）",
         "",
+    ]
+    if updated_at:
+        lines.append(f"- **文件更新日期**：{updated_at}")
+    lines.extend([
         f"- **網站網址**：{site['url']}",
         f"- **性質**：{site['nature']}",
         f"- **語系**：{site['languages']}",
         f"- **跨裝置支援**：{site['devices']}",
         f"- **聲明**：{site['disclaimer']}",
         "",
+    ])
+
+    instructions = data.get("assistant_instructions") or []
+    if instructions:
+        lines.append("## 給 AI 助手的指示（客服模式）")
+        for item in instructions:
+            lines.append(f"- {item}")
+        lines.append("")
+
+    lines.extend([
         "---",
         "",
-    ]
+    ])
 
     for idx, feat in enumerate(data["features"], start=1):
         route = feat["route"]
