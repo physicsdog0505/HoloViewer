@@ -1634,8 +1634,12 @@
         if (btn.dataset.statSong === "1") {
           const songInput = document.getElementById("tzSongSearchInput");
           if (songInput) {
-            songInput.scrollIntoView({ behavior: "smooth", block: "center" });
-            songInput.focus();
+            const target = songInput.closest("section") || songInput;
+            const y = target.getBoundingClientRect().top + window.scrollY - 76;
+            window.scrollTo({ top: Math.max(0, y), behavior: "smooth" });
+            if (window.matchMedia && window.matchMedia("(hover: hover) and (pointer: fine)").matches) {
+              songInput.focus({ preventScroll: true });
+            }
           }
         } else {
           scrollToSubbar();

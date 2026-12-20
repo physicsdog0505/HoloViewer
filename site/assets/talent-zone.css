@@ -470,6 +470,11 @@ html[data-theme="dark"] .tz-title-main {
   .tz-search-inline {
     flex: 1 1 100%;
   }
+
+  .tz-search-box input,
+  .tz-search-inline input {
+    font-size: 16px;
+  }
 }
 
 /* Clickable Editorial Stat Strip — aligned pixel-perfectly to 640px */
