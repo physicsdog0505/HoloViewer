@@ -73,8 +73,9 @@ async function withEdgeCache(request, url, ctx, ttlMaxAge, ttlSMaxAge, producer,
     }
   }
   const payload = await producer();
-  const fullRes = jsonResponse(payload, ttlMaxAge, ttlSMaxAge, false);
-  if (cache) {
+  const isError = Boolean(payload && payload.status === "upstream_error");
+  const fullRes = jsonResponse(payload, isError ? 0 : ttlMaxAge, isError ? 0 : ttlSMaxAge, false);
+  if (cache && !isError) {
     const putPromise = cache.put(cacheKey, fullRes.clone());
     if (ctx && typeof ctx.waitUntil === "function") ctx.waitUntil(putPromise);
     else await putPromise;
@@ -221,8 +222,30 @@ async function handleAiFindVideo(request, url, env, ctx) {
       };
     }
 
+    if (!manifest || !Array.isArray(manifest.search_indexes)) {
+      return {
+        schema_version: 1,
+        status: "upstream_error",
+        query: {
+          member: resolvedMember ? resolvedMember.canonical_name : null,
+          channel_id: resolvedMember ? resolvedMember.channel_id : null,
+          q: rawQ || null,
+          year: year || null,
+          from_year: fromYear || null,
+        },
+        scanned_years: [],
+        failed_years: [],
+        available_years: [],
+        has_more_years: false,
+        next_year_url: null,
+        result_count: 0,
+        results: [],
+        note: "無法取得歷史直播年度索引清單（暫時性上游錯誤），請勿判定為查無影片，請稍後重試。",
+      };
+    }
+
     const currentYear = Number(taipeiTodayYmd().slice(0, 4)) || 2026;
-    const allSearchIndexes = (Array.isArray(manifest?.search_indexes) ? manifest.search_indexes : [])
+    const allSearchIndexes = manifest.search_indexes
       .filter((x) => x && /^\d{4}$/.test(String(x.year || "")) && typeof x.path === "string")
       .filter((x) => year ? true : Number(x.year) <= currentYear)
       .sort((a, b) => String(b.year).localeCompare(String(a.year)));
@@ -239,11 +262,19 @@ async function handleAiFindVideo(request, url, env, ctx) {
     }
 
     const scannedYears = [];
+    const failedYears = [];
+    const attemptedYears = [];
     const results = [];
     for (const entry of targetEntries) {
-      scannedYears.push(String(entry.year));
+      const entryYear = String(entry.year);
+      attemptedYears.push(entryYear);
       const idx = await fetchUpstreamJson(`${YOUTUBE_STATIC_BASE}/${entry.path.replace(/^\/+/, "")}`, 4500).catch(() => null);
-      const docs = Array.isArray(idx?.documents) ? idx.documents : [];
+      if (!idx || !Array.isArray(idx.documents)) {
+        failedYears.push(entryYear);
+        continue;
+      }
+      scannedYears.push(entryYear);
+      const docs = idx.documents;
       for (let i = docs.length - 1; i >= 0; i--) {
         const doc = docs[i];
         if (!doc || !VIEWER_VIDEO_ID_RE.test(String(doc.video_id || ""))) continue;
@@ -263,8 +294,8 @@ async function handleAiFindVideo(request, url, env, ctx) {
       if (results.length >= limit) break;
     }
 
-    const oldestScanned = scannedYears.length ? scannedYears[scannedYears.length - 1] : null;
-    const olderYears = oldestScanned ? allYears.filter((y) => y < oldestScanned) : [];
+    const oldestAttempted = attemptedYears.length ? attemptedYears[attemptedYears.length - 1] : null;
+    const olderYears = oldestAttempted ? allYears.filter((y) => y < oldestAttempted) : [];
     const hasMoreYears = olderYears.length > 0;
     const nextFromYear = hasMoreYears ? olderYears[0] : null;
     const nextUrl = nextFromYear
@@ -277,9 +308,11 @@ async function handleAiFindVideo(request, url, env, ctx) {
 
     const status = results.length
       ? "ok"
-      : hasMoreYears
-        ? "partial_not_found"
-        : "not_found";
+      : failedYears.length
+        ? "upstream_error"
+        : hasMoreYears
+          ? "partial_not_found"
+          : "not_found";
 
     return {
       schema_version: 1,
@@ -292,16 +325,21 @@ async function handleAiFindVideo(request, url, env, ctx) {
         from_year: fromYear || null,
       },
       scanned_years: scannedYears,
+      failed_years: failedYears,
       available_years: allYears,
       has_more_years: hasMoreYears,
       next_year_url: nextUrl,
       result_count: results.length,
       results,
       note: results.length
-        ? "點擊 viewer_url 會自動載入該月份歷史 PTT 專串與站內中文字幕（若有）。"
-        : hasMoreYears
-          ? `目前僅掃描 ${scannedYears.join(", ")} 年尚無結果（未掃描全部年份），請繼續呼叫 next_year_url 往下搜尋更早年份。`
-          : "已掃描全部歷史年份，查無符合條件的直播紀錄。",
+        ? failedYears.length
+          ? `點擊 viewer_url 會自動載入該月份歷史 PTT 專串與站內中文字幕（若有）。注意：${failedYears.join(", ")} 年索引暫時讀取失敗。`
+          : "點擊 viewer_url 會自動載入該月份歷史 PTT 專串與站內中文字幕（若有）。"
+        : failedYears.length
+          ? `無法取得 ${failedYears.join(", ")} 年的歷史索引（暫時性上游錯誤），請勿判定為查無影片，請稍後重試。`
+          : hasMoreYears
+            ? `目前僅掃描 ${scannedYears.join(", ")} 年尚無結果（未掃描全部年份），請繼續呼叫 next_year_url 往下搜尋更早年份。`
+            : "已掃描全部歷史年份，查無符合條件的直播紀錄。",
     };
   }, normKey);
 }
@@ -376,14 +414,17 @@ async function handleAiFindSong(request, url, env, ctx) {
         const res = await env.ASSETS.fetch(
           new Request(new URL(`/ai/v1/music/song-shards/${hex}.json`, url.origin))
         );
-        if (!res.ok) return [];
+        if (!res.ok) return { exactTitleHits: [], otherHits: [] };
         const data = await res.json();
-        const hits = [];
+        const exactTitleHits = [];
+        const otherHits = [];
         for (const item of Array.isArray(data?.s) ? data.s : []) {
           if (!matchesAllTokenGroups(`${item.t} ${item.a || ""}`, qTokens)) continue;
+          const isExactTitle = normQueryText(item.t) === normQ;
+          const target = isExactTitle ? exactTitleHits : otherHits;
           for (const perf of Array.isArray(item.p) ? item.p : []) {
             const [videoId, startSec, chName, day] = perf;
-            hits.push({
+            target.push({
               title: item.t,
               original_artist: item.a || null,
               singer: chName || null,
@@ -392,24 +433,31 @@ async function handleAiFindSong(request, url, env, ctx) {
               published_day: day || null,
               music_url: `${origin}/m/${videoId}/${startSec}`,
             });
-            if (hits.length >= limit) break;
+            if (target.length >= limit) break;
           }
-          if (hits.length >= limit) break;
+          if (exactTitleHits.length >= limit) break;
         }
-        return hits;
+        return { exactTitleHits, otherHits };
       };
 
-      const firstHits = await scanBucket(primaryBucket);
-      for (const h of firstHits) {
+      const first = await scanBucket(primaryBucket);
+      for (const h of first.exactTitleHits) {
         if (results.length < limit) results.push(h);
       }
-      // Stop immediately if the exact-title bucket already matched (saves up to 15 shard reads!)
-      if (results.length === 0) {
+      for (const h of first.otherHits) {
+        if (results.length < limit) results.push(h);
+      }
+      // Only early-stop when primaryBucket had an exact canonical title match (all same-title entries hash here).
+      // Artist queries (e.g. "LiSA"), partial titles, or fuzzy keywords span multiple shards and must scan until limit.
+      if (first.exactTitleHits.length === 0 && results.length < limit) {
         const rest = bucketOrder.slice(1);
         for (let i = 0; i < rest.length && results.length < limit; i += 4) {
           const batch = await Promise.all(rest.slice(i, i + 4).map(scanBucket));
-          for (const list of batch) {
-            for (const h of list) {
+          for (const bucketRes of batch) {
+            for (const h of bucketRes.exactTitleHits) {
+              if (results.length < limit) results.push(h);
+            }
+            for (const h of bucketRes.otherHits) {
               if (results.length < limit) results.push(h);
             }
           }

@@ -510,10 +510,12 @@ import path from "node:path";
 import worker from "./cloudflare/worker.js";
 
 const siteDir = path.resolve("./site");
+let songShardReads = 0;
 const mockEnv = {
   ASSETS: {
     async fetch(req) {
       const rel = new URL(req.url).pathname.replace(/^\/+/, "");
+      if (rel.startsWith("ai/v1/music/song-shards/")) songShardReads += 1;
       const fp = path.join(siteDir, rel);
       if (!fs.existsSync(fp)) return new Response("not found", { status: 404 });
       return new Response(fs.readFileSync(fp), { status: 200, headers: { "content-type": "application/json" } });
@@ -522,8 +524,12 @@ const mockEnv = {
 };
 
 const origFetch = globalThis.fetch;
+let failYear2025 = false;
 globalThis.fetch = async (url) => {
   const s = String(url);
+  if (failYear2025 && s.includes("years/2025.json")) {
+    return new Response("upstream error", { status: 503 });
+  }
   if (s.includes("/youtube/v1/manifest.json")) {
     return new Response(JSON.stringify({
       search_indexes: [
@@ -585,7 +591,23 @@ try {
   assert.equal(missJson.has_more_years, false);
   assert.equal(missJson.next_year_url, null);
 
-  // 2. find-song by song title only (using real built shards in site/ai/v1/music/)
+  // 1d. Year index fetch failure returns status=upstream_error (never falsely not_found) with max-age=0
+  failYear2025 = true;
+  const errRes = await worker.fetch(
+    new Request("https://holodocchi.com/ai/v1/find-video.json?member=" + encodeURIComponent("大小姐") + "&q=nonexistent_xyz"),
+    mockEnv,
+    {}
+  );
+  failYear2025 = false;
+  assert.equal(errRes.status, 200);
+  assert.match(errRes.headers.get("cache-control") || "", /max-age=0/);
+  const errJson = await errRes.json();
+  assert.equal(errJson.status, "upstream_error");
+  assert.deepEqual(errJson.failed_years, ["2025"]);
+  assert.deepEqual(errJson.scanned_years, ["2026", "2024"]);
+
+  // 2a. find-song by exact canonical song title early-stops after 1 shard read
+  songShardReads = 0;
   const sRes = await worker.fetch(
     new Request("https://holodocchi.com/ai/v1/find-song.json?q=" + encodeURIComponent("夜に駆ける")),
     mockEnv,
@@ -595,7 +617,23 @@ try {
   const sJson = await sRes.json();
   assert.equal(sJson.status, "ok");
   assert.ok(sJson.result_count >= 1);
+  assert.equal(songShardReads, 1);
   assert.match(sJson.results[0].music_url, /^https:\/\/holodocchi\.com\/m\/[A-Za-z0-9_-]{11}\/\d+$/);
+
+  // 2b. find-song by original artist (LiSA) scans beyond primary bucket and fills limit=15
+  songShardReads = 0;
+  const artistRes = await worker.fetch(
+    new Request("https://holodocchi.com/ai/v1/find-song.json?q=LiSA&limit=15"),
+    mockEnv,
+    {}
+  );
+  assert.equal(artistRes.status, 200);
+  const artistJson = await artistRes.json();
+  assert.equal(artistJson.status, "ok");
+  assert.equal(artistJson.result_count, 15);
+  assert.ok(songShardReads > 1);
+  const distinctTitles = new Set(artistJson.results.map((r) => r.title));
+  assert.ok(distinctTitles.size >= 2);
 
   // 3. find-song by member alias (大小姐)
   const mRes = await worker.fetch(
