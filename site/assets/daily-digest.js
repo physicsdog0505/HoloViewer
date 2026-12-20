@@ -5,6 +5,9 @@ const SCHEMA_VERSION=1;
 const KIND='holodocchi.daily_digest';
 const TAIPEI='Asia/Taipei';
 const DATE_RE=/^\d{4}-\d{2}-\d{2}$/;
+function i18n(){return window.HOLODOCCHI_DAILY_I18N||null}
+function activeLang(){return i18n()?.getLang?.()||'zh'}
+function tr(key,vars){return i18n()?.t?.(key,vars)??key}
 
 function el(tag,className,text){
   const node=document.createElement(tag);
@@ -58,13 +61,17 @@ function siteDateLabel(day){
   return (parts.weekday+' · '+parts.month+' '+parts.day+', '+parts.year).toUpperCase();
 }
 function config(){const cfg=window.HOLOVIEWER_CONFIG?.dailyDigest;return cfg&&typeof cfg==='object'?cfg:{}}
-function artifactUrl(day){
+function artifactUrl(day,lang='zh'){
   const cfg=config();
   const base=text(cfg.base).replace(/\/$/,'');
-  const template=text(cfg.pathTemplate);
+  let template=text(cfg.pathTemplate);
+  if(lang&&lang!=='zh'){
+    template=text(cfg.i18nPathTemplate)||(template.includes('/months/{month}.json')?template.replace('/months/{month}.json','/months/{lang}/{month}.json'):'');
+  }
   if(!template||!DATE_RE.test(day))return '';
   const month=day.slice(0,7);
   const path=template
+    .replaceAll('{lang}',encodeURIComponent(lang||'zh'))
     .replaceAll('{month}',encodeURIComponent(month))
     .replaceAll('{date}',encodeURIComponent(day));
   if(!path.startsWith('/'))return '';
@@ -112,12 +119,16 @@ function shortHeadline(value,max=42){
 function paragraphChunks(value,{min=2,max=3}={}){
   const raw=publicText(value);
   if(!raw)return [];
-  const sentences=raw.match(/[^。！？]+[。！？]?/g)?.map(item=>item.trim()).filter(Boolean)||[raw];
+  const sentences=activeLang()==='en'
+    ?(raw.split(/(?<=[.!?])\s+/).map(item=>item.trim()).filter(Boolean))
+    :(raw.match(/[^。！？]+[。！？]?/g)?.map(item=>item.trim()).filter(Boolean)||[raw]);
   if(sentences.length<=1)return [raw];
-  const target=Math.min(max,Math.max(min,Math.ceil(raw.length/150)));
+  const sep=activeLang()==='en'?' ':'';
+  const charPerChunk=activeLang()==='en'?320:150;
+  const target=Math.min(max,Math.max(min,Math.ceil(raw.length/charPerChunk)));
   const size=Math.ceil(sentences.length/target);
   const chunks=[];
-  for(let i=0;i<sentences.length;i+=size)chunks.push(sentences.slice(i,i+size).join(''));
+  for(let i=0;i<sentences.length;i+=size)chunks.push(sentences.slice(i,i+size).join(sep));
   return chunks.slice(0,max);
 }
 function appendParagraphs(parent,value,className){
@@ -255,6 +266,8 @@ function thumbnailImage(videoId,{loading='lazy'}={}){
   return img;
 }
 function publicTypeLabel(type){
+  if(text(type)==='concert')return '';
+  if(i18n()?.announcementType)return i18n().announcementType(type);
   return {
     merch_and_event:'活動・周邊',
     concert:'',
@@ -276,7 +289,7 @@ function streamReference(videoId,byId){
     if(img)head.append(img);
   }
   const copy=el('span','daily-stream-ref-copy');
-  copy.append(el('span','',clampText(row?.title||'直播資訊',62)));
+  copy.append(el('span','',clampText(row?.title||tr('streamInfoFallback'),62)));
   head.append(copy);
   details.append(head);
 
@@ -291,7 +304,7 @@ function streamReference(videoId,byId){
   }
   const href=text(row?.youtube_url)||youtubeUrl(videoId);
   if(href){
-    const link=el('a','daily-stream-youtube','在 YouTube 開啟 ↗');
+    const link=el('a','daily-stream-youtube',tr('openYoutube'));
     link.href=href;link.target='_blank';link.rel='noopener noreferrer';body.append(link);
   }
   details.append(body);
@@ -376,11 +389,11 @@ function storyDetailRail(ids,byId){
   };
   return shell;
 }
-function appendReferences(parent,ids,byId,{label='相關直播'}={}){
+function appendReferences(parent,ids,byId,{label=tr('relatedStreams')}={}){
   const valid=[...new Set((Array.isArray(ids)?ids:[]).map(String).filter(id=>byId.has(id)))];
   if(!valid.length)return;
   const drawer=el('details','daily-source-drawer');
-  drawer.append(el('summary','daily-source-drawer-label',label+' '+valid.length+' 場'));
+  drawer.append(el('summary','daily-source-drawer-label',tr('streamCountSuffix',{label,n:valid.length})));
   const refs=el('div','daily-stream-refs');
   valid.forEach(id=>refs.append(streamReference(id,byId)));
   drawer.append(refs);
@@ -396,8 +409,8 @@ function renderCoverage(target,artifact){
   const total=Number(artifact?.coverage?.total_streams||0);
   if(!total)return;
   const bar=el('div','daily-coverage daily-public-coverage');
-  bar.append(el('span','daily-coverage-label','本日收錄'));
-  bar.append(el('strong','',String(total)+' 場直播'));
+  bar.append(el('span','daily-coverage-label',tr('coverageLabel')));
+  bar.append(el('strong','',tr('coverageCount',{n:total})));
   target.append(bar);
 }
 function overviewLayoutLabEnabled(){
@@ -510,7 +523,7 @@ function renderOverview(target,artifact,byId){
   const overview=artifact?.overview||{};
   const highlights=Array.isArray(overview.highlights)?overview.highlights.map(overviewHighlightModel).filter(item=>item.title||item.summary):[];
   if(!highlights.length&&!publicText(overview.public_summary||overview.summary))return;
-  const wrap=section('今天發生什麼','daily-overview','brief');
+  const wrap=section(tr('todayHappened'),'daily-overview','brief');
   applyOverviewCopyLayout(wrap,'left');
   const intro=publicText(overview.public_summary||overview.summary);
   if(intro){
@@ -546,7 +559,7 @@ function renderOverview(target,artifact,byId){
         card.classList.add('is-jumpable');
         card.tabIndex=0;
         card.setAttribute('role','link');
-        card.setAttribute('aria-label','前往詳細主題：'+rawTitle);
+        card.setAttribute('aria-label',tr('goToTopic',{title:rawTitle}));
         const jump=()=>{
           const target=document.getElementById(targetId);
           if(target){
@@ -613,8 +626,8 @@ function renderRelatedClips(card,storyRow){
 
   const section=el('section','daily-related-clips');
   const head=el('div','daily-related-clips-head');
-  head.append(el('h4','daily-related-clips-title','精華剪輯'));
-  head.append(el('span','daily-related-clips-count',String(clips.length)+' 支'));
+  head.append(el('h4','daily-related-clips-title',tr('relatedClips')));
+  head.append(el('span','daily-related-clips-count',tr('clipCount',{n:clips.length})));
   section.append(head);
 
   const primary=el('div','daily-related-clips-grid');
@@ -626,7 +639,7 @@ function renderRelatedClips(card,storyRow){
 
   if(clips.length>3){
     const more=el('details','daily-related-clips-more');
-    more.append(el('summary','daily-related-clips-more-label','查看全部 '+String(clips.length)+' 支'));
+    more.append(el('summary','daily-related-clips-more-label',tr('viewAllClips',{n:clips.length})));
     const rest=el('div','daily-related-clips-list');
     clips.slice(3).forEach(clip=>{
       const link=relatedClipLink(clip);
@@ -665,7 +678,7 @@ function singleImageStoryVariant(story,ordinal){
 function renderStories(target,artifact,byId){
   const stories=Array.isArray(artifact?.stories)?artifact.stories:[];
   if(!stories.length)return;
-  const wrap=section('今日主題','daily-stories','editorial');
+  const wrap=section(tr('todayStories'),'daily-stories','editorial');
   const list=el('div','daily-story-list');
   let singleImageOrdinal=0;
   let largeVisualOrdinal=0;
@@ -683,7 +696,7 @@ function renderStories(target,artifact,byId){
       if(variant==='editorial-side')card.classList.add('is-feature-story');
     }
     const eyebrow=el('div','daily-story-eyebrow');
-    eyebrow.append(el('span','',index===0?'今日焦點':'今日話題'));
+    eyebrow.append(el('span','',index===0?tr('leadStory'):tr('topicStory')));
     card.append(eyebrow);
 
     const headline=publicText(story.title)||publicText(story.short_title);
@@ -738,7 +751,7 @@ function renderStories(target,artifact,byId){
     }
     if(detailRail)card.append(detailRail);
     const allIds=[...new Set((Array.isArray(story.video_ids)?story.video_ids:[]).map(String).filter(id=>byId.has(id)))];
-    if(allIds.length>9)appendReferences(card,allIds.slice(9),byId,{label:'更多相關直播'});
+    if(allIds.length>9)appendReferences(card,allIds.slice(9),byId,{label:tr('moreRelatedStreams')});
     list.append(card);
   });
   wrap.append(list);target.append(wrap);
@@ -746,7 +759,7 @@ function renderStories(target,artifact,byId){
 function renderAnnouncements(target,artifact,byId){
   const rows=Array.isArray(artifact?.announcements)?artifact.announcements:[];
   if(!rows.length)return;
-  const wrap=section('接下來值得注意','daily-announcements','timeline');
+  const wrap=section(tr('announcements'),'daily-announcements','timeline');
   const timeline=el('div','daily-announcement-timeline');
   rows.forEach(row=>{
     const card=el('article','daily-announcement-card');
@@ -757,7 +770,7 @@ function renderAnnouncements(target,artifact,byId){
     card.append(when);
     if(publicText(row.title))card.append(el('h3','',publicText(row.title)));
     if(publicText(row.summary))card.append(richEl('p','',publicText(row.summary)));
-    appendReferences(card,row.video_ids,byId,{label:'來源直播'});
+    appendReferences(card,row.video_ids,byId,{label:tr('sourceStreams')});
     timeline.append(card);
   });
   wrap.append(timeline);target.append(wrap);
@@ -774,7 +787,7 @@ function renderCategories(target,artifact,byId){
         && label!=='演出';
     });
   if(!rows.length)return;
-  const wrap=section('主題分類','daily-categories','list');
+  const wrap=section(tr('categories'),'daily-categories','list');
   const panels=el('div','daily-category-panels');
 
   rows.forEach((row,index)=>{
@@ -783,7 +796,7 @@ function renderCategories(target,artifact,byId){
 
     const panel=el('details','daily-category');
     panel.id='daily-category-'+String(index);
-    panel.append(el('summary','',publicText(row.label)||'分類'));
+    panel.append(el('summary','',publicText(row.label)||tr('categoryDefault')));
 
     const body=el('div','daily-category-body');
     const refs=el('div','daily-stream-refs daily-category-stream-refs');
@@ -830,11 +843,11 @@ function renderUnverified(target,artifact,byId){
   if(!debug)return;
   const rows=Array.isArray(artifact?.unverified)?artifact.unverified:[];
   if(!rows.length)return;
-  const wrap=section('內部檢查：未驗證項目','daily-unverified','compact');
-  wrap.append(el('p','daily-unverified-note','僅在 ?debug=1 顯示；Public 預設不呈現未驗證內容。'));
+  const wrap=section(tr('unverifiedTitle'),'daily-unverified','compact');
+  wrap.append(el('p','daily-unverified-note',tr('unverifiedNote')));
   rows.forEach(row=>{
     const item=el('article','daily-unverified-item'),stream=byId.get(String(row.video_id||''));
-    item.append(el('strong','',publicText(stream?.channel_name)||'未驗證直播'));
+    item.append(el('strong','',publicText(stream?.channel_name)||tr('unverifiedStream')));
     if(publicText(stream?.title))item.append(el('span','',publicText(stream.title)));
     if(publicText(row.reason))item.append(el('p','',publicText(row.reason)));
     wrap.append(item);
@@ -868,37 +881,47 @@ async function fetchRelatedClips(day){
   }
 }
 
-async function fetchArtifact(day){
-  const url=artifactUrl(day);
-  if(!url)return {state:'MISSING',artifact:null,reason:'unconfigured'};
+async function fetchArtifactForLang(day,lang){
+  const url=artifactUrl(day,lang);
+  if(!url)return {state:'MISSING',artifact:null,reason:'unconfigured',lang};
   let response;
   const localPreview=location.hostname==='localhost'||location.hostname==='127.0.0.1';
   const monthlyShard=text(config().pathTemplate).includes('{month}');
   try{response=await fetch(url,{credentials:'omit',cache:(localPreview||monthlyShard||day===taipeiDay())?'no-cache':'force-cache'})}
-  catch{return {state:'ERROR',artifact:null,reason:'network'}}
-  if(response.status===404)return {state:'MISSING',artifact:null,reason:'not_found'};
-  if(!response.ok)return {state:'ERROR',artifact:null,reason:'http_'+response.status};
+  catch{return {state:'ERROR',artifact:null,reason:'network',lang}}
+  if(response.status===404)return {state:'MISSING',artifact:null,reason:'not_found',lang};
+  if(!response.ok)return {state:'ERROR',artifact:null,reason:'http_'+response.status,lang};
   let payload;
-  try{payload=await response.json()}catch{return {state:'ERROR',artifact:null,reason:'invalid_json'}}
+  try{payload=await response.json()}catch{return {state:'ERROR',artifact:null,reason:'invalid_json',lang}}
   let artifact=payload;
   if(payload?.kind==='holodocchi.daily_digest_month'){
     const month=day.slice(0,7);
     if(payload.schema_version!==1||text(payload.month)!==month||!payload.days||typeof payload.days!=='object'){
-      return {state:'ERROR',artifact:null,reason:'month_schema'};
+      return {state:'ERROR',artifact:null,reason:'month_schema',lang};
     }
     artifact=payload.days[day]||null;
-    if(!artifact)return {state:'MISSING',artifact:null,reason:'day_not_in_month'};
+    if(!artifact)return {state:'MISSING',artifact:null,reason:'day_not_in_month',lang};
   }
-  if(!artifact||artifact.schema_version!==SCHEMA_VERSION||artifact.kind!==KIND)return {state:'ERROR',artifact:null,reason:'schema'};
-  if(text(artifact.target_day)!==day||artifact.timezone!==TAIPEI)return {state:'ERROR',artifact:null,reason:'day_mismatch'};
-  return {state:artifact?.coverage?.complete===true?'READY':'PARTIAL',artifact,reason:''};
+  if(!artifact||artifact.schema_version!==SCHEMA_VERSION||artifact.kind!==KIND)return {state:'ERROR',artifact:null,reason:'schema',lang};
+  if(text(artifact.target_day)!==day||artifact.timezone!==TAIPEI)return {state:'ERROR',artifact:null,reason:'day_mismatch',lang};
+  return {state:artifact?.coverage?.complete===true?'READY':'PARTIAL',artifact,reason:'',lang,fallback:false};
+}
+async function fetchArtifact(day,lang=activeLang()){
+  if(lang&&lang!=='zh'){
+    const localized=await fetchArtifactForLang(day,lang);
+    if(localized.state==='READY'||localized.state==='PARTIAL')return localized;
+    const base=await fetchArtifactForLang(day,'zh');
+    if(base.state==='READY'||base.state==='PARTIAL')return {...base,fallback:true,requestedLang:lang};
+    return base;
+  }
+  return fetchArtifactForLang(day,'zh');
 }
 function setStatus(node,message,kind=''){if(!node)return;node.textContent=message;node.dataset.state=kind;node.hidden=!message}
 function selectedDay(){const query=new URLSearchParams(location.search).get('date')||'';return DATE_RE.test(query)?query:''}
 function setDailyUrl(day){const url=new URL(location.href);url.searchParams.set('date',day);location.href=url.pathname+url.search}
 function monthKey(day){return DATE_RE.test(day)?day.slice(0,7):taipeiDay().slice(0,7)}
 function shiftMonth(key,delta){const [year,month]=key.split('-').map(Number);const date=new Date(Date.UTC(year,month-1+delta,1,12));return date.getUTCFullYear()+'-'+String(date.getUTCMonth()+1).padStart(2,'0')}
-function monthLabel(key){const [year,month]=key.split('-').map(Number);return new Intl.DateTimeFormat('zh-TW',{timeZone:'UTC',year:'numeric',month:'long'}).format(new Date(Date.UTC(year,month-1,1,12)))}
+function monthLabel(key){const [year,month]=key.split('-').map(Number);return new Intl.DateTimeFormat(tr('locale')||'zh-TW',{timeZone:'UTC',year:'numeric',month:'long'}).format(new Date(Date.UTC(year,month-1,1,12)))}
 
 const monthArtifactCache=new Map();
 const monthDayCache=new Map();
@@ -972,12 +995,12 @@ function initDailyDateHub(day,today){
         icon.alt='';
         mark.append(icon);
         button.append(mark);
-        button.setAttribute('aria-label',value+'，有 Docchi News');
+        button.setAttribute('aria-label',tr('hasDigest',{day:value}));
         button.addEventListener('click',()=>setDailyUrl(value));
       }else{
         button.disabled=true;
         button.classList.add('is-unavailable');
-        button.setAttribute('aria-label',value+'，無 Docchi News');
+        button.setAttribute('aria-label',tr('noDigest',{day:value}));
       }
       grid.append(button);
     }
@@ -990,34 +1013,47 @@ function initDailyDateHub(day,today){
   close.addEventListener('click',()=>dialog.close());
   dialog.addEventListener('click',event=>{if(event.target===dialog)dialog.close()});
 }
+async function loadAndRenderDay(day,content,status){
+  setStatus(status,tr('loading'),'loading');content.replaceChildren();
+  const result=await fetchArtifact(day,activeLang());
+  if(result.state==='READY'||result.state==='PARTIAL'){
+    const rendered=renderArtifact(content,result.artifact);
+    if(rendered){
+      if(result.fallback){
+        content.prepend(el('p','daily-i18n-fallback-banner',tr('fallbackNotice')));
+      }
+      setStatus(status,'',result.state);
+      void fetchRelatedClips(day).then(sidecar=>{
+        if(sidecar)applyRelatedClips(content,sidecar);
+      });
+    }else setStatus(status,tr('noDisplayableContent'),result.state);
+  }else if(result.state==='MISSING')setStatus(status,tr('notGeneratedYet',{day:displayDay(day)}),'MISSING');
+  else setStatus(status,tr('loadError'),'ERROR');
+}
 async function initDaily(){
   const root=document.getElementById('daily-digest-page');if(!root)return;
   const content=document.getElementById('daily-digest-content'),status=document.getElementById('daily-digest-status'),title=document.getElementById('daily-digest-date-label');
+  const topbar=document.querySelector('.client-topbar');
+  if(topbar&&i18n()?.mountSwitcher)i18n().mountSwitcher(topbar);
+  i18n()?.applyStaticChrome?.();
   const today=taipeiDay();
   let day=selectedDay();
-  setStatus(status,'正在載入 Docchi News…','loading');content.replaceChildren();
+  setStatus(status,tr('loading'),'loading');content.replaceChildren();
   if(!day){
     day=await latestAvailableDay(today);
     if(!day){
       if(title)title.textContent='Docchi News';
-      setStatus(status,'目前尚無可用的 Docchi News。','MISSING');
+      setStatus(status,tr('noDigestAvailable'),'MISSING');
       return;
     }
     const url=new URL(location.href);url.searchParams.set('date',day);history.replaceState(null,'',url.pathname+url.search);
   }
   renderDailyTitle(title,day);
   initDailyDateHub(day,today);
-  const result=await fetchArtifact(day);
-  if(result.state==='READY'||result.state==='PARTIAL'){
-    const rendered=renderArtifact(content,result.artifact);
-    if(rendered){
-      setStatus(status,'',result.state);
-      void fetchRelatedClips(day).then(sidecar=>{
-        if(sidecar)applyRelatedClips(content,sidecar);
-      });
-    }else setStatus(status,'這篇 Docchi News目前沒有可顯示內容。',result.state);
-  }else if(result.state==='MISSING')setStatus(status,displayDay(day)+' Docchi News尚未產生','MISSING');
-  else setStatus(status,'Docchi News暫時無法載入','ERROR');
+  await loadAndRenderDay(day,content,status);
+  window.addEventListener('holodocchi:daily-lang-change',()=>{
+    void loadAndRenderDay(day,content,status);
+  });
 }
 window.HOLOVIEWER_DAILY_DIGEST=Object.freeze({schemaVersion:SCHEMA_VERSION,kind:KIND,taipeiDay,fetchArtifact,fetchMonthArtifact,fetchMonthDays,fetchRelatedClips,renderArtifact,applyRelatedClips});
 if(typeof document!=='undefined')document.addEventListener('DOMContentLoaded',initDaily,{once:true});

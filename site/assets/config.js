@@ -14,6 +14,7 @@ window.HOLOVIEWER_CONFIG = Object.freeze({
   dailyDigest: Object.freeze({
     base: "https://holoviewer-daily-digest-static-assets.singlebagel.workers.dev",
     pathTemplate: "/data/daily-digest/months/{month}.json",
+    i18nPathTemplate: "/data/daily-digest/months/{lang}/{month}.json",
     relatedClipsPathTemplate: "/data/daily-digest/{month}/{date}-related-clips.json"
   }),
   japaneseLearning: Object.freeze({

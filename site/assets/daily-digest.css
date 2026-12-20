@@ -1754,3 +1754,44 @@ html{scroll-behavior:smooth}
     white-space:nowrap;
   }
 }
+
+/* Daily Digest i18n language switcher & fallback notice */
+.daily-lang-switcher {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  padding: 2px;
+  border-radius: 999px;
+  border: 1px solid rgba(127, 127, 127, 0.25);
+  background: rgba(127, 127, 127, 0.08);
+  margin-left: 8px;
+  flex-shrink: 0;
+}
+.daily-lang-btn {
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1;
+  padding: 5px 9px;
+  border-radius: 999px;
+  cursor: pointer;
+  opacity: 0.72;
+  transition: opacity 0.15s ease, background-color 0.15s ease;
+}
+.daily-lang-btn:hover {
+  opacity: 1;
+}
+.daily-lang-btn.is-active {
+  opacity: 1;
+  background: rgba(56, 189, 248, 0.2);
+}
+.daily-i18n-fallback-banner {
+  margin: 0 0 14px;
+  padding: 8px 12px;
+  border-radius: 10px;
+  font-size: 13px;
+  border: 1px solid rgba(56, 189, 248, 0.35);
+  background: rgba(56, 189, 248, 0.08);
+}
