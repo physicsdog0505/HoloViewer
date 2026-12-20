@@ -1033,8 +1033,8 @@ async function loadAndRenderDay(day,content,status){
 async function initDaily(){
   const root=document.getElementById('daily-digest-page');if(!root)return;
   const content=document.getElementById('daily-digest-content'),status=document.getElementById('daily-digest-status'),title=document.getElementById('daily-digest-date-label');
-  const topbar=document.querySelector('.client-topbar');
-  if(topbar&&i18n()?.mountSwitcher)i18n().mountSwitcher(topbar);
+  const pageHead=root.querySelector('.daily-digest-page-head');
+  if(pageHead&&i18n()?.mountSwitcher)i18n().mountSwitcher(pageHead);
   i18n()?.applyStaticChrome?.();
   const today=taipeiDay();
   let day=selectedDay();
