@@ -230,20 +230,57 @@
         : [];
     const memberMode = opts.memberMode === "and" ? "and" : "or";
     const sortBy = opts.sortBy || "latest";
+    const includeSongs = opts.includeSongs !== false;
 
     const matchedStreams = [];
-    const matchedPerformancesBySong = new Map();
+    const matchedPerformancesBySong = includeSongs ? new Map() : null;
+    const emptySet = new Set();
 
     for (const stream of streams || []) {
       if (typeFilter !== "all" && stream.type_bucket !== typeFilter) continue;
 
-      const hostBlob = getMemberBlob(memberIndex, stream.channel_name, stream.channel_id);
-      const participantBlobs = (stream.participants || []).map((p) =>
-        getMemberBlob(memberIndex, p, null)
-      );
-      const streamBlob = normalizeText(
-        [stream.title, stream.channel_name, hostBlob, ...participantBlobs, stream.category].join(" ")
-      );
+      // Fast path: unfiltered browse (no query tokens, no member filters)
+      if (tokens.length === 0 && memberFilters.length === 0) {
+        matchedStreams.push({
+          stream,
+          matchedTrackIndices: emptySet,
+          isGuestMemberMatch: false,
+          matchedGuestFilters: [],
+        });
+        if (includeSongs) {
+          for (const t of stream.tracks || []) {
+            const sid = t.sid || `${t.t}||${t.a || ""}`;
+            let group = matchedPerformancesBySong.get(sid);
+            if (!group) {
+              const songMeta = songMap.get(t.sid);
+              group = {
+                song_id: sid,
+                title_canonical: (songMeta && songMeta.title_canonical) || t.t,
+                original_artist: (songMeta && songMeta.original_artist) || t.a || "",
+                aliases: (songMeta && songMeta.aliases) || [],
+                performances: [],
+              };
+              matchedPerformancesBySong.set(sid, group);
+            }
+            group.performances.push({ stream, track: t });
+          }
+        }
+        continue;
+      }
+
+      if (stream._hostBlob === undefined) {
+        stream._hostBlob = getMemberBlob(memberIndex, stream.channel_name, stream.channel_id);
+      }
+      const hostBlob = stream._hostBlob;
+      if (stream._streamBlob === undefined) {
+        const participantBlobs = (stream.participants || []).map((p) =>
+          getMemberBlob(memberIndex, p, null)
+        );
+        stream._streamBlob = normalizeText(
+          [stream.title, stream.channel_name, hostBlob, ...participantBlobs, stream.category].join(" ")
+        );
+      }
+      const streamBlob = stream._streamBlob;
 
       let isHostMatch = false;
       const matchedGuestFilters = [];
@@ -306,30 +343,28 @@
         const nonStreamTokens = tokens.filter((tok) => !streamBlob.includes(tok));
 
         for (const t of stream.tracks || []) {
-          const song = songMap.get(t.sid);
-          const singerBlob = (t.sg || [])
-            .map((sg) => getMemberBlob(memberIndex, sg, null))
-            .join(" ");
-          const trackBlob = normalizeText(
-            [
-              t.t,
-              t.r,
-              t.a,
-              t.vn,
-              singerBlob,
-              ...(song ? song.aliases || [] : []),
-            ]
-              .filter(Boolean)
-              .join(" ")
+          if (t._trackBlob === undefined) {
+            const song = songMap.get(t.sid);
+            if (song && song._aliasBlob === undefined) {
+              song._aliasBlob = normalizeText((song.aliases || []).join(" "));
+            }
+            const singerBlob = (t.sg || [])
+              .map((sg) => getMemberBlob(memberIndex, sg, null))
+              .join(" ");
+            t._trackBlob =
+              normalizeText([t.t, t.r, t.a, t.vn, singerBlob].filter(Boolean).join(" ")) +
+              (song && song._aliasBlob ? ` ${song._aliasBlob}` : "");
+          }
+          const trackBlob = t._trackBlob;
+
+          // Fast check: every token must be in streamBlob or trackBlob (avoids string concat per track)
+          const trackSatisfiesAll = tokens.every(
+            (tok) => streamBlob.includes(tok) || trackBlob.includes(tok)
           );
-          const combinedBlob = `${streamBlob} ${trackBlob}`;
-
-          // Does this specific track satisfy ALL tokens (combining stream + track context)?
-          const trackSatisfiesAll = tokens.every((tok) => combinedBlob.includes(tok));
-          // Does this track specifically hit any token directly (song/artist/alias/singer)?
-          const trackHitsDirect = tokens.some((tok) => trackBlob.includes(tok));
-
-          if (trackSatisfiesAll && (nonStreamTokens.length > 0 || trackHitsDirect)) {
+          if (!trackSatisfiesAll) continue;
+          const trackHitsDirect =
+            nonStreamTokens.length > 0 || tokens.some((tok) => trackBlob.includes(tok));
+          if (trackHitsDirect) {
             trackMatchIds.add(t.i);
           }
         }
@@ -349,54 +384,72 @@
         matchedGuestFilters,
       });
 
-      // Collect song-grouped performances
-      for (const t of stream.tracks || []) {
-        if (collabDuetTrackIds.size > 0 && !collabDuetTrackIds.has(t.i)) {
-          continue;
+      // Collect song-grouped performances (only when needed)
+      if (includeSongs) {
+        for (const t of stream.tracks || []) {
+          if (collabDuetTrackIds.size > 0 && !collabDuetTrackIds.has(t.i)) {
+            continue;
+          }
+          // Strict member vocal filter: never include tracks not actually sung by the selected member(s)
+          if (memberFilters.length > 0 && !memberMatchedTrackIds.has(t.i)) {
+            continue;
+          }
+          if (tokens.length > 0 && !trackMatchIds.has(t.i)) {
+            // If query only matched stream/member (e.g. searching just "虎鯨"), include all tracks of that stream
+            const onlyStreamTokens = tokens.every((tok) => streamBlob.includes(tok));
+            if (!onlyStreamTokens) continue;
+          }
+          const sid = t.sid || `${t.t}||${t.a || ""}`;
+          let group = matchedPerformancesBySong.get(sid);
+          if (!group) {
+            const songMeta = songMap.get(t.sid);
+            group = {
+              song_id: sid,
+              title_canonical: (songMeta && songMeta.title_canonical) || t.t,
+              original_artist: (songMeta && songMeta.original_artist) || t.a || "",
+              aliases: (songMeta && songMeta.aliases) || [],
+              performances: [],
+            };
+            matchedPerformancesBySong.set(sid, group);
+          }
+          group.performances.push({ stream, track: t });
         }
-        // Strict member vocal filter: never include tracks not actually sung by the selected member(s)
-        if (memberFilters.length > 0 && !memberMatchedTrackIds.has(t.i)) {
-          continue;
-        }
-        if (tokens.length > 0 && !trackMatchIds.has(t.i)) {
-          // If query only matched stream/member (e.g. searching just "虎鯨"), include all tracks of that stream
-          const onlyStreamTokens = tokens.every((tok) => streamBlob.includes(tok));
-          if (!onlyStreamTokens) continue;
-        }
-        const sid = t.sid || `${t.t}||${t.a || ""}`;
-        let group = matchedPerformancesBySong.get(sid);
-        if (!group) {
-          const songMeta = songMap.get(t.sid);
-          group = {
-            song_id: sid,
-            title_canonical: (songMeta && songMeta.title_canonical) || t.t,
-            original_artist: (songMeta && songMeta.original_artist) || t.a || "",
-            aliases: (songMeta && songMeta.aliases) || [],
-            performances: [],
-          };
-          matchedPerformancesBySong.set(sid, group);
-        }
-        group.performances.push({ stream, track: t });
       }
     }
 
     if (sortBy === "oldest") {
-      matchedStreams.sort(
-        (a, b) =>
-          String(a.stream.published_at || "").localeCompare(String(b.stream.published_at || "")) ||
-          String(a.stream.video_id || "").localeCompare(String(b.stream.video_id || ""))
-      );
-    } else {
-      matchedStreams.sort((a, b) =>
-        String(b.stream.published_at || "").localeCompare(String(a.stream.published_at || ""))
-      );
+      matchedStreams.sort((a, b) => {
+        const pa = a.stream.published_at || "";
+        const pb = b.stream.published_at || "";
+        if (pa !== pb) return pa < pb ? -1 : 1;
+        const va = a.stream.video_id || "";
+        const vb = b.stream.video_id || "";
+        return va < vb ? -1 : va > vb ? 1 : 0;
+      });
+    } else if (matchedStreams.length > 1) {
+      let needsSort = false;
+      for (let i = 1; i < matchedStreams.length; i++) {
+        if ((matchedStreams[i - 1].stream.published_at || "") < (matchedStreams[i].stream.published_at || "")) {
+          needsSort = true;
+          break;
+        }
+      }
+      if (needsSort) {
+        matchedStreams.sort((a, b) => {
+          const pa = a.stream.published_at || "";
+          const pb = b.stream.published_at || "";
+          return pa > pb ? -1 : pa < pb ? 1 : 0;
+        });
+      }
     }
 
-    const matchedSongs = Array.from(matchedPerformancesBySong.values()).sort(
-      (a, b) =>
-        b.performances.length - a.performances.length ||
-        a.title_canonical.localeCompare(b.title_canonical, "zh-Hant")
-    );
+    const matchedSongs = includeSongs
+      ? Array.from(matchedPerformancesBySong.values()).sort(
+          (a, b) =>
+            b.performances.length - a.performances.length ||
+            (a.title_canonical < b.title_canonical ? -1 : a.title_canonical > b.title_canonical ? 1 : 0)
+        )
+      : [];
 
     return { matchedStreams, matchedSongs };
   }
@@ -1016,7 +1069,12 @@
     applyBrowseParamsFromUrl(location.search);
     renderMemberChips();
     renderRecentHistory();
-    renderBrowseResults();
+    if (state.activeView === "browse") {
+      state.browseDirty = false;
+      renderBrowseResults();
+    } else {
+      state.browseDirty = true;
+    }
   }
 
   function applyBrowseParamsFromUrl(search) {
@@ -1255,10 +1313,17 @@
     return "all";
   }
 
+  let streamListObserver = null;
+  let songListObserver = null;
+  const STREAM_PAGE_SIZE = 30;
+  const SONG_PAGE_SIZE = 40;
+
   function renderBrowseResults() {
     syncBrowseUrl();
     const activeType = effectiveTypeFilter();
     const memberKeys = state.selectedMembers.map((m) => m.key);
+    const hasActiveFilter = Boolean(state.query.trim() || activeType !== "all" || state.selectedMembers.length > 0);
+    const needSongs = state.viewTab === "songs" || hasActiveFilter;
     const { matchedStreams, matchedSongs } = searchStreamsAndTracks(
       state.streams,
       state.songMap,
@@ -1269,11 +1334,13 @@
         memberFilters: memberKeys,
         memberMode: state.memberMode,
         sortBy: state.sortBy,
+        includeSongs: needSongs,
       }
     );
 
+    const songCountDisplay = needSongs ? matchedSongs.length : state.songs.length;
     $("mzTabStreamsCount").textContent = String(matchedStreams.length);
-    $("mzTabSongsCount").textContent = String(matchedSongs.length);
+    $("mzTabSongsCount").textContent = String(songCountDisplay);
 
     const summaryEl = $("mzSearchSummary");
     const parts = [];
@@ -1287,22 +1354,23 @@
       parts.push(T("summaryMemberMany", { mode: modeLbl, names: state.selectedMembers.map((m) => m.label).join(sep) }));
     }
     summaryEl.textContent = parts.length
-      ? T("summaryFiltered", { parts: parts.join(" · "), streams: matchedStreams.length, songs: matchedSongs.length })
-      : T("summaryAll", { streams: matchedStreams.length, songs: matchedSongs.length });
+      ? T("summaryFiltered", { parts: parts.join(" · "), streams: matchedStreams.length, songs: songCountDisplay })
+      : T("summaryAll", { streams: matchedStreams.length, songs: songCountDisplay });
 
-    const hasActiveFilter = Boolean(state.query.trim() || activeType !== "all" || state.selectedMembers.length > 0);
     const filteredCandidates = [];
-    for (const song of matchedSongs) {
-      for (const { stream, track } of song.performances) {
-        const eligible = track.e !== null && track.e !== undefined && (track.ec === "verified" || track.ec === "estimated");
-        if (!eligible) continue;
-        filteredCandidates.push({
-          key: `${stream.video_id}:${track.i}`,
-          videoId: stream.video_id,
-          trackIndex: track.i,
-          startSeconds: track.s,
-          memberKey: stream.channel_id || stream.channel_name || "unknown",
-        });
+    if (hasActiveFilter) {
+      for (const song of matchedSongs) {
+        for (const { stream, track } of song.performances) {
+          const eligible = track.e !== null && track.e !== undefined && (track.ec === "verified" || track.ec === "estimated");
+          if (!eligible) continue;
+          filteredCandidates.push({
+            key: `${stream.video_id}:${track.i}`,
+            videoId: stream.video_id,
+            trackIndex: track.i,
+            startSeconds: track.s,
+            memberKey: stream.channel_id || stream.channel_name || "unknown",
+          });
+        }
       }
     }
     state.lastSearchCandidates = filteredCandidates;
@@ -1322,7 +1390,7 @@
     if (shareFilterBtn) {
       shareFilterBtn.hidden = !(hasActiveFilter && matchedStreams.length > 0);
       shareFilterBtn.dataset.streamCount = String(matchedStreams.length);
-      shareFilterBtn.dataset.songCount = String(matchedSongs.length);
+      shareFilterBtn.dataset.songCount = String(songCountDisplay);
     }
 
     const isEmpty =
@@ -1331,230 +1399,333 @@
     $("mzStreamsPanel").hidden = state.viewTab !== "streams" || isEmpty;
     $("mzSongsPanel").hidden = state.viewTab !== "songs" || isEmpty;
 
-    renderStreamCards(matchedStreams);
-    renderSongCards(matchedSongs);
+    // Only render the active tab to avoid building 100k+ hidden DOM nodes
+    if (state.viewTab === "streams") {
+      renderStreamCards(matchedStreams);
+    } else {
+      renderSongCards(matchedSongs);
+    }
+  }
+
+  function createStreamCardElement(entry) {
+    const { stream, matchedTrackIndices, isGuestMemberMatch, matchedGuestFilters } = entry;
+    const card = document.createElement("article");
+    card.className = "mz-stream-card";
+
+    // Left column: thumbnail & metadata
+    const thumbCol = document.createElement("div");
+    thumbCol.className = "mz-thumb-col";
+
+    const firstTargetTrack =
+      matchedTrackIndices.size > 0
+        ? stream.tracks.find((t) => matchedTrackIndices.has(t.i)) || stream.tracks[0]
+        : stream.tracks[0];
+    const firstStart = firstTargetTrack ? firstTargetTrack.s : 0;
+
+    const thumbBtn = document.createElement("button");
+    thumbBtn.type = "button";
+    thumbBtn.className = "mz-thumb-btn";
+    thumbBtn.onclick = () => openPlayerRoute(stream.video_id, firstStart, true, { fromBrowse: true });
+
+    const img = document.createElement("img");
+    img.src = `https://i.ytimg.com/vi/${stream.video_id}/mqdefault.jpg`;
+    img.alt = stream.title;
+    img.loading = "lazy";
+    img.decoding = "async";
+    thumbBtn.appendChild(img);
+
+    if (stream.duration_seconds) {
+      const dur = document.createElement("span");
+      dur.className = "mz-thumb-duration";
+      dur.textContent = formatTime(stream.duration_seconds);
+      thumbBtn.appendChild(dur);
+    }
+
+    const playBadge = document.createElement("span");
+    playBadge.className = "mz-thumb-play";
+    playBadge.innerHTML = `<svg class="mz-inline-play-ico" viewBox="0 0 20 20" aria-hidden="true"><path d="M5.5 3.8a1.2 1.2 0 0 1 1.84-1.02l9.2 6.2a1.2 1.2 0 0 1 0 2.04l-9.2 6.2A1.2 1.2 0 0 1 5.5 16.2V3.8z" fill="currentColor"/></svg><span></span>`;
+    playBadge.querySelector("span").textContent = T("playSongs");
+    thumbBtn.appendChild(playBadge);
+
+    const metaBar = document.createElement("div");
+    metaBar.className = "mz-stream-meta-bar";
+
+    const chPill = document.createElement("span");
+    chPill.className = "mz-channel-pill";
+    const hostDisplayName = resolveMemberDisplayName(state.memberIndex, stream.channel_name, stream.channel_id);
+    chPill.textContent = hostDisplayName;
+    metaBar.appendChild(chPill);
+
+    if (isGuestMemberMatch && matchedGuestFilters && matchedGuestFilters.length > 0) {
+      const guestLabels = state.selectedMembers
+        .filter((m) => matchedGuestFilters.includes(m.key))
+        .map((m) => m.label);
+      if (guestLabels.length > 0) {
+        const guestPill = document.createElement("span");
+        guestPill.className = "mz-badge mz-badge-3d";
+        guestPill.textContent = `客串：${guestLabels.join("、")}`;
+        metaBar.appendChild(guestPill);
+      }
+    }
+
+    const typeBadge = document.createElement("span");
+    typeBadge.className = "mz-badge" + (stream.type_bucket === "3d_live" ? " mz-badge-3d" : "");
+    typeBadge.textContent = stream.type_bucket === "3d_live" ? T("type3dLive") : T("typeKaraoke");
+    metaBar.appendChild(typeBadge);
+
+    const dateSpan = document.createElement("span");
+    dateSpan.textContent = formatDate(stream.published_at);
+    metaBar.appendChild(dateSpan);
+
+    const cntSpan = document.createElement("span");
+    cntSpan.textContent = T("trackCount", { count: stream.track_count });
+    metaBar.appendChild(cntSpan);
+
+    thumbCol.append(thumbBtn, metaBar);
+
+    // Right column: title + track preview + expand
+    const body = document.createElement("div");
+    body.className = "mz-stream-body";
+
+    const head = document.createElement("div");
+    head.className = "mz-stream-head";
+    const titleEl = document.createElement("h3");
+    titleEl.className = "mz-stream-title-btn";
+    titleEl.textContent = stream.title;
+    makeSelectableClickable(titleEl, () => openPlayerRoute(stream.video_id, firstStart, true, { fromBrowse: true }));
+    head.appendChild(titleEl);
+    body.appendChild(head);
+
+    const isExpanded = state.expandedStreams.has(stream.video_id);
+    const visibleTracks = isExpanded
+      ? stream.tracks
+      : selectPreviewTracks(stream.tracks, matchedTrackIndices, PREVIEW_COUNT);
+
+    const preview = document.createElement("div");
+    preview.className = "mz-track-preview";
+
+    const normHost = normalizeText(hostDisplayName);
+    for (const t of visibleTracks) {
+      const row = document.createElement("div");
+      row.className = "mz-track-row" + (matchedTrackIndices.has(t.i) ? " is-match" : "");
+      makeSelectableClickable(row, () => openPlayerRoute(stream.video_id, t.s, true, { fromBrowse: true }));
+
+      const ts = document.createElement("span");
+      ts.className = "mz-track-ts";
+      ts.textContent = formatTime(t.s);
+
+      const info = document.createElement("span");
+      info.className = "mz-track-info";
+      const nameEl = document.createElement("span");
+      nameEl.className = "mz-track-name";
+      nameEl.textContent = `${t.i}. ${t.t}`;
+      info.appendChild(nameEl);
+      if (t.a) {
+        const artEl = document.createElement("span");
+        artEl.className = "mz-track-artist";
+        artEl.textContent = `/ ${t.a}`;
+        info.appendChild(artEl);
+      }
+
+      const singersEl = document.createElement("span");
+      singersEl.className = "mz-track-singers";
+      const resolvedSingers = (t.sg || []).map((sg) =>
+        resolveMemberDisplayName(state.memberIndex, sg, null)
+      );
+      const isSoloHost =
+        resolvedSingers.length === 1 && normalizeText(resolvedSingers[0]) === normHost;
+      if (resolvedSingers.length > 0 && !isSoloHost) {
+        singersEl.textContent = resolvedSingers.join(" · ");
+      } else if (t.vn) {
+        singersEl.textContent = t.vn;
+      }
+
+      row.append(ts, info, singersEl);
+      preview.appendChild(row);
+    }
+    body.appendChild(preview);
+
+    if (stream.tracks.length > PREVIEW_COUNT) {
+      const expBtn = document.createElement("button");
+      expBtn.type = "button";
+      expBtn.className = "mz-expand-btn";
+      expBtn.textContent = isExpanded
+        ? T("collapseTracks")
+        : T("expandAllTracks", { count: stream.tracks.length });
+      expBtn.onclick = () => {
+        if (state.expandedStreams.has(stream.video_id)) {
+          state.expandedStreams.delete(stream.video_id);
+        } else {
+          state.expandedStreams.add(stream.video_id);
+        }
+        // Replace only this card in-place instead of rebuilding the whole list
+        card.replaceWith(createStreamCardElement(entry));
+      };
+      body.appendChild(expBtn);
+    }
+
+    card.append(thumbCol, body);
+    return card;
   }
 
   function renderStreamCards(matchedStreams) {
     const container = $("mzStreamList");
+    if (streamListObserver) {
+      streamListObserver.disconnect();
+      streamListObserver = null;
+    }
     container.removeAttribute("aria-busy");
     container.innerHTML = "";
+    if (!matchedStreams.length) return;
 
-    for (const { stream, matchedTrackIndices, isGuestMemberMatch, matchedGuestFilters } of matchedStreams) {
-      const card = document.createElement("article");
-      card.className = "mz-stream-card";
+    let rendered = 0;
+    const sentinel = document.createElement("button");
+    sentinel.type = "button";
+    sentinel.className = "mz-expand-btn mz-load-more-sentinel";
 
-      // Left column: thumbnail & metadata
-      const thumbCol = document.createElement("div");
-      thumbCol.className = "mz-thumb-col";
-
-      const firstTargetTrack =
-        matchedTrackIndices.size > 0
-          ? stream.tracks.find((t) => matchedTrackIndices.has(t.i)) || stream.tracks[0]
-          : stream.tracks[0];
-      const firstStart = firstTargetTrack ? firstTargetTrack.s : 0;
-
-      const thumbBtn = document.createElement("button");
-      thumbBtn.type = "button";
-      thumbBtn.className = "mz-thumb-btn";
-      thumbBtn.onclick = () => openPlayerRoute(stream.video_id, firstStart, true, { fromBrowse: true });
-
-      const img = document.createElement("img");
-      img.src = `https://i.ytimg.com/vi/${stream.video_id}/mqdefault.jpg`;
-      img.alt = stream.title;
-      img.loading = "lazy";
-      thumbBtn.appendChild(img);
-
-      if (stream.duration_seconds) {
-        const dur = document.createElement("span");
-        dur.className = "mz-thumb-duration";
-        dur.textContent = formatTime(stream.duration_seconds);
-        thumbBtn.appendChild(dur);
+    const appendBatch = () => {
+      const end = Math.min(rendered + STREAM_PAGE_SIZE, matchedStreams.length);
+      const frag = document.createDocumentFragment();
+      for (let i = rendered; i < end; i++) {
+        frag.appendChild(createStreamCardElement(matchedStreams[i]));
       }
-
-      const playBadge = document.createElement("span");
-      playBadge.className = "mz-thumb-play";
-      playBadge.innerHTML = `<svg class="mz-inline-play-ico" viewBox="0 0 20 20" aria-hidden="true"><path d="M5.5 3.8a1.2 1.2 0 0 1 1.84-1.02l9.2 6.2a1.2 1.2 0 0 1 0 2.04l-9.2 6.2A1.2 1.2 0 0 1 5.5 16.2V3.8z" fill="currentColor"/></svg><span></span>`;
-      playBadge.querySelector("span").textContent = T("playSongs");
-      thumbBtn.appendChild(playBadge);
-
-      const metaBar = document.createElement("div");
-      metaBar.className = "mz-stream-meta-bar";
-
-      const chPill = document.createElement("span");
-      chPill.className = "mz-channel-pill";
-      const hostDisplayName = resolveMemberDisplayName(state.memberIndex, stream.channel_name, stream.channel_id);
-      chPill.textContent = hostDisplayName;
-      metaBar.appendChild(chPill);
-
-      if (isGuestMemberMatch && matchedGuestFilters && matchedGuestFilters.length > 0) {
-        const guestLabels = state.selectedMembers
-          .filter((m) => matchedGuestFilters.includes(m.key))
-          .map((m) => m.label);
-        if (guestLabels.length > 0) {
-          const guestPill = document.createElement("span");
-          guestPill.className = "mz-badge mz-badge-3d";
-          guestPill.textContent = `客串：${guestLabels.join("、")}`;
-          metaBar.appendChild(guestPill);
-        }
+      rendered = end;
+      if (sentinel.parentNode === container) {
+        container.insertBefore(frag, sentinel);
+      } else {
+        container.appendChild(frag);
       }
-
-      const typeBadge = document.createElement("span");
-      typeBadge.className = "mz-badge" + (stream.type_bucket === "3d_live" ? " mz-badge-3d" : "");
-      typeBadge.textContent = stream.type_bucket === "3d_live" ? T("type3dLive") : T("typeKaraoke");
-      metaBar.appendChild(typeBadge);
-
-      const dateSpan = document.createElement("span");
-      dateSpan.textContent = formatDate(stream.published_at);
-      metaBar.appendChild(dateSpan);
-
-      const cntSpan = document.createElement("span");
-      cntSpan.textContent = T("trackCount", { count: stream.track_count });
-      metaBar.appendChild(cntSpan);
-
-      thumbCol.append(thumbBtn, metaBar);
-
-      // Right column: title + track preview + expand
-      const body = document.createElement("div");
-      body.className = "mz-stream-body";
-
-      const head = document.createElement("div");
-      head.className = "mz-stream-head";
-      const titleEl = document.createElement("h3");
-      titleEl.className = "mz-stream-title-btn";
-      titleEl.textContent = stream.title;
-      makeSelectableClickable(titleEl, () => openPlayerRoute(stream.video_id, firstStart, true, { fromBrowse: true }));
-      head.appendChild(titleEl);
-      body.appendChild(head);
-
-      const isExpanded = state.expandedStreams.has(stream.video_id);
-      const visibleTracks = isExpanded
-        ? stream.tracks
-        : selectPreviewTracks(stream.tracks, matchedTrackIndices, PREVIEW_COUNT);
-
-      const preview = document.createElement("div");
-      preview.className = "mz-track-preview";
-
-      for (const t of visibleTracks) {
-        const row = document.createElement("div");
-        row.className = "mz-track-row" + (matchedTrackIndices.has(t.i) ? " is-match" : "");
-        makeSelectableClickable(row, () => openPlayerRoute(stream.video_id, t.s, true, { fromBrowse: true }));
-
-        const ts = document.createElement("span");
-        ts.className = "mz-track-ts";
-        ts.textContent = formatTime(t.s);
-
-        const info = document.createElement("span");
-        info.className = "mz-track-info";
-        const nameEl = document.createElement("span");
-        nameEl.className = "mz-track-name";
-        nameEl.textContent = `${t.i}. ${t.t}`;
-        info.appendChild(nameEl);
-        if (t.a) {
-          const artEl = document.createElement("span");
-          artEl.className = "mz-track-artist";
-          artEl.textContent = `/ ${t.a}`;
-          info.appendChild(artEl);
+      if (rendered >= matchedStreams.length) {
+        if (streamListObserver) {
+          streamListObserver.disconnect();
+          streamListObserver = null;
         }
+        sentinel.remove();
+      } else {
+        sentinel.textContent = `載入更多（已顯示 ${rendered} / ${matchedStreams.length}）`;
+      }
+    };
 
-        const singersEl = document.createElement("span");
-        singersEl.className = "mz-track-singers";
-        const resolvedSingers = (t.sg || []).map((sg) =>
-          resolveMemberDisplayName(state.memberIndex, sg, null)
+    sentinel.onclick = appendBatch;
+    appendBatch();
+    if (rendered < matchedStreams.length) {
+      container.appendChild(sentinel);
+      if (typeof IntersectionObserver === "function") {
+        streamListObserver = new IntersectionObserver(
+          (entries) => {
+            if (entries.some((e) => e.isIntersecting)) appendBatch();
+          },
+          { rootMargin: "600px" }
         );
-        const isSoloHost =
-          resolvedSingers.length === 1 &&
-          normalizeText(resolvedSingers[0]) === normalizeText(hostDisplayName);
-        if (resolvedSingers.length > 0 && !isSoloHost) {
-          singersEl.textContent = resolvedSingers.join(" · ");
-        } else if (t.vn) {
-          singersEl.textContent = t.vn;
-        }
-
-        row.append(ts, info, singersEl);
-        preview.appendChild(row);
+        streamListObserver.observe(sentinel);
       }
-      body.appendChild(preview);
-
-      if (stream.tracks.length > PREVIEW_COUNT) {
-        const expBtn = document.createElement("button");
-        expBtn.type = "button";
-        expBtn.className = "mz-expand-btn";
-        expBtn.textContent = isExpanded
-          ? T("collapseTracks")
-          : T("expandAllTracks", { count: stream.tracks.length });
-        expBtn.onclick = () => {
-          if (state.expandedStreams.has(stream.video_id)) {
-            state.expandedStreams.delete(stream.video_id);
-          } else {
-            state.expandedStreams.add(stream.video_id);
-          }
-          renderBrowseResults();
-        };
-        body.appendChild(expBtn);
-      }
-
-      card.append(thumbCol, body);
-      container.appendChild(card);
     }
+  }
+
+  function createSongCardElement(song) {
+    const card = document.createElement("article");
+    card.className = "mz-song-card";
+
+    const head = document.createElement("div");
+    head.className = "mz-song-card-head";
+    const left = document.createElement("div");
+    const title = document.createElement("h3");
+    title.className = "mz-song-card-title";
+    title.textContent = song.title_canonical;
+    if (song.original_artist) {
+      const art = document.createElement("span");
+      art.className = "mz-song-card-artist";
+      art.textContent = `/ ${song.original_artist}`;
+      title.appendChild(art);
+    }
+    left.appendChild(title);
+
+    const countBadge = document.createElement("span");
+    countBadge.className = "mz-badge mz-badge-soft";
+    countBadge.textContent = T("versionCount", { count: song.performances.length });
+    head.append(left, countBadge);
+    card.appendChild(head);
+
+    const perfList = document.createElement("div");
+    perfList.className = "mz-perf-list";
+    for (const { stream, track } of song.performances) {
+      const btn = document.createElement("div");
+      btn.className = "mz-perf-btn";
+      makeSelectableClickable(btn, () => openPlayerRoute(stream.video_id, track.s, true, { fromBrowse: true }));
+
+      const who = document.createElement("span");
+      who.className = "mz-channel-pill";
+      who.textContent =
+        track.sg && track.sg.length > 0
+          ? track.sg.map((sg) => resolveMemberDisplayName(state.memberIndex, sg, null)).join(" · ")
+          : resolveMemberDisplayName(state.memberIndex, stream.channel_name, stream.channel_id);
+
+      const streamInfo = document.createElement("span");
+      streamInfo.className = "mz-perf-stream";
+      streamInfo.textContent = `${formatDate(stream.published_at)} · ${stream.title}`;
+
+      const ts = document.createElement("span");
+      ts.className = "mz-track-ts";
+      ts.innerHTML = `<svg class="mz-inline-play-ico" viewBox="0 0 20 20" aria-hidden="true"><path d="M5.5 3.8a1.2 1.2 0 0 1 1.84-1.02l9.2 6.2a1.2 1.2 0 0 1 0 2.04l-9.2 6.2A1.2 1.2 0 0 1 5.5 16.2V3.8z" fill="currentColor"/></svg><span></span>`;
+      ts.querySelector("span").textContent = formatTime(track.s);
+
+      btn.append(who, streamInfo, ts);
+      perfList.appendChild(btn);
+    }
+    card.appendChild(perfList);
+    return card;
   }
 
   function renderSongCards(matchedSongs) {
     const container = $("mzSongList");
+    if (songListObserver) {
+      songListObserver.disconnect();
+      songListObserver = null;
+    }
     container.innerHTML = "";
+    if (!matchedSongs.length) return;
 
-    for (const song of matchedSongs) {
-      const card = document.createElement("article");
-      card.className = "mz-song-card";
+    let rendered = 0;
+    const sentinel = document.createElement("button");
+    sentinel.type = "button";
+    sentinel.className = "mz-expand-btn mz-load-more-sentinel";
 
-      const head = document.createElement("div");
-      head.className = "mz-song-card-head";
-      const left = document.createElement("div");
-      const title = document.createElement("h3");
-      title.className = "mz-song-card-title";
-      title.textContent = song.title_canonical;
-      if (song.original_artist) {
-        const art = document.createElement("span");
-        art.className = "mz-song-card-artist";
-        art.textContent = `/ ${song.original_artist}`;
-        title.appendChild(art);
+    const appendBatch = () => {
+      const end = Math.min(rendered + SONG_PAGE_SIZE, matchedSongs.length);
+      const frag = document.createDocumentFragment();
+      for (let i = rendered; i < end; i++) {
+        frag.appendChild(createSongCardElement(matchedSongs[i]));
       }
-      left.appendChild(title);
-
-      const countBadge = document.createElement("span");
-      countBadge.className = "mz-badge mz-badge-soft";
-      countBadge.textContent = T("versionCount", { count: song.performances.length });
-      head.append(left, countBadge);
-      card.appendChild(head);
-
-      const perfList = document.createElement("div");
-      perfList.className = "mz-perf-list";
-      for (const { stream, track } of song.performances) {
-        const btn = document.createElement("div");
-        btn.className = "mz-perf-btn";
-        makeSelectableClickable(btn, () => openPlayerRoute(stream.video_id, track.s, true, { fromBrowse: true }));
-
-        const who = document.createElement("span");
-        who.className = "mz-channel-pill";
-        who.textContent =
-          track.sg && track.sg.length > 0
-            ? track.sg.map((sg) => resolveMemberDisplayName(state.memberIndex, sg, null)).join(" · ")
-            : resolveMemberDisplayName(state.memberIndex, stream.channel_name, stream.channel_id);
-
-        const streamInfo = document.createElement("span");
-        streamInfo.className = "mz-perf-stream";
-        streamInfo.textContent = `${formatDate(stream.published_at)} · ${stream.title}`;
-
-        const ts = document.createElement("span");
-        ts.className = "mz-track-ts";
-        ts.innerHTML = `<svg class="mz-inline-play-ico" viewBox="0 0 20 20" aria-hidden="true"><path d="M5.5 3.8a1.2 1.2 0 0 1 1.84-1.02l9.2 6.2a1.2 1.2 0 0 1 0 2.04l-9.2 6.2A1.2 1.2 0 0 1 5.5 16.2V3.8z" fill="currentColor"/></svg><span></span>`;
-        ts.querySelector("span").textContent = formatTime(track.s);
-
-        btn.append(who, streamInfo, ts);
-        perfList.appendChild(btn);
+      rendered = end;
+      if (sentinel.parentNode === container) {
+        container.insertBefore(frag, sentinel);
+      } else {
+        container.appendChild(frag);
       }
-      card.appendChild(perfList);
-      container.appendChild(card);
+      if (rendered >= matchedSongs.length) {
+        if (songListObserver) {
+          songListObserver.disconnect();
+          songListObserver = null;
+        }
+        sentinel.remove();
+      } else {
+        sentinel.textContent = `載入更多（已顯示 ${rendered} / ${matchedSongs.length}）`;
+      }
+    };
+
+    sentinel.onclick = appendBatch;
+    appendBatch();
+    if (rendered < matchedSongs.length) {
+      container.appendChild(sentinel);
+      if (typeof IntersectionObserver === "function") {
+        songListObserver = new IntersectionObserver(
+          (entries) => {
+            if (entries.some((e) => e.isIntersecting)) appendBatch();
+          },
+          { rootMargin: "600px" }
+        );
+        songListObserver.observe(sentinel);
+      }
     }
   }
 
@@ -1609,6 +1780,10 @@
     state.miniPlayerActive = keepMini;
 
     $("mzBrowseView").hidden = view !== "browse";
+    if (view === "browse" && state.browseDirty && state.streams.length > 0) {
+      state.browseDirty = false;
+      renderBrowseResults();
+    }
     playerView.hidden = view !== "player" && !keepMini;
     playerView.classList.toggle("is-mini", keepMini);
     if (!keepMini) {
@@ -2645,12 +2820,17 @@
 
     const searchInput = $("mzSearchInput");
     const clearBtn = $("mzSearchClear");
+    let searchDebounceTimer = null;
     searchInput.addEventListener("input", () => {
       state.query = searchInput.value;
       clearBtn.hidden = !state.query;
-      renderBrowseResults();
+      clearTimeout(searchDebounceTimer);
+      searchDebounceTimer = setTimeout(() => {
+        renderBrowseResults();
+      }, 120);
     });
     clearBtn.onclick = () => {
+      clearTimeout(searchDebounceTimer);
       state.query = "";
       searchInput.value = "";
       clearBtn.hidden = true;
@@ -2977,9 +3157,17 @@
     I18N.applyDomI18n();
     loadLocalPrefs();
     wireEvents();
+    const initialRoute = parseMusicRoute(location.pathname);
     try {
-      await loadIndexes();
-      await handleCurrentRoute();
+      if (initialRoute.mode === "player" && initialRoute.videoId) {
+        // Direct player link: open player immediately in parallel instead of blocking on 11MB browse indexes
+        const indexesPromise = loadIndexes();
+        await handleCurrentRoute();
+        await indexesPromise;
+      } else {
+        await loadIndexes();
+        await handleCurrentRoute();
+      }
     } catch (err) {
       const statsEl = $("mzDatasetStats");
       if (statsEl) statsEl.textContent = T("loadError");
