@@ -8,6 +8,10 @@ echo "== Python =="
 python3 -B -m py_compile app.py public_snapshot.py test_public_smoke.py test_4174_ui_parity.py test_vod_subtitle_assets.py
 python3 -B -m unittest -v test_public_smoke test_4174_ui_parity test_vod_subtitle_assets
 
+echo "== AI Guide Sync =="
+python3 -B scripts/sync_ai_guide.py --check
+python3 -B -m unittest -v test_ai_guide_discovery
+
 echo "== JavaScript =="
 node --check site/assets/app.js
 node --check site/assets/config.js

@@ -106,6 +106,17 @@ def frontend_release_scope_gate(repo: Path, base: str, head: str) -> dict:
     return {"protected_runtime_change_count": 0, "status": "PASS"}
 
 
+def ai_guide_gate(repo: Path) -> dict:
+    try:
+        from scripts.sync_ai_guide import check_ai_guide
+    except ImportError:
+        from sync_ai_guide import check_ai_guide
+    try:
+        return check_ai_guide(repo)
+    except RuntimeError as exc:
+        raise ReleaseBlocked(str(exc)) from exc
+
+
 def active_version(repo: Path) -> str:
     out = run(
         "npx", "--yes", "wrangler", "deployments", "status",
@@ -321,6 +332,7 @@ def main() -> int:
         subprocess.run(["git", "cat-file", "-e", f"{args.accepted_production_source_sha}^{{commit}}"], cwd=repo, check=True)
 
         ownership = ownership_gate(repo)
+        ai_guide = ai_guide_gate(repo)
         scope = frontend_release_scope_gate(repo, args.accepted_production_source_sha, head)
         dedicated = dedicated_boundary(repo)
         baseline = reconcile_baseline(repo, args.accepted_production_source_sha, head)
@@ -333,6 +345,7 @@ def main() -> int:
             "accepted_production_source_sha": args.accepted_production_source_sha,
             "baseline_active_version": baseline_version,
             "ownership": ownership,
+            "ai_guide": ai_guide,
             "frontend_release_scope": scope,
             "dedicated_ownership_boundary": dedicated,
             "production_frontend_reconciliation": baseline,

@@ -1,0 +1,237 @@
+{
+  "schema_version": 1,
+  "site": {
+    "name": "HoloDocchi",
+    "url": "https://holodocchi.com",
+    "llms_full_url": "https://holodocchi.com/llms-full.txt",
+    "tagline": "HoloDocchi（https://holodocchi.com）是一個非官方 Hololive 粉絲專案，提供免費、免登入的直播發現、歷史直播檢索、多視角自訂觀看、同時視聽（Watchalong）、歌回純聽歌（HoloDocchi Music）、PTT 專串同步閱讀、繁體中文 AI 字幕、Docchi News 日報、成員典藏館（Oshi Archive）與日文學習功能。",
+    "jsonld_description": "非官方 Hololive 粉絲專案：免費、免登入提供今日與歷史直播、24 格多視角自訂觀看、同時視聽（Watchalong）、HoloDocchi Music 歌回純聽歌、PTT 專串同步、繁體中文 AI 字幕、Docchi News 日報、成員典藏館（Oshi Archive）與日文學習功能。",
+    "nature": "非官方 Hololive 粉絲專案（免費、免註冊／免登入即可使用所有公開功能）",
+    "languages": "繁體中文為主，部分歌回與成員檢索支援日文、英文與多語別名",
+    "devices": "支援桌面版（左側固定導覽列）與手機版（底部快捷導覽列＋左上角漢堡選單）與深淺色主題切換",
+    "disclaimer": "本站與 COVER Corp.、hololive production、YouTube、Google、PTT 均無隸屬、授權、背書或官方合作關係。所有影片皆透過 YouTube 官方 iframe player 嵌入播放，本站不下載也不重新託管任何影片。"
+  },
+  "excluded_subpage_dirs": [],
+  "features": [
+    {
+      "id": "home",
+      "title": "今日直播",
+      "route": "/",
+      "subpage_dirs": [],
+      "llms_label": "今日直播（首頁）",
+      "llms_summary": "即時查看 Hololive、HOLOSTARS、mekPark 正在直播、即將開始與已結束的節目，含月份生日／紀念日行程表與卡片單擊多選開啟多視角。",
+      "jsonld_summary": "今日直播（/）：支援 Hololive、HOLOSTARS、mekPark 分群篩選、生日與紀念日行程月曆、單擊卡片多選開啟多視角（桌面雙擊直接單人觀看）",
+      "overview": "即時掌握今天想看的直播狀態，並可直接透過卡片多選快速開啟多視角觀看。",
+      "operations": [
+        "直播群組篩選：點擊上方篩選按鈕切換 Hololive、HOLOSTARS、mekPark、全部。",
+        "狀態分區：自動依序整理為「現在直播中（LIVE NOW）」、「即將開始（UP NEXT）」、「狀態待更新」、「已結束（PAST STREAMS）」，上方同時會顯示今日 Docchi News 摘要卡片。",
+        "多選開啟多視角（核心操作）：在首頁直接「單擊（點一下）」任一直播卡片即可選取／取消選取，底部會浮出多選操作列顯示「已選 N 個影片」。選取 1 支時可按「觀看選取影片」；連續單擊選取 2 支以上時，點底部「開始多視角觀看」即可一次以多視角播放器同時開啟（按「清除」可重設選取）。桌面版若只想直接看單場，可直接「雙擊（點兩下）」該直播卡片。",
+        "左側即時直播頻道列：桌面版左側會列出目前正在開播的頻道頭像，點擊可快速捲動定位到該場直播卡片。",
+        "本月行程月曆（HOLODOCCHI TIME）：點擊頂部日期／標題按鈕可開啟月份行程表，查看當月與前後月份的成員生日（BIRTHDAY）與紀念日（ANNIVERSARY），並可一鍵回到 TODAY。"
+      ],
+      "noscript_summary": "即時瀏覽正在直播（LIVE NOW）、即將開始（UP NEXT）、狀態待更新與已結束（PAST STREAMS）節目；支援切換 Hololive、HOLOSTARS、mekPark、全部；核心多選操作：單擊直播卡片即可選取／取消選取，底部會顯示多選操作列，選取 2 支以上點「開始多視角觀看」即可同時開啟多視角（選 1 支按「觀看選取影片」，桌面版雙擊卡片可直接進入單人觀看）；左側即時頻道列可快速定位開播頻道；頂部月曆（HOLODOCCHI TIME）可查看當月與前後月成員生日與紀念日。"
+    },
+    {
+      "id": "history",
+      "title": "歷史直播",
+      "route": "/history",
+      "subpage_dirs": [],
+      "llms_label": "歷史直播",
+      "llms_summary": "依日期、月曆、成員本名／暱稱／多語別名或日期區間搜尋過去直播，支援一鍵篩選「中文字幕」存檔與卡片單擊多選開啟多視角。",
+      "jsonld_summary": "歷史直播（/history）：支援日期與月曆切換、成員本名與多語別名搜尋、日期區間搜尋（如 9/10~10/15）、一鍵篩選中文字幕存檔與多選開啟多視角",
+      "overview": "查詢過去已結束的直播存檔、篩選繁體中文字幕影片，並可多選多支歷史存檔開啟多視角觀看。",
+      "operations": [
+        "日期切換與月曆：使用「前一天（←）」、「後一天（→）」、「昨天」按鈕快速切換；開啟「歷史直播月曆（HOLODOCCHI HISTORY）」可按月份查看每日直播數，並可在月曆內直接搜尋成員篩選。",
+        "關鍵字與別名搜尋：支援搜尋直播標題、頻道名稱、成員常用暱稱與多語別名（例如輸入 Pekora、兔田、百鬼），並支援單日與日期區間語法（例如 10/15、9/10~10/15）。",
+        "中文字幕一鍵篩選：點擊「中文字幕」按鈕，僅顯示站內已有繁體中文 AI 翻譯字幕的歷史 VOD。",
+        "歷史直播多選開啟多視角（核心操作）：直接「單擊（點一下）」多支歷史直播卡片加入選取（與首頁共用多選清單，可跨日期挑選），再點擊底部操作列的「開始多視角觀看」即可同時開啟所有選取的歷史視角；桌面版雙擊卡片則直接開啟該支單人觀看。"
+      ],
+      "noscript_summary": "支援前一天、後一天、昨天與歷史直播月曆（HOLODOCCHI HISTORY）查詢；搜尋欄支援直播標題、成員本名、暱稱與多語別名（例：Pekora、兔田、百鬼）及單日或日期區間（例：10/15、9/10~10/15）；可點擊「中文字幕」按鈕一鍵篩選含繁體中文 AI 翻譯字幕的存檔；單擊多支歷史卡片後可透過底部多選列點「開始多視角觀看」同時開啟多視角（桌面版雙擊卡片直接單人觀看）。"
+    },
+    {
+      "id": "viewer",
+      "title": "自訂觀看與多視角播放器",
+      "route": "/viewer/",
+      "extra_routes": ["/custom-view"],
+      "subpage_dirs": ["viewer"],
+      "llms_label": "自訂觀看與多視角播放器",
+      "llms_summary": "貼上任意 YouTube URL／Video ID 或從影片庫多選，支援 24 格自由排版（Grid24）、主視角切換與自動輪播、連動播放、中文字幕與本地字幕檔（SRT/VTT）、PTT 推文時間軸與歌回歌單。",
+      "jsonld_summary": "自訂觀看與多視角播放器（/custom-view、/viewer/）：貼上任意 YouTube URL/Video ID 或影片庫多選，支援 Grid24 24 格排版、8 種預設版型、主視角輪播、聲音跟隨、連動播放、中文字幕與本地 SRT/VTT 字幕、PTT 推文時間軸與歌單",
+      "overview": "自由組合任意 YouTube 影片建立單人或多人多視角觀看版面，並同步閱讀 PTT 推文、YouTube Chat、中文字幕與歌回歌單。",
+      "operations": [
+        "建立組合（/custom-view）：貼上任意 YouTube 網址（youtube.com/watch?v=...、youtu.be/...、live/...、shorts/...）或 11 碼 Video ID，或從「直播中／歷史影片」影片庫依 Hololive、Holostars、MEKPARK、全部篩選勾選；拖曳調整順序並設定版面（自動／平均排列／主視角）、主要聲音、觀看版型（影片＋即時 PTT 專串／純影片）。",
+        "24 格自由排版（Grid24）：支援多達 8 種預設版型、自由調整多視角配置；可從右上角成員頭像列單獨開關視角（重新啟用時自動播放）。",
+        "播放與聲音控制：支援單人／多人切換、播放器高度上限、沉浸模式、主視角切換與自動輪播（10–60 秒間隔）、總音量滑桿、主要聲音指定、「聲音跟隨主視角」、「連動播放／暫停」與「全部播放／全部暫停」。",
+        "字幕系統：若 VOD 有站內繁體中文 AI 翻譯字幕，自動提供字幕開關與字體大小調整；亦支援使用者匯入本地字幕檔（.srt / .vtt）疊加播放。",
+        "互動側欄：支援同步閱讀 PTT 推文時間軸、YouTube Chat 重播（含成員留言高亮）與歌回 VOD 曲目歌單（Setlist）點擊跳轉。"
+      ],
+      "url_templates": [
+        "單窗分享：https://holodocchi.com/viewer/?stream={videoId}",
+        "多窗分享：https://holodocchi.com/viewer/?streams={videoId1},{videoId2},..."
+      ],
+      "rules": [
+        "跨日期組合的影片不會猜測共用 PTT 專串；歷史 VOD 專串僅使用對應日期的資料，避免誤連到今日推文。"
+      ],
+      "noscript_summary": "可貼上任意 YouTube URL 或 11 碼 Video ID，或從「直播中／歷史影片」影片庫勾選（支援 Hololive、Holostars、MEKPARK、全部），拖曳排序後設定版面（自動／平均排列／主視角）、主要聲音與觀看版型（影片＋即時 PTT 專串／純影片）。播放器支援 24 格自由排版（Grid24，含 8 種預設版型與右上角頭像開關）、單人／多人模式、總音量、沉浸模式、主視角自動輪播（10–60 秒）、聲音跟隨主視角、連動播放／暫停、繁體中文 AI 字幕與本地字幕檔（.srt / .vtt）匯入、PTT 推文時間軸、YouTube Chat 重播與歌回歌單跳轉。分享連結格式：/viewer/?stream={videoId}（單窗）或 /viewer/?streams={id1},{id2}（多窗）。跨日期組合不會猜測共用 PTT。"
+    },
+    {
+      "id": "collab",
+      "title": "多人連動",
+      "route": "/collab",
+      "subpage_dirs": [],
+      "llms_label": "多人連動",
+      "llms_summary": "彙整進行中與近期多人連動視角，支援關鍵字與月曆篩選，一鍵開啟多視角觀看。",
+      "jsonld_summary": "多人連動（/collab）：自動彙整進行中與近期多人連動視角，支援關鍵字與月曆篩選",
+      "overview": "自動彙整同一活動或合作直播的多位成員視角，方便一鍵同時開啟觀看。",
+      "operations": [
+        "優先排序：依序顯示「現在直播中」、「稍後」、「今天已結束」以及來自 Daily Digest 的「近期連動」（可按「載入更早」展開）。",
+        "關鍵字與月曆篩選：可用關鍵字搜尋連動名稱、成員或日期（例：百鬼、Kaela、11/19、7DTD），或開啟「多人連動月曆（HOLODOCCHI COLLAB）」按日期快速定位。"
+      ],
+      "noscript_summary": "優先顯示進行中連動、稍後、今天已結束與 Daily Digest 近期連動；支援關鍵字搜尋（連動名稱、成員、日期，例：百鬼、Kaela、11/19、7DTD）與多人連動月曆，一鍵同時開啟所有連動視角。"
+    },
+    {
+      "id": "watchalong",
+      "title": "同時視聽 / Watchalong",
+      "route": "/watchalong",
+      "extra_routes": ["/watchalong-viewer/"],
+      "subpage_dirs": ["watchalong-viewer"],
+      "llms_label": "同時視聽（Watchalong）",
+      "llms_summary": "支援精選已對齊活動、今日／過去同時視聽與手動建立，提供 YouTube（單片／Playlist）與外部平台（動畫瘋、Prime Video 等）對齊工具。",
+      "jsonld_summary": "同時視聽 Watchalong（/watchalong、/watchalong-viewer/）：精選已對齊活動與手動建立，支援 YouTube 單片／Playlist 與外部平台（動畫瘋、Prime Video 等）時間軸對齊、時間差微調與段點切換",
+      "overview": "將「Hololive 主播時間軸」與「同步片源時間軸」精準對齊，適合看動畫、電影、演唱會同時視聽。",
+      "operations": [
+        "精選與自動收錄：提供「今日同時視聽」、「HoloDocchi 精選同時視聽（斷點、同步資訊與字幕皆已備妥）」與「過去直播（近兩個月歷史同時視聽，支援搜尋）」。",
+        "手動建立：填入 Hololive 主直播 YouTube URL 或 Video ID，選擇觀看模式（自動判定／舊檔 VOD／即時直播），再選擇 YouTube 片源（單支影片或 Playlist，可設定起始集數與匯入集數並自動同步）或外部平台片源（動畫瘋、Prime Video 或任意 http(s) 網址）。",
+        "播放器操作（/watchalong-viewer/）：支援主播與片源主畫面切換、橫式／並排版型、對齊目前位置、時間差微調、段點（章節）切換、連動播放、獨立音量與靜音控制、字幕顯示模式／來源／大小調整，以及 PTT／YouTube Chat 留言來源切換。"
+      ],
+      "rules": [
+        "外部平台影片留在用戶自己正常登入的瀏覽器分頁播放；HoloDocchi 不會讀取外部平台帳號，也不會繞過登入、付費牆、廣告或地區播放限制。"
+      ],
+      "noscript_summary": "收錄今日同時視聽、HoloDocchi 精選同時視聽（段點、同步與字幕皆已備妥）與近兩個月過去直播，並提供手動建立表單：貼上 Hololive 主直播後，可選 YouTube 片源（單支影片或 Playlist，支援指定起始集數與匯入集數並自動同步）或外部平台片源（動畫瘋、Prime Video 等 http(s) 網址，於用戶自行登入的分頁播放，僅提供對齊工具，不讀取帳號也不繞過登入、付費牆或廣告限制）。播放器支援主畫面切換、並排／橫式版型、時間差微調、段點切換、連動播放、獨立音量、字幕模式／大小與 PTT／YouTube Chat 切換。"
+    },
+    {
+      "id": "music",
+      "title": "HoloDocchi Music 歌回專區",
+      "route": "/m",
+      "subpage_dirs": ["m"],
+      "llms_label": "HoloDocchi Music 歌回專區",
+      "llms_summary": "搜尋 Hololive 歌枠與 3D Live 曲目，點擊即播並自動跳過雜談連續聽歌，支援單曲與歌單直連分享。",
+      "jsonld_summary": "HoloDocchi Music 歌回專區（/m）：歌枠與 3D Live 曲目檢索、自動跳過雜談純聽歌連播、單曲（/m/{videoId}/{sec}）與歌單直連分享",
+      "overview": "專為 Hololive 歌枠與 3D Live 設計的曲目檢索與純聽歌播放器。",
+      "operations": [
+        "雜談自動跳過（雑談スキップ）：點擊任一歌曲直接跳到開唱秒數播放，並自動跳過中間雜談片段，連續播放整場或歌單中的歌曲。",
+        "多維度檢索與篩選：支援搜尋歌名、原唱歌手、成員名稱（支援多語別名），支援成員群組、複數成員條件（交集／聯集）、直播類型篩選、排序方式與「近期聆聽」紀錄。",
+        "播放介面：支援專注聽歌畫面、本場完整歌單展開／收合、雜談章節跳轉、相關剪片瀏覽、深色模式切換與一鍵分享到 X。"
+      ],
+      "url_templates": [
+        "單曲直連（從開唱秒數播放）：https://holodocchi.com/m/{videoId}/{startSeconds}",
+        "整場歌回直連：https://holodocchi.com/m/{videoId}",
+        "成員／關鍵字篩選歌單分享：https://holodocchi.com/m/?member={成員}&q={關鍵字}"
+      ],
+      "noscript_summary": "檢索 Hololive 歌枠與 3D Live 曲目，點擊歌曲即跳開唱秒數播放並自動跳過雜談連續聽歌。支援搜歌、搜人（多語別名、群組、複數成員條件）、直播類型篩選、排序、近期聆聽、雜談章節、相關剪片、專注聽歌畫面與深色模式。直連網址：單曲 /m/{videoId}/{startSeconds}、整場 /m/{videoId}、篩選歌單 /m/?member=...&q=...。"
+    },
+    {
+      "id": "daily",
+      "title": "Docchi News 每日日報",
+      "route": "/daily/",
+      "subpage_dirs": ["daily"],
+      "llms_label": "Docchi News 日報",
+      "llms_summary": "每日整理近期直播重點、多人連動與相關精華剪輯，支援月曆切換歷史日報。",
+      "jsonld_summary": "Docchi News 日報（/daily/）：每日直播重點、連動與相關精華剪輯整理",
+      "overview": "將近期 Hololive 直播整理成易讀的日報格式，彙整重點直播、多人連動與相關精華剪輯。",
+      "operations": [
+        "開啟 /daily/ 閱讀最新一期日報。",
+        "點擊日報月曆可依月份與日期切換回顧過去各期日報。"
+      ],
+      "noscript_summary": "每日整理近期 Hololive 直播重點、多人連動與相關精華剪輯，支援日報月曆回顧過去各期內容。"
+    },
+    {
+      "id": "oshi",
+      "title": "推し專區 / Oshi Archive",
+      "route": "/oshi/",
+      "extra_routes": ["/ayame/"],
+      "subpage_dirs": ["oshi", "ayame"],
+      "llms_label": "推し專區 / Oshi Archive",
+      "llms_summary": "成員專屬典藏館，現已開放「百鬼組集散地（百鬼あやめ）」（/ayame/），ロボ子さん籌備中。",
+      "jsonld_summary": "推し專區 Oshi Archive（/oshi/、/ayame/）：成員專屬典藏館，已開放百鬼組集散地",
+      "overview": "為特定 Hololive 成員打造的長期主題典藏館，將跨年度內容一次整理完畢。",
+      "operations": [
+        "百鬼あやめ（百鬼組集散地：https://holodocchi.com/ayame/）：收錄 2018–2026 繁中字幕直播、原創＆翻唱 MV、可檢索歌回曲目、遊戲追劇櫃、非直播短片、官方連結與近期活動。",
+        "ロボ子さん：籌備中（Coming Soon）。",
+        "支援專區分類切換、關鍵字搜尋與統計快捷導覽。"
+      ],
+      "noscript_summary": "成員專屬典藏館，已完整開放百鬼あやめ「百鬼組集散地」（/ayame/），收錄 2018–2026 繁中字幕直播、原創＆翻唱 MV、可檢索歌回曲目、遊戲追劇櫃與非直播短片；ロボ子さん籌備中。"
+    },
+    {
+      "id": "ptt_today",
+      "title": "PTT 今日專串",
+      "route": "/ptt-today/",
+      "subpage_dirs": ["ptt-today"],
+      "llms_label": "PTT 今日專串",
+      "llms_summary": "閱讀今日 Hololive 相關 PTT 推文專串，支援樓數顯示與專注模式。",
+      "jsonld_summary": "PTT 今日專串（/ptt-today/）：今日推文閱讀、樓數切換與專注模式（?focus=1）",
+      "overview": "獨立閱讀今日 Hololive 相關 PTT 推文專串。",
+      "operations": [
+        "支援切換是否顯示樓數（「樓數」核取方塊）、手動重新整理、點擊「最新」快速捲動到最新推文。",
+        "專注模式：點擊「專注模式」或直接開啟 https://holodocchi.com/ptt-today/?focus=1，隱藏外圍導覽以純閱讀介面瀏覽。"
+      ],
+      "url_templates": [
+        "專注模式：https://holodocchi.com/ptt-today/?focus=1"
+      ],
+      "noscript_summary": "獨立閱讀今日 Hololive 相關 PTT 推文專串，支援樓數顯示切換、重新整理、快速跳至最新推文與專注模式（/ptt-today/?focus=1）。"
+    },
+    {
+      "id": "learn",
+      "title": "日文學習與零基礎教材",
+      "route": "/learn/",
+      "extra_routes": ["/textbook/"],
+      "subpage_dirs": ["learn", "textbook"],
+      "llms_label": "日文學習與零基礎教材",
+      "llms_summary": "透過推的雜談原片盲聽、字幕對照、重點卡片複習日文（/learn/），並提供 Hololive 零基礎速查教材（/textbook/）。",
+      "jsonld_summary": "日文學習（/learn/）與零基礎教材（/textbook/）：跟著雜談原片盲聽、字幕對照、重點卡片複習與零基礎速查",
+      "overview": "結合 Hololive 直播原片與語境的日文學習工具與基礎速查教材。",
+      "operations": [
+        "日文學習（/learn/）：跟著推的雜談原片學日文，提供「無字幕盲聽模式（專心聽原音，不看字幕與提示）」、字幕對照、重點單字與句型卡片翻閱、原速複聽；支援依成員、程度篩選、關鍵字搜尋與目錄瀏覽方式切換。",
+        "Hololive 零基礎日文教材（/textbook/）：面向零基礎學習者的永久速查參考頁，支援依程度篩選、關鍵字搜尋與單元章節快速跳轉。"
+      ],
+      "noscript_summary": "/learn/ 透過推的雜談原片提供無字幕盲聽模式、字幕對照、重點單字／句型卡片與原速複聽，支援成員與程度篩選；/textbook/ 提供零基礎日文永久速查參考頁與章節跳轉。"
+    },
+    {
+      "id": "discuss",
+      "title": "討論／問題回報",
+      "route": "/discuss/",
+      "subpage_dirs": ["discuss"],
+      "llms_label": "討論／問題回報",
+      "llms_summary": "查看站方更新紀錄與發表使用問題、功能建議（免登入）。",
+      "jsonld_summary": "討論／問題回報（/discuss/）：免登入回報問題、功能建議與查看站方更新紀錄",
+      "overview": "提供使用者回報問題、許願功能、交流使用心得與查看站方更新紀錄（Changelog）。",
+      "operations": [
+        "可從左側導覽列進入 /discuss/，或在全站各頁點擊右下角回饋按鈕快速前往。",
+        "支援切換「討論」與「站方更新」分頁；輸入暱稱與內容即可留言，不需註冊帳號。"
+      ],
+      "noscript_summary": "免登入即可輸入暱稱發表問題回報或功能建議，並可查看站方更新紀錄（Changelog）；全站各頁右下角亦設有快速回饋按鈕。"
+    }
+  ],
+  "faq": [
+    {
+      "q": "需要登入或付費嗎？",
+      "a": "不需要。HoloDocchi 所有公開功能皆免費且免登入使用。"
+    },
+    {
+      "q": "中文字幕準確嗎？",
+      "a": "站內 VOD 中文字幕主要為 AI 輔助翻譯產生，可能存在誤譯或專有名詞誤差，僅供觀看輔助；也可在 /viewer/ 自行匯入本地 .srt / .vtt 字幕。"
+    },
+    {
+      "q": "為什麼某些影片不能同時共用 PTT 專串？",
+      "a": "為了避免日期錯置或誤連到今日推文，跨日期自訂組合不會自動猜測共用 PTT，歷史 VOD 僅對齊對應日期的已發布專串。"
+    },
+    {
+      "q": "影片是 HoloDocchi 自己存檔的嗎？",
+      "a": "不是。所有影片皆透過 YouTube 官方 iframe player 嵌入播放；若原 YouTube 影片設為私人、會員限定或遭刪除，本站亦無法播放。"
+    },
+    {
+      "q": "PTT 推文與資料來源歸屬？",
+      "a": "PTT 文章與推文屬於第三方／使用者產生內容，HoloDocchi 僅提供索引、時間軸整理與同步閱讀介面，不主張擁有原始文字。"
+    }
+  ]
+}

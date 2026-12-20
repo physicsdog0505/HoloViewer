@@ -11,6 +11,20 @@
 const MUSIC_ROUTE_RE = /^\/m\/([A-Za-z0-9_-]{11})(?:\/(\d+))?\/?$/;
 const VIEWER_VIDEO_ID_RE = /^[A-Za-z0-9_-]{11}$/;
 const VOD_SUBTITLE_BASE = "https://holoviewer-vod-subtitles-static-assets.singlebagel.workers.dev";
+const SEARCH_ENGINE_BOT_RE = /\b(googlebot|bingbot|slurp|baiduspider|yandexbot|duckduckbot|sogou|applebot(?!-extended))\b/i;
+const AI_AGENT_UA_RE = /\b(chatgpt-user|oai-searchbot|gptbot|claude-user|claudebot|claude-web|anthropic-ai|perplexity-user|perplexitybot|google-extended|gemini-deep-research|mistralai-user|deepseek|meta-externalagent|meta-externalfetcher|cohere-ai|youbot|duckassistbot|diffbot|firecrawl|jina|tavily|exa)\b/i;
+
+export function isAiAgentOrMarkdownRequest(request) {
+  const accept = String(request.headers.get("accept") || "").toLowerCase();
+  if (accept.includes("text/markdown")) {
+    return true;
+  }
+  const ua = String(request.headers.get("user-agent") || "");
+  if (!ua || SEARCH_ENGINE_BOT_RE.test(ua)) {
+    return false;
+  }
+  return AI_AGENT_UA_RE.test(ua);
+}
 
 function cleanOneLine(text, maxLen) {
   const s = String(text || "").replace(/\s+/g, " ").trim();
@@ -352,6 +366,30 @@ function rewriteHtml(htmlRes, meta) {
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
+
+    // -1. Homepage AI guide negotiation: serve /llms-full.txt directly to AI fetchers
+    //     or `Accept: text/markdown` clients, while keeping human browsers & search bots untouched.
+    if (
+      (request.method === "GET" || request.method === "HEAD") &&
+      (url.pathname === "/" || url.pathname === "/index.html") &&
+      isAiAgentOrMarkdownRequest(request)
+    ) {
+      const guideRes = await env.ASSETS.fetch(
+        new Request(new URL("/llms-full.txt", url.origin), { method: request.method })
+      );
+      if (guideRes.ok) {
+        const headers = new Headers(guideRes.headers);
+        headers.set("content-type", "text/markdown; charset=utf-8");
+        headers.set("cache-control", "public, max-age=300");
+        headers.set("vary", "Accept, User-Agent");
+        headers.set("x-content-type-options", "nosniff");
+        headers.set("x-holodocchi-ai-guide", "llms-full");
+        return new Response(request.method === "HEAD" ? null : guideRes.body, {
+          status: 200,
+          headers,
+        });
+      }
+    }
 
     // 0. Dynamic Open Graph for /viewer/?stream=... (and /viewer/?streams=...)
     if (request.method === "GET" && (url.pathname === "/viewer" || url.pathname === "/viewer/")) {
