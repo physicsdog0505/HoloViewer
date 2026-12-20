@@ -20,7 +20,7 @@
   "track_count": 7,
   "playable_track_count": 7,
   "talk_chapter_count": 1,
-  "clip_count": 2,
+  "clip_count": 3,
   "tracks": [
     {
       "track_index": 1,
@@ -159,6 +159,19 @@
       "channel_name": "Random WaEi",
       "published_at": null,
       "duration_seconds": 286,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "nm-Yh0Iy6ac",
+      "title": "【聖誕企劃】《朋友收集》組合的蒜味虎想為噴嚏專家覆上面紗【響咲莉歐娜/虎金妃笑虎/hololive中文翻譯】",
+      "channel_name": "響咲小姐讓人想笑",
+      "published_at": null,
+      "duration_seconds": 1052,
       "source_start_seconds": null,
       "attach_type": "stream",
       "track_index": null,
