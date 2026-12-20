@@ -62,10 +62,10 @@ function jsonResponse(payload, maxAgeSec, sMaxAgeSec, isHead = false) {
   });
 }
 
-async function withEdgeCache(request, url, ctx, ttlMaxAge, ttlSMaxAge, producer) {
+async function withEdgeCache(request, url, ctx, ttlMaxAge, ttlSMaxAge, producer, cacheKeyUrl = null) {
   const isHead = request.method === "HEAD";
   const cache = typeof caches !== "undefined" && caches?.default ? caches.default : null;
-  const cacheKey = new Request(`${url.origin}${url.pathname}`, { method: "GET" });
+  const cacheKey = new Request(cacheKeyUrl || `${url.origin}${url.pathname}`, { method: "GET" });
   if (cache) {
     const hit = await cache.match(cacheKey);
     if (hit) {
@@ -80,6 +80,336 @@ async function withEdgeCache(request, url, ctx, ttlMaxAge, ttlSMaxAge, producer)
     else await putPromise;
   }
   return isHead ? new Response(null, { status: fullRes.status, headers: fullRes.headers }) : fullRes;
+}
+
+function normQueryText(s) {
+  return String(s || "").normalize("NFKC").toLowerCase().replace(/\s+/g, " ").trim();
+}
+
+function fnv1aBucket(str, mod = 16) {
+  let h = 2166136261;
+  for (let i = 0; i < str.length; i++) {
+    h ^= str.charCodeAt(i);
+    h = Math.imul(h, 16777619);
+  }
+  return (h >>> 0) % mod;
+}
+
+async function resolveMemberChannel(memberQuery, url, env) {
+  const q = normQueryText(memberQuery);
+  if (!q) return null;
+  if (/^UC[A-Za-z0-9_-]{22}$/.test(memberQuery.trim())) {
+    return { channel_id: memberQuery.trim(), canonical_name: memberQuery.trim() };
+  }
+  const [aliasRes, musicMemRes] = await Promise.allSettled([
+    env.ASSETS.fetch(new Request(new URL("/data/search/member-aliases.v1.json", url.origin)))
+      .then((r) => (r.ok ? r.json() : null)),
+    env.ASSETS.fetch(new Request(new URL("/music/v1/index/members.json", url.origin)))
+      .then((r) => (r.ok ? r.json() : null)),
+  ]);
+  const aliasData = aliasRes.status === "fulfilled" ? aliasRes.value : null;
+  const musicData = musicMemRes.status === "fulfilled" ? musicMemRes.value : null;
+
+  // 1. Exact alias match in member-aliases.v1.json
+  for (const m of Array.isArray(aliasData?.members) ? aliasData.members : []) {
+    if (!m?.channel_id) continue;
+    const names = [
+      m.canonical_name,
+      ...(Array.isArray(m.aliases) ? m.aliases.filter((a) => a && a.enabled !== false).map((a) => a.value) : []),
+    ];
+    if (names.some((n) => normQueryText(n) === q)) {
+      return { channel_id: m.channel_id, canonical_name: m.canonical_name || memberQuery.trim() };
+    }
+  }
+  // 2. Exact match in music/v1/index/members.json
+  for (const m of Array.isArray(musicData?.members) ? musicData.members : []) {
+    if (!m?.channel_id) continue;
+    const names = [m.canonical_name, m.display_name, ...(Array.isArray(m.aliases) ? m.aliases : [])];
+    if (names.some((n) => normQueryText(n) === q)) {
+      return { channel_id: m.channel_id, canonical_name: m.canonical_name || m.display_name || memberQuery.trim() };
+    }
+  }
+  // 3. Partial fallback
+  for (const m of Array.isArray(aliasData?.members) ? aliasData.members : []) {
+    if (!m?.channel_id) continue;
+    const names = [
+      m.canonical_name,
+      ...(Array.isArray(m.aliases) ? m.aliases.filter((a) => a && a.enabled !== false).map((a) => a.value) : []),
+    ];
+    if (names.some((n) => normQueryText(n).includes(q))) {
+      return { channel_id: m.channel_id, canonical_name: m.canonical_name || memberQuery.trim() };
+    }
+  }
+  return null;
+}
+
+async function expandQueryTokens(q, url, env) {
+  const rawTokens = normQueryText(q).split(/\s+/).filter(Boolean);
+  if (!rawTokens.length) return [];
+  let groups = [];
+  try {
+    const res = await env.ASSETS.fetch(
+      new Request(new URL("/assets/search/history-content-aliases.v1.json", url.origin))
+    );
+    if (res.ok) {
+      const payload = await res.json();
+      groups = (Array.isArray(payload?.groups) ? payload.groups : [])
+        .map((g) => (Array.isArray(g) ? g.map(normQueryText).filter(Boolean) : []))
+        .filter((g) => g.length > 1);
+    }
+  } catch {
+    groups = [];
+  }
+  const whole = rawTokens.join(" ");
+  for (const grp of groups) {
+    if (grp.includes(whole)) return [grp];
+  }
+  return rawTokens.map((tok) => {
+    const set = new Set([tok]);
+    for (const grp of groups) {
+      if (grp.includes(tok)) grp.forEach((a) => set.add(a));
+    }
+    return [...set];
+  });
+}
+
+function matchesAllTokenGroups(haystack, tokenGroups) {
+  if (!tokenGroups.length) return true;
+  const hay = normQueryText(haystack);
+  if (!hay) return false;
+  return tokenGroups.every((aliases) => aliases.some((a) => hay.includes(a)));
+}
+
+async function handleAiFindVideo(request, url, env, ctx) {
+  const origin = "https://holodocchi.com";
+  const rawMember = String(url.searchParams.get("member") || "").trim();
+  const rawQ = String(url.searchParams.get("q") || "").trim();
+  const rawYear = String(url.searchParams.get("year") || "").trim();
+  const year = /^\d{4}$/.test(rawYear) ? rawYear : "";
+  const limit = Math.max(1, Math.min(20, Number(url.searchParams.get("limit")) || 15));
+
+  if (!rawMember && !rawQ) {
+    return jsonResponse(
+      {
+        schema_version: 1,
+        status: "usage",
+        usage: "請提供 member 或 q 參數，例如：/ai/v1/find-video.json?member=百鬼&q=96貓 APEX&year=2022",
+      },
+      60,
+      300,
+      request.method === "HEAD"
+    );
+  }
+
+  const normKey = `${url.origin}/ai/v1/find-video.json?m=${encodeURIComponent(normQueryText(rawMember))}&q=${encodeURIComponent(normQueryText(rawQ))}&y=${year}&l=${limit}`;
+  return withEdgeCache(request, url, ctx, 300, 600, async () => {
+    const [resolvedMember, tokenGroups, manifest] = await Promise.all([
+      rawMember ? resolveMemberChannel(rawMember, url, env) : Promise.resolve(null),
+      rawQ ? expandQueryTokens(rawQ, url, env) : Promise.resolve([]),
+      fetchUpstreamJson(`${YOUTUBE_STATIC_BASE}/youtube/v1/manifest.json`, 4500).catch(() => null),
+    ]);
+
+    if (rawMember && !resolvedMember) {
+      return {
+        schema_version: 1,
+        status: "member_not_found",
+        query: { member: rawMember, q: rawQ, year: year || null },
+        results: [],
+        note: "站內成員別名表查無此成員，請嘗試改用官方日文／英文名，或改用 q 關鍵字搜尋。",
+      };
+    }
+
+    const searchIndexes = (Array.isArray(manifest?.search_indexes) ? manifest.search_indexes : [])
+      .filter((x) => x && /^\d{4}$/.test(String(x.year || "")) && typeof x.path === "string")
+      .sort((a, b) => String(b.year).localeCompare(String(a.year)));
+    const allYears = searchIndexes.map((x) => String(x.year));
+
+    let targetEntries = year
+      ? searchIndexes.filter((x) => String(x.year) === year)
+      : searchIndexes.slice(0, 3);
+
+    const scannedYears = [];
+    const results = [];
+    for (const entry of targetEntries) {
+      scannedYears.push(String(entry.year));
+      const idx = await fetchUpstreamJson(`${YOUTUBE_STATIC_BASE}/${entry.path.replace(/^\/+/, "")}`, 4500).catch(() => null);
+      const docs = Array.isArray(idx?.documents) ? idx.documents : [];
+      for (let i = docs.length - 1; i >= 0; i--) {
+        const doc = docs[i];
+        if (!doc || !VIEWER_VIDEO_ID_RE.test(String(doc.video_id || ""))) continue;
+        if (resolvedMember && String(doc.channel_id || "") !== resolvedMember.channel_id) continue;
+        if (tokenGroups.length && !matchesAllTokenGroups(doc.title || "", tokenGroups)) continue;
+        const month = /^\d{4}-\d{2}$/.test(String(doc.month || "")) ? String(doc.month) : "";
+        const dayParam = month ? `&day=${month}-01` : "";
+        results.push({
+          video_id: doc.video_id,
+          title: cleanOneLine(doc.title || "", 120),
+          month: month || null,
+          channel_id: doc.channel_id || null,
+          viewer_url: `${origin}/viewer/?stream=${doc.video_id}${dayParam}`,
+        });
+        if (results.length >= limit) break;
+      }
+      if (results.length >= limit) break;
+    }
+
+    const remainingYears = allYears.filter((y) => !scannedYears.includes(y) && (!year || y < year));
+    const nextYear = !year && remainingYears.length ? remainingYears[0] : null;
+    const nextUrl = nextYear
+      ? `${origin}/ai/v1/find-video.json?${new URLSearchParams({
+          ...(rawMember ? { member: rawMember } : {}),
+          ...(rawQ ? { q: rawQ } : {}),
+          year: nextYear,
+        }).toString()}`
+      : null;
+
+    return {
+      schema_version: 1,
+      status: results.length ? "ok" : "not_found",
+      query: {
+        member: resolvedMember ? resolvedMember.canonical_name : null,
+        channel_id: resolvedMember ? resolvedMember.channel_id : null,
+        q: rawQ || null,
+        year: year || null,
+      },
+      scanned_years: scannedYears,
+      available_years: allYears,
+      next_year_url: nextUrl,
+      result_count: results.length,
+      results,
+      note: results.length
+        ? "點擊 viewer_url 會自動載入該月份歷史 PTT 專串與站內中文字幕（若有）。"
+        : nextYear
+          ? `在 ${scannedYears.join(", ")} 年查無結果，可加上 &year=YYYY（例如 ${nextYear} 或更早年份）繼續查詢。`
+          : "查無符合條件的歷史直播紀錄。",
+    };
+  }, normKey);
+}
+
+async function handleAiFindSong(request, url, env, ctx) {
+  const origin = "https://holodocchi.com";
+  const rawQ = String(url.searchParams.get("q") || "").trim();
+  const rawMember = String(url.searchParams.get("member") || "").trim();
+  const limit = Math.max(1, Math.min(20, Number(url.searchParams.get("limit")) || 15));
+
+  if (!rawQ && !rawMember) {
+    return jsonResponse(
+      {
+        schema_version: 1,
+        status: "usage",
+        usage: "請提供 q（歌名或原唱）或 member（成員），例如：/ai/v1/find-song.json?q=紅蓮華&member=百鬼",
+      },
+      60,
+      300,
+      request.method === "HEAD"
+    );
+  }
+
+  const normKey = `${url.origin}/ai/v1/find-song.json?q=${encodeURIComponent(normQueryText(rawQ))}&m=${encodeURIComponent(normQueryText(rawMember))}&l=${limit}`;
+  return withEdgeCache(request, url, ctx, 300, 600, async () => {
+    const resolvedMember = rawMember ? await resolveMemberChannel(rawMember, url, env) : null;
+    if (rawMember && !resolvedMember) {
+      return {
+        schema_version: 1,
+        status: "member_not_found",
+        query: { q: rawQ || null, member: rawMember },
+        results: [],
+      };
+    }
+
+    const qTokens = normQueryText(rawQ).split(/\s+/).filter(Boolean).map((t) => [t]);
+    const results = [];
+
+    if (resolvedMember) {
+      // Fast path: 1 tiny per-member shard (< 140 KB)
+      const res = await env.ASSETS.fetch(
+        new Request(new URL(`/ai/v1/music/by-member/${resolvedMember.channel_id}.json`, url.origin))
+      );
+      if (res.ok) {
+        const data = await res.json();
+        for (const row of Array.isArray(data?.t) ? data.t : []) {
+          const [videoId, startSec, title, artist, day] = row;
+          if (qTokens.length && !matchesAllTokenGroups(`${title} ${artist || ""}`, qTokens)) continue;
+          results.push({
+            title,
+            original_artist: artist || null,
+            singer: resolvedMember.canonical_name,
+            video_id: videoId,
+            start_seconds: startSec,
+            published_day: day || null,
+            music_url: `${origin}/m/${videoId}/${startSec}`,
+          });
+          if (results.length >= limit) break;
+        }
+      }
+    } else {
+      // Song-only search: check exact FNV-1a bucket first (< 105 KB), then remaining buckets if needed
+      const normQ = normQueryText(rawQ);
+      const primaryBucket = fnv1aBucket(normQ, 16);
+      const bucketOrder = [primaryBucket];
+      for (let i = 0; i < 16; i++) {
+        if (i !== primaryBucket) bucketOrder.push(i);
+      }
+
+      const scanBucket = async (b) => {
+        const hex = b.toString(16).padStart(2, "0");
+        const res = await env.ASSETS.fetch(
+          new Request(new URL(`/ai/v1/music/song-shards/${hex}.json`, url.origin))
+        );
+        if (!res.ok) return [];
+        const data = await res.json();
+        const hits = [];
+        for (const item of Array.isArray(data?.s) ? data.s : []) {
+          if (!matchesAllTokenGroups(`${item.t} ${item.a || ""}`, qTokens)) continue;
+          for (const perf of Array.isArray(item.p) ? item.p : []) {
+            const [videoId, startSec, chName, day] = perf;
+            hits.push({
+              title: item.t,
+              original_artist: item.a || null,
+              singer: chName || null,
+              video_id: videoId,
+              start_seconds: startSec,
+              published_day: day || null,
+              music_url: `${origin}/m/${videoId}/${startSec}`,
+            });
+            if (hits.length >= limit) break;
+          }
+          if (hits.length >= limit) break;
+        }
+        return hits;
+      };
+
+      const firstHits = await scanBucket(primaryBucket);
+      for (const h of firstHits) {
+        if (results.length < limit) results.push(h);
+      }
+      if (results.length < limit) {
+        const rest = bucketOrder.slice(1);
+        for (let i = 0; i < rest.length && results.length < limit; i += 4) {
+          const batch = await Promise.all(rest.slice(i, i + 4).map(scanBucket));
+          for (const list of batch) {
+            for (const h of list) {
+              if (results.length < limit) results.push(h);
+            }
+          }
+        }
+      }
+    }
+
+    return {
+      schema_version: 1,
+      status: results.length ? "ok" : "not_found",
+      query: {
+        q: rawQ || null,
+        member: resolvedMember ? resolvedMember.canonical_name : null,
+      },
+      result_count: results.length,
+      results,
+      note: results.length
+        ? "點擊 music_url 會直接從該首歌曲開唱秒數播放，並自動跳過雜談。"
+        : "站內歌回索引查無符合條件的曲目。",
+    };
+  }, normKey);
 }
 
 function compactStream(s, origin) {
@@ -652,13 +982,19 @@ export default {
   async fetch(request, env, ctx) {
     const url = new URL(request.url);
 
-    // -3. Edge-cached lightweight AI quick-lookup endpoints (/ai/v1/today.json, /ai/v1/status.json)
+    // -3. Edge-cached lightweight AI quick-lookup endpoints (/ai/v1/today.json, /ai/v1/status.json, find-video, find-song)
     if (request.method === "GET" || request.method === "HEAD") {
       if (url.pathname === "/ai/v1/today.json") {
         return handleAiToday(request, url, ctx);
       }
       if (url.pathname === "/ai/v1/status.json") {
         return handleAiStatus(request, url, env, ctx);
+      }
+      if (url.pathname === "/ai/v1/find-video.json") {
+        return handleAiFindVideo(request, url, env, ctx);
+      }
+      if (url.pathname === "/ai/v1/find-song.json") {
+        return handleAiFindSong(request, url, env, ctx);
       }
     }
 

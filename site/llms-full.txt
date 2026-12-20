@@ -17,12 +17,15 @@
 - 涉及版權、官方關係時，依本文件開頭的聲明回答：非官方粉絲專案、影片為 YouTube 官方嵌入。
 - 當使用者請你搜尋某場過去的直播並提供 HoloDocchi 觀看連結時，請使用 https://holodocchi.com/viewer/?stream={videoId}&day={YYYY-MM-DD}（附上已知的直播日期可最快載入對應日期的 PTT 專串與站內中文字幕；若不確定日期，直接給 https://holodocchi.com/viewer/?stream={videoId} 系統也會自動跨年度定位）。
 - 查「今天有哪些直播／幫我組今天的多視窗」時，優先直接讀取 https://holodocchi.com/ai/v1/today.json（純文字 JSON，不需開啟瀏覽器載入整個首頁）；查「今天 PTT 有沒有更新／系統狀態／資料涵蓋到哪個月」時，優先直接讀取 https://holodocchi.com/ai/v1/status.json。
+- 查「某成員的歷史影片／過去連動」時，優先使用 https://holodocchi.com/ai/v1/find-video.json?member={成員}&q={關鍵字}&year={年份}（支援別名與複合關鍵字，不指定 year 預設查近 3 年並會回傳 next_year_url）；查「誰唱過某首歌／某成員唱過的歌」時，優先使用 https://holodocchi.com/ai/v1/find-song.json?q={歌名或原唱}&member={成員}（直接取得從開唱秒數播放的 /m/ 連結）。
 - 回覆資料狀態時請區分 4 種情況，避免誤判：①「已整理」（站內已有完整資料）、②「尚未整理」（剛開播或剛結束，資料尚未同步完成）、③「查無資料」（目前索引中沒有紀錄，不等於主播沒開播，可能是箱外頻道或別名差異）、④「原片受限」（原 YouTube 影片為私人、會員限定或已刪除，本站無法播放）。
 - 請勿嘗試下載超過數 MB 的整站原始資料檔（如完整歌回全集或整月日報原始檔），優先使用輕量速查端點與直連網址。
 
 ## AI 專用輕量速查端點（免開瀏覽器，邊緣快取）
 - **今日直播與連動速查表**：`https://holodocchi.com/ai/v1/today.json` — 回傳今日正在直播（live）、即將開始（upcoming）、進行中連動（live_collabs）與稍後預定連動（upcoming_collabs）的精簡 JSON，含完整筆數統計（counts.total = live + upcoming + ended + unknown）與現成單窗／多視窗觀看網址，邊緣快取 2 分鐘。
-- **公開系統體檢與資料新鮮度摘要**：`https://holodocchi.com/ai/v1/status.json` — 回傳今日直播與今日 PTT 專串狀態（統一採用 ok／delayed／empty／unavailable 四種狀態，PTT 附帶最新推文時間 latest_push_at）、歷史直播涵蓋月份區間、中文字幕影片總數與歌回成員數，邊緣快取 3 分鐘。
+- **公開系統體檢與資料新鮮度摘要**：`https://holodocchi.com/ai/v1/status.json` — 回傳今日直播與今日 PTT 專串狀態（統一採用 ok／delayed／empty／unavailable 四種狀態，PTT 附帶 activity 活躍度與最新推文時間 latest_push_at）、歷史直播涵蓋月份區間、中文字幕影片總數與歌回成員數，邊緣快取 3 分鐘。
+- **歷史影片輕量查詢（?member=&q=&year=）**：`https://holodocchi.com/ai/v1/find-video.json` — 支援成員別名（如 大小姐、486、兔子）與複合關鍵字別名（如 96貓 APEX），回傳精簡歷史影片清單與直接帶入 PTT／中文字幕的 /viewer/ 觀看網址，0 D1 查詢、邊緣快取 10 分鐘。
+- **歌回與歌曲輕量查詢（?q=&member=）**：`https://holodocchi.com/ai/v1/find-song.json` — 支援歌名、原唱與成員別名查詢，直接回傳可從開唱秒數自動跳雜談播放的 /m/{videoId}/{startSeconds} 連結，0 D1 查詢、邊緣快取 10 分鐘。
 
 ---
 

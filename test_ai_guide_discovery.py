@@ -502,6 +502,89 @@ try {
         self.assertEqual(r.returncode, 0, f"AI v1 endpoint test failed:\n{r.stderr}")
         self.assertIn("AI_V1_ENDPOINTS_OK", r.stdout)
 
+    def test_ai_find_video_and_find_song_endpoints(self):
+        find_test = r"""
+import assert from "node:assert/strict";
+import fs from "node:fs";
+import path from "node:path";
+import worker from "./cloudflare/worker.js";
+
+const siteDir = path.resolve("./site");
+const mockEnv = {
+  ASSETS: {
+    async fetch(req) {
+      const rel = new URL(req.url).pathname.replace(/^\/+/, "");
+      const fp = path.join(siteDir, rel);
+      if (!fs.existsSync(fp)) return new Response("not found", { status: 404 });
+      return new Response(fs.readFileSync(fp), { status: 200, headers: { "content-type": "application/json" } });
+    },
+  },
+};
+
+const origFetch = globalThis.fetch;
+globalThis.fetch = async (url) => {
+  const s = String(url);
+  if (s.includes("/youtube/v1/manifest.json")) {
+    return new Response(JSON.stringify({
+      search_indexes: [{ year: "2022", path: "youtube/v1/index/search/years/2022.json" }],
+    }), { status: 200 });
+  }
+  if (s.includes("years/2022.json")) {
+    return new Response(JSON.stringify({
+      documents: [
+        { channel_id: "UC7fk0CB07ly8oSl0aqKkqFg", month: "2022-03", title: "【apex 】くろちゃんに介護してもらう会", video_id: "MF9UpVX-dAo" },
+      ],
+    }), { status: 200 });
+  }
+  return new Response("{}", { status: 404 });
+};
+
+try {
+  // 1. find-video with member alias (大小姐) + multi-token external alias (96貓 APEX)
+  const vRes = await worker.fetch(
+    new Request("https://holodocchi.com/ai/v1/find-video.json?member=" + encodeURIComponent("大小姐") + "&q=" + encodeURIComponent("96貓 APEX") + "&year=2022"),
+    mockEnv,
+    {}
+  );
+  assert.equal(vRes.status, 200);
+  const vJson = await vRes.json();
+  assert.equal(vJson.status, "ok");
+  assert.equal(vJson.results[0].video_id, "MF9UpVX-dAo");
+  assert.equal(vJson.results[0].viewer_url, "https://holodocchi.com/viewer/?stream=MF9UpVX-dAo&day=2022-03-01");
+
+  // 2. find-song by song title only (using real built shards in site/ai/v1/music/)
+  const sRes = await worker.fetch(
+    new Request("https://holodocchi.com/ai/v1/find-song.json?q=" + encodeURIComponent("夜に駆ける")),
+    mockEnv,
+    {}
+  );
+  assert.equal(sRes.status, 200);
+  const sJson = await sRes.json();
+  assert.equal(sJson.status, "ok");
+  assert.ok(sJson.result_count >= 1);
+  assert.match(sJson.results[0].music_url, /^https:\/\/holodocchi\.com\/m\/[A-Za-z0-9_-]{11}\/\d+$/);
+
+  // 3. find-song by member alias (大小姐)
+  const mRes = await worker.fetch(
+    new Request("https://holodocchi.com/ai/v1/find-song.json?member=" + encodeURIComponent("大小姐") + "&limit=5"),
+    mockEnv,
+    {}
+  );
+  assert.equal(mRes.status, 200);
+  const mJson = await mRes.json();
+  assert.equal(mJson.status, "ok");
+  assert.equal(mJson.result_count, 5);
+  assert.match(mJson.results[0].music_url, /^https:\/\/holodocchi\.com\/m\/[A-Za-z0-9_-]{11}\/\d+$/);
+
+  console.log("FIND_VIDEO_AND_SONG_OK");
+} finally {
+  globalThis.fetch = origFetch;
+}
+"""
+        r = subprocess.run(["node", "--input-type=module", "-e", find_test], cwd=ROOT, capture_output=True, text=True)
+        self.assertEqual(r.returncode, 0, f"find-video/find-song test failed:\n{r.stderr}")
+        self.assertIn("FIND_VIDEO_AND_SONG_OK", r.stdout)
+
     def test_local_release_ai_guide_gate_passes_on_synced_repo(self):
         res = ai_guide_gate(ROOT)
         self.assertEqual(res["status"], "PASS")
