@@ -2405,6 +2405,11 @@ const vodMemberChats=window.HoloViewerVodMemberChats?.createController?.({
  timelineEl:viewerMemberChatsTimeline,
  getOverlayHost:()=>playerCards[primaryIndex]||playerCards[0]||null,
  getCurrentSeconds:()=>viewerPrimaryCurrentSeconds(),
+ isPlaying:()=>{
+  const player=players[primaryIndex]||players[0]||null;
+  if(!player||typeof player.getPlayerState!=='function')return false;
+  try{return player.getPlayerState()===1;}catch{return false;}
+ },
  seekTo:(seconds)=>{
   const player=players[primaryIndex]||players[0]||null;
   if(!player||!Number.isFinite(seconds))return;

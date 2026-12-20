@@ -952,7 +952,7 @@ body.immersive .viewer-workspace.workspace-focus.layout-primary{
 }
 @media(max-width:760px){
  .viewer-member-chats-toasts{top:8px;right:8px;width:min(270px,calc(100% - 16px));gap:6px}
- .vmc-toast{padding:6px 9px;grid-template-columns:26px minmax(0,1fr);gap:7px}
+ .vmc-toast{pointer-events:none;padding:6px 9px;grid-template-columns:26px minmax(0,1fr);gap:7px}
  .vmc-toast-avatar{width:26px;height:26px;font-size:11px}
  .vmc-toast-zh{font-size:12.5px}
 }

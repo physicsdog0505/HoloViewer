@@ -249,6 +249,7 @@
       seekTo,
       getProfilesMap,
       fallbackAccent,
+      isPlaying,
       baseUrl = "",
       indexPath = INDEX_PATH,
     } = opts || {};
@@ -460,7 +461,8 @@
       const currentSeconds = typeof getCurrentSeconds === "function" ? getCurrentSeconds() : null;
       if (!Number.isFinite(currentSeconds)) return;
 
-      if (toastEnabled) {
+      const playing = typeof isPlaying === "function" ? Boolean(isPlaying()) : true;
+      if (toastEnabled && playing) {
         const container = ensureToastContainer();
         if (container) {
           const nextActive = activeMessagesAt(currentAsset.messages, currentSeconds);
