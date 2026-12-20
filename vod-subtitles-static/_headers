@@ -3,3 +3,15 @@
   Access-Control-Allow-Methods: GET, HEAD, OPTIONS
   Access-Control-Allow-Headers: Accept
   X-Content-Type-Options: nosniff
+
+/data/member-chats/*
+  Access-Control-Allow-Origin: *
+  Access-Control-Allow-Methods: GET, HEAD, OPTIONS
+  Access-Control-Allow-Headers: Accept
+  X-Content-Type-Options: nosniff
+
+/data/chapters/*
+  Access-Control-Allow-Origin: *
+  Access-Control-Allow-Methods: GET, HEAD, OPTIONS
+  Access-Control-Allow-Headers: Accept
+  X-Content-Type-Options: nosniff

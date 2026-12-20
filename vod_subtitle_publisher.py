@@ -11,6 +11,8 @@ import tempfile
 from typing import Iterable
 
 ASSET_SCHEMA_VERSION = "holodocchi-vod-subtitle-v1"
+MEMBER_CHATS_SCHEMA_VERSION = "holodocchi-vod-member-chats-v1"
+CHAPTERS_SCHEMA_VERSION = "holodocchi-vod-chapters-v1"
 RECEIPT_SCHEMA_VERSION = "holodocchi-vod-subtitle-publish-receipt-v1"
 INDEX_SCHEMA_VERSION = 1
 VIDEO_ID_RE = re.compile(r"^[A-Za-z0-9_-]{11}$")
@@ -20,6 +22,10 @@ VIDEO_PATH = "/data/subtitles/videos/{video_id}.json"
 GLOBAL_INDEX_PATH = "data/subtitles/index.json"
 CATALOG_INDEX_PATH = "data/subtitles/catalog.json"
 MONTH_INDEX_DIR = "data/subtitles/manifests/by-vod-month"
+MEMBER_CHATS_VIDEOS_DIR = "data/member-chats/videos"
+MEMBER_CHATS_INDEX_PATH = "data/member-chats/index.json"
+CHAPTERS_VIDEOS_DIR = "data/chapters/videos"
+CHAPTERS_INDEX_PATH = "data/chapters/index.json"
 DEFAULT_CATALOG_MANIFEST = "youtube/v1/manifest.json"
 CATALOG_METADATA_FIELDS = (
     "channel_id",
@@ -110,6 +116,122 @@ def _validate_video_asset(asset: object, *, expected_video_id: str | None = None
             raise VodSubtitlePublishError("empty zh-TW subtitle cue")
         previous_start = cue["start_ms"]
     return asset
+
+
+def _validate_member_chats_asset(asset: object, *, expected_video_id: str | None = None) -> dict[str, object]:
+    if not isinstance(asset, dict):
+        raise VodSubtitlePublishError("member-chats asset must be an object")
+    if asset.get("schema_version") != MEMBER_CHATS_SCHEMA_VERSION:
+        raise VodSubtitlePublishError("member-chats asset schema mismatch")
+    video_id = str(asset.get("video_id", ""))
+    if not VIDEO_ID_RE.fullmatch(video_id):
+        raise VodSubtitlePublishError("invalid member-chats video_id")
+    if expected_video_id is not None and video_id != expected_video_id:
+        raise VodSubtitlePublishError("member-chats video_id mismatch")
+    count = asset.get("message_count")
+    messages = asset.get("messages")
+    if type(count) is not int or count < 0 or not isinstance(messages, list) or len(messages) != count:
+        raise VodSubtitlePublishError("member-chats message_count mismatch")
+    for msg in messages:
+        if not isinstance(msg, dict):
+            raise VodSubtitlePublishError("invalid member-chats message")
+        offset_ms = msg.get("offset_ms")
+        if type(offset_ms) is not int or offset_ms < 0:
+            raise VodSubtitlePublishError("invalid member-chats offset_ms")
+        for key in ("author_channel_id", "author_name", "original_text", "zh_tw"):
+            if not isinstance(msg.get(key), str):
+                raise VodSubtitlePublishError(f"invalid member-chats {key}")
+    return asset
+
+
+def _validate_member_chats_candidate(candidate_root: Path) -> int:
+    mc_root = candidate_root / "data/member-chats"
+    if not mc_root.exists():
+        return 0
+    videos_dir = candidate_root / MEMBER_CHATS_VIDEOS_DIR
+    if not videos_dir.is_dir():
+        raise VodSubtitlePublishError("member-chats videos directory missing")
+    expected_rows: list[dict[str, object]] = []
+    for path in sorted(videos_dir.glob("*.json")):
+        _raw, value = _read_json(path)
+        asset = _validate_member_chats_asset(value, expected_video_id=path.stem)
+        expected_rows.append({"video_id": str(asset["video_id"]), "message_count": asset["message_count"]})
+    _idx_raw, idx_value = _read_json(candidate_root / MEMBER_CHATS_INDEX_PATH)
+    expected_index = {
+        "schema_version": INDEX_SCHEMA_VERSION,
+        "video_count": len(expected_rows),
+        "videos": expected_rows,
+    }
+    if idx_value != expected_index:
+        raise VodSubtitlePublishError("member-chats index contract mismatch")
+    return len(expected_rows)
+
+
+def _validate_chapters_asset(asset: object, *, expected_video_id: str | None = None) -> dict[str, object]:
+    if not isinstance(asset, dict):
+        raise VodSubtitlePublishError("chapters asset must be an object")
+    if asset.get("schema_version") != CHAPTERS_SCHEMA_VERSION:
+        raise VodSubtitlePublishError("chapters asset schema mismatch")
+    video_id = str(asset.get("video_id", ""))
+    if not VIDEO_ID_RE.fullmatch(video_id):
+        raise VodSubtitlePublishError("invalid chapters video_id")
+    if expected_video_id is not None and video_id != expected_video_id:
+        raise VodSubtitlePublishError("chapters video_id mismatch")
+    if "overview" not in asset or not isinstance(asset["overview"], str):
+        raise VodSubtitlePublishError("invalid chapters overview")
+    count = asset.get("chapter_count")
+    chapters = asset.get("chapters")
+    if type(count) is not int or count < 1 or not isinstance(chapters, list) or len(chapters) != count:
+        raise VodSubtitlePublishError("chapters chapter_count mismatch")
+    previous_start = -1
+    for ch in chapters:
+        if not isinstance(ch, dict):
+            raise VodSubtitlePublishError("invalid chapters entry")
+        ch_id = ch.get("id")
+        start_cue_id = ch.get("start_cue_id")
+        end_cue_id = ch.get("end_cue_id")
+        start_ms = ch.get("start_ms")
+        end_ms = ch.get("end_ms")
+        if type(ch_id) is not int or ch_id < 0:
+            raise VodSubtitlePublishError("invalid chapters id")
+        if type(start_cue_id) is not int or type(end_cue_id) is not int or start_cue_id < 0 or end_cue_id < start_cue_id:
+            raise VodSubtitlePublishError("invalid chapters cue range")
+        if type(start_ms) is not int or type(end_ms) is not int or start_ms < 0 or end_ms <= start_ms or start_ms < previous_start:
+            raise VodSubtitlePublishError("chapters timestamps are invalid or not ordered")
+        title = ch.get("title")
+        if not isinstance(title, str) or not title.strip():
+            raise VodSubtitlePublishError("invalid chapters title")
+        summary = ch.get("summary")
+        if not isinstance(summary, str):
+            raise VodSubtitlePublishError("invalid chapters summary")
+        previous_start = start_ms
+    return asset
+
+
+def _validate_chapters_candidate(candidate_root: Path, receipts: dict[str, dict[str, object]]) -> int:
+    ch_root = candidate_root / "data/chapters"
+    if not ch_root.exists():
+        return 0
+    videos_dir = candidate_root / CHAPTERS_VIDEOS_DIR
+    if not videos_dir.is_dir():
+        raise VodSubtitlePublishError("chapters videos directory missing")
+    expected_rows: list[dict[str, object]] = []
+    for path in sorted(videos_dir.glob("*.json")):
+        _raw, value = _read_json(path)
+        asset = _validate_chapters_asset(value, expected_video_id=path.stem)
+        video_id = str(asset["video_id"])
+        if video_id not in receipts:
+            raise VodSubtitlePublishError(f"chapters video_id has no published subtitle: {video_id}")
+        expected_rows.append({"video_id": video_id, "chapter_count": asset["chapter_count"]})
+    _idx_raw, idx_value = _read_json(candidate_root / CHAPTERS_INDEX_PATH)
+    expected_index = {
+        "schema_version": INDEX_SCHEMA_VERSION,
+        "video_count": len(expected_rows),
+        "videos": expected_rows,
+    }
+    if idx_value != expected_index:
+        raise VodSubtitlePublishError("chapters index contract mismatch")
+    return len(expected_rows)
 
 
 def _receipt_payload(asset: dict[str, object], asset_sha256: str, staged_at: str) -> dict[str, object]:
@@ -351,7 +473,14 @@ def validate_candidate(candidate_root: str | Path, receipts_root: str | Path, ca
     if actual_assets != expected_assets:
         raise VodSubtitlePublishError("candidate video asset set does not match receipts")
     _validate_indexes(root, receipts, entries)
-    return {"video_count": len(receipts), "tree_sha256": _tree_digest(root)}
+    member_chats_count = _validate_member_chats_candidate(root)
+    chapters_count = _validate_chapters_candidate(root, receipts)
+    return {
+        "video_count": len(receipts),
+        "member_chats_video_count": member_chats_count,
+        "chapters_video_count": chapters_count,
+        "tree_sha256": _tree_digest(root),
+    }
 
 
 def build_candidate(asset_root: str | Path, receipts_root: str | Path, catalog_root: str | Path, candidate_root: str | Path, *, catalog_manifest: str = DEFAULT_CATALOG_MANIFEST) -> dict[str, object]:
@@ -401,6 +530,44 @@ def build_candidate(asset_root: str | Path, receipts_root: str | Path, catalog_r
         for month, rows in sorted(grouped.items()):
             payload = {"schema_version": 1, "month": month, "video_count": len(rows), "videos": rows}
             (month_dir / f"{month}.json").write_bytes(_canonical_json(payload))
+
+        staged_mc_dir = Path(asset_root) / MEMBER_CHATS_VIDEOS_DIR
+        if staged_mc_dir.is_dir():
+            mc_files = sorted(staged_mc_dir.glob("*.json"))
+            if mc_files:
+                mc_dest = temp / MEMBER_CHATS_VIDEOS_DIR
+                mc_dest.mkdir(parents=True, exist_ok=True)
+                mc_rows: list[dict[str, object]] = []
+                for mc_path in mc_files:
+                    mc_raw, mc_value = _read_json(mc_path)
+                    mc_asset = _validate_member_chats_asset(mc_value, expected_video_id=mc_path.stem)
+                    (mc_dest / mc_path.name).write_bytes(mc_raw)
+                    mc_rows.append({"video_id": str(mc_asset["video_id"]), "message_count": mc_asset["message_count"]})
+                mc_index = {
+                    "schema_version": INDEX_SCHEMA_VERSION,
+                    "video_count": len(mc_rows),
+                    "videos": mc_rows,
+                }
+                (temp / MEMBER_CHATS_INDEX_PATH).write_bytes(_canonical_json(mc_index))
+
+        staged_ch_dir = Path(asset_root) / CHAPTERS_VIDEOS_DIR
+        if staged_ch_dir.is_dir():
+            ch_files = [p for p in sorted(staged_ch_dir.glob("*.json")) if p.stem in receipts]
+            if ch_files:
+                ch_dest = temp / CHAPTERS_VIDEOS_DIR
+                ch_dest.mkdir(parents=True, exist_ok=True)
+                ch_rows: list[dict[str, object]] = []
+                for ch_path in ch_files:
+                    ch_raw, ch_value = _read_json(ch_path)
+                    ch_asset = _validate_chapters_asset(ch_value, expected_video_id=ch_path.stem)
+                    (ch_dest / ch_path.name).write_bytes(ch_raw)
+                    ch_rows.append({"video_id": str(ch_asset["video_id"]), "chapter_count": ch_asset["chapter_count"]})
+                ch_index = {
+                    "schema_version": INDEX_SCHEMA_VERSION,
+                    "video_count": len(ch_rows),
+                    "videos": ch_rows,
+                }
+                (temp / CHAPTERS_INDEX_PATH).write_bytes(_canonical_json(ch_index))
 
         checked = validate_candidate(temp, receipts_root, catalog_root, catalog_manifest=catalog_manifest)
         if destination.exists() and _tree_digest(destination) == checked["tree_sha256"]:

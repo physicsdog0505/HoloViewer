@@ -8,7 +8,11 @@ import unittest
 
 from vod_subtitle_publisher import (
     CATALOG_INDEX_PATH,
+    CHAPTERS_INDEX_PATH,
+    CHAPTERS_VIDEOS_DIR,
     GLOBAL_INDEX_PATH,
+    MEMBER_CHATS_INDEX_PATH,
+    MEMBER_CHATS_VIDEOS_DIR,
     MONTH_INDEX_DIR,
     VodSubtitlePublishError,
     build_candidate,
@@ -292,6 +296,99 @@ class VodSubtitlePublisherTests(unittest.TestCase):
         (self.candidate / CATALOG_INDEX_PATH).write_bytes(canonical({"schema_version": 1, "video_count": 0, "videos": []}))
         with self.assertRaisesRegex(VodSubtitlePublishError, "subtitle catalog index"):
             validate_candidate(self.candidate, self.receipts, self.catalog)
+
+
+    def _chapters_payload(self, video_id: str) -> dict[str, object]:
+        return {
+            "schema_version": "holodocchi-vod-chapters-v1",
+            "video_id": video_id,
+            "chapter_count": 2,
+            "overview": "整場直播精簡總覽，涵蓋開場閒聊與主要遊玩內容。",
+            "chapters": [
+                {
+                    "id": 0,
+                    "start_cue_id": 0,
+                    "end_cue_id": 0,
+                    "start_ms": 1240,
+                    "end_ms": 482310,
+                    "title": "開場閒聊與今日目標",
+                    "summary": "跟觀眾打招呼並分享今天的直播主題與近況。",
+                },
+                {
+                    "id": 1,
+                    "start_cue_id": 1,
+                    "end_cue_id": 1,
+                    "start_ms": 482310,
+                    "end_ms": 960000,
+                    "title": "主線攻略開始",
+                    "summary": "正式進入遊戲關卡並挑戰 Boss。",
+                },
+            ],
+        }
+
+    def test_chapters_only_package_published_subtitles_and_validate_index(self):
+        self._stage("VzgiaEu59Uk", "sub")
+        ch_dir = self.assets / CHAPTERS_VIDEOS_DIR
+        ch_dir.mkdir(parents=True, exist_ok=True)
+        (ch_dir / "VzgiaEu59Uk.json").write_bytes(canonical(self._chapters_payload("VzgiaEu59Uk")))
+        (ch_dir / "5cDfZaII0_0.json").write_bytes(canonical(self._chapters_payload("5cDfZaII0_0")))
+
+        result = build_candidate(self.assets, self.receipts, self.catalog, self.candidate)
+        self.assertEqual(result["video_count"], 1)
+        self.assertEqual(result["chapters_video_count"], 1)
+        self.assertTrue((self.candidate / CHAPTERS_VIDEOS_DIR / "VzgiaEu59Uk.json").is_file())
+        self.assertFalse((self.candidate / CHAPTERS_VIDEOS_DIR / "5cDfZaII0_0.json").exists())
+
+        ch_index = json.loads((self.candidate / CHAPTERS_INDEX_PATH).read_text())
+        self.assertEqual(
+            ch_index,
+            {
+                "schema_version": 1,
+                "video_count": 1,
+                "videos": [{"video_id": "VzgiaEu59Uk", "chapter_count": 2}],
+            },
+        )
+        (self.candidate / CHAPTERS_INDEX_PATH).write_bytes(
+            canonical({"schema_version": 1, "video_count": 0, "videos": []})
+        )
+        with self.assertRaisesRegex(VodSubtitlePublishError, "chapters index"):
+            validate_candidate(self.candidate, self.receipts, self.catalog)
+
+        (self.candidate / CHAPTERS_INDEX_PATH).write_bytes(canonical(ch_index))
+        (self.candidate / CHAPTERS_VIDEOS_DIR / "5cDfZaII0_0.json").write_bytes(
+            canonical(self._chapters_payload("5cDfZaII0_0"))
+        )
+        with self.assertRaisesRegex(VodSubtitlePublishError, "no published subtitle"):
+            validate_candidate(self.candidate, self.receipts, self.catalog)
+
+    def test_chapters_schema_and_field_validation_fail_closed(self):
+        self._stage("VzgiaEu59Uk", "sub")
+        ch_path = self.assets / CHAPTERS_VIDEOS_DIR / "VzgiaEu59Uk.json"
+        ch_path.parent.mkdir(parents=True, exist_ok=True)
+
+        bad_schema = self._chapters_payload("VzgiaEu59Uk")
+        bad_schema["schema_version"] = "wrong-v1"
+        ch_path.write_bytes(canonical(bad_schema))
+        with self.assertRaisesRegex(VodSubtitlePublishError, "chapters asset schema mismatch"):
+            build_candidate(self.assets, self.receipts, self.catalog, self.candidate)
+
+        bad_count = self._chapters_payload("VzgiaEu59Uk")
+        bad_count["chapter_count"] = 99
+        ch_path.write_bytes(canonical(bad_count))
+        with self.assertRaisesRegex(VodSubtitlePublishError, "chapters chapter_count mismatch"):
+            build_candidate(self.assets, self.receipts, self.catalog, self.candidate)
+
+        bad_title = self._chapters_payload("VzgiaEu59Uk")
+        bad_title["chapters"][0]["title"] = "   "
+        ch_path.write_bytes(canonical(bad_title))
+        with self.assertRaisesRegex(VodSubtitlePublishError, "invalid chapters title"):
+            build_candidate(self.assets, self.receipts, self.catalog, self.candidate)
+
+        bad_order = self._chapters_payload("VzgiaEu59Uk")
+        bad_order["chapters"][1]["start_ms"] = 100
+        ch_path.write_bytes(canonical(bad_order))
+        with self.assertRaisesRegex(VodSubtitlePublishError, "timestamps are invalid or not ordered"):
+            build_candidate(self.assets, self.receipts, self.catalog, self.candidate)
 
 
 if __name__ == "__main__":
