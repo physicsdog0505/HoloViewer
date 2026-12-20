@@ -147,6 +147,21 @@
     return `${base}/music/v1`;
   }
 
+  function scrollItemToCenter(listEl, itemEl) {
+    if (!listEl || !itemEl) return;
+    const listRect = listEl.getBoundingClientRect();
+    const itemRect = itemEl.getBoundingClientRect();
+    if (!listRect.height || !itemRect.height) return;
+    const currentOffset = itemRect.top - listRect.top;
+    const desiredOffset = (listRect.height - itemRect.height) / 2;
+    const targetTop = Math.max(0, listEl.scrollTop + currentOffset - desiredOffset);
+    if (typeof listEl.scrollTo === "function") {
+      listEl.scrollTo({ top: targetTop, behavior: "smooth" });
+    } else {
+      listEl.scrollTop = targetTop;
+    }
+  }
+
   function createController(opts) {
     const { tabEl, paneEl, getPlayer, onHasSetlistChange } = opts || {};
     let currentVideoId = null;
@@ -156,6 +171,7 @@
     let lastActivePos = -1;
     let lastActiveChapterPos = -1;
     let skipLockUntil = 0;
+    let userScrolledUntil = 0;
     let pollTimer = null;
     let fadeBaseVolume = null;
     let isFadingOut = false;
@@ -266,8 +282,16 @@
       prevBtn.title = prevTxt;
       prevBtn.innerHTML = `<svg width="17" height="17" viewBox="0 0 20 20" aria-hidden="true"><rect x="3.2" y="4.6" width="2" height="10.8" rx="1" fill="currentColor"/><path d="M16 5.2a1 1 0 0 0-1.54-.84l-7.6 4.8a1 1 0 0 0 0 1.68l7.6 4.8A1 1 0 0 0 16 14.8V5.2z" fill="currentColor"/></svg>`;
       prevBtn.onclick = () => {
+        userScrolledUntil = 0;
         const idx = lastActivePos > 0 ? lastActivePos - 1 : 0;
-        if (tracks[idx]) seekToTrack(tracks[idx]);
+        if (tracks[idx]) {
+          seekToTrack(tracks[idx]);
+          if (paneEl) {
+            const listEl = paneEl.querySelector(".vod-music-list");
+            const itemEl = paneEl.querySelector(`.vod-music-item[data-pos="${idx}"]`);
+            scrollItemToCenter(listEl, itemEl);
+          }
+        }
       };
 
       const nextBtn = document.createElement("button");
@@ -278,8 +302,16 @@
       nextBtn.title = nextTxt;
       nextBtn.innerHTML = `<svg width="17" height="17" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 5.2a1 1 0 0 1 1.54-.84l7.6 4.8a1 1 0 0 1 0 1.68l-7.6 4.8A1 1 0 0 1 4 14.8V5.2z" fill="currentColor"/><rect x="14.8" y="4.6" width="2" height="10.8" rx="1" fill="currentColor"/></svg>`;
       nextBtn.onclick = () => {
+        userScrolledUntil = 0;
         const idx = lastActivePos >= 0 && lastActivePos + 1 < tracks.length ? lastActivePos + 1 : 0;
-        if (tracks[idx]) seekToTrack(tracks[idx]);
+        if (tracks[idx]) {
+          seekToTrack(tracks[idx]);
+          if (paneEl) {
+            const listEl = paneEl.querySelector(".vod-music-list");
+            const itemEl = paneEl.querySelector(`.vod-music-item[data-pos="${idx}"]`);
+            scrollItemToCenter(listEl, itemEl);
+          }
+        }
       };
 
       const countPill = document.createElement("span");
@@ -306,6 +338,12 @@
 
       const list = document.createElement("div");
       list.className = "vod-music-list";
+      const markUserScroll = () => {
+        userScrolledUntil = Date.now() + 4000;
+      };
+      list.addEventListener("wheel", markUserScroll, { passive: true });
+      list.addEventListener("touchmove", markUserScroll, { passive: true });
+      list.addEventListener("pointerdown", markUserScroll, { passive: true });
       if (currentChapters && currentChapters.overview) {
         const overviewBox = document.createElement("div");
         overviewBox.className = "vod-chapters-overview";
@@ -438,18 +476,30 @@
           lastActivePos = pos;
           lastActiveChapterPos = chPos;
           if (paneEl) {
+            let activeEl = null;
             paneEl.querySelectorAll(".vod-music-item").forEach((el) => {
               const isAct = Number(el.dataset.pos) === pos;
               el.classList.toggle("active", isAct);
-              if (isAct) el.style.setProperty("--item-progress", trackPct);
-              else el.style.removeProperty("--item-progress");
+              if (isAct) {
+                el.style.setProperty("--item-progress", trackPct);
+                activeEl = el;
+              } else {
+                el.style.removeProperty("--item-progress");
+              }
             });
             paneEl.querySelectorAll(".vod-music-chapter-item").forEach((el) => {
               const isAct = pos === -1 && Number(el.dataset.chapterPos) === chPos;
               el.classList.toggle("active", isAct);
-              if (isAct) el.style.setProperty("--item-progress", chPct);
-              else el.style.removeProperty("--item-progress");
+              if (isAct) {
+                el.style.setProperty("--item-progress", chPct);
+                if (!activeEl) activeEl = el;
+              } else {
+                el.style.removeProperty("--item-progress");
+              }
             });
+            if (activeEl && !paneEl.hidden && Date.now() > userScrolledUntil) {
+              scrollItemToCenter(paneEl.querySelector(".vod-music-list"), activeEl);
+            }
           }
         } else if (paneEl) {
           if (pos >= 0) {

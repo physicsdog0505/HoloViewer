@@ -237,6 +237,21 @@
       return -1;
     }
 
+    function scrollItemToCenter(listEl, itemEl) {
+      if (!listEl || !itemEl) return;
+      const listRect = listEl.getBoundingClientRect();
+      const itemRect = itemEl.getBoundingClientRect();
+      if (!listRect.height || !itemRect.height) return;
+      const currentOffset = itemRect.top - listRect.top;
+      const desiredOffset = (listRect.height - itemRect.height) / 2;
+      const targetTop = Math.max(0, listEl.scrollTop + currentOffset - desiredOffset);
+      if (typeof listEl.scrollTo === "function") {
+        listEl.scrollTo({ top: targetTop, behavior: "smooth" });
+      } else {
+        listEl.scrollTop = targetTop;
+      }
+    }
+
     function applyActiveHighlight(pos, { autoScroll = false, progressRatio = 0 } = {}) {
       if (!paneEl) return;
       let activeItem = null;
@@ -254,9 +269,7 @@
         }
       });
       if (autoScroll && activeItem && !paneEl.hidden && Date.now() > userScrolledUntil) {
-        try {
-          activeItem.scrollIntoView({ block: "nearest", behavior: "smooth" });
-        } catch {}
+        scrollItemToCenter(paneEl.querySelector(".vod-chapters-list"), activeItem);
       }
     }
 
@@ -288,9 +301,12 @@
 
       const list = document.createElement("div");
       list.className = "vod-chapters-list";
-      list.addEventListener("scroll", () => {
+      const markUserScroll = () => {
         userScrolledUntil = Date.now() + 4000;
-      }, { passive: true });
+      };
+      list.addEventListener("wheel", markUserScroll, { passive: true });
+      list.addEventListener("touchmove", markUserScroll, { passive: true });
+      list.addEventListener("pointerdown", markUserScroll, { passive: true });
 
       if (currentDetail.overview) {
         const overviewBox = document.createElement("div");
