@@ -81,6 +81,38 @@
     return null;
   }
 
+  function mergeTimelineItems(tracks, chapters) {
+    const items = [];
+    const trackList = Array.isArray(tracks) ? tracks : [];
+    const chapterList = Array.isArray(chapters) ? chapters : [];
+    trackList.forEach((track, trackPos) => {
+      const startMs = Math.max(0, Math.round(Number(track.start_seconds || 0) * 1000));
+      items.push({ kind: "track", startMs, trackPos, track });
+    });
+    chapterList.forEach((chapter, chapterPos) => {
+      const startMs = Math.max(0, Math.round(Number(chapter.start_ms || 0)));
+      items.push({ kind: "chapter", startMs, chapterPos, chapter });
+    });
+    items.sort((a, b) => {
+      const secA = Math.floor(a.startMs / 1000);
+      const secB = Math.floor(b.startMs / 1000);
+      if (secA !== secB) return secA - secB;
+      if (a.kind !== b.kind) return a.kind === "chapter" ? -1 : 1;
+      return (a.trackPos ?? a.chapterPos ?? 0) - (b.trackPos ?? b.chapterPos ?? 0);
+    });
+    return items;
+  }
+
+  function findActiveChapterIndex(chapters, currentMs) {
+    const ms = Number(currentMs);
+    if (!Number.isFinite(ms) || ms < 0 || !Array.isArray(chapters) || chapters.length === 0) return -1;
+    for (let i = 0; i < chapters.length; i++) {
+      const ch = chapters[i];
+      if (ms >= ch.start_ms && ms < ch.end_ms) return i;
+    }
+    return -1;
+  }
+
   function musicBaseUrl() {
     const base =
       typeof window !== "undefined" &&
@@ -97,8 +129,10 @@
     const { tabEl, paneEl, getPlayer, onHasSetlistChange } = opts || {};
     let currentVideoId = null;
     let currentDetail = null;
+    let currentChapters = null;
     let skipTalkEnabled = false;
     let lastActivePos = -1;
+    let lastActiveChapterPos = -1;
     let skipLockUntil = 0;
     let pollTimer = null;
     let fadeBaseVolume = null;
@@ -132,7 +166,9 @@
       restoreFadeVolume();
       currentVideoId = null;
       currentDetail = null;
+      currentChapters = null;
       lastActivePos = -1;
+      lastActiveChapterPos = -1;
       stopPoll();
       if (tabEl) tabEl.hidden = true;
       if (paneEl) {
@@ -140,6 +176,20 @@
         paneEl.innerHTML = "";
       }
       if (typeof onHasSetlistChange === "function") onHasSetlistChange(false);
+    }
+
+    function setChapters(chaptersDetail) {
+      const next =
+        chaptersDetail &&
+        Array.isArray(chaptersDetail.chapters) &&
+        chaptersDetail.chapters.length > 0 &&
+        (!currentVideoId || !chaptersDetail.videoId || chaptersDetail.videoId === currentVideoId)
+          ? chaptersDetail
+          : null;
+      if (next === currentChapters) return;
+      currentChapters = next;
+      lastActiveChapterPos = -1;
+      if (currentDetail) renderPane();
     }
 
     function stopPoll() {
@@ -159,6 +209,18 @@
       const win = idx >= 0 ? computeTrackWindow(tracks, idx) : { effectiveStart: Math.max(0, Number(track.start_seconds || 0)) };
       try {
         player.seekTo(win.effectiveStart, true);
+        if (typeof player.playVideo === "function") player.playVideo();
+      } catch {}
+    }
+
+    function seekToChapter(chapter) {
+      const player = typeof getPlayer === "function" ? getPlayer() : null;
+      if (!player || !chapter) return;
+      restoreFadeVolume(player);
+      skipLockUntil = Date.now() + 1600;
+      const targetSec = Math.max(0, Number(chapter.start_ms || 0) / 1000);
+      try {
+        player.seekTo(targetSec, true);
         if (typeof player.playVideo === "function") player.playVideo();
       } catch {}
     }
@@ -220,32 +282,78 @@
       controls.append(transport, skipBtn);
       paneEl.appendChild(controls);
 
+      if (currentChapters && currentChapters.overview) {
+        const overviewBox = document.createElement("div");
+        overviewBox.className = "vod-chapters-overview";
+        overviewBox.textContent = currentChapters.overview;
+        paneEl.appendChild(overviewBox);
+      }
+
       const list = document.createElement("div");
       list.className = "vod-music-list";
-      tracks.forEach((tr, idx) => {
-        const item = document.createElement("button");
-        item.type = "button";
-        item.className = "vod-music-item" + (idx === lastActivePos ? " active" : "");
-        item.dataset.pos = String(idx);
-        item.onclick = () => seekToTrack(tr);
+      const chapterList = (currentChapters && currentChapters.chapters) || [];
+      const mergedItems = mergeTimelineItems(tracks, chapterList);
+      mergedItems.forEach((entry) => {
+        if (entry.kind === "track") {
+          const tr = entry.track;
+          const idx = entry.trackPos;
+          const item = document.createElement("button");
+          item.type = "button";
+          item.className = "vod-music-item" + (idx === lastActivePos ? " active" : "");
+          item.dataset.pos = String(idx);
+          item.onclick = () => seekToTrack(tr);
 
-        const ts = document.createElement("span");
-        ts.className = "vod-music-ts";
-        ts.textContent = formatTime(tr.start_seconds);
+          const ts = document.createElement("span");
+          ts.className = "vod-music-ts";
+          ts.textContent = formatTime(tr.start_seconds);
 
-        const copy = document.createElement("span");
-        copy.className = "vod-music-copy";
-        const title = document.createElement("strong");
-        title.textContent = `${tr.track_index}. ${tr.title_canonical}`;
-        copy.appendChild(title);
-        if (tr.original_artist) {
-          const artist = document.createElement("small");
-          artist.textContent = tr.original_artist;
-          copy.appendChild(artist);
+          const copy = document.createElement("span");
+          copy.className = "vod-music-copy";
+          const title = document.createElement("strong");
+          title.textContent = `${tr.track_index}. ${tr.title_canonical}`;
+          copy.appendChild(title);
+          if (tr.original_artist) {
+            const artist = document.createElement("small");
+            artist.textContent = tr.original_artist;
+            copy.appendChild(artist);
+          }
+
+          item.append(ts, copy);
+          list.appendChild(item);
+        } else {
+          const ch = entry.chapter;
+          const chIdx = entry.chapterPos;
+          const isChActive = lastActivePos === -1 && chIdx === lastActiveChapterPos;
+          const item = document.createElement("button");
+          item.type = "button";
+          item.className = "vod-music-chapter-item" + (isChActive ? " active" : "");
+          item.dataset.chapterPos = String(chIdx);
+          item.onclick = () => seekToChapter(ch);
+
+          const ts = document.createElement("span");
+          ts.className = "vod-music-chapter-ts";
+          ts.textContent = formatTime(Math.floor(ch.start_ms / 1000));
+
+          const copy = document.createElement("span");
+          copy.className = "vod-music-chapter-copy";
+          const titleRow = document.createElement("span");
+          titleRow.className = "vod-music-chapter-title-row";
+          const badge = document.createElement("span");
+          badge.className = "vod-music-chapter-badge";
+          badge.textContent = "章節";
+          const title = document.createElement("strong");
+          title.textContent = ch.title;
+          titleRow.append(badge, title);
+          copy.appendChild(titleRow);
+          if (ch.summary) {
+            const summary = document.createElement("small");
+            summary.textContent = ch.summary;
+            copy.appendChild(summary);
+          }
+
+          item.append(ts, copy);
+          list.appendChild(item);
         }
-
-        item.append(ts, copy);
-        list.appendChild(item);
       });
       paneEl.appendChild(list);
     }
@@ -297,11 +405,17 @@
           restoreFadeVolume(player);
         }
 
-        if (pos !== lastActivePos) {
+        const chapterList = (currentChapters && currentChapters.chapters) || [];
+        const chPos = chapterList.length ? findActiveChapterIndex(chapterList, now * 1000) : -1;
+        if (pos !== lastActivePos || chPos !== lastActiveChapterPos) {
           lastActivePos = pos;
+          lastActiveChapterPos = chPos;
           if (paneEl) {
             paneEl.querySelectorAll(".vod-music-item").forEach((el) => {
               el.classList.toggle("active", Number(el.dataset.pos) === pos);
+            });
+            paneEl.querySelectorAll(".vod-music-chapter-item").forEach((el) => {
+              el.classList.toggle("active", pos === -1 && Number(el.dataset.chapterPos) === chPos);
             });
           }
         }
@@ -359,6 +473,7 @@
     return {
       probe,
       reset,
+      setChapters,
       hasSetlist: () => Boolean(currentDetail),
     };
   }
@@ -370,6 +485,8 @@
     computeTrackWindow,
     formatTime,
     findActiveTrackIndex,
+    findActiveChapterIndex,
+    mergeTimelineItems,
     nextSkipTalkTarget,
     createController,
   };

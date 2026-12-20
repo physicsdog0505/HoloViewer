@@ -1,0 +1,382 @@
+/* VOD Chapters Summary & Timeline Navigation for HoloDocchi Viewer.
+ * Asynchronously loads /data/chapters/videos/{videoId}.json (gated by
+ * /data/chapters/index.json to avoid unnecessary 404s) without affecting
+ * main VOD subtitles or vod-subtitle-core.js.
+ */
+(function (root, factory) {
+  "use strict";
+  const api = factory();
+  if (typeof module === "object" && module.exports) module.exports = api;
+  if (root) root.HoloViewerVodChapters = Object.freeze(api);
+})(typeof window !== "undefined" ? window : globalThis, function () {
+  "use strict";
+
+  const SCHEMA_VERSION = "holodocchi-vod-chapters-v1";
+  const VIDEO_ID_RE = /^[A-Za-z0-9_-]{11}$/;
+  const INDEX_PATH = "/data/chapters/index.json";
+  const VIDEO_PATH_PREFIX = "/data/chapters/videos/";
+
+  function formatTimeMs(ms) {
+    const totalSeconds = Math.max(0, Math.floor((Number(ms) || 0) / 1000));
+    const hrs = Math.floor(totalSeconds / 3600);
+    const mins = Math.floor((totalSeconds % 3600) / 60);
+    const secs = totalSeconds % 60;
+    const mm = String(mins).padStart(2, "0");
+    const ss = String(secs).padStart(2, "0");
+    return hrs > 0 ? `${hrs}:${mm}:${ss}` : `${mm}:${ss}`;
+  }
+
+  function parseIndex(payload) {
+    if (!payload || typeof payload !== "object" || Array.isArray(payload)) return null;
+    const videos = payload.videos;
+    const map = new Map();
+    if (Array.isArray(videos)) {
+      for (const row of videos) {
+        if (typeof row === "string") {
+          if (VIDEO_ID_RE.test(row)) map.set(row, 0);
+          continue;
+        }
+        const vid = String(row?.video_id || "");
+        if (VIDEO_ID_RE.test(vid)) {
+          map.set(vid, Math.max(0, Number(row?.chapter_count) || 0));
+        }
+      }
+      return map;
+    }
+    if (videos && typeof videos === "object") {
+      for (const [vid, val] of Object.entries(videos)) {
+        if (!VIDEO_ID_RE.test(vid)) continue;
+        const count =
+          typeof val === "number"
+            ? val
+            : Number(val?.chapter_count) || 0;
+        map.set(vid, Math.max(0, count));
+      }
+      return map;
+    }
+    return null;
+  }
+
+  function parseAsset(payload, { expectedVideoId = "" } = {}) {
+    if (!payload || typeof payload !== "object" || Array.isArray(payload)) return null;
+    if (payload.schema_version !== SCHEMA_VERSION) return null;
+    const videoId = String(payload.video_id || "");
+    if (!VIDEO_ID_RE.test(videoId)) return null;
+    if (expectedVideoId && videoId !== expectedVideoId) return null;
+    if (!Array.isArray(payload.chapters)) return null;
+
+    const chapters = [];
+    for (let i = 0; i < payload.chapters.length; i++) {
+      const row = payload.chapters[i];
+      if (!row || typeof row !== "object" || Array.isArray(row)) continue;
+      const startMs = Number(row.start_ms);
+      const endMs = Number(row.end_ms);
+      if (!Number.isFinite(startMs) || !Number.isFinite(endMs) || startMs < 0 || endMs <= startMs) {
+        continue;
+      }
+      const title = String(row.title || "").trim();
+      if (!title) continue;
+      const summary = typeof row.summary === "string" ? row.summary.trim() : "";
+      chapters.push({
+        id: Number.isInteger(row.id) ? row.id : i,
+        start_cue_id: Number.isInteger(row.start_cue_id) ? row.start_cue_id : 0,
+        end_cue_id: Number.isInteger(row.end_cue_id) ? row.end_cue_id : 0,
+        start_ms: Math.round(startMs),
+        end_ms: Math.round(endMs),
+        title,
+        summary,
+      });
+    }
+
+    if (chapters.length === 0) return null;
+    chapters.sort((a, b) => a.start_ms - b.start_ms || a.id - b.id);
+    const overview = typeof payload.overview === "string" ? payload.overview.trim() : "";
+    return {
+      videoId,
+      chapterCount: chapters.length,
+      overview,
+      chapters,
+    };
+  }
+
+  function findActiveChapterIndex(chapters, currentMs) {
+    const ms = Number(currentMs);
+    if (!Number.isFinite(ms) || ms < 0 || !Array.isArray(chapters) || chapters.length === 0) {
+      return -1;
+    }
+    for (let i = 0; i < chapters.length; i++) {
+      const ch = chapters[i];
+      if (ms >= ch.start_ms && ms < ch.end_ms) return i;
+    }
+    return -1;
+  }
+
+  function createLoader({ baseUrl = "", indexPath = INDEX_PATH, fetchImpl = globalThis.fetch } = {}) {
+    const base = String(baseUrl || "").replace(/\/+$/, "");
+    let indexPromise = null;
+    const videoCache = new Map();
+
+    async function loadIndex() {
+      if (!base || typeof fetchImpl !== "function") return null;
+      if (!indexPromise) {
+        indexPromise = fetchImpl(base + indexPath, {
+          mode: "cors",
+          credentials: "omit",
+          headers: { Accept: "application/json" },
+        })
+          .then((res) => (res && res.ok ? res.json() : null))
+          .then((data) => parseIndex(data))
+          .catch(() => null);
+      }
+      return indexPromise;
+    }
+
+    async function loadVideo(videoId) {
+      if (!VIDEO_ID_RE.test(String(videoId || "")) || !base || typeof fetchImpl !== "function") {
+        return null;
+      }
+      if (videoCache.has(videoId)) return videoCache.get(videoId);
+      const indexMap = await loadIndex();
+      if (!indexMap || !indexMap.has(videoId)) {
+        videoCache.set(videoId, null);
+        return null;
+      }
+      try {
+        const res = await fetchImpl(base + VIDEO_PATH_PREFIX + encodeURIComponent(videoId) + ".json", {
+          mode: "cors",
+          credentials: "omit",
+          headers: { Accept: "application/json" },
+        });
+        if (!res || res.status === 404 || !res.ok) {
+          videoCache.set(videoId, null);
+          return null;
+        }
+        const parsed = parseAsset(await res.json(), { expectedVideoId: videoId });
+        videoCache.set(videoId, parsed);
+        return parsed;
+      } catch {
+        videoCache.set(videoId, null);
+        return null;
+      }
+    }
+
+    return { loadIndex, loadVideo };
+  }
+
+  function createController(opts) {
+    const {
+      tabEl,
+      paneEl,
+      getPlayer,
+      getCurrentSeconds,
+      onHasChaptersChange,
+      baseUrl = "",
+      indexPath = INDEX_PATH,
+      fetchImpl = globalThis.fetch,
+    } = opts || {};
+
+    const loader = createLoader({ baseUrl, indexPath, fetchImpl });
+    let currentVideoId = null;
+    let currentDetail = null;
+    let lastActivePos = -1;
+    let pollTimer = null;
+    let userScrolledUntil = 0;
+
+    function stopPoll() {
+      if (pollTimer) {
+        clearInterval(pollTimer);
+        pollTimer = null;
+      }
+    }
+
+    function reset() {
+      const had = Boolean(currentDetail);
+      currentVideoId = null;
+      currentDetail = null;
+      lastActivePos = -1;
+      stopPoll();
+      if (tabEl) tabEl.hidden = true;
+      if (paneEl) {
+        paneEl.hidden = true;
+        paneEl.innerHTML = "";
+      }
+      if (had && typeof onHasChaptersChange === "function") {
+        onHasChaptersChange(false);
+      }
+    }
+
+    function seekToChapter(chapter) {
+      const player = typeof getPlayer === "function" ? getPlayer() : null;
+      if (!player || !chapter) return;
+      const targetSeconds = Math.max(0, Number(chapter.start_ms || 0) / 1000);
+      try {
+        if (typeof player.seekTo === "function") player.seekTo(targetSeconds, true);
+        if (typeof player.playVideo === "function") player.playVideo();
+      } catch {}
+    }
+
+    function readCurrentMs() {
+      if (typeof getCurrentSeconds === "function") {
+        const sec = getCurrentSeconds();
+        if (Number.isFinite(sec) && sec >= 0) return sec * 1000;
+      }
+      const player = typeof getPlayer === "function" ? getPlayer() : null;
+      if (player && typeof player.getCurrentTime === "function") {
+        try {
+          const sec = player.getCurrentTime();
+          if (Number.isFinite(sec) && sec >= 0) return sec * 1000;
+        } catch {}
+      }
+      return -1;
+    }
+
+    function applyActiveHighlight(pos, { autoScroll = false } = {}) {
+      if (!paneEl) return;
+      let activeItem = null;
+      paneEl.querySelectorAll(".vod-chapter-item").forEach((el) => {
+        const isActive = Number(el.dataset.pos) === pos;
+        el.classList.toggle("active", isActive);
+        if (isActive) {
+          el.setAttribute("aria-current", "true");
+          activeItem = el;
+        } else {
+          el.removeAttribute("aria-current");
+        }
+      });
+      if (autoScroll && activeItem && !paneEl.hidden && Date.now() > userScrolledUntil) {
+        try {
+          activeItem.scrollIntoView({ block: "nearest", behavior: "smooth" });
+        } catch {}
+      }
+    }
+
+    function syncActive() {
+      if (!currentDetail) return;
+      const currentMs = readCurrentMs();
+      if (currentMs < 0) return;
+      const pos = findActiveChapterIndex(currentDetail.chapters, currentMs);
+      if (pos !== lastActivePos) {
+        lastActivePos = pos;
+        applyActiveHighlight(pos, { autoScroll: true });
+      }
+    }
+
+    function startPoll() {
+      stopPoll();
+      pollTimer = setInterval(syncActive, 250);
+    }
+
+    function renderPane() {
+      if (!paneEl || !currentDetail) return;
+      paneEl.innerHTML = "";
+
+      const header = document.createElement("div");
+      header.className = "vod-chapters-header";
+      const heading = document.createElement("span");
+      heading.className = "vod-chapters-heading";
+      heading.textContent = "直播章節摘要";
+      const countPill = document.createElement("span");
+      countPill.className = "vod-chapters-count";
+      countPill.textContent = `${currentDetail.chapters.length} 章節`;
+      header.append(heading, countPill);
+      paneEl.appendChild(header);
+
+      if (currentDetail.overview) {
+        const overviewBox = document.createElement("div");
+        overviewBox.className = "vod-chapters-overview";
+        overviewBox.textContent = currentDetail.overview;
+        paneEl.appendChild(overviewBox);
+      }
+
+      const list = document.createElement("div");
+      list.className = "vod-chapters-list";
+      list.addEventListener("scroll", () => {
+        userScrolledUntil = Date.now() + 4000;
+      }, { passive: true });
+
+      currentDetail.chapters.forEach((ch, idx) => {
+        const item = document.createElement("button");
+        item.type = "button";
+        item.className = "vod-chapter-item" + (idx === lastActivePos ? " active" : "");
+        item.dataset.pos = String(idx);
+        if (idx === lastActivePos) item.setAttribute("aria-current", "true");
+        item.onclick = () => {
+          lastActivePos = idx;
+          applyActiveHighlight(idx, { autoScroll: false });
+          seekToChapter(ch);
+        };
+
+        const ts = document.createElement("span");
+        ts.className = "vod-chapter-ts";
+        ts.textContent = formatTimeMs(ch.start_ms);
+
+        const copy = document.createElement("span");
+        copy.className = "vod-chapter-copy";
+        const title = document.createElement("strong");
+        title.textContent = ch.title;
+        copy.appendChild(title);
+        if (ch.summary) {
+          const summary = document.createElement("small");
+          summary.textContent = ch.summary;
+          copy.appendChild(summary);
+        }
+
+        item.append(ts, copy);
+        list.appendChild(item);
+      });
+
+      paneEl.appendChild(list);
+    }
+
+    async function probe(videoId, isSingleVod) {
+      if (!isSingleVod || !videoId) {
+        reset();
+        return false;
+      }
+      if (videoId === currentVideoId && currentDetail) return true;
+      reset();
+      currentVideoId = videoId;
+
+      try {
+        const detail = await loader.loadVideo(videoId);
+        if (videoId !== currentVideoId) return false;
+        if (!detail || !detail.chapters.length) return false;
+
+        currentDetail = detail;
+        if (tabEl) {
+          tabEl.textContent = `章節 (${detail.chapters.length})`;
+          tabEl.hidden = false;
+        }
+        renderPane();
+        syncActive();
+        startPoll();
+        if (typeof onHasChaptersChange === "function") {
+          onHasChaptersChange(true);
+        }
+        return true;
+      } catch {
+        return false;
+      }
+    }
+
+    return {
+      probe,
+      reset,
+      syncActive,
+      hasChapters: () => Boolean(currentDetail),
+      getDetail: () => currentDetail,
+    };
+  }
+
+  return {
+    SCHEMA_VERSION,
+    INDEX_PATH,
+    VIDEO_PATH_PREFIX,
+    formatTimeMs,
+    parseIndex,
+    parseAsset,
+    findActiveChapterIndex,
+    createLoader,
+    createController,
+  };
+});

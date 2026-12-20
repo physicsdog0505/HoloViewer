@@ -153,6 +153,7 @@ const youtubeChatPane=document.getElementById('youtubeChatPane');
 const youtubeChatFrame=document.getElementById('youtubeChatFrame');
 const youtubeChatStatus=document.getElementById('youtubeChatStatus');
 const vodMusicSetlistPane=document.getElementById('vodMusicSetlistPane');
+const vodChaptersPane=document.getElementById('vodChaptersPane');
 const mobileSubtitlePanel=document.getElementById('mobileSubtitlePanel');
 const mobileSubtitleControl=document.getElementById('mobileSubtitleControl');
 const mobileSubtitleSwitch=document.getElementById('mobileSubtitleSwitch');
@@ -2328,14 +2329,48 @@ function refreshYoutubeChat({force=false}={}){
   try{window.HoloViewerYouTubeChat?.sync?.(youtubeChatFrame,players[primaryIndex]?.getCurrentTime?.())}catch{}
  }
 }
+function hasVodGuide(){return Boolean(vodMusicSetlist?.hasSetlist?.()||vodChapters?.hasChapters?.())}
+function syncVodGuideUI(){
+ const hasSetlist=Boolean(vodMusicSetlist?.hasSetlist?.());
+ const hasChapters=Boolean(vodChapters?.hasChapters?.());
+ const hasAny=hasSetlist||hasChapters;
+ vodMusicSetlist?.setChapters?.(hasSetlist&&hasChapters?(vodChapters?.getDetail?.()||null):null);
+ if(discussionYoutubeTab)discussionYoutubeTab.hidden=hasAny;
+ if(discussionMusicTab){
+  discussionMusicTab.hidden=!hasAny;
+  if(hasSetlist){
+   const count=vodMusicSetlistPane?.querySelectorAll?.('.vod-music-item')?.length||0;
+   discussionMusicTab.textContent=window.HoloDocchiMusicI18n?.t?.('vodSetlistTab',{count})||(count?`歌單 (${count})`:'歌單');
+  }else if(hasChapters){
+   const chCount=vodChapters?.getDetail?.()?.chapters?.length||0;
+   discussionMusicTab.textContent=chCount?`章節 (${chCount})`:'章節';
+  }
+ }
+ if(discussionSource==='music'){
+  if(vodMusicSetlistPane)vodMusicSetlistPane.hidden=!hasSetlist;
+  if(vodChaptersPane)vodChaptersPane.hidden=hasSetlist||!hasChapters;
+  if(!hasSetlist&&hasChapters)vodChapters?.syncActive?.();
+ }
+ if(hasAny&&discussionSource==='youtube')setDiscussionSource('music');
+ if(!hasAny&&discussionSource==='music')setDiscussionSource('ptt');
+}
 const vodMusicSetlist=window.HoloViewerVodMusicSetlist?.createController?.({
- tabEl:discussionMusicTab,
+ tabEl:null,
  paneEl:vodMusicSetlistPane,
  getPlayer:()=>players[primaryIndex]||players[0]||null,
- onHasSetlistChange:has=>{
-  if(discussionYoutubeTab)discussionYoutubeTab.hidden=Boolean(has);
-  if(has&&discussionSource==='youtube')setDiscussionSource('music');
-  if(!has&&discussionSource==='music')setDiscussionSource('ptt');
+ onHasSetlistChange:()=>{
+  syncVodGuideUI();
+ }
+});
+const vodChapters=window.HoloViewerVodChapters?.createController?.({
+ tabEl:null,
+ paneEl:vodChaptersPane,
+ getPlayer:()=>players[primaryIndex]||players[0]||null,
+ getCurrentSeconds:()=>viewerPrimaryCurrentSeconds(),
+ baseUrl:String(window.HOLOVIEWER_CONFIG?.vodSubtitleStaticBase||window.HOLOVIEWER_CONFIG?.vodSubtitleAvailability?.base||''),
+ indexPath:String(window.HOLOVIEWER_CONFIG?.vodSubtitleAvailability?.chaptersIndexPath||'/data/chapters/index.json'),
+ onHasChaptersChange:()=>{
+  syncVodGuideUI();
  }
 });
 const vodMemberChats=window.HoloViewerVodMemberChats?.createController?.({
@@ -2358,24 +2393,30 @@ const vodMemberChats=window.HoloViewerVodMemberChats?.createController?.({
 });
 function refreshVodMusicSetlist(){
  const isSingleVod=Boolean(pttContext.mode!=='live'&&(pttVodMode()||archiveVodEntry)&&streams.length===1&&streams[0]?.videoId);
- vodMusicSetlist?.probe?.(isSingleVod?streams[0].videoId:null,isSingleVod);
+ const vid=isSingleVod?streams[0].videoId:null;
+ vodMusicSetlist?.probe?.(vid,isSingleVod);
+ vodChapters?.probe?.(vid,isSingleVod);
 }
 function setDiscussionSource(next){
- const source=next==='youtube'?'youtube':(next==='music'&&vodMusicSetlist?.hasSetlist?.())?'music':'ptt';
+ const source=next==='youtube'?'youtube':(next==='music'&&hasVodGuide())?'music':'ptt';
  if(source===discussionSource)return;
  discussionSource=source;
  const youtube=source==='youtube';
  const music=source==='music';
  const ptt=source==='ptt';
+ const hasSetlist=Boolean(vodMusicSetlist?.hasSetlist?.());
+ const hasChapters=Boolean(vodChapters?.hasChapters?.());
  pttPanel.classList.toggle('source-youtube',youtube||music);
  youtubeChatPane.hidden=!youtube;
- if(vodMusicSetlistPane)vodMusicSetlistPane.hidden=!music;
+ if(vodMusicSetlistPane)vodMusicSetlistPane.hidden=!(music&&hasSetlist);
+ if(vodChaptersPane)vodChaptersPane.hidden=!(music&&!hasSetlist&&hasChapters);
  discussionPttTab?.classList.toggle('active',ptt);
  discussionYoutubeTab?.classList.toggle('active',youtube);
  discussionMusicTab?.classList.toggle('active',music);
  discussionPttTab?.setAttribute('aria-selected',String(ptt));
  discussionYoutubeTab?.setAttribute('aria-selected',String(youtube));
  discussionMusicTab?.setAttribute('aria-selected',String(music));
+ if(music&&!hasSetlist&&hasChapters)vodChapters?.syncActive?.();
  if(youtube)refreshYoutubeChat({force:true});
  else{
   youtubeChatIdentity='';

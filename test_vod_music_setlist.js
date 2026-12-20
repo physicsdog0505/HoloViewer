@@ -26,4 +26,18 @@ assert.strictEqual(vodMusic.nextSkipTalkTarget(tracks, 900, 2), null);
 assert.strictEqual(vodMusic.formatTime(64), "01:04");
 assert.strictEqual(vodMusic.formatTime(4625), "1:17:05");
 
+// Interleaving chapters/talk blocks chronologically with tracks
+const chapters = [
+  { id: 0, start_ms: 1200, end_ms: 60000, title: "開場閒聊", summary: "打招呼" },
+  { id: 1, start_ms: 255000, end_ms: 280000, title: "歌間雜談", summary: "喝水聊近況" },
+  { id: 2, start_ms: 600000, end_ms: 720000, title: "安可前談話", summary: "預告最後一首" },
+];
+const merged = vodMusic.mergeTimelineItems(tracks, chapters);
+assert.deepStrictEqual(
+  merged.map((m) => (m.kind === "track" ? `T${m.track.track_index}` : `C${m.chapter.id}`)),
+  ["C0", "T1", "C1", "T2", "C2", "T3"]
+);
+assert.strictEqual(vodMusic.findActiveChapterIndex(chapters, 260000), 1);
+assert.strictEqual(vodMusic.findActiveChapterIndex(chapters, 100000), -1);
+
 console.log("ALL vod-music-setlist tests passed!");

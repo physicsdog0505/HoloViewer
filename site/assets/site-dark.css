@@ -594,17 +594,21 @@
   background: var(--accent-soft);
   color: var(--accent-deep);
 }
-:root[data-theme="dark"] .vod-music-item:hover {
+:root[data-theme="dark"] .vod-music-item:hover,
+:root[data-theme="dark"] .vod-chapter-item:hover {
   background: var(--surface-2);
 }
-:root[data-theme="dark"] .vod-music-item.active {
+:root[data-theme="dark"] .vod-music-item.active,
+:root[data-theme="dark"] .vod-chapter-item.active {
   background: var(--brand-soft);
 }
 :root[data-theme="dark"] .vod-music-skip-toggle,
-:root[data-theme="dark"] .vod-music-copy strong {
+:root[data-theme="dark"] .vod-music-copy strong,
+:root[data-theme="dark"] .vod-chapter-copy strong {
   color: var(--text);
 }
-:root[data-theme="dark"] .vod-music-ts {
+:root[data-theme="dark"] .vod-music-ts,
+:root[data-theme="dark"] .vod-chapter-ts {
   color: var(--accent-deep);
 }
 
@@ -895,11 +899,15 @@
   :root:not([data-theme="light"]) .carousel-interval output { color: var(--text); }
   :root:not([data-theme="light"]) .vod-music-btn { background: var(--surface-2); color: var(--text); border-color: var(--line); }
   :root:not([data-theme="light"]) .vod-music-btn:hover { background: var(--accent-soft); color: var(--accent-deep); }
-  :root:not([data-theme="light"]) .vod-music-item:hover { background: var(--surface-2); }
-  :root:not([data-theme="light"]) .vod-music-item.active { background: var(--brand-soft); }
+  :root:not([data-theme="light"]) .vod-music-item:hover,
+  :root:not([data-theme="light"]) .vod-chapter-item:hover { background: var(--surface-2); }
+  :root:not([data-theme="light"]) .vod-music-item.active,
+  :root:not([data-theme="light"]) .vod-chapter-item.active { background: var(--brand-soft); }
   :root:not([data-theme="light"]) .vod-music-skip-toggle,
-  :root:not([data-theme="light"]) .vod-music-copy strong { color: var(--text); }
-  :root:not([data-theme="light"]) .vod-music-ts { color: var(--accent-deep); }
+  :root:not([data-theme="light"]) .vod-music-copy strong,
+  :root:not([data-theme="light"]) .vod-chapter-copy strong { color: var(--text); }
+  :root:not([data-theme="light"]) .vod-music-ts,
+  :root:not([data-theme="light"]) .vod-chapter-ts { color: var(--accent-deep); }
   :root:not([data-theme="light"]) .study-block-daily { background: var(--surface-2); border-color: var(--line); }
   :root:not([data-theme="light"]) .daily-reading { color: var(--accent-deep); }
   :root:not([data-theme="light"]) .tb-done-tag,
