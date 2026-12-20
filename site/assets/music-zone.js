@@ -843,6 +843,14 @@
     } catch {
       // Ignore storage failures in restricted browsing modes
     }
+    try {
+      const urlMode = new URLSearchParams(location.search).get("mode");
+      if (urlMode && VALID_PLAY_MODES.has(urlMode)) {
+        state.playMode = urlMode;
+      }
+    } catch {
+      // Ignore URL parse errors
+    }
   }
 
   function syncPocketMeta(detail, track) {

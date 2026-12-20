@@ -182,12 +182,23 @@
     }
   }
 
+  function musicUrl(videoId, startSec) {
+    const base = `/m/${encodeURIComponent(videoId)}`;
+    const sec =
+      startSec !== undefined && startSec !== null && Number.isFinite(Number(startSec))
+        ? `/${Math.max(0, Math.floor(Number(startSec)))}`
+        : "";
+    return `${base}${sec}?mode=channel_newest`;
+  }
+
   function openMediaModal({ videoId, title, meta, startSec = 0, isShort = false, vodLink = false }) {
     if (!els.modal) return;
     els.modal.classList.add("is-video-mode");
     els.modalMeta.textContent = meta || "";
     els.modalTitle.textContent = title || "";
     els.modalYtLink.href = ytUrl(videoId, startSec);
+    els.modalYtLink.target = "_blank";
+    els.modalYtLink.rel = "noopener noreferrer";
     els.modalYtLink.textContent = t("openYoutube");
 
     const startParam = startSec > 0 ? `&start=${Math.floor(startSec)}` : "";
@@ -873,7 +884,7 @@
                 <div style="font-size:12px;color:var(--muted);margin-top:2px;">${esc(vod.date)} · ${esc(vod.title)}</div>
               </div>
               <div style="display:flex;gap:8px;">
-                <button type="button" class="tz-btn tz-btn-ghost" data-play-track="${esc(vod.id)}" data-track-start="${track.t}" data-track-title="${esc(track.title)}" data-vod-title="${esc(vod.title)}">▶ ${formatDuration(track.t)}</button>
+                <a class="tz-btn tz-btn-ghost" href="${musicUrl(vod.id, track.t)}">🎧 ${formatDuration(track.t)}</a>
                 <a class="tz-btn tz-btn-ghost" href="${viewerUrl(vod.id)}">繁中 VOD</a>
               </div>
             </div>`
@@ -901,6 +912,12 @@
       <section class="tz-section">
         <div class="tz-section-head">
           <h2>Karaoke & Live (${singingVods.length})</h2>
+          ${(() => {
+            const firstWithTracks = singingVods.find((v) => v.tracks && v.tracks.length);
+            return firstWithTracks
+              ? `<a class="tz-link-btn" href="${musicUrl(firstWithTracks.id)}">${esc(t("listenAllKaraoke"))}</a>`
+              : "";
+          })()}
         </div>
         <div class="tz-search-box" style="max-width:480px;margin-bottom:14px;">
           <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg>
@@ -1547,14 +1564,16 @@
           els.modal.classList.remove("is-video-mode");
           els.modalMeta.textContent = t("setlistModalMeta", { n: vod.tracks.length, date: vod.date });
           els.modalTitle.textContent = vod.title;
-          els.modalYtLink.href = viewerUrl(vod.id);
-          els.modalYtLink.textContent = "前往完整 VOD →";
+          els.modalYtLink.href = musicUrl(vod.id);
+          els.modalYtLink.removeAttribute("target");
+          els.modalYtLink.removeAttribute("rel");
+          els.modalYtLink.textContent = t("listenStreamOnly");
           els.modalBody.innerHTML = `
             <ul class="tz-tracklist" style="max-height:60vh;border-top:0;padding-top:0;">
               ${vod.tracks
                 .map(
                   (tr) =>
-                    `<li class="tz-track-item"><a href="#" data-play-track="${esc(vod.id)}" data-track-start="${tr.t}" data-track-title="${esc(tr.title)}" data-vod-title="${esc(vod.title)}">
+                    `<li class="tz-track-item"><a href="${musicUrl(vod.id, tr.t)}">
                       <span class="tz-track-time">${formatDuration(tr.t)}</span>
                       <span class="tz-track-name">${esc(tr.title)}</span>
                       ${tr.artist ? `<span class="tz-track-artist">${esc(tr.artist)}</span>` : ""}
