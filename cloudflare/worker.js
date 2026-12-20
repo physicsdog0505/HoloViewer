@@ -102,6 +102,12 @@ function ageMinutes(isoString) {
   return (Date.now() - ms) / 60000;
 }
 
+function computeLiveCatalogStatus(catalog, streamCount) {
+  if (!catalog) return "unavailable";
+  if (streamCount === 0) return "empty";
+  return ageMinutes(catalog?.as_of) <= 30 ? "ok" : "delayed";
+}
+
 async function handleAiToday(request, url, ctx) {
   const origin = "https://holodocchi.com";
   return withEdgeCache(request, url, ctx, 60, 120, async () => {
@@ -175,7 +181,7 @@ async function handleAiToday(request, url, ctx) {
       day: today,
       generated_at: new Date().toISOString(),
       source_as_of: catalog?.as_of || null,
-      status: catalog ? (ageMinutes(catalog?.as_of) <= 30 ? "ok" : "delayed") : "unavailable",
+      status: computeLiveCatalogStatus(catalog, totalCount),
       counts: {
         total: totalCount,
         live: live.length,
@@ -223,14 +229,7 @@ async function handleAiStatus(request, url, env, ctx) {
       : [];
 
     const catalogStreams = Array.isArray(catalog?.streams) ? catalog.streams : [];
-    const catalogAge = ageMinutes(catalog?.as_of);
-    const liveCatalogStatus = !catalog
-      ? "unavailable"
-      : catalogStreams.length === 0
-        ? "empty"
-        : catalogAge <= 30
-          ? "ok"
-          : "delayed";
+    const liveCatalogStatus = computeLiveCatalogStatus(catalog, catalogStreams.length);
 
     const pttPushes = Array.isArray(ptt?.pushes) ? ptt.pushes : [];
     let latestPushAt = null;
@@ -243,14 +242,20 @@ async function handleAiStatus(request, url, env, ctx) {
         latestPushAt = ts;
       }
     }
-    const pttAge = latestPushAt ? (Date.now() - latestPushMs) / 60000 : Infinity;
+    const pttSyncAge = ageMinutes(ptt?.as_of);
+    const pttPushAge = latestPushAt ? (Date.now() - latestPushMs) / 60000 : Infinity;
     const pttStatus = !ptt
+      ? "unavailable"
+      : pttSyncAge <= 30
+        ? (pttPushes.length > 0 ? "ok" : "empty")
+        : "delayed";
+    const pttActivity = !ptt
       ? "unavailable"
       : pttPushes.length === 0
         ? "empty"
-        : pttAge <= 60
-          ? "ok"
-          : "delayed";
+        : pttPushAge <= 60
+          ? "active"
+          : "quiet";
 
     return {
       schema_version: 1,
@@ -268,12 +273,13 @@ async function handleAiStatus(request, url, env, ctx) {
         ptt_today: ptt
           ? {
               status: pttStatus,
+              activity: pttActivity,
               day: ptt?.day || today,
               as_of: ptt?.as_of || null,
               latest_push_at: latestPushAt,
               has_pushes: pttPushes.length > 0,
             }
-          : { status: "unavailable", day: today },
+          : { status: "unavailable", activity: "unavailable", day: today },
         history_streams: months.length
           ? {
               status: "ok",

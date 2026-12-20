@@ -467,11 +467,31 @@ try {
   const statusJson = JSON.parse(statusText);
   assert.equal(statusJson.surfaces.live_catalog.status, "ok");
   assert.equal(statusJson.surfaces.ptt_today.status, "ok");
+  assert.equal(statusJson.surfaces.ptt_today.activity, "active");
   assert.equal(statusJson.surfaces.ptt_today.latest_push_at, nowIso);
   assert.equal(statusJson.surfaces.ptt_today.has_pushes, true);
   assert.equal(statusJson.surfaces.history_streams.first_month, "2017-09");
   assert.equal(statusJson.surfaces.zh_subtitles.video_count, 1509);
   assert.equal(statusJson.surfaces.music.member_count, 2);
+
+  // Empty catalog parity + quiet PTT (fresh sync, old push)
+  const oldPushIso = new Date(Date.now() - 120 * 60000).toISOString();
+  globalThis.fetch = async (url) => {
+    const s = String(url);
+    if (s.includes("/v1/catalog/today")) {
+      return new Response(JSON.stringify({ as_of: nowIso, streams: [] }), { status: 200 });
+    }
+    if (s.includes("/v1/ptt/today")) {
+      return new Response(JSON.stringify({ day: "2026-12-20", as_of: nowIso, pushes: [{ occurred_at: oldPushIso }] }), { status: 200 });
+    }
+    return new Response("{}", { status: 404 });
+  };
+  const emptyToday = await (await worker.fetch(new Request("https://holodocchi.com/ai/v1/today.json"), mockEnv, {})).json();
+  const emptyStatus = await (await worker.fetch(new Request("https://holodocchi.com/ai/v1/status.json"), mockEnv, {})).json();
+  assert.equal(emptyToday.status, "empty");
+  assert.equal(emptyStatus.surfaces.live_catalog.status, "empty");
+  assert.equal(emptyStatus.surfaces.ptt_today.status, "ok");
+  assert.equal(emptyStatus.surfaces.ptt_today.activity, "quiet");
 
   console.log("AI_V1_ENDPOINTS_OK");
 } finally {

@@ -397,22 +397,30 @@
     return String(s || "").normalize("NFKC").toLowerCase().trim();
   }
 
-  function expandSearchNeedles(q) {
-    const base = normSearchText(q);
-    if (!base) return [];
-    const out = new Set([base]);
+  function expandTokenGroups(q) {
+    const rawTokens = normSearchText(q).split(/\s+/).filter(Boolean);
+    if (!rawTokens.length) return [];
+    const whole = rawTokens.join(" ");
     for (const grp of state.contentAliasGroups) {
-      if (grp.includes(base)) {
-        grp.forEach((a) => out.add(a));
+      if (grp.includes(whole)) {
+        return [grp];
       }
     }
-    return [...out];
+    return rawTokens.map((tok) => {
+      const out = new Set([tok]);
+      for (const grp of state.contentAliasGroups) {
+        if (grp.includes(tok)) {
+          grp.forEach((a) => out.add(a));
+        }
+      }
+      return [...out];
+    });
   }
 
-  function matchesNeedles(text, needles) {
+  function matchesTokenGroups(text, tokenGroups) {
     const hay = normSearchText(text);
-    if (!hay) return false;
-    return needles.some((n) => hay.includes(n));
+    if (!hay || !tokenGroups.length) return false;
+    return tokenGroups.every((aliases) => aliases.some((a) => hay.includes(a)));
   }
 
   fetch("/assets/search/history-content-aliases.v1.json")
@@ -427,25 +435,24 @@
     .catch(() => {});
 
   function renderSearchResults(q) {
-    const needles = expandSearchNeedles(q);
+    const tokenGroups = expandTokenGroups(q);
     const { vods, games, music_videos, non_live_videos } = state.data;
 
-    const matchedGames = games.filter((g) => matchesNeedles(g.name, needles));
+    const matchedGames = games.filter((g) => matchesTokenGroups(g.name, tokenGroups));
     const matchedSongs = [];
     vods.forEach((v) => {
       (v.tracks || []).forEach((tr) => {
-        if (matchesNeedles(tr.title, needles) || matchesNeedles(tr.artist || "", needles)) {
+        if (matchesTokenGroups(`${tr.title} ${tr.artist || ""}`, tokenGroups)) {
           matchedSongs.push({ vod: v, track: tr });
         }
       });
     });
-    const matchedMv = music_videos.filter((m) => matchesNeedles(m.title, needles));
-    const matchedNonLive = non_live_videos.filter((m) => matchesNeedles(m.title, needles));
+    const matchedMv = music_videos.filter((m) => matchesTokenGroups(m.title, tokenGroups));
+    const matchedNonLive = non_live_videos.filter((m) => matchesTokenGroups(m.title, tokenGroups));
     const matchedVods = vods.filter((v) => {
-      if (matchesNeedles(v.title, needles)) return true;
-      if (matchesNeedles(v.game_name || "", needles)) return true;
-      if ((v.collabs || []).some((id) => matchesNeedles(state.memberNameById.get(id) || id, needles))) return true;
-      return false;
+      const collabNames = (v.collabs || []).map((id) => state.memberNameById.get(id) || id).join(" ");
+      const combined = `${v.title} ${v.game_name || ""} ${collabNames}`;
+      return matchesTokenGroups(combined, tokenGroups);
     });
 
     const total = matchedGames.length + matchedSongs.length + matchedMv.length + matchedNonLive.length + matchedVods.length;
