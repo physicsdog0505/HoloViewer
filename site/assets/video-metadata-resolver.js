@@ -127,10 +127,14 @@
   const signal=options.signal||null;
   if(signal?.aborted)return {status:'aborted',videoId:id,row:null,httpStatus:0};
 
+  function notifyUserTracker(id,row){
+   if(!row||!global.HoloUser||typeof global.HoloUser.trackVideoMeta!=='function')return;
+   global.HoloUser.trackVideoMeta(id,{channel_id:row.channel_id,channel_name:row.channel_name||row.channel_title||'',video_title:row.title||''});
+  }
   if(preferCatalog){
    const catalog=await fetchJson(apiBase,'/v1/catalog/videos/'+encodeURIComponent(id),signal);
    if(catalog.aborted||signal?.aborted)return {status:'aborted',videoId:id,row:null,httpStatus:0};
-   if(catalog.status===200)return {status:'ready',videoId:id,row:catalog.payload,httpStatus:200,source:'catalog'};
+   if(catalog.status===200){notifyUserTracker(id,catalog.payload);return {status:'ready',videoId:id,row:catalog.payload,httpStatus:200,source:'catalog'};}
   }
 
   for(let attempt=1;attempt<=maxAttempts;attempt++){
@@ -144,11 +148,11 @@
     if(youtubeStaticBase){
      const row=await historicalStaticRow(id,String(options.pttDay||''),youtubeStaticBase,signal);
      if(signal?.aborted)return {status:'aborted',videoId:id,row:null,httpStatus:0};
-     if(row)return {status:'ready',videoId:id,row,httpStatus:200,source:'youtube-static',attempt};
+     if(row){notifyUserTracker(id,row);return {status:'ready',videoId:id,row,httpStatus:200,source:'youtube-static',attempt};}
     }
     return {status:'error',videoId:id,row:payload,httpStatus:0,attempt};
    }
-   if(result.status===200)return {status:'ready',videoId:id,row:payload,httpStatus:200,source:'metadata',attempt};
+   if(result.status===200){notifyUserTracker(id,payload);return {status:'ready',videoId:id,row:payload,httpStatus:200,source:'metadata',attempt};}
    const pending=result.status===202&&payload.status==='metadata_pending';
    const busy=result.status===429&&payload.error==='recovery_queue_busy';
    if((pending||busy)&&waitForRecovery&&attempt<maxAttempts){
@@ -159,7 +163,7 @@
    if(youtubeStaticBase){
     const row=await historicalStaticRow(id,String(options.pttDay||''),youtubeStaticBase,signal);
     if(signal?.aborted)return {status:'aborted',videoId:id,row:null,httpStatus:0};
-    if(row)return {status:'ready',videoId:id,row,httpStatus:200,source:'youtube-static',attempt};
+    if(row){notifyUserTracker(id,row);return {status:'ready',videoId:id,row,httpStatus:200,source:'youtube-static',attempt};}
    }
    if(result.status===404&&payload.error==='metadata_not_found_cached'){
     return {status:'not-found',videoId:id,row:payload,httpStatus:404,attempt};

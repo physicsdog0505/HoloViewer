@@ -13,6 +13,13 @@
     "directory": "../site",
     "binding": "ASSETS",
     "not_found_handling": "single-page-application",
-    "run_worker_first": ["/", "/index.html", "/llms.txt", "/llms-full.txt", "/robots.txt", "/sitemap.xml", "/ai/v1/*", "/m", "/m/*", "/viewer", "/viewer/", "/music/v1/*"]
-  }
+    "run_worker_first": ["/", "/index.html", "/llms.txt", "/llms-full.txt", "/robots.txt", "/sitemap.xml", "/ai/v1/*", "/auth/*", "/api/user/*", "/m", "/m/*", "/viewer", "/viewer/", "/music/v1/*"]
+  },
+  "d1_databases": [
+    {
+      "binding": "USER_DB",
+      "database_name": "holoviewer-users",
+      "database_id": "00a34943-fd2c-47a4-8cef-5f28fd179e22"
+    }
+  ]
 }

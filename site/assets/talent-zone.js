@@ -191,7 +191,10 @@
     els.modalYtLink.textContent = t("openYoutube");
 
     const startParam = startSec > 0 ? `&start=${Math.floor(startSec)}` : "";
-    const embedSrc = `https://www.youtube.com/embed/${encodeURIComponent(videoId)}?autoplay=1&rel=0${startParam}`;
+    const embedOrigin = (window.HoloUser && typeof window.HoloUser.getYtEmbedOrigin === "function")
+      ? window.HoloUser.getYtEmbedOrigin()
+      : "https://www.youtube-nocookie.com";
+    const embedSrc = `${embedOrigin}/embed/${encodeURIComponent(videoId)}?autoplay=1&rel=0${startParam}`;
     const extraBtn = vodLink
       ? `<div style="margin-top:12px;display:flex;justify-content:flex-end;">
            <a class="tz-btn tz-btn-primary" href="${viewerUrl(videoId)}">${esc(t("watchWithSub"))}</a>

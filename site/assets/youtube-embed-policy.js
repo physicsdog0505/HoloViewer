@@ -26,7 +26,10 @@
     iframe.allow = withAllow(playerAllow);
     iframe.allowFullscreen = true;
     iframe.referrerPolicy = "strict-origin-when-cross-origin";
-    const url = new URL("https://www.youtube.com/embed/" + (options.videoId ? encodeURIComponent(options.videoId) : "videoseries"));
+    const embedOrigin = (global.HoloUser && typeof global.HoloUser.getYtEmbedOrigin === "function")
+      ? global.HoloUser.getYtEmbedOrigin()
+      : "https://www.youtube-nocookie.com";
+    const url = new URL(embedOrigin + "/embed/" + (options.videoId ? encodeURIComponent(options.videoId) : "videoseries"));
     const vars = { ...options.playerVars, enablejsapi: 1, origin: location.origin };
     for (const [name, value] of Object.entries(vars)) {
       if (value !== undefined && value !== null) url.searchParams.set(name, String(value));

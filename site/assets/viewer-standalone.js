@@ -1369,6 +1369,9 @@ function desiredMountOptions(index){
 }
 function mountPlayerAt(index,autoplay=false,seekSeconds=null){
  if(!window.YT?.Player||players[index]||!streams[index])return;
+ if(index===primaryIndex&&/^[A-Za-z0-9_-]{11}$/.test(streams[index].videoId||'')){
+  document.documentElement.style.setProperty('--ambient-thumb','url("https://i.ytimg.com/vi/'+encodeURIComponent(streams[index].videoId)+'/mqdefault.jpg")');
+ }
  const host=document.getElementById(playerHostId(streams[index]));
  if(!host)return;
  players[index]=window.HoloViewerYoutubeEmbed.mount(YT,host,{
