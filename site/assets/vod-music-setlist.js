@@ -113,6 +113,28 @@
     return -1;
   }
 
+  function computeTrackProgress(tracks, idx, currentTime) {
+    if (!Array.isArray(tracks) || idx < 0 || idx >= tracks.length) return 0;
+    const t = Number(currentTime);
+    if (!Number.isFinite(t)) return 0;
+    const win = computeTrackWindow(tracks, idx);
+    const endSec =
+      win.hardEnd !== null
+        ? win.hardEnd
+        : idx + 1 < tracks.length
+        ? computeTrackWindow(tracks, idx + 1).effectiveStart
+        : null;
+    if (endSec === null || !Number.isFinite(endSec) || endSec <= win.effectiveStart) return 0;
+    return Math.max(0, Math.min(1, (t - win.effectiveStart) / (endSec - win.effectiveStart)));
+  }
+
+  function computeChapterProgress(chapter, currentMs) {
+    if (!chapter || !Number.isFinite(Number(currentMs))) return 0;
+    const span = Number(chapter.end_ms) - Number(chapter.start_ms);
+    if (!Number.isFinite(span) || span <= 0) return 0;
+    return Math.max(0, Math.min(1, (Number(currentMs) - Number(chapter.start_ms)) / span));
+  }
+
   function musicBaseUrl() {
     const base =
       typeof window !== "undefined" &&
@@ -406,16 +428,36 @@
 
         const chapterList = (currentChapters && currentChapters.chapters) || [];
         const chPos = chapterList.length ? findActiveChapterIndex(chapterList, now * 1000) : -1;
+        const trackPct = pos >= 0 ? `${(computeTrackProgress(tracks, pos, now) * 100).toFixed(2)}%` : "0%";
+        const chPct =
+          pos === -1 && chPos >= 0
+            ? `${(computeChapterProgress(chapterList[chPos], now * 1000) * 100).toFixed(2)}%`
+            : "0%";
+
         if (pos !== lastActivePos || chPos !== lastActiveChapterPos) {
           lastActivePos = pos;
           lastActiveChapterPos = chPos;
           if (paneEl) {
             paneEl.querySelectorAll(".vod-music-item").forEach((el) => {
-              el.classList.toggle("active", Number(el.dataset.pos) === pos);
+              const isAct = Number(el.dataset.pos) === pos;
+              el.classList.toggle("active", isAct);
+              if (isAct) el.style.setProperty("--item-progress", trackPct);
+              else el.style.removeProperty("--item-progress");
             });
             paneEl.querySelectorAll(".vod-music-chapter-item").forEach((el) => {
-              el.classList.toggle("active", pos === -1 && Number(el.dataset.chapterPos) === chPos);
+              const isAct = pos === -1 && Number(el.dataset.chapterPos) === chPos;
+              el.classList.toggle("active", isAct);
+              if (isAct) el.style.setProperty("--item-progress", chPct);
+              else el.style.removeProperty("--item-progress");
             });
+          }
+        } else if (paneEl) {
+          if (pos >= 0) {
+            const activeTrackEl = paneEl.querySelector(`.vod-music-item[data-pos="${pos}"]`);
+            if (activeTrackEl) activeTrackEl.style.setProperty("--item-progress", trackPct);
+          } else if (chPos >= 0) {
+            const activeChEl = paneEl.querySelector(`.vod-music-chapter-item[data-chapter-pos="${chPos}"]`);
+            if (activeChEl) activeChEl.style.setProperty("--item-progress", chPct);
           }
         }
       }, 150);
@@ -485,6 +527,8 @@
     formatTime,
     findActiveTrackIndex,
     findActiveChapterIndex,
+    computeTrackProgress,
+    computeChapterProgress,
     mergeTimelineItems,
     nextSkipTalkTarget,
     createController,

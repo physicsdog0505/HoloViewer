@@ -39,5 +39,8 @@ assert.deepStrictEqual(
 );
 assert.strictEqual(vodMusic.findActiveChapterIndex(chapters, 260000), 1);
 assert.strictEqual(vodMusic.findActiveChapterIndex(chapters, 100000), -1);
+assert.ok(vodMusic.computeTrackProgress(tracks, 0, 157.5) > 0.45 && vodMusic.computeTrackProgress(tracks, 0, 157.5) < 0.55);
+assert.strictEqual(vodMusic.computeTrackProgress(tracks, 2, 700), 0);
+assert.strictEqual(vodMusic.computeChapterProgress(chapters[1], 267500), 0.5);
 
 console.log("ALL vod-music-setlist tests passed!");

@@ -111,6 +111,13 @@
     return -1;
   }
 
+  function computeChapterProgress(chapter, currentMs) {
+    if (!chapter || !Number.isFinite(Number(currentMs))) return 0;
+    const span = Number(chapter.end_ms) - Number(chapter.start_ms);
+    if (!Number.isFinite(span) || span <= 0) return 0;
+    return Math.max(0, Math.min(1, (Number(currentMs) - Number(chapter.start_ms)) / span));
+  }
+
   function createLoader({ baseUrl = "", indexPath = INDEX_PATH, fetchImpl = globalThis.fetch } = {}) {
     const base = String(baseUrl || "").replace(/\/+$/, "");
     let indexPromise = null;
@@ -230,17 +237,20 @@
       return -1;
     }
 
-    function applyActiveHighlight(pos, { autoScroll = false } = {}) {
+    function applyActiveHighlight(pos, { autoScroll = false, progressRatio = 0 } = {}) {
       if (!paneEl) return;
       let activeItem = null;
+      const pct = `${(Math.max(0, Math.min(1, Number(progressRatio) || 0)) * 100).toFixed(2)}%`;
       paneEl.querySelectorAll(".vod-chapter-item").forEach((el) => {
         const isActive = Number(el.dataset.pos) === pos;
         el.classList.toggle("active", isActive);
         if (isActive) {
           el.setAttribute("aria-current", "true");
+          el.style.setProperty("--item-progress", pct);
           activeItem = el;
         } else {
           el.removeAttribute("aria-current");
+          el.style.removeProperty("--item-progress");
         }
       });
       if (autoScroll && activeItem && !paneEl.hidden && Date.now() > userScrolledUntil) {
@@ -255,9 +265,15 @@
       const currentMs = readCurrentMs();
       if (currentMs < 0) return;
       const pos = findActiveChapterIndex(currentDetail.chapters, currentMs);
+      const progressRatio = pos >= 0 ? computeChapterProgress(currentDetail.chapters[pos], currentMs) : 0;
       if (pos !== lastActivePos) {
         lastActivePos = pos;
-        applyActiveHighlight(pos, { autoScroll: true });
+        applyActiveHighlight(pos, { autoScroll: true, progressRatio });
+      } else if (pos >= 0 && paneEl) {
+        const activeEl = paneEl.querySelector(`.vod-chapter-item[data-pos="${pos}"]`);
+        if (activeEl) {
+          activeEl.style.setProperty("--item-progress", `${(progressRatio * 100).toFixed(2)}%`);
+        }
       }
     }
 
@@ -365,6 +381,7 @@
     parseIndex,
     parseAsset,
     findActiveChapterIndex,
+    computeChapterProgress,
     createLoader,
     createController,
   };

@@ -97,6 +97,15 @@ test('findActiveChapterIndex matches start_ms <= currentMs < end_ms', () => {
   assert.equal(chapters.findActiveChapterIndex(parsed.chapters, 4120000), -1);
 });
 
+test('computeChapterProgress returns clamped 0..1 progress within chapter', () => {
+  const ch = { start_ms: 1000, end_ms: 11000 };
+  assert.equal(chapters.computeChapterProgress(ch, 500), 0);
+  assert.equal(chapters.computeChapterProgress(ch, 1000), 0);
+  assert.equal(chapters.computeChapterProgress(ch, 6000), 0.5);
+  assert.equal(chapters.computeChapterProgress(ch, 11000), 1);
+  assert.equal(chapters.computeChapterProgress(ch, 20000), 1);
+});
+
 test('createLoader gates per-video fetches by index.json to avoid 404s', async () => {
   const requested = [];
   const fakeFetch = async (url) => {
