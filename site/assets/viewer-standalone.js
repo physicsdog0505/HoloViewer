@@ -607,9 +607,16 @@ function formatShareTimestamp(totalSeconds){
  const h=Math.floor(sec/3600),m=Math.floor((sec%3600)/60),s=sec%60;
  return h>0?`${h}:${String(m).padStart(2,'0')}:${String(s).padStart(2,'0')}`:`${m}:${String(s).padStart(2,'0')}`;
 }
+const initialLangOverride=(()=>{
+ try{
+  const raw=String(new URLSearchParams(location.search).get('lang')||'').toLowerCase().trim();
+  return ['zh','ja','en'].includes(raw)?raw:'';
+ }catch{return '';}
+})();
 function updateUrl(){
  const keepInitialT=Number.isFinite(initialSeekSeconds)&&initialSeekSeconds>0;
  const q=buildViewerQuery({includeTimestamp:keepInitialT,timestampSeconds:initialSeekSeconds});
+ if(initialLangOverride)q.set('lang',initialLangOverride);
  history.replaceState(null,'','/viewer/?'+q.toString().replace(/%2C/gi,','));
  refreshYoutubeChat();
  refreshVodMusicSetlist();

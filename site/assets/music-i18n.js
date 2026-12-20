@@ -13,6 +13,14 @@
   } catch (_) {}
 
   function detectUiLang(langs) {
+    if (!Array.isArray(langs) && typeof location !== "undefined" && location.search) {
+      try {
+        const qp = String(new URLSearchParams(location.search).get("lang") || "").toLowerCase().trim();
+        if (qp === "ja" || qp.startsWith("ja-")) return "ja";
+        if (qp === "zh" || qp.startsWith("zh-")) return "zh";
+        if (qp === "en" || qp.startsWith("en-")) return "en";
+      } catch (_) {}
+    }
     const list =
       Array.isArray(langs) && langs.length > 0
         ? langs
