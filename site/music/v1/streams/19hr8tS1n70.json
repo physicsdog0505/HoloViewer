@@ -1,0 +1,110 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "19hr8tS1n70",
+  "channel_id": "UCDqI2jOz0weumE8s7paEk6g",
+  "channel_name": "Robocosan",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【 歌枠】P C見ながら深夜のろぼめろでぃで夜更かししちゃお【ホロライブ/ ロボ子さん #ろぼめろでぃ】",
+  "published_at": "2026-12-19T16:32:53.000Z",
+  "duration_seconds": 3688,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "vod_transcript",
+  "participants": [
+    "ロボ子さん"
+  ],
+  "stream_summary_zh_tw": "ロボ子さん深夜的 PC 伴隨雜談歌回，除了演唱《Amore》、《忘れじの言の葉》與吉伊卡哇電影插曲《島のうた》共 3 首曲目外，也聊到深夜泡菜、吉伊卡哇一番賞全包與沉迷 MBTI 狼人殺的趣事。",
+  "track_count": 3,
+  "playable_track_count": 3,
+  "talk_chapter_count": 4,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_d2ba1cd3ed",
+      "start_seconds": 653,
+      "end_seconds": 925,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Amore",
+      "title_canonical": "Amore",
+      "original_artist": "ReoNa",
+      "singers": [
+        "ロボ子さん"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_e82636cda7",
+      "start_seconds": 2244,
+      "end_seconds": 2466,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "忘れじの言の葉",
+      "title_canonical": "忘れじの言の葉",
+      "original_artist": "未来古代楽団 feat. 安次嶺希和子",
+      "singers": [
+        "ロボ子さん"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_0eaf94301f",
+      "start_seconds": 3483,
+      "end_seconds": 3542,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "島のうた",
+      "title_canonical": "島のうた",
+      "original_artist": "島民",
+      "singers": [
+        "ロボ子さん"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 1,
+      "end_seconds": 652,
+      "title_zh_tw": "開場與深夜泡菜的逆襲",
+      "summary_zh_tw": "測試麥克風並分享深夜吃泡菜後精神大振，順便聊到最近沉迷 MBTI 狼人殺。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 925,
+      "end_seconds": 2243,
+      "title_zh_tw": "吉伊卡哇一番賞大勝利與超商生活",
+      "summary_zh_tw": "分享排隊抽吉伊卡哇一番賞最後成功全包的趣事，以及戒掉超商回歸自煮的過程。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 2477,
+      "end_seconds": 3482,
+      "title_zh_tw": "MBTI 狼人殺心得與趣事",
+      "summary_zh_tw": "聊到各種 MBTI 村莊（黃村、紫村、綠村）的遊玩心得與 0 期生聖誕企劃預告。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 3546,
+      "end_seconds": 3688,
+      "title_zh_tw": "結語與感謝斗內",
+      "summary_zh_tw": "感謝各位觀眾的 Super Chat 與會員加入，並以晚安作結。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "19hr8tS1n70",
+  "source_generated_at": "2026-12-20T03:25:00Z"
+}
