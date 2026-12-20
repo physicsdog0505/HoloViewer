@@ -44,6 +44,23 @@
         sessionStorage.setItem(STORAGE_KEY, qp);
         return qp;
       }
+      if (document.referrer) {
+        try {
+          const refUrl = new URL(document.referrer);
+          if (refUrl.origin === location.origin) {
+            const refPath = refUrl.pathname.replace(/\/+$/, "") || "/";
+            for (const [slug, cfg] of Object.entries(TALENTS)) {
+              const target = cfg.href.replace(/\/+$/, "");
+              if (refPath === target) {
+                sessionStorage.setItem(STORAGE_KEY, slug);
+                return slug;
+              }
+            }
+          }
+        } catch {
+          // ignore malformed referrer
+        }
+      }
       const saved = sessionStorage.getItem(STORAGE_KEY);
       return saved && TALENTS[saved] ? saved : null;
     } catch {
@@ -170,4 +187,5 @@
   } else {
     mountPills();
   }
+  window.addEventListener("pageshow", mountPills);
 })();
