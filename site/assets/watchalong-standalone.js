@@ -1325,7 +1325,13 @@ async function loadReadOnlyArtifacts(){
 renderSegments();
 const staticArtifactsPromise=loadReadOnlyArtifacts();
 
-function pttKey(row){return String(row?.source_record_key||row?.push_id||row?.aid+':'+row?.source_line)}
+function pttKey(row){
+ const aid=String(row?.aid||'').trim().replace(/^#/,'');
+ const rawLine=row?.source_line;
+ const line=(rawLine!==null&&rawLine!==undefined&&rawLine!=='')?Number(rawLine):NaN;
+ if(aid&&Number.isInteger(line)&&line>=0)return aid+':'+line;
+ return String(row?.source_record_key||row?.push_id||aid+':'+rawLine);
+}
 function pttRow(row){
  const el=document.createElement('div');el.className='ptt-row';
  const kind=String(row?.kind||'→'),kindEl=document.createElement('span');kindEl.className='ptt-kind'+(kind==='噓'?' boo':kind==='→'?' arrow':'');kindEl.textContent=kind;
@@ -1466,16 +1472,18 @@ function taipeiDayStartMs(day){
  return Number.isFinite(ms)?ms:null;
 }
 function archiveRowIdentity(row){
+ const aid=String(row?.aid||'').trim().replace(/^#/,'');
+ const rawLine=row?.source_line;
+ const line=(rawLine!==null&&rawLine!==undefined&&rawLine!=='')?Number(rawLine):NaN;
+ if(aid&&Number.isInteger(line)&&line>=0)return aid+'|source_line:'+line;
  const stable=String(row?.source_record_key||row?.push_id||'');
  if(stable)return stable;
- const aid=String(row?.aid||''),line=Number(row?.source_line);
- if(aid&&Number.isInteger(line)&&line>=0)return aid+'|source_line:'+line;
  return String(row?.occurred_at||'')+'|'+String(row?.author||row?.user||'')+'|'+String(row?.content||row?.text||'');
 }
 function dedupeArchiveRows(rows){
  const sorted=(Array.isArray(rows)?rows:[]).slice().sort((a,b)=>
   Date.parse(String(a?.occurred_at||''))-Date.parse(String(b?.occurred_at||''))||
-  String(a?.aid||'').localeCompare(String(b?.aid||''))||
+  String(a?.aid||'').trim().replace(/^#/,'').localeCompare(String(b?.aid||'').trim().replace(/^#/,''))||
   (Number(a?.source_line)||0)-(Number(b?.source_line)||0)||
   String(a?.push_id||'').localeCompare(String(b?.push_id||'')));
  const seen=new Set(),out=[];

@@ -2232,7 +2232,13 @@ function taipeiDayForDate(value){
  const out=Object.fromEntries(parts.filter(part=>part.type!=='literal').map(part=>[part.type,part.value]));
  return out.year+'-'+out.month+'-'+out.day;
 }
-function pttKey(row){return String(row?.source_record_key||row?.push_id||row?.aid+':'+row?.source_line)}
+function pttKey(row){
+ const aid=String(row?.aid||'').trim().replace(/^#/,'');
+ const rawLine=row?.source_line;
+ const line=(rawLine!==null&&rawLine!==undefined&&rawLine!=='')?Number(rawLine):NaN;
+ if(aid&&Number.isInteger(line)&&line>=0)return aid+':'+line;
+ return String(row?.source_record_key||row?.push_id||aid+':'+rawLine);
+}
 function pttRow(row){
  const el=node('div',undefined,'ptt-row');
  el.dataset.pushId=pttKey(row);
@@ -2908,16 +2914,18 @@ async function resolveCoverageDrivenVodPtt(context){
  };
 }
 function archiveRowIdentity(row){
+ const aid=String(row?.aid||'').trim().replace(/^#/,'');
+ const rawLine=row?.source_line;
+ const line=(rawLine!==null&&rawLine!==undefined&&rawLine!=='')?Number(rawLine):NaN;
+ if(aid&&Number.isInteger(line)&&line>=0)return aid+'|source_line:'+line;
  const stable=String(row?.source_record_key||row?.push_id||'');
  if(stable)return stable;
- const aid=String(row?.aid||''),line=Number(row?.source_line);
- if(aid&&Number.isInteger(line)&&line>=0)return aid+'|source_line:'+line;
  const occurred=String(row?.occurred_at||''),author=String(row?.author||row?.user||''),body=String(row?.content||row?.text||'');
  return occurred+'|'+author+'|'+body;
 }
 function dedupeArchiveRows(rows){
  const sorted=rows.slice().sort((a,b)=>Date.parse(String(a.occurred_at||''))-Date.parse(String(b.occurred_at||''))||
-  String(a.aid||'').localeCompare(String(b.aid||''))||
+  String(a.aid||'').trim().replace(/^#/,'').localeCompare(String(b.aid||'').trim().replace(/^#/,''))||
   (Number(a.source_line)||0)-(Number(b.source_line)||0)||
   String(a.push_id||'').localeCompare(String(b.push_id||''))||
   (Number(a.floor)||0)-(Number(b.floor)||0));

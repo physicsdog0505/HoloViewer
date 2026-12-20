@@ -851,6 +851,40 @@ function row(key,occurred){return {source_record_key:key,push_id:key,aid:'aid',s
         self.assertFalse(payload["cappedZero"])
         self.assertIn("if(token!==pttResolveToken)return;",viewer)
 
+    def test_archive_and_d1_merge_dedupes_across_source_record_key_and_push_id(self):
+        for rel in ('site/assets/viewer-standalone.js','site/assets/watchalong-standalone.js'):
+            src=(ROOT/rel).read_text(encoding='utf-8')
+            key_start=src.index("function pttKey(row){")
+            key_end=src.index("\n}\n",key_start)+3
+            key_helper=src[key_start:key_end]
+            row_start=src.index("function archiveRowIdentity(row){")
+            row_end=src.index("function archiveObjectPlan(",row_start)
+            row_helpers=src[row_start:row_end]
+            script=r"""
+KEY_HELPER
+ROW_HELPERS
+const arch1={aid:'1h9c4zjt',source_line:2774,source_record_key:'1h9c4zjt:2774',occurred_at:'2026-12-19T16:15:00Z',author:'X0110X',content:'AZ可以澀澀了嗎',floor:2645};
+const arch2={aid:'1h9c4zjt',source_line:2775,source_record_key:'1h9c4zjt:2775',occurred_at:'2026-12-19T16:15:00Z',author:'misano',content:'魔王AZKi',floor:2646};
+const d1_1={aid:'1h9c4zjt',source_line:2774,push_id:'ptt:v1:92ccc9dc9a19e9ac618e513a05e8c780dd8d521ca23a7b551976c45717cb1989',occurred_at:'2026-12-19T16:15:00Z',author:'X0110X',content:'AZ可以澀澀了嗎',floor:2645};
+const d1_2={aid:'#1h9c4zjt',source_line:2775,push_id:'ptt:v1:a6e82a035c9e142665833509b4f53c61be7be22c4978b41ac99dbd7cff52404b',occurred_at:'2026-12-19T16:15:00Z',author:'misano',content:'魔王AZKi',floor:2646};
+const d1_only={aid:'1h9mozD2',source_line:10,push_id:'ptt:v1:onlyd1',occurred_at:'2026-12-20T01:00:00Z',author:'u',content:'new',floor:10};
+const nullLineA={aid:'1h9mozD2',source_line:null,push_id:'ptt:v1:n1',occurred_at:'2026-12-20T01:01:00Z',author:'u1',content:'a'};
+const nullLineB={aid:'1h9mozD2',source_line:null,push_id:'ptt:v1:n2',occurred_at:'2026-12-20T01:01:00Z',author:'u2',content:'b'};
+const deduped=dedupeArchiveRows([arch1,arch2,d1_1,d1_2,d1_only,nullLineA,nullLineB]);
+process.stdout.write(JSON.stringify({
+ count:deduped.length,
+ keys:deduped.map(r=>pttKey(r)),
+ keptFirstRecordKey:deduped[0].source_record_key||null,
+ sameKey:pttKey(arch1)===pttKey(d1_1)&&pttKey(arch2)===pttKey(d1_2)
+}));
+""".replace("KEY_HELPER",key_helper).replace("ROW_HELPERS",row_helpers)
+            result=subprocess.run(["node","-e",script],check=True,capture_output=True,text=True)
+            payload=json.loads(result.stdout)
+            self.assertEqual(payload["count"],5,rel)
+            self.assertTrue(payload["sameKey"],rel)
+            self.assertEqual(payload["keptFirstRecordKey"],"1h9c4zjt:2774",rel)
+            self.assertEqual(payload["keys"],["1h9c4zjt:2774","1h9c4zjt:2775","1h9mozD2:10","ptt:v1:n1","ptt:v1:n2"],rel)
+
     def test_public_collab_context_reaches_standalone_viewer(self):
         app=(ROOT/'site/assets/app.js').read_text(encoding='utf-8')
         viewer=(ROOT/'site/assets/viewer-standalone.js').read_text(encoding='utf-8')
