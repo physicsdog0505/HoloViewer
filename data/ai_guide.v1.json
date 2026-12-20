@@ -92,15 +92,15 @@
       "extra_routes": ["/custom-view"],
       "subpage_dirs": ["viewer"],
       "llms_label": "自訂觀看與多視角播放器",
-      "llms_summary": "貼上任意 YouTube URL／Video ID 或從影片庫多選，支援 24 格自由排版（Grid24）、主視角切換與自動輪播、連動播放、中文字幕與本地字幕檔（SRT/VTT）、PTT 推文時間軸與歌回歌單。",
-      "jsonld_summary": "自訂觀看與多視角播放器（/custom-view、/viewer/）：貼上任意 YouTube URL/Video ID 或影片庫多選，支援 Grid24 24 格排版、8 種預設版型、主視角輪播、聲音跟隨、連動播放、中文字幕與本地 SRT/VTT 字幕、PTT 推文時間軸與歌單",
+      "llms_summary": "貼上任意 YouTube URL／Video ID 或從影片庫多選，支援 24 格自由排版（Grid24）、主視角切換與自動輪播、連動播放、繁體中文 AI 字幕、中文章節摘要、PTT 推文時間軸與歌回歌單。",
+      "jsonld_summary": "自訂觀看與多視角播放器（/custom-view、/viewer/）：貼上任意 YouTube URL/Video ID 或影片庫多選，支援 Grid24 24 格排版、8 種預設版型、主視角輪播、聲音跟隨、連動播放、繁體中文 AI 字幕、中文章節摘要、PTT 推文時間軸與歌單",
       "overview": "自由組合任意 YouTube 影片建立單人或多人多視角觀看版面，並同步閱讀 PTT 推文、YouTube Chat、中文字幕與歌回歌單。",
       "operations": [
         "建立組合（/custom-view）：貼上任意 YouTube 網址（youtube.com/watch?v=...、youtu.be/...、live/...、shorts/...）或 11 碼 Video ID，或從「直播中／歷史影片」影片庫依 Hololive、Holostars、MEKPARK、全部篩選勾選；拖曳調整順序並設定版面（自動／平均排列／主視角）、主要聲音、觀看版型（影片＋即時 PTT 專串／純影片）。",
         "24 格自由排版（Grid24）：支援多達 8 種預設版型、自由調整多視角配置；可從右上角成員頭像列單獨開關視角（重新啟用時自動播放）。",
         "播放與聲音控制：支援單人／多人切換、播放器高度上限、沉浸模式、主視角切換與自動輪播（10–60 秒間隔）、總音量滑桿、主要聲音指定、「聲音跟隨主視角」、「連動播放／暫停」與「全部播放／全部暫停」。",
-        "字幕系統：若 VOD 有站內繁體中文 AI 翻譯字幕，自動提供字幕開關與字體大小調整；亦支援使用者匯入本地字幕檔（.srt / .vtt）疊加播放。",
-        "互動側欄：支援同步閱讀 PTT 推文時間軸、YouTube Chat 重播（含成員留言高亮）與歌回 VOD 曲目歌單（Setlist）點擊跳轉。"
+        "字幕系統：自 2026-12-19 起的站內 VOD 存檔全面整理繁體中文 AI 翻譯字幕，進入觀看頁若該片有站內字幕會自動載入並提供字幕開關。",
+        "互動側欄與章節摘要：支援同步閱讀 PTT 推文時間軸、YouTube 成員留言（Member Chats）重播、VOD 中文章節摘要時間軸（點擊段落秒跳），以及歌回 VOD 曲目歌單（Setlist）點擊跳轉。"
       ],
       "url_templates": [
         "單窗直連（最推薦，附日期可最快載入歷史 PTT 與中文字幕）：https://holodocchi.com/viewer/?stream={videoId}&day={YYYY-MM-DD}",
@@ -110,7 +110,7 @@
       "rules": [
         "跨日期組合的影片不會猜測共用 PTT 專串；歷史 VOD 專串僅使用對應日期的資料，避免誤連到今日推文。"
       ],
-      "noscript_summary": "可貼上任意 YouTube URL 或 11 碼 Video ID，或從「直播中／歷史影片」影片庫勾選（支援 Hololive、Holostars、MEKPARK、全部），拖曳排序後設定版面（自動／平均排列／主視角）、主要聲音與觀看版型（影片＋即時 PTT 專串／純影片）。播放器支援 24 格自由排版（Grid24，含 8 種預設版型與右上角頭像開關）、單人／多人模式、總音量、沉浸模式、主視角自動輪播（10–60 秒）、聲音跟隨主視角、連動播放／暫停、繁體中文 AI 字幕與本地字幕檔（.srt / .vtt）匯入、PTT 推文時間軸、YouTube Chat 重播與歌回歌單跳轉。分享連結格式：/viewer/?stream={videoId}（單窗）或 /viewer/?streams={id1},{id2}（多窗）。跨日期組合不會猜測共用 PTT。"
+      "noscript_summary": "可貼上任意 YouTube URL 或 11 碼 Video ID，或從「直播中／歷史影片」影片庫勾選（支援 Hololive、Holostars、MEKPARK、全部），拖曳排序後設定版面（自動／平均排列／主視角）、主要聲音與觀看版型（影片＋即時 PTT 專串／純影片）。播放器支援 24 格自由排版（Grid24，含 8 種預設版型與右上角頭像開關）、單人／多人模式、總音量、沉浸模式、主視角自動輪播（10–60 秒）、聲音跟隨主視角、連動播放／暫停、繁體中文 AI 字幕（自 2026-12-19 起全站 VOD 存檔全面覆蓋）、VOD 中文章節摘要秒跳、PTT 推文時間軸、YouTube 成員留言重播與歌回歌單跳轉。分享連結格式：/viewer/?stream={videoId}（單窗）或 /viewer/?streams={id1},{id2}（多窗）。跨日期組合不會猜測共用 PTT。"
     },
     {
       "id": "collab",
@@ -257,7 +257,7 @@
     },
     {
       "q": "中文字幕準確嗎？",
-      "a": "站內 VOD 中文字幕主要為 AI 輔助翻譯產生，可能存在誤譯或專有名詞誤差，僅供觀看輔助；也可在 /viewer/ 自行匯入本地 .srt / .vtt 字幕。"
+      "a": "站內 VOD 中文字幕主要為 AI 輔助翻譯產生（自 2026-12-19 起的直播存檔開始全面覆蓋），可能存在誤譯或專有名詞誤差，僅供觀看輔助。"
     },
     {
       "q": "為什麼某些影片不能同時共用 PTT 專串？",

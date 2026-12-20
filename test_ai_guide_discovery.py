@@ -46,10 +46,11 @@ class AiGuideDiscoveryTests(unittest.TestCase):
             "/m/{videoId}/{startSeconds}",
             "/ptt-today/?focus=1",
             "Grid24",
-            ".srt",
-            ".vtt",
+            "2026-12-19",
         ):
             self.assertIn(expected, full)
+        for hidden_ui in (".srt", ".vtt", "本地字幕", "字體大小"):
+            self.assertNotIn(hidden_ui, full)
 
     def test_homepage_contains_invisible_ai_metadata_and_valid_json_ld(self):
         html = (ROOT / "site/index.html").read_text(encoding="utf-8")
