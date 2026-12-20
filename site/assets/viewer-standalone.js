@@ -2370,7 +2370,7 @@ function syncVodGuideUI(){
    discussionMusicTab.textContent=window.HoloDocchiMusicI18n?.t?.('vodSetlistTab',{count})||(count?`歌單 (${count})`:'歌單');
   }else if(hasChapters){
    const chCount=vodChapters?.getDetail?.()?.chapters?.length||0;
-   discussionMusicTab.textContent=chCount?`章節 (${chCount})`:'章節';
+   discussionMusicTab.textContent=window.HoloDocchiMusicI18n?.t?.('vodChaptersTab',{count:chCount})||(chCount?`章節 (${chCount})`:'章節');
   }
  }
  if(discussionSource==='music'){

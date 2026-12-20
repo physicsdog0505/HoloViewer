@@ -179,6 +179,13 @@ def _validate_chapters_asset(asset: object, *, expected_video_id: str | None = N
         raise VodSubtitlePublishError("chapters video_id mismatch")
     if "overview" not in asset or not isinstance(asset["overview"], str):
         raise VodSubtitlePublishError("invalid chapters overview")
+    overview_i18n = asset.get("overview_i18n")
+    if overview_i18n is not None:
+        if not isinstance(overview_i18n, dict):
+            raise VodSubtitlePublishError("invalid chapters overview_i18n")
+        for lang, text in overview_i18n.items():
+            if not isinstance(lang, str) or not lang.strip() or not isinstance(text, str):
+                raise VodSubtitlePublishError("invalid chapters overview_i18n entry")
     count = asset.get("chapter_count")
     chapters = asset.get("chapters")
     if type(count) is not int or count < 1 or not isinstance(chapters, list) or len(chapters) != count:
@@ -204,6 +211,19 @@ def _validate_chapters_asset(asset: object, *, expected_video_id: str | None = N
         summary = ch.get("summary")
         if not isinstance(summary, str):
             raise VodSubtitlePublishError("invalid chapters summary")
+        ch_i18n = ch.get("i18n")
+        if ch_i18n is not None:
+            if not isinstance(ch_i18n, dict):
+                raise VodSubtitlePublishError("invalid chapters i18n")
+            for lang, loc in ch_i18n.items():
+                if not isinstance(lang, str) or not lang.strip() or not isinstance(loc, dict):
+                    raise VodSubtitlePublishError("invalid chapters i18n entry")
+                loc_title = loc.get("title")
+                loc_summary = loc.get("summary")
+                if not isinstance(loc_title, str) or not loc_title.strip():
+                    raise VodSubtitlePublishError("invalid chapters i18n title")
+                if not isinstance(loc_summary, str):
+                    raise VodSubtitlePublishError("invalid chapters i18n summary")
         previous_start = start_ms
     return asset
 

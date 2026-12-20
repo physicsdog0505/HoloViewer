@@ -390,6 +390,24 @@ class VodSubtitlePublisherTests(unittest.TestCase):
         with self.assertRaisesRegex(VodSubtitlePublishError, "timestamps are invalid or not ordered"):
             build_candidate(self.assets, self.receipts, self.catalog, self.candidate)
 
+        # Valid optional i18n fields pass
+        with_i18n = self._chapters_payload("VzgiaEu59Uk")
+        with_i18n["overview_i18n"] = {"ja": "配信の概要", "en": "Stream overview"}
+        with_i18n["chapters"][0]["i18n"] = {
+            "ja": {"title": "オープニング雑談", "summary": "挨拶と今日の予定"},
+            "en": {"title": "Opening Chat", "summary": "Greeting and plan"},
+        }
+        ch_path.write_bytes(canonical(with_i18n))
+        ok_res = build_candidate(self.assets, self.receipts, self.catalog, self.candidate)
+        self.assertEqual(ok_res["chapters_video_count"], 1)
+
+        # Malformed i18n fails closed
+        bad_i18n = self._chapters_payload("VzgiaEu59Uk")
+        bad_i18n["chapters"][0]["i18n"] = {"ja": {"title": " ", "summary": "ok"}}
+        ch_path.write_bytes(canonical(bad_i18n))
+        with self.assertRaisesRegex(VodSubtitlePublishError, "invalid chapters i18n title"):
+            build_candidate(self.assets, self.receipts, self.catalog, self.candidate)
+
 
 if __name__ == "__main__":
     unittest.main()

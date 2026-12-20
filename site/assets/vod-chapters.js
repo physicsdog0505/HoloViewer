@@ -57,6 +57,67 @@
     return null;
   }
 
+  function getUiLang() {
+    const lang =
+      typeof window !== "undefined" &&
+      window.HoloDocchiMusicI18n &&
+      typeof window.HoloDocchiMusicI18n.lang === "string"
+        ? window.HoloDocchiMusicI18n.lang
+        : "zh";
+    return lang === "ja" || lang === "en" ? lang : "zh";
+  }
+
+  function i18nT(key, vars, fallback) {
+    if (
+      typeof window !== "undefined" &&
+      window.HoloDocchiMusicI18n &&
+      typeof window.HoloDocchiMusicI18n.t === "function"
+    ) {
+      return window.HoloDocchiMusicI18n.t(key, vars);
+    }
+    return fallback;
+  }
+
+  function normalizeI18nStringMap(raw) {
+    if (!raw || typeof raw !== "object" || Array.isArray(raw)) return null;
+    const out = {};
+    for (const [k, v] of Object.entries(raw)) {
+      if (typeof v === "string" && v.trim()) out[String(k).toLowerCase()] = v.trim();
+    }
+    return Object.keys(out).length ? out : null;
+  }
+
+  function normalizeChapterI18n(raw) {
+    if (!raw || typeof raw !== "object" || Array.isArray(raw)) return null;
+    const out = {};
+    for (const [k, v] of Object.entries(raw)) {
+      if (!v || typeof v !== "object" || Array.isArray(v)) continue;
+      const t = typeof v.title === "string" ? v.title.trim() : "";
+      const s = typeof v.summary === "string" ? v.summary.trim() : "";
+      if (t) out[String(k).toLowerCase()] = { title: t, summary: s };
+    }
+    return Object.keys(out).length ? out : null;
+  }
+
+  function localizeOverview(detail, lang = getUiLang()) {
+    if (!detail) return "";
+    const lc = String(lang || "zh").toLowerCase();
+    if (lc !== "zh" && detail.overview_i18n && typeof detail.overview_i18n[lc] === "string" && detail.overview_i18n[lc]) {
+      return detail.overview_i18n[lc];
+    }
+    return detail.overview || "";
+  }
+
+  function localizeChapter(ch, lang = getUiLang()) {
+    if (!ch) return { title: "", summary: "" };
+    const lc = String(lang || "zh").toLowerCase();
+    const loc = lc !== "zh" && ch.i18n && ch.i18n[lc] ? ch.i18n[lc] : null;
+    return {
+      title: (loc && loc.title) || ch.title || "",
+      summary: loc && typeof loc.summary === "string" ? loc.summary : ch.summary || "",
+    };
+  }
+
   function parseAsset(payload, { expectedVideoId = "" } = {}) {
     if (!payload || typeof payload !== "object" || Array.isArray(payload)) return null;
     if (payload.schema_version !== SCHEMA_VERSION) return null;
@@ -77,7 +138,8 @@
       const title = String(row.title || "").trim();
       if (!title) continue;
       const summary = typeof row.summary === "string" ? row.summary.trim() : "";
-      chapters.push({
+      const chI18n = normalizeChapterI18n(row.i18n);
+      const entry = {
         id: Number.isInteger(row.id) ? row.id : i,
         start_cue_id: Number.isInteger(row.start_cue_id) ? row.start_cue_id : 0,
         end_cue_id: Number.isInteger(row.end_cue_id) ? row.end_cue_id : 0,
@@ -85,18 +147,23 @@
         end_ms: Math.round(endMs),
         title,
         summary,
-      });
+      };
+      if (chI18n) entry.i18n = chI18n;
+      chapters.push(entry);
     }
 
     if (chapters.length === 0) return null;
     chapters.sort((a, b) => a.start_ms - b.start_ms || a.id - b.id);
     const overview = typeof payload.overview === "string" ? payload.overview.trim() : "";
-    return {
+    const overviewI18n = normalizeI18nStringMap(payload.overview_i18n);
+    const result = {
       videoId,
       chapterCount: chapters.length,
       overview,
       chapters,
     };
+    if (overviewI18n) result.overview_i18n = overviewI18n;
+    return result;
   }
 
   function findActiveChapterIndex(chapters, currentMs) {
@@ -308,14 +375,17 @@
       list.addEventListener("touchmove", markUserScroll, { passive: true });
       list.addEventListener("pointerdown", markUserScroll, { passive: true });
 
-      if (currentDetail.overview) {
+      const lang = getUiLang();
+      const overviewText = localizeOverview(currentDetail, lang);
+      if (overviewText) {
         const overviewBox = document.createElement("div");
         overviewBox.className = "vod-chapters-overview";
-        overviewBox.textContent = currentDetail.overview;
+        overviewBox.textContent = overviewText;
         list.appendChild(overviewBox);
       }
 
       currentDetail.chapters.forEach((ch, idx) => {
+        const loc = localizeChapter(ch, lang);
         const item = document.createElement("button");
         item.type = "button";
         item.className = "vod-chapter-item" + (idx === lastActivePos ? " active" : "");
@@ -334,11 +404,11 @@
         const copy = document.createElement("span");
         copy.className = "vod-chapter-copy";
         const title = document.createElement("strong");
-        title.textContent = ch.title;
+        title.textContent = loc.title;
         copy.appendChild(title);
-        if (ch.summary) {
+        if (loc.summary) {
           const summary = document.createElement("small");
-          summary.textContent = ch.summary;
+          summary.textContent = loc.summary;
           copy.appendChild(summary);
         }
 
@@ -365,7 +435,7 @@
 
         currentDetail = detail;
         if (tabEl) {
-          tabEl.textContent = `章節 (${detail.chapters.length})`;
+          tabEl.textContent = i18nT("vodChaptersTab", { count: detail.chapters.length }, `章節 (${detail.chapters.length})`);
           tabEl.hidden = false;
         }
         renderPane();
@@ -396,6 +466,8 @@
     formatTimeMs,
     parseIndex,
     parseAsset,
+    localizeOverview,
+    localizeChapter,
     findActiveChapterIndex,
     computeChapterProgress,
     createLoader,

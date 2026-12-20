@@ -106,6 +106,45 @@ test('computeChapterProgress returns clamped 0..1 progress within chapter', () =
   assert.equal(chapters.computeChapterProgress(ch, 20000), 1);
 });
 
+test('localizeOverview and localizeChapter resolve ja/en and fall back to zh', () => {
+  const withI18n = {
+    ...SAMPLE_PAYLOAD,
+    overview_i18n: {
+      ja: '配信の概要（日本語）',
+      en: 'Stream overview (EN)',
+    },
+    chapters: [
+      {
+        ...SAMPLE_PAYLOAD.chapters[0],
+        i18n: {
+          ja: { title: 'オープニング雑談', summary: '挨拶と今日の予定。' },
+          en: { title: 'Opening Chat', summary: 'Greeting and stream plan.' },
+        },
+      },
+      SAMPLE_PAYLOAD.chapters[1],
+    ],
+  };
+  const parsed = chapters.parseAsset(withI18n, { expectedVideoId: 'CsxDayw8s4s' });
+  assert.equal(chapters.localizeOverview(parsed, 'zh'), SAMPLE_PAYLOAD.overview);
+  assert.equal(chapters.localizeOverview(parsed, 'ja'), '配信の概要（日本語）');
+  assert.equal(chapters.localizeOverview(parsed, 'en'), 'Stream overview (EN)');
+  assert.equal(chapters.localizeOverview(parsed, 'ko'), SAMPLE_PAYLOAD.overview);
+
+  assert.deepEqual(chapters.localizeChapter(parsed.chapters[0], 'ja'), {
+    title: 'オープニング雑談',
+    summary: '挨拶と今日の予定。',
+  });
+  assert.deepEqual(chapters.localizeChapter(parsed.chapters[0], 'en'), {
+    title: 'Opening Chat',
+    summary: 'Greeting and stream plan.',
+  });
+  // Missing i18n on chapter 1 falls back cleanly to zh
+  assert.deepEqual(chapters.localizeChapter(parsed.chapters[1], 'ja'), {
+    title: SAMPLE_PAYLOAD.chapters[1].title,
+    summary: SAMPLE_PAYLOAD.chapters[1].summary,
+  });
+});
+
 test('createLoader gates per-video fetches by index.json to avoid 404s', async () => {
   const requested = [];
   const fakeFetch = async (url) => {

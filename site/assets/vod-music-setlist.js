@@ -344,10 +344,19 @@
       list.addEventListener("wheel", markUserScroll, { passive: true });
       list.addEventListener("touchmove", markUserScroll, { passive: true });
       list.addEventListener("pointerdown", markUserScroll, { passive: true });
-      if (currentChapters && currentChapters.overview) {
+      const uiLang =
+        root && root.HoloDocchiMusicI18n && typeof root.HoloDocchiMusicI18n.lang === "string"
+          ? root.HoloDocchiMusicI18n.lang
+          : "zh";
+      const overviewText = currentChapters
+        ? root && root.HoloViewerVodChapters && typeof root.HoloViewerVodChapters.localizeOverview === "function"
+          ? root.HoloViewerVodChapters.localizeOverview(currentChapters, uiLang)
+          : currentChapters.overview || ""
+        : "";
+      if (overviewText) {
         const overviewBox = document.createElement("div");
         overviewBox.className = "vod-chapters-overview";
-        overviewBox.textContent = currentChapters.overview;
+        overviewBox.textContent = overviewText;
         list.appendChild(overviewBox);
       }
       const chapterList = (currentChapters && currentChapters.chapters) || [];
@@ -393,20 +402,24 @@
           ts.className = "vod-music-chapter-ts";
           ts.textContent = formatTime(Math.floor(ch.start_ms / 1000));
 
+          const locCh =
+            root && root.HoloViewerVodChapters && typeof root.HoloViewerVodChapters.localizeChapter === "function"
+              ? root.HoloViewerVodChapters.localizeChapter(ch, uiLang)
+              : { title: ch.title, summary: ch.summary };
           const copy = document.createElement("span");
           copy.className = "vod-music-chapter-copy";
           const titleRow = document.createElement("span");
           titleRow.className = "vod-music-chapter-title-row";
           const badge = document.createElement("span");
           badge.className = "vod-music-chapter-badge";
-          badge.textContent = "章節";
+          badge.textContent = i18nT("vodChapterBadge", null, "章節");
           const title = document.createElement("strong");
-          title.textContent = ch.title;
+          title.textContent = locCh.title;
           titleRow.append(badge, title);
           copy.appendChild(titleRow);
-          if (ch.summary) {
+          if (locCh.summary) {
             const summary = document.createElement("small");
-            summary.textContent = ch.summary;
+            summary.textContent = locCh.summary;
             copy.appendChild(summary);
           }
 
