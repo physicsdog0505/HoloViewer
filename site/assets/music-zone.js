@@ -1897,6 +1897,9 @@
     }
 
     state.currentStream = detail;
+    if (window.HOLODOCCHI_TALENT_ORIGIN && typeof window.HOLODOCCHI_TALENT_ORIGIN.syncChannel === "function") {
+      window.HOLODOCCHI_TALENT_ORIGIN.syncChannel(detail.channel_id);
+    }
     const tracks = detail.tracks || [];
     let targetTrack = tracks[0] || null;
     if (startSeconds !== null && startSeconds !== undefined && tracks.length > 0) {

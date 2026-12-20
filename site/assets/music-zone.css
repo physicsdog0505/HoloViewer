@@ -1384,3 +1384,23 @@ body.has-pocket-overlay .mz-browse-view {
   :root:not([data-theme="light"]) ::-webkit-scrollbar-thumb { background: #3f3f4c; border-radius: 999px; }
   :root:not([data-theme="light"]) ::-webkit-scrollbar-thumb:hover { background: #555566; }
 }
+
+
+/* Contextual return pill when arriving from a Talent Zone (e.g. /ayame/) */
+.mz-talent-origin-pill {
+  text-decoration: none;
+  border-color: rgba(164, 61, 88, 0.36);
+  background: rgba(164, 61, 88, 0.1);
+  color: #8f2b46;
+  font-weight: 700;
+  white-space: nowrap;
+}
+.mz-talent-origin-pill:hover {
+  background: rgba(164, 61, 88, 0.18);
+  border-color: rgba(164, 61, 88, 0.56);
+}
+html[data-theme="dark"] .mz-talent-origin-pill {
+  border-color: rgba(232, 126, 154, 0.4);
+  background: rgba(232, 126, 154, 0.15);
+  color: #f3b0c2;
+}

@@ -1007,3 +1007,25 @@ body.immersive .viewer-workspace.workspace-focus.layout-primary{
  word-break:break-word;margin-top:2px
 }
 .vmc-item:hover .vmc-item-orig,.vmc-item:focus-visible .vmc-item-orig{display:block}
+
+
+/* Contextual return pill when arriving from a Talent Zone (e.g. /ayame/) */
+.talent-origin-pill{
+  display:inline-flex;align-items:center;gap:4px;flex:0 0 auto;
+  height:30px;padding:0 11px;border-radius:999px;
+  border:1px solid rgba(164,61,88,.34);
+  background:rgba(164,61,88,.10);
+  color:#8f2b46;font-size:12px;font-weight:700;text-decoration:none;white-space:nowrap;
+  transition:background .15s ease,border-color .15s ease,transform .15s ease;
+}
+.talent-origin-pill:hover{background:rgba(164,61,88,.18);border-color:rgba(164,61,88,.55)}
+html[data-theme="dark"] .talent-origin-pill{
+  border-color:rgba(232,126,154,.38);background:rgba(232,126,154,.14);color:#f3b0c2;
+}
+.talent-origin-pill--mobile{display:none}
+@media(max-width:760px){
+  .talent-origin-pill--mobile{
+    display:inline-flex;margin-left:auto;height:26px;padding:0 10px;font-size:11.5px;
+    border-color:rgba(232,126,154,.42);background:rgba(232,126,154,.16);color:#f5b7c7;
+  }
+}
