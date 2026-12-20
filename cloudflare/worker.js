@@ -185,7 +185,9 @@ async function handleAiFindVideo(request, url, env, ctx) {
   const rawMember = String(url.searchParams.get("member") || "").trim();
   const rawQ = String(url.searchParams.get("q") || "").trim();
   const rawYear = String(url.searchParams.get("year") || "").trim();
+  const rawFromYear = String(url.searchParams.get("from_year") || "").trim();
   const year = /^\d{4}$/.test(rawYear) ? rawYear : "";
+  const fromYear = !year && /^\d{4}$/.test(rawFromYear) ? rawFromYear : "";
   const limit = Math.max(1, Math.min(20, Number(url.searchParams.get("limit")) || 15));
 
   if (!rawMember && !rawQ) {
@@ -193,7 +195,7 @@ async function handleAiFindVideo(request, url, env, ctx) {
       {
         schema_version: 1,
         status: "usage",
-        usage: "請提供 member 或 q 參數，例如：/ai/v1/find-video.json?member=百鬼&q=96貓 APEX&year=2022",
+        usage: "請提供 member 或 q 參數，例如：/ai/v1/find-video.json?member=百鬼&q=96貓 APEX",
       },
       60,
       300,
@@ -201,7 +203,7 @@ async function handleAiFindVideo(request, url, env, ctx) {
     );
   }
 
-  const normKey = `${url.origin}/ai/v1/find-video.json?m=${encodeURIComponent(normQueryText(rawMember))}&q=${encodeURIComponent(normQueryText(rawQ))}&y=${year}&l=${limit}`;
+  const normKey = `${url.origin}/ai/v1/find-video.json?m=${encodeURIComponent(normQueryText(rawMember))}&q=${encodeURIComponent(normQueryText(rawQ))}&y=${year}&fy=${fromYear}&l=${limit}`;
   return withEdgeCache(request, url, ctx, 300, 600, async () => {
     const [resolvedMember, tokenGroups, manifest] = await Promise.all([
       rawMember ? resolveMemberChannel(rawMember, url, env) : Promise.resolve(null),
@@ -213,20 +215,28 @@ async function handleAiFindVideo(request, url, env, ctx) {
       return {
         schema_version: 1,
         status: "member_not_found",
-        query: { member: rawMember, q: rawQ, year: year || null },
+        query: { member: rawMember, q: rawQ, year: year || null, from_year: fromYear || null },
         results: [],
         note: "站內成員別名表查無此成員，請嘗試改用官方日文／英文名，或改用 q 關鍵字搜尋。",
       };
     }
 
-    const searchIndexes = (Array.isArray(manifest?.search_indexes) ? manifest.search_indexes : [])
+    const currentYear = Number(taipeiTodayYmd().slice(0, 4)) || 2026;
+    const allSearchIndexes = (Array.isArray(manifest?.search_indexes) ? manifest.search_indexes : [])
       .filter((x) => x && /^\d{4}$/.test(String(x.year || "")) && typeof x.path === "string")
+      .filter((x) => year ? true : Number(x.year) <= currentYear)
       .sort((a, b) => String(b.year).localeCompare(String(a.year)));
-    const allYears = searchIndexes.map((x) => String(x.year));
+    const allYears = allSearchIndexes.map((x) => String(x.year));
 
-    let targetEntries = year
-      ? searchIndexes.filter((x) => String(x.year) === year)
-      : searchIndexes.slice(0, 3);
+    const WINDOW_SIZE = 3;
+    let targetEntries;
+    if (year) {
+      targetEntries = allSearchIndexes.filter((x) => String(x.year) === year);
+    } else if (fromYear) {
+      targetEntries = allSearchIndexes.filter((x) => String(x.year) <= fromYear).slice(0, WINDOW_SIZE);
+    } else {
+      targetEntries = allSearchIndexes.slice(0, WINDOW_SIZE);
+    }
 
     const scannedYears = [];
     const results = [];
@@ -253,35 +263,45 @@ async function handleAiFindVideo(request, url, env, ctx) {
       if (results.length >= limit) break;
     }
 
-    const remainingYears = allYears.filter((y) => !scannedYears.includes(y) && (!year || y < year));
-    const nextYear = !year && remainingYears.length ? remainingYears[0] : null;
-    const nextUrl = nextYear
+    const oldestScanned = scannedYears.length ? scannedYears[scannedYears.length - 1] : null;
+    const olderYears = oldestScanned ? allYears.filter((y) => y < oldestScanned) : [];
+    const hasMoreYears = olderYears.length > 0;
+    const nextFromYear = hasMoreYears ? olderYears[0] : null;
+    const nextUrl = nextFromYear
       ? `${origin}/ai/v1/find-video.json?${new URLSearchParams({
           ...(rawMember ? { member: rawMember } : {}),
           ...(rawQ ? { q: rawQ } : {}),
-          year: nextYear,
+          from_year: nextFromYear,
         }).toString()}`
       : null;
 
+    const status = results.length
+      ? "ok"
+      : hasMoreYears
+        ? "partial_not_found"
+        : "not_found";
+
     return {
       schema_version: 1,
-      status: results.length ? "ok" : "not_found",
+      status,
       query: {
         member: resolvedMember ? resolvedMember.canonical_name : null,
         channel_id: resolvedMember ? resolvedMember.channel_id : null,
         q: rawQ || null,
         year: year || null,
+        from_year: fromYear || null,
       },
       scanned_years: scannedYears,
       available_years: allYears,
+      has_more_years: hasMoreYears,
       next_year_url: nextUrl,
       result_count: results.length,
       results,
       note: results.length
         ? "點擊 viewer_url 會自動載入該月份歷史 PTT 專串與站內中文字幕（若有）。"
-        : nextYear
-          ? `在 ${scannedYears.join(", ")} 年查無結果，可加上 &year=YYYY（例如 ${nextYear} 或更早年份）繼續查詢。`
-          : "查無符合條件的歷史直播紀錄。",
+        : hasMoreYears
+          ? `目前僅掃描 ${scannedYears.join(", ")} 年尚無結果（未掃描全部年份），請繼續呼叫 next_year_url 往下搜尋更早年份。`
+          : "已掃描全部歷史年份，查無符合條件的直播紀錄。",
     };
   }, normKey);
 }
@@ -383,7 +403,8 @@ async function handleAiFindSong(request, url, env, ctx) {
       for (const h of firstHits) {
         if (results.length < limit) results.push(h);
       }
-      if (results.length < limit) {
+      // Stop immediately if the exact-title bucket already matched (saves up to 15 shard reads!)
+      if (results.length === 0) {
         const rest = bucketOrder.slice(1);
         for (let i = 0; i < rest.length && results.length < limit; i += 4) {
           const batch = await Promise.all(rest.slice(i, i + 4).map(scanBucket));

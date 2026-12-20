@@ -526,7 +526,15 @@ globalThis.fetch = async (url) => {
   const s = String(url);
   if (s.includes("/youtube/v1/manifest.json")) {
     return new Response(JSON.stringify({
-      search_indexes: [{ year: "2022", path: "youtube/v1/index/search/years/2022.json" }],
+      search_indexes: [
+        { year: "2028", path: "youtube/v1/index/search/years/2028.json" },
+        { year: "2027", path: "youtube/v1/index/search/years/2027.json" },
+        { year: "2026", path: "youtube/v1/index/search/years/2026.json" },
+        { year: "2025", path: "youtube/v1/index/search/years/2025.json" },
+        { year: "2024", path: "youtube/v1/index/search/years/2024.json" },
+        { year: "2023", path: "youtube/v1/index/search/years/2023.json" },
+        { year: "2022", path: "youtube/v1/index/search/years/2022.json" },
+      ],
     }), { status: 200 });
   }
   if (s.includes("years/2022.json")) {
@@ -536,21 +544,46 @@ globalThis.fetch = async (url) => {
       ],
     }), { status: 200 });
   }
+  if (s.includes("years/")) {
+    return new Response(JSON.stringify({ documents: [] }), { status: 200 });
+  }
   return new Response("{}", { status: 404 });
 };
 
 try {
-  // 1. find-video with member alias (大小姐) + multi-token external alias (96貓 APEX)
-  const vRes = await worker.fetch(
-    new Request("https://holodocchi.com/ai/v1/find-video.json?member=" + encodeURIComponent("大小姐") + "&q=" + encodeURIComponent("96貓 APEX") + "&year=2022"),
+  // 1a. find-video WITHOUT year excludes future years (2028/2027), returns partial_not_found + next_year_url
+  const firstRes = await worker.fetch(
+    new Request("https://holodocchi.com/ai/v1/find-video.json?member=" + encodeURIComponent("大小姐") + "&q=" + encodeURIComponent("96貓 APEX")),
     mockEnv,
     {}
   );
-  assert.equal(vRes.status, 200);
-  const vJson = await vRes.json();
-  assert.equal(vJson.status, "ok");
-  assert.equal(vJson.results[0].video_id, "MF9UpVX-dAo");
-  assert.equal(vJson.results[0].viewer_url, "https://holodocchi.com/viewer/?stream=MF9UpVX-dAo&day=2022-03-01");
+  assert.equal(firstRes.status, 200);
+  const firstJson = await firstRes.json();
+  assert.equal(firstJson.status, "partial_not_found");
+  assert.deepEqual(firstJson.scanned_years, ["2026", "2025", "2024"]);
+  assert.equal(firstJson.has_more_years, true);
+  assert.ok(firstJson.next_year_url.includes("from_year=2023"));
+
+  // 1b. Following next_year_url finds 2022 MF9UpVX-dAo on call 2!
+  const secondRes = await worker.fetch(new Request(firstJson.next_year_url), mockEnv, {});
+  assert.equal(secondRes.status, 200);
+  const secondJson = await secondRes.json();
+  assert.equal(secondJson.status, "ok");
+  assert.deepEqual(secondJson.scanned_years, ["2023", "2022"]);
+  assert.equal(secondJson.has_more_years, false);
+  assert.equal(secondJson.results[0].video_id, "MF9UpVX-dAo");
+  assert.equal(secondJson.results[0].viewer_url, "https://holodocchi.com/viewer/?stream=MF9UpVX-dAo&day=2022-03-01");
+
+  // 1c. Exhausting all years with zero matches returns status=not_found & has_more_years=false
+  const missRes = await worker.fetch(
+    new Request("https://holodocchi.com/ai/v1/find-video.json?member=" + encodeURIComponent("大小姐") + "&q=nonexistent_xyz&from_year=2023"),
+    mockEnv,
+    {}
+  );
+  const missJson = await missRes.json();
+  assert.equal(missJson.status, "not_found");
+  assert.equal(missJson.has_more_years, false);
+  assert.equal(missJson.next_year_url, null);
 
   // 2. find-song by song title only (using real built shards in site/ai/v1/music/)
   const sRes = await worker.fetch(
