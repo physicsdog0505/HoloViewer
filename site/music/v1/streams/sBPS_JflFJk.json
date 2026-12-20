@@ -1,0 +1,345 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "sBPS_JflFJk",
+  "channel_id": "UC_vMYWcDjmfdpH6r4TTn1MQ",
+  "channel_name": "Kazama Iroha",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】おうたのれんしゅう🎤歌うぞ！【風真いろは/ホロライブ】",
+  "published_at": "2023-07-14T11:12:01Z",
+  "duration_seconds": 4010,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Kazama Iroha"
+  ],
+  "stream_summary_zh_tw": "風真伊呂波為當晚 3D 披露暖身所開的點歌練習歌回，從觀眾於 Twitter 募集的點歌中挑選演唱了 12 首曲目，涵蓋經典動畫歌、Vocaloid 與樂團曲，其中也包含《きゅうくらりん》與《星座になれたら》的清唱片段。後半段雖遇到伴奏程式當機與歌詞卡住的小插曲，仍順利以手邊音源演唱安可曲《-ERROR》作結。",
+  "track_count": 12,
+  "playable_track_count": 12,
+  "talk_chapter_count": 7,
+  "clip_count": 5,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_dd99a1863e",
+      "start_seconds": 358,
+      "end_seconds": 545,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "タッチ",
+      "title_canonical": "タッチ",
+      "original_artist": "岩崎良美",
+      "singers": [
+        "Kazama Iroha"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_87cfc34b65",
+      "start_seconds": 662,
+      "end_seconds": 875,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "会心の一撃",
+      "title_canonical": "会心の一撃",
+      "original_artist": "RADWIMPS",
+      "singers": [
+        "Kazama Iroha"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_7c72d765e9",
+      "start_seconds": 1097,
+      "end_seconds": 1328,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シャルル",
+      "title_canonical": "シャルル",
+      "original_artist": "バルーン",
+      "singers": [
+        "Kazama Iroha"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_0d0e9f59ee",
+      "start_seconds": 1491,
+      "end_seconds": 1551,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "きゅうくらりん",
+      "title_canonical": "きゅうくらりん",
+      "original_artist": "いよわ",
+      "singers": [
+        "Kazama Iroha"
+      ],
+      "version_note": "無伴奏清唱短版",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_5a2c63ecbb",
+      "start_seconds": 1698,
+      "end_seconds": 1958,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夜に駆ける",
+      "title_canonical": "夜に駆ける",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Kazama Iroha"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "s6JWpXHWL5A",
+          "title": "夜に駆ける 밤을 달리다 [ 라플라스 다크니스 / 카자마 이로하 / 홀로라이브 ]",
+          "channel_name": "라플라스最強伝説🛸💜",
+          "published_at": null,
+          "duration_seconds": 260,
+          "source_start_seconds": 1698,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_b733cf24f0",
+      "start_seconds": 2038,
+      "end_seconds": 2125,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "青空のラプソディ",
+      "title_canonical": "青空のラプソディ",
+      "original_artist": "fhána",
+      "singers": [
+        "Kazama Iroha"
+      ],
+      "version_note": "僅唱前半段",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_a2370fa298",
+      "start_seconds": 2240,
+      "end_seconds": 2283,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "星座になれたら",
+      "title_canonical": "星座になれたら",
+      "original_artist": "結束バンド",
+      "singers": [
+        "Kazama Iroha"
+      ],
+      "version_note": "清唱片段",
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_64d6b5450b",
+      "start_seconds": 2425,
+      "end_seconds": 2665,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "プライド革命",
+      "title_canonical": "プライド革命",
+      "original_artist": "CHiCO with HoneyWorks",
+      "singers": [
+        "Kazama Iroha"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_c689159005",
+      "start_seconds": 2835,
+      "end_seconds": 2980,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ロキ",
+      "title_canonical": "ロキ",
+      "original_artist": "みきとP",
+      "singers": [
+        "Kazama Iroha"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_ceef3ed493",
+      "start_seconds": 3058,
+      "end_seconds": 3248,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "マトリョシカ",
+      "title_canonical": "マトリョシカ",
+      "original_artist": "ハチ",
+      "singers": [
+        "Kazama Iroha"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_83dfb1823c",
+      "start_seconds": 3349,
+      "end_seconds": 3544,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "太陽系デスコ",
+      "title_canonical": "太陽系デスコ",
+      "original_artist": "ナユタン星人",
+      "singers": [
+        "Kazama Iroha"
+      ],
+      "version_note": "中途歌詞顯示卡住",
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_737e930feb",
+      "start_seconds": 3638,
+      "end_seconds": 3858,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "-ERROR",
+      "title_canonical": "-ERROR",
+      "original_artist": "niki",
+      "singers": [
+        "Kazama Iroha"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 120,
+      "end_seconds": 355,
+      "title_zh_tw": "開場問候與點歌說明",
+      "summary_zh_tw": "調整麥克風與混響，說明這次從 Twitter 募集觀眾點歌來練習。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 546,
+      "end_seconds": 655,
+      "title_zh_tw": "棒球合作與《タッチ》話題",
+      "summary_zh_tw": "聊到《タッチ》的氣氛以及棒球聯動合作相關話題。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 876,
+      "end_seconds": 1096,
+      "title_zh_tw": "拉普拉斯留言與懷舊 Vocaloid 曲",
+      "summary_zh_tw": "看到拉普拉斯的留言而感到開心，並聊起以前常聽的老 Vocaloid 歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1329,
+      "end_seconds": 1490,
+      "title_zh_tw": "點歌冠軍《きゅうくらりん》無伴奏討論",
+      "summary_zh_tw": "提到這次募集點歌最多人點《きゅうくらりん》，但手邊沒有伴奏音源而決定清唱一段。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2284,
+      "end_seconds": 2415,
+      "title_zh_tw": "版權限制與尋找 HoneyWorks 歌曲",
+      "summary_zh_tw": "說明部分動畫歌因大人的理由無法演唱，並挑選 HoneyWorks 的歌曲來唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 3545,
+      "end_seconds": 3635,
+      "title_zh_tw": "伴奏程式當機與安可安排",
+      "summary_zh_tw": "點歌程式突然當機，改用手邊原本就有準備的音源演唱最後一首安可曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 3859,
+      "end_seconds": 4005,
+      "title_zh_tw": "結尾感謝與預告當晚 3D 披露",
+      "summary_zh_tw": "感謝大家陪伴練唱，並預告晚上 22 點的個人 3D 披露直播。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "CkeFlBjfhjw",
+      "title": "Losing my Clipping Sense So Here A few secs of Jan Jakajan [Kazama Iroha / Hololive]",
+      "channel_name": "NextD the Sloth",
+      "published_at": null,
+      "duration_seconds": 54,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Js1GDvqGC_8",
+      "title": "ホロライブ 2010年代ジャンプ系列アニソンメドレー",
+      "channel_name": "ホロライブゲーマーズ【切り抜き】",
+      "published_at": null,
+      "duration_seconds": 5629,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "saPewvpRXwk",
+      "title": "【Hololive中文翻譯】在準備唱歌前設備疑似出問題調整不好的忍忍 不知道要怎麼辦但總之先唱就是了",
+      "channel_name": "阿尼ch.【烤肉Man&VTyper】",
+      "published_at": null,
+      "duration_seconds": 125,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "vwUSgM53ndo",
+      "title": "別說是V家老人會啊!無所不在的拉風糖 拉普拉斯趁亂留言自己想聽的 風真小天使就替總帥錄製好了  感覺風真隊士很喜歡古老的V家(VOCALOID)歌曲【風真伊呂波 hololive 中文 精華】",
+      "channel_name": "YESYMD【Vtuber剪輯頻道與烤肉精華】",
+      "published_at": null,
+      "duration_seconds": 109,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b018",
+  "source_generated_at": "2026-12-14T09:30:00Z"
+}

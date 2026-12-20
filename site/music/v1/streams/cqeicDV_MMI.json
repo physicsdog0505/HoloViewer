@@ -1,0 +1,134 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "cqeicDV_MMI",
+  "channel_id": "UC-hM6YJuNYVAmUWxeIr9FeA",
+  "channel_name": "Sakura Miko",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【 #ホロクリスマス歌枠リレー  】🎄めりぃぃくりすまぁぁああぁああすだにぇ！🎄【ホロライブ/さくらみこ】",
+  "published_at": "2023-12-25T12:02:48Z",
+  "duration_seconds": 1225,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Sakura Miko"
+  ],
+  "stream_summary_zh_tw": "本場為櫻巫女參與「holo聖誕歌回接力」的20分鐘歌回。全場共演唱5首曲目，從〈ちゅ、多様性。〉與〈粛聖!! ロリ神レクイエム☆〉炒熱氣氛，接著獻唱〈星が瞬くこんな夜に〉與湊阿庫婭的〈あくたんのこと好きすぎ☆ソング〉，最後在片尾宣傳與感謝中演唱原創曲〈さくらカゼ〉短版。",
+  "track_count": 5,
+  "playable_track_count": 5,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_04df1c3141",
+      "start_seconds": 55,
+      "end_seconds": 152,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ちゅ、多様性。",
+      "title_canonical": "ちゅ、多様性。",
+      "original_artist": "ano",
+      "singers": [
+        "Sakura Miko"
+      ],
+      "version_note": "動畫《鏈鋸人》ED7短版",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_133e0ae234",
+      "start_seconds": 192,
+      "end_seconds": 474,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "粛聖!! ロリ神レクイエム☆",
+      "title_canonical": "粛聖!! ロリ神レクイエム☆",
+      "original_artist": "しぐれうい",
+      "singers": [
+        "Sakura Miko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_7dd0f0cdff",
+      "start_seconds": 525,
+      "end_seconds": 768,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "星が瞬くこんな夜に",
+      "title_canonical": "星が瞬くこんな夜に",
+      "original_artist": "supercell",
+      "singers": [
+        "Sakura Miko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_a027cb9414",
+      "start_seconds": 790,
+      "end_seconds": 1090,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "あくたんのこと好きすぎ☆ソング",
+      "title_canonical": "あくたんのこと好きすぎ☆ソング",
+      "original_artist": "湊あくあ",
+      "singers": [
+        "Sakura Miko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_225820b9ce",
+      "start_seconds": 1112,
+      "end_seconds": 1178,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "さくらカゼ",
+      "title_canonical": "さくらカゼ",
+      "original_artist": "さくらみこ",
+      "singers": [
+        "Sakura Miko"
+      ],
+      "version_note": "片尾途中演唱（短版）",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 55,
+      "title_zh_tw": "開場準備",
+      "summary_zh_tw": "進行直播開場準備與音效確認。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 152,
+      "end_seconds": 192,
+      "title_zh_tw": "聖誕歌回問候",
+      "summary_zh_tw": "向觀眾送上聖誕祝福並與聊天室互動。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1178,
+      "end_seconds": 1224,
+      "title_zh_tw": "5週年感謝、LINE貼圖宣傳與道別",
+      "summary_zh_tw": "感謝觀眾對活動5週年的支持，宣傳新推出的LINE貼圖並結束本次歌回接力。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b005",
+  "source_generated_at": "2026-12-14T06:00:00Z"
+}

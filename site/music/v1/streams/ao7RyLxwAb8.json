@@ -1,0 +1,166 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "ao7RyLxwAb8",
+  "channel_id": "UCZlDXzGoo7d44bwdNObFacg",
+  "channel_name": "Amane Kanata",
+  "group": "JP",
+  "member_status": "graduated",
+  "title": "【歌枠】７カ月ぶりのSINGING STREAM【天音かなた/ホロライブ】",
+  "published_at": "2022-12-04T11:05:35Z",
+  "duration_seconds": 3616,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "天音かなた"
+  ],
+  "stream_summary_zh_tw": "天音彼方相隔 7 個月再次舉辦的歌回直播，因許久未開歌回而略顯緊張，以較悠閒的步調穿插雜談演唱，共帶來《LOVEマシーン》《ロウワー》《対象a》《I'm Your Treasure Box》等 7 首歌曲。",
+  "track_count": 7,
+  "playable_track_count": 7,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_a55f43588d",
+      "start_seconds": 520,
+      "end_seconds": 581,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ハム太郎とっとこうた",
+      "title_canonical": "ハム太郎とっとこうた",
+      "original_artist": "ハムちゃんず",
+      "singers": [
+        "天音かなた"
+      ],
+      "version_note": "試音開嗓演唱",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_c53c74a0c6",
+      "start_seconds": 807,
+      "end_seconds": 1060,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "LOVEマシーン",
+      "title_canonical": "LOVEマシーン",
+      "original_artist": "モーニング娘。",
+      "singers": [
+        "天音かなた"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_71fb1ece5d",
+      "start_seconds": 1261,
+      "end_seconds": 1464,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ロウワー",
+      "title_canonical": "ロウワー",
+      "original_artist": "ぬゆり",
+      "singers": [
+        "天音かなた"
+      ],
+      "version_note": "原 Key 獨唱版",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_a027cb9414",
+      "start_seconds": 1761,
+      "end_seconds": 2040,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "あくたんのこと好きすぎ☆ソング",
+      "title_canonical": "あくたんのこと好きすぎ☆ソング",
+      "original_artist": "湊あくあ",
+      "singers": [
+        "天音かなた"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_e73b1d107f",
+      "start_seconds": 2417,
+      "end_seconds": 2700,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "初めての恋が終わる時",
+      "title_canonical": "初めての恋が終わる時",
+      "original_artist": "supercell",
+      "singers": [
+        "天音かなた"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_739b3323d9",
+      "start_seconds": 2913,
+      "end_seconds": 3120,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "対象a",
+      "title_canonical": "対象a",
+      "original_artist": "anNina",
+      "singers": [
+        "天音かなた"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_30fcce08ce",
+      "start_seconds": 3240,
+      "end_seconds": 3480,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "I'm Your Treasure Box",
+      "title_canonical": "I'm Your Treasure Box ＊あなたは マリンせんちょうを たからばこからみつけた。",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "天音かなた"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 519,
+      "title_zh_tw": "開場與久違 7 個月的歌回緊張感",
+      "summary_zh_tw": "向觀眾打招呼，提到今年專注於翻唱投稿已有 7 個月未開歌回，心情十分緊張，決定以輕鬆節奏進行。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 2041,
+      "end_seconds": 2416,
+      "title_zh_tw": "和聲配唱幕後與問答雜談",
+      "summary_zh_tw": "分享參與湊阿庫婭、癒月巧可與夜空梅露歌曲和聲錄製的回憶，並回答薩莉亞推薦菜單等觀眾提問。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 3481,
+      "end_seconds": 3615,
+      "title_zh_tw": "結尾致謝與後續直播預告",
+      "summary_zh_tw": "感謝觀眾陪伴久違的歌回，並預告晚間 21 點將進行電影同時視聽直播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b033",
+  "source_generated_at": "2026-12-14T05:38:00Z"
+}

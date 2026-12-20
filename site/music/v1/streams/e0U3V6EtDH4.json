@@ -1,0 +1,196 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "e0U3V6EtDH4",
+  "channel_id": "UCFTLzh12_nrtzqBPsTCqenA",
+  "channel_name": "Aki Rosenthal",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌謡曲縛り歌枠】第1夜 | アキロゼの #火曜に歌謡曲 /Japanese old CITY POP【Aki Rosenthal/ホロライブ】",
+  "published_at": "2022-07-19T15:20:49Z",
+  "duration_seconds": 3446,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Aki Rosenthal"
+  ],
+  "stream_summary_zh_tw": "亞綺・羅森塔爾於 2022 年 7 月 19 日舉辦的「#火曜に歌謡曲」第 1 夜歌謠曲與經典 City Pop 主題歌回。以小酒館「Snack Akirose」氛圍開場並與觀眾乾杯，接連獻唱中森明菜、山口百惠、石川ひとみ、澤田研二與松田聖子等昭和時代名曲，並在曲間暢談老歌在海外的人氣、讀留言互動及宣傳紀念周邊。",
+  "track_count": 6,
+  "playable_track_count": 6,
+  "talk_chapter_count": 7,
+  "clip_count": 1,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_15a56b094b",
+      "start_seconds": 707,
+      "end_seconds": 945,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "飾りじゃないのよ涙は",
+      "title_canonical": "飾りじゃないのよ涙は",
+      "original_artist": "中森明菜",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_4c6167de32",
+      "start_seconds": 1254,
+      "end_seconds": 1445,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "イミテーション・ゴールド",
+      "title_canonical": "イミテーション・ゴールド",
+      "original_artist": "山口百恵",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_f836d38d58",
+      "start_seconds": 1688,
+      "end_seconds": 1886,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "まちぶせ",
+      "title_canonical": "まちぶせ",
+      "original_artist": "石川ひとみ",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_75aeef4a79",
+      "start_seconds": 2154,
+      "end_seconds": 2345,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "プレイバック Part 2",
+      "title_canonical": "プレイバック Part 2",
+      "original_artist": "山口百恵",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_d3d91d1e01",
+      "start_seconds": 2605,
+      "end_seconds": 2808,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "勝手にしやがれ",
+      "title_canonical": "勝手にしやがれ",
+      "original_artist": "沢田研二",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_0054dff777",
+      "start_seconds": 2961,
+      "end_seconds": 3165,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "青い珊瑚礁",
+      "title_canonical": "青い珊瑚礁",
+      "original_artist": "松田聖子",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 154,
+      "end_seconds": 705,
+      "title_zh_tw": "Snack Akirose 開幕問候與企劃說明",
+      "summary_zh_tw": "以小酒館媽媽桑風格向觀眾打招呼並乾杯，介紹週二昭和歌謠曲主題企劃與飲酒配菜。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 951,
+      "end_seconds": 1252,
+      "title_zh_tw": "讀留言與點歌規則說明",
+      "summary_zh_tw": "回應觀眾對中森明菜歌曲的感想，說明歌回點歌方式並預告下一首山口百惠經典曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1452,
+      "end_seconds": 1685,
+      "title_zh_tw": "演唱心得與下首準備",
+      "summary_zh_tw": "分享演唱昭和歌謠的感受與曲目背景，與聊天室互動並準備下一首歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1893,
+      "end_seconds": 2150,
+      "title_zh_tw": "City Pop 海外人氣與 Super Chat 感謝",
+      "summary_zh_tw": "聊到日本 City Pop 與老歌近年在海外受到歡迎的現象，並唸讀感謝觀眾的 Super Chat。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2352,
+      "end_seconds": 2603,
+      "title_zh_tw": "會員紀念祝賀與曲目介紹",
+      "summary_zh_tw": "祝賀多位觀眾達成會員年資紀念，並介紹接下來將演唱的澤田研二名曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2812,
+      "end_seconds": 2960,
+      "title_zh_tw": "演唱感想與壓軸曲介紹",
+      "summary_zh_tw": "回顧〈勝手にしやがれ〉的帥氣曲風，隨後預告最後一首將帶來充滿夏日氣息的〈青い珊瑚礁〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 3174,
+      "end_seconds": 3445,
+      "title_zh_tw": "結尾感言與周邊宣傳",
+      "summary_zh_tw": "感謝觀眾參與首夜歌謠曲企劃，宣傳個人周邊與會員限定桌布後溫馨道別。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "F1NO6SAG1j4",
+      "title": "這間小酒館真通風【アキロゼ/AkiRose/亞綺羅森】【HOLOLIVE中文】【小酒館AKIROSE】",
+      "channel_name": "【時坂】高性能ロボ子烤肉店【復健模式】",
+      "published_at": null,
+      "duration_seconds": 227,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b043",
+  "source_generated_at": "2026-12-14T09:06:00Z"
+}

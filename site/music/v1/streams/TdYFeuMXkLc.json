@@ -1,0 +1,302 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "TdYFeuMXkLc",
+  "channel_id": "UC8rcEBzJSleTkf_-agPM20g",
+  "channel_name": "IRyS",
+  "group": "EN",
+  "member_status": "active",
+  "title": "【Karaoke Endurance】Singing until 801k Subs!",
+  "published_at": "2022-03-29T02:20:59Z",
+  "duration_seconds": 8322,
+  "category": "endurance_karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "IRyS"
+  ],
+  "stream_summary_zh_tw": "本場為 IRyS 挑戰訂閱數突破 80 萬 1 千人的耐久歌回。她清晨僅睡約三個半小時便開台，在馬力歐賽車聯動前連唱十五首人氣動畫歌曲與日語流行名曲，並在順利達標後於片尾清唱原創曲片段向粉絲致謝。",
+  "track_count": 16,
+  "playable_track_count": 16,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_ec0387cf00",
+      "start_seconds": 574,
+      "end_seconds": 815,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "悪魔の子",
+      "title_canonical": "悪魔の子",
+      "original_artist": "ヒグチアイ",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_25c6c49a8c",
+      "start_seconds": 994,
+      "end_seconds": 1315,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ドライフラワー",
+      "title_canonical": "ドライフラワー",
+      "original_artist": "優里",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_9d14188033",
+      "start_seconds": 1596,
+      "end_seconds": 1845,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "怪獣の花唄",
+      "title_canonical": "怪獣の花唄",
+      "original_artist": "Vaundy",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_fd78391795",
+      "start_seconds": 2030,
+      "end_seconds": 2350,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "春泥棒",
+      "title_canonical": "春泥棒",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_8c3615a468",
+      "start_seconds": 2492,
+      "end_seconds": 2800,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "MIND CONDUCTOR",
+      "title_canonical": "MIND CONDUCTOR",
+      "original_artist": "YURiKA",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": "中途重新開唱 (Restarted after brief false start)",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_0c8026d045",
+      "start_seconds": 3150,
+      "end_seconds": 3375,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "明け星",
+      "title_canonical": "明け星",
+      "original_artist": "LiSA",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_1b0f955bce",
+      "start_seconds": 3570,
+      "end_seconds": 3785,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "死神",
+      "title_canonical": "死神",
+      "original_artist": "米津玄師",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_4a51205450",
+      "start_seconds": 4004,
+      "end_seconds": 4275,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "君の銀の庭",
+      "title_canonical": "君の銀の庭",
+      "original_artist": "Kalafina",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_1dc85b7fb5",
+      "start_seconds": 4450,
+      "end_seconds": 4665,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ノーダウト",
+      "title_canonical": "ノーダウト",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": "+3 Key",
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_17d51237f8",
+      "start_seconds": 4925,
+      "end_seconds": 5015,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "妄想♥エクスプレス",
+      "title_canonical": "妄想♥エクスプレス",
+      "original_artist": "撫子(CV:花澤香菜)",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": "TV Size",
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_743c8e877b",
+      "start_seconds": 5223,
+      "end_seconds": 5555,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ガーネット",
+      "title_canonical": "ガーネット",
+      "original_artist": "奥華子",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_09579f12be",
+      "start_seconds": 5670,
+      "end_seconds": 6005,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Sing My Pleasure",
+      "title_canonical": "Sing My Pleasure",
+      "original_artist": "ヴィヴィ(CV:八木海莉)",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_f2775aeb37",
+      "start_seconds": 6160,
+      "end_seconds": 6445,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "翼",
+      "title_canonical": "翼",
+      "original_artist": "藍井エイル",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_fb2acccbb3",
+      "start_seconds": 6832,
+      "end_seconds": 7225,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "orion",
+      "title_canonical": "orion",
+      "original_artist": "米津玄師",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_dd16b2fbf8",
+      "start_seconds": 7595,
+      "end_seconds": 7880,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "残響散歌",
+      "title_canonical": "残響散歌",
+      "original_artist": "Aimer",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": "安可曲 (Encore)",
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_66eb8a3d05",
+      "start_seconds": 8173,
+      "end_seconds": 8250,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "HERE COMES HOPE",
+      "title_canonical": "HERE COMES HOPE",
+      "original_artist": "IRyS",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": "清唱片段 (A cappella snippet)",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 293,
+      "end_seconds": 574,
+      "title_zh_tw": "早安問候與耐久目標說明",
+      "summary_zh_tw": "分享僅睡三個半小時早起開台的近況，提到距離 80 萬訂閱只差百餘人並說明後續聯動行程。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 7880,
+      "end_seconds": 8173,
+      "title_zh_tw": "達成目標感言與結尾致謝",
+      "summary_zh_tw": "感謝觀眾一路陪伴突破 80 萬與 80 萬 1 千訂閱里程碑，並預告接下來的馬力歐賽車聯動。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b052",
+  "source_generated_at": "2026-12-14T09:44:02Z"
+}

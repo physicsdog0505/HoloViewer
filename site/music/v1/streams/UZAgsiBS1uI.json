@@ -1,0 +1,421 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "UZAgsiBS1uI",
+  "channel_id": "UCHsx4Hqa-1ORjQTh9TYDhww",
+  "channel_name": "Takanashi Kiara",
+  "group": "EN",
+  "member_status": "active",
+  "title": "【5 YEAR ANNIVERSARY】Kiara Classics Karaoke! 3D! Archived! With a surprise after✨ #Kiara5Years",
+  "published_at": "2025-09-12T21:43:31Z",
+  "duration_seconds": 7427,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Takanashi Kiara"
+  ],
+  "stream_summary_zh_tw": "本場為 Takanashi Kiara 的五週年紀念 3D 歌回，身穿〈TASTY〉MV 中的狼尾造型於家中進行動捕演出，依序回顧並獻唱從出道首支單曲〈HINOTORI〉到最新作〈TASTY〉共 14 首個人原創曲。曲間除了分享每首歌的創作背景、3rd fes. 與大型演唱會回憶、〈CHIMERA〉為歐洲歌唱大賽趕製的幕後秘辛外，尾聲也詳細預告五週年 Call-in、周邊販售與 Cosplay 特別企劃，並搶先試聽改編為遊戲配樂風格的 KFP Radio 驚喜禮物。",
+  "track_count": 14,
+  "playable_track_count": 14,
+  "talk_chapter_count": 11,
+  "clip_count": 6,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_931c86b77d",
+      "start_seconds": 526,
+      "end_seconds": 764,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "HINOTORI",
+      "title_canonical": "HINOTORI",
+      "original_artist": "Takanashi Kiara",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_511a67e3ec",
+      "start_seconds": 1076,
+      "end_seconds": 1366,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Heart Challenger",
+      "title_canonical": "Heart Challenger",
+      "original_artist": "Takanashi Kiara",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_38fc7f725a",
+      "start_seconds": 1658,
+      "end_seconds": 1885,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "SPARKS",
+      "title_canonical": "SPARKS",
+      "original_artist": "Takanashi Kiara",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_d4c3a261b0",
+      "start_seconds": 2135,
+      "end_seconds": 2373,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Fever Night",
+      "title_canonical": "Fever Night",
+      "original_artist": "Takanashi Kiara",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_92343d7c0d",
+      "start_seconds": 2757,
+      "end_seconds": 2975,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "DO U",
+      "title_canonical": "DO U",
+      "original_artist": "Takanashi Kiara",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_9569770556",
+      "start_seconds": 3122,
+      "end_seconds": 3343,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Pineapple",
+      "title_canonical": "Pineapple",
+      "original_artist": "Takanashi Kiara",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_e19d1a10f6",
+      "start_seconds": 3501,
+      "end_seconds": 3766,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Love Rush",
+      "title_canonical": "Love Rush",
+      "original_artist": "Takanashi Kiara",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_03e5f01964",
+      "start_seconds": 3873,
+      "end_seconds": 4104,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "The Great Wanderer",
+      "title_canonical": "The Great Wanderer",
+      "original_artist": "Takanashi Kiara",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_c332aa87b4",
+      "start_seconds": 4189,
+      "end_seconds": 4455,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Retrospective",
+      "title_canonical": "Retrospective",
+      "original_artist": "Takanashi Kiara",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_351e4a281a",
+      "start_seconds": 4630,
+      "end_seconds": 4852,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Sleep Taking",
+      "title_canonical": "Sleep Talking",
+      "original_artist": "Takanashi Kiara",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_b2da3161ea",
+      "start_seconds": 4941,
+      "end_seconds": 5194,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "MIRAGE",
+      "title_canonical": "MIRAGE",
+      "original_artist": "Takanashi Kiara",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_05c1193329",
+      "start_seconds": 5411,
+      "end_seconds": 5635,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "CHIMERA",
+      "title_canonical": "CHIMERA",
+      "original_artist": "Takanashi Kiara",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_51df756446",
+      "start_seconds": 6049,
+      "end_seconds": 6238,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "PERFUME",
+      "title_canonical": "PERFUME",
+      "original_artist": "Takanashi Kiara",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_e1323114d6",
+      "start_seconds": 6366,
+      "end_seconds": 6582,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "TASTY",
+      "title_canonical": "TASTY",
+      "original_artist": "Takanashi Kiara",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 524,
+      "title_zh_tw": "五週年開場問候、TASTY 3D 服裝展示與歌回企劃說明",
+      "summary_zh_tw": "以〈TASTY〉MV 中的狼尾造型 3D 登場，說明本次五週年紀念歌回將依序回顧出道至今的個人原創曲，並預告隔日行程與直播尾聲的驚喜禮物。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 764,
+      "end_seconds": 1074,
+      "title_zh_tw": "〈HINOTORI〉初登場回憶與〈Heart Challenger〉介紹",
+      "summary_zh_tw": "回顧首支原創曲〈HINOTORI〉在 3rd fes. 首次登上大舞台的難忘回憶，接著介紹風格轉為可愛、帶有小號編曲的〈Heart Challenger〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1366,
+      "end_seconds": 1656,
+      "title_zh_tw": "〈Heart Challenger〉MV 彩蛋與首支英文曲〈SPARKS〉轉型契機",
+      "summary_zh_tw": "分享〈Heart Challenger〉MV 中關於 Mori Calliope 的小彩蛋，並談及與製作人合作推出首支全英文原創曲〈SPARKS〉、開啟全新音樂風格的轉折點。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1885,
+      "end_seconds": 2133,
+      "title_zh_tw": "談英文唱腔自信累積與〈Fever Night〉復古合成器曲風",
+      "summary_zh_tw": "回顧〈SPARKS〉帶來的突破與翻唱帥氣英文曲所累積的自信，接著介紹深受自己喜愛、帶有 80 年代復古合成器流行風格的〈Fever Night〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2373,
+      "end_seconds": 2755,
+      "title_zh_tw": "〈Fever Night〉2D 新衣裝誕生秘辛與〈DO U〉首次 3D MV 製作",
+      "summary_zh_tw": "分享將〈Fever Night〉MV 造型實裝為 2D 衣裝的經過，並介紹在 Amelia 工作室完成首次 3D 舞蹈 MV 拍攝的〈DO U〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2975,
+      "end_seconds": 3120,
+      "title_zh_tw": "首張專輯主打曲〈Pineapple〉選曲理念與鳳梨披薩趣談",
+      "summary_zh_tw": "聊起首張個人專輯《Point of View》的主打歌〈Pineapple〉，笑稱雖然大家對夏威夷披薩有意見，但這首歌在演唱會現場氣氛非常歡樂。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 3766,
+      "end_seconds": 3871,
+      "title_zh_tw": "〈Love Rush〉生日場回憶與〈The Great Wanderer〉曲風介紹",
+      "summary_zh_tw": "回憶曾在生日 3D 直播安可演唱〈Love Rush〉的趣事，隨後介紹曲風帶有神祕奇幻氛圍的專輯曲〈The Great Wanderer〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 4455,
+      "end_seconds": 4628,
+      "title_zh_tw": "〈Retrospective〉Emo 曲風感想與 R&B 曲目〈Sleep Talking〉",
+      "summary_zh_tw": "笑談〈Retrospective〉充滿青少年情緒張力的風格，並介紹自己十分喜愛、帶有 R&B 韻味與成熟歌詞的〈Sleep Talking〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 5194,
+      "end_seconds": 5409,
+      "title_zh_tw": "曲序小插曲與〈CHIMERA〉在大型演唱會首演的歷程",
+      "summary_zh_tw": "發現自己把〈MIRAGE〉排在〈CHIMERA〉前面唱而笑了出來，接著分享〈CHIMERA〉在大型演唱會首度公開演出並帶動全場氣氛的回憶。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 5635,
+      "end_seconds": 6047,
+      "title_zh_tw": "〈CHIMERA〉歐洲歌唱大賽投稿秘辛與〈PERFUME〉、〈TASTY〉預告",
+      "summary_zh_tw": "揭露〈CHIMERA〉當初是為了嘗試報名德國歐洲歌唱大賽而在兩週內趕製的幕後故事，並慶祝〈MIRAGE〉達成 300 萬次觀看，接著預告演唱〈PERFUME〉與〈TASTY〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 6582,
+      "end_seconds": 7426,
+      "title_zh_tw": "五週年感言、隔日慶祝行程預告與 KFP Radio 驚喜搶先聽",
+      "summary_zh_tw": "感性回顧五週年以來的音樂成長歷程，詳細預告隔日的 Call-in 待機、紀念周邊販售、五位 Kiara Coser 特別企劃與 Myth 聯動，最後搶先試聽〈MIRAGE〉的復古遊戲 OST 改編版作為給 KFP 的驚喜禮物後道別。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "QLQ_g2FA-f0",
+      "title": "Kiara's New 3D Outfit is Too SPICY for Low Camera Angles...",
+      "channel_name": "TheRealDreik2",
+      "published_at": null,
+      "duration_seconds": 176,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "QqXaOXVvhzE",
+      "title": "初めて全体ライブに参加した当時、嬉しかった日本ニキの反応について語るキアラ【英語解説】【日英両字幕】",
+      "channel_name": "ホロガイドン 英語解説チャンネル",
+      "published_at": null,
+      "duration_seconds": 151,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "aJoNKnurDjs",
+      "title": "Kiara's camera is perfect  #Kiara5Years",
+      "channel_name": "ShiroClips Ch.",
+      "published_at": null,
+      "duration_seconds": 29,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ed5v2Q-rH98",
+      "title": "Random Moments on Calli Ina and Kiara 5 YEAR ANNIVERSARY |  『Hololive』",
+      "channel_name": "Clozt Hololive Clips Compilations",
+      "published_at": null,
+      "duration_seconds": 1794,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "m505W_DNk8M",
+      "title": "色々なセクシーなキアラのくしゃみ助かる!2回!【2025/09/13 #shorts  #ホロライブ #hololiveenglish】",
+      "channel_name": "ホロライブの森【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 6,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "sPt8BvmR4Uk",
+      "title": "Kiara Built a Harem of Cute Girls Cosplaying Herself",
+      "channel_name": "VP Ch.",
+      "published_at": null,
+      "duration_seconds": 81,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w2-b009",
+  "source_generated_at": "2026-12-13T23:02:00Z"
+}

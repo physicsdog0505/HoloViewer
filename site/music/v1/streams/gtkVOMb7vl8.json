@@ -1,0 +1,354 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "gtkVOMb7vl8",
+  "channel_id": "UC0TXe_LYZ4scaW2XMyi5_kw",
+  "channel_name": "AZKi",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】本日、メジャーデビュー！！！プチお披露目あり！Singing Stream【ホロライブ / AZKi】",
+  "published_at": "2023-10-04T11:09:50Z",
+  "duration_seconds": 3870,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "AZKi",
+    "Tokino Sora"
+  ],
+  "stream_summary_zh_tw": "AZKi於2023年10月4日透過Victor Entertainment正式主流出道的紀念歌回，同時公開全新演唱會規格舞台背景。全場選唱多首從出道初期、AZKi Black時期到最新主流出道EP《3枚目の地図》的代表原創曲，並回顧一路走來的音樂歷程；尾聲ときのそら驚喜語音登場祝賀並預告SorAZ合作配信。",
+  "track_count": 8,
+  "playable_track_count": 8,
+  "talk_chapter_count": 8,
+  "clip_count": 10,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_66697064d3",
+      "start_seconds": 148,
+      "end_seconds": 397,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Creating world",
+      "title_canonical": "Creating world",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_7a2dc9458a",
+      "start_seconds": 720,
+      "end_seconds": 955,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "リアルメランコリー",
+      "title_canonical": "リアルメランコリー",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_b1dd184f26",
+      "start_seconds": 965,
+      "end_seconds": 1255,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "フェリシア",
+      "title_canonical": "フェリシア",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_11f2b46e86",
+      "start_seconds": 1415,
+      "end_seconds": 1610,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "I can't control myself",
+      "title_canonical": "I can't control myself",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_e520db514c",
+      "start_seconds": 1615,
+      "end_seconds": 1838,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ひかりのまち",
+      "title_canonical": "ひかりのまち",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_10e264e854",
+      "start_seconds": 2000,
+      "end_seconds": 2220,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Fake.Fake.Fake",
+      "title_canonical": "Fake.Fake.Fake",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_0bcca684ac",
+      "start_seconds": 2632,
+      "end_seconds": 2903,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "いのち",
+      "title_canonical": "いのち",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_7a850a6f50",
+      "start_seconds": 3540,
+      "end_seconds": 3740,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "エンドロールは終わらない",
+      "title_canonical": "エンドロールは終わらない",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 397,
+      "end_seconds": 715,
+      "title_zh_tw": "主流出道感言與新舞台公開",
+      "summary_zh_tw": "感謝開拓者們的祝賀，正式介紹全新設計的演唱會規格房間舞台，並預告今日選曲以初期原創曲為主。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1255,
+      "end_seconds": 1410,
+      "title_zh_tw": "新EP介紹與AZKi Black時期預告",
+      "summary_zh_tw": "介紹當日發行的新EP《3枚目の地図》及各通路特典，隨後切入AZKi Black時期曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1838,
+      "end_seconds": 1995,
+      "title_zh_tw": "五週年回顧與〈Fake.Fake.Fake〉介紹",
+      "summary_zh_tw": "感嘆即將迎來活動五週年，聊起由湊あくあ出演MV的〈Fake.Fake.Fake〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2220,
+      "end_seconds": 2630,
+      "title_zh_tw": "路線轉換與移籍hololive的感性告白",
+      "summary_zh_tw": "真誠回顧INNK Music時期面對企劃結束的掙扎、從Route α轉向Route β並移籍hololive，最終迎來主流出道的歷程。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2903,
+      "end_seconds": 3211,
+      "title_zh_tw": "EP詳細特典、祝賀留言與〈ω猫〉MV預告",
+      "summary_zh_tw": "介紹《3枚目の地図》抽選特典、串流追蹤活動、官方訪談與來自hololive成員的祝賀，並預告10月11日公開〈ω猫〉MV。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 3211,
+      "end_seconds": 3402,
+      "title_zh_tw": "神秘嘉賓ときのそら驚喜登場",
+      "summary_zh_tw": "ときのそら驚喜連線祝賀主流出道，分享參與〈ω猫〉合聲的花絮，並預告10月15日SorAZ合作配信。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 3402,
+      "end_seconds": 3540,
+      "title_zh_tw": "感謝空媽與壓軸曲介紹",
+      "summary_zh_tw": "感謝ときのそら一直以來的前輩引領，隨後準備演唱新EP中的〈エンドロールは終わらない〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 3740,
+      "end_seconds": 3870,
+      "title_zh_tw": "結語與道別",
+      "summary_zh_tw": "再次感謝觀眾參與主流出道紀念歌回，期許未來能舉辦更多現場演唱會。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "2WZ3O9lOh_o",
+      "title": "【歌詞付き】I can't control myself・AZKi【AZKi/歌枠(2023/10/4)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 202,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "4I5YFEjjmFU",
+      "title": "【歌詞付き】エンドロールは終わらない(EndrollhaOwaranai)・AZKi【AZKi/歌枠(2023/10/4)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 192,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "6ab2mAoEZG8",
+      "title": "【歌詞付き】フェリシア(felicia)・AZKi【AZKi/歌枠(2023/10/4)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 290,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "HjHl6SXP_JM",
+      "title": "【歌詞付き】いのち(inochi)・AZKi【AZKi/歌枠(2023/10/4)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 270,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "JfBZQht92fI",
+      "title": "【歌詞付き】Creating world・AZKi【AZKi/歌枠(2023/10/4)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 250,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "V0vGS0JZzQk",
+      "title": "【歌詞付き】Fake.Fake.Fake・AZKi【AZKi/歌枠(2023/10/4)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 229,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "fXnbUTc-o4U",
+      "title": "【歌詞付き】リアルメランコリー(Real Melancholy)・AZKi【AZKi/歌枠(2023/10/4)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 234,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "mIGzQUglGSE",
+      "title": "【歌詞付き】ひかりのまち(HikarinoMachi)・AZKi【AZKi/歌枠(2023/10/4)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 216,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "nNCYnFg-PnY",
+      "title": "AZKi對開拓者們的感謝已經無法只用語言來傳達了。。。必須用能更打動人心的音樂來傳遞!!!【AZKi 】【Hololive中文精華】",
+      "channel_name": "單推AZKiの開拓者",
+      "published_at": null,
+      "duration_seconds": 348,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "rcdQjqRv2ZQ",
+      "title": "【佈教用】AZKi帶你感受記錄著這以往AZKi的歌曲,仔細感受著每種時期AZKi的風格吧~【AZKi 】【Hololive中文精華】",
+      "channel_name": "單推AZKiの開拓者",
+      "published_at": null,
+      "duration_seconds": 506,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b011",
+  "source_generated_at": "2026-12-14T08:00:00Z"
+}

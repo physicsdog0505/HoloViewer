@@ -1,0 +1,334 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "joKMhpIR70Y",
+  "channel_id": "UCKMWFR6lAstLa7Vbf5dH7ig",
+  "channel_name": "Rindo Chihaya",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【歌枠】かわいいうたわくです【#輪堂千速 / #hololivedev_is  #FLOWGLOW 】",
+  "published_at": "2026-04-01T11:46:20Z",
+  "duration_seconds": 4182,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Rindo Chihaya"
+  ],
+  "stream_summary_zh_tw": "輪堂千速以「可愛歌回」為主題的個人歌唱直播，演唱多首動畫、VOCALOID 與偶像應援曲，壓軸更驚喜熱血獻唱 X JAPAN 經典搖滾名曲《紅》。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 2,
+  "clip_count": 11,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_61b141b110",
+      "start_seconds": 513,
+      "end_seconds": 735,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ふわふわ時間",
+      "title_canonical": "ふわふわ時間",
+      "original_artist": "放課後ティータイム",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_4bdd38ed74",
+      "start_seconds": 868,
+      "end_seconds": 1120,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "恋愛サーキュレーション",
+      "title_canonical": "恋愛サーキュレーション",
+      "original_artist": "千石撫子 (花澤香菜)",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_970061e06a",
+      "start_seconds": 1171,
+      "end_seconds": 1398,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "メルト",
+      "title_canonical": "メルト",
+      "original_artist": "ryo (supercell)",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_e10ff894cb",
+      "start_seconds": 1577,
+      "end_seconds": 1783,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "可愛くてごめん",
+      "title_canonical": "可愛くてごめん",
+      "original_artist": "HoneyWorks",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_28537f6515",
+      "start_seconds": 2019,
+      "end_seconds": 2195,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "インドア系ならトラックメイカー",
+      "title_canonical": "インドア系ならトラックメイカー",
+      "original_artist": "Yunomi & nicamoq",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_633c0860f6",
+      "start_seconds": 2444,
+      "end_seconds": 2695,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ワールドイズマイン",
+      "title_canonical": "ワールドイズマイン",
+      "original_artist": "ryo (supercell)",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_abcd0b86e2",
+      "start_seconds": 2832,
+      "end_seconds": 3070,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハッピーシンセサイザ",
+      "title_canonical": "ハッピーシンセサイザ",
+      "original_artist": "EasyPop",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_5d718581c0",
+      "start_seconds": 3241,
+      "end_seconds": 3485,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ファンサ",
+      "title_canonical": "ファンサ",
+      "original_artist": "mona (HoneyWorks)",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_61aa1b0427",
+      "start_seconds": 3585,
+      "end_seconds": 3890,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "紅",
+      "title_canonical": "紅",
+      "original_artist": "X JAPAN",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 510,
+      "title_zh_tw": "開場聊天與主題說明",
+      "summary_zh_tw": "向觀眾打招呼並介紹今天可愛風格的歌單主題。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3895,
+      "end_seconds": 4182,
+      "title_zh_tw": "壓軸感想與結尾問候",
+      "summary_zh_tw": "分享演唱《紅》的感想並向觀眾道別。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "0Sbko55pjsc",
+      "title": "【エイプリルフール2026】ホロメン18名のエイプリルフール企画配信の見所まとめ【白上フブキ/猫又おかゆ/風真いろは/角巻わため/しぐれうい/兎田ぺこら/ぺこらマミー/ホロライブ/切り抜き】",
+      "channel_name": "ホロライブ切りトリch【VTuber切り抜き】",
+      "published_at": null,
+      "duration_seconds": 1784,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "2Ewz43UTAbA",
+      "title": "愚人節出現的可愛女僕千速,可愛聲音跟一般聲音反差真有趣ww【輪堂千速】【Hololive中文翻譯】",
+      "channel_name": "瑪魯萊伊 Marulaiiyoo ch.",
+      "published_at": null,
+      "duration_seconds": 180,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "50aQjryxZzE",
+      "title": "Hololive 2026 April Fools Compilation",
+      "channel_name": "35P Nakama🌸",
+      "published_at": null,
+      "duration_seconds": 676,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "6lemz6hhBX8",
+      "title": "와저지메이드아시는구나진짜귀엽습니다특히치하야같은선머슴같지만귀여운사람이프릴달린옷입기부끄러워서안에저지입고숨기려고하는데그래도어쩔수없이막수줍어져서얼굴이붉어지는모습이정말참을수가없어서진짜미칠듯",
+      "channel_name": "클립애호가 Clip Devotee",
+      "published_at": null,
+      "duration_seconds": 275,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "EFJtXx-F9BY",
+      "title": "【可愛歌回】超絕可愛!千速的愚人節可愛歌回!【輪堂千速/hololive中文翻譯】",
+      "channel_name": "響咲小姐讓人想笑",
+      "published_at": null,
+      "duration_seconds": 456,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "WYLe7bTfm7Q",
+      "title": "ホロメンのエイプリルフールまとめ【2026年版】【2026.04.01/ホロライブ切り抜き】",
+      "channel_name": "ホロライブ切り抜き/なめたけ",
+      "published_at": null,
+      "duration_seconds": 2550,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Xj9v94LREz4",
+      "title": "【2026 エイプリルフール】ホロライブ配信エイプリルフールこれ好きまとめ【ホロライブ/切り抜き】",
+      "channel_name": "ホロライブノート",
+      "published_at": null,
+      "duration_seconds": 1092,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "iHaS_e-a0C8",
+      "title": "Hololive Hilarious April Fools Compilation 2026【ENG SUB】",
+      "channel_name": "Hololive Gameplay",
+      "published_at": null,
+      "duration_seconds": 951,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "pHxx9JjGqUQ",
+      "title": "【エイプリルフール2026】総勢23名のホロメン達(JP)による『あまりにもネタが濃すぎるエイプリルフール2026』全ネタ総まとめ!!【ホロライブ切り抜き】",
+      "channel_name": "ホロライブ切り抜きSAI【Vtuber切り抜き】",
+      "published_at": null,
+      "duration_seconds": 2453,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "r2TdGyWwZeQ",
+      "title": "RECOPILACION 1RO DE ABRIL HOLOLIVE (Hololive español)",
+      "channel_name": "Holodosis",
+      "published_at": null,
+      "duration_seconds": 2483,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "rZo3wAopSOs",
+      "title": "Chihaya's April Fools Stream Is TOO Cute To Handle (˶˃ ᵕ ˂˶) .ᐟ.ᐟ",
+      "channel_name": "NeetDoStuff",
+      "published_at": null,
+      "duration_seconds": 284,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w1-b014",
+  "source_generated_at": "2026-12-13T18:31:29Z"
+}

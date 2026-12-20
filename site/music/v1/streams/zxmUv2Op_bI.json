@@ -1,0 +1,470 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "zxmUv2Op_bI",
+  "channel_id": "UC0TXe_LYZ4scaW2XMyi5_kw",
+  "channel_name": "AZKi",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【耐久歌枠】120万人目指して歌います！！！！！！Singing Stream【ホロライブ / AZKi】",
+  "published_at": "2025-03-30T11:07:18Z",
+  "duration_seconds": 7065,
+  "category": "endurance_karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "AZKi"
+  ],
+  "stream_summary_zh_tw": "本場為 AZKi 挑戰頻道 120 萬訂閱的耐久歌回，全長約 118 分鐘，共演唱 18 首歌曲。前半以〈春擬き〉、〈Cagayake!GIRLS〉、〈JOINT〉、〈花の塔〉與〈春泥棒〉等動畫及春季主題曲為主軸，並在第一輪結束時順利達成 120 萬訂閱里程碑；後半接續演唱〈Color Rise Harmony〉、〈美少女無罪♡パイレーツ〉、〈Stellar Stellar〉等 hololive 原創曲並首度一人挑戰 ReGLOSS 五人曲，最後以〈Our Bright Parade〉完美收尾並感謝開拓者的 3 週年應援電車企劃。",
+  "track_count": 18,
+  "playable_track_count": 18,
+  "talk_chapter_count": 19,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_a94c5a9e37",
+      "start_seconds": 455,
+      "end_seconds": 727,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "春擬き",
+      "title_canonical": "春擬き",
+      "original_artist": "やなぎなぎ",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_720d5de257",
+      "start_seconds": 844,
+      "end_seconds": 1092,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Cagayake!GIRLS",
+      "title_canonical": "Cagayake!GIRLS",
+      "original_artist": "桜高軽音部",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_6d80b3b488",
+      "start_seconds": 1192,
+      "end_seconds": 1432,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "JOINT",
+      "title_canonical": "JOINT",
+      "original_artist": "川田まみ",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_c8eae0d9ce",
+      "start_seconds": 1519,
+      "end_seconds": 1790,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Re-sublimity",
+      "title_canonical": "Re-sublimity",
+      "original_artist": "KOTOKO",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_3cbb2fc499",
+      "start_seconds": 1864,
+      "end_seconds": 2113,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "夢想歌",
+      "title_canonical": "夢想歌",
+      "original_artist": "Suara",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_9a70c40f50",
+      "start_seconds": 2251,
+      "end_seconds": 2503,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "涙目爆発音",
+      "title_canonical": "涙目爆発音",
+      "original_artist": "ワルキューレ",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_63799ee32e",
+      "start_seconds": 2585,
+      "end_seconds": 2861,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "花の塔",
+      "title_canonical": "花の塔",
+      "original_artist": "さユり",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_fd78391795",
+      "start_seconds": 2944,
+      "end_seconds": 3230,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "春泥棒",
+      "title_canonical": "春泥棒",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_05395fce0e",
+      "start_seconds": 3270,
+      "end_seconds": 3637,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "さよならメモリーズ",
+      "title_canonical": "さよならメモリーズ",
+      "original_artist": "supercell",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_ae4190597d",
+      "start_seconds": 3932,
+      "end_seconds": 4165,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Color Rise Harmony",
+      "title_canonical": "Color Rise Harmony",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_9d6cb09142",
+      "start_seconds": 4265,
+      "end_seconds": 4486,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "魔法少女まじかる☆ござる",
+      "title_canonical": "魔法少女まじかる☆ござる",
+      "original_artist": "風真いろは",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_9258de0263",
+      "start_seconds": 4602,
+      "end_seconds": 4754,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "擬態ごっこ",
+      "title_canonical": "擬態ごっこ",
+      "original_artist": "沙花叉クロヱ",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_c9b34e87d7",
+      "start_seconds": 4821,
+      "end_seconds": 4964,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Knock it Out!",
+      "title_canonical": "Knock it Out!",
+      "original_artist": "天音かなた",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_9efd1886ea",
+      "start_seconds": 5055,
+      "end_seconds": 5272,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "夜光通信",
+      "title_canonical": "夜光通信",
+      "original_artist": "大神ミオ",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_b484d62b7f",
+      "start_seconds": 5473,
+      "end_seconds": 5692,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "美少女無罪♡パイレーツ",
+      "title_canonical": "美少女無罪♡パイレーツ",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_bcd481d6c0",
+      "start_seconds": 5856,
+      "end_seconds": 6157,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Stellar Stellar",
+      "title_canonical": "Stellar Stellar",
+      "original_artist": "星街すいせい",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_56aa5a31f1",
+      "start_seconds": 6285,
+      "end_seconds": 6513,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "フィーリングラデーション",
+      "title_canonical": "フィーリングラデーション",
+      "original_artist": "ReGLOSS",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_1aa47a8f60",
+      "start_seconds": 6619,
+      "end_seconds": 6885,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Our Bright Parade",
+      "title_canonical": "Our Bright Parade",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 455,
+      "title_zh_tw": "待機與 120 萬訂閱耐久歌回開場",
+      "summary_zh_tw": "開場時訂閱數為 119.72 萬，說明本日目標為達成 120 萬訂閱。預告歌單前半將以喜愛的動畫歌與春季歌曲為主、後半則獻唱 hololive 原創曲，並請大家在社群協助宣傳後以〈春擬き〉揭開序幕。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 727,
+      "end_seconds": 844,
+      "title_zh_tw": "春季寒意閒聊與〈Cagayake!GIRLS〉介紹",
+      "summary_zh_tw": "聊到這個週末突然變冷彷彿回到冬天，確認音量平衡後，預告前半將帶來滿滿懷舊動畫金曲，接著演唱《K-ON! 輕音部》片頭曲〈Cagayake!GIRLS〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1092,
+      "end_seconds": 1192,
+      "title_zh_tw": "懷舊動畫歌熱潮與〈JOINT〉預告",
+      "summary_zh_tw": "表示唱這首歌讓情緒瞬間高漲，笑說許多觀眾都懷念到快哭了；隨後順勢帶來《灼眼的夏娜》主題曲〈JOINT〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1432,
+      "end_seconds": 1519,
+      "title_zh_tw": "連續選唱 I've Sound 經典〈Re-sublimity〉",
+      "summary_zh_tw": "大讚〈JOINT〉實在太棒後，表示要繼續選唱自己非常喜愛的 I've Sound 作品，介紹以超長前奏聞名的 KOTOKO 代表曲〈Re-sublimity〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1790,
+      "end_seconds": 1864,
+      "title_zh_tw": "會員贈禮感謝與〈夢想歌〉介紹",
+      "summary_zh_tw": "感謝觀眾贈送會員禮物並熱情邀請新觀眾成為「開拓者」，接著選唱充滿懷舊情懷的 Suara 名曲〈夢想歌〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2113,
+      "end_seconds": 2251,
+      "title_zh_tw": "從懷舊金曲轉向較近期的〈涙目爆発音〉",
+      "summary_zh_tw": "補水休息並討論「懷舊金曲」的時代分界，提到自己非常喜歡《超時空要塞 Δ》與女武神（Walküre），並聊起《超時空要塞》新作與歌姬徵選消息，隨後準備演唱〈涙目爆発音〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 2503,
+      "end_seconds": 2585,
+      "title_zh_tw": "〈涙目爆発音〉台詞讚嘆與〈花の塔〉介紹",
+      "summary_zh_tw": "讚嘆歌曲副歌前後與結尾的台詞演出相當帥氣，再次呼籲大家訂閱朝 120 萬邁進，接著帶來人氣動畫《Lycoris Recoil 莉可麗絲》片尾曲〈花の塔〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 2861,
+      "end_seconds": 2944,
+      "title_zh_tw": "第一輪春季曲目預告：〈春泥棒〉",
+      "summary_zh_tw": "眼看距離 120 萬訂閱越來越近，預告第一輪歌單剩下最後兩首春季主題曲，隨後獻上ヨルシカ的〈春泥棒〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 3230,
+      "end_seconds": 3270,
+      "title_zh_tw": "倒數 500 人與第一輪壓軸〈さよならメモリーズ〉",
+      "summary_zh_tw": "看到距離 120 萬只剩約 500 人十分振奮，預告第一輪最後一首將帶來應景感性的 supercell 名曲〈さよならメモリーズ〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 3637,
+      "end_seconds": 3932,
+      "title_zh_tw": "120 萬訂閱達成瞬間與第二輪 hololive 曲單開啟",
+      "summary_zh_tw": "在演唱〈さよならメモリーズ〉後順利突破 120 萬訂閱，激動地與觀眾一同見證並感謝大家支持；說明原本準備了兩輪歌單，雖然第一輪就達標仍決定繼續唱完第二輪的 hololive 原創曲目，首先演唱最新全體曲〈Color Rise Harmony〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 4165,
+      "end_seconds": 4265,
+      "title_zh_tw": "目標唱到 20 點整與〈魔法少女まじかる☆ござる〉",
+      "summary_zh_tw": "感謝大家一起合唱全體曲，表示既然準備好了就繼續唱到晚間 8 點，接著演唱最近練習的風真伊呂波原創曲〈魔法少女まじかる☆ござる〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 12,
+      "start_seconds": 4486,
+      "end_seconds": 4602,
+      "title_zh_tw": "感謝風真觀看與選唱沙花叉克蘿ヱ〈擬態ごっこ〉",
+      "summary_zh_tw": "發現風真伊呂波本人也在看台而開心致謝，接著轉換為帥氣搖滾氛圍，選唱沙花叉克蘿ヱ的〈擬態ごっこ〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 13,
+      "start_seconds": 4754,
+      "end_seconds": 4821,
+      "title_zh_tw": "挑戰天音彼方超高難度曲〈Knock it Out!〉",
+      "summary_zh_tw": "聊到沙花叉自然提到天音彼方，表示這是自己第一次挑戰演唱彼方的高難度原創曲〈Knock it Out!〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 14,
+      "start_seconds": 4964,
+      "end_seconds": 5055,
+      "title_zh_tw": "讚嘆〈Knock it Out!〉音域與選唱〈夜光通信〉",
+      "summary_zh_tw": "直呼天音彼方的歌曲音域實在太高太難唱，隨後轉換氣氛，選唱自己非常喜歡的大神澪歌聲與代表曲〈夜光通信〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 15,
+      "start_seconds": 5272,
+      "end_seconds": 5473,
+      "title_zh_tw": "120 萬達標心情與〈美少女無罪♡パイレーツ〉重開起唱",
+      "summary_zh_tw": "笑說自己是愛操心的 A 型，其實連第三輪備案歌單都想好了，並感謝大家贈禮與留言（Super Chat 將於日後補讀）；接著選唱寶鐘瑪琳的〈美少女無罪♡パイレーツ〉，因開頭沒抓準拍子而重新起唱一次。",
+      "clips": []
+    },
+    {
+      "chapter_index": 16,
+      "start_seconds": 5692,
+      "end_seconds": 5856,
+      "title_zh_tw": "唱跳熱身感言與選唱〈Stellar Stellar〉",
+      "summary_zh_tw": "笑稱這首海盜曲熱量消耗超高簡直像在做運動，接著回味不久前的 hololive Fes 演出，帶來星街彗星的代表名曲〈Stellar Stellar〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 17,
+      "start_seconds": 6157,
+      "end_seconds": 6285,
+      "title_zh_tw": "預告一人挑戰五人合唱曲〈フィーリングラデーション〉",
+      "summary_zh_tw": "喝水休息後表示剩下最後兩首，並提到稍後 ReGLOSS 將有小型迷你 Live，決定首次挑戰一人獨唱五人團體曲〈フィーリングラデーション〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 18,
+      "start_seconds": 6513,
+      "end_seconds": 6619,
+      "title_zh_tw": "五人曲獨唱感想與壓軸曲〈Our Bright Parade〉預告",
+      "summary_zh_tw": "笑稱一個人唱五人份果然很累但非常過癮，也完美趕在晚間 8 點前進入最後一首，選擇全體曲〈Our Bright Parade〉為 120 萬訂閱耐久歌回畫下句點。",
+      "clips": []
+    },
+    {
+      "chapter_index": 19,
+      "start_seconds": 6885,
+      "end_seconds": 7064,
+      "title_zh_tw": "120 萬達成謝幕與移籍 3 週年紀念電車企劃感謝",
+      "summary_zh_tw": "圓滿唱完全場後再次感謝所有觀眾陪她達成 120 萬訂閱與贈送會員，特別向籌劃「AZKi 移籍 hololive 3 週年紀念電車廣告」應援企劃的開拓者致謝；最後提醒大家稍後一起去收看 ReGLOSS 的迷你 Live，並相約下次直播再見。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w2-b025",
+  "source_generated_at": "2026-12-14T03:42:00Z"
+}

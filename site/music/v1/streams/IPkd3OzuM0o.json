@@ -1,0 +1,345 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "IPkd3OzuM0o",
+  "channel_id": "UC1uv2Oq6kNxgATlCiez59hw",
+  "channel_name": "Tokoyami Towa",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠 / Singing Stream】告知あり！お久しぶり歌枠！！【常闇トワ/ホロライブ】",
+  "published_at": "2024-12-30T12:03:39Z",
+  "duration_seconds": 5977,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "常闇トワ"
+  ],
+  "stream_summary_zh_tw": "常闇トワ久違的歌回直播，演唱了 8 首日系流行、搖滾與 Vocaloid 曲目，並在直播中告知 5 週年逆凸企劃，最後進行超級留言讀回並分享那須ハイランドパーク遊記。",
+  "track_count": 8,
+  "playable_track_count": 8,
+  "talk_chapter_count": 3,
+  "clip_count": 12,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_ef0ac4e99d",
+      "start_seconds": 483,
+      "end_seconds": 741,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "115万キロのフィルム",
+      "title_canonical": "115万キロのフィルム",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "常闇トワ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_85d49612a5",
+      "start_seconds": 835,
+      "end_seconds": 1070,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "白い雪のプリンセスは",
+      "title_canonical": "白い雪のプリンセスは",
+      "original_artist": "のぼる↑ feat. 初音ミク",
+      "singers": [
+        "常闇トワ"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "rgmAHTWWp38",
+          "title": "【歌詞付き】白い雪のプリンセスは(The Snow White Princess is)・のぼる↑(Noboru)【常闇トワ/歌枠(2024/12/30)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 262,
+          "source_start_seconds": 835,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_3e1b9310ae",
+      "start_seconds": 1180,
+      "end_seconds": 1347,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Overdose",
+      "title_canonical": "Overdose",
+      "original_artist": "なとり",
+      "singers": [
+        "常闇トワ"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "fkPt4NlgE_8",
+          "title": "【歌詞付き】Overdose・なとり(natori)【常闇トワ/歌枠(2024/12/30)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 192,
+          "source_start_seconds": 1180,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_b3b866fb1b",
+      "start_seconds": 1467,
+      "end_seconds": 1700,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "狂乱 Hey Kids!!",
+      "title_canonical": "狂乱 Hey Kids!!",
+      "original_artist": "THE ORAL CIGARETTES",
+      "singers": [
+        "常闇トワ"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "GWjrG9R7QbU",
+          "title": "【歌詞付き】狂乱 Hey Kids!!(Kyoran Hey Kids)・THE ORAL CIGARETTES【常闇トワ/歌枠(2024/12/30)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 248,
+          "source_start_seconds": 1467,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_7c72d765e9",
+      "start_seconds": 1842,
+      "end_seconds": 2064,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "シャルル",
+      "title_canonical": "シャルル",
+      "original_artist": "バルーン",
+      "singers": [
+        "常闇トワ"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "-9WChvIdyAs",
+          "title": "【歌詞付き】シャルル(Charles)・バルーン(Balloon)【常闇トワ/歌枠(2024/12/30)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 227,
+          "source_start_seconds": 1842,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_9e940dbb96",
+      "start_seconds": 2186,
+      "end_seconds": 2380,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "三原色",
+      "title_canonical": "三原色",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "常闇トワ"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "PHMqZGE7X_s",
+          "title": "【歌詞付き】三原色(RBG)・YOASOBI【常闇トワ/歌枠(2024/12/30)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 219,
+          "source_start_seconds": 2186,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "tr0o1_oE2ko",
+          "title": "Startend 兩年前表演過的三原色太難唱、Towa在歌回上唱到爆氣 ! 還大喊阿庫炭的名字 !【湊あくあ/星街すいせい/常闇トワ】",
+          "channel_name": "星火(セイカ) Clip",
+          "published_at": null,
+          "duration_seconds": 157,
+          "source_start_seconds": 2186,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_17a1c527cb",
+      "start_seconds": 2516,
+      "end_seconds": 2734,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "君じゃなきゃダメみたい",
+      "title_canonical": "君じゃなきゃダメみたい",
+      "original_artist": "オーイシマサヨシ",
+      "singers": [
+        "常闇トワ"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "FLebI8Ru9qU",
+          "title": "【歌詞付き】君じゃなきゃダメみたい(KimijyanakyaDamemitai)・オーイシマサヨシ(oishimasayoshi)【常闇トワ/歌枠(2024/12/30)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 229,
+          "source_start_seconds": 2516,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_065e4a0b09",
+      "start_seconds": 3261,
+      "end_seconds": 3455,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ないものねだり",
+      "title_canonical": "ないものねだり",
+      "original_artist": "KANA-BOON",
+      "singers": [
+        "常闇トワ"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 483,
+      "title_zh_tw": "開場問候與近況閒聊",
+      "summary_zh_tw": "久違地開啟歌回並與觀眾打招呼，調整狀態準備開唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 2734,
+      "end_seconds": 3261,
+      "title_zh_tw": "5 週年逆凸企劃告知",
+      "summary_zh_tw": "向觀眾宣布即將舉行的 5 週年紀念逆凸企劃詳情。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 3455,
+      "end_seconds": 5962,
+      "title_zh_tw": "超級留言讀回與出遊分享",
+      "summary_zh_tw": "唸讀觀眾的超級留言並分享前往那須ハイランドパーク遊玩的趣事。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "2zK4jXcpigo",
+      "title": "【熟肉】永遠大人的五周年紀念逆凸直播企劃,只想收集大家的「你好yappi」不給聊天機會【常闇トワ/Hololive】",
+      "channel_name": "活著就是為了常闇永遠",
+      "published_at": null,
+      "duration_seconds": 90,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "FUyPF_B7lA8",
+      "title": "Man I Love Towa 🛐",
+      "channel_name": "Holodosis",
+      "published_at": null,
+      "duration_seconds": 23,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "gcajXlPIdMw",
+      "title": "ジェットコースターに乗って恐怖する2人と虹を見て愉悦するトワ様【ホロライブ/常闇トワ/大神ミオ/白上フブキ/切り抜き】",
+      "channel_name": "くりーむぱん【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 537,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ieACLmeMZT8",
+      "title": "Towa Suddenly Yells \"AQUAAAAAA\" In Frustration (Tokoyami Towa / Hololive) [Eng Subs]",
+      "channel_name": "Yura",
+      "published_at": null,
+      "duration_seconds": 110,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "jLyAUBpBBm8",
+      "title": "【歌詞付き】Wherever you are・ONE OK ROCK【常闇トワ/歌枠(2024/12/30)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 296,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w3-b001",
+  "source_generated_at": "2026-12-14T02:27:00Z"
+}

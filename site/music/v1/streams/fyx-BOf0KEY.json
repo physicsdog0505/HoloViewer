@@ -1,0 +1,302 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "fyx-BOf0KEY",
+  "channel_id": "UCDqI2jOz0weumE8s7paEk6g",
+  "channel_name": "Robocosan",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌】最近たまごっちを始めたんですが…【ロボ子さん /ホロライブ】",
+  "published_at": "2023-07-28T17:10:29Z",
+  "duration_seconds": 7403,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Robocosan"
+  ],
+  "stream_summary_zh_tw": "蘿蔔子以近期沉迷塔麻可吉與 Pokémon Sleep 的生活趣事開場，隨後進入懷舊動畫與經典日文歌曲歌回，演唱《丸の内サディスティック》、《めざせポケモンマスター》、《DANZEN!ふたりはプリキュア》、《勇気１００％》、《ふわふわ時間》等共十一首歌曲，並在後半段唸讀 Super Chat 與暢談 VALORANT 大賽練習近況。",
+  "track_count": 11,
+  "playable_track_count": 11,
+  "talk_chapter_count": 12,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_09e1faec1b",
+      "start_seconds": 689,
+      "end_seconds": 905,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "丸の内サディスティック (Marunouchi Sadistic)",
+      "title_canonical": "丸の内サディスティック",
+      "original_artist": "椎名林檎",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_6b1c5f662c",
+      "start_seconds": 1067,
+      "end_seconds": 1375,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "好きだよ。～１０１回目の後悔～ (I love you. ~101th Regret~)",
+      "title_canonical": "好きだよ。～100回の後悔～",
+      "original_artist": "Sonar Pocket",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_03b286c580",
+      "start_seconds": 1875,
+      "end_seconds": 2117,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "めざせポケモンマスター (Mezase Pokemon Master, I wanna become pokemon master)",
+      "title_canonical": "めざせポケモンマスター",
+      "original_artist": "松本梨香",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_008d177b07",
+      "start_seconds": 2467,
+      "end_seconds": 2690,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "DANZEN!ふたりはプリキュア (DANZEN! Futari Wa PreCure)",
+      "title_canonical": "DANZEN!ふたりはプリキュア",
+      "original_artist": "五條真由美",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_fd10e0d02b",
+      "start_seconds": 2764,
+      "end_seconds": 3005,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "勇気１００％ (Yuuki 100%, Courage 100 %)",
+      "title_canonical": "勇気100%",
+      "original_artist": "光GENJI",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_dc2d937585",
+      "start_seconds": 3096,
+      "end_seconds": 3292,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "雫 (Shizuku, teardrop)",
+      "title_canonical": "雫",
+      "original_artist": "スキマスイッチ",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_a55f43588d",
+      "start_seconds": 3446,
+      "end_seconds": 3524,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハム太郎とっとこうた (Hamtaro Tottoko Uta)",
+      "title_canonical": "ハム太郎とっとこうた",
+      "original_artist": "ハムちゃんず",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_20e2fe7f10",
+      "start_seconds": 3992,
+      "end_seconds": 4205,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ブルーバード (Blue Bird)",
+      "title_canonical": "ブルーバード",
+      "original_artist": "いきものがかり",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_c9a04e32da",
+      "start_seconds": 4557,
+      "end_seconds": 4732,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ムーンライト伝説 (Moonlight Densetsu)",
+      "title_canonical": "ムーンライト伝説",
+      "original_artist": "DALI",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_22f5f4f105",
+      "start_seconds": 4836,
+      "end_seconds": 4970,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Catch me catch you",
+      "title_canonical": "Catch You Catch Me",
+      "original_artist": "グミ",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_3035e1f51e",
+      "start_seconds": 5078,
+      "end_seconds": 5305,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ふわふわ時間 (Fuwa fuwa time)",
+      "title_canonical": "ふわふわ時間",
+      "original_artist": "桜高軽音部",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 689,
+      "title_zh_tw": "開場問候與塔麻可吉初代離家事件",
+      "summary_zh_tw": "分享近期左手戴 Apple Watch、右手養塔麻可吉的日常，並哭笑不得地講述養了五天的初代塔麻可吉突然結婚離家只留下一顆蛋的衝擊。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 905,
+      "end_seconds": 1067,
+      "title_zh_tw": "失戀酒館氛圍感言與初代懷念",
+      "summary_zh_tw": "笑稱唱起歌來有種心情鬱悶去小吃店借酒澆愁的感覺，繼續回味對初代塔麻可吉的依戀。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1375,
+      "end_seconds": 1875,
+      "title_zh_tw": "Pokémon Sleep 三隻小拉達趣談",
+      "summary_zh_tw": "分享昨晚睡眠測量竟一次出現三隻小拉達的崩潰經歷，並聊到沒抓卡拉卡拉與想遇見異色伊布的心願。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2117,
+      "end_seconds": 2467,
+      "title_zh_tw": "塔麻可吉作息、Zundamon 模仿與光之美少女",
+      "summary_zh_tw": "感嘆塔麻可吉晚上九點就早早入睡，隨後模仿 Zundamon 語氣許願抽到異色伊布，並聊起最近開始收看《光之美少女》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2690,
+      "end_seconds": 2764,
+      "title_zh_tw": "懷舊動畫金曲接力預告",
+      "summary_zh_tw": "回味初代光之美少女曲目，決定趁勢繼續帶來充滿童年回憶的懷舊動畫歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 3005,
+      "end_seconds": 3096,
+      "title_zh_tw": "忍者亂太郎回憶閒聊",
+      "summary_zh_tw": "與觀眾一起回顧《忍者亂太郎》的登場人物與搞笑橋段，接著預告挑戰一首較冷門的懷舊曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 3292,
+      "end_seconds": 3446,
+      "title_zh_tw": "獸之奏者艾琳感想與下首選曲",
+      "summary_zh_tw": "表示自己很喜歡《獸之奏者艾琳》，但每次重溫都會湧上感傷情緒，決定改唱元氣滿滿的《哈姆太郎》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 3524,
+      "end_seconds": 3992,
+      "title_zh_tw": "哈姆太郎回憶與 Twitter 更名 X 吐槽",
+      "summary_zh_tw": "細數《哈姆太郎》第一集劇情與角色，隨後大吐苦水抱怨 Twitter 改名為 X 後找不到藍鳥圖示，許願藍鳥快飛回來。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 4205,
+      "end_seconds": 4557,
+      "title_zh_tw": "X 分頁紅點誤會與泳裝歌回預告",
+      "summary_zh_tw": "誤以為瀏覽器分頁上的 X 紅點是在錄影而嚇了一跳，並預告即將參與 Hololive Summer 歌回接力與新泳裝披露。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 4732,
+      "end_seconds": 4836,
+      "title_zh_tw": "美少女戰士記憶與女童向動畫點歌",
+      "summary_zh_tw": "笑稱對《美少女戰士》的記憶只剩下各角色的代表色，接著尋找下一首童年經典動畫歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 4970,
+      "end_seconds": 5078,
+      "title_zh_tw": "庫洛魔法使配音回憶與壓軸曲介紹",
+      "summary_zh_tw": "稱讚小櫻配音與關西腔的小可相當可愛，最後宣布以最具代表性的懷舊動畫曲作為壓軸。",
+      "clips": []
+    },
+    {
+      "chapter_index": 12,
+      "start_seconds": 5305,
+      "end_seconds": 7402,
+      "title_zh_tw": "輕音部回憶、Super Chat 感謝與 VALORANT 練習雜談",
+      "summary_zh_tw": "回顧《K-ON!》的熱門角色後進入長段 Super Chat 唸讀，暢談二代塔麻可吉培育方針、蒟蒻喜好，以及與隊友練習 VALORANT 大賽的趣事與角色選擇，最後溫柔道晚安結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b017",
+  "source_generated_at": "2026-12-14T09:15:00Z"
+}

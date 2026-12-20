@@ -1,0 +1,324 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "XktJO_gqALc",
+  "channel_id": "UCp-5t9SrOQwXMU7iIjQfARg",
+  "channel_name": "Ookami Mio",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】新しい楽譜！レパートリーが増えた！【ウクレレ】",
+  "published_at": "2021-08-29T15:07:29Z",
+  "duration_seconds": 4890,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Ookami Mio"
+  ],
+  "stream_summary_zh_tw": "使用新購入的烏克麗麗簡譜進行彈唱練習歌回，挑戰多首昭和至令和的日本經典名曲，包含荒井由實、宇多田光、MISIA、YOASOBI 與 LiSA 等。",
+  "track_count": 17,
+  "playable_track_count": 17,
+  "talk_chapter_count": 1,
+  "clip_count": 1,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_64e35c3efc",
+      "start_seconds": 516,
+      "end_seconds": 655,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "卒業写真",
+      "title_canonical": "卒業写真",
+      "original_artist": "荒井由実",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_7f2d03c58d",
+      "start_seconds": 745,
+      "end_seconds": 890,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "歌うたいのバラッド",
+      "title_canonical": "歌うたいのバラッド",
+      "original_artist": "斉藤和義",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_db77a791f5",
+      "start_seconds": 1010,
+      "end_seconds": 1136,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ゲレンデがとけるほど恋したい",
+      "title_canonical": "ゲレンデがとけるほど恋したい",
+      "original_artist": "広瀬香美",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_89055a38ba",
+      "start_seconds": 1252,
+      "end_seconds": 1383,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "PRIDE",
+      "title_canonical": "PRIDE",
+      "original_artist": "今井美樹",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_8f2194ab2c",
+      "start_seconds": 1531,
+      "end_seconds": 1725,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "First Love",
+      "title_canonical": "First Love",
+      "original_artist": "宇多田ヒカル",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_d6f0ad73df",
+      "start_seconds": 1791,
+      "end_seconds": 1883,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "全力少年",
+      "title_canonical": "全力少年",
+      "original_artist": "スキマスイッチ",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_a54fd96bcc",
+      "start_seconds": 1969,
+      "end_seconds": 2221,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "らいおんハート",
+      "title_canonical": "らいおんハート",
+      "original_artist": "SMAP",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_7131610baa",
+      "start_seconds": 2306,
+      "end_seconds": 2517,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "さよなら大好きな人",
+      "title_canonical": "さよなら大好きな人",
+      "original_artist": "花*花",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_a400f0d541",
+      "start_seconds": 2593,
+      "end_seconds": 2815,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Everything",
+      "title_canonical": "Everything",
+      "original_artist": "MISIA",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_5a2c63ecbb",
+      "start_seconds": 2907,
+      "end_seconds": 3083,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夜に駆ける",
+      "title_canonical": "夜に駆ける",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": "烏克麗麗高速練習",
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_5a2c63ecbb",
+      "start_seconds": 3128,
+      "end_seconds": 3259,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夜に駆ける",
+      "title_canonical": "夜に駆ける",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": "慢速版重唱",
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_f978a508a1",
+      "start_seconds": 3336,
+      "end_seconds": 3651,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "炎",
+      "title_canonical": "炎",
+      "original_artist": "LiSA",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_064c4fe4c9",
+      "start_seconds": 3755,
+      "end_seconds": 3832,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "桜",
+      "title_canonical": "桜",
+      "original_artist": "河口恭吾",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": "副歌後中斷",
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_20b5348ce1",
+      "start_seconds": 3891,
+      "end_seconds": 4038,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "裸の心",
+      "title_canonical": "裸の心",
+      "original_artist": "あいみょん",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_3355df1049",
+      "start_seconds": 4143,
+      "end_seconds": 4272,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "感電",
+      "title_canonical": "感電",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": "烏克麗麗練習中斷",
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_3355df1049",
+      "start_seconds": 4369,
+      "end_seconds": 4619,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "感電",
+      "title_canonical": "感電",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": "伴奏版重唱",
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_5c1933c9ea",
+      "start_seconds": 4736,
+      "end_seconds": 4836,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "歩いて帰ろう",
+      "title_canonical": "歩いて帰ろう",
+      "original_artist": "斉藤和義",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 516,
+      "title_zh_tw": "新樂譜介紹與調音閒聊",
+      "summary_zh_tw": "展示新入手的烏克麗麗簡譜並進行調音與暖手練習。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "YjfYD20HkmI",
+      "title": "[ 29 Aug 2021 ] Mio Raps(?) Her Love for EDF [ Ookami Mio / Eng Subs ]",
+      "channel_name": "Major Arcana #310 Big God Mion",
+      "published_at": null,
+      "duration_seconds": 114,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b071",
+  "source_generated_at": "2026-12-14T09:19:35Z"
+}

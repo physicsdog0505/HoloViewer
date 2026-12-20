@@ -1,0 +1,336 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "jQ0yJRPrkx0",
+  "channel_id": "UCdyqAaZDKHXg4Ahi7VENThQ",
+  "channel_name": "Shirogane Noel",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】Sing a Song🎶誕生日で歌えなかった曲をリベンジ！団長のお歌を聞けぇぇぇ！【白銀ノエル/ホロライブ】",
+  "published_at": "2020-11-27T15:26:50Z",
+  "duration_seconds": 7816,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Shirogane Noel"
+  ],
+  "stream_summary_zh_tw": "白銀諾艾爾的生日復仇歌回，補唱誕生日直播未能唱到的9首熱血與懷舊曲目，包含〈DAN DAN 心魅かれてく〉、〈ギミチョコ!!〉與〈上海ハニー〉等，後半段進行超級留言讀回。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 2,
+  "clip_count": 11,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_750a79265d",
+      "start_seconds": 313,
+      "end_seconds": 530,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "DAN DAN 心魅かれてく",
+      "title_canonical": "DAN DAN 心魅かれてく",
+      "original_artist": "FIELD OF VIEW",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_ac859d6201",
+      "start_seconds": 738,
+      "end_seconds": 970,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ジョジョ 〜その血の運命〜",
+      "title_canonical": "ジョジョ 〜その血の運命〜",
+      "original_artist": "富永TOMMY弘明",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_702100aa02",
+      "start_seconds": 1162,
+      "end_seconds": 1421,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ココロオドル",
+      "title_canonical": "ココロオドル",
+      "original_artist": "nobodyknows+",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_631bfeae28",
+      "start_seconds": 1604,
+      "end_seconds": 1810,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "マトリョシカ",
+      "title_canonical": "マトリョシカ",
+      "original_artist": "ハチ feat. 初音ミク・GUMI",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "X815FNwnEPg",
+          "title": "テンポの早い歌でもやはり朗読会になる団長【白銀ノエル/ホロライブ】【マトリョシカ】",
+          "channel_name": "ホロライブ日記",
+          "published_at": null,
+          "duration_seconds": 205,
+          "source_start_seconds": 1604,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_5b95a59401",
+      "start_seconds": 1922,
+      "end_seconds": 2090,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "愛のうた",
+      "title_canonical": "愛のうた",
+      "original_artist": "ストロベリー・フラワー",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "YKYffSj7XBk",
+          "title": "【ホロライブ/切り抜き】フレアちゃんとエルフレピクミン ~あいのうた~【不知火フレア】",
+          "channel_name": "ひなん【ホロライブ切り抜き】",
+          "published_at": null,
+          "duration_seconds": 139,
+          "source_start_seconds": 1922,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "cyElyNyrF_o",
+          "title": "【ホロライブ/切り抜き】ストロベリー・フラワー / あいのうた【白銀ノエル】",
+          "channel_name": "ひなん【ホロライブ切り抜き】",
+          "published_at": null,
+          "duration_seconds": 100,
+          "source_start_seconds": 1922,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_6bd9115299",
+      "start_seconds": 2133,
+      "end_seconds": 2342,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ギミチョコ!!",
+      "title_canonical": "ギミチョコ!!",
+      "original_artist": "BABYMETAL",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_167b88c604",
+      "start_seconds": 2510,
+      "end_seconds": 2700,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "欲望に満ちた青年団",
+      "title_canonical": "欲望に満ちた青年団",
+      "original_artist": "ONE OK ROCK",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_7a34672179",
+      "start_seconds": 2940,
+      "end_seconds": 3270,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "激動",
+      "title_canonical": "激動",
+      "original_artist": "UVERworld",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_5282b40b20",
+      "start_seconds": 3383,
+      "end_seconds": 3560,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "上海ハニー",
+      "title_canonical": "上海ハニー",
+      "original_artist": "ORANGE RANGE",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 310,
+      "title_zh_tw": "開場問候與生日歌回補唱說明",
+      "summary_zh_tw": "向觀眾打招呼並說明本次要補唱生日直播沒唱到的曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3565,
+      "end_seconds": 7815,
+      "title_zh_tw": "超級留言讀回與選曲分享",
+      "summary_zh_tw": "演唱結束後分享各首選曲感想並唸讀觀眾超級留言至收播。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "-MbhpHfV6gs",
+      "title": "Shirogane Noel - Spit on me!",
+      "channel_name": "TOKI Vtuber Clips",
+      "published_at": null,
+      "duration_seconds": 31,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "9DiH6Axf0Gk",
+      "title": "Viewers Ask Noel To Kiss It And Noel Gave Him a Kiss",
+      "channel_name": "Bayu Hololive Clip",
+      "published_at": null,
+      "duration_seconds": 65,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "FoTMjZa3gYU",
+      "title": "Aqua Stuck, Botan's Revenge, Kanatan Fall into the Hell, Noel and Masochist Fan, Matsuri \"PP\"",
+      "channel_name": "subartapov",
+      "published_at": null,
+      "duration_seconds": 260,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "NT3d9hiJZjo",
+      "title": "【白銀諾艾爾】團長7分鐘瑟瑟合集【Hololive/ホロライブ】【vtuber中文字幕】",
+      "channel_name": "Hololive大好き台湾勢",
+      "published_at": null,
+      "duration_seconds": 422,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Nyuvul4jPL0",
+      "title": "Shirogane Noel - Give me your panties",
+      "channel_name": "ヤキュウノワダイ",
+      "published_at": null,
+      "duration_seconds": 31,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "nts4XXyx7tQ",
+      "title": "【白銀諾艾爾】想被罵家畜還想被吐口水的抖M...直接把團長嚇傻了(O口O)【Hololive/ホロライブ】【vtuber中文字幕】",
+      "channel_name": "Hololive大好き台湾勢",
+      "published_at": null,
+      "duration_seconds": 108,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "sCDrmJF20Tc",
+      "title": "【11/27】ホロライブの昨日の見所まとめてみました【雪花ラミィ・獅白ぼたん・潤羽るしあ・湊あくあ・天音かなた・紫咲シオン・桃鈴ねね・常闇トワ・白銀ノエル・猫又おかゆ・戌神ころね・夏色まつり】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 820,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "zE1_T-ZjzK8",
+      "title": "団長の歌で笑わなかった奴優勝【白銀ノエル】【メドレー】",
+      "channel_name": "ビーバー【Vtuber切り抜き】",
+      "published_at": null,
+      "duration_seconds": 1519,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b098",
+  "source_generated_at": "2026-12-14T10:50:00Z"
+}

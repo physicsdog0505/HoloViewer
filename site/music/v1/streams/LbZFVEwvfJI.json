@@ -1,0 +1,294 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "LbZFVEwvfJI",
+  "channel_id": "UCKMWFR6lAstLa7Vbf5dH7ig",
+  "channel_name": "Rindo Chihaya",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【歌枠/KARAOKE】元気に歌うだよ～～～【 #輪堂千速 / #hololivedev_is  #FLOWGLOW 】",
+  "published_at": "2024-12-14T12:40:02Z",
+  "duration_seconds": 8365,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "輪堂千速"
+  ],
+  "stream_summary_zh_tw": "輪堂千速的元氣歌回，依觀眾點歌與個人喜好演唱共 15 首橫跨動畫歌曲、Vocaloid 與經典日搖的曲目，並穿插 PC 設備更換計畫與粉絲創作標籤等輕鬆雜談。",
+  "track_count": 15,
+  "playable_track_count": 15,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_f5fd2ad45c",
+      "start_seconds": 482,
+      "end_seconds": 745,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "決意の朝に",
+      "title_canonical": "決意の朝に",
+      "original_artist": "Aqua Timez",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_df85e9073b",
+      "start_seconds": 1268,
+      "end_seconds": 1493,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Colors of the Heart",
+      "title_canonical": "Colors of the Heart",
+      "original_artist": "UVERworld",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_4173f9e87a",
+      "start_seconds": 1760,
+      "end_seconds": 1983,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "小さな恋のうた",
+      "title_canonical": "小さな恋のうた",
+      "original_artist": "MONGOL800",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_4c26e70b5a",
+      "start_seconds": 2126,
+      "end_seconds": 2356,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ウィーゴー!",
+      "title_canonical": "ウィーゴー!",
+      "original_artist": "きただにひろし",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_8580be3dbe",
+      "start_seconds": 2470,
+      "end_seconds": 2571,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "あの紙ヒコーキ くもり空わって",
+      "title_canonical": "あの紙ヒコーキ くもり空わって",
+      "original_artist": "19",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_f0a3535960",
+      "start_seconds": 2636,
+      "end_seconds": 2845,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "青いベンチ",
+      "title_canonical": "青いベンチ",
+      "original_artist": "サスケ",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_a2370fa298",
+      "start_seconds": 3066,
+      "end_seconds": 3295,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "星座になれたら",
+      "title_canonical": "星座になれたら",
+      "original_artist": "結束バンド",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_b08df1c761",
+      "start_seconds": 3480,
+      "end_seconds": 3640,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "テレキャスタービーボーイ",
+      "title_canonical": "テレキャスタービーボーイ",
+      "original_artist": "すりぃ",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_1f8a2f4b8c",
+      "start_seconds": 3830,
+      "end_seconds": 4021,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "敗北の少年",
+      "title_canonical": "敗北の少年",
+      "original_artist": "kemu",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_9bb5456042",
+      "start_seconds": 4603,
+      "end_seconds": 4763,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "檄!帝国華撃団",
+      "title_canonical": "檄!帝国華撃団",
+      "original_artist": "真宮寺さくら(横山智佐)&帝国歌劇団",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_8b0f5400ea",
+      "start_seconds": 5033,
+      "end_seconds": 5258,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ワタリドリ",
+      "title_canonical": "ワタリドリ",
+      "original_artist": "[Alexandros]",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_6dd74f247c",
+      "start_seconds": 5830,
+      "end_seconds": 6052,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "宙船",
+      "title_canonical": "宙船",
+      "original_artist": "TOKIO",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_fa2f74e440",
+      "start_seconds": 6170,
+      "end_seconds": 6451,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ひまわりの約束",
+      "title_canonical": "ひまわりの約束",
+      "original_artist": "秦基博",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_e373330edc",
+      "start_seconds": 6522,
+      "end_seconds": 6819,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "鱗(うろこ)",
+      "title_canonical": "鱗(うろこ)",
+      "original_artist": "秦基博",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_a0bdcb3e9a",
+      "start_seconds": 6891,
+      "end_seconds": 7161,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "God knows...",
+      "title_canonical": "God knows...",
+      "original_artist": "涼宮ハルヒ(平野綾)",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": null,
+      "title_zh_tw": "開場致歉與 PC 設備設定說明",
+      "summary_zh_tw": "輪堂千速說明開播前調整音訊與電腦設定的小插曲，以及未來搬家與換電腦的計畫。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 0,
+      "end_seconds": null,
+      "title_zh_tw": "大音量體質趣事與選曲互動",
+      "summary_zh_tw": "分享學生時期與錄音時因音量過大被提醒的趣事，並與觀眾討論想聽的曲風。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 0,
+      "end_seconds": null,
+      "title_zh_tw": "會員贈禮說明與粉絲創作標籤感謝",
+      "summary_zh_tw": "解釋 YouTube 會員贈禮機制、加入方式與粉絲創作標籤分類原則，最後道別結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w3-b004",
+  "source_generated_at": "2026-12-13T19:25:00Z"
+}

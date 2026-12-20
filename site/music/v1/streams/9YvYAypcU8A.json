@@ -1,0 +1,174 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "9YvYAypcU8A",
+  "channel_id": "UC_vMYWcDjmfdpH6r4TTn1MQ",
+  "channel_name": "Kazama Iroha",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】あっという間に金曜日が来てしまってビビッている歌枠【風真いろは/ホロライブ6期生】",
+  "published_at": "2022-08-19T12:03:54Z",
+  "duration_seconds": 3543,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Kazama Iroha"
+  ],
+  "stream_summary_zh_tw": "風真いろは的週五清晨抒情歌回，聊起因為長期喜歡的偶像鈴木愛理傳出婚訊而陷入「失戀狀態」，不知不覺選唱了多首失戀與抒情歌曲，後半段靠著〈創聖のアクエリオン〉轉換心情，並以〈First Love〉作結，最後提醒觀眾接下來還有團長的新衣裝發表。",
+  "track_count": 6,
+  "playable_track_count": 6,
+  "talk_chapter_count": 6,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_f978a508a1",
+      "start_seconds": 369,
+      "end_seconds": 605,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "炎",
+      "title_canonical": "炎",
+      "original_artist": "LiSA",
+      "singers": [
+        "Kazama Iroha"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_5815ac902d",
+      "start_seconds": 961,
+      "end_seconds": 1185,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Cry Baby",
+      "title_canonical": "Cry Baby",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "Kazama Iroha"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_25c6c49a8c",
+      "start_seconds": 1705,
+      "end_seconds": 1940,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ドライフラワー",
+      "title_canonical": "ドライフラワー",
+      "original_artist": "優里",
+      "singers": [
+        "Kazama Iroha"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_961f090282",
+      "start_seconds": 2328,
+      "end_seconds": 2540,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夏祭り",
+      "title_canonical": "夏祭り",
+      "original_artist": "Whiteberry (原唱：JITTERIN'JINN)",
+      "singers": [
+        "Kazama Iroha"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_89655055d1",
+      "start_seconds": 2755,
+      "end_seconds": 3010,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "創聖のアクエリオン",
+      "title_canonical": "創聖のアクエリオン",
+      "original_artist": "AKINO",
+      "singers": [
+        "Kazama Iroha"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_8f2194ab2c",
+      "start_seconds": 3139,
+      "end_seconds": 3350,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "First Love",
+      "title_canonical": "First Love",
+      "original_artist": "宇多田ヒカル",
+      "singers": [
+        "Kazama Iroha"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 368,
+      "title_zh_tw": "早安開場與今日狀態閒聊",
+      "summary_zh_tw": "向觀眾打招呼，聊到舞蹈課前遇到街頭噴霧降溫設施，並調整麥克風準備開唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 606,
+      "end_seconds": 960,
+      "title_zh_tw": "麥克風爆音調整與舞蹈課話題",
+      "summary_zh_tw": "調整麥克風破音狀況，分享與舞蹈老師聊到《東京復仇者》真人電影的趣事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1186,
+      "end_seconds": 1704,
+      "title_zh_tw": "告白對偶像鈴木愛理的「失戀」心情",
+      "summary_zh_tw": "發現新練習曲剛好都是失戀歌，坦白自己長年推崇鈴木愛理，因對方結婚新聞感到心情複雜。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1941,
+      "end_seconds": 2327,
+      "title_zh_tw": "ルイ姉現身聊天室安慰與轉換心情",
+      "summary_zh_tw": "看到鷹嶺ルイ在聊天室留言安慰而振作起來，決定改唱夏日感歌曲提振精神。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2541,
+      "end_seconds": 2754,
+      "title_zh_tw": "發現又選到失戀歌而自爆重整",
+      "summary_zh_tw": "唱完〈夏祭り〉發現依然是悲傷戀曲，笑稱乾脆徹底走失戀路線並用〈創聖のアクエリオン〉重置心情。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 3351,
+      "end_seconds": 3542,
+      "title_zh_tw": "釋懷感言與團長新衣裝宣傳",
+      "summary_zh_tw": "唱完後表示心情舒暢許多，並提醒觀眾接著去收看白銀ノエル的新衣裝發表。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b040",
+  "source_generated_at": "2026-12-14T08:07:00Z"
+}

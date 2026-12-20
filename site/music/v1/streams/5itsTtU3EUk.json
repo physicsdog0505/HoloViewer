@@ -1,0 +1,397 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "5itsTtU3EUk",
+  "channel_id": "UCENwRMx5Yh42zWpzURebzTw",
+  "channel_name": "La+ Darknesss",
+  "group": "JP",
+  "member_status": "active",
+  "title": "縦型歌枠！？",
+  "published_at": "2025-07-21T15:48:52Z",
+  "duration_seconds": 6025,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "La+ Darknesss"
+  ],
+  "stream_summary_zh_tw": "本場為拉普拉斯·達克尼斯的直式歌回直播，全場共演唱十三首曲目，涵蓋〈ダーリンダンス〉、〈シルエット〉、〈Catch You Catch Me〉與高難度高速曲〈マーシャル・マキシマイザー〉及〈初音ミクの消失〉等。曲間穿插《鬼滅之刃》電影觀後感、童年少女動畫回憶、愛貓撒嬌插曲與尾聲的聲線模仿大會，氣氛輕鬆熱鬧。",
+  "track_count": 13,
+  "playable_track_count": 13,
+  "talk_chapter_count": 10,
+  "clip_count": 6,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_fd9f635288",
+      "start_seconds": 506,
+      "end_seconds": 709,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ダーリンダンス",
+      "title_canonical": "ダーリンダンス",
+      "original_artist": "かいりきベア",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_8629306931",
+      "start_seconds": 925,
+      "end_seconds": 1169,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "デリへル呼んだら君が来た",
+      "title_canonical": "デリヘル呼んだら君が来た",
+      "original_artist": "ナナホシ管弦楽団",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_8c199ca2c2",
+      "start_seconds": 1400,
+      "end_seconds": 1636,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シルエット",
+      "title_canonical": "シルエット",
+      "original_artist": "KANA-BOON",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_ab5df6e50f",
+      "start_seconds": 1831,
+      "end_seconds": 1930,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "気まぐれロマンティック",
+      "title_canonical": "気まぐれロマンティック",
+      "original_artist": "いきものがかり",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_22f5f4f105",
+      "start_seconds": 2081,
+      "end_seconds": 2297,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Catch You Catch Me",
+      "title_canonical": "Catch You Catch Me",
+      "original_artist": "グミ",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_532a0cff71",
+      "start_seconds": 2780,
+      "end_seconds": 2967,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ラストリゾート",
+      "title_canonical": "ラストリゾート",
+      "original_artist": "Ayase",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_1e20ec7d36",
+      "start_seconds": 3387,
+      "end_seconds": 3539,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アイデンティティ",
+      "title_canonical": "アイデンティティ",
+      "original_artist": "Kanaria",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_041b016685",
+      "start_seconds": 3578,
+      "end_seconds": 3694,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "キャットラビング",
+      "title_canonical": "キャットラビング",
+      "original_artist": "香椎モイミ",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_7045bcda02",
+      "start_seconds": 3942,
+      "end_seconds": 4145,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "気まぐれメルシィ",
+      "title_canonical": "気まぐれメルシィ",
+      "original_artist": "八王子P",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_3be68eb792",
+      "start_seconds": 4424,
+      "end_seconds": 4542,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "イガク",
+      "title_canonical": "イガク",
+      "original_artist": "原口沙輔",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_fc31afec26",
+      "start_seconds": 4553,
+      "end_seconds": 4673,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "人マニア",
+      "title_canonical": "人マニア",
+      "original_artist": "原口沙輔",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_6c213073fa",
+      "start_seconds": 4689,
+      "end_seconds": 4855,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "マーシャル・マキシマイザー",
+      "title_canonical": "マーシャル・マキシマイザー",
+      "original_artist": "柊マグネタイト",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_fee1c2a9e1",
+      "start_seconds": 4914,
+      "end_seconds": 5199,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "初音ミクの消失",
+      "title_canonical": "初音ミクの消失",
+      "original_artist": "cosMo@暴走P",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 506,
+      "title_zh_tw": "開場問候、近況閒聊與音訊測試",
+      "summary_zh_tw": "結束待機畫面後向觀眾打招呼，聊到海之日連假與後續工作行程，並說明夏日曲目將留到歌回接力，接著調整音量準備開唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 709,
+      "end_seconds": 925,
+      "title_zh_tw": "麥克風汰換閒聊與懷舊 Vocaloid 預告",
+      "summary_zh_tw": "察覺音質異常後聊到換新麥克風的打算，隨後笑稱要唱一首八年前的 Vocaloid 經典曲目來考驗年輕觀眾。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1169,
+      "end_seconds": 1400,
+      "title_zh_tw": "《鬼滅之刃》劇場版觀影心得",
+      "summary_zh_tw": "分享與父母一起去看《鬼滅之刃》電影的趣事，笑談自己和媽媽感動落淚而爸爸卻一頭霧水，並聊到爸爸看《火影忍者》才哭的話題。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1636,
+      "end_seconds": 1831,
+      "title_zh_tw": "暑假閒聊與「闇之呼吸」中二妄想",
+      "summary_zh_tw": "關心學生觀眾即將放暑假，接著與聊天室玩起「戀之呼吸」與原創「闇之呼吸」的梗，順勢帶出下一首曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1930,
+      "end_seconds": 2081,
+      "title_zh_tw": "平成經典動畫與懷舊熱潮",
+      "summary_zh_tw": "聊到近年大學生間流行起《櫻蘭高校男公關部》等平成經典動畫，並表示希望能再掀起一波《庫洛魔法使》熱潮。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2297,
+      "end_seconds": 2780,
+      "title_zh_tw": "童年少女動畫與角色喜好大談",
+      "summary_zh_tw": "與觀眾熱烈討論《庫洛魔法使》、《守護甜心！》、《夢色蛋糕師》與《少女與戰車》等作品的角色回憶。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 2967,
+      "end_seconds": 3387,
+      "title_zh_tw": "穿搭體感與戀愛實境節目閒聊",
+      "summary_zh_tw": "聊到自己三年來一年四季都穿長袖的習慣，接著分享最近沉迷 TikTok 流行與戀愛實境節目《今天開始愛上你》的心得。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 3694,
+      "end_seconds": 3942,
+      "title_zh_tw": "生唱與翻唱作品差異閒聊",
+      "summary_zh_tw": "討論現場演唱與錄音翻唱的實力差異，並稱讚獅白牡丹的現場歌聲與尾丸波爾卡如同藝術品般的翻唱作品。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 4145,
+      "end_seconds": 4424,
+      "title_zh_tw": "演唱會唱跳甘苦與愛貓撒嬌插曲",
+      "summary_zh_tw": "解釋個人演唱會多採預錄音軌以兼顧舞蹈表現，同時安撫不斷討抱撒嬌的愛貓並挑選下一首曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 5199,
+      "end_seconds": 6024,
+      "title_zh_tw": "訂閱感言、聲線模仿大會與收尾",
+      "summary_zh_tw": "唱完高難度曲目後抒發對頻道訂閱數與觀眾支持的感謝，隨後展開多角色聲線模仿互動，最後以經典自嘲模仿作結並下播工作。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "-fa0_SSwhIE",
+      "title": "Laplus Said The LEGENDARY WORDS In 2025! 😱🛜 | Hololive Clip",
+      "channel_name": "NekoNation Ch. 【Hololive Clips】",
+      "published_at": null,
+      "duration_seconds": 120,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "1bDsjtE6Vi0",
+      "title": "Laplus Said The LEGENDARY WORDS In 2025! 😱🛜 | Hololive Clip",
+      "channel_name": "NekoNation Ch. 【Hololive Clips】",
+      "published_at": null,
+      "duration_seconds": 5,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "386Phcf5tbQ",
+      "title": "27년이 지났지만 노래는 너무 유명한 애니 #shorts #오토노세카나데 #라플라스다크니스 #카자마이로하 #홀로라이브",
+      "channel_name": "라플라스最強伝説🛸💜",
+      "published_at": null,
+      "duration_seconds": 67,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "FyUqvYaDCFU",
+      "title": "【ショタ化?】ラプ様 3年前と現在の『無償WiFi応援ボイス』の違い! #shorts",
+      "channel_name": "ラプ抜き | ラプラスダークネス切り抜き",
+      "published_at": null,
+      "duration_seconds": 16,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ewJXgofgQYY",
+      "title": "無線Wi-Fi君 加油!!!【ラプラス・ダークネス/拉普拉斯】【hololive中文/精華】#vtuber #vtuber中文 #hololive #hololive精華 #拉普拉斯 #ホロライブ",
+      "channel_name": "Dar烤肉!",
+      "published_at": null,
+      "duration_seconds": 33,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "m8jFmSkmlqE",
+      "title": "Lap+ Wifi Strikes Again【Laplus Darknesss】",
+      "channel_name": "3FatRick",
+      "published_at": null,
+      "duration_seconds": 22,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w2-b016",
+  "source_generated_at": "2026-12-14T00:44:00Z"
+}

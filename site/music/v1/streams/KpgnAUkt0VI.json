@@ -1,0 +1,323 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "KpgnAUkt0VI",
+  "channel_id": "UC1CfXB_kRs3C-zaeTG3oGyg",
+  "channel_name": "Akai Haato",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【 歌枠 】みんなで140万人見届けた〜い！【ホロライブ/赤井はあと】",
+  "published_at": "2022-09-13T10:31:46Z",
+  "duration_seconds": 6720,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Akai Haato"
+  ],
+  "stream_summary_zh_tw": "赤井心為衝刺 YouTube 頻道 140 萬訂閱而舉辦的紀念歌回。整場演唱了 14 首涵蓋國民動畫曲、熱門動畫主題曲、VOCALOID 與自身原創曲〈REDHEART〉、〈Infinity〉的曲目，並於結尾播放片尾 MV。",
+  "track_count": 14,
+  "playable_track_count": 14,
+  "talk_chapter_count": 2,
+  "clip_count": 4,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_5220fb5704",
+      "start_seconds": 870,
+      "end_seconds": 1040,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アンパンマンのマーチ",
+      "title_canonical": "アンパンマンのマーチ",
+      "original_artist": "ドリーミング",
+      "singers": [
+        "Akai Haato"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_dd16b2fbf8",
+      "start_seconds": 1131,
+      "end_seconds": 1297,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "残響散歌",
+      "title_canonical": "残響散歌",
+      "original_artist": "Aimer",
+      "singers": [
+        "Akai Haato"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_4dc526b546",
+      "start_seconds": 1495,
+      "end_seconds": 1728,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "紅蓮華",
+      "title_canonical": "紅蓮華",
+      "original_artist": "LiSA",
+      "singers": [
+        "Akai Haato"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_f978a508a1",
+      "start_seconds": 1855,
+      "end_seconds": 2110,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "炎",
+      "title_canonical": "炎",
+      "original_artist": "LiSA",
+      "singers": [
+        "Akai Haato"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_b42b5cd9de",
+      "start_seconds": 2281,
+      "end_seconds": 2546,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "群青",
+      "title_canonical": "群青",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Akai Haato"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_006e84dcca",
+      "start_seconds": 2857,
+      "end_seconds": 3165,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "地球最後の告白を",
+      "title_canonical": "地球最後の告白を",
+      "original_artist": "kemu feat. GUMI",
+      "singers": [
+        "Akai Haato"
+      ],
+      "version_note": "restarted at 48:34",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_3eba978120",
+      "start_seconds": 3380,
+      "end_seconds": 3705,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "笑ってたいんだ",
+      "title_canonical": "笑ってたいんだ",
+      "original_artist": "いきものがかり",
+      "singers": [
+        "Akai Haato"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_bef89f8baf",
+      "start_seconds": 3919,
+      "end_seconds": 4212,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Pretender",
+      "title_canonical": "Pretender",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "Akai Haato"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_fa2f74e440",
+      "start_seconds": 4321,
+      "end_seconds": 4620,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ひまわりの約束",
+      "title_canonical": "ひまわりの約束",
+      "original_artist": "秦基博",
+      "singers": [
+        "Akai Haato"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_04345dd2a7",
+      "start_seconds": 4743,
+      "end_seconds": 4860,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "奏(かなで)",
+      "title_canonical": "奏(かなで)",
+      "original_artist": "スキマスイッチ",
+      "singers": [
+        "Akai Haato"
+      ],
+      "version_note": "short ver.",
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_a732602a1c",
+      "start_seconds": 4907,
+      "end_seconds": 5126,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "新時代",
+      "title_canonical": "新時代",
+      "original_artist": "Ado (ウタ)",
+      "singers": [
+        "Akai Haato"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_06a5479bcd",
+      "start_seconds": 5227,
+      "end_seconds": 5451,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "REDHEART",
+      "title_canonical": "REDHEART",
+      "original_artist": "赤井はあと",
+      "singers": [
+        "Akai Haato"
+      ],
+      "version_note": "restarted at 87:47",
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_b733cf24f0",
+      "start_seconds": 5596,
+      "end_seconds": 5868,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "青空のラプソディ",
+      "title_canonical": "青空のラプソディ",
+      "original_artist": "fhána",
+      "singers": [
+        "Akai Haato"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_70bc258a67",
+      "start_seconds": 6146,
+      "end_seconds": 6376,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Infinity",
+      "title_canonical": "Infinity",
+      "original_artist": "赤井はあと",
+      "singers": [
+        "Akai Haato"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 870,
+      "title_zh_tw": "140 萬訂閱衝刺開場",
+      "summary_zh_tw": "目標共同見證 140 萬訂閱的歌回開場與聊天互動。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 6376,
+      "end_seconds": 6720,
+      "title_zh_tw": "結尾感謝與片尾 MV",
+      "summary_zh_tw": "演唱結束後向觀眾致謝道別，並於最後播放片尾 MV。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "5nzhFk3fqQU",
+      "title": "鬼滅之刃 but in Hololive!哈洽馬眼中的無慘是誰?【Hololive / 赤井はあと / 中文字幕】",
+      "channel_name": "七年起步 - Vtuber中文烤肉",
+      "published_at": null,
+      "duration_seconds": 130,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "JX7GwwI6aO0",
+      "title": "まつりちゃんに愛を伝えて恥ずかしがるはあちゃま【ホロライブ切り抜き/赤井はあと】",
+      "channel_name": "ホロライブ切り抜き隊",
+      "published_at": null,
+      "duration_seconds": 105,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Rya0XCHOQkw",
+      "title": "ちょろいはあちゃま【赤井はあとホロライブ切り抜き】",
+      "channel_name": "ほろこれ[ホロライブ切り抜き]",
+      "published_at": null,
+      "duration_seconds": 68,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "gp5FUiBXDi4",
+      "title": "【9/13】ホロライブの昨日の見所まとめてみました【博衣こより・大空スバル・癒月ちょこ・赤井はあと・大神ミオ・星街すいせい・沙花叉クロヱ・雪花ラミィ・兎田ぺこら・白上フブキ/ホロライブ切り抜き】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 1352,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b039",
+  "source_generated_at": "2026-12-14T07:07:00Z"
+}

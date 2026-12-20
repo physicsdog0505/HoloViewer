@@ -1,0 +1,217 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "WfNf6ZcEWzo",
+  "channel_id": "UCUKD-uaobj9jiqB-VXt71mA",
+  "channel_name": "Shishiro Botan",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】活動1か月プチ記念！歌も練習しか勝たんのか…？【獅白ぼたん/ホロライブ】",
+  "published_at": "2020-09-15T14:56:43Z",
+  "duration_seconds": 6007,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Shishiro Botan"
+  ],
+  "stream_summary_zh_tw": "獅白牡丹出道滿 1 個月的小紀念歌回練習直播，為接下來的 30 萬訂閱紀念暖身，全場共演唱 6 首曲目，包含林原惠、坂本真綾與椎名林檎的經典歌曲，最後以《恋愛サーキュレーション》作結，並與觀眾聊天分享麥克風設備升級與搬家規劃。",
+  "track_count": 6,
+  "playable_track_count": 6,
+  "talk_chapter_count": 3,
+  "clip_count": 5,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_7bde58ab88",
+      "start_seconds": 334,
+      "end_seconds": 649,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "reflection",
+      "title_canonical": "reflection",
+      "original_artist": "林原めぐみ",
+      "singers": [
+        "Shishiro Botan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_8894e434b1",
+      "start_seconds": 890,
+      "end_seconds": 1123,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "奇跡の海",
+      "title_canonical": "奇跡の海",
+      "original_artist": "坂本真綾",
+      "singers": [
+        "Shishiro Botan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_7eb194c325",
+      "start_seconds": 1350,
+      "end_seconds": 1610,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヘミソフィア",
+      "title_canonical": "ヘミソフィア",
+      "original_artist": "坂本真綾",
+      "singers": [
+        "Shishiro Botan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_974fcd80fa",
+      "start_seconds": 1873,
+      "end_seconds": 2144,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "真夜中は純潔",
+      "title_canonical": "真夜中は純潔",
+      "original_artist": "椎名林檎",
+      "singers": [
+        "Shishiro Botan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_9d676d82ff",
+      "start_seconds": 2454,
+      "end_seconds": 2710,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "茎(STEM)",
+      "title_canonical": "茎(STEM)",
+      "original_artist": "椎名林檎",
+      "singers": [
+        "Shishiro Botan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_4bdd38ed74",
+      "start_seconds": 2885,
+      "end_seconds": 3160,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "恋愛サーキュレーション",
+      "title_canonical": "恋愛サーキュレーション",
+      "original_artist": "千石撫子（花澤香菜）",
+      "singers": [
+        "Shishiro Botan"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "-BRMFp-crvs",
+          "title": "【桃鈴ねね/獅白ぼたん】恋愛サーキュレーション【ホロライブ切り抜き】",
+          "channel_name": "Another One",
+          "published_at": null,
+          "duration_seconds": 258,
+          "source_start_seconds": 2885,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "joBm8cbTMis",
+          "title": "【アニソン】ししろんが歌う\"恋愛サーキュレーション\"が可愛すぎる!!ギャップが...最高【獅白ぼたん × 花澤香菜 化物語】",
+          "channel_name": "ホロライブ切り抜きSAI【Vtuber切り抜き】",
+          "published_at": null,
+          "duration_seconds": 256,
+          "source_start_seconds": 2885,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "z5E4eX9OecM",
+          "title": "【獅白ぼたん】戀愛循環/恋愛サーキュレーション【歌枠/中文字幕】",
+          "channel_name": "Claudia Li [Holo翻譯站]",
+          "published_at": null,
+          "duration_seconds": 259,
+          "source_start_seconds": 2885,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 333,
+      "title_zh_tw": "出道 1 個月紀念開場與練習宗旨",
+      "summary_zh_tw": "慶祝出道滿 1 個月，說明這場是為 30 萬訂閱紀念做準備的唱歌練習台。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 2145,
+      "end_seconds": 2453,
+      "title_zh_tw": "設備升級與搬家話題",
+      "summary_zh_tw": "聊到未來想升級麥克風等錄音器材以及搬家隔音規劃。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 3161,
+      "end_seconds": 6007,
+      "title_zh_tw": "斗內感謝與紀念雜談",
+      "summary_zh_tw": "說明未準備安可曲後開始朗讀斗內，感謝大家 1 個月來的支持並分享生活與設備近況。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "mY3727OhBHU",
+      "title": "[Hololive][Holostars] Weekly Idol Behavior #13 Sept. 14 to Sept. 20 2020",
+      "channel_name": "Ponkotsu Subs",
+      "published_at": null,
+      "duration_seconds": 565,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "nFQhvhg9QSk",
+      "title": "Concierto Hololive (cover) [Sub-Español] [Hololive] [VTuber]",
+      "channel_name": "Otsalia",
+      "published_at": null,
+      "duration_seconds": 15462,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b105",
+  "source_generated_at": "2026-12-14T11:00:00Z"
+}

@@ -1,0 +1,278 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "wDoWuYKjjyM",
+  "channel_id": "UCqm3BQLlJfvkTsX_hvm0UmA",
+  "channel_name": "Tsunomaki Watame",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】第６９回！わためぇ Night Fever!!【角巻わため/ホロライブ４期生】",
+  "published_at": "2021-12-11T15:26:19Z",
+  "duration_seconds": 7641,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Tsunomaki Watame"
+  ],
+  "stream_summary_zh_tw": "本場為角卷綿芽（Tsunomaki Watame）第 69 回「わためぇ Night Fever!!」歌回，開場分享東北出差返程疲勞與睡過頭趣事並舉杯乾杯，隨後演唱夏日經典、演歌、DECO*27 組曲以及白銀諾艾爾與湊阿庫婭等 Hololive 曲目共 14 首，並於安可預告即將到來的 2 週年紀念。",
+  "track_count": 14,
+  "playable_track_count": 14,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_6782a7b2c2",
+      "start_seconds": 807,
+      "end_seconds": 1042,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "NaNaNa サマーガール",
+      "title_canonical": "NaNaNa サマーガール",
+      "original_artist": "ポルノグラフィティ",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_a22c0cd3be",
+      "start_seconds": 1285,
+      "end_seconds": 1555,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "あー夏休み",
+      "title_canonical": "あー夏休み",
+      "original_artist": "TUBE",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_f3b781ecda",
+      "start_seconds": 1815,
+      "end_seconds": 2028,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "HOT LIMIT",
+      "title_canonical": "HOT LIMIT",
+      "original_artist": "T.M.Revolution",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_0c049642ac",
+      "start_seconds": 2229,
+      "end_seconds": 2445,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "きよしのズンドコ節",
+      "title_canonical": "きよしのズンドコ節",
+      "original_artist": "氷川きよし",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_7ca830d88f",
+      "start_seconds": 2646,
+      "end_seconds": 2860,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "津軽海峡・冬景色",
+      "title_canonical": "津軽海峡・冬景色",
+      "original_artist": "石川さゆり",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_4f577b5395",
+      "start_seconds": 3071,
+      "end_seconds": 3332,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "打上花火",
+      "title_canonical": "打上花火",
+      "original_artist": "DAOKO × 米津玄師",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_084185edc5",
+      "start_seconds": 3510,
+      "end_seconds": 3797,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "あくあ色ぱれっと",
+      "title_canonical": "あくあ色ぱれっと",
+      "original_artist": "湊あくあ",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_39e7dd20ee",
+      "start_seconds": 4295,
+      "end_seconds": 4456,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "二息歩行",
+      "title_canonical": "二息歩行",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_0d547a2a67",
+      "start_seconds": 4563,
+      "end_seconds": 4753,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "モザイクロール",
+      "title_canonical": "モザイクロール",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_797f1e86ee",
+      "start_seconds": 4912,
+      "end_seconds": 5097,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヴァンパイア",
+      "title_canonical": "ヴァンパイア",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_4da01ec27c",
+      "start_seconds": 5651,
+      "end_seconds": 5849,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ほめのび",
+      "title_canonical": "ほめのび",
+      "original_artist": "白銀ノエル",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "安可",
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_33756ad818",
+      "start_seconds": 6118,
+      "end_seconds": 6308,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "RAINBOW",
+      "title_canonical": "RAINBOW",
+      "original_artist": "角巻わため",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "安可",
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_de031500d0",
+      "start_seconds": 6491,
+      "end_seconds": 6651,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シル・ヴ・プレジデント",
+      "title_canonical": "シル・ヴ・プレジデント",
+      "original_artist": "P丸様。",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "安可",
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_3fafcbbf7d",
+      "start_seconds": 6821,
+      "end_seconds": 7036,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "オドループ",
+      "title_canonical": "オドループ",
+      "original_artist": "フレデリック",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "安可",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 806,
+      "title_zh_tw": "開場乾杯與東北出差睡過頭雜談",
+      "summary_zh_tw": "分享東北出差移動疲勞導致睡過頭的經過，並舉杯乾杯暖場。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 5098,
+      "end_seconds": 5650,
+      "title_zh_tw": "安可呼喚與四首安可選曲討論",
+      "summary_zh_tw": "回應觀眾安可呼喚並與聊天室討論決定加唱四首安可曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 7037,
+      "end_seconds": 7641,
+      "title_zh_tw": "安可感想、二週年預告與截圖時間",
+      "summary_zh_tw": "分享安可演唱感想，預告 12 月 26 日兩週年紀念活動並進行截圖時間與道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b062",
+  "source_generated_at": "2026-12-14T08:20:00Z"
+}

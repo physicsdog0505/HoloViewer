@@ -1,0 +1,332 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "pfgyOvyp600",
+  "channel_id": "UCWQtYtq9EOB4-I5P-3fh8lA",
+  "channel_name": "Otonose Kanade",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【 縦型歌枠 】ゆるゆる～と歌います【音乃瀬奏】#hololiveDEV_IS #ReGLOSS",
+  "published_at": "2025-07-30T16:29:55Z",
+  "duration_seconds": 3570,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Otonose Kanade"
+  ],
+  "stream_summary_zh_tw": "音乃瀬奏在結束歌唱與舞蹈課程後舉辦的輕鬆直式歌枠，開場分享與轟はじめ（番長）一起去挑新舞鞋還買成同款情侶鞋、以及去歌唱課僅六分鐘就被老師要求回去再練一週的趣事。全場共演唱十首曲目，從《はいよろこんで》、《Loveit?》、《ブルーアンバー》唱到《III》、《Countach》、《BANZAI》、《LAKI MODE》等多首 hololive 與番長相關歌曲，並即興挑戰首次演唱的《G4L》，最後以《トンデモワンダーズ》和《Color Rise Harmony》收尾；曲間也分享了睡前喝救心與極度獵奇的噩夢故事。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 11,
+  "clip_count": 4,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_d9bf79d588",
+      "start_seconds": 455,
+      "end_seconds": 635,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "はいよろこんで",
+      "title_canonical": "はいよろこんで",
+      "original_artist": "こっちのけんと",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_6fc1f63018",
+      "start_seconds": 715,
+      "end_seconds": 880,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Loveit?",
+      "title_canonical": "Loveit?",
+      "original_artist": "biz×ZERA",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": "初次於歌枠演唱",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_f507f35145",
+      "start_seconds": 1005,
+      "end_seconds": 1222,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ブルーアンバー",
+      "title_canonical": "ブルーアンバー",
+      "original_artist": "back number",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_3fa3da377c",
+      "start_seconds": 1369,
+      "end_seconds": 1555,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "III",
+      "title_canonical": "III",
+      "original_artist": "宝鐘マリン & こぼ・かなえる",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_d133d62f06",
+      "start_seconds": 1700,
+      "end_seconds": 1932,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Countach",
+      "title_canonical": "Countach",
+      "original_artist": "轟はじめ",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_49ca3bc6af",
+      "start_seconds": 2000,
+      "end_seconds": 2194,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "BANZAI",
+      "title_canonical": "BANZAI",
+      "original_artist": "轟はじめ",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_21cc9f7c84",
+      "start_seconds": 2310,
+      "end_seconds": 2504,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "LAKI MODE",
+      "title_canonical": "LAKI MODE",
+      "original_artist": "ReGLOSS",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "c9iU6zk-Bxk",
+          "title": "ばんちょーとおそろっちを買ったお話【ホロライブ切り抜き/音乃瀬奏】",
+          "channel_name": "ばんきちゃ【ホロライブ 轟はじめ切り抜き】",
+          "published_at": null,
+          "duration_seconds": 256,
+          "source_start_seconds": 2310,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_c99ed5f6fd",
+      "start_seconds": 2579,
+      "end_seconds": 2755,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "G4L",
+      "title_canonical": "G4L",
+      "original_artist": "Giga",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": "即興首次挑戰演唱（+3 Key）",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_b5671cabd9",
+      "start_seconds": 3050,
+      "end_seconds": 3237,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "トンデモワンダーズ",
+      "title_canonical": "トンデモワンダーズ",
+      "original_artist": "sasakure.UK",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_ae4190597d",
+      "start_seconds": 3290,
+      "end_seconds": 3535,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Color Rise Harmony",
+      "title_canonical": "Color Rise Harmony",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 455,
+      "title_zh_tw": "開場近況、買同款舞鞋與歌唱課趣事",
+      "summary_zh_tw": "調整畫面與麥克風位置後正式開場，分享今天剛結束歌唱與舞蹈課已經筋疲力盡，並聊到前陣子因為原本的舞鞋摩擦力太大跳不了《ビビデバ》的滑步，只好在鞋底貼膠帶，最後找轟はじめ（番長）一起去挑新舞鞋，結果兩人還買了同款情侶鞋。接著提到今天在個人尊敬的歌唱老師那裡上課只花了六分鐘就被要求「回去再練一週」，最近也因為老師大力稱讚こっちのけんと的唱功而迷上《はいよろこんで》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 635,
+      "end_seconds": 715,
+      "title_zh_tw": "對こっちのけんと唱功的讚嘆與首唱預告",
+      "summary_zh_tw": "唱完《はいよろこんで》後形容こっちのけんと的歌聲就像「永遠對焦準確的照片」一樣穩定，自己最近也在練習把聲音送到對的位置；接著預告下一首是初次挑戰的歌曲，可能會有些小失誤。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 880,
+      "end_seconds": 1005,
+      "title_zh_tw": "預告後半場滿滿 hololive 曲目與《ブルーアンバー》",
+      "summary_zh_tw": "唱完《Loveit?》後驚呼這首歌比想像中還短，並透露今天準備了約五首 hololive 相關歌曲，後半場幾乎都會是這個路線；接著一度忘記下一首歌名，想起來後隨即開唱自己超喜歡的《ブルーアンバー》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1222,
+      "end_seconds": 1369,
+      "title_zh_tw": "祝賀寶鐘瑪琳生日與《III》音量測試",
+      "summary_zh_tw": "唱完《ブルーアンバー》後驚訝原曲音域比印象中低，隨後祝賀當天生日的寶鐘瑪琳（瑪琳媽媽）生日快樂，提到自己最近跳了《III》的舞蹈翻拍，也曾和瑪琳前輩一起錄過音；由於 Giga 的曲子音效很強，開唱前特地先反覆測試聲音大小。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1555,
+      "end_seconds": 1700,
+      "title_zh_tw": "Giga 曲風感想與轟はじめ《Countach》小故事",
+      "summary_zh_tw": "唱完《III》後笑說英文段落太難讓自己很緊張，但還是超愛 Giga 的音樂；接著因為前面聊到轟はじめ（番長），決定演唱她的《Countach》，並分享有次和番長一起看 MV 時，自己邊看邊跟著大唱讓番長害羞到直問是不是在開她玩笑的趣事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 1932,
+      "end_seconds": 2000,
+      "title_zh_tw": "《Countach》舞蹈心得與《BANZAI》接力",
+      "summary_zh_tw": "唱完後笑稱因為太常看番長的原創曲 MV，雖然沒特別在課堂學過，但在錄音室已經能跟上重點舞步讓番長也點頭認可；緊接著繼續點唱番長的另一首歌曲《BANZAI》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 2194,
+      "end_seconds": 2310,
+      "title_zh_tw": "記舞步與永遠記不住的走位（バミリ）",
+      "summary_zh_tw": "唱完《BANZAI》後接著選唱和番長與 ReGLOSS 相關、許久未唱的《LAKI MODE》，坦言雖然記舞步靠身體記憶沒問題，但舞台走位標記（バミリ）卻總是記不起來。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 2504,
+      "end_seconds": 2579,
+      "title_zh_tw": "發現時間還很充裕與即興點唱《G4L》",
+      "summary_zh_tw": "唱完《LAKI MODE》後發現時間比預期多出不少，決定趁機即興挑戰歌單裡原本沒練過、但因為超喜歡 Giga 而常聽的《G4L》，並將 Key 調整至 +3 後開唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 2755,
+      "end_seconds": 3050,
+      "title_zh_tw": "睡前飲用救心與驚悚噩夢分享",
+      "summary_zh_tw": "順利唱完《G4L》後開心地說自己竟然靠記憶把首次挑戰的歌直接唱完，一度想唱《ULTRA C》但因男聲部太低作罷。接著回應觀眾覺得自己今天異常冷靜，坦言最近睡眠品質不佳、頭腦與身體都很亢奮，今天還特地去藥妝店買了「救心」來喝才平靜下來；隨後分享早上六點驚醒的超級獵奇噩夢——夢見自己被綁架後身體與肌肉被剪刀分解，卻依然能同時從頭部視角與分離的肌肉感受到意識，最後決定唱首輕快的《トンデモワンダーズ》來驅散陰霾。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 3237,
+      "end_seconds": 3290,
+      "title_zh_tw": "宣布壓軸曲目《Color Rise Harmony》",
+      "summary_zh_tw": "唱完直呼這首歌又高又快簡直不是人類能唱的，並笑說猜測壓軸會唱自己原創曲的觀眾都猜錯了，今天想來點變化球，宣布以《Color Rise Harmony》作為最後一首歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 3535,
+      "end_seconds": 3570,
+      "title_zh_tw": "結尾道別",
+      "summary_zh_tw": "唱完後笑稱最後一段歌詞唱得亂七八糟，感謝大家的收看並提醒天氣炎熱要注意身體，以「おつのせ」向觀眾道別。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "-Rm00c1cPNg",
+      "title": "番長のオリ曲を本人の目の前で歌って照れっ照れにさせる奏ちゃん #shorts #ReGLOSS #轟はじめ #音乃瀬奏 #ホロライブ #切り抜き #vtuber #ホロ切り抜き",
+      "channel_name": "あてぃしの!【切り抜きちゃんねる】",
+      "published_at": null,
+      "duration_seconds": 59,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "AeZ7SqoqMOs",
+      "title": "노래... 진짜 잘 부른다고... [홀로라이브 | 오토노세 카나데]",
+      "channel_name": "클립애호가 Clip Devotee",
+      "published_at": null,
+      "duration_seconds": 415,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Md2th2BeuP8",
+      "title": "ばんちょーとお揃いの物を買った話&ばんちょーを照れさせた話をする奏ちゃん【ホロライブ切り抜き/音乃瀬奏/轟はじめ/ReGLOSS/DEV_IS】",
+      "channel_name": "DEV_ISちょきちょき",
+      "published_at": null,
+      "duration_seconds": 341,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w2-b013",
+  "source_generated_at": ""
+}

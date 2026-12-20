@@ -1,0 +1,216 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "TXpE_7NRICE",
+  "channel_id": "UCp6993wxpyDPHUpavwDFqgg",
+  "channel_name": "Tokino Sora",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【Singing】ボーカロイド曲歌いたい枠【＃ときのそら生放送】",
+  "published_at": "2021-02-05T13:06:41Z",
+  "duration_seconds": 3594,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Tokino Sora"
+  ],
+  "stream_summary_zh_tw": "時乃空（Tokino Sora）的 Vocaloid 專場歌回直播，約一小時內演唱了 8 首經典與熱門 Vocaloid 歌曲，包含首次挑戰演唱的《KING》以及《乙女解剖》、《ロストワンの号哭》等。",
+  "track_count": 8,
+  "playable_track_count": 8,
+  "talk_chapter_count": 2,
+  "clip_count": 3,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_6c01255c9d",
+      "start_seconds": 469,
+      "end_seconds": 687,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "乙女解剖",
+      "title_canonical": "乙女解剖",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_637e72c3eb",
+      "start_seconds": 838,
+      "end_seconds": 958,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "KING",
+      "title_canonical": "KING",
+      "original_artist": "Kanaria",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": "初次演唱",
+      "clips": [
+        {
+          "clip_video_id": "o7uBGY5Qkd4",
+          "title": "Recopilación de hololive cantando KING [23 voces] + karaoke | Hololive en español",
+          "channel_name": "holoducciones — hololive en español [RETIRADO]",
+          "published_at": null,
+          "duration_seconds": 3303,
+          "source_start_seconds": 838,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_12244b6d90",
+      "start_seconds": 1135,
+      "end_seconds": 1296,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "エイリアンエイリアン",
+      "title_canonical": "エイリアンエイリアン",
+      "original_artist": "ナユタン星人",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_2315e34563",
+      "start_seconds": 1533,
+      "end_seconds": 1714,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ベノム",
+      "title_canonical": "ベノム",
+      "original_artist": "かいりきベア",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_cc21324042",
+      "start_seconds": 1912,
+      "end_seconds": 2097,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "彗星ハネムーン",
+      "title_canonical": "彗星ハネムーン",
+      "original_artist": "ナユタン星人",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "Q7Hg43VXhKU",
+          "title": "【ときのそろ/星街すいせい】彗星ハネムーン【ホロライブ切り抜き】",
+          "channel_name": "Another One",
+          "published_at": null,
+          "duration_seconds": 212,
+          "source_start_seconds": 1912,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_2ee003a8ae",
+      "start_seconds": 2265,
+      "end_seconds": 2524,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "からくりピエロ",
+      "title_canonical": "からくりピエロ",
+      "original_artist": "40mP",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_3600808bea",
+      "start_seconds": 2773,
+      "end_seconds": 3004,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "戯言スピーカー",
+      "title_canonical": "戯言スピーカー",
+      "original_artist": "ねこぼーろ",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_106453ebf8",
+      "start_seconds": 3325,
+      "end_seconds": 3523,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ロストワンの号哭",
+      "title_canonical": "ロストワンの号哭",
+      "original_artist": "Neru",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 469,
+      "title_zh_tw": "開場問候與歌單主題介紹",
+      "summary_zh_tw": "時乃空開場打招呼，介紹本場為 Vocaloid 歌曲專場歌回。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3523,
+      "end_seconds": 3594,
+      "title_zh_tw": "結尾致謝",
+      "summary_zh_tw": "感謝觀眾收看並預告下一場直播。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "pJ8gCBsHixs",
+      "title": "Wakusei Loop / Tokino Sora (Cover)",
+      "channel_name": "ZoroZaki clip",
+      "published_at": null,
+      "duration_seconds": 202,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b090",
+  "source_generated_at": "2026-12-14T11:35:00Z"
+}

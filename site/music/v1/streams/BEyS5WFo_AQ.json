@@ -1,0 +1,307 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "BEyS5WFo_AQ",
+  "channel_id": "UC6eWCld0KwmyHFbAqK3V-Rw",
+  "channel_name": "Hakui Koyori",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【新髪型お披露目歌枠】イメージが結構変わる！？初めての #博衣こより新髪型 です♡【博衣こより/ホロライブ】",
+  "published_at": "2022-10-27T12:05:59Z",
+  "duration_seconds": 3588,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Hakui Koyori"
+  ],
+  "stream_summary_zh_tw": "本場為博衣小夜璃的正裝新髮型公開歌回，搭配和服造型演唱 5 首懷舊演歌、昭和流行與動畫歌曲，中段揭曉可愛的三股辮與齊瀏海新髮型細節，最後並預告 10 月 31 日將有重大發表。",
+  "track_count": 5,
+  "playable_track_count": 5,
+  "talk_chapter_count": 5,
+  "clip_count": 12,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_7ca830d88f",
+      "start_seconds": 402,
+      "end_seconds": 582,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "津軽海峡・冬景色",
+      "title_canonical": "津軽海峡・冬景色",
+      "original_artist": "石川さゆり",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_09e1faec1b",
+      "start_seconds": 827,
+      "end_seconds": 1020,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "丸の内サディスティック",
+      "title_canonical": "丸の内サディスティック",
+      "original_artist": "椎名林檎",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_9216843041",
+      "start_seconds": 1200,
+      "end_seconds": 1398,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "赤いスイートピー",
+      "title_canonical": "赤いスイートピー",
+      "original_artist": "松田聖子",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_4dc526b546",
+      "start_seconds": 1560,
+      "end_seconds": 1798,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "紅蓮華",
+      "title_canonical": "紅蓮華",
+      "original_artist": "LiSA",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_9bb5456042",
+      "start_seconds": 3028,
+      "end_seconds": 3181,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "檄!帝国華撃団",
+      "title_canonical": "檄!帝国華撃団",
+      "original_artist": "真宮寺さくら（横山智佐）＆帝国歌劇団",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 158,
+      "end_seconds": 401,
+      "title_zh_tw": "開場問候與正裝新髮型預告",
+      "summary_zh_tw": "向助手君打招呼，說明本次將配合和服正裝以唱歌方式揭曉新髮型。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 582,
+      "end_seconds": 826,
+      "title_zh_tw": "清酒道具展示與成員近況",
+      "summary_zh_tw": "展示可手持燒杯酒杯的配件，並澄清與同期生只是剛好撞期發表新髮型。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1020,
+      "end_seconds": 1199,
+      "title_zh_tw": "新髮型風格提示",
+      "summary_zh_tw": "形容本次新髮型偏可愛路線，決定以經典偶像歌曲呼應氛圍。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1798,
+      "end_seconds": 3027,
+      "title_zh_tw": "新髮型正式揭曉與差分展示",
+      "summary_zh_tw": "從足部一路往上揭曉三股辮雙馬尾與齊瀏海造型，並切換原本瀏海、連帽與病嬌表情讓觀眾截圖。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 3181,
+      "end_seconds": 3588,
+      "title_zh_tw": "電視節目與 10 月 31 日重大告知預告",
+      "summary_zh_tw": "宣傳深夜電視節目出演、隔日麻將配信、晚間恐怖遊戲連動，以及 10 月 31 日實現夢想的重大告知預告。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "0eV_HskbhgM",
+      "title": "Koyori is too cute even with her new hairstyle! [Eng sub/Hololive/Koyori]",
+      "channel_name": "Banzai【Hololive / Eng sub】",
+      "published_at": null,
+      "duration_seconds": 147,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "5ZxuYFp04bI",
+      "title": "新しい髪型によって、迫力が増したこよちゃん【博衣こより/ホロライブ切り抜き/新髪型お披露目】",
+      "channel_name": "【 Vtuber Clips 】んまった",
+      "published_at": null,
+      "duration_seconds": 124,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "7PwUTGqsopg",
+      "title": "박사님 아니야... 귀요미가 됐어...",
+      "channel_name": "호소이누 Hosoinu",
+      "published_at": null,
+      "duration_seconds": 97,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "CnYcLJwrUJQ",
+      "title": "髮型變成咩咩頭的郊狼太可愛了吧...但是卻多添增了一分臭小鬼感www【博衣こより】【Hololive/ホロライブ】【vtuber中文字幕】",
+      "channel_name": "Hololive大好き台湾勢",
+      "published_at": null,
+      "duration_seconds": 106,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "FB3r7nVmWFs",
+      "title": "幼くなった!こよ新髪型お披露目!!【#ホロライブ/#切り抜き/#short】博衣こより",
+      "channel_name": "ホロロ【ホロライブ切り抜きチャンネル】",
+      "published_at": null,
+      "duration_seconds": 27,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "PERf5UTUqT8",
+      "title": "【10/27】ホロライブの昨日の見所まとめてみました【夜空メル・常闇トワ・兎田ぺこら・博衣こより・桃鈴ねね・さくらみこ・雪花ラミィ・紫咲シオン・角巻わため・沙花叉クロヱホロライブ切り抜き】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 1515,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "S7rSWtGaDHM",
+      "title": "【Hololive】Koyori的新髮型原來是營運給的禮物 只是這個禮物竟然晚了7個月w【博衣小夜璃 / 博衣こより】【ホロライブ切り抜き】",
+      "channel_name": "賈納修爾的曾邦邦狗園",
+      "published_at": null,
+      "duration_seconds": 180,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "g3IJl5v6Udw",
+      "title": "【新髪型お披露】博衣こよりのことが好きになる動画【ホロライブ 博衣こより 切り抜き】#shorts",
+      "channel_name": "セーブのつづき",
+      "published_at": null,
+      "duration_seconds": 55,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "jZvdYmZ9qZE",
+      "title": "Koyori的新髮型展示,被罵噁心又被踩真是太棒了【hololive】【博衣こより/Hakui Koyori】【VTuber中文字幕】",
+      "channel_name": "偶像撿到槍【じぇんだうちゃん】翻訳切り抜き",
+      "published_at": null,
+      "duration_seconds": 191,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "k2ootcYl14Q",
+      "title": "【ホロライブ切り抜き/博衣こより】男性必見?「どっちが可愛い?」の超難問に、100点満点の模範解答をする助手くん現る【新髪型お披露目歌枠】",
+      "channel_name": "見たことないホロライブ切り抜き【あすまる】",
+      "published_at": null,
+      "duration_seconds": 260,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "n7U96EVXAoY",
+      "title": "【新髪型お披露目】実はもう1タイプ髪型を用意していたこより【博衣こより/ホロライブ切り抜き】",
+      "channel_name": "博衣こより全力切り抜き【博衣こより切り抜き】",
+      "published_at": null,
+      "duration_seconds": 303,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "pBBMnKofjZw",
+      "title": "Koyori reveals her new hairstyle (Adorable blunt bangs) [Hololive/Eng sub]",
+      "channel_name": "Sushi Clips",
+      "published_at": null,
+      "duration_seconds": 54,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b036",
+  "source_generated_at": "2026-12-14T06:05:00Z"
+}

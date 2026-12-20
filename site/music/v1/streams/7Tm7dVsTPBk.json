@@ -1,0 +1,456 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "7Tm7dVsTPBk",
+  "channel_id": "UCdn5BQ06XqgXoAxIhbqw5Rg",
+  "channel_name": "Shirakami Fubuki",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【#冥ハロ2025】白上フブキ生誕３DLIVE「冥界Halloween Night!」【白上フブキ/ホロライブ】",
+  "published_at": "2025-10-05T13:10:15Z",
+  "duration_seconds": 3828,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "description",
+  "participants": [
+    "Shirakami Fubuki",
+    "Omaru Polka",
+    "Sakura Miko",
+    "Amane Kanata",
+    "Ookami Mio",
+    "Nekomata Okayu",
+    "Takane Lui",
+    "Fuwawa Abyssgard",
+    "Mococo Abyssgard"
+  ],
+  "stream_summary_zh_tw": "本場為白上吹雪 2025 年生誕紀念 3D LIVE「冥界Halloween Night!」，以 FBKINGDOM 王國圖書館的司書朗讀神秘故事為主軸，串聯王國地下冥界萬聖節派對的奇幻劇情與 13 首歌曲演出。上半場由白上吹雪獨唱與尾丸波爾卡、櫻巫女、天音彼方、大神澪輪番合唱；下半場踏入冥界後，邀請貓又小粥、鷹嶺露依與 FUWAMOCO 共同獻唱，尾聲介紹生誕紀念周邊並首度公開原創主題曲〈冥界Halloween Night!〉。",
+  "track_count": 13,
+  "playable_track_count": 13,
+  "talk_chapter_count": 12,
+  "clip_count": 8,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_9832b85bc3",
+      "start_seconds": 210,
+      "end_seconds": 355,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "金木犀/水野あつ",
+      "title_canonical": "金木犀",
+      "original_artist": "水野あつ",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_aa17565bb8",
+      "start_seconds": 358,
+      "end_seconds": 462,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "星空へと続く坂道/ Sound Horizon",
+      "title_canonical": "星空へと続く坂道",
+      "original_artist": "Sound Horizon",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_1be50ecfa5",
+      "start_seconds": 480,
+      "end_seconds": 750,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "異世界協奏曲/ 清野研太朗",
+      "title_canonical": "異世界協奏曲",
+      "original_artist": "清野研太朗",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_4647e8f2fd",
+      "start_seconds": 806,
+      "end_seconds": 1044,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "CIRCUS PANIC!!!/サツキ",
+      "title_canonical": "CIRCUS PANIC!!!",
+      "original_artist": "サツキ",
+      "singers": [
+        "Shirakami Fubuki",
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_0463cd8c54",
+      "start_seconds": 1082,
+      "end_seconds": 1290,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハッピーエンドプリンセス/上坂すみれ",
+      "title_canonical": "ハッピーエンドプリンセス",
+      "original_artist": "上坂すみれ",
+      "singers": [
+        "Shirakami Fubuki",
+        "Sakura Miko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_fdbbac0d10",
+      "start_seconds": 1328,
+      "end_seconds": 1594,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "名探偵連続殺人事件/てにをは",
+      "title_canonical": "名探偵連続殺人事件",
+      "original_artist": "てにをは",
+      "singers": [
+        "Shirakami Fubuki",
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_39e01a1514",
+      "start_seconds": 1630,
+      "end_seconds": 1790,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "心をかし /ぼっちぼろまる",
+      "title_canonical": "心をかし",
+      "original_artist": "ぼっちぼろまる",
+      "singers": [
+        "Shirakami Fubuki",
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_58635db992",
+      "start_seconds": 1812,
+      "end_seconds": 2168,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "林檎売りの泡沫少女/yukkedoluce",
+      "title_canonical": "林檎売りの泡沫少女",
+      "original_artist": "yukkedoluce",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_f957702f06",
+      "start_seconds": 2230,
+      "end_seconds": 2458,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "蒼炎/哀乃",
+      "title_canonical": "蒼炎",
+      "original_artist": "哀乃",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_0eb45f65ab",
+      "start_seconds": 2492,
+      "end_seconds": 2710,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アメイジングハッピーハロウィン/syudou",
+      "title_canonical": "アメイジングハッピーハロウィンナイト",
+      "original_artist": "syudou",
+      "singers": [
+        "Shirakami Fubuki",
+        "Nekomata Okayu",
+        "Takane Lui"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_4d8941985e",
+      "start_seconds": 2728,
+      "end_seconds": 2938,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "狂笑トリックスターズ/OSTER project",
+      "title_canonical": "狂笑トリックスターズ",
+      "original_artist": "OSTER project",
+      "singers": [
+        "Shirakami Fubuki",
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_b4b2235405",
+      "start_seconds": 2970,
+      "end_seconds": 3201,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ネクロの花嫁/奏音69",
+      "title_canonical": "ネクロの花嫁",
+      "original_artist": "奏音69",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_ebcd8aae91",
+      "start_seconds": 3351,
+      "end_seconds": 3596,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "冥界Halloween Night!/オリジナル楽曲",
+      "title_canonical": "冥界Halloween Night!",
+      "original_artist": "白上フブキ",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "KAAuSzT0KAY",
+          "title": "白上吹雪再次在生日LIVE上化身院長!這首歌裡的院長因為某件事而墮入深淵了?!【hololive中文字幕精華】",
+          "channel_name": "えりっくEric",
+          "published_at": null,
+          "duration_seconds": 250,
+          "source_start_seconds": 3351,
+          "attach_type": "track",
+          "track_index": 13,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "YYWim9fi6_0",
+          "title": "冥界Halloween Night! 小劇場全熟【ホロライブ中文】【白上フブキ】",
+          "channel_name": "ヒトリアル",
+          "published_at": null,
+          "duration_seconds": 440,
+          "source_start_seconds": 3351,
+          "attach_type": "track",
+          "track_index": 13,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "hs2c1JHiMQc",
+          "title": "蒼炎 - 哀乃【白上フブキ】【歌詞中文翻譯】",
+          "channel_name": "Fir3k0",
+          "published_at": null,
+          "duration_seconds": 230,
+          "source_start_seconds": 3351,
+          "attach_type": "track",
+          "track_index": 13,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 209,
+      "title_zh_tw": "開演前待機與開場物語序章",
+      "summary_zh_tw": "待機畫面結束後以小說《FBKINGDOM STORY》EP1 冒頭節錄揭開序幕，帶領觀眾進入王國的記憶。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 754,
+      "end_seconds": 802,
+      "title_zh_tw": "司書朗讀：馬戲團與見習團長的故事",
+      "summary_zh_tw": "圖書館司書翻開神秘書本，講述馬戲團造訪王國與見習團長尾丸波爾卡登台前的故事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1048,
+      "end_seconds": 1078,
+      "title_zh_tw": "司書朗讀：花之國的公主殿下",
+      "summary_zh_tw": "司書分享花之國公主櫻巫女造訪王國時溫柔又可靠的軼事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1294,
+      "end_seconds": 1324,
+      "title_zh_tw": "司書與名偵探的推理短劇",
+      "summary_zh_tw": "司書與名偵探天音彼方演繹王國人氣推理小說橋段，引出下一首演出。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1598,
+      "end_seconds": 1626,
+      "title_zh_tw": "司書朗讀：兩位青梅竹馬的約定",
+      "summary_zh_tw": "講述自幼約定要一直一起歡笑的兩位好友白上吹雪與大神澪之間深厚的羈絆。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 1794,
+      "end_seconds": 1808,
+      "title_zh_tw": "司書朗讀：被施予死亡詛咒的少女",
+      "summary_zh_tw": "簡短介紹遙遠未知世界中背負死亡詛咒的少女物語。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 2172,
+      "end_seconds": 2226,
+      "title_zh_tw": "司書引路：前往地下冥界萬聖派對",
+      "summary_zh_tw": "司書結束今日的說書，帶領觀眾前往王國地下的冥界萬聖節派對，並提醒別過度傾聽亡者思念。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 2464,
+      "end_seconds": 2488,
+      "title_zh_tw": "冥界住民的誘惑",
+      "summary_zh_tw": "在前往派對會場途中，貓又小粥與鷹嶺露依現身並以冥界舒適的氛圍引誘主角。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 2714,
+      "end_seconds": 2724,
+      "title_zh_tw": "不給糖就搗蛋！雙子登場",
+      "summary_zh_tw": "FUWAMOCO 帶著「不給糖就搗蛋」的台詞登場，緊接進入三人合唱曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 2942,
+      "end_seconds": 2966,
+      "title_zh_tw": "司書旁白：醫生與不歸思念的執念",
+      "summary_zh_tw": "司書提醒勿對冥界漂浮的執念深入過頭，並帶出某位醫生與愛人之間禁忌之戀的故事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 3203,
+      "end_seconds": 3350,
+      "title_zh_tw": "2025 生誕紀念周邊與新曲預告",
+      "summary_zh_tw": "司書介紹四款生誕紀念周邊與全套特典，並預告壓軸原創曲〈冥界Halloween Night!〉將於翌日凌晨數位發行。",
+      "clips": []
+    },
+    {
+      "chapter_index": 12,
+      "start_seconds": 3600,
+      "end_seconds": 3828,
+      "title_zh_tw": "派對謝幕、工作人員名單與 Blu-ray 告知",
+      "summary_zh_tw": "司書向觀眾道別並播放出演與製作人員名單，最後公開首場個人演唱會「FBKINGDOM “ANTHEM”」Blu-ray 發售決定消息及手寫感謝圖卡。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "6AC_AFrQDXY",
+      "title": "ネクロの花嫁 - 奏音69【白上フブキ】【歌詞中文翻譯】",
+      "channel_name": "Fir3k0",
+      "published_at": null,
+      "duration_seconds": 231,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "UVrMS_d9tvY",
+      "title": "金木犀 - 水野あつ【白上フブキ】【歌詞中文翻譯】",
+      "channel_name": "Fir3k0",
+      "published_at": null,
+      "duration_seconds": 136,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "YgFTZbzMh5Y",
+      "title": "選擇心をかし的原因以及故事補足與解說【ホロライブ中文 】【白上フブキ】",
+      "channel_name": "ヒトリアル",
+      "published_at": null,
+      "duration_seconds": 221,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ZfX2LM-mYKc",
+      "title": "ぼっちぼろまる - 心をかし/白上フブキx大神ミオ【ホロライブ中文 】【白上フブキ/大神ミオ】",
+      "channel_name": "ヒトリアル",
+      "published_at": null,
+      "duration_seconds": 192,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ig5-6D5Tqf4",
+      "title": "林檎売りの泡沫少女 - yukkedoluce【白上フブキ】【歌詞中文翻譯】",
+      "channel_name": "Fir3k0",
+      "published_at": null,
+      "duration_seconds": 359,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w2-b008",
+  "source_generated_at": "2026-12-13T22:53:24Z"
+}

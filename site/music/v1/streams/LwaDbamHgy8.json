@@ -1,0 +1,178 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "LwaDbamHgy8",
+  "channel_id": "UCW5uhrG1eCBYditmhL0Ykjw",
+  "channel_name": "Elizabeth Rose Bloodflame",
+  "group": "EN",
+  "member_status": "active",
+  "title": "【 #ホロナツ歌枠リレー 】holonatsu Karaoke Relay! Olé! ~ 💄",
+  "published_at": "2025-07-25T11:23:26Z",
+  "duration_seconds": 1231,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Elizabeth Rose Bloodflame"
+  ],
+  "stream_summary_zh_tw": "本場為 Elizabeth Rose Bloodflame 參與的夏日歌回接力直播，以熱力十足的〈Matsuken Samba II〉英文版開場並展示夏日泳裝造型，中段翻唱 Takanashi Kiara 的〈Sleeptalking〉，最後獻唱 hololive English 團體曲〈All for One〉並感性落淚，於預告 Justice 3D 披露活動後交棒給下一位成員音乃瀬奏。",
+  "track_count": 3,
+  "playable_track_count": 3,
+  "talk_chapter_count": 4,
+  "clip_count": 5,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_44ec08cee1",
+      "start_seconds": 31,
+      "end_seconds": 299,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Matsuken Samba II (English ver.)",
+      "title_canonical": "マツケンサンバⅡ",
+      "original_artist": "松平健",
+      "singers": [
+        "Elizabeth Rose Bloodflame"
+      ],
+      "version_note": "English ver.（歌詞中將歌名改唱為 Holonatsu Samba）",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_351e4a281a",
+      "start_seconds": 540,
+      "end_seconds": 755,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Sleeptalking",
+      "title_canonical": "Sleeptalking",
+      "original_artist": "Takanashi Kiara",
+      "singers": [
+        "Elizabeth Rose Bloodflame"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "Yj8jKenoXHI",
+          "title": "Elizabeth Rose singing 「Sleep Talking - Takanashi Kiara holonastu ver」karaoke中字翻譯💄  [ERB中文精華]",
+          "channel_name": "影子貓精華剪輯",
+          "published_at": null,
+          "duration_seconds": 212,
+          "source_start_seconds": 540,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_b219ae9df7",
+      "start_seconds": 901,
+      "end_seconds": 1122,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "All for One",
+      "title_canonical": "All for One",
+      "original_artist": "hololive English",
+      "singers": [
+        "Elizabeth Rose Bloodflame"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "6iqA6P3kuMs",
+          "title": "一個人把All for one整首唱完的女王🔥🔥🔥🔥🔥 【ERB歌曲翻譯】 #elizabeth  #hololive中文  #holoen #holojustice #hololive中文翻譯",
+          "channel_name": "Sour",
+          "published_at": null,
+          "duration_seconds": 254,
+          "source_start_seconds": 901,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "ZL5ZxtFLl8M",
+          "title": "Elizabeth Rose singing 「All for one / hololive english holonastu ver」karaoke中字翻譯💄  [ERB中文精華]",
+          "channel_name": "影子貓精華剪輯",
+          "published_at": null,
+          "duration_seconds": 218,
+          "source_start_seconds": 901,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 30,
+      "title_zh_tw": "開場暖身與準備開唱",
+      "summary_zh_tw": "簡短暖場並宣布夏日歌回接力正式開始，隨即進入開場曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 300,
+      "end_seconds": 539,
+      "title_zh_tw": "夏日泳裝造型分享與下首選曲介紹",
+      "summary_zh_tw": "開心展示夏日泳裝造型並介紹「holonatsu Paradise」系列企劃與餐點道具，隨後推薦 Takanashi Kiara 的〈Sleeptalking〉並調整音效準備演唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 756,
+      "end_seconds": 900,
+      "title_zh_tw": "曲後感言與〈All for One〉介紹",
+      "summary_zh_tw": "大讚〈Sleeptalking〉充滿夏日氣息，接著說明為了不讓最後一首歌因交棒時間中斷而決定先唱，並介紹即將在紐約演唱會登場的團體曲〈All for One〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1123,
+      "end_seconds": 1230,
+      "title_zh_tw": "感性落淚與 3D 披露預告及交棒",
+      "summary_zh_tw": "唱完〈All for One〉後感動到眼眶泛淚並笑稱只是過敏，最後預告八月的 Justice 3D 披露直播，並熱情將觀眾交棒給下一棒音乃瀬奏。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "fuFN9mnmYc8",
+      "title": "【Hololive En】 Elizabeth Rose singing 「《マツケンサンバⅡ》- 松平健」karaoke中字翻譯💄  [Elizabeth Rose Bloodflame中文精華]",
+      "channel_name": "影子貓精華剪輯",
+      "published_at": null,
+      "duration_seconds": 292,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "wQEiYDrGEwE",
+      "title": "𝗧𝗶𝗺𝗲 𝗳𝗹𝗶𝗲𝘀 𝘀𝗼 𝗾𝘂𝗶𝗰𝗸𝗹𝘆, 𝗮𝗻𝗱 𝗯𝗲𝗳𝗼𝗿𝗲 𝘄𝗲 𝗸𝗻𝗼𝘄 𝗶𝘁 𝗝𝘂𝘀𝘁𝗶𝗰𝗲 𝘄𝗶𝗹𝗹 𝗯𝗲 𝗺𝗮𝗸𝗶𝗻𝗴 𝗵𝗲𝗿 𝟯𝗗 𝗱𝗲𝗯𝘂𝘁",
+      "channel_name": "Holy Mizu",
+      "published_at": null,
+      "duration_seconds": 84,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w2-b015",
+  "source_generated_at": "2026-12-14T00:35:05Z"
+}

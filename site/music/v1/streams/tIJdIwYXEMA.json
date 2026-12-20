@@ -1,0 +1,334 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "tIJdIwYXEMA",
+  "channel_id": "UCt9H_RpQzhxzlyBxFqrdHqA",
+  "channel_name": "Fuwawa Abyssgard / Mococo Abyssgard",
+  "group": "EN",
+  "member_status": "active",
+  "title": "【FUWAMOCO ROCK N' RAWR PARTY】dempagumi.inc dream never ends ♪ #FWMCbeats 【でんぱ組.inc曲縛り】",
+  "published_at": "2024-11-24T07:02:01Z",
+  "duration_seconds": 16481,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "partial_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "FUWAMOCO"
+  ],
+  "stream_summary_zh_tw": "FUWAMOCO 的電波組.inc（でんぱ組.inc）曲目限定歌回，全長超過 4 小時，深情演唱了〈W.W.D〉、〈冬へと走りだすお!〉、〈でんでんぱっしょん〉、〈W.W.D II〉、〈くちづけキボンヌ〉、〈ORANGE RIUM〉與〈Future Diver〉等 18 首曲目（含安可）。",
+  "track_count": 18,
+  "playable_track_count": 18,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_8751251cec",
+      "start_seconds": 1020,
+      "end_seconds": 1280,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "不明 (未確認)",
+      "title_canonical": "不明 (未確認)",
+      "original_artist": "でんぱ組.inc",
+      "singers": [
+        "FUWAMOCO"
+      ],
+      "version_note": "字幕片段含「K...」，曲名待確認",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_8751251cec",
+      "start_seconds": 1587,
+      "end_seconds": 1830,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "不明 (未確認)",
+      "title_canonical": "不明 (未確認)",
+      "original_artist": "でんぱ組.inc",
+      "singers": [
+        "FUWAMOCO"
+      ],
+      "version_note": "MC 提及東京鐵塔與晴空塔編舞，曲名待確認",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_8751251cec",
+      "start_seconds": 2156,
+      "end_seconds": 2448,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "不明 (未確認)",
+      "title_canonical": "不明 (未確認)",
+      "original_artist": "でんぱ組.inc",
+      "singers": [
+        "FUWAMOCO"
+      ],
+      "version_note": "曲名待確認",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_8751251cec",
+      "start_seconds": 2795,
+      "end_seconds": 2995,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "不明 (未確認)",
+      "title_canonical": "不明 (未確認)",
+      "original_artist": "でんぱ組.inc",
+      "singers": [
+        "FUWAMOCO"
+      ],
+      "version_note": "翻唱曲，曲名待確認",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_77d7c93f22",
+      "start_seconds": 3408,
+      "end_seconds": 3604,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "W.W.D",
+      "title_canonical": "W.W.D",
+      "original_artist": "でんぱ組.inc",
+      "singers": [
+        "FUWAMOCO"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_7cc91c3c3c",
+      "start_seconds": 3910,
+      "end_seconds": 4163,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "冬へと走りだすお!",
+      "title_canonical": "冬へと走りだすお!",
+      "original_artist": "でんぱ組.inc",
+      "singers": [
+        "FUWAMOCO"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_b585db0047",
+      "start_seconds": 4464,
+      "end_seconds": 4687,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "でんでんぱっしょん",
+      "title_canonical": "でんでんぱっしょん",
+      "original_artist": "でんぱ組.inc",
+      "singers": [
+        "FUWAMOCO"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_8751251cec",
+      "start_seconds": 4823,
+      "end_seconds": 5053,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "不明 (未確認)",
+      "title_canonical": "不明 (未確認)",
+      "original_artist": "でんぱ組.inc",
+      "singers": [
+        "FUWAMOCO"
+      ],
+      "version_note": "曲名待確認",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_8751251cec",
+      "start_seconds": 5482,
+      "end_seconds": 5692,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "不明 (未確認)",
+      "title_canonical": "不明 (未確認)",
+      "original_artist": "でんぱ組.inc",
+      "singers": [
+        "FUWAMOCO"
+      ],
+      "version_note": "成員 Solo 曲，曲名待確認",
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_8751251cec",
+      "start_seconds": 5872,
+      "end_seconds": 6101,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "不明 (未確認)",
+      "title_canonical": "不明 (未確認)",
+      "original_artist": "でんぱ組.inc",
+      "singers": [
+        "FUWAMOCO"
+      ],
+      "version_note": "長標題歌曲，曲名待確認",
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_c9b6f519e2",
+      "start_seconds": 6321,
+      "end_seconds": 6700,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "W.W.D II",
+      "title_canonical": "W.W.D II",
+      "original_artist": "でんぱ組.inc",
+      "singers": [
+        "FUWAMOCO"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_44868f12d0",
+      "start_seconds": 6891,
+      "end_seconds": 7160,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ニューロマンティック",
+      "title_canonical": "ニューロマンティック",
+      "original_artist": "最上もが (でんぱ組.inc)",
+      "singers": [
+        "FUWAMOCO"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_fc6574330b",
+      "start_seconds": 7340,
+      "end_seconds": 7539,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "魔法少女☆未満",
+      "title_canonical": "魔法少女☆未満",
+      "original_artist": "古川未鈴 (でんぱ組.inc)",
+      "singers": [
+        "FUWAMOCO"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_d1d5614fd7",
+      "start_seconds": 7790,
+      "end_seconds": 8078,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "くちづけキボンヌ",
+      "title_canonical": "くちづけキボンヌ",
+      "original_artist": "でんぱ組.inc",
+      "singers": [
+        "FUWAMOCO"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_c1ff87f354",
+      "start_seconds": 8299,
+      "end_seconds": 8552,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ORANGE RIUM",
+      "title_canonical": "ORANGE RIUM",
+      "original_artist": "でんぱ組.inc",
+      "singers": [
+        "FUWAMOCO"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_357d512492",
+      "start_seconds": 8748,
+      "end_seconds": 9046,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Future Diver",
+      "title_canonical": "Future Diver",
+      "original_artist": "でんぱ組.inc",
+      "singers": [
+        "FUWAMOCO"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_8751251cec",
+      "start_seconds": 9228,
+      "end_seconds": 9437,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "不明 (未確認)",
+      "title_canonical": "不明 (未確認)",
+      "original_artist": "でんぱ組.inc",
+      "singers": [
+        "FUWAMOCO"
+      ],
+      "version_note": "本篇最終曲，曲名待確認",
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_77d7c93f22",
+      "start_seconds": 9610,
+      "end_seconds": 9963,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "W.W.D",
+      "title_canonical": "W.W.D",
+      "original_artist": "でんぱ組.inc",
+      "singers": [
+        "FUWAMOCO"
+      ],
+      "version_note": "安可曲",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 1020,
+      "title_zh_tw": "開場問候與電波組.inc 回憶分享",
+      "summary_zh_tw": "介紹本次電波組.inc 曲目限定歌回的緣由與心情。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 9963,
+      "end_seconds": 16481,
+      "title_zh_tw": "歌回結束後的長篇雜談",
+      "summary_zh_tw": "安可結束後與觀眾進行長時間聊天互動。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w3-b008",
+  "source_generated_at": "2026-12-14T03:55:00Z"
+}

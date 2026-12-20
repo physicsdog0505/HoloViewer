@@ -1,0 +1,196 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "YLdvLWmUPnM",
+  "channel_id": "UC1uv2Oq6kNxgATlCiez59hw",
+  "channel_name": "Tokoyami Towa",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠 / Singing Stream】8月最初の告知ありカラオケ！！！【常闇トワ/ホロライブ】",
+  "published_at": "2024-08-01T14:02:59Z",
+  "duration_seconds": 3509,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "常闇トワ"
+  ],
+  "stream_summary_zh_tw": "常闇永遠於 8 月初舉辦的附帶告知歌回，共演唱 5 首 J-POP 與動畫歌曲。",
+  "track_count": 5,
+  "playable_track_count": 5,
+  "talk_chapter_count": 2,
+  "clip_count": 5,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_20e2fe7f10",
+      "start_seconds": 513,
+      "end_seconds": 729,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ブルーバード",
+      "title_canonical": "ブルーバード",
+      "original_artist": "いきものがかり",
+      "singers": [
+        "常闇トワ"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "gOxQnm1MQq8",
+          "title": "【歌詞付き】ブルーバード(Blue Bird)・いきものがかり(ikimonogakari)【常闇トワ/歌枠(2024/8/1)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 213,
+          "source_start_seconds": 513,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_211c5eb971",
+      "start_seconds": 840,
+      "end_seconds": 1222,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Precious",
+      "title_canonical": "Precious",
+      "original_artist": "伊藤由奈",
+      "singers": [
+        "常闇トワ"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "CfPnqNDpE0I",
+          "title": "【歌詞付き】Precious・伊藤由奈(Ito Yuna)【常闇トワ/歌枠(2024/8/1)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 357,
+          "source_start_seconds": 840,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_1dc85b7fb5",
+      "start_seconds": 1441,
+      "end_seconds": 1660,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ノーダウト",
+      "title_canonical": "ノーダウト",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "常闇トワ"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "fk3KjRbAu9Y",
+          "title": "【歌詞付き】ノーダウト(Nodoubt)・Official髭男dism(OfficialHIGEDANdism)【常闇トワ/歌枠(2024/8/1)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 198,
+          "source_start_seconds": 1441,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_709f2cdbd4",
+      "start_seconds": 1991,
+      "end_seconds": 2237,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "プラチナ",
+      "title_canonical": "プラチナ",
+      "original_artist": "坂本真綾",
+      "singers": [
+        "常闇トワ"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "0C52a_LhXrk",
+          "title": "【Romaji lyrics】プラチナ(platinum)・坂本真綾(Sakamoto Maaya)【TokoyamiTowa/stream(2024/8/1)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 255,
+          "source_start_seconds": 1991,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_25c6c49a8c",
+      "start_seconds": 2713,
+      "end_seconds": 2963,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ドライフラワー",
+      "title_canonical": "ドライフラワー",
+      "original_artist": "優里",
+      "singers": [
+        "常闇トワ"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "ol0nh2BTeuE",
+          "title": "【歌詞付き】ドライフラワー(Dried flower)・優里(yuuri)【常闇トワ/歌枠(2024/8/1)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 280,
+          "source_start_seconds": 2713,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 513,
+      "title_zh_tw": "",
+      "summary_zh_tw": "",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 2963,
+      "end_seconds": 3509,
+      "title_zh_tw": "",
+      "summary_zh_tw": "",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w3-b013",
+  "source_generated_at": "2026-12-14T04:35:00Z"
+}

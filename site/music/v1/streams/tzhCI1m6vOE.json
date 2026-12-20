@@ -1,0 +1,365 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "tzhCI1m6vOE",
+  "channel_id": "UC1opHUrw8rvnsadT-iGp7Cg",
+  "channel_name": "Minato Aqua",
+  "group": "JP",
+  "member_status": "graduated",
+  "title": "【歌枠】Singing  |  癒しのおうた！！！！！【湊あくあ/ホロライブ】",
+  "published_at": "2020-11-08T15:11:41Z",
+  "duration_seconds": 3734,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "湊あくあ"
+  ],
+  "stream_summary_zh_tw": "湊あくあ約一小時的療癒系歌枠，精選九首抒情與人氣曲目，包含《気まぐれロマンティック》、《言って。》、《アイネクライネ》、《カタオモイ》、《点描の唄》（單人演唱版）及安可曲《愛をこめて花束を》。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 2,
+  "clip_count": 13,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_ab5df6e50f",
+      "start_seconds": 247,
+      "end_seconds": 478,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "気まぐれロマンティック",
+      "title_canonical": "気まぐれロマンティック",
+      "original_artist": "いきものがかり",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_6f52deb7f7",
+      "start_seconds": 669,
+      "end_seconds": 893,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "言って。",
+      "title_canonical": "言って。",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "9FOahpMMKS8",
+          "title": "【Hololive/湊阿庫婭】言って --ヨルシカ【歌枠/中日字幕】",
+          "channel_name": "Hololive台灣應援烤肉屋",
+          "published_at": null,
+          "duration_seconds": 244,
+          "source_start_seconds": 669,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_a969969e10",
+      "start_seconds": 1041,
+      "end_seconds": 1277,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シュガーソングとビターステップ",
+      "title_canonical": "シュガーソングとビターステップ",
+      "original_artist": "UNISON SQUARE GARDEN",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_4dc526b546",
+      "start_seconds": 1362,
+      "end_seconds": 1601,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "紅蓮華",
+      "title_canonical": "紅蓮華",
+      "original_artist": "LiSA",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_68269379c2",
+      "start_seconds": 1769,
+      "end_seconds": 2058,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アイネクライネ",
+      "title_canonical": "アイネクライネ",
+      "original_artist": "米津玄師",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "sJyaxsUBDdg",
+          "title": "【ホロライブ リレー合唱】『アイネクライネ』【湊あくあ/猫又おかゆ/紫咲シオン/大神ミオ/桃鈴ねね/ホロライブ 歌ってみた】",
+          "channel_name": "ホロライブ切り抜きSAI【Vtuber切り抜き】",
+          "published_at": null,
+          "duration_seconds": 291,
+          "source_start_seconds": 1769,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "uxrwQt8H6yI",
+          "title": "【Hololive/湊阿庫婭】米津玄師 -アイネクライネ【歌枠/中日字幕】",
+          "channel_name": "Hololive台灣應援烤肉屋",
+          "published_at": null,
+          "duration_seconds": 291,
+          "source_start_seconds": 1769,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_f978a508a1",
+      "start_seconds": 2190,
+      "end_seconds": 2451,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "炎",
+      "title_canonical": "炎",
+      "original_artist": "LiSA",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "AZWidMC7V9E",
+          "title": "Minato Aqua Sing ! Homura 【Hololive】",
+          "channel_name": "Hololive Posting",
+          "published_at": null,
+          "duration_seconds": 272,
+          "source_start_seconds": 2190,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_8a5e43cc63",
+      "start_seconds": 2593,
+      "end_seconds": 2805,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "カタオモイ",
+      "title_canonical": "カタオモイ",
+      "original_artist": "Aimer",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_9d9656e6f0",
+      "start_seconds": 3018,
+      "end_seconds": 3288,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "点描の唄",
+      "title_canonical": "点描の唄",
+      "original_artist": "Mrs. GREEN APPLE feat. 井上苑子",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": "單人演唱版本",
+      "clips": [
+        {
+          "clip_video_id": "5IHHz0Z1-fM",
+          "title": "【湊あくあ】點描之歌/点描の唄【歌枠/中文字幕】",
+          "channel_name": "Claudia Li [Holo翻譯站]",
+          "published_at": null,
+          "duration_seconds": 308,
+          "source_start_seconds": 3018,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_fd445bbcae",
+      "start_seconds": 3414,
+      "end_seconds": 3674,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "愛をこめて花束を",
+      "title_canonical": "愛をこめて花束を",
+      "original_artist": "Superfly",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": "安可曲",
+      "clips": [
+        {
+          "clip_video_id": "5BFdLGxjZ0c",
+          "title": "【湊あくあ/ホロライブ】歌回的神之結尾!!愛をこめて花束を/獻上愛的花束【歌枠】",
+          "channel_name": "結城家的NEKO貓",
+          "published_at": null,
+          "duration_seconds": 292,
+          "source_start_seconds": 3414,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "KvkZv0GmRHg",
+          "title": "【湊あくあ】獻上愛的花束/愛をこめて花束を【歌枠/中文字幕】",
+          "channel_name": "Claudia Li [Holo翻譯站]",
+          "published_at": null,
+          "duration_seconds": 298,
+          "source_start_seconds": 3414,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 247,
+      "title_zh_tw": "開場問候與療癒歌回介紹",
+      "summary_zh_tw": "湊あくあ與觀眾打招呼，希望透過輕柔療癒的歌聲陪伴大家。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3674,
+      "end_seconds": 3734,
+      "title_zh_tw": "安可後道別",
+      "summary_zh_tw": "演唱完《愛をこめて花束を》後感謝觀眾收聽並簡短道別。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "AzqOm__JrrU",
+      "title": "【湊あくあ】療癒歌回/全曲試聽(2020/11/08付)",
+      "channel_name": "被關在微波爐裡的karami",
+      "published_at": null,
+      "duration_seconds": 291,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "CAxTM0FYqds",
+      "title": "【翻唱】炎 - LiSA 鬼滅之刃劇場版 無限列車篇主題曲 by 湊あくあ【中日字幕】",
+      "channel_name": "Vtuber精華存放區暫定",
+      "published_at": null,
+      "duration_seconds": 275,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Ccxm6updykY",
+      "title": "[Sub Esp] Aqua RESETEA su stream porque OLVIDÓ su MICRÓFONO [Hololive]",
+      "channel_name": "VTuber no Sekai - Español",
+      "published_at": null,
+      "duration_seconds": 67,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "H9gebz7ABiE",
+      "title": "配信後もずっとチャット欄にいる湊あくあ",
+      "channel_name": "切り抜きすぎて",
+      "published_at": null,
+      "duration_seconds": 600,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "q8_pxhvnSaE",
+      "title": "【鬼滅の刃】あくあちゃんが歌う\"炎\"が上手すぎエモすぎる(歌詞付き)【湊あくあ × LiSA】",
+      "channel_name": "ホロライブ切り抜きSAI【Vtuber切り抜き】",
+      "published_at": null,
+      "duration_seconds": 268,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "tfBLCPwrRsk",
+      "title": "【Hololive/湊阿庫婭】阿庫婭的紅蓮\"花\" !?即使上錯漢字仍不影響歌唱實力【歌枠/中日字幕】",
+      "channel_name": "Hololive台灣應援烤肉屋",
+      "published_at": null,
+      "duration_seconds": 233,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b100",
+  "source_generated_at": "2026-12-14T11:15:00Z"
+}

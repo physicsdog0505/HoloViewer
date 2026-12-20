@@ -1,0 +1,296 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "jtQy1xURcuQ",
+  "channel_id": "UCa9Y57gfeY0Zro_noHRVrnw",
+  "channel_name": "Himemori Luna",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【 #姫森ルーナ生誕LIVE2025 】Luna RebirthDay !! 💗 BIRTHDAY 3D LIVE【ホロライブ】",
+  "published_at": "2025-10-10T13:18:33Z",
+  "duration_seconds": 3605,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "姫森ルーナ",
+    "花譜",
+    "ツミキ",
+    "尾丸ポルカ"
+  ],
+  "stream_summary_zh_tw": "姫森ルーナ 2025 年生日紀念 3D Live「Luna RebirthDay !!」，全長約 60.4 分鐘。開場以〈絶対忠誠♡なのなのら！〉、〈ぐるぐる＠まわる＠まわルーナ〉、〈まんなかちてん〉、〈守護ってルーナイト〉四首原創曲組曲揭開序幕並切換至 100 萬訂閱紀念新 3D 模型，隨後在特別來賓尾丸ポルカ（飾演ポルーナイト）的引導下搭乘馬車進入舞會舞台，接連演唱〈最上級にかわいいの！〉、〈ひたむきシンデレラ！〉、〈オトメロディー〉、〈サインはB〉、〈シル・ヴ・プレジデント〉、〈トウキョウ・シャンディ・ランデヴ〉、〈さよなら人類〉等曲目並公開新髮型，再與尾丸ポルカ合唱〈サンドリヨン〉。最後於介紹 2025 生日紀念周邊後，獻唱壓軸新原創曲〈んなっしょいぱっしょん〉，全場共計 13 首歌曲。",
+  "track_count": 13,
+  "playable_track_count": 13,
+  "talk_chapter_count": 3,
+  "clip_count": 2,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_50932aae79",
+      "start_seconds": 130,
+      "end_seconds": 215,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "絶対忠誠♡なのなのら！",
+      "title_canonical": "絶対忠誠♡なのなのら！",
+      "original_artist": "姫森ルーナ",
+      "singers": [
+        "Himemori Luna"
+      ],
+      "version_note": "原創曲組曲第1首（短版）",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_11893d2339",
+      "start_seconds": 228,
+      "end_seconds": 305,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ぐるぐる＠まわる＠まわルーナ",
+      "title_canonical": "ぐるぐる＠まわる＠まわルーナ",
+      "original_artist": "姫森ルーナ",
+      "singers": [
+        "Himemori Luna"
+      ],
+      "version_note": "原創曲組曲第2首（短版）",
+      "clips": [
+        {
+          "clip_video_id": "2Pzyyytf6AM",
+          "title": "Polka Collapses From Luna's Cuteness (Himemori Luna / Hololive) [Eng Subs]",
+          "channel_name": "Yura",
+          "published_at": null,
+          "duration_seconds": 221,
+          "source_start_seconds": 228,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_3f431bf1b7",
+      "start_seconds": 316,
+      "end_seconds": 395,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "まんなかちてん",
+      "title_canonical": "まんなかちてん",
+      "original_artist": "姫森ルーナ",
+      "singers": [
+        "Himemori Luna"
+      ],
+      "version_note": "原創曲組曲第3首（短版）",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_e7db244f8c",
+      "start_seconds": 423,
+      "end_seconds": 555,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "守護ってルーナイト",
+      "title_canonical": "守護ってルーナイト",
+      "original_artist": "姫森ルーナ",
+      "singers": [
+        "Himemori Luna"
+      ],
+      "version_note": "原創曲組曲第4首（短版）；演唱期間切換至100萬訂閱紀念新3D模型",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_27397542f3",
+      "start_seconds": 936,
+      "end_seconds": 1115,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "最上級にかわいいの！",
+      "title_canonical": "最上級にかわいいの！",
+      "original_artist": "超ときめき♡宣伝部",
+      "singers": [
+        "Himemori Luna"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_395e33449f",
+      "start_seconds": 1131,
+      "end_seconds": 1345,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ひたむきシンデレラ！",
+      "title_canonical": "ひたむきシンデレラ！",
+      "original_artist": "CUTIE STREET",
+      "singers": [
+        "Himemori Luna"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_ffc0b9fb59",
+      "start_seconds": 1366,
+      "end_seconds": 1595,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "オトメロディー",
+      "title_canonical": "オトメロディー",
+      "original_artist": "高橋美佳子",
+      "singers": [
+        "Himemori Luna"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_6a45f209e8",
+      "start_seconds": 1733,
+      "end_seconds": 1925,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "サインはB",
+      "title_canonical": "サインはB",
+      "original_artist": "B小町",
+      "singers": [
+        "Himemori Luna"
+      ],
+      "version_note": "切換新髮型後演唱",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_de031500d0",
+      "start_seconds": 1947,
+      "end_seconds": 2135,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "シル・ヴ・プレジデント",
+      "title_canonical": "シル・ヴ・プレジデント",
+      "original_artist": "P丸様。",
+      "singers": [
+        "Himemori Luna"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_409dc868a5",
+      "start_seconds": 2167,
+      "end_seconds": 2335,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "トウキョウ・シャンディ・ランデヴ",
+      "title_canonical": "トウキョウ・シャンディ・ランデヴ",
+      "original_artist": "MAISONdes feat. 花譜, ツミキ",
+      "singers": [
+        "姫森ルーナ",
+        "花譜",
+        "ツミキ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_28ae38cb3a",
+      "start_seconds": 2352,
+      "end_seconds": 2605,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "さよなら人類",
+      "title_canonical": "さよなら人類",
+      "original_artist": "たま",
+      "singers": [
+        "Himemori Luna"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_e1f0793a8a",
+      "start_seconds": 2639,
+      "end_seconds": 2895,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "サンドリヨン",
+      "title_canonical": "サンドリヨン (Cendrillon)",
+      "original_artist": "Dios/シグナルP feat. 初音ミク & KAITO",
+      "singers": [
+        "Himemori Luna",
+        "Omaru Polka"
+      ],
+      "version_note": "與特別來賓尾丸ポルカ合唱",
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_c1f54fe152",
+      "start_seconds": 3212,
+      "end_seconds": 3420,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "んなっしょいぱっしょん",
+      "title_canonical": "んなっしょいぱっしょん",
+      "original_artist": "姫森ルーナ",
+      "singers": [
+        "Himemori Luna"
+      ],
+      "version_note": "壓軸新原創曲，直播結束後公開 MV",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 555,
+      "end_seconds": 936,
+      "title_zh_tw": "開場問候、新 3D 模型比較與馬車轉場",
+      "summary_zh_tw": "感謝觀眾前來慶祝「Luna RebirthDay !!」生誕祭直播，回顧方才的原創曲組曲與 100 萬訂閱紀念新 3D 模型，並與化身為「ポルーナイト」的特別來賓尾丸ポルカ一同比較新舊模型細節後，搭乘馬車穿越雲海前往舞會會場。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1595,
+      "end_seconds": 1733,
+      "title_zh_tw": "舞會會場介紹與新髮型揭曉",
+      "summary_zh_tw": "演唱完三首偶像風格曲目後雲層散去，展示華麗的舞會會場與枝形吊燈舞台，並在ポルーナイト的魔法下解鎖全新髮型造型。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 2895,
+      "end_seconds": 3212,
+      "title_zh_tw": "2025 生日紀念周邊與新曲公開告知",
+      "summary_zh_tw": "與尾丸ポルカ合唱〈サンドリヨン〉後進入告知時段，詳細介紹 2025 生日紀念壓克力立牌、玩偶、兩用包、卡夾與 ASMR 語音等周邊商品，並預告壓軸新原創曲〈んなっしょいぱっしょん〉將於直播結束後公開 MV。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "KAG2iUC5YFA",
+      "title": "신3D 공주님 어떡해 진짜 저 땡글땡글한 볼따구 아 참을수가 없다",
+      "channel_name": "나노라머신Mk2 NanoraMachineMk2",
+      "published_at": null,
+      "duration_seconds": 223,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w2-b007",
+  "source_generated_at": "2026-12-13T22:02:00Z"
+}

@@ -1,0 +1,731 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "_jeA7U-QWJs",
+  "channel_id": "UC0TXe_LYZ4scaW2XMyi5_kw",
+  "channel_name": "AZKi",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【40万人記念】40曲歌います！！！感謝の記念歌枠 / Singing 40 songs!!!【#あずきんち40万】",
+  "published_at": "2021-05-22T13:32:08Z",
+  "duration_seconds": 14984,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "AZKi"
+  ],
+  "stream_summary_zh_tw": "AZKi 頻道訂閱突破 40 萬人紀念歌回，依事前向開拓者組合募集的點歌清單連續演唱 40 首原創曲、hololive 團體曲與經典動畫及流行歌曲。",
+  "track_count": 40,
+  "playable_track_count": 0,
+  "talk_chapter_count": 1,
+  "clip_count": 4,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_db0421fb96",
+      "start_seconds": 479,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "AZKi - without U",
+      "title_canonical": "without U",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": "40万人達成紀念",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_e520db514c",
+      "start_seconds": 768,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "AZKi - ひかりのまち",
+      "title_canonical": "ひかりのまち",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_b1dd184f26",
+      "start_seconds": 996,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "AZKi - フェリシア",
+      "title_canonical": "フェリシア",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_5f400f5d13",
+      "start_seconds": 1317,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "AZKi - のんびりと、",
+      "title_canonical": "のんびりと、",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_b7fc2d7045",
+      "start_seconds": 1518,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "YOASOBI - ハートビート",
+      "title_canonical": "ハートビート",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_aeabb36ab6",
+      "start_seconds": 1904,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "ずっと真夜中でいいのに。 - 秒針を噛む",
+      "title_canonical": "秒針を噛む",
+      "original_artist": "ずっと真夜中でいいのに。",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_5a2c63ecbb",
+      "start_seconds": 2178,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "YOASOBI - 夜に駆ける",
+      "title_canonical": "夜に駆ける",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_b4ca1417a3",
+      "start_seconds": 2512,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "Ado - うっせぇわ",
+      "title_canonical": "うっせぇわ",
+      "original_artist": "Ado",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_1f041d138e",
+      "start_seconds": 2785,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "ヨルシカ - だから僕は音楽を辞めた",
+      "title_canonical": "だから僕は音楽を辞めた",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_8f0c79ec9b",
+      "start_seconds": 3082,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "ヨルシカ - 夜行",
+      "title_canonical": "夜行",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_fbc6af5cbb",
+      "start_seconds": 3446,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "ヨルシカ - 花に亡霊",
+      "title_canonical": "花に亡霊",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_ba0359d16e",
+      "start_seconds": 3747,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "ヨルシカ - ただ君に晴れ",
+      "title_canonical": "ただ君に晴れ",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_9f68d52f1d",
+      "start_seconds": 4002,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "コレサワ - たばこ",
+      "title_canonical": "たばこ",
+      "original_artist": "コレサワ",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_ff9563559e",
+      "start_seconds": 4439,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "宇多田ヒカル - One Last Kiss",
+      "title_canonical": "One Last Kiss",
+      "original_artist": "宇多田ヒカル",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_f7d24b8f51",
+      "start_seconds": 4750,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "有形ランペイジ - 世界五分前仮説",
+      "title_canonical": "世界五分前仮説",
+      "original_artist": "有形ランペイジ",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_1fa9fdfb78",
+      "start_seconds": 5082,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "DECO*27 - 愛言葉III",
+      "title_canonical": "愛言葉III",
+      "original_artist": "DECO*27",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_61943005f8",
+      "start_seconds": 5371,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "ZONE - secret base〜君がくれたもの〜",
+      "title_canonical": "secret base ～君がくれたもの～",
+      "original_artist": "ZONE",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_37aaa935f1",
+      "start_seconds": 5725,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "諫山実生 - 月のワルツ",
+      "title_canonical": "月のワルツ",
+      "original_artist": "諫山実生",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 19,
+      "song_id": "song_7683859650",
+      "start_seconds": 6036,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "ワルキューレ - いけないボーダーライン",
+      "title_canonical": "いけないボーダーライン",
+      "original_artist": "ワルキューレ",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 20,
+      "song_id": "song_9511c4e5b7",
+      "start_seconds": 6394,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "シェリル・ノーム starring May'n、ランカ・リー=中島愛 - ライオン",
+      "title_canonical": "ライオン",
+      "original_artist": "シェリル・ノーム starring May'n / ランカ・リー=中島愛",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 21,
+      "song_id": "song_1ed9ccbfd8",
+      "start_seconds": 7511,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "陰陽座 - 甲賀忍法帖",
+      "title_canonical": "甲賀忍法帖",
+      "original_artist": "陰陽座",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 22,
+      "song_id": "song_c52fc6757c",
+      "start_seconds": 7815,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "Goose house - 光るなら",
+      "title_canonical": "光るなら",
+      "original_artist": "Goose house",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 23,
+      "song_id": "song_48050c149b",
+      "start_seconds": 8121,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "supercell - 君の知らない物語",
+      "title_canonical": "君の知らない物語",
+      "original_artist": "supercell",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 24,
+      "song_id": "song_14e87a8f9f",
+      "start_seconds": 8521,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "鈴木このみ - THERE IS A REASON",
+      "title_canonical": "THERE IS A REASON",
+      "original_artist": "鈴木このみ",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 25,
+      "song_id": "song_f978a508a1",
+      "start_seconds": 8861,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "LiSA - 炎",
+      "title_canonical": "炎",
+      "original_artist": "LiSA",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 26,
+      "song_id": "song_fa117a487d",
+      "start_seconds": 9183,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "RADWIMPS - なんでもないや",
+      "title_canonical": "なんでもないや",
+      "original_artist": "RADWIMPS",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 27,
+      "song_id": "song_1e5229a107",
+      "start_seconds": 9577,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "KOTOKO - agony",
+      "title_canonical": "agony",
+      "original_artist": "KOTOKO",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 28,
+      "song_id": "song_cfada5de23",
+      "start_seconds": 9846,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "KOTOKO - 覚えてていいよ",
+      "title_canonical": "覚えてていいよ",
+      "original_artist": "KOTOKO",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 29,
+      "song_id": "song_09b898a815",
+      "start_seconds": 10127,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "東山奈央 - さよならモラトリアム",
+      "title_canonical": "さよならモラトリアム",
+      "original_artist": "東山奈央",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 30,
+      "song_id": "song_2e9a09956e",
+      "start_seconds": 10483,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "逢坂大河・櫛枝実乃梨・川嶋亜美 - オレンジ",
+      "title_canonical": "オレンジ",
+      "original_artist": "逢坂大河(CV:釘宮理恵)・櫛枝実乃梨(CV:堀江由衣)・川嶋亜美(CV:喜多村英梨)",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 31,
+      "song_id": "song_709f2cdbd4",
+      "start_seconds": 11137,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "坂本真綾 - プラチナ",
+      "title_canonical": "プラチナ",
+      "original_artist": "坂本真綾",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 32,
+      "song_id": "song_7eb194c325",
+      "start_seconds": 11464,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "坂本真綾 - ヘミソフィア",
+      "title_canonical": "ヘミソフィア",
+      "original_artist": "坂本真綾",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 33,
+      "song_id": "song_f8df3a45a1",
+      "start_seconds": 11863,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "hololive IDOL PROJECT - Shiny Smily Story",
+      "title_canonical": "Shiny Smily Story",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 34,
+      "song_id": "song_55e5456aba",
+      "start_seconds": 12134,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "hololive IDOL PROJECT - キラメキライダー☆",
+      "title_canonical": "キラメキライダー☆",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 35,
+      "song_id": "song_2192d7611c",
+      "start_seconds": 12458,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "hololive IDOL PROJECT - BLUE CLAPPER",
+      "title_canonical": "BLUE CLAPPER",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 36,
+      "song_id": "song_ad967fccad",
+      "start_seconds": 12807,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "AZKi - Intersection",
+      "title_canonical": "Intersection",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 37,
+      "song_id": "song_10e264e854",
+      "start_seconds": 13048,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "AZKi - Fake.Fake.Fake",
+      "title_canonical": "Fake.Fake.Fake",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 38,
+      "song_id": "song_66697064d3",
+      "start_seconds": 13365,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "AZKi - Creating world",
+      "title_canonical": "Creating world",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 39,
+      "song_id": "song_0bcca684ac",
+      "start_seconds": 13707,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "AZKi - いのち",
+      "title_canonical": "いのち",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 40,
+      "song_id": "song_7a2dc9458a",
+      "start_seconds": 14022,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "AZKi - リアルメランコリー",
+      "title_canonical": "リアルメランコリー",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 475,
+      "title_zh_tw": "開場感謝與 40 萬訂閱紀念說明",
+      "summary_zh_tw": "感謝開拓者支持頻道突破 40 萬訂閱，並說明 40 曲馬拉松與 MV 公開企劃。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "X0-EAu6Qz9I",
+      "title": "【AZki】40萬40首歌回剪輯-\"いのち\"(生命) 雙字幕【Hololive/ホロライブ】| 歌曲翻譯剪輯",
+      "channel_name": "R.P.S. Channel",
+      "published_at": null,
+      "duration_seconds": 282,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "kNDHZuJ-dUU",
+      "title": "【ENG SUB】AZKi thanks everyone for 400K",
+      "channel_name": "Hax Translations",
+      "published_at": null,
+      "duration_seconds": 245,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "qhDO7WMADYE",
+      "title": "【バカっ】あずきちが歌う「愛言葉Ⅲ」が可愛すぎる!【ホロライブ/AZKi】",
+      "channel_name": "開拓者-ホロメガネ 【Hololive_clip】",
+      "published_at": null,
+      "duration_seconds": 19,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "wM9VUJQPOS0",
+      "title": "【AZki】40萬40首歌回剪輯-\"ひかりのまち\"(充滿光芒的街道) 雙字幕【Hololive/ホロライブ】| 歌曲翻譯剪輯",
+      "channel_name": "R.P.S. Channel",
+      "published_at": null,
+      "duration_seconds": 233,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b081",
+  "source_generated_at": "2026-12-14T10:15:00Z"
+}

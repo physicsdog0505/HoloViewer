@@ -1,0 +1,118 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "ynJ7GwxIna8",
+  "channel_id": "UCP0BspO_AMEe3aQqqpo89Dg",
+  "channel_name": "Moona Hoshinova",
+  "group": "ID",
+  "member_status": "active",
+  "title": "【#MoonUtau】Singing in the middle of the night after kerokan【Archive】",
+  "published_at": "2022-07-05T01:40:38Z",
+  "duration_seconds": 1955,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Moona Hoshinova"
+  ],
+  "stream_summary_zh_tw": "Moona Hoshinova 於深夜舉辦的隨性歌唱直播，全長約 32 分鐘，無預先準備歌單，依序演唱了五首日文與雙語人氣歌曲，包含 YUI、常闇トワ、CHiCO with HoneyWorks、ONE OK ROCK 及宇多田ヒカル的作品。",
+  "track_count": 5,
+  "playable_track_count": 5,
+  "talk_chapter_count": 1,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_f72879d8b4",
+      "start_seconds": 360,
+      "end_seconds": 584,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "LIFE",
+      "title_canonical": "LIFE",
+      "original_artist": "YUI",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_0f813ae7f0",
+      "start_seconds": 693,
+      "end_seconds": 892,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Palette",
+      "title_canonical": "Palette",
+      "original_artist": "常闇トワ",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_a2e42bf831",
+      "start_seconds": 981,
+      "end_seconds": 1235,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "アイのシナリオ",
+      "title_canonical": "アイのシナリオ",
+      "original_artist": "CHiCO with HoneyWorks",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_46c590aba7",
+      "start_seconds": 1365,
+      "end_seconds": 1645,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Wherever you are",
+      "title_canonical": "Wherever you are",
+      "original_artist": "ONE OK ROCK",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_8f2194ab2c",
+      "start_seconds": 1724,
+      "end_seconds": 1920,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "First Love",
+      "title_canonical": "First Love",
+      "original_artist": "宇多田ヒカル",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 360,
+      "title_zh_tw": "開場問候與音量調整",
+      "summary_zh_tw": "深夜開台問候觀眾，調整麥克風回音與伴奏音量，準備第一首歌曲。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b044",
+  "source_generated_at": "2026-12-14T09:06:00Z"
+}

@@ -1,0 +1,157 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "80_MZE0x0Cc",
+  "channel_id": "UCtyWhCj3AqKh2dXctLkDtng",
+  "channel_name": "Ichijou Ririka",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【#ゼタリリ】初めてのお泊りオフコラボ！お話ししたり歌ったり！！【#一条莉々華 #hololivedev_is  #regloss 】",
+  "published_at": "2024-07-14T12:20:21Z",
+  "duration_seconds": 3932,
+  "category": "collab_karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "一条莉莉華",
+    "Vestia Zeta"
+  ],
+  "stream_summary_zh_tw": "由一条莉莉華與 Vestia Zeta 共同主持的跨語言連動歌回，包含長時間雙語互動聊天與三首經典動畫及 Hololive 團體曲合唱。",
+  "track_count": 3,
+  "playable_track_count": 3,
+  "talk_chapter_count": 1,
+  "clip_count": 5,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_be9132c6fa",
+      "start_seconds": 2905,
+      "end_seconds": 3150,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "残酷な天使のテーゼ",
+      "title_canonical": "残酷な天使のテーゼ",
+      "original_artist": "高橋洋子",
+      "singers": [
+        "一条莉莉華",
+        "Vestia Zeta"
+      ],
+      "version_note": "合唱",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_20e2fe7f10",
+      "start_seconds": 3263,
+      "end_seconds": 3470,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ブルーバード",
+      "title_canonical": "ブルーバード",
+      "original_artist": "いきものがかり",
+      "singers": [
+        "一条莉莉華",
+        "Vestia Zeta"
+      ],
+      "version_note": "合唱",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_f8df3a45a1",
+      "start_seconds": 3560,
+      "end_seconds": 3804,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Shiny Smily Story",
+      "title_canonical": "Shiny Smily Story",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "一条莉莉華",
+        "Vestia Zeta"
+      ],
+      "version_note": "合唱",
+      "clips": [
+        {
+          "clip_video_id": "1Y9nRK10nNc",
+          "title": "莉々華と一緒に初めての「もんじゃ焼き」に挑戦したゼータちゃんの感想【ホロライブID切り抜き/一条莉々華/ベスティア・ゼータ/日本語翻訳】",
+          "channel_name": "ホロライブ翻訳切り抜き忍者【新】",
+          "published_at": null,
+          "duration_seconds": 412,
+          "source_start_seconds": 3560,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "Bl6rlau-ie0",
+          "title": "もんじゃ焼きを初めて食べたゼータちゃんの反応【ホロライブ 切り抜き】",
+          "channel_name": "ももじゃー【ホロ好きな人】",
+          "published_at": null,
+          "duration_seconds": 754,
+          "source_start_seconds": 3560,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "jGkSr3zHuvE",
+          "title": "魚アレルギーなのにアレルギーテストを受けずにアンコウを食べようとするゼータと、それを突っ込む莉々華【一条莉々華/ベスティア・ゼータ/ホロライブ切り抜き】",
+          "channel_name": "ホロライブが好きすぎるんだ【切り抜き】",
+          "published_at": null,
+          "duration_seconds": 164,
+          "source_start_seconds": 3560,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 2905,
+      "title_zh_tw": "開場問候與雙語連動雜談",
+      "summary_zh_tw": "一条莉莉華與 Vestia Zeta 開場互動寒暄，分享語言學習與日常話題。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "8GpNBJvaK8Y",
+      "title": "Zeta finally bought MORE Indomie for Ririka【Holo JP/EN Sub】",
+      "channel_name": "Starbuts",
+      "published_at": null,
+      "duration_seconds": 159,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "CJKg2XR_LKc",
+      "title": "Ririka Learning About Another Zeta Side After Zeta Tell Her That She Love Cute Ugly Fish Type More",
+      "channel_name": "Kiriku Translation",
+      "published_at": null,
+      "duration_seconds": 190,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w3-b014",
+  "source_generated_at": "2026-12-14T05:26:00Z"
+}

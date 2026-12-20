@@ -1,0 +1,333 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "sVaqZQNfZuQ",
+  "channel_id": "UCXTpFs_3PqI41qX2d9tL2Rw",
+  "channel_name": "Murasaki Shion",
+  "group": "JP",
+  "member_status": "graduated",
+  "title": "【#ホロライブクリスマス】Merry Christmas！！歌うよ！！💓【ホロライブ/紫咲シオン】",
+  "published_at": "2020-12-25T12:04:12Z",
+  "duration_seconds": 1851,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Murasaki Shion"
+  ],
+  "stream_summary_zh_tw": "紫咲詩音於 2020 年聖誕節參與 Hololive 聖誕歌回接力，接棒寶鐘瑪琳並交棒給貓又小粥。整場雖然因緊張而多次喊口渴喝茶，仍接連演唱多首高難度搖滾、動畫與流行名曲。",
+  "track_count": 6,
+  "playable_track_count": 6,
+  "talk_chapter_count": 6,
+  "clip_count": 12,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_f460b51740",
+      "start_seconds": 104,
+      "end_seconds": 276,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "TOKOTOKO - Booo!",
+      "title_canonical": "Booo!",
+      "original_artist": "TOKOTOKO",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_f978a508a1",
+      "start_seconds": 342,
+      "end_seconds": 620,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "LiSA - 炎",
+      "title_canonical": "炎",
+      "original_artist": "LiSA",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_5a0b4e5f14",
+      "start_seconds": 689,
+      "end_seconds": 915,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "あきよしふみえ - Together",
+      "title_canonical": "Together",
+      "original_artist": "あきよしふみえ",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_708b4e168d",
+      "start_seconds": 998,
+      "end_seconds": 1214,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Mrs. GREEN APPLE - インフェルノ",
+      "title_canonical": "インフェルノ",
+      "original_artist": "Mrs. GREEN APPLE",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "TqCjmOdkc-M",
+          "title": "【紫咲シオン】過個“溫暖\"的聖誕節吧!炎炎消防隊OP-インフェルノ【Vtuber歌枠/中文字幕】",
+          "channel_name": "島灰",
+          "published_at": null,
+          "duration_seconds": 213,
+          "source_start_seconds": 998,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "dumlfAmLQzk",
+          "title": "Murasaki Shion cantando Inferno (sub español)",
+          "channel_name": "Sirius Danen Vlade",
+          "published_at": null,
+          "duration_seconds": 229,
+          "source_start_seconds": 998,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_ba0359d16e",
+      "start_seconds": 1260,
+      "end_seconds": 1478,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヨルシカ - ただ君に晴れ",
+      "title_canonical": "ただ君に晴れ",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_61c2a8e314",
+      "start_seconds": 1555,
+      "end_seconds": 1780,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ナナヲアカリ feat. Sou - チューリングラブ",
+      "title_canonical": "チューリングラブ",
+      "original_artist": "ナナヲアカリ feat. Sou",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "64XQ0PUCmIQ",
+          "title": "【合わせてみた】湊あくあ→猫又おかゆ←紫咲シオンが歌う\"チューリングラブ\"最後のリアクションが真逆で草【ホロライブ切り抜き/hololive】",
+          "channel_name": "ホロライブ切り抜きSAI【Vtuber切り抜き】",
+          "published_at": null,
+          "duration_seconds": 230,
+          "source_start_seconds": 1555,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "PzQiG9V_VdI",
+          "title": "あくあちゃんからおかゆを寝取ってチューリングラブを歌うキッズ【紫咲シオン/猫又おかゆ/湊あくあ】",
+          "channel_name": "あてぃしの!【切り抜きちゃんねる】",
+          "published_at": null,
+          "duration_seconds": 353,
+          "source_start_seconds": 1555,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 276,
+      "end_seconds": 342,
+      "title_zh_tw": "開場致意與緊張心情",
+      "summary_zh_tw": "為突然開唱致歉，表示平時較少開正式歌回且只有 30 分鐘，感到相當緊張。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 621,
+      "end_seconds": 689,
+      "title_zh_tw": "喝茶潤喉與時間確認",
+      "summary_zh_tw": "笑稱唱完立刻想喝茶，檢查時間已經過了 10 分鐘後趕緊進入下一首。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 925,
+      "end_seconds": 998,
+      "title_zh_tw": "挑戰低音新曲目預告",
+      "summary_zh_tw": "提到壓軸曲是平時一直想唱的歌，接下來先挑戰對自己來說音域偏低的新嘗試。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1216,
+      "end_seconds": 1260,
+      "title_zh_tw": "唱完高難度搖滾喘息調整",
+      "summary_zh_tw": "表示唱インフェルノ快要缺氧，稍微喘口氣後接續下一首。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1479,
+      "end_seconds": 1555,
+      "title_zh_tw": "飲水休息與壓軸曲介紹",
+      "summary_zh_tw": "喝茶調整呼吸，在最後不到 5 分鐘介紹帶有合唱男聲的壓軸曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 1782,
+      "end_seconds": 1850,
+      "title_zh_tw": "結尾道別與交棒貓又小粥",
+      "summary_zh_tw": "感謝大家收聽並引導觀眾前往下一棒貓又小粥的 21 點場次。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "31OrgrugG9w",
+      "title": "まずは手始め クイックボール♪",
+      "channel_name": "とりぷる / Tripl3",
+      "published_at": null,
+      "duration_seconds": 4,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "6kBE68C-otc",
+      "title": "【狂気】おかゆの声を合成して自分と強制デュエットさせ完璧なオチもつけるあくあ【湊あくあ/猫又おかゆ/ホロライブ切り抜き】",
+      "channel_name": "ホロライブ切り抜き/なめたけ",
+      "published_at": null,
+      "duration_seconds": 309,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Cilh-OjC7oI",
+      "title": "【ポケモンSP】軽い気持ちでダンバルの捕獲に乗り出した結果、大火傷してしまう紫咲シオン【ホロライブ切り抜き】",
+      "channel_name": "ホロライブ字幕まとめ",
+      "published_at": null,
+      "duration_seconds": 461,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "M4Y6L15MtSY",
+      "title": "【ホロライブ切り抜き】猫又おかゆが湊あくあに送った音源は本当に録り下ろし音源なのか、検証してみた",
+      "channel_name": "初風",
+      "published_at": null,
+      "duration_seconds": 93,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Y-mXT1nf0w4",
+      "title": "Love Triangle War over duetting a song [Aqua Shion Okayu Hololive] [ENG SUB]",
+      "channel_name": "Akihabara Translations [Hololive & Vtubers]",
+      "published_at": null,
+      "duration_seconds": 284,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "fY53ou8iQ2A",
+      "title": "【Hololive】回到最初的原點  YAGOO的夢想實現了?年末的聖誕節12小時歌回接力!【歌枠/純切片】【ホロライブ】",
+      "channel_name": "Hololive台灣應援烤肉屋",
+      "published_at": null,
+      "duration_seconds": 6947,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "quxxCyZt0dY",
+      "title": "Shion Steals Okayu from Aqua on Christmas [Hololive/EN Subbed]",
+      "channel_name": "IonXepH",
+      "published_at": null,
+      "duration_seconds": 184,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "vBNF-CgGDlE",
+      "title": "おかころ 日常てぇてぇ (戌神ころね、猫又おかゆ、ほろ酔い Among US)",
+      "channel_name": "ああがう_陳阿搞",
+      "published_at": null,
+      "duration_seconds": 160,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b094",
+  "source_generated_at": "2026-12-14T12:20:00Z"
+}

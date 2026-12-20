@@ -1,0 +1,521 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "foUgVcpF4x8",
+  "channel_id": "UCHsx4Hqa-1ORjQTh9TYDhww",
+  "channel_name": "Takanashi Kiara",
+  "group": "EN",
+  "member_status": "active",
+  "title": "【3D CONCERT】H!P Cover Song Birthday Festival🎉🎉🎉 #KiaraBday2026",
+  "published_at": "2026-07-07T00:34:54Z",
+  "duration_seconds": 4199,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Takanashi Kiara",
+    "Vestia Zeta",
+    "常闇トワ",
+    "桃鈴ねね",
+    "アキ・ローゼンタール",
+    "博衣こより",
+    "水宮枢",
+    "Watson Amelia",
+    "戌神ころね",
+    "兎田ぺこら",
+    "Pavolia Reine",
+    "Kobo Kanaeru",
+    "Hakos Baelz",
+    "-Justice"
+  ],
+  "stream_summary_zh_tw": "小鳥遊琪亞拉（Takanashi Kiara）2026 年生日 3D 演唱會「H!P Cover Song Birthday Festival」，全程翻唱早安家族（Hello! Project）旗下各經典團體代表曲目，並分為早安少女組。、℃-ute、S/mileage、Juice=Juice 與 Berryz工房等主題單元，邀請 FLOW GLOW、hololive English -Justice- 及眾多 hololive 成員同台唱跳演出，最後介紹 2026 生日紀念周邊與預告合作翻唱首播。",
+  "track_count": 12,
+  "playable_track_count": 12,
+  "talk_chapter_count": 4,
+  "clip_count": 18,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_820370d006",
+      "start_seconds": 225,
+      "end_seconds": 435,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "愛の園～Touch My Heart!～",
+      "title_canonical": "愛の園～Touch My Heart!～",
+      "original_artist": "モーニング娘。おとめ組",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": "3D Live Cover",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_3f29670239",
+      "start_seconds": 596,
+      "end_seconds": 850,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "泣いちゃうかも",
+      "title_canonical": "泣いちゃうかも",
+      "original_artist": "モーニング娘。",
+      "singers": [
+        "Takanashi Kiara",
+        "Tokoyami Towa",
+        "Vestia Zeta"
+      ],
+      "version_note": "3D Live Cover",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_d8dbbc6d8e",
+      "start_seconds": 873,
+      "end_seconds": 1124,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "色っぽい じれったい",
+      "title_canonical": "色っぽい じれったい",
+      "original_artist": "モーニング娘。",
+      "singers": [
+        "Takanashi Kiara",
+        "Aki Rosenthal",
+        "Hakui Koyori",
+        "Momosuzu Nene"
+      ],
+      "version_note": "3D Live Cover",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_8ae961ec53",
+      "start_seconds": 1188,
+      "end_seconds": 1383,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "FOREVER LOVE",
+      "title_canonical": "FOREVER LOVE",
+      "original_artist": "℃-ute",
+      "singers": [
+        "Takanashi Kiara",
+        "水宮枢"
+      ],
+      "version_note": "3D Live Cover",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_8fb3b62595",
+      "start_seconds": 1441,
+      "end_seconds": 1665,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "涙の色",
+      "title_canonical": "涙の色",
+      "original_artist": "℃-ute",
+      "singers": [
+        "Takanashi Kiara",
+        "水宮枢"
+      ],
+      "version_note": "3D Live Cover",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_c88a9b305c",
+      "start_seconds": 2035,
+      "end_seconds": 2125,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "有頂天LOVE",
+      "title_canonical": "有頂天LOVE",
+      "original_artist": "スマイレージ",
+      "singers": [
+        "Takanashi Kiara",
+        "Inugami Korone",
+        "Usada Pekora",
+        "Watson Amelia"
+      ],
+      "version_note": "3D Live Cover (Short Ver.)",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_f6a3dd2a78",
+      "start_seconds": 2126,
+      "end_seconds": 2358,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "夢見る 15歳",
+      "title_canonical": "夢見る 15歳",
+      "original_artist": "スマイレージ",
+      "singers": [
+        "Takanashi Kiara",
+        "Inugami Korone",
+        "Usada Pekora",
+        "Watson Amelia"
+      ],
+      "version_note": "3D Live Cover",
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_92cf4fc770",
+      "start_seconds": 2398,
+      "end_seconds": 2535,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "裸の裸の裸のKISS",
+      "title_canonical": "裸の裸の裸のKISS",
+      "original_artist": "Juice=Juice",
+      "singers": [
+        "Takanashi Kiara",
+        "Pavolia Reine",
+        "Kobo Kanaeru"
+      ],
+      "version_note": "3D Live Cover",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_21e0e63aeb",
+      "start_seconds": 2551,
+      "end_seconds": 2708,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "盛れ！ミ・アモーレ",
+      "title_canonical": "盛れ！ミ・アモーレ",
+      "original_artist": "Juice=Juice",
+      "singers": [
+        "Takanashi Kiara",
+        "Pavolia Reine",
+        "Kobo Kanaeru"
+      ],
+      "version_note": "3D Live Cover",
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_e1109f697a",
+      "start_seconds": 2772,
+      "end_seconds": 2975,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "胸さわぎスカーレット",
+      "title_canonical": "胸さわぎスカーレット",
+      "original_artist": "Berryz工房",
+      "singers": [
+        "Takanashi Kiara",
+        "Hakos Baelz"
+      ],
+      "version_note": "3D Live Cover",
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_3f3ca05e4c",
+      "start_seconds": 3280,
+      "end_seconds": 3495,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "青春バスガイド",
+      "title_canonical": "青春バスガイド",
+      "original_artist": "Berryz工房",
+      "singers": [
+        "Takanashi Kiara",
+        "-Justice"
+      ],
+      "version_note": "3D Live Cover",
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_f325fddef5",
+      "start_seconds": 3510,
+      "end_seconds": 3750,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "スッペシャル ジェネレ～ション",
+      "title_canonical": "スッペシャル ジェネレ～ション",
+      "original_artist": "Berryz工房",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": "3D Live Cover",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 467,
+      "end_seconds": 585,
+      "title_zh_tw": "開場問候與早安家族主題介紹",
+      "summary_zh_tw": "琪亞拉向觀眾問候並介紹本次生日 3D 演唱會再度以早安家族翻唱為主題，說明各團體專屬舞台設計與單元規劃。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1699,
+      "end_seconds": 2031,
+      "title_zh_tw": "FLOW GLOW 訪談與英語自我介紹",
+      "summary_zh_tw": "演唱 ℃-ute 單元後，琪亞拉邀請 FLOW GLOW 成員用英語自我介紹，並聊到高難度舞步練習與各自喜愛的早安家族歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 3011,
+      "end_seconds": 3279,
+      "title_zh_tw": "Hakos Baelz 訪談與尋找鏡頭遊戲",
+      "summary_zh_tw": "琪亞拉與 Baelz 回顧 Berryz工房舞曲的 House 與 Locking 舞風，進行趣味尋找隱藏攝影機遊戲，並預告下一組四位嘉賓。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 3752,
+      "end_seconds": 3985,
+      "title_zh_tw": "生日紀念周邊介紹與結尾致謝",
+      "summary_zh_tw": "琪亞拉公開 2026 生日紀念周邊商品與語音組，預告直播結束後將首播合作翻唱曲，並感謝所有觀眾的祝福。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "1x3pGWMMQoQ",
+      "title": "Ame又回來了!!! 驚喜出現在Kiara的3D生日LIVE!兩人一見面就激動的擁抱【Kiara Ame 兔田佩克拉 戌神沁音】【Hololive 中文精華】",
+      "channel_name": "單推的DD烤肉Man",
+      "published_at": null,
+      "duration_seconds": 115,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "40Rh4ydSTvU",
+      "title": "Ame Suddenly Appears on Kiara's Birthday Stream and Surprises Everyone 【Hololive】",
+      "channel_name": "HoloSimper Ch.",
+      "published_at": null,
+      "duration_seconds": 123,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "6-1u2Zz2AqY",
+      "title": "配信活動を終了した「アメリア・ワトソン」がキアラ誕生ライブに登場!【ホロライブ切り抜き/日本語/アメリアワトソン、小鳥遊キアラ】",
+      "channel_name": "Translator Aki",
+      "published_at": null,
+      "duration_seconds": 91,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "8uih2tAoTGs",
+      "title": "Kiara and Justice made everyone SPEECHLESS with their Performance!【Hololive EN】 #KiaraBday2026",
+      "channel_name": "Sena Clips -【HoloEN Bloodraven & Friends】",
+      "published_at": null,
+      "duration_seconds": 209,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Gp3MLnq_C-o",
+      "title": "Bae took Kiara's Camera Game way too Seriously!【Hololive EN】 #KiaraBday2026",
+      "channel_name": "Sena Clips -【HoloEN Bloodraven & Friends】",
+      "published_at": null,
+      "duration_seconds": 575,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "IP1IzfzMeoI",
+      "title": "AMEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEE!!!!!😭😭😭",
+      "channel_name": "Whatopia",
+      "published_at": null,
+      "duration_seconds": 106,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "IQqdTfW9Uek",
+      "title": "Ame Made an Appearance in Kiara's 3D Birthday Live...",
+      "channel_name": "TheRealDreik2",
+      "published_at": null,
+      "duration_seconds": 82,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "IpxoChip_nk",
+      "title": "WAKE UP TEAMATES!!! Kiara Once Again Invites Ame to Her Birthday Concert!!!",
+      "channel_name": "Kazuki ICh. 【Ame Clip】",
+      "published_at": null,
+      "duration_seconds": 127,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "LUZeH6qzKsg",
+      "title": "Ame and Kiara have a wholesome reunion during Kiara's 3D concert",
+      "channel_name": "ShiroClips Ch.",
+      "published_at": null,
+      "duration_seconds": 64,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "NWPZPaoUskg",
+      "title": "남들 아메 관측할 때 지지 관측하는 청년",
+      "channel_name": "약돌 Yakdol",
+      "published_at": null,
+      "duration_seconds": 103,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "WDHTXLYNtR8",
+      "title": "Kiara and Reine's HIPS are too HOT for the Stage...【Hololive EN】 #KiaraBday2026",
+      "channel_name": "Sena Clips -【HoloEN Bloodraven & Friends】",
+      "published_at": null,
+      "duration_seconds": 351,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Xh-QhnP05nw",
+      "title": "Bae Gets Competitive against Kiara and it's Adorable!",
+      "channel_name": "TheRealDreik2",
+      "published_at": null,
+      "duration_seconds": 240,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "amuddd6utQ0",
+      "title": "아메가 왔어요!!!",
+      "channel_name": "Blue Guppy Ch. 青グッピー",
+      "published_at": null,
+      "duration_seconds": 105,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "eVEjWJ8_Tzc",
+      "title": "Kiara invited the Entirety of FLOWGLOW to her Birthday Live!【Hololive EN】 #KiaraBday2026",
+      "channel_name": "Sena Clips -【HoloEN Bloodraven & Friends】",
+      "published_at": null,
+      "duration_seconds": 907,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "lSniN9Qkawg",
+      "title": "Kiara's \"Touch my Heart\" Performance left everyone Speechless 【Hololive EN】 #KiaraBday2026",
+      "channel_name": "Sena Clips -【HoloEN Bloodraven & Friends】",
+      "published_at": null,
+      "duration_seconds": 381,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "o_3nvw267IY",
+      "title": "Everyone got Emotional when Ame RETURNED for Kiara's Birthday...【Hololive EN】 #KiaraBday2026",
+      "channel_name": "Sena Clips -【HoloEN Bloodraven & Friends】",
+      "published_at": null,
+      "duration_seconds": 328,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "wbuqWGTft-w",
+      "title": "남들 아메 관측할 때 지지 관측하는 청년",
+      "channel_name": "약돌 Yakdol",
+      "published_at": null,
+      "duration_seconds": 103,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "y913D_L5bjw",
+      "title": "Ame and Kiara's Surprise REUNION on Kiara's Birthday Live!!!",
+      "channel_name": "Sashimi Clips",
+      "published_at": null,
+      "duration_seconds": 71,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w1-b009",
+  "source_generated_at": "2026-12-13T17:45:29Z"
+}

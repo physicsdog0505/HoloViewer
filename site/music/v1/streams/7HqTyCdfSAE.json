@@ -1,0 +1,373 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "7HqTyCdfSAE",
+  "channel_id": "UCAoy6rzhSf4ydcYjJw3WoVg",
+  "channel_name": "Airani Iofifteen",
+  "group": "ID",
+  "member_status": "active",
+  "title": "KARAOKE AND BIRTHDAY SCHEDULE ANNOUNCEMENT 【 iofi / hololiveID 】",
+  "published_at": "2025-07-10T16:06:42Z",
+  "duration_seconds": 6302,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Airani Iofifteen"
+  ],
+  "stream_summary_zh_tw": "本場為 Airani Iofifteen 於生日前夕舉辦的歌回暨夏日與生日活動告知直播，開頭以多次〈ハム太郎とっとこうた〉測試音效並與觀眾互動，隨後獻唱自身首支原創曲〈Q&A=E | Kyawaii〉及多首經典動畫與日劇主題曲（包含《哆啦A夢》、《美少女戰士》、《神劍闖江湖》、《愛情白皮書》與《航海王》等）。直播後段則詳細介紹 holo 夏日企劃（歌回接力與相撲大會）參戰資訊，並正式公開 3D 生日演唱會「LUCID DREAM」及會限安可場消息，最後以安可曲〈ハム太郎とっとこうた〉圓滿收尾。",
+  "track_count": 13,
+  "playable_track_count": 13,
+  "talk_chapter_count": 7,
+  "clip_count": 6,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_a55f43588d",
+      "start_seconds": 414,
+      "end_seconds": 495,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "OST Hamtaro 3x",
+      "title_canonical": "ハム太郎とっとこうた",
+      "original_artist": "ハムちゃんず",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": "Sound check (1/3)",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_a55f43588d",
+      "start_seconds": 514,
+      "end_seconds": 560,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "OST Hamtaro",
+      "title_canonical": "ハム太郎とっとこうた",
+      "original_artist": "ハムちゃんず",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": "Sound check (2/3)",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_a55f43588d",
+      "start_seconds": 630,
+      "end_seconds": 710,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "OST Hamtaro",
+      "title_canonical": "ハム太郎とっとこうた",
+      "original_artist": "ハムちゃんず",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": "Sound check (3/3)",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_6813dc55c2",
+      "start_seconds": 945,
+      "end_seconds": 1100,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Airani Iofifteen ~ Q&A=E | Kyawaii",
+      "title_canonical": "Q&A=E | Kyawaii",
+      "original_artist": "Airani Iofifteen",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_24ff5d285e",
+      "start_seconds": 1268,
+      "end_seconds": 1511,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "OST Doraemon ~ Yume wo Kanaete Doraemon",
+      "title_canonical": "夢をかなえてドラえもん",
+      "original_artist": "mao",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_c9a04e32da",
+      "start_seconds": 1772,
+      "end_seconds": 1932,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "OST Sailormoon ~ Moonlight Densetsu",
+      "title_canonical": "ムーンライト伝説",
+      "original_artist": "DALI",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_73a1b8439f",
+      "start_seconds": 2217,
+      "end_seconds": 2445,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "OST Samurai X ~ Sobakasu",
+      "title_canonical": "そばかす",
+      "original_artist": "JUDY AND MARY",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_8f5c823457",
+      "start_seconds": 3252,
+      "end_seconds": 3455,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "OST Ordinary People ~ True Love",
+      "title_canonical": "TRUE LOVE",
+      "original_artist": "藤井フミヤ",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_9f68d52f1d",
+      "start_seconds": 3511,
+      "end_seconds": 3853,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Koresawa ~ Tabako",
+      "title_canonical": "たばこ",
+      "original_artist": "コレサワ",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_47ce7e53ab",
+      "start_seconds": 3890,
+      "end_seconds": 4090,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "OST One Piece ~ Binks no Sake",
+      "title_canonical": "ビンクスの酒",
+      "original_artist": "麦わらの一味",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_a1e4062cd3",
+      "start_seconds": 4338,
+      "end_seconds": 4585,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Acapella OST 5cm persecond",
+      "title_canonical": "One more time, One more chance",
+      "original_artist": "山崎まさよし",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": "Acapella",
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_a55f43588d",
+      "start_seconds": 6035,
+      "end_seconds": 6105,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "OST Hamtaro",
+      "title_canonical": "ハム太郎とっとこうた",
+      "original_artist": "ハムちゃんず",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_a55f43588d",
+      "start_seconds": 6125,
+      "end_seconds": 6201,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ENCORE OST Hamtaro",
+      "title_canonical": "ハム太郎とっとこうた",
+      "original_artist": "ハムちゃんず",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": "ENCORE",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 414,
+      "title_zh_tw": "開場問候與音效設定",
+      "summary_zh_tw": "向觀眾打招呼並倒數迎接生日，預告稍後將整理夏日活動資訊，同時進行麥克風與伴奏音量測試。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 710,
+      "end_seconds": 945,
+      "title_zh_tw": "談論〈ハム太郎とっとこうた〉與曲目閒聊",
+      "summary_zh_tw": "笑稱想在 hololive Fes 上連唱三次〈ハム太郎とっとこうた〉，並與觀眾互動決定接下來演唱自身原創曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1511,
+      "end_seconds": 1772,
+      "title_zh_tw": "夏日歌回接力時段告知",
+      "summary_zh_tw": "分享 hololive 夏日歌回接力的登場時間與企劃趣談，笑說若在接力時段唱滿二十分鐘的哈姆太郎一定會引起話題。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1932,
+      "end_seconds": 2217,
+      "title_zh_tw": "歌回接力參與方式說明與懷舊點歌",
+      "summary_zh_tw": "說明夏日歌回接力採成員自由報名制，未參加的成員多半是因為行程衝突，並回應觀眾點的懷舊動畫歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2445,
+      "end_seconds": 3252,
+      "title_zh_tw": "holo 相撲大賽參戰告知與拉票",
+      "summary_zh_tw": "介紹即將參與的 hololive 相撲大賽企劃與當日抽籤對戰規則，感謝粉絲先前的問卷投票並熱情為自己拉票。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 4090,
+      "end_seconds": 4338,
+      "title_zh_tw": "體力調節與《秒速5公分》真人電影話題",
+      "summary_zh_tw": "表示考量接下來夏日活動行程決定再唱約半小時保護嗓音，並聊到《秒速5公分》即將推出真人版電影的消息。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 4585,
+      "end_seconds": 6035,
+      "title_zh_tw": "夏日插畫分享與 3D 生日演唱會「LUCID DREAM」重大告知",
+      "summary_zh_tw": "展示 AREA15 夏日主視覺插畫，正式公開 3D 生日演唱會「LUCID DREAM」、周邊商品與會限安可場資訊，並分享近期忙碌的排練近況與最後選曲互動。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "6V_FoFs12zU",
+      "title": "Iofi pengen Jadi \"RATU PANTAD HOLOLIVE 2025\" & satu-satunya member ID yang ikut partisipasi",
+      "channel_name": "Sekay Ch",
+      "published_at": null,
+      "duration_seconds": 190,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "K9rorfUnkyY",
+      "title": "インドネシアの女代表!イオフィ!【2025/07/10 #ホロライブ #ホロライブ切り抜き #hololive 】",
+      "channel_name": "ホロライブの森【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 174,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "RYcAHdc5OgA",
+      "title": "小天使iofi的生日告知!!! 今年又有3D Live啦🎉......果然歌回就是滿滿的哈姆太郎【Hololive中文】【iofi】【HoloID】",
+      "channel_name": "小畫家的調色盤",
+      "published_at": null,
+      "duration_seconds": 211,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "dcBHQwQqECQ",
+      "title": "Iofi yang Serius pengen menangin Turnament adu DUMPY & jadi \"RATU PANTAD HOLOLIVE 2025\"",
+      "channel_name": "Sekay Ch",
+      "published_at": null,
+      "duration_seconds": 190,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "efb897hYY48",
+      "title": "[JP/ENG SUB] 尻相撲大会の意気込みとケツ意を語るイオフィw Gonna win butt sumo!【アイラニ・イオフィフティーン/雪花ラミィ/大空スバル/白銀ノエル/切り抜き】",
+      "channel_name": "ホロライブをひとつまみ【holo clips】",
+      "published_at": null,
+      "duration_seconds": 135,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "sBjv_2GTRww",
+      "title": "Iofi is detemined to win HOLOLIVE BUTT SUMO tournament!!!",
+      "channel_name": "Ninja Zombie ch",
+      "published_at": null,
+      "duration_seconds": 136,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w2-b017",
+  "source_generated_at": "2026-12-14T01:26:11Z"
+}

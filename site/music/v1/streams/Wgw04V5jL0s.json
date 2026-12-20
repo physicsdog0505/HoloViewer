@@ -1,0 +1,206 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "Wgw04V5jL0s",
+  "channel_id": "UCP0BspO_AMEe3aQqqpo89Dg",
+  "channel_name": "Moona Hoshinova",
+  "group": "ID",
+  "member_status": "active",
+  "title": "【Moonutau】Nyanyiiiiiiiiiiiiiii♥【holoID】",
+  "published_at": "2024-04-01T15:27:04Z",
+  "duration_seconds": 3887,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Moona Hoshinova"
+  ],
+  "stream_summary_zh_tw": "Moona Hoshinova 配合愚人節換上可愛迷你寶寶造型舉辦歌回，全程以童音演唱多首 Hololive 成員曲、動漫搖滾與個人原創曲，營造反差感十足的療癒演出。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_a47d1b70c6",
+      "start_seconds": 571,
+      "end_seconds": 813,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "BACKSEAT",
+      "title_canonical": "BACKSEAT",
+      "original_artist": "Kaela Kovalskia",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_e290d796dd",
+      "start_seconds": 873,
+      "end_seconds": 1135,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Ahoy!! 我ら宝鐘海賊団☆",
+      "title_canonical": "Ahoy!! 我ら宝鐘海賊団☆",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_e10ff894cb",
+      "start_seconds": 1137,
+      "end_seconds": 1355,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "可愛くてごめん",
+      "title_canonical": "可愛くてごめん",
+      "original_artist": "HoneyWorks",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_a0412ab671",
+      "start_seconds": 1734,
+      "end_seconds": 1950,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "#あくあ色ぱれっと",
+      "title_canonical": "#あくあ色ぱれっと",
+      "original_artist": "湊あくあ",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_51ddd6ea16",
+      "start_seconds": 2106,
+      "end_seconds": 2265,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Q",
+      "title_canonical": "Q",
+      "original_artist": "Mori Calliope & Gawr Gura",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_1aea102c5a",
+      "start_seconds": 2276,
+      "end_seconds": 2550,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "SHALLYS",
+      "title_canonical": "SHALLYS",
+      "original_artist": "アキ・ローゼンタール",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_2676a19bc8",
+      "start_seconds": 2581,
+      "end_seconds": 2800,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "READY STEADY GO",
+      "title_canonical": "READY STEADY GO",
+      "original_artist": "L'Arc-en-Ciel",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_dff100dd75",
+      "start_seconds": 2844,
+      "end_seconds": 3035,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "STAY AWAY",
+      "title_canonical": "STAY AWAY",
+      "original_artist": "L'Arc-en-Ciel",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_02ad16b7a9",
+      "start_seconds": 3094,
+      "end_seconds": 3445,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "決戦スピリット",
+      "title_canonical": "決戦スピリット",
+      "original_artist": "CHiCO with HoneyWorks",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_60f957a94d",
+      "start_seconds": 3451,
+      "end_seconds": 3725,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Taut Hati",
+      "title_canonical": "Taut Hati",
+      "original_artist": "Moona Hoshinova",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 193,
+      "end_seconds": 565,
+      "title_zh_tw": "寶寶造型開場與聲音調整",
+      "summary_zh_tw": "以愚人節迷你寶寶造型登場，與觀眾確認音效與延遲設定後展開歌回。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3726,
+      "end_seconds": 3815,
+      "title_zh_tw": "謝幕道別",
+      "summary_zh_tw": "感謝觀眾收看本次特別造型歌回，並以可愛語氣向大家道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w3-b020",
+  "source_generated_at": "2026-12-14T07:30:00Z"
+}

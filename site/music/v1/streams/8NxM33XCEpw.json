@@ -1,0 +1,310 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "8NxM33XCEpw",
+  "channel_id": "UC1opHUrw8rvnsadT-iGp7Cg",
+  "channel_name": "Minato Aqua",
+  "group": "JP",
+  "member_status": "graduated",
+  "title": "【歌枠】新年さいしょの歌枠！！縦型でやってみる！【湊あくあ/ホロライブ】",
+  "published_at": "2024-01-04T15:51:23Z",
+  "duration_seconds": 8343,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Minato Aqua"
+  ],
+  "stream_summary_zh_tw": "本場為湊阿夸 2024 年首次歌回暨首次嘗試直式畫面直播，共演唱 11 首曲目，涵蓋〈可愛くてごめん〉、〈美少女無罪♡パイレーツ〉、〈粛清!! ロリ神レクイエム☆〉、〈強風オールバック〉（含直笛演奏）、〈アイドル〉等 2023 年熱門流行曲，並挑戰憑印象初唱〈勇者〉、〈唱〉與〈晩餐歌〉，後半段更進行長篇超級留言互動與動畫同時視聽預告。",
+  "track_count": 11,
+  "playable_track_count": 11,
+  "talk_chapter_count": 13,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_516da7f90d",
+      "start_seconds": 361,
+      "end_seconds": 582,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "♪可愛くてごめん / Kawaikute Gomen",
+      "title_canonical": "可愛くてごめん",
+      "original_artist": "HoneyWorks feat. かぴ",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_b484d62b7f",
+      "start_seconds": 639,
+      "end_seconds": 862,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "♪びしょパイ / Bishoujo Muzai Pirates",
+      "title_canonical": "美少女無罪♡パイレーツ",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_b2e9645106",
+      "start_seconds": 937,
+      "end_seconds": 1212,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "♪ロリ神 / Shukusei! Loli Kami Requiem",
+      "title_canonical": "粛清!! ロリ神レクイエム☆",
+      "original_artist": "しぐれうい",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_718f90d394",
+      "start_seconds": 1307,
+      "end_seconds": 1448,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "♪強風 / Powerful Wind, Slicked-back Hair",
+      "title_canonical": "強風オールバック",
+      "original_artist": "ゆこぴ feat. 歌愛ユキ",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": "含直笛（木笛）演奏",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_561cfeab3f",
+      "start_seconds": 1510,
+      "end_seconds": 1720,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "♪アイドル / Idol",
+      "title_canonical": "アイドル",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_12006cec48",
+      "start_seconds": 1786,
+      "end_seconds": 1985,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "♪勇者 / The Brave",
+      "title_canonical": "勇者",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": "ミリしら（初挑戰）",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_be8a0957eb",
+      "start_seconds": 2135,
+      "end_seconds": 2334,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "♪青のすみか / Ao no Sumika",
+      "title_canonical": "青のすみか",
+      "original_artist": "キタニタツヤ",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_b67a09ef97",
+      "start_seconds": 2387,
+      "end_seconds": 2593,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "♪唱 / Show",
+      "title_canonical": "唱",
+      "original_artist": "Ado",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": "ミリしら（憑印象初唱）",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_8147b990c6",
+      "start_seconds": 2671,
+      "end_seconds": 2872,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "♪晩餐歌 / Bansanka",
+      "title_canonical": "晩餐歌",
+      "original_artist": "tuki.",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": "ミリしら（憑印象初唱）",
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_63799ee32e",
+      "start_seconds": 2995,
+      "end_seconds": 3266,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "♪花の塔 / Tower of Flower",
+      "title_canonical": "花の塔",
+      "original_artist": "さユり",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_34e28402db",
+      "start_seconds": 3515,
+      "end_seconds": 3731,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "♪きゅうくらりん / Kyu-kurarin",
+      "title_canonical": "きゅうくらりん",
+      "original_artist": "いよわ feat. 可不",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 360,
+      "title_zh_tw": "開場問候與首次直式歌回 OBS 設定插曲",
+      "summary_zh_tw": "終於順利開播後向觀眾致歉，說明為了進行第二次直式直播而將 OBS 降版才成功開台，調整音量與回音效果後，決定從〈可愛くてごめん〉開始暖嗓。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 583,
+      "end_seconds": 638,
+      "title_zh_tw": "調整音量與選定 2023 年熱門曲主題",
+      "summary_zh_tw": "確認麥克風與伴奏音量比例後，表示本場想多唱去年（2023 年）流行的歌曲，接著點唱寶鐘瑪琳的〈美少女無罪♡パイレーツ〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 863,
+      "end_seconds": 936,
+      "title_zh_tw": "〈美少女無罪♡パイレーツ〉感想與〈粛清!! ロリ神レクイエム☆〉預告",
+      "summary_zh_tw": "聊到為了聖誕歌回而看過 MV，稱讚動畫製作相當用心，接著帶來另一首在 VTuber 圈爆紅的〈粛清!! ロリ神レクイエム☆〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1213,
+      "end_seconds": 1306,
+      "title_zh_tw": "「道歉」互動與準備直笛",
+      "summary_zh_tw": "問觀眾有沒有好好跟著喊對不起，接著預告下一首去年熱門曲需要用到直笛（木笛）來演奏〈強風オールバック〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1449,
+      "end_seconds": 1509,
+      "title_zh_tw": "直笛表現自評與〈アイドル〉開場",
+      "summary_zh_tw": "滿意自己的直笛吹奏表現，緊接著演唱去年最具代表性的熱門曲目 YOASOBI〈アイドル〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 1721,
+      "end_seconds": 1785,
+      "title_zh_tw": "「ゲッター」口號玩梗與初挑戰《葬送的芙莉蓮》〈勇者〉",
+      "summary_zh_tw": "笑談剛剛不小心喊了「ゲッター」口號，接著說明從這首開始進入「憑印象初唱（ミリしら）」挑戰，並演唱話題動畫《葬送的芙莉蓮》片頭曲〈勇者〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 1986,
+      "end_seconds": 2134,
+      "title_zh_tw": "〈勇者〉C 段感想與《咒術迴戰》音樂喜好",
+      "summary_zh_tw": "大讚〈勇者〉的 C 段旋律搭配芙莉蓮劇情超級感人，隨後聊到自己也很喜歡《咒術迴戰》澀谷事變的片尾曲與羊文學的〈more than words〉，並挑戰片頭曲〈青のすみか〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 2335,
+      "end_seconds": 2386,
+      "title_zh_tw": "「憑印象初唱」〈唱〉挑戰預告",
+      "summary_zh_tw": "預告下一首是觀眾呼聲很高的 Ado〈唱〉，並先打預防針表示這首真的只能憑印象硬唱，請大家多多包涵。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 2594,
+      "end_seconds": 2670,
+      "title_zh_tw": "〈唱〉苦戰感想與〈晩餐歌〉預告",
+      "summary_zh_tw": "笑說〈唱〉實在太難、沒能順利跟上節奏還差點唱成〈ultra soul〉，接著繼續挑戰同樣只憑印象演唱的熱門曲〈晩餐歌〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 2873,
+      "end_seconds": 2994,
+      "title_zh_tw": "2023 熱門曲單元結尾與點歌〈花の塔〉",
+      "summary_zh_tw": "總結前面的流行歌單元並聊到原本想練〈人マニア〉但太難而放棄，接著切入一般點歌時段演唱〈花の塔〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 3267,
+      "end_seconds": 3514,
+      "title_zh_tw": "紫咲詩音 LINE 回覆、誤點短片插曲與〈きゅうくらりん〉點歌",
+      "summary_zh_tw": "提到紫咲詩音最近會聽這首並已回覆對方的 LINE 貼圖，中途不小心誤點到短片後，順應聊天室大量點歌挑選了〈きゅうくらりん〉作為本場最後一首歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 12,
+      "start_seconds": 3732,
+      "end_seconds": 4328,
+      "title_zh_tw": "Twitch 動畫同時視聽企劃預告",
+      "summary_zh_tw": "意外發現總共唱了 11 首卻只花約一小時，說明首次直式歌回雖有點手忙腳亂但很順利，並預告週末（優先週六晚間 8 點）將在 Twitch 使用 Watch Party 舉辦某部一季 12 至 13 話近期動畫的同時視聽馬拉松。",
+      "clips": []
+    },
+    {
+      "chapter_index": 13,
+      "start_seconds": 4329,
+      "end_seconds": 8342,
+      "title_zh_tw": "超級留言念名、新年抽籤與長篇雜談",
+      "summary_zh_tw": "切換至近距離鏡頭開始朗讀超級留言與會員感謝，內容涵蓋新年抽到中吉、遊戲《AQUARIUM》在 Comiket 的參展迴響、各成員歌回選曲差異、熱烈討論《Code Geass 反叛的魯路修》結局與「敗犬女主角」偏好、推薦《機動戰士鋼彈 SEED》補番進度，以及最後玩了「大天使阿夸占卜」與「阿夸貼臉」玩笑後道別關台。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b003",
+  "source_generated_at": "2026-12-14T05:08:00Z"
+}

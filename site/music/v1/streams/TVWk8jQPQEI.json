@@ -1,0 +1,314 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "TVWk8jQPQEI",
+  "channel_id": "UCHsx4Hqa-1ORjQTh9TYDhww",
+  "channel_name": "Takanashi Kiara",
+  "group": "EN",
+  "member_status": "active",
+  "title": "【OFFCOLLAB】KARAOKE to hype up the fes!!!!!!! #holomyth",
+  "published_at": "2024-03-14T09:01:01Z",
+  "duration_seconds": 6551,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Takanashi Kiara",
+    "Mori Calliope",
+    "Ninomae Ina'nis",
+    "Watson Amelia",
+    "Gawr Gura"
+  ],
+  "stream_summary_zh_tw": "hololive English -Myth- 在日本齊聚舉辦的線下連動歌回，為即將登場的 hololive 5th fes. 暖身炒熱氣氛。前半段由小鳥遊琪亞拉、森美聲、一伊那爾棲與華生艾米莉亞輪流合唱團曲與個人原創曲，後半段古拉加入完成全員合體，一路歡唱 14 首曲目到安可。",
+  "track_count": 14,
+  "playable_track_count": 14,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_961ff24b84",
+      "start_seconds": 690,
+      "end_seconds": 880,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Journey Like a Thousand Years",
+      "title_canonical": "Journey Like a Thousand Years",
+      "original_artist": "hololive English -Myth-",
+      "singers": [
+        "Takanashi Kiara",
+        "Mori Calliope",
+        "Ninomae Ina'nis",
+        "Watson Amelia"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_134c15b010",
+      "start_seconds": 1216,
+      "end_seconds": 1410,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Mogu Mogu YUMMY!",
+      "title_canonical": "もぐもぐYUMMY!",
+      "original_artist": "猫又おかゆ",
+      "singers": [
+        "Mori Calliope",
+        "Watson Amelia"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_92343d7c0d",
+      "start_seconds": 1548,
+      "end_seconds": 1725,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "DO U",
+      "title_canonical": "DO U",
+      "original_artist": "Takanashi Kiara",
+      "singers": [
+        "Takanashi Kiara",
+        "Mori Calliope"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_19eceb1ad4",
+      "start_seconds": 1911,
+      "end_seconds": 2103,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "GHOST",
+      "title_canonical": "GHOST",
+      "original_artist": "星街すいせい",
+      "singers": [
+        "Ninomae Ina'nis",
+        "Mori Calliope"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_38fc7f725a",
+      "start_seconds": 2270,
+      "end_seconds": 2458,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "SPARKS",
+      "title_canonical": "SPARKS",
+      "original_artist": "Takanashi Kiara",
+      "singers": [
+        "Takanashi Kiara",
+        "Watson Amelia"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_3450032c6b",
+      "start_seconds": 2865,
+      "end_seconds": 3092,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Non-Fiction",
+      "title_canonical": "Non-Fiction",
+      "original_artist": "hololive English -Myth-",
+      "singers": [
+        "Takanashi Kiara",
+        "Mori Calliope",
+        "Ninomae Ina'nis",
+        "Watson Amelia"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_4ccee8b926",
+      "start_seconds": 3240,
+      "end_seconds": 3515,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "end of a life",
+      "title_canonical": "end of a life",
+      "original_artist": "Mori Calliope",
+      "singers": [
+        "Mori Calliope",
+        "Watson Amelia"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_07ab52dd6f",
+      "start_seconds": 3650,
+      "end_seconds": 3880,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ReUnion",
+      "title_canonical": "ReUnion",
+      "original_artist": "hololive English -Myth-",
+      "singers": [
+        "Takanashi Kiara",
+        "Mori Calliope",
+        "Ninomae Ina'nis",
+        "Watson Amelia"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_961ff24b84",
+      "start_seconds": 4130,
+      "end_seconds": 4339,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Journey Like a Thousand Years",
+      "title_canonical": "Journey Like a Thousand Years",
+      "original_artist": "hololive English -Myth-",
+      "singers": [
+        "Takanashi Kiara",
+        "Mori Calliope",
+        "Ninomae Ina'nis",
+        "Watson Amelia",
+        "Gawr Gura"
+      ],
+      "version_note": "五人全員合唱版",
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_e6d13da20b",
+      "start_seconds": 4455,
+      "end_seconds": 4630,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Violet",
+      "title_canonical": "Violet",
+      "original_artist": "Ninomae Ina'nis",
+      "singers": [
+        "Ninomae Ina'nis",
+        "Watson Amelia"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_a704b6bfe4",
+      "start_seconds": 4770,
+      "end_seconds": 4955,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ChikuTaku",
+      "title_canonical": "ChikuTaku",
+      "original_artist": "Watson Amelia",
+      "singers": [
+        "Watson Amelia",
+        "Takanashi Kiara"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_c332aa87b4",
+      "start_seconds": 5071,
+      "end_seconds": 5312,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Retrospective",
+      "title_canonical": "Retrospective",
+      "original_artist": "Takanashi Kiara",
+      "singers": [
+        "Takanashi Kiara",
+        "Mori Calliope",
+        "Ninomae Ina'nis",
+        "Watson Amelia",
+        "Gawr Gura"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_1aa47a8f60",
+      "start_seconds": 5481,
+      "end_seconds": 5745,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Our Bright Parade",
+      "title_canonical": "Our Bright Parade",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Takanashi Kiara",
+        "Mori Calliope",
+        "Ninomae Ina'nis",
+        "Watson Amelia",
+        "Gawr Gura"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_134c15b010",
+      "start_seconds": 6080,
+      "end_seconds": 6248,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Mogu Mogu YUMMY!",
+      "title_canonical": "もぐもぐYUMMY!",
+      "original_artist": "猫又おかゆ",
+      "singers": [
+        "Gawr Gura",
+        "Takanashi Kiara",
+        "Mori Calliope",
+        "Ninomae Ina'nis",
+        "Watson Amelia"
+      ],
+      "version_note": "安可曲",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 690,
+      "title_zh_tw": "線下集合開場與閒聊",
+      "summary_zh_tw": "琪亞拉、美聲、伊那與艾米莉亞在日本會合開播，測試麥克風與卡拉OK設備並與聊天室熱鬧互動。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3880,
+      "end_seconds": 4130,
+      "title_zh_tw": "古拉加入與全員合體",
+      "summary_zh_tw": "古拉於直播中段抵達現場會合，五位 Myth 成員終於齊聚並準備再度合唱團曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 5745,
+      "end_seconds": 6551,
+      "title_zh_tw": "安可互動與收尾告別",
+      "summary_zh_tw": "在五人合唱《Our Bright Parade》後回應觀眾安可，加碼歡唱《Mogu Mogu YUMMY!》並向大家喊話期待 5th fes. 相見。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w3-b021",
+  "source_generated_at": "2026-12-14T07:24:30Z"
+}

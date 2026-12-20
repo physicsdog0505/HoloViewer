@@ -1,0 +1,320 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "bURsNkJBum8",
+  "channel_id": "UCvInZx9h3jC2JzsIzoOebWg",
+  "channel_name": "Shiranui Flare",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【重大告知】Ver3.0お披露目＆歌枠🎤【不知火フレア/ホロライブ】",
+  "published_at": "2023-09-15T13:13:58Z",
+  "duration_seconds": 3952,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Shiranui Flare"
+  ],
+  "stream_summary_zh_tw": "不知火フレア的 Ver3.0 表情與功能展示暨歌回，演唱了《夏の幻》、《可愛くてごめん》、《シル・ヴ・プレジデント》、《いつも何度でも》、《アイドル》、《1/2》、《めざせポケモンマスター》、《夏祭り》與《リライト》共 9 首歌曲（曲首字暗藏縱向藏頭詩「なつかしいあにめまつり」），並在最後重大告知 9 月 22 日舉辦 4 週年「平成初期動畫歌祭」紀念 LIVE。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 10,
+  "clip_count": 5,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_c18f8933ab",
+      "start_seconds": 558,
+      "end_seconds": 792,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夏の幻",
+      "title_canonical": "夏の幻",
+      "original_artist": "GARNET CROW",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_516da7f90d",
+      "start_seconds": 853,
+      "end_seconds": 1050,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "可愛くてごめん",
+      "title_canonical": "可愛くてごめん",
+      "original_artist": "HoneyWorks feat. かぴ",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_de031500d0",
+      "start_seconds": 1158,
+      "end_seconds": 1342,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シル・ヴ・プレジデント",
+      "title_canonical": "シル・ヴ・プレジデント",
+      "original_artist": "P丸様。",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_9071892fbf",
+      "start_seconds": 1367,
+      "end_seconds": 1572,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "いつも何度でも",
+      "title_canonical": "いつも何度でも",
+      "original_artist": "木村弓",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_561cfeab3f",
+      "start_seconds": 1622,
+      "end_seconds": 1818,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アイドル",
+      "title_canonical": "アイドル",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_7207baf0f3",
+      "start_seconds": 1860,
+      "end_seconds": 2155,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "1/2",
+      "title_canonical": "1/2",
+      "original_artist": "川本真琴",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_03b286c580",
+      "start_seconds": 2171,
+      "end_seconds": 2400,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "めざせポケモンマスター",
+      "title_canonical": "めざせポケモンマスター",
+      "original_artist": "松本梨香",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_fe6510e93b",
+      "start_seconds": 2520,
+      "end_seconds": 2742,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夏祭り",
+      "title_canonical": "夏祭り",
+      "original_artist": "Whiteberry",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_1026e774d4",
+      "start_seconds": 2791,
+      "end_seconds": 2986,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "リライト",
+      "title_canonical": "リライト",
+      "original_artist": "ASIAN KUNG-FU GENERATION",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 556,
+      "title_zh_tw": "開場待機與 Ver3.0 模組微調展示",
+      "summary_zh_tw": "播放原創曲《アトリエ》待機後登場問候，切換至 Ver3.0 新模組並測試頭部與身體可動範圍，預告最後有重大告知。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 792,
+      "end_seconds": 852,
+      "title_zh_tw": "Ver3.0 愛心眼表情測試",
+      "summary_zh_tw": "唱完《夏の幻》後展示 Ver3.0 的愛心眼表情與近距離陰影效果。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1050,
+      "end_seconds": 1157,
+      "title_zh_tw": "Ver3.0 吐舌與水汪汪大眼展示",
+      "summary_zh_tw": "應觀眾要求展示 Ver3.0 吐舌與水汪汪大眼等可愛表情變化。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1342,
+      "end_seconds": 1366,
+      "title_zh_tw": "雲霄飛車歌單預告",
+      "summary_zh_tw": "笑稱今天歌單像雲霄飛車一樣起伏很大，接下來改唱抒情曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1572,
+      "end_seconds": 1621,
+      "title_zh_tw": "《神隱少女》閒聊",
+      "summary_zh_tw": "表示很想重看《神隱少女》，隨後進入下一首歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 1818,
+      "end_seconds": 1859,
+      "title_zh_tw": "嗆到道歉與新學曲目預告",
+      "summary_zh_tw": "唱完《アイドル》後因嗆到稍微咳嗽致歉，預告接下來要唱首次挑戰的歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 2155,
+      "end_seconds": 2170,
+      "title_zh_tw": "現學感想與銜接《めざせポケモンマスター》",
+      "summary_zh_tw": "笑說《1/2》是剛剛才學的，立刻進入下一首寶可夢主題曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 2400,
+      "end_seconds": 2519,
+      "title_zh_tw": "色違小火焰猴梗與《夏祭り》重開",
+      "summary_zh_tw": "自嘲曾色違挑戰失敗的往事，選唱應景的《夏祭り》並因集中線特效卡頓而重新開唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 2742,
+      "end_seconds": 2790,
+      "title_zh_tw": "最後一首與重大告知預告",
+      "summary_zh_tw": "關掉集中線特效，預告唱完最後一首歌就會揭曉重大告知。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 2986,
+      "end_seconds": 3952,
+      "title_zh_tw": "重大告知：4 週年紀念 LIVE 與 Ver3.0 配件展示",
+      "summary_zh_tw": "公開預告片宣布 9 月 22 日 21:00 舉辦 4 週年「平成初期動畫歌祭」LIVE（揭露當天歌單藏頭詩暗示與第一位嘉賓白上フブキ），隨後展示 Ver3.0 鍵盤、繪圖板、哭泣與病嬌眼神等新功能並以《SKYSONAR》片尾曲作結。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "8eMEgxi1E9k",
+      "title": "邊歌回邊披露3.0~開場即皮皮火w 然後4周年紀念Live是平成初期令人懷念的動畫歌曲唷!! 不知火フレア/不知火芙蕾雅】",
+      "channel_name": "星火(セイカ) Clip",
+      "published_at": null,
+      "duration_seconds": 448,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "9YjACpQS3W4",
+      "title": "【ホロライブ切り抜き】不知火フレアLive2D 3.0お披露目のここ好きまとめ",
+      "channel_name": "初風",
+      "published_at": null,
+      "duration_seconds": 140,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "B01JIeuMwdA",
+      "title": "【ホロライブ切り抜き】まさかの縦読みを仕込んだフレアちゃん4周年記念ライブ告知歌枠ダイジェスト【不知火フレア】",
+      "channel_name": "ERAN",
+      "published_at": null,
+      "duration_seconds": 209,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Eyyn6YBqVQw",
+      "title": "어딘가 위험해 보이는 후레아 3.0",
+      "channel_name": "엘새 エルセ",
+      "published_at": null,
+      "duration_seconds": 193,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "NTkQEmNb9hA",
+      "title": "浮気をしたエルフレを氷のような冷たい目で見つめる不知火フレア【不知火フレア/ホロライブ切り抜き】",
+      "channel_name": "Flare road LINDA [不知火フレア切り抜き]",
+      "published_at": null,
+      "duration_seconds": 238,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b013",
+  "source_generated_at": "2026-12-14T08:50:00Z"
+}

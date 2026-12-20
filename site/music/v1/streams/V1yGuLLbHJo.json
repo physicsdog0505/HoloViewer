@@ -1,0 +1,494 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "V1yGuLLbHJo",
+  "channel_id": "UC7fk0CB07ly8oSl0aqKkqFg",
+  "channel_name": "Nakiri Ayame",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】まぼろしの歌枠・・？【百鬼あやめ/ホロライブ】",
+  "published_at": "2026-04-29T14:59:58Z",
+  "duration_seconds": 10006,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Nakiri Ayame"
+  ],
+  "stream_summary_zh_tw": "本場為百鬼あやめ睽違約兩個月舉辦的突擊歌回，相較平時十首左右的歌單，本場一口氣熱唱十五首曲目。開場在調整雙重回音效果後以『空色デイズ』暖身，接著演唱 =LOVE 的『とくべチュ、して』與可愛系『おねがいダーリン』、並首度在直播完整唱完『ワールドイズマイン』。中段連發 BUMP OF CHICKEN 的『ray』與『アカシア』、結束バンド『星座になれたら』、ヨルシカ『花に亡霊』與 YOASOBI『勇者』，其中『アカシア』因後半忘詞笑場被她自嘲把 Emo 唱成了「Mega 進化」。後半段接連獻唱『熱情のスペクトラム』、『God knows...』、『さよならメモリーズ』、『Last Stardust』、偶像快嘴曲『倍倍FIGHT!』，最後以『春擬き』壓軸。唱完後長達五十分鐘的 Super Chat 感謝雜談中，她分享聲樂課從看懂基本節奏與視譜練起的近況、喝番茄汁配水補水習慣、對萩餅半搗米粒口感的堅持、狂轉《魔法少女小圓》靈魂寶石轉蛋趣事、低氣壓頭暈與黃金週出遊計劃，並暖心鼓勵車禍復健中的粉絲後道別下播。",
+  "track_count": 15,
+  "playable_track_count": 15,
+  "talk_chapter_count": 23,
+  "clip_count": 3,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_aaa2cb58a6",
+      "start_seconds": 673,
+      "end_seconds": 925,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "空色デイズ",
+      "title_canonical": "空色デイズ",
+      "original_artist": "中川翔子",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_ba9732c362",
+      "start_seconds": 1350,
+      "end_seconds": 1588,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "とくべチュ、して",
+      "title_canonical": "とくべチュ、して",
+      "original_artist": "=LOVE",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_ead3c1adae",
+      "start_seconds": 1691,
+      "end_seconds": 1888,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "おねがいダーリン",
+      "title_canonical": "おねがいダーリン",
+      "original_artist": "ナナホシ管弦楽団",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": "結尾口白台詞以極度平淡棒讀方式唸出並笑場",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_0b407a6c74",
+      "start_seconds": 2019,
+      "end_seconds": 2276,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ワールドイズマイン",
+      "title_canonical": "ワールドイズマイン",
+      "original_artist": "supercell feat. 初音ミク",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_96a404d0d9",
+      "start_seconds": 2557,
+      "end_seconds": 2857,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ray",
+      "title_canonical": "ray",
+      "original_artist": "BUMP OF CHICKEN",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": "調高女聲升調（+8）並搭配伴奏音源演唱",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_74f415ce6f",
+      "start_seconds": 2964,
+      "end_seconds": 3211,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アカシア",
+      "title_canonical": "アカシア",
+      "original_artist": "BUMP OF CHICKEN",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": "後半段因忘詞而笑場崩壞，笑稱把 Emo 唱成了 Mega 進化",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_a2370fa298",
+      "start_seconds": 3319,
+      "end_seconds": 3558,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "星座になれたら",
+      "title_canonical": "星座になれたら",
+      "original_artist": "結束バンド",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_fbc6af5cbb",
+      "start_seconds": 3686,
+      "end_seconds": 3927,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "花に亡霊",
+      "title_canonical": "花に亡霊",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_12006cec48",
+      "start_seconds": 4023,
+      "end_seconds": 4221,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "勇者",
+      "title_canonical": "勇者",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": "前奏處因忙著更新畫面歌單而略微慢半拍進歌",
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_beb751b545",
+      "start_seconds": 4324,
+      "end_seconds": 4548,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "熱情のスペクトラム",
+      "title_canonical": "熱情のスペクトラム",
+      "original_artist": "いきものがかり",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_3988f2361b",
+      "start_seconds": 4764,
+      "end_seconds": 5040,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "God knows...",
+      "title_canonical": "God knows...",
+      "original_artist": "涼宮ハルヒ（CV. 平野綾）",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_05395fce0e",
+      "start_seconds": 5197,
+      "end_seconds": 5571,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "さよならメモリーズ",
+      "title_canonical": "さよならメモリーズ",
+      "original_artist": "supercell",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_e5af958d8d",
+      "start_seconds": 5850,
+      "end_seconds": 6153,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "LAST STARDUST",
+      "title_canonical": "Last Stardust",
+      "original_artist": "Aimer",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_e9274edeeb",
+      "start_seconds": 6219,
+      "end_seconds": 6477,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "倍倍FIGHT!",
+      "title_canonical": "倍倍FIGHT!",
+      "original_artist": "CANDY TUNE",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_a94c5a9e37",
+      "start_seconds": 6659,
+      "end_seconds": 6927,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "春擬き",
+      "title_canonical": "春擬き",
+      "original_artist": "やなぎなぎ",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 295,
+      "end_seconds": 672,
+      "title_zh_tw": "開場問候、回顧睽違兩個月的歌回與連線、試音檢查",
+      "summary_zh_tw": "百鬼あやめ以雙馬尾造型登場，笑稱這次是距離上次已隔兩個月的「夢幻歌回」，完全沒事先排歌單只想依季節與氣氛開唱。途中關心起連向來網路最穩的巴西觀眾都出現轉圈卡頓，並聽取大家建議挑選『空色デイズ』當作暖身兼調音第一曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 926,
+      "end_seconds": 1349,
+      "title_zh_tw": "『空色デイズ』感想、雙重回音設定、聲樂課進展與漢堡排晚餐",
+      "summary_zh_tw": "唱完『空色デイズ』發現麥克風開了雙重回音便調整設定，聊起這一年半來每週上一堂聲樂課最近終於和原本看起來很嚴格的老師有新突破；接著分享開播前才剛急忙吃完漢堡排，搜尋 =LOVE『劇薬中毒』未果後改點『とくべチュ、して』並自誇曾與對方同台。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1589,
+      "end_seconds": 1690,
+      "title_zh_tw": "『とくべチュ、して』感想與搜尋『おねがいダーリン』",
+      "summary_zh_tw": "唱完後直呼唱歌好熱並想多唱可愛系歌曲，面對才兩首就喊「無怨無悔」的留言笑著吐槽太早了，接著在曲庫確認『おねがいダーリン』伴奏。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1889,
+      "end_seconds": 2018,
+      "title_zh_tw": "『おねがいダーリン』棒讀笑談與挑戰『ワールドイズマイン』",
+      "summary_zh_tw": "笑稱最後忘記台詞結果唸得超棒讀，把歌名填進畫面歌單後，決定挑戰以前從未在直播中好好唱完過的『ワールドイズマイン』。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2277,
+      "end_seconds": 2556,
+      "title_zh_tw": "『ワールドイズマイン』感想與設定『ray』升調音源",
+      "summary_zh_tw": "慶祝首度在直播把『ワールドイズマイン』唱到最後，隨後選唱 BUMP OF CHICKEN『ray』，因原本卡拉 OK 軟體找不到合適伴奏，便改用外接音源並確認女聲升調（+8）與平衡。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2858,
+      "end_seconds": 2963,
+      "title_zh_tw": "『ray』感想、抽中寶可夢卡牌新卡包與『アカシア』前導",
+      "summary_zh_tw": "感嘆『ray』尾奏超長，順勢聊起最近買寶可夢卡牌開箱的樂趣並炫耀抽中最新擴充包購買資格，接著試唱聯動代表曲『アカシア』。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 3212,
+      "end_seconds": 3318,
+      "title_zh_tw": "『アカシア』崩壞笑談與點唱『星座になれたら』挽回氣氛",
+      "summary_zh_tw": "大笑自己把感人神曲唱成搞笑節目效果，認為只要能讓大家噗哧一笑就達到直播的目的，接著趕緊點唱『星座になれたら』試圖搶救 Emo 氛圍。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 3559,
+      "end_seconds": 3685,
+      "title_zh_tw": "『星座になれたら』感想與挑選ヨルシカ『花に亡霊』",
+      "summary_zh_tw": "成功用『星座になれたら』拉回抒情氣場後，想唱ヨルシカ或 Aimer 的作品，最後選了久違未唱的『花に亡霊』。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 3928,
+      "end_seconds": 4022,
+      "title_zh_tw": "『花に亡霊』感想與動畫《葬送的芙莉蓮》『勇者』前導",
+      "summary_zh_tw": "唱完『花に亡霊』後坦承少唱一句歌詞並更新畫面歌單，提及一直想看還沒看的《葬送的芙莉蓮》，決定先獻唱主題曲『勇者』。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 4222,
+      "end_seconds": 4323,
+      "title_zh_tw": "『勇者』換氣哀號與詢問《七大罪》生物股長曲名",
+      "summary_zh_tw": "唱完『勇者』直呼完全找不到換氣點，接著想唱前陣子練過的《七大罪》片頭曲卻一時忘記歌名，靠觀眾提示才想起是『熱情のスペクトラム』。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 4549,
+      "end_seconds": 4763,
+      "title_zh_tw": "『熱情のスペクトラム』感想、聲樂進步心得與「老人會」名曲預告",
+      "summary_zh_tw": "表示最近唱歌變得順手許多，感謝觀眾無論何時總是溫柔稱讚她變厲害；隨後笑說要唱一首讓動畫老宅「大叔們」會心一笑的經典曲目，準備進『God knows...』。",
+      "clips": []
+    },
+    {
+      "chapter_index": 12,
+      "start_seconds": 5041,
+      "end_seconds": 5196,
+      "title_zh_tw": "『God knows...』感想與挑選 supercell『さよならメモリーズ』",
+      "summary_zh_tw": "喊著最後一段轉調高音唱到快「滅」掉，得知觀眾都很開心後情緒高漲，接著決定挑戰超難唱的 supercell 名曲『さよならメモリーズ』。",
+      "clips": []
+    },
+    {
+      "chapter_index": 13,
+      "start_seconds": 5572,
+      "end_seconds": 5849,
+      "title_zh_tw": "『さよならメモリーズ』高音突破與尋找 Aimer『Last Stardust』",
+      "summary_zh_tw": "高呼音調實在太高但還是撐著唱完了，隨後想起一開始就想唱的 Aimer 與 Fate 相關曲目，發現點歌軟體裡沒有『Last Stardust』後改用外部音源準備。",
+      "clips": []
+    },
+    {
+      "chapter_index": 14,
+      "start_seconds": 6154,
+      "end_seconds": 6218,
+      "title_zh_tw": "『Last Stardust』收尾與預告活力偶像曲『倍倍FIGHT!』",
+      "summary_zh_tw": "笑說間奏超長還忘記高音轉調處，接著想換口氣唱首歡快可愛的偶像歌，選了剛想起來的 CANDY TUNE『倍倍FIGHT!』。",
+      "clips": []
+    },
+    {
+      "chapter_index": 15,
+      "start_seconds": 6478,
+      "end_seconds": 6658,
+      "title_zh_tw": "『倍倍FIGHT!』喘氣檢討、統計今日已唱十五首與壓軸選曲",
+      "summary_zh_tw": "唱完快節奏偶像曲反倒喘到不行，數一數驚覺今天已經準備唱到第 15 首（遠超平常約 10 首的量），最後挑了一首超懷舊的『春擬き』當作壓軸。",
+      "clips": []
+    },
+    {
+      "chapter_index": 16,
+      "start_seconds": 6928,
+      "end_seconds": 7212,
+      "title_zh_tw": "壓軸『春擬き』感想與第一批 Super Chat 唸名感謝",
+      "summary_zh_tw": "唱完『春擬き』後分享今天其實在開歌回還是玩《惡靈古堡》之間猶豫很久，最後慶幸久違地開唱非常舒暢，切換成黑底模式後開始逐一唸名感謝前半場的 Super Chat。",
+      "clips": []
+    },
+    {
+      "chapter_index": 17,
+      "start_seconds": 7213,
+      "end_seconds": 7496,
+      "title_zh_tw": "最新衣裝介紹、番茄汁配水補水法與小吐槽",
+      "summary_zh_tw": "介紹身上的最新衣裝與久違的雙馬尾造型，並分享自己為了多喝水而「喝一口番茄汁再喝一大口水沖掉味道」的補水秘訣，還聊到為了提高茄紅素吸收改在飯後喝，以及聽到「在會議中偷嘖被發現」留言時大爆笑。",
+      "clips": []
+    },
+    {
+      "chapter_index": 18,
+      "start_seconds": 7497,
+      "end_seconds": 7956,
+      "title_zh_tw": "唱歌樂趣與聲樂課心得、粉絲巡禮福井與現場門票話題",
+      "summary_zh_tw": "坦白過去有時會因唱不好而沒辦法百分之百享受唱歌，但近期上聲樂課後逐漸找回快樂與成就感；看到有粉絲特地去福井外景地聖地巡禮並住進同一間飯店吃鍋，還打趣問晚上去廁所會不會怕，並婉謝把高額打賞當「演唱會門票」的心意。",
+      "clips": []
+    },
+    {
+      "chapter_index": 19,
+      "start_seconds": 7957,
+      "end_seconds": 8320,
+      "title_zh_tw": "會員贈禮感謝、哈利波特拖延症與漢字唸法趣事",
+      "summary_zh_tw": "感謝新加入會員與贈送會籍的觀眾，自嘲不想面對完結總是逃避去看《哈利波特》最後幾集；途中唸到「小籠包」漢字與各種難字暱稱卡關，笑著對名字被自動唸錯的觀眾致歉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 20,
+      "start_seconds": 8321,
+      "end_seconds": 8785,
+      "title_zh_tw": "萩餅粒感偏好、聲樂課幼幼班級視譜練習與『アカシア』檢討",
+      "summary_zh_tw": "看到電視節目介紹萩餅後突然嘴饞，但坦言自己不喜歡「半殺し」（保留一半米粒）的口感比較愛麻糬；接著爆笑自曝根本看不懂五線譜，最近在聲樂課被老師安排做宛如幼兒園／小學生等級的打拍子與視唱音階練習，也承諾下次會把『アカシア』練熟再重唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 21,
+      "start_seconds": 8786,
+      "end_seconds": 9220,
+      "title_zh_tw": "低氣壓頭暈與黃金週出遊預告、《魔法少女小圓》靈魂寶石轉蛋趣事",
+      "summary_zh_tw": "感嘆最近一週低氣壓太強容易頭暈，分享自己已喝中藥調理並期待明天黃金週出門走走；隨後興奮大聊最近狂轉《魔法少女小圓》靈魂寶石吊飾轉蛋，接連抽中三個小圓與兩個外觀黑到分不清是不是「濁化隱藏版」的小焰寶石。",
+      "clips": []
+    },
+    {
+      "chapter_index": 22,
+      "start_seconds": 9221,
+      "end_seconds": 9610,
+      "title_zh_tw": "靈魂寶石紫光實測、福井飯店廁所後續與車禍復健粉絲暖心打氣",
+      "summary_zh_tw": "現場拿燈光照射確認小焰靈魂寶石透出紫色光澤，並與正在福井同一間飯店過夜的觀眾即時互動；唸到一名遭遇嚴重車禍正在復健準備吃第一頓正常餐的粉絲留言後，心疼地推薦吃蔬菜營養滿分的火鍋並送上真摯祝福。",
+      "clips": []
+    },
+    {
+      "chapter_index": 23,
+      "start_seconds": 9611,
+      "end_seconds": 10002,
+      "title_zh_tw": "轉職與大阪聖地巡禮祝福、新大阪車站安全海報趣聞與道別收播",
+      "summary_zh_tw": "祝賀剛轉職並準備去大阪聖地巡禮的粉絲一切順利，聽到鐵道工作人員笑稱在執勤時看到新大阪車站防墜海報上的自己忍不住想喊可愛，幽默提醒「不能大聲喊出來、只能極小聲自言自語」。最後提及新床鋪快送到、近期可能有聯動及《惡靈古堡》直播預告，向大家道晚安並收播。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "MdJsbtf0-54",
+      "title": "舌打ち失敗エピソードに爆笑するあやめ【百鬼あやめ/ホロライブ切り抜き】",
+      "channel_name": "ホロ切り抜き編集室・天然甘栗",
+      "published_at": null,
+      "duration_seconds": 24,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "_Ydql4XrRTA",
+      "title": "阿鬼看到這SC直接笑瘋www  #百鬼あやめ  #vtuber  #百鬼綾目 #百鬼あやめ切り抜き",
+      "channel_name": "江玉",
+      "published_at": null,
+      "duration_seconds": 24,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "kEvJJx44ImM",
+      "title": "余才不是宅宅 #百鬼あやめ  #vtuber  #百鬼綾目 #百鬼あやめ切り抜き",
+      "channel_name": "江玉",
+      "published_at": null,
+      "duration_seconds": 22,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w1-b013",
+  "source_generated_at": "2026-12-13T18:27:28Z"
+}

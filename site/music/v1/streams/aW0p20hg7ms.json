@@ -1,0 +1,182 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "aW0p20hg7ms",
+  "channel_id": "UC10wVt6hoQiwySRhz7RdOUA",
+  "channel_name": "hololive ReGLOSS",
+  "group": "Official",
+  "member_status": "official_group",
+  "title": "冬だ！年末だ！カラオケだ！【#ReGLOSS3Dカラオケ】",
+  "published_at": "2024-12-09T11:05:21Z",
+  "duration_seconds": 3629,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "火威青",
+    "音乃瀬奏",
+    "一条莉々華",
+    "儒烏風亭らでん",
+    "轟はじめ"
+  ],
+  "stream_summary_zh_tw": "hololive DEV_IS 所屬組合 ReGLOSS 五位成員齊聚的年末 3D 卡拉OK 特別直播，輪番熱唱《Bling-Bang-Bang-Born》、《クリスマスソング》、《はいよろこんで》、《粉雪》與《アイドル》等熱門曲目，最後以團體原創曲《bvdiz (バディーズ)》壓軸並帶來實體活動與周邊合作告知。",
+  "track_count": 7,
+  "playable_track_count": 7,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_a60f25e5e5",
+      "start_seconds": 462,
+      "end_seconds": 625,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Bling-Bang-Bang-Born",
+      "title_canonical": "Bling-Bang-Bang-Born",
+      "original_artist": "Creepy Nuts",
+      "singers": [
+        "火威青",
+        "音乃瀬奏",
+        "一条莉々華",
+        "儒烏風亭らでん",
+        "轟はじめ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_99d70ae68b",
+      "start_seconds": 877,
+      "end_seconds": 1150,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "クリスマスソング",
+      "title_canonical": "クリスマスソング",
+      "original_artist": "back number",
+      "singers": [
+        "音乃瀬奏",
+        "一条莉々華"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_d9bf79d588",
+      "start_seconds": 1420,
+      "end_seconds": 1573,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "はいよろこんで",
+      "title_canonical": "はいよろこんで",
+      "original_artist": "こっちのけんと",
+      "singers": [
+        "火威青",
+        "音乃瀬奏",
+        "一条莉々華",
+        "儒烏風亭らでん",
+        "轟はじめ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_c05b0e47f6",
+      "start_seconds": 1740,
+      "end_seconds": 1980,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "スターマイン",
+      "title_canonical": "スターマイン",
+      "original_artist": "Da-iCE",
+      "singers": [
+        "火威青",
+        "音乃瀬奏",
+        "一条莉々華",
+        "儒烏風亭らでん",
+        "轟はじめ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_6f50273864",
+      "start_seconds": 2124,
+      "end_seconds": 2430,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "粉雪",
+      "title_canonical": "粉雪",
+      "original_artist": "レミオロメン",
+      "singers": [
+        "火威青",
+        "一条莉々華",
+        "轟はじめ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_e98516d308",
+      "start_seconds": 2520,
+      "end_seconds": 2745,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "愛包ダンスホール",
+      "title_canonical": "愛包ダンスホール",
+      "original_artist": "HIMEHINA",
+      "singers": [
+        "音乃瀬奏",
+        "儒烏風亭らでん"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_48ff07c713",
+      "start_seconds": 2875,
+      "end_seconds": 3022,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "bvdiz (バディーズ)",
+      "title_canonical": "bvdiz (バディーズ)",
+      "original_artist": "ReGLOSS",
+      "singers": [
+        "火威青",
+        "音乃瀬奏",
+        "一条莉々華",
+        "儒烏風亭らでん",
+        "轟はじめ"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": null,
+      "title_zh_tw": "ReGLOSS 年末 3D 卡拉OK 開場",
+      "summary_zh_tw": "ReGLOSS 五位成員集合開場問候，炒熱年末 3D 卡拉OK 氣氛。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 0,
+      "end_seconds": null,
+      "title_zh_tw": "活動與聯名周邊告知及謝幕",
+      "summary_zh_tw": "分享 ReGLOSS 周邊、廣播公開錄音與 Sweets Paradise 聯名咖啡廳等消息後結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w3-b004",
+  "source_generated_at": "2026-12-13T19:25:00Z"
+}

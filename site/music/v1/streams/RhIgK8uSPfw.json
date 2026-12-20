@@ -1,0 +1,62 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "RhIgK8uSPfw",
+  "channel_id": "UCa9Y57gfeY0Zro_noHRVrnw",
+  "channel_name": "Himemori Luna",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【 お家3D 】サンタルーナがやって来た！💜🎅 Karaokeも歌うのら🎶【#姫森ルーナ/ホロライブ】",
+  "published_at": "2021-12-18T17:42:00Z",
+  "duration_seconds": 5504,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Himemori Luna"
+  ],
+  "stream_summary_zh_tw": "姫森ルーナ的居家 3D 聖誕企劃直播，前半段展示聖誕節裝飾房間（包含白天、夜晚與深夜光影模式）以及全新性感可愛風聖誕裝扮與馴鹿配件，尾聲獻唱聖誕童謠〈あわてんぼうのサンタクロース〉並進行 Super Chat 感謝。",
+  "track_count": 1,
+  "playable_track_count": 1,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_e7573b05c9",
+      "start_seconds": 4090,
+      "end_seconds": 4278,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "あわてんぼうのサンタクロース",
+      "title_canonical": "あわてんぼうのサンタクロース",
+      "original_artist": "童謡",
+      "singers": [
+        "Himemori Luna"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 176,
+      "end_seconds": 4000,
+      "title_zh_tw": "居家 3D 聖誕房間與聖誕裝扮お披露目",
+      "summary_zh_tw": "展示全新聖誕裝飾房間的三種時段光影，並換上聖誕老人新衣裝與馴鹿角配件，與觀眾互動擺拍。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 4280,
+      "end_seconds": 5435,
+      "title_zh_tw": "聖誕裝扮感言與 Super Chat 感謝",
+      "summary_zh_tw": "分享聖誕期間的配信預告並逐一唸讀 Super Chat 感謝觀眾支持後道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b062",
+  "source_generated_at": "2026-12-14T08:15:00Z"
+}

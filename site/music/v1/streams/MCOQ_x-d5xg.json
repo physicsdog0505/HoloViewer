@@ -1,0 +1,244 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "MCOQ_x-d5xg",
+  "channel_id": "UCp-5t9SrOQwXMU7iIjQfARg",
+  "channel_name": "Ookami Mio",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】新年初うた！歌っちゃうみょーん【ホロライブ/大神ミオ】",
+  "published_at": "2023-01-11T12:35:38Z",
+  "duration_seconds": 3977,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Ookami Mio"
+  ],
+  "stream_summary_zh_tw": "本場為 Ookami Mio 的 2023 年新年首次歌回，感冒康復後透過 10 首歌曲進行開嗓復健，曲目包含〈ベテルギウス〉、〈アイネクライネ〉、〈ひまわりの約束〉、〈魂のルフラン〉、〈雪の華〉、〈三日月〉與原創曲〈夜光通信〉等，最後以〈ノーザンクロス〉收尾並播放片尾動畫。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 5,
+  "clip_count": 1,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_1605a413e1",
+      "start_seconds": 141,
+      "end_seconds": 382,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ベテルギウス",
+      "title_canonical": "ベテルギウス",
+      "original_artist": "優里",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": "鋼琴伴奏版（含導唱旋律）",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_68269379c2",
+      "start_seconds": 493,
+      "end_seconds": 785,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アイネクライネ",
+      "title_canonical": "アイネクライネ",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": "鋼琴伴奏版 (+5 Key)",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_fa2f74e440",
+      "start_seconds": 870,
+      "end_seconds": 1167,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ひまわりの約束",
+      "title_canonical": "ひまわりの約束",
+      "original_artist": "秦基博",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": "鋼琴伴奏版 (+4 Key)",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_cfafc2ad9d",
+      "start_seconds": 1230,
+      "end_seconds": 1560,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "魂のルフラン",
+      "title_canonical": "魂のルフラン",
+      "original_artist": "高橋洋子",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_02253d9119",
+      "start_seconds": 1733,
+      "end_seconds": 2038,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "雪の華",
+      "title_canonical": "雪の華",
+      "original_artist": "中島美嘉",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_276c6f640f",
+      "start_seconds": 2135,
+      "end_seconds": 2400,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "三日月",
+      "title_canonical": "三日月",
+      "original_artist": "絢香",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_7dd0f0cdff",
+      "start_seconds": 2490,
+      "end_seconds": 2770,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "星が瞬くこんな夜に",
+      "title_canonical": "星が瞬くこんな夜に",
+      "original_artist": "supercell",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_e73b1d107f",
+      "start_seconds": 2850,
+      "end_seconds": 3180,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "初めての恋が終わる時",
+      "title_canonical": "初めての恋が終わる時",
+      "original_artist": "supercell",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_9efd1886ea",
+      "start_seconds": 3323,
+      "end_seconds": 3525,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夜光通信",
+      "title_canonical": "夜光通信",
+      "original_artist": "大神ミオ",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_0a7e8aee66",
+      "start_seconds": 3605,
+      "end_seconds": 3852,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ノーザンクロス",
+      "title_canonical": "ノーザンクロス",
+      "original_artist": "シェリル・ノーム starring May'n",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 141,
+      "title_zh_tw": "待機畫面與新年開場問候",
+      "summary_zh_tw": "播放待機歌後向觀眾問候，說明未準備 BGM 並直接挑戰新練習的歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 382,
+      "end_seconds": 493,
+      "title_zh_tw": "調整重疊麥克風與感冒康復近況",
+      "summary_zh_tw": "發現畫面中出現雙重麥克風素材並進行調整，同時分享感冒痊癒、喉嚨逐漸恢復的近況。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1560,
+      "end_seconds": 1733,
+      "title_zh_tw": "麥克風爆音確認與飲水休息",
+      "summary_zh_tw": "向觀眾確認高音動態較大時麥克風是否出現破音，並調整演唱音量。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 3180,
+      "end_seconds": 3323,
+      "title_zh_tw": "感謝 AZKi 聖誕翻唱與準備原創曲",
+      "summary_zh_tw": "提到 AZKi 在聖誕歌回演唱〈夜光通信〉令她非常開心，並從簡介欄找出歌詞準備演唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 3852,
+      "end_seconds": 3976,
+      "title_zh_tw": "新年歌回結語與片尾",
+      "summary_zh_tw": "感謝觀眾收聽 2023 年首場歌回，預告接下來要去吃飯並播放片尾動畫道別。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "a5Q172HvfrI",
+      "title": "スレッタマーキュリーが決闘を挑んできた!みこちはホルダーになれるか?※ボイス、ミオしゃの「祝福」付き【ホロライブ切り抜き/さくらみこ/ソウルキャリバー/水星の魔女/ガンダム/ジークアクス/スパロボ】",
+      "channel_name": "のんびりホロぴっく【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 256,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b029",
+  "source_generated_at": "2026-12-14T11:28:00Z"
+}

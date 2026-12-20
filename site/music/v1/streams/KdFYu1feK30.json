@@ -1,0 +1,270 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "KdFYu1feK30",
+  "channel_id": "UCXTpFs_3PqI41qX2d9tL2Rw",
+  "channel_name": "Murasaki Shion",
+  "group": "JP",
+  "member_status": "graduated",
+  "title": "【3DLIVE】紫咲シオン 5th Anniversary LIVE【#紫咲シオン5周年記念⁠】",
+  "published_at": "2023-08-17T12:10:51Z",
+  "duration_seconds": 3743,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "紫咲シオン",
+    "猫又おかゆ",
+    "常闇トワ",
+    "Mori Calliope",
+    "宝鐘マリン",
+    "白上フブキ",
+    "戌神ころね",
+    "兎田ぺこら",
+    "Gawr Gura",
+    "湊あくあ"
+  ],
+  "stream_summary_zh_tw": "本場為紫咲シオン慶祝出道五週年的 3D 紀念演唱會。開場先以〈アイワナムチュー〉、〈怪獣の花唄〉與〈ミカヅキ〉三曲連發展現全新魔法陣舞台，隨後邀請多位 hololive 成員輪番合唱〈劣等上等〉、〈ロキ〉、〈さくらんぼ〉、〈花ハ踊レヤいろはにほ〉、〈ハッピーウェディング前ソング〉、〈花の塔〉等曲目，後半段公開親筆簽名五週年紀念周邊，最後壓軸首唱由 HoneyWorks 製作的新原創曲〈シンデレラ・マジック〉。",
+  "track_count": 12,
+  "playable_track_count": 12,
+  "talk_chapter_count": 4,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_30e0c12bc7",
+      "start_seconds": 215,
+      "end_seconds": 418,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アイワナムチュー",
+      "title_canonical": "アイワナムチュー",
+      "original_artist": "MAISONdes feat. asmi, すりぃ",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_9d14188033",
+      "start_seconds": 425,
+      "end_seconds": 650,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "怪獣の花唄",
+      "title_canonical": "怪獣の花唄",
+      "original_artist": "Vaundy",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_b78a78feb9",
+      "start_seconds": 655,
+      "end_seconds": 925,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ミカヅキ",
+      "title_canonical": "ミカヅキ",
+      "original_artist": "さユり",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_9dead76e74",
+      "start_seconds": 1145,
+      "end_seconds": 1375,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "劣等上等",
+      "title_canonical": "劣等上等",
+      "original_artist": "Giga feat. 鏡音リン・レン",
+      "singers": [
+        "Murasaki Shion",
+        "Nekomata Okayu",
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_1cc4bc5b2d",
+      "start_seconds": 1380,
+      "end_seconds": 1580,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ロキ",
+      "title_canonical": "ロキ",
+      "original_artist": "みきとP feat. 鏡音リン",
+      "singers": [
+        "紫咲シオン",
+        "Mori Calliope"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_46ed5a8beb",
+      "start_seconds": 1590,
+      "end_seconds": 1825,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "さくらんぼ",
+      "title_canonical": "さくらんぼ",
+      "original_artist": "大塚愛",
+      "singers": [
+        "紫咲シオン",
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_07513ce75b",
+      "start_seconds": 1835,
+      "end_seconds": 2085,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "花ハ踊レヤいろはにほ",
+      "title_canonical": "花ハ踊レヤいろはにほ",
+      "original_artist": "チーム“ハナヤマタ”",
+      "singers": [
+        "Murasaki Shion",
+        "Usada Pekora",
+        "Shirakami Fubuki",
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_ccf5f48ab8",
+      "start_seconds": 2105,
+      "end_seconds": 2330,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハッピーウェディング前ソング",
+      "title_canonical": "ハッピーウェディング前ソング",
+      "original_artist": "ヤバイTシャツ屋さん",
+      "singers": [
+        "Murasaki Shion",
+        "Gawr Gura"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_63799ee32e",
+      "start_seconds": 2345,
+      "end_seconds": 2605,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "花の塔",
+      "title_canonical": "花の塔",
+      "original_artist": "さユり",
+      "singers": [
+        "Murasaki Shion",
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_22dec4ef65",
+      "start_seconds": 2615,
+      "end_seconds": 2905,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "あなたの夜が明けるまで",
+      "title_canonical": "あなたの夜が明けるまで",
+      "original_artist": "傘村トータ",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_61ef4ff1f2",
+      "start_seconds": 2935,
+      "end_seconds": 3115,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ライカ",
+      "title_canonical": "ライカ",
+      "original_artist": "yamada",
+      "singers": [],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_c894e4fe05",
+      "start_seconds": 3525,
+      "end_seconds": 3708,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シンデレラ・マジック",
+      "title_canonical": "シンデレラ・マジック",
+      "original_artist": "紫咲シオン",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": "5週年紀念新原創曲初披露",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 215,
+      "title_zh_tw": "開場倒數動畫",
+      "summary_zh_tw": "五週年紀念 3D 演唱會開場動畫與倒數。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 925,
+      "end_seconds": 1145,
+      "title_zh_tw": "開場後 MC：新舞台介紹與五週年感言",
+      "summary_zh_tw": "介紹月亮、按鈕眼玩偶與魔法陣等舞台設計，感慨迎來出道五週年並預告來賓合唱環節。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 3120,
+      "end_seconds": 3525,
+      "title_zh_tw": "五週年紀念周邊與重大發表",
+      "summary_zh_tw": "詳細介紹閃亮壓克力畫板、隨行杯、肩背包、鴨舌帽及全套附贈親筆簽名拍立得卡等周邊，並發表由 HoneyWorks 製作的新原創曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 3708,
+      "end_seconds": 3743,
+      "title_zh_tw": "謝幕與串流上架預告",
+      "summary_zh_tw": "預告〈シンデレラ・マジック〉將於 24 點在各大串流平台上架並播放片尾製作名單。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b015",
+  "source_generated_at": "2026-12-14T08:50:00Z"
+}

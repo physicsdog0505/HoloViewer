@@ -1,0 +1,409 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "WYkl7XEiS6k",
+  "channel_id": "UCS9uQI-jC3DE0L4IpXyvr6w",
+  "channel_name": "Kiryu Coco",
+  "group": "JP",
+  "member_status": "graduated",
+  "title": "【#桐生ココ】伸びしろしか感じない【歌枠】",
+  "published_at": "2020-12-16T16:29:17Z",
+  "duration_seconds": 11609,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Kiryu Coco"
+  ],
+  "stream_summary_zh_tw": "桐生可可於 2020 年 12 月 16 日進行的歌回直播，全程共演唱 17 首日語經典與人氣曲目，涵蓋 VOCALOID（千本桜、ロキ）、JUDY AND MARY、宇多田光、吉卜力動畫主題曲以及廣瀨香美與 L'Arc〜en〜Ciel 等經典作品。",
+  "track_count": 17,
+  "playable_track_count": 0,
+  "talk_chapter_count": 0,
+  "clip_count": 8,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_caaa1dac7a",
+      "start_seconds": 251,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "千本桜",
+      "title_canonical": "千本桜",
+      "original_artist": "黒うさP",
+      "singers": [
+        "Kiryu Coco"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_73a1b8439f",
+      "start_seconds": 625,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "そばかす",
+      "title_canonical": "そばかす",
+      "original_artist": "JUDY AND MARY",
+      "singers": [
+        "Kiryu Coco"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "EP7OsTmZ7Ag",
+          "title": "Kiryu Coco canta Sobakasu - Judy y Mary - Rurouni Kenshin [Sub-Español] [Hololive] [VTuber]",
+          "channel_name": "Otsalia",
+          "published_at": null,
+          "duration_seconds": 259,
+          "source_start_seconds": 625,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_4173f9e87a",
+      "start_seconds": 1091,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "小さな恋のうた",
+      "title_canonical": "小さな恋のうた",
+      "original_artist": "MONGOL800",
+      "singers": [
+        "Kiryu Coco"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_08ce1ef5d3",
+      "start_seconds": 1489,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "JOY",
+      "title_canonical": "JOY",
+      "original_artist": "YUKI",
+      "singers": [
+        "Kiryu Coco"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_dcd5169ad7",
+      "start_seconds": 1893,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "LOVER SOUL",
+      "title_canonical": "LOVER SOUL",
+      "original_artist": "JUDY AND MARY",
+      "singers": [
+        "Kiryu Coco"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_cd5b64744e",
+      "start_seconds": 2354,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "This Is Love",
+      "title_canonical": "This Is Love",
+      "original_artist": "宇多田ヒカル",
+      "singers": [
+        "Kiryu Coco"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_be35b72e44",
+      "start_seconds": 2798,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "Beautiful World",
+      "title_canonical": "Beautiful World",
+      "original_artist": "宇多田ヒカル",
+      "singers": [
+        "Kiryu Coco"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_356633fbed",
+      "start_seconds": 3170,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "君をのせて",
+      "title_canonical": "君をのせて",
+      "original_artist": "井上あずみ",
+      "singers": [
+        "Kiryu Coco"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_7b4f319c89",
+      "start_seconds": 3479,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "もののけ姫",
+      "title_canonical": "もののけ姫",
+      "original_artist": "米良美一",
+      "singers": [
+        "Kiryu Coco"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_9071892fbf",
+      "start_seconds": 3820,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "いつも何度でも",
+      "title_canonical": "いつも何度でも",
+      "original_artist": "木村弓",
+      "singers": [
+        "Kiryu Coco"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_b4bd49aa02",
+      "start_seconds": 4134,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "月光",
+      "title_canonical": "月光",
+      "original_artist": "鬼束ちひろ",
+      "singers": [
+        "Kiryu Coco"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "8NIN-UyDaUI",
+          "title": "Kiryu Coco canta Gekkou  - Onitsuka Chihiro [Sub-Español] [Hololive] [VTuber]",
+          "channel_name": "Otsalia",
+          "published_at": null,
+          "duration_seconds": 299,
+          "source_start_seconds": 4134,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_a786db793c",
+      "start_seconds": 4675,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "promise",
+      "title_canonical": "promise",
+      "original_artist": "広瀬香美",
+      "singers": [
+        "Kiryu Coco"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "juvvw8qOc_M",
+          "title": "【ひとくち桐生ココ】伸びしろしか感じないゲッダン【歌枠】",
+          "channel_name": "ぶいてぇちゃんねる",
+          "published_at": null,
+          "duration_seconds": 44,
+          "source_start_seconds": 4675,
+          "attach_type": "track",
+          "track_index": 12,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_b88df777d3",
+      "start_seconds": 4884,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "ロマンスの神様",
+      "title_canonical": "ロマンスの神様",
+      "original_artist": "広瀬香美",
+      "singers": [
+        "Kiryu Coco"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_fd752ea991",
+      "start_seconds": 5205,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "flower",
+      "title_canonical": "flower",
+      "original_artist": "L'Arc〜en〜Ciel",
+      "singers": [
+        "Kiryu Coco"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_ea108a66fd",
+      "start_seconds": 5528,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "NEO UNIVERSE",
+      "title_canonical": "NEO UNIVERSE",
+      "original_artist": "L'Arc〜en〜Ciel",
+      "singers": [
+        "Kiryu Coco"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_7e616def9b",
+      "start_seconds": 5852,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "アゲハ蝶",
+      "title_canonical": "アゲハ蝶",
+      "original_artist": "ポルノグラフィティ",
+      "singers": [
+        "Kiryu Coco"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_c689159005",
+      "start_seconds": 6275,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "ロキ",
+      "title_canonical": "ロキ",
+      "original_artist": "みきとP",
+      "singers": [
+        "Kiryu Coco"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [],
+  "clips": [
+    {
+      "clip_video_id": "4awvw73S8ek",
+      "title": "【12月第3週】這週的HOLOLIVE爆笑片段【12/13~12/20】",
+      "channel_name": "秋元カイ",
+      "published_at": null,
+      "duration_seconds": 556,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "L_XyBY4M_Wk",
+      "title": "Kiryu Coco Karaoke Playlist 2020 - Best Japanese Songs Collection 【桐生ココ】2020歌枠ベスト40曲",
+      "channel_name": "Felix172【Coco Clips Only】",
+      "published_at": null,
+      "duration_seconds": 10540,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "VPiQrcAl_HY",
+      "title": "【ホロメンとあの頃に戻れる】懐メロシリーズ・Part1〈96年・97年〉",
+      "channel_name": "ホロライブゲーマーズ【切り抜き】",
+      "published_at": null,
+      "duration_seconds": 6170,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "WensxYzPSY4",
+      "title": "【ホロメンとあの頃に戻れる】懐メロシリーズ・Part3〈00年・01年〉",
+      "channel_name": "ホロライブゲーマーズ【切り抜き】",
+      "published_at": null,
+      "duration_seconds": 7891,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "sADDNshXi9o",
+      "title": "【桐生ココ】桐生會長歌回突然暴走!!! 在歌回尋求歌聲的我是否搞錯了什麼?",
+      "channel_name": "阿崙的熟肉製所",
+      "published_at": null,
+      "duration_seconds": 57,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b096",
+  "source_generated_at": "2026-12-14T10:50:00Z"
+}

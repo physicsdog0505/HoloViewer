@@ -1,0 +1,190 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "s3ufwCgH4sU",
+  "channel_id": "UCdyqAaZDKHXg4Ahi7VENThQ",
+  "channel_name": "Shirogane Noel",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】なんだか歌いたい気分なんだ～～～🎤✨【白銀ノエル/ホロライブ】",
+  "published_at": "2022-03-01T15:58:11Z",
+  "duration_seconds": 12386,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Shirogane Noel"
+  ],
+  "stream_summary_zh_tw": "白銀諾エル因突然想唱歌而舉辦歌回，前半場演唱 9 首橫跨抒情、嘻哈與搖滾的經典曲目，後半場則進行超過兩小時的 Super Chat 朗讀與雜談，分享艾爾登法環、3rd fes 與 HoloMart 等近況。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_04345dd2a7",
+      "start_seconds": 524,
+      "end_seconds": 792,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "奏 (かなで)",
+      "title_canonical": "奏 (かなで)",
+      "original_artist": "スキマスイッチ",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_880217d6c3",
+      "start_seconds": 951,
+      "end_seconds": 1146,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "YONA YONA DANCE",
+      "title_canonical": "YONA YONA DANCE",
+      "original_artist": "和田アキ子",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_ab32d8a0fb",
+      "start_seconds": 1376,
+      "end_seconds": 1635,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "3月9日",
+      "title_canonical": "3月9日",
+      "original_artist": "レミオロメン",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_2d7a93b13f",
+      "start_seconds": 1772,
+      "end_seconds": 2111,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "今夜はブギー・バック (nice vocal)",
+      "title_canonical": "今夜はブギー・バック (nice vocal)",
+      "original_artist": "小沢健二 featuring スチャダラパー",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_78ac3a827f",
+      "start_seconds": 2354,
+      "end_seconds": 2575,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "気分上々↑↑",
+      "title_canonical": "気分上々↑↑",
+      "original_artist": "mihimaru GT",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_566fa35376",
+      "start_seconds": 2772,
+      "end_seconds": 3022,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "楽園ベイベー",
+      "title_canonical": "楽園ベイベー",
+      "original_artist": "RIP SLYME",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_b06c9f7e22",
+      "start_seconds": 3227,
+      "end_seconds": 3483,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "少女レイ",
+      "title_canonical": "少女レイ",
+      "original_artist": "みきとP",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_d3cbba6c0c",
+      "start_seconds": 3670,
+      "end_seconds": 3887,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "O2",
+      "title_canonical": "O2",
+      "original_artist": "ORANGE RANGE",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_3f38543cd1",
+      "start_seconds": 4146,
+      "end_seconds": 4386,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Driver's High",
+      "title_canonical": "Driver's High",
+      "original_artist": "L'Arc〜en〜Ciel",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 523,
+      "title_zh_tw": "開場問候與近況分享",
+      "summary_zh_tw": "向觀眾打招呼，聊到突然想唱歌的心情並準備開唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 4387,
+      "end_seconds": 12310,
+      "title_zh_tw": "唱後讀 SC 與長篇雜談",
+      "summary_zh_tw": "演唱結束後依序朗讀 Super Chat，暢談艾爾登法環、hololive 3rd fes 與 HoloMart 等話題。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b054",
+  "source_generated_at": "2026-12-14T09:45:00Z"
+}

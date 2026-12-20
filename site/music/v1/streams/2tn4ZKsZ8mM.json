@@ -1,0 +1,230 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "2tn4ZKsZ8mM",
+  "channel_id": "UC1CfXB_kRs3C-zaeTG3oGyg",
+  "channel_name": "Akai Haato",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【睡眠導入】はあとちゃんの歌枠♪",
+  "published_at": "2022-08-19T14:44:14Z",
+  "duration_seconds": 4038,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Akai Haato"
+  ],
+  "stream_summary_zh_tw": "赤井はあと的深夜助眠向抒情歌回，前半段連續演唱多首吉卜力經典動畫名曲，中段帶來 miComet 成員的原創曲以及松田聖子、SEKAI NO OWARI 與 LiSA 的動人作品，最後在片尾後加碼進行一分鐘平板支撐體能挑戰結束直播。",
+  "track_count": 8,
+  "playable_track_count": 8,
+  "talk_chapter_count": 4,
+  "clip_count": 3,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_c20b76eae8",
+      "start_seconds": 571,
+      "end_seconds": 773,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "風になる",
+      "title_canonical": "風になる",
+      "original_artist": "つじあやの",
+      "singers": [
+        "Akai Haato"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_a0a2d2078c",
+      "start_seconds": 863,
+      "end_seconds": 1083,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "いのちの名前",
+      "title_canonical": "いのちの名前",
+      "original_artist": "木村弓",
+      "singers": [
+        "Akai Haato"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_89092a853c",
+      "start_seconds": 1193,
+      "end_seconds": 1421,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "世界の約束",
+      "title_canonical": "世界の約束",
+      "original_artist": "倍賞千恵子",
+      "singers": [
+        "Akai Haato"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_0533712e27",
+      "start_seconds": 1605,
+      "end_seconds": 1822,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "天球、彗星は夜を跨いで",
+      "title_canonical": "天球、彗星は夜を跨いで",
+      "original_artist": "星街すいせい",
+      "singers": [
+        "Akai Haato"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_5889f84d74",
+      "start_seconds": 1910,
+      "end_seconds": 2111,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "サクラカゼ",
+      "title_canonical": "サクラカゼ",
+      "original_artist": "さくらみこ",
+      "singers": [
+        "Akai Haato"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_be2ccbbce0",
+      "start_seconds": 2325,
+      "end_seconds": 2573,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "SWEET MEMORIES",
+      "title_canonical": "SWEET MEMORIES",
+      "original_artist": "松田聖子",
+      "singers": [
+        "Akai Haato"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_e687cac865",
+      "start_seconds": 2739,
+      "end_seconds": 3000,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "サザンカ",
+      "title_canonical": "サザンカ",
+      "original_artist": "SEKAI NO OWARI",
+      "singers": [
+        "Akai Haato"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_f978a508a1",
+      "start_seconds": 3230,
+      "end_seconds": 3480,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "炎",
+      "title_canonical": "炎",
+      "original_artist": "LiSA",
+      "singers": [
+        "Akai Haato"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 570,
+      "title_zh_tw": "開場問候與會員贈禮機能閒聊",
+      "summary_zh_tw": "時隔一週開台問候觀眾，對剛上線的 YouTube 會員贈禮功能感到驚奇並挑選吉卜力曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 2574,
+      "end_seconds": 2738,
+      "title_zh_tw": "忘記靜音擤鼻涕小插曲",
+      "summary_zh_tw": "唱完〈SWEET MEMORIES〉後忘記關麥克風就直接擤鼻涕，向觀眾害羞道歉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 3001,
+      "end_seconds": 3229,
+      "title_zh_tw": "感謝支持與影片剪輯近況",
+      "summary_zh_tw": "分享最近忙於影片剪輯而減少開台頻率，感謝觀眾肯定剪輯品質並承諾空檔會多開台。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 3481,
+      "end_seconds": 4038,
+      "title_zh_tw": "謝幕、片尾曲與平板支撐挑戰",
+      "summary_zh_tw": "貼滿痠痛貼布唱完最後一首後道別並播放片尾，隨後驚喜加開一分鐘平板支撐肌力訓練結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "5V9EE7v2iPM",
+      "title": "心豚福利 ♥ 在直播中來不及(?)靜音的心心【Hololive / 赤井はあと / 中文字幕】",
+      "channel_name": "七年起步 - Vtuber中文烤肉",
+      "published_at": null,
+      "duration_seconds": 166,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "MMfyDqKM-XA",
+      "title": "【8/19】ホロライブの昨日の見所まとめてみました【夏色まつり・猫又おかゆ・大空スバル・大神ミオ・天音かなた・宝鐘マリン・白銀ノエル・鷹嶺ルイ・赤井はあと・沙花叉クロヱ/ホロライブ切り抜き】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 1206,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "sNdIub-EbI0",
+      "title": "H̶a̶a̶c̶h̶a̶m̶a̶  Akai Haato Sneezes and Ends Stream...? 【Hololive/Eng Sub】",
+      "channel_name": "Charlotte Does Translations! 【Haachama Clips】",
+      "published_at": null,
+      "duration_seconds": 153,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b040",
+  "source_generated_at": "2026-12-14T08:07:00Z"
+}

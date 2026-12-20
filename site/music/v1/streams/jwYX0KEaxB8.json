@@ -1,0 +1,303 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "jwYX0KEaxB8",
+  "channel_id": "UCs9_O1tRPMQTHQ-N_L6FU2g",
+  "channel_name": "Takane Lui",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【 歌枠 】久しぶりの歌枠～✨1時間でたくさん歌うぞ～‼初披露曲もあり♪【鷹嶺ルイ/ホロライブ】",
+  "published_at": "2023-11-15T11:13:52Z",
+  "duration_seconds": 7603,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Takane Lui"
+  ],
+  "stream_summary_zh_tw": "本場為鷹嶺露依久違的一小時歌回，開唱前先以〈唱〉第一段開嗓，接著展現發聲訓練後的成果與真假音切換。後半段進行超過一小時的 Super Chat 感謝與雜談，分享與星街彗星及博衣小夜璃的賽馬約定、東京華納兄弟哈利波特影城朝聖心得與配音工作趣事。",
+  "track_count": 8,
+  "playable_track_count": 8,
+  "talk_chapter_count": 5,
+  "clip_count": 8,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_b67a09ef97",
+      "start_seconds": 301,
+      "end_seconds": 405,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "唱",
+      "title_canonical": "唱",
+      "original_artist": "Ado",
+      "singers": [
+        "Takane Lui"
+      ],
+      "version_note": "1番だけ (First verse only)",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_bd65b6474c",
+      "start_seconds": 492,
+      "end_seconds": 747,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "I'm a mess",
+      "title_canonical": "I'm a mess",
+      "original_artist": "MY FIRST STORY",
+      "singers": [
+        "Takane Lui"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_f18e6c19b6",
+      "start_seconds": 897,
+      "end_seconds": 1125,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "CITRUS",
+      "title_canonical": "CITRUS",
+      "original_artist": "Da-iCE",
+      "singers": [
+        "Takane Lui"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_be9132c6fa",
+      "start_seconds": 1352,
+      "end_seconds": 1597,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "残酷な天使のテーゼ",
+      "title_canonical": "残酷な天使のテーゼ",
+      "original_artist": "高橋洋子",
+      "singers": [
+        "Takane Lui"
+      ],
+      "version_note": "初披露",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_98e97da964",
+      "start_seconds": 1845,
+      "end_seconds": 2100,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "W/X/Y",
+      "title_canonical": "W/X/Y",
+      "original_artist": "Tani Yuuki",
+      "singers": [
+        "Takane Lui"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_d081b08393",
+      "start_seconds": 2560,
+      "end_seconds": 2818,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Lemon",
+      "title_canonical": "Lemon",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Takane Lui"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_5dc1d6a038",
+      "start_seconds": 3013,
+      "end_seconds": 3329,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ダイアモンド クレバス",
+      "title_canonical": "ダイアモンド クレバス",
+      "original_artist": "シェリル・ノーム starring May'n",
+      "singers": [
+        "Takane Lui"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_02253d9119",
+      "start_seconds": 3507,
+      "end_seconds": 3808,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "雪の華",
+      "title_canonical": "雪の華",
+      "original_artist": "中島美嘉",
+      "singers": [
+        "Takane Lui"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 185,
+      "end_seconds": 298,
+      "title_zh_tw": "開場問候與午睡剛醒狀態說明",
+      "summary_zh_tw": "感謝大家觀看近期爆紅的 Shorts，坦言剛睡醒聲音還沒完全打開，決定先用歌曲開嗓並進行約一小時歌回。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1130,
+      "end_seconds": 1350,
+      "title_zh_tw": "發聲訓練與律動感心得",
+      "summary_zh_tw": "分享去上發聲課後老師建議多注意律動感與強弱變化，讓唱歌變得更輕鬆。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 2120,
+      "end_seconds": 2555,
+      "title_zh_tw": "成員房屋整潔度與打掃趣事",
+      "summary_zh_tw": "聊到曾替蘿蔔子打掃房間後被大家誤認成家政婦，並笑談各成員家裡的整潔情況。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 3954,
+      "end_seconds": 5790,
+      "title_zh_tw": "近況雜談：星街前輩通話與哈利波特影城",
+      "summary_zh_tw": "提到頻道版面調整與新發行分頁提示，分享與湊阿庫婭、星街彗星聊天約定賽馬合作，以及與阿梅一同前往華納兄弟哈利波特影城朝聖、看到海格蛋糕與貝拉雷斯壯周邊的趣事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 5800,
+      "end_seconds": 7600,
+      "title_zh_tw": "配音工作花絮與 Super Chat 感謝時間",
+      "summary_zh_tw": "分享近期遊戲與 HoloGra 配音的台詞挑戰，查看非官方 Wiki 上的露依語錄，並逐一唸讀及回應大量 Super Chat 與會員贈禮。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "9qfmSbkRGEA",
+      "title": "ルイ姉が行ったホロメンのお家は綺麗☆そのついでにまさかの暴露をするw【ホロライブ/鷹嶺ルイ/切り抜き】",
+      "channel_name": "切り抜きルイ姉ch【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 182,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "FMt87BgXLYo",
+      "title": "運営のおもちゃにされている疑惑があるルイ姉。ホロリーのクリスマス衣装でガンギマリだったことを事前に知らされず、発表と一緒に知るw【鷹嶺ルイ/ホロライブ切り抜き】",
+      "channel_name": "ホロつべ(ホロライブ切り抜き)",
+      "published_at": null,
+      "duration_seconds": 601,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "KK1Hz8Ulstk",
+      "title": "61姐得知 奏三星期沒丟垃圾的情況 holo成員房間幹淨嗎? 61姐說明為何打掃蘿蔔子的家w  【鷹嶺ルイ/ 音乃瀬奏 /  ロボ子/ hololive 】 ROBOCO",
+      "channel_name": "半熟未生  C.H. turecolor",
+      "published_at": null,
+      "duration_seconds": 132,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Mfr9aKvBegM",
+      "title": "ホロリーにXmasサンタ衣装が出て、みんな可愛い顔なのにルイ姉とわため先輩だけ…ガンギマリ!?【鷹嶺ルイ /ホロライブ/切り抜き】",
+      "channel_name": "ホロライブ推し【切り抜き】",
+      "published_at": null,
+      "duration_seconds": 272,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "TwKfOQa4UFc",
+      "title": "Lui-nee first time alone on call with Aqua 【Hololive/ENG Sub】",
+      "channel_name": "Onion Dealer [TL]",
+      "published_at": null,
+      "duration_seconds": 250,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "mDsrMq8eXpY",
+      "title": "61姐 跟 阿夸 二個陰角 意外的很合的來呢 靠船長跟星街的幫忙嗎w【鷹嶺ルイ/湊あくあ/星街すいせい/Hololive】",
+      "channel_name": "半熟未生  C.H. turecolor",
+      "published_at": null,
+      "duration_seconds": 116,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "xG9K1jE8eZU",
+      "title": "루이모도 사실 청소는 싫다 [ 홀로라이브 / 오토노세 카나데 / 타카네 루이 ]",
+      "channel_name": "라플라스最強伝説🛸💜",
+      "published_at": null,
+      "duration_seconds": 169,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "y0Ze1FZyjwE",
+      "title": "すいちゃんの一言がきっかけでお喋りしてコラボする事になったルイ姉とあくたん【ホロライブ/鷹嶺ルイ/湊あくあ/切り抜き】",
+      "channel_name": "切り抜きルイ姉ch【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 377,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b008",
+  "source_generated_at": "2026-12-14T06:40:00Z"
+}

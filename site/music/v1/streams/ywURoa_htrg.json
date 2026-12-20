@@ -1,0 +1,572 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "ywURoa_htrg",
+  "channel_id": "UC_sFNM0z0MWm9A6WlKPuMMg",
+  "channel_name": "Nerissa Ravencroft",
+  "group": "EN",
+  "member_status": "active",
+  "title": "Singing KARAOKE for charity! | GO LIVE for LOVE! #GOLIVEforLOVE",
+  "published_at": "2026-02-17T13:08:27Z",
+  "duration_seconds": 7175,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Nerissa Ravencroft",
+    "Koseki Bijou",
+    "Gigi Murin",
+    "Cecilia Immergreen"
+  ],
+  "stream_summary_zh_tw": "本場為 Nerissa Ravencroft 與 Koseki Bijou、Gigi Murin、Cecilia Immergreen 共同呈現的 #GOLIVEforLOVE 動物公益 3D 卡拉 OK，共演唱 19 首曲目，結合團體舞動、即興短劇與多首動漫及成員原創曲。",
+  "track_count": 19,
+  "playable_track_count": 19,
+  "talk_chapter_count": 3,
+  "clip_count": 14,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_633c0860f6",
+      "start_seconds": 370,
+      "end_seconds": 595,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ワールドイズマイン",
+      "title_canonical": "ワールドイズマイン",
+      "original_artist": "ryo (supercell)",
+      "singers": [
+        "Nerissa Ravencroft",
+        "Koseki Bijou",
+        "Gigi Murin",
+        "Cecilia Immergreen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_794359d3d8",
+      "start_seconds": 753,
+      "end_seconds": 925,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Sweetest Scarlet",
+      "title_canonical": "Sweetest Scarlet",
+      "original_artist": "Nerissa Ravencroft",
+      "singers": [
+        "Koseki Bijou",
+        "Gigi Murin",
+        "Cecilia Immergreen"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "DeUamXVoV9E",
+          "title": "Nerissa やらないか【Nerissa Ravencroft】【Hololive EN】#hololiveenglish #vtuber #shorts",
+          "channel_name": "R-YONG的DD烤肉頻道",
+          "published_at": null,
+          "duration_seconds": 7,
+          "source_start_seconds": 753,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_c52fc6757c",
+      "start_seconds": 1094,
+      "end_seconds": 1298,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "光るなら",
+      "title_canonical": "光るなら",
+      "original_artist": "Goose house",
+      "singers": [
+        "Koseki Bijou"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_be9132c6fa",
+      "start_seconds": 1408,
+      "end_seconds": 1635,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "残酷な天使のテーゼ",
+      "title_canonical": "残酷な天使のテーゼ",
+      "original_artist": "高橋洋子",
+      "singers": [
+        "Cecilia Immergreen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_c9bb143021",
+      "start_seconds": 1841,
+      "end_seconds": 2025,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "HEART OF SWORD 〜夜明け前〜",
+      "title_canonical": "HEART OF SWORD 〜夜明け前〜",
+      "original_artist": "T.M.Revolution",
+      "singers": [
+        "Gigi Murin"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_065e4a0b09",
+      "start_seconds": 2533,
+      "end_seconds": 2795,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ないものねだり",
+      "title_canonical": "ないものねだり",
+      "original_artist": "KANA-BOON",
+      "singers": [
+        "Nerissa Ravencroft",
+        "Koseki Bijou",
+        "Gigi Murin",
+        "Cecilia Immergreen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_c154338ffb",
+      "start_seconds": 2951,
+      "end_seconds": 3095,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "カンタレラ",
+      "title_canonical": "カンタレラ",
+      "original_artist": "黒うさP",
+      "singers": [
+        "Nerissa Ravencroft",
+        "Koseki Bijou"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_08131f0461",
+      "start_seconds": 3228,
+      "end_seconds": 3475,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Plastic Love",
+      "title_canonical": "Plastic Love",
+      "original_artist": "竹内まりや",
+      "singers": [
+        "Nerissa Ravencroft",
+        "Cecilia Immergreen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_5c551068d0",
+      "start_seconds": 3622,
+      "end_seconds": 3825,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "違う、そうじゃない",
+      "title_canonical": "違う、そうじゃない",
+      "original_artist": "鈴木雅之",
+      "singers": [
+        "Gigi Murin"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_8453e5dad6",
+      "start_seconds": 4090,
+      "end_seconds": 4295,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Go-Getters",
+      "title_canonical": "Go-Getters",
+      "original_artist": "Mori Calliope",
+      "singers": [
+        "Nerissa Ravencroft",
+        "Koseki Bijou",
+        "Gigi Murin",
+        "Cecilia Immergreen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_7ad6384a43",
+      "start_seconds": 4405,
+      "end_seconds": 4635,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "バラライカ",
+      "title_canonical": "バラライカ",
+      "original_artist": "月島きらり starring 久住小春",
+      "singers": [
+        "Nerissa Ravencroft",
+        "Koseki Bijou",
+        "Gigi Murin",
+        "Cecilia Immergreen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_d61102f965",
+      "start_seconds": 4734,
+      "end_seconds": 4895,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Wind-Up",
+      "title_canonical": "Wind-Up",
+      "original_artist": "Cecilia Immergreen",
+      "singers": [
+        "Cecilia Immergreen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_ddbebb4931",
+      "start_seconds": 4936,
+      "end_seconds": 5135,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ROCK IN!",
+      "title_canonical": "ROCK IN!",
+      "original_artist": "Koseki Bijou",
+      "singers": [
+        "Koseki Bijou"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "s29vezJ3KHg",
+          "title": "「プライドなんてない!」チャリティーのためならセシリアの足でも舐めるビブー【ネリッサ/古石ビジュー/セシリア/ジジ/ホロライブ切り抜き/日本語翻訳】",
+          "channel_name": "日々ホロライブ",
+          "published_at": null,
+          "duration_seconds": 115,
+          "source_start_seconds": 4936,
+          "attach_type": "track",
+          "track_index": 13,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_a0bdcb3e9a",
+      "start_seconds": 5235,
+      "end_seconds": 5475,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "God knows...",
+      "title_canonical": "God knows...",
+      "original_artist": "涼宮ハルヒ (平野綾)",
+      "singers": [
+        "Nerissa Ravencroft",
+        "Koseki Bijou",
+        "Gigi Murin",
+        "Cecilia Immergreen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_a786db793c",
+      "start_seconds": 5714,
+      "end_seconds": 5955,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "promise",
+      "title_canonical": "promise",
+      "original_artist": "広瀬香美",
+      "singers": [
+        "Nerissa Ravencroft",
+        "Cecilia Immergreen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_89655055d1",
+      "start_seconds": 6156,
+      "end_seconds": 6245,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "創聖のアクエリオン (Short ver.)",
+      "title_canonical": "創聖のアクエリオン",
+      "original_artist": "AKINO",
+      "singers": [
+        "Koseki Bijou"
+      ],
+      "version_note": "Short ver.",
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_c27c4ffa4b",
+      "start_seconds": 6331,
+      "end_seconds": 6405,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "旅の途中 (Short ver.)",
+      "title_canonical": "旅の途中",
+      "original_artist": "清浦夏実",
+      "singers": [
+        "Gigi Murin"
+      ],
+      "version_note": "Short ver.",
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_aaa2cb58a6",
+      "start_seconds": 6515,
+      "end_seconds": 6765,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "空色デイズ",
+      "title_canonical": "空色デイズ",
+      "original_artist": "中川翔子",
+      "singers": [
+        "Nerissa Ravencroft",
+        "Koseki Bijou",
+        "Gigi Murin",
+        "Cecilia Immergreen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 19,
+      "song_id": "song_aaa2cb58a6",
+      "start_seconds": 6856,
+      "end_seconds": 7055,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "空色デイズ (Encore)",
+      "title_canonical": "空色デイズ",
+      "original_artist": "中川翔子",
+      "singers": [
+        "Nerissa Ravencroft",
+        "Koseki Bijou",
+        "Gigi Murin",
+        "Cecilia Immergreen"
+      ],
+      "version_note": "Encore",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 370,
+      "title_zh_tw": "開場成員介紹與公益說明",
+      "summary_zh_tw": "Nerissa 介紹同台成員並呼籲支持動物公益募款。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 2025,
+      "end_seconds": 2533,
+      "title_zh_tw": "即興婚禮短劇與募款互動",
+      "summary_zh_tw": "四人在舞台上演出搞笑婚禮橋段並感謝觀眾捐款。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 7055,
+      "end_seconds": 7175,
+      "title_zh_tw": "感謝與轉台導流",
+      "summary_zh_tw": "感謝所有捐款支持者並引導觀眾前往下一場接力直播。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "-z8f9BtHGGw",
+      "title": "Gigi and Nerissa Married Each Other In Front of Cecilia and Biboo",
+      "channel_name": "UffUff",
+      "published_at": null,
+      "duration_seconds": 157,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "1XQmJNzRoog",
+      "title": "Cecilia and Nerissa Harmonizing Together Is Heavenly Beautiful!!!",
+      "channel_name": "TheHolyOtomos",
+      "published_at": null,
+      "duration_seconds": 193,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "5yFV2onVXsg",
+      "title": "Biboo Low Cortisol",
+      "channel_name": "Clozt Hololive Clips Compilations",
+      "published_at": null,
+      "duration_seconds": 19,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "DfX-91NFmLI",
+      "title": "𝗕𝗶𝗯𝗼𝗼 𝗳𝗼𝗹𝗱𝗲𝗱 𝘄𝗮𝘆 𝘁𝗼𝗼 𝗲𝗮𝘀𝗶𝗹𝘆 𝘁𝗼 𝗖𝗲𝗰𝗶𝗹𝗶𝗮'𝘀 𝗿𝗲𝗾𝘂𝗲𝘀𝘁, 𝗻𝗼 𝗾𝘂𝗲𝘀𝘁𝗶𝗼𝗻𝘀 𝗮𝘀𝗸𝗲𝗱",
+      "channel_name": "Gomi Simpington Ch.",
+      "published_at": null,
+      "duration_seconds": 158,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "FrqKyrK1pN8",
+      "title": "Lucky Gigi gets Kisses from Nerissa...",
+      "channel_name": "TheRealDreik2",
+      "published_at": null,
+      "duration_seconds": 222,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "G1KQzNDKBZY",
+      "title": "*Nerissa and Gigi Got Married and Kissed On-Stream* Cecilia and Biboo:",
+      "channel_name": "HoloSimper Ch.",
+      "published_at": null,
+      "duration_seconds": 197,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "G1Ri7a4bIjc",
+      "title": "\"HoloEN Bloopers\" |  『Hololive』",
+      "channel_name": "Clozt Hololive Clips Compilations",
+      "published_at": null,
+      "duration_seconds": 1642,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "PBXryGHwmPg",
+      "title": "The Thing AutoFister Can Do Together is Hilarious!",
+      "channel_name": "Whatopia",
+      "published_at": null,
+      "duration_seconds": 69,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Rm-gBXeYVpI",
+      "title": "Nerissa 和 Gigi 又双叒叕結婚了w 還直接在直播中親下去【Nerissa Bijou Biboo Gigi Cecilia】【Hololive EN】",
+      "channel_name": "R-YONG的DD烤肉頻道",
+      "published_at": null,
+      "duration_seconds": 123,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "h2FhLi4Nfjc",
+      "title": "Hololive studio's floor is irresistible",
+      "channel_name": "ShiroClips Ch.",
+      "published_at": null,
+      "duration_seconds": 87,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "rndCGuRys2E",
+      "title": "Cecilia and Nerissa Struggle to Handle Duo Kusogakis and Just Let Them Be!",
+      "channel_name": "Chikara clip",
+      "published_at": null,
+      "duration_seconds": 99,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "wsj2H2zxNnc",
+      "title": "Gigi and Nerissa Kiss and Get Married For a Second Time",
+      "channel_name": "Jello Clips",
+      "published_at": null,
+      "duration_seconds": 102,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w1-b016",
+  "source_generated_at": "2026-12-13T19:00:00Z"
+}

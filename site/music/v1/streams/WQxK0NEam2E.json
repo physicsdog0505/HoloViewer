@@ -1,0 +1,542 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "WQxK0NEam2E",
+  "channel_id": "UCWQtYtq9EOB4-I5P-3fh8lA",
+  "channel_name": "Otonose Kanade",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【歌枠】うたうたう♪【音乃瀬奏】#hololiveDEV_IS #ReGLOSS",
+  "published_at": "2024-02-07T12:03:26Z",
+  "duration_seconds": 3443,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Otonose Kanade"
+  ],
+  "stream_summary_zh_tw": "音乃瀬奏約 57 分鐘的個人歌回直播，共演唱 9 首曲目，涵蓋 VOCALOID、動畫與網路流行歌曲。開場分享開播前打翻外送烏龍麵的悲傷插曲，因此臨時加唱《小夜子》與《夜に駆ける》，中後段也預告了當晚 21 點的會員限定發聲練習直播並挑戰高難度快嘴曲《愛包ダンスホール》，最後以《命に嫌われている。》振奮收尾。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 9,
+  "clip_count": 22,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_fb690e3233",
+      "start_seconds": 214,
+      "end_seconds": 447,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "小夜子",
+      "title_canonical": "小夜子",
+      "original_artist": "みきとP",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "PaMbo0Rzrj8",
+          "title": "【歌詞付き】小夜子(Sayoko)・みきとP(mikitop)【音乃瀬奏/歌枠(2024/2/7)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 249,
+          "source_start_seconds": 214,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_0d0e9f59ee",
+      "start_seconds": 550,
+      "end_seconds": 750,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "きゅうくらりん",
+      "title_canonical": "きゅうくらりん",
+      "original_artist": "いよわ",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "KRuxwq7xVtI",
+          "title": "【歌詞付き】きゅうくらりん(kyuukurarin)・いよわ(iyowa)【音乃瀬奏/歌枠(2024/2/7)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 214,
+          "source_start_seconds": 550,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "xfyU6tGtwbc",
+          "title": "Kanade Sings \"Kyuukurarin\" Iyowa feat Kafu Song",
+          "channel_name": "Yagami Kirizu Ch",
+          "published_at": null,
+          "duration_seconds": 213,
+          "source_start_seconds": 550,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_e7e3341925",
+      "start_seconds": 956,
+      "end_seconds": 1173,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "メランコリック",
+      "title_canonical": "メランコリック",
+      "original_artist": "Junky",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "ZuLPsNXQEOo",
+          "title": "【歌詞付き】メランコリック(Melancholic)・Junky【音乃瀬奏/歌枠(2024/2/7)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 216,
+          "source_start_seconds": 956,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_5a2c63ecbb",
+      "start_seconds": 1274,
+      "end_seconds": 1542,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "夜に駆ける",
+      "title_canonical": "夜に駆ける",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "Nrgntsw8YRo",
+          "title": "Kanade Sings \"Yoru ni Kakeru\" Yoasobi Song",
+          "channel_name": "Yagami Kirizu Ch",
+          "published_at": null,
+          "duration_seconds": 261,
+          "source_start_seconds": 1274,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "qmrChJxCBFQ",
+          "title": "【Romaji lyrics】夜に駆ける(yorunikakeru)・YOASOBI【OtonoseKanade/stream(2024/2/7)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 259,
+          "source_start_seconds": 1274,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_c52fc6757c",
+      "start_seconds": 1645,
+      "end_seconds": 1876,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "光るなら",
+      "title_canonical": "光るなら",
+      "original_artist": "Goose house",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "Ir85CBbILZ4",
+          "title": "Kanade Sings \"Hikaru Nara\" Shigatsu wa Kimi no Uso Opening Song",
+          "channel_name": "Yagami Kirizu Ch",
+          "published_at": null,
+          "duration_seconds": 248,
+          "source_start_seconds": 1645,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "TMeXGk5nS0s",
+          "title": "【Romaji lyrics】光るなら(hikarunara)・Goose house【OtonoseKanade/stream(2024/2/7)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 249,
+          "source_start_seconds": 1645,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_3f98dcbe60",
+      "start_seconds": 1956,
+      "end_seconds": 2170,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ソワレ",
+      "title_canonical": "ソワレ",
+      "original_artist": "星街すいせい",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "AW5Ge4ysbGk",
+          "title": "【歌詞付き】ソワレ(soiree)・星街すいせい(HoshimachiSuisei)【音乃瀬奏/歌枠(2024/2/7)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 228,
+          "source_start_seconds": 1956,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "HhraUXMQSiQ",
+          "title": "ソワレ (歌舞夜會/Soirée) - 星街すいせい【音乃瀬奏】【歌回中文翻譯】",
+          "channel_name": "Fir3k0",
+          "published_at": null,
+          "duration_seconds": 229,
+          "source_start_seconds": 1956,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "QOqc5jOJ7Ow",
+          "title": "音乃瀬奏がカバーする『ソワレ』が最高すぎる【ホロライブ切り抜き/ReGLOSS/DEV_IS/星街すいせい】#shorts",
+          "channel_name": "DEV_ISちょきちょき",
+          "published_at": null,
+          "duration_seconds": 32,
+          "source_start_seconds": 1956,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_122a0dc0be",
+      "start_seconds": 2275,
+      "end_seconds": 2457,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "花になって",
+      "title_canonical": "花になって",
+      "original_artist": "緑黄色社会",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "GxAU8NBoSmw",
+          "title": "Kanade Sings \"Hana ni Natte\" Kusuriya no Hitorigoto OP1",
+          "channel_name": "Yagami Kirizu Ch",
+          "published_at": null,
+          "duration_seconds": 197,
+          "source_start_seconds": 2275,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "gvl6fR1yRUA",
+          "title": "【Romaji lyrics】花になって(HananiNatte)・緑黄色社会(ryokuoushokushakai)【OtonoseKanade/stream(2024/2/7)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 197,
+          "source_start_seconds": 2275,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_e98516d308",
+      "start_seconds": 2651,
+      "end_seconds": 2877,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "愛包ダンスホール",
+      "title_canonical": "愛包ダンスホール",
+      "original_artist": "HIMEHINA",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "6WBFKO6i2-U",
+          "title": "Kanade Sings Heart Pie Dancehall 『愛包ダンスホール』/ HIMEHINA",
+          "channel_name": "Mira",
+          "published_at": null,
+          "duration_seconds": 237,
+          "source_start_seconds": 2651,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "OCUFGpRksy0",
+          "title": "【歌詞付き】愛包ダンスホール(Aipai Dance hall)・HIMEHINA【音乃瀬奏/歌枠(2024/2/7)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 223,
+          "source_start_seconds": 2651,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "sVwN2Ab-7Eg",
+          "title": "【歌詞付き】愛包ダンスホール(Aipai Dance hall)・HIMEHINA【音乃瀬奏/歌枠(2024/2/7)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 224,
+          "source_start_seconds": 2651,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_ecd4b2c830",
+      "start_seconds": 3018,
+      "end_seconds": 3272,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "命に嫌われている。",
+      "title_canonical": "命に嫌われている。",
+      "original_artist": "カンザキイオリ",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "Jl4eIBGiNSI",
+          "title": "【歌詞付き】命に嫌われている。(Inochi ni kirawareteiru)・カンザキイオリ(IoriKanzaki)【音乃瀬奏/歌枠(2024/2/7)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 271,
+          "source_start_seconds": 3018,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "TALtB6jqYSo",
+          "title": "Otonose Kanade Cover - Iori Kanzaki - Inochi Ni Kirawareteiru (Hated by Life Itself)",
+          "channel_name": "Yogi Agenta.",
+          "published_at": null,
+          "duration_seconds": 276,
+          "source_start_seconds": 3018,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 213,
+      "title_zh_tw": "開場問候與打翻烏龍麵插曲",
+      "summary_zh_tw": "向觀眾打招呼後，分享開播前點了外送烏龍麵卻在擦拭湯汁時整碗打翻、還沒吃到飯就開播的悲傷經過。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 448,
+      "end_seconds": 549,
+      "title_zh_tw": "說明臨時加唱《小夜子》的緣由",
+      "summary_zh_tw": "笑稱原本歌單沒有安排《小夜子》，只因打翻烏龍麵心情太低落才臨時加唱，並提醒大家別把這首神曲跟烏龍麵綁在一起。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 751,
+      "end_seconds": 955,
+      "title_zh_tw": "聊いよわ作品與三秒定律吐槽",
+      "summary_zh_tw": "分享平時作業常聽いよわ的《一千光年》與《アプリコット》來靜心，接著感嘆花大錢點的外送烏龍麵掉到地上只能含淚放棄。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1174,
+      "end_seconds": 1273,
+      "title_zh_tw": "《メランコリック》懷舊感嘆與臨時加歌",
+      "summary_zh_tw": "回味《メランコリック》的經典懷舊感後，決定再臨時追加原本不在歌單內的《夜に駆ける》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1543,
+      "end_seconds": 1644,
+      "title_zh_tw": "轉換心情進入明亮曲目",
+      "summary_zh_tw": "表示不能一直沉溺在打翻烏龍麵的悲傷裡，喝水後準備演唱較為開朗的曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2171,
+      "end_seconds": 2274,
+      "title_zh_tw": "預告 21 點會員限定發聲練習直播",
+      "summary_zh_tw": "說明這場歌回結束後將在 21 點開啟會員限定直播，複習在歌唱課練習的《花になって》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 2458,
+      "end_seconds": 2650,
+      "title_zh_tw": "介紹《愛包ダンスホール》與尋找伴奏",
+      "summary_zh_tw": "預告這首在短影音常見的快嘴歌曲有九成機率會吃螺絲，並在找尋事前申請下載的伴奏檔後開唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 2878,
+      "end_seconds": 3017,
+      "title_zh_tw": "曲後心得與預告壓軸曲目",
+      "summary_zh_tw": "表示自己是看《斯普拉遁》短片時認識 HIMEHINA 的這首歌曲，因時間接近 21 點會限直播，決定再唱最後一首歌收尾。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 3273,
+      "end_seconds": 3442,
+      "title_zh_tw": "結尾致謝與頻道宣傳",
+      "summary_zh_tw": "聊到《命に嫌われている。》歌名最後有句號、原本壓軸打算唱《瞬間ハートビート》，最後宣傳會限直播、翻唱曲《My Dearest》與訂閱頻道並道別。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "4BLnCfq7dKA",
+      "title": "【1時間耐久 / 作業用BGM】音乃瀬奏の歌枠メドレー Vol.2【ホロライブ】",
+      "channel_name": "WiTo",
+      "published_at": null,
+      "duration_seconds": 3673,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Bmh9eAxkAG4",
+      "title": "밥을 못 먹어서 조커가 되어버린 카나데ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ [홀로라이브 | 오토노세 카나데]",
+      "channel_name": "클립애호가 Clip Devotee",
+      "published_at": null,
+      "duration_seconds": 172,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "WzNh58dgY9c",
+      "title": "【音乃瀬奏】奏晚餐的烏龍麵啊...QQ",
+      "channel_name": "WiTo",
+      "published_at": null,
+      "duration_seconds": 299,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "oYyCWRscXt8",
+      "title": "【雑談まとめ】奏画伯と煽られてると勘違いしたり、右腕がうずいちゃったり、猫ミームでﾊﾋﾟﾊﾋﾟしたりする音乃瀬奏【ホロライブ切り抜き/ReGLOSS/音乃瀬奏】",
+      "channel_name": "リコーダー【音乃瀬奏切り抜きチャンネル】",
+      "published_at": null,
+      "duration_seconds": 501,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b001",
+  "source_generated_at": "2026-12-14T04:59:00Z"
+}

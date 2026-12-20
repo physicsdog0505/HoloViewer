@@ -1,0 +1,244 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "GQFy71KVaVo",
+  "channel_id": "UCAWSyEs_Io8MtpY3m-zqILA",
+  "channel_name": "Momosuzu Nene",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【 #桃鈴ねね生誕祭2025 】感謝の歌枠！誕生日迎えました～！重大告知あるから見てね！【 桃鈴ねね / hololive 】",
+  "published_at": "2025-03-02T11:56:29Z",
+  "duration_seconds": 3064,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Momosuzu Nene"
+  ],
+  "stream_summary_zh_tw": "本場為 Momosuzu Nene 的 2025 生日紀念感謝歌回，特別以過去較少演唱的世代懷舊動畫曲與 Vocaloid 曲目為主軸，包含《守護甜心！》片頭與片尾曲、陽炎計畫、御神樂學園組曲、《秘密的偶像公主》、DECO*27 雙曲及《MAGI 魔奇少年》片尾曲。中段並正式公開全新原創單曲〈LOVE受信 ヒクツ発信〉的動畫 MV 情報，最後引導觀眾一同前往首播頁面。",
+  "track_count": 8,
+  "playable_track_count": 8,
+  "talk_chapter_count": 9,
+  "clip_count": 1,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_853fd3eb5f",
+      "start_seconds": 310,
+      "end_seconds": 550,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Buono! - ロッタラ ロッタラ",
+      "title_canonical": "ロッタラ ロッタラ",
+      "original_artist": "Buono!",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_54112e6f35",
+      "start_seconds": 633,
+      "end_seconds": 865,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Buono! - みんなだいすき",
+      "title_canonical": "みんなだいすき",
+      "original_artist": "Buono!",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_a858095488",
+      "start_seconds": 913,
+      "end_seconds": 1091,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "じん - 夜咄ディセイブ",
+      "title_canonical": "夜咄ディセイブ",
+      "original_artist": "じん",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_f782e6324f",
+      "start_seconds": 1133,
+      "end_seconds": 1352,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Last Note. - 放課後ストライド",
+      "title_canonical": "放課後ストライド",
+      "original_artist": "Last Note.",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_f416da2b1b",
+      "start_seconds": 1403,
+      "end_seconds": 1615,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ひまり(藤寺美徳) & みつき(平塚紗依) - ムテキDUOエナジー",
+      "title_canonical": "ムテキDUOエナジー",
+      "original_artist": "ひまり(藤寺美徳) & みつき(平塚紗依)",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_8ef4fa6eed",
+      "start_seconds": 1881,
+      "end_seconds": 2060,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "DECO*27 - スクランブル交際",
+      "title_canonical": "スクランブル交際",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_e67adbf92a",
+      "start_seconds": 2361,
+      "end_seconds": 2578,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "DECO*27 - 夜行性ハイズ",
+      "title_canonical": "夜行性ハイズ",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_227564df75",
+      "start_seconds": 2698,
+      "end_seconds": 3025,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "supercell - The Bravery",
+      "title_canonical": "The Bravery",
+      "original_artist": "supercell",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 310,
+      "title_zh_tw": "開場問候與生誕祭歌單預告",
+      "summary_zh_tw": "慶祝生日並向觀眾打招呼，預告生日紀念 Live 將於 3 月 29 日登場，說明本場預計在晚上九點前結束，且今天特別安排了許多過去未曾唱過的個人世代曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 550,
+      "end_seconds": 633,
+      "title_zh_tw": "首曲感言與《守護甜心！》話題",
+      "summary_zh_tw": "笑稱唱〈ロッタラ ロッタラ〉時身體忍不住跟著前後大幅擺動，差點想開居家 3D，隨後預告下一首同樣是《守護甜心！》的主題曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 865,
+      "end_seconds": 913,
+      "title_zh_tw": "世代懷舊曲閒聊與陽炎計畫選曲",
+      "summary_zh_tw": "打趣今天選曲全都是自己這個世代的回憶歌曲，接著選出陽炎計畫的〈夜咄ディセイブ〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1091,
+      "end_seconds": 1133,
+      "title_zh_tw": "生日祝福致謝與下一首預告",
+      "summary_zh_tw": "感謝觀眾送上的生日祝福，並預告下一首是大家比較熟悉、過去曾公開唱過的〈放課後ストライド〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1352,
+      "end_seconds": 1403,
+      "title_zh_tw": "會員贈禮感謝與《秘密的偶像公主》選曲",
+      "summary_zh_tw": "感謝觀眾的會員贈禮，並挑選出自己目前最喜愛的《秘密的偶像公主》角色歌曲來演唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 1615,
+      "end_seconds": 1881,
+      "title_zh_tw": "趣味吐槽「ねっこ」與 DECO*27 選曲",
+      "summary_zh_tw": "延續前一天的幽默話題調侃變心的粉絲小心背後，還笑說要拿去當自家寵物狗與豹紋守宮的零食，隨後選擇演唱 DECO*27 的〈スクランブル交際〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 2060,
+      "end_seconds": 2361,
+      "title_zh_tw": "重大告知：新單曲〈LOVE受信 ヒクツ発信〉",
+      "summary_zh_tw": "正式宣布新單曲〈LOVE受信 ヒクツ発信〉的動畫 MV 將於當晚八點五十分公開，由えびふらい老師負責詞曲與動畫，分享歌曲概念後預告演唱〈夜行性ハイズ〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 2578,
+      "end_seconds": 2698,
+      "title_zh_tw": "新曲公開時機說明與最終曲預告",
+      "summary_zh_tw": "暗示特別選在 3 月 2 日提前公開新曲是為了讓大家在幾天後的大型活動前熟記應援口號，接著進入最後一首壓軸曲〈The Bravery〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 3025,
+      "end_seconds": 3064,
+      "title_zh_tw": "結尾道別與跳轉 MV 首播",
+      "summary_zh_tw": "感謝所有觀眾參與生日歌回，再次宣傳 3 月 29 日的生誕祭活動，並引導大家前往新曲 MV 首播待機。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "ClPJd5FzeYc",
+      "title": "【#尾丸ポルカ#雪花ラミィ】ポルちゃぁぁん!!・ゆきみーしゃんかわいい【#モンハンワイルズ】",
+      "channel_name": "じゅけ【月干 月蔵】",
+      "published_at": null,
+      "duration_seconds": 212,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w2-b027",
+  "source_generated_at": "2026-12-14T03:52:00Z"
+}

@@ -1,0 +1,278 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "s-fqTmAd9G0",
+  "channel_id": "UCAWSyEs_Io8MtpY3m-zqILA",
+  "channel_name": "Momosuzu Nene",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【 歌枠 】まったり雑談歌枠…♡【 桃鈴ねね / ホロライブ 】",
+  "published_at": "2022-03-24T14:48:59Z",
+  "duration_seconds": 15104,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Momosuzu Nene"
+  ],
+  "stream_summary_zh_tw": "本場為桃鈴ねね的悠閒雜談歌回。前半場演唱十三首涵蓋《BLEACH 死神》、《涼宮春日的憂鬱》、《鋼之鍊金術師》等經典動畫與搖滾名曲；後半場向粉絲報告身體狀況並規劃休養行程，同時閱讀大量超級留言，片尾還清唱原創曲《ねねねねねねねね！大爆走》收尾。",
+  "track_count": 14,
+  "playable_track_count": 14,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_bf8a36a912",
+      "start_seconds": 500,
+      "end_seconds": 720,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "天体観測",
+      "title_canonical": "天体観測",
+      "original_artist": "BUMP OF CHICKEN",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_de031500d0",
+      "start_seconds": 885,
+      "end_seconds": 1010,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シル・ヴ・プレジデント",
+      "title_canonical": "シル・ヴ・プレジデント",
+      "original_artist": "P丸様。",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_b95847789a",
+      "start_seconds": 1177,
+      "end_seconds": 1455,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "かさなる影",
+      "title_canonical": "かさなる影",
+      "original_artist": "Hearts Grow",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_47603d9e1d",
+      "start_seconds": 1506,
+      "end_seconds": 1748,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "＊〜アスタリスク〜",
+      "title_canonical": "＊〜アスタリスク〜",
+      "original_artist": "ORANGE RANGE",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_c7f954c903",
+      "start_seconds": 1803,
+      "end_seconds": 1988,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "少女S",
+      "title_canonical": "少女S",
+      "original_artist": "SCANDAL",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_37504c756c",
+      "start_seconds": 2524,
+      "end_seconds": 2705,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Rolling star",
+      "title_canonical": "Rolling star",
+      "original_artist": "YUI",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_325773ec3e",
+      "start_seconds": 2885,
+      "end_seconds": 3150,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "完全感覚Dreamer",
+      "title_canonical": "完全感覚Dreamer",
+      "original_artist": "ONE OK ROCK",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_bf753e7391",
+      "start_seconds": 3292,
+      "end_seconds": 3344,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Perfect-area complete!",
+      "title_canonical": "Perfect-area complete!",
+      "original_artist": "麻生夏子",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": "短版/清唱片段 (Short snippet)",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_19f0257913",
+      "start_seconds": 3529,
+      "end_seconds": 3775,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "冒険でしょでしょ？",
+      "title_canonical": "冒険でしょでしょ？",
+      "original_artist": "平野綾",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_3988f2361b",
+      "start_seconds": 3862,
+      "end_seconds": 4080,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "God knows...",
+      "title_canonical": "God knows...",
+      "original_artist": "涼宮ハルヒ(CV:平野綾)",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_8826e3f0af",
+      "start_seconds": 4477,
+      "end_seconds": 4655,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "チチをもげ!",
+      "title_canonical": "チチをもげ!",
+      "original_artist": "パルコ・フォルゴレ(CV:高橋広樹)",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_d1886bcc4c",
+      "start_seconds": 4705,
+      "end_seconds": 4935,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "メリッサ",
+      "title_canonical": "メリッサ",
+      "original_artist": "ポルノグラフィティ",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_50006f6a9f",
+      "start_seconds": 5372,
+      "end_seconds": 5552,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Booo!",
+      "title_canonical": "Booo!",
+      "original_artist": "TOKOTOKO(西沢さんP)",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_d06f133b54",
+      "start_seconds": 14935,
+      "end_seconds": 15068,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ねねねねねねねね！大爆走",
+      "title_canonical": "ねねねねねねねね！大爆走",
+      "original_artist": "桃鈴ねね",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": "片尾清唱片段 (Ending a cappella snippet)",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 500,
+      "title_zh_tw": "開場與水族館出遊雜談",
+      "summary_zh_tw": "分享與夏色まつり一同前往水族館並共進晚餐的開心經歷。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 5552,
+      "end_seconds": 6200,
+      "title_zh_tw": "身體近況報告與休息安排",
+      "summary_zh_tw": "向粉絲坦誠近期夜晚舊疾不適，說明媽媽將來照顧自己並預計短期休養調整作息。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 6200,
+      "end_seconds": 14935,
+      "title_zh_tw": "超級留言感謝與悠閒互動",
+      "summary_zh_tw": "逐一閱讀並感謝觀眾的暖心超級留言，最後提前倒數迎接週末。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b052",
+  "source_generated_at": "2026-12-14T09:44:02Z"
+}

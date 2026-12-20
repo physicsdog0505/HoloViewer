@@ -1,0 +1,414 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "j8QktpDBGQ4",
+  "channel_id": "UCCzUftO8KOVkV4wQG1vkUvg",
+  "channel_name": "Houshou Marine",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌ってみた】アニソン＆ジブリ歌枠/Singing anime&Ghibli songs【ホロライブ/宝鐘マリン】",
+  "published_at": "2020-11-17T12:32:49Z",
+  "duration_seconds": 8466,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Houshou Marine"
+  ],
+  "stream_summary_zh_tw": "寶鐘瑪琳以動畫歌曲與吉卜力作品為主題的歌唱直播。前半段接連演唱《となりのトトロ》、《カントリー・ロード》、《星間飛行》及原創曲《Ahoy!! 我ら宝鐘海賊団☆》等 13 首曲目，後半段進行 Super Chat 感謝並於結尾再次清唱《Ahoy!!》作結。",
+  "track_count": 14,
+  "playable_track_count": 14,
+  "talk_chapter_count": 2,
+  "clip_count": 11,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_043dd82d5b",
+      "start_seconds": 300,
+      "end_seconds": 545,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "となりのトトロ",
+      "title_canonical": "となりのトトロ",
+      "original_artist": "井上あずみ",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_a0458c94cb",
+      "start_seconds": 620,
+      "end_seconds": 844,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "カントリー・ロード",
+      "title_canonical": "カントリー・ロード",
+      "original_artist": "本名陽子",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_cc4fbdab92",
+      "start_seconds": 990,
+      "end_seconds": 1171,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "カルマ",
+      "title_canonical": "カルマ",
+      "original_artist": "BUMP OF CHICKEN",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_0016f34e66",
+      "start_seconds": 1230,
+      "end_seconds": 1480,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Starry Heavens",
+      "title_canonical": "Starry Heavens",
+      "original_artist": "day after tomorrow",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_d63bcaa5e9",
+      "start_seconds": 1581,
+      "end_seconds": 1754,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "さぁ",
+      "title_canonical": "さぁ",
+      "original_artist": "SURFACE",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_c20b76eae8",
+      "start_seconds": 1940,
+      "end_seconds": 2165,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "風になる",
+      "title_canonical": "風になる",
+      "original_artist": "つじあやの",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_906cfb62dc",
+      "start_seconds": 2228,
+      "end_seconds": 2295,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "宇宙刑事ギャバン",
+      "title_canonical": "宇宙刑事ギャバン",
+      "original_artist": "串田アキラ",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_538f1bd421",
+      "start_seconds": 2367,
+      "end_seconds": 2474,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ロックリバーへ",
+      "title_canonical": "ロックリバーへ",
+      "original_artist": "大杉久美子",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_19f0257913",
+      "start_seconds": 2611,
+      "end_seconds": 2862,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "冒険でしょでしょ？",
+      "title_canonical": "冒険でしょでしょ？",
+      "original_artist": "平野綾",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_bffb8e58f7",
+      "start_seconds": 2982,
+      "end_seconds": 3180,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "星間飛行",
+      "title_canonical": "星間飛行",
+      "original_artist": "ランカ・リー（中島愛）",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_2f137ab807",
+      "start_seconds": 3260,
+      "end_seconds": 3416,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ルージュの伝言",
+      "title_canonical": "ルージュの伝言",
+      "original_artist": "荒井由実",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_d25dbfa958",
+      "start_seconds": 3631,
+      "end_seconds": 3715,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "崖の上のポニョ",
+      "title_canonical": "崖の上のポニョ",
+      "original_artist": "藤岡藤巻と大橋のぞみ",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_e290d796dd",
+      "start_seconds": 3764,
+      "end_seconds": 4061,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Ahoy!! 我ら宝鐘海賊団☆",
+      "title_canonical": "Ahoy!! 我ら宝鐘海賊団☆",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_e290d796dd",
+      "start_seconds": 8354,
+      "end_seconds": 8440,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Ahoy!! 我ら宝鐘海賊団☆",
+      "title_canonical": "Ahoy!! 我ら宝鐘海賊団☆",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": "片尾短版再唱",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 300,
+      "title_zh_tw": "開場問候與主題介紹",
+      "summary_zh_tw": "寶鐘瑪琳向一味打招呼，說明本次歌回以吉卜力與懷舊動畫歌曲為主軸。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 4061,
+      "end_seconds": 8354,
+      "title_zh_tw": "Super Chat 感謝與雜談",
+      "summary_zh_tw": "結束主歌單演唱後閱讀並感謝觀眾的 Super Chat，與聊天室熱絡互動。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "4B2VaaBqKVI",
+      "title": "【ホロライブ切り抜き】流星群で気持ちいいことを想像するマリン船長【宝鐘マリン】",
+      "channel_name": "ホロライブ切り抜き【Marine Times】",
+      "published_at": null,
+      "duration_seconds": 94,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "99MSWbQPx0I",
+      "title": "【宝鐘マリン】幻化成風的貓...怎麼突然peko peko叫了起來?你搞得我好亂啊【中日字幕】",
+      "channel_name": "猫やんけ",
+      "published_at": null,
+      "duration_seconds": 310,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Ei1CsA4lwxc",
+      "title": "Ara ara~",
+      "channel_name": "Hakichu",
+      "published_at": null,
+      "duration_seconds": 33,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "GuGvqhY35nU",
+      "title": "Maringlish \"I am not horny anymore\"【Hololive/Eng sub】",
+      "channel_name": "PepperPanda",
+      "published_at": null,
+      "duration_seconds": 120,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "exzYLRrYnqU",
+      "title": "【Hololive】Marine: I'm Not Horny...【Eng Sub】",
+      "channel_name": "OtakMori Clips",
+      "published_at": null,
+      "duration_seconds": 89,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "mcIsVQVTJQg",
+      "title": "今天的瑪琳..特別可愛?海外觀眾紛紛要求可愛船長!有求必回讓船員直呼\"卡哇依\"【Hololive中文】【寶鐘瑪琳】",
+      "channel_name": "【けいじ】宝鐘海賊団浮気一味",
+      "published_at": null,
+      "duration_seconds": 136,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "pwf7oJ81D3o",
+      "title": "【Hololive中文】不再發情的瑪琳船長?!?!2020年真的是什麼都會發生呢...",
+      "channel_name": "山寨猫 Copy Cat",
+      "published_at": null,
+      "duration_seconds": 90,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "qEsKX7DjCBk",
+      "title": "[ES SUB] MARINE: NO MÁS DESEO CARNAL...",
+      "channel_name": "burein_ita",
+      "published_at": null,
+      "duration_seconds": 93,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "s1QOPdRxlF0",
+      "title": "センシティブな失言が多すぎるマリン船長part2【宝鐘マリン/ホロライブ切り抜き】",
+      "channel_name": "毎日マリン!![宝鐘マリン切り抜き]",
+      "published_at": null,
+      "duration_seconds": 523,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "vuK2YN08KG4",
+      "title": "【ENG SUB】Marine makes a series of Ara ara voices【holoive】",
+      "channel_name": "BestScenes Vtuber",
+      "published_at": null,
+      "duration_seconds": 90,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "wZEpQmCeQ48",
+      "title": "【ENG Sub】Houshou Marine - Recently Not H0rny???",
+      "channel_name": "Vtube Tengoku",
+      "published_at": null,
+      "duration_seconds": 158,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b099",
+  "source_generated_at": "2026-12-14T11:16:00Z"
+}

@@ -1,0 +1,256 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "xiGZ6F_P_H8",
+  "channel_id": "UCXTpFs_3PqI41qX2d9tL2Rw",
+  "channel_name": "Murasaki Shion",
+  "group": "JP",
+  "member_status": "graduated",
+  "title": "【3D LIVE】少し遅れた Birthday Party🎂🎉#紫咲シオン生誕祭LIVE【ホロライブ/紫咲シオン】",
+  "published_at": "2023-03-12T13:00:23Z",
+  "duration_seconds": 3546,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "description",
+  "participants": [
+    "Murasaki Shion",
+    "Sakamata Chloe",
+    "Nekomata Okayu",
+    "Momosuzu Nene",
+    "Hoshimachi Suisei",
+    "Minato Aqua",
+    "Houshou Marine"
+  ],
+  "stream_summary_zh_tw": "紫咲詩音稍微延後舉辦的 3D 生日紀念演唱會，採預錄形式播出並穿插為每位來賓量身打造的搞笑 MMD 動畫短劇。邀請沙花叉克羅耶、貓又小粥、桃鈴音音與星街彗星登台合唱，亦包含湊阿庫婭與寶鐘瑪琳客串動畫環節，最後以原創曲〈シャンデリア〉圓滿落幕。",
+  "track_count": 8,
+  "playable_track_count": 8,
+  "talk_chapter_count": 11,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_ffc0b9fb59",
+      "start_seconds": 263,
+      "end_seconds": 502,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "2.オトメロディー",
+      "title_canonical": "オトメロディー",
+      "original_artist": "高橋美佳子",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_b0062b0143",
+      "start_seconds": 512,
+      "end_seconds": 715,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "3.小悪魔だってかまわない！",
+      "title_canonical": "小悪魔だってかまわない！",
+      "original_artist": "めいちゃん",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_06e777b889",
+      "start_seconds": 1055,
+      "end_seconds": 1295,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "6.グリズリーに襲われたら♡（ゲスト：沙花叉クロヱ）",
+      "title_canonical": "グリズリーに襲われたら♡",
+      "original_artist": "神宿",
+      "singers": [
+        "Murasaki Shion",
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_5d79f301bb",
+      "start_seconds": 1680,
+      "end_seconds": 1848,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "9.シャンティ（ゲスト：猫又おかゆ）",
+      "title_canonical": "シャンティ",
+      "original_artist": "wotaku",
+      "singers": [
+        "Murasaki Shion",
+        "Nekomata Okayu"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_f61e63015c",
+      "start_seconds": 2172,
+      "end_seconds": 2385,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "12.だいしきゅーだいしゅき（ゲスト：桃鈴ねね）",
+      "title_canonical": "だいしきゅーだいしゅき",
+      "original_artist": "femme fatale",
+      "singers": [
+        "Murasaki Shion",
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_459706bf5c",
+      "start_seconds": 2692,
+      "end_seconds": 2852,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "15.食虫植物（ゲスト：星街すいせい）",
+      "title_canonical": "食虫植物",
+      "original_artist": "理芽",
+      "singers": [
+        "Murasaki Shion",
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_6939ebc36b",
+      "start_seconds": 3055,
+      "end_seconds": 3275,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "17.INTERNET OVERDOSE",
+      "title_canonical": "INTERNET OVERDOSE",
+      "original_artist": "Aiobahn feat. KOTOKO",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_04ef7cfb9b",
+      "start_seconds": 3404,
+      "end_seconds": 3535,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "19.シャンデリア",
+      "title_canonical": "シャンデリア",
+      "original_artist": "紫咲シオン",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 263,
+      "title_zh_tw": "待機與開場動畫",
+      "summary_zh_tw": "直播開始倒數並播放生日演唱會專屬開場動畫。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 724,
+      "end_seconds": 894,
+      "title_zh_tw": "開場 MC 與背景插畫介紹",
+      "summary_zh_tw": "感謝觀眾前來慶生，介紹舞台背景螢幕上的專屬插畫，並預告接下來將連續邀請罕見同台的 3D 來賓。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 894,
+      "end_seconds": 1055,
+      "title_zh_tw": "動畫短劇①：事務所遇熊求救記",
+      "summary_zh_tw": "詩音在事務所遇見逃脫的灰熊，打電話向阿庫婭與瑪琳求救卻遭婉拒，最後由沙花叉克羅耶趕來護駕。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1308,
+      "end_seconds": 1485,
+      "title_zh_tw": "與沙花叉克羅耶的 MC 談話",
+      "summary_zh_tw": "首次在 3D 舞台並肩演出，大玩「心有所屬是小粥」與真遇見灰熊是否會來救的搞笑互動。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1485,
+      "end_seconds": 1680,
+      "title_zh_tw": "動畫短劇②：小粥的滅跡黑心服務",
+      "summary_zh_tw": "詩音打破花瓶、亂塗鴉還誤刪 A 醬電腦資料，付天價請小粥用「魔法」復原卻還是被舉報。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 1855,
+      "end_seconds": 2010,
+      "title_zh_tw": "與貓又小粥的 MC 談話",
+      "summary_zh_tw": "實現五十年前想一起唱〈シャンティ〉的約定，彼此稱讚飾品並立下明天結婚的約定。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 2010,
+      "end_seconds": 2172,
+      "title_zh_tw": "動畫短劇③：雪山、球場與媚藥大亂鬥",
+      "summary_zh_tw": "音音連番上演雪山遇難、甲子園全壘打與媚藥飲水等無厘頭戀愛攻略卻全數失敗。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 2393,
+      "end_seconds": 2507,
+      "title_zh_tw": "與桃鈴音音的 MC 談話",
+      "summary_zh_tw": "互誇造型背面可愛並確認好朋友關係，氣氛輕鬆活潑。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 2507,
+      "end_seconds": 2692,
+      "title_zh_tw": "動畫短劇④：讓彗星重拾情感的魔法藥",
+      "summary_zh_tw": "失去情感倒在地上的彗星對美食毫無反應，直到讀了粉絲信與喝下詩音特製的挑食剋星魔法藥才恢復。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 2859,
+      "end_seconds": 3055,
+      "title_zh_tw": "與星街彗星的 MC 談話",
+      "summary_zh_tw": "兩人首次 3D 雙人同台，詩音盛讚彗星唱功太強讓人壓力山大，並聊起背後〈食虫植物〉的插畫設計。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 3285,
+      "end_seconds": 3404,
+      "title_zh_tw": "謝幕 MC 與〈トウキョウ・シャンディ・ランデヴ〉首播告知",
+      "summary_zh_tw": "回顧動畫短劇的製作巧思，並預告直播結束後立即首播〈トウキョウ・シャンディ・ランデヴ〉翻唱。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b025",
+  "source_generated_at": "2026-12-14T10:34:15Z"
+}

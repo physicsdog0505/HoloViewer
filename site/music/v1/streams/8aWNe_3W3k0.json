@@ -1,0 +1,242 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "8aWNe_3W3k0",
+  "channel_id": "UCK9V2B22uJYu3N7eR_BT9QA",
+  "channel_name": "Omaru Polka",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【KARAOKE&TALK】すこしげんきなぽるかちゃん～～【尾丸ポルカ/ホロライブ】",
+  "published_at": "2022-07-30T15:46:45Z",
+  "duration_seconds": 3733,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "description",
+  "participants": [
+    "Omaru Polka"
+  ],
+  "stream_summary_zh_tw": "尾丸波爾卡在看完寶鐘瑪琳生日 3D Live 後深受鼓舞而開啟的歌回與雜談直播，演唱了水樹奈奈、桃色幸運草Z、航海王主題曲以及寶鐘瑪琳原創曲〈Ahoy!! 我ら宝鐘海賊団☆〉等 11 首歌曲。",
+  "track_count": 11,
+  "playable_track_count": 11,
+  "talk_chapter_count": 1,
+  "clip_count": 2,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_77179301cf",
+      "start_seconds": 176,
+      "end_seconds": 487,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ETERNAL BLAZE／水樹奈々『魔法少女リリカルなのはA's』オープニングテーマ",
+      "title_canonical": "ETERNAL BLAZE",
+      "original_artist": "水樹奈々",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_9657d7fa7a",
+      "start_seconds": 487,
+      "end_seconds": 774,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Trickster／水樹奈々",
+      "title_canonical": "Trickster",
+      "original_artist": "水樹奈々",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_a85e274b92",
+      "start_seconds": 774,
+      "end_seconds": 972,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ベノム／かいりきベア feat. flower／Venom",
+      "title_canonical": "ベノム",
+      "original_artist": "かいりきベア feat. flower",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_afa3934220",
+      "start_seconds": 972,
+      "end_seconds": 1214,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "トンデモワンダーズ／sasakure.UK feat. 初音ミク／Tondemo Wonders",
+      "title_canonical": "トンデモワンダーズ",
+      "original_artist": "sasakure.UK feat. 初音ミク",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_895b0caac5",
+      "start_seconds": 1214,
+      "end_seconds": 1477,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ココ☆ナツ／ももいろクローバーZ／Coco☆nuts",
+      "title_canonical": "ココ☆ナツ",
+      "original_artist": "ももいろクローバーZ",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_5383eaeaf8",
+      "start_seconds": 1477,
+      "end_seconds": 1758,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Chai Maxx／ももいろクローバーZ",
+      "title_canonical": "Chai Maxx",
+      "original_artist": "ももいろクローバーZ",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_d0265c952a",
+      "start_seconds": 1758,
+      "end_seconds": 2267,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ミライボウル／ももいろクローバー／MIRAI BOWL",
+      "title_canonical": "ミライボウル",
+      "original_artist": "ももいろクローバー",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_e290d796dd",
+      "start_seconds": 2267,
+      "end_seconds": 2621,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Ahoy!! 我ら宝鐘海賊団 ／宝鐘マリン／Ahoy!! Warera Houshou Kaizokudan",
+      "title_canonical": "Ahoy!! 我ら宝鐘海賊団☆",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "v_ZlvlN93g8",
+          "title": "【#宝鐘マリン生誕祭2022】ポルカが語る､マリン船長LIVEの最高さとオリ曲の『4つの属性』【ホロライブ切り抜き/尾丸ポルカ/宝鐘マリン】",
+          "channel_name": "【ホロライブ切り抜きch】🐧ペンギン",
+          "published_at": null,
+          "duration_seconds": 101,
+          "source_start_seconds": 2267,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_f00d193dcb",
+      "start_seconds": 2621,
+      "end_seconds": 2834,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Jungle P／5050『ONE PIECE』オープニングテーマ",
+      "title_canonical": "Jungle P",
+      "original_artist": "5050",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_259b8c1abd",
+      "start_seconds": 2834,
+      "end_seconds": 3315,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Share The World／東方神起『ONE PIECE』オープニングテーマ",
+      "title_canonical": "Share The World",
+      "original_artist": "東方神起",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_fbc6af5cbb",
+      "start_seconds": 3315,
+      "end_seconds": 3732,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "花に亡霊／ヨルシカ ／Hana ni Bourei",
+      "title_canonical": "花に亡霊",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 176,
+      "title_zh_tw": "開場雜談（觀看船長 Live 感想）",
+      "summary_zh_tw": "分享看完寶鐘瑪琳 3D Live 後充滿幹勁的心情並展開歌回。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "2LksN8juylY",
+      "title": "ホロライブ 2000年代ジャンプアニソンメドレー",
+      "channel_name": "ホロライブゲーマーズ【切り抜き】",
+      "published_at": null,
+      "duration_seconds": 6765,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b042",
+  "source_generated_at": "2026-12-14T08:07:00Z"
+}

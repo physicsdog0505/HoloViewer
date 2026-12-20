@@ -1,0 +1,302 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "EcrM25HLqlI",
+  "channel_id": "UCFTLzh12_nrtzqBPsTCqenA",
+  "channel_name": "Aki Rosenthal",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌謡曲縛り歌枠】第5夜 | スナックアキロゼの #火曜に歌謡曲 /Japanese old CITY POP【Aki Rosenthal/ホロライブ】",
+  "published_at": "2022-09-20T15:56:01Z",
+  "duration_seconds": 6075,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Aki Rosenthal"
+  ],
+  "stream_summary_zh_tw": "「Snack Akirose」第 5 夜懷舊歌謠曲限定歌回，帶來 4 首新學的昭和與平成經典名曲及 1 首安可曲，後半段轉為讀 Super Chat 的輕鬆小酒館雜談時間。",
+  "track_count": 5,
+  "playable_track_count": 5,
+  "talk_chapter_count": 6,
+  "clip_count": 11,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_4891fa3409",
+      "start_seconds": 518,
+      "end_seconds": 655,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ウイスキーが、お好きでしょ",
+      "title_canonical": "ウイスキーが、お好きでしょ",
+      "original_artist": "石川さゆり",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_c2ba8c506a",
+      "start_seconds": 1193,
+      "end_seconds": 1437,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "また君に恋してる",
+      "title_canonical": "また君に恋してる",
+      "original_artist": "坂本冬美 (原唱: ビリー・バンバン)",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": "19:38 曾短暫開錯伴奏重來",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_a83b2be74e",
+      "start_seconds": 2091,
+      "end_seconds": 2307,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "舟唄",
+      "title_canonical": "舟唄",
+      "original_artist": "八代亜紀",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_60ba7e9f13",
+      "start_seconds": 2701,
+      "end_seconds": 2995,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "真夏の夜の夢",
+      "title_canonical": "真夏の夜の夢",
+      "original_artist": "松任谷由実",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_e66b46ca73",
+      "start_seconds": 3300,
+      "end_seconds": 3535,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "いい日旅立ち",
+      "title_canonical": "いい日旅立ち",
+      "original_artist": "山口百恵",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": "安可點歌環節曲目",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 112,
+      "end_seconds": 517,
+      "title_zh_tw": "小酒館開店問候與新進曲目介紹",
+      "summary_zh_tw": "以媽媽桑口吻向常客乾杯問候，預告今晚準備了四首全新練唱的歌謠曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 656,
+      "end_seconds": 1192,
+      "title_zh_tw": "斯普拉遁與初戀話題閒聊",
+      "summary_zh_tw": "聊到近期沉迷斯普拉遁 3 與魷魚乾，並分享幼稚園時期的初戀小故事與迴音按鍵故障。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1438,
+      "end_seconds": 2090,
+      "title_zh_tw": "歌詞解讀與幸運超人話題",
+      "summary_zh_tw": "與觀眾討論歌詞意境與會員福利，準備演唱八代亞紀名曲時順道聊起《幸運超人》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2308,
+      "end_seconds": 2700,
+      "title_zh_tw": "演歌歌詞考據與下首快歌預告",
+      "summary_zh_tw": "分享查證《舟唄》歌詞典故的心得，接著預告節奏輕快的松任谷由實名曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2996,
+      "end_seconds": 3299,
+      "title_zh_tw": "安可點歌時間",
+      "summary_zh_tw": "整理先前歌謠曲歌回的點歌清單，選出《いい日旅立ち》作為本場安可曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 3536,
+      "end_seconds": 6074,
+      "title_zh_tw": "本篇謝幕與 Super Chat 讀信時間",
+      "summary_zh_tw": "結束本篇演唱後掛出結束告示，邊小酌邊逐一唸出觀眾的 Super Chat 留言至關台。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "GT22Qc4BW6M",
+      "title": "我只是非常單純的來看AKI媽媽而已【アキロゼ/AkiRose/亞綺羅森】【HOLOLIVE中文】【小酒館AKIROSE】",
+      "channel_name": "【時坂】高性能ロボ子烤肉店【復健模式】",
+      "published_at": null,
+      "duration_seconds": 110,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "J8PDcx6yvsM",
+      "title": "Akirose reacts to 'Free' superchats",
+      "channel_name": "Kyosan Holo Clips",
+      "published_at": null,
+      "duration_seconds": 302,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "KBURpd164Mc",
+      "title": "歌うアキロゼの\"あそこ\"が気になって曲に全く集中できない…【アキ・ローゼンタール/ホロライブ切り抜き】",
+      "channel_name": "ホロぎり!【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 91,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "L_exX0xVON0",
+      "title": "Akirose Tells Us About her First Love!",
+      "channel_name": "Slow Berry",
+      "published_at": null,
+      "duration_seconds": 73,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "MDLh4AwMwkc",
+      "title": "【9/20】ホロライブの昨日の見所まとめてみました【博衣こより・赤井はあと・風真いろは・白上フブキ・大空スバル・アキロゼ・猫又おかゆ・天音かなた・沙花叉クロヱ・雪花ラミィ/ホロライブ切り抜き】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 1475,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "dsr5NR2eGH4",
+      "title": "小小年紀就開後宮了【アキロゼ/AkiRose/亞綺羅森】【HOLOLIVE中文】【小酒館AKIROSE】",
+      "channel_name": "【時坂】高性能ロボ子烤肉店【復健模式】",
+      "published_at": null,
+      "duration_seconds": 141,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "l3pikS-z8Zo",
+      "title": "スナックアキロゼ、常連確定じゃん…【アキ・ローゼンタール/ホロライブ切り抜き】#Shorts",
+      "channel_name": "ホロぎり!【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 15,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "pUfg8hPksBI",
+      "title": "突然開黃腔還裝無辜的亞綺羅森媽媽!! 小酒館才剛重開就想被警察找上門嗎?!【アキロゼAkirose】【亞綺·羅森塔爾】【歌回】【Vtuber中文翻譯】【HoloLive】【中文翻譯】",
+      "channel_name": "黃金瑪琳號的醬油DD",
+      "published_at": null,
+      "duration_seconds": 239,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "rq6_QNLxa4s",
+      "title": "Akirose Boatman's Song #shorts",
+      "channel_name": "Murasaki Ringo Vtuber Events & Collabs",
+      "published_at": null,
+      "duration_seconds": 54,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "t7G-xODHl5k",
+      "title": "突然開黃腔還裝無辜的亞綺羅森媽媽!! 小酒館才剛重開就想被警察找上門嗎?!【アキロゼAkirose】【亞綺·羅森塔爾】【歌回】【Vtuber中文翻譯】【HoloLive】【中文翻譯】(重新上傳)",
+      "channel_name": "黃金瑪琳號的醬油DD",
+      "published_at": null,
+      "duration_seconds": 239,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ukHh6PPE6rI",
+      "title": "Akirose Gets Herself a Little Sister!",
+      "channel_name": "Slow Berry",
+      "published_at": null,
+      "duration_seconds": 78,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b038",
+  "source_generated_at": "2026-12-14T07:07:00Z"
+}

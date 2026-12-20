@@ -1,0 +1,332 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "9uv6ihLUXtQ",
+  "channel_id": "UCDqI2jOz0weumE8s7paEk6g",
+  "channel_name": "Robocosan",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【3DLIVE】重大告知付き！ 今年は深海で #ロボ子海底3Dライブ  🪸　【ホロライブ/ロボ子さん】",
+  "published_at": "2026-08-02T12:06:26Z",
+  "duration_seconds": 3755,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "ロボ子さん",
+    "TeddyLoid / Daisuki",
+    "TeddyLoid",
+    "Hakos Baelz",
+    "輪堂千速",
+    "Koseki Bijou",
+    "尾丸ポルカ",
+    "兎田ぺこら"
+  ],
+  "stream_summary_zh_tw": "Robocosan 的 2026 年深海主題 3D 生日紀念演唱會，以沉沒於海底的傳說都市「アトロポリス」為舞台並首度公開「Brushed Doll」3D 新衣裝。全場邀請 Omaru Polka、Hakos Baelz、Koseki Bijou、Rindo Chihaya、Usada Pekora 與 Mizumiya Su 等多位成員擔任來賓合唱，中段並發表首張個人專輯『Jewel Memory』預購資訊，最後壓軸首唱收錄新曲「現世アリス」。",
+  "track_count": 11,
+  "playable_track_count": 11,
+  "talk_chapter_count": 4,
+  "clip_count": 6,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_6d80fe9722",
+      "start_seconds": 316,
+      "end_seconds": 455,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "IRIS OUT",
+      "title_canonical": "IRIS OUT",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "ZnN4uZzxkqY",
+          "title": "各個Holo成員在IRIS OUT「這就是弱點?」的唱法 #hololive中文字幕 #vtuber",
+          "channel_name": "Hololive台灣應援烤肉屋",
+          "published_at": null,
+          "duration_seconds": 18,
+          "source_start_seconds": 316,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_bcb189e8f6",
+      "start_seconds": 468,
+      "end_seconds": 658,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ダイスキ",
+      "title_canonical": "ダイスキ",
+      "original_artist": "DAOKO × TeddyLoid",
+      "singers": [
+        "ロボ子さん",
+        "TeddyLoid / Daisuki",
+        "TeddyLoid"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_7373eedc4f",
+      "start_seconds": 663,
+      "end_seconds": 955,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ギブス",
+      "title_canonical": "ギブス",
+      "original_artist": "椎名林檎",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_c05b0e47f6",
+      "start_seconds": 1251,
+      "end_seconds": 1475,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "スターマイン",
+      "title_canonical": "スターマイン",
+      "original_artist": "Da-iCE",
+      "singers": [
+        "Robocosan",
+        "Omaru Polka",
+        "Hakos Baelz",
+        "Koseki Bijou",
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_1309563297",
+      "start_seconds": 1485,
+      "end_seconds": 1705,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "twinkle night",
+      "title_canonical": "twinkle night",
+      "original_artist": "nyankobrq & yaca feat. somunia",
+      "singers": [
+        "Robocosan",
+        "Usada Pekora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_df37147af3",
+      "start_seconds": 1728,
+      "end_seconds": 1948,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ワールドイズマイン (CPK! Remix)",
+      "title_canonical": "ワールドイズマイン",
+      "original_artist": "ryo (supercell) feat. 初音ミク",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": "CPK! Remix",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_a8aede2281",
+      "start_seconds": 2173,
+      "end_seconds": 2378,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "深海少女",
+      "title_canonical": "深海少女",
+      "original_artist": "ゆうゆ feat. 初音ミク",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_3a668c7982",
+      "start_seconds": 2393,
+      "end_seconds": 2565,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "未完成婚姻論",
+      "title_canonical": "未完成婚姻論",
+      "original_artist": "Dannie May",
+      "singers": [
+        "ロボ子さん"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_ce1ecf530b",
+      "start_seconds": 2583,
+      "end_seconds": 2820,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ニア",
+      "title_canonical": "ニア",
+      "original_artist": "夏代孝明",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_98e97da964",
+      "start_seconds": 2845,
+      "end_seconds": 3095,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "W/X/Y",
+      "title_canonical": "W/X/Y",
+      "original_artist": "Tani Yuuki",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_b50e9b16e8",
+      "start_seconds": 3500,
+      "end_seconds": 3696,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "現世アリス",
+      "title_canonical": "現世アリス",
+      "original_artist": "ロボ子さん",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": "初公開新曲",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 263,
+      "end_seconds": 315,
+      "title_zh_tw": "開場旁白：海底都市アトロポリス",
+      "summary_zh_tw": "以深海沉沒都市「アトロポリス」的傳說揭開序幕，敘述機器人少女用歌聲讓都市重新浮上水面。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1007,
+      "end_seconds": 1245,
+      "title_zh_tw": "MC 1：開場問候與舞台、募集插畫介紹",
+      "summary_zh_tw": "向觀眾打招呼並介紹以新衣裝「Brushed Doll」為靈感打造的海底都市舞台與粉絲募集插畫演出，預告接下來將有來賓登場。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1962,
+      "end_seconds": 2165,
+      "title_zh_tw": "MC 2：來賓合唱回顧與潛入電子深海",
+      "summary_zh_tw": "回顧與 Omaru Polka、Hakos Baelz、Koseki Bijou、Rindo Chihaya 及 Usada Pekora 的合唱舞台，並提及搭配和服造型的特別編曲，隨後彈指進入電子深海場景。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 3114,
+      "end_seconds": 3495,
+      "title_zh_tw": "MC 3 與重大發表：首張個人專輯『Jewel Memory』",
+      "summary_zh_tw": "介紹與 Mizumiya Su 的合唱及下半場選曲，展示新 3D 表情與鏡頭互動小遊戲後，正式發表首張專輯『Jewel Memory』開放預購及會員限定安可預告。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "7Ty2zykPjgM",
+      "title": "수상할정도로 폴포지션을 자주 차지하는 사람",
+      "channel_name": "약돌 Yakdol",
+      "published_at": null,
+      "duration_seconds": 81,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Ei6IXzCPHS8",
+      "title": "Roboco and Su were just too Adorable while performing \"Wedding Bug\" at  Roboco's 3D Concert!",
+      "channel_name": "Sena Clips -【HoloEN Bloodraven & Friends】",
+      "published_at": null,
+      "duration_seconds": 189,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "G53fyL3EIAQ",
+      "title": "蘿蔔子生日LIVE片頭動畫&首張專輯宣傳翻譯【蘿蔔子/ロボ子/ROBOCO】【HOLOLIVE中文】",
+      "channel_name": "【時坂】高性能ロボ子烤肉店【復健模式】",
+      "published_at": null,
+      "duration_seconds": 147,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "icCIJefGEqo",
+      "title": "No one expected such a Stunning Performance from Biboo and Bae at Roboco's 3D Concert!",
+      "channel_name": "Sena Clips -【HoloEN Bloodraven & Friends】",
+      "published_at": null,
+      "duration_seconds": 229,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "mfpNpU_320Y",
+      "title": "蘿蔔子的低音Irys out實在是太神了...#shorts #short",
+      "channel_name": "秋元カイ",
+      "published_at": null,
+      "duration_seconds": 35,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w1-b008",
+  "source_generated_at": "2026-12-13T17:19:28Z"
+}

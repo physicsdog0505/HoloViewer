@@ -1,0 +1,348 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "oWx_6pcFx8U",
+  "channel_id": "UCgmPnx-EEeOrZSg5Tiw7ZRQ",
+  "channel_name": "Hakos Baelz",
+  "group": "EN",
+  "member_status": "active",
+  "title": "【FULL METAL ALCHEMIST KARAOKE・歌枠】Never Forget...",
+  "published_at": "2024-10-03T05:46:59Z",
+  "duration_seconds": 8813,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Hakos Baelz"
+  ],
+  "stream_summary_zh_tw": "哈科斯·貝爾茲（Hakos Baelz）的《鋼之鍊金術師》主題曲專場卡拉OK歌回，全程共演唱 15 首歷代片頭與片尾曲（含安可曲〈つないだ手〉）。",
+  "track_count": 15,
+  "playable_track_count": 15,
+  "talk_chapter_count": 0,
+  "clip_count": 6,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_d1886bcc4c",
+      "start_seconds": 749,
+      "end_seconds": 1009,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "メリッサ",
+      "title_canonical": "メリッサ",
+      "original_artist": "ポルノグラフィティ",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_511ff49b33",
+      "start_seconds": 1182,
+      "end_seconds": 1386,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "UNDO",
+      "title_canonical": "UNDO",
+      "original_artist": "COOL JOKE",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_ca94e5afd8",
+      "start_seconds": 1827,
+      "end_seconds": 2070,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "レイン",
+      "title_canonical": "レイン",
+      "original_artist": "シド",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_2676a19bc8",
+      "start_seconds": 2375,
+      "end_seconds": 2622,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "READY STEADY GO",
+      "title_canonical": "READY STEADY GO",
+      "original_artist": "L'Arc~en~Ciel",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_e7e489c12e",
+      "start_seconds": 2961,
+      "end_seconds": 3381,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ゴールデンタイムラバー",
+      "title_canonical": "ゴールデンタイムラバー",
+      "original_artist": "スキマスイッチ",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_b8892c9c69",
+      "start_seconds": 3735,
+      "end_seconds": 3981,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "LET IT OUT",
+      "title_canonical": "LET IT OUT",
+      "original_artist": "福原美穂",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_bced51085e",
+      "start_seconds": 4330,
+      "end_seconds": 4619,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "扉の向こうへ",
+      "title_canonical": "扉の向こうへ",
+      "original_artist": "YeLLOW Generation",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_ffdc547fa8",
+      "start_seconds": 4834,
+      "end_seconds": 5107,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "つないだ手",
+      "title_canonical": "つないだ手",
+      "original_artist": "Lil'B",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_c6dd8578c8",
+      "start_seconds": 5275,
+      "end_seconds": 5539,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "RAY OF LIGHT",
+      "title_canonical": "RAY OF LIGHT",
+      "original_artist": "中川翔子",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_ae30dac9cf",
+      "start_seconds": 5822,
+      "end_seconds": 6051,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "again",
+      "title_canonical": "again",
+      "original_artist": "YUI",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_2439e95f32",
+      "start_seconds": 6265,
+      "end_seconds": 6466,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "嘘",
+      "title_canonical": "嘘",
+      "original_artist": "シド",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_d345e731c5",
+      "start_seconds": 6672,
+      "end_seconds": 6718,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Period",
+      "title_canonical": "Period",
+      "original_artist": "CHEMISTRY",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_dde40de9f3",
+      "start_seconds": 7240,
+      "end_seconds": 7430,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "瞬間センチメンタル",
+      "title_canonical": "瞬間センチメンタル",
+      "original_artist": "SCANDAL",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_ec65a0bb13",
+      "start_seconds": 7582,
+      "end_seconds": 7838,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ホログラム",
+      "title_canonical": "ホログラム",
+      "original_artist": "NICO Touches the Walls",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_ffdc547fa8",
+      "start_seconds": 7983,
+      "end_seconds": 8307,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "つないだ手",
+      "title_canonical": "つないだ手",
+      "original_artist": "Lil'B",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": "安可曲",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [],
+  "clips": [
+    {
+      "clip_video_id": "4ZL2h7aZxoo",
+      "title": "ホロメンをハガレンのキャラに当てはめていくハコ太郎。フワモコが〇〇という意見にトラウマシーンが甦る...【ホロライブ切り抜き/ハコス・ベールズ/Hakos Baelz】",
+      "channel_name": "たー【ホロライブわいわい切り抜きch】",
+      "published_at": null,
+      "duration_seconds": 183,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "DnlwgJA646o",
+      "title": "Nanashi Mumei & Hakos Baelz - LET IT OUT 【Song Mash Up】| Fullmetal Alchemist Brotherhood ED2",
+      "channel_name": "Rayzorexe",
+      "published_at": null,
+      "duration_seconds": 255,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "JcZLK2jA9is",
+      "title": "Bae when finding out Edward Elric's height is the same with her...",
+      "channel_name": "jibrilia",
+      "published_at": null,
+      "duration_seconds": 39,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "L3xxMO8hJhw",
+      "title": "【Hakos Baelz】發現愛德華居然跟自己一樣高的Bae...以及FuwaMoco是妮娜!?【HololiveEN中文翻譯】",
+      "channel_name": "Kayama-混沌老鼠的烤起司攤 Bae’s Cheese Vendor",
+      "published_at": null,
+      "duration_seconds": 152,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Uk1K8U80fmc",
+      "title": "※淚崩注意※孵到精神崩潰!Pekora終於壞掉了…?魔物獵人熱潮下線上僅剩兔田一人..「明明昨天還那麼熱鬧的呀..」兔田開始幻想出「不存在的朋友」【PM Park Vtuber剪輯】【兎田ぺこら】",
+      "channel_name": "PM Park【Vtuber剪輯】",
+      "published_at": null,
+      "duration_seconds": 554,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "aW2T2kqZs7o",
+      "title": "𝗕𝗮𝗲 𝗰𝗮𝗻'𝘁 𝘂𝗻𝘀𝗲𝗲 𝗙𝗨𝗪𝗔𝗠𝗢𝗖𝗢 𝗮𝘀 𝗡𝗶𝗻𝗮 𝗙𝗠𝗔 𝗡𝗼𝘄 𝗕𝗲𝗰𝗮𝘂𝘀𝗲 𝗼𝗳 𝗧𝗵𝗶𝘀 【Hololive】",
+      "channel_name": "HoloSimper Ch.",
+      "published_at": null,
+      "duration_seconds": 138,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w3-b009",
+  "source_generated_at": "2026-12-14T04:01:00Z"
+}

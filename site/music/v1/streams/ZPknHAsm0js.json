@@ -1,0 +1,230 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "ZPknHAsm0js",
+  "channel_id": "UCROQtXcp2loQEmvpe5rhJzQ",
+  "channel_name": "Sorashina Sopia",
+  "group": "JP / ASOBI",
+  "member_status": "active",
+  "title": "深夜のチル歌枠【宙科そぴあ/ホロライブ/アソビ★まわり隊！】",
+  "published_at": "2026-12-08T15:18:03Z",
+  "duration_seconds": 4326,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Sorashina Sopia"
+  ],
+  "stream_summary_zh_tw": "本場為宙科そぴあ以「オフそぴあ」造型舉辦的深夜睡眠導入歌回，精選自己私藏的助眠與文字遊戲系曲目。上半場以くるり的『琥珀色の街、上海蟹の朝』開場，隨後連唱三首私心最愛的相対性理論作品（『ルネサンス』、『バーモント・キッス』以及與渋谷慶一郎合作的『スカイライダーズ』）。中後段接連帶來フェノタス的『すしですし』、HALCALI 的聖誕饒舌曲『ストロベリーチップス』與ジューシィ・フルーツ的『ジェニーはご機嫌ななめ』，因曲風偏向輕快可愛被觀眾吐槽反而讓人清醒與嘴饞，最終打破無安可宣言加碼演唱相対性理論的『テレ東』助眠收尾，並於片尾預告本週聯動行程與逐一唸名感謝 Super Chat 贊助。",
+  "track_count": 8,
+  "playable_track_count": 8,
+  "talk_chapter_count": 9,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_106bf78ba3",
+      "start_seconds": 409,
+      "end_seconds": 716,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "琥珀色の街、上海蟹の朝",
+      "title_canonical": "琥珀色の街、上海蟹の朝",
+      "original_artist": "くるり",
+      "singers": [
+        "Sorashina Sopia"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_098fd11881",
+      "start_seconds": 827,
+      "end_seconds": 1042,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ルネサンス",
+      "title_canonical": "ルネサンス",
+      "original_artist": "相対性理論",
+      "singers": [
+        "Sorashina Sopia"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_369ea78115",
+      "start_seconds": 1132,
+      "end_seconds": 1399,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "バーモント・キッス",
+      "title_canonical": "バーモント・キッス",
+      "original_artist": "相対性理論",
+      "singers": [
+        "Sorashina Sopia"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_b4963e7fb4",
+      "start_seconds": 1528,
+      "end_seconds": 1766,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "スカイライダーズ",
+      "title_canonical": "スカイライダーズ",
+      "original_artist": "相対性理論+渋谷慶一郎",
+      "singers": [
+        "Sorashina Sopia"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_fd17fe6e44",
+      "start_seconds": 1945,
+      "end_seconds": 2217,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "すしですし",
+      "title_canonical": "すしですし",
+      "original_artist": "フェノタス",
+      "singers": [
+        "Sorashina Sopia"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_7fb6c7646d",
+      "start_seconds": 2453,
+      "end_seconds": 2814,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ストロベリーチップス",
+      "title_canonical": "ストロベリーチップス",
+      "original_artist": "HALCALI",
+      "singers": [
+        "Sorashina Sopia"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_7cb520f4a8",
+      "start_seconds": 2963,
+      "end_seconds": 3188,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ジェニーはご機嫌ななめ",
+      "title_canonical": "ジェニーはご機嫌ななめ",
+      "original_artist": "ジューシィ・フルーツ",
+      "singers": [
+        "Sorashina Sopia"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_17c725254e",
+      "start_seconds": 3351,
+      "end_seconds": 3598,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "テレ東",
+      "title_canonical": "テレ東",
+      "original_artist": "相対性理論",
+      "singers": [
+        "Sorashina Sopia"
+      ],
+      "version_note": "安可加碼曲",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 159,
+      "end_seconds": 408,
+      "title_zh_tw": "開場問候、睡眠導入企劃說明與《歌川広重》感想",
+      "summary_zh_tw": "宙科そぴあ以「オフそぴあ」造型登場，預告本次為精選助眠曲目的深夜歌回，分享稍早去儒烏風亭らでん台欣賞歌川広重浮世繪的感想，隨後微調人聲殘響並介紹第一首曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 718,
+      "end_seconds": 826,
+      "title_zh_tw": "『琥珀色の街、上海蟹の朝』感想與「相対性理論」三連發預告",
+      "summary_zh_tw": "唱完くるり的名曲後，興奮表示自己非常喜歡「相対性理論」這個樂團，認為作為科學偶像正適合在舒眠之夜連唱三首，隨即介紹第二首曲目『ルネサンス』。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1044,
+      "end_seconds": 1131,
+      "title_zh_tw": "音量平衡確認與相対性理論理科系曲風閒聊",
+      "summary_zh_tw": "確認觀眾端聽到的歌聲與伴奏音量平衡，聊起相対性理論充滿理科與宇宙元素的魅力，並接續演唱三連發的第二首曲目『バーモント・キッス』。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1401,
+      "end_seconds": 1527,
+      "title_zh_tw": "相対性理論作曲幕後小知識與三連發壓軸預告",
+      "summary_zh_tw": "分享あのちゃん的『ちゅ、多様性。』是由前相対性理論成員作曲的冷知識，稱讚其文字遊戲巧思，並在喝水時小小口誤後進入與渋谷慶一郎合作的『スカイライダーズ』。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1768,
+      "end_seconds": 1944,
+      "title_zh_tw": "選曲標準說明與フェノタス『すしですし』前導",
+      "summary_zh_tw": "讚賞『スカイライダーズ』中充滿科學詞彙的歌詞，坦言為了貫徹「睡眠導入」主題忍痛割愛許多深夜系歌曲，接著介紹同樣充滿文字遊戲的下一首曲目『すしですし』。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2219,
+      "end_seconds": 2452,
+      "title_zh_tw": "「Chill 定義」大討論與 HALCALI 聖誕饒舌預告",
+      "summary_zh_tw": "唱完『すしですし』後因節奏輕快被觀眾吐槽「一點也不 Chill 反而變成宵夜文」，笑稱這真的是自己睡前會聽的歌單，並預告最後兩首不設安可，接著帶來適合 12 月氣氛的聖誕饒舌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 2815,
+      "end_seconds": 2962,
+      "title_zh_tw": "嘻哈歌回展望與『ジェニーはご機嫌ななめ』由來介紹",
+      "summary_zh_tw": "表達對 HALCALI 與嘻哈曲風的喜愛，許願未來多練習後舉辦嘻哈歌回並挑戰 FLOW GLOW 前輩的歌曲；隨後說明最後一首曲目是透過 Perfume 翻唱認識的ジューシィ・フルーツ經典可愛名曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 3190,
+      "end_seconds": 3350,
+      "title_zh_tw": "打破無安可宣言：加碼相対性理論『テレ東』助眠",
+      "summary_zh_tw": "唱完『ジェニーはご機嫌ななめ』後觀眾一致認為可愛但還是不夠催眠，於是收回不唱安可的說法，緊急加碼公認最安全舒眠的相対性理論代表作『テレ東』作為真正壓軸。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 3600,
+      "end_seconds": 4323,
+      "title_zh_tw": "週程告知、片尾後夜談與 Super Chat 唸名致謝",
+      "summary_zh_tw": "確認大家順利進入夢鄉後，預告週三 18:00 短片、週四神秘現身、週五與獅白ぼたん的恐龍化石挖掘聯動及週六アソビ★まわり隊！線下《Overcooked! 2》合作。隨後在「河岸邊」切換話題，一邊取暖聊會員桌布一邊逐一唸名感謝 Super Chat 贊助者，最後溫馨道晚安結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w1-b001",
+  "source_generated_at": "2026-12-13T16:45:58Z"
+}

@@ -1,0 +1,474 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "0hA3ssUUAR0",
+  "channel_id": "UCdn5BQ06XqgXoAxIhbqw5Rg",
+  "channel_name": "Shirakami Fubuki",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】ボイチェンで遊びまくる歌枠！【ホロライブ/白上フブキ】",
+  "published_at": "2021-04-03T08:44:40Z",
+  "duration_seconds": 9308,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Shirakami Fubuki"
+  ],
+  "stream_summary_zh_tw": "白上吹雪使用變聲器進行各種音效實驗的趣味歌回，嘗試自動調音、低沉帥哥音與合聲等效果，演唱多首 Vocaloid、動畫及搖滾名曲並穿插即興模仿。",
+  "track_count": 19,
+  "playable_track_count": 19,
+  "talk_chapter_count": 4,
+  "clip_count": 8,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_abcd0b86e2",
+      "start_seconds": 880,
+      "end_seconds": 1148,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハッピーシンセサイザ",
+      "title_canonical": "ハッピーシンセサイザ",
+      "original_artist": "EasyPop",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_2192d7611c",
+      "start_seconds": 1215,
+      "end_seconds": 1460,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "BLUE CLAPPER",
+      "title_canonical": "BLUE CLAPPER",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "JTeY6q70Mkk",
+          "title": "【白上吹雪】用變聲器模仿holo成員...各位 我是hololive的清楚擔當夏色祭!",
+          "channel_name": "なぞなぞ仮面",
+          "published_at": null,
+          "duration_seconds": 344,
+          "source_start_seconds": 1215,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "VCdwsIE9oQU",
+          "title": "ボイチェンでホロメンのモノマネをしたらクオリティーがヤバすぎた白上フブキ【ホロライブ/切り抜き】",
+          "channel_name": "ホロライブ切り抜き隊",
+          "published_at": null,
+          "duration_seconds": 88,
+          "source_start_seconds": 1215,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "fpzIK0nRQXo",
+          "title": "【白上フブキ】變音器狐狸模仿Holo成員,璐娜(?)還意外地很像【Hololive中文翻譯】",
+          "channel_name": "白菜【はくさい】小烤肉攤",
+          "published_at": null,
+          "duration_seconds": 153,
+          "source_start_seconds": 1215,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_b921a4db38",
+      "start_seconds": 1660,
+      "end_seconds": 1831,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "裏表ラバーズ",
+      "title_canonical": "裏表ラバーズ",
+      "original_artist": "wowaka",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_ceef3ed493",
+      "start_seconds": 1960,
+      "end_seconds": 2121,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "マトリョシカ",
+      "title_canonical": "マトリョシカ",
+      "original_artist": "ハチ",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_fee1c2a9e1",
+      "start_seconds": 2274,
+      "end_seconds": 2500,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "初音ミクの消失",
+      "title_canonical": "初音ミクの消失",
+      "original_artist": "cosMo@暴走P",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "QDjj7laSDUM",
+          "title": "【Shirakami Fubuki】Fubuki Rap God sing The Disappearance of Hatsune Miku",
+          "channel_name": "Avla Ch",
+          "published_at": null,
+          "duration_seconds": 281,
+          "source_start_seconds": 2274,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_045938fbc8",
+      "start_seconds": 2686,
+      "end_seconds": 2885,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ODDS&ENDS",
+      "title_canonical": "ODDS&ENDS",
+      "original_artist": "ryo (supercell)",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_e7e3341925",
+      "start_seconds": 3051,
+      "end_seconds": 3255,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "メランコリック",
+      "title_canonical": "メランコリック",
+      "original_artist": "Junky",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_be12b759c2",
+      "start_seconds": 3720,
+      "end_seconds": 3805,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "リモコン",
+      "title_canonical": "リモコン",
+      "original_artist": "じーざすP (ワンダフル☆オポチュニティ！)",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": "中途挑戰失敗暫停",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_8737d5e1ab",
+      "start_seconds": 3881,
+      "end_seconds": 4160,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ロスタイムメモリー",
+      "title_canonical": "ロスタイムメモリー",
+      "original_artist": "じん",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_cffe91abef",
+      "start_seconds": 5545,
+      "end_seconds": 5765,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ピースサイン",
+      "title_canonical": "ピースサイン",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_9400c5666c",
+      "start_seconds": 6045,
+      "end_seconds": 6284,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "オリオンをなぞる",
+      "title_canonical": "オリオンをなぞる",
+      "original_artist": "UNISON SQUARE GARDEN",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_7207baf0f3",
+      "start_seconds": 6407,
+      "end_seconds": 6693,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "1/2",
+      "title_canonical": "1/2",
+      "original_artist": "川本真琴",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_9ed4c2ec11",
+      "start_seconds": 6740,
+      "end_seconds": 6980,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "廻廻奇譚",
+      "title_canonical": "廻廻奇譚",
+      "original_artist": "Eve",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "5M1pF4AEF2Q",
+          "title": "【Shirakami Fubuki】Fubuki sing Kaikai Kitan - Eve / Opening Jujutsu Kaisen",
+          "channel_name": "Avla Ch",
+          "published_at": null,
+          "duration_seconds": 235,
+          "source_start_seconds": 6740,
+          "attach_type": "track",
+          "track_index": 13,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_3b99d5f311",
+      "start_seconds": 7140,
+      "end_seconds": 7335,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "StaRt",
+      "title_canonical": "StaRt",
+      "original_artist": "Mrs. GREEN APPLE",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_54c755d0de",
+      "start_seconds": 7490,
+      "end_seconds": 7665,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ローリンガール",
+      "title_canonical": "ローリンガール",
+      "original_artist": "wowaka",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_33c49799c1",
+      "start_seconds": 7710,
+      "end_seconds": 7905,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ワールズエンド・ダンスホール",
+      "title_canonical": "ワールズエンド・ダンスホール",
+      "original_artist": "wowaka",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_8cfd3265cd",
+      "start_seconds": 8055,
+      "end_seconds": 8135,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ぼくらの16bit戦争",
+      "title_canonical": "ぼくらの16bit戦争",
+      "original_artist": "sasakure.UK",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": "清唱片段",
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_2d630fb36f",
+      "start_seconds": 8180,
+      "end_seconds": 8285,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "LUVORATORRRRRY!",
+      "title_canonical": "LUVORATORRRRRY!",
+      "original_artist": "ギガP",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": "清唱片段",
+      "clips": []
+    },
+    {
+      "track_index": 19,
+      "song_id": "song_eb7e61e975",
+      "start_seconds": 8862,
+      "end_seconds": 8955,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "セツナトリップ",
+      "title_canonical": "セツナトリップ",
+      "original_artist": "Last Note.",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": "清唱短版",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 879,
+      "title_zh_tw": "開場麥克風測試與變聲器介紹",
+      "summary_zh_tw": "測試收音並逐一展示廣播風、機器人、合聲與自動調音等變聲效果。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 4161,
+      "end_seconds": 5544,
+      "title_zh_tw": "變聲器設定摸索與雜談",
+      "summary_zh_tw": "調整設定時誤觸動物森友會與大叔音效果，閒聊並尋找適合帥哥音的曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 5766,
+      "end_seconds": 6014,
+      "title_zh_tw": "成員聲線模仿時間",
+      "summary_zh_tw": "用變聲器模仿多位 hololive 成員的招牌問候語。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 8956,
+      "end_seconds": 9307,
+      "title_zh_tw": "尾聲雜談與預告",
+      "summary_zh_tw": "結束變聲器實驗，預告晚間 TRPG 與 V-Carnival 行程並道別。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "0E-FQ_ErNws",
+      "title": "【白上フブキ/角巻わため/Ninomae Ina'nis】3人でマトリョシカ(Matryoshka)【ホロライブ切り抜き】",
+      "channel_name": "Another One",
+      "published_at": null,
+      "duration_seconds": 200,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "1PpxQEYMY_4",
+      "title": "【白上吹雪】V家經典歌曲連發!滿電爆表的電音狐上陣※【作業用BGM】",
+      "channel_name": "なぞなぞ仮面",
+      "published_at": null,
+      "duration_seconds": 3091,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "VPiQrcAl_HY",
+      "title": "【ホロメンとあの頃に戻れる】懐メロシリーズ・Part1〈96年・97年〉",
+      "channel_name": "ホロライブゲーマーズ【切り抜き】",
+      "published_at": null,
+      "duration_seconds": 6170,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b085",
+  "source_generated_at": "2026-12-14T10:35:00Z"
+}

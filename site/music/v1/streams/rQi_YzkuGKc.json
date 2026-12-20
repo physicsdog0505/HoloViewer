@@ -1,0 +1,294 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "rQi_YzkuGKc",
+  "channel_id": "UCvaTdHTWBGv3MKj3KVqJVCw",
+  "channel_name": "Nekomata Okayu",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】ライブお疲れ様でした！告知もあるよ！【ホロライブ/猫又おかゆ】",
+  "published_at": "2020-12-23T12:09:04Z",
+  "duration_seconds": 3630,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Nekomata Okayu"
+  ],
+  "stream_summary_zh_tw": "貓又小粥於第二次全體演唱會結束後舉辦的感謝歌回，演唱多首抒情與搖滾歌曲，並預告平安夜將公開新翻唱曲 MV。",
+  "track_count": 7,
+  "playable_track_count": 7,
+  "talk_chapter_count": 4,
+  "clip_count": 9,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_e84c920498",
+      "start_seconds": 335,
+      "end_seconds": 570,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "高嶺の花子さん / back number",
+      "title_canonical": "高嶺の花子さん",
+      "original_artist": "back number",
+      "singers": [
+        "Nekomata Okayu"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_6911591bbf",
+      "start_seconds": 716,
+      "end_seconds": 963,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "視力検査 / 40mP",
+      "title_canonical": "視力検査",
+      "original_artist": "40mP",
+      "singers": [
+        "Nekomata Okayu"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_dc2d937585",
+      "start_seconds": 1138,
+      "end_seconds": 1335,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "雫 / スキマスイッチ",
+      "title_canonical": "雫",
+      "original_artist": "スキマスイッチ",
+      "singers": [
+        "Nekomata Okayu"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_7aa6f1ab3d",
+      "start_seconds": 1482,
+      "end_seconds": 1664,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "キリトリセン / 40mP",
+      "title_canonical": "キリトリセン",
+      "original_artist": "40mP",
+      "singers": [
+        "Nekomata Okayu"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_33af040130",
+      "start_seconds": 1725,
+      "end_seconds": 2054,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "虹 / Aqua Timez",
+      "title_canonical": "虹",
+      "original_artist": "Aqua Timez",
+      "singers": [
+        "Nekomata Okayu"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_967f23efed",
+      "start_seconds": 2367,
+      "end_seconds": 2608,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "メトロノーム / 米津玄師",
+      "title_canonical": "メトロノーム",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Nekomata Okayu"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "1jsataiWSfc",
+          "title": "【猫又おかゆ】メトロノーム(歌枠切り抜き)",
+          "channel_name": "白菜【はくさい】小烤肉攤",
+          "published_at": null,
+          "duration_seconds": 242,
+          "source_start_seconds": 2367,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_f978a508a1",
+      "start_seconds": 3181,
+      "end_seconds": 3440,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "炎 / LiSA",
+      "title_canonical": "炎",
+      "original_artist": "LiSA",
+      "singers": [
+        "Nekomata Okayu"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "M9w8Ur3QFqY",
+          "title": "タクシーで鬼滅の刃のネタバレをくらったお話し【猫又おかゆ/戌神ころね/ホロライブ/切り抜き】",
+          "channel_name": "ホロライブ切り抜き隊",
+          "published_at": null,
+          "duration_seconds": 150,
+          "source_start_seconds": 3181,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "gyfeHmtGYc0",
+          "title": "猫又おかゆと一緒に帰宅中、意外なところから鬼滅の刃全ネタバレをくらう戌神ころね 【ホロライブ 猫又おかゆ 戌神ころね】",
+          "channel_name": "ホロライブ切り抜き速報",
+          "published_at": null,
+          "duration_seconds": 260,
+          "source_start_seconds": 3181,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "wvOzqQWUCN0",
+          "title": "【HoloSing】Nene & Okayu - Homura (Cover)",
+          "channel_name": "Holostars Clip & More",
+          "published_at": null,
+          "duration_seconds": 283,
+          "source_start_seconds": 3181,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 5,
+      "end_seconds": 290,
+      "title_zh_tw": "開場問候與演唱會後感想",
+      "summary_zh_tw": "感謝觀眾參與第二次全體演唱會，聊到深夜觀看鬼滅之刃電影版以及今晚的重大告知預告。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 2054,
+      "end_seconds": 2356,
+      "title_zh_tw": "平安夜翻唱曲 MV 預告",
+      "summary_zh_tw": "正式公開 12 月 24 日晚上八點將首播新翻唱曲的聖誕禮物企劃。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 2609,
+      "end_seconds": 3161,
+      "title_zh_tw": "米津玄師歌詞感想與計程車趣事",
+      "summary_zh_tw": "大讚米津玄師的詞曲魅力，並分享演唱會後與戌神沁音搭計程車時被司機劇透的趣事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 3441,
+      "end_seconds": 3626,
+      "title_zh_tw": "尾聲道別與後續行程",
+      "summary_zh_tw": "慶幸整場歌回順利忍住沒哭出來，並預告稍晚櫻巫女的直播與深夜棉花糖讀信台。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "AcZzmRSYraw",
+      "title": "搭個計程車也被暴雷【hololive/猫又おかゆ】",
+      "channel_name": "貼貼",
+      "published_at": null,
+      "duration_seconds": 148,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "LBzLElmJyZ0",
+      "title": "小粥和沁音 居然被計程車司機劇透了(小粥ver){hololive/ホロライブ} {中文烤肉} [猫又おかゆ]",
+      "channel_name": "Korone推hololive烤肉",
+      "published_at": null,
+      "duration_seconds": 290,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "M3Y6jJXNvh8",
+      "title": "ホロライブ毎日切り抜きランキング【2020年12月23日】/Daily Hololive Ranking",
+      "channel_name": "ほぼ日刊ホロライブ",
+      "published_at": null,
+      "duration_seconds": 571,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "_xt2RYHNSIQ",
+      "title": "Okakoro funny story while in the taxi 【Hololive/Eng Sub】",
+      "channel_name": "Hololive Posting",
+      "published_at": null,
+      "duration_seconds": 300,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "inyQ42cbEAQ",
+      "title": "Korone has Kimetsu no Yaiba spoiled by a taxi driver",
+      "channel_name": "Jin Teramachi",
+      "published_at": null,
+      "duration_seconds": 281,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b095",
+  "source_generated_at": "2026-12-14T12:20:00Z"
+}

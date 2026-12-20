@@ -1,0 +1,274 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "1-n1JuKzacI",
+  "channel_id": "UCp-5t9SrOQwXMU7iIjQfARg",
+  "channel_name": "Ookami Mio",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】冬うたを歌って冬だな～する枠【ホロライブ/大神ミオ】",
+  "published_at": "2021-11-13T10:37:10Z",
+  "duration_seconds": 4597,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "大神ミオ"
+  ],
+  "stream_summary_zh_tw": "大神澪以「冬之歌」為主題的季節歌回，精選 10 首經典冬季、聖誕與抒情名曲，涵蓋松任谷由實、廣瀨香美、globe、石川小百合、竹內瑪莉亞、水樹奈奈與中島美嘉等歌手代表作，展現溫暖而富情感張力的歌聲。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 2,
+  "clip_count": 5,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_02a454330d",
+      "start_seconds": 356,
+      "end_seconds": 673,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "恋人がサンタクロース",
+      "title_canonical": "恋人がサンタクロース",
+      "original_artist": "松任谷由実",
+      "singers": [
+        "大神ミオ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_b88df777d3",
+      "start_seconds": 769,
+      "end_seconds": 1048,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ロマンスの神様",
+      "title_canonical": "ロマンスの神様",
+      "original_artist": "広瀬香美",
+      "singers": [
+        "大神ミオ"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "jxcDPpBZIGk",
+          "title": "ほぼ単語単位でリレー合唱 ロマンスの神様【ホロライブ切り抜き(大神ミオ/不知火フレア/宝鐘マリン/桐生ココ/桃鈴ねね/沙花叉クロエ)】",
+          "channel_name": "Another One",
+          "published_at": null,
+          "duration_seconds": 271,
+          "source_start_seconds": 769,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_44daf04f06",
+      "start_seconds": 1145,
+      "end_seconds": 1475,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "DEPARTURES",
+      "title_canonical": "DEPARTURES",
+      "original_artist": "globe",
+      "singers": [
+        "大神ミオ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_6f50273864",
+      "start_seconds": 1564,
+      "end_seconds": 1897,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "粉雪",
+      "title_canonical": "粉雪",
+      "original_artist": "レミオロメン",
+      "singers": [
+        "大神ミオ"
+      ],
+      "version_note": "Piano ver. (+5 Key)",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_7ca830d88f",
+      "start_seconds": 2034,
+      "end_seconds": 2257,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "津軽海峡・冬景色",
+      "title_canonical": "津軽海峡・冬景色",
+      "original_artist": "石川さゆり",
+      "singers": [
+        "大神ミオ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_49cac6b054",
+      "start_seconds": 2343,
+      "end_seconds": 2622,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "すてきなホリデイ",
+      "title_canonical": "すてきなホリデイ",
+      "original_artist": "竹内まりや",
+      "singers": [
+        "大神ミオ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_d5eacace1c",
+      "start_seconds": 2780,
+      "end_seconds": 3108,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "深愛",
+      "title_canonical": "深愛",
+      "original_artist": "水樹奈々",
+      "singers": [
+        "大神ミオ"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "r-kK4rO6Tac",
+          "title": "[ 13 Nov 2021 ] Mio Recalls A Nostalgic Memory When She Sings Shin Ai [ Ookami Mio / Eng Subs ]",
+          "channel_name": "Major Arcana #310 Big God Mion",
+          "published_at": null,
+          "duration_seconds": 124,
+          "source_start_seconds": 2780,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_02253d9119",
+      "start_seconds": 3267,
+      "end_seconds": 3598,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "雪の華",
+      "title_canonical": "雪の華",
+      "original_artist": "中島美嘉",
+      "singers": [
+        "大神ミオ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_db77a791f5",
+      "start_seconds": 3726,
+      "end_seconds": 4040,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ゲレンデがとけるほど恋したい",
+      "title_canonical": "ゲレンデがとけるほど恋したい",
+      "original_artist": "広瀬香美",
+      "singers": [
+        "大神ミオ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_9c2becd34b",
+      "start_seconds": 4174,
+      "end_seconds": 4517,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "White Love",
+      "title_canonical": "White Love",
+      "original_artist": "SPEED",
+      "singers": [
+        "大神ミオ"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 356,
+      "title_zh_tw": "開場問候與冬歌主題介紹",
+      "summary_zh_tw": "大神澪與觀眾閒聊入冬氣溫與保暖話題，介紹本場以冬季歌曲為主軸的歌回。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 4520,
+      "end_seconds": 4597,
+      "title_zh_tw": "結尾致謝",
+      "summary_zh_tw": "演唱結束後感謝觀眾陪伴度過溫暖的冬歌時光並道別。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "VPiQrcAl_HY",
+      "title": "【ホロメンとあの頃に戻れる】懐メロシリーズ・Part1〈96年・97年〉",
+      "channel_name": "ホロライブゲーマーズ【切り抜き】",
+      "published_at": null,
+      "duration_seconds": 6170,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "jWAdHuULix0",
+      "title": "深愛を歌っている最中に咳込み1年前のライブ中にミオった記憶がフラッシュバックしてしまうミオしゃw【ホロライブ切り抜き/大神ミオ】",
+      "channel_name": "ば一ちゃるこれくしょん",
+      "published_at": null,
+      "duration_seconds": 107,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "zpy1MGwVFwQ",
+      "title": "マークパンサーが出てきちゃった大神ミオw【大神ミオ切り抜き】",
+      "channel_name": "ほろこれ[ホロライブ切り抜き]",
+      "published_at": null,
+      "duration_seconds": 45,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b065",
+  "source_generated_at": "2026-12-14T08:50:00Z"
+}

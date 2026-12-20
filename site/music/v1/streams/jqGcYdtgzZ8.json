@@ -1,0 +1,353 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "jqGcYdtgzZ8",
+  "channel_id": "UCp6993wxpyDPHUpavwDFqgg",
+  "channel_name": "Tokino Sora",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】続きで夜も歌います！！【ホロライブ/ときのそら】",
+  "published_at": "2026-02-08T15:53:48Z",
+  "duration_seconds": 5587,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Tokino Sora"
+  ],
+  "stream_summary_zh_tw": "ときのそら於 2026 年 2 月 8 日延續白天歌回加開的夜晚場歌回直播。開場她先在待機畫面配合背景音樂調整麥克風與限制器設定，正式開唱後以原創曲《おかえりなさい》與《キセキノセカイ》揭開序幕，隨後順應觀眾點歌接連演唱《太陽系デスコ》、《ロキ》、《ヒバナ》、《ボッカデラベリタ》、《オートファジー》、《フォニイ》、《からくりピエロ》、《乙女解剖》等多首 VOCALOID 名曲，並以熱血的《HOT LIMIT》與壓軸《メリッサ》收尾，共計 12 首曲目。",
+  "track_count": 12,
+  "playable_track_count": 12,
+  "talk_chapter_count": 13,
+  "clip_count": 2,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_70b1033651",
+      "start_seconds": 511,
+      "end_seconds": 735,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "おかえりなさい",
+      "title_canonical": "おかえりなさい",
+      "original_artist": "ときのそら",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_02ea1830b9",
+      "start_seconds": 873,
+      "end_seconds": 1107,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "キセキノセカイ",
+      "title_canonical": "キセキノセカイ",
+      "original_artist": "ときのそら",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_83dfb1823c",
+      "start_seconds": 1201,
+      "end_seconds": 1414,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "太陽系デスコ",
+      "title_canonical": "太陽系デスコ",
+      "original_artist": "ナユタン星人",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_c689159005",
+      "start_seconds": 1631,
+      "end_seconds": 1859,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ロキ",
+      "title_canonical": "ロキ",
+      "original_artist": "みきとP",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_eeedef304a",
+      "start_seconds": 2116,
+      "end_seconds": 2327,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヒバナ",
+      "title_canonical": "ヒバナ",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_ee9fc4a3e4",
+      "start_seconds": 2586,
+      "end_seconds": 2802,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ボッカデラベリタ",
+      "title_canonical": "ボッカデラベリタ",
+      "original_artist": "柊キライ",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_5df08926d6",
+      "start_seconds": 2917,
+      "end_seconds": 3133,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "オートファジー",
+      "title_canonical": "オートファジー",
+      "original_artist": "柊キライ",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_bdb775785d",
+      "start_seconds": 3371,
+      "end_seconds": 3566,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "フォニイ",
+      "title_canonical": "フォニイ",
+      "original_artist": "ツミキ",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_2ee003a8ae",
+      "start_seconds": 3757,
+      "end_seconds": 4042,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "からくりピエロ",
+      "title_canonical": "からくりピエロ",
+      "original_artist": "40mP",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_6c01255c9d",
+      "start_seconds": 4225,
+      "end_seconds": 4446,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "乙女解剖",
+      "title_canonical": "乙女解剖",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_f3b781ecda",
+      "start_seconds": 4653,
+      "end_seconds": 4862,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "HOT LIMIT",
+      "title_canonical": "HOT LIMIT",
+      "original_artist": "T.M.Revolution",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_d1886bcc4c",
+      "start_seconds": 5082,
+      "end_seconds": 5329,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "メリッサ",
+      "title_canonical": "メリッサ",
+      "original_artist": "ポルノグラフィティ",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 510,
+      "title_zh_tw": "開場試音調整與暖場閒聊",
+      "summary_zh_tw": "ときのそら在待機畫面配合背景音樂測試麥克風破音與音量平衡，確認調整完畢後正式開啟歌回畫面，表示因白天場次意猶未盡而加開夜晚場，決定先從原創曲《おかえりなさい》開始暖嗓。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 736,
+      "end_seconds": 872,
+      "title_zh_tw": "確認音質改善與原創曲選曲",
+      "summary_zh_tw": "唱完《おかえりなさい》後與觀眾確認音量與破音狀況已明顯改善，決定接著演唱同為原創曲的《キセキノセカイ》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1108,
+      "end_seconds": 1200,
+      "title_zh_tw": "演唱會回憶與《太陽系デスコ》選曲",
+      "summary_zh_tw": "演唱《キセキノセカイ》後聊到喚起演唱會的記憶，決定順著這股氣氛接唱《太陽系デスコ》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1415,
+      "end_seconds": 1630,
+      "title_zh_tw": "歌後發聲練習與獨唱《ロキ》挑戰",
+      "summary_zh_tw": "唱完《太陽系デスコ》後與觀眾互動並提到晚上還在苦惱設備採購，接著決定挑戰平時較少獨唱的雙人合唱曲《ロキ》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1860,
+      "end_seconds": 2115,
+      "title_zh_tw": "獨唱合唱曲心得與《ヒバナ》選曲",
+      "summary_zh_tw": "唱完《ロキ》後笑談原曲是 VOCALOID 與作曲者合唱、自己獨唱難度頗高，也婉拒目前缺乏伴奏的點歌，隨後挑選《ヒバナ》準備開唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2328,
+      "end_seconds": 2585,
+      "title_zh_tw": "檢查限制器設定與尋找伴奏",
+      "summary_zh_tw": "唱完《ヒバナ》後察覺大聲時音量會變小，與觀眾討論後發現是限制器效果所致並進行調整，接著搜尋伴奏檔案並演唱《ボッカデラベリタ》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 2803,
+      "end_seconds": 2916,
+      "title_zh_tw": "歌名口誤趣談與準備《オートファジー》",
+      "summary_zh_tw": "唱完後不小心將歌名說成《オートファジー》而自嘲更正，隨即表示下一首才要正式挑戰久違的《オートファジー》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 3134,
+      "end_seconds": 3370,
+      "title_zh_tw": "咬字自嘲與伴奏缺失說明",
+      "summary_zh_tw": "唱完《オートファジー》後笑稱自己全程大吃螺絲，並說明部分曲目因使用權限或尚未重新整理而暫時找不到伴奏，隨後找到《フォニイ》準備演唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 3567,
+      "end_seconds": 3756,
+      "title_zh_tw": "點歌伴奏清點與《からくりピエロ》",
+      "summary_zh_tw": "唱完《フォニイ》後感謝會員與觀眾，逐一確認聊天室點的曲目伴奏庫存並承諾之後補齊，決定先演唱久違的《からくりピエロ》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 4043,
+      "end_seconds": 4224,
+      "title_zh_tw": "翻唱偏好分享與《乙女解剖》選曲",
+      "summary_zh_tw": "唱完《からくりピエロ》後繼續確認點歌清單，發現自己翻唱過的作品多偏向 VOCALOID 曲風，隨後選唱《乙女解剖》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 4447,
+      "end_seconds": 4652,
+      "title_zh_tw": "紀錄未來點歌與《HOT LIMIT》",
+      "summary_zh_tw": "唱完《乙女解剖》後一邊喘息一邊將觀眾點的曲目記下以便日後補齊伴奏，接著選唱《HOT LIMIT》來炒熱氣氛。",
+      "clips": []
+    },
+    {
+      "chapter_index": 12,
+      "start_seconds": 4863,
+      "end_seconds": 5081,
+      "title_zh_tw": "聊歌單模式與預告壓軸《メリッサ》",
+      "summary_zh_tw": "唱完《HOT LIMIT》後笑稱在冬日雪天唱出夏天的感覺，並與觀眾聊起自己喜歡依點歌即興發揮而非事先排定固定歌單的習慣，最後決定以《メリッサ》作為壓軸。",
+      "clips": []
+    },
+    {
+      "chapter_index": 13,
+      "start_seconds": 5330,
+      "end_seconds": 5586,
+      "title_zh_tw": "歌回結尾感想與道別",
+      "summary_zh_tw": "唱完《メリッサ》後才發現人數顯示一度卡住，笑稱原本以為只有少數熟面孔而特別放鬆，接著再次說明伴奏重新整理的狀況，並感謝觀眾陪伴這場一日兩連發的歌回，最後道別結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "R_r0B3ngFrA",
+      "title": "Not a baby",
+      "channel_name": "Imca Ch.櫻井 イムカ",
+      "published_at": null,
+      "duration_seconds": 39,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "dhDZffZE1Dw",
+      "title": "We believe it if Sora-chan said it[EngSub]",
+      "channel_name": "Imca Ch.櫻井 イムカ",
+      "published_at": null,
+      "duration_seconds": 39,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w1-b017",
+  "source_generated_at": "2026-12-13T18:54:11Z"
+}

@@ -1,0 +1,236 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "MwooDDEEHWw",
+  "channel_id": "UCAWSyEs_Io8MtpY3m-zqILA",
+  "channel_name": "Momosuzu Nene",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【 #桃鈴ねね２周年 】✨3DLIVE ✨３年目もよろしくね！いっぱい告知あり🍑【 桃鈴ねね / ホロライブ 】",
+  "published_at": "2022-10-22T13:14:25Z",
+  "duration_seconds": 4058,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "桃鈴ねね",
+    "さくらみこ",
+    "AZKi",
+    "大空スバル",
+    "夏色まつり",
+    "赤井はあと",
+    "星街すいせい",
+    "常闇トワ"
+  ],
+  "stream_summary_zh_tw": "桃鈴音音的 2 週年紀念 3D LIVE 演唱會，邀請櫻巫女、星街彗星、AZKi、夏色祭、赤井心、大空昴與常闇永遠擔任嘉賓（嘉賓部分為事前錄製）。演唱多首個人與合唱曲目，並首度公開新原創單曲《Ring-A-Linger》、首張 EP《ねねねのね！》及粉絲見面會消息，最後以《MORE! JUMP! MORE!》安可收尾。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 6,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_367e1af65f",
+      "start_seconds": 152,
+      "end_seconds": 400,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ハローワールド",
+      "title_canonical": "Hello,world!",
+      "original_artist": "BUMP OF CHICKEN",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_12f1ae7192",
+      "start_seconds": 590,
+      "end_seconds": 856,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "セカイ",
+      "title_canonical": "セカイ",
+      "original_artist": "DECO*27 × 堀江晶太(kemu)",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_547b9450ad",
+      "start_seconds": 960,
+      "end_seconds": 1180,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "モア！ジャンプ！モア！",
+      "title_canonical": "モア！ジャンプ！モア！",
+      "original_artist": "ナユタン星人 / MORE MORE JUMP!",
+      "singers": [
+        "桃鈴ねね",
+        "さくらみこ",
+        "AZKi",
+        "大空スバル"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_b2cedbfff5",
+      "start_seconds": 1200,
+      "end_seconds": 1429,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Daydream café",
+      "title_canonical": "Daydream café",
+      "original_artist": "Petit Rabbit's",
+      "singers": [
+        "桃鈴ねね",
+        "夏色まつり",
+        "赤井はあと"
+      ],
+      "version_note": "三人小隊「ピーカンブー」合唱（事前錄製）",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_dd16b2fbf8",
+      "start_seconds": 1641,
+      "end_seconds": 1805,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "残響散歌",
+      "title_canonical": "残響散歌",
+      "original_artist": "Aimer",
+      "singers": [
+        "桃鈴ねね",
+        "星街すいせい",
+        "常闇トワ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_421c2babfc",
+      "start_seconds": 2024,
+      "end_seconds": 2269,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "小さな手のひら",
+      "title_canonical": "小さな手のひら",
+      "original_artist": "riya (eufonius)",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_ea7aff9203",
+      "start_seconds": 2420,
+      "end_seconds": 2728,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "バニラソルト",
+      "title_canonical": "バニラソルト",
+      "original_artist": "堀江由衣",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_c3c407d10a",
+      "start_seconds": 2963,
+      "end_seconds": 3209,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Ring-A-Linger",
+      "title_canonical": "Ring-A-Linger",
+      "original_artist": "桃鈴ねね",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": "新原創曲首度披露",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_547b9450ad",
+      "start_seconds": 3840,
+      "end_seconds": 4021,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "モア！ジャンプ！モア！",
+      "title_canonical": "モア！ジャンプ！モア！",
+      "original_artist": "ナユタン星人 / MORE MORE JUMP!",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": "安可獨唱曲",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 151,
+      "title_zh_tw": "待機畫面",
+      "summary_zh_tw": "演唱會開演前的待機時段。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 401,
+      "end_seconds": 589,
+      "title_zh_tw": "開場問候與脫外套環節",
+      "summary_zh_tw": "桃鈴音音向觀眾問候，介紹 2 週年紀念標籤與熊耳造型舞台服裝並脫去外套。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1430,
+      "end_seconds": 1640,
+      "title_zh_tw": "與夏色祭、赤井心的嘉賓對談",
+      "summary_zh_tw": "三人發表隊名「ピーカンブー」並分享排練與編舞幕後花絮。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1806,
+      "end_seconds": 2023,
+      "title_zh_tw": "與大空昴、常闇永遠的嘉賓對談",
+      "summary_zh_tw": "三人慶祝音音 2 週年並於舞台上進行可愛姿勢截圖時間。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2729,
+      "end_seconds": 2962,
+      "title_zh_tw": "重大告知 1：新原創曲《Ring-A-Linger》",
+      "summary_zh_tw": "發表由ヒゲドライバー創作的新原創單曲《Ring-A-Linger》及數位上架消息。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 3210,
+      "end_seconds": 3839,
+      "title_zh_tw": "重大告知 2：節目片尾曲、EP、週邊與見面會",
+      "summary_zh_tw": "公布節目片尾曲合作、首張 EP《ねねねのね！》、2 週年紀念週邊以及 2023 年 1 月線下粉絲見面會「ねね会議！」資訊。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b036",
+  "source_generated_at": "2026-12-14T06:05:00Z"
+}

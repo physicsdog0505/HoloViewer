@@ -1,0 +1,703 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "EVor4M4gbSQ",
+  "channel_id": "UCCzUftO8KOVkV4wQG1vkUvg",
+  "channel_name": "Houshou Marine",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】カリスマ性を感じない歌枠【ホロライブ/宝鐘マリン】",
+  "published_at": "2023-12-14T13:44:31Z",
+  "duration_seconds": 9208,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "宝鐘マリン"
+  ],
+  "stream_summary_zh_tw": "寶鐘瑪琳的無伴奏感十足日常歌回，共演唱 15 首曲目。前半場接連帶來〈UFO〉、〈サインはB〉、〈オトナブルー〉、〈ジョジョ ～その血の運命～〉、〈ダンバイン とぶ〉、〈アイドル〉與自身原創曲〈美少女無罪♡パイレーツ〉、〈I'm Your Treasure Box〉等高能曲目，中後段轉為抒情曲〈ドライフラワー〉、〈もう恋なんてしない〉與〈小さきもの〉，後半則進行長達約一小時的棉花糖與 Super Chat 雜談，聊及 FNS 歌謠祭感想、ペコマリ企劃與胃腸健康檢查近況，最後清唱一小段安可曲收尾。",
+  "track_count": 15,
+  "playable_track_count": 15,
+  "talk_chapter_count": 2,
+  "clip_count": 32,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_d3db32ccf5",
+      "start_seconds": 108,
+      "end_seconds": 276,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "UFO",
+      "title_canonical": "UFO",
+      "original_artist": "ピンク・レディー",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_6a45f209e8",
+      "start_seconds": 578,
+      "end_seconds": 662,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "サインはB",
+      "title_canonical": "サインはB",
+      "original_artist": "B小町",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": "1番のみ",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_33255cfb0a",
+      "start_seconds": 923,
+      "end_seconds": 1081,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "オトナブルー",
+      "title_canonical": "オトナブルー",
+      "original_artist": "新しい学校のリーダーズ",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_be2691cfb3",
+      "start_seconds": 1225,
+      "end_seconds": 1553,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ジョジョ ～その血の運命～",
+      "title_canonical": "ジョジョ ～その血の運命～",
+      "original_artist": "富永TOMMY弘明",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": "前兩次起音重來後完整演唱",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_f44f7d0a58",
+      "start_seconds": 1620,
+      "end_seconds": 1855,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ダンバイン とぶ",
+      "title_canonical": "ダンバイン とぶ",
+      "original_artist": "MIQ",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_561cfeab3f",
+      "start_seconds": 1949,
+      "end_seconds": 2155,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アイドル",
+      "title_canonical": "アイドル",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_258e58247d",
+      "start_seconds": 2308,
+      "end_seconds": 2501,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "め組のひと",
+      "title_canonical": "め組のひと",
+      "original_artist": "ラッツ&スター",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_b484d62b7f",
+      "start_seconds": 2655,
+      "end_seconds": 2868,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "美少女無罪♡パイレーツ",
+      "title_canonical": "美少女無罪♡パイレーツ",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_30fcce08ce",
+      "start_seconds": 2969,
+      "end_seconds": 3214,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "I'm Your Treasure Box ＊あなたは マリンせんちょうを たからばこからみつけた。",
+      "title_canonical": "I'm Your Treasure Box ＊あなたは マリンせんちょうを たからばこからみつけた。",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_25c6c49a8c",
+      "start_seconds": 3452,
+      "end_seconds": 3700,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ドライフラワー",
+      "title_canonical": "ドライフラワー",
+      "original_artist": "優里",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_19620eb250",
+      "start_seconds": 3773,
+      "end_seconds": 4017,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "もう恋なんてしない",
+      "title_canonical": "もう恋なんてしない",
+      "original_artist": "槇原敬之",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_4667a0bc86",
+      "start_seconds": 4301,
+      "end_seconds": 4505,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "可愛くてごめん",
+      "title_canonical": "可愛くてごめん",
+      "original_artist": "HoneyWorks feat. ちゅーたん",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_46ed5a8beb",
+      "start_seconds": 4800,
+      "end_seconds": 5005,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "さくらんぼ",
+      "title_canonical": "さくらんぼ",
+      "original_artist": "大塚愛",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_5c14a3e069",
+      "start_seconds": 5200,
+      "end_seconds": 5495,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "小さきもの",
+      "title_canonical": "小さきもの",
+      "original_artist": "林明日香",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_b484d62b7f",
+      "start_seconds": 9124,
+      "end_seconds": 9202,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "美少女無罪♡パイレーツ",
+      "title_canonical": "美少女無罪♡パイレーツ",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": "結尾清唱一小段安可",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 107,
+      "title_zh_tw": "開場閒聊與歌回說明",
+      "summary_zh_tw": "瑪琳開場向觀眾打招呼，說明本次是沒有特別華麗氣氛的日常歌回，隨後準備進入第一首歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 5496,
+      "end_seconds": 9123,
+      "title_zh_tw": "長時間 Super Chat 讀信與近況雜談",
+      "summary_zh_tw": "結束主要演唱段落後進入 Super Chat 讀信時間，談到隔日的ペコマリ連動與新曲、FNS 歌謠祭出演感想、突破 300 萬訂閱的構想，以及逆流性食道炎與健康檢查近況。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "11vvtdyC1pQ",
+      "title": "お尻を開発しなきゃいけないかもしれないマリン船長が面白すぎるw【宝鐘マリン/猫又おかゆ/ホロライブ/切り抜き】",
+      "channel_name": "あいらV【Vtuber切り抜き】",
+      "published_at": null,
+      "duration_seconds": 29,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "AscfojPECXs",
+      "title": "【※両視点あり】配信中に突然船長から送られて来たLINEを解読した結果、隠されていた\"縦読み\"に気づいてしまう兎田ぺこらw【ホロライブ切り抜き/宝鐘マリン】",
+      "channel_name": "ホロライブ切り抜きSAI【Vtuber切り抜き】",
+      "published_at": null,
+      "duration_seconds": 481,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "CvqmP_FalYk",
+      "title": "配信中のぺこらにLINEを送ったら普通にキモがられてﾋﾞｸﾝﾋﾞｸﾝする宝鐘マリン【ホロライブ切り抜き】",
+      "channel_name": "ホロライブ速報【切り抜きch】",
+      "published_at": null,
+      "duration_seconds": 482,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "D6K0yBfvmZM",
+      "title": "【相関図】あらためて整理してみるとあまりにもおかゆ周辺がアレすぎた【2023.12.29/ホロライブ切り抜き】",
+      "channel_name": "ホロライブ切り抜き/なめたけ",
+      "published_at": null,
+      "duration_seconds": 484,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "F1tBo1h1kzA",
+      "title": "【船長視角】不要擅自把訊息解讀成藏頭詩啦!船長只是傳了個噁心訊息,沒想到被解讀成偷臭佩克拉www【宝鐘マリン】【寶鐘瑪琳】【Hololive中文】【Vtuber精華】",
+      "channel_name": "社畜加班中",
+      "published_at": null,
+      "duration_seconds": 162,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "FJCylHLYmZM",
+      "title": "大腸カメラの話をおかゆにしたら「お尻開発しとかないとね」と言われたかもしれないと語る宝鐘マリンw【切り抜き/ホロライブ】",
+      "channel_name": "ホロライブこれくしょん",
+      "published_at": null,
+      "duration_seconds": 264,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "FxZMxfQaGEU",
+      "title": "船長のLINEを超深読みするぺこら#shorts 【宝鐘マリン/兎田ぺこら】【ホロライブ/切り抜き】",
+      "channel_name": "【切り抜き】兎田ぺこらをもっと広め隊",
+      "published_at": null,
+      "duration_seconds": 60,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "HaNpB751kDY",
+      "title": "ぺこらに通報されかねない文章を送りつけるマリンw【ホロライブ/切り抜き】#shors",
+      "channel_name": "名無し",
+      "published_at": null,
+      "duration_seconds": 35,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "JX9VCuZ9zQw",
+      "title": "今話題の「ぺこマリ結婚」についてマリン船長に追求するシオン【ホロライブ切り抜き/紫咲シオン/宝鐘マリン/兎田ぺこら】",
+      "channel_name": "Vtuber切り抜き / 茶マフ",
+      "published_at": null,
+      "duration_seconds": 330,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Mtkg9CX3E60",
+      "title": "FNS歌謡祭の影響で初めましての人が多いと分かってるのにアクセル全開でウンチの話をする宝鐘マリンw【切り抜き/ホロライブ】",
+      "channel_name": "ホロライブこれくしょん",
+      "published_at": null,
+      "duration_seconds": 197,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Nij6QhwGfYc",
+      "title": "【Hololive】船長傳了超噁訊息給Pekora 還跑去偷看直播享受 結果反而被野兔陷害【兎田ぺこら/兔田佩可拉/寶鐘瑪琳/宝鐘マリン】【ホロライブ切り抜き】",
+      "channel_name": "賈納修爾的曾邦邦狗園",
+      "published_at": null,
+      "duration_seconds": 180,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Q3aa3QRoJjY",
+      "title": "Houshou Marine. Servicial, amable, buena amiga.",
+      "channel_name": "Holo Subs ES",
+      "published_at": null,
+      "duration_seconds": 273,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Rq2wSntJorc",
+      "title": "(속보) 공식에서 인정한 페코마리 결혼!! 믿고 있었다구!!!",
+      "channel_name": "뭄메이 물적분할",
+      "published_at": null,
+      "duration_seconds": 89,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "YrjE1txRnUA",
+      "title": "一味の要望に応え断面図作成をお願いする船長といきなりの依頼に困惑するあかさあい先生【ホロライブ切り抜き/宝鐘マリン】",
+      "channel_name": "ホロライブ研究所",
+      "published_at": null,
+      "duration_seconds": 114,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "_2EfCLZJwUc",
+      "title": "Marine makes big annoucement that she will get married with Pekora【Hololive/Eng sub】",
+      "channel_name": "Sushi Clips",
+      "published_at": null,
+      "duration_seconds": 66,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "an-DbwrXcnU",
+      "title": "FNS歌謡祭に出演したカリスマVtuber、ぺこちゃんとの結婚を発表するw【ホロライブ/宝鐘マリン/兎田ぺこら】",
+      "channel_name": "ば一ちゃるこれくしょん",
+      "published_at": null,
+      "duration_seconds": 269,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "bG5MUkXLiFA",
+      "title": "【元ネタ】非公式wikiの名言が本気で笑えるマリン船長【宝鐘マリン/ホロライブ切り抜き】",
+      "channel_name": "毎日マリン!![宝鐘マリン切り抜き]",
+      "published_at": null,
+      "duration_seconds": 732,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "e-JfflJqbTQ",
+      "title": "【名言】ヤバすぎるマリン船長の「非公式wiki語録」で爆笑するスバルとみこちw【宝鐘マリン/大空スバル/さくらみこ/ホロライブ切り抜き】#毎日マリン",
+      "channel_name": "毎日マリン!![宝鐘マリン切り抜き]",
+      "published_at": null,
+      "duration_seconds": 1059,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "eIxB2IZvc0s",
+      "title": "【面白まとめ51選】突然ブチギレ発狂するホロメンまとめwww【ホロライブ切り抜き/ぺこら/みこち/ころね/ラミィ/マリン/みこち/シオン/ミオ/青くん/スバル/ヴィヴィ/おしおママ/】",
+      "channel_name": "ホロライブ切り抜きまとめ💫",
+      "published_at": null,
+      "duration_seconds": 4320,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "f1nclARFER8",
+      "title": "방송중 페코라한테 라인보내는 센쵸 ㅋㅋㅋㅋ  [마리페코]",
+      "channel_name": "츠유 Tsuyu",
+      "published_at": null,
+      "duration_seconds": 253,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "gaez19rAG3g",
+      "title": "最近のメスおかゆの原因は船長だった⁉︎自分を受け入れてくれるおかゆにアピールをするマリン船長【ホロライブ/ホロライブ切り抜き/宝鐘マリン/猫又おかゆ】",
+      "channel_name": "ホロライブゲーマーズ【切り抜き】",
+      "published_at": null,
+      "duration_seconds": 262,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "i-9OI30RuI8",
+      "title": "検便の話を広げる宝鐘マリン【ホロライブ切り抜き】",
+      "channel_name": "ホロライブ切り抜き ホロキリ!",
+      "published_at": null,
+      "duration_seconds": 143,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "jszTH9HtB2M",
+      "title": "【ホロライブ】おかゆがマリン船長のお尻開発を応援w/おかゆスバルのチャンネル設立に期待する一同「スバおか●●チャンネル!」【切り抜き/猫又おかゆ/宝鐘マリン/大空スバル/夏色まつり】",
+      "channel_name": "せん【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 403,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "kbQ6OCFtrVc",
+      "title": "【面白まとめ】古のインターネット老人会で懐かしさと爆笑を共有するホロメンまとめww【ホロライブ切り抜き/マリン船長/ぺこら/あくたん/ししろん/ういママ/かなた/ころね/スバル/シオン/...】",
+      "channel_name": "ホロライブ切り抜きまとめ💫",
+      "published_at": null,
+      "duration_seconds": 3354,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "q-uvOTsDjPE",
+      "title": "【雙視點】在直播上追加發了關心的LINE給兔子卻被Pekora誤會成在臭她訊息的瑪琳【兎田ぺこら/兔田佩克拉/宝鐘マリン/寶鐘瑪琳】【Hololive中文精華】",
+      "channel_name": "想耍廢的野兔 - pekoclips",
+      "published_at": null,
+      "duration_seconds": 278,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "qo3gF-wlewE",
+      "title": "マリン船長ですら恐怖する変態リスナーまとめpart10【宝鐘マリン/ホロライブ切り抜き】",
+      "channel_name": "毎日マリン!![宝鐘マリン切り抜き]",
+      "published_at": null,
+      "duration_seconds": 625,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "rgR-huC4C9U",
+      "title": "오카유를 자신의 암컷으로 만들려는 마린 [ 홀로라이브 / 호쇼 마린 ]",
+      "channel_name": "여우무침",
+      "published_at": null,
+      "duration_seconds": 222,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "s3qV_L_wkm4",
+      "title": "ぺこらの配信中に捏造された妄想ぺこマリLINEを送信するマリン船長【ホロライブ切り抜き/宝鐘マリン/兎田ぺこら】",
+      "channel_name": "Vtuber切り抜き / 茶マフ",
+      "published_at": null,
+      "duration_seconds": 499,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "u104_xOLa1g",
+      "title": "マリン船長との関係を表す一言が中々に酷いおかゆん【猫又おかゆ/宝鐘マリン/ホロライブ切り抜き】",
+      "channel_name": "ホロライブ切り抜き ホロキリ!",
+      "published_at": null,
+      "duration_seconds": 166,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "u_cyR-4VWCY",
+      "title": "瑪琳船長歌回到一半突然被官方暴露跟Pekora結婚的消息 讓廣大的一味們震驚不已www【hololive精華 兎田ぺこら 宝鐘マリン】",
+      "channel_name": "一夜Kazuya",
+      "published_at": null,
+      "duration_seconds": 88,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "yKtwd6dbRA4",
+      "title": "마린이 보낸 라인에서 세로드립을 찾아낸 페코라 [ 홀로라이브 / 호쇼 마린 / 우사다 페코라 ]",
+      "channel_name": "여우무침",
+      "published_at": null,
+      "duration_seconds": 388,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ynEE-w0L6mI",
+      "title": "うんちの話が止まらないカリスマVTuber宝鐘マリン【ホロライブ切り抜き】",
+      "channel_name": "ホロライブ切り抜き太郎",
+      "published_at": null,
+      "duration_seconds": 211,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b006",
+  "source_generated_at": "2026-12-14T06:00:00Z"
+}

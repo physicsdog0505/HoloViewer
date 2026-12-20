@@ -1,0 +1,318 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "62AgiXDP3tU",
+  "channel_id": "UCdn5BQ06XqgXoAxIhbqw5Rg",
+  "channel_name": "Shirakami Fubuki",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【#ふぉっくするーむ】白上フブキ生誕3DLIVE「ふぉっくするーむ!!」【白上フブキ/ホロライブ】",
+  "published_at": "2026-10-05T13:52:07Z",
+  "duration_seconds": 3206,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "白上フブキ",
+    "風真いろは",
+    "百鬼あやめ",
+    "白銀ノエル",
+    "Vestia Zeta",
+    "雪花ラミィ",
+    "博衣こより",
+    "水宮枢",
+    "綺々羅々ヴィヴィ",
+    "大神ミオ",
+    "夏色まつり",
+    "大空スバル",
+    "さくらみこ",
+    "初音ミク"
+  ],
+  "stream_summary_zh_tw": "白上吹雪 2026 生誕 3D Live「ふぉっくするーむ!!」，以「偶像」為主題邀請 12 位 hololive 成員輪番合唱〈グリズリーに襲われたら♡〉、〈Special♡Spell〉、〈ray〉等偶像與樂團曲目，並壓軸首唱新原創曲〈FOXXXROOM〉及發表生日週邊、みろくの里聯名與ホロカ合作情報。",
+  "track_count": 11,
+  "playable_track_count": 11,
+  "talk_chapter_count": 2,
+  "clip_count": 5,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_5bc6156d62",
+      "start_seconds": 337,
+      "end_seconds": 540,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "らぶりー属性／ILiFE!",
+      "title_canonical": "らぶりー属性",
+      "original_artist": "iLiFE!",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_06e777b889",
+      "start_seconds": 621,
+      "end_seconds": 863,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "グリズリーに襲われたら♡／神宿",
+      "title_canonical": "グリズリーに襲われたら♡",
+      "original_artist": "神宿",
+      "singers": [
+        "Shirakami Fubuki",
+        "Kazama Iroha"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_6b379fb8f2",
+      "start_seconds": 891,
+      "end_seconds": 1065,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Special♡Spell／きゅるりんってしてみて",
+      "title_canonical": "Special♡Spell",
+      "original_artist": "きゅるりんってしてみて",
+      "singers": [
+        "Shirakami Fubuki",
+        "Nakiri Ayame",
+        "Shirogane Noel",
+        "Vestia Zeta"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_5036807038",
+      "start_seconds": 1078,
+      "end_seconds": 1285,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "クリティカル♡ぷりちー／ILiFE!",
+      "title_canonical": "クリティカル♡ぷりちー",
+      "original_artist": "iLiFE!",
+      "singers": [
+        "Shirakami Fubuki",
+        "Yukihana Lamy",
+        "Hakui Koyori",
+        "Mizumiya Su",
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_45673e4dd8",
+      "start_seconds": 1311,
+      "end_seconds": 1545,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "冠菊／初星学園, 葛城リーリヤ, 花海咲季 & 藤田ことね",
+      "title_canonical": "冠菊",
+      "original_artist": "初星学園",
+      "singers": [
+        "Shirakami Fubuki",
+        "Nakiri Ayame",
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_d257c85e3a",
+      "start_seconds": 1553,
+      "end_seconds": 1775,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "＋もしもしダーリン♡／チームいちご",
+      "title_canonical": "＋もしもしダーリン♡",
+      "original_artist": "チームいちご",
+      "singers": [
+        "Shirakami Fubuki",
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_96a404d0d9",
+      "start_seconds": 1790,
+      "end_seconds": 2068,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ray／BUMP OF CHICKEN",
+      "title_canonical": "ray",
+      "original_artist": "BUMP OF CHICKEN",
+      "singers": [
+        "Shirakami Fubuki",
+        "Oozora Subaru",
+        "Ookami Mio",
+        "Sakura Miko"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "bXiKMbpEyzQ",
+          "title": "RAY (BUMP OF CHICKEN) - 후부키, 미오, 스바루, 미코",
+          "channel_name": "여우무침",
+          "published_at": null,
+          "duration_seconds": 327,
+          "source_start_seconds": 1790,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_fcda343dc7",
+      "start_seconds": 2170,
+      "end_seconds": 2305,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "88888888／PiKi",
+      "title_canonical": "88888888",
+      "original_artist": "PiKi",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_55a1d8457b",
+      "start_seconds": 2320,
+      "end_seconds": 2425,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ループザルーム／ルシノ ft.初音ミク",
+      "title_canonical": "ループザルーム",
+      "original_artist": "ルシノ feat. 初音ミク",
+      "singers": [
+        "白上フブキ",
+        "初音ミク"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_05aec4bf1d",
+      "start_seconds": 2456,
+      "end_seconds": 2635,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ブラフマン／煮ル果実 ft. 梵そよぎ",
+      "title_canonical": "ブラフマン",
+      "original_artist": "煮ル果実 feat. 梵そよぎ",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_6c4b67bb72",
+      "start_seconds": 2648,
+      "end_seconds": 2853,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "FOXXXROOM／白上フブキ",
+      "title_canonical": "FOXXXROOM",
+      "original_artist": "白上フブキ",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "DDZvGdWcByk",
+          "title": "백룸의 여우, 후부키의 신곡 \"FOXXXROOM\"",
+          "channel_name": "여우무침",
+          "published_at": null,
+          "duration_seconds": 209,
+          "source_start_seconds": 2648,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "FhNc8DlycVs",
+          "title": "백룸의 여우, 후부키의 신곡 \"FOXXXROOM\"",
+          "channel_name": "여우무침",
+          "published_at": null,
+          "duration_seconds": 28,
+          "source_start_seconds": 2648,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 541,
+      "end_seconds": 620,
+      "title_zh_tw": "開場 MC 與偶像主題介紹",
+      "summary_zh_tw": "白上吹雪向觀眾問候，宣布本次生誕 Live 以偶像魅力全開為主題。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 2854,
+      "end_seconds": 3205,
+      "title_zh_tw": "生日紀念週邊、みろくの里與ホロカ重大告知",
+      "summary_zh_tw": "依序公開 2026 生日紀念週邊、新曲〈FOXXXROOM〉數位發行與 MV、みろくの里聯名活動以及 hololive OFFICIAL CARD GAME 合作資訊。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "9M5zYN11_AA",
+      "title": "ラミィちゃんが1年間で歌った曲まとめ ver.2026【雪花ラミィ/切り抜き】",
+      "channel_name": "松ぼっくりタケシ",
+      "published_at": null,
+      "duration_seconds": 2066,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "HNMu6AUCgZA",
+      "title": "ray(サビ)#白上フブキ生誕2026 #ド珍組 #白上フブキ #大神ミオ #さくらみこ #大空スバル #白上吹雪 #大神澪 #櫻巫女 #大空昴 #超かぐや姫 #hololive中文",
+      "channel_name": "流星烤肉(流れ星) Nagareboshi Ch.【DD・翻訳・切り抜き】",
+      "published_at": null,
+      "duration_seconds": 30,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w1-b004",
+  "source_generated_at": "2026-12-13T17:02:00Z"
+}

@@ -1,0 +1,340 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "6OGGfd0_Xk4",
+  "channel_id": "UCp6993wxpyDPHUpavwDFqgg",
+  "channel_name": "Tokino Sora",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌】あともう少しで１３１万！この枠でいくかな～？【ホロライブ/ときのそら】",
+  "published_at": "2025-08-31T07:12:54Z",
+  "duration_seconds": 5692,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Tokino Sora"
+  ],
+  "stream_summary_zh_tw": "本場為ときのそら於 2025 年 8 月 31 日舉辦的 131 萬訂閱衝刺歌回，直播中順利達成 131 萬訂閱里程碑。全場共演唱 12 首曲目，涵蓋多首動漫與 Vocaloid 經典翻唱，以及自身原創曲〈スタースタースタート〉、〈そらを超えて〉與〈Swallow Tail〉，中後段亦詳細預告 9 月 7 日 8 週年紀念直播與 10 月個人演唱會的周邊、應援旗幟及花籃企劃。",
+  "track_count": 12,
+  "playable_track_count": 12,
+  "talk_chapter_count": 13,
+  "clip_count": 1,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_c742f7f44d",
+      "start_seconds": 468,
+      "end_seconds": 768,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "明日へのbrilliant road",
+      "title_canonical": "明日へのbrilliant road",
+      "original_artist": "angela",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_e73ce5e5f3",
+      "start_seconds": 931,
+      "end_seconds": 1120,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "少年時代",
+      "title_canonical": "少年時代",
+      "original_artist": "井上陽水",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_ecd4b2c830",
+      "start_seconds": 1292,
+      "end_seconds": 1560,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "命に嫌われている",
+      "title_canonical": "命に嫌われている。",
+      "original_artist": "カンザキイオリ",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_611b8e0241",
+      "start_seconds": 1727,
+      "end_seconds": 1938,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ゴーストルール",
+      "title_canonical": "ゴーストルール",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_b6ef176af9",
+      "start_seconds": 2375,
+      "end_seconds": 2575,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "スタースタースタート",
+      "title_canonical": "スタースタースタート",
+      "original_artist": "ときのそら",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "J8p4WLalNuE",
+          "title": "面對YT的轉圈圈,空媽使出了把觀眾召喚回來的咒語!#hololive中文 #時乃空",
+          "channel_name": "羽月的行動烤肉攤",
+          "published_at": null,
+          "duration_seconds": 71,
+          "source_start_seconds": 2375,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_bff0b293ac",
+      "start_seconds": 2739,
+      "end_seconds": 2945,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "そらを超えて",
+      "title_canonical": "そらを超えて",
+      "original_artist": "ときのそら",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_7c72d765e9",
+      "start_seconds": 3118,
+      "end_seconds": 3355,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シャルル",
+      "title_canonical": "シャルル",
+      "original_artist": "バルーン",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_bd92482deb",
+      "start_seconds": 3474,
+      "end_seconds": 3614,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "酔いどれ知らず",
+      "title_canonical": "酔いどれ知らず",
+      "original_artist": "Kanaria",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_aa4f2188f7",
+      "start_seconds": 3896,
+      "end_seconds": 4122,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Swallow Tail",
+      "title_canonical": "Swallow Tail",
+      "original_artist": "ときのそら",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_e10ff894cb",
+      "start_seconds": 4337,
+      "end_seconds": 4556,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "可愛くてごめん",
+      "title_canonical": "可愛くてごめん",
+      "original_artist": "HoneyWorks",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_0b494a8f87",
+      "start_seconds": 4609,
+      "end_seconds": 4865,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "誇り高きアイドル",
+      "title_canonical": "誇り高きアイドル",
+      "original_artist": "HoneyWorks",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_c34816750a",
+      "start_seconds": 5236,
+      "end_seconds": 5558,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Jupiter",
+      "title_canonical": "Jupiter",
+      "original_artist": "平原綾香",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 468,
+      "title_zh_tw": "開場問候與倒數 131 萬訂閱閒聊",
+      "summary_zh_tw": "在片頭與暖場歌聲後向觀眾打招呼，用點心數量趣味比喻距離 131 萬訂閱的差距，並確認今天是星期日與準備開唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 768,
+      "end_seconds": 931,
+      "title_zh_tw": "首曲感想與暑假作業話題",
+      "summary_zh_tw": "聊到剛才首次演唱的曲目，關心學生觀眾的暑假作業進度，並表示想唱一首充滿夏末氣息的歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1120,
+      "end_seconds": 1292,
+      "title_zh_tw": "直播畫面重整與倒數 70 人",
+      "summary_zh_tw": "提醒觀眾重新整理畫面確認連線狀態，接著透露距離 131 萬訂閱僅剩約 70 人，並預告下一首將補唱先前被點播的曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1560,
+      "end_seconds": 1727,
+      "title_zh_tw": "聊天室互動與突破倒數 50 人",
+      "summary_zh_tw": "歡迎初見觀眾與一般留言同樂，說明自家頻道不限制訂閱時間都能自由留言，並宣布距離 131 萬訂閱已不到 50 人。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1938,
+      "end_seconds": 2375,
+      "title_zh_tw": "8 週年紀念直播預告與達成 131 萬訂閱",
+      "summary_zh_tw": "邊哼唱輕快旋律邊宣布 9 月 7 日 19 時將舉辦 8 週年紀念活動，隨後當場慶祝頻道正式突破 131 萬訂閱，並聊到喜愛的休閒連帽服造型。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2575,
+      "end_seconds": 2739,
+      "title_zh_tw": "整理伴奏音源與選唱單曲收錄曲",
+      "summary_zh_tw": "在電腦資料夾中翻找各式伴奏音源，笑稱作品太多差點找不到，最後挑出平常鮮少演唱的單曲附屬曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 2945,
+      "end_seconds": 3118,
+      "title_zh_tw": "回顧舊歌與高音挑戰",
+      "summary_zh_tw": "感謝觀眾祝賀 131 萬訂閱，回憶這首歌上次演唱已是 2022 年的事，接著決定挑戰音域偏高的熱門曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 3355,
+      "end_seconds": 3474,
+      "title_zh_tw": "點歌誤放插曲與低音挑戰",
+      "summary_zh_tw": "差點又重複播放同一首歌而連忙致歉，隨後切換至先前觀眾點播、需要挑戰低音表現的歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 3614,
+      "end_seconds": 3896,
+      "title_zh_tw": "10 月演唱會周邊完售消息與 8 週年提醒",
+      "summary_zh_tw": "分享 10 月個人演唱會預購周邊全數完售的喜訊，說明一般售票與線上直播票資訊，並再次提醒 9 月 7 日的 8 週年紀念節目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 4122,
+      "end_seconds": 4337,
+      "title_zh_tw": "變拍子練習心得與挑選可愛風格曲目",
+      "summary_zh_tw": "分享這首變拍子原創曲經過今年大量練習後已能順暢駕馭，接著從聊天室點歌中挑選可愛風格的歌曲嘗試演唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 4556,
+      "end_seconds": 4609,
+      "title_zh_tw": "演唱感想與延續偶像主題點歌",
+      "summary_zh_tw": "笑談唱完可愛系歌曲的反應，並順勢接續演唱同系列以偶像為主題的歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 12,
+      "start_seconds": 4865,
+      "end_seconds": 5236,
+      "title_zh_tw": "應援旗幟與花籃企劃說明",
+      "summary_zh_tw": "預告將以經典名曲作為壓軸，同時詳細介紹個人演唱會的應援旗幟期間延長及花籃與餐點應援合資參與方式。",
+      "clips": []
+    },
+    {
+      "chapter_index": 13,
+      "start_seconds": 5558,
+      "end_seconds": 5692,
+      "title_zh_tw": "結尾致謝與 132 萬訂閱展望",
+      "summary_zh_tw": "再次感謝觀眾陪她一同見證達成 131 萬訂閱，提醒 9 月 7 日 8 週年紀念活動時間並道別收播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w2-b011",
+  "source_generated_at": "2026-12-13T23:57:17Z"
+}

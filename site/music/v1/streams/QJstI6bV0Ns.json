@@ -1,0 +1,244 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "QJstI6bV0Ns",
+  "channel_id": "UCQ0UDLQCjY0rmuxCDE38FGg",
+  "channel_name": "Natsuiro Matsuri",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠 / Singing Stream】いろいろ歌うよ～！【ホロライブ/夏色まつり】",
+  "published_at": "2025-06-29T11:23:50Z",
+  "duration_seconds": 4635,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Natsuiro Matsuri"
+  ],
+  "stream_summary_zh_tw": "本場為夏色まつり的個人雜談歌回，開場分享家人來訪、入手 Switch 2 與想開同時視聽企劃的近況後，接連演唱多首風格多變的曲目。中段不僅發想出怕生又玻璃心的原創吉祥物「まつコーン」，還應觀眾要求親自示範地下偶像等級的〈アイドルライフスターターパック〉打 Call 教學與低吼宅宅版本；本篇與 Super Chat 感謝結束後，更難得加碼獻唱〈踊〉作為安可壓軸。",
+  "track_count": 8,
+  "playable_track_count": 8,
+  "talk_chapter_count": 9,
+  "clip_count": 1,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_62ea008023",
+      "start_seconds": 480,
+      "end_seconds": 729,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "同担☆拒否 / HoneyWorks",
+      "title_canonical": "同担☆拒否",
+      "original_artist": "HoneyWorks",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_ab5df6e50f",
+      "start_seconds": 1115,
+      "end_seconds": 1358,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "気まぐれロマンティック / いきものがかり",
+      "title_canonical": "気まぐれロマンティック",
+      "original_artist": "いきものがかり",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_60a2b6fb87",
+      "start_seconds": 1454,
+      "end_seconds": 1720,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Suspect / Hololive IDOL PROJECT",
+      "title_canonical": "Suspect",
+      "original_artist": "Hololive IDOL PROJECT",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_0d547a2a67",
+      "start_seconds": 2223,
+      "end_seconds": 2408,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "モザイクロール / DECO*27",
+      "title_canonical": "モザイクロール",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_4d9bfdc267",
+      "start_seconds": 3177,
+      "end_seconds": 3375,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アイドルライフスターターパック / iLiFE!",
+      "title_canonical": "アイドルライフスターターパック",
+      "original_artist": "iLiFE!",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_ab193f3fd4",
+      "start_seconds": 3599,
+      "end_seconds": 3805,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヒバナ / DECO*27 feat.初音ミク",
+      "title_canonical": "ヒバナ",
+      "original_artist": "DECO*27 feat.初音ミク",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_3d9edaf0cc",
+      "start_seconds": 3897,
+      "end_seconds": 4133,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "プロポーズ / 内緒のピアス",
+      "title_canonical": "プロポーズ",
+      "original_artist": "内緒のピアス",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_79e7f1c82f",
+      "start_seconds": 4377,
+      "end_seconds": 4588,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "踊 / Ado",
+      "title_canonical": "踊",
+      "original_artist": "Ado",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": "Encore",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 480,
+      "title_zh_tw": "開場問候、Switch 2 話題與想看作品清單",
+      "summary_zh_tw": "夏色まつり向觀眾問候並分享父親來訪與入手 Switch 2 的近況，聊到想去玩哈利波特設施、規劃《夏色まつり沉迷系列》同時視聽企劃，以及剛看完《魷魚遊戲》的感想，隨後清唱一小段《BLEACH》並切入首曲話題。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 729,
+      "end_seconds": 1115,
+      "title_zh_tw": "「同擔拒否」與粉絲推活距離感閒聊",
+      "summary_zh_tw": "延續首曲聊起男女粉絲對「同擔拒否」、買周邊與痛包文化的不同表現，認為只要不變成惡意攻擊就都很可愛，並提醒觀眾彼此保持成熟舒服的距離感即可。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1358,
+      "end_seconds": 1454,
+      "title_zh_tw": "歌聲稱讚感謝與 Hololive 原創曲點歌",
+      "summary_zh_tw": "感謝觀眾稱讚歌聲並開放點歌，隨後應觀眾要求挑選了較少演唱的 Hololive 原創曲〈Suspect〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1720,
+      "end_seconds": 2223,
+      "title_zh_tw": "《BLOOM》企劃回憶、清楚偶像與「まつコーン」發想",
+      "summary_zh_tw": "聊到〈Suspect〉與過去《BLOOM》企劃擔任 Center 的回憶，笑稱若自己只站在舞台上不開實況一定會出現大量獨角獸粉絲，進而發想出「不親近まつりの獨角獸」角色設定。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2408,
+      "end_seconds": 3177,
+      "title_zh_tw": "「まつコーン」詳細設定與打 Call 教學示範",
+      "summary_zh_tw": "進一步完善玻璃心吉祥物「まつコーン」的造型與設定，隨後應觀眾想聽「喊聲系」曲目的要求，先用可愛聲線帶大家示範一次〈アイドルライフスターターパック〉的完整 Call，再切換成認真的低吼宅宅模式開唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 3375,
+      "end_seconds": 3599,
+      "title_zh_tw": "地下偶像打 Call 經與錄音幕後故事",
+      "summary_zh_tw": "自豪分享自己過去常看地下偶像現場的經驗，並透露收錄〈アイドルライフスターターパック〉和〈バーチャラブ〉合聲與 Call 音軌時的幕後趣事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 3805,
+      "end_seconds": 3897,
+      "title_zh_tw": "「唱歌與說話判若兩人」話題與本篇最終曲預告",
+      "summary_zh_tw": "笑談常被說說話和唱歌像不同人，隨後看到ロボ子さん翻唱而決定以〈プロポーズ〉作為本篇最後一首。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 4133,
+      "end_seconds": 4377,
+      "title_zh_tw": "本篇收尾、Super Chat 感謝與安可預告",
+      "summary_zh_tw": "進片尾後切換回畫面唸讀當天收到的 Super Chat 並預告隔天《瑪利歐賽車》實況，最後決定特別加碼獻唱一首安可曲感謝留到最後的觀眾。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 4588,
+      "end_seconds": 4635,
+      "title_zh_tw": "安可曲收尾與晚安道別",
+      "summary_zh_tw": "唱完安可曲〈踊〉後再次感謝觀眾陪伴，並約定隔天實況見面後結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "2Fb9FXgt1fc",
+      "title": "If Matsuri Didn't Stream, She'd Be a Flawless Idol!?",
+      "channel_name": "Hololive in English and Japanese",
+      "published_at": null,
+      "duration_seconds": 121,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w2-b018",
+  "source_generated_at": "2026-12-14T01:38:00Z"
+}

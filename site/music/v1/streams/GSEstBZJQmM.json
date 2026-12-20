@@ -1,0 +1,455 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "GSEstBZJQmM",
+  "channel_id": "UCAoy6rzhSf4ydcYjJw3WoVg",
+  "channel_name": "Airani Iofifteen",
+  "group": "ID",
+  "member_status": "active",
+  "title": "SINGING STREAM BUFF FOR MONHUN【 iofi / hololiveID 】",
+  "published_at": "2025-03-20T15:28:31Z",
+  "duration_seconds": 4064,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Airani Iofifteen"
+  ],
+  "stream_summary_zh_tw": "本場為 Airani Iofifteen 在遊玩《魔物獵人》前的熱身歌回（狩獵笛增益歌單），上半場以經典懷舊動畫與特攝／魔法少女歌曲為主軸，涵蓋《櫻桃小丸子》、《美少女戰士》、《名偵探柯南》、《甜心戰士》、《光之美少女》、《東京喵喵》、《哆啦A夢》、《火影忍者》與《航海王》等作品；後段轉為 Vocaloid 與抒情曲風，並在觀眾安可聲中加碼三首歌曲，最後以個人原創曲〈Here I am〉溫暖收尾。",
+  "track_count": 16,
+  "playable_track_count": 16,
+  "talk_chapter_count": 16,
+  "clip_count": 3,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_9d0cb8b328",
+      "start_seconds": 312,
+      "end_seconds": 498,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "B.B.クィーンズ - おどるポンポコリン",
+      "title_canonical": "おどるポンポコリン",
+      "original_artist": "B.B.クィーンズ",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_c9a04e32da",
+      "start_seconds": 543,
+      "end_seconds": 699,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "DALI - ムーンライト伝説",
+      "title_canonical": "ムーンライト伝説",
+      "original_artist": "DALI",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_945faa6249",
+      "start_seconds": 793,
+      "end_seconds": 942,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "伊織 - キミがいれば",
+      "title_canonical": "キミがいれば",
+      "original_artist": "伊織",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_dde9ed51f5",
+      "start_seconds": 1033,
+      "end_seconds": 1190,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "前川陽子 - キューティーハニー",
+      "title_canonical": "キューティーハニー",
+      "original_artist": "前川陽子",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_cf551cf96c",
+      "start_seconds": 1263,
+      "end_seconds": 1482,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "吉田仁美 - この空の向こう",
+      "title_canonical": "この空の向こう",
+      "original_artist": "吉田仁美",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_096db2ef4d",
+      "start_seconds": 1530,
+      "end_seconds": 1602,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "小松里賀 - my sweet heart",
+      "title_canonical": "my sweet heart",
+      "original_artist": "小松里賀",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_79d87196ec",
+      "start_seconds": 1640,
+      "end_seconds": 1785,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "大杉久美子 - ドラえもんのうた",
+      "title_canonical": "ドラえもんのうた",
+      "original_artist": "大杉久美子",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_8eda1ea79a",
+      "start_seconds": 1853,
+      "end_seconds": 1898,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "RYTHEM - ハルモニア",
+      "title_canonical": "ハルモニア",
+      "original_artist": "RYTHEM",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": "ショート版",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_20e2fe7f10",
+      "start_seconds": 1908,
+      "end_seconds": 2138,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "いきものがかり - ブルーバード",
+      "title_canonical": "ブルーバード",
+      "original_artist": "いきものがかり",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "1ebrkNnbzUs",
+          "title": "Iofi Can't Hold Her Laugh as Viewer Says \"Rasengan\" When Iofi Sings \"Blue Bird\" Song.",
+          "channel_name": "BaliAga Ch.",
+          "published_at": null,
+          "duration_seconds": 169,
+          "source_start_seconds": 1908,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_fc6a537d26",
+      "start_seconds": 2201,
+      "end_seconds": 2475,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "BOYSTYLE - ココロのちず",
+      "title_canonical": "ココロのちず",
+      "original_artist": "BOYSTYLE",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_c0284ddaea",
+      "start_seconds": 2596,
+      "end_seconds": 2855,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ジミーサムP feat. 初音ミク - Starduster",
+      "title_canonical": "Starduster",
+      "original_artist": "ジミーサムP feat. 初音ミク",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_9740f95302",
+      "start_seconds": 2947,
+      "end_seconds": 3238,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ジミーサムP feat. 初音ミク - from Y to Y",
+      "title_canonical": "from Y to Y",
+      "original_artist": "ジミーサムP feat. 初音ミク",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_6baf15ea75",
+      "start_seconds": 3302,
+      "end_seconds": 3495,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "優里 - メリーゴーランド",
+      "title_canonical": "メリーゴーランド",
+      "original_artist": "優里",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_a55f43588d",
+      "start_seconds": 3551,
+      "end_seconds": 3610,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ハムちゃんず - ハム太郎とっとこうた",
+      "title_canonical": "ハム太郎とっとこうた",
+      "original_artist": "ハムちゃんず",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": "アンコール",
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_7f19758925",
+      "start_seconds": 3754,
+      "end_seconds": 3808,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "フェンリース (CV: 釘宮理恵) - 旦那様とのラブラブ・ラブソング",
+      "title_canonical": "旦那様とのラブラブ・ラブソング",
+      "original_artist": "フェンリース (CV: 釘宮理恵)",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": "アンコール",
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_c3373e22ef",
+      "start_seconds": 3834,
+      "end_seconds": 3999,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Airani Iofifteen - Here I am",
+      "title_canonical": "Here I am",
+      "original_artist": "Airani Iofifteen",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": "アンコール / オリジナル曲",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 310,
+      "title_zh_tw": "開場問候與狩獵笛 Buff 說明",
+      "summary_zh_tw": "向觀眾打招呼，將本次歌回比喻為遊玩《魔物獵人》前的狩獵笛增益（Buff），並分享錄音室麥克風音質的心得。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 498,
+      "end_seconds": 542,
+      "title_zh_tw": "曲間閒聊與觀眾問候",
+      "summary_zh_tw": "提到待會想唱的哈姆太郎主題曲，並熱情歡迎剛進入直播間的觀眾。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 699,
+      "end_seconds": 792,
+      "title_zh_tw": "美少女戰士懷舊感想與狩獵話題",
+      "summary_zh_tw": "驚嘆《美少女戰士》主題曲歷經三十多年依然經典，並再次號召觀眾迎接接下來的狩獵之旅。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 942,
+      "end_seconds": 1032,
+      "title_zh_tw": "確認曲名與點歌互動",
+      "summary_zh_tw": "向觀眾確認剛才演唱的名偵探柯南插曲曲名為〈キミがいれば〉，隨後回應點歌準備演唱《甜心戰士》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1190,
+      "end_seconds": 1262,
+      "title_zh_tw": "光之美少女系列閒聊",
+      "summary_zh_tw": "感謝觀眾點歌，並分享自己非常喜歡《光之美少女》系列作品。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 1482,
+      "end_seconds": 1529,
+      "title_zh_tw": "光之美少女夢想與東京喵喵選曲",
+      "summary_zh_tw": "笑說人生曾夢想成為光之美少女，接著挑選《東京喵喵》片頭曲作為下一首。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 1602,
+      "end_seconds": 1639,
+      "title_zh_tw": "挑選下一首經典動畫曲",
+      "summary_zh_tw": "在《小魔女DoReMi》與《哆啦A夢》之間猶豫後，決定演唱經典的〈ドラえもんのうた〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 1785,
+      "end_seconds": 1852,
+      "title_zh_tw": "哆啦A夢感言與火影忍者選曲",
+      "summary_zh_tw": "感嘆哆啦A夢是永遠的經典，隨後轉往《火影忍者》歌單，先挑選了喜愛的〈ハルモニア〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 2138,
+      "end_seconds": 2200,
+      "title_zh_tw": "螺旋丸互動與轉換曲風",
+      "summary_zh_tw": "笑談聊天室刷滿螺旋丸的熱烈氣氛，並詢問觀眾接下來要不要換唱稍微沉穩一點的歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 2475,
+      "end_seconds": 2595,
+      "title_zh_tw": "倒數二十分鐘與讀留言時間",
+      "summary_zh_tw": "提醒直播剩下約二十分鐘，朗讀觀眾稱讚歌聲與日文演唱實力的留言，並預告進入抒情曲階段。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 2855,
+      "end_seconds": 2946,
+      "title_zh_tw": "最後十分鐘與收尾曲預告",
+      "summary_zh_tw": "告知時間僅剩最後十分鐘，預計再演唱約兩首歌曲作為本場歌回的收尾。",
+      "clips": []
+    },
+    {
+      "chapter_index": 12,
+      "start_seconds": 3238,
+      "end_seconds": 3301,
+      "title_zh_tw": "感謝現場支持與最終曲預告",
+      "summary_zh_tw": "朗讀觀眾在演唱會現場支持自己的感言並表達感謝，隨後預告最後一首歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 13,
+      "start_seconds": 3495,
+      "end_seconds": 3550,
+      "title_zh_tw": "安可呼聲與加碼準備",
+      "summary_zh_tw": "看到聊天室熱烈的安可請求後，爽快答應加碼演唱安可曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 14,
+      "start_seconds": 3610,
+      "end_seconds": 3753,
+      "title_zh_tw": "魔物獵人接續預告與三連安可互動",
+      "summary_zh_tw": "預告歌回結束後將接著實況《魔物獵人》，並針對觀眾喊出「安可三次」展開趣味互動。",
+      "clips": []
+    },
+    {
+      "chapter_index": 15,
+      "start_seconds": 3808,
+      "end_seconds": 3833,
+      "title_zh_tw": "演唱後致謝與最終安可準備",
+      "summary_zh_tw": "感謝觀眾的支持與鼓勵，準備演唱最後一首個人原創安可曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 16,
+      "start_seconds": 4000,
+      "end_seconds": 4064,
+      "title_zh_tw": "結尾道別與下播",
+      "summary_zh_tw": "向所有收聽的觀眾致謝並道別，圓滿結束本次歌回直播。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "gXq9pPJDIJY",
+      "title": "Niko became the victim of the project, dying from sliding up.",
+      "channel_name": "BaliAga Ch.",
+      "published_at": null,
+      "duration_seconds": 173,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ra0vUwGAyWY",
+      "title": "只是唱著歌就被聊天室的螺旋丸戳中笑穴的iofi【Hololive中文】【iofi】",
+      "channel_name": "小畫家的調色盤",
+      "published_at": null,
+      "duration_seconds": 233,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w2-b026",
+  "source_generated_at": "2026-12-14T03:46:00Z"
+}

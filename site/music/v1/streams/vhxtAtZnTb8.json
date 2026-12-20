@@ -1,0 +1,510 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "vhxtAtZnTb8",
+  "channel_id": "UCuI_opAVX6qbxZY-a-AxFuQ",
+  "channel_name": "Koganei Niko",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【しっとり歌枠】夜っぽい感じでがんばって歌うからね、、/////【虎金妃笑虎】",
+  "published_at": "2025-01-27T16:04:03Z",
+  "duration_seconds": 8446,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Koganei Niko"
+  ],
+  "stream_summary_zh_tw": "本場為虎金妃笑虎（Koganei Niko）帶來的突發深夜抒情歌回，選曲多以鋼琴伴奏搭配柔和夜色氛圍，共演唱 15 首本篇曲目與 3 首安可曲，包含 Ado、ヨルシカ、Aimer、tuki.、中島美嘉與鬼束千尋等人的作品。演出中穿插與觀眾的幽默閒聊及電影感想分享，尾聲則補唸會員限定場的超級留言並預告隔日電視節目出演資訊。",
+  "track_count": 18,
+  "playable_track_count": 18,
+  "talk_chapter_count": 7,
+  "clip_count": 10,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_2c295218e0",
+      "start_seconds": 408,
+      "end_seconds": 701,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "会いたくて - Ado (2022)",
+      "title_canonical": "会いたくて",
+      "original_artist": "Ado",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "fvmjBms-4jU",
+          "title": "【歌詞付き】会いたくて(Aitakute)・Ado【虎金妃笑虎/縦型歌枠(2025/1/27)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 295,
+          "source_start_seconds": 408,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_ba0359d16e",
+      "start_seconds": 751,
+      "end_seconds": 954,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ただ君に晴れ - ヨルシカ (2018)",
+      "title_canonical": "ただ君に晴れ",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": "Piano ver.",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_db0143f796",
+      "start_seconds": 1002,
+      "end_seconds": 1205,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "斜陽 - ヨルシカ (2023)",
+      "title_canonical": "斜陽",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_50c24bf7bb",
+      "start_seconds": 1440,
+      "end_seconds": 1683,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "蝶々結び - Aimer (2016)",
+      "title_canonical": "蝶々結び",
+      "original_artist": "Aimer",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_8147b990c6",
+      "start_seconds": 1865,
+      "end_seconds": 2081,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "晩餐歌 - tuki. (2023)",
+      "title_canonical": "晩餐歌",
+      "original_artist": "tuki.",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": "Piano ver.",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_2ee003a8ae",
+      "start_seconds": 2295,
+      "end_seconds": 2545,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "からくりピエロ - 40mP (2011)",
+      "title_canonical": "からくりピエロ",
+      "original_artist": "40mP",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "tqWVcrsu2gI",
+          "title": "【歌詞付き】からくりピエロ(Karakuri Pierrot)・40㍍P(40mp)【虎金妃笑虎/縦型歌枠(2025/1/27)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 249,
+          "source_start_seconds": 2295,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_8c199ca2c2",
+      "start_seconds": 2627,
+      "end_seconds": 2862,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シルエット - KANA-BOON (2015)",
+      "title_canonical": "シルエット",
+      "original_artist": "KANA-BOON",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": "Piano ver.",
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_711688ee7e",
+      "start_seconds": 2912,
+      "end_seconds": 3218,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "プラネタリウム - 大塚愛 (2015)",
+      "title_canonical": "プラネタリウム",
+      "original_artist": "大塚愛",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_2fa33209d9",
+      "start_seconds": 3263,
+      "end_seconds": 3475,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "糸 - 中島みゆき (1992)",
+      "title_canonical": "糸",
+      "original_artist": "中島みゆき",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "_UXITU4ka7s",
+          "title": "【歌詞付き】糸(Ito)・中島みゆき(NakajimaMiyuki)【虎金妃笑虎/縦型歌枠(2025/1/27)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 223,
+          "source_start_seconds": 3263,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_b6a245f132",
+      "start_seconds": 3494,
+      "end_seconds": 3720,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "振り子 - Uru (2023)",
+      "title_canonical": "振り子",
+      "original_artist": "Uru",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "Yq7SUw1FBWw",
+          "title": "【歌詞付き】振り子(Furiko)・Uru【虎金妃笑虎/縦型歌枠(2025/1/27)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 239,
+          "source_start_seconds": 3494,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_fbc6af5cbb",
+      "start_seconds": 3949,
+      "end_seconds": 4187,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "花に亡霊 - ヨルシカ (2020)",
+      "title_canonical": "花に亡霊",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": "Piano ver.",
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_634aa2b63c",
+      "start_seconds": 4236,
+      "end_seconds": 4556,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ひび割れた世界 - majiko (2018)",
+      "title_canonical": "ひび割れた世界",
+      "original_artist": "majiko",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "YeSo6vqYPm0",
+          "title": "【歌詞付き】ひび割れた世界(HobiwaretaSekai)・majiko(まじ娘)【虎金妃笑虎/縦型歌枠(2025/1/27)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 320,
+          "source_start_seconds": 4236,
+          "attach_type": "track",
+          "track_index": 12,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "hlMwkjJUxXM",
+          "title": "【歌詞付き】ひび割れた世界(HibiwaretaSekai)・majiko(まじ娘)【虎金妃笑虎/縦型歌枠(2025/1/27)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 322,
+          "source_start_seconds": 4236,
+          "attach_type": "track",
+          "track_index": 12,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_02253d9119",
+      "start_seconds": 4651,
+      "end_seconds": 4998,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "雪の華 - 中島美嘉 (2003)",
+      "title_canonical": "雪の華",
+      "original_artist": "中島美嘉",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": "Piano ver.",
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_fd89b41a7c",
+      "start_seconds": 5026,
+      "end_seconds": 5338,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハナミズキ - 一青窈 (2004)",
+      "title_canonical": "ハナミズキ",
+      "original_artist": "一青窈",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_59520408e8",
+      "start_seconds": 5374,
+      "end_seconds": 5705,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "歌鳥風月 - Aimer (2017)",
+      "title_canonical": "花鳥風月",
+      "original_artist": "Aimer",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_b4bd49aa02",
+      "start_seconds": 5778,
+      "end_seconds": 6074,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "月光 - 鬼束ちひろ (2000)",
+      "title_canonical": "月光",
+      "original_artist": "鬼束ちひろ",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": "Encore / Piano ver.",
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_155181613d",
+      "start_seconds": 6124,
+      "end_seconds": 6403,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "変わらないもの - 奥華子 (2006)",
+      "title_canonical": "変わらないもの",
+      "original_artist": "奥華子",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": "Encore / Piano ver.",
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_a73f6473b9",
+      "start_seconds": 6449,
+      "end_seconds": 6695,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "星屑ビーナス - Aimer (2012)",
+      "title_canonical": "星屑ビーナス",
+      "original_artist": "Aimer",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": "Encore",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 408,
+      "title_zh_tw": "開場問候與突發直播連線調整",
+      "summary_zh_tw": "虎金妃笑虎以突發歌回形式開播，與觀眾測試並等待初期畫面與聲音回穩，並分享替同期成員輪堂千早製作粉紅風格 ASMR 縮圖的幕後趣事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1206,
+      "end_seconds": 1440,
+      "title_zh_tw": "點歌互動與新練曲目分享",
+      "summary_zh_tw": "回應聊天室觀眾的趣味提問與點歌請求，表示為回應粉絲期待特別臨時練唱 Aimer 的《蝶々結び》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1684,
+      "end_seconds": 1865,
+      "title_zh_tw": "演唱花絮與聊天室吐槽互動",
+      "summary_zh_tw": "笑稱觀眾在她認真演唱時用大紫蛺蝶的梗逗她差點笑場，並感謝大家對會員專屬歌回與直播的支持。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2082,
+      "end_seconds": 2295,
+      "title_zh_tw": "粉絲互動與老虎屬性話題",
+      "summary_zh_tw": "感謝觀眾的稱讚與陪伴，並分享用 X 上的 AI 查詢自己老虎基因身分的趣聞，隨後預告接下來的抒情選曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 3721,
+      "end_seconds": 3949,
+      "title_zh_tw": "電影《罪之聲》感想與鋼琴伴奏挑戰",
+      "summary_zh_tw": "分享因電影《罪之聲》而認識《振り子》的心情，談及觀看片尾時感動落淚的記憶，並準備挑戰鋼琴伴奏版的《花に亡霊》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 5706,
+      "end_seconds": 5778,
+      "title_zh_tw": "本篇結尾問候與安可準備",
+      "summary_zh_tw": "唱完《花鳥風月》後感謝觀眾收看，並回應聊天室點歌期待準備帶來鋼琴版安可曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 6700,
+      "end_seconds": 8445,
+      "title_zh_tw": "補讀超級留言與明日節目預告",
+      "summary_zh_tw": "在加碼安可曲結束後，接續補唸上次會員限定歌回未讀完的超級留言以及當日贊助感謝，最後預告隔晚七點出演《ガリベンガーV》與近期行程。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "7t2I1BqRIfk",
+      "title": "【歌詞付き】蝶々結び(chouchomusubi)・Aimer【虎金妃笑虎/縦型歌枠(2025/1/27)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 247,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "JDMCZ8-M0OA",
+      "title": "【歌詞付き】歌鳥風月(Kachoufuugetsu)・Aimer【虎金妃笑虎/縦型歌枠(2025/1/27)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 334,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "PrZPiu0Q6Dg",
+      "title": "【歌詞付き】ただ君に晴れ(tadakiminihare)・ヨルシカ(yorushika)【虎金妃笑虎/縦型歌枠(2025/1/27)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 199,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "PxQmqciEckY",
+      "title": "【歌詞付き】星屑ビーナス(HoshikuzuVenus)・Aimer【虎金妃笑虎/縦型歌枠(2025/1/27)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 247,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w2-b029",
+  "source_generated_at": "2026-12-14T04:45:00Z"
+}

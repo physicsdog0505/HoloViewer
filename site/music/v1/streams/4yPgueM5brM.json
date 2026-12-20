@@ -1,0 +1,482 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "4yPgueM5brM",
+  "channel_id": "UCs9_O1tRPMQTHQ-N_L6FU2g",
+  "channel_name": "Takane Lui",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【 歌枠/singing 】久々歌枠…。まったりと夜に聴きたくなる曲を歌う～✨【鷹嶺ルイ/ホロライブ】",
+  "published_at": "2023-07-13T18:38:10Z",
+  "duration_seconds": 15671,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Takane Lui"
+  ],
+  "stream_summary_zh_tw": "鷹嶺露依久違舉行的深夜抒情歌回，選曲以適合夜晚靜靜聆聽的日本流行抒情曲為主，一連帶來 14 首包含 King Gnu、YUI、Ayase、宇多田光、平井堅、一青窈與伊藤由奈等歌手的名曲，其中《レオ》更以鋼琴伴奏版深情演繹。後半段逾兩小時則為純雜談與 Super Chat 感謝時間。",
+  "track_count": 14,
+  "playable_track_count": 14,
+  "talk_chapter_count": 4,
+  "clip_count": 15,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_9674fa3812",
+      "start_seconds": 340,
+      "end_seconds": 535,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "カメレオン",
+      "title_canonical": "カメレオン",
+      "original_artist": "King Gnu",
+      "singers": [
+        "Takane Lui"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_5f667ea418",
+      "start_seconds": 958,
+      "end_seconds": 1210,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Good-bye days",
+      "title_canonical": "Good-bye days",
+      "original_artist": "YUI",
+      "singers": [
+        "Takane Lui"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_22edf5ea14",
+      "start_seconds": 1363,
+      "end_seconds": 1580,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "NIGHT DANCER",
+      "title_canonical": "NIGHT DANCER",
+      "original_artist": "imase",
+      "singers": [
+        "Takane Lui"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_40ac90bc0f",
+      "start_seconds": 1810,
+      "end_seconds": 2095,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夜撫でるメノウ",
+      "title_canonical": "夜撫でるメノウ",
+      "original_artist": "Ayase",
+      "singers": [
+        "Takane Lui"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_32ef11b443",
+      "start_seconds": 2254,
+      "end_seconds": 2535,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "プロローグ",
+      "title_canonical": "プロローグ",
+      "original_artist": "Uru",
+      "singers": [
+        "Takane Lui"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_711688ee7e",
+      "start_seconds": 2796,
+      "end_seconds": 3075,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "プラネタリウム",
+      "title_canonical": "プラネタリウム",
+      "original_artist": "大塚愛",
+      "singers": [
+        "Takane Lui"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_98e97da964",
+      "start_seconds": 3601,
+      "end_seconds": 3865,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "W/X/Y",
+      "title_canonical": "W/X/Y",
+      "original_artist": "Tani Yuuki",
+      "singers": [
+        "Takane Lui"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_8f2194ab2c",
+      "start_seconds": 4067,
+      "end_seconds": 4305,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "First Love",
+      "title_canonical": "First Love",
+      "original_artist": "宇多田ヒカル",
+      "singers": [
+        "Takane Lui"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_58c54991fa",
+      "start_seconds": 4629,
+      "end_seconds": 4855,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "レオ",
+      "title_canonical": "レオ",
+      "original_artist": "優里",
+      "singers": [
+        "Takane Lui"
+      ],
+      "version_note": "鋼琴伴奏版",
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_dfcdf1c958",
+      "start_seconds": 5016,
+      "end_seconds": 5285,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "月のしずく",
+      "title_canonical": "月のしずく",
+      "original_artist": "RUI（柴咲コウ）",
+      "singers": [
+        "Takane Lui"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_1e86625ef0",
+      "start_seconds": 5510,
+      "end_seconds": 5795,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "猫",
+      "title_canonical": "猫",
+      "original_artist": "DISH//",
+      "singers": [
+        "Takane Lui"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_2f700d7b00",
+      "start_seconds": 5926,
+      "end_seconds": 6250,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "瞳をとじて",
+      "title_canonical": "瞳をとじて",
+      "original_artist": "平井堅",
+      "singers": [
+        "Takane Lui"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_fd89b41a7c",
+      "start_seconds": 6479,
+      "end_seconds": 6765,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハナミズキ",
+      "title_canonical": "ハナミズキ",
+      "original_artist": "一青窈",
+      "singers": [
+        "Takane Lui"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_211c5eb971",
+      "start_seconds": 7494,
+      "end_seconds": 7830,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Precious",
+      "title_canonical": "Precious",
+      "original_artist": "伊藤由奈",
+      "singers": [
+        "Takane Lui"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 339,
+      "title_zh_tw": "開場問候與久違歌回的選曲說明",
+      "summary_zh_tw": "向大家打招呼，說明久違開歌回想唱些適合夜晚放鬆聆聽的抒情歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3076,
+      "end_seconds": 3600,
+      "title_zh_tw": "中場休息與日劇名曲雜談",
+      "summary_zh_tw": "分享對《流星花園》與多首經典日劇主題曲的回憶，並稍微休息喝水。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 6766,
+      "end_seconds": 7493,
+      "title_zh_tw": "壓軸選曲討論與調整狀態",
+      "summary_zh_tw": "和觀眾討論最後一首安可曲的選擇並調整喉嚨狀態。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 8014,
+      "end_seconds": 15613,
+      "title_zh_tw": "歌回結束後雜談與 Super Chat 感謝",
+      "summary_zh_tw": "唱完 14 首歌後與觀眾進行長達兩小時的深夜雜談，並逐一唸完本場所有 Super Chat。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "0j2ZALbedHY",
+      "title": "아무 것도 안 했는데 갑자기 날벼락 맞게 생긴 로보코",
+      "channel_name": "카테고리8 Ch.08",
+      "published_at": null,
+      "duration_seconds": 127,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "5Lxh5dEqmPw",
+      "title": "スバル先輩の話題を出した瞬間に本人からチャットが届いて焦るルイ姉w【ホロライブ/鷹嶺ルイ/切り抜き】",
+      "channel_name": "切り抜きルイ姉ch【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 88,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "69x1weUuY98",
+      "title": "かわいいマネちゃんの言葉に照れて素っ気ない態度をとるルイねぇw【ホロライブ切り抜き/鷹嶺ルイ】#shorts",
+      "channel_name": "ホロライブショートCLIPチャンネル",
+      "published_at": null,
+      "duration_seconds": 60,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "I9iJYDwIIXM",
+      "title": "觀：推holo 希望有翅膀的是? 61姐：一聊到486前輩就傳訊息過來了  PS聊天室一點眼色都沒有w 【鷹嶺ルイ/hololive】",
+      "channel_name": "半熟未生  C.H. turecolor",
+      "published_at": null,
+      "duration_seconds": 104,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "LZz0R_kIfQc",
+      "title": "有求必應的61姐w 幫數羊 幫踩踩 真是幫大忙了【鷹嶺ルイ/hololive】",
+      "channel_name": "半熟未生  C.H. turecolor",
+      "published_at": null,
+      "duration_seconds": 139,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "NSGFak5g34w",
+      "title": "ガチ感溢れるルイ姉の掃除宣言とついでに巻き込まれるロボ子さんw【ホロライブ/鷹嶺ルイ/切り抜き】",
+      "channel_name": "切り抜きルイ姉ch【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 120,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "OuwpaJW5xRo",
+      "title": "행동거지 하나 하나가 다 귀엽다는 루이의 매니저",
+      "channel_name": "카테고리8 Ch.08",
+      "published_at": null,
+      "duration_seconds": 185,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "QniESkfOgmI",
+      "title": "Momentos Random de Hololive 41",
+      "channel_name": "Holo Subs ES",
+      "published_at": null,
+      "duration_seconds": 711,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "R2EE3Kq4d4M",
+      "title": "寝れない夜もこれでぐっすり☆ルイ姉は羊じゃなくて●●を数えて寝かしつけてくれるw【ホロライブ/鷹嶺ルイ/切り抜き】",
+      "channel_name": "切り抜きルイ姉ch【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 95,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Ydw_YOLo-Y4",
+      "title": "マネちゃんの面白エピソードと思いきや!?流石のスパダリムーブのルイ姉☆堕とすのはホロメンだけじゃなかった模様w【ホロライブ/鷹嶺ルイ/切り抜き】",
+      "channel_name": "切り抜きルイ姉ch【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 252,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "hHlkSGwUjFk",
+      "title": "觀：推holo 希望有翅膀的是? 61姐：486前輩又沒翅膀  PS聊天室一點眼色都沒有w",
+      "channel_name": "半熟未生  C.H. turecolor",
+      "published_at": null,
+      "duration_seconds": 99,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "hN1ojrBMbxg",
+      "title": "跟船長聯動 61姐要認真打掃房間  被波及的蘿蔔子   小短片錄音趣事 61姐的家會很髒亂嗎?【鷹嶺ルイ/ロボ子/宝鐘マリン/hololive】",
+      "channel_name": "半熟未生  C.H. turecolor",
+      "published_at": null,
+      "duration_seconds": 188,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "iR_r9g-99cQ",
+      "title": "【7/13】ホロライブの昨日の見所まとめてみました【鷹嶺ルイ・宝鐘マリン・大空スバル・湊あくあ・沙花叉クロヱ・さくらみこ・白銀ノエル・アキロゼ・ラプラス・戌神ころね・角巻わため/ホロライブ切り抜き】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 2097,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "soNX7dHgsYM",
+      "title": "有觀眾詢問琉依姐「有翅膀」的HOLO成員推薦誰,結果粉絲卻回答486www【鷹嶺琉依】【Hololive/ホロライブ】【vtuber中文字幕】",
+      "channel_name": "Hololive大好き台湾勢",
+      "published_at": null,
+      "duration_seconds": 109,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "u4Qxhf1NT3U",
+      "title": "かわいいマネちゃんの言葉に照れて素っ気ない態度をとるルイねぇw【ホロライブ切り抜き/鷹嶺ルイ】",
+      "channel_name": "ホロライブショートCLIPチャンネル",
+      "published_at": null,
+      "duration_seconds": 309,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b018",
+  "source_generated_at": "2026-12-14T09:30:00Z"
+}

@@ -1,0 +1,221 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "cUZcGarMKnw",
+  "channel_id": "UCs9_O1tRPMQTHQ-N_L6FU2g",
+  "channel_name": "Takane Lui",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【 3D KARAOKE / 歌枠 】カラオケ屋に新衣装できた～～～！！沢山歌うぞ～～～！！！【鷹嶺ルイ/ホロライブ】",
+  "published_at": "2026-06-12T11:09:34Z",
+  "duration_seconds": 3415,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Takane Lui",
+    "Sakura Miko"
+  ],
+  "stream_summary_zh_tw": "鷹嶺ルイ於 2026 年 6 月 12 日在 3D 卡拉 OK 場景舉辦的新衣裝披露紀念歌枠，全長約 57 分鐘。她身著前一日生誕祭首次公開的全新暗黑風格服裝與專屬手杖麥克風登場，依序演唱シド〈モノクロのキス〉、40mP〈恋愛裁判〉、Neru〈東京テディベア〉、個人原創曲〈魔眼ウインク〉、すりぃ〈エゴロック〉（短版）與 UVERworld〈SHAMROCK〉，最後以個人原創曲〈FIRST CRY〉作為壓軸。曲間除展示厚底靴造型與分享聲樂訓練心得外，尾聲更有さくらみこ驚喜於鏡頭外揮舞應援棒探班並送上點心，在溫馨歡樂的互動中畫下句點。",
+  "track_count": 7,
+  "playable_track_count": 7,
+  "talk_chapter_count": 8,
+  "clip_count": 1,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_6fdcbfad64",
+      "start_seconds": 423,
+      "end_seconds": 649,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "モノクロのキス",
+      "title_canonical": "モノクロのキス",
+      "original_artist": "シド",
+      "singers": [
+        "Takane Lui"
+      ],
+      "version_note": "先前 05:19–06:35 為調整伴奏與人聲音量之試唱中斷，於 07:03 重新從頭完整演唱。",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_46645a5161",
+      "start_seconds": 845,
+      "end_seconds": 1063,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "恋愛裁判",
+      "title_canonical": "恋愛裁判",
+      "original_artist": "40mP",
+      "singers": [
+        "Takane Lui"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_cb3035b059",
+      "start_seconds": 1254,
+      "end_seconds": 1449,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "東京テディベア",
+      "title_canonical": "東京テディベア",
+      "original_artist": "Neru",
+      "singers": [
+        "Takane Lui"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_8c13379366",
+      "start_seconds": 1794,
+      "end_seconds": 2004,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "魔眼ウインク",
+      "title_canonical": "魔眼ウインク",
+      "original_artist": "鷹嶺ルイ",
+      "singers": [
+        "Takane Lui"
+      ],
+      "version_note": "結尾最後一句進拍略微失誤並笑場收尾。",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_fd301a404c",
+      "start_seconds": 2199,
+      "end_seconds": 2260,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "エゴロック",
+      "title_canonical": "エゴロック",
+      "original_artist": "すりぃ",
+      "singers": [
+        "Takane Lui"
+      ],
+      "version_note": "誤點成短版（Short ver.），唱完第一段副歌後結束。",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_825bf661a1",
+      "start_seconds": 2653,
+      "end_seconds": 2902,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "SHAMROCK",
+      "title_canonical": "SHAMROCK",
+      "original_artist": "UVERworld",
+      "singers": [
+        "Takane Lui"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_93567c2a98",
+      "start_seconds": 3058,
+      "end_seconds": 3255,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "FIRST CRY",
+      "title_canonical": "FIRST CRY",
+      "original_artist": "鷹嶺ルイ",
+      "singers": [
+        "Takane Lui"
+      ],
+      "version_note": "演唱中段さくらみこ於畫面外揮舞應援棒探班。",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 423,
+      "title_zh_tw": "開場問候、新衣裝展示與音響測試",
+      "summary_zh_tw": "鷹嶺ルイ於 3D 卡拉 OK 場景開場，展示生誕祭公開的新衣裝細節與專屬手持麥克風，並在首曲試唱期間與工作人員及觀眾確認伴奏與人聲音量平衡。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 649,
+      "end_seconds": 845,
+      "title_zh_tw": "周邊商品介紹與個人演唱會名稱說明",
+      "summary_zh_tw": "確認音量沒問題後自嘲像在開卡拉 OK 酒店，順帶宣傳生誕祭限定周邊與新衣裝玩偶，並澄清個人演唱會標題〈REBELLION〉與《Code Geass》無關。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1063,
+      "end_seconds": 1254,
+      "title_zh_tw": "麥克風重量吐槽與回顧直播預告",
+      "summary_zh_tw": "笑稱新款 3D 麥克風道具單手握持相當沉重且無法放下，預告當晚 23 點將進行生誕祭回顧雜談，隨後挑選與新衣裝氛圍契合的曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1449,
+      "end_seconds": 1794,
+      "title_zh_tw": "服裝差分說明與迷你專輯預購宣傳",
+      "summary_zh_tw": "分享本次新衣裝還有白色版與裙裝等豐富差分，並宣傳迷你專輯《The Legendary》開放預購與個人演唱會選曲期待。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2004,
+      "end_seconds": 2199,
+      "title_zh_tw": "年度演出行程與健康關懷回應",
+      "summary_zh_tw": "唱完〈魔眼ウインク〉後回應觀眾對其繁忙行程的關心，說明 Fes、holoX 演唱會與年底個人演唱會皆是自己樂意接下的安排，會適時休息保持狀態。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2260,
+      "end_seconds": 2653,
+      "title_zh_tw": "〈エゴロック〉短版說明與厚底靴展示",
+      "summary_zh_tw": "說明〈エゴロック〉點成短版並順勢推薦頻道上的完整翻唱版，接著應觀眾要求展示約 7 公分厚底長靴與狼尾新髮型，聊起身高與腿長比例。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 2902,
+      "end_seconds": 3058,
+      "title_zh_tw": "歌唱換氣技巧分享與壓軸曲介紹",
+      "summary_zh_tw": "分享近期在聲樂課程學到的換氣與適時留白技巧，活動一下拿麥克風拿得發抖的手臂後，宣布以個人原創曲〈FIRST CRY〉作為壓軸。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 3255,
+      "end_seconds": 3414,
+      "title_zh_tw": "さくらみこ驚喜探班與結尾道別",
+      "summary_zh_tw": "壓軸曲結束後邀請剛剛在鏡頭外揮舞螢光棒的さくらみこ出聲互動並收下探班點心，兩人簡短寒暄後由さくらみこ一同喊出「おつるいるい」結束本次 3D 歌枠。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "bZt9pXwcs4c",
+      "title": "唱到一半有人在揮螢光棒!?突然跑來送禮物的MIKO桑【hololive中文│翻譯│精華│鷹嶺琉依│櫻巫女】【鷹嶺ルイ/さくらみこ/ホロライブ】",
+      "channel_name": "Chao 超櫻波",
+      "published_at": null,
+      "duration_seconds": 103,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w1-b010",
+  "source_generated_at": "2026-12-13T17:45:51Z"
+}

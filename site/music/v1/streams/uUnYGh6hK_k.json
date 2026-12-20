@@ -1,0 +1,318 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "uUnYGh6hK_k",
+  "channel_id": "UCjk2nKmHzgH5Xy-C5qYRd5A",
+  "channel_name": "Mizumiya Su",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【60万人耐久】縦型歌枠&雑談🧊！【水宮枢／ホロライブDEV_IS】",
+  "published_at": "2026-01-10T05:02:11Z",
+  "duration_seconds": 10234,
+  "category": "endurance_karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Mizumiya Su"
+  ],
+  "stream_summary_zh_tw": "本場為水宮枢以突破 60 萬訂閱為目標舉辦的縱向歌回兼雜談耐久直播，共演唱十五首曲目。開場在剛起床的狀態下調整歌單顯示並以ヨルシカ的『火星人』與 Vaundy 的『怪獣の花唄』揭開序幕，隨後接連獻唱『人間みたいね』、『シルブプレジデント』、『IRIS OUT』、『プロポーズ』、『浴槽とネオンテトラ』與『強風オールバック』，並在演唱星街すいせい的『ビビデバ』期間正式達成 60 萬訂閱里程碑。達成目標後繼續加碼演唱『UNDEAD』、『サマータイムレコード』、『ブタサンダー』、『ド屑』、『オトメロディー』與『ドライフラワー』。曲間穿插多段深度雜談，涵蓋近期女性粉絲比例提升、大學時期與出道準備期兼顧學業及舞蹈練習的辛苦歷程、首次使用外送平台、最愛的白蘿蔔泥與零食，以及小學時期在公園用 3DS 連線遊玩的懷舊回憶，最後長達一小時以上逐一唸名感謝 Super Chat 並圓滿下播。",
+  "track_count": 15,
+  "playable_track_count": 15,
+  "talk_chapter_count": 6,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_b77c0d80e1",
+      "start_seconds": 418,
+      "end_seconds": 635,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "火星人",
+      "title_canonical": "火星人",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_9d14188033",
+      "start_seconds": 670,
+      "end_seconds": 896,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "怪獣の花唄",
+      "title_canonical": "怪獣の花唄",
+      "original_artist": "Vaundy",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_385442364d",
+      "start_seconds": 1009,
+      "end_seconds": 1232,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "人間みたいね",
+      "title_canonical": "人間みたいね",
+      "original_artist": "キタニタツヤ",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_de031500d0",
+      "start_seconds": 1390,
+      "end_seconds": 1589,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シルブプレジデント",
+      "title_canonical": "シル・ヴ・プレジデント",
+      "original_artist": "P丸様。",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_6d80fe9722",
+      "start_seconds": 1675,
+      "end_seconds": 1816,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "IRIS OUT",
+      "title_canonical": "IRIS OUT",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_ba20674318",
+      "start_seconds": 1975,
+      "end_seconds": 2156,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "プロポーズ",
+      "title_canonical": "プロポーズ",
+      "original_artist": "なとり",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_9b256295df",
+      "start_seconds": 2335,
+      "end_seconds": 2586,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "浴槽とネオンテトラ",
+      "title_canonical": "浴槽とネオンテトラ",
+      "original_artist": "REISAI",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_718f90d394",
+      "start_seconds": 2871,
+      "end_seconds": 3007,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "強風オールバック",
+      "title_canonical": "強風オールバック",
+      "original_artist": "ゆこぴ feat. 歌愛ユキ",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_98f1806a29",
+      "start_seconds": 3040,
+      "end_seconds": 3204,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ビビデバ",
+      "title_canonical": "ビビデバ",
+      "original_artist": "星街すいせい",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": "演唱期間達成 60 萬訂閱里程碑",
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_bdc1cb6def",
+      "start_seconds": 3498,
+      "end_seconds": 3692,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "UNDEAD",
+      "title_canonical": "UNDEAD",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_7e6e5ca07b",
+      "start_seconds": 3985,
+      "end_seconds": 4232,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "サマータイムレコード",
+      "title_canonical": "サマータイムレコード",
+      "original_artist": "じん",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": "首次起音後重來，此為完整演唱段",
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_ad6fbee551",
+      "start_seconds": 4892,
+      "end_seconds": 5067,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ブタサンダー",
+      "title_canonical": "ブタサンダー",
+      "original_artist": "ゆこぴ feat. 歌愛ユキ",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": "清唱起音後重新播放伴奏完整演唱",
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_14b4655633",
+      "start_seconds": 5868,
+      "end_seconds": 6013,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ド屑",
+      "title_canonical": "ド屑",
+      "original_artist": "なきそ feat. 歌愛ユキ",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_ffc0b9fb59",
+      "start_seconds": 6271,
+      "end_seconds": 6517,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "オトメロディー",
+      "title_canonical": "オトメロディー",
+      "original_artist": "高橋美佳子",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": "多次嘗試伴奏切點後完整演唱",
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_25c6c49a8c",
+      "start_seconds": 6607,
+      "end_seconds": 6891,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ドライフラワー",
+      "title_canonical": "ドライフラワー",
+      "original_artist": "優里",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 417,
+      "title_zh_tw": "早安開場、設備畫面調整與低血壓起床談",
+      "summary_zh_tw": "水宮枢在週六上午十一點以剛起床狀態開播，笑稱其實一小時前就醒了只是因低血壓爬不起來，並發現嘴唇長了嘴破。一邊調整畫面與卡拉 OK 編號顯示，一邊準備展開 60 萬訂閱耐久歌回。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3205,
+      "end_seconds": 3497,
+      "title_zh_tw": "達成 60 萬訂閱感謝與女性觀眾比例上升",
+      "summary_zh_tw": "在『ビビデバ』演唱途中正式突破 60 萬訂閱，興奮感謝觀眾支持並開玩笑說身高長到 3 公尺 10 公分、目標是超越富士山。同時分享近期因為每日舞蹈 Shorts 讓新觀眾與女性粉絲比例從不到一成提升至約一成五。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 4233,
+      "end_seconds": 4891,
+      "title_zh_tw": "幼時秘密基地話題、偏遠大學與出道準備期辛勞回顧",
+      "summary_zh_tw": "唱完『サマータイムレコード』後聊起童年沒有秘密基地的都市生活，直到念大學才真正走進有水田的山區校園。接著回憶合格後曾嘗試一邊就讀需強制留校實作的專業科系、一邊兼顧舞蹈活動與深夜成員通話作業，每天五點起床通勤一小時半，最後因無法兩全而決定專心投入活動。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 5068,
+      "end_seconds": 5867,
+      "title_zh_tw": "冬日鍋物料理、首次外送體驗與白蘿蔔泥熱愛",
+      "summary_zh_tw": "分享近期幾乎天天吃鍋、用韓式辣醬配白瀧麵煮料理，以及好久沒吃水果總是優先買蔬菜與菇類的採買習慣。也聊到第一次使用外送平台點野菜拌菜與湯品時對即時定位感到新奇，並大談逛超市尋找新餅乾與在餐廳為了白蘿蔔泥加點的趣事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 6892,
+      "end_seconds": 7660,
+      "title_zh_tw": "周邊販售預告與小學 3DS 懷舊回憶雜談",
+      "summary_zh_tw": "唱完『ドライフラワー』後短暫離席，回來聊到不開暖氣、期待收到 holoFriends 玩偶與 2 月周邊預告，以及當天即將公開的懷舊 Vocaloid 舞蹈 Shorts。接著陷入小學時期的懷舊話題，細數當年帶著 3DS 去公園擦身通信、玩妖怪手錶與寶可夢 XY、玩臉部射擊與徽章裝飾等回憶。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 7661,
+      "end_seconds": 10233,
+      "title_zh_tw": "慶祝 60 萬訂閱長篇 Super Chat 讀謝與收尾",
+      "summary_zh_tw": "依約在下午一點過後開始逐一唸名感謝所有 Super Chat 與會員贈禮，回覆海外觀眾留言、線下活動期待、50 萬到 60 萬以來的成長感言與髮型偏好等提問，最後在滿滿祝福中承諾繼續以自己的步調邁向 65 萬訂閱並結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w1-b018",
+  "source_generated_at": "2026-12-13T19:06:11Z"
+}

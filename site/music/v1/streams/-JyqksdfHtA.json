@@ -1,0 +1,356 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "-JyqksdfHtA",
+  "channel_id": "UCP0BspO_AMEe3aQqqpo89Dg",
+  "channel_name": "Moona Hoshinova",
+  "group": "ID",
+  "member_status": "active",
+  "title": "【MoonUtau】Sing holo song maybe?【Archive】",
+  "published_at": "2023-03-09T17:11:10Z",
+  "duration_seconds": 5236,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Moona Hoshinova"
+  ],
+  "stream_summary_zh_tw": "本場為 Moona Hoshinova 的可留檔 hololive 原創曲限定歌回，全程獨唱 13 首橫跨 ID、JP 與 EN 支部的代表作。從自身原創曲『Ai no Chiisana Uta』與 hololive Indonesia 團體曲『id:entity voices』開場，陸續演繹『常夜リペイント』、『Caesura of Despair』、『Story Time』、『Palette』、『HI-15』、『Ahoy!! 我ら宝鐘海賊団☆』、『WAO!!』、『シャルイース』、『GHOST』及『いのち』，並以高難度曲目『ALiCE&u』作為壓軸，中段穿插伴奏音量微調、空耳玩笑與隔日遊戲直播預告。",
+  "track_count": 13,
+  "playable_track_count": 13,
+  "talk_chapter_count": 8,
+  "clip_count": 4,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_5e286b0635",
+      "start_seconds": 190,
+      "end_seconds": 483,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Ai no Chiisana Uta",
+      "title_canonical": "Ai no Chiisana Uta",
+      "original_artist": "Moona Hoshinova",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_f8d541bb75",
+      "start_seconds": 535,
+      "end_seconds": 776,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "id:entity voices",
+      "title_canonical": "id:entity voices",
+      "original_artist": "hololive Indonesia",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_235040794f",
+      "start_seconds": 824,
+      "end_seconds": 1067,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "常夜リペイント",
+      "title_canonical": "常夜リペイント",
+      "original_artist": "秘密結社holoX",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_f5d2aeb2cf",
+      "start_seconds": 1284,
+      "end_seconds": 1546,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Caesura of Despair",
+      "title_canonical": "Caesura of Despair",
+      "original_artist": "IRyS",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_98cb258f0b",
+      "start_seconds": 1739,
+      "end_seconds": 1951,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Story Time",
+      "title_canonical": "Story Time",
+      "original_artist": "Star Flower",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_0f813ae7f0",
+      "start_seconds": 2036,
+      "end_seconds": 2244,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Palette",
+      "title_canonical": "Palette",
+      "original_artist": "常闇トワ",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_fadc6f492e",
+      "start_seconds": 2482,
+      "end_seconds": 2701,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "HI-15",
+      "title_canonical": "HI-15",
+      "original_artist": "AREA15",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_e290d796dd",
+      "start_seconds": 2954,
+      "end_seconds": 3255,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Ahoy!! 我ら宝鐘海賊団☆",
+      "title_canonical": "Ahoy!! 我ら宝鐘海賊団☆",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_7d6bf9742c",
+      "start_seconds": 3300,
+      "end_seconds": 3551,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "WAO!!",
+      "title_canonical": "WAO!!",
+      "original_artist": "博衣こより",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_003fb8d7c3",
+      "start_seconds": 3625,
+      "end_seconds": 3888,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シャルイース",
+      "title_canonical": "シャルイース",
+      "original_artist": "アキ・ローゼンタール",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "R-BN7AhAxyE",
+          "title": "【アキロゼ】シャルイースのLIVE演出が凄すぎる3つの理由|“ Historic ROUTE 5 \"アキ・ローゼンタール 5周年LIVE感想【ホロライブ切り抜き】",
+          "channel_name": "【ホロライブ切り抜きch】🐧ペンギン",
+          "published_at": null,
+          "duration_seconds": 175,
+          "source_start_seconds": 3625,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_19eceb1ad4",
+      "start_seconds": 3997,
+      "end_seconds": 4263,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "GHOST",
+      "title_canonical": "GHOST",
+      "original_artist": "星街すいせい",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_0bcca684ac",
+      "start_seconds": 4339,
+      "end_seconds": 4583,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "いのち",
+      "title_canonical": "いのち",
+      "original_artist": "AZKi",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_4587c9ea55",
+      "start_seconds": 4719,
+      "end_seconds": 4988,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ALiCE&u",
+      "title_canonical": "ALiCE&u",
+      "original_artist": "Ayunda Risu",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 94,
+      "end_seconds": 189,
+      "title_zh_tw": "開場問候與 hololive 歌曲留檔歌回說明",
+      "summary_zh_tw": "Moona 向觀眾打招呼並表示應大家要求舉辦可留檔歌回，因此僅演唱 hololive 原創曲；應觀眾請求切換成短髮造型後，決定先從自己的原創曲開唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1075,
+      "end_seconds": 1283,
+      "title_zh_tw": "音量調整與『Caesura of Despair』試唱重來",
+      "summary_zh_tw": "唱完『常夜リペイント』後回應觀眾點播 IRyS 的歌曲，坦言目前只熟『Caesura of Despair』，因伴奏過大且節奏難掌握而在試唱一小段後反覆微調音量，再重新完整開唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1547,
+      "end_seconds": 1738,
+      "title_zh_tw": "中場喘口氣、喊熱與選曲閒聊",
+      "summary_zh_tw": "全力唱完『Caesura of Despair』後直呼很熱並稍作休息喝水，隨後挑選下一首曲目，決定挑戰『Story Time』。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2245,
+      "end_seconds": 2481,
+      "title_zh_tw": "曲目搜尋與『HI-15』音量測試",
+      "summary_zh_tw": "唱完『Palette』後翻找下一首伴奏，找到 AREA15 的『HI-15』後反覆測試伴奏與人聲音量平衡，確認無誤後重新起唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2702,
+      "end_seconds": 2953,
+      "title_zh_tw": "中場休息、喝水與『Ahoy!!』伴奏確認",
+      "summary_zh_tw": "唱完『HI-15』後表示需要短暫休息喝水，回應觀眾點歌確認自己有『Ahoy!! 我ら宝鐘海賊団☆』的伴奏，調整音量後再開唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 3889,
+      "end_seconds": 3996,
+      "title_zh_tw": "『シャルイース』空耳趣談與歌單閒聊",
+      "summary_zh_tw": "唱完『シャルイース』後笑著玩起尾音空耳成印尼語「alpukat（酪梨）」的梗，提到還有不少 hololive 好歌尚未申請伴奏，並和聊天室開玩笑算起今天唱了幾首歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 4584,
+      "end_seconds": 4718,
+      "title_zh_tw": "壓軸曲預告與『ALiCE&u』重啟準備",
+      "summary_zh_tw": "唱完『いのち』後好奇詢問聊天室的迷因，接著宣布以公認最高難度的 hololive 歌曲『ALiCE&u』作為壓軸曲，試唱一小段忘詞後笑著重新調整狀態開唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 4989,
+      "end_seconds": 5165,
+      "title_zh_tw": "壓軸曲後感想、隔日直播預告與道別",
+      "summary_zh_tw": "唱完『ALiCE&u』後笑稱抓錯調但之後再修正，分享喉嚨狀態意外不錯、等申請更多伴奏會再辦歌回，最後預告隔日下午 1:30 遊玩『StarCraft』並向觀眾道別。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "cTLU4pvaY6k",
+      "title": "【Moona Hoshinova】《Story Time》MAD  Moona獨唱版  特效畫面  中日歌詞 (HololiveAlternative/GuraShark'd/PerisaiJitu)",
+      "channel_name": "【兔月露璐的秘密音樂盒】",
+      "published_at": null,
+      "duration_seconds": 212,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "du2vlM9fKng",
+      "title": "アキロゼのオリ曲をムーナが歌ってみた【ホロライブID】",
+      "channel_name": "ホロライブ切り抜き【満月印】",
+      "published_at": null,
+      "duration_seconds": 263,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "s-q1KIOzAw8",
+      "title": "【Moona Hoshinova】《Story Time》MAD  Moona獨唱版  特效畫面  中日歌詞 (Hololive Alternative)",
+      "channel_name": "【兔月露璐的秘密音樂盒】",
+      "published_at": null,
+      "duration_seconds": 213,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "pilot-stress-20",
+  "source_generated_at": "2026-12-13T14:44:00Z"
+}

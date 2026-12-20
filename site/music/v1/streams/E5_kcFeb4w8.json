@@ -1,0 +1,206 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "E5_kcFeb4w8",
+  "channel_id": "UCWQtYtq9EOB4-I5P-3fh8lA",
+  "channel_name": "Otonose Kanade",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【歌枠 / Singing】収録用マイクで歌います【音乃瀬奏】#hololiveDEV_IS #ReGLOSS",
+  "published_at": "2023-11-08T12:13:19Z",
+  "duration_seconds": 4082,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Otonose Kanade"
+  ],
+  "stream_summary_zh_tw": "本場為音乃瀬奏使用新購入的錄音用電容式麥克風進行的歌回。前半段配合縮圖的星空主題選唱〈天体観測〉、〈星座になれたら〉、〈夜に駆ける〉、〈orion〉與〈ステラ〉，後半段接連演唱〈ノーチラス〉、〈夜明けと蛍〉、〈なんでもないや〉與〈Stay Alive〉，最後以 ReGLOSS 原創曲〈瞬間ハートビート〉作結。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_bf8a36a912",
+      "start_seconds": 277,
+      "end_seconds": 510,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "天体観測",
+      "title_canonical": "天体観測",
+      "original_artist": "BUMP OF CHICKEN",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_a2370fa298",
+      "start_seconds": 674,
+      "end_seconds": 910,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "星座になれたら",
+      "title_canonical": "星座になれたら",
+      "original_artist": "結束バンド",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_5a2c63ecbb",
+      "start_seconds": 1060,
+      "end_seconds": 1322,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夜に駆ける",
+      "title_canonical": "夜に駆ける",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_fb2acccbb3",
+      "start_seconds": 1458,
+      "end_seconds": 1738,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "orion",
+      "title_canonical": "orion",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_6726284316",
+      "start_seconds": 1830,
+      "end_seconds": 1965,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ステラ",
+      "title_canonical": "ステラ",
+      "original_artist": "じん feat. 初音ミク (Leo/need)",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": "短版 (Short version)；30:20 開頭微調後於 30:30 重新演唱",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_d36f3592a0",
+      "start_seconds": 2154,
+      "end_seconds": 2402,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ノーチラス",
+      "title_canonical": "ノーチラス",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_ac21b1032c",
+      "start_seconds": 2566,
+      "end_seconds": 2842,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夜明けと蛍",
+      "title_canonical": "夜明けと蛍",
+      "original_artist": "n-buna",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_fa117a487d",
+      "start_seconds": 2985,
+      "end_seconds": 3322,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "なんでもないや",
+      "title_canonical": "なんでもないや",
+      "original_artist": "RADWIMPS",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_d4ff5df9c7",
+      "start_seconds": 3401,
+      "end_seconds": 3655,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Stay Alive",
+      "title_canonical": "Stay Alive",
+      "original_artist": "エミリア (CV. 高橋李依)",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_c34d85feb4",
+      "start_seconds": 3718,
+      "end_seconds": 3915,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "瞬間ハートビート",
+      "title_canonical": "瞬間ハートビート",
+      "original_artist": "ReGLOSS",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 270,
+      "title_zh_tw": "開場問候與新錄音用麥克風介紹",
+      "summary_zh_tw": "向觀眾打招呼，介紹本次特別拿出高價錄音用電容式麥克風進行歌回直播的緣由。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3918,
+      "end_seconds": 4082,
+      "title_zh_tw": "翻唱與節目宣傳及散場道別",
+      "summary_zh_tw": "宣傳每週三深夜定期歌回、翻唱曲〈名前のない怪物〉、ReGLOSS 團體曲目與隔天和火威青的廣播節目，最後感謝 Super Chat 並道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b009",
+  "source_generated_at": "2026-12-14T06:40:00Z"
+}

@@ -1,0 +1,348 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "niDdMPIri8c",
+  "channel_id": "UCa9Y57gfeY0Zro_noHRVrnw",
+  "channel_name": "Himemori Luna",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【 歌枠 】ゲリラで歌うのら～！！！🎶【#姫森ルーナ/ホロライブ】",
+  "published_at": "2022-04-26T17:25:34Z",
+  "duration_seconds": 7003,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "description",
+  "participants": [
+    "Himemori Luna"
+  ],
+  "stream_summary_zh_tw": "姬森璐娜的突襲歌回直播，從開場閒聊後接連演唱瑛人、生物股長、mihimaru GT、ピノキオピー、宇多田光與經典動畫歌曲等 9 首曲目，後半段則是長達約 26 分鐘的 SuperChat 讀留言與互動時段。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 2,
+  "clip_count": 12,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_a4876d4897",
+      "start_seconds": 1113,
+      "end_seconds": 1365,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "香水 / 瑛人",
+      "title_canonical": "香水",
+      "original_artist": "瑛人",
+      "singers": [
+        "Himemori Luna"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_b6f6dbf16e",
+      "start_seconds": 1556,
+      "end_seconds": 1761,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "じょいふる / いきものがかり",
+      "title_canonical": "じょいふる",
+      "original_artist": "いきものがかり",
+      "singers": [
+        "Himemori Luna"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_78ac3a827f",
+      "start_seconds": 1845,
+      "end_seconds": 2115,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "気分上々↑↑ / mihimaru GT",
+      "title_canonical": "気分上々↑↑",
+      "original_artist": "mihimaru GT",
+      "singers": [
+        "Himemori Luna"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "UdjMmGkGUGI",
+          "title": "【姬森璐娜】娜諾RAP~大家High起來~\"気分上々↑↑\"~♪(雙字幕)~(・o・🍬)【Hololive/ホロライブ/姫森ルーナ】 | 歌曲翻譯剪輯",
+          "channel_name": "R.P.S. Channel",
+          "published_at": null,
+          "duration_seconds": 253,
+          "source_start_seconds": 1845,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_5e0da97141",
+      "start_seconds": 2324,
+      "end_seconds": 2628,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "神っぽいな / ピノキオピー",
+      "title_canonical": "神っぽいな",
+      "original_artist": "ピノキオピー",
+      "singers": [
+        "Himemori Luna"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_2c4da3a778",
+      "start_seconds": 3025,
+      "end_seconds": 3153,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Don't say \"lazy\" / 桜高軽音部",
+      "title_canonical": "Don't say \"lazy\"",
+      "original_artist": "桜高軽音部",
+      "singers": [
+        "Himemori Luna"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_227c96b430",
+      "start_seconds": 3643,
+      "end_seconds": 3739,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ロマンティックあげるよ / 橋本潮",
+      "title_canonical": "ロマンティックあげるよ",
+      "original_artist": "橋本潮",
+      "singers": [
+        "Himemori Luna"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_64a5c3ba16",
+      "start_seconds": 3986,
+      "end_seconds": 4255,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Automatic / 宇多田ヒカル",
+      "title_canonical": "Automatic",
+      "original_artist": "宇多田ヒカル",
+      "singers": [
+        "Himemori Luna"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_8e4fcdc01e",
+      "start_seconds": 4632,
+      "end_seconds": 4719,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "吉原ラメント / 亜沙",
+      "title_canonical": "吉原ラメント",
+      "original_artist": "亜沙",
+      "singers": [
+        "Himemori Luna"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_e20bc83c87",
+      "start_seconds": 5071,
+      "end_seconds": 5246,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "デリケートに好きして / 太田貴子",
+      "title_canonical": "デリケートに好きして",
+      "original_artist": "太田貴子",
+      "singers": [
+        "Himemori Luna"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 165,
+      "end_seconds": 1110,
+      "title_zh_tw": "開場問候與突襲歌回雜談",
+      "summary_zh_tw": "說明臨時開歌回的契機並與觀眾閒聊暖身。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 5408,
+      "end_seconds": 7002,
+      "title_zh_tw": "SuperChat 讀留言與收尾互動",
+      "summary_zh_tw": "演唱結束後唸讀觀眾的 SuperChat 並聊天感謝支持。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "3DCQGhGrY6Y",
+      "title": "スバルちゃんの一言がきっかけで、なぜか違う疑惑をかけられるルーナ姫【姫森ルーナ/ホロライブ切り抜き】",
+      "channel_name": "【毎日ルーナ姫切り抜き】うまいささみ",
+      "published_at": null,
+      "duration_seconds": 200,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "7vfiXRoD2A8",
+      "title": "Luna tan's life changing words",
+      "channel_name": "Cain chin",
+      "published_at": null,
+      "duration_seconds": 4,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "HLE14BrAKU4",
+      "title": "#Shorts【姬森璐娜】嗶叭叭叭啦碰~I'm Catman~^ↀᴥↀ^【Hololive/ホロライブ/姫森ルーナ】 | 渣翻譯Vtuber",
+      "channel_name": "R.P.S. Channel",
+      "published_at": null,
+      "duration_seconds": 24,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "_WLFzvxMzfE",
+      "title": "ルーナ姫の歌枠でしか聞けない!?セクシーボイス【姫森ルーナ/ホロライブ切り抜き】",
+      "channel_name": "ホロライブ切り抜き あ～るす",
+      "published_at": null,
+      "duration_seconds": 109,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "aUqsiLpixi4",
+      "title": "I'm Scatman!",
+      "channel_name": "Cain chin",
+      "published_at": null,
+      "duration_seconds": 81,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "gRgKTIeYi9k",
+      "title": "お腹ぷにぷにと言われてルーナイトとバトル姫様w【ホロライブ切り抜き/姫森ルーナ】",
+      "channel_name": "ホロの休憩部屋",
+      "published_at": null,
+      "duration_seconds": 121,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "hiUCTfCGpw8",
+      "title": "一気見するほどハマっている海外ドラマを語るルーナ姫【姫森ルーナ/ホロライブ切り抜き/UPLOAD】",
+      "channel_name": "【毎日ルーナ姫切り抜き】うまいささみ",
+      "published_at": null,
+      "duration_seconds": 130,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "infH5mYg90c",
+      "title": "Luna shows us her pretty cheeks very closely [Hololive/Eng sub]",
+      "channel_name": "Sushi Clips",
+      "published_at": null,
+      "duration_seconds": 34,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "kawaTORFUv0",
+      "title": "【姫森ルーナ/姬森璐娜】參加鴨王爭霸戰的感想,原來全程都在認真思考!?",
+      "channel_name": "超譯騎士烤魚丸",
+      "published_at": null,
+      "duration_seconds": 139,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "pTrWadfCcIU",
+      "title": "この4人のノリなら苦手なアモアスもやれそうだが、ししろんには勝てない納得の理由を話すルーナ姫【姫森ルーナ/ホロライブ切り抜き】",
+      "channel_name": "【毎日ルーナ姫切り抜き】うまいささみ",
+      "published_at": null,
+      "duration_seconds": 122,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "t_UHk_pYW8I",
+      "title": "スバル王の裏話やその時の心境を話すルーナ姫【姫森ルーナ/ホロライブ切り抜き】",
+      "channel_name": "【毎日ルーナ姫切り抜き】うまいささみ",
+      "published_at": null,
+      "duration_seconds": 148,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b049",
+  "source_generated_at": "2026-12-14T09:40:00Z"
+}

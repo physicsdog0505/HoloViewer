@@ -1,0 +1,417 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "HEeUk-nfBoU",
+  "channel_id": "UCAWSyEs_Io8MtpY3m-zqILA",
+  "channel_name": "Momosuzu Nene",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【 歌枠 】ねねちー春のアップデートお披露目でさらにかわいく…♡【 桃鈴ねね / ホロライブ 】",
+  "published_at": "2022-03-31T12:12:44Z",
+  "duration_seconds": 10125,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Momosuzu Nene"
+  ],
+  "stream_summary_zh_tw": "桃鈴音音（桃鈴ねね）的春季造型更新揭曉與歌回直播，開場展示了全新春季髮型與袴裝外觀，隨後配合畢業季氛圍演唱〈旅立ちの日に〉、〈翼をください〉、〈天使にふれたよ!〉、〈3月9日〉等 8 首溫暖青春的歌曲，後半段則暢聊舞蹈課程、天氣與紅牛並進行長時間的 Super Chat 感謝。",
+  "track_count": 8,
+  "playable_track_count": 8,
+  "talk_chapter_count": 3,
+  "clip_count": 18,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_69795bb98e",
+      "start_seconds": 1198,
+      "end_seconds": 1467,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "旅立ちの日に",
+      "title_canonical": "旅立ちの日に",
+      "original_artist": "坂本浩美・小嶋登",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_0cca048893",
+      "start_seconds": 1614,
+      "end_seconds": 1807,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "翼をください",
+      "title_canonical": "翼をください",
+      "original_artist": "赤い鳥",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_8624e9b17b",
+      "start_seconds": 1910,
+      "end_seconds": 2176,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "天使にふれたよ!",
+      "title_canonical": "天使にふれたよ!",
+      "original_artist": "放課後ティータイム",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_998b376a92",
+      "start_seconds": 2370,
+      "end_seconds": 2604,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "愛唄",
+      "title_canonical": "愛唄",
+      "original_artist": "GReeeeN",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_adede3d995",
+      "start_seconds": 2664,
+      "end_seconds": 2895,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "青い春",
+      "title_canonical": "青い春",
+      "original_artist": "back number",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_ab32d8a0fb",
+      "start_seconds": 2969,
+      "end_seconds": 3225,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "3月9日",
+      "title_canonical": "3月9日",
+      "original_artist": "レミオロメン",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_25c6c49a8c",
+      "start_seconds": 3305,
+      "end_seconds": 3576,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ドライフラワー",
+      "title_canonical": "ドライフラワー",
+      "original_artist": "優里",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_a19081a0d1",
+      "start_seconds": 3698,
+      "end_seconds": 3935,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "恋色に咲け",
+      "title_canonical": "恋色に咲け",
+      "original_artist": "CHiCO with HoneyWorks",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 230,
+      "end_seconds": 1198,
+      "title_zh_tw": "春季新髮型與袴裝更新公開",
+      "summary_zh_tw": "展示春季更新後的可愛髮型與袴裝造型並與觀眾互動。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 2176,
+      "end_seconds": 2370,
+      "title_zh_tw": "福音戰士話題閒聊",
+      "summary_zh_tw": "在歌回中段聊聊《新世紀福音戰士》相關話題。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 3935,
+      "end_seconds": 10125,
+      "title_zh_tw": "近況雜談與 Super Chat 感謝",
+      "summary_zh_tw": "分享舞蹈課、紅牛、天氣等日常近況，並進行長時間的 Super Chat 感謝環節。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "BLM7l2_PoCA",
+      "title": "【桃鈴ねね】お披露目で脱いで脇ハミぺぇを見せつけるねねち【ホロライブ/切り抜き/Vtuber】",
+      "channel_name": "ホロライブ切り抜き・憩いのひととき",
+      "published_at": null,
+      "duration_seconds": 113,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "CSuTvB89Xfk",
+      "title": "모모스즈 네네 와키파이 신의상 (홀로라이브 / 모모스즈 네네)",
+      "channel_name": "로딩",
+      "published_at": null,
+      "duration_seconds": 235,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Dk3sUGIbX-g",
+      "title": "貧乏ゆすりの癖のおかげ(?)でオーディションを突破したねねち【桃鈴ねね/ホロライブ/切り抜き】",
+      "channel_name": "ホロライブを切り抜くネコ / モネ",
+      "published_at": null,
+      "duration_seconds": 182,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ERsZ94B6KS4",
+      "title": "想和nene我有相同的味道的話,請務必用這款化妝水!【桃鈴ねね】【Vtuber遜炮中翻】",
+      "channel_name": "NENE社長の遜炮事務所Δ_所長",
+      "published_at": null,
+      "duration_seconds": 259,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "FhEqyVdjx7Y",
+      "title": "歐派差一點露出來的Nene【桃鈴ねね 桃鈴音音】【Hololive/ホロライブ】",
+      "channel_name": "克巴の翻譯 - 烤肉屋",
+      "published_at": null,
+      "duration_seconds": 63,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "G058ZysVyYU",
+      "title": "わきぺえ解禁でえちちコンロの火力が最大になる桃鈴ねね【ホロライブ/切り抜き】",
+      "channel_name": "VTuber速報",
+      "published_at": null,
+      "duration_seconds": 90,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "HCLkpMg_zdU",
+      "title": "【3/31】ホロライブの昨日の見所まとめてみました【大神ミオ・ラプラス・星街すいせい・桃鈴ねね・兎田ぺこら・さくらみこ・常闇トワ・百鬼あやめ・夏色まつり・ロボ子・紫咲シオン/ホロライブ切り抜き】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 1137,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "MiqSSTXpuqI",
+      "title": "ロリ顔を披露するねねちが可愛い【桃鈴ねね/ホロライブ/切り抜き】",
+      "channel_name": "ホロライブを切り抜くネコ / モネ",
+      "published_at": null,
+      "duration_seconds": 89,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Nc2iDvaF8GY",
+      "title": "Nene demands that the listeners comfort her with all their might.",
+      "channel_name": "Hololive in English and Japanese",
+      "published_at": null,
+      "duration_seconds": 110,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Smij4yaiHu4",
+      "title": "「炙りカルビ」が全然言えないねねちがただただ可愛いだけの動画【桃鈴ねね ホロライブ 切り抜き動画】",
+      "channel_name": "ねっ子の切り抜きチャンネル(仮)",
+      "published_at": null,
+      "duration_seconds": 67,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Sn5KGLuQYu0",
+      "title": "네네가 뽀뽀해주는 영상",
+      "channel_name": "슈퍼네네치",
+      "published_at": null,
+      "duration_seconds": 69,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "TCwbcKlTvU0",
+      "title": "한국 리스너에게 만렙 아기를 보여주는 아기 네네 【홀로라이브/모모스즈 네네】",
+      "channel_name": "센쵸",
+      "published_at": null,
+      "duration_seconds": 41,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "WJwMdVxcrR0",
+      "title": "「炙りカルビ」が言えないけど自信満々なねねち【桃鈴ねね/ホロライブ/切り抜き】",
+      "channel_name": "ホロライブを切り抜くネコ / モネ",
+      "published_at": null,
+      "duration_seconds": 54,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "XY6jFuREOQQ",
+      "title": "社長某個壞習慣被發現了!但真的很難改掉,希望大家別介意...【桃鈴ねね】【Vtuber遜炮中翻】",
+      "channel_name": "NENE社長の遜炮事務所Δ_所長",
+      "published_at": null,
+      "duration_seconds": 175,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "aezJFuOa3RI",
+      "title": "Nene's New Year's Outfit: Graduation Version【ENG SUB】",
+      "channel_name": "Hax Translations",
+      "published_at": null,
+      "duration_seconds": 221,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "o58e-FAjveA",
+      "title": "Nene reveals her new outfit that makes her viewers staring her armpits [Hololive/Eng sub]",
+      "channel_name": "Sushi Clips",
+      "published_at": null,
+      "duration_seconds": 50,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "tSu6FvXWtv0",
+      "title": "對法環感興趣的NENE,遲遲未開始遊玩的原因是因為怕大家...?【桃鈴ねね】【Vtuber遜炮中翻】",
+      "channel_name": "NENE社長の遜炮事務所Δ_所長",
+      "published_at": null,
+      "duration_seconds": 221,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "xXsNMTRyAjQ",
+      "title": "【ホロメンとあの頃に戻れる】懐メロシリーズ・Part6〈06年・07年〉",
+      "channel_name": "ホロライブゲーマーズ【切り抜き】",
+      "published_at": null,
+      "duration_seconds": 10515,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b051",
+  "source_generated_at": "2026-12-14T09:35:00Z"
+}

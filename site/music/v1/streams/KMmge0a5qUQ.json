@@ -1,0 +1,363 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "KMmge0a5qUQ",
+  "channel_id": "UCa9Y57gfeY0Zro_noHRVrnw",
+  "channel_name": "Himemori Luna",
+  "group": "JP",
+  "member_status": "active",
+  "title": "定期歌枠「B'z」歌っちゃいますかなのら～！！！🎶 KARAOKE【姫森ルーナ/ホロライブ】",
+  "published_at": "2025-01-22T14:32:29Z",
+  "duration_seconds": 8569,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Himemori Luna"
+  ],
+  "stream_summary_zh_tw": "本場為姬森璐娜（Himemori Luna）睽違三個月舉辦的定期 B'z 主題卡拉OK歌回，現場與觀眾即時挑選曲目，共演唱《ZERO》、《LOVE PHANTOM》、《BLOWIN'》、《ALONE》等 14 首經典作品。串流中璐娜除了分享剛睡醒與重訓痠痛的近況，也對「Coupling 曲」與黑膠 A/B 面概念產生趣味討論，最後在超級留言感謝與未來西洋歌曲歌回預告中圓滿結束。",
+  "track_count": 14,
+  "playable_track_count": 14,
+  "talk_chapter_count": 7,
+  "clip_count": 4,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_de08601e3f",
+      "start_seconds": 759,
+      "end_seconds": 1061,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ZERO",
+      "title_canonical": "ZERO",
+      "original_artist": "B'z",
+      "singers": [
+        "Himemori Luna"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_6bc94f4e93",
+      "start_seconds": 1324,
+      "end_seconds": 1610,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "TIME",
+      "title_canonical": "TIME",
+      "original_artist": "B'z",
+      "singers": [
+        "Himemori Luna"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_3bf6ae04cb",
+      "start_seconds": 1697,
+      "end_seconds": 1970,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Easy Come, Easy Go!",
+      "title_canonical": "Easy Come, Easy Go!",
+      "original_artist": "B'z",
+      "singers": [
+        "Himemori Luna"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_262ee99ea8",
+      "start_seconds": 2063,
+      "end_seconds": 2295,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "今夜月の見える丘に",
+      "title_canonical": "今夜月の見える丘に",
+      "original_artist": "B'z",
+      "singers": [
+        "Himemori Luna"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_68806cae28",
+      "start_seconds": 2392,
+      "end_seconds": 2644,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "イチブトゼンブ",
+      "title_canonical": "イチブトゼンブ",
+      "original_artist": "B'z",
+      "singers": [
+        "Himemori Luna"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_37ca0af82a",
+      "start_seconds": 2817,
+      "end_seconds": 3184,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "愛しい人よGood Night…",
+      "title_canonical": "愛しい人よGood Night...",
+      "original_artist": "B'z",
+      "singers": [
+        "Himemori Luna"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_2906c69e8b",
+      "start_seconds": 3344,
+      "end_seconds": 3621,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "LOVE PHANTOM",
+      "title_canonical": "LOVE PHANTOM",
+      "original_artist": "B'z",
+      "singers": [
+        "Himemori Luna"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_b53f278a69",
+      "start_seconds": 3898,
+      "end_seconds": 4131,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "恋心",
+      "title_canonical": "恋心(KOI-GOKORO)",
+      "original_artist": "B'z",
+      "singers": [
+        "Himemori Luna"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_c9420a7f3c",
+      "start_seconds": 4328,
+      "end_seconds": 4540,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ねがい",
+      "title_canonical": "ねがい",
+      "original_artist": "B'z",
+      "singers": [
+        "Himemori Luna"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_bcc08d8261",
+      "start_seconds": 4822,
+      "end_seconds": 5082,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "MOTEL",
+      "title_canonical": "MOTEL",
+      "original_artist": "B'z",
+      "singers": [
+        "Himemori Luna"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_58dbc4ee21",
+      "start_seconds": 5227,
+      "end_seconds": 5503,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "もう一度キスしたかった",
+      "title_canonical": "もう一度キスしたかった",
+      "original_artist": "B'z",
+      "singers": [
+        "Himemori Luna"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_4e2605bb85",
+      "start_seconds": 6047,
+      "end_seconds": 6293,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "太陽のKomachi Angel",
+      "title_canonical": "太陽のKomachi Angel",
+      "original_artist": "B'z",
+      "singers": [
+        "Himemori Luna"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_2c4cb81895",
+      "start_seconds": 6617,
+      "end_seconds": 6851,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "BLOWIN",
+      "title_canonical": "BLOWIN'",
+      "original_artist": "B'z",
+      "singers": [
+        "Himemori Luna"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_1f89e9239a",
+      "start_seconds": 7143,
+      "end_seconds": 7501,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ALONE",
+      "title_canonical": "ALONE",
+      "original_artist": "B'z",
+      "singers": [
+        "Himemori Luna"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 759,
+      "title_zh_tw": "開場待機、重訓痠痛閒聊與歌單挑選",
+      "summary_zh_tw": "待機畫面結束後登場，調整音訊設定並笑稱剛睡醒 20 分鐘且因前一天重訓而全身痠痛；接著說明本場為睽違三個月的定期 B'z 歌回，介紹新練曲目並與觀眾一同決定開場歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1611,
+      "end_seconds": 1697,
+      "title_zh_tw": "曲目感想與輕快選曲討論",
+      "summary_zh_tw": "談論《TIME》帶來的懷舊傷感氛圍，並請觀眾協助從歌單中挑選較為輕快明亮的曲目接續演唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 2645,
+      "end_seconds": 2817,
+      "title_zh_tw": "核對過往歌單與新曲確認",
+      "summary_zh_tw": "確認上一次 B'z 歌回的曲目紀錄，與觀眾核對是否有遺漏並決定接著挑戰未唱過的抒情曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 3622,
+      "end_seconds": 3898,
+      "title_zh_tw": "英文歌詞趣談與伴奏遺憾",
+      "summary_zh_tw": "分享演唱《LOVE PHANTOM》時英文歌詞常唸成貓叫聲的趣事，並提到想唱《BAD COMMUNICATION》卻缺少伴奏音源。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 5504,
+      "end_seconds": 6047,
+      "title_zh_tw": "專輯曲與單曲 B 面概念大哉問",
+      "summary_zh_tw": "討論專輯收錄曲與單曲「Coupling 曲」的差別，對黑膠唱片 A/B 面的概念感到新奇並與觀眾展開逗趣互動。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 6852,
+      "end_seconds": 7143,
+      "title_zh_tw": "西洋歌曲歌回預告與選曲煩惱",
+      "summary_zh_tw": "表示在大家面前唱英文歌有點害羞，同時預告近期計畫舉辦不留存檔的西洋歌曲歌回，正積極研究伴奏與歌單。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 7502,
+      "end_seconds": 8568,
+      "title_zh_tw": "超級留言感謝與後續歌回規劃",
+      "summary_zh_tw": "預告下次定期 B'z 歌回將於四月舉辦，隨後逐一唸出觀眾的超級留言表達感謝，並與大家討論西洋歌曲歌回的推薦曲目後道別。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "148xcftd1wk",
+      "title": "전긍정에 익숙하지 않은 응나땅이 너무 귀여워",
+      "channel_name": "GaHwaYang🍬(ガワヤン)",
+      "published_at": null,
+      "duration_seconds": 157,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "2HaHPE8FbaI",
+      "title": "Luna's Embarrassing Moment [Hololive Animation / Eng Sub]",
+      "channel_name": "KumaiYuki EN",
+      "published_at": null,
+      "duration_seconds": 115,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "os-c-jNJlWk",
+      "title": "ルーナ姫の歌枠でメロメロなルーナイトすぎるエリザベスと褒められて照れちゃうルーナ姫【姫森ルーナ/エリザベス・ローズ・ブラッドフレイム/ホロライブ切り抜き】",
+      "channel_name": "ホロライブ切り抜き あ～るす",
+      "published_at": null,
+      "duration_seconds": 408,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "zkMuEwFCdDY",
+      "title": "Hololive Animation Clip Compilation #1 [KumaiYuki / English Subs]",
+      "channel_name": "KumaiYuki EN",
+      "published_at": null,
+      "duration_seconds": 4569,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w2-b030",
+  "source_generated_at": "2026-12-14T04:48:00Z"
+}

@@ -1,0 +1,233 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "ywvR52V7HiI",
+  "channel_id": "UCK9V2B22uJYu3N7eR_BT9QA",
+  "channel_name": "Omaru Polka",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【#尾丸ポルカ生誕祭】ポルカプロデュース!最強アイドルグループ3DLIVE!",
+  "published_at": "2022-01-30T13:06:08Z",
+  "duration_seconds": 3762,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "尾丸ポルカ",
+    "DJ Polka)",
+    "Polka)"
+  ],
+  "stream_summary_zh_tw": "尾丸波爾卡生誕祭 3D 紀念 LIVE「波爾卡製作！最強偶像團體 3DLIVE！」，邀請湊阿庫婭、櫻巫女、不知火芙蕾雅、角卷綿芽與常闇永遠五位成員共同演出，共計 11 首曲目，尾聲公布 2022 生日紀念周邊。",
+  "track_count": 11,
+  "playable_track_count": 11,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_ec1d7d1a4c",
+      "start_seconds": 465,
+      "end_seconds": 706,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "フランシュシュ - 徒花ネクロマンシー",
+      "title_canonical": "徒花ネクロマンシー",
+      "original_artist": "フランシュシュ",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_318dbf43d6",
+      "start_seconds": 745,
+      "end_seconds": 988,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "寿美菜子 - pretty fever",
+      "title_canonical": "pretty fever",
+      "original_artist": "寿美菜子",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_4d2d93be27",
+      "start_seconds": 1000,
+      "end_seconds": 1306,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "堀江由衣 - インモラリスト",
+      "title_canonical": "インモラリスト",
+      "original_artist": "堀江由衣",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_aed0a9284c",
+      "start_seconds": 1345,
+      "end_seconds": 1570,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Eve - お気に召すまま",
+      "title_canonical": "お気に召すまま",
+      "original_artist": "Eve",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_94274850c9",
+      "start_seconds": 1600,
+      "end_seconds": 1785,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "nano.RIPE - リアルワールド",
+      "title_canonical": "リアルワールド",
+      "original_artist": "nano.RIPE",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_33af92921a",
+      "start_seconds": 1800,
+      "end_seconds": 2038,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "田村ゆかり - You & Me",
+      "title_canonical": "You & Me",
+      "original_artist": "田村ゆかり",
+      "singers": [
+        "尾丸ポルカ",
+        "DJ Polka)"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_b5bcf78150",
+      "start_seconds": 2040,
+      "end_seconds": 2305,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "m.o.v.e - Gamble Rumble",
+      "title_canonical": "Gamble Rumble",
+      "original_artist": "m.o.v.e",
+      "singers": [
+        "尾丸ポルカ",
+        "DJ Polka)"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_34ec38cb51",
+      "start_seconds": 2335,
+      "end_seconds": 2545,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "TRF - EZ DO DANCE",
+      "title_canonical": "EZ DO DANCE",
+      "original_artist": "TRF",
+      "singers": [
+        "尾丸ポルカ",
+        "DJ Polka)"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_ead3c1adae",
+      "start_seconds": 2594,
+      "end_seconds": 2786,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ナナホシ管弦楽団 - おねがいダーリン",
+      "title_canonical": "おねがいダーリン",
+      "original_artist": "ナナホシ管弦楽団",
+      "singers": [
+        "尾丸ポルカ",
+        "Polka)"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_3caa8805f5",
+      "start_seconds": 2790,
+      "end_seconds": 3035,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "歌組雪月花 - 回レ！雪月花",
+      "title_canonical": "回レ！雪月花",
+      "original_artist": "歌組雪月花",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_c4129d52c3",
+      "start_seconds": 3070,
+      "end_seconds": 3305,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "尾丸ポルカ - HOLOGRAM CIRCUS",
+      "title_canonical": "HOLOGRAM CIRCUS",
+      "original_artist": "尾丸ポルカ",
+      "singers": [
+        "Omaru Polka",
+        "Minato Aqua",
+        "Sakura Miko",
+        "Shiranui Flare",
+        "Tsunomaki Watame",
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 330,
+      "end_seconds": 464,
+      "title_zh_tw": "LIVE 開場廣播與企劃說明",
+      "summary_zh_tw": "介紹偶像決勝戰舞台設定與參演成員。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3330,
+      "end_seconds": 3761,
+      "title_zh_tw": "優勝發表與 2022 生日紀念周邊介紹",
+      "summary_zh_tw": "公布節目優勝並詳細介紹 2022 生日紀念周邊商品與 ASMR 語音。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b057",
+  "source_generated_at": "2026-12-14T10:05:00Z"
+}

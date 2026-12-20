@@ -1,0 +1,254 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "4P_NWhs39jA",
+  "channel_id": "UCdXAk5MpyLD8594lm_OvtGQ",
+  "channel_name": "Juufuutei Raden",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "突如として現れる歌枠",
+  "published_at": "2023-10-12T12:04:49Z",
+  "duration_seconds": 2771,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "description",
+  "participants": [
+    "Juufuutei Raden"
+  ],
+  "stream_summary_zh_tw": "儒烏風亭螺鈿無預警開啟的突發不中斷歌回，為了克服在眾人面前唱歌的緊張感，連續演唱了十首涵蓋動畫、Vocaloid 與 SMAP 經典的曲目，最後由觀眾投票選出安可曲〈空色デイズ〉作結。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 3,
+  "clip_count": 3,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_aaa2cb58a6",
+      "start_seconds": 75,
+      "end_seconds": 315,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "空色デイズ/中川翔子",
+      "title_canonical": "空色デイズ",
+      "original_artist": "中川翔子",
+      "singers": [
+        "Juufuutei Raden"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_cddb27f719",
+      "start_seconds": 324,
+      "end_seconds": 565,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "神のまにまに/れるりりfeat.ミク&リン&GUMI",
+      "title_canonical": "神のまにまに",
+      "original_artist": "れるりり feat. 初音ミク・鏡音リン・GUMI",
+      "singers": [
+        "Juufuutei Raden"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_654e921edc",
+      "start_seconds": 590,
+      "end_seconds": 830,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "SHAKE/SMAP",
+      "title_canonical": "SHAKE",
+      "original_artist": "SMAP",
+      "singers": [
+        "Juufuutei Raden"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_1e20ec7d36",
+      "start_seconds": 870,
+      "end_seconds": 1015,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "アイデンティティ/Kanaria",
+      "title_canonical": "アイデンティティ",
+      "original_artist": "Kanaria",
+      "singers": [
+        "Juufuutei Raden"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_71fb1ece5d",
+      "start_seconds": 1035,
+      "end_seconds": 1270,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ロウワー/ぬゆり",
+      "title_canonical": "ロウワー",
+      "original_artist": "ぬゆり",
+      "singers": [
+        "Juufuutei Raden"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_a2aaa95ef6",
+      "start_seconds": 1285,
+      "end_seconds": 1445,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "シャンティ/wotaku feat.KAITO",
+      "title_canonical": "シャンティ",
+      "original_artist": "wotaku feat. KAITO",
+      "singers": [
+        "Juufuutei Raden"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_bd92482deb",
+      "start_seconds": 1460,
+      "end_seconds": 1590,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "酔いどれ知らず/Kanaria",
+      "title_canonical": "酔いどれ知らず",
+      "original_artist": "Kanaria",
+      "singers": [
+        "Juufuutei Raden"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_1a055527f1",
+      "start_seconds": 1615,
+      "end_seconds": 1895,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "オレンジ/SMAP",
+      "title_canonical": "オレンジ",
+      "original_artist": "SMAP",
+      "singers": [
+        "Juufuutei Raden"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_711688ee7e",
+      "start_seconds": 1928,
+      "end_seconds": 2205,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "プラネタリウム/大塚愛",
+      "title_canonical": "プラネタリウム",
+      "original_artist": "大塚愛",
+      "singers": [
+        "Juufuutei Raden"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_aaa2cb58a6",
+      "start_seconds": 2325,
+      "end_seconds": 2565,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "空色デイズ/中川翔子",
+      "title_canonical": "空色デイズ",
+      "original_artist": "中川翔子",
+      "singers": [
+        "Juufuutei Raden"
+      ],
+      "version_note": "encore",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 74,
+      "title_zh_tw": "待機畫面",
+      "summary_zh_tw": "突襲歌回開場前待機。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 2210,
+      "end_seconds": 2324,
+      "title_zh_tw": "觀眾投票決定安可曲",
+      "summary_zh_tw": "請觀眾在聊天室投票選出今天最喜歡的曲目作為最後一首安可，最終決定再次演唱〈空色デイズ〉並預告稍晚 23 點的雜談直播。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 2566,
+      "end_seconds": 2771,
+      "title_zh_tw": "突發不中斷歌回感言與道別",
+      "summary_zh_tw": "分享這次突襲不中斷歌回是為了克服緊張感並挑戰一口氣連唱，感謝觀眾支持並預告超級聊天將於其他場次補唸。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "Thnbyl3sEb8",
+      "title": "【歌枠】酔いどれ知らず/儒烏風亭らでん  (Kanaria feat.GUMI)",
+      "channel_name": "青ヤギ BlueNovel 【小説紹介】",
+      "published_at": null,
+      "duration_seconds": 140,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "_zxvWYdBr_s",
+      "title": "【歌枠】SHAKE/儒烏風亭らでん (SMAP)",
+      "channel_name": "青ヤギ BlueNovel 【小説紹介】",
+      "published_at": null,
+      "duration_seconds": 257,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "tzyyg3qlQSI",
+      "title": "【歌枠】アイデンティティ/儒烏風亭らでん  (Kanaria feat.初音ミク,GUMI)",
+      "channel_name": "青ヤギ BlueNovel 【小説紹介】",
+      "published_at": null,
+      "duration_seconds": 156,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b011",
+  "source_generated_at": "2026-12-14T08:00:00Z"
+}

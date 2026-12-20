@@ -1,0 +1,266 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "mzwlU09tCbQ",
+  "channel_id": "UCFTLzh12_nrtzqBPsTCqenA",
+  "channel_name": "Aki Rosenthal",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌謡曲縛り歌枠】第9夜 | スナックアキロゼの #火曜に歌謡曲 /Japanese old CITY POP【Aki Rosenthal/ホロライブ】",
+  "published_at": "2022-10-25T15:21:57Z",
+  "duration_seconds": 4284,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Aki Rosenthal"
+  ],
+  "stream_summary_zh_tw": "本場為亞綺·羅森塔爾「Snack Akirose 週二歌謠曲」第 9 夜，以溫柔治癒的嗓音獻唱多首昭和與平成經典歌謠曲，包含 1 首復仇曲、3 首新學曲目及 1 首現場點歌安可，並與客人們聊起近況與第 10 夜企劃構想。",
+  "track_count": 6,
+  "playable_track_count": 6,
+  "talk_chapter_count": 6,
+  "clip_count": 7,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_eb50eaabff",
+      "start_seconds": 869,
+      "end_seconds": 1021,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ブルー・ライト・ヨコハマ",
+      "title_canonical": "ブルー・ライト・ヨコハマ",
+      "original_artist": "いしだあゆみ",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_11bc348783",
+      "start_seconds": 1605,
+      "end_seconds": 1863,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ETERNAL WIND〜ほほえみは光る風の中〜",
+      "title_canonical": "ETERNAL WIND〜ほほえみは光る風の中〜",
+      "original_artist": "森口博子",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": "1回目",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_11bc348783",
+      "start_seconds": 2005,
+      "end_seconds": 2261,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ETERNAL WIND〜ほほえみは光る風の中〜",
+      "title_canonical": "ETERNAL WIND〜ほほえみは光る風の中〜",
+      "original_artist": "森口博子",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": "2回目（リベンジ）",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_2a6ddf8722",
+      "start_seconds": 2518,
+      "end_seconds": 2700,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "喝采",
+      "title_canonical": "喝采",
+      "original_artist": "ちあきなおみ",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_ec99b9285f",
+      "start_seconds": 3035,
+      "end_seconds": 3240,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "マドンナたちのララバイ",
+      "title_canonical": "マドンナたちのララバイ",
+      "original_artist": "岩崎宏美",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_70c27e6703",
+      "start_seconds": 3540,
+      "end_seconds": 3780,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "待つわ",
+      "title_canonical": "待つわ",
+      "original_artist": "あみん",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 147,
+      "end_seconds": 868,
+      "title_zh_tw": "Snack 開店乾杯與近況報告",
+      "summary_zh_tw": "以媽媽桑口吻歡迎客人光臨，聊到去鄰近牛郎店作客的趣事、設備故障與頭痛恢復近況，並以溫水乾杯。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1021,
+      "end_seconds": 1604,
+      "title_zh_tw": "點歌方式說明與第 10 夜企劃討論",
+      "summary_zh_tw": "提醒觀眾在留言區投稿點歌，並向大家徵詢下次十回紀念的特別企劃點子。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 2261,
+      "end_seconds": 2517,
+      "title_zh_tw": "鋼彈歌曲挑戰心得",
+      "summary_zh_tw": "回顧〈ETERNAL WIND〉容易混淆的段落，準備進入下一首新練習的歌謠曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2700,
+      "end_seconds": 3034,
+      "title_zh_tw": "〈喝采〉歌詞感想與懸疑劇主題曲閒聊",
+      "summary_zh_tw": "分享首次完整演唱〈喝采〉的感動，並聊起《火曜懸疑劇場》經典懸崖場景。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 3240,
+      "end_seconds": 3539,
+      "title_zh_tw": "即時點歌時間",
+      "summary_zh_tw": "從聊天室即時挑選適合秋夜氛圍的〈待つわ〉作為壓軸曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 3780,
+      "end_seconds": 4283,
+      "title_zh_tw": "超級留言感謝與打烊道別",
+      "summary_zh_tw": "讀取觀眾感想與慶賀生日，宣傳 Snack 素材募集活動並向客人道晚安。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "1TejJZDj8_4",
+      "title": "【2023 新年占卜】狼媽根據AKI醬的卦象,掐指算出今年將會是非常忙碌的一年。【大神ミオ/大神澪】【アキロゼ/AkiRose/亞綺羅森】【HOLOLIVE中文】【HOLOLIVE中文】",
+      "channel_name": "【時坂】高性能ロボ子烤肉店【復健模式】",
+      "published_at": null,
+      "duration_seconds": 189,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Fr7skvPi1Pc",
+      "title": "AKI媽媽疑似喝醉失言了~ (部分內容煽情)【アキロゼ/AkiRose/亞綺羅森】【HOLOLIVE中文】【小酒館AKIROSE】",
+      "channel_name": "【時坂】高性能ロボ子烤肉店【復健模式】",
+      "published_at": null,
+      "duration_seconds": 137,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Qv_PLg2sT8I",
+      "title": "【10/25】ホロライブの昨日の見所まとめてみました【博衣こより・赤井はあと・ラプラス・戌神ころね・アキロゼ・白銀ノエル・さくらみこ/ホロライブ切り抜き】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 1255,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "S5AyRA5FCWA",
+      "title": "【アキロゼ】ホストのルイスを巡って場外乱闘まで始めるアキママとホワブリ【白上フブキ/鷹嶺ルイ/ホロライブ切り抜き】",
+      "channel_name": "Vを切り抜きたい",
+      "published_at": null,
+      "duration_seconds": 131,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "d2isofG_uFs",
+      "title": "Akirose will be always waiting #shorts",
+      "channel_name": "Murasaki Ringo Vtuber Events & Collabs",
+      "published_at": null,
+      "duration_seconds": 58,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "dTnTa-Hy37M",
+      "title": "アキちゃんがあるもののせいで配信ができず苦戦していた話【アキ・ローゼンタール/Aki Rosenthal/アキロゼ/ホロライブ/ホロライブ切り抜き】",
+      "channel_name": "ホロつべ(ホロライブ切り抜き)",
+      "published_at": null,
+      "duration_seconds": 152,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "uu8qj2-ZhVE",
+      "title": "媽媽光顧新開張的俱樂部,卻有隻貓娘在...【アキロゼ/AkiRose/亞綺羅森】【HOLOLIVE中文】【小酒館AKIROSE】",
+      "channel_name": "【時坂】高性能ロボ子烤肉店【復健模式】",
+      "published_at": null,
+      "duration_seconds": 234,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b036",
+  "source_generated_at": "2026-12-14T06:05:00Z"
+}

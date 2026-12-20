@@ -1,0 +1,420 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "oJsXf9IzStg",
+  "channel_id": "UCuI_opAVX6qbxZY-a-AxFuQ",
+  "channel_name": "Koganei Niko",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【歌枠】ピアノのオケでしっとり歌枠でちゅよ～【虎金妃笑虎】",
+  "published_at": "2025-10-07T16:18:58Z",
+  "duration_seconds": 7557,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Koganei Niko"
+  ],
+  "stream_summary_zh_tw": "虎金妃笑虎在深夜夜景背景下舉辦的純鋼琴伴奏抒情歌回直播，全場共演唱 18 首歌曲，涵蓋 Official髭男dism、RADWIMPS、Aimer、BUMP OF CHICKEN、Vaundy、米津玄師與 Ado 等多位歌手的人氣作品。直播中除了展現有別於平常的柔和唱腔，也穿插了舞蹈課趣事、童年學習小提琴回憶以及預告隔日吉卜力主題歌回的輕鬆雜談。",
+  "track_count": 18,
+  "playable_track_count": 18,
+  "talk_chapter_count": 11,
+  "clip_count": 1,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_bef89f8baf",
+      "start_seconds": 536,
+      "end_seconds": 802,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Pretender",
+      "title_canonical": "Pretender",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": "鋼琴伴奏版",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_f8b5aa6e41",
+      "start_seconds": 1180,
+      "end_seconds": 1425,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "マリーゴールド",
+      "title_canonical": "マリーゴールド",
+      "original_artist": "あいみょん",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": "鋼琴伴奏版",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_8805ffdee9",
+      "start_seconds": 1753,
+      "end_seconds": 1965,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "水平線",
+      "title_canonical": "水平線",
+      "original_artist": "back number",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": "鋼琴伴奏版",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_fa117a487d",
+      "start_seconds": 2077,
+      "end_seconds": 2402,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "なんでもないや",
+      "title_canonical": "なんでもないや",
+      "original_artist": "RADWIMPS",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": "鋼琴伴奏版",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_cf140147b4",
+      "start_seconds": 2434,
+      "end_seconds": 2685,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "前前前世",
+      "title_canonical": "前前前世",
+      "original_artist": "RADWIMPS",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": "鋼琴伴奏版",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_50c24bf7bb",
+      "start_seconds": 2842,
+      "end_seconds": 3095,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "蝶々結び",
+      "title_canonical": "蝶々結び",
+      "original_artist": "Aimer",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": "鋼琴伴奏版",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_711688ee7e",
+      "start_seconds": 3165,
+      "end_seconds": 3425,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "プラネタリウム",
+      "title_canonical": "プラネタリウム",
+      "original_artist": "大塚愛",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": "鋼琴伴奏版",
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_a3bffa7d2a",
+      "start_seconds": 3516,
+      "end_seconds": 3755,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "コネクト",
+      "title_canonical": "コネクト",
+      "original_artist": "ClariS",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": "鋼琴伴奏版；因忘詞於 C 段中斷",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_276c6f640f",
+      "start_seconds": 3835,
+      "end_seconds": 4095,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "三日月",
+      "title_canonical": "三日月",
+      "original_artist": "絢香",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": "鋼琴伴奏版",
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_bf8a36a912",
+      "start_seconds": 4258,
+      "end_seconds": 4465,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "天体観測",
+      "title_canonical": "天体観測",
+      "original_artist": "BUMP OF CHICKEN",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": "鋼琴伴奏版",
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_48050c149b",
+      "start_seconds": 4545,
+      "end_seconds": 4855,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "君の知らない物語",
+      "title_canonical": "君の知らない物語",
+      "original_artist": "supercell",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": "鋼琴伴奏版",
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_9d14188033",
+      "start_seconds": 5105,
+      "end_seconds": 5290,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "怪獣の花唄",
+      "title_canonical": "怪獣の花唄",
+      "original_artist": "Vaundy",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": "鋼琴伴奏版",
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_92f9f2d202",
+      "start_seconds": 5390,
+      "end_seconds": 5615,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ふたりごと",
+      "title_canonical": "ふたりごと",
+      "original_artist": "RADWIMPS",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": "鋼琴伴奏版",
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_fb2acccbb3",
+      "start_seconds": 5735,
+      "end_seconds": 5980,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "orion",
+      "title_canonical": "orion",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": "鋼琴伴奏版",
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_a73f6473b9",
+      "start_seconds": 6113,
+      "end_seconds": 6345,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "星屑ビーナス",
+      "title_canonical": "星屑ビーナス",
+      "original_artist": "Aimer",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": "鋼琴伴奏版",
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_8d17bf61db",
+      "start_seconds": 6416,
+      "end_seconds": 6655,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ギラギラ",
+      "title_canonical": "ギラギラ",
+      "original_artist": "Ado",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": "鋼琴伴奏版",
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_be9132c6fa",
+      "start_seconds": 6865,
+      "end_seconds": 7107,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "残酷な天使のテーゼ",
+      "title_canonical": "残酷な天使のテーゼ",
+      "original_artist": "高橋洋子",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": "鋼琴伴奏版；因包含導唱旋律而加大音量演唱",
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_59520408e8",
+      "start_seconds": 7166,
+      "end_seconds": 7480,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "花鳥風月",
+      "title_canonical": "花鳥風月",
+      "original_artist": "Aimer",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": "鋼琴伴奏版",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 535,
+      "title_zh_tw": "開場音樂與 OBS 狀況排除",
+      "summary_zh_tw": "虎金妃笑虎在開場待機音樂後登場，分享剛結束舞蹈課程與鼻腔沖洗的近況，並排除 OBS 歌單顯示卡頓問題，說明因晚歸改開夜景鋼琴伴奏歌回。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 803,
+      "end_seconds": 1179,
+      "title_zh_tw": "舞蹈課休息插曲",
+      "summary_zh_tw": "唱完〈Pretender〉後與海外觀眾互動，並分享白天舞蹈課休息時主動加入隊友聊天圈的趣事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1426,
+      "end_seconds": 1752,
+      "title_zh_tw": "環境音效與喉嚨保養",
+      "summary_zh_tw": "唱完〈マリーゴールド〉後發現誤開青蛙叫聲環境音，接著聊到最近大笑時容易卡痰與嘗試洗鼻子的經驗。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1966,
+      "end_seconds": 2076,
+      "title_zh_tw": "感謝支持與選曲切換",
+      "summary_zh_tw": "唱完〈水平線〉後稱讚歌詞動人並感謝觀眾支持，隨即進入下一首歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2686,
+      "end_seconds": 2841,
+      "title_zh_tw": "與海外觀眾英語互動",
+      "summary_zh_tw": "連唱〈なんでもないや〉與〈前前前世〉後，用簡單英文回應海外觀眾稱讚並準備下一首。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 3756,
+      "end_seconds": 3834,
+      "title_zh_tw": "忘詞懊惱與晚安曲",
+      "summary_zh_tw": "在〈コネクト〉C 段忘詞中斷後懊惱致歉，隨後切換成溫柔晚安氛圍準備演唱〈三日月〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 4096,
+      "end_seconds": 4257,
+      "title_zh_tw": "黑虎蝦綽號吐槽",
+      "summary_zh_tw": "唱完〈三日月〉後談及憋住打噴嚏被觀眾發現，並分享自稱黑虎卻被隊友笑稱像黑虎蝦的趣事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 4856,
+      "end_seconds": 5104,
+      "title_zh_tw": "樂器與小時候學小提琴回憶",
+      "summary_zh_tw": "連唱〈天体観測〉與〈君の知らない物語〉後澄清鋼琴伴奏為音源而非自彈，並分享小學三年級曾學過小提琴的往事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 5616,
+      "end_seconds": 5734,
+      "title_zh_tw": "鋼琴版節奏掌握心得",
+      "summary_zh_tw": "唱完〈ふたりごと〉後感嘆純鋼琴伴奏沒有歌詞提示與節拍輔助時較難抓段落，接著選唱〈orion〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 6656,
+      "end_seconds": 6864,
+      "title_zh_tw": "預告隔日吉卜力主題歌回",
+      "summary_zh_tw": "唱完〈ギラギラ〉後表示今天刻意克制音量保持抒情氛圍，並預告隔天晚間將舉辦吉卜力歌曲限定歌回。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 7481,
+      "end_seconds": 7557,
+      "title_zh_tw": "結尾道謝與明日預告",
+      "summary_zh_tw": "以〈花鳥風月〉結束全場演出，回顧鋼琴伴奏帶來的不同編曲風味，並再次提醒觀眾明天 18 點相見。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "CNsaoT4oTJ0",
+      "title": "Niko Talks About Playing Piano and Violin, She Wants to Be Like Cecilia! (੭˃ᴗ˂)੭",
+      "channel_name": "NeetDoStuff",
+      "published_at": null,
+      "duration_seconds": 152,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w2-b007",
+  "source_generated_at": "2026-12-13T22:01:07Z"
+}

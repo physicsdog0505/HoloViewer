@@ -1,0 +1,425 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "fraF8ELDX30",
+  "channel_id": "UChgTyjG-pdNvxxhdsXfHQ5Q",
+  "channel_name": "Pavolia Reine",
+  "group": "ID",
+  "member_status": "active",
+  "title": "【SURPRISE KARAOKE】🎤 VOCALOID songs for maybe 1 hour 🎤【Pavolia Reine/hololiveID 2nd gen】",
+  "published_at": "2022-06-01T18:30:42Z",
+  "duration_seconds": 8012,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Pavolia Reine"
+  ],
+  "stream_summary_zh_tw": "Pavolia Reine 的突襲 Vocaloid 主題歌回，原訂只唱 1 小時卻一路唱滿超過 2 小時，共演唱 22 首曲目（含後段應觀眾點歌重唱的 5 首 Take 2）。",
+  "track_count": 22,
+  "playable_track_count": 22,
+  "talk_chapter_count": 2,
+  "clip_count": 2,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_e73b1d107f",
+      "start_seconds": 600,
+      "end_seconds": 905,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "supercell - 初めての恋が終わる時",
+      "title_canonical": "初めての恋が終わる時",
+      "original_artist": "supercell",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_8c4e2a2bff",
+      "start_seconds": 1046,
+      "end_seconds": 1210,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "40mP - トリノコシティ",
+      "title_canonical": "トリノコシティ",
+      "original_artist": "40mP",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_39e7dd20ee",
+      "start_seconds": 1320,
+      "end_seconds": 1490,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "DECO*27 - 二息歩行",
+      "title_canonical": "二息歩行",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_0d547a2a67",
+      "start_seconds": 1651,
+      "end_seconds": 1795,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "DECO*27 - モザイクロール",
+      "title_canonical": "モザイクロール",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_14bdb639a7",
+      "start_seconds": 1957,
+      "end_seconds": 2135,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "40mP - 切り取り線",
+      "title_canonical": "切り取り線",
+      "original_artist": "40mP",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_beb9dcd6b8",
+      "start_seconds": 2252,
+      "end_seconds": 2505,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Nem - シザーハンズ",
+      "title_canonical": "シザーハンズ",
+      "original_artist": "Nem",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_caaa1dac7a",
+      "start_seconds": 2678,
+      "end_seconds": 2865,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "黒うさP - 千本桜",
+      "title_canonical": "千本桜",
+      "original_artist": "黒うさP",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_2ee003a8ae",
+      "start_seconds": 3044,
+      "end_seconds": 3230,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "40mP - からくりピエロ",
+      "title_canonical": "からくりピエロ",
+      "original_artist": "40mP",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_797f1e86ee",
+      "start_seconds": 3361,
+      "end_seconds": 3540,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "DECO*27 - ヴァンパイア",
+      "title_canonical": "ヴァンパイア",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_ceef3ed493",
+      "start_seconds": 3616,
+      "end_seconds": 3785,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハチ - マトリョシカ",
+      "title_canonical": "マトリョシカ",
+      "original_artist": "ハチ",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_33c49799c1",
+      "start_seconds": 3895,
+      "end_seconds": 4130,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "wowaka - ワールズエンド・ダンスホール",
+      "title_canonical": "ワールズエンド・ダンスホール",
+      "original_artist": "wowaka",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": "開頭重唱",
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_7c72d765e9",
+      "start_seconds": 4191,
+      "end_seconds": 4418,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "バルーン - シャルル",
+      "title_canonical": "シャルル",
+      "original_artist": "バルーン",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_91eaf64c05",
+      "start_seconds": 4485,
+      "end_seconds": 4682,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハチ - パンダヒーロー",
+      "title_canonical": "パンダヒーロー",
+      "original_artist": "ハチ",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_b7f5d268d8",
+      "start_seconds": 4823,
+      "end_seconds": 4990,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "164 - 天ノ弱",
+      "title_canonical": "天ノ弱",
+      "original_artist": "164",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_b86fcc93c1",
+      "start_seconds": 5129,
+      "end_seconds": 5355,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "40mP - シリョクケンサ",
+      "title_canonical": "シリョクケンサ",
+      "original_artist": "40mP",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_97a4ff57eb",
+      "start_seconds": 5580,
+      "end_seconds": 5740,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "蝶々P - え？あぁ、そう。",
+      "title_canonical": "え？あぁ、そう。",
+      "original_artist": "蝶々P",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_54c755d0de",
+      "start_seconds": 5964,
+      "end_seconds": 6145,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "wowaka - ローリンガール",
+      "title_canonical": "ローリンガール",
+      "original_artist": "wowaka",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_beb9dcd6b8",
+      "start_seconds": 6241,
+      "end_seconds": 6485,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Nem - シザーハンズ",
+      "title_canonical": "シザーハンズ",
+      "original_artist": "Nem",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": "Take 2",
+      "clips": []
+    },
+    {
+      "track_index": 19,
+      "song_id": "song_0d547a2a67",
+      "start_seconds": 6660,
+      "end_seconds": 6815,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "DECO*27 - モザイクロール",
+      "title_canonical": "モザイクロール",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": "Take 2",
+      "clips": []
+    },
+    {
+      "track_index": 20,
+      "song_id": "song_97a4ff57eb",
+      "start_seconds": 6931,
+      "end_seconds": 7125,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "蝶々P - え？あぁ、そう。",
+      "title_canonical": "え？あぁ、そう。",
+      "original_artist": "蝶々P",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": "Take 2",
+      "clips": []
+    },
+    {
+      "track_index": 21,
+      "song_id": "song_2ee003a8ae",
+      "start_seconds": 7148,
+      "end_seconds": 7340,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "40mP - からくりピエロ",
+      "title_canonical": "からくりピエロ",
+      "original_artist": "40mP",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": "Take 2",
+      "clips": []
+    },
+    {
+      "track_index": 22,
+      "song_id": "song_797f1e86ee",
+      "start_seconds": 7460,
+      "end_seconds": 7625,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "DECO*27 - ヴァンパイア",
+      "title_canonical": "ヴァンパイア",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": "Take 2",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 599,
+      "title_zh_tw": "突襲開台問候與 Vocaloid 歌回說明",
+      "summary_zh_tw": "向觀眾打招呼並說明這次想唱大約一小時的 Vocaloid 經典曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 7626,
+      "end_seconds": 8012,
+      "title_zh_tw": "安可結束與收尾雜談",
+      "summary_zh_tw": "完成多首 Take 2 重唱後向觀眾道謝並結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "aKZkOrDLfPA",
+      "title": "Reine's rainbow cat bothers her on stream (TGAA 2)",
+      "channel_name": "Pavonini Clips ch.",
+      "published_at": null,
+      "duration_seconds": 241,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "put2IKchnTY",
+      "title": "Reine feeds chat in VR :)",
+      "channel_name": "Pavonini Clips ch.",
+      "published_at": null,
+      "duration_seconds": 139,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b046",
+  "source_generated_at": "2026-12-14T09:26:00Z"
+}

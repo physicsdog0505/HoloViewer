@@ -1,0 +1,238 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "jmSvhE6HHNY",
+  "channel_id": "UCvInZx9h3jC2JzsIzoOebWg",
+  "channel_name": "Shiranui Flare",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】楽しく歌う！-karaoke-【不知火フレア/ホロライブ】",
+  "published_at": "2022-03-26T13:13:51Z",
+  "duration_seconds": 3651,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Shiranui Flare"
+  ],
+  "stream_summary_zh_tw": "本場為不知火フレア在大型演唱會後首次舉辦的一小時快閃歌回，因為後續還有 hololive ID 新人初配信，她接連演唱十二首動畫主題曲、VOCALOID 名曲與輕快應援歌，氣氛熱鬧歡樂。",
+  "track_count": 12,
+  "playable_track_count": 12,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_e8890b3991",
+      "start_seconds": 385,
+      "end_seconds": 586,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "LEVEL5-judgelight-",
+      "title_canonical": "LEVEL5-judgelight-",
+      "original_artist": "fripSide",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_2d7d13d3c5",
+      "start_seconds": 698,
+      "end_seconds": 944,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "青空のナミダ",
+      "title_canonical": "青空のナミダ",
+      "original_artist": "高橋瞳",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_75b9203c13",
+      "start_seconds": 995,
+      "end_seconds": 1162,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ちょ",
+      "title_canonical": "ちょ",
+      "original_artist": "B-DASH",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_6f969c4bd4",
+      "start_seconds": 1215,
+      "end_seconds": 1375,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "メンタルチェンソー",
+      "title_canonical": "メンタルチェンソー",
+      "original_artist": "かいりきベア",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_b7f5d268d8",
+      "start_seconds": 1391,
+      "end_seconds": 1565,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "天ノ弱",
+      "title_canonical": "天ノ弱",
+      "original_artist": "164",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_155181613d",
+      "start_seconds": 1605,
+      "end_seconds": 1869,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "変わらないもの",
+      "title_canonical": "変わらないもの",
+      "original_artist": "奥華子",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_fbc6af5cbb",
+      "start_seconds": 1894,
+      "end_seconds": 2138,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "花に亡霊",
+      "title_canonical": "花に亡霊",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_8624e9b17b",
+      "start_seconds": 2231,
+      "end_seconds": 2475,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "天使にふれたよ!",
+      "title_canonical": "天使にふれたよ!",
+      "original_artist": "放課後ティータイム",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_ef178c4249",
+      "start_seconds": 2542,
+      "end_seconds": 2716,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "グッバイ宣言",
+      "title_canonical": "グッバイ宣言",
+      "original_artist": "Chinozo",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_eeedef304a",
+      "start_seconds": 2778,
+      "end_seconds": 2965,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヒバナ",
+      "title_canonical": "ヒバナ",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_68269379c2",
+      "start_seconds": 3023,
+      "end_seconds": 3320,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アイネクライネ",
+      "title_canonical": "アイネクライネ",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_0432370895",
+      "start_seconds": 3357,
+      "end_seconds": 3578,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ファンサ",
+      "title_canonical": "ファンサ",
+      "original_artist": "mona(CV:夏川椎菜)",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 194,
+      "end_seconds": 385,
+      "title_zh_tw": "開場問候與直播行程說明",
+      "summary_zh_tw": "聊到演唱會後的近況，並說明為趕上晚間十點的 ID 後輩初配信，本場將進行一小時濃縮歌回。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3578,
+      "end_seconds": 3650,
+      "title_zh_tw": "結尾致謝與引導觀看後輩初配信",
+      "summary_zh_tw": "向觀眾致謝並表示超級留言將於日後補讀，隨即結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b052",
+  "source_generated_at": "2026-12-14T09:44:02Z"
+}

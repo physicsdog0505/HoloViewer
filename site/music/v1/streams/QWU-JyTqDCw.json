@@ -1,0 +1,264 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "QWU-JyTqDCw",
+  "channel_id": "UCdyqAaZDKHXg4Ahi7VENThQ",
+  "channel_name": "Shirogane Noel",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】ライブも決まったし歌いまっする💪✨【白銀ノエル/ホロライブ】",
+  "published_at": "2020-10-24T12:36:43Z",
+  "duration_seconds": 8094,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Shirogane Noel"
+  ],
+  "stream_summary_zh_tw": "白銀諾艾爾宣布個人演唱會活動後的歌回直播。前半段約 72 分鐘內演唱了〈BOMBER HEAD!〉、〈シュガーソングとビターステップ〉、〈月光花〉、〈白日〉、〈Pretender〉與〈シャカビーチ〜Laka Laka La〜〉等共 7 首曲目，後半段則進行約一小時的超級留言感謝。",
+  "track_count": 7,
+  "playable_track_count": 7,
+  "talk_chapter_count": 2,
+  "clip_count": 8,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_ddb9c55550",
+      "start_seconds": 618,
+      "end_seconds": 816,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "BOMBER HEAD!",
+      "title_canonical": "BOMBER HEAD!",
+      "original_artist": "m.c.A・T",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_a969969e10",
+      "start_seconds": 1130,
+      "end_seconds": 1380,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シュガーソングとビターステップ",
+      "title_canonical": "シュガーソングとビターステップ",
+      "original_artist": "UNISON SQUARE GARDEN",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_20916d149e",
+      "start_seconds": 1921,
+      "end_seconds": 2173,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "月光花",
+      "title_canonical": "月光花",
+      "original_artist": "Janne Da Arc",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_0b83d58f26",
+      "start_seconds": 2522,
+      "end_seconds": 2780,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Vanilla",
+      "title_canonical": "Vanilla",
+      "original_artist": "GACKT",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_aed98194d8",
+      "start_seconds": 2839,
+      "end_seconds": 3100,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "白日",
+      "title_canonical": "白日",
+      "original_artist": "King Gnu",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_bef89f8baf",
+      "start_seconds": 3316,
+      "end_seconds": 3610,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Pretender",
+      "title_canonical": "Pretender",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_d541b66577",
+      "start_seconds": 4097,
+      "end_seconds": 4320,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シャカビーチ〜Laka Laka La〜",
+      "title_canonical": "シャカビーチ〜Laka Laka La〜",
+      "original_artist": "UVERworld",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "8LpIOwZo7O0",
+          "title": "徐々に上手くなるノエル団長が歌うシャカビーチを昔と比較！【白銀ノエル/切り抜き】",
+          "channel_name": "ホロライブ日記",
+          "published_at": null,
+          "duration_seconds": 314,
+          "source_start_seconds": 4097,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 617,
+      "title_zh_tw": "開場問候與演唱會消息分享",
+      "summary_zh_tw": "白銀諾艾爾向觀眾問候，分享決定舉辦活動的喜悅並準備開唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 4321,
+      "end_seconds": 8094,
+      "title_zh_tw": "超級留言感謝與雜談",
+      "summary_zh_tw": "結束演唱後閱讀並感謝觀眾的超級留言，聊至直播結束。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "-jdTrvZHw6Q",
+      "title": "【大空スバル】スバル說不可以剪這段【Hololive中文精華】",
+      "channel_name": "陳向廣（チェン）",
+      "published_at": null,
+      "duration_seconds": 144,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "7IExK6diG9U",
+      "title": "한국인의 오타에 한국말하는 단쵸 [시로가네 노엘] [홀로라이브] [Hololive]",
+      "channel_name": "지크 Zicc🐢",
+      "published_at": null,
+      "duration_seconds": 46,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "JGZATMYL4Lk",
+      "title": "【Hololive白銀諾艾爾】那個把歌回唱成朗讀會的女人【Vtuber中文字幕】",
+      "channel_name": "用肝在翻譯【青桐高校分部】",
+      "published_at": null,
+      "duration_seconds": 139,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "S2FCSIPWbno",
+      "title": "🌈 【 ホロライブ 】と【 にじさんじ 】の 違い 8 切り抜き にじホロ 剣持刀也 ぺこら るしあ マリン 葛葉 ライブ 歌ってみた ころね すいせい くろのわ 叶 ASMR 3D コラボ まとめ",
+      "channel_name": "RobBot AI",
+      "published_at": null,
+      "duration_seconds": 1055,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ZA25TKlh3g8",
+      "title": "Nene \"oh Sh*t\", Noel Yakuza Voice, Rushia and Her Husband, Miko Rage",
+      "channel_name": "subartapov",
+      "published_at": null,
+      "duration_seconds": 235,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "auRLwVtL2k0",
+      "title": "DIO 성대모사하는 단쵸ㅋㅋ [시로가네 노엘] [홀로라이브] [Hololive] Noel's Yakuza Voice",
+      "channel_name": "지크 Zicc🐢",
+      "published_at": null,
+      "duration_seconds": 111,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "oyKam1ITvyY",
+      "title": "【10/24】ホロライブの昨日の見所まとめてみました【兎田ぺこら・湊あくあ・赤井はあと・ときのそら・白銀ノエル・星街すいせい・さくらみこ・桃鈴ねね・尾丸ポルカ・潤羽るしあ・宝鐘マリン】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 672,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b101",
+  "source_generated_at": "2026-12-14T11:15:00Z"
+}

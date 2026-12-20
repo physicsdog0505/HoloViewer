@@ -1,0 +1,161 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "ADLD2V3p978",
+  "channel_id": "UCDqI2jOz0weumE8s7paEk6g",
+  "channel_name": "Robocosan",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠リレー】 #ホロライブクリスマス まだまだ止まらないっ♪let's sing a song!! 【ホロライブ/ロボ子さん】",
+  "published_at": "2020-12-25T09:32:40Z",
+  "duration_seconds": 1869,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Robocosan"
+  ],
+  "stream_summary_zh_tw": "蘿蔔子於 2020 年 12 月 25 日參與 hololive 聖誕歌枠接力企劃的個人歌回，承接前棒次的聖誕氣氛帶來 5 首冬日與聖誕主題曲目，包含《炎》、《クリスマスソング》、《白日》、英語歌詞版《きよしこの夜》與《ぎゅっと。》，最後於結尾雜談中引導觀眾前往下一棒白上吹雪的直播間。",
+  "track_count": 5,
+  "playable_track_count": 5,
+  "talk_chapter_count": 3,
+  "clip_count": 2,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_f978a508a1",
+      "start_seconds": 99,
+      "end_seconds": 329,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "炎",
+      "title_canonical": "炎",
+      "original_artist": "LiSA",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_99d70ae68b",
+      "start_seconds": 531,
+      "end_seconds": 807,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "クリスマスソング",
+      "title_canonical": "クリスマスソング",
+      "original_artist": "back number",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_aed98194d8",
+      "start_seconds": 892,
+      "end_seconds": 1169,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "白日",
+      "title_canonical": "白日",
+      "original_artist": "King Gnu",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_22e79b2395",
+      "start_seconds": 1266,
+      "end_seconds": 1463,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "きよしこの夜",
+      "title_canonical": "きよしこの夜",
+      "original_artist": "Traditional",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": "英語歌詞演唱版 (Silent Night)",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_275a00d7a8",
+      "start_seconds": 1533,
+      "end_seconds": 1788,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ぎゅっと。",
+      "title_canonical": "ぎゅっと。",
+      "original_artist": "もさを。",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 98,
+      "title_zh_tw": "開場問候與聖誕接力介紹",
+      "summary_zh_tw": "蘿蔔子向觀眾打招呼，介紹本次 hololive 聖誕歌枠接力企劃並調整麥克風音量。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 330,
+      "end_seconds": 530,
+      "title_zh_tw": "曲間雜談：鬼滅與聖誕話題",
+      "summary_zh_tw": "演唱《炎》後的感想與聖誕節當天的輕鬆聊天，準備進入下一首聖誕曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1789,
+      "end_seconds": 1868,
+      "title_zh_tw": "結尾致謝與接力交棒",
+      "summary_zh_tw": "感謝觀眾收聽，預告下一棒為白上吹雪並引導觀眾前往接力下一場。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "fY53ou8iQ2A",
+      "title": "【Hololive】回到最初的原點  YAGOO的夢想實現了?年末的聖誕節12小時歌回接力!【歌枠/純切片】【ホロライブ】",
+      "channel_name": "Hololive台灣應援烤肉屋",
+      "published_at": null,
+      "duration_seconds": 6947,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "pdzmWqdKDnU",
+      "title": "ホロライブクリスマス歌リレー配信まとめ【ホロライブ切り抜き】",
+      "channel_name": "ば一ちゃるこれくしょん",
+      "published_at": null,
+      "duration_seconds": 327,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b095",
+  "source_generated_at": "2026-12-14T12:20:00Z"
+}

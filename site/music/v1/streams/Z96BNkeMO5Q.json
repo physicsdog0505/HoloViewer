@@ -1,0 +1,612 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "Z96BNkeMO5Q",
+  "channel_id": "UC-hM6YJuNYVAmUWxeIr9FeA",
+  "channel_name": "Sakura Miko",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【  歌枠/KARAOKE 】バラード多めでいやされちゃう歌枠､にぇ？ Sing a ballade Song 【ホロライブ/さくらみこ】",
+  "published_at": "2021-10-05T22:11:55Z",
+  "duration_seconds": 13188,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "さくらみこ"
+  ],
+  "stream_summary_zh_tw": "櫻巫女以抒情歌為主軸的療癒系歌回，前半段連續演唱 19 首 J-POP 與動畫歌曲，包含優里《ドライフラワー》、YOASOBI《群青》、星街彗星原創曲《天球、彗星は夜を跨いで》以及個人原創曲《サクラカゼ》等，後半段則進行長時間的聊天與 Super Chat 感謝雜談。",
+  "track_count": 19,
+  "playable_track_count": 19,
+  "talk_chapter_count": 2,
+  "clip_count": 20,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_25c6c49a8c",
+      "start_seconds": 360,
+      "end_seconds": 648,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ドライフラワー",
+      "title_canonical": "ドライフラワー",
+      "original_artist": "優里",
+      "singers": [
+        "さくらみこ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_b42b5cd9de",
+      "start_seconds": 743,
+      "end_seconds": 992,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "群青",
+      "title_canonical": "群青",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "さくらみこ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_48050c149b",
+      "start_seconds": 1154,
+      "end_seconds": 1492,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "君の知らない物語",
+      "title_canonical": "君の知らない物語",
+      "original_artist": "supercell",
+      "singers": [
+        "さくらみこ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_0533712e27",
+      "start_seconds": 1594,
+      "end_seconds": 1831,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "天球、彗星は夜を跨いで",
+      "title_canonical": "天球、彗星は夜を跨いで",
+      "original_artist": "星街すいせい",
+      "singers": [
+        "さくらみこ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_d1aa3957d0",
+      "start_seconds": 1960,
+      "end_seconds": 2229,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "シルシ",
+      "title_canonical": "シルシ",
+      "original_artist": "LiSA",
+      "singers": [
+        "さくらみこ"
+      ],
+      "version_note": "鋼琴伴奏版",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_b03d95f58f",
+      "start_seconds": 2423,
+      "end_seconds": 2691,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ANIMA",
+      "title_canonical": "ANIMA",
+      "original_artist": "ReoNa",
+      "singers": [
+        "さくらみこ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_f978a508a1",
+      "start_seconds": 2797,
+      "end_seconds": 3049,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "炎",
+      "title_canonical": "炎",
+      "original_artist": "LiSA",
+      "singers": [
+        "さくらみこ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_bef89f8baf",
+      "start_seconds": 3242,
+      "end_seconds": 3559,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Pretender",
+      "title_canonical": "Pretender",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "さくらみこ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_a9631e2a57",
+      "start_seconds": 3722,
+      "end_seconds": 3917,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "丸ノ内サディスティック",
+      "title_canonical": "丸ノ内サディスティック",
+      "original_artist": "椎名林檎",
+      "singers": [
+        "さくらみこ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_520261c389",
+      "start_seconds": 4117,
+      "end_seconds": 4361,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "白い雪のプリンセスは",
+      "title_canonical": "白い雪のプリンセスは",
+      "original_artist": "のぼる↑",
+      "singers": [
+        "さくらみこ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_1dc85b7fb5",
+      "start_seconds": 4510,
+      "end_seconds": 4757,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ノーダウト",
+      "title_canonical": "ノーダウト",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "さくらみこ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_d6c7c91507",
+      "start_seconds": 4975,
+      "end_seconds": 5109,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "HANABI",
+      "title_canonical": "HANABI",
+      "original_artist": "Mr.Children",
+      "singers": [
+        "さくらみこ"
+      ],
+      "version_note": "僅演唱副歌片段",
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_ad6df4e540",
+      "start_seconds": 5168,
+      "end_seconds": 5284,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "しるし",
+      "title_canonical": "しるし",
+      "original_artist": "Mr.Children",
+      "singers": [
+        "さくらみこ"
+      ],
+      "version_note": "僅演唱部分片段（因音域過高而中止）",
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_d1a024e0c7",
+      "start_seconds": 5370,
+      "end_seconds": 5459,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "桜坂",
+      "title_canonical": "桜坂",
+      "original_artist": "福山雅治",
+      "singers": [
+        "さくらみこ"
+      ],
+      "version_note": "僅演唱部分片段",
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_1aa411e96f",
+      "start_seconds": 5602,
+      "end_seconds": 5869,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "いちご",
+      "title_canonical": "いちご",
+      "original_artist": "ゆず",
+      "singers": [
+        "さくらみこ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_5609121911",
+      "start_seconds": 6011,
+      "end_seconds": 6167,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Inner Urge",
+      "title_canonical": "Inner Urge",
+      "original_artist": "上坂すみれ",
+      "singers": [
+        "さくらみこ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_b44eed1474",
+      "start_seconds": 6275,
+      "end_seconds": 6524,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "アイマイモコ",
+      "title_canonical": "アイマイモコ",
+      "original_artist": "水瀬いのり",
+      "singers": [
+        "さくらみこ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_14e232de7b",
+      "start_seconds": 6685,
+      "end_seconds": 6924,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "カラフル",
+      "title_canonical": "カラフル",
+      "original_artist": "ClariS",
+      "singers": [
+        "さくらみこ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 19,
+      "song_id": "song_5889f84d74",
+      "start_seconds": 7046,
+      "end_seconds": 7258,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "サクラカゼ",
+      "title_canonical": "サクラカゼ",
+      "original_artist": "さくらみこ",
+      "singers": [
+        "さくらみこ"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "2udSZpRbdeA",
+          "title": "Miko的罵倒福利!笨蛋變態吵死了不管你了!【櫻巫女/さくらみこ】│Vtuber精華│中文字幕",
+          "channel_name": "御宅やきゅう / 御宅棒球",
+          "published_at": null,
+          "duration_seconds": 29,
+          "source_start_seconds": 7046,
+          "attach_type": "track",
+          "track_index": 19,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "MUQ5aOq3XXM",
+          "title": "Miko把小夜璃傳的訊息貼給大家看..這怎麼看都是在挑釁吧(σﾟдﾟ)σ!! Miko也要加把勁了呢!【hololive】 【Vtuber精華】【櫻巫女】",
+          "channel_name": "角卷綿羊x赤井心豚牧場",
+          "published_at": null,
+          "duration_seconds": 82,
+          "source_start_seconds": 7046,
+          "attach_type": "track",
+          "track_index": 19,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "NhKEmm-24dI",
+          "title": "特殊な性癖をもつ35Pとそれに応えるみこちまとめ【さくらみこ/切り抜き/ホロライブ】",
+          "channel_name": "ただの35P",
+          "published_at": null,
+          "duration_seconds": 315,
+          "source_start_seconds": 7046,
+          "attach_type": "track",
+          "track_index": 19,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "PuucHyYIAaQ",
+          "title": "Miko-chi的由來【hololive|中文翻譯|#櫻巫女|#さくらみこ|#SakuraMiko】",
+          "channel_name": "MakiQ【切り抜き屋】",
+          "published_at": null,
+          "duration_seconds": 169,
+          "source_start_seconds": 7046,
+          "attach_type": "track",
+          "track_index": 19,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "T5DGzL4LI3o",
+          "title": "被主管罵怎麼辦 把對方想像是釘宮就好 miko你也真天才【櫻巫女/さくらみこ/hololive​​/ホロライブ/sakura miko】",
+          "channel_name": "阿咽鼻咽35P",
+          "published_at": null,
+          "duration_seconds": 134,
+          "source_start_seconds": 7046,
+          "attach_type": "track",
+          "track_index": 19,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "Z9Zvt8oNVj4",
+          "title": "35Pの「浮気」について話すみこちまとめ【さくらみこ/切り抜き/ホロライブ】",
+          "channel_name": "ただの35P",
+          "published_at": null,
+          "duration_seconds": 473,
+          "source_start_seconds": 7046,
+          "attach_type": "track",
+          "track_index": 19,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "ZeteZmBvxc0",
+          "title": "Miko非常喜歡35P畫的小動畫【hololive|中文翻譯|#櫻巫女|#さくらみこ|#SakuraMiko】",
+          "channel_name": "MakiQ【切り抜き屋】",
+          "published_at": null,
+          "duration_seconds": 98,
+          "source_start_seconds": 7046,
+          "attach_type": "track",
+          "track_index": 19,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "aKNsXBAet3A",
+          "title": "【ホロライブ切り抜き】 『みこち』っていつ生まれたんだっけ?生みの親は…【さくらみこ/ホロライブ】",
+          "channel_name": "ホロライブ切り抜き部",
+          "published_at": null,
+          "duration_seconds": 54,
+          "source_start_seconds": 7046,
+          "attach_type": "track",
+          "track_index": 19,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "nOuJdsVuGCY",
+          "title": "いつから「みこち」って呼ばれるようなったか思い出すさくらみこ【さくらみこ切り抜き/Sakura Miko Clips】【ホロライブ切り抜き】",
+          "channel_name": "さくらみこ切り抜き隊",
+          "published_at": null,
+          "duration_seconds": 98,
+          "source_start_seconds": 7046,
+          "attach_type": "track",
+          "track_index": 19,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "o0SUkNinNgo",
+          "title": "35Pからの扱い方に注文を付けるもメンヘラ扱いされるみこち【さくらみこ/大空スバル/戌神ころね/切り抜き/ホロライブ】",
+          "channel_name": "ただの35P",
+          "published_at": null,
+          "duration_seconds": 492,
+          "source_start_seconds": 7046,
+          "attach_type": "track",
+          "track_index": 19,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "wec-kNY84G0",
+          "title": "【Hololive廢片】MIKOx群青【櫻巫女/さくらみこ】",
+          "channel_name": "米凱胡烤起來【ミケフ切り抜きch】",
+          "published_at": null,
+          "duration_seconds": 10,
+          "source_start_seconds": 7046,
+          "attach_type": "track",
+          "track_index": 19,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "xSeTrtgdHGg",
+          "title": "【菁櫻】輪到35說出這句話啦! ! ! 笨蛋! ! 變態! ! 吵死了! !不理你了! ! 【さくらみこ / 櫻巫女 】",
+          "channel_name": "星火(セイカ) Clip",
+          "published_at": null,
+          "duration_seconds": 8,
+          "source_start_seconds": 7046,
+          "attach_type": "track",
+          "track_index": 19,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 360,
+      "title_zh_tw": "開場問候與歌回主題說明",
+      "summary_zh_tw": "櫻巫女向觀眾打招呼並預告本場將以抒情曲目為主軸。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 7258,
+      "end_seconds": 13151,
+      "title_zh_tw": "結束唱歌後的雜談與 Super Chat 感謝",
+      "summary_zh_tw": "唱完《サクラカゼ》後進入長篇雜談與 Super Chat 唸名字感謝時段，分享近況、會員週年感想與日常趣事直到收播。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "Uf73c_HaLmY",
+      "title": "어째서 미코치라 불리게 된거야?[20211004/hololive/사쿠라 미코]",
+      "channel_name": "큐큘35P",
+      "published_at": null,
+      "duration_seconds": 52,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "aljkL9amGok",
+      "title": "【歌回】Bluerose / さくらみこ  (2021/10/04)",
+      "channel_name": "星火(セイカ) Clip",
+      "published_at": null,
+      "duration_seconds": 243,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "equ7Psb5zw0",
+      "title": "Hololive精選13段罵人精華整合「笨蛋!變態!別吵!不理你了!」 #hololive中文 #Vtuber精華",
+      "channel_name": "角卷綿羊x赤井心豚牧場",
+      "published_at": null,
+      "duration_seconds": 73,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "mPAwIAYkhtE",
+      "title": "ホロメンの「バカ、変態、うるさい、もう知らない」【ホロライブ切り抜き】",
+      "channel_name": "ホロライブ切り抜き あ～るす",
+      "published_at": null,
+      "duration_seconds": 140,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "nDP93IjogWg",
+      "title": "Miko can't stop laughing at Fan-made video where she getting beaten up by Sans  [Hololive]",
+      "channel_name": "Sushi Clips",
+      "published_at": null,
+      "duration_seconds": 85,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "oT1WwNB5aro",
+      "title": "【ホロメンとあの頃に戻れる】懐メロシリーズ・Part7〈08年・09年〉",
+      "channel_name": "ホロライブゲーマーズ【切り抜き】",
+      "published_at": null,
+      "duration_seconds": 10514,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "vKnUMcBCN4I",
+      "title": "Towa說這段很可愛,請務必剪出來!! 在發呆啊!? 還不快截圖!!【hololive中文】 【Vtuber精華】【常闇トワ】【とこやみとわ】【常闇永遠】【Towa】",
+      "channel_name": "角卷綿羊x赤井心豚牧場",
+      "published_at": null,
+      "duration_seconds": 102,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "vlhg1_8SPpg",
+      "title": "小夜璃絕對沒有嘲諷Miko!! 是真心希望她趕快孵出色違呆火鱷~去年也很認真替白上吹雪祈福了呢!【hololive】 【Vtuber精華】【博衣小夜璃】",
+      "channel_name": "角卷綿羊x赤井心豚牧場",
+      "published_at": null,
+      "duration_seconds": 127,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b069",
+  "source_generated_at": "2026-12-14T09:15:00Z"
+}

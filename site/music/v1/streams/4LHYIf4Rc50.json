@@ -1,0 +1,227 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "4LHYIf4Rc50",
+  "channel_id": "UCp6993wxpyDPHUpavwDFqgg",
+  "channel_name": "Tokino Sora",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】午後のお歌のじかーん【＃ときのそら生放送】",
+  "published_at": "2021-08-01T06:46:00Z",
+  "duration_seconds": 3974,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "ときのそら"
+  ],
+  "stream_summary_zh_tw": "時乃空（ときのそら）於午後舉行的輕鬆歌回直播。依公開歌單資料庫記錄，本場共演唱 9 首 Vocaloid、J-POP 與動畫歌曲，包含〈グッバイ宣言〉、〈涙そうそう〉、〈脳漿炸裂ガール〉、〈だから僕は音楽を辞めた〉、〈あの夢をなぞって〉、〈夏祭り〉、〈ブルーバード〉、〈ヴァンパイア〉與〈ただ君に晴れ〉。",
+  "track_count": 9,
+  "playable_track_count": 0,
+  "talk_chapter_count": 0,
+  "clip_count": 4,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_ef178c4249",
+      "start_seconds": 231,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "グッバイ宣言",
+      "title_canonical": "グッバイ宣言",
+      "original_artist": "Chinozo",
+      "singers": [
+        "ときのそら"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_e011d05649",
+      "start_seconds": 564,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "涙そうそう",
+      "title_canonical": "涙そうそう",
+      "original_artist": "夏川りみ",
+      "singers": [
+        "ときのそら"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_5a8582e8c9",
+      "start_seconds": 1065,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "脳漿炸裂ガール",
+      "title_canonical": "脳漿炸裂ガール",
+      "original_artist": "れるりり feat. 初音ミク・GUMI",
+      "singers": [
+        "ときのそら"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_1f041d138e",
+      "start_seconds": 1521,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "だから僕は音楽を辞めた",
+      "title_canonical": "だから僕は音楽を辞めた",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "ときのそら"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_9d5f18c955",
+      "start_seconds": 2052,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "あの夢をなぞって",
+      "title_canonical": "あの夢をなぞって",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "ときのそら"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_fe6510e93b",
+      "start_seconds": 2444,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "夏祭り",
+      "title_canonical": "夏祭り",
+      "original_artist": "Whiteberry",
+      "singers": [
+        "ときのそら"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_20e2fe7f10",
+      "start_seconds": 2844,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "ブルーバード",
+      "title_canonical": "ブルーバード",
+      "original_artist": "いきものがかり",
+      "singers": [
+        "ときのそら"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_797f1e86ee",
+      "start_seconds": 3329,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "ヴァンパイア",
+      "title_canonical": "ヴァンパイア",
+      "original_artist": "DECO*27",
+      "singers": [
+        "ときのそら"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "RtO4vaHwBbw",
+          "title": "【時乃空】 Cover歌回剪輯(ヴァンパイア/vampire)~ 下方有附時間軸網址~",
+          "channel_name": "空友ふうさん",
+          "published_at": null,
+          "duration_seconds": 67,
+          "source_start_seconds": 3329,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_ba0359d16e",
+      "start_seconds": 3733,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "ただ君に晴れ",
+      "title_canonical": "ただ君に晴れ",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "ときのそら"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [],
+  "clips": [
+    {
+      "clip_video_id": "Ep5PsAJlkZ4",
+      "title": "【ホロメンとあの頃に戻れる】懐メロシリーズ・Part9〈12年・13年〉",
+      "channel_name": "ホロライブゲーマーズ【切り抜き】",
+      "published_at": null,
+      "duration_seconds": 9898,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "STicL2kQjGg",
+      "title": "[Vtuber精華]被觀眾提醒歌單數字不對勁的空媽【Hololive中文】(時乃空)",
+      "channel_name": "羽月的行動烤肉攤",
+      "published_at": null,
+      "duration_seconds": 67,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "mvihJ7bpXmg",
+      "title": "Some Sora \"NUN NUN\" Noises That Make You Get DIABETE",
+      "channel_name": "Nikodem Ch.",
+      "published_at": null,
+      "duration_seconds": 30,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b074",
+  "source_generated_at": "2026-12-14T09:35:00Z"
+}

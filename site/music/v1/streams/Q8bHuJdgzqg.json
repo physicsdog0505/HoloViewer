@@ -1,0 +1,238 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "Q8bHuJdgzqg",
+  "channel_id": "UC7fk0CB07ly8oSl0aqKkqFg",
+  "channel_name": "Nakiri Ayame",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】花粉にダメージを食らい続けながら歌う配信",
+  "published_at": "2021-03-19T18:56:48Z",
+  "duration_seconds": 13014,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "百鬼あやめ"
+  ],
+  "stream_summary_zh_tw": "百鬼綾目在花粉症困擾下依然開台獻唱，共演唱 12 首動畫、VOCALOID 與 J-POP 歌曲（其中〈春泥棒〉因喉嚨狀況途中中斷），後半段進行長達約兩小時的超級留言感謝與雜談。",
+  "track_count": 12,
+  "playable_track_count": 12,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_aaa2cb58a6",
+      "start_seconds": 658,
+      "end_seconds": 894,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "空色デイズ",
+      "title_canonical": "空色デイズ",
+      "original_artist": "中川翔子",
+      "singers": [
+        "百鬼あやめ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_027731bd3b",
+      "start_seconds": 1136,
+      "end_seconds": 1366,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "oath sign",
+      "title_canonical": "oath sign",
+      "original_artist": "LiSA",
+      "singers": [
+        "百鬼あやめ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_e58b1f521b",
+      "start_seconds": 1683,
+      "end_seconds": 1897,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "十六夜涙",
+      "title_canonical": "十六夜涙",
+      "original_artist": "吉岡亜衣加",
+      "singers": [
+        "百鬼あやめ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_7947ed93e2",
+      "start_seconds": 2070,
+      "end_seconds": 2277,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "怪物",
+      "title_canonical": "怪物",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "百鬼あやめ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_fd78391795",
+      "start_seconds": 2385,
+      "end_seconds": 2546,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "春泥棒",
+      "title_canonical": "春泥棒",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "百鬼あやめ"
+      ],
+      "version_note": "途中中止 / 中斷",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_bb9518abe2",
+      "start_seconds": 2684,
+      "end_seconds": 2956,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Q&A リサイタル！",
+      "title_canonical": "Q&A リサイタル！",
+      "original_artist": "戸松遥",
+      "singers": [
+        "百鬼あやめ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_e290d796dd",
+      "start_seconds": 3190,
+      "end_seconds": 3489,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Ahoy!! 我ら宝鐘海賊団☆",
+      "title_canonical": "Ahoy!! 我ら宝鐘海賊団☆",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "百鬼あやめ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_5833d7b16b",
+      "start_seconds": 3953,
+      "end_seconds": 4208,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "白雪姫",
+      "title_canonical": "白雪姫",
+      "original_artist": "Flower",
+      "singers": [
+        "百鬼あやめ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_2439e95f32",
+      "start_seconds": 4458,
+      "end_seconds": 4662,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "嘘",
+      "title_canonical": "嘘",
+      "original_artist": "シド",
+      "singers": [
+        "百鬼あやめ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_6fdcbfad64",
+      "start_seconds": 4745,
+      "end_seconds": 4983,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "モノクロのキス",
+      "title_canonical": "モノクロのキス",
+      "original_artist": "シド",
+      "singers": [
+        "百鬼あやめ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_05395fce0e",
+      "start_seconds": 5158,
+      "end_seconds": 5527,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "さよならメモリーズ",
+      "title_canonical": "さよならメモリーズ",
+      "original_artist": "supercell",
+      "singers": [
+        "百鬼あやめ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_25c6c49a8c",
+      "start_seconds": 6218,
+      "end_seconds": 6490,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ドライフラワー",
+      "title_canonical": "ドライフラワー",
+      "original_artist": "優里",
+      "singers": [
+        "百鬼あやめ"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 324,
+      "end_seconds": 652,
+      "title_zh_tw": "開場近況與花粉症雜談",
+      "summary_zh_tw": "睽違約一個月開台，向觀眾訴說花粉症與喉嚨狀況。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 6518,
+      "end_seconds": 12917,
+      "title_zh_tw": "超級留言感謝與雜談",
+      "summary_zh_tw": "演唱完 12 首曲目後，進行長時間的超級留言讀信與互動。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b087",
+  "source_generated_at": "2026-12-14T10:48:34Z"
+}

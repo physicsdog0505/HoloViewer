@@ -1,0 +1,422 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "dxMiJVQVDfw",
+  "channel_id": "UChAnqc_AY5_I3Px5dig3X1Q",
+  "channel_name": "Inugami Korone",
+  "group": "JP",
+  "member_status": "active",
+  "title": "みんないつもありがとう～！！！歌う！！！！",
+  "published_at": "2021-02-01T17:00:05Z",
+  "duration_seconds": 12044,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Inugami Korone"
+  ],
+  "stream_summary_zh_tw": "戌神ころね的長篇感謝歌回，開場先進行音畫同步與延遲測試，隨後接連演唱從最新流行曲、懷舊搖滾、特攝動畫主題曲到演歌與聲線模仿的多元曲目，並在後半段讀完 Superchat 感謝 130 萬訂閱與預告後續實況。",
+  "track_count": 22,
+  "playable_track_count": 22,
+  "talk_chapter_count": 5,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_f8cde698ad",
+      "start_seconds": 425,
+      "end_seconds": 574,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ゲッターロボ!",
+      "title_canonical": "ゲッターロボ!",
+      "original_artist": "ささきいさお",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": "音畫同步測試斷續清唱",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_5a2c63ecbb",
+      "start_seconds": 745,
+      "end_seconds": 986,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夜に駆ける",
+      "title_canonical": "夜に駆ける",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_7df22f236a",
+      "start_seconds": 1115,
+      "end_seconds": 1224,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ぺこらんだむぶれいん!",
+      "title_canonical": "ぺこらんだむぶれいん!",
+      "original_artist": "兎田ぺこら",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_09fdc8b367",
+      "start_seconds": 1689,
+      "end_seconds": 1853,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "カサブタ",
+      "title_canonical": "カサブタ",
+      "original_artist": "千綿ヒデノリ",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_72b30cffbb",
+      "start_seconds": 2355,
+      "end_seconds": 2598,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "波乗りジョニー",
+      "title_canonical": "波乗りジョニー",
+      "original_artist": "桑田佳祐",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_4241334512",
+      "start_seconds": 2646,
+      "end_seconds": 2873,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "もしも君が泣くならば",
+      "title_canonical": "もしも君が泣くならば",
+      "original_artist": "GOING STEADY",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_bfdb59c09a",
+      "start_seconds": 3010,
+      "end_seconds": 3199,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "仮面ライダーAGITO",
+      "title_canonical": "仮面ライダーAGITO",
+      "original_artist": "石原慎一",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_be9132c6fa",
+      "start_seconds": 3367,
+      "end_seconds": 3578,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "残酷な天使のテーゼ",
+      "title_canonical": "残酷な天使のテーゼ",
+      "original_artist": "高橋洋子",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_6fdcbfad64",
+      "start_seconds": 3831,
+      "end_seconds": 4047,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "モノクロのキス",
+      "title_canonical": "モノクロのキス",
+      "original_artist": "シド",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_5580776190",
+      "start_seconds": 4172,
+      "end_seconds": 4377,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "時の流れに身をまかせ",
+      "title_canonical": "時の流れに身をまかせ",
+      "original_artist": "テレサ・テン",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_7ca830d88f",
+      "start_seconds": 4561,
+      "end_seconds": 4743,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "津軽海峡・冬景色",
+      "title_canonical": "津軽海峡・冬景色",
+      "original_artist": "石川さゆり",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_11624d2a56",
+      "start_seconds": 4972,
+      "end_seconds": 5037,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "サザエさん",
+      "title_canonical": "サザエさん",
+      "original_artist": "宇野ゆう子",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": "カツオ声真似",
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_736446eedb",
+      "start_seconds": 5214,
+      "end_seconds": 5432,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "撲殺天使ドクロちゃん",
+      "title_canonical": "撲殺天使ドクロちゃん",
+      "original_artist": "ドクロちゃん (千葉紗子)",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_9071892fbf",
+      "start_seconds": 5544,
+      "end_seconds": 5747,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "いつも何度でも",
+      "title_canonical": "いつも何度でも",
+      "original_artist": "木村弓",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_77d2bf7461",
+      "start_seconds": 6016,
+      "end_seconds": 6200,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "あの鐘を鳴らすのはあなた",
+      "title_canonical": "あの鐘を鳴らすのはあなた",
+      "original_artist": "和田アキ子",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": "コロ助声真似",
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_77d2bf7461",
+      "start_seconds": 6255,
+      "end_seconds": 6316,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "あの鐘を鳴らすのはあなた",
+      "title_canonical": "あの鐘を鳴らすのはあなた",
+      "original_artist": "和田アキ子",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": "通常声線・後半",
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_ca7bdbbcdd",
+      "start_seconds": 6379,
+      "end_seconds": 6626,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "天城越え",
+      "title_canonical": "天城越え",
+      "original_artist": "石川さゆり",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_e290d796dd",
+      "start_seconds": 6776,
+      "end_seconds": 7059,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Ahoy!! 我ら宝鐘海賊団☆",
+      "title_canonical": "Ahoy!! 我ら宝鐘海賊団☆",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 19,
+      "song_id": "song_aed98194d8",
+      "start_seconds": 7618,
+      "end_seconds": 7884,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "白日",
+      "title_canonical": "白日",
+      "original_artist": "King Gnu",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 20,
+      "song_id": "song_a47aaf4c29",
+      "start_seconds": 7950,
+      "end_seconds": 8191,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "SUNNY DAY SONG",
+      "title_canonical": "SUNNY DAY SONG",
+      "original_artist": "μ's",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 21,
+      "song_id": "song_4536c46a54",
+      "start_seconds": 8585,
+      "end_seconds": 8825,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "僕たちはひとつの光",
+      "title_canonical": "僕たちはひとつの光",
+      "original_artist": "μ's",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 22,
+      "song_id": "song_1a8b0c051b",
+      "start_seconds": 10561,
+      "end_seconds": 10772,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハレ晴レユカイ",
+      "title_canonical": "ハレ晴レユカイ",
+      "original_artist": "平野綾・茅原実里・後藤邑子",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 123,
+      "end_seconds": 744,
+      "title_zh_tw": "開場麥克風與延遲測試",
+      "summary_zh_tw": "開場向觀眾打招呼，提到喉嚨有點癢並錄音檢查音畫同步延遲，期間斷續哼唱《ゲッターロボ!》測試。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1225,
+      "end_seconds": 1688,
+      "title_zh_tw": "尋找伴奏檔與 OBS 設定雜談",
+      "summary_zh_tw": "尋找《ハッピージャムジャム》伴奏檔未果，順便確認 OBS 錄影與音量設定。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1854,
+      "end_seconds": 2354,
+      "title_zh_tw": "調整畫面歌單文字特效",
+      "summary_zh_tw": "邊與觀眾閒聊邊調整直播畫面上歌單文字的漸層與配色。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 8830,
+      "end_seconds": 10560,
+      "title_zh_tw": "感謝 130 萬訂閱與讀 Superchat",
+      "summary_zh_tw": "唱完《僕たちはひとつの光》後感謝粉絲支持達成 130 萬訂閱，並唸讀大量 Superchat 與預告《MOTHER2》實況。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 10776,
+      "end_seconds": 12019,
+      "title_zh_tw": "片尾讀信與道別雜談",
+      "summary_zh_tw": "唱完《ハレ晴レユカイ》後繼續唸讀剩餘的 Superchat 並向觀眾道謝結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b093",
+  "source_generated_at": "2026-12-14T12:20:00Z"
+}

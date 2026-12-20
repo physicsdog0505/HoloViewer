@@ -1,0 +1,406 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "l_az0NPThvw",
+  "channel_id": "UCQ0UDLQCjY0rmuxCDE38FGg",
+  "channel_name": "Natsuiro Matsuri",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】かわいくうたうよ♡【ホロライブ/夏色まつり】",
+  "published_at": "2021-06-07T15:56:55Z",
+  "duration_seconds": 5967,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Natsuiro Matsuri"
+  ],
+  "stream_summary_zh_tw": "本場為夏色祭的輕鬆歌回，演唱多首可愛風格的動畫與流行曲目，曲間穿插病嬌主題雜談、動畫話題、髮型與服裝討論，以及學生時代吹奏樂部與工業高中的趣事，尾聲則進行超級留言感謝與近況分享。",
+  "track_count": 6,
+  "playable_track_count": 6,
+  "talk_chapter_count": 7,
+  "clip_count": 17,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_de031500d0",
+      "start_seconds": 234,
+      "end_seconds": 426,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シルヴプレジデント",
+      "title_canonical": "シルヴプレジデント",
+      "original_artist": "P丸様。",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "b7eLow8nJZ8",
+          "title": "【赤井はあと/夏色まつり/白上フブキ】1期生の3人でシル・ヴ・プレジデント【ホロライブ切り抜き】",
+          "channel_name": "Another One",
+          "published_at": null,
+          "duration_seconds": 194,
+          "source_start_seconds": 234,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_ccdaaea54b",
+      "start_seconds": 662,
+      "end_seconds": 863,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "お願いダーリン",
+      "title_canonical": "お願いダーリン",
+      "original_artist": "ナナホシ管弦楽団",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_bffb8e58f7",
+      "start_seconds": 980,
+      "end_seconds": 1217,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "星間飛行",
+      "title_canonical": "星間飛行",
+      "original_artist": "ランカ・リー (中島愛)",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "TiBJ_MJgXuM",
+          "title": "【夏色まつり】超時空要塞F 插曲『星間飛行』【歌枠/中日字幕】【夏色祭】",
+          "channel_name": "Claudia Li [Holo翻譯站]",
+          "published_at": null,
+          "duration_seconds": 238,
+          "source_start_seconds": 980,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_4bdd38ed74",
+      "start_seconds": 1586,
+      "end_seconds": 1855,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "恋愛サーキュレーション",
+      "title_canonical": "恋愛サーキュレーション",
+      "original_artist": "千石撫子 (花澤香菜)",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_ab5df6e50f",
+      "start_seconds": 2141,
+      "end_seconds": 2387,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "気まぐれロマンティック",
+      "title_canonical": "気まぐれロマンティック",
+      "original_artist": "いきものがかり",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_d1bce572dc",
+      "start_seconds": 2927,
+      "end_seconds": 3188,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Snow halation",
+      "title_canonical": "Snow halation",
+      "original_artist": "μ's",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 117,
+      "end_seconds": 234,
+      "title_zh_tw": "開場問候與選曲說明",
+      "summary_zh_tw": "向觀眾打招呼並預告本場將以可愛風格的歌曲為主。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 426,
+      "end_seconds": 662,
+      "title_zh_tw": "病嬌與吃醋話題閒聊",
+      "summary_zh_tw": "延續第一首歌的氛圍，與聊天室聊起病嬌與嫉妒心等話題。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 863,
+      "end_seconds": 980,
+      "title_zh_tw": "曲間互動與下一首準備",
+      "summary_zh_tw": "回應觀眾留言並準備下一首歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1217,
+      "end_seconds": 1586,
+      "title_zh_tw": "經典動畫作品閒聊",
+      "summary_zh_tw": "與觀眾聊到新世紀福音戰士、航海王、銀魂等動畫話題。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1855,
+      "end_seconds": 2141,
+      "title_zh_tw": "髮型與角色扮演話題",
+      "summary_zh_tw": "討論喜愛的髮型與相關裝扮趣事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2387,
+      "end_seconds": 2927,
+      "title_zh_tw": "吹奏樂部與工業高中回憶",
+      "summary_zh_tw": "分享學生時期參加吹奏樂社團與就讀工業高中的經歷。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 3188,
+      "end_seconds": 5966,
+      "title_zh_tw": "結束感言與超級留言讀念",
+      "summary_zh_tw": "演唱結束後讀念超級留言，聊到義大利麵、健身環、周邊商品與三週年話題。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "AKyKhGA0vMY",
+      "title": "高中吃飯時間都自己單獨吃飯、邊滑手機的祭妹【夏色祭】【hololive中文】 【Vtuber精華】【夏色まつり】 【馬自立】",
+      "channel_name": "角卷綿羊x赤井心豚牧場",
+      "published_at": null,
+      "duration_seconds": 141,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "AOx_m7r88l4",
+      "title": "地雷臭が消えてパパ活女子にランクアップする夏色まつり【ホロライブ切り抜き】",
+      "channel_name": "ホロライブ切り抜きCH・ゆにーん",
+      "published_at": null,
+      "duration_seconds": 84,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "E0wXOP7MKWU",
+      "title": "【Hololive 夏色祭】馬自立只想你關注她一人",
+      "channel_name": "路過的烤肉柴",
+      "published_at": null,
+      "duration_seconds": 150,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "H4BcDcg1I1U",
+      "title": "現在不登校の子に厳しいようで優しい考えを語る、夏色まつり",
+      "channel_name": "ホロライブジュース",
+      "published_at": null,
+      "duration_seconds": 383,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Nr9e0MdPZS0",
+      "title": "【JUN2021】Matsuri Cried Out Of Sudden (Jokily)【夏色まつり/hololive ENG SUB】",
+      "channel_name": "[HMSCF] ピタ君ch.",
+      "published_at": null,
+      "duration_seconds": 183,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "SONTTA5APCM",
+      "title": "Мацури - электрик 2-го разряда в реале. Серьёзно. [Hololive RU SUB]",
+      "channel_name": "Chotto!",
+      "published_at": null,
+      "duration_seconds": 180,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "SVU6dCTW9f4",
+      "title": "【ホロライブ切り抜き】可愛くてちょっと怖いメンヘラまつりちゃん【夏色まつり】",
+      "channel_name": "みにホロ!",
+      "published_at": null,
+      "duration_seconds": 190,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "VLnjr2BTFPY",
+      "title": "【Vtuber精華xHololive中文】善於嫉妒夏色祭【夏色まつり】",
+      "channel_name": "DD的燒肉屋台",
+      "published_at": null,
+      "duration_seconds": 74,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "VosVwz3bORQ",
+      "title": "Natsuiro Matsuri mentions her school life【Eng Sub / Gap moe / hololive】",
+      "channel_name": "Yuri Shizu",
+      "published_at": null,
+      "duration_seconds": 372,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Wo5Tp2Z6LEE",
+      "title": "🏮[烤肉影片]消除地雷味,可是很像援氣少女的夏色まつり(危",
+      "channel_name": "桃源三橘義",
+      "published_at": null,
+      "duration_seconds": 105,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "hu_dctYQGDA",
+      "title": "【JUN2021】Matsuri's Advice on How You Can Return to School after Truancy【夏色まつり/hololive ENG SUB】",
+      "channel_name": "[HMSCF] ピタ君ch.",
+      "published_at": null,
+      "duration_seconds": 400,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "kE0zgkxMeD4",
+      "title": "Matsuri Cries After Being Called “Such a Pain\"",
+      "channel_name": "Hololive in English and Japanese",
+      "published_at": null,
+      "duration_seconds": 118,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "szX2jOdsZDk",
+      "title": "【夏色まつり】給還在讀書的你們,祭發自內心的一席話!【Hololive精華/中文翻譯】【夏色祭/Vtuber】",
+      "channel_name": "Nicholas",
+      "published_at": null,
+      "duration_seconds": 395,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "vFN1NVqcGKI",
+      "title": "【Eng Sub】Natsuiro Matsuri's Surprising Skills【hololive】",
+      "channel_name": "Yuri Shizu",
+      "published_at": null,
+      "duration_seconds": 123,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ypymkDSLYew",
+      "title": "🏮[烤肉影片]關於祭的學生時代",
+      "channel_name": "桃源三橘義",
+      "published_at": null,
+      "duration_seconds": 334,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b079",
+  "source_generated_at": "2026-12-14T10:15:00Z"
+}

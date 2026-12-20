@@ -1,0 +1,218 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "2kmA8A20yMQ",
+  "channel_id": "UCtyWhCj3AqKh2dXctLkDtng",
+  "channel_name": "Ichijou Ririka",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【#ReGLOSS歌枠リレー】七夕のリクエスト歌枠🎶初出曲多め！！【#一条莉々華/ hololive DEV_IS ReGLOSS #ホロライブ】",
+  "published_at": "2024-07-07T11:23:51Z",
+  "duration_seconds": 1806,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "一条莉々華"
+  ],
+  "stream_summary_zh_tw": "一条莉々華作為 ReGLOSS 七夕歌枠リレー首棒的個人歌回，連續演唱 6 首涵蓋動畫主題曲、夏日祭典曲與 Hololive 團體曲的曲目。",
+  "track_count": 6,
+  "playable_track_count": 6,
+  "talk_chapter_count": 1,
+  "clip_count": 6,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_b03d95f58f",
+      "start_seconds": 68,
+      "end_seconds": 331,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ANIMA",
+      "title_canonical": "ANIMA",
+      "original_artist": "ReoNa",
+      "singers": [
+        "一条莉々華"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "dC9uKNGg_xg",
+          "title": "【歌詞付き】ANIMA・ReoNa【一条莉々華/歌枠(2024/7/7)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 266,
+          "source_start_seconds": 68,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_fe6510e93b",
+      "start_seconds": 369,
+      "end_seconds": 590,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "夏祭り",
+      "title_canonical": "夏祭り",
+      "original_artist": "Whiteberry",
+      "singers": [
+        "一条莉々華"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "W9zLDCQfbFY",
+          "title": "【歌詞付き】夏祭り(Natsu matsuri)・Whiteberry【一条莉々華/歌枠(2024/7/7)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 221,
+          "source_start_seconds": 369,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_bd92482deb",
+      "start_seconds": 618,
+      "end_seconds": 744,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "酔いどれ知らず",
+      "title_canonical": "酔いどれ知らず",
+      "original_artist": "Kanaria",
+      "singers": [
+        "一条莉々華"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "5rctnEcUxQ4",
+          "title": "【歌詞付き】酔いどれ知らず(yoidoreshirazu)・Kanaria【一条莉々華/歌枠(2024/7/7)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 135,
+          "source_start_seconds": 618,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_b9506b5c48",
+      "start_seconds": 812,
+      "end_seconds": 1030,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "crossing field",
+      "title_canonical": "crossing field",
+      "original_artist": "LiSA",
+      "singers": [
+        "一条莉々華"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "YQsoNzlr-Bw",
+          "title": "【歌詞付き】crossing field・LiSA【一条莉々華/歌枠(2024/7/7)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 248,
+          "source_start_seconds": 812,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_48050c149b",
+      "start_seconds": 1131,
+      "end_seconds": 1470,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "君の知らない物語",
+      "title_canonical": "君の知らない物語",
+      "original_artist": "supercell",
+      "singers": [
+        "一条莉々華"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "Ez6r2QHUNm8",
+          "title": "【Romaji lyrics】君の知らない物語(kiminoshiranaimonogatari)・supercell【IchijouRirika/stream(2024/7/7)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 337,
+          "source_start_seconds": 1131,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_1aa47a8f60",
+      "start_seconds": 1545,
+      "end_seconds": 1785,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Our Bright Parade",
+      "title_canonical": "Our Bright Parade",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "一条莉々華"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "LpA6y0sGim4",
+          "title": "【歌詞付き】Our Bright Parade short ver.・hololive IDOL PROJECT【一条莉々華/歌枠(2024/7/7)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 198,
+          "source_start_seconds": 1545,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 68,
+      "title_zh_tw": "開場問候與歌回接力介紹",
+      "summary_zh_tw": "一条莉々華作為接力首棒開場問候觀眾。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w3-b014",
+  "source_generated_at": "2026-12-14T05:28:00Z"
+}

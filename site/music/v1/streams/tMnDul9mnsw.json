@@ -1,0 +1,286 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "tMnDul9mnsw",
+  "channel_id": "UCvzGlP9oQwU--Y0r9id_jnA",
+  "channel_name": "Oozora Subaru",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【#生スバル】#歌枠から逃げるな！　：sing song【ホロライブ/大空スバル】",
+  "published_at": "2023-03-08T12:10:58Z",
+  "duration_seconds": 3731,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Oozora Subaru"
+  ],
+  "stream_summary_zh_tw": "大空昴響應「#歌枠から逃げるな！」主題舉辦的熱血歌回，開場自嘲太久沒開歌回導致設定生疏、甚至連怎麼寫畫面歌單都不太習慣。全場演唱〈ようこそジャパリパークへ〉、〈Doggy god's street〉、〈ジョジョ 〜その血の運命〜〉、〈花の塔〉、〈檄! 帝国華撃団〉等曲目；期間〈ギターと孤独と青い惑星〉一度因資料錯誤中斷，最後成功雪恥並以〈Q&Aリサイタル！〉畫下句點。",
+  "track_count": 11,
+  "playable_track_count": 11,
+  "talk_chapter_count": 10,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_ad03dec962",
+      "start_seconds": 412,
+      "end_seconds": 615,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "どうぶつビスケッツ×PPP - ようこそジャパリパークへ",
+      "title_canonical": "ようこそジャパリパークへ",
+      "original_artist": "どうぶつビスケッツ×PPP",
+      "singers": [
+        "Oozora Subaru"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_77e4212e05",
+      "start_seconds": 826,
+      "end_seconds": 1030,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "戌神ころね - Doggy god's street",
+      "title_canonical": "Doggy god's street",
+      "original_artist": "戌神ころね",
+      "singers": [
+        "Oozora Subaru"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_ac859d6201",
+      "start_seconds": 1106,
+      "end_seconds": 1367,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "富永TOMMY弘明 - ジョジョ 〜その血の運命〜",
+      "title_canonical": "ジョジョ 〜その血の運命〜",
+      "original_artist": "富永TOMMY弘明",
+      "singers": [
+        "Oozora Subaru"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_ef9b05a149",
+      "start_seconds": 1403,
+      "end_seconds": 1515,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "結束バンド - ギターと孤独と青い惑星",
+      "title_canonical": "ギターと孤独と青い惑星",
+      "original_artist": "結束バンド",
+      "singers": [
+        "Oozora Subaru"
+      ],
+      "version_note": "途中停止（データエラー）",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_63799ee32e",
+      "start_seconds": 1593,
+      "end_seconds": 1866,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "さユり - 花の塔",
+      "title_canonical": "花の塔",
+      "original_artist": "さユり",
+      "singers": [
+        "Oozora Subaru"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_0016f34e66",
+      "start_seconds": 2009,
+      "end_seconds": 2301,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "day after tomorrow - Starry Heavens",
+      "title_canonical": "Starry Heavens",
+      "original_artist": "day after tomorrow",
+      "singers": [
+        "Oozora Subaru"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_69afb122fa",
+      "start_seconds": 2336,
+      "end_seconds": 2505,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "横山智佐＆帝国歌劇団 - 檄! 帝国華撃団",
+      "title_canonical": "檄! 帝国華撃団",
+      "original_artist": "横山智佐＆帝国歌劇団",
+      "singers": [
+        "Oozora Subaru"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_2d7d13d3c5",
+      "start_seconds": 2525,
+      "end_seconds": 2775,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "高橋瞳 - 青空のナミダ",
+      "title_canonical": "青空のナミダ",
+      "original_artist": "高橋瞳",
+      "singers": [
+        "Oozora Subaru"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_ef9b05a149",
+      "start_seconds": 2810,
+      "end_seconds": 3040,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "結束バンド - ギターと孤独と青い惑星",
+      "title_canonical": "ギターと孤独と青い惑星",
+      "original_artist": "結束バンド",
+      "singers": [
+        "Oozora Subaru"
+      ],
+      "version_note": "リベンジ",
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_409dc868a5",
+      "start_seconds": 3167,
+      "end_seconds": 3360,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "MAISONdes feat. 花譜, ツミキ - トウキョウ・シャンディ・ランデヴ",
+      "title_canonical": "トウキョウ・シャンディ・ランデヴ",
+      "original_artist": "MAISONdes feat. 花譜, ツミキ",
+      "singers": [
+        "Oozora Subaru"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_bb9518abe2",
+      "start_seconds": 3424,
+      "end_seconds": 3710,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "戸松遥 - Q&Aリサイタル！",
+      "title_canonical": "Q&Aリサイタル！",
+      "original_artist": "戸松遥",
+      "singers": [
+        "Oozora Subaru"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 149,
+      "end_seconds": 412,
+      "title_zh_tw": "開場立志不逃避歌回與音量調整",
+      "summary_zh_tw": "把「不逃避歌回」定為今年目標之一，因為太久沒開歌回連麥克風與回音調整都顯得手忙腳亂。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 615,
+      "end_seconds": 826,
+      "title_zh_tw": "手機回音烏龍、手寫歌單與伴奏異常",
+      "summary_zh_tw": "發現手機正播放自己的直播而尷尬關掉，苦惱歌單排版時又遇上〈ギターと孤独と青い惑星〉伴奏沒聲音，只好先改唱沁音的原創曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1030,
+      "end_seconds": 1106,
+      "title_zh_tw": "〈Doggy god's street〉感想與下首預告",
+      "summary_zh_tw": "稱讚這首曲子讓人充滿快樂能量，接著挑戰低音域的〈ジョジョ 〜その血の運命〜〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1367,
+      "end_seconds": 1403,
+      "title_zh_tw": "忘關 BGM 道歉與再次嘗試",
+      "summary_zh_tw": "發現剛才一直開著雜談 BGM 唱歌而連忙道歉，隨後正式嘗試〈ギターと孤独と青い惑星〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1515,
+      "end_seconds": 1593,
+      "title_zh_tw": "資料錯誤中斷與改唱〈花の塔〉",
+      "summary_zh_tw": "因伴奏資料錯誤導致歌曲中斷，承諾留到後半段再重唱一次，先行改唱降 Key 的〈花の塔〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 1866,
+      "end_seconds": 2009,
+      "title_zh_tw": "歌單畫面操作手忙腳亂",
+      "summary_zh_tw": "邊更新畫面上的歌單邊吐槽自己太不習慣開歌回，隨後進入高難度的〈Starry Heavens〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 2301,
+      "end_seconds": 2336,
+      "title_zh_tw": "高音消耗感想與〈檄! 帝国華撃団〉前奏",
+      "summary_zh_tw": "唱完〈Starry Heavens〉直呼太累，接著選唱懷舊熱血的〈檄! 帝国華撃団〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 2775,
+      "end_seconds": 2810,
+      "title_zh_tw": "雪恥〈ギターと孤独と青い惑星〉準備",
+      "summary_zh_tw": "重新挑戰稍早因錯誤而中斷的〈ギターと孤独と青い惑星〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 3040,
+      "end_seconds": 3167,
+      "title_zh_tw": "雪恥成功與觀眾點歌挑選",
+      "summary_zh_tw": "順利唱完成功雪恥並向觀眾確認歌名，最後應觀眾點歌挑中〈トウキョウ・シャンディ・ランデヴ〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 3360,
+      "end_seconds": 3424,
+      "title_zh_tw": "「力量硬撐」心得與壓軸曲宣布",
+      "summary_zh_tw": "笑稱剛才學會了用「力量硬撐」唱上高音的技巧，並宣布最後一首歌為〈Q&Aリサイタル！〉。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b025",
+  "source_generated_at": "2026-12-14T10:34:15Z"
+}

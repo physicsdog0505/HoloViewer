@@ -1,0 +1,294 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "oyekkU7zdXU",
+  "channel_id": "UCK9V2B22uJYu3N7eR_BT9QA",
+  "channel_name": "Omaru Polka",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠/KARAOKE】軽めのGeriraの配信ですけれどもね～～～～～～【尾丸ポルカ/ホロライブ】",
+  "published_at": "2024-04-22T11:05:10Z",
+  "duration_seconds": 5316,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "尾丸ポルカ"
+  ],
+  "stream_summary_zh_tw": "尾丸波爾卡的突襲歌回直播，開場雜談後演唱了《アニマル》、《お願いマッスル》、《ダーリンダンス》、《ココロオドル》、《Rising Hope》、《青空のラプソディ》、《シンデレラ》與《ハム太郎とっとこうた》等共 16 首可確認曲目，節奏輕快熱鬧。",
+  "track_count": 16,
+  "playable_track_count": 0,
+  "talk_chapter_count": 1,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_63c8d9371f",
+      "start_seconds": 242,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "アニマル",
+      "title_canonical": "アニマル",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_7e667d9d69",
+      "start_seconds": 530,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "お願いマッスル",
+      "title_canonical": "お願いマッスル",
+      "original_artist": "紗倉ひびき・街雄鳴造",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_fd9f635288",
+      "start_seconds": 900,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "ダーリンダンス",
+      "title_canonical": "ダーリンダンス",
+      "original_artist": "かいりきベア",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_702100aa02",
+      "start_seconds": 1495,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "ココロオドル",
+      "title_canonical": "ココロオドル",
+      "original_artist": "nobodyknows+",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_5c5d050f7e",
+      "start_seconds": 1791,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "はなまるぴっぴはよいこだけ",
+      "title_canonical": "はなまるぴっぴはよいこだけ",
+      "original_artist": "A応P",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_9400c5666c",
+      "start_seconds": 2110,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "オリオンをなぞる",
+      "title_canonical": "オリオンをなぞる",
+      "original_artist": "UNISON SQUARE GARDEN",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_283012b50d",
+      "start_seconds": 2400,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "サウダージ",
+      "title_canonical": "サウダージ",
+      "original_artist": "ポルノグラフィティ",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_2315e34563",
+      "start_seconds": 2741,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "ベノム",
+      "title_canonical": "ベノム",
+      "original_artist": "かいりきベア",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_40d9c6c3aa",
+      "start_seconds": 3002,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "Rising Hope",
+      "title_canonical": "Rising Hope",
+      "original_artist": "LiSA",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_027731bd3b",
+      "start_seconds": 3370,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "oath sign",
+      "title_canonical": "oath sign",
+      "original_artist": "LiSA",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_ef5d78154e",
+      "start_seconds": 3854,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "終結の園へ",
+      "title_canonical": "終結の園へ",
+      "original_artist": "林原めぐみ",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_34777e9fe3",
+      "start_seconds": 4087,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "透明人間",
+      "title_canonical": "透明人間",
+      "original_artist": "東京事変",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_b733cf24f0",
+      "start_seconds": 4362,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "青空のラプソディ",
+      "title_canonical": "青空のラプソディ",
+      "original_artist": "fhána",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_2d4ed9990b",
+      "start_seconds": 4733,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "シンデレラ",
+      "title_canonical": "シンデレラ",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_eb7e61e975",
+      "start_seconds": 4952,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "セツナトリップ",
+      "title_canonical": "セツナトリップ",
+      "original_artist": "Last Note.",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_a55f43588d",
+      "start_seconds": 5205,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "ハム太郎とっとこうた",
+      "title_canonical": "ハム太郎とっとこうた",
+      "original_artist": "ハムちゃんず",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 242,
+      "title_zh_tw": "",
+      "summary_zh_tw": "開場問候與突襲歌回雜談",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w3-b019",
+  "source_generated_at": "2026-12-14T07:00:00Z"
+}

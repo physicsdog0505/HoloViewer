@@ -1,0 +1,286 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "aUQctvx1J40",
+  "channel_id": "UCAWSyEs_Io8MtpY3m-zqILA",
+  "channel_name": "Momosuzu Nene",
+  "group": "JP",
+  "member_status": "active",
+  "title": "ボイトレ行って学びを得た歌枠【 桃鈴ねね / hololive 】",
+  "published_at": "2024-12-12T15:37:14Z",
+  "duration_seconds": 6744,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "partial_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "桃鈴ねね"
+  ],
+  "stream_summary_zh_tw": "桃鈴ねね分享歌唱訓練後的心得歌回，嘗試更細膩地詮釋歌詞情感與抒情曲風，同時向 125 萬訂閱目標邁進，並穿插多首拿手快歌與高人氣翻唱曲。",
+  "track_count": 15,
+  "playable_track_count": 15,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_46645a5161",
+      "start_seconds": 500,
+      "end_seconds": 695,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "恋愛裁判",
+      "title_canonical": "恋愛裁判",
+      "original_artist": "40mP",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_37504c756c",
+      "start_seconds": 736,
+      "end_seconds": 911,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Rolling star",
+      "title_canonical": "Rolling star",
+      "original_artist": "YUI",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_12006cec48",
+      "start_seconds": 1600,
+      "end_seconds": 1785,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "勇者",
+      "title_canonical": "勇者",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_0816a8ddda",
+      "start_seconds": 1911,
+      "end_seconds": 2230,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "瞬き",
+      "title_canonical": "瞬き",
+      "original_artist": "back number",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_f978a508a1",
+      "start_seconds": 2367,
+      "end_seconds": 2540,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "炎",
+      "title_canonical": "炎",
+      "original_artist": "LiSA",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_deb257826d",
+      "start_seconds": 2633,
+      "end_seconds": 2851,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "誇り高きアイドル",
+      "title_canonical": "誇り高きアイドル",
+      "original_artist": "HoneyWorks feat. Kotoha",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_baa7d423de",
+      "start_seconds": 3003,
+      "end_seconds": 3306,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "from Y to Y",
+      "title_canonical": "from Y to Y",
+      "original_artist": "ジミーサムP",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_802eca5f35",
+      "start_seconds": 3443,
+      "end_seconds": 3560,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ド屑",
+      "title_canonical": "ド屑",
+      "original_artist": "なきそ",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_8147b990c6",
+      "start_seconds": 3591,
+      "end_seconds": 3804,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "晩餐歌",
+      "title_canonical": "晩餐歌",
+      "original_artist": "tuki.",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_a94c5a9e37",
+      "start_seconds": 3824,
+      "end_seconds": 4074,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "春擬き",
+      "title_canonical": "春擬き",
+      "original_artist": "やなぎなぎ",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_dbb8c49f38",
+      "start_seconds": 4120,
+      "end_seconds": 4360,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "かわいいだけじゃだめですか?",
+      "title_canonical": "かわいいだけじゃだめですか?",
+      "original_artist": "CUTIE STREET",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_98f1806a29",
+      "start_seconds": 4943,
+      "end_seconds": 5102,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ビビデバ",
+      "title_canonical": "ビビデバ",
+      "original_artist": "星街すいせい",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_8031123137",
+      "start_seconds": 5210,
+      "end_seconds": 5393,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "阿修羅ちゃん",
+      "title_canonical": "阿修羅ちゃん",
+      "original_artist": "Ado",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_b0270bd660",
+      "start_seconds": 5512,
+      "end_seconds": 5777,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "美人",
+      "title_canonical": "美人",
+      "original_artist": "ちゃんみな",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_acdcf15790",
+      "start_seconds": 5782,
+      "end_seconds": 6161,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "スパークル",
+      "title_canonical": "スパークル",
+      "original_artist": "RADWIMPS",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": null,
+      "title_zh_tw": "開場失誤與歌唱訓練心得分享",
+      "summary_zh_tw": "桃鈴ねね發現 OBS 早已開播而害羞開場，並分享近期上歌唱課被老師建議多思考歌詞含意與控制音量的學習心得。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 0,
+      "end_seconds": null,
+      "title_zh_tw": "125 萬訂閱里程碑與獅白合作預告",
+      "summary_zh_tw": "演唱結束後感謝新增訂閱者與會員，並預告 14 日將與獅白ぼたん進行久違的雙人遊戲聯動。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w3-b004",
+  "source_generated_at": "2026-12-13T19:25:00Z"
+}

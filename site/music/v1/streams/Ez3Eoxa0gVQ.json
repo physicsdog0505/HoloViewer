@@ -1,0 +1,150 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "Ez3Eoxa0gVQ",
+  "channel_id": "UC6eWCld0KwmyHFbAqK3V-Rw",
+  "channel_name": "Hakui Koyori",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】？？？お披露目✨七夕に願いが叶う！？歌枠🎶-Singing-【博衣こより/ホロライブ】",
+  "published_at": "2022-07-07T13:56:18Z",
+  "duration_seconds": 9605,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Hakui Koyori"
+  ],
+  "stream_summary_zh_tw": "博衣こより於七夕舉辦的特別歌回兼兩項新事物公開配信。她透過歌單首字藏頭拼出「おへやほしい（想要房間）」的七夕願望，依序演唱六首歌曲後正式公開全新專屬研究室房間與新購入的音響設備，後半段則進行觀眾互動與超級留言感謝。",
+  "track_count": 6,
+  "playable_track_count": 6,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_9e50174c33",
+      "start_seconds": 373,
+      "end_seconds": 616,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "おちゃめ機能",
+      "title_canonical": "おちゃめ機能",
+      "original_artist": "ゴジマジP feat. 重音テト",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_7eb194c325",
+      "start_seconds": 851,
+      "end_seconds": 1102,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ヘミソフィア",
+      "title_canonical": "ヘミソフィア",
+      "original_artist": "坂本真綾",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_1568f7ff30",
+      "start_seconds": 1318,
+      "end_seconds": 1508,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "やさしいキスをして",
+      "title_canonical": "やさしいキスをして",
+      "original_artist": "DREAMS COME TRUE",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_c85ef5780a",
+      "start_seconds": 1740,
+      "end_seconds": 1962,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "微笑みの爆弾",
+      "title_canonical": "微笑みの爆弾",
+      "original_artist": "馬渡松子",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_00deda5f22",
+      "start_seconds": 2245,
+      "end_seconds": 2401,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "シンデレラ",
+      "title_canonical": "シンデレラ",
+      "original_artist": "DECO*27 feat. 初音ミク",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_04ca5db4d2",
+      "start_seconds": 2588,
+      "end_seconds": 2899,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "射手座☆午後九時Don't be late",
+      "title_canonical": "射手座☆午後九時Don't be late",
+      "original_artist": "シェリル・ノーム starring May'n",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 373,
+      "title_zh_tw": "開場與七夕願望企劃說明",
+      "summary_zh_tw": "播放待機片頭後問候觀眾，說明七夕歌回與將公開兩項新事物的企劃，並先澄清並非新衣裝。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 2899,
+      "end_seconds": 3890,
+      "title_zh_tw": "揭曉藏頭願望、新房間與新音響設備",
+      "summary_zh_tw": "揭開六首歌首字「おへやほしい」藏頭，公開全新研究室背景與各種小物機關，並示範新購入音響器材的音質差異。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 3890,
+      "end_seconds": 9604,
+      "title_zh_tw": "超級留言感謝與雜談",
+      "summary_zh_tw": "在新房間內邊聊過往趣事、周邊與聯名咖啡廳構想，邊唸讀並感謝觀眾的超級留言。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b044",
+  "source_generated_at": "2026-12-14T09:06:00Z"
+}

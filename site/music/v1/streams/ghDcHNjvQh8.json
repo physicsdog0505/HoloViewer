@@ -1,0 +1,246 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "ghDcHNjvQh8",
+  "channel_id": "UCdyqAaZDKHXg4Ahi7VENThQ",
+  "channel_name": "Shirogane Noel",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】VARKライブ前に歌って緊張をほぐすぞおおお🎶【白銀ノエル/ホロライブ】",
+  "published_at": "2023-04-21T12:56:35Z",
+  "duration_seconds": 6323,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Shirogane Noel"
+  ],
+  "stream_summary_zh_tw": "白銀ノエル於 VARK 演唱會《シンデレラswitch》前夕舉辦的舒壓歌回，使用新上線的 hololive JOYSOUND 卡拉 OK 應用程式演唱〈はっぴー〉、〈ココロオドル〉、〈シャカビーチ〉、〈KICK BACK〉、〈乙女解剖〉、〈ETERNAL BLAZE〉、〈月光花〉與〈酔いどれ知らず〉等 9 首曲目；後半場則長時段讀唸 Super Chat，分享演唱會舞蹈練習的緊張心情、食安經驗與近期配信排程。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 9,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_089d3ca32b",
+      "start_seconds": 2,
+      "end_seconds": 178,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "はっぴー",
+      "title_canonical": "はっぴー",
+      "original_artist": "白銀ノエル",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_702100aa02",
+      "start_seconds": 580,
+      "end_seconds": 793,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ココロオドル",
+      "title_canonical": "ココロオドル",
+      "original_artist": "nobodyknows+",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_d541b66577",
+      "start_seconds": 850,
+      "end_seconds": 1073,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シャカビーチ〜Laka Laka La〜",
+      "title_canonical": "シャカビーチ〜Laka Laka La〜",
+      "original_artist": "UVERworld",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_0029f1c9e8",
+      "start_seconds": 1236,
+      "end_seconds": 1415,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "KICK BACK",
+      "title_canonical": "KICK BACK",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_6c01255c9d",
+      "start_seconds": 1600,
+      "end_seconds": 1815,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "乙女解剖",
+      "title_canonical": "乙女解剖",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_83dfb1823c",
+      "start_seconds": 2090,
+      "end_seconds": 2275,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "太陽系デスコ",
+      "title_canonical": "太陽系デスコ",
+      "original_artist": "ナユタン星人",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_77179301cf",
+      "start_seconds": 2441,
+      "end_seconds": 2695,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ETERNAL BLAZE",
+      "title_canonical": "ETERNAL BLAZE",
+      "original_artist": "水樹奈々",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_20916d149e",
+      "start_seconds": 3010,
+      "end_seconds": 3218,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "月光花",
+      "title_canonical": "月光花",
+      "original_artist": "Janne Da Arc",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_bd92482deb",
+      "start_seconds": 3510,
+      "end_seconds": 3645,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "酔いどれ知らず",
+      "title_canonical": "酔いどれ知らず",
+      "original_artist": "Kanaria",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 179,
+      "end_seconds": 580,
+      "title_zh_tw": "開場問候、明日 VARK 演唱會宣傳與牡蠣話題",
+      "summary_zh_tw": "白銀ノエル問候觀眾，宣傳明日與癒月ちょこ合演的 VARK 演唱會《シンデレラswitch》，並笑談為了保護腸胃與行程而忍痛忌口不敢吃牡蠣。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 794,
+      "end_seconds": 850,
+      "title_zh_tw": "合唱氣氛感想與點選下一首",
+      "summary_zh_tw": "笑稱自己一人唱不出原曲合唱的氣勢，接著挑選同樣充滿夏威夷與海灘氛圍的 UVERworld 名曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1074,
+      "end_seconds": 1236,
+      "title_zh_tw": "搜尋〈インフェルノ〉未果改唱米津玄師",
+      "summary_zh_tw": "原本想唱〈インフェルノ〉但卡拉 OK App 暫未收錄，改選觀眾點的〈KICK BACK〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1416,
+      "end_seconds": 1600,
+      "title_zh_tw": "伴奏品質讚嘆與明日演唱會再次宣傳",
+      "summary_zh_tw": "稱讚 App 伴奏合聲太專業差點搶走主唱風頭，隨後選唱 DECO*27 的曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1816,
+      "end_seconds": 2090,
+      "title_zh_tw": "歌詞吐槽與學生時代實驗回憶",
+      "summary_zh_tw": "對〈乙女解剖〉大膽歌詞感到佩服，並分享學生時期做酒精分解酵素基因檢測實驗時收集唾液的逗趣陰影。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2276,
+      "end_seconds": 2441,
+      "title_zh_tw": "回顧 1st fes. 與回應水樹奈奈點歌",
+      "summary_zh_tw": "回顧在 1st fes. 曾唱過〈太陽系デスコ〉，看到觀眾點歌後決定挑戰高難度的〈ETERNAL BLAZE〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 2696,
+      "end_seconds": 3010,
+      "title_zh_tw": "水樹奈奈作詞功力與《怪醫黑傑克》回憶",
+      "summary_zh_tw": "佩服水樹奈奈獨特的漢字讀音作詞風格與過往聽專輯的回憶，接著聊到 2000 年代動畫並挑選《怪醫黑傑克》主題曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 3219,
+      "end_seconds": 3510,
+      "title_zh_tw": "皮諾可與雙胞胎往事、切換近期熱門曲",
+      "summary_zh_tw": "由《怪醫黑傑克》的皮諾可聊到自己曾有「消失的雙胞胎」的經驗，隨後應年輕觀眾要求選唱近年的熱門 Vocaloid 曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 3646,
+      "end_seconds": 6322,
+      "title_zh_tw": "演唱會詳細資訊與 Super Chat 感謝雜談",
+      "summary_zh_tw": "結束歌唱環節後，詳細說明明日 VARK 演唱會的開演時間、存檔與練舞的緊張心情，並長時段讀唸 Super Chat，暢聊過往食物中毒教訓、Switch 抽籤、飲食與下週實況排程。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b022",
+  "source_generated_at": "2026-12-14T10:12:00Z"
+}

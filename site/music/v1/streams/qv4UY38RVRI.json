@@ -1,0 +1,177 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "qv4UY38RVRI",
+  "channel_id": "UCjLEmnpCNeisMxy134KPwWw",
+  "channel_name": "Kobo Kanaeru",
+  "group": "ID",
+  "member_status": "active",
+  "title": "【Karaoke】Nyanyi bareng yuk !! #ホロナツ歌枠リレー",
+  "published_at": "2025-07-25T23:23:44Z",
+  "duration_seconds": 1282,
+  "category": "collab_karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Kobo Kanaeru"
+  ],
+  "stream_summary_zh_tw": "本場為 Kobo Kanaeru 參與「#ホロナツ歌枠リレー」的夏日歌回接力，穿著泳裝造型搭配泳圈於海之家舞台接連演唱五首日語經典與夏日歌曲，節奏明快且氣氛歡樂，最後將接力棒交給下一棒的虎金妃笑虎。",
+  "track_count": 5,
+  "playable_track_count": 5,
+  "talk_chapter_count": 5,
+  "clip_count": 2,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_b06c9f7e22",
+      "start_seconds": 84,
+      "end_seconds": 377,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Shoujo Rei - MikitoP",
+      "title_canonical": "少女レイ",
+      "original_artist": "みきとP",
+      "singers": [
+        "Kobo Kanaeru"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_24ff5d285e",
+      "start_seconds": 390,
+      "end_seconds": 640,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Yumewo Kanaete Doraemon - mao",
+      "title_canonical": "夢をかなえてドラえもん",
+      "original_artist": "mao",
+      "singers": [
+        "Kobo Kanaeru"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_ba0359d16e",
+      "start_seconds": 652,
+      "end_seconds": 870,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Tada Kimi ni Hare - yorushika",
+      "title_canonical": "ただ君に晴れ",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Kobo Kanaeru"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_0d287e98c2",
+      "start_seconds": 892,
+      "end_seconds": 1102,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Summer Song - Yui",
+      "title_canonical": "SUMMER SONG",
+      "original_artist": "YUI",
+      "singers": [
+        "Kobo Kanaeru"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_952b300597",
+      "start_seconds": 1106,
+      "end_seconds": 1246,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Sayonara, Mata Itsuka! Kenshi Yonezu",
+      "title_canonical": "さよーならまたいつか！",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Kobo Kanaeru"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 84,
+      "title_zh_tw": "開場待機與準備",
+      "summary_zh_tw": "直播開頭的待機畫面，調整好設備後向觀眾打招呼並準備開始演唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 377,
+      "end_seconds": 390,
+      "title_zh_tw": "曲間轉場",
+      "summary_zh_tw": "迅速切換至第二首歌曲〈夢をかなえてドラえもん〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 640,
+      "end_seconds": 652,
+      "title_zh_tw": "曲間轉場",
+      "summary_zh_tw": "結束第二首演唱後立刻準備進入下一首曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 870,
+      "end_seconds": 892,
+      "title_zh_tw": "曲間轉場",
+      "summary_zh_tw": "簡短喘息並更新畫面歌單，介紹下一首為夏日歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1246,
+      "end_seconds": 1282,
+      "title_zh_tw": "結尾道別與交棒",
+      "summary_zh_tw": "感謝觀眾收看並預告下一棒由虎金妃笑虎接續開唱，隨後進入片尾待機畫面。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "I0C3h9wn50g",
+      "title": "コメントを一撃でノックアウトしたこぼちゃんの挨拶【2025/07/26 #shorts  #ホロライブ #ホロライブ切り抜き】",
+      "channel_name": "ホロライブの森【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 17,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "VG2Gjxvu0qg",
+      "title": "Kobo touching Lamy instinctively after seeing her is just too adorable!",
+      "channel_name": "VioleClips",
+      "published_at": null,
+      "duration_seconds": 139,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w2-b015",
+  "source_generated_at": "2026-12-14T00:36:00Z"
+}

@@ -1,0 +1,246 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "pmn4__EMsWM",
+  "channel_id": "UC9LSiN9hXI55svYEBrrK-tw",
+  "channel_name": "Isaki Riona",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【縦型雑談歌枠】今日もうたっていくぞおおお🎵【ホロライブ DEV_IS 響咲リオナ】",
+  "published_at": "2025-09-04T11:15:42Z",
+  "duration_seconds": 3693,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Isaki Riona"
+  ],
+  "stream_summary_zh_tw": "本場為響咲リオナ因隔天早起而臨時提早開啟的直式突擊歌回，恰逢出道滿 300 日，在與觀眾一同慶祝的歡樂氣氛中獻唱 10 首歌曲，曲目橫跨 Vocaloid、動畫名曲、RADWIMPS（Aimer 編曲版）、星街彗星與ちゃんみな作品。曲間除了分享近期聲樂訓練的心得與揣摩 Aimer 唱腔的過程，尾聲也宣傳個人〈SAD SONG〉翻唱、快速感謝 Super Chat 並號召觀眾一同前往收看癒月巧可的 7 週年紀念直播。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 7,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_637e72c3eb",
+      "start_seconds": 375,
+      "end_seconds": 513,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "KING",
+      "title_canonical": "KING",
+      "original_artist": "Kanaria",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_abcd0b86e2",
+      "start_seconds": 521,
+      "end_seconds": 755,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ハッピーシンセサイザ",
+      "title_canonical": "ハッピーシンセサイザ",
+      "original_artist": "EasyPop",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_cad69e2d32",
+      "start_seconds": 918,
+      "end_seconds": 1216,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ライオン",
+      "title_canonical": "ライオン",
+      "original_artist": "May'n / 中島愛",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_4f577b5395",
+      "start_seconds": 1254,
+      "end_seconds": 1542,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "打上花火",
+      "title_canonical": "打上花火",
+      "original_artist": "DAOKO × 米津玄師",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_d5042ba3fa",
+      "start_seconds": 1616,
+      "end_seconds": 1917,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "セプテンバーさん",
+      "title_canonical": "セプテンバーさん",
+      "original_artist": "RADWIMPS",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": "Aimer 編曲版",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_b7f5d268d8",
+      "start_seconds": 1987,
+      "end_seconds": 2178,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "天ノ弱",
+      "title_canonical": "天ノ弱",
+      "original_artist": "164",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_98f1806a29",
+      "start_seconds": 2256,
+      "end_seconds": 2430,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ビビデバ",
+      "title_canonical": "ビビデバ",
+      "original_artist": "星街すいせい",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_b0270bd660",
+      "start_seconds": 2549,
+      "end_seconds": 2720,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "美人",
+      "title_canonical": "美人",
+      "original_artist": "ちゃんみな",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_57a8892dbf",
+      "start_seconds": 2925,
+      "end_seconds": 3135,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ハレ晴レユカイ",
+      "title_canonical": "ハレ晴レユカイ",
+      "original_artist": "涼宮ハルヒ（平野綾）／長門有希（茅原実里）／朝比奈みくる（後藤邑子）",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_45fdc28e65",
+      "start_seconds": 3158,
+      "end_seconds": 3400,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "SAD SONG",
+      "title_canonical": "SAD SONG",
+      "original_artist": "ちゃんみな",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 373,
+      "title_zh_tw": "開場問候、突擊開台緣由與出道 300 日紀念",
+      "summary_zh_tw": "以開台曲與招牌問候開場，說明因隔天早起而臨時提早開突擊歌回，並與觀眾一同慶祝出道滿 300 天，挑選節奏輕快的歌曲揭開序幕。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 755,
+      "end_seconds": 916,
+      "title_zh_tw": "調整畫面歌單配色與曲間哼唱選曲",
+      "summary_zh_tw": "喝麥茶潤喉並把畫面上的歌單文字改為較好閱讀的藍色，接著隨興哼唱了幾段動畫曲後決定演唱〈ライオン〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1542,
+      "end_seconds": 1614,
+      "title_zh_tw": "夏末雨天感觸與九月應景曲預告",
+      "summary_zh_tw": "聊起當天出門下雨讓她感受到夏末氣息，隨後表示終於等到九月，準備獻唱應景的〈セプテンバーさん〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1917,
+      "end_seconds": 1985,
+      "title_zh_tw": "談 Aimer 唱腔研究與錄音心得",
+      "summary_zh_tw": "分享近期錄音時嘗試揣摩 Aimer 唱腔的心得，希望能學會更時尚細膩的詮釋方式，接著挑戰 Vocaloid 經典曲〈天ノ弱〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2178,
+      "end_seconds": 2254,
+      "title_zh_tw": "聲音訓練成效感言與大前輩曲目介紹",
+      "summary_zh_tw": "開心表示今天嗓音狀態極佳，感謝觀眾肯定歌唱基礎與聲樂訓練的成果，並預告演唱星街彗星前輩的〈ビビデバ〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2720,
+      "end_seconds": 2923,
+      "title_zh_tw": "〈美人〉演唱反差感想與壓軸曲規劃",
+      "summary_zh_tw": "笑談唱〈美人〉時人格彷彿會切換，並提到未來若開放版權也想唱 HANA 的歌曲，隨後規劃先唱一首熱鬧曲目再以〈SAD SONG〉壓軸。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 3400,
+      "end_seconds": 3692,
+      "title_zh_tw": "〈SAD SONG〉翻唱感言、Super Chat 感謝與癒月巧可週年預告",
+      "summary_zh_tw": "宣傳自己的〈SAD SONG〉翻唱並感性吐露希望歌聲能被更多人聽見的心願，快速朗讀 Super Chat 後提醒大家一起去收看癒月巧可的 7 週年紀念直播，最後以正念放鬆橋段道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w2-b010",
+  "source_generated_at": "2026-12-13T23:06:00Z"
+}

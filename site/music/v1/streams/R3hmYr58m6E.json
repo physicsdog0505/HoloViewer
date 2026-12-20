@@ -1,0 +1,214 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "R3hmYr58m6E",
+  "channel_id": "UCqm3BQLlJfvkTsX_hvm0UmA",
+  "channel_name": "Tsunomaki Watame",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【3DLIVE】THE DAY / 重大告知あり！【#角巻わため生誕祭2023】",
+  "published_at": "2023-06-06T13:00:30Z",
+  "duration_seconds": 3419,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Tsunomaki Watame"
+  ],
+  "stream_summary_zh_tw": "角卷綿芽 2023 年生日紀念全單人 3D Live〈THE DAY〉，以「海」與憧憬的樂團色情塗鴉（Porno Graffitti）為主軸串聯 9 首曲目，並正式公開由岡野昭仁與新藤晴一共同創作的新原創曲〈Fins〉。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 5,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_4d11b774df",
+      "start_seconds": 264,
+      "end_seconds": 435,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "角巻わため - Happy day to you!",
+      "title_canonical": "Happy day to you!",
+      "original_artist": "角巻わため",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_da2af5381b",
+      "start_seconds": 460,
+      "end_seconds": 658,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "角巻わため - 夢見る羊",
+      "title_canonical": "夢見る羊",
+      "original_artist": "角巻わため",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_dc14a643d8",
+      "start_seconds": 806,
+      "end_seconds": 1025,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "倖田來未 - 人魚姫",
+      "title_canonical": "人魚姫",
+      "original_artist": "倖田來未",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_7f8211f16d",
+      "start_seconds": 1068,
+      "end_seconds": 1335,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Buzy - 鯨",
+      "title_canonical": "鯨",
+      "original_artist": "Buzy",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_53587d945e",
+      "start_seconds": 1383,
+      "end_seconds": 1538,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "millennium parade × Belle - U",
+      "title_canonical": "U",
+      "original_artist": "millennium parade × Belle",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_283012b50d",
+      "start_seconds": 1678,
+      "end_seconds": 1925,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ポルノグラフィティ - サウダージ",
+      "title_canonical": "サウダージ",
+      "original_artist": "ポルノグラフィティ",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_ddc6c3b655",
+      "start_seconds": 1978,
+      "end_seconds": 2195,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ポルノグラフィティ - Zombies are standing out",
+      "title_canonical": "Zombies are standing out",
+      "original_artist": "ポルノグラフィティ",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_336a756599",
+      "start_seconds": 2224,
+      "end_seconds": 2472,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ポルノグラフィティ - THE DAY",
+      "title_canonical": "THE DAY",
+      "original_artist": "ポルノグラフィティ",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_8dd01de00b",
+      "start_seconds": 2758,
+      "end_seconds": 3025,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "角巻わため - Fins",
+      "title_canonical": "Fins",
+      "original_artist": "角巻わため",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "新曲初披露",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 263,
+      "title_zh_tw": "開場回顧影像與 3D Live 揭幕",
+      "summary_zh_tw": "以活動足跡回顧影像與水中潛入倒數揭開生日 3D Live 序幕。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 659,
+      "end_seconds": 805,
+      "title_zh_tw": "開場問候與生日感言",
+      "summary_zh_tw": "介紹前兩首原創曲並感謝觀眾的生日祝福，預告後續仍有重大告知。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1539,
+      "end_seconds": 1677,
+      "title_zh_tw": "中場 MC：揭曉深海舞台與海洋主題",
+      "summary_zh_tw": "介紹全面螢幕深海舞台，說明選曲主題「海」並預告將演唱色情塗鴉名曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2473,
+      "end_seconds": 2757,
+      "title_zh_tw": "重大告知：色情塗鴉提供新原創曲〈Fins〉",
+      "summary_zh_tw": "宣布由岡野昭仁與新藤晴一聯手創作新原創曲〈Fins〉，並現場朗讀兩人的祝賀留言。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 3026,
+      "end_seconds": 3418,
+      "title_zh_tw": "生日紀念周邊介紹與安可 Live 預告",
+      "summary_zh_tw": "詳細介紹〈Fins〉數位發行、MV 公開、2023 生日紀念周邊商品及會員限定安可場。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b020",
+  "source_generated_at": "2026-12-14T09:45:00Z"
+}

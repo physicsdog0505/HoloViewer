@@ -1,0 +1,254 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "QWHiuMh5fIU",
+  "channel_id": "UCdn5BQ06XqgXoAxIhbqw5Rg",
+  "channel_name": "Shirakami Fubuki",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【#ホロクリスマス歌枠リレー 】🎄毎年恒例のワンピースメドレーです 【ホロライブ/白上フブキ】",
+  "published_at": "2023-12-25T07:41:53Z",
+  "duration_seconds": 1195,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Shirakami Fubuki"
+  ],
+  "stream_summary_zh_tw": "白上吹雪延續往年傳統，在聖誕歌回接力中帶來熱血沸騰的《航海王》主題曲大串燒，從〈Believe〉、〈ヒカリヘ〉一路唱到〈最高到達点〉與〈ウィーアー！〉共13首經典曲目，最後伴隨〈memories〉向觀眾道別並交棒給夜空梅露。",
+  "track_count": 13,
+  "playable_track_count": 13,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_ec60bc1d84",
+      "start_seconds": 39,
+      "end_seconds": 96,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Believe",
+      "title_canonical": "Believe",
+      "original_artist": "Folder5",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": "ワンピースメドレー (航海王組曲 / 短版)",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_8e32088d04",
+      "start_seconds": 97,
+      "end_seconds": 204,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヒカリヘ",
+      "title_canonical": "ヒカリヘ",
+      "original_artist": "ザ・ベイビースターズ",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": "ワンピースメドレー (航海王組曲 / 短版)",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_42125194b5",
+      "start_seconds": 205,
+      "end_seconds": 286,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "BON VOYAGE!",
+      "title_canonical": "BON VOYAGE!",
+      "original_artist": "BON-BON BLANCO",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": "ワンピースメドレー (航海王組曲 / 短版)",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_fc6a537d26",
+      "start_seconds": 287,
+      "end_seconds": 366,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ココロのちず",
+      "title_canonical": "ココロのちず",
+      "original_artist": "BOYSTYLE",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": "ワンピースメドレー (航海王組曲 / 短版)",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_eea923f0a4",
+      "start_seconds": 367,
+      "end_seconds": 537,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "BRAND NEW WORLD",
+      "title_canonical": "BRAND NEW WORLD",
+      "original_artist": "D-51",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": "ワンピースメドレー (航海王組曲 / 短版)",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_a8f0290705",
+      "start_seconds": 538,
+      "end_seconds": 608,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "One day",
+      "title_canonical": "One day",
+      "original_artist": "The ROOTLESS",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": "ワンピースメドレー (航海王組曲 / 短版)",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_42c123f1ac",
+      "start_seconds": 609,
+      "end_seconds": 693,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "HANDS UP!",
+      "title_canonical": "HANDS UP!",
+      "original_artist": "新里宏太",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": "ワンピースメドレー (航海王組曲 / 短版)",
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_b53b3e61d6",
+      "start_seconds": 694,
+      "end_seconds": 787,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Wake up!",
+      "title_canonical": "Wake up!",
+      "original_artist": "AAA",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": "ワンピースメドレー (航海王組曲 / 短版)",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_82e6405f50",
+      "start_seconds": 788,
+      "end_seconds": 889,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Hope",
+      "title_canonical": "Hope",
+      "original_artist": "安室奈美恵",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": "ワンピースメドレー (航海王組曲 / 短版)",
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_ba315422f7",
+      "start_seconds": 890,
+      "end_seconds": 952,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ビンクスの酒",
+      "title_canonical": "ビンクスの酒",
+      "original_artist": "ブルック / 麦わらの一味",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": "ワンピースメドレー (航海王組曲 / 短版)",
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_cc5ab8fcb8",
+      "start_seconds": 953,
+      "end_seconds": 1037,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "最高到達点",
+      "title_canonical": "最高到達点",
+      "original_artist": "SEKAI NO OWARI",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": "ワンピースメドレー (航海王組曲 / 短版)",
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_a3dd6f93de",
+      "start_seconds": 1038,
+      "end_seconds": 1140,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ウィーアー！",
+      "title_canonical": "ウィーアー！",
+      "original_artist": "きただにひろし",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": "ワンピースメドレー (航海王組曲 / 台詞アレンジ入り)",
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_ce4e8130c6",
+      "start_seconds": 1141,
+      "end_seconds": 1194,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "memories",
+      "title_canonical": "memories",
+      "original_artist": "大槻マキ",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": "エンディングBGM兼歌唱 (片尾BGM伴唱)",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 4,
+      "end_seconds": 38,
+      "title_zh_tw": "開場問候與組曲宣言",
+      "summary_zh_tw": "在聖誕樹背景前打招呼，宣布連續第二年舉辦《航海王》主題曲大串燒。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1140,
+      "end_seconds": 1194,
+      "title_zh_tw": "結尾道別與交棒",
+      "summary_zh_tw": "以〈memories〉作為背景音樂與大家道別，並預告下一棒為夜空梅露的直播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b005",
+  "source_generated_at": "2026-12-14T06:00:00Z"
+}

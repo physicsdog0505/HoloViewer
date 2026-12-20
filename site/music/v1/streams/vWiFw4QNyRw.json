@@ -1,0 +1,278 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "vWiFw4QNyRw",
+  "channel_id": "UCIBY1ollUsauvVi4hW4cumw",
+  "channel_name": "Sakamata Chloe",
+  "group": "JP",
+  "member_status": "affiliate",
+  "title": "【告知あり】オリ曲公開カウントダウン歌枠＆軽い告知！【沙花叉クロヱ/ホロライブ】",
+  "published_at": "2022-02-26T16:19:35Z",
+  "duration_seconds": 25476,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Sakamata Chloe"
+  ],
+  "stream_summary_zh_tw": "沙花叉克蘿耶為慶祝首支原創曲公開而舉辦的倒數歌回，前半場演唱 14 首日文流行、搖滾與動畫歌曲，並於倒數結束後與觀眾同步觀看首播及公布開設 TikTok 帳號與每月原創曲挑戰企劃，後半段為長時間的感謝與超級留言讀唱。",
+  "track_count": 14,
+  "playable_track_count": 14,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_53587d945e",
+      "start_seconds": 542,
+      "end_seconds": 698,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "U",
+      "title_canonical": "U",
+      "original_artist": "millennium parade × Belle",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_c43c81e2d5",
+      "start_seconds": 900,
+      "end_seconds": 1161,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "桜流し",
+      "title_canonical": "桜流し",
+      "original_artist": "宇多田ヒカル",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_75a9936458",
+      "start_seconds": 1311,
+      "end_seconds": 1590,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "会いたい",
+      "title_canonical": "会いたい",
+      "original_artist": "沢田知可子",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_1fe7d7c334",
+      "start_seconds": 1849,
+      "end_seconds": 2154,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハッピーエンド",
+      "title_canonical": "ハッピーエンド",
+      "original_artist": "back number",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_aed98194d8",
+      "start_seconds": 2261,
+      "end_seconds": 2657,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "白日",
+      "title_canonical": "白日",
+      "original_artist": "King Gnu",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": "包含開頭重唱",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_80772c0854",
+      "start_seconds": 3245,
+      "end_seconds": 3487,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "飛行艇",
+      "title_canonical": "飛行艇",
+      "original_artist": "King Gnu",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_6a477baf65",
+      "start_seconds": 3752,
+      "end_seconds": 4000,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "サイレントマジョリティー",
+      "title_canonical": "サイレントマジョリティー",
+      "original_artist": "欅坂46",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_de031500d0",
+      "start_seconds": 4311,
+      "end_seconds": 4510,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シル・ヴ・プレジデント",
+      "title_canonical": "シル・ヴ・プレジデント",
+      "original_artist": "P丸様。",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_ee9fc4a3e4",
+      "start_seconds": 4692,
+      "end_seconds": 4900,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ボッカデラベリタ",
+      "title_canonical": "ボッカデラベリタ",
+      "original_artist": "柊キライ",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_cfafc2ad9d",
+      "start_seconds": 5207,
+      "end_seconds": 5526,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "魂のルフラン",
+      "title_canonical": "魂のルフラン",
+      "original_artist": "高橋洋子",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_aeabb36ab6",
+      "start_seconds": 5871,
+      "end_seconds": 6097,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "秒針を噛む",
+      "title_canonical": "秒針を噛む",
+      "original_artist": "ずっと真夜中でいいのに。",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_039ee87361",
+      "start_seconds": 6207,
+      "end_seconds": 6408,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "if...",
+      "title_canonical": "if...",
+      "original_artist": "DA PUMP",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_1f041d138e",
+      "start_seconds": 6469,
+      "end_seconds": 6713,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "だから僕は音楽を辞めた",
+      "title_canonical": "だから僕は音楽を辞めた",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_b42b5cd9de",
+      "start_seconds": 6785,
+      "end_seconds": 7051,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "群青",
+      "title_canonical": "群青",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 540,
+      "title_zh_tw": "開場問候與原創曲倒數說明",
+      "summary_zh_tw": "向觀眾打招呼並預告晚間首支原創曲的公開倒數。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 7052,
+      "end_seconds": 7570,
+      "title_zh_tw": "原創曲首播同步觀看與兩大告知",
+      "summary_zh_tw": "與觀眾倒數並同步觀看首支原創曲公開，隨後宣布開設個人 TikTok 帳號及每月原創曲挑戰企劃。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 7570,
+      "end_seconds": 25475,
+      "title_zh_tw": "超級留言讀唱與深夜雜談",
+      "summary_zh_tw": "閱讀並感謝觀眾的超級留言，分享創作心得與生活趣事直到直播結束。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b055",
+  "source_generated_at": "2026-12-14T10:05:00Z"
+}

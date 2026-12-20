@@ -1,0 +1,253 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "cKVqUyFmM_o",
+  "channel_id": "UCdyqAaZDKHXg4Ahi7VENThQ",
+  "channel_name": "Shirogane Noel",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【#ノエル2000日記念】Shirogane Noel 0th Live ～ソロライブに向けて(歌枠)～【白銀ノエル/ホロライブ】",
+  "published_at": "2025-01-27T14:25:24Z",
+  "duration_seconds": 11256,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "白銀ノエル"
+  ],
+  "stream_summary_zh_tw": "白銀諾艾爾為紀念出道 2000 日而舉辦的「0th Live」免費 3D 紀念歌枠。前半段以演唱會形式接連帶來個人原創曲與經典搖滾曲目，中途還換裝並安排趣味安可橋段，以〈Our Bright Parade〉畫下 Live 句點；後半段則回到房間與觀眾進行長時間雜談並讀完所有 Super Chat。",
+  "track_count": 7,
+  "playable_track_count": 7,
+  "talk_chapter_count": 4,
+  "clip_count": 6,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_4da01ec27c",
+      "start_seconds": 1,
+      "end_seconds": 175,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ほめのび",
+      "title_canonical": "ほめのび",
+      "original_artist": "白銀ノエル",
+      "singers": [
+        "白銀ノエル"
+      ],
+      "version_note": "OP / 原創曲",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_d541b66577",
+      "start_seconds": 308,
+      "end_seconds": 502,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シャカビーチ〜Laka Laka La〜",
+      "title_canonical": "シャカビーチ〜Laka Laka La〜",
+      "original_artist": "UVERworld",
+      "singers": [
+        "白銀ノエル"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_3f38543cd1",
+      "start_seconds": 928,
+      "end_seconds": 1122,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Driver's High",
+      "title_canonical": "Driver's High",
+      "original_artist": "L'Arc〜en〜Ciel",
+      "singers": [
+        "白銀ノエル"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_4da01ec27c",
+      "start_seconds": 1531,
+      "end_seconds": 1722,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ほめのび",
+      "title_canonical": "ほめのび",
+      "original_artist": "白銀ノエル",
+      "singers": [
+        "白銀ノエル"
+      ],
+      "version_note": "原創曲",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_db612a2b45",
+      "start_seconds": 2265,
+      "end_seconds": 2495,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Wander!",
+      "title_canonical": "Wander!",
+      "original_artist": "白銀ノエル",
+      "singers": [
+        "白銀ノエル"
+      ],
+      "version_note": "原創曲（前段因音源問題重來）",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_fda0dcd5e8",
+      "start_seconds": 2748,
+      "end_seconds": 3012,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "リリカルMonster",
+      "title_canonical": "リリカルMonster",
+      "original_artist": "白銀ノエル",
+      "singers": [
+        "白銀ノエル"
+      ],
+      "version_note": "原創曲",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_1aa47a8f60",
+      "start_seconds": 3604,
+      "end_seconds": 3852,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Our Bright Parade",
+      "title_canonical": "Our Bright Parade",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "白銀ノエル"
+      ],
+      "version_note": "アンコール",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 190,
+      "end_seconds": 308,
+      "title_zh_tw": "0th Live 開場致詞",
+      "summary_zh_tw": "歡迎觀眾來到出道 2000 日紀念 0th Live，介紹本次免費 3D 歌枠的舞台設計。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1740,
+      "end_seconds": 2265,
+      "title_zh_tw": "換裝互動與音效調整",
+      "summary_zh_tw": "Live 中場更換造型並與聊天室互動，隨後排除〈Wander!〉開頭音效異常並重新演唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 3160,
+      "end_seconds": 3604,
+      "title_zh_tw": "MC 與假退場安可橋段",
+      "summary_zh_tw": "回顧出道 2000 日歷程並進行趣味安可呼喊橋段。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 3860,
+      "end_seconds": 11256,
+      "title_zh_tw": "Live 後感想與 Super Chat 感謝",
+      "summary_zh_tw": "回到房間分享演唱會感想，逐一唸出觀眾留言與 Super Chat 並感謝支持。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "5oV0QTiw8eo",
+      "title": "ホロのグッズ売り場でこっそり売れ行きを監視するも結果に衝撃を受ける白銀ノエル【ホロライブ/ホロライブ切り抜き】",
+      "channel_name": "ホロライブの部屋【切り抜きch】",
+      "published_at": null,
+      "duration_seconds": 410,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "L8nzjmo9hhU",
+      "title": "Noel OBSERVA si compran su peluche o no (Hololive español)",
+      "channel_name": "Holodosis",
+      "published_at": null,
+      "duration_seconds": 119,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Z08B80se2_Y",
+      "title": "Noel Sneaked Into a Store in Shibuya and Was Observing Hololive Fans【Hololive】",
+      "channel_name": "Hololive Addict",
+      "published_at": null,
+      "duration_seconds": 79,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "kfXr2YAhfEs",
+      "title": "團長就在你我身邊!?偷跑到澀谷賣holo玩偶的店 躲在陰影處觀察著大家都買誰的玩偶 雖然隔空施加了電波 但最後還是沒人買w【白銀ノエル】【hololive中文/精華】",
+      "channel_name": "Dar烤肉!",
+      "published_at": null,
+      "duration_seconds": 238,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "lRXUo_ehK2M",
+      "title": "ノエル団長はなるべく長くホロライブにいたいと思う話【白銀ノエル/ホロライブ】",
+      "channel_name": "ホロDEV_ISの部屋",
+      "published_at": null,
+      "duration_seconds": 550,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "qsFeNXtQS6g",
+      "title": "公式のショートや一部から熱狂的人気を誇る自らの歌需要が全く理解できない団長w【ホロライブ/白銀ノエル/切り抜き】",
+      "channel_name": "ホロライブ戦記【切り抜き】",
+      "published_at": null,
+      "duration_seconds": 189,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w2-b035",
+  "source_generated_at": "2026-12-14T02:15:00Z"
+}

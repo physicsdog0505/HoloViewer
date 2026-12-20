@@ -1,0 +1,417 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "6ODUfcUnklE",
+  "channel_id": "UCQ0UDLQCjY0rmuxCDE38FGg",
+  "channel_name": "Natsuiro Matsuri",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】お歌の時間だコラァ！/Singing KARAOKE【ホロライブ/夏色まつり】",
+  "published_at": "2022-10-11T13:20:38Z",
+  "duration_seconds": 7380,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Natsuiro Matsuri"
+  ],
+  "stream_summary_zh_tw": "夏色祭的深夜卡拉OK歌回直播，演唱《ミックスナッツ》、《廻る空うさぎ》、《マフィア》、《アイのシナリオ》、《ロキ》、《愛言葉Ⅲ》及鋼琴版《ワールドイズマイン》等 7 首歌曲。直播後半段並進行了長達一小時的 SuperChat 感謝與各類生活問答。",
+  "track_count": 7,
+  "playable_track_count": 7,
+  "talk_chapter_count": 5,
+  "clip_count": 18,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_bac5100873",
+      "start_seconds": 272,
+      "end_seconds": 466,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ミックスナッツ",
+      "title_canonical": "ミックスナッツ",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_8ad11b9004",
+      "start_seconds": 1053,
+      "end_seconds": 1215,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "廻る空うさぎ",
+      "title_canonical": "廻る空うさぎ",
+      "original_artist": "Orangestar",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_83f3b2edc7",
+      "start_seconds": 1372,
+      "end_seconds": 1543,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "マフィア",
+      "title_canonical": "マフィア",
+      "original_artist": "wotaku",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_a2e42bf831",
+      "start_seconds": 1750,
+      "end_seconds": 2001,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アイのシナリオ",
+      "title_canonical": "アイのシナリオ",
+      "original_artist": "CHiCO with HoneyWorks",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_c689159005",
+      "start_seconds": 2260,
+      "end_seconds": 2470,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ロキ",
+      "title_canonical": "ロキ",
+      "original_artist": "みきとP",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_1fa9fdfb78",
+      "start_seconds": 2682,
+      "end_seconds": 2905,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "愛言葉Ⅲ",
+      "title_canonical": "愛言葉Ⅲ",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_633c0860f6",
+      "start_seconds": 3407,
+      "end_seconds": 3657,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ワールドイズマイン",
+      "title_canonical": "ワールドイズマイン",
+      "original_artist": "ryo (supercell)",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": "Piano ver.",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 272,
+      "title_zh_tw": "開場問候",
+      "summary_zh_tw": "帶著些許睡意開場與觀眾打招呼並準備進入歌回。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 471,
+      "end_seconds": 1045,
+      "title_zh_tw": "出遊與觀看偶像演出趣事",
+      "summary_zh_tw": "分享出門聚會與觀賞地下偶像演出的心得及拍立得趣聞。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 2001,
+      "end_seconds": 2245,
+      "title_zh_tw": "官方影片與化妝話題",
+      "summary_zh_tw": "聊到 hololive 官方頻道影片及日常化妝小話題。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2905,
+      "end_seconds": 3395,
+      "title_zh_tw": "社群話題與聊天室互動",
+      "summary_zh_tw": "澄清近期誤會、聊到 AI 繪圖推文並與出現在聊天室的 Axel Syrios 互動。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 3660,
+      "end_seconds": 7344,
+      "title_zh_tw": "結尾與長篇讀取 SuperChat",
+      "summary_zh_tw": "進行長達一小時的讀取 SuperChat 時間，回答問題並分享弟弟彈鋼琴與個人演唱會的想法。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "06SgSlhBDoA",
+      "title": "Matsuri Can't Believe Her Fans Are Using Dating Apps And Loses It...",
+      "channel_name": "Hololive Clips",
+      "published_at": null,
+      "duration_seconds": 147,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "7_u-tk1uubw",
+      "title": "A Viewer Who Used To Hate Matsuri (Natsuiro Matsuri / Hololive) [Eng Subs]",
+      "channel_name": "Yura",
+      "published_at": null,
+      "duration_seconds": 79,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "F2XvcUFd7oQ",
+      "title": "오늘도 평소같이 위험한 마츠리",
+      "channel_name": "하땃쥐 Hatachi",
+      "published_at": null,
+      "duration_seconds": 218,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "F5cCO6IedT0",
+      "title": "【10/11】ホロライブの昨日の見所まとめてみました【博衣こより・猫又おかゆ・夏色まつり・雪花ラミィ・兎田ぺこら・大神ミオ・宝鐘マリン・獅白ぼたん・沙花叉クロヱ・白上フブキ/ホロライブ切り抜き】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 1210,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "OKpEzO1Mr98",
+      "title": "걔 섹드립 원툴 아님?",
+      "channel_name": "벨다",
+      "published_at": null,
+      "duration_seconds": 129,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "OcRzT5srjUg",
+      "title": "【hololive中文】只學了兩個月鋼琴的弟弟君.. SPEC太強了吧!【夏色まつり】【夏色祭】",
+      "channel_name": "一人万事屋",
+      "published_at": null,
+      "duration_seconds": 161,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "exJfWL6W860",
+      "title": "Axel Shows Up In Matsuri's Chat (Natsuiro Matsuri & Axel Syrios / Hololive) [Eng Subs]",
+      "channel_name": "Yura",
+      "published_at": null,
+      "duration_seconds": 214,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "gBOepowfg0A",
+      "title": "まつり母から送られてきた『弟がピアノを弾く動画』が凄すぎて驚きを隠せない夏色まつりw【ホロライブ切り抜き】",
+      "channel_name": "ホロライブ切り抜きSAI【Vtuber切り抜き】",
+      "published_at": null,
+      "duration_seconds": 192,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "hR-WsjaLNrg",
+      "title": "ホロライブ大運動会で黄組に決まり、話を聞かない人が4人くらい居そうだと語る夏色まつり【ホロライブ切り抜き】",
+      "channel_name": "ホロライブ切り抜き速報",
+      "published_at": null,
+      "duration_seconds": 90,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "hbCGpAtl8zc",
+      "title": "まつりすがティンダーをやっているのを知り嫉妬する夏色まつりw【ホロライブ切り抜き/夏色まつり】",
+      "channel_name": "ホロライブ切り抜きCH・ゆにーん",
+      "published_at": null,
+      "duration_seconds": 465,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ka6zI220MGA",
+      "title": "🏮[烤肉影片]高攻低防的夏哥 祭絲居然做了這件事讓夏哥發瘋高喊交.....",
+      "channel_name": "桃源三橘義",
+      "published_at": null,
+      "duration_seconds": 148,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ki7FH18NQ5s",
+      "title": "5년차 화석 버튜버의 \"라떼는 말이야\"",
+      "channel_name": "벨다",
+      "published_at": null,
+      "duration_seconds": 226,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "q2BYuu9ze4c",
+      "title": "마츠리의 AI 일러스트 이야기",
+      "channel_name": "벨다",
+      "published_at": null,
+      "duration_seconds": 63,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "qXI9uh4gdHI",
+      "title": "【Hololvie 夏色祭】對祭絲玩Tinder感到錯愕,馬自立「肯定都有\"做\"吧?」",
+      "channel_name": "路過的烤肉柴",
+      "published_at": null,
+      "duration_seconds": 109,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "sjc5eEkAZyA",
+      "title": "觀眾投了嬰兒PLAY的SC 馬自立：你要不要聽聽看你現在講什麼【夏色祭/夏色まつり】│Hololive精華│中文字幕",
+      "channel_name": "御宅やきゅう / 御宅棒球",
+      "published_at": null,
+      "duration_seconds": 124,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "tH9SvDcudDQ",
+      "title": "AIイラストについて語る夏色まつり【夏色まつりホロライブ切り抜き】",
+      "channel_name": "ほろこれ[ホロライブ切り抜き]",
+      "published_at": null,
+      "duration_seconds": 44,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "uOSzhw1TrQA",
+      "title": "Matsuri Was Shocked When She Found Out That Her Fans Are Using Tinder",
+      "channel_name": "Hololive etc Cuts",
+      "published_at": null,
+      "duration_seconds": 101,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "uePaCEBwLiw",
+      "title": "🏮[烤肉影片]高攻低防的夏哥 祭絲居然做了這件事讓夏哥發瘋高喊交.....",
+      "channel_name": "桃源三橘義",
+      "published_at": null,
+      "duration_seconds": 148,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b037",
+  "source_generated_at": "2026-12-14T07:07:00Z"
+}

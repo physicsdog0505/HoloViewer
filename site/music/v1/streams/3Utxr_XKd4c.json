@@ -1,0 +1,205 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "3Utxr_XKd4c",
+  "channel_id": "UCWQtYtq9EOB4-I5P-3fh8lA",
+  "channel_name": "Otonose Kanade",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【 #ホロクリスマス歌枠リレー 】クリスマスに全力で失恋ソングを歌います＾＿＾【音乃瀬奏】#hololiveDEV_IS #ReGLOSS",
+  "published_at": "2024-12-25T09:42:48Z",
+  "duration_seconds": 1265,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Otonose Kanade"
+  ],
+  "stream_summary_zh_tw": "音乃瀨奏於聖誕節歌枠接力中推出的「全力失戀歌回」特別企劃，延續去年大受好評的失戀歌單概念，接連演唱〈恋人ができたんだ〉、〈別の人の彼女になったよ〉與〈ドライフラワー〉三首深情失戀名曲，並在曲間穿插調整音高與忘記關效果音的可愛插曲。",
+  "track_count": 3,
+  "playable_track_count": 3,
+  "talk_chapter_count": 4,
+  "clip_count": 7,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_b389f522a5",
+      "start_seconds": 170,
+      "end_seconds": 470,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "恋人ができたんだ",
+      "title_canonical": "恋人ができたんだ",
+      "original_artist": "My Hair is Bad",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "wnRp98YR6mM",
+          "title": "【歌詞付き】恋人ができたんだ(KibitogaDekitanda)・My Hair is Bad【音乃瀬奏/歌枠(2024/12/25)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 301,
+          "source_start_seconds": 170,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_39c63b810c",
+      "start_seconds": 549,
+      "end_seconds": 808,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "別の人の彼女になったよ",
+      "title_canonical": "別の人の彼女になったよ",
+      "original_artist": "wacci",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "KZojOZ-B0wM",
+          "title": "【歌詞付き】別の人の彼女になったよ(Betsunohitonokanojoninattayo)・wacci【音乃瀬奏/歌枠(2024/12/25)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 302,
+          "source_start_seconds": 549,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_25c6c49a8c",
+      "start_seconds": 910,
+      "end_seconds": 1161,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ドライフラワー",
+      "title_canonical": "ドライフラワー",
+      "original_artist": "優里",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "ask2IxTtDpo",
+          "title": "【歌詞付き】ドライフラワー(Dried flower)・優里(yuuri)【音乃瀬奏/歌枠(2024/12/25)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 281,
+          "source_start_seconds": 910,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": null,
+      "title_zh_tw": "開場問候與失戀歌回主題說明",
+      "summary_zh_tw": "音乃瀨奏向觀眾祝賀聖誕快樂，說明因去年在聖誕接力唱失戀歌反響熱烈，今年決定繼續帶來失戀歌單。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 0,
+      "end_seconds": null,
+      "title_zh_tw": "觀眾互動與第二首曲目介紹",
+      "summary_zh_tw": "笑看留言區被歌詞惹怒的反應，預告將完整演唱去年沒唱完的〈別の人の彼女になったよ〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 0,
+      "end_seconds": null,
+      "title_zh_tw": "音高失誤插曲與周邊宣傳",
+      "summary_zh_tw": "發現剛才忘記調整音高而唱成低音版，接著宣傳 50 萬訂閱紀念周邊後進入最後一曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 0,
+      "end_seconds": null,
+      "title_zh_tw": "效果音插曲、翻唱預告與謝幕",
+      "summary_zh_tw": "唱完才發現一直開著效果音，最後預告與 Mori Calliope 合作的翻唱曲首播並引導觀眾前往下一棒。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "PuNNDHwj-sw",
+      "title": "Kanade Tries to Explain to Subaru and Bae-chan That Her Crime Is About Happiness",
+      "channel_name": "Kiriku Translation",
+      "published_at": null,
+      "duration_seconds": 504,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "VFRMwLkEJ5o",
+      "title": "リスナーを煽りすぎて大空警察に呼び出されてしまった音乃瀬奏容疑者w【ホロライブ切り抜き/ReGLOSS/音乃瀬奏】#ホロライブ #ホロライブ切り抜き #音乃瀬奏 #大空スバル #hakosbaelz",
+      "channel_name": "リコーダー【音乃瀬奏切り抜きチャンネル】",
+      "published_at": null,
+      "duration_seconds": 530,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "qE3xFqM38a8",
+      "title": "【ホロライブ切り抜き】ホロクリスマス歌枠リレー配信で失恋ソングの歌詞でリスナーを煽る音乃瀬奏w【ReGLOSS】",
+      "channel_name": "初風",
+      "published_at": null,
+      "duration_seconds": 102,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "rbcioia3pWg",
+      "title": "오오조라 경찰에게 박제 당한 월요일송ㅋㅋ [ 오오조라 스바루 / 하코스 벨즈 / 오토노세 카나데 / 홀로라이브 ]",
+      "channel_name": "라플라스最強伝説🛸💜",
+      "published_at": null,
+      "duration_seconds": 260,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w3-b003",
+  "source_generated_at": "2026-12-14T02:42:00Z"
+}

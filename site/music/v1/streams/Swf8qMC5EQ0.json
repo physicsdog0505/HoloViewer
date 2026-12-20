@@ -1,0 +1,310 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "Swf8qMC5EQ0",
+  "channel_id": "UC6eWCld0KwmyHFbAqK3V-Rw",
+  "channel_name": "Hakui Koyori",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【Singing】70万人耐久歌枠！！歌うこよおおおおおおおおお！！！！！【博衣こより/ホロライブ】",
+  "published_at": "2022-08-31T16:47:05Z",
+  "duration_seconds": 9214,
+  "category": "endurance_karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Hakui Koyori"
+  ],
+  "stream_summary_zh_tw": "本場為博衣こより（Hakui Koyori）挑戰 70 萬訂閱的耐久歌回直播，長達兩個半小時共演唱 16 首歌曲，包含多首 hololive 團體曲與成員原創曲，以及〈ブルーバード〉、〈花に亡霊〉、〈God knows...〉、〈天城越え〉與壓軸個人原創曲〈WAO!!〉，並在直播途中順利達成 70 萬訂閱目標。",
+  "track_count": 16,
+  "playable_track_count": 16,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_438a34488d",
+      "start_seconds": 461,
+      "end_seconds": 685,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ホロメン音頭",
+      "title_canonical": "ホロメン音頭",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_20e2fe7f10",
+      "start_seconds": 871,
+      "end_seconds": 1080,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ブルーバード",
+      "title_canonical": "ブルーバード",
+      "original_artist": "いきものがかり",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_d3a6501110",
+      "start_seconds": 1317,
+      "end_seconds": 1560,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Prism Melody",
+      "title_canonical": "Prism Melody",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_fbc6af5cbb",
+      "start_seconds": 1950,
+      "end_seconds": 2191,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "花に亡霊",
+      "title_canonical": "花に亡霊",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_bcd481d6c0",
+      "start_seconds": 2370,
+      "end_seconds": 2663,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Stellar Stellar",
+      "title_canonical": "Stellar Stellar",
+      "original_artist": "星街すいせい",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_a0bdcb3e9a",
+      "start_seconds": 2916,
+      "end_seconds": 3167,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "God knows...",
+      "title_canonical": "God knows...",
+      "original_artist": "涼宮ハルヒ（平野綾）",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_5889f84d74",
+      "start_seconds": 3340,
+      "end_seconds": 3547,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "サクラカゼ",
+      "title_canonical": "サクラカゼ",
+      "original_artist": "さくらみこ",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_89655055d1",
+      "start_seconds": 3703,
+      "end_seconds": 3961,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "創聖のアクエリオン",
+      "title_canonical": "創聖のアクエリオン",
+      "original_artist": "AKINO",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_0fc94ee702",
+      "start_seconds": 4192,
+      "end_seconds": 4481,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "飛んでK！ホロライブサマー",
+      "title_canonical": "飛んでK！ホロライブサマー",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_ca7bdbbcdd",
+      "start_seconds": 5241,
+      "end_seconds": 5476,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "天城越え",
+      "title_canonical": "天城越え",
+      "original_artist": "石川さゆり",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_4da01ec27c",
+      "start_seconds": 5736,
+      "end_seconds": 5930,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ほめのび",
+      "title_canonical": "ほめのび",
+      "original_artist": "白銀ノエル",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_6fec76bca4",
+      "start_seconds": 6102,
+      "end_seconds": 6320,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ダダダダ天使",
+      "title_canonical": "ダダダダ天使",
+      "original_artist": "ナナヲアカリ",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_55e5456aba",
+      "start_seconds": 6532,
+      "end_seconds": 6812,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "キラメキライダー☆",
+      "title_canonical": "キラメキライダー☆",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_5d718581c0",
+      "start_seconds": 6982,
+      "end_seconds": 7304,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ファンサ",
+      "title_canonical": "ファンサ",
+      "original_artist": "mona（HoneyWorks）",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_f8df3a45a1",
+      "start_seconds": 7590,
+      "end_seconds": 7845,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Shiny Smily Story",
+      "title_canonical": "Shiny Smily Story",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_7d6bf9742c",
+      "start_seconds": 7922,
+      "end_seconds": 8080,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "WAO!!",
+      "title_canonical": "WAO!!",
+      "original_artist": "博衣こより",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 461,
+      "title_zh_tw": "開場問候與 70 萬訂閱耐久宣言",
+      "summary_zh_tw": "向觀眾打招呼並說明本次挑戰 70 萬訂閱的耐久歌回規則。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 4481,
+      "end_seconds": 5241,
+      "title_zh_tw": "達成 70 萬訂閱慶祝與感動致謝",
+      "summary_zh_tw": "於直播中順利突破 70 萬訂閱，激動感謝助手君與粉絲支持。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 8080,
+      "end_seconds": 9214,
+      "title_zh_tw": "讀 SC 感謝與結尾雜談",
+      "summary_zh_tw": "演唱完〈WAO!!〉後進行長篇 Super Chat 讀謝與未來活動預告。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b040",
+  "source_generated_at": "2026-12-14T08:07:00Z"
+}

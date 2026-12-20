@@ -1,0 +1,150 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "Py6ZBmdRACE",
+  "channel_id": "UCdXAk5MpyLD8594lm_OvtGQ",
+  "channel_name": "Juufuutei Raden",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【#ReGLOSS歌枠リレー】ボカロ楽曲縛り！頑張って歌います！！【儒烏風亭らでん】#hololiveDEV_IS #ReGLOSS】",
+  "published_at": "2023-10-29T11:05:08Z",
+  "duration_seconds": 1984,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Juufuutei Raden"
+  ],
+  "stream_summary_zh_tw": "本場為 ReGLOSS 第二屆歌回接力（Vocaloid 主題）壓軸第五棒，儒烏風亭らでん連續演唱 6 首 Vocaloid 歌曲，包含清唱挑戰與高人氣經典曲目。",
+  "track_count": 6,
+  "playable_track_count": 6,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_caaa1dac7a",
+      "start_seconds": 140,
+      "end_seconds": 362,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "千本桜",
+      "title_canonical": "千本桜",
+      "original_artist": "黒うさP",
+      "singers": [
+        "Juufuutei Raden"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_89e6dacf29",
+      "start_seconds": 385,
+      "end_seconds": 585,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "六兆年と一夜物語",
+      "title_canonical": "六兆年と一夜物語",
+      "original_artist": "kemu",
+      "singers": [
+        "Juufuutei Raden"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_8f459278fe",
+      "start_seconds": 821,
+      "end_seconds": 1022,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "フォニー",
+      "title_canonical": "フォニー",
+      "original_artist": "ツミキ",
+      "singers": [
+        "Juufuutei Raden"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_8e4fcdc01e",
+      "start_seconds": 1035,
+      "end_seconds": 1245,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "吉原ラメント",
+      "title_canonical": "吉原ラメント",
+      "original_artist": "亜沙",
+      "singers": [
+        "Juufuutei Raden"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_a8f95045c9",
+      "start_seconds": 1464,
+      "end_seconds": 1570,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ロンリーユニバース",
+      "title_canonical": "ロンリーユニバース",
+      "original_artist": "Aqu3ra",
+      "singers": [
+        "Juufuutei Raden"
+      ],
+      "version_note": "A cappella",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_058d803088",
+      "start_seconds": 1645,
+      "end_seconds": 1892,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "神のまにまに",
+      "title_canonical": "神のまにまに",
+      "original_artist": "れるりり",
+      "singers": [
+        "Juufuutei Raden"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 586,
+      "end_seconds": 820,
+      "title_zh_tw": "待機畫面烏龍與 Vocaloid 入坑契機",
+      "summary_zh_tw": "笑談誤以為第一首歌被劇透的烏龍事件，並分享自己也是從〈千本桜〉認識 Vocaloid。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1246,
+      "end_seconds": 1463,
+      "title_zh_tw": "練習感想與清唱環節準備",
+      "summary_zh_tw": "分享為這次接力特別練唱〈フォニー〉的心得，並戴上節拍器準備清唱環節。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1893,
+      "end_seconds": 1983,
+      "title_zh_tw": "壓軸結尾致謝",
+      "summary_zh_tw": "感謝觀眾收看整個 ReGLOSS 歌回接力並邀請大家使用標籤分享感想。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b010",
+  "source_generated_at": "2026-12-14T08:00:00Z"
+}

@@ -1,0 +1,659 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "h7Bz6tvDk3A",
+  "channel_id": "UCAWSyEs_Io8MtpY3m-zqILA",
+  "channel_name": "Momosuzu Nene",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【 歌枠 】リベンジ！しっとりバラード多めでチルい夜にしてね【 桃鈴ねね / hololive 】",
+  "published_at": "2025-10-11T16:23:34Z",
+  "duration_seconds": 11277,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Momosuzu Nene"
+  ],
+  "stream_summary_zh_tw": "本場為桃鈴音音主打抒情慢歌與治癒夜氛圍的歌回直播，全場共演唱 15 首日文流行、動畫與 VOCALOID 經典曲目（包含將《戀愛循環》與《ド屑》嘗試改編為抒情版的趣味插曲）。演唱段落結束後接續約 70 分鐘的深夜雜談，分享 ICL 近視雷射手術經驗、ASMR 尺度與經紀人討論、暱稱「音音親」的由來與年齡代稱玩笑，並與觀眾一同見證頻道訂閱數突破 131 萬人。",
+  "track_count": 15,
+  "playable_track_count": 15,
+  "talk_chapter_count": 16,
+  "clip_count": 20,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_1f041d138e",
+      "start_seconds": 341,
+      "end_seconds": 585,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヨルシカ - だから僕は音楽を辞めた",
+      "title_canonical": "だから僕は音楽を辞めた",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_a63fc8764b",
+      "start_seconds": 1534,
+      "end_seconds": 1841,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "想太 - いかないで",
+      "title_canonical": "いかないで",
+      "original_artist": "想太",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_7d42de9260",
+      "start_seconds": 1862,
+      "end_seconds": 2176,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "HY - Song for...",
+      "title_canonical": "Song for...",
+      "original_artist": "HY",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_4bdd38ed74",
+      "start_seconds": 2343,
+      "end_seconds": 2595,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "千石撫子(花澤香菜) - 恋愛サーキュレーション",
+      "title_canonical": "恋愛サーキュレーション",
+      "original_artist": "千石撫子(花澤香菜)",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": "前奏時發現不算抒情歌而笑場但仍唱完",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_d169be9722",
+      "start_seconds": 2692,
+      "end_seconds": 2980,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "茅原実里 - 境界の彼方",
+      "title_canonical": "境界の彼方",
+      "original_artist": "茅原実里",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_62b9d99249",
+      "start_seconds": 3292,
+      "end_seconds": 3566,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ナノウ - ハロ／ハワユ",
+      "title_canonical": "ハロ／ハワユ",
+      "original_artist": "ナノウ",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_fd89b41a7c",
+      "start_seconds": 3923,
+      "end_seconds": 4205,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "一青窈 - ハナミズキ",
+      "title_canonical": "ハナミズキ",
+      "original_artist": "一青窈",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_8624e9b17b",
+      "start_seconds": 4464,
+      "end_seconds": 4730,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "放課後ティータイム - 天使にふれたよ!",
+      "title_canonical": "天使にふれたよ!",
+      "original_artist": "放課後ティータイム",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_7f272382d7",
+      "start_seconds": 4776,
+      "end_seconds": 5020,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "みきとP - サリシノハラ",
+      "title_canonical": "サリシノハラ",
+      "original_artist": "みきとP",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_0d287e98c2",
+      "start_seconds": 5163,
+      "end_seconds": 5355,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "YUI - SUMMER SONG",
+      "title_canonical": "SUMMER SONG",
+      "original_artist": "YUI",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_9a936a5f68",
+      "start_seconds": 5483,
+      "end_seconds": 5730,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "RADWIMPS - 有心論",
+      "title_canonical": "有心論",
+      "original_artist": "RADWIMPS",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_78efad82d5",
+      "start_seconds": 5851,
+      "end_seconds": 6135,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ryo (supercell) feat. 初音ミク - ODDS&ENDS",
+      "title_canonical": "ODDS&ENDS",
+      "original_artist": "ryo (supercell) feat. 初音ミク",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_72bbc024fe",
+      "start_seconds": 6180,
+      "end_seconds": 6437,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "すこっぷ - アイロニ",
+      "title_canonical": "アイロニ",
+      "original_artist": "すこっぷ",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_802eca5f35",
+      "start_seconds": 6541,
+      "end_seconds": 6665,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "なきそ - ド屑",
+      "title_canonical": "ド屑",
+      "original_artist": "なきそ",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": "嘗試鋼琴抒情版編曲但中途笑場停止",
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_b86fcc93c1",
+      "start_seconds": 6771,
+      "end_seconds": 7036,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "40mP - シリョクケンサ",
+      "title_canonical": "シリョクケンサ",
+      "original_artist": "40mP",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 340,
+      "title_zh_tw": "開場問候與近況分享",
+      "summary_zh_tw": "以 3.0 造型登場向觀眾打招呼，聊近期忙碌行程與 YouTube 介面改版。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 586,
+      "end_seconds": 1533,
+      "title_zh_tw": "喉嚨狀況、NePoLaBo 與 ASMR 尺度話題",
+      "summary_zh_tw": "談及喉嚨保養、與雪花菈米聊起 NePoLaBo 隊長定位及各期別隊長印象，並分享經紀人對 ASMR 尺度的提醒。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1842,
+      "end_seconds": 1861,
+      "title_zh_tw": "歌聲好評感言",
+      "summary_zh_tw": "看到觀眾留言誇獎最喜歡音音親的歌聲而開心致謝。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2177,
+      "end_seconds": 2342,
+      "title_zh_tw": "開嗓與作息雜談",
+      "summary_zh_tw": "調整開嗓狀態，並提到凌晨三點自然醒來的作息趣事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2596,
+      "end_seconds": 2691,
+      "title_zh_tw": "練舞痠痛與訂閱倒數",
+      "summary_zh_tw": "分享練舞導致核心肌肉痠痛，並留意頻道訂閱數即將突破 131 萬。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2981,
+      "end_seconds": 3291,
+      "title_zh_tw": "ASMR 界線、景品模型與酒雜話題",
+      "summary_zh_tw": "延續經紀人對 ASMR 的叮嚀，聊到 Relax Time 模型公仔與菈米的喝酒直播。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 3567,
+      "end_seconds": 3922,
+      "title_zh_tw": "閱讀觀眾留言與寶可夢新作期待",
+      "summary_zh_tw": "閱讀暖心留言、感謝會員贈禮，並聊到對《寶可夢傳說 Z-A》與直式直播新觀眾的期待。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 4206,
+      "end_seconds": 4463,
+      "title_zh_tw": "中場休息、烤肉與低氣壓話題",
+      "summary_zh_tw": "短暫離席休息後回來聊烤肉、颱風低氣壓影響，並再次關心 131 萬訂閱倒數。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 4731,
+      "end_seconds": 4775,
+      "title_zh_tw": "曲間過場",
+      "summary_zh_tw": "簡短互動後準備進入下一首 VOCALOID 歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 5021,
+      "end_seconds": 5162,
+      "title_zh_tw": "抒情歌定義討論與選曲",
+      "summary_zh_tw": "與觀眾討論什麼曲風才算抒情歌，最後決定挑一首夏日歌曲來唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 5356,
+      "end_seconds": 5482,
+      "title_zh_tw": "歌唱課回憶與沉重系情歌話題",
+      "summary_zh_tw": "回憶曾在發聲練習時練過《SUMMER SONG》，並聊起瑪琳船長等沉重愛情風格的歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 12,
+      "start_seconds": 5731,
+      "end_seconds": 5850,
+      "title_zh_tw": "體重玩笑與道晚安互動",
+      "summary_zh_tw": "開起「沉重系女孩」與體重兩噸的自嘲玩笑，並向準備就寢的觀眾道晚安。",
+      "clips": []
+    },
+    {
+      "chapter_index": 13,
+      "start_seconds": 6136,
+      "end_seconds": 6179,
+      "title_zh_tw": "曲間過場",
+      "summary_zh_tw": "準備接唱《アイロニ》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 14,
+      "start_seconds": 6438,
+      "end_seconds": 6540,
+      "title_zh_tw": "鋼琴抒情改編構想與 Holomeet 回憶",
+      "summary_zh_tw": "提出「只要用鋼琴版伴奏就都算抒情歌」的理論，並聊到 Holomeet 猜謎企劃花絮。",
+      "clips": []
+    },
+    {
+      "chapter_index": 15,
+      "start_seconds": 6666,
+      "end_seconds": 6770,
+      "title_zh_tw": "Nerissa 後宮話題與最終曲挑選",
+      "summary_zh_tw": "吐槽《ド屑》實在改不成抒情版，聊完 Holomeet 後選出今晚最後一首 VOCALOID 曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 16,
+      "start_seconds": 7037,
+      "end_seconds": 11277,
+      "title_zh_tw": "深夜長篇雜談與 131 萬訂閱達成慶祝",
+      "summary_zh_tw": "歌回結束後展開約 70 分鐘的深夜雜談，分享 ICL 眼內隱形眼鏡手術與雷射比較、與 YAGOO 一對三面談趣事、「音音親」暱稱由來與 hololive 成員稱呼分類、年齡代稱玩笑與教海外觀眾說「おぎゃー」，最後在直播中一同見證訂閱突破 131 萬人並道晚安收播。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "4FZmxPEwKwk",
+      "title": "理想のリーダー像を話す飼育委員ねね+エロをマネちゃんに注意喚起された話【ホロライブ/桃鈴ねね/切り抜き】",
+      "channel_name": "ホロ活【桃鈴ねね切り抜き】",
+      "published_at": null,
+      "duration_seconds": 549,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "4b82hxvXp5M",
+      "title": "YAGOOとの面談で事務所の方針について鋭い質問をするねねち【ホロライブ 切り抜き】",
+      "channel_name": "V界隈情報局 (ホロ推し)",
+      "published_at": null,
+      "duration_seconds": 232,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "7LdixfRP5x4",
+      "title": "Nene\"親\"綽號的由來!【Vtuber遜炮中翻】#桃鈴ねね #さくらみこ #桃鈴音音 #MomosuzuNene #切り抜き #vtuber中文 #hololive中文 #shorts #ホロライブ",
+      "channel_name": "NENE社長の遜炮事務所Δ_所長",
+      "published_at": null,
+      "duration_seconds": 48,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "8RecoxoMt0E",
+      "title": "Nene Has No Idea She's Making Dirty Jokes",
+      "channel_name": "Hololive in English and Japanese",
+      "published_at": null,
+      "duration_seconds": 86,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "A7WTgpUKCCo",
+      "title": "Nene Tells Lamy About Getting Scolded by Her Manager",
+      "channel_name": "Hololive in English and Japanese",
+      "published_at": null,
+      "duration_seconds": 102,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "J27hxzi2Osg",
+      "title": "Nene Teaches Kaigainiki How to Use ‘OgyaOgya'",
+      "channel_name": "Hololive in English and Japanese",
+      "published_at": null,
+      "duration_seconds": 165,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "JZW1umu-nvc",
+      "title": "【総集編】ついぽろっと本音を吐露してしまうホロメン9選【ホロライブ 切り抜き】",
+      "channel_name": "V界隈情報局 (ホロ推し)",
+      "published_at": null,
+      "duration_seconds": 1913,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "KsGlj8P2Qbw",
+      "title": "[hololive] Nene on Leadership and A Warning From Mane-chan [ Momosuzu Nene ]",
+      "channel_name": "Jinyas Zero",
+      "published_at": null,
+      "duration_seconds": 498,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "LberLCRR1Ls",
+      "title": "Why Nene Named Herself ‘Nenechi'—Because She Admired Someone 😳",
+      "channel_name": "Hololive in English and Japanese",
+      "published_at": null,
+      "duration_seconds": 84,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "NOr7Ne2MeVQ",
+      "title": "이제는 본인이 즐기는 중",
+      "channel_name": "호소이누 Hosoinu",
+      "published_at": null,
+      "duration_seconds": 106,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "OAfOSoWAFvI",
+      "title": "五期生的隊長是誰?【桃鈴ねね/hololive】【Vtuber遜炮中翻】",
+      "channel_name": "NENE社長の遜炮事務所Δ_所長",
+      "published_at": null,
+      "duration_seconds": 368,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "QjPgHAmQdew",
+      "title": "Holo各期生中的隊長是誰?NENE本來想當隊長但聽了大家的心目中的隊長後逐漸喪失了自信ww【桃鈴音音/桃鈴ねね】【ホロライブ切り抜き】【HOLOLIVE中文】",
+      "channel_name": "Teru ch. 大島輝【翻訳切り抜き】",
+      "published_at": null,
+      "duration_seconds": 211,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Riolz41Ffnc",
+      "title": "みこちに憧れて「ち」をつけたねねち 【ホロライブ切り抜き】",
+      "channel_name": "きりぬき研究所",
+      "published_at": null,
+      "duration_seconds": 94,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "UKYG0ehhQNs",
+      "title": "Nene Asks YAGOO About the Direction – Talent Agency, Not an Idol Agency[HololiveEngSubJpSub]",
+      "channel_name": "Hect / Hololive Clips[ENG & JP Sub]",
+      "published_at": null,
+      "duration_seconds": 155,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "beedlZlA0DI",
+      "title": "【総集編】ついぽろっと本音を吐露してしまうホロメン9選【ホロライブ 切り抜き】",
+      "channel_name": "V界隈情報局 (ホロ推し)",
+      "published_at": null,
+      "duration_seconds": 1913,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "hU0b1CWq3lo",
+      "title": "Why Nene Calls YAGOO ‘YAGOO'",
+      "channel_name": "Hololive in English and Japanese",
+      "published_at": null,
+      "duration_seconds": 79,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "kKJQGuoH15o",
+      "title": "很喜歡Yagoo綽號的谷郷桑!Yagoo：別叫我谷郷!太見外了!【桃鈴音音】【hololive中字精華】",
+      "channel_name": "HololiveRGB",
+      "published_at": null,
+      "duration_seconds": 346,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ukOergQEw4s",
+      "title": "Nene Was Told by Her Manager That Her ASMR Is Too Sexy",
+      "channel_name": "Hololive in English and Japanese",
+      "published_at": null,
+      "duration_seconds": 96,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ul_GVM1h7Ic",
+      "title": "Nene Talks About YAGOO and the Origin of \"Nenechi\"",
+      "channel_name": "hololive subs",
+      "published_at": null,
+      "duration_seconds": 329,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "vAbAhF1URxw",
+      "title": "「今だから言うけど」ねねち呼びのきっかけは、みこちへの憧れ【さくらみこ/ホロライブ切り抜き】",
+      "channel_name": "みこち切り抜き本舗【さくらみこ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 512,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w2-b009",
+  "source_generated_at": "2026-12-13T23:00:00Z"
+}

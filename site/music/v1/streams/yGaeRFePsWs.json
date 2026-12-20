@@ -1,0 +1,158 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "yGaeRFePsWs",
+  "channel_id": "UCQ0UDLQCjY0rmuxCDE38FGg",
+  "channel_name": "Natsuiro Matsuri",
+  "group": "JP",
+  "member_status": "active",
+  "title": "うた",
+  "published_at": "2026-10-08T19:01:26Z",
+  "duration_seconds": 2374,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Natsuiro Matsuri"
+  ],
+  "stream_summary_zh_tw": "夏色祭因深夜睡不著而臨時開啟的抒情歌回，挑戰首次聽到的〈僕が死のうと思ったのは〉，並接連演唱〈ドライフラワー〉、〈いかないで〉、〈カタオモイ〉、〈Loveit?〉與〈プロポーズ〉共 6 首歌曲，尾聲暢聊日常溝通趣事後互道晚安。",
+  "track_count": 6,
+  "playable_track_count": 6,
+  "talk_chapter_count": 4,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_25c6c49a8c",
+      "start_seconds": 55,
+      "end_seconds": 335,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ドライフラワー / 優里",
+      "title_canonical": "ドライフラワー",
+      "original_artist": "優里",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_c69356400c",
+      "start_seconds": 366,
+      "end_seconds": 685,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "僕が4のうと思ったのは / 中島美嘉",
+      "title_canonical": "僕が死のうと思ったのは",
+      "original_artist": "中島美嘉",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_e911550c44",
+      "start_seconds": 764,
+      "end_seconds": 954,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "いかないで / 想太 ft. 歌愛ユキ",
+      "title_canonical": "いかないで",
+      "original_artist": "想太 feat. 歌愛ユキ",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_8a5e43cc63",
+      "start_seconds": 1104,
+      "end_seconds": 1306,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "カタオモイ / Aimer",
+      "title_canonical": "カタオモイ",
+      "original_artist": "Aimer",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_da4cae06cc",
+      "start_seconds": 1361,
+      "end_seconds": 1506,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Loveit? / biz×ZERA feat LOLUET",
+      "title_canonical": "Loveit?",
+      "original_artist": "biz×ZERA feat. LOLUET",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_cf97263ebb",
+      "start_seconds": 1571,
+      "end_seconds": 1815,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "プロポーズ / 内緒のピアス ft.可不",
+      "title_canonical": "プロポーズ",
+      "original_artist": "内緒のピアス feat. 可不",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 54,
+      "title_zh_tw": "深夜開台問候與緣由說明",
+      "summary_zh_tw": "提到隔天還有四小時舞蹈課但睡不著，決定開一場深夜歌回。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 686,
+      "end_seconds": 763,
+      "title_zh_tw": "初見挑戰感想與接續選曲",
+      "summary_zh_tw": "分享第一次嘗試〈僕が死のうと思ったのは〉的感想並接受聊天室點歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 955,
+      "end_seconds": 1103,
+      "title_zh_tw": "海外觀眾時差互動與選曲討論",
+      "summary_zh_tw": "詢問各地觀眾現在的當地時間，熱絡互動後挑選下一首〈カタオモイ〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1816,
+      "end_seconds": 2373,
+      "title_zh_tw": "社群溝通趣事雜談與晚安收尾",
+      "summary_zh_tw": "聊起與成員互動時自認不擅長社交的搞笑比喻、網路用語話題，最後向觀眾道晚安。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w1-b004",
+  "source_generated_at": "2026-12-13T17:02:00Z"
+}

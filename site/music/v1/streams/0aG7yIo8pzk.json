@@ -1,0 +1,367 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "0aG7yIo8pzk",
+  "channel_id": "UCp6993wxpyDPHUpavwDFqgg",
+  "channel_name": "Tokino Sora",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【sing】まったりゆったり歌っていこう！！【ホロライブ/ときのそら】",
+  "published_at": "2025-05-17T07:48:01Z",
+  "duration_seconds": 5839,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Tokino Sora"
+  ],
+  "stream_summary_zh_tw": "本場為ときのそら（Tokino Sora）久違的一般向悠閒歌回，特地換上全新房間背景與放鬆感新服裝開唱，共演唱 12 首曲目。曲風橫跨動畫經典（《輪廻-ロンド-》、《only my railgun》、《勇気100%》、《ブルーバード》）、VOCALOID 與流行名曲（《からくりピエロ》、《春泥棒》、《モニタリング》、《ドラマツルギー》、《UNDEAD》），最後以自己的原創曲《Step and Go!!》壓軸。曲間穿插分享昔日想當幕後音響師的往事、讀書聽歌習慣與 2025 生日紀念周邊介紹。",
+  "track_count": 12,
+  "playable_track_count": 12,
+  "talk_chapter_count": 13,
+  "clip_count": 3,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_621feafe86",
+      "start_seconds": 385,
+      "end_seconds": 628,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "輪廻-ロンド- / Rinne: Rondo",
+      "title_canonical": "輪廻-ロンド-",
+      "original_artist": "ON/OFF",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_2ee003a8ae",
+      "start_seconds": 810,
+      "end_seconds": 1065,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "からくりピエロ / Karakuri Pierrot",
+      "title_canonical": "からくりピエロ",
+      "original_artist": "40mP",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_fd78391795",
+      "start_seconds": 1176,
+      "end_seconds": 1470,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "春泥棒 / Spring Thief",
+      "title_canonical": "春泥棒",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_9bb5456042",
+      "start_seconds": 1797,
+      "end_seconds": 1983,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "檄!帝国華撃団 / declaration! imperial assault force",
+      "title_canonical": "檄!帝国華撃団",
+      "original_artist": "真宮寺さくら(横山智佐)＆帝国歌劇団",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_27c44d1399",
+      "start_seconds": 2134,
+      "end_seconds": 2323,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "モニタリング / Monitoring",
+      "title_canonical": "モニタリング",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_01fa37e5d4",
+      "start_seconds": 2686,
+      "end_seconds": 2942,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "only my railgun",
+      "title_canonical": "only my railgun",
+      "original_artist": "fripSide",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_fd10e0d02b",
+      "start_seconds": 3205,
+      "end_seconds": 3462,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "勇気100% / courage 100%",
+      "title_canonical": "勇気100%",
+      "original_artist": "光GENJI",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_716bc97f63",
+      "start_seconds": 3735,
+      "end_seconds": 3990,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ドラマツルギー / Dramaturgy",
+      "title_canonical": "ドラマツルギー",
+      "original_artist": "Eve",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_bdc1cb6def",
+      "start_seconds": 4136,
+      "end_seconds": 4340,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "UNDEAD",
+      "title_canonical": "UNDEAD",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_89de73ccdf",
+      "start_seconds": 4550,
+      "end_seconds": 4795,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "フィクサー",
+      "title_canonical": "フィクサー",
+      "original_artist": "ぬゆり",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_20e2fe7f10",
+      "start_seconds": 4879,
+      "end_seconds": 5102,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ブルーバード / Blue Bird",
+      "title_canonical": "ブルーバード",
+      "original_artist": "いきものがかり",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_01e0a0f739",
+      "start_seconds": 5401,
+      "end_seconds": 5665,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Step and Go!!",
+      "title_canonical": "Step and Go!!",
+      "original_artist": "ときのそら",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "ysk9dYL_btA",
+          "title": "【假如...】假如沒能當上偶像,空媽的本命工作會是...?【Hololive中文】(時乃空/ときのそら)",
+          "channel_name": "羽月的行動烤肉攤",
+          "published_at": null,
+          "duration_seconds": 190,
+          "source_start_seconds": 5401,
+          "attach_type": "track",
+          "track_index": 12,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 385,
+      "title_zh_tw": "開場曲、新房間背景與新服裝展示",
+      "summary_zh_tw": "開場演唱片頭曲並排除滑鼠連點小狀況，向觀眾展示全新房間背景、擺設與新 BGM，提到其實很久沒開一般歌回，預告第一首將獨唱前一天和朋友合唱過的曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 628,
+      "end_seconds": 810,
+      "title_zh_tw": "音量平衡調整與歌回頻率閒聊",
+      "summary_zh_tw": "微調歌聲與伴奏的音量比例，笑說自己容易把伴奏開得比較大聲，並聊到扣掉原創曲活動後其實算久違的一般歌回。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1065,
+      "end_seconds": 1176,
+      "title_zh_tw": "新衣成熟感與《春泥棒》季節選曲",
+      "summary_zh_tw": "開心回應觀眾稱讚新造型很有大人感，接著選出先前紀念直播沒唱到的《春泥棒》，笑稱就算快入夏也要大聲主張現在還是春天。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1470,
+      "end_seconds": 1797,
+      "title_zh_tw": "昔日幕後音響志向與近況報平安",
+      "summary_zh_tw": "有感而發地分享原本如果沒成為偶像其實想當幕後音響工程師，很感謝觀眾喜歡她的歌聲，並向關心她腹痛的觀眾報平安表示吃藥後沒問題。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1983,
+      "end_seconds": 2134,
+      "title_zh_tw": "觀眾聽歌習慣調查與造型氛圍",
+      "summary_zh_tw": "好奇詢問大家平常看歌回時都在做什麼（開車保養、跑步或跟著哼唱），並覺得只換個髮型就讓整體氛圍很適合唱《モニタリング》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2323,
+      "end_seconds": 2686,
+      "title_zh_tw": "居家無頭巾造型與韓風穿搭討論",
+      "summary_zh_tw": "表示今天走放鬆模式所以沒戴頭巾，聊聊觀眾對自然造型的評價以及自己偏好的韓風服裝風格，隨後準備進入快節奏曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 2942,
+      "end_seconds": 3205,
+      "title_zh_tw": "待看動畫清單、生誕祭回顧與切換曲風",
+      "summary_zh_tw": "聊到近期忙著準備生誕祭而累積了許多想追的動畫（如《藥師少女的獨語》），隨後決定突然轉換氣氛演唱充滿元氣的曲目並調整 Key。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 3462,
+      "end_seconds": 3735,
+      "title_zh_tw": "讀書聽歌習慣與黑色系大人感穿搭",
+      "summary_zh_tw": "和觀眾討論讀書時需不需要背景音樂，坦言自己沒有聲音反而無法專心，並談到今天黑色系穿搭很顯成熟，接著說明下一首曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 3990,
+      "end_seconds": 4136,
+      "title_zh_tw": "《UNDEAD》現場演唱難度回顧",
+      "summary_zh_tw": "回顧先前在活動現場唱完《UNDEAD》簡直是奇蹟，決定這次降 Key 再挑戰一次這首高難度快歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 4340,
+      "end_seconds": 4550,
+      "title_zh_tw": "時間飛逝感嘆與高音挑戰準備",
+      "summary_zh_tw": "發現原本想悠閒唱 10 首剛好 1 小時，結果不知不覺已超過 1 小時 10 分鐘，接著降 3 個 Key 準備演唱高音域的《フィクサー》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 4795,
+      "end_seconds": 4879,
+      "title_zh_tw": "翻唱作品高播放量致謝",
+      "summary_zh_tw": "慶幸降 Key 後順利唱完高音曲目，並感謝大家大力支持《ブルーバード》翻唱影片，讓播放次數成長得非常亮眼。",
+      "clips": []
+    },
+    {
+      "chapter_index": 12,
+      "start_seconds": 5102,
+      "end_seconds": 5401,
+      "title_zh_tw": "2025 生日紀念周邊介紹與壓軸選曲",
+      "summary_zh_tw": "逐一介紹 2025 生日紀念周邊（同款項鍊、手帕、布偶環保袋與布海報），承諾全套必附親筆簽名且自己每天都有規劃進度游刃有餘，最後選出原創曲壓軸。",
+      "clips": []
+    },
+    {
+      "chapter_index": 13,
+      "start_seconds": 5665,
+      "end_seconds": 5838,
+      "title_zh_tw": "謝幕道別與多語言感謝",
+      "summary_zh_tw": "預告明天休息與晚間開台計畫仍在考慮中，笑說今天會開歌回主要是太想展示新背景，最後用多國語言向大家道謝結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "-bhHSifOas8",
+      "title": "【時乃空】空媽可愛獻唱~物語系列第外季&第怪季主題曲「UNDEAD」(中日歌詞)!!🐻【Hololive/ホロライブ/ときのそら】 | 渣翻譯Vtuber | 歌曲翻譯剪輯",
+      "channel_name": "R.P.S. Channel",
+      "published_at": null,
+      "duration_seconds": 190,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "LIO-3VkifeI",
+      "title": "The real path of Aka-chan before becoming an idol",
+      "channel_name": "Imca Ch.櫻井 イムカ",
+      "published_at": null,
+      "duration_seconds": 84,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w2-b022",
+  "source_generated_at": "2026-12-14T02:28:00Z"
+}

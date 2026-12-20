@@ -1,0 +1,422 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "Gx6_WEVv1iM",
+  "channel_id": "UCuI_opAVX6qbxZY-a-AxFuQ",
+  "channel_name": "Koganei Niko",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【歌枠】新しく覚えた曲もうたっていくぞおお【虎金妃笑虎】",
+  "published_at": "2025-05-30T13:00:55Z",
+  "duration_seconds": 7088,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Koganei Niko"
+  ],
+  "stream_summary_zh_tw": "本場為虎金妃笑虎（Koganei Niko）的新曲練習成果歌回，雖不在原定排程中，但因剛結束聲音訓練且前晚學會多首新歌而臨時開唱。全場連同安可共演唱 19 首曲目，前半段集中挑戰 RADWIMPS《你的名字。》多首名曲與經典抒情歌，後半段則涵蓋昭和歌謠、VOCALOID 及搖滾熱曲；期間穿插麥克風調整、卡拉OK 97 分評分插曲、唱《K》唱到落淚的真情流露，最後以安可曲並慶祝頻道突破 44 萬訂閱圓滿落幕。",
+  "track_count": 19,
+  "playable_track_count": 19,
+  "talk_chapter_count": 11,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_fa3b081107",
+      "start_seconds": 350,
+      "end_seconds": 643,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "心のそばに／Belle",
+      "title_canonical": "心のそばに",
+      "original_artist": "Belle",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_cf140147b4",
+      "start_seconds": 740,
+      "end_seconds": 1016,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "前前前世／RADWIMPS",
+      "title_canonical": "前前前世",
+      "original_artist": "RADWIMPS",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_acdcf15790",
+      "start_seconds": 1087,
+      "end_seconds": 1487,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "スパークル／RADWIMPS",
+      "title_canonical": "スパークル",
+      "original_artist": "RADWIMPS",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_805c20362f",
+      "start_seconds": 1541,
+      "end_seconds": 1740,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "トレモロ／RADWIMPS",
+      "title_canonical": "トレモロ",
+      "original_artist": "RADWIMPS",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_fa117a487d",
+      "start_seconds": 1819,
+      "end_seconds": 2162,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "なんでもないや／RADWIMPS",
+      "title_canonical": "なんでもないや",
+      "original_artist": "RADWIMPS",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_02253d9119",
+      "start_seconds": 2445,
+      "end_seconds": 2783,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "雪の華／中島美嘉",
+      "title_canonical": "雪の華",
+      "original_artist": "中島美嘉",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_091e2f2e67",
+      "start_seconds": 2863,
+      "end_seconds": 3165,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "楓／スピッツ",
+      "title_canonical": "楓",
+      "original_artist": "スピッツ",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_45b3dabea8",
+      "start_seconds": 3366,
+      "end_seconds": 3590,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "異邦人／久保田早紀",
+      "title_canonical": "異邦人",
+      "original_artist": "久保田早紀",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_bdce431cb9",
+      "start_seconds": 3605,
+      "end_seconds": 3840,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "海の幽霊／米津玄師",
+      "title_canonical": "海の幽霊",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_66b2d96a9e",
+      "start_seconds": 3945,
+      "end_seconds": 4145,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "さそり座の女／美川憲一",
+      "title_canonical": "さそり座の女",
+      "original_artist": "美川憲一",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_5417a30529",
+      "start_seconds": 4155,
+      "end_seconds": 4474,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "楔／奥華子",
+      "title_canonical": "楔",
+      "original_artist": "奥華子",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_c37adc40c8",
+      "start_seconds": 4496,
+      "end_seconds": 4684,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ラブカ？／柊キライ",
+      "title_canonical": "ラブカ？",
+      "original_artist": "柊キライ",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_be8a0957eb",
+      "start_seconds": 4754,
+      "end_seconds": 4947,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "青のすみか／キタニタツヤ",
+      "title_canonical": "青のすみか",
+      "original_artist": "キタニタツヤ",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_d3d91d1e01",
+      "start_seconds": 5107,
+      "end_seconds": 5312,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "勝手にしやがれ／沢田研二",
+      "title_canonical": "勝手にしやがれ",
+      "original_artist": "沢田研二",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_ff44432e8e",
+      "start_seconds": 5517,
+      "end_seconds": 5758,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "K／BUMP OF CHICKEN",
+      "title_canonical": "K",
+      "original_artist": "BUMP OF CHICKEN",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_d6570d819d",
+      "start_seconds": 5820,
+      "end_seconds": 6064,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ツキアカリのミチシルベ／ステレオポニー",
+      "title_canonical": "ツキアカリのミチシルベ",
+      "original_artist": "ステレオポニー",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_9d7413f557",
+      "start_seconds": 6180,
+      "end_seconds": 6424,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "CRAZY FOR YOU／Kylee",
+      "title_canonical": "CRAZY FOR YOU",
+      "original_artist": "Kylee",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_c52fc6757c",
+      "start_seconds": 6455,
+      "end_seconds": 6706,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "光るなら／Goose house",
+      "title_canonical": "光るなら",
+      "original_artist": "Goose house",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 19,
+      "song_id": "song_8b0f5400ea",
+      "start_seconds": 6778,
+      "end_seconds": 7023,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ワタリドリ／Alexandros",
+      "title_canonical": "ワタリドリ",
+      "original_artist": "[Alexandros]",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": "アンコール",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 350,
+      "title_zh_tw": "開場應援口號與節奏暖身",
+      "summary_zh_tw": "開場以充滿活力的節奏遊戲與應援口號炒熱氣氛，隨即進入第一首開場曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 643,
+      "end_seconds": 740,
+      "title_zh_tw": "歌回緣起與新歌練唱預告",
+      "summary_zh_tw": "自我介紹並說明雖然原定排程沒有這場歌回，但因為剛做完聲音訓練且前晚學了不少新歌，便決定開台唱給大家聽。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1016,
+      "end_seconds": 1087,
+      "title_zh_tw": "漢字筆畫玩笑與《你的名字》梗",
+      "summary_zh_tw": "連唱電影主題曲之餘，笑稱自己名字的漢字筆畫太多寫在手心上會寫不下，並與觀眾開起交換身體的玩笑。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1487,
+      "end_seconds": 1541,
+      "title_zh_tw": "忘詞小插曲與花粉狀況閒聊",
+      "summary_zh_tw": "坦言練習新歌太專注反而漏唱了一句歌詞有點害羞，並簡單回應觀眾關心花粉過敏的狀況。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2162,
+      "end_seconds": 2445,
+      "title_zh_tw": "麥克風雜音排除與點歌互動",
+      "summary_zh_tw": "接獲觀眾回報音訊偶爾出現爆音雜訊，隨即調整麥克風增益設定排除狀況，並順著下雨天冷的話題接下點歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 3165,
+      "end_seconds": 3366,
+      "title_zh_tw": "卡拉OK評分 97 分插曲與選曲分享",
+      "summary_zh_tw": "應觀眾要求開啟卡拉OK評分卻意外拿下 97 分而害羞遮掩，聊到自己平時唱歌很注重音準，並預告下一首是因短影音翻紅而一直想學的老歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 4947,
+      "end_seconds": 5107,
+      "title_zh_tw": "MV色彩梗與新歌階段告一段落",
+      "summary_zh_tw": "聊到剛才歌曲 MV 鮮紅色的視覺印象，與初見觀眾玩起趣味互動後，宣告今晚準備的新學曲目已全部演唱完畢。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 5312,
+      "end_seconds": 5517,
+      "title_zh_tw": "老歌來源與「小吃店歌回」預告",
+      "summary_zh_tw": "透露上一首昭和經典是上網衝浪時認識的，預告週日將舉辦「小吃店歌回」，接著因找不到女生音域伴奏而嘗試升 Key 挑戰《K》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 5758,
+      "end_seconds": 5820,
+      "title_zh_tw": "唱到落淚的感動插曲",
+      "summary_zh_tw": "演唱《K》時因故事歌詞太過催淚而忍不住哭出來，向觀眾致歉並真心推薦沒聽過的人一定要去聽原曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 6064,
+      "end_seconds": 6180,
+      "title_zh_tw": "歌詞派與旋律派分享",
+      "summary_zh_tw": "分享自己平常雖然偏重旋律，但 BUMP OF CHICKEN 的歌曲總是能靠歌詞深深打動人心。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 7023,
+      "end_seconds": 7088,
+      "title_zh_tw": "謝幕致謝與 44 萬訂閱慶祝",
+      "summary_zh_tw": "唱完安可曲後感謝大家陪伴到最後，預告隔天早上 9 點的直播安排，並歡慶頻道突破 44 萬訂閱後道別結束。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w2-b020",
+  "source_generated_at": "2026-12-14T02:23:00Z"
+}

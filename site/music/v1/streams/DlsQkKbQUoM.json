@@ -1,0 +1,398 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "DlsQkKbQUoM",
+  "channel_id": "UC9LSiN9hXI55svYEBrrK-tw",
+  "channel_name": "Isaki Riona",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【歌枠】とにかく歌が歌いたいんじゃああああああ💛【ホロライブ DEV_IS 響咲リオナ】",
+  "published_at": "2026-04-08T14:28:56Z",
+  "duration_seconds": 6093,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Isaki Riona"
+  ],
+  "stream_summary_zh_tw": "這場由響咲リオナ主持的個人歌回總長約 101.5 分鐘，全場依序演唱了 15 首橫跨動畫經典、SCANDAL、私立惠比壽中學、Flower、欅坂46、YEN TOWN BAND 與コレサワ等人的代表作，並以いきものがかり的〈帰りたくなったよ〉溫馨壓軸；曲間穿插了學生時代聽歌回憶、上班前打氣愛曲分享及兩次短暫離席休息，最後以近期活動預告與超級留言讀經收尾。",
+  "track_count": 15,
+  "playable_track_count": 15,
+  "talk_chapter_count": 16,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_7cc64794da",
+      "start_seconds": 237,
+      "end_seconds": 445,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "みんなのたまご",
+      "title_canonical": "みんなのたまご",
+      "original_artist": "しゅごキャラエッグ！",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_f4588281c4",
+      "start_seconds": 529,
+      "end_seconds": 756,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "約束",
+      "title_canonical": "約束",
+      "original_artist": "私立恵比寿中学",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_00642e7512",
+      "start_seconds": 808,
+      "end_seconds": 1149,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "誘惑したいや",
+      "title_canonical": "誘惑したいや",
+      "original_artist": "私立恵比寿中学",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_833028b917",
+      "start_seconds": 1239,
+      "end_seconds": 1479,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "スイッチ",
+      "title_canonical": "スイッチ",
+      "original_artist": "SCANDAL",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_373b94eb0c",
+      "start_seconds": 1503,
+      "end_seconds": 1729,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "LOVE ME DO",
+      "title_canonical": "LOVE ME DO",
+      "original_artist": "SCANDAL",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_987d474cb9",
+      "start_seconds": 1767,
+      "end_seconds": 2015,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "オレンジジュース",
+      "title_canonical": "オレンジジュース",
+      "original_artist": "SCANDAL",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_edf9e12f86",
+      "start_seconds": 2104,
+      "end_seconds": 2375,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "太陽と向日葵",
+      "title_canonical": "太陽と向日葵",
+      "original_artist": "Flower",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_eaff8def62",
+      "start_seconds": 2399,
+      "end_seconds": 2654,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夏の花はひまわりだけじゃない",
+      "title_canonical": "夏の花はひまわりだけじゃない",
+      "original_artist": "欅坂46",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_0e73498d26",
+      "start_seconds": 2923,
+      "end_seconds": 3206,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Swallowtail Butterfly ～あいのうた～",
+      "title_canonical": "Swallowtail Butterfly ～あいのうた～",
+      "original_artist": "YEN TOWN BAND",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_17bddeaf86",
+      "start_seconds": 3506,
+      "end_seconds": 3715,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "I LOVE ME",
+      "title_canonical": "I LOVE ME",
+      "original_artist": "コレサワ",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_6fe98b74bd",
+      "start_seconds": 3745,
+      "end_seconds": 3988,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "SPARK!!",
+      "title_canonical": "SPARK!!",
+      "original_artist": "コレサワ",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_d0e1a9ed0e",
+      "start_seconds": 4053,
+      "end_seconds": 4327,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ライブ終わりに",
+      "title_canonical": "ライブ終わりに",
+      "original_artist": "コレサワ",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_cd1a425447",
+      "start_seconds": 4376,
+      "end_seconds": 4567,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Fコード",
+      "title_canonical": "Fコード",
+      "original_artist": "コレサワ",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_1b1dbce839",
+      "start_seconds": 4787,
+      "end_seconds": 4982,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "浮気したらあかんで",
+      "title_canonical": "浮気したらあかんで",
+      "original_artist": "コレサワ",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_eb789b9d70",
+      "start_seconds": 5045,
+      "end_seconds": 5383,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "帰りたくなったよ",
+      "title_canonical": "帰りたくなったよ",
+      "original_artist": "いきものがかり",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 237,
+      "title_zh_tw": "開場待機、問候與歌回主題說明",
+      "summary_zh_tw": "開場待機畫面與主題曲結束後，響咲リオナ登場向觀眾打招呼，說明今天純粹想盡情唱歌的契機，接著以童年回憶動畫曲揭開序幕。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 445,
+      "end_seconds": 529,
+      "title_zh_tw": "首曲感想與私立惠比壽中學選曲",
+      "summary_zh_tw": "唱完〈みんなのたまご〉後與觀眾聊起對這首歌的喜愛，隨後預告接下來將演唱私立惠比壽中學的〈約束〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 756,
+      "end_seconds": 808,
+      "title_zh_tw": "〈約束〉感想與接續〈誘惑したいや〉",
+      "summary_zh_tw": "感謝觀眾應援並談到對曲中情感的共鳴，接著繼續選唱私立惠比壽中學的另一首作品〈誘惑したいや〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1149,
+      "end_seconds": 1239,
+      "title_zh_tw": "歌單整理與 SCANDAL 曲目介紹",
+      "summary_zh_tw": "唱完〈誘惑したいや〉後與聊天室互動整理畫面歌單（該段未即時補入下一曲名稱），隨後介紹並準備演唱 SCANDAL 的〈スイッチ〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1479,
+      "end_seconds": 1503,
+      "title_zh_tw": "〈スイッチ〉感想與接續〈LOVE ME DO〉",
+      "summary_zh_tw": "簡短分享演唱〈スイッチ〉的心情後，接續帶來同樣來自 SCANDAL 的〈LOVE ME DO〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 1729,
+      "end_seconds": 1767,
+      "title_zh_tw": "SCANDAL 懷舊話題與〈オレンジジュース〉",
+      "summary_zh_tw": "聊起學生時期聆聽 SCANDAL 的回憶與青春感，緊接著進入〈オレンジジュース〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 2015,
+      "end_seconds": 2104,
+      "title_zh_tw": "潤喉休息與 Flower 代表曲選唱",
+      "summary_zh_tw": "連唱三首 SCANDAL 作品後喝水潤喉並查看聊天室反應，接著帶來 Flower 的〈太陽と向日葵〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 2375,
+      "end_seconds": 2399,
+      "title_zh_tw": "演唱感想與〈夏の花はひまわりだけじゃない〉",
+      "summary_zh_tw": "簡短感謝大家陪伴並延續向日葵主題，隨即開始演唱欅坂46的〈夏の花はひまわりだけじゃない〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 2654,
+      "end_seconds": 2923,
+      "title_zh_tw": "抒情歌單討論與〈Swallowtail Butterfly〉挑戰",
+      "summary_zh_tw": "唱完後與觀眾討論接下來想聽的抒情曲風，表示雖然平時常聽但擔心難度高，仍決定挑戰 YEN TOWN BAND 的經典名曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 3206,
+      "end_seconds": 3506,
+      "title_zh_tw": "中場離席休息與コレサワ連唱預告",
+      "summary_zh_tw": "分享剛才比想像中順利唱完的喜悅後短暫離席休息（畫面顯示稍候字卡），回歸後預告挑戰コレサワ的〈I LOVE ME〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 3715,
+      "end_seconds": 3745,
+      "title_zh_tw": "上班前必聽愛曲分享與〈SPARK!!〉",
+      "summary_zh_tw": "透露〈I LOVE ME〉是自己工作前常聽來打氣的愛曲，接著帶來同樣充滿能量的〈SPARK!!〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 12,
+      "start_seconds": 3988,
+      "end_seconds": 4053,
+      "title_zh_tw": "提神曲感想與性感路線〈ライブ終わりに〉",
+      "summary_zh_tw": "笑稱這首歌是工作前的振奮首選，隨後切換氣氛預告要唱一首帶有性感氛圍的〈ライブ終わりに〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 13,
+      "start_seconds": 4327,
+      "end_seconds": 4376,
+      "title_zh_tw": "聊天室吐槽互動與〈Fコード〉開場",
+      "summary_zh_tw": "唱完後看到聊天室熱烈留言而笑開懷，接著準備演唱下一首同樣由コレサワ創作的〈Fコード〉（未列入畫面歌單）。",
+      "clips": []
+    },
+    {
+      "chapter_index": 14,
+      "start_seconds": 4567,
+      "end_seconds": 4787,
+      "title_zh_tw": "戀愛曲話題、短暫休息與播放小插曲",
+      "summary_zh_tw": "澄清自己唱很多戀愛曲純屬個人喜好並無特別含意，短暫離席休息後回歸宣告〈浮気したらあかんで〉，中途遇上伴奏未順利播放的小插曲後重新開唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 15,
+      "start_seconds": 4982,
+      "end_seconds": 5045,
+      "title_zh_tw": "可愛曲風感想與壓軸〈帰りたくなったよ〉",
+      "summary_zh_tw": "感謝觀眾稱讚剛才的可愛詮釋並調整呼吸，隨即進入本場壓軸曲目いきものがかり的〈帰りたくなったよ〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 16,
+      "start_seconds": 5383,
+      "end_seconds": 6093,
+      "title_zh_tw": "歌回總結、近期連動預告與超級留言感謝",
+      "summary_zh_tw": "唱完壓軸曲後感嘆好久沒唱這首懷舊名曲，隨後預告近期行程與 FLOW GLOW 相關企劃，並在最後唸讀超級留言、與觀眾道晚安結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w1-b013",
+  "source_generated_at": "2026-12-13T18:31:05Z"
+}

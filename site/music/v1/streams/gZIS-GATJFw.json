@@ -1,0 +1,522 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "gZIS-GATJFw",
+  "channel_id": "UCWQtYtq9EOB4-I5P-3fh8lA",
+  "channel_name": "Otonose Kanade",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【収益化/歌枠】おまえらありがとうございます🙇‍♀️😢【音乃瀬奏】#hololiveDEV_IS #ReGLOSS",
+  "published_at": "2023-09-28T11:17:00Z",
+  "duration_seconds": 4366,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Otonose Kanade"
+  ],
+  "stream_summary_zh_tw": "音乃瀬奏的收益化紀念歌回，開場真摯感謝觀眾支持讓她實現從小以來的夢想，接著連續演唱〈瞬間ハートビート〉、〈ワールドイズマイン〉、〈コネクト〉、〈光るなら〉等十首充滿情感與活力的歌曲，並以〈キラメキライダー☆〉作結。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 6,
+  "clip_count": 21,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_c34d85feb4",
+      "start_seconds": 724,
+      "end_seconds": 904,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "瞬間ハートビート",
+      "title_canonical": "瞬間ハートビート",
+      "original_artist": "ReGLOSS",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "A8AAI1OK3kY",
+          "title": "【歌詞付き】瞬間ハートビート(Shunkan Heartbeat)・ReGLOSS【音乃瀬奏/歌枠(2023/9/28)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 210,
+          "source_start_seconds": 724,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_0b407a6c74",
+      "start_seconds": 1030,
+      "end_seconds": 1282,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ワールドイズマイン",
+      "title_canonical": "ワールドイズマイン",
+      "original_artist": "supercell feat. 初音ミク",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "gxG4cYQlgps",
+          "title": "【歌詞付き】ワールドイズマイン(World is Mine)・ryo(supercell)【音乃瀬奏/歌枠(2023/9/28)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 257,
+          "source_start_seconds": 1030,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_923b9dd327",
+      "start_seconds": 1352,
+      "end_seconds": 1620,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "天ノ弱",
+      "title_canonical": "天ノ弱",
+      "original_artist": "164 feat. GUMI",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": "開頭因未切換背景重唱一次",
+      "clips": [
+        {
+          "clip_video_id": "i7Umf33Gm0s",
+          "title": "【歌詞付き】天ノ弱(amanojyaku)・164【音乃瀬奏/歌枠(2023/9/28)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 188,
+          "source_start_seconds": 1352,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_a3bffa7d2a",
+      "start_seconds": 1700,
+      "end_seconds": 2014,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "コネクト",
+      "title_canonical": "コネクト",
+      "original_artist": "ClariS",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": "開頭重唱一次",
+      "clips": [
+        {
+          "clip_video_id": "DXJPeggna88",
+          "title": "【歌詞付き】コネクト(connect)・ClariS【音乃瀬奏/歌枠(2023/9/28)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 268,
+          "source_start_seconds": 1700,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_709f2cdbd4",
+      "start_seconds": 2070,
+      "end_seconds": 2318,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "プラチナ",
+      "title_canonical": "プラチナ",
+      "original_artist": "坂本真綾",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "flItTEYtQKY",
+          "title": "【歌詞付き】プラチナ(platinum)・坂本真綾(Sakamoto Maaya)【音乃瀬奏/歌枠(2023/9/28)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 254,
+          "source_start_seconds": 2070,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_e373330edc",
+      "start_seconds": 2426,
+      "end_seconds": 2728,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "鱗(うろこ)",
+      "title_canonical": "鱗(うろこ)",
+      "original_artist": "秦基博",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "tPbjMjL83hY",
+          "title": "【歌詞付き】鱗(Uroko)・秦基博(HataMotohiro)【音乃瀬奏/歌枠(2023/9/28)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 325,
+          "source_start_seconds": 2426,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_eeeea3a975",
+      "start_seconds": 2872,
+      "end_seconds": 3087,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "daze",
+      "title_canonical": "daze",
+      "original_artist": "じん feat. MARiA from GARNiDELiA",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "4NMbIchTArI",
+          "title": "【歌詞付き】daze・じん(jin)【音乃瀬奏/歌枠(2023/9/28)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 231,
+          "source_start_seconds": 2872,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_4d581ff709",
+      "start_seconds": 3156,
+      "end_seconds": 3369,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ギターと孤独と蒼い惑星",
+      "title_canonical": "ギターと孤独と蒼い惑星",
+      "original_artist": "結束バンド",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "c8_tHAdzlsE",
+          "title": "【歌詞付き】ギターと孤独と青い惑星(Guitar, Loneliness and Blue Planet)・結束バンド(kessokuband)【音乃瀬奏/歌枠(2023/9/28)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 230,
+          "source_start_seconds": 3156,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_c52fc6757c",
+      "start_seconds": 3426,
+      "end_seconds": 3688,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "光るなら",
+      "title_canonical": "光るなら",
+      "original_artist": "Goose house",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "H4DhAiOWLoE",
+          "title": "【歌詞付き】光るなら(hikarunara)・Goose house【音乃瀬奏/歌枠(2023/9/28)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 250,
+          "source_start_seconds": 3426,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_55e5456aba",
+      "start_seconds": 3805,
+      "end_seconds": 4094,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "キラメキライダー☆",
+      "title_canonical": "キラメキライダー☆",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "MxVNEUOoutY",
+          "title": "通過收益化後開心到不得了的奏醬,講話都不知道在講什麼了www【音乃瀬奏】【Hololive/ホロライブ】【vtuber中文字幕】",
+          "channel_name": "Hololive大好き台湾勢",
+          "published_at": null,
+          "duration_seconds": 238,
+          "source_start_seconds": 3805,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "NxLP3uLi-vo",
+          "title": "【音乃瀨 奏】 クソガキ笑い5連發!! #shorts  #hololive中文",
+          "channel_name": "瑪魯萊伊 Marulaiiyoo ch.",
+          "published_at": null,
+          "duration_seconds": 15,
+          "source_start_seconds": 3805,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "OjamsX_mU-o",
+          "title": "【歌詞付き】キラメキライダー☆(kirameki rider)・hololive IDOL PROJECT【音乃瀬奏/歌枠(2023/9/28)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 287,
+          "source_start_seconds": 3805,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "RLoPG-ri6o8",
+          "title": "収益化が嬉しくて普段絶対見せないガチ照れをし動揺する音乃瀬奏w【ホロライブ 切り抜き】",
+          "channel_name": "VTuber速報",
+          "published_at": null,
+          "duration_seconds": 330,
+          "source_start_seconds": 3805,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "Vp3H7SzssCI",
+          "title": "奏的收益化紀念配信小雜燴【音乃瀬奏/hololiveDEV_IS】",
+          "channel_name": "雪花居酒屋",
+          "published_at": null,
+          "duration_seconds": 380,
+          "source_start_seconds": 3805,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 723,
+      "title_zh_tw": "收益化感言與超級留言說明",
+      "summary_zh_tw": "感謝觀眾與前輩們的支持讓頻道順利開啟收益化，分享童年夢想與後續唸 SC 直播安排。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 905,
+      "end_seconds": 1029,
+      "title_zh_tw": "曲間互動與換景",
+      "summary_zh_tw": "回顧出道曲演唱心情並切換城堡背景準備下一首。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1283,
+      "end_seconds": 1351,
+      "title_zh_tw": "曲間問候與準備",
+      "summary_zh_tw": "感謝超級留言並準備接下來的快節奏曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2729,
+      "end_seconds": 2871,
+      "title_zh_tw": "音量調整與背景切換",
+      "summary_zh_tw": "確認伴奏音量並調整為較有氣氛的背景。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 3689,
+      "end_seconds": 3804,
+      "title_zh_tw": "最終曲前感言",
+      "summary_zh_tw": "分享對最後一首歌〈キラメキライダー☆〉歌詞的深厚情感與練習故事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 4095,
+      "end_seconds": 4365,
+      "title_zh_tw": "結尾宣傳與預告",
+      "summary_zh_tw": "預告稍後的超級留言感謝台，並宣傳首支翻唱曲〈名前のない怪物〉。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "6w7watC5A3A",
+      "title": "【あたし助かる】音乃瀬奏の一人称が『あたし』になる瞬間まとめ【ホロライブ切り抜き/ReGLOSS/DEV_IS】",
+      "channel_name": "DEV_ISちょきちょき",
+      "published_at": null,
+      "duration_seconds": 186,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "fJFBqNbW4tQ",
+      "title": "【音乃瀬奏🐔】今日だけは素直に感謝を伝えたいニワトリこと音乃瀬奏 #ホロライブ切り抜き #音乃瀬奏 #ReGLOSS",
+      "channel_name": "リコーダー【音乃瀬奏切り抜きチャンネル】",
+      "published_at": null,
+      "duration_seconds": 348,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "nnRvRGJOJAY",
+      "title": "돈으로 후두려맞고 정신 못 차리는 카나데ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ [홀로라이브 오토노세 카나데]",
+      "channel_name": "클립애호가 Clip Devotee",
+      "published_at": null,
+      "duration_seconds": 180,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "qp5Lso1xEaw",
+      "title": "【音乃瀬奏】來自小雞穿透人心情感的清澈歌聲\"鱗/秦 基博\"(雙字幕)【Hololive/ホロライブ/ReGLOSS】 | 歌曲翻譯剪輯",
+      "channel_name": "R.P.S. Channel",
+      "published_at": null,
+      "duration_seconds": 329,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "shLn18mmG34",
+      "title": "#shorts 【音乃瀬奏】反差萌的清澈歌聲\"瞬間ハートビート\"🎹✨【Hololive/ホロライブ/ReGLOSS】 | 渣翻譯Vtuber",
+      "channel_name": "R.P.S. Channel",
+      "published_at": null,
+      "duration_seconds": 38,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "vngy7JFsVzI",
+      "title": "【音乃瀬奏🐔】瞬間ハートビートを歌う音乃瀬奏 #ホロライブ切り抜き #音乃瀬奏 #ReGLOSS",
+      "channel_name": "リコーダー【音乃瀬奏切り抜きチャンネル】",
+      "published_at": null,
+      "duration_seconds": 34,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "yz-NKoaMB1s",
+      "title": "【2023年9月】音乃瀬奏がデビューした月の「リプレイ回数が最も多いシーン」まとめ【ホロライブ切り抜き/ReGLOSS/音乃瀬奏】 #ホロライブ切り抜き #音乃瀬奏",
+      "channel_name": "リコーダー【音乃瀬奏切り抜きチャンネル】",
+      "published_at": null,
+      "duration_seconds": 1014,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b012",
+  "source_generated_at": "2026-12-14T08:00:00Z"
+}

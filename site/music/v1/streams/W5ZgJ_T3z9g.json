@@ -1,0 +1,342 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "W5ZgJ_T3z9g",
+  "channel_id": "UCDqI2jOz0weumE8s7paEk6g",
+  "channel_name": "Robocosan",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【酔い歌】ほろ酔いカラオケに　Welcome 💖【ホロライブ/ ロボ子さん】",
+  "published_at": "2022-09-10T16:30:34Z",
+  "duration_seconds": 4799,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Robocosan"
+  ],
+  "stream_summary_zh_tw": "蘿蔔子的微醺卡拉 OK 歌回直播。在微醺的輕鬆氛圍中演唱了 13 首歌曲，包含多首伴奏演唱、清唱短版，以及自身原創曲〈リルビ -little bit-〉與多首動畫歌曲。",
+  "track_count": 13,
+  "playable_track_count": 13,
+  "talk_chapter_count": 3,
+  "clip_count": 6,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_03b286c580",
+      "start_seconds": 382,
+      "end_seconds": 600,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "めざせポケモンマスター",
+      "title_canonical": "めざせポケモンマスター",
+      "original_artist": "松本梨香",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_bac5100873",
+      "start_seconds": 957,
+      "end_seconds": 1156,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ミックスナッツ",
+      "title_canonical": "ミックスナッツ",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_a9631e2a57",
+      "start_seconds": 1324,
+      "end_seconds": 1533,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "丸ノ内サディスティック",
+      "title_canonical": "丸ノ内サディスティック",
+      "original_artist": "椎名林檎",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_a4876d4897",
+      "start_seconds": 1681,
+      "end_seconds": 1936,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "香水",
+      "title_canonical": "香水",
+      "original_artist": "瑛人",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_d79a7a35f3",
+      "start_seconds": 2100,
+      "end_seconds": 2160,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "逆光",
+      "title_canonical": "逆光",
+      "original_artist": "Ado (ウタ)",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": "a cappella",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_5472e1be6a",
+      "start_seconds": 2292,
+      "end_seconds": 2474,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ダイスキ with TeddyLoid",
+      "title_canonical": "ダイスキ with TeddyLoid",
+      "original_artist": "DAOKO",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_8805ffdee9",
+      "start_seconds": 2764,
+      "end_seconds": 2833,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "水平線",
+      "title_canonical": "水平線",
+      "original_artist": "back number",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": "a cappella, short ver.",
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_eedac00594",
+      "start_seconds": 3069,
+      "end_seconds": 3151,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シーソーゲーム ～勇敢な恋の歌～",
+      "title_canonical": "シーソーゲーム ～勇敢な恋の歌～",
+      "original_artist": "Mr.Children",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": "a cappella, short ver.",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_01950991a5",
+      "start_seconds": 3221,
+      "end_seconds": 3240,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ウイスキーが、お好きでしょ",
+      "title_canonical": "ウイスキーが、お好きでしょ",
+      "original_artist": "SAYURI (石川さゆり)",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": "a cappella, short ver.",
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_69904a9764",
+      "start_seconds": 3811,
+      "end_seconds": 3915,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "リルビ -little bit-",
+      "title_canonical": "リルビ -little bit-",
+      "original_artist": "ロボ子さん",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "3aqEsa6fWkU",
+          "title": "YT把蘿蔔子判定為兒童頻道了嗎【ロボ子/蘿蔔子/ROBOCO】【HOLOLIVE中文】",
+          "channel_name": "【時坂】高性能ロボ子烤肉店【復健模式】",
+          "published_at": null,
+          "duration_seconds": 150,
+          "source_start_seconds": 3811,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "K8zgvfoYbGo",
+          "title": "鯛魚、竹筴魚傻傻分不清楚【ロボ子/蘿蔔子/ROBOCO】【HOLOLIVE中文】",
+          "channel_name": "【時坂】高性能ロボ子烤肉店【復健模式】",
+          "published_at": null,
+          "duration_seconds": 154,
+          "source_start_seconds": 3811,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "KRXnVU1wPWQ",
+          "title": "【廢片】這隻高性能皮卡丘有種會漏電的感覺【ロボ子/蘿蔔子/ROBOCO】【HOLOLIVE中文】",
+          "channel_name": "【時坂】高性能ロボ子烤肉店【復健模式】",
+          "published_at": null,
+          "duration_seconds": 76,
+          "source_start_seconds": 3811,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "as2CoXAfD00",
+          "title": "酒醉高性能清唱逆光【ロボ子/蘿蔔子/ROBOCO】【HOLOLIVE中文】",
+          "channel_name": "【時坂】高性能ロボ子烤肉店【復健模式】",
+          "published_at": null,
+          "duration_seconds": 92,
+          "source_start_seconds": 3811,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "u9qixg9RVJ8",
+          "title": "【廢片】喝醉就是很多怪聲但是還挺有韻味的【ロボ子/蘿蔔子/ROBOCO】【HOLOLIVE中文】",
+          "channel_name": "【時坂】高性能ロボ子烤肉店【復健模式】",
+          "published_at": null,
+          "duration_seconds": 81,
+          "source_start_seconds": 3811,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_096bc12757",
+      "start_seconds": 3983,
+      "end_seconds": 4071,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "みっつ数えて大集合!",
+      "title_canonical": "みっつ数えて大集合!",
+      "original_artist": "丸井みつば(高垣彩陽)・丸井ふたば(明坂聡美)・丸井ひとは(戸松遥)",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_5d591385b3",
+      "start_seconds": 4100,
+      "end_seconds": 4170,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ABCよりDEFっス!!",
+      "title_canonical": "ABCよりDEFっス!!",
+      "original_artist": "丸井ふたば(明坂聡美)",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_ffb6742b83",
+      "start_seconds": 4440,
+      "end_seconds": 4530,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ファッとして桃源郷",
+      "title_canonical": "ファッとして桃源郷",
+      "original_artist": "新荘かなえ(三森すずこ)",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 382,
+      "title_zh_tw": "微醺歌回開場",
+      "summary_zh_tw": "邊小酌邊進行的微醺卡拉 OK 歌回開場。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3240,
+      "end_seconds": 3811,
+      "title_zh_tw": "微醺雜談時間",
+      "summary_zh_tw": "中後段微醺閒聊與觀眾互動，之後繼續演唱原創曲與動畫歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 4530,
+      "end_seconds": 4798,
+      "title_zh_tw": "收尾道別",
+      "summary_zh_tw": "演唱結束後的微醺收尾與晚安道別。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "0zSVRKpOqHw",
+      "title": "有食物就有紐特&清唱水平線【ロボ子/蘿蔔子/ROBOCO】【HOLOLIVE中文】",
+      "channel_name": "【時坂】高性能ロボ子烤肉店【復健模式】",
+      "published_at": null,
+      "duration_seconds": 218,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b039",
+  "source_generated_at": "2026-12-14T07:07:00Z"
+}

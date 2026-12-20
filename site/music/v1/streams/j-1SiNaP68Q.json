@@ -1,0 +1,289 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "j-1SiNaP68Q",
+  "channel_id": "UCDqI2jOz0weumE8s7paEk6g",
+  "channel_name": "Robocosan",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【 歌枠】NO38 お昼から優しい歌で包み込んじゃお 【ホロライブ/ ロボ子さん #ろぼめろでぃ】",
+  "published_at": "2026-11-22T02:57:26Z",
+  "duration_seconds": 4664,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Robocosan"
+  ],
+  "stream_summary_zh_tw": "ロボ子さん第38回「ろぼめろでぃ」午間歌回，從開場搶購史萊姆捏捏樂失敗的哀嚎展開，接連演唱11首溫柔且偏日系流行的曲目，包含 Ayumu Imazu〈結び〉、藤井風〈きらり〉、もさを。〈きらきら〉、DISH//〈猫〉、Official髭男dism〈Subtitle〉、aiko〈相思相愛〉、YUI〈HELLO ～Paradise Kiss～〉、Saucy Dog〈結〉、大塚愛〈プラネタリウム〉、ヨルシカ〈あぶく〉與寶可夢〈Together〉，期間穿插無水咖哩、燒肉牛舌、整理《吉伊卡哇》與寶可夢周邊等輕鬆雜談。",
+  "track_count": 11,
+  "playable_track_count": 11,
+  "talk_chapter_count": 7,
+  "clip_count": 2,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_9394d91222",
+      "start_seconds": 603,
+      "end_seconds": 812,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "結び",
+      "title_canonical": "結び",
+      "original_artist": "Ayumu Imazu",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_7cfa1a8755",
+      "start_seconds": 1162,
+      "end_seconds": 1274,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "キラリ",
+      "title_canonical": "きらり",
+      "original_artist": "藤井風",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_c76d9b079f",
+      "start_seconds": 1350,
+      "end_seconds": 1550,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "キラキラ",
+      "title_canonical": "きらきら",
+      "original_artist": "もさを。",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_1e86625ef0",
+      "start_seconds": 1614,
+      "end_seconds": 1710,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "猫",
+      "title_canonical": "猫",
+      "original_artist": "DISH//",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": "部分演唱（第一段）",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_9ffdeb475d",
+      "start_seconds": 1864,
+      "end_seconds": 1981,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Subtitle",
+      "title_canonical": "Subtitle",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": "部分演唱",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_813b980bdc",
+      "start_seconds": 2274,
+      "end_seconds": 2527,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "相思相愛",
+      "title_canonical": "相思相愛",
+      "original_artist": "aiko",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_d3c5fc08fe",
+      "start_seconds": 2622,
+      "end_seconds": 2692,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "HELLO",
+      "title_canonical": "HELLO ～Paradise Kiss～",
+      "original_artist": "YUI",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": "部分演唱（第一段）",
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_ae00334f48",
+      "start_seconds": 2744,
+      "end_seconds": 2836,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "結",
+      "title_canonical": "結",
+      "original_artist": "Saucy Dog",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": "部分演唱（第一段）",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_711688ee7e",
+      "start_seconds": 2954,
+      "end_seconds": 3055,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "プラネタリウム",
+      "title_canonical": "プラネタリウム",
+      "original_artist": "大塚愛",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": "部分演唱（第一段）",
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_e97a6c645d",
+      "start_seconds": 3633,
+      "end_seconds": 3855,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "あぶく",
+      "title_canonical": "あぶく",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_5a0b4e5f14",
+      "start_seconds": 4035,
+      "end_seconds": 4245,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Together",
+      "title_canonical": "Together",
+      "original_artist": "あきよしふみえ",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 603,
+      "title_zh_tw": "搶購 Mellojoy 失敗與開場問候",
+      "summary_zh_tw": "開場現場搶購 Mellojoy 捏捏樂卻在倒數最後一刻售罄失敗，懊惱之餘向大家打招呼並介紹最近剛學會的新歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 812,
+      "end_seconds": 1162,
+      "title_zh_tw": "無水咖哩與藤井風東京巨蛋直播",
+      "summary_zh_tw": "稱讚〈結び〉好聽並分享昨晚做了加入番茄的美味無水咖哩，邊做菜邊看藤井風用單鋼琴進行的 YouTube 免費現場點歌直播。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1710,
+      "end_seconds": 1864,
+      "title_zh_tw": "音域話題與選曲",
+      "summary_zh_tw": "說明〈猫〉的音域很低所以平時少唱，感謝會員贈禮後挑選 Official髭男dism 的歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1981,
+      "end_seconds": 2274,
+      "title_zh_tw": "演唱會組曲與調 Key 甘苦談",
+      "summary_zh_tw": "聊到在大型演唱會與成員合唱時，因為個人音域偏低而必須遷就整體調 Key 的辛苦與學習。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 3055,
+      "end_seconds": 3633,
+      "title_zh_tw": "燒肉牛舌、貓咪迷因與《LIAR GAME》動畫",
+      "summary_zh_tw": "聊頭上的魚骨光環、愛吃薄切牛舌配檸檬與《蠟筆小新》燒肉電影，以及《LIAR GAME》動畫化並由ヨルシカ演唱片頭曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 3855,
+      "end_seconds": 4035,
+      "title_zh_tw": "整理玄關與《吉伊卡哇》周邊",
+      "summary_zh_tw": "表示想趕快看《LIAR GAME》，並說朋友要來家裡接走寶可夢，得趕快收拾散落在玄關的《吉伊卡哇》周邊。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 4245,
+      "end_seconds": 4664,
+      "title_zh_tw": "寶可夢晃晃斑、部屋布置與結尾宣傳",
+      "summary_zh_tw": "聊想玩寶可夢《紅寶石／藍寶石》收集不同花紋的晃晃斑、公布12月聯動計畫、唱名感謝會員贈禮、檢查玄關寄來的《吉伊卡哇》公仔，最後宣傳專輯並道別。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "8JbvyzvksVs",
+      "title": "踩到吉伊卡哇周邊所發出來的叫聲,不知道有沒有比踩到樂高的叫聲還要大。蘿蔔子：朋友踩到的話她會受傷,我的周邊也會受傷。【蘿蔔子/ロボ子/ROBOCO】【HOLOLIVE中文】",
+      "channel_name": "【時坂】高性能ロボ子烤肉店【復健模式】",
+      "published_at": null,
+      "duration_seconds": 74,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "n1NFTSJ_Nss",
+      "title": "ロボ子さんのくしゃみ助かる!!2回!!【2026/11/21 #shorts  #ホロライブ #ロボ子さん】",
+      "channel_name": "ホロライブの森【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 5,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w1-b002",
+  "source_generated_at": "2026-12-14T00:46:00Z"
+}

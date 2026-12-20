@@ -1,0 +1,134 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "KC1DqqpZZmk",
+  "channel_id": "UCtyWhCj3AqKh2dXctLkDtng",
+  "channel_name": "Ichijou Ririka",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【#ホロナツ歌枠リレー】この歌声、届け～～！！！！🎤【一条莉々華/hololive DEV_IS　ReGLOSS】",
+  "published_at": "2025-07-25T10:42:24Z",
+  "duration_seconds": 1194,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Ichijou Ririka"
+  ],
+  "stream_summary_zh_tw": "本場為 ReGLOSS 成員一条莉々華參與「hololive 夏日歌回接力（#ホロナツ歌枠リレー）」的 20 分鐘個人歌回。她從時乃空前輩手中接過接力棒，雖然坦言相當緊張，仍以飽滿的歌聲接連獻唱〈ANIMA〉、〈少女レイ〉與熱血動畫經典曲〈JOINT〉，最後以〈ガーネット〉作為抒情壓軸（因時間限制唱至半途收尾），並將接力棒交給下一棒風真伊呂波前輩。",
+  "track_count": 4,
+  "playable_track_count": 4,
+  "talk_chapter_count": 5,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_b03d95f58f",
+      "start_seconds": 96,
+      "end_seconds": 346,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ANIMA",
+      "title_canonical": "ANIMA",
+      "original_artist": "ReoNa",
+      "singers": [
+        "Ichijou Ririka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_b06c9f7e22",
+      "start_seconds": 386,
+      "end_seconds": 605,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "少女レイ",
+      "title_canonical": "少女レイ",
+      "original_artist": "みきとP",
+      "singers": [
+        "Ichijou Ririka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_6d80b3b488",
+      "start_seconds": 691,
+      "end_seconds": 902,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "JOINT",
+      "title_canonical": "JOINT",
+      "original_artist": "川田まみ",
+      "singers": [
+        "Ichijou Ririka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_743c8e877b",
+      "start_seconds": 965,
+      "end_seconds": 1168,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ガーネット",
+      "title_canonical": "ガーネット",
+      "original_artist": "奥華子",
+      "singers": [
+        "Ichijou Ririka"
+      ],
+      "version_note": "開頭調整音量重唱，並因接力時間限制於尾聲提前收尾",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 96,
+      "title_zh_tw": "開場「一条企業」招募台詞與接棒問候",
+      "summary_zh_tw": "以招牌的「可愛、正向、天才」與「一条企業徵才中」台詞開場，表示接過時乃空前輩的接力棒非常緊張，隨即宣布第一首曲目〈ANIMA〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 346,
+      "end_seconds": 386,
+      "title_zh_tw": "第二首〈少女レイ〉前奏與音量調整",
+      "summary_zh_tw": "結束〈ANIMA〉後宣布下一首將演唱先前歌回練習過的〈少女レイ〉，並微調背景伴奏音量。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 605,
+      "end_seconds": 691,
+      "title_zh_tw": "首次夏日接力感想與第三首〈JOINT〉介紹",
+      "summary_zh_tw": "聊到這是自己第一次參加夏日歌回接力，雖然是第二次參與接力企劃仍難掩緊張；接著配合夏日活力氛圍介紹經典動畫名曲〈JOINT〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 902,
+      "end_seconds": 965,
+      "title_zh_tw": "壓軸抒情曲預告與重整伴奏",
+      "summary_zh_tw": "回顧前幾首快慢交錯的節奏，決定以自己非常喜歡的抒情曲作為壓軸並預告下一棒為風真伊呂波前輩，開唱前因想調大伴奏音量而重新起頭。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1168,
+      "end_seconds": 1194,
+      "title_zh_tw": "時間到謝幕與交棒風真伊呂波",
+      "summary_zh_tw": "因接力時間到達而停下演唱，相約下次再完整獻唱，最後感謝觀眾收聽並引導大家前往下一棒風真伊呂波前輩的直播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w2-b015",
+  "source_generated_at": "2026-12-14T00:39:00Z"
+}

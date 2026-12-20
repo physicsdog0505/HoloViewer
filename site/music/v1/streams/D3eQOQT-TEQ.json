@@ -1,0 +1,739 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "D3eQOQT-TEQ",
+  "channel_id": "UCqm3BQLlJfvkTsX_hvm0UmA",
+  "channel_name": "Tsunomaki Watame",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】第１１２回！わためぇ Night Fever!!【角巻わため/ホロライブ４期生】",
+  "published_at": "2024-03-03T20:40:43Z",
+  "duration_seconds": 22628,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Tsunomaki Watame"
+  ],
+  "stream_summary_zh_tw": "本場為角巻わため於 2024 年 3 月 3 日舉行的第 112 回「わためぇ Night Fever!!」歌回直播，全場共演唱 14 首曲目（含安可時段的原創曲試唱與正式演唱）。選曲橫跨 1980 年代經典動畫與流行搖滾、Vocaloid 名曲至個人原創曲，儘管受花粉季影響鼻水不止，仍以高漲情緒熱唱熱舞；本篇結束後更接續長達四小時的會後雜談與 Super Chat 讀信，與觀眾暢聊漫畫、聚餐趣事與活動預告直到清晨。",
+  "track_count": 14,
+  "playable_track_count": 14,
+  "talk_chapter_count": 15,
+  "clip_count": 28,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_47dae025f4",
+      "start_seconds": 707,
+      "end_seconds": 974,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "[A]ddiction / GigaReol x EVO",
+      "title_canonical": "[A]ddiction",
+      "original_artist": "GigaReol × EVO+",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_44f5880ae8",
+      "start_seconds": 1130,
+      "end_seconds": 1360,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Guts da ze!! / Ulfuls - - ガッツだぜ！！/ウルフルズ",
+      "title_canonical": "ガッツだぜ!!",
+      "original_artist": "ウルフルズ",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_ee755f9da2",
+      "start_seconds": 1643,
+      "end_seconds": 1880,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Get wild / TM NETWORK",
+      "title_canonical": "Get Wild",
+      "original_artist": "TM NETWORK",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_b5bcf78150",
+      "start_seconds": 2043,
+      "end_seconds": 2489,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Gamble Rumble / m.o.v.e",
+      "title_canonical": "Gamble Rumble",
+      "original_artist": "m.o.v.e",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_283012b50d",
+      "start_seconds": 2678,
+      "end_seconds": 2925,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Saudade / Porno Graffitti - サウダージ / ポルノグラフィティ",
+      "title_canonical": "サウダージ",
+      "original_artist": "ポルノグラフィティ",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_aaa2cb58a6",
+      "start_seconds": 3136,
+      "end_seconds": 3388,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Sorairo Days / Shoko Nakagawa - 空色デイズ / 中川翔子",
+      "title_canonical": "空色デイズ",
+      "original_artist": "中川翔子",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_5dc1d6a038",
+      "start_seconds": 3551,
+      "end_seconds": 3903,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Diamond crevasse / Sheryl Nome starring May'n - ダイアモンドクレバス / シェリル・ノーム starring May'n",
+      "title_canonical": "ダイアモンド クレバス",
+      "original_artist": "シェリル・ノーム starring May'n",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_7eb194c325",
+      "start_seconds": 4251,
+      "end_seconds": 4505,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Hemisphere / Sakamoto Maaya - ヘミソフィア / 坂本真綾",
+      "title_canonical": "ヘミソフィア",
+      "original_artist": "坂本真綾",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_03b7958d62",
+      "start_seconds": 4696,
+      "end_seconds": 5046,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Dai Zero Kan / 10-FEET - 第ゼロ感 / 10-FEET.",
+      "title_canonical": "第ゼロ感",
+      "original_artist": "10-FEET",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_0b4a543e52",
+      "start_seconds": 5570,
+      "end_seconds": 5873,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Just Be Friends / Dixie Flatline feat. Megurine Luka - Just Be Friends / Dixie Flatline feat. 巡音ルカ",
+      "title_canonical": "Just Be Friends",
+      "original_artist": "Dixie Flatline feat. 巡音ルカ",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_22af5f66c0",
+      "start_seconds": 6173,
+      "end_seconds": 6371,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Saa / surface - さあ / surface",
+      "title_canonical": "さあ",
+      "original_artist": "surface",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_779217756b",
+      "start_seconds": 7098,
+      "end_seconds": 7150,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Now on step / Tsunomaki Watame - Now on step / 角巻わため",
+      "title_canonical": "Now on step",
+      "original_artist": "角巻わため",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "音出し・試唱",
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_779217756b",
+      "start_seconds": 7234,
+      "end_seconds": 7470,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Now on step / Tsunomaki Watame - Now on step / 角巻わため",
+      "title_canonical": "Now on step",
+      "original_artist": "角巻わため",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_cf68e01dc4",
+      "start_seconds": 7764,
+      "end_seconds": 7998,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Everlasting Soul / Tsunomaki Watame - Everlasting Soul / 角巻わため",
+      "title_canonical": "Everlasting Soul",
+      "original_artist": "角巻わため",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 706,
+      "title_zh_tw": "開場片頭、花粉過敏近況與歌回開場",
+      "summary_zh_tw": "播放開場動畫與片頭曲後向觀眾問候，聊到暌違四個月再度舉辦 Watame Night Fever 歌回，並提到受花粉季影響不停流鼻水，邊調整音響設定邊準備開唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 975,
+      "end_seconds": 1129,
+      "title_zh_tw": "首曲感想與歌聲成長分享",
+      "summary_zh_tw": "笑談演唱途中看到留言差點忘詞，分享近期比較過去與現在錄音時感受到的發聲進步，並送上應援曲為觀眾週一加油打氣。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1361,
+      "end_seconds": 1642,
+      "title_zh_tw": "諧音冷笑話與〈Get Wild〉試音調整",
+      "summary_zh_tw": "從曲名衍伸出搞笑諧音梗，接著挑選〈Get Wild〉並反覆測試升二 Key 伴奏與音量平衡。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1881,
+      "end_seconds": 2042,
+      "title_zh_tw": "演唱後感言與〈Gamble Rumble〉曲前準備",
+      "summary_zh_tw": "唱完後直呼熱血沸騰、低音也比以前更穩，接著翻出過去與波爾卡合唱留下的〈Gamble Rumble〉伴奏準備挑戰。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2490,
+      "end_seconds": 2677,
+      "title_zh_tw": "記憶考驗感想與關掉冷氣雜談",
+      "summary_zh_tw": "笑稱對〈Gamble Rumble〉記憶模糊需要再複習，因唱得太熱直接關掉冷氣，隨後應觀眾點歌準備演唱色情塗鴉名曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2926,
+      "end_seconds": 3135,
+      "title_zh_tw": "〈サウダージ〉餘韻與墨鏡正裝準備",
+      "summary_zh_tw": "感嘆名曲餘韻十足並感謝大家喜歡色情塗鴉，隨後戴上墨鏡準備以「鑽頭突破天際」的氣勢演唱《天元突破》主題曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 3389,
+      "end_seconds": 3550,
+      "title_zh_tw": "綿羊樂團互動與抒情曲氛圍切換",
+      "summary_zh_tw": "讚賞聊天室「綿羊樂團」的演奏默契，接著收起墨鏡，準備切換為深情抒情的《超時空要塞 Frontier》名曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 3904,
+      "end_seconds": 4250,
+      "title_zh_tw": "畢業季感觸與〈ヘミソフィア〉挑戰決定",
+      "summary_zh_tw": "聊到正值畢業季與三期生相關話題容易觸動淚腺，隨後在幾首經典動畫歌曲間挑選後決定挑戰高難度的〈ヘミソフィア〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 4506,
+      "end_seconds": 4695,
+      "title_zh_tw": "復仇清單預告與《灌籃高手》主題曲調整",
+      "summary_zh_tw": "表示〈ヘミソフィア〉部分段落還需再練習列入復仇清單，接著調整 Key 後準備演唱電影版《灌籃高手》主題曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 5047,
+      "end_seconds": 5569,
+      "title_zh_tw": "綿羊樂團「一人作業」吐槽與 Vocaloid 選曲",
+      "summary_zh_tw": "發現樂團貼圖一度只剩吉他手在努力而展開即興吐槽，隨後聊到 Creepy Nuts 與新歌授權時差，並感謝觀眾一直以來的支持後準備演唱〈Just Be Friends〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 5874,
+      "end_seconds": 6172,
+      "title_zh_tw": "咬螺絲插曲、發聲理念與安可前最後一曲",
+      "summary_zh_tw": "笑談在悲傷情歌處嚴重咬螺絲，真誠分享自己重視情感表達勝過技巧的歌唱理念，並準備進入本篇最後一首歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 12,
+      "start_seconds": 6372,
+      "end_seconds": 7097,
+      "title_zh_tw": "暫離互動、安可喊聲與曲目挑選試音",
+      "summary_zh_tw": "短暫離席後回到畫面回應安可聲與拉麵話題，確認還未拿到新專輯部分伴奏後，決定安可連唱兩首原創曲並先試聽調整音量。",
+      "clips": []
+    },
+    {
+      "chapter_index": 13,
+      "start_seconds": 7151,
+      "end_seconds": 7233,
+      "title_zh_tw": "暖身提醒與歌詞準備",
+      "summary_zh_tw": "提醒觀眾注意伸展跟腱、準備好螢光棒，確認歌詞後正式進入安可第一首。",
+      "clips": []
+    },
+    {
+      "chapter_index": 14,
+      "start_seconds": 7471,
+      "end_seconds": 7763,
+      "title_zh_tw": "社群追蹤感謝與 hololive Fes 預告",
+      "summary_zh_tw": "感謝觀眾一起熱舞並提到 X 追蹤數突破 111 萬，同時預告本月即將登場的 hololive 5th fes. 與 EXPO 活動，隨後準備獻唱壓軸曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 15,
+      "start_seconds": 7999,
+      "end_seconds": 22627,
+      "title_zh_tw": "安可感言、截圖時間與長篇會後雜談・Super Chat 讀信",
+      "summary_zh_tw": "感性致謝並預告三月起恢復聲樂訓練，進行墨鏡截圖時間與播放片尾動畫後展開長篇會後雜談，暢聊《航海王》新刊與漫畫喫茶玩笑、沖繩洋芋片、與大空昴等人聚餐及未來企劃預告，並進行長達數小時的 Super Chat 讀信直到清晨向觀眾道別。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "1I_pxi0HRus",
+      "title": "私底下對後輩十分照顧的486 害綿芽被說成使用長照服務ww【角巻わため】【角卷綿芽】【hololive中文】【Vtuber精華】",
+      "channel_name": "角卷Hippo",
+      "published_at": null,
+      "duration_seconds": 97,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "5mdC2axgTHA",
+      "title": "原來已經虐鴨一週年了?!綿芽在線下也沒有停止虐鴨w【角巻わため】【角卷綿芽】【Vtuber中文翻譯】",
+      "channel_name": "タク-ふーみ專門店",
+      "published_at": null,
+      "duration_seconds": 91,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ABE5j5CVWow",
+      "title": "【角巻わため】Get wild /歌枠(2024/03/03)【ホロライブ/切り抜き/ホロライブ切り抜き】",
+      "channel_name": "ホロライブ切り抜き いえるく",
+      "published_at": null,
+      "duration_seconds": 38,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "F2Zx9cdGAAs",
+      "title": "ス虐1周年を記念して、恐ろしいス虐グッズを考えるわためぇ【角巻わため/ホロライブ切り抜き 】",
+      "channel_name": "カットライブ / CutLive",
+      "published_at": null,
+      "duration_seconds": 167,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "I9nXY1_g8pE",
+      "title": "アットホームでいかれたわためいとバンドを紹介する角巻わため【角巻わため/ホロライブ切り抜き】",
+      "channel_name": "日々ホロライブ",
+      "published_at": null,
+      "duration_seconds": 112,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "LdTFOdqM-D4",
+      "title": "2024年第一場的WNF又是熟悉的ED   還二回目?! 綿芽的咆哮 Ꮚ-`д´-Ꮚ【角巻わため】【角卷綿芽】【Vtuber中文翻譯】【Vtuber精華】【hololive中文】",
+      "channel_name": "萌毒的廢片專門店",
+      "published_at": null,
+      "duration_seconds": 252,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "PzcFzdr8orc",
+      "title": "もしもあじまるグッズがでるとしたら【角巻わため / ホロライブ切り抜き】",
+      "channel_name": "わための研究室",
+      "published_at": null,
+      "duration_seconds": 231,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Rb6KRiwtjWw",
+      "title": "【角巻わため】Just Be Friends/歌枠(2024/03/03)【ホロライブ/切り抜き/ホロライブ切り抜き】",
+      "channel_name": "ホロライブ切り抜き いえるく",
+      "published_at": null,
+      "duration_seconds": 39,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "RtV98Zb7VGU",
+      "title": "【角巻わため】ダイアモンドクレバス /歌枠(2024/03/03)【ホロライブ/切り抜き/ホロライブ切り抜き】",
+      "channel_name": "ホロライブ切り抜き いえるく",
+      "published_at": null,
+      "duration_seconds": 60,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "SX4xavNbYNQ",
+      "title": "リスナーとイチャイチャしてたら、突然情緒不安定になってしまったわためぇ【角巻わため/ホロライブ切り抜き】",
+      "channel_name": "カットライブ / CutLive",
+      "published_at": null,
+      "duration_seconds": 132,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "VWCxla967rQ",
+      "title": "【角巻わため】Gamble Rumble/歌枠(2024/03/03)【ホロライブ/切り抜き/ホロライブ切り抜き】",
+      "channel_name": "ホロライブ切り抜き いえるく",
+      "published_at": null,
+      "duration_seconds": 40,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "XvpIXE1Lfc4",
+      "title": "大空スバル/角巻わため|MUSIC VERSEと #ス虐 の話と わためが許される理由【ホロライブ/切り抜き/ホロライブ切り抜き】",
+      "channel_name": "ホロライブ きりぬきやさん",
+      "published_at": null,
+      "duration_seconds": 503,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Y8ygEVCfhz0",
+      "title": "【角巻わため】空色デイズ/歌枠(2024/03/03)【ホロライブ/切り抜き/ホロライブ切り抜き】",
+      "channel_name": "ホロライブ切り抜き いえるく",
+      "published_at": null,
+      "duration_seconds": 33,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "YS6p1L_oZC0",
+      "title": "【角巻わため】さあ/歌枠(2024/03/03)【ホロライブ/切り抜き/ホロライブ切り抜き】",
+      "channel_name": "ホロライブ切り抜き いえるく",
+      "published_at": null,
+      "duration_seconds": 39,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "_Q9-9a4NCj4",
+      "title": "【角巻わため】[A]ddiction/歌枠(2024/03/03)【ホロライブ/切り抜き/ホロライブ切り抜き】",
+      "channel_name": "ホロライブ切り抜き いえるく",
+      "published_at": null,
+      "duration_seconds": 25,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "bDrLvoPOpPs",
+      "title": "【角巻わため】ガッツだぜ!!/歌枠(2024/03/03)【ホロライブ/切り抜き/ホロライブ切り抜き】",
+      "channel_name": "ホロライブ切り抜き いえるく",
+      "published_at": null,
+      "duration_seconds": 22,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ft7TsjI7RD8",
+      "title": "角巻わため歌枠サビメドレー2024/03/03【ホロライブ/切り抜き/ホロライブ切り抜き】",
+      "channel_name": "ホロライブ切り抜き いえるく",
+      "published_at": null,
+      "duration_seconds": 460,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "i7MNKM7xarY",
+      "title": "【角巻わため】第ゼロ感/歌枠(2024/03/03)【ホロライブ/切り抜き/ホロライブ切り抜き】",
+      "channel_name": "ホロライブ切り抜き いえるく",
+      "published_at": null,
+      "duration_seconds": 28,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ipFl9_gqmzo",
+      "title": "【角巻わため】Now on step/歌枠(2024/03/03)【ホロライブ/切り抜き/ホロライブ切り抜き】",
+      "channel_name": "ホロライブ切り抜き いえるく",
+      "published_at": null,
+      "duration_seconds": 25,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "k18PmFGBa_k",
+      "title": "【角巻わため】サウダージ/歌枠(2024/03/03)【ホロライブ/切り抜き/ホロライブ切り抜き】",
+      "channel_name": "ホロライブ切り抜き いえるく",
+      "published_at": null,
+      "duration_seconds": 21,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "kRDV_5th0I4",
+      "title": "【角巻わため】気遣いのプロでオチまで完璧なスバルに驚愕するわため【ホロライブ切り抜き】",
+      "channel_name": "わための研究室",
+      "published_at": null,
+      "duration_seconds": 575,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "m7qYE7r276g",
+      "title": "角巻わため| スバルと焼肉行った わための証言・サランラップ事件【ホロライブ/大空スバル/切り抜き/ホロライブ切り抜き】",
+      "channel_name": "ホロライブ きりぬきやさん",
+      "published_at": null,
+      "duration_seconds": 290,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "pls9UYZKFTA",
+      "title": "【角巻わため】歌っている最中にチャクラを練っているかもしれないわため【ホロライブ切り抜き】",
+      "channel_name": "切り抜きちゃんねる",
+      "published_at": null,
+      "duration_seconds": 158,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "tiAG7KVEKGk",
+      "title": "【角巻わため】はばないに出演したがる人の思惑を知ってしまうわため【ホロライブ切り抜き】",
+      "channel_name": "切り抜きちゃんねる",
+      "published_at": null,
+      "duration_seconds": 147,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "uKmuVwPZYC8",
+      "title": "【角巻わため】Everlasting Soul/歌枠(2024/03/03)【ホロライブ/切り抜き/ホロライブ切り抜き】",
+      "channel_name": "ホロライブ切り抜き いえるく",
+      "published_at": null,
+      "duration_seconds": 53,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "wSXu3G5n7O0",
+      "title": "【角巻わため】ヘミソフィア/歌枠(2024/03/03)【ホロライブ/切り抜き/ホロライブ切り抜き】",
+      "channel_name": "ホロライブ切り抜き いえるく",
+      "published_at": null,
+      "duration_seconds": 27,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "z2CA9N_dL-4",
+      "title": "明明是安可時間卻跟綿友在討論哪間拉麵好吃的綿芽ww【角巻わため】【角卷綿芽】【hololive中文】【Vtuber精華】",
+      "channel_name": "角卷Hippo",
+      "published_at": null,
+      "duration_seconds": 125,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "zOBGmUFnnIg",
+      "title": "ドクロ絵画事件からス虐にハマり出して一周年になり、記念グッズを考える角巻わため【ホロライブ切り抜き】",
+      "channel_name": "ホロライブ切り抜き速報",
+      "published_at": null,
+      "duration_seconds": 239,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b003",
+  "source_generated_at": "2026-12-14T05:02:04Z"
+}

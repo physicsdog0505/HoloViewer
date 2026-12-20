@@ -1,0 +1,214 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "94q0mnVU16w",
+  "channel_id": "UChgTyjG-pdNvxxhdsXfHQ5Q",
+  "channel_name": "Pavolia Reine",
+  "group": "ID",
+  "member_status": "active",
+  "title": "【BIRTHDAY COUNTDOWN】ARCHIVED KARAOKE~ 3, 2, 1...! #ReineMEPtember2023【Pavolia Reine/hololiveID】",
+  "published_at": "2023-09-08T17:33:01Z",
+  "duration_seconds": 4945,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Pavolia Reine"
+  ],
+  "stream_summary_zh_tw": "Pavolia Reine 的 2023 年生日倒數歌回，在倒數前接連演唱〈Rising Hope〉、〈ロキ〉、〈シュガーソングとビターステップ〉、〈劣等上等〉、〈Don't say \"lazy\"〉、〈フィクション〉、〈夜もすがら君想ふ〉、〈恋愛裁判〉與〈踊〉等 9 首動感與人氣曲目，跨過午夜迎來生日後宣傳了早午茶手部配信與晚間生日主配信及原創曲首播預告，最後以〈ウィーアー!〉作為安可曲收尾。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_40d9c6c3aa",
+      "start_seconds": 312,
+      "end_seconds": 540,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Rising Hope",
+      "title_canonical": "Rising Hope",
+      "original_artist": "LiSA",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_1cc4bc5b2d",
+      "start_seconds": 767,
+      "end_seconds": 967,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ロキ",
+      "title_canonical": "ロキ",
+      "original_artist": "みきとP feat. 鏡音リン",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_a969969e10",
+      "start_seconds": 1078,
+      "end_seconds": 1300,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シュガーソングとビターステップ",
+      "title_canonical": "シュガーソングとビターステップ",
+      "original_artist": "UNISON SQUARE GARDEN",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_9dead76e74",
+      "start_seconds": 1490,
+      "end_seconds": 1695,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "劣等上等",
+      "title_canonical": "劣等上等",
+      "original_artist": "Giga feat. 鏡音リン・レン",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_2c4da3a778",
+      "start_seconds": 1815,
+      "end_seconds": 2095,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Don't say \"lazy\"",
+      "title_canonical": "Don't say \"lazy\"",
+      "original_artist": "桜高軽音部",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_9552b3c49a",
+      "start_seconds": 2255,
+      "end_seconds": 2477,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "フィクション",
+      "title_canonical": "フィクション",
+      "original_artist": "sumika",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_52ac0762c3",
+      "start_seconds": 2565,
+      "end_seconds": 2784,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夜もすがら君想ふ",
+      "title_canonical": "夜もすがら君想ふ",
+      "original_artist": "TOKOTOKO (西沢さんP) feat. GUMI",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_cc8f2368b0",
+      "start_seconds": 2818,
+      "end_seconds": 2975,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "恋愛裁判",
+      "title_canonical": "恋愛裁判",
+      "original_artist": "40mP feat. 初音ミク",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_79e7f1c82f",
+      "start_seconds": 3105,
+      "end_seconds": 3324,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "踊",
+      "title_canonical": "踊",
+      "original_artist": "Ado",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_a3dd6f93de",
+      "start_seconds": 4555,
+      "end_seconds": 4812,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ウィーアー!",
+      "title_canonical": "ウィーアー!",
+      "original_artist": "きただにひろし",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": "生日安可曲",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 231,
+      "end_seconds": 310,
+      "title_zh_tw": "開場問候與倒數行程說明",
+      "summary_zh_tw": "向觀眾打招呼並介紹右上角生日月行程表，準備進入聲音測試與倒數歌回。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3330,
+      "end_seconds": 3530,
+      "title_zh_tw": "歌單回顧與倒數準備",
+      "summary_zh_tw": "整理剛才演唱的 9 首曲目清單並確認隔天早午茶手部配信與生日主配信預告。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 3533,
+      "end_seconds": 4550,
+      "title_zh_tw": "生日倒數、待機室公開與新原創曲預告",
+      "summary_zh_tw": "迎來 2023 年生日，公開隔天茶會手部配信、晚間主配信與和 Mardhiya 合作的新原創曲首播待機室並播放預告片。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b013",
+  "source_generated_at": "2026-12-14T08:50:00Z"
+}

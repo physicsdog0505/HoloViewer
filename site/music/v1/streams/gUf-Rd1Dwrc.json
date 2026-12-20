@@ -1,0 +1,425 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "gUf-Rd1Dwrc",
+  "channel_id": "UC0TXe_LYZ4scaW2XMyi5_kw",
+  "channel_name": "AZKi",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】夏曲縛り！SING！SUMMER！AZKi、夏をうたう！【#あずきんち】",
+  "published_at": "2020-08-24T11:11:59Z",
+  "duration_seconds": 3960,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "AZKi"
+  ],
+  "stream_summary_zh_tw": "AZKi 以「夏曲限定」為主題的歌回。開場即以《HOT LIMIT》炒熱氣氛，接著接連演唱《Yeah! めっちゃホリディ》、《夏祭り》、《アゲハ蝶》、《SUMMER SONG》、《夏の約束》、《金魚花火》、《奈落の花》，後半段則帶來ヨルシカ的《ただ君に晴れ》與《花に亡霊》、米津玄師的《海の幽霊》，最後由觀眾票選安可曲《君の知らない物語》畫下句點，全場共 12 首歌曲。",
+  "track_count": 12,
+  "playable_track_count": 12,
+  "talk_chapter_count": 3,
+  "clip_count": 13,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_f3b781ecda",
+      "start_seconds": 100,
+      "end_seconds": 195,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "HOT LIMIT",
+      "title_canonical": "HOT LIMIT",
+      "original_artist": "T.M.Revolution",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "AwyNknfpxuM",
+          "title": "【歌詞付き】HOT LIMIT short ver.・T.M.Revolution【AZKi/歌枠(2020/8/24)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 109,
+          "source_start_seconds": 100,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_ad2b1f00f9",
+      "start_seconds": 330,
+      "end_seconds": 555,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Yeah! めっちゃホリディ",
+      "title_canonical": "Yeah! めっちゃホリディ",
+      "original_artist": "松浦亜弥",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "rH-6RNaqWUE",
+          "title": "【歌詞付き】Yeah!めっちゃホリディ(Yeah!meccha holiday)・松浦亜弥(matsuuraaya)【AZKi/歌枠(2020/8/24)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 226,
+          "source_start_seconds": 330,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_fe6510e93b",
+      "start_seconds": 574,
+      "end_seconds": 798,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夏祭り",
+      "title_canonical": "夏祭り",
+      "original_artist": "Whiteberry",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "LfUVrOkU3-A",
+          "title": "【English lyrics】夏祭り(Natsu matsuri)・Whiteberry【AZKi/stream(2020/8/24)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 221,
+          "source_start_seconds": 574,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_7e616def9b",
+      "start_seconds": 871,
+      "end_seconds": 1135,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アゲハ蝶",
+      "title_canonical": "アゲハ蝶",
+      "original_artist": "ポルノグラフィティ",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": "女性 key",
+      "clips": [
+        {
+          "clip_video_id": "DuGQkWJm1NU",
+          "title": "【歌詞付き】アゲハ蝶(agehacho)・ポルノグラフィティ(pornograffitti)【AZKi/歌枠(2020/8/24)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 280,
+          "source_start_seconds": 871,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_0d287e98c2",
+      "start_seconds": 1218,
+      "end_seconds": 1415,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "SUMMER SONG",
+      "title_canonical": "SUMMER SONG",
+      "original_artist": "YUI",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "rW2hDhDucOQ",
+          "title": "【English lyrics】SUMMER SONG・YUI【AZKi/stream(2020/8/24)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 211,
+          "source_start_seconds": 1218,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_f7c6d396b0",
+      "start_seconds": 1517,
+      "end_seconds": 1738,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夏の約束",
+      "title_canonical": "夏の約束",
+      "original_artist": "堀江由衣",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": "自錄和聲版",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_a4e7ec40ba",
+      "start_seconds": 1829,
+      "end_seconds": 2070,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "金魚花火",
+      "title_canonical": "金魚花火",
+      "original_artist": "大塚愛",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "KA2ECsl8lIs",
+          "title": "【Romaji lyrics】金魚花火(kingyohanabi)・大塚愛(otsukaai)【AZKi/stream(2020/8/24)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 271,
+          "source_start_seconds": 1829,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_53ab4eecda",
+      "start_seconds": 2139,
+      "end_seconds": 2415,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "奈落の花",
+      "title_canonical": "奈落の花",
+      "original_artist": "島みやえい子",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "OpFVtohAXHQ",
+          "title": "【Romaji lyrics】奈落の花(Naraku no Hana)・島みやえい子(ShimamiyaEiko)【AZKi/stream(2020/8/24)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 301,
+          "source_start_seconds": 2139,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_ba0359d16e",
+      "start_seconds": 2531,
+      "end_seconds": 2728,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ただ君に晴れ",
+      "title_canonical": "ただ君に晴れ",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_fbc6af5cbb",
+      "start_seconds": 2772,
+      "end_seconds": 3019,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "花に亡霊",
+      "title_canonical": "花に亡霊",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_bdce431cb9",
+      "start_seconds": 3092,
+      "end_seconds": 3325,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "海の幽霊",
+      "title_canonical": "海の幽霊",
+      "original_artist": "米津玄師",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "5x9v-iHAeQ8",
+          "title": "【歌詞付き】海の幽霊(uminoyuurei)・米津玄師(YonezuKenshi)【AZKi/歌枠(2020/8/24)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 232,
+          "source_start_seconds": 3092,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_48050c149b",
+      "start_seconds": 3522,
+      "end_seconds": 3858,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "君の知らない物語",
+      "title_canonical": "君の知らない物語",
+      "original_artist": "supercell",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": "安可投票選出曲",
+      "clips": [
+        {
+          "clip_video_id": "y27s0OfvBow",
+          "title": "【歌詞付き】君の知らない物語(kiminoshiranaimonogatari)・supercell【AZKi/歌枠(2020/8/24)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 337,
+          "source_start_seconds": 3522,
+          "attach_type": "track",
+          "track_index": 12,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 204,
+      "end_seconds": 322,
+      "title_zh_tw": "夏曲限定歌單開場介紹",
+      "summary_zh_tw": "戴上墨鏡與向日葵道具登場，介紹本次夏曲限定歌回與預定歌單。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3330,
+      "end_seconds": 3512,
+      "title_zh_tw": "安可曲三選一觀眾投票",
+      "summary_zh_tw": "邀請觀眾在《打上花火》、《君の知らない物語》與《secret base》之間投票決定最終安可曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 3858,
+      "end_seconds": 3915,
+      "title_zh_tw": "結尾致謝與道別",
+      "summary_zh_tw": "感謝觀眾參與一小時的夏日歌回並致謝超級留言後結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "O2xaPWJrowg",
+      "title": "[Hololive][Holostars] Weekly Idol Behaviour#10",
+      "channel_name": "Ponkotsu Subs",
+      "published_at": null,
+      "duration_seconds": 616,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "WAaL9P5KlKg",
+      "title": "【歌詞付き】花に亡霊(hananibourei)・ヨルシカ(yorushika)【AZKi/歌枠(2020/8/24)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 240,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "jziSaFLVbrI",
+      "title": "【歌詞付き】夏の約束(Natsu no Yakusoku)・堀江由衣(HorieYui)【AZKi/歌枠(2020/8/24)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 237,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "lwSwzCU_Wa8",
+      "title": "【歌詞付き】ただ君に晴れ(tadakiminihare)・ヨルシカ(yorushika)【AZKi/歌枠(2020/8/24)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 197,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b107",
+  "source_generated_at": "2026-12-14T11:00:00Z"
+}

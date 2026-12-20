@@ -1,0 +1,162 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "GcVoE26Ywb8",
+  "channel_id": "UCFTLzh12_nrtzqBPsTCqenA",
+  "channel_name": "Aki Rosenthal",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】#ホロナツ歌枠リレー 23時の会【アキロゼ/ホロライブ】",
+  "published_at": "2025-07-25T14:26:36Z",
+  "duration_seconds": 1284,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "description",
+  "participants": [
+    "Aki Rosenthal"
+  ],
+  "stream_summary_zh_tw": "本場為亞綺・羅森塔爾於夏日歌回接力 23 時段登場的單人歌回，接續 AZKi 的接力棒後以個人原創曲〈ROSE of the LAMP〉開場，隨後因近期欣賞久石讓音樂會而規劃了 4 首經典吉卜力動畫歌曲連唱，營造溫柔沉靜的夏夜氛圍。曲間幽默向稍早叫錯自己名字的拉普拉斯・達克尼斯喊話，最後感謝觀眾並交棒給下一棒鷹嶺琉依。",
+  "track_count": 5,
+  "playable_track_count": 5,
+  "talk_chapter_count": 3,
+  "clip_count": 2,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_70bae613d5",
+      "start_seconds": 25,
+      "end_seconds": 231,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ROSE of the LAMP/アキロゼ",
+      "title_canonical": "ROSE of the LAMP",
+      "original_artist": "アキ・ローゼンタール",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "5Vk4aM1lefU",
+          "title": "別の女の名前を叫んでしまったラプ様についての話をするこよちゃん【ホロライブ切り抜き/博衣こより/ラプラス・ダークネス/アキ・ローゼンタール/秘密結社holoX】",
+          "channel_name": "ばさみ",
+          "published_at": null,
+          "duration_seconds": 283,
+          "source_start_seconds": 25,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_2f137ab807",
+      "start_seconds": 232,
+      "end_seconds": 406,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ルージュの伝言/荒井由実",
+      "title_canonical": "ルージュの伝言",
+      "original_artist": "荒井由実",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_9071892fbf",
+      "start_seconds": 425,
+      "end_seconds": 656,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "いつも何度でも/木村弓",
+      "title_canonical": "いつも何度でも",
+      "original_artist": "木村弓",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_aa8fe322a0",
+      "start_seconds": 657,
+      "end_seconds": 964,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "テルーの唄/手嶌葵",
+      "title_canonical": "テルーの唄",
+      "original_artist": "手嶌葵",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_c20b76eae8",
+      "start_seconds": 965,
+      "end_seconds": 1202,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "風になる/つじあやの",
+      "title_canonical": "風になる",
+      "original_artist": "つじあやの",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 24,
+      "title_zh_tw": "開場待機",
+      "summary_zh_tw": "開播前待機畫面，隨後正式進入亞綺・羅森塔爾的夏夜歌回接力時段。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 407,
+      "end_seconds": 424,
+      "title_zh_tw": "給拉普拉斯・達克尼斯的趣味喊話",
+      "summary_zh_tw": "唱完〈ルージュの伝言〉後，點名稍早叫錯自己名字的拉普拉斯・達克尼斯需要被好好訓話一番，並預告接下來將進入沉靜抒情的吉卜力歌單。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1203,
+      "end_seconds": 1284,
+      "title_zh_tw": "交棒給鷹嶺琉依與謝幕道別",
+      "summary_zh_tw": "感謝觀眾收聽這場深夜吉卜力歌回，預告接下來由鷹嶺琉依接棒開唱，並提醒觀眾可透過自動跳轉或說明欄連結前往下一棒直播室，最後向大家道別。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "5IdJqPbJYm8",
+      "title": "【共18人】直播中叫錯女人名字的holo成員,『妳叫成別的女人的名字了!!』引發不得了的修羅場大戰合集【兎田ぺこら/戌神ころね/大空スバル/さくらみこ/宝鐘マリン/大神ミオ/hololive】",
+      "channel_name": "KenSanけんさん",
+      "published_at": null,
+      "duration_seconds": 890,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w2-b015",
+  "source_generated_at": "2026-12-14T00:37:00Z"
+}

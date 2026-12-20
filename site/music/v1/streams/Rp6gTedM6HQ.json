@@ -1,0 +1,149 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "Rp6gTedM6HQ",
+  "channel_id": "UCvaTdHTWBGv3MKj3KVqJVCw",
+  "channel_name": "Nekomata Okayu",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】ゲリラ！トワと一緒に歌っちゃう！【ホロライブ/#常又おこわ】",
+  "published_at": "2020-10-10T06:48:42Z",
+  "duration_seconds": 2990,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Nekomata Okayu",
+    "Tokoyami Towa"
+  ],
+  "stream_summary_zh_tw": "貓又小粥與常闇永遠的突發線下雙人歌回（#常又おこわ），小粥分享永遠前一天來家裡過夜的趣事後，兩人合唱了〈ライオン〉、〈丸の内サディスティック〉、〈ロキ〉、〈黒い羊〉、〈ブルーバード〉與〈嘘〉共6首歌曲。",
+  "track_count": 6,
+  "playable_track_count": 6,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_cad69e2d32",
+      "start_seconds": 370,
+      "end_seconds": 675,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ライオン",
+      "title_canonical": "ライオン",
+      "original_artist": "May'n / 中島愛",
+      "singers": [
+        "Nekomata Okayu",
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_09e1faec1b",
+      "start_seconds": 854,
+      "end_seconds": 1065,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "丸の内サディスティック",
+      "title_canonical": "丸の内サディスティック",
+      "original_artist": "椎名林檎",
+      "singers": [
+        "Nekomata Okayu",
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_c689159005",
+      "start_seconds": 1155,
+      "end_seconds": 1525,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ロキ",
+      "title_canonical": "ロキ",
+      "original_artist": "みきとP",
+      "singers": [
+        "Nekomata Okayu",
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_97193d2abd",
+      "start_seconds": 1657,
+      "end_seconds": 2105,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "黒い羊",
+      "title_canonical": "黒い羊",
+      "original_artist": "欅坂46",
+      "singers": [
+        "Nekomata Okayu",
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_20e2fe7f10",
+      "start_seconds": 2267,
+      "end_seconds": 2480,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ブルーバード",
+      "title_canonical": "ブルーバード",
+      "original_artist": "いきものがかり",
+      "singers": [
+        "Nekomata Okayu",
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_2439e95f32",
+      "start_seconds": 2578,
+      "end_seconds": 2800,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "嘘",
+      "title_canonical": "嘘",
+      "original_artist": "シド",
+      "singers": [
+        "Nekomata Okayu",
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 370,
+      "title_zh_tw": "線下過夜趣事與開場雜談",
+      "summary_zh_tw": "小粥與永遠打招呼並聊到前晚在家裡過夜與突然決定開歌回的經過。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 2805,
+      "end_seconds": 2990,
+      "title_zh_tw": "演唱結束與道別",
+      "summary_zh_tw": "兩人合唱完〈嘘〉後感謝觀眾收聽並結束突發歌回。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b103",
+  "source_generated_at": "2026-12-14T12:00:20Z"
+}

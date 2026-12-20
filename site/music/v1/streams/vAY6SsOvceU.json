@@ -1,0 +1,342 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "vAY6SsOvceU",
+  "channel_id": "UCWQtYtq9EOB4-I5P-3fh8lA",
+  "channel_name": "Otonose Kanade",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【歌枠 / Singing】告知アリの歌枠♪【音乃瀬奏】#hololiveDEV_IS #ReGLOSS",
+  "published_at": "2023-11-15T11:00:04Z",
+  "duration_seconds": 3069,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Otonose Kanade"
+  ],
+  "stream_summary_zh_tw": "本場為音乃瀨奏帶有重大告知的歌回，以「開心歡唱」為主題，演唱八首動漫與日本流行樂團經典曲目，並於直播尾聲正式宣布第二首個人翻唱曲公開的資訊。",
+  "track_count": 8,
+  "playable_track_count": 8,
+  "talk_chapter_count": 4,
+  "clip_count": 11,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_a969969e10",
+      "start_seconds": 235,
+      "end_seconds": 465,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シュガーソングとビターステップ",
+      "title_canonical": "シュガーソングとビターステップ",
+      "original_artist": "UNISON SQUARE GARDEN",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "hjpMWJ1PHgk",
+          "title": "【歌詞付き】シュガーソングとビターステップ(Sugar song and Bitter step)・UNISON SQUARE GARDEN【音乃瀬奏/歌枠(2023/11/15)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 251,
+          "source_start_seconds": 235,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_17a1c527cb",
+      "start_seconds": 631,
+      "end_seconds": 855,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "君じゃなきゃダメみたい",
+      "title_canonical": "君じゃなきゃダメみたい",
+      "original_artist": "オーイシマサヨシ",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "uvJlyTh4p48",
+          "title": "【歌詞付き】君じゃなきゃダメみたい(KimijyanakyaDamemitai)・オーイシマサヨシ(oishimasayoshi)【音乃瀬奏/歌枠(2023/11/15)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 230,
+          "source_start_seconds": 631,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_4173f9e87a",
+      "start_seconds": 929,
+      "end_seconds": 1156,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "小さな恋のうた",
+      "title_canonical": "小さな恋のうた",
+      "original_artist": "MONGOL800",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "0QS5JjkodY8",
+          "title": "【歌詞付き】小さな恋のうた(ChiisanaKoinoUta)・MONGOL800【音乃瀬奏/歌枠(2023/11/15)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 223,
+          "source_start_seconds": 929,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_b5853d3eae",
+      "start_seconds": 1327,
+      "end_seconds": 1560,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "DADDY ! DADDY ! DO ! feat. 鈴木愛理",
+      "title_canonical": "DADDY ! DADDY ! DO !",
+      "original_artist": "鈴木雅之 feat. 鈴木愛理",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "17ayH4bZazw",
+          "title": "【Romaji lyrics】DADDY!DADDY!DO!feat.鈴木愛理・鈴木雅之(suzukimasayuki)【OtonoseKanade/stream(2023/11/15)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 251,
+          "source_start_seconds": 1327,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_bf8a36a912",
+      "start_seconds": 1646,
+      "end_seconds": 1875,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "天体観測",
+      "title_canonical": "天体観測",
+      "original_artist": "BUMP OF CHICKEN",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "nUIFbauRvgE",
+          "title": "【Romaji lyrics】天体観測(Tentaikansoku)・BUMP OF CHICKEN【OtonoseKanade/stream(2023/11/15)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 260,
+          "source_start_seconds": 1646,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_dd16b2fbf8",
+      "start_seconds": 1961,
+      "end_seconds": 2125,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "残響散歌",
+      "title_canonical": "残響散歌",
+      "original_artist": "Aimer",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": "結尾中斷",
+      "clips": [
+        {
+          "clip_video_id": "JKLfBmEuLxI",
+          "title": "【歌詞付き】残響散歌(Zankyou Sanka)・Aimer【音乃瀬奏/歌枠(2023/11/15)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 183,
+          "source_start_seconds": 1961,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_046a9b8bdf",
+      "start_seconds": 2246,
+      "end_seconds": 2495,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "オレンジ",
+      "title_canonical": "オレンジ",
+      "original_artist": "逢坂大河・櫛枝実乃梨・川嶋亜美",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "kII982-zB0I",
+          "title": "【歌詞付き】オレンジ(orange)・釘宮理恵(kugimiyarie)【音乃瀬奏/歌枠(2023/11/15)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 276,
+          "source_start_seconds": 2246,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_e373330edc",
+      "start_seconds": 2583,
+      "end_seconds": 2878,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "鱗(うろこ)",
+      "title_canonical": "鱗(うろこ)",
+      "original_artist": "秦基博",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "RqTYN6wfe5Q",
+          "title": "【ReGLOSS】Kanade sings this song perfectly (Uroko)",
+          "channel_name": "ReGLOSS Daisuki Ch!",
+          "published_at": null,
+          "duration_seconds": 323,
+          "source_start_seconds": 2583,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "lrqvlyLAPa8",
+          "title": "【歌詞付き】鱗(Uroko)・秦基博(HataMotohiro)【音乃瀬奏/歌枠(2023/11/15)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 323,
+          "source_start_seconds": 2583,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 54,
+      "end_seconds": 230,
+      "title_zh_tw": "開場緊急調整與告知預告",
+      "summary_zh_tw": "說明開播前手忙腳亂調整排程才順利保住今天的告知企劃，並在畫面放上紅字提示。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 470,
+      "end_seconds": 625,
+      "title_zh_tw": "告知時間預告與歌回主題",
+      "summary_zh_tw": "預告將在 45 至 50 分左右公開重大消息，並說明今天的主題是輕鬆快樂地唱歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 2128,
+      "end_seconds": 2240,
+      "title_zh_tw": "懷舊動畫回憶",
+      "summary_zh_tw": "笑談《残響散歌》結尾陷阱後，回憶自己剛開始看日本動畫時最早接觸的《科學超電磁砲》、《K-ON!》與《虎與龍》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2884,
+      "end_seconds": 3066,
+      "title_zh_tw": "第二首翻唱曲公開告知",
+      "summary_zh_tw": "正式宣布接續《沒有名字的怪物》的第二首個人翻唱曲將於兩分鐘後直接公開，邀請觀眾前往置頂連結收聽並分享感想。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "4BLnCfq7dKA",
+      "title": "【1時間耐久 / 作業用BGM】音乃瀬奏の歌枠メドレー Vol.2【ホロライブ】",
+      "channel_name": "WiTo",
+      "published_at": null,
+      "duration_seconds": 3673,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "y9diZvnhBxA",
+      "title": "\"こぶし\"でわからせてくる奏w【ホロライブ/切り抜き】#shors",
+      "channel_name": "名無し",
+      "published_at": null,
+      "duration_seconds": 15,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b008",
+  "source_generated_at": "2026-12-14T06:40:00Z"
+}

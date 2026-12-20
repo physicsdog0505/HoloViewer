@@ -1,0 +1,510 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "KSjtvZdJ7vk",
+  "channel_id": "UC8rcEBzJSleTkf_-agPM20g",
+  "channel_name": "IRyS",
+  "group": "EN",
+  "member_status": "active",
+  "title": "【#4thAnniversaRyS】3.0 MODEL REVEAL & HOLOLIVE SONG KARAOKE!!【4 Year Anniversary Stream🎉 】",
+  "published_at": "2025-07-11T06:29:39Z",
+  "duration_seconds": 11710,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "IRyS"
+  ],
+  "stream_summary_zh_tw": "本場為 IRyS 出道四週年紀念歌回兼 3.0 模型發表直播，歷時超過三小時共演唱十八首歌曲，涵蓋多首現學的 Hololive 成員代表曲、個人經典原創曲以及新 EP《YaBAI》搶先演唱的〈BITE〉。直播中段正式揭曉四週年居家主題紀念周邊與表情動作更豐富的 3.0 模型，尾聲更將出道初期三首代表性原創曲全數獻唱完畢，最後在隱藏結局中分享練歌作息與隔天世界巡演行程。",
+  "track_count": 18,
+  "playable_track_count": 18,
+  "talk_chapter_count": 19,
+  "clip_count": 3,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_de96f7a1fb",
+      "start_seconds": 794,
+      "end_seconds": 1020,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "HIGH TIDE / Moona Hoshinova",
+      "title_canonical": "HIGH TIDE",
+      "original_artist": "Moona Hoshinova",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_8c13379366",
+      "start_seconds": 1188,
+      "end_seconds": 1420,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "MAGAN WINK（魔眼ウインク） / Takane Lui（鷹嶺ルイ）",
+      "title_canonical": "魔眼ウインク",
+      "original_artist": "鷹嶺ルイ",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_0e98e9c8f1",
+      "start_seconds": 1672,
+      "end_seconds": 1968,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Till The End of me / IRyS",
+      "title_canonical": "Till The End of me",
+      "original_artist": "IRyS",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": "Take 2 at 28:33",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_92343d7c0d",
+      "start_seconds": 2089,
+      "end_seconds": 2291,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "DO U / Takanashi Kiara",
+      "title_canonical": "DO U",
+      "original_artist": "Takanashi Kiara",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_56d56ea8e3",
+      "start_seconds": 2555,
+      "end_seconds": 2768,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Twilight / IRyS",
+      "title_canonical": "Twilight",
+      "original_artist": "IRyS",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_d12165880c",
+      "start_seconds": 4779,
+      "end_seconds": 4966,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Cupid / Kanata（天音かなた）",
+      "title_canonical": "Cupid",
+      "original_artist": "天音かなた",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_05c1193329",
+      "start_seconds": 5207,
+      "end_seconds": 5415,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "CHIMERA / Takanashi Kiara",
+      "title_canonical": "CHIMERA",
+      "original_artist": "Takanashi Kiara",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_794359d3d8",
+      "start_seconds": 5647,
+      "end_seconds": 5845,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Sweetest Scarlet / Nerissa Ravencroft",
+      "title_canonical": "Sweetest Scarlet",
+      "original_artist": "Nerissa Ravencroft",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_3382127e16",
+      "start_seconds": 6074,
+      "end_seconds": 6285,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Caramel Pain / Hoshimachi Suisei（星街すいせい）",
+      "title_canonical": "Caramel Pain",
+      "original_artist": "星街すいせい",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_b287b6dbde",
+      "start_seconds": 6517,
+      "end_seconds": 6760,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Hakumei Kousen（薄明光線） / Shiranui Flare（不知火フレア）",
+      "title_canonical": "薄明光線",
+      "original_artist": "不知火フレア",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_b052d4154f",
+      "start_seconds": 7016,
+      "end_seconds": 7236,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "BITE / IRyS",
+      "title_canonical": "BITE",
+      "original_artist": "IRyS",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": "From YaBAI EP",
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_d133d62f06",
+      "start_seconds": 7488,
+      "end_seconds": 7695,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Countach / Todoroki Hajime（轟はじめ）",
+      "title_canonical": "Countach",
+      "original_artist": "轟はじめ",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_ab24b25064",
+      "start_seconds": 7951,
+      "end_seconds": 8190,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "feelingradation / ReGLOSS",
+      "title_canonical": "feelingradation",
+      "original_artist": "ReGLOSS",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_34bbd319d9",
+      "start_seconds": 8520,
+      "end_seconds": 8759,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "One Step at a Time / IRyS",
+      "title_canonical": "One Step at a Time",
+      "original_artist": "IRyS",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_30698ce1a1",
+      "start_seconds": 9014,
+      "end_seconds": 9227,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Gravity / IRyS",
+      "title_canonical": "Gravity",
+      "original_artist": "IRyS",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_66eb8a3d05",
+      "start_seconds": 9848,
+      "end_seconds": 10046,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "HERE COMES HOPE / IRyS",
+      "title_canonical": "HERE COMES HOPE",
+      "original_artist": "IRyS",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_f5d2aeb2cf",
+      "start_seconds": 10374,
+      "end_seconds": 10640,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Caesura of Despair / IRyS",
+      "title_canonical": "Caesura of Despair",
+      "original_artist": "IRyS",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_a591f15f8d",
+      "start_seconds": 10898,
+      "end_seconds": 11174,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "diorama / IRyS",
+      "title_canonical": "diorama",
+      "original_artist": "IRyS",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 794,
+      "title_zh_tw": "開場問候、四週年感言與《YaBAI》EP 介紹",
+      "summary_zh_tw": "IRyS 排除開場軟體凍結狀況後向觀眾問候，慶祝出道四週年並開起「IRyS 神秘姓氏」的玩笑，接著預告本場將有 3.0 新模型發表與重大公告，並介紹新 EP《YaBAI》將於午夜上架。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1020,
+      "end_seconds": 1188,
+      "title_zh_tw": "潮汐冷知識與「昨晚現學七首歌」閒聊",
+      "summary_zh_tw": "唱完〈HIGH TIDE〉後笑稱以前很久才發現原來月亮會影響潮汐，並透露為這場直播前一天現學了七首 Hololive 成員的歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1420,
+      "end_seconds": 1672,
+      "title_zh_tw": "練舞記憶與 3.0 發表時機討論",
+      "summary_zh_tw": "分享與舞蹈老師練習〈魔眼ウインク〉副歌舞步時被洗腦的趣事，並與觀眾討論要等滿一小時、公告結束後再揭曉 3.0 新模型。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1968,
+      "end_seconds": 2089,
+      "title_zh_tw": "《Project: HOPE》初曲感想與音軌音量調整",
+      "summary_zh_tw": "回味〈Till The End of me〉這首充滿鼓舞感的心血之作，同時說明因使用同一個播放器播放 BGM 與伴奏導致音量偏大的小狀況。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2291,
+      "end_seconds": 2555,
+      "title_zh_tw": "Kiara 歌曲喜愛排行與〈Twilight〉伴奏尋找",
+      "summary_zh_tw": "表示〈DO U〉大概是自己第二喜歡的 Kiara 歌曲，隨後在電腦裡尋找自己較近期的原創曲〈Twilight〉無人聲伴奏並準備開唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2768,
+      "end_seconds": 4779,
+      "title_zh_tw": "四週年紀念周邊發表與 3.0 新模型正式揭曉",
+      "summary_zh_tw": "調整檔名順序後正式發表四週年居家主題紀念周邊（包含 2.0 新版抱枕套、雙面抱枕、玻璃杯、橡膠杯墊與拍立得特典），隨後切換至 3.0 模型展示更流暢的嘴型與眼部追蹤、淚眼、愛心眼、吐舌、病嬌與走動／鍵盤等豐富表情動作。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 4966,
+      "end_seconds": 5207,
+      "title_zh_tw": "3.0 嘴型與眉毛追蹤測試及周邊推坑",
+      "summary_zh_tw": "請觀眾確認 3.0 在嘴型與眉毛追蹤上的明顯進步，並再次用「收藏、使用、保存」三套理論幽默推坑四週年紀念周邊。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 5415,
+      "end_seconds": 5647,
+      "title_zh_tw": "3.0 眼部追蹤限制與預設服裝說明",
+      "summary_zh_tw": "聊到 3.0 眼部追蹤在照稿唸宣傳時可能會很明顯，並說明目前 3.0 僅實裝於預設服裝模型上。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 5845,
+      "end_seconds": 6074,
+      "title_zh_tw": "歌名口誤趣事、周邊介紹與短暫清唱",
+      "summary_zh_tw": "笑稱每次看到〈Sweetest Scarlet〉標題總差點唸成「Secret Scarlet」，隨後宣傳雙面抱枕與四週年周邊並隨興哼唱一段。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 6285,
+      "end_seconds": 6517,
+      "title_zh_tw": "Apple Watch 起身提醒、3.0 虹膜大小與感謝 SC",
+      "summary_zh_tw": "被 Apple Watch 提醒該起身活動卻笑說還想繼續唱，接著與觀眾討論 3.0 的虹膜是否變大，並感謝大家送上的 Super Chat 與會員加入。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 6760,
+      "end_seconds": 7016,
+      "title_zh_tw": "〈薄明光線〉MV 推薦與新 EP 曲目〈BITE〉預習",
+      "summary_zh_tw": "推薦觀眾一定要去看〈薄明光線〉的精美 MV（還藏有 IRyS 客串），接著宣布從午夜即將上架的新 EP《YaBAI》中搶先演唱〈BITE〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 12,
+      "start_seconds": 7236,
+      "end_seconds": 7488,
+      "title_zh_tw": "《YaBAI》EP 製作陣容與「多買一套」理由",
+      "summary_zh_tw": "介紹〈BITE〉作詞作曲與編曲陣容並提醒大家午夜準時收聽串流，接著以「怕弄髒抱枕或摔破玻璃杯」的理由再度推坑周邊。",
+      "clips": []
+    },
+    {
+      "chapter_index": 13,
+      "start_seconds": 7695,
+      "end_seconds": 7951,
+      "title_zh_tw": "「Countach」原來是藍寶堅尼與模型貼圖宣傳",
+      "summary_zh_tw": "恍然大悟〈Countach〉其實是指藍寶堅尼跑車，難怪前奏有引擎聲，接著把周邊商品圖片直接釘在畫面上進行宣傳。",
+      "clips": []
+    },
+    {
+      "chapter_index": 14,
+      "start_seconds": 8190,
+      "end_seconds": 8520,
+      "title_zh_tw": "額頭貼周邊玩笑與週年紀念曲〈One Step at a Time〉介紹",
+      "summary_zh_tw": "應觀眾要求把周邊圖貼在自己額頭上，笑稱在大家買完之前拿不下來，隨後挑選非常契合四週年主題的〈One Step at a Time〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 15,
+      "start_seconds": 8759,
+      "end_seconds": 9014,
+      "title_zh_tw": "感性低潮回憶致謝與〈Gravity〉接力",
+      "summary_zh_tw": "感性分享過去曾陷入嚴重低潮、全靠觀眾支持才能走過來並迎來四週年，接著挑選常與前一首成對演唱的〈Gravity〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 16,
+      "start_seconds": 9227,
+      "end_seconds": 9848,
+      "title_zh_tw": "安可投票與〈HERE COMES HOPE〉勝出",
+      "summary_zh_tw": "發現忘記更新歌單列表並再次宣傳抱枕套後，為觀眾開設出道初期三首原創曲的安可投票並短暫離席，回來後公布由〈HERE COMES HOPE〉勝出。",
+      "clips": []
+    },
+    {
+      "chapter_index": 17,
+      "start_seconds": 10046,
+      "end_seconds": 10374,
+      "title_zh_tw": "出道曲四週年感慨、Calli Raid 與追加〈Caesura of Despair〉",
+      "summary_zh_tw": "感嘆出道首張 EP 歌曲竟然已經四年了，隨後迎來 Mori Calliope 的 Raid，決定加碼再唱投票中的〈Caesura of Despair〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 18,
+      "start_seconds": 10640,
+      "end_seconds": 10898,
+      "title_zh_tw": "歌詞共鳴與加碼完結篇〈diorama〉",
+      "summary_zh_tw": "表示隨著出道時間越久，對〈Caesura of Despair〉歌詞的感受越深刻，最後決定把投票裡的〈diorama〉也一併唱完，讓三首初期原創曲圓滿收齊。",
+      "clips": []
+    },
+    {
+      "chapter_index": 19,
+      "start_seconds": 11174,
+      "end_seconds": 11709,
+      "title_zh_tw": "四週年最終致謝、片尾與隱藏結局近況",
+      "summary_zh_tw": "感性感謝粉絲四年來的支持、再次提醒《YaBAI》EP 午夜上架與隔天雪梨世界巡演首站，進入片尾後又回到畫面進行隱藏結局，分享凌晨兩點起床練歌的作息與即將和 Biboo 一起拼鋼普拉的預告。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "DCrX3SuM_zI",
+      "title": "IRyS 3.0 模組登場!!愛心眼更加YabaIRyS~【IRyS】【hololive 烤肉精華】",
+      "channel_name": "HoloPromise 文和烤肉譯站",
+      "published_at": null,
+      "duration_seconds": 250,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ioZLzTfIMpg",
+      "title": "NO ONE was ready for the sudden IRySway...",
+      "channel_name": "Desu Clip",
+      "published_at": null,
+      "duration_seconds": 147,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "x_Hv4qQMCgU",
+      "title": "Even IRyS has no idea why Hololive decided to keep Her Last Name a Secret",
+      "channel_name": "Desu Clip",
+      "published_at": null,
+      "duration_seconds": 70,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w2-b019",
+  "source_generated_at": "2026-12-14T01:42:00Z"
+}

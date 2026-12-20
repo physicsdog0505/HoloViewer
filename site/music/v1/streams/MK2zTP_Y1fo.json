@@ -1,0 +1,760 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "MK2zTP_Y1fo",
+  "channel_id": "UC7fk0CB07ly8oSl0aqKkqFg",
+  "channel_name": "Nakiri Ayame",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】まぼろしのメリクリ歌枠🎅🎄【百鬼あやめ/ホロライブ】",
+  "published_at": "2024-12-24T18:13:31Z",
+  "duration_seconds": 17490,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "百鬼あやめ"
+  ],
+  "stream_summary_zh_tw": "百鬼あやめ於平安夜舉辦的聖誕特別歌回，換上聖誕裝扮並透過 OBS 調整虛擬回音效果，演唱包含聖誕應景曲、話題新曲與經典動畫歌曲共 14 首，後半段則進行長達兩小時的 SuperChat 感謝與聖誕雜談。",
+  "track_count": 14,
+  "playable_track_count": 14,
+  "talk_chapter_count": 3,
+  "clip_count": 36,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_0ce6612ac8",
+      "start_seconds": 1053,
+      "end_seconds": 1281,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "チャンカパーナ",
+      "title_canonical": "チャンカパーナ",
+      "original_artist": "NEWS",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "NksTQfkJYn4",
+          "title": "【歌詞付き】チャンカパーナ(Chankapana)・NEWS【百鬼あやめ/歌枠(2024/12/24)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 256,
+          "source_start_seconds": 1053,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_99d70ae68b",
+      "start_seconds": 2081,
+      "end_seconds": 2366,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "クリスマスソング",
+      "title_canonical": "クリスマスソング",
+      "original_artist": "back number",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "eNU0f2HrofM",
+          "title": "【English lyrics】クリスマスソング(Christmas Song)・back number【Nakiri Ayame/stream(2024/12/24)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 335,
+          "source_start_seconds": 2081,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_a2370fa298",
+      "start_seconds": 2624,
+      "end_seconds": 2850,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "星座になれたら",
+      "title_canonical": "星座になれたら",
+      "original_artist": "結束バンド",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "0MhThPPTKzI",
+          "title": "【歌詞付き】星座になれたら(seizaninaretara)・結束バンド(kessokuband)【百鬼あやめ/歌枠(2024/12/24)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 254,
+          "source_start_seconds": 2624,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_630061120a",
+      "start_seconds": 3220,
+      "end_seconds": 3420,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "君の目も鼻も口も顎も眉も寝ても覚めても超素敵!!!",
+      "title_canonical": "君の目も鼻も口も顎も眉も寝ても覚めても超素敵!!!",
+      "original_artist": "SHISHAMO",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "6ksag3Li5UE",
+          "title": "【歌詞付き】君の目も鼻も口も顎も眉も寝ても覚めても超素敵!!!・SHISHAMO【百鬼あやめ/歌枠(2024/12/24)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 211,
+          "source_start_seconds": 3220,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_99491696af",
+      "start_seconds": 3611,
+      "end_seconds": 3924,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "春風",
+      "title_canonical": "春風",
+      "original_artist": "Rihwa",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_4d3c54a251",
+      "start_seconds": 4122,
+      "end_seconds": 4271,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "テトリス",
+      "title_canonical": "テトリス",
+      "original_artist": "柊マグネタイト",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "mRZBYqv_NKA",
+          "title": "テトリス - 柊マグネタイト【百鬼あやめ】【歌回中文翻譯】",
+          "channel_name": "Fir3k0",
+          "published_at": null,
+          "duration_seconds": 148,
+          "source_start_seconds": 4122,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "pqNSKfoNnlo",
+          "title": "【歌詞付き】テトリス(TETORIS)・柊マグネタイト(HiiragiMagnetite)【百鬼あやめ/歌枠(2024/12/24)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 150,
+          "source_start_seconds": 4122,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_dbb8c49f38",
+      "start_seconds": 4430,
+      "end_seconds": 4685,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "かわいいだけじゃだめですか?",
+      "title_canonical": "かわいいだけじゃだめですか?",
+      "original_artist": "CUTIE STREET",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "MjGQxscJ5BE",
+          "title": "【歌詞付き】かわいいだけじゃだめですか?(KawaiidakejayDamedesuka)・CUTIE STREET【百鬼あやめ/歌枠(2024/12/24)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 248,
+          "source_start_seconds": 4430,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_e73b1d107f",
+      "start_seconds": 6081,
+      "end_seconds": 6381,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "初めての恋が終わる時",
+      "title_canonical": "初めての恋が終わる時",
+      "original_artist": "supercell",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "ezKP4jjaMnE",
+          "title": "【歌詞付き】初めての恋が終わる時(HajimetenoKoigaOwarutoki)・ryo(supercell)【百鬼あやめ/歌枠(2024/12/24)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 315,
+          "source_start_seconds": 6081,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_12006cec48",
+      "start_seconds": 6661,
+      "end_seconds": 6860,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "勇者",
+      "title_canonical": "勇者",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "oU7TaWWkDKo",
+          "title": "【English lyrics】勇者(TheBrave)・YOASOBI【Nakiri Ayame/stream(2024/12/24)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 202,
+          "source_start_seconds": 6661,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_7129c0a2e3",
+      "start_seconds": 7020,
+      "end_seconds": 7161,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "オーバーライド",
+      "title_canonical": "オーバーライド",
+      "original_artist": "吉田夜世",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "ubu3VtT4M3k",
+          "title": "【歌詞付き】オーバーライド(Over Ride)・吉田夜世(Yoshida Yasei)【百鬼あやめ/歌枠(2024/12/24)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 137,
+          "source_start_seconds": 7020,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_b8d1bac5b9",
+      "start_seconds": 7368,
+      "end_seconds": 7569,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Butter-Fly",
+      "title_canonical": "Butter-Fly",
+      "original_artist": "和田光司",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "zrrITIrgOT4",
+          "title": "【歌詞付き】The Biggest Dreamer・和田光司(wadakoji)【百鬼あやめ/歌枠(2024/12/24)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 229,
+          "source_start_seconds": 7368,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_3830ebce79",
+      "start_seconds": 7785,
+      "end_seconds": 8080,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "表裏一体",
+      "title_canonical": "表裏一体",
+      "original_artist": "ゆず",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "55sbuYFLqRM",
+          "title": "【歌詞付き】表裏一体(Hyoriittai)・ゆず(Yuzu)【百鬼あやめ/歌枠(2024/12/24)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 334,
+          "source_start_seconds": 7785,
+          "attach_type": "track",
+          "track_index": 12,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_b9506b5c48",
+      "start_seconds": 8206,
+      "end_seconds": 8425,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "crossing field",
+      "title_canonical": "crossing field",
+      "original_artist": "LiSA",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "78PzLDQ5aSc",
+          "title": "【歌詞付き】crossing field・LiSA【百鬼あやめ/歌枠(2024/12/24)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 242,
+          "source_start_seconds": 8206,
+          "attach_type": "track",
+          "track_index": 13,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_5995cd3b9b",
+      "start_seconds": 8621,
+      "end_seconds": 8878,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "staple stable",
+      "title_canonical": "staple stable",
+      "original_artist": "戦場ヶ原ひたぎ(斎藤千和)",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "kVdet3fgpBY",
+          "title": "【English lyrics】staple stable・戦場ヶ原ひたぎ【Nakiri Ayame/stream(2024/12/24)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 271,
+          "source_start_seconds": 8621,
+          "attach_type": "track",
+          "track_index": 14,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": null,
+      "title_zh_tw": "開場測試音訊與聖誕裝扮登場",
+      "summary_zh_tw": "百鬼あやめ遲到開場後說明音訊介面回音設定狀況，展示聖誕背景與造型。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 0,
+      "end_seconds": null,
+      "title_zh_tw": "音訊調整與聖誕節家庭趣事雜談",
+      "summary_zh_tw": "反覆測試回音效果並與觀眾分享父母相處趣事、小時候看小美人魚與運動經驗。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 0,
+      "end_seconds": null,
+      "title_zh_tw": "SuperChat 感謝與年末近況",
+      "summary_zh_tw": "演唱結束後逐一唸出 SuperChat 感謝觀眾支持，回顧誕生日 Live 與年末工作安排。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "5WzsJXnLr_Q",
+      "title": "世界に一つだけのコラボグッズを売らないように圧をかけるあやめ【百鬼あやめ/ホロライブ切り抜き】",
+      "channel_name": "ホロ切り抜き編集室・天然甘栗",
+      "published_at": null,
+      "duration_seconds": 86,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Aq7PhAmdq8M",
+      "title": "お世話になっている運営さんから冗談交じりに聞かれてさらっと断っていたあやめ【百鬼あやめ/ホロライブ切り抜き】",
+      "channel_name": "ホロ切り抜き編集室・天然甘栗",
+      "published_at": null,
+      "duration_seconds": 131,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "C3hh5QL4a0U",
+      "title": "可愛就能原諒可愛即是正義  #百鬼あやめ  #vtuber  #百鬼綾目 #百鬼あやめ切り抜き",
+      "channel_name": "江玉",
+      "published_at": null,
+      "duration_seconds": 39,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "DxGtmjAa2So",
+      "title": "雪余のECO測試  #百鬼あやめ  #vtuber  #百鬼綾目 #百鬼あやめ切り抜き",
+      "channel_name": "江玉",
+      "published_at": null,
+      "duration_seconds": 29,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "FsLwkB_QbuI",
+      "title": "Asalkan Imut Apapun Dimaafkan!【Hololive JP Sub Indo】",
+      "channel_name": "Riansa",
+      "published_at": null,
+      "duration_seconds": 112,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "GPJEGYTda1I",
+      "title": "Ketika Ojou Kena NGAMUKNYA MAMA NAKIRI【Hololive JP Sub Indo】",
+      "channel_name": "Riansa",
+      "published_at": null,
+      "duration_seconds": 119,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Q2LHe_gJ3qE",
+      "title": "不幸な事故が原因で母百鬼からバチクソにキレられた経験があるあやめ【百鬼あやめ/ホロライブ切り抜き】",
+      "channel_name": "ホロ切り抜き編集室・天然甘栗",
+      "published_at": null,
+      "duration_seconds": 134,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Ug7ul1HJ3mo",
+      "title": "Hal Baru Yang Paling Mengejutkan Ayame【Hololive JP Sub Indo】",
+      "channel_name": "Riansa",
+      "published_at": null,
+      "duration_seconds": 264,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "VAk1NF-VqiE",
+      "title": "なんでなんでが止まらなくなるあやめ【百鬼あやめ/ホロライブ切り抜き】",
+      "channel_name": "ホロ切り抜き編集室・天然甘栗",
+      "published_at": null,
+      "duration_seconds": 11,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "VmfW9j5XFCw",
+      "title": "Ketika Baru Tahu Ada Fitur Yang Berguna  Banget【Hololive JP Sub Indo】",
+      "channel_name": "Riansa",
+      "published_at": null,
+      "duration_seconds": 166,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "YXt-kzxJQ7A",
+      "title": "お嬢が大好きな従弟に反抗期が来る前にボコボコにするあやめ【百鬼あやめ/ホロライブ切り抜き】",
+      "channel_name": "ホロ切り抜き編集室・天然甘栗",
+      "published_at": null,
+      "duration_seconds": 143,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "a8faPLYbM48",
+      "title": "【Nakiri Ayame 百鬼あやめ 】一年出現一次的雪余獻唱嘉卡巴娜【Vtuber歌回】",
+      "channel_name": "江玉",
+      "published_at": null,
+      "duration_seconds": 256,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "e3BCyq-R-nw",
+      "title": "母百鬼を愛しているからこその行動や思考が良いなと思ったあやめ【百鬼あやめ/ホロライブ切り抜き】",
+      "channel_name": "ホロ切り抜き編集室・天然甘栗",
+      "published_at": null,
+      "duration_seconds": 200,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "gerR2S0Qg-o",
+      "title": "統計で2%という不良ロットに当たる引きの強さを見せるあやめ【百鬼あやめ/ホロライブ切り抜き】",
+      "channel_name": "ホロ切り抜き編集室・天然甘栗",
+      "published_at": null,
+      "duration_seconds": 188,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ojJrs3ufMCg",
+      "title": "【Nakiri Ayame 百鬼あやめ 】問觀眾自己可不可愛的雪余【Vtuber精華】",
+      "channel_name": "江玉",
+      "published_at": null,
+      "duration_seconds": 177,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "rumeqmSc1mo",
+      "title": "余雖然有潔癖 但還能忍受  #百鬼あやめ  #vtuber  #百鬼綾目 #百鬼あやめ切り抜き",
+      "channel_name": "江玉",
+      "published_at": null,
+      "duration_seconds": 66,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "sgtcpNbUSGs",
+      "title": "【余只是贈品】霸道暖男愛上刁蠻小可愛,果然百鬼的個性來自爸媽",
+      "channel_name": "無切梨グミ【御奈加板威】",
+      "published_at": null,
+      "duration_seconds": 490,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "tqFgmANX4xU",
+      "title": "【Hololive中文翻譯】百鬼發現一個Windows上保存複製貼上紀錄的剪貼板 以為自己是沒常識的那一群 結果也有一堆人都不知道讓大小姐放心了www【百鬼あやめ/百鬼綾目】",
+      "channel_name": "阿尼ch.【烤肉Man&VTyper】",
+      "published_at": null,
+      "duration_seconds": 149,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "u3jpT_UnRIk",
+      "title": "知らなかった!友人から聞いたコピペの裏技を共有してくれるお嬢【ホロライブ/切り抜き/百鬼あやめ】",
+      "channel_name": "ホロらいびんぐ【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 128,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "wTorbIAFzHM",
+      "title": "調到麥克風設定結果聽起來完全就是正在洗澡的余 讓聊天室都大喊賺到了www【hololive中文精華 百鬼あやめ】",
+      "channel_name": "一夜Kazuya",
+      "published_at": null,
+      "duration_seconds": 154,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "wq3bxSd_yLU",
+      "title": "普通じゃない環境で育ったけど最近は母百鬼が丸くなってきたと話すあやめ【百鬼あやめ/ホロライブ切り抜き】",
+      "channel_name": "ホロ切り抜き編集室・天然甘栗",
+      "published_at": null,
+      "duration_seconds": 153,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "xGITbcy7H_s",
+      "title": "【浴室傳送器】想出解決混音器問題的百鬼,但只能在不同浴室間傳送",
+      "channel_name": "無切梨グミ【御奈加板威】",
+      "published_at": null,
+      "duration_seconds": 345,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w3-b004",
+  "source_generated_at": "2026-12-13T19:25:00Z"
+}

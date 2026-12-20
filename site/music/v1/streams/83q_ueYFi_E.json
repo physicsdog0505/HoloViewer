@@ -1,0 +1,206 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "83q_ueYFi_E",
+  "channel_id": "UCQ0UDLQCjY0rmuxCDE38FGg",
+  "channel_name": "Natsuiro Matsuri",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】アイドルだから可愛い曲を歌うの♪【ホロライブ/夏色まつり】",
+  "published_at": "2025-09-03T09:11:26Z",
+  "duration_seconds": 4021,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Natsuiro Matsuri"
+  ],
+  "stream_summary_zh_tw": "本場為夏色祭（Natsuiro Matsuri）以「身為偶像所以要唱可愛的歌」為主題舉辦的歌回。儘管前日因錄音練唱導致聲音略微沙啞，仍活力滿滿地帶來〈ダーリンダンス〉、〈とくべチュ、して〉、〈恋愛サーキュレーション〉、〈会いにKiTE!〉、〈DANZEN！ふたりはプリキュア〉、〈モニタリング〉與〈世界一可愛い私〉共七首可愛系與偶像風格歌曲，曲間並與觀眾暢聊世代差異、愛知家鄉話題與手機輸入法習慣。",
+  "track_count": 7,
+  "playable_track_count": 7,
+  "talk_chapter_count": 8,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_fd9f635288",
+      "start_seconds": 291,
+      "end_seconds": 491,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ダーリンダンス / かいりきベア",
+      "title_canonical": "ダーリンダンス",
+      "original_artist": "かいりきベア",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_ba9732c362",
+      "start_seconds": 593,
+      "end_seconds": 830,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "とくべチュ、して / =LOVE",
+      "title_canonical": "とくべチュ、して",
+      "original_artist": "=LOVE",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_b9464786db",
+      "start_seconds": 936,
+      "end_seconds": 1198,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "恋愛サーキュレーション / 花澤香菜",
+      "title_canonical": "恋愛サーキュレーション",
+      "original_artist": "花澤香菜",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_f18e8f52fe",
+      "start_seconds": 1262,
+      "end_seconds": 1505,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "会いにKiTE! / ILiFE!",
+      "title_canonical": "会いにKiTE!",
+      "original_artist": "iLiFE!",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_008d177b07",
+      "start_seconds": 2120,
+      "end_seconds": 2330,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "DANZEN！ふたりはプリキュア / 五條真由美",
+      "title_canonical": "DANZEN! ふたりはプリキュア",
+      "original_artist": "五條真由美",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_27c44d1399",
+      "start_seconds": 2842,
+      "end_seconds": 3020,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "モニタリング / DECO*27",
+      "title_canonical": "モニタリング",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_98ac095247",
+      "start_seconds": 3601,
+      "end_seconds": 3832,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "世界一可愛い私 / 藤田ことね(HoneyWorks)",
+      "title_canonical": "世界一可愛い私",
+      "original_artist": "藤田ことね (Prod. HoneyWorks)",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 290,
+      "title_zh_tw": "開場問候、喉嚨狀況說明與可愛選曲討論",
+      "summary_zh_tw": "以「hololive 清純擔當」身分開場，說明因前兩天錄音練歌過度導致聲音有點沙啞但並不痛，決定舉辦可愛歌曲歌回當作衝擊療法；順便聊到 YouTube 切換會員限定直播的新功能，並與觀眾討論第一首可愛粉紅系曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 492,
+      "end_seconds": 592,
+      "title_zh_tw": "曲後互動與空腹近況",
+      "summary_zh_tw": "回味〈ダーリンダンス〉可愛氛圍後，坦言今天還沒吃任何東西只喝了水，但並不會覺得沒力，隨即選定下一首可愛代表曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 831,
+      "end_seconds": 935,
+      "title_zh_tw": "高難度偶像曲討論與〈恋愛サーキュレーション〉前談",
+      "summary_zh_tw": "聊到幾首近期熱門偶像曲一個人現場演唱難度太高，接著提起〈恋愛サーキュレーション〉容易讓人想起早期 2018、2019 年時期的印象，隨後決定親自獻唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1199,
+      "end_seconds": 1261,
+      "title_zh_tw": "造型翅膀小聊與挑戰〈会いにKiTE!〉",
+      "summary_zh_tw": "回應觀眾誇獎可愛並笑稱身上這對翅膀是「魔法少女的假翅膀」，接著挑戰演唱自己很喜歡其編舞的偶像應援曲〈会いにKiTE!〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1506,
+      "end_seconds": 2119,
+      "title_zh_tw": "九人偶像曲獨唱感想與跨世代懷舊話題",
+      "summary_zh_tw": "坦言一個人唱完九人編制的偶像曲超級累，接著從〈チョコレイト・ディスコ〉聊到世代差異與 hololive 的世代梗，包含對 GameCube、Dreamcast、Dream Club、Battle Dome、卡帶與錄影帶的各種混淆與吐槽，最後聊起《光之美少女》各代經典主題曲並選定初代片頭曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2331,
+      "end_seconds": 2841,
+      "title_zh_tw": "《光之美少女》角色偏好、愛知地方梗與 551 肉包話題",
+      "summary_zh_tw": "分享在初代《光之美少女》中偏愛ほのか，隨後大聊愛知縣的モンキーパーク與ラグーナ等地方回憶，吐槽外地人查完資料再來搭話的微妙感並稱讚あずきち反應很棒；最後從大阪 551 肉包聊到自己更愛起司蛋糕，接著進入〈モニタリング〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 3021,
+      "end_seconds": 3600,
+      "title_zh_tw": "PC 拍手表情複製、Simeji 鍵盤與九宮格滑動輸入法",
+      "summary_zh_tw": "好奇電腦版觀眾如何快速打出拍手表情符號，話題延伸到手機輸入法 Simeji 內建的羞恥語音與特殊特效，並自豪展示自己使用無字九宮格滑動輸入法的極快打字速度，接著準備演唱最後一首偶像曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 3833,
+      "end_seconds": 4020,
+      "title_zh_tw": "偶像曲流行觀察、明日預告與道別",
+      "summary_zh_tw": "唱完〈世界一可愛い私〉後表示以後也想唱更多提升自我肯定感的曲目，分析個人歌手與團體偶像在可愛曲風上的差異，並預告明天結束工作後將開台分享 holoFriends 暑假照片，最後以「お祭りわっしょい」向觀眾道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w2-b010",
+  "source_generated_at": "2026-12-13T23:08:00Z"
+}

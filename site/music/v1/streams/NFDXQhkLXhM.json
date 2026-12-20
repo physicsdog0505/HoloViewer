@@ -1,0 +1,278 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "NFDXQhkLXhM",
+  "channel_id": "UC1iA6_NT4mtAcIII6ygrvCw",
+  "channel_name": "Todoroki Hajime",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【歌枠】たのしく歌っちゃおー！【轟はじめ/ホロライブReGLOSS】",
+  "published_at": "2026-12-08T12:15:56Z",
+  "duration_seconds": 4234,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Todoroki Hajime"
+  ],
+  "stream_summary_zh_tw": "本場為轟はじめ（Todoroki Hajime）的單人自由歌回，曲風橫跨 Vocaloid 經典、昭和歌謠、動畫片尾曲與團體新曲。開場以《フォニイ》暖嗓後，依會員推薦陸續挑戰中森明菜、松田聖子與《また君に恋してる》等昭和與演歌經典，中段演唱所屬團體 ReGLOSS 新曲《Gratitune》並挑戰懷舊動畫曲《三つ葉の結びめ》，後段再以《千本桜》、《トリノコシティ》與《おどるポンポコリン》帶動氣氛，最後應觀眾安可加唱《はいよろこんで》圓滿收尾。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 11,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_bdb775785d",
+      "start_seconds": 272,
+      "end_seconds": 468,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "フォニイ",
+      "title_canonical": "フォニイ",
+      "original_artist": "ツミキ",
+      "singers": [
+        "Todoroki Hajime"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_15a56b094b",
+      "start_seconds": 562,
+      "end_seconds": 812,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "飾りじゃないのよ涙は",
+      "title_canonical": "飾りじゃないのよ涙は",
+      "original_artist": "中森明菜",
+      "singers": [
+        "Todoroki Hajime"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_9216843041",
+      "start_seconds": 964,
+      "end_seconds": 1054,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "赤いスイートピー",
+      "title_canonical": "赤いスイートピー",
+      "original_artist": "松田聖子",
+      "singers": [
+        "Todoroki Hajime"
+      ],
+      "version_note": "僅演唱第一段（1番）",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_0c758f385c",
+      "start_seconds": 1179,
+      "end_seconds": 1441,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "また君に恋してる",
+      "title_canonical": "また君に恋してる",
+      "original_artist": "ビリー・バンバン",
+      "singers": [
+        "Todoroki Hajime"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_75c31a856b",
+      "start_seconds": 1732,
+      "end_seconds": 1929,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Gratitune",
+      "title_canonical": "Gratitune",
+      "original_artist": "ReGLOSS",
+      "singers": [
+        "Todoroki Hajime"
+      ],
+      "version_note": "單人演唱 ReGLOSS 團體曲",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_5d31b6aeed",
+      "start_seconds": 2169,
+      "end_seconds": 2457,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "三つ葉の結びめ",
+      "title_canonical": "三つ葉の結びめ",
+      "original_artist": "やなぎなぎ",
+      "singers": [
+        "Todoroki Hajime"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_49e076ac12",
+      "start_seconds": 2790,
+      "end_seconds": 3028,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "千本桜",
+      "title_canonical": "千本桜",
+      "original_artist": "黒うさP feat. 初音ミク",
+      "singers": [
+        "Todoroki Hajime"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_1717bfcf64",
+      "start_seconds": 3115,
+      "end_seconds": 3318,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "トリノコシティ",
+      "title_canonical": "トリノコシティ",
+      "original_artist": "40mP feat. 初音ミク",
+      "singers": [
+        "Todoroki Hajime"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_9d0cb8b328",
+      "start_seconds": 3515,
+      "end_seconds": 3705,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "おどるポンポコリン",
+      "title_canonical": "おどるポンポコリン",
+      "original_artist": "B.B.クィーンズ",
+      "singers": [
+        "Todoroki Hajime"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_d9bf79d588",
+      "start_seconds": 3891,
+      "end_seconds": 4046,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "はいよろこんで",
+      "title_canonical": "はいよろこんで",
+      "original_artist": "こっちのけんと",
+      "singers": [
+        "Todoroki Hajime"
+      ],
+      "version_note": "安可曲",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 271,
+      "title_zh_tw": "開場問候與歌單方向討論",
+      "summary_zh_tw": "開播向觀眾打招呼後，提到開播前曾向會員詢問想聽的曲目，收到許多昭和歌謠點歌，決定先以拿手的《フォニイ》暖嗓開唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 469,
+      "end_seconds": 561,
+      "title_zh_tw": "暖嗓感想與挑選中森明菜歌曲",
+      "summary_zh_tw": "唱完第一首後確認今日嗓音與耳返音量狀態良好，接著從觀眾推薦中挑選中森明菜的代表作準備挑戰。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 813,
+      "end_seconds": 963,
+      "title_zh_tw": "昭和歌謠餘韻與松田聖子選曲",
+      "summary_zh_tw": "分享昭和歌謠常見淡出收尾的獨特韻味，隨後從觀眾點歌中挑出松田聖子的《赤いスイートピー》試唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1055,
+      "end_seconds": 1178,
+      "title_zh_tw": "試唱小插曲與接唱經典抒情曲",
+      "summary_zh_tw": "唱完第一段後因對後半段落較不熟悉而向觀眾致歉，改選平時練唱得最熟練的《また君に恋してる》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1442,
+      "end_seconds": 1731,
+      "title_zh_tw": "抒情曲感想與選唱 ReGLOSS 新曲",
+      "summary_zh_tw": "稱讚昭和與演歌抒情曲音域平緩且旋律好唱，接著決定轉換氣氛挑戰節奏輕快的團體新曲《Gratitune》，並仔細微調伴奏音量。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 1930,
+      "end_seconds": 2168,
+      "title_zh_tw": "團體新曲感想與尋找下一首曲目",
+      "summary_zh_tw": "笑談團體曲中其他成員饒舌段落的難度後，邊翻閱點歌清單與伴奏曲庫，挑中懷舊動畫片尾曲《三つ葉の結びめ》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 2458,
+      "end_seconds": 2789,
+      "title_zh_tw": "懷舊曲感想與挑選千本桜伴奏",
+      "summary_zh_tw": "回味《三つ葉の結びめ》優美神秘的編曲後，依觀眾熱烈點歌搜尋《千本桜》，在多個伴奏版本中反覆試聽篩選後開唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 3029,
+      "end_seconds": 3114,
+      "title_zh_tw": "千本桜熱唱感想與 Vocaloid 選曲",
+      "summary_zh_tw": "將《千本桜》寫入歌單並與觀眾互動同樂，隨後挑選另一首經典 Vocaloid 歌曲《トリノコシティ》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 3319,
+      "end_seconds": 3514,
+      "title_zh_tw": "舞蹈話題與最後一首曲目拍板",
+      "summary_zh_tw": "稱讚《トリノコシティ》前奏魅力與回應觀眾詢問舞蹈練習方法後，決定以老少咸宜、氣氛熱鬧的《おどるポンポコリン》作為本篇壓軸。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 3706,
+      "end_seconds": 3890,
+      "title_zh_tw": "本篇結束與安可點歌",
+      "summary_zh_tw": "歡樂唱完《おどるポンポコリン》後本想收播，在觀眾熱情喊出安可下決定加唱一首，最後挑中《はいよろこんで》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 4047,
+      "end_seconds": 4234,
+      "title_zh_tw": "安可感想、道別與片尾收播",
+      "summary_zh_tw": "驚喜於平常容易卡詞的段落這次順利唱過，感謝觀眾整場陪伴與送禮後宣布讓喉嚨休息、道晚安並播放片尾結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w1-b001",
+  "source_generated_at": "2026-12-13T16:46:12Z"
+}

@@ -1,0 +1,522 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "ptQWL1U2y0Q",
+  "channel_id": "UCt9H_RpQzhxzlyBxFqrdHqA",
+  "channel_name": "Fuwawa Abyssgard / Mococo Abyssgard",
+  "group": "EN",
+  "member_status": "active",
+  "title": "【オフコラボ歌枠｜OFF-COLLAB KARAOKE with KANATA】かなた先輩だいすき！！気持ちをこめて一緒に歌おう 💫🐾singing together 💓【FUWAMOCO】",
+  "published_at": "2025-12-15T12:34:57Z",
+  "duration_seconds": 5357,
+  "category": "collab_karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Fuwawa Abyssgard",
+    "Mococo Abyssgard",
+    "Amane Kanata"
+  ],
+  "stream_summary_zh_tw": "本場為 FUWAMOCO 與天音彼方首次也是最後一次線下連動歌回，三人齊聚一堂熱情合唱〈♡桃色片想い♡〉、〈シャボン玉〉、〈恋愛レボリューション21〉等早安家族經典偶像曲，以及〈創聖のアクエリオン〉、〈ハム太郎とっとこうた〉與〈マツケンサンバII〉；中段更上演驚喜握力大對決（天音彼方測出 59.9 kg 刷新個人紀錄），後段由 Mococo 獨唱天音彼方原創曲〈中空の庭〉，最後三人合唱〈特者生存ワンダラダー!!〉在滿滿淚水與歡笑中畫下句點。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 11,
+  "clip_count": 17,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_b222c5377b",
+      "start_seconds": 556,
+      "end_seconds": 799,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "♡桃色片想い♡",
+      "title_canonical": "♡桃色片想い♡",
+      "original_artist": "松浦亜弥",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard",
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_89655055d1",
+      "start_seconds": 1036,
+      "end_seconds": 1280,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "創聖のアクエリオン",
+      "title_canonical": "創聖のアクエリオン",
+      "original_artist": "AKINO",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard",
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_a55f43588d",
+      "start_seconds": 1700,
+      "end_seconds": 1785,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハム太郎とっとこうた",
+      "title_canonical": "ハム太郎とっとこうた",
+      "original_artist": "ハムちゃんず",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard",
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "V0l8Ynh46cc",
+          "title": "[FuwaMoco] When FuwaMoco Singing Hamtaro Together With Kanata [Karaoke Stream]",
+          "channel_name": "Tora Clips",
+          "published_at": null,
+          "duration_seconds": 109,
+          "source_start_seconds": 1700,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_d915ed7d19",
+      "start_seconds": 1944,
+      "end_seconds": 2185,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シャボン玉",
+      "title_canonical": "シャボン玉",
+      "original_artist": "モーニング娘。",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard",
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_0b73fbbf8d",
+      "start_seconds": 2386,
+      "end_seconds": 2672,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "恋愛レボリューション21",
+      "title_canonical": "恋愛レボリューション21",
+      "original_artist": "モーニング娘。",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard",
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_44ec08cee1",
+      "start_seconds": 2856,
+      "end_seconds": 3152,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "マツケンサンバII",
+      "title_canonical": "マツケンサンバII",
+      "original_artist": "松平健",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard",
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_2436564cc4",
+      "start_seconds": 3271,
+      "end_seconds": 3528,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ロマンティック 浮かれモード",
+      "title_canonical": "ロマンティック 浮かれモード",
+      "original_artist": "藤本美貴",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard",
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_bb6496fb9e",
+      "start_seconds": 3599,
+      "end_seconds": 3821,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "STARDUST SONG",
+      "title_canonical": "STARDUST SONG",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard",
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_3776023d5c",
+      "start_seconds": 4376,
+      "end_seconds": 4666,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "中空の庭",
+      "title_canonical": "中空の庭",
+      "original_artist": "天音かなた",
+      "singers": [
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_e9a547fd68",
+      "start_seconds": 4808,
+      "end_seconds": 5069,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "特者生存ワンダラダー!!",
+      "title_canonical": "特者生存ワンダラダー!!",
+      "original_artist": "天音かなた",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard",
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "Rf1F3qfwDq0",
+          "title": "在最後再次突破了極限的彼方... 這雙犬要繼承握力的地位 還差得有億點點遠呀w【Hololive中文精華】【Fuwamoco+天音彼方】",
+          "channel_name": "野生的全熟肉G / 野生のこんがり肉G",
+          "published_at": null,
+          "duration_seconds": 248,
+          "source_start_seconds": 4808,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "a0y0gx5i-1E",
+          "title": "FuwaMoco和Kanata前輩的最後連動..Moco醬在最後忍不住哭了【FuwaMoco】【天音彼方】【Hololive 中文】",
+          "channel_name": "小恐龍烤肉屋【Vtuber中文精華】",
+          "published_at": null,
+          "duration_seconds": 59,
+          "source_start_seconds": 4808,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 556,
+      "title_zh_tw": "開場待機與三人自我介紹",
+      "summary_zh_tw": "播放待機動畫後，天音彼方來到 FUWAMOCO 的房間進行線下連動，三人互相自我介紹並分享對偶像歌曲與早安家族的喜愛，接著以「桃色」為主題揭開歌回序幕。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 799,
+      "end_seconds": 1036,
+      "title_zh_tw": "〈♡桃色片想い♡〉曲後感想與選曲",
+      "summary_zh_tw": "聊起早安家族與松浦亞弥的舞台魅力，三人短暫重整後，預告下一首將演唱懷舊動畫名曲〈創聖のアクエリオン〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1280,
+      "end_seconds": 1700,
+      "title_zh_tw": "設備充電線插曲與吃喉糖絕技",
+      "summary_zh_tw": "唱完後遇到器材電量耗盡與充電線規格不同的突發狀況，Mococo 跑去找線時宛如漫才般搞笑；解決後 Mococo 還展現咬碎喉糖的絕技並向彼方前輩撒嬌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1785,
+      "end_seconds": 1944,
+      "title_zh_tw": "哈姆太郎口頭禪與英語版話題",
+      "summary_zh_tw": "回味剛才像短劇一樣熱鬧的〈ハム太郎とっとこうた〉，聊起日版與英文版《哈姆太郎》角色名稱及「へけっ」口頭禪的差異。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2185,
+      "end_seconds": 2386,
+      "title_zh_tw": "捲舌音練習與早安家族話題",
+      "summary_zh_tw": "佩服天音彼方在〈シャボン玉〉展現的帥氣捲舌音，三人現場練習並聊起平時與其他成員哼唱早安家族名曲的趣事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2672,
+      "end_seconds": 2856,
+      "title_zh_tw": "Joypolis 連動回憶與下一首預告",
+      "summary_zh_tw": "聊到〈恋愛レボリューション21〉讓人忍不住微笑，並分享過去在 Joypolis 連動活動時曾與其他成員一起跳〈マツケンサンバII〉的回憶。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 3152,
+      "end_seconds": 3271,
+      "title_zh_tw": "〈マツケンサンバII〉歡樂收尾與偶像話題",
+      "summary_zh_tw": "三人笑稱這首歌意外地難唱又容易出事故，並討論松平健宛如閃耀偶像般的魅力，隨即進入下一首偶像歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 3528,
+      "end_seconds": 3599,
+      "title_zh_tw": "應援喊聲與護喉準備",
+      "summary_zh_tw": "大讚剛才熱血的宅藝應援喊聲，確認喉嚨狀況後準備合唱 hololive IDOL PROJECT 經典曲〈STARDUST SONG〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 3821,
+      "end_seconds": 4376,
+      "title_zh_tw": "握力大對決與握手會體驗",
+      "summary_zh_tw": "FUWAMOCO 拿出特別裝飾的握力計與天音彼方展開握力比拚，Mococo 測出 28.8 kg、Fuwawa 測出 30.0 kg，天音彼方則測出 59.9 kg 刷新個人紀錄，並現場體驗了偶像握手會。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 4666,
+      "end_seconds": 4808,
+      "title_zh_tw": "Mococo 獨唱〈中空の庭〉的感動時刻",
+      "summary_zh_tw": "Fuwawa 與天音彼方大讚 Mococo 充滿感情的獨唱表現，讓現場氣氛既溫馨又感人。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 5069,
+      "end_seconds": 5356,
+      "title_zh_tw": "壓軸謝幕與真情告白",
+      "summary_zh_tw": "唱完壓軸曲〈特者生存ワンダラダー!!〉後，FUWAMOCO 送上專輯並感謝天音彼方一直以來的照顧與陪伴，三人聊起用羅馬字標記歌詞的努力，最後齊聲向彼方前輩告白道別。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "-m5Ei2q9JDk",
+      "title": "Kanata Squeezes Mococo and Fuwawa's Hands IRL After Breaking Her Grip Strength Record【Hololive】",
+      "channel_name": "Vtube Tengoku",
+      "published_at": null,
+      "duration_seconds": 610,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "0mtZwktP6Ng",
+      "title": "KANACOCO is real in 2026",
+      "channel_name": "ああがう_陳阿搞",
+      "published_at": null,
+      "duration_seconds": 85,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "1T8T8gSlbaA",
+      "title": "Mococo Cried During Last Collab With Kanata and Got Teased by Fuwawa 【Hololive】",
+      "channel_name": "HoloSimper Ch.",
+      "published_at": null,
+      "duration_seconds": 149,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "4dE8W48vsCw",
+      "title": "Kanata Sets a New Record and FuwaMoco Make a Courageous Request",
+      "channel_name": "Iduno",
+      "published_at": null,
+      "duration_seconds": 228,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "8nGRDre9JTQ",
+      "title": "Kanata New Grip Strength Record is Stronger than FuwaMoco Combine... (Hololive)",
+      "channel_name": "Whatopia",
+      "published_at": null,
+      "duration_seconds": 92,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "BFtPu8Cyy1Q",
+      "title": "버튜버 최고 악력",
+      "channel_name": "호소이누 Hosoinu",
+      "published_at": null,
+      "duration_seconds": 107,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "MZ8MKC-3Zf8",
+      "title": "Mococo Deserves ALL THE HUGS After Crying in Her Last Collab with Kanata (Hololive)",
+      "channel_name": "Whatopia",
+      "published_at": null,
+      "duration_seconds": 110,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Oq6K28MayjI",
+      "title": "【面白まとめ】無謀にも握力50kgのかなたんに握力勝負を仕掛けるフワモコ+歌枠コントまとめ【ホロライブ切り抜き/天音かなた/フワモコ】",
+      "channel_name": "ホロライブ切り抜きまとめ💫",
+      "published_at": null,
+      "duration_seconds": 668,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "QRRbdhHdcqw",
+      "title": "역대급 버튜버 피지컬 랭킹 TOP4",
+      "channel_name": "하땃쥐 Hatachi",
+      "published_at": null,
+      "duration_seconds": 29,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "SRFaIucnkzU",
+      "title": "ここにきて握力自己ベストを更新してしまったかなたん【FUWAMOCO/天音かなた/ホロライブ切り抜き】#shorts #vtuber #ホロライブ切り抜き",
+      "channel_name": "ホロライブ推し【切り抜き】",
+      "published_at": null,
+      "duration_seconds": 33,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "cVIokm9OpHY",
+      "title": "Kanata gets her best grip strength score while trying it with Fuwamoco【Hololive ENG Sub】",
+      "channel_name": "Bunshin Clips",
+      "published_at": null,
+      "duration_seconds": 172,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "k9RDrQ8G29U",
+      "title": "Mococo apologizes to Kanata about the Garibaldi incident [Hololive/FuwaMoco/Kanata] [EngSub]",
+      "channel_name": "Yabaii Ch.",
+      "published_at": null,
+      "duration_seconds": 106,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "kjXUHhEEuv4",
+      "title": "【手描き】ありったけの握力59.9kg【FUWAMOCO/天音かなた/ホロライブ/切り抜き】【切り抜き漫画】",
+      "channel_name": "もくねぎゅ",
+      "published_at": null,
+      "duration_seconds": 83,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "w4tlylndu08",
+      "title": "フワモコとのオフコラボで握力を測ったら、自己ベストを更新してしまったかなたんw【天音かなた/フワモコ/ホロライブ/切り抜き】",
+      "channel_name": "ホロライブ切りトリch【VTuber切り抜き】",
+      "published_at": null,
+      "duration_seconds": 670,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w2-b003",
+  "source_generated_at": "2026-12-13T20:40:00Z"
+}

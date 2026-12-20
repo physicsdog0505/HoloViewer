@@ -1,0 +1,348 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "SqZYFWrbG04",
+  "channel_id": "UC9LSiN9hXI55svYEBrrK-tw",
+  "channel_name": "Isaki Riona",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【歌枠】２０２５年、初歌枠！！新曲もありますぜ！！！【ホロライブ DEV_IS 響咲リオナ】",
+  "published_at": "2025-01-06T15:11:50Z",
+  "duration_seconds": 5337,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "partial_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "響咲リオナ"
+  ],
+  "stream_summary_zh_tw": "響咲リオナ 2025 年首場個人歌回，演唱 40mP、SCANDAL、SILENT SIREN、Vaundy、阿部真央與 FLOW GLOW 原創曲等共 12 首曲目（含中途清唱復仇段落），最後以全體大合唱《翼をください》溫馨收尾。",
+  "track_count": 12,
+  "playable_track_count": 12,
+  "talk_chapter_count": 2,
+  "clip_count": 8,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_2ee003a8ae",
+      "start_seconds": 219,
+      "end_seconds": 425,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "からくりピエロ",
+      "title_canonical": "からくりピエロ",
+      "original_artist": "40mP",
+      "singers": [
+        "響咲リオナ"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "wTcxUa8T2i0",
+          "title": "【歌詞付き】からくりピエロ(Karakuri Pierrot)・40㍍P(40mp)【響咲リオナ/歌枠(2025/1/6)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 256,
+          "source_start_seconds": 219,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_c7f954c903",
+      "start_seconds": 468,
+      "end_seconds": 645,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "少女S",
+      "title_canonical": "少女S",
+      "original_artist": "SCANDAL",
+      "singers": [
+        "響咲リオナ"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "U1QWc0Z0dWw",
+          "title": "【歌詞付き】少女S(Shojo S)・SCANDAL【響咲リオナ/歌枠(2025/1/6)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 193,
+          "source_start_seconds": 468,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_af8abbaced",
+      "start_seconds": 867,
+      "end_seconds": 1110,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "八月の夜",
+      "title_canonical": "八月の夜",
+      "original_artist": "SILENT SIREN",
+      "singers": [
+        "響咲リオナ"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "QDCwGW-dB3c",
+          "title": "【歌詞付き】八月の夜(Hachigatsu no Yoru)・SILENT SIREN【響咲リオナ/歌枠(2025/1/6)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 261,
+          "source_start_seconds": 867,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_20c3229dc0",
+      "start_seconds": 1552,
+      "end_seconds": 1735,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "不可幸力",
+      "title_canonical": "不可幸力",
+      "original_artist": "Vaundy",
+      "singers": [
+        "響咲リオナ"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "dtZDA6UwmIE",
+          "title": "【歌詞付き】おもかげ(produced by Vaundy)・milet×Aimer×幾田りら【響咲リオナ/歌枠(2025/1/6)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 196,
+          "source_start_seconds": 1552,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_163ce67d15",
+      "start_seconds": 1973,
+      "end_seconds": 2175,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "BE THE MONSTER（待確認）",
+      "title_canonical": "BE THE MONSTER（待確認）",
+      "original_artist": "FLOW GLOW",
+      "singers": [
+        "響咲リオナ"
+      ],
+      "version_note": "FLOW GLOW 相關曲目",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_f3805f1dcb",
+      "start_seconds": 2282,
+      "end_seconds": 2455,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "BQ（待確認）",
+      "title_canonical": "BQ（待確認）",
+      "original_artist": null,
+      "singers": [
+        "響咲リオナ"
+      ],
+      "version_note": "直播中提及與 Mori Calliope 合唱過之曲目",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_ba0e0a58ea",
+      "start_seconds": 2636,
+      "end_seconds": 2875,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "お味見いかが（待確認）",
+      "title_canonical": "お味見いかが（待確認）",
+      "original_artist": null,
+      "singers": [
+        "響咲リオナ"
+      ],
+      "version_note": "僅由逐字稿語音辨識推估",
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_75a9936458",
+      "start_seconds": 3120,
+      "end_seconds": 3340,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "会いたい",
+      "title_canonical": "会いたい",
+      "original_artist": "沢田知可子",
+      "singers": [
+        "響咲リオナ"
+      ],
+      "version_note": "於 3400 秒補唱一段副歌復仇",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_c68da57cec",
+      "start_seconds": 3740,
+      "end_seconds": 4015,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "そばにいて",
+      "title_canonical": "そばにいて",
+      "original_artist": "阿部真央",
+      "singers": [
+        "響咲リオナ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_fff658acec",
+      "start_seconds": 4081,
+      "end_seconds": 4310,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ロンリー",
+      "title_canonical": "ロンリー",
+      "original_artist": "阿部真央",
+      "singers": [
+        "響咲リオナ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_2fc6f43e3d",
+      "start_seconds": 4417,
+      "end_seconds": 4595,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "♡人生♡",
+      "title_canonical": "♡人生♡",
+      "original_artist": "コレサワ",
+      "singers": [
+        "響咲リオナ"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "dA9vAvzg0DY",
+          "title": "【歌詞付き】♡人生♡(Jinsei)・コレサワ(koresawa)【響咲リオナ/歌枠(2025/1/6)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 204,
+          "source_start_seconds": 4417,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_0cca048893",
+      "start_seconds": 4873,
+      "end_seconds": 4995,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "翼をください",
+      "title_canonical": "翼をください",
+      "original_artist": "赤い鳥",
+      "singers": [
+        "響咲リオナ"
+      ],
+      "version_note": "大合唱收尾曲",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 219,
+      "title_zh_tw": "2025 年初歌回開場",
+      "summary_zh_tw": "響咲リオナ向觀眾拜年並展開 2025 年第一場歌回直播。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 4995,
+      "end_seconds": 5336,
+      "title_zh_tw": "謝幕與結尾雜談",
+      "summary_zh_tw": "大合唱結束後感謝觀眾收聽，預告後續行程並結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "30gr3GS53tY",
+      "title": "【歌詞付き】側にいて(Soba ni ite)・阿部真央(Abe Mao)【響咲リオナ/歌枠(2025/1/6)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 325,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "AUiWivFos7E",
+      "title": "【歌詞付き】黒毛和牛上塩タン焼680円(kurogewagyujoushiotanyaki680en)・大塚愛(otsukaai)【響咲リオナ/歌枠(2025/1/6)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 230,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "CWElcaUOHYU",
+      "title": "【歌詞付き】B級(B-List)・ちゃんみな(Chanmina)【響咲リオナ/歌枠(2025/1/6)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 195,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w2-b031",
+  "source_generated_at": "2026-12-14T01:41:00Z"
+}

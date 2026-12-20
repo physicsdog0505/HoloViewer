@@ -1,0 +1,198 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "ig0XalzoMFc",
+  "channel_id": "UC6eWCld0KwmyHFbAqK3V-Rw",
+  "channel_name": "Hakui Koyori",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】JOYSOUNDさん提供のカラオケアプリが登場⁉すごすぎるうううう！！！歌う！！！【博衣こより/ホロライブ】",
+  "published_at": "2023-04-10T12:32:32Z",
+  "duration_seconds": 7927,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Hakui Koyori"
+  ],
+  "stream_summary_zh_tw": "博衣こより搶先試用本日上線的 JOYSOUND 音源 hololive 專用卡拉OK App，演唱 9 首 Vocaloid、經典流行與動畫歌曲，後半段探索曲庫功能並唸讀大量超級留言與分享近況。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_aaa0982e54",
+      "start_seconds": 558,
+      "end_seconds": 720,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "脱法ロック",
+      "title_canonical": "脱法ロック",
+      "original_artist": "Neru",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_058d803088",
+      "start_seconds": 890,
+      "end_seconds": 1140,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "神のまにまに",
+      "title_canonical": "神のまにまに",
+      "original_artist": "れるりり",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_4743f79db4",
+      "start_seconds": 1331,
+      "end_seconds": 1598,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "心做し",
+      "title_canonical": "心做し",
+      "original_artist": "蝶々P",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_1a055527f1",
+      "start_seconds": 1836,
+      "end_seconds": 2100,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "オレンジ",
+      "title_canonical": "オレンジ",
+      "original_artist": "SMAP",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_356633fbed",
+      "start_seconds": 2245,
+      "end_seconds": 2420,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "君をのせて",
+      "title_canonical": "君をのせて",
+      "original_artist": "井上あずみ",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_bee7a578b7",
+      "start_seconds": 2714,
+      "end_seconds": 2800,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "愛のシナリオ",
+      "title_canonical": "愛のシナリオ",
+      "original_artist": "CHiCO with HoneyWorks",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": "partial",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_106453ebf8",
+      "start_seconds": 2912,
+      "end_seconds": 3160,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ロストワンの号哭",
+      "title_canonical": "ロストワンの号哭",
+      "original_artist": "Neru",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_a716d2f5ca",
+      "start_seconds": 3190,
+      "end_seconds": 3390,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "負けないで",
+      "title_canonical": "負けないで",
+      "original_artist": "ZARD",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_a969969e10",
+      "start_seconds": 3582,
+      "end_seconds": 3805,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "シュガーソングとビターステップ",
+      "title_canonical": "シュガーソングとビターステップ",
+      "original_artist": "UNISON SQUARE GARDEN",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 557,
+      "title_zh_tw": "開場問候與卡拉OK App 機制說明",
+      "summary_zh_tw": "說明新推出的 hololive 專用 JOYSOUND 卡拉OK App，介紹伴奏授權背景、導唱旋律與和聲功能。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3806,
+      "end_seconds": 5085,
+      "title_zh_tw": "App 曲庫探索與上回超級留言感謝",
+      "summary_zh_tw": "瀏覽 App 中收錄的懷舊名曲與 Vocaloid 曲目並回饋使用心得，接著唸讀前一場直播的超級留言。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 5086,
+      "end_seconds": 7926,
+      "title_zh_tw": "本場超級留言讀信、近況與官方節目嘉賓預告",
+      "summary_zh_tw": "唸讀本場歌回超級留言，分享在秋葉原廣告看板錄音與去星街家吃咖哩等花絮，並預告官方節目嘉賓 May'n 登場。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b023",
+  "source_generated_at": "2026-12-14T10:15:00Z"
+}

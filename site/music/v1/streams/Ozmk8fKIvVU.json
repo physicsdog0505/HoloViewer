@@ -1,0 +1,140 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "Ozmk8fKIvVU",
+  "channel_id": "UC8eitCE9Z6EwUCs-VUi1blg",
+  "channel_name": "Achichi Mela",
+  "group": "JP / ASOBI",
+  "member_status": "active",
+  "title": "【収益化記念配信リレー】歌いますのじゃ！祝！収益化！【ホロライブ/アソビ★まわり隊！/熱千めら】",
+  "published_at": "2026-10-19T10:33:16Z",
+  "duration_seconds": 1893,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Achichi Mela"
+  ],
+  "stream_summary_zh_tw": "熱千めら於「アソビ★まわり隊！」收益化紀念配信接力中擔任首棒，開場公開全新 OP 動畫並進行摘面具互動，隨後演唱〈め組のひと〉、〈アトラクトライト〉、〈Wishing〉，最後因時間有限獻唱一段副歌版〈Shiny Smily Story〉後交棒給宙科そぴあ。",
+  "track_count": 4,
+  "playable_track_count": 4,
+  "talk_chapter_count": 4,
+  "clip_count": 1,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_258e58247d",
+      "start_seconds": 531,
+      "end_seconds": 728,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ラッツ&スター - め組のひと",
+      "title_canonical": "め組のひと",
+      "original_artist": "ラッツ&スター",
+      "singers": [
+        "Achichi Mela"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_ac003d50ff",
+      "start_seconds": 975,
+      "end_seconds": 1242,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "*Luna - アトラクトライト",
+      "title_canonical": "アトラクトライト",
+      "original_artist": "*Luna",
+      "singers": [
+        "Achichi Mela"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_c0ffa6a9b9",
+      "start_seconds": 1321,
+      "end_seconds": 1628,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "レム (CV：水瀬いのり) - Wishing",
+      "title_canonical": "Wishing",
+      "original_artist": "レム (CV：水瀬いのり)",
+      "singers": [
+        "Achichi Mela"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_f8df3a45a1",
+      "start_seconds": 1736,
+      "end_seconds": 1823,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "hololive IDOL PROJECT - Shiny Smily Story",
+      "title_canonical": "Shiny Smily Story",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Achichi Mela"
+      ],
+      "version_note": "1 chorus",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 110,
+      "end_seconds": 455,
+      "title_zh_tw": "收益化感謝、新 OP 公開與摘面具互動",
+      "summary_zh_tw": "慶祝團體全員通過收益化並介紹接力時程，分享新 OP 動畫後與觀眾互動摘下面具移步歌回房間。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 730,
+      "end_seconds": 965,
+      "title_zh_tw": "首次獻唱感言與 Vocaloid 話題",
+      "summary_zh_tw": "分享首次挑戰〈め組のひと〉的緊張心情，並暢談對 Vocaloid 歌曲的喜愛。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1632,
+      "end_seconds": 1730,
+      "title_zh_tw": "感謝信朗讀與時間控制插曲",
+      "summary_zh_tw": "發現剩餘時間不多後朗讀收益化感謝訊息，決定以一段副歌形式演唱最後一曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1824,
+      "end_seconds": 1848,
+      "title_zh_tw": "結尾道別與交棒給宙科そぴあ",
+      "summary_zh_tw": "感謝觀眾前來慶祝，並請大家接續收看宙科そぴあ的直播。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "ijc2gSKnPEI",
+      "title": "開收益化緊張到聲音在抖的玫拉醬 #shorts #めら組出動中 #熱千めら",
+      "channel_name": "瑪魯萊伊 Marulaiiyoo ch.",
+      "published_at": null,
+      "duration_seconds": 32,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w1-b003",
+  "source_generated_at": "2026-12-13T16:50:00Z"
+}

@@ -1,0 +1,314 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "8_dCqWHHIFk",
+  "channel_id": "UC1CfXB_kRs3C-zaeTG3oGyg",
+  "channel_name": "Akai Haato",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【 歌枠 】オフコラボでかわいい曲歌う～っ！💙❤【#すうはあ / 告知あり!!◎】",
+  "published_at": "2025-07-07T09:09:10Z",
+  "duration_seconds": 3613,
+  "category": "collab_karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Akai Haato",
+    "Mizumiya Su"
+  ],
+  "stream_summary_zh_tw": "本場為赤井はあと與水宮枢（#すうはあ）帶來的線下連動歌回，開場先祝賀水宮枢滿二十歲並排除麥克風雜音後，接連合唱十一首風格橫跨可愛系、微黑暗系、動畫與偶像題材的熱門曲目。兩人互動默契十足，不僅笑談低音反差感、學生時代換座位與「黑化組合」等話題，也在最後一首曲目間隙及收播前正式預告兩人的新翻唱 MV 首播。",
+  "track_count": 11,
+  "playable_track_count": 11,
+  "talk_chapter_count": 12,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_65180747a9",
+      "start_seconds": 302,
+      "end_seconds": 541,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "可愛くてごめん feat. ちゅーたん(早見沙織) / HoneyWorks",
+      "title_canonical": "可愛くてごめん feat. ちゅーたん(早見沙織)",
+      "original_artist": "HoneyWorks",
+      "singers": [
+        "Akai Haato",
+        "Mizumiya Su"
+      ],
+      "version_note": "Take 2 at 05:30",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_98f1806a29",
+      "start_seconds": 577,
+      "end_seconds": 745,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ビビデバ / 星街すいせい",
+      "title_canonical": "ビビデバ",
+      "original_artist": "星街すいせい",
+      "singers": [
+        "Akai Haato",
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_1758bcf664",
+      "start_seconds": 806,
+      "end_seconds": 1033,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "おじゃま虫 / DECO*27 feat.初音ミク",
+      "title_canonical": "おじゃま虫",
+      "original_artist": "DECO*27 feat.初音ミク",
+      "singers": [
+        "Akai Haato",
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_431be08bd6",
+      "start_seconds": 1084,
+      "end_seconds": 1266,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "学園天国 / フィンガー5",
+      "title_canonical": "学園天国",
+      "original_artist": "フィンガー5",
+      "singers": [
+        "Akai Haato",
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_517e682226",
+      "start_seconds": 1348,
+      "end_seconds": 1541,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "モニタリング / DECO*27 feat.初音ミク",
+      "title_canonical": "モニタリング",
+      "original_artist": "DECO*27 feat.初音ミク",
+      "singers": [
+        "Akai Haato",
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_09651d82da",
+      "start_seconds": 1712,
+      "end_seconds": 1894,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "チュルリラ・チュルリラ・ダッダッダ! / 和田たけあき(くらげP) feat. 結月ゆかり",
+      "title_canonical": "チュルリラ・チュルリラ・ダッダッダ!",
+      "original_artist": "和田たけあき(くらげP) feat. 結月ゆかり",
+      "singers": [
+        "Akai Haato",
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_ad03dec962",
+      "start_seconds": 1999,
+      "end_seconds": 2198,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ようこそジャパリパークへ / どうぶつビスケッツ×PPP",
+      "title_canonical": "ようこそジャパリパークへ",
+      "original_artist": "どうぶつビスケッツ×PPP",
+      "singers": [
+        "Akai Haato",
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_b5b0d79a2e",
+      "start_seconds": 2296,
+      "end_seconds": 2522,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "サインはB / B小町(ルビー,有馬かな,MEMちょ)",
+      "title_canonical": "サインはB",
+      "original_artist": "B小町(ルビー,有馬かな,MEMちょ)",
+      "singers": [
+        "Akai Haato",
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_561cfeab3f",
+      "start_seconds": 2581,
+      "end_seconds": 2796,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アイドル / YOASOBI",
+      "title_canonical": "アイドル",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Akai Haato",
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_8031123137",
+      "start_seconds": 2836,
+      "end_seconds": 3012,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "阿修羅ちゃん / Ado",
+      "title_canonical": "阿修羅ちゃん",
+      "original_artist": "Ado",
+      "singers": [
+        "Akai Haato",
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_fe6510e93b",
+      "start_seconds": 3139,
+      "end_seconds": 3376,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夏祭り / Whiteberry",
+      "title_canonical": "夏祭り",
+      "original_artist": "Whiteberry",
+      "singers": [
+        "Akai Haato",
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 302,
+      "title_zh_tw": "開場問候、二十歲生日祝賀與麥克風雜音調整",
+      "summary_zh_tw": "赤井はあと與水宮枢以線下連動形式開場，祝賀水宮枢滿二十歲，隨後發現麥克風出現爆音與雨聲雜訊並進行調整，預告唱完後會有重要告知。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 541,
+      "end_seconds": 577,
+      "title_zh_tw": "音訊恢復與下首帥氣曲目預告",
+      "summary_zh_tw": "確認麥克風雜音問題順利解決後，兩人從可愛曲風切換心情，預告下一首將展現帥氣的一面。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 745,
+      "end_seconds": 806,
+      "title_zh_tw": "低音聲線反差感與選曲閒聊",
+      "summary_zh_tw": "赤井はあと分享自己最近發現水宮枢唱帥氣歌曲的低音時會帶點正太感，兩人互相吐槽後決定下一首改唱可愛曲風。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1033,
+      "end_seconds": 1084,
+      "title_zh_tw": "歌詞吐槽與學生時期曲風切換",
+      "summary_zh_tw": "聊到剛才演唱過程中忍不住笑場的歌詞橋段，隨後決定換換口味，挑戰充滿學生氛圍的經典曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1266,
+      "end_seconds": 1348,
+      "title_zh_tw": "運動會應援歌與學生時代換座位回憶",
+      "summary_zh_tw": "赤井はあと提到這首歌曾是自己學校運動會的應援曲，兩人接著聊起學生時期換座位時期待與好友或陌生同學同組的心情。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 1541,
+      "end_seconds": 1712,
+      "title_zh_tw": "「沉重系」情歌共鳴與生存遊戲妄想",
+      "summary_zh_tw": "兩人一致認同愛就該沉重一點，並順勢聊到學生時期沉迷生存遊戲作品、幻想高中會被捲入死亡遊戲的趣事，以及二十歲後想去酒吧體驗成人氛圍的話題。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 1894,
+      "end_seconds": 1999,
+      "title_zh_tw": "「黑化組合」共鳴與再次調整麥克風接觸",
+      "summary_zh_tw": "笑稱兩人很適合帶點黑暗感的曲風，接著準備回歸可愛路線時再次遇到麥克風接觸不良的雜音，動手調整後順利恢復。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 2198,
+      "end_seconds": 2296,
+      "title_zh_tw": "動物屬性話題與水宮枢「宇宙人」設定",
+      "summary_zh_tw": "從歌詞中的動物聊起水宮枢若化身動物會是什麼，並提到她耳飾上的宇宙人元素與充滿可能性的設定，隨後準備進入偶像曲環節。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 2522,
+      "end_seconds": 2581,
+      "title_zh_tw": "組合口號「すうはあ」與下首〈アイドル〉接力",
+      "summary_zh_tw": "唱完後跟著節奏喊起組合口號「すうはあ」並笑稱像在深呼吸，確認時間還充裕後決定緊接著挑戰〈アイドル〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 2796,
+      "end_seconds": 2836,
+      "title_zh_tw": "低音表現互誇與預定最終曲準備",
+      "summary_zh_tw": "水宮枢大讚前輩的低音穩定度，兩人隨後準備挑戰預定歌單的最後一首高難度曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 3012,
+      "end_seconds": 3139,
+      "title_zh_tw": "安可加碼選曲討論",
+      "summary_zh_tw": "唱完後發現還有時間再加唱一首，兩人討論起想唱充滿元氣與夏日氣息的曲目，最終敲定以〈夏祭り〉作為壓軸。",
+      "clips": []
+    },
+    {
+      "chapter_index": 12,
+      "start_seconds": 3376,
+      "end_seconds": 3612,
+      "title_zh_tw": "新翻唱 MV 正式告知、感想與收播道別",
+      "summary_zh_tw": "正式宣傳將於日本時間 18:00 首播的兩人翻唱 MV，分享對插畫、影片與彼此聲線契合度的喜愛，最後感謝觀眾收聽並引導大家前往首播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w2-b017",
+  "source_generated_at": "2026-12-14T01:35:00Z"
+}

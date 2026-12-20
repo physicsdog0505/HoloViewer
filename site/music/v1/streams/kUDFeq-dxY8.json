@@ -1,0 +1,239 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "kUDFeq-dxY8",
+  "channel_id": "UCQ0UDLQCjY0rmuxCDE38FGg",
+  "channel_name": "Natsuiro Matsuri",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】かわいく歌うよ！ / Let's Singing!【ホロライブ/夏色まつり】",
+  "published_at": "2021-03-20T16:48:57Z",
+  "duration_seconds": 3781,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Natsuiro Matsuri"
+  ],
+  "stream_summary_zh_tw": "夏色まつり以「可愛地唱歌」為主題舉辦的歌回，從《ハレ晴レユカイ》開場，接連演唱《シンクロニシティ》、《うっせぇわ》、《ダダダダ天使》、《風吹けば恋》、《心拍数♯0822》與《YELL》等 7 首歌曲，展現多元曲風。",
+  "track_count": 7,
+  "playable_track_count": 7,
+  "talk_chapter_count": 2,
+  "clip_count": 6,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_1a8b0c051b",
+      "start_seconds": 301,
+      "end_seconds": 501,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ハレ晴レユカイ",
+      "title_canonical": "ハレ晴レユカイ",
+      "original_artist": "平野綾・茅原実里・後藤邑子",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_f27ced7e3c",
+      "start_seconds": 679,
+      "end_seconds": 922,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "シンクロニシティ",
+      "title_canonical": "シンクロニシティ",
+      "original_artist": "乃木坂46",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_b4ca1417a3",
+      "start_seconds": 1075,
+      "end_seconds": 1315,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "うっせぇわ",
+      "title_canonical": "うっせぇわ",
+      "original_artist": "Ado",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "xpUSpcMZWas",
+          "title": "【夏色まつり】まつりちゃんのゆっくりになった『うっせえわ』w【歌ってみた】",
+          "channel_name": "ビーバー【Vtuber切り抜き】",
+          "published_at": null,
+          "duration_seconds": 214,
+          "source_start_seconds": 1075,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_6fec76bca4",
+      "start_seconds": 1468,
+      "end_seconds": 1684,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ダダダダ天使",
+      "title_canonical": "ダダダダ天使",
+      "original_artist": "ナナヲアカリ",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_0f40fd81e0",
+      "start_seconds": 1978,
+      "end_seconds": 2193,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "風吹けば恋",
+      "title_canonical": "風吹けば恋",
+      "original_artist": "チャットモンチー",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_4076b087d3",
+      "start_seconds": 2481,
+      "end_seconds": 2786,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "心拍数♯0822",
+      "title_canonical": "心拍数♯0822",
+      "original_artist": "蝶々P feat. 初音ミク",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "H8lVv9sKn9Y",
+          "title": "【夏色まつり】心跳數#0822​/心拍数#0822​【歌枠/中日字幕】",
+          "channel_name": "Claudia Li [Holo翻譯站]",
+          "published_at": null,
+          "duration_seconds": 309,
+          "source_start_seconds": 2481,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_28245f725a",
+      "start_seconds": 3073,
+      "end_seconds": 3442,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "YELL",
+      "title_canonical": "YELL",
+      "original_artist": "いきものがかり",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 301,
+      "title_zh_tw": "開場問候與歌回暖身",
+      "summary_zh_tw": "夏色まつり向觀眾打招呼並調整音響，預告本次將挑戰可愛風格曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3442,
+      "end_seconds": 3781,
+      "title_zh_tw": "結尾感想與道別",
+      "summary_zh_tw": "回顧本次演唱表現並感謝觀眾支持，愉快地結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "0vk9lYLps7k",
+      "title": "【ホロライブ切り抜き】夏色まつり名言集Vol.8【10分でわかる夏色まつり】",
+      "channel_name": "コアラの街【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 566,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "D6AXfivnbqM",
+      "title": "【夏色祭】Happy Dog【Vtuber精華廢片】",
+      "channel_name": "祭絲com_夏色祭中譯",
+      "published_at": null,
+      "duration_seconds": 42,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Ke1c0Gn2axM",
+      "title": "【夏色まつり】嬉しくて踊り始めるまつり【ホロライブ切り抜き】",
+      "channel_name": "切り抜きちゃんねる",
+      "published_at": null,
+      "duration_seconds": 116,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "wfsdUCS8S3k",
+      "title": "【3/20】ホロライブの昨日の見所まとめてみました【大空スバル・さくらみこ・癒月ちょこ・白上フブキ・夏色まつり・兎田ぺこら・宝鐘マリン・ロボ子・天音かなた/ホロライブ切り抜き】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 757,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b086",
+  "source_generated_at": "2026-12-14T10:35:00Z"
+}

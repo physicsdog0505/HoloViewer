@@ -1,0 +1,379 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "liWZ2q-mgSU",
+  "channel_id": "UCqm3BQLlJfvkTsX_hvm0UmA",
+  "channel_name": "Tsunomaki Watame",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】第５５回！わためぇ Night Fever!!【角巻わため/ホロライブ４期生】",
+  "published_at": "2021-05-23T19:57:39Z",
+  "duration_seconds": 23197,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Tsunomaki Watame"
+  ],
+  "stream_summary_zh_tw": "角卷綿芽第 55 回「わためぇ Night Fever!!」歌回直播，演唱 11 首包含《怪物》、《炎》、《白日》與《恋》在內的流行與動畫歌曲，並於後半段進行長時間的超級留言讀感謝。",
+  "track_count": 11,
+  "playable_track_count": 0,
+  "talk_chapter_count": 2,
+  "clip_count": 12,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_7e0b416681",
+      "start_seconds": 723,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "BONNIE PINK - A Perfect Sky",
+      "title_canonical": "A Perfect Sky",
+      "original_artist": "BONNIE PINK",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_474084fb1a",
+      "start_seconds": 1206,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "玉置成実 - Believe",
+      "title_canonical": "Believe",
+      "original_artist": "玉置成実",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_7947ed93e2",
+      "start_seconds": 1589,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "YOASOBI - 怪物",
+      "title_canonical": "怪物",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_01de4237c4",
+      "start_seconds": 2004,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "T.M.Revolution - INVOKE -インヴォーク-",
+      "title_canonical": "INVOKE -インヴォーク-",
+      "original_artist": "T.M.Revolution",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_f978a508a1",
+      "start_seconds": 2359,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "LiSA - 炎",
+      "title_canonical": "炎",
+      "original_artist": "LiSA",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_97193d2abd",
+      "start_seconds": 2837,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "欅坂46 - 黒い羊",
+      "title_canonical": "黒い羊",
+      "original_artist": "欅坂46",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_aed98194d8",
+      "start_seconds": 3475,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "King Gnu - 白日",
+      "title_canonical": "白日",
+      "original_artist": "King Gnu",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_d1886bcc4c",
+      "start_seconds": 3976,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "ポルノグラフィティ - メリッサ",
+      "title_canonical": "メリッサ",
+      "original_artist": "ポルノグラフィティ",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_285e8438b1",
+      "start_seconds": 4424,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "Official髭男dism - 宿命",
+      "title_canonical": "宿命",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_42b7e0a3a6",
+      "start_seconds": 5205,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "星野源 - 恋",
+      "title_canonical": "恋",
+      "original_artist": "星野源",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "アンコール",
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_482906fd31",
+      "start_seconds": 5544,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "ORANGE RANGE - お願い！セニョリータ",
+      "title_canonical": "お願い！セニョリータ",
+      "original_artist": "ORANGE RANGE",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "アンコール",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 172,
+      "title_zh_tw": "開場問候",
+      "summary_zh_tw": "直播開場並預告第 55 回歌回活動。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 6634,
+      "end_seconds": 23196,
+      "title_zh_tw": "超級留言讀感謝",
+      "summary_zh_tw": "演唱段落結束後進入長篇超級留言讀感謝與觀眾互動。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "-FEzYC7MEdY",
+      "title": "【いっき見】忘れろビームまとめ【角巻わため/ホロライブ切り抜き】",
+      "channel_name": "わための研究室",
+      "published_at": null,
+      "duration_seconds": 1123,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "05BJdTmi5Xw",
+      "title": "綿芽常常掛在嘴邊的那句帶大家去武道館原來是..【hololive中文】【Vtuber精華】【角巻わため】【角卷綿芽】",
+      "channel_name": "角卷Hippo",
+      "published_at": null,
+      "duration_seconds": 128,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "3pBfcg_S_kI",
+      "title": "いつの間にか悪いことになっている角巻わため【ホロライブ】",
+      "channel_name": "Vtuberで目と耳が幸せ【わため切り抜き】",
+      "published_at": null,
+      "duration_seconds": 154,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "GpWlgYd4aR4",
+      "title": "【hololive】四處跑的WTM【Hololive丨角卷綿芽】",
+      "channel_name": "鯊鯊飼料之譯襲",
+      "published_at": null,
+      "duration_seconds": 36,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "H4sGHh5_smo",
+      "title": "【Vtuber中文】綿芽不知道【角巻わため】",
+      "channel_name": "西瓜Suika",
+      "published_at": null,
+      "duration_seconds": 27,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "OmlDJrD6Y4s",
+      "title": "피카츄 성대모사해주세요! 양이모 [츠노마키 와타메] [홀로라이브] [Hololive] Pikachu Watame",
+      "channel_name": "지크 Zicc🐢",
+      "published_at": null,
+      "duration_seconds": 82,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Rp6Obm-xNpQ",
+      "title": "【Coco Reviewed my Meme】You're dying in the arms of a Holomem (Coco and Calliope)【Eng/Sub】",
+      "channel_name": "Oboretai Writing ch.",
+      "published_at": null,
+      "duration_seconds": 950,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "kFtCOHZx_Mw",
+      "title": "わため打算開一間羊肉專賣店!?食材竟是我自己【hololive/角巻わため】",
+      "channel_name": "貼貼",
+      "published_at": null,
+      "duration_seconds": 107,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "l6_FN4IP9dA",
+      "title": "原來綿芽要我們跟她去武道館的原因是這樣...【角巻わため】【角卷綿芽】【Vtuber中文翻譯】",
+      "channel_name": "タク-ふーみ專門店",
+      "published_at": null,
+      "duration_seconds": 52,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "s6XW3VGq5v0",
+      "title": "被忘記光線照了後 居然變回出廠設定的清楚羊?!【角巻わため】【角卷綿芽】【Vtuber中文翻譯】",
+      "channel_name": "タク-ふーみ專門店",
+      "published_at": null,
+      "duration_seconds": 145,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "vFy_35Z4SU8",
+      "title": "【常闇トワ/角巻わため】Towa大人超愛這句!!全部都是綿芽的錯合輯",
+      "channel_name": "いのり",
+      "published_at": null,
+      "duration_seconds": 407,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ySvU2dcKJgU",
+      "title": "【ホロライブ切り抜き/角巻わため】わためぇ深夜のある行動にわためいとが慟哭する!?",
+      "channel_name": "ホロライブ面白シーン切り抜きチャンネル【ホロクリップ】",
+      "published_at": null,
+      "duration_seconds": 211,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b081",
+  "source_generated_at": "2026-12-14T10:15:00Z"
+}

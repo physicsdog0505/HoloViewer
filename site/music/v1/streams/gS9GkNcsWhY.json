@@ -1,0 +1,169 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "gS9GkNcsWhY",
+  "channel_id": "UC1uv2Oq6kNxgATlCiez59hw",
+  "channel_name": "Tokoyami Towa",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠 / Singing Stream】ボカロ曲縛り！重大告知あり！！【常闇トワ/ホロライブ】",
+  "published_at": "2023-01-31T11:02:44Z",
+  "duration_seconds": 3398,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Tokoyami Towa"
+  ],
+  "stream_summary_zh_tw": "本場為常闇永遠的 Vocaloid 歌曲限定歌回，共演唱 6 首經典與高難度 V 家曲目。後段帶來重大告知，宣布原創曲《ライメイ》動畫 MV 將於當晚首播並於隔日零時數位發行，同時分享製作陣容與近期演唱會資訊。",
+  "track_count": 6,
+  "playable_track_count": 6,
+  "talk_chapter_count": 2,
+  "clip_count": 2,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_73218bc4f3",
+      "start_seconds": 448,
+      "end_seconds": 693,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "少女レイ/みきとP feat.初音ミク",
+      "title_canonical": "少女レイ",
+      "original_artist": "みきとP feat. 初音ミク",
+      "singers": [
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_f97698bb74",
+      "start_seconds": 945,
+      "end_seconds": 1196,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "デリヘル呼んだら君が来た/ナナホシ管弦楽団 feat.初音ミク, IA",
+      "title_canonical": "デリヘル呼んだら君が来た",
+      "original_artist": "ナナホシ管弦楽団 feat. 初音ミク, IA",
+      "singers": [
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_a85e274b92",
+      "start_seconds": 1316,
+      "end_seconds": 1485,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ベノム/かいりきベア feat.V flower",
+      "title_canonical": "ベノム",
+      "original_artist": "かいりきベア feat. flower",
+      "singers": [
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_f5f4dbb43f",
+      "start_seconds": 1650,
+      "end_seconds": 1765,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "キャットラビング/香椎モイミ feat.可不",
+      "title_canonical": "キャットラビング",
+      "original_artist": "香椎モイミ feat. 可不",
+      "singers": [
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_66129ace80",
+      "start_seconds": 1985,
+      "end_seconds": 2236,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アイロニ/すこっぷ feat.初音ミク",
+      "title_canonical": "アイロニ",
+      "original_artist": "すこっぷ feat. 初音ミク",
+      "singers": [
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_19e8f09827",
+      "start_seconds": 2399,
+      "end_seconds": 2602,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "太陽系デスコ/ナユタン星人 feat.初音ミク",
+      "title_canonical": "太陽系デスコ",
+      "original_artist": "ナユタン星人 feat. 初音ミク",
+      "singers": [
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 251,
+      "end_seconds": 447,
+      "title_zh_tw": "開場問候與 Vocaloid 限定歌回說明",
+      "summary_zh_tw": "向觀眾打招呼，提到距離 120 萬訂閱只差一點點，並說明今天將挑戰演唱 Vocaloid 曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 2603,
+      "end_seconds": 3397,
+      "title_zh_tw": "重大告知：原創曲《ライメイ》MV 與數位發行",
+      "summary_zh_tw": "宣布 20:00 將公開原創曲《ライメイ》動畫 MV 並於隔日零時數位發行，展示封面設計與介紹製作陣容後結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "EomqOQLb4ZU",
+      "title": "【1/31】ホロライブの昨日の見所まとめてみました【天音かなた・常闇トワ・桃鈴ねね・鷹嶺ルイ・ロボ子・戌神ころね・風真いろは・博衣こより・兎田ぺこら・百鬼あやめ・角巻わため/ホロライブ切り抜き】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 1317,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "v5RMFCIaTiY",
+      "title": "賣萌的貓咪Towa??!唱到不會的地方直接學貓叫的TOWA大人ww【常闇トワ】【hololive】【vtuber中文字幕】",
+      "channel_name": "DD烤烤薑餅人【烤肉man】",
+      "published_at": null,
+      "duration_seconds": 79,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b028",
+  "source_generated_at": "2026-12-14T11:00:00Z"
+}

@@ -1,0 +1,673 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "1HWLCBUUsQI",
+  "channel_id": "UCZlDXzGoo7d44bwdNObFacg",
+  "channel_name": "Amane Kanata",
+  "group": "JP",
+  "member_status": "graduated",
+  "title": "【げつよる歌枠最終回】70万人耐久💓/Let's Go 700k singing!【天音かなた/ホロライブ】",
+  "published_at": "2021-02-22T15:25:14Z",
+  "duration_seconds": 5665,
+  "category": "endurance_karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Amane Kanata"
+  ],
+  "stream_summary_zh_tw": "天音かなた於 2021 年 2 月 22 日舉行的定期節目「げつよる歌枠」最終回暨 YouTube 70 萬訂閱耐久歌回。開場說明為了兼顧歌唱品質與喉嚨健康，與發聲老師及醫師討論後決定暫告段落，並由發聲老師全程關注本次耐久演出。全場在約 94 分鐘內熱唱 14 首橫跨動畫金曲、J-POP、演歌、Vocaloid、早安家族與 hololive 成員原創曲的多元曲目，中段更回應聊天室來訪的 Takanashi Kiara 獻唱早安家族代表作『泡沫サタデーナイト！』。在演唱完宝鐘マリン的『Ahoy!! 我ら宝鐘海賊団☆』後順利突破 70 萬訂閱大關，最後以曾因落淚未能唱完的『初音ミクの消失』成功雪恥作為壓軸謝幕。",
+  "track_count": 14,
+  "playable_track_count": 14,
+  "talk_chapter_count": 10,
+  "clip_count": 25,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_aaa2cb58a6",
+      "start_seconds": 236,
+      "end_seconds": 486,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "空色デイズ/中川 翔子",
+      "title_canonical": "空色デイズ",
+      "original_artist": "中川翔子",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "s28Jh05l2gE",
+          "title": "【天音かなた】空色デイズ/中川翔子【歌枠切り抜き】歌回剪輯【天音彼方】中日字幕",
+          "channel_name": "天宮まや音楽盒",
+          "published_at": null,
+          "duration_seconds": 251,
+          "source_start_seconds": 236,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_03b286c580",
+      "start_seconds": 547,
+      "end_seconds": 786,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "めざせポケモンマスター / 松本梨香",
+      "title_canonical": "めざせポケモンマスター",
+      "original_artist": "松本梨香",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "ExkEHjkRM-o",
+          "title": "【天音かなた】めざせポケモンマスター/松本梨香【歌枠切り抜き】歌回剪輯【天音彼方】中日字幕",
+          "channel_name": "天宮まや音楽盒",
+          "published_at": null,
+          "duration_seconds": 239,
+          "source_start_seconds": 547,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_a969969e10",
+      "start_seconds": 838,
+      "end_seconds": 1088,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シュガーソングとビターステップ / UNISON SQUARE GARDEN",
+      "title_canonical": "シュガーソングとビターステップ",
+      "original_artist": "UNISON SQUARE GARDEN",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "-Ac1SCDKYaA",
+          "title": "【天音かなた】シュガーソングとビターステップ/UNISON SQUARE GARDEN(Sugar Song and Bitter Step)【歌枠切り抜き】歌回剪輯【天音彼方】中日字幕",
+          "channel_name": "天宮まや音楽盒",
+          "published_at": null,
+          "duration_seconds": 251,
+          "source_start_seconds": 838,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_bef89f8baf",
+      "start_seconds": 1239,
+      "end_seconds": 1558,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Pretender / Official髭男dism",
+      "title_canonical": "Pretender",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": "前奏一度重播後正式開唱",
+      "clips": [
+        {
+          "clip_video_id": "Lrypyyn_580",
+          "title": "【天音かなた】Pretender/Official髭男dism【歌枠切り抜き】歌回剪輯【天音彼方】中日字幕",
+          "channel_name": "天宮まや音楽盒",
+          "published_at": null,
+          "duration_seconds": 319,
+          "source_start_seconds": 1239,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_aed98194d8",
+      "start_seconds": 1620,
+      "end_seconds": 1897,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "白日 / King Gnu",
+      "title_canonical": "白日",
+      "original_artist": "King Gnu",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "5RIJJQJYvSg",
+          "title": "【天音かなた】白日/King Gnu【歌枠切り抜き】歌回剪輯【天音彼方】中日字幕",
+          "channel_name": "天宮まや音楽盒",
+          "published_at": null,
+          "duration_seconds": 278,
+          "source_start_seconds": 1620,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_7df22f236a",
+      "start_seconds": 2049,
+      "end_seconds": 2297,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ぺこらんだむぶれいん！ / 兎田ぺこら",
+      "title_canonical": "ぺこらんだむぶれいん！",
+      "original_artist": "兎田ぺこら",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "4uspKOqs73I",
+          "title": "【オケありver.】天音かなたが歌う「ぺこらんだむぶれいん!」",
+          "channel_name": "きりぬきまる",
+          "published_at": null,
+          "duration_seconds": 333,
+          "source_start_seconds": 2049,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "NaAnKGgFG7o",
+          "title": "【合唱】ホロメン5人による『ぺこらんだむぶれいん!』【ホロライブ 切り抜き】",
+          "channel_name": "あーもんど ホロライブ切り抜き",
+          "published_at": null,
+          "duration_seconds": 267,
+          "source_start_seconds": 2049,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "eHxRlh3yBFs",
+          "title": "【天音かなた】ぺこらんだむぶれいん!/兎田ぺこら【歌枠切り抜き】歌回剪輯【天音彼方】中日字幕",
+          "channel_name": "天宮まや音楽盒",
+          "published_at": null,
+          "duration_seconds": 249,
+          "source_start_seconds": 2049,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_b4ca1417a3",
+      "start_seconds": 2403,
+      "end_seconds": 2610,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "うっせぇわ / Ado",
+      "title_canonical": "うっせぇわ",
+      "original_artist": "Ado",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "sXK78aYNdzY",
+          "title": "【天音かなた】うっせぇわ/Ado【歌枠切り抜き】歌回剪輯【天音彼方】中日字幕",
+          "channel_name": "天宮まや音楽盒",
+          "published_at": null,
+          "duration_seconds": 210,
+          "source_start_seconds": 2403,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_ca7bdbbcdd",
+      "start_seconds": 2703,
+      "end_seconds": 2987,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "天城越え / 石川さゆり",
+      "title_canonical": "天城越え",
+      "original_artist": "石川さゆり",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "g8mRYpsftcU",
+          "title": "【天音かなた】天城越え/石川さゆり【歌枠切り抜き】歌回剪輯【天音彼方】中日字幕(2021/02/22)",
+          "channel_name": "天宮まや音楽盒",
+          "published_at": null,
+          "duration_seconds": 284,
+          "source_start_seconds": 2703,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_7c3411ad96",
+      "start_seconds": 3041,
+      "end_seconds": 3267,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "乙女解剖 / DECO*27",
+      "title_canonical": "乙女解剖",
+      "original_artist": "DECO*27 feat. 初音ミク",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "Y7_NnhnbgQ8",
+          "title": "[Vtuber歌回剪輯]乙女解剖_天音かなた[中日字慕]",
+          "channel_name": "上吐下瀉翻譯組【救回來了】",
+          "published_at": null,
+          "duration_seconds": 229,
+          "source_start_seconds": 3041,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "mggcHWbxtOk",
+          "title": "【天音かなた】乙女解剖/DECO*27【歌枠切り抜き】歌回剪輯【天音彼方】中日字幕",
+          "channel_name": "天宮まや音楽盒",
+          "published_at": null,
+          "duration_seconds": 228,
+          "source_start_seconds": 3041,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_89655055d1",
+      "start_seconds": 3400,
+      "end_seconds": 3682,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "創聖のアクエリオン / AKINO",
+      "title_canonical": "創聖のアクエリオン",
+      "original_artist": "AKINO",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "pl-8BlapnOU",
+          "title": "創聖のアクエリオン創聖的大天使OP/AKINO【歌枠切り抜き】歌回剪輯【天音彼方】中日字幕(2021/02/22)",
+          "channel_name": "天宮まや音楽盒",
+          "published_at": null,
+          "duration_seconds": 282,
+          "source_start_seconds": 3400,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_891a02db0c",
+      "start_seconds": 3782,
+      "end_seconds": 4010,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "泡沫サタデーナイト！ / モーニング娘。'16",
+      "title_canonical": "泡沫サタデーナイト！",
+      "original_artist": "モーニング娘。'16",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "bzGD6cZgDTY",
+          "title": "【天音かなた】泡沫サタデーナイト!/モーニング娘。'16【歌枠切り抜き】歌回剪輯【天音彼方】中日字幕",
+          "channel_name": "天宮まや音楽盒",
+          "published_at": null,
+          "duration_seconds": 230,
+          "source_start_seconds": 3782,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_cfafc2ad9d",
+      "start_seconds": 4184,
+      "end_seconds": 4507,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "魂のルフラン / 高橋 洋子",
+      "title_canonical": "魂のルフラン",
+      "original_artist": "高橋洋子",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "u40HJ3WyehE",
+          "title": "【天音かなた】魂のルフラン/高橋洋子(新世紀福音戰士劇場版主題歌)【歌枠切り抜き】歌回剪輯【天音彼方】中日字幕(2021/02/23)",
+          "channel_name": "天宮まや音楽盒",
+          "published_at": null,
+          "duration_seconds": 324,
+          "source_start_seconds": 4184,
+          "attach_type": "track",
+          "track_index": 12,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_e290d796dd",
+      "start_seconds": 4763,
+      "end_seconds": 5065,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Ahoy!! 我ら宝鐘海賊団☆ / 宝鐘マリン",
+      "title_canonical": "Ahoy!! 我ら宝鐘海賊団☆",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "DcriEZpZSNg",
+          "title": "【2/22】ホロライブの昨日の見所まとめてみました【大神ミオ・雪花ラミィ・白上フブキ・戌神ころね・さくらみこ・猫又おかゆ・天音かなた・常闇トワ・宝鐘マリン・角巻わため・紫咲シオン/ホロライブ切り抜き】",
+          "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+          "published_at": null,
+          "duration_seconds": 739,
+          "source_start_seconds": 4763,
+          "attach_type": "track",
+          "track_index": 13,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "qavwsE7u0ag",
+          "title": "【天音かなた】Ahoy!! 我ら宝鐘海賊団☆/宝鐘マリン【歌枠切り抜き】歌回剪輯【天音彼方】中日字幕",
+          "channel_name": "天宮まや音楽盒",
+          "published_at": null,
+          "duration_seconds": 303,
+          "source_start_seconds": 4763,
+          "attach_type": "track",
+          "track_index": 13,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_4b5fa7bbec",
+      "start_seconds": 5319,
+      "end_seconds": 5595,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "初音ミクの消失 / cosMo@暴走P feat. 初音ミク",
+      "title_canonical": "初音ミクの消失",
+      "original_artist": "cosMo@暴走P feat. 初音ミク",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": "突破70萬訂閱後的壓軸復仇曲",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 83,
+      "end_seconds": 235,
+      "title_zh_tw": "開場致歉、週一夜歌回最終回說明與 70 萬訂閱耐久宣告",
+      "summary_zh_tw": "天音かなた先向不小心誤入前輩猫又おかゆ直播間一事致歉，接著說明因重視歌唱品質並與發聲老師及醫師商議，決定讓每週一固定開播的「げつよる歌枠」迎來最終回，同時在發聲老師關注與完善準備下挑戰 70 萬訂閱耐久歌回。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1090,
+      "end_seconds": 1238,
+      "title_zh_tw": "確認訂閱數、補喊開場問候語與新練曲預告",
+      "summary_zh_tw": "更新畫面上即時訂閱人數（從開播前的 692,617 人開始爬升），笑著發現自己忘了喊招牌問候語「こんかなた」與握力 50 公斤自我介紹，現場補喊完畢後預告將挑戰近期剛練好的『Pretender』。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1899,
+      "end_seconds": 2048,
+      "title_zh_tw": "訂閱數急增與過往掉粉陰影閒聊",
+      "summary_zh_tw": "發現訂閱數一口氣升至 695,627 人，但回想起先前耐久曾因系統異常瞬間蒸發兩千人的心理陰影而保持戒心，隨後調整伴奏音量準備演唱兎田ぺこら的原創曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2613,
+      "end_seconds": 2702,
+      "title_zh_tw": "防音室高溫雜談與演歌選曲鋪陳",
+      "summary_zh_tw": "熱唱『うっせぇわ』後直呼防音室溫度飆到 29.6 度宛如盛夏，確認訂閱已達 697,003 人，並笑問觀眾在最終回能否私心唱一首演歌『天城越え』。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 3270,
+      "end_seconds": 3399,
+      "title_zh_tw": "補水休息與聊天室 Takanashi Kiara 互動",
+      "summary_zh_tw": "唱完高音吃重的『乙女解剖』後補水喘息，注意到聊天室裡出現 Takanashi Kiara 詢問早安家族選曲，當場開心約定在『創聖のアクエリオン』之後獻唱早安家族名曲並找機會深聊。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 3684,
+      "end_seconds": 3781,
+      "title_zh_tw": "海外粉絲英語致謝與早安家族愛曲介紹",
+      "summary_zh_tw": "現學現賣以英語向海外觀眾表白，隨後為回應 Kiara 與分享近年最愛的早安家族歌曲，隆重介紹モーニング娘。'16 的『泡沫サタデーナイト！』。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 4011,
+      "end_seconds": 4183,
+      "title_zh_tw": "推薦早安家族神曲、與 Kiara 錄音室偶遇花絮及翻唱預告",
+      "summary_zh_tw": "大力向觀眾推坑『泡沫サタデーナイト！』並回顧先前在事務所錄音時與 Kiara 短暫偶遇聊早安家族的趣事；見到訂閱邁向 698,166 人，預告繼『KING』後已備妥多首 70 萬與 80 萬紀念翻唱新作。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 4510,
+      "end_seconds": 4762,
+      "title_zh_tw": "衝刺 70 萬感言、今後規劃與宝鐘マリン愛粉趣談",
+      "summary_zh_tw": "看著訂閱逼近 699,316 人感謝觀眾支持，暢談今後想持續推出翻唱與各種直播企劃；準備翻唱『Ahoy!! 我ら宝鐘海賊団☆』前，特別替正在開播的宝鐘マリン向一味傳話，分享船長平時私下天天都在誇讚粉絲的溫馨互動。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 5068,
+      "end_seconds": 5318,
+      "title_zh_tw": "突破 70 萬訂閱慶祝、最終回感性致謝與壓軸曲宣告",
+      "summary_zh_tw": "正式突破 70 萬訂閱（700,547 人），感性感謝大家每週一晚間陪伴「げつよる歌枠」，表示希望自己作為偶像能用歌聲帶給大家力量；最後宣告壓軸演唱曾因歌詞觸動落淚未能唱完的『初音ミクの消失』完成復仇。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 5596,
+      "end_seconds": 5610,
+      "title_zh_tw": "70 萬訂閱達成感謝與謝幕告別",
+      "summary_zh_tw": "完整唱完壓軸曲後再度高聲感謝大家合力達成 70 萬訂閱，宣告會繼續努力向前邁進並喊出「おつかなた」告別。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "3dkyq0pOryY",
+      "title": "Kanata holding back her tears while singing 初音ミクの消失 (The Disappearance Of Hatsune Miku) [ENG sub CC]",
+      "channel_name": "Hololive are Idols [TL]",
+      "published_at": null,
+      "duration_seconds": 347,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "7ZRQFZBDi84",
+      "title": "彼方揭露船長最喜歡的是...我們?【Hololive中文】",
+      "channel_name": "山寨猫 Copy Cat",
+      "published_at": null,
+      "duration_seconds": 112,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "QenGUX4HUDc",
+      "title": "【天音かなた】【Vtuber】天使的Ahoy",
+      "channel_name": "rrrRRrr",
+      "published_at": null,
+      "duration_seconds": 321,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "WNJohEb6kNY",
+      "title": "【天音メドレーげつよる歌枠最終回】70万人耐久(星期一晚上歌回合集)【作業用BGM】歌回剪輯【天音彼方】(2021/02/22)",
+      "channel_name": "天宮まや音楽盒",
+      "published_at": null,
+      "duration_seconds": 3794,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "lLx-RMWgaPc",
+      "title": "【天音かなた】白日【Vtuber歌枠/中日字幕】",
+      "channel_name": "島灰",
+      "published_at": null,
+      "duration_seconds": 281,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ogQEaSSCagQ",
+      "title": "【天音かなた】初音ミクの消失/cosMo@暴走P feat初音ミク【歌枠切り抜き】歌回剪輯【天音彼方】中日字幕",
+      "channel_name": "天宮まや音楽盒",
+      "published_at": null,
+      "duration_seconds": 277,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "qFoZzFlBbbk",
+      "title": "Kanata reveals that Marine always talk about her love for fans behind the scenes【Hololive/Eng sub】",
+      "channel_name": "Sushi Clips",
+      "published_at": null,
+      "duration_seconds": 97,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "xLUvkopraok",
+      "title": "【天音かなた】天音かなた的消失(初音ミクの消失 天音かなたver.)-中日字幕【ホロライブ切り抜き/中文翻譯/歌回】",
+      "channel_name": "um0 Holo翻譯剪輯．ホロライブ切り抜き",
+      "published_at": null,
+      "duration_seconds": 306,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "pilot-stress-20",
+  "source_generated_at": "2026-12-13T14:44:00Z"
+}

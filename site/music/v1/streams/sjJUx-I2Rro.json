@@ -1,0 +1,373 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "sjJUx-I2Rro",
+  "channel_id": "UCWQtYtq9EOB4-I5P-3fh8lA",
+  "channel_name": "Otonose Kanade",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【 歌枠 / 縦型 】収録帰りのゆるゆる衝動的歌枠～【音乃瀬奏】#hololiveDEV_IS #ReGLOSS",
+  "published_at": "2025-01-16T14:14:42Z",
+  "duration_seconds": 4096,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Otonose Kanade"
+  ],
+  "stream_summary_zh_tw": "本場為音乃瀬奏（Otonose Kanade）在結束歌曲錄音返家後，因一時興起而開啟的直式深夜衝動歌回，共演唱 11 首曲目。原本打算以舒緩、Chill 的氛圍輕鬆開唱，途中卻因即興挑戰 Reol 的〈ちるちる〉與〈煩悩遊戯〉越唱越嗨，隨後又收斂情緒回到〈Subtitle〉、〈風を食む〉等抒情曲目，並穿插演唱 ReGLOSS 的〈泡沫メイビー〉、〈LAKI MODE〉及團體曲〈Our Bright Parade〉，最後以〈変わらないもの〉溫柔收尾並宣傳 50 萬訂閱紀念周邊。",
+  "track_count": 11,
+  "playable_track_count": 11,
+  "talk_chapter_count": 11,
+  "clip_count": 6,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_c10bd4234a",
+      "start_seconds": 243,
+      "end_seconds": 516,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "地球儀",
+      "title_canonical": "地球儀",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_7a097aaa85",
+      "start_seconds": 586,
+      "end_seconds": 775,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ムーンライト",
+      "title_canonical": "ムーンライト",
+      "original_artist": "星街すいせい",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_ab170f5c06",
+      "start_seconds": 876,
+      "end_seconds": 1075,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ちるちる",
+      "title_canonical": "ちるちる",
+      "original_artist": "REOL",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_274b020fd8",
+      "start_seconds": 1158,
+      "end_seconds": 1352,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "煩悩遊戯",
+      "title_canonical": "煩悩遊戯",
+      "original_artist": "Reol",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_9ffdeb475d",
+      "start_seconds": 1510,
+      "end_seconds": 1812,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Subtitle",
+      "title_canonical": "Subtitle",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_26d9cfb899",
+      "start_seconds": 1901,
+      "end_seconds": 2160,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "風を食む",
+      "title_canonical": "風を食む",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_270e14610e",
+      "start_seconds": 2321,
+      "end_seconds": 2493,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "泡沫メイビー",
+      "title_canonical": "泡沫メイビー",
+      "original_artist": "ReGLOSS",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_21cc9f7c84",
+      "start_seconds": 2552,
+      "end_seconds": 2752,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "LAKI MODE",
+      "title_canonical": "LAKI MODE",
+      "original_artist": "ReGLOSS",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_fa117a487d",
+      "start_seconds": 2798,
+      "end_seconds": 3136,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "なんでもないや",
+      "title_canonical": "なんでもないや",
+      "original_artist": "RADWIMPS",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_1aa47a8f60",
+      "start_seconds": 3306,
+      "end_seconds": 3572,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Our Bright Parade",
+      "title_canonical": "Our Bright Parade",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_155181613d",
+      "start_seconds": 3640,
+      "end_seconds": 3920,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "変わらないもの",
+      "title_canonical": "変わらないもの",
+      "original_artist": "奥華子",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 242,
+      "title_zh_tw": "開場問候與深夜衝動開台契機",
+      "summary_zh_tw": "消除畫面殘影後向觀眾打招呼，分享剛結束歌曲錄音原本想直接睡覺，但聽了喜歡的歌後興起唱歌的衝動而臨時開台。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 517,
+      "end_seconds": 585,
+      "title_zh_tw": "忘記切換曲名與下首預告",
+      "summary_zh_tw": "笑稱唱到一半才發現忘記切換畫面曲名，並預告接下來要挑戰沒唱過完整版的輕鬆曲風。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 776,
+      "end_seconds": 875,
+      "title_zh_tw": "從 Chill 氛圍轉向 REOL 歌曲",
+      "summary_zh_tw": "提到〈ムーンライト〉一個人唱不太容易，接著搜尋伴奏發現有〈ちるちる〉便決定即興挑戰。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1076,
+      "end_seconds": 1157,
+      "title_zh_tw": "臨時加碼挑戰〈煩悩遊戯〉",
+      "summary_zh_tw": "唱完〈ちるちる〉後決定趁著衝動歌回的氣勢，即興點唱難度頗高的〈煩悩遊戯〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1353,
+      "end_seconds": 1509,
+      "title_zh_tw": "嗨完之後回歸深夜 Chill 步調",
+      "summary_zh_tw": "笑稱原本打算開超 Chill 歌回卻越唱越嗨，因為已經晚上十點半怕大家睡不著，決定先降溫回到舒緩曲風。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 1813,
+      "end_seconds": 1900,
+      "title_zh_tw": "調整麥克風高度與選曲心情",
+      "summary_zh_tw": "覺得麥克風位置太低而稍微調整角度，接著預告要唱一首很久沒唱但很喜歡的歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 2161,
+      "end_seconds": 2320,
+      "title_zh_tw": "向觀眾徵求 Chill 曲目點歌",
+      "summary_zh_tw": "表示自己想唱的歌快唱完了，詢問聊天室有沒有推薦的舒緩曲目，最後順應點歌決定演唱〈泡沫メイビー〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 2494,
+      "end_seconds": 2551,
+      "title_zh_tw": "團體曲目感想與下首預告",
+      "summary_zh_tw": "笑稱〈泡沫メイビー〉很久沒唱差點跟不上，接著預告自己還想再唱一首〈LAKI MODE〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 3137,
+      "end_seconds": 3305,
+      "title_zh_tw": "缺氧插曲與會員貼圖構想",
+      "summary_zh_tw": "唱完〈なんでもないや〉後直呼差點缺氧，並分享錄音時也很用力演唱；同時提到想新增會員貼圖，歡迎觀眾提供點子。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 3573,
+      "end_seconds": 3639,
+      "title_zh_tw": "預告最後一首歌曲",
+      "summary_zh_tw": "感嘆〈Our Bright Parade〉是首好歌，並預告下一首〈変わらないもの〉將是今晚最後一首歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 3921,
+      "end_seconds": 4095,
+      "title_zh_tw": "50 萬訂閱紀念周邊宣傳與晚安收尾",
+      "summary_zh_tw": "提醒 50 萬訂閱紀念周邊預購只剩最後四天，感謝觀眾陪伴這場衝動歌回，並表示結束後還要記明天短影音的舞蹈動作，與大家道晚安。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "DuSW7ueezn4",
+      "title": "【歌詞付き】LAKI MODE・ReGLOSS【音乃瀬奏/縦型歌枠(2025/1/16)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 200,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Pc0s_7cyyO0",
+      "title": "【歌詞付き】Our Bright Parade・hololive IDOL PROJECT【音乃瀬奏/縦型歌枠(2025/1/16)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 264,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "RiEGYFwtb60",
+      "title": "【歌詞付き】ムーンライト(Moonlight)・星街すいせい(HoshimachiSuisei)【音乃瀬奏/縦型歌枠(2025/1/16)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 185,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "UMQlrRinXs8",
+      "title": "【歌詞付き】煩悩遊戯(Bon-No-Yu-Gi)・Reol(れをる)【音乃瀬奏/縦型歌枠(2025/1/16)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 192,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "v39rFsBcK8Q",
+      "title": "【歌詞付き】ちるちる(ChiruChioru)・Reol(れをる)【音乃瀬奏/縦型歌枠(2025/1/16)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 195,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "w4wSIN4CSJI",
+      "title": "카나데가 \"음악가의 새싹\"인 이유 [홀로라이브 | 오토노세 카나데]",
+      "channel_name": "클립애호가 Clip Devotee",
+      "published_at": null,
+      "duration_seconds": 50,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w2-b030",
+  "source_generated_at": "2026-12-14T04:48:00Z"
+}

@@ -1,0 +1,158 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "a5WWksNFHuc",
+  "channel_id": "UCtyWhCj3AqKh2dXctLkDtng",
+  "channel_name": "Ichijou Ririka",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【初歌枠】歌を歌います！！！ReGLOSS歌枠リレー🎤【#一条莉々華/#hololiveDEV_IS #ReGLOSS 】",
+  "published_at": "2023-09-17T11:05:11Z",
+  "duration_seconds": 3647,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Ichijou Ririka"
+  ],
+  "stream_summary_zh_tw": "一条莉々華的首次歌回（ReGLOSS 歌枠接力第四棒），連續演唱《めざせポケモンマスター》、《可愛くてごめん》、《強風オールバック》、《花に亡霊》與《Shiny Smily Story》共 5 首歌曲，並在雜談中分享成員接力表現心得、護嗓秘訣與穿反睡衣的可愛烏龍。",
+  "track_count": 5,
+  "playable_track_count": 5,
+  "talk_chapter_count": 6,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_03b286c580",
+      "start_seconds": 170,
+      "end_seconds": 412,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "めざせポケモンマスター",
+      "title_canonical": "めざせポケモンマスター",
+      "original_artist": "松本梨香",
+      "singers": [
+        "Ichijou Ririka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_516da7f90d",
+      "start_seconds": 500,
+      "end_seconds": 715,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "可愛くてごめん",
+      "title_canonical": "可愛くてごめん",
+      "original_artist": "HoneyWorks feat. かぴ",
+      "singers": [
+        "Ichijou Ririka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_41e150d0d7",
+      "start_seconds": 1370,
+      "end_seconds": 1505,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "強風オールバック",
+      "title_canonical": "強風オールバック",
+      "original_artist": "ゆこぴ",
+      "singers": [
+        "Ichijou Ririka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_fbc6af5cbb",
+      "start_seconds": 2308,
+      "end_seconds": 2553,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "花に亡霊",
+      "title_canonical": "花に亡霊",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Ichijou Ririka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_f8df3a45a1",
+      "start_seconds": 3201,
+      "end_seconds": 3456,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Shiny Smily Story",
+      "title_canonical": "Shiny Smily Story",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Ichijou Ririka"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 168,
+      "title_zh_tw": "開場待機宣傳循環",
+      "summary_zh_tw": "播放「一条 Corporation」徵才台詞與開場標語循環。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 412,
+      "end_seconds": 498,
+      "title_zh_tw": "連唱預告與伴奏音量調整",
+      "summary_zh_tw": "宣布要連續演唱第二首歌曲，並進行伴奏測試與音量微調。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 715,
+      "end_seconds": 1368,
+      "title_zh_tw": "自我介紹、接力成員心得與掉錢包趣事",
+      "summary_zh_tw": "與觀眾打招呼並坦言緊張到手抖，稱讚儒烏風亭らでん、轟はじめ與音乃瀬奏的表現，並分享出門買炸雞時找不到錢包的趣事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1505,
+      "end_seconds": 2305,
+      "title_zh_tw": "時間掌控調整、果然翁模仿與伴奏重開",
+      "summary_zh_tw": "發現時間還剩很多而放慢步調，表演寶可夢果然翁聲線模仿、分享麥盧卡蜂蜜與龍角散護嗓法，並因《花に亡霊》伴奏太大聲而重新調整開唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2553,
+      "end_seconds": 3200,
+      "title_zh_tw": "一人卡拉 OK 回憶與睡衣穿反烏龍",
+      "summary_zh_tw": "回憶學生時期常去一人卡拉 OK 唱七小時，並突然發現自己把睡衣上衣穿反了。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 3456,
+      "end_seconds": 3647,
+      "title_zh_tw": "感言致謝與導流至火威青直播",
+      "summary_zh_tw": "分享對《Shiny Smily Story》的情感與未來舉辦現場演出的期待，最後將觀眾自動導流至壓軸火威青的直播間。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b013",
+  "source_generated_at": "2026-12-14T08:50:00Z"
+}

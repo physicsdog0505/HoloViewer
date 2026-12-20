@@ -1,0 +1,177 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "CXM-SZTvUKM",
+  "channel_id": "UC0TXe_LYZ4scaW2XMyi5_kw",
+  "channel_name": "AZKi",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【#ホロナツ歌枠リレー】夏だ！歌だ！ホロナツパラダイス！SUMMER SINGING STREAM【ホロライブ / AZKi】",
+  "published_at": "2025-07-25T14:02:13Z",
+  "duration_seconds": 1249,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "AZKi"
+  ],
+  "stream_summary_zh_tw": "本場為 AZKi 參與的「ホロナツ歌枠リレー」夏日接力歌回，在約二十分鐘的緊湊時段內以無間斷形式演唱四首充滿夏日與活力氣息的曲目，依序帶來〈愛♡スクリ～ム！〉、〈君の知らない物語〉、宝鐘マリン的〈パイパイ仮面でどうかしらん？〉，最後以個人原創曲〈未来カンパネラ〉壓軸，並交棒給下一位成員亞綺·羅森塔爾。",
+  "track_count": 4,
+  "playable_track_count": 4,
+  "talk_chapter_count": 2,
+  "clip_count": 5,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_f5127ab812",
+      "start_seconds": 84,
+      "end_seconds": 337,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "愛♡スクリ～ム!",
+      "title_canonical": "愛♡スクリ～ム！",
+      "original_artist": "AiScReam",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_48050c149b",
+      "start_seconds": 345,
+      "end_seconds": 680,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "君の知らない物語",
+      "title_canonical": "君の知らない物語",
+      "original_artist": "supercell",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_ee14d0361d",
+      "start_seconds": 685,
+      "end_seconds": 968,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ππ仮面でどうかしらん？",
+      "title_canonical": "パイパイ仮面でどうかしらん？",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_4b9debc950",
+      "start_seconds": 975,
+      "end_seconds": 1186,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "未来カンパネラ",
+      "title_canonical": "未来カンパネラ",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "Sj-Noh1GCPM",
+          "title": "未来カンパネラ - AZKi【AZKi】【歌回中文翻譯】",
+          "channel_name": "Fir3k0",
+          "published_at": null,
+          "duration_seconds": 227,
+          "source_start_seconds": 975,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 83,
+      "title_zh_tw": "開場動畫與接力開播問候",
+      "summary_zh_tw": "播放開場動畫後登場，提到從癒月巧可手中接過接力棒，並公開本場四首曲目的歌單預告，隨即以無間斷形式展開演唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1187,
+      "end_seconds": 1248,
+      "title_zh_tw": "謝幕感謝、新歌宣傳與交棒預告",
+      "summary_zh_tw": "感謝觀眾陪伴度過緊湊的二十分鐘夏日接力歌回，順帶宣傳個人原創曲〈未来カンパネラ〉，並提醒大家前往下一棒亞綺·羅森塔爾的直播間，最後在片尾曲中道別。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "OYdJYAzUbsE",
+      "title": "通關生化危機RE2之後,看來又要找時間去佩克拉家做料理直播了~畢竟食材已經準備好了~🔪❤【AZKi】【Hololive中文精華】",
+      "channel_name": "單推AZKiの開拓者",
+      "published_at": null,
+      "duration_seconds": 202,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "dS5ORXdKQ7k",
+      "title": "愛♡スクリ~ム! - AiScReam【AZKi】【歌回中文翻譯】",
+      "channel_name": "Fir3k0",
+      "published_at": null,
+      "duration_seconds": 260,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "uEBbaT8E8EI",
+      "title": "パイパイ仮面でどうかしらん? - 宝鐘マリン【AZKi】【歌回中文翻譯】",
+      "channel_name": "Fir3k0",
+      "published_at": null,
+      "duration_seconds": 290,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "vzivmvFneEc",
+      "title": "【#AZKi】あずちゃん! (はい!) 何が好き? 愛♡スクリ~ム!#AiScReam #aiscream #shorts",
+      "channel_name": "Fir3k0",
+      "published_at": null,
+      "duration_seconds": 31,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w2-b015",
+  "source_generated_at": "2026-12-14T00:38:00Z"
+}

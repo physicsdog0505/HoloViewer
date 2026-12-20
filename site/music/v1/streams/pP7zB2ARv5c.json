@@ -1,0 +1,238 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "pP7zB2ARv5c",
+  "channel_id": "UCP0BspO_AMEe3aQqqpo89Dg",
+  "channel_name": "Moona Hoshinova",
+  "group": "ID",
+  "member_status": "active",
+  "title": "【ARCHIVE】Karaoke night in the new moon!【Moona Hoshinova】",
+  "published_at": "2025-01-29T17:54:20Z",
+  "duration_seconds": 4652,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Moona Hoshinova"
+  ],
+  "stream_summary_zh_tw": "本場為 Moona Hoshinova 的可留檔歌回直播（新月之夜歌回前半場）。由於後半段為不可留檔的歐美／外語歌回，本場分為兩大部分：先翻唱 5 首經典日文與 hololive 成員原創曲（包含宇多田光《First Love》以及 IRyS、常闇永遠、Kaela Kovalskia、Ayunda Risu 的作品），接著演唱 5 首自己的原創曲《Taut Hati》、《Perisai Jitu》、《DEJAVU》、《Multiverse》與《Nightmare》。唱完後因準備轉往不留檔新開台房間，便在原地邊休息邊讀取先前累積的 Super Chat 與觀眾拜年互動，最後引導大家前往下一場直播。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 6,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_8f2194ab2c",
+      "start_seconds": 381,
+      "end_seconds": 628,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "First Love",
+      "title_canonical": "First Love",
+      "original_artist": "宇多田ヒカル",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_f5d2aeb2cf",
+      "start_seconds": 714,
+      "end_seconds": 980,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Caesura of Despair",
+      "title_canonical": "Caesura of Despair",
+      "original_artist": "IRyS",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_0f813ae7f0",
+      "start_seconds": 1054,
+      "end_seconds": 1270,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Palette",
+      "title_canonical": "Palette",
+      "original_artist": "常闇トワ",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_a47d1b70c6",
+      "start_seconds": 1336,
+      "end_seconds": 1575,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Backseat",
+      "title_canonical": "Backseat",
+      "original_artist": "Kaela Kovalskia",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_4587c9ea55",
+      "start_seconds": 1630,
+      "end_seconds": 1890,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ALiCE&u",
+      "title_canonical": "ALiCE&u",
+      "original_artist": "Ayunda Risu",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_60f957a94d",
+      "start_seconds": 2125,
+      "end_seconds": 2348,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Taut Hati",
+      "title_canonical": "Taut Hati",
+      "original_artist": "Moona Hoshinova",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_1559652a29",
+      "start_seconds": 2396,
+      "end_seconds": 2615,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Perisai Jitu",
+      "title_canonical": "Perisai Jitu",
+      "original_artist": "Moona Hoshinova",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_af9255188c",
+      "start_seconds": 2901,
+      "end_seconds": 3078,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "DEJAVU",
+      "title_canonical": "DEJAVU",
+      "original_artist": "Moona Hoshinova",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_6ded2ee5b5",
+      "start_seconds": 3132,
+      "end_seconds": 3385,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Multiverse",
+      "title_canonical": "Multiverse",
+      "original_artist": "Moona Hoshinova",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_187fa611e7",
+      "start_seconds": 3416,
+      "end_seconds": 3632,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Nightmare",
+      "title_canonical": "Nightmare",
+      "original_artist": "Moona Hoshinova",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 380,
+      "title_zh_tw": "開場問候與直播規劃說明",
+      "summary_zh_tw": "開場片頭後向觀眾打招呼，說明今晚歌回將分為可留檔的日文與原創曲場，以及隨後另開房間的不留檔場，並調整麥克風設定與暫時關閉 Super Chat 通知。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 629,
+      "end_seconds": 713,
+      "title_zh_tw": "開嗓閒聊與介紹 IRyS 歌曲",
+      "summary_zh_tw": "唱完《First Love》後笑稱先稍微暖聲，決定先唱其他 hololive 成員的歌曲，並分享對 IRyS 出道時的第一印象。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1891,
+      "end_seconds": 2124,
+      "title_zh_tw": "《ALiCE&u》高難度感想與原創曲點歌",
+      "summary_zh_tw": "大讚《ALiCE&u》堪稱 hololive 最難唱的歌曲之一，並聊到與 Ayunda Risu 錄音時總是請 Risu 負責和聲的趣事，隨後請觀眾從自己的原創曲中挑選要唱的 5 首歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2616,
+      "end_seconds": 2900,
+      "title_zh_tw": "尋找《DEJAVU》伴奏檔案小插曲",
+      "summary_zh_tw": "準備演唱《DEJAVU》時突然找不到伴奏音檔，一度只翻到人聲導唱檔，花了一段時間搜尋資料夾後終於順利找回檔案。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 3633,
+      "end_seconds": 3893,
+      "title_zh_tw": "建立不留檔歌回房間與休息",
+      "summary_zh_tw": "宣布可留檔部分演唱結束，趁著休息時間順便開啟下一場不留檔歌回的直播待機室與製作縮圖。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 3894,
+      "end_seconds": 4640,
+      "title_zh_tw": "讀取 Super Chat 與農曆新年互動道別",
+      "summary_zh_tw": "利用等待轉場的時間讀取先前收到的 Super Chat，與觀眾互道新年快樂、趣味互動福建話與平假名留言，最後引導大家前往下一場不留檔歌回。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w2-b029",
+  "source_generated_at": "2026-12-14T04:42:00Z"
+}

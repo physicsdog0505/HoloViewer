@@ -1,0 +1,330 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "Mffq1DpkFOE",
+  "channel_id": "UCdyqAaZDKHXg4Ahi7VENThQ",
+  "channel_name": "Shirogane Noel",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】アルバム販売終了まで残り1週間！だんちょ歌いますッッ！！！【白銀ノエル/ホロライブ】",
+  "published_at": "2023-12-18T13:08:22Z",
+  "duration_seconds": 10587,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Shirogane Noel"
+  ],
+  "stream_summary_zh_tw": "本場為白銀ノエル在首張個人專輯《のえさんぽ》販售截止前一週舉辦的「ほめのび First Live」宣傳歌回。她在 3D 舞台親自操作鏡頭與音源，演唱多首專輯收錄原創曲及翻唱曲，安可曲獻唱〈ほめのび〉後宣傳聖誕 AR 演唱會與 ASMR 企劃，後半段進行約一小時四十五分的 Super Chat 感謝與雜談。",
+  "track_count": 8,
+  "playable_track_count": 8,
+  "talk_chapter_count": 5,
+  "clip_count": 10,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_702100aa02",
+      "start_seconds": 555,
+      "end_seconds": 809,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ココロオドル",
+      "title_canonical": "ココロオドル",
+      "original_artist": "nobodyknows+",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_fda0dcd5e8",
+      "start_seconds": 1125,
+      "end_seconds": 1395,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "リリカルMonster",
+      "title_canonical": "リリカルMonster",
+      "original_artist": "白銀ノエル",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_7416bdbf9a",
+      "start_seconds": 1615,
+      "end_seconds": 1820,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "いたずらにゃ！",
+      "title_canonical": "いたずらにゃ！",
+      "original_artist": "白銀ノエル",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": "直播首唱",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_160b7c30a4",
+      "start_seconds": 2105,
+      "end_seconds": 2345,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ワンダー",
+      "title_canonical": "ワンダー",
+      "original_artist": "白銀ノエル",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_7af5619d13",
+      "start_seconds": 2488,
+      "end_seconds": 2735,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "READY STEADY GO",
+      "title_canonical": "READY STEADY GO",
+      "original_artist": "L'Arc〜en〜Ciel",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_fb4018198a",
+      "start_seconds": 3025,
+      "end_seconds": 3215,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Rough Me Tender",
+      "title_canonical": "Rough Me Tender",
+      "original_artist": "白銀ノエル",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_4e0dcfcc6f",
+      "start_seconds": 3335,
+      "end_seconds": 3605,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Home",
+      "title_canonical": "Home",
+      "original_artist": "白銀ノエル",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_4da01ec27c",
+      "start_seconds": 4070,
+      "end_seconds": 4275,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ほめのび",
+      "title_canonical": "ほめのび",
+      "original_artist": "白銀ノエル",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": "安可曲",
+      "clips": [
+        {
+          "clip_video_id": "IW6-Zt-8ggU",
+          "title": "【総集編】エッッなセンシティブ発言をするホロメンまとめ【ホロライブ 切り抜き、作業用】",
+          "channel_name": "マリアージュ【V切り抜きch】",
+          "published_at": null,
+          "duration_seconds": 3015,
+          "source_start_seconds": 4070,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "g1bJ3maoFfk",
+          "title": "【手描き】ホロライブ2024総集編②【かたくりこ/ホロライブ切り抜き/切り抜き漫画】Best of Hololive 2024: The CUTEST Moments",
+          "channel_name": "かたくりこ",
+          "published_at": null,
+          "duration_seconds": 897,
+          "source_start_seconds": 4070,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 555,
+      "title_zh_tw": "開場專輯試聽片頭與生日周邊宣傳",
+      "summary_zh_tw": "播放專輯試聽影片後，白銀ノエル於 3D 舞台問候並介紹 12 月 25 日截止的生日紀念周邊與首張專輯《のえさんぽ》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 809,
+      "end_seconds": 1125,
+      "title_zh_tw": "一人全手動 Live 幕後與音源下載雜談",
+      "summary_zh_tw": "笑談本場全部由自己手動切畫面與放伴奏，下載伴奏期間與觀眾互動炒熱氣氛。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1820,
+      "end_seconds": 2105,
+      "title_zh_tw": "找遙控器趣事與〈ワンダー〉創作背景",
+      "summary_zh_tw": "分享在廁所找到冷氣遙控器的小插曲，並介紹成為《のえさんぽ》主題核心的歌曲〈ワンダー〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 3605,
+      "end_seconds": 4070,
+      "title_zh_tw": "奧華子合作感想、周邊細節介紹與安可請求",
+      "summary_zh_tw": "分享與奧華子討論〈Home〉的幕後、展示雙面漁夫帽等周邊細節，回應觀眾安可準備演唱〈ほめのび〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 4275,
+      "end_seconds": 10587,
+      "title_zh_tw": "聖誕 AR 演唱會宣傳與長篇 Super Chat 感謝",
+      "summary_zh_tw": "宣傳聖誕 AR 線上演唱會與後續 ASMR 直播計畫，並切換場景進行約一小時四十五分的 Super Chat 唸讀與雜談。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "6LoRKDjEhWY",
+      "title": "【手描き】食べまくるノエル #shorts 【白銀ノエル/火威青/ホロライブ切り抜き/切り抜き漫画】",
+      "channel_name": "かたくりこ",
+      "published_at": null,
+      "duration_seconds": 59,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "7sQGsvi87Nk",
+      "title": "【ホロライブ】理想のデートについて話している最中に調子に乗ったコメントをするリスナーに現実を突きつける団長【ホロライブ切り抜き/白銀ノエル】",
+      "channel_name": "白銀聖騎士団広報部【白銀ノエル切り抜き】",
+      "published_at": null,
+      "duration_seconds": 215,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "9DwLyNwKaeY",
+      "title": "단쵸랑 데이트하면 팍 식는 이유",
+      "channel_name": "레잔의 홀로클립",
+      "published_at": null,
+      "duration_seconds": 143,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "S7NHm6FWdMM",
+      "title": "自分のハート目に対してとんでもないことを言い出す団長 #hololive #vtuber #白銀ノエル #ホロライブ",
+      "channel_name": "白銀聖騎士団広報部【白銀ノエル切り抜き】",
+      "published_at": null,
+      "duration_seconds": 18,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "SbgUPATTEGM",
+      "title": "いい事を言っているのに、最後が締まらない団長 #hololive #vtuber  #白銀ノエル #ホロライブ",
+      "channel_name": "白銀聖騎士団広報部【白銀ノエル切り抜き】",
+      "published_at": null,
+      "duration_seconds": 51,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "p0dcRWgHWOs",
+      "title": "유튜브가 감히 우리 단장님 기를 죽여!? [ 홀로라이브 / 시로가네 노엘 ]",
+      "channel_name": "여우무침",
+      "published_at": null,
+      "duration_seconds": 141,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ti24bkJwEtA",
+      "title": "【ホロライブ切り抜き】白銀ノエル2024年(+α)の言い間違い、失言まとめ",
+      "channel_name": "白銀聖騎士団広報部【白銀ノエル切り抜き】",
+      "published_at": null,
+      "duration_seconds": 1380,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "y9rvGU4fvLo",
+      "title": "【手描き】デートで食べまくるノエル【白銀ノエル/火威青/ホロライブ切り抜き/切り抜き漫画】",
+      "channel_name": "かたくりこ",
+      "published_at": null,
+      "duration_seconds": 91,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b006",
+  "source_generated_at": "2026-12-14T06:00:00Z"
+}

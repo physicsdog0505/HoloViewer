@@ -1,0 +1,190 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "-_4nXhh3cDQ",
+  "channel_id": "UCKMWFR6lAstLa7Vbf5dH7ig",
+  "channel_name": "Rindo Chihaya",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【#ホロクリスマス歌枠リレー 】初めてのクリスマス歌枠！🎄✨【 #輪堂千速 / #hololivedev_is  #FLOWGLOW 】",
+  "published_at": "2024-12-25T05:01:57Z",
+  "duration_seconds": 1213,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Rindo Chihaya"
+  ],
+  "stream_summary_zh_tw": "輪堂千速參加 hololive 聖誕歌回接力，首度挑戰聖誕主題歌回，戴上麋鹿髮箍與紅鼻子造型熱唱四首曲目。開場在極度緊張中以山下達郎〈クリスマス・イブ〉揭開序幕，接著帶來 GLAY〈Winter, again〉與 UVERworld〈君の好きなうた〉等冬日及搖滾名曲，最後確認時間有餘裕便加碼一首與聖誕無關卻氣氛滿點的〈ロキ〉炒熱全場，並順利將接力棒交給下一棒尾丸波爾卡。",
+  "track_count": 4,
+  "playable_track_count": 4,
+  "talk_chapter_count": 5,
+  "clip_count": 4,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_3f51625011",
+      "start_seconds": 49,
+      "end_seconds": 263,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "クリスマス・イブ",
+      "title_canonical": "クリスマス・イブ",
+      "original_artist": "山下達郎",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "3N87OyI6yOY",
+          "title": "【歌詞付き】クリスマス・イブ(ChristmasEve)・山下達郎(YamashitaTatsuro)【輪堂千速/歌枠(2024/12/25)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 212,
+          "source_start_seconds": 49,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_bb01bee3ed",
+      "start_seconds": 327,
+      "end_seconds": 642,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Winter, again",
+      "title_canonical": "Winter, again",
+      "original_artist": "GLAY",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "c8zvzJ33J2k",
+          "title": "【歌詞付き】Winter, again・GLAY【輪堂千速/歌枠(2024/12/25)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 314,
+          "source_start_seconds": 327,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_979b45aba2",
+      "start_seconds": 661,
+      "end_seconds": 925,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "君の好きなうた",
+      "title_canonical": "君の好きなうた",
+      "original_artist": "UVERworld",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "WBFIZdJHYpA",
+          "title": "【歌詞付き】君の好きなうた(Kiminosukinauta)・UVERworld【輪堂千速/歌枠(2024/12/25)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 263,
+          "source_start_seconds": 661,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_c689159005",
+      "start_seconds": 941,
+      "end_seconds": 1168,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ロキ",
+      "title_canonical": "ロキ",
+      "original_artist": "みきとP",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "mAjCf-N10Mw",
+          "title": "【歌詞付き】ロキ(roki)・みきとP(mikitop)【輪堂千速/歌枠(2024/12/25)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 225,
+          "source_start_seconds": 941,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 49,
+      "title_zh_tw": "開場待機動畫與歌回接力登場",
+      "summary_zh_tw": "播放輪堂千速的駕車待機動畫，隨即以麋鹿角與紅鼻子造型登場，迅速進入第一首歌的前奏。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 263,
+      "end_seconds": 327,
+      "title_zh_tw": "首曲感想、麥克風確認與正式問候",
+      "summary_zh_tw": "唱完第一首後確認聲音是否回授爆音並找回背景音樂，向觀眾正式自我介紹並祝大家聖誕快樂，坦言緊張到指尖都在發抖，並預告會節奏明快地接連開唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 642,
+      "end_seconds": 661,
+      "title_zh_tw": "第二首感想與伴奏小插曲",
+      "summary_zh_tw": "分享〈Winter, again〉後半段難度高卻帥氣迷人，表示接下來將視時間挑戰能否多唱一首，並處理了一下伴奏一度未播出的小插曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 925,
+      "end_seconds": 941,
+      "title_zh_tw": "壓軸加碼曲預告",
+      "summary_zh_tw": "確認剩餘時間還夠再唱一首，笑稱最後一曲與聖誕節毫無關係，但希望能把現場氣氛炒到最高點再作結。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1168,
+      "end_seconds": 1212,
+      "title_zh_tw": "結尾致謝與交棒尾丸波爾卡",
+      "summary_zh_tw": "切回背景音樂感謝觀眾熱情陪伴，預告下午兩點的下一棒由尾丸波爾卡接力演出，邀請大家繼續享受聖誕歌回接力後道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "pilot-stress-20",
+  "source_generated_at": "2026-12-13T14:32:00Z"
+}

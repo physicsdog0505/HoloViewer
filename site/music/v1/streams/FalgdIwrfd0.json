@@ -1,0 +1,292 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "FalgdIwrfd0",
+  "channel_id": "UCp6993wxpyDPHUpavwDFqgg",
+  "channel_name": "Tokino Sora",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【弾き語り】みんなでアルバム配信開始を見守りたいのそら！【#ときのそら生放送】",
+  "published_at": "2020-10-20T15:46:28Z",
+  "duration_seconds": 10040,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Tokino Sora"
+  ],
+  "stream_summary_zh_tw": "時乃空（Tokino Sora）為迎接第二張專輯《ON STAGE!》數位上架所舉辦的深夜鍵盤自彈自唱（弾き語り）暨倒數直播。整場自彈自唱演唱了〈空も飛べるはず〉、〈まちがいさがし〉、〈月光〉、〈サウダージ〉、〈春よ、来い〉、〈アイネクライネ〉、〈残酷な天使のテーゼ〉、〈変わらないもの〉、〈紅蓮華〉（含降調重試）、〈Lemon〉、〈ムーンライト伝説〉、〈未来へ〉與〈見上げてごらん夜の星を〉共 14 段演出（中間亦有一段即興鋼琴作曲示範），並與觀眾一同倒數迎接專輯正式上架。",
+  "track_count": 14,
+  "playable_track_count": 14,
+  "talk_chapter_count": 3,
+  "clip_count": 1,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_57a45edc16",
+      "start_seconds": 1034,
+      "end_seconds": 1295,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "空も飛べるはず",
+      "title_canonical": "空も飛べるはず",
+      "original_artist": "スピッツ",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": "弾き語り",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_7843396677",
+      "start_seconds": 1808,
+      "end_seconds": 2055,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "まちがいさがし",
+      "title_canonical": "まちがいさがし",
+      "original_artist": "菅田将暉",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": "弾き語り",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_b4bd49aa02",
+      "start_seconds": 2408,
+      "end_seconds": 2515,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "月光",
+      "title_canonical": "月光",
+      "original_artist": "鬼束ちひろ",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": "弾き語り",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_283012b50d",
+      "start_seconds": 2934,
+      "end_seconds": 3028,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "サウダージ",
+      "title_canonical": "サウダージ",
+      "original_artist": "ポルノグラフィティ",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": "弾き語り",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_49970a6362",
+      "start_seconds": 3280,
+      "end_seconds": 3535,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "春よ、来い",
+      "title_canonical": "春よ、来い",
+      "original_artist": "松任谷由実",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": "弾き語り",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_68269379c2",
+      "start_seconds": 4170,
+      "end_seconds": 4415,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "アイネクライネ",
+      "title_canonical": "アイネクライネ",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": "弾き語り",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_be9132c6fa",
+      "start_seconds": 5015,
+      "end_seconds": 5300,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "残酷な天使のテーゼ",
+      "title_canonical": "残酷な天使のテーゼ",
+      "original_artist": "高橋洋子",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": "弾き語り",
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_155181613d",
+      "start_seconds": 5810,
+      "end_seconds": 5945,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "変わらないもの",
+      "title_canonical": "変わらないもの",
+      "original_artist": "奥華子",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": "弾き語り",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_4dc526b546",
+      "start_seconds": 6395,
+      "end_seconds": 6510,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "紅蓮華",
+      "title_canonical": "紅蓮華",
+      "original_artist": "LiSA",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": "弾き語り（サビから歌唱）",
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_4dc526b546",
+      "start_seconds": 6585,
+      "end_seconds": 6630,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "紅蓮華",
+      "title_canonical": "紅蓮華",
+      "original_artist": "LiSA",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": "弾き語り（キー変更リトライ・途中終了）",
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_d081b08393",
+      "start_seconds": 6843,
+      "end_seconds": 7105,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Lemon",
+      "title_canonical": "Lemon",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": "弾き語り",
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_c9a04e32da",
+      "start_seconds": 7176,
+      "end_seconds": 7354,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ムーンライト伝説",
+      "title_canonical": "ムーンライト伝説",
+      "original_artist": "DALI",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": "弾き語り",
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_1e7821a915",
+      "start_seconds": 7545,
+      "end_seconds": 7735,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "未来へ",
+      "title_canonical": "未来へ",
+      "original_artist": "Kiroro",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": "弾き語り",
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_5aeeaed0ae",
+      "start_seconds": 7885,
+      "end_seconds": 8110,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "見上げてごらん夜の星を",
+      "title_canonical": "見上げてごらん夜の星を",
+      "original_artist": "坂本九",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": "弾き語り",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 1034,
+      "title_zh_tw": "開場試音與專輯上架倒數準備",
+      "summary_zh_tw": "時乃空調整電子琴音色與麥克風，與觀眾聊天並準備進行自彈自唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 4525,
+      "end_seconds": 4823,
+      "title_zh_tw": "即興鋼琴作曲示範",
+      "summary_zh_tw": "在自彈自唱空檔即興彈奏和弦並現場示範作曲靈感。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 8220,
+      "end_seconds": 10040,
+      "title_zh_tw": "專輯《ON STAGE!》配信倒數與發售慶祝",
+      "summary_zh_tw": "與聊天室一同倒數迎接午夜專輯數位上架，並分享感想與感謝訊息直到結尾。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "ixA2VT52_K0",
+      "title": "【歌回雜談】專輯發售前夜,罕見地說出自己艱辛與不安的空媽【時乃空】【中文字幕】",
+      "channel_name": "ARASI K",
+      "published_at": null,
+      "duration_seconds": 526,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b102",
+  "source_generated_at": "2026-12-14T12:05:00Z"
+}

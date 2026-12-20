@@ -1,0 +1,310 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "IL5J_ExYeMw",
+  "channel_id": "UCp6993wxpyDPHUpavwDFqgg",
+  "channel_name": "Tokino Sora",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【祝MV１００万再生】ありがとうPulse歌枠【ホロライブ/ときのそら】",
+  "published_at": "2025-11-08T14:48:45Z",
+  "duration_seconds": 5861,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Tokino Sora"
+  ],
+  "stream_summary_zh_tw": "本場為時乃空慶祝專輯《Pulse》相關 MV 突破百萬觀看的感謝歌枠，依序完整演唱《Pulse》收錄的 10 首曲目，並穿插 2025 年個人演唱會上演出過的〈羽を手にして〉Remix 版，共計 11 首歌曲。中後段亦詳細介紹 2026 年 1 月東京國際論壇個人演唱會《Dreams in Motion》的門票二次抽選與 8 項實用官方周邊，並分享 MV 拍攝幕後與日常趣事。",
+  "track_count": 11,
+  "playable_track_count": 11,
+  "talk_chapter_count": 13,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_aa4f2188f7",
+      "start_seconds": 715,
+      "end_seconds": 930,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Swallow Tail",
+      "title_canonical": "Swallow Tail",
+      "original_artist": "ときのそら",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_74b728f220",
+      "start_seconds": 1000,
+      "end_seconds": 1187,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Diva",
+      "title_canonical": "Diva",
+      "original_artist": "ときのそら",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_833c07a3fa",
+      "start_seconds": 1395,
+      "end_seconds": 1615,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "羽を手にして (KO3 Remix)",
+      "title_canonical": "羽を手にして",
+      "original_artist": "ときのそら",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": "Dance Remix 版（KO3 Remix）",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_ad7e9a7c1f",
+      "start_seconds": 2201,
+      "end_seconds": 2431,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "∞超スーパー無限インフィニティ∞",
+      "title_canonical": "∞超スーパー無限インフィニティ∞",
+      "original_artist": "ときのそら",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_25514bb810",
+      "start_seconds": 2515,
+      "end_seconds": 2671,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "I T8KE ME",
+      "title_canonical": "I T8KE ME",
+      "original_artist": "ときのそら",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": "歌枠首次演唱",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_47b9b534b5",
+      "start_seconds": 2970,
+      "end_seconds": 3140,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Fallin' Rollin' Coaster",
+      "title_canonical": "Fallin' Rollin' Coaster",
+      "original_artist": "ときのそら",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_7a87c4e02c",
+      "start_seconds": 3212,
+      "end_seconds": 3410,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "バチャリアラブ",
+      "title_canonical": "バチャリアラブ",
+      "original_artist": "ときのそら feat. 涼海すう & 籾山ひめり from 高嶺のなでしこ",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": "個人獨唱版",
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_a846398e7f",
+      "start_seconds": 4210,
+      "end_seconds": 4393,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アマテラテラス",
+      "title_canonical": "アマテラテラス",
+      "original_artist": "ときのそら",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_f50ecd266f",
+      "start_seconds": 4465,
+      "end_seconds": 4656,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Dancing Reed",
+      "title_canonical": "Dancing Reed",
+      "original_artist": "ときのそら",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_549d2ab4da",
+      "start_seconds": 4850,
+      "end_seconds": 5107,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ラッキーセブンスホイッスル",
+      "title_canonical": "ラッキーセブンスホイッスル",
+      "original_artist": "ときのそら",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_70b1033651",
+      "start_seconds": 5435,
+      "end_seconds": 5653,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "おかえりなさい",
+      "title_canonical": "おかえりなさい",
+      "original_artist": "ときのそら",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 634,
+      "title_zh_tw": "待機畫面與《Pulse》專輯 BGM 試聽",
+      "summary_zh_tw": "開播前循環播放專輯《Pulse》收錄曲目作為待機背景音樂，並搭配待機動畫。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 634,
+      "end_seconds": 715,
+      "title_zh_tw": "開場問候與本日歌枠主題說明",
+      "summary_zh_tw": "向觀眾打招呼，說明本日將依序演唱專輯《Pulse》全曲目並穿插相關企劃歌曲與周邊介紹。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 930,
+      "end_seconds": 1000,
+      "title_zh_tw": "首曲感想與音量確認",
+      "summary_zh_tw": "唱完〈Swallow Tail〉後確認觀眾收聽狀況與伴奏音量，預告接下來也會穿插 2025 年演唱會的 Remix 曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1187,
+      "end_seconds": 1395,
+      "title_zh_tw": "新電腦 OBS 設定閒聊與歌單文字調整",
+      "summary_zh_tw": "聊聊換新電腦後 OBS 介面與輸入確認的小插曲，調整畫面顯示後準備演唱〈羽を手にして〉Remix 版。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1615,
+      "end_seconds": 2201,
+      "title_zh_tw": "個人演唱會主視覺公開、門票二次抽選與麥克風音質調整",
+      "summary_zh_tw": "公開 2026 年東京國際論壇個人演唱會《Dreams in Motion》主視覺，說明 SS 席完售與二次抽選資訊，並測試麥克風壓縮器與房間吸音狀況。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2431,
+      "end_seconds": 2515,
+      "title_zh_tw": "〈∞超スーパー無限インフィニティ∞〉感想與〈I T8KE ME〉介紹",
+      "summary_zh_tw": "笑談念不順曲名就唱不好，接著準備在歌枠首次獻唱〈I T8KE ME〉並調整伴奏音量。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 2671,
+      "end_seconds": 2970,
+      "title_zh_tw": "〈I T8KE ME〉MV 演出幕後趣談與麥克風保養話題",
+      "summary_zh_tw": "分享〈I T8KE ME〉MV 裡車子與葉菜類動作的趣味幕後，並聊到加濕器環境下長年不收麥克風的習慣。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 3140,
+      "end_seconds": 3212,
+      "title_zh_tw": "接歌節奏討論與準備進入下一首",
+      "summary_zh_tw": "決定一口氣唱完〈バチャリアラブ〉後再進入周邊介紹段落。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 3410,
+      "end_seconds": 4210,
+      "title_zh_tw": "個人演唱會官方周邊詳細介紹",
+      "summary_zh_tw": "逐一介紹複製原畫、黑白主視覺 T 恤、棉褲尺寸與穿搭、毛巾、襪子、壓克力立牌、徽章與無線控制應援棒替換片等 8 項周邊。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 4393,
+      "end_seconds": 4465,
+      "title_zh_tw": "慶祝〈Dancing Reed〉MV 突破百萬觀看",
+      "summary_zh_tw": "感謝大家支持讓〈Dancing Reed〉成為自己第二首突破百萬播放的 MV，隨後帶來該曲現場演唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 4656,
+      "end_seconds": 4850,
+      "title_zh_tw": "《Pulse》新曲段落總結與加濕器收音測試",
+      "summary_zh_tw": "總結專輯新曲部分已演唱完畢，接著準備補唱單曲〈ラッキーセブンスホイッスル〉並測試加濕器對麥克風的影響。",
+      "clips": []
+    },
+    {
+      "chapter_index": 12,
+      "start_seconds": 5107,
+      "end_seconds": 5435,
+      "title_zh_tw": "演唱會二次先行再提醒、《バーチャルさんはみている》限時配信與電腦軟體話題",
+      "summary_zh_tw": "再次提醒 1 月 10 日演唱會二次先行與周邊資訊，順帶聊到《バーチャルさんはみている》限時公開，以及電腦沒有 Office 只能開 PDF、正猶豫要買哪套文書軟體的日常煩惱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 13,
+      "start_seconds": 5653,
+      "end_seconds": 5860,
+      "title_zh_tw": "全曲目演唱完畢謝幕與會限感謝",
+      "summary_zh_tw": "慶祝順利唱完整張專輯《Pulse》全曲目，向觀眾與新加入會員道謝，最後帶著麥克風小插曲輕鬆收尾下播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w2-b005",
+  "source_generated_at": "2026-12-13T21:58:00Z"
+}

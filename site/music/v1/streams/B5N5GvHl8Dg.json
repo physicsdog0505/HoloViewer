@@ -1,0 +1,110 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "B5N5GvHl8Dg",
+  "channel_id": "UCFTLzh12_nrtzqBPsTCqenA",
+  "channel_name": "Aki Rosenthal",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌謡曲縛り歌枠】第13夜 | スナックアキロゼの #火曜に歌謡曲 /Japanese old CITY POP【Aki Rosenthal/ホロライブ】",
+  "published_at": "2022-12-06T15:23:27Z",
+  "duration_seconds": 4295,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Aki Rosenthal"
+  ],
+  "stream_summary_zh_tw": "亞綺·羅森塔爾「Snack Akirose」第 13 夜歌謠曲限定歌回，相隔兩週再次開店，以較多輕鬆小酌雜談搭配經典昭和名曲與演歌，共演唱 3 首歌曲並慶祝頻道訂閱突破 72 萬人。",
+  "track_count": 3,
+  "playable_track_count": 3,
+  "talk_chapter_count": 4,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_dfc196231b",
+      "start_seconds": 1059,
+      "end_seconds": 1241,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "薔薇は美しく散る",
+      "title_canonical": "薔薇は美しく散る",
+      "original_artist": "鈴木宏子",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_bbd82137e8",
+      "start_seconds": 2749,
+      "end_seconds": 2972,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "踊り子",
+      "title_canonical": "踊り子",
+      "original_artist": "村下孝蔵",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_af3e4f44d7",
+      "start_seconds": 3695,
+      "end_seconds": 3960,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "夜桜お七",
+      "title_canonical": "夜桜お七",
+      "original_artist": "坂本冬美",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 1058,
+      "title_zh_tw": "開場乾杯與 72 萬訂閱慶祝",
+      "summary_zh_tw": "久違兩週開張與觀眾乾杯，感謝粉絲支持使頻道突破 72 萬訂閱，並聊到幕張展覽館演唱會與 ARK 話題。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1242,
+      "end_seconds": 2748,
+      "title_zh_tw": "懷舊動畫、工作緊張應援與黛薇夫人節目預告",
+      "summary_zh_tw": "聊《航海王》、鼓勵隔天要簡報的觀眾、分享與桃色幸運草Z及 IKKO 合作的回憶，並預告明天將與黛薇夫人合作節目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 2973,
+      "end_seconds": 3694,
+      "title_zh_tw": "樂器經驗談",
+      "summary_zh_tw": "從《踊り子》聊到對街頭手風琴的憧憬，並分享自己曾學過電子琴、長笛、法國號與電子鼓等樂器經驗。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 3961,
+      "end_seconds": 4295,
+      "title_zh_tw": "結尾預告與道別",
+      "summary_zh_tw": "預告隔日新影片與直播行程，感謝觀眾捧場並相約下週二再見。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b033",
+  "source_generated_at": "2026-12-14T05:38:00Z"
+}

@@ -1,0 +1,726 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "OsIYf9cSw5k",
+  "channel_id": "UCqm3BQLlJfvkTsX_hvm0UmA",
+  "channel_name": "Tsunomaki Watame",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】110万人目指して歌う！Singing till reach 1.1 million!!!【角巻わため/ホロライブ４期生】",
+  "published_at": "2021-11-11T19:11:29Z",
+  "duration_seconds": 20684,
+  "category": "endurance_karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Tsunomaki Watame"
+  ],
+  "stream_summary_zh_tw": "角卷綿芽以達成 110 萬訂閱為目標的長篇耐久歌回直播，全場歷時近 5 小時 45 分鐘，共演唱 40 首歌曲。直播期間穿插多次「綿芽籤（わためくじ）」猜訂閱尾數互動，並獲得 Tsukumo Sana、Takanashi Kiara 與 Gawr Gura 等成員應援。最終在〈曇天羊〉前後成功突破 110 萬訂閱大關，感動落淚並以原創曲〈愛昧ショコラーテ〉溫馨收尾，同時提醒粉絲把握當晚截止的 1st 個人演唱會重播期限。",
+  "track_count": 40,
+  "playable_track_count": 40,
+  "talk_chapter_count": 7,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_8ca26acd60",
+      "start_seconds": 1032,
+      "end_seconds": 1349,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "カブトムシ",
+      "title_canonical": "カブトムシ",
+      "original_artist": "aiko",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_796b330dd6",
+      "start_seconds": 1830,
+      "end_seconds": 2053,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "CHERRY",
+      "title_canonical": "CHE.R.RY",
+      "original_artist": "YUI",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_34151fd1a2",
+      "start_seconds": 2120,
+      "end_seconds": 2396,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "チェリー",
+      "title_canonical": "チェリー",
+      "original_artist": "スピッツ",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_46ed5a8beb",
+      "start_seconds": 2470,
+      "end_seconds": 2706,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "さくらんぼ",
+      "title_canonical": "さくらんぼ",
+      "original_artist": "大塚愛",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_e9f3439bf6",
+      "start_seconds": 2864,
+      "end_seconds": 3155,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "fragile",
+      "title_canonical": "fragile",
+      "original_artist": "Every Little Thing",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_b6f6dbf16e",
+      "start_seconds": 3310,
+      "end_seconds": 3483,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "じょいふる",
+      "title_canonical": "じょいふる",
+      "original_artist": "いきものがかり",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_3220631da0",
+      "start_seconds": 3700,
+      "end_seconds": 3988,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "GLAMOROUS SKY",
+      "title_canonical": "GLAMOROUS SKY",
+      "original_artist": "NANA starring MIKA NAKASHIMA",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_de031500d0",
+      "start_seconds": 4183,
+      "end_seconds": 4383,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シル・ヴ・プレジデント",
+      "title_canonical": "シル・ヴ・プレジデント",
+      "original_artist": "P丸様。",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_62b9d99249",
+      "start_seconds": 4601,
+      "end_seconds": 4896,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハロ／ハワユ",
+      "title_canonical": "ハロ／ハワユ",
+      "original_artist": "ナノウ",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_48d256a8eb",
+      "start_seconds": 5325,
+      "end_seconds": 5573,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "空想科学少年",
+      "title_canonical": "空想科学少年",
+      "original_artist": "ポルノグラフィティ",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_646b7a3d51",
+      "start_seconds": 5772,
+      "end_seconds": 6088,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "サボテン",
+      "title_canonical": "サボテン",
+      "original_artist": "ポルノグラフィティ",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_5a2c63ecbb",
+      "start_seconds": 6342,
+      "end_seconds": 6620,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夜に駆ける",
+      "title_canonical": "夜に駆ける",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_2906c69e8b",
+      "start_seconds": 6811,
+      "end_seconds": 7108,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "LOVE PHANTOM",
+      "title_canonical": "LOVE PHANTOM",
+      "original_artist": "B'z",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_8040faa800",
+      "start_seconds": 7240,
+      "end_seconds": 7285,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Happy Birthday to You",
+      "title_canonical": "Happy Birthday to You",
+      "original_artist": "Traditional",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "即興清唱短版祝賀觀眾生日",
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_8d17bf61db",
+      "start_seconds": 7451,
+      "end_seconds": 7731,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ギラギラ",
+      "title_canonical": "ギラギラ",
+      "original_artist": "Ado",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_be9132c6fa",
+      "start_seconds": 7950,
+      "end_seconds": 8214,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "残酷な天使のテーゼ",
+      "title_canonical": "残酷な天使のテーゼ",
+      "original_artist": "高橋洋子",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_e65c2ac6f5",
+      "start_seconds": 8530,
+      "end_seconds": 8735,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヤッターマンの歌",
+      "title_canonical": "ヤッターマンの歌",
+      "original_artist": "山本まさゆき / 少年少女合唱団みずうみ",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_0bd6a97b93",
+      "start_seconds": 8833,
+      "end_seconds": 9045,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "CHA-LA HEAD-CHA-LA",
+      "title_canonical": "CHA-LA HEAD-CHA-LA",
+      "original_artist": "影山ヒロノブ",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 19,
+      "song_id": "song_5dc1d6a038",
+      "start_seconds": 9451,
+      "end_seconds": 9814,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ダイアモンド クレバス",
+      "title_canonical": "ダイアモンド クレバス",
+      "original_artist": "シェリル・ノーム starring May'n",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 20,
+      "song_id": "song_d8ded98997",
+      "start_seconds": 9920,
+      "end_seconds": 10246,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "心拍数♯0822",
+      "title_canonical": "心拍数♯0822",
+      "original_artist": "蝶々P",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 21,
+      "song_id": "song_d63bcaa5e9",
+      "start_seconds": 10591,
+      "end_seconds": 10800,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "さぁ",
+      "title_canonical": "さぁ",
+      "original_artist": "SURFACE",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 22,
+      "song_id": "song_41242330b8",
+      "start_seconds": 10930,
+      "end_seconds": 11145,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ええねん",
+      "title_canonical": "ええねん",
+      "original_artist": "ウルフルズ",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 23,
+      "song_id": "song_566fa35376",
+      "start_seconds": 11580,
+      "end_seconds": 11867,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "楽園ベイベー",
+      "title_canonical": "楽園ベイベー",
+      "original_artist": "RIP SLYME",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 24,
+      "song_id": "song_7a4ba89ac2",
+      "start_seconds": 12005,
+      "end_seconds": 12230,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "かつて天才だった俺たちへ",
+      "title_canonical": "かつて天才だった俺たちへ",
+      "original_artist": "Creepy Nuts",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 25,
+      "song_id": "song_bb5d3277ee",
+      "start_seconds": 12340,
+      "end_seconds": 12559,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "バビロン",
+      "title_canonical": "バビロン",
+      "original_artist": "トーマ",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 26,
+      "song_id": "song_a716d2f5ca",
+      "start_seconds": 12636,
+      "end_seconds": 12665,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "負けないで",
+      "title_canonical": "負けないで",
+      "original_artist": "ZARD",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "短版清唱片段",
+      "clips": []
+    },
+    {
+      "track_index": 27,
+      "song_id": "song_6c01255c9d",
+      "start_seconds": 12716,
+      "end_seconds": 12953,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "乙女解剖",
+      "title_canonical": "乙女解剖",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 28,
+      "song_id": "song_44f5880ae8",
+      "start_seconds": 13076,
+      "end_seconds": 13329,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ガッツだぜ!!",
+      "title_canonical": "ガッツだぜ!!",
+      "original_artist": "ウルフルズ",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 29,
+      "song_id": "song_f686f5e847",
+      "start_seconds": 13522,
+      "end_seconds": 13793,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "キセキ",
+      "title_canonical": "キセキ",
+      "original_artist": "GReeeeN",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 30,
+      "song_id": "song_0f9dce86eb",
+      "start_seconds": 13894,
+      "end_seconds": 13920,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "走れ！",
+      "title_canonical": "走れ！",
+      "original_artist": "ももいろクローバー",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "即興短版清唱",
+      "clips": []
+    },
+    {
+      "track_index": 31,
+      "song_id": "song_276c6f640f",
+      "start_seconds": 13951,
+      "end_seconds": 14218,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "三日月",
+      "title_canonical": "三日月",
+      "original_artist": "絢香",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 32,
+      "song_id": "song_9262b36ed8",
+      "start_seconds": 14835,
+      "end_seconds": 15113,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ネトゲ廃人シュプレヒコール",
+      "title_canonical": "ネトゲ廃人シュプレヒコール",
+      "original_artist": "さつき が てんこもり",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 33,
+      "song_id": "song_5c1933c9ea",
+      "start_seconds": 15345,
+      "end_seconds": 15559,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "歩いて帰ろう",
+      "title_canonical": "歩いて帰ろう",
+      "original_artist": "斉藤和義",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 34,
+      "song_id": "song_aa09125c26",
+      "start_seconds": 16075,
+      "end_seconds": 16303,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "sweet night, sweet time...",
+      "title_canonical": "sweet night, sweet time...",
+      "original_artist": "角巻わため",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 35,
+      "song_id": "song_1e3d77f331",
+      "start_seconds": 16515,
+      "end_seconds": 16698,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "キューティーハニー",
+      "title_canonical": "キューティーハニー",
+      "original_artist": "倖田來未",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "倖田來未翻唱版本",
+      "clips": []
+    },
+    {
+      "track_index": 36,
+      "song_id": "song_79e7f1c82f",
+      "start_seconds": 17325,
+      "end_seconds": 17543,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "踊",
+      "title_canonical": "踊",
+      "original_artist": "Ado",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 37,
+      "song_id": "song_797f1e86ee",
+      "start_seconds": 17835,
+      "end_seconds": 18023,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヴァンパイア",
+      "title_canonical": "ヴァンパイア",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "提到因看到 Takanashi Kiara 曾翻唱而選唱",
+      "clips": []
+    },
+    {
+      "track_index": 38,
+      "song_id": "song_40d9c6c3aa",
+      "start_seconds": 18158,
+      "end_seconds": 18402,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Rising Hope",
+      "title_canonical": "Rising Hope",
+      "original_artist": "LiSA",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 39,
+      "song_id": "song_8b4452cffd",
+      "start_seconds": 18645,
+      "end_seconds": 18901,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "曇天羊",
+      "title_canonical": "曇天羊",
+      "original_artist": "角巻わため feat. Mori Calliope",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "於此曲前後正式突破 110 萬訂閱",
+      "clips": []
+    },
+    {
+      "track_index": 40,
+      "song_id": "song_7521039a58",
+      "start_seconds": 19835,
+      "end_seconds": 20113,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "愛昧ショコラーテ",
+      "title_canonical": "愛昧ショコラーテ",
+      "original_artist": "角巻わため",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "達成 110 萬訂閱後的最後安可感謝曲",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 1032,
+      "title_zh_tw": "開場問候與 110 萬耐久說明",
+      "summary_zh_tw": "向大家打招呼並介紹今天準備的「綿芽籤」等耐久企劃素材。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 14220,
+      "end_seconds": 14835,
+      "title_zh_tw": "綿芽籤（109.8 萬）與聊天室互動",
+      "summary_zh_tw": "回顧目前已唱曲目並進行 1,098,036 訂閱的綿芽籤猜數字遊戲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 15560,
+      "end_seconds": 16075,
+      "title_zh_tw": "腹肌痠痛與聊天室凍結雜談",
+      "summary_zh_tw": "笑稱唱到腹肌都快裂成八塊，並重整一度卡住的聊天室。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 16700,
+      "end_seconds": 17325,
+      "title_zh_tw": "洗手間休息、綿芽籤（109.9 萬）與 Sana 應援",
+      "summary_zh_tw": "短暫去洗手間後進行 1,099,063 訂閱的綿芽籤，看到 Tsukumo Sana 在聊天室加油感到十分開心。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 17543,
+      "end_seconds": 17835,
+      "title_zh_tw": "感謝 Kiara 應援推文",
+      "summary_zh_tw": "看到 Takanashi Kiara 幫忙推文應援而深受感動，決定演唱〈ヴァンパイア〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 18901,
+      "end_seconds": 19835,
+      "title_zh_tw": "突破 110 萬訂閱慶祝與綿芽籤",
+      "summary_zh_tw": "正式突破 110 萬訂閱並感動落淚，進行 1,100,135 的綿芽籤，感謝ふーみ媽媽、Kiara、Gura 與所有觀眾。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 20113,
+      "end_seconds": 20672,
+      "title_zh_tw": "紀念截圖與 1st 個人演唱會提醒",
+      "summary_zh_tw": "與觀眾一起截圖留念，並提醒當晚 23:59 是 1st 個人演唱會存檔最後觀看期限後道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b066",
+  "source_generated_at": "2026-12-14T08:35:00Z"
+}

@@ -1,0 +1,196 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "SSuRtcLXA0s",
+  "channel_id": "UCjLEmnpCNeisMxy134KPwWw",
+  "channel_name": "Kobo Kanaeru",
+  "group": "ID",
+  "member_status": "active",
+  "title": "【3D Live】KOBO BABY PARTY !!!! GUGU GAGA BABU BABU ???!!! #Kobo3rdAnniversary",
+  "published_at": "2025-03-27T16:07:11Z",
+  "duration_seconds": 3933,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Kobo Kanaeru",
+    "姫森ルーナ",
+    "Airani Iofifteen",
+    "Takanashi Kiara",
+    "Koseki Bijou",
+    "Mori Calliope",
+    "YAGOO",
+    "Arsy Widianto"
+  ],
+  "stream_summary_zh_tw": "本場為 Kobo Kanaeru 的三週年紀念 3D Live《KOBO BABY PARTY》，結合音樂劇式情境短劇與多組跨界嘉賓演出，共獻唱 7 首歌曲。開場先以酷帥版「Cebo」獻唱〈HELP!!〉並獲 natori 助陣，隨後因詛咒變成小寶寶，在 Takanashi Kiara 照顧下與姬森璐娜、Airani Iofifteen、古石碧珠在幼稚園大唱〈ミチノチモシーキミノキモチ〉、與森美聲合唱〈マル・マル・モリ・モリ!〉，也帶來全新原創曲〈Mandi Biar Wangi ☆ Washa Washa!〉。尾聲恢復原狀並宣傳三週年紀念玩偶「Cilus」後，更邀來印尼歌手 Arsy Widianto 驚喜合唱情歌〈Bahaya〉畫下圓滿句點。",
+  "track_count": 7,
+  "playable_track_count": 7,
+  "talk_chapter_count": 5,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_877874cfd2",
+      "start_seconds": 239,
+      "end_seconds": 438,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "HELP!!",
+      "title_canonical": "HELP!!",
+      "original_artist": "Kobo Kanaeru",
+      "singers": [
+        "Kobo Kanaeru"
+      ],
+      "version_note": "帥氣版「Cebo」演唱（natori 驚喜助陣）",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_e240c5cd62",
+      "start_seconds": 1449,
+      "end_seconds": 1672,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ミチノチモシーキミノキモチ",
+      "title_canonical": "ミチノチモシーキミノキモチ",
+      "original_artist": "チモシー (CV.森永千才)",
+      "singers": [
+        "Kobo Kanaeru",
+        "Himemori Luna",
+        "Airani Iofifteen",
+        "Takanashi Kiara",
+        "Koseki Bijou"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_ae51c7973e",
+      "start_seconds": 1756,
+      "end_seconds": 1980,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Mandi Biar Wangi ☆ Washa Washa!",
+      "title_canonical": "Mandi Biar Wangi ☆ Washa Washa!",
+      "original_artist": "Kobo Kanaeru",
+      "singers": [
+        "Kobo Kanaeru"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_e532923ee4",
+      "start_seconds": 2149,
+      "end_seconds": 2382,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "マル・マル・モリ・モリ!",
+      "title_canonical": "マル・マル・モリ・モリ!",
+      "original_artist": "薫と友樹、たまにムック。",
+      "singers": [
+        "Kobo Kanaeru",
+        "Mori Calliope",
+        "YAGOO"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_ddc7122730",
+      "start_seconds": 2454,
+      "end_seconds": 2705,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ステキな日曜日〜Gyu Gyu グッデイ!〜",
+      "title_canonical": "ステキな日曜日〜Gyu Gyu グッデイ!〜",
+      "original_artist": "芦田愛菜",
+      "singers": [
+        "Kobo Kanaeru"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_03fbc9124f",
+      "start_seconds": 2715,
+      "end_seconds": 2958,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ツナガルコネクト",
+      "title_canonical": "ツナガルコネクト",
+      "original_artist": "天王寺璃奈 (CV.田中ちえ美)",
+      "singers": [
+        "Kobo Kanaeru"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_0520cfcb87",
+      "start_seconds": 3229,
+      "end_seconds": 3480,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Bahaya",
+      "title_canonical": "Bahaya",
+      "original_artist": "Arsy Widianto & Tiara Andini",
+      "singers": [
+        "Kobo Kanaeru",
+        "Arsy Widianto"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 238,
+      "title_zh_tw": "帥氣版「Cebo」開場自彈自唱前導短劇",
+      "summary_zh_tw": "Kobo 化身酷帥男聲版的「Cebo」登場，一邊讀聊天室一邊假裝不擅長唱歌，在觀眾起鬨下拿起吉他準備獻唱一曲（並提及受到 natori 的鼓勵）。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 439,
+      "end_seconds": 1448,
+      "title_zh_tw": "變身小寶寶、Kiara 媽媽與幼稚園猜畫遊戲",
+      "summary_zh_tw": "天氣突然轉陰打雷後 Kobo 受到詛咒變成只會說嬰兒語的小寶寶；Takanashi Kiara 作為保母媽媽登場把她帶回幼稚園教室，與姬森璐娜、Airani Iofifteen、古石碧珠一同自我介紹並玩起猜畫遊戲爭奪大蛋糕，最後大家決定一起唱歌和好。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1981,
+      "end_seconds": 2148,
+      "title_zh_tw": "森美聲爸爸登場與解除詛咒訓練",
+      "summary_zh_tw": "森美聲登場祝賀 Kobo 三週年，發現她中了變回小寶寶的詛咒後，鼓勵她雖然暫時不能正常說話，但還是能靠唱歌跳舞進行偶像特訓，隨即邀請她一起登台合唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2959,
+      "end_seconds": 3228,
+      "title_zh_tw": "詛咒解除、三週年玩偶宣傳與 Arsy Widianto 驚喜登場",
+      "summary_zh_tw": "Kobo 終於解除詛咒恢復說話能力與原本服裝，趁勢宣傳三週年紀念「Cilus」玩偶周邊並宣布節目進入尾聲；隨後印尼歌手 Arsy Widianto 驚喜現身與 Kobo 演起失憶重逢小劇場，為壓軸合唱鋪陳。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 3481,
+      "end_seconds": 3933,
+      "title_zh_tw": "與 Arsy Widianto 賽後訪談、道別與片尾彩蛋",
+      "summary_zh_tw": "兩人聊起方才演出宛如電影男女主角的默契、音樂創作與戀愛觀，接著搞笑比身高與擊掌後道別；Kobo 再次宣傳三週年紀念玩偶並向觀眾致謝收播，片尾並附上一小段幕後語音彩蛋。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w2-b025",
+  "source_generated_at": "2026-12-14T03:43:00Z"
+}

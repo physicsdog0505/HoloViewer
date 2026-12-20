@@ -1,0 +1,294 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "393MVuGi41Q",
+  "channel_id": "UCp6993wxpyDPHUpavwDFqgg",
+  "channel_name": "Tokino Sora",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】お歌の時間です！楽しんでいこう【ときのそら/ホロライブ】",
+  "published_at": "2026-10-04T17:07:12Z",
+  "duration_seconds": 6591,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Tokino Sora"
+  ],
+  "stream_summary_zh_tw": "時乃空使用「hololive raku」進行的歌回直播，從翻唱專輯與個人原創曲中精選〈ロマンスの神様〉、〈太陽系デスコ〉、〈キラメキ MODE！〉、〈エイリアンエイリアン〉與壓軸〈スタースタースタート〉等 13 首歌曲，並穿插詳盡的演唱會門票與九週年紀念週邊宣傳。",
+  "track_count": 13,
+  "playable_track_count": 13,
+  "talk_chapter_count": 7,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_b88df777d3",
+      "start_seconds": 521,
+      "end_seconds": 795,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ロマンスの神様",
+      "title_canonical": "ロマンスの神様",
+      "original_artist": "広瀬香美",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_dd9f9781fe",
+      "start_seconds": 1071,
+      "end_seconds": 1255,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "スキ⇄スキ☆うろぼろす",
+      "title_canonical": "スキ⇄スキ☆うろぼろす",
+      "original_artist": "ときのそら",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_83dfb1823c",
+      "start_seconds": 1649,
+      "end_seconds": 1855,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "太陽系デスコ",
+      "title_canonical": "太陽系デスコ",
+      "original_artist": "ナユタン星人",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_03f475f8b5",
+      "start_seconds": 2066,
+      "end_seconds": 2255,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "キラメキ MODE！ feat.響咲リオナ",
+      "title_canonical": "キラメキ MODE！",
+      "original_artist": "ときのそら",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": "Solo ver.",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_d636880729",
+      "start_seconds": 2456,
+      "end_seconds": 2650,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "エレクトリカル・サーフィン",
+      "title_canonical": "エレクトリカル・サーフィン",
+      "original_artist": "ときのそら",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_12244b6d90",
+      "start_seconds": 2985,
+      "end_seconds": 3168,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "エイリアンエイリアン",
+      "title_canonical": "エイリアンエイリアン",
+      "original_artist": "ナユタン星人",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_f50ecd266f",
+      "start_seconds": 3568,
+      "end_seconds": 3775,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Dancing Reed",
+      "title_canonical": "Dancing Reed",
+      "original_artist": "ときのそら",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_bcc480a19c",
+      "start_seconds": 3937,
+      "end_seconds": 4164,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "そんな雨の日には",
+      "title_canonical": "そんな雨の日には",
+      "original_artist": "ときのそら",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_9591dadddf",
+      "start_seconds": 4289,
+      "end_seconds": 4446,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ほしのふるにわ",
+      "title_canonical": "ほしのふるにわ",
+      "original_artist": "ときのそら",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_baf6a06be2",
+      "start_seconds": 4694,
+      "end_seconds": 4955,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ユメゾラ☆ファンファーレ",
+      "title_canonical": "ユメゾラ☆ファンファーレ",
+      "original_artist": "ときのそら",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_a9a70f1704",
+      "start_seconds": 5552,
+      "end_seconds": 5765,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "はじまりは一直線",
+      "title_canonical": "はじまりは一直線",
+      "original_artist": "ときのそら",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_359048e78d",
+      "start_seconds": 5876,
+      "end_seconds": 6015,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "デジタリックリリック",
+      "title_canonical": "デジタリックリリック",
+      "original_artist": "ときのそら",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_b6ef176af9",
+      "start_seconds": 6248,
+      "end_seconds": 6455,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "スタースタースタート",
+      "title_canonical": "スタースタースタート",
+      "original_artist": "ときのそら",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 520,
+      "title_zh_tw": "開場暖身與 raku 舞台角度調整",
+      "summary_zh_tw": "測試「hololive raku」舞台視角，說明今天會從翻唱專輯與原創曲中選歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 796,
+      "end_seconds": 1070,
+      "title_zh_tw": "演唱會一般售票情報說明",
+      "summary_zh_tw": "介紹即將到來的實體演唱會日夜場門票餘票與學生優惠票資訊。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1256,
+      "end_seconds": 1648,
+      "title_zh_tw": "九週年紀念週邊與專屬麥克風分享",
+      "summary_zh_tw": "介紹九週年紀念週邊語音特典，並展示應用中專用的 2022 禮服麥克風。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2651,
+      "end_seconds": 2984,
+      "title_zh_tw": "現場樂團編排與應援 Call 練習提示",
+      "summary_zh_tw": "說明這次演唱會搭配現場樂團將注重互動與應援，提醒觀眾可先複習幾首高燃偶像曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 3169,
+      "end_seconds": 3567,
+      "title_zh_tw": "票價席次建議與數位翻唱單曲推薦",
+      "summary_zh_tw": "詳細比較 A 席、S 席與學生票價並推薦聽眾複習數位發行翻唱曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 4956,
+      "end_seconds": 5551,
+      "title_zh_tw": "購票平台說明與觀眾問答互動",
+      "summary_zh_tw": "解答各購票平台的席次差異與轉售票資訊，鼓勵大家量力而為到場支持。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 6456,
+      "end_seconds": 6590,
+      "title_zh_tw": "結尾道別與新影片預告",
+      "summary_zh_tw": "結束今日歌回並預告近期將公開的新影片，感謝觀眾收看後道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w1-b004",
+  "source_generated_at": "2026-12-13T17:02:00Z"
+}

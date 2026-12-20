@@ -1,0 +1,505 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "Kib9k58WLn0",
+  "channel_id": "UC0TXe_LYZ4scaW2XMyi5_kw",
+  "channel_name": "AZKi",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【3D LIVE】AZKi 8th Birthday Live \"Cross Over\" 新衣装お披露目＆重大告知【#AZKi生誕ライブ2026】",
+  "published_at": "2026-07-01T12:22:34Z",
+  "duration_seconds": 4666,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "description",
+  "participants": [
+    "AZKi",
+    "IRyS",
+    "Otonose Kanade",
+    "Tokoyami Towa",
+    "Isaki Riona",
+    "Robocosan",
+    "Mizumiya Su",
+    "Suzuki Konomi"
+  ],
+  "stream_summary_zh_tw": "AZKi 八週年紀念 3D 生日演唱會「Cross Over ～平成 vs 令和 アニソン歌合戦～」，由 AZKi 攜手 IRyS、音乃瀬奏、常闇トワ、響咲リオナ、ロボ子さん、水宮枢分成平成紅隊與令和藍隊展開動畫歌曲對決，後半段公開全新小惡魔造型，並邀請原唱歌手鈴木このみ擔任驚喜嘉賓合唱與發表原創合作新曲〈最強未来衝動〉。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 4,
+  "clip_count": 20,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_be9132c6fa",
+      "start_seconds": 462,
+      "end_seconds": 730,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "残酷な天使のテーゼ / 高橋洋子 (ゲスト : IRyS)",
+      "title_canonical": "残酷な天使のテーゼ",
+      "original_artist": "高橋洋子",
+      "singers": [
+        "AZKi",
+        "IRyS"
+      ],
+      "version_note": "3D Live Cover",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_ff9563559e",
+      "start_seconds": 763,
+      "end_seconds": 1020,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "One Last Kiss / 宇多田ヒカル (ゲスト : 音乃瀬奏)",
+      "title_canonical": "One Last Kiss",
+      "original_artist": "宇多田ヒカル",
+      "singers": [
+        "AZKi",
+        "Otonose Kanade"
+      ],
+      "version_note": "3D Live Cover",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_2c4da3a778",
+      "start_seconds": 1092,
+      "end_seconds": 1360,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Don't say \"lazy\" / 桜高軽音部 (ゲスト : 常闇トワ)",
+      "title_canonical": "Don't say \"lazy\"",
+      "original_artist": "桜高軽音部",
+      "singers": [
+        "AZKi",
+        "Tokoyami Towa"
+      ],
+      "version_note": "3D Live Cover",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_a2370fa298",
+      "start_seconds": 1396,
+      "end_seconds": 1660,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "星座になれたら / 結束バンド (ゲスト : 響咲リオナ)",
+      "title_canonical": "星座になれたら",
+      "original_artist": "結束バンド",
+      "singers": [
+        "AZKi",
+        "Isaki Riona"
+      ],
+      "version_note": "3D Live Cover",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_d4d5fc7ade",
+      "start_seconds": 1732,
+      "end_seconds": 2000,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Agape / メロキュア (ゲスト : ロボ子さん)",
+      "title_canonical": "Agape",
+      "original_artist": "メロキュア",
+      "singers": [
+        "AZKi",
+        "Robocosan"
+      ],
+      "version_note": "3D Live Cover",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_4510d546ce",
+      "start_seconds": 2056,
+      "end_seconds": 2235,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "トウキョウ・シャンディ・ランデブ / MAISONdes (ゲスト : 水宮枢)",
+      "title_canonical": "トウキョウ・シャンディ・ランデヴ",
+      "original_artist": "MAISONdes",
+      "singers": [
+        "AZKi",
+        "Mizumiya Su"
+      ],
+      "version_note": "3D Live Cover",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_01fa37e5d4",
+      "start_seconds": 2316,
+      "end_seconds": 2580,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "only my railgun / fripSide (ゲスト : IRyS , 常闇トワ , ロボ子さん)",
+      "title_canonical": "only my railgun",
+      "original_artist": "fripSide",
+      "singers": [
+        "AZKi",
+        "IRyS",
+        "Tokoyami Towa",
+        "Robocosan"
+      ],
+      "version_note": "3D Live Cover",
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_be8a0957eb",
+      "start_seconds": 2607,
+      "end_seconds": 2840,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "青のすみか (ゲスト : 音乃瀬奏 , 響咲リオナ , 水宮枢)",
+      "title_canonical": "青のすみか",
+      "original_artist": "キタニタツヤ",
+      "singers": [
+        "AZKi",
+        "Otonose Kanade",
+        "Isaki Riona",
+        "Mizumiya Su"
+      ],
+      "version_note": "3D Live Cover",
+      "clips": [
+        {
+          "clip_video_id": "8YKqnz3lCcs",
+          "title": "【にじホロ】青のすみかの違い【AZKi/響咲リオナ/水宮枢/音乃瀬奏/星導ショウ/ホロライブ/にじさんじ/切り抜き】",
+          "channel_name": "あいらV【Vtuber切り抜き】",
+          "published_at": null,
+          "duration_seconds": 13,
+          "source_start_seconds": 2607,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_46127a0dd6",
+      "start_seconds": 3070,
+      "end_seconds": 3340,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Redo / 鈴木このみ (ゲスト : 鈴木このみ)",
+      "title_canonical": "Redo",
+      "original_artist": "鈴木このみ",
+      "singers": [
+        "AZKi",
+        "Suzuki Konomi"
+      ],
+      "version_note": "3D Live Duet with Original Artist",
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_300628f6e0",
+      "start_seconds": 3649,
+      "end_seconds": 3967,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "最強未来衝動 / AZKi & 鈴木このみ (ゲスト : 鈴木このみ)",
+      "title_canonical": "最強未来衝動",
+      "original_artist": "AZKi & 鈴木このみ",
+      "singers": [
+        "AZKi",
+        "Suzuki Konomi"
+      ],
+      "version_note": "Original Song World Premiere",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 340,
+      "end_seconds": 455,
+      "title_zh_tw": "開場問候與平成令和動畫歌合戰說明",
+      "summary_zh_tw": "AZKi 介紹八週年生日演唱會主題「Cross Over」，說明平成紅隊與令和藍隊的動畫歌曲對決規則並揭開序幕。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 2851,
+      "end_seconds": 3065,
+      "title_zh_tw": "歌合戰結果揭曉與小惡魔新衣裝公開",
+      "summary_zh_tw": "紅藍兩隊熱唱後舞台燈光融合為紫色象徵平手，AZKi 藉此獲得魔力變身，正式公開全新小惡魔 3D 衣裝。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 3344,
+      "end_seconds": 3645,
+      "title_zh_tw": "特別來賓鈴木このみ訪談與重大告知",
+      "summary_zh_tw": "鈴木このみ與 AZKi 分享兩人因《異世界四重奏3》結緣及私下聚餐趣事，為 AZKi 獻唱生日快樂歌，並宣布推出雙人原創合作新曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 3970,
+      "end_seconds": 4485,
+      "title_zh_tw": "新曲製作花絮與生誕紀念情報",
+      "summary_zh_tw": "兩人分享閉關兩天共同作詞的幕後故事與鈴木このみ活動預告，隨後 AZKi 發表個人演唱會 Blu-ray、舊譜復刻及 2026 生誕紀念周邊資訊。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "6DkRWBcPT6E",
+      "title": "AZKi8周年的新衣裝是小惡魔衣裝,我想這應該是小魅魔了吧,太可愛了【AZKi】【Hololive中文翻譯】",
+      "channel_name": "瑪魯萊伊 Marulaiiyoo ch.",
+      "published_at": null,
+      "duration_seconds": 114,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "7_rSWt202Pg",
+      "title": "最強未来衝動 - AZKi/鈴木このみ【歌詞中文翻譯】",
+      "channel_name": "Fir3k0",
+      "published_at": null,
+      "duration_seconds": 306,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "9NdyQuD7dQo",
+      "title": "嗯...?【hololive/ホロライブ】【AZKi/響咲リオナ】【vtuber中文翻譯】#shorts",
+      "channel_name": "tako",
+      "published_at": null,
+      "duration_seconds": 38,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "AVOrRnx7sww",
+      "title": "7/1 草コメント数ランキング第2位 #AZKi 0時間58分ごろ",
+      "channel_name": "ホロライブの草コメ",
+      "published_at": null,
+      "duration_seconds": 60,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "BN2NUE4_SK0",
+      "title": "【7月1日】ホロライブ草コメントランキング TOP10 Hololive funny moments ※ネタバレあり",
+      "channel_name": "ホロライブの草コメ",
+      "published_at": null,
+      "duration_seconds": 612,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "CX-nfjegbzc",
+      "title": "あずきちの小悪魔新衣装に大興奮するホロメン達w【ホロライブ切り抜き/AZKi/大空スバル/兎田ぺこら/猫又おかゆ】",
+      "channel_name": "ホロライブ切り抜きSAI【Vtuber切り抜き】",
+      "published_at": null,
+      "duration_seconds": 149,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "EqptmyTFQTw",
+      "title": "AZKi的小惡魔新衣服登場!! ...可惡 我看我的魔力都要被這小惡魔吸清光了啊!!【Hololive中文精華】【AZKi】",
+      "channel_name": "野生的全熟肉G / 野生のこんがり肉G",
+      "published_at": null,
+      "duration_seconds": 109,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "IVXJY2AlAk8",
+      "title": "AZKiの小悪魔新衣装を見たいろはスの反応+超豪華ゲストを召喚するあずきち【AZKi/ホロライブ/切り抜き】",
+      "channel_name": "ホロライブ切りトリch【VTuber切り抜き】",
+      "published_at": null,
+      "duration_seconds": 366,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "LLcdSpepCmU",
+      "title": "最強未来衝動 - AZKi & 鈴木このみ【AZKi / 鈴木このみ】【歌詞中文翻譯】",
+      "channel_name": "Fir3k0",
+      "published_at": null,
+      "duration_seconds": 306,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "NZ1G9MbA5SE",
+      "title": "Pekora, Fubuki, Okayu Were Amazed by Azki's New Outfit, Then Pekora Found Out Zeta Is a Cat?!",
+      "channel_name": "Noises V",
+      "published_at": null,
+      "duration_seconds": 120,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "P-Rhs1zw2Bk",
+      "title": "まさかのエッな新衣装をお披露目し、蠱惑的にファンをメン限に誘惑する小悪魔AZKiまとめ【ホロライブ切り抜き】",
+      "channel_name": "ホロライブ速報【切り抜きch】",
+      "published_at": null,
+      "duration_seconds": 850,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "UrpU0TCp3GU",
+      "title": "【#AZKi生誕ライブ2026】AZKiの新衣装を見たホロメンの反応集【2026.07.02/ホロライブ切り抜き】",
+      "channel_name": "ホロライブ切り抜き/なめたけ",
+      "published_at": null,
+      "duration_seconds": 281,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "WtFgRfE86Iw",
+      "title": "小惡魔AZKiのおしっぽ(り)!【Vtuber遜炮中翻】#azki #切り抜き #vtuber中文 #hololive中文 #ホロライブ #AZKi生誕ライブ2026",
+      "channel_name": "NENE社長の遜炮事務所Δ_所長",
+      "published_at": null,
+      "duration_seconds": 48,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "chqGwDwHv5Y",
+      "title": "【AZKi新衣装】本日お披露目されたあずきちの『小悪魔(サキュバス!?)新衣装』に大興奮するホロメン達の反応まとめw【ホロライブ切り抜き/AZKi/大空スバル/兎田ぺこら/猫又おかゆ】",
+      "channel_name": "ホロライブ切り抜きSAI【Vtuber切り抜き】",
+      "published_at": null,
+      "duration_seconds": 568,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "eJJRYEBehbA",
+      "title": "謎のポーズで入場してくるリオーナ【ホロライブ切り抜き/響咲リオナ/AZKi//FLOW GLOW/DEV_IS】#shorts",
+      "channel_name": "DEV_ISちょきちょき",
+      "published_at": null,
+      "duration_seconds": 18,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "gBENB72FgW8",
+      "title": "最近ルーナを可愛いと思った瞬間の話をする大空スバル【ホロライブ切り抜き】",
+      "channel_name": "ホロライブ切り抜き隊",
+      "published_at": null,
+      "duration_seconds": 170,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "kVBQBp3qMMA",
+      "title": "Iroha Explains Why Her New Merch Costs Only About $2 / OFF SuperChat/皆殿の財布を心配するいろは殿![Kazama Iroha]",
+      "channel_name": "GOZAlish (HOLONIKI)",
+      "published_at": null,
+      "duration_seconds": 897,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "nQZq4NVHhto",
+      "title": "Subaru Reacts To AZKi's New Outfit, Now Interested In Membership (Hololive) [Eng Subs]",
+      "channel_name": "Yura",
+      "published_at": null,
+      "duration_seconds": 174,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "yb4Gj3ipAOw",
+      "title": "와 진짜 미챳지 어흐",
+      "channel_name": "Blue Guppy Ch. 青グッピー",
+      "published_at": null,
+      "duration_seconds": 53,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w1-b009",
+  "source_generated_at": "2026-12-13T17:45:29Z"
+}

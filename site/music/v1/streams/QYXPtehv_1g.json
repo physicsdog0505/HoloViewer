@@ -1,0 +1,174 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "QYXPtehv_1g",
+  "channel_id": "UC1CfXB_kRs3C-zaeTG3oGyg",
+  "channel_name": "Akai Haato",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【 火夜歌枠 】しっとりバラードな気分...🌙#7【ホロライブ/赤井はあと】",
+  "published_at": "2022-12-13T11:16:34Z",
+  "duration_seconds": 4180,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Akai Haato"
+  ],
+  "stream_summary_zh_tw": "赤井はあと週二深夜系列的抒情慢歌歌回（#7），搭配說明欄歌單並透過語音逐字稿補齊每首時間戳，共演唱 8 首抒情名曲與吉卜力經典插曲。",
+  "track_count": 8,
+  "playable_track_count": 8,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_bdc4419b49",
+      "start_seconds": 267,
+      "end_seconds": 590,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "逢いたくていま",
+      "title_canonical": "逢いたくていま",
+      "original_artist": "MISIA",
+      "singers": [
+        "Akai Haato"
+      ],
+      "version_note": "+3キー",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_20b5348ce1",
+      "start_seconds": 704,
+      "end_seconds": 955,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "裸の心",
+      "title_canonical": "裸の心",
+      "original_artist": "あいみょん",
+      "singers": [
+        "Akai Haato"
+      ],
+      "version_note": "+1キー",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_be2ccbbce0",
+      "start_seconds": 1125,
+      "end_seconds": 1345,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "SWEET MEMORIES",
+      "title_canonical": "SWEET MEMORIES",
+      "original_artist": "松田聖子",
+      "singers": [
+        "Akai Haato"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_1f041d138e",
+      "start_seconds": 1586,
+      "end_seconds": 1832,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "だから僕は音楽を辞めた",
+      "title_canonical": "だから僕は音楽を辞めた",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Akai Haato"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_02253d9119",
+      "start_seconds": 2040,
+      "end_seconds": 2330,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "雪の華",
+      "title_canonical": "雪の華",
+      "original_artist": "中島美嘉",
+      "singers": [
+        "Akai Haato"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_e687cac865",
+      "start_seconds": 2782,
+      "end_seconds": 3038,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "サザンカ",
+      "title_canonical": "サザンカ",
+      "original_artist": "SEKAI NO OWARI",
+      "singers": [
+        "Akai Haato"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_aa8fe322a0",
+      "start_seconds": 3207,
+      "end_seconds": 3491,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "テルーの唄",
+      "title_canonical": "テルーの唄",
+      "original_artist": "手嶌葵",
+      "singers": [
+        "Akai Haato"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_89092a853c",
+      "start_seconds": 3600,
+      "end_seconds": 3895,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "世界の約束",
+      "title_canonical": "世界の約束",
+      "original_artist": "倍賞千恵子",
+      "singers": [
+        "Akai Haato"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 266,
+      "title_zh_tw": "開場與抒情歌回介紹",
+      "summary_zh_tw": "赤井はあと向深夜收聽的觀眾問候，說明本次走溫柔抒情慢歌路線。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3896,
+      "end_seconds": 4180,
+      "title_zh_tw": "結尾感想與晚安道別",
+      "summary_zh_tw": "分享演唱吉卜力與抒情曲的感想並向觀眾道晚安。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b032",
+  "source_generated_at": "2026-12-14T05:38:00Z"
+}

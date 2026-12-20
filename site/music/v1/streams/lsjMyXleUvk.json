@@ -1,0 +1,118 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "lsjMyXleUvk",
+  "channel_id": "UCs9_O1tRPMQTHQ-N_L6FU2g",
+  "channel_name": "Takane Lui",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【 ＃ホロクリスマス歌枠リレー 】鳥の私がトリ⁉去年よりもパワーアップしたところみせたい✨【鷹嶺ルイ/ホロライブ】",
+  "published_at": "2023-12-25T13:04:23Z",
+  "duration_seconds": 1336,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Takane Lui"
+  ],
+  "stream_summary_zh_tw": "本場為鷹嶺露依於「holo聖誕歌回接力」中擔任壓軸演出的22分鐘短篇歌回。全場共演唱4首歌曲，涵蓋經典聖誕情歌與冬季抒情名曲，最後以個人原創曲〈ホロホーク〉第一段短版畫下句點，並感謝觀眾與預告後續連動。",
+  "track_count": 4,
+  "playable_track_count": 4,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_99d70ae68b",
+      "start_seconds": 96,
+      "end_seconds": 408,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "クリスマスソング",
+      "title_canonical": "クリスマスソング",
+      "original_artist": "back number",
+      "singers": [
+        "Takane Lui"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_a400f0d541",
+      "start_seconds": 500,
+      "end_seconds": 912,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Everything",
+      "title_canonical": "Everything",
+      "original_artist": "MISIA",
+      "singers": [
+        "Takane Lui"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_293f877244",
+      "start_seconds": 935,
+      "end_seconds": 1180,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Departures ～あなたにおくるアイの歌～",
+      "title_canonical": "Departures ～あなたにおくるアイの歌～",
+      "original_artist": "EGOIST",
+      "singers": [
+        "Takane Lui"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_d3cdd0674c",
+      "start_seconds": 1205,
+      "end_seconds": 1287,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ホロホーク",
+      "title_canonical": "ホロホーク",
+      "original_artist": "鷹嶺ルイ",
+      "singers": [
+        "Takane Lui"
+      ],
+      "version_note": "第一段短版",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 96,
+      "title_zh_tw": "片頭待機BGM與開場問候",
+      "summary_zh_tw": "播放待機音樂後向觀眾打招呼，介紹本次擔任聖誕歌回接力壓軸的演出安排。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 408,
+      "end_seconds": 500,
+      "title_zh_tw": "中場閒聊與訂閱目標宣傳",
+      "summary_zh_tw": "與聊天室互動並宣傳近期的頻道訂閱人數目標。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1287,
+      "end_seconds": 1335,
+      "title_zh_tw": "謝幕致意與連動預告",
+      "summary_zh_tw": "感謝觀眾收看聖誕歌回接力，並預告接下來的聖誕連動企劃。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b005",
+  "source_generated_at": "2026-12-14T06:00:00Z"
+}

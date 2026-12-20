@@ -1,0 +1,204 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "Zpeb6NY5-ug",
+  "channel_id": "UCP0BspO_AMEe3aQqqpo89Dg",
+  "channel_name": "Moona Hoshinova",
+  "group": "ID",
+  "member_status": "active",
+  "title": "【MoonUtau】Holopro song + Announcement!【Archive】",
+  "published_at": "2022-11-25T14:07:27Z",
+  "duration_seconds": 3621,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Moona Hoshinova"
+  ],
+  "stream_summary_zh_tw": "本場為 Moona Hoshinova 的 Hololive 製作組原創曲主題歌回，共演唱 9 首來自 EN、ID 與 JP 成員的原創歌曲（涵蓋 IRyS、Airani Iofifteen、Aki Rosenthal、Pavolia Reine、白上吹雪、Ayunda Risu、AZKi、Gawr Gura 與星街彗星），中段宣布 123 萬訂閱周邊與原創曲《Perisai Jitu》正式數位發行及 MV 公開消息。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 2,
+  "clip_count": 1,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_f5d2aeb2cf",
+      "start_seconds": 196,
+      "end_seconds": 465,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Caesura of Despair",
+      "title_canonical": "Caesura of Despair",
+      "original_artist": "IRyS",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_e0dc347571",
+      "start_seconds": 585,
+      "end_seconds": 850,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Q&A=E | Kyawaii",
+      "title_canonical": "Q&A=E",
+      "original_artist": "Airani Iofifteen",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_63b8e87c66",
+      "start_seconds": 926,
+      "end_seconds": 1188,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "SHALLYIS",
+      "title_canonical": "SHALLYIS",
+      "original_artist": "アキ・ローゼンタール",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_0174737953",
+      "start_seconds": 1322,
+      "end_seconds": 1525,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Gate Open: START!",
+      "title_canonical": "Gate Open: START!",
+      "original_artist": "Pavolia Reine",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": "印尼語版",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_a874be47a3",
+      "start_seconds": 2076,
+      "end_seconds": 2318,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Say!ファンファーレ!",
+      "title_canonical": "Say!ファンファーレ!",
+      "original_artist": "白上フブキ",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_4587c9ea55",
+      "start_seconds": 2374,
+      "end_seconds": 2650,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ALiCE&u",
+      "title_canonical": "ALiCE&u",
+      "original_artist": "Ayunda Risu",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_b1dd184f26",
+      "start_seconds": 2749,
+      "end_seconds": 3020,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "フェリシア",
+      "title_canonical": "フェリシア",
+      "original_artist": "AZKi",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_91b56f3550",
+      "start_seconds": 3110,
+      "end_seconds": 3315,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "REFLECT",
+      "title_canonical": "REFLECT",
+      "original_artist": "Gawr Gura",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_8d46281a7f",
+      "start_seconds": 3391,
+      "end_seconds": 3598,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Bluerose",
+      "title_canonical": "Bluerose",
+      "original_artist": "星街すいせい",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 141,
+      "end_seconds": 196,
+      "title_zh_tw": "開場問候與歌回主題說明",
+      "summary_zh_tw": "向觀眾打招呼並預告本場將演唱 Hololive 製作組原創曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1530,
+      "end_seconds": 2010,
+      "title_zh_tw": "123 萬訂閱周邊介紹與新原創曲發行告知",
+      "summary_zh_tw": "展示 Moona 123 萬訂閱紀念服飾周邊，並宣布新原創曲上架串流平台與動畫 MV 將於本場結束後公開。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "xpALOu35Pus",
+      "title": "Moona Mau Ngasih Pengumuman Penting Malah Ngelawak",
+      "channel_name": "At Da Moment【 RORIN 】",
+      "published_at": null,
+      "duration_seconds": 96,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b034",
+  "source_generated_at": "2026-12-14T06:05:00Z"
+}

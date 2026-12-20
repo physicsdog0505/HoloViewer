@@ -1,0 +1,361 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "G0oBiOivCr4",
+  "channel_id": "UChgTyjG-pdNvxxhdsXfHQ5Q",
+  "channel_name": "Pavolia Reine",
+  "group": "ID",
+  "member_status": "active",
+  "title": "【KARAOKE】1st Acapella Karaoke! Singing BanG Dream Songs【hololiveID 2nd generation】",
+  "published_at": "2021-03-26T15:26:16Z",
+  "duration_seconds": 8275,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Pavolia Reine"
+  ],
+  "stream_summary_zh_tw": "Pavolia Reine 的首次無伴奏清唱（Acapella）歌回，專場演唱《BanG Dream!》各樂團共 18 首原創歌曲，穿插英文、日文與印尼文互動及樂器間奏旁白。",
+  "track_count": 18,
+  "playable_track_count": 18,
+  "talk_chapter_count": 2,
+  "clip_count": 2,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_4dccdeb043",
+      "start_seconds": 682,
+      "end_seconds": 771,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ときめきエクスペリエンス！",
+      "title_canonical": "ときめきエクスペリエンス！",
+      "original_artist": "Poppin'Party",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": "TV size",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_90f5b21787",
+      "start_seconds": 780,
+      "end_seconds": 908,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ティアドロップス",
+      "title_canonical": "ティアドロップス",
+      "original_artist": "Poppin'Party",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_4647cf69cb",
+      "start_seconds": 1078,
+      "end_seconds": 1330,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ぽっぴん’しゃっふる",
+      "title_canonical": "ぽっぴん’しゃっふる",
+      "original_artist": "Poppin'Party",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_3cf3f8a3e9",
+      "start_seconds": 1500,
+      "end_seconds": 1680,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "花園電気ギター！！！",
+      "title_canonical": "花園電気ギター！！！",
+      "original_artist": "Poppin'Party",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_2eb9328f1b",
+      "start_seconds": 1854,
+      "end_seconds": 2114,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "陽だまりロードナイト",
+      "title_canonical": "陽だまりロードナイト",
+      "original_artist": "Roselia",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_e84052455d",
+      "start_seconds": 2282,
+      "end_seconds": 2478,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "That Is How I Roll!",
+      "title_canonical": "That Is How I Roll!",
+      "original_artist": "Afterglow",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_34a5c1e263",
+      "start_seconds": 2660,
+      "end_seconds": 2936,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ゆら・ゆらRing-Dong-Dance",
+      "title_canonical": "ゆら・ゆらRing-Dong-Dance",
+      "original_artist": "Pastel*Palettes",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_0e44f01ddd",
+      "start_seconds": 3177,
+      "end_seconds": 3425,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "EXPOSE 'Burn out!!!'",
+      "title_canonical": "EXPOSE 'Burn out!!!'",
+      "original_artist": "RAISE A SUILEN",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_433d91935b",
+      "start_seconds": 3654,
+      "end_seconds": 3904,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "キミがいなくちゃっ！",
+      "title_canonical": "キミがいなくちゃっ！",
+      "original_artist": "ハロー、ハッピーワールド！",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_1b7d006d61",
+      "start_seconds": 4102,
+      "end_seconds": 4312,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "クインティプル☆すまいる",
+      "title_canonical": "クインティプル☆すまいる",
+      "original_artist": "GBP! スペシャルバンド",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_83e013679a",
+      "start_seconds": 4700,
+      "end_seconds": 4914,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Neo-Aspect",
+      "title_canonical": "Neo-Aspect",
+      "original_artist": "Roselia",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": "TV size (含重唱)",
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_f04153572b",
+      "start_seconds": 5152,
+      "end_seconds": 5446,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "FIRE BIRD",
+      "title_canonical": "FIRE BIRD",
+      "original_artist": "Roselia",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_1698ecb629",
+      "start_seconds": 5808,
+      "end_seconds": 6020,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "キズナミュージック♪",
+      "title_canonical": "キズナミュージック♪",
+      "original_artist": "Poppin'Party",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_7c0176c2a0",
+      "start_seconds": 6328,
+      "end_seconds": 6398,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "天下トーイツ A to Z☆",
+      "title_canonical": "天下トーイツ A to Z☆",
+      "original_artist": "Pastel*Palettes",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": "Game size",
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_437e58f32a",
+      "start_seconds": 6664,
+      "end_seconds": 6874,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "す、好きなんかじゃない！",
+      "title_canonical": "す、好きなんかじゃない！",
+      "original_artist": "Poppin'Party",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_f236fb241e",
+      "start_seconds": 7056,
+      "end_seconds": 7294,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "八月のif",
+      "title_canonical": "八月のif",
+      "original_artist": "Poppin'Party",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_d483a5a677",
+      "start_seconds": 7462,
+      "end_seconds": 7532,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ピコっと！パピっと！！ガルパ☆ピコ！！！",
+      "title_canonical": "ピコっと！パピっと！！ガルパ☆ピコ！！！",
+      "original_artist": "香澄×蘭×彩×友希那×こころ",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_5bf5014dff",
+      "start_seconds": 7742,
+      "end_seconds": 8064,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "STAR BEAT!〜ホシノコドウ〜",
+      "title_canonical": "STAR BEAT!〜ホシノコドウ〜",
+      "original_artist": "Poppin'Party",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 681,
+      "title_zh_tw": "開場與清唱企劃說明",
+      "summary_zh_tw": "介紹首次無伴奏清唱歌回與《BanG Dream!》專屬歌單規則。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 8065,
+      "end_seconds": 8274,
+      "title_zh_tw": "結尾感謝與預告",
+      "summary_zh_tw": "感謝觀眾收聽、說明下次補讀 Super Chat 的安排並預告隔日直播。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "KEgCPSSO_D4",
+      "title": "Pavolia Reine - Kizuna Music(Mix)//Sub Español y Romaji",
+      "channel_name": "Beori Ch. ベオリ",
+      "published_at": null,
+      "duration_seconds": 315,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "dDX-bCCYjBw",
+      "title": "Reine唱《FIRE BIRD》- Roselia(中日歌詞 | with instrumental)【Hololive中文 | Pavolia Reine】",
+      "channel_name": "東巴小熊與阿熊雙人烤肉組Little Kuma's Translations",
+      "published_at": null,
+      "duration_seconds": 323,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b086",
+  "source_generated_at": "2026-12-14T10:35:00Z"
+}

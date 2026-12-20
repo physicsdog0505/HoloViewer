@@ -1,0 +1,285 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "A-_PMN0eoMw",
+  "channel_id": "UCs9_O1tRPMQTHQ-N_L6FU2g",
+  "channel_name": "Takane Lui",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【 お披露目あり！ 】久々に歌うぞ～～～～～～～～～♪【鷹嶺ルイ/ホロライブ】",
+  "published_at": "2024-10-02T12:56:09Z",
+  "duration_seconds": 13335,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "鷹嶺ルイ"
+  ],
+  "stream_summary_zh_tw": "鷹嶺露依附帶告知的歌回直播，前半場包含本篇 8 首與安可 2 首共 10 首歌曲，後半場進行 Super Chat 感謝讀條。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 2,
+  "clip_count": 6,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_98e97da964",
+      "start_seconds": 443,
+      "end_seconds": 710,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "W/X/Y",
+      "title_canonical": "W/X/Y",
+      "original_artist": "Tani Yuuki",
+      "singers": [
+        "鷹嶺ルイ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_8c13379366",
+      "start_seconds": 898,
+      "end_seconds": 1092,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "魔眼ウインク",
+      "title_canonical": "魔眼ウインク",
+      "original_artist": "鷹嶺ルイ",
+      "singers": [
+        "鷹嶺ルイ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_d3cdd0674c",
+      "start_seconds": 1313,
+      "end_seconds": 1500,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ホロホーク",
+      "title_canonical": "ホロホーク",
+      "original_artist": "鷹嶺ルイ",
+      "singers": [
+        "鷹嶺ルイ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_af2d683b2c",
+      "start_seconds": 2084,
+      "end_seconds": 2239,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ずっと一緒",
+      "title_canonical": "ずっと一緒",
+      "original_artist": "キタニタツヤ",
+      "singers": [
+        "鷹嶺ルイ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_93567c2a98",
+      "start_seconds": 2576,
+      "end_seconds": 2755,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "First Cry",
+      "title_canonical": "First Cry",
+      "original_artist": "鷹嶺ルイ",
+      "singers": [
+        "鷹嶺ルイ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_3a46dce6c4",
+      "start_seconds": 2896,
+      "end_seconds": 3145,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "アイマイネス",
+      "title_canonical": "アイマイネス",
+      "original_artist": "鷹嶺ルイ",
+      "singers": [
+        "鷹嶺ルイ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_70a48e9bc6",
+      "start_seconds": 3346,
+      "end_seconds": 3545,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "鬼ノ宴",
+      "title_canonical": "鬼ノ宴",
+      "original_artist": "友成空",
+      "singers": [
+        "鷹嶺ルイ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_a400f0d541",
+      "start_seconds": 3707,
+      "end_seconds": 4100,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Everything",
+      "title_canonical": "Everything",
+      "original_artist": "MISIA",
+      "singers": [
+        "鷹嶺ルイ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_28d77f88f3",
+      "start_seconds": 4473,
+      "end_seconds": 4652,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ひみつのおしごと",
+      "title_canonical": "ひみつのおしごと",
+      "original_artist": "鷹嶺ルイ",
+      "singers": [
+        "鷹嶺ルイ"
+      ],
+      "version_note": "安可曲",
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_40ac90bc0f",
+      "start_seconds": 4853,
+      "end_seconds": 5082,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "夜撫でるメノウ",
+      "title_canonical": "夜撫でるメノウ",
+      "original_artist": "Ayase",
+      "singers": [
+        "鷹嶺ルイ"
+      ],
+      "version_note": "安可曲",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 443,
+      "title_zh_tw": "",
+      "summary_zh_tw": "",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 5140,
+      "end_seconds": 13335,
+      "title_zh_tw": "",
+      "summary_zh_tw": "",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "56tD5FHE8FI",
+      "title": "ルイ姉さんにエスコートされご飯に行ったはじめ番長 可愛いエピソード【ホロライブ切り抜き/鷹嶺ルイ/轟はじめ】",
+      "channel_name": "ばんきちゃ【ホロライブ 轟はじめ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 542,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "IcWlxa5Uz-E",
+      "title": "【雑談】カードショップゲーム&奏の話&GTAの振り返り【鷹嶺ルイ /ホロライブ/切り抜き】",
+      "channel_name": "ホロライブ推し【切り抜き】",
+      "published_at": null,
+      "duration_seconds": 556,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "MSxnYZffQ1M",
+      "title": "らでんちゃんとはじめちゃんのかわいいエピソードを語るルイ姉w【ホロライブ/鷹嶺ルイ/儒烏風亭らでん/轟はじめ/切り抜き】",
+      "channel_name": "切り抜きルイ姉ch【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 165,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Nxrhb6e4rBM",
+      "title": "休假時 玩卡片商店遊戲 把黑心企業時期的61姐一面跑出來了  請加強holo卡片 61姐的牌組~ 不說弱吶~【TCG Card Shop Simulator 】【鷹嶺ルイ】黑心企業 黑心公司",
+      "channel_name": "半熟未生  C.H. turecolor",
+      "published_at": null,
+      "duration_seconds": 419,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "RIerjsrMV08",
+      "title": "카나데의 마마가 되고 싶지 않은 루이모 [홀로라이브/타카네 루이]",
+      "channel_name": "여우무침",
+      "published_at": null,
+      "duration_seconds": 107,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "cEFAK8Cnn9o",
+      "title": "regloss 3d 會後談 轟一 拉電的小故事 不想當奏的媽媽w【鷹嶺ルイ 儒烏風亭らでん /火威 青 /音乃瀬 奏 / 一条 莉々華 /轟 はじめ /ReGLOSS 】 鏍鈿 轟一 莉莉華 1",
+      "channel_name": "半熟未生  C.H. turecolor",
+      "published_at": null,
+      "duration_seconds": 399,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w3-b013",
+  "source_generated_at": "2026-12-14T04:35:00Z"
+}

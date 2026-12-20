@@ -1,0 +1,182 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "zWSCL0rlNV0",
+  "channel_id": "UC1iA6_NT4mtAcIII6ygrvCw",
+  "channel_name": "Todoroki Hajime",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【歌枠】新しいマイクを見てほしい！好きな曲を歌う【轟はじめ/ReGLOSS】",
+  "published_at": "2024-08-30T14:20:52Z",
+  "duration_seconds": 4019,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "轟はじめ"
+  ],
+  "stream_summary_zh_tw": "轟一使用新麥克風測試並演唱喜愛曲目的歌回直播，共演唱 9 首涵蓋 ReGLOSS、動畫與 Vocaloid 的歌曲。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 1,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_270e14610e",
+      "start_seconds": 143,
+      "end_seconds": 302,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "泡沫メイビー",
+      "title_canonical": "泡沫メイビー",
+      "original_artist": "ReGLOSS",
+      "singers": [
+        "轟はじめ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_fa4e538c20",
+      "start_seconds": 810,
+      "end_seconds": 1053,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "First Kiss",
+      "title_canonical": "First Kiss",
+      "original_artist": "ICHIKO",
+      "singers": [
+        "轟はじめ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_337dfb4b48",
+      "start_seconds": 1183,
+      "end_seconds": 1350,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "愛をとりもどせ!!",
+      "title_canonical": "愛をとりもどせ!!",
+      "original_artist": "クリスタルキング",
+      "singers": [
+        "轟はじめ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_0bd6a97b93",
+      "start_seconds": 1460,
+      "end_seconds": 1670,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "CHA-LA HEAD-CHA-LA",
+      "title_canonical": "CHA-LA HEAD-CHA-LA",
+      "original_artist": "影山ヒロノブ",
+      "singers": [
+        "轟はじめ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_6491e64f4f",
+      "start_seconds": 1822,
+      "end_seconds": 2050,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "真実の詩",
+      "title_canonical": "真実の詩",
+      "original_artist": "Do As Infinity",
+      "singers": [
+        "轟はじめ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_0951f38e83",
+      "start_seconds": 2283,
+      "end_seconds": 2584,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "炉心融解",
+      "title_canonical": "炉心融解",
+      "original_artist": "iroha(sasaki)",
+      "singers": [
+        "轟はじめ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_89e6dacf29",
+      "start_seconds": 2720,
+      "end_seconds": 2923,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "六兆年と一夜物語",
+      "title_canonical": "六兆年と一夜物語",
+      "original_artist": "kemu",
+      "singers": [
+        "轟はじめ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_0a7e8aee66",
+      "start_seconds": 3077,
+      "end_seconds": 3353,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ノーザンクロス",
+      "title_canonical": "ノーザンクロス",
+      "original_artist": "シェリル・ノーム starring May'n",
+      "singers": [
+        "轟はじめ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_bba1022f42",
+      "start_seconds": 3647,
+      "end_seconds": 3864,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "フライングゲット",
+      "title_canonical": "フライングゲット",
+      "original_artist": "AKB48",
+      "singers": [
+        "轟はじめ"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 302,
+      "end_seconds": 810,
+      "title_zh_tw": "新麥克風展示與音質調整",
+      "summary_zh_tw": "展示新購入的麥克風並與觀眾討論音質表現。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w3-b011",
+  "source_generated_at": "2026-12-14T04:22:00Z"
+}

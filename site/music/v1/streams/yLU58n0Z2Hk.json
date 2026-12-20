@@ -1,0 +1,292 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "yLU58n0Z2Hk",
+  "channel_id": "UC9LSiN9hXI55svYEBrrK-tw",
+  "channel_name": "Isaki Riona",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【縦型歌枠】そこのあなた！歌聴いていかない？♡【ホロライブ DEV_IS 響咲リオナ】",
+  "published_at": "2026-06-24T10:55:40Z",
+  "duration_seconds": 5239,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "響咲リオナ"
+  ],
+  "stream_summary_zh_tw": "FLOW GLOW 隊長響咲リオナ舉辦縱向歌枠直播，在剛搬家、聲音迴響較大的環境下，以《アンパンマンのマーチ》開嗓後接連挑戰 Vocaloid、J-POP、昭和歌謠、椎名林檎與 Ado 等多元曲風，並在尾聲獻唱角巻わため的《My song》祝賀其生誕祭。",
+  "track_count": 14,
+  "playable_track_count": 14,
+  "talk_chapter_count": 3,
+  "clip_count": 1,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_5220fb5704",
+      "start_seconds": 351,
+      "end_seconds": 510,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "アンパンマンのマーチ",
+      "title_canonical": "アンパンマンのマーチ",
+      "original_artist": "ドリーミング",
+      "singers": [
+        "響咲リオナ"
+      ],
+      "version_note": "開嗓暖聲",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_abcd0b86e2",
+      "start_seconds": 584,
+      "end_seconds": 812,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ハッピーシンセサイザ",
+      "title_canonical": "ハッピーシンセサイザ",
+      "original_artist": "EasyPop",
+      "singers": [
+        "響咲リオナ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_ba0359d16e",
+      "start_seconds": 840,
+      "end_seconds": 1041,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ただ君に晴れ",
+      "title_canonical": "ただ君に晴れ",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "響咲リオナ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_e7e3341925",
+      "start_seconds": 1171,
+      "end_seconds": 1377,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "メランコリック",
+      "title_canonical": "メランコリック",
+      "original_artist": "Junky",
+      "singers": [
+        "響咲リオナ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_48050c149b",
+      "start_seconds": 1405,
+      "end_seconds": 1740,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "君の知らない物語",
+      "title_canonical": "君の知らない物語",
+      "original_artist": "supercell",
+      "singers": [
+        "響咲リオナ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_a5418e8f98",
+      "start_seconds": 1827,
+      "end_seconds": 2036,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "サマータイムシンデレラ",
+      "title_canonical": "サマータイムシンデレラ",
+      "original_artist": "緑黄色社会",
+      "singers": [
+        "響咲リオナ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_561cfeab3f",
+      "start_seconds": 2096,
+      "end_seconds": 2308,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "アイドル",
+      "title_canonical": "アイドル",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "響咲リオナ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_25572c5d37",
+      "start_seconds": 2388,
+      "end_seconds": 2632,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "フロントメモリー",
+      "title_canonical": "フロントメモリー",
+      "original_artist": "神聖かまってちゃん",
+      "singers": [
+        "響咲リオナ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_45b3dabea8",
+      "start_seconds": 2722,
+      "end_seconds": 2914,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "異邦人",
+      "title_canonical": "異邦人",
+      "original_artist": "久保田早紀",
+      "singers": [
+        "響咲リオナ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_74ae06fd12",
+      "start_seconds": 3170,
+      "end_seconds": 3435,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "罪と罰",
+      "title_canonical": "罪と罰",
+      "original_artist": "椎名林檎",
+      "singers": [
+        "響咲リオナ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_8031123137",
+      "start_seconds": 3637,
+      "end_seconds": 3807,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "阿修羅ちゃん",
+      "title_canonical": "阿修羅ちゃん",
+      "original_artist": "Ado",
+      "singers": [
+        "響咲リオナ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_c689159005",
+      "start_seconds": 3876,
+      "end_seconds": 4082,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ロキ",
+      "title_canonical": "ロキ",
+      "original_artist": "みきとP",
+      "singers": [
+        "響咲リオナ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_a58bd48bc5",
+      "start_seconds": 4188,
+      "end_seconds": 4379,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "My song",
+      "title_canonical": "My song",
+      "original_artist": "角巻わため",
+      "singers": [
+        "響咲リオナ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_99a4b526f1",
+      "start_seconds": 4532,
+      "end_seconds": 4717,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "上を向いて歩こう",
+      "title_canonical": "上を向いて歩こう",
+      "original_artist": "坂本九",
+      "singers": [
+        "響咲リオナ"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 177,
+      "end_seconds": 350,
+      "title_zh_tw": "開場問候與目標訂閱宣傳",
+      "summary_zh_tw": "以《FG ROADSTER》作為開場背景音打招呼，提及目標邁向 50 萬訂閱並調整卡拉 OK 伴奏設定。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 2915,
+      "end_seconds": 3168,
+      "title_zh_tw": "聊宇多田ヒカル歌曲與挑戰心境",
+      "summary_zh_tw": "分享對宇多田ヒカル《First Love》與《あなた》的喜愛，並決定挑戰生誕祭曾演唱過的高難度曲目《罪と罰》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 4815,
+      "end_seconds": 5238,
+      "title_zh_tw": "感謝時間、Superchat 唸名與正念收尾",
+      "summary_zh_tw": "預告隔天的《火影忍者》直播、感謝觀眾製作「打噴嚏圖鑑」、唸完 Superchat 並提醒大家接續收看角巻わため生誕祭，最後以趣味正念引導收尾。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "6-kvlPL9pIk",
+      "title": "リオナのウインク可愛い!【2026/06/24 #shorts  #ホロライブ #響咲リオナ】",
+      "channel_name": "ホロライブの森【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 7,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w1-b009",
+  "source_generated_at": "2026-12-13T17:45:00Z"
+}

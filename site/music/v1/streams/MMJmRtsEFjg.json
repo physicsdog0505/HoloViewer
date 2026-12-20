@@ -1,0 +1,220 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "MMJmRtsEFjg",
+  "channel_id": "UC1CfXB_kRs3C-zaeTG3oGyg",
+  "channel_name": "Akai Haato",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】あっは～ん！色気全開でいくわよ・・・♥【ホロライブ/はあちゃま】",
+  "published_at": "2022-03-03T12:17:30Z",
+  "duration_seconds": 3725,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Akai Haato"
+  ],
+  "stream_summary_zh_tw": "赤井心（Haachama）以魅力聲線為主題的歌回，從可愛與流行曲風〈おじゃま虫〉、〈うっせぇわ〉唱到〈アンパンマンのマーチ〉、〈お願いマッスル〉與〈ANIMA〉等動畫歌曲，最後以〈世界の約束〉溫柔收尾。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 2,
+  "clip_count": 1,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_1759cb807d",
+      "start_seconds": 375,
+      "end_seconds": 500,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "おじゃま虫",
+      "title_canonical": "おじゃま虫",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Akai Haato"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_b4ca1417a3",
+      "start_seconds": 621,
+      "end_seconds": 884,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "うっせぇわ",
+      "title_canonical": "うっせぇわ",
+      "original_artist": "Ado",
+      "singers": [
+        "Akai Haato"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_6afab1dd8d",
+      "start_seconds": 997,
+      "end_seconds": 1193,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "春を告げる",
+      "title_canonical": "春を告げる",
+      "original_artist": "yama",
+      "singers": [
+        "Akai Haato"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_5220fb5704",
+      "start_seconds": 1324,
+      "end_seconds": 1500,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アンパンマンのマーチ",
+      "title_canonical": "アンパンマンのマーチ",
+      "original_artist": "ドリーミング",
+      "singers": [
+        "Akai Haato"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_f7ba675332",
+      "start_seconds": 1573,
+      "end_seconds": 1845,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "お願いマッスル",
+      "title_canonical": "お願いマッスル",
+      "original_artist": "紗倉ひびき & 街雄鳴造",
+      "singers": [
+        "Akai Haato"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_9400c5666c",
+      "start_seconds": 1914,
+      "end_seconds": 2185,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "オリオンをなぞる",
+      "title_canonical": "オリオンをなぞる",
+      "original_artist": "UNISON SQUARE GARDEN",
+      "singers": [
+        "Akai Haato"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_76b8b1e1bd",
+      "start_seconds": 2227,
+      "end_seconds": 2462,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "硝子の瞳",
+      "title_canonical": "硝子の瞳",
+      "original_artist": "シド",
+      "singers": [
+        "Akai Haato"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_b03d95f58f",
+      "start_seconds": 2569,
+      "end_seconds": 2820,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ANIMA",
+      "title_canonical": "ANIMA",
+      "original_artist": "ReoNa",
+      "singers": [
+        "Akai Haato"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_fd8ff46d97",
+      "start_seconds": 2944,
+      "end_seconds": 3255,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Hello, Again 〜昔からある場所〜",
+      "title_canonical": "Hello, Again 〜昔からある場所〜",
+      "original_artist": "My Little Lover",
+      "singers": [
+        "Akai Haato"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_89092a853c",
+      "start_seconds": 3355,
+      "end_seconds": 3595,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "世界の約束",
+      "title_canonical": "世界の約束",
+      "original_artist": "倍賞千恵子",
+      "singers": [
+        "Akai Haato"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 370,
+      "title_zh_tw": "開場問候與主題暖身",
+      "summary_zh_tw": "向觀眾打招呼並以性感魅力聲線的玩笑開場進入第一首歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3600,
+      "end_seconds": 3724,
+      "title_zh_tw": "結尾致謝",
+      "summary_zh_tw": "感謝觀眾陪伴本次歌回並道別。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "MltIh0uffn4",
+      "title": "【3/3】ホロライブの昨日の見所まとめてみました【夜空メル・夏色まつり・博衣こより・赤井はあと・沙花叉クロヱ・兎田ぺこら・アキロゼ・白上フブキ・さくらみこ・大神ミオ・雪花ラミィ/ホロライブ切り抜き】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 1298,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b054",
+  "source_generated_at": "2026-12-14T09:50:00Z"
+}

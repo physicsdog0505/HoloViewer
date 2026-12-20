@@ -1,0 +1,246 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "qROKmkm6g4g",
+  "channel_id": "UC8rcEBzJSleTkf_-agPM20g",
+  "channel_name": "IRyS",
+  "group": "EN",
+  "member_status": "active",
+  "title": "【#HopeyBirthday2025】KARAOKE + BIG ANNOUNCEMENT! 誕生日歌枠！重大告知あり！",
+  "published_at": "2025-03-07T03:38:51Z",
+  "duration_seconds": 5301,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "IRyS"
+  ],
+  "stream_summary_zh_tw": "本場為 IRyS 的 2025 年生日歌回暨重大發表直播。雖受嚴重過敏影響，仍使用 JOYSOUND 串流卡拉 OK 演唱 11 首以懷舊 VOCALOID（包含三首 DECO*27 作品）、日系搖滾與經典動畫歌曲為主的曲目；直播後段亦正式發表 2025 生日 3D Live《HOPE UPON A STAR》將於 3 月 16 日舉辦。",
+  "track_count": 11,
+  "playable_track_count": 11,
+  "talk_chapter_count": 5,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_a2f3c5da3e",
+      "start_seconds": 645,
+      "end_seconds": 920,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Junky - CLAP HIP CHERRY",
+      "title_canonical": "CLAP HIP CHERRY",
+      "original_artist": "Junky",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_5ee906380a",
+      "start_seconds": 1035,
+      "end_seconds": 1210,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "バルーン - メーベル",
+      "title_canonical": "メーベル",
+      "original_artist": "バルーン",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_a9fdde0519",
+      "start_seconds": 1435,
+      "end_seconds": 1655,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヨルシカ - 春ひさぎ",
+      "title_canonical": "春ひさぎ",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_313efddc8b",
+      "start_seconds": 1755,
+      "end_seconds": 1943,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "DECO*27 - 罪と罰",
+      "title_canonical": "罪と罰",
+      "original_artist": "DECO*27",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_1a8faa8620",
+      "start_seconds": 2038,
+      "end_seconds": 2241,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "DECO*27 - 愛迷エレジー",
+      "title_canonical": "愛迷エレジー",
+      "original_artist": "DECO*27",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_85f9cf68ce",
+      "start_seconds": 2335,
+      "end_seconds": 2565,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "DECO*27 - 音偽バナシ",
+      "title_canonical": "音偽バナシ",
+      "original_artist": "DECO*27",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_89845fb036",
+      "start_seconds": 2845,
+      "end_seconds": 3175,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "大柴広己 - さよならミッドナイト",
+      "title_canonical": "さよならミッドナイト",
+      "original_artist": "大柴広己",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_a6a201e281",
+      "start_seconds": 3625,
+      "end_seconds": 3830,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "月島きらり starring 久住小春 (モーニング娘。) - チャンス！",
+      "title_canonical": "チャンス！",
+      "original_artist": "月島きらり starring 久住小春 (モーニング娘。)",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_7581f258f9",
+      "start_seconds": 3980,
+      "end_seconds": 4205,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "みきとP - バレリーコ",
+      "title_canonical": "バレリーコ",
+      "original_artist": "みきとP",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_5040f30df9",
+      "start_seconds": 4320,
+      "end_seconds": 4600,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "江崎とし子 - そこに空があるから",
+      "title_canonical": "そこに空があるから",
+      "original_artist": "江崎とし子",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_3e1b9310ae",
+      "start_seconds": 4795,
+      "end_seconds": 4980,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "なとり - Overdose",
+      "title_canonical": "Overdose",
+      "original_artist": "なとり",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 644,
+      "title_zh_tw": "開場待機、過敏近況與歌回概念說明",
+      "summary_zh_tw": "開場向觀眾問候並分享近期嚴重過敏不適，預告本場末尾將有重大發表，接著介紹本次使用「カラオケJOYSOUND for STREAMER」帶來的懷舊 VOCALOID 與經典曲目歌回。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1211,
+      "end_seconds": 1434,
+      "title_zh_tw": "宣布預告時間與《機動戰士鋼彈 GQuuuuuuX》觀影心得",
+      "summary_zh_tw": "預告重大發表將於約 55 分時揭曉，並分享日前深夜去電影院觀賞《機動戰士鋼彈 GQuuuuuuX》劇場版的感想與趣事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 2566,
+      "end_seconds": 2844,
+      "title_zh_tw": "清痰休整、就醫打算與設定調整",
+      "summary_zh_tw": "確認時間並短暫靜音清喉嚨，表示下播後打算去診所就醫緩解過敏，接著調整導唱音量設定準備下一首抒情曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 3176,
+      "end_seconds": 3624,
+      "title_zh_tw": "2025 生日 3D Live《HOPE UPON A STAR》重大發表",
+      "summary_zh_tw": "正式公開 2025 年生日 3D Live《HOPE UPON A STAR》將於日本時間 3 月 16 日中午 12 點舉辦，預告將有多位嘉賓登場與新周邊開賣，並說明因行程與 hololive 6th fes. 撞期而延後一週舉辦的安排。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 4981,
+      "end_seconds": 5300,
+      "title_zh_tw": "結尾感言、6th fes. 宣傳與就醫道別",
+      "summary_zh_tw": "感謝觀眾三年來的陪伴與生日祝福，提醒大家留意隔日即將登場的 hololive 6th fes. 與 EXPO 活動及線上門票，並再次呼籲準時收看 3D 生日演唱會後就醫道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w2-b027",
+  "source_generated_at": "2026-12-14T03:50:00Z"
+}

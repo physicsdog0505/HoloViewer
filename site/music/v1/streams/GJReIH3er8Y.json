@@ -1,0 +1,302 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "GJReIH3er8Y",
+  "channel_id": "UCKMWFR6lAstLa7Vbf5dH7ig",
+  "channel_name": "Rindo Chihaya",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【歌枠/KARAOKE】ひさびさにうた～～～～うよ！！！【#輪堂千速 / #hololivedev_is  #FLOWGLOW 】",
+  "published_at": "2025-10-30T10:47:00Z",
+  "duration_seconds": 5574,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Rindo Chihaya"
+  ],
+  "stream_summary_zh_tw": "本場為輪堂千速久違舉辦的輕鬆歌回直播，以樂團搖滾與抒情曲為主軸，涵蓋愛繆、米津玄師、Vaundy、ヨルシカ、クリープハイプ與 ONE OK ROCK 等歌手的 14 首曲目，中段穿插《無職轉生》動畫閒聊與尋找伴奏插曲，尾聲預告隔日的歌回與新消息公開。",
+  "track_count": 14,
+  "playable_track_count": 14,
+  "talk_chapter_count": 6,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_a7e07ffb45",
+      "start_seconds": 296,
+      "end_seconds": 510,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "愛を伝えたいだとか",
+      "title_canonical": "愛を伝えたいだとか",
+      "original_artist": "あいみょん",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_6d80fe9722",
+      "start_seconds": 700,
+      "end_seconds": 842,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "IRIS OUT",
+      "title_canonical": "IRIS OUT",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": "含導唱練習（ラップ段落練習中）",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_61d021f894",
+      "start_seconds": 970,
+      "end_seconds": 1174,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "花占い",
+      "title_canonical": "花占い",
+      "original_artist": "Vaundy",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_6abc490c03",
+      "start_seconds": 1355,
+      "end_seconds": 1586,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "SHOUT LOVE",
+      "title_canonical": "SHOUT LOVE",
+      "original_artist": "UVERworld",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": "因伴奏時機對不上而於後半中斷",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_dc2d937585",
+      "start_seconds": 1715,
+      "end_seconds": 1913,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "雫",
+      "title_canonical": "雫",
+      "original_artist": "スキマスイッチ",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_12de14b160",
+      "start_seconds": 1950,
+      "end_seconds": 2188,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ツバサ",
+      "title_canonical": "ツバサ",
+      "original_artist": "アンダーグラフ",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_1f041d138e",
+      "start_seconds": 2685,
+      "end_seconds": 2938,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "だから僕は音楽を辞めた",
+      "title_canonical": "だから僕は音楽を辞めた",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_68bea94a91",
+      "start_seconds": 3015,
+      "end_seconds": 3246,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "思想犯",
+      "title_canonical": "思想犯",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_01a7985421",
+      "start_seconds": 3315,
+      "end_seconds": 3555,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "憂、燦々",
+      "title_canonical": "憂、燦々",
+      "original_artist": "クリープハイプ",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_8a9b3a1de0",
+      "start_seconds": 3628,
+      "end_seconds": 3876,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "栞",
+      "title_canonical": "栞",
+      "original_artist": "クリープハイプ",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_8447ccf78d",
+      "start_seconds": 4030,
+      "end_seconds": 4328,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヒステリックナイトガール",
+      "title_canonical": "ヒステリックナイトガール",
+      "original_artist": "PSYQUI feat. Such",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_f92141f49f",
+      "start_seconds": 4480,
+      "end_seconds": 4706,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夜もすがら君想ふ",
+      "title_canonical": "夜もすがら君想ふ",
+      "original_artist": "TOKOTOKO (西沢さんP)",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_084d81af9a",
+      "start_seconds": 4835,
+      "end_seconds": 5054,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "おやすみ泣き声、さよなら歌姫",
+      "title_canonical": "おやすみ泣き声、さよなら歌姫",
+      "original_artist": "クリープハイプ",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_b3b027fad3",
+      "start_seconds": 5145,
+      "end_seconds": 5346,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アンサイズニア",
+      "title_canonical": "アンサイズニア",
+      "original_artist": "ONE OK ROCK",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 295,
+      "title_zh_tw": "開場麥克風狀況排除、明日預告與久違歌回閒聊",
+      "summary_zh_tw": "開場時先排除只有回音的麥克風設定問題，向觀眾說明原訂今天的告知將延後至隔天公開，並表示因為很久沒開歌回且喉嚨狀況較緊繃，會以輕鬆隨性的方式進行。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 511,
+      "end_seconds": 699,
+      "title_zh_tw": "〈愛を伝えたいだとか〉唱後感想與近期唱歌心境",
+      "summary_zh_tw": "分享最近對唱歌稍微缺乏自信、覺得音準不太穩的心境，笑說今天是在搭計程車時邊聽歌邊決定歌單，接著準備借用導唱挑戰〈IRIS OUT〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1587,
+      "end_seconds": 1714,
+      "title_zh_tw": "〈SHOUT LOVE〉伴奏對不上笑料與曲目切換",
+      "summary_zh_tw": "因伴奏人聲與節奏對不上導致自己笑場中斷，向觀眾致歉並推薦原曲後，決定更換伴奏改唱其他歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2189,
+      "end_seconds": 2684,
+      "title_zh_tw": "《無職轉生》七星話題與尋找伴奏音源",
+      "summary_zh_tw": "唱完〈ツバサ〉後聊起《無職轉生》中七星演唱此曲的動畫橋段與期待第三季的心情，接著原本想挑戰 Kalafina 的〈heavenly blue〉但找不到可用伴奏而作罷。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 3877,
+      "end_seconds": 4029,
+      "title_zh_tw": "搶拍自嘲與 CreepHyp 專輯回憶",
+      "summary_zh_tw": "自嘲唱歌容易搶拍，並和觀眾聊起以前曾反覆聆聽 CreepHyp 收錄〈栞〉與〈社会の窓〉等曲目的專輯。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 5347,
+      "end_seconds": 5574,
+      "title_zh_tw": "明日告知預告、翻唱推薦與道別收尾",
+      "summary_zh_tw": "唱完〈アンサイズニア〉後預告隔天 19 點將再開歌回並於 20 點公布新企劃，同時推薦上個月發布的〈うたかたの夜〉翻唱作品，最後向觀眾道別結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w2-b006",
+  "source_generated_at": "2026-12-13T21:56:32Z"
+}

@@ -1,0 +1,150 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "HqBVZQyNH0k",
+  "channel_id": "UCDqI2jOz0weumE8s7paEk6g",
+  "channel_name": "Robocosan",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【#ホロクリスマス歌枠リレー 】HAPPY Mary Xmas🎶wisper song🎶【ロボ子さん/ホロライブ】",
+  "published_at": "2022-12-25T09:05:18Z",
+  "duration_seconds": 1265,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Robocosan"
+  ],
+  "stream_summary_zh_tw": "Robocosan 參與 2022 年 hololive 聖誕歌回接力（17:40 JST 時段），以輕柔氣音風格為主軸演唱了 5 首歌曲（含第 1 首《Wishing》僅唱第一段與結尾交棒前的《ふゆびより》清唱片段），並於尾聲引導觀眾前往下一棒鷹嶺ルイ的直播間。",
+  "track_count": 5,
+  "playable_track_count": 5,
+  "talk_chapter_count": 5,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_c0ffa6a9b9",
+      "start_seconds": 101,
+      "end_seconds": 240,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ウィッシング",
+      "title_canonical": "Wishing",
+      "original_artist": "レム (CV:水瀬いのり)",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": "僅演唱第一段（ワンコーラス）",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_99d70ae68b",
+      "start_seconds": 285,
+      "end_seconds": 568,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "クリスマスソング",
+      "title_canonical": "クリスマスソング",
+      "original_artist": "back number",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_e73b1d107f",
+      "start_seconds": 585,
+      "end_seconds": 894,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "初めての恋が終わるとき",
+      "title_canonical": "初めての恋が終わる時",
+      "original_artist": "supercell",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_2478afe2e0",
+      "start_seconds": 938,
+      "end_seconds": 1175,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Prince",
+      "title_canonical": "Prince",
+      "original_artist": "さなり",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_93ecac8b42",
+      "start_seconds": 1218,
+      "end_seconds": 1260,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ふゆびより",
+      "title_canonical": "ふゆびより",
+      "original_artist": "佐々木恵梨",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": "接力交棒前短版演唱",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 21,
+      "end_seconds": 101,
+      "title_zh_tw": "開場寒暄與接棒準備",
+      "summary_zh_tw": "確認直播順利開播並祝賀聖誕快樂，提及剛聽完前一位成員 AZKi 的演唱，預告本次將以氣音唱腔進行歌回接力。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 240,
+      "end_seconds": 285,
+      "title_zh_tw": "曲間閒聊",
+      "summary_zh_tw": "說明《Wishing》目前只記住第一段，呼籲新觀眾訂閱按讚，並預告下一首將演唱聖誕歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 568,
+      "end_seconds": 585,
+      "title_zh_tw": "曲間過渡",
+      "summary_zh_tw": "唱完《クリスマスソング》後稍作喘息並準備下一首歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 894,
+      "end_seconds": 938,
+      "title_zh_tw": "曲間感謝與互動",
+      "summary_zh_tw": "感謝觀眾贈送會員禮物，表示雖然緊張但想挑戰音域較低的曲風，並提醒還剩約六分鐘。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1175,
+      "end_seconds": 1218,
+      "title_zh_tw": "交棒預告",
+      "summary_zh_tw": "感謝觀眾稱讚帥氣，說明稍後將自動跳轉至下一棒鷹嶺ルイ的直播間，並準備最後一分鐘的冬季歌曲。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b031",
+  "source_generated_at": "2026-12-14T05:38:00Z"
+}

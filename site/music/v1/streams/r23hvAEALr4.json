@@ -1,0 +1,230 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "r23hvAEALr4",
+  "channel_id": "UCWQtYtq9EOB4-I5P-3fh8lA",
+  "channel_name": "Otonose Kanade",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【歌枠 / Singing】たのしく歌います！【音乃瀬奏】#hololiveDEV_IS #ReGLOSS",
+  "published_at": "2023-10-11T12:10:34Z",
+  "duration_seconds": 3901,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Otonose Kanade"
+  ],
+  "stream_summary_zh_tw": "音乃瀬奏的歡樂歌回，共演唱十首橫跨夏日煙火、J-POP 熱門曲與熱血搖滾的歌曲，中段分享對前輩翻唱的喜愛與選曲趣事，結尾宣傳 ReGLOSS 與個人翻唱作品並鼓勵大家訂閱頻道。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 5,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_155181613d",
+      "start_seconds": 253,
+      "end_seconds": 530,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "変わらないもの",
+      "title_canonical": "変わらないもの",
+      "original_artist": "奥華子",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_4f577b5395",
+      "start_seconds": 570,
+      "end_seconds": 855,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "打上花火",
+      "title_canonical": "打上花火",
+      "original_artist": "DAOKO × 米津玄師",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_cca3756c47",
+      "start_seconds": 893,
+      "end_seconds": 1118,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "夏祭り",
+      "title_canonical": "夏祭り",
+      "original_artist": "JITTERIN'JINN",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_b5853d3eae",
+      "start_seconds": 1218,
+      "end_seconds": 1465,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "DADDY ! DADDY ! DO !",
+      "title_canonical": "DADDY ! DADDY ! DO !",
+      "original_artist": "鈴木雅之 feat. 鈴木愛理",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_33255cfb0a",
+      "start_seconds": 1595,
+      "end_seconds": 1767,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "オトナブルー",
+      "title_canonical": "オトナブルー",
+      "original_artist": "新しい学校のリーダーズ",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_7cfa1a8755",
+      "start_seconds": 1923,
+      "end_seconds": 2195,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "きらり",
+      "title_canonical": "きらり",
+      "original_artist": "藤井風",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_42b7e0a3a6",
+      "start_seconds": 2413,
+      "end_seconds": 2650,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "恋",
+      "title_canonical": "恋",
+      "original_artist": "星野源",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_0f72fa3dd9",
+      "start_seconds": 2910,
+      "end_seconds": 3148,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "No.1",
+      "title_canonical": "No.1",
+      "original_artist": "西野カナ",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_2b9858b2a9",
+      "start_seconds": 3238,
+      "end_seconds": 3476,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Mela!",
+      "title_canonical": "Mela!",
+      "original_artist": "緑黄色社会",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_18d5cb76fe",
+      "start_seconds": 3520,
+      "end_seconds": 3695,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "REALiZE",
+      "title_canonical": "REALiZE",
+      "original_artist": "LiSA",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 252,
+      "title_zh_tw": "開場問候與音訊調整",
+      "summary_zh_tw": "向觀眾打招呼並分享被經紀人稱讚人聲與伴奏平衡的趣事，隨後排除迴圈音訊設定準備開唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1768,
+      "end_seconds": 1922,
+      "title_zh_tw": "前輩翻唱話題與年號趣談",
+      "summary_zh_tw": "聊到因寶鐘瑪琳的翻唱而迷上〈オトナブルー〉，並幽默搞混昭和與令和年號。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 2196,
+      "end_seconds": 2412,
+      "title_zh_tw": "喜歡的時尚曲風與選曲遺珠",
+      "summary_zh_tw": "談論自己偏愛慵懶時尚的曲風，並遺憾有些歌曲因為找不到伴奏而暫時無法演唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2651,
+      "end_seconds": 2909,
+      "title_zh_tw": "星野源話題與臨時加曲",
+      "summary_zh_tw": "分享看到留言差點笑場的花絮，以及發現進度比預期快而臨時決定加唱預備曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 3696,
+      "end_seconds": 3901,
+      "title_zh_tw": "翻唱作品宣傳與訂閱呼籲",
+      "summary_zh_tw": "宣傳 ReGLOSS 團體翻唱〈REALiZE〉與個人翻唱〈名前のない怪物〉，並呼籲大家訂閱頻道朝 20 萬訂閱邁進。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b011",
+  "source_generated_at": "2026-12-14T08:00:00Z"
+}

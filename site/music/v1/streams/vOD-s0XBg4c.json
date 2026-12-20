@@ -1,0 +1,197 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "vOD-s0XBg4c",
+  "channel_id": "UCjk2nKmHzgH5Xy-C5qYRd5A",
+  "channel_name": "Mizumiya Su",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【歌枠 KARAOKE】縦型歌雑談〜❕【水宮枢／ホロライブDEV_IS】",
+  "published_at": "2026-02-22T06:49:17Z",
+  "duration_seconds": 9393,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "partial_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Mizumiya Su"
+  ],
+  "stream_summary_zh_tw": "本場為水宮樞的直式歌回與雜談直播，目前已確認〈IRIS OUT〉、〈キティ〉、〈Beyond the way〉、〈人間みたいね〉與〈チェリーポップ〉等 5 首曲目與時間軸，中段 15:08 至 66:32 間因無字幕尚待完整確認。",
+  "track_count": 5,
+  "playable_track_count": 5,
+  "talk_chapter_count": 1,
+  "clip_count": 6,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_6d80fe9722",
+      "start_seconds": 791,
+      "end_seconds": 908,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "IRIS OUT",
+      "title_canonical": "IRIS OUT",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_eb09008116",
+      "start_seconds": 3992,
+      "end_seconds": 4185,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "キティ",
+      "title_canonical": "キティ",
+      "original_artist": "ツミキ",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_6d065a7e60",
+      "start_seconds": 4341,
+      "end_seconds": 4525,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Beyond the way",
+      "title_canonical": "Beyond the way",
+      "original_artist": "Vivid BAD SQUAD (Giga)",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_385442364d",
+      "start_seconds": 5413,
+      "end_seconds": 5630,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "人間みたいね",
+      "title_canonical": "人間みたいね",
+      "original_artist": "キタニタツヤ",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_1e9f2fe19c",
+      "start_seconds": 5686,
+      "end_seconds": 5825,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "チェリーポップ",
+      "title_canonical": "チェリーポップ",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 791,
+      "title_zh_tw": "開場雜談",
+      "summary_zh_tw": "與觀眾打招呼並閒聊近況後進入演唱。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "8ewqPy-LCWc",
+      "title": "Su klepek klepek pas ketemu Anya secara langsung【Mizumiya Su Clip】📎",
+      "channel_name": "VSI",
+      "published_at": null,
+      "duration_seconds": 202,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "SE963M5Gf38",
+      "title": "ガーターベルトを所持している話をするすうちゃん【ホロライブ切り抜き/水宮枢/FLOW GLOW/DEV_IS】#shorts",
+      "channel_name": "DEV_ISちょきちょき",
+      "published_at": null,
+      "duration_seconds": 51,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "SfZpAvcJ2oQ",
+      "title": "身に覚えがあるのか西松屋としまむらを間違えてしまうすぅちゃん【ホロライブ切り抜き】",
+      "channel_name": "きりぬき研究所",
+      "published_at": null,
+      "duration_seconds": 76,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "VigGWm9C77A",
+      "title": "アレルギーの数値が以前からとてつもない変化をしていたことを話すすうちゃん【ホロライブ切り抜き/水宮枢/FLOW GLOW/DEV_IS】",
+      "channel_name": "DEV_ISちょきちょき",
+      "published_at": null,
+      "duration_seconds": 482,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "_IuXrx_gZWI",
+      "title": "ベストフレンドろろめろ 司賀りこさん3Dお披露目感想【ホロライブ切り抜き/水宮枢/にじさんじ/司賀りこ】",
+      "channel_name": "ばんきちゃ【ホロライブ 轟はじめ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 700,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ziQ7tq5xyX0",
+      "title": "ロボ子さんとお出かけする時はいつも腕を組んでもらって歩いているすうちゃん #shorts  #ホロライブ #切り抜き #vtuber #水宮枢  #ホロ切り抜き #ロボ子さん",
+      "channel_name": "あてぃしの!【切り抜きちゃんねる】",
+      "published_at": null,
+      "duration_seconds": 57,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w1-b016",
+  "source_generated_at": "2026-12-13T19:00:00Z"
+}

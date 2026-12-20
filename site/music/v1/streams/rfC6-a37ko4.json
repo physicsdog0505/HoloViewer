@@ -1,0 +1,156 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "rfC6-a37ko4",
+  "channel_id": "UCAWSyEs_Io8MtpY3m-zqILA",
+  "channel_name": "Momosuzu Nene",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【 歌枠 】歌う気分！！！！！！！いくぞおおおお！！！！！！【 桃鈴ねね / hololive 】",
+  "published_at": "2025-06-07T06:48:34Z",
+  "duration_seconds": 1708,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [],
+  "stream_summary_zh_tw": "這場由 Momosuzu Nene 帶來的突發歌回直播，因直播過程中網路嚴重卡頓轉圈，僅進行約 28 分半便提前結束並宣布重新開台。她一開場先自嘲睡過頭導致剛起床聲音還有些不同，並預告正在練習許多新歌、也想在這次歌回嘗試把聲樂課學到的技巧融入演唱。直播中她依序演唱了〈春擬き〉、〈ブルーバード〉、〈テトリス〉與〈#あくあ色ぱれっと〉（中間清嗓重唱一次後順利唱完），最後在剛開唱〈七転八起☆至上主義!〉時因直播畫面與觀眾端同時出現嚴重卡頓轉圈，只好中斷演唱並決定更換直播間重新開播。",
+  "track_count": 5,
+  "playable_track_count": 5,
+  "talk_chapter_count": 6,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_a94c5a9e37",
+      "start_seconds": 334,
+      "end_seconds": 602,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "春擬き",
+      "title_canonical": "春擬き",
+      "original_artist": "やなぎなぎ",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_20e2fe7f10",
+      "start_seconds": 780,
+      "end_seconds": 980,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ブルーバード",
+      "title_canonical": "ブルーバード",
+      "original_artist": "いきものがかり",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_2af70d45a1",
+      "start_seconds": 1004,
+      "end_seconds": 1156,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "テトリス",
+      "title_canonical": "テトリス",
+      "original_artist": "柊マグネタイト feat. 重音テトSV",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_a0412ab671",
+      "start_seconds": 1221,
+      "end_seconds": 1618,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "#あくあ色ぱれっと",
+      "title_canonical": "#あくあ色ぱれっと",
+      "original_artist": "湊あくあ",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": "restarted once after throat clearing",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_97a077fdaf",
+      "start_seconds": 1646,
+      "end_seconds": 1690,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "七転八起☆至上主義!",
+      "title_canonical": "七転八起☆至上主義!",
+      "original_artist": "KOTOKO",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": "partial / stopped due to stream buffering",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 333,
+      "title_zh_tw": "開場問候、睡過頭趣事與歌唱目標",
+      "summary_zh_tw": "以充滿活力的待機招呼開場後，笑說自己睡太飽剛醒來聲音有點不一樣，聊到當天恰逢 NePoLaBo Joypolis 聯動活動的 Lamy 場次，並表示正在努力練新歌，這場歌回想試著運用聲樂課學到的發聲技巧。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 602,
+      "end_seconds": 779,
+      "title_zh_tw": "129 萬訂閱倒數與下首選曲調整",
+      "summary_zh_tw": "感謝觀眾支持並提到距離 129 萬訂閱只差約 4000 人，接著從收藏清單中挑選〈ブルーバード〉，準備進歌時因兩度沒抓到拍子而笑場重來。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 980,
+      "end_seconds": 1003,
+      "title_zh_tw": "轉場準備演唱〈テトリス〉",
+      "summary_zh_tw": "看到觀眾人數來到「222」的吉祥數字後，隨即切入下一首快節奏曲目〈テトリス〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1156,
+      "end_seconds": 1220,
+      "title_zh_tw": "開嗓狀態與挑選〈#あくあ色ぱれっと〉",
+      "summary_zh_tw": "笑稱喉嚨還在睡覺還沒完全打開，看到「303」同接數字後決定「叫醒喉嚨大叔」，挑選了〈#あくあ色ぱれっと〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1618,
+      "end_seconds": 1645,
+      "title_zh_tw": "即將達成 500 人同接與下首準備",
+      "summary_zh_tw": "大讚〈#あくあ色ぱれっと〉很好聽，看到同接即將突破 500 人感到開心，隨即開始下一首歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 1690,
+      "end_seconds": 1707,
+      "title_zh_tw": "網路卡頓中斷並宣布重新開台",
+      "summary_zh_tw": "演唱〈七転八起☆至上主義!〉途中發現己方與觀眾端都出現嚴重卡頓轉圈，因超低延遲設定無法負荷而決定中斷直播、更換新開台房間。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w2-b019",
+  "source_generated_at": ""
+}

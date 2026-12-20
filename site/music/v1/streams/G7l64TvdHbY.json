@@ -1,0 +1,334 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "G7l64TvdHbY",
+  "channel_id": "UCqm3BQLlJfvkTsX_hvm0UmA",
+  "channel_name": "Tsunomaki Watame",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】第１９回！わためぇ Night Fever!! 【角巻わため/ホロライブ４期生】",
+  "published_at": "2020-07-18T17:56:42Z",
+  "duration_seconds": 16184,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Tsunomaki Watame"
+  ],
+  "stream_summary_zh_tw": "角卷綿芽第 19 回「わためぇ Night Fever!!」週六定期歌回直播，總長超過四個半小時。本篇與安可共演唱了 15 首充滿夏日與懷舊氣息的歌曲，包含〈楽園ベイベー〉、〈愛の言霊〉、〈夏祭り〉、〈あー夏休み〉、〈紅蓮華〉及原創曲〈愛昧ショコラーテ〉等；後半段長達兩小時以上的 Super Chat 感謝期間還即興清唱了〈1925〉與〈妄想感傷代償連盟〉，並在尾聲分享對粉絲支持的感動。",
+  "track_count": 17,
+  "playable_track_count": 17,
+  "talk_chapter_count": 4,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_566fa35376",
+      "start_seconds": 651,
+      "end_seconds": 1001,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "楽園ベイベー",
+      "title_canonical": "楽園ベイベー",
+      "original_artist": "RIP SLYME",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_e28dbbb5c1",
+      "start_seconds": 1181,
+      "end_seconds": 1510,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "愛の言霊 〜Spiritual Message〜",
+      "title_canonical": "愛の言霊 〜Spiritual Message〜",
+      "original_artist": "サザンオールスターズ",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_e73ce5e5f3",
+      "start_seconds": 1755,
+      "end_seconds": 1940,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "少年時代",
+      "title_canonical": "少年時代",
+      "original_artist": "井上陽水",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_8129398b94",
+      "start_seconds": 2073,
+      "end_seconds": 2330,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ミツバチ",
+      "title_canonical": "ミツバチ",
+      "original_artist": "遊助",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_fe6510e93b",
+      "start_seconds": 2424,
+      "end_seconds": 2650,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夏祭り",
+      "title_canonical": "夏祭り",
+      "original_artist": "Whiteberry",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_a22c0cd3be",
+      "start_seconds": 2825,
+      "end_seconds": 3082,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "あー夏休み",
+      "title_canonical": "あー夏休み",
+      "original_artist": "TUBE",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_75aeef4a79",
+      "start_seconds": 3400,
+      "end_seconds": 3590,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "プレイバックPart2",
+      "title_canonical": "プレイバックPart2",
+      "original_artist": "山口百恵",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_ea2d616684",
+      "start_seconds": 3830,
+      "end_seconds": 4094,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ひまわり",
+      "title_canonical": "ひまわり",
+      "original_artist": "遊助",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_065e4a0b09",
+      "start_seconds": 4353,
+      "end_seconds": 4570,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ないものねだり",
+      "title_canonical": "ないものねだり",
+      "original_artist": "KANA-BOON",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_cfafc2ad9d",
+      "start_seconds": 4693,
+      "end_seconds": 4973,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "魂のルフラン",
+      "title_canonical": "魂のルフラン",
+      "original_artist": "高橋洋子",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_8c2163f6b2",
+      "start_seconds": 5278,
+      "end_seconds": 5556,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハロー/ハワユ",
+      "title_canonical": "ハロー/ハワユ",
+      "original_artist": "ナノウ(ほえほえP)",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_6c01255c9d",
+      "start_seconds": 5800,
+      "end_seconds": 6096,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "乙女解剖",
+      "title_canonical": "乙女解剖",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "わため解剖改詞版本",
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_4dc526b546",
+      "start_seconds": 6262,
+      "end_seconds": 6501,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "紅蓮華",
+      "title_canonical": "紅蓮華",
+      "original_artist": "LiSA",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_7521039a58",
+      "start_seconds": 6940,
+      "end_seconds": 7205,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "愛昧ショコラーテ",
+      "title_canonical": "愛昧ショコラーテ",
+      "original_artist": "角巻わため",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "安可曲 1",
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_35c931c845",
+      "start_seconds": 7508,
+      "end_seconds": 7790,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "新宝島",
+      "title_canonical": "新宝島",
+      "original_artist": "サカナクション",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "安可曲 2",
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_48e3c2d53c",
+      "start_seconds": 10211,
+      "end_seconds": 10375,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "1925",
+      "title_canonical": "1925",
+      "original_artist": "T-POCKET",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "清唱（Super Chat 感謝途中）",
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_de012e3af7",
+      "start_seconds": 12930,
+      "end_seconds": 13020,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "妄想感傷代償連盟",
+      "title_canonical": "妄想感傷代償連盟",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "清唱（Super Chat 感謝途中，因網路斷線中斷）",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 650,
+      "title_zh_tw": "開場問候與近期活動宣傳",
+      "summary_zh_tw": "聊到午睡趣事並宣傳ホロぐら登場與〈金の力〉周邊。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 7791,
+      "end_seconds": 10210,
+      "title_zh_tw": "Super Chat 感謝雜談（前段）",
+      "summary_zh_tw": "結束安可演唱後開始讀取觀眾留言與 Super Chat，並聊到與海外觀眾的互動。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 10376,
+      "end_seconds": 12929,
+      "title_zh_tw": "Super Chat 感謝雜談（中段）",
+      "summary_zh_tw": "持續感謝海內外粉絲留言、談及 3D 披露迴響與音樂偏好。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 13021,
+      "end_seconds": 16184,
+      "title_zh_tw": "Super Chat 感謝雜談（後段）與感性致謝",
+      "summary_zh_tw": "談及壺男挑戰、與同期生開台時間考量，並因粉絲暖心留言感動落淚及獻唱生日快樂歌。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b108",
+  "source_generated_at": "2026-12-14T11:10:00Z"
+}

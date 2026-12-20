@@ -1,0 +1,177 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "58BJsUzMYo8",
+  "channel_id": "UC0TXe_LYZ4scaW2XMyi5_kw",
+  "channel_name": "AZKi",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【LIVE】AZKi生放送 #4　Talk&Live",
+  "published_at": "2019-03-24T13:29:37Z",
+  "duration_seconds": 3727,
+  "category": "music_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "AZKi"
+  ],
+  "stream_summary_zh_tw": "本場為 AZKi 第 4 次「Talk&Live」生放送，前半段與經紀人共同回顧與介紹即將數位發行的新曲〈ひかりのまち〉與〈Starry Regrets〉，並公布五月新服裝製作計畫及首場實體個人演唱會「The Shitest Start」等兩項重大消息；後半段則帶來包含 3 首連唱在內的 5 首原創曲現場演唱。",
+  "track_count": 5,
+  "playable_track_count": 3,
+  "talk_chapter_count": 5,
+  "clip_count": 2,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_11f2b46e86",
+      "start_seconds": 2229,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "I can't control myself",
+      "title_canonical": "I can't control myself",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_e520db514c",
+      "start_seconds": 2433,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "ひかりのまち",
+      "title_canonical": "ひかりのまち",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_b1dd184f26",
+      "start_seconds": 2658,
+      "end_seconds": 2968,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "フェリシア",
+      "title_canonical": "フェリシア",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_cdb5f4d582",
+      "start_seconds": 3030,
+      "end_seconds": 3345,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Starry Regrets",
+      "title_canonical": "Starry Regrets",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_66697064d3",
+      "start_seconds": 3349,
+      "end_seconds": 3610,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Creating world",
+      "title_canonical": "Creating world",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 418,
+      "title_zh_tw": "開演前廣播與開場問候",
+      "summary_zh_tw": "開演前語音廣播後，AZKi 與經紀人登場向觀眾打招呼並說明本場「半談話、半演唱」的節目構成。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 418,
+      "end_seconds": 1004,
+      "title_zh_tw": "新曲〈ひかりのまち〉與〈Starry Regrets〉介紹",
+      "summary_zh_tw": "介紹隔日及 3 月 28 日數位發行的新曲創作背景、歌詞意境與現場應援互動方式。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1004,
+      "end_seconds": 2229,
+      "title_zh_tw": "兩大重大發表：新服裝與首場實體個人演唱會",
+      "summary_zh_tw": "公布五月預計公開的街頭風新服裝與新髮型計畫，以及 5 月 19 日於秋葉原エンタス舉辦首場實體個人演唱會「The Shitest Start」與周邊特典資訊，隨後準備進入演唱環節。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2969,
+      "end_seconds": 3030,
+      "title_zh_tw": "曲間 MC：〈Starry Regrets〉導聆",
+      "summary_zh_tw": "回顧前三首連唱曲目，並說明首支抒情曲〈Starry Regrets〉所傳達的珍惜相遇與告別心情。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 3610,
+      "end_seconds": 3727,
+      "title_zh_tw": "謝幕與結尾廣播",
+      "summary_zh_tw": "感謝觀眾收看並再次邀請大家參加五月實體演唱會，最後以廣播語音作結。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "4B4qX71oD84",
+      "title": "AZKi先輩が本当にこの言葉言ったの?【ホロライブ切り抜き / 英語解説 / アーニャメルフィッサ】",
+      "channel_name": "がるぜん",
+      "published_at": null,
+      "duration_seconds": 262,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "scT8XSf5-pI",
+      "title": "【AZKi】AZKi 3D ~ ⚒ 【Hololive/3D】",
+      "channel_name": "Yamu Ch。やむ",
+      "published_at": null,
+      "duration_seconds": 427,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b112",
+  "source_generated_at": "2026-12-14T11:42:00Z"
+}

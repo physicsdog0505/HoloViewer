@@ -1,0 +1,252 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "hxS8LhgkrF8",
+  "channel_id": "UCDqI2jOz0weumE8s7paEk6g",
+  "channel_name": "Robocosan",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】ライブお疲れ様のうたわく！！！【ホロライブ/ロボ子さん】",
+  "published_at": "2020-08-16T18:46:50Z",
+  "duration_seconds": 7247,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Robocosan"
+  ],
+  "stream_summary_zh_tw": "ロボ子さん在活動演出結束後舉辦的慶功感謝歌回，前半場演唱 12 首涵蓋動畫歌、Vocaloid 與流行金曲的作品；後半場分享 HoloGra、愛貓近況、電影心得並唸讀 Super Chat。",
+  "track_count": 12,
+  "playable_track_count": 12,
+  "talk_chapter_count": 2,
+  "clip_count": 1,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_24ff5d285e",
+      "start_seconds": 574,
+      "end_seconds": 812,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夢をかなえてドラえもん",
+      "title_canonical": "夢をかなえてドラえもん",
+      "original_artist": "mao",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_fbc6af5cbb",
+      "start_seconds": 1351,
+      "end_seconds": 1602,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "花に亡霊",
+      "title_canonical": "花に亡霊",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_2d2ec5822f",
+      "start_seconds": 1743,
+      "end_seconds": 1835,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "お願いマッスル",
+      "title_canonical": "お願いマッスル",
+      "original_artist": "紗倉ひびき(CV:ファイルーズあい)・街雄鳴造(CV:石川界人)",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_7581f258f9",
+      "start_seconds": 1956,
+      "end_seconds": 2082,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "バレリーコ",
+      "title_canonical": "バレリーコ",
+      "original_artist": "みきとP",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": "piano arrange ver.",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_9026158c35",
+      "start_seconds": 2225,
+      "end_seconds": 2342,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "好きな人",
+      "title_canonical": "好きな人",
+      "original_artist": "奥華子",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_3da1b4ffa6",
+      "start_seconds": 2523,
+      "end_seconds": 2804,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "イエスタデイ",
+      "title_canonical": "イエスタデイ",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_09aabae76c",
+      "start_seconds": 2961,
+      "end_seconds": 3174,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "LOSER",
+      "title_canonical": "LOSER",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_2315e34563",
+      "start_seconds": 3260,
+      "end_seconds": 3435,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ベノム",
+      "title_canonical": "ベノム",
+      "original_artist": "かいりきベア",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_53aee4a75d",
+      "start_seconds": 3534,
+      "end_seconds": 3743,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "吉原ラメント",
+      "title_canonical": "吉原ラメント",
+      "original_artist": "亜沙 feat. 重音テト",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": "演歌調・大人の色気 ver.",
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_5a2c63ecbb",
+      "start_seconds": 3970,
+      "end_seconds": 4185,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夜に駆ける",
+      "title_canonical": "夜に駆ける",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_3987574b30",
+      "start_seconds": 4387,
+      "end_seconds": 4684,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "心絵",
+      "title_canonical": "心絵",
+      "original_artist": "ロードオブメジャー",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_b9134790f4",
+      "start_seconds": 5140,
+      "end_seconds": 5330,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "イドラのサーカス",
+      "title_canonical": "イドラのサーカス",
+      "original_artist": "Neru",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 570,
+      "title_zh_tw": "開場感謝與 Live 後感言",
+      "summary_zh_tw": "感謝觀眾支持剛結束的演出，並暖身準備開始唱歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 5340,
+      "end_seconds": 7246,
+      "title_zh_tw": "日常雜談與 Super Chat 感謝",
+      "summary_zh_tw": "演唱結束後聊到 HoloGra 趣事、家中貓咪近況與電影話題，並感謝觀眾的 Super Chat。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "HDu4INMBQjw",
+      "title": "[Hololive Robocosan] Roboco Sings With Chilly And Big Sis Voice",
+      "channel_name": "Steven H",
+      "published_at": null,
+      "duration_seconds": 287,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b107",
+  "source_generated_at": "2026-12-14T11:00:00Z"
+}

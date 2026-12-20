@@ -1,0 +1,389 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "4h4B5_32anM",
+  "channel_id": "UCp-5t9SrOQwXMU7iIjQfARg",
+  "channel_name": "Ookami Mio",
+  "group": "JP",
+  "member_status": "active",
+  "title": "今夜は楽しくすきな歌をうたって過ごします",
+  "published_at": "2021-03-01T15:18:21Z",
+  "duration_seconds": 6900,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Ookami Mio"
+  ],
+  "stream_summary_zh_tw": "大神澪的深夜自由點唱雜談歌回，以〈もぐもぐYUMMY！〉揭開序幕，接著演唱多首《超時空要塞F》、《新世紀福音戰士》、《神劍闖江湖》等經典動畫歌曲，中後段轉為YOASOBI、King Gnu、LiSA等近代流行曲與多首hololive原創曲，最後以〈灰色と青〉溫馨收尾。",
+  "track_count": 14,
+  "playable_track_count": 14,
+  "talk_chapter_count": 7,
+  "clip_count": 6,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_134c15b010",
+      "start_seconds": 364,
+      "end_seconds": 573,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "もぐもぐYUMMY！",
+      "title_canonical": "もぐもぐYUMMY！",
+      "original_artist": "猫又おかゆ",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_04ca5db4d2",
+      "start_seconds": 847,
+      "end_seconds": 1179,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "射手座☆午後九時Don't be late",
+      "title_canonical": "射手座☆午後九時Don't be late",
+      "original_artist": "シェリル・ノーム starring May'n",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_0a7e8aee66",
+      "start_seconds": 1202,
+      "end_seconds": 1476,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ノーザンクロス",
+      "title_canonical": "ノーザンクロス",
+      "original_artist": "シェリル・ノーム starring May'n",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_be9132c6fa",
+      "start_seconds": 1746,
+      "end_seconds": 1991,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "残酷な天使のテーゼ",
+      "title_canonical": "残酷な天使のテーゼ",
+      "original_artist": "高橋洋子",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_7207baf0f3",
+      "start_seconds": 2196,
+      "end_seconds": 2504,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "1/2",
+      "title_canonical": "1/2",
+      "original_artist": "川本真琴",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_19b4a06a9e",
+      "start_seconds": 2783,
+      "end_seconds": 3065,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "桜色舞うころ",
+      "title_canonical": "桜色舞うころ",
+      "original_artist": "中島美嘉",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_0b73fbbf8d",
+      "start_seconds": 3380,
+      "end_seconds": 3659,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "恋愛レボリューション21",
+      "title_canonical": "恋愛レボリューション21",
+      "original_artist": "モーニング娘。",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_5a2c63ecbb",
+      "start_seconds": 3773,
+      "end_seconds": 4042,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夜に駆ける",
+      "title_canonical": "夜に駆ける",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_aed98194d8",
+      "start_seconds": 4199,
+      "end_seconds": 4476,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "白日",
+      "title_canonical": "白日",
+      "original_artist": "King Gnu",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_f978a508a1",
+      "start_seconds": 4666,
+      "end_seconds": 4923,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "炎",
+      "title_canonical": "炎",
+      "original_artist": "LiSA",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_c6ec72b55a",
+      "start_seconds": 5040,
+      "end_seconds": 5296,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Catch the Moment",
+      "title_canonical": "Catch the Moment",
+      "original_artist": "LiSA",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_7df22f236a",
+      "start_seconds": 5552,
+      "end_seconds": 5843,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ぺこらんだむぶれいん!",
+      "title_canonical": "ぺこらんだむぶれいん!",
+      "original_artist": "兎田ぺこら",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_d795311a70",
+      "start_seconds": 6076,
+      "end_seconds": 6297,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "至上主義アドトラック",
+      "title_canonical": "至上主義アドトラック",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_cf2989023b",
+      "start_seconds": 6428,
+      "end_seconds": 6757,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "灰色と青",
+      "title_canonical": "灰色と青",
+      "original_artist": "米津玄師 + 菅田将暉",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 360,
+      "title_zh_tw": "開場問候與近況閒聊",
+      "summary_zh_tw": "向觀眾打招呼並說明今晚想唱喜歡的歌曲，輕鬆度過夜晚。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 575,
+      "end_seconds": 845,
+      "title_zh_tw": "曲間聊天與選曲話題",
+      "summary_zh_tw": "唱完〈もぐもぐYUMMY！〉後與聊天室互動並挑選下一首動畫歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1478,
+      "end_seconds": 1744,
+      "title_zh_tw": "超時空要塞歌曲回顧",
+      "summary_zh_tw": "分享演唱《超時空要塞F》曲目的感想與動畫回憶。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2506,
+      "end_seconds": 2780,
+      "title_zh_tw": "歌唱中場休息與雜談",
+      "summary_zh_tw": "喝水休息並與觀眾閒聊懷舊動畫與J-POP曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 4044,
+      "end_seconds": 4197,
+      "title_zh_tw": "後半段曲風轉換聊天",
+      "summary_zh_tw": "聊起近代熱門J-POP曲目與音域挑戰。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 5298,
+      "end_seconds": 5550,
+      "title_zh_tw": "hololive成員原創曲話題",
+      "summary_zh_tw": "介紹接下來要演唱的兔田佩克拉與hololive企劃原創曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 6760,
+      "end_seconds": 6900,
+      "title_zh_tw": "結尾致謝與道別",
+      "summary_zh_tw": "感謝觀眾收聽今晚的歌回並互道晚安。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "09w7YwVRCMs",
+      "title": "【ホロライブ切り抜き】『もぐもぐYUMMY!』を歌うミオちゃんかわいい【大神ミオ】",
+      "channel_name": "初風",
+      "published_at": null,
+      "duration_seconds": 208,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "YowBqGz75tA",
+      "title": "【ホロライブ切り抜き】大神ミオx猫又おかゆ『もぐもぐYUMMY!』",
+      "channel_name": "初風",
+      "published_at": null,
+      "duration_seconds": 197,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "b61dc4rGfSU",
+      "title": "【3/1】ホロライブの昨日の見所まとめてみました【兎田ぺこら・姫森ルーナ・雪花ラミィ・大神ミオ・常闇トワ・潤羽るしあ・桃鈴ねね・桐生ココ・不知火フレア・天音かなた・猫又おかゆ/ホロライブ切り抜き】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 674,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "fB1rq95JUJA",
+      "title": "Ookami Mio cantando Mogu Mogu Yummy (sub. español) (Cancion original de Okayu)",
+      "channel_name": "Sirius Danen Vlade",
+      "published_at": null,
+      "duration_seconds": 219,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "hucfz__33NU",
+      "title": "【大神ミオ】気付いたら口ずさむレベルにまで洗脳が進んだ「ぺこらんだむぶれいん」【切り抜き/ホロライブ】",
+      "channel_name": "ホロライブこれくしょん",
+      "published_at": null,
+      "duration_seconds": 316,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "qD_FT-dfwDY",
+      "title": "【大神ミオ/猫又おかゆ/戌神ころね】3人でもぐもぐYUMMY!(MOGU MOGU YUMMY)【ホロライブ切り抜き】",
+      "channel_name": "Another One",
+      "published_at": null,
+      "duration_seconds": 198,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b088",
+  "source_generated_at": "2026-12-14T10:50:00Z"
+}

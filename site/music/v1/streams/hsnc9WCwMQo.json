@@ -1,0 +1,230 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "hsnc9WCwMQo",
+  "channel_id": "UC6eWCld0KwmyHFbAqK3V-Rw",
+  "channel_name": "Hakui Koyori",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】KOYORINIUM STATION略してこよステ！金曜夜の不定期おなじみ枠になりたい🎤🎶 #2 【博衣こより/ホロライブ】",
+  "published_at": "2025-01-31T11:26:20Z",
+  "duration_seconds": 3687,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Hakui Koyori"
+  ],
+  "stream_summary_zh_tw": "本場為博衣こより的定期歌枠企劃《KOYORINIUM STATION》第 2 回，全場共演唱 8 首曲目。前半段以感謝意味濃厚的《愛言葉Ⅲ》開場，隨後接連帶來《空色デイズ》、《明日へのbrilliant road》與《POWER GATE》等充滿平成時代感的高能動畫歌曲；後半段則挑戰獨唱高難度曲目《トンデモワンダーズ》、深情演繹《ファジーネーブル》，並完成本集「ホロライブ成員曲挑戰」翻唱大神澪的《夜光通信》，最後以原創曲《New Journey》為一小時的歌回畫下句點。",
+  "track_count": 8,
+  "playable_track_count": 8,
+  "talk_chapter_count": 9,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_1fa9fdfb78",
+      "start_seconds": 519,
+      "end_seconds": 765,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "愛言葉Ⅲ(Ai Kotoba III) / DECO*27",
+      "title_canonical": "愛言葉Ⅲ",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_aaa2cb58a6",
+      "start_seconds": 902,
+      "end_seconds": 1155,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "空色デイズ(Sorairo Days) / 中川翔子(Nakagawa Shoko)",
+      "title_canonical": "空色デイズ",
+      "original_artist": "中川翔子",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_c742f7f44d",
+      "start_seconds": 1271,
+      "end_seconds": 1576,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "明日へのBrilliant Road(Asu e no brilliant road) / angela",
+      "title_canonical": "明日へのbrilliant road",
+      "original_artist": "angela",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_5344da379f",
+      "start_seconds": 1653,
+      "end_seconds": 1925,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "POWER GATE / 水樹 奈々(Mizuki Nana)",
+      "title_canonical": "POWER GATE",
+      "original_artist": "水樹奈々",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_b5671cabd9",
+      "start_seconds": 2145,
+      "end_seconds": 2337,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "トンデモワンダーズ(TONDEMO-WONDERZ) / sasakure. UK",
+      "title_canonical": "トンデモワンダーズ",
+      "original_artist": "sasakure.UK",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_4e1a3fe0ee",
+      "start_seconds": 2472,
+      "end_seconds": 2717,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ファジーネーブル(Fuzzy Navel) / Conton Candy",
+      "title_canonical": "ファジーネーブル",
+      "original_artist": "Conton Candy",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_9efd1886ea",
+      "start_seconds": 2887,
+      "end_seconds": 3104,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "夜光通信 (Yakou Tsuushin) / 大神ミオ(Ookami Mio)",
+      "title_canonical": "夜光通信",
+      "original_artist": "大神ミオ",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_bc3e122fbc",
+      "start_seconds": 3193,
+      "end_seconds": 3445,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "New journey / 博衣こより(Hakui Koyori)",
+      "title_canonical": "New Journey",
+      "original_artist": "博衣こより",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 518,
+      "title_zh_tw": "開場問候與節目企劃說明",
+      "summary_zh_tw": "以こんこよ開場後向觀眾打招呼，聊到當晚緊湊的直播排程與房間開暖氣太熱的趣事，並宣布每集挑戰練唱一首平時常聽但還不會唱的ホロライブ成員歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 765,
+      "end_seconds": 901,
+      "title_zh_tw": "選曲契機與訂閱目標宣傳",
+      "summary_zh_tw": "分享開播前一分鐘才決定以《愛言葉Ⅲ》向大家表達一月底的感謝，順帶宣傳距離 124 萬訂閱只差一點點，並預告下一首活力滿滿的點歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1155,
+      "end_seconds": 1270,
+      "title_zh_tw": "平成動畫歌曲回憶與卡拉OK新曲發現",
+      "summary_zh_tw": "回顧過去耐久歌回演唱《空色デイズ》的進步，順著平成動畫歌曲話題，發現卡拉OK伴奏庫新收錄了過去只能清唱的 angela 名曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1576,
+      "end_seconds": 1652,
+      "title_zh_tw": "練唱成果分享與水樹奈奈年代曲介紹",
+      "summary_zh_tw": "開心表示經過一年發聲訓練終於能駕馭《明日へのbrilliant road》的真假音轉換，接著介紹接下來要演唱的水樹奈奈經典曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1925,
+      "end_seconds": 2144,
+      "title_zh_tw": "水樹奈奈演唱會話題與令和曲目過渡",
+      "summary_zh_tw": "與聊天室聊到水樹奈奈演唱會的現場魅力與其他想挑戰的曲目，隨後從平成懷舊轉回令和歌曲，準備挑戰過去獨唱失敗的《トンデモワンダーズ》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2337,
+      "end_seconds": 2471,
+      "title_zh_tw": "高音突破與中場散熱閒聊",
+      "summary_zh_tw": "慶祝自己能獨自唱完高音與快節奏段落並感謝訂閱突破 123.9 萬，笑稱穿外套唱到快中暑，接著切換成許多人點播的舒緩曲風。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 2717,
+      "end_seconds": 2886,
+      "title_zh_tw": "生誕祭合唱回憶與大神澪曲目挑戰預告",
+      "summary_zh_tw": "回顧去年生誕祭與 AI こより 合唱時的青澀與一年來的唱功成長，隨後揭曉本集「ホロライブ成員曲挑戰」為大神澪的《夜光通信》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 3104,
+      "end_seconds": 3192,
+      "title_zh_tw": "挑戰心得與壓軸原創曲介紹",
+      "summary_zh_tw": "坦言《夜光通信》實際唱起來比想像中更有挑戰性並期待未來唱得更熟練，接著介紹壓軸曲目為與《POWER GATE》同一製作陣容創作的原創曲《New Journey》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 3445,
+      "end_seconds": 3686,
+      "title_zh_tw": "結尾感言、專輯宣傳與後續直播預告",
+      "summary_zh_tw": "感謝觀眾稱讚發聲訓練的成果並宣傳 3 月 15 日發行的新專輯，承諾未來每兩週定期開唱一小時，最後預告當晚 21 點的訪談聯動與 23 點的全體公開 ASMR 後道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w2-b029",
+  "source_generated_at": "2026-12-14T04:37:30Z"
+}

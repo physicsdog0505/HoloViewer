@@ -1,0 +1,374 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "eVCt_vQy6D0",
+  "channel_id": "UCCzUftO8KOVkV4wQG1vkUvg",
+  "channel_name": "Houshou Marine",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】うたいますが！？！？！？？！【ホロライブ/宝鐘マリン】",
+  "published_at": "2023-11-09T13:13:18Z",
+  "duration_seconds": 7555,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Houshou Marine"
+  ],
+  "stream_summary_zh_tw": "本場為宝鐘マリン久違的歌回，從涼宮春日、物語系列、JoJo 等懷舊動畫歌曲唱起，中段挑戰〈粛聖!! ロリ神レクイエム☆〉、原創曲〈美少女無罪♡パイレーツ〉及多首高難度 Vocaloid 與 J-POP 曲目，並預告即將於 11 月 12 日舉辦的「昭和歌謠祭」紀念 LIVE，最後在片尾再次清唱〈美少女無罪♡パイレーツ〉收尾。",
+  "track_count": 20,
+  "playable_track_count": 20,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_b2a080e030",
+      "start_seconds": 391,
+      "end_seconds": 615,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "雪、無音、窓辺にて。",
+      "title_canonical": "雪、無音、窓辺にて。",
+      "original_artist": "長門有希 (CV. 茅原実里)",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_ef1b1ff634",
+      "start_seconds": 692,
+      "end_seconds": 930,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "不可思議のカルテ",
+      "title_canonical": "不可思議のカルテ",
+      "original_artist": "桜島麻衣・古賀朋絵・双葉理央・豊浜のどか・梓川かえで・牧之原翔子",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_e5c25680c7",
+      "start_seconds": 1011,
+      "end_seconds": 1260,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "BLOODY STREAM",
+      "title_canonical": "BLOODY STREAM",
+      "original_artist": "Coda",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_73218bc4f3",
+      "start_seconds": 1480,
+      "end_seconds": 1710,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "少女レイ",
+      "title_canonical": "少女レイ",
+      "original_artist": "みきとP feat. 初音ミク",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_b484d62b7f",
+      "start_seconds": 1993,
+      "end_seconds": 2195,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "美少女無罪♡パイレーツ",
+      "title_canonical": "美少女無罪♡パイレーツ",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_133e0ae234",
+      "start_seconds": 2301,
+      "end_seconds": 2575,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "粛聖!! ロリ神レクイエム☆",
+      "title_canonical": "粛聖!! ロリ神レクイエム☆",
+      "original_artist": "しぐれうい",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_258e58247d",
+      "start_seconds": 2798,
+      "end_seconds": 2992,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "め組のひと",
+      "title_canonical": "め組のひと",
+      "original_artist": "ラッツ&スター",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_bd92482deb",
+      "start_seconds": 3103,
+      "end_seconds": 3215,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "酔いどれ知らず",
+      "title_canonical": "酔いどれ知らず",
+      "original_artist": "Kanaria",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_c85ef5780a",
+      "start_seconds": 3517,
+      "end_seconds": 3755,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "微笑みの爆弾",
+      "title_canonical": "微笑みの爆弾",
+      "original_artist": "馬渡松子",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_3d02460469",
+      "start_seconds": 3942,
+      "end_seconds": 4040,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヴァンパイア",
+      "title_canonical": "ヴァンパイア",
+      "original_artist": "DECO*27 feat. 初音ミク",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": "因原曲音域過高於中段停止演唱",
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_4b1b5805d3",
+      "start_seconds": 4170,
+      "end_seconds": 4318,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "惑星ループ",
+      "title_canonical": "惑星ループ",
+      "original_artist": "ナユタン星人",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_19620eb250",
+      "start_seconds": 4400,
+      "end_seconds": 4622,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "もう恋なんてしない",
+      "title_canonical": "もう恋なんてしない",
+      "original_artist": "槇原敬之",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_9ed4c2ec11",
+      "start_seconds": 4705,
+      "end_seconds": 4895,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "廻廻奇譚",
+      "title_canonical": "廻廻奇譚",
+      "original_artist": "Eve",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": "唱至第二段副歌後因記不清歌詞提前結束",
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_cfafc2ad9d",
+      "start_seconds": 4972,
+      "end_seconds": 5245,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "魂のルフラン",
+      "title_canonical": "魂のルフラン",
+      "original_artist": "高橋洋子",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_6f50273864",
+      "start_seconds": 5730,
+      "end_seconds": 6024,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "粉雪",
+      "title_canonical": "粉雪",
+      "original_artist": "レミオロメン",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_c607610847",
+      "start_seconds": 6141,
+      "end_seconds": 6345,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "女々しくて",
+      "title_canonical": "女々しくて",
+      "original_artist": "ゴールデンボンバー",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_bac5100873",
+      "start_seconds": 6560,
+      "end_seconds": 6755,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ミックスナッツ",
+      "title_canonical": "ミックスナッツ",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_283012b50d",
+      "start_seconds": 6901,
+      "end_seconds": 7105,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "サウダージ",
+      "title_canonical": "サウダージ",
+      "original_artist": "ポルノグラフィティ",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 19,
+      "song_id": "song_74f415ce6f",
+      "start_seconds": 7190,
+      "end_seconds": 7405,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アカシア",
+      "title_canonical": "アカシア",
+      "original_artist": "BUMP OF CHICKEN",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 20,
+      "song_id": "song_b484d62b7f",
+      "start_seconds": 7460,
+      "end_seconds": 7554,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "美少女無罪♡パイレーツ",
+      "title_canonical": "美少女無罪♡パイレーツ",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": "片尾清唱安可版",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 385,
+      "title_zh_tw": "開場問候、身體近況與新曲實裝閒聊",
+      "summary_zh_tw": "聊聊近期喉嚨狀況與飲食話題，並提到 hololive 卡拉OK軟體近期實裝了多首懷舊角色歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 5250,
+      "end_seconds": 5720,
+      "title_zh_tw": "中場休息與日常雜談",
+      "summary_zh_tw": "喝水休息並與觀眾閒聊最近的生活趣事與歌單挑選。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 7410,
+      "end_seconds": 7458,
+      "title_zh_tw": "昭和歌謠祭預告與散場",
+      "summary_zh_tw": "預告 11 月 12 日即將登場的「昭和歌謠祭」紀念 LIVE，並說明 Super Chat 將於下次直播閱讀。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b009",
+  "source_generated_at": "2026-12-14T06:40:00Z"
+}

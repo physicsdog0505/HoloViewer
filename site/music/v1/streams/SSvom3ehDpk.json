@@ -1,0 +1,142 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "SSvom3ehDpk",
+  "channel_id": "UCCzUftO8KOVkV4wQG1vkUvg",
+  "channel_name": "Houshou Marine",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【#ホロクリスマス歌枠リレー】たとえケツが挟まっても歌う、プロとして──【ホロライブ/宝鐘マリン】",
+  "published_at": "2023-12-25T09:21:23Z",
+  "duration_seconds": 1228,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Houshou Marine"
+  ],
+  "stream_summary_zh_tw": "寶鐘瑪琳以「卡在寶箱裡」的搞笑狀態敬業開唱，雖然喉嚨略微不適仍全力演唱〈I’m Your Treasure Box〉、〈女々しくて〉、〈うっせぇわ〉與〈美少女無罪♡パイレーツ〉，最後以短版〈Ahoy!! 我ら宝鐘海賊団☆〉作結並交棒給兔田佩克拉。",
+  "track_count": 5,
+  "playable_track_count": 5,
+  "talk_chapter_count": 4,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_30fcce08ce",
+      "start_seconds": 26,
+      "end_seconds": 303,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "I'm Your Treasure Box ＊あなたは マリンせんちょうを たからばこからみつけた。",
+      "title_canonical": "I'm Your Treasure Box ＊あなたは マリンせんちょうを たからばこからみつけた。",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_c607610847",
+      "start_seconds": 352,
+      "end_seconds": 586,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "女々しくて",
+      "title_canonical": "女々しくて",
+      "original_artist": "ゴールデンボンバー",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_b4ca1417a3",
+      "start_seconds": 640,
+      "end_seconds": 844,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "うっせぇわ",
+      "title_canonical": "うっせぇわ",
+      "original_artist": "Ado",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_b484d62b7f",
+      "start_seconds": 890,
+      "end_seconds": 1106,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "美少女無罪♡パイレーツ",
+      "title_canonical": "美少女無罪♡パイレーツ",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_e290d796dd",
+      "start_seconds": 1126,
+      "end_seconds": 1220,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Ahoy!! 我ら宝鐘海賊団☆",
+      "title_canonical": "Ahoy!! 我ら宝鐘海賊団☆",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": "ショートバージョン (短版)",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 304,
+      "end_seconds": 351,
+      "title_zh_tw": "開場自嘲與曲目轉換",
+      "summary_zh_tw": "吐槽自己卡在寶箱裡相當狼狽，接著切換情緒準備演唱〈女々しくて〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 587,
+      "end_seconds": 639,
+      "title_zh_tw": "平日聖誕節抱怨與鋪陳",
+      "summary_zh_tw": "笑說聖誕節卻是平日讓人有點煩躁，擔心時間太趕先準備好必殺短版歌曲，隨即進入〈うっせぇわ〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 845,
+      "end_seconds": 889,
+      "title_zh_tw": "感謝成員翻唱與補水",
+      "summary_zh_tw": "提到當天有其他成員也演唱了自己的歌曲感到很開心，喝水休息後準備演唱〈美少女無罪♡パイレーツ〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1107,
+      "end_seconds": 1125,
+      "title_zh_tw": "時間計算與壓軸調整",
+      "summary_zh_tw": "發現節奏進行得比預期快，剛好剩下約2分鐘能塞入短版海賊團團歌。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b005",
+  "source_generated_at": "2026-12-14T06:00:00Z"
+}

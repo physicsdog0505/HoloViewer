@@ -1,0 +1,455 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "7M4E3WGWlRM",
+  "channel_id": "UCt9H_RpQzhxzlyBxFqrdHqA",
+  "channel_name": "Fuwawa Abyssgard / Mococo Abyssgard",
+  "group": "EN",
+  "member_status": "active",
+  "title": "【3D LIVE CONCERT 生誕ライブ】FUWAMOCO wacha wacha birthday festival 🎂🐾 【#FWMCbday26】",
+  "published_at": "2026-02-01T04:22:28Z",
+  "duration_seconds": 4600,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "FUWAMOCO",
+    "Mori Calliope",
+    "AZKi",
+    "アキ・ローゼンタール",
+    "白上フブキ",
+    "大空スバル",
+    "大神ミオ",
+    "Kuro-chan"
+  ],
+  "stream_summary_zh_tw": "FUWAMOCO（Fuwawa Abyssgard 與 Mococo Abyssgard）於 2026 年 2 月 1 日舉辦的生日 3D Live 演唱會。演出以雙胞胎原創曲《Lifetime Showtime》揭開序幕，陸續邀請 Mori Calliope 合唱《Like! Like! Like!》、與 Aki Rosenthal 及 AZKi 合唱《DISCOTHEQUE》、與 Advent 成員全員合唱《Kiss me 愛してる》、與白上吹雪、大空昴及大神澪合唱《トライアングル・ドリーマー》，更迎來驚喜來賓クロちゃん同台演出《ちゅ、多様性。》。下半場與安可階段則接連帶來《DEMON'S RESiDENCE》、首次現場公開演唱的美少女遊戲主題曲《side by side》，並以《Wishful☆Garnet》溫馨收尾，共計 10 首精彩演出。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 9,
+  "clip_count": 13,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_c4909f7705",
+      "start_seconds": 213,
+      "end_seconds": 436,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Lifetime Showtime",
+      "title_canonical": "Lifetime Showtime",
+      "original_artist": "FUWAMOCO",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_36616dbde2",
+      "start_seconds": 795,
+      "end_seconds": 1075,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Like! Like! Like!",
+      "title_canonical": "Like! Like! Like!",
+      "original_artist": "らっぷびと feat. 桃井はるこ",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard",
+        "Mori Calliope"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_bcff2b2d8c",
+      "start_seconds": 1101,
+      "end_seconds": 1392,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "je t'aime ★ je t'aime",
+      "title_canonical": "je t'aime ★ je t'aime",
+      "original_artist": "Tommy february6",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_701172b95d",
+      "start_seconds": 1653,
+      "end_seconds": 1889,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "DISCOTHEQUE",
+      "title_canonical": "DISCOTHEQUE",
+      "original_artist": "水樹奈々",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard",
+        "Aki Rosenthal",
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_96637ae750",
+      "start_seconds": 1896,
+      "end_seconds": 2166,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Kiss me 愛してる",
+      "title_canonical": "Kiss me 愛してる",
+      "original_artist": "℃-ute",
+      "singers": [
+        "FUWAMOCO"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_9fc88d8233",
+      "start_seconds": 2171,
+      "end_seconds": 2505,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "トライアングル・ドリーマー",
+      "title_canonical": "トライアングル・ドリーマー",
+      "original_artist": "虹のコンキスタドール",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard",
+        "Shirakami Fubuki",
+        "Oozora Subaru",
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_04df1c3141",
+      "start_seconds": 3194,
+      "end_seconds": 3380,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ちゅ、多様性。",
+      "title_canonical": "ちゅ、多様性。",
+      "original_artist": "ano",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard",
+        "Kuro-chan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_97a5fd61f7",
+      "start_seconds": 3695,
+      "end_seconds": 3907,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "DEMON'S RESiDENCE",
+      "title_canonical": "DEMON'S RESiDENCE",
+      "original_artist": "FUWAMOCO",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_c00f3b8e37",
+      "start_seconds": 3948,
+      "end_seconds": 4125,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "side by side",
+      "title_canonical": "side by side",
+      "original_artist": "FUWAMOCO",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_df49c96d23",
+      "start_seconds": 4256,
+      "end_seconds": 4552,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Wishful☆Garnet",
+      "title_canonical": "Wishful☆Garnet",
+      "original_artist": "黒崎真音",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 212,
+      "title_zh_tw": "開場影片與來賓陣容揭曉",
+      "summary_zh_tw": "直播以專屬動畫開場影片與登場來賓介紹揭開序幕，隨後 FUWAMOCO 登上生日祭舞台，準備帶來首支曲目《Lifetime Showtime》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 437,
+      "end_seconds": 794,
+      "title_zh_tw": "生日會開場問候與首名來賓 Mori Calliope 登場",
+      "summary_zh_tw": "唱完開場曲後向 Ruffians 熱情打招呼並預告會員限定安可場與神祕來賓，隨後邀請第一位來賓 Mori Calliope 登台互動，並介紹兩人一直想與前輩合唱的曲目《Like! Like! Like!》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1076,
+      "end_seconds": 1100,
+      "title_zh_tw": "感謝 Mori Calliope 並介紹下一首曲目",
+      "summary_zh_tw": "合唱結束後向 Mori Calliope 道謝告別，接著預告下一首將由雙胞胎帶來《je t'aime ★ je t'aime》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1393,
+      "end_seconds": 1652,
+      "title_zh_tw": "日落舞台感言與 Aki Rosenthal、AZKi 登場熱身",
+      "summary_zh_tw": "唱完《je t'aime ★ je t'aime》後欣賞舞台夕陽景致並分享復古氛圍的感想，接著邀請 Aki Rosenthal 與 AZKi 登台，並在演唱《DISCOTHEQUE》前請前輩們示範可愛又帶點性感的暖身動作。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2506,
+      "end_seconds": 3193,
+      "title_zh_tw": "泳裝雪景趣談、生誕周邊介紹與神祕來賓クロちゃん登場",
+      "summary_zh_tw": "唱完《トライアングル・ドリーマー》後在舞台飄雪中穿著泳裝直呼好冷，並向與 Advent 成員合唱《Kiss me 愛してる》及與前輩們合唱的體驗致謝。接著播放 2026 生誕紀念周邊介紹影片，隨後揭曉神祕來賓クロちゃん，雙方進行趣味自我介紹與佩洛交友攻防戰後準備合唱《ちゅ、多様性。》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 3381,
+      "end_seconds": 3694,
+      "title_zh_tw": "與クロちゃん道別互動與《DEMON'S RESiDENCE》鋪陳",
+      "summary_zh_tw": "合唱結束後請クロちゃん對鏡頭擺出「BAU BAU」動作並嘗試三人版招牌自我介紹，最後以雙胞胎專屬的「擊掌和解」送別クロちゃん，接著切換酷炫暗黑風格迎接原創曲《DEMON'S RESiDENCE》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 3908,
+      "end_seconds": 3947,
+      "title_zh_tw": "安可歡呼與迎接安可舞台",
+      "summary_zh_tw": "《DEMON'S RESiDENCE》結束後全場響起熱烈安可聲，FUWAMOCO 換上生日祭 T 恤重返舞台，準備獻唱安可首曲《side by side》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 4126,
+      "end_seconds": 4255,
+      "title_zh_tw": "首次現場演唱感想與美少女遊戲主題曲圓夢分享",
+      "summary_zh_tw": "唱完《side by side》後開心表示這是首次於現場公開演唱該曲，能為喜愛的美少女遊戲獻唱主題曲可說是夢想成真，並向所有粉絲與幕後團隊致謝，預告最後一首安可曲《Wishful☆Garnet》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 4553,
+      "end_seconds": 4600,
+      "title_zh_tw": "生日祭正式曲目謝幕與會員安可預告",
+      "summary_zh_tw": "演唱完《Wishful☆Garnet》後再次向觀眾道謝，邀請大家前往會員限定安可場繼續慶祝，結束主場生日 3D Live 演出。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "1qdAhTNkgxw",
+      "title": "Chat goes Crazy when Azki suddenly did a Sexy pose",
+      "channel_name": "Clipper for Flat Vtubers",
+      "published_at": null,
+      "duration_seconds": 80,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "7BfPwg9bOpI",
+      "title": "어흐 진짜 어흐",
+      "channel_name": "Blue Guppy Ch. 青グッピー",
+      "published_at": null,
+      "duration_seconds": 85,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "885Aff8woFI",
+      "title": "Fuwamoco和搞笑藝人互動太搞笑!各位的嘴角會全程向上!請小黑和Pero做朋友但自己不想交朋友?全程笑料不斷根本不用剪![Fuwawa Mococo] [Hololive-EN]",
+      "channel_name": "玄武烤肉屋",
+      "published_at": null,
+      "duration_seconds": 321,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "EkwJBW7nZ0Y",
+      "title": "Mococo：Noeh! #fuwamoco #fwmcbday26 #holoadvent #hololiveen #vtuberclips #envtuber #lilFWMC",
+      "channel_name": "玄武烤肉屋",
+      "published_at": null,
+      "duration_seconds": 1,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "J9iDESa9_dw",
+      "title": "키작은청년",
+      "channel_name": "약돌 Yakdol",
+      "published_at": null,
+      "duration_seconds": 62,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "JQxBmFcMxVU",
+      "title": "【トレンド入り】まさかのゲストにクロちゃんが登場し、雑な扱いで退場させるモコちゃんw【フワモコ/ホロライブ/切り抜き】",
+      "channel_name": "ホロライブ切りトリch【VTuber切り抜き】",
+      "published_at": null,
+      "duration_seconds": 520,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Ofg5FkGLDUw",
+      "title": "在性感爆發出來的力量面前,可愛是略輸一籌的。。。放心吧FWMC,大姐姐帶你們前往性感的世界❤️【AZKi x Fuwamoco x 亞綺·羅森塔爾】【Hololive中文】",
+      "channel_name": "單推AZKiの開拓者",
+      "published_at": null,
+      "duration_seconds": 251,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "bdTUnIRZYJk",
+      "title": "Mococo：Noeh!🙅🏻‍♀️ #fuwamoco #fwmcbday26 #holoadvent #hololiveen #vtuberclips #envtuber #lilFWMC",
+      "channel_name": "玄武烤肉屋",
+      "published_at": null,
+      "duration_seconds": 5,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "kSv5afTKmXU",
+      "title": "Mococo單方面欺負作為嘉賓的小黑!暴揍一頓又不想和解!Fuwawa連忙安撫雙方![Fuwawa Mococo] [Hololive-EN]",
+      "channel_name": "玄武烤肉屋",
+      "published_at": null,
+      "duration_seconds": 182,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "nuW9zg9R4CI",
+      "title": "남들 아즈키 빵댕이 관측할 때 비부 관측하는 사람",
+      "channel_name": "약돌 Yakdol",
+      "published_at": null,
+      "duration_seconds": 124,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "vyxtk1fOm80",
+      "title": "AZKi撩人的動作讓全場超級有感覺 #hololive #hololive精華 #vtuber中文 #hololive中文 #azki",
+      "channel_name": "ふみ / Fumi",
+      "published_at": null,
+      "duration_seconds": 16,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "wMWI4UEOoEc",
+      "title": "AZKI SEXY POSE! #FWMCbday26 #ホロライブ #FUWAMOCO #vtuberclips #hololive #vtuber #hololiveenglish",
+      "channel_name": "Yamu Ch。やむ",
+      "published_at": null,
+      "duration_seconds": 8,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "wbO2s2YsVr4",
+      "title": "粉絲福利過於刺激的Azki...#shorts #short",
+      "channel_name": "秋元カイ",
+      "published_at": null,
+      "duration_seconds": 15,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w1-b017",
+  "source_generated_at": "2026-12-13T18:56:34Z"
+}

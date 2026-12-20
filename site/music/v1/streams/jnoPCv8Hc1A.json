@@ -1,0 +1,302 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "jnoPCv8Hc1A",
+  "channel_id": "UCp-5t9SrOQwXMU7iIjQfARg",
+  "channel_name": "Ookami Mio",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【縦型歌枠】深夜にまったり歌うよ～～～【ホロライブ/大神ミオ】",
+  "published_at": "2026-02-10T16:17:17Z",
+  "duration_seconds": 5839,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Ookami Mio"
+  ],
+  "stream_summary_zh_tw": "大神澪（Ookami Mio）於 2026 年 2 月 10 日深夜舉行的直式畫面個人歌回直播（約 97 分鐘），以舒緩療癒的抒情歌與懷舊金曲為主軸，共演唱 11 首曲目，包含〈最愛〉、〈カブトムシ〉、〈花に亡霊〉、〈First Love〉、〈眩暈〉、〈ロビンソン〉、〈優しい彗星〉、〈ひまわりの約束〉、〈あすいろClearSky〉、〈ドライフラワー〉與壓軸〈三日月〉。直播中與觀眾分享調整作息與睡前伸展的近況，歷經瀏覽器殘留聲音回音的小插曲，並於後半達成當日訂閱階段目標，同時回憶 hololive「Bloom,」時期練舞點滴，最後預告隔日《Terraria》直播並溫柔道晚安。",
+  "track_count": 11,
+  "playable_track_count": 11,
+  "talk_chapter_count": 12,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_3cc2ce2465",
+      "start_seconds": 310,
+      "end_seconds": 634,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "最愛",
+      "title_canonical": "最愛",
+      "original_artist": "KOH+ / 柴咲コウ",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_8ca26acd60",
+      "start_seconds": 923,
+      "end_seconds": 1228,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "カブトムシ",
+      "title_canonical": "カブトムシ",
+      "original_artist": "aiko",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_fbc6af5cbb",
+      "start_seconds": 1381,
+      "end_seconds": 1630,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "花に亡霊",
+      "title_canonical": "花に亡霊",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_8f2194ab2c",
+      "start_seconds": 2172,
+      "end_seconds": 2427,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "First Love",
+      "title_canonical": "First Love",
+      "original_artist": "宇多田ヒカル",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_3e3fb13def",
+      "start_seconds": 2595,
+      "end_seconds": 2898,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "眩暈",
+      "title_canonical": "眩暈",
+      "original_artist": "鬼束ちひろ",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_5ffca808cb",
+      "start_seconds": 3077,
+      "end_seconds": 3334,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ロビンソン",
+      "title_canonical": "ロビンソン",
+      "original_artist": "スピッツ",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": "Sung in +6 key.",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_fccba5cb9e",
+      "start_seconds": 3447,
+      "end_seconds": 3673,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "優しい彗星",
+      "title_canonical": "優しい彗星",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_fa2f74e440",
+      "start_seconds": 3856,
+      "end_seconds": 4166,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ひまわりの約束",
+      "title_canonical": "ひまわりの約束",
+      "original_artist": "秦基博",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": "Sung in +4 key.",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_02f7792a40",
+      "start_seconds": 4395,
+      "end_seconds": 4670,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "あすいろClearSky",
+      "title_canonical": "あすいろClearSky",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": "Sung largely from memory; Ookami Mio laughs afterward about barely remembering the lyrics.",
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_25c6c49a8c",
+      "start_seconds": 5019,
+      "end_seconds": 5302,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ドライフラワー",
+      "title_canonical": "ドライフラワー",
+      "original_artist": "優里",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": "Sung in +3 key.",
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_276c6f640f",
+      "start_seconds": 5419,
+      "end_seconds": 5695,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "三日月",
+      "title_canonical": "三日月",
+      "original_artist": "絢香",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 98,
+      "end_seconds": 309,
+      "title_zh_tw": "開場雜談：久違直式歌回與訂閱人數穩定說明",
+      "summary_zh_tw": "大神澪確認直式畫面運作正常，聊到久違再開直式歌回與訂閱人數穩定成長，並說明此次使用 JOYSOUND 伴奏系統及因直式版面空間有限而不另放歌單字卡。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 635,
+      "end_seconds": 922,
+      "title_zh_tw": "曲間雜談：近期生活作息調整與睡前伸展習慣",
+      "summary_zh_tw": "分享前一天熬夜進行早安直播後終於好好補眠並重整作息，養成睡前做伸展操的習慣，隨後準備演唱 aiko 的〈カブトムシ〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1229,
+      "end_seconds": 1380,
+      "title_zh_tw": "曲間雜談：感謝訂閱與回憶〈花に亡霊〉學唱契機",
+      "summary_zh_tw": "感謝觀眾按讚與訂閱支持，並回憶起當初是在博衣こより與 AZKi 演唱時記下ヨルシカ〈花に亡霊〉這首歌，決定再次挑戰。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1631,
+      "end_seconds": 2171,
+      "title_zh_tw": "曲間雜談：瀏覽器回音插曲與目標訂閱人數話題",
+      "summary_zh_tw": "聊到再多 100 位訂閱的歌回小目標與測試 JOYSOUND 曲庫，期間意外出現自己聲音延遲重疊的「分身回音」小插曲，關閉殘留瀏覽器視窗解決後選唱宇多田光〈First Love〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2428,
+      "end_seconds": 2594,
+      "title_zh_tw": "曲間雜談：距離目標僅差一步與懷舊抒情選曲",
+      "summary_zh_tw": "感謝剛才的 SC 與會員加入，看到訂閱距離小目標僅差一點，決定延續深夜抒情氛圍演唱鬼束千尋〈眩暈〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2899,
+      "end_seconds": 3076,
+      "title_zh_tw": "曲間雜談：提醒補水與〈ロビンソン〉升降 Key 確認",
+      "summary_zh_tw": "笑說自己整天在外奔波差點口誤唸錯團名，提醒大家補充水分並確認女性原調升降 Key 後演唱スピッツ〈ロビンソン〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 3335,
+      "end_seconds": 3446,
+      "title_zh_tw": "曲間雜談：回憶反覆練唱〈ロビンソン〉時期與〈優しい彗星〉",
+      "summary_zh_tw": "回憶剛學會〈ロビンソン〉時幾乎每次歌回都唱，隨後在深夜氛圍下選唱最喜歡的 YOASOBI〈優しい彗星〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 3674,
+      "end_seconds": 3855,
+      "title_zh_tw": "曲間雜談：唱到眼眶泛淚與選唱〈ひまわりの約束〉",
+      "summary_zh_tw": "坦言唱〈優しい彗星〉尾段差點被催淚，感謝觀眾支持後挑選秦基博的溫暖名曲〈ひまわりの約束〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 4167,
+      "end_seconds": 4394,
+      "title_zh_tw": "達成階段目標歡呼與〈あすいろClearSky〉挑戰",
+      "summary_zh_tw": "慶祝訂閱突破本場設定的階段目標（134.5 萬），從歌庫中發現懷舊的 hololive IDOL PROJECT 曲目〈あすいろClearSky〉，抱著憑記憶挑戰的心情演唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 4671,
+      "end_seconds": 5018,
+      "title_zh_tw": "曲間雜談：Bloom 時期練舞回憶與選唱〈ドライフラワー〉",
+      "summary_zh_tw": "笑稱剛才幾乎全憑模糊記憶硬唱，接著懷念起 hololive「Bloom,」企劃初期苦練舞蹈的時光，決定改唱能穩穩收尾的優里〈ドライフラワー〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 5303,
+      "end_seconds": 5418,
+      "title_zh_tw": "曲間雜談：喉嚨微沙啞與決定最後一首〈三日月〉",
+      "summary_zh_tw": "察覺喉嚨開始有些疲勞，感謝深夜陪伴的觀眾與會員支持後，選唱絢香〈三日月〉作為壓軸。",
+      "clips": []
+    },
+    {
+      "chapter_index": 12,
+      "start_seconds": 5696,
+      "end_seconds": 5835,
+      "title_zh_tw": "謝幕道別：直式歌回規劃與隔日《Terraria》預告",
+      "summary_zh_tw": "感謝大家陪伴約一個半小時，分享今後想持續透過直式歌回慢慢累積新觀眾的想法，並預告隔天將進行《Terraria》直播後道晚安結束。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w1-b017",
+  "source_generated_at": "2026-12-13T19:00:00Z"
+}

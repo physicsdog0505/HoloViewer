@@ -1,0 +1,254 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "mQawriRdXro",
+  "channel_id": "UCS9uQI-jC3DE0L4IpXyvr6w",
+  "channel_name": "Kiryu Coco",
+  "group": "JP",
+  "member_status": "graduated",
+  "title": "軽率にうた枠！練習がんばるの！",
+  "published_at": "2020-06-12T10:40:28Z",
+  "duration_seconds": 4122,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Kiryu Coco"
+  ],
+  "stream_summary_zh_tw": "桐生可可舉辦輕鬆的練歌實況，演唱多首西洋經典與 JUDY AND MARY、ZONE、MISIA 等日語曲目；途中發生爸爸無視「配信中」牌子差點進房門的趣事，也真誠分享自己練習唱歌時「不是為了炫耀技巧而是想開心唱」的心態轉變。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 10,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_81529ac489",
+      "start_seconds": 213,
+      "end_seconds": 398,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Call Me Maybe",
+      "title_canonical": "Call Me Maybe",
+      "original_artist": "Carly Rae Jepsen",
+      "singers": [
+        "Kiryu Coco"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_e046f06c8f",
+      "start_seconds": 506,
+      "end_seconds": 764,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "My Heart Will Go On",
+      "title_canonical": "My Heart Will Go On",
+      "original_artist": "Céline Dion",
+      "singers": [
+        "Kiryu Coco"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_904b7c3b79",
+      "start_seconds": 1135,
+      "end_seconds": 1390,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ラッキープール",
+      "title_canonical": "ラッキープール",
+      "original_artist": "JUDY AND MARY",
+      "singers": [
+        "Kiryu Coco"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_af02abb0fb",
+      "start_seconds": 1517,
+      "end_seconds": 1761,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Fly Me to the Moon",
+      "title_canonical": "Fly Me to the Moon",
+      "original_artist": "Bart Howard",
+      "singers": [
+        "Kiryu Coco"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_61943005f8",
+      "start_seconds": 1840,
+      "end_seconds": 2112,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "secret base ～君がくれたもの～",
+      "title_canonical": "secret base ～君がくれたもの～",
+      "original_artist": "ZONE",
+      "singers": [
+        "Kiryu Coco"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_6e072daf05",
+      "start_seconds": 2274,
+      "end_seconds": 2520,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "くじら12号",
+      "title_canonical": "くじら12号",
+      "original_artist": "JUDY AND MARY",
+      "singers": [
+        "Kiryu Coco"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_a23b66c956",
+      "start_seconds": 2700,
+      "end_seconds": 2912,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "散歩道",
+      "title_canonical": "散歩道",
+      "original_artist": "JUDY AND MARY",
+      "singers": [
+        "Kiryu Coco"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_a400f0d541",
+      "start_seconds": 3130,
+      "end_seconds": 3515,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Everything",
+      "title_canonical": "Everything",
+      "original_artist": "MISIA",
+      "singers": [
+        "Kiryu Coco"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_9168e2b0c0",
+      "start_seconds": 3671,
+      "end_seconds": 3880,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "It's My Life",
+      "title_canonical": "It's My Life",
+      "original_artist": "Bon Jovi",
+      "singers": [
+        "Kiryu Coco"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 213,
+      "title_zh_tw": "開台忘記按開始鍵與練歌說明",
+      "summary_zh_tw": "笑談開台時忘記按下開始鍵的小插曲，並說明今天是一場輕鬆的練歌回。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 398,
+      "end_seconds": 506,
+      "title_zh_tw": "《鐵達尼號》防雷閒聊",
+      "summary_zh_tw": "在演唱〈My Heart Will Go On〉前與觀眾聊起電影《鐵達尼號》的防雷話題。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 764,
+      "end_seconds": 1135,
+      "title_zh_tw": "聲線討論與爸爸突襲插曲",
+      "summary_zh_tw": "聊起適合自己的聲線與練習方向，途中爸爸無視房門上的「配信中」牌子差點走進來，連忙起身制止。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1390,
+      "end_seconds": 1517,
+      "title_zh_tw": "合唱願望與練習目標",
+      "summary_zh_tw": "表示希望未來能跟天音彼方、星街彗星一起合唱，並談自己的練歌目標。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1761,
+      "end_seconds": 1840,
+      "title_zh_tw": "晚上《ARK》實況預告",
+      "summary_zh_tw": "預告當晚 8 點將實況《ARK: Survival Evolved》Crystal Islands 地圖以及持續練習新曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2112,
+      "end_seconds": 2274,
+      "title_zh_tw": "晚間行程提醒",
+      "summary_zh_tw": "再次提醒今晚的直播時間表與後續安排。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 2520,
+      "end_seconds": 2700,
+      "title_zh_tw": "唱歌心態轉變與觀眾推薦",
+      "summary_zh_tw": "分享「唱歌不是為了炫耀技術，而是要開心享受」的心態轉變，並回應觀眾推薦適合自己聲線的歌手。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 2927,
+      "end_seconds": 3130,
+      "title_zh_tw": "挑戰 MISIA 曲目",
+      "summary_zh_tw": "採納觀眾建議，決定挑戰演唱 MISIA 的經典抒情曲〈Everything〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 3515,
+      "end_seconds": 3671,
+      "title_zh_tw": "與觀眾互動打氣",
+      "summary_zh_tw": "感謝觀眾鼓勵，並為身體微恙的粉絲送上溫暖打氣。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 3900,
+      "end_seconds": 4122,
+      "title_zh_tw": "收尾與當晚三場節目預告",
+      "summary_zh_tw": "感謝收看，預告 20:00 ARK、23:00 連動以及 00:00 的讀 Super Chat 雜談。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b110",
+  "source_generated_at": "2026-12-14T11:10:00Z"
+}

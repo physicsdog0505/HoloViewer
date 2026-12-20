@@ -1,0 +1,238 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "tGsrMungYtQ",
+  "channel_id": "UCp-5t9SrOQwXMU7iIjQfARg",
+  "channel_name": "Ookami Mio",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】バラード多め！声だしてくー！【ホロライブ/大神ミオ】",
+  "published_at": "2022-05-29T10:36:29Z",
+  "duration_seconds": 5172,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Ookami Mio"
+  ],
+  "stream_summary_zh_tw": "大神澪以抒情歌為主軸的深情歌回，全場共演唱 12 首曲目，涵蓋 MISIA、Southern All Stars、aiko、米津玄師與優里等經典與現代抒情名曲。",
+  "track_count": 12,
+  "playable_track_count": 12,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_e73ce5e5f3",
+      "start_seconds": 289,
+      "end_seconds": 465,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "井上陽水 - 少年時代",
+      "title_canonical": "少年時代",
+      "original_artist": "井上陽水",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_3120af7c72",
+      "start_seconds": 603,
+      "end_seconds": 755,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Orangestar - アスノヨゾラ哨戒班",
+      "title_canonical": "アスノヨゾラ哨戒班",
+      "original_artist": "Orangestar",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": "中途停止",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_f978a508a1",
+      "start_seconds": 907,
+      "end_seconds": 1140,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "LiSA - 炎",
+      "title_canonical": "炎",
+      "original_artist": "LiSA",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_25c6c49a8c",
+      "start_seconds": 1207,
+      "end_seconds": 1465,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "優里 - ドライフラワー",
+      "title_canonical": "ドライフラワー",
+      "original_artist": "優里",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_bef89f8baf",
+      "start_seconds": 1520,
+      "end_seconds": 1785,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Official髭男dism - Pretender",
+      "title_canonical": "Pretender",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_64e49b3e71",
+      "start_seconds": 2056,
+      "end_seconds": 2330,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "米津玄師 - Pale Blue",
+      "title_canonical": "Pale Blue",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_7843396677",
+      "start_seconds": 2404,
+      "end_seconds": 2615,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "菅田将暉 - まちがいさがし",
+      "title_canonical": "まちがいさがし",
+      "original_artist": "菅田将暉",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_8ca26acd60",
+      "start_seconds": 2740,
+      "end_seconds": 3010,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "aiko - カブトムシ",
+      "title_canonical": "カブトムシ",
+      "original_artist": "aiko",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_56f2fe50ff",
+      "start_seconds": 3247,
+      "end_seconds": 3540,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "サザンオールスターズ - 真夏の果実",
+      "title_canonical": "真夏の果実",
+      "original_artist": "サザンオールスターズ",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": "開頭重唱",
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_efc17e71c8",
+      "start_seconds": 3792,
+      "end_seconds": 4130,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "MISIA - 果てなく続くストーリー",
+      "title_canonical": "果てなく続くストーリー",
+      "original_artist": "MISIA",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_a400f0d541",
+      "start_seconds": 4317,
+      "end_seconds": 4695,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "MISIA - Everything",
+      "title_canonical": "Everything",
+      "original_artist": "MISIA",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_e011d05649",
+      "start_seconds": 4860,
+      "end_seconds": 5060,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夏川りみ - 涙そうそう",
+      "title_canonical": "涙そうそう",
+      "original_artist": "夏川りみ",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 288,
+      "title_zh_tw": "開場問候與抒情歌回預告",
+      "summary_zh_tw": "向觀眾打招呼並預告今天想挑戰多首抒情曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 5061,
+      "end_seconds": 5172,
+      "title_zh_tw": "結尾感謝與道別",
+      "summary_zh_tw": "唱完〈涙そうそう〉後向觀眾致謝並結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b046",
+  "source_generated_at": "2026-12-14T09:26:00Z"
+}

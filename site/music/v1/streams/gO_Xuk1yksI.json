@@ -1,0 +1,244 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "gO_Xuk1yksI",
+  "channel_id": "UCHsx4Hqa-1ORjQTh9TYDhww",
+  "channel_name": "Takanashi Kiara",
+  "group": "EN",
+  "member_status": "active",
+  "title": "【archived】KARAOKE ZATSU with Towa-senpai!! #kfp #キアライブ",
+  "published_at": "2023-03-12T04:38:25Z",
+  "duration_seconds": 5037,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Takanashi Kiara",
+    "Tokoyami Towa"
+  ],
+  "stream_summary_zh_tw": "小鳥遊琪亞拉邀請常闇永遠擔任來賓的歌回兼深聊雜談（歌回雜談）。兩人因為不久前在燒肉店聚餐才真正拉近距離，整場直播穿插大量雙語問答與長段閒聊，話題涵蓋迪士尼、韓語學習、K-POP、Netflix 影集、練舞與乾燥花標本製作，並共同合唱〈Stardust Song〉、〈ライオン〉、〈BLUE CLAPPER〉與〈Suspect〉四首曲目。",
+  "track_count": 4,
+  "playable_track_count": 4,
+  "talk_chapter_count": 5,
+  "clip_count": 8,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_bb6496fb9e",
+      "start_seconds": 1625,
+      "end_seconds": 1842,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "hololive IDOL PROJECT - Stardust Song",
+      "title_canonical": "Stardust Song",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Takanashi Kiara",
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_cad69e2d32",
+      "start_seconds": 3025,
+      "end_seconds": 3282,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "May'n / 中島愛 - ライオン",
+      "title_canonical": "ライオン",
+      "original_artist": "May'n / 中島愛",
+      "singers": [
+        "Takanashi Kiara",
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_2192d7611c",
+      "start_seconds": 3600,
+      "end_seconds": 3831,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "hololive IDOL PROJECT - BLUE CLAPPER",
+      "title_canonical": "BLUE CLAPPER",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Takanashi Kiara",
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_60a2b6fb87",
+      "start_seconds": 4510,
+      "end_seconds": 4775,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "hololive IDOL PROJECT - Suspect",
+      "title_canonical": "Suspect",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Takanashi Kiara",
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 379,
+      "end_seconds": 1625,
+      "title_zh_tw": "開場問候、燒肉聚會契機與事前 Q&A 雜談",
+      "summary_zh_tw": "兩人以日英語打招呼並笑談彼此音量都很大，回憶燒肉聚餐後變得親近的經過；接著回答粉絲提問，聊到最喜歡的迪士尼電影與設施、琪亞拉即將開始學習韓語成為四語使用者、貓毛過敏，以及韓流音樂與新單曲〈DO U〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1842,
+      "end_seconds": 3025,
+      "title_zh_tw": "音調音量調整、韓國旅遊與 Netflix 影集深聊",
+      "summary_zh_tw": "調整麥克風與伴奏音量後，聊起兩人喜歡的曲風差異、韓國熱狗與琪亞拉曾和阿梅媽媽同遊首爾的趣事、學日文與唱歌的契機，接著熱烈推薦《星期三》、《冰與火之歌：權力遊戲》與《魔戒》等影集電影。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 3282,
+      "end_seconds": 3600,
+      "title_zh_tw": "和聲感想與下一首合唱曲討論",
+      "summary_zh_tw": "稱讚〈ライオン〉的雙人和聲十分契合，討論過〈いけないボーダーライン〉後決定改唱〈BLUE CLAPPER〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 3831,
+      "end_seconds": 4510,
+      "title_zh_tw": "練舞方式差異與永遠的浮游花手作興趣",
+      "summary_zh_tw": "比較遠距看影片自學編舞與現場跟老師練舞的甘苦，隨後聊到永遠喜歡參加體驗課程並製作浮游花標本送給琪亞拉，以及阿梅做生態瓶的話題。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 4775,
+      "end_seconds": 4972,
+      "title_zh_tw": "和聲契合度感想與收播道別",
+      "summary_zh_tw": "感嘆兩人音色截然不同卻意外合拍，欣賞彼此成對的黑白髮飾，感謝永遠臨時應邀合作並相約未來再一起看劇與開台。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "86MUqK5jLS4",
+      "title": "キアラが語る、海外組のダンスレッスン事情【ホロライブEN切り抜き/常闇トワ/小鳥遊キアラ/日本語翻訳】",
+      "channel_name": "ホロライブ切り抜き / くのいち翻訳",
+      "published_at": null,
+      "duration_seconds": 190,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "9qbSPhUmcv0",
+      "title": "Towa doesn't know that much about overseas music and shows",
+      "channel_name": "RandomY VTuber Clips",
+      "published_at": null,
+      "duration_seconds": 153,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "OCQAncXy_h4",
+      "title": "HoloEN Moments To Watch While Sick. - HoloCap #44",
+      "channel_name": "Alpha.K",
+      "published_at": null,
+      "duration_seconds": 2466,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "U0ur3-ETTpg",
+      "title": "Kiara Eagerly Appeals to \"This\" Side of Towa - Off-Collab Talk [Hololive]",
+      "channel_name": "HoloLover",
+      "published_at": null,
+      "duration_seconds": 124,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "lk5NGt1KoqY",
+      "title": "【小鳥遊キアラ】ドイツ語、英語、日本語に続いて韓国語まで習得しようとしているキアラ【ホロライブ切り抜き】",
+      "channel_name": "切り抜きちゃんねる",
+      "published_at": null,
+      "duration_seconds": 177,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "pHq4z4pWfwY",
+      "title": "「ココ」というワードに過剰反応を示すディズニーミリ知ら民達【ホロライブ切り抜き / 常闇トワ / 小鳥遊キアラ / 桐生ココ】",
+      "channel_name": "がるぜん",
+      "published_at": null,
+      "duration_seconds": 116,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "sCjkFKeBl_M",
+      "title": "𝐓𝐨𝐰𝐚 𝐢𝐬 𝐩𝐫𝐨𝐛𝐚𝐛𝐥𝐲 𝐢𝐧𝐭𝐨 𝐭𝐡𝐚𝐭 𝐊𝐢𝐚𝐫𝐚...",
+      "channel_name": "HoloSimper Ch.",
+      "published_at": null,
+      "duration_seconds": 65,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "yvHEd-EMiuM",
+      "title": "토와의 넷플릭스 버튼을 눌러버린 키아라  [토와,키아라]",
+      "channel_name": "츠유 Tsuyu",
+      "published_at": null,
+      "duration_seconds": 61,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b025",
+  "source_generated_at": "2026-12-14T10:34:15Z"
+}

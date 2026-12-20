@@ -1,0 +1,230 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "JxMRgVNaCk0",
+  "channel_id": "UCAWSyEs_Io8MtpY3m-zqILA",
+  "channel_name": "Momosuzu Nene",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【KARAOKE】🍑年内最後のボイトレに行ってきた！雑談と歌！🍑 【桃鈴ねね /ホロライブ】",
+  "published_at": "2021-12-20T14:03:29Z",
+  "duration_seconds": 9740,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Momosuzu Nene"
+  ],
+  "stream_summary_zh_tw": "桃鈴ねね在隔天聖誕 Live 前夕舉辦的發聲訓練成果發表兼雜談歌回，分享兩天前從樓梯滑倒摔傷但仍全力備戰的近況，並運用剛學到的假音切換與垂直吸氣技巧，演唱〈天体観測〉、〈My Dearest〉、〈瞬き〉、〈ヨミガエレ〉、〈帝国少女〉、〈アスノヨゾラ哨戒班〉、〈うっせぇわ〉與〈創聖のアクエリオン〉共 8 首曲目，後半段則進行長篇 Super Chat 感謝與趣味雜談。",
+  "track_count": 8,
+  "playable_track_count": 8,
+  "talk_chapter_count": 9,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_bf8a36a912",
+      "start_seconds": 962,
+      "end_seconds": 1185,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "天体観測",
+      "title_canonical": "天体観測",
+      "original_artist": "BUMP OF CHICKEN",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_b6678b0567",
+      "start_seconds": 1413,
+      "end_seconds": 1738,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "My Dearest",
+      "title_canonical": "My Dearest",
+      "original_artist": "supercell",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_0816a8ddda",
+      "start_seconds": 1860,
+      "end_seconds": 2170,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "瞬き",
+      "title_canonical": "瞬き",
+      "original_artist": "back number",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_7b4d84d2cd",
+      "start_seconds": 2330,
+      "end_seconds": 2566,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヨミガエレ",
+      "title_canonical": "ヨミガエレ",
+      "original_artist": "フランシュシュ",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_4c127d17d7",
+      "start_seconds": 2885,
+      "end_seconds": 2934,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "帝国少女",
+      "title_canonical": "帝国少女",
+      "original_artist": "R Sound Design",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": "僅演唱第一段（1番）",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_3120af7c72",
+      "start_seconds": 3075,
+      "end_seconds": 3266,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アスノヨゾラ哨戒班",
+      "title_canonical": "アスノヨゾラ哨戒班",
+      "original_artist": "Orangestar",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": "鋼琴伴奏版，唱至後段中斷",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_b4ca1417a3",
+      "start_seconds": 3460,
+      "end_seconds": 3655,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "うっせぇわ",
+      "title_canonical": "うっせぇわ",
+      "original_artist": "Ado",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": "搭配暗黑ねね（ダークねね）立繪演唱",
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_89655055d1",
+      "start_seconds": 3880,
+      "end_seconds": 4179,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "創聖のアクエリオン",
+      "title_canonical": "創聖のアクエリオン",
+      "original_artist": "AKINO",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 142,
+      "end_seconds": 943,
+      "title_zh_tw": "開場近況、樓梯滑倒事件與發聲訓練心得",
+      "summary_zh_tw": "預告隔天聖誕 Live 並分享兩天前走樓梯滑倒摔出一身瘀青但幸好護住臉部的驚險經過，接著說明年內最後一次發聲訓練學到的假音切換與垂直吸氣技巧。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1201,
+      "end_seconds": 1405,
+      "title_zh_tw": "〈天体観測〉練習成果與下一首選曲",
+      "summary_zh_tw": "反思副歌切換假音的時機，並挑選音域跨度大的〈My Dearest〉作為下一首練習曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1746,
+      "end_seconds": 1857,
+      "title_zh_tw": "曲間點歌與選唱 back number",
+      "summary_zh_tw": "笑談結尾不小心唱錯歌詞，接著應觀眾點歌決定演唱 back number 的〈瞬き〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2180,
+      "end_seconds": 2290,
+      "title_zh_tw": "《佐賀偶像是傳奇》選曲介紹",
+      "summary_zh_tw": "感謝新加入會員後，介紹非常喜歡的動畫《佐賀偶像是傳奇》插曲〈ヨミガエレ〉，想藉此讓自己振作精神。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2583,
+      "end_seconds": 2780,
+      "title_zh_tw": "吐露心情與開放高難度曲目點歌",
+      "summary_zh_tw": "坦言近期情緒低落但努力調整狀態，開放觀眾點播平常少唱的挑戰曲目並選定〈帝国少女〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2941,
+      "end_seconds": 3077,
+      "title_zh_tw": "挑戰〈帝国少女〉感想與點歌互動",
+      "summary_zh_tw": "表示這首換氣點極少更適合錄製翻唱而非生歌，隨後接受點歌嘗試〈アスノヨゾラ哨戒班〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 3273,
+      "end_seconds": 3454,
+      "title_zh_tw": "列入練習清單與切換暗黑ねね模式",
+      "summary_zh_tw": "決定將鋼琴版〈アスノヨゾラ哨戒班〉納入練習清單，接著喚出暗黑ねね立繪準備帥氣演唱〈うっせぇわ〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 3667,
+      "end_seconds": 3870,
+      "title_zh_tw": "護嗓考量與壓軸曲介紹",
+      "summary_zh_tw": "顧及隔天還有聖誕 Live 決定不再過度用嗓，選定〈創聖のアクエリオン〉作為最後一首歌，並處理耳機線接觸不良的小插曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 4183,
+      "end_seconds": 9551,
+      "title_zh_tw": "聖誕 Live 預告、Super Chat 感謝與趣味雜談",
+      "summary_zh_tw": "預告隔天晚間 21:00 的聖誕 Live 並播放片尾 MV，隨後展開長篇 Super Chat 感謝，聊到小學同學送的甲蟲王者卡片、大型機台百元遊戲、暗黑ねね立繪起源與三人組命名等話題。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b062",
+  "source_generated_at": "2026-12-14T08:15:00Z"
+}

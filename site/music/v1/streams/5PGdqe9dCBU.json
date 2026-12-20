@@ -1,0 +1,230 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "5PGdqe9dCBU",
+  "channel_id": "UCQ0UDLQCjY0rmuxCDE38FGg",
+  "channel_name": "Natsuiro Matsuri",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】2020年最後の歌枠！今年もたくさんのありがとう！【ホロライブ/夏色まつり】",
+  "published_at": "2020-12-30T15:37:08Z",
+  "duration_seconds": 5395,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "partial_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Natsuiro Matsuri"
+  ],
+  "stream_summary_zh_tw": "夏色祭於 2020 年底舉辦的歲末感謝歌回，共演唱 7 首歌曲（包含個人委託製作的偶像曲《Smiling》與年終壓軸曲《心做し》），後半段為年度回顧與 Superchat 感謝。",
+  "track_count": 7,
+  "playable_track_count": 7,
+  "talk_chapter_count": 1,
+  "clip_count": 6,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_a3545c93b6",
+      "start_seconds": 381,
+      "end_seconds": 560,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "不明曲（字幕判讀：おまえ／笑顔も涙も）",
+      "title_canonical": "Unknown",
+      "original_artist": "Unknown",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": "首曲曲名無法僅由 ASR 字幕確認",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_89655055d1",
+      "start_seconds": 665,
+      "end_seconds": 937,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "創聖のアクエリオン",
+      "title_canonical": "創聖のアクエリオン",
+      "original_artist": "AKINO",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_39c63b810c",
+      "start_seconds": 1314,
+      "end_seconds": 1577,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "別の人の彼女になったよ",
+      "title_canonical": "別の人の彼女になったよ",
+      "original_artist": "wacci",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": "前段兩度重啟後正式演唱",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_575e998dbe",
+      "start_seconds": 1831,
+      "end_seconds": 2055,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ラバーズ",
+      "title_canonical": "ラバーズ",
+      "original_artist": "sumika",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_9f68d52f1d",
+      "start_seconds": 2410,
+      "end_seconds": 2773,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "たばこ",
+      "title_canonical": "たばこ",
+      "original_artist": "コレサワ",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_3910d0b349",
+      "start_seconds": 2910,
+      "end_seconds": 3120,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Smiling",
+      "title_canonical": "Smiling",
+      "original_artist": "夏色まつり",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": "個人委託製作偶像曲",
+      "clips": [
+        {
+          "clip_video_id": "8a14BYgLy8g",
+          "title": "夏色まつりに3回もフラれるまつりす【ホロライブ切り抜き】",
+          "channel_name": "コアラの街【ホロライブ切り抜き】",
+          "published_at": null,
+          "duration_seconds": 106,
+          "source_start_seconds": 2910,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_2f46b84ebb",
+      "start_seconds": 3301,
+      "end_seconds": 3572,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "心做し",
+      "title_canonical": "心做し",
+      "original_artist": "蝶々P feat. GUMI",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 3576,
+      "end_seconds": 5394,
+      "title_zh_tw": "歲末感謝與 Superchat 讀信",
+      "summary_zh_tw": "演唱結束後回顧 2020 年活動歷程並唸讀觀眾 Superchat。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "-2Am_h7Yx8o",
+      "title": "【夏色まつり】心做し【歌枠】",
+      "channel_name": "404 Not Found",
+      "published_at": null,
+      "duration_seconds": 267,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "J0-NMMy7wug",
+      "title": "【夏色まつり】心理作用/心做し【歌枠/中日字幕】",
+      "channel_name": "Claudia Li [Holo翻譯站]",
+      "published_at": null,
+      "duration_seconds": 267,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "_QykEauP-0s",
+      "title": "🏮[烤肉影片]祭絲受到了三重打擊 已經被擊飛",
+      "channel_name": "桃源三橘義",
+      "published_at": null,
+      "duration_seconds": 141,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "tWIgn17cGw4",
+      "title": "[Vtuber歌回剪輯]心做し_夏色まつり[中日字幕](內有まつり給祭絲們的2020感謝)",
+      "channel_name": "上吐下瀉翻譯組【救回來了】",
+      "published_at": null,
+      "duration_seconds": 276,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "vFqU4caQuQA",
+      "title": "【白上吹雪/夏色祭】穿越時空的愛!就如同歌詞一般,2人居然因為意外奇蹟合唱創聖アクエリオン!?【左右聲道】【歌枠/中文字幕】【ホロライブ】",
+      "channel_name": "Hololive台灣應援烤肉屋",
+      "published_at": null,
+      "duration_seconds": 281,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b094",
+  "source_generated_at": "2026-12-14T12:20:00Z"
+}

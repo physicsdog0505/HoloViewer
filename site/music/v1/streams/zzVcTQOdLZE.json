@@ -1,0 +1,337 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "zzVcTQOdLZE",
+  "channel_id": "UCK9V2B22uJYu3N7eR_BT9QA",
+  "channel_name": "Omaru Polka",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【#尾丸ポルカ生誕祭2026】Glitter of Love/誕生日記念3DLIVE【尾丸ポルカ/ホロライブ】",
+  "published_at": "2026-01-30T13:16:27Z",
+  "duration_seconds": 4221,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "description",
+  "participants": [
+    "Omaru Polka",
+    "AZKi",
+    "Nakiri Ayame",
+    "Ookami Mio",
+    "Shiranui Flare",
+    "Houshou Marine",
+    "Takane Lui",
+    "Kazama Iroha",
+    "Momosuzu Nene",
+    "Yukihana Lamy",
+    "Shishiro Botan"
+  ],
+  "stream_summary_zh_tw": "這場由尾丸ポルカ主辦的 2026 年誕生日紀念 3D LIVE「Glitter of Love」總長約 70.4 分鐘，以「愛與勇氣與戰鬥的女孩」為題並邀請創個人紀錄的十位 hololive 成員同台演出。全場共帶來 12 首歌曲，前半段攜手不知火フレア、風真いろは、宝鐘マリン與鷹嶺ルイ熱唱多首動畫與偶像戰歌並展現爆發力十足的獨唱舞台；後半段集結 Ookami Mio、AZKi 與百鬼あやめ演出大編制合唱，並首度公開新原創曲〈STARTING OVER〉；壓軸則由五期生「ねぽらぼ」全員合體介紹生日周邊並接連獻唱〈POLKATIC FINALE〉與〈LOVEマシーン〉，在熱鬧溫馨的慶生氣氛中圓滿落幕。",
+  "track_count": 12,
+  "playable_track_count": 12,
+  "talk_chapter_count": 4,
+  "clip_count": 4,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_77179301cf",
+      "start_seconds": 330,
+      "end_seconds": 637,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ETERNAL BLAZE",
+      "title_canonical": "ETERNAL BLAZE",
+      "original_artist": "水樹奈々",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_62b5594451",
+      "start_seconds": 722,
+      "end_seconds": 998,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "星天ギャラクシィクロス",
+      "title_canonical": "星天ギャラクシィクロス",
+      "original_artist": "マリア×風鳴翼(CV:日笠陽子×水樹奈々)",
+      "singers": [
+        "Omaru Polka",
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_832af4a91f",
+      "start_seconds": 1010,
+      "end_seconds": 1226,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Trio Dreams",
+      "title_canonical": "Trio Dreams",
+      "original_artist": "キュアアイドル(CV:松岡美里)&キュアウインク(CV:髙橋ミナミ)&キュアキュンキュン(CV:高森奈津美)",
+      "singers": [
+        "Omaru Polka",
+        "Shiranui Flare",
+        "Kazama Iroha"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_f9ecc95a44",
+      "start_seconds": 1245,
+      "end_seconds": 1456,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Awakening Harmony",
+      "title_canonical": "Awakening Harmony",
+      "original_artist": "キュアズキューン(CV:南條愛乃)&キュアキッス(CV:花井美春)",
+      "singers": [
+        "Omaru Polka",
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_9fc88d8233",
+      "start_seconds": 1470,
+      "end_seconds": 1806,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "トライアングル・ドリーマー",
+      "title_canonical": "トライアングル・ドリーマー",
+      "original_artist": "虹のコンキスタドール",
+      "singers": [
+        "Omaru Polka",
+        "Shiranui Flare",
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_d36eb23c93",
+      "start_seconds": 1830,
+      "end_seconds": 2080,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "PHOENIX PRAYER",
+      "title_canonical": "PHOENIX PRAYER",
+      "original_artist": "藍井エイル",
+      "singers": [
+        "Omaru Polka",
+        "Takane Lui"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_5dc1d6a038",
+      "start_seconds": 2088,
+      "end_seconds": 2436,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ダイアモンド・クレバス",
+      "title_canonical": "ダイアモンド・クレバス",
+      "original_artist": "シェリル・ノーム starring May'n",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_631ffe0dd7",
+      "start_seconds": 2450,
+      "end_seconds": 2728,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Paradise Lost",
+      "title_canonical": "Paradise Lost",
+      "original_artist": "茅原実里",
+      "singers": [
+        "Omaru Polka",
+        "Ookami Mio",
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_2b87093ca3",
+      "start_seconds": 2744,
+      "end_seconds": 3031,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "GIRLS' LEGEND U",
+      "title_canonical": "GIRLS' LEGEND U",
+      "original_artist": "ウマ娘 プリティーダービー",
+      "singers": [
+        "Omaru Polka",
+        "AZKi",
+        "Nakiri Ayame",
+        "Ookami Mio",
+        "Takane Lui",
+        "Kazama Iroha"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_11f9ace78e",
+      "start_seconds": 3048,
+      "end_seconds": 3312,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "新曲STARTING OVER",
+      "title_canonical": "STARTING OVER",
+      "original_artist": "尾丸ポルカ",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": "新曲初披露",
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_e13a37d55e",
+      "start_seconds": 3638,
+      "end_seconds": 3875,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "POLKATIC FINALE",
+      "title_canonical": "POLKATIC FINALE",
+      "original_artist": "尾丸ポルカ",
+      "singers": [
+        "Omaru Polka",
+        "Momosuzu Nene",
+        "Yukihana Lamy",
+        "Shishiro Botan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_c53c74a0c6",
+      "start_seconds": 3885,
+      "end_seconds": 4180,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "LOVEマシーン",
+      "title_canonical": "LOVEマシーン",
+      "original_artist": "モーニング娘。",
+      "singers": [
+        "Omaru Polka",
+        "Momosuzu Nene",
+        "Yukihana Lamy",
+        "Shishiro Botan"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 330,
+      "title_zh_tw": "開場倒數與舞台揭幕",
+      "summary_zh_tw": "直播開始後播放五分半鐘的誕生日 3D LIVE 待機倒數畫面與背景音樂，隨後伴隨絢麗燈光與伴舞揭開「Glitter of Love」序幕，直接進入第一首開場曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 637,
+      "end_seconds": 722,
+      "title_zh_tw": "開場問候與主題及來賓陣容介紹",
+      "summary_zh_tw": "唱完〈ETERNAL BLAZE〉後向觀眾問候並介紹本次「愛與勇氣與戰鬥的女孩」主題，特別提到舞台換上比過去大三倍的 LED 螢幕，且邀請到個人歷來最多的十位 hololive 成員擔任來賓。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 3312,
+      "end_seconds": 3638,
+      "title_zh_tw": "新曲感言與ねぽらぼ生日周邊介紹",
+      "summary_zh_tw": "首度獻唱新原創曲〈STARTING OVER〉後分享錄製心情並預告當晚 24 點數位發行，接著請出五期生「ねぽらぼ」成員桃鈴ねね、雪花ラミィ與獅白ぼたん同台，逐一展示抱枕套、隨機橡膠吊飾、收納夾、尾巴鑰匙圈與情境音聲等生日紀念周邊及全套特典。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 4180,
+      "end_seconds": 4221,
+      "title_zh_tw": "親筆簽名生日賀圖謝幕",
+      "summary_zh_tw": "在五期生合唱與工作人員名單捲動結束後，畫面呈現寫有「今天是主角！！」與 2026 年 1 月 30 日親筆簽名的誕生日紀念插畫及新曲發行預告卡，為整場生誕祭 3D LIVE 畫下句點。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "9M5zYN11_AA",
+      "title": "ラミィちゃんが1年間で歌った曲まとめ ver.2026【雪花ラミィ/切り抜き】",
+      "channel_name": "松ぼっくりタケシ",
+      "published_at": null,
+      "duration_seconds": 2066,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "IiHKoaY51DQ",
+      "title": "自由的Nene在尾丸生日live中熱舞豹跳!【Vtuber遜炮中翻】#桃鈴ねね #尾丸ポルカ #雪花ラミィ #獅白ぼたん #ねぽらぼ #vtuber中文 #hololive中文 #ホロライブ",
+      "channel_name": "NENE社長の遜炮事務所Δ_所長",
+      "published_at": null,
+      "duration_seconds": 52,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "sBA_97rvq9s",
+      "title": "波波首度推出超性感抱枕被眾人吐槽,本人極力辯解這只是居家服w【尾丸波爾卡/獅白牡丹/雪花菈米/桃鈴音音】【hololive精華】",
+      "channel_name": "Fumichi CH.符咪焼肉屋",
+      "published_at": null,
+      "duration_seconds": 135,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "t_ZXV8e4-28",
+      "title": "What kind of dance is this?",
+      "channel_name": "Just Egg-san",
+      "published_at": null,
+      "duration_seconds": 49,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w1-b018",
+  "source_generated_at": "2026-12-13T19:03:34Z"
+}

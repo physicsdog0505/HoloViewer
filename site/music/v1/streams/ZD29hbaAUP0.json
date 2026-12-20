@@ -1,0 +1,496 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "ZD29hbaAUP0",
+  "channel_id": "UCqm3BQLlJfvkTsX_hvm0UmA",
+  "channel_name": "Tsunomaki Watame",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】第７７回！Valentine's わためぇ Night Fever!!【角巻わため/ホロライブ４期生】",
+  "published_at": "2022-02-14T17:17:38Z",
+  "duration_seconds": 11921,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "角巻わため"
+  ],
+  "stream_summary_zh_tw": "角卷綿芽第77回「わためぇ Night Fever!!」情人節特別歌回，開場接連演唱慢板與快板兩個版本的《情人節之吻》，隨後帶來《巧克力迪斯可》、《Cherry》、《圖靈愛》以及自己的原創曲《愛昧ショコラテ》，並在後半段與觀眾慶祝頻道訂閱突破117萬。",
+  "track_count": 12,
+  "playable_track_count": 12,
+  "talk_chapter_count": 3,
+  "clip_count": 19,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_16688cc68f",
+      "start_seconds": 1117,
+      "end_seconds": 1339,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "バレンタイン・キッス",
+      "title_canonical": "バレンタイン・キッス",
+      "original_artist": "国生さゆり",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": "慢板翻唱版",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_16688cc68f",
+      "start_seconds": 1454,
+      "end_seconds": 1686,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "バレンタイン・キッス",
+      "title_canonical": "バレンタイン・キッス",
+      "original_artist": "国生さゆり",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": "輕快原曲風版",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_46ed5a8beb",
+      "start_seconds": 1886,
+      "end_seconds": 2120,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "さくらんぼ",
+      "title_canonical": "さくらんぼ",
+      "original_artist": "大塚愛",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_796b330dd6",
+      "start_seconds": 2252,
+      "end_seconds": 2462,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "CHE.R.RY",
+      "title_canonical": "CHE.R.RY",
+      "original_artist": "YUI",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_24d684e0bc",
+      "start_seconds": 2767,
+      "end_seconds": 2994,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "メランコリック",
+      "title_canonical": "メランコリック",
+      "original_artist": "Junky feat. 鏡音リン",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_758b77cd2e",
+      "start_seconds": 3100,
+      "end_seconds": 3357,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "チョコレイト・ディスコ",
+      "title_canonical": "チョコレイト・ディスコ",
+      "original_artist": "Perfume",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_34151fd1a2",
+      "start_seconds": 3490,
+      "end_seconds": 3749,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "チェリー",
+      "title_canonical": "チェリー",
+      "original_artist": "スピッツ",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_dd65811bc6",
+      "start_seconds": 4023,
+      "end_seconds": 4309,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ラビュー・ラビュー",
+      "title_canonical": "ラビュー・ラビュー",
+      "original_artist": "ポルノグラフィティ",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_711688ee7e",
+      "start_seconds": 4528,
+      "end_seconds": 4845,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "プラネタリウム",
+      "title_canonical": "プラネタリウム",
+      "original_artist": "大塚愛",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_61c2a8e314",
+      "start_seconds": 5004,
+      "end_seconds": 5231,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "チューリングラブ",
+      "title_canonical": "チューリングラブ",
+      "original_artist": "ナナヲアカリ feat. Sou",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "bTPE-9vGvIk",
+          "title": "Watame Saying Calliope's \"GUH\" Sounds Too Cute 【ENG Sub/Hololive】",
+          "channel_name": "Vtube Tengoku",
+          "published_at": null,
+          "duration_seconds": 63,
+          "source_start_seconds": 5004,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "n5UQqLS93A0",
+          "title": "Watame Tries Pronouncing English Word \"Anyone\" But Ends Up Sounding ADORABLE 【ENG Sub/Hololive】",
+          "channel_name": "Vtube Tengoku",
+          "published_at": null,
+          "duration_seconds": 43,
+          "source_start_seconds": 5004,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_5d718581c0",
+      "start_seconds": 5594,
+      "end_seconds": 5855,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ファンサ",
+      "title_canonical": "ファンサ",
+      "original_artist": "mona (HoneyWorks)",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_8788200939",
+      "start_seconds": 6049,
+      "end_seconds": 6354,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "愛昧ショコラテ",
+      "title_canonical": "愛昧ショコラテ",
+      "original_artist": "角巻わため",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": "原創曲",
+      "clips": [
+        {
+          "clip_video_id": "0URNAdlTnhc",
+          "title": "被好狐說服買了KU-100!?還以為裡頭有什麼魔法w【角巻わため】【角卷綿芽】【Vtuber中文翻譯】",
+          "channel_name": "タク-ふーみ專門店",
+          "published_at": null,
+          "duration_seconds": 124,
+          "source_start_seconds": 6049,
+          "attach_type": "track",
+          "track_index": 12,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "2_lRX71VATI",
+          "title": "這隻羊終於有自覺了?! (聲稱)不再當直播怪物了!!【角巻わため】【角卷綿芽】【Vtuber中文翻譯】",
+          "channel_name": "タク-ふーみ專門店",
+          "published_at": null,
+          "duration_seconds": 87,
+          "source_start_seconds": 6049,
+          "attach_type": "track",
+          "track_index": 12,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "B3iTNVdN1Bg",
+          "title": "お互いのアレを比べて平和なケンカをし続けるわためいととわためぇまとめ【角巻わため/ホロライブ切り抜き】",
+          "channel_name": "カットライブ / CutLive",
+          "published_at": null,
+          "duration_seconds": 425,
+          "source_start_seconds": 6049,
+          "attach_type": "track",
+          "track_index": 12,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "DBzfe9e5bkE",
+          "title": "【角巻わため】ヤンデレで圧をかけるわためまとめ【ホロライブ切り抜き】",
+          "channel_name": "わための研究室",
+          "published_at": null,
+          "duration_seconds": 553,
+          "source_start_seconds": 6049,
+          "attach_type": "track",
+          "track_index": 12,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "JthmUKs2Sdg",
+          "title": "【ホロライブ切り抜き/角巻わため】確定申告シーズン!!わためぇが税理士さんの切実なお願いを語る",
+          "channel_name": "ホロライブ面白シーン切り抜きチャンネル【ホロクリップ】",
+          "published_at": null,
+          "duration_seconds": 212,
+          "source_start_seconds": 6049,
+          "attach_type": "track",
+          "track_index": 12,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "WIZFJwlIGgU",
+          "title": "わためいとと喧嘩して仲直りするわためまとめ【角巻わため/ホロライブ切り抜き】",
+          "channel_name": "わための研究室",
+          "published_at": null,
+          "duration_seconds": 544,
+          "source_start_seconds": 6049,
+          "attach_type": "track",
+          "track_index": 12,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "XmBl7ungaQk",
+          "title": "和綿友吵架了?!可是吵架的理由怎麼這麼可愛www【角巻わため】【角卷綿芽】【Vtuber中文翻譯】",
+          "channel_name": "タク-ふーみ專門店",
+          "published_at": null,
+          "duration_seconds": 96,
+          "source_start_seconds": 6049,
+          "attach_type": "track",
+          "track_index": 12,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "a2bNRWXylh0",
+          "title": "Watame獨創的anyone新唸法超級可愛ww【hololive/角巻わため】",
+          "channel_name": "貼貼",
+          "published_at": null,
+          "duration_seconds": 65,
+          "source_start_seconds": 6049,
+          "attach_type": "track",
+          "track_index": 12,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "csTZP4KK3RY",
+          "title": "ヤンデレになってわためいとに圧をかけるわため【角巻わため/ホロライブ/切り抜き】",
+          "channel_name": "ホロライブ研究所 / ホロライブ切り抜き",
+          "published_at": null,
+          "duration_seconds": 219,
+          "source_start_seconds": 6049,
+          "attach_type": "track",
+          "track_index": 12,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "esLbvPNWoVg",
+          "title": "かわいい理由で喧嘩するわためいととわためぇ【角巻わため/ホロライブ切り抜き】",
+          "channel_name": "カットライブ / CutLive",
+          "published_at": null,
+          "duration_seconds": 101,
+          "source_start_seconds": 6049,
+          "attach_type": "track",
+          "track_index": 12,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "ljy2tBSDqq0",
+          "title": "【病嬌羊?】試著當病嬌的綿芽w可是怎麼都好像不對勁啊w【角巻わため】【角卷綿芽】【Vtuber中文翻譯】",
+          "channel_name": "タク-ふーみ專門店",
+          "published_at": null,
+          "duration_seconds": 104,
+          "source_start_seconds": 6049,
+          "attach_type": "track",
+          "track_index": 12,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 248,
+      "title_zh_tw": "開場待機畫面",
+      "summary_zh_tw": "直播開始前的待機畫面。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 248,
+      "end_seconds": 1109,
+      "title_zh_tw": "開場問候與情人節雜談",
+      "summary_zh_tw": "向觀眾問候並聊聊情人節話題後準備開唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 6354,
+      "end_seconds": 11914,
+      "title_zh_tw": "截圖時間、117萬訂閱慶祝與尾聲雜談",
+      "summary_zh_tw": "唱完原創曲後進行截圖時間、慶祝頻道訂閱達到117萬並朗讀留言至結束。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "6xgRU4ptJKU",
+      "title": "You Can ONLY LOVE Yandere Watame~ (Hololive)",
+      "channel_name": "Whatopia",
+      "published_at": null,
+      "duration_seconds": 50,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "VOwUa8Fle58",
+      "title": "Watame loves Watamates too much to end stream【Eng sub/Hololive】",
+      "channel_name": "【Hololive TL】Holo for you",
+      "published_at": null,
+      "duration_seconds": 89,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "XffUib1AqIE",
+      "title": "오직..와타메..오직..와타메..오직..와타메..오직..와타메..오직..와타메..오직..와타메..오직..와타메..오직..와타메..오직..와타메.. [츠노마키 와타메/홀로라이브]",
+      "channel_name": "슐츠타운",
+      "published_at": null,
+      "duration_seconds": 148,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "g95hEzO8N3o",
+      "title": "Яндере валентинка от Ватаме",
+      "channel_name": "Xoukai c[UK]razy [Vtubers sub]",
+      "published_at": null,
+      "duration_seconds": 24,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "m50X9LL590g",
+      "title": "【中日字幕】プラネタリウム (Planetarium/星象儀)【角巻わため/角卷綿芽/Tsunomaki Watame/ホロライブ/Hololive】【Vtuber 中文翻譯】",
+      "channel_name": "Fir3k0",
+      "published_at": null,
+      "duration_seconds": 306,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "uBBDuCZkYiM",
+      "title": "Watame can do many things thanks to you since her debut【Eng sub/Hololive】",
+      "channel_name": "【Hololive TL】Holo for you",
+      "published_at": null,
+      "duration_seconds": 247,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b056",
+  "source_generated_at": "2026-12-14T10:05:00Z"
+}

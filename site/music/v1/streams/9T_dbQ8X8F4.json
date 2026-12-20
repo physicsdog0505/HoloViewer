@@ -1,0 +1,206 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "9T_dbQ8X8F4",
+  "channel_id": "UCFTLzh12_nrtzqBPsTCqenA",
+  "channel_name": "Aki Rosenthal",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【 ノープラン歌枠 】新衣装で歌うよ～！＆ちいかわにハマった話【アキロゼ/ホロライブ】",
+  "published_at": "2026-08-15T16:39:14Z",
+  "duration_seconds": 6988,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Aki Rosenthal"
+  ],
+  "stream_summary_zh_tw": "アキ・ローゼンタール穿著新衣裝進行的深夜隨性歌回，開場先暢聊因電影而入坑《吉伊卡哇》的趣事，隨後演唱七首療癒懷舊歌曲與個人代表作〈シャルイース〉。",
+  "track_count": 7,
+  "playable_track_count": 7,
+  "talk_chapter_count": 3,
+  "clip_count": 3,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_ac903b57ca",
+      "start_seconds": 1516,
+      "end_seconds": 1666,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "今日の日はさようなら/森山良子",
+      "title_canonical": "今日の日はさようなら",
+      "original_artist": "森山良子",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_cfafc2ad9d",
+      "start_seconds": 1831,
+      "end_seconds": 2137,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "魂のルフラン/高橋洋子",
+      "title_canonical": "魂のルフラン",
+      "original_artist": "高橋洋子",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_45b3dabea8",
+      "start_seconds": 2388,
+      "end_seconds": 2614,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "異邦人/久保田早紀",
+      "title_canonical": "異邦人",
+      "original_artist": "久保田早紀",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_45389628d3",
+      "start_seconds": 2992,
+      "end_seconds": 3324,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "フリージア/Uru",
+      "title_canonical": "フリージア",
+      "original_artist": "Uru",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_8894e434b1",
+      "start_seconds": 3539,
+      "end_seconds": 3794,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "奇跡の海/坂本真綾",
+      "title_canonical": "奇跡の海",
+      "original_artist": "坂本真綾",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_276c6f640f",
+      "start_seconds": 4415,
+      "end_seconds": 4694,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "三日月/絢香",
+      "title_canonical": "三日月",
+      "original_artist": "絢香",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_003fb8d7c3",
+      "start_seconds": 5026,
+      "end_seconds": 5303,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シャルイース/アキロゼ",
+      "title_canonical": "シャルイース",
+      "original_artist": "アキ・ローゼンタール",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 246,
+      "end_seconds": 1515,
+      "title_zh_tw": "開場問候與《吉伊卡哇》入坑分享",
+      "summary_zh_tw": "向觀眾乾杯問候，並分享因觀看電影而徹底愛上《吉伊卡哇》世界觀與角色的心路歷程。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3998,
+      "end_seconds": 4414,
+      "title_zh_tw": "夾娃娃機取得初音未來公仔趣事",
+      "summary_zh_tw": "分享看完電影後在遊戲中心花了約 8,000 日圓夾到人生第一個初音未來景品公仔的趣事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 5496,
+      "end_seconds": 6988,
+      "title_zh_tw": "Superchat 感謝與近況預告",
+      "summary_zh_tw": "靠近麥克風逐一唸出 Superchat 感謝留言，並預告接下來的直播行程後道別。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "3OWFboIsMSI",
+      "title": "由於AKI沒有買各種周邊跟囤東西的經驗,所以人生第一次被初音的景品給煞到,馬上就栽進陷阱裡面去了。AKI：...景品店是什麼東西?【アキロゼ/AkiRose/亞綺羅森】【HOLOLIVE中文】",
+      "channel_name": "【時坂】高性能ロボ子烤肉店【復健模式】",
+      "published_at": null,
+      "duration_seconds": 122,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "8hWI_PqNKCE",
+      "title": "這次AKI的新衣有機會出figure嗎?AKI：如果大家都發個一億次推文給COVER或是模型廠商,或許會有機會...一百次應該就有機會了?【アキロゼ/AkiRose/亞綺羅森】【HOLOLIVE中文】",
+      "channel_name": "【時坂】高性能ロボ子烤肉店【復健模式】",
+      "published_at": null,
+      "duration_seconds": 155,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "WzpUm4ac4QM",
+      "title": "由於AKI沒有買各種周邊跟囤東西的經驗,所以人生第一次被初音的景品給煞到,馬上就栽進陷阱裡面去了。AKI：...景品店是什麼東西?【アキロゼ/AkiRose/亞綺羅森】【HOLOLIVE中文】",
+      "channel_name": "【時坂】高性能ロボ子烤肉店【復健模式】",
+      "published_at": null,
+      "duration_seconds": 81,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w1-b007",
+  "source_generated_at": "2026-12-13T17:20:00Z"
+}

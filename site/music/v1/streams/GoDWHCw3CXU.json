@@ -1,0 +1,439 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "GoDWHCw3CXU",
+  "channel_id": "UCp-5t9SrOQwXMU7iIjQfARg",
+  "channel_name": "Ookami Mio",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】バラードをまったり歌って過ごす枠【ホロライブ/大神ミオ】",
+  "published_at": "2024-01-18T15:43:56Z",
+  "duration_seconds": 5821,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Ookami Mio"
+  ],
+  "stream_summary_zh_tw": "本場為大神澪在深夜舉辦的療癒抒情歌回，伴隨海浪聲與鋼琴伴奏，溫柔獻唱十五首經典抒情曲與觀眾點歌。曲目橫跨 Spitz《楓》、手嶌葵《明日への手紙》、松任谷由實《Hello, my friend》、米津玄師《アイネクライネ》、宇多田光《桜流し》、椎名林檎《同じ夜》與 YOASOBI《優しい彗星》等，並首度於現場演唱個人原創抒情曲《溶けない結晶》，氣氛溫暖且充滿情感共鳴。",
+  "track_count": 15,
+  "playable_track_count": 15,
+  "talk_chapter_count": 16,
+  "clip_count": 3,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_091e2f2e67",
+      "start_seconds": 204,
+      "end_seconds": 547,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Kaede / 楓",
+      "title_canonical": "楓",
+      "original_artist": "スピッツ",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": "鋼琴伴奏版 (+3 Key)",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_69b4660e38",
+      "start_seconds": 627,
+      "end_seconds": 978,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Asu e no Tegami / 明日への手紙",
+      "title_canonical": "明日への手紙",
+      "original_artist": "手嶌葵",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": "鋼琴伴奏版",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_be115371a3",
+      "start_seconds": 1052,
+      "end_seconds": 1322,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Hello, my friend",
+      "title_canonical": "Hello, my friend",
+      "original_artist": "松任谷由実",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_68269379c2",
+      "start_seconds": 1395,
+      "end_seconds": 1697,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Eine Kleine / アイネクライネ",
+      "title_canonical": "アイネクライネ",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": "鋼琴伴奏版 (+5 Key)",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_1b51587152",
+      "start_seconds": 1753,
+      "end_seconds": 2118,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Utakata Hanabi / うたかた花火",
+      "title_canonical": "うたかた花火",
+      "original_artist": "supercell",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_97808b4639",
+      "start_seconds": 2240,
+      "end_seconds": 2490,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Hidamari no Uta lyrics / ひだまりの詩",
+      "title_canonical": "ひだまりの詩",
+      "original_artist": "Le Couple",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_7843396677",
+      "start_seconds": 2616,
+      "end_seconds": 2848,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Machigai Sagashi / まちがいさがし",
+      "title_canonical": "まちがいさがし",
+      "original_artist": "菅田将暉",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_c43c81e2d5",
+      "start_seconds": 2967,
+      "end_seconds": 3250,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Sakura Nagashi / 桜流し",
+      "title_canonical": "桜流し",
+      "original_artist": "宇多田ヒカル",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_fd89b41a7c",
+      "start_seconds": 3341,
+      "end_seconds": 3664,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Hana Mizuki / ハナミズキ",
+      "title_canonical": "ハナミズキ",
+      "original_artist": "一青窈",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": "鋼琴伴奏版",
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_f8b5aa6e41",
+      "start_seconds": 3770,
+      "end_seconds": 4075,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Marigold / マリーゴールド",
+      "title_canonical": "マリーゴールド",
+      "original_artist": "あいみょん",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": "鋼琴伴奏版",
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_709fa34329",
+      "start_seconds": 4146,
+      "end_seconds": 4287,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Tokenai Kesshou / 溶けない結晶",
+      "title_canonical": "溶けない結晶",
+      "original_artist": "大神ミオ",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": "原創曲首度現場演唱",
+      "clips": [
+        {
+          "clip_video_id": "YVlTMneH8mk",
+          "title": "メルちゃんとのけじめをつけ前を向いて生きていく事を決心するミオしゃ【ホロライブ/大神ミオ/夜空メル/切り抜き】",
+          "channel_name": "ば一ちゃるこれくしょん",
+          "published_at": null,
+          "duration_seconds": 166,
+          "source_start_seconds": 4146,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_3acb47c58e",
+      "start_seconds": 4354,
+      "end_seconds": 4581,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Onaji Yoru / 同じ夜",
+      "title_canonical": "同じ夜",
+      "original_artist": "椎名林檎",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_fa2f74e440",
+      "start_seconds": 4654,
+      "end_seconds": 4962,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Himarwari no Yakusoku / ひまわりの約束",
+      "title_canonical": "ひまわりの約束",
+      "original_artist": "秦基博",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": "鋼琴伴奏版 (+4 Key)",
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_f978a508a1",
+      "start_seconds": 5020,
+      "end_seconds": 5308,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Homura / 炎",
+      "title_canonical": "炎",
+      "original_artist": "LiSA",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": "鋼琴伴奏版",
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_fccba5cb9e",
+      "start_seconds": 5462,
+      "end_seconds": 5704,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Yasashii Suisei / 優しい彗星",
+      "title_canonical": "優しい彗星",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 203,
+      "title_zh_tw": "深夜抒情歌回開場與海浪聲伴奏設定",
+      "summary_zh_tw": "大神澪向大家問候並說明今晚將舉辦深夜療癒抒情歌回，預告第一首將搭配海浪白噪音與鋼琴伴奏演唱 Spitz 的《楓》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 548,
+      "end_seconds": 626,
+      "title_zh_tw": "《楓》感性開場與預告《明日への手紙》",
+      "summary_zh_tw": "希望透過抒情曲風讓大家在深夜感到放鬆，並感謝觀眾的會員禮物與 Superchat，準備演唱鋼琴版的《明日への手紙》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 979,
+      "end_seconds": 1051,
+      "title_zh_tw": "分享松任谷由實《Hello, my friend》選曲緣由",
+      "summary_zh_tw": "感嘆《明日への手紙》相當催淚後，分享自己最近在街上偶然聽到《Hello, my friend》而被深深打動，決定首次在歌回挑戰這首名曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1323,
+      "end_seconds": 1394,
+      "title_zh_tw": "松任谷由實名曲讚嘆與預告《アイネクライネ》",
+      "summary_zh_tw": "稱讚松任谷由實的詞曲歷久彌新，並說明自己準備了十首以上的預定歌單，接著以升五個 Key 的鋼琴伴奏演唱米津玄師的《アイネクライネ》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1698,
+      "end_seconds": 1752,
+      "title_zh_tw": "感謝會員贈禮與預告《うたかた花火》",
+      "summary_zh_tw": "感謝聊天室大量湧現的會員禮物，笑稱今晚雖然不是刻意安排但選了不少悲傷情歌，接著點唱自己喜愛的夏日歌曲《うたかた花火》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2119,
+      "end_seconds": 2239,
+      "title_zh_tw": "挑選溫暖抒情曲《ひだまりの詩》",
+      "summary_zh_tw": "結束夏日感傷曲風後，想換一首帶有溫暖氛圍的抒情歌，稍作休息並尋找 Le Couple《ひだまりの詩》的伴奏音源。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 2491,
+      "end_seconds": 2615,
+      "title_zh_tw": "海浪聲小憩、美容院護髮近況與《まちがいさがし》",
+      "summary_zh_tw": "伴隨海浪聲休息並分享白天剛去美容院護髮的近況，隨後準備演唱菅田將暉的《まちがいさがし》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 2849,
+      "end_seconds": 2966,
+      "title_zh_tw": "抒情歌詞的共鳴與預告宇多田光《桜流し》",
+      "summary_zh_tw": "感嘆抒情歌的歌詞總能深入人心，並鼓勵大家將聽歌時湧現的各種感受接納下來、化為成長的力量，接著演唱《桜流し》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 3251,
+      "end_seconds": 3340,
+      "title_zh_tw": "《桜流し》回顧與祈願幸福的《ハナミズキ》",
+      "summary_zh_tw": "慶幸許久未唱《桜流し》仍順利駕馭，再次感謝會員禮物與 Superchat，接著挑選祈願幸福的溫暖名曲《ハナミズキ》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 3665,
+      "end_seconds": 3769,
+      "title_zh_tw": "預告歌單將盡與開放觀眾點歌",
+      "summary_zh_tw": "喝茶潤喉後表示自己預先準備的歌單已接近尾聲，邀請觀眾開始思考想聽的抒情曲目，並先演唱鋼琴版的《マリーゴールド》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 4076,
+      "end_seconds": 4145,
+      "title_zh_tw": "首次現場獻唱原創曲《溶けない結晶》介紹",
+      "summary_zh_tw": "笑稱《マリーゴールド》的高音放在後段唱有點吃力，隨後介紹接下來將首度現場演唱個人原創抒情曲《溶けない結晶》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 12,
+      "start_seconds": 4288,
+      "end_seconds": 4353,
+      "title_zh_tw": "原創曲首唱感想與預定歌單壓軸《同じ夜》",
+      "summary_zh_tw": "鬆了一口氣順利唱完高音挑戰，接著介紹預定歌單的最後一首——椎名林檎帶有搖滾色彩的抒情曲《同じ夜》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 13,
+      "start_seconds": 4582,
+      "end_seconds": 4653,
+      "title_zh_tw": "《同じ夜》歌詞解讀與開放點歌時間",
+      "summary_zh_tw": "分享自己對《同じ夜》歌詞的解讀，並宣布喉嚨還有餘力再唱兩三首，開放觀眾點歌選出《ひまわりの約束》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 14,
+      "start_seconds": 4963,
+      "end_seconds": 5019,
+      "title_zh_tw": "忍住淚水與決定演唱 LiSA《炎》",
+      "summary_zh_tw": "笑著否認自己唱《ひまわりの約束》唱到哭了，看到聊天室點歌後決定挑戰同樣感人的鋼琴版《炎》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 15,
+      "start_seconds": 5309,
+      "end_seconds": 5461,
+      "title_zh_tw": "防哭小撇步笑談與安可壓軸曲《優しい彗星》",
+      "summary_zh_tw": "分享自己防哭的搞笑秘訣，隨後募集最後一首點歌，決定以 YOASOBI 的《優しい彗星》作為今夜結尾。",
+      "clips": []
+    },
+    {
+      "chapter_index": 16,
+      "start_seconds": 5705,
+      "end_seconds": 5821,
+      "title_zh_tw": "直播結尾道別與晚安問候",
+      "summary_zh_tw": "感謝觀眾陪伴度過一小時半的深夜療癒歌回，邀請大家下次再來聽歌，並道晚安結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "EAMFwQsue0M",
+      "title": "Mio Promises That She Will Not Cry Anymore 【Native Japanese Translation】",
+      "channel_name": "Hololive Flat",
+      "published_at": null,
+      "duration_seconds": 76,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "RwxjWdUcQ90",
+      "title": "Anuncios del Canal #2 [NO ES NADA MALO] (Torneo Mario Kart)",
+      "channel_name": "Holo Subs ES",
+      "published_at": null,
+      "duration_seconds": 19,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b002",
+  "source_generated_at": "2026-12-14T05:03:00Z"
+}

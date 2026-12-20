@@ -1,0 +1,246 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "R14rfjrpjZg",
+  "channel_id": "UCqm3BQLlJfvkTsX_hvm0UmA",
+  "channel_name": "Tsunomaki Watame",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】第２８回！わためぇ Night Fever!!【角巻わため/ホロライブ４期生】",
+  "published_at": "2020-10-04T14:45:34Z",
+  "duration_seconds": 5710,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Tsunomaki Watame"
+  ],
+  "stream_summary_zh_tw": "角卷綿芽第 28 回「わためぇ Night Fever!!」歌回直播，帶來 10 首搖滾與日本流行金曲，展現充滿活力的現場唱功與氣氛帶動。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 2,
+  "clip_count": 3,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_edf3e7d918",
+      "start_seconds": 510,
+      "end_seconds": 663,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ギリギリchop",
+      "title_canonical": "ギリギリchop",
+      "original_artist": "B'z",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_285e8438b1",
+      "start_seconds": 904,
+      "end_seconds": 1172,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "宿命",
+      "title_canonical": "宿命",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_e9f3439bf6",
+      "start_seconds": 1378,
+      "end_seconds": 1648,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "fragile",
+      "title_canonical": "fragile",
+      "original_artist": "Every Little Thing",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_283012b50d",
+      "start_seconds": 1868,
+      "end_seconds": 2130,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "サウダージ",
+      "title_canonical": "サウダージ",
+      "original_artist": "ポルノグラフィティ",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_dc14a643d8",
+      "start_seconds": 2359,
+      "end_seconds": 2597,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "人魚姫",
+      "title_canonical": "人魚姫",
+      "original_artist": "倖田來未",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_bef89f8baf",
+      "start_seconds": 2787,
+      "end_seconds": 3074,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Pretender",
+      "title_canonical": "Pretender",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_46ed5a8beb",
+      "start_seconds": 3201,
+      "end_seconds": 3422,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "さくらんぼ",
+      "title_canonical": "さくらんぼ",
+      "original_artist": "大塚愛",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_274cd27e9a",
+      "start_seconds": 3629,
+      "end_seconds": 3934,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "traveling",
+      "title_canonical": "traveling",
+      "original_artist": "宇多田ヒカル",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_97193d2abd",
+      "start_seconds": 4391,
+      "end_seconds": 4713,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "黒い羊",
+      "title_canonical": "黒い羊",
+      "original_artist": "欅坂46",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "於 01:13:48 升調重新開唱",
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_ee48ed88ac",
+      "start_seconds": 4838,
+      "end_seconds": 5070,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "real Emotion",
+      "title_canonical": "real Emotion",
+      "original_artist": "倖田來未",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 510,
+      "title_zh_tw": "開場白與第 28 回歌回暖身",
+      "summary_zh_tw": "角卷綿芽向觀眾問候，說明本次歌回主題並準備開唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 5070,
+      "end_seconds": 5701,
+      "title_zh_tw": "安可問答與結尾謝幕",
+      "summary_zh_tw": "結束 10 首歌曲後進行唱後感想、Super Chat 感謝與結尾問候。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "ssxcMcKjKb0",
+      "title": "【ホロメンとあの頃に戻れる】懐メロシリーズ・Part2〈98年・99年〉",
+      "channel_name": "ホロライブゲーマーズ【切り抜き】",
+      "published_at": null,
+      "duration_seconds": 6335,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "vzGwt2CQPlQ",
+      "title": "【角卷綿芽】綿芽之友們終於跳進螢幕裡面了!( Night Fever 第28回 精華)【hololive中文】 【角巻わため】【Tsunomaki watame】 【Vtuber精華】",
+      "channel_name": "角卷綿羊x赤井心豚牧場",
+      "published_at": null,
+      "duration_seconds": 325,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "yTnrYPOpvu4",
+      "title": "[ホロライブ]わためとはあちゃまのラブストーリー",
+      "channel_name": "ドラレコ速報",
+      "published_at": null,
+      "duration_seconds": 305,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b103",
+  "source_generated_at": "2026-12-14T12:01:15Z"
+}

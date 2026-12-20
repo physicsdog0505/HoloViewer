@@ -1,0 +1,345 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "43PDqrhN3ZQ",
+  "channel_id": "UCp-5t9SrOQwXMU7iIjQfARg",
+  "channel_name": "Ookami Mio",
+  "group": "JP",
+  "member_status": "active",
+  "title": "深夜の歌枠まったり気味。今日はちゃんと寝たい。【大神ミオ】",
+  "published_at": "2020-07-06T18:40:50Z",
+  "duration_seconds": 12106,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Ookami Mio"
+  ],
+  "stream_summary_zh_tw": "大神澪於 2020 年 7 月 6 日深夜舉行的慢節奏舒緩歌回，前半段溫柔演唱 18 首跨世代日本經典抒情與流行名曲，後半段則進入長時間深夜雜談與晚安收尾。",
+  "track_count": 18,
+  "playable_track_count": 0,
+  "talk_chapter_count": 0,
+  "clip_count": 2,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_1e7821a915",
+      "start_seconds": 236,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "未来へ",
+      "title_canonical": "未来へ",
+      "original_artist": "Kiroro",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_95328c6986",
+      "start_seconds": 670,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "やさしさに包まれたなら",
+      "title_canonical": "やさしさに包まれたなら",
+      "original_artist": "荒井由実",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_2f137ab807",
+      "start_seconds": 934,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "ルージュの伝言",
+      "title_canonical": "ルージュの伝言",
+      "original_artist": "荒井由実",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_5c1933c9ea",
+      "start_seconds": 1195,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "歩いて帰ろう",
+      "title_canonical": "歩いて帰ろう",
+      "original_artist": "斉藤和義",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_8f2194ab2c",
+      "start_seconds": 1537,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "First Love",
+      "title_canonical": "First Love",
+      "original_artist": "宇多田ヒカル",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_02253d9119",
+      "start_seconds": 1942,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "雪の華",
+      "title_canonical": "雪の華",
+      "original_artist": "中島美嘉",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_19b4a06a9e",
+      "start_seconds": 2404,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "桜色舞うころ",
+      "title_canonical": "桜色舞うころ",
+      "original_artist": "中島美嘉",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_e73ce5e5f3",
+      "start_seconds": 2960,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "少年時代",
+      "title_canonical": "少年時代",
+      "original_artist": "井上陽水",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_4f577b5395",
+      "start_seconds": 3266,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "打上花火",
+      "title_canonical": "打上花火",
+      "original_artist": "DAOKO×米津玄師",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "KQU-2W0L_fE",
+          "title": "Ookami Mio - Uchiage Hanabi(cover)//Sub. Español y Romaji",
+          "channel_name": "Beori Ch. ベオリ",
+          "published_at": null,
+          "duration_seconds": 283,
+          "source_start_seconds": 3266,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_48050c149b",
+      "start_seconds": 3834,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "君の知らない物語",
+      "title_canonical": "君の知らない物語",
+      "original_artist": "supercell",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_276c6f640f",
+      "start_seconds": 4621,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "三日月",
+      "title_canonical": "三日月",
+      "original_artist": "絢香",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_a9042baf52",
+      "start_seconds": 5075,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "I'm proud",
+      "title_canonical": "I'm proud",
+      "original_artist": "華原朋美",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_1b3f34025f",
+      "start_seconds": 5489,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "眠れぬ夜は君のせい",
+      "title_canonical": "眠れぬ夜は君のせい",
+      "original_artist": "MISIA",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_fd8ff46d97",
+      "start_seconds": 5948,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "Hello, Again 〜昔からある場所〜",
+      "title_canonical": "Hello, Again 〜昔からある場所〜",
+      "original_artist": "My Little Lover",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_c34816750a",
+      "start_seconds": 6394,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "Jupiter",
+      "title_canonical": "Jupiter",
+      "original_artist": "平原綾香",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_2fa33209d9",
+      "start_seconds": 6854,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "糸",
+      "title_canonical": "糸",
+      "original_artist": "中島みゆき",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_e9f3439bf6",
+      "start_seconds": 7320,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "fragile",
+      "title_canonical": "fragile",
+      "original_artist": "Every Little Thing",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_a400f0d541",
+      "start_seconds": 7724,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "Everything",
+      "title_canonical": "Everything",
+      "original_artist": "MISIA",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [],
+  "clips": [
+    {
+      "clip_video_id": "nZuyuA-fJno",
+      "title": "說出神奇食記的天音彼方",
+      "channel_name": "Vtuber箱推",
+      "published_at": null,
+      "duration_seconds": 226,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b109",
+  "source_generated_at": "2026-12-14T11:10:00Z"
+}

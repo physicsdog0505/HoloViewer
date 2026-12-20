@@ -1,0 +1,294 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "hNplW4k5VVg",
+  "channel_id": "UC1uv2Oq6kNxgATlCiez59hw",
+  "channel_name": "Tokoyami Towa",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠 / Singing Stream】お知らせと告知有のお久カラオケ！！！【常闇トワ/ホロライブ】",
+  "published_at": "2024-05-14T13:09:36Z",
+  "duration_seconds": 7290,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "partial_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "常闇トワ"
+  ],
+  "stream_summary_zh_tw": "常闇トワ告知兼歌回直播，依逐字稿確認《さよならエレジー》、《メフィスト》與《名前のない怪物》等 3 首曲目，另有 3 首曲目因逐字稿辨識有限待確認。",
+  "track_count": 6,
+  "playable_track_count": 0,
+  "talk_chapter_count": 1,
+  "clip_count": 12,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_ad1241f66d",
+      "start_seconds": 760,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "さよならエレジー",
+      "title_canonical": "さよならエレジー",
+      "original_artist": "菅田将暉",
+      "singers": [
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "z3mDE2jjaJc",
+          "title": "【歌詞付き】さよならエレジー(SayonaraElegy)・菅田将暉(SudaMasaki)【常闇トワ/歌枠(2024/5/14)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 246,
+          "source_start_seconds": 760,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_8bfdc447b4",
+      "start_seconds": 1162,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "[未確認曲]",
+      "title_canonical": "[未確認曲]",
+      "original_artist": "未確認",
+      "singers": [
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_12d7f12fac",
+      "start_seconds": 1563,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "メフィスト",
+      "title_canonical": "メフィスト",
+      "original_artist": "女王蜂",
+      "singers": [
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "LSGMZj2-1tc",
+          "title": "【歌詞付き】メフィスト(Mephisto)・女王蜂(Queen Bee)【常闇トワ/歌枠(2024/5/14)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 228,
+          "source_start_seconds": 1563,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_8bfdc447b4",
+      "start_seconds": 2200,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "[未確認曲]",
+      "title_canonical": "[未確認曲]",
+      "original_artist": "未確認",
+      "singers": [
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_a04f560797",
+      "start_seconds": 3290,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "名前のない怪物",
+      "title_canonical": "名前のない怪物",
+      "original_artist": "EGOIST",
+      "singers": [
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "nA2essBN3Lw",
+          "title": "【歌詞付き】名前のない怪物(Namae No Nai Kaibutsu)・EGOIST【常闇トワ/歌枠(2024/5/14)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 366,
+          "source_start_seconds": 3290,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_8bfdc447b4",
+      "start_seconds": 5880,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "[未確認曲]",
+      "title_canonical": "[未確認曲]",
+      "original_artist": "未確認",
+      "singers": [
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 760,
+      "title_zh_tw": "",
+      "summary_zh_tw": "開場問候與告知雜談",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "3O8BiKkc-BE",
+      "title": "All The References In Towa's New Ending 【Hololive/EN Sub】",
+      "channel_name": "Towa Clips",
+      "published_at": null,
+      "duration_seconds": 140,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "MW7S9uAcfEM",
+      "title": "【切り抜き/常闇トワ】今まで大会で組んできたリーダーの方々と比較して、シュートさんが今までに居ないタイプだったことについて話すトワ様【CRカップ/ホロライブ/スト6/シュート】",
+      "channel_name": "常闇トワ切り抜きch【ホロライブclipメイン】",
+      "published_at": null,
+      "duration_seconds": 315,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "NwE2PiRUi9E",
+      "title": "스스로 한글을 깨우쳐버린 토와사마ㄷㄷㄷㄷㄷㄷㄷㄷㄷ [홀로라이브 | 토코야미 토와]",
+      "channel_name": "클립애호가 Clip Devotee",
+      "published_at": null,
+      "duration_seconds": 174,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "UNw9CxaF2h0",
+      "title": "エドの新コスチュームにガン泣きするトワ様とエド村の反応まとめ【ホロライブ/常闇トワ様/切り抜き】【Burning Core Toyama/立川さん】【CR/どぐら】【ぶいすぽ/橘ひなの】",
+      "channel_name": "こやっち",
+      "published_at": null,
+      "duration_seconds": 185,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "dXf529gfz0M",
+      "title": "CRカップスト6を振り返りつつAPEXは奇跡のストーリーだったと再確認するトワ様【常闇トワ/シュート/S〇lly/スト6/切り抜き/ひめかに】",
+      "channel_name": "tokotokoloveトワ様切り抜きch",
+      "published_at": null,
+      "duration_seconds": 485,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "hsKBm4VvJ9Y",
+      "title": "【歌詞付き】踊(odo)・Ado【常闇トワ/歌枠(2024/5/14)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 208,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "nsQJtT_K0FU",
+      "title": "悔しい結果となったCRカップを振り返りエドとの成長を誓うトワ様【ホロライブ/常闇トワ様/切り抜き】【Burning Core Toyama/立川さん】",
+      "channel_name": "こやっち",
+      "published_at": null,
+      "duration_seconds": 314,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "vqOEifPkjqE",
+      "title": "【歌詞付き】バレリーコ(Balleriko)・みきとP(mikitoP)【常闇トワ/歌枠(2024/5/14)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 246,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "yuvj_KUGnjw",
+      "title": "Big Towa-Sama",
+      "channel_name": "Mira",
+      "published_at": null,
+      "duration_seconds": 178,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w3-b018",
+  "source_generated_at": "2026-12-14T06:52:00Z"
+}

@@ -1,0 +1,384 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "yonZLBAgFtU",
+  "channel_id": "UCdyqAaZDKHXg4Ahi7VENThQ",
+  "channel_name": "Shirogane Noel",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】月曜から歌っちゃうか！！！！【白銀ノエル/ホロライブ】",
+  "published_at": "2023-10-16T12:14:49Z",
+  "duration_seconds": 7573,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Shirogane Noel"
+  ],
+  "stream_summary_zh_tw": "白銀ノエル每月一次的自由歌回。前半約一小時配合新調整的回音插件，演唱了〈オトナブルー〉、〈ultra soul〉、〈ビバ★ロック〉、〈＊〜アスタリスク〜〉、〈廻廻奇譚〉、〈GO!!!〉、〈空色デイズ〉與〈熱情のスペクトラム〉等經典動畫與搖滾曲目；後半則為長達約一小時的 Super Chat 感謝與近況雜談。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 8,
+  "clip_count": 11,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_089d3ca32b",
+      "start_seconds": 0,
+      "end_seconds": 118,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "はっぴー",
+      "title_canonical": "はっぴー",
+      "original_artist": "白銀ノエル",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": "開場待機畫面播放原創曲 MV",
+      "clips": [
+        {
+          "clip_video_id": "79aXuHmkZKM",
+          "title": "スバルのスト6を見てスト6に興味を持ったと話す白銀ノエル【ホロライブ切り抜き】",
+          "channel_name": "ホロライブ切り抜き太郎",
+          "published_at": null,
+          "duration_seconds": 241,
+          "source_start_seconds": 0,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "SD0f6KHlLTE",
+          "title": "ホロライブ大運動会のチーム分けでReGLOSSと離れぼっちになったらでんと同期になる団長【ホロライブ切り抜き/白銀ノエル/儒烏風亭らでん】",
+          "channel_name": "Vtuber切り抜き / 茶マフ",
+          "published_at": null,
+          "duration_seconds": 666,
+          "source_start_seconds": 0,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "_Zfw0Q8R6SU",
+          "title": "前のマネージャーが有能すぎて遥か高みに行ってしまった話をする団長【白銀ノエル】",
+          "channel_name": "きりぬきまる",
+          "published_at": null,
+          "duration_seconds": 158,
+          "source_start_seconds": 0,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "fLYbP40PRVA",
+          "title": "團長的前任馬內醬由於太能幹,而離自己遠去了w 現任感覺也…【白銀諾艾爾】【hololive中文】",
+          "channel_name": "貓壞掉【VTuber剪輯翻譯】",
+          "published_at": null,
+          "duration_seconds": 140,
+          "source_start_seconds": 0,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "jrAi7wrhZjA",
+          "title": "同じチームに同期がいないらでんのためReGLOSSになることを決めた団長【白銀ノエル】",
+          "channel_name": "きりぬきまる",
+          "published_at": null,
+          "duration_seconds": 132,
+          "source_start_seconds": 0,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_33255cfb0a",
+      "start_seconds": 575,
+      "end_seconds": 742,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "オトナブルー",
+      "title_canonical": "オトナブルー",
+      "original_artist": "新しい学校のリーダーズ",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_dd8a425560",
+      "start_seconds": 1017,
+      "end_seconds": 1195,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ultra soul",
+      "title_canonical": "ultra soul",
+      "original_artist": "B'z",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_3ed23b0ec7",
+      "start_seconds": 1430,
+      "end_seconds": 1646,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ビバ★ロック",
+      "title_canonical": "ビバ★ロック",
+      "original_artist": "ORANGE RANGE",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_47603d9e1d",
+      "start_seconds": 1648,
+      "end_seconds": 1908,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "＊〜アスタリスク〜",
+      "title_canonical": "＊〜アスタリスク〜",
+      "original_artist": "ORANGE RANGE",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_9ed4c2ec11",
+      "start_seconds": 2221,
+      "end_seconds": 2416,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "廻廻奇譚",
+      "title_canonical": "廻廻奇譚",
+      "original_artist": "Eve",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "Two1r0He64k",
+          "title": "Noel thinks she might have a fever and decides to check her body temperature.",
+          "channel_name": "Hololive in English and Japanese",
+          "published_at": null,
+          "duration_seconds": 90,
+          "source_start_seconds": 2221,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_e4ecae1025",
+      "start_seconds": 2745,
+      "end_seconds": 2989,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "GO!!!",
+      "title_canonical": "GO!!!",
+      "original_artist": "FLOW",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_aaa2cb58a6",
+      "start_seconds": 3110,
+      "end_seconds": 3362,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "空色デイズ",
+      "title_canonical": "空色デイズ",
+      "original_artist": "中川翔子",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_beb751b545",
+      "start_seconds": 3490,
+      "end_seconds": 3578,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "熱情のスペクトラム",
+      "title_canonical": "熱情のスペクトラム",
+      "original_artist": "いきものがかり",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": "僅演唱第一段（TV Size / 半首）",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 120,
+      "end_seconds": 574,
+      "title_zh_tw": "開場問候、近況報告與換裝",
+      "summary_zh_tw": "分享前一天錄影與官方節目花絮，說明今天因身體較疲累會以聊天穿插短歌回形式進行，並換上水手服。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 743,
+      "end_seconds": 1016,
+      "title_zh_tw": "回音插件測試與歌曲話題",
+      "summary_zh_tw": "確認新購入的回音效果與音訊同步狀況，聊到第一次唱〈オトナブルー〉的感想。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1196,
+      "end_seconds": 1429,
+      "title_zh_tw": "《火影忍者》與《死神》漫畫回憶",
+      "summary_zh_tw": "唱完〈ultra soul〉後聊到青春期的動漫歌曲，接著點唱 ORANGE RANGE 的《火影忍者》片尾曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1909,
+      "end_seconds": 2220,
+      "title_zh_tw": "2000 年代動畫歌與《咒術迴戰》選曲",
+      "summary_zh_tw": "聊到連唱兩首 2000 年代初期動畫歌很有懷舊感，決定挑戰年輕族群熟悉的〈廻廻奇譚〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2417,
+      "end_seconds": 2744,
+      "title_zh_tw": "與 Polka 互動及重溫《火影》熱血曲",
+      "summary_zh_tw": "發現尾丸ポルカ在聊天室留言，聊到最近常搭計程車的生活變化並準備演唱〈GO!!!〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2990,
+      "end_seconds": 3109,
+      "title_zh_tw": "《天元突破》與中川翔子話題",
+      "summary_zh_tw": "分享對中川翔子的印象與〈空色デイズ〉在 Hololive 成員間的高人氣。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 3363,
+      "end_seconds": 3489,
+      "title_zh_tw": "《七大罪》角色霍克與選曲閒聊",
+      "summary_zh_tw": "聊到很喜歡《七大罪》裡的小豬霍克，決定接著唱〈熱情のスペクトラム〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 3579,
+      "end_seconds": 7572,
+      "title_zh_tw": "歌回結束感言與 Super Chat 感謝雜談",
+      "summary_zh_tw": "結算今晚共唱了 7.5 首歌曲，接著展開約一小時的 Super Chat 讀信與聊天，談及經紀人、運動會白組分隊與未來遊戲實況計畫。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "52IT7VfKPD4",
+      "title": "Noel wants support from people of all ages and genders.",
+      "channel_name": "Hololive in English and Japanese",
+      "published_at": null,
+      "duration_seconds": 127,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Da364d-2BoM",
+      "title": "疑問形で「ウルトラソウル」を歌う激かわな白銀ノエル#Shorts【ホロライブ 切り抜き/B'z/ultra soul】",
+      "channel_name": "VTuber速報",
+      "published_at": null,
+      "duration_seconds": 16,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "EKq_qbZFeNg",
+      "title": "𝙉𝙤𝙚𝙡'𝙨 𝙋𝙧𝙚𝙫𝙞𝙤𝙪𝙨 𝙈𝙖𝙣𝙖𝙜𝙚𝙧 𝙄𝙨 𝙅𝙪𝙨𝙩 𝙏𝙤𝙤 𝘿𝙖𝙢𝙣 𝙂𝙤𝙤𝙙 𝙖𝙩 𝙃𝙚𝙧 𝙅𝙤𝙗...【Hololive】",
+      "channel_name": "Vtuber Addict",
+      "published_at": null,
+      "duration_seconds": 119,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "HMNLfRmsyqI",
+      "title": "단쵸의 리글로스 가입희망(운동회관련) [홀로라이브 / 시로가네 노엘]",
+      "channel_name": "솜사탕",
+      "published_at": null,
+      "duration_seconds": 184,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "MDDtRIJc77w",
+      "title": "団長が歌う『オトナブルー』【ホロライブ切り抜き/白銀ノエル】",
+      "channel_name": "白銀聖騎士団広報部【白銀ノエル切り抜き】",
+      "published_at": null,
+      "duration_seconds": 245,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b011",
+  "source_generated_at": "2026-12-14T08:00:00Z"
+}

@@ -1,0 +1,438 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "X6ybtxucgpA",
+  "channel_id": "UCuI_opAVX6qbxZY-a-AxFuQ",
+  "channel_name": "Koganei Niko",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【歌枠】最近覚えた曲といつもの曲を【虎金妃笑虎】",
+  "published_at": "2025-06-21T10:13:48Z",
+  "duration_seconds": 5441,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Koganei Niko"
+  ],
+  "stream_summary_zh_tw": "本場為虎金妃笑虎（FLOW GLOW）的歌回，以「最近剛學的新歌與平時常唱的曲目」為主題，共演唱 17 首歌曲，曲風橫跨ヨルシカ、Aimer、BABYMETAL、昭和懷舊名曲、動畫主題曲及 Ado 等高難度作品。因時間有限，全場節奏明快，最後在挑戰觀眾點播的《エルフ》後因喉嚨接近極限而無安可溫馨收播。",
+  "track_count": 17,
+  "playable_track_count": 17,
+  "talk_chapter_count": 17,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_ba0359d16e",
+      "start_seconds": 201,
+      "end_seconds": 410,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ただ君に晴れ",
+      "title_canonical": "ただ君に晴れ",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_61b2be0734",
+      "start_seconds": 467,
+      "end_seconds": 740,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "晴る",
+      "title_canonical": "晴る",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_9d7d4ed12f",
+      "start_seconds": 843,
+      "end_seconds": 1093,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "メギツネ",
+      "title_canonical": "メギツネ",
+      "original_artist": "BABYMETAL",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_3a1aa90be9",
+      "start_seconds": 1174,
+      "end_seconds": 1400,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ブレイヴ・シャイン",
+      "title_canonical": "Brave Shine",
+      "original_artist": "Aimer",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_a73f6473b9",
+      "start_seconds": 1428,
+      "end_seconds": 1689,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "星屑ビーナス",
+      "title_canonical": "星屑ビーナス",
+      "original_artist": "Aimer",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_50c24bf7bb",
+      "start_seconds": 1695,
+      "end_seconds": 1995,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "蝶々結び",
+      "title_canonical": "蝶々結び",
+      "original_artist": "Aimer",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_c6e873076f",
+      "start_seconds": 2002,
+      "end_seconds": 2288,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "やさしくなりたい",
+      "title_canonical": "やさしくなりたい",
+      "original_artist": "斉藤和義",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_f629b460f2",
+      "start_seconds": 2291,
+      "end_seconds": 2535,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "生きるよすが",
+      "title_canonical": "生きるよすが",
+      "original_artist": "月詠み",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_d9f8b29844",
+      "start_seconds": 2553,
+      "end_seconds": 2812,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "君がくれた夏",
+      "title_canonical": "君がくれた夏",
+      "original_artist": "家入レオ",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_d373078507",
+      "start_seconds": 2832,
+      "end_seconds": 3032,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "かもめが翔んだ日",
+      "title_canonical": "かもめが翔んだ日",
+      "original_artist": "渡辺真知子",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_baf145e92a",
+      "start_seconds": 3123,
+      "end_seconds": 3390,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "また君に恋してる",
+      "title_canonical": "また君に恋してる",
+      "original_artist": "坂本冬美",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_32ef11b443",
+      "start_seconds": 3396,
+      "end_seconds": 3690,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "プロローグ",
+      "title_canonical": "プロローグ",
+      "original_artist": "Uru",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_5c14a3e069",
+      "start_seconds": 3702,
+      "end_seconds": 4042,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "小さきもの",
+      "title_canonical": "小さきもの",
+      "original_artist": "林明日香",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_3da1b4ffa6",
+      "start_seconds": 4068,
+      "end_seconds": 4375,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "イエスタデイ",
+      "title_canonical": "イエスタデイ",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_2fa33209d9",
+      "start_seconds": 4380,
+      "end_seconds": 4642,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "糸",
+      "title_canonical": "糸",
+      "original_artist": "中島みゆき",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_cfafc2ad9d",
+      "start_seconds": 4654,
+      "end_seconds": 4940,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "魂のルフラン",
+      "title_canonical": "魂のルフラン",
+      "original_artist": "高橋洋子",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_ae42aa406d",
+      "start_seconds": 5063,
+      "end_seconds": 5325,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "エルフ",
+      "title_canonical": "エルフ",
+      "original_artist": "Ado",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 201,
+      "title_zh_tw": "開場問候與拍照互動",
+      "summary_zh_tw": "以充滿活力的口吻向觀眾打招呼，穿插倒數拍照與誇獎聽眾的可愛互動，準備進入第一首歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 410,
+      "end_seconds": 467,
+      "title_zh_tw": "麥克風插曲與夏日選曲方向",
+      "summary_zh_tw": "發現剛才好像忘了切主麥克風就直接開唱，笑著說明今天新歌還不夠熟，會以常唱的歌搭配夏日風格曲目為主。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 740,
+      "end_seconds": 843,
+      "title_zh_tw": "搶拍吐槽與鍵盤輸入插曲",
+      "summary_zh_tw": "笑說途中不小心搶拍但假裝沒這回事，接著被電腦鍵盤輸入法自動切換搞得哭笑不得，隨後帶出 BABYMETAL 的曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1093,
+      "end_seconds": 1174,
+      "title_zh_tw": "海外點歌話題與初挑戰曲準備",
+      "summary_zh_tw": "提到《メギツネ》可能是海外觀眾點的歌，聊到很喜歡 BABYMETAL 的帥氣風格與麥克風回音細節，接著準備首次挑戰《Brave Shine》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1400,
+      "end_seconds": 1428,
+      "title_zh_tw": "新歌挑戰成功心得",
+      "summary_zh_tw": "表示《Brave Shine》節奏比想像中難掌握、花了不少時間練習，很開心這次能順利唱完。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 1689,
+      "end_seconds": 1695,
+      "title_zh_tw": "曲間簡短過場",
+      "summary_zh_tw": "簡單致謝後緊接著進入下一首 Aimer 的歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 1995,
+      "end_seconds": 2002,
+      "title_zh_tw": "時間緊湊加快節奏",
+      "summary_zh_tw": "提到今天直播時間有限，因此不拖泥帶水、一首接一首快速推進。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 2288,
+      "end_seconds": 2291,
+      "title_zh_tw": "曲間簡短過場",
+      "summary_zh_tw": "簡單呼氣調整後立即進入下一首曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 2535,
+      "end_seconds": 2553,
+      "title_zh_tw": "曲目感想與夏日歌曲銜接",
+      "summary_zh_tw": "表達對《生きるよすが》的喜愛，順著即將到來的夏天氛圍挑選下一首歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 2812,
+      "end_seconds": 2832,
+      "title_zh_tw": "急促選曲過場",
+      "summary_zh_tw": "唱完後趕緊搜尋下一首經典歌曲，快速進入演唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 3032,
+      "end_seconds": 3123,
+      "title_zh_tw": "懷舊歌手介紹與招呼初見觀眾",
+      "summary_zh_tw": "向大家介紹原唱是渡邊真知子，並對初見觀眾打招呼，一邊搜尋一邊準備下一首大家耳熟能詳的曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 12,
+      "start_seconds": 3390,
+      "end_seconds": 3396,
+      "title_zh_tw": "曲間簡短過場",
+      "summary_zh_tw": "確認大家都有聽過後，隨即接唱下一首抒情曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 13,
+      "start_seconds": 3690,
+      "end_seconds": 3702,
+      "title_zh_tw": "高音預警與音量確認",
+      "summary_zh_tw": "提醒下一首音域非常高且伴奏氣勢較強，先向觀眾確認音量是否合適。",
+      "clips": []
+    },
+    {
+      "chapter_index": 14,
+      "start_seconds": 4042,
+      "end_seconds": 4068,
+      "title_zh_tw": "一小時過半感嘆與繼續連唱",
+      "summary_zh_tw": "驚訝時間過得很快、轉眼已經過了一小時，繼續緊湊地進入下一首歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 15,
+      "start_seconds": 4642,
+      "end_seconds": 4654,
+      "title_zh_tw": "曲間簡短過場",
+      "summary_zh_tw": "唱完《糸》後稍作喘息，準備接唱《魂のルフラン》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 16,
+      "start_seconds": 4940,
+      "end_seconds": 5063,
+      "title_zh_tw": "活動極限玩笑與壓軸點歌",
+      "summary_zh_tw": "接續福音戰士梗笑喊「活動極限要到了」，請聊天室快速點最後一首歌，最後挑中難度頗高的《エルフ》來挑戰。",
+      "clips": []
+    },
+    {
+      "chapter_index": 17,
+      "start_seconds": 5325,
+      "end_seconds": 5440,
+      "title_zh_tw": "喉嚨極限與收播道別",
+      "summary_zh_tw": "自嘲最後副歌大失誤，坦言喉嚨已經開始沙啞、且時間也到了所以今天不唱安可，感謝大家收看並呼籲訂閱後溫暖道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w2-b019",
+  "source_generated_at": "2026-12-14T01:33:33Z"
+}

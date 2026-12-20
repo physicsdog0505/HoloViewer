@@ -1,0 +1,375 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "kT8Z1iSM2Rc",
+  "channel_id": "UCs9_O1tRPMQTHQ-N_L6FU2g",
+  "channel_name": "Takane Lui",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【 歌枠/singing 】おはなししながら歌うよん！！！【鷹嶺ルイ/ホロライブ】",
+  "published_at": "2024-01-23T16:54:18Z",
+  "duration_seconds": 8201,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Takane Lui"
+  ],
+  "stream_summary_zh_tw": "本場為鷹嶺ルイ以直式畫面進行的邊聊邊唱深夜歌回，儘管因剛結束《特魯內克大冒險》直播而喉嚨略顯沙啞，仍帶來十二首橫跨抒情、V 家、流行與個人原創曲的歌單，包含〈三日月〉、〈CITRUS〉、〈ロメオ〉、〈ラブカ？〉、〈KICK BACK〉、〈LOVE LOVE LOVE〉、〈硝子の少年〉、〈Lemon〉以及個人原創曲〈ホロホーク〉；曲間穿插ホロライブ成員稱呼大盤點與 KinKi Kids 趣事，後半段則進行了近一小時的 Superchat 感謝與雜談後道晚安收播。",
+  "track_count": 12,
+  "playable_track_count": 12,
+  "talk_chapter_count": 14,
+  "clip_count": 3,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_276c6f640f",
+      "start_seconds": 281,
+      "end_seconds": 567,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "三日月 - 絢香 / Mikazuki - Ayaka",
+      "title_canonical": "三日月",
+      "original_artist": "絢香",
+      "singers": [
+        "Takane Lui"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_f18e6c19b6",
+      "start_seconds": 1380,
+      "end_seconds": 1638,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "CITRUS - Da-ice",
+      "title_canonical": "CITRUS",
+      "original_artist": "Da-iCE",
+      "singers": [
+        "Takane Lui"
+      ],
+      "version_note": "Take 2（冒頭やり直しあり）",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_041b016685",
+      "start_seconds": 1783,
+      "end_seconds": 1913,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "キャットラビング - 香椎モイミ // Cat Rubbing - Kashii Moimi",
+      "title_canonical": "キャットラビング",
+      "original_artist": "香椎モイミ",
+      "singers": [
+        "Takane Lui"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_4b3ff46ad1",
+      "start_seconds": 2104,
+      "end_seconds": 2320,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ロメオ - HoneyWorks // Romeo - HoneyWorks",
+      "title_canonical": "ロメオ",
+      "original_artist": "HoneyWorks",
+      "singers": [
+        "Takane Lui"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_c37adc40c8",
+      "start_seconds": 2435,
+      "end_seconds": 2634,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ラブカ? - 柊キライ // Love ka? - Hiiragi Kirai",
+      "title_canonical": "ラブカ？",
+      "original_artist": "柊キライ",
+      "singers": [
+        "Takane Lui"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_0029f1c9e8",
+      "start_seconds": 2754,
+      "end_seconds": 2955,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "KICK BACK - 米津玄師 // KICK BACK - Yonezu Kenshi",
+      "title_canonical": "KICK BACK",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Takane Lui"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_1e20ec7d36",
+      "start_seconds": 2998,
+      "end_seconds": 3162,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アイデンティティ - Kanaria // Identity - Kanaria",
+      "title_canonical": "アイデンティティ",
+      "original_artist": "Kanaria",
+      "singers": [
+        "Takane Lui"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_c5a908b0e2",
+      "start_seconds": 3406,
+      "end_seconds": 3635,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "LOVE LOVE LOVE - DREAMS COME TRUE",
+      "title_canonical": "LOVE LOVE LOVE",
+      "original_artist": "DREAMS COME TRUE",
+      "singers": [
+        "Takane Lui"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_ec6aeae323",
+      "start_seconds": 3784,
+      "end_seconds": 4065,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "硝子の少年 - KinKi Kids // Glass no Shonen - KinKi Kids",
+      "title_canonical": "硝子の少年",
+      "original_artist": "KinKi Kids",
+      "singers": [
+        "Takane Lui"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_9fde72cc6b",
+      "start_seconds": 4366,
+      "end_seconds": 4525,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ダーリン - 須田景凪 // Darling - Suda Keina",
+      "title_canonical": "ダーリン",
+      "original_artist": "須田景凪",
+      "singers": [
+        "Takane Lui"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_d081b08393",
+      "start_seconds": 4673,
+      "end_seconds": 4942,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Lemon - 米津玄師 // Lemon - Yonezu Kenshi",
+      "title_canonical": "Lemon",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Takane Lui"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_d3cdd0674c",
+      "start_seconds": 5018,
+      "end_seconds": 5238,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ホロホーク - 鷹嶺ルイ // HoloHawk - Takane Lui",
+      "title_canonical": "ホロホーク",
+      "original_artist": "鷹嶺ルイ",
+      "singers": [
+        "Takane Lui"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "LKPi623i0_s",
+          "title": "61姐名稱的由來 holo成員是如何稱呼呢w 【鷹嶺ルイ/ホロライブ】",
+          "channel_name": "半熟未生  C.H. turecolor",
+          "published_at": null,
+          "duration_seconds": 211,
+          "source_start_seconds": 5018,
+          "attach_type": "track",
+          "track_index": 12,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "Vr4MVKUzkGw",
+          "title": "ホロメンはルイ姉をなんて呼んでる?ころさんからの呼ばれ方w【ホロライブ/鷹嶺ルイ/切り抜き】",
+          "channel_name": "切り抜きルイ姉ch【ホロライブ切り抜き】",
+          "published_at": null,
+          "duration_seconds": 162,
+          "source_start_seconds": 5018,
+          "attach_type": "track",
+          "track_index": 12,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 280,
+      "title_zh_tw": "開場問候與直播設定調整",
+      "summary_zh_tw": "以直式畫面登場並調整人物大小與音量平衡，聊起剛結束《特魯內克大冒險》直播導致喉嚨微啞，並預告隔天與ラプラス・ダークネス的《幻獸帕魯》聯動計畫，隨後選擇適合夜晚氛圍的歌曲開唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 568,
+      "end_seconds": 1379,
+      "title_zh_tw": "《勇者鬥惡龍》話題與「ルイ姉」稱呼盤點",
+      "summary_zh_tw": "與觀眾交流《勇者鬥惡龍 VI》與《特魯內克大冒險》突破三十樓的心得，接著聊到大家對自己的各種稱呼，逐一細數ホロライブ前後輩與同期成員平常怎麼叫自己，最後選定〈CITRUS〉開唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1639,
+      "end_seconds": 1782,
+      "title_zh_tw": "〈CITRUS〉唱後感與觀眾點歌互動",
+      "summary_zh_tw": "回應觀眾點歌與對〈オーバード〉的喜愛，最後選中一直還沒在歌回唱過的〈キャットラビング〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1914,
+      "end_seconds": 2103,
+      "title_zh_tw": "獨唱〈キャットラビング〉感想與尋找伴奏",
+      "summary_zh_tw": "笑稱這首歌沒有ラプラス・ダークネス一起合唱實在太吃力，接著回應點歌並在曲庫中找出〈ロメオ〉準備演唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2321,
+      "end_seconds": 2434,
+      "title_zh_tw": "〈ロメオ〉唱後感與近況選曲",
+      "summary_zh_tw": "回應觀眾點歌，提到最近正在練習〈Bling-Bang-Bang-Born〉且難度極高，隨後決定演唱〈ラブカ？〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2635,
+      "end_seconds": 2753,
+      "title_zh_tw": "宣傳翻唱作品與挑選〈KICK BACK〉",
+      "summary_zh_tw": "順勢宣傳自己上傳的〈ラブカ？〉翻唱影片，本想試唱〈FAKE LAND〉但記不起歌詞，改為演唱〈KICK BACK〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 2956,
+      "end_seconds": 2997,
+      "title_zh_tw": "〈KICK BACK〉唱後感與〈アイデンティティ〉預告",
+      "summary_zh_tw": "笑稱中間稍微咬字吃螺絲，隨後回應觀眾想聽〈アイデンティティ〉的點歌立即開唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 3163,
+      "end_seconds": 3405,
+      "title_zh_tw": "聊《物理魔法使馬修》新曲與聲線話題",
+      "summary_zh_tw": "推薦大家去看自己以貓娘造型演唱的〈アイデンティティ〉影片，大讚最近很紅的動畫片頭曲並表示想學跳舞，聊過聲線話題後應點歌準備演唱〈LOVE LOVE LOVE〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 3636,
+      "end_seconds": 3783,
+      "title_zh_tw": "母親的歌單回憶與挑選〈硝子の少年〉",
+      "summary_zh_tw": "提到小時候媽媽常在車上播放 DREAMS COME TRUE 的歌，接著順著《GTO》話題與堂本剛結婚喜訊，決定演唱由山下達郎作曲的〈硝子の少年〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 4066,
+      "end_seconds": 4365,
+      "title_zh_tw": "KinKi Kids 演唱會趣事與〈ダーリン〉選曲",
+      "summary_zh_tw": "分享非常喜歡 KinKi Kids 在全黑舞台演出時看不見提詞機、只好低頭看地上歌詞卡的搞笑幕後故事，聊太起勁後趕緊接續演唱〈ダーリン〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 4526,
+      "end_seconds": 4672,
+      "title_zh_tw": "尾聲預告與選唱米津玄師〈Lemon〉",
+      "summary_zh_tw": "表示剩下最後兩首左右就要準備休息，在觀眾點歌的〈ピースサイン〉與〈Lemon〉之間選出〈Lemon〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 12,
+      "start_seconds": 4943,
+      "end_seconds": 5017,
+      "title_zh_tw": "準備演唱個人原創曲〈ホロホーク〉",
+      "summary_zh_tw": "感謝原創曲〈ホロホーク〉即將突破三百萬次觀看，不顧喉嚨有些沙啞仍決定全力獻唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 13,
+      "start_seconds": 5239,
+      "end_seconds": 5523,
+      "title_zh_tw": "歌回結尾感言與活動預告",
+      "summary_zh_tw": "笑稱唱到差點沒氣但很開心，感謝新觀眾訂閱支持，並預告隔天晚間八點聯動與錄音行程，正式進入 Superchat 感謝環節。",
+      "clips": []
+    },
+    {
+      "chapter_index": 14,
+      "start_seconds": 5524,
+      "end_seconds": 8200,
+      "title_zh_tw": "Superchat 感謝與深夜雜談",
+      "summary_zh_tw": "先補讀前一場《特魯內克大冒險》突破三十層的 Superchat，聊到ホロライブ帥氣聲線擔當與對自己獨特嗓音的自信，以及常被誤認為「あほい」船長等趣事；隨後接續朗讀本場歌回 Superchat，清唱一小段〈ド屑〉祝觀眾生日快樂，並分享翅膀收放設定與原創曲帶動新粉絲入坑的感動，最後道晚安結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "7KnRYzT32Rc",
+      "title": "Korone's Nickname For Lui Is Way Too Korone-ish... 【ENG Sub Hololive】",
+      "channel_name": "holoyume - ホロ夢",
+      "published_at": null,
+      "duration_seconds": 53,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b002",
+  "source_generated_at": "2026-12-14T05:00:00Z"
+}

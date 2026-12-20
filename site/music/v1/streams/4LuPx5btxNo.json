@@ -1,0 +1,338 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "4LuPx5btxNo",
+  "channel_id": "UCQ0UDLQCjY0rmuxCDE38FGg",
+  "channel_name": "Natsuiro Matsuri",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】いろんな曲をたくさん歌うの会！/singing KARAOKE【ホロライブ/夏色まつり】",
+  "published_at": "2021-09-07T15:43:34Z",
+  "duration_seconds": 5352,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Natsuiro Matsuri"
+  ],
+  "stream_summary_zh_tw": "夏色祭的自由點歌卡拉 OK 直播，涵蓋〈アイコトバⅢ〉、〈おじゃま虫〉、〈アイのシナリオ〉、〈YATTA!〉、〈ドライフラワー〉、〈カタオモイ〉、〈シル・ヴ・プレジデント〉、〈貴方解剖純愛歌 〜死ね〜〉與〈デリヘル呼んだら君が来た〉等多元曲風，最後並演唱原創曲〈ハイハイハイテンション!〉劃下句點。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 2,
+  "clip_count": 10,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_305347417c",
+      "start_seconds": 325,
+      "end_seconds": 555,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "アイコトバⅢ",
+      "title_canonical": "アイコトバⅢ",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_1759cb807d",
+      "start_seconds": 873,
+      "end_seconds": 1096,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "おじゃま虫",
+      "title_canonical": "おじゃま虫",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_a2e42bf831",
+      "start_seconds": 1331,
+      "end_seconds": 1602,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "アイのシナリオ",
+      "title_canonical": "アイのシナリオ",
+      "original_artist": "CHiCO with HoneyWorks",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_0fa5b81334",
+      "start_seconds": 1891,
+      "end_seconds": 2130,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "YATTA!",
+      "title_canonical": "YATTA!",
+      "original_artist": "はっぱ隊",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_25c6c49a8c",
+      "start_seconds": 2181,
+      "end_seconds": 2439,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ドライフラワー",
+      "title_canonical": "ドライフラワー",
+      "original_artist": "優里",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_8a5e43cc63",
+      "start_seconds": 2722,
+      "end_seconds": 2937,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "カタオモイ",
+      "title_canonical": "カタオモイ",
+      "original_artist": "Aimer",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_de031500d0",
+      "start_seconds": 3062,
+      "end_seconds": 3252,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "シル・ヴ・プレジデント",
+      "title_canonical": "シル・ヴ・プレジデント",
+      "original_artist": "P丸様。",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_3d94e9ad7a",
+      "start_seconds": 3373,
+      "end_seconds": 3462,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "貴方解剖純愛歌 〜死ね〜",
+      "title_canonical": "貴方解剖純愛歌 〜死ね〜",
+      "original_artist": "あいみょん",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": "1st verse / short",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_8629306931",
+      "start_seconds": 3512,
+      "end_seconds": 3618,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "デリヘル呼んだら君が来た",
+      "title_canonical": "デリヘル呼んだら君が来た",
+      "original_artist": "ナナホシ管弦楽団",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_b35b187a1c",
+      "start_seconds": 3991,
+      "end_seconds": 4242,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ハイハイハイテンション!",
+      "title_canonical": "ハイハイハイテンション!",
+      "original_artist": "夏色まつり",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "B5aSH58lod8",
+          "title": "プレジデント夏色の変革【夏色まつり】",
+          "channel_name": "がるたんch",
+          "published_at": null,
+          "duration_seconds": 53,
+          "source_start_seconds": 3991,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "PQmsmABRzbE",
+          "title": "【夏色まつり】まつりちゃんの“愛\"【ホロライブ切り抜き】",
+          "channel_name": "がるたんch",
+          "published_at": null,
+          "duration_seconds": 65,
+          "source_start_seconds": 3991,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "UuhfPfForw0",
+          "title": "くるみぽんちおを歌う許可が欲しい夏色まつり【ホロライブ切り抜き】",
+          "channel_name": "ホロライブはいいぞ",
+          "published_at": null,
+          "duration_seconds": 223,
+          "source_start_seconds": 3991,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "WNYJsSXxdF4",
+          "title": "くるみ☆ぽんちおを歌いたかったが運営NGを出されていた夏色まつり【ホロライブ切り抜き/夏色まつり】",
+          "channel_name": "ホロライブ切り抜きCH・ゆにーん",
+          "published_at": null,
+          "duration_seconds": 154,
+          "source_start_seconds": 3991,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "eVE9J53ULbA",
+          "title": "【Vtuber精華xHololive中文】你各位祭絲還敢花心啊 夏哥可是看得一清二楚哦!【夏色まつり】",
+          "channel_name": "DD的燒肉屋台",
+          "published_at": null,
+          "duration_seconds": 77,
+          "source_start_seconds": 3991,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "fo0x9rziY8M",
+          "title": "未來人直接穿越回來丟SC【hololive/夏色まつり】",
+          "channel_name": "貼貼",
+          "published_at": null,
+          "duration_seconds": 53,
+          "source_start_seconds": 3991,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "lqCcTVWRqXs",
+          "title": "【9/7】ホロライブの昨日の見所まとめてみました【桃鈴ねね・天音かなた・大空スバル・さくらみこ・兎田ぺこら・ときのそら・夏色まつり・赤井はあと・戌神ころね・猫又おかゆ/ホロライブ切り抜き】",
+          "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+          "published_at": null,
+          "duration_seconds": 828,
+          "source_start_seconds": 3991,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 325,
+      "title_zh_tw": "開場與歌回打招呼",
+      "summary_zh_tw": "夏色祭與觀眾問候，說明今天會隨興演唱各式各樣的歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 4242,
+      "end_seconds": 5351,
+      "title_zh_tw": "唱後雜談與 Superchat 感謝",
+      "summary_zh_tw": "演唱完原創曲〈ハイハイハイテンション!〉後，與觀眾聊天並感謝大家的 Superchat 支持。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "JZ4W7vpE0FA",
+      "title": "🏮[烤肉影片]想唱的都被拒絕的祭",
+      "channel_name": "桃源三橘義",
+      "published_at": null,
+      "duration_seconds": 177,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "_zXOeQ5CUxc",
+      "title": "【ホロライブ】ホロメンと運営さんの戦い!運営から出たNG・警告7選",
+      "channel_name": "ホロライブまとめ屋さん",
+      "published_at": null,
+      "duration_seconds": 750,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "er5n1pmGjzY",
+      "title": "運営からのNGを強行突破したホロメン2選【ホロライブ/ホロライブ切り抜き】 #vtuber #hololive #ホロライブ切り抜き",
+      "channel_name": "ホロライブの部屋【切り抜きch】",
+      "published_at": null,
+      "duration_seconds": 55,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b070",
+  "source_generated_at": "2026-12-14T09:30:00Z"
+}

@@ -1,0 +1,310 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "Wa8ZX0i_LPw",
+  "channel_id": "UC5CwaMl1eIgY8h02uZw7u8A",
+  "channel_name": "Hoshimachi Suisei",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【新曲+α告知アリ‼】新デフォ衣装＆お部屋お披露目‼ ミニライブも🎶【星街すいせい / #ほしまちすたじお】",
+  "published_at": "2026-08-30T11:18:10Z",
+  "duration_seconds": 4365,
+  "category": "music_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Hoshimachi Suisei",
+    "メイラン",
+    "飯塚唯"
+  ],
+  "stream_summary_zh_tw": "星街すいせい在直播中公開 Studio STELLAR 活動據點的新家（以天文台為靈感的三層樓空間）與大人感新版預設衣裝，並邀請占卜師メイラン與辣妹靈媒師飯塚唯透過 VTR 進行風水與運勢鑑定。隨後她前往地下室秘密錄音室舉辦 3D 迷你演唱會，演唱《怪獣》與《プロポーズ》兩首翻唱，並首度唱跳公開於洛杉磯創作營誕生的新歌《GUM&DROP》。後半段一口氣帶來與月ノ美兎的雙人對邦演唱會「星満」、睡衣派對 Vol.1 精華與 Vol.2 巡迴、巡演周邊訂購 App 以及開設官方 Instagram 等多項重磅告知。",
+  "track_count": 3,
+  "playable_track_count": 3,
+  "talk_chapter_count": 9,
+  "clip_count": 12,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_0574f24634",
+      "start_seconds": 2474,
+      "end_seconds": 2733,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "怪獣 / サカナクション",
+      "title_canonical": "怪獣",
+      "original_artist": "サカナクション",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_ba20674318",
+      "start_seconds": 2810,
+      "end_seconds": 2993,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "プロポーズ / なとり",
+      "title_canonical": "プロポーズ",
+      "original_artist": "なとり",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_b4130a5876",
+      "start_seconds": 3045,
+      "end_seconds": 3233,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "GUM&DROP / 星街すいせい",
+      "title_canonical": "GUM&DROP",
+      "original_artist": "星街すいせい",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": "新曲初披露",
+      "clips": [
+        {
+          "clip_video_id": "0pVULIBGMlw",
+          "title": "【驚愕】星街すいせいの新衣装についてまさかの新事実??【ホロライブ hololive】 すいちゃん",
+          "channel_name": "ホロライブジュース2",
+          "published_at": null,
+          "duration_seconds": 53,
+          "source_start_seconds": 3045,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "A87JkzZ_Yf8",
+          "title": "Suisei's New Outfit For Studio Stellar (Hoshimachi Suisei / Hololive) [Eng Subs]",
+          "channel_name": "Yura",
+          "published_at": null,
+          "duration_seconds": 330,
+          "source_start_seconds": 3045,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "CmIHoMHPpWw",
+          "title": "Suisei Relieved No Ghosts On Her (Hoshimachi Suisei / Hololive) [Eng Subs]",
+          "channel_name": "Yura",
+          "published_at": null,
+          "duration_seconds": 296,
+          "source_start_seconds": 3045,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "FAucM204y_I",
+          "title": "霊媒師の唯先生からお引っ越しした先の家と自身についてガチのアドバイスを受けるすいちゃん【星街すいせい 飯塚唯 ギャル霊媒師 ホロライブ 切り抜き Vtuber】",
+          "channel_name": "ホロライブ切り抜き戦士",
+          "published_at": null,
+          "duration_seconds": 650,
+          "source_start_seconds": 3045,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "KHde7nGAOfU",
+          "title": "Suisei Brand New 3D House Tour!【Hoshimachi Suisei】",
+          "channel_name": "Yucup Ch",
+          "published_at": null,
+          "duration_seconds": 499,
+          "source_start_seconds": 3045,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "MjXXLPOQe4Q",
+          "title": "彗醬請來兩位老師為自己占卜未來運勢、占卜結果讓靈媒師起雞皮疙瘩 ! 向彗醬興奮的說明這不是隨便都會出現的結果 !【星街すいせい/星街彗星】",
+          "channel_name": "星火(セイカ) Clip",
+          "published_at": null,
+          "duration_seconds": 688,
+          "source_start_seconds": 3045,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "_7uN1B1ZuIU",
+          "title": "Studio Stellar 新常服 ! 不對稱的格子外套設計、透明的高跟鞋跟 ! 各種設計都超可愛 ! 【星街すいせい/星街彗星】",
+          "channel_name": "星火(セイカ) Clip",
+          "published_at": null,
+          "duration_seconds": 335,
+          "source_start_seconds": 3045,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "au43nH0Qpqo",
+          "title": "新デフォ衣装でヘンな動きをするすいちゃん【星街すいせい/ホロライブ切り抜き】#shorts #vtuber #ホロライブ切り抜き",
+          "channel_name": "ホロライブ推し【切り抜き】",
+          "published_at": null,
+          "duration_seconds": 25,
+          "source_start_seconds": 3045,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "sfEmreqeUkk",
+          "title": "8/30 草コメント数ランキング第2位 #星街すいせい 1時間1分ごろ",
+          "channel_name": "ホロライブの草コメ",
+          "published_at": null,
+          "duration_seconds": 60,
+          "source_start_seconds": 3045,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "x88JeOHmVa0",
+          "title": "Suisei's Career Luck For The Next 8 Years (Hoshimachi Suisei / Hololive) [Eng Subs]",
+          "channel_name": "Yura",
+          "published_at": null,
+          "duration_seconds": 340,
+          "source_start_seconds": 3045,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "zetEySfHcYQ",
+          "title": "2030年將迎來大轉折?彗醬請兩位老師占卜,結果讓靈媒師當場起雞皮疙瘩  【星街すいせい星街彗星】【HOLOLIVE 精華】",
+          "channel_name": "小林幸運屋（小林ラッキー屋）",
+          "published_at": null,
+          "duration_seconds": 747,
+          "source_start_seconds": 3045,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 363,
+      "end_seconds": 940,
+      "title_zh_tw": "新家開箱導覽（3 樓至 1 樓）",
+      "summary_zh_tw": "更換全新開場動畫後正式登場，帶領觀眾參觀以天文台為概念訂製的三層樓新居，介紹 3 樓望遠鏡與直播區、2 樓書櫃與水晶吊燈，以及 1 樓大廳與通往地下室的秘密入口。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 941,
+      "end_seconds": 1720,
+      "title_zh_tw": "靈性風水與運勢鑑定（メイラン、飯塚唯）",
+      "summary_zh_tw": "先後播放占卜師メイラン的紫微／西洋占星 VTR 與靈媒師飯塚唯的靈視 VTR，解析新居風水、未來事業運與喉嚨保養提醒，並確認屋內沒有靈體附著。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1721,
+      "end_seconds": 2330,
+      "title_zh_tw": "Studio STELLAR 新預設衣裝公開",
+      "summary_zh_tw": "從足部透明高跟鞋、金平糖飾品、格紋不對稱裙裝一路揭曉至側馬尾與王冠貝雷帽，說明此套由さきやひろ設計、較為成熟的新衣裝將作為 Studio STELLAR 活動的預設造型。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2331,
+      "end_seconds": 2473,
+      "title_zh_tw": "前往地下室秘密錄音室準備開唱",
+      "summary_zh_tw": "走下階梯揭曉地下室的專屬音樂錄音室，介紹懸吊燈泡與音響設備，喝水潤喉後準備展開迷你演唱會。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2734,
+      "end_seconds": 2809,
+      "title_zh_tw": "《怪獣》感想與下一首曲目介紹",
+      "summary_zh_tw": "分享自己非常喜歡《地。-關於地球的運動-》動畫並反覆聆聽主題曲《怪獣》，隨後以先前拍攝過短影片的手勢動作暗示並介紹下一首翻唱曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2994,
+      "end_seconds": 3044,
+      "title_zh_tw": "喝水休息與新曲登場預告",
+      "summary_zh_tw": "感謝なとり的歌曲後喝水稍作休息，現場確認舞蹈動作並介紹將於四月海外行程創作的新曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 3234,
+      "end_seconds": 3485,
+      "title_zh_tw": "《GUM&DROP》發行資訊與 LA 創作營幕後花絮",
+      "summary_zh_tw": "宣布新曲於當晚 24 點數位上架、隔日 20 點公開 MV 並將於 K-Arena 演出，同時播放 4 月赴洛杉磯參加共同創作營（Co-write Camp）的紀錄 VTR。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 3486,
+      "end_seconds": 4058,
+      "title_zh_tw": "對邦演唱會「星満」與多項活動連環告知",
+      "summary_zh_tw": "公開月ノ美兎祝賀 VTR 並宣布 12 月 20 日於 K-Arena 舉辦雙人對邦「星満」；接著依序告知睡衣派對 Vol.1 精華影像與周邊通販、Vol.2 地方巡迴日程、THE FIRST TAKE 公開、Cross Border Runway 以及巡演周邊訂購 App 等情報。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 4059,
+      "end_seconds": 4185,
+      "title_zh_tw": "官方 Instagram 開設告知與直播收尾",
+      "summary_zh_tw": "宣布正式開設星街すいせい官方 Instagram 帳號分享日常，感謝觀眾陪伴後因魔法氣泡俄羅斯方塊大賽即將開始而向大家道別。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "ATev5aIkkSs",
+      "title": "【8月30日】ホロライブ草コメントランキング TOP10 Hololive funny moments ※ネタバレあり",
+      "channel_name": "ホロライブの草コメ",
+      "published_at": null,
+      "duration_seconds": 612,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w1-b006",
+  "source_generated_at": "2026-12-13T17:05:00Z"
+}

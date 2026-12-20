@@ -1,0 +1,190 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "LcmDHkPacjI",
+  "channel_id": "UC-hM6YJuNYVAmUWxeIr9FeA",
+  "channel_name": "Sakura Miko",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【 歌枠/ Sing 】アニソン多め🎵みこちがんばる歌枠 Sing a Song 🐈【ホロライブ/さくらみこ】",
+  "published_at": "2021-07-13T12:54:41Z",
+  "duration_seconds": 9696,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "partial_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Sakura Miko"
+  ],
+  "stream_summary_zh_tw": "櫻巫女以動畫歌曲為主軸的歌回，於前 1 小時演唱 9 首經典動畫與流行歌曲，後半段則進行長達 1 個半小時以上的 Super Chat 唸讀與雜談。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_c4696d2e53",
+      "start_seconds": 330,
+      "end_seconds": 610,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "secret base 〜君がくれたもの〜",
+      "title_canonical": "secret base 〜君がくれたもの〜",
+      "original_artist": "ZONE",
+      "singers": [
+        "Sakura Miko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_3988f2361b",
+      "start_seconds": 676,
+      "end_seconds": 930,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "God knows...",
+      "title_canonical": "God knows...",
+      "original_artist": "涼宮ハルヒ (C.V. 平野綾)",
+      "singers": [
+        "Sakura Miko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_cfafc2ad9d",
+      "start_seconds": 1095,
+      "end_seconds": 1404,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "魂のルフラン",
+      "title_canonical": "魂のルフラン",
+      "original_artist": "高橋洋子",
+      "singers": [
+        "Sakura Miko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_f2054e1296",
+      "start_seconds": 1549,
+      "end_seconds": 1803,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "スキ? キライ!? スキ!!!",
+      "title_canonical": "スキ? キライ!? スキ!!!",
+      "original_artist": "ルイズ (C.V. 釘宮理恵)",
+      "singers": [
+        "Sakura Miko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_07513ce75b",
+      "start_seconds": 1887,
+      "end_seconds": 2131,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "花ハ踊レヤいろはにほ",
+      "title_canonical": "花ハ踊レヤいろはにほ",
+      "original_artist": "チーム“ハナヤマタ”",
+      "singers": [
+        "Sakura Miko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_53ab4eecda",
+      "start_seconds": 2279,
+      "end_seconds": 2566,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "奈落の花",
+      "title_canonical": "奈落の花",
+      "original_artist": "島みやえい子",
+      "singers": [
+        "Sakura Miko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_95328c6986",
+      "start_seconds": 2721,
+      "end_seconds": 2903,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "やさしさに包まれたなら",
+      "title_canonical": "やさしさに包まれたなら",
+      "original_artist": "荒井由実",
+      "singers": [
+        "Sakura Miko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_63aaa9b26c",
+      "start_seconds": 2916,
+      "end_seconds": 3214,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ワンダーステラ",
+      "title_canonical": "ワンダーステラ",
+      "original_artist": "fhána",
+      "singers": [
+        "Sakura Miko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_f87f6ebb85",
+      "start_seconds": 3329,
+      "end_seconds": 3600,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "[Unidentified Song]",
+      "title_canonical": "[Unidentified Song]",
+      "original_artist": "Unknown",
+      "singers": [
+        "Sakura Miko"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 325,
+      "title_zh_tw": "開場問候與歌回暖身",
+      "summary_zh_tw": "向觀眾打招呼並調整聲音狀態準備開唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3600,
+      "end_seconds": 9695,
+      "title_zh_tw": "Super Chat 感謝與長時間雜談",
+      "summary_zh_tw": "結束歌唱環節後與觀眾輕鬆聊天並逐一感謝 Super Chat。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b076",
+  "source_generated_at": "2026-12-14T09:50:00Z"
+}

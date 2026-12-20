@@ -1,0 +1,419 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "1KuIeyfst5E",
+  "channel_id": "UCJFZiqLMntJufDCHc6bQixg",
+  "channel_name": "hololive ホロライブ - VTuber Group",
+  "group": "Official",
+  "member_status": "official_group",
+  "title": "【重大発表あり】fesだ！EXPOだ！練習だ！3Dカラオケだ！！【 #hololivefesEXPO25 】",
+  "published_at": "2025-02-26T12:02:56Z",
+  "duration_seconds": 3491,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Natsuiro Matsuri",
+    "Hakos Baelz",
+    "Koseki Bijou",
+    "Juufuutei Raden"
+  ],
+  "stream_summary_zh_tw": "本場為迎接「hololive SUPER EXPO 2025」與「hololive 6th fes.」而舉辦的官方 3D 卡拉 OK 特別節目，由夏色まつり、Hakos Baelz、Koseki Bijou 與儒烏風亭らでん四位成員共同出演。節目以「聽到前奏、會唱的人就接力上台」的隨機接唱形式進行，共演唱九首動畫歌與偶像曲目，並在壓軸首度公開全新全體曲《Color Rise Harmony》及宣布當晚數位上架消息。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 10,
+  "clip_count": 12,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_72182a737b",
+      "start_seconds": 383,
+      "end_seconds": 618,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "(MATSURI) わたしの一番可愛いところ - Fruits Zipper",
+      "title_canonical": "わたしの一番かわいいところ",
+      "original_artist": "FRUITS ZIPPER",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_df6422225b",
+      "start_seconds": 701,
+      "end_seconds": 936,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "(BIBOO) Unravel - Toru Kitajima",
+      "title_canonical": "unravel",
+      "original_artist": "TK from 凛として時雨",
+      "singers": [
+        "Koseki Bijou"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_8c199ca2c2",
+      "start_seconds": 1011,
+      "end_seconds": 1245,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "(BAE) シルエット (Silhouette) - KANA-BOON",
+      "title_canonical": "シルエット",
+      "original_artist": "KANA-BOON",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_a13fe796a6",
+      "start_seconds": 1338,
+      "end_seconds": 1587,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "(RADEN) もってけ！セーラーふく(Motteke! Sailor Fuku) - i☆Ris",
+      "title_canonical": "もってけ!セーラーふく",
+      "original_artist": "らき☆すた",
+      "singers": [
+        "Juufuutei Raden"
+      ],
+      "version_note": "後半全員合唱",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_a3bffa7d2a",
+      "start_seconds": 1691,
+      "end_seconds": 1961,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "(BIBOO) コネクト (Connect) - ClariS",
+      "title_canonical": "コネクト",
+      "original_artist": "ClariS",
+      "singers": [
+        "Koseki Bijou"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_b0062b0143",
+      "start_seconds": 2053,
+      "end_seconds": 2255,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "(MATSURI) 小悪魔だってかまわない！ - HoneyWorks)",
+      "title_canonical": "小悪魔だってかまわない！",
+      "original_artist": "めいちゃん",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_c689159005",
+      "start_seconds": 2316,
+      "end_seconds": 2534,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "(RADEN) + MATSURI* ロキ (Roki) - mikitoP",
+      "title_canonical": "ロキ",
+      "original_artist": "みきとP",
+      "singers": [
+        "Juufuutei Raden",
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_8940284b13",
+      "start_seconds": 2597,
+      "end_seconds": 2815,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "(BAE) STRIKE BACK - BACK-ON",
+      "title_canonical": "STRIKE BACK",
+      "original_artist": "BACK-ON",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_ae4190597d",
+      "start_seconds": 2881,
+      "end_seconds": 2975,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "*(TOGETHER!) Color Rise Harmony - hololive IDOL PROJECT",
+      "title_canonical": "Color Rise Harmony",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Natsuiro Matsuri",
+        "Hakos Baelz",
+        "Koseki Bijou",
+        "Juufuutei Raden"
+      ],
+      "version_note": "新全體曲初公開",
+      "clips": [
+        {
+          "clip_video_id": "D6SS2cGEdcE",
+          "title": "Koseki Bijou, Matsuri And Raden Run In 3D Was So Adorable [Hololive]",
+          "channel_name": "VClips Ch",
+          "published_at": null,
+          "duration_seconds": 81,
+          "source_start_seconds": 2881,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "YZJmexz1b38",
+          "title": "[ENG SUB/Hololive] Biboo was too excited in an official Hololive stream and hurts her knee",
+          "channel_name": "The Arrow 🎥 草 Clipper",
+          "published_at": null,
+          "duration_seconds": 91,
+          "source_start_seconds": 2881,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "dqXjT3_gUx8",
+          "title": "Biboo Falls Down And Dies 【Hololive】",
+          "channel_name": "HoloSimper Ch.",
+          "published_at": null,
+          "duration_seconds": 168,
+          "source_start_seconds": 2881,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "qM53djFNBNU",
+          "title": "Bae and Biboo is an Absolute MENACE to Matsuri and Raden! (Hololive)",
+          "channel_name": "Whatopia",
+          "published_at": null,
+          "duration_seconds": 106,
+          "source_start_seconds": 2881,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 383,
+      "title_zh_tw": "開場乾杯、全員自我介紹與隨機卡拉 OK 規則說明",
+      "summary_zh_tw": "四位成員在「六次會」3D 卡拉 OK 空間集合乾杯，依序自我介紹後說明本次為迎接 3 月 8、9 日大型活動的練習賽：前奏響起時由會唱的人接力上台，並分享剛學會的日文雙關語趣事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 618,
+      "end_seconds": 701,
+      "title_zh_tw": "《わたしの一番かわいいところ》感想與前輩資歷話題",
+      "summary_zh_tw": "大家大讚夏色祭唱跳可愛、充滿偶像感，並感嘆前輩即將邁入第七年；接著準備迎接第二首歌曲的前奏。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 936,
+      "end_seconds": 1011,
+      "title_zh_tw": "《unravel》演出感想與海外人氣討論",
+      "summary_zh_tw": "稱讚 Koseki Bijou 極具爆發力的歌聲，聊到這首動畫歌在海外相當受歡迎，並提醒大家握好麥克風準備下一首考驗反應速度的曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1245,
+      "end_seconds": 1338,
+      "title_zh_tw": "「火影跑」體力消耗與冷氣調溫",
+      "summary_zh_tw": "Hakos Baelz 邊唱邊跑展現驚人肺活量，儒烏風亭らでん則笑說原來這是忍者跑姿勢；大家直呼雖然沒唱也覺得好熱，調降冷氣溫度後準備第四首。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1587,
+      "end_seconds": 1691,
+      "title_zh_tw": "全員合唱感想與「老人會」懷舊吐槽",
+      "summary_zh_tw": "唱完《もってけ!セーラーふく》後氣喘吁吁，大家開玩笑說宛如開啟「老人會」懷舊模式，稍作喘息後進入第五首。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 1961,
+      "end_seconds": 2053,
+      "title_zh_tw": "中二病姊妹結成與工作人員催促",
+      "summary_zh_tw": "Koseki Bijou 演唱《コネクト》並跳起機器人舞，兩人笑稱海外粉絲很喜歡這類中二風格而組起「中二姊妹」，隨後因時間有限趕緊進入第六首。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 2255,
+      "end_seconds": 2316,
+      "title_zh_tw": "可愛能量補給與單腳站立挑戰",
+      "summary_zh_tw": "大家大讚夏色祭的演出可愛滿點，Koseki Bijou 更在旁挑戰單腳站立，接著迅速迎接第七首雙人合作曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 2534,
+      "end_seconds": 2597,
+      "title_zh_tw": "《ロキ》熱血合唱與「感冒歌詞」共鳴",
+      "summary_zh_tw": "儒烏風亭らでん與夏色祭熱血合唱《ロキ》，笑稱歌詞裡「從昨天開始感冒沒聲音」特別有共鳴，隨後繼續第八首。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 2815,
+      "end_seconds": 2881,
+      "title_zh_tw": "強勁演唱致意與壓軸新全體曲預告",
+      "summary_zh_tw": "大讚 Hakos Baelz 帶來極具力量的演出，接著預告將迎來本場最後一首從未公開過的新曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 2975,
+      "end_seconds": 3490,
+      "title_zh_tw": "新全體曲《Color Rise Harmony》發表、重大告知與謝幕",
+      "summary_zh_tw": "全員首度公開合唱 hololive 新全體曲《Color Rise Harmony》，四位成員輪流分享對曲風與音域的感想，並介紹由七星管弦樂團創作的樂曲與封面插畫；接著宣布樂曲將於當晚日本時間 24:00 數位上架，並提醒 EXPO 周邊現場取貨預購將於 2 月 27 日截止，最後在約定「七次會」續攤的歡笑聲中於片尾曲與名單中圓滿謝幕。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "284uYMVtsLs",
+      "title": "3D配信で最高に面白いことをするホロメンまとめ【ホロライブ/切り抜き/VTuber】",
+      "channel_name": "ホロライブ切り抜き・憩いのひととき",
+      "published_at": null,
+      "duration_seconds": 945,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "BIvc12NXZQo",
+      "title": "HoloJP Can't Resist Biboo's Brainrot and Cuteness",
+      "channel_name": "Itchytaka",
+      "published_at": null,
+      "duration_seconds": 722,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Gy125aA-_AE",
+      "title": "Bae and Biboo are copying Lucky Star's OP dance",
+      "channel_name": "Just Egg-san",
+      "published_at": null,
+      "duration_seconds": 61,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "RSaj5dF_r9s",
+      "title": "Biboo does Naruto Run and falls down on the official stream 【Hololive】",
+      "channel_name": "Random Tako",
+      "published_at": null,
+      "duration_seconds": 46,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Vu2Su9wE3Cg",
+      "title": "아니글쎄공식채널에비부가나왔다고",
+      "channel_name": "약돌 Yakdol",
+      "published_at": null,
+      "duration_seconds": 308,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "YliEzsQ6iCw",
+      "title": "돌같은 샤우팅",
+      "channel_name": "Blue Guppy Ch. 青グッピー",
+      "published_at": null,
+      "duration_seconds": 105,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "n-a1f30FXVs",
+      "title": "可愛3D Biboo在節目上火影忍者跑結果不小心跌倒?! 又學到新日文?各種可愛瞬間心臟暴擊啊!【Koseki Bijou】【Hololive 中文】",
+      "channel_name": "小恐龍烤肉屋【Vtuber中文精華】",
+      "published_at": null,
+      "duration_seconds": 154,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "peYF3MZ21Uk",
+      "title": "Biboo Runs Like Naruto and Falls Down While Bae Sings The Best Opening [Hololive EN/JP 3D]",
+      "channel_name": "Mithra | · Д ·) ノ",
+      "published_at": null,
+      "duration_seconds": 25,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w2-b028",
+  "source_generated_at": "2026-12-14T03:52:24Z"
+}

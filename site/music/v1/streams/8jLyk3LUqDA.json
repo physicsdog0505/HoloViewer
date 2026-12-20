@@ -1,0 +1,209 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "8jLyk3LUqDA",
+  "channel_id": "UC9LSiN9hXI55svYEBrrK-tw",
+  "channel_name": "Isaki Riona",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【縦型雑談歌枠】お昼ですなああああ💛💦【ホロライブ DEV_IS 響咲リオナ】",
+  "published_at": "2025-07-12T04:40:45Z",
+  "duration_seconds": 5388,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Isaki Riona"
+  ],
+  "stream_summary_zh_tw": "本場為響咲リオナ於午間開播的直式雜談歌回，因睡過頭略為遲到並以微啞的剛睡醒嗓音開唱，全場共演唱六首涵蓋青春搖滾、夏季經典、偶像應援與國民動畫的歌曲。曲間穿插豐富的日常雜談與猜謎互動，包含消水腫綠茶、涼鞋磨腳困擾、衣櫃爆滿斷捨離、與團員的無厘頭即興劇，以及對迪士尼音樂劇曲目的熱愛。",
+  "track_count": 6,
+  "playable_track_count": 6,
+  "talk_chapter_count": 7,
+  "clip_count": 2,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_9d0e922aa8",
+      "start_seconds": 1110,
+      "end_seconds": 1265,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "RADWIMPS - 君と羊と青",
+      "title_canonical": "君と羊と青",
+      "original_artist": "RADWIMPS",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_61943005f8",
+      "start_seconds": 1347,
+      "end_seconds": 1690,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ZONE - secret base～君がくれたもの～",
+      "title_canonical": "secret base～君がくれたもの～",
+      "original_artist": "ZONE",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_5f5e3595c0",
+      "start_seconds": 2554,
+      "end_seconds": 2812,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "SILENT SIREN - チェリボム",
+      "title_canonical": "チェリボム",
+      "original_artist": "SILENT SIREN",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_549469a389",
+      "start_seconds": 3594,
+      "end_seconds": 3833,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "HoneyWorks - 東京サマーセッション feat. CHiCO",
+      "title_canonical": "東京サマーセッション",
+      "original_artist": "HoneyWorks feat. CHiCO",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_6b33e7978c",
+      "start_seconds": 4020,
+      "end_seconds": 4222,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "超ときめき宣伝部 - 超最強",
+      "title_canonical": "超最強",
+      "original_artist": "超ときめき♡宣伝部",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_5220fb5704",
+      "start_seconds": 4540,
+      "end_seconds": 4720,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ドリーミング - アンパンマンのマーチ",
+      "title_canonical": "アンパンマンのマーチ",
+      "original_artist": "ドリーミング",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 1109,
+      "title_zh_tw": "開場問候、近況分享與午餐閒聊",
+      "summary_zh_tw": "開場因睡過頭遲到並忘了穿外套，順勢展示平常少見的手環與預告晚間短片。接著聊到生日周邊手環與簽名作業、作息調整、訂閱數目標，以及昨晚吃的札幌一番鹽味拉麵。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1265,
+      "end_seconds": 1346,
+      "title_zh_tw": "曲後感想與下一首準備",
+      "summary_zh_tw": "分享剛才演唱曲目的歌詞感想，笑稱剛睡醒聲音有點沙啞，並準備下一首夏季經典歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1690,
+      "end_seconds": 2553,
+      "title_zh_tw": "猜謎互動、生活煩惱與衣櫃整理話題",
+      "summary_zh_tw": "先後與觀眾玩「正在喝什麼茶」與「腳部煩惱」猜謎，揭曉近期迷上消水腫的綠茶及涼鞋磨腳困擾。接著聊到襪子莫名失蹤、房間整理與爆滿衣櫃的斷捨離計畫，並討論將衣物送給團員或捐贈。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2812,
+      "end_seconds": 3593,
+      "title_zh_tw": "現場應援練習、角色扮演與即興劇趣事",
+      "summary_zh_tw": "與觀眾練習演唱會風格的呼喊應援，從衣服尺寸聊到性格屬性並即興演出傲嬌與帥氣台詞，最後分享平時與虎金妃笑虎突然展開各種無厘頭即興短劇的趣事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 3833,
+      "end_seconds": 4019,
+      "title_zh_tw": "中場互動與左腳發麻小插曲",
+      "summary_zh_tw": "延續上一首的帥氣男聲線與觀眾互動，途中左腳突然發麻只好輕拍緩解，並笑稱自己已經二十二歲，隨即準備演唱可愛風格曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 4222,
+      "end_seconds": 4539,
+      "title_zh_tw": "曲後閒聊與安可最終曲選曲",
+      "summary_zh_tw": "聊到剛才演唱曲目在短影音平台的熱度與手機殼小卡話題，接著提到近期想學的晨間劇主題曲，並確認版權許可後決定以麵包超人主題曲作為本場壓軸。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 4720,
+      "end_seconds": 5387,
+      "title_zh_tw": "壓軸曲感想、迪士尼音樂劇話題與謝幕",
+      "summary_zh_tw": "笑稱唱完後很有大姐姐的感覺，並分享自己其實最擅長因版權限制無法在直播演唱的迪士尼音樂劇曲目，期許未來能創作原創音樂劇風格歌曲。最後預告近期行程、唸出超級留言致謝，並以招牌正念放鬆橋段結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "GYuxFrnBXiA",
+      "title": "【2025年7月】アイドルライン越えした下ネタ・センシティブシーン総集編www【ホロライブ切り抜き/マリン/ねねち/ラプラス/おかゆ/みこち/ラミィ/莉々華/総集編】",
+      "channel_name": "ホロライブ切り抜きまとめ💫",
+      "published_at": null,
+      "duration_seconds": 4112,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "SLwFVYnEX_M",
+      "title": "【2025年7月】月刊ホロライブ腹筋崩壊シーンまとめ前半戦www【ホロライブ切り抜き/かなたん/ころね/みこち/すいせい/マリン/ラミィ/ぺこら/総集編】",
+      "channel_name": "ホロライブ切り抜きまとめ💫",
+      "published_at": null,
+      "duration_seconds": 5170,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w2-b017",
+  "source_generated_at": "2026-12-14T01:26:07Z"
+}

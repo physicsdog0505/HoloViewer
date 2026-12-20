@@ -1,0 +1,329 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "6TQEyFUOX1Y",
+  "channel_id": "UCWQtYtq9EOB4-I5P-3fh8lA",
+  "channel_name": "Otonose Kanade",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【 縦型歌枠 】ゲリラをやりたがっている【音乃瀬奏】#hololiveDEV_IS #ReGLOSS",
+  "published_at": "2025-08-05T00:18:06Z",
+  "duration_seconds": 4033,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Otonose Kanade"
+  ],
+  "stream_summary_zh_tw": "本場為音乃瀬奏於清晨通勤時段臨時開啟的突襲直式歌回，因深夜練歌時覺得喉嚨狀態極佳而決定開唱約一小時與觀眾分享練習成果。歌單共收錄 11 首正式曲目，涵蓋 Vocaloid、樂團與動畫歌曲以及 hololive、ReGLOSS 團體曲目，曲間並穿插多首即興清唱片段與提醒觀眾專心上班的輕鬆互動。",
+  "track_count": 11,
+  "playable_track_count": 11,
+  "talk_chapter_count": 12,
+  "clip_count": 2,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_52ac0762c3",
+      "start_seconds": 138,
+      "end_seconds": 369,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "TOKOTOKO(西沢さんP) feat.GUMI - 夜もすがら君想ふ",
+      "title_canonical": "夜もすがら君想ふ",
+      "original_artist": "TOKOTOKO(西沢さんP) feat.GUMI",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_1dc85b7fb5",
+      "start_seconds": 472,
+      "end_seconds": 671,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Official髭男dism - ノーダウト",
+      "title_canonical": "ノーダウト",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_98f1806a29",
+      "start_seconds": 765,
+      "end_seconds": 938,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "星街すいせい - ビビデバ",
+      "title_canonical": "ビビデバ",
+      "original_artist": "星街すいせい",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_2b9858b2a9",
+      "start_seconds": 1014,
+      "end_seconds": 1258,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "緑黄色社会 - Mela!",
+      "title_canonical": "Mela!",
+      "original_artist": "緑黄色社会",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_3f98dcbe60",
+      "start_seconds": 1424,
+      "end_seconds": 1653,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "星街すいせい - ソワレ",
+      "title_canonical": "ソワレ",
+      "original_artist": "星街すいせい",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_56680bf984",
+      "start_seconds": 1829,
+      "end_seconds": 2045,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ReGLOSS - ミッドサマーシトラス",
+      "title_canonical": "ミッドサマーシトラス",
+      "original_artist": "ReGLOSS",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_f8df3a45a1",
+      "start_seconds": 2101,
+      "end_seconds": 2360,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "hololive IDOL PROJECT - Shiniy Smily Story",
+      "title_canonical": "Shiny Smily Story",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_55e5456aba",
+      "start_seconds": 2409,
+      "end_seconds": 2699,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "hololive IDOL PROJECT - キラメキライダー☆",
+      "title_canonical": "キラメキライダー☆",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_b733cf24f0",
+      "start_seconds": 2795,
+      "end_seconds": 3078,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "fhána - 青空のラプソディ",
+      "title_canonical": "青空のラプソディ",
+      "original_artist": "fhána",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_4510d546ce",
+      "start_seconds": 3292,
+      "end_seconds": 3478,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "MAISONdes - トウキョウ・シャンディ・ランデヴ",
+      "title_canonical": "トウキョウ・シャンディ・ランデヴ",
+      "original_artist": "MAISONdes",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_1aa47a8f60",
+      "start_seconds": 3664,
+      "end_seconds": 3932,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "hololive IDOL PROJECT - Our Bright Parade",
+      "title_canonical": "Our Bright Parade",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 136,
+      "title_zh_tw": "突襲晨間開台問候與緣由說明",
+      "summary_zh_tw": "向早起準備上班或上學的觀眾致歉與問候，笑說還沒睡覺但深夜練歌時覺得喉嚨狀態絕佳，決定臨時開一場簡短的突襲直式歌回。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 369,
+      "end_seconds": 470,
+      "title_zh_tw": "深夜亢奮狀態與點歌挑選",
+      "summary_zh_tw": "笑稱自己沒喝酒卻像微醺一樣亢奮，擔心之後回放會後悔，隨後接受觀眾點歌並大讚 Official 髭男 dism 的歌唱實力。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 671,
+      "end_seconds": 763,
+      "title_zh_tw": "早安喚醒閒聊與下一首點歌",
+      "summary_zh_tw": "關心觀眾是否清醒準備上班，並順應觀眾想聽活力歌曲的請求，臨時找伴奏準備演唱《ビビデバ》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 938,
+      "end_seconds": 1012,
+      "title_zh_tw": "深夜練歌成果分享",
+      "summary_zh_tw": "分享自己深夜一直反覆練歌、希望能突破現狀並展現進步，接著挑選節奏明快的《Mela!》來炒熱氣氛。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1258,
+      "end_seconds": 1422,
+      "title_zh_tw": "同接人數驚呼與星街彗星曲目挑選",
+      "summary_zh_tw": "驚訝清晨時段竟湧入超過六千名觀眾，勸大家上班別勉強看存檔就好；接著清唱幾句《キラメキライダー☆》後翻找星街彗星的曲目，選定《ソワレ》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 1653,
+      "end_seconds": 1827,
+      "title_zh_tw": "《ソワレ》難度感想與 ReGLOSS 曲目挑選",
+      "summary_zh_tw": "直呼《ソワレ》音域低又難唱，看到同時觀看數突破七千人再度催促大家專心上班，接著清唱一段《フィーリングラデーション》後選定演唱《ミッドサマーシトラス》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 2045,
+      "end_seconds": 2099,
+      "title_zh_tw": "《ミッドサマーシトラス》感想與下一首決定",
+      "summary_zh_tw": "笑說《ミッドサマーシトラス》幾乎沒有換氣吞口水的空檔，隨後決定挑戰音域偏低的《Shiny Smily Story》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 2360,
+      "end_seconds": 2407,
+      "title_zh_tw": "對《キラメキライダー☆》的熱愛",
+      "summary_zh_tw": "表示自己非常喜歡《キラメキライダー☆》，百聽不膩，立刻接續演唱這首曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 2699,
+      "end_seconds": 2793,
+      "title_zh_tw": "沙啞嗓音自嘲與《青空のラプソディ》雪恥",
+      "summary_zh_tw": "自嘲因為沒睡覺導致喉嚨開始沙啞，計畫唱滿一小時就去睡覺，並為前一天只唱一段的《青空のラプソディ》完整雪恥。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 3078,
+      "end_seconds": 3290,
+      "title_zh_tw": "高音挑戰感想與副歌清唱片段",
+      "summary_zh_tw": "感嘆《青空のラプソディ》音調超高並確認直播音訊沒有延遲，預告再唱兩首就結束；期間清唱了《女々しくて》與《プロポーズ》的副歌片段，接著演唱《トウキョウ・シャンディ・ランデヴ》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 3478,
+      "end_seconds": 3662,
+      "title_zh_tw": "練歌心境與最終曲挑選",
+      "summary_zh_tw": "談到自己經常反覆練習並檢視回放以追求進步，徵求最後一首曲目時短暫清唱《愛包ダンスホール》、《怪獣》與櫻巫女版本的《Stellar Stellar》，最終選定《Our Bright Parade》作為壓軸。",
+      "clips": []
+    },
+    {
+      "chapter_index": 12,
+      "start_seconds": 3932,
+      "end_seconds": 4032,
+      "title_zh_tw": "單曲宣傳與早晨道別",
+      "summary_zh_tw": "感謝觀眾大清早陪她見證練歌後的變化，宣傳首張原創單曲《GREATEST》與相關 BGM 影片，並祝福大家上班上學順利後準備去睡覺。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "9feMn0NZ-NI",
+      "title": "朝にゲリラ歌枠をしたら思っていたよりたくさん人が来てしまい逆に焦る奏ちゃん #shorts  #ReGLOSS #音乃瀬奏 #ホロライブ #切り抜き #vtuber #ホロ切り抜き",
+      "channel_name": "あてぃしの!【切り抜きちゃんねる】",
+      "published_at": null,
+      "duration_seconds": 59,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "b3_01-NU1Iw",
+      "title": "朝ゲリラ配信をしたら意外と同接が多くて申し訳なくなる音乃瀬奏「ホロライブ切り抜き」",
+      "channel_name": "ホロライブ切り抜き太郎",
+      "published_at": null,
+      "duration_seconds": 132,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w2-b013",
+  "source_generated_at": "2026-12-14T00:09:00Z"
+}

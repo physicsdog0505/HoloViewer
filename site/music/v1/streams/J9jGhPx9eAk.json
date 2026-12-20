@@ -1,0 +1,320 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "J9jGhPx9eAk",
+  "channel_id": "UCvInZx9h3jC2JzsIzoOebWg",
+  "channel_name": "Shiranui Flare",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】歌わせてっ！🎤singing stream【不知火フレア/ホロライブ】",
+  "published_at": "2021-08-01T12:07:19Z",
+  "duration_seconds": 3527,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "不知火フレア"
+  ],
+  "stream_summary_zh_tw": "不知火芙蕾雅（不知火フレア）約一小時的純歌回直播，一口氣演唱 12 首動畫歌曲、J-POP 與 Vocaloid 名曲，包括〈夏の幻〉、〈シャカビーチ〜Laka Laka La〜〉、〈夜に駆ける〉、〈Falco-ファルコ-〉、無伴奏清唱的〈天ノ弱〉、〈真っ赤な誓い〉、〈カラフル〉、wowaka 的〈ローリンガール〉與首次挑戰的〈ワールズエンド・ダンスホール〉，最後以〈それでも明日はやってくる〉溫馨收尾。",
+  "track_count": 12,
+  "playable_track_count": 12,
+  "talk_chapter_count": 2,
+  "clip_count": 6,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_c18f8933ab",
+      "start_seconds": 395,
+      "end_seconds": 629,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "夏の幻",
+      "title_canonical": "夏の幻",
+      "original_artist": "GARNET CROW",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_d541b66577",
+      "start_seconds": 672,
+      "end_seconds": 880,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "シャカビーチ〜Laka Laka La〜",
+      "title_canonical": "シャカビーチ〜Laka Laka La〜",
+      "original_artist": "UVERworld",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "EYi3zmi4i6o",
+          "title": "【ホロライブ/不知火フレア🔥】シャカビーチ COVER BY 不知火フレア🔥",
+          "channel_name": "重大OuO",
+          "published_at": null,
+          "duration_seconds": 202,
+          "source_start_seconds": 672,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_5a2c63ecbb",
+      "start_seconds": 910,
+      "end_seconds": 1178,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "夜に駆ける",
+      "title_canonical": "夜に駆ける",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_aa2313e0c9",
+      "start_seconds": 1202,
+      "end_seconds": 1410,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Falco-ファルコ-",
+      "title_canonical": "Falco-ファルコ-",
+      "original_artist": "島谷ひとみ",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "LW12nOBjCZk",
+          "title": "Shiranui Flare - Falco [Hitomi Shimatani/ Hololive ENG Sub]",
+          "channel_name": "subartapov",
+          "published_at": null,
+          "duration_seconds": 216,
+          "source_start_seconds": 1202,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_de031500d0",
+      "start_seconds": 1454,
+      "end_seconds": 1647,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "シル・ヴ・プレジデント",
+      "title_canonical": "シル・ヴ・プレジデント",
+      "original_artist": "P丸様。",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_923b9dd327",
+      "start_seconds": 1676,
+      "end_seconds": 1872,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "天ノ弱",
+      "title_canonical": "天ノ弱",
+      "original_artist": "164 feat. GUMI",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": "a cappella",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_f15faca05b",
+      "start_seconds": 1921,
+      "end_seconds": 2158,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "真っ赤な誓い",
+      "title_canonical": "真っ赤な誓い",
+      "original_artist": "福山芳樹",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_3108e68f3f",
+      "start_seconds": 2215,
+      "end_seconds": 2415,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Rain",
+      "title_canonical": "Rain",
+      "original_artist": "SEKAI NO OWARI",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_14e232de7b",
+      "start_seconds": 2545,
+      "end_seconds": 2803,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "カラフル",
+      "title_canonical": "カラフル",
+      "original_artist": "ClariS",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_c30dc7b977",
+      "start_seconds": 2840,
+      "end_seconds": 3033,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ローリンガール",
+      "title_canonical": "ローリンガール",
+      "original_artist": "wowaka feat. 初音ミク",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "ibSwWPM9AfY",
+          "title": "ローリンガール(short) 【不知火フレア/ホロライブ切り抜き】",
+          "channel_name": "ERAN",
+          "published_at": null,
+          "duration_seconds": 105,
+          "source_start_seconds": 2840,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_1f7dbad77e",
+      "start_seconds": 3046,
+      "end_seconds": 3217,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ワールズエンド・ダンスホール",
+      "title_canonical": "ワールズエンド・ダンスホール",
+      "original_artist": "wowaka feat. 初音ミク・巡音ルカ",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_872de5e75f",
+      "start_seconds": 3248,
+      "end_seconds": 3478,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "それでも明日はやってくる",
+      "title_canonical": "それでも明日はやってくる",
+      "original_artist": "岩瀬愛子 (CV. 藤村歩)",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 394,
+      "title_zh_tw": "開場問候與歌回暖身",
+      "summary_zh_tw": "不知火芙蕾雅與觀眾打招呼，聊到想唱歌的心情並準備開始演唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3479,
+      "end_seconds": 3527,
+      "title_zh_tw": "結尾感謝與後續行程預告",
+      "summary_zh_tw": "感謝觀眾收聽並預告稍晚 21:00 的連動直播後結束本次歌回。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "a_-76zRB5AA",
+      "title": "【ホロライブ切り抜き】VTuberFesJapan等で新しく不知火フレアさんを知った方向けに高音ボカロソング等チョイス【不知火フレア/歌枠】",
+      "channel_name": "ERAN",
+      "published_at": null,
+      "duration_seconds": 138,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ioAQ0WnRIJo",
+      "title": "【ホロライブ/不知火フレア🔥】ただ君の晴れ COVER BY 不知火フレア🔥",
+      "channel_name": "重大OuO",
+      "published_at": null,
+      "duration_seconds": 204,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "kVXn814Qfyg",
+      "title": "【ホロライブ切り抜き】フレアちゃんが歌う『グッバイ宣言』【不知火フレア】",
+      "channel_name": "初風",
+      "published_at": null,
+      "duration_seconds": 73,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b074",
+  "source_generated_at": "2026-12-14T09:35:00Z"
+}

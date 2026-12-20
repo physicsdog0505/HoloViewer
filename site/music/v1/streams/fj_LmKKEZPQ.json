@@ -1,0 +1,414 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "fj_LmKKEZPQ",
+  "channel_id": "UCQ0UDLQCjY0rmuxCDE38FGg",
+  "channel_name": "Natsuiro Matsuri",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】ホワイトデーなので歌います！お返しくださいっ！【ホロライブ/夏色まつり】",
+  "published_at": "2021-03-14T16:37:27Z",
+  "duration_seconds": 5485,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "partial_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "夏色まつり"
+  ],
+  "stream_summary_zh_tw": "夏色祭於白色情人節舉辦的歌回直播，開場分享《Apex 英雄》CR Cup 比賽獲得第四名的心得，接著演唱 7 首人氣歌曲並穿插趣味的 hololive 成員聲帶模仿組曲，最後進行超級留言感謝。",
+  "track_count": 7,
+  "playable_track_count": 7,
+  "talk_chapter_count": 3,
+  "clip_count": 19,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_5f5e3595c0",
+      "start_seconds": 337,
+      "end_seconds": 598,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "チェリボム",
+      "title_canonical": "チェリボム",
+      "original_artist": "SILENT SIREN",
+      "singers": [
+        "夏色まつり"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_42b7e0a3a6",
+      "start_seconds": 842,
+      "end_seconds": 1094,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "恋",
+      "title_canonical": "恋",
+      "original_artist": "星野源",
+      "singers": [
+        "夏色まつり"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_dec6354186",
+      "start_seconds": 1260,
+      "end_seconds": 1520,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "恋は渾沌の隷也",
+      "title_canonical": "恋は渾沌の隷也",
+      "original_artist": "後ろから這いより隊G",
+      "singers": [
+        "夏色まつり"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_de6c49a00a",
+      "start_seconds": 1872,
+      "end_seconds": 2157,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "革命デュアリズム",
+      "title_canonical": "革命デュアリズム",
+      "original_artist": "水樹奈々×T.M.Revolution",
+      "singers": [
+        "夏色まつり"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_b4ca1417a3",
+      "start_seconds": 2524,
+      "end_seconds": 2728,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "うっせぇわ",
+      "title_canonical": "うっせぇわ",
+      "original_artist": "Ado",
+      "singers": [
+        "夏色まつり"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_5a2c63ecbb",
+      "start_seconds": 3549,
+      "end_seconds": 3833,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "夜に駆ける",
+      "title_canonical": "夜に駆ける",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "夏色まつり"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_6e2d729d50",
+      "start_seconds": 3935,
+      "end_seconds": 4150,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "おこちゃま戦争",
+      "title_canonical": "おこちゃま戦争",
+      "original_artist": "ギガP",
+      "singers": [
+        "夏色まつり"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 117,
+      "end_seconds": 335,
+      "title_zh_tw": "白色情人節開場與 CR Cup 心得",
+      "summary_zh_tw": "分享 CR Cup 獲得第四名的感想並開啟白色情人節歌回。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 2794,
+      "end_seconds": 3104,
+      "title_zh_tw": "hololive 成員聲帶模仿組曲",
+      "summary_zh_tw": "在曲間即興演唱並模仿多位 hololive 成員的聲音，現場笑聲不斷。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 4238,
+      "end_seconds": 5482,
+      "title_zh_tw": "超級留言感謝與近況分享",
+      "summary_zh_tw": "預告接下來的 Minecraft 與《寶可夢》實況，並逐一感謝觀眾的超級留言。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "-81e1GLFrhk",
+      "title": "【夏色まつり】まつりの汗を売りたいと思います「推しの物なら何でも欲しくない?」【切り抜き/ホロライブ】",
+      "channel_name": "ホロライブこれくしょん",
+      "published_at": null,
+      "duration_seconds": 258,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "0H_vqupXclY",
+      "title": "【夏色まつり】『Ahoy!! 我ら宝鐘海賊団☆』モノマネリレー【歌ってみた】",
+      "channel_name": "ビーバー【Vtuber切り抜き】",
+      "published_at": null,
+      "duration_seconds": 316,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "4sr_oRkEjDM",
+      "title": "【Hololive】Matsuri Selling Her Sweat (500ml)【Eng Sub】",
+      "channel_name": "OtakMori Clips",
+      "published_at": null,
+      "duration_seconds": 129,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "89d9cnMFr5A",
+      "title": "【ホロライブ/夏色祭り🏮】恋 COVER BY 夏色祭り🏮",
+      "channel_name": "重大OuO",
+      "published_at": null,
+      "duration_seconds": 254,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "9TvuvmNZkhM",
+      "title": "禁断の質問に動揺しとんでもない事を口にしてしまう、夏色まつり【ホロライブ/切り抜き】",
+      "channel_name": "ホロライブジュース",
+      "published_at": null,
+      "duration_seconds": 117,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "KMqP_vqSqTA",
+      "title": "【3/14】ホロライブの昨日の見所まとめてみました【桐生ココ・ときのそら・兎田ぺこら・戌神ころね・夏色まつり・潤羽るしあ・星街すいせい・雪花ラミィ・さくらみこ・湊あくあ/ホロライブ切り抜き】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 860,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Kg-OkE9mUno",
+      "title": "Matsuri Ends Up Making Fart Noises When Imitating Lamy【Hololive | Natsuiro Matsuri】",
+      "channel_name": "Osekkaiおせっかい",
+      "published_at": null,
+      "duration_seconds": 135,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "SexhpwIAR9g",
+      "title": "【夏色まつり 歌回精選(二月-五月)】40mins",
+      "channel_name": "Ground Pound兔子洞",
+      "published_at": null,
+      "duration_seconds": 2580,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "VTOK3kZpHX0",
+      "title": "【夏色まつり】HOLO成員模仿組曲-Ahoy‼︎我ら宝鐘海賊団 by  夏色まつり-中日字幕【中文翻譯/歌回/ホロライブ切り抜き】",
+      "channel_name": "um0 Holo翻譯剪輯．ホロライブ切り抜き",
+      "published_at": null,
+      "duration_seconds": 323,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "cY4vczp2mqc",
+      "title": "🏮[烤肉影片]夏色まつり不長時間直播的原因",
+      "channel_name": "桃源三橘義",
+      "published_at": null,
+      "duration_seconds": 132,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "dH5yvAWcbnI",
+      "title": "七変化!! ホロメンの声マネで歌う、夏色まつりのAhoy!!宝鐘海賊団☆がすごい!!",
+      "channel_name": "さくらみこ切り抜き隊",
+      "published_at": null,
+      "duration_seconds": 353,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "f8bWy-5_PfI",
+      "title": "Pekora and Unknown Girl, Sora Cooking, Matsuri's Sweat, Rushia \"Are you stupid?\"",
+      "channel_name": "subartapov",
+      "published_at": null,
+      "duration_seconds": 244,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "gf0qbcCVRp8",
+      "title": "Matsuri Selling More of Her Fluids? (Hololive) [English Subbed]",
+      "channel_name": "-Double Negative-",
+      "published_at": null,
+      "duration_seconds": 127,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "hBL8qFMhdPc",
+      "title": "【RUS SUB】Мацури продает свой пот ?",
+      "channel_name": "Shrimp Subs",
+      "published_at": null,
+      "duration_seconds": 55,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "kSHfnL7MbH0",
+      "title": "夏色まつりが長時間配信をあまりやらない理由【ホロライブ切り抜き】",
+      "channel_name": "コアラの街【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 105,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "nQtJbhzfLqw",
+      "title": "夏色まつりがホロメン声真似メドレーで歌う「Ahoy!! 我ら宝鐘海賊団☆」",
+      "channel_name": "きりぬきまる",
+      "published_at": null,
+      "duration_seconds": 318,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "pHkxsawsq1E",
+      "title": "【夏色祭】鬼畜企劃!! 用模仿holo成員的聲音來唱完 \"\"Ahoy!!我們是寶鐘海賊團☆\"\"【Vtuber精華中翻】",
+      "channel_name": "祭絲com_夏色祭中譯",
+      "published_at": null,
+      "duration_seconds": 423,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "yQcmBZZ97nc",
+      "title": "【夏色祭】不開長時間直播的理由【Vtuber精華中翻】",
+      "channel_name": "祭絲com_夏色祭中譯",
+      "published_at": null,
+      "duration_seconds": 109,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "zEqYwudXqOI",
+      "title": "匿名でセクハラしてきた人の個人名を晒す星川サラ",
+      "channel_name": "切り抜きすぎて",
+      "published_at": null,
+      "duration_seconds": 60,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b087",
+  "source_generated_at": "2026-12-14T10:48:34Z"
+}

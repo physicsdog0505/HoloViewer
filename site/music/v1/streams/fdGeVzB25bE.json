@@ -1,0 +1,189 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "fdGeVzB25bE",
+  "channel_id": "UCtyWhCj3AqKh2dXctLkDtng",
+  "channel_name": "Ichijou Ririka",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【#ReGLOSS歌枠リレー】1周年まであと少し！！盛り上がっていくぞー！！【#一条莉々華/ hololive DEV_IS ReGLOSS #ホロライブ】",
+  "published_at": "2024-08-27T11:03:23Z",
+  "duration_seconds": 1842,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "一条莉々華"
+  ],
+  "stream_summary_zh_tw": "一条莉莉華於 ReGLOSS 歌回接力中擔任第二棒的直播，共演唱 3 首 ReGLOSS 原創曲與 3 首課題翻唱曲。",
+  "track_count": 6,
+  "playable_track_count": 6,
+  "talk_chapter_count": 1,
+  "clip_count": 4,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_c34d85feb4",
+      "start_seconds": 140,
+      "end_seconds": 334,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "瞬間ハートビート",
+      "title_canonical": "瞬間ハートビート",
+      "original_artist": "ReGLOSS",
+      "singers": [
+        "一条莉々華"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_52ab38a98e",
+      "start_seconds": 402,
+      "end_seconds": 597,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "シンメトリー",
+      "title_canonical": "シンメトリー",
+      "original_artist": "ReGLOSS",
+      "singers": [
+        "一条莉々華"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_270e14610e",
+      "start_seconds": 649,
+      "end_seconds": 810,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "泡沫メイビー",
+      "title_canonical": "泡沫メイビー",
+      "original_artist": "ReGLOSS",
+      "singers": [
+        "一条莉々華"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_f8b5aa6e41",
+      "start_seconds": 912,
+      "end_seconds": 1204,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "マリーゴールド",
+      "title_canonical": "マリーゴールド",
+      "original_artist": "あいみょん",
+      "singers": [
+        "一条莉々華"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_e84c920498",
+      "start_seconds": 1304,
+      "end_seconds": 1554,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "高嶺の花子さん",
+      "title_canonical": "高嶺の花子さん",
+      "original_artist": "back number",
+      "singers": [
+        "一条莉々華"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "gX_DbCD8wxk",
+          "title": "【歌詞付き】高嶺の花子さん(takanenohanakosan)・back number【一条莉々華/歌枠(2024/8/27)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 293,
+          "source_start_seconds": 1304,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_ba0359d16e",
+      "start_seconds": 1602,
+      "end_seconds": 1790,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ただ君に晴れ",
+      "title_canonical": "ただ君に晴れ",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "一条莉々華"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "wTEoDU2Y0D0",
+          "title": "【English lyrics】ただ君に晴れ(tadakiminihare)・ヨルシカ(yorushika)【IchijouRirika/stream(2024/8/27)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 205,
+          "source_start_seconds": 1602,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 140,
+      "title_zh_tw": "開場問候與自我介紹",
+      "summary_zh_tw": "以招牌台詞開場並展開 ReGLOSS 歌回接力。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "7XFusB5GVHE",
+      "title": "【歌詞付き】泡沫メイビー(Utakata Maybe)・ReGLOSS【一条莉々華/歌枠(2024/8/27)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 172,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "WMdSUe981Ss",
+      "title": "【English lyrics】シンメトリー(Symmetry)・ReGLOSS【IchijouRirika/stream(2024/8/27)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 210,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w3-b011",
+  "source_generated_at": "2026-12-14T04:24:00Z"
+}

@@ -1,0 +1,518 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "XJj1lqmK1EE",
+  "channel_id": "UCqm3BQLlJfvkTsX_hvm0UmA",
+  "channel_name": "Tsunomaki Watame",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】第５１回！わためぇ Night Fever!!【角巻わため/ホロライブ４期生】",
+  "published_at": "2021-04-19T17:08:21Z",
+  "duration_seconds": 13544,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "角巻わため"
+  ],
+  "stream_summary_zh_tw": "角卷綿芽的第 51 回「わためぇ Night Fever!!」深夜歌回。前半段以多首充滿活力的日本搖滾、放克與動畫經典曲目熱唱，包含 Ulfuls、Creepy Nuts、T.M.Revolution 等作品；中段穿插假結尾安可互動與演唱《ブリキノダンス》、《キセキ》，後半段則進行長時間的超級留言感謝與發聲練習雜談，並為壽星觀眾清唱生日快樂歌。",
+  "track_count": 13,
+  "playable_track_count": 13,
+  "talk_chapter_count": 4,
+  "clip_count": 19,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_44f5880ae8",
+      "start_seconds": 671,
+      "end_seconds": 890,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ガッツだぜ!!",
+      "title_canonical": "ガッツだぜ!!",
+      "original_artist": "ウルフルズ",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_139f93e1b9",
+      "start_seconds": 1063,
+      "end_seconds": 1295,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "テレキャスター・ストライプ",
+      "title_canonical": "テレキャスター・ストライプ",
+      "original_artist": "ポルカドットスティングレイ",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_7a4ba89ac2",
+      "start_seconds": 1475,
+      "end_seconds": 1685,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "かつて天才だった俺たちへ",
+      "title_canonical": "かつて天才だった俺たちへ",
+      "original_artist": "Creepy Nuts",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_566fa35376",
+      "start_seconds": 1915,
+      "end_seconds": 2175,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "楽園ベイベー",
+      "title_canonical": "楽園ベイベー",
+      "original_artist": "RIP SLYME",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_fcc6a0726c",
+      "start_seconds": 2455,
+      "end_seconds": 2675,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ネオメロドラマティック",
+      "title_canonical": "ネオメロドラマティック",
+      "original_artist": "ポルノグラフィティ",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_d63bcaa5e9",
+      "start_seconds": 2840,
+      "end_seconds": 3040,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "さぁ",
+      "title_canonical": "さぁ",
+      "original_artist": "SURFACE",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_c7f71131db",
+      "start_seconds": 3200,
+      "end_seconds": 3425,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "JAP",
+      "title_canonical": "JAP",
+      "original_artist": "abingdon boys school",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_016a0baa2e",
+      "start_seconds": 3587,
+      "end_seconds": 3844,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "蒼い霹靂",
+      "title_canonical": "蒼い霹靂",
+      "original_artist": "T.M.Revolution",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_8d17bf61db",
+      "start_seconds": 4037,
+      "end_seconds": 4073,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ギラギラ",
+      "title_canonical": "ギラギラ",
+      "original_artist": "Ado",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": "アカペラ（サビのみ）",
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_f59aff16ae",
+      "start_seconds": 4095,
+      "end_seconds": 4335,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "PONPONPON",
+      "title_canonical": "PONPONPON",
+      "original_artist": "きゃりーぱみゅぱみゅ",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_fbb69f85a0",
+      "start_seconds": 4954,
+      "end_seconds": 5144,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ブリキノダンス",
+      "title_canonical": "ブリキノダンス",
+      "original_artist": "日向電工",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_f686f5e847",
+      "start_seconds": 5361,
+      "end_seconds": 5614,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "キセキ",
+      "title_canonical": "キセキ",
+      "original_artist": "GReeeeN",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_8040faa800",
+      "start_seconds": 7515,
+      "end_seconds": 7600,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Happy Birthday to You",
+      "title_canonical": "Happy Birthday to You",
+      "original_artist": "Traditional",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": "リスナー向け誕生日祝い",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 670,
+      "title_zh_tw": "開場問候與近況雜談",
+      "summary_zh_tw": "開場與觀眾打招呼，聊到和獅白牡丹一起去牛郎店的話題、參加貓又小粥凸待以及《わためのうた》相關近況。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 4415,
+      "end_seconds": 4953,
+      "title_zh_tw": "假結尾與安可互動",
+      "summary_zh_tw": "假裝準備結束直播，在觀眾的安可呼聲下重新回到舞台繼續加碼演唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 6126,
+      "end_seconds": 7514,
+      "title_zh_tw": "超級留言感謝與雜談（前段）",
+      "summary_zh_tw": "閱讀並感謝觀眾的超級留言，穿插發聲練習與輕鬆聊天。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 7601,
+      "end_seconds": 13543,
+      "title_zh_tw": "超級留言感謝與結尾",
+      "summary_zh_tw": "繼續朗讀超級留言至直播尾聲並向大家道晚安。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "2roYBQx3UKE",
+      "title": "獅羊貼貼!因為最近和獅白白關係變得親近 開心哼歌的小綿芽 殊不知...【hololive精華 角巻わため 獅白ぼたん】",
+      "channel_name": "一夜Kazuya",
+      "published_at": null,
+      "duration_seconds": 272,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "5FoHQpXG7Zw",
+      "title": "【角巻わため】配信中にコメントを破壊し末っ子ムーブになるわため【ホロライブ切り抜き】",
+      "channel_name": "わための研究室",
+      "published_at": null,
+      "duration_seconds": 180,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "5MOWWkboSpo",
+      "title": "最近「わためぇ」呼びになってきたししろんに、嬉しさを隠せないわためぇ【角巻わため・獅白ぼたん・猫又おかゆ/ホロライブ切り抜き】",
+      "channel_name": "わたあめの切り抜きチャンネル",
+      "published_at": null,
+      "duration_seconds": 231,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "HM9di7TKH3U",
+      "title": "Ватаме Цунодрель - краткое обучение [Hololive RU SUB]",
+      "channel_name": "UwU.Translations [RU]",
+      "published_at": null,
+      "duration_seconds": 49,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "In-2EfQuRmI",
+      "title": "[Hololive][Sub. Español] ¡Watame es mi foca favorita!",
+      "channel_name": "Augenblick Subs Español",
+      "published_at": null,
+      "duration_seconds": 37,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "OJw3SllrnMI",
+      "title": "【Vtuber中文】海狗綿芽叫聲表演【角巻わため】",
+      "channel_name": "西瓜Suika",
+      "published_at": null,
+      "duration_seconds": 37,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "O_Yg0krBNf0",
+      "title": "Just Watame being cute singing, headbanging, and welcoming membersheep",
+      "channel_name": "RexxDroid [Vtuber Clips]",
+      "published_at": null,
+      "duration_seconds": 60,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "YfhyvCBpemo",
+      "title": "綿芽手撞到桌子 觀眾居然先關心桌子 綿芽憤怒了 下一秒卻....【角巻わため】【角卷綿芽】【Vtuber中文翻譯】",
+      "channel_name": "タク-ふーみ專門店",
+      "published_at": null,
+      "duration_seconds": 162,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "elE0izuSs04",
+      "title": "自分のちんちくりんボディを運営さんに慰めてもらっていたわためぇ【角巻わため/ホロライブ切り抜き】",
+      "channel_name": "わたあめの切り抜きチャンネル",
+      "published_at": null,
+      "duration_seconds": 164,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "gehcO90dYPE",
+      "title": "【hololive中文】わため我想要...登上武道館的舞台!!!大家~~一起跟わため實現夢想吧!/角巻わため 角卷綿芽雜談",
+      "channel_name": "D.holo烤鴨食譜_スバらしい",
+      "published_at": null,
+      "duration_seconds": 201,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "jXfmqJElRbA",
+      "title": "[Hololive] Watame makes a fur seal sound [English Sub]",
+      "channel_name": "DV Translation",
+      "published_at": null,
+      "duration_seconds": 38,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "kEob9croAw0",
+      "title": "【Night Fever】邊聽新的BGM一邊跟羊一起HIGH!!!!!【Hololive剪輯】【角巻わため/角巻綿芽】",
+      "channel_name": "meno咩肉",
+      "published_at": null,
+      "duration_seconds": 36,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "kqTEhkG-k50",
+      "title": "【角巻わため】99%が知らない配信中のこの仕草は〇〇している時【ホロライブ切り抜き】",
+      "channel_name": "わための研究室",
+      "published_at": null,
+      "duration_seconds": 71,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "nEuDCisfXYc",
+      "title": "ВАТА ДО ДО ДО ДО ДО ДО ДО",
+      "channel_name": "Shrimp Subs",
+      "published_at": null,
+      "duration_seconds": 40,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "p1J6SUWg_kU",
+      "title": "【Hololive 角卷綿芽】這Watame肯定是打了針或吃了藥",
+      "channel_name": "路過的烤肉柴",
+      "published_at": null,
+      "duration_seconds": 36,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ssxcMcKjKb0",
+      "title": "【ホロメンとあの頃に戻れる】懐メロシリーズ・Part2〈98年・99年〉",
+      "channel_name": "ホロライブゲーマーズ【切り抜き】",
+      "published_at": null,
+      "duration_seconds": 6335,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "uIc0SODYNcg",
+      "title": "オットセイになる角巻わため【ホロライブ】",
+      "channel_name": "Vtuberで目と耳が幸せ【わため切り抜き】",
+      "published_at": null,
+      "duration_seconds": 84,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "x6LXX7ISLJo",
+      "title": "Watame teaches how to do Horn drill【Hololive/Eng sub】",
+      "channel_name": "Sushi Clips",
+      "published_at": null,
+      "duration_seconds": 43,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "yVl2QeQbEiI",
+      "title": "【総集編】 2023年人気切り抜き20選【ホロライブ切り抜き / 角巻わため】",
+      "channel_name": "わための研究室",
+      "published_at": null,
+      "duration_seconds": 2991,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b085",
+  "source_generated_at": "2026-12-14T10:31:16Z"
+}

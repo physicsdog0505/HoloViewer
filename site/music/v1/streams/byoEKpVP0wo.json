@@ -1,0 +1,527 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "byoEKpVP0wo",
+  "channel_id": "UCvaTdHTWBGv3MKj3KVqJVCw",
+  "channel_name": "Nekomata Okayu",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【げりら歌枠】深夜に歌いたくなるとき、あるよね🎶【猫又おかゆ/ホロライブ】",
+  "published_at": "2023-06-06T18:08:38Z",
+  "duration_seconds": 6385,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Nekomata Okayu"
+  ],
+  "stream_summary_zh_tw": "貓又小粥的深夜突襲歌回，前半段帶來包含ヨルシカ、椎名林檎、米津玄師、aiko 與 Vocaloid 經典曲在內的 10 首歌曲（含清唱短版），後半段則以低沉嗓音唸讀 Super Chat 並與觀眾閒聊。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 2,
+  "clip_count": 24,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_6f52deb7f7",
+      "start_seconds": 355,
+      "end_seconds": 580,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヨルシカ - 言って。",
+      "title_canonical": "言って。",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Nekomata Okayu"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "9WiwN9PAZEo",
+          "title": "【歌詞付き】言って。(itte)・ヨルシカ(yorushika)【猫又おかゆ/歌枠(2023/6/7)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 242,
+          "source_start_seconds": 355,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_3fafcbbf7d",
+      "start_seconds": 740,
+      "end_seconds": 972,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "フレデリック - オドループ",
+      "title_canonical": "オドループ",
+      "original_artist": "フレデリック",
+      "singers": [
+        "Nekomata Okayu"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "7hTZ-8n6G8I",
+          "title": "【歌詞付き】オドループ(oddloop)・フレデリック(FREDERIC)【猫又おかゆ/歌枠(2023/6/7)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 252,
+          "source_start_seconds": 740,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_561cfeab3f",
+      "start_seconds": 1065,
+      "end_seconds": 1114,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "YOASOBI - アイドル",
+      "title_canonical": "アイドル",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Nekomata Okayu"
+      ],
+      "version_note": "清唱短版",
+      "clips": [
+        {
+          "clip_video_id": "hXJQ9N3_Vog",
+          "title": "アカペラで歌ってくれたおかゆんの『アイドル』が最高に可愛い!!!【猫又おかゆ/歌枠(2023/6/7)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 72,
+          "source_start_seconds": 1065,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_8c5616a912",
+      "start_seconds": 1190,
+      "end_seconds": 1352,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "椎名林檎 - 歌舞伎町の女王",
+      "title_canonical": "歌舞伎町の女王",
+      "original_artist": "椎名林檎",
+      "singers": [
+        "Nekomata Okayu"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "7JyIrxaZyNA",
+          "title": "口笛が出来なくて可愛くなるおかゆんの『歌舞伎町の女王』【猫又おかゆ/歌枠(2023/6/7)】#shorts",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 14,
+          "source_start_seconds": 1190,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "WtsIOkNhkLg",
+          "title": "【歌詞付き】歌舞伎町の女王(kabukichonojoo)・椎名林檎(shiinaringo)【猫又おかゆ/歌枠(2023/6/7)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 179,
+          "source_start_seconds": 1190,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_74e9b5cd42",
+      "start_seconds": 1482,
+      "end_seconds": 1675,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "syudou - コールボーイ",
+      "title_canonical": "コールボーイ",
+      "original_artist": "syudou",
+      "singers": [
+        "Nekomata Okayu"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "I8qyKaKweh0",
+          "title": "【歌詞付き】コールボーイ(Call Boy)・syudou【猫又おかゆ/歌枠(2023/6/7)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 207,
+          "source_start_seconds": 1482,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_0029f1c9e8",
+      "start_seconds": 1768,
+      "end_seconds": 1962,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "米津玄師 - KICK BACK",
+      "title_canonical": "KICK BACK",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Nekomata Okayu"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "S3TklyOBn2A",
+          "title": "【歌詞付き】KICK BACK・米津玄師(YonezuKenshi)【猫又おかゆ/歌枠(2023/6/7)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 196,
+          "source_start_seconds": 1768,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "sttywd2_Qjg",
+          "title": "イケボで歌うおかゆんの『KICK BACK』がカッコいい!!【猫又おかゆ/歌枠(2023/6/7)】#shorts",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 60,
+          "source_start_seconds": 1768,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_87c53e60c6",
+      "start_seconds": 2098,
+      "end_seconds": 2360,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "aiko - 花火",
+      "title_canonical": "花火",
+      "original_artist": "aiko",
+      "singers": [
+        "Nekomata Okayu"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_8ca26acd60",
+      "start_seconds": 2463,
+      "end_seconds": 2758,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "aiko - カブトムシ",
+      "title_canonical": "カブトムシ",
+      "original_artist": "aiko",
+      "singers": [
+        "Nekomata Okayu"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_b7f5d268d8",
+      "start_seconds": 2892,
+      "end_seconds": 3075,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "164 feat. GUMI - 天ノ弱",
+      "title_canonical": "天ノ弱",
+      "original_artist": "164",
+      "singers": [
+        "Nekomata Okayu"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "Z1yfE2_b2DM",
+          "title": "【歌詞付き】天ノ弱(amanojyaku)・164【猫又おかゆ/歌枠(2023/6/7)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 191,
+          "source_start_seconds": 2892,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_54c755d0de",
+      "start_seconds": 3165,
+      "end_seconds": 3365,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "wowaka feat. 初音ミク - ローリンガール",
+      "title_canonical": "ローリンガール",
+      "original_artist": "wowaka",
+      "singers": [
+        "Nekomata Okayu"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "7QaDKDEwbII",
+          "title": "【歌詞付き】ローリンガール(Rolling Girl)・wowaka【猫又おかゆ/歌枠(2023/6/7)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 190,
+          "source_start_seconds": 3165,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 354,
+      "title_zh_tw": "深夜突襲歌回開場與音量調整",
+      "summary_zh_tw": "說明半夜突然想唱歌而開台的緣由，並準備進行音量與回音調整。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3366,
+      "end_seconds": 6384,
+      "title_zh_tw": "歌回結束後雜談與 Super Chat 感謝",
+      "summary_zh_tw": "分享錄音室混音學習近況、隔日連動預告與過往搭車唱歌趣事，並唸讀 Super Chat 到結尾。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "3SNSGvanays",
+      "title": "【ENG SUB】How Okayu is in the car【hololiveJP / Nekomata Okayu】",
+      "channel_name": "Hyper Kawaii Clips ♡",
+      "published_at": null,
+      "duration_seconds": 70,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "8_IKgkkcQBg",
+      "title": "생일 축하한다더니 갑자기 \"몸 선물\" 해버리는 오카유ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ [홀로라이브 네코마타 오카유]",
+      "channel_name": "클립애호가 Clip Devotee",
+      "published_at": null,
+      "duration_seconds": 126,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ALgFg_jYw_0",
+      "title": "【6/6】ホロライブの昨日の見所まとめてみました【常闇トワ・姫森ルーナ・桃鈴ねね・大空スバル・風真いろは・ときのそら・ラプラス・さくらみこ・兎田ぺこら・尾丸ポルカ・鷹嶺ルイ/ホロライブ切り抜き】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 1543,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "DhnTL7U7hDA",
+      "title": "【猫又おかゆ】マネちゃんにエロすぎて年齢制限がかかった思われるとおかゆ【ホロライブ切り抜き】",
+      "channel_name": "切り抜きちゃんねる",
+      "published_at": null,
+      "duration_seconds": 117,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "F4ZSAO7sPAk",
+      "title": "【歌詞付き】カブトムシ(Kabutomushi)・aiko【猫又おかゆ/歌枠(2023/6/7)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 307,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "NDDBjaXThOc",
+      "title": "Okayu's Lewd English Makes Kaigai-Niki Go \"AYO???\"【Hololive】",
+      "channel_name": "Vtube Tengoku",
+      "published_at": null,
+      "duration_seconds": 124,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "NgKLcFnaO8A",
+      "title": "健全なゲームで年齢制限が付きマネちゃんに疑われ絶叫する猫又おかゆw【ホロライブ/切り抜き】",
+      "channel_name": "VTuber速報",
+      "published_at": null,
+      "duration_seconds": 90,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Tfc-cfmEOH4",
+      "title": "あらあら~ #shorts #ショート",
+      "channel_name": "ホロライブ日常",
+      "published_at": null,
+      "duration_seconds": 2,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "UF8QkCdzU8Y",
+      "title": "【歌詞付き】花火(hanabi)・aiko【猫又おかゆ/歌枠(2023/6/7)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 278,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "VMoZTTOiT40",
+      "title": "年齢制限を否定した直後にやらかす猫又おかゆww【ホロライブ/切り抜き】",
+      "channel_name": "名無し",
+      "published_at": null,
+      "duration_seconds": 149,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "fAgKm5ohaTA",
+      "title": "伝わったかな? おかゆ「You can love my body…」",
+      "channel_name": "Trimming N",
+      "published_at": null,
+      "duration_seconds": 22,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "i38dGLIlUAE",
+      "title": "小粥跟著歌曲一起吹口哨(??好可愛哦哦哦🥰🥰🥰 #Shorts【貓又小粥/猫又おかゆ/Okayu】",
+      "channel_name": "RainLove雨雨",
+      "published_at": null,
+      "duration_seconds": 26,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "xA_mOKwCUao",
+      "title": "【貓又小粥/猫又おかゆ】存檔被YT設為限制年齡觀看 但經紀人卻第一時間懷疑是小粥自己太色的關係????【​​​hololive中文​​​​​​】",
+      "channel_name": "沒有耳膜的烤肉men",
+      "published_at": null,
+      "duration_seconds": 74,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "xIHeSEipfKY",
+      "title": "Okayu Suspected by Mane-Chan About the Age-Restricted of the Archive[Hololive/EngSub]",
+      "channel_name": "Hect / Hololive Clips[ENG & JP Sub]",
+      "published_at": null,
+      "duration_seconds": 144,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b020",
+  "source_generated_at": "2026-12-14T09:45:00Z"
+}

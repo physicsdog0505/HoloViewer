@@ -1,0 +1,527 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "ZoTCTkD5VBI",
+  "channel_id": "UCJFZiqLMntJufDCHc6bQixg",
+  "channel_name": "hololive ホロライブ - VTuber Group",
+  "group": "Official",
+  "member_status": "official_group",
+  "title": "【3D LIVE】3rd Generation 5th Anniversary Live 「Square of Magic!」【#3期生5周年LIVE】",
+  "published_at": "2024-08-12T12:13:14Z",
+  "duration_seconds": 3549,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "description",
+  "participants": [
+    "兎田ぺこら",
+    "不知火フレア",
+    "白銀ノエル",
+    "宝鐘マリン"
+  ],
+  "stream_summary_zh_tw": "hololive 三期生 5 週年紀念 3D 演唱會「Square of Magic!」，四位成員接連演出原創曲與多首人氣翻唱曲。",
+  "track_count": 11,
+  "playable_track_count": 11,
+  "talk_chapter_count": 0,
+  "clip_count": 23,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_39d418eb85",
+      "start_seconds": 294,
+      "end_seconds": 515,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "REALITY FANTASY",
+      "title_canonical": "REALITY FANTASY",
+      "original_artist": "hololive Fantasy",
+      "singers": [
+        "兎田ぺこら",
+        "不知火フレア",
+        "白銀ノエル",
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_b733cf24f0",
+      "start_seconds": 744,
+      "end_seconds": 1025,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "青空のラプソディ",
+      "title_canonical": "青空のラプソディ",
+      "original_artist": "fhána",
+      "singers": [
+        "兎田ぺこら"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_61b2be0734",
+      "start_seconds": 1025,
+      "end_seconds": 1314,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "晴る",
+      "title_canonical": "晴る",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_a60f25e5e5",
+      "start_seconds": 1314,
+      "end_seconds": 1487,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Bling-Bang-Bang-Born",
+      "title_canonical": "Bling-Bang-Bang-Born",
+      "original_artist": "Creepy Nuts",
+      "singers": [
+        "白銀ノエル"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "RgGv21cOgzI",
+          "title": "謎の動きで踊るノエルのBling-Bang-Bang-Bornが可愛すぎるw【白銀ノエル/宝鐘マリン/兎田ぺこら/不知火フレア/ホロライブ/切り抜き】",
+          "channel_name": "あいらV【Vtuber切り抜き】",
+          "published_at": null,
+          "duration_seconds": 29,
+          "source_start_seconds": 1314,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_a0d6552b63",
+      "start_seconds": 1487,
+      "end_seconds": 1626,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "全方向美少女",
+      "title_canonical": "全方向美少女",
+      "original_artist": "乃紫",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "ZN-2nTgdL0c",
+          "title": "全方向美少女瑪琳怎麼看都很讚啦w 化身為live製作人的船長,在演唱後做出牙敗動作讓同期瞬間冷掉w【寶鐘瑪琳】【不知火芙蕾雅】【兔田佩克拉】【白銀諾艾爾】【Hololive中文】【Vtuber精華】",
+          "channel_name": "社畜加班中",
+          "published_at": null,
+          "duration_seconds": 151,
+          "source_start_seconds": 1487,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "fMahqe0TBtc",
+          "title": "三期生の全方向美少女が可愛すぎる!【宝鐘マリン/白銀ノエル/兎田ぺこら/不知火フレア/ホロライブ/切り抜き】",
+          "channel_name": "あいらV【Vtuber切り抜き】",
+          "published_at": null,
+          "duration_seconds": 30,
+          "source_start_seconds": 1487,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_8147b990c6",
+      "start_seconds": 1759,
+      "end_seconds": 1983,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "晩餐歌",
+      "title_canonical": "晩餐歌",
+      "original_artist": "tuki.",
+      "singers": [
+        "不知火フレア",
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "mVjyNxJDUHA",
+          "title": "晩餐歌 - tuki.【宝鐘マリン/不知火フレア】【歌詞中文翻譯】",
+          "channel_name": "Fir3k0",
+          "published_at": null,
+          "duration_seconds": 218,
+          "source_start_seconds": 1759,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_0bd6a97b93",
+      "start_seconds": 1983,
+      "end_seconds": 2184,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "CHA-LA HEAD-CHA-LA",
+      "title_canonical": "CHA-LA HEAD-CHA-LA",
+      "original_artist": "影山ヒロノブ",
+      "singers": [
+        "兎田ぺこら",
+        "白銀ノエル"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_04df1c3141",
+      "start_seconds": 2184,
+      "end_seconds": 2369,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ちゅ、多様性",
+      "title_canonical": "ちゅ、多様性。",
+      "original_artist": "ano",
+      "singers": [
+        "不知火フレア",
+        "白銀ノエル"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_e98516d308",
+      "start_seconds": 2369,
+      "end_seconds": 2593,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "愛包ダンスホール",
+      "title_canonical": "愛包ダンスホール",
+      "original_artist": "HIMEHINA",
+      "singers": [
+        "兎田ぺこら",
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "ZfzM7Y2I_ao",
+          "title": "愛包ダンスホール/愛派舞廳 ​​​ ​​ ​​中字特效字幕【兎田ぺこら/Usada Pekora/兔田佩克拉 宝鐘マリン/寶鐘瑪琳 Hololive】",
+          "channel_name": "【兔月露璐的秘密音樂盒】",
+          "published_at": null,
+          "duration_seconds": 220,
+          "source_start_seconds": 2369,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "zKeY7h71pGU",
+          "title": "愛包ダンスホール (愛派Dancehall) - HIMEHINA【宝鐘マリン/兎田ぺこら】【歌詞中文翻譯】",
+          "channel_name": "Fir3k0",
+          "published_at": null,
+          "duration_seconds": 220,
+          "source_start_seconds": 2369,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_4f577b5395",
+      "start_seconds": 2909,
+      "end_seconds": 3211,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "打上花火",
+      "title_canonical": "打上花火",
+      "original_artist": "DAOKO × 米津玄師",
+      "singers": [
+        "兎田ぺこら",
+        "不知火フレア",
+        "白銀ノエル",
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "1CsV9dycib8",
+          "title": "打上花火 【三期生】 特效中字 ( 宝鐘マリン×不知火フレア×白銀ノエル×兎田ぺこら)(寶鐘瑪琳x不知火芙蕾雅x白銀諾艾爾x兔田佩克拉 Hololive)",
+          "channel_name": "【兔月露璐的秘密音樂盒】",
+          "published_at": null,
+          "duration_seconds": 286,
+          "source_start_seconds": 2909,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_35c931c845",
+      "start_seconds": 3211,
+      "end_seconds": 3548,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "新宝島",
+      "title_canonical": "新宝島",
+      "original_artist": "サカナクション",
+      "singers": [
+        "兎田ぺこら",
+        "不知火フレア",
+        "白銀ノエル",
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "CLFelnxxVS4",
+          "title": "hololive 3rd Generation shintakarajima cover #hololiveclip #sakanaction #shorts",
+          "channel_name": "jack the clipper",
+          "published_at": null,
+          "duration_seconds": 61,
+          "source_start_seconds": 3211,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "ezT_CvIdQQ4",
+          "title": "新宝島 - サカナクション by Hololive 三期生(附中文歌詞 / 歌詞付き)【Hololive 3期生 3D LIVE】",
+          "channel_name": "月夜 Tsukiyo",
+          "published_at": null,
+          "duration_seconds": 306,
+          "source_start_seconds": 3211,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    }
+  ],
+  "talk_chapters": [],
+  "clips": [
+    {
+      "clip_video_id": "09Q5DjxI_PI",
+      "title": "酒のやらかしエピソードが一人だけ群を抜いているらでんちゃんw【ホロライブ/切り抜き/VTuber/ 白銀ノエル / 雪花ラミィ / 儒烏風亭らでん / 一条莉々華 】",
+      "channel_name": "ホロライブ切り抜き・憩いのひととき",
+      "published_at": null,
+      "duration_seconds": 827,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "24ZM9dcqBKQ",
+      "title": "船長在140,000人面前在台上被絆倒了www【Hololive中文】【兔田佩克拉/不知火芙蕾雅/寶鐘瑪琳/白銀諾艾爾】",
+      "channel_name": "山寨猫 Copy Cat",
+      "published_at": null,
+      "duration_seconds": 115,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "BbVQJBszj-E",
+      "title": "어린이날 기념 어린이들",
+      "channel_name": "Blue Guppy Ch. 青グッピー",
+      "published_at": null,
+      "duration_seconds": 112,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Ehaq3TewicM",
+      "title": "明明是商品介紹環節....注意力都在3期身上....後面其他人也太鬧了吧w【不知火フレア/白銀ノエル/宝鐘マリン/兎田ぺこら】",
+      "channel_name": "星火(セイカ) Clip",
+      "published_at": null,
+      "duration_seconds": 354,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "JQNgd1OFWqg",
+      "title": "3D直播中各種跌倒的船長www...#shorts #short",
+      "channel_name": "秋元カイ",
+      "published_at": null,
+      "duration_seconds": 33,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "MvwzuMLaIpA",
+      "title": "爆発オチで終わる3期生のわちゃわちゃすぎる自己紹介w#shorts 【兎田ぺこら/宝鐘マリン/白銀ノエル/不知火フレア】",
+      "channel_name": "【切り抜き】兎田ぺこらをもっと広め隊",
+      "published_at": null,
+      "duration_seconds": 60,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "SfZpMD0pwaQ",
+      "title": "【Hololive】諾艾爾團長的怪力/Noel Danchou's super strong 【#3期生5周年LIVE】【白銀ノエル/兎田ぺこら/宝鐘マリン/不知火フレア/ホロライブ】",
+      "channel_name": "Noel Clip 團長短片",
+      "published_at": null,
+      "duration_seconds": 31,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Y7fix5awQeA",
+      "title": "準備していたかのように綺麗にコケる船長【ホロライブ切り抜き】",
+      "channel_name": "きりぬき研究所",
+      "published_at": null,
+      "duration_seconds": 29,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "YlYMlD8orPo",
+      "title": "진짜로 넘어진 마린ㅋㅋㅋ",
+      "channel_name": "Blue Guppy Ch. 青グッピー",
+      "published_at": null,
+      "duration_seconds": 113,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ggr92ET6pAo",
+      "title": "선장님 좀 참으세요;;",
+      "channel_name": "벨다",
+      "published_at": null,
+      "duration_seconds": 361,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "nytDA1wiWwQ",
+      "title": "【ホロライブ切り抜き】グッズ紹介コーナーでふざけまくる三期生と全力でコケたマリン船長w【宝鐘マリン 兎田ぺこら 不知火フレア 白銀ノエル】",
+      "channel_name": "初風",
+      "published_at": null,
+      "duration_seconds": 173,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "uVyqeEsY-4M",
+      "title": "商品紹介中もわちゃわちゃで面白すぎる3期生w#shorts 【兎田ぺこら/宝鐘マリン/白銀ノエル/不知火フレア】",
+      "channel_name": "【切り抜き】兎田ぺこらをもっと広め隊",
+      "published_at": null,
+      "duration_seconds": 59,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "v89yer58T4k",
+      "title": "Pekora Goes Super Saiyan",
+      "channel_name": "Mira",
+      "published_at": null,
+      "duration_seconds": 121,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "wEBM8vvD-7o",
+      "title": "Marine Falls On Stage In Front Of 140k People【Hololive】",
+      "channel_name": "Vtube Tengoku",
+      "published_at": null,
+      "duration_seconds": 128,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w3-b012",
+  "source_generated_at": "2026-12-14T04:26:00Z"
+}

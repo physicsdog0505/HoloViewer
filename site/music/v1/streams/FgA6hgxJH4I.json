@@ -1,0 +1,347 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "FgA6hgxJH4I",
+  "channel_id": "UCvInZx9h3jC2JzsIzoOebWg",
+  "channel_name": "Shiranui Flare",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【 #不知火フレア生誕祭2026 】BEMANI楽曲３D LIVE！みんなで盛り上がれ！【不知火フレア/ホロライブ】",
+  "published_at": "2026-04-02T12:24:48Z",
+  "duration_seconds": 4716,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "不知火フレア",
+    "アキ・ローゼンタール",
+    "一条莉々華",
+    "尾丸ポルカ",
+    "白上フブキ",
+    "角巻わため",
+    "IRyS"
+  ],
+  "stream_summary_zh_tw": "不知火芙蕾雅 2026 生日紀念 BEMANI 樂曲 3D 演唱會，集結多首 pop'n music 與 BEMANI 經典曲目，並穿插大型機台實機遊玩橋段與多位 hololive 成員及 wac 合作演出。",
+  "track_count": 11,
+  "playable_track_count": 11,
+  "talk_chapter_count": 4,
+  "clip_count": 7,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_e9c5712bd6",
+      "start_seconds": 196,
+      "end_seconds": 290,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "HAPPY MUSIC",
+      "title_canonical": "HAPPY MUSIC",
+      "original_artist": "パーキッツ",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_5ec6f75890",
+      "start_seconds": 453,
+      "end_seconds": 705,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Pink Rose",
+      "title_canonical": "Pink Rose",
+      "original_artist": "Kiyommy+Seiya",
+      "singers": [
+        "Shiranui Flare",
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_7476a3e5f9",
+      "start_seconds": 767,
+      "end_seconds": 975,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "チェイス！チェイス！チェイス！",
+      "title_canonical": "チェイス！チェイス！チェイス！",
+      "original_artist": "BEMANI Sound Team",
+      "singers": [
+        "Shiranui Flare",
+        "Ichijou Ririka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_1a0d81434e",
+      "start_seconds": 996,
+      "end_seconds": 1185,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "防人恋歌",
+      "title_canonical": "防人恋歌",
+      "original_artist": "BEMANI Sound Team",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_d239a46217",
+      "start_seconds": 2010,
+      "end_seconds": 2105,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "大見解",
+      "title_canonical": "大見解",
+      "original_artist": "Des-ROW・組",
+      "singers": [
+        "Shiranui Flare",
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_e146fff7b9",
+      "start_seconds": 2129,
+      "end_seconds": 2235,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "お米の美味しい焚き方、そしてお米を食べることによるその効果。",
+      "title_canonical": "お米の美味しい焚き方、そしてお米を食べることによるその効果。",
+      "original_artist": "大日本鉄倶楽部",
+      "singers": [
+        "不知火フレア",
+        "白上フブキ",
+        "角巻わため",
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_0576625e62",
+      "start_seconds": 2262,
+      "end_seconds": 2515,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Homesick Pt.2&3",
+      "title_canonical": "Homesick Pt.2&3",
+      "original_artist": "ORANGENOISE SHORTCUT",
+      "singers": [
+        "不知火フレア",
+        "白上フブキ",
+        "角巻わため",
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_67d8e4d64c",
+      "start_seconds": 2719,
+      "end_seconds": 2905,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "朧",
+      "title_canonical": "朧",
+      "original_artist": "HHH×MM×ST",
+      "singers": [
+        "Shiranui Flare",
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_5081976db1",
+      "start_seconds": 2928,
+      "end_seconds": 3120,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Harmonia",
+      "title_canonical": "Harmonia",
+      "original_artist": "ATSUMI UEDA",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_794785d9e0",
+      "start_seconds": 3804,
+      "end_seconds": 4005,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "僕の飛行機",
+      "title_canonical": "僕の飛行機",
+      "original_artist": "宮永やよい",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": "wac 現場鋼琴伴奏",
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_beeeb21e6c",
+      "start_seconds": 4176,
+      "end_seconds": 4440,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Silent Flame, Never Fade",
+      "title_canonical": "Silent Flame, Never Fade",
+      "original_artist": "不知火フレア",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "9kaM0FbVkDU",
+          "title": "【不知火フレア生誕祭2026 】ポップンの筐体を撤収されて膝から崩れ落ちるフレアちゃんw【不知火フレア/ホロライブ/ホロライブ切り抜き】",
+          "channel_name": "しゃぼんへっど【ホロライブ切り抜き】",
+          "published_at": null,
+          "duration_seconds": 30,
+          "source_start_seconds": 4176,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "OypbiIyh-C8",
+          "title": "【ホロライブ切り抜き】フレアの生誕祭ライブで懐かしい気持ちになり、ポップン再開したくなったと語るアキロゼ【不知火フレア】",
+          "channel_name": "初風",
+          "published_at": null,
+          "duration_seconds": 128,
+          "source_start_seconds": 4176,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "Vz2QElqahSw",
+          "title": "居然在生日LIVE上打音遊機台!! 以Vtuber來說很少見吧~ 阿火其實蠻厲害的耶!【不知火フレア/不知火芙蕾雅】",
+          "channel_name": "星火(セイカ) Clip",
+          "published_at": null,
+          "duration_seconds": 241,
+          "source_start_seconds": 4176,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "fwsYg3qkorU",
+          "title": "【ホロライブ切り抜き】楽しくポップンをプレイした後に運営さんに筐体を没収されて膝から崩れ落ちたフレアちゃんw【不知火フレア】",
+          "channel_name": "初風",
+          "published_at": null,
+          "duration_seconds": 74,
+          "source_start_seconds": 4176,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "jEsJ93dy05o",
+          "title": "【ホロライブ切り抜き】裏でもずっとポップンの練習をしてたフレアちゃんの話をするちょこ先生【癒月ちょこ 不知火フレア】",
+          "channel_name": "初風",
+          "published_at": null,
+          "duration_seconds": 105,
+          "source_start_seconds": 4176,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 195,
+      "title_zh_tw": "開場暖場與企劃說明",
+      "summary_zh_tw": "介紹本次全 BEMANI 樂曲構成的生日 3D 演唱會主題。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1340,
+      "end_seconds": 1930,
+      "title_zh_tw": "pop'n music 實機遊玩單元",
+      "summary_zh_tw": "於 3D 舞台現場挑戰 pop'n music 機台演奏。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 3125,
+      "end_seconds": 3800,
+      "title_zh_tw": "MC 與神秘嘉賓 wac 登場",
+      "summary_zh_tw": "與音遊作曲家 wac 對談並介紹後續特別演奏與生日紀念周邊。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 4445,
+      "end_seconds": 4715,
+      "title_zh_tw": "謝幕感言與公告",
+      "summary_zh_tw": "感謝觀眾與嘉賓參與並公布生日紀念商品資訊。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "6qn3FucQQmY",
+      "title": "【ENG Subs】Hololive Literally Built An Arcade Machine in 3D for Flare (Hololive)",
+      "channel_name": "Hatachi Vtuber Clips",
+      "published_at": null,
+      "duration_seconds": 560,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "R0tjeJeMMUU",
+      "title": "홀로라이브 기술력 진짜 최신 근황",
+      "channel_name": "하땃쥐 Hatachi",
+      "published_at": null,
+      "duration_seconds": 560,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w1-b014",
+  "source_generated_at": "2026-12-13T18:31:29Z"
+}

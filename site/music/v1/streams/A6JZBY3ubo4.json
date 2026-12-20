@@ -1,0 +1,688 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "A6JZBY3ubo4",
+  "channel_id": "UCCzUftO8KOVkV4wQG1vkUvg",
+  "channel_name": "Houshou Marine",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌ってみた】アニメソング歌うぞ！/Anime Song singing【ホロライブ/宝鐘マリン】",
+  "published_at": "2021-02-10T14:42:22Z",
+  "duration_seconds": 11018,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "宝鐘マリン"
+  ],
+  "stream_summary_zh_tw": "寶鐘瑪琳的懷舊與經典動畫歌曲歌回直播，從〈ロックリバーへ〉、〈嵐の中で輝いて〉唱到〈輪舞-revolution〉、〈創聖のアクエリオン〉、〈残酷な天使のテーゼ〉、〈童話迷宮〉與〈檄!帝国華撃団〉等，共演唱22首曲目。",
+  "track_count": 22,
+  "playable_track_count": 22,
+  "talk_chapter_count": 2,
+  "clip_count": 22,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_538f1bd421",
+      "start_seconds": 324,
+      "end_seconds": 508,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ロックリバーへ",
+      "title_canonical": "ロックリバーへ",
+      "original_artist": "大杉久美子",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_b28bbec828",
+      "start_seconds": 564,
+      "end_seconds": 800,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "嵐の中で輝いて",
+      "title_canonical": "嵐の中で輝いて",
+      "original_artist": "米倉千尋",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_56b937b1b8",
+      "start_seconds": 870,
+      "end_seconds": 1187,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ダイヤモンド クレバス",
+      "title_canonical": "ダイヤモンド クレバス",
+      "original_artist": "シェリル・ノーム starring May'n",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_454a6a6bb1",
+      "start_seconds": 1544,
+      "end_seconds": 1769,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "輪舞-revolution",
+      "title_canonical": "輪舞-revolution",
+      "original_artist": "奥井雅美",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_743c8e877b",
+      "start_seconds": 1827,
+      "end_seconds": 2023,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ガーネット",
+      "title_canonical": "ガーネット",
+      "original_artist": "奥華子",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_19f0257913",
+      "start_seconds": 2085,
+      "end_seconds": 2336,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "冒険でしょでしょ?",
+      "title_canonical": "冒険でしょでしょ?",
+      "original_artist": "平野綾",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_a0bdcb3e9a",
+      "start_seconds": 2409,
+      "end_seconds": 2646,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "God knows...",
+      "title_canonical": "God knows...",
+      "original_artist": "涼宮ハルヒ (平野綾)",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_c874113f7a",
+      "start_seconds": 2800,
+      "end_seconds": 2903,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "もってけ!セーラーふく",
+      "title_canonical": "もってけ!セーラーふく",
+      "original_artist": "泉こなた・柊かがみ・柊つかさ・高良みゆき",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_89655055d1",
+      "start_seconds": 2996,
+      "end_seconds": 3253,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "創聖のアクエリオン",
+      "title_canonical": "創聖のアクエリオン",
+      "original_artist": "AKINO",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_cfafc2ad9d",
+      "start_seconds": 3325,
+      "end_seconds": 3606,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "魂のルフラン",
+      "title_canonical": "魂のルフラン",
+      "original_artist": "高橋洋子",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_be9132c6fa",
+      "start_seconds": 3701,
+      "end_seconds": 3920,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "残酷な天使のテーゼ",
+      "title_canonical": "残酷な天使のテーゼ",
+      "original_artist": "高橋洋子",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_aaa2cb58a6",
+      "start_seconds": 3977,
+      "end_seconds": 4205,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "空色デイズ",
+      "title_canonical": "空色デイズ",
+      "original_artist": "中川翔子",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_66732ecfda",
+      "start_seconds": 4271,
+      "end_seconds": 4345,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "未確認曲（中途停止）",
+      "title_canonical": "未確認曲（中途停止）",
+      "original_artist": null,
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": "試唱後中斷",
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_73a1b8439f",
+      "start_seconds": 4444,
+      "end_seconds": 4661,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "そばかす",
+      "title_canonical": "そばかす",
+      "original_artist": "JUDY AND MARY",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_c85ef5780a",
+      "start_seconds": 4740,
+      "end_seconds": 4970,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "微笑みの爆弾",
+      "title_canonical": "微笑みの爆弾",
+      "original_artist": "馬渡松子",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_04d7198cfa",
+      "start_seconds": 5073,
+      "end_seconds": 5280,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "魔訶不思議アドベンチャー!",
+      "title_canonical": "魔訶不思議アドベンチャー!",
+      "original_artist": "高橋洋樹",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "AIrZgpiQky4",
+          "title": "㊗DB40周年!【悟空、ピッコロ、フリーザ】がやって来た!みこちはZ戦士になれるか?ボイス、必殺技付き【ホロライブ切り抜き/さくらみこ/ソウルキャリバー6/ドラゴンボール/宝鐘マリン/白銀ノエル】",
+          "channel_name": "のんびりホロぴっく【ホロライブ切り抜き】",
+          "published_at": null,
+          "duration_seconds": 730,
+          "source_start_seconds": 5073,
+          "attach_type": "track",
+          "track_index": 16,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_356633fbed",
+      "start_seconds": 5423,
+      "end_seconds": 5602,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "君をのせて",
+      "title_canonical": "君をのせて",
+      "original_artist": "井上あずみ",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "03i8cDmn4FI",
+          "title": "【ハモリ】歌が好きすぎるかなたん!過去に船長が歌った「君をのせて」への完璧なハモリを披露する!【ホロライブ切り抜き/天音かなた/宝鐘マリン】",
+          "channel_name": "ホロライブ切り抜きまとめ💫",
+          "published_at": null,
+          "duration_seconds": 254,
+          "source_start_seconds": 5423,
+          "attach_type": "track",
+          "track_index": 17,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "8g60aOyJ8BY",
+          "title": "「君をのせて」アーカイブ船長にハモリを入れるかなた、ルーナエレクトーンをのせて【ホロライブ切り抜き/天音かなた/姫森ルーナ/宝鐘マリン】",
+          "channel_name": "ホロライブ切り抜きまとめ💫",
+          "published_at": null,
+          "duration_seconds": 216,
+          "source_start_seconds": 5423,
+          "attach_type": "track",
+          "track_index": 17,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_a0a2d2078c",
+      "start_seconds": 5711,
+      "end_seconds": 5926,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "いのちの名前",
+      "title_canonical": "いのちの名前",
+      "original_artist": "木村弓",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 19,
+      "song_id": "song_9400c5666c",
+      "start_seconds": 6000,
+      "end_seconds": 6236,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "オリオンをなぞる",
+      "title_canonical": "オリオンをなぞる",
+      "original_artist": "UNISON SQUARE GARDEN",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 20,
+      "song_id": "song_c9d2bc49d4",
+      "start_seconds": 6384,
+      "end_seconds": 6590,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "童話迷宮",
+      "title_canonical": "童話迷宮",
+      "original_artist": "田村ゆかり",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 21,
+      "song_id": "song_77179301cf",
+      "start_seconds": 6710,
+      "end_seconds": 7016,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ETERNAL BLAZE",
+      "title_canonical": "ETERNAL BLAZE",
+      "original_artist": "水樹奈々",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "S9hoZVX1fss",
+          "title": "【水樹奈々】宝鐘マリンが歌う\"ETERNAL BLAZE\"がカッコいい!!【ホロライブ切り抜き/hololive】",
+          "channel_name": "ホロライブ切り抜きSAI【Vtuber切り抜き】",
+          "published_at": null,
+          "duration_seconds": 316,
+          "source_start_seconds": 6710,
+          "attach_type": "track",
+          "track_index": 21,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 22,
+      "song_id": "song_9bb5456042",
+      "start_seconds": 7104,
+      "end_seconds": 7336,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "檄!帝国華撃団",
+      "title_canonical": "檄!帝国華撃団",
+      "original_artist": "真宮寺さくら（横山智佐）＆帝国歌劇団",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 324,
+      "title_zh_tw": "開場問候",
+      "summary_zh_tw": "瑪琳向觀眾打招呼，預告本次為動畫歌曲歌回。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 7336,
+      "end_seconds": 11018,
+      "title_zh_tw": "歌後長篇雜談與SuperChat感謝",
+      "summary_zh_tw": "演唱結束後與觀眾聊天並唸讀SuperChat致謝。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "7_-y5jl1xrE",
+      "title": "【ホロライブ/宝鐘マリン】frog voice カエル ボイス",
+      "channel_name": "ぶなか",
+      "published_at": null,
+      "duration_seconds": 12,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "9GYD6DX5x9c",
+      "title": "マリン船長へのおもしろ無茶振りコメントまとめpart.1【宝鐘マリン/ホロライブ切り抜き】",
+      "channel_name": "毎日マリン!![宝鐘マリン切り抜き]",
+      "published_at": null,
+      "duration_seconds": 262,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "9g_s5ayc5-A",
+      "title": "無所不能的船長,模仿青蛙也輕輕鬆鬆【ホロライブ/宝鐘マリン】",
+      "channel_name": "ぶなか",
+      "published_at": null,
+      "duration_seconds": 119,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Bvd0cQBnxGs",
+      "title": "【宝鐘マリン】リスナーを沸かせたマリン船長のカエルASMR【ホロライブ切り抜き】",
+      "channel_name": "毎日マリン!![宝鐘マリン切り抜き]",
+      "published_at": null,
+      "duration_seconds": 101,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "E8XXeVLSJYg",
+      "title": "【Hololive】Marine is imitate Frog but,like a ASMR ver MMD【Eng sub】",
+      "channel_name": "vtuber translations tv",
+      "published_at": null,
+      "duration_seconds": 26,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "HoilNXjvGDQ",
+      "title": "극혐 괴문서 빨간 슈퍼챗를 신나게 읽어 주는 마린 선장",
+      "channel_name": "홀로라이브 키리누키",
+      "published_at": null,
+      "duration_seconds": 48,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "OTCOPAUQcWM",
+      "title": "リスナーの無茶振りを断れないマリン船長まとめ【宝鐘マリン/ホロライブ切り抜き】",
+      "channel_name": "毎日マリン!![宝鐘マリン切り抜き]",
+      "published_at": null,
+      "duration_seconds": 487,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "RE_epdN81xM",
+      "title": "【Hololive】Marine is imitate Frog but,like a ASMR【Eng sub】",
+      "channel_name": "vtuber translations tv",
+      "published_at": null,
+      "duration_seconds": 104,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "T1DdOFa3bUA",
+      "title": "【vtuber中文】被要求學青蛙叫 船長展現了神奇的舌技【宝鐘マリン】",
+      "channel_name": "MinoとAlexの焼肉屋",
+      "published_at": null,
+      "duration_seconds": 104,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "W7QJIzl21a4",
+      "title": "【宝鐘マリン】這多啦A夢... 船長17歲2.5周目?【Hololive精華/中日字幕】",
+      "channel_name": "猫やんけ",
+      "published_at": null,
+      "duration_seconds": 71,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "XT4IiGCJIW8",
+      "title": "【Vtuber Sub Indo】Marine Tapi Suara Kodok",
+      "channel_name": "VSI",
+      "published_at": null,
+      "duration_seconds": 36,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ZSg5_vsZQao",
+      "title": "船長のベロを巻いて吸った音が完全にリアルなカエルだったww【宝鐘マリン/切り抜き】",
+      "channel_name": "ホロライブ日記",
+      "published_at": null,
+      "duration_seconds": 105,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "gHxmbvQ3TZk",
+      "title": "【謎理論】舌使いが上手すぎて、カエルの鳴き声がリアルすぎる宝鐘マリン【ホロライブ 宝鐘マリン】",
+      "channel_name": "ホロライブ切り抜き速報",
+      "published_at": null,
+      "duration_seconds": 89,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "lLis-iWDJaI",
+      "title": "【宝鐘マリン】ノリノリでオタク怪文書を読むマリン船長【ホロライブ切り抜き】",
+      "channel_name": "毎日マリン!![宝鐘マリン切り抜き]",
+      "published_at": null,
+      "duration_seconds": 48,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "nTe0horDpQw",
+      "title": "【2/10】ホロライブの昨日の見所まとめてみました【桃鈴ねね・桐生ココ・天音かなた・大空スバル・大神ミオ・宝鐘マリン・夏色まつり・獅白ぼたん/ホロライブ切り抜き】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 697,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "wFfaQH2TB4s",
+      "title": "【ホロライブ切り抜き】ドラえもんの歌で世代バレするマリン船長【宝鐘マリン】",
+      "channel_name": "ホロライブ切り抜き【Marine Times】",
+      "published_at": null,
+      "duration_seconds": 40,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "xEibriseYiY",
+      "title": "Matsuri Princess Play, Nene Apex Horror Game, Marine Frog, Botan Invisible Tsunomaki Janken",
+      "channel_name": "subartapov",
+      "published_at": null,
+      "duration_seconds": 268,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "y_VsnZbYWGc",
+      "title": "【宝鐘マリン】無言赤スパに優しさを見せつつ怪文書ネタに巻き込まれて楽しそうな船長【ホロライブ切り抜き】",
+      "channel_name": "ホロぽい動画",
+      "published_at": null,
+      "duration_seconds": 125,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b092",
+  "source_generated_at": "2026-12-14T12:00:00Z"
+}

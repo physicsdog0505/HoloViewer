@@ -1,0 +1,579 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "APoXxcv37GU",
+  "channel_id": "UCZlDXzGoo7d44bwdNObFacg",
+  "channel_name": "Amane Kanata",
+  "group": "JP",
+  "member_status": "graduated",
+  "title": "【3DLIVE】「輪廻転生」/ Amane Kanata 3DLIVE \"Reincarnation\"【#天音かなた4周年LIVE / ホロライブ】",
+  "published_at": "2024-01-06T13:02:57Z",
+  "duration_seconds": 3597,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Amane Kanata"
+  ],
+  "stream_summary_zh_tw": "本場為天音彼方四週年紀念 3D LIVE「輪廻転生」，以「時間跳躍（Time Leap）」為故事主軸，串聯十三首風格橫跨疾走搖滾、Vocaloid 經典、話題動畫曲與全新原創曲的演出。上半場接連帶來〈名前のない怪物〉、〈人生リセットボタン〉、〈初音ミクの消失〉、〈拝啓ドッペルゲンガー〉、〈ココロ〉、〈INTERNET YAMERO〉、〈きゅうくらりん〉、〈ワンダーラスト〉與〈アイドル〉，後半場驚喜連發三首首張專輯收錄原創曲〈ハッピーピープル〉、〈おらくる〉與〈Knock it out!〉，並於重大告知公開全國流通首張個人專輯發售消息，最後以〈メフィスト〉及四週年紀念周邊介紹為整場演出劃下句點。",
+  "track_count": 13,
+  "playable_track_count": 13,
+  "talk_chapter_count": 5,
+  "clip_count": 23,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_a04f560797",
+      "start_seconds": 151,
+      "end_seconds": 465,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "名前のない怪物 | Monster Without A Name",
+      "title_canonical": "名前のない怪物",
+      "original_artist": "EGOIST",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_94ff66b9bc",
+      "start_seconds": 471,
+      "end_seconds": 702,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "人生リセットボタン | Life Reset Button",
+      "title_canonical": "人生リセットボタン",
+      "original_artist": "kemu",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_fee1c2a9e1",
+      "start_seconds": 770,
+      "end_seconds": 1055,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "初音ミクの消失 | Disappearance of Hatsune Miku",
+      "title_canonical": "初音ミクの消失",
+      "original_artist": "cosMo@暴走P",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_a7f7ee4a2d",
+      "start_seconds": 1060,
+      "end_seconds": 1335,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "拝啓ドッペルゲンガー | Dear Doppelganger",
+      "title_canonical": "拝啓ドッペルゲンガー",
+      "original_artist": "kemu",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_08d1e89b69",
+      "start_seconds": 1337,
+      "end_seconds": 1621,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ココロ | Kokoro",
+      "title_canonical": "ココロ",
+      "original_artist": "トラボルタ",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_95f2e65f7d",
+      "start_seconds": 1624,
+      "end_seconds": 1868,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "INTERNET YAMERO",
+      "title_canonical": "INTERNET YAMERO",
+      "original_artist": "Aiobahn feat. KOTOKO",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "4Xl1ll-NwFU",
+          "title": "KANATA INTERNET YAMERO DANCE #shorts",
+          "channel_name": "Mira",
+          "published_at": null,
+          "duration_seconds": 27,
+          "source_start_seconds": 1624,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_0d0e9f59ee",
+      "start_seconds": 1870,
+      "end_seconds": 2094,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "きゅうくらりん | Kyu-kurarin",
+      "title_canonical": "きゅうくらりん",
+      "original_artist": "いよわ",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_b6b2f16c85",
+      "start_seconds": 2095,
+      "end_seconds": 2299,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ワンダーラスト | Wander Last",
+      "title_canonical": "ワンダーラスト",
+      "original_artist": "sasakure.UK",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_561cfeab3f",
+      "start_seconds": 2303,
+      "end_seconds": 2522,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "アイドル | Idol",
+      "title_canonical": "アイドル",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_eb473a10e2",
+      "start_seconds": 2525,
+      "end_seconds": 2742,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ハッピーピープル | Happy People",
+      "title_canonical": "ハッピーピープル",
+      "original_artist": "天音かなた",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": "オリジナル曲",
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_a818635720",
+      "start_seconds": 2747,
+      "end_seconds": 2948,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "おらくる | Oracle",
+      "title_canonical": "おらくる",
+      "original_artist": "天音かなた",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": "オリジナル曲",
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_c9b34e87d7",
+      "start_seconds": 2952,
+      "end_seconds": 3102,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Knock it out!",
+      "title_canonical": "Knock it out!",
+      "original_artist": "天音かなた",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": "オリジナル曲",
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_12d7f12fac",
+      "start_seconds": 3201,
+      "end_seconds": 3437,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "メフィスト | Mephisto",
+      "title_canonical": "メフィスト",
+      "original_artist": "女王蜂",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 106,
+      "title_zh_tw": "開演前待機",
+      "summary_zh_tw": "直播正式開場前的待機畫面與倒數。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 107,
+      "end_seconds": 150,
+      "title_zh_tw": "開場前導影片（OPMV）",
+      "summary_zh_tw": "播放四週年 3D LIVE「輪廻転生」的開場前導動畫，為接下來的時間跳躍故事揭開序幕。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 705,
+      "end_seconds": 769,
+      "title_zh_tw": "開場問候與「輪廻転生」概念說明",
+      "summary_zh_tw": "天音彼方向觀眾打招呼並宣布四週年 3D LIVE 正式展開，說明本場以時間跳躍與人生重來按鈕為核心概念，邀請大家邊欣賞邊思考故事發展與結局。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 3105,
+      "end_seconds": 3200,
+      "title_zh_tw": "三首新原創曲感言與重大告知影片",
+      "summary_zh_tw": "笑稱一口氣連唱三首全新原創曲應該讓大家非常驚喜，隨即在演出尾聲播放重大告知影片，宣布首張個人專輯《Unknown DIVA》全國流通發售。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 3440,
+      "end_seconds": 3597,
+      "title_zh_tw": "四週年紀念周邊介紹與結尾謝幕",
+      "summary_zh_tw": "詳細介紹由おしお老師設計的四週年紀念周邊（壓克力立牌、T 恤、項鍊、鴨舌帽與限量親簽套組），提醒 22:00 開賣並同步首播〈Knock it out!〉MV，最後感謝所有觀眾並道別。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "5O8RPh3gyaQ",
+      "title": "【名前のない怪物】初めの演出めっちゃ鳥肌立った…【天音かなた/PSYCHO-PASS/サイコパス/ホロライブ/切り抜き】",
+      "channel_name": "あいらV【Vtuber切り抜き】",
+      "published_at": null,
+      "duration_seconds": 30,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "85303VlAnvo",
+      "title": "#Shorts【天音彼方】再度爆發的超級長音PP天使~メフィスト~~~!!💫【Hololive/ホロライブ/天音かなた】 | 渣翻譯Vtuber",
+      "channel_name": "R.P.S. Channel",
+      "published_at": null,
+      "duration_seconds": 39,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "BKotNf2Y-tw",
+      "title": "【いつまで続くの!?】かなたんが歌うメフィストの3段階ロングトーンが凄すぎる…【天音かなた/推しの子/女王蜂/QUEEN BEE/ホロライブ/切り抜き】",
+      "channel_name": "あいらV【Vtuber切り抜き】",
+      "published_at": null,
+      "duration_seconds": 31,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "H6_OHVaLPfM",
+      "title": "今年もまた\"かなたんのロングトーンVSみこちの五目並べ敗北RTA\"の切り抜き動画が作られ、かなたんからリンクと共にLINEで煽られたさくらみこw【ホロライブ切り抜き/天音かなた】",
+      "channel_name": "ホロライブ切り抜きSAI【Vtuber切り抜き】",
+      "published_at": null,
+      "duration_seconds": 272,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "IyRiH-VvPCY",
+      "title": "ココロ - トラボルタP【天音かなた/天音彼方/Amane Kanata】【歌詞中文翻譯】",
+      "channel_name": "Fir3k0",
+      "published_at": null,
+      "duration_seconds": 281,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "KhfV9cR7mSI",
+      "title": "メフィスト - 女王蜂 / 推しの子【天音かなた/天音彼方/Amane Kanata】【歌詞中文翻譯】",
+      "channel_name": "Fir3k0",
+      "published_at": null,
+      "duration_seconds": 234,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "MsbfcdguDyU",
+      "title": "Kanata Does It Again, Insane 25 Second Long Note",
+      "channel_name": "Mira",
+      "published_at": null,
+      "duration_seconds": 121,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "OgZMYPGDPvY",
+      "title": "[Clubhouse Games] Kanata gets Stream Sniped, by the CPU",
+      "channel_name": "Iduno",
+      "published_at": null,
+      "duration_seconds": 115,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "QYwQHHMzsVQ",
+      "title": "驚異のスーパーロングトーンで魅せるかなたん【天音かなた/3DLIVE(2024/1/6)】#shorts",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 42,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "SWp8Atfw0Uc",
+      "title": "【いつまで続くの!?】かなたんが歌うメフィストの3段階ロングトーンが凄すぎる…【天音かなた/推しの子/女王蜂/QUEEN BEE/ホロライブ/切り抜き】",
+      "channel_name": "あいらV【Vtuber切り抜き】",
+      "published_at": null,
+      "duration_seconds": 36,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "XLmp_czErDM",
+      "title": "게임 엔딩을 보며 울었는데 게임을 만든 사람이 곡을 써줬다",
+      "channel_name": "하땃쥐 Hatachi",
+      "published_at": null,
+      "duration_seconds": 32,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "dhD8si6CUzk",
+      "title": "Holo四名歌姬的超長音震撼耳朵饗宴..#shorts #short",
+      "channel_name": "秋元カイ",
+      "published_at": null,
+      "duration_seconds": 59,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "gDB4OmPI18Y",
+      "title": "人生リセットボタン - kemu【天音かなた/天音彼方/Amane Kanata】【歌詞中文翻譯】",
+      "channel_name": "Fir3k0",
+      "published_at": null,
+      "duration_seconds": 230,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "hSMQKicMsq8",
+      "title": "【検証】かなたんが歌うメフィストの3段階ロングトーンが凄すぎたので秒数を測ってみた【天音かなた/推しの子/女王蜂/QUEEN BEE/ホロライブ/切り抜き】",
+      "channel_name": "あいらV【Vtuber切り抜き】",
+      "published_at": null,
+      "duration_seconds": 31,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "hZNSYFeUjjU",
+      "title": "初音ミクの消失 - cosMo@暴走P【天音かなた/天音彼方/Amane Kanata】【歌詞中文翻譯】",
+      "channel_name": "Fir3k0",
+      "published_at": null,
+      "duration_seconds": 289,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "jgJCqQlfp50",
+      "title": "Thank you, Amane Kanata! 【Tribute MV】",
+      "channel_name": "Boubon Clipper Ch.",
+      "published_at": null,
+      "duration_seconds": 199,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "mK0vWroX3_M",
+      "title": "【 メフィスト  / ORIO 】 ( 常闇トワ / 天音かなた ) #メフィスト #常闇トワ  #天音かなた #hololive #shorts",
+      "channel_name": "星火(セイカ) Clip",
+      "published_at": null,
+      "duration_seconds": 60,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "nIJASx7MMOI",
+      "title": "きゅうくらりん - いよわ【天音かなた/天音彼方/Amane Kanata】【歌詞中文翻譯】",
+      "channel_name": "Fir3k0",
+      "published_at": null,
+      "duration_seconds": 221,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ohtjW0PDqw4",
+      "title": "🌈【にじホロ違いシリーズ】細かすぎるにじさんじとホロライブの声真似の違いpart1【宝鐘マリン/える/夏色まつり/竜胆尊/天音かなた/叶/桐生ココ/黛灰/猫又おかゆ/笹木咲/大空スバル/切り抜き】",
+      "channel_name": "あいらV【Vtuber切り抜き】",
+      "published_at": null,
+      "duration_seconds": 696,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "swOZPrt_6E0",
+      "title": "ホロプロ並べてみた 3Dライブ編 Part4【ホロライブ/ホロスターズ切り抜き】",
+      "channel_name": "Sammy-ホロプロ切り抜き",
+      "published_at": null,
+      "duration_seconds": 466,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "wL94IJaXhXo",
+      "title": "【にじホロ】天音かなたとえるの初音ミクの消失の違い【ホロライブ/にじさんじ/切り抜き】",
+      "channel_name": "あいらV【Vtuber切り抜き】",
+      "published_at": null,
+      "duration_seconds": 67,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "wu0drsI3cyg",
+      "title": "Kanata's long tone(2024) VS Miko's Gomoku RTA #Shorts",
+      "channel_name": "hololive clipland EN",
+      "published_at": null,
+      "duration_seconds": 41,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b003",
+  "source_generated_at": "2026-12-14T05:05:00Z"
+}

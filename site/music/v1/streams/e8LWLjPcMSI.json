@@ -1,0 +1,182 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "e8LWLjPcMSI",
+  "channel_id": "UC1uv2Oq6kNxgATlCiez59hw",
+  "channel_name": "Tokoyami Towa",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠 / Singing Stream】お久しぶりに、歌う、ようですね！！２０時に動画上がります！【常闇トワ/ホロライブ】",
+  "published_at": "2023-11-26T11:04:18Z",
+  "duration_seconds": 3535,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Tokoyami Towa"
+  ],
+  "stream_summary_zh_tw": "常闇トワ久違的個人歌回，雖然當天因過敏鼻塞且伴奏軟體一度故障，仍一邊自行挑選曲目一邊穩定發揮，演唱《EYE》、《I'm a mess》、《イマジネーション》、《エンヴィキャットウォーク》等搖滾與 Vocaloid 曲目，最後以原創曲《Twilight》收尾並預告晚間將公開新影片。",
+  "track_count": 8,
+  "playable_track_count": 8,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_8a8860c2f3",
+      "start_seconds": 597,
+      "end_seconds": 717,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "EYE",
+      "title_canonical": "EYE",
+      "original_artist": "Kanaria",
+      "singers": [
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_bd65b6474c",
+      "start_seconds": 918,
+      "end_seconds": 1169,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "I'm a mess",
+      "title_canonical": "I'm a mess",
+      "original_artist": "MY FIRST STORY",
+      "singers": [
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_a9aa6d8a72",
+      "start_seconds": 1303,
+      "end_seconds": 1475,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "イマジネーション",
+      "title_canonical": "イマジネーション",
+      "original_artist": "SPYAIR",
+      "singers": [
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_682e0108a6",
+      "start_seconds": 1615,
+      "end_seconds": 1805,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "エンヴィキャットウォーク",
+      "title_canonical": "エンヴィキャットウォーク",
+      "original_artist": "トーマ feat. 初音ミク",
+      "singers": [
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_cd476d8056",
+      "start_seconds": 2005,
+      "end_seconds": 2248,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "サリシノハラ",
+      "title_canonical": "サリシノハラ",
+      "original_artist": "みきとP feat. 初音ミク",
+      "singers": [
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_825bf661a1",
+      "start_seconds": 2445,
+      "end_seconds": 2668,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "SHAMROCK",
+      "title_canonical": "SHAMROCK",
+      "original_artist": "UVERworld",
+      "singers": [
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_41401d36af",
+      "start_seconds": 2890,
+      "end_seconds": 3088,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ハレンチ",
+      "title_canonical": "ハレンチ",
+      "original_artist": "ちゃんみな",
+      "singers": [
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_eab322902a",
+      "start_seconds": 3255,
+      "end_seconds": 3418,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Twilight",
+      "title_canonical": "Twilight",
+      "original_artist": "常闇トワ",
+      "singers": [
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 596,
+      "title_zh_tw": "開場問候與喉嚨狀況說明",
+      "summary_zh_tw": "常闇トワ向久違的歌回觀眾打招呼，聊起最近過敏鼻音重與歌單程式突然無法使用的插曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1806,
+      "end_seconds": 2004,
+      "title_zh_tw": "中場雜談：快歌挑戰感想",
+      "summary_zh_tw": "唱完高難度快歌後喘口氣，與聊天室互動並現場挑選接下來的曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 3419,
+      "end_seconds": 3534,
+      "title_zh_tw": "結尾感想與晚上影片預告",
+      "summary_zh_tw": "唱完原創曲《Twilight》後感謝大家陪伴，提醒觀眾晚上 20 點將有新影片公開。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b008",
+  "source_generated_at": "2026-12-14T06:45:00Z"
+}

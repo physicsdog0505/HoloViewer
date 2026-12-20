@@ -1,0 +1,663 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "YkD90UrOkuE",
+  "channel_id": "UCHsx4Hqa-1ORjQTh9TYDhww",
+  "channel_name": "Takanashi Kiara",
+  "group": "EN",
+  "member_status": "active",
+  "title": "【SURPRISE】Karaoke With A Twist! (Archived) #kfp #キアライブ",
+  "published_at": "2022-07-16T20:04:24Z",
+  "duration_seconds": 6926,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Takanashi Kiara"
+  ],
+  "stream_summary_zh_tw": "小鳥遊琪亞拉於 2022 年 7 月 16 日舉辦的「附帶驚喜」有留檔歌回直播。中場正式公開全新側馬尾髮型造型，整場除了熱唱〈からくりピエロ〉、〈うたかた花火〉、〈NO,Thank You!〉與〈4BLOOD〉等 16 首曲目（含多次挑戰 Kobo 原創曲〈Mantra Hujan〉以及〈メルト〉、〈ワールドイズマイン〉兩首安可曲）外，也特別獻唱〈渡良瀬橋〉、〈さくら満開〉與〈Astrogirl〉三首歌曲向即將畢業的九十九佐命溫情致意。",
+  "track_count": 16,
+  "playable_track_count": 16,
+  "talk_chapter_count": 16,
+  "clip_count": 19,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_2ee003a8ae",
+      "start_seconds": 551,
+      "end_seconds": 775,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "からくりピエロ",
+      "title_canonical": "からくりピエロ",
+      "original_artist": "40mP",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_26becf679c",
+      "start_seconds": 960,
+      "end_seconds": 1205,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "うるわしきひと",
+      "title_canonical": "うるわしきひと",
+      "original_artist": "いきものがかり",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_85970312af",
+      "start_seconds": 1479,
+      "end_seconds": 1710,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "愛の園〜Touch My Heart!〜",
+      "title_canonical": "愛の園〜Touch My Heart!〜",
+      "original_artist": "モーニング娘。おとめ組",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_e11e35f75a",
+      "start_seconds": 1977,
+      "end_seconds": 2065,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Mantra Hujan",
+      "title_canonical": "Mantra Hujan",
+      "original_artist": "Kobo Kanaeru",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": "第 1 次嘗試",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_e11e35f75a",
+      "start_seconds": 2133,
+      "end_seconds": 2225,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Mantra Hujan",
+      "title_canonical": "Mantra Hujan",
+      "original_artist": "Kobo Kanaeru",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": "第 2 次嘗試",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_1b51587152",
+      "start_seconds": 2340,
+      "end_seconds": 2680,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "うたかた花火",
+      "title_canonical": "うたかた花火",
+      "original_artist": "supercell",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_e11e35f75a",
+      "start_seconds": 2799,
+      "end_seconds": 2885,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Mantra Hujan",
+      "title_canonical": "Mantra Hujan",
+      "original_artist": "Kobo Kanaeru",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": "第 3 次為 Kobo 加油演唱",
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_de9aa806ae",
+      "start_seconds": 3133,
+      "end_seconds": 3367,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "NO,Thank You!",
+      "title_canonical": "NO,Thank You!",
+      "original_artist": "放課後ティータイム",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_404513169e",
+      "start_seconds": 3480,
+      "end_seconds": 3695,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ファッションモンスター",
+      "title_canonical": "ファッションモンスター",
+      "original_artist": "きゃりーぱみゅぱみゅ",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_e6d13da20b",
+      "start_seconds": 4018,
+      "end_seconds": 4205,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Violet",
+      "title_canonical": "Violet",
+      "original_artist": "Ninomae Ina'nis",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": "新髮型公開後首唱",
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_e88239a252",
+      "start_seconds": 4320,
+      "end_seconds": 4539,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "渡良瀬橋",
+      "title_canonical": "渡良瀬橋",
+      "original_artist": "森高千里",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": "獻給九十九佐命的致意曲 1",
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_78d596069a",
+      "start_seconds": 4703,
+      "end_seconds": 5069,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "さくら満開",
+      "title_canonical": "さくら満開",
+      "original_artist": "モーニング娘。さくら組",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": "獻給九十九佐命的致意曲 2",
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_c134e026bc",
+      "start_seconds": 5249,
+      "end_seconds": 5465,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Astrogirl",
+      "title_canonical": "Astrogirl",
+      "original_artist": "Tsukumo Sana",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": "獻給九十九佐命的致意曲 3（5249 秒短暫重開，5321 秒起完整演唱）",
+      "clips": [
+        {
+          "clip_video_id": "qXdvS7MvOUs",
+          "title": "🎵츠쿠모 사나 - Astrogirl (7인 서라운드 매쉬업)",
+          "channel_name": "요리사 클립 Yorisa",
+          "published_at": null,
+          "duration_seconds": 191,
+          "source_start_seconds": 5249,
+          "attach_type": "track",
+          "track_index": 13,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_9eff796d59",
+      "start_seconds": 5591,
+      "end_seconds": 5787,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "4BLOOD",
+      "title_canonical": "4BLOOD",
+      "original_artist": "KIRA feat. 初音ミク",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_36296c25d3",
+      "start_seconds": 5844,
+      "end_seconds": 6095,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "メルト",
+      "title_canonical": "メルト",
+      "original_artist": "supercell feat. 初音ミク",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": "安可第 1 曲",
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_0b407a6c74",
+      "start_seconds": 6139,
+      "end_seconds": 6385,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ワールドイズマイン",
+      "title_canonical": "ワールドイズマイン",
+      "original_artist": "supercell feat. 初音ミク",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": "安可第 2 曲",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 266,
+      "end_seconds": 550,
+      "title_zh_tw": "開場問候、麥克風調整與驚喜預告",
+      "summary_zh_tw": "向 KFP 員工問候並微調麥克風設定，預告本場歌回稍後會有一個驚喜公開。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 775,
+      "end_seconds": 959,
+      "title_zh_tw": "洗碗機 Susan 插曲與選曲分享",
+      "summary_zh_tw": "提到家中洗碗機發生的小插曲，並分享下一首生物股長歌曲的選曲原因。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1205,
+      "end_seconds": 1478,
+      "title_zh_tw": "生物股長與早安少女組話題",
+      "summary_zh_tw": "聊到對生物股長及早安少女組的喜愛，接著準備演唱〈愛の園〜Touch My Heart!〜〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1710,
+      "end_seconds": 1976,
+      "title_zh_tw": "準備印尼語歌曲〈Mantra Hujan〉",
+      "summary_zh_tw": "挑戰演唱 Kobo Kanaeru 的印尼語原創曲〈Mantra Hujan〉並確認發音。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2065,
+      "end_seconds": 2132,
+      "title_zh_tw": "發音確認與重唱準備",
+      "summary_zh_tw": "調整節拍與歌詞發音，決定再試唱一次〈Mantra Hujan〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2225,
+      "end_seconds": 2339,
+      "title_zh_tw": "supercell 歌曲解禁預告",
+      "summary_zh_tw": "宣布取得授權可以演唱 supercell 歌曲，預告帶來〈うたかた花火〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 2680,
+      "end_seconds": 2798,
+      "title_zh_tw": "為 Kobo 再唱一次",
+      "summary_zh_tw": "看到聊天室討論後決定第三次演唱〈Mantra Hujan〉為 Kobo 應援。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 2885,
+      "end_seconds": 3132,
+      "title_zh_tw": "為 Kobo 加油與準備《K-ON!》曲目",
+      "summary_zh_tw": "為 Kobo 獻上鼓勵後，預告下一首演唱《K-ON!》片尾曲〈NO,Thank You!〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 3367,
+      "end_seconds": 3479,
+      "title_zh_tw": "倒數驚喜公開準備",
+      "summary_zh_tw": "預告唱完下一首歌後就要揭曉本次直播的大驚喜。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 3695,
+      "end_seconds": 4017,
+      "title_zh_tw": "全新側馬尾髮型驚喜揭曉與細節展示",
+      "summary_zh_tw": "正式公開全新側馬尾髮型，近距離展示髮飾與造型細節並回應聊天室熱烈反應。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 4205,
+      "end_seconds": 4319,
+      "title_zh_tw": "獻給 Sana 的 3 首歌預告",
+      "summary_zh_tw": "氣氛轉為溫柔感性，預告接下來將連續演唱 3 首獻給九十九佐命的歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 12,
+      "start_seconds": 4539,
+      "end_seconds": 4702,
+      "title_zh_tw": "對 Sana 的回憶與感想",
+      "summary_zh_tw": "分享與 Sana 相處的回憶與對畢業消息的不捨，並準備演唱〈さくら満開〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 13,
+      "start_seconds": 5069,
+      "end_seconds": 5248,
+      "title_zh_tw": "喉嚨狀況調整",
+      "summary_zh_tw": "情緒激動後喝水調整喉嚨狀態，準備演唱〈Astrogirl〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 14,
+      "start_seconds": 5465,
+      "end_seconds": 5590,
+      "title_zh_tw": "本篇最後一曲預告",
+      "summary_zh_tw": "平復心情後預告本篇最後一首將演唱 KIRA 的〈4BLOOD〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 15,
+      "start_seconds": 5787,
+      "end_seconds": 5843,
+      "title_zh_tw": "安可呼聲",
+      "summary_zh_tw": "回應觀眾安可請求，進入 supercell 初音未來經典安可時間。",
+      "clips": []
+    },
+    {
+      "chapter_index": 16,
+      "start_seconds": 6385,
+      "end_seconds": 6730,
+      "title_zh_tw": "結尾感言與下週行程說明",
+      "summary_zh_tw": "感謝觀眾陪伴度過驚喜滿滿的歌回，說明下週直播行程並再次展示新髮型後道別。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "-gsZDOLxQkk",
+      "title": "Kobo is Really Proud of Her Mommy Kiwawa. [Kiara Takanashi/Kobo Kanaeru]",
+      "channel_name": "Satsumaimo Ch.",
+      "published_at": null,
+      "duration_seconds": 81,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "2HEirxfPxuM",
+      "title": "Oh no Kiara Has the Anime Mom hair Style Now... (Hololive)",
+      "channel_name": "Whatopia",
+      "published_at": null,
+      "duration_seconds": 49,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "5-G715Ycnq4",
+      "title": "Kiara's NEW Mommy Hairstyle Has KFP Worried...",
+      "channel_name": "Alpha.K",
+      "published_at": null,
+      "duration_seconds": 83,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "66ngml2n4Bg",
+      "title": "Takamori - Mantra Hujan by Kobo Kanaeru (Mommy Kiwawa x Mori Uncle Dad) [ID/EN Lyric]",
+      "channel_name": "Ninja Shark clips",
+      "published_at": null,
+      "duration_seconds": 109,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "78AgoVI2bv8",
+      "title": "NGL Kiara's New Hairstyle Looks Her More Mommy! | Best Of Takanashi Kiara #4",
+      "channel_name": "AceQrown",
+      "published_at": null,
+      "duration_seconds": 1520,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "7EGoUETtncM",
+      "title": "𝐎𝐡 𝐠𝐨𝐝 𝐦𝐨𝐦𝐦𝐲 𝐊𝐢𝐰𝐚𝐰𝐚",
+      "channel_name": "Aiko Okonomiyaki",
+      "published_at": null,
+      "duration_seconds": 40,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "H_aY_fELKxA",
+      "title": "단명...이 아니라 여신컷 키아라!!",
+      "channel_name": "하땃쥐 Hatachi",
+      "published_at": null,
+      "duration_seconds": 96,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "L0RVXIJ9GKA",
+      "title": "HoloEN Moments That Make Me Lose MORE Braincells... - HoloCap #10",
+      "channel_name": "Alpha.K",
+      "published_at": null,
+      "duration_seconds": 1240,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Qn9t-oNXbjk",
+      "title": "Kiara sings Kobo's song [Mantra Hujan] in front of Kobo",
+      "channel_name": "Pamomi",
+      "published_at": null,
+      "duration_seconds": 167,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Silw_YNu-7M",
+      "title": "Make Use of the Time You Have With People",
+      "channel_name": "KFP y Basuras Varias [Sub Esp]",
+      "published_at": null,
+      "duration_seconds": 142,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "TXhBt5yfJ7s",
+      "title": "[7월 3주차] 주간 홀로라이브 하이라이트",
+      "channel_name": "하땃쥐 Hatachi",
+      "published_at": null,
+      "duration_seconds": 1157,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "aeOIxZDcV1c",
+      "title": "𝙒𝙝𝙚𝙣 𝙔𝙤𝙪 𝘿𝙤𝙣'𝙩 𝙉𝙤𝙩𝙞𝙘𝙚 𝙃𝙚𝙧 𝙉𝙚𝙬 𝙃𝙖𝙞𝙧𝙨𝙩𝙮𝙡𝙚【Takanashi Kiara / Hololive EN】",
+      "channel_name": "Pudding Ch.",
+      "published_at": null,
+      "duration_seconds": 91,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "bhrft8tMzyw",
+      "title": "Kiara Surprised Everyone with her Mommy Hairstyle 【Takanashi Kiara / HololiveEN】",
+      "channel_name": "Sashimi Clips",
+      "published_at": null,
+      "duration_seconds": 49,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ePlAD0_w_GM",
+      "title": "【 Hololive 中文精華】火雞的新髮型 ! 可以復活的Kiara 換上死亡媽媽髮型 ? 【 HololiveEN】【Takanashi Kiara】",
+      "channel_name": "Holoの回転する烤🍖機",
+      "published_at": null,
+      "duration_seconds": 126,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "lQ-zWZHCc_4",
+      "title": "新髮型讓Kiara直接變成人妻,雖然很漂亮但觀眾都認為這髮型有那麼一點「死亡Flag」的味道(ﾟ∀ﾟ;)【Kiara】【Hololive/ホロライブ】【vtuber中文字幕】",
+      "channel_name": "Hololive大好き台湾勢",
+      "published_at": null,
+      "duration_seconds": 90,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "mBQ3HWiV6JQ",
+      "title": "점장님의 새로운 헤어스타일 공개!!",
+      "channel_name": "도샤메 DO_SHA-MEH",
+      "published_at": null,
+      "duration_seconds": 223,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "wNsQK-GbMts",
+      "title": "キアラ 新髪型を披露するもファンからの意外な反応に困惑【ホロライブEN切り抜き/翻訳/小鳥遊キアラ】",
+      "channel_name": "ホロペペローニ(Holo Pepeloni)ホロライブEN・ホロスタEN翻訳切り抜き",
+      "published_at": null,
+      "duration_seconds": 124,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "yBveoAAG6L8",
+      "title": "Kiara's New Hairstyle Is A Death Flag?!",
+      "channel_name": "Another Hololive Clip Channel",
+      "published_at": null,
+      "duration_seconds": 81,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b043",
+  "source_generated_at": "2026-12-14T09:06:00Z"
+}

@@ -1,0 +1,118 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "zTERqHrZPA8",
+  "channel_id": "UCdn5BQ06XqgXoAxIhbqw5Rg",
+  "channel_name": "Shirakami Fubuki",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【３０分】あさのうたわく。【ホロライブ/白上フブキ】",
+  "published_at": "2021-10-23T22:19:55Z",
+  "duration_seconds": 1970,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Shirakami Fubuki"
+  ],
+  "stream_summary_zh_tw": "白上吹雪於早晨舉行的 30 分鐘輕快晨間歌回。全場共演唱 4 首曲目，前半段帶來平井堅的《魔法って言っていいかな?》、Spitz《空も飛べるはず》與吉卜力經典《風になる》等溫暖治癒系歌曲，最後則以高難度快嘴 Vocaloid 名曲《脳漿炸裂ガール》炒熱氣氛作結。",
+  "track_count": 4,
+  "playable_track_count": 4,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_35e132fca6",
+      "start_seconds": 325,
+      "end_seconds": 559,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "魔法って言っていいかな?",
+      "title_canonical": "魔法って言っていいかな?",
+      "original_artist": "平井堅",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_57a45edc16",
+      "start_seconds": 671,
+      "end_seconds": 859,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "空も飛べるはず",
+      "title_canonical": "空も飛べるはず",
+      "original_artist": "スピッツ",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_c20b76eae8",
+      "start_seconds": 1273,
+      "end_seconds": 1518,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "風になる",
+      "title_canonical": "風になる",
+      "original_artist": "つじあやの",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_5139b3d681",
+      "start_seconds": 1662,
+      "end_seconds": 1858,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "脳漿炸裂ガール",
+      "title_canonical": "脳漿炸裂ガール",
+      "original_artist": "れるりり feat. 初音ミク & GUMI",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 6,
+      "end_seconds": 324,
+      "title_zh_tw": "早安問候與晨間歌回開場",
+      "summary_zh_tw": "向早起的觀眾道早安，說明這是一場約 30 分鐘的早晨歌回並調整音效。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 860,
+      "end_seconds": 1272,
+      "title_zh_tw": "中場雜談與歌單閒聊",
+      "summary_zh_tw": "演唱兩首抒情曲後與觀眾聊天互動，挑選下一首想唱的歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1859,
+      "end_seconds": 1961,
+      "title_zh_tw": "結尾道別",
+      "summary_zh_tw": "唱完壓軸快歌後感謝觀眾收聽，祝福大家有美好的一天。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b067",
+  "source_generated_at": "2026-12-14T09:15:00Z"
+}

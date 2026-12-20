@@ -1,0 +1,166 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "DdzPR8WX27E",
+  "channel_id": "UCAWSyEs_Io8MtpY3m-zqILA",
+  "channel_name": "Momosuzu Nene",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】こどもの日！！！！！！！！！！！【 桃鈴ねね / hololive 】",
+  "published_at": "2025-05-05T10:19:38Z",
+  "duration_seconds": 4400,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Momosuzu Nene"
+  ],
+  "stream_summary_zh_tw": "本場為桃鈴音音於兒童節舉辦的歌回，前半段演唱《マル・マル・モリ・モリ！》、《踊》、《千の夜をこえて》、《ちゅ、多様性。》、《ハッピーシンセサイザ》與《恋は渾沌の隷也》共六首歌曲，並穿插英語宣傳訂閱與動畫台詞互動；中後段起同時視聽同期成員博衣小夜璃的新衣裝發表，最後進入周邊宣傳與超級留言讀唸雜談。",
+  "track_count": 6,
+  "playable_track_count": 6,
+  "talk_chapter_count": 5,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_e532923ee4",
+      "start_seconds": 336,
+      "end_seconds": 572,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "マル・マル・モリ・モリ！",
+      "title_canonical": "マル・マル・モリ・モリ！",
+      "original_artist": "薫と友樹、たまにムック。",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_79e7f1c82f",
+      "start_seconds": 636,
+      "end_seconds": 855,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "踊",
+      "title_canonical": "踊",
+      "original_artist": "Ado",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_bdf78cfc81",
+      "start_seconds": 1015,
+      "end_seconds": 1300,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "千の夜をこえて",
+      "title_canonical": "千の夜をこえて",
+      "original_artist": "Aqua Timez",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_04df1c3141",
+      "start_seconds": 1556,
+      "end_seconds": 1745,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ちゅ、多様性。",
+      "title_canonical": "ちゅ、多様性。",
+      "original_artist": "ano",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_abcd0b86e2",
+      "start_seconds": 1775,
+      "end_seconds": 2016,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ハッピーシンセサイザ",
+      "title_canonical": "ハッピーシンセサイザ",
+      "original_artist": "EasyPop",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_dec6354186",
+      "start_seconds": 2165,
+      "end_seconds": 2405,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "恋は渾沌の隷也",
+      "title_canonical": "恋は渾沌の隷也",
+      "original_artist": "後ろから這いより隊G",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 335,
+      "title_zh_tw": "開場問候與 128 萬訂閱感言",
+      "summary_zh_tw": "桃鈴音音向觀眾打招呼，分享一早被尾丸波爾卡叫醒的趣事，並感謝大家支持讓頻道達成 128 萬訂閱，接著配合兒童節主題展開歌回。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 856,
+      "end_seconds": 1014,
+      "title_zh_tw": "海外觀眾互動與兒童節閒聊",
+      "summary_zh_tw": "演唱完畢後用英語與韓語向海外觀眾問候，感謝新加入會員的觀眾並聊到兒童節話題，隨後準備演唱下一首動畫歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1301,
+      "end_seconds": 1555,
+      "title_zh_tw": "鬼道台詞挑戰與英語宣傳訂閱",
+      "summary_zh_tw": "唱完《千の夜をこえて》後嘗試背誦《BLEACH 死神》鬼道台詞卻一時忘詞，接著用英語向海外觀眾熱情宣傳訂閱與分享頻道。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2017,
+      "end_seconds": 2164,
+      "title_zh_tw": "預告觀看博衣小夜璃新衣裝發表",
+      "summary_zh_tw": "注意到博衣小夜璃即將公開新衣裝的直播畫面後邊猜測造型與配色，邊決定趁揭曉前再演唱一首炒熱氣氛的歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2406,
+      "end_seconds": 4399,
+      "title_zh_tw": "新衣裝同時視聽、周邊宣傳與超級留言讀唸",
+      "summary_zh_tw": "全程同時視聽博衣小夜璃多階段新衣裝發表並熱烈互動，隨後提醒個人周邊預購即將截止，最後進入超級留言讀唸與談話時間，分享想拍攝英語和寵物短片的計畫後道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w2-b022",
+  "source_generated_at": "2026-12-14T02:30:00Z"
+}

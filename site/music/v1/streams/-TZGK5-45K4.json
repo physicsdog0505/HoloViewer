@@ -1,0 +1,1742 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "-TZGK5-45K4",
+  "channel_id": "UCENwRMx5Yh42zWpzURebzTw",
+  "channel_name": "La+ Darknesss",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】１０８曲歌う❕SINGING❕ 【ラプラス・ダークネス/ホロライブ】",
+  "published_at": "2024-12-30T16:30:51Z",
+  "duration_seconds": 11586,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "partial_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "ラプラス・ダークネス"
+  ],
+  "stream_summary_zh_tw": "ラプラス・ダークネス挑戰按照あいうえお順演唱 108 首歌曲的耐久歌回，每首以副歌為主節奏明快，涵蓋大量 Vocaloid、動畫歌曲、J-POP 與 hololive 原創曲。",
+  "track_count": 106,
+  "playable_track_count": 106,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_8a8860c2f3",
+      "start_seconds": 417,
+      "end_seconds": 465,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "EYE",
+      "title_canonical": "EYE",
+      "original_artist": "Kanaria",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_481c57f133",
+      "start_seconds": 475,
+      "end_seconds": 560,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "愛言葉Ⅳ",
+      "title_canonical": "愛言葉Ⅳ",
+      "original_artist": "DECO*27",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_1e20ec7d36",
+      "start_seconds": 573,
+      "end_seconds": 635,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "アイデンティティ",
+      "title_canonical": "アイデンティティ",
+      "original_artist": "Kanaria",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_561cfeab3f",
+      "start_seconds": 641,
+      "end_seconds": 730,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "アイドル",
+      "title_canonical": "アイドル",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_a2e42bf831",
+      "start_seconds": 750,
+      "end_seconds": 840,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "アイのシナリオ",
+      "title_canonical": "アイのシナリオ",
+      "original_artist": "CHiCO with HoneyWorks",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_a7e07ffb45",
+      "start_seconds": 853,
+      "end_seconds": 940,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "愛を伝えたいだとか",
+      "title_canonical": "愛を伝えたいだとか",
+      "original_artist": "あいみょん",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_fd445bbcae",
+      "start_seconds": 943,
+      "end_seconds": 1043,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "愛をこめて花束を",
+      "title_canonical": "愛をこめて花束を",
+      "original_artist": "Superfly",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_63331c0df0",
+      "start_seconds": 1050,
+      "end_seconds": 1161,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "アウトサイダー",
+      "title_canonical": "アウトサイダー",
+      "original_artist": "Eve",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_9216843041",
+      "start_seconds": 1171,
+      "end_seconds": 1235,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "赤いスイートピー",
+      "title_canonical": "赤いスイートピー",
+      "original_artist": "松田聖子",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_5c521ec78d",
+      "start_seconds": 1276,
+      "end_seconds": 1330,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "悪魔の踊り方",
+      "title_canonical": "悪魔の踊り方",
+      "original_artist": "キタニタツヤ",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_ae30dac9cf",
+      "start_seconds": 1340,
+      "end_seconds": 1415,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "again",
+      "title_canonical": "again",
+      "original_artist": "YUI",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_f8d69f96bc",
+      "start_seconds": 1442,
+      "end_seconds": 1550,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "明日も",
+      "title_canonical": "明日も",
+      "original_artist": "SHISHAMO",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_63c8d9371f",
+      "start_seconds": 1580,
+      "end_seconds": 1651,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "アニマル",
+      "title_canonical": "アニマル",
+      "original_artist": "DECO*27",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_df6422225b",
+      "start_seconds": 1671,
+      "end_seconds": 1770,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "unravel",
+      "title_canonical": "unravel",
+      "original_artist": "TK from 凛として時雨",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_f5c5d57b6a",
+      "start_seconds": 1800,
+      "end_seconds": 1865,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "いーあるふぁんくらぶ",
+      "title_canonical": "いーあるふぁんくらぶ",
+      "original_artist": "みきとP",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_6f52deb7f7",
+      "start_seconds": 1903,
+      "end_seconds": 1961,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "言って。",
+      "title_canonical": "言って。",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_374a5525d2",
+      "start_seconds": 1990,
+      "end_seconds": 2070,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "うまぴょい伝説",
+      "title_canonical": "うまぴょい伝説",
+      "original_artist": "ウマ娘 プリティーダービー",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_b4ca1417a3",
+      "start_seconds": 2080,
+      "end_seconds": 2160,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "うっせぇわ",
+      "title_canonical": "うっせぇわ",
+      "original_artist": "Ado",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 19,
+      "song_id": "song_da4f78df9b",
+      "start_seconds": 2190,
+      "end_seconds": 2252,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "エバ",
+      "title_canonical": "エバ",
+      "original_artist": "柊キライ",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 20,
+      "song_id": "song_737e930feb",
+      "start_seconds": 2270,
+      "end_seconds": 2330,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "-ERROR",
+      "title_canonical": "-ERROR",
+      "original_artist": "niki",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 21,
+      "song_id": "song_9fd3dc8825",
+      "start_seconds": 2366,
+      "end_seconds": 2420,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "エンヴィーベイビー",
+      "title_canonical": "エンヴィーベイビー",
+      "original_artist": "Kanaria",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 22,
+      "song_id": "song_3e1b9310ae",
+      "start_seconds": 2546,
+      "end_seconds": 2600,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Overdose",
+      "title_canonical": "Overdose",
+      "original_artist": "なとり",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 23,
+      "song_id": "song_5df08926d6",
+      "start_seconds": 2621,
+      "end_seconds": 2683,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "オートファジー",
+      "title_canonical": "オートファジー",
+      "original_artist": "柊キライ",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 24,
+      "song_id": "song_1759cb807d",
+      "start_seconds": 2701,
+      "end_seconds": 2790,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "おじゃま虫",
+      "title_canonical": "おじゃま虫",
+      "original_artist": "DECO*27",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 25,
+      "song_id": "song_6c01255c9d",
+      "start_seconds": 2805,
+      "end_seconds": 2900,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "乙女解剖",
+      "title_canonical": "乙女解剖",
+      "original_artist": "DECO*27",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 26,
+      "song_id": "song_33255cfb0a",
+      "start_seconds": 2925,
+      "end_seconds": 2980,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "オトナブルー",
+      "title_canonical": "オトナブルー",
+      "original_artist": "新しい学校のリーダーズ",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 27,
+      "song_id": "song_c4174d88ed",
+      "start_seconds": 3005,
+      "end_seconds": 3081,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "お願いマッスル",
+      "title_canonical": "お願いマッスル",
+      "original_artist": "紗倉ひびき(ファイルーズあい) & 街雄鳴造(石川界人)",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 28,
+      "song_id": "song_084d81af9a",
+      "start_seconds": 3111,
+      "end_seconds": 3172,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "おやすみ泣き声、さよなら歌姫",
+      "title_canonical": "おやすみ泣き声、さよなら歌姫",
+      "original_artist": "クリープハイプ",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 29,
+      "song_id": "song_b586542568",
+      "start_seconds": 3201,
+      "end_seconds": 3240,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "俺ら東京さ行ぐだ",
+      "title_canonical": "俺ら東京さ行ぐだ",
+      "original_artist": "吉幾三",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 30,
+      "song_id": "song_9d14188033",
+      "start_seconds": 3254,
+      "end_seconds": 3315,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "怪獣の花唄",
+      "title_canonical": "怪獣の花唄",
+      "original_artist": "Vaundy",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 31,
+      "song_id": "song_9ed4c2ec11",
+      "start_seconds": 3341,
+      "end_seconds": 3400,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "廻廻奇譚",
+      "title_canonical": "廻廻奇譚",
+      "original_artist": "Eve",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 32,
+      "song_id": "song_4dc526b546",
+      "start_seconds": 3421,
+      "end_seconds": 3500,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "紅蓮華",
+      "title_canonical": "紅蓮華",
+      "original_artist": "LiSA",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 33,
+      "song_id": "song_5c17ba9a6c",
+      "start_seconds": 3510,
+      "end_seconds": 3615,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "女の子は誰でも",
+      "title_canonical": "女の子は誰でも",
+      "original_artist": "東京事変",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 34,
+      "song_id": "song_7947ed93e2",
+      "start_seconds": 3630,
+      "end_seconds": 3703,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "怪物",
+      "title_canonical": "怪物",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 35,
+      "song_id": "song_9e1267b39a",
+      "start_seconds": 3714,
+      "end_seconds": 3790,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "輝夜の城で踊りたい",
+      "title_canonical": "輝夜の城で踊りたい",
+      "original_artist": "μ's",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 36,
+      "song_id": "song_de6c49a00a",
+      "start_seconds": 3802,
+      "end_seconds": 3893,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "革命デュアリズム",
+      "title_canonical": "革命デュアリズム",
+      "original_artist": "水樹奈々×T.M.Revolution",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 37,
+      "song_id": "song_18387c4471",
+      "start_seconds": 3915,
+      "end_seconds": 3990,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "かくしん的☆めたまるふぉ〜ぜっ!",
+      "title_canonical": "かくしん的☆めたまるふぉ〜ぜっ!",
+      "original_artist": "土間うまる(田中あいみ)",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 38,
+      "song_id": "song_78294cc16c",
+      "start_seconds": 4020,
+      "end_seconds": 4090,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "かくれんぼ",
+      "title_canonical": "かくれんぼ",
+      "original_artist": "AliA",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 39,
+      "song_id": "song_7941933d8b",
+      "start_seconds": 4104,
+      "end_seconds": 4181,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ガチャガチャきゅ〜と・ふぃぎゅ@メイト",
+      "title_canonical": "ガチャガチャきゅ〜と・ふぃぎゅ@メイト",
+      "original_artist": "MOSAIC.WAV",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 40,
+      "song_id": "song_8a5e43cc63",
+      "start_seconds": 4200,
+      "end_seconds": 4279,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "カタオモイ",
+      "title_canonical": "カタオモイ",
+      "original_artist": "Aimer",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 41,
+      "song_id": "song_f182dcbaa1",
+      "start_seconds": 4291,
+      "end_seconds": 4340,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Calc.",
+      "title_canonical": "Calc.",
+      "original_artist": "ジミーサムP",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 42,
+      "song_id": "song_2ee003a8ae",
+      "start_seconds": 4371,
+      "end_seconds": 4420,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "からくりピエロ",
+      "title_canonical": "からくりピエロ",
+      "original_artist": "40mP",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 43,
+      "song_id": "song_0029f1c9e8",
+      "start_seconds": 4464,
+      "end_seconds": 4515,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "KICK BACK",
+      "title_canonical": "KICK BACK",
+      "original_artist": "米津玄師",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 44,
+      "song_id": "song_7373eedc4f",
+      "start_seconds": 4536,
+      "end_seconds": 4641,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ギブス",
+      "title_canonical": "ギブス",
+      "original_artist": "椎名林檎",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 45,
+      "song_id": "song_de72d62a02",
+      "start_seconds": 4668,
+      "end_seconds": 4733,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "気まぐれメルシィ",
+      "title_canonical": "気まぐれメルシィ",
+      "original_artist": "八王子P feat. 初音ミク",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 46,
+      "song_id": "song_ab5df6e50f",
+      "start_seconds": 4753,
+      "end_seconds": 4830,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "気まぐれロマンティック",
+      "title_canonical": "気まぐれロマンティック",
+      "original_artist": "いきものがかり",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 47,
+      "song_id": "song_17a1c527cb",
+      "start_seconds": 4853,
+      "end_seconds": 4910,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "君じゃなきゃダメみたい",
+      "title_canonical": "君じゃなきゃダメみたい",
+      "original_artist": "オーイシマサヨシ",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 48,
+      "song_id": "song_c6ec72b55a",
+      "start_seconds": 4943,
+      "end_seconds": 5025,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Catch the Moment",
+      "title_canonical": "Catch the Moment",
+      "original_artist": "LiSA",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 49,
+      "song_id": "song_e230ebf82a",
+      "start_seconds": 5080,
+      "end_seconds": 5140,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "キュートなカノジョ",
+      "title_canonical": "キュートなカノジョ",
+      "original_artist": "syudou",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 50,
+      "song_id": "song_637e72c3eb",
+      "start_seconds": 5161,
+      "end_seconds": 5213,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "KING",
+      "title_canonical": "KING",
+      "original_artist": "Kanaria",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 51,
+      "song_id": "song_4dc526b546",
+      "start_seconds": 5231,
+      "end_seconds": 5310,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "紅蓮華",
+      "title_canonical": "紅蓮華",
+      "original_artist": "LiSA",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 52,
+      "song_id": "song_bbd3a2b5dc",
+      "start_seconds": 5330,
+      "end_seconds": 5435,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "群青日和",
+      "title_canonical": "群青日和",
+      "original_artist": "東京事変",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 53,
+      "song_id": "song_00283a8ae8",
+      "start_seconds": 5467,
+      "end_seconds": 5535,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "恋は混沌の隷也",
+      "title_canonical": "恋は混沌の隷也",
+      "original_artist": "後ろから這いより隊G",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 54,
+      "song_id": "song_611b8e0241",
+      "start_seconds": 5563,
+      "end_seconds": 5610,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ゴーストルール",
+      "title_canonical": "ゴーストルール",
+      "original_artist": "DECO*27",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 55,
+      "song_id": "song_4f9760d0b5",
+      "start_seconds": 5654,
+      "end_seconds": 5720,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ここでキスして。",
+      "title_canonical": "ここでキスして。",
+      "original_artist": "椎名林檎",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 56,
+      "song_id": "song_74e9b5cd42",
+      "start_seconds": 5745,
+      "end_seconds": 5810,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "コールボーイ",
+      "title_canonical": "コールボーイ",
+      "original_artist": "syudou",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 57,
+      "song_id": "song_4743f79db4",
+      "start_seconds": 5823,
+      "end_seconds": 5930,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "心做し",
+      "title_canonical": "心做し",
+      "original_artist": "蝶々P",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 58,
+      "song_id": "song_a3bffa7d2a",
+      "start_seconds": 5961,
+      "end_seconds": 6025,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "コネクト",
+      "title_canonical": "コネクト",
+      "original_artist": "ClariS",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 59,
+      "song_id": "song_6f50273864",
+      "start_seconds": 6052,
+      "end_seconds": 6175,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "粉雪",
+      "title_canonical": "粉雪",
+      "original_artist": "レミオロメン",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 60,
+      "song_id": "song_46ed5a8beb",
+      "start_seconds": 6200,
+      "end_seconds": 6273,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "さくらんぼ",
+      "title_canonical": "さくらんぼ",
+      "original_artist": "大塚愛",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 61,
+      "song_id": "song_2cefcae55c",
+      "start_seconds": 6290,
+      "end_seconds": 6390,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "サラバ、愛しき悲しみたちよ",
+      "title_canonical": "サラバ、愛しき悲しみたちよ",
+      "original_artist": "ももいろクローバーZ",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 62,
+      "song_id": "song_be9132c6fa",
+      "start_seconds": 6410,
+      "end_seconds": 6501,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "残酷な天使のテーゼ",
+      "title_canonical": "残酷な天使のテーゼ",
+      "original_artist": "高橋洋子",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 63,
+      "song_id": "song_8a9b3a1de0",
+      "start_seconds": 6520,
+      "end_seconds": 6621,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "栞",
+      "title_canonical": "栞",
+      "original_artist": "クリープハイプ",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 64,
+      "song_id": "song_f8df3a45a1",
+      "start_seconds": 6640,
+      "end_seconds": 6720,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Shiny Smily Story",
+      "title_canonical": "Shiny Smily Story",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 65,
+      "song_id": "song_1b0f955bce",
+      "start_seconds": 6750,
+      "end_seconds": 6800,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "死神",
+      "title_canonical": "死神",
+      "original_artist": "米津玄師",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 66,
+      "song_id": "song_0b017a9d97",
+      "start_seconds": 6831,
+      "end_seconds": 6900,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "シネマ",
+      "title_canonical": "シネマ",
+      "original_artist": "Ayase",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 67,
+      "song_id": "song_5d79f301bb",
+      "start_seconds": 6920,
+      "end_seconds": 6995,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "シャンティ",
+      "title_canonical": "シャンティ",
+      "original_artist": "wotaku",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 68,
+      "song_id": "song_69402374c8",
+      "start_seconds": 7010,
+      "end_seconds": 7075,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ジャンキーナイトタウンオーケストラ",
+      "title_canonical": "ジャンキーナイトタウンオーケストラ",
+      "original_artist": "すりぃ",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 69,
+      "song_id": "song_7c72d765e9",
+      "start_seconds": 7090,
+      "end_seconds": 7160,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "シャルル",
+      "title_canonical": "シャルル",
+      "original_artist": "バルーン",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 70,
+      "song_id": "song_a969969e10",
+      "start_seconds": 7190,
+      "end_seconds": 7261,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "シュガーソングとビターステップ",
+      "title_canonical": "シュガーソングとビターステップ",
+      "original_artist": "UNISON SQUARE GARDEN",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 71,
+      "song_id": "song_0285a43720",
+      "start_seconds": 7327,
+      "end_seconds": 7365,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "SPECIALZ",
+      "title_canonical": "SPECIALZ",
+      "original_artist": "King Gnu",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 72,
+      "song_id": "song_34e747e6b4",
+      "start_seconds": 7426,
+      "end_seconds": 7520,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "スロウモーション",
+      "title_canonical": "スロウモーション",
+      "original_artist": "ピノキオピー",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 73,
+      "song_id": "song_b915a3af77",
+      "start_seconds": 7539,
+      "end_seconds": 7596,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "聖槍爆裂ボーイ",
+      "title_canonical": "聖槍爆裂ボーイ",
+      "original_artist": "れるりり・もじゃ",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 74,
+      "song_id": "song_8793696e75",
+      "start_seconds": 7610,
+      "end_seconds": 7705,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "世界は恋に落ちている",
+      "title_canonical": "世界は恋に落ちている",
+      "original_artist": "CHiCO with HoneyWorks",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 75,
+      "song_id": "song_aaa2cb58a6",
+      "start_seconds": 7720,
+      "end_seconds": 7790,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "空色デイズ",
+      "title_canonical": "空色デイズ",
+      "original_artist": "中川翔子",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 76,
+      "song_id": "song_73a1b8439f",
+      "start_seconds": 7811,
+      "end_seconds": 7880,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "そばかす",
+      "title_canonical": "そばかす",
+      "original_artist": "JUDY AND MARY",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 77,
+      "song_id": "song_27b10c0734",
+      "start_seconds": 7910,
+      "end_seconds": 8026,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "そっけない",
+      "title_canonical": "そっけない",
+      "original_artist": "RADWIMPS",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 78,
+      "song_id": "song_f882dd8e87",
+      "start_seconds": 8040,
+      "end_seconds": 8115,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "それがあなたの幸せとしても",
+      "title_canonical": "それがあなたの幸せとしても",
+      "original_artist": "Heavenz",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 79,
+      "song_id": "song_bc3195b912",
+      "start_seconds": 8151,
+      "end_seconds": 8240,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "DIAMONDS",
+      "title_canonical": "DIAMONDS",
+      "original_artist": "PRINCESS PRINCESS",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 80,
+      "song_id": "song_fd9f635288",
+      "start_seconds": 8277,
+      "end_seconds": 8347,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ダーリンダンス",
+      "title_canonical": "ダーリンダンス",
+      "original_artist": "かいりきベア",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 81,
+      "song_id": "song_1f041d138e",
+      "start_seconds": 8362,
+      "end_seconds": 8443,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "だから僕は音楽を辞めた",
+      "title_canonical": "だから僕は音楽を辞めた",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 82,
+      "song_id": "song_28fec16a69",
+      "start_seconds": 8454,
+      "end_seconds": 8495,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "第六感",
+      "title_canonical": "第六感",
+      "original_artist": "Reol",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 83,
+      "song_id": "song_6fec76bca4",
+      "start_seconds": 8542,
+      "end_seconds": 8620,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ダダダダ天使",
+      "title_canonical": "ダダダダ天使",
+      "original_artist": "ナナヲアカリ",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 84,
+      "song_id": "song_56df38adc2",
+      "start_seconds": 8643,
+      "end_seconds": 8740,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "可愛いだけじゃだめですか?",
+      "title_canonical": "可愛いだけじゃだめですか?",
+      "original_artist": "CUTIE STREET",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 85,
+      "song_id": "song_9f68d52f1d",
+      "start_seconds": 8776,
+      "end_seconds": 8840,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "たばこ",
+      "title_canonical": "たばこ",
+      "original_artist": "コレサワ",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 86,
+      "song_id": "song_dd99a1863e",
+      "start_seconds": 8863,
+      "end_seconds": 8915,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "タッチ",
+      "title_canonical": "タッチ",
+      "original_artist": "岩崎良美",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 87,
+      "song_id": "song_cfafc2ad9d",
+      "start_seconds": 8933,
+      "end_seconds": 9015,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "魂のルフラン",
+      "title_canonical": "魂のルフラン",
+      "original_artist": "高橋洋子",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 88,
+      "song_id": "song_483f2df354",
+      "start_seconds": 9040,
+      "end_seconds": 9150,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "地球最後の告白を",
+      "title_canonical": "地球最後の告白を",
+      "original_artist": "kemu",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 89,
+      "song_id": "song_34151fd1a2",
+      "start_seconds": 9211,
+      "end_seconds": 9260,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "チェリー",
+      "title_canonical": "チェリー",
+      "original_artist": "スピッツ",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 90,
+      "song_id": "song_04df1c3141",
+      "start_seconds": 9285,
+      "end_seconds": 9363,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ちゅ、多様性。",
+      "title_canonical": "ちゅ、多様性。",
+      "original_artist": "ano",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 91,
+      "song_id": "song_7ca830d88f",
+      "start_seconds": 9393,
+      "end_seconds": 9440,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "津軽海峡・冬景色",
+      "title_canonical": "津軽海峡・冬景色",
+      "original_artist": "石川さゆり",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 92,
+      "song_id": "song_e51e494640",
+      "start_seconds": 9484,
+      "end_seconds": 9560,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "This game",
+      "title_canonical": "This game",
+      "original_artist": "鈴木このみ",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 93,
+      "song_id": "song_b2cedbfff5",
+      "start_seconds": 9600,
+      "end_seconds": 9675,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Daydream café",
+      "title_canonical": "Daydream café",
+      "original_artist": "Petit Rabbit's",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 94,
+      "song_id": "song_3c40681b67",
+      "start_seconds": 9690,
+      "end_seconds": 9780,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Departures 〜あなたにおくるアイの歌〜",
+      "title_canonical": "Departures 〜あなたにおくるアイの歌〜",
+      "original_artist": "EGOIST",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 95,
+      "song_id": "song_b08df1c761",
+      "start_seconds": 9790,
+      "end_seconds": 9842,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "テレキャスタービーボーイ",
+      "title_canonical": "テレキャスタービーボーイ",
+      "original_artist": "すりぃ",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 96,
+      "song_id": "song_4510d546ce",
+      "start_seconds": 9860,
+      "end_seconds": 9921,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "トウキョウ・シャンディ・ランデヴ",
+      "title_canonical": "トウキョウ・シャンディ・ランデヴ",
+      "original_artist": "MAISONdes",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 97,
+      "song_id": "song_cb3035b059",
+      "start_seconds": 9944,
+      "end_seconds": 10005,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "東京テディベア",
+      "title_canonical": "東京テディベア",
+      "original_artist": "Neru",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 98,
+      "song_id": "song_064d877cf6",
+      "start_seconds": 10053,
+      "end_seconds": 10121,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "とても素敵な六月でした",
+      "title_canonical": "とても素敵な六月でした",
+      "original_artist": "Eight feat. 初音ミク",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 99,
+      "song_id": "song_716bc97f63",
+      "start_seconds": 10147,
+      "end_seconds": 10220,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ドラマツルギー",
+      "title_canonical": "ドラマツルギー",
+      "original_artist": "Eve",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 100,
+      "song_id": "song_065e4a0b09",
+      "start_seconds": 10242,
+      "end_seconds": 10300,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ないものねだり",
+      "title_canonical": "ないものねだり",
+      "original_artist": "KANA-BOON",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 101,
+      "song_id": "song_238fdd3356",
+      "start_seconds": 10341,
+      "end_seconds": 10391,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "化け猫",
+      "title_canonical": "化け猫",
+      "original_artist": "キタニタツヤ",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 102,
+      "song_id": "song_abcd0b86e2",
+      "start_seconds": 10401,
+      "end_seconds": 10480,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ハッピーシンセサイザ",
+      "title_canonical": "ハッピーシンセサイザ",
+      "original_artist": "EasyPop",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 103,
+      "song_id": "song_ad5b5cc551",
+      "start_seconds": 10520,
+      "end_seconds": 10590,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "デコレート",
+      "title_canonical": "デコレート",
+      "original_artist": "ラプラス・ダークネス",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 104,
+      "song_id": "song_bcd481d6c0",
+      "start_seconds": 10622,
+      "end_seconds": 10690,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Stellar Stellar",
+      "title_canonical": "Stellar Stellar",
+      "original_artist": "星街すいせい",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 105,
+      "song_id": "song_0f813ae7f0",
+      "start_seconds": 10780,
+      "end_seconds": 10850,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "palette",
+      "title_canonical": "palette",
+      "original_artist": "常闇トワ",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 106,
+      "song_id": "song_fca5689ee4",
+      "start_seconds": 10906,
+      "end_seconds": 11026,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "drop candy",
+      "title_canonical": "drop candy",
+      "original_artist": "ラプラス・ダークネス",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": null,
+      "title_zh_tw": "開場寒暄與 108 曲挑戰規則說明",
+      "summary_zh_tw": "ラプラス・ダークネス開場與觀眾互動，說明本次將挑戰按日語五十音あいうえお順演唱 108 首歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 0,
+      "end_seconds": null,
+      "title_zh_tw": "108 曲挑戰達成與收尾感言",
+      "summary_zh_tw": "完成百曲以上馬拉松演唱後與觀眾閒聊，分享感想並宣布結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w3-b002",
+  "source_generated_at": "2026-12-13T19:20:00Z"
+}

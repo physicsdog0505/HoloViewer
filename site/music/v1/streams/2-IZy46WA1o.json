@@ -1,0 +1,230 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "2-IZy46WA1o",
+  "channel_id": "UCa9Y57gfeY0Zro_noHRVrnw",
+  "channel_name": "Himemori Luna",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【 歌枠 】BLEACH縛りでアニソン歌うのら～！！！🎵 ～ KARAOKE【姫森ルーナ/ホロライブ】",
+  "published_at": "2025-05-30T14:26:35Z",
+  "duration_seconds": 7769,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Himemori Luna"
+  ],
+  "stream_summary_zh_tw": "本場為姫森ルーナ以《BLEACH 死神》動畫主題曲為主軸的限定主題歌回直播，全程共演唱 11 首經典片頭與片尾曲（包含〈＊～アスタリスク～〉、〈Rolling star〉、〈少女S〉、〈一輪の花〉、〈HANABI〉與〈D-technoLife〉等）。直播中段與尾聲穿插大量重看原作漫畫後的熱烈雜談，從破面篇角色、涅繭利到千年血戰篇作畫皆如數家珍。",
+  "track_count": 11,
+  "playable_track_count": 11,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_be7ab0ef92",
+      "start_seconds": 859,
+      "end_seconds": 1066,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ヒトヒラのハナビラ　/ステレオポニー",
+      "title_canonical": "ヒトヒラのハナビラ",
+      "original_artist": "ステレオポニー",
+      "singers": [
+        "Himemori Luna"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_cf051d84f5",
+      "start_seconds": 1318,
+      "end_seconds": 1571,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "＊～アスタリスク～　/ORANGE RANGE",
+      "title_canonical": "＊～アスタリスク～",
+      "original_artist": "ORANGE RANGE",
+      "singers": [
+        "Himemori Luna"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_14afc4f790",
+      "start_seconds": 1706,
+      "end_seconds": 1960,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ALONES　/Aqua Timez",
+      "title_canonical": "ALONES",
+      "original_artist": "Aqua Timez",
+      "singers": [
+        "Himemori Luna"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_37504c756c",
+      "start_seconds": 2079,
+      "end_seconds": 2270,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Rolling star　/YUI",
+      "title_canonical": "Rolling star",
+      "original_artist": "YUI",
+      "singers": [
+        "Himemori Luna"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_c7f954c903",
+      "start_seconds": 2390,
+      "end_seconds": 2594,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "少女S　/SCANDAL",
+      "title_canonical": "少女S",
+      "original_artist": "SCANDAL",
+      "singers": [
+        "Himemori Luna"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_bdc5c89515",
+      "start_seconds": 2748,
+      "end_seconds": 2961,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "一輪の花　/HIGH and MIGHTY COLOR",
+      "title_canonical": "一輪の花",
+      "original_artist": "HIGH and MIGHTY COLOR",
+      "singers": [
+        "Himemori Luna"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_e32f266b32",
+      "start_seconds": 3180,
+      "end_seconds": 3440,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "マイペース　/SunSet Switch",
+      "title_canonical": "マイペース",
+      "original_artist": "SunSet Swish",
+      "singers": [
+        "Himemori Luna"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_e724462fba",
+      "start_seconds": 3570,
+      "end_seconds": 3835,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "HANABI　/いきものがかり",
+      "title_canonical": "HANABI",
+      "original_artist": "いきものがかり",
+      "singers": [
+        "Himemori Luna"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_bb417b7f59",
+      "start_seconds": 3901,
+      "end_seconds": 4095,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "アフターダーク　/ASIAN KUNG-FU GENERATION",
+      "title_canonical": "アフターダーク",
+      "original_artist": "ASIAN KUNG-FU GENERATION",
+      "singers": [
+        "Himemori Luna"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_6abe5af6d1",
+      "start_seconds": 5078,
+      "end_seconds": 5323,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "D-technoLife　/UVERworld",
+      "title_canonical": "D-technoLife",
+      "original_artist": "UVERworld",
+      "singers": [
+        "Himemori Luna"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_1db35917ca",
+      "start_seconds": 5350,
+      "end_seconds": 5551,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ほうき星　/ユンナ",
+      "title_canonical": "ほうき星",
+      "original_artist": "ユンナ",
+      "singers": [
+        "Himemori Luna"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 858,
+      "title_zh_tw": "開場問候、近況閒聊與音量調整",
+      "summary_zh_tw": "分享最近改採週休二至三日制以及剛看完牙醫午睡醒來的近況，接著列出本次準備的《BLEACH》歌單並與觀眾確認伴奏音量。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 4095,
+      "end_seconds": 5077,
+      "title_zh_tw": "破面篇、角色名字與《BLEACH》深度雜談",
+      "summary_zh_tw": "大聊最喜歡的破面篇、破面角色唸起來很帥氣的名字、人物關係性，以及從第一卷重看漫畫後對涅繭利等角色與千年血戰篇動畫作畫的感想。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 5551,
+      "end_seconds": 7768,
+      "title_zh_tw": "會後雜談、SC 感謝與《BLEACH》劇情回顧",
+      "summary_zh_tw": "唱完 11 首曲目後聊起預計造訪《BLEACH》主題咖啡廳的計畫與角色服裝喜好，接著唸讀 Super Chat 並暢談漫畫角色伏筆與零番隊等話題，最後預告《星際大戰》五部曲同時視聽並向觀眾道晚安。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w2-b021",
+  "source_generated_at": "2026-12-14T02:21:00Z"
+}

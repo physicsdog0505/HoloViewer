@@ -1,0 +1,820 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "7TSAzP3e2y4",
+  "channel_id": "UCvInZx9h3jC2JzsIzoOebWg",
+  "channel_name": "Shiranui Flare",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【お泊りオフ/晩酌歌枠】二人で仲良くほろ酔い気分で歌っちゃう？【宝鐘マリン/不知火フレア/ホロライブ】",
+  "published_at": "2020-09-23T15:46:31Z",
+  "duration_seconds": 8934,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Shiranui Flare",
+    "Houshou Marine"
+  ],
+  "stream_summary_zh_tw": "不知火芙蕾雅與寶鐘瑪琳的線下過夜小酌歌回，兩人在微醺氣氛下默契合唱 19 首動畫、懷舊、Vocaloid 與網路名曲，包含《櫻花大戰》系列、《3年目の浮気》、《創聖のアクエリオン》、《Help me, ERINNNNNN!!》與《ごはんはおかず》等，最後以瑪琳原創曲《Ahoy!! 我ら宝鐘海賊団☆》熱鬧收尾。",
+  "track_count": 19,
+  "playable_track_count": 19,
+  "talk_chapter_count": 1,
+  "clip_count": 35,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_0f7e8527b1",
+      "start_seconds": 429,
+      "end_seconds": 580,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "檄！帝国華撃団",
+      "title_canonical": "檄！帝国華撃団",
+      "original_artist": "真宮寺さくら＆帝国歌劇団",
+      "singers": [
+        "Shiranui Flare",
+        "Houshou Marine"
+      ],
+      "version_note": "06:33の歌い出し後にやり直し、07:09より歌唱",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_88d21bfddf",
+      "start_seconds": 829,
+      "end_seconds": 1016,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "3年目の浮気",
+      "title_canonical": "3年目の浮気",
+      "original_artist": "ヒロシ&キーボー",
+      "singers": [
+        "Shiranui Flare",
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_c3b67df108",
+      "start_seconds": 1241,
+      "end_seconds": 1471,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ひとりぼっちのハブラシ",
+      "title_canonical": "ひとりぼっちのハブラシ",
+      "original_artist": "桜庭裕一郎",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_2f137ab807",
+      "start_seconds": 1904,
+      "end_seconds": 2046,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ルージュの伝言",
+      "title_canonical": "ルージュの伝言",
+      "original_artist": "荒井由実",
+      "singers": [
+        "Shiranui Flare",
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_65f08e372f",
+      "start_seconds": 2226,
+      "end_seconds": 2398,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ケロッ!とマーチ",
+      "title_canonical": "ケロッ!とマーチ",
+      "original_artist": "角田信朗 & いはたじゅり",
+      "singers": [
+        "Shiranui Flare",
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_8b07dbca37",
+      "start_seconds": 2617,
+      "end_seconds": 2831,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "スクランブル",
+      "title_canonical": "スクランブル",
+      "original_artist": "堀江由衣 with UNSCANDAL",
+      "singers": [
+        "Shiranui Flare",
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_2d6d8d2b68",
+      "start_seconds": 3019,
+      "end_seconds": 3210,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夜な夜な夜な",
+      "title_canonical": "夜な夜な夜な",
+      "original_artist": "倉橋ヨエコ",
+      "singers": [
+        "Shiranui Flare",
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_d63bcaa5e9",
+      "start_seconds": 3336,
+      "end_seconds": 3505,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "さぁ",
+      "title_canonical": "さぁ",
+      "original_artist": "SURFACE",
+      "singers": [
+        "Shiranui Flare",
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_bb1fa5b3fa",
+      "start_seconds": 3576,
+      "end_seconds": 3797,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "檄!帝国華撃団(改)",
+      "title_canonical": "檄!帝国華撃団(改)",
+      "original_artist": "真宮寺さくら（横山智佐）＆帝国歌劇団",
+      "singers": [
+        "Shiranui Flare",
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_cad69e2d32",
+      "start_seconds": 3966,
+      "end_seconds": 4224,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ライオン",
+      "title_canonical": "ライオン",
+      "original_artist": "May'n / 中島愛",
+      "singers": [
+        "Shiranui Flare",
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_bef89f8baf",
+      "start_seconds": 4378,
+      "end_seconds": 4654,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Pretender",
+      "title_canonical": "Pretender",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "Shiranui Flare",
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_c689159005",
+      "start_seconds": 5002,
+      "end_seconds": 5164,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ロキ",
+      "title_canonical": "ロキ",
+      "original_artist": "みきとP",
+      "singers": [
+        "Shiranui Flare",
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "xUCCPuW9fwE",
+          "title": "Mashup of Flare and Marine Singing Roki From 3 Different Dates 違う日付で一緒に歌うマリンとフレアを合わせてみた",
+          "channel_name": "MofuZilla Translation",
+          "published_at": null,
+          "duration_seconds": 230,
+          "source_start_seconds": 5002,
+          "attach_type": "track",
+          "track_index": 12,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_89655055d1",
+      "start_seconds": 5256,
+      "end_seconds": 5521,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "創聖のアクエリオン",
+      "title_canonical": "創聖のアクエリオン",
+      "original_artist": "AKINO",
+      "singers": [
+        "Shiranui Flare",
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "LpI50Q2kvjc",
+          "title": "Cool Flare and Marine | Sousei no Aquarion [Hololive / ENG SUB]",
+          "channel_name": "MofuZilla Translation",
+          "published_at": null,
+          "duration_seconds": 287,
+          "source_start_seconds": 5256,
+          "attach_type": "track",
+          "track_index": 13,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_73a1b8439f",
+      "start_seconds": 5614,
+      "end_seconds": 5829,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "そばかす",
+      "title_canonical": "そばかす",
+      "original_artist": "JUDY AND MARY",
+      "singers": [
+        "Shiranui Flare",
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_0d02919b79",
+      "start_seconds": 6347,
+      "end_seconds": 6565,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Help me, ERINNNNNN!!",
+      "title_canonical": "Help me, ERINNNNNN!!",
+      "original_artist": "COOL&CREATE",
+      "singers": [
+        "Shiranui Flare",
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_48050c149b",
+      "start_seconds": 6854,
+      "end_seconds": 7191,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "君の知らない物語",
+      "title_canonical": "君の知らない物語",
+      "original_artist": "supercell",
+      "singers": [
+        "Shiranui Flare",
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_78fe6cf20f",
+      "start_seconds": 7456,
+      "end_seconds": 7879,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ごはんはおかず",
+      "title_canonical": "ごはんはおかず",
+      "original_artist": "放課後ティータイム",
+      "singers": [
+        "Shiranui Flare",
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_33278f3092",
+      "start_seconds": 7935,
+      "end_seconds": 8213,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ぼうけんのしょがきえました！",
+      "title_canonical": "ぼうけんのしょがきえました！",
+      "original_artist": "じーざすP (ワンダフル☆オポチュニティ！)",
+      "singers": [
+        "Shiranui Flare",
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 19,
+      "song_id": "song_e290d796dd",
+      "start_seconds": 8670,
+      "end_seconds": 8881,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Ahoy!! 我ら宝鐘海賊団☆",
+      "title_canonical": "Ahoy!! 我ら宝鐘海賊団☆",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "Shiranui Flare",
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "3fNInBDtWNA",
+          "title": "【覚悟しーや♥】フレアと一緒に寝たくて理不尽なキレ方をする船長【不知火フレア・宝鐘マリン】",
+          "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+          "published_at": null,
+          "duration_seconds": 135,
+          "source_start_seconds": 8670,
+          "attach_type": "track",
+          "track_index": 19,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "771rLoC2HI0",
+          "title": "Houshou Marine x Shiranui Flare ー Stay over, Drunk, and Singing Together!",
+          "channel_name": "meriya",
+          "published_at": null,
+          "duration_seconds": 529,
+          "source_start_seconds": 8670,
+          "attach_type": "track",
+          "track_index": 19,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "BFBRJU-rRuM",
+          "title": "【vtuber中翻精華】芙蕾雅的超還原模仿!?【不知火フレア+宝鐘マリン】",
+          "channel_name": "野生的全熟肉G / 野生のこんがり肉G",
+          "published_at": null,
+          "duration_seconds": 235,
+          "source_start_seconds": 8670,
+          "attach_type": "track",
+          "track_index": 19,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "L-RHz4qJHok",
+          "title": "【Hololive中文】醉後發情攻防戰 之 被攻陷的阿火【宝鐘マリン/不知火フレア】",
+          "channel_name": "【けいじ】宝鐘海賊団浮気一味",
+          "published_at": null,
+          "duration_seconds": 230,
+          "source_start_seconds": 8670,
+          "attach_type": "track",
+          "track_index": 19,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "Mv9oxaM7NoE",
+          "title": "【面白まとめ】ホロメンに理不尽ムーブをするマリン船長まとめ【宝鐘マリン/ホロライブ切り抜き】",
+          "channel_name": "毎日マリン!![宝鐘マリン切り抜き]",
+          "published_at": null,
+          "duration_seconds": 520,
+          "source_start_seconds": 8670,
+          "attach_type": "track",
+          "track_index": 19,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "PAR6P2Hq8V0",
+          "title": "【#マリフレお泊りオフ】マリフレ二人で歌うゲキテイ<新章>&(改)【不知火フレア/宝鐘マリン】",
+          "channel_name": "ERAN",
+          "published_at": null,
+          "duration_seconds": 133,
+          "source_start_seconds": 8670,
+          "attach_type": "track",
+          "track_index": 19,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "Uv1CDmab67g",
+          "title": "マリン「あぁ~ん♡」フレア「キツいなぁ」マリン「なんでぇ!今日一緒に寝るんだからね!」【宝鐘マリン/不知火フレア/ホロライブ切り抜き】",
+          "channel_name": "あかりんきりぬき部",
+          "published_at": null,
+          "duration_seconds": 78,
+          "source_start_seconds": 8670,
+          "attach_type": "track",
+          "track_index": 19,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "WQnGX4-OMyg",
+          "title": "【ホロライブ切り抜き】フレアの枠で頻尿の話をしたり、フレアをお誘いするマリン船長【宝鐘マリン/不知火フレア】",
+          "channel_name": "ホロライブ切り抜き【Marine Times】",
+          "published_at": null,
+          "duration_seconds": 150,
+          "source_start_seconds": 8670,
+          "attach_type": "track",
+          "track_index": 19,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "WjEzPfGk_Qc",
+          "title": "【ホロライブ切り抜き】ホイホイ☆幻想ホロイズム 　 【宝鐘マリン/不知火フレア】",
+          "channel_name": "Vtuber切り抜き海賊",
+          "published_at": null,
+          "duration_seconds": 271,
+          "source_start_seconds": 8670,
+          "attach_type": "track",
+          "track_index": 19,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "ZCZbl_tfyDE",
+          "title": "オフコラボの度にマリン船長のキツさを直接喰らってるフレアまとめ【宝鐘マリン/不知火フレア/ホロライブ切り抜き】",
+          "channel_name": "毎日マリン!![宝鐘マリン切り抜き]",
+          "published_at": null,
+          "duration_seconds": 485,
+          "source_start_seconds": 8670,
+          "attach_type": "track",
+          "track_index": 19,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "_RubO-CTfZQ",
+          "title": "実は上手くなってる船長のホロメン声真似【ホロライブ切り抜き/宝鐘マリン】",
+          "channel_name": "ホロライ部【ホロライブ切り抜き】",
+          "published_at": null,
+          "duration_seconds": 279,
+          "source_start_seconds": 8670,
+          "attach_type": "track",
+          "track_index": 19,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "oGEGymjJfA0",
+          "title": "Houshou Marine's High Quality Imitation of Tainaka Ritsu From K-ON【Hololive English Sub】",
+          "channel_name": "Kiriku Translation",
+          "published_at": null,
+          "duration_seconds": 149,
+          "source_start_seconds": 8670,
+          "attach_type": "track",
+          "track_index": 19,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "qk_cr9Uf62k",
+          "title": "【週刊ホロライブ】9月20~26日切り抜き集【赤井はあと/百鬼あやめ/桐生ココ/湊あくあ/桃鈴ねね/兎田ぺこら/潤羽るしあ/雪花ラミィ/戌神ころね/紫咲シオン/がうるぐら/宝鐘マリン/不知火フレア】",
+          "channel_name": "Vtuber切り抜き海賊",
+          "published_at": null,
+          "duration_seconds": 878,
+          "source_start_seconds": 8670,
+          "attach_type": "track",
+          "track_index": 19,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "rNa9L6FAx3M",
+          "title": "【ホロライブ】『微笑みの爆弾』【切り抜き】(赤井はあと/宝鐘マリン/不知火フレア/天音かなた/角巻わため/博衣こより/アニメ幽☆遊☆白書OP曲)",
+          "channel_name": "ホロライブ切り抜き隊",
+          "published_at": null,
+          "duration_seconds": 231,
+          "source_start_seconds": 8670,
+          "attach_type": "track",
+          "track_index": 19,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "vdfRiLMLWzQ",
+          "title": "【ホロライブ切り抜き】新たな性癖に目覚めたマリン船長【宝鐘マリン】",
+          "channel_name": "ホロライブ切り抜き【Marine Times】",
+          "published_at": null,
+          "duration_seconds": 159,
+          "source_start_seconds": 8670,
+          "attach_type": "track",
+          "track_index": 19,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "vjw2zIlTRRU",
+          "title": "[Shiranui Flare] Love triangle? [Houshou Marine, Hololive EngSub]",
+          "channel_name": "Nexus [Vtuber Eng, Jpn Sub]",
+          "published_at": null,
+          "duration_seconds": 181,
+          "source_start_seconds": 8670,
+          "attach_type": "track",
+          "track_index": 19,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "wFQmvsNUTsk",
+          "title": "マリン船長が歌う\"ホイホイ☆幻想ホロイズム\"とフレアちゃんの合いの手が最高すぎる!!【宝鐘マリン/不知火フレア】",
+          "channel_name": "ホロライブ切り抜きSAI【Vtuber切り抜き】",
+          "published_at": null,
+          "duration_seconds": 273,
+          "source_start_seconds": 8670,
+          "attach_type": "track",
+          "track_index": 19,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "woLQaLseIOQ",
+          "title": "[Eng Sub] Marine: \"I'll definitely sleep with Flare!!\" (Houshou Marine / Shiranui Flare)[Hololive]",
+          "channel_name": "Vtuber Collection",
+          "published_at": null,
+          "duration_seconds": 70,
+          "source_start_seconds": 8670,
+          "attach_type": "track",
+          "track_index": 19,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "yrVSQ502RAA",
+          "title": "あまりの色気に服のボタンがはじけ飛んでしまうマリン船長【宝鐘マリン/不知火フレア】",
+          "channel_name": "切り抜きチャンネル",
+          "published_at": null,
+          "duration_seconds": 121,
+          "source_start_seconds": 8670,
+          "attach_type": "track",
+          "track_index": 19,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 8214,
+      "end_seconds": 8669,
+      "title_zh_tw": "最後一首歌選曲討論",
+      "summary_zh_tw": "兩人討論最後一首要唱什麼能讓觀眾最滿足，從《天使にふれたよ!》聊到《ウィーアー!》等曲目，最終決定合唱瑪琳的原創曲。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "7EFxgat_YMI",
+      "title": "마린과 후레아가 부르는 {케롯! 행진곡} [홀로라이브 / 시라누이 후레아 / 호쇼 마린]",
+      "channel_name": "Blue Guppy Ch. 青グッピー",
+      "published_at": null,
+      "duration_seconds": 101,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "DVY-ohaXkL0",
+      "title": "Cute Marine x Flare Enka Duet - Three Years of Infidelity (EN/ROM/JP lyrics) [SUBS] [hololive]",
+      "channel_name": "ShabbySubz",
+      "published_at": null,
+      "duration_seconds": 257,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "FrxVKdps0Os",
+      "title": "[Hololive][Holostars] Weekly Idol Behavior #14 Sept 21 - Sept 27, 2020",
+      "channel_name": "Ponkotsu Subs",
+      "published_at": null,
+      "duration_seconds": 532,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "KAHlzlKqMko",
+      "title": "【不知火芙蕾雅 /寶鍾瑪琳】發現船長要去諾艾爾家留宿而自己沒被叫上的不知火芙蕾雅",
+      "channel_name": "夜舞的Vtuber搞笑精華",
+      "published_at": null,
+      "duration_seconds": 78,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "U26e-zWB7Xg",
+      "title": "【ホロメンとあの頃に戻れる】懐メロシリーズ・Part5〈04年・05年〉",
+      "channel_name": "ホロライブゲーマーズ【切り抜き】",
+      "published_at": null,
+      "duration_seconds": 10030,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "URWOp1lu3Qg",
+      "title": "ホロライブ 90年代ジャンプアニソンメドレー",
+      "channel_name": "ホロライブゲーマーズ【切り抜き】",
+      "published_at": null,
+      "duration_seconds": 4283,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "bF0Uvq95T0Q",
+      "title": "【Hololive中文/歌回】船火CP之搞笑歌回",
+      "channel_name": "大神ミオ烤肉的抹茶\\オオカミの子です!【長期休更中】",
+      "published_at": null,
+      "duration_seconds": 1379,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "fsLwKeVP_Lw",
+      "title": "Marine gets H0rny again on Flare's Sleepover [ENG]",
+      "channel_name": "CMT",
+      "published_at": null,
+      "duration_seconds": 137,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "j-qNIBFcrgY",
+      "title": "【#マリフレお泊りオフ】手を握ってハモリを揃えるマリフレ(ルージュの伝言)【不知火フレア/宝鐘マリン】",
+      "channel_name": "ERAN",
+      "published_at": null,
+      "duration_seconds": 140,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "rO-R005e7Ik",
+      "title": "【ホロライブ】嫁のお泊り予定を聞かされていなかった不知火フレアちゃん【不知火フレア】",
+      "channel_name": "TaGの推し事部屋",
+      "published_at": null,
+      "duration_seconds": 117,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "uz_HyQaD95k",
+      "title": "【ホロライブ切り抜き】檄！帝国華撃団＜新章＞ 新サクラ大戦【宝鐘マリン/不知火フレア】",
+      "channel_name": "Vtuber切り抜き海賊",
+      "published_at": null,
+      "duration_seconds": 172,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "v0GsT69UJ_0",
+      "title": "【9/23】ホロライブの昨日の見所まとめてみました【雪花ラミィ・桐生ココ・獅白ぼたん・兎田ぺこら・尾丸ポルカ・桃鈴ねね・潤羽るしあ・大空スバル・ロボ子・不知火フレア・白銀ノエル・戌神ころね】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 746,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "wp93b3y_xMM",
+      "title": "フレアとのオフコラボでやたらとセクシーを強調してくる船長まとめ【マリフレ】",
+      "channel_name": "てぇてぇ部",
+      "published_at": null,
+      "duration_seconds": 146,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "xyaeeJC8Sfk",
+      "title": "【銀火貼貼③】阿火大危機?團長都看在眼裡的!【犬山たまき/白銀ノエル/不知火フレア】",
+      "channel_name": "izu ru",
+      "published_at": null,
+      "duration_seconds": 267,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b104",
+  "source_generated_at": "2026-12-14T11:59:31Z"
+}

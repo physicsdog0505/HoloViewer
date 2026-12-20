@@ -1,0 +1,345 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "-7fWewjcygo",
+  "channel_id": "UCJFZiqLMntJufDCHc6bQixg",
+  "channel_name": "hololive ホロライブ - VTuber Group",
+  "group": "Official",
+  "member_status": "official_group",
+  "title": "【3D LIVE】ねぽらぼ学園 ☆5周年記念！！輝く学寮祭☆【#ねぽらぼ5周年学祭3Dライブ】",
+  "published_at": "2025-08-17T12:10:52Z",
+  "duration_seconds": 3841,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "雪花ラミィ",
+    "桃鈴ねね",
+    "獅白ぼたん",
+    "尾丸ポルカ"
+  ],
+  "stream_summary_zh_tw": "本場為 hololive 五期生「ねぽらぼ」（桃鈴ねね、尾丸ポルカ、雪花ラミィ、獅白ぼたん）出道 5 週年紀念 3D Live，以「ねぽらぼ学園・輝く学寮祭」為主題，透過校園宿舍短劇串聯全場演出。四名成員依序挑戰制服合唱、樂團合奏、泳裝泳池祭典、四人各自房間舞台獨唱輪番上陣，以及中段 5 週年花鳥風月主題周邊開箱；後段先以換裝演出四首團體代表原創曲無縫組曲炒熱氣氛，壓軸更首度公開並現場演唱 5 週年全新原創單曲《ひとつになる声》。",
+  "track_count": 12,
+  "playable_track_count": 12,
+  "talk_chapter_count": 7,
+  "clip_count": 2,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_24a32c76f2",
+      "start_seconds": 405,
+      "end_seconds": 664,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "キメマスター！",
+      "title_canonical": "キメマスター！",
+      "original_artist": "バンドじゃないもん！",
+      "singers": [
+        "Momosuzu Nene",
+        "Omaru Polka",
+        "Yukihana Lamy",
+        "Shishiro Botan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_93bcadb105",
+      "start_seconds": 823,
+      "end_seconds": 1082,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Ready!! Steady!! Derby!!",
+      "title_canonical": "Ready!! Steady!! Derby!!",
+      "original_artist": "ジャングルポケット (CV.藤本侑里), アグネスタキオン (CV.上坂すみれ), マンハッタンカフェ (CV.小倉唯), ダンツフレーム (CV.福嶋晴菜)",
+      "singers": [
+        "Momosuzu Nene",
+        "Omaru Polka",
+        "Yukihana Lamy",
+        "Shishiro Botan"
+      ],
+      "version_note": "樂團演出編制（桃鈴ねね：吉他、雪花ラミィ：鍵盤、獅白ぼたん：鼓手、尾丸ポルカ：貝斯）",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_d9844e4d61",
+      "start_seconds": 1202,
+      "end_seconds": 1428,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "君と夏フェス",
+      "title_canonical": "君と夏フェス",
+      "original_artist": "SHISHAMO",
+      "singers": [
+        "Momosuzu Nene",
+        "Omaru Polka",
+        "Yukihana Lamy",
+        "Shishiro Botan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_fbc6af5cbb",
+      "start_seconds": 1567,
+      "end_seconds": 1811,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "花に亡霊",
+      "title_canonical": "花に亡霊",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "雪花ラミィ",
+        "桃鈴ねね",
+        "獅白ぼたん",
+        "尾丸ポルカ"
+      ],
+      "version_note": "桃鈴ねね獨唱（其餘三名成員於房間舞台伴舞）",
+      "clips": [
+        {
+          "clip_video_id": "5VPfp9emY0U",
+          "title": "花に亡霊 - ヨルシカ【桃鈴ねね × 尾丸ポルカ/雪花ラミィ/獅白ぼたん】【歌詞中文翻譯】",
+          "channel_name": "Fir3k0",
+          "published_at": null,
+          "duration_seconds": 241,
+          "source_start_seconds": 1567,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_a682af4e4b",
+      "start_seconds": 1826,
+      "end_seconds": 2056,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "出会ってから付き合うまでのあの感じ",
+      "title_canonical": "出会ってから付き合うまでのあの感じ",
+      "original_artist": "SHE IS SUMMER",
+      "singers": [
+        "雪花ラミィ",
+        "桃鈴ねね",
+        "獅白ぼたん",
+        "尾丸ポルカ"
+      ],
+      "version_note": "尾丸ポルカ獨唱（其餘三名成員於房間舞台伴舞）",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_23f1847084",
+      "start_seconds": 2067,
+      "end_seconds": 2201,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ドキッ！こういうのが恋なの？",
+      "title_canonical": "ドキッ! こういうのが恋なの?",
+      "original_artist": "えり～な (キャナァーリ倶楽部)",
+      "singers": [
+        "雪花ラミィ",
+        "桃鈴ねね",
+        "獅白ぼたん",
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_6906d89dfb",
+      "start_seconds": 2217,
+      "end_seconds": 2497,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "神様のヒマ潰し",
+      "title_canonical": "神様のヒマ潰し",
+      "original_artist": "GO!GO!7188",
+      "singers": [
+        "雪花ラミィ",
+        "桃鈴ねね",
+        "獅白ぼたん",
+        "尾丸ポルカ"
+      ],
+      "version_note": "獅白ぼたん獨唱（其餘三名成員於房間舞台伴舞）",
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_2192d7611c",
+      "start_seconds": 2846,
+      "end_seconds": 2922,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "BLUE CLAPPER",
+      "title_canonical": "BLUE CLAPPER",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Momosuzu Nene",
+        "Omaru Polka",
+        "Yukihana Lamy",
+        "Shishiro Botan"
+      ],
+      "version_note": "ねぽらぼメドレー（1/4，無縫銜接組曲短版）",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_4963870abc",
+      "start_seconds": 2923,
+      "end_seconds": 3003,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Hyper Jumpin'",
+      "title_canonical": "Hyper Jumpin'",
+      "original_artist": "hololive 5th Generation",
+      "singers": [
+        "Momosuzu Nene",
+        "Omaru Polka",
+        "Yukihana Lamy",
+        "Shishiro Botan"
+      ],
+      "version_note": "ねぽらぼメドレー（2/4，無縫銜接組曲短版）",
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_02f5de564e",
+      "start_seconds": 3004,
+      "end_seconds": 3087,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Cosmic Wonderful Tour!",
+      "title_canonical": "Cosmic Wonderful Tour!",
+      "original_artist": "hololive 5th Generation",
+      "singers": [
+        "Momosuzu Nene",
+        "Omaru Polka",
+        "Yukihana Lamy",
+        "Shishiro Botan"
+      ],
+      "version_note": "ねぽらぼメドレー（3/4，無縫銜接組曲短版）",
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_17503a6994",
+      "start_seconds": 3088,
+      "end_seconds": 3234,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Twinkle 4 You",
+      "title_canonical": "Twinkle 4 You",
+      "original_artist": "hololive 5th Generation",
+      "singers": [
+        "Momosuzu Nene",
+        "Omaru Polka",
+        "Yukihana Lamy",
+        "Shishiro Botan"
+      ],
+      "version_note": "ねぽらぼメドレー（4/4，無縫銜接組曲短版）",
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_a93641e674",
+      "start_seconds": 3395,
+      "end_seconds": 3654,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ひとつになる声",
+      "title_canonical": "ひとつになる声",
+      "original_artist": "hololive 5th Generation",
+      "singers": [
+        "Momosuzu Nene",
+        "Omaru Polka",
+        "Yukihana Lamy",
+        "Shishiro Botan"
+      ],
+      "version_note": "ねぽらぼ 5 週年全新原創曲初披露",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 404,
+      "title_zh_tw": "開場動畫與學寮祭企劃討論",
+      "summary_zh_tw": "播放待機畫面與ねぽらぼ学園 5 週年開場動畫後，四名成員在學生宿舍交誼廳展開短劇，為了臨時接下的學寮祭表演絞盡腦汁，從屋台美食與拉米ィ水玩梗一路聊到決定先登台試唱充滿元氣的曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 665,
+      "end_seconds": 822,
+      "title_zh_tw": "臨時樂團編制與團名討論",
+      "summary_zh_tw": "首曲結束後成員決定挑戰樂團演出，敲定桃鈴ねね彈吉他、雪花ラミィ彈鍵盤、獅白ぼたん打鼓、尾丸ポルカ彈貝斯，並熱鬧爭論樂團名稱與雷射、彩帶砲等舞台特效。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1083,
+      "end_seconds": 1201,
+      "title_zh_tw": "泳池消暑短劇與夏日選曲",
+      "summary_zh_tw": "樂團排練滿頭大汗後四人換上泳裝到泳池邊沖水消暑，穿插攝影會與拉米ィ水吐槽，最後決定手持水槍在泳池畔演唱充滿夏日祭典氛圍的歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1429,
+      "end_seconds": 1566,
+      "title_zh_tw": "宿舍換裝與個人房間輪唱企劃",
+      "summary_zh_tw": "玩完水後眾人回到宿舍換上常服，因各自想嘗試的曲風不同，決定四首全唱並輪流在各自的房間舞台接力獨唱，由桃鈴ねね打頭陣。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2498,
+      "end_seconds": 2845,
+      "title_zh_tw": "五週年周邊開箱與原創組曲拍板",
+      "summary_zh_tw": "房間獨唱連發結束後學寮祭準備廣播響起，眾人介紹「ねぽらぼ Anniversary Parade」花鳥風月主題 5 週年紀念周邊（壓克力色紙、ホロカ卡套、壓克力立牌、紀念徽章），並拍板以換裝原創曲組曲迎戰正式演出。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 3235,
+      "end_seconds": 3394,
+      "title_zh_tw": "組曲收尾與新曲初披露前感言",
+      "summary_zh_tw": "原創組曲熱烈落幕後，獅白ぼたん突然想起差點遺忘的 5 週年新曲；四人隨即向一路支持的粉絲表達感謝，宣告攜手邁向未來並揭開新曲序幕。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 3655,
+      "end_seconds": 3840,
+      "title_zh_tw": "合照留念與片尾工作人員名單",
+      "summary_zh_tw": "新曲演唱完畢後四人與各自吉祥物合影留念，伴隨配樂播放演出回顧插畫與完整片尾工作人員名單，為五週年學寮祭 3D Live 畫下句點。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "q559sJonvNA",
+      "title": "【ラミィちゃん誕生日記念2025】ここ1年で歌ったお歌まとめ【雪花ラミィ/切り抜き】",
+      "channel_name": "松ぼっくりタケシ",
+      "published_at": null,
+      "duration_seconds": 1560,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "pilot-stress-20",
+  "source_generated_at": "2026-12-13T14:33:34Z"
+}

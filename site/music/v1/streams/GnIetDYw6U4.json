@@ -1,0 +1,306 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "GnIetDYw6U4",
+  "channel_id": "UC-hM6YJuNYVAmUWxeIr9FeA",
+  "channel_name": "Sakura Miko",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【 歌枠/Sing 】みんなにお知らせもあるにぇ！announcement🐱🎉【ホロライブ/さくらみこ】",
+  "published_at": "2021-07-29T11:09:10Z",
+  "duration_seconds": 3513,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Sakura Miko"
+  ],
+  "stream_summary_zh_tw": "本場為櫻巫女附帶重要告知的歌回，先後演唱《紅蓮華》、《千本桜》、《KING》、《うまぴょい伝説》與《でいり～だいあり～！》等 8 首熱門曲目，並於後半段正式宣布三週年紀念演唱會、Elite Cafe 合作與相關周邊等好消息。",
+  "track_count": 8,
+  "playable_track_count": 8,
+  "talk_chapter_count": 2,
+  "clip_count": 10,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_4dc526b546",
+      "start_seconds": 412,
+      "end_seconds": 687,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "紅蓮華 [Gurenge]",
+      "title_canonical": "紅蓮華",
+      "original_artist": "LiSA",
+      "singers": [
+        "Sakura Miko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_49e076ac12",
+      "start_seconds": 781,
+      "end_seconds": 1035,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "千本桜 [Senbonzakura]",
+      "title_canonical": "千本桜",
+      "original_artist": "黒うさP feat. 初音ミク",
+      "singers": [
+        "Sakura Miko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_637e72c3eb",
+      "start_seconds": 1067,
+      "end_seconds": 1230,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "KING",
+      "title_canonical": "KING",
+      "original_artist": "Kanaria",
+      "singers": [
+        "Sakura Miko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_de031500d0",
+      "start_seconds": 1254,
+      "end_seconds": 1435,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "シル・ヴ・プレジデント [Sill Vu President]",
+      "title_canonical": "シル・ヴ・プレジデント",
+      "original_artist": "P丸様。",
+      "singers": [
+        "Sakura Miko"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "Bnmvjypii1s",
+          "title": "【さくらみこ/戌神ころね】みっころねでシル・ヴ・プレジデント【ホロライブ切り抜き】",
+          "channel_name": "Another One",
+          "published_at": null,
+          "duration_seconds": 198,
+          "source_start_seconds": 1254,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_374a5525d2",
+      "start_seconds": 1492,
+      "end_seconds": 1764,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "うまぴょい伝説 [Umapyoi Densetu]",
+      "title_canonical": "うまぴょい伝説",
+      "original_artist": "ウマ娘 プリティーダービー",
+      "singers": [
+        "Sakura Miko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_7947ed93e2",
+      "start_seconds": 1835,
+      "end_seconds": 2040,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "怪物 [monster]",
+      "title_canonical": "怪物",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Sakura Miko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_ff9563559e",
+      "start_seconds": 2189,
+      "end_seconds": 2430,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "One Last Kiss",
+      "title_canonical": "One Last Kiss",
+      "original_artist": "宇多田ヒカル",
+      "singers": [
+        "Sakura Miko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_1e59c8df36",
+      "start_seconds": 2538,
+      "end_seconds": 2748,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "でいり～だいあり～！ [Dilly Diaries!]",
+      "title_canonical": "でいり〜だいあり〜！",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Sakura Miko"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 204,
+      "end_seconds": 386,
+      "title_zh_tw": "開場問候與近況閒聊",
+      "summary_zh_tw": "向觀眾打招呼並預告本場歌回最後將有重要告知。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 2750,
+      "end_seconds": 3496,
+      "title_zh_tw": "三週年紀念與合作活動重大告知",
+      "summary_zh_tw": "詳細介紹三週年紀念企劃、Elite Cafe 合作活動與近期實況行程。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "_IJubDoSmsU",
+      "title": "Miko's nerfed are back [Hololive/Eng sub]",
+      "channel_name": "Sushi Clips",
+      "published_at": null,
+      "duration_seconds": 45,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "bHL-5cmoshc",
+      "title": "【ホロライブ切り抜き】ナーフされたみこちの紐が帰って来るらしい【さくらみこ】",
+      "channel_name": "みにホロ!",
+      "published_at": null,
+      "duration_seconds": 149,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "fAN3Z_ypBpE",
+      "title": "綁帶胖次(限定)復活!真期待見到實物【hololive/ホロライブ】【櫻巫女/さくらみこ】",
+      "channel_name": "偶像撿到槍【じぇんだうちゃん】翻訳切り抜き",
+      "published_at": null,
+      "duration_seconds": 108,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "hJ6DJ32ALGQ",
+      "title": "ナーフされた\"アレ\"がフィギュアに実装してもらったことを報告するさくらみこ【さくらみこ切り抜き/Sakura Miko Clips】【ホロライブ切り抜き】",
+      "channel_name": "さくらみこ切り抜き隊",
+      "published_at": null,
+      "duration_seconds": 117,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "jGYvPDa8_Wc",
+      "title": "【Hololive】MIKO被Nerf的那個東西居然回來了!!!【櫻巫女/さくらみこ】",
+      "channel_name": "米凱胡烤起來【ミケフ切り抜きch】",
+      "published_at": null,
+      "duration_seconds": 65,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "kTpfqrKjJEs",
+      "title": "【7/29】ホロライブの昨日の見所まとめてみました【兎田ぺこら・不知火フレア・さくらみこ・宝鐘マリン・天音かなた・湊あくあ・ときのそら・戌神ころね・獅白ぼたん/ホロライブ切り抜き】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 735,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "swjcMkLpWXw",
+      "title": "【Hololive精華/星街すいせい】彗醬會是櫻巫女的三周年演唱會來賓!?讓彗醬本人來告訴你~",
+      "channel_name": "Hoshihan星ハン",
+      "published_at": null,
+      "duration_seconds": 88,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "voqavSuTvrI",
+      "title": "みこち生誕祭ゲスト出演かと思いきや出ねえよ告知をしてしまうすいちゃん【ホロライブ切り抜き/星街すいせい】",
+      "channel_name": "ば一ちゃるこれくしょん",
+      "published_at": null,
+      "duration_seconds": 94,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "wwDlOiR41To",
+      "title": "直訴してフィギュアのナーフ解除に成功するさくらみこ【ホロライブ/切り抜き】",
+      "channel_name": "てぇてぇ部",
+      "published_at": null,
+      "duration_seconds": 93,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b074",
+  "source_generated_at": "2026-12-14T09:30:00Z"
+}

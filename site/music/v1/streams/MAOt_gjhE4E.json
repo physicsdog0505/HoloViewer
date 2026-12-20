@@ -1,0 +1,220 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "MAOt_gjhE4E",
+  "channel_id": "UCDqI2jOz0weumE8s7paEk6g",
+  "channel_name": "Robocosan",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【 縦型/歌枠】NO7.💜 定期歌枠 ➡ Midnight RBmelody  🎶 【ホロライブ/ ロボ子さん #ろぼめろでぃ】",
+  "published_at": "2025-10-26T13:55:15Z",
+  "duration_seconds": 6233,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Robocosan"
+  ],
+  "stream_summary_zh_tw": "本場為蘿蔔子（Robocosan）定期直式歌唱直播企劃《Midnight RBmelody》第 7 回。全場氣氛輕鬆且雜談內容豐富，從麻將與 VALORANT 大賽備戰、手遊結束營運的感傷回憶，一路聊到與沖繩朋友同住的日常趣事；歌曲部分則從〈ルル〉、〈小夜子〉、〈フリージア〉唱到〈島唄〉、〈島人ぬ宝〉與〈涙そうそう〉等充滿沖繩風情的曲目。",
+  "track_count": 7,
+  "playable_track_count": 7,
+  "talk_chapter_count": 8,
+  "clip_count": 1,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_e1fb74b010",
+      "start_seconds": 1285,
+      "end_seconds": 1495,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ルル",
+      "title_canonical": "ルル",
+      "original_artist": "やくしまるえつこ",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_fb690e3233",
+      "start_seconds": 1873,
+      "end_seconds": 2182,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "小夜子",
+      "title_canonical": "小夜子",
+      "original_artist": "みきとP",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": "鋼琴與小提琴伴奏版",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_45389628d3",
+      "start_seconds": 2906,
+      "end_seconds": 3233,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "フリージア",
+      "title_canonical": "フリージア",
+      "original_artist": "Uru",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_693095f153",
+      "start_seconds": 3655,
+      "end_seconds": 3946,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "島唄",
+      "title_canonical": "島唄",
+      "original_artist": "THE BOOM",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_1c615fcb2b",
+      "start_seconds": 4062,
+      "end_seconds": 4120,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "島人ぬ宝",
+      "title_canonical": "島人ぬ宝",
+      "original_artist": "BEGIN",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": "初次嘗試（純伴奏版，因抓不到旋律改換有導唱旋律版本重唱）",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_1c615fcb2b",
+      "start_seconds": 4122,
+      "end_seconds": 4404,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "島人ぬ宝 re",
+      "title_canonical": "島人ぬ宝",
+      "original_artist": "BEGIN",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": "重唱完整版（含導唱旋律伴奏）",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_e011d05649",
+      "start_seconds": 4551,
+      "end_seconds": 4786,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "涙そうそう",
+      "title_canonical": "涙そうそう",
+      "original_artist": "夏川りみ",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 260,
+      "title_zh_tw": "待機片頭動畫與開播前準備",
+      "summary_zh_tw": "直播開場播放片頭動畫與背景歌曲，等待蘿蔔子回到電腦前正式開播。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 261,
+      "end_seconds": 1284,
+      "title_zh_tw": "開場問候、健身房趣事與麻將及 VALORANT 大賽備戰",
+      "summary_zh_tw": "向觀眾打招呼並為稍晚開播致歉，分享與來訪的沖繩朋友一起去健身房的趣事。隨後深入分析即將迎來的麻將大賽決賽戰況與積分計算，並聊到接下來參加 VALORANT V 最協大賽的隊伍陣容與練習近況。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1496,
+      "end_seconds": 1872,
+      "title_zh_tw": "手繪 Logo 調整與 Discord 小遊戲結束營運的感傷",
+      "summary_zh_tw": "唱完〈ルル〉後調整直式畫面的手繪 Logo，接著聊到喜愛的 Discord 遊戲《Chef Showdown》突然結束營運而感到難過，順勢決定演唱一首悲傷風格的歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2183,
+      "end_seconds": 2905,
+      "title_zh_tw": "回憶停服愛作《My Little Doll》與轉念選曲",
+      "summary_zh_tw": "延續結束營運話題，回憶曾從開服第一天玩到停服、長達八年的迪士尼遊戲《My Little Doll》，分享課金、道具交換與留言板互動的點滴，最後決定振作情緒改唱正向勵志的歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 3234,
+      "end_seconds": 3654,
+      "title_zh_tw": "睡眠不足近況、沖繩朋友與伴手禮話題",
+      "summary_zh_tw": "感謝新訂閱觀眾並提到距離 114 萬訂閱只差一點點。接著分享最近睡眠不足、被沖繩朋友按門鈴叫醒並帶去體驗桑拿的趣事，還聊到今年的花生豆腐伴手禮，順勢挑選沖繩名曲來唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 3947,
+      "end_seconds": 4061,
+      "title_zh_tw": "驚訝〈島唄〉尾奏加速與挑戰〈島人ぬ宝〉",
+      "summary_zh_tw": "對〈島唄〉最後一段伴奏突然加速感到驚訝，回憶過去似乎在學校學過這首歌，隨後決定挑戰另一首沖繩經典〈島人ぬ宝〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 4405,
+      "end_seconds": 4550,
+      "title_zh_tw": "沖繩方言發音討論與祖母最愛的〈涙そうそう〉",
+      "summary_zh_tw": "研究〈島人ぬ宝〉中沖繩方言的唸法，與聊天室討論〈涙そうそう〉是否也屬於沖繩歌曲，並提到這是祖母與媽媽以前唱卡拉 OK 時最愛點的曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 4787,
+      "end_seconds": 6232,
+      "title_zh_tw": "童年唱跳回憶、海外酒吧獻唱、地震防災與會員致謝",
+      "summary_zh_tw": "笑談自己微笑唱悲歌被觀眾吐槽，接著聊到小時候對《Dance Dance Revolution》跳舞機的回憶、曾在海外酒吧登台唱迪士尼歌曲的經歷，以及地震防災準備與貓咪避難。最後預告 10 月 31 日新消息與麻將決賽，逐一感謝會員禮物並聊到 Fes 服裝造型後結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "77MYMS0OKiw",
+      "title": "最近睡眠嚴重不足的蘿蔔子,稍微抽空補眠一下,結果就忘了跟朋友的約定,還差點就要對著朋友發脾氣。蘿蔔子：我手機就這樣開著LINE昏死過去了。【蘿蔔子/ロボ子/ROBOCO】【HOLOLIVE中文】",
+      "channel_name": "【時坂】高性能ロボ子烤肉店【復健模式】",
+      "published_at": null,
+      "duration_seconds": 78,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w2-b006",
+  "source_generated_at": "2026-12-13T21:57:43Z"
+}

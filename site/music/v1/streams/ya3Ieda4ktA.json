@@ -1,0 +1,318 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "ya3Ieda4ktA",
+  "channel_id": "UCAWSyEs_Io8MtpY3m-zqILA",
+  "channel_name": "Momosuzu Nene",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【KARAOKE】🍑3歳児（？）アイドル、ちゃんと歌う🍑 【ホロライブ/桃鈴ねね】",
+  "published_at": "2021-08-26T18:14:52Z",
+  "duration_seconds": 13805,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "partial_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "桃鈴ねね"
+  ],
+  "stream_summary_zh_tw": "桃鈴音音的歌回直播，前段演唱多首 Vocaloid、吉卜力經典動畫歌、J-POP 抒情名曲與自身原創曲，後半段則轉為讀 SC 與雜談互動。",
+  "track_count": 17,
+  "playable_track_count": 17,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_b06c9f7e22",
+      "start_seconds": 389,
+      "end_seconds": 630,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "少女レイ",
+      "title_canonical": "少女レイ",
+      "original_artist": "みきとP",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_62b9d99249",
+      "start_seconds": 690,
+      "end_seconds": 958,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハロ／ハワユ",
+      "title_canonical": "ハロ／ハワユ",
+      "original_artist": "ナノウ",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_7f272382d7",
+      "start_seconds": 1054,
+      "end_seconds": 1315,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "サリシノハラ",
+      "title_canonical": "サリシノハラ",
+      "original_artist": "みきとP",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_27fc9d0e19",
+      "start_seconds": 1394,
+      "end_seconds": 1600,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "大きな古時計",
+      "title_canonical": "大きな古時計",
+      "original_artist": "平井堅",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_796b330dd6",
+      "start_seconds": 1895,
+      "end_seconds": 2075,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "CHE.R.RY",
+      "title_canonical": "CHE.R.RY",
+      "original_artist": "YUI",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": "途中中斷",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_2ac9a9794d",
+      "start_seconds": 2198,
+      "end_seconds": 2507,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "今好きになる。",
+      "title_canonical": "今好きになる。",
+      "original_artist": "HoneyWorks",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_9071892fbf",
+      "start_seconds": 2693,
+      "end_seconds": 2899,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "いつも何度でも",
+      "title_canonical": "いつも何度でも",
+      "original_artist": "木村弓",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_356633fbed",
+      "start_seconds": 3122,
+      "end_seconds": 3304,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "君をのせて",
+      "title_canonical": "君をのせて",
+      "original_artist": "井上あずみ",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_043dd82d5b",
+      "start_seconds": 3470,
+      "end_seconds": 3711,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "となりのトトロ",
+      "title_canonical": "となりのトトロ",
+      "original_artist": "井上あずみ",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_fd89b41a7c",
+      "start_seconds": 3776,
+      "end_seconds": 4052,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハナミズキ",
+      "title_canonical": "ハナミズキ",
+      "original_artist": "一青窈",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_fd5289b67a",
+      "start_seconds": 4082,
+      "end_seconds": 4324,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "生きてこそ",
+      "title_canonical": "生きてこそ",
+      "original_artist": "Kiroro",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_fa2f74e440",
+      "start_seconds": 4382,
+      "end_seconds": 4669,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ひまわりの約束",
+      "title_canonical": "ひまわりの約束",
+      "original_artist": "秦基博",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_68269379c2",
+      "start_seconds": 4742,
+      "end_seconds": 5031,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アイネクライネ",
+      "title_canonical": "アイネクライネ",
+      "original_artist": "米津玄師",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_7dd0f0cdff",
+      "start_seconds": 5129,
+      "end_seconds": 5350,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "星が瞬くこんな夜に",
+      "title_canonical": "星が瞬くこんな夜に",
+      "original_artist": "supercell",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_958d7993ce",
+      "start_seconds": 5375,
+      "end_seconds": 5673,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヒーロー",
+      "title_canonical": "ヒーロー",
+      "original_artist": "supercell",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_05395fce0e",
+      "start_seconds": 5732,
+      "end_seconds": 6098,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "さよならメモリーズ",
+      "title_canonical": "さよならメモリーズ",
+      "original_artist": "supercell",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_e755340b38",
+      "start_seconds": 6300,
+      "end_seconds": 6526,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "モモノネ",
+      "title_canonical": "モモノネ",
+      "original_artist": "桃鈴ねね",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 389,
+      "title_zh_tw": "開場問候與暖身雜談",
+      "summary_zh_tw": "桃鈴音音開場與觀眾互動，調整設備並準備開始歌回。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 6526,
+      "end_seconds": 13804,
+      "title_zh_tw": "讀 SC 與長時間雜談",
+      "summary_zh_tw": "歌唱環節結束後，進行長時間的 Super Chat 感謝與日常雜談。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b072",
+  "source_generated_at": "2026-12-14T09:20:00Z"
+}

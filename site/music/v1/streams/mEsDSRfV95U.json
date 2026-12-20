@@ -1,0 +1,254 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "mEsDSRfV95U",
+  "channel_id": "UCCzUftO8KOVkV4wQG1vkUvg",
+  "channel_name": "Houshou Marine",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌ってみた】青春を感じる!!古めの歌枠/Boomer Song【ホロライブ/宝鐘マリン】",
+  "published_at": "2020-10-13T12:58:14Z",
+  "duration_seconds": 6658,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "宝鐘マリン"
+  ],
+  "stream_summary_zh_tw": "寶鐘瑪琳以充滿青春懷舊感的昭和與平成初期老歌為主題的歌回，演唱13首經典民謠、偶像金曲與懷舊動畫主題曲，後半段並進行超級留言閱讀與互動。",
+  "track_count": 13,
+  "playable_track_count": 13,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_4b20f6239a",
+      "start_seconds": 373,
+      "end_seconds": 559,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "なごり雪",
+      "title_canonical": "なごり雪",
+      "original_artist": "イルカ",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_71f74e578d",
+      "start_seconds": 613,
+      "end_seconds": 817,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "サウスポー",
+      "title_canonical": "サウスポー",
+      "original_artist": "ピンク・レディー",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_43894f0a92",
+      "start_seconds": 912,
+      "end_seconds": 1105,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ポケットにファンタジー",
+      "title_canonical": "ポケットにファンタジー",
+      "original_artist": "さち&じゅり",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_fa8ef4fd30",
+      "start_seconds": 1221,
+      "end_seconds": 1442,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "木綿のハンカチーフ",
+      "title_canonical": "木綿のハンカチーフ",
+      "original_artist": "太田裕美",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_356633fbed",
+      "start_seconds": 1519,
+      "end_seconds": 1711,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "君をのせて",
+      "title_canonical": "君をのせて",
+      "original_artist": "井上あずみ",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_f44f7d0a58",
+      "start_seconds": 1789,
+      "end_seconds": 2031,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ダンバインとぶ",
+      "title_canonical": "ダンバインとぶ",
+      "original_artist": "MIQ",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_05ea8b36fe",
+      "start_seconds": 2092,
+      "end_seconds": 2236,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "渚のシンドバッド",
+      "title_canonical": "渚のシンドバッド",
+      "original_artist": "ピンク・レディー",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_6c5a7bc723",
+      "start_seconds": 2287,
+      "end_seconds": 2379,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "勇気の神様",
+      "title_canonical": "勇気の神様",
+      "original_artist": "野田順子",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_9c3ce2f990",
+      "start_seconds": 2428,
+      "end_seconds": 2625,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "年下の男の子",
+      "title_canonical": "年下の男の子",
+      "original_artist": "キャンディーズ",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_f4280eeaf6",
+      "start_seconds": 2878,
+      "end_seconds": 3117,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "風の谷のナウシカ",
+      "title_canonical": "風の谷のナウシカ",
+      "original_artist": "安田成美",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_9801f1cf48",
+      "start_seconds": 3303,
+      "end_seconds": 3381,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "睡眠不足",
+      "title_canonical": "睡眠不足",
+      "original_artist": "スイちゃん",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_b572ce5c9b",
+      "start_seconds": 3409,
+      "end_seconds": 3465,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ど根性ガエル",
+      "title_canonical": "ど根性ガエル",
+      "original_artist": "石川進",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_f72ad2073c",
+      "start_seconds": 3631,
+      "end_seconds": 3773,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ホームワークが終わらない",
+      "title_canonical": "ホームワークが終わらない",
+      "original_artist": "馬渡松子",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 373,
+      "title_zh_tw": "懷舊老歌歌回開場",
+      "summary_zh_tw": "寶鐘瑪琳說明本次歌回主題為充滿青春回憶的老歌，並與觀眾聊起懷舊金曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3773,
+      "end_seconds": 6657,
+      "title_zh_tw": "懷舊雜談與超級留言感謝",
+      "summary_zh_tw": "演唱結束後與觀眾分享童年與老歌趣事，並逐一閱讀超級留言致謝。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b102",
+  "source_generated_at": "2026-12-14T12:01:12Z"
+}

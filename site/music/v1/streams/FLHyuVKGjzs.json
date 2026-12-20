@@ -1,0 +1,102 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "FLHyuVKGjzs",
+  "channel_id": "UCKMWFR6lAstLa7Vbf5dH7ig",
+  "channel_name": "Rindo Chihaya",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【#ホロクリスマス歌枠リレー】ｸｰﾘｽﾏｽが今年もやってきた！！！🎄【輪堂千速 / #hololivedev_is  #FLOWGLOW 】",
+  "published_at": "2025-12-24T09:02:49Z",
+  "duration_seconds": 1252,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Rindo Chihaya"
+  ],
+  "stream_summary_zh_tw": "本場為輪堂千速參與的 Hololive 聖誕歌枠接力直播，以馴鹿造型搭配鈴鐺麥克風登場。因接力時段僅約二十分鐘，全場精選演唱〈クリスマスソング〉、〈ベテルギウス〉與〈粉雪〉三首冬季代表曲目，並於結尾預告交棒給同團 FLOW GLOW 的水宮枢。",
+  "track_count": 3,
+  "playable_track_count": 3,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_99d70ae68b",
+      "start_seconds": 164,
+      "end_seconds": 486,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "クリスマスソング",
+      "title_canonical": "クリスマスソング",
+      "original_artist": "back number",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_1605a413e1",
+      "start_seconds": 606,
+      "end_seconds": 846,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ベテルギウス",
+      "title_canonical": "ベテルギウス",
+      "original_artist": "優里",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_6f50273864",
+      "start_seconds": 932,
+      "end_seconds": 1243,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "粉雪",
+      "title_canonical": "粉雪",
+      "original_artist": "レミオロメン",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 164,
+      "title_zh_tw": "開場問候與設備確認",
+      "summary_zh_tw": "以馴鹿造型登場並自我介紹，排除聊天室畫面顯示異常後，說明本次僅有二十分鐘時段並準備開唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 486,
+      "end_seconds": 606,
+      "title_zh_tw": "殘響調整與鈴鐺麥克風閒聊",
+      "summary_zh_tw": "唱完第一首後確認人聲殘響設定，笑談手中的鈴鐺道具並分享第二次參加聖誕歌枠接力的緊張心情。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 846,
+      "end_seconds": 932,
+      "title_zh_tw": "選曲分享與年底訂閱目標",
+      "summary_zh_tw": "說明刻意加入非聖誕節的冬季歌曲，呼籲觀眾訂閱衝刺年底五十萬訂閱目標，並預告最後一首壓軸曲目。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w2-b002",
+  "source_generated_at": "2026-12-13T20:36:00Z"
+}

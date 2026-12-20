@@ -1,0 +1,357 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "9HBc72RBvtA",
+  "channel_id": "UCYz_5n-uDuChHtLo7My1HnQ",
+  "channel_name": "Kureiji Ollie",
+  "group": "ID",
+  "member_status": "active",
+  "title": "【KARAOKE】SINGING HOLOLIVE SONGS!!【Hololive Indonesia 2nd Gen】",
+  "published_at": "2021-08-06T15:46:35Z",
+  "duration_seconds": 7302,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Kureiji Ollie"
+  ],
+  "stream_summary_zh_tw": "本場為Kureiji Ollie的hololive全曲目主題卡拉OK歌回，活力滿滿地演唱〈Shiny Smily Story〉Bossa Nova版、〈Ahoy!! 我ら宝鐘海賊団☆〉、〈失礼しますが、RIP♡〉及雙語版〈id:entity voices〉，並以投票選出的安可曲作結。",
+  "track_count": 12,
+  "playable_track_count": 12,
+  "talk_chapter_count": 7,
+  "clip_count": 6,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_f8df3a45a1",
+      "start_seconds": 420,
+      "end_seconds": 793,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Shiny Smily Story",
+      "title_canonical": "Shiny Smily Story",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Kureiji Ollie"
+      ],
+      "version_note": "Sunshine / Bossa Nova ver.",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_a3c3f3d2f1",
+      "start_seconds": 934,
+      "end_seconds": 1265,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヒロインオーディション",
+      "title_canonical": "ヒロインオーディション",
+      "original_artist": "アキ・ローゼンタール",
+      "singers": [
+        "Kureiji Ollie"
+      ],
+      "version_note": "Sunshine ver.",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_e290d796dd",
+      "start_seconds": 1429,
+      "end_seconds": 1724,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Ahoy!! 我ら宝鐘海賊団☆",
+      "title_canonical": "Ahoy!! 我ら宝鐘海賊団☆",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "Kureiji Ollie"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_c48f3c625c",
+      "start_seconds": 1875,
+      "end_seconds": 2105,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "失礼しますが、RIP♡",
+      "title_canonical": "失礼しますが、RIP♡",
+      "original_artist": "Mori Calliope",
+      "singers": [
+        "Kureiji Ollie"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_60a2b6fb87",
+      "start_seconds": 2294,
+      "end_seconds": 2537,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Suspect",
+      "title_canonical": "Suspect",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Kureiji Ollie"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_f8d541bb75",
+      "start_seconds": 2711,
+      "end_seconds": 2945,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "id:entity voices",
+      "title_canonical": "id:entity voices",
+      "original_artist": "hololive Indonesia",
+      "singers": [
+        "Kureiji Ollie"
+      ],
+      "version_note": "Indonesian ver.",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_f8d541bb75",
+      "start_seconds": 3027,
+      "end_seconds": 3251,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "id:entity voices",
+      "title_canonical": "id:entity voices",
+      "original_artist": "hololive Indonesia",
+      "singers": [
+        "Kureiji Ollie"
+      ],
+      "version_note": "Japanese ver.",
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_e290d796dd",
+      "start_seconds": 3445,
+      "end_seconds": 3741,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Ahoy!! 我ら宝鐘海賊団☆",
+      "title_canonical": "Ahoy!! 我ら宝鐘海賊団☆",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "Kureiji Ollie"
+      ],
+      "version_note": "2nd attempt",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_83db3a27c8",
+      "start_seconds": 3871,
+      "end_seconds": 4068,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "今宵はHalloween Night!",
+      "title_canonical": "今宵はHalloween Night!",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Kureiji Ollie"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_f8df3a45a1",
+      "start_seconds": 4194,
+      "end_seconds": 4532,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Shiny Smily Story",
+      "title_canonical": "Shiny Smily Story",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Kureiji Ollie"
+      ],
+      "version_note": "Sunshine / Bossa Nova ver. (2nd time)",
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_a3c3f3d2f1",
+      "start_seconds": 4721,
+      "end_seconds": 5054,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヒロインオーディション",
+      "title_canonical": "ヒロインオーディション",
+      "original_artist": "アキ・ローゼンタール",
+      "singers": [
+        "Kureiji Ollie"
+      ],
+      "version_note": "Olivia voice ver.",
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_c48f3c625c",
+      "start_seconds": 5424,
+      "end_seconds": 5612,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "失礼しますが、RIP♡",
+      "title_canonical": "失礼しますが、RIP♡",
+      "original_artist": "Mori Calliope",
+      "singers": [
+        "Kureiji Ollie"
+      ],
+      "version_note": "Encore",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 419,
+      "title_zh_tw": "開場問候與伴奏調整",
+      "summary_zh_tw": "向Zomrades打招呼並說明本場全為hololive相關曲目，調整〈Shiny Smily Story〉伴奏後正式開唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 794,
+      "end_seconds": 933,
+      "title_zh_tw": "曲間雜談",
+      "summary_zh_tw": "開心分享改編版〈Shiny Smily Story〉的感想並準備下一首歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1725,
+      "end_seconds": 1874,
+      "title_zh_tw": "挑戰Mori Calliope饒舌曲",
+      "summary_zh_tw": "與觀眾互動並準備挑戰〈失礼しますが、RIP♡〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2538,
+      "end_seconds": 2710,
+      "title_zh_tw": "hololive ID原創曲話題",
+      "summary_zh_tw": "介紹即將接連演唱印尼語與日語版本的〈id:entity voices〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 3252,
+      "end_seconds": 3444,
+      "title_zh_tw": "第二輪加碼點唱討論",
+      "summary_zh_tw": "和聊天室熱烈討論想重唱或挑戰不同聲線的曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 5055,
+      "end_seconds": 5423,
+      "title_zh_tw": "安可投票與中場閒聊",
+      "summary_zh_tw": "舉辦聊天室投票決定最後的安可曲目並回應粉絲留言。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 5613,
+      "end_seconds": 7301,
+      "title_zh_tw": "安可後雜談與道別",
+      "summary_zh_tw": "唱完安可後進行長時間自由雜談與謝幕，並向觀眾道別。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "Bzzr78P6xWw",
+      "title": "[Hololive Compilation] Ritore's Translator Choice #56 [8/15]",
+      "channel_name": "subartapov",
+      "published_at": null,
+      "duration_seconds": 643,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "VmK4_-MhEQg",
+      "title": "[Wholesome] Ollie Doubting Herself If She Worthy Of Our Support...  (Hololive)",
+      "channel_name": "Whatopia",
+      "published_at": null,
+      "duration_seconds": 122,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "jdbG5MfFs20",
+      "title": "Ollie is Fooling Her Viewer by Changing the Superchat Name [Hololive ENG Sub]",
+      "channel_name": "subartapov",
+      "published_at": null,
+      "duration_seconds": 59,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "l-XR71lX1r4",
+      "title": "Pandangan Ollie atas dukungan dari zomrades dan dia yang akan hiatus [Hololive Sub Indonesia]",
+      "channel_name": "saitori0",
+      "published_at": null,
+      "duration_seconds": 111,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "xLTmKrGSxnI",
+      "title": "I DON'T THINK OLLIE CAN LIVE AFTER SAYING THIS... (Hololive)",
+      "channel_name": "Whatopia",
+      "published_at": null,
+      "duration_seconds": 69,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "xM5L0U0-ntY",
+      "title": "Ollie being SUS with her Foreshadowing...【Hololive Eng Sub】",
+      "channel_name": "Shirai Clipper",
+      "published_at": null,
+      "duration_seconds": 81,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b073",
+  "source_generated_at": "2026-12-14T09:30:00Z"
+}

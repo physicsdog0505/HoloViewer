@@ -1,0 +1,678 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "4tz-QDdpmVU",
+  "channel_id": "UCKMWFR6lAstLa7Vbf5dH7ig",
+  "channel_name": "Rindo Chihaya",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【歌枠/KARAOKE】げんきちゃーーーーーじ！【#輪堂千速 / #hololivedev_is  #FLOWGLOW 】",
+  "published_at": "2025-05-12T14:19:40Z",
+  "duration_seconds": 9534,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Rindo Chihaya"
+  ],
+  "stream_summary_zh_tw": "本場為輪堂千速以「元氣充電」為主題的歌回直播，歷時約 2 小時 39 分鐘、共演唱 23 首曲目。選曲涵蓋《葬送的芙莉蓮》系列主題曲（〈勇者〉、〈Anytime Anywhere〉、〈晴る〉）、熱血搖滾與動畫名曲（〈キミシダイ列車〉、〈紅〉、〈紅蓮華〉、〈天体観測〉），以及中後段的抒情歌曲（〈悪魔の子〉、〈晩餐歌〉、〈すずめ〉、〈海の幽霊〉），最後以充滿臨場感的〈怪獣の花唄〉及安可曲〈Luna say maybe〉畫下完美句點。",
+  "track_count": 23,
+  "playable_track_count": 23,
+  "talk_chapter_count": 4,
+  "clip_count": 18,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_f5fd2ad45c",
+      "start_seconds": 450,
+      "end_seconds": 714,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "01. ♪決意の朝に (2006) ／ Aqua Timez",
+      "title_canonical": "決意の朝に",
+      "original_artist": "Aqua Timez",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_12006cec48",
+      "start_seconds": 1237,
+      "end_seconds": 1464,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "02. ♪勇者 (2023) ／ YOASOBI",
+      "title_canonical": "勇者",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "hV1SmmJ0cVA",
+          "title": "【歌詞付き】勇者(TheBrave)・YOASOBI【輪堂千速/歌枠(2025/5/12)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 192,
+          "source_start_seconds": 1237,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_3befe6d3b4",
+      "start_seconds": 1535,
+      "end_seconds": 1764,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "03. ♪Anytime Anywhere (2024) ／ milet",
+      "title_canonical": "Anytime Anywhere",
+      "original_artist": "milet",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "bs2liVQBQog",
+          "title": "【lyrics】Anytime Anywhere・milet【RindoChihaya/stream(2025/5/12)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 226,
+          "source_start_seconds": 1535,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_61b2be0734",
+      "start_seconds": 1960,
+      "end_seconds": 2235,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "04. ♪晴る (2024) ／ ヨルシカ",
+      "title_canonical": "晴る",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_78294cc16c",
+      "start_seconds": 2354,
+      "end_seconds": 2653,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "05. ♪かくれんぼ (2019) ／ AliA",
+      "title_canonical": "かくれんぼ",
+      "original_artist": "AliA",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "dpgI_5-ibxk",
+          "title": "【歌詞付き】かくれんぼ(Kakurenbo)・AliA【輪堂千速/歌枠(2025/5/12)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 296,
+          "source_start_seconds": 2354,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_3282a57a16",
+      "start_seconds": 2773,
+      "end_seconds": 3029,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "06. ♪キミシダイ列車 (2011) ／ ONE OK ROCK",
+      "title_canonical": "キミシダイ列車",
+      "original_artist": "ONE OK ROCK",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_a969969e10",
+      "start_seconds": 3176,
+      "end_seconds": 3421,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "07. ♪シュガーソングとビターステップ (2016) ／ UNISON SQUARE GARDEN",
+      "title_canonical": "シュガーソングとビターステップ",
+      "original_artist": "UNISON SQUARE GARDEN",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_f04342984b",
+      "start_seconds": 3459,
+      "end_seconds": 3672,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "08. ♪ともに (2018) ／ WANIMA",
+      "title_canonical": "ともに",
+      "original_artist": "WANIMA",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "EOBLwaGUNkM",
+          "title": "【歌詞付き】ともに(Tomoni)・WANIMA【輪堂千速/歌枠(2025/5/12)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 206,
+          "source_start_seconds": 3459,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_4173f9e87a",
+      "start_seconds": 3800,
+      "end_seconds": 4022,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "09. ♪小さな恋のうた (2001) ／ MONGOL800",
+      "title_canonical": "小さな恋のうた",
+      "original_artist": "MONGOL800",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_e4ecae1025",
+      "start_seconds": 4080,
+      "end_seconds": 4318,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "10. ♪GO!!! (2004) ／ FLOW",
+      "title_canonical": "GO!!!",
+      "original_artist": "FLOW",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_3987574b30",
+      "start_seconds": 4380,
+      "end_seconds": 4640,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "11. ♪心絵 (2005) ／ ロードオブメジャー",
+      "title_canonical": "心絵",
+      "original_artist": "ロードオブメジャー",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_62cfbdbf4d",
+      "start_seconds": 4737,
+      "end_seconds": 5000,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "12. ♪7th Trigger (2012) ／ UVERworld",
+      "title_canonical": "7th Trigger",
+      "original_artist": "UVERworld",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "iBB-9W94RQw",
+          "title": "口笛がカッコイイ!千速ちゃんの『7th Trigger』【RindoChihaya/stream(2025/5/12)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 45,
+          "source_start_seconds": 4737,
+          "attach_type": "track",
+          "track_index": 12,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "xnbsBATqbrQ",
+          "title": "【lyrics】7th Trigger・UVERworld【RindoChihaya/stream(2025/5/12)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 259,
+          "source_start_seconds": 4737,
+          "attach_type": "track",
+          "track_index": 12,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_61aa1b0427",
+      "start_seconds": 5055,
+      "end_seconds": 5401,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "13. ♪紅 KURENAI (1988) ／ X JAPAN",
+      "title_canonical": "紅",
+      "original_artist": "X JAPAN",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "QEaLxQ5wpEk",
+          "title": "【歌詞付き】紅(Kurenai)・X JAPAN【輪堂千速/歌枠(2025/5/12)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 344,
+          "source_start_seconds": 5055,
+          "attach_type": "track",
+          "track_index": 13,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_cc4fbdab92",
+      "start_seconds": 5661,
+      "end_seconds": 5863,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "14. ♪カルマ (2006) ／ BUMP OF CHICKEN",
+      "title_canonical": "カルマ",
+      "original_artist": "BUMP OF CHICKEN",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_4dc526b546",
+      "start_seconds": 5912,
+      "end_seconds": 6150,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "15. ♪紅蓮華 (2020) ／ LiSA",
+      "title_canonical": "紅蓮華",
+      "original_artist": "LiSA",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "5rvTIPUNejw",
+          "title": "【歌詞付き】紅蓮華(Gurenge)・LiSA【輪堂千速/歌枠(2025/5/12)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 234,
+          "source_start_seconds": 5912,
+          "attach_type": "track",
+          "track_index": 15,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_bf8a36a912",
+      "start_seconds": 6188,
+      "end_seconds": 6440,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "16. ♪天体観測 (2002) ／ BUMP OF CHICKEN",
+      "title_canonical": "天体観測",
+      "original_artist": "BUMP OF CHICKEN",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "PK9lEau4wXo",
+          "title": "低音ボイスが最高!! 千速ちゃんの『天体観測』【輪堂千速/歌枠(2025/5/12)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 61,
+          "source_start_seconds": 6188,
+          "attach_type": "track",
+          "track_index": 16,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_ec0387cf00",
+      "start_seconds": 6872,
+      "end_seconds": 7101,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "17. ♪悪魔の子 (2022) ／ ヒグチアイ",
+      "title_canonical": "悪魔の子",
+      "original_artist": "ヒグチアイ",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "lc20ZC8OIwA",
+          "title": "【歌詞付き】悪魔の子(akumanoko)・ヒグチアイ(higuchiai)【輪堂千速/歌枠(2025/5/12)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 223,
+          "source_start_seconds": 6872,
+          "attach_type": "track",
+          "track_index": 17,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_8147b990c6",
+      "start_seconds": 7261,
+      "end_seconds": 7480,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "18. ♪晩餐歌 (2023) ／ tuki.",
+      "title_canonical": "晩餐歌",
+      "original_artist": "tuki.",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 19,
+      "song_id": "song_da4f76e9a7",
+      "start_seconds": 7495,
+      "end_seconds": 7734,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "19. ♪すずめ (2022) ／ RADWIMPS",
+      "title_canonical": "すずめ",
+      "original_artist": "RADWIMPS",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "5eFA5RTAwI8",
+          "title": "【歌詞付き】すずめ(suzume)・RADWIMPS【輪堂千速/歌枠(2025/5/12)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 236,
+          "source_start_seconds": 7495,
+          "attach_type": "track",
+          "track_index": 19,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 20,
+      "song_id": "song_bdce431cb9",
+      "start_seconds": 7817,
+      "end_seconds": 8057,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "20. ♪海の幽霊 (2019) ／ 米津玄師",
+      "title_canonical": "海の幽霊",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "PIEC21eqIUQ",
+          "title": "【歌詞付き】海の幽霊(uminoyuurei)・米津玄師(YonezuKenshi)【輪堂千速/歌枠(2025/5/12)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 233,
+          "source_start_seconds": 7817,
+          "attach_type": "track",
+          "track_index": 20,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 21,
+      "song_id": "song_46c590aba7",
+      "start_seconds": 8214,
+      "end_seconds": 8510,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "21. ♪Wherever you are (2010) ／ ONE OK ROCK",
+      "title_canonical": "Wherever you are",
+      "original_artist": "ONE OK ROCK",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 22,
+      "song_id": "song_9d14188033",
+      "start_seconds": 8526,
+      "end_seconds": 8802,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "22. ライブパート ♪怪獣の花唄 (2020) ／ Vaundy",
+      "title_canonical": "怪獣の花唄",
+      "original_artist": "Vaundy",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": "ライブパート",
+      "clips": [
+        {
+          "clip_video_id": "HANdGvYuUjM",
+          "title": "【lyrics】怪獣の花唄(kaijyunohanauta)・Vaundy【RindoChihaya/stream(2025/5/12)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 222,
+          "source_start_seconds": 8526,
+          "attach_type": "track",
+          "track_index": 22,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 23,
+      "song_id": "song_5c5d592061",
+      "start_seconds": 8976,
+      "end_seconds": 9259,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "23. アンコール ♪Luna say maybe (2024) ／ 月村手毬(CV:小鹿なお)",
+      "title_canonical": "Luna say maybe",
+      "original_artist": "月村手毬 (CV: 小鹿なお)",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": "Encore",
+      "clips": [
+        {
+          "clip_video_id": "iMvGS9JTpiA",
+          "title": "【歌詞付き】Luna say maybe・初星学園(HatsuboshiGakuen)【輪堂千速/歌枠(2025/5/12)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 262,
+          "source_start_seconds": 8976,
+          "attach_type": "track",
+          "track_index": 23,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 449,
+      "title_zh_tw": "開場問候與聊起前輩 3D ライブ感想",
+      "summary_zh_tw": "問候觀眾後分享觀看 ReGLOSS 前輩ライブ的感動心得，提到當天稍早剛完成一首歌曲錄音，決定以充滿活力的歌回為大家充電。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 714,
+      "end_seconds": 1236,
+      "title_zh_tw": "音訊與混響設定調整插曲",
+      "summary_zh_tw": "清唱完〈決意の朝に〉後發現電腦音訊與 JOYSOUND 設定異常，嘗試測試〈勇者〉時兩度中斷，重新調整輸入裝置後順利恢復。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 6440,
+      "end_seconds": 6871,
+      "title_zh_tw": "切換串流伺服器與穩定連線調整",
+      "summary_zh_tw": "因觀眾反映畫面不斷轉圈卡頓，短暫切換伺服器並建議大家可關閉聊天室或調降畫質以維持流暢收聽。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 9259,
+      "end_seconds": 9533,
+      "title_zh_tw": "安可曲心得、學園偶像大師雜談與道別",
+      "summary_zh_tw": "唱完安可曲〈Luna say maybe〉後大聊對《學園偶像大師》角色月村手毬的喜愛以及選唱這首歌的契機，最後預告隔天晚上的連動並向觀眾道晚安。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "3aj9-4uYKT0",
+      "title": "紅だぁ~!!!!!!!!!【輪堂千速/歌枠(2025/5/12)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 56,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "NOGC7u4ifSM",
+      "title": "【歌詞付き】天体観測(Tentaikansoku)・BUMP OF CHICKEN【輪堂千速/歌枠(2025/5/12)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 258,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "XNcwSm7kwMI",
+      "title": "【lyrics】Wherever you are・ONE OK ROCK【RindoChihaya/stream(2025/5/12)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 294,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "vYWZUrgWUQI",
+      "title": "【歌詞付き】キミシダイ列車(KimishidaiRessya)・ONE OK ROCK【輪堂千速/歌枠(2025/5/12)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 251,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w2-b022",
+  "source_generated_at": "2026-12-14T02:29:30Z"
+}

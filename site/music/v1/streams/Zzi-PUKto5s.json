@@ -1,0 +1,288 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "Zzi-PUKto5s",
+  "channel_id": "UCOyYb1c43VlX9rc_lT6NKQw",
+  "channel_name": "Ayunda Risu",
+  "group": "ID",
+  "member_status": "active",
+  "title": "Ayunda Risu -  Night Singing Parade with Risu Ayunda 【YouTube Music Weekend】",
+  "published_at": "2022-05-07T14:31:07Z",
+  "duration_seconds": 1889,
+  "category": "music_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Ayunda Risu"
+  ],
+  "stream_summary_zh_tw": "Ayunda Risu 於 YouTube Music Weekend 推出的音樂企劃節目，依序演唱個人原創曲〈ALiCE&u〉、hololive ID 團體曲〈id:entity voices〉以及〈High Tide〉、〈Q&A=E〉、〈Shallys〉、〈Stellar Stellar〉共 6 首 hololive 歌曲，展現多變聲線魅力。",
+  "track_count": 6,
+  "playable_track_count": 6,
+  "talk_chapter_count": 2,
+  "clip_count": 11,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_4587c9ea55",
+      "start_seconds": 100,
+      "end_seconds": 383,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ALiCE&u",
+      "title_canonical": "ALiCE&u",
+      "original_artist": "Ayunda Risu",
+      "singers": [
+        "Ayunda Risu"
+      ],
+      "version_note": "使用低音御姐聲線（Ayunda）演唱",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_f8d541bb75",
+      "start_seconds": 425,
+      "end_seconds": 675,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "id:entity voices",
+      "title_canonical": "id:entity voices",
+      "original_artist": "hololive Indonesia",
+      "singers": [
+        "Ayunda Risu"
+      ],
+      "version_note": "印尼語版，一人分飾 Risu 與 Ayunda 雙聲線",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_de96f7a1fb",
+      "start_seconds": 700,
+      "end_seconds": 908,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "High Tide",
+      "title_canonical": "High Tide",
+      "original_artist": "Moona Hoshinova",
+      "singers": [
+        "Ayunda Risu"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_e0dc347571",
+      "start_seconds": 925,
+      "end_seconds": 1199,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Q&A=E",
+      "title_canonical": "Q&A=E",
+      "original_artist": "Airani Iofifteen",
+      "singers": [
+        "Ayunda Risu"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_1aea102c5a",
+      "start_seconds": 1245,
+      "end_seconds": 1510,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Shallys",
+      "title_canonical": "Shallys",
+      "original_artist": "アキ・ローゼンタール",
+      "singers": [
+        "Ayunda Risu"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "R-BN7AhAxyE",
+          "title": "【アキロゼ】シャルイースのLIVE演出が凄すぎる3つの理由|“ Historic ROUTE 5 \"アキ・ローゼンタール 5周年LIVE感想【ホロライブ切り抜き】",
+          "channel_name": "【ホロライブ切り抜きch】🐧ペンギン",
+          "published_at": null,
+          "duration_seconds": 175,
+          "source_start_seconds": 1245,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_bcd481d6c0",
+      "start_seconds": 1515,
+      "end_seconds": 1795,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Stellar Stellar",
+      "title_canonical": "Stellar Stellar",
+      "original_artist": "星街すいせい",
+      "singers": [
+        "Ayunda Risu"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "DPIkGHai108",
+          "title": "【星街すいせい/アユンダ リス】2人でStellarStellar【ホロライブ切り抜き】",
+          "channel_name": "Another One",
+          "published_at": null,
+          "duration_seconds": 298,
+          "source_start_seconds": 1515,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "VfislgsNbUs",
+          "title": "The Stellar Stellar of Hololive 【Compilation】",
+          "channel_name": "Onion Dealer [TL]",
+          "published_at": null,
+          "duration_seconds": 258,
+          "source_start_seconds": 1515,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "cAXr5r1MN9Q",
+          "title": "歌姫すいちゃんとリスちゃんのstellar stellar合わせてみた#ホロライブ #ホロライブ切り抜き #shorts",
+          "channel_name": "ホロ切り抜きクエスト",
+          "published_at": null,
+          "duration_seconds": 25,
+          "source_start_seconds": 1515,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 99,
+      "title_zh_tw": "節目開場介紹",
+      "summary_zh_tw": "Ayunda Risu 歡迎觀眾收看 YouTube Music Weekend 特別歌單演出。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1796,
+      "end_seconds": 1889,
+      "title_zh_tw": "謝幕與結尾感言",
+      "summary_zh_tw": "感謝觀眾支持並為本次夜間歌唱巡禮畫下句點。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "0BnHjSNKp20",
+      "title": "見た目とのギャップが凄い、日本の楽曲を歌うホロIDの歌姫メドレー【ホロライブ切り抜き/アユンダ・リス/ムーナ・ホシノヴァ/こぼ・かなえる】",
+      "channel_name": "つなげるVTube【切り抜きch】",
+      "published_at": null,
+      "duration_seconds": 372,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "1cQjxG34hiQ",
+      "title": "Car Karaoke - Hololive X Nijisanji X VOMS | Kanauru Original",
+      "channel_name": "Kanauru",
+      "published_at": null,
+      "duration_seconds": 138,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "EDFE6qIhEqE",
+      "title": "𝗦𝘁𝗲𝗹𝗹𝗮𝗿 𝗦𝘁𝗲𝗹𝗹𝗮𝗿 𝗠𝗩 𝗕𝘂𝘁 𝗦𝗮𝗻𝗴 𝗕𝘆 𝗔𝘆𝘂𝗻𝗱𝗮 𝗥𝗶𝘀𝘂 [𝗥𝗶𝘀𝗮𝗞𝘂𝗿𝗮 𝗘𝗱𝗶𝘁]",
+      "channel_name": "Wisa Kuwa",
+      "published_at": null,
+      "duration_seconds": 306,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "LgvQPIz7ZyI",
+      "title": "ホロメンによる Stellar Stellar【星街すいせい/さくらみこ/アユンダ・リス/AZKi/天音かなた/博衣こより/こぼ・かなえる/クレイジー・オリー/白銀ノエル/沙花叉クロヱ/えーちゃん】",
+      "channel_name": "ホロタロの切り抜き置場",
+      "published_at": null,
+      "duration_seconds": 2843,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "R6-YlQ96NfI",
+      "title": "핵불닭맛 버튜버의 숨겨둔 \"미친 반전 가창력\"",
+      "channel_name": "호소이누 Hosoinu",
+      "published_at": null,
+      "duration_seconds": 85,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "UmlnznDehAg",
+      "title": "Ollie and Risu Talk about Aki-chan's 3D concert",
+      "channel_name": "Karl's Clips",
+      "published_at": null,
+      "duration_seconds": 180,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "xpP3cWioKOg",
+      "title": "ホロメンによる Stellar Stellar【星街すいせい/常闇トワ/湊あくあ/さくらみこ/アユンダ・リス/AZKi/天音かなた/博衣こより/こぼ・かなえる/クレイジー・オリー/白銀ノエル】",
+      "channel_name": "ホロタロの切り抜き置場",
+      "published_at": null,
+      "duration_seconds": 2846,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b048",
+  "source_generated_at": "2026-12-14T09:30:00Z"
+}

@@ -1,0 +1,198 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "tm-Yv6DzR44",
+  "channel_id": "UCIBY1ollUsauvVi4hW4cumw",
+  "channel_name": "Sakamata Chloe",
+  "group": "JP",
+  "member_status": "affiliate",
+  "title": "【#ホロクリスマス歌枠リレー】アニソンやJPOPなど！【沙花叉クロヱ/ホロライブ】",
+  "published_at": "2022-12-25T12:23:10Z",
+  "duration_seconds": 1647,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Sakamata Chloe"
+  ],
+  "stream_summary_zh_tw": "沙花叉クロヱ參與 2022 年 hololive 聖誕歌枠接力的場次，因前一棒紫咲シオン電腦當機而提早開播救場，接連演唱「愛を伝えたいだとか」「ロマンスの神様」「ノーザンクロス」「First Love」與「恋愛サーキュレーション」共 5 首動畫歌與 J-POP，並在尾聲應觀眾要求脫下面具開唱、宣傳年底 96.8 萬訂閱目標後交棒給姫森ルーナ。",
+  "track_count": 5,
+  "playable_track_count": 5,
+  "talk_chapter_count": 6,
+  "clip_count": 3,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_a7e07ffb45",
+      "start_seconds": 134,
+      "end_seconds": 322,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "愛を伝えたいだとか",
+      "title_canonical": "愛を伝えたいだとか",
+      "original_artist": "あいみょん",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_b88df777d3",
+      "start_seconds": 433,
+      "end_seconds": 666,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ロマンスの神様",
+      "title_canonical": "ロマンスの神様",
+      "original_artist": "広瀬香美",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_0a7e8aee66",
+      "start_seconds": 805,
+      "end_seconds": 1054,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ノーザンクロス",
+      "title_canonical": "ノーザンクロス",
+      "original_artist": "シェリル・ノーム starring May'n",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_8f2194ab2c",
+      "start_seconds": 1110,
+      "end_seconds": 1331,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "First Love",
+      "title_canonical": "First Love",
+      "original_artist": "宇多田ヒカル",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_4bdd38ed74",
+      "start_seconds": 1378,
+      "end_seconds": 1593,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "恋愛サーキュレーション",
+      "title_canonical": "恋愛サーキュレーション",
+      "original_artist": "千石撫子 (花澤香菜)",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 133,
+      "title_zh_tw": "提早開播救場說明",
+      "summary_zh_tw": "說明因紫咲シオン發生技術狀況而提早接棒開播，若前輩恢復會再交還，先為大家獻上第一首歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 323,
+      "end_seconds": 432,
+      "title_zh_tw": "確認接棒與年底訂閱目標宣傳",
+      "summary_zh_tw": "確認紫咲シオン電腦當機無法繼續後正式接手時段，順道替前輩宣傳頻道，並分享自己年底挑戰 96.8 萬訂閱的目標及聖誕語音、1 周年周邊。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 667,
+      "end_seconds": 804,
+      "title_zh_tw": "自我介紹與脫面具預告",
+      "summary_zh_tw": "向新來的觀眾介紹自己是秘密結社 holoX 的掃除屋實習生虎鯨，並回應聊天室敲碗，預告待會可能會摘下面具。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1055,
+      "end_seconds": 1109,
+      "title_zh_tw": "感謝訂閱與最後兩首預告",
+      "summary_zh_tw": "感謝觀眾支持讓距離目標更近一步，宣布進入最後兩首曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1332,
+      "end_seconds": 1377,
+      "title_zh_tw": "摘下面具與咖哩料理趣事",
+      "summary_zh_tw": "害羞地摘下面具準備最後一首歌，並笑稱自己剛結束實境煮咖哩直播，現在滿嘴大蒜咖哩味。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 1594,
+      "end_seconds": 1647,
+      "title_zh_tw": "謝幕宣傳與交棒姫森ルーナ",
+      "summary_zh_tw": "再次宣傳 1 周年紀念周邊與年底 96.8 萬耐久目標，準時將接力棒交給下一棒的姫森ルーナ。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "Ml__qmF-jfw",
+      "title": "역대급 방송 사고가 터진 시온을 구한 \"그 고래\"",
+      "channel_name": "시로쿠마 Shirokuma",
+      "published_at": null,
+      "duration_seconds": 180,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "WjiUt71kCyY",
+      "title": "Mio appreciated Chloe following up when Shion's stream was down [Hololive]",
+      "channel_name": "HOLOLIVE TODAY / Hololive clips",
+      "published_at": null,
+      "duration_seconds": 59,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "kPTclQNBWxo",
+      "title": "Momentos Random de Hololive 16",
+      "channel_name": "Holo Subs ES",
+      "published_at": null,
+      "duration_seconds": 624,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b030",
+  "source_generated_at": "2026-12-14T11:35:00Z"
+}

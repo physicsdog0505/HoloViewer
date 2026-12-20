@@ -1,0 +1,316 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "yGN0gj0o1GU",
+  "channel_id": "UC6eWCld0KwmyHFbAqK3V-Rw",
+  "channel_name": "Hakui Koyori",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【 3D LIVE 】新3Dお披露目！豪華ゲスト&重大告知あり！ゲームソングライブ開催だああ！🎮✨ #博衣こより生誕Live2026 【博衣こより/ホロライブ】",
+  "published_at": "2026-03-28T12:07:54Z",
+  "duration_seconds": 3876,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Hakui Koyori",
+    "Nekomata Okayu",
+    "Tsunomaki Watame",
+    "Suara",
+    "Ichijou Ririka",
+    "Oozora Subaru",
+    "AZKi",
+    "Yukihana Lamy",
+    "Sakura Miko",
+    "Houshou Marine"
+  ],
+  "stream_summary_zh_tw": "博衣小夜璃 2026 生日 3D 遊戲歌曲演唱會暨新 3D 造型揭露，邀集貓又小粥、角卷綿芽、AZKi、櫻巫女、寶鐘瑪琳、一條莉莉華、雪花菈米、大空昴與原唱歌手 Suara 同台演出。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 3,
+  "clip_count": 6,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_6635a1428c",
+      "start_seconds": 270,
+      "end_seconds": 470,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "XY&Z",
+      "title_canonical": "XY&Z",
+      "original_artist": "松本梨香",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_4299c0f8be",
+      "start_seconds": 645,
+      "end_seconds": 855,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "エアーマンが倒せない",
+      "title_canonical": "エアーマンが倒せない",
+      "original_artist": "Team.ねこかん[猫]",
+      "singers": [
+        "Hakui Koyori",
+        "Nekomata Okayu"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_b91f678366",
+      "start_seconds": 1000,
+      "end_seconds": 1130,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ロボのテーマ／カエルのテーマ",
+      "title_canonical": "ロボのテーマ／カエルのテーマ",
+      "original_artist": "光田康典",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_3250aeb326",
+      "start_seconds": 1166,
+      "end_seconds": 1490,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Melodies Of Life",
+      "title_canonical": "Melodies Of Life",
+      "original_artist": "白鳥英美子",
+      "singers": [
+        "Hakui Koyori",
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_fb199969a3",
+      "start_seconds": 1533,
+      "end_seconds": 1890,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "キミガタメ／不安定な神様",
+      "title_canonical": "キミガタメ／不安定な神様",
+      "original_artist": "Suara",
+      "singers": [
+        "Hakui Koyori",
+        "Suara"
+      ],
+      "version_note": "組曲",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_4349f8f814",
+      "start_seconds": 2333,
+      "end_seconds": 2390,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "やがて女はきれいになるだろう",
+      "title_canonical": "やがて女はきれいになるだろう",
+      "original_artist": "キャナァーリ倶楽部",
+      "singers": [
+        "Hakui Koyori",
+        "Nekomata Okayu",
+        "Ichijou Ririka",
+        "Oozora Subaru"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_f5127ab812",
+      "start_seconds": 2400,
+      "end_seconds": 2635,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "愛♡スクリ～ム！",
+      "title_canonical": "愛♡スクリ～ム！",
+      "original_artist": "AiScReam",
+      "singers": [
+        "Hakui Koyori",
+        "AZKi",
+        "Yukihana Lamy"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_63f371cc31",
+      "start_seconds": 2700,
+      "end_seconds": 2925,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "RELAY",
+      "title_canonical": "RELAY",
+      "original_artist": "パワフルプロ野球2024-2025",
+      "singers": [
+        "Hakui Koyori",
+        "Sakura Miko",
+        "Houshou Marine",
+        "Ichijou Ririka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_706e0b646b",
+      "start_seconds": 2933,
+      "end_seconds": 3166,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "My Soul, Your Beats！",
+      "title_canonical": "My Soul, Your Beats！",
+      "original_artist": "Lia",
+      "singers": [
+        "Hakui Koyori",
+        "AZKi",
+        "Ichijou Ririka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_4c7f2bd47b",
+      "start_seconds": 3224,
+      "end_seconds": 3465,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "管制塔より",
+      "title_canonical": "管制塔より",
+      "original_artist": "博衣こより",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "ZH_g9OmiRAM",
+          "title": "新3Dをお披露目するこよちゃん【ホロライブ切り抜き/博衣こより/秘密結社holoX】#shorts",
+          "channel_name": "ばさみ",
+          "published_at": null,
+          "duration_seconds": 39,
+          "source_start_seconds": 3224,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "_ZhWpf1ERUw",
+          "title": "관제탑으로부터 管制塔より - 하쿠이 코요리 博衣こより 라플라스 다크니스 ラプラスダークネス / ホロライブ",
+          "channel_name": "라플라스最強伝説🛸💜",
+          "published_at": null,
+          "duration_seconds": 187,
+          "source_start_seconds": 3224,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "h693-mj7vUc",
+          "title": "こよちゃんの可愛すぎる新3Dモデルお披露目【博衣こより/ホロライブ切り抜き】",
+          "channel_name": "かざま隊 切り抜き侍 / ゆずみかん【ホロライブ切り抜き】",
+          "published_at": null,
+          "duration_seconds": 36,
+          "source_start_seconds": 3224,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "jjbQ81u30_E",
+          "title": "從廣播聽眾到現在的 Koyori,原來新曲《管制塔より》承載著 Koyori 向外發聲的初衷?【Hololive中文精華】【博衣こより/ホロライブ切り抜き】",
+          "channel_name": "陽馬 〈ヨウマ〉",
+          "published_at": null,
+          "duration_seconds": 709,
+          "source_start_seconds": 3224,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 265,
+      "title_zh_tw": "開場與新 3D 造型揭露",
+      "summary_zh_tw": "揭曉全新 3D 服裝造型並宣布遊戲歌曲生誕 Live 主題。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1895,
+      "end_seconds": 2325,
+      "title_zh_tw": "與 Suara 對談與生日紀念周邊公告",
+      "summary_zh_tw": "邀請原唱歌手 Suara 談論合作感想並介紹生日商品。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 3470,
+      "end_seconds": 3875,
+      "title_zh_tw": "尾聲感言與特別告知",
+      "summary_zh_tw": "發表個人重要公告並向所有參與嘉賓與觀眾道謝。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "9M5zYN11_AA",
+      "title": "ラミィちゃんが1年間で歌った曲まとめ ver.2026【雪花ラミィ/切り抜き】",
+      "channel_name": "松ぼっくりタケシ",
+      "published_at": null,
+      "duration_seconds": 2066,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "vFB-yfAgQbA",
+      "title": "【3月28日】ホロライブ草コメントランキング TOP10 Hololive funny moments ※ネタバレあり",
+      "channel_name": "ホロライブの草コメ",
+      "published_at": null,
+      "duration_seconds": 612,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w1-b014",
+  "source_generated_at": "2026-12-13T18:31:29Z"
+}

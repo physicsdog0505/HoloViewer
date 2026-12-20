@@ -1,0 +1,366 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "AKg6bf5VFjA",
+  "channel_id": "UCotXwY6s8pWmuWd_snKYjhg",
+  "channel_name": "hololive English",
+  "group": "Official",
+  "member_status": "official_group",
+  "title": "【3D LIVE】Myth 6th Anniversary \"Seasons From Within\"【#Myth6Years】",
+  "published_at": "2026-09-20T04:05:31Z",
+  "duration_seconds": 3795,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Mori Calliope",
+    "Ninomae Ina'nis",
+    "Takanashi Kiara"
+  ],
+  "stream_summary_zh_tw": "hololive English -Myth- 六週年紀念 3D 演唱會《Seasons From Within》。Mori Calliope、Ninomae Ina'nis 與 Takanashi Kiara 以隨曲目轉換四季的空中舞台呈現多首獨唱、雙人與三人合唱曲目，包含《恋》、《BOW AND ARROW》與《すずめ》，並在尾聲首次公開並演唱最新原創團體曲《THIS IS MYTH.》。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 3,
+  "clip_count": 12,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_42b7e0a3a6",
+      "start_seconds": 360,
+      "end_seconds": 605,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "恋",
+      "title_canonical": "恋",
+      "original_artist": "星野源",
+      "singers": [
+        "Mori Calliope",
+        "Ninomae Ina'nis",
+        "Takanashi Kiara"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_dc69603f1a",
+      "start_seconds": 952,
+      "end_seconds": 1140,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "September",
+      "title_canonical": "September",
+      "original_artist": "竹内まりや",
+      "singers": [
+        "Ninomae Ina'nis",
+        "Takanashi Kiara"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_909cca480c",
+      "start_seconds": 1160,
+      "end_seconds": 1380,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "BOW AND ARROW",
+      "title_canonical": "BOW AND ARROW",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Ninomae Ina'nis"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_e73b1d107f",
+      "start_seconds": 1399,
+      "end_seconds": 1695,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "初めての恋が終わる時",
+      "title_canonical": "初めての恋が終わる時",
+      "original_artist": "supercell",
+      "singers": [
+        "Mori Calliope",
+        "Takanashi Kiara"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_dd3d40c3e0",
+      "start_seconds": 2038,
+      "end_seconds": 2330,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "すずめ",
+      "title_canonical": "すずめ",
+      "original_artist": "RADWIMPS feat. 十明",
+      "singers": [
+        "Mori Calliope",
+        "Ninomae Ina'nis",
+        "Takanashi Kiara"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_e0affebaba",
+      "start_seconds": 2345,
+      "end_seconds": 2525,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "SAKURA Days (feat. AO)",
+      "title_canonical": "SAKURA Days (feat. AO)",
+      "original_artist": "魂音泉",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_f87e1a3cfa",
+      "start_seconds": 2539,
+      "end_seconds": 2735,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "本気ボンバー!!",
+      "title_canonical": "本気ボンバー!!",
+      "original_artist": "Berryz工房",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_f3b781ecda",
+      "start_seconds": 2750,
+      "end_seconds": 2925,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "HOT LIMIT",
+      "title_canonical": "HOT LIMIT",
+      "original_artist": "T.M.Revolution",
+      "singers": [
+        "Mori Calliope",
+        "Ninomae Ina'nis"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_2232b3dc83",
+      "start_seconds": 3443,
+      "end_seconds": 3630,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "THIS IS MYTH.",
+      "title_canonical": "THIS IS MYTH.",
+      "original_artist": "hololive English -Myth-",
+      "singers": [
+        "Mori Calliope",
+        "Ninomae Ina'nis",
+        "Takanashi Kiara"
+      ],
+      "version_note": "新曲初披露",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 631,
+      "end_seconds": 925,
+      "title_zh_tw": "六週年開場與回憶初遇",
+      "summary_zh_tw": "三人自我介紹並回顧六年前在 Discord 初次見面的趣事，說明舞台會依歌曲變換四季，並預告節目最後有驚喜。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1711,
+      "end_seconds": 2025,
+      "title_zh_tw": "季節轉換與浴衣造型分享",
+      "summary_zh_tw": "舞台轉為春日櫻花色並換上浴衣造型，聊到《September》、溜冰舞步與飄雪對唱等橋段，預告接下來較為感性的曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 2965,
+      "end_seconds": 3435,
+      "title_zh_tw": "個人選曲心境與六週年宣傳告知",
+      "summary_zh_tw": "Kiara 與 Calli 分享個人獨唱選曲背後的意義，三人接力宣傳六週年紀念周邊與最新 MV，並宣布新曲將緊接首播。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "5xTjQU03ieo",
+      "title": "The Girls Remembers About When They First Met on Discord【HololiveEN】",
+      "channel_name": "Sashimi Clips",
+      "published_at": null,
+      "duration_seconds": 142,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "8qgvI5-UT00",
+      "title": "神話組六周年直播現場亂入小朋友?祭司的身高被史詩級削弱了!【#Myth6Years 中文精華】",
+      "channel_name": "雷奏口煮",
+      "published_at": null,
+      "duration_seconds": 159,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "9xLR5z1xHq4",
+      "title": "Ina Doing Her Best to Copy Calli's Hip Moves【Hololive】",
+      "channel_name": "Random Tako",
+      "published_at": null,
+      "duration_seconds": 31,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "LYkKTQCknXY",
+      "title": "바다를 건넌 신화 [홀로라이브 EN Myth]",
+      "channel_name": "하땃쥐 Hatachi",
+      "published_at": null,
+      "duration_seconds": 144,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "MFB32SeKXaI",
+      "title": "Ina is so smoll she looks like their kid",
+      "channel_name": "Vaan Ch.",
+      "published_at": null,
+      "duration_seconds": 81,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "P3Xd9Dhp_Tg",
+      "title": "Kiwawa Are Noticed That Ina Is So Small【Hololive EN】",
+      "channel_name": "Perrino Ch.",
+      "published_at": null,
+      "duration_seconds": 212,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "RcURa1qQAKA",
+      "title": "這是誰家的小朋友?【#Myth6Years 中文精華】#hololive中文",
+      "channel_name": "雷奏口煮",
+      "published_at": null,
+      "duration_seconds": 35,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "eypuCSC4Keo",
+      "title": "𝗖𝗮𝗹𝗹𝗶 𝗔𝗻𝗱 𝗞𝗶𝗮𝗿𝗮 𝗝𝘂𝘀𝘁 𝗥𝗲𝗮𝗹𝗶𝘇𝗲𝗱 𝗔𝗻𝗱 𝗖𝗼𝘂𝗹𝗱𝗻'𝘁 𝗕𝗲𝗹𝗶𝗲𝘃𝗲 𝗛𝗼𝘄 𝗧𝗶𝗻𝘆 𝗜𝗻𝗮 𝗟𝗼𝗼𝗸𝘀",
+      "channel_name": "Holy Mizu",
+      "published_at": null,
+      "duration_seconds": 139,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "gjrNKUmrhIs",
+      "title": "6 Years of HoloMyth… FOREVER ❤️🧡💜 |  『Hololive』",
+      "channel_name": "Clozt Hololive Clips Compilations",
+      "published_at": null,
+      "duration_seconds": 607,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "n0eVMaUDGVA",
+      "title": "Small(er) Ina without her shoes is very cute😭【#Myth6Years】",
+      "channel_name": "jibrilia",
+      "published_at": null,
+      "duration_seconds": 85,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "rzyUyASMipM",
+      "title": "𝗜𝗻𝗮, 𝗖𝗮𝗹𝗹𝗶 𝗔𝗻𝗱 𝗞𝗶𝗮𝗿𝗮 𝗔𝗿𝗲 𝗦𝗼 𝗪𝗵𝗶𝗺𝘀𝘆 𝗔𝗻𝗱 𝗙𝘂𝗻𝗻𝘆, 𝗜 𝗟𝗢𝗩𝗘 𝗧𝗛𝗘𝗠!",
+      "channel_name": "RisaKura Rsws Ch.",
+      "published_at": null,
+      "duration_seconds": 369,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "z2QH4oBLefs",
+      "title": "I can't get over how small Ina looks next to them!【#Myth6Years】",
+      "channel_name": "Sena Clips -【HoloEN Bloodraven & Friends】",
+      "published_at": null,
+      "duration_seconds": 123,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w1-b005",
+  "source_generated_at": "2026-12-13T17:05:00Z"
+}

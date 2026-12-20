@@ -1,0 +1,367 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "eTP8SvLD-90",
+  "channel_id": "UCL_qhgtOy0dy1Agp8vkySQg",
+  "channel_name": "Mori Calliope",
+  "group": "EN",
+  "member_status": "active",
+  "title": "【NEW ROOM + KARAOKE】welcome to my crib",
+  "published_at": "2023-06-24T15:45:56Z",
+  "duration_seconds": 12842,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Mori Calliope"
+  ],
+  "stream_summary_zh_tw": "Mori Calliope 的新房間公開兼歌回直播。前半段公開全新房間與角色設定圖並暢聊音樂製作與近況，後半段換上睡衣造型，以 Lo-Fi 伴奏風格演唱多首 hololive 成員歌曲與自己的經典原創曲。",
+  "track_count": 11,
+  "playable_track_count": 11,
+  "talk_chapter_count": 2,
+  "clip_count": 11,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_2bfd93d751",
+      "start_seconds": 4510,
+      "end_seconds": 4848,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Play Dice!",
+      "title_canonical": "Play Dice!",
+      "original_artist": "Hakos Baelz",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": "Lo-Fi Ver.",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_38fc7f725a",
+      "start_seconds": 4993,
+      "end_seconds": 5263,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "SPARKS",
+      "title_canonical": "SPARKS",
+      "original_artist": "Takanashi Kiara",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": "Lo-Fi Ver.",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_e6d13da20b",
+      "start_seconds": 5442,
+      "end_seconds": 5855,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "VIOLET",
+      "title_canonical": "VIOLET",
+      "original_artist": "Ninomae Ina'nis",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": "Lo-Fi Ver.",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_4b08e86322",
+      "start_seconds": 6170,
+      "end_seconds": 6621,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Suspect",
+      "title_canonical": "Suspect",
+      "original_artist": "hololive IDOL PROJECT (ロボ子さん・アキ・ローゼンタール・百鬼あやめ)",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": "Lo-Fi Ver.",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_1aa47a8f60",
+      "start_seconds": 6926,
+      "end_seconds": 7405,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Our Bright Parade",
+      "title_canonical": "Our Bright Parade",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": "Sunshine / Lo-Fi Ver.",
+      "clips": [
+        {
+          "clip_video_id": "jUPJOLPWFLQ",
+          "title": "My Whole Life is A LIE After Calli Reveal THIS... (Hololive)",
+          "channel_name": "Whatopia",
+          "published_at": null,
+          "duration_seconds": 65,
+          "source_start_seconds": 6926,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "kBlhKbxt87Q",
+          "title": "Chat Goes Wrong with Calli's 3rd Leg【HololiveEN】",
+          "channel_name": "smkTKJ",
+          "published_at": null,
+          "duration_seconds": 88,
+          "source_start_seconds": 6926,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_a591f15f8d",
+      "start_seconds": 8003,
+      "end_seconds": 8966,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "diorama",
+      "title_canonical": "diorama",
+      "original_artist": "IRyS",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": "Slow Oracle / Daybreak Ver.",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_2bfd93d751",
+      "start_seconds": 9031,
+      "end_seconds": 9205,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Play Dice!",
+      "title_canonical": "Play Dice!",
+      "original_artist": "Hakos Baelz",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": "2x Speed / Caffeine Ver.",
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_290cbea138",
+      "start_seconds": 9450,
+      "end_seconds": 9672,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Live Again",
+      "title_canonical": "Live Again",
+      "original_artist": "Mori Calliope",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": "Lo-Fi Ver.",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_14e7af9e93",
+      "start_seconds": 9744,
+      "end_seconds": 10044,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Red",
+      "title_canonical": "Red",
+      "original_artist": "Mori Calliope",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": "Lo-Fi Ver.",
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_a9dba8a7b1",
+      "start_seconds": 10183,
+      "end_seconds": 10509,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "bully (chiku taka)",
+      "title_canonical": "bully",
+      "original_artist": "Mori Calliope",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": "Lo-Fi Ver.",
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_8c78b27fcc",
+      "start_seconds": 10701,
+      "end_seconds": 10912,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Off With Their Heads",
+      "title_canonical": "Off With Their Heads",
+      "original_artist": "Mori Calliope",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": "Lo-Fi Ver.",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 4510,
+      "title_zh_tw": "新房間公開、角色設定圖展示與音樂製作雜談",
+      "summary_zh_tw": "公開全新房間背景與等待許久的角色設定圖，分享近期錄音、MV 拍攝、《JIGOKU 6》創作心境，以及用 AudioStock 進行即興寫詞的構想。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 10912,
+      "end_seconds": 12842,
+      "title_zh_tw": "SuperChat 感謝與寵物貓近況分享",
+      "summary_zh_tw": "演唱結束後唸讀 SuperChat，分享兩隻愛貓的可愛互動、《Final Fantasy XVI》與《Only Up!》遊玩計畫，以及對混音品質與未來音樂活動的想法。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "1PZX8NdhFDM",
+      "title": "After Almost 3 Years, Calli Realized She can get HOTTER Without This 【Mori Calliope / HololiveEN】",
+      "channel_name": "Sashimi Clips",
+      "published_at": null,
+      "duration_seconds": 37,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "APu4U_SkHBo",
+      "title": "She Reveal : The UnXplained Controversy That Only Mori Calliope's 2D Model has...",
+      "channel_name": "Clozt Hololive Clips Compilations",
+      "published_at": null,
+      "duration_seconds": 180,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "J624oQmpZz4",
+      "title": "HoloEN Moments That Could Fry Your Brain... - HoloCap #59",
+      "channel_name": "Alpha.K",
+      "published_at": null,
+      "duration_seconds": 2476,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "TKjZJSAbeuQ",
+      "title": "死神發現在攝影棚的模組有隱藏細節?要跟製作人好好談談了...【Mori Calliope】【Hololive 中文精華】",
+      "channel_name": "單推的DD烤肉Man",
+      "published_at": null,
+      "duration_seconds": 122,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "aiQgKYvPnOg",
+      "title": "Calli thinks that Kiara got Robbed and replaced by two flat boards",
+      "channel_name": "Clozt Hololive Clips Compilations",
+      "published_at": null,
+      "duration_seconds": 49,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "sYr_2ttBuC0",
+      "title": "雖然遲了兩年多,但總算我們還是有機會看到了!【Amelia Watson】【Mori Calliope】【Hololive 中文精華】",
+      "channel_name": "單推的DD烤肉Man",
+      "published_at": null,
+      "duration_seconds": 116,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "t2FBKJSJ-cU",
+      "title": "デビューから2年半公開されていなかった衣装の秘密を遂に公開するカリオペ【森カリオペ】【ホロライブEN切り抜き】",
+      "channel_name": "Translator Aki",
+      "published_at": null,
+      "duration_seconds": 84,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "vRLgv7Y4xq0",
+      "title": "Calli Questioning Bae's Play Dice Lyrics【HololiveEN】",
+      "channel_name": "smkTKJ",
+      "published_at": null,
+      "duration_seconds": 61,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "xwCv9xVY0wE",
+      "title": "Calli Accidentally Shows Her DETAILED Lower Body and Staff loses it",
+      "channel_name": "HoloSimper Ch.",
+      "published_at": null,
+      "duration_seconds": 73,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b019",
+  "source_generated_at": "2026-12-14T09:35:00Z"
+}

@@ -1,0 +1,182 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "R5TzHYvYMsU",
+  "channel_id": "UCdXAk5MpyLD8594lm_OvtGQ",
+  "channel_name": "Juufuutei Raden",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【ゲリラ】一緒に50万人迎える歌枠【儒烏風亭らでん #ReGLOSS 】",
+  "published_at": "2024-06-01T05:39:41Z",
+  "duration_seconds": 2880,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "儒烏風亭らでん"
+  ],
+  "stream_summary_zh_tw": "儒烏風亭螺鈿的歌回直播，演唱 9 首橫跨經典動畫歌曲、SMAP 暢銷金曲與 ReGLOSS 原創曲的歌單。",
+  "track_count": 9,
+  "playable_track_count": 0,
+  "talk_chapter_count": 1,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_aaa2cb58a6",
+      "start_seconds": 113,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "空色デイズ",
+      "title_canonical": "空色デイズ",
+      "original_artist": "中川翔子",
+      "singers": [
+        "儒烏風亭らでん"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_89655055d1",
+      "start_seconds": 370,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "創聖のアクエリオン",
+      "title_canonical": "創聖のアクエリオン",
+      "original_artist": "AKINO",
+      "singers": [
+        "儒烏風亭らでん"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_c34d85feb4",
+      "start_seconds": 673,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "瞬間ハートビート",
+      "title_canonical": "瞬間ハートビート",
+      "original_artist": "ReGLOSS",
+      "singers": [
+        "儒烏風亭らでん"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_65ae461a2d",
+      "start_seconds": 1050,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "すみれSeptember Love",
+      "title_canonical": "すみれ September Love",
+      "original_artist": "一風堂 / SHAZNA",
+      "singers": [
+        "儒烏風亭らでん"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_b959bdb916",
+      "start_seconds": 1271,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "青いイナズマ",
+      "title_canonical": "青いイナズマ",
+      "original_artist": "SMAP",
+      "singers": [
+        "儒烏風亭らでん"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_654e921edc",
+      "start_seconds": 1550,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "SHAKE",
+      "title_canonical": "SHAKE",
+      "original_artist": "SMAP",
+      "singers": [
+        "儒烏風亭らでん"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_f5cf0cdac8",
+      "start_seconds": 1823,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "$10",
+      "title_canonical": "$10",
+      "original_artist": "SMAP",
+      "singers": [
+        "儒烏風亭らでん"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_9ea0a64ced",
+      "start_seconds": 2114,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "This is love",
+      "title_canonical": "This is love",
+      "original_artist": "SMAP",
+      "singers": [
+        "儒烏風亭らでん"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_52ab38a98e",
+      "start_seconds": 2510,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "シンメトリー",
+      "title_canonical": "シンメトリー",
+      "original_artist": "ReGLOSS",
+      "singers": [
+        "儒烏風亭らでん"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 113,
+      "title_zh_tw": "開場問候",
+      "summary_zh_tw": "儒烏風亭螺鈿開場與觀眾互動。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w3-b017",
+  "source_generated_at": "2026-12-14T06:40:00Z"
+}

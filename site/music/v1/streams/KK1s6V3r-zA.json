@@ -1,0 +1,361 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "KK1s6V3r-zA",
+  "channel_id": "UCqm3BQLlJfvkTsX_hvm0UmA",
+  "channel_name": "Tsunomaki Watame",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】第１３６回！わためぇ Night Fever!! Singing Stream🎤🎶【角巻わため/ホロライブ４期生】",
+  "published_at": "2026-09-22T20:14:41Z",
+  "duration_seconds": 25103,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "角巻わため"
+  ],
+  "stream_summary_zh_tw": "角巻わため第 136 回「わためぇ Night Fever!!」歌回與雜談直播。開場公開全新原創單曲將作為動畫主題曲的情報後，演唱共 18 曲（含重複挑戰與安可曲），曲目橫跨搖滾、動畫歌曲、昭和名曲以及個人原創曲，後半段則進行長達四小時的近況回顧與 Superchat 讀信。",
+  "track_count": 18,
+  "playable_track_count": 18,
+  "talk_chapter_count": 2,
+  "clip_count": 2,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_e983de2cd8",
+      "start_seconds": 23,
+      "end_seconds": 143,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "灰色の証明",
+      "title_canonical": "灰色の証明",
+      "original_artist": "角巻わため",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": "開場試唱",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_b3b866fb1b",
+      "start_seconds": 950,
+      "end_seconds": 1209,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "狂乱 Hey Kids!!",
+      "title_canonical": "狂乱 Hey Kids!!",
+      "original_artist": "THE ORAL CIGARETTES",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_7f8211f16d",
+      "start_seconds": 1403,
+      "end_seconds": 1674,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "鯨",
+      "title_canonical": "鯨",
+      "original_artist": "Buzy",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_ba0359d16e",
+      "start_seconds": 1930,
+      "end_seconds": 2135,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ただ君に晴れ",
+      "title_canonical": "ただ君に晴れ",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_7e616def9b",
+      "start_seconds": 2277,
+      "end_seconds": 2548,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アゲハ蝶",
+      "title_canonical": "アゲハ蝶",
+      "original_artist": "ポルノグラフィティ",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_9d14188033",
+      "start_seconds": 2740,
+      "end_seconds": 2970,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "怪獣の花唄",
+      "title_canonical": "怪獣の花唄",
+      "original_artist": "Vaundy",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": "直播訊號曾短暫中斷",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_611b8e0241",
+      "start_seconds": 3253,
+      "end_seconds": 3454,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ゴーストルール",
+      "title_canonical": "ゴーストルール",
+      "original_artist": "DECO*27",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_6f50273864",
+      "start_seconds": 3756,
+      "end_seconds": 4078,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "粉雪",
+      "title_canonical": "粉雪",
+      "original_artist": "レミオロメン",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_516da7f90d",
+      "start_seconds": 4531,
+      "end_seconds": 4743,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "可愛くてごめん",
+      "title_canonical": "可愛くてごめん",
+      "original_artist": "HoneyWorks feat. かぴ",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_44f5880ae8",
+      "start_seconds": 5172,
+      "end_seconds": 5390,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ガッツだぜ!!",
+      "title_canonical": "ガッツだぜ!!",
+      "original_artist": "ウルフルズ",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_e73ce5e5f3",
+      "start_seconds": 5816,
+      "end_seconds": 6000,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "少年時代",
+      "title_canonical": "少年時代",
+      "original_artist": "井上陽水",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_4b60ea53fa",
+      "start_seconds": 6531,
+      "end_seconds": 6765,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "WataMeister",
+      "title_canonical": "WataMeister",
+      "original_artist": "角巻わため",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": "首次演唱（因歌詞唱錯而於下一首重唱）",
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_4b60ea53fa",
+      "start_seconds": 6801,
+      "end_seconds": 7042,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "WataMeister",
+      "title_canonical": "WataMeister",
+      "original_artist": "角巻わため",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": "重唱挑戰版",
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_ef21f47edc",
+      "start_seconds": 7371,
+      "end_seconds": 7575,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "WataAme Pop",
+      "title_canonical": "WataAme Pop",
+      "original_artist": "角巻わため",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": "首次演唱",
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_ef21f47edc",
+      "start_seconds": 7616,
+      "end_seconds": 7812,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "WataAme Pop",
+      "title_canonical": "WataAme Pop",
+      "original_artist": "角巻わため",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": "第二次演唱",
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_b586542568",
+      "start_seconds": 9402,
+      "end_seconds": 9594,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "俺ら東京さ行ぐだ",
+      "title_canonical": "俺ら東京さ行ぐだ",
+      "original_artist": "吉幾三",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": "安可曲 1",
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_9d14188033",
+      "start_seconds": 9717,
+      "end_seconds": 9935,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "怪獣の花唄",
+      "title_canonical": "怪獣の花唄",
+      "original_artist": "Vaundy",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": "安可曲 2（復仇重唱版）",
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_0967a4b163",
+      "start_seconds": 10270,
+      "end_seconds": 10465,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "What an amazing swing",
+      "title_canonical": "What an amazing swing",
+      "original_artist": "角巻わため",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": "安可曲 3",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 154,
+      "end_seconds": 950,
+      "title_zh_tw": "開場問候與新單曲動畫主題曲告知",
+      "summary_zh_tw": "角巻わため問候觀眾並宣布全新單曲將作為動畫主題曲的情報。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 10474,
+      "end_seconds": 25103,
+      "title_zh_tw": "單曲情報回顧與 Superchat 感謝雜談",
+      "summary_zh_tw": "安可結束後再次介紹新單曲與周邊資訊，並進行長段近況分享與 Superchat 讀信感謝。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "7EDNQWQzJ_c",
+      "title": "忙到力竭時就找阿羊充電? 想變成綿芽一樣的小雞【角卷綿芽/音乃瀬奏】【hololive中文】【Vtuber精華】",
+      "channel_name": "角卷Hippo",
+      "published_at": null,
+      "duration_seconds": 170,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "dyONmdx6zYc",
+      "title": "部分倍化之術 綿芽的臉!!【角巻わため】【角卷綿芽】【hololive中文】【Vtuber精華】",
+      "channel_name": "角卷Hippo",
+      "published_at": null,
+      "duration_seconds": 166,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w1-b005",
+  "source_generated_at": "2026-12-13T17:04:30Z"
+}

@@ -1,0 +1,254 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "SqmvW1KGkIQ",
+  "channel_id": "UCK9V2B22uJYu3N7eR_BT9QA",
+  "channel_name": "Omaru Polka",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】ASAKARAOKE no KEI [ 朝からカラオケの刑 ]～feat.本当にすまないとおもっている～【尾丸ポルカ/ホロライブ】",
+  "published_at": "2022-06-02T22:18:18Z",
+  "duration_seconds": 4245,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Omaru Polka"
+  ],
+  "stream_summary_zh_tw": "尾丸波爾卡的早晨「ASAKARAOKE」歌回，連續演唱 13 首充滿熱血與懷舊感的經典動畫主題曲、林原惠與中川翔子名曲，以及〈踊〉、〈感電〉等熱門作品。",
+  "track_count": 13,
+  "playable_track_count": 13,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_aaa2cb58a6",
+      "start_seconds": 240,
+      "end_seconds": 455,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "中川翔子 - 空色デイズ",
+      "title_canonical": "空色デイズ",
+      "original_artist": "中川翔子",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_d80e49ba74",
+      "start_seconds": 565,
+      "end_seconds": 768,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "中川翔子 - 続く世界",
+      "title_canonical": "続く世界",
+      "original_artist": "中川翔子",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_89655055d1",
+      "start_seconds": 830,
+      "end_seconds": 1085,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "AKINO - 創聖のアクエリオン",
+      "title_canonical": "創聖のアクエリオン",
+      "original_artist": "AKINO",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_6784056f30",
+      "start_seconds": 1260,
+      "end_seconds": 1520,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "AKINO with bless4 - 君の神話〜アクエリオン第二章",
+      "title_canonical": "君の神話〜アクエリオン第二章",
+      "original_artist": "AKINO with bless4",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_cfafc2ad9d",
+      "start_seconds": 1602,
+      "end_seconds": 1880,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "高橋洋子 - 魂のルフラン",
+      "title_canonical": "魂のルフラン",
+      "original_artist": "高橋洋子",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_be9132c6fa",
+      "start_seconds": 1932,
+      "end_seconds": 2165,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "高橋洋子 - 残酷な天使のテーゼ",
+      "title_canonical": "残酷な天使のテーゼ",
+      "original_artist": "高橋洋子",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_f6923c6f1a",
+      "start_seconds": 2265,
+      "end_seconds": 2460,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "林原めぐみ - Over Soul",
+      "title_canonical": "Over Soul",
+      "original_artist": "林原めぐみ",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_0c8b8c720c",
+      "start_seconds": 2508,
+      "end_seconds": 2698,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "林原めぐみ - Northern lights",
+      "title_canonical": "Northern lights",
+      "original_artist": "林原めぐみ",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_ecedb421ac",
+      "start_seconds": 2737,
+      "end_seconds": 2925,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "林原めぐみ - Brave Heart",
+      "title_canonical": "Brave Heart",
+      "original_artist": "林原めぐみ",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_36ea8ee9da",
+      "start_seconds": 2959,
+      "end_seconds": 3150,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "林原めぐみ - おもかげ",
+      "title_canonical": "おもかげ",
+      "original_artist": "林原めぐみ",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_79e7f1c82f",
+      "start_seconds": 3266,
+      "end_seconds": 3465,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Ado - 踊",
+      "title_canonical": "踊",
+      "original_artist": "Ado",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_3355df1049",
+      "start_seconds": 3641,
+      "end_seconds": 3878,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "米津玄師 - 感電",
+      "title_canonical": "感電",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_b9cbc361f7",
+      "start_seconds": 3934,
+      "end_seconds": 4160,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "KinKi Kids - Hey! みんな元気かい？",
+      "title_canonical": "Hey! みんな元気かい？",
+      "original_artist": "KinKi Kids",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 239,
+      "title_zh_tw": "早晨開場與聲音暖機",
+      "summary_zh_tw": "向早起的觀眾打招呼，準備展開晨間連唱歌回。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 4161,
+      "end_seconds": 4245,
+      "title_zh_tw": "晨間歌回結尾道別",
+      "summary_zh_tw": "唱完最後一首歌後與觀眾道謝並結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b046",
+  "source_generated_at": "2026-12-14T09:26:00Z"
+}

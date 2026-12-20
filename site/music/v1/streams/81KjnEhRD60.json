@@ -1,0 +1,134 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "81KjnEhRD60",
+  "channel_id": "UCCzUftO8KOVkV4wQG1vkUvg",
+  "channel_name": "Houshou Marine",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【#ホロナツ歌枠リレー】夏だ！水着で真昼間から歌うマリン船長🌞🎶【ホロライブ/宝鐘マリン】",
+  "published_at": "2025-07-26T03:22:35Z",
+  "duration_seconds": 1224,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Houshou Marine"
+  ],
+  "stream_summary_zh_tw": "本場為寶鐘瑪琳參與夏日歌回接力的單人歌回，身穿泳裝於午間連續演唱 5 首高能量歌曲，包含桃鈴音音原創曲與多首個人代表作，並以短版〈Ahoy!! 我ら宝鐘海賊団☆〉壓軸。曲畢後宣傳 7 月 30 日生誕 3D 紀念演唱會與新衣裝情報，最後將接力棒交給下一棒水宮樞。",
+  "track_count": 5,
+  "playable_track_count": 5,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_11b47541b2",
+      "start_seconds": 64,
+      "end_seconds": 300,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ねねちのギラギラファンミーティング",
+      "title_canonical": "ねねちのギラギラファンミーティング",
+      "original_artist": "桃鈴ねね",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_3fa3da377c",
+      "start_seconds": 314,
+      "end_seconds": 503,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "III",
+      "title_canonical": "III",
+      "original_artist": "宝鐘マリン & こぼ・かなえる",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_b484d62b7f",
+      "start_seconds": 507,
+      "end_seconds": 730,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "美少女♡パイレーツ",
+      "title_canonical": "美少女無罪♡パイレーツ",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_30fcce08ce",
+      "start_seconds": 738,
+      "end_seconds": 989,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "マリ箱",
+      "title_canonical": "I’m Your Treasure Box ＊あなたは マリンせんちょうを たからばこからみつけた。",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_e290d796dd",
+      "start_seconds": 999,
+      "end_seconds": 1103,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Ahoy!!我ら宝鐘海賊団☆",
+      "title_canonical": "Ahoy!! 我ら宝鐘海賊団☆",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": "短版",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 63,
+      "title_zh_tw": "開場問候與接力花絮",
+      "summary_zh_tw": "以趣味拍賣橋段與對前一棒白銀諾艾爾的吐槽開場，確認收音狀況後正式進入首曲演唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 301,
+      "end_seconds": 313,
+      "title_zh_tw": "曲間談話與預告下一首",
+      "summary_zh_tw": "提及原唱桃鈴音音稍後也會在接力壓軸登場，隨後切換進入下一首合唱原創曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1104,
+      "end_seconds": 1224,
+      "title_zh_tw": "生誕 3D 演唱會告知與交棒結語",
+      "summary_zh_tw": "預告 7 月 30 日生誕 3D 演唱會的豪華嘉賓陣容與 3D 和服新衣裝，並提及稍後的 VRChat 活動；笑稱時間抓得太充裕後向觀眾道別，交棒給下一棒水宮樞。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w2-b014",
+  "source_generated_at": "2026-12-14T00:33:00Z"
+}

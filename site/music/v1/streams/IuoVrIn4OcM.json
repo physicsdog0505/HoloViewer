@@ -1,0 +1,269 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "IuoVrIn4OcM",
+  "channel_id": "UCWQtYtq9EOB4-I5P-3fh8lA",
+  "channel_name": "Otonose Kanade",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【 #ReGLOSS歌枠リレー 】七夕記念、リクエスト曲を歌います！リレー最後まで盛り上がって行こ～！🎵【音乃瀬奏】#hololiveDEV_IS #ReGLOSS",
+  "published_at": "2024-07-07T12:46:23Z",
+  "duration_seconds": 2570,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "音乃瀬奏"
+  ],
+  "stream_summary_zh_tw": "音乃瀬奏作為 ReGLOSS 七夕歌枠リレー壓軸的個人歌回，依觀眾點歌演唱 7 首以星空與七夕為主題的歌曲，涵蓋 J-POP、Vocaloid、世界計畫與動畫曲。",
+  "track_count": 7,
+  "playable_track_count": 7,
+  "talk_chapter_count": 2,
+  "clip_count": 8,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_711688ee7e",
+      "start_seconds": 238,
+      "end_seconds": 508,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "プラネタリウム",
+      "title_canonical": "プラネタリウム",
+      "original_artist": "大塚愛",
+      "singers": [
+        "音乃瀬奏"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "iVRFe-h1gDM",
+          "title": "【歌詞付き】プラネタリウム(Planetarium)・大塚愛(otsukaai)【音乃瀬奏/歌枠(2024/7/7)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 305,
+          "source_start_seconds": 238,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_1605a413e1",
+      "start_seconds": 603,
+      "end_seconds": 830,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ベテルギウス",
+      "title_canonical": "ベテルギウス",
+      "original_artist": "優里",
+      "singers": [
+        "音乃瀬奏"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "PJHpZ8CE5KQ",
+          "title": "ベテルギウス - 優里【音乃瀬奏】【歌回中文翻譯】",
+          "channel_name": "Fir3k0",
+          "published_at": null,
+          "duration_seconds": 237,
+          "source_start_seconds": 603,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "oq5bckQk6SY",
+          "title": "【Romaji lyrics】ベテルギウス(Betelgeuse)・優里(yuuri)【OtonoseKanade/stream(2024/7/7)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 232,
+          "source_start_seconds": 603,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_ecf4eb0eab",
+      "start_seconds": 901,
+      "end_seconds": 1205,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ホシアイ",
+      "title_canonical": "ホシアイ",
+      "original_artist": "レフティーモンスターP feat. GUMI",
+      "singers": [
+        "音乃瀬奏"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "XdtS_uCZXn0",
+          "title": "【歌詞付き】ホシアイ(Hoshiai)・レフティーモンスターP(LeftyMonsterP)【音乃瀬奏/歌枠(2024/7/7)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 308,
+          "source_start_seconds": 901,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_bcd481d6c0",
+      "start_seconds": 1257,
+      "end_seconds": 1480,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Stellar Stellar",
+      "title_canonical": "Stellar Stellar",
+      "original_artist": "星街すいせい",
+      "singers": [
+        "音乃瀬奏"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "fnRAvc2raGI",
+          "title": "【歌詞付き】ソワレ(soiree)・星街すいせい(HoshimachiSuisei)【音乃瀬奏/歌枠(2024/7/7)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 229,
+          "source_start_seconds": 1257,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_bf8a36a912",
+      "start_seconds": 1557,
+      "end_seconds": 1775,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "天体観測",
+      "title_canonical": "天体観測",
+      "original_artist": "BUMP OF CHICKEN",
+      "singers": [
+        "音乃瀬奏"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "ULuAvqYk7zo",
+          "title": "【歌詞付き】天体観測(Tentaikansoku)・BUMP OF CHICKEN【音乃瀬奏/歌枠(2024/7/7)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 256,
+          "source_start_seconds": 1557,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_d50f158689",
+      "start_seconds": 1826,
+      "end_seconds": 2095,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ステラ",
+      "title_canonical": "ステラ",
+      "original_artist": "じん feat. Leo/need",
+      "singers": [
+        "音乃瀬奏"
+      ],
+      "version_note": "ゲームサイズ",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_9400c5666c",
+      "start_seconds": 2170,
+      "end_seconds": 2320,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "オリオンをなぞる",
+      "title_canonical": "オリオンをなぞる",
+      "original_artist": "UNISON SQUARE GARDEN",
+      "singers": [
+        "音乃瀬奏"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "9xqpl2Nuw6g",
+          "title": "【歌詞付き】オリオンをなぞる(Orion wo Nazoru)・UNISON SQUARE GARDEN【音乃瀬奏/歌枠(2024/7/7)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 263,
+          "source_start_seconds": 2170,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 73,
+      "end_seconds": 238,
+      "title_zh_tw": "開場問候與病後近況說明",
+      "summary_zh_tw": "音乃瀬奏開場介紹七夕歌回背景與點歌企劃，並提及身體康復近況。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 2321,
+      "end_seconds": 2570,
+      "title_zh_tw": "七夕許願與收尾告知",
+      "summary_zh_tw": "演唱結束後分享七夕願望、呼籲訂閱並宣傳 Anime Expo 活動與廣播節目。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "sLOsFuemm8U",
+      "title": "【1時間耐久 / 作業用BGM】音乃瀬奏の歌枠メドレー Vol.3【ホロライブ】",
+      "channel_name": "WiTo",
+      "published_at": null,
+      "duration_seconds": 3833,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w3-b014",
+  "source_generated_at": "2026-12-14T05:30:00Z"
+}

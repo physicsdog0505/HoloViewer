@@ -1,0 +1,265 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "CG8AQgKVe-0",
+  "channel_id": "UCDqI2jOz0weumE8s7paEk6g",
+  "channel_name": "Robocosan",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【 歌枠】NO27.土曜の夜はまだまだ起きていたい、えも＝くうたお🎤ろぼめろでぃ～ RBmelody 🎶 【ホロライブ/ ロボ子さん #ろぼめろでぃ】",
+  "published_at": "2026-06-20T16:05:35Z",
+  "duration_seconds": 5502,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Robocosan"
+  ],
+  "stream_summary_zh_tw": "本場為ロボ子さん於週六深夜舉辦的第 27 回「ろぼめろでぃ～ RBmelody」突擊歌回，共演唱九首帶有 Emo 與抒情氛圍的曲目。開場聊完稍早的賽車聯動與選曲方向後，以荒井由実的『ルージュの伝言』揭開序幕，接著接連獻唱 RADWIMPS 的『suzume』與『カナタハルカ』、幾田りら的『Answer』、Aimer 的『カタオモイ』與『星屑ビーナス』、尾崎豊的『I LOVE YOU』以及 wacci 的『結』。中後半段穿插將近二十五分鐘的豐富生活雜談，涵蓋醃蕪菁與股票同音烏龍、烤箱蔬菜料理、河豚料理執照冷知識、生日紀念手燈玩偶展示，以及磨牙、拔牙麻醉與深夜公園玩滑索摔跤等趣事，最後應觀眾點歌以米津玄師的『IRIS OUT』收尾，並預告 6 月 24 日紀念歌回及唸名感謝禮物贊助後晚安下播。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 8,
+  "clip_count": 2,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_2f137ab807",
+      "start_seconds": 505,
+      "end_seconds": 666,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ルージュの伝言",
+      "title_canonical": "ルージュの伝言",
+      "original_artist": "荒井由実",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_3eef533e97",
+      "start_seconds": 828,
+      "end_seconds": 1042,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "suzume",
+      "title_canonical": "すずめ feat.十明",
+      "original_artist": "RADWIMPS feat. 十明",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_0c1c7490e8",
+      "start_seconds": 1045,
+      "end_seconds": 1176,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "カナタハルカ",
+      "title_canonical": "カナタハルカ",
+      "original_artist": "RADWIMPS",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": "僅演唱 One Chorus（一段副歌版本）",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_b704e5331f",
+      "start_seconds": 1288,
+      "end_seconds": 1536,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Answer",
+      "title_canonical": "Answer",
+      "original_artist": "幾田りら",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_8a5e43cc63",
+      "start_seconds": 1625,
+      "end_seconds": 1831,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "カタオモイ",
+      "title_canonical": "カタオモイ",
+      "original_artist": "Aimer",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_a73f6473b9",
+      "start_seconds": 1861,
+      "end_seconds": 2096,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "星屑ビーナス",
+      "title_canonical": "星屑ビーナス",
+      "original_artist": "Aimer",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_80e7558aac",
+      "start_seconds": 2180,
+      "end_seconds": 2417,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "I LOVE YOU",
+      "title_canonical": "I LOVE YOU",
+      "original_artist": "尾崎豊",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_d72973e061",
+      "start_seconds": 2469,
+      "end_seconds": 2565,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "結",
+      "title_canonical": "結",
+      "original_artist": "wacci",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_6d80fe9722",
+      "start_seconds": 4076,
+      "end_seconds": 4221,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "IRIS OUT",
+      "title_canonical": "IRIS OUT",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 187,
+      "end_seconds": 504,
+      "title_zh_tw": "開場問候、賽車合作感想與「Emo」選曲討論",
+      "summary_zh_tw": "ロボ子さん以深夜輕裝造型登場，回顧稍早大玩特玩的賽車合作並慶幸電腦沒當機，洗完澡與運動後精神正好決定開唱「ろぼめろでぃ」。和觀眾討論「Emo 感」選曲時決定從吉卜力動畫曲『ルージュの伝言』開場，並邊試音邊微調音量。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 667,
+      "end_seconds": 827,
+      "title_zh_tw": "『ルージュの伝言』感想與輸入法切換卡關插曲",
+      "summary_zh_tw": "唱完第一首並徵求訂閱按讚後，準備搜尋下一首『すずめ』時輸入法不小心卡在羅馬拼音模式，按遍快捷鍵都切不回來甚至誤開工作管理員，最後直接改用羅馬字搜尋『suzume』。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1177,
+      "end_seconds": 1287,
+      "title_zh_tw": "RADWIMPS 連唱感想、貓毛困擾與『Answer』前導",
+      "summary_zh_tw": "唱完一段副歌版的『カナタハルカ』與『すずめ』後，笑談剛剛蹭愛貓導致臉上一直黏到貓毛，接著決定挑戰還想再練熟的幾田りら『Answer』並調整伴奏大小。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1537,
+      "end_seconds": 1624,
+      "title_zh_tw": "『Answer』感想與 Aimer 曲目預告",
+      "summary_zh_tw": "坦言『Answer』還沒完全記熟且不斷有貓毛飄來干擾，發現今天嗓音偏低沉有磁性，決定順勢點唱適合低音的 Aimer『カタオモイ』。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2097,
+      "end_seconds": 2179,
+      "title_zh_tw": "『星屑ビーナス』感想與尾崎豊『I LOVE YOU』點歌",
+      "summary_zh_tw": "順利飆上『星屑ビーナス』高音並感謝禮物贊助後，翻找曲庫想挑戰經典老歌，笑稱只記得副歌旋律還是決定試唱尾崎豊的『I LOVE YOU』。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2418,
+      "end_seconds": 2468,
+      "title_zh_tw": "『I LOVE YOU』檢討與下首情歌切換",
+      "summary_zh_tw": "苦笑自己努力唱出滄桑感但旋律好像哪裡不太對勁，決定轉換心情改唱較近期的情歌 wacci『結』。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 2566,
+      "end_seconds": 4075,
+      "title_zh_tw": "長篇雜談：醃蕪菁烏龍、烤箱料理、河豚執照、生日周邊與生活趣事",
+      "summary_zh_tw": "唱完『結』後由梅雨季與短髮聊到第一次買蕪菁醃漬卻因同音「株」被誤會成在聊股票；接著大談橄欖油鹽烤蔬菜烤箱料理、想跟奶奶學殺魚與看遍河豚處理影片的冷知識，並分享官方活動意外中獎與現場展示生日手燈玩偶與徽章巧思、買不到 KALDI 魚乾脆片、破戒吃炸雞君及右畫面演算法狂推瘦手臂運動的趣事，最後應點歌挑戰『IRIS OUT』。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 4222,
+      "end_seconds": 5495,
+      "title_zh_tw": "『IRIS OUT』感想、睡眠與看牙趣談、公園摔跤糗事、聯動預告及晚安道別",
+      "summary_zh_tw": "唱完『IRIS OUT』喊餓後聊起 Pokémon Sleep 錄不到夢話、壓力磨牙與朋友拔牙麻醉無效忍痛一小時的慘痛經驗，以及自己穿「たべっ子どうぶつ」睡衣在深夜公園玩滑索摔進泥土裡的糗事。最後預告與水宮枢（スー）的恐怖遊戲聯動延期、6 月 24 日紀念日改辦歌回並徵求合唱曲單，逐一唸名感謝禮物贊助後向大家道晚安。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "9c9Ulh0l63E",
+      "title": "半夜不睡覺跟朋友跑去便利商店,結果回來滿身泥沙。蘿蔔子：我就像泰山那樣...喔~咿喔咿喔~。【蘿蔔子/ロボ子/ROBOCO】【HOLOLIVE中文】",
+      "channel_name": "【時坂】高性能ロボ子烤肉店【復健模式】",
+      "published_at": null,
+      "duration_seconds": 70,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Lhwj_f4TojU",
+      "title": "ロボ子さんのあくび可愛い!2回!!【2026/06/20 #shorts  #ホロライブ #ロボ子さん】",
+      "channel_name": "ホロライブの森【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 7,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w1-b010",
+  "source_generated_at": "2026-12-13T17:43:32Z"
+}

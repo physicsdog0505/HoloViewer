@@ -1,0 +1,188 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "X5ACXSSmntg",
+  "channel_id": "UCp6993wxpyDPHUpavwDFqgg",
+  "channel_name": "Tokino Sora",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【Song/歌枠】歌ってみた動画の前に歌ってみよう！【#ときのそら生放送/ときのそら 】",
+  "published_at": "2023-06-22T12:04:23Z",
+  "duration_seconds": 3746,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Tokino Sora"
+  ],
+  "stream_summary_zh_tw": "ときのそら在翻唱 MV〈拝啓ドッペルゲンガー〉首播前舉辦的一小時歌回。前半段挑戰〈可愛くてごめん〉、〈タイミング〉、〈オトナブルー〉、〈アイドル〉等近年流行與 TikTok 熱門曲，後半段則演唱〈恋しさと せつなさと 心強さと〉、〈月光花〉等經典名曲。",
+  "track_count": 8,
+  "playable_track_count": 8,
+  "talk_chapter_count": 2,
+  "clip_count": 1,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_516da7f90d",
+      "start_seconds": 315,
+      "end_seconds": 520,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "可愛くてごめん",
+      "title_canonical": "可愛くてごめん",
+      "original_artist": "HoneyWorks feat. かぴ",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_3a970dd9ba",
+      "start_seconds": 691,
+      "end_seconds": 915,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "タイミング〜Timing〜",
+      "title_canonical": "タイミング〜Timing〜",
+      "original_artist": "BLACK BISCUITS",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_01fa37e5d4",
+      "start_seconds": 1115,
+      "end_seconds": 1355,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "only my railgun",
+      "title_canonical": "only my railgun",
+      "original_artist": "fripSide",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "Snb-fMB2x-4",
+          "title": "only my railgun - fripSide【ときのそら/時乃空/Tokino Sora】【歌回中文翻譯】",
+          "channel_name": "Fir3k0",
+          "published_at": null,
+          "duration_seconds": 254,
+          "source_start_seconds": 1115,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_33255cfb0a",
+      "start_seconds": 1652,
+      "end_seconds": 1823,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "オトナブルー",
+      "title_canonical": "オトナブルー",
+      "original_artist": "新しい学校のリーダーズ",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_561cfeab3f",
+      "start_seconds": 1962,
+      "end_seconds": 2175,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "アイドル",
+      "title_canonical": "アイドル",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_77850f5abf",
+      "start_seconds": 2362,
+      "end_seconds": 2603,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "恋しさと せつなさと 心強さと",
+      "title_canonical": "恋しさと せつなさと 心強さと",
+      "original_artist": "篠原涼子 with t.komuro",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_20916d149e",
+      "start_seconds": 2825,
+      "end_seconds": 3083,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "月光花",
+      "title_canonical": "月光花",
+      "original_artist": "Janne Da Arc",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_48ef2411da",
+      "start_seconds": 3241,
+      "end_seconds": 3547,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "サクラビト",
+      "title_canonical": "サクラビト",
+      "original_artist": "Every Little Thing",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 315,
+      "title_zh_tw": "開場問候與音量調整",
+      "summary_zh_tw": "開場向觀眾打招呼，預告將挑戰多首平時較少唱的流行歌曲並進行音量確認。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3547,
+      "end_seconds": 3745,
+      "title_zh_tw": "翻唱新曲首播預告與道別",
+      "summary_zh_tw": "預告直播結束後頻道將立刻首播〈拝啓ドッペルゲンガー〉翻唱 MV，感謝大家收聽並引導觀眾前往首播待機。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b019",
+  "source_generated_at": "2026-12-14T09:35:00Z"
+}

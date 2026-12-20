@@ -1,0 +1,371 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "VUtZTWnGiKY",
+  "channel_id": "UCWQtYtq9EOB4-I5P-3fh8lA",
+  "channel_name": "Otonose Kanade",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【 縦型歌枠 】お歌を歌っていくんだ？！【音乃瀬奏】#hololiveDEV_IS #ReGLOSS",
+  "published_at": "2025-11-22T16:43:06Z",
+  "duration_seconds": 7382,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Otonose Kanade"
+  ],
+  "stream_summary_zh_tw": "音乃瀨奏於深夜舉辦直式突襲歌回，全場共演唱 16 首曲目，涵蓋多首 ReGLOSS 專輯收錄曲、VOCALOID 經典名曲以及後半段連續五首ヨルシカ（Yorushika）歌曲串燒。中場並熱情分享聆聽大森元貴翻唱〈狭心症〉的心得，氣氛輕鬆自在。",
+  "track_count": 16,
+  "playable_track_count": 16,
+  "talk_chapter_count": 4,
+  "clip_count": 4,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_a0beaf0513",
+      "start_seconds": 1078,
+      "end_seconds": 1265,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "XOVERLINE",
+      "title_canonical": "XOVERLINE",
+      "original_artist": "ReGLOSS",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_46645a5161",
+      "start_seconds": 1496,
+      "end_seconds": 1708,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "恋愛裁判",
+      "title_canonical": "恋愛裁判",
+      "original_artist": "40mP",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_59ad0aa33f",
+      "start_seconds": 1777,
+      "end_seconds": 1949,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ルーマー",
+      "title_canonical": "ルーマー",
+      "original_artist": "ポリスピカデリー",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_a38517eb1d",
+      "start_seconds": 2026,
+      "end_seconds": 2272,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夢と葉桜",
+      "title_canonical": "夢と葉桜",
+      "original_artist": "青木月光",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_8019244183",
+      "start_seconds": 2430,
+      "end_seconds": 2709,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Universe",
+      "title_canonical": "Universe",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_6eb89a7fc8",
+      "start_seconds": 2789,
+      "end_seconds": 3006,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "メリュー",
+      "title_canonical": "メリュー",
+      "original_artist": "n-buna",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_2b9858b2a9",
+      "start_seconds": 3104,
+      "end_seconds": 3349,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Mela!",
+      "title_canonical": "Mela!",
+      "original_artist": "緑黄色社会",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_12d7f12fac",
+      "start_seconds": 3460,
+      "end_seconds": 3684,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "メフィスト",
+      "title_canonical": "メフィスト",
+      "original_artist": "女王蜂",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_8296e94cbb",
+      "start_seconds": 4477,
+      "end_seconds": 4657,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "フライデー・ナイト",
+      "title_canonical": "フライデー・ナイト",
+      "original_artist": "なとり",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_56aa5a31f1",
+      "start_seconds": 4706,
+      "end_seconds": 4931,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "フィーリングラデーション",
+      "title_canonical": "フィーリングラデーション",
+      "original_artist": "ReGLOSS",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_d36f3592a0",
+      "start_seconds": 5098,
+      "end_seconds": 5333,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ノーチラス",
+      "title_canonical": "ノーチラス",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_a9fdde0519",
+      "start_seconds": 5435,
+      "end_seconds": 5652,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "春ひさぎ",
+      "title_canonical": "春ひさぎ",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_11e3683b69",
+      "start_seconds": 5849,
+      "end_seconds": 6069,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "忘れてください",
+      "title_canonical": "忘れてください",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_26d9cfb899",
+      "start_seconds": 6211,
+      "end_seconds": 6475,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "風を食む",
+      "title_canonical": "風を食む",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_61b2be0734",
+      "start_seconds": 6514,
+      "end_seconds": 6793,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "晴る",
+      "title_canonical": "晴る",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_254dd78a25",
+      "start_seconds": 6994,
+      "end_seconds": 7193,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Bangarang",
+      "title_canonical": "Bangarang",
+      "original_artist": "ReGLOSS",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 1077,
+      "title_zh_tw": "開場雜談：打翻湯水與生活近況",
+      "summary_zh_tw": "音乃瀨奏於深夜以直式畫面開台，笑談開播前不小心將放了幾天的湯打翻在拼接地毯上、開台後又打翻水的插曲，並聊到自己忙於外務、想請家政人員以及「像原始人般自然生活」的趣事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3685,
+      "end_seconds": 4476,
+      "title_zh_tw": "中場音樂漫談：盛讚大森元貴翻唱〈狭心症〉",
+      "summary_zh_tw": "唱完〈メフィスト〉後展開長段音樂雜談，分享近期聆聽 RADWIMPS 致敬專輯時對大森元貴翻唱〈狭心症〉的震撼與感動，細數其咬字清晰度與充滿戲劇張力的表現。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 6794,
+      "end_seconds": 6993,
+      "title_zh_tw": "挑選壓軸曲目與演唱會宣傳",
+      "summary_zh_tw": "直播接近兩小時，向觀眾確認隔日《女神異聞錄》實況與清理地毯的計畫後，從聊天室投票選出壓軸曲〈Bangarang〉，並宣傳 ReGLOSS 1st Live 與現場轉播資訊。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 7194,
+      "end_seconds": 7382,
+      "title_zh_tw": "結尾宣傳與明日實況預告",
+      "summary_zh_tw": "唱完〈Bangarang〉後直呼音域極高，接著宣傳 ReGLOSS 專輯、演唱會、個人 LINE 貼圖與近期翻唱作品，並預告隔日中午 12 點將進行《女神異聞錄》直播及在 X 分享實況表情圖。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "BfYMnaeWZl8",
+      "title": "生活力がなさ過ぎてとあることを検討する奏ちゃん【ホロライブ切り抜き/音乃瀬奏/ReGLOSS/DEV_IS】",
+      "channel_name": "DEV_ISちょきちょき",
+      "published_at": null,
+      "duration_seconds": 483,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "G6gbMIF9YjA",
+      "title": "奏打翻了放好幾天的湯搞得房間變超臭結果講到一半又打翻了水ww【音乃瀨奏】【ホロライブ切り抜き】【HOLOLIVE中文】",
+      "channel_name": "Teru ch. 大島輝【翻訳切り抜き】",
+      "published_at": null,
+      "duration_seconds": 215,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "N3clHQHSSng",
+      "title": "[hololive] Kanade, Spilled Soup, And Human Evolution [ Otonose Kanade ]",
+      "channel_name": "Jinyas Zero",
+      "published_at": null,
+      "duration_seconds": 503,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "cO3yKkO0VTo",
+      "title": "行程太滿把生活過得一團糟 把自己活成「泰山」的奏w【音乃瀬奏】",
+      "channel_name": "鮫天",
+      "published_at": null,
+      "duration_seconds": 462,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w2-b004",
+  "source_generated_at": "2026-12-13T20:46:00Z"
+}

@@ -1,0 +1,266 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "_GGUdcDnjTk",
+  "channel_id": "UCS9uQI-jC3DE0L4IpXyvr6w",
+  "channel_name": "Kiryu Coco",
+  "group": "JP",
+  "member_status": "graduated",
+  "title": "楽しくみんなで歌いましょう！！！Let's sing together MFs",
+  "published_at": "2020-06-08T17:08:48Z",
+  "duration_seconds": 13544,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Kiryu Coco"
+  ],
+  "stream_summary_zh_tw": "桐生可可的深夜英語與日語卡拉OK歌回，共演唱11首歌曲，包含宇多田光、中島美雪、JUDY AND MARY、王菲、Frank Sinatra、Tove Lo、Taylor Swift、Evanescence、Lady Gaga 與 Whiteberry 等曲目，後半段則進行長時間的聊天與讀棉花糖／Superchat 環節。",
+  "track_count": 11,
+  "playable_track_count": 11,
+  "talk_chapter_count": 4,
+  "clip_count": 2,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_d65144b183",
+      "start_seconds": 603,
+      "end_seconds": 764,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "光",
+      "title_canonical": "光",
+      "original_artist": "宇多田ヒカル",
+      "singers": [
+        "Kiryu Coco"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_be35b72e44",
+      "start_seconds": 866,
+      "end_seconds": 1088,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Beautiful World",
+      "title_canonical": "Beautiful World",
+      "original_artist": "宇多田ヒカル",
+      "singers": [
+        "Kiryu Coco"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_86dad2bc1f",
+      "start_seconds": 1267,
+      "end_seconds": 1493,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Fly Me to the Moon",
+      "title_canonical": "Fly Me to the Moon",
+      "original_artist": "Frank Sinatra",
+      "singers": [
+        "Kiryu Coco"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_316a1582c6",
+      "start_seconds": 1833,
+      "end_seconds": 2124,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Eyes On Me",
+      "title_canonical": "Eyes On Me",
+      "original_artist": "Faye Wong",
+      "singers": [
+        "Kiryu Coco"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "PJzuD2YazI0",
+          "title": "【Kiryu Coco】Eyes On Me - Faye Wong",
+          "channel_name": "Felix172【Coco Clips Only】",
+          "published_at": null,
+          "duration_seconds": 323,
+          "source_start_seconds": 1833,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_440fc2dfc9",
+      "start_seconds": 2307,
+      "end_seconds": 2534,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "地上の星",
+      "title_canonical": "地上の星",
+      "original_artist": "中島みゆき",
+      "singers": [
+        "Kiryu Coco"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_173f6cf2c1",
+      "start_seconds": 2833,
+      "end_seconds": 3046,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Over Drive",
+      "title_canonical": "Over Drive",
+      "original_artist": "JUDY AND MARY",
+      "singers": [
+        "Kiryu Coco"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_1acab5c8a7",
+      "start_seconds": 3925,
+      "end_seconds": 4146,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Talking Body",
+      "title_canonical": "Talking Body",
+      "original_artist": "Tove Lo",
+      "singers": [
+        "Kiryu Coco"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_751e0eeacf",
+      "start_seconds": 4225,
+      "end_seconds": 4447,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Shake It Off",
+      "title_canonical": "Shake It Off",
+      "original_artist": "Taylor Swift",
+      "singers": [
+        "Kiryu Coco"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_7e9cd1fcd6",
+      "start_seconds": 4679,
+      "end_seconds": 4890,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Bring Me to Life",
+      "title_canonical": "Bring Me to Life",
+      "original_artist": "Evanescence",
+      "singers": [
+        "Kiryu Coco"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_2b93c1821d",
+      "start_seconds": 5054,
+      "end_seconds": 5233,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Bad Romance",
+      "title_canonical": "Bad Romance",
+      "original_artist": "Lady Gaga",
+      "singers": [
+        "Kiryu Coco"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_fe6510e93b",
+      "start_seconds": 5473,
+      "end_seconds": 5686,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夏祭り",
+      "title_canonical": "夏祭り",
+      "original_artist": "Whiteberry",
+      "singers": [
+        "Kiryu Coco"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 88,
+      "end_seconds": 593,
+      "title_zh_tw": "開場問候與主題介紹",
+      "summary_zh_tw": "以 Live House 風格開場，談及練習日文歌曲與宇多田光的曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1505,
+      "end_seconds": 1813,
+      "title_zh_tw": "點歌與龍族話題",
+      "summary_zh_tw": "回應觀眾點歌、提到《魂のルフラン》與《Eyes On Me》，並分享龍姊妹的故事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 3075,
+      "end_seconds": 3920,
+      "title_zh_tw": "中場點歌與生活雜談",
+      "summary_zh_tw": "搜尋觀眾點歌，分享家人、NURO 光網路以及作息時間表。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 5697,
+      "end_seconds": 13541,
+      "title_zh_tw": "收尾與 Superchat 感謝環節",
+      "summary_zh_tw": "結束歌唱部分，與觀眾長談並逐一感謝 Superchat。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "nFQhvhg9QSk",
+      "title": "Concierto Hololive (cover) [Sub-Español] [Hololive] [VTuber]",
+      "channel_name": "Otsalia",
+      "published_at": null,
+      "duration_seconds": 15462,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b111",
+  "source_generated_at": "2026-12-14T11:42:00Z"
+}

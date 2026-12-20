@@ -1,0 +1,222 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "Tmg_zSjOTtc",
+  "channel_id": "UChgTyjG-pdNvxxhdsXfHQ5Q",
+  "channel_name": "Pavolia Reine",
+  "group": "ID",
+  "member_status": "active",
+  "title": "【#Reine2ndMEPtember】BABY 3D BIRTHDAY CONCERT!!! (Surprises Inside)【Pavolia Reine/hololiveID 2nd gen】",
+  "published_at": "2022-09-09T14:14:37Z",
+  "duration_seconds": 3599,
+  "category": "music_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Pavolia Reine",
+    "Takanashi Kiara",
+    "Kureiji Ollie",
+    "Moona Hoshinova",
+    "Kobo Kanaeru"
+  ],
+  "stream_summary_zh_tw": "Pavolia Reine 舉辦的「BABY 3D BIRTHDAY CONCERT!!!」低多邊形 3D 生日演唱會。她以全新裙裝造型登場，演唱 9 首熱血動畫、遊戲與流行曲目，並邀請 Takanashi Kiara、Kureiji Ollie、Moona Hoshinova 與 Kobo Kanaeru 驚喜合唱〈FIRE BIRD〉，壓軸首度披露原創曲〈Illusion Night〉。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 5,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_bac5100873",
+      "start_seconds": 321,
+      "end_seconds": 505,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ミックスナッツ",
+      "title_canonical": "ミックスナッツ",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_3f32c1f2be",
+      "start_seconds": 535,
+      "end_seconds": 720,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ADAMAS",
+      "title_canonical": "ADAMAS",
+      "original_artist": "LiSA",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_2c4da3a778",
+      "start_seconds": 750,
+      "end_seconds": 990,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Don't say \"lazy\"",
+      "title_canonical": "Don't say \"lazy\"",
+      "original_artist": "桜高軽音部",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_0e44f01ddd",
+      "start_seconds": 1036,
+      "end_seconds": 1283,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "EXPOSE 'Burn out!!!'",
+      "title_canonical": "EXPOSE 'Burn out!!!'",
+      "original_artist": "RAISE A SUILEN",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_a04f560797",
+      "start_seconds": 1423,
+      "end_seconds": 1672,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "名前のない怪物",
+      "title_canonical": "名前のない怪物",
+      "original_artist": "EGOIST",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_79e7f1c82f",
+      "start_seconds": 1860,
+      "end_seconds": 2050,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "踊",
+      "title_canonical": "踊",
+      "original_artist": "Ado",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_f04153572b",
+      "start_seconds": 2068,
+      "end_seconds": 2371,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "FIRE BIRD",
+      "title_canonical": "FIRE BIRD",
+      "original_artist": "Roselia",
+      "singers": [
+        "Pavolia Reine",
+        "Takanashi Kiara",
+        "Kureiji Ollie",
+        "Moona Hoshinova",
+        "Kobo Kanaeru"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_6fd0141a31",
+      "start_seconds": 2401,
+      "end_seconds": 2615,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "虹ノ矢ハ折レナイ",
+      "title_canonical": "虹ノ矢ハ折レナイ",
+      "original_artist": "A-set (白城なお)",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_a1ea14ad7b",
+      "start_seconds": 3044,
+      "end_seconds": 3240,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Illusion Night",
+      "title_canonical": "Illusion Night",
+      "original_artist": "Pavolia Reine",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 321,
+      "title_zh_tw": "3D 生日演唱會開場",
+      "summary_zh_tw": "Low Poly 3D 生日演唱會開場。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1303,
+      "end_seconds": 1423,
+      "title_zh_tw": "會員制度宣傳短片",
+      "summary_zh_tw": "播放頻道會員制度介紹短片。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1701,
+      "end_seconds": 1860,
+      "title_zh_tw": "第一段 MC：新服裝展示",
+      "summary_zh_tw": "展示新裙裝、髮帶與鞋襪造型，並轉圈讓觀眾欣賞背面設計。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2615,
+      "end_seconds": 3044,
+      "title_zh_tw": "第二段 MC：來賓感謝與原創曲預告",
+      "summary_zh_tw": "感謝 Takanashi Kiara、Kureiji Ollie、Moona Hoshinova 與 Kobo Kanaeru 參與合唱，並預告新原創曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 3240,
+      "end_seconds": 3598,
+      "title_zh_tw": "生日商品與結尾致謝",
+      "summary_zh_tw": "介紹 2022 年生日紀念商品與新原創曲〈Illusion Night〉上架資訊並致謝。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b039",
+  "source_generated_at": "2026-12-14T07:07:00Z"
+}

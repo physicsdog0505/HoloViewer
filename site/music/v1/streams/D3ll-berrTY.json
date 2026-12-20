@@ -1,0 +1,206 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "D3ll-berrTY",
+  "channel_id": "UC1opHUrw8rvnsadT-iGp7Cg",
+  "channel_name": "Minato Aqua",
+  "group": "JP",
+  "member_status": "graduated",
+  "title": "【歌枠】歌ってみた動画あげたよおおおお！！KARAOKE♪【湊あくあ/ホロライブ】",
+  "published_at": "2021-10-03T17:00:48Z",
+  "duration_seconds": 12931,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "湊あくあ"
+  ],
+  "stream_summary_zh_tw": "湊阿庫婭慶祝新翻唱影片公開的歌回，前半段演唱 10 首曲目，涵蓋賽馬娘《うまぴょい伝説》、涼宮春日經典插曲、原創曲《あくあ色ぱれっと》日文版與英文版片段，以及 YOASOBI《群青》等，後半段則為將近兩小時的雜談與 Super Chat 感謝時間。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_374a5525d2",
+      "start_seconds": 861,
+      "end_seconds": 1124,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "うまぴょい伝説",
+      "title_canonical": "うまぴょい伝説",
+      "original_artist": "ウマ娘 プリティーダービー",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_27592c5ab4",
+      "start_seconds": 1331,
+      "end_seconds": 1607,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ファンサ",
+      "title_canonical": "ファンサ",
+      "original_artist": "mona (CV: 夏川椎菜) / HoneyWorks",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_3988f2361b",
+      "start_seconds": 1910,
+      "end_seconds": 2190,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "God knows...",
+      "title_canonical": "God knows...",
+      "original_artist": "涼宮ハルヒ (CV: 平野綾)",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_a3e958e630",
+      "start_seconds": 2381,
+      "end_seconds": 2625,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Lost my music",
+      "title_canonical": "Lost my music",
+      "original_artist": "涼宮ハルヒ (CV: 平野綾)",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_9674ea8078",
+      "start_seconds": 2707,
+      "end_seconds": 2941,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ディスコミュ星人",
+      "title_canonical": "ディスコミュ星人",
+      "original_artist": "ナナヲアカリ",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_e290d796dd",
+      "start_seconds": 3057,
+      "end_seconds": 3362,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Ahoy!! 我ら宝鐘海賊団☆",
+      "title_canonical": "Ahoy!! 我ら宝鐘海賊団☆",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_084185edc5",
+      "start_seconds": 3599,
+      "end_seconds": 3899,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "あくあ色ぱれっと",
+      "title_canonical": "あくあ色ぱれっと",
+      "original_artist": "湊あくあ",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_084185edc5",
+      "start_seconds": 4057,
+      "end_seconds": 4208,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Aqua Iro Palette (English Ver.)",
+      "title_canonical": "あくあ色ぱれっと",
+      "original_artist": "湊あくあ",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": "英文版清唱／試唱片段",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_b42b5cd9de",
+      "start_seconds": 4243,
+      "end_seconds": 4496,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "群青",
+      "title_canonical": "群青",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_25c6c49a8c",
+      "start_seconds": 4621,
+      "end_seconds": 4907,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ドライフラワー",
+      "title_canonical": "ドライフラワー",
+      "original_artist": "優里",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 34,
+      "end_seconds": 861,
+      "title_zh_tw": "開場問候與新翻唱影片分享",
+      "summary_zh_tw": "湊阿庫婭與觀眾打招呼，聊起剛公開的翻唱企劃與準備歌回的心情。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 4907,
+      "end_seconds": 12926,
+      "title_zh_tw": "後半段長篇雜談與 Super Chat 感謝",
+      "summary_zh_tw": "結束歌唱環節後閱讀 Super Chat 並聊到看牙醫與眼科的童年回憶、寶可夢卡牌組牌、新衣裝與英文版《Aqua Iro Palette》錄音花絮等話題。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b069",
+  "source_generated_at": "2026-12-14T09:15:00Z"
+}

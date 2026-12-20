@@ -1,0 +1,425 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "2-zb2AJATnc",
+  "channel_id": "UCS9uQI-jC3DE0L4IpXyvr6w",
+  "channel_name": "Kiryu Coco",
+  "group": "JP",
+  "member_status": "graduated",
+  "title": "桐生ココの伸びしろ歌枠！日本の曲限定で歌う！",
+  "published_at": "2020-07-26T18:19:52Z",
+  "duration_seconds": 12695,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Kiryu Coco"
+  ],
+  "stream_summary_zh_tw": "桐生可可於 2020 年 7 月 26 日舉行的「伸びしろ歌枠」日語歌曲限定歌回，全長約 211 分鐘。本篇共連續挑戰 17 首跨世代經典日語流行與動漫搖滾名曲，涵蓋サカナクション、JUDY AND MARY、L'Arc〜en〜Ciel、宇多田ヒカル、鬼束ちひろ、平原綾香、柴咲コウ、MISIA 與 Whiteberry 等曲目，從輕快搖滾一路唱到深情抒情大歌，充分展現練唱後的唱功成長；歌回結束後緊接著長達約一個半小時的超級留言感謝雜談，並在後半段穿插以〈Rockabye〉為基底的招牌超級留言饒舌演唱，氣氛熱絡且誠意十足。",
+  "track_count": 18,
+  "playable_track_count": 18,
+  "talk_chapter_count": 5,
+  "clip_count": 5,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_35c931c845",
+      "start_seconds": 429,
+      "end_seconds": 722,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "新宝島",
+      "title_canonical": "新宝島",
+      "original_artist": "サカナクション",
+      "singers": [
+        "Kiryu Coco"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "xQ2Ywap1doM",
+          "title": "Hololive and Holostars sing Shin Takarajima/新宝島 (Sakanaction) [20 VTubers Mashup]",
+          "channel_name": "tsurumi Ch.",
+          "published_at": null,
+          "duration_seconds": 301,
+          "source_start_seconds": 429,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_73a1b8439f",
+      "start_seconds": 838,
+      "end_seconds": 1091,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "そばかす",
+      "title_canonical": "そばかす",
+      "original_artist": "JUDY AND MARY",
+      "singers": [
+        "Kiryu Coco"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_89655055d1",
+      "start_seconds": 1186,
+      "end_seconds": 1446,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "創聖のアクエリオン",
+      "title_canonical": "創聖のアクエリオン",
+      "original_artist": "AKINO",
+      "singers": [
+        "Kiryu Coco"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_08ce1ef5d3",
+      "start_seconds": 1601,
+      "end_seconds": 1850,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "JOY",
+      "title_canonical": "JOY",
+      "original_artist": "YUKI",
+      "singers": [
+        "Kiryu Coco"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_e011d05649",
+      "start_seconds": 1953,
+      "end_seconds": 2198,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "涙そうそう",
+      "title_canonical": "涙そうそう",
+      "original_artist": "夏川りみ",
+      "singers": [
+        "Kiryu Coco"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_a85cb75c58",
+      "start_seconds": 2394,
+      "end_seconds": 2673,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "I believe",
+      "title_canonical": "I believe",
+      "original_artist": "絢香",
+      "singers": [
+        "Kiryu Coco"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_173f6cf2c1",
+      "start_seconds": 2791,
+      "end_seconds": 3045,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Over Drive",
+      "title_canonical": "Over Drive",
+      "original_artist": "JUDY AND MARY",
+      "singers": [
+        "Kiryu Coco"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_6e072daf05",
+      "start_seconds": 3146,
+      "end_seconds": 3420,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "くじら12号",
+      "title_canonical": "くじら12号",
+      "original_artist": "JUDY AND MARY",
+      "singers": [
+        "Kiryu Coco"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_ea108a66fd",
+      "start_seconds": 3602,
+      "end_seconds": 3847,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "NEO UNIVERSE",
+      "title_canonical": "NEO UNIVERSE",
+      "original_artist": "L'Arc〜en〜Ciel",
+      "singers": [
+        "Kiryu Coco"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_3f38543cd1",
+      "start_seconds": 4296,
+      "end_seconds": 4524,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Driver's High",
+      "title_canonical": "Driver's High",
+      "original_artist": "L'Arc〜en〜Ciel",
+      "singers": [
+        "Kiryu Coco"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_be35b72e44",
+      "start_seconds": 4650,
+      "end_seconds": 4954,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Beautiful World",
+      "title_canonical": "Beautiful World",
+      "original_artist": "宇多田ヒカル",
+      "singers": [
+        "Kiryu Coco"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_b4bd49aa02",
+      "start_seconds": 5007,
+      "end_seconds": 5301,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "月光",
+      "title_canonical": "月光",
+      "original_artist": "鬼束ちひろ",
+      "singers": [
+        "Kiryu Coco"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_c34816750a",
+      "start_seconds": 5421,
+      "end_seconds": 5777,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Jupiter",
+      "title_canonical": "Jupiter",
+      "original_artist": "平原綾香",
+      "singers": [
+        "Kiryu Coco"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_9bb4dfc80e",
+      "start_seconds": 5861,
+      "end_seconds": 6113,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "かたちあるもの",
+      "title_canonical": "かたち あるもの",
+      "original_artist": "柴咲コウ",
+      "singers": [
+        "Kiryu Coco"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_524c0a1cbd",
+      "start_seconds": 6152,
+      "end_seconds": 6434,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "月のしずく",
+      "title_canonical": "月のしずく",
+      "original_artist": "RUI",
+      "singers": [
+        "Kiryu Coco"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_a400f0d541",
+      "start_seconds": 6506,
+      "end_seconds": 6908,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Everything",
+      "title_canonical": "Everything",
+      "original_artist": "MISIA",
+      "singers": [
+        "Kiryu Coco"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_fe6510e93b",
+      "start_seconds": 7042,
+      "end_seconds": 7268,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夏祭り",
+      "title_canonical": "夏祭り",
+      "original_artist": "Whiteberry",
+      "singers": [
+        "Kiryu Coco"
+      ],
+      "version_note": "Whiteberry版（原曲：JITTERIN'JINN）",
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_0387521ea5",
+      "start_seconds": 11219,
+      "end_seconds": 11465,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Rockabye",
+      "title_canonical": "Rockabye",
+      "original_artist": "Clean Bandit feat. Sean Paul & Anne-Marie",
+      "singers": [
+        "Kiryu Coco"
+      ],
+      "version_note": "超級留言饒舌感謝版（Superchat Rap）",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 428,
+      "title_zh_tw": "開場寒暄與日語歌回企劃說明",
+      "summary_zh_tw": "桐生可可向觀眾打招呼，回顧日前初次挑戰麻將實況的趣事與近期的搬家打包進度，接著說明本次歌回將限定演唱日語歌曲，向大家展現自己持續練習後的成長與「伸びしろ」。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3848,
+      "end_seconds": 4295,
+      "title_zh_tw": "視覺系文化與彩虹樂團熱烈雜談",
+      "summary_zh_tw": "唱完〈NEO UNIVERSE〉後展開一段熱烈的中場聊天，暢談視覺系與追團文化，也分享自己對彩虹樂團（L'Arc〜en〜Ciel）歌曲的喜愛與練唱心得，為接下來的〈Driver's High〉暖場。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 7269,
+      "end_seconds": 7389,
+      "title_zh_tw": "歌回本篇結尾致謝與片尾畫面",
+      "summary_zh_tw": "以〈夏祭り〉為日語歌回本篇劃下句點，感謝眾多觀眾前來聆聽並給予滿滿鼓勵，短暫播放片尾畫面後便切換場景進入超級留言感謝時間。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 7390,
+      "end_seconds": 11218,
+      "title_zh_tw": "超級留言感謝雜談（前半）",
+      "summary_zh_tw": "進入長達一小時多的超級留言感謝時段前半部，逐一唸出世界各地觀眾的留言並閒聊 Reddit 迷因企劃、練唱點滴與日常趣聞，中途短暫起身去洗手間後回到座位，預告即將帶來招牌的超級留言饒舌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 11466,
+      "end_seconds": 12668,
+      "title_zh_tw": "超級留言感謝雜談（後半）與道別",
+      "summary_zh_tw": "完成〈Rockabye〉超級留言饒舌演唱後繼續讀完剩餘的超級留言，順帶宣傳自己的生日紀念語音商品，最後向陪伴這場超過三個半小時馬拉松直播的觀眾道謝並道晚安。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "0Gwxm1Jw_7w",
+      "title": "【Kiryu Coco Dragon Noises】5. Ureshii(rare)",
+      "channel_name": "Felix172【Coco Clips Only】",
+      "published_at": null,
+      "duration_seconds": 3,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "1w1aa_ZaGO0",
+      "title": "【Kiryu Coco】Real fan? Wise Words From Coco ENG SUB",
+      "channel_name": "Felix172【Coco Clips Only】",
+      "published_at": null,
+      "duration_seconds": 246,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "L_XyBY4M_Wk",
+      "title": "Kiryu Coco Karaoke Playlist 2020 - Best Japanese Songs Collection 【桐生ココ】2020歌枠ベスト40曲",
+      "channel_name": "Felix172【Coco Clips Only】",
+      "published_at": null,
+      "duration_seconds": 10540,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "iQ4Poox6kgI",
+      "title": "[Hololive][Holostars] Weekly Highlights #5 Idols being Idols pt. 5",
+      "channel_name": "Ponkotsu Subs",
+      "published_at": null,
+      "duration_seconds": 353,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "pilot-stress-20",
+  "source_generated_at": "2026-12-13T14:43:58Z"
+}

@@ -1,0 +1,222 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "OmEew8shlws",
+  "channel_id": "UC9LSiN9hXI55svYEBrrK-tw",
+  "channel_name": "Isaki Riona",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【耐久歌枠】２０２５年に４０万人いけるかなっ・・！【ホロライブ DEV_IS 響咲リオナ】",
+  "published_at": "2025-12-31T06:06:53Z",
+  "duration_seconds": 3673,
+  "category": "endurance_karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Isaki Riona"
+  ],
+  "stream_summary_zh_tw": "響咲里奧娜於 2025 年 12 月 31 日舉行的 40 萬訂閱跨年耐久歌回。開台時距離目標僅差不到六百人，她在演唱第三首〈ファンサ〉時便順利突破 40 萬訂閱大關。整場約一小時的直播共獻唱 10 首歌曲，曲風涵蓋偶像應援曲、嘻哈饒舌、早安家族經典到熱血搖滾，最後以所屬團體 FLOW GLOW 的〈FG ROADSTER〉熱鬧收尾，並號召觀眾一同前往觀看 3D 個人演出首播。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 4,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_5220fb5704",
+      "start_seconds": 292,
+      "end_seconds": 458,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アンパンマンのマーチ",
+      "title_canonical": "アンパンマンのマーチ",
+      "original_artist": "ドリーミング",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_b61580d686",
+      "start_seconds": 540,
+      "end_seconds": 737,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "B級",
+      "title_canonical": "B級",
+      "original_artist": "ちゃんみな",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_1c33420a4b",
+      "start_seconds": 785,
+      "end_seconds": 1032,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ファンサ",
+      "title_canonical": "ファンサ",
+      "original_artist": "mona (feat. 夏川椎菜) / HoneyWorks",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": "演唱期間達成 40 萬訂閱里程碑",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_bc0c1da359",
+      "start_seconds": 1217,
+      "end_seconds": 1476,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Luna say maybe",
+      "title_canonical": "Luna say maybe",
+      "original_artist": "初星学園 (月村手毬)",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_a9856e76d7",
+      "start_seconds": 1593,
+      "end_seconds": 1806,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "「ひとりで生きられそう」って それってねえ、褒めているの？",
+      "title_canonical": "「ひとりで生きられそう」って それってねえ、褒めているの？",
+      "original_artist": "Juice=Juice",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": "開頭曾短暫重疊播放背景音樂後關閉",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_ed26a02772",
+      "start_seconds": 1978,
+      "end_seconds": 2186,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "初恋サイダー",
+      "title_canonical": "初恋サイダー",
+      "original_artist": "Buono!",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_822dbd200a",
+      "start_seconds": 2390,
+      "end_seconds": 2609,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "何度でも",
+      "title_canonical": "何度でも",
+      "original_artist": "DREAMS COME TRUE",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_44f5880ae8",
+      "start_seconds": 2674,
+      "end_seconds": 2888,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ガッツだぜ!!",
+      "title_canonical": "ガッツだぜ!!",
+      "original_artist": "ウルフルズ",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_9018514475",
+      "start_seconds": 2922,
+      "end_seconds": 3218,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "世界はそれを愛と呼ぶんだぜ",
+      "title_canonical": "世界はそれを愛と呼ぶんだぜ",
+      "original_artist": "サンボマスター",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_a142ef2163",
+      "start_seconds": 3473,
+      "end_seconds": 3652,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "FG ROADSTER",
+      "title_canonical": "FG ROADSTER",
+      "original_artist": "FLOW GLOW",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 183,
+      "end_seconds": 292,
+      "title_zh_tw": "開場問候與 40 萬訂閱耐久倒數",
+      "summary_zh_tw": "響咲里奧娜於跨年夜開台挑戰 2025 年內達成 40 萬訂閱，開場時訂閱數約 39 萬 9 千多人，稍微開嗓暖身後隨即進入首曲演唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1032,
+      "end_seconds": 1217,
+      "title_zh_tw": "達成 40 萬訂閱里程碑感言",
+      "summary_zh_tw": "在演唱〈ファンサ〉期間順利突破 40 萬訂閱大關，里奧娜激動感謝觀眾支持，並分享看到數字跳轉成 4 開頭的喜悅。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 3218,
+      "end_seconds": 3473,
+      "title_zh_tw": "歌回中場雜談與年底回顧",
+      "summary_zh_tw": "熱血唱完〈世界はそれを愛と呼ぶんだぜ〉後與觀眾互動聊天，回顧這一年並許下 2026 年繼續努力的目標。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 3652,
+      "end_seconds": 3673,
+      "title_zh_tw": "收尾感言與前往 3D 個人舞台首播",
+      "summary_zh_tw": "唱完壓軸的〈FG ROADSTER〉後向大家致謝告白，並急忙提醒大家一起趕去觀看 FLOW GLOW 的 3D 個人演出首播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w2-b001",
+  "source_generated_at": "2026-12-13T19:32:44Z"
+}

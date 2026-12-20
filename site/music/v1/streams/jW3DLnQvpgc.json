@@ -1,0 +1,254 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "jW3DLnQvpgc",
+  "channel_id": "UC0TXe_LYZ4scaW2XMyi5_kw",
+  "channel_name": "AZKi",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】告知あり！アニソン縛りで歌うよおおおおおおお！！！Singing Stream【ホロライブ / AZKi】",
+  "published_at": "2025-12-15T14:13:27Z",
+  "duration_seconds": 7403,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "AZKi"
+  ],
+  "stream_summary_zh_tw": "AZKi 換上黑色演唱會服裝舉辦動畫歌曲限定歌回，共演唱 10 首經典動畫主題曲與插曲（含安可曲）。直播後段並公布重大消息：將於隔日（12 月 16 日）晚間邀請曾合作《異世界四重奏3》片尾曲的鈴木木乃美進行線下對談直播，最後則以備選歌單分享、Super Chat 感謝與麻將練習近況閒聊作結。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 3,
+  "clip_count": 3,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_f68bd75db3",
+      "start_seconds": 530,
+      "end_seconds": 790,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "緋色の空",
+      "title_canonical": "緋色の空",
+      "original_artist": "川田まみ",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_086c815fb6",
+      "start_seconds": 932,
+      "end_seconds": 1210,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Shangri-La",
+      "title_canonical": "Shangri-La",
+      "original_artist": "angela",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_420816748a",
+      "start_seconds": 1361,
+      "end_seconds": 1647,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "リフレクティア",
+      "title_canonical": "リフレクティア",
+      "original_artist": "eufonius",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_8fb7be8beb",
+      "start_seconds": 1766,
+      "end_seconds": 2078,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "それが、愛でしょう",
+      "title_canonical": "それが、愛でしょう",
+      "original_artist": "下川みくに",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_2765ef4599",
+      "start_seconds": 2195,
+      "end_seconds": 2522,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "tune the rainbow",
+      "title_canonical": "tune the rainbow",
+      "original_artist": "坂本真綾",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_d4ff5df9c7",
+      "start_seconds": 2675,
+      "end_seconds": 2939,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Stay Alive",
+      "title_canonical": "Stay Alive",
+      "original_artist": "エミリア(CV:高橋李依)",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_4ce25898cc",
+      "start_seconds": 3123,
+      "end_seconds": 3337,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Los! Los! Los!",
+      "title_canonical": "Los! Los! Los!",
+      "original_artist": "ターニャ・デグレチャフ(CV:悠木碧)",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_a95f74ae42",
+      "start_seconds": 3501,
+      "end_seconds": 3773,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Fallen",
+      "title_canonical": "Fallen",
+      "original_artist": "EGOIST",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_14e87a8f9f",
+      "start_seconds": 4207,
+      "end_seconds": 4497,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "There is a Reason",
+      "title_canonical": "There is a Reason",
+      "original_artist": "鈴木このみ",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_e51e494640",
+      "start_seconds": 4739,
+      "end_seconds": 5021,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "This game",
+      "title_canonical": "This game",
+      "original_artist": "鈴木このみ",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 529,
+      "title_zh_tw": "開場問候與近期活動回顧",
+      "summary_zh_tw": "AZKi 以黑色演唱會造型開場，回顧前一天參與寶鐘瑪琳企劃旁白、HoloGra 登場以及白銀諾艾爾主辦轟炸超人大賽獲得亞軍的趣事，並預告本次動畫歌曲限定歌回與後續告知。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3774,
+      "end_seconds": 4206,
+      "title_zh_tw": "重大告知：鈴木木乃美線下對談直播",
+      "summary_zh_tw": "正式宣布將於 12 月 16 日日本時間 19:00 舉辦與鈴木木乃美的線下對談直播，並分享對方邀請自己參與演唱《異世界四重奏3》片尾曲〈君色、僕色〉四重奏版本的合作契機。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 5022,
+      "end_seconds": 7402,
+      "title_zh_tw": "周邊宣傳、備選歌單與 Super Chat 感謝",
+      "summary_zh_tw": "結束安可曲後宣傳個人周邊與 SOLO LiVE 重播資訊，預告隔天上午 11:00 與蘿蔔子、天音彼方、風真伊羅葉的料理連動，分享未上場的備選動畫歌單，並唸讀近期連動與本場直播的 Super Chat，最後聊到 hololive 麻將大賽的備戰練習。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "2SxGALKW8jk",
+      "title": "AZKi你有所不知啊~麻將這種東西是有新手保護期的www,天胡可能就被你摸出來了呢~【AZKi】【Hololive中文精華】",
+      "channel_name": "單推AZKiの開拓者",
+      "published_at": null,
+      "duration_seconds": 181,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "5pswJXHRWck",
+      "title": "ヒカルの碁で囲碁を覚えた要領で咲で麻雀を覚えようとしてリスナーにとめられるあずちゃん #shorts  #ホロライブ #切り抜き #vtuber  #AZKi #ホロ切り抜き",
+      "channel_name": "あてぃしの!【切り抜きちゃんねる】",
+      "published_at": null,
+      "duration_seconds": 59,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ALy7YkFpfu0",
+      "title": "咲-Saki-見たら麻雀が上手くなると思っていたあずきちw【AZKi ホロライブ】",
+      "channel_name": "ももじゃー【ホロ好きな人】",
+      "published_at": null,
+      "duration_seconds": 482,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w2-b003",
+  "source_generated_at": "2026-12-13T20:37:00Z"
+}

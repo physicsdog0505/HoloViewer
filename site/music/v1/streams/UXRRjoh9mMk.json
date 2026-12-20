@@ -1,0 +1,238 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "UXRRjoh9mMk",
+  "channel_id": "UC1opHUrw8rvnsadT-iGp7Cg",
+  "channel_name": "Minato Aqua",
+  "group": "JP",
+  "member_status": "graduated",
+  "title": "【歌枠】歌ってみた投稿＆コラボおつかれさまでした！【湊あくあ/ホロライブ】",
+  "published_at": "2021-09-20T16:32:29Z",
+  "duration_seconds": 11316,
+  "category": "collab_karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Minato Aqua"
+  ],
+  "stream_summary_zh_tw": "湊阿庫婭在翻唱曲投稿與合作活動後舉辦的深夜歌回直播。開場先與觀眾回顧近期企劃心得，接著一口氣演唱十二首日語流行與動畫歌曲，包含〈気まぐれロマンティック〉、〈ANIMA〉、〈怪物〉、〈花に亡霊〉及個人原創曲〈海想列車〉，最後進行長時間的 Super Chat 感謝唸讀。",
+  "track_count": 12,
+  "playable_track_count": 12,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_ab5df6e50f",
+      "start_seconds": 405,
+      "end_seconds": 642,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "気まぐれロマンティック",
+      "title_canonical": "気まぐれロマンティック",
+      "original_artist": "いきものがかり",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_8ba2729f1e",
+      "start_seconds": 709,
+      "end_seconds": 953,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "星間飛行",
+      "title_canonical": "星間飛行",
+      "original_artist": "ランカ・リー＝中島愛",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_395684cc42",
+      "start_seconds": 1030,
+      "end_seconds": 1308,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "adrenaline!!!",
+      "title_canonical": "adrenaline!!!",
+      "original_artist": "TrySail",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_46645a5161",
+      "start_seconds": 1407,
+      "end_seconds": 1605,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "恋愛裁判",
+      "title_canonical": "恋愛裁判",
+      "original_artist": "40mP",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_b03d95f58f",
+      "start_seconds": 1714,
+      "end_seconds": 1990,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ANIMA",
+      "title_canonical": "ANIMA",
+      "original_artist": "ReoNa",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_7947ed93e2",
+      "start_seconds": 2109,
+      "end_seconds": 2324,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "怪物",
+      "title_canonical": "怪物",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_9d5f18c955",
+      "start_seconds": 2418,
+      "end_seconds": 2668,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "あの夢をなぞって",
+      "title_canonical": "あの夢をなぞって",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_8a5e43cc63",
+      "start_seconds": 2757,
+      "end_seconds": 2967,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "カタオモイ",
+      "title_canonical": "カタオモイ",
+      "original_artist": "Aimer",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_fbc6af5cbb",
+      "start_seconds": 3085,
+      "end_seconds": 3337,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "花に亡霊",
+      "title_canonical": "花に亡霊",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_bdb775785d",
+      "start_seconds": 3474,
+      "end_seconds": 3674,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "フォニイ",
+      "title_canonical": "フォニイ",
+      "original_artist": "ツミキ",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_f8b5aa6e41",
+      "start_seconds": 3779,
+      "end_seconds": 4076,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "マリーゴールド",
+      "title_canonical": "マリーゴールド",
+      "original_artist": "あいみょん",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_323b29adff",
+      "start_seconds": 4145,
+      "end_seconds": 4431,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "海想列車",
+      "title_canonical": "海想列車",
+      "original_artist": "湊あくあ",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 405,
+      "title_zh_tw": "開場問候與近況分享",
+      "summary_zh_tw": "湊阿庫婭感謝觀眾對近期合作與翻唱作品的支持並準備開唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 4431,
+      "end_seconds": 11316,
+      "title_zh_tw": "Super Chat 感謝唸讀與雜談",
+      "summary_zh_tw": "演唱完原創曲後進入 Super Chat 感謝唸讀與深夜聊天。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b070",
+  "source_generated_at": "2026-12-14T09:20:00Z"
+}

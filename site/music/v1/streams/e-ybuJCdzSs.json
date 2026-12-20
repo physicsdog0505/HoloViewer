@@ -1,0 +1,196 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "e-ybuJCdzSs",
+  "channel_id": "UCQ0UDLQCjY0rmuxCDE38FGg",
+  "channel_name": "Natsuiro Matsuri",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】おうたやさん開店！/Singing KARAOKE【ホロライブ/夏色まつり】",
+  "published_at": "2022-05-29T13:42:20Z",
+  "duration_seconds": 4886,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Natsuiro Matsuri"
+  ],
+  "stream_summary_zh_tw": "夏色祭的「歌屋開店」主題歌回，前段演唱〈空色デイズ〉、〈夏祭り〉、〈UFO〉等經典動畫與昭和名曲，後段則獻唱 hololive 成員曲目〈REFLECT〉與〈あくあ色ぱれっと〉，共 8 首曲目。",
+  "track_count": 8,
+  "playable_track_count": 8,
+  "talk_chapter_count": 3,
+  "clip_count": 1,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_aaa2cb58a6",
+      "start_seconds": 363,
+      "end_seconds": 580,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "中川翔子 - 空色デイズ",
+      "title_canonical": "空色デイズ",
+      "original_artist": "中川翔子",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_fe6510e93b",
+      "start_seconds": 860,
+      "end_seconds": 1085,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Whiteberry - 夏祭り",
+      "title_canonical": "夏祭り",
+      "original_artist": "Whiteberry",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_89655055d1",
+      "start_seconds": 1303,
+      "end_seconds": 1555,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "AKINO - 創聖のアクエリオン",
+      "title_canonical": "創聖のアクエリオン",
+      "original_artist": "AKINO",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_a55f43588d",
+      "start_seconds": 1710,
+      "end_seconds": 1775,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハムちゃんず - ハム太郎とっとこうた",
+      "title_canonical": "ハム太郎とっとこうた",
+      "original_artist": "ハムちゃんず",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_d3db32ccf5",
+      "start_seconds": 2266,
+      "end_seconds": 2425,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ピンク・レディー - UFO",
+      "title_canonical": "UFO",
+      "original_artist": "ピンク・レディー",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_bdb775785d",
+      "start_seconds": 2572,
+      "end_seconds": 2755,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ツミキ - フォニイ",
+      "title_canonical": "フォニイ",
+      "original_artist": "ツミキ",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_91b56f3550",
+      "start_seconds": 2969,
+      "end_seconds": 3165,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Gawr Gura - REFLECT",
+      "title_canonical": "REFLECT",
+      "original_artist": "Gawr Gura",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_084185edc5",
+      "start_seconds": 3255,
+      "end_seconds": 3500,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "湊あくあ - あくあ色ぱれっと",
+      "title_canonical": "あくあ色ぱれっと",
+      "original_artist": "湊あくあ",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 362,
+      "title_zh_tw": "歌屋開店開場問候",
+      "summary_zh_tw": "向觀眾打招呼並開啟本次歌回的點歌與聊天互動。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1776,
+      "end_seconds": 2265,
+      "title_zh_tw": "中段雜談與點歌互動",
+      "summary_zh_tw": "唱完〈ハム太郎とっとこうた〉後與觀眾聊天休息並準備下段曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 3501,
+      "end_seconds": 4886,
+      "title_zh_tw": "歌後長談與收尾道別",
+      "summary_zh_tw": "演唱結束後與觀眾進行約 23 分鐘的雜談並結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "3LHBbrvdehE",
+      "title": "【05/22】Dream Not Dream【Natsuiro Matsuri 夏色まつり hololive ENGSUB】",
+      "channel_name": "[HMSCF] ピタ君ch.",
+      "published_at": null,
+      "duration_seconds": 58,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b046",
+  "source_generated_at": "2026-12-14T09:26:00Z"
+}

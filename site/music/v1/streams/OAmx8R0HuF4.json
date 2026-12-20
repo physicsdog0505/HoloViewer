@@ -1,0 +1,189 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "OAmx8R0HuF4",
+  "channel_id": "UCyl1z3jo3XHR1riLFKG5UAg",
+  "channel_name": "Watson Amelia",
+  "group": "EN",
+  "member_status": "affiliate",
+  "title": "【4 Years of AME】Happy 4 Years! YIPPIE ! ! Reminiscing and Archived Karaoke~",
+  "published_at": "2024-09-13T01:14:29Z",
+  "duration_seconds": 7528,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "partial_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Watson Amelia"
+  ],
+  "stream_summary_zh_tw": "Watson Amelia 的四週年紀念回顧留檔歌回，演唱了多首 Myth 與 hololive English 團體曲、個人原創曲〈ChikuTaku〉，以及動畫與成員翻唱曲。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 0,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_6c0fc6763e",
+      "start_seconds": 2033,
+      "end_seconds": 2140,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Myth or Treat",
+      "title_canonical": "Myth or Treat",
+      "original_artist": "hololive English -Myth-",
+      "singers": [
+        "Watson Amelia"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_961ff24b84",
+      "start_seconds": 2186,
+      "end_seconds": 2392,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Journey Like a Thousand Years",
+      "title_canonical": "Journey Like a Thousand Years",
+      "original_artist": "hololive English -Myth-",
+      "singers": [
+        "Watson Amelia"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_3450032c6b",
+      "start_seconds": 2774,
+      "end_seconds": 3007,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Non-Fiction",
+      "title_canonical": "Non-Fiction",
+      "original_artist": "hololive English -Myth-",
+      "singers": [
+        "Watson Amelia"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_22f5f4f105",
+      "start_seconds": 3170,
+      "end_seconds": 3320,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Catch You Catch Me",
+      "title_canonical": "Catch You Catch Me",
+      "original_artist": "グミ",
+      "singers": [
+        "Watson Amelia"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_635c4a10c3",
+      "start_seconds": 3610,
+      "end_seconds": 3834,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Connect the World",
+      "title_canonical": "Connect the World",
+      "original_artist": "hololive English",
+      "singers": [
+        "Watson Amelia"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_c44bed3f91",
+      "start_seconds": 3906,
+      "end_seconds": 4089,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Breaking Dimensions",
+      "title_canonical": "Breaking Dimensions",
+      "original_artist": "hololive English",
+      "singers": [
+        "Watson Amelia"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_df6422225b",
+      "start_seconds": 4363,
+      "end_seconds": 4563,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "unravel",
+      "title_canonical": "unravel",
+      "original_artist": "TK from 凛として時雨",
+      "singers": [
+        "Watson Amelia"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_134c15b010",
+      "start_seconds": 4883,
+      "end_seconds": 5080,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Mogu Mogu YUMMY!",
+      "title_canonical": "もぐもぐYUMMY!",
+      "original_artist": "猫又おかゆ",
+      "singers": [
+        "Watson Amelia"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_1aa47a8f60",
+      "start_seconds": 6061,
+      "end_seconds": 6320,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Our Bright Parade",
+      "title_canonical": "Our Bright Parade",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Watson Amelia"
+      ],
+      "version_note": "English ver.",
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_a704b6bfe4",
+      "start_seconds": 7028,
+      "end_seconds": 7270,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ChikuTaku",
+      "title_canonical": "ChikuTaku",
+      "original_artist": "Watson Amelia",
+      "singers": [
+        "Watson Amelia"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [],
+  "clips": [],
+  "source_batch_id": "w3-b010",
+  "source_generated_at": "2026-12-14T04:08:00Z"
+}

@@ -1,0 +1,378 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "--NV_wO-f8U",
+  "channel_id": "UCqm3BQLlJfvkTsX_hvm0UmA",
+  "channel_name": "Tsunomaki Watame",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】第４６回！わためぇ Night Fever!!【角巻わため/ホロライブ４期生】",
+  "published_at": "2021-03-07T18:48:36Z",
+  "duration_seconds": 19882,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Tsunomaki Watame"
+  ],
+  "stream_summary_zh_tw": "角卷綿芽第四十六回「わためぇ Night Fever!!」歌回，因喉嚨剛恢復而縮短歌唱時段，演唱九首從兒歌到經典日搖與動畫歌的曲目，後半段進入長達約四小時的 Super Chat 感謝雜談（含一段生日清唱）。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 2,
+  "clip_count": 13,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_d9f46ee7d6",
+      "start_seconds": 515,
+      "end_seconds": 631,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "だんご3兄弟",
+      "title_canonical": "だんご3兄弟",
+      "original_artist": "速水けんたろう・茂森あゆみ",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_20be61c11e",
+      "start_seconds": 728,
+      "end_seconds": 810,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アルゴリズムたいそう",
+      "title_canonical": "アルゴリズムたいそう",
+      "original_artist": "いつもここから",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_02f142d936",
+      "start_seconds": 928,
+      "end_seconds": 1125,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "おしりかじり虫",
+      "title_canonical": "おしりかじり虫",
+      "original_artist": "おしりかじり虫",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "OolGalGMsdM",
+          "title": "【ホロライブ切り抜き】コメント欄が草だらけになるわための\"おしりかじり虫\"【角巻わため/歌枠】",
+          "channel_name": "ホロライブ切り抜き/ホロ切り",
+          "published_at": null,
+          "duration_seconds": 203,
+          "source_start_seconds": 928,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_8aa0ec33d1",
+      "start_seconds": 1317,
+      "end_seconds": 1594,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "フェイク",
+      "title_canonical": "フェイク",
+      "original_artist": "Mr.Children",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_00d0af8efb",
+      "start_seconds": 1737,
+      "end_seconds": 1976,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "消せない罪",
+      "title_canonical": "消せない罪",
+      "original_artist": "北出菜奈",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "w8B2jFW1UU0",
+          "title": "消せない罪/無法消去的罪 鋼之錬金術師(03年)ED 【角巻わため】【角卷綿芽】【歌枠剪輯】【中日字幕】",
+          "channel_name": "タク-ふーみ專門店",
+          "published_at": null,
+          "duration_seconds": 262,
+          "source_start_seconds": 1737,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_87c53e60c6",
+      "start_seconds": 2330,
+      "end_seconds": 2591,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "花火",
+      "title_canonical": "花火",
+      "original_artist": "aiko",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_b6c55a719a",
+      "start_seconds": 2860,
+      "end_seconds": 3150,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "黄昏ロマンス",
+      "title_canonical": "黄昏ロマンス",
+      "original_artist": "ポルノグラフィティ",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_bcb844bacb",
+      "start_seconds": 3830,
+      "end_seconds": 4228,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "純恋歌",
+      "title_canonical": "純恋歌",
+      "original_artist": "湘南乃風",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_8129398b94",
+      "start_seconds": 4510,
+      "end_seconds": 4767,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ミツバチ",
+      "title_canonical": "ミツバチ",
+      "original_artist": "遊助",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_8040faa800",
+      "start_seconds": 9046,
+      "end_seconds": 9110,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Happy Birthday to You",
+      "title_canonical": "Happy Birthday to You",
+      "original_artist": "Traditional",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "Super Chat 感謝環節清唱祝賀",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 510,
+      "title_zh_tw": "開場問候與喉嚨狀況說明",
+      "summary_zh_tw": "開場與觀眾打招呼並說明因喉嚨恢復期將先唱約一小時。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 5110,
+      "end_seconds": 19882,
+      "title_zh_tw": "Super Chat 感謝雜談",
+      "summary_zh_tw": "播放過場片尾後返回進行長時間 Super Chat 感謝讀經與雜談。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "-RG5xJ2Cq1k",
+      "title": "Smug Watame when Asked about Smelling Miko's Wakipai.",
+      "channel_name": "Nikodem Ch.",
+      "published_at": null,
+      "duration_seconds": 57,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "51qocwGr2Hk",
+      "title": "【角巻わため】大人のかわいいまとめ【ホロライブ/切り抜き】",
+      "channel_name": "わための研究室",
+      "published_at": null,
+      "duration_seconds": 575,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "OBtnL8-B7W4",
+      "title": "【角卷綿芽】我是清純擔當,角卷綿芽啦!那...時乃空呢...?【hololive中文】【角巻わため】 【Vtuber精華】",
+      "channel_name": "角卷綿羊x赤井心豚牧場",
+      "published_at": null,
+      "duration_seconds": 128,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "SNK5C9EYp5M",
+      "title": "かつて角巻わための配信を見ていたあなたへ【角巻わため/ホロライブ切り抜き】",
+      "channel_name": "わたあめの切り抜きチャンネル",
+      "published_at": null,
+      "duration_seconds": 78,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "U26e-zWB7Xg",
+      "title": "【ホロメンとあの頃に戻れる】懐メロシリーズ・Part5〈04年・05年〉",
+      "channel_name": "ホロライブゲーマーズ【切り抜き】",
+      "published_at": null,
+      "duration_seconds": 10030,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "W0nrxWkFoxw",
+      "title": "Loli Watame did nothing wrong right?",
+      "channel_name": "Hololive Clips",
+      "published_at": null,
+      "duration_seconds": 122,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ahLsDIdEWdk",
+      "title": "リスナーに妨害されて大きくなれないさくらみこが可愛すぎるw【ホロライブ切り抜き】",
+      "channel_name": "ホロライブ字幕まとめ",
+      "published_at": null,
+      "duration_seconds": 160,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "d8XnzLAH9qA",
+      "title": "角巻わためのイメージカラーが黄色の理由【角巻わため/ホロライブ切り抜き】",
+      "channel_name": "わたあめの切り抜きチャンネル",
+      "published_at": null,
+      "duration_seconds": 131,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "gekluamAq9M",
+      "title": "【Vtuber中文】當DD被發現了【角巻わため】",
+      "channel_name": "西瓜Suika",
+      "published_at": null,
+      "duration_seconds": 114,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "j3Bwjc_TLc0",
+      "title": "Smug Watame when Asked about Smelling Miko's Wakipai",
+      "channel_name": "Domo Espresso",
+      "published_at": null,
+      "duration_seconds": 57,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ssxcMcKjKb0",
+      "title": "【ホロメンとあの頃に戻れる】懐メロシリーズ・Part2〈98年・99年〉",
+      "channel_name": "ホロライブゲーマーズ【切り抜き】",
+      "published_at": null,
+      "duration_seconds": 6335,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b089",
+  "source_generated_at": "2026-12-14T10:50:00Z"
+}

@@ -1,0 +1,174 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "pz3M30Z5Hpw",
+  "channel_id": "UCQ0UDLQCjY0rmuxCDE38FGg",
+  "channel_name": "Natsuiro Matsuri",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】バラード【ホロライブ/夏色まつり】",
+  "published_at": "2023-06-25T16:38:46Z",
+  "duration_seconds": 5487,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Natsuiro Matsuri"
+  ],
+  "stream_summary_zh_tw": "夏色まつり以「抒情歌（Ballad）」為主題的深夜歌回，演唱了《マリーゴールド》、《ドライフラワー》、《ハナミズキ》與吉卜力不插電組曲等抒情曲目，後半段穿上居家服分享福岡旅遊心得並唸讀超級留言。",
+  "track_count": 8,
+  "playable_track_count": 8,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_c7aee74abd",
+      "start_seconds": 390,
+      "end_seconds": 605,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "恋空予報",
+      "title_canonical": "恋空予報",
+      "original_artist": "koyori(電ポルP)",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_f8b5aa6e41",
+      "start_seconds": 755,
+      "end_seconds": 1035,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "マリーゴールド",
+      "title_canonical": "マリーゴールド",
+      "original_artist": "あいみょん",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_1f041d138e",
+      "start_seconds": 1155,
+      "end_seconds": 1400,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "だから僕は音楽を辞めた",
+      "title_canonical": "だから僕は音楽を辞めた",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_63e7fd9a3a",
+      "start_seconds": 1706,
+      "end_seconds": 1949,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夏恋花火",
+      "title_canonical": "夏恋花火",
+      "original_artist": "40mP / シャノ",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_14952efe6a",
+      "start_seconds": 2155,
+      "end_seconds": 2935,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ジブリメドレー",
+      "title_canonical": "ジブリメドレー",
+      "original_artist": "スタジオジブリ作品主題歌",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": "不插電吉他編曲組曲（崖の上のポニョ / カントリー・ロード / テルーの唄 / 君をのせて / となりのトトロ / やさしさに包まれたなら / 風になる）",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_25c6c49a8c",
+      "start_seconds": 3031,
+      "end_seconds": 3306,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ドライフラワー",
+      "title_canonical": "ドライフラワー",
+      "original_artist": "優里",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_62b9d99249",
+      "start_seconds": 3370,
+      "end_seconds": 3647,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハロ／ハワユ",
+      "title_canonical": "ハロ／ハワユ",
+      "original_artist": "ナノウ",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_fd89b41a7c",
+      "start_seconds": 3925,
+      "end_seconds": 4224,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハナミズキ",
+      "title_canonical": "ハナミズキ",
+      "original_artist": "一青窈",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 116,
+      "end_seconds": 385,
+      "title_zh_tw": "開場問候與福岡博多行分享",
+      "summary_zh_tw": "向觀眾打招呼，分享前往博多工作的伴手禮與名產話題，並說明本次抒情歌回主題。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 4230,
+      "end_seconds": 5440,
+      "title_zh_tw": "五週年周邊宣傳與超級留言感謝",
+      "summary_zh_tw": "介紹五週年紀念周邊與 LINE 貼圖，換上居家服後感謝觀眾的超級留言與《強風オールバック》翻唱百萬播放祝賀。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b019",
+  "source_generated_at": "2026-12-14T09:31:29Z"
+}

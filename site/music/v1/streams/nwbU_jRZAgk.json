@@ -1,0 +1,294 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "nwbU_jRZAgk",
+  "channel_id": "UCvInZx9h3jC2JzsIzoOebWg",
+  "channel_name": "Shiranui Flare",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】アニソン中心に深夜うた枠🎤Late Night Karaoke【不知火フレア/ホロライブ】",
+  "published_at": "2021-05-24T16:44:52Z",
+  "duration_seconds": 8961,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Shiranui Flare"
+  ],
+  "stream_summary_zh_tw": "本場為不知火芙蕾雅以動畫歌曲為主軸的深夜歌回，共演唱 15 首曲目（含尾聲安可曲《革命デュアリズム》），涵蓋經典懷舊動畫歌、熱血機器人動畫主題曲與 J-Pop／Vocaloid 熱門作品，後半段唸讀 Super Chat 並與觀眾分享生活近況與健康話題。",
+  "track_count": 15,
+  "playable_track_count": 15,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_f3b781ecda",
+      "start_seconds": 386,
+      "end_seconds": 605,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "HOT LIMIT",
+      "title_canonical": "HOT LIMIT",
+      "original_artist": "T.M.Revolution",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_77850f5abf",
+      "start_seconds": 640,
+      "end_seconds": 908,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "恋しさと せつなさと 心強さと",
+      "title_canonical": "恋しさと せつなさと 心強さと",
+      "original_artist": "篠原涼子 with t.komuro",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_c20b76eae8",
+      "start_seconds": 988,
+      "end_seconds": 1223,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "風になる",
+      "title_canonical": "風になる",
+      "original_artist": "つじあやの",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_5a2c63ecbb",
+      "start_seconds": 1337,
+      "end_seconds": 1597,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夜に駆ける",
+      "title_canonical": "夜に駆ける",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_a969969e10",
+      "start_seconds": 1701,
+      "end_seconds": 1933,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シュガーソングとビターステップ",
+      "title_canonical": "シュガーソングとビターステップ",
+      "original_artist": "UNISON SQUARE GARDEN",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_9400c5666c",
+      "start_seconds": 1999,
+      "end_seconds": 2267,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "オリオンをなぞる",
+      "title_canonical": "オリオンをなぞる",
+      "original_artist": "UNISON SQUARE GARDEN",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_95328c6986",
+      "start_seconds": 2301,
+      "end_seconds": 2479,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "やさしさに包まれたなら",
+      "title_canonical": "やさしさに包まれたなら",
+      "original_artist": "荒井由実",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_df6422225b",
+      "start_seconds": 2558,
+      "end_seconds": 2764,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "unravel",
+      "title_canonical": "unravel",
+      "original_artist": "TK from 凛として時雨",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_d8ded98997",
+      "start_seconds": 2801,
+      "end_seconds": 3091,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "心拍数♯0822",
+      "title_canonical": "心拍数♯0822",
+      "original_artist": "蝶々P",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_0d54213670",
+      "start_seconds": 3154,
+      "end_seconds": 3385,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ルミナス",
+      "title_canonical": "ルミナス",
+      "original_artist": "ClariS",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_f15faca05b",
+      "start_seconds": 3452,
+      "end_seconds": 3683,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "真っ赤な誓い",
+      "title_canonical": "真っ赤な誓い",
+      "original_artist": "福山芳樹",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_768d714692",
+      "start_seconds": 3746,
+      "end_seconds": 3963,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "STORM",
+      "title_canonical": "STORM",
+      "original_artist": "JAM Project",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_89655055d1",
+      "start_seconds": 3992,
+      "end_seconds": 4261,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "創聖のアクエリオン",
+      "title_canonical": "創聖のアクエリオン",
+      "original_artist": "AKINO",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_d16a564084",
+      "start_seconds": 4300,
+      "end_seconds": 4544,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "青い栞",
+      "title_canonical": "青い栞",
+      "original_artist": "Galileo Galilei",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_de6c49a00a",
+      "start_seconds": 8553,
+      "end_seconds": 8791,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "革命デュアリズム",
+      "title_canonical": "革命デュアリズム",
+      "original_artist": "水樹奈々×T.M.Revolution",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": "安可曲",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 385,
+      "title_zh_tw": "開場問候與選曲預告",
+      "summary_zh_tw": "向深夜觀眾問候並介紹本次以動畫歌、懷舊名曲與 Vocaloid 為主的歌回主題。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 4545,
+      "end_seconds": 8550,
+      "title_zh_tw": "Super Chat 感謝與深夜雜談",
+      "summary_zh_tw": "逐一唸讀感謝觀眾的 Super Chat，聊起健康檢查與紓壓話題，並幫壽星觀眾唱生日快樂歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 8792,
+      "end_seconds": 8960,
+      "title_zh_tw": "安可後結尾道別",
+      "summary_zh_tw": "結束安可曲《革命デュアリズム》後向觀眾道謝並結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b080",
+  "source_generated_at": "2026-12-14T10:15:00Z"
+}

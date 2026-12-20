@@ -1,0 +1,342 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "Kqdgc0DVYTs",
+  "channel_id": "UC8rcEBzJSleTkf_-agPM20g",
+  "channel_name": "IRyS",
+  "group": "EN",
+  "member_status": "active",
+  "title": "【CARaoke Sequel】Valentine's Singing Date ❤",
+  "published_at": "2023-02-14T05:02:02Z",
+  "duration_seconds": 9263,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "IRyS"
+  ],
+  "stream_summary_zh_tw": "IRyS 延續去年企劃的情人節「車內卡拉OK約會」情境歌回，結合駕車兜風、家庭餐廳用餐、逃單飛車追逐與街頭演出等即興角色扮演，共演唱 13 首日語與動畫歌曲。",
+  "track_count": 13,
+  "playable_track_count": 13,
+  "talk_chapter_count": 13,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_457d5ebd00",
+      "start_seconds": 1085,
+      "end_seconds": 1350,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "1. Hajimete No Chu",
+      "title_canonical": "はじめてのチュウ",
+      "original_artist": "あんしんパパ",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_c85ef5780a",
+      "start_seconds": 1635,
+      "end_seconds": 1894,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "2. Hohoemi no Bakudan",
+      "title_canonical": "微笑みの爆弾",
+      "original_artist": "馬渡松子",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_516da7f90d",
+      "start_seconds": 2130,
+      "end_seconds": 2358,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "3. Kawaikute Gomen",
+      "title_canonical": "可愛くてごめん",
+      "original_artist": "HoneyWorks feat. かぴ",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_2d29d563c8",
+      "start_seconds": 2554,
+      "end_seconds": 2854,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "4 Plastic Love",
+      "title_canonical": "プラスティック・ラブ",
+      "original_artist": "竹内まりや",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_b4ca1417a3",
+      "start_seconds": 3687,
+      "end_seconds": 3910,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "5. USSEEWA",
+      "title_canonical": "うっせぇわ",
+      "original_artist": "Ado",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_3e1b9310ae",
+      "start_seconds": 4311,
+      "end_seconds": 4511,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "6. Overdose",
+      "title_canonical": "Overdose",
+      "original_artist": "なとり",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_fd78391795",
+      "start_seconds": 5419,
+      "end_seconds": 5714,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "7. Haru Dorobou",
+      "title_canonical": "春泥棒",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_06f468dace",
+      "start_seconds": 6090,
+      "end_seconds": 6317,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "8. Valentine Kiss",
+      "title_canonical": "バレンタイン・キッス",
+      "original_artist": "国生さゆり with おニャン子クラブ",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_dd3d40c3e0",
+      "start_seconds": 6745,
+      "end_seconds": 7001,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "9. Suzume",
+      "title_canonical": "すずめ",
+      "original_artist": "RADWIMPS feat. 十明",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_4d581ff709",
+      "start_seconds": 7211,
+      "end_seconds": 7453,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "10. Guitar To Kodoku To Aoi Hoshi",
+      "title_canonical": "ギターと孤独と蒼い惑星",
+      "original_artist": "結束バンド",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_61b141b110",
+      "start_seconds": 7558,
+      "end_seconds": 7801,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "11. Fuwa Fuwa Time",
+      "title_canonical": "ふわふわ時間",
+      "original_artist": "放課後ティータイム",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_ff9563559e",
+      "start_seconds": 7949,
+      "end_seconds": 8202,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "12. One Last Kiss",
+      "title_canonical": "One Last Kiss",
+      "original_artist": "宇多田ヒカル",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_736446eedb",
+      "start_seconds": 8414,
+      "end_seconds": 8640,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "13. Bokusatsu Tenshi Dokuro-chan",
+      "title_canonical": "撲殺天使ドクロちゃん",
+      "original_artist": "ドクロちゃん (千葉紗子)",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 1085,
+      "title_zh_tw": "夢境開場與日本駕車約會啟程",
+      "summary_zh_tw": "在車內睡醒後展開情人節角色扮演，提及換了粉紅色新車並前往日本餐廳。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1350,
+      "end_seconds": 1635,
+      "title_zh_tw": "車內閒聊與新車外觀吐槽",
+      "summary_zh_tw": "邊喝綠色蔬果汁邊與約會對象鬥嘴，調侃車色與豆腐店塗裝。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1894,
+      "end_seconds": 2130,
+      "title_zh_tw": "車程雜談與頻道點歌",
+      "summary_zh_tw": "聊到今年歌單以日文歌為主的原因，並假裝無聊要求唱一首歌來賠罪。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2358,
+      "end_seconds": 2554,
+      "title_zh_tw": "行車安全叮嚀與下首歌預告",
+      "summary_zh_tw": "提醒駕駛專心看路、調整音量，並迎接抵達餐廳前的經典歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2854,
+      "end_seconds": 3687,
+      "title_zh_tw": "抵達家庭餐廳與店員插曲",
+      "summary_zh_tw": "停車進入家庭餐廳後遇到神祕店員「IRyK」，點餐時因豆腐玩笑引爆怒氣而高歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 3910,
+      "end_seconds": 4311,
+      "title_zh_tw": "點餐與等待美食上桌",
+      "summary_zh_tw": "點了米蘭風多利亞與烤蝸牛佛卡夏套餐，在餐點過燙時決定先唱一首歌等待降溫。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 4511,
+      "end_seconds": 5419,
+      "title_zh_tw": "用餐完畢、天價帳單與逃單事件",
+      "summary_zh_tw": "大快朵頤後約會對象獨自去結帳卻發現帳單高達 350 元且信用卡過期，只好倉皇逃離餐廳。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 5714,
+      "end_seconds": 6090,
+      "title_zh_tw": "贈送手工巧克力香蕉",
+      "summary_zh_tw": "回到車上後送上親手製作的黑巧克力與草莓巧克力香蕉，卻差點讓駕駛噎到。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 6317,
+      "end_seconds": 6745,
+      "title_zh_tw": "回贈蔬菜花束與前往驚喜地點",
+      "summary_zh_tw": "收到比去年更茂盛的綠色蔬菜花束，隨即餵給對方吃並準備抵達戶外演出地點。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 7001,
+      "end_seconds": 7211,
+      "title_zh_tw": "街頭戶外演出準備",
+      "summary_zh_tw": "下車來到街頭音箱與吉他前，預告獻唱兩首樂團風格歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 7801,
+      "end_seconds": 7949,
+      "title_zh_tw": "返程車內回顧約會",
+      "summary_zh_tw": "結束街頭表演上車準備回家，回味今年終於順利開到各處約會的樂趣。",
+      "clips": []
+    },
+    {
+      "chapter_index": 12,
+      "start_seconds": 8202,
+      "end_seconds": 8414,
+      "title_zh_tw": "揭穿偷藏蔬菜花束與安可點歌",
+      "summary_zh_tw": "發現後座藏著沒吃完的蔬菜花束後進入安可懲罰曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 13,
+      "start_seconds": 8640,
+      "end_seconds": 9262,
+      "title_zh_tw": "飛車追逐、監獄結局與道別",
+      "summary_zh_tw": "餐廳店員追上來討債引發飛車追逐，最終因逃單在監獄裡度過情人節並向觀眾道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b027",
+  "source_generated_at": "2026-12-14T10:55:00Z"
+}

@@ -1,0 +1,548 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "5OJOogjnk6s",
+  "channel_id": "UCqm3BQLlJfvkTsX_hvm0UmA",
+  "channel_name": "Tsunomaki Watame",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】第８５回！わためぇ Night Fever!!【角巻わため/ホロライブ４期生】",
+  "published_at": "2022-05-29T19:02:31Z",
+  "duration_seconds": 20049,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Tsunomaki Watame"
+  ],
+  "stream_summary_zh_tw": "角卷綿芽舉辦第 85 回「わためぇ Night Fever!!」歌回直播，開場先回顧個人演唱會重播與近況，接著演唱 15 首橫跨 J-POP、動畫歌曲與 Hololive 原創曲的作品，包含〈LOVE LOVE LOVE〉、〈Envy Baby〉、〈おちゃめ機能〉、〈殘響散歌〉、〈WEATHER HACKERS〉、〈曇天羊〉等，並為五月壽星獻唱生日快樂歌，後半段則進行 Super Chat 感謝。",
+  "track_count": 15,
+  "playable_track_count": 15,
+  "talk_chapter_count": 2,
+  "clip_count": 20,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_c5a908b0e2",
+      "start_seconds": 886,
+      "end_seconds": 1071,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "LOVE LOVE LOVE",
+      "title_canonical": "LOVE LOVE LOVE",
+      "original_artist": "DREAMS COME TRUE",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_9fd3dc8825",
+      "start_seconds": 1273,
+      "end_seconds": 1408,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "エンヴィーベイビー",
+      "title_canonical": "エンヴィーベイビー",
+      "original_artist": "Kanaria",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_a85d626173",
+      "start_seconds": 1574,
+      "end_seconds": 1820,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "おちゃめ機能",
+      "title_canonical": "おちゃめ機能",
+      "original_artist": "ゴジマジP",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_dd16b2fbf8",
+      "start_seconds": 2076,
+      "end_seconds": 2276,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "残響散歌",
+      "title_canonical": "残響散歌",
+      "original_artist": "Aimer",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_4a1d9387e3",
+      "start_seconds": 2751,
+      "end_seconds": 3007,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "今宵、月が見えずとも",
+      "title_canonical": "今宵、月が見えずとも",
+      "original_artist": "ポルノグラフィティ",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_7b4f319c89",
+      "start_seconds": 3181,
+      "end_seconds": 3366,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "もののけ姫",
+      "title_canonical": "もののけ姫",
+      "original_artist": "米良美一",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_7e0b416681",
+      "start_seconds": 3485,
+      "end_seconds": 3721,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "A Perfect Sky",
+      "title_canonical": "A Perfect Sky",
+      "original_artist": "BONNIE PINK",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_1e1ab47c5e",
+      "start_seconds": 3929,
+      "end_seconds": 4128,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "きこえ",
+      "title_canonical": "きこえ",
+      "original_artist": "童田明治 (Rain Drops)",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_5dc1d6a038",
+      "start_seconds": 4624,
+      "end_seconds": 4958,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ダイアモンド クレバス",
+      "title_canonical": "ダイアモンド クレバス",
+      "original_artist": "シェリル・ノーム starring May'n",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_d7ea9bfe59",
+      "start_seconds": 5358,
+      "end_seconds": 5681,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "WEATHER HACKERS",
+      "title_canonical": "WEATHER HACKERS",
+      "original_artist": "桐生ココ",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_bcb844bacb",
+      "start_seconds": 5874,
+      "end_seconds": 6281,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "純恋歌",
+      "title_canonical": "純恋歌",
+      "original_artist": "湘南乃風",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_a3dd6f93de",
+      "start_seconds": 6572,
+      "end_seconds": 6798,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ウィーアー!",
+      "title_canonical": "ウィーアー!",
+      "original_artist": "きただにひろし",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "OF_pJaC6VIk",
+          "title": "We Are! the Singing Hololive Members.(MAD)",
+          "channel_name": "Clips Video Hololive JP",
+          "published_at": null,
+          "duration_seconds": 240,
+          "source_start_seconds": 6572,
+          "attach_type": "track",
+          "track_index": 12,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_8b4452cffd",
+      "start_seconds": 7346,
+      "end_seconds": 7583,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "曇天羊",
+      "title_canonical": "曇天羊",
+      "original_artist": "角巻わため feat. Mori Calliope",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_78ac3a827f",
+      "start_seconds": 7871,
+      "end_seconds": 8096,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "気分上々↑↑",
+      "title_canonical": "気分上々↑↑",
+      "original_artist": "mihimaru GT",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_8040faa800",
+      "start_seconds": 8203,
+      "end_seconds": 8268,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Happy Birthday to You",
+      "title_canonical": "Happy Birthday to You",
+      "original_artist": "Traditional",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "獻給五月壽星觀眾",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 886,
+      "title_zh_tw": "開場與演唱會重播回顧",
+      "summary_zh_tw": "綿芽進行第 85 回歌回開場，並聊到個人演唱會重播與近期活動。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 8682,
+      "end_seconds": 20048,
+      "title_zh_tw": "Super Chat 感謝讀信",
+      "summary_zh_tw": "歌唱環節結束後閱讀觀眾的 Super Chat 並聊天收尾。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "07Dm65yBcGk",
+      "title": "治癒系的WTM想混黑道?不只是烙狠話一點都不可怕,連拳頭聲聽起來都...很好吃的樣子www【角巻わため/Watame】【hololive/ホロライブ】【VTuber中文字幕】",
+      "channel_name": "偶像撿到槍【じぇんだうちゃん】翻訳切り抜き",
+      "published_at": null,
+      "duration_seconds": 110,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "0_s6wYlOxGM",
+      "title": "Watame and Ui-Mama Were Surprised Maimoto Was So Popular On-Stage 【ENG Sub/Hololive/Nijisanji】",
+      "channel_name": "Vtube Tengoku",
+      "published_at": null,
+      "duration_seconds": 54,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "1Z9t2JZUVp0",
+      "title": "羊大叔認證?! 居然連綿芽都覺得超色的!!【角巻わため】【角卷綿芽】【Vtuber中文翻譯】",
+      "channel_name": "タク-ふーみ專門店",
+      "published_at": null,
+      "duration_seconds": 72,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "5wNtRWKzCKo",
+      "title": "新衣装のみこちがノーパンだと知って杞憂民になってしまうわため【角巻わため/ホロライブ/切り抜き】",
+      "channel_name": "ホロライブ研究所 / ホロライブ切り抜き",
+      "published_at": null,
+      "duration_seconds": 151,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "8h29ryShDjU",
+      "title": "メン限の内容がわためいとから流出し焦る角巻わため【ホロライブ切り抜き】",
+      "channel_name": "ホロライブ切り抜きヤマト",
+      "published_at": null,
+      "duration_seconds": 140,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "9S5bQ6n6sRs",
+      "title": "被剃毛!!被燒烤!!重生為彩虹綿友的艱辛路途【hololive中文】【Vtuber精華】【角巻わため】【角卷綿芽】",
+      "channel_name": "角卷Hippo",
+      "published_at": null,
+      "duration_seconds": 102,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "9rCqth1TMgM",
+      "title": "みこちの新衣装がノーパンでわたおじ化するわためぇ【角巻わため/ホロライブ切り抜き】",
+      "channel_name": "カットライブ / CutLive",
+      "published_at": null,
+      "duration_seconds": 66,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "D2BldqvLLG8",
+      "title": "龍が如くプレイで口悪わため宣言するも何故か新喜劇になる角巻わため【ホロライブ切り抜き/角巻わため】",
+      "channel_name": "ホロライブ切り抜き /みーちゃ",
+      "published_at": null,
+      "duration_seconds": 129,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "OwxSHmGBJEA",
+      "title": "ういママの『うい・おん・すてーじ』で自爆し危うく大惨事になるところだったわため【角巻わため/しぐれうい/ホロライブ/切り抜き】",
+      "channel_name": "ホロライブ研究所 / ホロライブ切り抜き",
+      "published_at": null,
+      "duration_seconds": 87,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "R6TkEIUkh5s",
+      "title": "Maimoto Felt Uneasy About Appearing In Ui's Live Event (Feat. Joe Rikiichi, Watame) [Eng Subs]",
+      "channel_name": "Yura",
+      "published_at": null,
+      "duration_seconds": 126,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "VEZga4DaVho",
+      "title": "【角巻わため】桐生ココの思い出の曲『純恋歌』を歌って涙をうかべるわため【ホロライブ/切り抜き/Vtuber】",
+      "channel_name": "ホロライブ切り抜き・憩いのひととき",
+      "published_at": null,
+      "duration_seconds": 238,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "WpqoZLqnM_M",
+      "title": "しぐれういの「うい・おん・すてーじ」の舞元啓介の登場で、とんでもない人気と歓声を見た角巻わため【ホロライブ切り抜き】",
+      "channel_name": "ホロライブ切り抜き速報",
+      "published_at": null,
+      "duration_seconds": 72,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "XIAERGkd9w8",
+      "title": "Watame learns that Miko doesn't wear any panties in her new outfit [Hololive/Eng sub]",
+      "channel_name": "Sushi Clips",
+      "published_at": null,
+      "duration_seconds": 42,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "l5uuaM9CZkY",
+      "title": "Watame Noticed Okayu Sounds Lewd When She Plays Games 【ENG Sub/Hololive】",
+      "channel_name": "Vtube Tengoku",
+      "published_at": null,
+      "duration_seconds": 67,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "oYSqcSj2HhU",
+      "title": "【建議耳機】聽到色貓玩法環的叫聲...馬上就開始學起來w 只是...差距很大www【角巻わため】【角卷綿芽】【猫又おかゆ】【貓又小粥】【Vtuber中文翻譯】",
+      "channel_name": "タク-ふーみ專門店",
+      "published_at": null,
+      "duration_seconds": 86,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "obdxJKVlQ94",
+      "title": "さくらみこの新衣装がパンツ履いてないことを知り、過去のソロライブで運営から指摘された事を思い出す角巻わため【ホロライブ切り抜き】",
+      "channel_name": "ホロライブ切り抜き速報",
+      "published_at": null,
+      "duration_seconds": 65,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "rsIS9IJhQYA",
+      "title": "好像對乳溝史考特很感興趣的大叔羊【hololive/角巻わため】",
+      "channel_name": "貼貼",
+      "published_at": null,
+      "duration_seconds": 58,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "sZKSqHcVuSE",
+      "title": "看到大叔出場的妒忌羊羊?! 還有個孤獨的大叔在休息室一個人打牌...【角巻わため】【角卷綿芽】【Vtuber中文翻譯】",
+      "channel_name": "タク-ふーみ專門店",
+      "published_at": null,
+      "duration_seconds": 84,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ukfK8QAVnm8",
+      "title": "残酷な現実に1つの希望を語る角巻わため【角巻わためホロライブ切り抜き】",
+      "channel_name": "ほろこれ[ホロライブ切り抜き]",
+      "published_at": null,
+      "duration_seconds": 128,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b047",
+  "source_generated_at": "2026-12-14T09:30:00Z"
+}

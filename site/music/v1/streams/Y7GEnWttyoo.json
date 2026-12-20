@@ -1,0 +1,411 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "Y7GEnWttyoo",
+  "channel_id": "UCWQtYtq9EOB4-I5P-3fh8lA",
+  "channel_name": "Otonose Kanade",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【歌枠】うたう♪【音乃瀬奏】#hololiveDEV_IS #ReGLOSS",
+  "published_at": "2024-01-17T12:10:54Z",
+  "duration_seconds": 3541,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Otonose Kanade"
+  ],
+  "stream_summary_zh_tw": "本場為音乃瀬奏約一小時的個人歌回直播，共演唱 9 首日語歌曲，涵蓋 VOCALOID 經典曲、多首動畫主題曲與 J-POP 熱門曲；曲間穿插分享珍珠奶茶、新麥克風設備更換心得、追番話題，並在結尾宣傳個人與 ReGLOSS 翻唱作品。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 4,
+  "clip_count": 15,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_a63fc8764b",
+      "start_seconds": 351,
+      "end_seconds": 541,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "いかないで / Ikanaide",
+      "title_canonical": "いかないで",
+      "original_artist": "想太",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "KtV_sFghnHw",
+          "title": "【歌詞付き】いかないで(Ikanaide)・想太(Sohta)【音乃瀬奏/歌枠(2024/1/17)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 191,
+          "source_start_seconds": 351,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_cea364447a",
+      "start_seconds": 626,
+      "end_seconds": 868,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "白金ディスコ / Platinum Disco",
+      "title_canonical": "白金ディスコ",
+      "original_artist": "阿良々木月火(井口裕香)",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "QEs0NCWCvMQ",
+          "title": "【歌詞付き】白金ディスコ(platinum disco)・阿良々木月火(araragitsukihi)【音乃瀬奏/歌枠(2024/1/17)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 243,
+          "source_start_seconds": 626,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_12006cec48",
+      "start_seconds": 1032,
+      "end_seconds": 1228,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "勇者 / Yuusha",
+      "title_canonical": "勇者",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "mO0t3f7qSGc",
+          "title": "【歌詞付き】勇者(TheBrave)・YOASOBI【音乃瀬奏/歌枠(2024/1/17)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 193,
+          "source_start_seconds": 1032,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_6fc2108d23",
+      "start_seconds": 1351,
+      "end_seconds": 1537,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "クラクラ / Kura Kura",
+      "title_canonical": "クラクラ",
+      "original_artist": "Ado",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "SjvDt_2tjWA",
+          "title": "【歌詞付き】クラクラ(KuraKura)・Ado【音乃瀬奏/歌枠(2024/1/17)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 189,
+          "source_start_seconds": 1351,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_122a0dc0be",
+      "start_seconds": 1638,
+      "end_seconds": 1833,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "花になって / Be a flower",
+      "title_canonical": "花になって",
+      "original_artist": "緑黄色社会",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "PguV8eIWb5U",
+          "title": "【歌詞付き】花になって(HananiNatte)・緑黄色社会(ryokuoushokushakai)【音乃瀬奏/歌枠(2024/1/17)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 197,
+          "source_start_seconds": 1638,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "TnB4tAr0eUg",
+          "title": "花になって - 緑黄色社会【音乃瀬奏】【歌回中文翻譯】",
+          "channel_name": "Fir3k0",
+          "published_at": null,
+          "duration_seconds": 198,
+          "source_start_seconds": 1638,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_78ac3a827f",
+      "start_seconds": 2019,
+      "end_seconds": 2243,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "気分上々↑↑ / Kibun Joujou↑↑(Feeling Good↑↑)",
+      "title_canonical": "気分上々↑↑",
+      "original_artist": "mihimaru GT",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "Mts-d-c1No4",
+          "title": "【歌詞付き】気分上々↑↑(Kibunjojo↑↑)・mihimaru GT【音乃瀬奏/歌枠(2024/1/17)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 227,
+          "source_start_seconds": 2019,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_0029f1c9e8",
+      "start_seconds": 2357,
+      "end_seconds": 2546,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "KICK BACK",
+      "title_canonical": "KICK BACK",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "SnvjKzzAPhY",
+          "title": "【歌詞付き】KICK BACK・米津玄師(YonezuKenshi)【音乃瀬奏/歌枠(2024/1/17)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 193,
+          "source_start_seconds": 2357,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_4dc526b546",
+      "start_seconds": 2706,
+      "end_seconds": 2940,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "紅蓮華 / Gurenge",
+      "title_canonical": "紅蓮華",
+      "original_artist": "LiSA",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "WoYgMy8a0wE",
+          "title": "【歌詞付き】紅蓮華(gurenge)・LiSA【音乃瀬奏/歌枠(2024/1/17)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 234,
+          "source_start_seconds": 2706,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_86e66f7444",
+      "start_seconds": 3122,
+      "end_seconds": 3323,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "STONE OCEAN",
+      "title_canonical": "STONE OCEAN",
+      "original_artist": "ichigo from 岸田教団&THE明星ロケッツ",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "U3xA2T99BvM",
+          "title": "【歌詞付き】STONE OCEAN・ichigo from 岸田教団&THE明星ロケッツ【音乃瀬奏/歌枠(2024/1/17)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 204,
+          "source_start_seconds": 3122,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 350,
+      "title_zh_tw": "開場問候、珍珠奶茶與新麥克風設備",
+      "summary_zh_tw": "向觀眾問候並分享今天買了大杯巧克力珍珠奶茶讓心情大好，接著介紹更換了工作室推薦的新麥克風線材，以及原本白色支架撐不住麥克風重量而改買新支架的趣事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 869,
+      "end_seconds": 1031,
+      "title_zh_tw": "談〈白金ディスコ〉讀音與《物語系列》動畫",
+      "summary_zh_tw": "聊到小時候常聽〈白金ディスコ〉卻一直唸錯歌名讀音，並笑說一直想補《物語系列》動畫卻因為觀看順序太複雜而遲遲沒有開始。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1834,
+      "end_seconds": 2018,
+      "title_zh_tw": "版權開放心得與《藥師少女的獨語》",
+      "summary_zh_tw": "開心分享〈花になって〉終於完成版權登錄能在歌回演唱，並提到前一天剛開始看《藥師少女的獨語》覺得相當有趣，打算下播後繼續追。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 3324,
+      "end_seconds": 3541,
+      "title_zh_tw": "翻唱作品宣傳與結尾道別",
+      "summary_zh_tw": "宣傳 ReGLOSS 頻道翻唱的〈STONE OCEAN〉與個人最新翻唱〈My Dearest〉，預告每週三晚間 8 點的固定歌回並向觀眾道別。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "2x1PCNSbx2o",
+      "title": "시작부터 저세상 텐션이었던 오토노세 카나데 [ 홀로라이브 ]",
+      "channel_name": "라플라스最強伝説🛸💜",
+      "published_at": null,
+      "duration_seconds": 154,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "4BLnCfq7dKA",
+      "title": "【1時間耐久 / 作業用BGM】音乃瀬奏の歌枠メドレー Vol.2【ホロライブ】",
+      "channel_name": "WiTo",
+      "published_at": null,
+      "duration_seconds": 3673,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Dfq2kFxziYI",
+      "title": "いきなり1人2役で喋り出したりテンション高めな音乃瀬奏の歌枠雑談まとめw #ホロライブ #ホロライブ切り抜き #音乃瀬奏 #regloss",
+      "channel_name": "リコーダー【音乃瀬奏切り抜きチャンネル】",
+      "published_at": null,
+      "duration_seconds": 500,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ijtk41Y8XBQ",
+      "title": "為了最強裝備可以拿出多大的勇氣?|「馬麻~為什麼那個姊接到處去別人家翻東西呀?」「 噓...不要看!那可是勇者大人呀!」【hololive精華】【Vtuber剪輯】【音乃瀬奏】",
+      "channel_name": "PM Park【Vtuber剪輯】",
+      "published_at": null,
+      "duration_seconds": 614,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "l9G9ciqWuog",
+      "title": "跟著兔田Pekora一起看Minecraft這次大改版更新了什麼!直接實地走訪和挑戰新內容|※內含大量解說|探索寶庫開箱抽獎、全新武器...【hololive精華】【Vtuber剪輯】【兎田ぺこら】",
+      "channel_name": "PM Park【Vtuber剪輯】",
+      "published_at": null,
+      "duration_seconds": 1046,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b002",
+  "source_generated_at": "2026-12-14T05:03:00Z"
+}

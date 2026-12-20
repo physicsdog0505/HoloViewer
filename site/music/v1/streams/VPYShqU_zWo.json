@@ -1,0 +1,495 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "VPYShqU_zWo",
+  "channel_id": "UCt9H_RpQzhxzlyBxFqrdHqA",
+  "channel_name": "Fuwawa Abyssgard / Mococo Abyssgard",
+  "group": "EN",
+  "member_status": "active",
+  "title": "【FUWAMOCO ROCK N' RAWR PARTY】end summer with a splash ♪ #FWMCbeats 【夏ソング縛り】",
+  "published_at": "2024-09-29T05:03:31Z",
+  "duration_seconds": 13936,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "FUWAMOCO",
+    "Fuwawa Abyssgard",
+    "Mococo Abyssgard"
+  ],
+  "stream_summary_zh_tw": "FUWAMOCO（フワワ與モココ）的夏日歌曲限定歌回「ROCK N' RAWR PARTY」，共演唱 14 首（含安可曲）充滿夏日氣息的日系偶像、昭和歌謠與原創曲，包含〈シーズン・イン・ザ・サン〉、〈はじめての夏〉、〈チュッ! 夏パ〜ティ〉、〈RIDE ON TIME〉、〈ハッピーサマーウェディング〉、〈LolitA☆Strawberry in summer〉、〈渚のシンドバッド〉、〈恋のバカンス〉、〈Born to be \"BAU\"DOL☆★〉、〈ワニとシャンプー〉、〈Everyday、カチューシャ〉、〈secret base ～君がくれたもの～〉與〈夏祭り〉，最後以〈Born to be \"BAU\"DOL☆★〉作為安可曲，並於後半段進行 Super Chat 感謝。",
+  "track_count": 14,
+  "playable_track_count": 14,
+  "talk_chapter_count": 2,
+  "clip_count": 16,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_af87f96358",
+      "start_seconds": 500,
+      "end_seconds": 750,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "シーズン・イン・ザ・サン",
+      "title_canonical": "シーズン・イン・ザ・サン",
+      "original_artist": "TUBE",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_7eb79bac25",
+      "start_seconds": 897,
+      "end_seconds": 1216,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "はじめての夏",
+      "title_canonical": "はじめての夏",
+      "original_artist": "UNDER17",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_aabb8660d5",
+      "start_seconds": 1510,
+      "end_seconds": 1740,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "チュッ! 夏パ〜ティ",
+      "title_canonical": "チュッ! 夏パ〜ティ",
+      "original_artist": "三人祭",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_678b1d4702",
+      "start_seconds": 2000,
+      "end_seconds": 2280,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "RIDE ON TIME",
+      "title_canonical": "RIDE ON TIME",
+      "original_artist": "山下達郎",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_f0b6fee392",
+      "start_seconds": 2540,
+      "end_seconds": 2850,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ハッピーサマーウェディング",
+      "title_canonical": "ハッピーサマーウェディング",
+      "original_artist": "モーニング娘。",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_4a7e69f88b",
+      "start_seconds": 3050,
+      "end_seconds": 3332,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "LolitA☆Strawberry in summer",
+      "title_canonical": "LolitA☆Strawberry in summer",
+      "original_artist": "SweetS",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_05ea8b36fe",
+      "start_seconds": 3970,
+      "end_seconds": 4180,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "渚のシンドバッド",
+      "title_canonical": "渚のシンドバッド",
+      "original_artist": "ピンク・レディー",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_dd0acb7e32",
+      "start_seconds": 4280,
+      "end_seconds": 4480,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "恋のバカンス",
+      "title_canonical": "恋のバカンス",
+      "original_artist": "ザ・ピーナッツ",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_ff0bec88e6",
+      "start_seconds": 4610,
+      "end_seconds": 4880,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Born to be \"BAU\"DOL☆★",
+      "title_canonical": "Born to be \"BAU\"DOL☆★",
+      "original_artist": "FUWAMOCO",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_5e54cce457",
+      "start_seconds": 5150,
+      "end_seconds": 5420,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ワニとシャンプー",
+      "title_canonical": "ワニとシャンプー",
+      "original_artist": "ももいろクローバーZ",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_4d66ed6dd9",
+      "start_seconds": 5580,
+      "end_seconds": 5880,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Everyday、カチューシャ",
+      "title_canonical": "Everyday、カチューシャ",
+      "original_artist": "AKB48",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_61943005f8",
+      "start_seconds": 6210,
+      "end_seconds": 6520,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "secret base ～君がくれたもの～",
+      "title_canonical": "secret base ～君がくれたもの～",
+      "original_artist": "ZONE",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_fe6510e93b",
+      "start_seconds": 6621,
+      "end_seconds": 6920,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "夏祭り",
+      "title_canonical": "夏祭り",
+      "original_artist": "Whiteberry",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_ff0bec88e6",
+      "start_seconds": 7210,
+      "end_seconds": 7480,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Born to be \"BAU\"DOL☆★",
+      "title_canonical": "Born to be \"BAU\"DOL☆★",
+      "original_artist": "FUWAMOCO",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": "Encore",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 500,
+      "title_zh_tw": "開場問候與夏日派對主題介紹",
+      "summary_zh_tw": "FUWAMOCO 向觀眾問候，說明本次「ROCK N' RAWR PARTY」夏日限定歌回的規則與主題。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 7480,
+      "end_seconds": 13936,
+      "title_zh_tw": "安可後感言與 Super Chat 感謝",
+      "summary_zh_tw": "安可曲演唱完畢後與觀眾聊天，並逐一讀出與感謝直播中的 Super Chat。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "1KzeRAVytPE",
+      "title": "【Romaji lyrics】夏祭り(Natsu matsuri)・Whiteberry【FUWAMOCO/stream(2024/9/29)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 222,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "7k1NOxzawdI",
+      "title": "【Romaji lyrics】LolitA☆Strawberry in summer・SweetS【FUWAMOCO/stream(2024/9/29)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 266,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "BrWUzlaPpUE",
+      "title": "【English lyrics】secret base~君がくれたもの(Kimi ga Kureta Mono)~・ZONE【FUWAMOCO/stream(2024/9/29)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 292,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "GTKR5yULB74",
+      "title": "【Romaji lyrics】Everyday、カチューシャ(Everyday, Kachuusha)・AKB48【FUWAMOCO/stream(2024/9/29)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 293,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "JvKUFVWe-u8",
+      "title": "【English lyrics】Born to be \"BAU\"DOL☆★・FUWAMOCO【FUWAMOCO/stream(2024/9/29)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 213,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "NaodOBaQ_Ic",
+      "title": "【Romaji lyrics】RIDE ON TIME・山下達郎(YamashitaTatsuro)【FUWAMOCO/stream(2024/9/29)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 290,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "YB7lXtRvbpU",
+      "title": "【ホロライブ切り抜き】リスナーに謎のマウントを取るモコちゃんw【FUWAMOCO フワモコ】",
+      "channel_name": "初風",
+      "published_at": null,
+      "duration_seconds": 64,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "aI7nIzWz-N4",
+      "title": "【English lyrics】渚のシンドバッド(Nagisa no Sindbad)・ピンク・レディー(Pink Lady)【FUWAMOCO/stream(2024/9/29)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 151,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "dFVkxzHqBL4",
+      "title": "【Romaji lyrics】はじめての夏(Hajimete no Natsu)・UNDER17【FUWAMOCO/stream(2024/9/29)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 321,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "gkHVokgpHMk",
+      "title": "【Romaji lyrics】ワニとシャンプー(Wani to Shampoo)・ももいろクローバーZ(MomoiroCloverZ)【FUWAMOCO/stream(2024/9/29)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 243,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "hLORNoA100Y",
+      "title": "【English lyrics】シーズン・イン・ザ・サン(Season in the Sun)・TUBE【FUWAMOCO/stream(2024/9/29)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 239,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "iZB2JPx2Mdk",
+      "title": "Mococo is TOO teasable... #fuwamoco #hololive #hololiveen",
+      "channel_name": "zurc ズーク",
+      "published_at": null,
+      "duration_seconds": 19,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "nk0aFUwRGzM",
+      "title": "【Romaji lyrics】ハッピーサマーウェディング(Happy Summer Wedding)・モーニング娘。(MorningMusume)【FUWAMOCO/stream(2024/9/29)",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 277,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "sM7kPKwC5So",
+      "title": "【English lyrics】恋のバカンス(Koi no Vacance)・ザ・ピーナッツ(The Peanuts)【FUWAMOCO/stream(2024/9/29)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 161,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "uSiXZu-n2TY",
+      "title": "【Romaji lyrics】チュッ!夏パ〜ティ(Chu!Natsu Party)・三人祭(Sanninmatsuri)【FUWAMOCO/stream(2024/9/29)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 223,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "u_P3zt66No0",
+      "title": "Mococo is TOO teasable... [hololive / fuwamoco]",
+      "channel_name": "zurc ズーク",
+      "published_at": null,
+      "duration_seconds": 50,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w3-b014",
+  "source_generated_at": "2026-12-14T05:35:00Z"
+}

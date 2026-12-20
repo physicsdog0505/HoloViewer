@@ -1,0 +1,278 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "8XLbxSEeObY",
+  "channel_id": "UCDqI2jOz0weumE8s7paEk6g",
+  "channel_name": "Robocosan",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【幻の歌】新衣装お披露目後に自宅３Dの体が動かなくなるボクの幻の歌枠【ホロライブ/ロボ子さん】",
+  "published_at": "2021-06-05T08:16:43Z",
+  "duration_seconds": 13135,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "partial_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Robocosan"
+  ],
+  "stream_summary_zh_tw": "本場為蘿蔔子在公開新衣裝後因自宅 3D 模型身體無法動彈而意外展開的長時間歌回兼雜談，共演唱十四首曲目（含多首 きくお、Ado 與動畫歌曲），後半段進行大量會員與超級留言感謝雜談。",
+  "track_count": 14,
+  "playable_track_count": 14,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_474e4e5a5f",
+      "start_seconds": 526,
+      "end_seconds": 726,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "爆笑",
+      "title_canonical": "爆笑",
+      "original_artist": "syudou",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_7947ed93e2",
+      "start_seconds": 982,
+      "end_seconds": 1237,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "怪物",
+      "title_canonical": "怪物",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_ea82fe7be6",
+      "start_seconds": 1531,
+      "end_seconds": 1763,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "愛して愛して愛して",
+      "title_canonical": "愛して愛して愛して",
+      "original_artist": "きくお",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_8d17bf61db",
+      "start_seconds": 2315,
+      "end_seconds": 2568,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ギラギラ",
+      "title_canonical": "ギラギラ",
+      "original_artist": "Ado",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_797f1e86ee",
+      "start_seconds": 3070,
+      "end_seconds": 3303,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヴァンパイア",
+      "title_canonical": "ヴァンパイア",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_d0fa6d73c7",
+      "start_seconds": 3582,
+      "end_seconds": 3845,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "紅蓮の弓矢",
+      "title_canonical": "紅蓮の弓矢",
+      "original_artist": "Linked Horizon",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_79e7f1c82f",
+      "start_seconds": 4663,
+      "end_seconds": 4874,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "踊",
+      "title_canonical": "踊",
+      "original_artist": "Ado",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_aed98194d8",
+      "start_seconds": 5786,
+      "end_seconds": 6045,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "白日",
+      "title_canonical": "白日",
+      "original_artist": "King Gnu",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_3da1b4ffa6",
+      "start_seconds": 6598,
+      "end_seconds": 6935,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "イエスタデイ",
+      "title_canonical": "イエスタデイ",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_e69001ccd0",
+      "start_seconds": 7320,
+      "end_seconds": 7575,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "しかばねの踊り",
+      "title_canonical": "しかばねの踊り",
+      "original_artist": "きくお",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_a6c05abb5b",
+      "start_seconds": 7673,
+      "end_seconds": 7803,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "君はできない子",
+      "title_canonical": "君はできない子",
+      "original_artist": "きくお",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_05ad54b3a0",
+      "start_seconds": 8169,
+      "end_seconds": 8405,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "不明（きくお楽曲）",
+      "title_canonical": "不明（きくお楽曲）",
+      "original_artist": "きくお",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_bb441fe076",
+      "start_seconds": 9265,
+      "end_seconds": 9545,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "クピドゥレビュー",
+      "title_canonical": "クピドゥレビュー",
+      "original_artist": "悠木碧",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_4ce25898cc",
+      "start_seconds": 9805,
+      "end_seconds": 10035,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Los! Los! Los!",
+      "title_canonical": "Los! Los! Los!",
+      "original_artist": "ターニャ・デグレチャフ (CV：悠木碧)",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": "途中セリフアレンジあり",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 526,
+      "title_zh_tw": "開場說明與 3D 設備狀況",
+      "summary_zh_tw": "說明新衣裝公開後自宅 3D 身體無法正常移動的狀況並展開歌回。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 7803,
+      "end_seconds": 8169,
+      "title_zh_tw": "想不起歌名的曲目與洗手間休息",
+      "summary_zh_tw": "試圖回想一首早期的快嘴歌曲未果，隨後短暫離席去洗手間並迅速回歸。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 10035,
+      "end_seconds": 13135,
+      "title_zh_tw": "超級留言與新會員感謝雜談",
+      "summary_zh_tw": "結束演唱後讀念大量超級留言與會員加入通知，聊到 3D 企劃、新周邊規劃、電腦設備與整理房間等近況。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b079",
+  "source_generated_at": "2026-12-14T10:15:00Z"
+}

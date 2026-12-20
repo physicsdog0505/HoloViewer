@@ -1,0 +1,652 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "iYjjKmBok9o",
+  "channel_id": "UChAnqc_AY5_I3Px5dig3X1Q",
+  "channel_name": "Inugami Korone",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【復活！ただいまの会】歌うよ～！",
+  "published_at": "2021-06-05T14:16:38Z",
+  "duration_seconds": 7067,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Inugami Korone"
+  ],
+  "stream_summary_zh_tw": "本場為戌神沁音休養後的回歸紀念歌回，全場共演唱十五首跨越懷舊金曲、經典動畫主題曲、童謠與個人原創曲的多元曲目，氣氛溫馨熱鬧。",
+  "track_count": 15,
+  "playable_track_count": 15,
+  "talk_chapter_count": 2,
+  "clip_count": 28,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_6642330f10",
+      "start_seconds": 855,
+      "end_seconds": 1120,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "LOVE & JOY",
+      "title_canonical": "LOVE & JOY",
+      "original_artist": "木村由姫",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_be9132c6fa",
+      "start_seconds": 1244,
+      "end_seconds": 1492,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "残酷な天使のテーゼ",
+      "title_canonical": "残酷な天使のテーゼ",
+      "original_artist": "高橋洋子",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_4b94a2869a",
+      "start_seconds": 1637,
+      "end_seconds": 1880,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ゲラゲラポーのうた",
+      "title_canonical": "ゲラゲラポーのうた",
+      "original_artist": "キング・クリームソーダ",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_b83e104362",
+      "start_seconds": 2013,
+      "end_seconds": 2308,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "メテオ",
+      "title_canonical": "メテオ",
+      "original_artist": "じょん",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": "途中やり直しあり",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_24ff5d285e",
+      "start_seconds": 2457,
+      "end_seconds": 2695,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夢をかなえてドラえもん",
+      "title_canonical": "夢をかなえてドラえもん",
+      "original_artist": "mao",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_fb5f9d8e64",
+      "start_seconds": 2900,
+      "end_seconds": 3050,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ラムのラブソング",
+      "title_canonical": "ラムのラブソング",
+      "original_artist": "松谷祐子",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_b1b1ef525b",
+      "start_seconds": 3100,
+      "end_seconds": 3276,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "少年期",
+      "title_canonical": "少年期",
+      "original_artist": "武田鉄矢",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_2c4da3a778",
+      "start_seconds": 3346,
+      "end_seconds": 3606,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Don't say \"lazy\"",
+      "title_canonical": "Don't say \"lazy\"",
+      "original_artist": "桜高軽音部",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_274cd27e9a",
+      "start_seconds": 3700,
+      "end_seconds": 3985,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "traveling",
+      "title_canonical": "traveling",
+      "original_artist": "宇多田ヒカル",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_fa8ef4fd30",
+      "start_seconds": 4187,
+      "end_seconds": 4410,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "木綿のハンカチーフ",
+      "title_canonical": "木綿のハンカチーフ",
+      "original_artist": "太田裕美",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_5580776190",
+      "start_seconds": 4665,
+      "end_seconds": 4887,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "時の流れに身をまかせ",
+      "title_canonical": "時の流れに身をまかせ",
+      "original_artist": "テレサ・テン",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_cf9d0d7ea9",
+      "start_seconds": 4943,
+      "end_seconds": 5116,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "とんでったバナナ",
+      "title_canonical": "とんでったバナナ",
+      "original_artist": "童謡",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_ecc8dca950",
+      "start_seconds": 5445,
+      "end_seconds": 5652,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ころねの最凶天災☆わんだふぉー♡わーるど",
+      "title_canonical": "ころねの最凶天災☆わんだふぉー♡わーるど",
+      "original_artist": "戌神ころね",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "5vHDq4DiI0M",
+          "title": "しれっと ファンを傷付ける戌神ころね",
+          "channel_name": "切り抜きすぎて",
+          "published_at": null,
+          "duration_seconds": 60,
+          "source_start_seconds": 5445,
+          "attach_type": "track",
+          "track_index": 13,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "64NJtTwV0ik",
+          "title": "【Hololive中字/復活!戌神ころね】沁音狗勾的回歸! 今天是什麼樣的結局!?",
+          "channel_name": "アカネ焼肉屋 Hololive中字翻譯",
+          "published_at": null,
+          "duration_seconds": 154,
+          "source_start_seconds": 5445,
+          "attach_type": "track",
+          "track_index": 13,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "7muqvqrrbsk",
+          "title": "抓 ★ 到 ☆ 你 ★ 囉 ❤【戌神ころね】",
+          "channel_name": "單推人【野兔】【飯糰】【雪民】【座員】【眷屬】【船員】【スバ友】",
+          "published_at": null,
+          "duration_seconds": 10,
+          "source_start_seconds": 5445,
+          "attach_type": "track",
+          "track_index": 13,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "AX-ma51nQE4",
+          "title": "【戌神ころね/戌神沁音】緊張的麵包狗決定懲罰說風涼話的觀眾【Hololive精華/中日字幕】",
+          "channel_name": "猫やんけ",
+          "published_at": null,
+          "duration_seconds": 52,
+          "source_start_seconds": 5445,
+          "attach_type": "track",
+          "track_index": 13,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "HI6OoVmJDeE",
+          "title": "【Hololive】沁音帶著她的新玩具(?)回來了【戌神沁音/戌神ころね】",
+          "channel_name": "米凱胡烤起來【ミケフ切り抜きch】",
+          "published_at": null,
+          "duration_seconds": 44,
+          "source_start_seconds": 5445,
+          "attach_type": "track",
+          "track_index": 13,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "JyF1YE9e5dw",
+          "title": "【6/5】ホロライブの昨日の見所まとめてみました【大空スバル・獅白ぼたん・夏色まつり・天音かなた・兎田ぺこら・潤羽るしあ・戌神ころね・桐生ココ・ロボ子・雪花ラミィ・白上フブキ/ホロライブ切り抜き】",
+          "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+          "published_at": null,
+          "duration_seconds": 733,
+          "source_start_seconds": 5445,
+          "attach_type": "track",
+          "track_index": 13,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "YJuHRyrE9jg",
+          "title": "【ホロライブ切り抜き】 復活したてでも相変わらず狂気が垣間見えるころねの配信w【戌神ころね/ホロライブゲーマーズ】",
+          "channel_name": "ホロライブ切り抜き部",
+          "published_at": null,
+          "duration_seconds": 277,
+          "source_start_seconds": 5445,
+          "attach_type": "track",
+          "track_index": 13,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "bfR_eSjvdkA",
+          "title": "図らずとも心がシンクロしてしまうおかころがてぇてぇ【猫又おかゆ・戌神ころね/ホロライブ切り抜き】",
+          "channel_name": "R A",
+          "published_at": null,
+          "duration_seconds": 257,
+          "source_start_seconds": 5445,
+          "attach_type": "track",
+          "track_index": 13,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "c1K4Q2pAOdE",
+          "title": "【Hololive】似乎有點煩惱的狗狗,這名稱要寫\"最喜歡小粥的沁音的歌曲列表\"呢?還是\"喜歡小粥的歌曲列表\"...哪一個才好呢?【戌神沁音/おかころ/貓狗貼貼/沁粥貼貼/OkaKoro】",
+          "channel_name": "RainLove雨雨",
+          "published_at": null,
+          "duration_seconds": 96,
+          "source_start_seconds": 5445,
+          "attach_type": "track",
+          "track_index": 13,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "sqCh9g5bXkk",
+          "title": "【戌神ころね】沁音才沒有錯呢【hololive中文翻譯】",
+          "channel_name": "MBO",
+          "published_at": null,
+          "duration_seconds": 47,
+          "source_start_seconds": 5445,
+          "attach_type": "track",
+          "track_index": 13,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_a47aaf4c29",
+      "start_seconds": 5754,
+      "end_seconds": 6015,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "SUNNY DAY SONG",
+      "title_canonical": "SUNNY DAY SONG",
+      "original_artist": "μ's",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_d50e922ed2",
+      "start_seconds": 6132,
+      "end_seconds": 6308,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "キン肉マンGo Fight!",
+      "title_canonical": "キン肉マンGo Fight!",
+      "original_artist": "串田アキラ",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 855,
+      "title_zh_tw": "回歸開場與近況報告",
+      "summary_zh_tw": "向大家宣告回歸，感謝粉絲的關心並分享休養期間的心情。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 6308,
+      "end_seconds": 7066,
+      "title_zh_tw": "終場感謝與雜談",
+      "summary_zh_tw": "演唱完十五首歌曲後與觀眾閒聊並致謝道別。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "-QoaXAcjWV8",
+      "title": "Korone nooo",
+      "channel_name": "MomonKusa",
+      "published_at": null,
+      "duration_seconds": 36,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "06n74VNDwFU",
+      "title": "Botan Scream, Pekora the Job Seeker, Botan and Weird Flying Dragon, Korone Caught You",
+      "channel_name": "subartapov",
+      "published_at": null,
+      "duration_seconds": 234,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "1D_ztTFjStU",
+      "title": "Короне задушила зрителя и скрылась с места преступления! [Hololive RU SUB]",
+      "channel_name": "Chotto!",
+      "published_at": null,
+      "duration_seconds": 117,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "4K98EejgcLg",
+      "title": "OkaKoro: Singing Stream Relay",
+      "channel_name": "Pentao ⬠",
+      "published_at": null,
+      "duration_seconds": 595,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "DLqp8RrIZTk",
+      "title": "Are you okay?",
+      "channel_name": "Clozt Hololive Clips Compilations",
+      "published_at": null,
+      "duration_seconds": 45,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Dnrwdp34Eb4",
+      "title": "Korone Shows Off Her New Toys During Her Welcome Back Stream [Eng Sub/Hololive]",
+      "channel_name": "JShay Translations (ジェイ・シェイ)",
+      "published_at": null,
+      "duration_seconds": 153,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "M3o_cPR08_Y",
+      "title": "OkaKoro is TeeTee! [Korone's Return]",
+      "channel_name": "TeeTee Clipper [💛]",
+      "published_at": null,
+      "duration_seconds": 180,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Rsw8tMv6stQ",
+      "title": "【6月第1週】今週のホロライブセンシティブまとめ【2021/5/30〜6/5】",
+      "channel_name": "Vつべの助かる切り抜き",
+      "published_at": null,
+      "duration_seconds": 862,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Z1nGzGkOz10",
+      "title": "ころね「ちゃーべりん♪」【戌神ころね/Traveling/ホロライブ切り抜き】",
+      "channel_name": "ホロライブ切り抜き/なめたけ",
+      "published_at": null,
+      "duration_seconds": 132,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "c13_iYfq5AA",
+      "title": "\"traveling\"がちゃーべりんなころさん+ドラえもんのマネ【ホロライブ切り抜き/戌神ころね】",
+      "channel_name": "Vを切り抜くネズミ",
+      "published_at": null,
+      "duration_seconds": 353,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "cHyeCLSHvzc",
+      "title": "【Hololive】Korone Killed Us",
+      "channel_name": "Hololive Posting",
+      "published_at": null,
+      "duration_seconds": 103,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "dsPWuSQZ3WQ",
+      "title": "何度聞いても『ちゃ~べりん』に聞こえるころさんの『traveling』【戌神ころね】【歌ってみた】",
+      "channel_name": "ビーバー【Vtuber切り抜き】",
+      "published_at": null,
+      "duration_seconds": 348,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "fGtcCmNpTkM",
+      "title": "【Hololive】Korone use Violence to squeeze 'Yubi' from Listeners ｢Eng Sub｣",
+      "channel_name": "Puddinghime (Holo Clip Archive)",
+      "published_at": null,
+      "duration_seconds": 171,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "hIcz81tEPcw",
+      "title": "【白上フブキ/戌神ころね】LOVE & JOY【ホロライブ切り抜き】",
+      "channel_name": "Another One",
+      "published_at": null,
+      "duration_seconds": 258,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "hgKyL1ACuBM",
+      "title": "【黒上フブキ/大神ミオ/猫又おかゆ/戌神ころね】ゲーマーズで残酷な天使のテーゼ (Cruel Angel's Thesis)【ホロライブ切り抜き】",
+      "channel_name": "Another One",
+      "published_at": null,
+      "duration_seconds": 252,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "qnZdm1TdRNE",
+      "title": "【Pekora / Korone】mad dog of GAMERS",
+      "channel_name": "tian nya",
+      "published_at": null,
+      "duration_seconds": 10,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "rPpKfL1RJsk",
+      "title": "Korone Sings Meteor / メテオ [Inugami Korone]",
+      "channel_name": "TeeTee Clipper [💛]",
+      "published_at": null,
+      "duration_seconds": 181,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "toPOn9upOws",
+      "title": "Korone abused and bullied listener-san (as usual)",
+      "channel_name": "Garybalt ch.",
+      "published_at": null,
+      "duration_seconds": 113,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b079",
+  "source_generated_at": "2026-12-14T10:15:00Z"
+}

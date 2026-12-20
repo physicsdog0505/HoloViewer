@@ -1,0 +1,166 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "0k_KoWZL40o",
+  "channel_id": "UC9p_lqQ0FEDz327Vgf5JwqA",
+  "channel_name": "Koseki Bijou",
+  "group": "EN",
+  "member_status": "active",
+  "title": "【ARCHIVED KARAOKE + SONG RELEASE】Unlocking Prism Magic!",
+  "published_at": "2024-10-07T01:10:04Z",
+  "duration_seconds": 7506,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "partial_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Koseki Bijou"
+  ],
+  "stream_summary_zh_tw": "古石碧珠（Koseki Bijou）以「Unlocking Prism Magic!」為主題的魔法少女變身色彩歌回，依彩虹色彩分段演唱多首動畫與 hololive 歌曲，已確認其中 6 首曲目。",
+  "track_count": 6,
+  "playable_track_count": 6,
+  "talk_chapter_count": 0,
+  "clip_count": 3,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_66e89bbc15",
+      "start_seconds": 1550,
+      "end_seconds": 1822,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Every Heart -ミンナノキモチ-",
+      "title_canonical": "Every Heart -ミンナノキモチ-",
+      "original_artist": "BoA",
+      "singers": [
+        "Koseki Bijou"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_3bb6d1d0de",
+      "start_seconds": 2620,
+      "end_seconds": 2934,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Magia",
+      "title_canonical": "Magia",
+      "original_artist": "Kalafina",
+      "singers": [
+        "Koseki Bijou"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_eac50d726e",
+      "start_seconds": 3712,
+      "end_seconds": 4070,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Abyss",
+      "title_canonical": "Abyss",
+      "original_artist": "YUNGBLUD",
+      "singers": [
+        "Koseki Bijou"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_c34d85feb4",
+      "start_seconds": 5512,
+      "end_seconds": 5860,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "瞬間ハートビート",
+      "title_canonical": "瞬間ハートビート",
+      "original_artist": "ReGLOSS",
+      "singers": [
+        "Koseki Bijou"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_c44bed3f91",
+      "start_seconds": 6621,
+      "end_seconds": 6856,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Breaking Dimensions",
+      "title_canonical": "Breaking Dimensions",
+      "original_artist": "hololive English",
+      "singers": [
+        "Koseki Bijou"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "c_5ZEe7ZV7Y",
+          "title": "Biboo Loses It After She Got Trapped..【Koseki Bijou / HoloEN】",
+          "channel_name": "Rei Clips HololiveEn",
+          "published_at": null,
+          "duration_seconds": 69,
+          "source_start_seconds": 6621,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_22f5f4f105",
+      "start_seconds": 6949,
+      "end_seconds": 7141,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Catch You Catch Me",
+      "title_canonical": "Catch You Catch Me",
+      "original_artist": "グミ",
+      "singers": [
+        "Koseki Bijou"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [],
+  "clips": [
+    {
+      "clip_video_id": "UFBtscV7pTI",
+      "title": "俗投魔法少女七形態!同一場直播出包了兩次w【Koseki Bijou】【hololive-EN】【中英字幕】",
+      "channel_name": "DD烤肉MAN",
+      "published_at": null,
+      "duration_seconds": 391,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ptgsu4T3LMs",
+      "title": "Koseki Bijou Sings - Sorairo Days (Tengen Toppa Gurren Lagann)",
+      "channel_name": "Flameium Ch.",
+      "published_at": null,
+      "duration_seconds": 260,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w3-b009",
+  "source_generated_at": "2026-12-14T04:01:00Z"
+}

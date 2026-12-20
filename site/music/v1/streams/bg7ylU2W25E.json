@@ -1,0 +1,622 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "bg7ylU2W25E",
+  "channel_id": "UCIBY1ollUsauvVi4hW4cumw",
+  "channel_name": "Sakamata Chloe",
+  "group": "JP",
+  "member_status": "affiliate",
+  "title": "【singing】歌枠Let's do it!!!!【沙花叉クロヱ/ホロライブ】",
+  "published_at": "2021-12-18T14:51:22Z",
+  "duration_seconds": 5842,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Sakamata Chloe"
+  ],
+  "stream_summary_zh_tw": "沙花叉クロヱ回應觀眾點歌舉辦的深夜歌回，以過去未唱成的〈ふわふわ時間〉與〈ブルーバード〉揭開序幕成功雪恥，接連獻唱〈CITRUS〉、〈蝶々結び〉、〈One Last Kiss〉、〈レディメイド〉、〈if...〉、〈天ノ弱〉、無換氣挑戰〈ワールズエンド・ダンスホール〉、〈VALENTI〉與〈丸の内サディスティック〉共 11 首曲目；後段雖遇 YouTube 伺服器轉圈緩衝仍重連完成壓軸演出。",
+  "track_count": 11,
+  "playable_track_count": 11,
+  "talk_chapter_count": 12,
+  "clip_count": 24,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_61b141b110",
+      "start_seconds": 505,
+      "end_seconds": 743,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ふわふわ時間",
+      "title_canonical": "ふわふわ時間",
+      "original_artist": "放課後ティータイム",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_20e2fe7f10",
+      "start_seconds": 930,
+      "end_seconds": 1154,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ブルーバード",
+      "title_canonical": "ブルーバード",
+      "original_artist": "いきものがかり",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "gf16IWz57Q4",
+          "title": "【中日字幕】ブルーバード (青鳥/Blue Bird)【沙花叉クロヱ/Sakamata Chloe/ホロライブ/Hololive】【Vtuber 中文翻譯】",
+          "channel_name": "Fir3k0",
+          "published_at": null,
+          "duration_seconds": 222,
+          "source_start_seconds": 930,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_f18e6c19b6",
+      "start_seconds": 1398,
+      "end_seconds": 1642,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "CITRUS",
+      "title_canonical": "CITRUS",
+      "original_artist": "Da-iCE",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": "記憶模糊版（うろ覚え）",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_50c24bf7bb",
+      "start_seconds": 1870,
+      "end_seconds": 2163,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "蝶々結び",
+      "title_canonical": "蝶々結び",
+      "original_artist": "Aimer",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "00mRUV8l0mk",
+          "title": "【ホロライブ/切り抜き】蝶々結び/Aimer【沙花叉クロヱ】",
+          "channel_name": "ひなん【ホロライブ切り抜き】",
+          "published_at": null,
+          "duration_seconds": 303,
+          "source_start_seconds": 1870,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_ff9563559e",
+      "start_seconds": 2462,
+      "end_seconds": 2714,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "One Last Kiss",
+      "title_canonical": "One Last Kiss",
+      "original_artist": "宇多田ヒカル",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "K3QO3LqY3E4",
+          "title": "【中日字幕】One Last Kiss【沙花叉クロヱ/Sakamata Chloe/ホロライブ/Hololive】【Vtuber 中文翻譯】",
+          "channel_name": "Fir3k0",
+          "published_at": null,
+          "duration_seconds": 254,
+          "source_start_seconds": 2462,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_6bc2188e23",
+      "start_seconds": 2930,
+      "end_seconds": 3167,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "レディメイド",
+      "title_canonical": "レディメイド",
+      "original_artist": "Ado",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "BtNm_o9lkBk",
+          "title": "【中日字幕】レディメイド (Ready Made)【沙花叉クロヱ/Sakamata Chloe/ホロライブ/Hololive】【Vtuber 中文翻譯】",
+          "channel_name": "Fir3k0",
+          "published_at": null,
+          "duration_seconds": 243,
+          "source_start_seconds": 2930,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "g4l8q9qRXPI",
+          "title": "Sakamata Chloe's so cool singing Ready Made (Ado)",
+          "channel_name": "【Hololive TL】Holo for you",
+          "published_at": null,
+          "duration_seconds": 95,
+          "source_start_seconds": 2930,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "wfbyzftn5Ek",
+          "title": "Chloe entra en pánico al notar que su micrófono no está silenciado【Hololive Sub Español】",
+          "channel_name": "Yogurt Clips",
+          "published_at": null,
+          "duration_seconds": 97,
+          "source_start_seconds": 2930,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_039ee87361",
+      "start_seconds": 3450,
+      "end_seconds": 3664,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "if...",
+      "title_canonical": "if...",
+      "original_artist": "DA PUMP",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "yR8hCNR5tJs",
+          "title": "ラップの癖が強過ぎる沙花叉クロヱ/if...",
+          "channel_name": "ホロライブ切り抜き / 灯clip",
+          "published_at": null,
+          "duration_seconds": 219,
+          "source_start_seconds": 3450,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_b7f5d268d8",
+      "start_seconds": 3915,
+      "end_seconds": 4114,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "天ノ弱",
+      "title_canonical": "天ノ弱",
+      "original_artist": "164",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "x5PiRFLyNvo",
+          "title": "【ホロライブ切り抜き】もう待てないので、すいちゃんとさかまたの歌枠コラボを「天ノ弱」で妄想してみた【星街すいせい/沙花叉クロヱ】",
+          "channel_name": "みにホロ!",
+          "published_at": null,
+          "duration_seconds": 188,
+          "source_start_seconds": 3915,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_33c49799c1",
+      "start_seconds": 4288,
+      "end_seconds": 4487,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ワールズエンド・ダンスホール",
+      "title_canonical": "ワールズエンド・ダンスホール",
+      "original_artist": "wowaka",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "gGkVp71G5dc",
+          "title": "【中日字幕】ワールズエンド・ダンスホール (World's End Dancehall)【沙花叉クロヱ/Sakamata Chloe/ホロライブ/Hololive】【Vtuber 中文翻譯】",
+          "channel_name": "Fir3k0",
+          "published_at": null,
+          "duration_seconds": 210,
+          "source_start_seconds": 4288,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_31772e279e",
+      "start_seconds": 4642,
+      "end_seconds": 4987,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "VALENTI",
+      "title_canonical": "VALENTI",
+      "original_artist": "BoA",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": "中途因 YouTube 緩衝而重唱副歌段",
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_09e1faec1b",
+      "start_seconds": 5325,
+      "end_seconds": 5696,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "丸の内サディスティック",
+      "title_canonical": "丸の内サディスティック",
+      "original_artist": "椎名林檎",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": "中途因 YouTube 不穩重連後補唱後段",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 98,
+      "end_seconds": 500,
+      "title_zh_tw": "開場音軌漏音插曲與歌回方針說明",
+      "summary_zh_tw": "開播前試唱聲音意外漏出讓本人大驚，隨後說明為保護喉嚨僅在後會唸紅 Super Chat，並預告第一首要雪恥〈ふわふわ時間〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 744,
+      "end_seconds": 920,
+      "title_zh_tw": "雪恥成功感想與下一首預告",
+      "summary_zh_tw": "開心終於順利唱完〈ふわふわ時間〉，緊接著準備演唱上次也錯過的〈ブルーバード〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1155,
+      "end_seconds": 1390,
+      "title_zh_tw": "應援彈幕顏色、水族館壽司與 TikTok 話題",
+      "summary_zh_tw": "談及歌回觀眾自發刷起紅黑愛心應援，並分享從 TikTok 無伴奏翻唱認識〈CITRUS〉的經過。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1643,
+      "end_seconds": 1850,
+      "title_zh_tw": "發聲訓練近況與 Aimer 點歌",
+      "summary_zh_tw": "說明之前報名發聲訓練但因僅開白天時段而作罷，搬家後想再重新學習，接著準備演唱觀眾熱烈點播的〈蝶々結び〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2164,
+      "end_seconds": 2451,
+      "title_zh_tw": "Aimer 選曲感言與《福音戰士》話題",
+      "summary_zh_tw": "感謝大家肯定，惋惜部分 Aimer 曲目受限版權無法演唱，接著介紹宇多田光〈One Last Kiss〉並聊起還沒去看《新·福音戰士劇場版:│▌》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2715,
+      "end_seconds": 2913,
+      "title_zh_tw": "歌詞賞析與歌唱節奏確認",
+      "summary_zh_tw": "稱讚宇多田光獨特的歌詞魅力，並詢問觀眾今天歌回的談話與唱歌節奏是否合適。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 3171,
+      "end_seconds": 3431,
+      "title_zh_tw": "翻唱表現與 DA PUMP 回憶",
+      "summary_zh_tw": "聊到對原曲的敬意與個人唱腔拿捏，並回憶小時候常聽阿姨播放 DA PUMP 的〈if...〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 3673,
+      "end_seconds": 3910,
+      "title_zh_tw": "妹妹聲線趣事與 Vocaloid 情懷",
+      "summary_zh_tw": "分享和妹妹一起泡澡時被說兩人聲音很像的趣事，接著介紹非常喜愛的 Vocaloid 經典曲〈天ノ弱〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 4122,
+      "end_seconds": 4270,
+      "title_zh_tw": "回應曲話題與無換氣挑戰預告",
+      "summary_zh_tw": "提及〈天ノ弱〉的回應曲〈エンドツリー〉，接著預告挑戰幾乎沒有換氣點的〈ワールズエンド・ダンスホール〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 4490,
+      "end_seconds": 4621,
+      "title_zh_tw": "喘息休息與懷舊世代選曲",
+      "summary_zh_tw": "笑稱唱完像剛做完激烈運動，接著選唱偏早期世代的寶兒代表作〈VALENTI〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 4993,
+      "end_seconds": 5304,
+      "title_zh_tw": "YouTube 轉圈緩衝狀況與壓軸曲決定",
+      "summary_zh_tw": "確認自家網路正常、問題出在 YouTube 伺服器不穩，決定以〈丸の内サディスティック〉作為壓軸收尾。",
+      "clips": []
+    },
+    {
+      "chapter_index": 12,
+      "start_seconds": 5697,
+      "end_seconds": 5810,
+      "title_zh_tw": "結尾感言與明日 Duolingo 預告",
+      "summary_zh_tw": "感謝觀眾陪伴完成本場歌回，預告另開紅 SC 感謝會以及隔天早上 10 點的 Duolingo 英文學習直播後道別。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "2YfqxfnGqIM",
+      "title": "【噁】一週不洗澡的虎鯨你還愛嗎❓(°ω°;)這珍貴的姊妹共浴聲音檔應該與全世界分享【Hololive中文】【沙花叉克蘿耶/沙花叉クロヱ】",
+      "channel_name": "【けいじ】宝鐘海賊団浮気一味",
+      "published_at": null,
+      "duration_seconds": 123,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "39g6ppt6yNI",
+      "title": "オフモードで素が出ちゃったシーンまとめ【あたし呼び/ミュート忘れ/ホロライブ切り抜き】",
+      "channel_name": "Vつべの助かる切り抜き",
+      "published_at": null,
+      "duration_seconds": 634,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "930xYrcQYeY",
+      "title": "【PON】開場忘記關MIC的聲音全被觀眾聽見...真不愧是天才虎鯨ww【沙花叉クロヱ】【Hololive/ホロライブ】【vtuber中文字幕】",
+      "channel_name": "Hololive大好き台湾勢",
+      "published_at": null,
+      "duration_seconds": 109,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "E95lZZ5VaV0",
+      "title": "【声そっくり!?】ホロメンの“家族の声\"が聞ける 親フラ&家族出演まとめ【ホロライブ 切り抜き】",
+      "channel_name": "Vつべの助かる切り抜き",
+      "published_at": null,
+      "duration_seconds": 1023,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "OVfeRa_NXmg",
+      "title": "【比較】最強可愛い決定戦、ぐらVSクロヱ!【日本語/ホロライブ/切り抜き】",
+      "channel_name": "【活動休止】春雨 / ホロライブENを和訳切り抜きch",
+      "published_at": null,
+      "duration_seconds": 528,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "O_qatKjCOq4",
+      "title": "Chloe panics after she notices that her mic is not muted [Hololive]",
+      "channel_name": "Sushi Clips",
+      "published_at": null,
+      "duration_seconds": 100,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "PC24XdAu8DI",
+      "title": "【Sakamata Chloe】Karaoke Medley 106 Songs - December-January Collections",
+      "channel_name": "GUSTI SDY",
+      "published_at": null,
+      "duration_seconds": 25575,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "SgySyZA1Z0s",
+      "title": "マイクを切り忘れて素の声を晒してしまい、情緒がおかしくなる沙花叉クロヱ【ホロライブ 6期生 切り抜き/沙花叉クロヱ/holoX】",
+      "channel_name": "アイスティ",
+      "published_at": null,
+      "duration_seconds": 126,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ZPIJlIU12Cc",
+      "title": "【家人登場】Hololive成員的家人們登場,獻聲於各直播中場景合集--姐街、媽媽自立、鴨爸、兔媽【大空スバル/癒月ちょこ/沙花叉クロヱ/ラプラス・ダークネス/兎田ぺこら/星街すいせい/夏色まつり】",
+      "channel_name": "KenSanけんさん",
+      "published_at": null,
+      "duration_seconds": 1109,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ayKd9DhsO2Y",
+      "title": "【廢片】what does orca sound like 【沙花叉クロヱ】【vtuber】",
+      "channel_name": "回聲字幕組【エコー】",
+      "published_at": null,
+      "duration_seconds": 14,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "fE0wZUcYPrQ",
+      "title": "一緒にお風呂に入りボイスツイートをしたら声が似てると言われ驚いた汚姉ちゃんと妹叉w【ホロライブ切り抜き/沙花叉クロヱ】",
+      "channel_name": "ば一ちゃるこれくしょん",
+      "published_at": null,
+      "duration_seconds": 107,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "kNKijC2nsWU",
+      "title": "Chloe and her sister surprised when people saying their voice sound-alike [Hololive ENG Sub]",
+      "channel_name": "Virtualyzm",
+      "published_at": null,
+      "duration_seconds": 65,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "lX0l8oKBiUg",
+      "title": "Chloe streamed from The Bath With Her Little Sister   [ Hololive / Eng sub ]",
+      "channel_name": "Tako Sub [Hololive & VTuber clips]",
+      "published_at": null,
+      "duration_seconds": 114,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "sCKQmUTngQ4",
+      "title": "【ホロライブ】ホロメンの素が見れる!?恥ずかしい放送事故4選【切り抜き】",
+      "channel_name": "ホロライブまとめ屋さん",
+      "published_at": null,
+      "duration_seconds": 522,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "wOLElYY3aJE",
+      "title": "【ホロライブ/切り抜き】PONから始まる最高の歌枠【沙花叉クロヱ】",
+      "channel_name": "ひなん【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 125,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b062",
+  "source_generated_at": "2026-12-14T08:15:00Z"
+}

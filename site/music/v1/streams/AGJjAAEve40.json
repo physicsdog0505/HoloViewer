@@ -1,0 +1,190 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "AGJjAAEve40",
+  "channel_id": "UC5CwaMl1eIgY8h02uZw7u8A",
+  "channel_name": "Hoshimachi Suisei",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠/KARAOKE】流行りの曲から昔の曲まで！【ホロライブ / 星街すいせい】",
+  "published_at": "2021-03-29T15:19:20Z",
+  "duration_seconds": 4019,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Hoshimachi Suisei"
+  ],
+  "stream_summary_zh_tw": "星街彗星演唱從近期流行曲到懷舊經典共 8 首歌曲的歌回，以《福音戰士》宇多田光兩首主題曲開場，接續演唱 Ado、ZUTOMAYO、GARNET CROW、彭薇薇《廻轉企鵝罐》主題曲與《吉原哀歌》，尾聲暢談寶可夢大賽備戰心得。",
+  "track_count": 8,
+  "playable_track_count": 8,
+  "talk_chapter_count": 4,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_c43c81e2d5",
+      "start_seconds": 180,
+      "end_seconds": 442,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "桜流し",
+      "title_canonical": "桜流し",
+      "original_artist": "宇多田ヒカル",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_be35b72e44",
+      "start_seconds": 454,
+      "end_seconds": 743,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Beautiful World",
+      "title_canonical": "Beautiful World",
+      "original_artist": "宇多田ヒカル",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_8d17bf61db",
+      "start_seconds": 1021,
+      "end_seconds": 1274,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ギラギラ",
+      "title_canonical": "ギラギラ",
+      "original_artist": "Ado",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_9d3d80ce96",
+      "start_seconds": 1520,
+      "end_seconds": 1769,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "勘ぐれい",
+      "title_canonical": "勘ぐれい",
+      "original_artist": "ずっと真夜中でいいのに。",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_7f8211f16d",
+      "start_seconds": 1970,
+      "end_seconds": 2265,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "鯨",
+      "title_canonical": "鯨",
+      "original_artist": "Buzy",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_2d32da8e90",
+      "start_seconds": 2596,
+      "end_seconds": 2725,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "flying",
+      "title_canonical": "flying",
+      "original_artist": "GARNET CROW",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_f25b02ffc5",
+      "start_seconds": 2930,
+      "end_seconds": 3294,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ノルニル",
+      "title_canonical": "ノルニル",
+      "original_artist": "やくしまるえつこメトロオーケストラ",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_53aee4a75d",
+      "start_seconds": 3398,
+      "end_seconds": 3615,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "吉原ラメント",
+      "title_canonical": "吉原ラメント",
+      "original_artist": "亜沙 feat. 重音テト",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 179,
+      "title_zh_tw": "開場待機",
+      "summary_zh_tw": "開場畫面與準備。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 744,
+      "end_seconds": 1020,
+      "title_zh_tw": "EVA 感想與近況分享",
+      "summary_zh_tw": "分享觀看福音戰士系列的心得與低延遲直播設定。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 2266,
+      "end_seconds": 2595,
+      "title_zh_tw": "《鯨》幕後故事與早安家族話題",
+      "summary_zh_tw": "提到從角卷綿芽處借用伴奏的經過，以及過往在 SHOWROOM 唱歌的回憶。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 3616,
+      "end_seconds": 4018,
+      "title_zh_tw": "寶可夢大賽備戰雜談與謝幕",
+      "summary_zh_tw": "回顧今日 8 首選曲，暢談為隔日 hololive 寶可夢大賽培育隊伍的過程並預告 4 月周年 Live。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b085",
+  "source_generated_at": "2026-12-14T10:35:00Z"
+}

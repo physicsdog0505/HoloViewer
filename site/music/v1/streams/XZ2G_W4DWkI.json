@@ -1,0 +1,229 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "XZ2G_W4DWkI",
+  "channel_id": "UCqm3BQLlJfvkTsX_hvm0UmA",
+  "channel_name": "Tsunomaki Watame",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【#ホロライブクリスマス】歌枠リレー⛄Sing a song🎄【角巻わため/ホロライブ４期生】",
+  "published_at": "2020-12-25T15:06:17Z",
+  "duration_seconds": 1924,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Tsunomaki Watame"
+  ],
+  "stream_summary_zh_tw": "角卷綿芽於 2020 年聖誕節參與 Hololive 聖誕歌回接力，擔任倒數第二棒並交棒給壓軸的湊阿庫婭。整場雖然數度坦言非常緊張，仍誠意滿滿地演唱六首從熱血、演歌到動畫歌的名曲。",
+  "track_count": 6,
+  "playable_track_count": 6,
+  "talk_chapter_count": 6,
+  "clip_count": 4,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_c04e61bae1",
+      "start_seconds": 117,
+      "end_seconds": 369,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "T.M.Revolution - WHITE BREATH",
+      "title_canonical": "WHITE BREATH",
+      "original_artist": "T.M.Revolution",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_77d2bf7461",
+      "start_seconds": 425,
+      "end_seconds": 650,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "和田アキ子 - あの鐘を鳴らすのはあなた",
+      "title_canonical": "あの鐘を鳴らすのはあなた",
+      "original_artist": "和田アキ子",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_a2504531db",
+      "start_seconds": 687,
+      "end_seconds": 959,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ポルノグラフィティ - Hard Days, Holy Night",
+      "title_canonical": "Hard Days, Holy Night",
+      "original_artist": "ポルノグラフィティ",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_4eed0e6710",
+      "start_seconds": 967,
+      "end_seconds": 1173,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "あわてんぼうのサンタクロース",
+      "title_canonical": "あわてんぼうのサンタクロース",
+      "original_artist": null,
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_7ca830d88f",
+      "start_seconds": 1209,
+      "end_seconds": 1405,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "石川さゆり - 津軽海峡・冬景色",
+      "title_canonical": "津軽海峡・冬景色",
+      "original_artist": "石川さゆり",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "iGjn84Hho-U",
+          "title": "【歌枠切り抜き】津軽海峡冬景色/石川小百合-【角卷綿芽/角卷わため】【中日字幕】",
+          "channel_name": "キズナナkizunana.羊大",
+          "published_at": null,
+          "duration_seconds": 222,
+          "source_start_seconds": 1209,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_5dc1d6a038",
+      "start_seconds": 1495,
+      "end_seconds": 1831,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シェリル・ノーム starring May'n - ダイアモンドクレバス",
+      "title_canonical": "ダイアモンド クレバス",
+      "original_artist": "シェリル・ノーム starring May'n",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "lAFphZ9qUIs",
+          "title": "【角巻わため】ダイアモンドクレバス(歌枠切り抜き)",
+          "channel_name": "白菜【はくさい】小烤肉攤",
+          "published_at": null,
+          "duration_seconds": 350,
+          "source_start_seconds": 1495,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 21,
+      "end_seconds": 117,
+      "title_zh_tw": "開場問候與首曲導入",
+      "summary_zh_tw": "向聖誕夜仍守在直播前的觀眾打招呼，表示要以火熱的歌曲開場。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 371,
+      "end_seconds": 425,
+      "title_zh_tw": "坦言緊張與感謝支持",
+      "summary_zh_tw": "笑稱自己緊張到用力過猛，感謝大家加入會員、訂閱並陪伴度過聖誕夜。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 651,
+      "end_seconds": 687,
+      "title_zh_tw": "聖誕私心愛曲介紹",
+      "summary_zh_tw": "感謝觀眾聆聽名曲後，介紹一首自己很想在聖誕節唱給大家聽的色情塗鴉聖誕歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1175,
+      "end_seconds": 1209,
+      "title_zh_tw": "致謝斗內與溫差警告",
+      "summary_zh_tw": "感謝 Super Chat 與訂閱支持並提及 70 萬訂閱目標，接著預告下一首氣氛反差極大的演歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1410,
+      "end_seconds": 1495,
+      "title_zh_tw": "歌唱訓練心得與交棒湊阿庫婭",
+      "summary_zh_tw": "感嘆 30 分鐘過得飛快，分享透過聲樂訓練持續精進的決心，並宣布唱完最後一首後交棒給阿庫婭前輩。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 1832,
+      "end_seconds": 1912,
+      "title_zh_tw": "結尾感想與忘記發推趣事",
+      "summary_zh_tw": "感謝觀眾一路收聽，笑稱緊張到忘記發推特宣傳，但整體非常開心。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "fY53ou8iQ2A",
+      "title": "【Hololive】回到最初的原點  YAGOO的夢想實現了?年末的聖誕節12小時歌回接力!【歌枠/純切片】【ホロライブ】",
+      "channel_name": "Hololive台灣應援烤肉屋",
+      "published_at": null,
+      "duration_seconds": 6947,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "pdzmWqdKDnU",
+      "title": "ホロライブクリスマス歌リレー配信まとめ【ホロライブ切り抜き】",
+      "channel_name": "ば一ちゃるこれくしょん",
+      "published_at": null,
+      "duration_seconds": 327,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b094",
+  "source_generated_at": "2026-12-14T12:20:00Z"
+}

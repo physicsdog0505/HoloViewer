@@ -1,0 +1,408 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "4jvyLLCRI1A",
+  "channel_id": "UCqm3BQLlJfvkTsX_hvm0UmA",
+  "channel_name": "Tsunomaki Watame",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】第１０５回！わためぇ Night Fever!!【角巻わため/ホロライブ４期生】",
+  "published_at": "2023-06-18T15:37:58Z",
+  "duration_seconds": 8574,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Tsunomaki Watame"
+  ],
+  "stream_summary_zh_tw": "角巻綿芽第 105 回「わためぇ Night Fever!!」歌回，除了演唱多首動畫主題曲、Vocaloid 名曲與色情塗鴉作品外，也首度在個人歌回獻唱 4th fes 全體曲《Our Bright Parade》，並在安可換裝後帶來多首高能量舞曲與新原創曲《Fins》。",
+  "track_count": 13,
+  "playable_track_count": 13,
+  "talk_chapter_count": 13,
+  "clip_count": 5,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_a58bd48bc5",
+      "start_seconds": 5,
+      "end_seconds": 305,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "My song",
+      "title_canonical": "My song",
+      "original_artist": "角巻わため",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_711688ee7e",
+      "start_seconds": 824,
+      "end_seconds": 1102,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "プラネタリウム",
+      "title_canonical": "プラネタリウム",
+      "original_artist": "大塚愛",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_516da7f90d",
+      "start_seconds": 1294,
+      "end_seconds": 1504,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "可愛くてごめん",
+      "title_canonical": "可愛くてごめん",
+      "original_artist": "HoneyWorks feat. かぴ",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_aed0a9284c",
+      "start_seconds": 1674,
+      "end_seconds": 1895,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "お気に召すまま",
+      "title_canonical": "お気に召すまま",
+      "original_artist": "Eve",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "+4 Key 演唱",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_0a8ee526e7",
+      "start_seconds": 2507,
+      "end_seconds": 2781,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハロ／ハワユ",
+      "title_canonical": "ハロ／ハワユ",
+      "original_artist": "ナノウ feat. 初音ミク",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_0bcca684ac",
+      "start_seconds": 2962,
+      "end_seconds": 3230,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "いのち",
+      "title_canonical": "いのち",
+      "original_artist": "AZKi",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_7eb194c325",
+      "start_seconds": 3445,
+      "end_seconds": 3695,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヘミソフィア",
+      "title_canonical": "ヘミソフィア",
+      "original_artist": "坂本真綾",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_336a756599",
+      "start_seconds": 4010,
+      "end_seconds": 4252,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "THE DAY",
+      "title_canonical": "THE DAY",
+      "original_artist": "ポルノグラフィティ",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_0432370895",
+      "start_seconds": 4607,
+      "end_seconds": 4853,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ファンサ",
+      "title_canonical": "ファンサ",
+      "original_artist": "mona (CV：夏川椎菜)",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_1aa47a8f60",
+      "start_seconds": 5221,
+      "end_seconds": 5477,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Our Bright Parade",
+      "title_canonical": "Our Bright Parade",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_134c15b010",
+      "start_seconds": 6303,
+      "end_seconds": 6493,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "もぐもぐYUMMY！",
+      "title_canonical": "もぐもぐYUMMY！",
+      "original_artist": "猫又おかゆ",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "安可曲",
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_702100aa02",
+      "start_seconds": 6631,
+      "end_seconds": 6891,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ココロオドル",
+      "title_canonical": "ココロオドル",
+      "original_artist": "nobodyknows+",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "安可曲",
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_8dd01de00b",
+      "start_seconds": 7228,
+      "end_seconds": 7484,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Fins",
+      "title_canonical": "Fins",
+      "original_artist": "角巻わため",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "安可曲",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 305,
+      "end_seconds": 824,
+      "title_zh_tw": "開場問候與冷氣、火鍋話題",
+      "summary_zh_tw": "問候觀眾並展開第 105 回歌回，聊到天氣炎熱開冷氣睡覺、B'z 稻葉浩志訪談的護嗓與火鍋話題，以及當天吃的漢堡排。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1102,
+      "end_seconds": 1294,
+      "title_zh_tw": "聊梅田サイファー與久違的 Night Fever",
+      "summary_zh_tw": "分享最近愛聽的饒舌團體梅田サイファー歌曲，並感嘆距離上次以「わためぇ Night Fever!!」為題開唱已隔約一個月。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1504,
+      "end_seconds": 1674,
+      "title_zh_tw": "喉嚨狀態確認與挑戰《お気に召すまま》",
+      "summary_zh_tw": "表示當天喉嚨狀況不錯，決定嘗試練習一直想唱的 Eve 歌曲《お気に召すまま》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1895,
+      "end_seconds": 2507,
+      "title_zh_tw": "YouTube 轉圈卡頓與《ハロ／ハワユ》準備",
+      "summary_zh_tw": "遇到週日晚間常見的 YouTube 轉圈卡頓，喝茶並反覆調整下一首歌的伴奏音量，待狀況稍穩後開唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2781,
+      "end_seconds": 2962,
+      "title_zh_tw": "回應點歌挑選《いのち》",
+      "summary_zh_tw": "應觀眾點歌決定演唱 AZKi 的《いのち》，稍微試聽伴奏音量後開唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 3230,
+      "end_seconds": 3445,
+      "title_zh_tw": "推薦 AZKi 原曲與選曲幕後",
+      "summary_zh_tw": "推薦觀眾去聽 AZKi 本家的《いのち》，並笑談向卡拉OK App 許願色情塗鴉全曲卻因數量太多被退件的小插曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 3695,
+      "end_seconds": 4010,
+      "title_zh_tw": "挑選色情塗鴉《THE DAY》",
+      "summary_zh_tw": "從可用的色情塗鴉曲目中反覆斟酌，最後決定演唱《THE DAY》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 4252,
+      "end_seconds": 4607,
+      "title_zh_tw": "中場休息與《ファンサ》準備",
+      "summary_zh_tw": "預告再唱兩首進入安可，接著短暫離席去洗手間，回來喝茶塗護手霜後準備演唱偶像曲《ファンサ》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 4853,
+      "end_seconds": 5221,
+      "title_zh_tw": "試音與準備《Our Bright Parade》",
+      "summary_zh_tw": "表示終於拿到《Our Bright Parade》伴奏，在 YouTube 轉圈空檔調整好音量準備作為本篇壓軸。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 5477,
+      "end_seconds": 6303,
+      "title_zh_tw": "安可換裝與挑選安可三曲",
+      "summary_zh_tw": "離開座位換掉睡衣後回到舞台，聊到《強風オールバック》梗並挑定《もぐもぐYUMMY！》、《ココロオドル》與《Fins》作為安可曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 6493,
+      "end_seconds": 6631,
+      "title_zh_tw": "進入高能量舞曲《ココロオドル》",
+      "summary_zh_tw": "聊到《もぐもぐYUMMY！》可愛旋律下的驚人歌詞，接著邀請觀眾一起跟著《ココロオドル》起舞。",
+      "clips": []
+    },
+    {
+      "chapter_index": 12,
+      "start_seconds": 6891,
+      "end_seconds": 7228,
+      "title_zh_tw": "《Fins》有線電視播放感謝與試音",
+      "summary_zh_tw": "感謝觀眾回報在超市與拉麵店聽到《Fins》，微調伴奏音量後全力獻唱壓軸曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 13,
+      "start_seconds": 7484,
+      "end_seconds": 8573,
+      "title_zh_tw": "截圖時間、後續行程與翻唱預告",
+      "summary_zh_tw": "唱完後開放搞笑眉毛截圖時間，預告下週直播與連動計畫，並搶先透露 7 月 1 日預計公開包含西班牙語的官方 Remix 翻唱 MV，最後道晚安。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "4XlTO9Y-D28",
+      "title": "【角巻わため/切り抜き】矛盾点をツッコまれ笑顔で怒るわため【ホロライブ】#Shorts #角巻わため #vtuber  #ホロライブ切り抜き",
+      "channel_name": "わための研究室",
+      "published_at": null,
+      "duration_seconds": 41,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "6AhFOJO0fxI",
+      "title": "【いっき見】2023年8月面白人気切り抜き17選総集編【ホロライブ切り抜き / 角巻わため】",
+      "channel_name": "わための研究室",
+      "published_at": null,
+      "duration_seconds": 3318,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "JWv_crz0Nb8",
+      "title": "アイドルと褒められ嬉しくなり替え歌を披露するわためw【ホロライブ/切り抜き/推しの子】",
+      "channel_name": "VTuber速報",
+      "published_at": null,
+      "duration_seconds": 105,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "gz8wJAzMKok",
+      "title": "もしも京風オールバックを歌ってみたらこうなる【角巻わため/ホロライブ切り抜き】",
+      "channel_name": "わための研究室",
+      "published_at": null,
+      "duration_seconds": 56,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "kgRUK11nJkA",
+      "title": "【最新版】\"こらっ\"と怒るわためまとめ【角巻わため/ホロライブ切り抜き】",
+      "channel_name": "わための研究室",
+      "published_at": null,
+      "duration_seconds": 870,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b019",
+  "source_generated_at": "2026-12-14T09:44:00Z"
+}

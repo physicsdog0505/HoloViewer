@@ -1,0 +1,331 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "DiHB5voNt00",
+  "channel_id": "UC10wVt6hoQiwySRhz7RdOUA",
+  "channel_name": "hololive ReGLOSS",
+  "group": "Official",
+  "member_status": "official_group",
+  "title": "真夏のReGLOSSカラオケ！〜新曲披露もあるよ〜【#真夏のReGLOSS】",
+  "published_at": "2025-07-10T11:04:26Z",
+  "duration_seconds": 3683,
+  "category": "collab_karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Otonose Kanade",
+    "Ichijou Ririka",
+    "Juufuutei Raden",
+    "Todoroki Hajime"
+  ],
+  "stream_summary_zh_tw": "本場為每月10日「ReGLOSS之日」的盛夏主題3D卡拉OK歌回，由音乃瀨奏、一条莉々華、儒烏風亭らでん與轟はじめ四人共同出演。直播一開場即首度現場演唱第六張單曲〈ミッドサマーシトラス〉並分享MV拍攝感想與數位發行資訊，隨後展開結合觀眾問卷點歌的個人獨唱、雙人對唱與全員大合唱，共帶來十首充滿夏日氣息的曲目。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 11,
+  "clip_count": 3,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_56680bf984",
+      "start_seconds": 123,
+      "end_seconds": 345,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ミッドサマーシトラス / ReGLOSS",
+      "title_canonical": "ミッドサマーシトラス",
+      "original_artist": "ReGLOSS",
+      "singers": [
+        "Otonose Kanade",
+        "Ichijou Ririka",
+        "Juufuutei Raden",
+        "Todoroki Hajime"
+      ],
+      "version_note": "初披露",
+      "clips": [
+        {
+          "clip_video_id": "Cg7Yv69xveo",
+          "title": "笑いから始まったReGLOSS新曲のカラオケ 終始動きまくったはじめ番長【ホロライブ切り抜き/一条莉々華/音乃瀬奏/儒烏風亭らでん/轟はじめ】",
+          "channel_name": "ばんきちゃ【ホロライブ 轟はじめ切り抜き】",
+          "published_at": null,
+          "duration_seconds": 288,
+          "source_start_seconds": 123,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "Kb-ty0EOJK4",
+          "title": "笑いから始まったReGLOSS新曲のカラオケ 終始動きまくったはじめ番長【ホロライブ切り抜き/一条莉々華/音乃瀬奏/儒烏風亭らでん/轟はじめ】",
+          "channel_name": "ばんきちゃ【ホロライブ 轟はじめ切り抜き】",
+          "published_at": null,
+          "duration_seconds": 339,
+          "source_start_seconds": 123,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "e-LpbXrHcPc",
+          "title": "ririka's thoughts on ReGLOSS' 2nd anniversary【hololive/Ichijou Ririka】",
+          "channel_name": "little ghost",
+          "published_at": null,
+          "duration_seconds": 433,
+          "source_start_seconds": 123,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_e596a8d806",
+      "start_seconds": 780,
+      "end_seconds": 1055,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "真夏のSounds good！ / AKB48",
+      "title_canonical": "真夏のSounds good!",
+      "original_artist": "AKB48",
+      "singers": [
+        "Todoroki Hajime"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_b06c9f7e22",
+      "start_seconds": 1156,
+      "end_seconds": 1445,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "少女レイ / みきとP",
+      "title_canonical": "少女レイ",
+      "original_artist": "みきとP",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_e724462fba",
+      "start_seconds": 1502,
+      "end_seconds": 1773,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "HANABI / いきものがかり",
+      "title_canonical": "HANABI",
+      "original_artist": "いきものがかり",
+      "singers": [
+        "Ichijou Ririka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_702100aa02",
+      "start_seconds": 1825,
+      "end_seconds": 2070,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ココロオドル / nobodyknows+",
+      "title_canonical": "ココロオドル",
+      "original_artist": "nobodyknows+",
+      "singers": [
+        "Juufuutei Raden"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_b24a12352b",
+      "start_seconds": 2119,
+      "end_seconds": 2363,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "イケナイ太陽 / ORANGE RANGE",
+      "title_canonical": "イケナイ太陽",
+      "original_artist": "ORANGE RANGE",
+      "singers": [
+        "Ichijou Ririka",
+        "Todoroki Hajime"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_711688ee7e",
+      "start_seconds": 2436,
+      "end_seconds": 2745,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "プラネタリウム / 大塚愛",
+      "title_canonical": "プラネタリウム",
+      "original_artist": "大塚愛",
+      "singers": [
+        "Otonose Kanade",
+        "Juufuutei Raden"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_bf8a36a912",
+      "start_seconds": 2800,
+      "end_seconds": 3053,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "天体観測 / BUMP OF CHICKEN",
+      "title_canonical": "天体観測",
+      "original_artist": "BUMP OF CHICKEN",
+      "singers": [
+        "Otonose Kanade",
+        "Ichijou Ririka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_620bb8dc83",
+      "start_seconds": 3096,
+      "end_seconds": 3294,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夏色 / ゆず",
+      "title_canonical": "夏色",
+      "original_artist": "ゆず",
+      "singers": [
+        "Juufuutei Raden",
+        "Todoroki Hajime"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_a3dd6f93de",
+      "start_seconds": 3318,
+      "end_seconds": 3560,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ウィーアー！ / きただにひろし",
+      "title_canonical": "ウィーアー!",
+      "original_artist": "きただにひろし",
+      "singers": [
+        "Otonose Kanade",
+        "Ichijou Ririka",
+        "Juufuutei Raden",
+        "Todoroki Hajime"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 120,
+      "title_zh_tw": "開場準備與背景音樂",
+      "summary_zh_tw": "播放開場背景音樂，準備正式展開盛夏卡拉OK直播。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 346,
+      "end_seconds": 779,
+      "title_zh_tw": "開場問候與新曲MV感想分享",
+      "summary_zh_tw": "全員自我介紹並笑談開場黑白配失誤的趣事，逐一分享新曲〈ミッドサマーシトラス〉MV的感想與數位發行資訊，隨後移動至卡拉OK包廂點飲料準備開唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1056,
+      "end_seconds": 1155,
+      "title_zh_tw": "〈真夏のSounds good！〉唱後閒聊",
+      "summary_zh_tw": "成員稱讚轟はじめ熱力十足的即興舞蹈與選曲氛圍，並提到該曲來自觀眾問卷點歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1446,
+      "end_seconds": 1501,
+      "title_zh_tw": "〈少女レイ〉唱後好評與接棒",
+      "summary_zh_tw": "大家稱讚音乃瀨奏清澈的歌聲相當適合這首曲目，並由她指定下一位演唱者一条莉々華。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1774,
+      "end_seconds": 1824,
+      "title_zh_tw": "〈HANABI〉唱後感想與點歌緣由",
+      "summary_zh_tw": "成員稱讚一条莉々華的詮釋相當契合，她分享這是自己非常喜歡的動畫《BLEACH 死神》歌曲，接著由儒烏風亭らでん接棒演唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2071,
+      "end_seconds": 2118,
+      "title_zh_tw": "〈ココロオドル〉熱唱後談話",
+      "summary_zh_tw": "大家佩服儒烏風亭らでん獨自完成高能量饒舌曲目的爆發力，隨後決定進入雙人對唱環節。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 2364,
+      "end_seconds": 2435,
+      "title_zh_tw": "〈イケナイ太陽〉炒熱氣氛與休息提議",
+      "summary_zh_tw": "回顧兩人充滿魅力的舞台互動與平成夏曲氛圍，接著提議換一首節奏較舒緩的歌曲稍微降溫。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 2746,
+      "end_seconds": 2799,
+      "title_zh_tw": "〈プラネタリウム〉合唱感想與下首預告",
+      "summary_zh_tw": "眾人讚嘆兩人宛如正式演唱會般的深情合唱與擊掌互動，並決定延續星空主題迎接下一首雙人合唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 3054,
+      "end_seconds": 3095,
+      "title_zh_tw": "〈天体観測〉雙人合唱後互動",
+      "summary_zh_tw": "兩人分享邊唱邊即興走位跳舞的疲累與樂趣，並交棒給另外兩位成員帶來下一首夏日歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 3295,
+      "end_seconds": 3317,
+      "title_zh_tw": "準備進入四人壓軸合唱",
+      "summary_zh_tw": "剛結束演唱的兩人與全員會合，預告最後將由四位成員共同獻唱壓軸曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 3561,
+      "end_seconds": 3682,
+      "title_zh_tw": "新曲發行公告與下月直播預告",
+      "summary_zh_tw": "再次提醒新單曲〈ミッドサマーシトラス〉將於午夜數位發行，並公告下月 ReGLOSS 之日將改於 8 月 1 日播出，最後向觀眾道別結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w2-b017",
+  "source_generated_at": "2026-12-14T01:26:11Z"
+}

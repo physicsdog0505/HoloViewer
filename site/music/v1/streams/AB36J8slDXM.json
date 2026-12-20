@@ -1,0 +1,230 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "AB36J8slDXM",
+  "channel_id": "UC0TXe_LYZ4scaW2XMyi5_kw",
+  "channel_name": "AZKi",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【新年歌枠】2023年 新年のご挨拶＆歌い初め！Happy New Year【ホロライブ / AZKi】",
+  "published_at": "2023-01-03T12:06:53Z",
+  "duration_seconds": 3614,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "AZKi"
+  ],
+  "stream_summary_zh_tw": "AZKi 2023 年首場新年歌回，以明亮和風與勵志動畫歌曲為主軸共獻唱 8 首曲目，並穿插年末跨年演唱會白色新偶像服回顧、新年飲食趣事、開拓者吉祥物構想與 2023 年音樂活動抱負，尾聲為晚間常闇トワ 3 周年紀念 Live 應援並迎接兔年。",
+  "track_count": 8,
+  "playable_track_count": 8,
+  "talk_chapter_count": 9,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_3bdf65a216",
+      "start_seconds": 290,
+      "end_seconds": 530,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "回れ!雪月花",
+      "title_canonical": "回れ!雪月花",
+      "original_artist": "歌組雪月花",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_49e076ac12",
+      "start_seconds": 590,
+      "end_seconds": 837,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "千本桜",
+      "title_canonical": "千本桜",
+      "original_artist": "黒うさP feat. 初音ミク",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_a94c5a9e37",
+      "start_seconds": 950,
+      "end_seconds": 1222,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "春擬き",
+      "title_canonical": "春擬き",
+      "original_artist": "やなぎなぎ",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_77179301cf",
+      "start_seconds": 1455,
+      "end_seconds": 1771,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ETERNAL BLAZE",
+      "title_canonical": "ETERNAL BLAZE",
+      "original_artist": "水樹奈々",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_7338fe6e8d",
+      "start_seconds": 1910,
+      "end_seconds": 2170,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "CLEAR",
+      "title_canonical": "CLEAR",
+      "original_artist": "坂本真綾",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_0f813ae7f0",
+      "start_seconds": 2310,
+      "end_seconds": 2528,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Palette",
+      "title_canonical": "Palette",
+      "original_artist": "常闇トワ",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_1fa9fdfb78",
+      "start_seconds": 2841,
+      "end_seconds": 3094,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "愛言葉Ⅲ",
+      "title_canonical": "愛言葉Ⅲ",
+      "original_artist": "DECO*27",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_7df22f236a",
+      "start_seconds": 3260,
+      "end_seconds": 3509,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ぺこらんだむぶれいん!",
+      "title_canonical": "ぺこらんだむぶれいん!",
+      "original_artist": "兎田ぺこら",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 288,
+      "title_zh_tw": "新年問候與年末活動回顧",
+      "summary_zh_tw": "向開拓者拜年，回顧年末跨年演唱會的白色新偶像服與聖誕歌回，並預告今日準備了 8 首明亮和風曲目與晚間常闇トワ 3 周年紀念 Live。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 532,
+      "end_seconds": 588,
+      "title_zh_tw": "第一首曲後感想與下一首預告",
+      "summary_zh_tw": "分享唱完熱鬧開場曲的感想，並提到受到ときのそら振袖表演啟發而決定接著演唱「千本桜」。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 839,
+      "end_seconds": 948,
+      "title_zh_tw": "新年氛圍與音量確認",
+      "summary_zh_tw": "聊聊新年曲風與迎春意象，確認麥克風與伴奏音量平衡後，準備演唱迎合春季意境的「春擬き」。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1224,
+      "end_seconds": 1452,
+      "title_zh_tw": "過年飲食趣事與熱血曲預告",
+      "summary_zh_tw": "聊過年吃太多麻糬與橘子，以及除夕去超市買跨年蕎麥麵配料時魚板售罄只好改買鳴門卷的趣事，隨後切換至熱血曲風。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1773,
+      "end_seconds": 1908,
+      "title_zh_tw": "熱唱後休息與新年度應援曲",
+      "summary_zh_tw": "笑稱唱得太熱彷彿迎來夏天，接著介紹非常適合新年新氣象的清爽歌曲「CLEAR」。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2172,
+      "end_seconds": 2308,
+      "title_zh_tw": "喝水休息與前輩應援選曲",
+      "summary_zh_tw": "提醒剩餘三首曲目，並為晚間即將舉辦 3 周年紀念 Live 的常闇トワ獻唱應援抒情曲「Palette」。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 2530,
+      "end_seconds": 2838,
+      "title_zh_tw": "2023 年新年抱負與開拓者吉祥物討論",
+      "summary_zh_tw": "分享新年目標包含享受音樂創作、積極與成員合作、健康第一，並與觀眾熱烈討論「開拓者」實體化吉祥物該設計成拿著十字鎬的鼴鼠或土龍。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 3096,
+      "end_seconds": 3258,
+      "title_zh_tw": "出道第 5 年感言與兔年壓軸預告",
+      "summary_zh_tw": "感謝開拓者一路陪伴迎來活動第 5 年，最後配合 2023 兔年預告演唱兎田ぺこら的歌曲作為收尾。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 3511,
+      "end_seconds": 3614,
+      "title_zh_tw": "謝幕道別與新年祝福",
+      "summary_zh_tw": "感謝觀眾前來收聽 2023 年首場歌回，並再次送上新年祝福後結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b030",
+  "source_generated_at": "2026-12-14T11:25:00Z"
+}

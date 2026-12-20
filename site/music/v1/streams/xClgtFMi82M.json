@@ -1,0 +1,204 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "xClgtFMi82M",
+  "channel_id": "UC9LSiN9hXI55svYEBrrK-tw",
+  "channel_name": "Isaki Riona",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【重大告知歌枠】リオナから２つ！重大告知させてください✨【ホロライブ DEV_IS 響咲リオナ】",
+  "published_at": "2026-05-22T11:07:53Z",
+  "duration_seconds": 3739,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Isaki Riona"
+  ],
+  "stream_summary_zh_tw": "響咲里央奈的雙重大告知歌回，接連演唱 Ado、ClariS、SPEED 與 HANA 等九首實力派曲目，並在後半段公開生誕祭相關重大消息。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 2,
+  "clip_count": 1,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_5220fb5704",
+      "start_seconds": 313,
+      "end_seconds": 470,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "アンパンマンのマーチ",
+      "title_canonical": "アンパンマンのマーチ",
+      "original_artist": "ドリーミング",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_b4ca1417a3",
+      "start_seconds": 610,
+      "end_seconds": 800,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "うっせぇわ",
+      "title_canonical": "うっせぇわ",
+      "original_artist": "Ado",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_a199880695",
+      "start_seconds": 920,
+      "end_seconds": 1136,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ALIVE",
+      "title_canonical": "ALIVE",
+      "original_artist": "ClariS",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_b733cf24f0",
+      "start_seconds": 1209,
+      "end_seconds": 1460,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "青空のラプソディ",
+      "title_canonical": "青空のラプソディ",
+      "original_artist": "fhána",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_0e56577d9b",
+      "start_seconds": 1571,
+      "end_seconds": 1765,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Blue Jeans",
+      "title_canonical": "Blue Jeans",
+      "original_artist": "HANA",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_1bcf60aba2",
+      "start_seconds": 1873,
+      "end_seconds": 2115,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Body & Soul",
+      "title_canonical": "Body & Soul",
+      "original_artist": "SPEED",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_cc4b405759",
+      "start_seconds": 2220,
+      "end_seconds": 2411,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ダリア",
+      "title_canonical": "ダリア",
+      "original_artist": "ちゃんみな",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_6bc2188e23",
+      "start_seconds": 2545,
+      "end_seconds": 2769,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "レディメイド",
+      "title_canonical": "レディメイド",
+      "original_artist": "Ado",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_1aa47a8f60",
+      "start_seconds": 3355,
+      "end_seconds": 3616,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Our Bright Parade",
+      "title_canonical": "Our Bright Parade",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "WwjDxgQsW3M",
+          "title": "みこちの“伝説の睡眠配信\"に憧れ、36時間配信で実践するリオナw【さくらみこ/ホロライブ切り抜き】",
+          "channel_name": "みこち切り抜き本舗【さくらみこ切り抜き】",
+          "published_at": null,
+          "duration_seconds": 570,
+          "source_start_seconds": 3355,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 310,
+      "title_zh_tw": "開場預告兩項重大告知",
+      "summary_zh_tw": "向觀眾打招呼並預告本場準備了兩項重要消息。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 2775,
+      "end_seconds": 3350,
+      "title_zh_tw": "重大告知發表時間",
+      "summary_zh_tw": "正式向粉絲公開兩項重大活動與紀念企劃。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w1-b011",
+  "source_generated_at": "2026-12-13T18:18:57Z"
+}

@@ -1,0 +1,488 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "c_ss-YVM82E",
+  "channel_id": "UCK9V2B22uJYu3N7eR_BT9QA",
+  "channel_name": "Omaru Polka",
+  "group": "JP",
+  "member_status": "active",
+  "title": "いつものカラオケ #気圧敗北部【尾丸ポルカ/ホロライブ】",
+  "published_at": "2020-12-19T02:24:29Z",
+  "duration_seconds": 6323,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "尾丸ポルカ"
+  ],
+  "stream_summary_zh_tw": "尾丸波爾卡在低氣壓不適中帶來的日常熱唱卡拉OK歌回，共演唱 18 首高能量動畫與 VOCALOID 曲目。上半場以中川翔子、水樹奈奈、《火影忍者》主題曲及桃色幸運草Z 連發炒熱氣氛，後半段接連演唱《K-ON! 輕音部》四首組曲、高難度高速 VOCALOID 曲目《初音未來的消失》與《裏表戀人》，最後以《幸運星》與《Rising Hope》圓滿收尾。",
+  "track_count": 18,
+  "playable_track_count": 18,
+  "talk_chapter_count": 3,
+  "clip_count": 11,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_aaa2cb58a6",
+      "start_seconds": 145,
+      "end_seconds": 374,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "空色デイズ",
+      "title_canonical": "空色デイズ",
+      "original_artist": "中川翔子",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "8GZI5-M-bdI",
+          "title": "Polka cantando Sorairo Days",
+          "channel_name": "Chistesote",
+          "published_at": null,
+          "duration_seconds": 244,
+          "source_start_seconds": 145,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_d80e49ba74",
+      "start_seconds": 492,
+      "end_seconds": 717,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "続く世界",
+      "title_canonical": "続く世界",
+      "original_artist": "中川翔子",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_9657d7fa7a",
+      "start_seconds": 811,
+      "end_seconds": 1020,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Trickster",
+      "title_canonical": "Trickster",
+      "original_artist": "水樹奈々",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_77179301cf",
+      "start_seconds": 1084,
+      "end_seconds": 1349,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ETERNAL BLAZE",
+      "title_canonical": "ETERNAL BLAZE",
+      "original_artist": "水樹奈々",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_20e2fe7f10",
+      "start_seconds": 1481,
+      "end_seconds": 1675,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ブルーバード",
+      "title_canonical": "ブルーバード",
+      "original_artist": "いきものがかり",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_e4ecae1025",
+      "start_seconds": 1759,
+      "end_seconds": 1958,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "GO!!!",
+      "title_canonical": "GO!!!",
+      "original_artist": "FLOW",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_4230e989a7",
+      "start_seconds": 2099,
+      "end_seconds": 2308,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "GOLD",
+      "title_canonical": "GOLD",
+      "original_artist": "FLOW",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_2cefcae55c",
+      "start_seconds": 2486,
+      "end_seconds": 2752,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "サラバ、愛しき悲しみたちよ",
+      "title_canonical": "サラバ、愛しき悲しみたちよ",
+      "original_artist": "ももいろクローバーZ",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_eea4d23bd7",
+      "start_seconds": 2773,
+      "end_seconds": 2965,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ミライボウル",
+      "title_canonical": "ミライボウル",
+      "original_artist": "ももいろクローバーZ",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_5383eaeaf8",
+      "start_seconds": 3045,
+      "end_seconds": 3298,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Chai Maxx",
+      "title_canonical": "Chai Maxx",
+      "original_artist": "ももいろクローバーZ",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_62ecc1c1dd",
+      "start_seconds": 3626,
+      "end_seconds": 3850,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "GO! GO! MANIAC",
+      "title_canonical": "GO! GO! MANIAC",
+      "original_artist": "放課後ティータイム",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_c91d54abf6",
+      "start_seconds": 3937,
+      "end_seconds": 4140,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Unmei♪wa♪Endless!",
+      "title_canonical": "Unmei♪wa♪Endless!",
+      "original_artist": "放課後ティータイム",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_78fe6cf20f",
+      "start_seconds": 4171,
+      "end_seconds": 4336,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ごはんはおかず",
+      "title_canonical": "ごはんはおかず",
+      "original_artist": "放課後ティータイム",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_e13eed8899",
+      "start_seconds": 4361,
+      "end_seconds": 4582,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ぴゅあぴゅあはーと",
+      "title_canonical": "ぴゅあぴゅあはーと",
+      "original_artist": "放課後ティータイム",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_4b5fa7bbec",
+      "start_seconds": 4879,
+      "end_seconds": 5137,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "初音ミクの消失 -DEAD END-",
+      "title_canonical": "初音ミクの消失",
+      "original_artist": "cosMo@暴走P feat. 初音ミク",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "QN0pRVX15ec",
+          "title": "ホロライブ4人の初音ミクの消失を重ねてみたら深刻なエラーが発生しました【天音かたな/湊あくあ/尾丸ポルカ/白銀ノエル/ホロライブ切り抜き】",
+          "channel_name": "うさぎの切り抜き",
+          "published_at": null,
+          "duration_seconds": 281,
+          "source_start_seconds": 4879,
+          "attach_type": "track",
+          "track_index": 15,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "tujXbVqAsc8",
+          "title": "【尾丸ポルカ】初音ミクの消失(歌枠切り抜き)",
+          "channel_name": "白菜【はくさい】小烤肉攤",
+          "published_at": null,
+          "duration_seconds": 285,
+          "source_start_seconds": 4879,
+          "attach_type": "track",
+          "track_index": 15,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "yoxnKNqpPjE",
+          "title": "『初音ミクの消失』を歌う尾丸ポルカがとにかくすごかった…【歌枠/ホロライブ切り抜き】",
+          "channel_name": "- yoy-",
+          "published_at": null,
+          "duration_seconds": 279,
+          "source_start_seconds": 4879,
+          "attach_type": "track",
+          "track_index": 15,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_6160a317fd",
+      "start_seconds": 5175,
+      "end_seconds": 5359,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "裏表ラバーズ",
+      "title_canonical": "裏表ラバーズ",
+      "original_artist": "wowaka feat. 初音ミク",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_c874113f7a",
+      "start_seconds": 5421,
+      "end_seconds": 5645,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "もってけ！セーラーふく",
+      "title_canonical": "もってけ！セーラーふく",
+      "original_artist": "泉こなた、柊かがみ、柊つかさ、高良みゆき",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_40d9c6c3aa",
+      "start_seconds": 5882,
+      "end_seconds": 6130,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Rising Hope",
+      "title_canonical": "Rising Hope",
+      "original_artist": "LiSA",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 140,
+      "title_zh_tw": "開場問候",
+      "summary_zh_tw": "波爾卡抱怨低氣壓不適並準備開始卡拉OK歌回。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3300,
+      "end_seconds": 3620,
+      "title_zh_tw": "中場休息與雜談",
+      "summary_zh_tw": "喝水休息並與觀眾聊天，接著進入 K-ON! 輕音部連發環節。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 6135,
+      "end_seconds": 6323,
+      "title_zh_tw": "結尾道別",
+      "summary_zh_tw": "感謝觀眾收聽並結束本次歌回直播。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "7otnKIlRSXY",
+      "title": "【尾丸ポルカ】被刁難的海外大佬們(中文字幕)",
+      "channel_name": "白菜【はくさい】小烤肉攤",
+      "published_at": null,
+      "duration_seconds": 65,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Hs_Kry1E1Mc",
+      "title": "定期的に観たくなる芸達者なポルカのすごいシーンまとめ【尾丸ポルカ/ホロライブ 切り抜き】",
+      "channel_name": "Vつべの助かる切り抜き",
+      "published_at": null,
+      "duration_seconds": 599,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "U26e-zWB7Xg",
+      "title": "【ホロメンとあの頃に戻れる】懐メロシリーズ・Part5〈04年・05年〉",
+      "channel_name": "ホロライブゲーマーズ【切り抜き】",
+      "published_at": null,
+      "duration_seconds": 10030,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "WnwCnbSBSyY",
+      "title": "Polka and super chat readings [Omaru Polka Eng Sub]",
+      "channel_name": "VTJ Clips [Omaru Polka]",
+      "published_at": null,
+      "duration_seconds": 111,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "oT1WwNB5aro",
+      "title": "【ホロメンとあの頃に戻れる】懐メロシリーズ・Part7〈08年・09年〉",
+      "channel_name": "ホロライブゲーマーズ【切り抜き】",
+      "published_at": null,
+      "duration_seconds": 10514,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "rwW9Pm7FJ3k",
+      "title": "Downer days and solo Minecraft [Omaru Polka Eng Sub]",
+      "channel_name": "VTJ Clips [Omaru Polka]",
+      "published_at": null,
+      "duration_seconds": 209,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "uI0qOuLbfO0",
+      "title": "Omaru Polka - Trickster / Mizuki Nana",
+      "channel_name": "SkyFreedom",
+      "published_at": null,
+      "duration_seconds": 246,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b096",
+  "source_generated_at": "2026-12-14T10:50:00Z"
+}

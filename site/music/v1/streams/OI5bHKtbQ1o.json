@@ -1,0 +1,228 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "OI5bHKtbQ1o",
+  "channel_id": "UC0TXe_LYZ4scaW2XMyi5_kw",
+  "channel_name": "AZKi",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】歌うよおおおおお！新アプリ「hololive raku」で歌ってみる！Singing Stream【ホロライブ / AZKi】",
+  "published_at": "2026-10-07T14:42:47Z",
+  "duration_seconds": 5363,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "AZKi"
+  ],
+  "stream_summary_zh_tw": "AZKi 首次使用全新 3D 歌回應用「hololive raku」進行直播，一邊挑戰手動切換鏡位與更換夢幻舞台濾鏡，一邊獻唱〈DAYS of DASH〉、〈Light My Fire〉、〈Beautiful World〉與安可曲〈Sincerely〉等 9 首動漫與抒情名曲。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 5,
+  "clip_count": 1,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_ef41873791",
+      "start_seconds": 482,
+      "end_seconds": 756,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "DAYS of DASH",
+      "title_canonical": "DAYS of DASH",
+      "original_artist": "鈴木このみ",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_abd13e3c41",
+      "start_seconds": 913,
+      "end_seconds": 1170,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "crossing days",
+      "title_canonical": "crossing days",
+      "original_artist": "新谷良子",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_9b7302d86e",
+      "start_seconds": 1334,
+      "end_seconds": 1570,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Light My Fire",
+      "title_canonical": "Light My Fire",
+      "original_artist": "KOTOKO",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_7f8211f16d",
+      "start_seconds": 1723,
+      "end_seconds": 2020,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "鯨",
+      "title_canonical": "鯨",
+      "original_artist": "Buzy",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_a19f4f0f34",
+      "start_seconds": 2190,
+      "end_seconds": 2493,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アムリタ",
+      "title_canonical": "アムリタ",
+      "original_artist": "牧野由依",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_be35b72e44",
+      "start_seconds": 2550,
+      "end_seconds": 2884,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Beautiful World",
+      "title_canonical": "Beautiful World",
+      "original_artist": "宇多田ヒカル",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_dcd73d3ac6",
+      "start_seconds": 2932,
+      "end_seconds": 3167,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "PHANTOM MINDS",
+      "title_canonical": "PHANTOM MINDS",
+      "original_artist": "水樹奈々",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_7dd0f0cdff",
+      "start_seconds": 3262,
+      "end_seconds": 3549,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "星が瞬くこんな夜に",
+      "title_canonical": "星が瞬くこんな夜に",
+      "original_artist": "supercell",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_1dce9d0434",
+      "start_seconds": 3760,
+      "end_seconds": 4056,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Sincerely",
+      "title_canonical": "Sincerely",
+      "original_artist": "TRUE",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 481,
+      "title_zh_tw": "新應用「hololive raku」體驗與鏡頭測試",
+      "summary_zh_tw": "介紹剛推出的新應用並測試各種運鏡與視角切換功能。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1571,
+      "end_seconds": 1722,
+      "title_zh_tw": "多工操作感想與下一首準備",
+      "summary_zh_tw": "笑稱邊唱歌邊切鏡位就像多工遊戲，感謝平時幕後工作人員的辛勞。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 2021,
+      "end_seconds": 2189,
+      "title_zh_tw": "切換夢幻宇宙舞台與濾鏡調整",
+      "summary_zh_tw": "更換為適合抒情曲的夢幻空間背景並嘗試多種色彩濾鏡。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 3550,
+      "end_seconds": 3759,
+      "title_zh_tw": "安可回應與未來舞台想法",
+      "summary_zh_tw": "感謝觀眾安可並談及未來想嘗試的不同舞台場景，決定加碼演唱〈Sincerely〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 4057,
+      "end_seconds": 5362,
+      "title_zh_tw": "應用操作心得回顧與 Super Chat 讀念",
+      "summary_zh_tw": "總結使用「hololive raku」的心得與期待預設運鏡功能，隨後讀念昨日對決與今日直播的 Super Chat。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "8zAHba-ZI3s",
+      "title": "別被其他人的哈根達斯騙了!我才是AZKi的歐尼醬啊!我補償一盒的哈根達斯!【AZKi】【Hololive中文精華】",
+      "channel_name": "單推AZKiの開拓者",
+      "published_at": null,
+      "duration_seconds": 91,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w1-b004",
+  "source_generated_at": "2026-12-13T17:02:00Z"
+}

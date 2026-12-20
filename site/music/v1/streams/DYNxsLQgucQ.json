@@ -1,0 +1,270 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "DYNxsLQgucQ",
+  "channel_id": "UC1opHUrw8rvnsadT-iGp7Cg",
+  "channel_name": "Minato Aqua",
+  "group": "JP",
+  "member_status": "graduated",
+  "title": "【歌枠】お披露目あり！可愛い曲やアイドルソングうたう！【湊あくあ/ホロライブ】",
+  "published_at": "2024-06-21T15:17:14Z",
+  "duration_seconds": 7320,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "湊あくあ"
+  ],
+  "stream_summary_zh_tw": "湊あくあ的可愛偶像歌曲主題歌回，包含新衣裝／髮型配件展示，接連演唱水瀬いのり、花澤香菜、戶松遙、B小町、FRUITS ZIPPER 與 HoneyWorks 等 14 首甜美偶像曲目。",
+  "track_count": 14,
+  "playable_track_count": 14,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_ff05c79d93",
+      "start_seconds": 570,
+      "end_seconds": 850,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "夢のつぼみ",
+      "title_canonical": "夢のつぼみ",
+      "original_artist": "水瀬いのり",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_908bbdb45b",
+      "start_seconds": 884,
+      "end_seconds": 1135,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "アイヲウタエ",
+      "title_canonical": "アイヲウタエ",
+      "original_artist": "春奈るな",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_ab5df6e50f",
+      "start_seconds": 1160,
+      "end_seconds": 1395,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "気まぐれロマンティック",
+      "title_canonical": "気まぐれロマンティック",
+      "original_artist": "いきものがかり",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_b2cedbfff5",
+      "start_seconds": 1421,
+      "end_seconds": 1655,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Daydream café",
+      "title_canonical": "Daydream café",
+      "original_artist": "Petit Rabbit's",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_4bdd38ed74",
+      "start_seconds": 1695,
+      "end_seconds": 1960,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "恋愛サーキュレーション",
+      "title_canonical": "恋愛サーキュレーション",
+      "original_artist": "千石撫子(花澤香菜)",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_bb9518abe2",
+      "start_seconds": 1990,
+      "end_seconds": 2280,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Q&A リサイタル!",
+      "title_canonical": "Q&A リサイタル!",
+      "original_artist": "戸松遥",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_f3139c07b8",
+      "start_seconds": 2292,
+      "end_seconds": 2565,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Future jewel",
+      "title_canonical": "Future jewel",
+      "original_artist": "姫乃みえる",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_b733cf24f0",
+      "start_seconds": 2730,
+      "end_seconds": 2885,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "青空のラプソディ",
+      "title_canonical": "青空のラプソディ",
+      "original_artist": "fhána",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_6606c32e12",
+      "start_seconds": 2920,
+      "end_seconds": 3180,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ぼなぺてぃーと♡S",
+      "title_canonical": "ぼなぺてぃーと♡S",
+      "original_artist": "ブレンド・A",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_6a45f209e8",
+      "start_seconds": 3220,
+      "end_seconds": 3440,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "サインはB",
+      "title_canonical": "サインはB",
+      "original_artist": "B小町",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_72182a737b",
+      "start_seconds": 3460,
+      "end_seconds": 3715,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "わたしの一番かわいいところ",
+      "title_canonical": "わたしの一番かわいいところ",
+      "original_artist": "FRUITS ZIPPER",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_0b407a6c74",
+      "start_seconds": 3740,
+      "end_seconds": 4000,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ワールドイズマイン",
+      "title_canonical": "ワールドイズマイン",
+      "original_artist": "supercell feat. 初音ミク",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_9b3286e9dd",
+      "start_seconds": 4010,
+      "end_seconds": 4230,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "スイートマジック",
+      "title_canonical": "スイートマジック",
+      "original_artist": "Junky feat. 鏡音リン",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_cede1f686f",
+      "start_seconds": 4249,
+      "end_seconds": 4495,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "誇り高きアイドル",
+      "title_canonical": "誇り高きアイドル",
+      "original_artist": "HoneyWorks feat. MonA",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 570,
+      "title_zh_tw": "開場問候與新造型披露",
+      "summary_zh_tw": "湊あくあ開場展示新造型與髮飾變化，並介紹本日可愛偶像歌回主題。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 4495,
+      "end_seconds": 7320,
+      "title_zh_tw": "演唱後雜談與謝幕",
+      "summary_zh_tw": "唱完 14 首歌曲後與觀眾閒聊回顧曲目、回應留言並溫馨收播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w3-b016",
+  "source_generated_at": "2026-12-14T05:49:00Z"
+}

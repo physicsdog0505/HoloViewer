@@ -1,0 +1,230 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "v1Alo5GmUzo",
+  "channel_id": "UC_vMYWcDjmfdpH6r4TTn1MQ",
+  "channel_name": "Kazama Iroha",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】週1歌枠🎤マリカ大会お疲れ様！今週も楽しいを届けるでござる！【風真いろは/ホロライブ】",
+  "published_at": "2022-01-07T14:10:50Z",
+  "duration_seconds": 3765,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Kazama Iroha"
+  ],
+  "stream_summary_zh_tw": "風真伊呂波於瑪利歐賽車大會後的週一歌回，以《Over Soul》熱血開場，接著帶來《天使にふれたよ！》、《SAKURA》、《Snow halation》、《君の知らない物語》等經典動畫與 J-POP 曲目，並成功雪恥挑戰《乙女解剖》，最後以《Rolling star》收尾。",
+  "track_count": 8,
+  "playable_track_count": 8,
+  "talk_chapter_count": 9,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_f6923c6f1a",
+      "start_seconds": 169,
+      "end_seconds": 403,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Over Soul / 林原めぐみ (Megumi Hayashibara)",
+      "title_canonical": "Over Soul",
+      "original_artist": "林原めぐみ",
+      "singers": [
+        "Kazama Iroha"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_8624e9b17b",
+      "start_seconds": 636,
+      "end_seconds": 916,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "天使にふれたよ！ (Tenshi ni Fureta yo!) / 放課後ティータイム (Ho-kago Tea Time)",
+      "title_canonical": "天使にふれたよ!",
+      "original_artist": "放課後ティータイム",
+      "singers": [
+        "Kazama Iroha"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_1585c9a858",
+      "start_seconds": 1116,
+      "end_seconds": 1473,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "SAKURA / いきものがかり (Ikimonogakari)",
+      "title_canonical": "SAKURA",
+      "original_artist": "いきものがかり",
+      "singers": [
+        "Kazama Iroha"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_64d6b5450b",
+      "start_seconds": 1682,
+      "end_seconds": 1918,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "プライド革命 (Pride Kakumei) / CHiCO with HoneyWorks",
+      "title_canonical": "プライド革命",
+      "original_artist": "CHiCO with HoneyWorks",
+      "singers": [
+        "Kazama Iroha"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_d1bce572dc",
+      "start_seconds": 2112,
+      "end_seconds": 2370,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Snow halation / μ's",
+      "title_canonical": "Snow halation",
+      "original_artist": "μ's",
+      "singers": [
+        "Kazama Iroha"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_48050c149b",
+      "start_seconds": 2537,
+      "end_seconds": 2880,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "君の知らない物語 (Kimi no Shiranai Monogatari) / supercell",
+      "title_canonical": "君の知らない物語",
+      "original_artist": "supercell",
+      "singers": [
+        "Kazama Iroha"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_6c01255c9d",
+      "start_seconds": 3063,
+      "end_seconds": 3292,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "乙女解剖 (Otome Kaibou) / DECO*27",
+      "title_canonical": "乙女解剖",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Kazama Iroha"
+      ],
+      "version_note": "リベンジ",
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_37504c756c",
+      "start_seconds": 3412,
+      "end_seconds": 3606,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Rolling star / YUI",
+      "title_canonical": "Rolling star",
+      "original_artist": "YUI",
+      "singers": [
+        "Kazama Iroha"
+      ],
+      "version_note": "アンコール",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 169,
+      "title_zh_tw": "開場待機與瑪利歐賽車大會後問候",
+      "summary_zh_tw": "向觀眾打招呼並準備展開本週的週一歌回。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 403,
+      "end_seconds": 636,
+      "title_zh_tw": "瑪利歐賽車大會感想與《通靈王》話題",
+      "summary_zh_tw": "分享對《通靈王》的喜愛以及瑪利歐賽車大會中不小心露出本音的趣事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 916,
+      "end_seconds": 1116,
+      "title_zh_tw": "《K-ON!》劇場版感想與角色喜好",
+      "summary_zh_tw": "談論最近重看《K-ON!》劇場版的心得，並分享最喜歡律與憂的萌點。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1473,
+      "end_seconds": 1682,
+      "title_zh_tw": "《SAKURA》清唱練習花絮與下首預告",
+      "summary_zh_tw": "提到《SAKURA》開頭清唱速度很難掌握，預告會員限定練歌台會再繼續練習。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1918,
+      "end_seconds": 2112,
+      "title_zh_tw": "《プライド革命》挑戰成功與《LoveLive!》話題",
+      "summary_zh_tw": "慶幸順利唱完高難度的《プライド革命》，接著因聽到博衣小夜璃唱過而選唱《LoveLive!》歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2370,
+      "end_seconds": 2537,
+      "title_zh_tw": "μ's 推坑心得與經典曲預告",
+      "summary_zh_tw": "聊到自己喜歡的《LoveLive!》角色（妮可、穗乃果、花陽），接著預告最後兩首歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 2880,
+      "end_seconds": 3063,
+      "title_zh_tw": "歌唱成長心得與《乙女解剖》雪恥預告",
+      "summary_zh_tw": "分享過去一個月在歌聲上的成長，並準備挑戰雪恥曲《乙女解剖》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 3292,
+      "end_seconds": 3412,
+      "title_zh_tw": "雪恥成功感言與安可曲介紹",
+      "summary_zh_tw": "開心成功雪恥《乙女解剖》，並說明本週選唱自己想挑戰的安可曲《Rolling star》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 3606,
+      "end_seconds": 3764,
+      "title_zh_tw": "謝幕致謝與明日配信預告",
+      "summary_zh_tw": "感謝觀眾的支持與 Super Chat，並預告隔天與寶鐘瑪琳聯動及 SC 感謝台行程。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b058",
+  "source_generated_at": "2026-12-14T10:15:00Z"
+}

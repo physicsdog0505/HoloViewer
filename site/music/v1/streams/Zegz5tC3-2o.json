@@ -1,0 +1,296 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "Zegz5tC3-2o",
+  "channel_id": "UCZlDXzGoo7d44bwdNObFacg",
+  "channel_name": "Amane Kanata",
+  "group": "JP",
+  "member_status": "graduated",
+  "title": "【歌枠】歌わせていただきます/Singing【天音かなた/ホロライブ】",
+  "published_at": "2025-12-04T13:13:16Z",
+  "duration_seconds": 3301,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Amane Kanata"
+  ],
+  "stream_summary_zh_tw": "本場為天音彼方的個人歌回直播，全場共演唱 7 首曲目，涵蓋椎名林檎、早安家族經典偶像曲、米津玄師與魚韻等人氣作品，並挑戰高難度演歌〈天城越え〉，最後以充滿出道初期回憶的〈キラメキライダー☆〉溫馨收尾。",
+  "track_count": 7,
+  "playable_track_count": 7,
+  "talk_chapter_count": 9,
+  "clip_count": 6,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_461b47b87d",
+      "start_seconds": 390,
+      "end_seconds": 593,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "1. 人生は夢だらけ/椎名林檎",
+      "title_canonical": "人生は夢だらけ",
+      "original_artist": "椎名林檎",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_b222c5377b",
+      "start_seconds": 696,
+      "end_seconds": 947,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "2. 桃色片想い/松浦亜弥",
+      "title_canonical": "♡桃色片想い♡",
+      "original_artist": "松浦亜弥",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_6d80fe9722",
+      "start_seconds": 1132,
+      "end_seconds": 1279,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "3. IRIS OUT/米津玄師",
+      "title_canonical": "IRIS OUT",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "CpYyjp1ppZU",
+          "title": "IRIS OUT - 米津玄師【天音かなた】【歌回中文翻譯】",
+          "channel_name": "Fir3k0",
+          "published_at": null,
+          "duration_seconds": 149,
+          "source_start_seconds": 1132,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "MWd6FvfySic",
+          "title": "【天音彼方】IRIS OUT  歌枠  特效畫面中字【天音かなた Amane Kanata】",
+          "channel_name": "【兔月露璐的秘密音樂盒】",
+          "published_at": null,
+          "duration_seconds": 147,
+          "source_start_seconds": 1132,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_891a02db0c",
+      "start_seconds": 1446,
+      "end_seconds": 1677,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "4. 泡沫サタデーナイト！/モーニング娘。'16",
+      "title_canonical": "泡沫サタデーナイト！",
+      "original_artist": "モーニング娘。'16",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_0574f24634",
+      "start_seconds": 1857,
+      "end_seconds": 2113,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "5. 怪獣/サカナクション",
+      "title_canonical": "怪獣",
+      "original_artist": "サカナクション",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "dKFcKU2gCnU",
+          "title": "怪獣 - サカナクション【天音かなた】【歌回中文翻譯】",
+          "channel_name": "Fir3k0",
+          "published_at": null,
+          "duration_seconds": 260,
+          "source_start_seconds": 1857,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_ca7bdbbcdd",
+      "start_seconds": 2298,
+      "end_seconds": 2562,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "6. 天城越え/石川さゆり",
+      "title_canonical": "天城越え",
+      "original_artist": "石川さゆり",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_55e5456aba",
+      "start_seconds": 2834,
+      "end_seconds": 3121,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "7. キラメキライダー☆/hololive IDOL PROJECT",
+      "title_canonical": "キラメキライダー☆",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "2uRlexXdfvg",
+          "title": "Kanata Gives Kiara A Flying Kiss (Amane Kanata & Takanashi Kiara / Hololive) [Eng Subs]",
+          "channel_name": "Yura",
+          "published_at": null,
+          "duration_seconds": 83,
+          "source_start_seconds": 2834,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "RQB1A4KTW80",
+          "title": "AZKi & Lamy Won't Let Kanata Escape (AZKi, Amane Kanata / Hololive) [Eng Subs]",
+          "channel_name": "Yura",
+          "published_at": null,
+          "duration_seconds": 266,
+          "source_start_seconds": 2834,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 213,
+      "title_zh_tw": "開場待機畫面與宣傳資訊",
+      "summary_zh_tw": "播放第二張專輯《Trigger》、會員限定桌布與官方貼圖宣傳，並搭配原創曲作為開場待機背景音樂。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 214,
+      "end_seconds": 389,
+      "title_zh_tw": "開場問候與音響設備調整",
+      "summary_zh_tw": "使用新介面開台並向觀眾打招呼，聊到剛吃完豆皮烏龍麵與副帳號趣事，同時調整唱歌時的音量與壓縮器設定。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 594,
+      "end_seconds": 695,
+      "title_zh_tw": "《人生は夢だらけ》歌後感想與下首預告",
+      "summary_zh_tw": "確認直播音量平衡，預告在畢業前還會再開幾次歌回，並宣布接下來要挑戰松浦亞彌的偶像歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 948,
+      "end_seconds": 1131,
+      "title_zh_tw": "早安家族話題與動畫觀影心得",
+      "summary_zh_tw": "與留言區的 Kiara 聊起過去一起去卡拉 OK 唱早安家族歌曲的回憶，接著分享觀看劇場版《鏈鋸人 蕾潔篇》後深受感動的心情並預告演唱主題曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1280,
+      "end_seconds": 1445,
+      "title_zh_tw": "《鏈鋸人》角色偏好與星期笑話",
+      "summary_zh_tw": "表示順利唱完沒有吃螺絲並大聊對真紀真與蕾潔的喜愛，接著預告演唱早安少女組曲目時不小心把星期四說成星期二而自嘲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 1678,
+      "end_seconds": 1856,
+      "title_zh_tw": "早安家族唱腔心得與《關於地球的運動》推薦",
+      "summary_zh_tw": "分享模仿早安家族唱腔的技巧與對淳君的喜愛，並提到想和大家一起看動畫《地。―關於地球的運動―》，決定演唱其片頭曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 2114,
+      "end_seconds": 2297,
+      "title_zh_tw": "魚韻唱法挑戰與隔日會員限定直播預告",
+      "summary_zh_tw": "笑稱《怪獣》的高低音起伏比想像中難唱、試圖模仿原唱的假音轉換，並預告明天將開會員限定雜談台，隨後以演歌風格的開場白進入下一首。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 2563,
+      "end_seconds": 2833,
+      "title_zh_tw": "演歌演唱技巧解析與壓軸曲回顧",
+      "summary_zh_tw": "讚嘆石川小百合如樂器般的歌聲與轉音技巧，分享自己練習轉回真音成功的喜悅，最後回顧剛出道不久時參與演唱壓軸曲的回憶。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 3122,
+      "end_seconds": 3300,
+      "title_zh_tw": "壓軸感言與直播收尾",
+      "summary_zh_tw": "表達對〈キラメキライダー☆〉的喜愛並坦言差點唱到落淚，最後預告隔日會員限定直播與提醒關注成員週年活動後向觀眾道別。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "u0hQOLx-Ia8",
+      "title": "For Us This is The Day Kanata Sang Brilliantly and Wanted to Be Makima's Pig, For Kanata its Tuesday",
+      "channel_name": "Iduno",
+      "published_at": null,
+      "duration_seconds": 73,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w2-b004",
+  "source_generated_at": "2026-12-13T20:42:00Z"
+}

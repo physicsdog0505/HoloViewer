@@ -1,0 +1,302 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "Q8bX7BqrjmE",
+  "channel_id": "UCa9Y57gfeY0Zro_noHRVrnw",
+  "channel_name": "Himemori Luna",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【 セクシー歌枠 】アダルトな見た目で 浜崎あゆみ 歌うのら～🎤🎶✨ ～Karaoke【姫森ルーナ/ホロライブ】",
+  "published_at": "2023-07-31T11:56:58Z",
+  "duration_seconds": 6589,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Himemori Luna"
+  ],
+  "stream_summary_zh_tw": "本場為姫森ルーナ換上性感新衣裝舉辦的濱崎步（浜崎あゆみ）專場歌回，依觀眾建議調整曲順，接連演唱〈Boys & Girls〉、〈evolution〉、〈SEASONS〉、〈Dearest〉與〈M〉等 11 首經典曲目，並預告未來想挑戰小室家族專場。",
+  "track_count": 11,
+  "playable_track_count": 11,
+  "talk_chapter_count": 12,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_5ba0f8d1a5",
+      "start_seconds": 715,
+      "end_seconds": 920,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Boys & Girls",
+      "title_canonical": "Boys & Girls",
+      "original_artist": "浜崎あゆみ",
+      "singers": [
+        "Himemori Luna"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_e859721887",
+      "start_seconds": 1210,
+      "end_seconds": 1505,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "A Song for ××",
+      "title_canonical": "A Song for ××",
+      "original_artist": "浜崎あゆみ",
+      "singers": [
+        "Himemori Luna"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_63593008b9",
+      "start_seconds": 1785,
+      "end_seconds": 2052,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "evolution",
+      "title_canonical": "evolution",
+      "original_artist": "浜崎あゆみ",
+      "singers": [
+        "Himemori Luna"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_2165954aba",
+      "start_seconds": 2201,
+      "end_seconds": 2474,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "vogue",
+      "title_canonical": "vogue",
+      "original_artist": "浜崎あゆみ",
+      "singers": [
+        "Himemori Luna"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_d99b319671",
+      "start_seconds": 2605,
+      "end_seconds": 2875,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "SURREAL",
+      "title_canonical": "SURREAL",
+      "original_artist": "浜崎あゆみ",
+      "singers": [
+        "Himemori Luna"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_020b08e5e1",
+      "start_seconds": 3030,
+      "end_seconds": 3245,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "SEASONS",
+      "title_canonical": "SEASONS",
+      "original_artist": "浜崎あゆみ",
+      "singers": [
+        "Himemori Luna"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_a34b9cfc52",
+      "start_seconds": 3345,
+      "end_seconds": 3665,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "TO BE",
+      "title_canonical": "TO BE",
+      "original_artist": "浜崎あゆみ",
+      "singers": [
+        "Himemori Luna"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_9bb372e9b1",
+      "start_seconds": 3745,
+      "end_seconds": 4078,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Dearest",
+      "title_canonical": "Dearest",
+      "original_artist": "浜崎あゆみ",
+      "singers": [
+        "Himemori Luna"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_e0630e536d",
+      "start_seconds": 4225,
+      "end_seconds": 4555,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "appears",
+      "title_canonical": "appears",
+      "original_artist": "浜崎あゆみ",
+      "singers": [
+        "Himemori Luna"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_6a4c403d97",
+      "start_seconds": 4635,
+      "end_seconds": 4895,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "NEVER EVER",
+      "title_canonical": "NEVER EVER",
+      "original_artist": "浜崎あゆみ",
+      "singers": [
+        "Himemori Luna"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_5ce20b371e",
+      "start_seconds": 4960,
+      "end_seconds": 5228,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "M",
+      "title_canonical": "M",
+      "original_artist": "浜崎あゆみ",
+      "singers": [
+        "Himemori Luna"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 710,
+      "title_zh_tw": "開場造型展示與歌單曲順討論",
+      "summary_zh_tw": "以性感新衣裝抱著ルーナイト登場，並與觀眾商量濱崎步歌回的快慢歌配置，決定以〈Boys & Girls〉開場、〈M〉壓軸。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 921,
+      "end_seconds": 1205,
+      "title_zh_tw": "喝水休息與確認下一首曲目",
+      "summary_zh_tw": "稍微休息並和觀眾討論演唱會般的起承轉合，接著選定〈A Song for ××〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1506,
+      "end_seconds": 1740,
+      "title_zh_tw": "音域心得與序盤選曲",
+      "summary_zh_tw": "感嘆剛才曲目低音很低但歌詞深刻，與觀眾確認序盤適合的曲目後決定唱〈evolution〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2053,
+      "end_seconds": 2180,
+      "title_zh_tw": "曲順調整與英文字母曲名確認",
+      "summary_zh_tw": "休息補水並表示因為歌名都是英文比較難記，接著挑戰〈vogue〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2475,
+      "end_seconds": 2595,
+      "title_zh_tw": "念法確認與中盤曲目挑選",
+      "summary_zh_tw": "在〈vogue〉、〈Voyage〉等相似曲名間確認後，決定接著唱〈SURREAL〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2876,
+      "end_seconds": 3025,
+      "title_zh_tw": "進入抒情歌段落",
+      "summary_zh_tw": "說明剩餘曲目大多為抒情歌，挑選前一天也唱過的夏季名曲〈SEASONS〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 3246,
+      "end_seconds": 3335,
+      "title_zh_tw": "補充體力與準備〈TO BE〉",
+      "summary_zh_tw": "喊著肚子餓沒體力，仍打起精神準備演唱〈TO BE〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 3666,
+      "end_seconds": 3745,
+      "title_zh_tw": "挑選動畫經典片尾曲",
+      "summary_zh_tw": "面對剩下的抒情歌清單，選出《犬夜叉》經典片尾曲〈Dearest〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 4079,
+      "end_seconds": 4215,
+      "title_zh_tw": "《犬夜叉》回憶與最後三首預告",
+      "summary_zh_tw": "聊到〈Dearest〉令人想起《犬夜叉》剪輯影片，並預告最後三首將從〈appears〉開始。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 4556,
+      "end_seconds": 4615,
+      "title_zh_tw": "歌詞感想與壓軸前奏",
+      "summary_zh_tw": "感嘆〈appears〉描繪的成人戀愛歌詞很複雜，接著進入倒數第二首〈NEVER EVER〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 4896,
+      "end_seconds": 4945,
+      "title_zh_tw": "準備演唱壓軸名曲",
+      "summary_zh_tw": "稍作喘息後，宣布演唱本日最後一首壓軸曲〈M〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 12,
+      "start_seconds": 5229,
+      "end_seconds": 6588,
+      "title_zh_tw": "新衣裝周邊宣傳與 Super Chat 雜談",
+      "summary_zh_tw": "回顧今日 11 首表現並宣傳親筆簽名周邊套組，隨後讀完 Super Chat、討論下次想辦小室家族專場歌回並預告本週行程。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b016",
+  "source_generated_at": "2026-12-14T09:10:00Z"
+}

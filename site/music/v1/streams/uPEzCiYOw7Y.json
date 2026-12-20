@@ -1,0 +1,199 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "uPEzCiYOw7Y",
+  "channel_id": "UC8rcEBzJSleTkf_-agPM20g",
+  "channel_name": "IRyS",
+  "group": "EN",
+  "member_status": "active",
+  "title": "【OFF COLLAB】KARAOKE 歌枠 w/ @ShiranuiFlare ！告知あり！！！AND ANNOUNCEMENTS",
+  "published_at": "2025-03-26T13:07:47Z",
+  "duration_seconds": 3851,
+  "category": "collab_karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "IRyS",
+    "Shiranui Flare"
+  ],
+  "stream_summary_zh_tw": "本場為 IRyS 與不知火芙蕾雅（Shiranui Flare）的線下連動歌回，也是不知火芙蕾雅首度造訪 IRyS 住處開唱。兩人默契合唱〈はいよろこんで〉、〈集結の園へ〉、〈春泥棒〉、〈ギガンティックO.T.N〉、〈ロキ〉、帥哥聲線版〈少女レイ〉與〈人生リセットボタン〉等 8 首曲目，氣氛歡樂爆笑不斷；中後段更接連發表 IRyS 擔任生誕祭來賓、兩人合唱原創曲〈青く在れ〉MV 公開以及「フレアイリス」LINE 貼圖上架等三大告知，最後搶唱一段〈ルミナス〉後準時收尾前往首播會場。",
+  "track_count": 8,
+  "playable_track_count": 8,
+  "talk_chapter_count": 4,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_d9bf79d588",
+      "start_seconds": 554,
+      "end_seconds": 705,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Hai Yorokonde - Kocchi no Kento",
+      "title_canonical": "はいよろこんで",
+      "original_artist": "こっちのけんと",
+      "singers": [
+        "IRyS",
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_80574e969a",
+      "start_seconds": 1036,
+      "end_seconds": 1321,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Shuuketsu no Sono he -  Megumi Hayashibara",
+      "title_canonical": "集結の園へ",
+      "original_artist": "林原めぐみ",
+      "singers": [
+        "IRyS",
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_fd78391795",
+      "start_seconds": 1563,
+      "end_seconds": 1844,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Haru Dorobou - Yorushika",
+      "title_canonical": "春泥棒",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "IRyS",
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_2bd42c1eb6",
+      "start_seconds": 1958,
+      "end_seconds": 2149,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Gigantic OTN - mikitoP",
+      "title_canonical": "ギガンティックO.T.N",
+      "original_artist": "ギガP",
+      "singers": [
+        "IRyS",
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_c689159005",
+      "start_seconds": 2280,
+      "end_seconds": 2502,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Roki - mikitoP",
+      "title_canonical": "ロキ",
+      "original_artist": "みきとP",
+      "singers": [
+        "IRyS",
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_b06c9f7e22",
+      "start_seconds": 2653,
+      "end_seconds": 2913,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ShoujoRei - mikitoP",
+      "title_canonical": "少女レイ",
+      "original_artist": "みきとP",
+      "singers": [
+        "IRyS",
+        "Shiranui Flare"
+      ],
+      "version_note": "Ikebo ver. / humorous",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_94ff66b9bc",
+      "start_seconds": 2994,
+      "end_seconds": 3220,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Jinsei Reset Button - Kemu",
+      "title_canonical": "人生リセットボタン",
+      "original_artist": "kemu",
+      "singers": [
+        "IRyS",
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_0d54213670",
+      "start_seconds": 3737,
+      "end_seconds": 3840,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Luminous - ClariS",
+      "title_canonical": "ルミナス",
+      "original_artist": "ClariS",
+      "singers": [
+        "IRyS",
+        "Shiranui Flare"
+      ],
+      "version_note": "1st chorus only (cut off at 01:04:00 before MV premiere)",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 552,
+      "title_zh_tw": "開場問候、直升機誤認趣事與歌單預告",
+      "summary_zh_tw": "不知火芙蕾雅首度來到 IRyS 家進行線下連動，兩人把窗外飛過的直升機燈光誤看成聖誕雪橇而大笑，並預告本場準備了多項重要告知。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 710,
+      "end_seconds": 1034,
+      "title_zh_tw": "大空昴公仔回憶與選曲拉鋸",
+      "summary_zh_tw": "聊到擺在架上的大空昴公仔是在京都夾娃娃機苦戰得來的戰利品，隨後兩人在幾首動畫與合唱經典之間猶豫，最終決定挑戰〈集結の園へ〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1322,
+      "end_seconds": 1560,
+      "title_zh_tw": "美聲笑場回顧與春夏季節閒聊",
+      "summary_zh_tw": "吐槽方才演唱時把歌詞聽成「Tacos」的爆笑瞬間，也回憶起選歌時對〈Lemon〉的笑點，接著順著春夏話題挑選下一首〈春泥棒〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 3222,
+      "end_seconds": 3735,
+      "title_zh_tw": "三大重大告知：生誕祭來賓、〈青く在れ〉與貼圖",
+      "summary_zh_tw": "正式宣布 IRyS 將擔任 4 月 2 日不知火芙蕾雅生誕祭嘉賓、兩人原創合唱曲〈青く在れ〉MV 將於 22:00 首播，以及「フレアイリス」官方 LINE 貼圖正式上架。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w2-b025",
+  "source_generated_at": "2026-12-14T03:40:00Z"
+}

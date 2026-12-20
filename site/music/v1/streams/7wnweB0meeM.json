@@ -1,0 +1,1181 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "7wnweB0meeM",
+  "channel_id": "UCCzUftO8KOVkV4wQG1vkUvg",
+  "channel_name": "Houshou Marine",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌ってみた】歌枠🎶男性ボーカル曲中心！/singin' songs Mainly dude-vocalist songs【ホロライブ/宝鐘マリン】",
+  "published_at": "2021-02-03T14:43:35Z",
+  "duration_seconds": 12117,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "宝鐘マリン"
+  ],
+  "stream_summary_zh_tw": "寶鐘瑪琳以男性主唱歌曲為中心的熱血歌回直播，從〈女々しくて〉開場，陸續演唱色情塗鴉、FLOW、UNISON SQUARE GARDEN與多首熱血動畫男聲主題曲，最後以〈Ahoy!! 我ら宝鐘海賊団☆〉作結，共演唱26首曲目。",
+  "track_count": 26,
+  "playable_track_count": 26,
+  "talk_chapter_count": 2,
+  "clip_count": 55,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_c607610847",
+      "start_seconds": 341,
+      "end_seconds": 583,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "女々しくて",
+      "title_canonical": "女々しくて",
+      "original_artist": "ゴールデンボンバー",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_f42aea4ace",
+      "start_seconds": 630,
+      "end_seconds": 855,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "COLORS",
+      "title_canonical": "COLORS",
+      "original_artist": "FLOW",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_dad026a387",
+      "start_seconds": 946,
+      "end_seconds": 1015,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "モザイクカケラ",
+      "title_canonical": "モザイクカケラ",
+      "original_artist": "SunSet Swish",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": "短版",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_283012b50d",
+      "start_seconds": 1133,
+      "end_seconds": 1358,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "サウダージ",
+      "title_canonical": "サウダージ",
+      "original_artist": "ポルノグラフィティ",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_7c72d765e9",
+      "start_seconds": 1439,
+      "end_seconds": 1665,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シャルル",
+      "title_canonical": "シャルル",
+      "original_artist": "バルーン",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_9d7f4e01bf",
+      "start_seconds": 1735,
+      "end_seconds": 2071,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アポロ",
+      "title_canonical": "アポロ",
+      "original_artist": "ポルノグラフィティ",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_d1886bcc4c",
+      "start_seconds": 2014,
+      "end_seconds": 2256,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "メリッサ",
+      "title_canonical": "メリッサ",
+      "original_artist": "ポルノグラフィティ",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_e5c25680c7",
+      "start_seconds": 2317,
+      "end_seconds": 2560,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "BLOODY STREAM",
+      "title_canonical": "BLOODY STREAM",
+      "original_artist": "Coda",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_a969969e10",
+      "start_seconds": 2627,
+      "end_seconds": 2782,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シュガーソングとビターステップ",
+      "title_canonical": "シュガーソングとビターステップ",
+      "original_artist": "UNISON SQUARE GARDEN",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": "短版",
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_652ba57e65",
+      "start_seconds": 2933,
+      "end_seconds": 3207,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "FAKE TOWN BABY",
+      "title_canonical": "FAKE TOWN BABY",
+      "original_artist": "UNISON SQUARE GARDEN",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_6f50273864",
+      "start_seconds": 3270,
+      "end_seconds": 3572,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "粉雪",
+      "title_canonical": "粉雪",
+      "original_artist": "レミオロメン",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_768d714692",
+      "start_seconds": 3619,
+      "end_seconds": 3834,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "STORM",
+      "title_canonical": "STORM",
+      "original_artist": "JAM Project",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_35c931c845",
+      "start_seconds": 3916,
+      "end_seconds": 4150,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "新宝島",
+      "title_canonical": "新宝島",
+      "original_artist": "サカナクション",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "xQ2Ywap1doM",
+          "title": "Hololive and Holostars sing Shin Takarajima/新宝島 (Sakanaction) [20 VTubers Mashup]",
+          "channel_name": "tsurumi Ch.",
+          "published_at": null,
+          "duration_seconds": 301,
+          "source_start_seconds": 3916,
+          "attach_type": "track",
+          "track_index": 13,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_a3dd6f93de",
+      "start_seconds": 4270,
+      "end_seconds": 4477,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ウィーアー!",
+      "title_canonical": "ウィーアー!",
+      "original_artist": "きただにひろし",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "OF_pJaC6VIk",
+          "title": "We Are! the Singing Hololive Members.(MAD)",
+          "channel_name": "Clips Video Hololive JP",
+          "published_at": null,
+          "duration_seconds": 240,
+          "source_start_seconds": 4270,
+          "attach_type": "track",
+          "track_index": 14,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_ac859d6201",
+      "start_seconds": 4557,
+      "end_seconds": 4803,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ジョジョ〜その血の運命〜",
+      "title_canonical": "ジョジョ〜その血の運命〜",
+      "original_artist": "富永TOMMY弘明",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_e4ecae1025",
+      "start_seconds": 4837,
+      "end_seconds": 5063,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "GO!!!",
+      "title_canonical": "GO!!!",
+      "original_artist": "FLOW",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_b1285be37f",
+      "start_seconds": 5134,
+      "end_seconds": 5246,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "バカサバイバー",
+      "title_canonical": "バカサバイバー",
+      "original_artist": "ウルフルズ",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_8b9afe8446",
+      "start_seconds": 5358,
+      "end_seconds": 5594,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "インビジブル・センセーション",
+      "title_canonical": "インビジブル・センセーション",
+      "original_artist": "UNISON SQUARE GARDEN",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 19,
+      "song_id": "song_b8d1bac5b9",
+      "start_seconds": 5679,
+      "end_seconds": 5906,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Butter-Fly",
+      "title_canonical": "Butter-Fly",
+      "original_artist": "和田光司",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 20,
+      "song_id": "song_3987574b30",
+      "start_seconds": 6144,
+      "end_seconds": 6397,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "心絵",
+      "title_canonical": "心絵",
+      "original_artist": "ロードオブメジャー",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 21,
+      "song_id": "song_d0fa6d73c7",
+      "start_seconds": 6512,
+      "end_seconds": 6587,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "紅蓮の弓矢",
+      "title_canonical": "紅蓮の弓矢",
+      "original_artist": "Linked Horizon",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": "短版",
+      "clips": []
+    },
+    {
+      "track_index": 22,
+      "song_id": "song_0ba66d290a",
+      "start_seconds": 6650,
+      "end_seconds": 6856,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アンバランスなKissをして",
+      "title_canonical": "アンバランスなKissをして",
+      "original_artist": "高橋ひろ",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 23,
+      "song_id": "song_72f22d6ccc",
+      "start_seconds": 6947,
+      "end_seconds": 7142,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "火炎",
+      "title_canonical": "火炎",
+      "original_artist": "女王蜂",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 24,
+      "song_id": "song_e244af10d3",
+      "start_seconds": 7184,
+      "end_seconds": 7255,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "千の風になって",
+      "title_canonical": "千の風になって",
+      "original_artist": "秋川雅史",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": "短版",
+      "clips": []
+    },
+    {
+      "track_index": 25,
+      "song_id": "song_2f700d7b00",
+      "start_seconds": 7270,
+      "end_seconds": 7395,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "瞳をとじて",
+      "title_canonical": "瞳をとじて",
+      "original_artist": "平井堅",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": "短版",
+      "clips": []
+    },
+    {
+      "track_index": 26,
+      "song_id": "song_e290d796dd",
+      "start_seconds": 7530,
+      "end_seconds": 7798,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Ahoy!! 我ら宝鐘海賊団☆",
+      "title_canonical": "Ahoy!! 我ら宝鐘海賊団☆",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "01MsMYepUdA",
+          "title": "船長版に改変された謎の黒棺スパチャと対峙する船長【宝鐘マリン/ホロライブ切り抜き】",
+          "channel_name": "しらけんマニア【ホロライブ切り抜き】",
+          "published_at": null,
+          "duration_seconds": 99,
+          "source_start_seconds": 7530,
+          "attach_type": "track",
+          "track_index": 26,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "200kG3lmosg",
+          "title": "Houshou Marine No Se Hace de Rogar | Hololive Español",
+          "channel_name": "KikiClips",
+          "published_at": null,
+          "duration_seconds": 119,
+          "source_start_seconds": 7530,
+          "attach_type": "track",
+          "track_index": 26,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "4vMh9gy_XQM",
+          "title": "【Vtuber中字】船長爆氣!?別以為投紅SC就能為所欲為!【寶鐘瑪琳/宝鐘マリン/Hololive/ホロライブ】",
+          "channel_name": "美兎推し單人翻譯隊",
+          "published_at": null,
+          "duration_seconds": 115,
+          "source_start_seconds": 7530,
+          "attach_type": "track",
+          "track_index": 26,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "6TPeBbs5Xog",
+          "title": "發生此次事件前一個月,船長曾囑咐過船員,萬一沒開台的話【寶鐘瑪琳】【hololive 中文】",
+          "channel_name": "hololive 露西婭監視中",
+          "published_at": null,
+          "duration_seconds": 136,
+          "source_start_seconds": 7530,
+          "attach_type": "track",
+          "track_index": 26,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "8xmD29GTe6A",
+          "title": "距離感がバグってるガチ恋勢に対してこれだけは伝えたいホロメンたち…【ホロライブ 切り抜き まとめ 白銀ノエル 宝鐘マリン 兎田ぺこら 紫咲シオン 星街すいせい 人生めちゃくちゃにしてやる】",
+          "channel_name": "毎日ホロライブ",
+          "published_at": null,
+          "duration_seconds": 613,
+          "source_start_seconds": 7530,
+          "attach_type": "track",
+          "track_index": 26,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "EfVDGdb2bAs",
+          "title": "予測不能な理不尽を仕掛けてくるマリン船長まとめpart2【宝鐘マリン/ホロライブ切り抜き】",
+          "channel_name": "毎日マリン!![宝鐘マリン切り抜き]",
+          "published_at": null,
+          "duration_seconds": 491,
+          "source_start_seconds": 7530,
+          "attach_type": "track",
+          "track_index": 26,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "En47g8dD6Gk",
+          "title": "マリン船長のちょこっとだけ「んな雪」【宝鐘マリン/姫森ルーナ】",
+          "channel_name": "きりぬきまる",
+          "published_at": null,
+          "duration_seconds": 114,
+          "source_start_seconds": 7530,
+          "attach_type": "track",
+          "track_index": 26,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "EwQXVby67C8",
+          "title": "【宝鐘マリン】船長有真心話想對船員們說",
+          "channel_name": "單推人【野兔】【飯糰】【雪民】【座員】【眷屬】【船員】【スバ友】",
+          "published_at": null,
+          "duration_seconds": 177,
+          "source_start_seconds": 7530,
+          "attach_type": "track",
+          "track_index": 26,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "I0EgUXMjtfA",
+          "title": "自分への愛が深すぎる一味リスナーに船長が言いたいこと【ホロライブ 宝鐘マリン 切り抜き】",
+          "channel_name": "ホロライブ切り抜き戦士",
+          "published_at": null,
+          "duration_seconds": 172,
+          "source_start_seconds": 7530,
+          "attach_type": "track",
+          "track_index": 26,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "I34xI6_yqbg",
+          "title": "冇問題~無問題~モーマンタイ~♪【ホロライブ/宝鐘マリン】",
+          "channel_name": "ぶなか",
+          "published_at": null,
+          "duration_seconds": 89,
+          "source_start_seconds": 7530,
+          "attach_type": "track",
+          "track_index": 26,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "JefAy2L-wZo",
+          "title": "ガチ恋リスナーへの想いが一致する3人【大空スバル/宝鐘マリン/白銀ノエル/ホロライブ切り抜き】",
+          "channel_name": "ホロタロの切り抜き置場",
+          "published_at": null,
+          "duration_seconds": 251,
+          "source_start_seconds": 7530,
+          "attach_type": "track",
+          "track_index": 26,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "JuVi-8el4Fc",
+          "title": "船長に依存しきってしまっているリスナーに対して、物凄く大事な言葉を伝える宝鐘マリン【ホロライブ切り抜き】",
+          "channel_name": "ホロライブ速報【切り抜きch】",
+          "published_at": null,
+          "duration_seconds": 250,
+          "source_start_seconds": 7530,
+          "attach_type": "track",
+          "track_index": 26,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "KIyVPoRvsgU",
+          "title": "一味には幸せに人生謳歌してほしいマリン船長【ホロライブ切り抜き】【宝鐘マリン】",
+          "channel_name": "マリアージュ【V切り抜きch】",
+          "published_at": null,
+          "duration_seconds": 243,
+          "source_start_seconds": 7530,
+          "attach_type": "track",
+          "track_index": 26,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "NwAo7vVtinU",
+          "title": "【宝鐘マリン】度重なる怪文スパチャについにマジギレするマリン船長【ホロライブ切り抜き】",
+          "channel_name": "毎日マリン!![宝鐘マリン切り抜き]",
+          "published_at": null,
+          "duration_seconds": 137,
+          "source_start_seconds": 7530,
+          "attach_type": "track",
+          "track_index": 26,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "OcmwcP979sk",
+          "title": "思ったよりマリン依存症な一味がいて焦るマリン船長【ホロライブ切り抜き】【宝鐘マリン】",
+          "channel_name": "マリアージュ【V切り抜きch】",
+          "published_at": null,
+          "duration_seconds": 235,
+          "source_start_seconds": 7530,
+          "attach_type": "track",
+          "track_index": 26,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "PZlfGchEMPU",
+          "title": "Holo成員們的完全詠唱|決戰最終BOSS藍染!486明明是初見卻又不是初見?|星巴克詠唱【PM Park Vtuber剪輯】【大空スバル/さくらみこ/宝鐘マリン/雪花ラミィ/白上フブキ/角巻わため】",
+          "channel_name": "PM Park【Vtuber剪輯】",
+          "published_at": null,
+          "duration_seconds": 988,
+          "source_start_seconds": 7530,
+          "attach_type": "track",
+          "track_index": 26,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "TM66jiIK--M",
+          "title": "【宝鐘マリン】跨越海洋的求婚,巴西兄貴也抵擋不了船長的魅力!【Hololive精華/中文翻譯】【寶鐘瑪琳/Vtuber】",
+          "channel_name": "Nicholas",
+          "published_at": null,
+          "duration_seconds": 136,
+          "source_start_seconds": 7530,
+          "attach_type": "track",
+          "track_index": 26,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "UDpOwE_YQnk",
+          "title": "【爆笑まとめ】絶対に回避出来ないマリン船長の理不尽な逆ギレまとめ【宝鐘マリン/ホロライブ切り抜き】",
+          "channel_name": "毎日マリン!![宝鐘マリン切り抜き]",
+          "published_at": null,
+          "duration_seconds": 683,
+          "source_start_seconds": 7530,
+          "attach_type": "track",
+          "track_index": 26,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "YdAnhFGEmoM",
+          "title": "【2/3】ホロライブの昨日の見所まとめてみました【雪花ラミィ・桃鈴ねね・天音かなた・潤羽るしあ・大空スバル・宝鐘マリン・獅白ぼたん・夏色まつり・猫又おかゆ/ホロライブ切り抜き】",
+          "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+          "published_at": null,
+          "duration_seconds": 800,
+          "source_start_seconds": 7530,
+          "attach_type": "track",
+          "track_index": 26,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "YvO7pAYasQE",
+          "title": "【宝鐘マリン】船長貓貓  你今晚的噩夢",
+          "channel_name": "單推人【野兔】【飯糰】【雪民】【座員】【眷屬】【船員】【スバ友】",
+          "published_at": null,
+          "duration_seconds": 69,
+          "source_start_seconds": 7530,
+          "attach_type": "track",
+          "track_index": 26,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "ZEVY2TGiowA",
+          "title": "【宝鐘マリン】台灣女粉絲希望被帥帥船長喊母豬...不管甚麼性癖船長都滿足喔!【Hololive精華/中文翻譯】【寶鐘瑪琳/Vtuber】",
+          "channel_name": "Nicholas",
+          "published_at": null,
+          "duration_seconds": 59,
+          "source_start_seconds": 7530,
+          "attach_type": "track",
+          "track_index": 26,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "ZL17hfUBTgI",
+          "title": "Houshou Marine tries to act like a cute cat, but Chat won't cut her slack! [Eng Sub/Hololive]",
+          "channel_name": "Dran Ch.",
+          "published_at": null,
+          "duration_seconds": 157,
+          "source_start_seconds": 7530,
+          "attach_type": "track",
+          "track_index": 26,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "_4JggfphIRA",
+          "title": "【ホロライブ切り抜き】ネコ化した船長がキツすぎてYAGOOに風評被害が及んでしまう【宝鐘マリン】",
+          "channel_name": "ホロライブ切り抜き【Marine Times】",
+          "published_at": null,
+          "duration_seconds": 153,
+          "source_start_seconds": 7530,
+          "attach_type": "track",
+          "track_index": 26,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "as9yb5UAF4A",
+          "title": "【Hololive】船長對怪文章暴怒(?)始末整理【宝鐘マリン/宝鐘瑪琳】",
+          "channel_name": "米凱胡烤起來【ミケフ切り抜きch】",
+          "published_at": null,
+          "duration_seconds": 129,
+          "source_start_seconds": 7530,
+          "attach_type": "track",
+          "track_index": 26,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "deyS4UKgPLw",
+          "title": "宝鐘マリンの用法、容量を守って欲しい船長【ホロライブ】",
+          "channel_name": "ヨーヘーニュース",
+          "published_at": null,
+          "duration_seconds": 159,
+          "source_start_seconds": 7530,
+          "attach_type": "track",
+          "track_index": 26,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "fyeRYirwiDk",
+          "title": "【ホロライブ】配信がない時に備えた心構えを話すマリン船長【宝鐘マリン/切り抜き】",
+          "channel_name": "毎日マリン!![宝鐘マリン切り抜き]",
+          "published_at": null,
+          "duration_seconds": 176,
+          "source_start_seconds": 7530,
+          "attach_type": "track",
+          "track_index": 26,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "h9WIYvGG9_I",
+          "title": "【角巻わため/宝鐘マリン】這就是命運嗎?",
+          "channel_name": "【WD】Weilo",
+          "published_at": null,
+          "duration_seconds": 203,
+          "source_start_seconds": 7530,
+          "attach_type": "track",
+          "track_index": 26,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "qpcSotifdtA",
+          "title": "【宝鐘マリン】マリン船長が歌う\"粉雪\"がエモい...んなあああ【ホロライブ切り抜き/hololive】",
+          "channel_name": "ホロライブ切り抜きSAI【Vtuber切り抜き】",
+          "published_at": null,
+          "duration_seconds": 320,
+          "source_start_seconds": 7530,
+          "attach_type": "track",
+          "track_index": 26,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "wPGJ53J8Wic",
+          "title": "【寶鐘瑪琳】紅SC兄貴希望可以看到色色的船長...船長「可以哦❤但是不准尻尻哦」【Hololive/ホロライブ】【vtuber中文字幕】",
+          "channel_name": "Hololive大好き台湾勢",
+          "published_at": null,
+          "duration_seconds": 123,
+          "source_start_seconds": 7530,
+          "attach_type": "track",
+          "track_index": 26,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "xDC6S0zMh1g",
+          "title": "【ホロライブ切り抜き】怪文書スパチャにあれほど怒った理由を説明するマリン船長【宝鐘マリン】",
+          "channel_name": "24時間ホロライブ応援宣言!【ファンメイドの非公式切り抜きチャンネル】",
+          "published_at": null,
+          "duration_seconds": 248,
+          "source_start_seconds": 7530,
+          "attach_type": "track",
+          "track_index": 26,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 341,
+      "title_zh_tw": "開場問候與主題說明",
+      "summary_zh_tw": "瑪琳向觀眾打招呼，說明本次歌回以男性主唱歌曲為中心。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 7798,
+      "end_seconds": 12117,
+      "title_zh_tw": "歌後長篇雜談與SuperChat感謝",
+      "summary_zh_tw": "演唱結束後與觀眾聊天並唸讀SuperChat致謝。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "0zrjxybO4o0",
+      "title": "Marine meets overseas viewer's expectation of wanting to see her lewd side【Hololive/Eng sub】",
+      "channel_name": "Sushi Clips",
+      "published_at": null,
+      "duration_seconds": 82,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "2LksN8juylY",
+      "title": "ホロライブ 2000年代ジャンプアニソンメドレー",
+      "channel_name": "ホロライブゲーマーズ【切り抜き】",
+      "published_at": null,
+      "duration_seconds": 6765,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "3yh2urqy3w4",
+      "title": "『シャルル』を歌う船長がイケメンすぎる【宝鐘マリン】【歌枠切り抜き】",
+      "channel_name": "ビーバー【Vtuber切り抜き】",
+      "published_at": null,
+      "duration_seconds": 233,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "5d6V5krvn6I",
+      "title": "【Vtuber Sub Indo】Aku Mau Lihat ERO Senchou",
+      "channel_name": "VSI",
+      "published_at": null,
+      "duration_seconds": 64,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "73B9I1O3X14",
+      "title": "Marine: No confies tu felicidad a alguien mas. [Hololive Español] [Vtuber]",
+      "channel_name": "Chistesote",
+      "published_at": null,
+      "duration_seconds": 193,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "78-ZPoxB-XI",
+      "title": "【#5】大喜利と発想力でホロメンを爆笑させる天才リスナーまとめ 【ホロライブ 切り抜き】",
+      "channel_name": "Vつべの助かる切り抜き",
+      "published_at": null,
+      "duration_seconds": 736,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "DUV7Y293OAI",
+      "title": "Matsuri Noises, Nene Teach You LOL = Kusa, Marine Ero",
+      "channel_name": "subartapov",
+      "published_at": null,
+      "duration_seconds": 213,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "EF6SGfUE5Wc",
+      "title": "Marine talks about depending on others【Hololive / ENG SUB】",
+      "channel_name": "VTuber Zaibatsu",
+      "published_at": null,
+      "duration_seconds": 193,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "EIRcUI-arkY",
+      "title": "Marine's advice on healthy relationships with VTubers, people in general",
+      "channel_name": "blubsubs",
+      "published_at": null,
+      "duration_seconds": 200,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "HmwcaelSYnM",
+      "title": "𝟹𝟷 Seconds of Hololive Moments That Destroys Yagoo's Dream...",
+      "channel_name": "Hakichu",
+      "published_at": null,
+      "duration_seconds": 32,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "IYRA5kWsTKg",
+      "title": "【VTuber真心話】Holo成員對真愛粉的想法【Hololive/ホロライブ】",
+      "channel_name": "克巴の翻譯 - 烤肉屋",
+      "published_at": null,
+      "duration_seconds": 551,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "KRvRDQ6F104",
+      "title": "fake town baby - UNISON SQUARE GARDEN【宝鐘マリン】",
+      "channel_name": "b",
+      "published_at": null,
+      "duration_seconds": 284,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "LD8k3phr3fY",
+      "title": "Marine Aconseja a los Fans que Dependen Demasiado de las Vtubers | Hololive Español",
+      "channel_name": "KikiClips",
+      "published_at": null,
+      "duration_seconds": 258,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "RZOPrOaLzqg",
+      "title": "日本hololive Vtuber與台灣人的搞笑互動合集【hololive 中文】【Vtuber 精華】",
+      "channel_name": "hololive 露西婭監視中",
+      "published_at": null,
+      "duration_seconds": 513,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Rw9Rx4Rw5HE",
+      "title": "극혐 빨간 슈퍼챗으로 청혼 받아 분노 폭발한 마린",
+      "channel_name": "홀로라이브 키리누키",
+      "published_at": null,
+      "duration_seconds": 140,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "biCKZ9KKBCg",
+      "title": "キミたちぃ〜は完璧で究極のゲッター",
+      "channel_name": "〇〇にハマり続けるずんだもん",
+      "published_at": null,
+      "duration_seconds": 33,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "k-UK5TDp-s8",
+      "title": "ポルノグラフィティを歌うと高確率で現れるわためぇまとめ【ホロライブ切り抜き/宝鐘マリン/角巻わため】",
+      "channel_name": "ゴトー",
+      "published_at": null,
+      "duration_seconds": 131,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "kMSwdb6Jw48",
+      "title": "【ENG Sub】Marine GOES INSANE with TNT - AKUKIN Massive Collab in Minecraft PART 8【Hololive】",
+      "channel_name": "holoyume - ホロ夢",
+      "published_at": null,
+      "duration_seconds": 855,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "r5mhUaYiL0g",
+      "title": "【寶鐘瑪琳】經典熱血好歌重新回歸視野!!\"STORM\"真蓋特vsNEO蓋特主題曲(雙字幕)🏴‍☠️【Hololive/ホロライブ/宝鐘マリン】| 歌曲翻譯剪輯",
+      "channel_name": "R.P.S. Channel",
+      "published_at": null,
+      "duration_seconds": 246,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "t58n5SlbZck",
+      "title": "hololive 三期生新寶島大合唱 【兔田佩克拉/潤羽露西婭/白銀諾艾爾/不知火芙蕾雅/寶鐘瑪琳】",
+      "channel_name": "hololive 露西婭監視中",
+      "published_at": null,
+      "duration_seconds": 299,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "tuC71IuO1_E",
+      "title": "Post-Nut Clarity Is Banned on Marine's Stream",
+      "channel_name": "Hololive in English and Japanese",
+      "published_at": null,
+      "duration_seconds": 77,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "x9UDg3L2mRE",
+      "title": "【面白まとめ50選】キッショすぎるリスナーのキモコメに恐れ慄くホロメンまとめ[ホロライブ切り抜き/ラミィ/マリン/沙花叉/シオン/すいせい/かなた/みこち/ぺこら/ラプラス/総集編】",
+      "channel_name": "ホロライブ切り抜きまとめ💫",
+      "published_at": null,
+      "duration_seconds": 4869,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "xYMa5uFvuI4",
+      "title": "[Hololive Compilation] Ritore's Translator Choice #29 [2/7]",
+      "channel_name": "subartapov",
+      "published_at": null,
+      "duration_seconds": 630,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b092",
+  "source_generated_at": "2026-12-14T12:00:00Z"
+}

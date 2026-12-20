@@ -1,0 +1,502 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "jNCGOv8Zz1A",
+  "channel_id": "UCjLEmnpCNeisMxy134KPwWw",
+  "channel_name": "Kobo Kanaeru",
+  "group": "ID",
+  "member_status": "active",
+  "title": "【3D Live】Let My Voice Enchant You Tonight! #3DKobornDay2025",
+  "published_at": "2025-12-12T13:19:40Z",
+  "duration_seconds": 4277,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "description",
+  "participants": [
+    "Kobo Kanaeru",
+    "Kureiji Ollie",
+    "Airani Iofifteen",
+    "Ayunda Risu",
+    "Pavolia Reine",
+    "Vestia Zeta",
+    "Shirakami Fubuki",
+    "Sakura Miko",
+    "Fuwawa Abyssgard",
+    "Mococo Abyssgard",
+    "Ouro Kronii",
+    "Natsuiro Matsuri",
+    "Oozora Subaru",
+    "Otonose Kanade",
+    "Todoroki Hajime",
+    "Nerissa Ravencroft",
+    "Houshou Marine"
+  ],
+  "stream_summary_zh_tw": "本場為 Kobo Kanaeru 2025 年生日 3D Live 演唱會，邀請了來自 hololive ID、JP、EN 及 DEV_IS 共 16 位成員擔任來賓，全場共演出 12 首曲目。開場她以木吉他自彈自唱揭開序幕，隨後與多位來賓輪番帶來《とくべチュ、して》、《天天天国地獄国》、《どきどきキュン!で大暴走♡》、《モエチャッカファイア》、《SUNDAY NIGHT MAGIC》、《蜜月アン・ドゥ・トロワ》、《でも、》與安可合唱曲《SWEET MEMORIES》等精彩舞台，並在後半段揭曉全新水母公主主題生日周邊後，以《フィナーレ。》溫暖謝幕。",
+  "track_count": 12,
+  "playable_track_count": 12,
+  "talk_chapter_count": 8,
+  "clip_count": 14,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_5633f93ec5",
+      "start_seconds": 135,
+      "end_seconds": 413,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "あなたのことが好きだなんて言えないんです。feat 杏沙子",
+      "title_canonical": "あなたのことが好きだなんて言えないんです。",
+      "original_artist": "コバソロ feat. 杏沙子",
+      "singers": [
+        "Kobo Kanaeru"
+      ],
+      "version_note": "木吉他自彈自唱",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_ba9732c362",
+      "start_seconds": 612,
+      "end_seconds": 850,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "とくべチュ、して",
+      "title_canonical": "とくべチュ、して",
+      "original_artist": "=LOVE",
+      "singers": [
+        "Kobo Kanaeru",
+        "Kureiji Ollie",
+        "Airani Iofifteen",
+        "Ayunda Risu",
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_2140526873",
+      "start_seconds": 864,
+      "end_seconds": 1092,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "天天天国地獄国 (feat. ななひら & P丸様。)",
+      "title_canonical": "天天天国地獄国",
+      "original_artist": "Aiobahn +81",
+      "singers": [
+        "Kobo Kanaeru",
+        "Vestia Zeta"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_35863e4ccd",
+      "start_seconds": 1280,
+      "end_seconds": 1482,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "どきどきキュン!で大暴走♡",
+      "title_canonical": "どきどきキュン!で大暴走♡",
+      "original_artist": "いずれ菖蒲か杜若",
+      "singers": [
+        "Kobo Kanaeru",
+        "Shirakami Fubuki",
+        "Sakura Miko",
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_5681052d45",
+      "start_seconds": 1528,
+      "end_seconds": 1805,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Happiness",
+      "title_canonical": "Happiness",
+      "original_artist": "青山テルマ",
+      "singers": [
+        "Kobo Kanaeru"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_a16a479c41",
+      "start_seconds": 1824,
+      "end_seconds": 1984,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "モエチャッカファイア",
+      "title_canonical": "モエチャッカファイア",
+      "original_artist": "弌誠",
+      "singers": [
+        "Kobo Kanaeru",
+        "Ouro Kronii"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_4d3c830279",
+      "start_seconds": 1989,
+      "end_seconds": 2192,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "SUNDAY NIGHT MAGIC",
+      "title_canonical": "SUNDAY NIGHT MAGIC",
+      "original_artist": "KMNZ",
+      "singers": [
+        "Kobo Kanaeru",
+        "Natsuiro Matsuri",
+        "Oozora Subaru"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_b6691069d3",
+      "start_seconds": 2340,
+      "end_seconds": 2558,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "蜜月アン・ドゥ・トロワ",
+      "title_canonical": "蜜月アン・ドゥ・トロワ",
+      "original_artist": "DATEKEN",
+      "singers": [
+        "Kobo Kanaeru",
+        "Otonose Kanade",
+        "Todoroki Hajime"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_28f9c56f95",
+      "start_seconds": 2672,
+      "end_seconds": 2850,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "でも、",
+      "title_canonical": "でも、",
+      "original_artist": "高瀬統也, れん",
+      "singers": [
+        "Kobo Kanaeru",
+        "Nerissa Ravencroft"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_0ebfdb0a3a",
+      "start_seconds": 2860,
+      "end_seconds": 3210,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "closing",
+      "title_canonical": "closing",
+      "original_artist": "上原れな",
+      "singers": [
+        "Kobo Kanaeru"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_be2ccbbce0",
+      "start_seconds": 3584,
+      "end_seconds": 3858,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "SWEET MEMORIES",
+      "title_canonical": "SWEET MEMORIES",
+      "original_artist": "松田聖子",
+      "singers": [
+        "Kobo Kanaeru",
+        "Houshou Marine"
+      ],
+      "version_note": "安可合唱曲",
+      "clips": [
+        {
+          "clip_video_id": "vq1fJoncBh4",
+          "title": "Kobo Kanaeru x Houshou Marine - Sweet Memories (cover)//Sub Español y Romaji",
+          "channel_name": "Beori Ch. ベオリ",
+          "published_at": null,
+          "duration_seconds": 284,
+          "source_start_seconds": 3584,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_6a0746469b",
+      "start_seconds": 3896,
+      "end_seconds": 4136,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "フィナーレ。",
+      "title_canonical": "フィナーレ。",
+      "original_artist": "eill",
+      "singers": [
+        "Kobo Kanaeru"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 135,
+      "title_zh_tw": "開場倒數與木吉他進場",
+      "summary_zh_tw": "演唱會正式揭幕，Kobo Kanaeru 抱著專屬木吉他登上舞台，準備演唱第一首開場曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 413,
+      "end_seconds": 612,
+      "title_zh_tw": "開場問候與全新 3D 舞台介紹",
+      "summary_zh_tw": "放下吉他後向觀眾正式問候，興奮介紹本次以雲朵、彩虹與大型吉祥物為主題的全新生日 3D 舞台，並提醒大家截圖分享專屬標籤。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1092,
+      "end_seconds": 1280,
+      "title_zh_tw": "天使與惡魔短劇互動",
+      "summary_zh_tw": "演唱完《天天天国地獄国》後，Kobo Kanaeru 與 Vestia Zeta 以印尼語上演天使與惡魔的搞笑鬥嘴短劇，互相調侃服裝與造型。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1482,
+      "end_seconds": 1528,
+      "title_zh_tw": "中場致謝與獨唱曲預告",
+      "summary_zh_tw": "簡短向觀眾致意並表示接下來將帶來一首讓自己感到幸福、最近非常喜歡的獨唱曲《Happiness》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2192,
+      "end_seconds": 2340,
+      "title_zh_tw": "舞台小劇場與《蜜月アン・ドゥ・トロワ》前導",
+      "summary_zh_tw": "演出後與來賓展開生日慶祝與搞笑互動，隨後與 ReGLOSS 的音乃瀨奏、轟一會合，預告接下來要一起帶來華麗的雙人／三人編舞舞台。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2558,
+      "end_seconds": 2672,
+      "title_zh_tw": "舞步心得與送別前輩",
+      "summary_zh_tw": "稱讚音乃瀨奏與轟一的舞姿非常優雅，感謝兩位前輩抽空前來同台演出並揮手送別。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 3210,
+      "end_seconds": 3584,
+      "title_zh_tw": "演出感想、2025 生日周邊介紹與安可回應",
+      "summary_zh_tw": "詢問觀眾對新舞台與表演的感想，接著公開「水母公主」主題生日套組（含帽 T、掛軸、徽章、壓克力吊飾與情境音聲），並在觀眾熱烈呼喊下回應安可請求。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 4136,
+      "end_seconds": 4276,
+      "title_zh_tw": "壓軸感言與全場謝幕",
+      "summary_zh_tw": "感謝所有前來觀看生日 3D Live 的觀眾與參與演出的夥伴，特別提到受 Vestia Zeta 翻唱啟發而選唱《フィナーレ。》，最後溫暖道別結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "9t8ZqSo2ZMw",
+      "title": "Due to MASSIVE height difference, Kobo having having hard time reaching Nerissa's cheek!!!",
+      "channel_name": "Ninja Zombie ch",
+      "published_at": null,
+      "duration_seconds": 144,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "FCOL6yry-sw",
+      "title": "귀여운 잼민이들",
+      "channel_name": "Blue Guppy Ch. 青グッピー",
+      "published_at": null,
+      "duration_seconds": 85,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "LN9gToTY2e8",
+      "title": "THE WORST Hololive KUSOGAKI (BRAT) Moments",
+      "channel_name": "Holy Shrimp Ch.",
+      "published_at": null,
+      "duration_seconds": 1205,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "MQQvd4F5i7k",
+      "title": "Zeta got Hype by Ririka's armpit!!",
+      "channel_name": "Ninja Zombie ch",
+      "published_at": null,
+      "duration_seconds": 92,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "PxVyI-K3gTg",
+      "title": "Kiara cant take her eyes off of Kobo and Zeta's \"TENSHI TO AKUMA\" performance !!!!",
+      "channel_name": "Ninja Zombie ch",
+      "published_at": null,
+      "duration_seconds": 117,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "QE_txFJm9zM",
+      "title": "The role is reverse???",
+      "channel_name": "Ninja Zombie ch",
+      "published_at": null,
+      "duration_seconds": 31,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "dC2DPsiJhoI",
+      "title": "When Kronii and Nerissa Doing 3D Together with Kobo: [Hololive]",
+      "channel_name": "HoloSimper Ch.",
+      "published_at": null,
+      "duration_seconds": 109,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "eZqMoCQLzdg",
+      "title": "보기만 해도 가슴이 옹졸해지는 조합",
+      "channel_name": "하땃쥐 Hatachi",
+      "published_at": null,
+      "duration_seconds": 115,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "gUQsnE1JgIQ",
+      "title": "こぼ先輩のライブでところどころでインドネシア語を話すばんちょ〜【ホロライブ切り抜き/こぼかなえる/音乃瀬奏/轟はじめ】",
+      "channel_name": "ばんきちゃ【ホロライブ 轟はじめ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 215,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "lz-OapYC_pU",
+      "title": "When 2 Kusogaki meet each other in 3D (Hololive)",
+      "channel_name": "Whatopia",
+      "published_at": null,
+      "duration_seconds": 106,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "nrxSJesze44",
+      "title": "Malaikat Kobo vs Iblis Zeta",
+      "channel_name": "At Da Moment【 RORIN 】",
+      "published_at": null,
+      "duration_seconds": 195,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "wSHWDTbFcq4",
+      "title": "제가 방금 뭘 들은 거죠?",
+      "channel_name": "하땃쥐 Hatachi",
+      "published_at": null,
+      "duration_seconds": 525,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "zg_2EA7HSg0",
+      "title": "なんて言ってるか分からないけど可愛い #ホロライブ #こぼかなえる #音乃瀬奏 #轟はじめ",
+      "channel_name": "ホロタロの切り抜き置場",
+      "published_at": null,
+      "duration_seconds": 14,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w2-b003",
+  "source_generated_at": "2026-12-13T20:46:00Z"
+}

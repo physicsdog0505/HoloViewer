@@ -1,0 +1,398 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "NSD2EgN8IsM",
+  "channel_id": "UCGzTVXqMQHa4AgJVJIVvtDQ",
+  "channel_name": "Kikirara Vivi",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【歌枠/KARAOKE】縦型歌枠【 #綺々羅々ヴィヴィ #hololiveDEV_IS #FLOWGLOW】",
+  "published_at": "2025-06-26T13:19:00Z",
+  "duration_seconds": 13041,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Kikirara Vivi"
+  ],
+  "stream_summary_zh_tw": "本場為下午四點開台的突發直式歌回，綺々羅々ヴィヴィ以練習新曲與擴充曲庫為主軸，接連演唱《だいしきゅーだいしゅき》、《ファンサ》、《私がオバさんになっても》、《星座になれたら》、《アイドル》、《君の知らない物語》等共 15 首曲目（含安可重唱《ファンサ》）。過程中發生開場忘記開伴奏變清唱、與觀眾拿可樂乾杯怕打嗝、訂定點歌標籤「#びびうた」等趣味互動，尾聲則進行約五十分鐘的 Superchat 感謝並預告隔日大阪官方商店開幕的早安直播。",
+  "track_count": 15,
+  "playable_track_count": 15,
+  "talk_chapter_count": 16,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_f61e63015c",
+      "start_seconds": 1063,
+      "end_seconds": 1265,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "だいしきゅーだいしゅき",
+      "title_canonical": "だいしきゅーだいしゅき",
+      "original_artist": "femme fatale",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": "正式演唱版（先前曾因無伴奏失誤與搶拍重唱）",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_27592c5ab4",
+      "start_seconds": 1896,
+      "end_seconds": 2135,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ファンサ",
+      "title_canonical": "ファンサ",
+      "original_artist": "mona (CV: 夏川椎菜) / HoneyWorks",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_bf7154fe89",
+      "start_seconds": 2650,
+      "end_seconds": 2870,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "私がオバさんになっても",
+      "title_canonical": "私がオバさんになっても",
+      "original_artist": "森高千里",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_a2370fa298",
+      "start_seconds": 3570,
+      "end_seconds": 3805,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "星座になれたら",
+      "title_canonical": "星座になれたら",
+      "original_artist": "結束バンド",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_0054dff777",
+      "start_seconds": 4375,
+      "end_seconds": 4580,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "青い珊瑚礁",
+      "title_canonical": "青い珊瑚礁",
+      "original_artist": "松田聖子",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_561cfeab3f",
+      "start_seconds": 4990,
+      "end_seconds": 5198,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "アイドル",
+      "title_canonical": "アイドル",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_22244a5c4f",
+      "start_seconds": 5471,
+      "end_seconds": 5728,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "誇り高きアイドル",
+      "title_canonical": "誇り高きアイドル",
+      "original_artist": "mona (CV: 夏川椎菜) / HoneyWorks",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_48050c149b",
+      "start_seconds": 6102,
+      "end_seconds": 6428,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "君の知らない物語",
+      "title_canonical": "君の知らない物語",
+      "original_artist": "supercell",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_0b407a6c74",
+      "start_seconds": 6651,
+      "end_seconds": 6755,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ワールドイズマイン",
+      "title_canonical": "ワールドイズマイン",
+      "original_artist": "supercell feat. 初音ミク",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": "1番のみ (short ver.)",
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_2825a79780",
+      "start_seconds": 7350,
+      "end_seconds": 7618,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "プロミスザスター",
+      "title_canonical": "プロミスザスター",
+      "original_artist": "BiSH",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_5202ad213a",
+      "start_seconds": 7910,
+      "end_seconds": 8075,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ヴィラン",
+      "title_canonical": "ヴィラン",
+      "original_artist": "てにをは feat. flower",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_c70e3590e3",
+      "start_seconds": 8343,
+      "end_seconds": 8432,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "シャイニングスター",
+      "title_canonical": "シャイニングスター",
+      "original_artist": "魔王魂",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": "1番のみ (short ver.)",
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_34227a76ed",
+      "start_seconds": 8671,
+      "end_seconds": 8785,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "スターラブレイション",
+      "title_canonical": "スターラブレイション",
+      "original_artist": "ケラケラ",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": "1番のみ / 短版 (short ver.)",
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_a0d6552b63",
+      "start_seconds": 9260,
+      "end_seconds": 9390,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "全方向美少女",
+      "title_canonical": "全方向美少女",
+      "original_artist": "乃紫",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_27592c5ab4",
+      "start_seconds": 9648,
+      "end_seconds": 9892,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ファンサ",
+      "title_canonical": "ファンサ",
+      "original_artist": "mona (CV: 夏川椎菜) / HoneyWorks",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": "安可重唱 (Encore)",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 1060,
+      "title_zh_tw": "開場問候與音訊測試",
+      "summary_zh_tw": "下午四點準時開台與觀眾打招呼，設定循環 BGM 並分享近期忙碌與想早睡的近況；嘗試唱第一首時因誤切無伴奏清唱與搶拍而重來兩次。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1266,
+      "end_seconds": 1895,
+      "title_zh_tw": "曲間閒聊與《ファンサ》準備",
+      "summary_zh_tw": "聊起剛現學現賣第一首的趣事，解釋這場歌回主打練習新歌與擴充曲庫，並喝水、吃枇杷膏潤喉後準備挑戰《ファンサ》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 2136,
+      "end_seconds": 2649,
+      "title_zh_tw": "喉糖話題與海外觀眾比喻趣事",
+      "summary_zh_tw": "稱讚枇杷膏像杏仁豆腐般順口，聊起觀眾開玩笑說她的聲音像酒精濃度六度的酒，以及被海外觀眾比喻為「先苦後甘的啤酒」的趣事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2871,
+      "end_seconds": 3569,
+      "title_zh_tw": "年齡玩笑與《Minecraft》長時間開台心得",
+      "summary_zh_tw": "接續歌詞開玩笑說自己永遠 22 歲、不會變老，並分享近期沉迷《Minecraft》動輒開台十小時的發聲習慣與護喉心得。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 3806,
+      "end_seconds": 4374,
+      "title_zh_tw": "KTV 飲料偏好與可樂乾杯",
+      "summary_zh_tw": "與觀眾討論去 KTV 必點的哈密瓜蘇打、奶茶與薯條，還特地去拿了罐裝可樂與大家乾杯，接著一路擔心唱歌時會打嗝。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 4581,
+      "end_seconds": 4989,
+      "title_zh_tw": "懷舊偶像曲與世代情歌討論",
+      "summary_zh_tw": "演唱《青い珊瑚礁》後聊起這首跨世代名曲，並與觀眾討論現代令和世代在喜歡的人面前適合唱什麼可愛的告白歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 5199,
+      "end_seconds": 5470,
+      "title_zh_tw": "練習檢討與《誇り高きアイドル》預習",
+      "summary_zh_tw": "自嘲《アイドル》還有很多需要練習的地方，接著稍微預習旋律並準備挑戰下一首難度不低的偶像曲《誇り高きアイドル》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 5729,
+      "end_seconds": 6101,
+      "title_zh_tw": "學生時代 KTV 回憶與直式畫面幕後",
+      "summary_zh_tw": "分享學生時期跟朋友去 KTV 才開始接觸 Vocaloid 歌曲的回憶，並自爆直播直式結尾畫面其實是手動放大調整的幕後小故事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 6429,
+      "end_seconds": 6650,
+      "title_zh_tw": "高音暈眩與《ワールドイズマイン》挑戰",
+      "summary_zh_tw": "唱完《君の知らない物語》後直呼有點頭暈，接著預告下一首還在練習中、僅唱第一段的《ワールドイズマイン》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 6756,
+      "end_seconds": 7349,
+      "title_zh_tw": "確立點歌標籤「#びびうた」",
+      "summary_zh_tw": "檢討沒有主唱導唱時容易唱偏的狀況，並趁著曲間與觀眾一起敲定未來在社群平台募集想聽曲目的專屬標籤「#びびうた」。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 7619,
+      "end_seconds": 7909,
+      "title_zh_tw": "準備挑戰《ヴィラン》與讀音卡關",
+      "summary_zh_tw": "唱完《プロミスザスター》後讚嘆原唱超強，接著預告挑戰《ヴィラン》，並在試唱時被歌詞漢字讀音難倒而重來一次。",
+      "clips": []
+    },
+    {
+      "chapter_index": 12,
+      "start_seconds": 8076,
+      "end_seconds": 8342,
+      "title_zh_tw": "練習目標與免費素材神曲介紹",
+      "summary_zh_tw": "對觀眾以「有很多練習目標很棒」鼓勵自己感到開心，並預告接下來要唱只會第一段的免費素材經典神曲《シャイニングスター》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 13,
+      "start_seconds": 8433,
+      "end_seconds": 8670,
+      "title_zh_tw": "體育祭跳舞回憶與倒數兩首預告",
+      "summary_zh_tw": "自嘲又像在 KTV 進拍失敗，接著介紹同樣只唱第一段的青春戲劇主題曲，預告這場歌回已進入最後兩首階段。",
+      "clips": []
+    },
+    {
+      "chapter_index": 14,
+      "start_seconds": 8786,
+      "end_seconds": 9259,
+      "title_zh_tw": "中場休息與本篇最終曲預告",
+      "summary_zh_tw": "宣布先去洗手間一分鐘讓大家乖乖等待，回來後以無提示方式準備揭曉最適合自己形象的本篇壓軸曲《全方向美少女》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 15,
+      "start_seconds": 9391,
+      "end_seconds": 9647,
+      "title_zh_tw": "安可曲決定與感謝致意",
+      "summary_zh_tw": "唱完《全方向美少女》並接受觀眾熱情安可，決定從今天唱過的曲目中再次挑戰《ファンサ》作為壓軸安可，同時感謝觀眾的訂閱與按讚。",
+      "clips": []
+    },
+    {
+      "chapter_index": 16,
+      "start_seconds": 9893,
+      "end_seconds": 13040,
+      "title_zh_tw": "Superchat 感謝與大阪新店朝活預告",
+      "summary_zh_tw": "逐一唸讀本場收到的 Superchat 並分享對清唱失誤的懊惱，同時預告隔天大阪梅田官方商店開幕與早上七點的朝活行程，最後道晚安結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w2-b022",
+  "source_generated_at": "2026-12-14T02:25:00Z"
+}

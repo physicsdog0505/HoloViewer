@@ -1,0 +1,224 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "rvIy1IOZNtA",
+  "channel_id": "UCIBY1ollUsauvVi4hW4cumw",
+  "channel_name": "Sakamata Chloe",
+  "group": "JP",
+  "member_status": "affiliate",
+  "title": "【 #沙花叉クロヱ生誕LIVE 】沙花叉クロヱと不思議なキノコ 【ホロライブ/沙花叉クロヱ】",
+  "published_at": "2024-05-18T13:03:23Z",
+  "duration_seconds": 3975,
+  "category": "music_live",
+  "type_bucket": "3d_live",
+  "verification_status": "partial_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "沙花叉クロヱ",
+    "ときのそら",
+    "アキ・ローゼンタール",
+    "夏色まつり",
+    "常闇トワ",
+    "博衣こより"
+  ],
+  "stream_summary_zh_tw": "沙花叉クロヱ 2024 生日紀念 3D LIVE，依逐字稿重建 10 首曲目，包含《セツナトリップ》、《Our Bright Parade》、《アイドル》與原創曲《P.E.T.》、《右左君君右下上目きゅるんめちょかわ!》、《モードク》，另有 1 首曲目待確認。",
+  "track_count": 11,
+  "playable_track_count": 0,
+  "talk_chapter_count": 1,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_eb7e61e975",
+      "start_seconds": 612,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "セツナトリップ",
+      "title_canonical": "セツナトリップ",
+      "original_artist": "Last Note.",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_1aa47a8f60",
+      "start_seconds": 909,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "Our Bright Parade",
+      "title_canonical": "Our Bright Parade",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_7dc1c69dd3",
+      "start_seconds": 1192,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "この空がトリガー",
+      "title_canonical": "この空がトリガー",
+      "original_artist": "=LOVE",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_4a0a900bf1",
+      "start_seconds": 1510,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "さらば、愛しき悲しみたちよ",
+      "title_canonical": "さらば、愛しき悲しみたちよ",
+      "original_artist": "ももいろクローバーZ",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_97193d2abd",
+      "start_seconds": 1921,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "黒い羊",
+      "title_canonical": "黒い羊",
+      "original_artist": "欅坂46",
+      "singers": [
+        "沙花叉クロヱ",
+        "ときのそら",
+        "アキ・ローゼンタール",
+        "夏色まつり",
+        "常闇トワ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_8bfdc447b4",
+      "start_seconds": 2234,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "[未確認曲]",
+      "title_canonical": "[未確認曲]",
+      "original_artist": "未確認",
+      "singers": [
+        "沙花叉クロヱ",
+        "博衣こより"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_45535c3c57",
+      "start_seconds": 2431,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "クロノスタシス",
+      "title_canonical": "クロノスタシス",
+      "original_artist": "きのこ帝国",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_561cfeab3f",
+      "start_seconds": 2716,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "アイドル",
+      "title_canonical": "アイドル",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_2a7639b19f",
+      "start_seconds": 2951,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "P.E.T.",
+      "title_canonical": "P.E.T.",
+      "original_artist": "沙花叉クロヱ",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_e8bb365e24",
+      "start_seconds": 3158,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "右左君君右下上目きゅるんめちょかわ!",
+      "title_canonical": "右左君君右下上目きゅるんめちょかわ!",
+      "original_artist": "沙花叉クロヱ",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_c852bda6bc",
+      "start_seconds": 3431,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "モードク",
+      "title_canonical": "モードク",
+      "original_artist": "沙花叉クロヱ",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 612,
+      "title_zh_tw": "",
+      "summary_zh_tw": "開場倒數動畫與過場演出",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w3-b018",
+  "source_generated_at": "2026-12-14T06:52:00Z"
+}

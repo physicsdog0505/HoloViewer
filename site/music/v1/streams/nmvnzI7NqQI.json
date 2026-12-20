@@ -1,0 +1,393 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "nmvnzI7NqQI",
+  "channel_id": "UChgTyjG-pdNvxxhdsXfHQ5Q",
+  "channel_name": "Pavolia Reine",
+  "group": "ID",
+  "member_status": "active",
+  "title": "【ARCHIVED KARAOKE】I HAVE A HAPPY ANNOUNCEMENT!!!【Pavolia Reine/hololiveID 2nd gen】",
+  "published_at": "2024-05-29T19:21:44Z",
+  "duration_seconds": 7036,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "partial_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Pavolia Reine"
+  ],
+  "stream_summary_zh_tw": "Pavolia Reine 的不留檔歌回與重大發表直播，於 01:28:01 公開 3.0 形象發表預告，全場含安可共演唱 20 首曲目（含多首日語流行與 VOCALOID 熱門曲）。",
+  "track_count": 20,
+  "playable_track_count": 0,
+  "talk_chapter_count": 2,
+  "clip_count": 2,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_5282b40b20",
+      "start_seconds": 526,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "上海ハニー",
+      "title_canonical": "上海ハニー",
+      "original_artist": "ORANGE RANGE",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_a60f25e5e5",
+      "start_seconds": 824,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "Bling-Bang-Bang-Born",
+      "title_canonical": "Bling-Bang-Bang-Born",
+      "original_artist": "Creepy Nuts",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_98f1806a29",
+      "start_seconds": 1144,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "ビビデバ",
+      "title_canonical": "ビビデバ",
+      "original_artist": "星街すいせい",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_fc31afec26",
+      "start_seconds": 1437,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "人マニア",
+      "title_canonical": "人マニア",
+      "original_artist": "原口沙輔",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_3ed71ce614",
+      "start_seconds": 1767,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "[未確認曲目]",
+      "title_canonical": "[未確認曲目]",
+      "original_artist": null,
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_12d7f12fac",
+      "start_seconds": 2082,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "メフィスト",
+      "title_canonical": "メフィスト",
+      "original_artist": "女王蜂",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_e7e3341925",
+      "start_seconds": 2403,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "メランコリック",
+      "title_canonical": "メランコリック",
+      "original_artist": "Junky",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_ef0ac4e99d",
+      "start_seconds": 2673,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "115万キロのフィルム",
+      "title_canonical": "115万キロのフィルム",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_f8b5aa6e41",
+      "start_seconds": 2978,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "マリーゴールド",
+      "title_canonical": "マリーゴールド",
+      "original_artist": "あいみょん",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_bef89f8baf",
+      "start_seconds": 3373,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "Pretender",
+      "title_canonical": "Pretender",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_2ee003a8ae",
+      "start_seconds": 3740,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "からくりピエロ",
+      "title_canonical": "からくりピエロ",
+      "original_artist": "40mP",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_7947ed93e2",
+      "start_seconds": 4033,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "怪物",
+      "title_canonical": "怪物",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_a04f560797",
+      "start_seconds": 4397,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "名前のない怪物",
+      "title_canonical": "名前のない怪物",
+      "original_artist": "EGOIST",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_bac5100873",
+      "start_seconds": 4789,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "ミックスナッツ",
+      "title_canonical": "ミックスナッツ",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_46645a5161",
+      "start_seconds": 5063,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "恋愛裁判",
+      "title_canonical": "恋愛裁判",
+      "original_artist": "40mP",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_5282b40b20",
+      "start_seconds": 5593,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "上海ハニー",
+      "title_canonical": "上海ハニー",
+      "original_artist": "ORANGE RANGE",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": "アンコール",
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_a60f25e5e5",
+      "start_seconds": 5812,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "Bling-Bang-Bang-Born",
+      "title_canonical": "Bling-Bang-Bang-Born",
+      "original_artist": "Creepy Nuts",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": "アンコール",
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_98f1806a29",
+      "start_seconds": 6068,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "ビビデバ",
+      "title_canonical": "ビビデバ",
+      "original_artist": "星街すいせい",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": "アンコール",
+      "clips": []
+    },
+    {
+      "track_index": 19,
+      "song_id": "song_fc31afec26",
+      "start_seconds": 6292,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "人マニア",
+      "title_canonical": "人マニア",
+      "original_artist": "原口沙輔",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": "アンコール",
+      "clips": []
+    },
+    {
+      "track_index": 20,
+      "song_id": "song_3ed71ce614",
+      "start_seconds": 6531,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "[未確認曲目]",
+      "title_canonical": "[未確認曲目]",
+      "original_artist": null,
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": "アンコール",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 526,
+      "title_zh_tw": "開場問候",
+      "summary_zh_tw": "與觀眾打招呼並預告本場將有好消息發表。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 5281,
+      "end_seconds": 5593,
+      "title_zh_tw": "3.0 新模型發表預告",
+      "summary_zh_tw": "正式宣布即將舉辦 3.0 形象公開展示。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "gfEjVF-T0oM",
+      "title": "Reine's Manager is so based for letting Reine use this YABE thumbnail !",
+      "channel_name": "Ninja Zombie ch",
+      "published_at": null,
+      "duration_seconds": 133,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "zII63HBTUH4",
+      "title": "YOYOYO",
+      "channel_name": "Mira",
+      "published_at": null,
+      "duration_seconds": 71,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w3-b017",
+  "source_generated_at": "2026-12-14T06:46:00Z"
+}

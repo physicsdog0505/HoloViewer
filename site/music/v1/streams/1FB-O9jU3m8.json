@@ -1,0 +1,250 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "1FB-O9jU3m8",
+  "channel_id": "UCFTLzh12_nrtzqBPsTCqenA",
+  "channel_name": "Aki Rosenthal",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【スペシャルゲスト回】Acoustic Session Live 8th【ホロライブ/アキ・ローゼンタール】",
+  "published_at": "2022-08-08T12:49:44Z",
+  "duration_seconds": 4380,
+  "category": "music_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Aki Rosenthal",
+    "AZKi",
+    "イトイ",
+    "アシノ"
+  ],
+  "stream_summary_zh_tw": "本場為アキ・ローゼンタール於 Live bar「#蔦と葦」舉辦的第 8 回不插電生演奏演唱會特別來賓回，邀請 AZKi 擔任客座主唱、イトイ擔任客座鋼琴手，並與常駐吉他手アシノ攜手帶來 8 首全場生演奏曲目。開場兩人以經典動畫曲〈ムーンライト伝説〉合唱揭幕，隨後輪番呈現 AZKi 獨唱〈秒針を噛む〉、〈プラチナ〉、〈ダイヤモンド クレバス〉，アキ獨唱〈カブトムシ〉（鋼琴雙人合奏）與壓軸曲〈月のワルツ〉，以及兩人默契十足的合聲與對唱曲〈君をのせて〉與〈ライオン〉。尾聲除由來賓依序分享原創單曲與合輯消息外，アキ・ローゼンタール也驚喜發表個人「ねんどろいど（黏土人）」模型化決定。",
+  "track_count": 8,
+  "playable_track_count": 8,
+  "talk_chapter_count": 9,
+  "clip_count": 1,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_c9a04e32da",
+      "start_seconds": 456,
+      "end_seconds": 629,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ムーンライト伝説",
+      "title_canonical": "ムーンライト伝説",
+      "original_artist": "DALI",
+      "singers": [
+        "Aki Rosenthal",
+        "AZKi"
+      ],
+      "version_note": "アコースティック生演奏（ギター：アシノ、ピアノ：イトイ；AZKi 主唱、アキ・ローゼンタール合聲）",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_aeabb36ab6",
+      "start_seconds": 762,
+      "end_seconds": 1022,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "秒針を噛む",
+      "title_canonical": "秒針を噛む",
+      "original_artist": "ずっと真夜中でいいのに。",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": "アコースティック生演奏（ギター：アシノ、ピアノ：イトイ）",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_356633fbed",
+      "start_seconds": 1299,
+      "end_seconds": 1493,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "きみをのせて",
+      "title_canonical": "君をのせて",
+      "original_artist": "井上あずみ",
+      "singers": [
+        "Aki Rosenthal",
+        "AZKi"
+      ],
+      "version_note": "アコースティック生演奏（ギター：アシノ、ピアノ：イトイ；AZKi 主唱、アキ・ローゼンタール合聲）",
+      "clips": [
+        {
+          "clip_video_id": "C8CdT5liT3E",
+          "title": "AZKi and Akirose are Carrying You",
+          "channel_name": "Murasaki Ringo Vtuber Events & Collabs",
+          "published_at": null,
+          "duration_seconds": 198,
+          "source_start_seconds": 1299,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_8ca26acd60",
+      "start_seconds": 1707,
+      "end_seconds": 2007,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "カブトムシ",
+      "title_canonical": "カブトムシ",
+      "original_artist": "aiko",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": "ピアノ伴奏生演奏（ピアノ：イトイ）",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_709f2cdbd4",
+      "start_seconds": 2135,
+      "end_seconds": 2388,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "プラチナ",
+      "title_canonical": "プラチナ",
+      "original_artist": "坂本真綾",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": "アコースティック生演奏（ギター：アシノ、ピアノ：イトイ）",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_cad69e2d32",
+      "start_seconds": 2543,
+      "end_seconds": 2842,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ライオン",
+      "title_canonical": "ライオン",
+      "original_artist": "May'n・中島愛",
+      "singers": [
+        "Aki Rosenthal",
+        "AZKi"
+      ],
+      "version_note": "アコースティック生演奏（ギター：アシノ、ピアノ：イトイ；雙人交替主唱與合聲）",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_56b937b1b8",
+      "start_seconds": 2961,
+      "end_seconds": 3322,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ダイヤモンド クレバス",
+      "title_canonical": "ダイヤモンド クレバス",
+      "original_artist": "シェリル・ノーム starring May'n",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": "アコースティック生演奏（ギター：アシノ、ストリングス／キーボード：イトイ）",
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_37aaa935f1",
+      "start_seconds": 3557,
+      "end_seconds": 3808,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "月のワルツ",
+      "title_canonical": "月のワルツ",
+      "original_artist": "諫山実生",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": "アコースティック生演奏（ギター：アシノ、ピアノ：イトイ）",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 455,
+      "title_zh_tw": "開場問候、特別來賓介紹與當日歌單揭曉",
+      "summary_zh_tw": "アキ・ローゼンタール以 Live bar「#蔦と葦」第 8 回（8 月 8 日）特別來賓回開場，依序介紹常駐吉他手アシノ、客座主唱 AZKi 與首度於頻道登場的客座鋼琴手イトイ；聊到同日有常闇トワ 3D 演唱會、湊あくあ四週年等熱鬧行程，並公開全場 8 首曲目清單與「#蔦と葦」標籤由來。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 630,
+      "end_seconds": 761,
+      "title_zh_tw": "首曲合聲感想與第二曲預告",
+      "summary_zh_tw": "兩人興奮分享合唱〈ムーンライト伝説〉的樂趣，AZKi 盛讚アキ的合聲功力，アキ笑稱自己最愛唱合聲，也感嘆現場氛圍宛如高級酒吧般讓人想邊小酌邊聊到天亮；隨後介紹下一首由 AZKi 獨唱〈秒針を噛む〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1023,
+      "end_seconds": 1298,
+      "title_zh_tw": "〈秒針を噛む〉雪恥幕後與吉卜力名曲預告",
+      "summary_zh_tw": "眾人互相盛讚精彩演唱與生演奏，AZKi 與アシノ聊起過去在 AZKi 不插電演唱會曾合作此曲的「復仇雪恥」趣事與現場演出的臨場魔力；接著預告下一首帶來吉卜力經典〈君をのせて〉，アキ透露將為此曲加入自己構思的專屬合聲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1494,
+      "end_seconds": 1706,
+      "title_zh_tw": "吹奏樂團合聲經驗分享與鋼琴雙人合奏預告",
+      "summary_zh_tw": "AZKi 大讚アキ在〈君をのせて〉中的美妙合聲讓名曲更添層次，アキ分享過去在吹奏樂團吹奏法國號的經歷培養出喜愛編排合聲的習慣；隨後宣布下一首由アキ獨唱 aiko〈カブトムシ〉，並首度僅與イトイ的鋼琴進行雙人深度合奏。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2008,
+      "end_seconds": 2134,
+      "title_zh_tw": "鋼琴雙人合奏餘韻與第五曲〈プラチナ〉介紹",
+      "summary_zh_tw": "AZKi 感動直呼アキ與イトイ情感豐沛到彷彿被吸入音樂之中，アキ也分享跟隨鋼琴強弱起伏互動的現場セッション魅力；接著介紹下一首兩人同樣喜愛的名曲〈プラチナ〉，由 AZKi 登台獻唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2389,
+      "end_seconds": 2542,
+      "title_zh_tw": "現場生演奏魅力與〈ライオン〉選曲由來",
+      "summary_zh_tw": "盛讚〈プラチナ〉的編曲繽紛閃耀且充滿現場生命力，アキ笑稱這不是播放 CD 而是真正的生演奏；進入後半場前介紹由 AZKi 提議、兩人再度合唱的經典對唱曲〈ライオン〉，並約定未來還想舉辦第二次合作挑戰更多曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 2843,
+      "end_seconds": 2960,
+      "title_zh_tw": "〈ライオン〉合唱感想與超時空要塞系列話題",
+      "summary_zh_tw": "兩人暢談交替主唱與合聲的高難度快感，AZKi 笑稱內心已經起立鼓掌；隨後聊起對《超時空要塞 Frontier》與《Delta》系列樂曲的熱愛，順勢進入下一首由 AZKi 獨唱的〈ダイヤモンド クレバス〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 3323,
+      "end_seconds": 3556,
+      "title_zh_tw": "弦樂音色驚喜與壓軸曲〈月のワルツ〉介紹",
+      "summary_zh_tw": "分享原本預計以吉他為主軸、イトイ臨時切換弦樂音色加入讓氣氛瞬間昇華的幕後驚喜，以及主副歌進拍反覆彩排的緊張感；兩人討論未來定期開唱或即興點歌企劃後，由アキ預告以吉他與鋼琴伴奏獻唱壓軸曲〈月のワルツ〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 3809,
+      "end_seconds": 4380,
+      "title_zh_tw": "演出感想、全員近況告知與黏土人模型化發表",
+      "summary_zh_tw": "回味〈月のワルツ〉奇幻華爾滋氛圍與一期一會的生演奏魅力後，依序發表各自近況與告知：イトイ宣傳邀請 AI 歌手可不演唱的原創曲〈未来コンパス〉與 8 月 13 日發行的合輯《V-ARRANGERS CONPI》（收錄個人原創曲〈Phantom Sense〉），期間還發現ときのそら也在觀看直播；AZKi 宣傳 8 月 5 日發行、親自詞曲創作的新單曲〈ペトリコール〉並期待第二次合作；アシノ分享與アキ合作的過往作品；アキ・ローゼンタール壓軸宣布個人「ねんどろいど（黏土人）」模型化決定，最後與全員向觀眾道謝並以「おつロゼ！」作結。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "pilot-stress-20",
+  "source_generated_at": "2026-12-13T14:37:20Z"
+}

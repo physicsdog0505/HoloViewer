@@ -1,0 +1,416 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "rmJIEptlpAg",
+  "channel_id": "UCAWSyEs_Io8MtpY3m-zqILA",
+  "channel_name": "Momosuzu Nene",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【 歌枠 】今日も歌うぞー！！！元気いっぱいな曲になるつもりです！【 桃鈴ねね / hololive 】",
+  "published_at": "2026-06-28T11:28:23Z",
+  "duration_seconds": 8137,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "桃鈴ねね"
+  ],
+  "stream_summary_zh_tw": "桃鈴ねね的元氣歌回直播，從偶像團體 iLiFE! 與 M!LK 的話題新作唱起，一路串燒到《Keroro軍曹》、《蠟筆小新》、《哆啦A夢》、《涼宮春日的憂鬱》、《K-ON！輕音部》、《幸運星》、《虎與龍》、《妄想學生會》與《偶像宣言》等經典動畫歌曲，共熱唱 19 首，曲間與後半段並與觀眾輕鬆閒聊、宣傳 NEPOLABO 企劃與讀取 Super Chat。",
+  "track_count": 19,
+  "playable_track_count": 19,
+  "talk_chapter_count": 2,
+  "clip_count": 5,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_4d9bfdc267",
+      "start_seconds": 604,
+      "end_seconds": 822,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "アイドルライフスターターパック",
+      "title_canonical": "アイドルライフスターターパック",
+      "original_artist": "iLiFE!",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_693c5ddfc1",
+      "start_seconds": 877,
+      "end_seconds": 1084,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "好きすぎて滅！",
+      "title_canonical": "好きすぎて滅！",
+      "original_artist": "M!LK",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_4a2dd333b5",
+      "start_seconds": 1193,
+      "end_seconds": 1375,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "爆裂愛してる",
+      "title_canonical": "爆裂愛してる",
+      "original_artist": "M!LK",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_0ecd36ea47",
+      "start_seconds": 1650,
+      "end_seconds": 1875,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "BRAVE GROOVE",
+      "title_canonical": "BRAVE GROOVE",
+      "original_artist": "iLiFE!",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_c0be4a911f",
+      "start_seconds": 1895,
+      "end_seconds": 2080,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "きゃわぽっぴんどぅー",
+      "title_canonical": "きゃわぽっぴんどぅー",
+      "original_artist": "iLiFE!",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_65f08e372f",
+      "start_seconds": 2210,
+      "end_seconds": 2380,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ケロッ!とマーチ",
+      "title_canonical": "ケロッ!とマーチ",
+      "original_artist": "角田信朗＆いはたじゅり",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_e1115110c6",
+      "start_seconds": 2432,
+      "end_seconds": 2650,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "オラはにんきもの",
+      "title_canonical": "オラはにんきもの",
+      "original_artist": "のはらしんのすけ",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_79d87196ec",
+      "start_seconds": 2792,
+      "end_seconds": 2975,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ドラえもんのうた",
+      "title_canonical": "ドラえもんのうた",
+      "original_artist": "大杉久美子",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_1a8b0c051b",
+      "start_seconds": 3066,
+      "end_seconds": 3260,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ハレ晴レユカイ",
+      "title_canonical": "ハレ晴レユカイ",
+      "original_artist": "平野綾・茅原実里・後藤邑子",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_8a9e146e0a",
+      "start_seconds": 3280,
+      "end_seconds": 3520,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "いままでのあらすじ",
+      "title_canonical": "いままでのあらすじ",
+      "original_artist": "えすおーえす団",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_1352c04018",
+      "start_seconds": 3651,
+      "end_seconds": 3900,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Utauyo!!MIRACLE",
+      "title_canonical": "Utauyo!!MIRACLE",
+      "original_artist": "放課後ティータイム",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_353775cac4",
+      "start_seconds": 3948,
+      "end_seconds": 4120,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "カレーのちライス",
+      "title_canonical": "カレーのちライス",
+      "original_artist": "放課後ティータイム",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_c874113f7a",
+      "start_seconds": 4190,
+      "end_seconds": 4440,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "もってけ!セーラーふく",
+      "title_canonical": "もってけ!セーラーふく",
+      "original_artist": "泉こなた・柊かがみ・柊つかさ・高良みゆき",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_70cefb2415",
+      "start_seconds": 4591,
+      "end_seconds": 4805,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ハヤテのごとく!",
+      "title_canonical": "ハヤテのごとく!",
+      "original_artist": "KOTOKO",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_619a7c0af3",
+      "start_seconds": 4851,
+      "end_seconds": 5015,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ホーリーナイト",
+      "title_canonical": "ホーリーナイト",
+      "original_artist": "逢坂大河・川嶋亜美",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_c5bbad9b66",
+      "start_seconds": 5146,
+      "end_seconds": 5390,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "花咲く☆最強レジェンドDays",
+      "title_canonical": "花咲く☆最強レジェンドDays",
+      "original_artist": "トリプルブッキング",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_6e124a114c",
+      "start_seconds": 5426,
+      "end_seconds": 5615,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "大和撫子エデュケイション",
+      "title_canonical": "大和撫子エデュケイション",
+      "original_artist": "トリプルブッキング",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_070dfcd152",
+      "start_seconds": 5731,
+      "end_seconds": 5935,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "かくしん的☆めたまるふぉ～ぜっ!",
+      "title_canonical": "かくしん的☆めたまるふぉ～ぜっ!",
+      "original_artist": "土間うまる",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 19,
+      "song_id": "song_7ad6384a43",
+      "start_seconds": 6063,
+      "end_seconds": 6260,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "バラライカ",
+      "title_canonical": "バラライカ",
+      "original_artist": "月島きらり starring 久住小春",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 313,
+      "end_seconds": 600,
+      "title_zh_tw": "開場問候與選曲閒聊",
+      "summary_zh_tw": "開場影片播放完畢後與觀眾寒暄，說明今天想唱充滿元氣的偶像與動畫歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 6265,
+      "end_seconds": 8133,
+      "title_zh_tw": "NEPOLABO 宣傳、雜談與 SC 感謝",
+      "summary_zh_tw": "演唱結束後分享 NEPOLABO 相關企劃與日常趣味話題，並逐一念出觀眾的 Super Chat 與會員加入感謝。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "1wrze3NqnQ8",
+      "title": "【スパチャ読み】変態さんでした!!",
+      "channel_name": "ホロライブきりぬき便",
+      "published_at": null,
+      "duration_seconds": 16,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ZsLgJuk8xaA",
+      "title": "【ねねち大全】下ネタは好きじゃないと言いながら誰より楽しそうな桃鈴ねねの爆笑まとめ113連発ww【ホロライブ切り抜き/桃鈴ねね/総集編】",
+      "channel_name": "ホロライブ切り抜きまとめ💫",
+      "published_at": null,
+      "duration_seconds": 3774,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "b44Apj4pELY",
+      "title": "箱推しの行きつく先は…w",
+      "channel_name": "ホロライブ切り抜き ホロキリ!",
+      "published_at": null,
+      "duration_seconds": 30,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "bNhDOYWDRwY",
+      "title": "キラキラした目で“のどち○こ\"を連呼する現役アイドル桃鈴ねね",
+      "channel_name": "ホロライブきりぬき便",
+      "published_at": null,
+      "duration_seconds": 489,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "mafm4gGDPiQ",
+      "title": "Nene用兩個字帶過超長名字的粉絲!【Vtuber遜炮中翻】#桃鈴ねね #桃鈴音音 #MomosuzuNene #切り抜き #vtuber中文 #hololive中文 #ホロライブ #ホロカ #齁可夢",
+      "channel_name": "NENE社長の遜炮事務所Δ_所長",
+      "published_at": null,
+      "duration_seconds": 32,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w1-b009",
+  "source_generated_at": "2026-12-13T17:46:00Z"
+}

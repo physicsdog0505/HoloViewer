@@ -1,0 +1,639 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "65nLXVnYlF8",
+  "channel_id": "UCIBY1ollUsauvVi4hW4cumw",
+  "channel_name": "Sakamata Chloe",
+  "group": "JP",
+  "member_status": "affiliate",
+  "title": "【 歌枠 】 深夜や夏に聴きたい曲多めにJPOPなど歌います！【ホロライブ/沙花叉クロヱ】",
+  "published_at": "2024-07-12T17:57:03Z",
+  "duration_seconds": 13456,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "partial_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "沙花叉クロヱ"
+  ],
+  "stream_summary_zh_tw": "沙花叉クロヱ歌回直播，依逐字稿重建 17 首曲目，包含《花火》、《雲と幽霊》、《長く短い祭》、《ノーザンクロス》、《打上花火》與《君の知らない物語》等，另有第 12 曲原唱待確認。",
+  "track_count": 17,
+  "playable_track_count": 0,
+  "talk_chapter_count": 2,
+  "clip_count": 24,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_87c53e60c6",
+      "start_seconds": 606,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "花火",
+      "title_canonical": "花火",
+      "original_artist": "aiko",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_a63fc8764b",
+      "start_seconds": 1115,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "いかないで",
+      "title_canonical": "いかないで",
+      "original_artist": "想太",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "Su86Omrf9GA",
+          "title": "【歌詞付き】いかないで(Ikanaide)・想太(Sohta)【沙花叉クロヱ/歌枠(2024/7/12)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 190,
+          "source_start_seconds": 1115,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_c108cb1569",
+      "start_seconds": 1543,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "雲と幽霊",
+      "title_canonical": "雲と幽霊",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_f8bb825de7",
+      "start_seconds": 1952,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "靴の花火",
+      "title_canonical": "靴の花火",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_8cb3de8624",
+      "start_seconds": 2350,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "長く短い祭",
+      "title_canonical": "長く短い祭",
+      "original_artist": "椎名林檎",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "lh2OqHTA7EI",
+          "title": "【歌詞付き】長く短い祭(nagakumijikaimatsuri)・椎名林檎(shiinaringo)【沙花叉クロヱ/歌枠(2024/7/12)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 250,
+          "source_start_seconds": 2350,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_0a7e8aee66",
+      "start_seconds": 2701,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "ノーザンクロス",
+      "title_canonical": "ノーザンクロス",
+      "original_artist": "シェリル・ノーム starring May'n",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "WQQRcrrsPf4",
+          "title": "【歌詞付き】ノーザンクロス(Northern Cross)・May'n【沙花叉クロヱ/歌枠(2024/7/12)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 308,
+          "source_start_seconds": 2701,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_80772c0854",
+      "start_seconds": 3197,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "飛行艇",
+      "title_canonical": "飛行艇",
+      "original_artist": "King Gnu",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "ojSittUgxUk",
+          "title": "【歌詞付き】飛行艇(hikoutei)・King Gnu【沙花叉クロヱ/歌枠(2024/7/12)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 258,
+          "source_start_seconds": 3197,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_5ffca808cb",
+      "start_seconds": 3524,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "ロビンソン",
+      "title_canonical": "ロビンソン",
+      "original_artist": "スピッツ",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_34151fd1a2",
+      "start_seconds": 3900,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "チェリー",
+      "title_canonical": "チェリー",
+      "original_artist": "スピッツ",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_bdce431cb9",
+      "start_seconds": 4423,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "海の幽霊",
+      "title_canonical": "海の幽霊",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_d972df0d5f",
+      "start_seconds": 4802,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "Never Grow Up",
+      "title_canonical": "Never Grow Up",
+      "original_artist": "ちゃんみな",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "PBsq7DmWMw8",
+          "title": "【歌詞付き】Never Grow Up・ちゃんみな(Chanmina)【沙花叉クロヱ/歌枠(2024/7/12)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 196,
+          "source_start_seconds": 4802,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_77b5bfd1ed",
+      "start_seconds": 5155,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "パーフェクトクライム",
+      "title_canonical": "パーフェクトクライム",
+      "original_artist": "未確認",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_4f577b5395",
+      "start_seconds": 5472,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "打上花火",
+      "title_canonical": "打上花火",
+      "original_artist": "DAOKO×米津玄師",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_fe6510e93b",
+      "start_seconds": 5893,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "夏祭り",
+      "title_canonical": "夏祭り",
+      "original_artist": "Whiteberry",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "Z6v6Yex4oZo",
+          "title": "【歌詞付き】夏祭り(Natsu matsuri)・Whiteberry【沙花叉クロヱ/歌枠(2024/7/12)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 220,
+          "source_start_seconds": 5893,
+          "attach_type": "track",
+          "track_index": 14,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_711688ee7e",
+      "start_seconds": 6338,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "プラネタリウム",
+      "title_canonical": "プラネタリウム",
+      "original_artist": "大塚愛",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "hwU0j26_bvo",
+          "title": "【Romaji lyrics】プラネタリウム(Planetarium)・大塚愛(otsukaai)【Sakamata Chloe/stream(2024/7/12)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 302,
+          "source_start_seconds": 6338,
+          "attach_type": "track",
+          "track_index": 15,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_8ca26acd60",
+      "start_seconds": 6746,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "カブトムシ",
+      "title_canonical": "カブトムシ",
+      "original_artist": "aiko",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_48050c149b",
+      "start_seconds": 7260,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "君の知らない物語",
+      "title_canonical": "君の知らない物語",
+      "original_artist": "supercell",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "eK7FKeFCiNM",
+          "title": "【English lyrics】君の知らない物語(kiminoshiranaimonogatari)・supercell【Sakamata Chloe/stream(2024/7/12)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 337,
+          "source_start_seconds": 7260,
+          "attach_type": "track",
+          "track_index": 17,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 606,
+      "title_zh_tw": "",
+      "summary_zh_tw": "開場問候與雜談",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 7651,
+      "end_seconds": 13417,
+      "title_zh_tw": "",
+      "summary_zh_tw": "歌回結束後 SuperChat 讀留言與長篇雜談",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "-gZEUUYQNsU",
+      "title": "【Romaji lyrics】花火(hanabi)・aiko【Sakamata Chloe/stream(2024/7/12)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 277,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "11zPmf_8png",
+      "title": "【歌詞付き】チェリー(Cherry)・スピッツ(Spitz)【沙花叉クロヱ/歌枠(2024/7/12)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 258,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "2j9raWtbWSM",
+      "title": "犬のようにハッハッと舌を出すさかまた【沙花叉クロヱ/さかまたクロエ/切り抜き/ホロライブ/hololive/holoX】",
+      "channel_name": "切り抜きするか【雨海ルカ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 28,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "6G_w8tjXiFw",
+      "title": "【歌詞付き】ロビンソン(Robinson)・スピッツ(Spitz)【沙花叉クロヱ/歌枠(2024/7/12)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 257,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "AMJNRMzbNtE",
+      "title": "【歌詞付き】雲と幽霊(Kumo to Yuurei)・ヨルシカ(yorushika)【沙花叉クロヱ/歌枠(2024/7/12)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 315,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "FHL7cy0s5ms",
+      "title": "聽著腦內就會想起「連打!」的夏日歌曲!【沙花叉クロヱ】【hololive精華】",
+      "channel_name": "沙花叉の可愛飼育員",
+      "published_at": null,
+      "duration_seconds": 266,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "FWjoNevLU2E",
+      "title": "すねて頬っぺたプクー【沙花叉クロヱ/さかまたクロエ/切り抜き/ホロライブ/hololive/holoX】#shorts",
+      "channel_name": "切り抜きするか【雨海ルカ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 33,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ROaT5D78doM",
+      "title": "照慣例先舔三下,以後妳也是飼育員囉!【沙花叉クロヱ】【hololive精華】",
+      "channel_name": "沙花叉の可愛飼育員",
+      "published_at": null,
+      "duration_seconds": 83,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "cEL0-BMh0JY",
+      "title": "打上花火 - DAOKO×米津玄師【沙花叉クロヱ】【歌回中文翻譯】",
+      "channel_name": "Fir3k0",
+      "published_at": null,
+      "duration_seconds": 286,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "cbwbFMZQB5o",
+      "title": "【歌詞付き】海の幽霊(uminoyuurei)・米津玄師(YonezuKenshi)【沙花叉クロヱ/歌枠(2024/7/12)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 235,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "cnYYxA8aXf4",
+      "title": "【歌詞付き】靴の花火(Kutsu no Hanabi)・ヨルシカ(yorushika)【沙花叉クロヱ/歌枠(2024/7/12)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 303,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "hcoWcvYj_Og",
+      "title": "【歌詞付き】Perfect Crime・THE 118's【沙花叉クロヱ/歌枠(2024/7/12)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 248,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "rIwiGSZD_K0",
+      "title": "【歌詞付き】カブトムシ(Kabutomushi)・aiko【沙花叉クロヱ/歌枠(2024/7/12)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 307,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "sCFmPOD-6jQ",
+      "title": "【歌詞付き】打上花火(uchiagehanabi)・DAOKO×米津玄師(Yonezu Kenshi)【沙花叉クロヱ/歌枠(2024/7/12)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 287,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "wm-9xIdVLXw",
+      "title": "泣き顔で誕生日を祝うさかまた【沙花叉クロヱ/さかまたクロエ/切り抜き/ホロライブ/hololive/holoX】",
+      "channel_name": "切り抜きするか【雨海ルカ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 47,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "yOPLUmgzxv4",
+      "title": "POV You are Shion",
+      "channel_name": "Mira",
+      "published_at": null,
+      "duration_seconds": 65,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w3-b018",
+  "source_generated_at": "2026-12-14T06:52:00Z"
+}

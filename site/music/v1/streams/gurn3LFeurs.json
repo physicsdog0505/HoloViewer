@@ -1,0 +1,520 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "gurn3LFeurs",
+  "channel_id": "UCqm3BQLlJfvkTsX_hvm0UmA",
+  "channel_name": "Tsunomaki Watame",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】第９１回！わためぇ Night Fever!!【角巻わため/ホロライブ４期生】",
+  "published_at": "2022-08-20T22:00:28Z",
+  "duration_seconds": 29282,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Tsunomaki Watame"
+  ],
+  "stream_summary_zh_tw": "角巻わため第 91 回「わためぇ Night Fever!!」歌回，同時慶祝頻道公開影片突破 1000 部與訂閱數達 128 萬人，身穿多種花色浴衣搭配蘋果糖麥克風演唱，安可時更帶來〈吉原ラメント〉、〈マツケンサンバII〉與原創曲〈My song〉，最後進行長達數小時的 Super Chat 閱讀。",
+  "track_count": 11,
+  "playable_track_count": 11,
+  "talk_chapter_count": 5,
+  "clip_count": 21,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_66e06805bc",
+      "start_seconds": 2080,
+      "end_seconds": 2348,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ジェットコースター・ロマンス",
+      "title_canonical": "ジェットコースター・ロマンス",
+      "original_artist": "KinKi Kids",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_19e8f09827",
+      "start_seconds": 2576,
+      "end_seconds": 2774,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "太陽系デスコ",
+      "title_canonical": "太陽系デスコ",
+      "original_artist": "ナユタン星人 feat. 初音ミク",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_9425a605dc",
+      "start_seconds": 2965,
+      "end_seconds": 3145,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "独りんぼエンヴィー",
+      "title_canonical": "独りんぼエンヴィー",
+      "original_artist": "koyori (電ポルP) feat. 初音ミク",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_fd89b41a7c",
+      "start_seconds": 3459,
+      "end_seconds": 3763,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハナミズキ",
+      "title_canonical": "ハナミズキ",
+      "original_artist": "一青窈",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_520894f842",
+      "start_seconds": 3941,
+      "end_seconds": 4125,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "フォニイ",
+      "title_canonical": "フォニイ",
+      "original_artist": "ツミキ feat. 可不",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_6665af961a",
+      "start_seconds": 4561,
+      "end_seconds": 4848,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ROLL",
+      "title_canonical": "ROLL",
+      "original_artist": "ポルノグラフィティ",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_2aaeca20a7",
+      "start_seconds": 5082,
+      "end_seconds": 5340,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シシカバブー",
+      "title_canonical": "シシカバブー",
+      "original_artist": "ゆず",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_6c9f68e70c",
+      "start_seconds": 5545,
+      "end_seconds": 5804,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "HIGH PRESSURE",
+      "title_canonical": "HIGH PRESSURE",
+      "original_artist": "T.M.Revolution",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_53aee4a75d",
+      "start_seconds": 6897,
+      "end_seconds": 7098,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "吉原ラメント",
+      "title_canonical": "吉原ラメント",
+      "original_artist": "亜沙 feat. 重音テト",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "安可第 1 曲",
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_44ec08cee1",
+      "start_seconds": 7200,
+      "end_seconds": 7485,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "マツケンサンバII",
+      "title_canonical": "マツケンサンバII",
+      "original_artist": "松平健",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "安可第 2 曲",
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_a58bd48bc5",
+      "start_seconds": 7788,
+      "end_seconds": 7985,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "My song",
+      "title_canonical": "My song",
+      "original_artist": "角巻わため",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "安可第 3 曲",
+      "clips": [
+        {
+          "clip_video_id": "-NWTiLByDiQ",
+          "title": "スケベを否定するも、一瞬で正体を現してしまうわためぇ【角巻わため/ホロライブ切り抜き】",
+          "channel_name": "カットライブ / CutLive",
+          "published_at": null,
+          "duration_seconds": 82,
+          "source_start_seconds": 7788,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "6P11XlAbRTc",
+          "title": "浴衣で●●が大きくなり、さらに謎の新機能でホロライブサマーやっちゃってる角巻わため【ホロライブ切り抜き】",
+          "channel_name": "ホロライブ切り抜き速報",
+          "published_at": null,
+          "duration_seconds": 77,
+          "source_start_seconds": 7788,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "9tqXyT0nPBo",
+          "title": "Watame notices that her boobs in Yukata are too big [Hololive/Eng sub]",
+          "channel_name": "Sushi Clips",
+          "published_at": null,
+          "duration_seconds": 65,
+          "source_start_seconds": 7788,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "DQ4qMKXp-G4",
+          "title": "今まで気づかなかった自分についてのある事実を知り、衝撃を受けるわためぇ【角巻わため/ホロライブ切り抜き】",
+          "channel_name": "カットライブ / CutLive",
+          "published_at": null,
+          "duration_seconds": 179,
+          "source_start_seconds": 7788,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "Dwd1Eni0Vp4",
+          "title": "デカすぎるおっぺぇでコメント欄を挟むように上下に縦揺れしてくれる角巻わため【ホロライブ切り抜き】",
+          "channel_name": "ホロライブ速報【切り抜きch】",
+          "published_at": null,
+          "duration_seconds": 148,
+          "source_start_seconds": 7788,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "M3t0g3hSPog",
+          "title": "人たらしなだけでなく、実は羊たらしでもあったおかゆん【角巻わため・猫又おかゆ/ホロライブ切り抜き】",
+          "channel_name": "カットライブ / CutLive",
+          "published_at": null,
+          "duration_seconds": 71,
+          "source_start_seconds": 7788,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "OXY57KhUXVA",
+          "title": "不知火フレアに頭を撫でられる角巻わため【角巻わためホロライブ切り抜き】",
+          "channel_name": "ほろこれ[ホロライブ切り抜き]",
+          "published_at": null,
+          "duration_seconds": 61,
+          "source_start_seconds": 7788,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "TtrVIvgLzG8",
+          "title": "這呆羊又玩到得意忘形了!!模組都玩到亂七八糟啦w【角巻わため】【角卷綿芽】【Vtuber中文翻譯】",
+          "channel_name": "タク-ふーみ專門店",
+          "published_at": null,
+          "duration_seconds": 80,
+          "source_start_seconds": 7788,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "U1FIwmukl24",
+          "title": "在浴衣3D猜拳中作弊也沒有錯的綿芽~【角卷綿芽】【角巻わため】【hololive中文】【Vtuber精華】",
+          "channel_name": "角卷Hippo",
+          "published_at": null,
+          "duration_seconds": 102,
+          "source_start_seconds": 7788,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "V2oNOFImiX4",
+          "title": "実は今とんでもない人と食事しているんだと気付く時がある角巻わため【ホロライブ/ホロライブ切り抜き】",
+          "channel_name": "ホロライブの部屋【切り抜きch】",
+          "published_at": null,
+          "duration_seconds": 245,
+          "source_start_seconds": 7788,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "VUrlVYWkz0k",
+          "title": "才剛說自己不是色鬼...沒多久就又原形畢露了w【角巻わため】【角卷綿芽】【Vtuber中文翻譯】",
+          "channel_name": "タク-ふーみ專門店",
+          "published_at": null,
+          "duration_seconds": 65,
+          "source_start_seconds": 7788,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "Vk9MaA8lzZ8",
+          "title": "【ホロライブ切り抜き/角巻わため】ホロメンがハマるRUSTにわためぇが参加しない理由を改めて語る【白銀ノエル/白上フブキ/不知火フレア】",
+          "channel_name": "ホロライブ面白シーン切り抜きチャンネル【ホロクリップ】",
+          "published_at": null,
+          "duration_seconds": 321,
+          "source_start_seconds": 7788,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "_mbrVYRdiTo",
+          "title": "大叔羊對新衣團長讚不絕口 但另一邊的團長已經化身悲傷的野獸了w【角卷綿芽】【白銀諾艾爾】【hololive中文】【Vtuber精華】",
+          "channel_name": "角卷Hippo",
+          "published_at": null,
+          "duration_seconds": 145,
+          "source_start_seconds": 7788,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "b3taTUw_8_M",
+          "title": "Watame ha vuelto, grande, y trajo dulces. [Hololive Sub Español]",
+          "channel_name": "Genki Damas y mas. [Clips de Vtubers Diarios]",
+          "published_at": null,
+          "duration_seconds": 79,
+          "source_start_seconds": 7788,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "cmawuq5vwoQ",
+          "title": "視聴者から「顔べったべた」と言われるわため【角巻わため/ホロライブ切り抜き】#Shorts #hololive #vtuber #ホロライブ切り抜き #角巻わため",
+          "channel_name": "わための研究室",
+          "published_at": null,
+          "duration_seconds": 28,
+          "source_start_seconds": 7788,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "emXI9vfKkIA",
+          "title": "Watame cheats in Janken but WATAME HA WARUKUNAI YONEE?【Hololive Clip/EngSub】",
+          "channel_name": "VRoom / Hololive Clips",
+          "published_at": null,
+          "duration_seconds": 76,
+          "source_start_seconds": 7788,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "oct4-T2Jpso",
+          "title": "看到觀眾下定決心減肥 這隻羊又調皮了w【角卷綿芽】【角巻わため】【hololive中文】【Vtuber精華】",
+          "channel_name": "角卷Hippo",
+          "published_at": null,
+          "duration_seconds": 88,
+          "source_start_seconds": 7788,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "pncVI8N4NzY",
+          "title": "猫又おかゆに褒められる角巻わため【角巻わためホロライブ切り抜き】",
+          "channel_name": "ほろこれ[ホロライブ切り抜き]",
+          "published_at": null,
+          "duration_seconds": 50,
+          "source_start_seconds": 7788,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "u-_VEugLaeI",
+          "title": "嫌いなピーマン料理を食べさせられそうになり、駄々をこねるわためぇがかわいい【角巻わため/ホロライブ切り抜き】",
+          "channel_name": "カットライブ / CutLive",
+          "published_at": null,
+          "duration_seconds": 96,
+          "source_start_seconds": 7788,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "v1IccEWqOH4",
+          "title": "這還真是幸福的煩惱呢...某天使聽到會生氣吧w【角巻わため】【角卷綿芽】【不知火フレア】【不知火芙蕾雅】【Vtuber中文翻譯】",
+          "channel_name": "タク-ふーみ專門店",
+          "published_at": null,
+          "duration_seconds": 116,
+          "source_start_seconds": 7788,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "wP5xRiUOCsU",
+          "title": "推し発表の流れでエアコメを読んでしまうわためぇ【角巻わため/ホロライブ切り抜き】",
+          "channel_name": "カットライブ / CutLive",
+          "published_at": null,
+          "duration_seconds": 96,
+          "source_start_seconds": 7788,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 267,
+      "title_zh_tw": "開場影片",
+      "summary_zh_tw": "播放角巻わため的開場動畫影片。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 268,
+      "end_seconds": 2079,
+      "title_zh_tw": "浴衣展示與 1000 部影片紀念乾杯",
+      "summary_zh_tw": "展示多種浴衣花色與麥克風、煙火配件，並與觀眾乾杯慶祝頻道公開影片達 1000 部與訂閱 128 萬人，順道預告與フブキ的來賓節目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 5805,
+      "end_seconds": 6896,
+      "title_zh_tw": "換裝泳裝與安可選曲討論",
+      "summary_zh_tw": "換上泳裝與草帽與觀眾互動，決定安可曲目並短暫離席準備。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 7986,
+      "end_seconds": 9043,
+      "title_zh_tw": "1000 部影片感言、截圖時間與片尾",
+      "summary_zh_tw": "分享對〈My song〉的感觸與未來目標，拿著蘋果糖麥克風與煙火截圖，進行一本締後播放片尾。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 9044,
+      "end_seconds": 29281,
+      "title_zh_tw": "Super Chat 感謝閱讀時間",
+      "summary_zh_tw": "進入長達數小時的 Super Chat 閱讀與深夜雜談時段。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b040",
+  "source_generated_at": "2026-12-14T08:07:00Z"
+}

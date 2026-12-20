@@ -1,0 +1,552 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "-w0N2VSHkqM",
+  "channel_id": "UCdn5BQ06XqgXoAxIhbqw5Rg",
+  "channel_name": "Shirakami Fubuki",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】趣味曲で構成される古の歌枠 【ホロライブ/白上フブキ】",
+  "published_at": "2022-04-22T14:37:27Z",
+  "duration_seconds": 4448,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Shirakami Fubuki"
+  ],
+  "stream_summary_zh_tw": "白上吹雪以個人嗜好與懷舊名曲為核心的「古之歌回」直播，前半段演唱 P丸様。、DECO*27 與 fhána 等曲目，中段展開濃厚的 Sound Horizon 地平線專場熱唱，尾聲則加碼演唱假面騎士系列主題曲片段與清唱安可。",
+  "track_count": 14,
+  "playable_track_count": 14,
+  "talk_chapter_count": 3,
+  "clip_count": 21,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_de031500d0",
+      "start_seconds": 353,
+      "end_seconds": 525,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シル・ヴ・プレジデント",
+      "title_canonical": "シル・ヴ・プレジデント",
+      "original_artist": "P丸様。",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_1fa9fdfb78",
+      "start_seconds": 641,
+      "end_seconds": 860,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "愛言葉III",
+      "title_canonical": "愛言葉III",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_b733cf24f0",
+      "start_seconds": 989,
+      "end_seconds": 1250,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "青空のラプソディ",
+      "title_canonical": "青空のラプソディ",
+      "original_artist": "fhána",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_51d493c875",
+      "start_seconds": 1343,
+      "end_seconds": 1653,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "緋色の風車",
+      "title_canonical": "緋色の風車",
+      "original_artist": "Sound Horizon",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_0bc7979632",
+      "start_seconds": 1818,
+      "end_seconds": 2010,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "StarDust",
+      "title_canonical": "StarDust",
+      "original_artist": "Sound Horizon",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_a12c71bf2e",
+      "start_seconds": 2091,
+      "end_seconds": 2354,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "澪音の世界",
+      "title_canonical": "澪音の世界",
+      "original_artist": "Sound Horizon",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_e216bc14ad",
+      "start_seconds": 2537,
+      "end_seconds": 2715,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "脳漿炸裂ガール",
+      "title_canonical": "脳漿炸裂ガール",
+      "original_artist": "れるりり",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_aa17565bb8",
+      "start_seconds": 2805,
+      "end_seconds": 2900,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "星空へと続く坂道",
+      "title_canonical": "星空へと続く坂道",
+      "original_artist": "Sound Horizon",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": "ショート／抜粋",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_851dfc4658",
+      "start_seconds": 2926,
+      "end_seconds": 3170,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "狼欒神社顕現",
+      "title_canonical": "狼欒神社顕現",
+      "original_artist": "Sound Horizon",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_0ccf986774",
+      "start_seconds": 3232,
+      "end_seconds": 3515,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "黒の予言書",
+      "title_canonical": "黒の予言書",
+      "original_artist": "Sound Horizon",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_9c6bf9348a",
+      "start_seconds": 3652,
+      "end_seconds": 3840,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "恋人を射ち堕とした日",
+      "title_canonical": "恋人を射ち堕とした日",
+      "original_artist": "Sound Horizon",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_80b40d3ae8",
+      "start_seconds": 4121,
+      "end_seconds": 4186,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "W-B-X 〜W-Boiled Extreme〜",
+      "title_canonical": "W-B-X 〜W-Boiled Extreme〜",
+      "original_artist": "上木彩矢 w TAKUYA",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": "ショート／抜粋",
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_68a0d859c9",
+      "start_seconds": 4210,
+      "end_seconds": 4283,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "NEXT LEVEL",
+      "title_canonical": "NEXT LEVEL",
+      "original_artist": "YU-KI",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": "ショート／抜粋",
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_c9d063819c",
+      "start_seconds": 4310,
+      "end_seconds": 4328,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Journey through the Decade",
+      "title_canonical": "Journey through the Decade",
+      "original_artist": "GACKT",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": "アカペラ／ワンフレーズ",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 350,
+      "title_zh_tw": "開場問候與趣味歌單預告",
+      "summary_zh_tw": "介紹本次以個人喜好與懷舊老歌為主的歌回主題。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3845,
+      "end_seconds": 4120,
+      "title_zh_tw": "Sound Horizon 感言與特攝曲閒聊",
+      "summary_zh_tw": "感謝製作卡拉OK伴奏的創作者，並與觀眾聊假面騎士系列歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 4330,
+      "end_seconds": 4447,
+      "title_zh_tw": "收尾道別與預告後續實況",
+      "summary_zh_tw": "預告稍後洗完澡將接續進行 Final Fantasy 實況，並向觀眾道別。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "4e8nMxXeBKo",
+      "title": "自分のにおいが臭すぎたホロメン達...【白上フブキ 赤井はあと 天音かなた 桃鈴ねね 白銀ノエル】",
+      "channel_name": "ホロステップ",
+      "published_at": null,
+      "duration_seconds": 834,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "4eDXPqUoGEo",
+      "title": "恥ずかしいPONを見てしまった人に対して渾身の忘れろビームを放ち記憶を改ざんするホロメン31人まとめ【ホロライブ切り抜き】",
+      "channel_name": "みんと",
+      "published_at": null,
+      "duration_seconds": 1206,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "5dDBUlWXFPY",
+      "title": "Fubuki Gets Caught Sniffing Her Own Sweat After Forgetting To Mute Her Mic 【ENG Sub/Hololive】",
+      "channel_name": "Vtube Tengoku",
+      "published_at": null,
+      "duration_seconds": 49,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "70oQ_Y_HF8A",
+      "title": "【白上吹雪】獻唱有如歌劇般歌曲-\"黑之預言書\"(Sound Horizon-黒の予言書)雙字幕【Hololive/ホロライブ/白上フブキ】 | 歌曲翻譯剪輯",
+      "channel_name": "R.P.S. Channel",
+      "published_at": null,
+      "duration_seconds": 321,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "7EVAPMsBU9o",
+      "title": "【放送事故】マイク切り忘れで汗臭いのがバレてしまう【白上フブキ】",
+      "channel_name": "ホロステップ",
+      "published_at": null,
+      "duration_seconds": 97,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Fpzl3mI0dPg",
+      "title": "【フブキ】配信切り忘れでプライベートな声が丸聞こえになってしまう【白上フブキ/ホロライブ 切り抜き】",
+      "channel_name": "ホロりんご",
+      "published_at": null,
+      "duration_seconds": 137,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "FtGU7lJHyvw",
+      "title": "ホロライブ 特撮ソングメドレー",
+      "channel_name": "ホロライブゲーマーズ【切り抜き】",
+      "published_at": null,
+      "duration_seconds": 5067,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "KaI01uFHbsg",
+      "title": "Shirakami Fubuki forgets to mute and reveals her smell.[Animated Hololive/Eng sub]",
+      "channel_name": "Yan_noka[EN]",
+      "published_at": null,
+      "duration_seconds": 101,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "OQ-R61wgkpY",
+      "title": "『 臭うぞ白上!! 』くんくんすこん部大量発生中!!!【まとめ】【白上フブキ】",
+      "channel_name": "ホロステップ",
+      "published_at": null,
+      "duration_seconds": 506,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "QiT_BkQat0I",
+      "title": "Фубуки хочет, чтобы вы забыли это видео. [Hololive RU SUB]",
+      "channel_name": "Chotto!",
+      "published_at": null,
+      "duration_seconds": 53,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "T2Ju26Tpflc",
+      "title": "【ホロライブ】視聴注意!?衝撃的過ぎるホロメンの放送事故7選【ゆっくり解説】",
+      "channel_name": "V界隈情報局 (ホロ推し)",
+      "published_at": null,
+      "duration_seconds": 933,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "U2txKu_Iz_o",
+      "title": "『放送事故』【マイクきり忘れで自分のにおいがバレてしまう白上フブキ】【#白上フブキ #shorts 】",
+      "channel_name": "ホロステップ",
+      "published_at": null,
+      "duration_seconds": 16,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "VQBcVBEpa-Q",
+      "title": "『可愛すぎる』フブちゃんの『忘れろビーム』まとめ【個人的おすすめ】",
+      "channel_name": "ホロステップ",
+      "published_at": null,
+      "duration_seconds": 236,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Ypv2WoKdWQw",
+      "title": "フブちゃんが放送事故で大変な事に!?【まとめ】【白上フブキ】",
+      "channel_name": "ホロステップ",
+      "published_at": null,
+      "duration_seconds": 558,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "_icUS0EAs5c",
+      "title": "hololive JP Forgot To Turn Off The Stream!【hololive clips】",
+      "channel_name": "hololive clips Ch.",
+      "published_at": null,
+      "duration_seconds": 509,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "_wGfENnAdOw",
+      "title": "マイクを切り忘れちゃうフブちゃんが可愛すぎる!!【まとめ】【白上フブキ】",
+      "channel_name": "ホロステップ",
+      "published_at": null,
+      "duration_seconds": 525,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "exdhmnQv0oI",
+      "title": "Hololive Fan Animation Compilation(3)[Yan_noka/Animated Hololive/Eng sub]",
+      "channel_name": "Yan_noka[EN]",
+      "published_at": null,
+      "duration_seconds": 1514,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "exw2uwoQilo",
+      "title": "『放送事故』【マイクきり忘れで自分のにおいがバレてしまう白上フブキ】",
+      "channel_name": "ホロステップ",
+      "published_at": null,
+      "duration_seconds": 87,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ghgszY0qVX8",
+      "title": "在聞自己汗臭的狐狸,卻忘記了靜音【白上吹雪/白上フブキ】",
+      "channel_name": "Half Water",
+      "published_at": null,
+      "duration_seconds": 65,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "r5Po6EWLPGA",
+      "title": "Fubuki lupa mute lagi [ Hololive ]",
+      "channel_name": "Zuhri id.Tukang clip",
+      "published_at": null,
+      "duration_seconds": 68,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "wK54P0DTslQ",
+      "title": "配信切り忘れで事故りかけたホロメンの反応4選 #ホロライブ",
+      "channel_name": "ホロライブが好きすぎるんだ【切り抜き】",
+      "published_at": null,
+      "duration_seconds": 44,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b049",
+  "source_generated_at": "2026-12-14T09:40:00Z"
+}

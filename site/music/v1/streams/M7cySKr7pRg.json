@@ -1,0 +1,158 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "M7cySKr7pRg",
+  "channel_id": "UC6eWCld0KwmyHFbAqK3V-Rw",
+  "channel_name": "Hakui Koyori",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】デビュー5か月記念日！楽しく歌う～！【博衣こより/ホロライブ】",
+  "published_at": "2022-04-28T12:27:36Z",
+  "duration_seconds": 7751,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Hakui Koyori"
+  ],
+  "stream_summary_zh_tw": "博衣こより慶祝出道滿五個月紀念日的全動畫歌曲主題歌回，前半段一連演唱7首經典動畫名曲（包含〈空色デイズ〉、〈コネクト〉與〈創聖のアクエリオン〉等），後半段則進行約一小時的Super Chat感謝讀念與出道五個月回顧。",
+  "track_count": 7,
+  "playable_track_count": 7,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_aaa2cb58a6",
+      "start_seconds": 400,
+      "end_seconds": 645,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "空色デイズ",
+      "title_canonical": "空色デイズ",
+      "original_artist": "中川翔子",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_45389628d3",
+      "start_seconds": 863,
+      "end_seconds": 1175,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "フリージア",
+      "title_canonical": "フリージア",
+      "original_artist": "Uru",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_a3bffa7d2a",
+      "start_seconds": 1359,
+      "end_seconds": 1629,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "コネクト",
+      "title_canonical": "コネクト",
+      "original_artist": "ClariS",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_a55f43588d",
+      "start_seconds": 1720,
+      "end_seconds": 1796,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハム太郎とっとこうた",
+      "title_canonical": "ハム太郎とっとこうた",
+      "original_artist": "ハムちゃんず",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_56b937b1b8",
+      "start_seconds": 1999,
+      "end_seconds": 2334,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ダイヤモンド クレバス",
+      "title_canonical": "ダイヤモンド クレバス",
+      "original_artist": "シェリル・ノーム starring May'n",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_5815ac902d",
+      "start_seconds": 2655,
+      "end_seconds": 2895,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Cry Baby",
+      "title_canonical": "Cry Baby",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_89655055d1",
+      "start_seconds": 3044,
+      "end_seconds": 3335,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "創聖のアクエリオン",
+      "title_canonical": "創聖のアクエリオン",
+      "original_artist": "AKINO",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 400,
+      "title_zh_tw": "開場問候與出道5個月紀念談話",
+      "summary_zh_tw": "慶祝出道滿五個月並與觀眾打招呼，預告本次將帶來全動畫歌曲的歌回。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3335,
+      "end_seconds": 7750,
+      "title_zh_tw": "Super Chat 感謝讀念與22時聯動預告",
+      "summary_zh_tw": "在結束7首動畫歌曲演唱後進入長時段Super Chat讀念，感謝觀眾陪伴迎來出道五個月與各項里程碑，並預告22點的聯動直播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b049",
+  "source_generated_at": "2026-12-14T09:42:00Z"
+}

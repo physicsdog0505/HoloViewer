@@ -1,0 +1,326 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "UWVOi46bGuo",
+  "channel_id": "UCp6993wxpyDPHUpavwDFqgg",
+  "channel_name": "Tokino Sora",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【オリ曲歌枠】ぬんちゃん歌うよ！！【ホロライブ/ときのそら】",
+  "published_at": "2025-11-15T09:42:44Z",
+  "duration_seconds": 5963,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Tokino Sora"
+  ],
+  "stream_summary_zh_tw": "本場為ときのそら（Tokino Sora）的原創曲歌回，共演唱 12 首個人原創歌曲。為配合 2026 年 1 月舉辦的大型個人演唱會「New Year's Party 2026『Dreams in Motion』」，直播中特別挑選多首適合現場應援、拍手與大合唱的曲目帶領觀眾預習口號，並穿插介紹演唱會門票二次先行抽選、會場座位區配置與隔日截止的周邊商品資訊。",
+  "track_count": 12,
+  "playable_track_count": 12,
+  "talk_chapter_count": 13,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_b8fca7e127",
+      "start_seconds": 480,
+      "end_seconds": 795,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "花時の空",
+      "title_canonical": "花時の空",
+      "original_artist": "ときのそら",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_0e6a13e9b6",
+      "start_seconds": 1008,
+      "end_seconds": 1238,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Beyond",
+      "title_canonical": "Beyond",
+      "original_artist": "ときのそら",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_ed412cfdd7",
+      "start_seconds": 1435,
+      "end_seconds": 1649,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ブルーベリームーン",
+      "title_canonical": "ブルーベリームーン",
+      "original_artist": "ときのそら",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_099fff514c",
+      "start_seconds": 1818,
+      "end_seconds": 2006,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "フレーフレーLOVE",
+      "title_canonical": "フレーフレーLOVE",
+      "original_artist": "ときのそら",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_80ddc89d0d",
+      "start_seconds": 2364,
+      "end_seconds": 2548,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "傘賛歌",
+      "title_canonical": "傘賛歌",
+      "original_artist": "ときのそら",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_14e2455062",
+      "start_seconds": 2700,
+      "end_seconds": 2912,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ぐるぐる・ラブストーリー",
+      "title_canonical": "ぐるぐる・ラブストーリー",
+      "original_artist": "ときのそら",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_b6ef176af9",
+      "start_seconds": 3164,
+      "end_seconds": 3347,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "スタースタースタート",
+      "title_canonical": "スタースタースタート",
+      "original_artist": "ときのそら",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_d636880729",
+      "start_seconds": 4025,
+      "end_seconds": 4185,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "エレクトリカル・サーフィン",
+      "title_canonical": "エレクトリカル・サーフィン",
+      "original_artist": "ときのそら",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": "因伴奏延遲於前段暫停調整後繼續演唱",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_ad7e9a7c1f",
+      "start_seconds": 4290,
+      "end_seconds": 4504,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "∞超スーパー無限インフィニティ∞",
+      "title_canonical": "∞超スーパー無限インフィニティ∞",
+      "original_artist": "ときのそら",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_386619f870",
+      "start_seconds": 4654,
+      "end_seconds": 4935,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "夢色アスタリスク",
+      "title_canonical": "夢色アスタリスク",
+      "original_artist": "ときのそら",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_9f325ba4c5",
+      "start_seconds": 5020,
+      "end_seconds": 5271,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ヒロイック・ヒロイン",
+      "title_canonical": "ヒロイック・ヒロイン",
+      "original_artist": "ときのそら",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_baf6a06be2",
+      "start_seconds": 5422,
+      "end_seconds": 5684,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ユメゾラ☆ファンファーレ",
+      "title_canonical": "ユメゾラ☆ファンファーレ",
+      "original_artist": "ときのそら",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 478,
+      "title_zh_tw": "開場待機與問候介紹",
+      "summary_zh_tw": "待機動畫播放原創曲串燒，開場後向觀眾打招呼並說明本次為純原創曲歌回。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 795,
+      "end_seconds": 1008,
+      "title_zh_tw": "加濕器插曲與演唱會預習說明",
+      "summary_zh_tw": "聊到忘記開加濕器與水箱水量不足的狀況，並預告接下來將演唱適合為一月個人演唱會預習的曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1238,
+      "end_seconds": 1435,
+      "title_zh_tw": "雜談互動與歌詞勘誤插曲",
+      "summary_zh_tw": "回應聊天室留言並吐槽加濕器運轉的白噪音，準備演唱下一首歌時發現手邊拿到的歌詞檔案有不少誤植。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1649,
+      "end_seconds": 1818,
+      "title_zh_tw": "歌詞誤植吐槽與應援練習預告",
+      "summary_zh_tw": "說明剛才歌詞檔中饒舌段落與一、二段歌詞錯置的問題，感謝新加入的頻道會員後，決定選唱有應援口號的曲目帶大家練習。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2006,
+      "end_seconds": 2364,
+      "title_zh_tw": "原創曲數量與演唱會歌單討論",
+      "summary_zh_tw": "回覆觀眾關於演唱會需複習多少原創曲的提問，提到目前已累積約七、八十首原創曲，並討論一月演唱會預計演唱的曲數規模。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2548,
+      "end_seconds": 2700,
+      "title_zh_tw": "音域心得與下一首應援曲選曲",
+      "summary_zh_tw": "表示《傘賛歌》唱起來很開心但高音負擔不小，接著挑選另一首適合現場互動喊聲的可愛曲目，同時回應觀眾關於動畫歌曲的話題。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 2912,
+      "end_seconds": 3164,
+      "title_zh_tw": "門票二次抽選與學生優惠席討論",
+      "summary_zh_tw": "笑稱這場直播已變成演唱會應援練習回，並談及一月演唱會的門票二次先行抽選、學生優惠席名額狀況，以及感謝近期因 GTA 實況入坑的新觀眾。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 3347,
+      "end_seconds": 4025,
+      "title_zh_tw": "演唱會周邊商品與座位區介紹",
+      "summary_zh_tw": "唱完後一邊哼唱《羽を手にして》片段一邊切換畫面，詳細介紹一月演唱會的服飾、應援棒替換頭等周邊商品及會場各座位區票價配置，鼓勵觀眾踴躍報名。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 4185,
+      "end_seconds": 4290,
+      "title_zh_tw": "《Pulse》專輯炒熱氣氛曲目挑選",
+      "summary_zh_tw": "從專輯《Pulse》中尋找能炒熱現場氣氛的曲目，決定演唱歌名超長、節奏感十足的電音應援曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 4504,
+      "end_seconds": 4654,
+      "title_zh_tw": "應援口號記憶挑戰與經典曲預告",
+      "summary_zh_tw": "詢問大家是否記住《∞超スーパー無限インフィニティ∞》的口號，並預告下一首《夢色アスタリスク》的拍手與喊聲時機。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 4935,
+      "end_seconds": 5020,
+      "title_zh_tw": "觀眾合唱曲目介紹",
+      "summary_zh_tw": "感謝新會員加入後，選唱希望現場觀眾能一起大聲合唱的《ヒロイック・ヒロイン》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 12,
+      "start_seconds": 5271,
+      "end_seconds": 5422,
+      "title_zh_tw": "周邊截止提醒與壓軸曲介紹",
+      "summary_zh_tw": "再次提醒演唱會二次抽選與周邊預購將於隔日 23:59 截止，並介紹最後一首壓軸曲《ユメゾラ☆ファンファーレ》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 13,
+      "start_seconds": 5684,
+      "end_seconds": 5962,
+      "title_zh_tw": "合唱段落說明、多語道謝與片尾結語",
+      "summary_zh_tw": "說明《ユメゾラ☆ファンファーレ》希望觀眾合唱的特定段落，預告晚上可能還會開台，並用多國語言感謝觀眾收看後進入片尾動畫。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w2-b005",
+  "source_generated_at": "2026-12-13T21:55:00Z"
+}

@@ -1,0 +1,198 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "20QPTz-iy68",
+  "channel_id": "UCAoy6rzhSf4ydcYjJw3WoVg",
+  "channel_name": "Airani Iofifteen",
+  "group": "ID",
+  "member_status": "active",
+  "title": "【#ホロナツ歌枠リレー】SUMMER? SUMMER!【 iofi / hololiveID 】",
+  "published_at": "2025-07-26T06:07:30Z",
+  "duration_seconds": 1898,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Airani Iofifteen"
+  ],
+  "stream_summary_zh_tw": "本場為 Airani Iofifteen 參與「Holonatsu 夏日歌回接力」的直播，因同僚身體不適而將時長延長至約三十分鐘。開場即連唱兩遍〈ハム太郎とっとこうた〉炒熱氣氛，隨後接連演繹〈DISCOTHEQUE〉、〈キューティーハニー〉、〈ビンクスの酒〉等經典動畫與海賊金曲，並以 hololive IDOL PROJECT 的〈青春アーカイブ〉與〈Capture the Moment〉溫馨收尾，同時分享五年來的歌唱心得與八十萬訂閱感言。",
+  "track_count": 7,
+  "playable_track_count": 7,
+  "talk_chapter_count": 7,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_a55f43588d",
+      "start_seconds": 78,
+      "end_seconds": 161,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハム太郎とっとこうた (Hamutaro Tottokouta)",
+      "title_canonical": "ハム太郎とっとこうた",
+      "original_artist": "ハムちゃんず",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": "第一遍（觀眾互動暖場）",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_a55f43588d",
+      "start_seconds": 171,
+      "end_seconds": 253,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハム太郎とっとこうた (Hamutaro Tottokouta)",
+      "title_canonical": "ハム太郎とっとこうた",
+      "original_artist": "ハムちゃんず",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": "第二遍（安可重唱）",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_701172b95d",
+      "start_seconds": 382,
+      "end_seconds": 625,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "DISCOTHEQUE",
+      "title_canonical": "DISCOTHEQUE",
+      "original_artist": "水樹奈々",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_dde9ed51f5",
+      "start_seconds": 720,
+      "end_seconds": 906,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "キューティーハニー (Cutie Honey)",
+      "title_canonical": "キューティーハニー",
+      "original_artist": "前川陽子",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_55f399c86e",
+      "start_seconds": 1032,
+      "end_seconds": 1224,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ビンクスの酒 (Binks no Sake)",
+      "title_canonical": "ビンクスの酒",
+      "original_artist": "麦わら海賊団",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_3d1cd09400",
+      "start_seconds": 1317,
+      "end_seconds": 1503,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "青春アーカイブ (Seishun Archive)",
+      "title_canonical": "青春アーカイブ",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_0c5058ce23",
+      "start_seconds": 1557,
+      "end_seconds": 1827,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Capture the Moment",
+      "title_canonical": "Capture the Moment",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 77,
+      "title_zh_tw": "開場問候與暖場準備",
+      "summary_zh_tw": "向各國觀眾親切打招呼，隨即以觀眾互動呼應的方式開啟第一首歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 254,
+      "end_seconds": 381,
+      "title_zh_tw": "接力延長說明與哈姆太郎趣談",
+      "summary_zh_tw": "笑稱原本想唱滿三十分鐘哈姆太郎卻被經紀人阻止，並說明因同僚喉嚨不適而臨時將本次接力延長至約三十分鐘。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 626,
+      "end_seconds": 719,
+      "title_zh_tw": "懷舊動畫話題與五年歌唱心得",
+      "summary_zh_tw": "聊起對《十字架與吸血鬼》等懷舊動畫的喜愛，並感謝觀眾稱讚自己的歌聲在加入 hololive 五年來有所進步。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 907,
+      "end_seconds": 1031,
+      "title_zh_tw": "觀眾互動與下棒跳轉說明",
+      "summary_zh_tw": "開心回應聊天室齊喊的「Honey Flash」，並提醒觀眾因轉台設定問題，結束後請透過置頂留言連結前往天音彼方的直播。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1225,
+      "end_seconds": 1316,
+      "title_zh_tw": "感謝夥伴與成功設定接力跳轉",
+      "summary_zh_tw": "感謝聊天室眾多夥伴與會籍贈禮的熱情支持，同時順利排除技術狀況、完成接力跳轉設定。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 1504,
+      "end_seconds": 1556,
+      "title_zh_tw": "〈青春アーカイブ〉回憶與終曲預告",
+      "summary_zh_tw": "回憶兩年前公開的〈青春アーカイブ〉動畫 MV，並預告接下來將帶來本場接力的最後一首曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 1828,
+      "end_seconds": 1898,
+      "title_zh_tw": "謝幕致謝與八十萬訂閱感言",
+      "summary_zh_tw": "感謝觀眾支持並分享突破八十萬訂閱的喜悅，說明後續行程安排後，向大家道別並交棒給下一位成員。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w2-b014",
+  "source_generated_at": "2026-12-14T00:35:00Z"
+}

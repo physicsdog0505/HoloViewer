@@ -1,0 +1,294 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "TWAfYHZDY30",
+  "channel_id": "UCCzUftO8KOVkV4wQG1vkUvg",
+  "channel_name": "Houshou Marine",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌ってみた】４０万人見届けるために歌い続ける【ホロライブ/宝鐘マリン】",
+  "published_at": "2020-06-18T14:34:37Z",
+  "duration_seconds": 8348,
+  "category": "endurance_karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Houshou Marine"
+  ],
+  "stream_summary_zh_tw": "宝鐘マリン在喉嚨受傷療養期間舉辦的 40 萬訂閱耐久歌回，直播中一邊喝蘋果汁護嗓、一邊演唱 15 首懷舊動畫與昭和平成流行金曲，並在約 28 分鐘時順利達成 40 萬訂閱里程碑。後半段進行約 1 小時的 Super Chat 感謝與雜談，最後因顧及喉嚨狀況而提前結束唸讀。",
+  "track_count": 15,
+  "playable_track_count": 15,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_6dbeb0d032",
+      "start_seconds": 371,
+      "end_seconds": 480,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "少年よ我に帰れ",
+      "title_canonical": "少年よ我に帰れ",
+      "original_artist": "やくしまるえつこメトロオーケストラ",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_72afc8d938",
+      "start_seconds": 552,
+      "end_seconds": 765,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ぶーりん あ・ら・もーど",
+      "title_canonical": "ぶーりん あ・ら・もーど",
+      "original_artist": "パーキッツ",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_952b419c41",
+      "start_seconds": 850,
+      "end_seconds": 940,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "じゃじゃ馬にさせないで",
+      "title_canonical": "じゃじゃ馬にさせないで",
+      "original_artist": "西尾えつ子",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_720245bd9e",
+      "start_seconds": 998,
+      "end_seconds": 1217,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ピアニィ・ピンク",
+      "title_canonical": "ピアニィ・ピンク",
+      "original_artist": "ALI PROJECT",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_6b768fba1e",
+      "start_seconds": 1306,
+      "end_seconds": 1373,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ぽぽたん畑でつかまえて",
+      "title_canonical": "ぽぽたん畑でつかまえて",
+      "original_artist": "UNDER17",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_9bb5456042",
+      "start_seconds": 1483,
+      "end_seconds": 1633,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "檄!帝国華撃団",
+      "title_canonical": "檄!帝国華撃団",
+      "original_artist": "真宮寺さくら (横山智佐) & 帝国歌劇団",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_13d95a090a",
+      "start_seconds": 1719,
+      "end_seconds": 1758,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "恋のメガラバ",
+      "title_canonical": "恋のメガラバ",
+      "original_artist": "マキシマム ザ ホルモン",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": "途中中止",
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_9af5164fea",
+      "start_seconds": 1922,
+      "end_seconds": 2078,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "黄色いバカンス",
+      "title_canonical": "黄色いバカンス",
+      "original_artist": "桃月学園1年C組",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_c8f4c8ea9d",
+      "start_seconds": 2159,
+      "end_seconds": 2322,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "東京テディベア",
+      "title_canonical": "東京テディベア",
+      "original_artist": "Neru feat. 鏡音リン",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_b88df777d3",
+      "start_seconds": 2382,
+      "end_seconds": 2536,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ロマンスの神様",
+      "title_canonical": "ロマンスの神様",
+      "original_artist": "広瀬香美",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": "途中終了",
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_e49d4d0495",
+      "start_seconds": 2702,
+      "end_seconds": 2865,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "部屋とYシャツと私",
+      "title_canonical": "部屋とYシャツと私",
+      "original_artist": "平松愛理",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_f6923c6f1a",
+      "start_seconds": 3041,
+      "end_seconds": 3093,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Over Soul",
+      "title_canonical": "Over Soul",
+      "original_artist": "林原めぐみ",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": "1番のみ",
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_709f2cdbd4",
+      "start_seconds": 3229,
+      "end_seconds": 3384,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "プラチナ",
+      "title_canonical": "プラチナ",
+      "original_artist": "坂本真綾",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_95328c6986",
+      "start_seconds": 3412,
+      "end_seconds": 3599,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "やさしさに包まれたなら",
+      "title_canonical": "やさしさに包まれたなら",
+      "original_artist": "荒井由実",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_283012b50d",
+      "start_seconds": 3699,
+      "end_seconds": 3900,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "サウダージ",
+      "title_canonical": "サウダージ",
+      "original_artist": "ポルノグラフィティ",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 370,
+      "title_zh_tw": "開場與 40 萬訂閱耐久說明",
+      "summary_zh_tw": "說明正在服藥療養喉嚨並準備蘋果汁潤喉，挑戰演唱到突破 40 萬訂閱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1634,
+      "end_seconds": 1718,
+      "title_zh_tw": "達成 40 萬訂閱感謝",
+      "summary_zh_tw": "在演唱途中順利突破 40 萬訂閱，向觀眾致謝並開放點歌同歡。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 3943,
+      "end_seconds": 8238,
+      "title_zh_tw": "Super Chat 感謝與喉嚨狀況說明",
+      "summary_zh_tw": "演唱結束後進行 Super Chat 感謝並分享喉嚨復原近況，最後為保護嗓子提前結束唸讀。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b110",
+  "source_generated_at": "2026-12-14T11:10:00Z"
+}

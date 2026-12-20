@@ -1,0 +1,551 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "t5xlmbpB8hA",
+  "channel_id": "UC1opHUrw8rvnsadT-iGp7Cg",
+  "channel_name": "Minato Aqua",
+  "group": "JP",
+  "member_status": "graduated",
+  "title": "【歌枠】うたうよ！みらくる！！KARAOKE~~~♪【湊あくあ/ホロライブ】",
+  "published_at": "2021-09-01T16:47:30Z",
+  "duration_seconds": 12214,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Minato Aqua"
+  ],
+  "stream_summary_zh_tw": "湊阿庫婭的不間斷連唱深夜歌回直播。前一個半小時幾乎無間斷連續演唱19首歌曲，涵蓋《Rising Hope》、《うまぴょい伝説》、《ダダダダ天使》、《ANIMA》、《言って。》、《Butter-Fly》、《少女レイ》以及自身原創曲《For The Win》、《海想列車》、《#あくあ色ぱれっと》；後半段則進行將近兩小時的Superchat讀信與雜談。",
+  "track_count": 19,
+  "playable_track_count": 19,
+  "talk_chapter_count": 1,
+  "clip_count": 16,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_e7e3341925",
+      "start_seconds": 387,
+      "end_seconds": 597,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "メランコリック",
+      "title_canonical": "メランコリック",
+      "original_artist": "Junky",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_40d9c6c3aa",
+      "start_seconds": 623,
+      "end_seconds": 847,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Rising Hope",
+      "title_canonical": "Rising Hope",
+      "original_artist": "LiSA",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_374a5525d2",
+      "start_seconds": 913,
+      "end_seconds": 1147,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "うまぴょい伝説",
+      "title_canonical": "うまぴょい伝説",
+      "original_artist": "ウマ娘 プリティーダービー",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_4f426e4094",
+      "start_seconds": 1201,
+      "end_seconds": 1430,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "かいしんのいちげき！",
+      "title_canonical": "かいしんのいちげき！",
+      "original_artist": "天月-あまつき-",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_9a5b1754a7",
+      "start_seconds": 1448,
+      "end_seconds": 1643,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヒロイン育成計画",
+      "title_canonical": "ヒロイン育成計画",
+      "original_artist": "HoneyWorks feat. 涼海ひより",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_e26ecc3785",
+      "start_seconds": 1708,
+      "end_seconds": 1927,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "For The Win",
+      "title_canonical": "For The Win",
+      "original_artist": "湊あくあ",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_6fec76bca4",
+      "start_seconds": 1966,
+      "end_seconds": 2210,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ダダダダ天使",
+      "title_canonical": "ダダダダ天使",
+      "original_artist": "ナナヲアカリ",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_b03d95f58f",
+      "start_seconds": 2252,
+      "end_seconds": 2517,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ANIMA",
+      "title_canonical": "ANIMA",
+      "original_artist": "ReoNa",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_b7f5d268d8",
+      "start_seconds": 2535,
+      "end_seconds": 2728,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "天ノ弱",
+      "title_canonical": "天ノ弱",
+      "original_artist": "164",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_6f52deb7f7",
+      "start_seconds": 2784,
+      "end_seconds": 3000,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "言って。",
+      "title_canonical": "言って。",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_323b29adff",
+      "start_seconds": 3020,
+      "end_seconds": 3271,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "海想列車",
+      "title_canonical": "海想列車",
+      "original_artist": "湊あくあ",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": "鋼琴伴奏版",
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_f8b5aa6e41",
+      "start_seconds": 3359,
+      "end_seconds": 3658,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "マリーゴールド",
+      "title_canonical": "マリーゴールド",
+      "original_artist": "あいみょん",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": "鋼琴伴奏版",
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_7947ed93e2",
+      "start_seconds": 3675,
+      "end_seconds": 3884,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "怪物",
+      "title_canonical": "怪物",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_b8d1bac5b9",
+      "start_seconds": 3912,
+      "end_seconds": 4161,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Butter-Fly",
+      "title_canonical": "Butter-Fly",
+      "original_artist": "和田光司",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": "鋼琴伴奏版",
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_b06c9f7e22",
+      "start_seconds": 4197,
+      "end_seconds": 4475,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "少女レイ",
+      "title_canonical": "少女レイ",
+      "original_artist": "みきとP",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_72bbc024fe",
+      "start_seconds": 4520,
+      "end_seconds": 4760,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アイロニ",
+      "title_canonical": "アイロニ",
+      "original_artist": "すこっぷ",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_ddda4dbac2",
+      "start_seconds": 4830,
+      "end_seconds": 5046,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハルジオン",
+      "title_canonical": "ハルジオン",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_dcd75eaa6b",
+      "start_seconds": 5063,
+      "end_seconds": 5390,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "rain stops, good-bye",
+      "title_canonical": "rain stops, good-bye",
+      "original_artist": "におP",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": "吉他伴奏版",
+      "clips": []
+    },
+    {
+      "track_index": 19,
+      "song_id": "song_a0412ab671",
+      "start_seconds": 5471,
+      "end_seconds": 5751,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "#あくあ色ぱれっと",
+      "title_canonical": "#あくあ色ぱれっと",
+      "original_artist": "湊あくあ",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 5760,
+      "end_seconds": 12104,
+      "title_zh_tw": "Superchat讀信與原創曲・日常雜談",
+      "summary_zh_tw": "結束19首連唱後感謝觀眾支持，逐一讀取Superchat，並聊到《海想列車》與《#あくあ色ぱれっと》的創作細節、寵物消臭與寶可夢重製版等日常話題。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "-OqLymDB8sA",
+      "title": "最近ママと呼べれることが多くなり何人産んだか分からなくなる湊あくあ【ホロライブ切り抜き/湊あくあ】",
+      "channel_name": "ホロライブ切り抜き物語【hololive clip】",
+      "published_at": null,
+      "duration_seconds": 101,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "-m7gRPkH_NM",
+      "title": "洋蔥突然發現自己現在正處於桃花期  大家都太過於喜歡她了?【hololive/湊あくあ】",
+      "channel_name": "lol HotDog",
+      "published_at": null,
+      "duration_seconds": 226,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "1bUtjO_AOnE",
+      "title": "阿夸畢業紀念影片 最後的調色盤 #あくあ色ぱれっと 2020-2024【湊あくあ】【湊阿庫婭】【ホロライブ】【Hololive中文精華】",
+      "channel_name": "銀河翻譯Man[三個単推し]",
+      "published_at": null,
+      "duration_seconds": 281,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "8Fcsn1qrhmg",
+      "title": "最近オギャリティが高くなってきたことに気づくあくたん【湊あくあ/ホロライブ/切り抜き】",
+      "channel_name": "Vtuber切り抜き / 茶マフ",
+      "published_at": null,
+      "duration_seconds": 125,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "8vnIZ-0myY4",
+      "title": "【9月第1週】今週のホロライブセンシティブまとめ【2021年8月29日(日)〜9月4日(土)】",
+      "channel_name": "Vつべの助かる切り抜き",
+      "published_at": null,
+      "duration_seconds": 680,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "FoBo8ronDhY",
+      "title": "【助かる】急にエッッなキス音を披露するあくたん!【ホロライブ/湊あくあ】",
+      "channel_name": "Vびより！ 切り抜きch",
+      "published_at": null,
+      "duration_seconds": 91,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Fpsc3MbZ5X8",
+      "title": "デビュー3年目にして自分がモテていることに気付いたあくあちゃん【湊あくあ/ホロライブ】",
+      "channel_name": "あてぃしの!【切り抜きちゃんねる】",
+      "published_at": null,
+      "duration_seconds": 240,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "KLTltRQiSJk",
+      "title": "流水素麵聚的契機與微鹽水(?)【湊阿庫婭/湊あくあ】",
+      "channel_name": "ブルーバードグゥイ",
+      "published_at": null,
+      "duration_seconds": 148,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Xzt-He5sPDM",
+      "title": "最近すぐにオギャリだすリスナーが増えてきたことに気づくあくたんママ【湊あくあ/ホロライブ/切り抜き】",
+      "channel_name": "Vtuber切り抜き / 茶マフ",
+      "published_at": null,
+      "duration_seconds": 125,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "YcXzXarjErs",
+      "title": "船夸母女的心臟爆擊! 終我一生無怨無悔...【寶鐘瑪琳/湊阿庫婭】【Hololive中文】",
+      "channel_name": "呆木雞【Vtuber翻譯】",
+      "published_at": null,
+      "duration_seconds": 82,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "__QfhHyLi2k",
+      "title": "觀眾打疫苗身體不適 在關心之餘 趁機刷一下自己的女僕要素【hololive/湊あくあ】",
+      "channel_name": "lol HotDog",
+      "published_at": null,
+      "duration_seconds": 149,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "bZTykTpQAgA",
+      "title": "ポテチの『しあわせバター』味をめちゃめちゃ幸せそうに食べる湊あくあ【ホロライブ切り抜き】",
+      "channel_name": "ホロライブ速報【切り抜きch】",
+      "published_at": null,
+      "duration_seconds": 164,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "d48-pzS8L0M",
+      "title": "[Eng Sub] Aqua answers the question, \"Do you keep the same weight?\" (Minato Aqua)[Hololive]",
+      "channel_name": "Vtuber Collection",
+      "published_at": null,
+      "duration_seconds": 73,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "i0qRytFrkg8",
+      "title": "シオンちゃんの作った玉子焼きが形は悪かったけど甘くてめっちゃ美味しかった!【切り抜き/ホロライブ】",
+      "channel_name": "ホロライブこれくしょん",
+      "published_at": null,
+      "duration_seconds": 136,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "iI6g8qYENFU",
+      "title": "【中日字幕】少女レイ (Piano ver.)【湊あくあ/湊阿庫婭/Minato Aqua/ホロライブ/Hololive】【Vtuber 中文翻譯】",
+      "channel_name": "Fir3k0",
+      "published_at": null,
+      "duration_seconds": 309,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "pkt4LFH9reE",
+      "title": "當阿庫婭被問到現在的體重還是不是維持在44.5kg時的回答【Hololive中文】",
+      "channel_name": "山寨猫 Copy Cat",
+      "published_at": null,
+      "duration_seconds": 74,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b071",
+  "source_generated_at": "2026-12-14T01:25:00Z"
+}

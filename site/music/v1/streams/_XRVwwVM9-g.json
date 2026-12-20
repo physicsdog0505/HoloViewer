@@ -1,0 +1,505 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "_XRVwwVM9-g",
+  "channel_id": "UCIBY1ollUsauvVi4hW4cumw",
+  "channel_name": "Sakamata Chloe",
+  "group": "JP",
+  "member_status": "affiliate",
+  "title": "【singing】オリ曲公開カウントダウンしながら歌枠！【沙花叉クロヱ/ホロライブ】",
+  "published_at": "2022-03-26T14:03:53Z",
+  "duration_seconds": 15810,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Sakamata Chloe"
+  ],
+  "stream_summary_zh_tw": "本場為沙花叉クロヱ迎接第二首原創曲《耀かし》首播的倒數歌回。前半段頂著花粉症鼻塞演唱九首 VOCALOID 與日語流行歌曲，倒數一起觀看新曲首播後，後半段進行長達兩小時半以上的超級留言感謝。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 3,
+  "clip_count": 23,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_48e3c2d53c",
+      "start_seconds": 1000,
+      "end_seconds": 1195,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "1925",
+      "title_canonical": "1925",
+      "original_artist": "T-POCKET",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "zy-i-qJO-rg",
+          "title": "【歌詞付き】1925・冨田悠斗(とみー/T-POCKET)【沙花叉クロヱ/歌枠(2022/3/26)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 195,
+          "source_start_seconds": 1000,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_8c4e2a2bff",
+      "start_seconds": 1534,
+      "end_seconds": 1745,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "トリノコシティ",
+      "title_canonical": "トリノコシティ",
+      "original_artist": "40mP",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "2dS8b8TnMS0",
+          "title": "【歌詞付き】トリノコシティ(TorinokoCity)・40㍍P(40mp)【沙花叉クロヱ/歌枠(2022/3/26)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 204,
+          "source_start_seconds": 1534,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_d5e60fe20f",
+      "start_seconds": 1996,
+      "end_seconds": 2242,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "エラー",
+      "title_canonical": "エラー",
+      "original_artist": "niki",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "HGmjgs4KE_Q",
+          "title": "【歌詞付き】-ERROR・niki【沙花叉クロヱ/歌枠(2022/3/26)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 236,
+          "source_start_seconds": 1996,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_8d19df701c",
+      "start_seconds": 2530,
+      "end_seconds": 2705,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "何やってもうまくいかない",
+      "title_canonical": "何やってもうまくいかない",
+      "original_artist": "meiyo",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "rU_oqEAYTfA",
+          "title": "【歌詞付き】なにやってもうまくいかない(naniyattemoumakuikanai)・meiyo【沙花叉クロヱ/歌枠(2022/3/26)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 147,
+          "source_start_seconds": 2530,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_711688ee7e",
+      "start_seconds": 2843,
+      "end_seconds": 3168,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "プラネタリウム",
+      "title_canonical": "プラネタリウム",
+      "original_artist": "大塚愛",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "-CppP4sTXoA",
+          "title": "【歌詞付き】プラネタリウム(Planetarium)・大塚愛(otsukaai)【沙花叉クロヱ/歌枠(2022/3/26)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 304,
+          "source_start_seconds": 2843,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_71fb1ece5d",
+      "start_seconds": 3420,
+      "end_seconds": 3652,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ロウワー",
+      "title_canonical": "ロウワー",
+      "original_artist": "ぬゆり",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "RIsJLA_EaHM",
+          "title": "【歌詞付き】ロウワー(lower)・ぬゆり(nuyuri)【沙花叉クロヱ/歌枠(2022/3/26)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 233,
+          "source_start_seconds": 3420,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_611b8e0241",
+      "start_seconds": 4170,
+      "end_seconds": 4396,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ゴーストルール",
+      "title_canonical": "ゴーストルール",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_eeedef304a",
+      "start_seconds": 4555,
+      "end_seconds": 4806,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヒバナ",
+      "title_canonical": "ヒバナ",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_50c24bf7bb",
+      "start_seconds": 5000,
+      "end_seconds": 5315,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "蝶々結び",
+      "title_canonical": "蝶々結び",
+      "original_artist": "Aimer",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "76XAbP-oYOw",
+          "title": "【Romaji lyrics】蝶々結び(chouchomusubi)・Aimer【Sakamata Chloe/stream(2022/3/26)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 301,
+          "source_start_seconds": 5000,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 1000,
+      "title_zh_tw": "開場閒聊與 ID 三期生話題",
+      "summary_zh_tw": "聊到剛出道的 hololive ID 三期生後輩、日常洗澡梗與本場原創曲倒數企劃。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 5315,
+      "end_seconds": 5780,
+      "title_zh_tw": "新曲首播倒數與感言分享",
+      "summary_zh_tw": "與觀眾一同倒數迎接第二首原創曲公開，並介紹詞曲與製作團隊心得。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 5780,
+      "end_seconds": 15810,
+      "title_zh_tw": "超級留言感謝與創作談話",
+      "summary_zh_tw": "逐一感謝觀眾的超級留言支持，並分享後續原創曲挑戰計畫。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "3Cp0mIDKQpY",
+      "title": "Lui starts feeling like moving on from Chloe and going for Zeta [Hololive/Eng sub]",
+      "channel_name": "Sushi Clips",
+      "published_at": null,
+      "duration_seconds": 48,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "8OdyepXygZY",
+      "title": "✂️ 생일선물로 매도해주는 클로에 [사카마타 클로에]",
+      "channel_name": "츠유 Tsuyu",
+      "published_at": null,
+      "duration_seconds": 100,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "H7pV_l4cfbM",
+      "title": "【沙花叉クロヱ】ゴーストルール / DECO*27【歌枠切り抜き】(2022/03/26) Sakamata Chloe",
+      "channel_name": "切り抜きするか【雨海ルカ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 216,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "HjQXu6QlWZQ",
+      "title": "Sakamata Is Really Impressed By Zeta & Tries To Speak English But Messes Up",
+      "channel_name": "Hololive Clips",
+      "published_at": null,
+      "duration_seconds": 95,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "HwHNwn1fMh8",
+      "title": "【Romaji lyrics】ヒバナ(hibana)・DECO*27【Sakamata Chloe/stream(2022/3/26)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 205,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "JvbxPgf1UIA",
+      "title": "這虎鯨又差點給自己戴綠帽子了...【Hololive中文】【沙花叉克蘿耶】",
+      "channel_name": "山寨猫 Copy Cat",
+      "published_at": null,
+      "duration_seconds": 75,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "LX9IxqTwSYc",
+      "title": "Chloe's Pronunciation of \"I'm Sorry\" In English Sounds Surprisingly Good 【ENG Sub/Hololive】",
+      "channel_name": "Vtube Tengoku",
+      "published_at": null,
+      "duration_seconds": 59,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "PM18VHm4qio",
+      "title": "Chloe Jadi Suka Zeta-chan HoloID Gen3【Hololive JP Sub Indo】",
+      "channel_name": "Riansa",
+      "published_at": null,
+      "duration_seconds": 118,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "S2e4TGNCuY4",
+      "title": "【Hololive中翻精華】跟新人很像? 其實是虎鯨的乾淨版上位互換??【沙花叉庫洛艾】",
+      "channel_name": "野生的全熟肉G / 野生のこんがり肉G",
+      "published_at": null,
+      "duration_seconds": 122,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "UUQZONX2XuE",
+      "title": "[ Hololive sub indo ] Reaksi Chloe tentang Zeta !!",
+      "channel_name": "Nero id",
+      "published_at": null,
+      "duration_seconds": 63,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "eqKATNH5YbY",
+      "title": "【歌詞付き】ゴーストルール(Ghost Rule)・DECO*27【沙花叉クロヱ/歌枠(2022/3/26)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 208,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ltNxCk3faZY",
+      "title": "汚い沙花叉からきれいなゼータちゃんに乗り換えようとするルイ姉w【ホロライブ切り抜き/沙花叉クロヱ/鷹嶺ルイ/Vestia Zeta 】",
+      "channel_name": "ば一ちゃるこれくしょん",
+      "published_at": null,
+      "duration_seconds": 176,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "m0yzCu7xblE",
+      "title": "虎鯨被觀眾説「Zeta醬很像乾淨版的沙花叉」....雖然很想説點什麼但是真的太像了呢www【沙花叉クロヱ】【Hololive/ホロライブ】【vtuber中文字幕】",
+      "channel_name": "Hololive大好き台湾勢",
+      "published_at": null,
+      "duration_seconds": 100,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "puYOPCTBiY4",
+      "title": "Chloe saw a comment saying \"Zeta is CLEAN Sakamata\" on Zeta's stream [Hololive/Eng sub]",
+      "channel_name": "Sushi Clips",
+      "published_at": null,
+      "duration_seconds": 35,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "vkN9baRSiUc",
+      "title": "【沙花叉クロヱ】ヒバナ / DECO*27【歌枠切り抜き】(2022/03/26) Sakamata Chloe",
+      "channel_name": "切り抜きするか【雨海ルカ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 214,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "wERBnMSueTY",
+      "title": "【3/26】ホロライブの昨日の見所まとめてみました【大空スバル・白銀ノエル・さくらみこ・猫又おかゆ・ラプラス・宝鐘マリン・沙花叉クロヱ・紫咲シオン・大神ミオ・兎田ぺこら/ホロライブ切り抜き】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 1269,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b052",
+  "source_generated_at": "2026-12-14T09:44:02Z"
+}

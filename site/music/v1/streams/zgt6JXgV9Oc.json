@@ -1,0 +1,270 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "zgt6JXgV9Oc",
+  "channel_id": "UCIBY1ollUsauvVi4hW4cumw",
+  "channel_name": "Sakamata Chloe",
+  "group": "JP",
+  "member_status": "affiliate",
+  "title": "【歌枠】10月最初のおうた！JPOP多め！【沙花叉クロヱ/ホロライブ】",
+  "published_at": "2022-10-01T16:49:08Z",
+  "duration_seconds": 12077,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Sakamata Chloe"
+  ],
+  "stream_summary_zh_tw": "沙花叉克蘿耶於 10 月初舉辦的以 J-POP 為主軸的個人歌回，前半段連續演唱 Official髭男dism、宇多田光、Aimer、King Gnu、米津玄師與ヨルシカ等共 14 首歌曲，後半段則與觀眾進行長時間讀 Superchat 與雜談互動。",
+  "track_count": 14,
+  "playable_track_count": 14,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_bac5100873",
+      "start_seconds": 331,
+      "end_seconds": 527,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ミックスナッツ",
+      "title_canonical": "ミックスナッツ",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_61b141b110",
+      "start_seconds": 720,
+      "end_seconds": 920,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ふわふわ時間",
+      "title_canonical": "ふわふわ時間",
+      "original_artist": "放課後ティータイム",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_7ad6384a43",
+      "start_seconds": 1044,
+      "end_seconds": 1132,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "バラライカ",
+      "title_canonical": "バラライカ",
+      "original_artist": "月島きらり starring 久住小春",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_ff9563559e",
+      "start_seconds": 1255,
+      "end_seconds": 1491,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "One Last Kiss",
+      "title_canonical": "One Last Kiss",
+      "original_artist": "宇多田ヒカル",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_03b286c580",
+      "start_seconds": 1557,
+      "end_seconds": 1631,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "めざせポケモンマスター",
+      "title_canonical": "めざせポケモンマスター",
+      "original_artist": "松本梨香",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_c7f954c903",
+      "start_seconds": 1712,
+      "end_seconds": 1885,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "少女S",
+      "title_canonical": "少女S",
+      "original_artist": "SCANDAL",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_fb5f9d8e64",
+      "start_seconds": 1996,
+      "end_seconds": 2158,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ラムのラブソング",
+      "title_canonical": "ラムのラブソング",
+      "original_artist": "松谷祐子",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_dd16b2fbf8",
+      "start_seconds": 2251,
+      "end_seconds": 2411,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "残響散歌",
+      "title_canonical": "残響散歌",
+      "original_artist": "Aimer",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_53587d945e",
+      "start_seconds": 2559,
+      "end_seconds": 2714,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "U",
+      "title_canonical": "U",
+      "original_artist": "millennium parade × Belle",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_80772c0854",
+      "start_seconds": 2793,
+      "end_seconds": 3025,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "飛行艇",
+      "title_canonical": "飛行艇",
+      "original_artist": "King Gnu",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_cda452da52",
+      "start_seconds": 3226,
+      "end_seconds": 3490,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "お勉強しといてよ",
+      "title_canonical": "お勉強しといてよ",
+      "original_artist": "ずっと真夜中でいいのに。",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_d081b08393",
+      "start_seconds": 3612,
+      "end_seconds": 3864,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Lemon",
+      "title_canonical": "Lemon",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_d33cd4a556",
+      "start_seconds": 4039,
+      "end_seconds": 4260,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヒッチコック",
+      "title_canonical": "ヒッチコック",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_1f041d138e",
+      "start_seconds": 4314,
+      "end_seconds": 4560,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "だから僕は音楽を辞めた",
+      "title_canonical": "だから僕は音楽を辞めた",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 330,
+      "title_zh_tw": "開場待機與 10 月首場歌回問候",
+      "summary_zh_tw": "待機後向觀眾打招呼，分享近況並展開以 J-POP 為主的歌回。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 4561,
+      "end_seconds": 12061,
+      "title_zh_tw": "歌回後讀 Superchat 與長時間雜談",
+      "summary_zh_tw": "演唱結束後進入長時間的感謝 Superchat 環節，與觀眾暢聊日常與直播感想並道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b038",
+  "source_generated_at": "2026-12-14T07:07:00Z"
+}

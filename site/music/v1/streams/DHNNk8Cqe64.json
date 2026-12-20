@@ -1,0 +1,190 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "DHNNk8Cqe64",
+  "channel_id": "UCjLEmnpCNeisMxy134KPwWw",
+  "channel_name": "Kobo Kanaeru",
+  "group": "ID",
+  "member_status": "active",
+  "title": "【KIMONO KARAOKE】Singing chill songs ❄️❄️❄️",
+  "published_at": "2023-02-05T17:12:14Z",
+  "duration_seconds": 3740,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Kobo Kanaeru"
+  ],
+  "stream_summary_zh_tw": "Kobo Kanaeru 換上全新冬季和服造型舉辦的 Chill 歌回直播，依序演唱《First Love》、《Overdose》、《すずめ》、《クリスマスイブ》、《ひまわりの約束》、《RAIN》共 6 首主打抒情歌曲，最後為讓剪輯師取得完美片段而兩度重唱《すずめ》，並在結尾感謝觀眾與預告後續聯動行程。",
+  "track_count": 8,
+  "playable_track_count": 8,
+  "talk_chapter_count": 4,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_8f2194ab2c",
+      "start_seconds": 380,
+      "end_seconds": 657,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "First Love",
+      "title_canonical": "First Love",
+      "original_artist": "宇多田ヒカル",
+      "singers": [
+        "Kobo Kanaeru"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_3e1b9310ae",
+      "start_seconds": 960,
+      "end_seconds": 1160,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Overdose",
+      "title_canonical": "Overdose",
+      "original_artist": "なとり",
+      "singers": [
+        "Kobo Kanaeru"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_3eef533e97",
+      "start_seconds": 1270,
+      "end_seconds": 1516,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "すずめ",
+      "title_canonical": "すずめ feat. 十明",
+      "original_artist": "RADWIMPS feat. 十明",
+      "singers": [
+        "Kobo Kanaeru"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_8958cd545a",
+      "start_seconds": 1650,
+      "end_seconds": 1976,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "クリスマスイブ",
+      "title_canonical": "クリスマスイブ",
+      "original_artist": "優里",
+      "singers": [
+        "Kobo Kanaeru"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_fa2f74e440",
+      "start_seconds": 2010,
+      "end_seconds": 2368,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ひまわりの約束",
+      "title_canonical": "ひまわりの約束",
+      "original_artist": "秦基博",
+      "singers": [
+        "Kobo Kanaeru"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_3108e68f3f",
+      "start_seconds": 2480,
+      "end_seconds": 2814,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "RAIN",
+      "title_canonical": "RAIN",
+      "original_artist": "SEKAI NO OWARI",
+      "singers": [
+        "Kobo Kanaeru"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_3eef533e97",
+      "start_seconds": 2873,
+      "end_seconds": 3207,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "すずめ",
+      "title_canonical": "すずめ feat. 十明",
+      "original_artist": "RADWIMPS feat. 十明",
+      "singers": [
+        "Kobo Kanaeru"
+      ],
+      "version_note": "安可重唱（第一輪，為剪輯片段追求更佳表現）",
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_3eef533e97",
+      "start_seconds": 3271,
+      "end_seconds": 3506,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "すずめ",
+      "title_canonical": "すずめ feat. 十明",
+      "original_artist": "RADWIMPS feat. 十明",
+      "singers": [
+        "Kobo Kanaeru"
+      ],
+      "version_note": "安可重唱（第二輪，壓軸最終版）",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 380,
+      "title_zh_tw": "開場問候與和服造型登場",
+      "summary_zh_tw": "以全新和服造型登場並向觀眾問候，說明今晚的放鬆抒情歌回主題並進行音訊測試。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1160,
+      "end_seconds": 1270,
+      "title_zh_tw": "與水無瀬的合唱翻唱小故事",
+      "summary_zh_tw": "分享原本打算與水無瀬合作翻唱〈すずめ〉但目前專注原創音樂，改在今晚歌回中先唱給大家聽。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 2814,
+      "end_seconds": 2873,
+      "title_zh_tw": "本篇結束謝幕與安可緣由",
+      "summary_zh_tw": "感謝觀眾收聽六首主歌單並預告隔日將分享和服設計細節，隨後決定再挑戰重唱以追求更完美版本。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 3506,
+      "end_seconds": 3740,
+      "title_zh_tw": "結尾雜談與隔日行程預告",
+      "summary_zh_tw": "分享隔日直播與聯動時間調整，展示新和服細節並感謝觀眾收看後溫馨道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b027",
+  "source_generated_at": "2026-12-14T11:00:00Z"
+}

@@ -1,0 +1,398 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "_WJKm5zed-o",
+  "channel_id": "UCdXAk5MpyLD8594lm_OvtGQ",
+  "channel_name": "Juufuutei Raden",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【歌枠】#ルイらで歌枠 ルイ姉！一緒に歌いましょう！！【儒烏風亭らでん/鷹嶺ルイ】",
+  "published_at": "2024-08-24T13:13:54Z",
+  "duration_seconds": 3861,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "儒烏風亭らでん",
+    "鷹嶺ルイ"
+  ],
+  "stream_summary_zh_tw": "儒烏風亭螺鈿與鷹嶺露依的線下雙人歌回連動直播，共合唱 8 首歌曲（含 4 首鷹嶺露依原創曲）。",
+  "track_count": 8,
+  "playable_track_count": 8,
+  "talk_chapter_count": 1,
+  "clip_count": 17,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_754cfc574a",
+      "start_seconds": 521,
+      "end_seconds": 714,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "HOLOHAWK",
+      "title_canonical": "HOLOHAWK",
+      "original_artist": "鷹嶺ルイ",
+      "singers": [
+        "儒烏風亭らでん",
+        "鷹嶺ルイ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_8c13379366",
+      "start_seconds": 906,
+      "end_seconds": 1081,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "魔眼ウインク",
+      "title_canonical": "魔眼ウインク",
+      "original_artist": "鷹嶺ルイ",
+      "singers": [
+        "儒烏風亭らでん",
+        "鷹嶺ルイ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_1e20ec7d36",
+      "start_seconds": 1180,
+      "end_seconds": 1324,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "アイデンティティ",
+      "title_canonical": "アイデンティティ",
+      "original_artist": "Kanaria",
+      "singers": [
+        "儒烏風亭らでん",
+        "鷹嶺ルイ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_38ee8f317d",
+      "start_seconds": 1670,
+      "end_seconds": 1850,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "オーバード",
+      "title_canonical": "オーバード",
+      "original_artist": "鷹嶺ルイ",
+      "singers": [
+        "儒烏風亭らでん",
+        "鷹嶺ルイ"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "YpS0UaH8F-g",
+          "title": "【裏話】オーバードの裏話にらでんビックリ!   【らでん/高嶺ルイ/儒烏風亭らでん/ホロライブ/切り抜き/リグロス】",
+          "channel_name": "青ヤギ BlueNovel 【小説紹介】",
+          "published_at": null,
+          "duration_seconds": 85,
+          "source_start_seconds": 1670,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_262b368b7d",
+      "start_seconds": 2190,
+      "end_seconds": 2456,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "馬と鹿",
+      "title_canonical": "馬と鹿",
+      "original_artist": "米津玄師",
+      "singers": [
+        "儒烏風亭らでん",
+        "鷹嶺ルイ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_28d77f88f3",
+      "start_seconds": 2591,
+      "end_seconds": 2774,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ひみつのおしごと",
+      "title_canonical": "ひみつのおしごと",
+      "original_artist": "鷹嶺ルイ",
+      "singers": [
+        "儒烏風亭らでん",
+        "鷹嶺ルイ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_4f577b5395",
+      "start_seconds": 2981,
+      "end_seconds": 3205,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "打上花火",
+      "title_canonical": "打上花火",
+      "original_artist": "DAOKO × 米津玄師",
+      "singers": [
+        "儒烏風亭らでん",
+        "鷹嶺ルイ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_a54fd96bcc",
+      "start_seconds": 3330,
+      "end_seconds": 3530,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "らいおんハート",
+      "title_canonical": "らいおんハート",
+      "original_artist": "SMAP",
+      "singers": [
+        "儒烏風亭らでん",
+        "鷹嶺ルイ"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 120,
+      "end_seconds": 521,
+      "title_zh_tw": "開場問候與邀請契機趣事",
+      "summary_zh_tw": "談及 ReGLOSS 連動任務與 Discord 訊息誤會的小插曲。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "-3DSBiWy5b0",
+      "title": "루이의 연락을 못 본 라덴을 괴롭히는 루이네 ㅋㅋㅋ 【주우후테이 라덴, 타카네 루이】",
+      "channel_name": "츠유 Tsuyu",
+      "published_at": null,
+      "duration_seconds": 148,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "5cke4houoM4",
+      "title": "【Singing Session】 Harmony of Raden Jurufuutei and Sister Rui",
+      "channel_name": "hololive-translate-clips",
+      "published_at": null,
+      "duration_seconds": 533,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "8Nzc5Liy210",
+      "title": "What is the reason for Raden from Kyuufuu-tei to sing!",
+      "channel_name": "hololive-translate-clips",
+      "published_at": null,
+      "duration_seconds": 538,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "AXBDcnoVgW0",
+      "title": "【Singing】 The Moment Raden from Juufuu Tei Sings!",
+      "channel_name": "hololive-translate-clips",
+      "published_at": null,
+      "duration_seconds": 538,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "IymhNLK_2YE",
+      "title": "【歌枠】オーバード/儒烏風亭らでん×鷹嶺ルイ  (鷹嶺ルイ)",
+      "channel_name": "青ヤギ BlueNovel 【小説紹介】",
+      "published_at": null,
+      "duration_seconds": 211,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "SFJqKD9fTp8",
+      "title": "すっとぼけるルイ姉と嬉しすぎて一瞬固まるらでんちゃんw【ホロライブ/鷹嶺ルイ/儒烏風亭らでん/切り抜き】",
+      "channel_name": "切り抜きルイ姉ch【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 119,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "SWdLgMJWi3I",
+      "title": "【Singing Stream】 Raden Juufutei Sings Passionately with Sister Rui!",
+      "channel_name": "hololive-translate-clips",
+      "published_at": null,
+      "duration_seconds": 491,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "aDMtbHTadxw",
+      "title": "【歌枠】打上花火/儒烏風亭らでん×鷹嶺ルイ (DAOKO×米津玄師)",
+      "channel_name": "青ヤギ BlueNovel 【小説紹介】",
+      "published_at": null,
+      "duration_seconds": 291,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "cIA-ljYhVCU",
+      "title": "【Singing Stream】 Raden Juufutei Duets with Sister Rui!",
+      "channel_name": "hololive-translate-clips",
+      "published_at": null,
+      "duration_seconds": 519,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "deQdgha02wc",
+      "title": "Singing Together with Rui-nee: Raden of Juufuutei",
+      "channel_name": "hololive-translate-clips",
+      "published_at": null,
+      "duration_seconds": 539,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "f9cK-NnCaII",
+      "title": "【Singing Stream】 Juroufuutei Raden sings passionately with Sister Rui!",
+      "channel_name": "hololive-translate-clips",
+      "published_at": null,
+      "duration_seconds": 515,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "g9POq8MjYJQ",
+      "title": "Collaboration with Ruin's Sister at the Confucius Wind Pavilion!",
+      "channel_name": "hololive-translate-clips",
+      "published_at": null,
+      "duration_seconds": 503,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "jkglfKHci9I",
+      "title": "【普通に切り抜きました】かるびちゃんのあんまりな言い方に思わずツッコむトワ様と爆笑するメンバーw【ホロライブ/鷹嶺ルイ/常闇トワ/赤見かるび/切り抜き】",
+      "channel_name": "切り抜きルイ姉ch【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 67,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "qUoC6aTSp8k",
+      "title": "Singing: Jurou Futei Raden's Singing Stream is a Huge Hit!",
+      "channel_name": "hololive-translate-clips",
+      "published_at": null,
+      "duration_seconds": 543,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "uBlSOiZT4zg",
+      "title": "The Singing Stream of Jurafuutei Raden is Too Amazing!",
+      "channel_name": "hololive-translate-clips",
+      "published_at": null,
+      "duration_seconds": 519,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "xVuAuIaxKvc",
+      "title": "【ガチ照】ルイ姉に褒められ時が止まってしまうらでん。→「嚙み締めました。」    【らでん/儒烏風亭らでん/鷹嶺ルイ/ホロライブ/切り抜き/リグロス】",
+      "channel_name": "青ヤギ BlueNovel 【小説紹介】",
+      "published_at": null,
+      "duration_seconds": 163,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w3-b011",
+  "source_generated_at": "2026-12-14T04:24:00Z"
+}

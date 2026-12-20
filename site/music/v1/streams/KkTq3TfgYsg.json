@@ -1,0 +1,436 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "KkTq3TfgYsg",
+  "channel_id": "UCjk2nKmHzgH5Xy-C5qYRd5A",
+  "channel_name": "Mizumiya Su",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【歌枠 KARAOKE】縦型歌枠💙 【水宮枢／FLOW GLOW】\n#hololiveDEV_IS",
+  "published_at": "2025-07-16T10:02:12Z",
+  "duration_seconds": 10275,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Mizumiya Su"
+  ],
+  "stream_summary_zh_tw": "本場為水宮枢（FLOW GLOW）的直式歌回直播，全長約 171.2 分鐘。全場共演唱 16 首歌曲（含第 10 首《ウミユリ海底譚》僅唱第一段），曲風橫跨ヨルシカ、動畫角色歌、饒舌快歌（《ココロオドル》、《Bling-Bang-Bang-Born》）與 Vocaloid 作品。曲間穿插大量逗趣雜談，包括自稱饒舌新手、關西人帶紙扇迷思、FLOW GLOW 成員的吐槽與天然呆定位，以及為了湊齊壽司轉蛋吃下百盤的往事，最後於唸讀 Super Chat 並預告當晚新翻唱影片首播後順利謝幕。",
+  "track_count": 16,
+  "playable_track_count": 16,
+  "talk_chapter_count": 17,
+  "clip_count": 1,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_fbc6af5cbb",
+      "start_seconds": 430,
+      "end_seconds": 710,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "花に亡霊",
+      "title_canonical": "花に亡霊",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_ffc0b9fb59",
+      "start_seconds": 860,
+      "end_seconds": 1101,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "オトメロディー",
+      "title_canonical": "オトメロディー",
+      "original_artist": "高橋美佳子",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_24ff5d285e",
+      "start_seconds": 1300,
+      "end_seconds": 1553,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夢をかなえてドラえもん",
+      "title_canonical": "夢をかなえてドラえもん",
+      "original_artist": "mao",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_b77c0d80e1",
+      "start_seconds": 1900,
+      "end_seconds": 2140,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "火星人",
+      "title_canonical": "火星人",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_ee07606d41",
+      "start_seconds": 2268,
+      "end_seconds": 2535,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "うまぴょい伝説",
+      "title_canonical": "うまぴょい伝説",
+      "original_artist": "本田晃弘 (Cygames)",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_ef178c4249",
+      "start_seconds": 2750,
+      "end_seconds": 2924,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "グッバイ宣言",
+      "title_canonical": "グッバイ宣言",
+      "original_artist": "Chinozo",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_702100aa02",
+      "start_seconds": 3120,
+      "end_seconds": 3337,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ココロオドル",
+      "title_canonical": "ココロオドル",
+      "original_artist": "nobodyknows+",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_a60f25e5e5",
+      "start_seconds": 3770,
+      "end_seconds": 3941,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Bling-Bang-Bang-Born",
+      "title_canonical": "Bling-Bang-Bang-Born",
+      "original_artist": "Creepy Nuts",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_89b50d28b5",
+      "start_seconds": 4195,
+      "end_seconds": 4332,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "愛じゃない",
+      "title_canonical": "愛じゃない",
+      "original_artist": "ダズビー",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_53d259ef9f",
+      "start_seconds": 4515,
+      "end_seconds": 4601,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ウミユリ海底譚 ※１番のみ",
+      "title_canonical": "ウミユリ海底譚",
+      "original_artist": "n-buna",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": "僅唱第一段（※１番のみ）",
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_1fa9fdfb78",
+      "start_seconds": 4917,
+      "end_seconds": 5160,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "愛言葉III",
+      "title_canonical": "愛言葉III",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_1b1dbce839",
+      "start_seconds": 5300,
+      "end_seconds": 5516,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "浮気したらあかんで",
+      "title_canonical": "浮気したらあかんで",
+      "original_artist": "コレサワ",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_de031500d0",
+      "start_seconds": 6690,
+      "end_seconds": 6890,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シル・ヴ・プレジデント",
+      "title_canonical": "シル・ヴ・プレジデント",
+      "original_artist": "P丸様。",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_292cb7fc45",
+      "start_seconds": 7030,
+      "end_seconds": 7302,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Shout Baby",
+      "title_canonical": "Shout Baby",
+      "original_artist": "緑黄色社会",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_5424c4d50a",
+      "start_seconds": 9167,
+      "end_seconds": 9348,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "メンタルチェンソー",
+      "title_canonical": "メンタルチェンソー",
+      "original_artist": "P丸様。",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_cda452da52",
+      "start_seconds": 9450,
+      "end_seconds": 9731,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "お勉強しといてよ",
+      "title_canonical": "お勉強しといてよ",
+      "original_artist": "ずっと真夜中でいいのに。",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 430,
+      "title_zh_tw": "開場問候與新翻唱置頂設定",
+      "summary_zh_tw": "登場向觀眾打招呼，設定晚間七點公開的新翻唱影片置頂留言，並因說出「別在意細節」而笑稱聊天室突然靜止。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 710,
+      "end_seconds": 860,
+      "title_zh_tw": "清純擔當自稱與曲間調整",
+      "summary_zh_tw": "自稱是 FLOW GLOW 的清純擔當並請初見觀眾記住這個口號，隨後準備下一首可愛曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1101,
+      "end_seconds": 1300,
+      "title_zh_tw": "「すうメロ」角色扮演與拳頭互動",
+      "summary_zh_tw": "進入「すうメロ」可愛模式請大家溫柔對待，下一秒卻瞬間切換成要用拳頭講道理的反差模樣。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1553,
+      "end_seconds": 1900,
+      "title_zh_tw": "哆啦A夢道具幻想與最強話題",
+      "summary_zh_tw": "聊到最想要記憶吐司或如果電話亭，幻想自己背完艱澀知識變成天才或成為隱藏版最強角色。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2140,
+      "end_seconds": 2268,
+      "title_zh_tw": "年齡話題吐槽與選曲準備",
+      "summary_zh_tw": "展現成熟唱腔後與觀眾互相吐槽年齡是 20 歲還是 120 歲，隨即切入下一首熱血曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2535,
+      "end_seconds": 2750,
+      "title_zh_tw": "喝水休息與親筆簽名近況",
+      "summary_zh_tw": "唱完大口喝水喘息，分享開台前一直在寫大量親筆簽名，並為當天生日的觀眾獻上祝福。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 2924,
+      "end_seconds": 3120,
+      "title_zh_tw": "降 Key 調整與歌詞空耳趣事",
+      "summary_zh_tw": "說明剛剛調整了音高，並笑談自己一直把《ココロオドル》的「安可」空耳成「煮沸酒精」。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 3337,
+      "end_seconds": 3770,
+      "title_zh_tw": "饒舌新手自嘲與平假名抄詞幕後",
+      "summary_zh_tw": "笑說身為饒舌團體成員卻快喘不過氣，分享自己把團體出道曲全部轉成平假名才練起來，並許願再當兩年饒舌新手。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 3941,
+      "end_seconds": 4195,
+      "title_zh_tw": "偷練成果驗收與大叔式簡訊梗",
+      "summary_zh_tw": "對自己私下練習後的《Bling-Bang-Bang-Born》表現感到滿意，並開玩笑念起大叔式簡訊。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 4332,
+      "end_seconds": 4515,
+      "title_zh_tw": "姐姐系音域與低音挑戰",
+      "summary_zh_tw": "自豪展現了姐姐系的聲線魅力，接著挑戰音域偏低的歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 4601,
+      "end_seconds": 4917,
+      "title_zh_tw": "曲目試唱與《愛言葉III》準備",
+      "summary_zh_tw": "只唱完第一段後聊起音量與選曲考量，清唱幾句《アスノヨゾラ哨戒班》後轉而決定挑戰《愛言葉III》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 12,
+      "start_seconds": 5160,
+      "end_seconds": 5300,
+      "title_zh_tw": "初次挑戰心得與喝水休息",
+      "summary_zh_tw": "覺得只要再多練習就能把《愛言葉III》納入固定曲庫，喝水休息後準備進入下一首關西腔戀愛歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 13,
+      "start_seconds": 5516,
+      "end_seconds": 6690,
+      "title_zh_tw": "關西腔聊天與 FLOW GLOW 成員定位吐槽",
+      "summary_zh_tw": "順著歌詞講起地道關西腔，大力吐槽「關西人隨身攜帶紙扇」的偏見，並盤點 Vivi 等 FLOW GLOW 成員誰是裝傻、誰是吐槽與常識人擔當。",
+      "clips": []
+    },
+    {
+      "chapter_index": 14,
+      "start_seconds": 6890,
+      "end_seconds": 7030,
+      "title_zh_tw": "「注意夜路」歌詞梗與姐姐曲預告",
+      "summary_zh_tw": "延續歌詞梗提醒大家注意夜路，接著切換回認真的姐姐系氣氛準備演唱下一首。",
+      "clips": []
+    },
+    {
+      "chapter_index": 15,
+      "start_seconds": 7302,
+      "end_seconds": 9167,
+      "title_zh_tw": "美食、壽司轉蛋戰役與身材管理雜談",
+      "summary_zh_tw": "從生薑餃子、無印良品咖哩與塔可飯聊起，分享過去曾為了抽壽司轉蛋和朋友硬吃超過百盤的慘烈回憶，接著談到加入 hololive 後變瘦與練舞體感變化。",
+      "clips": []
+    },
+    {
+      "chapter_index": 16,
+      "start_seconds": 9348,
+      "end_seconds": 9450,
+      "title_zh_tw": "唱完喘息與最後一首曲目預告",
+      "summary_zh_tw": "確認離晚上七點還有時間，決定再多唱兩首並以《お勉強しといてよ》作為壓軸。",
+      "clips": []
+    },
+    {
+      "chapter_index": 17,
+      "start_seconds": 9731,
+      "end_seconds": 10275,
+      "title_zh_tw": "Super Chat 唸讀與謝幕",
+      "summary_zh_tw": "進入 Super Chat 唸讀時間，感謝觀眾祝賀頻道達成 300 部影片里程碑，提醒大家收看晚上七點的新翻唱首播後準時道別。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "ieYXiDNE-SI",
+      "title": "関西への偏見に笑いが止まらない枢ちゃん【ホロライブ切り抜き/水宮枢】",
+      "channel_name": "ばんきちゃ【ホロライブ 轟はじめ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 547,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w2-b016",
+  "source_generated_at": "2026-12-14T00:46:00Z"
+}

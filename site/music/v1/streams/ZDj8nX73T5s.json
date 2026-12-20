@@ -1,0 +1,195 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "ZDj8nX73T5s",
+  "channel_id": "UCs9_O1tRPMQTHQ-N_L6FU2g",
+  "channel_name": "Takane Lui",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【Membership OPEN!!】アイドル曲歌いながらお知らせ／J-pop Idol KARAOKE【鷹嶺ルイ/ホロライブ】",
+  "published_at": "2021-12-14T12:04:52Z",
+  "duration_seconds": 3554,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Takane Lui"
+  ],
+  "stream_summary_zh_tw": "本場為鷹嶺露依（Takane Lui）的會員資格解禁紀念歌回，上半場與下半場分別獻唱 5 首 J-POP 偶像經典曲目，中段詳細說明會員徽章進化、貼圖創作者與未來會限企劃。",
+  "track_count": 5,
+  "playable_track_count": 5,
+  "talk_chapter_count": 4,
+  "clip_count": 4,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_2436564cc4",
+      "start_seconds": 177,
+      "end_seconds": 394,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ロマンティック浮かれモード",
+      "title_canonical": "ロマンティック浮かれモード",
+      "original_artist": "藤本美貴",
+      "singers": [
+        "Takane Lui"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_9216843041",
+      "start_seconds": 715,
+      "end_seconds": 920,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "赤いスイートピー",
+      "title_canonical": "赤いスイートピー",
+      "original_artist": "松田聖子",
+      "singers": [
+        "Takane Lui"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_e579bc46b7",
+      "start_seconds": 1083,
+      "end_seconds": 1352,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Love so sweet",
+      "title_canonical": "Love so sweet",
+      "original_artist": "嵐",
+      "singers": [
+        "Takane Lui"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_19a51a7317",
+      "start_seconds": 2661,
+      "end_seconds": 2903,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "今、話したい誰かがいる",
+      "title_canonical": "今、話したい誰かがいる",
+      "original_artist": "乃木坂46",
+      "singers": [
+        "Takane Lui"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_9b74fd565e",
+      "start_seconds": 3198,
+      "end_seconds": 3490,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "君の名は希望",
+      "title_canonical": "君の名は希望",
+      "original_artist": "乃木坂46",
+      "singers": [
+        "Takane Lui"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 176,
+      "title_zh_tw": "開場待機與準備",
+      "summary_zh_tw": "播映開場待機畫面並準備開始會員解禁歌回。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 395,
+      "end_seconds": 714,
+      "title_zh_tw": "開場自我介紹與貼圖互動",
+      "summary_zh_tw": "感謝加入會員與斗內的觀眾，練習會員貼圖並說明本場先唱三首再進行會員介紹。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1398,
+      "end_seconds": 2660,
+      "title_zh_tw": "會員制度與未來企劃說明",
+      "summary_zh_tw": "詳細介紹各階段會員徽章進化、新增貼圖與繪師感謝，以及未來的會限雜談、同時視聽、ASMR 與月刊書信等特典內容。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 3491,
+      "end_seconds": 3554,
+      "title_zh_tw": "結尾感謝與後續行程預告",
+      "summary_zh_tw": "感謝觀眾收聽與加入會員，預告稍後 24 時將進行感謝唸名雜談。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "L4a7QTB6NcU",
+      "title": "Lui watched the Hellish ASMR stream of Laplus and Koyori [Hololive/Eng sub]",
+      "channel_name": "Sushi Clips",
+      "published_at": null,
+      "duration_seconds": 53,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Yj-ZdGfAfFg",
+      "title": "Lui asks back overseas viewers \"Can you be my husband?\" after getting their marriage proposals",
+      "channel_name": "Sushi Clips",
+      "published_at": null,
+      "duration_seconds": 64,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "wk0V_wbbhso",
+      "title": "Lui watched Chloe saying \"I want to smell Lui-nee's socks\" [Hololive/Eng sub]",
+      "channel_name": "Sushi Clips",
+      "published_at": null,
+      "duration_seconds": 43,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "xXsNMTRyAjQ",
+      "title": "【ホロメンとあの頃に戻れる】懐メロシリーズ・Part6〈06年・07年〉",
+      "channel_name": "ホロライブゲーマーズ【切り抜き】",
+      "published_at": null,
+      "duration_seconds": 10515,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b062",
+  "source_generated_at": "2026-12-14T08:18:00Z"
+}

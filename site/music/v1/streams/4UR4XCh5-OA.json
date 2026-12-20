@@ -1,0 +1,342 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "4UR4XCh5-OA",
+  "channel_id": "UC9LSiN9hXI55svYEBrrK-tw",
+  "channel_name": "Isaki Riona",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【新アプリ】新しい３Dアプリでたらしいので歌枠してみます【ホロライブ  響咲リオナ】",
+  "published_at": "2026-09-29T11:11:53Z",
+  "duration_seconds": 5733,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "響咲リオナ (Isaki Riona)"
+  ],
+  "stream_summary_zh_tw": "響咲リオナ使用 COVER 新推出的 3D 攝影機應用進行歌回直播，邊測試戶外、賭場、精神時光屋、時裝伸展台與辦公室等場景及各種動作與追蹤鏡頭，邊演唱十一首 Vocaloid 與日語流行曲目，並以「辦公室土下座」新花樣唸完 Super Chat 後進入冥想式收尾。",
+  "track_count": 11,
+  "playable_track_count": 11,
+  "talk_chapter_count": 12,
+  "clip_count": 3,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_2ee003a8ae",
+      "start_seconds": 546,
+      "end_seconds": 764,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "からくりピエロ",
+      "title_canonical": "からくりピエロ",
+      "original_artist": "40mP",
+      "singers": [
+        "響咲リオナ (Isaki Riona)"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_b07c72ba80",
+      "start_seconds": 841,
+      "end_seconds": 1061,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "妄想税",
+      "title_canonical": "妄想税",
+      "original_artist": "DECO*27",
+      "singers": [
+        "響咲リオナ (Isaki Riona)"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_b733cf24f0",
+      "start_seconds": 1532,
+      "end_seconds": 1785,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "青空のラプソディ",
+      "title_canonical": "青空のラプソディ",
+      "original_artist": "fhána",
+      "singers": [
+        "響咲リオナ (Isaki Riona)"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_a63e85424d",
+      "start_seconds": 1981,
+      "end_seconds": 2237,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Beautiful",
+      "title_canonical": "Beautiful",
+      "original_artist": "Superfly",
+      "singers": [
+        "響咲リオナ (Isaki Riona)"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_22fc6f3a05",
+      "start_seconds": 2344,
+      "end_seconds": 2601,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "アンノウン・マザーグース",
+      "title_canonical": "アンノウン・マザーグース",
+      "original_artist": "wowaka",
+      "singers": [
+        "響咲リオナ (Isaki Riona)"
+      ],
+      "version_note": "伴奏於結尾前中斷後以清唱補唱結尾段落",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_611b8e0241",
+      "start_seconds": 2851,
+      "end_seconds": 3050,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ゴーストルール",
+      "title_canonical": "ゴーストルール",
+      "original_artist": "DECO*27",
+      "singers": [
+        "響咲リオナ (Isaki Riona)"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_5e0da97141",
+      "start_seconds": 3080,
+      "end_seconds": 3287,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "神っぽいな",
+      "title_canonical": "神っぽいな",
+      "original_artist": "ピノキオピー",
+      "singers": [
+        "響咲リオナ (Isaki Riona)"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_292cb7fc45",
+      "start_seconds": 3497,
+      "end_seconds": 3736,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Shout Baby",
+      "title_canonical": "Shout Baby",
+      "original_artist": "緑黄色社会",
+      "singers": [
+        "響咲リオナ (Isaki Riona)"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_a9ecb610d5",
+      "start_seconds": 3920,
+      "end_seconds": 4150,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "TOMORROW",
+      "title_canonical": "TOMORROW",
+      "original_artist": "岡本真夜",
+      "singers": [
+        "響咲リオナ (Isaki Riona)"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_8170937857",
+      "start_seconds": 4226,
+      "end_seconds": 4451,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "MajiでKoiする5秒前",
+      "title_canonical": "MajiでKoiする5秒前",
+      "original_artist": "広末涼子",
+      "singers": [
+        "響咲リオナ (Isaki Riona)"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_ed26a02772",
+      "start_seconds": 4551,
+      "end_seconds": 4760,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "初恋サイダー",
+      "title_canonical": "初恋サイダー",
+      "original_artist": "Buono!",
+      "singers": [
+        "響咲リオナ (Isaki Riona)"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 546,
+      "title_zh_tw": "開場片頭曲與新 3D 應用探索",
+      "summary_zh_tw": "播放〈Ring my name〉與〈FIRST SONG〉後向大家問候，興奮測試新 3D 應用的戶外舞台、夕陽與夜晚燈光及各種人物動作，再切入〈からくりピエロ〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 764,
+      "end_seconds": 841,
+      "title_zh_tw": "切換賭場舞台",
+      "summary_zh_tw": "將場景切換成「リオナ・イン・ザ・カジノ」，配合賭場氣氛選唱〈妄想税〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1061,
+      "end_seconds": 1532,
+      "title_zh_tw": "復古道具與自動旋轉鏡頭驚魂",
+      "summary_zh_tw": "玩起映像管電視與摺疊手機等復古道具，測試多機位與自動追蹤時因鏡頭狂轉差點暈眩，調整後演唱〈青空のラプソディ〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1785,
+      "end_seconds": 1981,
+      "title_zh_tw": "停止旋轉與點唱 Superfly",
+      "summary_zh_tw": "關閉鏡頭自動旋轉並與聊天室互動，決定挑戰久違的〈Beautiful〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2237,
+      "end_seconds": 2344,
+      "title_zh_tw": "感性落淚與高音挑戰說明",
+      "summary_zh_tw": "唱完〈Beautiful〉差點感動落淚，接著說明〈アンノウン・マザーグース〉難抓的高音位置後進行練習挑戰。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2601,
+      "end_seconds": 2851,
+      "title_zh_tw": "短暫離席與伸展台換景",
+      "summary_zh_tw": "短暫去洗手間後回來討論如何用真人的唱腔詮釋 Vocaloid 歌曲，並把舞台換成伸展台準備唱〈ゴーストルール〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 3050,
+      "end_seconds": 3080,
+      "title_zh_tw": "跳過〈ヒバナ〉改唱〈神っぽいな〉",
+      "summary_zh_tw": "原本想唱〈ヒバナ〉但擔心英文段落而作罷，改唱〈神っぽいな〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 3287,
+      "end_seconds": 3497,
+      "title_zh_tw": "超近距特寫與百元店亮片玩笑",
+      "summary_zh_tw": "把鏡頭拉到極近距離展示閃亮雙眼，開玩笑說是在大創買亮片塞進眼睛，接著演唱〈Shout Baby〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 3736,
+      "end_seconds": 3920,
+      "title_zh_tw": "我英話題與清唱〈Ring my name〉片段",
+      "summary_zh_tw": "與新觀眾打招呼並談論音質與新介面故障，途中即興清唱一小段〈Ring my name〉，再進入〈TOMORROW〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 4150,
+      "end_seconds": 4226,
+      "title_zh_tw": "思考收尾曲目",
+      "summary_zh_tw": "思考最後要唱什麼歌，決定先挑戰廣末涼子的經典曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 4451,
+      "end_seconds": 4551,
+      "title_zh_tw": "明太子義大利麵與壓軸宣告",
+      "summary_zh_tw": "分享今天吃了明太子義大利麵，並選好〈初恋サイダー〉作為本場最後一首歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 12,
+      "start_seconds": 4760,
+      "end_seconds": 5733,
+      "title_zh_tw": "辦公室土下座讀 SC 與正念收尾",
+      "summary_zh_tw": "唱完後談及想在 Live House 開唱的夢想，切換到辦公室場景開創「土下座」唸 Super Chat 橋段，最後以經典正念放鬆教學作結。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "9ScLzC-6oOo",
+      "title": "新アプリに土下座があるのを見つけてそのままスパチャ読みをするリオーナ #shorts #ホロライブ #切り抜き #vtuber #響咲リオナ #ホロ切り抜き",
+      "channel_name": "あてぃしの!【切り抜きちゃんねる】",
+      "published_at": null,
+      "duration_seconds": 59,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "FTzsMt6yT_g",
+      "title": "【土下座】超絕可愛!超絕感謝!想太開的Riona不想要開除RTA而土下座感謝SC【響咲莉歐娜/hololive中文翻譯】",
+      "channel_name": "響咲小姐讓人想笑",
+      "published_at": null,
+      "duration_seconds": 468,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "qkrA9CqrYLk",
+      "title": "Riona Discovers the Funniest Way to Read Superchats ꉂ (≧ヮ≦)",
+      "channel_name": "NeetDoStuff",
+      "published_at": null,
+      "duration_seconds": 151,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w1-b005",
+  "source_generated_at": "2026-12-13T17:05:00Z"
+}

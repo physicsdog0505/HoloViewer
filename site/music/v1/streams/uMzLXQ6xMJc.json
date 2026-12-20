@@ -1,0 +1,198 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "uMzLXQ6xMJc",
+  "channel_id": "UCCzUftO8KOVkV4wQG1vkUvg",
+  "channel_name": "Houshou Marine",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌ってみた】50万人いくまで歌う🎶burst into song！【ホロライブ/宝鐘マリン】",
+  "published_at": "2020-08-04T18:55:11Z",
+  "duration_seconds": 6640,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Houshou Marine"
+  ],
+  "stream_summary_zh_tw": "宝鐘マリン挑戰 YouTube 50 萬訂閱的紀念歌回，因開播後不久即迅速達標且當日喉嚨狀況不佳，演唱〈JUST COMMUNICATION〉、〈カントリー・ロード〉、數段マキシマム ザ ホルモン清唱與原創曲〈Ahoy!! 我ら宝鐘海賊団☆〉後便轉為長達一小時以上的感謝雜談與 Super Chat 唸讀，結尾再度獻唱〈Ahoy!!〉收尾。",
+  "track_count": 7,
+  "playable_track_count": 7,
+  "talk_chapter_count": 2,
+  "clip_count": 3,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_0251bba7d0",
+      "start_seconds": 295,
+      "end_seconds": 537,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "JUST COMMUNICATION",
+      "title_canonical": "JUST COMMUNICATION",
+      "original_artist": "TWO-MIX",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_a0458c94cb",
+      "start_seconds": 680,
+      "end_seconds": 935,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "カントリー・ロード",
+      "title_canonical": "カントリー・ロード",
+      "original_artist": "本名陽子",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_fa2bd7e54f",
+      "start_seconds": 1265,
+      "end_seconds": 1336,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "爪爪爪",
+      "title_canonical": "爪爪爪",
+      "original_artist": "マキシマム ザ ホルモン",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": "a cappella short ver.",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_8aa8656932",
+      "start_seconds": 1396,
+      "end_seconds": 1421,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "包丁・ハサミ・カッター・ナイフ・ドス・キリ",
+      "title_canonical": "包丁・ハサミ・カッター・ナイフ・ドス・キリ",
+      "original_artist": "マキシマム ザ ホルモン",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": "a cappella short ver.",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_742a12472c",
+      "start_seconds": 1453,
+      "end_seconds": 1486,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "絶望ビリー",
+      "title_canonical": "絶望ビリー",
+      "original_artist": "マキシマム ザ ホルモン",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": "a cappella short ver.",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_e290d796dd",
+      "start_seconds": 1564,
+      "end_seconds": 1861,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Ahoy!! 我ら宝鐘海賊団☆",
+      "title_canonical": "Ahoy!! 我ら宝鐘海賊団☆",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_e290d796dd",
+      "start_seconds": 6527,
+      "end_seconds": 6628,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Ahoy!! 我ら宝鐘海賊団☆",
+      "title_canonical": "Ahoy!! 我ら宝鐘海賊団☆",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": "ending reprise",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 290,
+      "title_zh_tw": "開場說明喉嚨狀況與 50 萬訂閱倒數",
+      "summary_zh_tw": "向觀眾問候並說明當日喉嚨狀況，準備開始衝刺 50 萬訂閱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1865,
+      "end_seconds": 6520,
+      "title_zh_tw": "50 萬訂閱達成慶祝與 Super Chat 感謝雜談",
+      "summary_zh_tw": "達成 50 萬訂閱里程碑後向觀眾表達感謝，分享未來活動預定並逐一唸讀 Super Chat。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "4KaGv62-RcY",
+      "title": "ホロライブ4人のAhoy!! 我ら宝鐘海賊団☆を重ねてみた【宝鐘マリン/天音かたな/桃鈴ねね/小鳥遊キアラ/ホロライブ切り抜き】",
+      "channel_name": "うさぎの切り抜き",
+      "published_at": null,
+      "duration_seconds": 310,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "EHc3qsi_3Ps",
+      "title": "[Hololive] [Holostars] Weekly Idol Highlights #7",
+      "channel_name": "Ponkotsu Subs",
+      "published_at": null,
+      "duration_seconds": 404,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Qpyy_e_laqc",
+      "title": "マリン船長を震え上がらせる変態コメントまとめpart2【宝鐘マリン/ホロライブ切り抜き】",
+      "channel_name": "毎日マリン!![宝鐘マリン切り抜き]",
+      "published_at": null,
+      "duration_seconds": 488,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b107",
+  "source_generated_at": "2026-12-14T11:00:00Z"
+}

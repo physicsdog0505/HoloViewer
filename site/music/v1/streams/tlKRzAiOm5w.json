@@ -1,0 +1,425 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "tlKRzAiOm5w",
+  "channel_id": "UCvInZx9h3jC2JzsIzoOebWg",
+  "channel_name": "Shiranui Flare",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】４か月くらいぶりに歌う！お披露目もしちゃう【不知火フレア/ホロライブ】",
+  "published_at": "2024-10-28T18:48:01Z",
+  "duration_seconds": 18107,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "partial_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "不知火フレア"
+  ],
+  "stream_summary_zh_tw": "不知火芙蕾雅睽違約四個月的歌回直播，並包含新內容お披露目。已透過字幕重建前半段與結尾曲目，中後段因超長字幕片段未完整取得而保留為部分驗證。",
+  "track_count": 20,
+  "playable_track_count": 20,
+  "talk_chapter_count": 1,
+  "clip_count": 5,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_8147b990c6",
+      "start_seconds": 669,
+      "end_seconds": 870,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "晩餐歌",
+      "title_canonical": "晩餐歌",
+      "original_artist": "tuki.",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_af9ddc71a5",
+      "start_seconds": 1107,
+      "end_seconds": 1298,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ファルコ-FALCO-",
+      "title_canonical": "ファルコ-FALCO-",
+      "original_artist": "島谷ひとみ",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_e8890b3991",
+      "start_seconds": 1644,
+      "end_seconds": 1847,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "LEVEL5-judgelight-",
+      "title_canonical": "LEVEL5-judgelight-",
+      "original_artist": "fripSide",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_ef5d78154e",
+      "start_seconds": 2000,
+      "end_seconds": 2239,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "終結の園へ",
+      "title_canonical": "終結の園へ",
+      "original_artist": "林原めぐみ",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_7624d8e204",
+      "start_seconds": 2611,
+      "end_seconds": 2845,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "晴れてハレルヤ",
+      "title_canonical": "晴れてハレルヤ",
+      "original_artist": "奥井亜紀",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_cacd48bdda",
+      "start_seconds": 3241,
+      "end_seconds": 3493,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Stand Up!",
+      "title_canonical": "Stand Up!",
+      "original_artist": "堀江由衣",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_bac5100873",
+      "start_seconds": 3704,
+      "end_seconds": 3900,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ミックスナッツ",
+      "title_canonical": "ミックスナッツ",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_cb48cfe55b",
+      "start_seconds": 4351,
+      "end_seconds": 4460,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ロマンス",
+      "title_canonical": "ロマンス",
+      "original_artist": "PENICILLIN",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": "short",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_bb9ceab642",
+      "start_seconds": 4550,
+      "end_seconds": 4810,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "逆さまの蝶",
+      "title_canonical": "逆さまの蝶",
+      "original_artist": "SNoW",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_d765b07700",
+      "start_seconds": 4939,
+      "end_seconds": 5151,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "御旗のもとに",
+      "title_canonical": "御旗のもとに",
+      "original_artist": "巴里華撃団",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_9bb5180eb5",
+      "start_seconds": 5313,
+      "end_seconds": 5541,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "WILL",
+      "title_canonical": "WILL",
+      "original_artist": "米倉千尋",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_b5549cf588",
+      "start_seconds": 5863,
+      "end_seconds": 6112,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "盾",
+      "title_canonical": "盾",
+      "original_artist": "倉橋ヨエコ",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_4978c56dad",
+      "start_seconds": 6258,
+      "end_seconds": 6474,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Get Over",
+      "title_canonical": "Get Over",
+      "original_artist": "dream",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_9bddc63cd4",
+      "start_seconds": 6544,
+      "end_seconds": 6786,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Grip!",
+      "title_canonical": "Grip!",
+      "original_artist": "Every Little Thing",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_b612b7ccf5",
+      "start_seconds": 6891,
+      "end_seconds": 7071,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "僕はここにいる",
+      "title_canonical": "僕はここにいる",
+      "original_artist": "RINO",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_3a284d44f7",
+      "start_seconds": 7302,
+      "end_seconds": 7549,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Fantastic future",
+      "title_canonical": "Fantastic future",
+      "original_artist": "田村ゆかり",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_f8bee2481e",
+      "start_seconds": 7683,
+      "end_seconds": 7870,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "心よ原始に戻れ",
+      "title_canonical": "心よ原始に戻れ",
+      "original_artist": "高橋洋子",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_89655055d1",
+      "start_seconds": 9026,
+      "end_seconds": 9292,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "創聖のアクエリオン",
+      "title_canonical": "創聖のアクエリオン",
+      "original_artist": "AKINO",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 19,
+      "song_id": "song_c40e9ada84",
+      "start_seconds": 9551,
+      "end_seconds": 9774,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Mrs. Pumpkinの滑稽な夢",
+      "title_canonical": "Mrs. Pumpkinの滑稽な夢",
+      "original_artist": "ハチ",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 20,
+      "song_id": "song_24c3e7b021",
+      "start_seconds": 17960,
+      "end_seconds": 18061,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "マーブル冴える",
+      "title_canonical": "マーブル冴える",
+      "original_artist": "不知火フレア",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": "ED",
+      "clips": [
+        {
+          "clip_video_id": "3i3dP9TLvYo",
+          "title": "戴著眼罩手又像是被綁在後面w 怎麼看都是奇怪的女人阿!! 介紹新髮型跟配件的直播也玩得太開心w【不知火フレア/不知火芙蕾雅】",
+          "channel_name": "星火(セイカ) Clip",
+          "published_at": null,
+          "duration_seconds": 470,
+          "source_start_seconds": 17960,
+          "attach_type": "track",
+          "track_index": 20,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "M-hvIZo1Bog",
+          "title": "解像度の高いエルフレの物真似をするフレアさん【不知火フレア/ホロライブ/ホロライブ切り抜き】#shorts #不知火フレア #ホロライブ #ホロライブ切り抜き",
+          "channel_name": "しゃぼんへっど【ホロライブ切り抜き】",
+          "published_at": null,
+          "duration_seconds": 60,
+          "source_start_seconds": 17960,
+          "attach_type": "track",
+          "track_index": 20,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "WREJu4CGkms",
+          "title": "働いてほしいハニーのお願いを一瞬で断ってすぐに説教される相変わらずダメニートなダーリンたち【不知火フレア/ホロライブ切り抜き】",
+          "channel_name": "Flare road LINDA [不知火フレア切り抜き]",
+          "published_at": null,
+          "duration_seconds": 543,
+          "source_start_seconds": 17960,
+          "attach_type": "track",
+          "track_index": 20,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "qsrPN8Hd4uA",
+          "title": "【ホロライブ切り抜き】清楚感溢れる新髪型&新アクセサリーを披露するフレアちゃん【不知火フレア】",
+          "channel_name": "初風",
+          "published_at": null,
+          "duration_seconds": 144,
+          "source_start_seconds": 17960,
+          "attach_type": "track",
+          "track_index": 20,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 669,
+      "title_zh_tw": "開場問候與近況閒聊",
+      "summary_zh_tw": "睽違約四個月開歌回並預告本次有お披露目內容。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "a-rh_mFRsC4",
+      "title": "【ホロライブ切り抜き】歌う側も聴く側も大変すぎたフレアちゃんの『ロマンス』【不知火フレア】",
+      "channel_name": "初風",
+      "published_at": null,
+      "duration_seconds": 150,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w3-b011",
+  "source_generated_at": "2026-12-14T04:22:00Z"
+}

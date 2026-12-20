@@ -1,0 +1,324 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "5T9guCmnOmk",
+  "channel_id": "UCFTLzh12_nrtzqBPsTCqenA",
+  "channel_name": "Aki Rosenthal",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】ただいま復活でリハビリお歌 Song Live【#アキロゼ/ホロライブ】",
+  "published_at": "2020-09-09T18:25:17Z",
+  "duration_seconds": 10695,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Aki Rosenthal"
+  ],
+  "stream_summary_zh_tw": "亞綺·羅森塔爾回歸後的復健歌回，上半場演唱十首跨世代經典動畫歌、昭和演歌與流行名曲，下半場切換為廣播風格的長篇 Super Chat 感謝與雜談時段。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 2,
+  "clip_count": 9,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_c9a04e32da",
+      "start_seconds": 797,
+      "end_seconds": 975,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ムーンライト伝説",
+      "title_canonical": "ムーンライト伝説",
+      "original_artist": "DALI",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_bd1614c590",
+      "start_seconds": 1430,
+      "end_seconds": 1649,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "北酒場",
+      "title_canonical": "北酒場",
+      "original_artist": "細川たかし",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_fbf5ab003a",
+      "start_seconds": 1848,
+      "end_seconds": 1945,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "港のヨーコ・ヨコハマ・ヨコスカ",
+      "title_canonical": "港のヨーコ・ヨコハマ・ヨコスカ",
+      "original_artist": "ダウン・タウン・ブギウギ・バンド",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": "清唱短版",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_9fb4152bb1",
+      "start_seconds": 2368,
+      "end_seconds": 2476,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "マジンガーZ",
+      "title_canonical": "マジンガーZ",
+      "original_artist": "水木一郎",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_796b330dd6",
+      "start_seconds": 2672,
+      "end_seconds": 2863,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "CHE.R.RY",
+      "title_canonical": "CHE.R.RY",
+      "original_artist": "YUI",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_45389628d3",
+      "start_seconds": 3145,
+      "end_seconds": 3202,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "フリージア",
+      "title_canonical": "フリージア",
+      "original_artist": "Uru",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": "副歌清唱",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_fd445bbcae",
+      "start_seconds": 3532,
+      "end_seconds": 3824,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "愛をこめて花束を",
+      "title_canonical": "愛をこめて花束を",
+      "original_artist": "Superfly",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_fb5f9d8e64",
+      "start_seconds": 4330,
+      "end_seconds": 4510,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ラムのラブソング",
+      "title_canonical": "ラムのラブソング",
+      "original_artist": "松谷祐子",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_dde9ed51f5",
+      "start_seconds": 4613,
+      "end_seconds": 4774,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "キューティーハニー",
+      "title_canonical": "キューティーハニー",
+      "original_artist": "前川陽子",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_5a3efa7267",
+      "start_seconds": 5447,
+      "end_seconds": 5619,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "恋愛サーキュレーション",
+      "title_canonical": "恋愛サーキュレーション",
+      "original_artist": "千石撫子 (CV.花澤香菜)",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 797,
+      "title_zh_tw": "回歸問候與復健歌回開場",
+      "summary_zh_tw": "向觀眾宣告回歸並說明本場以輕鬆復健開嗓為主軸。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 5810,
+      "end_seconds": 10695,
+      "title_zh_tw": "廣播風 Super Chat 感謝與近況閒聊",
+      "summary_zh_tw": "結束本篇演唱後以廣播電台風格唸讀大量 Super Chat，聊新裝備、遊戲直播與海外粉絲互動。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "6eugvEzuwys",
+      "title": "【アキロゼ】「結婚してください?どうせ他の女の人にも言ってるんでしょ!?」→",
+      "channel_name": "Vを切り抜きたい",
+      "published_at": null,
+      "duration_seconds": 92,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "AsnMvxUNp-w",
+      "title": "A daily dose of Akirose #43 (with lots of honey)",
+      "channel_name": "Murasaki Ringo Vtuber Events & Collabs",
+      "published_at": null,
+      "duration_seconds": 152,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Kn9TQ8abpU0",
+      "title": "Rushia Accepted Her Fate that She's Pettan, Botan when Runs Out of Ammo, Akiroze Sensitive Stream",
+      "channel_name": "subartapov",
+      "published_at": null,
+      "duration_seconds": 238,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "PeXtjJHX9PY",
+      "title": "【9/9】ホロライブの昨日の見所まとめてみました【雪花ラミィ・潤羽るしあ・尾丸ポルカ・宝鐘マリン・獅白ぼたん・紫咲シオン・不知火フレア・アキロゼ・白銀ノエル】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 564,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Qz1OcFoGi70",
+      "title": "【Clip】Aki Rosenthal singing in Ikemen voice - Kitasakeba",
+      "channel_name": "kairo",
+      "published_at": null,
+      "duration_seconds": 227,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "dX01EE9nFOA",
+      "title": "Donated my first Red SuperChat to Aki Rosenthal! Good Girls SIMP FOR AKI! (ENG SUB)",
+      "channel_name": "Vikanya",
+      "published_at": null,
+      "duration_seconds": 141,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "h9D5Wgz2K4A",
+      "title": "Next Ara Ara 👏👏 [Akirose, Hololive]",
+      "channel_name": "Murasaki Ringo Vtuber Events & Collabs",
+      "published_at": null,
+      "duration_seconds": 61,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "k2bcfcA8BMk",
+      "title": "A daily dose of Akirose #126 (Mukirose at a Bar in the North)",
+      "channel_name": "Murasaki Ringo Vtuber Events & Collabs",
+      "published_at": null,
+      "duration_seconds": 226,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "xFhq2JO933U",
+      "title": "Aki Does Have A Nose",
+      "channel_name": "Gaki",
+      "published_at": null,
+      "duration_seconds": 144,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b105",
+  "source_generated_at": "2026-12-14T11:00:00Z"
+}

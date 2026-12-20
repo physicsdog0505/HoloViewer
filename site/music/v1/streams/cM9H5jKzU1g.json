@@ -1,0 +1,840 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "cM9H5jKzU1g",
+  "channel_id": "UCWQtYtq9EOB4-I5P-3fh8lA",
+  "channel_name": "Otonose Kanade",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【 耐久歌枠 】GW企画！80万人いけるかな？！【音乃瀬奏】#hololiveDEV_IS #ReGLOSS",
+  "published_at": "2026-05-02T11:57:02Z",
+  "duration_seconds": 16755,
+  "category": "endurance_karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Otonose Kanade"
+  ],
+  "stream_summary_zh_tw": "音乃瀬奏於 2026 年 5 月 2 日舉辦的黃金週 80 萬人訂閱耐久歌枠，全長約 279 分鐘。她從接近 79.6 萬訂閱起跑，一口氣接連演唱 38 首橫跨 J-POP 熱門曲、動畫主題曲與 Vocaloid 經典的曲目，包含 YOASOBI 組曲、〈晩餐歌〉、〈奏（かなで）〉、Ado 作品、〈君の知らない物語〉及〈only my railgun〉等。直播中途雖遇突發震度 4 地震，她冷靜暫停確認安全並聯繫經紀人後恢復演出，期間亦穿插多國語言拉票與吃炸雞補給橋段。尾聲她連續獻唱個人原創曲〈You＆合図〉與〈GREATEST〉，於壓軸曲進行期間順利突破 80 萬訂閱大關，最後在感動的致謝感言中為這場熱血耐久歌枠畫下圓滿句點。",
+  "track_count": 38,
+  "playable_track_count": 38,
+  "talk_chapter_count": 12,
+  "clip_count": 8,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_be8a0957eb",
+      "start_seconds": 120,
+      "end_seconds": 321,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "青のすみか",
+      "title_canonical": "青のすみか",
+      "original_artist": "キタニタツヤ",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_dd16b2fbf8",
+      "start_seconds": 434,
+      "end_seconds": 621,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "残響散歌",
+      "title_canonical": "残響散歌",
+      "original_artist": "Aimer",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_561cfeab3f",
+      "start_seconds": 696,
+      "end_seconds": 913,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アイドル",
+      "title_canonical": "アイドル",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_7947ed93e2",
+      "start_seconds": 1004,
+      "end_seconds": 1210,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "怪物",
+      "title_canonical": "怪物",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_b42b5cd9de",
+      "start_seconds": 1397,
+      "end_seconds": 1652,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "群青",
+      "title_canonical": "群青",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_bac5100873",
+      "start_seconds": 1916,
+      "end_seconds": 2130,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ミックスナッツ",
+      "title_canonical": "ミックスナッツ",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_8a5e43cc63",
+      "start_seconds": 2216,
+      "end_seconds": 2430,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "カタオモイ",
+      "title_canonical": "カタオモイ",
+      "original_artist": "Aimer",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_25c6c49a8c",
+      "start_seconds": 2576,
+      "end_seconds": 2861,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ドライフラワー",
+      "title_canonical": "ドライフラワー",
+      "original_artist": "優里",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": "先前 00:42:49 起因保留導唱旋律而喊停，於 00:42:56 關閉導唱重新從頭演唱。",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_8147b990c6",
+      "start_seconds": 3161,
+      "end_seconds": 3374,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "晩餐歌",
+      "title_canonical": "晩餐歌",
+      "original_artist": "tuki.",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_04345dd2a7",
+      "start_seconds": 3625,
+      "end_seconds": 3949,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "奏（かなで）",
+      "title_canonical": "奏（かなで）",
+      "original_artist": "スキマスイッチ",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "CT4NgRSB4DA",
+          "title": "Kanade ragebaiting and speaking different languages in a single stream",
+          "channel_name": "Clipper for Flat Vtubers",
+          "published_at": null,
+          "duration_seconds": 164,
+          "source_start_seconds": 3625,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_ff9563559e",
+      "start_seconds": 4287,
+      "end_seconds": 4540,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "One Last Kiss",
+      "title_canonical": "One Last Kiss",
+      "original_artist": "宇多田ヒカル",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_9229e135f9",
+      "start_seconds": 4692,
+      "end_seconds": 4928,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "JANE DOE",
+      "title_canonical": "JANE DOE",
+      "original_artist": "米津玄師, 宇多田ヒカル",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_f8b5aa6e41",
+      "start_seconds": 5000,
+      "end_seconds": 5297,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "マリーゴールド",
+      "title_canonical": "マリーゴールド",
+      "original_artist": "あいみょん",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_6d80fe9722",
+      "start_seconds": 5439,
+      "end_seconds": 5587,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "IRIS OUT",
+      "title_canonical": "IRIS OUT",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_fa2f74e440",
+      "start_seconds": 5786,
+      "end_seconds": 6088,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ひまわりの約束",
+      "title_canonical": "ひまわりの約束",
+      "original_artist": "秦基博",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": "先前 01:36:20 起因保留導唱旋律而喊停，於 01:36:26 關閉導唱重新從頭演唱。",
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_35c931c845",
+      "start_seconds": 6210,
+      "end_seconds": 6508,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "新宝島",
+      "title_canonical": "新宝島",
+      "original_artist": "サカナクション",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_897c73d35a",
+      "start_seconds": 6785,
+      "end_seconds": 7031,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "不可思議のカルテ",
+      "title_canonical": "不可思議のカルテ",
+      "original_artist": "桜島麻衣(瀬戸麻沙美)ほか",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_96a404d0d9",
+      "start_seconds": 7365,
+      "end_seconds": 7669,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ray",
+      "title_canonical": "ray",
+      "original_artist": "BUMP OF CHICKEN",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 19,
+      "song_id": "song_633c0860f6",
+      "start_seconds": 7764,
+      "end_seconds": 8024,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ワールドイズマイン",
+      "title_canonical": "ワールドイズマイン",
+      "original_artist": "ryo (supercell)",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 20,
+      "song_id": "song_f92141f49f",
+      "start_seconds": 8080,
+      "end_seconds": 8314,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夜もすがら君想ふ",
+      "title_canonical": "夜もすがら君想ふ",
+      "original_artist": "TOKOTOKO（西沢さんP）",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 21,
+      "song_id": "song_c689159005",
+      "start_seconds": 8580,
+      "end_seconds": 8806,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ロキ",
+      "title_canonical": "ロキ",
+      "original_artist": "みきとP",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 22,
+      "song_id": "song_b7f5d268d8",
+      "start_seconds": 9327,
+      "end_seconds": 9516,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "天ノ弱",
+      "title_canonical": "天ノ弱",
+      "original_artist": "164",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 23,
+      "song_id": "song_fd9f635288",
+      "start_seconds": 9619,
+      "end_seconds": 9821,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ダーリンダンス",
+      "title_canonical": "ダーリンダンス",
+      "original_artist": "かいりきベア",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 24,
+      "song_id": "song_5e0da97141",
+      "start_seconds": 9966,
+      "end_seconds": 10171,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "神っぽいな",
+      "title_canonical": "神っぽいな",
+      "original_artist": "ピノキオピー",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 25,
+      "song_id": "song_b4ca1417a3",
+      "start_seconds": 10305,
+      "end_seconds": 10511,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "うっせぇわ",
+      "title_canonical": "うっせぇわ",
+      "original_artist": "Ado",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 26,
+      "song_id": "song_8d17bf61db",
+      "start_seconds": 11104,
+      "end_seconds": 11415,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ギラギラ",
+      "title_canonical": "ギラギラ",
+      "original_artist": "Ado",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": "開頭以原調試唱兩句後覺得偏低，於 03:05:43 升調重新開始演唱。",
+      "clips": []
+    },
+    {
+      "track_index": 27,
+      "song_id": "song_bdb775785d",
+      "start_seconds": 11522,
+      "end_seconds": 11714,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "フォニイ",
+      "title_canonical": "フォニイ",
+      "original_artist": "ツミキ",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 28,
+      "song_id": "song_f5c5d57b6a",
+      "start_seconds": 12009,
+      "end_seconds": 12241,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "いーあるふぁんくらぶ",
+      "title_canonical": "いーあるふぁんくらぶ",
+      "original_artist": "みきとP",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 29,
+      "song_id": "song_108b1e7a88",
+      "start_seconds": 12540,
+      "end_seconds": 12740,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヴィラン",
+      "title_canonical": "ヴィラン",
+      "original_artist": "てにをは",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 30,
+      "song_id": "song_fd445bbcae",
+      "start_seconds": 13453,
+      "end_seconds": 13744,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "愛をこめて花束を",
+      "title_canonical": "愛をこめて花束を",
+      "original_artist": "Superfly",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 31,
+      "song_id": "song_48050c149b",
+      "start_seconds": 13777,
+      "end_seconds": 14116,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "君の知らない物語",
+      "title_canonical": "君の知らない物語",
+      "original_artist": "supercell",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 32,
+      "song_id": "song_bef89f8baf",
+      "start_seconds": 14167,
+      "end_seconds": 14525,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Pretender",
+      "title_canonical": "Pretender",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": "先前 03:56:38 起因保留導唱旋律而喊停，於 03:56:45 關閉導唱重新從頭演唱。",
+      "clips": []
+    },
+    {
+      "track_index": 33,
+      "song_id": "song_a969969e10",
+      "start_seconds": 14603,
+      "end_seconds": 14853,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シュガーソングとビターステップ",
+      "title_canonical": "シュガーソングとビターステップ",
+      "original_artist": "UNISON SQUARE GARDEN",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 34,
+      "song_id": "song_be9132c6fa",
+      "start_seconds": 14982,
+      "end_seconds": 15237,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "残酷な天使のテーゼ",
+      "title_canonical": "残酷な天使のテーゼ",
+      "original_artist": "高橋洋子",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 35,
+      "song_id": "song_f182dcbaa1",
+      "start_seconds": 15294,
+      "end_seconds": 15526,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Calc.",
+      "title_canonical": "Calc.",
+      "original_artist": "ジミーサムP",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 36,
+      "song_id": "song_01fa37e5d4",
+      "start_seconds": 15570,
+      "end_seconds": 15819,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "only my railgun",
+      "title_canonical": "only my railgun",
+      "original_artist": "fripSide",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 37,
+      "song_id": "song_d87d184c55",
+      "start_seconds": 15956,
+      "end_seconds": 16112,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "You＆合図",
+      "title_canonical": "You＆合図",
+      "original_artist": "音乃瀬奏",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 38,
+      "song_id": "song_b8471ba6b5",
+      "start_seconds": 16137,
+      "end_seconds": 16353,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "GREATEST",
+      "title_canonical": "GREATEST",
+      "original_artist": "音乃瀬奏",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": "演唱期間頻道訂閱數正式突破 80 萬人里程碑。",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 120,
+      "title_zh_tw": "開場問候與 80 萬訂閱耐久歌枠宣言",
+      "summary_zh_tw": "音乃瀬奏以黃金週企劃登場，宣布目標在本次耐久歌枠達成頻道訂閱 80 萬人，並與觀眾互動暖身後準備開唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1652,
+      "end_seconds": 1916,
+      "title_zh_tw": "YOASOBI 連唱後喘息與雜談",
+      "summary_zh_tw": "連續演唱〈アイドル〉、〈怪物〉與〈群青〉後稍作休息喝水，確認訂閱數成長進度並挑選下一首動畫主題曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 2861,
+      "end_seconds": 3161,
+      "title_zh_tw": "音準調整與後半段選曲互動",
+      "summary_zh_tw": "處理完〈ドライフラワー〉導唱設定重唱後與觀眾聊天，分享對抒情曲詮釋的心得並準備進入下一首熱門曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 3949,
+      "end_seconds": 4287,
+      "title_zh_tw": "同名曲〈奏（かなで）〉感言與續唱準備",
+      "summary_zh_tw": "唱完與自己名字同字的〈奏（かなで）〉後表達喜愛之情，補充水分並預告接下來將挑戰宇多田ヒカル與米津玄師相關作品。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 6508,
+      "end_seconds": 6785,
+      "title_zh_tw": "清唱星街すいせい〈綺麗事〉片段與〈プリマドンナ〉玩笑",
+      "summary_zh_tw": "在〈新宝島〉之後與觀眾聊起近況，期間清唱了一小段星街すいせい的〈綺麗事〉以及改編歌詞玩笑〈プリマバナナ〉，氣氛輕鬆逗趣。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 8314,
+      "end_seconds": 8580,
+      "title_zh_tw": "暫離休息時間與返回問候",
+      "summary_zh_tw": "唱完〈夜もすがら君想ふ〉後去了一趟洗手間休息，約四分鐘後回到麥克風前繼續帶動氣氛迎接下一首 Vocaloid 歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 8806,
+      "end_seconds": 9327,
+      "title_zh_tw": "突發震度 4 地震應對與安全確認",
+      "summary_zh_tw": "直播進行中突然發生震度 4 地震，音乃瀬奏立即暫停歌唱確認自身與觀眾安全，並傳訊向經紀人報備，待確認無礙後才重新開唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 10511,
+      "end_seconds": 11104,
+      "title_zh_tw": "多國語言拉票宣傳頻道訂閱",
+      "summary_zh_tw": "距離 80 萬訂閱邁入倒數階段，音乃瀬奏輪流以英語、韓語與中文向海外觀眾熱情喊話拉票，感謝大家支持。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 11714,
+      "end_seconds": 12009,
+      "title_zh_tw": "第二次暫離休息與潤喉",
+      "summary_zh_tw": "唱完〈フォニイ〉後再度短暫離席休息與補充水分，返回後準備演唱節奏明快的〈いーあるふぁんくらぶ〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 12740,
+      "end_seconds": 13453,
+      "title_zh_tw": "炸雞補給時間與黃金週雜談",
+      "summary_zh_tw": "演唱近三個半小時後因肚子餓暫停唱歌，邊吃炸雞邊與觀眾閒聊黃金週日常與耐久後半段規劃。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 15819,
+      "end_seconds": 15956,
+      "title_zh_tw": "80 萬人倒數衝刺與原創曲切換",
+      "summary_zh_tw": "唱完〈only my railgun〉後訂閱數已逼近 799,870 人，音乃瀬奏決定以自身第二首原創單曲〈You＆合図〉與〈GREATEST〉迎接關鍵時刻。",
+      "clips": []
+    },
+    {
+      "chapter_index": 12,
+      "start_seconds": 16353,
+      "end_seconds": 16754,
+      "title_zh_tw": "80 萬訂閱達成慶祝、三年心路歷程感言與道別",
+      "summary_zh_tw": "在〈GREATEST〉演唱期間成功突破 80 萬訂閱大關，音乃瀬奏激動致謝並真摯回顧三年來的成長與感謝，同時宣傳周邊與單曲資訊，最後以招牌問候「おつなせ」圓滿結束這場超過四小時半的耐久歌枠。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "7X_H01h4juQ",
+      "title": "我好餓我愛你!精通多國語言的小奏連中文都會說!?也太可愛了吧w【音乃瀨奏】【hololive中文/翻譯/精華】",
+      "channel_name": "Dar烤肉!",
+      "published_at": null,
+      "duration_seconds": 497,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Ga3t7xEAYpQ",
+      "title": "80万人達成した奏の思い【ホロライブ切り抜き】",
+      "channel_name": "きりぬき研究所",
+      "published_at": null,
+      "duration_seconds": 278,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Gd2wU3dFjKg",
+      "title": "Kanade's English Sound to Native Sudden Caught Everyone 【Otonose Kanade】",
+      "channel_name": "3FatRick",
+      "published_at": null,
+      "duration_seconds": 113,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Gd6Z4Ldzjc0",
+      "title": "【雙語】非常努力用韓語叫大家訂閱的奏w【音乃瀬奏】",
+      "channel_name": "鮫天",
+      "published_at": null,
+      "duration_seconds": 246,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "IRlNHQVu3kI",
+      "title": "한국어로 간절하게 부탁하는 카나데ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+      "channel_name": "클립애호가 Clip Devotee",
+      "published_at": null,
+      "duration_seconds": 218,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "O2Fg3Bt4Z6M",
+      "title": "역대급 버튜버 한국어 랭킹 TOP4",
+      "channel_name": "하땃쥐 Hatachi",
+      "published_at": null,
+      "duration_seconds": 44,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "cz6zy4LpTAk",
+      "title": "카나데 소리 질러어어!!!",
+      "channel_name": "Blue Guppy Ch. 青グッピー",
+      "published_at": null,
+      "duration_seconds": 114,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w1-b013",
+  "source_generated_at": "2026-12-13T18:28:53Z"
+}

@@ -1,0 +1,294 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "X_Se9Jhjivk",
+  "channel_id": "UCdyqAaZDKHXg4Ahi7VENThQ",
+  "channel_name": "Shirogane Noel",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】お酒飲みながら深夜っぽい曲も織り交ぜつつ！フリーダム歌枠！【白銀ノエル/ホロライブ】",
+  "published_at": "2023-09-18T15:31:52Z",
+  "duration_seconds": 8572,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Shirogane Noel"
+  ],
+  "stream_summary_zh_tw": "白銀ノエル邊品嚐白上フブキ的金木犀利口酒與自己的聯名清酒邊自由開唱的深夜晚酌歌回，共演唱 13 首歌曲（含個人原創曲〈ほめのび〉、〈はっぴー〉、〈ours〉及動畫、J-POP 曲目），後半段與觀眾長談讀超級留言。",
+  "track_count": 13,
+  "playable_track_count": 13,
+  "talk_chapter_count": 2,
+  "clip_count": 3,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_089d3ca32b",
+      "start_seconds": 6,
+      "end_seconds": 178,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "はっぴー",
+      "title_canonical": "はっぴー",
+      "original_artist": "白銀ノエル",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": "開場試唱",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_7a4ba89ac2",
+      "start_seconds": 744,
+      "end_seconds": 948,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "かつて天才だった俺たちへ",
+      "title_canonical": "かつて天才だった俺たちへ",
+      "original_artist": "Creepy Nuts",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_654e921edc",
+      "start_seconds": 1141,
+      "end_seconds": 1208,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "SHAKE",
+      "title_canonical": "SHAKE",
+      "original_artist": "SMAP",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": "短版",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_a5e9adcf82",
+      "start_seconds": 1220,
+      "end_seconds": 1465,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ありがとう",
+      "title_canonical": "ありがとう",
+      "original_artist": "SMAP",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_702100aa02",
+      "start_seconds": 1626,
+      "end_seconds": 1862,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ココロオドル",
+      "title_canonical": "ココロオドル",
+      "original_artist": "nobodyknows+",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_35e5736f31",
+      "start_seconds": 2022,
+      "end_seconds": 2245,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "五等分の気持ち",
+      "title_canonical": "五等分の気持ち",
+      "original_artist": "中野家の五つ子",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_ee755f9da2",
+      "start_seconds": 2361,
+      "end_seconds": 2560,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Get Wild",
+      "title_canonical": "Get Wild",
+      "original_artist": "TM NETWORK",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_779bc037da",
+      "start_seconds": 2710,
+      "end_seconds": 2935,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "For フルーツバスケット",
+      "title_canonical": "For フルーツバスケット",
+      "original_artist": "岡崎律子",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_4da01ec27c",
+      "start_seconds": 3099,
+      "end_seconds": 3290,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ほめのび",
+      "title_canonical": "ほめのび",
+      "original_artist": "白銀ノエル",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_3f98dcbe60",
+      "start_seconds": 3473,
+      "end_seconds": 3680,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ソワレ",
+      "title_canonical": "ソワレ",
+      "original_artist": "星街すいせい",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_3f3e57eddb",
+      "start_seconds": 3873,
+      "end_seconds": 3990,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "寝起きヤシの木",
+      "title_canonical": "寝起きヤシの木",
+      "original_artist": "ゆこぴ",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_089d3ca32b",
+      "start_seconds": 4211,
+      "end_seconds": 4381,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "はっぴー",
+      "title_canonical": "はっぴー",
+      "original_artist": "白銀ノエル",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_92c726e285",
+      "start_seconds": 4534,
+      "end_seconds": 4805,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ours",
+      "title_canonical": "ours",
+      "original_artist": "白銀ノエル",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 181,
+      "end_seconds": 730,
+      "title_zh_tw": "開場問候與品嚐白上フブキ金木犀利口酒",
+      "summary_zh_tw": "介紹自己與白上フブキ的聯名酒款，比較兩款酒的口感與酒精濃度並開始晚酌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 4820,
+      "end_seconds": 8540,
+      "title_zh_tw": "結束唱歌進入超級留言雜談時間",
+      "summary_zh_tw": "結束歌唱段落後轉為念讀超級留言，聊到學生時期音樂比賽回憶、犬貓寵物、對〈ours〉的情感與近況。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "DFIyZFEPWnU",
+      "title": "【ホロライブ/白銀ノエル】お酒が入ることで、さらにかわいくなる団長 #shorts",
+      "channel_name": "ホロライブ Museum of art【切り抜きch】",
+      "published_at": null,
+      "duration_seconds": 31,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Pj5KSDP8ZK8",
+      "title": "白銀ノエルが歌う『ソワレ』",
+      "channel_name": "きりぬきまる",
+      "published_at": null,
+      "duration_seconds": 54,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "jwGasBC8LLE",
+      "title": "後悔したことがあるか聞かれ100点越えの回答をするノエル【白銀ノエル/ホロライブ/切り抜き】",
+      "channel_name": "ぶいつゅーばーきりぬい",
+      "published_at": null,
+      "duration_seconds": 51,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b012",
+  "source_generated_at": "2026-12-14T08:00:00Z"
+}

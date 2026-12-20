@@ -1,0 +1,233 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "ff-wBqeRj5Q",
+  "channel_id": "UCqm3BQLlJfvkTsX_hvm0UmA",
+  "channel_name": "Tsunomaki Watame",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】特大告知をして、みんなと乾杯する配信！！！ Singing Stream🎤🎶【角巻わため/ホロライブ４期生】",
+  "published_at": "2026-08-12T12:15:01Z",
+  "duration_seconds": 7588,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Tsunomaki Watame"
+  ],
+  "stream_summary_zh_tw": "角巻わため的早朝歌回兼特大告知直播，前半以動畫歌曲組成縱向藏頭歌單，8 點整正式宣布首度獨唱電視動畫《凶乱令嬢ニア・リストン》片頭曲〈リスポーン!!〉並與觀眾乾杯慶祝，最後以〈My song〉作為安可曲。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 2,
+  "clip_count": 2,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_d9aad32045",
+      "start_seconds": 468,
+      "end_seconds": 626,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ワイワイワールド [Waiwai World] / 水森亜土, こおろぎ'73",
+      "title_canonical": "ワイワイワールド",
+      "original_artist": "水森亜土, こおろぎ'73",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_dd99a1863e",
+      "start_seconds": 768,
+      "end_seconds": 959,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "タッチ [Touch] / 岩崎良美",
+      "title_canonical": "タッチ",
+      "original_artist": "岩崎良美",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_d1886bcc4c",
+      "start_seconds": 1081,
+      "end_seconds": 1349,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "メリッサ [Melissa] / ポルノグラフィティ",
+      "title_canonical": "メリッサ",
+      "original_artist": "ポルノグラフィティ",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_61943005f8",
+      "start_seconds": 1471,
+      "end_seconds": 1767,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "secret base ～君がくれたもの～ [secret base ~Kimi ga kureta mono~] / ZONE",
+      "title_canonical": "secret base ～君がくれたもの～",
+      "original_artist": "ZONE",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_be2691cfb3",
+      "start_seconds": 1953,
+      "end_seconds": 2215,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ジョジョ～その血の運命(さだめ)～ [Jojo ~Sono Chi no Sadame~] / 富永TOMMY弘明",
+      "title_canonical": "ジョジョ～その血の運命～",
+      "original_artist": "富永TOMMY弘明",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_4c26e70b5a",
+      "start_seconds": 2391,
+      "end_seconds": 2641,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ウィーゴー! [We Go!] / きただにひろし",
+      "title_canonical": "ウィーゴー!",
+      "original_artist": "きただにひろし",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_122a0dc0be",
+      "start_seconds": 2886,
+      "end_seconds": 3088,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "花になって [Be a flower] / 緑黄色社会",
+      "title_canonical": "花になって",
+      "original_artist": "緑黄色社会",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_1de585c673",
+      "start_seconds": 3221,
+      "end_seconds": 3362,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ツッパリHigh School Rock'n Roll (登校編) / T.C.R.横浜銀蝿",
+      "title_canonical": "ツッパリHigh School Rock'n Roll (登校編)",
+      "original_artist": "T.C.R.横浜銀蝿R.S.",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_03b7958d62",
+      "start_seconds": 3461,
+      "end_seconds": 3743,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "第ゼロ感 [Dai Zero Kan] / 10-FEET",
+      "title_canonical": "第ゼロ感",
+      "original_artist": "10-FEET",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_a58bd48bc5",
+      "start_seconds": 7078,
+      "end_seconds": 7282,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "My song / 角巻わため",
+      "title_canonical": "My song",
+      "original_artist": "角巻わため",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "Encore",
+      "clips": [
+        {
+          "clip_video_id": "hI28Ninr9g0",
+          "title": "特大告知! 綿芽演唱動畫主題曲確定!【角巻わため】【角卷綿芽】【hololive中文】【Vtuber精華】",
+          "channel_name": "角卷Hippo",
+          "published_at": null,
+          "duration_seconds": 151,
+          "source_start_seconds": 7078,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "yHeVJESOfZM",
+          "title": "【特大告知】わため史上初のシリーズアニメのOPを担当!!今の心境を語るわため【ホロライブ切り抜き/角巻わため】",
+          "channel_name": "【めろん】🍈わためにちょっとお時間下さい🐏【ホロライブ切り抜き】",
+          "published_at": null,
+          "duration_seconds": 828,
+          "source_start_seconds": 7078,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 159,
+      "end_seconds": 467,
+      "title_zh_tw": "開場問候與縱向藏頭歌單預告",
+      "summary_zh_tw": "向早起收看的觀眾打招呼，預告將於 8 點整發表特大告知，並透露本場採用動畫歌曲縱向藏頭編排。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3799,
+      "end_seconds": 7077,
+      "title_zh_tw": "動畫主題曲特大告知與乾杯慶祝",
+      "summary_zh_tw": "正式宣布擔綱 10 月新番《凶乱令嬢ニア・リストン》片頭曲〈リスポーン!!〉演唱，與觀眾舉杯乾杯並解說歌單縱向藏頭巧思。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w1-b007",
+  "source_generated_at": "2026-12-13T17:20:00Z"
+}

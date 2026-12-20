@@ -1,0 +1,634 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "2Qq_OzmY_X0",
+  "channel_id": "UC1opHUrw8rvnsadT-iGp7Cg",
+  "channel_name": "Minato Aqua",
+  "group": "JP",
+  "member_status": "graduated",
+  "title": "【歌枠】さいきんのはやりってなんだろうからおけ【湊あくあ/ホロライブ】",
+  "published_at": "2023-07-04T16:01:05Z",
+  "duration_seconds": 10163,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Minato Aqua"
+  ],
+  "stream_summary_zh_tw": "本場為湊あくあ（Minato Aqua）挑戰近年流行歌曲的歌回，演唱十五首涵蓋《我推的孩子》、《鬼滅之刃》、《孤獨搖滾！》、《鏈鋸人》等熱門動畫與流行金曲及個人原創曲，後半段與觀眾一起核對 hololive Summer 賓果卡並讀念超級留言。",
+  "track_count": 15,
+  "playable_track_count": 15,
+  "talk_chapter_count": 3,
+  "clip_count": 26,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_516da7f90d",
+      "start_seconds": 434,
+      "end_seconds": 640,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "可愛くてごめん",
+      "title_canonical": "可愛くてごめん",
+      "original_artist": "HoneyWorks feat. かぴ",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_561cfeab3f",
+      "start_seconds": 735,
+      "end_seconds": 961,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "アイドル",
+      "title_canonical": "アイドル",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_b42b5cd9de",
+      "start_seconds": 1075,
+      "end_seconds": 1334,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "群青",
+      "title_canonical": "群青",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_41e150d0d7",
+      "start_seconds": 1450,
+      "end_seconds": 1640,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "強風オールバック",
+      "title_canonical": "強風オールバック",
+      "original_artist": "ゆこぴ",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": "附直笛伴奏",
+      "clips": [
+        {
+          "clip_video_id": "X2r9XHiE6-0",
+          "title": "Aqua starts playing Recorder while singing \"Kyoufuu All Back\" looking so cute [Hololive/Eng sub]",
+          "channel_name": "Sushi Clips",
+          "published_at": null,
+          "duration_seconds": 57,
+          "source_start_seconds": 1450,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_a027cb9414",
+      "start_seconds": 1750,
+      "end_seconds": 2050,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "あくたんのこと好きすぎ☆ソング",
+      "title_canonical": "あくたんのこと好きすぎ☆ソング",
+      "original_artist": "湊あくあ",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_dd16b2fbf8",
+      "start_seconds": 2305,
+      "end_seconds": 2475,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "残響散歌",
+      "title_canonical": "残響散歌",
+      "original_artist": "Aimer",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": "開頭曾短暫重來",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_4dc526b546",
+      "start_seconds": 2530,
+      "end_seconds": 2770,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "紅蓮華",
+      "title_canonical": "紅蓮華",
+      "original_artist": "LiSA",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_bac5100873",
+      "start_seconds": 2850,
+      "end_seconds": 3055,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ミックスナッツ",
+      "title_canonical": "ミックスナッツ",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_0029f1c9e8",
+      "start_seconds": 3158,
+      "end_seconds": 3340,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "KICK BACK",
+      "title_canonical": "KICK BACK",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": "女性 key",
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_04df1c3141",
+      "start_seconds": 3413,
+      "end_seconds": 3632,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ちゅ、多様性。",
+      "title_canonical": "ちゅ、多様性。",
+      "original_artist": "ano",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_a3d8b7f267",
+      "start_seconds": 3690,
+      "end_seconds": 3910,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "青春コンプレックス",
+      "title_canonical": "青春コンプレックス",
+      "original_artist": "結束バンド",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_a2370fa298",
+      "start_seconds": 4005,
+      "end_seconds": 4252,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "星座になれたら",
+      "title_canonical": "星座になれたら",
+      "original_artist": "結束バンド",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_bcd481d6c0",
+      "start_seconds": 4324,
+      "end_seconds": 4650,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Stellar Stellar",
+      "title_canonical": "Stellar Stellar",
+      "original_artist": "星街すいせい",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_057e1ceacd",
+      "start_seconds": 4844,
+      "end_seconds": 4911,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ライメイ",
+      "title_canonical": "ライメイ",
+      "original_artist": "常闇トワ",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": "第一段主副歌挑戰（短版）",
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_d8fb4b10fe",
+      "start_seconds": 5085,
+      "end_seconds": 5355,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "君の最推しにしてよ！",
+      "title_canonical": "君の最推しにしてよ！",
+      "original_artist": "湊あくあ",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 433,
+      "title_zh_tw": "開場問候與喉嚨狀態閒聊",
+      "summary_zh_tw": "與觀眾打招呼，聊到開播前喉嚨的異物感與喝味噌湯潤喉，預告今天將挑戰近年流行歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 5356,
+      "end_seconds": 7920,
+      "title_zh_tw": "hololive Summer 賓果卡攻略",
+      "summary_zh_tw": "現場檢視並確認夏活賓果卡各項條件，即興撰寫《Only Up!》自由研究報告與繪圖日記以達成賓果格。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 7921,
+      "end_seconds": 10162,
+      "title_zh_tw": "超級留言讀念與結尾道別",
+      "summary_zh_tw": "逐一讀念觀眾的超級留言，回覆歌曲感想與夏活相關話題後道別。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "6Bi6DXj2TWw",
+      "title": "Aqua is concerned about being caught and scolded by Towa 【Hololive/ENG Sub】",
+      "channel_name": "Onion Dealer [TL]",
+      "published_at": null,
+      "duration_seconds": 207,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "6w46e1bxT0Q",
+      "title": "【マイクラ】あくあとホロサマビンゴ用の花火を見る鷹嶺ルイ【2023.07.05/ホロライブ切り抜き】",
+      "channel_name": "ホロライブ切り抜き/なめたけ",
+      "published_at": null,
+      "duration_seconds": 387,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "AzLS6LguhEE",
+      "title": "Aqua's theory that Towa pretends to be one of her fans 【Hololive/ENG Sub】",
+      "channel_name": "Onion Dealer [TL]",
+      "published_at": null,
+      "duration_seconds": 88,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "EgdQ4MYpli4",
+      "title": "強風オールバック - Yukopi【湊阿庫婭/湊あくあ/Minato Aqua】【歌回中文翻譯】",
+      "channel_name": "Fir3k0",
+      "published_at": null,
+      "duration_seconds": 139,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "FBuqCZ7uh0E",
+      "title": "視聴者になりすましてトワ様がスパチャを投げたと疑い爆笑する湊あくあw【ホロライブ/切り抜き/常闇トワ/星街すいせい】",
+      "channel_name": "VTuber速報",
+      "published_at": null,
+      "duration_seconds": 71,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "JqdltBz-gRk",
+      "title": "ちゅ、多様性。 - ano【湊阿庫婭/湊あくあ/Minato Aqua】【歌回中文翻譯】",
+      "channel_name": "Fir3k0",
+      "published_at": null,
+      "duration_seconds": 186,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "LMec3qsNwGI",
+      "title": "Aqua Is Even Doing RTA on Her Swimsuit Reveal Now...【Hololive】",
+      "channel_name": "Vtuber Addict",
+      "published_at": null,
+      "duration_seconds": 90,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "NUseidSnWlo",
+      "title": "하찮은 귀여움을 뽐내는 미나토 아쿠아의 리코더 연주. 인트로 음악보다 더 귀여움.",
+      "channel_name": "뭄메이 물적분할",
+      "published_at": null,
+      "duration_seconds": 99,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "OHkLTFArnLU",
+      "title": "ホロサマビンゴを最速RTAで、もう既にクリアしようとする湊あくあ【ホロライブ切り抜き】",
+      "channel_name": "ホロライブ切り抜き速報",
+      "published_at": null,
+      "duration_seconds": 316,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "SGzzLoLt_Zg",
+      "title": "阿夸收到夸彗黑粉的紅SC..該不會是黑粉大將軍Towa寫的!? ww【hololive中文】 【Vtuber精華】 【湊阿夸】",
+      "channel_name": "角卷綿羊x赤井心豚牧場",
+      "published_at": null,
+      "duration_seconds": 75,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "USyku-GS-y8",
+      "title": "一般視聴者をあくすいアンチ筆頭のトワ様だと思い込むあくあちゃん【湊あくあ/星街すいせい/常闇トワ/ホロライブ/切り抜き】",
+      "channel_name": "あてぃしの!【切り抜きちゃんねる】",
+      "published_at": null,
+      "duration_seconds": 77,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ax27Y5LNArw",
+      "title": "水着浴衣を一瞬見せてくれる湊あくあ【ホロライブ】#shorts",
+      "channel_name": "ホロライブンブンブン",
+      "published_at": null,
+      "duration_seconds": 22,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "eVBCt5TyQFI",
+      "title": "ホロサマ満喫ビンゴのルールがガバガバ過ぎるせいで判定に困り迷惑クレーマーになるあくたんw【ホロライブ/湊あくあ/切り抜き】",
+      "channel_name": "ば一ちゃるこれくしょん",
+      "published_at": null,
+      "duration_seconds": 482,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "hwHQHJZD3sc",
+      "title": "시청자인 척 아쿠스이 안티 공작하는 토와사마(아님) [ 홀로라이브 / 미나토 아쿠아 ]",
+      "channel_name": "라플라스最強伝説🛸💜",
+      "published_at": null,
+      "duration_seconds": 78,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ixwG-OEbV6A",
+      "title": "【7/4】ホロライブの昨日の見所まとめてみました【ロボ子・姫森ルーナ・夏色まつり・大空スバル・宝鐘マリン・さくらみこ・兎田ぺこら・紫咲シオン・湊あくあ/ホロライブ切り抜き】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 1450,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "k1GpiqQSqg0",
+      "title": "全Holo最快的女人連賓果都要追求最快ww想了一個作弊招結果卻被營運反將了一軍ww【湊あくあ/minatoakua】【ホロライブ切り抜き】【HOLOLIVE中文】",
+      "channel_name": "Teru ch. 大島輝【翻訳切り抜き】",
+      "published_at": null,
+      "duration_seconds": 489,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "lRS3OdqfvNc",
+      "title": "ミックスナッツ (Mixed Nuts) - Official髭男dism【湊阿庫婭/湊あくあ/Minato Aqua】【歌回中文翻譯】",
+      "channel_name": "Fir3k0",
+      "published_at": null,
+      "duration_seconds": 214,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "m2sSJeaowjk",
+      "title": "在唱\"強風大背頭\"時的阿庫婭竟然真的把笛拿出來開始吹?!雖然還原度是-100%就是了www【Hololive中文】【湊阿庫婭】",
+      "channel_name": "山寨猫 Copy Cat",
+      "published_at": null,
+      "duration_seconds": 105,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "mLPhFnWSEdA",
+      "title": "為了唱強風大背頭而拿出木笛來演奏的阿夸【湊あくあ】【湊阿庫婭】【ホロライブ】【Hololive中文精華】",
+      "channel_name": "銀河翻譯Man[三個単推し]",
+      "published_at": null,
+      "duration_seconds": 80,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "myXi9M5IyR4",
+      "title": "阿夸為了達成任務而不擇手段! 挑戰不曾吃過的東西? 她沒吃過防曬乳! 所以直接拿起來咬!?ww【hololive中文】 【Vtuber精華】 【湊阿夸】",
+      "channel_name": "角卷綿羊x赤井心豚牧場",
+      "published_at": null,
+      "duration_seconds": 153,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "nfIMKmd2xfw",
+      "title": "Aqua plays recorder on her stream【Animated Hololive】",
+      "channel_name": "りんぷる",
+      "published_at": null,
+      "duration_seconds": 43,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "oOVZIUOq66g",
+      "title": "すいちゃんのオリ曲は歌えるのにトワ様のオリ曲はあやふやになってしまい本人にバレて怒られるのを心配する湊あくあw【切り抜き/ホロライブ】",
+      "channel_name": "ホロライブこれくしょん",
+      "published_at": null,
+      "duration_seconds": 289,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "pYT9R1yTPRI",
+      "title": "リコーダーを実際に演奏しながら\"強風オールバック\"を歌ってみせる湊あくあw【ホロライブ切り抜き】",
+      "channel_name": "ホロライブ切り抜きSAI【Vtuber切り抜き】",
+      "published_at": null,
+      "duration_seconds": 179,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "qOctYggNLdY",
+      "title": "Aqua unwillingly gives us a glimpse of her swimsuit for Bingo!【hololive】",
+      "channel_name": "ホノキノ",
+      "published_at": null,
+      "duration_seconds": 62,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "qZ-Kt_23xNE",
+      "title": "【湊阿庫婭】小孤獨洋蔥演唱-\"青春コンプレックス/團結樂團\"孤獨搖滾!主題曲(雙字幕)【Hololive/ホロライブ】 | 歌曲翻譯剪輯",
+      "channel_name": "R.P.S. Channel",
+      "published_at": null,
+      "duration_seconds": 210,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b018",
+  "source_generated_at": "2026-12-14T09:30:00Z"
+}

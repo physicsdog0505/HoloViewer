@@ -1,0 +1,246 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "hlZi0IJnreg",
+  "channel_id": "UC0TXe_LYZ4scaW2XMyi5_kw",
+  "channel_name": "AZKi",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【活動2周年記念ライブ】TO THE NEXT WORLD #AZNEXT",
+  "published_at": "2020-11-15T11:25:24Z",
+  "duration_seconds": 4921,
+  "category": "music_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "AZKi"
+  ],
+  "stream_summary_zh_tw": "本場為 AZKi 活動 2 週年紀念個人演唱會「TO THE NEXT WORLD」，共演唱 11 首代表性原創曲，涵蓋初代造型登場、AZKi BLaCK 搖滾三連發以及《in this world》《発光体ソーダサイクル》的首次現場演唱。",
+  "track_count": 11,
+  "playable_track_count": 11,
+  "talk_chapter_count": 5,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_66697064d3",
+      "start_seconds": 484,
+      "end_seconds": 740,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Creating world",
+      "title_canonical": "Creating world",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_11f2b46e86",
+      "start_seconds": 858,
+      "end_seconds": 1064,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "I can't control myself",
+      "title_canonical": "I can't control myself",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_80ab703230",
+      "start_seconds": 1075,
+      "end_seconds": 1295,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シットデイズ",
+      "title_canonical": "シットデイズ",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_10e264e854",
+      "start_seconds": 1334,
+      "end_seconds": 1546,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Fake.Fake.Fake",
+      "title_canonical": "Fake.Fake.Fake",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_cdb5f4d582",
+      "start_seconds": 1624,
+      "end_seconds": 1920,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Starry Regrets",
+      "title_canonical": "Starry Regrets",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_0bcca684ac",
+      "start_seconds": 1946,
+      "end_seconds": 2190,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "いのち",
+      "title_canonical": "いのち",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_c0b5d259d1",
+      "start_seconds": 2241,
+      "end_seconds": 2514,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "from A to Z",
+      "title_canonical": "from A to Z",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_db0421fb96",
+      "start_seconds": 2530,
+      "end_seconds": 2782,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "without U",
+      "title_canonical": "without U",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_fdf8a283b0",
+      "start_seconds": 2782,
+      "end_seconds": 3074,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "in this world",
+      "title_canonical": "in this world",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": "首次現場演唱",
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_ad794199b1",
+      "start_seconds": 3512,
+      "end_seconds": 3825,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "発光体ソーダサイクル",
+      "title_canonical": "発光体ソーダサイクル",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": "首次現場演唱",
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_b07c9c74ce",
+      "start_seconds": 4077,
+      "end_seconds": 4366,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "フロンティアローカス",
+      "title_canonical": "フロンティアローカス",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 484,
+      "title_zh_tw": "開場倒數與開演暖場",
+      "summary_zh_tw": "二週年紀念演唱會開演前的倒數待機時間。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 740,
+      "end_seconds": 858,
+      "title_zh_tw": "兩週年致詞與初代服裝介紹",
+      "summary_zh_tw": "感謝開拓者兩年來的支持，並介紹本場使用的初代服裝。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1546,
+      "end_seconds": 1624,
+      "title_zh_tw": "AZKi BLaCK 三連發後 MC",
+      "summary_zh_tw": "回顧黑暗搖滾曲風段落並切換至後續曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 3074,
+      "end_seconds": 3512,
+      "title_zh_tw": "中場 MC 與新曲介紹",
+      "summary_zh_tw": "分享首次現場演唱的感想並預告接下來的舞台。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 4366,
+      "end_seconds": 4920,
+      "title_zh_tw": "謝幕感言與二週年紀念結語",
+      "summary_zh_tw": "向所有觀眾表達感謝並為兩週年演唱會畫下句點。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b099",
+  "source_generated_at": "2026-12-14T11:15:00Z"
+}

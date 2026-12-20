@@ -1,0 +1,222 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "qb_fih6glZk",
+  "channel_id": "UC0TXe_LYZ4scaW2XMyi5_kw",
+  "channel_name": "AZKi",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【3D LIVE】AZKiのオリジナル曲サブスク再生数ランキングTOP10ライブ！！【 #AZKi生放送 】",
+  "published_at": "2021-05-16T11:21:23Z",
+  "duration_seconds": 4655,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "AZKi"
+  ],
+  "stream_summary_zh_tw": "AZKi 的 3D 演唱會直播，以倒數形式揭曉並現場演唱 2020 年 10 月至 2021 年 3 月串流平台播放數排名前 10 名的原創歌曲，尾聲也帶來多項演唱會與新作情報公告。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 4,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_c0b5d259d1",
+      "start_seconds": 729,
+      "end_seconds": 975,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "AZKi - from A to Z",
+      "title_canonical": "from A to Z",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": "第10名",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_9dd68de6f4",
+      "start_seconds": 987,
+      "end_seconds": 1260,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "AZKi - Eternity Bright",
+      "title_canonical": "Eternity Bright",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": "第9名",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_9e1f4ea5bc",
+      "start_seconds": 1293,
+      "end_seconds": 1538,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "AZKi - 猫ならばいける",
+      "title_canonical": "猫ならばいける",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": "第8名",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_b6111fe4d5",
+      "start_seconds": 1631,
+      "end_seconds": 1870,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "AZKi - Reflection",
+      "title_canonical": "Reflection",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": "第7名",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_040596d5da",
+      "start_seconds": 1879,
+      "end_seconds": 2156,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "AZKi - Take me to Heaven",
+      "title_canonical": "Take me to Heaven",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": "第6名",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_11f2b46e86",
+      "start_seconds": 2170,
+      "end_seconds": 2385,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "AZKi - I can't control myself",
+      "title_canonical": "I can't control myself",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": "第5名",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_0f05557b84",
+      "start_seconds": 2481,
+      "end_seconds": 2716,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "AZKi - 青い夢",
+      "title_canonical": "青い夢",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": "第4名",
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_ad967fccad",
+      "start_seconds": 2771,
+      "end_seconds": 2975,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "AZKi - Intersection",
+      "title_canonical": "Intersection",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": "第3名",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_10e264e854",
+      "start_seconds": 3044,
+      "end_seconds": 3258,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "AZKi - Fake.Fake.Fake",
+      "title_canonical": "Fake.Fake.Fake",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": "第2名",
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_0bcca684ac",
+      "start_seconds": 3317,
+      "end_seconds": 3594,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "AZKi - いのち",
+      "title_canonical": "いのち",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": "第1名",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 725,
+      "title_zh_tw": "開場說明與排行榜規則介紹",
+      "summary_zh_tw": "介紹 2020 年 10 月至 2021 年 3 月串流播放數 TOP 10 直播企劃。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1539,
+      "end_seconds": 1609,
+      "title_zh_tw": "中場 MC",
+      "summary_zh_tw": "回顧第 10 名至第 8 名曲目並與觀眾互動。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 2385,
+      "end_seconds": 2476,
+      "title_zh_tw": "中場 MC 與前四名預告",
+      "summary_zh_tw": "談論第 5 名曲目感想並準備揭曉前 4 名。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 3600,
+      "end_seconds": 4320,
+      "title_zh_tw": "重大發表與活動情報公告",
+      "summary_zh_tw": "宣布 8th Live 延期消息、Last V Standing vol.3 對決活動、《リアルメランコリー》MV 與花譜公演嘉賓參戰等情報。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b081",
+  "source_generated_at": "2026-12-14T10:15:00Z"
+}

@@ -1,0 +1,449 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "-EExvIYzrjo",
+  "channel_id": "UCdyqAaZDKHXg4Ahi7VENThQ",
+  "channel_name": "Shirogane Noel",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】普段よりも地獄🔥初めて歌う曲多めの配信！【白銀ノエル/ホロライブ】",
+  "published_at": "2020-07-15T11:14:07Z",
+  "duration_seconds": 3780,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Shirogane Noel"
+  ],
+  "stream_summary_zh_tw": "白銀諾艾爾以「比平常更地獄、初次嘗試的曲目居多」為主題舉辦的夏日歌回直播。全場選曲以盛夏與海灘氛圍為主軸，勇敢挑戰了〈シャカビーチ〜Laka Laka La〜〉、〈夏色〉、〈睡蓮花〉、〈HOT LIMIT〉、〈上海ハニー〉、〈楽園ベイベー〉、〈天体観測〉與〈打上花火〉共 8 首節奏輕快且難度頗高的歌曲。",
+  "track_count": 8,
+  "playable_track_count": 8,
+  "talk_chapter_count": 2,
+  "clip_count": 21,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_d541b66577",
+      "start_seconds": 517,
+      "end_seconds": 747,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シャカビーチ〜Laka Laka La〜",
+      "title_canonical": "シャカビーチ〜Laka Laka La〜",
+      "original_artist": "UVERworld",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "-faGdm-l3kM",
+          "title": "ノエルの才能が世に知れ渡った伝説の「朗読シャカビーチ」が面白すぎるw【白銀ノエル/ホロライブ/切り抜き】",
+          "channel_name": "あいらV【Vtuber切り抜き】",
+          "published_at": null,
+          "duration_seconds": 25,
+          "source_start_seconds": 517,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "3UAJWLXe3Uo",
+          "title": "【ちょこ先生/白銀ノエル】シャカビーチで滅びのバーストストリームと朗読会が出会った結果【癒月ちょこ/ホロライブ切り抜き】",
+          "channel_name": "ホロぽい動画",
+          "published_at": null,
+          "duration_seconds": 207,
+          "source_start_seconds": 517,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "3cWiuFPaK7k",
+          "title": "ノエルの才能が世に知れ渡った伝説の歌枠「朗読シャカビーチ」が面白すぎるw【白銀ノエル/ホロライブ/切り抜き】",
+          "channel_name": "あいらV【Vtuber切り抜き】",
+          "published_at": null,
+          "duration_seconds": 249,
+          "source_start_seconds": 517,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "8LpIOwZo7O0",
+          "title": "徐々に上手くなるノエル団長が歌うシャカビーチを昔と比較！【白銀ノエル/切り抜き】",
+          "channel_name": "ホロライブ日記",
+          "published_at": null,
+          "duration_seconds": 314,
+          "source_start_seconds": 517,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "EMb8TVyk97o",
+          "title": "Shirogane Noel - SHAKA BEACH",
+          "channel_name": "TOKI Vtuber Clips",
+          "published_at": null,
+          "duration_seconds": 213,
+          "source_start_seconds": 517,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "FXn_G5wYX6s",
+          "title": "この曲で“朗読のノエル\"と世界中に名を知らしめたキセキの歌姫が18番であるシャカビーチを2年前と歌い比べたらまさかの結果にw【ホロライブ 切り抜き 白銀ノエル】",
+          "channel_name": "毎日ホロライブ",
+          "published_at": null,
+          "duration_seconds": 312,
+          "source_start_seconds": 517,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "Iq6t5YaAay8",
+          "title": "[白銀諾艾爾]朗讀傳說的起點!!團員絕對不能沒聽過!!!シャカビーチ~Laka Laka La~",
+          "channel_name": "KE Ch.",
+          "published_at": null,
+          "duration_seconds": 241,
+          "source_start_seconds": 517,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "Yw8tQXNmgxw",
+          "title": "【白銀ノエル】シャカビーチを歌ってるつもりがどうしても朗読にしか聞こえないノエル団長かわいい【ホロライブ切り抜き】",
+          "channel_name": "ホロライブ切り抜き_VtuberVideos",
+          "published_at": null,
+          "duration_seconds": 258,
+          "source_start_seconds": 517,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "ywKaZ9KjrTc",
+          "title": "白銀ノエルの9シャカビーチを重ねてみたら朗読会じゃなくなった?【白銀ノエル/ホロライブ切り抜き】",
+          "channel_name": "うさぎの切り抜き",
+          "published_at": null,
+          "duration_seconds": 240,
+          "source_start_seconds": 517,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_620bb8dc83",
+      "start_seconds": 838,
+      "end_seconds": 1023,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夏色",
+      "title_canonical": "夏色",
+      "original_artist": "ゆず",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_19e017c076",
+      "start_seconds": 1183,
+      "end_seconds": 1550,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "睡蓮花",
+      "title_canonical": "睡蓮花",
+      "original_artist": "湘南乃風",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_f3b781ecda",
+      "start_seconds": 1785,
+      "end_seconds": 1992,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "HOT LIMIT",
+      "title_canonical": "HOT LIMIT",
+      "original_artist": "T.M.Revolution",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_5282b40b20",
+      "start_seconds": 2287,
+      "end_seconds": 2432,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "上海ハニー",
+      "title_canonical": "上海ハニー",
+      "original_artist": "ORANGE RANGE",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_566fa35376",
+      "start_seconds": 2579,
+      "end_seconds": 2805,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "楽園ベイベー",
+      "title_canonical": "楽園ベイベー",
+      "original_artist": "RIP SLYME",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_bf8a36a912",
+      "start_seconds": 2971,
+      "end_seconds": 3180,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "天体観測",
+      "title_canonical": "天体観測",
+      "original_artist": "BUMP OF CHICKEN",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_4f577b5395",
+      "start_seconds": 3364,
+      "end_seconds": 3572,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "打上花火",
+      "title_canonical": "打上花火",
+      "original_artist": "DAOKO × 米津玄師",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 516,
+      "title_zh_tw": "開場問候與曲目主題說明",
+      "summary_zh_tw": "預告本次歌回將挑戰多首初次演唱的夏日歌曲並與觀眾閒聊。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3573,
+      "end_seconds": 3780,
+      "title_zh_tw": "結尾感想與道別",
+      "summary_zh_tw": "回顧整場挑戰多首新曲的心得，感謝觀眾陪伴後結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "6q4nVmEozjk",
+      "title": "聽說歐派越小唱歌力越好❓對絕壁的迫害永不停歇【Hololive/ホロライブ】【vtuber中文字幕】【桐生可可 x 獅白牡丹】",
+      "channel_name": "Hololive大好き台湾勢",
+      "published_at": null,
+      "duration_seconds": 119,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "G8zEnn7AQXA",
+      "title": "ホロライブの良い所や可愛いorヤバい人、にじさんじとの違いについて話すにじさんじライバーまとめ【にじホロ 切り抜き】",
+      "channel_name": "Vつべの助かる切り抜き",
+      "published_at": null,
+      "duration_seconds": 1231,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "GWRewqGZxd8",
+      "title": "【Hololive】35P點歌 但MIKO只會唱團長版本【櫻巫女/さくらみこ】【白銀諾艾爾/白銀ノエル】",
+      "channel_name": "米凱胡烤起來【ミケフ切り抜きch】",
+      "published_at": null,
+      "duration_seconds": 146,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "JXoYaspHQKw",
+      "title": "【ホロライブ切り抜き/博衣こより】こよりがみんなのトラウマのあの敵に追われ、ホラゲー並みの絶叫であえんびえんw爆笑捨て身プレイにノエル団長乱入?屈辱の罰ゲーム【ピクミン/ホロライブ/hololive】",
+      "channel_name": "見たことないホロライブ切り抜き【あすまる】",
+      "published_at": null,
+      "duration_seconds": 823,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Nn4palzSHTQ",
+      "title": "【35萬歌回/熟肉】對幼稚園園長歌聲著迷的小惡魔【常闇トワ/白銀ノエル/Hololive】",
+      "channel_name": "活著就是為了常闇永遠",
+      "published_at": null,
+      "duration_seconds": 177,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "XRC8hwbvhgc",
+      "title": "脳が破壊されがちな“ノエ虐\"まとめ【白銀ノエル/ホロライブ切り抜き】",
+      "channel_name": "Vつべの助かる切り抜き",
+      "published_at": null,
+      "duration_seconds": 645,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "hRhz0QxvG3I",
+      "title": "【5日分】ホロライブのグッズ・素材・切り抜きが集まりすぎて、もうプロ格ゲーマーの配信に見えなくなってくる小路KOG【ホロライブ切り抜き】",
+      "channel_name": "ホロライブ速報【切り抜きch】",
+      "published_at": null,
+      "duration_seconds": 2070,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ryPTetNeIQQ",
+      "title": "【白銀ノエル】白銀団長の緊急集会!【切り抜き】",
+      "channel_name": "Shinon切り抜き",
+      "published_at": null,
+      "duration_seconds": 569,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "t1vq2kEaTHk",
+      "title": "【伝説】白銀ノエルの唯一無二すぎる爆笑朗読会まとめpart1【作業用BGM/ホロライブ/切り抜き】",
+      "channel_name": "あいらV【Vtuber切り抜き】",
+      "published_at": null,
+      "duration_seconds": 2827,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "tamU2GKgYqg",
+      "title": "【Hololive】Noel Apologizes To Disappointed Fan For Being Too Good At Singing【Eng Sub】",
+      "channel_name": "OtakMori Clips",
+      "published_at": null,
+      "duration_seconds": 133,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "wUgX4cBlHBU",
+      "title": "諾艾爾虐-團長被虐與尖叫與黑歷史 (合集系列-Noel篇) EP.5【白銀ノエル/白銀諾艾爾】",
+      "channel_name": "KenSanけんさん",
+      "published_at": null,
+      "duration_seconds": 899,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "zE1_T-ZjzK8",
+      "title": "団長の歌で笑わなかった奴優勝【白銀ノエル】【メドレー】",
+      "channel_name": "ビーバー【Vtuber切り抜き】",
+      "published_at": null,
+      "duration_seconds": 1519,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b108",
+  "source_generated_at": "2026-12-14T11:10:00Z"
+}

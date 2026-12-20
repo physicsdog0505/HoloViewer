@@ -1,0 +1,134 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "GSyDNQ89-pQ",
+  "channel_id": "UCHsx4Hqa-1ORjQTh9TYDhww",
+  "channel_name": "Takanashi Kiara",
+  "group": "EN",
+  "member_status": "active",
+  "title": "【#ホロナツ歌枠リレー | Summer Relay Karaoke】every minute counts!!!!!!! (ARCHIVED) #kfp",
+  "published_at": "2025-07-26T04:02:42Z",
+  "duration_seconds": 1229,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Takanashi Kiara"
+  ],
+  "stream_summary_zh_tw": "本場為 Takanashi Kiara 參與的夏日歌回接力直播，開播不久即發現聊天室全面異常，仍憑藉高昂能量在二十分鐘內連續演唱三首經典日本偶像夏日曲目，最後以個人新原創曲〈TASTY〉壓軸收尾，並交棒給下一位成員 Pavolia Reine。",
+  "track_count": 4,
+  "playable_track_count": 4,
+  "talk_chapter_count": 5,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_8170937857",
+      "start_seconds": 59,
+      "end_seconds": 317,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "マジで恋する5秒前",
+      "title_canonical": "MajiでKoiする5秒前",
+      "original_artist": "広末涼子",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_1919d48b7c",
+      "start_seconds": 364,
+      "end_seconds": 602,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "サマーナイトタウン",
+      "title_canonical": "サマーナイトタウン",
+      "original_artist": "モーニング娘。",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_7c4ad73f96",
+      "start_seconds": 635,
+      "end_seconds": 902,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "トロピカ〜ル恋して〜る",
+      "title_canonical": "トロピカ〜ル恋して〜る",
+      "original_artist": "松浦亜弥",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_e1323114d6",
+      "start_seconds": 964,
+      "end_seconds": 1175,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "TASTY",
+      "title_canonical": "TASTY",
+      "original_artist": "Takanashi Kiara",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 58,
+      "title_zh_tw": "無待機畫面直接開場與近況分享",
+      "summary_zh_tw": "未放待機畫面便直接開播，表示只有二十分鐘因此分秒必爭，並分享剛結束義大利與奧地利行程抵達日本的近況，預告將演唱多首偶像經典歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 318,
+      "end_seconds": 363,
+      "title_zh_tw": "聊天室當機插曲與下首偶像曲預告",
+      "summary_zh_tw": "發現螢幕與電腦、手機上的聊天室都無法顯示，笑稱要在想像中與觀眾互動，接著預告將演唱受前輩啟發想到的早安家族歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 603,
+      "end_seconds": 634,
+      "title_zh_tw": "暢談早安家族熱愛與夏日選曲方向",
+      "summary_zh_tw": "表示自己很少開留檔歌回但能唱早安家族歌曲非常開心，並說明為了把握二十分鐘盡量多唱幾首，接下來會減少聊天，持續帶來充滿夏日氣息的曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 903,
+      "end_seconds": 963,
+      "title_zh_tw": "確認聊天室異常與新曲介紹",
+      "summary_zh_tw": "得知經紀人那邊的聊天室也同樣無法運作後鬆了一口氣，感謝觀眾即使聊天室壞掉仍留下來聆聽，隨後介紹壓軸曲目為自己的新原創曲〈TASTY〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1176,
+      "end_seconds": 1228,
+      "title_zh_tw": "明日合作預告與接力交棒收尾",
+      "summary_zh_tw": "預告隔天將在ラプラス頻道公開兩人合作曲，表示接下來要休息補眠，最後熱情交棒給下一棒成員 Pavolia Reine。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w2-b014",
+  "source_generated_at": "2026-12-14T00:31:25Z"
+}

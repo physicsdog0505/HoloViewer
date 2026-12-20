@@ -1,0 +1,222 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "b7ckDReLbBA",
+  "channel_id": "UCQ0UDLQCjY0rmuxCDE38FGg",
+  "channel_name": "Natsuiro Matsuri",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】君は何の曲が好きですか？♡ / Singing KARAOKE【ホロライブ/夏色まつり】",
+  "published_at": "2023-10-23T10:16:56Z",
+  "duration_seconds": 4337,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Natsuiro Matsuri"
+  ],
+  "stream_summary_zh_tw": "夏色祭的自由點歌歌回，依觀眾留言熱烈點唱多首 Vocaloid、動畫歌曲與合唱名曲，曲風橫跨可愛、抒情失戀到病嬌黑暗系，並在結束後進行了 Super Chat 感謝雜談。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 4,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_68269379c2",
+      "start_seconds": 279,
+      "end_seconds": 575,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アイネクライネ",
+      "title_canonical": "アイネクライネ",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_5252986c24",
+      "start_seconds": 645,
+      "end_seconds": 755,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "人マニア",
+      "title_canonical": "人マニア",
+      "original_artist": "原口沙輔 feat. 重音テト",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_2f46b84ebb",
+      "start_seconds": 805,
+      "end_seconds": 1088,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "心做し",
+      "title_canonical": "心做し",
+      "original_artist": "蝶々P feat. GUMI",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_ccdaaea54b",
+      "start_seconds": 1245,
+      "end_seconds": 1446,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "お願いダーリン",
+      "title_canonical": "お願いダーリン",
+      "original_artist": "ナナホシ管弦楽団",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_df9864e2a3",
+      "start_seconds": 1640,
+      "end_seconds": 1803,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ラブカ？",
+      "title_canonical": "ラブカ？",
+      "original_artist": "柊キライ feat. flower",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_0779384ff6",
+      "start_seconds": 1920,
+      "end_seconds": 2200,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "月曜日の憂鬱",
+      "title_canonical": "月曜日の憂鬱",
+      "original_artist": "HoneyWorks feat. 鎖那",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_8a5e43cc63",
+      "start_seconds": 2290,
+      "end_seconds": 2505,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "カタオモイ",
+      "title_canonical": "カタオモイ",
+      "original_artist": "Aimer",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_10da123f2a",
+      "start_seconds": 2573,
+      "end_seconds": 2815,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "愛して愛して愛して",
+      "title_canonical": "愛して愛して愛して",
+      "original_artist": "きくお feat. 初音ミク",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_16a63bcfc1",
+      "start_seconds": 3020,
+      "end_seconds": 3235,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "COSMOS",
+      "title_canonical": "COSMOS",
+      "original_artist": "アクアマリン",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_78fe6cf20f",
+      "start_seconds": 3475,
+      "end_seconds": 3666,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ごはんはおかず",
+      "title_canonical": "ごはんはおかず",
+      "original_artist": "放課後ティータイム",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 279,
+      "title_zh_tw": "開場問候與試音調Key",
+      "summary_zh_tw": "向觀眾打招呼、提到稍後官方頻道將上片，並測試音響與調整第一首歌的音調。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1088,
+      "end_seconds": 1245,
+      "title_zh_tw": "晚餐閒聊與可愛系曲風話題",
+      "summary_zh_tw": "分享開播前吃了漢堡排與牛排雙拼套餐，聊到自己其實很擅長唱可愛系歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 2815,
+      "end_seconds": 3020,
+      "title_zh_tw": "合唱曲回憶閒聊",
+      "summary_zh_tw": "聊到自己意外擅長唱合唱曲，並與觀眾一起回憶〈大地讚頌〉與〈COSMOS〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 3666,
+      "end_seconds": 4336,
+      "title_zh_tw": "預告告知與 Super Chat 感謝",
+      "summary_zh_tw": "預告隔天將參加自訂賽及傍晚有重要告知，並在片尾後逐一感謝 Super Chat 留言。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b010",
+  "source_generated_at": "2026-12-14T08:00:00Z"
+}

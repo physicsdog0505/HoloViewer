@@ -1,0 +1,110 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "lolrmOtxtlk",
+  "channel_id": "UC1uv2Oq6kNxgATlCiez59hw",
+  "channel_name": "Tokoyami Towa",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【#ホロサマ歌枠リレー 】SUMMERRRRRRRRRRR🌞【常闇トワ/ホロライブ】",
+  "published_at": "2023-07-30T09:03:21Z",
+  "duration_seconds": 1220,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "description",
+  "participants": [
+    "Tokoyami Towa"
+  ],
+  "stream_summary_zh_tw": "本場為 Hololive Summer 2023 歌枠接力的一棒，常闇永遠在 20 分鐘的時段內演唱了 3 首與夏夜星空相呼應的歌曲，並宣傳首張專輯與個人演唱會資訊，最後接棒給櫻巫女。",
+  "track_count": 3,
+  "playable_track_count": 3,
+  "talk_chapter_count": 4,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_24d684e0bc",
+      "start_seconds": 146,
+      "end_seconds": 375,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "メランコリック  //  Melancholic",
+      "title_canonical": "メランコリック",
+      "original_artist": "Junky feat. 鏡音リン",
+      "singers": [
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_3d55b3197b",
+      "start_seconds": 499,
+      "end_seconds": 805,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "流星  //  meteor",
+      "title_canonical": "流星",
+      "original_artist": "コブクロ",
+      "singers": [
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_bf8a36a912",
+      "start_seconds": 904,
+      "end_seconds": 1150,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "天体観測  //  Tentai Kansoku",
+      "title_canonical": "天体観測",
+      "original_artist": "BUMP OF CHICKEN",
+      "singers": [
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 144,
+      "title_zh_tw": "OP 動畫與開場問候",
+      "summary_zh_tw": "播放開場影片後向觀眾打招呼，表示只有 20 分鐘要緊湊地開唱並確認音量。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 378,
+      "end_seconds": 496,
+      "title_zh_tw": "夏日煙火賓果與土用丑日閒聊",
+      "summary_zh_tw": "分享前一天大家一起看 YouTube 煙火解鎖夏日賓果的趣事，並聊到土用丑日要吃帶有「う」字的食物。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 808,
+      "end_seconds": 900,
+      "title_zh_tw": "夏夜星空話題與尋找伴奏插曲",
+      "summary_zh_tw": "聊到夏夜星空很美，原本要唱的〈天体観測〉收藏不見而現場緊急搜尋伴奏。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1152,
+      "end_seconds": 1219,
+      "title_zh_tw": "結尾道別與活動宣傳",
+      "summary_zh_tw": "預告接下來 6 點將自動跳轉至櫻巫女的接力棒次，並宣傳首張個人演唱會、專輯與周邊資訊。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b016",
+  "source_generated_at": "2026-12-14T09:06:42Z"
+}

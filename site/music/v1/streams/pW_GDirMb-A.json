@@ -1,0 +1,274 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "pW_GDirMb-A",
+  "channel_id": "UCMGfV7TVTmHhEErVJg1oHBQ",
+  "channel_name": "Hiodoshi Ao",
+  "group": "DEV_IS",
+  "member_status": "graduated",
+  "title": "【ゲリラ歌枠】収録前の声出し！雑談多め【火威青 】#hololiveDEV_IS #ReGLOSS",
+  "published_at": "2024-05-01T05:27:13Z",
+  "duration_seconds": 7275,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "火威青"
+  ],
+  "stream_summary_zh_tw": "火威青收錄前開嗓兼雜談突襲歌回，依逐字稿重建 9 首曲目，涵蓋《Bling-Bang-Bang-Born》、《コネクト》、《Pretender》、《炎》、《夢をかなえてドラえもん》與《I'm Your Treasure Box》等歌曲。",
+  "track_count": 9,
+  "playable_track_count": 0,
+  "talk_chapter_count": 2,
+  "clip_count": 6,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_a60f25e5e5",
+      "start_seconds": 356,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "Bling-Bang-Bang-Born",
+      "title_canonical": "Bling-Bang-Bang-Born",
+      "original_artist": "Creepy Nuts",
+      "singers": [
+        "Hiodoshi Ao"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "8pI6V3_0hFo",
+          "title": "【歌詞付き】Bling-Bang-Bang-Born・Creepy Nuts【火威青/縦型歌枠(2024/5/1)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 168,
+          "source_start_seconds": 356,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_a3bffa7d2a",
+      "start_seconds": 790,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "コネクト",
+      "title_canonical": "コネクト",
+      "original_artist": "ClariS",
+      "singers": [
+        "Hiodoshi Ao"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "dCgw10RgiJM",
+          "title": "【歌詞付き】コネクト(connect)・ClariS【火威青/縦型歌枠(2024/5/1)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 266,
+          "source_start_seconds": 790,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_bef89f8baf",
+      "start_seconds": 1480,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "Pretender",
+      "title_canonical": "Pretender",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "Hiodoshi Ao"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "rZVB7iJwdhI",
+          "title": "【歌詞付き】Pretender・Official髭男dism(Official HIGE DANdism)【火威青/縦型歌枠(2024/5/1)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 318,
+          "source_start_seconds": 1480,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_f978a508a1",
+      "start_seconds": 2130,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "炎",
+      "title_canonical": "炎",
+      "original_artist": "LiSA",
+      "singers": [
+        "Hiodoshi Ao"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "6Tl06kUbpsw",
+          "title": "【歌詞付き】炎(homura)・LiSA【火威青/縦型歌枠(2024/5/1)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 271,
+          "source_start_seconds": 2130,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_54cf146d9e",
+      "start_seconds": 2630,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "撲殺天使ドクロちゃん",
+      "title_canonical": "撲殺天使ドクロちゃん",
+      "original_artist": "ドクロちゃん (CV：千葉紗子)",
+      "singers": [
+        "Hiodoshi Ao"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "bI3yXIWqVRY",
+          "title": "【歌詞付き】撲殺天使ドクロちゃん(Bokusatu Tenshi Dokuro chan)・ADAPTER。【火威青/縦型歌枠(2024/5/1)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 228,
+          "source_start_seconds": 2630,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_b8d1bac5b9",
+      "start_seconds": 3050,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "Butter-Fly",
+      "title_canonical": "Butter-Fly",
+      "original_artist": "和田光司",
+      "singers": [
+        "Hiodoshi Ao"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_4ded9537b5",
+      "start_seconds": 3360,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "ソングオブザデッド",
+      "title_canonical": "ソングオブザデッド",
+      "original_artist": "KANA-BOON",
+      "singers": [
+        "Hiodoshi Ao"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_24ff5d285e",
+      "start_seconds": 3971,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "夢をかなえてドラえもん",
+      "title_canonical": "夢をかなえてドラえもん",
+      "original_artist": "mao",
+      "singers": [
+        "Hiodoshi Ao"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_30fcce08ce",
+      "start_seconds": 6810,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "I'm Your Treasure Box ＊あなたは マリンせんちょうを たからばこからみつけた。",
+      "title_canonical": "I'm Your Treasure Box ＊あなたは マリンせんちょうを たからばこからみつけた。",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "Hiodoshi Ao"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 356,
+      "title_zh_tw": "",
+      "summary_zh_tw": "開場問候與麥克風設定調整",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 4200,
+      "end_seconds": 6810,
+      "title_zh_tw": "",
+      "summary_zh_tw": "聲優模仿練習、與前輩互動及長篇雜談",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "8HoczrQCxJs",
+      "title": "青くんおかゆ先輩に色気を出せるセリフを聞いたら…【火威青/猫又おかゆ/ホロライブ】",
+      "channel_name": "ホロDEV_ISの部屋",
+      "published_at": null,
+      "duration_seconds": 521,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w3-b018",
+  "source_generated_at": "2026-12-14T06:48:00Z"
+}

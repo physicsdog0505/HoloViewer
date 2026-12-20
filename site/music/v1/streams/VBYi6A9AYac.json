@@ -1,0 +1,348 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "VBYi6A9AYac",
+  "channel_id": "UCYz_5n-uDuChHtLo7My1HnQ",
+  "channel_name": "Kureiji Ollie",
+  "group": "ID",
+  "member_status": "active",
+  "title": "【ARCHIVED KARAOKE】WANNA HEAR ZOMBIE NOISES?!【Hololive Indonesia 2nd Generation】",
+  "published_at": "2023-07-08T12:28:45Z",
+  "duration_seconds": 7712,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Kureiji Ollie"
+  ],
+  "stream_summary_zh_tw": "本場為 Kureiji Ollie 的有留檔歌回，接連演唱多首 Vocaloid、動畫歌曲與 hololive 相關曲目，包含與觀眾互動合唱的男女對唱曲，並穿插日本卡拉OK體驗與 3D 相關近況閒聊及贊助讀念。",
+  "track_count": 17,
+  "playable_track_count": 17,
+  "talk_chapter_count": 4,
+  "clip_count": 1,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_1a4c9a89ae",
+      "start_seconds": 410,
+      "end_seconds": 700,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "おどりゃんせ",
+      "title_canonical": "おどりゃんせ",
+      "original_artist": "ユリイ・カノン",
+      "singers": [
+        "Kureiji Ollie"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_f5c5d57b6a",
+      "start_seconds": 770,
+      "end_seconds": 1005,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "いーあるふぁんくらぶ",
+      "title_canonical": "いーあるふぁんくらぶ",
+      "original_artist": "みきとP",
+      "singers": [
+        "Kureiji Ollie"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_fd301a404c",
+      "start_seconds": 1227,
+      "end_seconds": 1480,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "エゴロック",
+      "title_canonical": "エゴロック",
+      "original_artist": "すりぃ",
+      "singers": [
+        "Kureiji Ollie"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_2d2ec5822f",
+      "start_seconds": 1550,
+      "end_seconds": 1775,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "お願いマッスル",
+      "title_canonical": "お願いマッスル",
+      "original_artist": "紗倉ひびき(CV:ファイルーズあい)・街雄鳴造(CV:石川界人)",
+      "singers": [
+        "Kureiji Ollie"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_b3b866fb1b",
+      "start_seconds": 1920,
+      "end_seconds": 2189,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "狂乱 Hey Kids!!",
+      "title_canonical": "狂乱 Hey Kids!!",
+      "original_artist": "THE ORAL CIGARETTES",
+      "singers": [
+        "Kureiji Ollie"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_0029f1c9e8",
+      "start_seconds": 2248,
+      "end_seconds": 2440,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "KICK BACK",
+      "title_canonical": "KICK BACK",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Kureiji Ollie"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_1fa9fdfb78",
+      "start_seconds": 2540,
+      "end_seconds": 2690,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "愛言葉Ⅲ",
+      "title_canonical": "愛言葉Ⅲ",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Kureiji Ollie"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_30fcce08ce",
+      "start_seconds": 2810,
+      "end_seconds": 3079,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "I'm Your Treasure Box *あなたは マリンせんちょうを たからばこからみつけた。",
+      "title_canonical": "I'm Your Treasure Box *あなたは マリンせんちょうを たからばこからみつけた。",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "Kureiji Ollie"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_01fa37e5d4",
+      "start_seconds": 3284,
+      "end_seconds": 3508,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "only my railgun",
+      "title_canonical": "only my railgun",
+      "original_artist": "fripSide",
+      "singers": [
+        "Kureiji Ollie"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_c689159005",
+      "start_seconds": 3775,
+      "end_seconds": 3975,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ロキ",
+      "title_canonical": "ロキ",
+      "original_artist": "みきとP",
+      "singers": [
+        "Kureiji Ollie"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_f2e8a6ccca",
+      "start_seconds": 4112,
+      "end_seconds": 4344,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "チューリングラブ",
+      "title_canonical": "チューリングラブ feat.Sou",
+      "original_artist": "ナナヲアカリ",
+      "singers": [
+        "Kureiji Ollie"
+      ],
+      "version_note": "與聊天室觀眾對唱企劃",
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_db61f2bb3d",
+      "start_seconds": 4389,
+      "end_seconds": 4539,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "p.h.",
+      "title_canonical": "p.h.",
+      "original_artist": "SEVENTHLINKS",
+      "singers": [
+        "Kureiji Ollie"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_ad0f04678a",
+      "start_seconds": 4665,
+      "end_seconds": 4874,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "東京サマーセッション",
+      "title_canonical": "東京サマーセッション",
+      "original_artist": "HoneyWorks",
+      "singers": [
+        "Kureiji Ollie"
+      ],
+      "version_note": "與聊天室觀眾對唱企劃",
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_1aa47a8f60",
+      "start_seconds": 5217,
+      "end_seconds": 5503,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Our Bright Parade",
+      "title_canonical": "Our Bright Parade",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Kureiji Ollie"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "-ayoMMOQSnw",
+          "title": "Ollie Merasa \"Turn On\" Setiap Kali Lihat Risu Di Real Life  [Kureiji Ollie, Ayunda Risu/Hololive ID]",
+          "channel_name": "Neya Clips. Ch•",
+          "published_at": null,
+          "duration_seconds": 128,
+          "source_start_seconds": 5217,
+          "attach_type": "track",
+          "track_index": 14,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_134c15b010",
+      "start_seconds": 5708,
+      "end_seconds": 5795,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "もぐもぐYUMMY！",
+      "title_canonical": "もぐもぐYUMMY！",
+      "original_artist": "猫又おかゆ",
+      "singers": [
+        "Kureiji Ollie"
+      ],
+      "version_note": "因歌詞為短版而中斷重唱",
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_134c15b010",
+      "start_seconds": 5811,
+      "end_seconds": 6017,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "もぐもぐYUMMY！",
+      "title_canonical": "もぐもぐYUMMY！",
+      "original_artist": "猫又おかゆ",
+      "singers": [
+        "Kureiji Ollie"
+      ],
+      "version_note": "完整重唱版",
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_14e7af9e93",
+      "start_seconds": 6230,
+      "end_seconds": 6453,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Red",
+      "title_canonical": "Red",
+      "original_artist": "Mori Calliope",
+      "singers": [
+        "Kureiji Ollie"
+      ],
+      "version_note": "安可曲",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 409,
+      "title_zh_tw": "開場問候與暖身閒聊",
+      "summary_zh_tw": "與觀眾打招呼、讀念待機期間的贊助訊息並準備歌回曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1010,
+      "end_seconds": 1226,
+      "title_zh_tw": "日本卡拉OK包廂體驗分享",
+      "summary_zh_tw": "分享在日本前往卡拉OK唱歌的手持麥克風感受與飲料趣事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 3509,
+      "end_seconds": 3774,
+      "title_zh_tw": "懷舊動畫曲與下首選曲討論",
+      "summary_zh_tw": "聊到數碼寶貝遊戲回憶，並與聊天室討論接下來想聽的曲風。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 6460,
+      "end_seconds": 7712,
+      "title_zh_tw": "贊助讀念與日本行程近況分享",
+      "summary_zh_tw": "感謝本場歌唱贊助，分享即將與朋友見面及 3D 準備近況，最後導流至同僚直播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b018",
+  "source_generated_at": "2026-12-14T09:30:00Z"
+}

@@ -1,0 +1,248 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "GhnIXMq8fQo",
+  "channel_id": "UCHsx4Hqa-1ORjQTh9TYDhww",
+  "channel_name": "Takanashi Kiara",
+  "group": "EN",
+  "member_status": "active",
+  "title": "【KARAOKE PARTY!】gotta fulfill my duty as an idol! #kfp ＃キアライブ",
+  "published_at": "2020-09-16T06:17:01Z",
+  "duration_seconds": 4192,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Takanashi Kiara"
+  ],
+  "stream_summary_zh_tw": "小鳥遊琪亞拉的日語偶像與動畫歌回直播，展現作為偶像與早安家族粉絲的熱情，全場包含安可曲共演唱 9 首經典作品，涵蓋松浦亞彌、廣末涼子、Buono!、超時空要塞 Frontier 與新世紀福音戰士等曲目。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 4,
+  "clip_count": 3,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_be9132c6fa",
+      "start_seconds": 534,
+      "end_seconds": 785,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "残酷な天使のテーゼ",
+      "title_canonical": "残酷な天使のテーゼ",
+      "original_artist": "高橋洋子",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_8170937857",
+      "start_seconds": 888,
+      "end_seconds": 1156,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "MajiでKoiする5秒前",
+      "title_canonical": "MajiでKoiする5秒前",
+      "original_artist": "広末涼子",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_acd0c961df",
+      "start_seconds": 1240,
+      "end_seconds": 1489,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "桃色片想い",
+      "title_canonical": "桃色片想い",
+      "original_artist": "松浦亜弥",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_cad69e2d32",
+      "start_seconds": 1839,
+      "end_seconds": 2108,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ライオン",
+      "title_canonical": "ライオン",
+      "original_artist": "May'n / 中島愛",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_bf7154fe89",
+      "start_seconds": 2258,
+      "end_seconds": 2514,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "私がオバさんになっても",
+      "title_canonical": "私がオバさんになっても",
+      "original_artist": "森高千里",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_20e2fe7f10",
+      "start_seconds": 2755,
+      "end_seconds": 2938,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ブルーバード",
+      "title_canonical": "ブルーバード",
+      "original_artist": "いきものがかり",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "NsPzjTxTSbA",
+          "title": "[Hololive] [Holomyth] [Sub. Español] \"Blue Bird\" (Cover) por Takanashi Kiara",
+          "channel_name": "Augenblick Subs Español",
+          "published_at": null,
+          "duration_seconds": 222,
+          "source_start_seconds": 2755,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_ed26a02772",
+      "start_seconds": 3040,
+      "end_seconds": 3255,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "初恋サイダー",
+      "title_canonical": "初恋サイダー",
+      "original_artist": "Buono!",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_4f577b5395",
+      "start_seconds": 3477,
+      "end_seconds": 3729,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "打上花火",
+      "title_canonical": "打上花火",
+      "original_artist": "DAOKO × 米津玄師",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_8ba2729f1e",
+      "start_seconds": 3877,
+      "end_seconds": 4142,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "星間飛行",
+      "title_canonical": "星間飛行",
+      "original_artist": "ランカ・リー＝中島愛",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": "安可曲",
+      "clips": [
+        {
+          "clip_video_id": "lRLq37Z_d4Q",
+          "title": "Takanashi Kiara Sings / Interstellar Flight / HoloLive EN Songs",
+          "channel_name": "HoloLive Sings",
+          "published_at": null,
+          "duration_seconds": 225,
+          "source_start_seconds": 3877,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 533,
+      "title_zh_tw": "開場暖嗓與偶像宣言",
+      "summary_zh_tw": "開台與 KFP 觀眾問候並暖嗓，分享對偶像歌回的期待。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1490,
+      "end_seconds": 1838,
+      "title_zh_tw": "早安家族與松浦亞彌熱愛談",
+      "summary_zh_tw": "暢談自己對早安家族與松浦亞彌的喜愛，並微調麥克風設定。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 2515,
+      "end_seconds": 2754,
+      "title_zh_tw": "斗內感謝與經典偶像曲回顧",
+      "summary_zh_tw": "感謝觀眾支持與斗內，聊聊懷舊偶像金曲的魅力。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 3730,
+      "end_seconds": 3876,
+      "title_zh_tw": "本篇收尾與安可互動",
+      "summary_zh_tw": "回應觀眾安可呼聲，準備演唱最後的安可曲。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "mY3727OhBHU",
+      "title": "[Hololive][Holostars] Weekly Idol Behavior #13 Sept. 14 to Sept. 20 2020",
+      "channel_name": "Ponkotsu Subs",
+      "published_at": null,
+      "duration_seconds": 565,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b105",
+  "source_generated_at": "2026-12-14T11:00:00Z"
+}

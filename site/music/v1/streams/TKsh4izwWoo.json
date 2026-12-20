@@ -1,0 +1,174 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "TKsh4izwWoo",
+  "channel_id": "UCp-5t9SrOQwXMU7iIjQfARg",
+  "channel_name": "Ookami Mio",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【重大告知】しりとり歌枠で告知をもぎ取れ！！！【ホロライブ/大神ミオ】",
+  "published_at": "2023-11-23T11:26:03Z",
+  "duration_seconds": 4773,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Ookami Mio"
+  ],
+  "stream_summary_zh_tw": "大神ミオ以「しりとり歌枠」企劃挑戰接龍解鎖「ご・し・お」三個重大告知的歌回。透過歌名或歌手名接龍陸續演唱〈Catch the Moment〉、〈さよならエレジー〉、〈メルト〉、〈トライアングラー〉、〈前前前世〉、〈夜空ノムコウ〉與〈恋文前線〉共 7 首歌曲，順利公開 11 月 29 日新衣裝發表、原創曲〈カメリア〉MV 首播與 12 月 7 日五週年紀念 LIVE《Night Loop》等三大消息。",
+  "track_count": 7,
+  "playable_track_count": 7,
+  "talk_chapter_count": 4,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_c6ec72b55a",
+      "start_seconds": 468,
+      "end_seconds": 730,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Catch the Moment",
+      "title_canonical": "Catch the Moment",
+      "original_artist": "LiSA",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_ad1241f66d",
+      "start_seconds": 1000,
+      "end_seconds": 1228,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "さよならエレジー",
+      "title_canonical": "さよならエレジー",
+      "original_artist": "菅田将暉",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": "+5 key",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_05a2835af0",
+      "start_seconds": 1652,
+      "end_seconds": 1890,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "メルト",
+      "title_canonical": "メルト",
+      "original_artist": "supercell",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_76d506052e",
+      "start_seconds": 2132,
+      "end_seconds": 2410,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "トライアングラー",
+      "title_canonical": "トライアングラー",
+      "original_artist": "坂本真綾",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_cf140147b4",
+      "start_seconds": 2798,
+      "end_seconds": 3054,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "前前前世",
+      "title_canonical": "前前前世",
+      "original_artist": "RADWIMPS",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": "Piano ver.",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_f1e955ed2b",
+      "start_seconds": 3298,
+      "end_seconds": 3606,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夜空ノムコウ",
+      "title_canonical": "夜空ノムコウ",
+      "original_artist": "SMAP",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": "スガシカオ self-cover rule",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_d32b59b2ef",
+      "start_seconds": 4173,
+      "end_seconds": 4406,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "恋文前線",
+      "title_canonical": "恋文前線",
+      "original_artist": "いろはにほへと あやふぶみ",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 468,
+      "title_zh_tw": "待機與「しりとり歌枠」企劃說明",
+      "summary_zh_tw": "待機畫面結束後排除麥克風雜音並向觀眾問候，說明透過歌名或歌手名接龍來解鎖「ご・し・お」三項重大告知的規則。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1228,
+      "end_seconds": 1652,
+      "title_zh_tw": "第一項告知「し」：新衣裝發表預告",
+      "summary_zh_tw": "唱完〈さよならエレジー〉成功解鎖「し」，宣布將於 11 月 29 日 20 點舉行新衣裝發表，並分享製作團隊與造型剪影。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 3606,
+      "end_seconds": 4173,
+      "title_zh_tw": "第二項告知「お」：原創曲〈カメリア〉MV 公開",
+      "summary_zh_tw": "成功解鎖「お」並宣布當晚 20 點半首播首張專輯收錄曲〈カメリア〉MV，接著與觀眾討論最後一關「ご」的接龍曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 4406,
+      "end_seconds": 4772,
+      "title_zh_tw": "第三項告知「ご」：五週年紀念 LIVE 與結尾",
+      "summary_zh_tw": "唱完〈恋文前線〉解鎖「ご」，正式公布 12 月 7 日 21 點舉辦五週年紀念 LIVE《Night Loop》，最後致謝並道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b008",
+  "source_generated_at": "2026-12-14T06:40:00Z"
+}

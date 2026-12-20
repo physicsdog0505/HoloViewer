@@ -1,0 +1,183 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "LmpEA1b45rE",
+  "channel_id": "UCP0BspO_AMEe3aQqqpo89Dg",
+  "channel_name": "Moona Hoshinova",
+  "group": "ID",
+  "member_status": "active",
+  "title": "【holoEarth】Time to watch the concert! AGAIN!!【#holoIDChromaticFuture】",
+  "published_at": "2025-11-26T15:54:45Z",
+  "duration_seconds": 8974,
+  "category": "music_live",
+  "type_bucket": "3d_live",
+  "verification_status": "partial_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Moona Hoshinova",
+    "Ayunda Risu",
+    "Airani Iofifteen",
+    "Kureiji Ollie",
+    "Anya Melfissa",
+    "Pavolia Reine",
+    "Vestia Zeta",
+    "Kaela Kovalskia",
+    "Kobo Kanaeru"
+  ],
+  "stream_summary_zh_tw": "本場為 Moona Hoshinova 在 holoEarth 舉辦的 hololive Indonesia 五週年紀念演唱會「Chromatic Future」同步視聽直播。開場先於虛擬會場測試動作追蹤並與粉絲互動，隨後完整播出前段免費公開的四首曲目與安可曲，中段付費內容則依規定遮罩畫面並靜音，由直播主以即時反應、哼唱與吃披薩閒聊陪伴觀眾同樂。",
+  "track_count": 5,
+  "playable_track_count": 5,
+  "talk_chapter_count": 4,
+  "clip_count": 1,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_ee21a859be",
+      "start_seconds": 2867,
+      "end_seconds": 3114,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "100%",
+      "title_canonical": "100%",
+      "original_artist": "Moona Hoshinova",
+      "singers": [
+        "Moona Hoshinova",
+        "Kureiji Ollie",
+        "Vestia Zeta",
+        "Kaela Kovalskia"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_6fe77767e1",
+      "start_seconds": 3115,
+      "end_seconds": 3333,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "NEW[zom]BIE!!",
+      "title_canonical": "NEW[zom]BIE!!",
+      "original_artist": "Kureiji Ollie",
+      "singers": [
+        "Kureiji Ollie",
+        "Anya Melfissa",
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_02e25849a8",
+      "start_seconds": 3334,
+      "end_seconds": 3535,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "dahlah.",
+      "title_canonical": "dahlah.",
+      "original_artist": "Kaela Kovalskia",
+      "singers": [
+        "Vestia Zeta",
+        "Kaela Kovalskia",
+        "Kobo Kanaeru"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_2fd4e80861",
+      "start_seconds": 4414,
+      "end_seconds": 4614,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Sip Some Tea",
+      "title_canonical": "Sip Some Tea",
+      "original_artist": "Pavolia Reine",
+      "singers": [
+        "Ayunda Risu",
+        "Airani Iofifteen",
+        "Kureiji Ollie",
+        "Pavolia Reine",
+        "Kaela Kovalskia"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_247298aeec",
+      "start_seconds": 8003,
+      "end_seconds": 8255,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Show Them (Who You Are)",
+      "title_canonical": "Show Them (Who You Are)",
+      "original_artist": "hololive Indonesia",
+      "singers": [
+        "Ayunda Risu",
+        "Moona Hoshinova",
+        "Airani Iofifteen",
+        "Kureiji Ollie",
+        "Anya Melfissa",
+        "Pavolia Reine",
+        "Vestia Zeta",
+        "Kaela Kovalskia",
+        "Kobo Kanaeru"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 2866,
+      "title_zh_tw": "開場準備與 holoEarth 會場漫遊",
+      "summary_zh_tw": "在 holoEarth 房間測試臉部與手部動作追蹤、滑板車及手勢功能，隨後進入演唱會大廳與粉絲互動、逛週邊商店並等待演出開始。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3536,
+      "end_seconds": 4413,
+      "title_zh_tw": "演唱會前段 MC 與舞台互動",
+      "summary_zh_tw": "觀看 hololive Indonesia 成員進行自我介紹與舞台 MC 對話，並跟著應援互動。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 4615,
+      "end_seconds": 8002,
+      "title_zh_tw": "付費正片同步視聽（靜音遮罩時段）",
+      "summary_zh_tw": "進入演唱會付費段落後依規定關閉畫面與音訊，期間僅以口頭反應、零星哼唱、吃披薩閒聊及觀看 MC 陪伴觀眾一同欣賞。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 8256,
+      "end_seconds": 8973,
+      "title_zh_tw": "安可後感言與粉絲合照互動",
+      "summary_zh_tw": "安可結束後分享觀看 Chromatic Future 的心得，於會場內展示手部追蹤動作並與粉絲大合照後結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "vIJaX7Nn_vA",
+      "title": "A bit YABAI, but Gothic Moona is 😳😳😳",
+      "channel_name": "Ninja Zombie ch",
+      "published_at": null,
+      "duration_seconds": 109,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w2-b004",
+  "source_generated_at": "2026-12-13T20:42:05Z"
+}

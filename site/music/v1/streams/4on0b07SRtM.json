@@ -1,0 +1,260 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "4on0b07SRtM",
+  "channel_id": "UCdyqAaZDKHXg4Ahi7VENThQ",
+  "channel_name": "Shirogane Noel",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】休日の夕方に団長の歌ききませんか？【白銀ノエル/ホロライブ】",
+  "published_at": "2025-11-15T08:49:00Z",
+  "duration_seconds": 6059,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Shirogane Noel"
+  ],
+  "stream_summary_zh_tw": "本場為白銀諾艾爾下班後臨時開啟的週末傍晚直式歌回，開場直接以原創曲〈トレビアンナイト〉揭開序幕，隨後接連演唱 RIP SLYME、ORANGE RANGE、米津玄師、nobodyknows+ 等喜愛團體的歌曲與經典動畫曲。演唱期間穿插近期工作行程、三期生演唱會準備及即將觀賞偶像 RIP SLYME 巡演最終場的興奮心情；唱到〈JOINT〉時因對原唱過度敬畏緊張而中途喊停，尾聲則進入約半小時的 Super Chat 感謝與雜談時間。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 9,
+  "clip_count": 1,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_459d04f2cf",
+      "start_seconds": 2,
+      "end_seconds": 175,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "トレビアンナイト",
+      "title_canonical": "トレビアンナイト",
+      "original_artist": "白銀ノエル",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": "開場直接開唱，未設前置雜談",
+      "clips": [
+        {
+          "clip_video_id": "yOMC8-ZHS7c",
+          "title": "是偶像的諾艾爾嗎?【Hololive中文精華】【白銀ノエル/ホロライブ切り抜き】#vtuber #hololive #shorts",
+          "channel_name": "陽馬 〈ヨウマ〉",
+          "published_at": null,
+          "duration_seconds": 42,
+          "source_start_seconds": 2,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_566fa35376",
+      "start_seconds": 855,
+      "end_seconds": 1097,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "楽園ベイベー",
+      "title_canonical": "楽園ベイベー",
+      "original_artist": "RIP SLYME",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_1a5b3d81fb",
+      "start_seconds": 1421,
+      "end_seconds": 1612,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "おしゃれ番長 feat.ソイソース",
+      "title_canonical": "おしゃれ番長 feat.ソイソース",
+      "original_artist": "ORANGE RANGE",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_6d80fe9722",
+      "start_seconds": 1855,
+      "end_seconds": 1987,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "IRIS OUT",
+      "title_canonical": "IRIS OUT",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": "首次挑戰演唱",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_d59f12fc73",
+      "start_seconds": 2101,
+      "end_seconds": 2343,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Hero's Come Back!!",
+      "title_canonical": "Hero's Come Back!!",
+      "original_artist": "nobodyknows+",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_041b016685",
+      "start_seconds": 2661,
+      "end_seconds": 2774,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "キャットラビング",
+      "title_canonical": "キャットラビング",
+      "original_artist": "香椎モイミ",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_a885096bd1",
+      "start_seconds": 3069,
+      "end_seconds": 3294,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "sexy, sexy,",
+      "title_canonical": "sexy, sexy,",
+      "original_artist": "CASCADE",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_76fbe74a93",
+      "start_seconds": 3310,
+      "end_seconds": 3546,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ラブ♥トロピカーナ",
+      "title_canonical": "ラブ♥トロピカーナ",
+      "original_artist": "Sister MAYO",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_33446bfd57",
+      "start_seconds": 4101,
+      "end_seconds": 4236,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "JOINT",
+      "title_canonical": "JOINT",
+      "original_artist": "RIP SLYME",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": "途中中斷（因對最喜愛的原唱團體過度緊張而喊停）",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 176,
+      "end_seconds": 854,
+      "title_zh_tw": "開場問候、更換服裝與今日行程分享",
+      "summary_zh_tw": "唱完開場曲後向觀眾打招呼，因發現眼下有黑眼圈而切換服裝並調整直式畫面位置，聊到剛結束工作就開台、傍晚將收看 RIP SLYME 演唱會直播與晚上雪花ラミィ的生日 Live，隨後挑選第一首伴奏曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1098,
+      "end_seconds": 1420,
+      "title_zh_tw": "聊 RIP SLYME 現場演出與 ORANGE RANGE 選曲",
+      "summary_zh_tw": "分享先前實際去看 RIP SLYME 演唱會的趣事，接著聊到 ORANGE RANGE 即將登上紅白歌合戰的話題，在查詢可用伴奏時清唱了幾句〈花〉後決定演唱〈おしゃれ番長〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1613,
+      "end_seconds": 1854,
+      "title_zh_tw": "回憶三期生樂團企劃與準備挑戰米津玄師新曲",
+      "summary_zh_tw": "聊到〈おしゃれ番長〉歌詞中的各種作品彩蛋，順帶回憶過去在宝鐘マリン頻道與三期生一起組團打鼓的往事，接著搜尋並決定首次挑戰演唱米津玄師的〈IRIS OUT〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1988,
+      "end_seconds": 2100,
+      "title_zh_tw": "〈IRIS OUT〉初挑戰心得與《火影忍者》選曲",
+      "summary_zh_tw": "笑稱自己對〈IRIS OUT〉還不夠熟、幾乎是憑感覺硬唱過去，隨後搜尋 nobodyknows+ 的歌曲並選出《火影忍者疾風傳》主題曲〈Hero's Come Back!!〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2344,
+      "end_seconds": 2660,
+      "title_zh_tw": "快節奏饒舌感想、披薩話題與令和歌曲閒聊",
+      "summary_zh_tw": "唱完〈Hero's Come Back!!〉後直呼幾乎沒空換氣，接著和觀眾聊到冷凍披薩與懷舊歌曲，並清唱幾句〈今宵の月のように〉與〈シングルベッド〉，最後決定切換氣氛演唱令和時期的〈キャットラビング〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2775,
+      "end_seconds": 3068,
+      "title_zh_tw": "回顧四週年 Live 與明年三期生 K-Arena 演唱會",
+      "summary_zh_tw": "聊到過去四週年曾練過〈キャットラビング〉但現在記憶都被明年一月三期生 K-Arena 演唱會的曲目佔滿，笑稱自己是虛擬歌手後尋找下首懷舊動畫曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 3295,
+      "end_seconds": 3309,
+      "title_zh_tw": "串接懷舊動畫歌曲預告",
+      "summary_zh_tw": "感嘆〈sexy, sexy,〉已是 24 年前的動畫片尾曲，緊接著預告下一首同樣是經典懷舊動畫主題曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 3547,
+      "end_seconds": 4100,
+      "title_zh_tw": "聊天室設定提醒與再度挑戰 RIP SLYME 選曲",
+      "summary_zh_tw": "驚訝〈ラブ♥トロピカーナ〉也是 2001 年的作品，考慮未來舉辦依年代劃分的歌回企劃，並順手開啟訂閱限制以防亂入；之後在 RIP SLYME 多首名曲間猶豫許久，最終決定鼓起勇氣挑戰〈JOINT〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 4237,
+      "end_seconds": 6058,
+      "title_zh_tw": "挑戰〈JOINT〉中斷感想與 Super Chat 感謝雜談",
+      "summary_zh_tw": "因面對最喜愛的推し團體歌曲過度緊張而中途喊停，隨後進入 Super Chat 感謝時段，聊到模型與公仔周邊、養狗後的生活與想辦 Hololive 狗狗聚會的願望、現場觀看 RIP SLYME 演出的感動哭泣經歷，以及預告今年生日企劃與晚上邊吃披薩配可樂看直播的安排，最後清唱一小段川田まみ的〈JOINT〉並向觀眾道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w2-b005",
+  "source_generated_at": "2026-12-13T21:55:00Z"
+}

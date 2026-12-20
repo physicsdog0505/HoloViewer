@@ -1,0 +1,364 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "cFLbLnc9PZg",
+  "channel_id": "UCp6993wxpyDPHUpavwDFqgg",
+  "channel_name": "Tokino Sora",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】スタースタースタート３００万再生うれしいから歌う【ホロライブ/ときのそら】",
+  "published_at": "2025-01-24T11:42:45Z",
+  "duration_seconds": 5364,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Tokino Sora"
+  ],
+  "stream_summary_zh_tw": "本場為ときのそら慶祝原創曲《スタースタースタート》達成 300 萬次觀看而舉辦的紀念歌回，全場共計 13 個演唱段落。她在開場與壓軸分別以原音版及卡拉OK伴奏版兩度獻唱《スタースタースタート》，中段不僅勇於挑戰《UNDEAD》、《はいよろこんで》與《劣等上等》等高難度近期熱門曲，也帶來《ゴーストルール》、《ヒバナ》、《春泥棒》及久違演唱的《空にかける橋》，期間還發生挑戰《Every Heart》英文版卡關而改唱日文版的可愛插曲。",
+  "track_count": 13,
+  "playable_track_count": 13,
+  "talk_chapter_count": 14,
+  "clip_count": 1,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_b6ef176af9",
+      "start_seconds": 303,
+      "end_seconds": 501,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "スタースタースタート（オリジナル音源）",
+      "title_canonical": "スタースタースタート",
+      "original_artist": "ときのそら",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": "オリジナル音源",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_bdc1cb6def",
+      "start_seconds": 668,
+      "end_seconds": 855,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "UNDEAD",
+      "title_canonical": "UNDEAD",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_d9bf79d588",
+      "start_seconds": 1045,
+      "end_seconds": 1203,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "はいよろこんで",
+      "title_canonical": "はいよろこんで",
+      "original_artist": "こっちのけんと",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_6b4fafffd4",
+      "start_seconds": 1331,
+      "end_seconds": 1554,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "劣等上等",
+      "title_canonical": "劣等上等",
+      "original_artist": "Giga",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_611b8e0241",
+      "start_seconds": 1820,
+      "end_seconds": 2033,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ゴーストルール",
+      "title_canonical": "ゴーストルール",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_eeedef304a",
+      "start_seconds": 2184,
+      "end_seconds": 2395,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ヒバナ",
+      "title_canonical": "ヒバナ",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_0b017a9d97",
+      "start_seconds": 2544,
+      "end_seconds": 2758,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "シネマ",
+      "title_canonical": "シネマ",
+      "original_artist": "Ayase",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_7843396677",
+      "start_seconds": 2954,
+      "end_seconds": 3195,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "まちがいさがし",
+      "title_canonical": "まちがいさがし",
+      "original_artist": "菅田将暉",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_fd78391795",
+      "start_seconds": 3279,
+      "end_seconds": 3560,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "春泥棒",
+      "title_canonical": "春泥棒",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_66e89bbc15",
+      "start_seconds": 3846,
+      "end_seconds": 4082,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Every heart－ミンナノキモチ－（英語）",
+      "title_canonical": "Every Heart -ミンナノキモチ-",
+      "original_artist": "BoA",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": "英語",
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_66e89bbc15",
+      "start_seconds": 4141,
+      "end_seconds": 4409,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Every heart－ミンナノキモチ－",
+      "title_canonical": "Every Heart -ミンナノキモチ-",
+      "original_artist": "BoA",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_24cc5b625f",
+      "start_seconds": 4548,
+      "end_seconds": 4885,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "空にかける橋",
+      "title_canonical": "空にかける橋",
+      "original_artist": "奥井雅美",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_b6ef176af9",
+      "start_seconds": 5054,
+      "end_seconds": 5244,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "スタースタースタート（カラオケ音源）",
+      "title_canonical": "スタースタースタート",
+      "original_artist": "ときのそら",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": "カラオケ音源",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 302,
+      "title_zh_tw": "開場暖聲與 300 萬觀看感謝",
+      "summary_zh_tw": "以清唱與待機閒聊揭開序幕，感謝觀眾讓《スタースタースタート》突破 300 萬次觀看，並笑稱打算開場與結尾各唱一次。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 501,
+      "end_seconds": 667,
+      "title_zh_tw": "調整耳機與挑戰練習曲《UNDEAD》",
+      "summary_zh_tw": "反映今天高音較難發聲而更換耳機，隨後表示想挑戰一首幾乎還不會唱的高難度練習曲《UNDEAD》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 855,
+      "end_seconds": 1044,
+      "title_zh_tw": "誤開遊戲小插曲與新曲練習",
+      "summary_zh_tw": "笑說《UNDEAD》一個人根本唱不完需要分身，途中還不小心按到快捷鍵打開 Minecraft，接著準備挑戰只會副歌的《はいよろこんで》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1203,
+      "end_seconds": 1330,
+      "title_zh_tw": "近期熱門曲練習心得與對唱曲選歌",
+      "summary_zh_tw": "說明因觀眾點播而努力練習近期新歌，並注意到聊天室裡的ロボ子さん，決定選唱兩人過去合唱過的《劣等上等》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1554,
+      "end_seconds": 1819,
+      "title_zh_tw": "聯動計畫閒聊與切換拿手曲目",
+      "summary_zh_tw": "聊到想再與ロボ子さん舉辦線上歌回聯動並笑說下播要直接突襲打電話，隨後挑選較好發揮的《ゴーストルール》喘口氣。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2033,
+      "end_seconds": 2183,
+      "title_zh_tw": "留言過濾說明與經典連唱",
+      "summary_zh_tw": "向初見觀眾打招呼並說明系統會暫時擋下含表情符號的留言、事後會手動放出，接著順勢接唱常與前曲成對出現的《ヒバナ》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 2395,
+      "end_seconds": 2543,
+      "title_zh_tw": "身體近況與《シネマ》調 Key 摸索",
+      "summary_zh_tw": "提到前陣子腸胃不適休息導致喉嚨力量略減，接著摸索《シネマ》遊戲版的合適音調並嘗試降三個半音演唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 2758,
+      "end_seconds": 2953,
+      "title_zh_tw": "獨唱分部感想與舒緩曲目轉換",
+      "summary_zh_tw": "坦言男女對唱曲一個人切換高低八度很吃力，決定改唱節奏較慢的《まちがいさがし》，並順道聊起前一天玩的找碴類型遊戲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 3195,
+      "end_seconds": 3278,
+      "title_zh_tw": "《春泥棒》歌詞意境分享",
+      "summary_zh_tw": "準備演唱《春泥棒》前提到這首歌雖然名字帶有春天，但實際歌詞與 MV 更像是描寫離別的作品。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 3560,
+      "end_seconds": 3845,
+      "title_zh_tw": "英文版《Every Heart》挑戰宣言",
+      "summary_zh_tw": "稱讚ヨルシカ的歌曲都很動聽後，提到受 Elizabeth 演唱英文版《Every Heart》啟發也想挑戰看看，並說明已確認日本國內版權沒問題。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 4082,
+      "end_seconds": 4140,
+      "title_zh_tw": "英文歌詞卡關改回日文原版",
+      "summary_zh_tw": "演唱英文版途中因發音與縮寫節奏卡關而笑著喊停，決定還是用自己最熟悉的日文歌詞重新演唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 12,
+      "start_seconds": 4409,
+      "end_seconds": 4547,
+      "title_zh_tw": "Superchat 致謝與生日歌回名曲回歸",
+      "summary_zh_tw": "感謝觀眾的 Superchat 支持並從餘韻中回神，欣喜表示找到了去年生日歌回唱過的《空にかける橋》降 Key 伴奏而決定重溫。",
+      "clips": []
+    },
+    {
+      "chapter_index": 13,
+      "start_seconds": 4885,
+      "end_seconds": 5053,
+      "title_zh_tw": "壓軸選曲與《HOT LIMIT》玩笑",
+      "summary_zh_tw": "再次從歌聲餘韻中回神並婉拒聊天室起鬨的《HOT LIMIT》，決定用卡拉OK App 伴奏再唱一次《スタースタースタート》作為壓軸。",
+      "clips": []
+    },
+    {
+      "chapter_index": 14,
+      "start_seconds": 5244,
+      "end_seconds": 5364,
+      "title_zh_tw": "結尾致謝與多語道別",
+      "summary_zh_tw": "再次感謝觀眾支持與祝賀 300 萬次觀看達成，在片尾曲與各國語言的道謝聲中結束本場歌回。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "M_Dg_hqjZwo",
+      "title": "【我行我素】發現蘿蔔子來看台所以決定關台後無預警直接打給蘿蔔子閒聊的空媽【Hololive中文】(時乃空/ときのそら)",
+      "channel_name": "羽月的行動烤肉攤",
+      "published_at": null,
+      "duration_seconds": 203,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w2-b030",
+  "source_generated_at": "2026-12-14T04:42:50Z"
+}

@@ -1,0 +1,151 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "HRHpGVX24WQ",
+  "channel_id": "UCIBY1ollUsauvVi4hW4cumw",
+  "channel_name": "Sakamata Chloe",
+  "group": "JP",
+  "member_status": "affiliate",
+  "title": "【singing】クリスマス歌枠リレー！冬Songでバトンたっち！【沙花叉クロヱ/ホロライブ】",
+  "published_at": "2021-12-25T10:42:59Z",
+  "duration_seconds": 1185,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Sakamata Chloe"
+  ],
+  "stream_summary_zh_tw": "沙花叉克羅伊參與聖誕歌回接力，從天音彼方手中接棒並以冬季曲目為主軸演唱。全場帶來《ロマンスの神様》、《Rain》與《Flavor Of Life》三首歌曲，途中搞笑自嘲唱錯歌詞是「規格設計」，最後因剩餘時間不足以再唱一首而提前收尾，將接力棒交給夏色祭。",
+  "track_count": 3,
+  "playable_track_count": 3,
+  "talk_chapter_count": 4,
+  "clip_count": 3,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_b88df777d3",
+      "start_seconds": 67,
+      "end_seconds": 315,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ロマンスの神様",
+      "title_canonical": "ロマンスの神様",
+      "original_artist": "広瀬香美",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "jxcDPpBZIGk",
+          "title": "ほぼ単語単位でリレー合唱 ロマンスの神様【ホロライブ切り抜き(大神ミオ/不知火フレア/宝鐘マリン/桐生ココ/桃鈴ねね/沙花叉クロエ)】",
+          "channel_name": "Another One",
+          "published_at": null,
+          "duration_seconds": 271,
+          "source_start_seconds": 67,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "mJcEFikvLE0",
+          "title": "【にじホロ】沙花叉クロヱと町田ちまのロマンスの神様の違い【ホロライブ/にじさんじ/切り抜き】",
+          "channel_name": "あいらV【Vtuber切り抜き】",
+          "published_at": null,
+          "duration_seconds": 34,
+          "source_start_seconds": 67,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_f90d84c4c8",
+      "start_seconds": 404,
+      "end_seconds": 645,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Rain",
+      "title_canonical": "Rain",
+      "original_artist": "YUI",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_a823db7204",
+      "start_seconds": 699,
+      "end_seconds": 1039,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Flavor Of Life",
+      "title_canonical": "Flavor Of Life",
+      "original_artist": "宇多田ヒカル",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 67,
+      "title_zh_tw": "開場問候與接棒",
+      "summary_zh_tw": "向觀眾問候聖誕快樂，宣布從天音彼方接下聖誕歌回接力棒。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 315,
+      "end_seconds": 404,
+      "title_zh_tw": "唱錯歌詞笑談與背景音調整",
+      "summary_zh_tw": "笑稱唱錯歌詞是系統規格設計，並與觀眾確認大神澪準備的背景音樂音量。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 645,
+      "end_seconds": 699,
+      "title_zh_tw": "選曲考量與接力感想",
+      "summary_zh_tw": "表示特地挑選較不會與其他成員撞歌的冬季曲目，準備演唱下一首歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1039,
+      "end_seconds": 1185,
+      "title_zh_tw": "結尾交棒與當晚直播預告",
+      "summary_zh_tw": "因剩餘三分鐘不足以完整演唱下一首而提前結束，將接力棒交給夏色祭並預告當晚後續直播時間調整。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "PC24XdAu8DI",
+      "title": "【Sakamata Chloe】Karaoke Medley 106 Songs - December-January Collections",
+      "channel_name": "GUSTI SDY",
+      "published_at": null,
+      "duration_seconds": 25575,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b061",
+  "source_generated_at": "2026-12-14T08:25:00Z"
+}

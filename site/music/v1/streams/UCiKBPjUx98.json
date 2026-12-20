@@ -1,0 +1,293 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "UCiKBPjUx98",
+  "channel_id": "UCt9H_RpQzhxzlyBxFqrdHqA",
+  "channel_name": "Fuwawa Abyssgard / Mococo Abyssgard",
+  "group": "EN",
+  "member_status": "active",
+  "title": "【FUWAMOCO ROCK N' RAWR PARTY】a winter hotter than the summertime ❄",
+  "published_at": "2024-01-14T05:11:56Z",
+  "duration_seconds": 11214,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Fuwawa Abyssgard",
+    "Mococo Abyssgard"
+  ],
+  "stream_summary_zh_tw": "FUWAMOCO 以「比夏天更火熱的冬天」為主題舉辦的冬日歌回，從〈冬がはじまるよ〉一路唱到〈プレゼント〉、〈津軽海峡・冬景色〉、〈WHITE BREATH〉、〈ORION〉、〈DEPARTURES〉、〈WHITE ALBUM〉、〈冬へと走りだすお！〉、〈雪の華〉、〈深愛〉、〈夏より熱い冬〉、〈White Love〉與〈Snow halation〉共 13 首冬季主題曲目，並以〈WHITE ALBUM〉作為安可曲，最後照例分享本週行程與唸讀 Super Chat。",
+  "track_count": 14,
+  "playable_track_count": 14,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_eaa2d7a0a3",
+      "start_seconds": 552,
+      "end_seconds": 789,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Fuyu ga Hajimaru yo",
+      "title_canonical": "冬がはじまるよ",
+      "original_artist": "槇原敬之",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_e960c16151",
+      "start_seconds": 927,
+      "end_seconds": 1190,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Present",
+      "title_canonical": "プレゼント",
+      "original_artist": "田村ゆかり",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_7ca830d88f",
+      "start_seconds": 1250,
+      "end_seconds": 1497,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Tsugaru Kaikyou Fuyugeshiki",
+      "title_canonical": "津軽海峡・冬景色",
+      "original_artist": "石川さゆり",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_c04e61bae1",
+      "start_seconds": 1670,
+      "end_seconds": 1917,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "WHITE BREATH",
+      "title_canonical": "WHITE BREATH",
+      "original_artist": "T.M.Revolution",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_e0b09da1bd",
+      "start_seconds": 2155,
+      "end_seconds": 2455,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ORION",
+      "title_canonical": "ORION",
+      "original_artist": "中島美嘉",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_44daf04f06",
+      "start_seconds": 2600,
+      "end_seconds": 2935,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "departures",
+      "title_canonical": "DEPARTURES",
+      "original_artist": "globe",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_b70d2ff9ba",
+      "start_seconds": 3080,
+      "end_seconds": 3367,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "White Album",
+      "title_canonical": "WHITE ALBUM",
+      "original_artist": "森川由綺 (CV: 平野綾)",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_7cc91c3c3c",
+      "start_seconds": 3563,
+      "end_seconds": 3818,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Fuyu e to Hashiridasu o",
+      "title_canonical": "冬へと走りだすお！",
+      "original_artist": "でんぱ組.inc",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_02253d9119",
+      "start_seconds": 3925,
+      "end_seconds": 4266,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Yuki no Hana",
+      "title_canonical": "雪の華",
+      "original_artist": "中島美嘉",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_d5eacace1c",
+      "start_seconds": 4350,
+      "end_seconds": 4670,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Shin Ai",
+      "title_canonical": "深愛",
+      "original_artist": "水樹奈々",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_80101dbca7",
+      "start_seconds": 4851,
+      "end_seconds": 5126,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Natsu yori Atsui Fuyu",
+      "title_canonical": "夏より熱い冬",
+      "original_artist": "桃井はるこ",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_9c2becd34b",
+      "start_seconds": 5280,
+      "end_seconds": 5635,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "WHITE LOVE",
+      "title_canonical": "White Love",
+      "original_artist": "SPEED",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_d1bce572dc",
+      "start_seconds": 5751,
+      "end_seconds": 6017,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Snow halation",
+      "title_canonical": "Snow halation",
+      "original_artist": "μ's",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_b70d2ff9ba",
+      "start_seconds": 6280,
+      "end_seconds": 6570,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "White Album (Encore)",
+      "title_canonical": "WHITE ALBUM",
+      "original_artist": "森川由綺 (CV: 平野綾)",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": "encore",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 552,
+      "title_zh_tw": "開場閒聊與冬日歌回介紹",
+      "summary_zh_tw": "FUWAMOCO 與 Ruffians 打招呼，介紹本次「比夏天更火熱的冬天」主題歌回。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 6017,
+      "end_seconds": 6280,
+      "title_zh_tw": "安可投票與猜拳互動",
+      "summary_zh_tw": "主歌單演唱完畢後與觀眾互動投票，選出〈WHITE ALBUM〉作為安可曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 6570,
+      "end_seconds": 11213,
+      "title_zh_tw": "週程預告與 Super Chat 唸讀",
+      "summary_zh_tw": "安可結束後介紹接下來一週的直播排程，並唸讀觀眾的 Super Chat 表達感謝。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b004",
+  "source_generated_at": "2026-12-14T06:00:00Z"
+}

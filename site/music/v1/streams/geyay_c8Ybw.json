@@ -1,0 +1,303 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "geyay_c8Ybw",
+  "channel_id": "UCS9uQI-jC3DE0L4IpXyvr6w",
+  "channel_name": "Kiryu Coco",
+  "group": "JP",
+  "member_status": "graduated",
+  "title": "【#地獄凸待ち】28万人記念！初凸待ち！来るまで歌い続けろ！うたへたココ氏の地獄歌枠【#桐生ココ】",
+  "published_at": "2020-04-11T13:09:49Z",
+  "duration_seconds": 3787,
+  "category": "endurance_karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Kiryu Coco"
+  ],
+  "stream_summary_zh_tw": "桐生可可 28 萬訂閱紀念首次「地獄突待（凸待ち）」企劃，規則為在有成員來電前必須持續唱歌，期間演唱〈残酷な天使のテーゼ〉、〈Beautiful World〉、兩度嘗試〈千本桜〉、〈Preserved Roses〉與〈We Are the World〉共6段歌唱，中間穿插多位 hololive 成員突襲通話祝賀。",
+  "track_count": 6,
+  "playable_track_count": 6,
+  "talk_chapter_count": 4,
+  "clip_count": 11,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_be9132c6fa",
+      "start_seconds": 235,
+      "end_seconds": 313,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "残酷な天使のテーゼ",
+      "title_canonical": "残酷な天使のテーゼ",
+      "original_artist": "高橋洋子",
+      "singers": [
+        "Kiryu Coco"
+      ],
+      "version_note": "途中まで",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_be35b72e44",
+      "start_seconds": 505,
+      "end_seconds": 680,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Beautiful World",
+      "title_canonical": "Beautiful World",
+      "original_artist": "宇多田ヒカル",
+      "singers": [
+        "Kiryu Coco"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_caaa1dac7a",
+      "start_seconds": 1237,
+      "end_seconds": 1344,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "千本桜",
+      "title_canonical": "千本桜",
+      "original_artist": "黒うさP",
+      "singers": [
+        "Kiryu Coco"
+      ],
+      "version_note": "凸待ち通話により中断",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_caaa1dac7a",
+      "start_seconds": 1645,
+      "end_seconds": 1699,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "千本桜",
+      "title_canonical": "千本桜",
+      "original_artist": "黒うさP",
+      "singers": [
+        "Kiryu Coco"
+      ],
+      "version_note": "リベンジ・凸待ち通話により中断",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_473da4e940",
+      "start_seconds": 2125,
+      "end_seconds": 2268,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Preserved Roses",
+      "title_canonical": "Preserved Roses",
+      "original_artist": "T.M.Revolution×水樹奈々",
+      "singers": [
+        "Kiryu Coco"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_9e70e63804",
+      "start_seconds": 3410,
+      "end_seconds": 3554,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "We Are the World",
+      "title_canonical": "We Are the World",
+      "original_artist": "USA for Africa",
+      "singers": [
+        "Kiryu Coco"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "hJBwWmM3v_I",
+          "title": "沒玩過也能看懂|兔子：四海皆一家、我們不應該互相攻擊!|也是兔田：(掏傢伙)抱歉了兄弟、但我真的很需要那個酷玩意!|We are the world【PM Park Vtuber剪輯】【兎田ぺこら】",
+          "channel_name": "PM Park【Vtuber剪輯】",
+          "published_at": null,
+          "duration_seconds": 872,
+          "source_start_seconds": 3410,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 230,
+      "title_zh_tw": "28萬訂閱紀念突待規則說明",
+      "summary_zh_tw": "慶祝頻道突破 28 萬訂閱，說明「在有人打電話進來前必須一直唱歌」的企劃規則。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1345,
+      "end_seconds": 1640,
+      "title_zh_tw": "突待通話與來賓祝賀",
+      "summary_zh_tw": "接聽成員突襲來電並進行祝賀互動，之後繼續待機唱歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 2270,
+      "end_seconds": 3405,
+      "title_zh_tw": "多位成員連續來電互動",
+      "summary_zh_tw": "接連與多位 hololive 成員通話聊天並接受點歌要求。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 3555,
+      "end_seconds": 3786,
+      "title_zh_tw": "感謝與直播收尾",
+      "summary_zh_tw": "感謝前來通話的成員與觀眾，為首次突待企劃畫下句點。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "HIXurBn94GE",
+      "title": "(ENG SUB) Coco visits Mio's stream when Mio is crying about her graduation",
+      "channel_name": "Iroha Translation",
+      "published_at": null,
+      "duration_seconds": 286,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Mpt-_dHz9uI",
+      "title": "桐生ココの凸待ちに初がらみのおかゆ凸?",
+      "channel_name": "ウグイス切り抜き",
+      "published_at": null,
+      "duration_seconds": 413,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "W5RbgVa8mJw",
+      "title": "ココ会長の記念凸待ちで、るしあいんぐりっしゅに点数つけてもらった!【桐生ココ/潤羽るしあ】",
+      "channel_name": "ホロライブ切り抜き / 灯clip",
+      "published_at": null,
+      "duration_seconds": 184,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "YXf6fcUiDY0",
+      "title": "[Uruha Rushia] Why rushia is Flat [Kiryu Coco, Hololive Eng, jpn Sub]]",
+      "channel_name": "Nexus [Vtuber Eng, Jpn Sub]",
+      "published_at": null,
+      "duration_seconds": 148,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "_IUCRmTxewM",
+      "title": "【桐生ココ/潤羽るしあ】会長記念枠に凸るしあ【ホロライブ切り抜き】",
+      "channel_name": "ば一ちゃるこれくしょん",
+      "published_at": null,
+      "duration_seconds": 424,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "c8HDavPHpC8",
+      "title": "【ENG SUB】Coco lost her mind when she met Okayu Senpai for the first time (Kiryu Coco/Nekomata Okayu)",
+      "channel_name": "Iroha Translation",
+      "published_at": null,
+      "duration_seconds": 422,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "gIYtZurQdaQ",
+      "title": "圧をかけるだけかけて去っていく難聴系ホロライブ運営えーちゃんと取り残される所属アイドル桐生ココ",
+      "channel_name": "ばーちゃるチャンネル",
+      "published_at": null,
+      "duration_seconds": 206,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ryfE0rrLwtU",
+      "title": "ホロライブ毎日切り抜きランキング【2020年4月11日】",
+      "channel_name": "ほぼ日刊ホロライブ",
+      "published_at": null,
+      "duration_seconds": 694,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "v7iiFcN5eI0",
+      "title": "Kiryu Coco teaches Uruha Rushia an Actual Normal English Greeting",
+      "channel_name": "StickNut",
+      "published_at": null,
+      "duration_seconds": 153,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "y2WTbTRy9HU",
+      "title": "(ENG SUB) Coco meets Mio for the first time 【Hololive】",
+      "channel_name": "Iroha Translation",
+      "published_at": null,
+      "duration_seconds": 187,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b111",
+  "source_generated_at": "2026-12-14T11:42:00Z"
+}

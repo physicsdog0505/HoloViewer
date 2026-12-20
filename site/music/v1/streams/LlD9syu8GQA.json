@@ -1,0 +1,270 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "LlD9syu8GQA",
+  "channel_id": "UCqm3BQLlJfvkTsX_hvm0UmA",
+  "channel_name": "Tsunomaki Watame",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】40万人を歌いながらみんなと見届け鯛！【角巻わため/ホロライブ４期生】",
+  "published_at": "2020-08-21T21:15:34Z",
+  "duration_seconds": 24049,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Tsunomaki Watame"
+  ],
+  "stream_summary_zh_tw": "角巻わため挑戰達成 40 萬訂閱的馬拉松歌回。前兩小時十三分鐘內演唱了《空色デイズ》、《タッチ》、《メランコリック》、《おすしのうた》、《ノーザンクロス》、《ミュージック・アワー》、《Catch You Catch Me》、《PERFECT HUMAN》改編版、《オリオンをなぞる》、《ハネウマライダー》、《ラック》以及自身原創曲《愛昧ショコラーテ》，期間還經歷了音訊同步測試與 OBS 重啟；後半段超過四小時則全是超級留言感謝與陪伴觀眾見證訂閱達標。",
+  "track_count": 14,
+  "playable_track_count": 14,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_aaa2cb58a6",
+      "start_seconds": 158,
+      "end_seconds": 388,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "空色デイズ",
+      "title_canonical": "空色デイズ",
+      "original_artist": "中川翔子",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_dd99a1863e",
+      "start_seconds": 961,
+      "end_seconds": 1137,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "タッチ",
+      "title_canonical": "タッチ",
+      "original_artist": "岩崎良美",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_24d684e0bc",
+      "start_seconds": 1410,
+      "end_seconds": 1470,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "メランコリック",
+      "title_canonical": "メランコリック",
+      "original_artist": "Junky feat. 鏡音リン",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "因 OBS 重啟中斷",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_24d684e0bc",
+      "start_seconds": 1885,
+      "end_seconds": 2103,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "メランコリック",
+      "title_canonical": "メランコリック",
+      "original_artist": "Junky feat. 鏡音リン",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "重唱完整版",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_5777f1ad52",
+      "start_seconds": 2602,
+      "end_seconds": 2800,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "おすしのうた",
+      "title_canonical": "おすしのうた",
+      "original_artist": "わため寿司",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_0a7e8aee66",
+      "start_seconds": 3115,
+      "end_seconds": 3355,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ノーザンクロス",
+      "title_canonical": "ノーザンクロス",
+      "original_artist": "シェリル・ノーム starring May'n",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_6a3e4b47b1",
+      "start_seconds": 3650,
+      "end_seconds": 3864,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ミュージック・アワー",
+      "title_canonical": "ミュージック・アワー",
+      "original_artist": "ポルノグラフィティ",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_22f5f4f105",
+      "start_seconds": 4294,
+      "end_seconds": 4395,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Catch You Catch Me",
+      "title_canonical": "Catch You Catch Me",
+      "original_artist": "グミ",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "第一段後中斷重試",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_22f5f4f105",
+      "start_seconds": 4462,
+      "end_seconds": 4643,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Catch You Catch Me",
+      "title_canonical": "Catch You Catch Me",
+      "original_artist": "グミ",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "重唱完整版",
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_bed2775d84",
+      "start_seconds": 5265,
+      "end_seconds": 5420,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "PERFECT HUMAN",
+      "title_canonical": "PERFECT HUMAN",
+      "original_artist": "RADIO FISH",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "I am a perfect sheep 改編版",
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_9400c5666c",
+      "start_seconds": 5736,
+      "end_seconds": 5965,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "オリオンをなぞる",
+      "title_canonical": "オリオンをなぞる",
+      "original_artist": "UNISON SQUARE GARDEN",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_857b43f983",
+      "start_seconds": 6771,
+      "end_seconds": 6975,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハネウマライダー",
+      "title_canonical": "ハネウマライダー",
+      "original_artist": "ポルノグラフィティ",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_c17e5b33d3",
+      "start_seconds": 7186,
+      "end_seconds": 7370,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ラック",
+      "title_canonical": "ラック",
+      "original_artist": "ポルノグラフィティ",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_7521039a58",
+      "start_seconds": 7746,
+      "end_seconds": 8005,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "愛昧ショコラーテ",
+      "title_canonical": "愛昧ショコラーテ",
+      "original_artist": "角巻わため",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 1230,
+      "end_seconds": 1310,
+      "title_zh_tw": "音訊同步測試",
+      "summary_zh_tw": "演唱完《タッチ》後測試伴奏與人聲的同步狀況。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 8005,
+      "end_seconds": 24047,
+      "title_zh_tw": "超級留言感謝與 40 萬訂閱見證",
+      "summary_zh_tw": "歌唱部分結束後進行長達四個多小時的超級留言感謝與雜談，與觀眾一同見證 40 萬訂閱達成。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b107",
+  "source_generated_at": "2026-12-14T11:00:00Z"
+}

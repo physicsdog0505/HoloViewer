@@ -1,0 +1,329 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "pnIli_xfMzc",
+  "channel_id": "UCFKOVgVbGmX65RxO3EtH3iw",
+  "channel_name": "Yukihana Lamy",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【#雪花ラミィ生誕3ⅮLIVE2026】『 BE BRAVER— 軌跡の先、光輝の彼方へ —』重大告知あり！！【 雪花ラミィ /ホロライブ】",
+  "published_at": "2026-11-15T13:05:58Z",
+  "duration_seconds": 3585,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "雪花ラミィ",
+    "鷹嶺ルイ",
+    "白銀ノエル",
+    "大空スバル",
+    "Aglio Olio e Peperoncino",
+    "桃鈴ねね",
+    "尾丸ポルカ",
+    "獅白ぼたん"
+  ],
+  "stream_summary_zh_tw": "雪花菈米（Yukihana Lamy）2026 年生誕 3D 紀念演唱會《BE BRAVER— 軌跡の先、光輝の彼方へ —》。以酒醉與健身搞笑組曲熱鬧開場，接著與鷹嶺露依、大空昴、白銀諾艾爾以及桃鈴音音、獅白牡丹、尾丸波爾卡（NEPOLABO）等多位來賓輪番共演，並在公開誕生日紀念周邊與新專輯情報後，首次現場演唱全新原創單曲〈Braver〉。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 6,
+  "clip_count": 7,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_4b97925175",
+      "start_seconds": 298,
+      "end_seconds": 470,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "よっぱらみゅ～じっく！",
+      "title_canonical": "よっぱらみゅ～じっく！",
+      "original_artist": "雪花ラミィ",
+      "singers": [
+        "Yukihana Lamy"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_48f6f2e378",
+      "start_seconds": 530,
+      "end_seconds": 762,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ラミィズバリバリワークアウト",
+      "title_canonical": "ラミィズバリバリワークアウト",
+      "original_artist": "雪花ラミィ",
+      "singers": [
+        "Yukihana Lamy"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_8c79da003e",
+      "start_seconds": 1004,
+      "end_seconds": 1180,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "無敵☆本気だサバイバー！",
+      "title_canonical": "無敵☆本気だサバイバー！",
+      "original_artist": "雪花ラミィ",
+      "singers": [
+        "Yukihana Lamy"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_634669d02d",
+      "start_seconds": 1230,
+      "end_seconds": 1462,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Fleur",
+      "title_canonical": "Fleur",
+      "original_artist": "雪花ラミィ",
+      "singers": [
+        "Yukihana Lamy"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_29452a0240",
+      "start_seconds": 1498,
+      "end_seconds": 1660,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Baby Don't Stop",
+      "title_canonical": "Baby Don't Stop",
+      "original_artist": "雪花ラミィ & 鷹嶺ルイ",
+      "singers": [
+        "Yukihana Lamy",
+        "Takane Lui"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_fe8a793828",
+      "start_seconds": 1706,
+      "end_seconds": 1910,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "あの日の僕らへ",
+      "title_canonical": "あの日の僕らへ",
+      "original_artist": "Blue Journey",
+      "singers": [
+        "Yukihana Lamy",
+        "Oozora Subaru",
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_6f2cf9db0e",
+      "start_seconds": 2125,
+      "end_seconds": 2350,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ブレイブリーダンス",
+      "title_canonical": "ブレイブリーダンス",
+      "original_artist": "雪花ラミィ × アーリオ・オーリオ・エ・ペペロンチーノ",
+      "singers": [
+        "雪花ラミィ",
+        "Aglio Olio e Peperoncino"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_482a728833",
+      "start_seconds": 2576,
+      "end_seconds": 2760,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "明日への境界線",
+      "title_canonical": "明日への境界線",
+      "original_artist": "雪花ラミィ",
+      "singers": [
+        "雪花ラミィ",
+        "桃鈴ねね",
+        "尾丸ポルカ",
+        "獅白ぼたん"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "eL36V9Dy1w4",
+          "title": "以五人隊形來演唱明日への境界線的NePoLaBo #vtuber #hololive中文翻譯",
+          "channel_name": "Hololive台灣應援烤肉屋",
+          "published_at": null,
+          "duration_seconds": 16,
+          "source_start_seconds": 2576,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_778bbbdcf0",
+      "start_seconds": 3260,
+      "end_seconds": 3460,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Braver",
+      "title_canonical": "Braver",
+      "original_artist": "雪花ラミィ",
+      "singers": [
+        "Yukihana Lamy"
+      ],
+      "version_note": "新曲初公開",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 298,
+      "title_zh_tw": "開場倒數與舞台序幕",
+      "summary_zh_tw": "演唱會正式揭開序幕並進入第一首開場曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 762,
+      "end_seconds": 1004,
+      "title_zh_tw": "MC1：舞台機關與雪民氣球介紹",
+      "summary_zh_tw": "介紹本次生日演唱會主題標籤、華麗的生日舞台佈置與隱藏的雪民氣球細節。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1910,
+      "end_seconds": 2125,
+      "title_zh_tw": "MC2：上半場曲目與來賓回顧",
+      "summary_zh_tw": "回顧貢多拉舞台演出、與鷹嶺露依的雙人曲，以及與大空昴、白銀諾艾爾共演〈あの日の僕らへ〉的回憶。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2350,
+      "end_seconds": 2576,
+      "title_zh_tw": "ペペロンチーノ驚喜祝賀影片",
+      "summary_zh_tw": "播放合作音樂人ペペロンチーノ（アーリオ・オーリオ・エ・ペペロンチーノ）錄製的生日祝賀 VTR。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2760,
+      "end_seconds": 3260,
+      "title_zh_tw": "NEPOLABO 慶生與生日周邊／新曲告知",
+      "summary_zh_tw": "桃鈴音音、尾丸波爾卡與獅白牡丹登場獻上生日蛋糕，共同介紹 2026 誕生日紀念周邊、專輯資訊與新曲〈Braver〉情報。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 3460,
+      "end_seconds": 3585,
+      "title_zh_tw": "結尾致謝與後續預告",
+      "summary_zh_tw": "感謝觀眾收看並預告〈Braver〉MV 首播、五期生會限連動以及 11 月 29 日的重要約定。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "3StJHr6UA2A",
+      "title": "生誕祭で初めての試み!秘密だったけど秘密じゃ無くなったw【#雪花ラミィ切り抜き】",
+      "channel_name": "じゅけ【月干 月蔵】",
+      "published_at": null,
+      "duration_seconds": 98,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "AQTH6r37O2E",
+      "title": "菈米生日live背景出現熟悉的兩人⋯ #vtuber #hololive中文翻譯",
+      "channel_name": "Hololive台灣應援烤肉屋",
+      "published_at": null,
+      "duration_seconds": 19,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "AqGTtm1JuUU",
+      "title": "Subaru Nearly Died Trying to Sing Aqua's Part😭【Hololive】",
+      "channel_name": "Sanest Tamanegi",
+      "published_at": null,
+      "duration_seconds": 165,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "LAwDXWv__OY",
+      "title": "開場的五道光…NePoLaBo合唱「明日への境界線」 #hololive #hololive中文 #hololive精華 #vtuber中文  #雪花ラミィ #桃鈴ねね #尾丸ポルカ #獅白ぼたん",
+      "channel_name": "【再D一個就好】DDKayoの雑魚翻訳ch.",
+      "published_at": null,
+      "duration_seconds": 52,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "S8APlVTwYME",
+      "title": "看了拉米的生日演唱會有感而發的角角!【Δ.DELUTAYA】【Vtuber遜炮中翻】",
+      "channel_name": "NENE社長の遜炮事務所Δ_所長",
+      "published_at": null,
+      "duration_seconds": 533,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "eCSyq0rmuXw",
+      "title": "ラミィさんが生誕祭2026を振り返ったそうです【#雪花ラミィ切り抜き】",
+      "channel_name": "じゅけ【月干 月蔵】",
+      "published_at": null,
+      "duration_seconds": 292,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w1-b002",
+  "source_generated_at": "2026-12-13T16:55:00Z"
+}

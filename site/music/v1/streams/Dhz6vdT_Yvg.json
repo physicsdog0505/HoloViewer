@@ -1,0 +1,359 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "Dhz6vdT_Yvg",
+  "channel_id": "UC6eWCld0KwmyHFbAqK3V-Rw",
+  "channel_name": "Hakui Koyori",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【Singing】独り紅白歌合戦！！審査員は画面の前のキミ！！ #こより独り紅白 【博衣こより/ホロライブ】",
+  "published_at": "2021-12-31T11:14:30Z",
+  "duration_seconds": 13860,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Hakui Koyori"
+  ],
+  "stream_summary_zh_tw": "博衣小夜璃於 2021 年除夕舉辦的「一人紅白歌合戰」特別歌枠，由觀眾擔任評審並分組對決。上半場交替演唱白組與紅組共十六首歌曲，包含〈HOT LIMIT〉、〈ETERNAL BLAZE〉、〈Lemon〉、〈神っぽいな〉、〈オリオンをなぞる〉、〈スパークル〉、〈天城越え〉、〈メリッサ〉、〈天体観測〉與〈コネクト〉等經典曲目，最終紅組以 71% 得票率獲勝；下半場則進行長達約兩小時的 Superchat 感謝與跨年閒聊。",
+  "track_count": 16,
+  "playable_track_count": 16,
+  "talk_chapter_count": 4,
+  "clip_count": 3,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_f3b781ecda",
+      "start_seconds": 532,
+      "end_seconds": 763,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "HOT LIMIT",
+      "title_canonical": "HOT LIMIT",
+      "original_artist": "T.M.Revolution",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": "白組第 1 曲（伴奏中途切斷）",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_77179301cf",
+      "start_seconds": 785,
+      "end_seconds": 1090,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ETERNAL BLAZE",
+      "title_canonical": "ETERNAL BLAZE",
+      "original_artist": "水樹奈々",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": "紅組第 1 曲（伴奏中途切斷）",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_d081b08393",
+      "start_seconds": 1241,
+      "end_seconds": 1516,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Lemon",
+      "title_canonical": "Lemon",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": "白組第 2 曲",
+      "clips": [
+        {
+          "clip_video_id": "5gRQ0HRA-Uk",
+          "title": "【博衣こより歌回剪輯】  博衣こより-Lemon| Hololive Sings【中日羅馬拼音字幕】",
+          "channel_name": "ハイブリッド焼肉屋",
+          "published_at": null,
+          "duration_seconds": 277,
+          "source_start_seconds": 1241,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_5e0da97141",
+      "start_seconds": 1594,
+      "end_seconds": 1810,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "神っぽいな",
+      "title_canonical": "神っぽいな",
+      "original_artist": "ピノキオピー",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": "紅組第 2 曲",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_9400c5666c",
+      "start_seconds": 1874,
+      "end_seconds": 2146,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "オリオンをなぞる",
+      "title_canonical": "オリオンをなぞる",
+      "original_artist": "UNISON SQUARE GARDEN",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": "白組第 3 曲",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_ab5df6e50f",
+      "start_seconds": 2178,
+      "end_seconds": 2419,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "気まぐれロマンティック",
+      "title_canonical": "気まぐれロマンティック",
+      "original_artist": "いきものがかり",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": "紅組第 3 曲",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_acdcf15790",
+      "start_seconds": 2514,
+      "end_seconds": 2878,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "スパークル",
+      "title_canonical": "スパークル",
+      "original_artist": "RADWIMPS",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": "白組第 4 曲",
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_ca7bdbbcdd",
+      "start_seconds": 2965,
+      "end_seconds": 3219,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "天城越え",
+      "title_canonical": "天城越え",
+      "original_artist": "石川さゆり",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": "紅組第 4 曲",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_d541b66577",
+      "start_seconds": 3474,
+      "end_seconds": 3675,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "シャカビーチ〜Laka Laka La〜",
+      "title_canonical": "シャカビーチ〜Laka Laka La〜",
+      "original_artist": "UVERworld",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": "白組第 5 曲",
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_bb6146dc66",
+      "start_seconds": 3741,
+      "end_seconds": 3939,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ルマ",
+      "title_canonical": "ルマ",
+      "original_artist": "かいりきベア feat. 初音ミク",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": "紅組第 5 曲",
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_d1886bcc4c",
+      "start_seconds": 3988,
+      "end_seconds": 4252,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "メリッサ",
+      "title_canonical": "メリッサ",
+      "original_artist": "ポルノグラフィティ",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": "白組第 6 曲",
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_611b8e0241",
+      "start_seconds": 4366,
+      "end_seconds": 4573,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ゴーストルール",
+      "title_canonical": "ゴーストルール",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": "紅組第 6 曲",
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_bec33f6808",
+      "start_seconds": 4733,
+      "end_seconds": 5019,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "白い恋人達",
+      "title_canonical": "白い恋人達",
+      "original_artist": "桑田佳祐",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": "白組第 7 曲",
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_1f041d138e",
+      "start_seconds": 5111,
+      "end_seconds": 5378,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "だから僕は音楽を辞めた",
+      "title_canonical": "だから僕は音楽を辞めた",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": "紅組第 7 曲",
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_bf8a36a912",
+      "start_seconds": 5467,
+      "end_seconds": 5729,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "天体観測",
+      "title_canonical": "天体観測",
+      "original_artist": "BUMP OF CHICKEN",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": "白組第 8 曲",
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_a3bffa7d2a",
+      "start_seconds": 5814,
+      "end_seconds": 6104,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "コネクト",
+      "title_canonical": "コネクト",
+      "original_artist": "ClariS",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": "紅組第 8 曲",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 532,
+      "title_zh_tw": "開場問候與一人紅白規則說明",
+      "summary_zh_tw": "向觀眾打招呼並介紹一人紅白歌合戰的分組對決玩法與評分方式。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3219,
+      "end_seconds": 3474,
+      "title_zh_tw": "中場投票結果發表",
+      "summary_zh_tw": "公布上半場觀眾投票結果，紅組以 65% 暫時領先白組的 34%。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 6104,
+      "end_seconds": 6810,
+      "title_zh_tw": "最終投票結果與勝負發表",
+      "summary_zh_tw": "統計觀眾投票後宣布紅組以 71% 對 28% 獲勝，並發表感言。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 6810,
+      "end_seconds": 13859,
+      "title_zh_tw": "Superchat 感謝與跨年長談",
+      "summary_zh_tw": "依序唸讀觀眾的 Superchat 留言並分享年末感想與感謝。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "WensxYzPSY4",
+      "title": "【ホロメンとあの頃に戻れる】懐メロシリーズ・Part3〈00年・01年〉",
+      "channel_name": "ホロライブゲーマーズ【切り抜き】",
+      "published_at": null,
+      "duration_seconds": 7891,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "rM1Vzk4b58c",
+      "title": "Koyori talks about not achieving her goal and wanting to do better 【ENG SUB】",
+      "channel_name": "Hax Translations",
+      "published_at": null,
+      "duration_seconds": 271,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b059",
+  "source_generated_at": "2026-12-14T10:20:00Z"
+}

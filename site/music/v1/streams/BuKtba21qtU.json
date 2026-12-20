@@ -1,0 +1,326 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "BuKtba21qtU",
+  "channel_id": "UCp6993wxpyDPHUpavwDFqgg",
+  "channel_name": "Tokino Sora",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【Song/歌枠】歌ったりコラボ放送の告知したりする。【#ときのそら生放送 】",
+  "published_at": "2023-05-10T13:52:03Z",
+  "duration_seconds": 5701,
+  "category": "collab_karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Tokino Sora"
+  ],
+  "stream_summary_zh_tw": "ときのそら的單人歌回兼聯動公告直播，上半場多選唱 AKB48、乃木坂46 等偶像團體名曲與適合自己聲線的歌曲，中段正式公告 5 月 15 日將與五位成員在 Minecraft 進行六人聯動建造生日蛋糕，下半場則帶來多首升調挑戰與搖滾流行曲，共演唱 12 首曲目（含一段原創曲清唱）。",
+  "track_count": 12,
+  "playable_track_count": 12,
+  "talk_chapter_count": 13,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_83bbb48bff",
+      "start_seconds": 405,
+      "end_seconds": 690,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "恋するフォーチュンクッキー / The Fall-in-Love Fortune Cookie - AKB48",
+      "title_canonical": "恋するフォーチュンクッキー",
+      "original_artist": "AKB48",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_70888995e0",
+      "start_seconds": 849,
+      "end_seconds": 1118,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "インフルエンサー / influencer - 乃木坂46",
+      "title_canonical": "インフルエンサー",
+      "original_artist": "乃木坂46",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_91f4116a5e",
+      "start_seconds": 1265,
+      "end_seconds": 1563,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "サヨナラの意味 / The meaning of Good-bye - 乃木坂46",
+      "title_canonical": "サヨナラの意味",
+      "original_artist": "乃木坂46",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_c53c74a0c6",
+      "start_seconds": 1744,
+      "end_seconds": 2048,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "LOVEマシーン / LOVE machine",
+      "title_canonical": "LOVEマシーン",
+      "original_artist": "モーニング娘。",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_8793696e75",
+      "start_seconds": 2223,
+      "end_seconds": 2524,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "世界は恋に落ちている / The World is Falling in Love - CHiCO with HoneyWorks",
+      "title_canonical": "世界は恋に落ちている",
+      "original_artist": "CHiCO with HoneyWorks",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_c97455c07e",
+      "start_seconds": 2700,
+      "end_seconds": 3008,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "手紙 〜拝啓 十五の君へ〜 / Letter: Greetings to a 15 Year Old - アンジェラ・アキ",
+      "title_canonical": "手紙 〜拝啓 十五の君へ〜",
+      "original_artist": "アンジェラ・アキ",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_ea15c1ab41",
+      "start_seconds": 3100,
+      "end_seconds": 3125,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ピッとして！マーマレード（アカペラ）",
+      "title_canonical": "ピッとして！マーマレード",
+      "original_artist": "ときのそら",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": "アカペラ",
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_ad1241f66d",
+      "start_seconds": 3630,
+      "end_seconds": 3881,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "さよならエレジー / Goodbye elegy - 菅田将暉",
+      "title_canonical": "さよならエレジー",
+      "original_artist": "菅田将暉",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_7843396677",
+      "start_seconds": 4016,
+      "end_seconds": 4243,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "まちがいさがし / Find Mistakes - 菅田将暉",
+      "title_canonical": "まちがいさがし",
+      "original_artist": "菅田将暉",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": "升調演唱（+4）",
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_01fa37e5d4",
+      "start_seconds": 4401,
+      "end_seconds": 4653,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "only my railgun - FripSide",
+      "title_canonical": "only my railgun",
+      "original_artist": "fripSide",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": "升調演唱（+6）",
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_ce5ba02439",
+      "start_seconds": 4772,
+      "end_seconds": 5065,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "キラキラ / Kira-Kira - aiko",
+      "title_canonical": "キラキラ",
+      "original_artist": "aiko",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_fd9f635288",
+      "start_seconds": 5270,
+      "end_seconds": 5472,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ダーリンダンス / Darling Dance / かいりきベア",
+      "title_canonical": "ダーリンダンス",
+      "original_artist": "かいりきベア",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": "升調演唱",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 405,
+      "title_zh_tw": "開場音控與今日選曲方向",
+      "summary_zh_tw": "慶幸開台前及時發現爆音並修正，表示今天想悠閒地唱些偶像歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 690,
+      "end_seconds": 849,
+      "title_zh_tw": "歌詞顯示習慣與下首預告",
+      "summary_zh_tw": "聊到自己看卡拉 OK 四行歌詞的習慣，準備演唱乃木坂46 的歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1118,
+      "end_seconds": 1265,
+      "title_zh_tw": "偶像愛曲與合唱音軌",
+      "summary_zh_tw": "表示《インフルエンサー》與《サヨナラの意味》是自己的拿手愛曲，順勢接著演唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1563,
+      "end_seconds": 1744,
+      "title_zh_tw": "搜尋其他偶像歌曲",
+      "summary_zh_tw": "在伴奏庫中翻找其他偶像曲，決定嘗試演唱還沒練熟的《LOVEマシーン》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2048,
+      "end_seconds": 2223,
+      "title_zh_tw": "練習檢討與聲線選曲",
+      "summary_zh_tw": "笑稱不事先練習果然不行，接著挑選適合自己聲音的《世界は恋に落ちている》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2524,
+      "end_seconds": 2700,
+      "title_zh_tw": "紀念日預告與合唱名曲",
+      "summary_zh_tw": "預告約 10 至 11 天後的紀念直播，並準備首次在歌回演唱《手紙》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 3008,
+      "end_seconds": 3100,
+      "title_zh_tw": "音樂高中合唱課回憶",
+      "summary_zh_tw": "分享以前音樂高中合唱課曾唱過這首歌，並提到因找不到自己的原創曲伴奏而清唱副歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 3125,
+      "end_seconds": 3630,
+      "title_zh_tw": "5月15日 Minecraft 六人聯動公告",
+      "summary_zh_tw": "正式宣布 5 月 15 日 19:00 將與五位夥伴一起在 Minecraft 建造大型生日蛋糕，之後切換唱《さよならエレジー》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 3881,
+      "end_seconds": 4016,
+      "title_zh_tw": "延續菅田將暉曲目",
+      "summary_zh_tw": "因喜愛這類低音域歌曲，決定將《まちがいさがし》升四個半音來挑戰。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 4243,
+      "end_seconds": 4401,
+      "title_zh_tw": "音域感言與《only my railgun》升調",
+      "summary_zh_tw": "表示男歌手最低音還是有點吃力，下一首改升六個半音挑戰。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 4653,
+      "end_seconds": 4772,
+      "title_zh_tw": "會員 ASMR 製作近況與 aiko 介紹",
+      "summary_zh_tw": "分享正在剪輯無 BGM 的會員限定影片，並準備挑戰難度高的 aiko《キラキラ》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 12,
+      "start_seconds": 5065,
+      "end_seconds": 5270,
+      "title_zh_tw": "最終曲《ダーリンダンス》升調雪恥",
+      "summary_zh_tw": "說明之前無法調 Key 很難唱，這次決定升 Key 來演唱並預告 13 日的四人聯動。",
+      "clips": []
+    },
+    {
+      "chapter_index": 13,
+      "start_seconds": 5472,
+      "end_seconds": 5700,
+      "title_zh_tw": "結尾致謝與未來規劃",
+      "summary_zh_tw": "感謝觀眾與即時翻譯的幫忙，聊起想重開英文學習實況並道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b021",
+  "source_generated_at": "2026-12-14T09:55:00Z"
+}

@@ -1,0 +1,190 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "XFZ0qKdWxuA",
+  "channel_id": "UCQ0UDLQCjY0rmuxCDE38FGg",
+  "channel_name": "Natsuiro Matsuri",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】どんな夜をおすごしですか？【ホロライブ/夏色まつり】",
+  "published_at": "2021-09-17T16:02:57Z",
+  "duration_seconds": 5777,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Natsuiro Matsuri"
+  ],
+  "stream_summary_zh_tw": "夏色祭的夜晚情感抒情歌回。前半段誠摯獻唱〈YELL〉、〈さよならミッドナイト〉、〈いのちの名前〉、〈二息歩行〉、〈ハロ/ハワユ〉、〈ヒロイン育成計画〉、〈アイロニ〉、〈心做し〉與〈世界は恋に落ちている〉共九首歌曲，後半段進行約二十五分鐘的 Super Chat 感謝唸讀。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_28245f725a",
+      "start_seconds": 399,
+      "end_seconds": 726,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "YELL",
+      "title_canonical": "YELL",
+      "original_artist": "いきものがかり",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_cb371f6f85",
+      "start_seconds": 1024,
+      "end_seconds": 1350,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "さよならミッドナイト",
+      "title_canonical": "さよならミッドナイト",
+      "original_artist": "大柴広己 (もじゃ)",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_a0a2d2078c",
+      "start_seconds": 1481,
+      "end_seconds": 1694,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "いのちの名前",
+      "title_canonical": "いのちの名前",
+      "original_artist": "木村弓",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_39e7dd20ee",
+      "start_seconds": 1841,
+      "end_seconds": 2033,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "二息歩行",
+      "title_canonical": "二息歩行",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_55c70dad17",
+      "start_seconds": 2155,
+      "end_seconds": 2425,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ハロ/ハワユ",
+      "title_canonical": "ハロ/ハワユ",
+      "original_artist": "ナノウ (ほえほえP)",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_30827707b4",
+      "start_seconds": 2545,
+      "end_seconds": 2743,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ヒロイン育成計画",
+      "title_canonical": "ヒロイン育成計画",
+      "original_artist": "HoneyWorks feat. 涼海ひより (CV：水瀬いのり)",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_72bbc024fe",
+      "start_seconds": 2903,
+      "end_seconds": 3106,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "アイロニ",
+      "title_canonical": "アイロニ",
+      "original_artist": "すこっぷ",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_4743f79db4",
+      "start_seconds": 3182,
+      "end_seconds": 3448,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "心做し",
+      "title_canonical": "心做し",
+      "original_artist": "蝶々P",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_8793696e75",
+      "start_seconds": 3709,
+      "end_seconds": 4018,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "世界は恋に落ちている",
+      "title_canonical": "世界は恋に落ちている",
+      "original_artist": "CHiCO with HoneyWorks",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 399,
+      "title_zh_tw": "開場問候",
+      "summary_zh_tw": "夏色祭問候觀眾並準備進行夜晚歌回。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 4296,
+      "end_seconds": 5776,
+      "title_zh_tw": "Super Chat 感謝唸讀",
+      "summary_zh_tw": "結束歌唱環節後唸讀觀眾的 Super Chat 並聊近況。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b070",
+  "source_generated_at": "2026-12-14T09:20:00Z"
+}

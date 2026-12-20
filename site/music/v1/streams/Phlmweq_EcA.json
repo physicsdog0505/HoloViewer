@@ -1,0 +1,775 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "Phlmweq_EcA",
+  "channel_id": "UC7fk0CB07ly8oSl0aqKkqFg",
+  "channel_name": "Nakiri Ayame",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】うたう余　※歌のリハビリします",
+  "published_at": "2021-07-31T14:11:17Z",
+  "duration_seconds": 4851,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Nakiri Ayame"
+  ],
+  "stream_summary_zh_tw": "本場為百鬼綾目的歌唱復健歌回，開場先分享即將於 8 月 28 日與白銀諾艾爾共演的 VR 演唱會《Cinderella switch》消息並進行麥克風測試，隨後演唱 10 首涵蓋動畫主題曲、J-POP 與網路熱門曲的作品，曲風從熱血搖滾到抒情慢歌皆有收錄。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 2,
+  "clip_count": 43,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_7947ed93e2",
+      "start_seconds": 794,
+      "end_seconds": 995,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Kaibutsu (Monster)",
+      "title_canonical": "怪物",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_77179301cf",
+      "start_seconds": 1219,
+      "end_seconds": 1527,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ETERNAL BLAZE",
+      "title_canonical": "ETERNAL BLAZE",
+      "original_artist": "水樹奈々",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "FY2GKkNmGT0",
+          "title": "【Romaji lyrics】ETERNAL BLAZE・水樹奈々(mizuki nana)【Nakiri Ayame/stream(2021/7/31)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 318,
+          "source_start_seconds": 1219,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_9bddc63cd4",
+      "start_seconds": 1644,
+      "end_seconds": 1929,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Grip!",
+      "title_canonical": "Grip!",
+      "original_artist": "Every Little Thing",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "-X62jyvtFlA",
+          "title": "【Romaji lyrics】Grip!・Every Little Thing【Nakiri Ayame/stream(2021/7/31)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 286,
+          "source_start_seconds": 1644,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_5a2c63ecbb",
+      "start_seconds": 2066,
+      "end_seconds": 2324,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Yoru ni Kakeru",
+      "title_canonical": "夜に駆ける",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "5jwZDxQGauQ",
+          "title": "【中日字幕】夜に駆ける【百鬼あやめ/百鬼綾目/Nakiri Ayame/ホロライブ/Hololive】【音源重製/Remastered】【Vtuber 中文翻譯】",
+          "channel_name": "Fir3k0",
+          "published_at": null,
+          "duration_seconds": 269,
+          "source_start_seconds": 2066,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_ba0359d16e",
+      "start_seconds": 2496,
+      "end_seconds": 2700,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Tada Kimi ni Hare",
+      "title_canonical": "ただ君に晴れ",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "1HaCcviRKsw",
+          "title": "【百鬼あやめ】ヨルシカ『ただ君に晴れ』【歌枠/中日字幕】【百鬼綾目】",
+          "channel_name": "Claudia Li [Holo翻譯站]",
+          "published_at": null,
+          "duration_seconds": 205,
+          "source_start_seconds": 2496,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "SxdwVANyuQY",
+          "title": "【中日字幕】ただ君に晴れ【百鬼あやめ/百鬼綾目/Nakiri Ayame/ホロライブ/Hololive】【音源重製/Remastered】【Vtuber 中文翻譯】",
+          "channel_name": "Fir3k0",
+          "published_at": null,
+          "duration_seconds": 206,
+          "source_start_seconds": 2496,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "wP6virxKx0s",
+          "title": "【歌詞付き】ただ君に晴れ(tadakiminihare)・ヨルシカ(yorushika)【百鬼あやめ/歌枠(2021/7/31)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 204,
+          "source_start_seconds": 2496,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_cc7f64db8d",
+      "start_seconds": 2764,
+      "end_seconds": 2985,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Togetsu-kyō (Kimi Omou)",
+      "title_canonical": "渡月橋 〜君 想ふ〜",
+      "original_artist": "倉木麻衣",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "-uapRarw24s",
+          "title": "【歌詞付き】渡月橋〜君想ふ〜(Togetsukyou〜KimiOmofu〜)・倉木麻衣(KurakiMai)【百鬼あやめ/歌枠(2021/7/31)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 241,
+          "source_start_seconds": 2764,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "7CGsguSu7ic",
+          "title": "【百鬼あやめ】名偵探柯南：唐紅的戀歌 主題曲『渡月橋 ~君想ふ~』【歌枠/中日字幕】【百鬼綾目】",
+          "channel_name": "Claudia Li [Holo翻譯站]",
+          "published_at": null,
+          "duration_seconds": 242,
+          "source_start_seconds": 2764,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_eadcef733e",
+      "start_seconds": 3165,
+      "end_seconds": 3425,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Ring of Fortune",
+      "title_canonical": "Ring of Fortune",
+      "original_artist": "佐々木恵梨",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "D-6tCTy_Y_o",
+          "title": "【歌詞付き】Ring of Fortune・佐々木恵梨(sasakieri)【百鬼あやめ/歌枠(2021/7/31)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 266,
+          "source_start_seconds": 3165,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_de031500d0",
+      "start_seconds": 3655,
+      "end_seconds": 3850,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "S'il Vous President",
+      "title_canonical": "シル・ヴ・プレジデント",
+      "original_artist": "P丸様。",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "BUXgRsH2gj0",
+          "title": "【歌詞付き】シル・ヴ・プレジデント(S'il Vous President)・P丸様。(Pmarusama)【百鬼あやめ/歌枠(2021/7/31)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 193,
+          "source_start_seconds": 3655,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "QBc06G5uOUg",
+          "title": "お嬢の歌う『シル・ヴ・プレジデント』がかわ余すぎる!!【百鬼あやめ】【歌ってみた】",
+          "channel_name": "ビーバー【Vtuber切り抜き】",
+          "published_at": null,
+          "duration_seconds": 195,
+          "source_start_seconds": 3655,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_4db6d11103",
+      "start_seconds": 3951,
+      "end_seconds": 4198,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Doutankyohi",
+      "title_canonical": "同担☆拒否",
+      "original_artist": "HoneyWorks feat. ちゅーたん",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "1WDqzpDVOQE",
+          "title": "【歌詞付き】同担☆拒否(Doutan☆kyohi)・HoneyWorks【百鬼あやめ/歌枠(2021/7/31)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 250,
+          "source_start_seconds": 3951,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_25c6c49a8c",
+      "start_seconds": 4400,
+      "end_seconds": 4685,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Dry Flower",
+      "title_canonical": "ドライフラワー",
+      "original_artist": "優里",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "ehPZxtvZFyY",
+          "title": "【歌詞付き】ドライフラワー(Dried flower)・優里(yuuri)【百鬼あやめ/歌枠(2021/7/31)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 284,
+          "source_start_seconds": 4400,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 149,
+      "end_seconds": 790,
+      "title_zh_tw": "開場問候、VR 演唱會告知與試音",
+      "summary_zh_tw": "宣布與白銀諾艾爾共演的《Cinderella switch》活動並進行麥克風與混響調整。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 4685,
+      "end_seconds": 4772,
+      "title_zh_tw": "安可話題與結尾道別",
+      "summary_zh_tw": "分享久違開唱的心得並向觀眾道別結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "-IZFMxwaMUU",
+      "title": "お嬢のかわ余44連発【百鬼あやめ/ホロライブ切り抜き/hololive】",
+      "channel_name": "Vつべの助かる切り抜き",
+      "published_at": null,
+      "duration_seconds": 912,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "0eCZlYxVsK0",
+      "title": "Ayame is surprised when she sees herself on TikTok [Eng sub]",
+      "channel_name": "LachsBoySubs",
+      "published_at": null,
+      "duration_seconds": 17,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "2Mn4emwmmpo",
+      "title": "【かわ余】なんでこんなに可愛い!?百鬼あやめのかわ余まとめ!!その3【ホロライブ/切り抜き/Vtuber/かわ余】",
+      "channel_name": "ホロライブ切り抜き・憩いのひととき",
+      "published_at": null,
+      "duration_seconds": 689,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "3R9hD7wTQSg",
+      "title": "Ayame being Ayame forgetting to start her stream [Eng sub]",
+      "channel_name": "LachsBoySubs",
+      "published_at": null,
+      "duration_seconds": 42,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "3xZoQOT9-l8",
+      "title": "【Hololive】Yorushika和Yoasobi 傻傻分不清的大小姐【百鬼あやめ/百鬼綾目】",
+      "channel_name": "米凱胡烤起來【ミケフ切り抜きch】",
+      "published_at": null,
+      "duration_seconds": 103,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "5DAWz8J6pMc",
+      "title": "【百鬼あやめ】2021年のかわ余&面白シーン総まとめ!【ホロライブ/切り抜き】",
+      "channel_name": "百鬼あやめ切り抜きCh",
+      "published_at": null,
+      "duration_seconds": 1221,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "5X6yFcqXNU0",
+      "title": "【中日字幕】渡月橋 ~君 想ふ~【百鬼あやめ/百鬼綾目/Nakiri Ayame/ホロライブ/Hololive】【音源重製/Remastered】【Vtuber 中文翻譯】",
+      "channel_name": "Fir3k0",
+      "published_at": null,
+      "duration_seconds": 241,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "6SSZAKPQBBI",
+      "title": "【百鬼あやめ】YOASOBI『夜に駆ける』【歌枠/中日字幕】【百鬼綾目】",
+      "channel_name": "Claudia Li [Holo翻譯站]",
+      "published_at": null,
+      "duration_seconds": 268,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "7z4rjgToGKI",
+      "title": "🔶 Ayame se ve a ella misma en Tiktok y se sorprende",
+      "channel_name": "SimpNation Vtuber [Sub-es]",
+      "published_at": null,
+      "duration_seconds": 49,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "8GMpjQ17kOs",
+      "title": "パスタ食った報告でゲラるお嬢【ホロライブ/切り抜き/VTuber/ 百鬼あやめ 】",
+      "channel_name": "ホロライブ切り抜き・憩いのひととき",
+      "published_at": null,
+      "duration_seconds": 12,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "BB-D5X2Zvxw",
+      "title": "お嬢のかわ余100連発【百鬼あやめ/ホロライブ 切り抜き/hololive】",
+      "channel_name": "Vつべの助かる切り抜き",
+      "published_at": null,
+      "duration_seconds": 1676,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "EdkNRtLE8IY",
+      "title": "Ayame sees herself on Tiktok and gets surprised【Hololive | Eng Sub 】",
+      "channel_name": "Yunaユナ Ch",
+      "published_at": null,
+      "duration_seconds": 40,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Fytg6ChMNZg",
+      "title": "【Romaji lyrics】怪物(Monster)・YOASOBI【Nakiri Ayame/stream(2021/7/31)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 209,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "IJazcDRHzQk",
+      "title": "【ホロライブ/切り抜き】7月のかわ余&見どころシーンまとめ!",
+      "channel_name": "百鬼あやめ切り抜きCh",
+      "published_at": null,
+      "duration_seconds": 272,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "JNa9M3hQtwI",
+      "title": "【ホロライブ/切り抜き】急なアクシデントでも秒で解決して有能さを見せつけるお嬢",
+      "channel_name": "百鬼あやめ切り抜きCh",
+      "published_at": null,
+      "duration_seconds": 97,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Ke11zdymfig",
+      "title": "【MMD】夜に駆ける - YOASOBI【百鬼あやめ/Nakiri Ayame/百鬼綾目】【歌詞中文翻譯】",
+      "channel_name": "Fir3k0",
+      "published_at": null,
+      "duration_seconds": 269,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Lza_IIB4LuU",
+      "title": "つられる?ホロライブ30人のかわいいあくびまとめ【睡眠導入(仮)/切り抜き/hololive】",
+      "channel_name": "Vつべの助かる切り抜き",
+      "published_at": null,
+      "duration_seconds": 601,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "QfZbTe7dkQ4",
+      "title": "【歌詞付き】夜に駆ける(yorunikakeru)・YOASOBI【百鬼あやめ/歌枠(2021/7/31)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 268,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "TEVriMjRPdY",
+      "title": "余也會被自己嚇到  #vtuber  #百鬼綾目 #百鬼あやめ切り抜き",
+      "channel_name": "江玉",
+      "published_at": null,
+      "duration_seconds": 17,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "TJRtFmetL2I",
+      "title": "【ホロライブ/切り抜き】突然TikTokに現れる自分にビックリして、オラついてしまうお嬢",
+      "channel_name": "百鬼あやめ切り抜きCh",
+      "published_at": null,
+      "duration_seconds": 68,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "VL0SKa7yS-s",
+      "title": "【20210731】【百鬼あやめ】歌回剪輯片段 YOASOBI「怪物」無中文字幕",
+      "channel_name": "阿尼ch.【烤肉Man&VTyper】",
+      "published_at": null,
+      "duration_seconds": 214,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "WQ5AwglYKfs",
+      "title": "『あやめはいいお嫁さんになる』お嬢の手料理の素晴らしさを語るミオママ【大神ミオ/百鬼あやめ/朝ミオ/ホロライブ切り抜き】",
+      "channel_name": "ホロライブ切り抜きSAI【Vtuber切り抜き】",
+      "published_at": null,
+      "duration_seconds": 190,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "eyXtUHma-xY",
+      "title": "【Hololive JP】yoasobi - 怪物 Cover by 【百鬼あやめ】展現歌聲的鬼神",
+      "channel_name": "夜舞的Vtuber搞笑精華",
+      "published_at": null,
+      "duration_seconds": 210,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "f-IacKEY_Qo",
+      "title": "【7月第5週】今週のホロライブセンシティブまとめ【2021年7月25日(日)〜7月31日(土)/hololive】",
+      "channel_name": "Vつべの助かる切り抜き",
+      "published_at": null,
+      "duration_seconds": 794,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "i2cfKp92_o4",
+      "title": "【Hololive JP】Keimutan Ayame Lupa Mulai Stream【ID Sub】",
+      "channel_name": "Riansa",
+      "published_at": null,
+      "duration_seconds": 71,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "k_iLCNqqD6s",
+      "title": "【 百鬼あやめ 】BRRRRRR",
+      "channel_name": "無双 Ch.",
+      "published_at": null,
+      "duration_seconds": 5,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "pe43DegsOb0",
+      "title": "【百鬼あやめ/百鬼綾目 】聊天室不見了!余露出了可愛緊張的一面!!!!!!!!!【​​​hololive中文​​​​​​】",
+      "channel_name": "沒有耳膜的烤肉men",
+      "published_at": null,
+      "duration_seconds": 85,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "rTg-EdZ9RqI",
+      "title": "【Hololive JP】Ayame Kena Jumpscare Yodayo Saat Scrol Tiktok【ID Sub】",
+      "channel_name": "Riansa",
+      "published_at": null,
+      "duration_seconds": 69,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "sMvrx7-ePnA",
+      "title": "【7/31】ホロライブの昨日の見所まとめてみました【大空スバル・獅白ぼたん・宝鐘マリン・兎田ぺこら・百鬼あやめ・天音かなた・紫咲シオン・角巻わため・雪花ラミィ・さくらみこ/ホロライブ切り抜き】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 792,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "tfJHuDA6y2A",
+      "title": "【YODAYO】滑影音軟體被自己嚇到皮皮挫的鬼神",
+      "channel_name": "無切梨グミ【御奈加板威】",
+      "published_at": null,
+      "duration_seconds": 170,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b074",
+  "source_generated_at": "2026-12-14T09:30:00Z"
+}

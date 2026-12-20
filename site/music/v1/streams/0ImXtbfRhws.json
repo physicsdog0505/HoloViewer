@@ -1,0 +1,298 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "0ImXtbfRhws",
+  "channel_id": "UCp6993wxpyDPHUpavwDFqgg",
+  "channel_name": "Tokino Sora",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】Sing a song～告知もちょっとあるよ♪～【＃ときのそら生放送】",
+  "published_at": "2021-09-22T12:11:05Z",
+  "duration_seconds": 3783,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Tokino Sora"
+  ],
+  "stream_summary_zh_tw": "時乃空的純歌回直播，全場共演唱 8 首曲目，並於中場公布重要消息。前半場獻唱《だから僕は音楽を辞めた》、《粉雪》與《瞳をとじて》三首抒情名曲，隨後正式宣布將於 11 月 24 日發行收錄 15 首曲目的第三張翻唱專輯《Re:Play》；下半場則帶來《怪物》、《Starry Heavens》、《ゆずれない願い》、《嘘》與《エイリアンエイリアン》，曲風多元且唱功穩健。",
+  "track_count": 8,
+  "playable_track_count": 8,
+  "talk_chapter_count": 9,
+  "clip_count": 5,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_1f041d138e",
+      "start_seconds": 300,
+      "end_seconds": 548,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "だから僕は音楽を辞めた",
+      "title_canonical": "だから僕は音楽を辞めた",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_6f50273864",
+      "start_seconds": 700,
+      "end_seconds": 994,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "粉雪",
+      "title_canonical": "粉雪",
+      "original_artist": "レミオロメン",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_2f700d7b00",
+      "start_seconds": 1121,
+      "end_seconds": 1444,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "瞳をとじて",
+      "title_canonical": "瞳をとじて",
+      "original_artist": "平井堅",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_7947ed93e2",
+      "start_seconds": 1773,
+      "end_seconds": 1972,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "怪物",
+      "title_canonical": "怪物",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "Vn52LuSTcLU",
+          "title": "【時乃空】怪物 - YOASOBI (coverときのそら/ホロライブ)【歌枠】【中日字幕】",
+          "channel_name": "空友ふうさん",
+          "published_at": null,
+          "duration_seconds": 206,
+          "source_start_seconds": 1773,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_0016f34e66",
+      "start_seconds": 2377,
+      "end_seconds": 2657,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Starry Heavens",
+      "title_canonical": "Starry Heavens",
+      "original_artist": "day after tomorrow",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "lUoHD5RWbzE",
+          "title": "Tokino Sora - Starry Heavens / Day After Tomorrow",
+          "channel_name": "SkyFreedom",
+          "published_at": null,
+          "duration_seconds": 303,
+          "source_start_seconds": 2377,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_1e3f4529cc",
+      "start_seconds": 2819,
+      "end_seconds": 3053,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ゆずれない願い",
+      "title_canonical": "ゆずれない願い",
+      "original_artist": "田村直美",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_2439e95f32",
+      "start_seconds": 3262,
+      "end_seconds": 3468,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "嘘",
+      "title_canonical": "嘘",
+      "original_artist": "シド",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_12244b6d90",
+      "start_seconds": 3594,
+      "end_seconds": 3754,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "エイリアンエイリアン",
+      "title_canonical": "エイリアンエイリアン",
+      "original_artist": "ナユタン星人",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 300,
+      "title_zh_tw": "開場問候與歌回預告",
+      "summary_zh_tw": "向空友打招呼，預告今晚除了唱歌之外還會有一個小告知，接著準備第一首曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 548,
+      "end_seconds": 700,
+      "title_zh_tw": "曲間雜談：準備冬季抒情名曲",
+      "summary_zh_tw": "回味《だから僕は音楽を辞めた》並喝水調整，準備演唱レミオロメン的《粉雪》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 994,
+      "end_seconds": 1121,
+      "title_zh_tw": "曲間雜談：準備平井堅經典作品",
+      "summary_zh_tw": "聊到《粉雪》的高音表現，隨後接續演唱《瞳をとじて》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1444,
+      "end_seconds": 1773,
+      "title_zh_tw": "重大告知：翻唱專輯《Re:Play》發表",
+      "summary_zh_tw": "正式宣布將於 11 月 24 日推出收錄 15 首翻唱曲的專輯《Re:Play》，介紹專輯概念後準備演唱《怪物》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1972,
+      "end_seconds": 2377,
+      "title_zh_tw": "中場雜談：專輯曲目話題與遊戲主題曲",
+      "summary_zh_tw": "與聊天室分享翻唱專輯的選曲心情與《怪物》的演唱技巧，接著準備《Starry Heavens》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2657,
+      "end_seconds": 2819,
+      "title_zh_tw": "曲間雜談：經典動畫名曲《ゆずれない願い》",
+      "summary_zh_tw": "聊起遊戲《交響曲傳奇》的回憶，接著點播《魔法騎士雷阿斯》主題曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 3053,
+      "end_seconds": 3262,
+      "title_zh_tw": "曲間雜談：進入シド的《嘘》",
+      "summary_zh_tw": "喝水休息並與觀眾互動後準備演唱《鋼之鍊金術師 BROTHERHOOD》片尾曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 3468,
+      "end_seconds": 3594,
+      "title_zh_tw": "曲間雜談：宣布最終曲《エイリアンエイリアン》",
+      "summary_zh_tw": "預告最後一首以輕快洗腦的《エイリアンエイリアン》畫下句點。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 3754,
+      "end_seconds": 3783,
+      "title_zh_tw": "結尾道別",
+      "summary_zh_tw": "感謝空友們的陪伴與對新專輯的期待，開心道別收播。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "U26e-zWB7Xg",
+      "title": "【ホロメンとあの頃に戻れる】懐メロシリーズ・Part5〈04年・05年〉",
+      "channel_name": "ホロライブゲーマーズ【切り抜き】",
+      "published_at": null,
+      "duration_seconds": 10030,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "bg0Hmy8aABY",
+      "title": "【9/22】ホロライブの昨日の見所まとめてみました【赤井はあと・姫森ルーナ・ときのそら・さくらみこ・天音かなた・大空スバル・兎田ぺこら・桃鈴ねね・アキロゼ・角巻わため/ホロライブ切り抜き】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 875,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "xe6QF2ThGP4",
+      "title": "Ayame's Request for Clippers【ENG Sub】【Nakiri Ayame/Hololive】",
+      "channel_name": "Holo Master",
+      "published_at": null,
+      "duration_seconds": 137,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b069",
+  "source_generated_at": "2026-12-14T09:11:00Z"
+}

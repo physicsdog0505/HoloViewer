@@ -1,0 +1,257 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "1ZakRNi03IY",
+  "channel_id": "UCZlDXzGoo7d44bwdNObFacg",
+  "channel_name": "Amane Kanata",
+  "group": "JP",
+  "member_status": "graduated",
+  "title": "【げつよる歌枠】KARAOKE MUSIC★【天音かなた/ホロライブ】",
+  "published_at": "2020-12-07T15:39:56Z",
+  "duration_seconds": 3801,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Amane Kanata"
+  ],
+  "stream_summary_zh_tw": "本場為天音彼方的週一晚間歌回，演唱 9 首動畫歌曲與日本流行名曲，涵蓋熱血雙人合唱曲、搖滾與抒情作品。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 2,
+  "clip_count": 5,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_de6c49a00a",
+      "start_seconds": 115,
+      "end_seconds": 350,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "革命デュアリズム",
+      "title_canonical": "革命デュアリズム",
+      "original_artist": "水樹奈々×T.M.Revolution",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "xU86_JfPncI",
+          "title": "【天音かなた】掀起革命吧!革命機Valvrave】OP「革命デュアリズム」【vtuber歌枠/中文字幕】",
+          "channel_name": "島灰",
+          "published_at": null,
+          "duration_seconds": 239,
+          "source_start_seconds": 115,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_461b47b87d",
+      "start_seconds": 799,
+      "end_seconds": 1010,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "人生は夢だらけ",
+      "title_canonical": "人生は夢だらけ",
+      "original_artist": "椎名林檎",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_a94c5a9e37",
+      "start_seconds": 1115,
+      "end_seconds": 1381,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "春擬き",
+      "title_canonical": "春擬き",
+      "original_artist": "やなぎなぎ",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_6fdcbfad64",
+      "start_seconds": 1473,
+      "end_seconds": 1697,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "モノクロのキス",
+      "title_canonical": "モノクロのキス",
+      "original_artist": "シド",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_4752215de6",
+      "start_seconds": 1870,
+      "end_seconds": 2061,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "V.I.P",
+      "title_canonical": "V.I.P",
+      "original_artist": "シド",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_5c5d050f7e",
+      "start_seconds": 2223,
+      "end_seconds": 2402,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "はなまるぴっぴはよいこだけ",
+      "title_canonical": "はなまるぴっぴはよいこだけ",
+      "original_artist": "A応P",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_a5d2d525a0",
+      "start_seconds": 2657,
+      "end_seconds": 2913,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "もっと",
+      "title_canonical": "もっと",
+      "original_artist": "aiko",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_7eb194c325",
+      "start_seconds": 2993,
+      "end_seconds": 3243,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヘミソフィア",
+      "title_canonical": "ヘミソフィア",
+      "original_artist": "坂本真綾",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_48050c149b",
+      "start_seconds": 3401,
+      "end_seconds": 3723,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "君の知らない物語",
+      "title_canonical": "君の知らない物語",
+      "original_artist": "supercell",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 114,
+      "title_zh_tw": "開場問候",
+      "summary_zh_tw": "向觀眾打招呼並開始週一晚間歌回。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3724,
+      "end_seconds": 3800,
+      "title_zh_tw": "結尾道別",
+      "summary_zh_tw": "感謝觀眾收聽並結束本次直播。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "26zCQwsihlc",
+      "title": "【12/7】ホロライブの昨日の見所まとめてみました【桃鈴ねね・潤羽るしあ・常闇トワ・白銀ノエル・大神ミオ・大空スバル・戌神ころね・天音かなた・紫咲シオン・湊あくあ・さくらみこ/ホロライブ切り抜き】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 1002,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "3kxerwAefaw",
+      "title": "ダンスレッスンでの踊り方がついついゴリラ化してしまうかなたん【天音かなた】【ホロライブ】",
+      "channel_name": "ヨーヘーニュース",
+      "published_at": null,
+      "duration_seconds": 255,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "LpQs2WrGa7c",
+      "title": "【天音メドレー】げつよる歌枠​(星期一晚上歌回合集)【作業用BGM】歌回剪輯【天音彼方】(2020/12/07)",
+      "channel_name": "天宮まや音楽盒",
+      "published_at": null,
+      "duration_seconds": 2222,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "g5I8V5VfeLc",
+      "title": "猩猩天使練舞時被老師一語點醒【天音かなた/ホロライブ】",
+      "channel_name": "ぶなか",
+      "published_at": null,
+      "duration_seconds": 112,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b097",
+  "source_generated_at": "2026-12-14T10:50:00Z"
+}

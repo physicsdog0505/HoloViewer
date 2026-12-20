@@ -1,0 +1,292 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "nN_0nkd-fbs",
+  "channel_id": "UCP0BspO_AMEe3aQqqpo89Dg",
+  "channel_name": "Moona Hoshinova",
+  "group": "ID",
+  "member_status": "active",
+  "title": "【Singing+Freetalk】After Party! Let's SingTalk!【#MoonUtau】",
+  "published_at": "2021-08-06T16:53:27Z",
+  "duration_seconds": 6910,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Moona Hoshinova"
+  ],
+  "stream_summary_zh_tw": "本場為Moona Hoshinova的慶功歌回與自由雜談直播，先後演唱〈NEXT COLOR PLANET〉、〈Palette〉、〈いのち〉等hololive前輩名曲與經典動畫歌，最後以原創曲〈愛の小さな歌〉作結並接續長段雜談互動。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 6,
+  "clip_count": 4,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_207a714c65",
+      "start_seconds": 480,
+      "end_seconds": 742,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "NEXT COLOR PLANET",
+      "title_canonical": "NEXT COLOR PLANET",
+      "original_artist": "星街すいせい",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_0f813ae7f0",
+      "start_seconds": 846,
+      "end_seconds": 1020,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Palette",
+      "title_canonical": "Palette",
+      "original_artist": "常闇トワ",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_3a1aa90be9",
+      "start_seconds": 1140,
+      "end_seconds": 1375,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Brave Shine",
+      "title_canonical": "Brave Shine",
+      "original_artist": "Aimer",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_a2e42bf831",
+      "start_seconds": 1429,
+      "end_seconds": 1675,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アイのシナリオ",
+      "title_canonical": "アイのシナリオ",
+      "original_artist": "CHiCO with HoneyWorks",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_3035e1f51e",
+      "start_seconds": 1774,
+      "end_seconds": 1997,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ふわふわ時間",
+      "title_canonical": "ふわふわ時間",
+      "original_artist": "桜高軽音部",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_8f2194ab2c",
+      "start_seconds": 2141,
+      "end_seconds": 2365,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "First Love",
+      "title_canonical": "First Love",
+      "original_artist": "宇多田ヒカル",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_c4696d2e53",
+      "start_seconds": 2552,
+      "end_seconds": 2818,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "secret base 〜君がくれたもの〜",
+      "title_canonical": "secret base 〜君がくれたもの〜",
+      "original_artist": "ZONE",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_b225cbc40a",
+      "start_seconds": 3380,
+      "end_seconds": 3635,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "again",
+      "title_canonical": "again",
+      "original_artist": "Beverly",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_0bcca684ac",
+      "start_seconds": 3775,
+      "end_seconds": 4045,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "いのち",
+      "title_canonical": "いのち",
+      "original_artist": "AZKi",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_3e9e8f7099",
+      "start_seconds": 4084,
+      "end_seconds": 4391,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "愛の小さな歌",
+      "title_canonical": "愛の小さな歌",
+      "original_artist": "Moona Hoshinova",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "dV_c0VCGn-A",
+          "title": "NANI KORE..!!【Moona Hoshinova/Hololive ID】",
+          "channel_name": "Zaamaa",
+          "published_at": null,
+          "duration_seconds": 70,
+          "source_start_seconds": 4084,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 479,
+      "title_zh_tw": "開場問候與慶功感想",
+      "summary_zh_tw": "向Moonafic打招呼，分享活動後的喜悅心情並準備第一首歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 743,
+      "end_seconds": 845,
+      "title_zh_tw": "曲間雜談",
+      "summary_zh_tw": "聊聊星街彗星與常闇永遠的原創曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1021,
+      "end_seconds": 1139,
+      "title_zh_tw": "調整音準與〈Brave Shine〉前導",
+      "summary_zh_tw": "試唱確認伴奏後正式演唱Aimer的〈Brave Shine〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1998,
+      "end_seconds": 2140,
+      "title_zh_tw": "曲間互動與飲水休息",
+      "summary_zh_tw": "和聊天室輕鬆互動並準備宇多田光的〈First Love〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2819,
+      "end_seconds": 3379,
+      "title_zh_tw": "中場自由雜談",
+      "summary_zh_tw": "與觀眾暢聊近況、活動幕後故事與選曲心得。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 4392,
+      "end_seconds": 6909,
+      "title_zh_tw": "壓軸原創曲感言與長段自由雜談",
+      "summary_zh_tw": "演唱個人原創曲〈愛の小さな歌〉後，與觀眾進行約四十分鐘的自由雜談與問答。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "YBgCBkMsEcM",
+      "title": "If Moona become a Super villain, this is her villain name....",
+      "channel_name": "Ninja Shark clips",
+      "published_at": null,
+      "duration_seconds": 70,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ibiPclivfqs",
+      "title": "Муна и её русская любовь ❤️ [Hololive RU SUB]",
+      "channel_name": "Chotto!",
+      "published_at": null,
+      "duration_seconds": 151,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "xDZqpexu2UA",
+      "title": "Moona had a crush on a Russian girl【Hololive Eng Sub】",
+      "channel_name": "Shirai Clipper",
+      "published_at": null,
+      "duration_seconds": 92,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b073",
+  "source_generated_at": "2026-12-14T09:30:00Z"
+}

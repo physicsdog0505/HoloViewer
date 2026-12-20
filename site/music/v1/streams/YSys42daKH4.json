@@ -1,0 +1,230 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "YSys42daKH4",
+  "channel_id": "UC9LSiN9hXI55svYEBrrK-tw",
+  "channel_name": "Isaki Riona",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【縦型歌枠】雨だねえバラード多めの縦型歌枠♡【ホロライブ DEV_IS 響咲リオナ】",
+  "published_at": "2025-06-11T11:14:04Z",
+  "duration_seconds": 3483,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Isaki Riona"
+  ],
+  "stream_summary_zh_tw": "本場為響咲リオナ（Isaki Riona）在梅雨季舉辦的直式突擊抒情歌回，趁著課程結束後的空檔與觀眾相聚並朝 28 萬訂閱邁進。她分享近期開始洗鼻保養後嗓音變得清亮許多，接連演唱 supercell、いきものがかり、Flower、HY 與 Superfly 等多首抒情經典，中段亦清唱了一段〈Tame-Lie-One-Step〉，整場氛圍溫暖而真摯。",
+  "track_count": 8,
+  "playable_track_count": 8,
+  "talk_chapter_count": 9,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_48050c149b",
+      "start_seconds": 402,
+      "end_seconds": 738,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "君の知らない物語",
+      "title_canonical": "君の知らない物語",
+      "original_artist": "supercell",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_ba1e41747e",
+      "start_seconds": 828,
+      "end_seconds": 1124,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "コイスルオトメ",
+      "title_canonical": "コイスルオトメ",
+      "original_artist": "いきものがかり",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_26becf679c",
+      "start_seconds": 1202,
+      "end_seconds": 1478,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "うるわしきひと",
+      "title_canonical": "うるわしきひと",
+      "original_artist": "いきものがかり",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_ecac70042a",
+      "start_seconds": 1563,
+      "end_seconds": 1847,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "さよなら、アリス",
+      "title_canonical": "さよなら、アリス",
+      "original_artist": "Flower",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_958d7993ce",
+      "start_seconds": 1896,
+      "end_seconds": 2209,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヒーロー",
+      "title_canonical": "ヒーロー",
+      "original_artist": "supercell",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_9273b2852d",
+      "start_seconds": 2408,
+      "end_seconds": 2481,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Tame-Lie-One-Step",
+      "title_canonical": "Tame-Lie-One-Step",
+      "original_artist": "初星学園",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": "アカペラ",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_83f1b51d0f",
+      "start_seconds": 2509,
+      "end_seconds": 2873,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "366日",
+      "title_canonical": "366日",
+      "original_artist": "HY",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_fd445bbcae",
+      "start_seconds": 3034,
+      "end_seconds": 3324,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "愛をこめて花束を",
+      "title_canonical": "愛をこめて花束を",
+      "original_artist": "Superfly",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 401,
+      "title_zh_tw": "開場問候與鼻腔護理分享",
+      "summary_zh_tw": "播放開場片頭後向觀眾問好，說明趁課程結束空檔舉辦突擊歌回並朝 28 萬訂閱邁進，同時分享近期洗鼻保養讓喉嚨與聲音狀態明顯好轉的心得。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 739,
+      "end_seconds": 827,
+      "title_zh_tw": "〈君の知らない物語〉唱後與梅雨季心情",
+      "summary_zh_tw": "表示洗鼻後聲音更加清亮，並聊起梅雨季特別讓人想聽也想唱抒情歌的感性心情。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1125,
+      "end_seconds": 1201,
+      "title_zh_tw": "〈コイスルオトメ〉唱後感謝與選曲",
+      "summary_zh_tw": "感謝新加入會員與觀眾留言支持，對歌聲共鳴的變化感到開心，決定繼續演唱いきものがかり的歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1479,
+      "end_seconds": 1562,
+      "title_zh_tw": "〈うるわしきひと〉唱後與麥克風話題",
+      "summary_zh_tw": "感謝觀眾稱讚音質與穩定度，透露目前麥克風仍是向千早借用的，並預告下一首將轉為較悲傷的情歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1848,
+      "end_seconds": 1895,
+      "title_zh_tw": "〈さよなら、アリス〉唱後與選曲互動",
+      "summary_zh_tw": "在感傷曲風結束後對可愛的過場音效會心一笑，接著找到想唱的曲目準備成為大家的英雄。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2210,
+      "end_seconds": 2407,
+      "title_zh_tw": "離席暫休、誤刪待機畫面插曲與點歌募集",
+      "summary_zh_tw": "唱完後匆忙離席上廁所，回來時發現整理資料時誤刪了待機畫面而驚呼連連，接著向觀眾募集過去唱過的抒情歌單。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 2482,
+      "end_seconds": 2508,
+      "title_zh_tw": "決定演唱〈366日〉",
+      "summary_zh_tw": "從聊天室推薦中看到 HY 的經典曲目，決定正式進入抒情歌氛圍。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 2874,
+      "end_seconds": 3033,
+      "title_zh_tw": "〈366日〉唱後與預告最後一首",
+      "summary_zh_tw": "感謝觀眾稱讚並分享最近想唱就唱的心態，表示因鼻腔治療狀況良好可以多唱，決定站起來演唱最後一首大家都能一起唱的〈愛をこめて花束を〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 3325,
+      "end_seconds": 3482,
+      "title_zh_tw": "結尾道別與正念放鬆片尾",
+      "summary_zh_tw": "預告稍後因前輩開台，Superchat 將留待之後《Minecraft》直播後再一起補讀，道別後播放招牌正念放鬆片尾結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w2-b019",
+  "source_generated_at": "2026-12-14T01:38:30Z"
+}

@@ -1,0 +1,110 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "naNlnzUF2jw",
+  "channel_id": "UCs9_O1tRPMQTHQ-N_L6FU2g",
+  "channel_name": "Takane Lui",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【 #ホロクリスマス歌枠リレー 】しっとりバラードの冬ソングを歌い上げる【鷹嶺ルイ/ホロライブ】",
+  "published_at": "2021-12-25T09:02:18Z",
+  "duration_seconds": 1199,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Takane Lui"
+  ],
+  "stream_summary_zh_tw": "本場為鷹嶺露依的 hololive 聖誕歌回接力場次，以抒情冬季情歌為主題，演唱〈メリクリ〉、〈雪の華〉與〈Everything〉，並分享首次參與聖誕接力的喜悅與 holoX 成員活動資訊。",
+  "track_count": 3,
+  "playable_track_count": 3,
+  "talk_chapter_count": 4,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_898bb5f6e7",
+      "start_seconds": 146,
+      "end_seconds": 470,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "メリクリ / BoA",
+      "title_canonical": "メリクリ",
+      "original_artist": "BoA",
+      "singers": [
+        "Takane Lui"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_02253d9119",
+      "start_seconds": 585,
+      "end_seconds": 928,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "雪の華 / 中島美嘉",
+      "title_canonical": "雪の華",
+      "original_artist": "中島美嘉",
+      "singers": [
+        "Takane Lui"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_a400f0d541",
+      "start_seconds": 950,
+      "end_seconds": 1158,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Everything / MISIA",
+      "title_canonical": "Everything",
+      "original_artist": "MISIA",
+      "singers": [
+        "Takane Lui"
+      ],
+      "version_note": "途中結束（因接力時間限制唱至一半）",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 145,
+      "title_zh_tw": "開場待機與自我介紹",
+      "summary_zh_tw": "開場音樂待機後向觀眾問候，感謝潤羽露西婭交棒並確認聲音平衡。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 470,
+      "end_seconds": 584,
+      "title_zh_tw": "首次參與接力感想與聖誕閒聊",
+      "summary_zh_tw": "分享去年還是觀眾、今年終於能參與接力的心情，提及下一棒資訊與聖誕夜陪伴話題。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 928,
+      "end_seconds": 949,
+      "title_zh_tw": "壓軸曲目預告",
+      "summary_zh_tw": "說明最後一首歌因時間關係可能無法唱完整首，並提醒觀眾稍後前往大神澪的直播間。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1158,
+      "end_seconds": 1198,
+      "title_zh_tw": "頻道宣傳與交棒結尾",
+      "summary_zh_tw": "約定下次歌回再把後半段唱完，邀請訂閱頻道並正式交棒給下一位成員。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b060",
+  "source_generated_at": "2026-12-14T10:20:13Z"
+}

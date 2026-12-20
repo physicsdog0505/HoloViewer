@@ -1,0 +1,158 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "zk1g2zLeD2M",
+  "channel_id": "UCQ0UDLQCjY0rmuxCDE38FGg",
+  "channel_name": "Natsuiro Matsuri",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】なんでも歌いたい～【ホロライブ/夏色まつり】",
+  "published_at": "2020-09-18T16:11:31Z",
+  "duration_seconds": 3803,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Natsuiro Matsuri"
+  ],
+  "stream_summary_zh_tw": "夏色まつり舉辦的自由選曲歌枠，演唱了 DECO*27 的〈乙女解剖〉與〈愛言葉Ⅲ〉、迪士尼〈小美人魚〉的〈パート・オブ・ユア・ワールド〉與〈アンダー・ザ・シー〉、HoneyWorks 的〈可愛くなりたい〉與〈ワタシノテンシ〉，以及偶像大師〈OTAHEN アンセム〉共 7 首歌曲。",
+  "track_count": 7,
+  "playable_track_count": 7,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_6c01255c9d",
+      "start_seconds": 265,
+      "end_seconds": 490,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "乙女解剖",
+      "title_canonical": "乙女解剖",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_1fa9fdfb78",
+      "start_seconds": 752,
+      "end_seconds": 985,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "愛言葉Ⅲ",
+      "title_canonical": "愛言葉Ⅲ",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_77d952be26",
+      "start_seconds": 1280,
+      "end_seconds": 1471,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "パート・オブ・ユア・ワールド",
+      "title_canonical": "パート・オブ・ユア・ワールド",
+      "original_artist": "劇団四季 (リトル・マーメイド)",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_878bea3d96",
+      "start_seconds": 1681,
+      "end_seconds": 1893,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "アンダー・ザ・シー",
+      "title_canonical": "アンダー・ザ・シー",
+      "original_artist": "劇団四季 (リトル・マーメイド)",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_50ebf8a093",
+      "start_seconds": 2307,
+      "end_seconds": 2563,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "可愛くなりたい",
+      "title_canonical": "可愛くなりたい",
+      "original_artist": "HoneyWorks feat. 成海聖奈 (雨宮天)",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_df5aa06ad6",
+      "start_seconds": 2819,
+      "end_seconds": 3082,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ワタシノテンシ",
+      "title_canonical": "ワタシノテンシ",
+      "original_artist": "HoneyWorks feat. 成海聖奈 (雨宮天)",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_9ce6ff7e53",
+      "start_seconds": 3192,
+      "end_seconds": 3468,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "OTAHEN アンセム",
+      "title_canonical": "OTAHEN アンセム",
+      "original_artist": "夢見りあむ (星希成奏)",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 265,
+      "title_zh_tw": "開場問候與歌枠閒聊",
+      "summary_zh_tw": "夏色まつり向觀眾問候，聊到今天想隨興唱自己喜歡的歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3468,
+      "end_seconds": 3790,
+      "title_zh_tw": "結尾雜談與道別",
+      "summary_zh_tw": "演唱結束後感謝觀眾收聽並道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b104",
+  "source_generated_at": "2026-12-14T12:00:00Z"
+}

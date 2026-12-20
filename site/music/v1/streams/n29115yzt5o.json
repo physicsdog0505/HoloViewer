@@ -1,0 +1,238 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "n29115yzt5o",
+  "channel_id": "UC0TXe_LYZ4scaW2XMyi5_kw",
+  "channel_name": "AZKi",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】新衣装で歌う～～～！！！J-POP・アニソン・ボカロ Singing Stream【ホロライブ / AZKi】",
+  "published_at": "2026-07-08T15:02:34Z",
+  "duration_seconds": 6860,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "AZKi"
+  ],
+  "stream_summary_zh_tw": "本場為 AZKi 首次穿著全新蝴蝶結外套造型登場的「搖滾主題歌回（AZROCK）」，精選 9 首本篇與 1 首安可曲共 10 首平常較少在歌回演唱、帶有濃厚青春與懷舊氣息的動畫歌曲、聲優歌曲與搖滾曲目。開播適逢 7 月 8 日「奈葉之日」，特別獻唱〈Take a shot〉，並帶來〈First Good-Bye〉、〈ロストシンフォニー〉、〈ebullient future〉、〈futuristic imagination〉等「老人會」懷舊曲，以及〈ヒバナ〉、ZUTOMAYO 翻唱編曲版的〈有心論〉與安可曲〈Paradise Lost〉。演唱結束後，AZKi 與開拓者們進行長段 Super Chat 唸讀與動漫角色歌懷舊座談。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 6,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_6d80b3b488",
+      "start_seconds": 533,
+      "end_seconds": 753,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "JOINT",
+      "title_canonical": "JOINT",
+      "original_artist": "川田まみ",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_f6321b9506",
+      "start_seconds": 943,
+      "end_seconds": 1160,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Take a shot",
+      "title_canonical": "Take a shot",
+      "original_artist": "水樹奈々",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_8d6baa15a6",
+      "start_seconds": 1358,
+      "end_seconds": 1610,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "First Good-Bye",
+      "title_canonical": "First Good-Bye",
+      "original_artist": "涼宮ハルヒ (CV.平野綾)",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_1c7b69cbcc",
+      "start_seconds": 1807,
+      "end_seconds": 2045,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ロストシンフォニー",
+      "title_canonical": "ロストシンフォニー",
+      "original_artist": "新谷良子",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_00d0af8efb",
+      "start_seconds": 2176,
+      "end_seconds": 2425,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "消せない罪",
+      "title_canonical": "消せない罪",
+      "original_artist": "北出菜奈",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_02b656aca7",
+      "start_seconds": 2653,
+      "end_seconds": 2864,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ebullient future (English)",
+      "title_canonical": "ebullient future",
+      "original_artist": "ELISA",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": "English ver.",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_10569df0c0",
+      "start_seconds": 3067,
+      "end_seconds": 3295,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "futuristic imagination",
+      "title_canonical": "futuristic imagination",
+      "original_artist": "school food punishment",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_eeedef304a",
+      "start_seconds": 3485,
+      "end_seconds": 3675,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヒバナ",
+      "title_canonical": "ヒバナ",
+      "original_artist": "DECO*27",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_9a936a5f68",
+      "start_seconds": 3885,
+      "end_seconds": 4135,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "有心論",
+      "title_canonical": "有心論",
+      "original_artist": "RADWIMPS",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": "ずっと真夜中でいいのに。翻唱編曲版 (ZUTOMAYO arrangement)",
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_631ffe0dd7",
+      "start_seconds": 4529,
+      "end_seconds": 4790,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Paradise Lost",
+      "title_canonical": "Paradise Lost",
+      "original_artist": "茅原実里",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": "安可曲",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 277,
+      "end_seconds": 532,
+      "title_zh_tw": "新衣裝展示與「AZROCK」搖滾歌回開場",
+      "summary_zh_tw": "介紹新衣裝的蝴蝶結外套造型，並與觀眾討論今天的搖滾主題歌單。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1161,
+      "end_seconds": 1357,
+      "title_zh_tw": "紀念「奈葉之日」與角色歌話題",
+      "summary_zh_tw": "提到 7 月 8 日是《魔法少女奈葉》的「奈葉之日」，聊起自己最推的角色菲特，接著介紹涼宮春日廣播劇 CD 隱藏名曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1611,
+      "end_seconds": 1806,
+      "title_zh_tw": "聲優搖滾名曲推薦",
+      "summary_zh_tw": "回味〈First Good-Bye〉，並熱情介紹新谷良子的搖滾代表作。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2426,
+      "end_seconds": 2652,
+      "title_zh_tw": "《ef》動畫片頭曲與作曲家天門",
+      "summary_zh_tw": "介紹將挑戰全英文歌詞的〈ebullient future〉，並談到對作曲家天門旋律的喜愛。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 4136,
+      "end_seconds": 4528,
+      "title_zh_tw": "替補歌單分享與安可投票",
+      "summary_zh_tw": "公開原本列入候補的大量搖滾與動畫曲名單，最後由聊天室投票選出〈Paradise Lost〉作為安可曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 4791,
+      "end_seconds": 6859,
+      "title_zh_tw": "Super Chat 唸讀與動畫角色歌懷舊座談",
+      "summary_zh_tw": "感謝開拓者的支持與笠松競馬場紀念賽活動，與觀眾暢聊昔日動畫單曲 B 面曲、角色歌文化與《Angel Beats!》Girls Dead Monster 等回憶，最後宣傳與鈴木このみ合作新曲〈最強未来衝動〉並道晚安。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w1-b008",
+  "source_generated_at": "2026-12-13T17:20:00Z"
+}

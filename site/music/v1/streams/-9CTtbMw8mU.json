@@ -1,0 +1,311 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "-9CTtbMw8mU",
+  "channel_id": "UC6eWCld0KwmyHFbAqK3V-Rw",
+  "channel_name": "Hakui Koyori",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】縦じゃない!!ボイトレ帰りの歌枠!!コラボの話とかも～～～！する！【博衣こより/ホロライブ】",
+  "published_at": "2024-10-11T12:00:44Z",
+  "duration_seconds": 6676,
+  "category": "collab_karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Hakui Koyori"
+  ],
+  "stream_summary_zh_tw": "本場為博衣こより（Hakui Koyori）結束發聲練習後的單人橫屏歌回，雖標題提及合作話題，但全場均由博衣こより獨自演出。前半段穿插分享前一天「ぺっこよ」線下合作歌回的幕後花絮與會後聚餐趣事，並播放兩支原先為合作企劃預錄的合いの手與雙人合唱影片進行「一人分飾兩角」現場對唱；後半段則接連挑戰《ゆずれない願い》、《YELL》、《アイドル》與原創曲《アンバランス》展現發聲訓練的明顯成長，尾聲則回顧完整歌單並進行長段超級留言感謝與壽星慶生。",
+  "track_count": 7,
+  "playable_track_count": 7,
+  "talk_chapter_count": 8,
+  "clip_count": 8,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_a027cb9414",
+      "start_seconds": 440,
+      "end_seconds": 729,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "あくたんのこと好きすぎ☆ソング",
+      "title_canonical": "あくたんのこと好きすぎ☆ソング",
+      "original_artist": "湊あくあ",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_5e51aaea54",
+      "start_seconds": 1034,
+      "end_seconds": 1266,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "最強女神†ウーサペコラ",
+      "title_canonical": "最強女神†ウーサペコラ",
+      "original_artist": "兎田ぺこら",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": "播放原為ぺっこよ合作預錄之泳裝合いの手影片並現場演唱（セルフ合いの手）",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_0a65581d56",
+      "start_seconds": 1693,
+      "end_seconds": 1896,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "乙女よ求めよQ.E.D.",
+      "title_canonical": "乙女よ求めよQ.E.D.",
+      "original_artist": "博衣こより",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": "與原為ぺっこよ合作預錄之雙人合唱影片進行單人合唱（セルフデュエット）",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_1e3f4529cc",
+      "start_seconds": 2337,
+      "end_seconds": 2582,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ゆずれない願い",
+      "title_canonical": "ゆずれない願い",
+      "original_artist": "田村直美",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_28245f725a",
+      "start_seconds": 2668,
+      "end_seconds": 3019,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "YELL",
+      "title_canonical": "YELL",
+      "original_artist": "いきものがかり",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_561cfeab3f",
+      "start_seconds": 3185,
+      "end_seconds": 3422,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アイドル",
+      "title_canonical": "アイドル",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": "中段因 OBS 意外閃退短暫中斷，隨即從第二段接續唱完",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_2b5dc0c225",
+      "start_seconds": 3717,
+      "end_seconds": 3930,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アンバランス",
+      "title_canonical": "アンバランス",
+      "original_artist": "博衣こより",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 439,
+      "title_zh_tw": "開播待機、模型消失插曲與開場問候",
+      "summary_zh_tw": "播放待機畫面與開場動畫後，發生角色模型突然消失的小插曲，重啟軟體排除狀況後正式向觀眾問好，預告這場發聲練習後的橫屏歌回，並會分享前一天ぺっこよ線下合作歌回的幕後花絮與預錄影片。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 730,
+      "end_seconds": 1033,
+      "title_zh_tw": "ぺっこよ線下歌回緣起與預錄合いの手影片揭秘",
+      "summary_zh_tw": "聊起前一天線下歌回為何連唱兩天《あくたんのこと好きすぎ☆ソング》與改稱「ぺこちゃん」的心情，並還原當初受邀替兎田ぺこら企劃「一週直播」點子時，特地預錄合いの手影片的始末。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1267,
+      "end_seconds": 1692,
+      "title_zh_tw": "企劃轉為線下合作歌回的幕後故事",
+      "summary_zh_tw": "分享原本的單人歌回企劃如何在其他成員陸續變成合作後轉為線下歌回、事前因應對方喉嚨狀況想過各種談話與企劃備案，以及最後順利完成歌回並一起吃飯的回憶，接著播放第二支預錄雙人合唱影片。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1897,
+      "end_seconds": 2336,
+      "title_zh_tw": "ぺっこよ會後聚餐、下廚逸事與愛貓ちこよ互動",
+      "summary_zh_tw": "笑談自己與預錄影片對唱的奇妙體驗後，分享前一天合作結束後留兎田ぺこら吃飯、對方原本想吃手作料理卻因家裡缺食材改叫外送的趣事，以及愛貓ちこよ特別親近女性訪客的可愛反應。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2583,
+      "end_seconds": 2667,
+      "title_zh_tw": "發聲練習成果與老師對嗓音的評價",
+      "summary_zh_tw": "唱完《ゆずれない願い》後提到近期翻唱版廣受好評，發聲老師也稱讚她把課堂技巧融會貫通，除了電波曲外也特別適合展現延展性佳的抒情歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 3020,
+      "end_seconds": 3184,
+      "title_zh_tw": "發聲方式改變與告別過度裝飾的體悟",
+      "summary_zh_tw": "久違演唱《YELL》後驚喜於高音與發聲變得輕鬆許多，分享剛學發聲時被老師直言唱腔過度裝飾，如今學會自然拿捏重點後不再害怕挑戰高難度曲目，決定接著挑戰《アイドル》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 3423,
+      "end_seconds": 3716,
+      "title_zh_tw": "OBS 閃退插曲、高音技巧突破與泳裝連動秘辛",
+      "summary_zh_tw": "笑談唱到一半 OBS 突然閃退的意外，同時欣喜發現過去錄製翻唱時相當吃力的轉音技巧如今已能穩定掌控；壓軸前也補上一段前一天合作時其實是由自己提議兩人一起換上泳裝的小秘辛。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 3931,
+      "end_seconds": 6675,
+      "title_zh_tw": "歌單回顧、Blue Journey 裝扮感想與超級留言讀信",
+      "summary_zh_tw": "結束壓軸原創曲並回顧本場 7 首完整歌單、宣傳 Spotify 串流與近期直播日程，同時分享久違穿上 Blue Journey 裝扮的感想與精進歌唱的心境，最後進行長段超級留言讀信、替壽星觀眾清唱生日快樂歌並賜予稱號後收尾。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "7QOIIeswUrs",
+      "title": "あてぃしのことばかり考えているぺこーらに隣で嫉妬していたこよちゃん #shorts  #ホロライブ #博衣こより #湊あくあ #切り抜き  #切り抜きあくたん  #vtuber  #兎田ぺこら",
+      "channel_name": "あてぃしの!【切り抜きちゃんねる】",
+      "published_at": null,
+      "duration_seconds": 60,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "C1U7fgjAC_4",
+      "title": "【ホロライブ切り抜き】こよりがぺこらとのオフコラボのエゴサ結果と話しそびれた裏話で発覚!ワーカホリックトークで盛り上がり、まさかの共感と〇〇は解釈不一致w【博衣こより/兎田ぺこら/ホロライブ】",
+      "channel_name": "見たことないホロライブ切り抜き【あすまる】",
+      "published_at": null,
+      "duration_seconds": 241,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "DEvByjv1ZfI",
+      "title": "千呼萬喚Koyo不出來!學了聲樂課後對之前自己唱過的Blue Journey的歌曲感到羞恥的Koyo【博衣こより/Hakui Koyori】【博衣小夜璃中文翻譯精華】",
+      "channel_name": "千小火龍",
+      "published_at": null,
+      "duration_seconds": 207,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "DpLAgaCZEHo",
+      "title": "ぺこらに手料理をご馳走する機会を逃してしまうこより【兎田ぺこら/博衣こより/ホロライブ/切り抜き】",
+      "channel_name": "ホロライブ研究所 / ホロライブ切り抜き",
+      "published_at": null,
+      "duration_seconds": 410,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "OsF_kCzRNp0",
+      "title": "ぺこちゃんとオフコラボの後、一緒にご飯を食べた話をするこよちゃん【ホロライブ切り抜き/博衣こより/兎田ぺこら/秘密結社holoX】",
+      "channel_name": "ばさみ",
+      "published_at": null,
+      "duration_seconds": 338,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "e5E4vWM6xZk",
+      "title": "在佩可拉關台之後約她吃飯!? 這種高難度的挑戰..小夜璃居然成功了!!【hololive中文】 【Vtuber精華】【博衣小夜璃】",
+      "channel_name": "角卷綿羊x赤井心豚牧場",
+      "published_at": null,
+      "duration_seconds": 246,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "f5ZH19BZNNc",
+      "title": "【ホロライブ切り抜き】こよりとぺこらが急接近!こよりの手料理をぺこらに振る舞うチャンス到来!ぺこらの胃袋をゲット?&ホロメンに懐くちいこよに女好き説浮上【博衣こより/兎田ぺこら/ホロライブ】",
+      "channel_name": "見たことないホロライブ切り抜き【あすまる】",
+      "published_at": null,
+      "duration_seconds": 286,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "t14ORgUE3ho",
+      "title": "Pekora eats dinner at Koyori's house.【Animated Hololive/Eng sub】【Pekora/Koyori】",
+      "channel_name": "NUKINO. EN",
+      "published_at": null,
+      "duration_seconds": 86,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "pilot-stress-20",
+  "source_generated_at": "2026-12-13T14:41:32Z"
+}

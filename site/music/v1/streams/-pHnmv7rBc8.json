@@ -1,0 +1,444 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "-pHnmv7rBc8",
+  "channel_id": "UC6eWCld0KwmyHFbAqK3V-Rw",
+  "channel_name": "Hakui Koyori",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【Singing】初歌枠！！！2時間チャレンジ達成なるか！？【博衣こより/ホロライブ】",
+  "published_at": "2021-12-05T11:17:34Z",
+  "duration_seconds": 7336,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Hakui Koyori"
+  ],
+  "stream_summary_zh_tw": "博衣こより的首次個人歌回直播，挑戰連續兩小時歌唱。整場共演唱了 16 首曲目，包含動畫經典（〈ようこそジャパリパークへ〉、〈星間飛行〉、〈ライオン〉、〈God knows...〉、〈紅蓮華〉）、VOCALOID 與流行金曲（〈炉心融解〉、〈うっせぇわ〉、〈夜に駆ける〉、〈ヴァンパイア〉、〈花に亡霊〉）、前輩原創曲〈ほめのび〉以及〈うまぴょい伝説〉與安可曲〈ファンサ〉，氣氛熱烈。",
+  "track_count": 16,
+  "playable_track_count": 16,
+  "talk_chapter_count": 3,
+  "clip_count": 10,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_ad03dec962",
+      "start_seconds": 431,
+      "end_seconds": 635,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ようこそジャパリパークへ",
+      "title_canonical": "ようこそジャパリパークへ",
+      "original_artist": "どうぶつビスケッツ×PPP",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_23780c5971",
+      "start_seconds": 799,
+      "end_seconds": 1080,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "炉心融解",
+      "title_canonical": "炉心融解",
+      "original_artist": "iroha(sasaki) feat. 鏡音リン",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_8ba2729f1e",
+      "start_seconds": 1200,
+      "end_seconds": 1441,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "星間飛行",
+      "title_canonical": "星間飛行",
+      "original_artist": "ランカ・リー＝中島愛",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_5dc1d6a038",
+      "start_seconds": 1478,
+      "end_seconds": 1805,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ダイアモンド クレバス",
+      "title_canonical": "ダイアモンド クレバス",
+      "original_artist": "シェリル・ノーム starring May'n",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_cad69e2d32",
+      "start_seconds": 2072,
+      "end_seconds": 2352,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ライオン",
+      "title_canonical": "ライオン",
+      "original_artist": "May'n / 中島愛",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_4da01ec27c",
+      "start_seconds": 2820,
+      "end_seconds": 3025,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ほめのび",
+      "title_canonical": "ほめのび",
+      "original_artist": "白銀ノエル",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "PiY8mx74RyM",
+          "title": "[MMDホロライブ]どんぐりころころ/ラプラス・ダークネス",
+          "channel_name": "ドラレコ速報",
+          "published_at": null,
+          "duration_seconds": 28,
+          "source_start_seconds": 2820,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "tzHmwBJRQbc",
+          "title": "団長の前でほめのびを見事に歌うもお腹が鳴っちゃう可愛いこよちゃんｗ【博衣こより/白銀ノエル/holoX/ホロライブ切り抜き】",
+          "channel_name": "ホロライブはさみ",
+          "published_at": null,
+          "duration_seconds": 226,
+          "source_start_seconds": 2820,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_b4ca1417a3",
+      "start_seconds": 3182,
+      "end_seconds": 3380,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "うっせぇわ",
+      "title_canonical": "うっせぇわ",
+      "original_artist": "Ado",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "kjiUUcnGRWc",
+          "title": "【博衣こより】うっせぇわ 【VTtuber歌枠/中日字幕】",
+          "channel_name": "島灰",
+          "published_at": null,
+          "duration_seconds": 203,
+          "source_start_seconds": 3182,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_457d5ebd00",
+      "start_seconds": 3525,
+      "end_seconds": 3780,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "はじめてのチュウ",
+      "title_canonical": "はじめてのチュウ",
+      "original_artist": "あんしんパパ",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_a0bdcb3e9a",
+      "start_seconds": 3984,
+      "end_seconds": 4250,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "God knows...",
+      "title_canonical": "God knows...",
+      "original_artist": "涼宮ハルヒ (平野綾)",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_5a2c63ecbb",
+      "start_seconds": 4414,
+      "end_seconds": 4678,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "夜に駆ける",
+      "title_canonical": "夜に駆ける",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_374a5525d2",
+      "start_seconds": 4878,
+      "end_seconds": 5015,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "うまぴょい伝説",
+      "title_canonical": "うまぴょい伝説",
+      "original_artist": "ウマ娘 プリティーダービー",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": "ショートバージョン",
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_4dc526b546",
+      "start_seconds": 5141,
+      "end_seconds": 5235,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "紅蓮華",
+      "title_canonical": "紅蓮華",
+      "original_artist": "LiSA",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": "ショートバージョン（TVサイズ誤選曲）",
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_4dc526b546",
+      "start_seconds": 5292,
+      "end_seconds": 5545,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "紅蓮華",
+      "title_canonical": "紅蓮華",
+      "original_artist": "LiSA",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": "フルバージョン",
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_3d02460469",
+      "start_seconds": 5706,
+      "end_seconds": 5895,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ヴァンパイア",
+      "title_canonical": "ヴァンパイア",
+      "original_artist": "DECO*27 feat. 初音ミク",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_fbc6af5cbb",
+      "start_seconds": 6290,
+      "end_seconds": 6538,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "花に亡霊",
+      "title_canonical": "花に亡霊",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "Vn3AUBlr1NU",
+          "title": "Ghost Appeared After Koyori Sings \"Ghost in a Flower - Yorushika\"",
+          "channel_name": "GUSTI SDY",
+          "published_at": null,
+          "duration_seconds": 151,
+          "source_start_seconds": 6290,
+          "attach_type": "track",
+          "track_index": 15,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_5d718581c0",
+      "start_seconds": 6822,
+      "end_seconds": 7070,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ファンサ",
+      "title_canonical": "ファンサ",
+      "original_artist": "mona (HoneyWorks)",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": "安可曲",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 431,
+      "title_zh_tw": "初歌回開場與 2 小時挑戰宣言",
+      "summary_zh_tw": "博衣こより興奮地迎接首次個人歌回，並宣告挑戰兩小時歌回。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 2352,
+      "end_seconds": 2820,
+      "title_zh_tw": "中場雜談與飲水休息",
+      "summary_zh_tw": "在連唱三首《超時空要塞》歌曲後稍作休息，與觀眾閒聊歌單安排。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 7070,
+      "end_seconds": 7330,
+      "title_zh_tw": "完賽感謝與結尾問候",
+      "summary_zh_tw": "順利達成兩小時初歌回挑戰，感謝觀眾陪伴並道別。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "1_FtUEEE6Kw",
+      "title": "総勢25名でファンサ+ういビーム【ホロライブ】",
+      "channel_name": "ドラレコ速報",
+      "published_at": null,
+      "duration_seconds": 248,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "UM2417h508o",
+      "title": "【ホロライブMMD】ファンサ【ホロライブ/博衣こより】",
+      "channel_name": "ドラレコ速報",
+      "published_at": null,
+      "duration_seconds": 256,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "_--bBxzbFRo",
+      "title": "【博衣こより歌回剪輯】 hakui koyori - god knows /博衣こより| Hololive Sings",
+      "channel_name": "ハイブリッド焼肉屋",
+      "published_at": null,
+      "duration_seconds": 97,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "d8A6nbOc4Ko",
+      "title": "[ホロライブMMD]ヴァンパイア/沙花叉クロヱ",
+      "channel_name": "ドラレコ速報",
+      "published_at": null,
+      "duration_seconds": 181,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "pQP1JVgqU_c",
+      "title": "Kiss from Koyori",
+      "channel_name": "GUSTI SDY",
+      "published_at": null,
+      "duration_seconds": 9,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "qLizVJt0TPQ",
+      "title": "【歌回】馬兒蹦跳傳說—賽馬娘【博衣こより/Hololive】",
+      "channel_name": "雪花居酒屋",
+      "published_at": null,
+      "duration_seconds": 148,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b064",
+  "source_generated_at": "2026-12-14T08:40:00Z"
+}

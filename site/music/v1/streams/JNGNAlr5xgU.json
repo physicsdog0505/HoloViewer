@@ -1,0 +1,246 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "JNGNAlr5xgU",
+  "channel_id": "UCOyYb1c43VlX9rc_lT6NKQw",
+  "channel_name": "Ayunda Risu",
+  "group": "ID",
+  "member_status": "active",
+  "title": "【hololiveID】Vocal Warmup !! -Acapella singing-【Ayunda Risu】",
+  "published_at": "2022-12-20T07:44:08Z",
+  "duration_seconds": 4238,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Ayunda Risu"
+  ],
+  "stream_summary_zh_tw": "本場為 Ayunda Risu 的純無伴奏清唱開嗓直播，約一小時內隨興清唱了多首ひとしずく×やま△ 的經典 Vocaloid 故事曲、未来古代楽団《忘れじの言の葉》、ヒャダイン《Choose me》與 EGOIST《Departures》等曲目，展現極高的清唱實力與聲線變化。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 2,
+  "clip_count": 3,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_57aa87ae3d",
+      "start_seconds": 318,
+      "end_seconds": 539,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "箱庭の夢",
+      "title_canonical": "箱庭の夢",
+      "original_artist": "ひとしずく×やま△",
+      "singers": [
+        "Ayunda Risu"
+      ],
+      "version_note": "acapella",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_eb4ef7fc1e",
+      "start_seconds": 721,
+      "end_seconds": 1020,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "祝福のメシアとアイの塔",
+      "title_canonical": "祝福のメシアとアイの塔",
+      "original_artist": "ひとしずく×やま△",
+      "singers": [
+        "Ayunda Risu"
+      ],
+      "version_note": "acapella",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_4f9c67193b",
+      "start_seconds": 1100,
+      "end_seconds": 1320,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Synchronicity〜第三章 巡る世界のレクイエム〜",
+      "title_canonical": "Synchronicity〜第三章 巡る世界のレクイエム〜",
+      "original_artist": "ひとしずく×やま△",
+      "singers": [
+        "Ayunda Risu"
+      ],
+      "version_note": "acapella",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_65ed0fff0b",
+      "start_seconds": 1399,
+      "end_seconds": 1658,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Inclusion",
+      "title_canonical": "Inclusion",
+      "original_artist": "Lily(WAVE), Morrigan(WAVE)",
+      "singers": [
+        "Ayunda Risu"
+      ],
+      "version_note": "acapella",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_a573516050",
+      "start_seconds": 1681,
+      "end_seconds": 1945,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "四季折の羽",
+      "title_canonical": "四季折の羽",
+      "original_artist": "ひとしずく×やま△",
+      "singers": [
+        "Ayunda Risu"
+      ],
+      "version_note": "acapella",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_db06ad462a",
+      "start_seconds": 2045,
+      "end_seconds": 2307,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "いつか、シンデレラが",
+      "title_canonical": "いつか、シンデレラが",
+      "original_artist": "ひとしずく×やま△",
+      "singers": [
+        "Ayunda Risu"
+      ],
+      "version_note": "acapella",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_97bad6c062",
+      "start_seconds": 2477,
+      "end_seconds": 2722,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Association Actress ~Hunter & Beast~",
+      "title_canonical": "Association Actress ~Hunter & Beast~",
+      "original_artist": "ひとしずく×やま△",
+      "singers": [
+        "Ayunda Risu"
+      ],
+      "version_note": "acapella",
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_a3d63dc241",
+      "start_seconds": 2782,
+      "end_seconds": 2987,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "忘れじの言の葉",
+      "title_canonical": "忘れじの言の葉",
+      "original_artist": "未来古代楽団",
+      "singers": [
+        "Ayunda Risu"
+      ],
+      "version_note": "acapella",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_04e545e25a",
+      "start_seconds": 3073,
+      "end_seconds": 3275,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Choose me",
+      "title_canonical": "Choose me",
+      "original_artist": "ヒャダイン feat. 佐咲紗花",
+      "singers": [
+        "Ayunda Risu"
+      ],
+      "version_note": "acapella",
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_3c40681b67",
+      "start_seconds": 3540,
+      "end_seconds": 3915,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Departures 〜あなたにおくるアイの歌〜",
+      "title_canonical": "Departures 〜あなたにおくるアイの歌〜",
+      "original_artist": "EGOIST",
+      "singers": [
+        "Ayunda Risu"
+      ],
+      "version_note": "acapella",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 317,
+      "title_zh_tw": "開場問候與清唱暖嗓說明",
+      "summary_zh_tw": "Ayunda Risu 以英語與日語向觀眾打招呼，說明這是一場約一小時、無伴奏且不接受點歌的開嗓練唱直播。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3916,
+      "end_seconds": 4238,
+      "title_zh_tw": "結束開嗓與道別",
+      "summary_zh_tw": "唱完最後一首後表示滿一小時、已充分暖嗓，感謝觀眾陪伴並道別。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "O2vwOgpAcHM",
+      "title": "Focus! #ayunda_risu",
+      "channel_name": "At Da Moment【 RORIN 】",
+      "published_at": null,
+      "duration_seconds": 24,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "be51HKp9ggM",
+      "title": "Suara Ayunda Risu Yang Epic Saat Bernyanyi Acapella. TSKR ✨",
+      "channel_name": "At Da Moment【 RORIN 】",
+      "published_at": null,
+      "duration_seconds": 142,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "xX6fnKsi9dk",
+      "title": "Clip Risu, tapi Isinya Cuma Suara Random Dia Pas Karaoke",
+      "channel_name": "Rifu San",
+      "published_at": null,
+      "duration_seconds": 94,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b032",
+  "source_generated_at": "2026-12-14T05:38:00Z"
+}

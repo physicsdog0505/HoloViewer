@@ -1,0 +1,309 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "KDDmplVh7fc",
+  "channel_id": "UC1uv2Oq6kNxgATlCiez59hw",
+  "channel_name": "Tokoyami Towa",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】久しぶりのKARAOKE【常闇トワ】",
+  "published_at": "2022-04-27T11:59:30Z",
+  "duration_seconds": 6170,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Tokoyami Towa"
+  ],
+  "stream_summary_zh_tw": "常闇永遠久違的純歌回直播，開場先分享電腦當機與網路降速的小插曲，隨後演唱米津玄師、KANA-BOON、YUI、椎名林檎、Ado 等多首日系流行與動漫、Vocaloid 經典曲目，後半段則進行網路測速、感謝支持與 SuperChat 讀留言雜談。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 2,
+  "clip_count": 9,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_d081b08393",
+      "start_seconds": 400,
+      "end_seconds": 681,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Lemon",
+      "title_canonical": "Lemon",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_8c199ca2c2",
+      "start_seconds": 838,
+      "end_seconds": 1055,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シルエット",
+      "title_canonical": "シルエット",
+      "original_artist": "KANA-BOON",
+      "singers": [
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_796b330dd6",
+      "start_seconds": 1123,
+      "end_seconds": 1339,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "CHE.R.RY",
+      "title_canonical": "CHE.R.RY",
+      "original_artist": "YUI",
+      "singers": [
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_37504c756c",
+      "start_seconds": 1448,
+      "end_seconds": 1630,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Rolling star",
+      "title_canonical": "Rolling star",
+      "original_artist": "YUI",
+      "singers": [
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_89655055d1",
+      "start_seconds": 1730,
+      "end_seconds": 1996,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "創聖のアクエリオン",
+      "title_canonical": "創聖のアクエリオン",
+      "original_artist": "AKINO",
+      "singers": [
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_ab5df6e50f",
+      "start_seconds": 2150,
+      "end_seconds": 2381,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "気まぐれロマンティック",
+      "title_canonical": "気まぐれロマンティック",
+      "original_artist": "いきものがかり",
+      "singers": [
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_09e1faec1b",
+      "start_seconds": 2681,
+      "end_seconds": 2906,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "丸の内サディスティック",
+      "title_canonical": "丸の内サディスティック",
+      "original_artist": "椎名林檎",
+      "singers": [
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_79e7f1c82f",
+      "start_seconds": 3090,
+      "end_seconds": 3429,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "踊",
+      "title_canonical": "踊",
+      "original_artist": "Ado",
+      "singers": [
+        "Tokoyami Towa"
+      ],
+      "version_note": "中段重唱調整",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_1c3b2d2bc5",
+      "start_seconds": 3583,
+      "end_seconds": 3807,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "-ERROR",
+      "title_canonical": "-ERROR",
+      "original_artist": "niki feat. Lily",
+      "singers": [
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "1aqAKmUnew8",
+          "title": "Startendがきっかけで好きになったリスナーの正直なコメントを読んだトワ様【常闇トワホロライブ切り抜き】",
+          "channel_name": "ほろこれ[ホロライブ切り抜き]",
+          "published_at": null,
+          "duration_seconds": 60,
+          "source_start_seconds": 3583,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "61rLiJJHZrU",
+          "title": "【暈船現場】直播各種萌音真的...太可愛啦!【常闇トワ】【常闇永遠】【Vtuber中文翻譯】",
+          "channel_name": "タク-ふーみ專門店",
+          "published_at": null,
+          "duration_seconds": 64,
+          "source_start_seconds": 3583,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "M-uyntUtAO8",
+          "title": "回線速度が80Mbpsが発覚し連鎖的に不幸に見舞われるトワ様w【常闇トワ ホロライブ切り抜き】",
+          "channel_name": "ホロライブジュース",
+          "published_at": null,
+          "duration_seconds": 111,
+          "source_start_seconds": 3583,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "nTUBAd7jicQ",
+          "title": "Towa大人好可憐!電腦死機、歌單遺失,想處理的時候手還撞到了...很痛啊! 【hololive中文】 【Vtuber精華】【常闇トワ】【とこやみとわ】【常闇永遠】",
+          "channel_name": "角卷綿羊x赤井心豚牧場",
+          "published_at": null,
+          "duration_seconds": 133,
+          "source_start_seconds": 3583,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "q0pg8fdr7ls",
+          "title": "久々のソロ配信なのに不運に見舞われ開幕からヘラってイヤイヤ期を迎える常闇トワ【ホロライブ切り抜き】",
+          "channel_name": "ホロライブ速報【切り抜きch】",
+          "published_at": null,
+          "duration_seconds": 209,
+          "source_start_seconds": 3583,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 398,
+      "title_zh_tw": "開場問候與電腦網路狀況分享",
+      "summary_zh_tw": "向觀眾打招呼，聊到近期電腦當機與網路速度驟降的小插曲，並調整歌回設備。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3808,
+      "end_seconds": 6169,
+      "title_zh_tw": "收尾雜談、網路測速與 SuperChat 感謝",
+      "summary_zh_tw": "結束演唱後測試網路速度、感謝觀眾支持並讀 SuperChat，途中還即興哼唱迪士尼風格搞笑段子。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "1Q2z1GxNYLs",
+      "title": "Towa Has Too Many Plushies",
+      "channel_name": "Towa Clips",
+      "published_at": null,
+      "duration_seconds": 90,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "APeryJZF2Nc",
+      "title": "Towa Kesel Kecepatan Internetnya Menurun!【Hololive JP Sub Indo】",
+      "channel_name": "Riansa",
+      "published_at": null,
+      "duration_seconds": 65,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "SoHnuMB-EI0",
+      "title": "Tokoyami Towa showing her talent for composing music【with sheet music】【hololive/clip/Eng sub】",
+      "channel_name": "hololive clipland EN",
+      "published_at": null,
+      "duration_seconds": 181,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "kCL_7j1bDK0",
+      "title": "El Problema de Towa con los Peluches [Hololive Sub Español] #hololivesubespañol",
+      "channel_name": "Starjosephk",
+      "published_at": null,
+      "duration_seconds": 141,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b049",
+  "source_generated_at": "2026-12-14T09:40:00Z"
+}

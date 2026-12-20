@@ -1,0 +1,486 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "ETYLszZJTS4",
+  "channel_id": "UCGzTVXqMQHa4AgJVJIVvtDQ",
+  "channel_name": "Kikirara Vivi",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【耐久歌枠/KARAOKE】３０万人目指して歌枠耐久！【 #綺々羅々ヴィヴィ #hololiveDEV_IS #FLOWGLOW】",
+  "published_at": "2025-03-15T11:18:21Z",
+  "duration_seconds": 13054,
+  "category": "endurance_karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Kikirara Vivi"
+  ],
+  "stream_summary_zh_tw": "本場為綺々羅々ヴィヴィ挑戰頻道 30 萬訂閱的耐久歌回，雖然開場與前段接連遇到串流轉圈及音訊介面異常靜音等突發狀況，仍在觀眾溫暖應援下順利突破 30 萬訂閱大關。全場共演唱 24 首曲目，從偶像、動漫、搖滾一路唱到多首抒情金曲，最後以安可曲〈瞬間ハートビート〉與〈FG ROADSTER〉及長篇唸 SC 感謝觀眾一路相伴。",
+  "track_count": 24,
+  "playable_track_count": 24,
+  "talk_chapter_count": 9,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_c34d85feb4",
+      "start_seconds": 305,
+      "end_seconds": 480,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "瞬間ハートビート / ReGLOSS",
+      "title_canonical": "瞬間ハートビート",
+      "original_artist": "ReGLOSS",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_89a4b1f8de",
+      "start_seconds": 707,
+      "end_seconds": 867,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "おもかげ / milet×Aimer×幾田りら",
+      "title_canonical": "おもかげ",
+      "original_artist": "milet×Aimer×幾田りら",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_7c9363dc09",
+      "start_seconds": 1621,
+      "end_seconds": 1708,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ハピチョコ / FRUITS ZIPPER",
+      "title_canonical": "ハピチョコ",
+      "original_artist": "FRUITS ZIPPER",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_c6ec72b55a",
+      "start_seconds": 1727,
+      "end_seconds": 1825,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Catch the Moment / LiSA",
+      "title_canonical": "Catch the Moment",
+      "original_artist": "LiSA",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_be9132c6fa",
+      "start_seconds": 2133,
+      "end_seconds": 2240,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "残酷な天使のテーゼ / 高橋洋子",
+      "title_canonical": "残酷な天使のテーゼ",
+      "original_artist": "高橋洋子",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_970893a218",
+      "start_seconds": 2381,
+      "end_seconds": 2491,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "絶対アイドル辞めないで / =LOVE",
+      "title_canonical": "絶対アイドル辞めないで",
+      "original_artist": "=LOVE",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_a2c0a732ff",
+      "start_seconds": 2600,
+      "end_seconds": 2718,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "好きすぎて バカみたい / DEF.DIVA",
+      "title_canonical": "好きすぎて バカみたい",
+      "original_artist": "DEF.DIVA",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_4c0ac8ecf5",
+      "start_seconds": 2821,
+      "end_seconds": 3072,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ウェカピポ / SOUL'd OUT",
+      "title_canonical": "ウェカピポ",
+      "original_artist": "SOUL'd OUT",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_701ea88e36",
+      "start_seconds": 3226,
+      "end_seconds": 3571,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "KissHug / aiko",
+      "title_canonical": "KissHug",
+      "original_artist": "aiko",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_cd476d8056",
+      "start_seconds": 3642,
+      "end_seconds": 3720,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "サリシノハラ / みきとP feat. 初音ミク",
+      "title_canonical": "サリシノハラ",
+      "original_artist": "みきとP feat. 初音ミク",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_1585c9a858",
+      "start_seconds": 3810,
+      "end_seconds": 3965,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "SAKURA / いきものがかり",
+      "title_canonical": "SAKURA",
+      "original_artist": "いきものがかり",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_dd9d4ebaae",
+      "start_seconds": 4013,
+      "end_seconds": 4105,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Sign / FLOW",
+      "title_canonical": "Sign",
+      "original_artist": "FLOW",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_73a1b8439f",
+      "start_seconds": 4218,
+      "end_seconds": 4300,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "そばかす / JUDY AND MARY",
+      "title_canonical": "そばかす",
+      "original_artist": "JUDY AND MARY",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_c4696d2e53",
+      "start_seconds": 4432,
+      "end_seconds": 4720,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "secret base 〜君がくれたもの〜 / ZONE",
+      "title_canonical": "secret base 〜君がくれたもの〜",
+      "original_artist": "ZONE",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_155181613d",
+      "start_seconds": 4753,
+      "end_seconds": 5030,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "変わらないもの / 奥華子",
+      "title_canonical": "変わらないもの",
+      "original_artist": "奥華子",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_cf140147b4",
+      "start_seconds": 5042,
+      "end_seconds": 5135,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "前前前世 / RADWIMPS",
+      "title_canonical": "前前前世",
+      "original_artist": "RADWIMPS",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_acdcf15790",
+      "start_seconds": 5197,
+      "end_seconds": 5598,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "スパークル / RADWIMPS",
+      "title_canonical": "スパークル",
+      "original_artist": "RADWIMPS",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_a0a2d2078c",
+      "start_seconds": 5662,
+      "end_seconds": 5910,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "いのちの名前 / 木村弓",
+      "title_canonical": "いのちの名前",
+      "original_artist": "木村弓",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 19,
+      "song_id": "song_1e86625ef0",
+      "start_seconds": 5959,
+      "end_seconds": 6075,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "猫 / DISH//",
+      "title_canonical": "猫",
+      "original_artist": "DISH//",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 20,
+      "song_id": "song_ba0359d16e",
+      "start_seconds": 6232,
+      "end_seconds": 6435,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ただ君に晴れ / ヨルシカ",
+      "title_canonical": "ただ君に晴れ",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 21,
+      "song_id": "song_7602073ca8",
+      "start_seconds": 6453,
+      "end_seconds": 6805,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ありがとう / いきものがかり",
+      "title_canonical": "ありがとう",
+      "original_artist": "いきものがかり",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 22,
+      "song_id": "song_f8df3a45a1",
+      "start_seconds": 6850,
+      "end_seconds": 7110,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Shiny Smily Story / Hololive IDOL PROJECT",
+      "title_canonical": "Shiny Smily Story",
+      "original_artist": "Hololive IDOL PROJECT",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 23,
+      "song_id": "song_c34d85feb4",
+      "start_seconds": 7296,
+      "end_seconds": 7500,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "瞬間ハートビート / ReGLOSS",
+      "title_canonical": "瞬間ハートビート",
+      "original_artist": "ReGLOSS",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 24,
+      "song_id": "song_a142ef2163",
+      "start_seconds": 7545,
+      "end_seconds": 7732,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "FG ROADSTER / FLOW GLOW",
+      "title_canonical": "FG ROADSTER",
+      "original_artist": "FLOW GLOW",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 305,
+      "title_zh_tw": "開場問候與 30 萬訂閱耐久說明",
+      "summary_zh_tw": "向觀眾打招呼並開啟 30 萬訂閱歌回耐久，一邊排除轉圈與系統設定狀況一邊放鬆準備開唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 867,
+      "end_seconds": 1621,
+      "title_zh_tw": "靜音突發狀況與突破 30 萬訂閱感言",
+      "summary_zh_tw": "途中遭遇音訊介面異常導致靜音的狀況下迎來頻道 30 萬訂閱突破，修復麥克風後激動感謝觀眾一路以來的溫暖支持，並調整心情繼續演唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1825,
+      "end_seconds": 2133,
+      "title_zh_tw": "打字報幕與春季話題閒聊",
+      "summary_zh_tw": "邊慢速打字更新曲名邊感謝斗內與會員加入，聊起三月換季與《Minecraft》近況後進入經典動畫曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2240,
+      "end_seconds": 2381,
+      "title_zh_tw": "與聊天室互動接梗",
+      "summary_zh_tw": "與觀眾互動玩起《新世紀福音戰士》台詞梗並確認串流連線狀態。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2491,
+      "end_seconds": 2600,
+      "title_zh_tw": "欣賞前輩演出感想與《Minecraft》目標",
+      "summary_zh_tw": "分享因看過さくらみこ前輩的演出而想挑戰偶像歌曲，並笑稱自己還有很多想在《Minecraft》之外挑戰的事情。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 3072,
+      "end_seconds": 3226,
+      "title_zh_tw": "翻唱曲循環播放趣事與抒情歌預告",
+      "summary_zh_tw": "聊到與白銀ノエル前輩合作翻唱公開後自己連續重播四小時的趣事，並說明平時像在 KTV 歡唱般較少唱抒情歌，接著喝水準備挑戰〈KissHug〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 3571,
+      "end_seconds": 3642,
+      "title_zh_tw": "KTV 飲料話題",
+      "summary_zh_tw": "笑談唱 KTV 喝碳酸飲料容易打嗝的趣事，隨即準備下一首歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 7110,
+      "end_seconds": 7296,
+      "title_zh_tw": "安可請求與雙耳音訊微調",
+      "summary_zh_tw": "感謝觀眾一路陪伴達成 30 萬訂閱，自發喊起安可並調整回音與單耳音訊設定，準備帶來兩首安可曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 7732,
+      "end_seconds": 13053,
+      "title_zh_tw": "新單曲宣傳、30 萬訂閱致謝與唸 SC",
+      "summary_zh_tw": "宣傳 FLOW GLOW 第二張單曲〈24K GOLD〉，感性回顧從開台突發狀況到達成 30 萬訂閱的點滴，隨後逐一唸讀祝賀的超級留言並向觀眾道別結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w2-b030",
+  "source_generated_at": "2026-12-14T04:43:00Z"
+}

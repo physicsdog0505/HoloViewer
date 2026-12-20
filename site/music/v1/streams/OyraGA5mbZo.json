@@ -1,0 +1,390 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "OyraGA5mbZo",
+  "channel_id": "UC9LSiN9hXI55svYEBrrK-tw",
+  "channel_name": "Isaki Riona",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【３D歌枠🎤】2025年もあと少し！！今日は忘年会だあああ❤【ホロライブ DEV_IS 響咲リオナ】",
+  "published_at": "2025-12-30T11:40:14Z",
+  "duration_seconds": 5660,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Isaki Riona"
+  ],
+  "stream_summary_zh_tw": "響咲リオナ於 2025 年年末舉辦的 3D 忘年會歌回，全程以自己喜愛的曲目為主軸，連唱多首コレサワ作品、早安家族與偶像歌曲，並挑戰《革命道中》與《IRIS OUT》等高難度曲目；中場穿插 3D 追蹤調整與換裝小插曲，最後回顧出道滿一年的心路歷程並以《Shiny Smily Story》為 2025 年畫下溫暖熱血的句點。",
+  "track_count": 15,
+  "playable_track_count": 15,
+  "talk_chapter_count": 15,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_f59aff16ae",
+      "start_seconds": 304,
+      "end_seconds": 418,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "PONPONPON",
+      "title_canonical": "PONPONPON",
+      "original_artist": "きゃりーぱみゅぱみゅ",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": "初次演唱（結束後因伴奏音量過小重唱一次）",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_f59aff16ae",
+      "start_seconds": 432,
+      "end_seconds": 538,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "PONPONPON",
+      "title_canonical": "PONPONPON",
+      "original_artist": "きゃりーぱみゅぱみゅ",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": "調整伴奏與人聲音量平衡後重唱",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_fb636529a1",
+      "start_seconds": 645,
+      "end_seconds": 896,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "恋するユニバース",
+      "title_canonical": "恋するユニバース",
+      "original_artist": "SCANDAL",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_78a0d94dbe",
+      "start_seconds": 1120,
+      "end_seconds": 1323,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "革命道中",
+      "title_canonical": "革命道中",
+      "original_artist": "アイナ・ジ・エンド",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_17bddeaf86",
+      "start_seconds": 1425,
+      "end_seconds": 1639,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "I LOVE ME",
+      "title_canonical": "I LOVE ME",
+      "original_artist": "コレサワ",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_59bf22e7c3",
+      "start_seconds": 1720,
+      "end_seconds": 1919,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "こんなあたしはいかがですか",
+      "title_canonical": "こんなあたしはいかがですか",
+      "original_artist": "コレサワ",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_67a52ec71e",
+      "start_seconds": 2295,
+      "end_seconds": 2449,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "かわいいもん",
+      "title_canonical": "かわいいもん",
+      "original_artist": "コレサワ",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_a9856e76d7",
+      "start_seconds": 2495,
+      "end_seconds": 2715,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "「ひとりで生きられそう」って それってねえ、褒めているの？",
+      "title_canonical": "「ひとりで生きられそう」って それってねえ、褒めているの？",
+      "original_artist": "Juice=Juice",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_6b33e7978c",
+      "start_seconds": 2839,
+      "end_seconds": 3044,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "超最強",
+      "title_canonical": "超最強",
+      "original_artist": "超ときめき♡宣伝部",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_6d80fe9722",
+      "start_seconds": 3129,
+      "end_seconds": 3278,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "IRIS OUT",
+      "title_canonical": "IRIS OUT",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_d4e0ee3d3f",
+      "start_seconds": 3435,
+      "end_seconds": 3672,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "服を着て、恋したい",
+      "title_canonical": "服を着て、恋したい",
+      "original_artist": "いぎなり東北産",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_ae6ccc7d1f",
+      "start_seconds": 3775,
+      "end_seconds": 4016,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "世界はあなたに笑いかけている",
+      "title_canonical": "世界はあなたに笑いかけている",
+      "original_artist": "Little Glee Monster",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_48050c149b",
+      "start_seconds": 4193,
+      "end_seconds": 4533,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "君の知らない物語",
+      "title_canonical": "君の知らない物語",
+      "original_artist": "supercell",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_d82126480e",
+      "start_seconds": 4605,
+      "end_seconds": 4804,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アナタボシ",
+      "title_canonical": "アナタボシ",
+      "original_artist": "MilkyWay",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_f8df3a45a1",
+      "start_seconds": 5075,
+      "end_seconds": 5335,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Shiny Smily Story",
+      "title_canonical": "Shiny Smily Story",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 304,
+      "title_zh_tw": "開場待機與年末問候",
+      "summary_zh_tw": "播放待機動畫與片頭曲後登場打招呼，宣告舉辦 2025 年年末 3D 忘年會歌回，並調整麥克風與人聲音量。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 538,
+      "end_seconds": 645,
+      "title_zh_tw": "音量微調與選曲閒聊",
+      "summary_zh_tw": "完成《PONPONPON》重唱後確認聲音平衡，分享近期運氣與接下來最愛的 SCANDAL 選曲環節。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 896,
+      "end_seconds": 1120,
+      "title_zh_tw": "回顧 2025 出道一年與 3D 舞台感言",
+      "summary_zh_tw": "聊起以 FLOW GLOW 身分活動滿一年的心路歷程，坦露等待 3D Live 期間的不安與獲得觀眾肯定後的感謝。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1323,
+      "end_seconds": 1425,
+      "title_zh_tw": "談及《革命道中》與舞台夢想",
+      "summary_zh_tw": "驚呼《革命道中》登上日本唱片大賞，立下未來想站上更大舞台的目標，並預告接下來要唱的愛曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1639,
+      "end_seconds": 1720,
+      "title_zh_tw": "介紹《I LOVE ME》與喝水休息",
+      "summary_zh_tw": "分享在 3D Live 前缺乏自信時常聽《I LOVE ME》獲得鼓勵，並提到今天早上六點半就起床活動。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 1919,
+      "end_seconds": 2295,
+      "title_zh_tw": "3D 追蹤調整與換裝小插曲",
+      "summary_zh_tw": "發現角色一直閉眼與動作追蹤異常，請工作人員協助調整後短暫離席，回來時展示外套與觀眾喜愛的造型。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 2449,
+      "end_seconds": 2495,
+      "title_zh_tw": "忘年會選曲方針與對コレサワ的喜愛",
+      "summary_zh_tw": "表示這場忘年會歌回完全以自己最喜歡的歌曲為主，隨後進入下一首早安家族系列選曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 2715,
+      "end_seconds": 2839,
+      "title_zh_tw": "與 Kiara 前輩互動並預告偶像曲",
+      "summary_zh_tw": "開心發現 Kiara 前輩正在收看直播並約定一起去唱早安家族卡拉 OK，接著挑選偶像歌曲準備演唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 3044,
+      "end_seconds": 3129,
+      "title_zh_tw": "稱讚《超最強》與下一首挑戰預告",
+      "summary_zh_tw": "聊起 Vivi 也唱了《超最強》並表示兩人歌單品味很合，隨後預告挑戰下一首高難度快歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 3278,
+      "end_seconds": 3435,
+      "title_zh_tw": "鏈鋸人台詞梗與新歌介紹",
+      "summary_zh_tw": "演唱後玩起電次與真紀真台詞梗，接著介紹平常歌回清單裡沒有、今天首度帶來的新選曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 3672,
+      "end_seconds": 3775,
+      "title_zh_tw": "聊起大森靖子與早起作息",
+      "summary_zh_tw": "介紹剛才的歌曲由大森靖子創作，並感嘆今天早起沒睡午覺，還要撐到八點半與後續聯動行程。",
+      "clips": []
+    },
+    {
+      "chapter_index": 12,
+      "start_seconds": 4016,
+      "end_seconds": 4193,
+      "title_zh_tw": "自嘲「Rikky」音量事故與黑歷史",
+      "summary_zh_tw": "分享先前以「Rikky」聲線登場時麥克風收音太小的搞笑往事，笑說如果下次再登場一定要調整好音量雪恥。",
+      "clips": []
+    },
+    {
+      "chapter_index": 13,
+      "start_seconds": 4533,
+      "end_seconds": 4605,
+      "title_zh_tw": "喝水休息與預告最後兩首",
+      "summary_zh_tw": "感謝大家聆聽《君の知らない物語》，喝水喘口氣後表示剩下約十分鐘，準備進入最後兩首挑戰曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 14,
+      "start_seconds": 4804,
+      "end_seconds": 5075,
+      "title_zh_tw": "預告「打屁股」聯動與 2026 年展望",
+      "summary_zh_tw": "跳完舞累到坐下休息，預告稍晚十點半與祭前輩的「ケツバット」懲罰聯動，並真摯感謝大家 2025 年的支持、期許 2026 年腳踏實地繼續衝刺。",
+      "clips": []
+    },
+    {
+      "chapter_index": 15,
+      "start_seconds": 5335,
+      "end_seconds": 5660,
+      "title_zh_tw": "謝幕感言、正念冥想彩蛋與散場",
+      "summary_zh_tw": "感謝觀眾在年末前來相聚，預告明年一月與二月仍會每月舉辦一次 3D 歌回，最後以搞笑的正念冥想引導觀眾發文按讚訂閱作為收尾。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w2-b001",
+  "source_generated_at": "2026-12-13T19:33:20Z"
+}

@@ -1,0 +1,222 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "ubTjdJhnW5o",
+  "channel_id": "UCQ0UDLQCjY0rmuxCDE38FGg",
+  "channel_name": "Natsuiro Matsuri",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】清楚担当のおうた♡ / Singing KARAOKE【ホロライブ/夏色まつり】",
+  "published_at": "2023-07-14T12:35:25Z",
+  "duration_seconds": 6713,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Natsuiro Matsuri"
+  ],
+  "stream_summary_zh_tw": "夏色祭因剛睡醒稍微遲到開場的深夜歌回，以多首經典 Vocaloid 曲目為主軸，穿插一段清唱版《ヴェノム》，最後以《気まぐれロマンティック》收尾。曲間除了展示可愛的獸耳與天使惡魔裝飾素材，也輕鬆分享了星巴克蜜桃星冰樂、身高差與青蛙化現象等生活雜談，並在歌回結束後唸完所有 Super Chat。",
+  "track_count": 8,
+  "playable_track_count": 8,
+  "talk_chapter_count": 8,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_9944a4d46d",
+      "start_seconds": 420,
+      "end_seconds": 655,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アユミ☆マジカルショータイム",
+      "title_canonical": "アユミ☆マジカルショータイム",
+      "original_artist": "キノシタ feat. 音街ウナ",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_b5671cabd9",
+      "start_seconds": 1191,
+      "end_seconds": 1395,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "トンデモワンダーズ",
+      "title_canonical": "トンデモワンダーズ",
+      "original_artist": "sasakure.UK",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_bdb775785d",
+      "start_seconds": 2131,
+      "end_seconds": 2325,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "フォニイ",
+      "title_canonical": "フォニイ",
+      "original_artist": "ツミキ",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_2faef2b4e8",
+      "start_seconds": 2630,
+      "end_seconds": 2842,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ダブルラリアット",
+      "title_canonical": "ダブルラリアット",
+      "original_artist": "アゴアニキ",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_fd9f635288",
+      "start_seconds": 3470,
+      "end_seconds": 3685,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ダーリンダンス",
+      "title_canonical": "ダーリンダンス",
+      "original_artist": "かいりきベア",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_a532a4a12e",
+      "start_seconds": 3815,
+      "end_seconds": 3850,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヴェノム",
+      "title_canonical": "ヴェノム",
+      "original_artist": "かいりきベア",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": "僅唱第一段・清唱",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_8629306931",
+      "start_seconds": 4091,
+      "end_seconds": 4315,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "デリヘル呼んだら君が来た",
+      "title_canonical": "デリヘル呼んだら君が来た",
+      "original_artist": "ナナホシ管弦楽団",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_ab5df6e50f",
+      "start_seconds": 4520,
+      "end_seconds": 4760,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "気まぐれロマンティック",
+      "title_canonical": "気まぐれロマンティック",
+      "original_artist": "いきものがかり",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 116,
+      "end_seconds": 419,
+      "title_zh_tw": "剛睡醒遲到道歉與待機室趣事",
+      "summary_zh_tw": "向觀眾為剛睡醒遲到道歉，聊到待機室裡的納豆梗並切換唱歌用麥克風。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 656,
+      "end_seconds": 1190,
+      "title_zh_tw": "展示 GIF 獸耳與天使惡魔裝飾素材",
+      "summary_zh_tw": "在畫面上測試並展示各種動態 GIF 獸耳、天使與惡魔裝飾素材。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1396,
+      "end_seconds": 2130,
+      "title_zh_tw": "星巴克蜜桃星冰樂與生活近況",
+      "summary_zh_tw": "分享星巴克蜜桃星冰樂、Instagram 近況以及甜點酒的保存話題。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2326,
+      "end_seconds": 2629,
+      "title_zh_tw": "想學的歌曲與發音小聊",
+      "summary_zh_tw": "聊到接下來想練習的新歌，並自嘲不太擅長發「ら行」的音。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2843,
+      "end_seconds": 3465,
+      "title_zh_tw": "身高差、青蛙化現象與生魚片喜好",
+      "summary_zh_tw": "討論理想身高差、網路熱議的青蛙化與狗狗化現象，以及喜歡的生魚片種類。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 3883,
+      "end_seconds": 4070,
+      "title_zh_tw": "聊起《ヴィラン》與選曲",
+      "summary_zh_tw": "在清唱完《ヴェノム》後聊到《ヴィラン》等歌曲並挑選下一首曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 4320,
+      "end_seconds": 4515,
+      "title_zh_tw": "歌詞解讀與媽媽的愛",
+      "summary_zh_tw": "聊到剛才歌曲的歌詞涵義與家人互動，感謝媽媽一直以來的支持。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 4761,
+      "end_seconds": 6670,
+      "title_zh_tw": "結束問候與 Super Chat 感謝",
+      "summary_zh_tw": "唱完最後一首歌後向觀眾道謝，並逐一唸出本場所有 Super Chat 留言。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b018",
+  "source_generated_at": "2026-12-14T09:30:00Z"
+}

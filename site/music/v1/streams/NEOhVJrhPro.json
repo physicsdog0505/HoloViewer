@@ -1,0 +1,891 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "NEOhVJrhPro",
+  "channel_id": "UChAnqc_AY5_I3Px5dig3X1Q",
+  "channel_name": "Inugami Korone",
+  "group": "JP",
+  "member_status": "active",
+  "title": "深夜のお歌配信！",
+  "published_at": "2020-06-09T19:30:13Z",
+  "duration_seconds": 12905,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Inugami Korone"
+  ],
+  "stream_summary_zh_tw": "戌神沁音原本預計只唱 1 小時左右，結果在深夜越唱越起勁，一口氣唱了超過三個半小時、共 30 首懷舊特攝戰隊、昭和動畫與經典流行歌；過程中還跟觀眾大聊《來自深淵》與《暮蟬鳴泣時》等動畫話題，最後即興哼唱《來自深淵》片頭曲收尾。",
+  "track_count": 30,
+  "playable_track_count": 30,
+  "talk_chapter_count": 5,
+  "clip_count": 26,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_dfc196231b",
+      "start_seconds": 391,
+      "end_seconds": 585,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "薔薇は美しく散る",
+      "title_canonical": "薔薇は美しく散る",
+      "original_artist": "鈴木宏子",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_b0a89f6721",
+      "start_seconds": 854,
+      "end_seconds": 1057,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ペガサス幻想",
+      "title_canonical": "ペガサス幻想",
+      "original_artist": "MAKE-UP",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_98ab186ef9",
+      "start_seconds": 1248,
+      "end_seconds": 1443,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "光戦隊マスクマン",
+      "title_canonical": "光戦隊マスクマン",
+      "original_artist": "影山ヒロノブ",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_0aa762247a",
+      "start_seconds": 1629,
+      "end_seconds": 1834,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シークレット カクレンジャー",
+      "title_canonical": "シークレット カクレンジャー",
+      "original_artist": "トゥー・チー・チェン",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_cbadcef329",
+      "start_seconds": 2000,
+      "end_seconds": 2168,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "鳥人戦隊ジェットマン",
+      "title_canonical": "鳥人戦隊ジェットマン",
+      "original_artist": "影山ヒロノブ",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_337dfb4b48",
+      "start_seconds": 2297,
+      "end_seconds": 2489,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "愛をとりもどせ!!",
+      "title_canonical": "愛をとりもどせ!!",
+      "original_artist": "クリスタルキング",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_247f98f063",
+      "start_seconds": 2683,
+      "end_seconds": 2781,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "鉄人28号",
+      "title_canonical": "鉄人28号",
+      "original_artist": "デューク・エイセス",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_f92d6d3eaa",
+      "start_seconds": 2896,
+      "end_seconds": 3134,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "爆竜戦隊アバレンジャー",
+      "title_canonical": "爆竜戦隊アバレンジャー",
+      "original_artist": "遠藤正明",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_5697f150c9",
+      "start_seconds": 3383,
+      "end_seconds": 3572,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "エースをねらえ！",
+      "title_canonical": "エースをねらえ！",
+      "original_artist": "大杉久美子",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_6dd74f247c",
+      "start_seconds": 3646,
+      "end_seconds": 3868,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "宙船",
+      "title_canonical": "宙船",
+      "original_artist": "TOKIO",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_f69c81b5be",
+      "start_seconds": 4002,
+      "end_seconds": 4162,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "デビルマンのうた",
+      "title_canonical": "デビルマンのうた",
+      "original_artist": "十田敬三",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_30baebb44e",
+      "start_seconds": 4348,
+      "end_seconds": 4539,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "進め!ゴレンジャー",
+      "title_canonical": "進め!ゴレンジャー",
+      "original_artist": "ささきいさお・堀江美都子",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_ae1f72c3e0",
+      "start_seconds": 4967,
+      "end_seconds": 5122,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ルパン三世 愛のテーマ",
+      "title_canonical": "ルパン三世 愛のテーマ",
+      "original_artist": "水木一郎",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_8f6fe91bac",
+      "start_seconds": 5603,
+      "end_seconds": 5760,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "曇天",
+      "title_canonical": "曇天",
+      "original_artist": "DOES",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": "部分・途中まで",
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_beac79ad89",
+      "start_seconds": 5958,
+      "end_seconds": 6167,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "オーレ! オーレンジャー",
+      "title_canonical": "オーレ! オーレンジャー",
+      "original_artist": "速水けんたろう",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_58301ca5a1",
+      "start_seconds": 6226,
+      "end_seconds": 6479,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ブラック★ロックシューター",
+      "title_canonical": "ブラック★ロックシューター",
+      "original_artist": "supercell feat. 初音ミク",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_468cbbdfc5",
+      "start_seconds": 6659,
+      "end_seconds": 6750,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "空耳ケーキ",
+      "title_canonical": "空耳ケーキ",
+      "original_artist": "Oranges & Lemons",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_73bb275bf7",
+      "start_seconds": 6882,
+      "end_seconds": 7081,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "黒毛和牛上塩タン焼680円",
+      "title_canonical": "黒毛和牛上塩タン焼680円",
+      "original_artist": "大塚愛",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 19,
+      "song_id": "song_e09e9c5d67",
+      "start_seconds": 7198,
+      "end_seconds": 7363,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ジャッカー電撃隊",
+      "title_canonical": "ジャッカー電撃隊",
+      "original_artist": "ささきいさお",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 20,
+      "song_id": "song_aaa2cb58a6",
+      "start_seconds": 7532,
+      "end_seconds": 7769,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "空色デイズ",
+      "title_canonical": "空色デイズ",
+      "original_artist": "中川翔子",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "IBz5EpBWOyk",
+          "title": "Korone - Sorairo Days",
+          "channel_name": "Gaki",
+          "published_at": null,
+          "duration_seconds": 251,
+          "source_start_seconds": 7532,
+          "attach_type": "track",
+          "track_index": 20,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "QPYTCfJApV4",
+          "title": "【Vtuber歌回剪輯】沁音的手指鑽頭天元突破了!――空色デイズ【戌神沁音】",
+          "channel_name": "KNC的Vtuber翻譯局",
+          "published_at": null,
+          "duration_seconds": 450,
+          "source_start_seconds": 7532,
+          "attach_type": "track",
+          "track_index": 20,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 21,
+      "song_id": "song_cc4fbdab92",
+      "start_seconds": 8481,
+      "end_seconds": 8575,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "カルマ",
+      "title_canonical": "カルマ",
+      "original_artist": "BUMP OF CHICKEN",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": "部分・途中まで",
+      "clips": []
+    },
+    {
+      "track_index": 22,
+      "song_id": "song_e14b8b0a83",
+      "start_seconds": 8622,
+      "end_seconds": 8698,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "卒業",
+      "title_canonical": "卒業",
+      "original_artist": "ガガガSP",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 23,
+      "song_id": "song_d915ed7d19",
+      "start_seconds": 8966,
+      "end_seconds": 9204,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シャボン玉",
+      "title_canonical": "シャボン玉",
+      "original_artist": "モーニング娘。",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 24,
+      "song_id": "song_dde9ed51f5",
+      "start_seconds": 9444,
+      "end_seconds": 9575,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "キューティーハニー",
+      "title_canonical": "キューティーハニー",
+      "original_artist": "前川陽子",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 25,
+      "song_id": "song_be9132c6fa",
+      "start_seconds": 9843,
+      "end_seconds": 10079,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "残酷な天使のテーゼ",
+      "title_canonical": "残酷な天使のテーゼ",
+      "original_artist": "高橋洋子",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 26,
+      "song_id": "song_8ca26acd60",
+      "start_seconds": 10253,
+      "end_seconds": 10531,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "カブトムシ",
+      "title_canonical": "カブトムシ",
+      "original_artist": "aiko",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 27,
+      "song_id": "song_75a9936458",
+      "start_seconds": 10581,
+      "end_seconds": 10861,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "会いたい",
+      "title_canonical": "会いたい",
+      "original_artist": "沢田知可子",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 28,
+      "song_id": "song_7b4f319c89",
+      "start_seconds": 11294,
+      "end_seconds": 11483,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "もののけ姫",
+      "title_canonical": "もののけ姫",
+      "original_artist": "米良美一",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 29,
+      "song_id": "song_9e70e63804",
+      "start_seconds": 11706,
+      "end_seconds": 11978,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "We Are The World",
+      "title_canonical": "We Are The World",
+      "original_artist": "USA for Africa",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "aubdqhmxKaM",
+          "title": "[Hololive/ENG SUB] We are the world covered by InugamiKorone [InugamiKorone]",
+          "channel_name": "Osakana's VTuber English Clip",
+          "published_at": null,
+          "duration_seconds": 323,
+          "source_start_seconds": 11706,
+          "attach_type": "track",
+          "track_index": 29,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "hJBwWmM3v_I",
+          "title": "沒玩過也能看懂|兔子：四海皆一家、我們不應該互相攻擊!|也是兔田：(掏傢伙)抱歉了兄弟、但我真的很需要那個酷玩意!|We are the world【PM Park Vtuber剪輯】【兎田ぺこら】",
+          "channel_name": "PM Park【Vtuber剪輯】",
+          "published_at": null,
+          "duration_seconds": 872,
+          "source_start_seconds": 11706,
+          "attach_type": "track",
+          "track_index": 29,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 30,
+      "song_id": "song_5f5dcb3bf7",
+      "start_seconds": 12128,
+      "end_seconds": 12289,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Deep in Abyss",
+      "title_canonical": "Deep in Abyss",
+      "original_artist": "リコ・レグ・ナナチ",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": "鼻歌・即興歌唱",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 391,
+      "title_zh_tw": "深夜歌回開場與選曲閒聊",
+      "summary_zh_tw": "戌神沁音深夜開台問候，聊起今天想唱的懷舊動畫與特攝歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 4539,
+      "end_seconds": 4967,
+      "title_zh_tw": "世代話題與〈魯邦三世〉閒聊",
+      "summary_zh_tw": "聊到選曲是不是太偏懷舊世代，以及和觀眾討論《魯邦三世》的跨世代人氣。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 7769,
+      "end_seconds": 8481,
+      "title_zh_tw": "《暮蟬鳴泣時》與《來自深淵》動畫話題",
+      "summary_zh_tw": "因為唱到〈空色デイズ〉聊起看動畫的心情，談到不擅長角色長大的作品、對《暮蟬鳴泣時》的喜愛，以及聽觀眾介紹《來自深淵》並誤以為和《深淵傳奇》有關的趣事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 11978,
+      "end_seconds": 12128,
+      "title_zh_tw": "遊戲計畫與收尾預告",
+      "summary_zh_tw": "提到已經唱了三個多小時，順便聊起近期想玩的海洋與鯊魚遊戲，準備唱最後一首。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 12289,
+      "end_seconds": 12904,
+      "title_zh_tw": "感想總結與深夜道別",
+      "summary_zh_tw": "笑稱原本只打算唱一小時卻唱了這麼久，叮嚀早起上班的觀眾注意安全與補水，最後唱起自創片尾曲道晚安。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "2UowAtgg31k",
+      "title": "【ホロライブ】戌神ころね切り抜き総集編【2020年6月】",
+      "channel_name": "しじみくん",
+      "published_at": null,
+      "duration_seconds": 843,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "9eWCNvdfcEk",
+      "title": "くしゃみが止まらないホロライブ戌神ころね",
+      "channel_name": "切り抜きすぎて",
+      "published_at": null,
+      "duration_seconds": 660,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "BbXgNdPKf4I",
+      "title": "戌神ころねのセンシティブまとめ【ホロライブ切り抜き】",
+      "channel_name": "うさぎの切り抜き",
+      "published_at": null,
+      "duration_seconds": 295,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "CzAu4XHM-SU",
+      "title": "Korone sings Amagi Goe (Hololive English song translation)",
+      "channel_name": "Giant Subs",
+      "published_at": null,
+      "duration_seconds": 291,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "DGNzki3RQhg",
+      "title": "【Vtuber翻譯剪輯】不小心唱出來的沁音【戌神沁音】",
+      "channel_name": "KNC的Vtuber翻譯局",
+      "published_at": null,
+      "duration_seconds": 20,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "FtGU7lJHyvw",
+      "title": "ホロライブ 特撮ソングメドレー",
+      "channel_name": "ホロライブゲーマーズ【切り抜き】",
+      "published_at": null,
+      "duration_seconds": 5067,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "GMHzS-KmePI",
+      "title": "Korone cuando Mio la abandonó:",
+      "channel_name": "Holodosis",
+      "published_at": null,
+      "duration_seconds": 51,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "R2V-VLBsvr0",
+      "title": "Korone Sing Op*ai Song, Voldemort Subaru, Miko and Oji-tan Meet a Girl,",
+      "channel_name": "subartapov",
+      "published_at": null,
+      "duration_seconds": 253,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "S2FCSIPWbno",
+      "title": "🌈 【 ホロライブ 】と【 にじさんじ 】の 違い 8 切り抜き にじホロ 剣持刀也 ぺこら るしあ マリン 葛葉 ライブ 歌ってみた ころね すいせい くろのわ 叶 ASMR 3D コラボ まとめ",
+      "channel_name": "RobBot AI",
+      "published_at": null,
+      "duration_seconds": 1055,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "TrV0tHIoYlI",
+      "title": "Korone Forgot About Her Plans With Subaru Because She Had Too Much Fun Singing [Eng Sub/Hololive]",
+      "channel_name": "JShay Translations (ジェイ・シェイ)",
+      "published_at": null,
+      "duration_seconds": 137,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "U-McSdgDfMY",
+      "title": "ころねのセンシティブまとめ【戌神ころね/ホロライブ切り抜き】",
+      "channel_name": "Vつべの助かる切り抜き",
+      "published_at": null,
+      "duration_seconds": 499,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "YGZSSf7LqH0",
+      "title": "Out Of Context Hololive",
+      "channel_name": "Hololive Clips",
+      "published_at": null,
+      "duration_seconds": 91,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "bbrj3EQGo58",
+      "title": "ホロメンのクセになる 訛り・方言まとめ #2 【ホロライブ切り抜き】",
+      "channel_name": "Vつべの助かる切り抜き",
+      "published_at": null,
+      "duration_seconds": 634,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "fUvz7oPAiCo",
+      "title": "【6/9】ホロライブの昨日の見所をまとめてみました【桐生ココ・夏色まつり・大空スバル・百鬼あやめ・大神ミオ・不知火フレア・宝鐘マリン・姫森ルーナ・白銀ノエル・戌神ころね】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 718,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "jFICIYl_8ms",
+      "title": "【ENG SUB】korone inugami  practicing singing Pollyanna in English hololive",
+      "channel_name": "Holo FAV clip",
+      "published_at": null,
+      "duration_seconds": 109,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "mUQ5vmfJy_Y",
+      "title": "【戌神沁音】繞口令、咬到舌頭就結束",
+      "channel_name": "Vtuber箱推",
+      "published_at": null,
+      "duration_seconds": 568,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "nFQhvhg9QSk",
+      "title": "Concierto Hololive (cover) [Sub-Español] [Hololive] [VTuber]",
+      "channel_name": "Otsalia",
+      "published_at": null,
+      "duration_seconds": 15462,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "nbpvunp7UvI",
+      "title": "「チチをもげ」を歌ってしまい動揺するころねちゃんかわいい【戌神ころね/ホロライブ切り抜き】",
+      "channel_name": "あかりんきりぬき部",
+      "published_at": null,
+      "duration_seconds": 287,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "pJRnonEsUQ0",
+      "title": "Inugami Korone - X-Potato eating ASMR",
+      "channel_name": "Egor XD",
+      "published_at": null,
+      "duration_seconds": 235,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "rzX2oorcpOU",
+      "title": "【チチをもげ】ついつい口ずさんでしまうころね【戌神ころね】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 70,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "xUIYCDFgx8g",
+      "title": "Inugami Korone - U.S.A !",
+      "channel_name": "Egor XD",
+      "published_at": null,
+      "duration_seconds": 157,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "zsMbs_U8rYg",
+      "title": "【#1】エｯｯで笑えるホロメンのセンシティブまとめ総集編パート1【ホロライブ切り抜き/作業用】",
+      "channel_name": "Vつべの助かる切り抜き",
+      "published_at": null,
+      "duration_seconds": 3691,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b110",
+  "source_generated_at": "2026-12-14T11:10:00Z"
+}

@@ -1,0 +1,395 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "69vsPfwz-PE",
+  "channel_id": "UCAWSyEs_Io8MtpY3m-zqILA",
+  "channel_name": "Momosuzu Nene",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】✨Halloweenに歌うねね✨【桃鈴ねね/ホロライブ】",
+  "published_at": "2020-10-31T15:23:16Z",
+  "duration_seconds": 4264,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Momosuzu Nene"
+  ],
+  "stream_summary_zh_tw": "本場為桃鈴ねね的萬聖節歌回直播，以應景的萬聖節曲目開場，接連演唱多首經典 Vocaloid 歌曲與流行樂曲，展現充滿元氣的歌聲與互動氛圍。",
+  "track_count": 15,
+  "playable_track_count": 15,
+  "talk_chapter_count": 2,
+  "clip_count": 8,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_63b2a1b248",
+      "start_seconds": 80,
+      "end_seconds": 235,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Happy Halloween",
+      "title_canonical": "Happy Halloween",
+      "original_artist": "Junky feat. 鏡音リン",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": "中途停止切換曲目",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_c40e9ada84",
+      "start_seconds": 275,
+      "end_seconds": 366,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Mrs. Pumpkinの滑稽な夢",
+      "title_canonical": "Mrs. Pumpkinの滑稽な夢",
+      "original_artist": "ハチ",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_b7f5d268d8",
+      "start_seconds": 419,
+      "end_seconds": 598,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "天ノ弱",
+      "title_canonical": "天ノ弱",
+      "original_artist": "164",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "U6XANyZW5ok",
+          "title": "【桃鈴ねね】天之弱/天ノ弱【歌枠/中文字幕】",
+          "channel_name": "Claudia Li [Holo翻譯站]",
+          "published_at": null,
+          "duration_seconds": 195,
+          "source_start_seconds": 419,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "z_XNvtVNbhY",
+          "title": "【歌ってみた】ねねちゃんが歌う\"天ノ弱\"の音域の幅が広くてすごい!!【桃鈴ねね ボカロ】",
+          "channel_name": "ホロライブ切り抜きSAI【Vtuber切り抜き】",
+          "published_at": null,
+          "duration_seconds": 191,
+          "source_start_seconds": 419,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_fce045cef3",
+      "start_seconds": 652,
+      "end_seconds": 875,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "カゲロウデイズ",
+      "title_canonical": "カゲロウデイズ",
+      "original_artist": "じん",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_72bbc024fe",
+      "start_seconds": 942,
+      "end_seconds": 1194,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アイロニ",
+      "title_canonical": "アイロニ",
+      "original_artist": "すこっぷ",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "TFUu4rbIe40",
+          "title": "【桃鈴ねね】諷刺/アイロニ【歌枠/中文字幕】",
+          "channel_name": "Claudia Li [Holo翻譯站]",
+          "published_at": null,
+          "duration_seconds": 259,
+          "source_start_seconds": 942,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_abcd0b86e2",
+      "start_seconds": 1281,
+      "end_seconds": 1533,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハッピーシンセサイザ",
+      "title_canonical": "ハッピーシンセサイザ",
+      "original_artist": "EasyPop",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "41b9otNlAaY",
+          "title": "【桃鈴ねね】ハッピーシンセサイザ・抒情版",
+          "channel_name": "ぺこXマリン入門ねね押し",
+          "published_at": null,
+          "duration_seconds": 255,
+          "source_start_seconds": 1281,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "GBRS8BgBFpc",
+          "title": "【ホロライブ】桃鈴ねねのハッピーシンセサイザに心が震える!!【歌詞あり】",
+          "channel_name": "さくらみこ切り抜き隊",
+          "published_at": null,
+          "duration_seconds": 265,
+          "source_start_seconds": 1281,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_a858095488",
+      "start_seconds": 1589,
+      "end_seconds": 1761,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夜咄ディセイブ",
+      "title_canonical": "夜咄ディセイブ",
+      "original_artist": "じん",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_04345dd2a7",
+      "start_seconds": 1855,
+      "end_seconds": 2106,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "奏（かなで）",
+      "title_canonical": "奏（かなで）",
+      "original_artist": "スキマスイッチ",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "KoI1NTrQEsI",
+          "title": "【中文字幕】奏(かなで)[Cover:桃鈴ねね]",
+          "channel_name": "水水怪的烤肉同好",
+          "published_at": null,
+          "duration_seconds": 302,
+          "source_start_seconds": 1855,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_43b238167c",
+      "start_seconds": 2168,
+      "end_seconds": 2394,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "結ンデ開イテ羅刹ト骸",
+      "title_canonical": "結ンデ開イテ羅刹ト骸",
+      "original_artist": "ハチ",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_b921a4db38",
+      "start_seconds": 2444,
+      "end_seconds": 2605,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "裏表ラバーズ",
+      "title_canonical": "裏表ラバーズ",
+      "original_artist": "wowaka",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_46645a5161",
+      "start_seconds": 2664,
+      "end_seconds": 2895,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "恋愛裁判",
+      "title_canonical": "恋愛裁判",
+      "original_artist": "40mP",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_7f272382d7",
+      "start_seconds": 2939,
+      "end_seconds": 3202,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "サリシノハラ",
+      "title_canonical": "サリシノハラ",
+      "original_artist": "みきとP",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_e31f578bec",
+      "start_seconds": 3286,
+      "end_seconds": 3447,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "毒占欲",
+      "title_canonical": "毒占欲",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_479e20000a",
+      "start_seconds": 3511,
+      "end_seconds": 3746,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "金曜日のおはよう",
+      "title_canonical": "金曜日のおはよう",
+      "original_artist": "HoneyWorks",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_7683859650",
+      "start_seconds": 3924,
+      "end_seconds": 4175,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "いけないボーダーライン",
+      "title_canonical": "いけないボーダーライン",
+      "original_artist": "ワルキューレ",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 79,
+      "title_zh_tw": "萬聖節開場問候",
+      "summary_zh_tw": "向觀眾打招呼並慶祝萬聖節，準備進入萬聖節歌回演唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 4176,
+      "end_seconds": 4264,
+      "title_zh_tw": "尾聲感謝與道別",
+      "summary_zh_tw": "感謝觀眾收聽整場萬聖節歌回並向大家道別。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "7PmEAMIkCaw",
+      "title": "桃鈴ねねのセンシティブまとめ【ホロライブ切り抜き】",
+      "channel_name": "Vつべの助かる切り抜き",
+      "published_at": null,
+      "duration_seconds": 502,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "vFWUKmx7eRY",
+      "title": "【新規向】ホロライブ5期生まとめ 10分でわかる【雪花ラミィ/桃鈴ねね/獅白ぼたん/尾丸ポルカ/ねぽらぼ/ホロライブ切り抜き】",
+      "channel_name": "Vつべの助かる切り抜き",
+      "published_at": null,
+      "duration_seconds": 655,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b101",
+  "source_generated_at": "2026-12-14T11:10:00Z"
+}

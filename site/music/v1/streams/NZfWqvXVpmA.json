@@ -1,0 +1,390 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "NZfWqvXVpmA",
+  "channel_id": "UCgmPnx-EEeOrZSg5Tiw7ZRQ",
+  "channel_name": "Hakos Baelz",
+  "group": "EN",
+  "member_status": "active",
+  "title": "≪KARAOKE≫ pre-fes singing featuring NEW MIC-KUN!",
+  "published_at": "2023-03-17T19:34:53Z",
+  "duration_seconds": 12261,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Hakos Baelz"
+  ],
+  "stream_summary_zh_tw": "Hakos Baelz 於 hololive 4th fes. 前夕使用全新麥克風進行的賽前歌回直播。前半段以柔和與懷舊動漫歌曲測試新麥克風收音，包含《神隱少女》、《犬夜叉》及 HoneyWorks 等曲目；後半段演唱《火影忍者》、《幼女戰記》與《鬼滅之刃》等人氣動畫歌及角卷綿芽原創曲，尾聲則一邊吃炒麵一邊讀 Super Chat 與觀眾聊天。",
+  "track_count": 21,
+  "playable_track_count": 21,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_9071892fbf",
+      "start_seconds": 690,
+      "end_seconds": 910,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "いつも何度でも",
+      "title_canonical": "いつも何度でも",
+      "original_artist": "木村弓",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_cf931b0a88",
+      "start_seconds": 1022,
+      "end_seconds": 1126,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "センパイ。",
+      "title_canonical": "センパイ。",
+      "original_artist": "HoneyWorks meets TrySail",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": "Take 1（因歌詞出錯中斷）",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_cf931b0a88",
+      "start_seconds": 1160,
+      "end_seconds": 1475,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "センパイ。",
+      "title_canonical": "センパイ。",
+      "original_artist": "HoneyWorks meets TrySail",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": "Take 2（完整重唱）",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_b6678b0567",
+      "start_seconds": 1612,
+      "end_seconds": 1950,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "My Dearest",
+      "title_canonical": "My Dearest",
+      "original_artist": "supercell",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_9de7a93345",
+      "start_seconds": 2015,
+      "end_seconds": 2248,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "金曜日のおはよう",
+      "title_canonical": "金曜日のおはよう",
+      "original_artist": "HoneyWorks feat. GUMI",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_be9132c6fa",
+      "start_seconds": 2332,
+      "end_seconds": 2580,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "残酷な天使のテーゼ",
+      "title_canonical": "残酷な天使のテーゼ",
+      "original_artist": "高橋洋子",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_2c4da3a778",
+      "start_seconds": 2759,
+      "end_seconds": 3010,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Don't say \"lazy\"",
+      "title_canonical": "Don't say \"lazy\"",
+      "original_artist": "桜高軽音部",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_ffc933d33f",
+      "start_seconds": 3081,
+      "end_seconds": 3308,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "HEAVEN",
+      "title_canonical": "HEAVEN",
+      "original_artist": "浜崎あゆみ",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_474af72894",
+      "start_seconds": 3377,
+      "end_seconds": 3674,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "My will",
+      "title_canonical": "My will",
+      "original_artist": "dream",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_66e89bbc15",
+      "start_seconds": 3737,
+      "end_seconds": 4026,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Every Heart -ミンナノキモチ-",
+      "title_canonical": "Every Heart -ミンナノキモチ-",
+      "original_artist": "BoA",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_beb751b545",
+      "start_seconds": 4152,
+      "end_seconds": 4404,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "熱情のスペクトラム",
+      "title_canonical": "熱情のスペクトラム",
+      "original_artist": "いきものがかり",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_c69356400c",
+      "start_seconds": 4459,
+      "end_seconds": 4892,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "僕が死のうと思ったのは",
+      "title_canonical": "僕が死のうと思ったのは",
+      "original_artist": "中島美嘉",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_ec0b805945",
+      "start_seconds": 5050,
+      "end_seconds": 5455,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ANGELUS -アンジェラス-",
+      "title_canonical": "ANGELUS -アンジェラス-",
+      "original_artist": "島谷ひとみ",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_cf2989023b",
+      "start_seconds": 5520,
+      "end_seconds": 5880,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "灰色と青",
+      "title_canonical": "灰色と青",
+      "original_artist": "米津玄師 + 菅田将暉",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_5a2c63ecbb",
+      "start_seconds": 5981,
+      "end_seconds": 6303,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "夜に駆ける",
+      "title_canonical": "夜に駆ける",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": "中途因節奏與難度中止",
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_d59f12fc73",
+      "start_seconds": 6374,
+      "end_seconds": 6746,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Hero's Come Back!!",
+      "title_canonical": "Hero's Come Back!!",
+      "original_artist": "nobodyknows+",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_2cd9ec487e",
+      "start_seconds": 6811,
+      "end_seconds": 7060,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Los! Los! Los!",
+      "title_canonical": "Los! Los! Los!",
+      "original_artist": "ターニャ・デグレチャフ（悠木碧）",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_f101c54030",
+      "start_seconds": 7132,
+      "end_seconds": 7376,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ニッポン笑顔百景",
+      "title_canonical": "ニッポン笑顔百景",
+      "original_artist": "桃黒亭一門",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 19,
+      "song_id": "song_6d13b082b5",
+      "start_seconds": 7511,
+      "end_seconds": 7895,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "竈門炭治郎のうた",
+      "title_canonical": "竈門炭治郎のうた",
+      "original_artist": "椎名豪 featuring 中川奈美",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 20,
+      "song_id": "song_a58bd48bc5",
+      "start_seconds": 8150,
+      "end_seconds": 8388,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "My song",
+      "title_canonical": "My song",
+      "original_artist": "角巻わため",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 21,
+      "song_id": "song_acdcf15790",
+      "start_seconds": 9096,
+      "end_seconds": 9446,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "スパークル",
+      "title_canonical": "スパークル",
+      "original_artist": "RADWIMPS",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 685,
+      "title_zh_tw": "開場與新麥克風介紹",
+      "summary_zh_tw": "Hakos Baelz 開場向觀眾問候，介紹新入手的麥克風並測試收音效果，隨後進入歌回。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 8390,
+      "end_seconds": 9090,
+      "title_zh_tw": "中場休息與近期活動回顧",
+      "summary_zh_tw": "提及與時乃空前輩的合作、《RAD DOGS》翻唱首播以及與角卷綿芽的節目趣事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 9450,
+      "end_seconds": 12260,
+      "title_zh_tw": "宵夜炒麵時間與 Super Chat 感謝",
+      "summary_zh_tw": "演唱完畢後一邊吃炒麵一邊唸讀 Super Chat，並與觀眾聊即將到來的 4th fes.。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b025",
+  "source_generated_at": "2026-12-14T10:40:00Z"
+}

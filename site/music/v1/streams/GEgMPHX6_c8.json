@@ -1,0 +1,255 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "GEgMPHX6_c8",
+  "channel_id": "UCvzGlP9oQwU--Y0r9id_jnA",
+  "channel_name": "Oozora Subaru",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【 #大空スバル５周年 】大空スバル５周年記念ライブ ～ 5th Anniversary Live Stellar Symphony ～【ホロライブ/大空スバル】",
+  "published_at": "2024-02-25T13:02:28Z",
+  "duration_seconds": 3450,
+  "category": "music_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "大空スバル",
+    "癒月ちょこ",
+    "姫森ルーナ",
+    "獅白ぼたん",
+    "紫咲シオン",
+    "百鬼あやめ",
+    "湊あくあ"
+  ],
+  "stream_summary_zh_tw": "大空昴 5 週年紀念 3D 演唱會《Stellar Symphony》，開場先播放多位友人的祝賀影片，隨後由大空昴獨唱多首曲目並透過換裝與演出呈現心境轉折，後段迎來 hololive 二期生全員合體合唱，壓軸公開新原創曲《Stellar Symphony》。",
+  "track_count": 11,
+  "playable_track_count": 11,
+  "talk_chapter_count": 4,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_01143b0e71",
+      "start_seconds": 500,
+      "end_seconds": 715,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アドベンチャー",
+      "title_canonical": "アドベンチャー",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Oozora Subaru"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_6a45f209e8",
+      "start_seconds": 715,
+      "end_seconds": 927,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "サインはB",
+      "title_canonical": "サインはB",
+      "original_artist": "B小町",
+      "singers": [
+        "大空スバル",
+        "癒月ちょこ",
+        "姫森ルーナ",
+        "獅白ぼたん"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_409dc868a5",
+      "start_seconds": 942,
+      "end_seconds": 1124,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "トウキョウ・シャンディ・ランデヴ",
+      "title_canonical": "トウキョウ・シャンディ・ランデヴ",
+      "original_artist": "MAISONdes feat. 花譜, ツミキ",
+      "singers": [
+        "Oozora Subaru"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_de72d62a02",
+      "start_seconds": 1243,
+      "end_seconds": 1411,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "気まぐれメルシィ",
+      "title_canonical": "気まぐれメルシィ",
+      "original_artist": "八王子P feat. 初音ミク",
+      "singers": [
+        "Oozora Subaru"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_6c213073fa",
+      "start_seconds": 1450,
+      "end_seconds": 1587,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "マーシャル・マキシマイザー",
+      "title_canonical": "マーシャル・マキシマイザー",
+      "original_artist": "柊マグネタイト",
+      "singers": [
+        "Oozora Subaru"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_15f5120aaa",
+      "start_seconds": 1610,
+      "end_seconds": 1796,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "you",
+      "title_canonical": "you",
+      "original_artist": "癒月 / dai",
+      "singers": [
+        "Oozora Subaru"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_cc4fbdab92",
+      "start_seconds": 1853,
+      "end_seconds": 2035,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "カルマ",
+      "title_canonical": "カルマ",
+      "original_artist": "BUMP OF CHICKEN",
+      "singers": [
+        "Oozora Subaru"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_58301ca5a1",
+      "start_seconds": 2107,
+      "end_seconds": 2395,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ブラック★ロックシューター",
+      "title_canonical": "ブラック★ロックシューター",
+      "original_artist": "supercell feat. 初音ミク",
+      "singers": [
+        "Oozora Subaru"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_b96d4fceb0",
+      "start_seconds": 2417,
+      "end_seconds": 2605,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "スターライト",
+      "title_canonical": "スターライト",
+      "original_artist": "大空スバル",
+      "singers": [
+        "Oozora Subaru",
+        "Minato Aqua",
+        "Murasaki Shion",
+        "Nakiri Ayame",
+        "Yuzuki Choco"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_1aa47a8f60",
+      "start_seconds": 2635,
+      "end_seconds": 2903,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Our Bright Parade",
+      "title_canonical": "Our Bright Parade",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Oozora Subaru",
+        "Minato Aqua",
+        "Murasaki Shion",
+        "Nakiri Ayame",
+        "Yuzuki Choco"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_ebcf5e2744",
+      "start_seconds": 3110,
+      "end_seconds": 3294,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Stellar Symphony",
+      "title_canonical": "Stellar Symphony",
+      "original_artist": "大空スバル",
+      "singers": [
+        "Oozora Subaru"
+      ],
+      "version_note": "新原創曲首唱",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 88,
+      "end_seconds": 410,
+      "title_zh_tw": "開場祝賀影片",
+      "summary_zh_tw": "播放 Takanashi Kiara、夜見れな、風真いろは、火威青、白銀ノエル、戌神ころね等人的 5 週年祝賀影片。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1124,
+      "end_seconds": 1227,
+      "title_zh_tw": "中場 MC 與服裝切換",
+      "summary_zh_tw": "大空昴於前三首演出後進行簡短 MC 並切換服裝造型。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 2040,
+      "end_seconds": 2090,
+      "title_zh_tw": "下半場銜接 MC",
+      "summary_zh_tw": "在《カルマ》演出後進行簡短轉場致詞。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2903,
+      "end_seconds": 3110,
+      "title_zh_tw": "5 週年紀念周邊與新曲 MV 告知",
+      "summary_zh_tw": "二期生合唱結束後，公布 5 週年紀念周邊商品與新原創曲 MV 公開消息。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w3-b022",
+  "source_generated_at": "2026-12-14T07:28:00Z"
+}

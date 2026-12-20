@@ -1,0 +1,182 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "uVxA_OECtQo",
+  "channel_id": "UCGzTVXqMQHa4AgJVJIVvtDQ",
+  "channel_name": "Kikirara Vivi",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【 ＃ホロナツ歌枠リレー /KARAOKE  】ホロライブと過ごす夏！みんなに元気を届けた～い！【#綺々羅々ヴィヴィ #hololiveDEV_IS #FLOWGLOW】",
+  "published_at": "2025-07-26T00:12:56Z",
+  "duration_seconds": 1805,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Kikirara Vivi"
+  ],
+  "stream_summary_zh_tw": "本場為 FLOW GLOW 成員綺々羅々ヴィヴィ參與「hololive 夏日歌回接力（#ホロナツ歌枠リレー）」的 30 分鐘個人歌回。前半段接連獻唱〈青い珊瑚礁〉、〈ルージュの伝言〉、〈少女レイ〉與〈気まぐれロマンティック〉等夏日與卡拉OK經典名曲，後半段則展現招牌關西腔魅力，帶來〈大阪LOVER〉與代表作〈浮気したらあかんで〉，最後向海內外觀眾道謝並交棒給下一棒一伊那尓栖。",
+  "track_count": 6,
+  "playable_track_count": 6,
+  "talk_chapter_count": 7,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_0054dff777",
+      "start_seconds": 74,
+      "end_seconds": 281,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "青い珊瑚礁",
+      "title_canonical": "青い珊瑚礁",
+      "original_artist": "松田聖子",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_2f137ab807",
+      "start_seconds": 350,
+      "end_seconds": 512,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ルージュの伝言",
+      "title_canonical": "ルージュの伝言",
+      "original_artist": "荒井由実",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_b06c9f7e22",
+      "start_seconds": 552,
+      "end_seconds": 834,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "少女レイ",
+      "title_canonical": "少女レイ",
+      "original_artist": "みきとP",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_ab5df6e50f",
+      "start_seconds": 888,
+      "end_seconds": 1132,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "気まぐれロマンティック",
+      "title_canonical": "気まぐれロマンティック",
+      "original_artist": "いきものがかり",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_dbc60da5b7",
+      "start_seconds": 1267,
+      "end_seconds": 1536,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "大阪LOVER",
+      "title_canonical": "大阪LOVER",
+      "original_artist": "DREAMS COME TRUE",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_1b1dbce839",
+      "start_seconds": 1580,
+      "end_seconds": 1780,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "浮気したらあかんで",
+      "title_canonical": "浮気したらあかんで",
+      "original_artist": "コレサワ",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 74,
+      "title_zh_tw": "開場問候與自我介紹",
+      "summary_zh_tw": "以招牌招呼語向觀眾問早，說明已睡飽準備好在「hololive 夏日歌回接力」帶來元氣滿滿的演出，並請大家幫忙確認音量。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 281,
+      "end_seconds": 350,
+      "title_zh_tw": "第一首心得與第二首前奏互動",
+      "summary_zh_tw": "唱完〈青い珊瑚礁〉後坦言非常緊張，喝水休息並感謝觀眾熱烈回應，接著介紹下一首〈ルージュの伝言〉並用英文向海外觀眾打招呼。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 512,
+      "end_seconds": 552,
+      "title_zh_tw": "曲間互動與〈少女レイ〉前導",
+      "summary_zh_tw": "感謝觀眾熱情應援「My Darling」，表示接下來這首會讓自己有點緊張，隨即進入〈少女レイ〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 834,
+      "end_seconds": 888,
+      "title_zh_tw": "調動氣氛與卡拉OK必唱曲預告",
+      "summary_zh_tw": "表示有觀眾應援後安心許多，問候海外觀眾是否熟悉日語歌曲，並介紹接下來將演唱卡拉OK經典名曲〈気まぐれロマンティック〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1132,
+      "end_seconds": 1267,
+      "title_zh_tw": "為 Roboco 前輩打氣與關西腔話題",
+      "summary_zh_tw": "提到今天接力會唱到 9 點 10 分再交棒給一伊那尓栖前輩，同時祝身體微恙的 Roboco 前輩早日康復；隨後聊到家人吐槽自己講著連關西人都不太用的超濃厚關西腔，並感謝海外觀眾透過自己學關西腔。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 1536,
+      "end_seconds": 1580,
+      "title_zh_tw": "壓軸曲預告與關西腔叮嚀",
+      "summary_zh_tw": "笑稱大家都在回應「快來這裡」，喝水後表示氣氛越來越高漲，並宣布最後一首歌將帶來最代表自己的〈浮気したらあかんで〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 1780,
+      "end_seconds": 1804,
+      "title_zh_tw": "謝幕致謝與交棒一伊那尓栖",
+      "summary_zh_tw": "感謝海內外觀眾的熱情參與並呼籲訂閱按讚，最後宣布交棒給下一位登場的一伊那尓栖前輩。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w2-b015",
+  "source_generated_at": "2026-12-14T00:35:00Z"
+}

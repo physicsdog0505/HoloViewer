@@ -1,0 +1,410 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "45h6DqQOu80",
+  "channel_id": "UCdyqAaZDKHXg4Ahi7VENThQ",
+  "channel_name": "Shirogane Noel",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】新年早々ホロメンのオリ曲を歌っちゃお🎶【白銀ノエル/ホロライブ】",
+  "published_at": "2023-01-04T11:10:04Z",
+  "duration_seconds": 6782,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Shirogane Noel"
+  ],
+  "stream_summary_zh_tw": "本場為白銀ノエル於 2023 年初舉辦的 hololive 成員原創曲主題歌回，前段依序演唱 8 首來自ときそら、天音かなた、さくらみこ、戌神ころね、ねぽらぼ、湊あくあ、大空スバル與宝鐘マリン的原創曲，後半段則進行長時間的 Superchat 感謝與新年近況雜談。",
+  "track_count": 8,
+  "playable_track_count": 8,
+  "talk_chapter_count": 2,
+  "clip_count": 18,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_4448522201",
+      "start_seconds": 503,
+      "end_seconds": 735,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Smile & Go!!",
+      "title_canonical": "Smile & Go!!",
+      "original_artist": "ときのそら",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_e9a547fd68",
+      "start_seconds": 924,
+      "end_seconds": 1160,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "特者生存ワンダラダー!!",
+      "title_canonical": "特者生存ワンダラダー!!",
+      "original_artist": "天音かなた",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_c138ed53f1",
+      "start_seconds": 1320,
+      "end_seconds": 1505,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ベイビーダンス",
+      "title_canonical": "ベイビーダンス",
+      "original_artist": "さくらみこ",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_77e4212e05",
+      "start_seconds": 1808,
+      "end_seconds": 1980,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Doggy God's Street",
+      "title_canonical": "Doggy God's Street",
+      "original_artist": "戌神ころね",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_2192d7611c",
+      "start_seconds": 2164,
+      "end_seconds": 2375,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Blue Clapper",
+      "title_canonical": "Blue Clapper",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "GUzcNwOrsgw",
+          "title": "Danchou turns into creepy Kurogane [HOLOLIVE]",
+          "channel_name": "DazNeko",
+          "published_at": null,
+          "duration_seconds": 84,
+          "source_start_seconds": 2164,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "GzQE78ZSmns",
+          "title": "團長線下見到EN組三人了!想跟Fauna來個ASMR連動?【白銀諾艾爾 Noel】【Hololive 中文精華】",
+          "channel_name": "單推的DD烤肉Man",
+          "published_at": null,
+          "duration_seconds": 61,
+          "source_start_seconds": 2164,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "KlvrjlONFPo",
+          "title": "難しい歌をセクシーに歌いきるノエル団長【#ホロライブ切り抜き】#shorts",
+          "channel_name": "名無し",
+          "published_at": null,
+          "duration_seconds": 37,
+          "source_start_seconds": 2164,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "Nz0Ibft_SCM",
+          "title": "𝐍𝐨𝐞𝐥 𝐌𝐞𝐭 𝐅𝐚𝐮𝐧𝐚, 𝐌𝐮𝐦𝐞𝐢 𝐚𝐧𝐝 𝐁𝐚𝐞 𝐓𝐡𝐞 𝐎𝐭𝐡𝐞𝐫 𝐃𝐚𝐲 [Hololive]",
+          "channel_name": "HoloSimper Ch.",
+          "published_at": null,
+          "duration_seconds": 47,
+          "source_start_seconds": 2164,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "P59Gy_tZcfE",
+          "title": "2年前行った\"ブルブルマシン歌枠\"という伝説のライン超え企画でセンシティブすらも超える白銀ノエルw【ホロライブ切り抜き】",
+          "channel_name": "ホロライブ切り抜きSAI【Vtuber切り抜き】",
+          "published_at": null,
+          "duration_seconds": 226,
+          "source_start_seconds": 2164,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "XUEfp4MzDvA",
+          "title": "디럭스 노엘 갖다버리고 이거하자....[시로가네 노엘,단장][홀로라이브][Hololive]",
+          "channel_name": "지크 Zicc🐢",
+          "published_at": null,
+          "duration_seconds": 111,
+          "source_start_seconds": 2164,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "a4gMKIZ-koc",
+          "title": "【白銀ノエル】ルイ姉に誘われてフッ軽で行っちゃうノエル【ホロライブ切り抜き/鷹嶺ルイ】",
+          "channel_name": "週末の3期生切り抜きch",
+          "published_at": null,
+          "duration_seconds": 63,
+          "source_start_seconds": 2164,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "ilGWtY1cnxs",
+          "title": "ちょっとだけ英語モチベの上がった白銀ノエル【ホロライブ切り抜き / セレスファウナ】",
+          "channel_name": "がるぜん",
+          "published_at": null,
+          "duration_seconds": 121,
+          "source_start_seconds": 2164,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "m2wq7luuuFc",
+          "title": "頭から離れないダバダボイ【ホロライブ切り抜き/白銀ノエル】 #shorts",
+          "channel_name": "Holopon【ホロライブ切り抜き】",
+          "published_at": null,
+          "duration_seconds": 44,
+          "source_start_seconds": 2164,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "t1vq2kEaTHk",
+          "title": "【伝説】白銀ノエルの唯一無二すぎる爆笑朗読会まとめpart1【作業用BGM/ホロライブ/切り抜き】",
+          "channel_name": "あいらV【Vtuber切り抜き】",
+          "published_at": null,
+          "duration_seconds": 2827,
+          "source_start_seconds": 2164,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_8e056662ae",
+      "start_seconds": 2565,
+      "end_seconds": 2840,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アクア色パレット",
+      "title_canonical": "アクア色パレット",
+      "original_artist": "湊あくあ",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_081b294987",
+      "start_seconds": 2938,
+      "end_seconds": 3165,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ぷ・れ・あ・で・す！",
+      "title_canonical": "ぷ・れ・あ・で・す！",
+      "original_artist": "大空スバル",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_30fcce08ce",
+      "start_seconds": 3295,
+      "end_seconds": 3545,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "I’m Your Treasure Box ＊あなたは マリンせんちょうを たからばこからみつけた。",
+      "title_canonical": "I’m Your Treasure Box ＊あなたは マリンせんちょうを たからばこからみつけた。",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 503,
+      "title_zh_tw": "新年問候與主題介紹",
+      "summary_zh_tw": "向觀眾拜年並介紹本場全曲皆為 hololive 成員原創曲的歌回主題，同時閒聊近期生活近況。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3545,
+      "end_seconds": 6760,
+      "title_zh_tw": "歌回感想與 Superchat 感謝雜談",
+      "summary_zh_tw": "清點並回顧本日演唱的 8 首曲目後，逐一閱讀與感謝觀眾的 Superchat，期間也隨興哼唱一小段さくらみこ的歌曲，最後與觀眾道別。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "4Uj9o76DNGo",
+      "title": "安心マリ箱【ホロライブ/白銀ノエル】#ホロライブ #ホロライブ切り抜き #白銀ノエル #shorts",
+      "channel_name": "Vｽｷｯ!!【vtuber切り抜きch】",
+      "published_at": null,
+      "duration_seconds": 37,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "EbRfnzugFc8",
+      "title": "超激ムズで有名なマリ箱を歌った結果、もはや別の曲に変貌させてしまった白銀ノエルw【ホロライブ/切り抜き】",
+      "channel_name": "あいらV【Vtuber切り抜き】",
+      "published_at": null,
+      "duration_seconds": 51,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "U6ESaoXdlZY",
+      "title": "【1/4】知ってる3期生、知らないかなた【3期生/ゲーマーズ/天音かなた/星街すいせい/白銀ノエル/博衣こより/ホロライブ切り抜き】",
+      "channel_name": "こより情報局【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 108,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "a04rsLJY0Ig",
+      "title": "超激ムズで有名なマリ箱を歌った結果、やはり伝説を作ってしまった白銀ノエルw【白銀ノエル/宝鐘マリン/ホロライブ/ノエ箱/切り抜き】",
+      "channel_name": "あいらV【Vtuber切り抜き】",
+      "published_at": null,
+      "duration_seconds": 290,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "bLxE-CIPnNk",
+      "title": "Noel met with Fauna and talked about doing ASMR together, but can she keep that archive?",
+      "channel_name": "S-duck  [Hololive clips] [DeepL]",
+      "published_at": null,
+      "duration_seconds": 116,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "j-cI-97YfOY",
+      "title": "団長が「マリ箱」を歌った結果、またしても原曲ブレイカーになってしまうw | 【ホロライブ/切り抜き/VTuber/ 白銀ノエル / 宝鐘マリン 】",
+      "channel_name": "ホロライブ切り抜き・憩いのひととき",
+      "published_at": null,
+      "duration_seconds": 316,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "j5oIPml0jKk",
+      "title": "【1/4】ホロライブの昨日の見所まとめてみました【夏色まつり・博衣こより・白上フブキ・白銀ノエル・風真いろは・桃鈴ねね・姫森ルーナ・夜空メル・常闇トワ・天音かなた・兎田ぺこら/ホロライブ切り抜き】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 1418,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "nEe0tfg81jE",
+      "title": "Noel met with Fauna for the first time and talked about ASMR",
+      "channel_name": "SlackFunday Ch.",
+      "published_at": null,
+      "duration_seconds": 75,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b029",
+  "source_generated_at": "2026-12-14T11:24:57Z"
+}

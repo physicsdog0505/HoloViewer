@@ -1,0 +1,438 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "apRVtTutATY",
+  "channel_id": "UCp6993wxpyDPHUpavwDFqgg",
+  "channel_name": "Tokino Sora",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【アカペラで歌ってる】あわあわのそらー【#ときのそら生放送】",
+  "published_at": "2022-10-15T16:06:00Z",
+  "duration_seconds": 7314,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Tokino Sora"
+  ],
+  "stream_summary_zh_tw": "ときのそら因設備與音源狀況改以全場清唱方式進行的歌回直播，一口氣唱了 22 首跨越不同年代與曲風的歌曲，涵蓋 Vocaloid、SMAP、BoA、MISIA 與多部 2000 至 2010 年代經典動畫主題曲，並與觀眾熱烈聊起懷舊動畫回憶。",
+  "track_count": 22,
+  "playable_track_count": 22,
+  "talk_chapter_count": 2,
+  "clip_count": 3,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_f1d4419502",
+      "start_seconds": 360,
+      "end_seconds": 408,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ナンセンス文学",
+      "title_canonical": "ナンセンス文学",
+      "original_artist": "Eve",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": "アカペラ・一部",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_3702a94df5",
+      "start_seconds": 500,
+      "end_seconds": 570,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "リルビ",
+      "title_canonical": "リルビ",
+      "original_artist": "ロボ子さん",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": "アカペラ・一部",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_7947ed93e2",
+      "start_seconds": 675,
+      "end_seconds": 735,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "怪物",
+      "title_canonical": "怪物",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": "アカペラ・一部",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_2aa363a8ca",
+      "start_seconds": 830,
+      "end_seconds": 925,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "光の旋律",
+      "title_canonical": "光の旋律",
+      "original_artist": "Kalafina",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": "アカペラ・一部",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_cb1954b6c7",
+      "start_seconds": 1080,
+      "end_seconds": 1184,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ALONE",
+      "title_canonical": "ALONE",
+      "original_artist": "下川みくに",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": "アカペラ・一部",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_43d2c4ecf7",
+      "start_seconds": 1730,
+      "end_seconds": 1845,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "光の方へ",
+      "title_canonical": "光の方へ",
+      "original_artist": "KOKIA",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": "アカペラ",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_e39a6306e6",
+      "start_seconds": 1942,
+      "end_seconds": 2072,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "桜の樹の下",
+      "title_canonical": "桜の樹の下",
+      "original_artist": "KOKIA",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": "アカペラ",
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_eeedef304a",
+      "start_seconds": 2336,
+      "end_seconds": 2525,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヒバナ",
+      "title_canonical": "ヒバナ",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": "アカペラ（伴奏耳聽）",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_898bb5f6e7",
+      "start_seconds": 2600,
+      "end_seconds": 2913,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "メリクリ",
+      "title_canonical": "メリクリ",
+      "original_artist": "BoA",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": "アカペラ",
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_31772e279e",
+      "start_seconds": 3092,
+      "end_seconds": 3148,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "VALENTI",
+      "title_canonical": "VALENTI",
+      "original_artist": "BoA",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": "アカペラ・一部",
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_9badddd654",
+      "start_seconds": 3520,
+      "end_seconds": 3540,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "1/3の純情な感情",
+      "title_canonical": "1/3の純情な感情",
+      "original_artist": "SIAM SHADE",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": "アカペラ・副歌",
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_750a79265d",
+      "start_seconds": 3710,
+      "end_seconds": 3813,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "DAN DAN 心魅かれてく",
+      "title_canonical": "DAN DAN 心魅かれてく",
+      "original_artist": "FIELD OF VIEW",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": "アカペラ",
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_03f0444c7c",
+      "start_seconds": 4065,
+      "end_seconds": 4104,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "RAD DOGS",
+      "title_canonical": "RAD DOGS",
+      "original_artist": "八王子P / Vivid BAD SQUAD",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": "アカペラ・一部",
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_ed8eb989ca",
+      "start_seconds": 4465,
+      "end_seconds": 4575,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "もっと…",
+      "title_canonical": "もっと…",
+      "original_artist": "西野カナ",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": "アカペラ",
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_bdc4419b49",
+      "start_seconds": 4676,
+      "end_seconds": 4795,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "逢いたくていま",
+      "title_canonical": "逢いたくていま",
+      "original_artist": "MISIA",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": "アカペラ",
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_58aa4e28fb",
+      "start_seconds": 4912,
+      "end_seconds": 5001,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "世界に一つだけの花",
+      "title_canonical": "世界に一つだけの花",
+      "original_artist": "SMAP",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": "アカペラ",
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_f1e955ed2b",
+      "start_seconds": 5030,
+      "end_seconds": 5055,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夜空ノムコウ",
+      "title_canonical": "夜空ノムコウ",
+      "original_artist": "SMAP",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": "アカペラ・一部",
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_a54fd96bcc",
+      "start_seconds": 5092,
+      "end_seconds": 5120,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "らいおんハート",
+      "title_canonical": "らいおんハート",
+      "original_artist": "SMAP",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": "アカペラ・一部",
+      "clips": []
+    },
+    {
+      "track_index": 19,
+      "song_id": "song_45b3dabea8",
+      "start_seconds": 5232,
+      "end_seconds": 5405,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "異邦人",
+      "title_canonical": "異邦人",
+      "original_artist": "久保田早紀",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": "アカペラ",
+      "clips": []
+    },
+    {
+      "track_index": 20,
+      "song_id": "song_1cb5a53f25",
+      "start_seconds": 5613,
+      "end_seconds": 5698,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夢見る少女じゃいられない",
+      "title_canonical": "夢見る少女じゃいられない",
+      "original_artist": "相川七瀬",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": "アカペラ",
+      "clips": []
+    },
+    {
+      "track_index": 21,
+      "song_id": "song_a857e1a097",
+      "start_seconds": 5761,
+      "end_seconds": 5980,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "君ノ記憶",
+      "title_canonical": "君ノ記憶",
+      "original_artist": "mao",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": "アカペラ",
+      "clips": []
+    },
+    {
+      "track_index": 22,
+      "song_id": "song_027731bd3b",
+      "start_seconds": 6705,
+      "end_seconds": 6738,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "oath sign",
+      "title_canonical": "oath sign",
+      "original_artist": "LiSA",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": "アカペラ・一部",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 360,
+      "title_zh_tw": "開場說明與清唱形式切換",
+      "summary_zh_tw": "說明先前直播發生的系統問題，宣布本場改以無伴奏清唱形式與大家一起度過。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 6738,
+      "end_seconds": 7313,
+      "title_zh_tw": "2010–2012 年動畫懷舊雜談與收尾",
+      "summary_zh_tw": "與觀眾一起回顧 2010 至 2012 年間的經典動畫與遊戲作品，並於最後道別結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "MFJOxZ1Sghc",
+      "title": "【10/16】脱出ゲームとバックルームの話/こんこよするまつりちゃん【ホロライブ切り抜き/夏色まつり/ときのそら/白上フブキ/博衣こより】",
+      "channel_name": "こより情報局【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 136,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "oTzsPbdBFy4",
+      "title": "まだまだ新人なときのそら【ときのそらホロライブ切り抜き】",
+      "channel_name": "ほろこれ[ホロライブ切り抜き]",
+      "published_at": null,
+      "duration_seconds": 67,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "pSfuUJSCoOg",
+      "title": "【ホロライブ切り抜き/ときのそら】まだまだ気持ちは新人!!ときのそらちゃんが意外なVtuberの上下関係を語る",
+      "channel_name": "ホロライブ面白シーン切り抜きチャンネル【ホロクリップ】",
+      "published_at": null,
+      "duration_seconds": 187,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b037",
+  "source_generated_at": "2026-12-14T07:07:00Z"
+}

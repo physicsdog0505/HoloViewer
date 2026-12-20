@@ -1,0 +1,206 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "duaPOoTtx0A",
+  "channel_id": "UC5CwaMl1eIgY8h02uZw7u8A",
+  "channel_name": "Hoshimachi Suisei",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【重大告知/歌枠】ホロライブ縛りで歌う！！！🎶 / HOLOLIVE SONG SINGING STREAM【ホロライブ / 星街すいせい】",
+  "published_at": "2021-07-08T11:14:38Z",
+  "duration_seconds": 3899,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "星街すいせい"
+  ],
+  "stream_summary_zh_tw": "星街彗星的「Hololive 限定」歌回暨重大告知直播，翻唱了多位 Hololive 成員與團體的代表歌曲，並在最後首次公開演唱新原創曲《駆けろ》。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_f8d541bb75",
+      "start_seconds": 167,
+      "end_seconds": 397,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "id:entity voices",
+      "title_canonical": "id:entity voices",
+      "original_artist": "hololive Indonesia",
+      "singers": [
+        "星街すいせい"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_6b9cb3c040",
+      "start_seconds": 580,
+      "end_seconds": 784,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Gimme吟味virtuaる最高star!!!!",
+      "title_canonical": "Gimme吟味virtuaる最高star!!!!",
+      "original_artist": "sasakure.UK feat. さくらみこ・白上フブキ・夏色まつり・宝鐘マリン",
+      "singers": [
+        "星街すいせい"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_134c15b010",
+      "start_seconds": 917,
+      "end_seconds": 1115,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "もぐもぐYUMMY!",
+      "title_canonical": "もぐもぐYUMMY!",
+      "original_artist": "猫又おかゆ",
+      "singers": [
+        "星街すいせい"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_d795311a70",
+      "start_seconds": 1277,
+      "end_seconds": 1490,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "至上主義アドトラック",
+      "title_canonical": "至上主義アドトラック",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "星街すいせい"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_22143982df",
+      "start_seconds": 1604,
+      "end_seconds": 1795,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "未練レコード",
+      "title_canonical": "未練レコード",
+      "original_artist": "ときのそら (原曲: 40mP feat. 初音ミク)",
+      "singers": [
+        "星街すいせい"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_003fb8d7c3",
+      "start_seconds": 1898,
+      "end_seconds": 2177,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シャルイース",
+      "title_canonical": "シャルイース",
+      "original_artist": "アキ・ローゼンタール",
+      "singers": [
+        "星街すいせい"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_c48f3c625c",
+      "start_seconds": 2271,
+      "end_seconds": 2475,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "失礼しますが、RIP♡",
+      "title_canonical": "失礼しますが、RIP♡",
+      "original_artist": "Mori Calliope",
+      "singers": [
+        "星街すいせい"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_5889f84d74",
+      "start_seconds": 2522,
+      "end_seconds": 2730,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "サクラカゼ",
+      "title_canonical": "サクラカゼ",
+      "original_artist": "さくらみこ",
+      "singers": [
+        "星街すいせい"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_084185edc5",
+      "start_seconds": 2771,
+      "end_seconds": 2987,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "あくあ色ぱれっと",
+      "title_canonical": "あくあ色ぱれっと",
+      "original_artist": "湊あくあ",
+      "singers": [
+        "星街すいせい"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_d4c40c71cd",
+      "start_seconds": 3047,
+      "end_seconds": 3271,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "駆けろ",
+      "title_canonical": "駆けろ",
+      "original_artist": "星街すいせい",
+      "singers": [
+        "星街すいせい"
+      ],
+      "version_note": "新曲初披露",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 167,
+      "title_zh_tw": "開場說明 Hololive 曲目限定規則",
+      "summary_zh_tw": "向觀眾說明本次全程演唱 Hololive 相關曲目，並預告稍後有重大告知。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3271,
+      "end_seconds": 3898,
+      "title_zh_tw": "重大告知與新曲《駆けろ》介紹",
+      "summary_zh_tw": "分享新原創曲與相關企劃的重大告知，並感謝觀眾支持。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b076",
+  "source_generated_at": "2026-12-14T09:45:00Z"
+}

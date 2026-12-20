@@ -1,0 +1,319 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "-nV04SV0PSc",
+  "channel_id": "UCDqI2jOz0weumE8s7paEk6g",
+  "channel_name": "Robocosan",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌 】感情ましましで歌いたい日【ホロライブ/ ロボ子さん】",
+  "published_at": "2025-04-26T09:52:56Z",
+  "duration_seconds": 8318,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Robocosan"
+  ],
+  "stream_summary_zh_tw": "本場為蘿蔔子（Robocosan）以「想用滿滿情感唱歌的日子」為主題的歌回，全長約 138 分鐘，共演唱 10 首歌曲。因感念紫咲詩音即將畢業而特地開台獻唱多首抒情與紀念曲目（包含〈メイジ・オブ・ヴァイオレット〉與〈Shiny Smily Story〉等），曲間也穿插 Switch 2 抽選趣聞、迷路經驗、身體僵硬與經紀人趣事，以及五月線下連動預告，氣氛溫馨又輕鬆。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 11,
+  "clip_count": 3,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_8805ffdee9",
+      "start_seconds": 567,
+      "end_seconds": 796,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "back number - 水平線",
+      "title_canonical": "水平線",
+      "original_artist": "back number",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_155181613d",
+      "start_seconds": 1415,
+      "end_seconds": 1682,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "奥華子 - 変わらないもの",
+      "title_canonical": "変わらないもの",
+      "original_artist": "奥華子",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_68269379c2",
+      "start_seconds": 2471,
+      "end_seconds": 2756,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "米津玄師 - アイネクライネ",
+      "title_canonical": "アイネクライネ",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_d2afba61d5",
+      "start_seconds": 3310,
+      "end_seconds": 3490,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "紫咲シオン - メイジ・オブ・ヴァイオレット",
+      "title_canonical": "メイジ・オブ・ヴァイオレット",
+      "original_artist": "紫咲シオン",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_5f667ea418",
+      "start_seconds": 3957,
+      "end_seconds": 4194,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "YUI - Good-bye days",
+      "title_canonical": "Good-bye days",
+      "original_artist": "YUI",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_acdcf15790",
+      "start_seconds": 4665,
+      "end_seconds": 5038,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "RADWIMPS - スパークル",
+      "title_canonical": "スパークル",
+      "original_artist": "RADWIMPS",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_1dc85b7fb5",
+      "start_seconds": 5355,
+      "end_seconds": 5536,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Official髭男dism - ノーダウト",
+      "title_canonical": "ノーダウト",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_3d9edaf0cc",
+      "start_seconds": 5714,
+      "end_seconds": 5945,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "内緒のピアス - プロポーズ",
+      "title_canonical": "プロポーズ",
+      "original_artist": "内緒のピアス",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_fbc6af5cbb",
+      "start_seconds": 6281,
+      "end_seconds": 6525,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ヨルシカ - 花に亡霊",
+      "title_canonical": "花に亡霊",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_f8df3a45a1",
+      "start_seconds": 7162,
+      "end_seconds": 7443,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "hololive IDOL PROJECT - Shiny Smily Story",
+      "title_canonical": "Shiny Smily Story",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "7JXTBgoHDD8",
+          "title": "對於詩音的畢業,蘿蔔子認為現在的情況是處在一個分歧點上。蘿蔔子：沒想到公司現在會變得如此壯大、只是隨著公司壯大,各種的聲音也會越來越多...【蘿蔔子/ロボ子/ROBOCO】【HOLOLIVE中文】",
+          "channel_name": "【時坂】高性能ロボ子烤肉店【復健模式】",
+          "published_at": null,
+          "duration_seconds": 96,
+          "source_start_seconds": 7162,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 567,
+      "title_zh_tw": "待機畫面與開場問候",
+      "summary_zh_tw": "播放待機片頭曲後正式開場向觀眾問候，聊到近期每日上傳 Shorts 舞蹈與歌聲影片、喉嚨休養結束後開嗓的心情，並與畫面左上角出現的「歌單君」互動，開唱前還遇到 OBS 短暫斷線重連的小插曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 796,
+      "end_seconds": 1415,
+      "title_zh_tw": "談及紫咲詩音畢業與 0 期生回憶",
+      "summary_zh_tw": "表示今天開歌回主要是因為對紫咲詩音即將畢業感到不捨，回憶兩人一起出門吃飯、熬夜打遊戲的點滴；接著分享 0 期生一路走來的心境與 hololive 初期和別家公司共用辦公室的趣事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1682,
+      "end_seconds": 2471,
+      "title_zh_tw": "迷路趣事、新幹線經驗與互動選歌",
+      "summary_zh_tw": "分享自己看過去年少青澀剪輯的反應，接著大聊在梅田、澀谷與東京車站容易迷路，以及搭新幹線時對車次與月台標示感到困惑的經驗，還有機場過夜電影的話題，最後讓聊天室搶答選出下一首曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2756,
+      "end_seconds": 3310,
+      "title_zh_tw": "Switch 2 抽選話題與禮物感謝",
+      "summary_zh_tw": "聊到 Switch 2 首波抽選落選與沖繩友人幸運中選的趣聞，並打趣提醒中選的觀眾小心被羨慕，期間也感謝觀眾贈送的會員禮物，最後點唱紫咲詩音的代表曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 3490,
+      "end_seconds": 3957,
+      "title_zh_tw": "Switch 2 話題延伸與計程車司機趣聞",
+      "summary_zh_tw": "繼續分享 Switch 2 抽籤引發的社群嫉妒現象、計程車司機擔心國中生兒子抽中會不念書的趣談，以及對瑪利歐賽車與卡比新作的期待。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 4194,
+      "end_seconds": 4665,
+      "title_zh_tw": "新會員歡迎與美樂蒂角色閒聊",
+      "summary_zh_tw": "歡迎新加入的會員並再次恭喜抽中 Switch 2 的觀眾，隨後聊到自己想玩高難度動作遊戲，以及對《美樂蒂》與《酷洛米》動畫角色的獨到觀察。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 5038,
+      "end_seconds": 5355,
+      "title_zh_tw": "服裝貓毛、戀愛觀與卡片神包話題",
+      "summary_zh_tw": "提到衣服上沾滿貓毛、每日中午 12 點更新 Shorts 的宣傳，分享對「真愛粉」的看法，並提到抽卡開出「神包」後心情大好，覺得唱起抒情歌更有成熟大人的氛圍。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 5536,
+      "end_seconds": 5714,
+      "title_zh_tw": "錄音稱讚與挑戰半熟新曲",
+      "summary_zh_tw": "分享最近在錄音現場經常被稱讚歌唱實力，逗弄剛睡醒的貓咪「Joji」，接著預告要挑戰一首自己只背熟第一段、第二段之後還在摸索的帥氣曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 5945,
+      "end_seconds": 6281,
+      "title_zh_tw": "維修自嘲與近期流行歌單搜尋",
+      "summary_zh_tw": "唱完後半段不熟的曲目後笑稱自己需要進廠維修，並翻找 YouTube Music 聊起近期流行歌曲、Shorts 舞蹈曲與 Yorushika 的作品。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 6525,
+      "end_seconds": 7162,
+      "title_zh_tw": "舞蹈編排、身體僵硬與經紀人趣事",
+      "summary_zh_tw": "預告隔天將上傳 hololive EN 相關舞蹈 Shorts，分享自己記手部動作快但腳步複雜就容易卡關、非常討厭拉筋柔軟運動，還爆料金牌經紀人愛吃生巧克力吃到拉肚子的趣事，並預告五月後半或六月可能找經紀人一起連動。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 7443,
+      "end_seconds": 8317,
+      "title_zh_tw": "早期回憶、五月線下連動預告與晚安道別",
+      "summary_zh_tw": "回顧 2020 年首次大型演唱會的青澀時光與早期辦公室傳聞，預告五月將整理房間邀請 Koseki Bijou 與常闇永遠來家中進行線下連動，也分享了 ICL 術後炫光近況與五月恢復常態開台的規劃，最後以可愛的晚安撒嬌語音向大家道別。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "9-F13DQRqN0",
+      "title": "Roboco: Do Pathetic Looking Pictures of Robocosan Even Exist?",
+      "channel_name": "High-Spec Robotto-san",
+      "published_at": null,
+      "duration_seconds": 128,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "akrZBqIKH74",
+      "title": "ロボ子「情けないロボ子さんの写真とかってあるんですか?」ろぼさー「シュババ」",
+      "channel_name": "High-Spec Robotto-san",
+      "published_at": null,
+      "duration_seconds": 128,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w2-b023",
+  "source_generated_at": "2026-12-14T03:32:00Z"
+}

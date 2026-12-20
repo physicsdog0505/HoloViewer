@@ -1,0 +1,214 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "z7KK0OxygXQ",
+  "channel_id": "UCFTLzh12_nrtzqBPsTCqenA",
+  "channel_name": "Aki Rosenthal",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌おう】リクエスト歌枠【アキ・ローゼンタール/ホロライブ】",
+  "published_at": "2021-12-23T18:52:06Z",
+  "duration_seconds": 7861,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Aki Rosenthal"
+  ],
+  "stream_summary_zh_tw": "亞綺・羅森塔爾在深夜突襲開啟點歌歌回，前半段一邊小酌一邊與觀眾輕鬆聊天，分享抱枕、羊毛氈貓咪與聖誕歌回接力資訊，並架設香檳麥克風。進入歌唱環節後接連獻唱多首聖誕與冬季經典歌曲，並即興穿插《マツケンサンバII》與桃色幸運草Z曲目，氣氛溫馨熱鬧。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_99d70ae68b",
+      "start_seconds": 2084,
+      "end_seconds": 2447,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "クリスマスソング",
+      "title_canonical": "クリスマスソング",
+      "original_artist": "back number",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_9c2becd34b",
+      "start_seconds": 2642,
+      "end_seconds": 2979,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "White Love",
+      "title_canonical": "White Love",
+      "original_artist": "SPEED",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_6f50273864",
+      "start_seconds": 3267,
+      "end_seconds": 3586,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "粉雪",
+      "title_canonical": "粉雪",
+      "original_artist": "レミオロメン",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_898bb5f6e7",
+      "start_seconds": 4204,
+      "end_seconds": 4521,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "メリクリ",
+      "title_canonical": "メリクリ",
+      "original_artist": "BoA",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_44ec08cee1",
+      "start_seconds": 4892,
+      "end_seconds": 5046,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "マツケンサンバII",
+      "title_canonical": "マツケンサンバII",
+      "original_artist": "松平健",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": "短版即興演唱",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_a786db793c",
+      "start_seconds": 5433,
+      "end_seconds": 5706,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "promise",
+      "title_canonical": "promise",
+      "original_artist": "広瀬香美",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_3f51625011",
+      "start_seconds": 5923,
+      "end_seconds": 6164,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "クリスマス・イブ",
+      "title_canonical": "クリスマス・イブ",
+      "original_artist": "山下達郎",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_cfdc96ff06",
+      "start_seconds": 6440,
+      "end_seconds": 6696,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "サンタさん",
+      "title_canonical": "サンタさん",
+      "original_artist": "ももいろクローバーZ",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_d1420c0351",
+      "start_seconds": 6830,
+      "end_seconds": 6927,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "PUSH",
+      "title_canonical": "PUSH",
+      "original_artist": "ももいろクローバーZ",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_25c6c49a8c",
+      "start_seconds": 7247,
+      "end_seconds": 7534,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ドライフラワー",
+      "title_canonical": "ドライフラワー",
+      "original_artist": "優里",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 2084,
+      "title_zh_tw": "深夜突襲乾杯與雜談",
+      "summary_zh_tw": "與觀眾乾杯小酌，聊到抱枕、羊毛氈貓咪、鏡頭縮放與聖誕歌回接力資訊，並架設香檳麥克風。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3586,
+      "end_seconds": 4204,
+      "title_zh_tw": "鷹嶺琉依與音樂雜談",
+      "summary_zh_tw": "聊到鷹嶺琉依與 K-POP 等音樂話題，並整理觀眾的點歌請求。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 7534,
+      "end_seconds": 7861,
+      "title_zh_tw": "結尾道別雜談",
+      "summary_zh_tw": "感謝觀眾陪伴深夜點歌歌回並向大家道晚安。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b061",
+  "source_generated_at": "2026-12-14T08:15:00Z"
+}

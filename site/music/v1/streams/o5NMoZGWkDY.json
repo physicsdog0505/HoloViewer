@@ -1,0 +1,347 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "o5NMoZGWkDY",
+  "channel_id": "UCZlDXzGoo7d44bwdNObFacg",
+  "channel_name": "Amane Kanata",
+  "group": "JP",
+  "member_status": "graduated",
+  "title": "【歌枠】【天音かなた/ホロライブ】",
+  "published_at": "2021-08-20T11:58:43Z",
+  "duration_seconds": 6289,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "天音かなた"
+  ],
+  "stream_summary_zh_tw": "天音彼方的歌回直播，以個人原創曲「特者生存ワンダラダー!!」開場，接連演唱寶可夢、新世紀福音戰士、工作細胞等動畫曲與 YOASOBI、King Gnu、米津玄師等熱門流行曲，合計 13 首。",
+  "track_count": 13,
+  "playable_track_count": 13,
+  "talk_chapter_count": 2,
+  "clip_count": 7,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_e9a547fd68",
+      "start_seconds": 253,
+      "end_seconds": 573,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "特者生存ワンダラダー!!",
+      "title_canonical": "特者生存ワンダラダー!!",
+      "original_artist": "天音かなた",
+      "singers": [
+        "天音かなた"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "1TPObPzA5Is",
+          "title": "特者生存ワンダラダーのある部分の歌詞を作詞していたかなたん【ホロライブ切り抜き/天音かなた】",
+          "channel_name": "ば一ちゃるこれくしょん",
+          "published_at": null,
+          "duration_seconds": 119,
+          "source_start_seconds": 253,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "8FAeTopufJY",
+          "title": "【天音メドレー】PP歌回合集【作業用BGM】歌回剪輯【天音彼方】",
+          "channel_name": "天宮まや音楽盒",
+          "published_at": null,
+          "duration_seconds": 3234,
+          "source_start_seconds": 253,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "FI7ju3-0JoU",
+          "title": "【8/20】ホロライブの昨日の見所まとめてみました【赤井はあと・尾丸ポルカ・天音かなた・大空スバル・大神ミオ・不知火フレア・雪花ラミィ・宝鐘マリン・桃鈴ねね・戌神ころね/ホロライブ切り抜き】",
+          "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+          "published_at": null,
+          "duration_seconds": 675,
+          "source_start_seconds": 253,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "XjZRwsMLNv0",
+          "title": "【制作裏話】かなたん初オリジナルソング”特者生存ワンダラダー‼”製作裏話【ホロライブ切り抜き/天音かなた】",
+          "channel_name": "ホロライブ切り抜きまとめ💫",
+          "published_at": null,
+          "duration_seconds": 87,
+          "source_start_seconds": 253,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "fr_ZWpqiTFo",
+          "title": "【ホロライブ切り抜き】デビュー当時の夢と新たな夢を追いかける努力の天才かなたん【天音かなた】",
+          "channel_name": "みにホロ!",
+          "published_at": null,
+          "duration_seconds": 143,
+          "source_start_seconds": 253,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "vSV9r-Ow64I",
+          "title": "【天音かなた】這天使太惡魔了!居然想要對蠑螈做壞壞的事!?",
+          "channel_name": "いのり",
+          "published_at": null,
+          "duration_seconds": 210,
+          "source_start_seconds": 253,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_53090f4548",
+      "start_seconds": 834,
+      "end_seconds": 1107,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ライバル!",
+      "title_canonical": "ライバル!",
+      "original_artist": "松本梨香",
+      "singers": [
+        "天音かなた"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_7947ed93e2",
+      "start_seconds": 1205,
+      "end_seconds": 1410,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "怪物",
+      "title_canonical": "怪物",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "天音かなた"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_37e037ef50",
+      "start_seconds": 1445,
+      "end_seconds": 1661,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ミッション！健・康・第・イチ",
+      "title_canonical": "ミッション！健・康・第・イチ",
+      "original_artist": "赤血球・白血球・キラーT細胞・マクロファージ",
+      "singers": [
+        "天音かなた"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_be9132c6fa",
+      "start_seconds": 1733,
+      "end_seconds": 1962,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "残酷な天使のテーゼ",
+      "title_canonical": "残酷な天使のテーゼ",
+      "original_artist": "高橋洋子",
+      "singers": [
+        "天音かなた"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_bef89f8baf",
+      "start_seconds": 2070,
+      "end_seconds": 2359,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Pretender",
+      "title_canonical": "Pretender",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "天音かなた"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_5a2c63ecbb",
+      "start_seconds": 2406,
+      "end_seconds": 2687,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夜に駆ける",
+      "title_canonical": "夜に駆ける",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "天音かなた"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_de031500d0",
+      "start_seconds": 2783,
+      "end_seconds": 2954,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シル・ヴ・プレジデント",
+      "title_canonical": "シル・ヴ・プレジデント",
+      "original_artist": "P丸様。",
+      "singers": [
+        "天音かなた"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_aed98194d8",
+      "start_seconds": 3000,
+      "end_seconds": 3277,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "白日",
+      "title_canonical": "白日",
+      "original_artist": "King Gnu",
+      "singers": [
+        "天音かなた"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_74ae06fd12",
+      "start_seconds": 3409,
+      "end_seconds": 3666,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "罪と罰",
+      "title_canonical": "罪と罰",
+      "original_artist": "椎名林檎",
+      "singers": [
+        "天音かなた"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_ced54015e7",
+      "start_seconds": 3749,
+      "end_seconds": 3987,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Paradisus-Paradoxum",
+      "title_canonical": "Paradisus-Paradoxum",
+      "original_artist": "MYTH & ROID",
+      "singers": [
+        "天音かなた"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_74e9b5cd42",
+      "start_seconds": 4195,
+      "end_seconds": 4341,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "コールボーイ",
+      "title_canonical": "コールボーイ",
+      "original_artist": "syudou",
+      "singers": [
+        "天音かなた"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_262b368b7d",
+      "start_seconds": 4545,
+      "end_seconds": 4851,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "馬と鹿",
+      "title_canonical": "馬と鹿",
+      "original_artist": "米津玄師",
+      "singers": [
+        "天音かなた"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 253,
+      "title_zh_tw": "開場問候",
+      "summary_zh_tw": "天音彼方開場與觀眾打招呼並準備開唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 4851,
+      "end_seconds": 6288,
+      "title_zh_tw": "讀 SC 與結尾雜談",
+      "summary_zh_tw": "演唱完 13 首歌曲後，進行 Super Chat 感謝唸讀並結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "r2p9YMwUEEI",
+      "title": "【天音かなた/ホロライブ切り抜き】天音かなたが歌うシル・ヴ・プレジデントが可愛すぎる",
+      "channel_name": "ホロライブ切り抜きマスカット",
+      "published_at": null,
+      "duration_seconds": 215,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b072",
+  "source_generated_at": "2026-12-14T09:20:00Z"
+}

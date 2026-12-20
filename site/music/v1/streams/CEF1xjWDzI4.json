@@ -1,0 +1,222 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "CEF1xjWDzI4",
+  "channel_id": "UCvaTdHTWBGv3MKj3KVqJVCw",
+  "channel_name": "Nekomata Okayu",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【🟣歌枠】いろんな曲もりもり盛りだくさんでお届け🎶【 猫又おかゆ/ホロライブ 】",
+  "published_at": "2024-06-20T12:39:38Z",
+  "duration_seconds": 5479,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "猫又おかゆ"
+  ],
+  "stream_summary_zh_tw": "猫又おかゆ的歌回直播，開場連唱《人中之龍》名曲〈24時間シンデレラ〉與〈ばかみたい〉，接著演唱多首熱門 Vocaloid 與 J-POP 歌曲，並翻唱ホロライブ成員曲目，最後以個人原創曲〈Grrr Grrr Tummy〉收尾，共演唱 11 首歌曲。",
+  "track_count": 11,
+  "playable_track_count": 11,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_2891ec143b",
+      "start_seconds": 261,
+      "end_seconds": 505,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "24時間シンデレラ",
+      "title_canonical": "24時間シンデレラ",
+      "original_artist": "真島吾朗(宇垣秀成)",
+      "singers": [
+        "猫又おかゆ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_4cbcbcda85",
+      "start_seconds": 618,
+      "end_seconds": 895,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ばかみたい",
+      "title_canonical": "ばかみたい",
+      "original_artist": "桐生一馬(黒田崇矢)",
+      "singers": [
+        "猫又おかゆ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_9f596b0193",
+      "start_seconds": 1022,
+      "end_seconds": 1155,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "混沌ブギ",
+      "title_canonical": "混沌ブギ",
+      "original_artist": "jon-YAKITORY",
+      "singers": [
+        "猫又おかゆ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_b06c9f7e22",
+      "start_seconds": 1287,
+      "end_seconds": 1550,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "少女レイ",
+      "title_canonical": "少女レイ",
+      "original_artist": "みきとP",
+      "singers": [
+        "猫又おかゆ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_7129c0a2e3",
+      "start_seconds": 1672,
+      "end_seconds": 1810,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "オーバーライド",
+      "title_canonical": "オーバーライド",
+      "original_artist": "吉田夜世",
+      "singers": [
+        "猫又おかゆ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_fc31afec26",
+      "start_seconds": 1886,
+      "end_seconds": 1995,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "人マニア",
+      "title_canonical": "人マニア",
+      "original_artist": "原口沙輔",
+      "singers": [
+        "猫又おかゆ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_d3cdd0674c",
+      "start_seconds": 2080,
+      "end_seconds": 2290,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ホロホーク",
+      "title_canonical": "ホロホーク",
+      "original_artist": "鷹嶺ルイ",
+      "singers": [
+        "猫又おかゆ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_c894e4fe05",
+      "start_seconds": 2375,
+      "end_seconds": 2570,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "シンデレラ・マジック",
+      "title_canonical": "シンデレラ・マジック",
+      "original_artist": "紫咲シオン",
+      "singers": [
+        "猫又おかゆ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_33255cfb0a",
+      "start_seconds": 2680,
+      "end_seconds": 2875,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "オトナブルー",
+      "title_canonical": "オトナブルー",
+      "original_artist": "新しい学校のリーダーズ",
+      "singers": [
+        "猫又おかゆ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_8f459278fe",
+      "start_seconds": 3043,
+      "end_seconds": 3235,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "フォニー",
+      "title_canonical": "フォニー",
+      "original_artist": "ツミキ",
+      "singers": [
+        "猫又おかゆ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_73ccbab850",
+      "start_seconds": 3310,
+      "end_seconds": 3505,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Grrr Grrr Tummy",
+      "title_canonical": "Grrr Grrr Tummy",
+      "original_artist": "猫又おかゆ",
+      "singers": [
+        "猫又おかゆ"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 261,
+      "title_zh_tw": "開場問候與暖身閒聊",
+      "summary_zh_tw": "猫又おかゆ向觀眾問候並介紹本次歌回安排。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3505,
+      "end_seconds": 5479,
+      "title_zh_tw": "歌後閒聊與結尾",
+      "summary_zh_tw": "演唱結束後與觀眾聊天互動並道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w3-b016",
+  "source_generated_at": "2026-12-14T05:45:00Z"
+}

@@ -1,0 +1,204 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "1HOqhGGY2vE",
+  "channel_id": "UCDqI2jOz0weumE8s7paEk6g",
+  "channel_name": "Robocosan",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】久々に休日歌枠きちゃ？？？？？【ホロライブ/ #ロボ子生放送】",
+  "published_at": "2022-06-13T01:52:22Z",
+  "duration_seconds": 4334,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Robocosan"
+  ],
+  "stream_summary_zh_tw": "ロボ子さん久違的假日歌回，前半聊及邊看殺魚影片邊吃炸豆腐的日常與少用的廚房烤魚架，隨後演唱〈ハナミズキ〉、〈ミックスナッツ〉、〈Pretender〉、〈チョコレーション〉、〈Odd〉、〈ぎゅっと。〉、〈100回の後悔〉、〈ココロオドル〉與〈Prince〉共 9 首歌曲。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 2,
+  "clip_count": 1,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_fd89b41a7c",
+      "start_seconds": 600,
+      "end_seconds": 909,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハナミズキ",
+      "title_canonical": "ハナミズキ",
+      "original_artist": "一青窈",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": "鋼琴伴奏版",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_bac5100873",
+      "start_seconds": 1140,
+      "end_seconds": 1285,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ミックスナッツ",
+      "title_canonical": "ミックスナッツ",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": "後段另有副歌重唱",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_bef89f8baf",
+      "start_seconds": 1792,
+      "end_seconds": 2063,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Pretender",
+      "title_canonical": "Pretender",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_99456ffe0c",
+      "start_seconds": 2252,
+      "end_seconds": 2410,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "チョコレーション",
+      "title_canonical": "チョコレーション",
+      "original_artist": "Tensions",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": "僅演唱第一段主副歌",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_693aacae4c",
+      "start_seconds": 2572,
+      "end_seconds": 2662,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Odd",
+      "title_canonical": "Odd",
+      "original_artist": "Liza",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": "清唱片段",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_275a00d7a8",
+      "start_seconds": 2746,
+      "end_seconds": 2962,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ぎゅっと。",
+      "title_canonical": "ぎゅっと。",
+      "original_artist": "もさを。",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": "尾聲因 YouTube 轉圈卡頓而中斷",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_20317c53d6",
+      "start_seconds": 3181,
+      "end_seconds": 3393,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "100回の後悔",
+      "title_canonical": "100回の後悔",
+      "original_artist": "ソナーポケット",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_702100aa02",
+      "start_seconds": 3518,
+      "end_seconds": 3752,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ココロオドル",
+      "title_canonical": "ココロオドル",
+      "original_artist": "nobodyknows+",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_2478afe2e0",
+      "start_seconds": 3910,
+      "end_seconds": 4140,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Prince",
+      "title_canonical": "Prince",
+      "original_artist": "さなり",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 213,
+      "end_seconds": 600,
+      "title_zh_tw": "開場問候與生活雜談",
+      "summary_zh_tw": "ロボ子さん分享剛吃完炸豆腐與看處理魚類影片的趣事，聊到搬家後從未使用過廚房烤魚架，接著調整音量準備開唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 4165,
+      "end_seconds": 4320,
+      "title_zh_tw": "謝幕感謝與晚安道別",
+      "summary_zh_tw": "感謝觀眾收看並預告日後會再補開 Super Chat 感謝回，最後以撒嬌台詞向大家道晚安。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "ZYbINbXs8G8",
+      "title": "頭昏眼花的高性能機器人【ロボ子/蘿蔔子/ROBOCO】【HOLOLIVE中文】",
+      "channel_name": "【時坂】高性能ロボ子烤肉店【復健模式】",
+      "published_at": null,
+      "duration_seconds": 41,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b045",
+  "source_generated_at": "2026-12-14T09:06:00Z"
+}

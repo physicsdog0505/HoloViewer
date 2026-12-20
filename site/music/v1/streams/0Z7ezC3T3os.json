@@ -1,0 +1,333 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "0Z7ezC3T3os",
+  "channel_id": "UCqm3BQLlJfvkTsX_hvm0UmA",
+  "channel_name": "Tsunomaki Watame",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】第２０回！わためぇ Night Fever!! 【角巻わため/ホロライブ４期生】",
+  "published_at": "2020-07-26T18:15:08Z",
+  "duration_seconds": 17360,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Tsunomaki Watame"
+  ],
+  "stream_summary_zh_tw": "角卷綿芽於 2020 年 7 月 26 日舉辦的第 20 回《わためぇ Night Fever!!》歌回。全場共演唱 13 首跨足搖滾、偶像、Vocaloid 與動畫歌曲的作品，其中包含將《Just Be Friends》後半改編為わためぇメイト替え歌以及《PERFECT HUMAN》羊版改編，演唱結束後進入長時間的 Super Chat 感謝讀信。",
+  "track_count": 13,
+  "playable_track_count": 13,
+  "talk_chapter_count": 2,
+  "clip_count": 6,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_2906c69e8b",
+      "start_seconds": 901,
+      "end_seconds": 1143,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "LOVE PHANTOM",
+      "title_canonical": "LOVE PHANTOM",
+      "original_artist": "B'z",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_10ef9b03f7",
+      "start_seconds": 1377,
+      "end_seconds": 1682,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ラブマシーン",
+      "title_canonical": "ラブマシーン",
+      "original_artist": "モーニング娘。",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_b41da843c8",
+      "start_seconds": 2238,
+      "end_seconds": 2458,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Just a game",
+      "title_canonical": "Just a game",
+      "original_artist": "takamatt feat. GUMI",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_53aee4a75d",
+      "start_seconds": 2666,
+      "end_seconds": 2894,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "吉原ラメント",
+      "title_canonical": "吉原ラメント",
+      "original_artist": "亜沙 feat. 重音テト",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_222eb3cfdb",
+      "start_seconds": 3176,
+      "end_seconds": 3450,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シザーハンズ",
+      "title_canonical": "シザーハンズ",
+      "original_artist": "Nem feat. 初音ミク",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "3161秒曾起頭一次後重唱",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_0b4a543e52",
+      "start_seconds": 3657,
+      "end_seconds": 3927,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Just Be Friends",
+      "title_canonical": "Just Be Friends",
+      "original_artist": "Dixie Flatline feat. 巡音ルカ",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "後半改編為わためぇメイト替え歌",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_fbeb1efbf3",
+      "start_seconds": 4456,
+      "end_seconds": 4645,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ブリキノダンス",
+      "title_canonical": "ブリキノダンス",
+      "original_artist": "日向電工 feat. 初音ミク",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_2f03522f17",
+      "start_seconds": 4795,
+      "end_seconds": 5076,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ゴーストルール",
+      "title_canonical": "ゴーストルール",
+      "original_artist": "DECO*27 feat. 初音ミク",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "鋼琴伴奏版",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_7b4f319c89",
+      "start_seconds": 5230,
+      "end_seconds": 5440,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "もののけ姫",
+      "title_canonical": "もののけ姫",
+      "original_artist": "米良美一",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_7eb194c325",
+      "start_seconds": 6087,
+      "end_seconds": 6338,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヘミソフィア",
+      "title_canonical": "ヘミソフィア",
+      "original_artist": "坂本真綾",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_9400c5666c",
+      "start_seconds": 7002,
+      "end_seconds": 7266,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "オリオンをなぞる",
+      "title_canonical": "オリオンをなぞる",
+      "original_artist": "UNISON SQUARE GARDEN",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_d6d4f4429c",
+      "start_seconds": 7393,
+      "end_seconds": 7589,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "スシ食いねェ!",
+      "title_canonical": "スシ食いねェ!",
+      "original_artist": "シブがき隊",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_bed2775d84",
+      "start_seconds": 7769,
+      "end_seconds": 7942,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "PERFECT HUMAN",
+      "title_canonical": "PERFECT HUMAN",
+      "original_artist": "RADIO FISH",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "改編為羊版〈パーフェクト・シープ〉（わため替え歌）",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 900,
+      "title_zh_tw": "OP 與開場雜談",
+      "summary_zh_tw": "分享錄音與喉嚨保養近況，稱讚常闇永遠 3D 接力演出與替她錄製的內容，並談及四期生 3D 化與想舉辦個人 Live 的夢想。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 7943,
+      "end_seconds": 17359,
+      "title_zh_tw": "收尾雜談與 Super Chat 感謝",
+      "summary_zh_tw": "感謝觀眾一路以來的陪伴與支持，並於 ED 後進行長時間的 Super Chat 讀信感謝。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "EkR3BUBKlLM",
+      "title": "【Hololive/Eng sub】Watame, do Poka-Poka Punches at viewers who don't say cute!【Tsunomaki Watame】",
+      "channel_name": "Sushi Clips",
+      "published_at": null,
+      "duration_seconds": 123,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "YjdaWTz3QWM",
+      "title": "【角巻わため】wink被觀眾吐嘈的角巻綿芽【vtuber中文翻譯】",
+      "channel_name": "無情烤肉中心",
+      "published_at": null,
+      "duration_seconds": 147,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "iQ4Poox6kgI",
+      "title": "[Hololive][Holostars] Weekly Highlights #5 Idols being Idols pt. 5",
+      "channel_name": "Ponkotsu Subs",
+      "published_at": null,
+      "duration_seconds": 353,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ogh3TpkjqZU",
+      "title": "【角巻わため】壮絶な過去を語り視聴者を泣かせてしまうわため【感動】",
+      "channel_name": "わための研究室",
+      "published_at": null,
+      "duration_seconds": 494,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "t15PH71-Duc",
+      "title": "【手描き】リスナーにぽかぽかパンチする角巻わため【ホロライブ 切り抜き】",
+      "channel_name": "ホロまっする",
+      "published_at": null,
+      "duration_seconds": 40,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "x8z10tTxCZM",
+      "title": "Watame do Poka Poka Punch to the viewer【Animated Hololive/Eng sub】【Tsunomaki Watame】",
+      "channel_name": "Hanabinuko",
+      "published_at": null,
+      "duration_seconds": 40,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b108",
+  "source_generated_at": "2026-12-14T11:10:00Z"
+}

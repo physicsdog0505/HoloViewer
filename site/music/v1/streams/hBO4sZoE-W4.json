@@ -1,0 +1,372 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "hBO4sZoE-W4",
+  "channel_id": "UCuI_opAVX6qbxZY-a-AxFuQ",
+  "channel_name": "Koganei Niko",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【歌枠】嵐のように歌って嵐のように去っていく歌枠【虎金妃笑虎】",
+  "published_at": "2025-09-24T08:14:56Z",
+  "duration_seconds": 4882,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Koganei Niko"
+  ],
+  "stream_summary_zh_tw": "本場為虎金妃笑虎「如暴風般唱歌、如暴風般離去」的快節奏歌回，接續於《惡靈古堡》新作搶先試玩工商前開唱，共演唱 15 首曲目，包含 RADWIMPS、Official髭男dism、ヨルシカ與《鬼滅之刃》主題曲連發。演唱過程中穿插戴墨鏡登場、誤選《なんでもないや》movie edit 等逗趣天然呆插曲，尾聲更省略片尾直接轉場至工商首播。",
+  "track_count": 15,
+  "playable_track_count": 15,
+  "talk_chapter_count": 11,
+  "clip_count": 1,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_fa117a487d",
+      "start_seconds": 369,
+      "end_seconds": 890,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "なんでもないや",
+      "title_canonical": "なんでもないや",
+      "original_artist": "RADWIMPS",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_bf8a36a912",
+      "start_seconds": 895,
+      "end_seconds": 1160,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "天体観測",
+      "title_canonical": "天体観測",
+      "original_artist": "BUMP OF CHICKEN",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_fb98a1434a",
+      "start_seconds": 1209,
+      "end_seconds": 1402,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "タユタ",
+      "title_canonical": "タユタ",
+      "original_artist": "RADWIMPS",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_7e48102c0d",
+      "start_seconds": 1405,
+      "end_seconds": 1530,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夢灯籠",
+      "title_canonical": "夢灯籠",
+      "original_artist": "RADWIMPS",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_d081b08393",
+      "start_seconds": 1555,
+      "end_seconds": 1824,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Lemon",
+      "title_canonical": "Lemon",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_bef89f8baf",
+      "start_seconds": 1871,
+      "end_seconds": 2198,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Pretender",
+      "title_canonical": "Pretender",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_bac5100873",
+      "start_seconds": 2210,
+      "end_seconds": 2420,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ミックスナッツ",
+      "title_canonical": "ミックスナッツ",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_ca5a604f8a",
+      "start_seconds": 2466,
+      "end_seconds": 2728,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "あの夏に咲け",
+      "title_canonical": "あの夏に咲け",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_6f52deb7f7",
+      "start_seconds": 2754,
+      "end_seconds": 2998,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "言って。",
+      "title_canonical": "言って。",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_77b35ebdf7",
+      "start_seconds": 3032,
+      "end_seconds": 3244,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夜紛い",
+      "title_canonical": "夜紛い",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_c6e873076f",
+      "start_seconds": 3251,
+      "end_seconds": 3530,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "やさしくなりたい",
+      "title_canonical": "やさしくなりたい",
+      "original_artist": "斉藤和義",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_6d13b082b5",
+      "start_seconds": 3563,
+      "end_seconds": 3887,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "竈門炭治郎のうた",
+      "title_canonical": "竈門炭治郎のうた",
+      "original_artist": "椎名豪 featuring 中川奈美",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_f978a508a1",
+      "start_seconds": 3911,
+      "end_seconds": 4184,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "炎",
+      "title_canonical": "炎",
+      "original_artist": "LiSA",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_217a82bd43",
+      "start_seconds": 4185,
+      "end_seconds": 4478,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "春はゆく",
+      "title_canonical": "春はゆく",
+      "original_artist": "Aimer",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_dd16b2fbf8",
+      "start_seconds": 4516,
+      "end_seconds": 4700,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "残響散歌",
+      "title_canonical": "残響散歌",
+      "original_artist": "Aimer",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 228,
+      "title_zh_tw": "開場待機與互動循環",
+      "summary_zh_tw": "實況開場待機片段，反覆播放笑虎的招牌招呼與互動語音。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 228,
+      "end_seconds": 368,
+      "title_zh_tw": "開場小插曲與墨鏡登場",
+      "summary_zh_tw": "開播後不小心放錯歌曲又緊急退回待機，再次登場時戴著墨鏡裝作無事發生。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1162,
+      "end_seconds": 1208,
+      "title_zh_tw": "歌後感想與選曲確認",
+      "summary_zh_tw": "讚嘆《天体観測》不管唱幾次都很棒，接著在歌單中尋找下一首喜歡的歌曲並確認音調。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1533,
+      "end_seconds": 1554,
+      "title_zh_tw": "邀請聊天室參與下首歌曲彈幕互動",
+      "summary_zh_tw": "預告下一首需要大家配合，請觀眾盡情連刷特定表情符號與三字片假名應援。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1825,
+      "end_seconds": 1870,
+      "title_zh_tw": "感謝觀眾配合應援與切歌準備",
+      "summary_zh_tw": "開心感謝聊天室配合刷出檸檬彈幕與應援聲，並稍作等待準備下一首歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2421,
+      "end_seconds": 2465,
+      "title_zh_tw": "吐槽演唱難度與高音感想",
+      "summary_zh_tw": "笑稱原唱絕對不是自己唱的這種感覺，感嘆《ミックスナッツ》對她來說音域真的很高又難唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 2730,
+      "end_seconds": 2753,
+      "title_zh_tw": "分享二創動畫並預告下首歌曲",
+      "summary_zh_tw": "提到前一天看到粉絲製作的笑虎手繪動畫，讓她很想唱《言って。》，並向創作者道謝。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 3000,
+      "end_seconds": 3031,
+      "title_zh_tw": "換氣嗆到的搞笑插曲",
+      "summary_zh_tw": "自嘲唱歌用力吸氣時差點被口水嗆到，笑說剛剛一個人差點窒息。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 3887,
+      "end_seconds": 3910,
+      "title_zh_tw": "《竈門炭治郎のうた》感想",
+      "summary_zh_tw": "表達對這首歌與炭治郎的喜愛，希望自己也能變得像炭治郎一樣溫柔又堅強。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 4481,
+      "end_seconds": 4515,
+      "title_zh_tw": "最終曲預告與卡普空工商宣傳",
+      "summary_zh_tw": "宣布即將演唱最後一首歌曲，並預告歌回結束後頻道將接續轉場至《惡靈古堡》新作搶先試玩工商直播。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 4701,
+      "end_seconds": 4881,
+      "title_zh_tw": "《惡靈古堡》新作預告反應與快速謝幕",
+      "summary_zh_tw": "再度宣傳 17 點的《惡靈古堡》新作試玩影片，原本自信很耐恐怖卻被畫面嚇到，最後照標題所說「如暴風般離去」省略片尾直接轉台。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "acMmKBbdfug",
+      "title": "Niko is having too much catnip",
+      "channel_name": "NeetDoStuff",
+      "published_at": null,
+      "duration_seconds": 36,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w2-b008",
+  "source_generated_at": "2026-12-13T22:58:00Z"
+}

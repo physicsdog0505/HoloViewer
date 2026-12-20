@@ -1,0 +1,185 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "dz84rSt6Atc",
+  "channel_id": "UCDqI2jOz0weumE8s7paEk6g",
+  "channel_name": "Robocosan",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【 縦型/歌雑談】今日はホロ花火‼寝かしつけ歌枠🎶【ホロライブ/ ロボ子さん】",
+  "published_at": "2025-09-05T19:29:28Z",
+  "duration_seconds": 6728,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Robocosan"
+  ],
+  "stream_summary_zh_tw": "本場為ロボ子さん（Robocosan）於 holo 花火活動當日凌晨舉辦的直式睡前歌雜談直播。前半段接連演唱 5 首適合深夜氛圍的曲目，包含〈ルル〉、個人原創曲〈glory days〉與〈with∅〉、鋼琴伴奏版〈タバコ〉以及曾在 hololive fes. 演出的〈僕が死のうと思ったのは〉。後半段則進入近 50 分鐘的深夜雜談，除了介紹 holo 花火周邊與分享〈with∅〉曲名符號的幕後趣事外，也正式發表全新週末深夜歌回定期企劃「Midnight RBmelody」與專屬 Logo，最後在整理房間、偶像周邊收納技巧與會員贈禮致謝中溫馨道晚安。",
+  "track_count": 5,
+  "playable_track_count": 5,
+  "talk_chapter_count": 6,
+  "clip_count": 2,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_e1fb74b010",
+      "start_seconds": 1205,
+      "end_seconds": 1414,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ルル ― やくしまるえつこ",
+      "title_canonical": "ルル",
+      "original_artist": "やくしまるえつこ",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_a26b9b1efb",
+      "start_seconds": 1708,
+      "end_seconds": 1893,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "glory days ― ロボ子さん",
+      "title_canonical": "glory days",
+      "original_artist": "ロボ子さん",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_ae8521893d",
+      "start_seconds": 2116,
+      "end_seconds": 2332,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "with∅ ― ロボ子さん",
+      "title_canonical": "with∅",
+      "original_artist": "ロボ子さん",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_9f68d52f1d",
+      "start_seconds": 2625,
+      "end_seconds": 3045,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "タバコ ― コレサワ",
+      "title_canonical": "たばこ",
+      "original_artist": "コレサワ",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": "鋼琴伴奏版",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_c69356400c",
+      "start_seconds": 3386,
+      "end_seconds": 3780,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "僕が○のうと思ったのは ― 中島美嘉",
+      "title_canonical": "僕が死のうと思ったのは",
+      "original_artist": "中島美嘉",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 1205,
+      "title_zh_tw": "開場問候、睡眠近況與 holo 花火周邊宣傳",
+      "summary_zh_tw": "以〈glory days〉伴奏開場後打招呼，笑談自己剛睡了 3 小時精神飽滿，並期待 16 小時後登場的 holo 花火 15,000 發煙火與首次無人機秀；隨後介紹 0 期生花火及公主紀念周邊，說明為了鼓勵購買周邊而暫時關閉 Super Chat，並挑選適合助眠的舒緩歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1414,
+      "end_seconds": 1708,
+      "title_zh_tw": "〈ルル〉感想、搭飛機話題與冰品閒聊",
+      "summary_zh_tw": "笑稱每次唱〈ルル〉都會讓打噴嚏演技變更好，聊到自己很喜歡搭飛機起降時的失重感，也分享對刨冰與炒冰的想念，接著準備演唱自己的原創曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1893,
+      "end_seconds": 2116,
+      "title_zh_tw": "原創曲演唱方針與〈with∅〉錄音幕後故事",
+      "summary_zh_tw": "反思自己平常很少唱原創曲有些可惜，決定今後更積極演唱自創曲讓大家認識，並透露〈with∅〉當初曾微調音高與語氣才更順耳的錄音秘辛。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2332,
+      "end_seconds": 2625,
+      "title_zh_tw": "〈with∅〉曲名搜尋困擾與選曲調整",
+      "summary_zh_tw": "分享〈with∅〉因使用特殊符號「∅」導致串流平台辨識與搜尋困難的小教訓，鼓勵大家多加推廣讓觀看數突破 30 萬，接著尋找適合深夜氛圍的〈たばこ〉鋼琴伴奏版。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 3045,
+      "end_seconds": 3386,
+      "title_zh_tw": "〈たばこ〉感想、麻將話題與《快打旋風》近況",
+      "summary_zh_tw": "感謝觀眾對鋼琴版〈たばこ〉的熱烈好評，聊到原本想開無聲麻將助眠卻擔心自己打到精神太亢奮而改開歌回，也笑談太久沒開《快打旋風》玩本田。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 3780,
+      "end_seconds": 6727,
+      "title_zh_tw": "新定期企劃「Midnight RBmelody」發表與深夜雜談",
+      "summary_zh_tw": "回顧在 hololive fes. 演唱〈僕が死のうと思ったのは〉時最緊張的心情後，聊到從小聽的音樂、holo 花火攤位美食，並正式公開全新週末深夜歌回企劃「Midnight RBmelody」與專屬 Logo。後半段暢談成員貓語暱稱、天音かなた的 3D 新造型、堆積大量周邊的「打不開的房間」與跑步機軼事，最後分享徽章與紀念幣的透明薄膜收納技巧並向贈禮會員道謝晚安。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "TSWq_Hfj0bc",
+      "title": "每隔一段時間,蘿蔔子就必須要找人來線下連動,這樣才能保持房間的整潔。蘿蔔子：我家的貓很愛乾淨,我也很愛乾淨。【蘿蔔子/ロボ子/ROBOCO】【HOLOLIVE中文】",
+      "channel_name": "【時坂】高性能ロボ子烤肉店【復健模式】",
+      "published_at": null,
+      "duration_seconds": 82,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "yqk4LQu7PcY",
+      "title": "蘿蔔子突然發現最近她提到Holomen的時候,總會把最後一個字改成喵。電池君：那彼方就是叫彼喵嗎?蘿蔔子：彼方...彼方就是彼方嘛w【蘿蔔子/ロボ子/ROBOCO】【HOLOLIVE中文】",
+      "channel_name": "【時坂】高性能ロボ子烤肉店【復健模式】",
+      "published_at": null,
+      "duration_seconds": 99,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w2-b010",
+  "source_generated_at": "2026-12-13T23:03:58Z"
+}

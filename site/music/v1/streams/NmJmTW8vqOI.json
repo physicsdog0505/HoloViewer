@@ -1,0 +1,398 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "NmJmTW8vqOI",
+  "channel_id": "UCqm3BQLlJfvkTsX_hvm0UmA",
+  "channel_name": "Tsunomaki Watame",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】130万人目指して歌う！Singing till reach 1.3 million!!!【角巻わため/ホロライブ４期生】",
+  "published_at": "2022-10-02T16:06:47Z",
+  "duration_seconds": 12885,
+  "category": "endurance_karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Tsunomaki Watame"
+  ],
+  "stream_summary_zh_tw": "角卷綿芽以達成 130 萬訂閱為目標舉辦的長時間耐久歌回，接連獻唱 J-POP、動畫歌曲、Vocaloid 曲目及自身與同僚的原創曲共 22 首，最終順利突破 130 萬訂閱並展示 3D 個人演唱會服裝與感言謝幕。",
+  "track_count": 22,
+  "playable_track_count": 22,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_5a2c63ecbb",
+      "start_seconds": 681,
+      "end_seconds": 938,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夜に駆ける",
+      "title_canonical": "夜に駆ける",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_7944a7f2bd",
+      "start_seconds": 1101,
+      "end_seconds": 1329,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "それでも明日はやってくる",
+      "title_canonical": "それでも明日はやってくる",
+      "original_artist": "鈴木結女",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_b1870df76b",
+      "start_seconds": 1486,
+      "end_seconds": 1708,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "のびしろ",
+      "title_canonical": "のびしろ",
+      "original_artist": "Creepy Nuts",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_4974c631b1",
+      "start_seconds": 1940,
+      "end_seconds": 2158,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "やさしい気持ち",
+      "title_canonical": "やさしい気持ち",
+      "original_artist": "Chara",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_27ab710ee7",
+      "start_seconds": 2438,
+      "end_seconds": 2618,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "独りんぼエンヴィー",
+      "title_canonical": "独りんぼエンヴィー",
+      "original_artist": "koyori (電ポルP)",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_20c3229dc0",
+      "start_seconds": 2854,
+      "end_seconds": 3033,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "不可幸力",
+      "title_canonical": "不可幸力",
+      "original_artist": "Vaundy",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_5dc1d6a038",
+      "start_seconds": 3221,
+      "end_seconds": 3545,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ダイアモンド クレバス",
+      "title_canonical": "ダイアモンド クレバス",
+      "original_artist": "シェリル・ノーム starring May'n",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_8ad11b9004",
+      "start_seconds": 3725,
+      "end_seconds": 3898,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "廻る空うさぎ",
+      "title_canonical": "廻る空うさぎ",
+      "original_artist": "Orangestar",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_7e0b416681",
+      "start_seconds": 4124,
+      "end_seconds": 4355,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "A Perfect Sky",
+      "title_canonical": "A Perfect Sky",
+      "original_artist": "BONNIE PINK",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_bdb775785d",
+      "start_seconds": 4521,
+      "end_seconds": 4710,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "フォニイ",
+      "title_canonical": "フォニイ",
+      "original_artist": "ツミキ",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_4da01ec27c",
+      "start_seconds": 5144,
+      "end_seconds": 5335,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ほめのび",
+      "title_canonical": "ほめのび",
+      "original_artist": "白銀ノエル",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_1b0f955bce",
+      "start_seconds": 5587,
+      "end_seconds": 5791,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "死神",
+      "title_canonical": "死神",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "開頭有短暫重唱調整",
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_de012e3af7",
+      "start_seconds": 6070,
+      "end_seconds": 6315,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "妄想感傷代償連盟",
+      "title_canonical": "妄想感傷代償連盟",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_44f5880ae8",
+      "start_seconds": 6488,
+      "end_seconds": 6721,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ガッツだぜ!!",
+      "title_canonical": "ガッツだぜ!!",
+      "original_artist": "ウルフルズ",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_2aaeca20a7",
+      "start_seconds": 7350,
+      "end_seconds": 7612,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シシカバブー",
+      "title_canonical": "シシカバブー",
+      "original_artist": "ゆず",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_b6f6dbf16e",
+      "start_seconds": 7869,
+      "end_seconds": 8035,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "じょいふる",
+      "title_canonical": "じょいふる",
+      "original_artist": "いきものがかり",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_3d7023704f",
+      "start_seconds": 8490,
+      "end_seconds": 8684,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Reaper vs. Sheep -Ouen ver.-",
+      "title_canonical": "Reaper vs. Sheep -Ouen ver.-",
+      "original_artist": "Mori Calliope & 角巻わため",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_d958eba618",
+      "start_seconds": 8895,
+      "end_seconds": 9090,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Reaper vs. Sheep -Kenko ver.-",
+      "title_canonical": "Reaper vs. Sheep -Kenko ver.-",
+      "original_artist": "Mori Calliope & 角巻わため",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 19,
+      "song_id": "song_b5bcf78150",
+      "start_seconds": 9353,
+      "end_seconds": 9730,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Gamble Rumble",
+      "title_canonical": "Gamble Rumble",
+      "original_artist": "m.o.v.e",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 20,
+      "song_id": "song_6da9d61052",
+      "start_seconds": 10123,
+      "end_seconds": 10425,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ししわたクッキング feat. 角巻わため",
+      "title_canonical": "ししわたクッキング feat. 角巻わため",
+      "original_artist": "獅白ぼたん & 角巻わため",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 21,
+      "song_id": "song_da2af5381b",
+      "start_seconds": 10683,
+      "end_seconds": 10888,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夢見る羊",
+      "title_canonical": "夢見る羊",
+      "original_artist": "角巻わため",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 22,
+      "song_id": "song_a58bd48bc5",
+      "start_seconds": 11978,
+      "end_seconds": 12215,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "My song",
+      "title_canonical": "My song",
+      "original_artist": "角巻わため",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "開頭有短暫重唱調整",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 680,
+      "title_zh_tw": "開場待機與 130 萬訂閱挑戰宣言",
+      "summary_zh_tw": "播放待機片頭與背景音樂後正式登場，說明本次 130 萬訂閱耐久歌回的目標與閒聊。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 12216,
+      "end_seconds": 12870,
+      "title_zh_tw": "130 萬訂閱達成慶祝與服裝展示謝幕",
+      "summary_zh_tw": "演唱完《My song》後慶祝突破 130 萬訂閱，展示 3D 個人演唱會服裝並向觀眾道謝收尾。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b038",
+  "source_generated_at": "2026-12-14T07:07:00Z"
+}

@@ -1,0 +1,238 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "fjwQfRlllYM",
+  "channel_id": "UCp6993wxpyDPHUpavwDFqgg",
+  "channel_name": "Tokino Sora",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】今日も楽しく歌っていこう【ホロライブ/ときのそら】",
+  "published_at": "2025-07-15T12:26:30Z",
+  "duration_seconds": 4724,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Tokino Sora"
+  ],
+  "stream_summary_zh_tw": "本場為時乃空的日常歌回直播，刻意挑選多首平時較少演唱的 Vocaloid 與流行曲目，從高難度的〈ダイダイダイダイダイキライ〉開場，接連演唱〈惑星ループ〉、〈夜明けと蛍〉、〈ナンセンス文学〉、〈楓〉與〈ヒビカセ〉等共十首歌曲。直播中除了預告日劇合作曲與新曲上架、連續兩週的重大告知外，還驚喜播放數年前〈テオ〉的未修音舊檔回顧歌唱成長。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 6,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_a8f6ef9fae",
+      "start_seconds": 423,
+      "end_seconds": 590,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ダイダイダイダイダイキライ",
+      "title_canonical": "ダイダイダイダイダイキライ",
+      "original_artist": "雨良 Amala",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_4b1b5805d3",
+      "start_seconds": 717,
+      "end_seconds": 928,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "惑星ループ",
+      "title_canonical": "惑星ループ",
+      "original_artist": "ナユタン星人",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_ac21b1032c",
+      "start_seconds": 1245,
+      "end_seconds": 1558,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夜明けと蛍",
+      "title_canonical": "夜明けと蛍",
+      "original_artist": "n-buna",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_f1d4419502",
+      "start_seconds": 1789,
+      "end_seconds": 1998,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ナンセンス文学",
+      "title_canonical": "ナンセンス文学",
+      "original_artist": "Eve",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_091e2f2e67",
+      "start_seconds": 2302,
+      "end_seconds": 2628,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "楓",
+      "title_canonical": "楓",
+      "original_artist": "スピッツ",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_a5ead2406f",
+      "start_seconds": 2753,
+      "end_seconds": 2963,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "テオ",
+      "title_canonical": "テオ",
+      "original_artist": "Omoi feat. 初音ミク",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_356633fbed",
+      "start_seconds": 3248,
+      "end_seconds": 3440,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "君をのせて",
+      "title_canonical": "君をのせて",
+      "original_artist": "井上あずみ",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_409dc868a5",
+      "start_seconds": 3571,
+      "end_seconds": 3757,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "トウキョウ・シャンディ・ランデヴ",
+      "title_canonical": "トウキョウ・シャンディ・ランデヴ",
+      "original_artist": "MAISONdes feat. 花譜, ツミキ",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_f42033585e",
+      "start_seconds": 3848,
+      "end_seconds": 4135,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アンノウン・マザーグース",
+      "title_canonical": "アンノウン・マザーグース",
+      "original_artist": "wowaka feat. 初音ミク",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_ca9d0072e0",
+      "start_seconds": 4323,
+      "end_seconds": 4577,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヒビカセ",
+      "title_canonical": "ヒビカセ",
+      "original_artist": "ギガP & れをる",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 422,
+      "title_zh_tw": "開場動畫、連續兩週重大告知預告",
+      "summary_zh_tw": "播放開場動畫後向觀眾問候，宣布當晚零點日劇合作曲數位上架消息，並預告本週與下週將接連有重大發表，接著說明今天想先挑戰難度較高的首曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 929,
+      "end_seconds": 1244,
+      "title_zh_tw": "冷門選曲方針與直播授權確認",
+      "summary_zh_tw": "分享本次歌回刻意挑選平時較少演唱的曲目，並在演唱〈夜明けと蛍〉前謹慎確認版權授權狀況與其他成員的演唱紀錄。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1559,
+      "end_seconds": 1788,
+      "title_zh_tw": "謹慎選曲心態與〈ナンセンス文学〉導入",
+      "summary_zh_tw": "笑稱自己挑歌總是像「敲過鐵橋確認安全才敢走」般謹慎，並提及過去較常選唱同作者的其他作品，這次特別改唱〈ナンセンス文学〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2964,
+      "end_seconds": 3247,
+      "title_zh_tw": "回顧〈テオ〉舊版未修音檔與成長感觸",
+      "summary_zh_tw": "翻出多年前錄製〈テオ〉翻唱時未經後製的原始音檔播放對比，感嘆當時高音辛苦卻很努力，隨後準備演唱經典動畫曲〈君をのせて〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 4136,
+      "end_seconds": 4322,
+      "title_zh_tw": "新曲上架預告與終曲〈ヒビカセ〉導入",
+      "summary_zh_tw": "提醒觀眾今晚將上架的新曲資訊與封面設計團隊，並呼籲大家準時收看晚上十點的同僚特別直播，隨後進入最後一首曲目〈ヒビカセ〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 4578,
+      "end_seconds": 4724,
+      "title_zh_tw": "謝幕致謝與七字重大告知猜謎互動",
+      "summary_zh_tw": "感謝觀眾收聽並再次提醒七月十七日的重大告知時段，與聊天室針對「七個字」的提示玩起流水素麵等猜謎互動後道別收播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w2-b016",
+  "source_generated_at": "2026-12-14T00:44:00Z"
+}

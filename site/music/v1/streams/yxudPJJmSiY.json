@@ -1,0 +1,219 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "yxudPJJmSiY",
+  "channel_id": "UC9LSiN9hXI55svYEBrrK-tw",
+  "channel_name": "Isaki Riona",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【縦型歌枠】ゲリラ深夜歌枠です。寝る前にどうですか？【ホロライブ DEV_IS 響咲リオナ】",
+  "published_at": "2026-03-09T16:56:54Z",
+  "duration_seconds": 4992,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Isaki Riona"
+  ],
+  "stream_summary_zh_tw": "響咲リオナ的深夜縱型突襲歌回，演唱 7 首抒情與日系流行曲目，中段轉達笑虎於 Fes 後將短暫休息的暖心訊息並分享與家人去遊樂場的爆笑趣事，尾聲聊起愛貓近況並道晚安。",
+  "track_count": 7,
+  "playable_track_count": 7,
+  "talk_chapter_count": 3,
+  "clip_count": 4,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_ab32d8a0fb",
+      "start_seconds": 255,
+      "end_seconds": 516,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "3月9日 / レミオロメン",
+      "title_canonical": "3月9日",
+      "original_artist": "レミオロメン",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_ba1e41747e",
+      "start_seconds": 535,
+      "end_seconds": 895,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "コイスルオトメ / いきものがかり",
+      "title_canonical": "コイスルオトメ",
+      "original_artist": "いきものがかり",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_15f2888ad0",
+      "start_seconds": 948,
+      "end_seconds": 1225,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "会いたい / SCANDAL",
+      "title_canonical": "会いたい",
+      "original_artist": "SCANDAL",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_68ff09b615",
+      "start_seconds": 1269,
+      "end_seconds": 1555,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "やさしさで溢れるように / JUJU",
+      "title_canonical": "やさしさで溢れるように",
+      "original_artist": "JUJU",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_68269379c2",
+      "start_seconds": 2909,
+      "end_seconds": 3210,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アイネクライネ / 米津玄師",
+      "title_canonical": "アイネクライネ",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_50c24bf7bb",
+      "start_seconds": 3315,
+      "end_seconds": 3608,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "蝶々結び / Aimer",
+      "title_canonical": "蝶々結び",
+      "original_artist": "Aimer",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_63799ee32e",
+      "start_seconds": 3715,
+      "end_seconds": 4000,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "花の塔 / さユり",
+      "title_canonical": "花の塔",
+      "original_artist": "さユり",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 255,
+      "title_zh_tw": "開場問候與暖聲",
+      "summary_zh_tw": "深夜突襲開台向觀眾問好，調整音量並輕鬆暖聲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1577,
+      "end_seconds": 2909,
+      "title_zh_tw": "轉達笑虎訊息與家族遊樂場趣事",
+      "summary_zh_tw": "轉達笑虎在 Fes 後將短暫休息的心情，並分享與家人去遊樂場玩夾娃娃機與瑪利歐賽車的趣事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 4000,
+      "end_seconds": 4991,
+      "title_zh_tw": "愛貓近況、讀取 Super Chat 與道晚安",
+      "summary_zh_tw": "分享兩隻愛貓 Happy 與 Raki 的近況，讀取 Super Chat 後向觀眾道晚安。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "3ibkoegMQHs",
+      "title": "【正向的選擇】關於笑虎希望Riona幫忙轉達的話,以及Riona的心情、RioNiko間的羈絆【響咲莉歐娜/虎金妃笑虎/hololive中文翻譯】",
+      "channel_name": "響咲小姐讓人想笑",
+      "published_at": null,
+      "duration_seconds": 422,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "7oq12MKhxlU",
+      "title": "Riona Cries While Talking About Niko's Indefinite Hiatus【Hololive】",
+      "channel_name": "Hololive Subs",
+      "published_at": null,
+      "duration_seconds": 151,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "JfCIF2TSRtg",
+      "title": "RioNiko 第二章 與妳 【リオニコ/響咲莉歐娜/虎金妃笑虎/hololive中文翻譯】",
+      "channel_name": "響咲小姐讓人想笑",
+      "published_at": null,
+      "duration_seconds": 25153,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "bJ_1MNa-yiY",
+      "title": "【響咲莉歐娜】實質全家族月騎確定的莉歐娜一家🎤👑【Hololive/ホロライブ/FLOW GLOW/響咲リオナ/姫森ルーナ】 | 渣翻譯Vtuber",
+      "channel_name": "R.P.S. Channel",
+      "published_at": null,
+      "duration_seconds": 57,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w1-b015",
+  "source_generated_at": "2026-12-13T19:05:00Z"
+}

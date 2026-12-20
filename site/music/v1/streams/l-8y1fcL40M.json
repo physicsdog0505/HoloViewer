@@ -1,0 +1,220 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "l-8y1fcL40M",
+  "channel_id": "UCdn5BQ06XqgXoAxIhbqw5Rg",
+  "channel_name": "Shirakami Fubuki",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【VRC】ギリ残せたＶＲＣでのTEST歌枠。※光の点滅注意！！　【白上フブキ/ホロライブ】",
+  "published_at": "2025-10-11T16:05:00Z",
+  "duration_seconds": 3381,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Shirakami Fubuki"
+  ],
+  "stream_summary_zh_tw": "本場為白上フブキ在 VRChat 內獨自測試舉辦的實驗性 3D 歌回（一人身兼表演者與攝影師）。途中切換多套 3D 服裝，接連演唱〈Our Bright Parade〉、〈キラメキライダー☆〉、〈BLUE CLAPPER〉與原創曲〈SUPERNOVA〉，並應觀眾安可加碼〈ハム太郎とっとこうた〉（共 5 首歌曲）。整場充滿 VRC 追蹤卡頓、披風物理大暴走、伴奏音量爆音與無限循環故障，甚至在安可曲唱到一半時角色突然全身發光並變成棕褐色故障畫面，在爆笑與混亂中結束測試。",
+  "track_count": 5,
+  "playable_track_count": 5,
+  "talk_chapter_count": 7,
+  "clip_count": 4,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_1aa47a8f60",
+      "start_seconds": 540,
+      "end_seconds": 812,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Our Bright Parade",
+      "title_canonical": "Our Bright Parade",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_55e5456aba",
+      "start_seconds": 1035,
+      "end_seconds": 1321,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "キラメキライダー☆",
+      "title_canonical": "キラメキライダー☆",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_2192d7611c",
+      "start_seconds": 1778,
+      "end_seconds": 2033,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "BLUE CLAPPER",
+      "title_canonical": "BLUE CLAPPER",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_005b05de3c",
+      "start_seconds": 2699,
+      "end_seconds": 2895,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "SUPERNOVA",
+      "title_canonical": "SUPERNOVA",
+      "original_artist": "白上フブキ",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": "因器材與音訊故障於曲末異常循環而中斷",
+      "clips": [
+        {
+          "clip_video_id": "7iUXtSLWTD0",
+          "title": "發光狐【白上フブキ / 白上吹雪】",
+          "channel_name": "亥華です",
+          "published_at": null,
+          "duration_seconds": 52,
+          "source_start_seconds": 2699,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "U6etSVc8sDg",
+          "title": "辣妹狐【白上フブキ / 白上吹雪】",
+          "channel_name": "亥華です",
+          "published_at": null,
+          "duration_seconds": 61,
+          "source_start_seconds": 2699,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_a55f43588d",
+      "start_seconds": 3133,
+      "end_seconds": 3170,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハム太郎とっとこうた",
+      "title_canonical": "ハム太郎とっとこうた",
+      "original_artist": "ハムちゃんず",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": "安可曲；因角色發光與畫面故障中斷",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 207,
+      "title_zh_tw": "待機畫面",
+      "summary_zh_tw": "待機畫面播放原創曲〈僕らの星座〉，等待測試開台。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 208,
+      "end_seconds": 539,
+      "title_zh_tw": "VRC 測試開場與無工作人員攝影介紹",
+      "summary_zh_tw": "在 VRChat 演唱會舞台登場問候，測試麥克風迴音與追蹤攝影機，笑稱切換多機位居然要課金只好手動切換，宣布這是一場「工作人員 0 人」的 VRC 個人測試歌回，準備先挑戰〈Our Bright Parade〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 813,
+      "end_seconds": 1034,
+      "title_zh_tw": "攝影機分心與麥克風收音距離調整",
+      "summary_zh_tw": "自嘲剛才太專注切換視角而唱得手忙腳亂，測試麥克風收音距離並決定維持原服裝接唱〈キラメキライダー☆〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1322,
+      "end_seconds": 1777,
+      "title_zh_tw": "追蹤卡頓舞步、換裝 GAMERS 服裝與選曲",
+      "summary_zh_tw": "測試慢動作舞步並幽默展示 VRC 卡頓感，隨即換上 hololive GAMERS 服裝，因單人唱團體曲太吃力而改選同樣適合帶動氣氛的〈BLUE CLAPPER〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2034,
+      "end_seconds": 2698,
+      "title_zh_tw": "辣妹服裝展示、國王服裝發光秀與〈SUPERNOVA〉試音",
+      "summary_zh_tw": "展示參加活動拿到的神秘辣妹服裝後，換上會發光的國王服裝並把失控亂飛的披風拆掉，接著在選歌與調整滑鼠點擊及爆音問題後開始演唱原創曲〈SUPERNOVA〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2896,
+      "end_seconds": 3132,
+      "title_zh_tw": "設備故障檢討、感謝工作人員與安可回應",
+      "summary_zh_tw": "因〈SUPERNOVA〉尾聲發生音訊無限循環故障而暫停，深刻體會平時工作人員在場控上的辛勞；看到聊天室喊安可後換回平時的白上服裝準備加碼。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 3171,
+      "end_seconds": 3380,
+      "title_zh_tw": "角色異常發光故障與混亂收尾",
+      "summary_zh_tw": "安可曲唱到一半角色突然劇烈發光並出現畫面故障與棕褐色濾鏡，完全無法解除下只好在哭笑不得的氣氛中向觀眾道別結束測試直播。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "9UHu34cm0Rw",
+      "title": "【2025年10月その①】月刊ホロライブ腹筋崩壊シーンまとめ前半戦ww【ホロライブ切り抜き/かなた/ころね/リオナ/ニコたん/スバル/ミオ/フブミオ/ミmiComet/ぺこヴィヴィ/総集編】",
+      "channel_name": "ホロライブ切り抜きまとめ💫",
+      "published_at": null,
+      "duration_seconds": 4766,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "GI2c7wQ0uX8",
+      "title": "屁斯!屁斯!辣妹白上也太香了吧?一舉一動都超可愛的吹雪狐 一連換了四套衣服 VRChat也太神了吧..!?【白上フブキ】【hololive中文/翻譯/精華】",
+      "channel_name": "Dar烤肉!",
+      "published_at": null,
+      "duration_seconds": 488,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w2-b007",
+  "source_generated_at": "2026-12-13T22:08:00Z"
+}

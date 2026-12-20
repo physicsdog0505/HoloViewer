@@ -1,0 +1,213 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "uIloWxQ3Rpo",
+  "channel_id": "UCoSrY_IQQVpmIRZ9Xf-y93g",
+  "channel_name": "Gawr Gura",
+  "group": "EN",
+  "member_status": "graduated",
+  "title": "【SHARK CITY】3D BIRTHDAY LIVE!  🐟 #sharkcity3D",
+  "published_at": "2024-06-21T01:49:12Z",
+  "duration_seconds": 2669,
+  "category": "music_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Gawr Gura",
+    "宝鐘マリン",
+    "猫又おかゆ",
+    "さくらみこ",
+    "アキ・ローゼンタール",
+    "戌神ころね",
+    "紫咲シオン",
+    "ラプラス・ダークネス",
+    "常闇トワ",
+    "Nanashi Mumei",
+    "Ninomae Ina'nis",
+    "湊あくあ"
+  ],
+  "stream_summary_zh_tw": "Gawr Gura 的 2024 年 3D 生日紀念演唱會「SHARK CITY」，以 1980 年代復古 City Pop 與動畫金曲為主題，攜手宝鐘マリン、猫又おかゆ、さくらみこ、アキ・ローゼンタール、戌神ころね、紫咲シオン、ラプラス・ダークネス、常闇トワ、Nanashi Mumei、Ninomae Ina'nis 與湊あくあ等豪華嘉賓合唱「SHINKIRO」、「Angel」、「淋しい熱帯魚」、「テレフォン・ナンバー」、「プラスティック・ラブ」等 9 首經典曲目。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_e5eaef2ba2",
+      "start_seconds": 136,
+      "end_seconds": 175,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Skies of Love",
+      "title_canonical": "Skies of Love",
+      "original_artist": "秋吉満ちる",
+      "singers": [
+        "Gawr Gura"
+      ],
+      "version_note": "開場曲",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_ea914bf08b",
+      "start_seconds": 229,
+      "end_seconds": 448,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "SHINKIRO",
+      "title_canonical": "SHINKIRO",
+      "original_artist": "宝鐘マリン & Gawr Gura",
+      "singers": [
+        "Gawr Gura",
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_da2dcae4aa",
+      "start_seconds": 510,
+      "end_seconds": 748,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Angel",
+      "title_canonical": "Angel",
+      "original_artist": "paris match",
+      "singers": [
+        "Gawr Gura",
+        "猫又おかゆ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_d53b8e67e0",
+      "start_seconds": 863,
+      "end_seconds": 1070,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "淋しい熱帯魚",
+      "title_canonical": "淋しい熱帯魚",
+      "original_artist": "Wink",
+      "singers": [
+        "Gawr Gura",
+        "さくらみこ",
+        "アキ・ローゼンタール"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_7f7c7c5b33",
+      "start_seconds": 1142,
+      "end_seconds": 1253,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "テレフォン・ナンバー",
+      "title_canonical": "テレフォン・ナンバー",
+      "original_artist": "大橋純子",
+      "singers": [
+        "Gawr Gura",
+        "戌神ころね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_a72cfc7eb3",
+      "start_seconds": 1407,
+      "end_seconds": 1651,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Youthful Days' Graffiti",
+      "title_canonical": "Youthful Days' Graffiti",
+      "original_artist": "鼻そうめんP feat. 初音ミク",
+      "singers": [
+        "Gawr Gura",
+        "紫咲シオン",
+        "ラプラス・ダークネス"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_2d29d563c8",
+      "start_seconds": 1788,
+      "end_seconds": 1980,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "プラスティック・ラブ",
+      "title_canonical": "プラスティック・ラブ",
+      "original_artist": "竹内まりや",
+      "singers": [
+        "Gawr Gura",
+        "常闇トワ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_413f0fd997",
+      "start_seconds": 2081,
+      "end_seconds": 2240,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "SHYNESS BOY",
+      "title_canonical": "SHYNESS BOY",
+      "original_artist": "杏里",
+      "singers": [
+        "Gawr Gura",
+        "Nanashi Mumei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_e2b4e292f0",
+      "start_seconds": 2283,
+      "end_seconds": 2526,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "未来派Lovers",
+      "title_canonical": "未来派Lovers",
+      "original_artist": "笠原弘子",
+      "singers": [
+        "Gawr Gura",
+        "宝鐘マリン",
+        "Ninomae Ina'nis",
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 136,
+      "title_zh_tw": "開場動畫與舞台登場",
+      "summary_zh_tw": "復古城市風格開場動畫後進入 3D 生日演唱會舞台。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 2526,
+      "end_seconds": 2669,
+      "title_zh_tw": "謝幕與工作人員名單",
+      "summary_zh_tw": "演唱會結束後的感謝感言與製作團隊名單。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w3-b015",
+  "source_generated_at": "2026-12-14T05:35:00Z"
+}

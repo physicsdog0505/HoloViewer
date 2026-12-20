@@ -1,0 +1,356 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "4WzdT2Mdpmc",
+  "channel_id": "UChgTyjG-pdNvxxhdsXfHQ5Q",
+  "channel_name": "Pavolia Reine",
+  "group": "ID",
+  "member_status": "active",
+  "title": "【歌枠・KARAOKE】 オフコラボ！レイネ＆トワいっぱい歌います ARCHIVED Off Collab Singing with Towa-senpai! #towareine",
+  "published_at": "2023-07-28T04:41:40Z",
+  "duration_seconds": 3781,
+  "category": "collab_karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Pavolia Reine",
+    "Tokoyami Towa"
+  ],
+  "stream_summary_zh_tw": "Pavolia Reine 與常闇永遠的線下連動歌回，兩人輪流獻唱各自的原創曲《Illusion Night》與《FACT》，並合唱〈Cynical Night Plan〉、〈サムライハート (Some Like It Hot!!)〉、〈名前のない怪物〉與〈夜もすがら君想ふ〉等多首人氣曲目，氣氛熱烈歡樂。",
+  "track_count": 7,
+  "playable_track_count": 7,
+  "talk_chapter_count": 8,
+  "clip_count": 11,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_3ff45b49dc",
+      "start_seconds": 481,
+      "end_seconds": 703,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Cynical Night Plan",
+      "title_canonical": "シニカルナイトプラン",
+      "original_artist": "Ayase",
+      "singers": [
+        "Pavolia Reine",
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_a1ea14ad7b",
+      "start_seconds": 907,
+      "end_seconds": 1120,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Illusion Night",
+      "title_canonical": "Illusion Night",
+      "original_artist": "Pavolia Reine",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_6f79bef2e4",
+      "start_seconds": 1201,
+      "end_seconds": 1395,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "FACT",
+      "title_canonical": "FACT",
+      "original_artist": "常闇トワ",
+      "singers": [
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "kmpufic1ucc",
+          "title": "トワ様とレイネ歌枠中の雑談まとめ #towareine 【常闇トワ/PavoliaReine/トワ様/reine/ホロライブ】",
+          "channel_name": "tokotokoloveトワ様切り抜きch",
+          "published_at": null,
+          "duration_seconds": 217,
+          "source_start_seconds": 1201,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_2367c6bf2b",
+      "start_seconds": 1560,
+      "end_seconds": 1813,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "SOME LIKE IT HOT",
+      "title_canonical": "サムライハート (Some Like It Hot!!)",
+      "original_artist": "SPYAIR",
+      "singers": [
+        "Pavolia Reine",
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_79e7f1c82f",
+      "start_seconds": 1975,
+      "end_seconds": 2246,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ODO",
+      "title_canonical": "踊",
+      "original_artist": "Ado",
+      "singers": [
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_a04f560797",
+      "start_seconds": 2415,
+      "end_seconds": 2812,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "NAMAE NO NAI KAIBUTSU",
+      "title_canonical": "名前のない怪物",
+      "original_artist": "EGOIST",
+      "singers": [
+        "Pavolia Reine",
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_f92141f49f",
+      "start_seconds": 3110,
+      "end_seconds": 3351,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "YOMOSUGARA KIMI OMOU",
+      "title_canonical": "夜もすがら君想ふ",
+      "original_artist": "TOKOTOKO (西沢さんP)",
+      "singers": [
+        "Pavolia Reine",
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 481,
+      "title_zh_tw": "開場問候與音訊測試",
+      "summary_zh_tw": "待機畫面結束後兩人熱情打招呼，說明為線下連動歌回並進行麥克風與伴奏音量測試。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 703,
+      "end_seconds": 907,
+      "title_zh_tw": "回顧合作翻唱一週年",
+      "summary_zh_tw": "聊到兩人一年前曾合作翻唱〈Cynical Night Plan〉，並預告下一首將演唱原創曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1120,
+      "end_seconds": 1201,
+      "title_zh_tw": "稱讚原創曲並邀請永遠演唱",
+      "summary_zh_tw": "常闇永遠稱讚〈Illusion Night〉十分好聽，隨後 Reine 邀請永遠演唱她的原創曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1395,
+      "end_seconds": 1560,
+      "title_zh_tw": "讚嘆永遠的帥氣歌聲與選曲",
+      "summary_zh_tw": "Reine 大讚永遠的歌聲超級帥氣，兩人討論下一首熱血合唱曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1813,
+      "end_seconds": 1975,
+      "title_zh_tw": "聊新衣裝造型與準備下一首",
+      "summary_zh_tw": "兩人稱讚彼此的賽博風新衣裝十分可愛帥氣，並準備進入下一首歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2246,
+      "end_seconds": 2415,
+      "title_zh_tw": "閒聊與準備〈名前のない怪物〉",
+      "summary_zh_tw": "稱讚永遠的帥氣低音表現，中間穿插薯條與番茄醬的輕鬆閒聊後準備下一首合唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 2812,
+      "end_seconds": 3110,
+      "title_zh_tw": "討論歌名英譯與焙茶冰淇淋",
+      "summary_zh_tw": "討論〈名前のない怪物〉的英文譯名，接著聊起焙茶與焙茶冰淇淋的話題，最後介紹壓軸曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 3351,
+      "end_seconds": 3780,
+      "title_zh_tw": "謝幕感言與活動宣傳",
+      "summary_zh_tw": "感謝觀眾收看本次線下連動歌回，各自宣傳近期活動與時區提醒後道別。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "EkYKD_2ONNc",
+      "title": "Reine趁TMT不注意時把臉埋進她的歐派裡…【Hololive中文 | Pavolia Reine | 常闇永遠】",
+      "channel_name": "東巴小熊與阿熊雙人烤肉組Little Kuma's Translations",
+      "published_at": null,
+      "duration_seconds": 132,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "G0oIiZ7MBGc",
+      "title": "Suara Rendah Towa dan Reine Sangat Keren",
+      "channel_name": "BaliAga Ch.",
+      "published_at": null,
+      "duration_seconds": 152,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "JluFhaptpeo",
+      "title": "[ENG SUB/Hololive] Reine buried her face in Towa Sama's booba",
+      "channel_name": "The Arrow 🎥 草 Clipper",
+      "published_at": null,
+      "duration_seconds": 92,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "KYHyiHAlFGc",
+      "title": "Towa Starts Reading English Comments and Immediately Rejects Poor Kaigai-Niki...【Hololive】",
+      "channel_name": "Vtube Tengoku",
+      "published_at": null,
+      "duration_seconds": 122,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "R-hoWL6VLR0",
+      "title": "Reine dan Towa orang dewasa (EN/ID sub)【HololiveID】",
+      "channel_name": "nopisanch.",
+      "published_at": null,
+      "duration_seconds": 103,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "TdpDJJIra8s",
+      "title": "Reine love Towa's low voice, but is not confident with her own",
+      "channel_name": "Tama タマ - Hololive clipper",
+      "published_at": null,
+      "duration_seconds": 80,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ZXbxnZe-2nM",
+      "title": "Towa broken English is so cuteeeee~",
+      "channel_name": "Bruh Ch. 【Main】",
+      "published_at": null,
+      "duration_seconds": 54,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "bfjN4N6qMrA",
+      "title": "Towa不是你老婆!! 當觀眾對Towa示愛時..Towa明確地拒絕了他w【Pavolia Reine】【hololive中文】 【Vtuber精華】【常闇トワ】【常闇永遠】",
+      "channel_name": "角卷綿羊x赤井心豚牧場",
+      "published_at": null,
+      "duration_seconds": 97,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "rkxZE2VLVM4",
+      "title": "You Confessed to Towa:",
+      "channel_name": "Whatopia",
+      "published_at": null,
+      "duration_seconds": 7,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "vvWUXUIzGeQ",
+      "title": "【オフコラボ】トワ様のぺぇに頭をこすりつけてご満悦のレイネ【ホロライブID切り抜き/常闇トワ/パヴォリア・レイネ/日本語翻訳】",
+      "channel_name": "ホロライブ翻訳切り抜き忍者【新】",
+      "published_at": null,
+      "duration_seconds": 210,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b017",
+  "source_generated_at": "2026-12-14T09:22:00Z"
+}

@@ -1,0 +1,225 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "TQSikoeVXoE",
+  "channel_id": "UCgmPnx-EEeOrZSg5Tiw7ZRQ",
+  "channel_name": "Hakos Baelz",
+  "group": "EN",
+  "member_status": "active",
+  "title": "≪DREAMCATCHER 3D LIVE≫ Hakos Baelz Birthday Celebration 2024! #BaeDay2024",
+  "published_at": "2024-02-29T04:06:34Z",
+  "duration_seconds": 3859,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Hakos Baelz",
+    "DREAMCATCHERS"
+  ],
+  "stream_summary_zh_tw": "Hakos Baelz 2024 年 3D 生日演唱會《DREAMCATCHER》，邀請多位 hololive、hololive ID 與 HOLOSTARS 成員合唱，並發表首張個人專輯《ZODIAC》與生日周邊，現場亦有聲優悠木碧的驚喜祝賀影片。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_79e7f1c82f",
+      "start_seconds": 236,
+      "end_seconds": 447,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "踊",
+      "title_canonical": "踊",
+      "original_artist": "Ado",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_d06fad15f5",
+      "start_seconds": 628,
+      "end_seconds": 867,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Alchemy",
+      "title_canonical": "Alchemy",
+      "original_artist": "Girls Dead Monster（marina）",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_c689159005",
+      "start_seconds": 920,
+      "end_seconds": 1139,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ロキ",
+      "title_canonical": "ロキ",
+      "original_artist": "みきとP",
+      "singers": [
+        "Hakos Baelz",
+        "Nanashi Mumei"
+      ],
+      "version_note": "preYdator ver.",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_960002972e",
+      "start_seconds": 1140,
+      "end_seconds": 1346,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "すーぱー☆あふぇくしょん",
+      "title_canonical": "すーぱー☆あふぇくしょん",
+      "original_artist": "栗林みな実・橋本みゆき・飛蘭・美郷あき・yozuca*・rino",
+      "singers": [
+        "Hakos Baelz",
+        "Ninomae Ina'nis",
+        "Ayunda Risu",
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_6939ebc36b",
+      "start_seconds": 1376,
+      "end_seconds": 1611,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "INTERNET OVERDOSE",
+      "title_canonical": "INTERNET OVERDOSE",
+      "original_artist": "Aiobahn feat. KOTOKO",
+      "singers": [
+        "Hakos Baelz",
+        "Mori Calliope",
+        "IRyS"
+      ],
+      "version_note": "CHADCAST ver.",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_20c622dbbb",
+      "start_seconds": 1646,
+      "end_seconds": 1886,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Venus",
+      "title_canonical": "Venus",
+      "original_artist": "タッキー&翼",
+      "singers": [
+        "Hakos Baelz",
+        "Yukoku Roberu",
+        "Kageyama Shien"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_13d9bde09a",
+      "start_seconds": 1946,
+      "end_seconds": 2242,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "泥中に咲く",
+      "title_canonical": "泥中に咲く",
+      "original_artist": "ウォルピスカーター",
+      "singers": [
+        "Hakos Baelz",
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_b64ada34ec",
+      "start_seconds": 2395,
+      "end_seconds": 2518,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "BOOM",
+      "title_canonical": "BOOM",
+      "original_artist": "Hakos Baelz",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": "原創曲",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_84262f98ed",
+      "start_seconds": 2518,
+      "end_seconds": 2784,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "R×R×R",
+      "title_canonical": "R×R×R",
+      "original_artist": "Hakos Baelz",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": "原創曲",
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_78294cc16c",
+      "start_seconds": 3411,
+      "end_seconds": 3688,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "かくれんぼ",
+      "title_canonical": "かくれんぼ",
+      "original_artist": "AliA",
+      "singers": [
+        "Hakos Baelz",
+        "DREAMCATCHERS"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 450,
+      "end_seconds": 612,
+      "title_zh_tw": "開場 MC 與演唱會致詞",
+      "summary_zh_tw": "Hakos Baelz 在開場曲後向觀眾致意，說明本次 3D 生日演唱會主題。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 2790,
+      "end_seconds": 3290,
+      "title_zh_tw": "首張專輯《ZODIAC》與生日周邊發表及驚喜祝賀",
+      "summary_zh_tw": "公布首張專輯《ZODIAC》及 2024 生日周邊資訊，並播放聲優悠木碧的驚喜祝賀影片。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 3363,
+      "end_seconds": 3385,
+      "title_zh_tw": "安可開場致詞",
+      "summary_zh_tw": "安可前簡短感謝觀眾支持並準備最後一曲。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w3-b022",
+  "source_generated_at": "2026-12-14T07:28:00Z"
+}

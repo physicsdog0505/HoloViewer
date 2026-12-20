@@ -1,0 +1,253 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "O4Ip7gZQOts",
+  "channel_id": "UC1opHUrw8rvnsadT-iGp7Cg",
+  "channel_name": "Minato Aqua",
+  "group": "JP",
+  "member_status": "graduated",
+  "title": "【3DLIVE】あくあ色ふぇすてぃばる。【#湊あくあ4周年記念】",
+  "published_at": "2022-08-11T13:05:40Z",
+  "duration_seconds": 3856,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "湊あくあ",
+    "星街すいせい",
+    "常闇トワ",
+    "宝鐘マリン",
+    "天音かなた",
+    "猫又おかゆ"
+  ],
+  "stream_summary_zh_tw": "湊あくあ四週年紀念 3D 演唱會「あくあ色ふぇすてぃばる。」，邀請星街すいせい、常闇トワ、宝鐘マリン、天音かなた與猫又おかゆ擔任來賓合唱與互動，並於結尾首度公開獻唱新曲〈未だ、青い〉。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 6,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_a027cb9414",
+      "start_seconds": 120,
+      "end_seconds": 425,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "あくたんのこと好きすぎ☆ソング",
+      "title_canonical": "あくたんのこと好きすぎ☆ソング",
+      "original_artist": "湊あくあ",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_1eb43ca562",
+      "start_seconds": 454,
+      "end_seconds": 669,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "あいわな",
+      "title_canonical": "あいわな",
+      "original_artist": "湊あくあ",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_9e940dbb96",
+      "start_seconds": 938,
+      "end_seconds": 1140,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "三原色",
+      "title_canonical": "三原色",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "湊あくあ",
+        "星街すいせい",
+        "常闇トワ"
+      ],
+      "version_note": "Startend 合唱",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_d9ad05f4df",
+      "start_seconds": 1369,
+      "end_seconds": 1580,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ふでペン 〜ボールペン〜",
+      "title_canonical": "ふでペン 〜ボールペン〜",
+      "original_artist": "放課後ティータイム",
+      "singers": [
+        "湊あくあ",
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_8cfad76e93",
+      "start_seconds": 1830,
+      "end_seconds": 2010,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ハウトゥー世界征服",
+      "title_canonical": "ハウトゥー世界征服",
+      "original_artist": "Neru feat. 鏡音リン・鏡音レン",
+      "singers": [
+        "湊あくあ",
+        "天音かなた"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_cf2989023b",
+      "start_seconds": 2274,
+      "end_seconds": 2590,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "灰色と青",
+      "title_canonical": "灰色と青",
+      "original_artist": "米津玄師 + 菅田将暉",
+      "singers": [
+        "湊あくあ",
+        "猫又おかゆ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_6a477baf65",
+      "start_seconds": 2794,
+      "end_seconds": 3010,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "サイレントマジョリティー",
+      "title_canonical": "サイレントマジョリティー",
+      "original_artist": "欅坂46",
+      "singers": [
+        "湊あくあ",
+        "星街すいせい",
+        "宝鐘マリン",
+        "猫又おかゆ",
+        "天音かなた",
+        "常闇トワ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_323b29adff",
+      "start_seconds": 3048,
+      "end_seconds": 3280,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "海想列車",
+      "title_canonical": "海想列車",
+      "original_artist": "湊あくあ",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_6c157ea140",
+      "start_seconds": 3546,
+      "end_seconds": 3740,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "未だ、青い",
+      "title_canonical": "未だ、青い",
+      "original_artist": "湊あくあ",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": "初披露新單曲",
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_a0412ab671",
+      "start_seconds": 3751,
+      "end_seconds": 3840,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "#あくあ色ぱれっと",
+      "title_canonical": "#あくあ色ぱれっと",
+      "original_artist": "湊あくあ",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": "片尾曲／工作人員名單",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 673,
+      "end_seconds": 937,
+      "title_zh_tw": "四週年感想與換裝",
+      "summary_zh_tw": "分享迎來四週年的感想與自評舞蹈進步，並換上偶像服準備迎接來賓。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1154,
+      "end_seconds": 1368,
+      "title_zh_tw": "Startend 組合談話",
+      "summary_zh_tw": "與星街すいせい、常闇トワ進行 Startend 三人組互動談話。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1593,
+      "end_seconds": 1829,
+      "title_zh_tw": "輕音部搞笑短劇",
+      "summary_zh_tw": "與宝鐘マリン上演「輕音部」搞笑短劇並吐槽貝斯話題。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2021,
+      "end_seconds": 2273,
+      "title_zh_tw": "與天音かなた趣味訪談",
+      "summary_zh_tw": "與天音かなた圍繞「大親友／仕事仲間」主題展開輕鬆訪談。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2601,
+      "end_seconds": 2793,
+      "title_zh_tw": "與猫又おかゆ互動談話",
+      "summary_zh_tw": "與猫又おかゆ暢聊「あくおか永遠」並回顧兩人默契。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 3305,
+      "end_seconds": 3545,
+      "title_zh_tw": "四週年周邊與新曲 MV 預告",
+      "summary_zh_tw": "分享演唱〈海想列車〉的心得、介紹四週年紀念周邊並預告新曲〈未だ、青い〉MV。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b041",
+  "source_generated_at": "2026-12-14T08:07:00Z"
+}

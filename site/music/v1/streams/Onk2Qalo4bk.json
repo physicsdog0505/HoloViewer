@@ -1,0 +1,222 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "Onk2Qalo4bk",
+  "channel_id": "UC1CfXB_kRs3C-zaeTG3oGyg",
+  "channel_name": "Akai Haato",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】秋の失恋ソング祭り!!!【赤井はあと/ホロライブ】",
+  "published_at": "2024-11-22T16:41:42Z",
+  "duration_seconds": 5213,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "partial_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "赤井はあと"
+  ],
+  "stream_summary_zh_tw": "赤井はあと的歌回直播，演唱〈Pretender〉、〈女々しくて〉、〈Lemon〉、〈夜に駆ける〉、〈猫〉、〈クリスマスソング〉與〈地球最後の告白を〉等 11 首已確認曲目。",
+  "track_count": 11,
+  "playable_track_count": 11,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_bef89f8baf",
+      "start_seconds": 410,
+      "end_seconds": 650,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Pretender",
+      "title_canonical": "Pretender",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "赤井はあと"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_2a5c867c50",
+      "start_seconds": 830,
+      "end_seconds": 950,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "会いたくて 会いたくて",
+      "title_canonical": "会いたくて 会いたくて",
+      "original_artist": "西野カナ",
+      "singers": [
+        "赤井はあと"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_c607610847",
+      "start_seconds": 1092,
+      "end_seconds": 1303,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "女々しくて",
+      "title_canonical": "女々しくて",
+      "original_artist": "ゴールデンボンバー",
+      "singers": [
+        "赤井はあと"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_8a5e43cc63",
+      "start_seconds": 1484,
+      "end_seconds": 1530,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "カタオモイ",
+      "title_canonical": "カタオモイ",
+      "original_artist": "Aimer",
+      "singers": [
+        "赤井はあと"
+      ],
+      "version_note": "簡短試唱中斷",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_d081b08393",
+      "start_seconds": 2071,
+      "end_seconds": 2310,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Lemon",
+      "title_canonical": "Lemon",
+      "original_artist": "米津玄師",
+      "singers": [
+        "赤井はあと"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_be2ccbbce0",
+      "start_seconds": 2521,
+      "end_seconds": 2711,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "SWEET MEMORIES",
+      "title_canonical": "SWEET MEMORIES",
+      "original_artist": "松田聖子",
+      "singers": [
+        "赤井はあと"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_5a2c63ecbb",
+      "start_seconds": 2851,
+      "end_seconds": 3112,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "夜に駆ける",
+      "title_canonical": "夜に駆ける",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "赤井はあと"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_1e86625ef0",
+      "start_seconds": 3395,
+      "end_seconds": 3660,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "猫",
+      "title_canonical": "猫",
+      "original_artist": "DISH//",
+      "singers": [
+        "赤井はあと"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_2f700d7b00",
+      "start_seconds": 3730,
+      "end_seconds": 4044,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "瞳をとじて",
+      "title_canonical": "瞳をとじて",
+      "original_artist": "平井堅",
+      "singers": [
+        "赤井はあと"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_99d70ae68b",
+      "start_seconds": 4284,
+      "end_seconds": 4553,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "クリスマスソング",
+      "title_canonical": "クリスマスソング",
+      "original_artist": "back number",
+      "singers": [
+        "赤井はあと"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_006e84dcca",
+      "start_seconds": 4680,
+      "end_seconds": 4942,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "地球最後の告白を",
+      "title_canonical": "地球最後の告白を",
+      "original_artist": "kemu feat. GUMI",
+      "singers": [
+        "赤井はあと"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 410,
+      "title_zh_tw": "開場問候",
+      "summary_zh_tw": "開場與觀眾打招呼後開始演唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 4942,
+      "end_seconds": 5212,
+      "title_zh_tw": "收尾與道別",
+      "summary_zh_tw": "感謝大家收聽並結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w3-b006",
+  "source_generated_at": "2026-12-13T19:50:00Z"
+}

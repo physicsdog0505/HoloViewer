@@ -1,0 +1,312 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "_EL7L_sR0is",
+  "channel_id": "UCvInZx9h3jC2JzsIzoOebWg",
+  "channel_name": "Shiranui Flare",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】今日は歌うわ！-karaoke-【不知火フレア/ホロライブ】",
+  "published_at": "2022-01-21T15:59:03Z",
+  "duration_seconds": 8428,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Shiranui Flare"
+  ],
+  "stream_summary_zh_tw": "不知火芙蕾雅的單人歌回，前半段連續演唱多首動畫主題曲、VOCALOID 經典與 J-POP 抒情曲，後半段轉為讀棉花糖／Superchat 雜談並分享遊戲與出遊近況。",
+  "track_count": 12,
+  "playable_track_count": 12,
+  "talk_chapter_count": 3,
+  "clip_count": 5,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_c04b43a87b",
+      "start_seconds": 300,
+      "end_seconds": 475,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ゲゲゲの鬼太郎",
+      "title_canonical": "ゲゲゲの鬼太郎",
+      "original_artist": "熊倉一雄",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_a969969e10",
+      "start_seconds": 525,
+      "end_seconds": 755,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シュガーソングとビターステップ",
+      "title_canonical": "シュガーソングとビターステップ",
+      "original_artist": "UNISON SQUARE GARDEN",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_aa2313e0c9",
+      "start_seconds": 780,
+      "end_seconds": 968,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "FALCO-ファルコ-",
+      "title_canonical": "FALCO-ファルコ-",
+      "original_artist": "島谷ひとみ",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_34151fd1a2",
+      "start_seconds": 1014,
+      "end_seconds": 1249,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "チェリー",
+      "title_canonical": "チェリー",
+      "original_artist": "スピッツ",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_0a53725887",
+      "start_seconds": 1362,
+      "end_seconds": 1541,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "独りんぼエンヴィー",
+      "title_canonical": "独りんぼエンヴィー",
+      "original_artist": "電ポルP",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_258f1c1293",
+      "start_seconds": 1571,
+      "end_seconds": 1818,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "車輪の唄",
+      "title_canonical": "車輪の唄",
+      "original_artist": "BUMP OF CHICKEN",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_8c199ca2c2",
+      "start_seconds": 1889,
+      "end_seconds": 2098,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シルエット",
+      "title_canonical": "シルエット",
+      "original_artist": "KANA-BOON",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_709f2cdbd4",
+      "start_seconds": 2114,
+      "end_seconds": 2366,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "プラチナ",
+      "title_canonical": "プラチナ",
+      "original_artist": "坂本真綾",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_5b0e4fdeb4",
+      "start_seconds": 2615,
+      "end_seconds": 2831,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "こんなに近くで...",
+      "title_canonical": "こんなに近くで...",
+      "original_artist": "Crystal Kay",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_ba1e41747e",
+      "start_seconds": 2877,
+      "end_seconds": 3176,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "コイスルオトメ",
+      "title_canonical": "コイスルオトメ",
+      "original_artist": "いきものがかり",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_e9f3d57d71",
+      "start_seconds": 3300,
+      "end_seconds": 3574,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Always",
+      "title_canonical": "Always",
+      "original_artist": "西野カナ",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_a0a2d2078c",
+      "start_seconds": 3600,
+      "end_seconds": 3813,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "いのちの名前",
+      "title_canonical": "いのちの名前",
+      "original_artist": "木村弓",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 300,
+      "title_zh_tw": "開場問候與歌回說明",
+      "summary_zh_tw": "向觀眾打招呼並說明今天久違想多唱幾首歌的歌回安排。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 2366,
+      "end_seconds": 2615,
+      "title_zh_tw": "中場休息與選曲閒聊",
+      "summary_zh_tw": "喝水休息並與聊天室討論接下來要演唱的抒情曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 3814,
+      "end_seconds": 8428,
+      "title_zh_tw": "演唱後雜談與感謝觀眾",
+      "summary_zh_tw": "演唱結束後唸讀 Superchat 感謝觀眾，並聊到 ARK 遊戲與 Bakatare 旅行話題。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "EG0lQ31lPzo",
+      "title": "【ホロライブ切り抜き】楽しくバカタレ共の旅行話をするフレアちゃんかわいい【不知火フレア/白上フブキ/角巻わため】",
+      "channel_name": "初風",
+      "published_at": null,
+      "duration_seconds": 184,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "J6WPOxDL6mM",
+      "title": "【ホロライブ切り抜き/角巻わため】臭くない!?わためぇの匂いを嗅いだわためいとの反応は!?【不知火フレア/白上フブキ】",
+      "channel_name": "ホロライブ面白シーン切り抜きチャンネル【ホロクリップ】",
+      "published_at": null,
+      "duration_seconds": 132,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "N-FaSVLgYXc",
+      "title": "【ホロライブ切り抜き】22年1月21日・歌枠セトリダイジェスト【不知火フレア/歌枠】",
+      "channel_name": "ERAN",
+      "published_at": null,
+      "duration_seconds": 133,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "NjGQrXjL52A",
+      "title": "【ホロライブ切り抜き/角巻わため】ホロライブの妹枠!?わためぇはバカタレ二人に奢りたい!!【不知火フレア】",
+      "channel_name": "ホロライブ面白シーン切り抜きチャンネル【ホロクリップ】",
+      "published_at": null,
+      "duration_seconds": 128,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "W8BXZCEr5KA",
+      "title": "笨蛋組的休假日-洗羊又吃肉,好不開心啊【不知火芙蕾雅/白上吹雪/角卷綿芽】",
+      "channel_name": "星火(セイカ) Clip",
+      "published_at": null,
+      "duration_seconds": 201,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b058",
+  "source_generated_at": "2026-12-14T10:20:00Z"
+}

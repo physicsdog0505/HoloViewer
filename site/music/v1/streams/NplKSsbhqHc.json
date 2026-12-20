@@ -1,0 +1,510 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "NplKSsbhqHc",
+  "channel_id": "UC1CfXB_kRs3C-zaeTG3oGyg",
+  "channel_name": "Akai Haato",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【 歌枠 】懐かしい曲うたう・・・！夏だけに！！！🍉✨【ホロライブ/赤井はあと】",
+  "published_at": "2025-09-13T13:36:15Z",
+  "duration_seconds": 8645,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Akai Haato"
+  ],
+  "stream_summary_zh_tw": "本場為赤井心在休假前夕舉辦的懷舊夏日主題歌回。選曲橫跨昭和與平成多個世代，從松田聖子、美空雲雀、石川小百合等經典名曲，到合唱定番〈翼をください〉、〈手紙 ～拝啓 十五の君へ～〉，以及生物股長、Yorushika、金爆、RADIO FISH 與 Vocaloid 啟蒙曲〈メルト〉等共 20 首曲目，最後以個人原創曲〈感触〉溫馨收尾，中間並穿插學生時期與休假前的生活雜談。",
+  "track_count": 20,
+  "playable_track_count": 20,
+  "talk_chapter_count": 20,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_9216843041",
+      "start_seconds": 511,
+      "end_seconds": 741,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "赤いスイートピー / 松田聖子",
+      "title_canonical": "赤いスイートピー",
+      "original_artist": "松田聖子",
+      "singers": [
+        "Akai Haato"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_0054dff777",
+      "start_seconds": 845,
+      "end_seconds": 1062,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "青い珊瑚礁 / 松田聖子",
+      "title_canonical": "青い珊瑚礁",
+      "original_artist": "松田聖子",
+      "singers": [
+        "Akai Haato"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_0cca048893",
+      "start_seconds": 1182,
+      "end_seconds": 1383,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "翼をください / 赤い鳥",
+      "title_canonical": "翼をください",
+      "original_artist": "赤い鳥",
+      "singers": [
+        "Akai Haato"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_700c8b664c",
+      "start_seconds": 1475,
+      "end_seconds": 1779,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "手紙 ～拝啓 十五の君へ～ / アンジェラ・アキ",
+      "title_canonical": "手紙 ～拝啓 十五の君へ～",
+      "original_artist": "アンジェラ・アキ",
+      "singers": [
+        "Akai Haato"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_7602073ca8",
+      "start_seconds": 1862,
+      "end_seconds": 2258,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ありがとう / いきものがかり",
+      "title_canonical": "ありがとう",
+      "original_artist": "いきものがかり",
+      "singers": [
+        "Akai Haato"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_db2cd1e7a1",
+      "start_seconds": 2490,
+      "end_seconds": 3000,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "風が吹いている / いきものがかり",
+      "title_canonical": "風が吹いている",
+      "original_artist": "いきものがかり",
+      "singers": [
+        "Akai Haato"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_dd99a1863e",
+      "start_seconds": 3154,
+      "end_seconds": 3331,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "タッチ / 岩崎良美",
+      "title_canonical": "タッチ",
+      "original_artist": "岩崎良美",
+      "singers": [
+        "Akai Haato"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_817efcc999",
+      "start_seconds": 3455,
+      "end_seconds": 3725,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "にこぷり・女子道 / 矢澤にこ(徳井青空)",
+      "title_canonical": "にこぷり♡女子道",
+      "original_artist": "矢澤にこ (CV.徳井青空)",
+      "singers": [
+        "Akai Haato"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_549469a389",
+      "start_seconds": 3898,
+      "end_seconds": 4122,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "東京サマーセッション feat.CHICO / HoneyWorks",
+      "title_canonical": "東京サマーセッション",
+      "original_artist": "HoneyWorks feat. CHICO",
+      "singers": [
+        "Akai Haato"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_c607610847",
+      "start_seconds": 4188,
+      "end_seconds": 4435,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "女々しくて / ゴールデンボンバー",
+      "title_canonical": "女々しくて",
+      "original_artist": "ゴールデンボンバー",
+      "singers": [
+        "Akai Haato"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_bed2775d84",
+      "start_seconds": 4517,
+      "end_seconds": 4695,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "PERFECT HUMAN / RADIO FISH",
+      "title_canonical": "PERFECT HUMAN",
+      "original_artist": "RADIO FISH",
+      "singers": [
+        "Akai Haato"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_bc363847a6",
+      "start_seconds": 4878,
+      "end_seconds": 5198,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "川の流れのように / 美空ひばり",
+      "title_canonical": "川の流れのように",
+      "original_artist": "美空ひばり",
+      "singers": [
+        "Akai Haato"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_91358d2fd1",
+      "start_seconds": 5247,
+      "end_seconds": 5524,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "愛燦燦 / 美空ひばり",
+      "title_canonical": "愛燦燦",
+      "original_artist": "美空ひばり",
+      "singers": [
+        "Akai Haato"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_7ca830d88f",
+      "start_seconds": 5777,
+      "end_seconds": 5994,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "津軽海峡・冬景色 / 石川さゆり",
+      "title_canonical": "津軽海峡・冬景色",
+      "original_artist": "石川さゆり",
+      "singers": [
+        "Akai Haato"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_be2ccbbce0",
+      "start_seconds": 6127,
+      "end_seconds": 6388,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "SWEET MEMORIES / 松田聖子",
+      "title_canonical": "SWEET MEMORIES",
+      "original_artist": "松田聖子",
+      "singers": [
+        "Akai Haato"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_e687cac865",
+      "start_seconds": 6469,
+      "end_seconds": 6737,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "サザンカ / SEKAI NO OWARI",
+      "title_canonical": "サザンカ",
+      "original_artist": "SEKAI NO OWARI",
+      "singers": [
+        "Akai Haato"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_a873668091",
+      "start_seconds": 6837,
+      "end_seconds": 7158,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "栄光の架橋 / ゆず",
+      "title_canonical": "栄光の架橋",
+      "original_artist": "ゆず",
+      "singers": [
+        "Akai Haato"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_e035b43f84",
+      "start_seconds": 7308,
+      "end_seconds": 7704,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "TSUNAMI / サザンオールスターズ",
+      "title_canonical": "TSUNAMI",
+      "original_artist": "サザンオールスターズ",
+      "singers": [
+        "Akai Haato"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 19,
+      "song_id": "song_cb3797bef2",
+      "start_seconds": 7918,
+      "end_seconds": 8174,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "メルト / ryo(supercell) feat. 初音ミク",
+      "title_canonical": "メルト",
+      "original_artist": "ryo (supercell) feat. 初音ミク",
+      "singers": [
+        "Akai Haato"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 20,
+      "song_id": "song_62a24dc6e9",
+      "start_seconds": 8225,
+      "end_seconds": 8485,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "感触 / 赤井はあと",
+      "title_canonical": "感触",
+      "original_artist": "赤井はあと",
+      "singers": [
+        "Akai Haato"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 268,
+      "end_seconds": 510,
+      "title_zh_tw": "開場問候與懷舊夏日歌回企劃說明",
+      "summary_zh_tw": "在片頭試唱後正式向觀眾問候，說明因即將進入休假，決定趁著夏末舉辦一場融合懷舊金曲與夏日氣氛的歌回。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 742,
+      "end_seconds": 844,
+      "title_zh_tw": "恢復元氣與分享大學時期愛曲",
+      "summary_zh_tw": "笑稱與觀眾互動後嗓音狀態大為好轉，並分享大學時期每天早上都會聽松田聖子〈青い珊瑚礁〉的回憶。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1063,
+      "end_seconds": 1181,
+      "title_zh_tw": "懷舊合唱曲話題與小學回憶",
+      "summary_zh_tw": "決定將曲目年代再往前推，聊起小學與合唱社團都常唱的經典名曲〈翼をください〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1384,
+      "end_seconds": 1474,
+      "title_zh_tw": "推薦合唱名曲與〈手紙〉回憶",
+      "summary_zh_tw": "談到因相關推薦而想起更多合唱曲，並分享最近特別著迷寫信與過去看過〈手紙 ～拝啓 十五の君へ～〉演出的印象。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1780,
+      "end_seconds": 1861,
+      "title_zh_tw": "談信件歌詞魅力與挑戰生物股長唱腔",
+      "summary_zh_tw": "稱讚以書信為主題的歌詞非常動人，接著準備以不同於以往的有力唱腔挑戰生物股長的〈ありがとう〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2259,
+      "end_seconds": 2489,
+      "title_zh_tw": "電風扇趣事與挑戰新唱法",
+      "summary_zh_tw": "聊到歌回時常會臨時加歌，並分享最近買了電風扇、吹著風就想唱〈風が吹いている〉的趣味日常。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 3001,
+      "end_seconds": 3153,
+      "title_zh_tw": "澳洲時期聽歌回憶與切換動畫金曲",
+      "summary_zh_tw": "回憶起在澳洲生活時曾瘋狂循環生物股長與 SEKAI NO OWARI 的歌曲，接著準備挑戰帶有成熟氛圍的〈タッチ〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 3332,
+      "end_seconds": 3454,
+      "title_zh_tw": "聊唱腔轉變與國中時期的偶像本命",
+      "summary_zh_tw": "分享過去多專注於可愛聲線而最近開始嘗試新唱法，並笑談國中時期最喜歡《Love Live!》的南琴梨與矢澤日香。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 3726,
+      "end_seconds": 3897,
+      "title_zh_tw": "學生時期穿搭與卡拉 OK 必點對唱曲",
+      "summary_zh_tw": "聊起國中小對「裝可愛」的同儕壓力與自己曾穿荷葉裙的趣事，隨後準備演唱過去去卡拉 OK 必點的〈東京サマーセッション〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 4123,
+      "end_seconds": 4187,
+      "title_zh_tw": "推薦欄驚喜與超嗨名曲預告",
+      "summary_zh_tw": "在推薦清單發現金爆名曲〈女々しくて〉，決定立刻帶來這首氣氛滿點的經典歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 4436,
+      "end_seconds": 4516,
+      "title_zh_tw": "平成與昭和年代魅力及下首熱曲準備",
+      "summary_zh_tw": "感嘆昭和與平成歌曲各有特色，並準備挑戰讓情緒徹底高漲的〈PERFECT HUMAN〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 12,
+      "start_seconds": 4696,
+      "end_seconds": 4877,
+      "title_zh_tw": "高中看中田敦彥 YouTube 大學的回憶",
+      "summary_zh_tw": "分享高中在海外獨自生活時常看中田敦彥的《YouTube 大學》並做筆記，接著將年代拉回更早的演歌經典。",
+      "clips": []
+    },
+    {
+      "chapter_index": 13,
+      "start_seconds": 5199,
+      "end_seconds": 5246,
+      "title_zh_tw": "延續美空雲雀經典選曲",
+      "summary_zh_tw": "因非常喜歡美空雲雀的歌聲，決定繼續演唱她的另一首代表作〈愛燦燦〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 14,
+      "start_seconds": 5525,
+      "end_seconds": 5776,
+      "title_zh_tw": "感性解讀歌詞與中場短暫離席補水",
+      "summary_zh_tw": "分享聽〈愛燦燦〉時聯想到人生終點與已故親友的感觸，隨後短暫離席去洗手間並裝冰水回來繼續演唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 15,
+      "start_seconds": 5995,
+      "end_seconds": 6126,
+      "title_zh_tw": "病房吹氣畫窗趣事與夜晚氛圍歌曲",
+      "summary_zh_tw": "分享過去住院時模仿〈津軽海峡・冬景色〉歌詞在窗戶哈氣畫畫的趣事，接著準備演唱適合夜晚微醺氛圍的〈SWEET MEMORIES〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 16,
+      "start_seconds": 6389,
+      "end_seconds": 6468,
+      "title_zh_tw": "回應觀眾互動與導入〈サザンカ〉",
+      "summary_zh_tw": "與留言區觀眾打趣聊起威士忌調酒後，挑選了感動人心的〈サザンカ〉繼續演唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 17,
+      "start_seconds": 6738,
+      "end_seconds": 6836,
+      "title_zh_tw": "炸豬排店趣聞與觀眾推薦曲目",
+      "summary_zh_tw": "因歌名而聊起愛吃炸豬排與柚子醬高麗菜絲的日常，接著應觀眾推薦準備演唱〈栄光の架橋〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 18,
+      "start_seconds": 7159,
+      "end_seconds": 7307,
+      "title_zh_tw": "夏祭合作回憶與壓軸曲〈TSUNAMI〉介紹",
+      "summary_zh_tw": "回顧今年夏天與夏色祭合作 3D 企劃的點滴，並準備以夏初曾練過的〈TSUNAMI〉作為本場壓軸。",
+      "clips": []
+    },
+    {
+      "chapter_index": 19,
+      "start_seconds": 7705,
+      "end_seconds": 7917,
+      "title_zh_tw": "道別後的安可呼叫與 Vocaloid 入坑原點",
+      "summary_zh_tw": "原本道別後發現觀眾沒喊安可而逗趣重來，隨後回應安可分享〈メルト〉是自己接觸 Vocaloid 並走到今天的起點。",
+      "clips": []
+    },
+    {
+      "chapter_index": 20,
+      "start_seconds": 8175,
+      "end_seconds": 8224,
+      "title_zh_tw": "休假通知與原創曲〈感触〉一週月紀念",
+      "summary_zh_tw": "提醒觀眾 9 月 16 日起將進入休假，並感謝大家支持原創曲〈感触〉公開滿一個月，準備再次演唱作為全場收尾。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w2-b009",
+  "source_generated_at": "2026-12-13T23:03:00Z"
+}

@@ -1,0 +1,254 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "ciyvpCL1Ars",
+  "channel_id": "UCQ0UDLQCjY0rmuxCDE38FGg",
+  "channel_name": "Natsuiro Matsuri",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】恋してくれませんか？/Singing KARAOKE【ホロライブ/夏色まつり】",
+  "published_at": "2023-02-15T08:08:50Z",
+  "duration_seconds": 7045,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Natsuiro Matsuri"
+  ],
+  "stream_summary_zh_tw": "夏色まつり在情人節隔天送給粉絲的補償歌回，笑稱白色情人節要大家用三倍時長的歌回報答。全場共演唱 12 首歌曲，包含 DECO*27、星街すいせい與湊あくあ的多首名曲，中間還大玩「帝京平成大學」迷因梗與湊あくあ唱腔模仿，最後半小時為 Superchat 感謝時間。",
+  "track_count": 12,
+  "playable_track_count": 12,
+  "talk_chapter_count": 4,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_1758bcf664",
+      "start_seconds": 246,
+      "end_seconds": 465,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "おじゃま虫",
+      "title_canonical": "おじゃま虫",
+      "original_artist": "DECO*27 feat. 初音ミク",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_bcd481d6c0",
+      "start_seconds": 615,
+      "end_seconds": 915,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Stellar Stellar",
+      "title_canonical": "Stellar Stellar",
+      "original_artist": "星街すいせい",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": "直播首次挑戰演唱",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_207a714c65",
+      "start_seconds": 1190,
+      "end_seconds": 1458,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "NEXT COLOR PLANET",
+      "title_canonical": "NEXT COLOR PLANET",
+      "original_artist": "星街すいせい",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_06f468dace",
+      "start_seconds": 1580,
+      "end_seconds": 1814,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "バレンタイン・キッス",
+      "title_canonical": "バレンタイン・キッス",
+      "original_artist": "国生さゆり with おニャン子クラブ",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_1773939927",
+      "start_seconds": 2040,
+      "end_seconds": 2243,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ダーリンダンス",
+      "title_canonical": "ダーリンダンス",
+      "original_artist": "かいりきベア feat. 初音ミク",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_de031500d0",
+      "start_seconds": 2560,
+      "end_seconds": 2760,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シル・ヴ・プレジデント",
+      "title_canonical": "シル・ヴ・プレジデント",
+      "original_artist": "P丸様。",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_00deda5f22",
+      "start_seconds": 3161,
+      "end_seconds": 3325,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シンデレラ",
+      "title_canonical": "シンデレラ",
+      "original_artist": "DECO*27 feat. 初音ミク",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_d82d2847a8",
+      "start_seconds": 3480,
+      "end_seconds": 3644,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アニマル",
+      "title_canonical": "アニマル",
+      "original_artist": "DECO*27 feat. 初音ミク",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_45389628d3",
+      "start_seconds": 3820,
+      "end_seconds": 3930,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "フリージア",
+      "title_canonical": "フリージア",
+      "original_artist": "Uru",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": "初見挑戰（ミリしら），僅唱第一段左右",
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_409dc868a5",
+      "start_seconds": 4122,
+      "end_seconds": 4422,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "トウキョウ・シャンディ・ランデヴ",
+      "title_canonical": "トウキョウ・シャンディ・ランデヴ",
+      "original_artist": "MAISONdes feat. 花譜, ツミキ",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": "穿插帝京平成大學迷因改詞後接回原曲演唱",
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_00e835022b",
+      "start_seconds": 4670,
+      "end_seconds": 4910,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Candy-Go-Round",
+      "title_canonical": "Candy-Go-Round",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_a0412ab671",
+      "start_seconds": 5184,
+      "end_seconds": 5462,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "#あくあ色ぱれっと",
+      "title_canonical": "#あくあ色ぱれっと",
+      "original_artist": "湊あくあ",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 115,
+      "end_seconds": 245,
+      "title_zh_tw": "情人節歌回開場",
+      "summary_zh_tw": "祝大家情人節快樂，並開玩笑表示今天送歌當禮物，白色情人節大家要回禮三倍時長的歌回。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 2245,
+      "end_seconds": 2555,
+      "title_zh_tw": "海巡粉絲社群與阿嬤的應援",
+      "summary_zh_tw": "聊到自己在 Twitter 與 TikTok 搜尋粉絲剪輯、媽媽朋友的兒子做了祭醬蛋糕，以及阿嬤是全直播都追的頭號粉絲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 4912,
+      "end_seconds": 5180,
+      "title_zh_tw": "模仿湊あくあ唱腔心得",
+      "summary_zh_tw": "細數自己很喜歡模仿湊あくあ獨特的尾音轉音與咬字習慣，並慶幸從沒被本人罵過。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 5465,
+      "end_seconds": 7044,
+      "title_zh_tw": "Superchat 感謝與互動雜談",
+      "summary_zh_tw": "感謝新訂閱與長達 4 年的資深會員，並一邊讀 SC 一邊聊起《哆啦A夢》電影《大雄與綠之巨人傳》、減肥中的愛貓與當晚會員限定 ASMR。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b026",
+  "source_generated_at": "2026-12-14T10:48:00Z"
+}

@@ -1,0 +1,498 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "JwZiwNAHRK8",
+  "channel_id": "UCZlDXzGoo7d44bwdNObFacg",
+  "channel_name": "Amane Kanata",
+  "group": "JP",
+  "member_status": "graduated",
+  "title": "【げつよる歌枠】KARAOKE LIVE🎶【天音かなた/ホロライブ】",
+  "published_at": "2020-11-30T16:33:25Z",
+  "duration_seconds": 8060,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Amane Kanata"
+  ],
+  "stream_summary_zh_tw": "天音彼方的週一晚間歌回，開場分享舞蹈課趣事與對戒話題後，帶來9首全新歌單的動畫與經典日語歌曲，並於後半段進行《Outlast》話題與長篇超級留言讀回。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 2,
+  "clip_count": 22,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_cf140147b4",
+      "start_seconds": 790,
+      "end_seconds": 1078,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "前前前世",
+      "title_canonical": "前前前世",
+      "original_artist": "RADWIMPS",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "p4RR75Gf_dg",
+          "title": "【天音かなた】前前前世(你的名字)/RADWIMPS【歌枠切り抜き】歌回剪輯【天音彼方】中日羅字幕",
+          "channel_name": "天宮まや音楽盒",
+          "published_at": null,
+          "duration_seconds": 283,
+          "source_start_seconds": 790,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_49e076ac12",
+      "start_seconds": 1160,
+      "end_seconds": 1405,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "千本桜",
+      "title_canonical": "千本桜",
+      "original_artist": "黒うさP feat. 初音ミク",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "JuSUR62Xjlc",
+          "title": "【天音かなた】千本桜千本櫻/黒うさPfeat 初音ミク【歌枠切り抜き】(歌回剪輯)【天音彼方】中日字幕",
+          "channel_name": "天宮まや音楽盒",
+          "published_at": null,
+          "duration_seconds": 241,
+          "source_start_seconds": 1160,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_cad69e2d32",
+      "start_seconds": 1499,
+      "end_seconds": 1775,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ライオン",
+      "title_canonical": "ライオン",
+      "original_artist": "May'n / 中島愛",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "ByFqSKS3hkw",
+          "title": "【天音かなた】ライオン/May'n、中島愛(MACROSS Frontier OP2)【歌枠切り抜き】歌回剪輯【天音彼方】中日羅字幕",
+          "channel_name": "天宮まや音楽盒",
+          "published_at": null,
+          "duration_seconds": 300,
+          "source_start_seconds": 1499,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_7ca830d88f",
+      "start_seconds": 1821,
+      "end_seconds": 2048,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "津軽海峡・冬景色",
+      "title_canonical": "津軽海峡・冬景色",
+      "original_artist": "石川さゆり",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "Fg_KQUiFuKc",
+          "title": "【天音かなた】津軽海峡冬景色(津輕海峽.冬景色)/石川さゆり【歌枠切り抜き】(歌回剪輯)【天音彼方】中日字幕",
+          "channel_name": "天宮まや音楽盒",
+          "published_at": null,
+          "duration_seconds": 227,
+          "source_start_seconds": 1821,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_c4696d2e53",
+      "start_seconds": 2108,
+      "end_seconds": 2396,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "secret base 〜君がくれたもの〜",
+      "title_canonical": "secret base 〜君がくれたもの〜",
+      "original_artist": "ZONE",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "FOmGiWfYyW8",
+          "title": "【天音かなた】secret base ~君がくれたもの~未聞花名ED/ZONE【歌枠切り抜き】歌回剪輯【天音彼方】中日羅字幕",
+          "channel_name": "天宮まや音楽盒",
+          "published_at": null,
+          "duration_seconds": 299,
+          "source_start_seconds": 2108,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_e0c24c4f55",
+      "start_seconds": 2481,
+      "end_seconds": 2735,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "破滅の純情",
+      "title_canonical": "破滅の純情",
+      "original_artist": "ワルキューレ",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_1568f7ff30",
+      "start_seconds": 2799,
+      "end_seconds": 2965,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "やさしいキスをして",
+      "title_canonical": "やさしいキスをして",
+      "original_artist": "DREAMS COME TRUE",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_cc7f64db8d",
+      "start_seconds": 3045,
+      "end_seconds": 3241,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "渡月橋 〜君 想ふ〜",
+      "title_canonical": "渡月橋 〜君 想ふ〜",
+      "original_artist": "倉木麻衣",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_a3bffa7d2a",
+      "start_seconds": 3282,
+      "end_seconds": 3545,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "コネクト",
+      "title_canonical": "コネクト",
+      "original_artist": "ClariS",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_8040faa800",
+      "start_seconds": 6880,
+      "end_seconds": 6904,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Happy Birthday to You",
+      "title_canonical": "Happy Birthday to You",
+      "original_artist": "Traditional",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": "A cappella",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 788,
+      "title_zh_tw": "開場閒聊與近況分享",
+      "summary_zh_tw": "聊到舞蹈課程趣事、桐生可可與對戒話題，並預告本場為全曲目翻新歌單。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3549,
+      "end_seconds": 8060,
+      "title_zh_tw": "《Outlast》話題與超級留言讀回",
+      "summary_zh_tw": "結束歌唱環節後分享遊戲與手機遊戲近況，並一路唸讀觀眾超級留言至收播。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "1pcawMjW268",
+      "title": "Kanata and Coco Bought Couple Rings!? [Hololive]",
+      "channel_name": "Hololive etc Cuts",
+      "published_at": null,
+      "duration_seconds": 111,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "2qcifPJD6DE",
+      "title": "KanaCoco - Recopilación Sub Español",
+      "channel_name": "ZETHA | Hololive Sub español",
+      "published_at": null,
+      "duration_seconds": 517,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "KPGneoXkcTo",
+      "title": "【てぇてぇ】ついにココ会長と初めてのペア〇〇をしたかなた【天音かなた/ホロライブ切り抜き】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 123,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "MyT2zbJJjaE",
+      "title": "Amane Kanata gets a ring with Coco",
+      "channel_name": "blubsubs",
+      "published_at": null,
+      "duration_seconds": 115,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "QGJJrbbXe5g",
+      "title": "【かなココついに結婚か】天使ぃペアリング買おうぜ ついにペアリングを買いにいくまでになったてぇてぇ同居コンビ【ホロライブ】",
+      "channel_name": "ヨーヘーニュース",
+      "published_at": null,
+      "duration_seconds": 129,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "T9IH3b7O4p8",
+      "title": "終於買戒指求婚?原來只是。。。【天音かなた/ホロライブ】【中日雙字】F",
+      "channel_name": "ぶなか",
+      "published_at": null,
+      "duration_seconds": 127,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Uf7XLIRxTHM",
+      "title": "【Hololive Animated Clip / English Sub】Couple Rings",
+      "channel_name": "Kiriku Translation",
+      "published_at": null,
+      "duration_seconds": 131,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "VKLm9R365sA",
+      "title": "【天音メドレー】げつよる歌枠​(星期一晚上歌回合集)【作業用BGM】歌回剪輯【天音彼方】(2020/11/30)",
+      "channel_name": "天宮まや音楽盒",
+      "published_at": null,
+      "duration_seconds": 2312,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Vhfzo-FR5dI",
+      "title": "【11/30】ホロライブの昨日の見所まとめてみました【赤井はあと・ときのそら・星街すいせい・湊あくあ・姫森ルーナ・宝鐘マリン・夏色まつり・兎田ぺこら・大神ミオ・天音かなた・/ホロライブ切り抜き】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 623,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "X99xXWLtCE8",
+      "title": "結婚指輪を見て一緒にペアリングを買いに行った会長とかなたん【ホロライブ切り抜き】",
+      "channel_name": "ば一ちゃるこれくしょん",
+      "published_at": null,
+      "duration_seconds": 140,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "bQCEqeDW2WU",
+      "title": "【Hololive Animated Clip / English Sub】Gori... Kanata Real Power 【Kiryu Coco & Amane Kanata】",
+      "channel_name": "Kiriku Translation",
+      "published_at": null,
+      "duration_seconds": 128,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "gpTN2sphv8o",
+      "title": "【天音彼方】2013年的歌早已預言四期生的出現?RADWIPMS全員猩化?【Vtuber中文字幕】",
+      "channel_name": "失去推的頻道",
+      "published_at": null,
+      "duration_seconds": 164,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "lHY5UllBa5c",
+      "title": "【天音メドレー】天音かなた 歌枠メドレV.2 【1hour作業用BGM】歌回剪輯【天音彼方】",
+      "channel_name": "天宮まや音楽盒",
+      "published_at": null,
+      "duration_seconds": 3716,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ny4IkdiNB_M",
+      "title": "【まとめ】天音かなたの生態part2(装備・装飾編)【ホロライブ切り抜き/天音かなた/桐生ココ/戌神ころね/雪花ラミィ】",
+      "channel_name": "ホロライブ切り抜きまとめ💫",
+      "published_at": null,
+      "duration_seconds": 723,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ovH1C-AVzis",
+      "title": "Coco and Kanata Bought Couple's Rings for Eachother [ENG]",
+      "channel_name": "CMT",
+      "published_at": null,
+      "duration_seconds": 135,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "r3F-GpP5Srw",
+      "title": "Каната и Коко купили пару (не)обручальных колец [Hololive RU SUB]",
+      "channel_name": "Chotto!",
+      "published_at": null,
+      "duration_seconds": 118,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "vns8R5C7r9c",
+      "title": "【Vtuber中文精華】這貼貼來得猝不及防【天音かなた】",
+      "channel_name": "天界學園媒體部地上分部",
+      "published_at": null,
+      "duration_seconds": 127,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b098",
+  "source_generated_at": "2026-12-14T10:50:00Z"
+}

@@ -1,0 +1,358 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "jTi6VQjbLNs",
+  "channel_id": "UCjk2nKmHzgH5Xy-C5qYRd5A",
+  "channel_name": "Mizumiya Su",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【雑談 ∕ 歌枠 KARAOKE】30万人一緒に祝お…🎉♡【水宮枢／FLOW GLOW】#hololiveDEV_IS",
+  "published_at": "2025-03-05T11:43:05Z",
+  "duration_seconds": 9037,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Mizumiya Su"
+  ],
+  "stream_summary_zh_tw": "水宮樞為慶祝 YouTube 頻道突破 30 萬訂閱舉辦的雜談兼歌回直播，上半場演唱 13 首觀眾點歌與個人愛曲，涵蓋〈ちきゅう大爆発〉、〈アニマル〉、〈プロポーズ〉、〈夜行〉、〈バグ〉、〈春を告げる〉與〈夜に駆ける〉等作品，壓軸〈誇り高きアイドル〉更因歌詞共鳴一度感動落淚。下半場除宣傳與前輩合作的翻唱新作及周邊資訊，也進行近一小時的 Super Chat 感謝並定下朝 3D 化與 50 萬訂閱邁進的目標。",
+  "track_count": 13,
+  "playable_track_count": 13,
+  "talk_chapter_count": 15,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_2e6486904e",
+      "start_seconds": 283,
+      "end_seconds": 495,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ピノキオピー / ちきゅう大爆発 (META ver)",
+      "title_canonical": "ちきゅう大爆発",
+      "original_artist": "ピノキオピー",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": "META ver",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_63c8d9371f",
+      "start_seconds": 587,
+      "end_seconds": 749,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "DECO*27 / アニマル",
+      "title_canonical": "アニマル",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_de0e04a12e",
+      "start_seconds": 858,
+      "end_seconds": 1062,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "くじら / ねむるまち",
+      "title_canonical": "ねむるまち",
+      "original_artist": "くじら",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_68c936fabb",
+      "start_seconds": 1258,
+      "end_seconds": 1466,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "柊マグネタイト / 撫でんな",
+      "title_canonical": "撫でんな",
+      "original_artist": "柊マグネタイト",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_3d9edaf0cc",
+      "start_seconds": 1591,
+      "end_seconds": 1838,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "内緒のピアス / プロポーズ",
+      "title_canonical": "プロポーズ",
+      "original_artist": "内緒のピアス",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_8f0c79ec9b",
+      "start_seconds": 1958,
+      "end_seconds": 2169,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヨルシカ / 夜行",
+      "title_canonical": "夜行",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_70cdcb5ef7",
+      "start_seconds": 2369,
+      "end_seconds": 2538,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "かいりきベア / バグ",
+      "title_canonical": "バグ",
+      "original_artist": "かいりきベア",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_90487253da",
+      "start_seconds": 2687,
+      "end_seconds": 2835,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "くじら / 金木製",
+      "title_canonical": "金木犀",
+      "original_artist": "くじら",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_faa2a804db",
+      "start_seconds": 3005,
+      "end_seconds": 3198,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Neru & z’5  / い～やい～やい～や",
+      "title_canonical": "い～やい～やい～や",
+      "original_artist": "Neru & z'5",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_6afab1dd8d",
+      "start_seconds": 3305,
+      "end_seconds": 3505,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "yama / 春を告げる",
+      "title_canonical": "春を告げる",
+      "original_artist": "yama",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_abe8dfef05",
+      "start_seconds": 3741,
+      "end_seconds": 3950,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "薄塩指数 / だめにんげんだ！",
+      "title_canonical": "だめにんげんだ！",
+      "original_artist": "薄塩指数",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_5a2c63ecbb",
+      "start_seconds": 4090,
+      "end_seconds": 4364,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "YOASOBI / 夜を駆ける",
+      "title_canonical": "夜に駆ける",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_0b494a8f87",
+      "start_seconds": 4417,
+      "end_seconds": 4668,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "HoneyWorks / 誇り高きアイドル",
+      "title_canonical": "誇り高きアイドル",
+      "original_artist": "HoneyWorks",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 282,
+      "title_zh_tw": "開場靜音小插曲與 30 萬訂閱感言",
+      "summary_zh_tw": "開台一度忘記開麥克風，隨後向觀眾感謝達成 30 萬訂閱里程碑，回顧原本設定一年達成的目標竟如此快實現，並進行試音準備開唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 496,
+      "end_seconds": 586,
+      "title_zh_tw": "歌單打字與詢問曲風偏好",
+      "summary_zh_tw": "表示今天以觀眾點歌與初次挑戰的新曲為主，邊把歌名輸入畫面歌單邊詢問大家想繼續聽元氣曲風還是舒緩曲風。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 750,
+      "end_seconds": 857,
+      "title_zh_tw": "手忙腳亂補歌單與切換抒情氣氛",
+      "summary_zh_tw": "差點忘記補上剛唱完的曲名而趕緊打字，笑稱今天新曲多有點緊張，接著決定先緩和氣氛，挑戰首次演唱的〈ねむるまち〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1063,
+      "end_seconds": 1257,
+      "title_zh_tw": "護嗓習慣、感謝觀眾與同期點歌",
+      "summary_zh_tw": "分享平時唱高音後會穿插低音舒緩曲讓喉嚨放鬆，也感謝大家一路支持讓不擅長唱歌的自己能開歌回，隨後演唱同期成員點的〈撫でんな〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1467,
+      "end_seconds": 1590,
+      "title_zh_tw": "傲嬌互動與前輩點歌話題",
+      "summary_zh_tw": "和想摸頭的觀眾開玩笑互動「只准摸一瞬間」，接著挑選高耗能的〈プロポーズ〉，提到這正是自己曾向蘿蔔子前輩點歌、又被觀眾反點回來的曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 1839,
+      "end_seconds": 1957,
+      "title_zh_tw": "唱到缺氧補水與切換沉靜曲風",
+      "summary_zh_tw": "直呼〈プロポーズ〉生唱太吃肺活量差點斷氣，喝水補完歌單後決定再度放慢步調，選唱個人非常喜歡的〈夜行〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 2170,
+      "end_seconds": 2368,
+      "title_zh_tw": "預告壓軸催淚曲與花粉症困擾",
+      "summary_zh_tw": "透露有一首非常戳中內心的曲子排在後段，練習時甚至哭到唱不下去，因此打算放到最後再決定；接著在花粉症影響鼻音的狀態下挑戰〈バグ〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 2539,
+      "end_seconds": 2686,
+      "title_zh_tw": "宣告 20:30 準時收台與準備咬字挑戰",
+      "summary_zh_tw": "唱完〈バグ〉大汗淋漓，強調為了準時收看 21:00 櫻巫女前輩的 Live，今晚 20:30 一定會準時結束並把沒讀完的 Super Chat 留到改天補讀。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 2836,
+      "end_seconds": 3004,
+      "title_zh_tw": "自嘲咬字問題與準備下一首快歌",
+      "summary_zh_tw": "提到最近發現自己小聲說話時咬字容易變軟、加上喉嚨剛恢復才更明顯，隨後邊打字整理歌單邊準備挑戰節奏明快的〈い～やい～やい～や〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 3199,
+      "end_seconds": 3304,
+      "title_zh_tw": "春意到來與選唱應景曲目",
+      "summary_zh_tw": "終於把積欠的歌單打字補齊，並笑說現在已經三月進入春季，總算可以名正言順演唱〈春を告げる〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 3506,
+      "end_seconds": 3740,
+      "title_zh_tw": "30 萬訂閱身高成長梗",
+      "summary_zh_tw": "再次感謝大家的祝賀與支持，和觀眾一起算起「每增加 10 萬訂閱就長高 10 公分」的設定，正式宣告水宮樞目前身高來到 213 公分。",
+      "clips": []
+    },
+    {
+      "chapter_index": 12,
+      "start_seconds": 3951,
+      "end_seconds": 4089,
+      "title_zh_tw": "賴床鬧鐘習慣與歌回最後衝刺",
+      "summary_zh_tw": "坦承自己真的會設五個以上的鬧鐘還是起不來，今天歌回也是開播前三小時才開始準備，接著預告再唱最後兩首就要進入讀 Super Chat 環節。",
+      "clips": []
+    },
+    {
+      "chapter_index": 13,
+      "start_seconds": 4365,
+      "end_seconds": 4416,
+      "title_zh_tw": "克服淚腺準備演唱壓軸曲",
+      "summary_zh_tw": "準備演唱前面預告過、極度容易唱哭的觀眾高票點歌〈誇り高きアイドル〉，替自己打氣希望能忍住眼淚唱完。",
+      "clips": []
+    },
+    {
+      "chapter_index": 14,
+      "start_seconds": 4669,
+      "end_seconds": 5421,
+      "title_zh_tw": "淚灑舞台的感言與宣傳時間",
+      "summary_zh_tw": "雖然還是唱到落淚，仍順利完成壓軸曲並再次感謝大家一直以來的支持。接著戴上慶祝髮箍，宣傳與轟一前輩合作的翻唱新作首播、常服壓克力立牌販售及 50 萬訂閱的新目標。",
+      "clips": []
+    },
+    {
+      "chapter_index": 15,
+      "start_seconds": 5422,
+      "end_seconds": 9037,
+      "title_zh_tw": "Super Chat 唸名感謝與海外觀眾互動",
+      "summary_zh_tw": "切換畫面開始逐一唸讀 Super Chat 並回覆觀眾的長文祝福，聊到 3D 化與 50 萬訂閱的期待，也用翻譯與英語努力向海外觀眾道謝，最後依約準時結束直播並預告改天補讀剩餘留言。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w2-b027",
+  "source_generated_at": "2026-12-14T03:48:53Z"
+}

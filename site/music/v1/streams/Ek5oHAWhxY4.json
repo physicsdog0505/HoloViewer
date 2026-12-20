@@ -1,0 +1,326 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "Ek5oHAWhxY4",
+  "channel_id": "UCQ0UDLQCjY0rmuxCDE38FGg",
+  "channel_name": "Natsuiro Matsuri",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】アイドルなんだからアイドルしちゃいますよッ！【ホロライブ/夏色まつり】",
+  "published_at": "2020-06-15T14:49:44Z",
+  "duration_seconds": 6046,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Natsuiro Matsuri"
+  ],
+  "stream_summary_zh_tw": "夏色まつり以「偶像」為主題的歌回直播，前半段演唱 μ's、でんぱ組.inc、=LOVE 等經典與現役偶像曲目，並以 hololive 團體曲《Shiny Smily Story》獨唱版作結；最後 35 分鐘則唸讀 Super Chat 並與觀眾雜談。",
+  "track_count": 6,
+  "playable_track_count": 6,
+  "talk_chapter_count": 2,
+  "clip_count": 14,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_ef1530af20",
+      "start_seconds": 407,
+      "end_seconds": 650,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "START:DASH!!",
+      "title_canonical": "START:DASH!!",
+      "original_artist": "μ's",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_0379fd290b",
+      "start_seconds": 981,
+      "end_seconds": 1229,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夏色えがおで1,2,Jump!",
+      "title_canonical": "夏色えがおで1,2,Jump!",
+      "original_artist": "μ's",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_60439880d7",
+      "start_seconds": 1507,
+      "end_seconds": 1753,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "おつかれサマー！",
+      "title_canonical": "おつかれサマー！",
+      "original_artist": "でんぱ組.inc",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_ef90cbf271",
+      "start_seconds": 2138,
+      "end_seconds": 2360,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "=LOVE",
+      "title_canonical": "=LOVE",
+      "original_artist": "=LOVE",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_ddf3c58520",
+      "start_seconds": 2983,
+      "end_seconds": 3137,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夏のお嬢さん",
+      "title_canonical": "夏のお嬢さん",
+      "original_artist": "榊原郁恵",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_f8df3a45a1",
+      "start_seconds": 3331,
+      "end_seconds": 3651,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Shiny Smily Story",
+      "title_canonical": "Shiny Smily Story",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": "ソロver.",
+      "clips": [
+        {
+          "clip_video_id": "8uPtDeI8jqU",
+          "title": "【手描き】配信者でもありオタクでもある夏色まつり【手描きホロライブ】",
+          "channel_name": "愛楽優人 [Airaku-Yuuto]",
+          "published_at": null,
+          "duration_seconds": 91,
+          "source_start_seconds": 3331,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "d_uFfaASgs0",
+          "title": "夏色まつり歌枠メドレーVol.1【ホロライブ切り抜き】",
+          "channel_name": "コアラの街【ホロライブ切り抜き】",
+          "published_at": null,
+          "duration_seconds": 3353,
+          "source_start_seconds": 3331,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "g04fwxH2hMY",
+          "title": "3分で分かれ夏色まつり『くしゃみ編』【ホロライブ切り抜き】",
+          "channel_name": "ホロライブ切り抜きCH・ゆにーん",
+          "published_at": null,
+          "duration_seconds": 146,
+          "source_start_seconds": 3331,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "nN0Km_SLy1c",
+          "title": "【6/15】ホロライブの昨日の見所まとめてみました【ときのそら・紫咲シオン・猫又おかゆ・姫森ルーナ・さくらみこ・桐生ココ・夏色まつり・猫又おかゆ・天音かなた・ロボ子・角巻わため】",
+          "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+          "published_at": null,
+          "duration_seconds": 913,
+          "source_start_seconds": 3331,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "vDGZLM3A1LI",
+          "title": "【手描きホロライブ】ホロライブ入門編「1期生」(夜空メル/赤井はあと/アキロゼ/夏色まつり/白上フブキ)【ホロライブ切り抜き/切り抜き漫画】",
+          "channel_name": "愛楽優人 [Airaku-Yuuto]",
+          "published_at": null,
+          "duration_seconds": 590,
+          "source_start_seconds": 3331,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "w3Fc-8jD0Q8",
+          "title": "【手描き】ホロライブ入門編「1期生(赤井はあと/夜空メル/アキロゼ/夏色まつり/白上フブキ)」【手描きホロライブ】",
+          "channel_name": "愛楽優人 [Airaku-Yuuto]",
+          "published_at": null,
+          "duration_seconds": 590,
+          "source_start_seconds": 3331,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 406,
+      "title_zh_tw": "開場問候與偶像歌回主題說明",
+      "summary_zh_tw": "向觀眾打招呼並說明本次將演唱偶像歌曲，中途與觀眾互動聊到偶像話題。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3948,
+      "end_seconds": 6044,
+      "title_zh_tw": "Super Chat 感謝與雜談",
+      "summary_zh_tw": "結束演唱後進行約 35 分鐘的 Super Chat 感謝與日常雜談。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "311Ho0A_ZJA",
+      "title": "【ENG SUB】Matsuri gets engaged",
+      "channel_name": "Hax Translations",
+      "published_at": null,
+      "duration_seconds": 124,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "FSFH4RHiGfg",
+      "title": "El afortunado hombre que se \"casó\" con Natsuiro Matsuri - Vtubers en Español",
+      "channel_name": "Waifus Virtuales para Todos",
+      "published_at": null,
+      "duration_seconds": 68,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "G6jIaqeOEPo",
+      "title": "Natsuiro Matsuri – Let Them Eat Wedding Cake",
+      "channel_name": "lyger VTuber translations",
+      "published_at": null,
+      "duration_seconds": 219,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "IF7u5NlJ0Tc",
+      "title": "Okayu and Shion Can't Speak English, Matsuri Become a Wife, Edogawa Kanatan",
+      "channel_name": "subartapov",
+      "published_at": null,
+      "duration_seconds": 243,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "MQCWuHduvE4",
+      "title": "[夏色まつり切り抜き]可愛すぎる!ガチ恋勢が続出した、夏色まつりの世界は恋に落ちている。",
+      "channel_name": "Izna [夏色まつり切り抜きまとめCh]",
+      "published_at": null,
+      "duration_seconds": 148,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "VS-NQvsM3MQ",
+      "title": "【Vtuber精華】祭成為大家的新娘了",
+      "channel_name": "只想單推フブキ的龜龜",
+      "published_at": null,
+      "duration_seconds": 157,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "X5dLFRPPECw",
+      "title": "Matsuri Sing 'Natsuiro Egao de 1,2 Jump' BUT with The Calls",
+      "channel_name": "subartapov",
+      "published_at": null,
+      "duration_seconds": 311,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "aNr1hSuksRg",
+      "title": "【音量注意】歌回唱夏色えがおで1 2 jump而限界化的夏色祭",
+      "channel_name": "Vtuber貼貼布",
+      "published_at": null,
+      "duration_seconds": 289,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b110",
+  "source_generated_at": "2026-12-14T11:10:00Z"
+}

@@ -1,0 +1,132 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "_-93sd3tRRo",
+  "channel_id": "UCAWSyEs_Io8MtpY3m-zqILA",
+  "channel_name": "Momosuzu Nene",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【 #ホロクリスマス歌枠リレー 】いっぱい届けるね！【 桃鈴ねね  / ホロライブ 】",
+  "published_at": "2021-12-25T13:46:07Z",
+  "duration_seconds": 1457,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Momosuzu Nene"
+  ],
+  "stream_summary_zh_tw": "本場為 2021 年 hololive 聖誕歌回接力的桃鈴音音場次，精選〈ロマンスの神様〉、〈Ubiquitous dB〉、〈生きてこそ〉與〈なんでもないや〉四首歌曲，傳遞溫暖與感謝之心，最後交棒給湊阿庫婭。",
+  "track_count": 4,
+  "playable_track_count": 4,
+  "talk_chapter_count": 3,
+  "clip_count": 1,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_b88df777d3",
+      "start_seconds": 198,
+      "end_seconds": 413,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ロマンスの神様",
+      "title_canonical": "ロマンスの神様",
+      "original_artist": "広瀬香美",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "jxcDPpBZIGk",
+          "title": "ほぼ単語単位でリレー合唱 ロマンスの神様【ホロライブ切り抜き(大神ミオ/不知火フレア/宝鐘マリン/桐生ココ/桃鈴ねね/沙花叉クロエ)】",
+          "channel_name": "Another One",
+          "published_at": null,
+          "duration_seconds": 271,
+          "source_start_seconds": 198,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_6307418149",
+      "start_seconds": 471,
+      "end_seconds": 756,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Ubiquitous dB",
+      "title_canonical": "Ubiquitous dB",
+      "original_artist": "ユナ（CV: 神田沙也加）",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_fd5289b67a",
+      "start_seconds": 761,
+      "end_seconds": 1013,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "生きてこそ",
+      "title_canonical": "生きてこそ",
+      "original_artist": "Kiroro",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_fa117a487d",
+      "start_seconds": 1014,
+      "end_seconds": 1324,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "なんでもないや",
+      "title_canonical": "なんでもないや",
+      "original_artist": "RADWIMPS",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 197,
+      "title_zh_tw": "待機與開場問候",
+      "summary_zh_tw": "待機後開場，提到以為上一棒赤井心還有第二段結果突然結束讓她嚇了一跳，隨即進入第一首歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 414,
+      "end_seconds": 470,
+      "title_zh_tw": "曲間問候與〈Ubiquitous dB〉介紹",
+      "summary_zh_tw": "向觀眾說明接下來要首次在歌回挑戰非常喜愛的一首歌，希望能傳達給大家。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1325,
+      "end_seconds": 1456,
+      "title_zh_tw": "結尾致謝與交棒給湊阿庫婭",
+      "summary_zh_tw": "感謝觀眾聆聽並引導大家前往下一棒湊阿庫婭的直播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b060",
+  "source_generated_at": "2026-12-14T10:15:00Z"
+}

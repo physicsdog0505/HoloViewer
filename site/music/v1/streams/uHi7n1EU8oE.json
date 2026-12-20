@@ -1,0 +1,326 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "uHi7n1EU8oE",
+  "channel_id": "UCAoy6rzhSf4ydcYjJw3WoVg",
+  "channel_name": "Airani Iofifteen",
+  "group": "ID",
+  "member_status": "active",
+  "title": "Late Night Karaoke",
+  "published_at": "2026-06-16T17:00:23Z",
+  "duration_seconds": 6423,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Airani Iofifteen"
+  ],
+  "stream_summary_zh_tw": "Airani Iofifteen 於 2026 年 6 月 16 日舉辦的深夜個人歌枠直播，全長約 107 分鐘。上半場以優里的〈メリーゴーランド〉開場，接連演唱〈ヒロイン〉、安室奈美恵〈Fight Together〉、〈愛言葉〉、鬼束ちひろ雙曲〈月光〉與〈眩暈〉，以及〈手紙 〜拝啓 十五の君へ〜〉、〈Follow Me〉與〈キミがいれば〉等日語經典；下半場則帶來 ONE OK ROCK 的〈Stand Out Fit In〉、〈We are〉、〈Renegades〉熱血三連發與趣味十足的〈ハム太郎とっとこうた〉，並在觀眾安可下加唱宇多田ヒカル〈First Love〉與〈memories〉作為溫馨壓軸。",
+  "track_count": 15,
+  "playable_track_count": 15,
+  "talk_chapter_count": 7,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_6baf15ea75",
+      "start_seconds": 584,
+      "end_seconds": 825,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "メリーゴーランド",
+      "title_canonical": "メリーゴーランド",
+      "original_artist": "優里",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_c58db8bda7",
+      "start_seconds": 922,
+      "end_seconds": 1173,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヒロイン",
+      "title_canonical": "ヒロイン",
+      "original_artist": "back number",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_433e2dbb0a",
+      "start_seconds": 1324,
+      "end_seconds": 1574,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Fight Together",
+      "title_canonical": "Fight Together",
+      "original_artist": "安室奈美恵",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_a79c6ad957",
+      "start_seconds": 1740,
+      "end_seconds": 2013,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "愛言葉",
+      "title_canonical": "愛言葉",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_b4bd49aa02",
+      "start_seconds": 2115,
+      "end_seconds": 2389,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "月光",
+      "title_canonical": "月光",
+      "original_artist": "鬼束ちひろ",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_3e3fb13def",
+      "start_seconds": 2490,
+      "end_seconds": 2756,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "眩暈",
+      "title_canonical": "眩暈",
+      "original_artist": "鬼束ちひろ",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": "畫面歌單字卡誤記為「Maimai」，實際演唱曲目為鬼束ちひろ的〈眩暈〉。",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_c97455c07e",
+      "start_seconds": 2907,
+      "end_seconds": 3191,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "手紙 〜拝啓 十五の君へ〜",
+      "title_canonical": "手紙 〜拝啓 十五の君へ〜",
+      "original_artist": "アンジェラ・アキ",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_9925292a42",
+      "start_seconds": 3376,
+      "end_seconds": 3619,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Follow Me",
+      "title_canonical": "Follow Me",
+      "original_artist": "E-girls",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_945faa6249",
+      "start_seconds": 3692,
+      "end_seconds": 3876,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "キミがいれば",
+      "title_canonical": "キミがいれば",
+      "original_artist": "伊織",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_c8c37d2675",
+      "start_seconds": 4237,
+      "end_seconds": 4448,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Stand Out Fit In",
+      "title_canonical": "Stand Out Fit In",
+      "original_artist": "ONE OK ROCK",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_078060da8b",
+      "start_seconds": 4597,
+      "end_seconds": 4841,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "We are",
+      "title_canonical": "We are",
+      "original_artist": "ONE OK ROCK",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_d49a9ee572",
+      "start_seconds": 5013,
+      "end_seconds": 5226,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Renegades",
+      "title_canonical": "Renegades",
+      "original_artist": "ONE OK ROCK",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": "畫面歌單字卡依副歌歌詞記為「Make it out alive」，實際演唱曲目為 ONE OK ROCK 的〈Renegades〉。",
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_a55f43588d",
+      "start_seconds": 5321,
+      "end_seconds": 5406,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハム太郎とっとこうた",
+      "title_canonical": "ハム太郎とっとこうた",
+      "original_artist": "ハムちゃんず",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_8f2194ab2c",
+      "start_seconds": 5735,
+      "end_seconds": 5964,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "First Love",
+      "title_canonical": "First Love",
+      "original_artist": "宇多田ヒカル",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_ce4e8130c6",
+      "start_seconds": 6080,
+      "end_seconds": 6307,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "memories",
+      "title_canonical": "memories",
+      "original_artist": "大槻マキ",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 584,
+      "title_zh_tw": "開場問候與伴奏曲庫說明",
+      "summary_zh_tw": "Airani Iofifteen 於深夜歌枠開場後向觀眾打招呼，說明本次可用伴奏曲庫較有限，並在尋找伴奏期間清唱了一小段 Roselia 的〈Neo-Aspect〉後進入正式演唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 2013,
+      "end_seconds": 2115,
+      "title_zh_tw": "抒情曲選曲閒聊",
+      "summary_zh_tw": "唱完〈愛言葉〉後與觀眾聊天調整氣息，並從歌單中挑選鬼束ちひろ的經典抒情曲接續演唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 3876,
+      "end_seconds": 4237,
+      "title_zh_tw": "動漫曲清唱互動與搖滾段準備",
+      "summary_zh_tw": "唱完〈キミがいれば〉後看到聊天室反應而笑場，短暫哼唱動畫相關歌曲片段與觀眾互動，隨後準備切換為 ONE OK ROCK 搖滾連唱段落。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 4448,
+      "end_seconds": 4597,
+      "title_zh_tw": "麥克風玩梗與〈We are〉清唱暖身",
+      "summary_zh_tw": "在〈Stand Out Fit In〉結束後開起丟麥克風的玩笑並重播一小段副歌，接著清唱〈We are〉段落暖身後正式開啟伴奏演唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 4841,
+      "end_seconds": 5013,
+      "title_zh_tw": "現場氛圍分享與〈Renegades〉清唱",
+      "summary_zh_tw": "唱完〈We are〉後與觀眾聊起演唱會熱血氛圍，並清唱〈Renegades〉與〈Stand Out Fit In〉片段預熱，隨後進入下一首正式演唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 5406,
+      "end_seconds": 5735,
+      "title_zh_tw": "安可互動與多語言話題閒聊",
+      "summary_zh_tw": "唱完〈ハム太郎とっとこうた〉後回應觀眾安可請求，聊到多語言學習與《ONE PIECE》經典片尾曲〈memories〉等話題，決定加唱最後兩首安可曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 6307,
+      "end_seconds": 6422,
+      "title_zh_tw": "片尾感謝與下播道別",
+      "summary_zh_tw": "以〈memories〉作為安可壓軸後感謝觀眾深夜陪伴與斗內支持，提醒大家早點休息並道別下播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w1-b010",
+  "source_generated_at": "2026-12-13T17:44:32Z"
+}

@@ -1,0 +1,397 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "_jkBQKlQNVM",
+  "channel_id": "UC8rcEBzJSleTkf_-agPM20g",
+  "channel_name": "IRyS",
+  "group": "EN",
+  "member_status": "active",
+  "title": "【Singing Stream】Oh Yeah KARAOKE~! 歌枠",
+  "published_at": "2022-12-09T06:36:25Z",
+  "duration_seconds": 8446,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "IRyS"
+  ],
+  "stream_summary_zh_tw": "IRyS 舉辦的個人歌回直播，依序演唱 12 首日語流行、動畫與 VOCALOID 歌曲，涵蓋ヨルシカ、SEKAI NO OWARI、米津玄師、Aimer 與 HoneyWorks 等熱門作品，並於後半段進行長時間雜談與 Super Chat 感謝。",
+  "track_count": 12,
+  "playable_track_count": 12,
+  "talk_chapter_count": 2,
+  "clip_count": 12,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_a9fdde0519",
+      "start_seconds": 644,
+      "end_seconds": 839,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "春ひさぎ",
+      "title_canonical": "春ひさぎ",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_ff7834a6e5",
+      "start_seconds": 1061,
+      "end_seconds": 1300,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Habit",
+      "title_canonical": "Habit",
+      "original_artist": "SEKAI NO OWARI",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_9d7f4e01bf",
+      "start_seconds": 1543,
+      "end_seconds": 1794,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アポロ",
+      "title_canonical": "アポロ",
+      "original_artist": "ポルノグラフィティ",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_53aee4a75d",
+      "start_seconds": 1962,
+      "end_seconds": 2155,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "吉原ラメント",
+      "title_canonical": "吉原ラメント",
+      "original_artist": "亜沙 feat. 重音テト",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_0029f1c9e8",
+      "start_seconds": 2327,
+      "end_seconds": 2510,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "KICK BACK",
+      "title_canonical": "KICK BACK",
+      "original_artist": "米津玄師",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_516da7f90d",
+      "start_seconds": 2719,
+      "end_seconds": 2932,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "可愛くてごめん",
+      "title_canonical": "可愛くてごめん",
+      "original_artist": "HoneyWorks feat. かぴ",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "18bhmn0o-bU",
+          "title": "細かすぎるリレー合唱 可愛くてごめん【ホロライブ切り抜き(白上フブキ/夏色まつり/湊あくあ/紫咲シオン/猫又おかゆ/IRyS)】",
+          "channel_name": "Another One",
+          "published_at": null,
+          "duration_seconds": 218,
+          "source_start_seconds": 2719,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_b67fcc09aa",
+      "start_seconds": 3098,
+      "end_seconds": 3265,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ルマ",
+      "title_canonical": "ルマ",
+      "original_artist": "莉犬",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_ec0387cf00",
+      "start_seconds": 3501,
+      "end_seconds": 3729,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "悪魔の子",
+      "title_canonical": "悪魔の子",
+      "original_artist": "ヒグチアイ",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_50c24bf7bb",
+      "start_seconds": 4098,
+      "end_seconds": 4381,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "蝶々結び",
+      "title_canonical": "蝶々結び",
+      "original_artist": "Aimer",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_520894f842",
+      "start_seconds": 4639,
+      "end_seconds": 4830,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "フォニイ",
+      "title_canonical": "フォニイ",
+      "original_artist": "ツミキ feat. 可不",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "3nJcjzO46E0",
+          "title": "【IRyS】鳳梨~鳳梨~鳳梨~我是顆鳳梨~🍍 #Phony #フォニイ【廢片】【中文字幕】【hololive剪輯翻譯】",
+          "channel_name": "Evan W.《IRyS Only》",
+          "published_at": null,
+          "duration_seconds": 8,
+          "source_start_seconds": 4639,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_a2e42bf831",
+      "start_seconds": 5075,
+      "end_seconds": 5335,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アイのシナリオ",
+      "title_canonical": "アイのシナリオ",
+      "original_artist": "CHiCO with HoneyWorks",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_c689159005",
+      "start_seconds": 5601,
+      "end_seconds": 5832,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ロキ",
+      "title_canonical": "ロキ",
+      "original_artist": "みきとP",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 643,
+      "title_zh_tw": "開場問候與歌回暖身",
+      "summary_zh_tw": "IRyS 向觀眾打招呼並調整音響與歌單準備。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 5833,
+      "end_seconds": 8445,
+      "title_zh_tw": "演唱後雜談與 Super Chat 感謝",
+      "summary_zh_tw": "演唱結束後與觀眾聊天並讀念 Super Chat 感謝。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "87uRObklRUE",
+      "title": "IRyS想使壞欺負觀衆,卻反被觀衆欺負了w【IRyS】【hololiveEN】【中英字幕】",
+      "channel_name": "DD烤肉MAN",
+      "published_at": null,
+      "duration_seconds": 134,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "An0bNyHj2gU",
+      "title": "【IRyS中字】突然想到可以靠溫泉蛋發家致富的IRyS,觀眾：我要買!!!!!",
+      "channel_name": "Domo【IRyS' Florist】",
+      "published_at": null,
+      "duration_seconds": 172,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "LHsL7K4_xzg",
+      "title": "IRyS tiếp tục bị chat hỏi số bước đi trong ngày...【Hololive Vietsub】",
+      "channel_name": "YunaLiv Ch.",
+      "published_at": null,
+      "duration_seconds": 94,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "QpxQ8Q2-QNE",
+      "title": "【作業用BGM】ホロライブ 2022年流行曲メドレー20選【歌枠メドレー】",
+      "channel_name": "サッカーボイス　日本と世界の反応まとめ Soccer Voices",
+      "published_at": null,
+      "duration_seconds": 3957,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "eApdgnK0EBQ",
+      "title": "SHA NAI NAaAaAa",
+      "channel_name": "Nemo Lee イネモ💎🦪",
+      "published_at": null,
+      "duration_seconds": 25,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "fPP_mTaleO8",
+      "title": "IRyS以前對於溫泉蛋有很大的誤解,這個話題還順便給了她出周邊商品的想法",
+      "channel_name": "瑋哥wayne liu的渣翻頻道【hololive EN中字翻譯】",
+      "published_at": null,
+      "duration_seconds": 155,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "f_cMZ2qjx8A",
+      "title": "日本のある超有名バンドの名前をIRySが口にした瞬間ざわめきだす海外ニキたち",
+      "channel_name": "TOKI HoloEn Clips",
+      "published_at": null,
+      "duration_seconds": 61,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "fvv-D4RPLFw",
+      "title": "아이리스가 들어간 온천계란!?",
+      "channel_name": "Anthi7💎",
+      "published_at": null,
+      "duration_seconds": 127,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "jAbcjFPyFdU",
+      "title": "𝑰𝑹𝒚𝑺 𝑵𝒐𝒘 𝑲𝒏𝒐𝒘𝒔 𝑯𝒐𝒘 𝑻𝒐 𝑺𝒖𝒎𝒎𝒐𝒏 𝑭𝒊𝒍𝒊𝒑𝒊𝒏𝒐 𝑵𝒊𝒌𝒊𝒔",
+      "channel_name": "Holozilla",
+      "published_at": null,
+      "duration_seconds": 47,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "m-2R_Gykt88",
+      "title": "アイリス、温泉卵を利用した画期的なビジネスを思い付く【ホロライブEN切り抜き/IRyS/日本語翻訳】",
+      "channel_name": "ホロライブ切り抜き / くのいち翻訳",
+      "published_at": null,
+      "duration_seconds": 203,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b032",
+  "source_generated_at": "2026-12-14T05:38:00Z"
+}

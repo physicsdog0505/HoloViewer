@@ -1,0 +1,430 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "1t-55VGXsAU",
+  "channel_id": "UCK9V2B22uJYu3N7eR_BT9QA",
+  "channel_name": "Omaru Polka",
+  "group": "JP",
+  "member_status": "active",
+  "title": "POLKA‥June‥LIVE‥2021 #ぽるうた【ホロライブ/尾丸ポルカ】",
+  "published_at": "2021-06-30T10:17:46Z",
+  "duration_seconds": 7509,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "partial_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Omaru Polka"
+  ],
+  "stream_summary_zh_tw": "尾丸波爾卡於 2021 年 6 月 30 日舉辦的月度個人演唱會「POLKA‥June‥LIVE‥2021」，全場長達兩小時、連唱逾 20 首曲目。上半場以〈地上の星〉開場並串連〈Blue Clapper〉、〈打上花火〉、〈夏色えがおで1,2,Jump!〉、〈夏の幻〉等夏日歌單，接著帶來動畫主題曲與 Vocaloid 連發（含バルーン、DECO*27 等名曲）；後半場更獻唱 KinKi Kids 經典雙曲、でんぱ組.inc、〈ぴゅあぴゅあはーと〉、〈青空のラプソディ〉、〈回レ！雪月花〉，最後以〈シュガーソングとビターステップ〉熱血謝幕。",
+  "track_count": 23,
+  "playable_track_count": 23,
+  "talk_chapter_count": 4,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_440fc2dfc9",
+      "start_seconds": 266,
+      "end_seconds": 519,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "地上の星",
+      "title_canonical": "地上の星",
+      "original_artist": "中島みゆき",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_2192d7611c",
+      "start_seconds": 567,
+      "end_seconds": 814,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Blue Clapper",
+      "title_canonical": "Blue Clapper",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_4f577b5395",
+      "start_seconds": 835,
+      "end_seconds": 1064,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "打上花火",
+      "title_canonical": "打上花火",
+      "original_artist": "DAOKO × 米津玄師",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_0379fd290b",
+      "start_seconds": 1094,
+      "end_seconds": 1323,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "夏色えがおで1,2,Jump!",
+      "title_canonical": "夏色えがおで1,2,Jump!",
+      "original_artist": "μ's",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_c18f8933ab",
+      "start_seconds": 1353,
+      "end_seconds": 1574,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "夏の幻",
+      "title_canonical": "夏の幻",
+      "original_artist": "GARNET CROW",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_f87e1a3cfa",
+      "start_seconds": 1628,
+      "end_seconds": 1809,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "本気ボンバー!!",
+      "title_canonical": "本気ボンバー!!",
+      "original_artist": "Berryz工房",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_454a6a6bb1",
+      "start_seconds": 2090,
+      "end_seconds": 2336,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "輪舞-revolution",
+      "title_canonical": "輪舞-revolution",
+      "original_artist": "奥井雅美",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_701172b95d",
+      "start_seconds": 2340,
+      "end_seconds": 2574,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "DISCOTHEQUE",
+      "title_canonical": "DISCOTHEQUE",
+      "original_artist": "水樹奈々",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_027731bd3b",
+      "start_seconds": 2597,
+      "end_seconds": 2827,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "oath sign",
+      "title_canonical": "oath sign",
+      "original_artist": "LiSA",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_d5eacace1c",
+      "start_seconds": 2861,
+      "end_seconds": 3135,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "深愛",
+      "title_canonical": "深愛",
+      "original_artist": "水樹奈々",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_520261c389",
+      "start_seconds": 3333,
+      "end_seconds": 3603,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "白い雪のプリンセスは",
+      "title_canonical": "白い雪のプリンセスは",
+      "original_artist": "のぼる↑",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_2d58016669",
+      "start_seconds": 3637,
+      "end_seconds": 3892,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "可愛くなりたい",
+      "title_canonical": "可愛くなりたい",
+      "original_artist": "HoneyWorks",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_7c72d765e9",
+      "start_seconds": 3939,
+      "end_seconds": 4200,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "シャルル",
+      "title_canonical": "シャルル",
+      "original_artist": "バルーン",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_4153fb2d9f",
+      "start_seconds": 4218,
+      "end_seconds": 4460,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "花瓶に触れた",
+      "title_canonical": "花瓶に触れた",
+      "original_artist": "バルーン",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_62b9d99249",
+      "start_seconds": 4474,
+      "end_seconds": 4755,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ハロ／ハワユ",
+      "title_canonical": "ハロ／ハワユ",
+      "original_artist": "ナノウ",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_de012e3af7",
+      "start_seconds": 4770,
+      "end_seconds": 5052,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "妄想感傷代償連盟",
+      "title_canonical": "妄想感傷代償連盟",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_b9cbc361f7",
+      "start_seconds": 5211,
+      "end_seconds": 5467,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Hey! みんな元気かい?",
+      "title_canonical": "Hey! みんな元気かい?",
+      "original_artist": "KinKi Kids",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_1b87899eb5",
+      "start_seconds": 5509,
+      "end_seconds": 5743,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "愛のかたまり",
+      "title_canonical": "愛のかたまり",
+      "original_artist": "KinKi Kids",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 19,
+      "song_id": "song_f102a09b8d",
+      "start_seconds": 5782,
+      "end_seconds": 6115,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "あした地球がこなごなになっても",
+      "title_canonical": "あした地球がこなごなになっても",
+      "original_artist": "でんぱ組.inc",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 20,
+      "song_id": "song_e13eed8899",
+      "start_seconds": 6193,
+      "end_seconds": 6432,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ぴゅあぴゅあはーと",
+      "title_canonical": "ぴゅあぴゅあはーと",
+      "original_artist": "放課後ティータイム",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 21,
+      "song_id": "song_b733cf24f0",
+      "start_seconds": 6463,
+      "end_seconds": 6722,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "青空のラプソディ",
+      "title_canonical": "青空のラプソディ",
+      "original_artist": "fhána",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 22,
+      "song_id": "song_3caa8805f5",
+      "start_seconds": 6811,
+      "end_seconds": 7028,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "回レ！雪月花",
+      "title_canonical": "回レ！雪月花",
+      "original_artist": "歌組雪月花",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 23,
+      "song_id": "song_a969969e10",
+      "start_seconds": 7098,
+      "end_seconds": 7329,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "シュガーソングとビターステップ",
+      "title_canonical": "シュガーソングとビターステップ",
+      "original_artist": "UNISON SQUARE GARDEN",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 266,
+      "title_zh_tw": "開場與六月個人演唱會宣言",
+      "summary_zh_tw": "開場向觀眾打招呼，介紹本次月度個人演唱會的氣氛與開唱準備。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3135,
+      "end_seconds": 3333,
+      "title_zh_tw": "前半場曲目回顧",
+      "summary_zh_tw": "中場休息時逐一回顧前半場的夏日組曲與動畫歌曲，準備進入 Vocaloid 單元。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 5052,
+      "end_seconds": 5211,
+      "title_zh_tw": "Vocaloid 單元回顧與休息",
+      "summary_zh_tw": "整理剛剛演唱的 Vocaloid 曲目並稍微潤喉，準備接續傑尼斯與偶像歌曲橋段。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 7329,
+      "end_seconds": 7509,
+      "title_zh_tw": "謝幕與道別",
+      "summary_zh_tw": "唱完壓軸曲後感謝所有前來支持的座員，圓滿結束六月個人演唱會。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b077",
+  "source_generated_at": "2026-12-14T09:50:00Z"
+}

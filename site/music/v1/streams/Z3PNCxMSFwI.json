@@ -1,0 +1,434 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "Z3PNCxMSFwI",
+  "channel_id": "UCt9H_RpQzhxzlyBxFqrdHqA",
+  "channel_name": "Fuwawa Abyssgard / Mococo Abyssgard",
+  "group": "EN",
+  "member_status": "active",
+  "title": "【ROCK N' RAWR PARTY】fluffy songs for your heart + announcement🐾【FUWAMOCO｜告知あり】",
+  "published_at": "2026-11-29T06:20:35Z",
+  "duration_seconds": 11733,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Fuwawa Abyssgard"
+  ],
+  "stream_summary_zh_tw": "Fuwawa Abyssgard 單獨主持的歌回直播（Mococo 因休養未登場）。Fuwawa 雖然帶著鼻音與些微感冒，仍以冬季與《白色相簿》系列為主題獻唱多首經典曲目，並於中段倒數公開 FUWAMOCO 首張雙碟專輯《Disc 1》11 首原創曲與《Disc 2》5 首翻唱曲目及特典情報，同時分享兩人即將返鄉陪伴家人的近況，最後在安可投票後再次演唱〈WHITE ALBUM〉與溫馨讀棉花糖／SC 環節。",
+  "track_count": 11,
+  "playable_track_count": 11,
+  "talk_chapter_count": 4,
+  "clip_count": 15,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_3237a691db",
+      "start_seconds": 770,
+      "end_seconds": 1058,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "SOUND OF DESTINY",
+      "title_canonical": "SOUND OF DESTINY",
+      "original_artist": "緒方理奈 (CV: 水樹奈々)",
+      "singers": [
+        "Fuwawa Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_5959542f04",
+      "start_seconds": 1261,
+      "end_seconds": 1565,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "届かない恋",
+      "title_canonical": "届かない恋",
+      "original_artist": "上原れな",
+      "singers": [
+        "Fuwawa Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_b43b92a6df",
+      "start_seconds": 1771,
+      "end_seconds": 2099,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "POWDER SNOW",
+      "title_canonical": "POWDER SNOW",
+      "original_artist": "AKKO",
+      "singers": [
+        "Fuwawa Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_b70d2ff9ba",
+      "start_seconds": 2265,
+      "end_seconds": 2528,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "WHITE ALBUM",
+      "title_canonical": "WHITE ALBUM",
+      "original_artist": "森川由綺 (CV: 平野綾)",
+      "singers": [
+        "Fuwawa Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_a5ecc3920c",
+      "start_seconds": 2540,
+      "end_seconds": 2852,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "舞い落ちる雪のように",
+      "title_canonical": "舞い落ちる雪のように",
+      "original_artist": "Suara",
+      "singers": [
+        "Fuwawa Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_6af4b264db",
+      "start_seconds": 3000,
+      "end_seconds": 3270,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Blue tears",
+      "title_canonical": "Blue tears",
+      "original_artist": "栗林みな実 / 石橋朋子",
+      "singers": [
+        "Fuwawa Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_76dbe509fa",
+      "start_seconds": 5414,
+      "end_seconds": 5718,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "涙の理由",
+      "title_canonical": "涙の理由",
+      "original_artist": "栗林みな実",
+      "singers": [
+        "Fuwawa Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_c407ff90a1",
+      "start_seconds": 5940,
+      "end_seconds": 6229,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Another Heaven",
+      "title_canonical": "Another Heaven",
+      "original_artist": "いとうかなこ",
+      "singers": [
+        "Fuwawa Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_dc4ffbb9a2",
+      "start_seconds": 6350,
+      "end_seconds": 6633,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Look at me",
+      "title_canonical": "Look at me",
+      "original_artist": "YURIA",
+      "singers": [
+        "Fuwawa Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_0da5da311f",
+      "start_seconds": 6720,
+      "end_seconds": 6949,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "“らしく”いきましょ",
+      "title_canonical": "“らしく”いきましょ",
+      "original_artist": "Meu",
+      "singers": [
+        "Fuwawa Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_b70d2ff9ba",
+      "start_seconds": 7190,
+      "end_seconds": 7474,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "WHITE ALBUM (Encore)",
+      "title_canonical": "WHITE ALBUM",
+      "original_artist": "森川由綺 (CV: 平野綾)",
+      "singers": [
+        "Fuwawa Abyssgard"
+      ],
+      "version_note": "安可重唱（觀眾投票選出）",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 770,
+      "title_zh_tw": "開場問候與鼻音近況說明",
+      "summary_zh_tw": "Fuwawa 開場向 Ruffians 問候，坦言自己有點感冒鼻塞但仍想開心唱歌並帶來重要告知，同時預告 52 分鐘後將揭曉消息。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3270,
+      "end_seconds": 5414,
+      "title_zh_tw": "重大告知：首張專輯詳情與近況分享",
+      "summary_zh_tw": "倒數結束後揭曉 FUWAMOCO 首張雙碟專輯《Disc 1》11 首原創曲與《Disc 2》5 首翻唱曲目及周邊特典，並分享 Mococo 正在休養康復中、兩人十二月初將返鄉陪家人提前過聖誕。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 6949,
+      "end_seconds": 7190,
+      "title_zh_tw": "安可曲觀眾投票",
+      "summary_zh_tw": "本篇演唱結束後開放聊天室投票決定安可曲目，最終由〈WHITE ALBUM〉高票勝出。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 7474,
+      "end_seconds": 11733,
+      "title_zh_tw": "感謝環節與 Super Chat 讀信互動",
+      "summary_zh_tw": "安可結束後進入長時間的感謝與 Super Chat 互動，分享公仔收藏、簽名進度、遊戲近況與生活點滴，並為多位粉絲清唱生日快樂歌。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "0xUAeuT_Bt4",
+      "title": "Fuwawa Can't Believe She Fell For Nerissa's Thigh Trap",
+      "channel_name": "Jello Clips",
+      "published_at": null,
+      "duration_seconds": 99,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "1uDHFknafv4",
+      "title": "Fuwawa shares an update about Mococo's health",
+      "channel_name": "Reivus ch. 【FWMC Clips】",
+      "published_at": null,
+      "duration_seconds": 176,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "3YadG_IdC-A",
+      "title": "Fuwawa Gives an Update on Mococo's Health",
+      "channel_name": "Hakichu",
+      "published_at": null,
+      "duration_seconds": 50,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "6XC5dDHZ2pk",
+      "title": "FuwaMoco will be back at Northwest Passage for 2 weeks [Hololive/FuwaMoco]",
+      "channel_name": "Yabaii Ch.",
+      "published_at": null,
+      "duration_seconds": 125,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "7bvs8dqrzAM",
+      "title": "Fuwawa wants to try GTA 6 with Moco-chan [Hololive/FuwaMoco]",
+      "channel_name": "Yabaii Ch.",
+      "published_at": null,
+      "duration_seconds": 134,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "DHcLrmlQbZU",
+      "title": "モコちゃんの近況について触れるフワ姉【ホロライブ切り抜き/FUWAMOCO/フワモコ】",
+      "channel_name": "たー【ホロライブわいわい切り抜きch】",
+      "published_at": null,
+      "duration_seconds": 213,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "EVZpvQQzGbE",
+      "title": "【歌回】《WHITE ALBUM》——cover by Fuwawa Abyssgard #whitealbum #whitealbum2 #fuwamoco #lilfwmc",
+      "channel_name": "為己[ためき]",
+      "published_at": null,
+      "duration_seconds": 275,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "P3mlCjnU_3Q",
+      "title": "ネリッサの巧妙なトラップに引っかかるフワワ【ホロライブ切り抜き/フワモコ/ネリッサ】",
+      "channel_name": "たー【ホロライブわいわい切り抜きch】",
+      "published_at": null,
+      "duration_seconds": 142,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "PIC8Zn5Kpao",
+      "title": "Mococo might not be able to perform at fes... but Fuwawa has something to say #hololive",
+      "channel_name": "Vtuber I Like Sub (VeeSub)",
+      "published_at": null,
+      "duration_seconds": 66,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "VdiKpQvvYWU",
+      "title": "Nerissa lured Fuwawa to touch her thigh [Hololive/FuwaMoco]",
+      "channel_name": "Yabaii Ch.",
+      "published_at": null,
+      "duration_seconds": 137,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "WFiOkR3eb8E",
+      "title": "🥺「Moco醬在哪裡?」、「好想念Moco醬」,🫂Fuwawa都能理解 觀眾不用特定說出來 Fuwawa才是最想要妹妹回來的人!🩵🩷 【FUWAMOCO】【hololive中文精華】",
+      "channel_name": "阿包包【 翻譯剪輯頻道 】",
+      "published_at": null,
+      "duration_seconds": 269,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "djFxOGEOGOY",
+      "title": "✨Mococo有在恢復!會久違的回家與父母過節!Fuwawa向觀眾更新一些近況消息與告知!🩵🩷 【FUWAMOCO】【hololive中文精華】",
+      "channel_name": "阿包包【 翻譯剪輯頻道 】",
+      "published_at": null,
+      "duration_seconds": 359,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "j38PWAfq52g",
+      "title": "【歌回】《WHITE ALBUM》——cover by Fuwawa Abyssgard #whitealbum #whitealbum2 #fuwamoco #lilfwmc",
+      "channel_name": "為己[ためき]",
+      "published_at": null,
+      "duration_seconds": 46,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "o8789HRIi1A",
+      "title": "Fuwawa misses Mococo more than anyone #hololive",
+      "channel_name": "Vtuber I Like Sub (VeeSub)",
+      "published_at": null,
+      "duration_seconds": 54,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "wR3xJ4riUrQ",
+      "title": "Fuwawa Explains Why She Hasn't Played GTA 6 Yet",
+      "channel_name": "VClips Ch",
+      "published_at": null,
+      "duration_seconds": 171,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w1-b002",
+  "source_generated_at": "2026-12-13T16:55:00Z"
+}

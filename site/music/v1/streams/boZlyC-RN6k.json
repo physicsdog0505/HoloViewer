@@ -1,0 +1,494 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "boZlyC-RN6k",
+  "channel_id": "UCuI_opAVX6qbxZY-a-AxFuQ",
+  "channel_name": "Koganei Niko",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【歌枠】寝る前にきいてね～【虎金妃笑虎】",
+  "published_at": "2025-08-19T15:48:07Z",
+  "duration_seconds": 7300,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Koganei Niko"
+  ],
+  "stream_summary_zh_tw": "本場為虎金妃笑虎於 2025 年 8 月 19 日深夜舉辦的睡前歌回，主題圍繞「夜晚」與「星空」。全場包含 21 首主歌單與 2 首安可曲共計 23 首歌曲，從〈ただ声一つ〉、〈真夜中のドア〉、〈夜に駆ける〉到 Aimer、amazarashi 與安可的 BUMP OF CHICKEN、THE BACK HORN 等曲目一氣呵成，期間穿插躲在衣櫥裡唱歌、高音飆唱與本週行程預告等輕鬆互動。",
+  "track_count": 23,
+  "playable_track_count": 23,
+  "talk_chapter_count": 12,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_1e7d7dd690",
+      "start_seconds": 263,
+      "end_seconds": 415,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ただ声一つ",
+      "title_canonical": "ただ声一つ",
+      "original_artist": "ロクデナシ",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_f629b460f2",
+      "start_seconds": 463,
+      "end_seconds": 708,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "生きるよすが",
+      "title_canonical": "生きるよすが",
+      "original_artist": "月詠み",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_fe9382a87d",
+      "start_seconds": 714,
+      "end_seconds": 1012,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "真夜中のドア",
+      "title_canonical": "真夜中のドア〜stay with me",
+      "original_artist": "松原みき",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_778b7787e9",
+      "start_seconds": 1067,
+      "end_seconds": 1277,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夜のピエロ",
+      "title_canonical": "夜のピエロ",
+      "original_artist": "Ado",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_c816ca5491",
+      "start_seconds": 1278,
+      "end_seconds": 1618,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "季節は次々シんでいく",
+      "title_canonical": "季節は次々死んでいく",
+      "original_artist": "amazarashi",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_84bc348d6c",
+      "start_seconds": 1732,
+      "end_seconds": 2067,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "スターライトパレード",
+      "title_canonical": "スターライトパレード",
+      "original_artist": "SEKAI NO OWARI",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_ccd57511e7",
+      "start_seconds": 2137,
+      "end_seconds": 2378,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "長く短い祭り",
+      "title_canonical": "長く短い祭り",
+      "original_artist": "椎名林檎",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_22dec4ef65",
+      "start_seconds": 2400,
+      "end_seconds": 2685,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "あなたの夜が明けるまで",
+      "title_canonical": "あなたの夜が明けるまで",
+      "original_artist": "傘村トータ",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_ec0387cf00",
+      "start_seconds": 2747,
+      "end_seconds": 2975,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "悪魔の子",
+      "title_canonical": "悪魔の子",
+      "original_artist": "ヒグチアイ",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_fb2acccbb3",
+      "start_seconds": 2984,
+      "end_seconds": 3255,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "orion",
+      "title_canonical": "orion",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_846754181c",
+      "start_seconds": 3319,
+      "end_seconds": 3600,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "スターライト",
+      "title_canonical": "スターライト",
+      "original_artist": "amazarashi",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_5a2c63ecbb",
+      "start_seconds": 3633,
+      "end_seconds": 3893,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夜に駆ける",
+      "title_canonical": "夜に駆ける",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_a73f6473b9",
+      "start_seconds": 3911,
+      "end_seconds": 4165,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "星屑ビーナス",
+      "title_canonical": "星屑ビーナス",
+      "original_artist": "Aimer",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_cd5c28c794",
+      "start_seconds": 4212,
+      "end_seconds": 4546,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "六等星の夜",
+      "title_canonical": "六等星の夜",
+      "original_artist": "Aimer",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_276c6f640f",
+      "start_seconds": 4549,
+      "end_seconds": 4830,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "三日月",
+      "title_canonical": "三日月",
+      "original_artist": "絢香",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_aeabb36ab6",
+      "start_seconds": 4827,
+      "end_seconds": 5094,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "秒針を噛む",
+      "title_canonical": "秒針を噛む",
+      "original_artist": "ずっと真夜中でいいのに。",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_8147b990c6",
+      "start_seconds": 5092,
+      "end_seconds": 5310,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "晩餐歌",
+      "title_canonical": "晩餐歌",
+      "original_artist": "tuki.",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_2bdf194a60",
+      "start_seconds": 5352,
+      "end_seconds": 5520,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "回る空うさぎ",
+      "title_canonical": "回る空うさぎ",
+      "original_artist": "Orangestar",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 19,
+      "song_id": "song_1605a413e1",
+      "start_seconds": 5564,
+      "end_seconds": 5817,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "べテルギウス",
+      "title_canonical": "ベテルギウス",
+      "original_artist": "優里",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 20,
+      "song_id": "song_7373eedc4f",
+      "start_seconds": 5844,
+      "end_seconds": 6178,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ギブス",
+      "title_canonical": "ギブス",
+      "original_artist": "椎名林檎",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 21,
+      "song_id": "song_be35b72e44",
+      "start_seconds": 6195,
+      "end_seconds": 6540,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Beautiful World",
+      "title_canonical": "Beautiful World",
+      "original_artist": "宇多田ヒカル",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 22,
+      "song_id": "song_dbc56562a0",
+      "start_seconds": 6543,
+      "end_seconds": 6822,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Aurora",
+      "title_canonical": "Aurora",
+      "original_artist": "BUMP OF CHICKEN",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": "アンコール",
+      "clips": []
+    },
+    {
+      "track_index": 23,
+      "song_id": "song_a124c981c8",
+      "start_seconds": 6826,
+      "end_seconds": 7141,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "美しい名前",
+      "title_canonical": "美しい名前",
+      "original_artist": "THE BACK HORN",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": "アンコール",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 263,
+      "title_zh_tw": "開場呼喊與待機互動",
+      "summary_zh_tw": "以充滿活力的開場歌聲與「虎金妃笑虎」自我介紹招呼展開深夜歌回，炒熱氣氛後準備進入第一首歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 415,
+      "end_seconds": 463,
+      "title_zh_tw": "自我介紹與衣櫥唱歌小插曲",
+      "summary_zh_tw": "唱完第一首後正式自我介紹，並笑著承認自己正躲在衣櫥裡唱歌，稱讚猜中的觀眾非常厲害。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1012,
+      "end_seconds": 1067,
+      "title_zh_tw": "深夜霓虹氛圍與練舞疲勞閒聊",
+      "summary_zh_tw": "表示選曲很有深夜霓虹燈光的氛圍，坦言今天跳了一整天舞相當疲憊，笑說越唱頭腦越放空、待會可能只會講出香蕉之類的詞。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1618,
+      "end_seconds": 1732,
+      "title_zh_tw": "嗆到插曲與初見觀眾自我介紹",
+      "summary_zh_tw": "唱到一半不小心嗆到咳嗽而連忙致歉，分享喝水時會把寶特瓶吸扁的小習慣，並向初見觀眾介紹自己是 FLOW GLOW 的搞笑擔當。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2067,
+      "end_seconds": 2137,
+      "title_zh_tw": "DJ 笑虎自嗨與腦袋當機發言",
+      "summary_zh_tw": "在演唱完〈スターライトパレード〉後自稱 DJ 向全世界告白，並笑說今晚思緒已經完全轉不動，請大家多多包涵。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2685,
+      "end_seconds": 2747,
+      "title_zh_tw": "夜色氛圍感想與黑化主題預告",
+      "summary_zh_tw": "分享結尾音準容易偏掉的小地方，接著表示想從這首唯美的歌一路切換成稍微黑化風格的曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 3255,
+      "end_seconds": 3319,
+      "title_zh_tw": "小二觀眾話題與暑假作息提醒",
+      "summary_zh_tw": "看到留言提到小學二年級觀眾而驚呼連連，笑著開玩笑要把對方介紹給其他成員，並溫柔叮嚀學生觀眾暑假也要早點睡覺寫作業。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 3893,
+      "end_seconds": 3911,
+      "title_zh_tw": "首次演唱〈夜に駆ける〉與不開冷氣唱歌",
+      "summary_zh_tw": "表示這是第一次在直播中演唱〈夜に駆ける〉，並提到因為開冷氣會有風切聲所以沒開冷氣唱，流汗反而覺得更有夏夜感。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 4165,
+      "end_seconds": 4212,
+      "title_zh_tw": "太熱開冷氣與差點失態的小插曲",
+      "summary_zh_tw": "剛才因太熱終於打開冷氣，唱完後開玩笑說差點吐出不該出現的東西而連忙致歉，並感謝新加入頻道的會員。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 5520,
+      "end_seconds": 5564,
+      "title_zh_tw": "高音飆唱後變成小狗的感想",
+      "summary_zh_tw": "笑稱〈回る空うさぎ〉音域太高讓自己唱到像小狗一樣，喘口氣後繼續下一首星空主題曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 5817,
+      "end_seconds": 5844,
+      "title_zh_tw": "吃冰塊掩蓋喉嚨咕嚕聲",
+      "summary_zh_tw": "被觀眾問到在吃什麼時大方回答是冰塊，笑說這是為了壓住喉嚨咕嚕聲的小聰明做法。",
+      "clips": []
+    },
+    {
+      "chapter_index": 12,
+      "start_seconds": 7141,
+      "end_seconds": 7299,
+      "title_zh_tw": "安可結束感想與本週行程預告",
+      "summary_zh_tw": "表示深夜歌回唱得非常盡興滿足，預告明天因團體收錄行程預計休台，週五會有晚酌直播，最後感謝訂閱與按讚並進入片尾冥想彩蛋。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w2-b012",
+  "source_generated_at": "2026-12-14T00:01:44Z"
+}

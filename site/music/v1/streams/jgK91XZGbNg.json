@@ -1,0 +1,158 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "jgK91XZGbNg",
+  "channel_id": "UCFTLzh12_nrtzqBPsTCqenA",
+  "channel_name": "Aki Rosenthal",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【16:00jst】歌枠リレーでLet's SING !! #ホロライブクリスマス【Hololive/Akirose】",
+  "published_at": "2020-12-25T07:34:00Z",
+  "duration_seconds": 1846,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Aki Rosenthal"
+  ],
+  "stream_summary_zh_tw": "亞綺·羅森塔爾於 2020 年聖誕節參與 Hololive 聖誕歌回接力，並交棒給夏色祭。整場先以乾杯開場，接連獻唱 VOCALOID、冬季戀曲與偶像應援歌，最後以應景的聖誕情歌劃下句點。",
+  "track_count": 5,
+  "playable_track_count": 5,
+  "talk_chapter_count": 6,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_7e9c37af2c",
+      "start_seconds": 117,
+      "end_seconds": 378,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "OSTER project feat. 初音ミク - ミラクルペイント",
+      "title_canonical": "ミラクルペイント",
+      "original_artist": "OSTER project feat. 初音ミク",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_a786db793c",
+      "start_seconds": 463,
+      "end_seconds": 737,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "広瀬香美 - promise",
+      "title_canonical": "promise",
+      "original_artist": "広瀬香美",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_eea4d23bd7",
+      "start_seconds": 770,
+      "end_seconds": 1039,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ももいろクローバーZ - ミライボウル",
+      "title_canonical": "ミライボウル",
+      "original_artist": "ももいろクローバーZ",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_b44eed1474",
+      "start_seconds": 1087,
+      "end_seconds": 1345,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "水瀬いのり - アイマイモコ",
+      "title_canonical": "アイマイモコ",
+      "original_artist": "水瀬いのり",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_99d70ae68b",
+      "start_seconds": 1413,
+      "end_seconds": 1760,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "back number - クリスマスソング",
+      "title_canonical": "クリスマスソング",
+      "original_artist": "back number",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 22,
+      "end_seconds": 117,
+      "title_zh_tw": "開場乾杯與聖誕接力問候",
+      "summary_zh_tw": "向觀眾舉杯慶祝聖誕節，並準備直接以歌曲揭開 30 分鐘接力序幕。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 380,
+      "end_seconds": 463,
+      "title_zh_tw": "聖誕禮物感想與冬曲預告",
+      "summary_zh_tw": "表示能和大家共度聖誕就是最棒的禮物，接著預告演唱經典冬季名曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 737,
+      "end_seconds": 770,
+      "title_zh_tw": "聊偶像原點與炒熱氣氛",
+      "summary_zh_tw": "表達對廣瀨香美歌曲的喜愛，並介紹自己偶像原點的桃色幸運草Z曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1039,
+      "end_seconds": 1087,
+      "title_zh_tw": "選曲花絮與心動系曲目",
+      "summary_zh_tw": "說明因找不到サンタさん伴奏而改選閃耀系曲目，並預告下一首心動情歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1345,
+      "end_seconds": 1413,
+      "title_zh_tw": "初唱感想與壓軸聖誕情歌",
+      "summary_zh_tw": "提到可能是首次在直播唱アイマイモコ，喝水後緊張地挑戰現場演唱クリスマスソング。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 1761,
+      "end_seconds": 1837,
+      "title_zh_tw": "結尾道別與交棒夏色祭",
+      "summary_zh_tw": "剛好準時唱完壓軸曲，向觀眾道別並引導大家前往夏色祭的直播間。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b094",
+  "source_generated_at": "2026-12-14T12:20:00Z"
+}

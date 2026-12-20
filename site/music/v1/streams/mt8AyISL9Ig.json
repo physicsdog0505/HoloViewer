@@ -1,0 +1,268 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "mt8AyISL9Ig",
+  "channel_id": "UCWQtYtq9EOB4-I5P-3fh8lA",
+  "channel_name": "Otonose Kanade",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【 3D LIVE 】The First Note【 #⁠音乃瀬奏生誕祭2025 】#hololiveDEV_IS #ReGLOSS",
+  "published_at": "2025-04-20T12:13:06Z",
+  "duration_seconds": 4330,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Otonose Kanade",
+    "Ichijou Ririka",
+    "Juufuutei Raden",
+    "Todoroki Hajime",
+    "AZKi",
+    "Kobo Kanaeru",
+    "Oozora Subaru",
+    "Shirogane Noel"
+  ],
+  "stream_summary_zh_tw": "本場為音乃瀬奏 3D 化後首次生日紀念演唱會《The First Note》，全長約 72 分鐘，共演出 11 首曲目。除了個人獨唱、吉他彈唱與清唱挑戰外，也邀請 ReGLOSS 成員（一條莉々華、儒烏風亭らでん、轟はじめ）、AZKi、Kobo Kanaeru，以及大空昴與白銀諾艾爾等嘉賓同台合唱。壓軸首次披露個人首張原創單曲〈GREATEST〉，並公布生日紀念周邊與 LINE 貼圖製作等重大消息。",
+  "track_count": 11,
+  "playable_track_count": 11,
+  "talk_chapter_count": 6,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_b6f6dbf16e",
+      "start_seconds": 364,
+      "end_seconds": 555,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "じょいふる / Joyful — 原唱：いきものがかり",
+      "title_canonical": "じょいふる",
+      "original_artist": "いきものがかり",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_5e82908a35",
+      "start_seconds": 750,
+      "end_seconds": 1010,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "群青讃歌 / Gunjo Sanka — 原唱：Eve",
+      "title_canonical": "群青讃歌",
+      "original_artist": "Eve",
+      "singers": [
+        "Otonose Kanade",
+        "Ichijou Ririka",
+        "Juufuutei Raden",
+        "Todoroki Hajime"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_ae893f2439",
+      "start_seconds": 1110,
+      "end_seconds": 1385,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ブレーメン / Bremen — 原唱：ヨルシカ",
+      "title_canonical": "ブレーメン",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Otonose Kanade",
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_04345dd2a7",
+      "start_seconds": 1400,
+      "end_seconds": 1680,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "奏 / Kanade — 原唱：スキマスイッチ（吉他伴奏 / Guitar）",
+      "title_canonical": "奏(かなで)",
+      "original_artist": "スキマスイッチ",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": "吉他自彈自唱",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_ed98b25c29",
+      "start_seconds": 1727,
+      "end_seconds": 1940,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "No title — 原唱：REOL",
+      "title_canonical": "No title",
+      "original_artist": "REOL",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_5b1696df26",
+      "start_seconds": 1983,
+      "end_seconds": 2172,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "BANG!!! — 原唱：EGOIST",
+      "title_canonical": "BANG!!!",
+      "original_artist": "EGOIST",
+      "singers": [
+        "Otonose Kanade",
+        "Kobo Kanaeru"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_54c755d0de",
+      "start_seconds": 2179,
+      "end_seconds": 2370,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ローリンガール / Rolling girl — 原唱：Wowaka",
+      "title_canonical": "ローリンガール",
+      "original_artist": "wowaka",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_1605a413e1",
+      "start_seconds": 2390,
+      "end_seconds": 2625,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ベテルギウス / Betelgeuse — 原唱：優里（清唱 / Acapella）",
+      "title_canonical": "ベテルギウス",
+      "original_artist": "優里",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": "清唱（Acapella）",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_74f415ce6f",
+      "start_seconds": 2635,
+      "end_seconds": 2890,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アカシア / Akacia — 原唱：BUMP OF CHICKEN",
+      "title_canonical": "アカシア",
+      "original_artist": "BUMP OF CHICKEN",
+      "singers": [
+        "Otonose Kanade",
+        "Oozora Subaru",
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_a63e85424d",
+      "start_seconds": 3212,
+      "end_seconds": 3495,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Beautiful — 原唱：Superfly",
+      "title_canonical": "Beautiful",
+      "original_artist": "Superfly",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_b8471ba6b5",
+      "start_seconds": 3550,
+      "end_seconds": 3778,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "GREATEST — 原唱：音乃瀬奏",
+      "title_canonical": "GREATEST",
+      "original_artist": "音乃瀬奏",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": "首張個人原創曲初披露",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 364,
+      "title_zh_tw": "開場動畫與登場準備",
+      "summary_zh_tw": "3D 生日紀念演唱會《The First Note》開場，音乃瀬奏登場與觀眾互動暖場，宣告演出正式揭開序幕。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 555,
+      "end_seconds": 750,
+      "title_zh_tw": "開場問候與 ReGLOSS 成員登場",
+      "summary_zh_tw": "完成開場曲後向觀眾打招呼，說明這是 3D 化後的首次生日紀念直播並預告最後有重大告知，隨後迎來一條莉々華、儒烏風亭らでん與轟はじめ三人驚喜登台。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1010,
+      "end_seconds": 1110,
+      "title_zh_tw": "ReGLOSS 祝賀與介紹下位嘉賓",
+      "summary_zh_tw": "ReGLOSS 成員各自自我介紹並送上生日祝福，音乃瀬奏感謝成員到場後，預告下一段嘉賓合唱並邀請大家一起喊 Call。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2890,
+      "end_seconds": 3212,
+      "title_zh_tw": "大空昴與白銀諾艾爾「媽媽組」祝賀談話",
+      "summary_zh_tw": "大空昴與白銀諾艾爾合唱〈アカシア〉後為音乃瀬奏獻上生日祝福，分享對她從初登場以來努力不懈的印象轉變與遊戲互動趣事，隨後將舞台交回給她進行個人獨唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 3495,
+      "end_seconds": 3550,
+      "title_zh_tw": "喝水小歇與最終曲目預告",
+      "summary_zh_tw": "唱完〈Beautiful〉後簡單喝水休息，趁著餘韻未散預告即將獻上本場壓軸曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 3778,
+      "end_seconds": 4330,
+      "title_zh_tw": "首張原創曲〈GREATEST〉介紹、周邊商品與重大告知",
+      "summary_zh_tw": "正式揭曉壓軸曲為首張個人原創曲〈GREATEST〉並預告凌晨上架發行，接著詳細介紹 2025 生日紀念周邊商品、LINE 貼圖製作決定、會限安可場時程，最後在「明天是星期一」的經典吐槽中歡樂道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w2-b023",
+  "source_generated_at": "2026-12-14T03:35:00Z"
+}

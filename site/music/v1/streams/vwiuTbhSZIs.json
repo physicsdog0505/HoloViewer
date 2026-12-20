@@ -1,0 +1,454 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "vwiuTbhSZIs",
+  "channel_id": "UC6eWCld0KwmyHFbAqK3V-Rw",
+  "channel_name": "Hakui Koyori",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】80万人目指して歌います！ #こより80万人 【博衣こより/ホロライブ】",
+  "published_at": "2023-01-06T14:22:26Z",
+  "duration_seconds": 13488,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Hakui Koyori"
+  ],
+  "stream_summary_zh_tw": "本場為博衣こより衝刺 YouTube 訂閱數 80 萬人的耐久歌回，前半至中段連續演唱 25 首經典動畫歌曲、Vocaloid 名曲、J-POP 與 hololive 成員原創曲，最終成功在歌回中達成 80 萬訂閱里程碑，後半段則進行感言分享與 Superchat 感謝雜談。",
+  "track_count": 25,
+  "playable_track_count": 25,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_ec60bc1d84",
+      "start_seconds": 445,
+      "end_seconds": 671,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Believe",
+      "title_canonical": "Believe",
+      "original_artist": "Folder5",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_bf8a36a912",
+      "start_seconds": 768,
+      "end_seconds": 1033,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "天体観測",
+      "title_canonical": "天体観測",
+      "original_artist": "BUMP OF CHICKEN",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_a65af6c04e",
+      "start_seconds": 1150,
+      "end_seconds": 1425,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "青春アミーゴ",
+      "title_canonical": "青春アミーゴ",
+      "original_artist": "修二と彰",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_5815ac902d",
+      "start_seconds": 1500,
+      "end_seconds": 1740,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Cry Baby",
+      "title_canonical": "Cry Baby",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_ef178c4249",
+      "start_seconds": 1875,
+      "end_seconds": 2060,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "グッバイ宣言",
+      "title_canonical": "グッバイ宣言",
+      "original_artist": "Chinozo",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_d081b08393",
+      "start_seconds": 2210,
+      "end_seconds": 2471,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Lemon",
+      "title_canonical": "Lemon",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_0029f1c9e8",
+      "start_seconds": 2540,
+      "end_seconds": 2744,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "KICK BACK",
+      "title_canonical": "KICK BACK",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_ec0387cf00",
+      "start_seconds": 2995,
+      "end_seconds": 3230,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "悪魔の子",
+      "title_canonical": "悪魔の子",
+      "original_artist": "ヒグチアイ",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_de031500d0",
+      "start_seconds": 3355,
+      "end_seconds": 3555,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シル・ヴ・プレジデント",
+      "title_canonical": "シル・ヴ・プレジデント",
+      "original_artist": "P丸様。",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_03b286c580",
+      "start_seconds": 3673,
+      "end_seconds": 3928,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "めざせポケモンマスター",
+      "title_canonical": "めざせポケモンマスター",
+      "original_artist": "松本梨香",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_aed98194d8",
+      "start_seconds": 4125,
+      "end_seconds": 4415,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "白日",
+      "title_canonical": "白日",
+      "original_artist": "King Gnu",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_44da0314cc",
+      "start_seconds": 4551,
+      "end_seconds": 4743,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ぽ",
+      "title_canonical": "ぽ",
+      "original_artist": "尾丸ポルカ",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": "搭配原曲MV挑戰演唱",
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_30fcce08ce",
+      "start_seconds": 4860,
+      "end_seconds": 5164,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "I’m Your Treasure Box ＊あなたは マリンせんちょうを たからばこからみつけた。",
+      "title_canonical": "I’m Your Treasure Box ＊あなたは マリンせんちょうを たからばこからみつけた。",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_7c72d765e9",
+      "start_seconds": 5300,
+      "end_seconds": 5535,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シャルル",
+      "title_canonical": "シャルル",
+      "original_artist": "バルーン",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_ecd4b2c830",
+      "start_seconds": 5800,
+      "end_seconds": 6066,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "命に嫌われている",
+      "title_canonical": "命に嫌われている",
+      "original_artist": "カンザキイオリ",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_01fa37e5d4",
+      "start_seconds": 6181,
+      "end_seconds": 6434,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "only my railgun",
+      "title_canonical": "only my railgun",
+      "original_artist": "fripSide",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_9f68d52f1d",
+      "start_seconds": 6667,
+      "end_seconds": 7026,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "たばこ",
+      "title_canonical": "たばこ",
+      "original_artist": "コレサワ",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_7df22f236a",
+      "start_seconds": 7130,
+      "end_seconds": 7381,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ぺこらんだむぶれいん！",
+      "title_canonical": "ぺこらんだむぶれいん！",
+      "original_artist": "兎田ぺこら",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 19,
+      "song_id": "song_a969969e10",
+      "start_seconds": 7692,
+      "end_seconds": 7947,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シュガーソングとビターステップ",
+      "title_canonical": "シュガーソングとビターステップ",
+      "original_artist": "UNISON SQUARE GARDEN",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 20,
+      "song_id": "song_a54fd96bcc",
+      "start_seconds": 8021,
+      "end_seconds": 8251,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "らいおんハート",
+      "title_canonical": "らいおんハート",
+      "original_artist": "SMAP",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 21,
+      "song_id": "song_42b7e0a3a6",
+      "start_seconds": 8280,
+      "end_seconds": 8511,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "恋",
+      "title_canonical": "恋",
+      "original_artist": "星野源",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 22,
+      "song_id": "song_4bdd38ed74",
+      "start_seconds": 8530,
+      "end_seconds": 8790,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "恋愛サーキュレーション",
+      "title_canonical": "恋愛サーキュレーション",
+      "original_artist": "千石撫子（花澤香菜）",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 23,
+      "song_id": "song_a3d9bfe0b1",
+      "start_seconds": 8860,
+      "end_seconds": 9131,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ブラック★ロックシューター",
+      "title_canonical": "ブラック★ロックシューター",
+      "original_artist": "supercell",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 24,
+      "song_id": "song_0a65581d56",
+      "start_seconds": 9160,
+      "end_seconds": 9372,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "乙女よ求めよQ.E.D.",
+      "title_canonical": "乙女よ求めよQ.E.D.",
+      "original_artist": "博衣こより",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 25,
+      "song_id": "song_5d718581c0",
+      "start_seconds": 9395,
+      "end_seconds": 9652,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ファンサ",
+      "title_canonical": "ファンサ",
+      "original_artist": "mona (HoneyWorks)",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 445,
+      "title_zh_tw": "開場問候與 80 萬訂閱耐久說明",
+      "summary_zh_tw": "向觀眾打招呼並說明本次以達成 80 萬訂閱為目標的歌回規劃，調整音效後準備開唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 9652,
+      "end_seconds": 10918,
+      "title_zh_tw": "達成 80 萬訂閱慶祝感言與中場休息",
+      "summary_zh_tw": "順利達成 80 萬訂閱後感動致謝，回顧近期活動與直播歷程，並進行短暫休息與喝水。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 10918,
+      "end_seconds": 13431,
+      "title_zh_tw": "Superchat 感謝與收尾雜談",
+      "summary_zh_tw": "逐一唱名感謝觀眾的 Superchat 與慶賀留言，期間提及網路緩衝狀況，最後預告後續行程並道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b029",
+  "source_generated_at": "2026-12-14T11:24:57Z"
+}

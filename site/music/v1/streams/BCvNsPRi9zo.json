@@ -1,0 +1,357 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "BCvNsPRi9zo",
+  "channel_id": "UCdn5BQ06XqgXoAxIhbqw5Rg",
+  "channel_name": "Shirakami Fubuki",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠も】ほのぼのSONG【ホロライブ/白上フブキ】",
+  "published_at": "2021-06-28T15:11:20Z",
+  "duration_seconds": 7316,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "partial_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Shirakami Fubuki"
+  ],
+  "stream_summary_zh_tw": "白上吹雪於 2021 年 6 月 28 日舉辦的「溫馨歌曲（ほのぼのSONG）」歌回直播。全場以舒緩溫暖的氛圍為主軸，前半段獻唱〈letter song〉、〈ヴィーナスとジーザス〉、〈プラチナ・ディスコ〉、〈回レ！雪月花〉、Every Little Thing〈キミノテ〉與〈輪舞-revolution〉；中後段帶來 YOASOBI〈やさしい彗星〉與〈夜に駆ける〉、米津玄師〈アイネクライネ〉、平井堅〈魔法って言っていいかな？〉、秦基博〈ひまわりの約束〉、〈世界はそれを愛と呼ぶんだぜ〉與〈秒針を噛む〉，最後以〈シル・ヴ・プレジデント〉及兩度挑戰的〈グッバイ宣言〉收尾。",
+  "track_count": 16,
+  "playable_track_count": 16,
+  "talk_chapter_count": 2,
+  "clip_count": 4,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_3eb477b1a4",
+      "start_seconds": 398,
+      "end_seconds": 560,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "letter song",
+      "title_canonical": "letter song",
+      "original_artist": "doriko",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": "a cappella 1st verse",
+      "clips": [
+        {
+          "clip_video_id": "bsMiHEg_0-E",
+          "title": "【MMD】Letter Song【白上フブキ】【歌詞中文翻譯】",
+          "channel_name": "Fir3k0",
+          "published_at": null,
+          "duration_seconds": 339,
+          "source_start_seconds": 398,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "yJ9N88sVMO8",
+          "title": "【Fan made】Letter Song (cover by 白上フブキ)【自作PV】",
+          "channel_name": "なぞなぞ仮面",
+          "published_at": null,
+          "duration_seconds": 108,
+          "source_start_seconds": 398,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_20d6a25e73",
+      "start_seconds": 667,
+      "end_seconds": 866,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ヴィーナスとジーザス",
+      "title_canonical": "ヴィーナスとジーザス",
+      "original_artist": "やくしまるえつこ",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_c80976f0e6",
+      "start_seconds": 1087,
+      "end_seconds": 1171,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "プラチナ・ディスコ",
+      "title_canonical": "プラチナ・ディスコ",
+      "original_artist": "阿良々木月火 (井口裕香)",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": "a cappella 1st verse",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_3caa8805f5",
+      "start_seconds": 1321,
+      "end_seconds": 1428,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "回レ！雪月花",
+      "title_canonical": "回レ！雪月花",
+      "original_artist": "歌組雪月花",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": "1st verse",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_a5f84f9dfd",
+      "start_seconds": 1605,
+      "end_seconds": 1882,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "キミノテ",
+      "title_canonical": "キミノテ",
+      "original_artist": "Every Little Thing",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_454a6a6bb1",
+      "start_seconds": 1965,
+      "end_seconds": 2202,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "輪舞-revolution",
+      "title_canonical": "輪舞-revolution",
+      "original_artist": "奥井雅美",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_3a913b9f87",
+      "start_seconds": 2336,
+      "end_seconds": 2562,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "やさしい彗星",
+      "title_canonical": "やさしい彗星",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_68269379c2",
+      "start_seconds": 2789,
+      "end_seconds": 3081,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "アイネクライネ",
+      "title_canonical": "アイネクライネ",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_5a2c63ecbb",
+      "start_seconds": 3219,
+      "end_seconds": 3487,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "夜に駆ける",
+      "title_canonical": "夜に駆ける",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_35e132fca6",
+      "start_seconds": 3606,
+      "end_seconds": 3857,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "魔法って言っていいかな？",
+      "title_canonical": "魔法って言っていいかな？",
+      "original_artist": "平井堅",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_fa2f74e440",
+      "start_seconds": 4015,
+      "end_seconds": 4304,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ひまわりの約束",
+      "title_canonical": "ひまわりの約束",
+      "original_artist": "秦基博",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_9018514475",
+      "start_seconds": 4424,
+      "end_seconds": 4670,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "世界はそれを愛と呼ぶんだぜ",
+      "title_canonical": "世界はそれを愛と呼ぶんだぜ",
+      "original_artist": "サンボマスター",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_aeabb36ab6",
+      "start_seconds": 4870,
+      "end_seconds": 5099,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "秒針を噛む",
+      "title_canonical": "秒針を噛む",
+      "original_artist": "ずっと真夜中でいいのに。",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_de031500d0",
+      "start_seconds": 5645,
+      "end_seconds": 5817,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "シル・ヴ・プレジデント",
+      "title_canonical": "シル・ヴ・プレジデント",
+      "original_artist": "P丸様。",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "b7eLow8nJZ8",
+          "title": "【赤井はあと/夏色まつり/白上フブキ】1期生の3人でシル・ヴ・プレジデント【ホロライブ切り抜き】",
+          "channel_name": "Another One",
+          "published_at": null,
+          "duration_seconds": 194,
+          "source_start_seconds": 5645,
+          "attach_type": "track",
+          "track_index": 14,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_ef178c4249",
+      "start_seconds": 5947,
+      "end_seconds": 6234,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "グッバイ宣言",
+      "title_canonical": "グッバイ宣言",
+      "original_artist": "Chinozo",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_ef178c4249",
+      "start_seconds": 7068,
+      "end_seconds": 7300,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "グッバイ宣言",
+      "title_canonical": "グッバイ宣言",
+      "original_artist": "Chinozo",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": "encore / retake",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 398,
+      "title_zh_tw": "開場問候與歌回主題說明",
+      "summary_zh_tw": "以輕鬆溫柔的氣氛開場，與觀眾閒聊今日選曲風格與近況。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 6234,
+      "end_seconds": 7068,
+      "title_zh_tw": "歌後雜談與準備安可",
+      "summary_zh_tw": "唱完本篇最後一首〈グッバイ宣言〉後與觀眾聊天休息，決定再挑戰一次作為安可收尾。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "oqeNQ_aX1TQ",
+      "title": "【Fan made】グッバイ宣言 (cover by 白上フブキ)【自作PV】",
+      "channel_name": "なぞなぞ仮面",
+      "published_at": null,
+      "duration_seconds": 170,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b077",
+  "source_generated_at": "2026-12-14T09:50:00Z"
+}

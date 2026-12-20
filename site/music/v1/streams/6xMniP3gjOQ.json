@@ -1,0 +1,134 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "6xMniP3gjOQ",
+  "channel_id": "UCFTLzh12_nrtzqBPsTCqenA",
+  "channel_name": "Aki Rosenthal",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌謡曲縛り歌枠】第11夜 | スナックアキロゼの #火曜に歌謡曲 /Japanese old CITY POP【Aki Rosenthal/ホロライブ】",
+  "published_at": "2022-11-08T15:23:38Z",
+  "duration_seconds": 3797,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Aki Rosenthal"
+  ],
+  "stream_summary_zh_tw": "アキ・ローゼンタール（Aki Rosenthal）於「スナックアキロゼ」第11夜進行昭和歌謠曲與日本懷舊 City Pop 主題歌回。本場共演唱 4 首經典歌謠曲，期間穿插攝影機修復進度、皆既月食觀星與冬季露營話題，並於直播中段即時關閉 DVR 設定與分享新任經紀人交接近況。",
+  "track_count": 4,
+  "playable_track_count": 4,
+  "talk_chapter_count": 5,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_9c3ce2f990",
+      "start_seconds": 736,
+      "end_seconds": 927,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "年下の男の子",
+      "title_canonical": "年下の男の子",
+      "original_artist": "キャンディーズ",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": "開頭試播誤放伴奏尾段後重頭演唱",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_11bc348783",
+      "start_seconds": 1495,
+      "end_seconds": 1752,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ETERNAL WIND",
+      "title_canonical": "ETERNAL WIND〜ほほえみは光る風の中〜",
+      "original_artist": "森口博子",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": "復仇曲目",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_65c7fe4c97",
+      "start_seconds": 2364,
+      "end_seconds": 2574,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "つぐない",
+      "title_canonical": "つぐない",
+      "original_artist": "テレサ・テン",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": "初披露曲目",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_48a25eb4b0",
+      "start_seconds": 3165,
+      "end_seconds": 3352,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "少女A",
+      "title_canonical": "少女A",
+      "original_artist": "中森明菜",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": "初披露曲目",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 736,
+      "title_zh_tw": "開場與乾杯雜談",
+      "summary_zh_tw": "以「スナックアキロゼ」媽媽桑身分開場乾杯，說明攝影機故障已修復、提及 hololive 3rd fes. 藍光與新曲「仕入れ」授權申請延遲的狀況。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 927,
+      "end_seconds": 1495,
+      "title_zh_tw": "歌後互動與動畫歌話題",
+      "summary_zh_tw": "感謝觀眾點歌與生日祝福，談及懷舊動畫歌與自身單線程遊戲習慣，並準備下一首復仇曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1752,
+      "end_seconds": 2364,
+      "title_zh_tw": "皆既月食與冬季露營話題",
+      "summary_zh_tw": "分享觀看皆既月食直播的感想、購買天體望遠鏡拍星空的經驗，以及冬季露營的計畫與趣事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2574,
+      "end_seconds": 3165,
+      "title_zh_tw": "新任經紀人與 DVR 設定調整",
+      "summary_zh_tw": "分享新任經紀人交接近況，現場調整 YouTube 直播 DVR 開關設定，並向經紀人詢問推出歌謠曲翻唱專輯的可能性。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 3352,
+      "end_seconds": 3797,
+      "title_zh_tw": "結尾雜談與道別",
+      "summary_zh_tw": "收到經紀人正面回覆後感謝觀眾支持，朗讀部分 Super Chat 並預告稍後突擊直播，最後向觀眾道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b035",
+  "source_generated_at": "2026-12-14T06:05:00Z"
+}

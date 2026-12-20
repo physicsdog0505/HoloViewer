@@ -1,0 +1,200 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "ncjFI9Kfhao",
+  "channel_id": "UCMGfV7TVTmHhEErVJg1oHBQ",
+  "channel_name": "Hiodoshi Ao",
+  "group": "DEV_IS",
+  "member_status": "graduated",
+  "title": "【火威青x宝鐘マリン 】歌青マリ【コラボ歌枠／KARAOKE】#hololiveDEV_IS #ReGLOSS",
+  "published_at": "2024-06-23T13:18:03Z",
+  "duration_seconds": 4248,
+  "category": "collab_karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "火威青",
+    "宝鐘マリン"
+  ],
+  "stream_summary_zh_tw": "火威青與宝鐘マリン的連動歌回「歌青マリ」，兩人在熱鬧搞笑的互動氛圍中合唱了〈めざせポケモンマスター〉、〈アイドル〉、〈Bling-Bang-Bang-Born〉、〈トウキョウ・シャンディ・ランデヴ〉、〈女々しくて〉、〈チューリングラブ feat.Sou〉、〈I’m Your Treasure Box ＊あなたは マリンせんちょうを たからばこからみつけた。〉、〈瞬間ハートビート〉與〈バラライカ〉共 9 首歌曲。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_03b286c580",
+      "start_seconds": 760,
+      "end_seconds": 990,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "めざせポケモンマスター",
+      "title_canonical": "めざせポケモンマスター",
+      "original_artist": "松本梨香",
+      "singers": [
+        "火威青",
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_561cfeab3f",
+      "start_seconds": 1131,
+      "end_seconds": 1330,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "アイドル",
+      "title_canonical": "アイドル",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "火威青",
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_a60f25e5e5",
+      "start_seconds": 1385,
+      "end_seconds": 1550,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Bling-Bang-Bang-Born",
+      "title_canonical": "Bling-Bang-Bang-Born",
+      "original_artist": "Creepy Nuts",
+      "singers": [
+        "火威青",
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_4510d546ce",
+      "start_seconds": 1765,
+      "end_seconds": 1932,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "トウキョウ・シャンディ・ランデヴ",
+      "title_canonical": "トウキョウ・シャンディ・ランデヴ",
+      "original_artist": "MAISONdes",
+      "singers": [
+        "火威青",
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_c607610847",
+      "start_seconds": 1975,
+      "end_seconds": 2203,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "女々しくて",
+      "title_canonical": "女々しくて",
+      "original_artist": "ゴールデンボンバー",
+      "singers": [
+        "火威青",
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_f2e8a6ccca",
+      "start_seconds": 2335,
+      "end_seconds": 2525,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "チューリングラブ feat.Sou",
+      "title_canonical": "チューリングラブ feat.Sou",
+      "original_artist": "ナナヲアカリ",
+      "singers": [
+        "火威青",
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_30fcce08ce",
+      "start_seconds": 2854,
+      "end_seconds": 3095,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "I’m Your Treasure Box ＊あなたは マリンせんちょうを たからばこからみつけた。",
+      "title_canonical": "I’m Your Treasure Box ＊あなたは マリンせんちょうを たからばこからみつけた。",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "火威青",
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_c34d85feb4",
+      "start_seconds": 3295,
+      "end_seconds": 3470,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "瞬間ハートビート",
+      "title_canonical": "瞬間ハートビート",
+      "original_artist": "ReGLOSS",
+      "singers": [
+        "火威青",
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_b155433617",
+      "start_seconds": 3904,
+      "end_seconds": 4100,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "バラライカ",
+      "title_canonical": "バラライカ",
+      "original_artist": "月島きらり starring 久住小春 (モーニング娘。)",
+      "singers": [
+        "火威青",
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 760,
+      "title_zh_tw": "開場趣味漫才與連動背景介紹",
+      "summary_zh_tw": "火威青與宝鐘マリン進行搞笑開場對話，介紹本次連動歌回契機。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 4100,
+      "end_seconds": 4248,
+      "title_zh_tw": "結尾感想與漫才收尾",
+      "summary_zh_tw": "兩人分享本次合唱感想並以搞笑漫才橋段結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w3-b015",
+  "source_generated_at": "2026-12-14T05:40:00Z"
+}

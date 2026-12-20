@@ -1,0 +1,266 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "sd7DqGJIUR8",
+  "channel_id": "UCvInZx9h3jC2JzsIzoOebWg",
+  "channel_name": "Shiranui Flare",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】歌いたい気分！告知もする！🎤Let's karaoke【ホロライブ/不知火フレア】",
+  "published_at": "2020-12-17T11:19:56Z",
+  "duration_seconds": 7585,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Shiranui Flare"
+  ],
+  "stream_summary_zh_tw": "不知火芙蕾雅的夜晚歌回直播，演唱多首經典動畫主題曲與VOCALOID名曲，並在後半段向觀眾進行告知與雜談，最後以安可曲《Grip!》溫馨收尾。",
+  "track_count": 12,
+  "playable_track_count": 12,
+  "talk_chapter_count": 2,
+  "clip_count": 2,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_297fedf4ca",
+      "start_seconds": 355,
+      "end_seconds": 511,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ignited -イグナイテッド-",
+      "title_canonical": "ignited -イグナイテッド-",
+      "original_artist": "T.M.Revolution",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_01fa37e5d4",
+      "start_seconds": 621,
+      "end_seconds": 844,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "only my railgun",
+      "title_canonical": "only my railgun",
+      "original_artist": "fripSide",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_1026e774d4",
+      "start_seconds": 930,
+      "end_seconds": 1117,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "リライト",
+      "title_canonical": "リライト",
+      "original_artist": "ASIAN KUNG-FU GENERATION",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_222eb3cfdb",
+      "start_seconds": 1156,
+      "end_seconds": 1420,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シザーハンズ",
+      "title_canonical": "シザーハンズ",
+      "original_artist": "Nem feat. 初音ミク",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_0bd6a97b93",
+      "start_seconds": 1507,
+      "end_seconds": 1673,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "CHA-LA HEAD-CHA-LA",
+      "title_canonical": "CHA-LA HEAD-CHA-LA",
+      "original_artist": "影山ヒロノブ",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_ec60bc1d84",
+      "start_seconds": 1784,
+      "end_seconds": 1961,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Believe",
+      "title_canonical": "Believe",
+      "original_artist": "Folder5",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_be9132c6fa",
+      "start_seconds": 2022,
+      "end_seconds": 2259,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "残酷な天使のテーゼ",
+      "title_canonical": "残酷な天使のテーゼ",
+      "original_artist": "高橋洋子",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_fbb69f85a0",
+      "start_seconds": 2362,
+      "end_seconds": 2538,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ブリキノダンス",
+      "title_canonical": "ブリキノダンス",
+      "original_artist": "日向電工",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "69eD2ZfyRys",
+          "title": "半年ぶりのブリキノダンス【不知火フレア】",
+          "channel_name": "ERAN",
+          "published_at": null,
+          "duration_seconds": 118,
+          "source_start_seconds": 2362,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_b661626370",
+      "start_seconds": 2590,
+      "end_seconds": 2812,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夢日和",
+      "title_canonical": "夢日和",
+      "original_artist": "島谷ひとみ",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_711688ee7e",
+      "start_seconds": 2866,
+      "end_seconds": 3140,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "プラネタリウム",
+      "title_canonical": "プラネタリウム",
+      "original_artist": "大塚愛",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_a895f360b6",
+      "start_seconds": 3313,
+      "end_seconds": 3577,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Change the World",
+      "title_canonical": "Change the World",
+      "original_artist": "V6",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_9bddc63cd4",
+      "start_seconds": 3823,
+      "end_seconds": 4061,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Grip!",
+      "title_canonical": "Grip!",
+      "original_artist": "Every Little Thing",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": "encore",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 354,
+      "title_zh_tw": "開場問候與暖身閒聊",
+      "summary_zh_tw": "不知火芙蕾雅與觀眾打招呼，說明本次歌回心情與後半段告知預告。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 4062,
+      "end_seconds": 7585,
+      "title_zh_tw": "重要告知與後半段雜談",
+      "summary_zh_tw": "演唱結束後進行重要活動告知，並與觀眾互動聊天直至直播結束。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "4mPWNQpmuwY",
+      "title": "【ホロライブ】大量のトマトに困惑する不知火フレアちゃん【不知火フレア】",
+      "channel_name": "TaGの推し事部屋",
+      "published_at": null,
+      "duration_seconds": 100,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b096",
+  "source_generated_at": "2026-12-14T10:50:00Z"
+}

@@ -1,0 +1,326 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "-n4BCUUdzJU",
+  "channel_id": "UCAWSyEs_Io8MtpY3m-zqILA",
+  "channel_name": "Momosuzu Nene",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【 歌枠 】知ってる曲しかない！！！！！！！【 桃鈴ねね / hololive 】#桃鈴ねね生配信",
+  "published_at": "2024-11-19T11:25:10Z",
+  "duration_seconds": 6421,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "partial_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "桃鈴ねね"
+  ],
+  "stream_summary_zh_tw": "桃鈴ねね的歌回直播，演唱〈空色デイズ〉、〈POP IN 2〉、〈阿修羅ちゃん〉、〈メルト〉、〈紅蓮華〉、〈Don't say \"lazy\"〉與〈ピエロ〉等 15 首已確認曲目。",
+  "track_count": 15,
+  "playable_track_count": 15,
+  "talk_chapter_count": 2,
+  "clip_count": 3,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_aaa2cb58a6",
+      "start_seconds": 330,
+      "end_seconds": 550,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "空色デイズ",
+      "title_canonical": "空色デイズ",
+      "original_artist": "中川翔子",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_b985ff59d0",
+      "start_seconds": 660,
+      "end_seconds": 921,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "POP IN 2",
+      "title_canonical": "POP IN 2",
+      "original_artist": "B小町",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_a16a479c41",
+      "start_seconds": 968,
+      "end_seconds": 1100,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "モエチャッカファイア",
+      "title_canonical": "モエチャッカファイア",
+      "original_artist": "弌誠",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_53aee4a75d",
+      "start_seconds": 1160,
+      "end_seconds": 1345,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "吉原ラメント",
+      "title_canonical": "吉原ラメント",
+      "original_artist": "亜沙 feat. 重音テト",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_8031123137",
+      "start_seconds": 1447,
+      "end_seconds": 1617,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "阿修羅ちゃん",
+      "title_canonical": "阿修羅ちゃん",
+      "original_artist": "Ado",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_36296c25d3",
+      "start_seconds": 1727,
+      "end_seconds": 1960,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "メルト",
+      "title_canonical": "メルト",
+      "original_artist": "supercell feat. 初音ミク",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_631bfeae28",
+      "start_seconds": 2084,
+      "end_seconds": 2270,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "マトリョシカ",
+      "title_canonical": "マトリョシカ",
+      "original_artist": "ハチ feat. 初音ミク・GUMI",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_4dc526b546",
+      "start_seconds": 2426,
+      "end_seconds": 2662,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "紅蓮華",
+      "title_canonical": "紅蓮華",
+      "original_artist": "LiSA",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_f8b5aa6e41",
+      "start_seconds": 2807,
+      "end_seconds": 3063,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "マリーゴールド",
+      "title_canonical": "マリーゴールド",
+      "original_artist": "あいみょん",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_2c4da3a778",
+      "start_seconds": 3161,
+      "end_seconds": 3415,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Don't say \"lazy\"",
+      "title_canonical": "Don't say \"lazy\"",
+      "original_artist": "桜高軽音部",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_2367c6bf2b",
+      "start_seconds": 3511,
+      "end_seconds": 3730,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "サムライハート (Some Like It Hot!!)",
+      "title_canonical": "サムライハート (Some Like It Hot!!)",
+      "original_artist": "SPYAIR",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_78efad82d5",
+      "start_seconds": 3860,
+      "end_seconds": 4153,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ODDS&ENDS",
+      "title_canonical": "ODDS&ENDS",
+      "original_artist": "ryo(supercell) feat. 初音ミク",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_7a1f83d86d",
+      "start_seconds": 4232,
+      "end_seconds": 4470,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "こちら、幸福安心委員会です。",
+      "title_canonical": "こちら、幸福安心委員会です。",
+      "original_artist": "うたたP feat. 初音ミク",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_a04f560797",
+      "start_seconds": 4627,
+      "end_seconds": 4881,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "名前のない怪物",
+      "title_canonical": "名前のない怪物",
+      "original_artist": "EGOIST",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_b4004e89dd",
+      "start_seconds": 5610,
+      "end_seconds": 5866,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ピエロ",
+      "title_canonical": "ピエロ",
+      "original_artist": "KEI feat. 初音ミク",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 330,
+      "title_zh_tw": "開場問候",
+      "summary_zh_tw": "開場與觀眾問候並準備開始唱歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 5866,
+      "end_seconds": 6420,
+      "title_zh_tw": "歌後雜談與道別",
+      "summary_zh_tw": "演唱結束後與觀眾聊天互動並結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "CGF0Qe3jr8Y",
+      "title": "Nene got Bullied by her Chat and Her Reaction was Hilarious【Hololive / Momosuzu Nene】",
+      "channel_name": "Cayo Ch. カヨレオ",
+      "published_at": null,
+      "duration_seconds": 295,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "CelvHaVlxds",
+      "title": "減り続けるチャンネル登録者に対し決死の圧がけで全力阻止する桃鈴ねね【ホロライブ/ホロライブ切り抜き】",
+      "channel_name": "ホロライブの部屋【切り抜きch】",
+      "published_at": null,
+      "duration_seconds": 318,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "vQ9TVbubBE4",
+      "title": "Nene gets excited or disappointed over the fluctuations in her subscriber count.",
+      "channel_name": "Hololive in English and Japanese",
+      "published_at": null,
+      "duration_seconds": 258,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w3-b006",
+  "source_generated_at": "2026-12-13T19:52:00Z"
+}

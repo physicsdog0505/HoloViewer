@@ -1,0 +1,527 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "2Y5uFZllX8o",
+  "channel_id": "UC8rcEBzJSleTkf_-agPM20g",
+  "channel_name": "IRyS",
+  "group": "EN",
+  "member_status": "active",
+  "title": "【Karaoke!!】It's my favorite time of the week!",
+  "published_at": "2021-09-25T06:46:36Z",
+  "duration_seconds": 9135,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "IRyS"
+  ],
+  "stream_summary_zh_tw": "IRyS 的例行留檔歌回，全場共演唱 11 首日語動畫與流行歌曲。選曲橫跨各世代經典動畫主題曲，包含《機動戰士鋼彈 SEED》的《INVOKE》、《鋼之鍊金術師》的《メリッサ》、《鄰家女孩》的《タッチ》、《我的英雄學院》的《ピースサイン》、《Code Geass》的《COLORS》、《紫羅蘭永恆花園》的《Sincerely》以及《美少女戰士》的《ムーンライト伝説》等，後段則演唱《KING》與《星間飛行》作為壓軸，之後進行約 47 分鐘的超級留言讀信。",
+  "track_count": 11,
+  "playable_track_count": 11,
+  "talk_chapter_count": 12,
+  "clip_count": 17,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_01de4237c4",
+      "start_seconds": 560,
+      "end_seconds": 800,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "INVOKE",
+      "title_canonical": "INVOKE-インヴォーク-",
+      "original_artist": "T.M.Revolution",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_a786db793c",
+      "start_seconds": 1111,
+      "end_seconds": 1400,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "promise",
+      "title_canonical": "promise",
+      "original_artist": "広瀬香美",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_d1886bcc4c",
+      "start_seconds": 1707,
+      "end_seconds": 1954,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "メリッサ",
+      "title_canonical": "メリッサ",
+      "original_artist": "ポルノグラフィティ",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_dd99a1863e",
+      "start_seconds": 2152,
+      "end_seconds": 2352,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "タッチ",
+      "title_canonical": "タッチ",
+      "original_artist": "岩崎良美",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_cffe91abef",
+      "start_seconds": 2663,
+      "end_seconds": 2965,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ピースサイン",
+      "title_canonical": "ピースサイン",
+      "original_artist": "米津玄師",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "M3_QKx9XH-M",
+          "title": "IRyS sings Peace Sign by Kenshi Yonezu",
+          "channel_name": "Myth CH",
+          "published_at": null,
+          "duration_seconds": 239,
+          "source_start_seconds": 2663,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_f42aea4ace",
+      "start_seconds": 3282,
+      "end_seconds": 3485,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "COLORS",
+      "title_canonical": "COLORS",
+      "original_artist": "FLOW",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "_34C1QNf90k",
+          "title": "IRyS sings Colors by FLOW",
+          "channel_name": "Myth CH",
+          "published_at": null,
+          "duration_seconds": 225,
+          "source_start_seconds": 3282,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_736446eedb",
+      "start_seconds": 3743,
+      "end_seconds": 4010,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "撲殺天使ドクロちゃん",
+      "title_canonical": "撲殺天使ドクロちゃん",
+      "original_artist": "ドクロちゃん（千葉紗子）",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_1dce9d0434",
+      "start_seconds": 4482,
+      "end_seconds": 4756,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Sincerely",
+      "title_canonical": "Sincerely",
+      "original_artist": "TRUE",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_c9a04e32da",
+      "start_seconds": 4995,
+      "end_seconds": 5182,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ムーンライト伝説",
+      "title_canonical": "ムーンライト伝説",
+      "original_artist": "DALI",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_637e72c3eb",
+      "start_seconds": 5555,
+      "end_seconds": 5750,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "KING",
+      "title_canonical": "KING",
+      "original_artist": "Kanaria",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "UpFF9V1iIxU",
+          "title": "『Hololive EN組 - IRyS 歌回 』KING - Kanaria【中日字幕】",
+          "channel_name": "繆君『HololiveEN翻譯與精華』",
+          "published_at": null,
+          "duration_seconds": 134,
+          "source_start_seconds": 5555,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "bF6yV7i27rY",
+          "title": "IRyS sings KING by Kanaria",
+          "channel_name": "Myth CH",
+          "published_at": null,
+          "duration_seconds": 139,
+          "source_start_seconds": 5555,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_8ba2729f1e",
+      "start_seconds": 5915,
+      "end_seconds": 6215,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "星間飛行",
+      "title_canonical": "星間飛行",
+      "original_artist": "ランカ・リー＝中島愛",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 560,
+      "title_zh_tw": "開場問候與歌回準備",
+      "summary_zh_tw": "向 IRyStocrats 打招呼，分享一週中最期待的歌回時光並調整伴奏與麥克風。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 800,
+      "end_seconds": 1111,
+      "title_zh_tw": "曲間雜談：鋼彈 SEED 回憶與熱身",
+      "summary_zh_tw": "聊《INVOKE》的熱血感與高音表現，接著準備冬日經典《promise》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1400,
+      "end_seconds": 1707,
+      "title_zh_tw": "曲間雜談：聊《promise》迷因與準備《メリッサ》",
+      "summary_zh_tw": "笑聊網路迷因與高音挑戰，接著挑選《鋼之鍊金術師》經典主題曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1954,
+      "end_seconds": 2152,
+      "title_zh_tw": "曲間雜談：進入懷舊動畫曲",
+      "summary_zh_tw": "喝水休息後挑選經典棒球動畫《鄰家女孩》主題曲《タッチ》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2352,
+      "end_seconds": 2663,
+      "title_zh_tw": "曲間雜談：切換現代熱血動畫曲",
+      "summary_zh_tw": "與聊天室互動後準備演唱米津玄師的《ピースサイン》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2965,
+      "end_seconds": 3282,
+      "title_zh_tw": "曲間雜談：聊《我的英雄學院》與準備 FLOW",
+      "summary_zh_tw": "分享對作品的喜愛並調整喉嚨，接著演唱《COLORS》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 3485,
+      "end_seconds": 3743,
+      "title_zh_tw": "曲間雜談：趣味洗腦動畫曲挑戰",
+      "summary_zh_tw": "笑稱接下來是一首氣氛反差很大的可愛電波曲《撲殺天使ドクロちゃん》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 4010,
+      "end_seconds": 4482,
+      "title_zh_tw": "中場休息與感性曲風切換",
+      "summary_zh_tw": "唱完電波曲後稍作休息，改以溫柔抒情嗓音準備《Sincerely》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 4756,
+      "end_seconds": 4995,
+      "title_zh_tw": "曲間雜談：經典少女動畫名曲",
+      "summary_zh_tw": "回味《紫羅蘭永恆花園》的感動後，挑選《美少女戰士》的《ムーンライト伝説》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 5182,
+      "end_seconds": 5555,
+      "title_zh_tw": "曲間雜談：準備《KING》",
+      "summary_zh_tw": "休息喝水並與聊天室聊天後，進入 VOCALOID 人氣曲《KING》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 5750,
+      "end_seconds": 5915,
+      "title_zh_tw": "曲間雜談：宣布最終曲《星間飛行》",
+      "summary_zh_tw": "預告最後一首以可愛偶像曲《星間飛行》作結。",
+      "clips": []
+    },
+    {
+      "chapter_index": 12,
+      "start_seconds": 6215,
+      "end_seconds": 9134,
+      "title_zh_tw": "超級留言感謝與結尾雜談",
+      "summary_zh_tw": "歌唱部分結束後進行長篇超級留言讀信與觀眾互動，最後道別收播。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "0I68Z4WEYLs",
+      "title": "LA TÍPICA FRASE DE IRyS CUANDO LE DICEN ENCORE|Hololive EN|[Sub. Español]",
+      "channel_name": "Heterochromia",
+      "published_at": null,
+      "duration_seconds": 203,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "5h5nrLiMYnc",
+      "title": "IRyS gets a Kronii moment",
+      "channel_name": "Holozilla",
+      "published_at": null,
+      "duration_seconds": 61,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "885PNG1trEc",
+      "title": "FREE OUR SODA NEPHILIM!!",
+      "channel_name": "Myth CH",
+      "published_at": null,
+      "duration_seconds": 89,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Rza3eTjNCf0",
+      "title": "IRyS No Hoe For You. Both POV / Hololive EN",
+      "channel_name": "Holozilla",
+      "published_at": null,
+      "duration_seconds": 69,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Ty6-nvnl1H0",
+      "title": "\"Я Айрис. Мне 8 лет\"【HololiveEN  | Hololive RU SUB】",
+      "channel_name": "tba543f87",
+      "published_at": null,
+      "duration_seconds": 27,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "WviJy9a4AP8",
+      "title": "IRyS的角是可以拆掉的嗎? 切除之後還能再生? 折角大師興奮中! [IRyS][vtuber/hololive/中文翻譯]",
+      "channel_name": "Ppacppc",
+      "published_at": null,
+      "duration_seconds": 150,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "bsWxLi937Rk",
+      "title": "八歲的IRyS跟大家打招呼!【IRyS/HololiveEN】【hololive中文】",
+      "channel_name": "猴樓燒肉",
+      "published_at": null,
+      "duration_seconds": 104,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "e3PTbhs0g5s",
+      "title": "IRyS' Melons Are Superior Than Berries / Hololive EN",
+      "channel_name": "Holozilla",
+      "published_at": null,
+      "duration_seconds": 120,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "j5-OpM35srY",
+      "title": "IRyS變身蘿莉?! 我今年八歲哦~ 【HololiveEN 中文精華】",
+      "channel_name": "單推的DD烤肉Man",
+      "published_at": null,
+      "duration_seconds": 57,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "jr7aLEJ6_iQ",
+      "title": "IRyS - Giragiragiragira~",
+      "channel_name": "IRySimp 【Vtuber Animations】",
+      "published_at": null,
+      "duration_seconds": 13,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "wAbAY9DEE1Y",
+      "title": "Bae Shows The Big Melons At TakoMori Onsen To IRyS, Mumei, Fauna & Ame. Both POV / Hololive EN",
+      "channel_name": "Holozilla",
+      "published_at": null,
+      "duration_seconds": 113,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "yniQKzb6c8Y",
+      "title": "IRyS does \"Nico nico nii\"",
+      "channel_name": "Holozilla",
+      "published_at": null,
+      "duration_seconds": 27,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "zn-8E16hYwE",
+      "title": "Loli IRyS Is 8 Year Old~",
+      "channel_name": "Whatopia",
+      "published_at": null,
+      "duration_seconds": 12,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b069",
+  "source_generated_at": "2026-12-14T09:11:00Z"
+}

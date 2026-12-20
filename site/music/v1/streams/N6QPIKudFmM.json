@@ -1,0 +1,292 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "N6QPIKudFmM",
+  "channel_id": "UC8eitCE9Z6EwUCs-VUi1blg",
+  "channel_name": "Achichi Mela",
+  "group": "JP / ASOBI",
+  "member_status": "active",
+  "title": "楽曲オタクのボカロ＆アニソン歌枠なのじゃ！【ホロライブ/熱千めら】",
+  "published_at": "2026-11-29T08:34:51Z",
+  "duration_seconds": 7454,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Achichi Mela"
+  ],
+  "stream_summary_zh_tw": "本場為熱千めら舉辦的「樂曲御宅族的 VOCALOID ＆ 動畫歌曲歌回」，精選八首預定歌單並加碼兩首安可曲，共計十首曲目。開場她笑談因沉迷《ホロ雀》三麻衝上 B 階而忘記戴面具，隨後以さユり的『平行線』揭開序幕，接連演唱柊マグネタイト的『マーシャル・マキシマイザー』、DIALOGUE+ 的『おもいでしりとり』，更在演唱マサラダ『ちっちゃな私』時切換高音變聲器與迷你小めら重現原作 MV 氛圍。中段安排了麻將動畫《咲-Saki- 阿知賀編》片尾曲『Square Panic Serenade』（VOD 檔案中本曲演唱片段疑似因版權因素被剪輯跳過）、DECO*27 的『あいたい星人』與 TrySail 的『adrenaline!!!』，並以 kemu 的『地球最後の告白を』結束表定歌單。安可時段應觀眾點歌挑戰 wowaka 的『アンノウン・マザーグース』，長談音域、抽卡玄學、VOCALOID／Synthesizer V 音源差異與下週聯動預告後，再加碼演唱ツミキ的『スイサイ/アンブレラ/ロクガツ/ドライフラワ』為整場歌回畫下句點。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 11,
+  "clip_count": 1,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_5173200dc2",
+      "start_seconds": 565,
+      "end_seconds": 866,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "平行線",
+      "title_canonical": "平行線",
+      "original_artist": "さユり",
+      "singers": [
+        "Achichi Mela"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_4f2a318432",
+      "start_seconds": 955,
+      "end_seconds": 1116,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "マーシャル・マキシマイザー",
+      "title_canonical": "マーシャル・マキシマイザー",
+      "original_artist": "柊マグネタイト feat. 可不",
+      "singers": [
+        "Achichi Mela"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_a2a441e886",
+      "start_seconds": 1283,
+      "end_seconds": 1550,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "おもいでしりとり",
+      "title_canonical": "おもいでしりとり",
+      "original_artist": "DIALOGUE+",
+      "singers": [
+        "Achichi Mela"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_209cc8abb3",
+      "start_seconds": 1793,
+      "end_seconds": 2018,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ちっちゃな私",
+      "title_canonical": "ちっちゃな私",
+      "original_artist": "マサラダ feat. 重音テト",
+      "singers": [
+        "Achichi Mela"
+      ],
+      "version_note": "使用高音變聲器與迷你角色分身重現原作 MV 聲線",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_7a0f0f0f10",
+      "start_seconds": 2360,
+      "end_seconds": 2364,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Square Panic Serenade",
+      "title_canonical": "Square Panic Serenade",
+      "original_artist": "高鴨穏乃(悠木碧)・新子憧(東山奈央)・松実玄(花澤香菜)・松実宥(MAKO)・鷺森灼(内山夕実)",
+      "singers": [
+        "Achichi Mela"
+      ],
+      "version_note": "VOD 檔案中本曲演唱片段疑似因版權因素被剪輯跳過（畫面右上角時鐘自 19:41 跳至 19:45），僅保留報幕與結尾感言",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_ee10516bfd",
+      "start_seconds": 2588,
+      "end_seconds": 2764,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "あいたい星人",
+      "title_canonical": "あいたい星人",
+      "original_artist": "DECO*27 feat. 初音ミク",
+      "singers": [
+        "Achichi Mela"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_395684cc42",
+      "start_seconds": 3042,
+      "end_seconds": 3311,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "adrenaline!!!",
+      "title_canonical": "adrenaline!!!",
+      "original_artist": "TrySail",
+      "singers": [
+        "Achichi Mela"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_006e84dcca",
+      "start_seconds": 3852,
+      "end_seconds": 4119,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "地球最後の告白を",
+      "title_canonical": "地球最後の告白を",
+      "original_artist": "kemu feat. GUMI",
+      "singers": [
+        "Achichi Mela"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_f42033585e",
+      "start_seconds": 4660,
+      "end_seconds": 4938,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アンノウン・マザーグース",
+      "title_canonical": "アンノウン・マザーグース",
+      "original_artist": "wowaka feat. 初音ミク",
+      "singers": [
+        "Achichi Mela"
+      ],
+      "version_note": "安可曲",
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_8d3143400f",
+      "start_seconds": 6834,
+      "end_seconds": 7024,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "スイサイ/アンブレラ/ロクガツ/ドライフラワ",
+      "title_canonical": "スイサイ/アンブレラ/ロクガツ/ドライフラワ",
+      "original_artist": "ツミキ feat. 初音ミク",
+      "singers": [
+        "Achichi Mela"
+      ],
+      "version_note": "雙安可加碼曲",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 127,
+      "end_seconds": 564,
+      "title_zh_tw": "開場問候、《ホロ雀》三麻B階戰績與糖果掉衛生紙插曲",
+      "summary_zh_tw": "熱千めら開場坦言因為沉迷《ホロ雀》三人麻將打到 B 階而忘了戴面具，預告稍後會唱一首麻將動畫曲，並說明今天準備了固定清單的 VOCALOID 與動畫歌曲歌回。期間還發生口中糖果掉到衛生紙上的小插曲，並聊起最喜歡的役種「混全帶么九」，接著進入第一首さユり的『平行線』。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 867,
+      "end_seconds": 954,
+      "title_zh_tw": "『平行線』感想與高速 VOCALOID 曲目預告",
+      "summary_zh_tw": "大讚さユり獨特又具穿透力的歌聲，表示自己特別喜歡由可愛女聲演唱的高速帥氣 VOCALOID 歌曲，隨即帶來柊マグネタイト的『マーシャル・マキシマイザー』。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1117,
+      "end_seconds": 1282,
+      "title_zh_tw": "飲水休息與 DIALOGUE+ 時尚動畫曲介紹",
+      "summary_zh_tw": "喝水調整狀態後，重申對高速高音帥氣曲風的熱愛，接著轉換氣氛介紹由田淵智也參與製作的 DIALOGUE+ 時尚可愛動畫歌『おもいでしりとり』。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1551,
+      "end_seconds": 1792,
+      "title_zh_tw": "『おもいでしりとり』感想與變聲器重現『ちっちゃな私』",
+      "summary_zh_tw": "笑說唱完這首會讓人忍不住想擺出時尚動作，隨後召喚迷你小めら登場並開啟高音變聲器，強調這不是搞笑而是忠實重現マサラダ原作 MV 的幼聲線。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2019,
+      "end_seconds": 2359,
+      "title_zh_tw": "力證沒有惡搞與麻將動畫《咲-Saki-》片尾曲介紹",
+      "summary_zh_tw": "針對觀眾笑聲認真申明自己完全沒惡搞、真心熱愛『ちっちゃな私』的情感張力，還提到先前唱過『きゅうくらりん』的經驗；接著切換話題介紹打《ホロ雀》時常哼唱、由 ZAQ 作曲的麻將動畫歌曲『Square Panic Serenade』。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2365,
+      "end_seconds": 2587,
+      "title_zh_tw": "豪華聲優陣容感想與 DECO*27『あいたい星人』前導",
+      "summary_zh_tw": "感嘆『Square Panic Serenade』的聲優演唱陣容超級豪華，自己打麻將時總會忍不住哼起副歌；隨後聊起 DECO*27 最可愛、帶有黏人撒嬌感的少女曲風，準備演唱『あいたい星人』。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 2765,
+      "end_seconds": 3041,
+      "title_zh_tw": "偏好「難搞可愛女孩」談話與 TrySail 炒熱氣氛曲預告",
+      "summary_zh_tw": "笑稱心裡的御宅族很喜歡被這類稍微難搞又可愛的女孩耍得團團轉，提到リオナ前輩曾教過「メンヘラ柱」一詞，接著介紹聲優團體 TrySail 現場超嗨的代表作『adrenaline!!!』。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 3312,
+      "end_seconds": 3851,
+      "title_zh_tw": "聊天室過濾器趣談、夏川椎菜與 HoneyWorks 雜談及表定壓軸預告",
+      "summary_zh_tw": "提及《情色漫畫老師》作品名在 YouTube 聊天室容易被判定過濾，並大聊 TrySail 成員夏川椎菜的個人曲、HoneyWorks 的『ファンサ』等想唱卻尚未收錄在配信用伴奏庫的遺珠，最後帶來表定歌單壓軸——kemu 創作的 GUMI 名曲『地球最後の告白を』。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 4120,
+      "end_seconds": 4659,
+      "title_zh_tw": "VOCALOID 小說回憶殺與安可曲『アンノウン・マザーグース』點歌",
+      "summary_zh_tw": "分享學生時期聽着じん、kemu 長大，晨讀時間總在看《陽炎計劃》、《人生重置鍵》、《終焉之栞》、《櫻之雨》等 VOCALOID 改編小說與紙本書閱讀習慣；隨後應觀眾安可請求確認伴奏權限，並呼籲大家按讚分享，決定挑戰 wowaka 的高難度名曲『アンノウン・マザーグース』。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 4939,
+      "end_seconds": 6833,
+      "title_zh_tw": "長篇雜談：音域剖析、抽卡買彩券玄學、Synthesizer V 話題與雙安可點歌",
+      "summary_zh_tw": "慶祝順利唱完『アンノウン・マザーグース』並再次要觀眾去聽『ちっちゃな私』原曲驗證還原度。接著深入聊起自身音域（F3 至 E5，極限可達 C6）、抽卡與買三千日圓 Jumbo 彩券轉運的日常，以及想擁有專屬 VOCALOID／Synthesizer V 音源的夢想（已悄悄構想好名稱與設定），並細數 VOCALOID、CeVIO（可不）、VOICEVOX 與 Synthesizer V（重音テト、GUMI）的差異。最後預告下週將舉辦 VOCALOID 深度對談聯動，並在觀眾熱烈敲碗下再加碼一首ツミキ的『スイサイ/アンブレラ/ロクガツ/ドライフラワ』。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 7025,
+      "end_seconds": 7175,
+      "title_zh_tw": "壓軸曲感想、抽卡報喜、禁止剪輯歌唱片段提醒與道別",
+      "summary_zh_tw": "直呼ツミキ的節奏難度極高，與剛抽中大獎或準備買彩券的觀眾同樂並分享隔日休假的喜悅，最後再次提醒直播禁止剪輯歌唱片段（歡迎分享時間戳記），親切道別結束長達兩小時的歌回。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "9dh2pSTtl6c",
+      "title": "歌回變雜談台,只聽 Vocaloid 跟動畫歌的歌宅玫拉被發現了!?【熱千めら/hololive中文】",
+      "channel_name": "公園草",
+      "published_at": null,
+      "duration_seconds": 3808,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w1-b001",
+  "source_generated_at": "2026-12-13T16:50:41Z"
+}

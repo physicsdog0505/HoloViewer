@@ -1,0 +1,258 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "dXvCmg86zwA",
+  "channel_id": "UCZlDXzGoo7d44bwdNObFacg",
+  "channel_name": "Amane Kanata",
+  "group": "JP",
+  "member_status": "graduated",
+  "title": "【歌枠】新ステージ大発表！！歌うよ！Singing Stream【天音かなた/ホロライブ】",
+  "published_at": "2025-01-30T11:06:07Z",
+  "duration_seconds": 3681,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Amane Kanata"
+  ],
+  "stream_summary_zh_tw": "本場為天音かなた 2025 年首場個人歌回，於直播中正式公開全新白晝風格舞台與烏帕魯帕 DJ 設計，並宣布〈テトリス〉翻唱 MV 的發布消息。全場共演唱八首曲目，涵蓋多首觀眾敲碗完整版的高難度流行與動漫歌曲，中後段也分享了對同期成員的感懷與補完《進擊的巨人》的心得，最後以即興清唱歡樂收尾。",
+  "track_count": 8,
+  "playable_track_count": 8,
+  "talk_chapter_count": 9,
+  "clip_count": 2,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_813b980bdc",
+      "start_seconds": 382,
+      "end_seconds": 643,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "相思相愛 / Aiko",
+      "title_canonical": "相思相愛",
+      "original_artist": "aiko",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_05a0320bea",
+      "start_seconds": 710,
+      "end_seconds": 848,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "CH4NGE / Giga(ギガP)",
+      "title_canonical": "CH4NGE",
+      "original_artist": "Giga",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_d9bf79d588",
+      "start_seconds": 1013,
+      "end_seconds": 1176,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "はいよろこんで / こっちのけんと",
+      "title_canonical": "はいよろこんで",
+      "original_artist": "こっちのけんと",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_9262b36ed8",
+      "start_seconds": 1446,
+      "end_seconds": 1734,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ネトゲ廃人シュプレヒコール / さつき が てんこもり",
+      "title_canonical": "ネトゲ廃人シュプレヒコール",
+      "original_artist": "さつき が てんこもり",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_8c30bbd0e2",
+      "start_seconds": 1896,
+      "end_seconds": 2077,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ずうっといっしょ！ / キタニタツヤ",
+      "title_canonical": "ずうっといっしょ！",
+      "original_artist": "キタニタツヤ",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_3d9a5b1a02",
+      "start_seconds": 2373,
+      "end_seconds": 2603,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ファタール / GEMN (中島健人＆キタニタツヤ）",
+      "title_canonical": "ファタール",
+      "original_artist": "GEMN",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_ec0387cf00",
+      "start_seconds": 2984,
+      "end_seconds": 3216,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "悪魔の子 / ヒグチアイ",
+      "title_canonical": "悪魔の子",
+      "original_artist": "ヒグチアイ",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_a55f43588d",
+      "start_seconds": 3449,
+      "end_seconds": 3532,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ハム太郎 とっとこうた【アカペラ】 / ハムちゃんずの曲",
+      "title_canonical": "ハム太郎とっとこうた",
+      "original_artist": "ハムちゃんず",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": "アカペラ",
+      "clips": [
+        {
+          "clip_video_id": "-a8XNubn1PM",
+          "title": "【天音彼方 / 天音かなた】無翻譯：彼方清唱哈姆太郎主題曲",
+          "channel_name": "九七【K村へい民】",
+          "published_at": null,
+          "duration_seconds": 83,
+          "source_start_seconds": 3449,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 382,
+      "title_zh_tw": "開場問候與預告說明",
+      "summary_zh_tw": "以〈特者生存ワンダラダー!!〉OP 開場後與觀眾打招呼，分享前一天合作與補眠近況，並預告本場將公開全新舞台與一項消息，隨即以〈相思相愛〉展開演唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 643,
+      "end_seconds": 710,
+      "title_zh_tw": "切換舞台前的簡短串場",
+      "summary_zh_tw": "確認首曲音量與表現後，準備切換至全新舞台並進入下一首歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 848,
+      "end_seconds": 1013,
+      "title_zh_tw": "新舞台正式公開與選曲說明",
+      "summary_zh_tw": "正式展示全新白晝風格舞台與擔任 DJ 的烏帕魯帕細節，並說明本次挑選了許多先前在 Shorts 演唱過、觀眾敲碗完整版的歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1176,
+      "end_seconds": 1446,
+      "title_zh_tw": "高速饒舌感想與翻唱新作預告",
+      "summary_zh_tw": "聊起〈はいよろこんで〉高速段落帶來的成就感，並正式宣布隔天 1 月 31 日 18 點將發布〈テトリス〉翻唱 MV 的消息。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1734,
+      "end_seconds": 1896,
+      "title_zh_tw": "懷舊曲目回顧與清唱試音",
+      "summary_zh_tw": "回顧久違演唱〈ネトゲ廃人シュプレヒコール〉的心得並回應觀眾吐槽，接著在挑戰高難度曲目〈ずうっといっしょ！〉前先調整音調並試唱一小段。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2077,
+      "end_seconds": 2373,
+      "title_zh_tw": "病嬌曲風喜好與同期成員感懷",
+      "summary_zh_tw": "分享對病嬌系歌曲的喜愛與連帽外套造型切換，簡短談及已畢業同期沙花叉クロヱ的心情，隨後預告挑戰包含高難度饒舌的〈ファタール〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 2603,
+      "end_seconds": 2984,
+      "title_zh_tw": "《THE FIRST TAKE》話題與《進擊的巨人》觀後感",
+      "summary_zh_tw": "聊到剛才換裝時意外重現中島健人風格的趣事與平時追看《THE FIRST TAKE》的心得，並分享終於補完《進擊的巨人》全集後對〈悪魔の子〉的全新體悟。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 3216,
+      "end_seconds": 3449,
+      "title_zh_tw": "《進擊的巨人》心得與即興加碼決定",
+      "summary_zh_tw": "繼續分享補完《進擊的巨人》後的印象轉變，考量時間剛好在尾丸ポルカ生日直播前還有空檔，臨時決定加碼清唱一首〈ハム太郎とっとこうた〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 3532,
+      "end_seconds": 3680,
+      "title_zh_tw": "安可清唱感言與直播收尾",
+      "summary_zh_tw": "笑談久違清唱的趣味與喊口號樂趣，再次提醒明日〈テトリス〉翻唱首播及會員限定直播改期資訊，並以「おつかなた」向觀眾道別。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "8McPK4-T8vE",
+      "title": "卒業したさかまたを労いファンの1人としてしっかりフルセットを購入しているかなたん #shorts #天音かなた #沙花叉クロヱ  #ホロライブ #切り抜き #vtuber",
+      "channel_name": "あてぃしの!【切り抜きちゃんねる】",
+      "published_at": null,
+      "duration_seconds": 59,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w2-b029",
+  "source_generated_at": "2026-12-14T04:40:00Z"
+}

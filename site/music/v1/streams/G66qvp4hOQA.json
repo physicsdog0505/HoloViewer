@@ -1,0 +1,342 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "G66qvp4hOQA",
+  "channel_id": "UCAoy6rzhSf4ydcYjJw3WoVg",
+  "channel_name": "Airani Iofifteen",
+  "group": "ID",
+  "member_status": "active",
+  "title": "2025 LAST KARAOKE!",
+  "published_at": "2025-12-24T16:50:57Z",
+  "duration_seconds": 5839,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Airani Iofifteen"
+  ],
+  "stream_summary_zh_tw": "本場為 Airani Iofifteen 於 2025 年平安夜舉行的個人歌回，雖然開場時因午睡醒來突然鼻塞而選擇以抒情慢歌為主，仍接連演唱〈なんでもないや〉、〈secret base ～君がくれたもの～〉、〈ひまわりの約束〉、〈だんご大家族〉、〈Only Human〉等多首經典動畫與日劇金曲，並清唱菲律賓樂團曲目〈Multo〉，後段穿插聖誕應景曲〈クリスマスイブ〉與反差極大的〈爆乳音頭〉，最後以個人原創曲〈Here I am〉溫暖收尾。",
+  "track_count": 13,
+  "playable_track_count": 13,
+  "talk_chapter_count": 13,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_fa117a487d",
+      "start_seconds": 514,
+      "end_seconds": 796,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "なんでもないや",
+      "title_canonical": "なんでもないや",
+      "original_artist": "RADWIMPS",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_1dceac3016",
+      "start_seconds": 872,
+      "end_seconds": 950,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Multo",
+      "title_canonical": "Multo",
+      "original_artist": "Cup of Joe",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": "A cappella",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_61943005f8",
+      "start_seconds": 1095,
+      "end_seconds": 1371,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "secret base ～君がくれたもの～",
+      "title_canonical": "secret base ～君がくれたもの～",
+      "original_artist": "ZONE",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_df6bfd4719",
+      "start_seconds": 1458,
+      "end_seconds": 1724,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Good-bye days",
+      "title_canonical": "Good-bye days",
+      "original_artist": "YUI for 雨音薫",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_fa2f74e440",
+      "start_seconds": 1876,
+      "end_seconds": 2167,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ひまわりの約束",
+      "title_canonical": "ひまわりの約束",
+      "original_artist": "秦基博",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_c6bf3507a4",
+      "start_seconds": 2284,
+      "end_seconds": 2397,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "だんご大家族",
+      "title_canonical": "だんご大家族",
+      "original_artist": "茶太",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": "A cappella",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_c6bf3507a4",
+      "start_seconds": 2468,
+      "end_seconds": 2746,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "だんご大家族",
+      "title_canonical": "だんご大家族",
+      "original_artist": "茶太",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_7863738c4e",
+      "start_seconds": 3003,
+      "end_seconds": 3347,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "オレンジ",
+      "title_canonical": "オレンジ",
+      "original_artist": "7!!",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_a7fce81f1e",
+      "start_seconds": 3448,
+      "end_seconds": 3825,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Only Human",
+      "title_canonical": "Only Human",
+      "original_artist": "K",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_f8b5aa6e41",
+      "start_seconds": 4200,
+      "end_seconds": 4587,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "マリーゴールド",
+      "title_canonical": "マリーゴールド",
+      "original_artist": "あいみょん",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_8958cd545a",
+      "start_seconds": 4855,
+      "end_seconds": 5072,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "クリスマスイブ",
+      "title_canonical": "クリスマスイブ",
+      "original_artist": "優里",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_8137ddeec5",
+      "start_seconds": 5097,
+      "end_seconds": 5328,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "爆乳音頭",
+      "title_canonical": "爆乳音頭",
+      "original_artist": "爆乳三国志",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_c3373e22ef",
+      "start_seconds": 5548,
+      "end_seconds": 5749,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Here I am",
+      "title_canonical": "Here I am",
+      "original_artist": "Airani Iofifteen",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 514,
+      "title_zh_tw": "開場問候與鼻塞近況閒聊",
+      "summary_zh_tw": "播放片頭待機動畫後開場，聊起午睡醒來突然鼻塞的狀況，並說明今天會以節奏較慢、偏聖誕氛圍的抒情歌曲為主。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 796,
+      "end_seconds": 872,
+      "title_zh_tw": "歌單挑選與清唱準備",
+      "summary_zh_tw": "自嘲鼻塞讓聲音變得有點像兔田佩克拉，接著翻找歌單並準備清唱〈Multo〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 950,
+      "end_seconds": 1095,
+      "title_zh_tw": "遊戲存檔毀損趣事與曲目回憶",
+      "summary_zh_tw": "分享《柏德之門3》遊玩 70 小時的存檔突然毀損、必須從頭再來的崩潰心情，隨後回憶起過去 3D 披露曾唱過〈secret base ～君がくれたもの～〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1371,
+      "end_seconds": 1458,
+      "title_zh_tw": "Superchat 感謝與下一首選曲",
+      "summary_zh_tw": "感謝觀眾的斗內支持與點歌，並提到好久沒唱 YUI 的〈Good-bye days〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1724,
+      "end_seconds": 1876,
+      "title_zh_tw": "飲水休息與《哆啦A夢》點歌互動",
+      "summary_zh_tw": "讀取觀眾留言與斗內，配合當下的抒情氛圍接受觀眾點歌，決定演唱電影《STAND BY ME 哆啦A夢》主題曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2167,
+      "end_seconds": 2284,
+      "title_zh_tw": "歌單調整與《CLANNAD》回憶",
+      "summary_zh_tw": "補讀漏掉的 Superchat 並調整歌單，準備清唱催淚神曲〈だんご大家族〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 2397,
+      "end_seconds": 2468,
+      "title_zh_tw": "感性淚目與尋找伴奏音檔",
+      "summary_zh_tw": "清唱完〈だんご大家族〉後笑稱太催淚了，隨後在電腦裡找到伴奏音檔準備再唱一次完整版。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 2746,
+      "end_seconds": 3003,
+      "title_zh_tw": "〈オレンジ〉旋律確認與練唱",
+      "summary_zh_tw": "討論《四月是你的謊言》片尾曲〈オレンジ〉，因許久未唱而先輕哼確認旋律與歌詞。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 3347,
+      "end_seconds": 3448,
+      "title_zh_tw": "日劇《一公升的眼淚》話題與調音",
+      "summary_zh_tw": "談到日劇《一公升的眼淚》主題曲〈Only Human〉，測試音準與降調需求後準備開唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 3825,
+      "end_seconds": 4200,
+      "title_zh_tw": "淚流滿面的日劇感想與聖誕歌單討論",
+      "summary_zh_tw": "大聊《一公升的眼淚》令人鼻酸的劇情與演技，並與聊天室討論聖誕節曲目及去年就想學唱的〈マリーゴールド〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 4587,
+      "end_seconds": 4855,
+      "title_zh_tw": "音準笑場與最後選曲討論",
+      "summary_zh_tw": "笑著面對剛剛唱錯段落的插曲，查看開台時間已達一個半小時，與觀眾討論接下來的壓軸歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 12,
+      "start_seconds": 5328,
+      "end_seconds": 5548,
+      "title_zh_tw": "曲後吐槽與安可壓軸預告",
+      "summary_zh_tw": "吐槽自己剛剛唱了一首完全不是聖誕歌的〈爆乳音頭〉，看到有觀眾說睡前來聽最後一首歌後決定不能讓那首成為壓軸，預告明天實況計畫並以原創曲〈Here I am〉作結。",
+      "clips": []
+    },
+    {
+      "chapter_index": 13,
+      "start_seconds": 5749,
+      "end_seconds": 5838,
+      "title_zh_tw": "聖誕祝福與片尾謝幕",
+      "summary_zh_tw": "向觀眾獻上聖誕祝福與飛吻道別，並播放片尾動畫結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w2-b002",
+  "source_generated_at": "2026-12-13T20:38:00Z"
+}

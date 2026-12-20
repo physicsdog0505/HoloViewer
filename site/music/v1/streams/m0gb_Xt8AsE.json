@@ -1,0 +1,278 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "m0gb_Xt8AsE",
+  "channel_id": "UCWQtYtq9EOB4-I5P-3fh8lA",
+  "channel_name": "Otonose Kanade",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【 歌枠 / 縦型 】ボイトレ帰りの歌枠！🎵【音乃瀬奏】#hololiveDEV_IS #ReGLOSS",
+  "published_at": "2025-04-07T15:18:23Z",
+  "duration_seconds": 4180,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Otonose Kanade"
+  ],
+  "stream_summary_zh_tw": "本場為音乃瀬奏（Otonose Kanade）結束聲樂訓練後返家開啟的直式歌回，全長約 70 分鐘，連同安可共演唱 11 首歌曲。曲目涵蓋〈Color Rise Harmony〉、〈サクラミラージュ〉等團體曲，以及〈メーベル〉、〈フォニイ〉、〈怪獣〉、〈BOW AND ARROW〉等人氣作品；途中除了示範剛學到的「おはよう」減鼻音發聲法、誤將〈Capture the Moment〉備成〈Catch the Moment〉伴奏的趣事外，也驚喜發現 Elizabeth Rose Bloodflame 前來留言，並熱情安利動畫《地。》與《金牌得主》。",
+  "track_count": 11,
+  "playable_track_count": 11,
+  "talk_chapter_count": 9,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_ae4190597d",
+      "start_seconds": 174,
+      "end_seconds": 383,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "hololive IDOL PROJECT - Color Rise Harmony",
+      "title_canonical": "Color Rise Harmony",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_6afab1dd8d",
+      "start_seconds": 550,
+      "end_seconds": 749,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "yama - 春を告げる",
+      "title_canonical": "春を告げる",
+      "original_artist": "yama",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_5ee906380a",
+      "start_seconds": 930,
+      "end_seconds": 1133,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "バルーン - メーベル",
+      "title_canonical": "メーベル",
+      "original_artist": "バルーン",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_bdb775785d",
+      "start_seconds": 1178,
+      "end_seconds": 1372,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ツミキ - フォニイ",
+      "title_canonical": "フォニイ",
+      "original_artist": "ツミキ",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_c6ec72b55a",
+      "start_seconds": 1508,
+      "end_seconds": 1772,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "LiSA - Catch the Moment",
+      "title_canonical": "Catch the Moment",
+      "original_artist": "LiSA",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_bd40fdfe1d",
+      "start_seconds": 1870,
+      "end_seconds": 2063,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "幾田りら - 百花繚乱",
+      "title_canonical": "百花繚乱",
+      "original_artist": "幾田りら",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_952b300597",
+      "start_seconds": 2212,
+      "end_seconds": 2413,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "米津玄師 - さよーならまたいつか！",
+      "title_canonical": "さよーならまたいつか！",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_0574f24634",
+      "start_seconds": 2574,
+      "end_seconds": 2839,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "サカナクション - 怪獣",
+      "title_canonical": "怪獣",
+      "original_artist": "サカナクション",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_909cca480c",
+      "start_seconds": 3065,
+      "end_seconds": 3218,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "米津玄師 - BOW AND ARROW",
+      "title_canonical": "BOW AND ARROW",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_14b6a392e5",
+      "start_seconds": 3368,
+      "end_seconds": 3580,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ReGLOSS - サクラミラージュ",
+      "title_canonical": "サクラミラージュ",
+      "original_artist": "ReGLOSS",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_970061e06a",
+      "start_seconds": 3847,
+      "end_seconds": 4083,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ryo (supercell) - メルト",
+      "title_canonical": "メルト",
+      "original_artist": "ryo (supercell)",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": "アンコール",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 174,
+      "title_zh_tw": "開場問候與聲樂課心得",
+      "summary_zh_tw": "音乃瀬奏在週一結束聲樂訓練後返家開啟直式歌回，分享在課堂上積極提問發聲技巧的心得，並表示今天將直接挑戰觀眾點播的人氣曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 383,
+      "end_seconds": 550,
+      "title_zh_tw": "6th fes. 回憶與「おはよう」發聲練習",
+      "summary_zh_tw": "唱完〈Color Rise Harmony〉後笑談「6th fes.」英文序數很難唸，接著在唱〈春を告げる〉前示範剛在聲樂課學到、捏著鼻子練習「おはよう」以減少鼻音共鳴的發聲技巧。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 749,
+      "end_seconds": 930,
+      "title_zh_tw": "賞櫻話題與《サクラミラージュ》MV",
+      "summary_zh_tw": "聊到街上櫻花已開始飄落並分享賞櫻心情，笑稱 ReGLOSS 早已在〈サクラミラージュ〉的表演 MV 裡體驗過滿滿的虛擬賞櫻。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1372,
+      "end_seconds": 1508,
+      "title_zh_tw": "備錯伴奏的可愛烏龍",
+      "summary_zh_tw": "坦言原本想唱〈Capture the Moment〉卻不小心漏準備伴奏，只好改唱名稱僅差一個字的 LiSA〈Catch the Moment〉作為替代。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2413,
+      "end_seconds": 2574,
+      "title_zh_tw": "驚喜發現 Elizabeth 來訪與下首預告",
+      "summary_zh_tw": "唱完〈さよーならまたいつか！〉後驚喜發現 Elizabeth Rose Bloodflame 在聊天室留言稱讚歌聲，緊張直呼在歌唱高手面前獻唱狂冒手汗，隨後介紹本場最多觀眾點播的〈怪獣〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2839,
+      "end_seconds": 3065,
+      "title_zh_tw": "動畫《地。-關於地球的運動-》熱血推薦",
+      "summary_zh_tw": "大力推薦動畫《地。-關於地球的運動-》，熱情講解故事中地動說與天動說的歷史背景及學者為追求真理不惜犧牲的信念，並提醒觀眾部分畫面較具衝擊性。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 3218,
+      "end_seconds": 3368,
+      "title_zh_tw": "動畫《金牌得主》觀後感",
+      "summary_zh_tw": "分享動畫《金牌得主》的魅力，稱讚作品中有許多直擊心靈的台詞與令人目不轉睛的滑冰作畫，讓她忍不住反覆重看。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 3580,
+      "end_seconds": 3847,
+      "title_zh_tw": "安可曲討論與喉嚨狀態分享",
+      "summary_zh_tw": "唱完〈サクラミラージュ〉後笑稱高音唱到快燃燒殆盡，應觀眾熱烈要求加開安可，從候補曲目中挑出極具高音挑戰的〈メルト〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 4083,
+      "end_seconds": 4179,
+      "title_zh_tw": "生日預告與直播收尾",
+      "summary_zh_tw": "唱完安可曲後笑說高音已達極限，最後宣傳訂閱頻道與翻唱作品，並提醒大家 4 月 20 日是自己的生日，邀請觀眾屆時務必前來同樂。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w2-b024",
+  "source_generated_at": "2026-12-14T03:40:00Z"
+}

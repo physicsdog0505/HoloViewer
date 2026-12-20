@@ -1,0 +1,182 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "qUExW09D5HU",
+  "channel_id": "UChAnqc_AY5_I3Px5dig3X1Q",
+  "channel_name": "Inugami Korone",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【プチ重大発表あり】久しぶりに歌うよ～！【ころね～新しい髪形よ～！】",
+  "published_at": "2022-11-12T13:34:37Z",
+  "duration_seconds": 4983,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Inugami Korone"
+  ],
+  "stream_summary_zh_tw": "戌神沁音久違的歌回與新髮型公開實況。實況中先以爆炸頭造型遮掩並演唱多首經典動漫與日語流行歌曲，中段宣布 11 月 22 日的 3D Live 訊息，隨後正式揭曉馬尾與黃色緞帶新髮型及與博衣小夜璃的合作消息，最後讀念 Super Chat 並以《阿修羅ちゃん》作結。",
+  "track_count": 8,
+  "playable_track_count": 8,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_73a1b8439f",
+      "start_seconds": 563,
+      "end_seconds": 768,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "そばかす",
+      "title_canonical": "そばかす",
+      "original_artist": "JUDY AND MARY",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_a969969e10",
+      "start_seconds": 1123,
+      "end_seconds": 1345,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "シュガーソングとビターステップ",
+      "title_canonical": "シュガーソングとビターステップ",
+      "original_artist": "UNISON SQUARE GARDEN",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_bdb775785d",
+      "start_seconds": 1551,
+      "end_seconds": 1745,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "フォニイ",
+      "title_canonical": "フォニイ",
+      "original_artist": "ツミキ",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_ba315422f7",
+      "start_seconds": 1920,
+      "end_seconds": 2095,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ビンクスの酒",
+      "title_canonical": "ビンクスの酒",
+      "original_artist": "ブルック / 麦わらの一味",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_675477a32a",
+      "start_seconds": 2282,
+      "end_seconds": 2540,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "風といっしょに",
+      "title_canonical": "風といっしょに",
+      "original_artist": "小林幸子&中川翔子",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_236f6c6c8c",
+      "start_seconds": 2803,
+      "end_seconds": 3040,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ボーイフレンド",
+      "title_canonical": "ボーイフレンド",
+      "original_artist": "aiko",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_709f2cdbd4",
+      "start_seconds": 3201,
+      "end_seconds": 3415,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "プラチナ",
+      "title_canonical": "プラチナ",
+      "original_artist": "坂本真綾",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_8031123137",
+      "start_seconds": 4809,
+      "end_seconds": 4960,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "阿修羅ちゃん",
+      "title_canonical": "阿修羅ちゃん",
+      "original_artist": "Ado",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 91,
+      "end_seconds": 562,
+      "title_zh_tw": "開場與爆炸頭預告",
+      "summary_zh_tw": "以爆炸頭造型開場並預告本場將揭曉新髮型。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 2595,
+      "end_seconds": 2768,
+      "title_zh_tw": "3D Live 重大發表",
+      "summary_zh_tw": "宣布將於 11 月 22 日舉辦 3D Live 特別演出。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 3433,
+      "end_seconds": 4808,
+      "title_zh_tw": "新髮型公開、合作消息與 Super Chat 讀念",
+      "summary_zh_tw": "正式公開馬尾與黃色緞帶新髮型、預告與博衣小夜璃的合作企劃，並分享趣事及讀念 Super Chat。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b035",
+  "source_generated_at": "2026-12-14T06:05:00Z"
+}

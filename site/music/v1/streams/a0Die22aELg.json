@@ -1,0 +1,327 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "a0Die22aELg",
+  "channel_id": "UCQ0UDLQCjY0rmuxCDE38FGg",
+  "channel_name": "Natsuiro Matsuri",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】今年最後のうたわく！！【ホロライブ/夏色まつり】",
+  "published_at": "2021-12-29T19:30:22Z",
+  "duration_seconds": 8564,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Natsuiro Matsuri"
+  ],
+  "stream_summary_zh_tw": "夏色祭於 2021 年底舉辦的年末最終歌枠。前半場依序演唱十五首曲目，包含 Vocaloid 曲〈チチンプイプイ〉、〈妄想感傷代償連盟〉、〈いかないで〉、〈死んでしまうとはなさけない！〉與〈初音ミクの消失〉、動畫與日劇曲〈ようこそジャパリパークへ〉、〈テルーの歌〉、〈マル・マル・モリ・モリ!〉、〈風になる〉，以及 hololive 相關曲目〈どっちどっちの歌〉、白銀諾艾爾的〈ほめのび〉與自身原創曲〈君と眺める夏の花〉；後半場則進行近一小時的 Superchat 感謝與雜談。",
+  "track_count": 15,
+  "playable_track_count": 15,
+  "talk_chapter_count": 2,
+  "clip_count": 3,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_07439fe45c",
+      "start_seconds": 185,
+      "end_seconds": 375,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "チチンプイプイ",
+      "title_canonical": "チチンプイプイ",
+      "original_artist": "真島ゆろ feat. flower・初音ミク",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_ad03dec962",
+      "start_seconds": 495,
+      "end_seconds": 700,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ようこそジャパリパークへ",
+      "title_canonical": "ようこそジャパリパークへ",
+      "original_artist": "どうぶつビスケッツ×PPP",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_a8b683f3ed",
+      "start_seconds": 751,
+      "end_seconds": 800,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "どっちどっちの歌",
+      "title_canonical": "どっちどっちの歌",
+      "original_artist": "百鬼あやめ",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": "短曲演唱",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_56889db1e0",
+      "start_seconds": 863,
+      "end_seconds": 1155,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "テルーの歌",
+      "title_canonical": "テルーの歌",
+      "original_artist": "手嶌葵",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_e532923ee4",
+      "start_seconds": 1220,
+      "end_seconds": 1445,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "マル・マル・モリ・モリ!",
+      "title_canonical": "マル・マル・モリ・モリ!",
+      "original_artist": "薫と友樹、たまにムック。",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_4da01ec27c",
+      "start_seconds": 1680,
+      "end_seconds": 1870,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ほめのび",
+      "title_canonical": "ほめのび",
+      "original_artist": "白銀ノエル",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "BOCSBFXNiYs",
+          "title": "【12/29】ホロライブの昨日の見所まとめてみました【沙花叉クロヱ・博衣こより・雪花ラミィ・猫又おかゆ・天音かなた・潤羽るしあ・さくらみこ・白銀ノエル・風真いろは・桃鈴ねね/ホロライブ切り抜き】",
+          "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+          "published_at": null,
+          "duration_seconds": 1028,
+          "source_start_seconds": 1680,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_058fef3a1d",
+      "start_seconds": 1982,
+      "end_seconds": 2180,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "比べられっ子",
+      "title_canonical": "比べられっ子",
+      "original_artist": "ツユ",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_74e9cbdefb",
+      "start_seconds": 2292,
+      "end_seconds": 2495,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ルーザーガール",
+      "title_canonical": "ルーザーガール",
+      "original_artist": "ツユ",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_c20b76eae8",
+      "start_seconds": 2614,
+      "end_seconds": 2855,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "風になる",
+      "title_canonical": "風になる",
+      "original_artist": "つじあやの",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_de012e3af7",
+      "start_seconds": 3014,
+      "end_seconds": 3240,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "妄想感傷代償連盟",
+      "title_canonical": "妄想感傷代償連盟",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_55fe67f9ab",
+      "start_seconds": 3323,
+      "end_seconds": 3518,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "君と眺める夏の花",
+      "title_canonical": "君と眺める夏の花",
+      "original_artist": "夏色まつり",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": "個人原創曲",
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_1f041d138e",
+      "start_seconds": 3832,
+      "end_seconds": 4085,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "だから僕は音楽を辞めた",
+      "title_canonical": "だから僕は音楽を辞めた",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_e911550c44",
+      "start_seconds": 4191,
+      "end_seconds": 4385,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "いかないで",
+      "title_canonical": "いかないで",
+      "original_artist": "想太 feat. 歌愛ユキ",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_53fc3856ab",
+      "start_seconds": 4573,
+      "end_seconds": 4818,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "死んでしまうとはなさけない！",
+      "title_canonical": "死んでしまうとはなさけない！",
+      "original_artist": "じーざすP (ワンダフル☆オポチュニティ!)",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_4b5fa7bbec",
+      "start_seconds": 5030,
+      "end_seconds": 5295,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "初音ミクの消失",
+      "title_canonical": "初音ミクの消失",
+      "original_artist": "cosMo@暴走P feat. 初音ミク",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 185,
+      "title_zh_tw": "開場問候與年末歌枠說明",
+      "summary_zh_tw": "向觀眾打招呼並宣布這是 2021 年最後一場歌枠。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 5295,
+      "end_seconds": 8563,
+      "title_zh_tw": "Superchat 感謝與年末雜談",
+      "summary_zh_tw": "演唱完畢後花約五十三分鐘唸讀 Superchat 並回顧年底近況。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "HwgWeQEonOc",
+      "title": "夏色まつりの人生観【ホロライブ切り抜き】",
+      "channel_name": "がるたんch",
+      "published_at": null,
+      "duration_seconds": 194,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Tn-LHv5lzds",
+      "title": "Matsuri says that if she acts cutesy, she can imitate Sakamata's voice.",
+      "channel_name": "Hololive in English and Japanese",
+      "published_at": null,
+      "duration_seconds": 86,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b059",
+  "source_generated_at": "2026-12-14T10:20:00Z"
+}

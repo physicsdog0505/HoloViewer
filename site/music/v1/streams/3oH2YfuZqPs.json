@@ -1,0 +1,511 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "3oH2YfuZqPs",
+  "channel_id": "UCAWSyEs_Io8MtpY3m-zqILA",
+  "channel_name": "Momosuzu Nene",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【KARAOKE】🍑疲れた！歌う！🍑【桃鈴ねね/ ホロライブ】",
+  "published_at": "2021-07-18T17:01:59Z",
+  "duration_seconds": 9570,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "桃鈴ねね"
+  ],
+  "stream_summary_zh_tw": "桃鈴ねね的深夜歌回與雲霄飛車雜談。儘管有點鼻音與小感冒，仍充滿元氣地唱了〈女々しくて〉、原創曲〈Lunch with me〉、多首陽炎計畫與 Vocaloid 經典曲，以及〈君の知らない物語〉、〈secret base〉和壓軸的〈打上花火〉等 20 首歌曲；最後暢談想挑戰富士急樂園絕叫設施的夢想。",
+  "track_count": 20,
+  "playable_track_count": 20,
+  "talk_chapter_count": 2,
+  "clip_count": 11,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_c607610847",
+      "start_seconds": 326,
+      "end_seconds": 577,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "女々しくて",
+      "title_canonical": "女々しくて",
+      "original_artist": "ゴールデンボンバー",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_2d3d4389ab",
+      "start_seconds": 708,
+      "end_seconds": 907,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Lunch with me",
+      "title_canonical": "Lunch with me",
+      "original_artist": "桃鈴ねね",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "0HHlQGQiFGM",
+          "title": "【魔乃アロエ1周年】桃鈴ねねと魔乃アロエ総まとめ【桃鈴ねね 魔乃アロエ ホロライブ 切り抜き動画】",
+          "channel_name": "ねっ子の切り抜きチャンネル(仮)",
+          "published_at": null,
+          "duration_seconds": 1143,
+          "source_start_seconds": 708,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "3lAZl5liqxQ",
+          "title": "音音覺得至今為止最可怕的事情...【hololive中文】【Vtuber精華】【桃鈴ねね】【MomosuzuNene】【桃鈴音音】",
+          "channel_name": "角卷綿羊x赤井心豚牧場",
+          "published_at": null,
+          "duration_seconds": 95,
+          "source_start_seconds": 708,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "6VK89JA_Kus",
+          "title": "關於後陣子想稍微休息一下的預定 先和觀眾們說 這陣子十分忙碌的ねねち【hololive/桃鈴ねね】",
+          "channel_name": "lol HotDog",
+          "published_at": null,
+          "duration_seconds": 207,
+          "source_start_seconds": 708,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "6op7S9XO81U",
+          "title": "【狂気】異様すぎる桃鈴ねねのジェットコースターの乗り方【切り抜き/ホロライブ】",
+          "channel_name": "ホロライブこれくしょん",
+          "published_at": null,
+          "duration_seconds": 272,
+          "source_start_seconds": 708,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "8AnZt-jX6Hs",
+          "title": "【7/18】ホロライブの昨日の見所まとめてみました【獅白ぼたん・常闇トワ・大空スバル・兎田ぺこら・さくらみこ・戌神ころね・潤羽るしあ・湊あくあ・桃鈴ねね/ホロライブ切り抜き】",
+          "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+          "published_at": null,
+          "duration_seconds": 841,
+          "source_start_seconds": 708,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "pIorlscF8es",
+          "title": "追求刺激感的ねね分享了她特別能享受雲霄飛車快感的玩法&中二的腦內劇場【hololive/桃鈴ねね】",
+          "channel_name": "lol HotDog",
+          "published_at": null,
+          "duration_seconds": 422,
+          "source_start_seconds": 708,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "rlr8q_FqSSM",
+          "title": "為了變得更像海豹,所以音音要去水族館看看真正的海豹!?【hololive中文】【Vtuber精華】【桃鈴ねね】【MomosuzuNene】【桃鈴音音】",
+          "channel_name": "角卷綿羊x赤井心豚牧場",
+          "published_at": null,
+          "duration_seconds": 87,
+          "source_start_seconds": 708,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_a55f43588d",
+      "start_seconds": 1170,
+      "end_seconds": 1300,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ハム太郎とっとこうた",
+      "title_canonical": "ハム太郎とっとこうた",
+      "original_artist": "ハムちゃんず",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_7947ed93e2",
+      "start_seconds": 1411,
+      "end_seconds": 1614,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "怪物",
+      "title_canonical": "怪物",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_ec83de4f83",
+      "start_seconds": 1697,
+      "end_seconds": 2008,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "アヤノの幸福理論",
+      "title_canonical": "アヤノの幸福理論",
+      "original_artist": "じん",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_6b45f69181",
+      "start_seconds": 2052,
+      "end_seconds": 2215,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "夕景イエスタデイ",
+      "title_canonical": "夕景イエスタデイ",
+      "original_artist": "じん",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_eeedef304a",
+      "start_seconds": 2315,
+      "end_seconds": 2573,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ヒバナ",
+      "title_canonical": "ヒバナ",
+      "original_artist": "DECO*27",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_9db7a93aba",
+      "start_seconds": 2681,
+      "end_seconds": 2901,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ECHO",
+      "title_canonical": "ECHO",
+      "original_artist": "Crusher-P",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_a94c5a9e37",
+      "start_seconds": 2958,
+      "end_seconds": 3217,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "春擬き",
+      "title_canonical": "春擬き",
+      "original_artist": "やなぎなぎ",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_7581f258f9",
+      "start_seconds": 3295,
+      "end_seconds": 3531,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "バレリーコ",
+      "title_canonical": "バレリーコ",
+      "original_artist": "みきとP",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_abcd0b86e2",
+      "start_seconds": 3676,
+      "end_seconds": 3933,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ハッピーシンセサイザ",
+      "title_canonical": "ハッピーシンセサイザ",
+      "original_artist": "EasyPop",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_d1aa3957d0",
+      "start_seconds": 4052,
+      "end_seconds": 4291,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "シルシ",
+      "title_canonical": "シルシ",
+      "original_artist": "LiSA",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_b95847789a",
+      "start_seconds": 4652,
+      "end_seconds": 4918,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "かさなる影",
+      "title_canonical": "かさなる影",
+      "original_artist": "Hearts Grow",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_b7f5d268d8",
+      "start_seconds": 5464,
+      "end_seconds": 5655,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "天ノ弱",
+      "title_canonical": "天ノ弱",
+      "original_artist": "164",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": "Piano ver.",
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_0951f38e83",
+      "start_seconds": 5847,
+      "end_seconds": 6101,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "炉心融解",
+      "title_canonical": "炉心融解",
+      "original_artist": "iroha(sasaki)",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_fa117a487d",
+      "start_seconds": 6260,
+      "end_seconds": 6558,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "なんでもないや",
+      "title_canonical": "なんでもないや",
+      "original_artist": "RADWIMPS",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_72bbc024fe",
+      "start_seconds": 6567,
+      "end_seconds": 6746,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "アイロニ",
+      "title_canonical": "アイロニ",
+      "original_artist": "すこっぷ",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_48050c149b",
+      "start_seconds": 6827,
+      "end_seconds": 7136,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "君の知らない物語",
+      "title_canonical": "君の知らない物語",
+      "original_artist": "supercell",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 19,
+      "song_id": "song_61943005f8",
+      "start_seconds": 7185,
+      "end_seconds": 7444,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "secret base ～君がくれたもの～",
+      "title_canonical": "secret base ～君がくれたもの～",
+      "original_artist": "ZONE",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 20,
+      "song_id": "song_4f577b5395",
+      "start_seconds": 7494,
+      "end_seconds": 7767,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "打上花火",
+      "title_canonical": "打上花火",
+      "original_artist": "DAOKO × 米津玄師",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 326,
+      "title_zh_tw": "深夜開場與小感冒報告",
+      "summary_zh_tw": "桃鈴ねね帶著些許鼻音開場，表示雖然有點累但還是想唱歌提振精神。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 7772,
+      "end_seconds": 9569,
+      "title_zh_tw": "富士急樂園與絕叫設施雜談",
+      "summary_zh_tw": "結束歌唱後感謝大家支持，接著興奮地分享對高空設施、富士急樂園雲霄飛車與未來行程的話題。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "3LKYRF1npZ8",
+      "title": "Nene reveals the secret to enjoying roller coasters",
+      "channel_name": "torisubs",
+      "published_at": null,
+      "duration_seconds": 184,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "C5g4X4JPzeo",
+      "title": "ホロライブ 銀魂主題歌メドレー",
+      "channel_name": "ホロライブゲーマーズ【切り抜き】",
+      "published_at": null,
+      "duration_seconds": 3149,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "grAZSoc-HSs",
+      "title": "【桃鈴音音】五期生永遠是五位 \"ハッピーシンセサイザ\"(快樂同步器)雙字幕【Hololive/ホロライブ】 | 歌曲翻譯剪輯",
+      "channel_name": "R.P.S. Channel",
+      "published_at": null,
+      "duration_seconds": 262,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "uUVmNWcVCmg",
+      "title": "【ホロメンとあの頃に戻れる】懐メロシリーズ・Part10〈14年・15年〉",
+      "channel_name": "ホロライブゲーマーズ【切り抜き】",
+      "published_at": null,
+      "duration_seconds": 9019,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b075",
+  "source_generated_at": "2026-12-14T09:30:00Z"
+}

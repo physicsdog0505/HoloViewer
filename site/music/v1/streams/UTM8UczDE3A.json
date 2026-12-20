@@ -1,0 +1,480 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "UTM8UczDE3A",
+  "channel_id": "UC0TXe_LYZ4scaW2XMyi5_kw",
+  "channel_name": "AZKi",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】のーぷらんで歌う～～～！！！アニソン・J-POP・ボカロ・声優ソング / Singing Stream【ホロライブ / AZKi】",
+  "published_at": "2025-02-28T14:28:28Z",
+  "duration_seconds": 7873,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "AZKi"
+  ],
+  "stream_summary_zh_tw": "本場為 AZKi 的突襲無計畫歌回，原定自由點歌卻意外演變成橫跨聲優歌曲、動畫主題曲、VOCALOID 與 J-POP 的精選之夜，共演唱 11 首橫跨世代的經典曲目；後半段也介紹了最新聯名頭套吉祥物周邊，並在安可與 Super Chat 感謝環節後溫馨收尾。",
+  "track_count": 11,
+  "playable_track_count": 11,
+  "talk_chapter_count": 12,
+  "clip_count": 13,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_4e4efdd8e6",
+      "start_seconds": 471,
+      "end_seconds": 739,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Astrogation - 水樹奈々",
+      "title_canonical": "Astrogation",
+      "original_artist": "水樹奈々",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "V7kRKGsEhXU",
+          "title": "【歌詞付き】Astrogation・水樹奈々(mizuki nana)【AZKi/歌枠(2025/2/28)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 270,
+          "source_start_seconds": 471,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_676161f0ce",
+      "start_seconds": 857,
+      "end_seconds": 1103,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "fancy baby doll - 田村ゆかり",
+      "title_canonical": "fancy baby doll",
+      "original_artist": "田村ゆかり",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "UdBaSFmmbx0",
+          "title": "【歌詞付き】fancy baby doll・田村ゆかり(tamurayukari)【AZKi/歌枠(2025/2/28)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 249,
+          "source_start_seconds": 857,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_1680bad72d",
+      "start_seconds": 1269,
+      "end_seconds": 1536,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "なのです☆ - 羽入(堀江由衣)",
+      "title_canonical": "なのです☆",
+      "original_artist": "羽入 (CV: 堀江由衣)",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "Yx3bw43Cb0Q",
+          "title": "【歌詞付き】なのです☆(Nanodesu)・堀江由衣(HorieYui)【AZKi/歌枠(2025/2/28)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 268,
+          "source_start_seconds": 1269,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_7eb194c325",
+      "start_seconds": 1755,
+      "end_seconds": 2011,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヘミソフィア - 坂本真綾",
+      "title_canonical": "ヘミソフィア",
+      "original_artist": "坂本真綾",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "0OzNEL0uR4g",
+          "title": "【歌詞付き】ヘミソフィア(hemisophia)・坂本真綾(sakamotomaaya)【AZKi/歌枠(2025/2/28)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 248,
+          "source_start_seconds": 1755,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_d89a125bbe",
+      "start_seconds": 2238,
+      "end_seconds": 2510,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "デート・ア・ライブ - sweet ARMS",
+      "title_canonical": "デート・ア・ライブ",
+      "original_artist": "sweet ARMS",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "AlIenwyX4bU",
+          "title": "【歌詞付き】デート・ア・ライブ(DATE ALIVE)・sweet ARMS【AZKi/歌枠(2025/2/28)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 274,
+          "source_start_seconds": 2238,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_583b1ffa63",
+      "start_seconds": 2901,
+      "end_seconds": 3146,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "一度だけの恋なら - ワルキューレ",
+      "title_canonical": "一度だけの恋なら",
+      "original_artist": "ワルキューレ",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_fe2dfd628e",
+      "start_seconds": 3275,
+      "end_seconds": 3650,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "愛・おぼえていますか - ワルキューレ",
+      "title_canonical": "愛・おぼえていますか",
+      "original_artist": "ワルキューレ",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": "ワルキューレ ver.",
+      "clips": [
+        {
+          "clip_video_id": "e7Wj5t50uVA",
+          "title": "【歌詞付き】愛・おぼえていますか(Ai Oboeteimasuka)・飯島真理(IijimaMari)【AZKi/歌枠(2025/2/28)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 377,
+          "source_start_seconds": 3275,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_58301ca5a1",
+      "start_seconds": 4169,
+      "end_seconds": 4454,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ブラック★ロックシューター - supercell feat.初音ミク",
+      "title_canonical": "ブラック★ロックシューター",
+      "original_artist": "supercell feat. 初音ミク",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_77340b24d5",
+      "start_seconds": 4702,
+      "end_seconds": 4950,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "藍二乗 - ヨルシカ",
+      "title_canonical": "藍二乗",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "ZcJxA3m8XfA",
+          "title": "【歌詞付き】藍二乗(DeepIndigo)・ヨルシカ(yorushika)【AZKi/歌枠(2025/2/28)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 251,
+          "source_start_seconds": 4702,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_7f8211f16d",
+      "start_seconds": 5099,
+      "end_seconds": 5381,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "鯨 - Buzy",
+      "title_canonical": "鯨",
+      "original_artist": "Buzy",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "uJM7OeXzeFA",
+          "title": "【歌詞付き】鯨(Kujira)・Busy【AZKi/歌枠(2025/2/28)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 283,
+          "source_start_seconds": 5099,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_0b407a6c74",
+      "start_seconds": 5591,
+      "end_seconds": 5843,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ワールドイズマイン - supercell feat.初音ミク",
+      "title_canonical": "ワールドイズマイン",
+      "original_artist": "supercell feat. 初音ミク",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 471,
+      "title_zh_tw": "開場問候與無計畫歌回說明",
+      "summary_zh_tw": "播放開場動畫後向觀眾問好，回顧前一天在《Minecraft》親手跑圖繪製地圖的趣事與即將到來的 Fes，並說明這場突襲歌回沒有預排歌單、將透過 JOYSOUND 系統邊接受點歌邊輕鬆開唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 739,
+      "end_seconds": 857,
+      "title_zh_tw": "首曲感言與田村由香里選曲",
+      "summary_zh_tw": "分享終於能在直播唱到〈Astrogation〉的喜悅並推薦給初次聽到的觀眾，接著順著聲優歌手路線決定演唱田村由香里的代表作。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1103,
+      "end_seconds": 1269,
+      "title_zh_tw": "女性聲優話題與《暮蟬鳴泣時》角色歌",
+      "summary_zh_tw": "提到自己十分喜愛女性聲優歌曲，在曲庫中驚喜發現《暮蟬鳴泣時》羽入的經典角色歌〈なのです☆〉，直呼懷念並決定挑戰演唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1536,
+      "end_seconds": 1755,
+      "title_zh_tw": "懷舊回憶與坂本真綾選曲",
+      "summary_zh_tw": "笑稱再聊下去就要變成網路老人會，接著從觀眾點歌中挑選坂本真綾的作品，考量曲目表現後決定演唱〈ヘミソフィア〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2011,
+      "end_seconds": 2238,
+      "title_zh_tw": "飲水休息與《約會大作戰》點歌回應",
+      "summary_zh_tw": "喝水休息並感謝觀眾熱烈留言點歌，笑說雖然原本沒設主題但不知不覺變成了聲優歌曲專場，隨後回應觀眾點播準備演唱〈デート・ア・ライブ〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2510,
+      "end_seconds": 2901,
+      "title_zh_tw": "動畫曲風討論與《超時空要塞 Δ》選曲",
+      "summary_zh_tw": "讚嘆動畫歌曲宏偉的交響編曲，與觀眾聊起畢業季與懷舊動畫名曲後，決定挑戰ワルキューレ的〈一度だけの恋なら〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 3146,
+      "end_seconds": 3275,
+      "title_zh_tw": "轉調魅力感言與〈愛・おぼえていますか〉",
+      "summary_zh_tw": "笑稱宅宅最喜歡最後副歌的昇華轉調，接著決定順勢接唱ワルキューレ版本的經典名曲〈愛・おぼえていますか〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 3650,
+      "end_seconds": 4169,
+      "title_zh_tw": "VOCALOID 選曲與觀眾投票",
+      "summary_zh_tw": "驚覺開播已滿一小時卻還沒唱標題寫的 VOCALOID 與 J-POP，聊完 DECO*27 等創作人後讓觀眾在〈ブラック★ロックシューター〉與〈ワールドイズマイン〉之間二選一，最終先唱前者。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 4454,
+      "end_seconds": 4702,
+      "title_zh_tw": "J-POP 選曲思考與ヨルシカ推薦",
+      "summary_zh_tw": "唱完 VOCALOID 曲目後思考 J-POP 選曲，感嘆現在動畫歌與 J-POP 的界線越發模糊，最後挑選許久未唱的ヨルシカ經典曲目〈藍二乗〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 4950,
+      "end_seconds": 5099,
+      "title_zh_tw": "安可加碼與 Buzy〈鯨〉選曲",
+      "summary_zh_tw": "原定歌單告一段落後應觀眾安可決定加唱兩首，並想起自己一直想在 J-POP 環節演唱的 Buzy〈鯨〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 5381,
+      "end_seconds": 5591,
+      "title_zh_tw": "新周邊「頭套吉祥物」介紹與壓軸曲目",
+      "summary_zh_tw": "介紹當天正式發售的「Lovely Okaburi Mascot Series vol.1」聯名周邊（包含連帽外套、玩偶與徽章等），隨後宣布以觀眾呼聲極高的〈ワールドイズマイン〉作為壓軸。",
+      "clips": []
+    },
+    {
+      "chapter_index": 12,
+      "start_seconds": 5843,
+      "end_seconds": 7872,
+      "title_zh_tw": "二月回顧、遊戲閒聊與 Super Chat 感謝",
+      "summary_zh_tw": "演唱結束後回顧二月滿滿的《Minecraft》生活，聊起近期網路迷因與《魔物獵人》新作發售、東京劇烈溫差及下週 Fes 的天氣祈願，最後逐一唱名感謝所有 Super Chat 與會員支持並道別下播。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "1XttPakbm3M",
+      "title": "因為全部人都跑去狩獵,AZKi感覺麥塊變得有點冷清,不過麥塊的居民是不會離開的!【AZKi】【Hololive中文精華】",
+      "channel_name": "單推AZKiの開拓者",
+      "published_at": null,
+      "duration_seconds": 164,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "70FiEEZDuTE",
+      "title": "【歌詞付き】ワールドイズマイン(World is Mine)・ryo(supercell)【AZKi/歌枠(2025/2/28)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 253,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "DMBPulZVmyA",
+      "title": "【歌詞付き】一度だけの恋なら(IchidodakenoKoinara)・ワルキューレ(walkure)【AZKi/歌枠(2025/2/28)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 246,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Ior_dVr37HM",
+      "title": "【歌詞付き】ブラック★ロックシューター(BLACK★ROCK SHOOTER)・ryo(supercell)【AZKi/歌枠(2025/2/28)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 287,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "OyY4ufUp2AA",
+      "title": "TOP 10 CANTANTES DE HOLOLIVE (Hololive español)",
+      "channel_name": "Holodosis",
+      "published_at": null,
+      "duration_seconds": 927,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w2-b027",
+  "source_generated_at": "2026-12-14T03:54:00Z"
+}

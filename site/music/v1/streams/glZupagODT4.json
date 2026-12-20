@@ -1,0 +1,266 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "glZupagODT4",
+  "channel_id": "UCgmPnx-EEeOrZSg5Tiw7ZRQ",
+  "channel_name": "Hakos Baelz",
+  "group": "EN",
+  "member_status": "active",
+  "title": "≪歌枠≫ 久しぶりに日本語だけ配信！PART 2",
+  "published_at": "2022-01-20T14:26:50Z",
+  "duration_seconds": 4724,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Hakos Baelz"
+  ],
+  "stream_summary_zh_tw": "Hakos Baelz 久違的全日文限定歌回第二部，接續上半場斷線後重新開台，以全日文雜談穿插演唱五首抒情與動畫金曲。",
+  "track_count": 5,
+  "playable_track_count": 5,
+  "talk_chapter_count": 3,
+  "clip_count": 10,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_c69356400c",
+      "start_seconds": 191,
+      "end_seconds": 488,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "僕が死のうと思ったのは",
+      "title_canonical": "僕が死のうと思ったのは",
+      "original_artist": "中島美嘉",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_38415bbc0f",
+      "start_seconds": 921,
+      "end_seconds": 1209,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Moments",
+      "title_canonical": "Moments",
+      "original_artist": "浜崎あゆみ",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "9fZp5muKKdU",
+          "title": "【ホロライブ/Hakos Baelz🎲】Moments  BY Hakos Baelz🎲",
+          "channel_name": "重大OuO",
+          "published_at": null,
+          "duration_seconds": 336,
+          "source_start_seconds": 921,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_cf2989023b",
+      "start_seconds": 1429,
+      "end_seconds": 1772,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "灰色と青",
+      "title_canonical": "灰色と青",
+      "original_artist": "米津玄師 + 菅田将暉",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_bc4f6b606b",
+      "start_seconds": 1979,
+      "end_seconds": 2245,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "グランドエスケープ",
+      "title_canonical": "グランドエスケープ",
+      "original_artist": "RADWIMPS feat. 三浦透子",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": "途中リテイクあり",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_acdcf15790",
+      "start_seconds": 2413,
+      "end_seconds": 2828,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "スパークル",
+      "title_canonical": "スパークル",
+      "original_artist": "RADWIMPS",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 191,
+      "title_zh_tw": "重開直播開場與續唱說明",
+      "summary_zh_tw": "接續上半場斷線後重新開台，向觀眾說明挑戰全日文並重唱「僕が死のうと思ったのは」。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 488,
+      "end_seconds": 921,
+      "title_zh_tw": "全日文雜談與歌曲感想",
+      "summary_zh_tw": "演唱後用日文與聊天室分享選曲心情與近期生活。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 2828,
+      "end_seconds": 4724,
+      "title_zh_tw": "後半段全日文聊天與收尾",
+      "summary_zh_tw": "歌曲演唱結束後持續以全日文和觀眾暢聊近況並感謝收聽。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "3fbL_RrhYj0",
+      "title": "Калли зашла немного не вовремя на стрим【 HololiveEN  | Hololive RU SUB】",
+      "channel_name": "tba543f87",
+      "published_at": null,
+      "duration_seconds": 74,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "6queD70BN-Y",
+      "title": "칼리 발냄새 맡게 해줘! [홀로라이브EN 클립]",
+      "channel_name": "MelonCoffee",
+      "published_at": null,
+      "duration_seconds": 97,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "E316d7pdfVA",
+      "title": "𝐁𝐚𝐞 𝐝𝐢𝐝𝐧'𝐭 𝐞𝐱𝐩𝐞𝐜𝐭 𝐂𝐚𝐥𝐥𝐢 𝐭𝐨 𝐬𝐡𝐨𝐰 𝐮𝐩 |Hololive EN|",
+      "channel_name": "Gomi Simpington Ch.",
+      "published_at": null,
+      "duration_seconds": 72,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "P-_VHaxHh4U",
+      "title": "Calli Let Me SMELL Your Feet -Hakos Baelz 2022 #hololive #vtuber #hololiveen",
+      "channel_name": "Siel Ch.",
+      "published_at": null,
+      "duration_seconds": 49,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Spb31MfiJuQ",
+      "title": "死神提起她看勞贖台遇到的趣事  種種巧合讓琉依姐笑到不行w【Hololive森美聲x鷹嶺琉依】",
+      "channel_name": "用肝在翻譯【青桐高校分部】",
+      "published_at": null,
+      "duration_seconds": 124,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "boRtDo8XS90",
+      "title": "How To Traumatise Mori 101",
+      "channel_name": "Vadur",
+      "published_at": null,
+      "duration_seconds": 17,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "by-FOIpAP1U",
+      "title": "[CC英文字幕]Baelz要聞死神的腳 死神表示:WTF?【Hako Baelz/HoloEN中文】",
+      "channel_name": "Celi",
+      "published_at": null,
+      "duration_seconds": 109,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "tyupddyDUnk",
+      "title": "【ホロライブ/Hakos Baelz🎲】僕が死のうと思ったのわ  BY Hakos Baelz🎲",
+      "channel_name": "重大OuO",
+      "published_at": null,
+      "duration_seconds": 375,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "unDco2DowEk",
+      "title": "勞贖唸了一個SC的名字叫「Calli讓我聞你的腳」,結果真的被死神聽到...慌張到不行的勞贖有夠可愛www【Hakos Baelz】【Hololive/ホロライブ】【vtuber中文字幕】",
+      "channel_name": "Hololive大好き台湾勢",
+      "published_at": null,
+      "duration_seconds": 94,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b058",
+  "source_generated_at": "2026-12-14T10:20:00Z"
+}

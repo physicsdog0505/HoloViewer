@@ -1,0 +1,301 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "9e8Wnx-FRQk",
+  "channel_id": "UCt9H_RpQzhxzlyBxFqrdHqA",
+  "channel_name": "Fuwawa Abyssgard / Mococo Abyssgard",
+  "group": "EN",
+  "member_status": "active",
+  "title": "【FUWAMOCO ROCK N' RAWR PARTY】fwmc beats straight into your heart ♪",
+  "published_at": "2023-10-08T04:15:20Z",
+  "duration_seconds": 10978,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Fuwawa Abyssgard",
+    "Mococo Abyssgard"
+  ],
+  "stream_summary_zh_tw": "FUWAMOCO 的雙週例行歌回「ROCK N' RAWR PARTY」，以「自由、歡樂與胡鬧」為調性，熱唱十三首橫跨偶像、動畫、昭和金曲、Vocaloid 與企業社歌的日語名曲，並由觀眾投票安可〈ワールドイズマイン〉，後半段公開下週行程表與讀取超級聊天。",
+  "track_count": 14,
+  "playable_track_count": 14,
+  "talk_chapter_count": 4,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_c21cc00acc",
+      "start_seconds": 504,
+      "end_seconds": 725,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "行くぜっ！怪盗少女",
+      "title_canonical": "行くぜっ！怪盗少女",
+      "original_artist": "ももいろクローバーZ",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_33255cfb0a",
+      "start_seconds": 892,
+      "end_seconds": 1090,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "オトナブルー",
+      "title_canonical": "オトナブルー",
+      "original_artist": "新しい学校のリーダーズ",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_9d0cb8b328",
+      "start_seconds": 1250,
+      "end_seconds": 1460,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "おどるポンポコリン",
+      "title_canonical": "おどるポンポコリン",
+      "original_artist": "B.B.クィーンズ",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_333d3d7f78",
+      "start_seconds": 1610,
+      "end_seconds": 1840,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "碧いうさぎ",
+      "title_canonical": "碧いうさぎ",
+      "original_artist": "酒井法子",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_4c507e11cd",
+      "start_seconds": 2005,
+      "end_seconds": 2210,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "リンダ リンダ",
+      "title_canonical": "リンダ リンダ",
+      "original_artist": "THE BLUE HEARTS",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_a786db793c",
+      "start_seconds": 2365,
+      "end_seconds": 2635,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "promise",
+      "title_canonical": "promise",
+      "original_artist": "広瀬香美",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_cfafc2ad9d",
+      "start_seconds": 2784,
+      "end_seconds": 3120,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "魂のルフラン",
+      "title_canonical": "魂のルフラン",
+      "original_artist": "高橋洋子",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_b155433617",
+      "start_seconds": 3383,
+      "end_seconds": 3590,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "バラライカ",
+      "title_canonical": "バラライカ",
+      "original_artist": "月島きらり starring 久住小春 (モーニング娘。)",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_039ee87361",
+      "start_seconds": 3803,
+      "end_seconds": 4010,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "if...",
+      "title_canonical": "if...",
+      "original_artist": "DA PUMP",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_ee755f9da2",
+      "start_seconds": 4162,
+      "end_seconds": 4375,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Get Wild",
+      "title_canonical": "Get Wild",
+      "original_artist": "TM NETWORK",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_0b407a6c74",
+      "start_seconds": 4522,
+      "end_seconds": 4775,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ワールドイズマイン",
+      "title_canonical": "ワールドイズマイン",
+      "original_artist": "supercell feat. 初音ミク",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_9018514475",
+      "start_seconds": 4910,
+      "end_seconds": 5205,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "世界はそれを愛と呼ぶんだぜ",
+      "title_canonical": "世界はそれを愛と呼ぶんだぜ",
+      "original_artist": "サンボマスター",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_4709fee720",
+      "start_seconds": 5390,
+      "end_seconds": 5575,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "日本ブレイク工業 社歌",
+      "title_canonical": "日本ブレイク工業 社歌",
+      "original_artist": "萬Z(量産型)",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_0b407a6c74",
+      "start_seconds": 5931,
+      "end_seconds": 6205,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ワールドイズマイン",
+      "title_canonical": "ワールドイズマイン",
+      "original_artist": "supercell feat. 初音ミク",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": "encore",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 503,
+      "title_zh_tw": "開場檢票與歌回主題說明",
+      "summary_zh_tw": "歡迎 Ruffians 進入演唱會舞台，說明本次沒有特定年代限制、純粹演唱兩人喜歡的快樂歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 5576,
+      "end_seconds": 5930,
+      "title_zh_tw": "觀眾投票選出安可曲",
+      "summary_zh_tw": "開放聊天室投票選出想再聽一次的曲目，最終決定加唱〈ワールドイズマイン〉作為安可。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 6206,
+      "end_seconds": 6940,
+      "title_zh_tw": "突襲西瓜遊戲預告與下週行程公開",
+      "summary_zh_tw": "感謝參與並預告兩週後的近萬聖節歌回、稍後的《西瓜遊戲》3000 分挑戰，以及下週與 Anya 連動、恐怖電影同時視聽等完整行程。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 6941,
+      "end_seconds": 10978,
+      "title_zh_tw": "會後雜談與超級聊天感謝",
+      "summary_zh_tw": "逐一唸出並感謝觀眾的超級聊天，回顧歌回選曲花絮、雙胞胎互動與慶祝近期突破百場直播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b011",
+  "source_generated_at": "2026-12-14T08:00:00Z"
+}

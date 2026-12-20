@@ -1,0 +1,296 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "7ggUV610_kc",
+  "channel_id": "UC9LSiN9hXI55svYEBrrK-tw",
+  "channel_name": "Isaki Riona",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【ボカロ歌枠】告知ありボカロ歌枠っ！！やってくよ！【ホロライブ DEV_IS 響咲リオナ】",
+  "published_at": "2025-10-14T12:15:49Z",
+  "duration_seconds": 3545,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Isaki Riona",
+    "Koganei Niko"
+  ],
+  "stream_summary_zh_tw": "響咲リオナ因自家電腦故障，特別借用虎金妃笑虎的設備與場地舉辦的 Vocaloid 主題歌回直播。全場共演唱 9 首歌曲（含 1 首回應虎金妃笑虎玩笑的〈可愛くてごめん〉及 8 首經典 Vocaloid 曲目），其中〈Gimme×Gimme〉更與在場的虎金妃笑虎臨時雙人合唱，兩人穿插輕鬆逗趣的日常與設備吐槽，尾聲並揭曉《#コンパス》翻唱投稿活動告知。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 10,
+  "clip_count": 3,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_48e3c2d53c",
+      "start_seconds": 338,
+      "end_seconds": 518,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "1925",
+      "title_canonical": "1925",
+      "original_artist": "T-POCKET",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_e10ff894cb",
+      "start_seconds": 603,
+      "end_seconds": 812,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "可愛くてごめん",
+      "title_canonical": "可愛くてごめん",
+      "original_artist": "HoneyWorks",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": "針對虎金妃笑虎椅子高度玩笑的即興回應選曲（非 Vocaloid 曲）",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_b07c72ba80",
+      "start_seconds": 875,
+      "end_seconds": 1091,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "妄想税",
+      "title_canonical": "妄想税",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_637e72c3eb",
+      "start_seconds": 1210,
+      "end_seconds": 1320,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "KING",
+      "title_canonical": "KING",
+      "original_artist": "Kanaria",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": "原曲 Key 挑戰",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_2ee003a8ae",
+      "start_seconds": 1452,
+      "end_seconds": 1670,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "からくりピエロ",
+      "title_canonical": "からくりピエロ",
+      "original_artist": "40mP",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_611b8e0241",
+      "start_seconds": 1794,
+      "end_seconds": 1982,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ゴーストルール",
+      "title_canonical": "ゴーストルール",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_b7f5d268d8",
+      "start_seconds": 2350,
+      "end_seconds": 2529,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "天ノ弱",
+      "title_canonical": "天ノ弱",
+      "original_artist": "164",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_1c2d50d5c5",
+      "start_seconds": 2650,
+      "end_seconds": 2850,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Gimme×Gimme",
+      "title_canonical": "Gimme×Gimme",
+      "original_artist": "八王子P × Giga",
+      "singers": [
+        "Isaki Riona",
+        "Koganei Niko"
+      ],
+      "version_note": "與虎金妃笑虎雙人合唱",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_caaa1dac7a",
+      "start_seconds": 3120,
+      "end_seconds": 3375,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "千本桜",
+      "title_canonical": "千本桜",
+      "original_artist": "黒うさP",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 337,
+      "title_zh_tw": "開場問候與借用設備說明",
+      "summary_zh_tw": "響咲リオナ說明因自家電腦故障，本次特別借用虎金妃笑虎的電腦與住處進行 Vocaloid 歌回直播，並在虎金妃笑虎旁觀加油下準備開唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 519,
+      "end_seconds": 602,
+      "title_zh_tw": "座椅高度趣事",
+      "summary_zh_tw": "唱完〈1925〉後，兩人圍繞椅子高度與雙腳懸空晃動的話題鬥嘴互動。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 813,
+      "end_seconds": 874,
+      "title_zh_tw": "回歸 Vocaloid 主題",
+      "summary_zh_tw": "演唱〈可愛くてごめん〉作為回應玩笑的插曲後，說明接下來回到 Vocaloid 歌曲主題。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1092,
+      "end_seconds": 1209,
+      "title_zh_tw": "高音與定調討論",
+      "summary_zh_tw": "唱完〈妄想税〉後與虎金妃笑虎聊到伴奏與音準細節，並討論接下來〈KING〉的原曲音域挑戰。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1321,
+      "end_seconds": 1451,
+      "title_zh_tw": "音量震撼與互動",
+      "summary_zh_tw": "挑戰原曲 Key〈KING〉時因歌聲宏亮讓虎金妃笑虎笑稱房子快震破，接著調整站位準備下一首抒情曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 1671,
+      "end_seconds": 1793,
+      "title_zh_tw": "觀眾日常近況聊天",
+      "summary_zh_tw": "唱完〈からくりピエロ〉後分享自己當天舞蹈課程行程，並詢問觀眾上班、上學與下雨天的生活近況。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 1983,
+      "end_seconds": 2349,
+      "title_zh_tw": "麥克風與混音設備交流",
+      "summary_zh_tw": "唱完〈ゴーストルール〉後稱讚虎金妃笑虎的麥克風與混音設定讓歌聲更清晰，並笑談想整套買下同款設備。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 2530,
+      "end_seconds": 2649,
+      "title_zh_tw": "邀請虎金妃笑虎合唱",
+      "summary_zh_tw": "唱完〈天ノ弱〉後被吐槽站起來認真唱太大聲，隨後臨時邀請虎金妃笑虎一起合唱〈Gimme×Gimme〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 2851,
+      "end_seconds": 3119,
+      "title_zh_tw": "回憶初識印象",
+      "summary_zh_tw": "合唱完〈Gimme×Gimme〉後，兩人回顧剛認識彼此時的緊張模樣與對彼此的第一印象。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 3376,
+      "end_seconds": 3545,
+      "title_zh_tw": "日常趣事與翻唱投稿告知",
+      "summary_zh_tw": "唱完〈千本桜〉後分享褲子標籤沒剪的趣事，最後正式告知參與《#コンパス》「エンジョイ部アワード2025」活動的翻唱投稿消息並道別。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "3WHVEsplkyU",
+      "title": "【2025年10月その②】月刊ホロライブ腹筋崩壊シーンまとめwww【ホロライブ切り抜き/フブミオ/ぺこヴィヴィ/ねねポル/リオニコ/かなた/ころね/フレア/星街剣持/総集編】",
+      "channel_name": "ホロライブ切り抜きまとめ💫",
+      "published_at": null,
+      "duration_seconds": 5649,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "JfCIF2TSRtg",
+      "title": "RioNiko 第二章 與妳 【リオニコ/響咲莉歐娜/虎金妃笑虎/hololive中文翻譯】",
+      "channel_name": "響咲小姐讓人想笑",
+      "published_at": null,
+      "duration_seconds": 25153,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "n6edE3ZN8Ks",
+      "title": "【到府歌回】因為電腦壞掉又借不到錄音室,只好跑到笑虎家開歌回的Riona【響咲莉歐娜/虎金妃笑虎/hololive中文翻譯】",
+      "channel_name": "響咲小姐讓人想笑",
+      "published_at": null,
+      "duration_seconds": 486,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w2-b007",
+  "source_generated_at": "2026-12-13T21:59:16Z"
+}

@@ -1,0 +1,231 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "zoHoVtb-yww",
+  "channel_id": "UCvaTdHTWBGv3MKj3KVqJVCw",
+  "channel_name": "Nekomata Okayu",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【ゲスト多数！超重大告知も！】#猫又おかゆ生誕祭2024  Cat♥Hoodie  楽しんでいってネ🍰🎉【猫又おかゆ/ホロライブ】",
+  "published_at": "2024-02-22T12:04:06Z",
+  "duration_seconds": 3900,
+  "category": "music_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "description",
+  "participants": [
+    "猫又おかゆ",
+    "白上フブキ",
+    "大神ミオ",
+    "戌神ころね",
+    "La",
+    "鷹嶺ルイ",
+    "Amamiya Kokoro",
+    "Shiina Yuika"
+  ],
+  "stream_summary_zh_tw": "貓又小粥 2024 年生日紀念 3D 演唱會「Cat♥Hoodie」（全編預錄），邀請了多位 hololive 與彩虹社嘉賓同台演出，並穿插 Gamers 綜藝大喜利單元與新原創曲《ネコカブリーナ》及重大合作告知。",
+  "track_count": 8,
+  "playable_track_count": 8,
+  "talk_chapter_count": 7,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_709f2cdbd4",
+      "start_seconds": 375,
+      "end_seconds": 628,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "プラチナ",
+      "title_canonical": "プラチナ",
+      "original_artist": "坂本真綾",
+      "singers": [
+        "猫又おかゆ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_6606c32e12",
+      "start_seconds": 756,
+      "end_seconds": 1013,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ぼなぺてぃーと♡S（ゲスト：フブキ/ミオ/ころね/ラプラス/ルイ）",
+      "title_canonical": "ぼなぺてぃーと♡S",
+      "original_artist": "ブレンド・A",
+      "singers": [
+        "猫又おかゆ",
+        "白上フブキ",
+        "大神ミオ",
+        "戌神ころね",
+        "La",
+        "鷹嶺ルイ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_39fd530a17",
+      "start_seconds": 1228,
+      "end_seconds": 1382,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "けーたいみしてよ",
+      "title_canonical": "けーたいみしてよ",
+      "original_artist": "MAISONdes feat. はしメロ, maeshima soshi",
+      "singers": [
+        "猫又おかゆ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_133e0ae234",
+      "start_seconds": 1382,
+      "end_seconds": 1659,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "粛聖!! ロリ神レクイエム☆（ゲスト：天宮こころ/椎名唯華）",
+      "title_canonical": "粛聖!! ロリ神レクイエム☆",
+      "original_artist": "しぐれうい",
+      "singers": [
+        "猫又おかゆ",
+        "Amamiya Kokoro",
+        "Shiina Yuika"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_2986e05726",
+      "start_seconds": 1904,
+      "end_seconds": 2142,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "スマイルあげない",
+      "title_canonical": "スマイルあげない",
+      "original_artist": "ano",
+      "singers": [
+        "猫又おかゆ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_b04b4cc9b0",
+      "start_seconds": 2142,
+      "end_seconds": 2376,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "おばけのウケねらい",
+      "title_canonical": "おばけのウケねらい",
+      "original_artist": "ピノキオピー",
+      "singers": [
+        "猫又おかゆ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_561cfeab3f",
+      "start_seconds": 2873,
+      "end_seconds": 3092,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アイドル（ゲスト：フブキ/ミオ/ころね）",
+      "title_canonical": "アイドル",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "猫又おかゆ",
+        "白上フブキ",
+        "大神ミオ",
+        "戌神ころね"
+      ],
+      "version_note": "hololive GAMERS 合唱",
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_70f8697d00",
+      "start_seconds": 3314,
+      "end_seconds": 3535,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ネコカブリーナ（新曲！）",
+      "title_canonical": "ネコカブリーナ",
+      "original_artist": "猫又おかゆ",
+      "singers": [
+        "猫又おかゆ"
+      ],
+      "version_note": "新原創曲初公開（ピノキオピー製作）",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 302,
+      "end_seconds": 375,
+      "title_zh_tw": "開場",
+      "summary_zh_tw": "生日 3D 演唱會正式開場。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 628,
+      "end_seconds": 756,
+      "title_zh_tw": "開場 MC 與舞台介紹",
+      "summary_zh_tw": "小粥向觀眾問候並分享第一首歌的感想，預告舞台隱藏機關與演唱會標題含義。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1013,
+      "end_seconds": 1228,
+      "title_zh_tw": "妹系角色扮演慶生 MC",
+      "summary_zh_tw": "合唱嘉賓輪流扮演小粥的妹妹或弟弟進行祝賀與情境互動。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1659,
+      "end_seconds": 1904,
+      "title_zh_tw": "天宮心、椎名唯華互動 MC",
+      "summary_zh_tw": "三人於台上重現背景插畫姿勢並合影留念，暢聊演出感想。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2376,
+      "end_seconds": 2873,
+      "title_zh_tw": "Gamers 綜藝大喜利單元",
+      "summary_zh_tw": "hololive GAMERS 成員挑戰大喜利題目，答不好笑就會觸發舞台機關掉入地板。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 3092,
+      "end_seconds": 3314,
+      "title_zh_tw": "Gamers 感言與おかにゃん登場",
+      "summary_zh_tw": "Gamers 成員再次祝賀生日並退場，隨後換裝完畢的小粥與 3D 化的おかにゃん互動並預告新曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 3535,
+      "end_seconds": 3800,
+      "title_zh_tw": "重大告知與生日周邊介紹",
+      "summary_zh_tw": "公布新原創曲動畫 MV 首播、SOUND VOLTEX 聯動合作及 2024 生日紀念周邊商品。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w3-b022",
+  "source_generated_at": "2026-12-14T07:22:00Z"
+}

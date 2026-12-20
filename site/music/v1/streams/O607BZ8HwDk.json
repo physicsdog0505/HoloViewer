@@ -1,0 +1,333 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "O607BZ8HwDk",
+  "channel_id": "UCYz_5n-uDuChHtLo7My1HnQ",
+  "channel_name": "Kureiji Ollie",
+  "group": "ID",
+  "member_status": "active",
+  "title": "【#REBIRTH3D】Kureiji Ollie's 3D Birthday LIVE 2024 - REBIRTH, The True Me【hololive Indonesia】",
+  "published_at": "2024-10-13T14:02:51Z",
+  "duration_seconds": 3713,
+  "category": "music_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Kureiji Ollie",
+    "Airani Iofifteen",
+    "Vestia Zeta",
+    "Ayunda Risu",
+    "Moona Hoshinova",
+    "Kaela Kovalskia",
+    "Kobo Kanaeru",
+    "Hanasaki Miyabi",
+    "holoro"
+  ],
+  "stream_summary_zh_tw": "Kureiji Ollie 舉辦 2024 年 3D 生日演唱會「REBIRTH, The True Me」，邀請多位 hololive ID 與 holostars 成員擔任嘉賓合唱，共帶來 9 首歌曲演出。",
+  "track_count": 9,
+  "playable_track_count": 0,
+  "talk_chapter_count": 0,
+  "clip_count": 11,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_19f0257913",
+      "start_seconds": 186,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "冒険でしょでしょ？",
+      "title_canonical": "冒険でしょでしょ？",
+      "original_artist": "平野綾",
+      "singers": [
+        "Kureiji Ollie",
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_6f52deb7f7",
+      "start_seconds": 538,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "言って。",
+      "title_canonical": "言って。",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Kureiji Ollie",
+        "Ayunda Risu",
+        "Vestia Zeta"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_33255cfb0a",
+      "start_seconds": 867,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "オトナブルー",
+      "title_canonical": "オトナブルー",
+      "original_artist": "新しい学校のリーダーズ",
+      "singers": [
+        "Kureiji Ollie",
+        "Moona Hoshinova",
+        "Kaela Kovalskia",
+        "Kobo Kanaeru"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_e2930ce9bb",
+      "start_seconds": 1183,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "サンドリヨン",
+      "title_canonical": "サンドリヨン",
+      "original_artist": "SignalP",
+      "singers": [
+        "Kureiji Ollie",
+        "Hanasaki Miyabi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_7d484d625f",
+      "start_seconds": 1650,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "ジャガーノート",
+      "title_canonical": "ジャガーノート",
+      "original_artist": "夏代孝明",
+      "singers": [
+        "Kureiji Ollie"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_8e7e41450a",
+      "start_seconds": 1925,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "アンデッドアリス",
+      "title_canonical": "アンデッドアリス",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Kureiji Ollie"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_54c755d0de",
+      "start_seconds": 2143,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "ローリンガール",
+      "title_canonical": "ローリンガール",
+      "original_artist": "wowaka",
+      "singers": [
+        "Kureiji Ollie"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_b6691069d3",
+      "start_seconds": 2341,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "蜜月アン・ドゥ・トロワ",
+      "title_canonical": "蜜月アン・ドゥ・トロワ",
+      "original_artist": "DATEKEN",
+      "singers": [
+        "Kureiji Ollie"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_b62f480133",
+      "start_seconds": 2624,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "shake it!",
+      "title_canonical": "shake it!",
+      "original_artist": "emon",
+      "singers": [
+        "Kureiji Ollie",
+        "holoro"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [],
+  "clips": [
+    {
+      "clip_video_id": "3eU7-0OBOyI",
+      "title": "[Shirakami Fubuki] When Fubuki Just Casually Give Beam And Teasing Ollie[TCG Card Shop Simulator]",
+      "channel_name": "Tora Clips",
+      "published_at": null,
+      "duration_seconds": 192,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "4Kgm6M9nDKk",
+      "title": "สรุปประวัติอย่างย่อของสุดยอดซอมบี้ไอดอล Kureiji Ollie【Vtuber Hololive | Kureiji Ollie ซับไทย】",
+      "channel_name": "Akane TH Sub",
+      "published_at": null,
+      "duration_seconds": 149,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "4j84_LuaVe8",
+      "title": "Ollie's hip dont lie",
+      "channel_name": "Ninja Zombie ch",
+      "published_at": null,
+      "duration_seconds": 59,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "DnDIbDhnhKU",
+      "title": "OLLIE NEW BIRTHDAY 3D OUTFIT IS ABSOLUTELY AMAZING!!!! (Hololive)",
+      "channel_name": "Whatopia",
+      "published_at": null,
+      "duration_seconds": 99,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "GI_G79wx4Hk",
+      "title": "致低潮中/容易焦慮的你 If you feel down, watch this【HoloID|HoloEN】#hololive中文   #holoen  #holoid",
+      "channel_name": "Sour",
+      "published_at": null,
+      "duration_seconds": 189,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "J-t9Z9DgQz0",
+      "title": "납작하잔아...빵빵하잔아...",
+      "channel_name": "Blue Guppy Ch. 青グッピー",
+      "published_at": null,
+      "duration_seconds": 110,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "OXczt6am5d0",
+      "title": "Ollie ได้ชุดใหม่มาก็ไม่วายต้องเถียงเรื่องขนาดกับแชท【Vtuber Hololive ซับไทย】",
+      "channel_name": "Akane TH Sub",
+      "published_at": null,
+      "duration_seconds": 244,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "XsI54Vla364",
+      "title": "ホロライブとホロスターズの3DLive共演集【#ホロスターズ切り抜き】",
+      "channel_name": "ホロ☆の日常【切り抜き】",
+      "published_at": null,
+      "duration_seconds": 729,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "YePoSvXWMQ0",
+      "title": "\"ทำไมชั้นถึงกลายเป็นซอมบี้?\"ตำนานเรื่องราวของ Ollie จาก - REBIRTH【Vtuber Hololive ซับไทย】",
+      "channel_name": "Akane TH Sub",
+      "published_at": null,
+      "duration_seconds": 573,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "afBQxDXhlkg",
+      "title": "Kureiji Ollie Lore in 4 minutes",
+      "channel_name": "Karl's Clips",
+      "published_at": null,
+      "duration_seconds": 257,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "lwmzvc81JPU",
+      "title": "Ollie's Hip Don't Lie and Leave No Crumb Behind【Vtuber Hololive】",
+      "channel_name": "Akane TH Sub",
+      "published_at": null,
+      "duration_seconds": 186,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w3-b009",
+  "source_generated_at": "2026-12-14T03:54:00Z"
+}

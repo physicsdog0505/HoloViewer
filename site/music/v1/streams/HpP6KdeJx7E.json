@@ -1,0 +1,402 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "HpP6KdeJx7E",
+  "channel_id": "UC5CwaMl1eIgY8h02uZw7u8A",
+  "channel_name": "Hoshimachi Suisei",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠 / 告知アリ】久しぶりのホロオリ曲縛り‼ 【星街すいせい】",
+  "published_at": "2026-04-14T11:49:16Z",
+  "duration_seconds": 3929,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Hoshimachi Suisei"
+  ],
+  "stream_summary_zh_tw": "星街彗星舉辦睽違許久的「hololive 原創曲限定」歌回，全程共演唱 9 首跨分支成員與團體原創曲，涵蓋 JP、EN、ID 與 DEV_IS（ReGLOSS、FLOW GLOW）等多組作品。直播中除了依個人音域調整部分曲目升降調外，也在後半段臨時接受聊天室點歌、現場下載伴奏加碼演唱《シャルイース》。歌回最後正式發表重大告知，揭曉由星街彗星製作的「Hoshimatic Project 第 3 彈」企劃前導預告，宣布 9 位參與成員的新曲、MV 與個別新衣裝，同時預告將擔任音乃瀨奏生誕祭 3D Live 來賓並提醒 8 週年紀念周邊預購截止。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 10,
+  "clip_count": 11,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_ce0520895d",
+      "start_seconds": 349,
+      "end_seconds": 560,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アトリエ",
+      "title_canonical": "アトリエ",
+      "original_artist": "不知火フレア",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": "降3個半音",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_ccfe9d98f0",
+      "start_seconds": 642,
+      "end_seconds": 825,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アワータイムイエロー",
+      "title_canonical": "アワータイムイエロー",
+      "original_artist": "ReGLOSS",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": "降3個半音",
+      "clips": [
+        {
+          "clip_video_id": "ykjx6RYv1bU",
+          "title": "アワータイムイエロー - ReGLOSS【星街すいせい/Hoshimachi Suisei】【歌回中文翻譯】",
+          "channel_name": "Fir3k0",
+          "published_at": null,
+          "duration_seconds": 186,
+          "source_start_seconds": 642,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_e6a77b339e",
+      "start_seconds": 942,
+      "end_seconds": 1140,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "DO U",
+      "title_canonical": "DO U",
+      "original_artist": "小鳥遊キアラ",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "cyvoTqZiVP0",
+          "title": "Kiara randomly got a DM about Suisei singing “DO U\" during her stream",
+          "channel_name": "smkTKJ",
+          "published_at": null,
+          "duration_seconds": 159,
+          "source_start_seconds": 942,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_e9e28f6155",
+      "start_seconds": 1222,
+      "end_seconds": 1410,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ナイトループ",
+      "title_canonical": "ナイトループ",
+      "original_artist": "大神ミオ",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "gepBtQxY35k",
+          "title": "ナイトループ (Night Loop) - 大神ミオ【星街すいせい/Hoshimachi Suisei】【歌回中文翻譯】",
+          "channel_name": "Fir3k0",
+          "published_at": null,
+          "duration_seconds": 192,
+          "source_start_seconds": 1222,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_7eed48353a",
+      "start_seconds": 1595,
+      "end_seconds": 1745,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "MAKE IT, BREAK IT",
+      "title_canonical": "MAKE IT, BREAK IT",
+      "original_artist": "FLOW GLOW",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_f48ebf2949",
+      "start_seconds": 1836,
+      "end_seconds": 2036,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "High Tide",
+      "title_canonical": "High Tide",
+      "original_artist": "ムーナ・ホシノヴァ",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_7fa165b186",
+      "start_seconds": 2288,
+      "end_seconds": 2545,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ラブレター",
+      "title_canonical": "ラブレター",
+      "original_artist": "夏色まつり",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": "降3個半音",
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_003fb8d7c3",
+      "start_seconds": 2877,
+      "end_seconds": 3140,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シャルイース",
+      "title_canonical": "シャルイース",
+      "original_artist": "アキ・ローゼンタール",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "D0DKa5BnZ20",
+          "title": "シャルイース - アキ・ローゼンタール【星街すいせい/Hoshimachi Suisei】【歌回中文翻譯】",
+          "channel_name": "Fir3k0",
+          "published_at": null,
+          "duration_seconds": 268,
+          "source_start_seconds": 2877,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_66e4f9d427",
+      "start_seconds": 3244,
+      "end_seconds": 3440,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "キスだけでいいからね",
+      "title_canonical": "キスだけでいいからね",
+      "original_artist": "猫又おかゆ",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 349,
+      "title_zh_tw": "開場與主題說明",
+      "summary_zh_tw": "待機畫面結束後星街彗星登場，說明本次為睽違許久的 hololive 原創曲限定歌回，並預告直播尾聲將有重要告知。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 560,
+      "end_seconds": 642,
+      "title_zh_tw": "曲間雜談：降調調整與選曲分享",
+      "summary_zh_tw": "演唱完《アトリエ》後說明為了配合音域將歌曲降了三個半音，接著銜接下一首 ReGLOSS 的團體原創曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 825,
+      "end_seconds": 942,
+      "title_zh_tw": "曲間雜談：選曲感想與英語曲挑戰",
+      "summary_zh_tw": "聊到非常喜歡《アワータイムイエロー》的旋律與歌詞，並預告接下來要挑戰小鳥遊琪亞拉的英文原創曲《DO U》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1140,
+      "end_seconds": 1222,
+      "title_zh_tw": "曲間雜談：英語節奏心得與次曲預告",
+      "summary_zh_tw": "唱完《DO U》後分享英語歌詞的節奏感與練習心得，隨後準備演唱大神澪的原創曲《ナイトループ》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1410,
+      "end_seconds": 1595,
+      "title_zh_tw": "曲間雜談：歌曲氛圍與饒舌段落準備",
+      "summary_zh_tw": "分享演唱《ナイトループ》的感受，並在下一首 FLOW GLOW 歌曲前確認高速歌詞與饒舌段落的換氣節奏。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 1745,
+      "end_seconds": 1836,
+      "title_zh_tw": "曲間雜談：高速曲挑戰後的小憩",
+      "summary_zh_tw": "剛唱完節奏緊湊的《MAKE IT, BREAK IT》稍微喘口氣，接著進入 Moona Hoshinova 的《High Tide》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 2036,
+      "end_seconds": 2288,
+      "title_zh_tw": "中場雜談：跨分支選曲與觀眾點歌",
+      "summary_zh_tw": "回顧前半場橫跨多組分支的選曲挑戰，與聊天室互動挑選接下來想唱的曲目，並決定演唱夏色祭的《ラブレター》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 2545,
+      "end_seconds": 2877,
+      "title_zh_tw": "曲間雜談：臨時加碼點歌與下載伴奏",
+      "summary_zh_tw": "應聊天室熱烈點歌臨時決定加唱亞綺·羅森塔爾的《シャルイース》，現場從 piapro 下載伴奏音源並核對歌詞與起唱時機。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 3140,
+      "end_seconds": 3244,
+      "title_zh_tw": "曲間雜談：加碼曲感想與壓軸互動",
+      "summary_zh_tw": "感嘆《シャルイース》難度極高且旋律動人，隨後在演唱壓軸曲貓又小粥的《キスだけでいいからね》前與聊天室輕鬆互動。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 3440,
+      "end_seconds": 3929,
+      "title_zh_tw": "重大告知與結尾感謝",
+      "summary_zh_tw": "正式公開「Hoshimatic Project 第 3 彈」企劃與前導影片，宣布九位成員新曲、MV 與個別新衣裝將於 4 月 17 日直播揭曉，並提醒生日暨 8 週年周邊預購截止及預告參與音乃瀨奏生誕祭 3D Live。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "NIUV57hgsyo",
+      "title": "When Suisei Sings A Clingy Love Song (Hoshimachi Suisei, Natsuiro Matsuri / Hololive) [Eng Subs]",
+      "channel_name": "Yura",
+      "published_at": null,
+      "duration_seconds": 148,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "QV5jykIfamE",
+      "title": "Okayu Made Suisei Do This To Sing Her Song (Hoshimachi Suisei, Nekomata Okayu / Hololive) [Eng Subs]",
+      "channel_name": "Yura",
+      "published_at": null,
+      "duration_seconds": 157,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "lqo9GDXU-7k",
+      "title": "Hoshimatic Project Returns! Suisei Hopes It Goes Trending! (Hoshimachi Suisei / Hololive) [Eng Subs]",
+      "channel_name": "Yura",
+      "published_at": null,
+      "duration_seconds": 230,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "nHNbAeZn-Bw",
+      "title": "【ENG Subs】The Difference Between a Yandere and a SUICOPATH When They Sing (Hololive)",
+      "channel_name": "Hatachi Vtuber Clips",
+      "published_at": null,
+      "duration_seconds": 129,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "s0m-Q4f1cik",
+      "title": "恐遊隨時會唱歌搞笑的歌姬星街彗星www...#shorts #short",
+      "channel_name": "秋元カイ",
+      "published_at": null,
+      "duration_seconds": 60,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "tU_sIDFjwu8",
+      "title": "살려주세요",
+      "channel_name": "하땃쥐 Hatachi",
+      "published_at": null,
+      "duration_seconds": 129,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "xQRPmqKq7Tg",
+      "title": "同首歌馬自立唱起來超可愛 ! 彗醬唱起來怎麼感覺超可怕 ! / 唱到超高難度的部分不小心發出不是彗醬的奇怪聲音 !【星街すいせい/星街彗星 】",
+      "channel_name": "星火(セイカ) Clip",
+      "published_at": null,
+      "duration_seconds": 371,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w1-b013",
+  "source_generated_at": ""
+}

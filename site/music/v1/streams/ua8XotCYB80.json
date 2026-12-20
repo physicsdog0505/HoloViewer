@@ -1,0 +1,326 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "ua8XotCYB80",
+  "channel_id": "UCp6993wxpyDPHUpavwDFqgg",
+  "channel_name": "Tokino Sora",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠/sing】夕方のまったり歌枠【ホロライブ/ときのそら】",
+  "published_at": "2024-01-21T08:44:32Z",
+  "duration_seconds": 5374,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Tokino Sora"
+  ],
+  "stream_summary_zh_tw": "本場為時乃空於 2024 年 1 月 21 日傍晚舉行的輕鬆歌回，涵蓋昭和經典〈異邦人〉、人氣動畫與搖滾曲目〈第ゼロ感〉、〈月光花〉、〈メリッサ〉、〈Rising Hope〉、乃木坂46〈サヨナラの意味〉及冬日抒情曲〈雪の華〉等 12 首作品，中後段宣傳迷你專輯《STAR STAR☆T》，最後以〈青春アーカイブ〉與 SorAZ 的〈MAG-NET〉劃下句點。",
+  "track_count": 12,
+  "playable_track_count": 12,
+  "talk_chapter_count": 13,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_45b3dabea8",
+      "start_seconds": 334,
+      "end_seconds": 555,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "異邦人 / stranger - 久保田早紀",
+      "title_canonical": "異邦人",
+      "original_artist": "久保田早紀",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_03b7958d62",
+      "start_seconds": 706,
+      "end_seconds": 977,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "第ゼロ感 / the zeroth sense - 10-FEET",
+      "title_canonical": "第ゼロ感",
+      "original_artist": "10-FEET",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_20916d149e",
+      "start_seconds": 1171,
+      "end_seconds": 1465,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "月光花 / moonlight flower - Janne Da Arc",
+      "title_canonical": "月光花",
+      "original_artist": "Janne Da Arc",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_d1886bcc4c",
+      "start_seconds": 1573,
+      "end_seconds": 1820,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "メリッサ / Melissa - ポルノグラフィティ",
+      "title_canonical": "メリッサ",
+      "original_artist": "ポルノグラフィティ",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_91f4116a5e",
+      "start_seconds": 1949,
+      "end_seconds": 2246,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "サヨナラの意味 / the meaning of good-bye - 乃木坂46",
+      "title_canonical": "サヨナラの意味",
+      "original_artist": "乃木坂46",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_cca3756c47",
+      "start_seconds": 2370,
+      "end_seconds": 2609,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夏祭り / summer festival - JITTERIN'JINN",
+      "title_canonical": "夏祭り",
+      "original_artist": "JITTERIN'JINN",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_abcd0b86e2",
+      "start_seconds": 2812,
+      "end_seconds": 3045,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハッピーシンセサイザ / Happy Synthesizer - EasyPop",
+      "title_canonical": "ハッピーシンセサイザ",
+      "original_artist": "EasyPop",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_02253d9119",
+      "start_seconds": 3197,
+      "end_seconds": 3530,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "雪の華 / snow flower - 中島美嘉",
+      "title_canonical": "雪の華",
+      "original_artist": "中島美嘉",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_40d9c6c3aa",
+      "start_seconds": 3682,
+      "end_seconds": 3927,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Rising Hope - LiSA",
+      "title_canonical": "Rising Hope",
+      "original_artist": "LiSA",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_633c0860f6",
+      "start_seconds": 4371,
+      "end_seconds": 4629,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ワールドイズマイン / World is Mine - ryo",
+      "title_canonical": "ワールドイズマイン",
+      "original_artist": "ryo (supercell)",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_3d1cd09400",
+      "start_seconds": 4745,
+      "end_seconds": 4927,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "青春アーカイブ / youth archive - Hololive IDOL PROJECT",
+      "title_canonical": "青春アーカイブ",
+      "original_artist": "Hololive IDOL PROJECT",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_b89e44454a",
+      "start_seconds": 5023,
+      "end_seconds": 5246,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "MAG-NET - SorAZ",
+      "title_canonical": "MAG-NET",
+      "original_artist": "SorAZ",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": "個人パートのみ",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 334,
+      "title_zh_tw": "開場問候與選曲緣由",
+      "summary_zh_tw": "在傍晚時分向觀眾打招呼，提到近一個月較少開台而準備了滿滿歌單，並聊到依觀眾許願選唱昭和名曲〈異邦人〉作為開場。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 555,
+      "end_seconds": 706,
+      "title_zh_tw": "選曲年代跨度與下一首預告",
+      "summary_zh_tw": "笑談從昭和時代一口氣跳到令和時代的選曲反差，並說明這次歌回就是為了唱〈異邦人〉與接下來這首平時常聽但首次挑戰演唱的熱血曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 977,
+      "end_seconds": 1171,
+      "title_zh_tw": "〈第ゼロ感〉滿足感與選曲方向",
+      "summary_zh_tw": "唱完〈第ゼロ感〉後直呼超爽快、滿足感爆表，接著在歌單應用程式中瀏覽曲庫，決定臨時切換成抒情路線選唱〈月光花〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1465,
+      "end_seconds": 1573,
+      "title_zh_tw": "間奏空檔趣談與《鋼之鍊金術師》選曲",
+      "summary_zh_tw": "笑聊歌曲尾奏太長不知如何填補空檔只好揮手帶過，接著決定演唱節奏熱血的動畫名曲〈メリッサ〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1820,
+      "end_seconds": 1949,
+      "title_zh_tw": "五十音選曲巧合與乃木坂46名曲",
+      "summary_zh_tw": "發現目前唱的歌剛好橫跨不同五十音行數，笑稱差點變成五十音縛歌回，隨後挑選自己非常喜歡的〈サヨナラの意味〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2246,
+      "end_seconds": 2370,
+      "title_zh_tw": "「さ行」選曲與季節錯位的夏日名曲",
+      "summary_zh_tw": "感嘆〈サヨナラの意味〉令人動容，接著面對「さ行」曲目選擇而笑稱雖然現在是冬天，還是決定應景一下唱首熱鬧的〈夏祭り〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 2609,
+      "end_seconds": 2812,
+      "title_zh_tw": "「は行」選曲腦力激盪",
+      "summary_zh_tw": "再次吐槽冬天唱夏日祭典歌太沒季節感，接著盤點「は行」候選歌曲，最後決定久違地挑戰〈ハッピーシンセサイザ〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 3045,
+      "end_seconds": 3197,
+      "title_zh_tw": "觀眾鼓勵與補唱〈雪の華〉",
+      "summary_zh_tw": "坦言這首歌音準不好抓，看到留言區有觀眾表示度過了辛苦的一週便溫柔安慰對方，並順勢接續先前預告過的〈雪の華〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 3530,
+      "end_seconds": 3682,
+      "title_zh_tw": "麥克風調整與「ら行」熱血曲挑戰",
+      "summary_zh_tw": "說明為了低音部分而調整了麥克風距離，接著進入「ら行」曲目討論，決定挑戰節奏緊湊的〈Rising Hope〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 3927,
+      "end_seconds": 4371,
+      "title_zh_tw": "迷你專輯《STAR STAR☆T》宣傳與「わ行」尋歌",
+      "summary_zh_tw": "宣傳將於3月6日發行的迷你專輯與親繪特典小卡，隨後為了尋找「わ行」曲目翻遍歌單曲庫，最後選定〈ワールドイズマイン〉進行挑戰。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 4629,
+      "end_seconds": 4745,
+      "title_zh_tw": "挑戰感言與全原創曲歌回約定",
+      "summary_zh_tw": "笑稱只記得副歌旋律導致後半段唱得有些吃力，並和觀眾約定改天再辦一場全原創曲限定歌回，接著演唱〈青春アーカイブ〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 12,
+      "start_seconds": 4927,
+      "end_seconds": 5023,
+      "title_zh_tw": "SorAZ新曲〈MAG-NET〉介紹與分工說明",
+      "summary_zh_tw": "預告壓軸曲目為組合SorAZ的專輯曲〈MAG-NET〉，說明因現場僅有一人而只演唱自己的歌詞段落，讓大家更清楚兩人的分配。",
+      "clips": []
+    },
+    {
+      "chapter_index": 13,
+      "start_seconds": 5246,
+      "end_seconds": 5374,
+      "title_zh_tw": "謝幕與晚間聯動預告",
+      "summary_zh_tw": "感謝觀眾收看本次傍晚歌回，預告晚上9點將參加櫻巫女的聯動企劃，並提醒大家期待SorAZ演唱會與訂閱按讚後道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b002",
+  "source_generated_at": "2026-12-14T05:05:00Z"
+}

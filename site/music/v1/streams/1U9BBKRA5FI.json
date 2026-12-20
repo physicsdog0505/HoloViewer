@@ -1,0 +1,633 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "1U9BBKRA5FI",
+  "channel_id": "UCP0BspO_AMEe3aQqqpo89Dg",
+  "channel_name": "Moona Hoshinova",
+  "group": "ID",
+  "member_status": "active",
+  "title": "【MoonUtau】Let's sing a song!【Moona】",
+  "published_at": "2021-04-02T16:21:37Z",
+  "duration_seconds": 10735,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Moona Hoshinova"
+  ],
+  "stream_summary_zh_tw": "Moona Hoshinova 長達近三小時的歌回，分為「伴奏演唱」與「清唱」兩大段落，涵蓋 AKB48、動畫熱曲、超時空要塞 Δ 與個人原創曲等 23 首曲目，中段穿插休息閒聊。",
+  "track_count": 23,
+  "playable_track_count": 23,
+  "talk_chapter_count": 4,
+  "clip_count": 15,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_70dddf4f65",
+      "start_seconds": 336,
+      "end_seconds": 575,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ごめんね、SUMMER",
+      "title_canonical": "ごめんね、SUMMER",
+      "original_artist": "SKE48",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_37504c756c",
+      "start_seconds": 794,
+      "end_seconds": 960,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Rolling star",
+      "title_canonical": "Rolling star",
+      "original_artist": "YUI",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_3e9e8f7099",
+      "start_seconds": 1113,
+      "end_seconds": 1234,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "愛の小さな歌",
+      "title_canonical": "愛の小さな歌",
+      "original_artist": "Moona Hoshinova",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "0BnHjSNKp20",
+          "title": "見た目とのギャップが凄い、日本の楽曲を歌うホロIDの歌姫メドレー【ホロライブ切り抜き/アユンダ・リス/ムーナ・ホシノヴァ/こぼ・かなえる】",
+          "channel_name": "つなげるVTube【切り抜きch】",
+          "published_at": null,
+          "duration_seconds": 372,
+          "source_start_seconds": 1113,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "2TY5AUnXx1I",
+          "title": "難得約會居然還要照顧野孩子Kobo...  對啦 我今年五歲!  中文字幕【Hololive ID Moona Hoshinova/Kobo Kanaeru/Kaela Kovalskia】",
+          "channel_name": "【兔月露璐的秘密音樂盒】",
+          "published_at": null,
+          "duration_seconds": 104,
+          "source_start_seconds": 1113,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_1490e15541",
+      "start_seconds": 1422,
+      "end_seconds": 1515,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "unlasting",
+      "title_canonical": "unlasting",
+      "original_artist": "LiSA",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_7dd0f0cdff",
+      "start_seconds": 1929,
+      "end_seconds": 2236,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "星が瞬くこんな夜に",
+      "title_canonical": "星が瞬くこんな夜に",
+      "original_artist": "supercell",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_9812c842ec",
+      "start_seconds": 2377,
+      "end_seconds": 2595,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "大声ダイヤモンド",
+      "title_canonical": "大声ダイヤモンド",
+      "original_artist": "AKB48",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_0816a8ddda",
+      "start_seconds": 2894,
+      "end_seconds": 3099,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "瞬き",
+      "title_canonical": "瞬き",
+      "original_artist": "back number",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_5a2c63ecbb",
+      "start_seconds": 3195,
+      "end_seconds": 3405,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夜に駆ける",
+      "title_canonical": "夜に駆ける",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "l-a-ZhM3dxI",
+          "title": "【Moona】 Moona Sing Yoru Ni Kakeru - Yoasobi",
+          "channel_name": "Avla Ch",
+          "published_at": null,
+          "duration_seconds": 262,
+          "source_start_seconds": 3195,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_3a1aa90be9",
+      "start_seconds": 3729,
+      "end_seconds": 3942,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Brave Shine",
+      "title_canonical": "Brave Shine",
+      "original_artist": "Aimer",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_df6422225b",
+      "start_seconds": 3993,
+      "end_seconds": 4215,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "unravel",
+      "title_canonical": "unravel",
+      "original_artist": "TK from 凛として時雨",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "QVGmptYiUjI",
+          "title": "【Moona】Moona Sing Unravel - Tokyo Ghoul",
+          "channel_name": "Avla Ch",
+          "published_at": null,
+          "duration_seconds": 267,
+          "source_start_seconds": 3993,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_2fbbf3336f",
+      "start_seconds": 4441,
+      "end_seconds": 4666,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "深い森",
+      "title_canonical": "深い森",
+      "original_artist": "Do As Infinity",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_61943005f8",
+      "start_seconds": 4879,
+      "end_seconds": 5149,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "secret base ～君がくれたもの～",
+      "title_canonical": "secret base ～君がくれたもの～",
+      "original_artist": "ZONE",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_7683859650",
+      "start_seconds": 6638,
+      "end_seconds": 6876,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "いけないボーダーライン",
+      "title_canonical": "いけないボーダーライン",
+      "original_artist": "ワルキューレ",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": "清唱",
+      "clips": [
+        {
+          "clip_video_id": "kNa0jYFA0BI",
+          "title": "【Moona】Moona sing Ikenai Borderline - Walkure",
+          "channel_name": "Avla Ch",
+          "published_at": null,
+          "duration_seconds": 242,
+          "source_start_seconds": 6638,
+          "attach_type": "track",
+          "track_index": 13,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_4743f79db4",
+      "start_seconds": 6960,
+      "end_seconds": 7222,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "心做し",
+      "title_canonical": "心做し",
+      "original_artist": "蝶々P",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": "清唱",
+      "clips": [
+        {
+          "clip_video_id": "uIHfT998Vtc",
+          "title": "【Moona】Moona Sing Kokoronashi - Gumi",
+          "channel_name": "Avla Ch",
+          "published_at": null,
+          "duration_seconds": 290,
+          "source_start_seconds": 6960,
+          "attach_type": "track",
+          "track_index": 14,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_d3c5fc08fe",
+      "start_seconds": 7343,
+      "end_seconds": 7530,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "HELLO ～Paradise Kiss～",
+      "title_canonical": "HELLO ～Paradise Kiss～",
+      "original_artist": "YUI",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": "清唱",
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_ce4e8130c6",
+      "start_seconds": 7621,
+      "end_seconds": 7841,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "memories",
+      "title_canonical": "memories",
+      "original_artist": "大槻マキ",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": "清唱",
+      "clips": [
+        {
+          "clip_video_id": "0f9jz_PJo5w",
+          "title": "【Moona】Moona sing Memories- 17 years later - Otsuki MAki",
+          "channel_name": "Avla Ch",
+          "published_at": null,
+          "duration_seconds": 217,
+          "source_start_seconds": 7621,
+          "attach_type": "track",
+          "track_index": 16,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_ddd358657a",
+      "start_seconds": 7893,
+      "end_seconds": 8085,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "下弦の月",
+      "title_canonical": "下弦の月",
+      "original_artist": "SCANDAL",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": "清唱",
+      "clips": [
+        {
+          "clip_video_id": "cY7v6vcsZRo",
+          "title": "【Moona】Moona sing Kagen no Tsuki - Scandal",
+          "channel_name": "Avla Ch",
+          "published_at": null,
+          "duration_seconds": 206,
+          "source_start_seconds": 7893,
+          "attach_type": "track",
+          "track_index": 17,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_8793696e75",
+      "start_seconds": 8160,
+      "end_seconds": 8460,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "世界は恋に落ちている",
+      "title_canonical": "世界は恋に落ちている",
+      "original_artist": "CHiCO with HoneyWorks",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": "清唱",
+      "clips": []
+    },
+    {
+      "track_index": 19,
+      "song_id": "song_fea4f1d150",
+      "start_seconds": 8590,
+      "end_seconds": 8809,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "僕らの戦場",
+      "title_canonical": "僕らの戦場",
+      "original_artist": "ワルキューレ",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": "清唱",
+      "clips": []
+    },
+    {
+      "track_index": 20,
+      "song_id": "song_e2f6ace517",
+      "start_seconds": 8880,
+      "end_seconds": 9134,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "GIRAFFE BLUES",
+      "title_canonical": "GIRAFFE BLUES",
+      "original_artist": "ワルキューレ",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": "清唱",
+      "clips": []
+    },
+    {
+      "track_index": 21,
+      "song_id": "song_7e4cc4ab59",
+      "start_seconds": 9670,
+      "end_seconds": 9931,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "RIVER",
+      "title_canonical": "RIVER",
+      "original_artist": "AKB48",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 22,
+      "song_id": "song_4d66ed6dd9",
+      "start_seconds": 10020,
+      "end_seconds": 10275,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Everyday、カチューシャ",
+      "title_canonical": "Everyday、カチューシャ",
+      "original_artist": "AKB48",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 23,
+      "song_id": "song_83bbb48bff",
+      "start_seconds": 10421,
+      "end_seconds": 10676,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "恋するフォーチュンクッキー",
+      "title_canonical": "恋するフォーチュンクッキー",
+      "original_artist": "AKB48",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 335,
+      "title_zh_tw": "開場音效測試與分段說明",
+      "summary_zh_tw": "調整麥克風與伴奏音量，說明本場將分為伴奏演唱與清唱兩段。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 5150,
+      "end_seconds": 6637,
+      "title_zh_tw": "中場休息與近況雜談",
+      "summary_zh_tw": "吃鬆餅休息並分享美容沙龍行程、遊戲計畫與連動想法。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 9135,
+      "end_seconds": 9669,
+      "title_zh_tw": "聊天室禮儀提醒與回歸伴奏段",
+      "summary_zh_tw": "提醒觀眾維持留言禮儀，並切換回 AKB48 伴奏歌曲段落。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 10677,
+      "end_seconds": 10733,
+      "title_zh_tw": "結束道別",
+      "summary_zh_tw": "感謝觀眾收聽並道別。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "DYUDpQU5brg",
+      "title": "Moona唱《unravel》- TK from 凛として時雨(東京喰種OP | 中日羅字幕)【Hololive中文 | Moona Hoshinova】",
+      "channel_name": "東巴小熊與阿熊雙人烤肉組Little Kuma's Translations",
+      "published_at": null,
+      "duration_seconds": 240,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "HVVovLxHsKY",
+      "title": "現場告白、求婚到被拒絕,只需要30秒。【Hololive中文 | Anya Melfissa | Kureiji Ollie】",
+      "channel_name": "東巴小熊與阿熊雙人烤肉組Little Kuma's Translations",
+      "published_at": null,
+      "duration_seconds": 61,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "OyY4ufUp2AA",
+      "title": "TOP 10 CANTANTES DE HOLOLIVE (Hololive español)",
+      "channel_name": "Holodosis",
+      "published_at": null,
+      "duration_seconds": 927,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "PSER7AS_vDQ",
+      "title": "【Moona】Moona sing Hello - Yui",
+      "channel_name": "Avla Ch",
+      "published_at": null,
+      "duration_seconds": 207,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "j80rkEgRxlI",
+      "title": "不小心自爆的Ollie,除了遭受各種異樣眼光以外,還瘋狂被AI迫害...【Hololive中文 | Kureiji Ollie | Anya Melfissa | Pavolia Reine】",
+      "channel_name": "東巴小熊與阿熊雙人烤肉組Little Kuma's Translations",
+      "published_at": null,
+      "duration_seconds": 233,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "uUVmNWcVCmg",
+      "title": "【ホロメンとあの頃に戻れる】懐メロシリーズ・Part10〈14年・15年〉",
+      "channel_name": "ホロライブゲーマーズ【切り抜き】",
+      "published_at": null,
+      "duration_seconds": 9019,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "zGmWiQQ443M",
+      "title": "Moona talking about playing together and collab with Subaru but......",
+      "channel_name": "Ninja Shark clips",
+      "published_at": null,
+      "duration_seconds": 111,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b085",
+  "source_generated_at": "2026-12-14T10:35:00Z"
+}

@@ -1,0 +1,531 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "pLqOCb3N0Zg",
+  "channel_id": "UCCzUftO8KOVkV4wQG1vkUvg",
+  "channel_name": "Houshou Marine",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【マリンたん７さい】声がおばさんになるまでカラオケするぉ！【ホロライブ/宝鐘マリン】",
+  "published_at": "2023-04-01T10:31:32Z",
+  "duration_seconds": 4609,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Houshou Marine"
+  ],
+  "stream_summary_zh_tw": "本場為寶鐘瑪琳愚人節限定的「7 歲瑪琳糖」角色扮演歌回，挑戰維持蘿莉聲線演唱 13 首懷舊動畫歌、個人原創曲與流行曲，過程中不時穿插「媽媽」本音吐槽，最後在喉嚨達極限後恢復本音閱讀 Super Chat。",
+  "track_count": 13,
+  "playable_track_count": 7,
+  "talk_chapter_count": 4,
+  "clip_count": 20,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_b572ce5c9b",
+      "start_seconds": 321,
+      "end_seconds": 382,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ど根性ガエル / Dokonjo Gaeru",
+      "title_canonical": "ど根性ガエル",
+      "original_artist": "石川進",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_65f08e372f",
+      "start_seconds": 417,
+      "end_seconds": 603,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ケロッ！とマーチ / Kero! To March",
+      "title_canonical": "ケロッ！とマーチ",
+      "original_artist": "角田信朗 & いはたじゅり",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_dd99a1863e",
+      "start_seconds": 651,
+      "end_seconds": 830,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "タッチ / Touch",
+      "title_canonical": "タッチ",
+      "original_artist": "岩崎良美",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_d3db32ccf5",
+      "start_seconds": 947,
+      "end_seconds": 1030,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "UFO",
+      "title_canonical": "UFO",
+      "original_artist": "ピンク・レディー",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_431be08bd6",
+      "start_seconds": 1089,
+      "end_seconds": 1245,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "学園天国 / Gakuen Tengoku",
+      "title_canonical": "学園天国",
+      "original_artist": "フィンガー5",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_30fcce08ce",
+      "start_seconds": 1365,
+      "end_seconds": 1612,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "I’m Your Treasure Box ＊あなたは マリンせんちょうを たからばこからみつけた。",
+      "title_canonical": "I’m Your Treasure Box ＊あなたは マリンせんちょうを たからばこからみつけた。",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_af883400fc",
+      "start_seconds": 1731,
+      "end_seconds": 1940,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "可愛くてごめん / Kawaikute Gomen",
+      "title_canonical": "可愛くてごめん",
+      "original_artist": "HoneyWorks (feat. ちゅーたん〈CV: 早見沙織〉)",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_409dc868a5",
+      "start_seconds": 2084,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "トウキョウ・シャンディ・ランデヴ / Tokyo Shandy Rendezvous",
+      "title_canonical": "トウキョウ・シャンディ・ランデヴ",
+      "original_artist": "MAISONdes feat. 花譜, ツミキ",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_e290d796dd",
+      "start_seconds": 2427,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "Ahoy!!我ら宝鐘海賊団☆ / Ahoy!!Warera Houshou Kaizokudan☆",
+      "title_canonical": "Ahoy!! 我ら宝鐘海賊団☆",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_258e58247d",
+      "start_seconds": 2838,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "め組のひと / Megumi no Hito",
+      "title_canonical": "め組のひと",
+      "original_artist": "ラッツ&スター",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_0029f1c9e8",
+      "start_seconds": 2947,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "KICKBACK",
+      "title_canonical": "KICK BACK",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_bac5100873",
+      "start_seconds": 3249,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "ミックスナッツ / MIXED NUTS",
+      "title_canonical": "ミックスナッツ",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_43894f0a92",
+      "start_seconds": 3577,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "ポケットにファンタジー / Pocket ni Fantasy",
+      "title_canonical": "ポケットにファンタジー",
+      "original_artist": "さち&じゅり",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 321,
+      "title_zh_tw": "開場與「7 歲瑪琳糖」登場",
+      "summary_zh_tw": "「7 歲瑪琳糖」與「媽媽」一同登場，向觀眾打招呼並說明今日挑戰規則。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 830,
+      "end_seconds": 947,
+      "title_zh_tw": "中場喘息與媽媽代打時間",
+      "summary_zh_tw": "瑪琳糖暫時去洗手間，由「媽媽」出來撐場並與觀眾聊天。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1940,
+      "end_seconds": 2084,
+      "title_zh_tw": "半小時感想與母女互動",
+      "summary_zh_tw": "抱怨媽媽老是跑出來搶麥克風，並覺得時間過得比想像中還慢。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 3600,
+      "end_seconds": 4608,
+      "title_zh_tw": "瑪琳糖退場、恢復本音與讀 Super Chat",
+      "summary_zh_tw": "喉嚨達到極限後結束角色扮演，恢復本音感嘆兩年前還能輕鬆撐完全場，隨後閱讀 Super Chat 並預告晚間連動。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "1ZO8LrXXuEI",
+      "title": "Hololive JP組 2023年愚人節總編集 推文/片【Hololive精華】",
+      "channel_name": "想耍廢的野兔 - pekoclips",
+      "published_at": null,
+      "duration_seconds": 550,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "39yDxRvOISs",
+      "title": "【修正版】変態リスナーから逃げられないマリン船長part7【宝鐘マリン/ホロライブ切り抜き】",
+      "channel_name": "毎日マリン!![宝鐘マリン切り抜き]",
+      "published_at": null,
+      "duration_seconds": 509,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "BeWuW_3dmUc",
+      "title": "【変態まとめ】どうしても変態リスナーから逃げられないマリン船長まとめpart7【宝鐘マリン/ホロライブ切り抜き】",
+      "channel_name": "毎日マリン!![宝鐘マリン切り抜き]",
+      "published_at": null,
+      "duration_seconds": 520,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ESNCUfsCxng",
+      "title": "愚人節蘿莉瑪琳來找叔叔們玩啦!趁媽媽發現之前,可以在叔叔耳邊說話讓叔叔爽起來嗎?www【宝鐘マリン】【寶鐘瑪琳】【Hololive中文】【Vtuber精華】",
+      "channel_name": "社畜加班中",
+      "published_at": null,
+      "duration_seconds": 144,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "IClGHVa4bTI",
+      "title": "胸が勝手に揺れちゃうマリン社長【ホロライブ/宝鐘マリン切り抜き】#Shorts",
+      "channel_name": "宝鐘マリン切り抜き（ほうしょうまりんきりぬき）",
+      "published_at": null,
+      "duration_seconds": 23,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "IUIjOLqgIbs",
+      "title": "「擦り付けても良いですか?」→マリン社長「ナニを?」【ホロライブ/宝鐘マリン切り抜き】#Shorts",
+      "channel_name": "宝鐘マリン切り抜き（ほうしょうまりんきりぬき）",
+      "published_at": null,
+      "duration_seconds": 52,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Jpw7tagK9CM",
+      "title": "【週間まとめ】マリン船長の爆笑シーンまとめ【宝鐘マリン/ホロライブ切り抜き】",
+      "channel_name": "毎日マリン!![宝鐘マリン切り抜き]",
+      "published_at": null,
+      "duration_seconds": 706,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "NrEqqgISUfQ",
+      "title": "マリン(7歳)がめ組のひとを歌った結果w #ホロライブ #hololive #宝鐘マリン #歌枠",
+      "channel_name": "shortsライブ.ch【ホロ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 60,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Pd1jMc3gQvE",
+      "title": "後はご自由に…【ホロライブ切り抜き/宝鐘マリン】#shorts",
+      "channel_name": "ホロライブ切り抜き ホロキリ!",
+      "published_at": null,
+      "duration_seconds": 32,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Px9vGzGGJZU",
+      "title": "揺れすぎてごめん💓#shorts",
+      "channel_name": "【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 18,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Rb0tPs0ciwc",
+      "title": "ライン越えの発言をするのではとコメ欄が戦々恐々とする中、何とか思いとどまりアイドルの底意地を見せる宝鐘マリンw【切り抜き/ホロライブ】",
+      "channel_name": "ホロライブこれくしょん",
+      "published_at": null,
+      "duration_seconds": 78,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "TbxD7sR0-iE",
+      "title": "原本想說點什麼來慰勞投SC的人...但是在最後又想起自己還是偶像的船長www【寶鐘瑪琳】【Hololive/ホロライブ】【vtuber中文字幕】",
+      "channel_name": "Hololive大好き台湾勢",
+      "published_at": null,
+      "duration_seconds": 88,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "W3wSK7sRXQw",
+      "title": "【4/1】ホロライブの昨日の見所まとめてみました【夏色まつり・大空スバル・常闇トワ・不知火フレア・博衣こより・宝鐘マリン・兎田ぺこら・星街すいせい・鷹嶺ルイ・白上フブキ/ホロライブ切り抜き】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 1419,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "YzaQhjTVq2Y",
+      "title": "A completely normal and seiso moments of your oshi【Hololive】",
+      "channel_name": "Phalnoa Ch",
+      "published_at": null,
+      "duration_seconds": 158,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "_bcnQ2jJVQk",
+      "title": "【爆笑まとめ】マリン船長vs辛辣過ぎるリスナーのプロレス芸まとめpart14【宝鐘マリン/ホロライブ切り抜き】",
+      "channel_name": "毎日マリン!![宝鐘マリン切り抜き]",
+      "published_at": null,
+      "duration_seconds": 603,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "eqHwQ-PIY4k",
+      "title": "面白すぎる2023年エイプリルフールの配信・動画ネタまとめ【ホロライブ切り抜き】",
+      "channel_name": "ホロライブ速報【切り抜きch】",
+      "published_at": null,
+      "duration_seconds": 898,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "oQ9tDe98Nnw",
+      "title": "愚人節-蘿莉瑪琳歌回~旁邊這位是我媽媽啦! 她30歲了但常被說像17歲呢!【hololive中文】 【Vtuber精華】 【寶鐘瑪琳】",
+      "channel_name": "角卷綿羊x赤井心豚牧場",
+      "published_at": null,
+      "duration_seconds": 120,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "uIFzNyVGcLY",
+      "title": "【カラオケ】マリンたん(7)を連れておじさん達とカラオケに来た宝鐘マリン(30)【ホロライブ切り抜き】",
+      "channel_name": "ホロライブ切り抜きうさぎ",
+      "published_at": null,
+      "duration_seconds": 623,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ws0DukzZmRo",
+      "title": "ホロメンのエイプリルフールまとめ【2023年版/ホロライブ切り抜き】",
+      "channel_name": "ホロライブ切り抜き/なめたけ",
+      "published_at": null,
+      "duration_seconds": 1022,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ybz8MeAehZk",
+      "title": "Marine-tan Introduce Her Mom That Looks 17 Years Old (Actually She's 30) 【Hololive ENG Sub】",
+      "channel_name": "Mirumoru Ch. (Hololive Clips & Subs)",
+      "published_at": null,
+      "duration_seconds": 102,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b024",
+  "source_generated_at": "2026-12-14T10:25:00Z"
+}

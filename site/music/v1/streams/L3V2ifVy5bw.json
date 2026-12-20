@@ -1,0 +1,222 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "L3V2ifVy5bw",
+  "channel_id": "UC0TXe_LYZ4scaW2XMyi5_kw",
+  "channel_name": "AZKi",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】春に聴きたい曲！歌う～～～！！！J-POP・アニソン・ボカロ Singing Stream【ホロライブ / AZKi】",
+  "published_at": "2026-03-16T15:14:23Z",
+  "duration_seconds": 7089,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "AZKi"
+  ],
+  "stream_summary_zh_tw": "AZKi 的春季主題歌回，精選 J-POP、動畫歌曲與 VOCALOID 等 11 首春天代表曲目（含 2 首安可曲），尾聲讀取 Super Chat 並與觀眾溫暖互動。",
+  "track_count": 11,
+  "playable_track_count": 11,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_49970a6362",
+      "start_seconds": 420,
+      "end_seconds": 685,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "春よ、来い / 松任谷由実",
+      "title_canonical": "春よ、来い",
+      "original_artist": "松任谷由実",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_ab32d8a0fb",
+      "start_seconds": 907,
+      "end_seconds": 1182,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "3月9日 / レミオロメン",
+      "title_canonical": "3月9日",
+      "original_artist": "レミオロメン",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_fd78391795",
+      "start_seconds": 1339,
+      "end_seconds": 1630,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "春泥棒 / ヨルシカ",
+      "title_canonical": "春泥棒",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_7338fe6e8d",
+      "start_seconds": 1810,
+      "end_seconds": 2075,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "CLEAR / 坂本真綾",
+      "title_canonical": "CLEAR",
+      "original_artist": "坂本真綾",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_cfada5de23",
+      "start_seconds": 2183,
+      "end_seconds": 2435,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "覚えてていいよ / KOTOKO",
+      "title_canonical": "覚えてていいよ",
+      "original_artist": "KOTOKO",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_ecbacccfe1",
+      "start_seconds": 2591,
+      "end_seconds": 2820,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "キライチューン / FREENOTE",
+      "title_canonical": "キライチューン",
+      "original_artist": "FREENOTE",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_bf9b413c66",
+      "start_seconds": 2979,
+      "end_seconds": 3251,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ホウキ雲 / RYTHEM",
+      "title_canonical": "ホウキ雲",
+      "original_artist": "RYTHEM",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_045938fbc8",
+      "start_seconds": 3438,
+      "end_seconds": 3775,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ODD&ENDS / ryo(supercell)",
+      "title_canonical": "ODDS&ENDS",
+      "original_artist": "ryo(supercell)",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_7abc182d9e",
+      "start_seconds": 3911,
+      "end_seconds": 4295,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "さよならメモリーズ / ryo(supercell)",
+      "title_canonical": "さよならメモリーズ",
+      "original_artist": "ryo(supercell)",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_61b2be0734",
+      "start_seconds": 4568,
+      "end_seconds": 4852,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "晴る / ヨルシカ",
+      "title_canonical": "晴る",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": "アンコール",
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_1dce9d0434",
+      "start_seconds": 4998,
+      "end_seconds": 5290,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Sincerely / TRUE",
+      "title_canonical": "Sincerely",
+      "original_artist": "TRUE",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": "アンコール",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 176,
+      "end_seconds": 420,
+      "title_zh_tw": "開場問候與春季主題說明",
+      "summary_zh_tw": "向開拓者們問候並介紹本次春季選曲歌回的主題。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 5295,
+      "end_seconds": 7088,
+      "title_zh_tw": "安可後閒聊與讀取 Super Chat",
+      "summary_zh_tw": "分享演唱感想、感謝觀眾支持並逐一讀取 Super Chat 後道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w1-b015",
+  "source_generated_at": "2026-12-13T19:05:00Z"
+}

@@ -1,0 +1,268 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "3FyRLSAZRZo",
+  "channel_id": "UCQ0UDLQCjY0rmuxCDE38FGg",
+  "channel_name": "Natsuiro Matsuri",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】すーぱーあいどるお歌配信なのだ～✨【ホロライブ/夏色まつり】",
+  "published_at": "2024-03-08T11:31:29Z",
+  "duration_seconds": 5185,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "夏色まつり"
+  ],
+  "stream_summary_zh_tw": "夏色まつり在過敏好轉後久違開啟的無主題限制歌回，應觀眾點歌首次挑戰《Bling-Bang-Bang-Born》與《晩餐歌》等熱門新曲，並搭配偶像風格曲目與畢業季歌曲共 11 首，最後分享 4 個月減重超過 10 公斤的近況。",
+  "track_count": 11,
+  "playable_track_count": 11,
+  "talk_chapter_count": 6,
+  "clip_count": 1,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_a60f25e5e5",
+      "start_seconds": 239,
+      "end_seconds": 332,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Bling-Bang-Bang-Born",
+      "title_canonical": "Bling-Bang-Bang-Born",
+      "original_artist": "Creepy Nuts",
+      "singers": [
+        "夏色まつり"
+      ],
+      "version_note": "僅唱第一段（1番のみ）",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_8147b990c6",
+      "start_seconds": 462,
+      "end_seconds": 661,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "晩餐歌",
+      "title_canonical": "晩餐歌",
+      "original_artist": "tuki.",
+      "singers": [
+        "夏色まつり"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_4743f79db4",
+      "start_seconds": 770,
+      "end_seconds": 1032,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "心做し",
+      "title_canonical": "心做し",
+      "original_artist": "蝶々P",
+      "singers": [
+        "夏色まつり"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_b7e63ed0da",
+      "start_seconds": 1205,
+      "end_seconds": 1240,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "鬼の宴",
+      "title_canonical": "鬼の宴",
+      "original_artist": "友成空",
+      "singers": [
+        "夏色まつり"
+      ],
+      "version_note": "短影音副歌片段",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_7c9363dc09",
+      "start_seconds": 1387,
+      "end_seconds": 1599,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハピチョコ",
+      "title_canonical": "ハピチョコ",
+      "original_artist": "FRUITS ZIPPER",
+      "singers": [
+        "夏色まつり"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_bcd481d6c0",
+      "start_seconds": 1842,
+      "end_seconds": 2113,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Stellar Stellar",
+      "title_canonical": "Stellar Stellar",
+      "original_artist": "星街すいせい",
+      "singers": [
+        "夏色まつり"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_6e961f03c8",
+      "start_seconds": 2190,
+      "end_seconds": 2460,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "あくあ色パレット",
+      "title_canonical": "あくあ色パレット",
+      "original_artist": "湊あくあ",
+      "singers": [
+        "夏色まつり"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_479e20000a",
+      "start_seconds": 2727,
+      "end_seconds": 2955,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "金曜日のおはよう",
+      "title_canonical": "金曜日のおはよう",
+      "original_artist": "HoneyWorks",
+      "singers": [
+        "夏色まつり"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_ab5df6e50f",
+      "start_seconds": 3515,
+      "end_seconds": 3748,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "気まぐれロマンティック",
+      "title_canonical": "気まぐれロマンティック",
+      "original_artist": "いきものがかり",
+      "singers": [
+        "夏色まつり"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_b0727553c0",
+      "start_seconds": 4082,
+      "end_seconds": 4415,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "桜ノ雨",
+      "title_canonical": "桜ノ雨",
+      "original_artist": "absorb (halyosy)",
+      "singers": [
+        "夏色まつり"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_c37adc40c8",
+      "start_seconds": 4753,
+      "end_seconds": 4902,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ラブカ？",
+      "title_canonical": "ラブカ？",
+      "original_artist": "柊キライ",
+      "singers": [
+        "夏色まつり"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 114,
+      "end_seconds": 239,
+      "title_zh_tw": "開場問候與過敏康復近況",
+      "summary_zh_tw": "表示過敏藥物終於見效、聲音恢復得差不多，決定久違開一場不設限的自由歌回。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1600,
+      "end_seconds": 1842,
+      "title_zh_tw": "新曲學習與 Fes 倒數閒聊",
+      "summary_zh_tw": "聊到最近開始聽更多新歌，以及距離演唱會僅剩一週的實感。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 2460,
+      "end_seconds": 2727,
+      "title_zh_tw": "離席洗手間與後續行程安排",
+      "summary_zh_tw": "因喝了大量水而暫時去洗手間，回來後決定把 Superchat 唸讀留到下次，今天多唱幾首歌再趕去 21 點的會議。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2955,
+      "end_seconds": 3515,
+      "title_zh_tw": "HoneyWorks 情懷與結婚周邊腦洞",
+      "summary_zh_tw": "大讚 HoneyWorks 總能精準打中高中生心境，並與觀眾開玩笑討論未來若出戒指周邊要附贈結婚申請書。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 4415,
+      "end_seconds": 4753,
+      "title_zh_tw": "喝水過量再度離席與畢業祝賀",
+      "summary_zh_tw": "祝賀即將畢業的觀眾，自曝 1 小時內喝了 1 公升的水而再度跑去洗手間。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 4902,
+      "end_seconds": 5185,
+      "title_zh_tw": "無壓力減重 10 公斤心得與道別",
+      "summary_zh_tw": "分享為了減輕減肥壓力會吃好一點的菲力牛排與生魚片，從去年 10 月底至今 4 個月已成功瘦下超過 10 公斤，最後感謝大家並道別。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "rF77UzAQYHM",
+      "title": "When Matsuri hits her chest, it sounds like drumming.",
+      "channel_name": "Hololive in English and Japanese",
+      "published_at": null,
+      "duration_seconds": 37,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w3-b021",
+  "source_generated_at": "2026-12-14T07:23:30Z"
+}

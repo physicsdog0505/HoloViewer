@@ -1,0 +1,222 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "PxYJRkGH6zY",
+  "channel_id": "UC0TXe_LYZ4scaW2XMyi5_kw",
+  "channel_name": "AZKi",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】サンホラ縛り歌枠 ～Sound Horizon / Elysion 〜楽園幻想物語組曲〜【ホロライブ / AZKi】",
+  "published_at": "2024-12-26T14:56:19Z",
+  "duration_seconds": 6485,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "AZKi"
+  ],
+  "stream_summary_zh_tw": "AZKi 挑戰 Sound Horizon 限定歌回，一口氣不間斷完整演唱概念專輯『Elysion 〜楽園幻想物語組曲〜』全 11 首曲目，並於後半段唸讀超級留言與分享近期活動預告。",
+  "track_count": 11,
+  "playable_track_count": 11,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_8a0c8dad1b",
+      "start_seconds": 660,
+      "end_seconds": 962,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "エルの楽園［→ side：Ｅ →］",
+      "title_canonical": "エルの楽園［→ side：E →］",
+      "original_artist": "Sound Horizon",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": "含開頭旁白",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_e6934db180",
+      "start_seconds": 993,
+      "end_seconds": 1333,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Ark",
+      "title_canonical": "Ark",
+      "original_artist": "Sound Horizon",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_2125870e41",
+      "start_seconds": 1343,
+      "end_seconds": 1692,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "エルの絵本【魔女とラフレンツェ】",
+      "title_canonical": "エルの絵本【魔女とラフレンツェ】",
+      "original_artist": "Sound Horizon",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_d3d2031179",
+      "start_seconds": 1735,
+      "end_seconds": 1946,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Baroque",
+      "title_canonical": "Baroque",
+      "original_artist": "Sound Horizon",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_6aef6710e5",
+      "start_seconds": 1970,
+      "end_seconds": 2185,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "エルの肖像",
+      "title_canonical": "エルの肖像",
+      "original_artist": "Sound Horizon",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_d004ae11b4",
+      "start_seconds": 2246,
+      "end_seconds": 2456,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Yield",
+      "title_canonical": "Yield",
+      "original_artist": "Sound Horizon",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_39072cfa49",
+      "start_seconds": 2475,
+      "end_seconds": 2798,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "エルの天秤",
+      "title_canonical": "エルの天秤",
+      "original_artist": "Sound Horizon",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_5ba82cb71b",
+      "start_seconds": 2818,
+      "end_seconds": 3182,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Sacrifice",
+      "title_canonical": "Sacrifice",
+      "original_artist": "Sound Horizon",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_d58a8f2448",
+      "start_seconds": 3196,
+      "end_seconds": 3465,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "エルの絵本【笛吹き男とパレード】",
+      "title_canonical": "エルの絵本【笛吹き男とパレード】",
+      "original_artist": "Sound Horizon",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_0bc7979632",
+      "start_seconds": 3491,
+      "end_seconds": 3720,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "StarDust",
+      "title_canonical": "StarDust",
+      "original_artist": "Sound Horizon",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_386340df8a",
+      "start_seconds": 3744,
+      "end_seconds": 4095,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "エルの楽園［→ side：Ａ →］",
+      "title_canonical": "エルの楽園［→ side：A →］",
+      "original_artist": "Sound Horizon",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 223,
+      "end_seconds": 660,
+      "title_zh_tw": "開場介紹與專輯企劃說明",
+      "summary_zh_tw": "向觀眾問候並介紹本次挑戰不間斷演唱 Sound Horizon 專輯『Elysion 〜楽園幻想物語組曲〜』的緣由。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 4095,
+      "end_seconds": 6470,
+      "title_zh_tw": "完唱感想、超級留言讀回與年末預告",
+      "summary_zh_tw": "分享完唱全輯的心得與推薦作品，唸讀聖誕與本次歌回的超級留言，並預告群馬 GeoGuessr 聯動與跨年直播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w3-b001",
+  "source_generated_at": "2026-12-14T02:23:00Z"
+}

@@ -1,0 +1,254 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "eJJuy5rY57w",
+  "channel_id": "UCXTpFs_3PqI41qX2d9tL2Rw",
+  "channel_name": "Murasaki Shion",
+  "group": "JP",
+  "member_status": "graduated",
+  "title": "【歌枠】お久しぶりのお歌！！お話もする！！【ホロライブ/紫咲シオン】",
+  "published_at": "2021-10-07T17:46:37Z",
+  "duration_seconds": 12251,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "紫咲シオン"
+  ],
+  "stream_summary_zh_tw": "紫咲詩音久違的長篇歌回與雜談直播。開場先聊到地震體驗、周邊合作與近期失眠與心情低落時獲得湊阿庫婭陪伴的溫暖故事，隨後演唱了十一首涵蓋動畫、JPOP 與 Vocaloid 的歌曲，後半段則進行長時間的超級留言感謝與日常聊天。",
+  "track_count": 11,
+  "playable_track_count": 11,
+  "talk_chapter_count": 6,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_198d86873a",
+      "start_seconds": 1822,
+      "end_seconds": 2058,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ヒトリゴト",
+      "title_canonical": "ヒトリゴト",
+      "original_artist": "ClariS",
+      "singers": [
+        "紫咲シオン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_b9464786db",
+      "start_seconds": 2121,
+      "end_seconds": 2302,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "恋愛サーキュレーション",
+      "title_canonical": "恋愛サーキュレーション",
+      "original_artist": "花澤香菜",
+      "singers": [
+        "紫咲シオン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_bef89f8baf",
+      "start_seconds": 2845,
+      "end_seconds": 3118,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Pretender",
+      "title_canonical": "Pretender",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "紫咲シオン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_be9132c6fa",
+      "start_seconds": 3502,
+      "end_seconds": 3758,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "残酷な天使のテーゼ",
+      "title_canonical": "残酷な天使のテーゼ",
+      "original_artist": "高橋洋子",
+      "singers": [
+        "紫咲シオン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_374a5525d2",
+      "start_seconds": 4049,
+      "end_seconds": 4296,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "うまぴょい伝説",
+      "title_canonical": "うまぴょい伝説",
+      "original_artist": "ウマ娘 プリティーダービー",
+      "singers": [
+        "紫咲シオン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_1e86625ef0",
+      "start_seconds": 4524,
+      "end_seconds": 4797,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "猫",
+      "title_canonical": "猫",
+      "original_artist": "DISH//",
+      "singers": [
+        "紫咲シオン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_520261c389",
+      "start_seconds": 5406,
+      "end_seconds": 5648,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "白い雪のプリンセスは",
+      "title_canonical": "白い雪のプリンセスは",
+      "original_artist": "のぼる↑",
+      "singers": [
+        "紫咲シオン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_f978a508a1",
+      "start_seconds": 6050,
+      "end_seconds": 6308,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "炎",
+      "title_canonical": "炎",
+      "original_artist": "LiSA",
+      "singers": [
+        "紫咲シオン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_a873a3d8d5",
+      "start_seconds": 6421,
+      "end_seconds": 6664,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "魔法の絨毯",
+      "title_canonical": "魔法の絨毯",
+      "original_artist": "川崎鷹也",
+      "singers": [
+        "紫咲シオン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_04d7198cfa",
+      "start_seconds": 7089,
+      "end_seconds": 7313,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "魔訶不思議アドベンチャー!",
+      "title_canonical": "魔訶不思議アドベンチャー!",
+      "original_artist": "高橋洋樹",
+      "singers": [
+        "紫咲シオン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_de031500d0",
+      "start_seconds": 7483,
+      "end_seconds": 7678,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "シル・ヴ・プレジデント",
+      "title_canonical": "シル・ヴ・プレジデント",
+      "original_artist": "P丸様。",
+      "singers": [
+        "紫咲シオン"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 1820,
+      "title_zh_tw": "開場雜談與阿庫婭暖心故事",
+      "summary_zh_tw": "聊到地震體驗、唐吉訶德聯名與失眠狀況，並分享近期難過時湊阿庫婭陪伴自己的暖心經過。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 2302,
+      "end_seconds": 2845,
+      "title_zh_tw": "寶可夢卡牌與大亂鬥新角話題",
+      "summary_zh_tw": "談論寶可夢卡牌開盒計畫，以及《任天堂明星大亂鬥》參戰角色「索拉」的話題。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 3118,
+      "end_seconds": 3500,
+      "title_zh_tw": "蠟筆小新電影與影集感想",
+      "summary_zh_tw": "聊到喜歡的《蠟筆小新》劇場版作品，以及覺得《魷魚遊戲》太過血腥的感想。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 4797,
+      "end_seconds": 5405,
+      "title_zh_tw": "聊天室里程碑與家常料理",
+      "summary_zh_tw": "在聊天室互動並聊起父母做的料理與東京晴空塔話題。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 6664,
+      "end_seconds": 7085,
+      "title_zh_tw": "嘴破貼片與選歌插曲",
+      "summary_zh_tw": "分享美樂蒂造型嘴破貼片，並提到本來想找《フォニー》的伴奏但沒找到。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 7678,
+      "end_seconds": 12251,
+      "title_zh_tw": "會後雜談與超級留言感謝",
+      "summary_zh_tw": "聊到和古拉約定《Minecraft》連動、吉伊卡哇與周邊情報，並唸讀超級留言感謝觀眾。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b068",
+  "source_generated_at": "2026-12-14T09:15:00Z"
+}

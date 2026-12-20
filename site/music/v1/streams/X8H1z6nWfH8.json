@@ -1,0 +1,519 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "X8H1z6nWfH8",
+  "channel_id": "UCK9V2B22uJYu3N7eR_BT9QA",
+  "channel_name": "Omaru Polka",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠/Singing】新環境だが新感覚ではない新境地で新天地のKARAOKE🎤【尾丸ポルカ/ホロライブ】",
+  "published_at": "2022-09-22T16:14:52Z",
+  "duration_seconds": 6968,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Omaru Polka"
+  ],
+  "stream_summary_zh_tw": "尾丸波爾卡在新環境中舉辦歌回直播，共演唱 16 首曲目，包含《ダーリンダンス》、《初音ミクの消失》、《REFLECT》、《だいしきゅーだいしゅき》與《ファンサ》等快節奏與偶像風格歌曲。曲間她聊到姓名占卜、近期連動與專案、TikTok 流行話題、動畫推薦以及《賽馬娘》與《偶像學園》等豐富話題。",
+  "track_count": 16,
+  "playable_track_count": 16,
+  "talk_chapter_count": 6,
+  "clip_count": 14,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_1773939927",
+      "start_seconds": 675,
+      "end_seconds": 865,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ダーリンダンス",
+      "title_canonical": "ダーリンダンス",
+      "original_artist": "かいりきベア feat. 初音ミク",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_9400c5666c",
+      "start_seconds": 881,
+      "end_seconds": 1132,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "オリオンをなぞる",
+      "title_canonical": "オリオンをなぞる",
+      "original_artist": "UNISON SQUARE GARDEN",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_1026e774d4",
+      "start_seconds": 1230,
+      "end_seconds": 1433,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "リライト",
+      "title_canonical": "リライト",
+      "original_artist": "ASIAN KUNG-FU GENERATION",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_e4ecae1025",
+      "start_seconds": 1455,
+      "end_seconds": 1690,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "GO!!!",
+      "title_canonical": "GO!!!",
+      "original_artist": "FLOW",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_ce31fb09fd",
+      "start_seconds": 1721,
+      "end_seconds": 2005,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Go Tight!",
+      "title_canonical": "Go Tight!",
+      "original_artist": "AKINO",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_4b5fa7bbec",
+      "start_seconds": 2040,
+      "end_seconds": 2308,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "初音ミクの消失",
+      "title_canonical": "初音ミクの消失",
+      "original_artist": "cosMo@暴走P feat. 初音ミク",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_91b56f3550",
+      "start_seconds": 2382,
+      "end_seconds": 2585,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "REFLECT",
+      "title_canonical": "REFLECT",
+      "original_artist": "Gawr Gura",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_f61e63015c",
+      "start_seconds": 2692,
+      "end_seconds": 2904,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "だいしきゅーだいしゅき",
+      "title_canonical": "だいしきゅーだいしゅき",
+      "original_artist": "femme fatale",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_e290d796dd",
+      "start_seconds": 3214,
+      "end_seconds": 3510,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Ahoy!! 我ら宝鐘海賊団☆",
+      "title_canonical": "Ahoy!! 我ら宝鐘海賊団☆",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "ESlsRIR7snA",
+          "title": "【宝鐘マリン/尾丸ポルカ】I'm Your Treasure Box 1千万回再生を踏まえたマリン船長の尊敬点【ホロライブ切り抜き/アイトレ/マリ箱】",
+          "channel_name": "【ホロライブ切り抜きch】🐧ペンギン",
+          "published_at": null,
+          "duration_seconds": 156,
+          "source_start_seconds": 3214,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "Gj_H1oXEA3s",
+          "title": "瑪琳箱爆紅到連超市也在播讓波爾卡驚嘆不已,對於船長的宣傳本事也是由衷佩服 【尾丸ポルカ】【宝鐘マリン】【尾丸波爾卡】【寶鐘瑪琳】【hololive中文】【Vtuber精華】",
+          "channel_name": "社畜加班中",
+          "published_at": null,
+          "duration_seconds": 148,
+          "source_start_seconds": 3214,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "y0dz7PVKmYQ",
+          "title": "【V最前線の一人】カリスマVTuber、宝鐘マリンの凄いところ・面白いところまとめ【ホロライブ切り抜き/#宝鐘マリン】",
+          "channel_name": "笑えるホロライブ",
+          "published_at": null,
+          "duration_seconds": 1719,
+          "source_start_seconds": 3214,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_e448825ea9",
+      "start_seconds": 3644,
+      "end_seconds": 3835,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "エジソン",
+      "title_canonical": "エジソン",
+      "original_artist": "水曜日のカンパネラ",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_c21cc00acc",
+      "start_seconds": 3921,
+      "end_seconds": 4145,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "行くぜっ!怪盗少女",
+      "title_canonical": "行くぜっ!怪盗少女",
+      "original_artist": "ももいろクローバーZ",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_2cefcae55c",
+      "start_seconds": 4184,
+      "end_seconds": 4440,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "サラバ、愛しき悲しみたちよ",
+      "title_canonical": "サラバ、愛しき悲しみたちよ",
+      "original_artist": "ももいろクローバーZ",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_7207baf0f3",
+      "start_seconds": 4523,
+      "end_seconds": 4835,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "1/2",
+      "title_canonical": "1/2",
+      "original_artist": "川本真琴",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_48050c149b",
+      "start_seconds": 4900,
+      "end_seconds": 5245,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "君の知らない物語",
+      "title_canonical": "君の知らない物語",
+      "original_artist": "supercell",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "DbP3jUo_sCw",
+          "title": "化物語の神原駿河とスバルが重なるポルカが、スバルに化物語を見てほしい話【ホロライブ 切り抜き/尾丸ポルカ/大空スバル】",
+          "channel_name": "the モータースポーツ",
+          "published_at": null,
+          "duration_seconds": 178,
+          "source_start_seconds": 4900,
+          "attach_type": "track",
+          "track_index": 14,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "GdCRqHOxD9o",
+          "title": "スバルに化物語を見てほしいポルカ【ホロライブ 切り抜き/尾丸ポルカ/大空スバル】",
+          "channel_name": "the モータースポーツ",
+          "published_at": null,
+          "duration_seconds": 54,
+          "source_start_seconds": 4900,
+          "attach_type": "track",
+          "track_index": 14,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_374a5525d2",
+      "start_seconds": 5813,
+      "end_seconds": 6062,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "うまぴょい伝説",
+      "title_canonical": "うまぴょい伝説",
+      "original_artist": "ウマ娘 プリティーダービー",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_27592c5ab4",
+      "start_seconds": 6591,
+      "end_seconds": 6837,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ファンサ",
+      "title_canonical": "ファンサ",
+      "original_artist": "mona (CV: 夏川椎菜) / HoneyWorks",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 207,
+      "title_zh_tw": "待機畫面",
+      "summary_zh_tw": "開台前待機畫面。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 207,
+      "end_seconds": 674,
+      "title_zh_tw": "開場雜談與近況分享",
+      "summary_zh_tw": "波爾卡聊到新環境設定、姓名占卜、與赤井心玩快艇骰子的連動、ホロぐら以及近期專案。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 2905,
+      "end_seconds": 3213,
+      "title_zh_tw": "TikTok 流行與《マリ箱》破千萬",
+      "summary_zh_tw": "分享 TikTok 熱門話題、人生重來按鈕與《マリ箱》突破千萬觀看等趣事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 5246,
+      "end_seconds": 5812,
+      "title_zh_tw": "動畫推薦雜談",
+      "summary_zh_tw": "與觀眾聊起《物語系列》、《飛輪少年》與近期推薦的動畫作品。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 6063,
+      "end_seconds": 6590,
+      "title_zh_tw": "《賽馬娘》與遊戲雜談",
+      "summary_zh_tw": "討論《賽馬娘》育成劇本、《Alice Closet》結束營運以及《偶像學園》十週年。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 6838,
+      "end_seconds": 6967,
+      "title_zh_tw": "《桃鐵》預告與謝幕",
+      "summary_zh_tw": "預告《桃太郎電鐵》百年遊玩企劃並向觀眾道別收台。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "AceXUohUzrE",
+      "title": "尾丸ポルカ「イケボ」で激しいキッス【尾丸ポルカ/omarupolka/ホロライブ/切り抜き】#shorts",
+      "channel_name": "ホロライブ切り抜き【hololive cutout】",
+      "published_at": null,
+      "duration_seconds": 37,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "BT6EEoMSE1Q",
+      "title": "Rust大逃殺企劃的反省,沒有參加的公主也十分關心座長【尾丸波爾卡/尾丸ポルカ】【ホロライブ切り抜き】【HOLOLIVE中文】",
+      "channel_name": "Teru ch. 大島輝【翻訳切り抜き】",
+      "published_at": null,
+      "duration_seconds": 123,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "gICvth6sf20",
+      "title": "ホロメンが語るマリン船長のすごさまとめ【ホロライブ切り抜き】",
+      "channel_name": "ホロライ部【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 722,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "i9xMl0SFavs",
+      "title": "RUSTのバトロワ企画を通してまた１つ学び成長したおまるん！【尾丸ポルカ/ポルカット/ホロ鯖RUST/ホロライブ切り抜き】",
+      "channel_name": "ホロライブはさみ",
+      "published_at": null,
+      "duration_seconds": 181,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "q5UbSAiQTcU",
+      "title": "RUSTの企画を振り返り、大切なことを学んだ尾丸ポルカ【ホロライブ切り抜き/尾丸ポルカ】",
+      "channel_name": "ホロライブ切り抜き物語【hololive clip】",
+      "published_at": null,
+      "duration_seconds": 200,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "qA_uzdaX8y0",
+      "title": "ポルカRUST企画のその後とルーナがすごい気にかけてくれる話【尾丸ポルカ/姫森ルーナ/ホロライブ 切り抜き】",
+      "channel_name": "ホロりんご",
+      "published_at": null,
+      "duration_seconds": 215,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "qBayGpEk75c",
+      "title": "スプラ3のカンチョー回を振り返り、カンチョーで頭がいっぱいになった事を話すわため【ホロライブ 切り抜き/角巻わため】",
+      "channel_name": "the モータースポーツ",
+      "published_at": null,
+      "duration_seconds": 143,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "qVj5te52Ogs",
+      "title": "尾丸ポルカ、眠れない時に●●をする【尾丸ポルカ/omarupolka/ホロライブ/切り抜き】",
+      "channel_name": "ホロライブ切り抜き【hololive cutout】",
+      "published_at": null,
+      "duration_seconds": 97,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "wO0HdjRE7Vg",
+      "title": "【ねぽらぼ】おもしろ可愛いシーン週間まとめ(2022/09/18~09/24)【ホロライブ/切り抜き/桃鈴ねね/尾丸ポルカ/雪花ラミィ/獅白ぼたん】",
+      "channel_name": "テタホ【5期生専門】",
+      "published_at": null,
+      "duration_seconds": 571,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b038",
+  "source_generated_at": "2026-12-14T07:07:00Z"
+}

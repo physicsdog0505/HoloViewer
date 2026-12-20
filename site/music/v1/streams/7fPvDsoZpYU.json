@@ -1,0 +1,572 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "7fPvDsoZpYU",
+  "channel_id": "UCENwRMx5Yh42zWpzURebzTw",
+  "channel_name": "La+ Darknesss",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠│SINGING】浴衣着て歌ちゃお～～～♪【ラプラス・ダークネス/ホロライブ】",
+  "published_at": "2022-08-20T14:45:25Z",
+  "duration_seconds": 4311,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "La+ Darknesss"
+  ],
+  "stream_summary_zh_tw": "ラプラス・ダークネス穿著浴衣舉辦的歌回，儘管喉嚨狀況微恙仍挑戰了多首高難度 VOCALOID、動畫歌曲以及寶鐘瑪琳與 Giga 作品，最後因喉嚨吃不消而提早結束並以假裝訊號不良的即興短劇收尾。",
+  "track_count": 13,
+  "playable_track_count": 13,
+  "talk_chapter_count": 4,
+  "clip_count": 23,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_f9770cdbc4",
+      "start_seconds": 248,
+      "end_seconds": 433,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Catch You Catch Me",
+      "title_canonical": "Catch You Catch Me",
+      "original_artist": "グミ (日向めぐみ)",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_73218bc4f3",
+      "start_seconds": 516,
+      "end_seconds": 750,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "少女レイ",
+      "title_canonical": "少女レイ",
+      "original_artist": "みきとP feat. 初音ミク",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "GU4L9UZHb4g",
+          "title": "少女レイ - みきとP【ラプラス・ダークネス/拉普拉斯・達克妮絲/Laplus Darknesss】【中日歌詞/中文翻譯】",
+          "channel_name": "Fir3k0",
+          "published_at": null,
+          "duration_seconds": 286,
+          "source_start_seconds": 516,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_c22fec3ac4",
+      "start_seconds": 840,
+      "end_seconds": 994,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Booo!",
+      "title_canonical": "Booo!",
+      "original_artist": "TOKOTOKO (西沢さんP) feat. 音街ウナ",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_122314cfee",
+      "start_seconds": 1044,
+      "end_seconds": 1236,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "絶え間なく藍色",
+      "title_canonical": "絶え間なく藍色",
+      "original_artist": "獅子志司",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_1c14c0df8e",
+      "start_seconds": 1582,
+      "end_seconds": 1770,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シニカルナイトプラン",
+      "title_canonical": "シニカルナイトプラン",
+      "original_artist": "Ayase feat. 初音ミク",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_3aa89b6dd3",
+      "start_seconds": 1891,
+      "end_seconds": 2064,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ラストリゾート",
+      "title_canonical": "ラストリゾート",
+      "original_artist": "Ayase feat. 初音ミク",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_e290d796dd",
+      "start_seconds": 2190,
+      "end_seconds": 2280,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Ahoy!! 我ら宝鐘海賊団☆",
+      "title_canonical": "Ahoy!! 我ら宝鐘海賊団☆",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "6nikRx7KdZE",
+          "title": "【宝鐘マリン/ラプラス・ダークネス】ラプラスが語る､マリン船長オリ曲『アイトレ』を歌える事の凄さ【ホロライブ切り抜き/I'm Your Treasure Box】",
+          "channel_name": "【ホロライブ切り抜きch】🐧ペンギン",
+          "published_at": null,
+          "duration_seconds": 62,
+          "source_start_seconds": 2190,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "Qk3CnvSj4iE",
+          "title": "初めての歌枠の時に宝鐘マリンからもらった音源で歌う「Ahoy!! 我ら宝鐘海賊団」【ラプラスダークネス/ホロライブ/切り抜き】",
+          "channel_name": "毎日ラプラス！【ホロライブ６期生ラプラス・ダークネス切り抜き】",
+          "published_at": null,
+          "duration_seconds": 154,
+          "source_start_seconds": 2190,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "y0dz7PVKmYQ",
+          "title": "【V最前線の一人】カリスマVTuber、宝鐘マリンの凄いところ・面白いところまとめ【ホロライブ切り抜き/#宝鐘マリン】",
+          "channel_name": "笑えるホロライブ",
+          "published_at": null,
+          "duration_seconds": 1719,
+          "source_start_seconds": 2190,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_fd6fd539f8",
+      "start_seconds": 2401,
+      "end_seconds": 2597,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Ready Steady",
+      "title_canonical": "Ready Steady",
+      "original_artist": "Giga feat. 初音ミク・鏡音リン・鏡音レン",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_976cc631e7",
+      "start_seconds": 2640,
+      "end_seconds": 2935,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "GETCHA!",
+      "title_canonical": "GETCHA!",
+      "original_artist": "Giga & KIRA feat. 初音ミク・GUMI",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_520894f842",
+      "start_seconds": 3011,
+      "end_seconds": 3211,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "フォニイ",
+      "title_canonical": "フォニイ",
+      "original_artist": "ツミキ feat. 可不",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_4f577b5395",
+      "start_seconds": 3337,
+      "end_seconds": 3589,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "打上花火",
+      "title_canonical": "打上花火",
+      "original_artist": "DAOKO × 米津玄師",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_af8b7b4e48",
+      "start_seconds": 3676,
+      "end_seconds": 3851,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "鬼KYOKAN",
+      "title_canonical": "鬼KYOKAN",
+      "original_artist": "じーざすP (Wonderful★opportunity!)",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_eb09e60c0e",
+      "start_seconds": 4000,
+      "end_seconds": 4187,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "幽霊東京",
+      "title_canonical": "幽霊東京",
+      "original_artist": "Ayase feat. 初音ミク",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 247,
+      "title_zh_tw": "開場試音與喉嚨狀況說明",
+      "summary_zh_tw": "測試麥克風音量並說明今天喉嚨不太舒服，會避免過度大喊。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1237,
+      "end_seconds": 1581,
+      "title_zh_tw": "清唱雜談與選曲摸索",
+      "summary_zh_tw": "調整麥克風高度，短暫清唱〈ワンルームシュガーライフ〉、〈secret base〉與〈アイラ〉片段。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 2281,
+      "end_seconds": 2400,
+      "title_zh_tw": "談論瑪琳新曲難度",
+      "summary_zh_tw": "感嘆寶鐘瑪琳的新曲音域跨度極大，佩服對方的歌唱實力。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 4188,
+      "end_seconds": 4311,
+      "title_zh_tw": "喉嚨告急結束與電話惡搞短劇",
+      "summary_zh_tw": "因喉嚨達到極限宣布提早結束歌回，最後即興表演假裝手機訊號不良的通話短劇道別。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "-30hLCGnHCw",
+      "title": "Lapus pretends that she's having a bad signal  [Hololive/Eng sub]",
+      "channel_name": "Sushi Clips",
+      "published_at": null,
+      "duration_seconds": 80,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "2f2J0GV7ly4",
+      "title": "【※ガチですごい】『電波が悪いふり』が想像の10倍すごいラプラス・ダークネスw【ホロライブ切り抜き/ラプ様】",
+      "channel_name": "ホロライブ切り抜きSAI【Vtuber切り抜き】",
+      "published_at": null,
+      "duration_seconds": 90,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "30chTkRloCs",
+      "title": "【無用特技】holo成員們的不禁會讓人想問會這些到底有什麼用的爆笑特技總集?【Vtuber精華/切り抜き/風真いろは/大空スバル/ラプラス・ダークネス/天音かなた/hololive中文】",
+      "channel_name": "D time切り抜き-精華頻道",
+      "published_at": null,
+      "duration_seconds": 243,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "3VSdO4rClxk",
+      "title": "【切り抜き/ラプラス・ダークネス】60分の呪いで時が満ちたラプラスダークネス",
+      "channel_name": "切り抜きホロライブ・RAKI Ch",
+      "published_at": null,
+      "duration_seconds": 64,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "4vX7weLTJKE",
+      "title": "Laplus Talks Passionately About Her Senpai's New Song And Confesses [Hololive ENG-SUB]",
+      "channel_name": "Laplus Clip / Hololive",
+      "published_at": null,
+      "duration_seconds": 47,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "5x0wrArVIrA",
+      "title": "【知道嗎?】HOLO成員的超級技巧【Hololive/ホロライブ】",
+      "channel_name": "克巴の翻譯 - 烤肉屋",
+      "published_at": null,
+      "duration_seconds": 486,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "9AwfgY_nOT0",
+      "title": "폐기",
+      "channel_name": "유시아 .勇者04",
+      "published_at": null,
+      "duration_seconds": 4071,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "B2jsmdKRjZ4",
+      "title": "總帥的超強(廢?)技能展示! 談電話時不想繼續談下去 她都用這一招就解決了!?【Hololive中文精華】【Laplus Darknesss 拉普拉斯】",
+      "channel_name": "野生的全熟肉G / 野生のこんがり肉G",
+      "published_at": null,
+      "duration_seconds": 110,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "BtpdxMjwseg",
+      "title": "モノマネをするぺこらは誰でも止められない 【モノマネ特集 + #ホロライブあるある まとめ】",
+      "channel_name": "ユウシア .勇者04",
+      "published_at": null,
+      "duration_seconds": 4102,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "MQ1Sj2gT_RI",
+      "title": "幽霊東京 - Ayase【ラプラス・ダークネス/拉普拉斯・達克妮絲/Laplus Darknesss】【中日歌詞/中文翻譯】",
+      "channel_name": "Fir3k0",
+      "published_at": null,
+      "duration_seconds": 203,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "VrhgLYF1FV8",
+      "title": "Laplus Is Good At Pretending To Have Bad Reception [Hololive ENG-SUB]",
+      "channel_name": "Laplus Clip / Hololive",
+      "published_at": null,
+      "duration_seconds": 32,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ZfKrg0aG7Ow",
+      "title": "拉普頂著喉嚨的不舒服 也要向大家分享的實用(無用)技能XD【ラプラス・ダークネス/拉普拉斯】【hololive/ホロライブ】【Vtuber精華】",
+      "channel_name": "【再D一個就好】DDKayoの雑魚翻訳ch.",
+      "published_at": null,
+      "duration_seconds": 123,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "_RgDUDmsaME",
+      "title": "성대모사를 하는 페코라는 아무도 막을 수 없다 [성대모사 특집 + #홀로라이브이모저모 모음집]",
+      "channel_name": "유시아 .勇者04",
+      "published_at": null,
+      "duration_seconds": 4071,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "dcbasSgfCac",
+      "title": "アカペラで歌ってくれるラプラスダークネス【ラプラスダークネス/ホロライブ/切り抜き】",
+      "channel_name": "毎日ラプラス！【ホロライブ６期生ラプラス・ダークネス切り抜き】",
+      "published_at": null,
+      "duration_seconds": 111,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "e3i304Ri53M",
+      "title": "Laplus is surprised to hear 〇〇〇 sing.【Hololive/HoloX/English subtitles】",
+      "channel_name": "Hololover 切り抜き(Hololive Clips)",
+      "published_at": null,
+      "duration_seconds": 54,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "g6fwSmETBio",
+      "title": "通話中の電波悪いフリが上手すぎるラプラスダークネス【ラプラスダークネス/ホロライブ/切り抜き】",
+      "channel_name": "毎日ラプラス！【ホロライブ６期生ラプラス・ダークネス切り抜き】",
+      "published_at": null,
+      "duration_seconds": 88,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "gICvth6sf20",
+      "title": "ホロメンが語るマリン船長のすごさまとめ【ホロライブ切り抜き】",
+      "channel_name": "ホロライ部【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 722,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "mxWl87bsIag",
+      "title": "【8/20】ホロライブの昨日の見所まとめてみました【大空スバル・博衣こより・大神ミオ・ラプラス・鷹嶺ルイ・桃鈴ねね・尾丸ポルカ・不知火フレア/ホロライブ切り抜き】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 1041,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "pKFEG_45Rzo",
+      "title": "Pekora Doing an Impression is Unstoppable[#hololivearuaru +  Aru aru 1 hour compilation ]",
+      "channel_name": "YUUSHA04 .勇者04",
+      "published_at": null,
+      "duration_seconds": 4089,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b040",
+  "source_generated_at": "2026-12-14T08:07:00Z"
+}

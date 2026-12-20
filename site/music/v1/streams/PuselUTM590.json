@@ -1,0 +1,174 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "PuselUTM590",
+  "channel_id": "UCW5uhrG1eCBYditmhL0Ykjw",
+  "channel_name": "Elizabeth Rose Bloodflame",
+  "group": "EN",
+  "member_status": "active",
+  "title": "【KARAOKE】SEVEN! #01 Lets DANCE~! 💄",
+  "published_at": "2024-08-05T21:21:24Z",
+  "duration_seconds": 6525,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Elizabeth Rose Bloodflame"
+  ],
+  "stream_summary_zh_tw": "Elizabeth Rose Bloodflame 的「SEVEN! #01」主題歌回，包含 7 首舞曲風格本篇曲目與 1 首安可曲，共演唱 8 首歌曲。",
+  "track_count": 8,
+  "playable_track_count": 8,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_4adf65e021",
+      "start_seconds": 232,
+      "end_seconds": 346,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "HOLOTORI Dance!",
+      "title_canonical": "HOLOTORI Dance!",
+      "original_artist": "HOLOTORI",
+      "singers": [
+        "Elizabeth Rose Bloodflame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_be8a0957eb",
+      "start_seconds": 1017,
+      "end_seconds": 1211,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "青のすみか",
+      "title_canonical": "青のすみか",
+      "original_artist": "キタニタツヤ",
+      "singers": [
+        "Elizabeth Rose Bloodflame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_35c931c845",
+      "start_seconds": 1916,
+      "end_seconds": 2182,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "新宝島",
+      "title_canonical": "新宝島",
+      "original_artist": "サカナクション",
+      "singers": [
+        "Elizabeth Rose Bloodflame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_2fbbf3336f",
+      "start_seconds": 2606,
+      "end_seconds": 2833,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "深い森",
+      "title_canonical": "深い森",
+      "original_artist": "Do As Infinity",
+      "singers": [
+        "Elizabeth Rose Bloodflame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_f907d7743d",
+      "start_seconds": 3723,
+      "end_seconds": 3949,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "UNLUCKY",
+      "title_canonical": "UNLUCKY",
+      "original_artist": "Gavis Bettel",
+      "singers": [
+        "Elizabeth Rose Bloodflame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_880217d6c3",
+      "start_seconds": 4374,
+      "end_seconds": 4583,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "YONA YONA DANCE",
+      "title_canonical": "YONA YONA DANCE",
+      "original_artist": "和田アキ子",
+      "singers": [
+        "Elizabeth Rose Bloodflame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_8659e10298",
+      "start_seconds": 5230,
+      "end_seconds": 5433,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ABOVE BELOW",
+      "title_canonical": "ABOVE BELOW",
+      "original_artist": "hololive English -Justice-",
+      "singers": [
+        "Elizabeth Rose Bloodflame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_4adf65e021",
+      "start_seconds": 5721,
+      "end_seconds": 5837,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "HOLOTORI Dance!",
+      "title_canonical": "HOLOTORI Dance!",
+      "original_artist": "HOLOTORI",
+      "singers": [
+        "Elizabeth Rose Bloodflame"
+      ],
+      "version_note": "安可曲",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 232,
+      "title_zh_tw": "",
+      "summary_zh_tw": "",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 5837,
+      "end_seconds": 6525,
+      "title_zh_tw": "",
+      "summary_zh_tw": "",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w3-b013",
+  "source_generated_at": "2026-12-14T04:35:00Z"
+}

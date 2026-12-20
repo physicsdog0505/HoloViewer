@@ -1,0 +1,206 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "CTSc8KFzMnI",
+  "channel_id": "UCQ0UDLQCjY0rmuxCDE38FGg",
+  "channel_name": "Natsuiro Matsuri",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】アイドル目指してすきを歌うッ♡【ホロライブ/夏色まつり】",
+  "published_at": "2026-05-04T13:13:14Z",
+  "duration_seconds": 3973,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Natsuiro Matsuri"
+  ],
+  "stream_summary_zh_tw": "本場為夏色まつり以「偶像」與喜愛曲目為主題的個人歌回，共演唱 10 首歌曲，除了《アイドル》、《誇り高きアイドル》與《#あくあ色ぱれっと》外，後半也帶來多首個人原創曲。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_6123f92de1",
+      "start_seconds": 382,
+      "end_seconds": 595,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "おじゃま虫 / DECO*27 ft.初音ミク",
+      "title_canonical": "おじゃま虫",
+      "original_artist": "DECO*27 ft.初音ミク",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_561cfeab3f",
+      "start_seconds": 782,
+      "end_seconds": 994,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アイドル / YOASOBI",
+      "title_canonical": "アイドル",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_fb279d4b6b",
+      "start_seconds": 1082,
+      "end_seconds": 1333,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "誇り高きアイドル / HoneyWorks ft.Kotoha",
+      "title_canonical": "誇り高きアイドル",
+      "original_artist": "HoneyWorks ft.Kotoha",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_8147b990c6",
+      "start_seconds": 1442,
+      "end_seconds": 1658,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "晩餐歌 / tuki.",
+      "title_canonical": "晩餐歌",
+      "original_artist": "tuki.",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_b20adea3d8",
+      "start_seconds": 1728,
+      "end_seconds": 1967,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ルカルカ★ナイトフィーバー / samfree ft.巡音ルカ",
+      "title_canonical": "ルカルカ★ナイトフィーバー",
+      "original_artist": "samfree ft.巡音ルカ",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_8772fa83f2",
+      "start_seconds": 2049,
+      "end_seconds": 2203,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ウーニャカ / 夏色まつり",
+      "title_canonical": "ウーニャカ",
+      "original_artist": "夏色まつり",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_a0412ab671",
+      "start_seconds": 2380,
+      "end_seconds": 2652,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "#あくあ色ぱれっと / 湊あくあ",
+      "title_canonical": "#あくあ色ぱれっと",
+      "original_artist": "湊あくあ",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_7efb8dd9db",
+      "start_seconds": 2868,
+      "end_seconds": 3065,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ギガンティックO.T.N / Giga ft.鏡音レン",
+      "title_canonical": "ギガンティックO.T.N",
+      "original_artist": "Giga ft.鏡音レン",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_dfbe2afbf6",
+      "start_seconds": 3260,
+      "end_seconds": 3512,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "未完成な青色 / 夏色まつり",
+      "title_canonical": "未完成な青色",
+      "original_artist": "夏色まつり",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_02ef89a1c9",
+      "start_seconds": 3627,
+      "end_seconds": 3843,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ウェディングしよっ！ / 夏色まつり",
+      "title_canonical": "ウェディングしよっ！",
+      "original_artist": "夏色まつり",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 382,
+      "title_zh_tw": "開場問候與主題介紹",
+      "summary_zh_tw": "向觀眾打招呼並分享本次偶像主題歌回的選曲想法。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3843,
+      "end_seconds": 3972,
+      "title_zh_tw": "結尾謝幕",
+      "summary_zh_tw": "唱完原創壓軸曲後與觀眾道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w1-b012",
+  "source_generated_at": "2026-12-13T18:42:00Z"
+}

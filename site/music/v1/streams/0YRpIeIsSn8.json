@@ -1,0 +1,432 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "0YRpIeIsSn8",
+  "channel_id": "UCfrWoRGlawPQDQxxeIDRP0Q",
+  "channel_name": "hololive Indonesia",
+  "group": "Official",
+  "member_status": "official_group",
+  "title": "【Mini 3D Live】hololive ID 2nd Generation Night #holoroshow",
+  "published_at": "2023-07-29T14:08:28Z",
+  "duration_seconds": 3860,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Kureiji Ollie",
+    "Anya Melfissa",
+    "Pavolia Reine"
+  ],
+  "stream_summary_zh_tw": "本場為 hololive Indonesia 二期生「holoro」（Kureiji Ollie、Anya Melfissa、Pavolia Reine）慶祝全員 3D 亮相後合體舉辦的迷你 3D Live《hololive ID 2nd Generation Night #holoroshow》。開場三人於 DJ 台舞台合體熱唱《気分上々↑↑》炒熱氣氛，中段依序切換至三位成員各自的 3D 專屬舞台，帶來三組不同配對的雙人合唱演出，並穿插充滿印尼八點檔戲劇張力的 3D 短劇「Sinetron Holoro」與日綜風格二選一羈絆問答挑戰。後半段三人換上偶像亮麗服裝公開 3D 出道紀念周邊，壓軸更首度於舞台揭曉並現場唱跳 holoro 首支團體原創單曲《Slap by Step》（日文版）。",
+  "track_count": 5,
+  "playable_track_count": 5,
+  "talk_chapter_count": 8,
+  "clip_count": 19,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_78ac3a827f",
+      "start_seconds": 122,
+      "end_seconds": 353,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "気分上々↑↑",
+      "title_canonical": "気分上々↑↑",
+      "original_artist": "mihimaru GT",
+      "singers": [
+        "Kureiji Ollie",
+        "Anya Melfissa",
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_01e1aac453",
+      "start_seconds": 593,
+      "end_seconds": 842,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ツギハギスタッカート",
+      "title_canonical": "ツギハギスタッカート",
+      "original_artist": "とあ feat. 初音ミク",
+      "singers": [
+        "Kureiji Ollie",
+        "Anya Melfissa"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_4f2a318432",
+      "start_seconds": 967,
+      "end_seconds": 1132,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "マーシャル・マキシマイザー",
+      "title_canonical": "マーシャル・マキシマイザー",
+      "original_artist": "柊マグネタイト feat. 可不",
+      "singers": [
+        "Anya Melfissa",
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_26d0fad637",
+      "start_seconds": 1259,
+      "end_seconds": 1478,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "嗚呼、素晴らしきニャン生",
+      "title_canonical": "嗚呼、素晴らしきニャン生",
+      "original_artist": "Nem feat. GUMI・鏡音レン",
+      "singers": [
+        "Kureiji Ollie",
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_80eaae0c43",
+      "start_seconds": 3569,
+      "end_seconds": 3764,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Slap by Step",
+      "title_canonical": "Slap by Step",
+      "original_artist": "hololive Indonesia 2nd Generation",
+      "singers": [
+        "Kureiji Ollie",
+        "Anya Melfissa",
+        "Pavolia Reine"
+      ],
+      "version_note": "原創新曲首度公開演出（Japanese ver.）",
+      "clips": [
+        {
+          "clip_video_id": "IWJ5jQyH1xQ",
+          "title": "\"REINE The Stepmother\" soap opera from holoro #holoroshow",
+          "channel_name": "Nouhasaurus ch",
+          "published_at": null,
+          "duration_seconds": 479,
+          "source_start_seconds": 3569,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "Q1EGcBWBvRI",
+          "title": "Holoro久違聯動!初見就馬上玩到liar's bar的精髓?!【Hololive中文 | Pavolia Reine | Anya Melfissa | Kureiji Ollie 】",
+          "channel_name": "東巴小熊與阿熊雙人烤肉組Little Kuma's Translations",
+          "published_at": null,
+          "duration_seconds": 154,
+          "source_start_seconds": 3569,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "RSlDvrDX9Wc",
+          "title": "Sexy spicy opening when Reine, Ollie, Anya together #holoroshow",
+          "channel_name": "Nouhasaurus ch",
+          "published_at": null,
+          "duration_seconds": 82,
+          "source_start_seconds": 3569,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "V-OnN4pxdhk",
+          "title": "Holoro core🔥 #holoro #kureijiollie #pavoliareine #anya #holoid",
+          "channel_name": "Nero id",
+          "published_at": null,
+          "duration_seconds": 71,
+          "source_start_seconds": 3569,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "fQj7GWhVGVU",
+          "title": "HoloRo กับละครเวทีสุดซึ้ง【Vtuber Hololive ซับไทย】",
+          "channel_name": "Akane TH Sub",
+          "published_at": null,
+          "duration_seconds": 472,
+          "source_start_seconds": 3569,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "fUwcmj9Aqi4",
+          "title": "Holoro: My Wicked Stepmother【Kureiji Ollie, Pavolia Reine & Anya Melfissa】",
+          "channel_name": "Phalnoa Ch",
+          "published_at": null,
+          "duration_seconds": 240,
+          "source_start_seconds": 3569,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "wlXyGLsf1eA",
+          "title": "Staff was really enthusiastic about the Holoro soap opera (plus reference explanations)",
+          "channel_name": "Pavonini Clips ch.",
+          "published_at": null,
+          "duration_seconds": 191,
+          "source_start_seconds": 3569,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 354,
+      "end_seconds": 582,
+      "title_zh_tw": "開場問候、成員介紹與 3D 舞台特色分享",
+      "summary_zh_tw": "唱完開場曲後三人以經典玩笑暖場並逐一自我介紹，宣傳活動標籤 #holoroshow，並聊到本場舞台融合三位成員各自 3D 披露舞台的特色元素（Anya 的沙漠武器、Ollie 的 Udin 與 Reine 的孔雀玻璃地板），隨後切換至雙人合作舞台。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 843,
+      "end_seconds": 951,
+      "title_zh_tw": "Anomal 雙人合唱感想與沙漠武器舞台幕後",
+      "summary_zh_tw": "Anya Melfissa 與 Kureiji Ollie 分享合唱《ツギハギスタッカート》的感想，笑稱兩人組合「Anomal」極具潛力；也介紹 Anya 的沙地與滿地武器舞台及兩人共同參與設計的編舞，隨後預告下一組雙人演出。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1133,
+      "end_seconds": 1244,
+      "title_zh_tw": "Reinya 雙人合唱感想、孔雀玻璃舞台與組合定名",
+      "summary_zh_tw": "Pavolia Reine 與 Anya Melfissa 暢談終於在舞台圓夢合唱《マーシャル・マキシマイザー》，Reine 透露因喜愛 Anya 的翻唱而欽點此曲；兩人打趣 Reine 的玻璃舞台已特地強化防刀刃破損，並正式拍板將兩人雙人組合定名為「Reinya」。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1479,
+      "end_seconds": 1610,
+      "title_zh_tw": "Ollie 與 Reine 合唱感想與劇院舞台互動",
+      "summary_zh_tw": "Kureiji Ollie 與 Pavolia Reine 以野貓與家貓的角色分工回顧《嗚呼、素晴らしきニャン生》，笑稱歌詞正好呼應 Reine 的雪白長髮，並介紹 Ollie 充滿 Udin 與蝴蝶結裝飾的劇院風舞台，預告緊接著登場的特別驚喜企劃。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1617,
+      "end_seconds": 2072,
+      "title_zh_tw": "特別企劃：holoro 印尼八點檔短劇（Sinetron Holoro）",
+      "summary_zh_tw": "三人演出印尼八點檔風格 3D 搞笑短劇，由 Reine 飾演刻薄繼母、Ollie 飾演受欺負的殭屍女兒、Anya 飾演溫柔體貼的姊妹。劇情從打掃與誤拿鋤頭當湯匙的鬧劇展開，演變至 Udin 跌入鍋中、Ollie 施展天譴雷擊讓繼母頓悟悔改，最後一家人和解相擁。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2073,
+      "end_seconds": 3140,
+      "title_zh_tw": "短劇回顧與 holoro 羈絆二選一問答挑戰",
+      "summary_zh_tw": "三人回顧八點檔短劇並盛讚 Reine 的反派演技，隨即挑戰日綜風格二選一機關問答以集滿羈絆量表解鎖告知。七道題目涵蓋成員私下習慣與直播趣事（如按摩偏好、宵夜外送、出道前 Beatbox 練習、直播遇蟑螂與 4th fes 曲目等），Anya 與 Ollie 雖各有失手落坑，最終仍順利集滿量表過關。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 3141,
+      "end_seconds": 3564,
+      "title_zh_tw": "偶像服裝換裝、3D 紀念周邊展示與原創新曲發表",
+      "summary_zh_tw": "三人公開 hololive ID 二期生 3D 壓克力立牌與個人 3D 出道紀念周邊，隨後換上偶像亮麗服裝回歸舞台，逐一展示 Reine 連帽外套、Ollie 雙色殭屍教練外套與 Anya 雙面特製造型抱枕並說明開賣資訊；尾聲驚喜發表 holoro 首支原創團曲《Slap by Step》，宣布首度於舞台演出日文版。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 3765,
+      "end_seconds": 3860,
+      "title_zh_tw": "新曲初披露感想、數位發行預告與謝幕道別",
+      "summary_zh_tw": "三人氣喘吁吁地分享首度在舞台演繹原創曲《Slap by Step》的興奮與感動，預告日後將推出數位發行並邀請粉絲提前熟記旋律，最後齊聲喊出「Otsu-loro!」向觀眾道別。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "9lX-1q4Pb3Q",
+      "title": "8 Minutes Of Hololive ID 3D (THEY ARE CRAZY)",
+      "channel_name": "Holy Shrimp Ch.",
+      "published_at": null,
+      "duration_seconds": 494,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Jj9uW1QA74g",
+      "title": "經典觀眾場虐推!Anya現場被3個觀眾及聊天室說是JP組成員?!沒想到報應也來得很快……【Hololive中文 | Anya Melfissa】",
+      "channel_name": "東巴小熊與阿熊雙人烤肉組Little Kuma's Translations",
+      "published_at": null,
+      "duration_seconds": 190,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "KZ9o26PLQZ4",
+      "title": "135萬訂閱超級新人Ollie時隔4年再度回歸!(?) 分享自己的興趣、愛吃的東西、未來的直播內容!【Hololive中文 | Kureiji Ollie】",
+      "channel_name": "東巴小熊與阿熊雙人烤肉組Little Kuma's Translations",
+      "published_at": null,
+      "duration_seconds": 258,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "SXb2KuKCPis",
+      "title": "【後母】獨家電影預告 | 7月29日全球上映 | Hololive Production",
+      "channel_name": "飛鼠工坊 Owlcean's Ratbirb【Hololive中文烤肉】",
+      "published_at": null,
+      "duration_seconds": 81,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "T0oIKFcxe2E",
+      "title": "【3Dお披露目】狂い始めた家族の絆... 衝撃展開が連続のID2期生昼ドラ劇場【ホロライブID切り抜き/アーニャ/オリー/レイネ/日本語翻訳】",
+      "channel_name": "ホロライブ翻訳切り抜き忍者【新】",
+      "published_at": null,
+      "duration_seconds": 460,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "aj-oYQc2e3Q",
+      "title": "The Evil Stepmother Unofficial Trailer | Hololive Production【Ollie, Reine & Anya】",
+      "channel_name": "Owlcean Ch.",
+      "published_at": null,
+      "duration_seconds": 81,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "dLeDDugUNTk",
+      "title": "Clippers' Hololive ID Rewind 2023 [2/8]",
+      "channel_name": "Pavonini Clips ch.",
+      "published_at": null,
+      "duration_seconds": 717,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ffhZI_m_sJ4",
+      "title": "Ollie's so cute in 3D",
+      "channel_name": "Karl's Clips",
+      "published_at": null,
+      "duration_seconds": 68,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "gJfCme8_GHw",
+      "title": "올리올리야 그게 무슨짓이니!!? ㅋㅋ [홀로라이브][올리,레이네,아냐]",
+      "channel_name": "지크 Zicc🐢",
+      "published_at": null,
+      "duration_seconds": 29,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "qAdV_P_vBxs",
+      "title": "Yagoo는 AKB48같은 아이돌회사를 꿈꿨다 - Heavy Rotation",
+      "channel_name": "GaHwaYang🍬(ガワヤン)",
+      "published_at": null,
+      "duration_seconds": 113,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "sqx015BaU8Y",
+      "title": "Anya看到TakaMori Cosplayer現場接吻和各種肌肉版Cosplay 產生了大膽的想法……?!【Hololive中文 | Anya Melfissa】",
+      "channel_name": "東巴小熊與阿熊雙人烤肉組Little Kuma's Translations",
+      "published_at": null,
+      "duration_seconds": 80,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "uyzTvKFSGfU",
+      "title": "史上最精彩印尼狗血肥皂劇!惡毒後母對決兩位女兒!結局終極大逆轉!3D這樣玩我是真的沒看過【Anya Melfissa | Kureiji Ollie | Pavolia Reine】",
+      "channel_name": "東巴小熊與阿熊雙人烤肉組Little Kuma's Translations",
+      "published_at": null,
+      "duration_seconds": 481,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "pilot-stress-20",
+  "source_generated_at": "2026-12-13T14:36:46Z"
+}

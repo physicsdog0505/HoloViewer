@@ -1,0 +1,620 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "J_J4CkUVi2o",
+  "channel_id": "UCKMWFR6lAstLa7Vbf5dH7ig",
+  "channel_name": "Rindo Chihaya",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【歌枠/KARAOKE】土曜日の夜は歌いたくなるよね？【#輪堂千速 / #hololivedev_is  #FLOWGLOW 】",
+  "published_at": "2025-06-07T15:29:36Z",
+  "duration_seconds": 7366,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Rindo Chihaya"
+  ],
+  "stream_summary_zh_tw": "本場為輪堂千速於週六深夜進行的突發歌回，主打想唱什麼就唱什麼的自由選曲風格。上半場先以《咒術迴戰》相關歌曲開場並挑戰〈廻廻奇譚〉原調與升二調版本，中途因當天音源庫缺少多首想唱的動畫歌而改唱 Yorushika、ASIAN KUNG-FU GENERATION 與多首 RADWIMPS 經典曲目；雜談穿插了漫畫《咒術迴戰》卡關心得、冰水瓶結露趣事、學生時期聽搖滾與電子核的回憶，以及父親的溫馨搞笑日常，最後以〈トレモロ〉與〈ソラニン〉為深夜歌回畫下句點。",
+  "track_count": 25,
+  "playable_track_count": 25,
+  "talk_chapter_count": 7,
+  "clip_count": 10,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_d01d62fc8d",
+      "start_seconds": 298,
+      "end_seconds": 585,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "more than words／羊文学 (Hitsujibungaku)",
+      "title_canonical": "more than words",
+      "original_artist": "羊文学",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "qfu3fA5YTdE",
+          "title": "【lyrics】more than words・羊文学(Hitsujibungaku)【輪堂千速/歌枠(2025/6/6)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 288,
+          "source_start_seconds": 298,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_be8a0957eb",
+      "start_seconds": 946,
+      "end_seconds": 1145,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "青のすみか (Where Our Blue Is)／キタニタツヤ (Tatsuya Kitani)",
+      "title_canonical": "青のすみか",
+      "original_artist": "キタニタツヤ",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_9ed4c2ec11",
+      "start_seconds": 1206,
+      "end_seconds": 1416,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "廻廻奇譚［原キー］(Kaikai Kitan [orignal key ver.])／Eve",
+      "title_canonical": "廻廻奇譚",
+      "original_artist": "Eve",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": "原キー (Original key)",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_9ed4c2ec11",
+      "start_seconds": 1442,
+      "end_seconds": 1462,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "廻廻奇譚 (Kaikai Kitan)／Eve",
+      "title_canonical": "廻廻奇譚",
+      "original_artist": "Eve",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": "アカペラ (Acappella)",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_9ed4c2ec11",
+      "start_seconds": 1478,
+      "end_seconds": 1528,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "廻廻奇譚 (Kaikai Kitan)／Eve",
+      "title_canonical": "廻廻奇譚",
+      "original_artist": "Eve",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": "アカペラ (Acappella)",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_9ed4c2ec11",
+      "start_seconds": 1556,
+      "end_seconds": 1768,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "廻廻奇譚［キー +2］(Kaikai Kitan [key +2 ver.])／Eve",
+      "title_canonical": "廻廻奇譚",
+      "original_artist": "Eve",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": "キー +2 (Key +2)",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_9ed4c2ec11",
+      "start_seconds": 1779,
+      "end_seconds": 1791,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "廻廻奇譚 (Kaikai Kitan)／Eve",
+      "title_canonical": "廻廻奇譚",
+      "original_artist": "Eve",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": "アカペラ (Acappella)",
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_9ed4c2ec11",
+      "start_seconds": 1799,
+      "end_seconds": 1808,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "廻廻奇譚 (Kaikai Kitan)／Eve",
+      "title_canonical": "廻廻奇譚",
+      "original_artist": "Eve",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": "アカペラ (Acappella)",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_9ed4c2ec11",
+      "start_seconds": 1849,
+      "end_seconds": 1880,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "廻廻奇譚 (Kaikai Kitan)／Eve",
+      "title_canonical": "廻廻奇譚",
+      "original_artist": "Eve",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": "アカペラ (Acappella)",
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_9ed4c2ec11",
+      "start_seconds": 1898,
+      "end_seconds": 1935,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "廻廻奇譚 (Kaikai Kitan)／Eve",
+      "title_canonical": "廻廻奇譚",
+      "original_artist": "Eve",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": "アカペラ (Acappella)",
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_f0e4539b84",
+      "start_seconds": 1957,
+      "end_seconds": 2044,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Bravely You／Lia",
+      "title_canonical": "Bravely You",
+      "original_artist": "Lia",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": "アカペラ (Acappella)",
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_6f52deb7f7",
+      "start_seconds": 2603,
+      "end_seconds": 2848,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "言って。 (Say It.)／ヨルシカ (Yorushika)",
+      "title_canonical": "言って。",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "N6vSRONGG9c",
+          "title": "【歌詞付き】言って。(itte)・ヨルシカ(yorushika)【輪堂千速/歌枠(2025/6/6)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 239,
+          "source_start_seconds": 2603,
+          "attach_type": "track",
+          "track_index": 12,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_03a852ee9d",
+      "start_seconds": 2917,
+      "end_seconds": 3168,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "転がる岩、君に朝が降る (Rockn' Roll, Morning Light Falls on You)／ASIAN KUNG-FU GENERATION",
+      "title_canonical": "転がる岩、君に朝が降る",
+      "original_artist": "ASIAN KUNG-FU GENERATION",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_92f9f2d202",
+      "start_seconds": 3483,
+      "end_seconds": 3782,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ふたりごと (Futarigoto)／RADWIMPS",
+      "title_canonical": "ふたりごと",
+      "original_artist": "RADWIMPS",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_f49d992d9d",
+      "start_seconds": 3940,
+      "end_seconds": 3962,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "いいんですか? (Iindesuka?)／RADWIMPS",
+      "title_canonical": "いいんですか?",
+      "original_artist": "RADWIMPS",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": "アカペラ (Acappella)",
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_4f58dc15cf",
+      "start_seconds": 3969,
+      "end_seconds": 4256,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "me me she／RADWIMPS",
+      "title_canonical": "me me she",
+      "original_artist": "RADWIMPS",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_b82d2a7f10",
+      "start_seconds": 4302,
+      "end_seconds": 4606,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "五月の蝿 (Gogatsu no Hae)／RADWIMPS",
+      "title_canonical": "五月の蝿",
+      "original_artist": "RADWIMPS",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_5244f17964",
+      "start_seconds": 4931,
+      "end_seconds": 4946,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "STAY／The Kid LAROI & Justin Bieber",
+      "title_canonical": "STAY",
+      "original_artist": "The Kid LAROI & Justin Bieber",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": "アカペラ (Acappella)",
+      "clips": []
+    },
+    {
+      "track_index": 19,
+      "song_id": "song_c28deeae77",
+      "start_seconds": 5033,
+      "end_seconds": 5043,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Dani California／Red Hot Chili Peppers'",
+      "title_canonical": "Dani California",
+      "original_artist": "Red Hot Chili Peppers",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": "アカペラ (Acappella)",
+      "clips": []
+    },
+    {
+      "track_index": 20,
+      "song_id": "song_5db09b661a",
+      "start_seconds": 5789,
+      "end_seconds": 5978,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "05410-(ん) (Okoshite)／RADWIMPS",
+      "title_canonical": "05410-(ん)",
+      "original_artist": "RADWIMPS",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 21,
+      "song_id": "song_15d3d14764",
+      "start_seconds": 5995,
+      "end_seconds": 6280,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Tummy／RADWIMPS",
+      "title_canonical": "Tummy",
+      "original_artist": "RADWIMPS",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 22,
+      "song_id": "song_15d3d14764",
+      "start_seconds": 6290,
+      "end_seconds": 6310,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Tummy(?)／RADWIMPS",
+      "title_canonical": "Tummy",
+      "original_artist": "RADWIMPS",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": "アカペラ (Acappella)",
+      "clips": []
+    },
+    {
+      "track_index": 23,
+      "song_id": "song_ce1ecf530b",
+      "start_seconds": 6411,
+      "end_seconds": 6661,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ニア (Near)／夏代孝明 (Natsushiro Takaaki)",
+      "title_canonical": "ニア",
+      "original_artist": "夏代孝明",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "71G4VXkiaOM",
+          "title": "【歌詞付き】ニア(near)・夏代孝明(NatsushiroTakaaki)【輪堂千速/歌枠(2025/6/6)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 251,
+          "source_start_seconds": 6411,
+          "attach_type": "track",
+          "track_index": 23,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 24,
+      "song_id": "song_805c20362f",
+      "start_seconds": 6704,
+      "end_seconds": 6908,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "トレモロ (Tremolo)／RADWIMPS",
+      "title_canonical": "トレモロ",
+      "original_artist": "RADWIMPS",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 25,
+      "song_id": "song_4b327a2b6f",
+      "start_seconds": 6984,
+      "end_seconds": 7259,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ソラニン (Soranin)／ASIAN KUNG-FU GENERATION",
+      "title_canonical": "ソラニン",
+      "original_artist": "ASIAN KUNG-FU GENERATION",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 297,
+      "title_zh_tw": "開場問候與今日自由歌回說明",
+      "summary_zh_tw": "向觀眾打招呼並說明因外出忙碌且想不到要玩什麼遊戲，臨時決定改開無特定主題的自由歌回。順帶聊到欣賞了前輩的演唱會、同團成員登上廣播節目，以及預告自己的生日日期。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 586,
+      "end_seconds": 945,
+      "title_zh_tw": "《咒術迴戰》漫畫進度卡關雜談",
+      "summary_zh_tw": "聊起《咒術迴戰》動畫曲後，分享自己雖然買齊全套漫畫，但每次讀到第 25 集死滅洄游篇就覺得規則太複雜而從頭重看，結果陷入無限循環，還常被朋友拉去合作咖啡廳時遭到劇透。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 2045,
+      "end_seconds": 2602,
+      "title_zh_tw": "音源庫缺曲與卡拉OK系統討論",
+      "summary_zh_tw": "接連搜尋《Charlotte》、《Angel Beats!》與《Re:Zero》等動畫歌曲卻發現音源庫都沒有收錄，和聊天室討論起 JOYSOUND 與 DAM 的曲庫差異，最後決定暫時離開動畫歌改唱其他想唱的曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 3169,
+      "end_seconds": 3482,
+      "title_zh_tw": "冰水瓶結露與防濕腕帶趣談",
+      "summary_zh_tw": "不小心把冰鎮寶特瓶的水灑出來並用袖子擦拭結露，抱怨袖子濕掉黏在皮膚上的不適感，接著分享自己曾去百元商店買三花貓圖案的洗臉防濕腕帶，但買回來後幾乎沒戴過。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 4607,
+      "end_seconds": 4930,
+      "title_zh_tw": "搖滾樂抒發與學生時代愛團回憶",
+      "summary_zh_tw": "從 RADWIMPS 早期較尖銳的曲風談起，表示自己很喜歡靠音樂代為抒發心情，並分享學生時期向社團學長姐借 CD 認識了 Fear, and Loathing in Las Vegas 與 FACT 等樂團，至今深夜散步仍會聽。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 5044,
+      "end_seconds": 5788,
+      "title_zh_tw": "復古家庭環境與爸爸的逗趣日常",
+      "summary_zh_tw": "笑稱家裡科技步調很慢，小時候仍在使用 VHS 錄影帶與 CD 音響；也分享年紀較長的父親至今可能還在用傳統折疊手機、愛看《24小時反恐任務》且不懂 VTuber 與 YouTube，並吐槽觀眾別隨便把爸爸當成岳父。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 7260,
+      "end_seconds": 7366,
+      "title_zh_tw": "結尾致謝與明日直播預告",
+      "summary_zh_tw": "感謝觀眾收聽這場突發歌回與贈送 Super Chat，預告隔天下午將進行賽馬（安田紀念）實況以及晚上的連動直播，最後道晚安並正式結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "78Cc3hRcbXc",
+      "title": "【歌詞付き】廻廻奇譚(Kaikaikitan)・Eve【輪堂千速/歌枠(2025/6/6)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 219,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "E-JaN1jdm8I",
+      "title": "【lyrics】Tummy・RADWIMPS【輪堂千速/歌枠(2025/6/6)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 287,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "FWJjhGAt1mM",
+      "title": "【歌詞付き】ふたりごと(Futarigoto)・RADWIMPS【輪堂千速/歌枠(2025/6/6)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 299,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "UNVm_MkvsWM",
+      "title": "【歌詞付き】五月の蝿(Gogatsu no Hae)・RADWIMPS【輪堂千速/歌枠(2025/6/6)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 308,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "b5CxxmVQjSM",
+      "title": "【歌詞付き】ソラニン(Solanin)・ASIAN KUNG-FU GENERATION【輪堂千速/歌枠(2025/6/6)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 270,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "cOt5fgcCPIY",
+      "title": "【歌詞付き】転がる岩、君に朝が降る(Korogaru iwa,Kimi ni asa ga furu)・ASIAN KUNG-FU GENERATION【輪堂千速/歌枠(2025/6/6)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 273,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "iPnV6hxpkkc",
+      "title": "【lyrics】05410-(ん)・RADWIMPS【輪堂千速/歌枠(2025/6/6)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 199,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w2-b020",
+  "source_generated_at": "2026-12-14T02:14:48Z"
+}

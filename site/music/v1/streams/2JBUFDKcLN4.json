@@ -1,0 +1,289 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "2JBUFDKcLN4",
+  "channel_id": "UCp-5t9SrOQwXMU7iIjQfARg",
+  "channel_name": "Ookami Mio",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】たぶん歌枠？【ホロライブ/大神ミオ】",
+  "published_at": "2021-10-15T15:11:36Z",
+  "duration_seconds": 5554,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Ookami Mio"
+  ],
+  "stream_summary_zh_tw": "此場為大神澪（Ookami Mio）於 2021 年 10 月 15 日舉辦的深夜歌回直播。全場共演唱 13 首曲目，涵蓋經典動畫主題曲（〈魂のルフラン〉、〈プラチナ〉）、YOASOBI 熱門曲目（〈夜に駆ける〉、〈優しい彗星〉、〈怪物〉）以及抒情與搖滾名曲（〈三日月〉、〈奏（かなで）〉、〈月光〉、〈歌舞伎町の女王〉、〈Pretender〉、〈アイネクライネ〉、〈粉雪〉），曲間穿插輕鬆的日常雜談與觀眾互動。",
+  "track_count": 13,
+  "playable_track_count": 13,
+  "talk_chapter_count": 3,
+  "clip_count": 2,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_cfafc2ad9d",
+      "start_seconds": 234,
+      "end_seconds": 514,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "魂のルフラン",
+      "title_canonical": "魂のルフラン",
+      "original_artist": "高橋洋子",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_5a2c63ecbb",
+      "start_seconds": 629,
+      "end_seconds": 901,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "夜に駆ける",
+      "title_canonical": "夜に駆ける",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_276c6f640f",
+      "start_seconds": 975,
+      "end_seconds": 1257,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "三日月",
+      "title_canonical": "三日月",
+      "original_artist": "絢香",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_7843396677",
+      "start_seconds": 1474,
+      "end_seconds": 1719,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "まちがいさがし",
+      "title_canonical": "まちがいさがし",
+      "original_artist": "菅田将暉",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_04345dd2a7",
+      "start_seconds": 1875,
+      "end_seconds": 2217,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "奏（かなで）",
+      "title_canonical": "奏（かなで）",
+      "original_artist": "スキマスイッチ",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_709f2cdbd4",
+      "start_seconds": 2376,
+      "end_seconds": 2639,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "プラチナ",
+      "title_canonical": "プラチナ",
+      "original_artist": "坂本真綾",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_fccba5cb9e",
+      "start_seconds": 2882,
+      "end_seconds": 3114,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "優しい彗星",
+      "title_canonical": "優しい彗星",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_7947ed93e2",
+      "start_seconds": 3193,
+      "end_seconds": 3408,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "怪物",
+      "title_canonical": "怪物",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_b4bd49aa02",
+      "start_seconds": 3518,
+      "end_seconds": 3820,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "月光",
+      "title_canonical": "月光",
+      "original_artist": "鬼束ちひろ",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_8c5616a912",
+      "start_seconds": 3970,
+      "end_seconds": 4164,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "歌舞伎町の女王",
+      "title_canonical": "歌舞伎町の女王",
+      "original_artist": "椎名林檎",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_bef89f8baf",
+      "start_seconds": 4253,
+      "end_seconds": 4587,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Pretender",
+      "title_canonical": "Pretender",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_68269379c2",
+      "start_seconds": 4617,
+      "end_seconds": 4922,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "アイネクライネ",
+      "title_canonical": "アイネクライネ",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_6f50273864",
+      "start_seconds": 5130,
+      "end_seconds": 5461,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "粉雪",
+      "title_canonical": "粉雪",
+      "original_artist": "レミオロメン",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 234,
+      "title_zh_tw": "開場問候與歌回準備",
+      "summary_zh_tw": "向觀眾問好並調整直播與伴奏設定，準備展開本場歌回。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 2639,
+      "end_seconds": 2882,
+      "title_zh_tw": "中場休息與雜談",
+      "summary_zh_tw": "唱完前半段後稍作休息（含離席），隨後回來與觀眾聊天並繼續後半段演唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 5461,
+      "end_seconds": 5554,
+      "title_zh_tw": "結尾致謝與道別",
+      "summary_zh_tw": "演唱完壓軸曲〈粉雪〉後感謝觀眾收聽並道別結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "huDhy6IeB2E",
+      "title": "OOKAMI MIO WHISTLING AND IT'S AMAZING.",
+      "channel_name": "Nikodem Ch.",
+      "published_at": null,
+      "duration_seconds": 16,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "xXsNMTRyAjQ",
+      "title": "【ホロメンとあの頃に戻れる】懐メロシリーズ・Part6〈06年・07年〉",
+      "channel_name": "ホロライブゲーマーズ【切り抜き】",
+      "published_at": null,
+      "duration_seconds": 10515,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b068",
+  "source_generated_at": "2026-12-14T09:10:00Z"
+}

@@ -1,0 +1,478 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "4WJCjPlw5P4",
+  "channel_id": "UC8rcEBzJSleTkf_-agPM20g",
+  "channel_name": "IRyS",
+  "group": "EN",
+  "member_status": "active",
+  "title": "【Singing Stream】Another day for some fun Karaoke!",
+  "published_at": "2021-08-08T05:33:52Z",
+  "duration_seconds": 8107,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "IRyS"
+  ],
+  "stream_summary_zh_tw": "本場為IRyS的兩小時餘日語卡拉OK歌回，選唱多首日本流行金曲與動畫名曲，曲間與觀眾熱情閒聊並於後半段進行長時間的Super Chat讀留言與日常分享，最後以原創曲〈Here Comes Hope〉作結。",
+  "track_count": 11,
+  "playable_track_count": 11,
+  "talk_chapter_count": 11,
+  "clip_count": 14,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_e5af958d8d",
+      "start_seconds": 465,
+      "end_seconds": 778,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Last Stardust",
+      "title_canonical": "Last Stardust",
+      "original_artist": "Aimer",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_cf2989023b",
+      "start_seconds": 985,
+      "end_seconds": 1320,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "灰色と青",
+      "title_canonical": "灰色と青",
+      "original_artist": "米津玄師 + 菅田将暉",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_9ed4c2ec11",
+      "start_seconds": 1558,
+      "end_seconds": 1785,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "廻廻奇譚",
+      "title_canonical": "廻廻奇譚",
+      "original_artist": "Eve",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_945757fbe6",
+      "start_seconds": 2118,
+      "end_seconds": 2394,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "LA・LA・LA LOVE SONG",
+      "title_canonical": "LA・LA・LA LOVE SONG",
+      "original_artist": "久保田利伸 with ナオミ・キャンベル",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_5815ac902d",
+      "start_seconds": 2625,
+      "end_seconds": 2875,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Cry Baby",
+      "title_canonical": "Cry Baby",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_356633fbed",
+      "start_seconds": 3195,
+      "end_seconds": 3387,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "君をのせて",
+      "title_canonical": "君をのせて",
+      "original_artist": "井上あずみ",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_283012b50d",
+      "start_seconds": 3685,
+      "end_seconds": 3930,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "サウダージ",
+      "title_canonical": "サウダージ",
+      "original_artist": "ポルノグラフィティ",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_e84c920498",
+      "start_seconds": 4098,
+      "end_seconds": 4361,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "高嶺の花子さん",
+      "title_canonical": "高嶺の花子さん",
+      "original_artist": "back number",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_c874113f7a",
+      "start_seconds": 4530,
+      "end_seconds": 4795,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "もってけ！セーラーふく",
+      "title_canonical": "もってけ！セーラーふく",
+      "original_artist": "泉こなた・柊かがみ・柊つかさ・高良みゆき",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_9c40a38c38",
+      "start_seconds": 5065,
+      "end_seconds": 5312,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "心に穴が空いた",
+      "title_canonical": "心に穴が空いた",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_66eb8a3d05",
+      "start_seconds": 7960,
+      "end_seconds": 8070,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Here Comes Hope",
+      "title_canonical": "Here Comes Hope",
+      "original_artist": "IRyS",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "5oNJfBNyeBQ",
+          "title": "Irys Compilación de covers / Hololive Música #3",
+          "channel_name": "Chunni Vtubers Clips ES",
+          "published_at": null,
+          "duration_seconds": 2668,
+          "source_start_seconds": 7960,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "6pEp3Qmcz2s",
+          "title": "【IRyS中字】能讓IRyS著迷不已的那個男人是誰?!像小迷妹一樣的IRyS太可愛了!",
+          "channel_name": "Domo【IRyS' Florist】",
+          "published_at": null,
+          "duration_seconds": 186,
+          "source_start_seconds": 7960,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "IKTHJAiDU6k",
+          "title": "IRyS Totally Has A Healthy Diet【IRyS / Hololive EN】",
+          "channel_name": "Pudding Ch.",
+          "published_at": null,
+          "duration_seconds": 67,
+          "source_start_seconds": 7960,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "Jd_kKm5wBsQ",
+          "title": "Chat went crazy after IRyS drank water",
+          "channel_name": "TheRealDreik2",
+          "published_at": null,
+          "duration_seconds": 54,
+          "source_start_seconds": 7960,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "JsJGF5w7UOQ",
+          "title": "IRyS Introvert / Hololive EN",
+          "channel_name": "Holozilla",
+          "published_at": null,
+          "duration_seconds": 44,
+          "source_start_seconds": 7960,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "OI5i4qR2_2Q",
+          "title": "IRyS Makes The Chat MOIST / Hololive EN",
+          "channel_name": "Holozilla",
+          "published_at": null,
+          "duration_seconds": 131,
+          "source_start_seconds": 7960,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "Xo89TVqIXDs",
+          "title": "IRyS清楚sus!聊到吃馬肉竟做出地獄發言?所以我說那個馬娘要去哪裡才能吃到呢? [IRyS][hololive/中文翻譯]",
+          "channel_name": "Ppacppc",
+          "published_at": null,
+          "duration_seconds": 95,
+          "source_start_seconds": 7960,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "Yo55zhUeTKE",
+          "title": "[IRyS Holo EN] It's just so much better RAW!",
+          "channel_name": "Old gentleman's VT clip",
+          "published_at": null,
+          "duration_seconds": 73,
+          "source_start_seconds": 7960,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "b90KCsUFH5A",
+          "title": "\" I like it* raw \" - IRyS finally knows what bottom left means. Raw Tuna btw.",
+          "channel_name": "ShiroClips Ch.",
+          "published_at": null,
+          "duration_seconds": 79,
+          "source_start_seconds": 7960,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "cqnx6FVqMN8",
+          "title": "IRyS now understands what Bottom Left means - [IRyS - hololiveEN]",
+          "channel_name": "Myth CH",
+          "published_at": null,
+          "duration_seconds": 76,
+          "source_start_seconds": 7960,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "gvg8rLd8CRM",
+          "title": "IRyS When Ordering Food In A Restaurant / Hololive EN",
+          "channel_name": "Holozilla",
+          "published_at": null,
+          "duration_seconds": 73,
+          "source_start_seconds": 7960,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 240,
+      "end_seconds": 460,
+      "title_zh_tw": "開場問候與歌回暖身",
+      "summary_zh_tw": "向IRyStocrats打招呼，說明本次歌回的準備狀況與選曲方向。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 779,
+      "end_seconds": 980,
+      "title_zh_tw": "曲間閒聊與喉嚨調整",
+      "summary_zh_tw": "分享演唱Aimer歌曲的心得並喝水調整狀態。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1321,
+      "end_seconds": 1555,
+      "title_zh_tw": "聊《灰色と青》與動畫歌曲",
+      "summary_zh_tw": "和聊天室討論《灰色と青》的難度並預告接下來的高能動畫曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1788,
+      "end_seconds": 2115,
+      "title_zh_tw": "曲間互動與選曲討論",
+      "summary_zh_tw": "與觀眾互動並挑選經典日語流行曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2395,
+      "end_seconds": 2620,
+      "title_zh_tw": "音域挑戰與《Cry Baby》前導",
+      "summary_zh_tw": "提到高難度轉調歌曲並準備挑戰Official髭男dism的作品。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2880,
+      "end_seconds": 3195,
+      "title_zh_tw": "吉他伴奏與吉卜力話題",
+      "summary_zh_tw": "與觀眾聊聊吉卜力經典電影及懷舊配樂。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 3388,
+      "end_seconds": 3680,
+      "title_zh_tw": "飲水休息與《サウダージ》準備",
+      "summary_zh_tw": "輕鬆回應聊天室留言並尋找下一首伴奏。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 3944,
+      "end_seconds": 4095,
+      "title_zh_tw": "曲間雜談",
+      "summary_zh_tw": "簡短分享對back number歌曲的印象。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 4362,
+      "end_seconds": 4525,
+      "title_zh_tw": "懷舊宅曲話題",
+      "summary_zh_tw": "與觀眾聊起經典動漫電波曲《もってけ！セーラーふく》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 4796,
+      "end_seconds": 5060,
+      "title_zh_tw": "氣氛轉換與ヨルシカ話題",
+      "summary_zh_tw": "從熱鬧電波曲切換回抒情搖滾並介紹下一首歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 5313,
+      "end_seconds": 7955,
+      "title_zh_tw": "Super Chat讀留言與日常分享",
+      "summary_zh_tw": "感謝觀眾支持並逐一唸讀Super Chat，分享生活近況與趣味故事。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "Uq1-uEsWj7g",
+      "title": "[Playlist] 아이리스의 감미로운 라이브, 21곡 모음 [J-pop 위주]",
+      "channel_name": "타카모리짱",
+      "published_at": null,
+      "duration_seconds": 5133,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "W1V_5oB2fmE",
+      "title": "IRySの歌う『廻廻奇譚』がヤバすぎる・・・【歌ってみた】【歌枠切り抜き】",
+      "channel_name": "ビーバー【Vtuber切り抜き】",
+      "published_at": null,
+      "duration_seconds": 219,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "fAIn0ItiMz0",
+      "title": "IRyS sings Kaikai Kitan by Eve",
+      "channel_name": "Myth CH",
+      "published_at": null,
+      "duration_seconds": 227,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b073",
+  "source_generated_at": "2026-12-14T09:30:00Z"
+}

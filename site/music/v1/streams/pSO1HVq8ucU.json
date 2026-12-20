@@ -1,0 +1,252 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "pSO1HVq8ucU",
+  "channel_id": "UCQ0UDLQCjY0rmuxCDE38FGg",
+  "channel_name": "Natsuiro Matsuri",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】病み曲限定歌枠♡【ホロライブ/夏色まつり】",
+  "published_at": "2025-04-13T14:20:12Z",
+  "duration_seconds": 4406,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Natsuiro Matsuri"
+  ],
+  "stream_summary_zh_tw": "本場為夏色祭的「病嬌曲限定歌回」，共獻唱 10 首氛圍沉重又具張力的 VOCALOID、J-POP 病嬌系經典與個人原創曲。曲間除了分享近期在浴室練舞、一小時趕拍 14 支短影音的幕後趣事，也暢談對男性歌手翻唱病嬌曲反差感的喜愛與原創曲〈ラヴレター〉的創作靈感；最後以〈ラヴレター〉作為壓軸並於片尾進行 Super Chat 唸名感謝。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 6,
+  "clip_count": 1,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_10da123f2a",
+      "start_seconds": 263,
+      "end_seconds": 510,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "愛して愛して愛して",
+      "title_canonical": "愛して愛して愛して",
+      "original_artist": "きくお feat. 初音ミク",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_517e682226",
+      "start_seconds": 596,
+      "end_seconds": 780,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "モニタリング",
+      "title_canonical": "モニタリング",
+      "original_artist": "DECO*27 feat. 初音ミク",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_14b4655633",
+      "start_seconds": 976,
+      "end_seconds": 1095,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ド屑",
+      "title_canonical": "ド屑",
+      "original_artist": "なきそ feat. 歌愛ユキ",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_f5f4dbb43f",
+      "start_seconds": 1202,
+      "end_seconds": 1321,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "キャットラビング",
+      "title_canonical": "キャットラビング",
+      "original_artist": "香椎モイミ feat. 可不",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_9fde72cc6b",
+      "start_seconds": 1407,
+      "end_seconds": 1545,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ダーリン",
+      "title_canonical": "ダーリン",
+      "original_artist": "須田景凪",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": "key +3（鋼琴伴奏版）",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_cf97263ebb",
+      "start_seconds": 1765,
+      "end_seconds": 2000,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "プロポーズ",
+      "title_canonical": "プロポーズ",
+      "original_artist": "内緒のピアス feat. 可不",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_3d94e9ad7a",
+      "start_seconds": 2091,
+      "end_seconds": 2362,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "貴方解剖純愛歌",
+      "title_canonical": "貴方解剖純愛歌 〜死ね〜",
+      "original_artist": "あいみょん",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_459706bf5c",
+      "start_seconds": 2446,
+      "end_seconds": 2603,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "食虫植物",
+      "title_canonical": "食虫植物",
+      "original_artist": "理芽",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_2f46b84ebb",
+      "start_seconds": 2780,
+      "end_seconds": 3058,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "心做し",
+      "title_canonical": "心做し",
+      "original_artist": "蝶々P feat. GUMI",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_b34bd69347",
+      "start_seconds": 3535,
+      "end_seconds": 3793,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ラヴレター",
+      "title_canonical": "ラヴレター",
+      "original_artist": "夏色まつり",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": "開頭曾誤播含人聲音源後切換為純伴奏重唱",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 262,
+      "title_zh_tw": "開場問候與病嬌曲限定歌回主題介紹",
+      "summary_zh_tw": "以片頭曲開場後確認直播連線狀況並回房拿水，宣布本場為「病嬌曲限定歌回」，同時向觀眾募集推薦曲目並致謝 Super Chat。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 781,
+      "end_seconds": 975,
+      "title_zh_tw": "短影音舞蹈練習幕後與錄製甘苦談",
+      "summary_zh_tw": "聊到最近為了拍攝短影音而在浴室對著鏡子反覆練習高難度舞蹈，並分享為了配合錄音室時段得在一小時內趕拍約 14 首短片、必須提前在家自學舞步的辛苦日常。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1546,
+      "end_seconds": 1764,
+      "title_zh_tw": "病嬌曲與反差萌的個人喜好分享",
+      "summary_zh_tw": "暢談自己非常喜歡聽男性歌手或男性 VTuber 翻唱病嬌系歌曲，認為平時開朗的人唱起沉重情歌特別有反差感與故事性。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2604,
+      "end_seconds": 2779,
+      "title_zh_tw": "談原創曲〈ラヴレター〉迴響與未來創作構想",
+      "summary_zh_tw": "提到原創病嬌曲〈ラヴレター〉獲得超乎預期的熱烈迴響，表示未來還想創作更多旋律輕快但歌詞沉重、帶有真實情感張力的原創曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 3059,
+      "end_seconds": 3534,
+      "title_zh_tw": "歌單挑選、寶鐘瑪琳歌唱實力讚嘆與伴奏尋找插曲",
+      "summary_zh_tw": "與觀眾一起搜尋適合的病嬌歌單並稱讚寶鐘瑪琳歌唱技巧與音準極佳，隨後尋找原創曲〈ラヴレター〉純伴奏音源時一度誤播含人聲版本，重新調整後正式開唱壓軸曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 3794,
+      "end_seconds": 4406,
+      "title_zh_tw": "結尾道別與 Super Chat 唸名感謝",
+      "summary_zh_tw": "宣布歌回告一段落並預告隔天有外出工作行程，片尾曲後進入 Super Chat 唸名致謝時段，還幫兩年老粉構思新暱稱與閒聊《魔物獵人》近況，最後道別下播。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "O9ns8biFnHk",
+      "title": "No pude ser yo...",
+      "channel_name": "Holodosis",
+      "published_at": null,
+      "duration_seconds": 46,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w2-b024",
+  "source_generated_at": "2026-12-14T03:37:00Z"
+}

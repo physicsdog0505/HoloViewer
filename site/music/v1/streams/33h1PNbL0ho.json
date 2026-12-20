@@ -1,0 +1,206 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "33h1PNbL0ho",
+  "channel_id": "UCQ0UDLQCjY0rmuxCDE38FGg",
+  "channel_name": "Natsuiro Matsuri",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】昭和曲縛りで歌う✨【ホロライブ/夏色まつり】",
+  "published_at": "2022-11-08T12:38:20Z",
+  "duration_seconds": 4749,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Natsuiro Matsuri"
+  ],
+  "stream_summary_zh_tw": "夏色祭（Natsuiro Matsuri）穿著巫女服裝舉辦的昭和名曲限定歌回。本場共演唱 9 首橫跨昭和 30 至 50 年代的經典偶像歌曲與懷舊動畫主題曲，演唱結束後進入約 22 分鐘的 Super Chat 感謝雜談。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 4,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_dd807e7c1f",
+      "start_seconds": 329,
+      "end_seconds": 541,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "天国のキッス",
+      "title_canonical": "天国のキッス",
+      "original_artist": "松田聖子",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": "昭和58年（1983年）作品",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_ddf3c58520",
+      "start_seconds": 684,
+      "end_seconds": 834,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夏のお嬢さん",
+      "title_canonical": "夏のお嬢さん",
+      "original_artist": "榊原郁恵",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": "昭和53年（1978年）作品",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_e956a54ee7",
+      "start_seconds": 1030,
+      "end_seconds": 1197,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "緑の陽だまり",
+      "title_canonical": "緑の陽だまり",
+      "original_artist": "堀江美都子",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": "昭和48年（1973年）動畫《山ねずみロッキーチャック》OP",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_97a9f4dbf8",
+      "start_seconds": 1362,
+      "end_seconds": 1553,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "まちぶせ",
+      "title_canonical": "まちぶせ",
+      "original_artist": "三木聖子",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": "昭和51年（1976年）作品（荒井由実詞曲，亦提及石川ひとみ翻唱版）",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_b567a2f03a",
+      "start_seconds": 1721,
+      "end_seconds": 1902,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "個人授業",
+      "title_canonical": "個人授業",
+      "original_artist": "フィンガー5",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": "昭和48年（1973年）作品",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_df2a69f210",
+      "start_seconds": 2040,
+      "end_seconds": 2211,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "恋のダイヤル6700",
+      "title_canonical": "恋のダイヤル6700",
+      "original_artist": "フィンガー5",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": "2031秒處首次進拍失敗後於2040秒重唱",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_1ee1fd22cc",
+      "start_seconds": 2371,
+      "end_seconds": 2502,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "魔法使いサリーのうた",
+      "title_canonical": "魔法使いサリーのうた",
+      "original_artist": "スリー・グレイセス",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": "動畫《魔法使いサリー》OP",
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_5e5c3b186b",
+      "start_seconds": 2679,
+      "end_seconds": 2760,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "狼少年ケン",
+      "title_canonical": "狼少年ケン",
+      "original_artist": "西六郷少年合唱団",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": "昭和38年（1963年）動畫《狼少年ケン》主題曲",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_fa8ef4fd30",
+      "start_seconds": 3033,
+      "end_seconds": 3241,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "木綿のハンカチーフ",
+      "title_canonical": "木綿のハンカチーフ",
+      "original_artist": "太田裕美",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": "昭和50年（1975年）作品",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 329,
+      "title_zh_tw": "開場問候與企劃說明",
+      "summary_zh_tw": "解決麥克風切換問題後開場，介紹本次昭和曲限定歌回主題與身上的巫女服裝。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 541,
+      "end_seconds": 3033,
+      "title_zh_tw": "昭和名曲與懷舊動畫歌串場雜談",
+      "summary_zh_tw": "在各首昭和歌曲間分享對歌詞直白度、音域契合度與經典動畫的感想，並與觀眾互動詢問各年代曲目的熟悉度。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 3241,
+      "end_seconds": 3446,
+      "title_zh_tw": "歌回結語與片尾",
+      "summary_zh_tw": "盤點本日共演唱 9 首昭和歌曲，預告未來遊戲實況計畫並進行片尾道別。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 3446,
+      "end_seconds": 4749,
+      "title_zh_tw": "Super Chat 感謝與近況分享",
+      "summary_zh_tw": "朗讀 Super Chat，分享當日舞蹈課程後看見血月（月食）的趣事、親戚小孩生日使用夏色祭痛蛋糕的故事，以及會員特典與後續活動預告。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b035",
+  "source_generated_at": "2026-12-14T06:05:00Z"
+}

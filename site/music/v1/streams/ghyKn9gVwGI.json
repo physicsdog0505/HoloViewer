@@ -1,0 +1,174 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "ghyKn9gVwGI",
+  "channel_id": "UCFTLzh12_nrtzqBPsTCqenA",
+  "channel_name": "Aki Rosenthal",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌謡曲縛り歌枠】第7夜 | スナックアキロゼの #火曜に歌謡曲 /Japanese old CITY POP【Aki Rosenthal/ホロライブ】",
+  "published_at": "2022-10-11T15:24:50Z",
+  "duration_seconds": 4503,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Aki Rosenthal"
+  ],
+  "stream_summary_zh_tw": "亞綺・羅森塔爾每週二舉辦的「小酒館亞綺羅澤」昭和歌謠曲限定歌回第 7 夜，演唱《ガンダーラ》、《CHA-CHA-CHA》、《初恋》與《天城越え》等 5 首經典歌謠與演歌，中段也聊到社交舞與足部保養近況，最後進行約 18 分鐘的讀 SC 雜談。",
+  "track_count": 5,
+  "playable_track_count": 5,
+  "talk_chapter_count": 3,
+  "clip_count": 3,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_78bc9d19e5",
+      "start_seconds": 589,
+      "end_seconds": 805,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ガンダーラ",
+      "title_canonical": "ガンダーラ",
+      "original_artist": "ゴダイゴ",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_b99933086b",
+      "start_seconds": 1019,
+      "end_seconds": 1223,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "CHA-CHA-CHA",
+      "title_canonical": "CHA-CHA-CHA",
+      "original_artist": "石井明美",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_be072988f8",
+      "start_seconds": 1897,
+      "end_seconds": 2100,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "初恋",
+      "title_canonical": "初恋",
+      "original_artist": "村下孝蔵",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_8f41081d6e",
+      "start_seconds": 2478,
+      "end_seconds": 2761,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "恋におちて -Fall in love-",
+      "title_canonical": "恋におちて -Fall in love-",
+      "original_artist": "小林明子",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_ca7bdbbcdd",
+      "start_seconds": 3127,
+      "end_seconds": 3374,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "天城越え",
+      "title_canonical": "天城越え",
+      "original_artist": "石川さゆり",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 589,
+      "title_zh_tw": "小酒館開場與乾杯",
+      "summary_zh_tw": "以小酒館老闆娘身分開場與觀眾乾杯，並提及先前漆彈大作戰直播的話題。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1223,
+      "end_seconds": 1897,
+      "title_zh_tw": "社交舞與足部近況分享",
+      "summary_zh_tw": "聊到練習社交舞穿高跟鞋的經驗，以及近期腳部種子骨發炎的休養狀況。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 3374,
+      "end_seconds": 4503,
+      "title_zh_tw": "結尾雜談與讀取 SuperChat",
+      "summary_zh_tw": "唱完壓軸曲後與觀眾道晚安並逐一念出感謝 SuperChat 贊助。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "5yQ0XEJl5C8",
+      "title": "Akirose is just a Woman falling in Love #shorts",
+      "channel_name": "Murasaki Ringo Vtuber Events & Collabs",
+      "published_at": null,
+      "duration_seconds": 58,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Z3zjWKKljCI",
+      "title": "唱完初戀談初戀【アキロゼ/AkiRose/亞綺羅森】【HOLOLIVE中文】【小酒館AKIROSE】",
+      "channel_name": "【時坂】高性能ロボ子烤肉店【復健模式】",
+      "published_at": null,
+      "duration_seconds": 164,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "d0V_AVPAmeE",
+      "title": "本片內容,非時間暫停系列【アキロゼ/AkiRose/亞綺羅森】【HOLOLIVE中文】【小酒館AKIROSE】",
+      "channel_name": "【時坂】高性能ロボ子烤肉店【復健模式】",
+      "published_at": null,
+      "duration_seconds": 210,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b037",
+  "source_generated_at": "2026-12-14T07:07:00Z"
+}

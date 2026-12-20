@@ -1,0 +1,328 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "DaT7j74W7zw",
+  "channel_id": "UC1opHUrw8rvnsadT-iGp7Cg",
+  "channel_name": "Minato Aqua",
+  "group": "JP",
+  "member_status": "graduated",
+  "title": "【 歌枠 】いっぱい歌っちゃお～～～♪♪【湊あくあ/ホロライブ】",
+  "published_at": "2021-04-04T16:47:00Z",
+  "duration_seconds": 11734,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Minato Aqua",
+    "Hoshimachi Suisei"
+  ],
+  "stream_summary_zh_tw": "湊阿庫婭的長時間歌回直播，共演唱 17 首歌曲，曲風橫跨 J-POP、動畫歌曲與 Vocaloid 經典曲目，並邀請星街彗星驚喜同台合唱《ライオン》，後半段也包含鋼琴伴奏組曲與長時間聊天雜談。",
+  "track_count": 17,
+  "playable_track_count": 17,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_ab5df6e50f",
+      "start_seconds": 376,
+      "end_seconds": 621,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "気まぐれロマンティック",
+      "title_canonical": "気まぐれロマンティック",
+      "original_artist": "いきものがかり",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_395684cc42",
+      "start_seconds": 689,
+      "end_seconds": 964,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "adrenaline!!!",
+      "title_canonical": "adrenaline!!!",
+      "original_artist": "TrySail",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_07513ce75b",
+      "start_seconds": 1166,
+      "end_seconds": 1421,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "花ハ踊レヤいろはにほ",
+      "title_canonical": "花ハ踊レヤいろはにほ",
+      "original_artist": "チーム“ハナヤマタ”",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_aeabb36ab6",
+      "start_seconds": 1555,
+      "end_seconds": 1790,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "秒針を噛む",
+      "title_canonical": "秒針を噛む",
+      "original_artist": "ずっと真夜中でいいのに。",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_69ff15a9bf",
+      "start_seconds": 1895,
+      "end_seconds": 2135,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Lovers",
+      "title_canonical": "Lovers",
+      "original_artist": "sumika",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_e290d796dd",
+      "start_seconds": 2345,
+      "end_seconds": 2662,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Ahoy!! 我ら宝鐘海賊団☆",
+      "title_canonical": "Ahoy!! 我ら宝鐘海賊団☆",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_24d684e0bc",
+      "start_seconds": 2868,
+      "end_seconds": 3081,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "メランコリック",
+      "title_canonical": "メランコリック",
+      "original_artist": "Junky feat. 鏡音リン",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_b9464786db",
+      "start_seconds": 3257,
+      "end_seconds": 3514,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "恋愛サーキュレーション",
+      "title_canonical": "恋愛サーキュレーション",
+      "original_artist": "花澤香菜",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_b42b5cd9de",
+      "start_seconds": 3763,
+      "end_seconds": 4011,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "群青",
+      "title_canonical": "群青",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_cad69e2d32",
+      "start_seconds": 4256,
+      "end_seconds": 4537,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ライオン",
+      "title_canonical": "ライオン",
+      "original_artist": "May'n / 中島愛",
+      "singers": [
+        "Minato Aqua",
+        "Hoshimachi Suisei"
+      ],
+      "version_note": "星街彗星同台合唱",
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_5dc1d6a038",
+      "start_seconds": 4832,
+      "end_seconds": 5142,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ダイアモンド クレバス",
+      "title_canonical": "ダイアモンド クレバス",
+      "original_artist": "シェリル・ノーム starring May'n",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_e290d796dd",
+      "start_seconds": 5372,
+      "end_seconds": 5675,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Ahoy!! 我ら宝鐘海賊団☆",
+      "title_canonical": "Ahoy!! 我ら宝鐘海賊団☆",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": "含合聲 Call 重唱版",
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_4dc526b546",
+      "start_seconds": 5834,
+      "end_seconds": 6082,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "紅蓮華",
+      "title_canonical": "紅蓮華",
+      "original_artist": "LiSA",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_d081b08393",
+      "start_seconds": 6098,
+      "end_seconds": 6353,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Lemon",
+      "title_canonical": "Lemon",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": "鋼琴伴奏組曲",
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_25c6c49a8c",
+      "start_seconds": 6407,
+      "end_seconds": 6677,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ドライフラワー",
+      "title_canonical": "ドライフラワー",
+      "original_artist": "優里",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": "鋼琴伴奏",
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_cf2989023b",
+      "start_seconds": 6712,
+      "end_seconds": 7048,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "灰色と青",
+      "title_canonical": "灰色と青",
+      "original_artist": "米津玄師 ＋ 菅田将暉",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": "鋼琴伴奏",
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_acdcf15790",
+      "start_seconds": 7120,
+      "end_seconds": 7531,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "スパークル",
+      "title_canonical": "スパークル",
+      "original_artist": "RADWIMPS",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 375,
+      "title_zh_tw": "開場問候與試音",
+      "summary_zh_tw": "與觀眾打招呼、確認麥克風與伴奏音量設定，並說明本次歌回主題。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 4089,
+      "end_seconds": 4255,
+      "title_zh_tw": "星街彗星登場雜談",
+      "summary_zh_tw": "星街彗星來到現場同台，兩人輕鬆互動並準備合唱曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 7595,
+      "end_seconds": 11687,
+      "title_zh_tw": "演唱後雜談與互動",
+      "summary_zh_tw": "結束所有歌曲演唱後，與觀眾進行長時間聊天、回顧曲目與日常分享。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b086",
+  "source_generated_at": "2026-12-14T10:35:00Z"
+}

@@ -1,0 +1,150 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "K5GGQJ1dFMc",
+  "channel_id": "UCCzUftO8KOVkV4wQG1vkUvg",
+  "channel_name": "Houshou Marine",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【#ホロクリスマス歌枠リレー】新カラオケルームもお披露目！【ホロライブ/宝鐘マリン】",
+  "published_at": "2022-12-25T10:23:51Z",
+  "duration_seconds": 1254,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Houshou Marine"
+  ],
+  "stream_summary_zh_tw": "寶鐘瑪琳於 2022 年聖誕歌枠接力中的演出，首次公開全新卡拉 OK 房間背景，演唱多首動漫與流行高難度曲目，最後獻唱兩首個人原創主打歌。",
+  "track_count": 5,
+  "playable_track_count": 5,
+  "talk_chapter_count": 5,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_4bdd38ed74",
+      "start_seconds": 117,
+      "end_seconds": 368,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "恋愛サーキュレーション",
+      "title_canonical": "恋愛サーキュレーション",
+      "original_artist": "千石撫子 (花澤香菜)",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_bac5100873",
+      "start_seconds": 405,
+      "end_seconds": 591,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ミックスナッツ",
+      "title_canonical": "ミックスナッツ",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_a969969e10",
+      "start_seconds": 636,
+      "end_seconds": 855,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "シュガーソングとビターステップ",
+      "title_canonical": "シュガーソングとビターステップ",
+      "original_artist": "UNISON SQUARE GARDEN",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_30fcce08ce",
+      "start_seconds": 900,
+      "end_seconds": 1128,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "I'm Your Treasure Box ＊あなたは マリンせんちょうを たからばこからみつけた。",
+      "title_canonical": "I'm Your Treasure Box ＊あなたは マリンせんちょうを たからばこからみつけた。",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_e290d796dd",
+      "start_seconds": 1151,
+      "end_seconds": 1248,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Ahoy!! 我ら宝鐘海賊団☆",
+      "title_canonical": "Ahoy!! 我ら宝鐘海賊団☆",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": "short ver.",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 117,
+      "title_zh_tw": "開場問候與新卡拉 OK 房間公開",
+      "summary_zh_tw": "介紹全新繪製的卡拉 OK 房間背景，並預告背景裡藏有等待觀眾發現的小機關。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 368,
+      "end_seconds": 405,
+      "title_zh_tw": "練習成果分享",
+      "summary_zh_tw": "提到從中午開始狂聽上百遍來練習接下來的「ミックスナッツ」。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 591,
+      "end_seconds": 636,
+      "title_zh_tw": "高音心得與嗓音狀態",
+      "summary_zh_tw": "笑稱最後高音差點撐不住，並提到因前一天 ASMR 氣音太多導致喉嚨略感吃力。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 855,
+      "end_seconds": 900,
+      "title_zh_tw": "唱錯詞趣事與原創曲切換",
+      "summary_zh_tw": "自嘲剛才閉眼陶醉時唱錯歌詞，接著準備演唱個人原創曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1128,
+      "end_seconds": 1151,
+      "title_zh_tw": "交棒預告與短版安可",
+      "summary_zh_tw": "說明最後將演唱短版原創曲，並預告下一棒是不知火芙蕾雅。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b031",
+  "source_generated_at": "2026-12-14T05:38:00Z"
+}

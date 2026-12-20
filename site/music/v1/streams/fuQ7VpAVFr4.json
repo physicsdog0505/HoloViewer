@@ -1,0 +1,213 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "fuQ7VpAVFr4",
+  "channel_id": "UCL_qhgtOy0dy1Agp8vkySQg",
+  "channel_name": "Mori Calliope",
+  "group": "EN",
+  "member_status": "active",
+  "title": "【3D LIVE】DISASTERSHOW || Disasterpiece Release Mini Show! || Mori Calliope #disastershow #calliolive",
+  "published_at": "2026-02-07T05:11:57Z",
+  "duration_seconds": 3763,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Mori Calliope"
+  ],
+  "stream_summary_zh_tw": "Mori Calliope 為紀念新專輯《DISASTERPIECE》發行舉辦免費 3D 迷你演唱會「DISASTERSHOW」，全程共演唱 8 首專輯收錄曲，並搭配多套服裝與專屬 3D 舞台場景演出。表演曲目涵蓋《LET'S JUST CRASH》、《Rivals and Equals》、《Gold Unbalance》（獨唱版）、《Memento》、《Seeing Stars》（搭配螢幕映像與 Lotus Juice 預錄人聲）、《天誅 & Mercy》（獨唱版）、《Die For You》與《Orpheus》。串場 MC 中除了展現 Unreal 引擎打造的精細舞台與特製麥克風外，也分享了專輯詞曲創作歷程、家人來日本同慶發片的趣事以及日本 iTunes 另類音樂榜奪冠的喜悅。",
+  "track_count": 8,
+  "playable_track_count": 8,
+  "talk_chapter_count": 5,
+  "clip_count": 1,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_fa08f1eaaa",
+      "start_seconds": 255,
+      "end_seconds": 501,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "LET'S JUST CRASH",
+      "title_canonical": "LET'S JUST CRASH",
+      "original_artist": "Mori Calliope",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_9f2185fab0",
+      "start_seconds": 516,
+      "end_seconds": 711,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Rivals and Equals",
+      "title_canonical": "Rivals and Equals",
+      "original_artist": "Mori Calliope",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_15a7671b8d",
+      "start_seconds": 1083,
+      "end_seconds": 1274,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Gold Unbalance",
+      "title_canonical": "Gold Unbalance",
+      "original_artist": "Mori Calliope feat. 中島健人",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": "獨唱版（原曲為 feat. 中島健人）",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_f5e47cc12d",
+      "start_seconds": 1279,
+      "end_seconds": 1462,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Memento",
+      "title_canonical": "Memento",
+      "original_artist": "Mori Calliope",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_3bbc6b7c7a",
+      "start_seconds": 1785,
+      "end_seconds": 1993,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Seeing Stars",
+      "title_canonical": "Seeing Stars",
+      "original_artist": "Mori Calliope feat. Lotus Juice",
+      "singers": [
+        "Mori Calliope",
+        "Lotus Juice"
+      ],
+      "version_note": "feat. Lotus Juice（螢幕映像及預錄人聲共演）",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_92547380f4",
+      "start_seconds": 2000,
+      "end_seconds": 2223,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "天誅 & Mercy",
+      "title_canonical": "天誅 & Mercy",
+      "original_artist": "Mori Calliope feat. 10-FEET",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": "獨唱版（原曲為 feat. 10-FEET）",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_8d43a7b696",
+      "start_seconds": 2549,
+      "end_seconds": 2771,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Die For You",
+      "title_canonical": "Die For You",
+      "original_artist": "Mori Calliope",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_a24abc0dce",
+      "start_seconds": 2775,
+      "end_seconds": 2961,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Orpheus",
+      "title_canonical": "Orpheus",
+      "original_artist": "Mori Calliope",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 255,
+      "title_zh_tw": "開場專輯預告與 3D 舞台序幕",
+      "summary_zh_tw": "播放新專輯《DISASTERPIECE》全 14 首曲目試聽預告，隨後透過廢墟教堂與螢幕空間的 3D 過場動畫揭開演出序幕。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 711,
+      "end_seconds": 1083,
+      "title_zh_tw": "MC 1：開場問候、專屬麥克風與舞台導覽",
+      "summary_zh_tw": "以假裝技術故障的玩笑開場後正式向 Dead Beats 問候，展示《LET'S JUST CRASH》賽道舞台、特製玫瑰紅麥克風與近距離鏡頭互動，隨後進行換裝。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1462,
+      "end_seconds": 1785,
+      "title_zh_tw": "MC 2：新造型展示與專輯創作分享",
+      "summary_zh_tw": "分享《Memento》與《Gold Unbalance》舞台設計並提及中島健人本次未能同台，同時談及個人英語詞創作、日語歌詞構思及對《終電》等曲目的感想。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2223,
+      "end_seconds": 2549,
+      "title_zh_tw": "MC 3：櫻花樹舞台細節與經典造型回歸",
+      "summary_zh_tw": "演唱《天誅 & Mercy》後分享 3D 櫻花樹舞台的精細技術與過往演出的成長，換回首次個人演唱會「New Underworld Order」造型並感謝衝上美國推特趨勢。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2961,
+      "end_seconds": 3763,
+      "title_zh_tw": "MC 4：家族慶祝趣事、榜單感言與片尾名單",
+      "summary_zh_tw": "聊到《Orpheus》舞台上的貓咪舞群與家人來日本慶祝發片的趣事，感謝專輯登上日本 iTunes 另類音樂榜冠軍並預告隔日遊戲直播，最後播放工作人員名單與專輯預告。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "iii0VtFMgxc",
+      "title": "Calli is Obsessed with her Amazing 3D Outfit Physics...",
+      "channel_name": "TheRealDreik2",
+      "published_at": null,
+      "duration_seconds": 114,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w1-b017",
+  "source_generated_at": ""
+}

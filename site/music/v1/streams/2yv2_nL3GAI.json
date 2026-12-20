@@ -1,0 +1,300 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "2yv2_nL3GAI",
+  "channel_id": "UC9LSiN9hXI55svYEBrrK-tw",
+  "channel_name": "Isaki Riona",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【縦型雑談歌枠】３時のお歌🎤♔【ホロライブ DEV_IS 響咲リオナ】",
+  "published_at": "2025-09-06T08:40:47Z",
+  "duration_seconds": 7220,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Isaki Riona"
+  ],
+  "stream_summary_zh_tw": "本場為響咲莉央娜於下午三點開啟的直式雜談歌回，共演唱 12 首歌曲（含 1 首開場清唱短版），曲目涵蓋 =LOVE、CANDY TUNE、iLiFE! 等偶像曲以及 RADWIMPS、Aimer、宇多田光等流行名曲。中段有將近 45 分鐘的長篇雜談，分享對 3D 舞台的期許、生活趣事、日劇心得，並驚喜宣布將擔任獅白牡丹生誕祭嘉賓。",
+  "track_count": 12,
+  "playable_track_count": 12,
+  "talk_chapter_count": 8,
+  "clip_count": 1,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_c34d85feb4",
+      "start_seconds": 283,
+      "end_seconds": 335,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "瞬間ハートビート",
+      "title_canonical": "瞬間ハートビート",
+      "original_artist": "ReGLOSS",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": "清唱短版",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_970893a218",
+      "start_seconds": 396,
+      "end_seconds": 596,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "絶対アイドル辞めないで",
+      "title_canonical": "絶対アイドル辞めないで",
+      "original_artist": "=LOVE",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_63689a9ad7",
+      "start_seconds": 817,
+      "end_seconds": 1025,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Be Selfish",
+      "title_canonical": "Be Selfish",
+      "original_artist": "=LOVE",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_275cee1a91",
+      "start_seconds": 1227,
+      "end_seconds": 1442,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "キス・ミー・パティシエ",
+      "title_canonical": "キス・ミー・パティシエ",
+      "original_artist": "CANDY TUNE",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_a3117aa7b5",
+      "start_seconds": 1587,
+      "end_seconds": 1838,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "sweet timer",
+      "title_canonical": "sweet timer",
+      "original_artist": "iLiFE!",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_8a69b7827e",
+      "start_seconds": 1885,
+      "end_seconds": 2091,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "おもかげ (produced by Vaundy)",
+      "title_canonical": "おもかげ (produced by Vaundy)",
+      "original_artist": "milet × Aimer × 幾田りら",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_d972df0d5f",
+      "start_seconds": 2192,
+      "end_seconds": 2415,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Never Grow Up",
+      "title_canonical": "Never Grow Up",
+      "original_artist": "ちゃんみな",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_ec5777bc22",
+      "start_seconds": 2502,
+      "end_seconds": 2740,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "PEACH",
+      "title_canonical": "PEACH",
+      "original_artist": "大塚愛",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_3420d71829",
+      "start_seconds": 5364,
+      "end_seconds": 5605,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "最大公約数",
+      "title_canonical": "最大公約数",
+      "original_artist": "RADWIMPS",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_8299eb22ca",
+      "start_seconds": 5662,
+      "end_seconds": 5911,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "泣き出しそうだよ feat.あいみょん",
+      "title_canonical": "泣き出しそうだよ feat.あいみょん",
+      "original_artist": "RADWIMPS",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_8a5e43cc63",
+      "start_seconds": 6166,
+      "end_seconds": 6381,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "カタオモイ",
+      "title_canonical": "カタオモイ",
+      "original_artist": "Aimer",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_d65144b183",
+      "start_seconds": 6490,
+      "end_seconds": 6772,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "光",
+      "title_canonical": "光",
+      "original_artist": "宇多田ヒカル",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 282,
+      "title_zh_tw": "開場問候與點歌互動",
+      "summary_zh_tw": "開場音樂結束後登場問候，說明晚間另有連動因此先開一場下午歌回，並與觀眾討論點歌方向。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 596,
+      "end_seconds": 816,
+      "title_zh_tw": "曲間雜談：對 3D 舞台與新人時期的想法",
+      "summary_zh_tw": "唱完《絶対アイドル辞めないで》後分享近期的心境，坦言希望能早日透過 3D 展現肢體與對嘴演出的強項，並勉勵自己繼續努力。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1025,
+      "end_seconds": 1226,
+      "title_zh_tw": "曲間雜談：歌曲共鳴與黑糖珍珠奶茶",
+      "summary_zh_tw": "表示《Be Selfish》的歌詞非常貼近自己想傳達給粉絲的心意，並聊到自己平時很愛喝黑糖珍珠奶茶。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1442,
+      "end_seconds": 1586,
+      "title_zh_tw": "曲間雜談：與笑虎去卡拉 OK 的趣事",
+      "summary_zh_tw": "聊起以前和虎金妃笑虎一起去卡拉 OK 時會邊唱邊跳偶像舞的回憶，並挑選下一首偶像歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2740,
+      "end_seconds": 5363,
+      "title_zh_tw": "中場長篇雜談：日常趣事、日劇心得與語言細微差別",
+      "summary_zh_tw": "分享照鏡子擺姿勢的習慣與家族自創詞彙等日常趣事，接著聊到剛追完日劇《離婚弁護士》對天海祐希等女演員的喜愛，最後與觀眾熱烈討論「繊細」一詞與「いい意味で」的使用極限。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 5911,
+      "end_seconds": 6165,
+      "title_zh_tw": "曲間雜談：獅白牡丹生誕祭嘉賓出演告知",
+      "summary_zh_tw": "興奮宣布將擔任獅白牡丹 9 月 8 日生誕祭的嘉賓，感謝前輩給予寶貴機會，並分享兩人先前結緣與約好爬山的互動。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 6381,
+      "end_seconds": 6489,
+      "title_zh_tw": "曲間雜談：晚間連動預告與最終曲準備",
+      "summary_zh_tw": "預告晚間與夏色祭的連動安排，並向觀眾致謝後準備演唱最後一首歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 6772,
+      "end_seconds": 7219,
+      "title_zh_tw": "歌回後結語：超級留言唱名感謝與道別",
+      "summary_zh_tw": "唱完《光》後與觀眾閒聊歌聲氛圍，接著逐一唸出超級留言致謝並說明隔日規劃，最後以招牌放鬆冥想橋段道別收尾。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "5G-s2XI9LLY",
+      "title": "【2025年9月前半】月刊ホロライブ腹筋崩壊シーンまとめ前半戦ww【ホロライブ切り抜き/ぺこら/かなた/マリン/みこち/ころね/すぅ/スバル/ういママ/爆笑劇場/総集編】",
+      "channel_name": "ホロライブ切り抜きまとめ💫",
+      "published_at": null,
+      "duration_seconds": 5594,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w2-b010",
+  "source_generated_at": "2026-12-13T23:08:00Z"
+}

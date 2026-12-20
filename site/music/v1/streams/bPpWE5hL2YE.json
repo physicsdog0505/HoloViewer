@@ -1,0 +1,412 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "bPpWE5hL2YE",
+  "channel_id": "UC1opHUrw8rvnsadT-iGp7Cg",
+  "channel_name": "Minato Aqua",
+  "group": "JP",
+  "member_status": "graduated",
+  "title": "【歌枠】病み上がりだけどうたっちゃう！！！！KARAOKE♡LIVE【湊あくあ/ホロライブ】",
+  "published_at": "2024-02-21T14:52:13Z",
+  "duration_seconds": 6334,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "湊あくあ"
+  ],
+  "stream_summary_zh_tw": "湊阿庫婭大病初癒後舉辦的歌回直播，儘管還有些鼻音與花粉症影響，仍以可愛系與懷舊歌曲為主軸演唱了 10 首曲目，後半段則邊吃巧克力邊與觀眾閒聊、唸讀 Super Chat 及分享與ナナヲアカリ合作的幕後故事。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 3,
+  "clip_count": 15,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_83bbb48bff",
+      "start_seconds": 541,
+      "end_seconds": 798,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "恋するフォーチュンクッキー",
+      "title_canonical": "恋するフォーチュンクッキー",
+      "original_artist": "AKB48",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_6fec76bca4",
+      "start_seconds": 848,
+      "end_seconds": 1093,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ダダダダ天使",
+      "title_canonical": "ダダダダ天使",
+      "original_artist": "ナナヲアカリ",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": "途中伴奏曾短暫跳針",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_9674ea8078",
+      "start_seconds": 1122,
+      "end_seconds": 1306,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ディスコミュ星人",
+      "title_canonical": "ディスコミュ星人",
+      "original_artist": "ナナヲアカリ",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "HwqwGzuj-ao",
+          "title": "Aqua sings Discommunication Alien (ディスコミュ星人) [Minato Aqua Clip]",
+          "channel_name": "Still Onion TL",
+          "published_at": null,
+          "duration_seconds": 231,
+          "source_start_seconds": 1122,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_4bdd38ed74",
+      "start_seconds": 1334,
+      "end_seconds": 1588,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "恋愛サーキュレーション",
+      "title_canonical": "恋愛サーキュレーション",
+      "original_artist": "千石撫子（花澤香菜）",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "CdA298TICUY",
+          "title": "Aqua sings Renai Circulation (恋愛サーキュレーション)",
+          "channel_name": "Still Onion TL",
+          "published_at": null,
+          "duration_seconds": 259,
+          "source_start_seconds": 1334,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_6cb1ca4449",
+      "start_seconds": 1749,
+      "end_seconds": 1983,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "同担☆拒否",
+      "title_canonical": "同担☆拒否",
+      "original_artist": "HoneyWorks feat. かぴ",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_72182a737b",
+      "start_seconds": 2042,
+      "end_seconds": 2271,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "わたしの一番かわいいところ",
+      "title_canonical": "わたしの一番かわいいところ",
+      "original_artist": "FRUITS ZIPPER",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_1fa9fdfb78",
+      "start_seconds": 2313,
+      "end_seconds": 2540,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "愛言葉Ⅲ",
+      "title_canonical": "愛言葉Ⅲ",
+      "original_artist": "DECO*27",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_a2370fa298",
+      "start_seconds": 2582,
+      "end_seconds": 2816,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "星座になれたら",
+      "title_canonical": "星座になれたら",
+      "original_artist": "結束バンド",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_520261c389",
+      "start_seconds": 2862,
+      "end_seconds": 3097,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "白い雪のプリンセスは（ピアノバージョン）",
+      "title_canonical": "白い雪のプリンセスは",
+      "original_artist": "のぼる↑",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": "鋼琴伴奏版",
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_b42b5cd9de",
+      "start_seconds": 3150,
+      "end_seconds": 3402,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "群青",
+      "title_canonical": "群青",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 202,
+      "end_seconds": 541,
+      "title_zh_tw": "開場問候與病癒近況",
+      "summary_zh_tw": "分享剛從病中恢復且受花粉症影響的狀況，並預告與ナナヲアカリ的合作曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1588,
+      "end_seconds": 1749,
+      "title_zh_tw": "中場喝水與歌單方向說明",
+      "summary_zh_tw": "連唱四首後喝水休息，表示今天會多唱可愛與偏懷舊的曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 3402,
+      "end_seconds": 6190,
+      "title_zh_tw": "歌回結尾與 Super Chat 唸讀雜談",
+      "summary_zh_tw": "唱完 10 首歌後休息並唸讀 Super Chat，聊到與ナナヲアカリ錄音及收到生日禮物的幕後故事、腹痛改善經驗、看錯《鋼彈 SEED》電影場次而改看《排球少年!!》劇場版的趣事。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "0PmiGZ4XteY",
+      "title": "Однажды Аква так утомилась, что пришлось спать в офисе【Hololive RU sub】",
+      "channel_name": "Kusa 【Hololive RU sub】",
+      "published_at": null,
+      "duration_seconds": 168,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "EYLLWady4yE",
+      "title": "睡魔の限界で椅子で寝辛そうにしているとマネちゃんがスポンジ(?)を用意してくれてそこで寝た湊あくあw【切り抜き/ホロライブ】",
+      "channel_name": "ホロライブこれくしょん",
+      "published_at": null,
+      "duration_seconds": 162,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "SBazZBXCzws",
+      "title": "Aqua remembers sleeping in the Hololive studio's changing room",
+      "channel_name": "Sanest Tamanegi",
+      "published_at": null,
+      "duration_seconds": 191,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "TJUuTbhGDZA",
+      "title": "ナナヲアカリさんから誕生日プレゼントに寝具にかける「ピローミスト」を頂き、キモ過ぎるお礼のDMを送った湊あくあw【切り抜き/ホロライブ】",
+      "channel_name": "ホロライブこれくしょん",
+      "published_at": null,
+      "duration_seconds": 198,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "aOJWkeb5Yuw",
+      "title": "極限に忙しかった時期にホロライブの闇を垣間見た?湊あくあw【ホロライブ/切り抜き】",
+      "channel_name": "名無し",
+      "published_at": null,
+      "duration_seconds": 161,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "eo9LMMvDucQ",
+      "title": "아쿠땅... 이건 좀...  [미나토 아쿠아]",
+      "channel_name": "츠유 Tsuyu",
+      "published_at": null,
+      "duration_seconds": 204,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "gspz2BoUZeY",
+      "title": "コラボで会ったナナヲアカリさんと一緒の収録での裏話を語る湊あくあ【ホロライブ切り抜き】",
+      "channel_name": "ホロライブ切り抜き速報",
+      "published_at": null,
+      "duration_seconds": 191,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "mv7N0Qjlybo",
+      "title": "Aqua DM-ed Nanawo Akari like an Oji-san 【Hololive】",
+      "channel_name": "Sanest Tamanegi",
+      "published_at": null,
+      "duration_seconds": 184,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "p9np7EUOBjA",
+      "title": "너무 졸려서 사무소에서 잤었어",
+      "channel_name": "칭찬은 메이드를 춤추게 한다",
+      "published_at": null,
+      "duration_seconds": 149,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "sSSfhv7m7gw",
+      "title": "Aqua PON in the Movie Theater 【Hololive】",
+      "channel_name": "Sanest Tamanegi",
+      "published_at": null,
+      "duration_seconds": 123,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "uf4rEJ7hHsY",
+      "title": "1人で映画を観に行くも1番アウトなPONをしてしまう湊あくあw【ホロライブ/切り抜き】",
+      "channel_name": "VTuber速報",
+      "published_at": null,
+      "duration_seconds": 335,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "vp-dK1L550w",
+      "title": "收到七音阿卡莉送的生日禮物超開心,道謝私訊卻超噁的阿庫炭w【湊阿庫婭/hololive中文】",
+      "channel_name": "貓壞掉【VTuber剪輯翻譯】",
+      "published_at": null,
+      "duration_seconds": 168,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "w0AVIWzLRqA",
+      "title": "Аква очень хотела посмотреть новый фильм, но не смогла【Hololive RU sub】",
+      "channel_name": "Kusa 【Hololive RU sub】",
+      "published_at": null,
+      "duration_seconds": 92,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w3-b022",
+  "source_generated_at": "2026-12-14T07:22:00Z"
+}

@@ -1,0 +1,356 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "HXVYyF9HG2U",
+  "channel_id": "UC_vMYWcDjmfdpH6r4TTn1MQ",
+  "channel_name": "Kazama Iroha",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】アカペラ多め！！🎤久々に歌うでござる✨【風真いろは/ホロライブ6期生】",
+  "published_at": "2022-07-15T13:31:31Z",
+  "duration_seconds": 5013,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Kazama Iroha"
+  ],
+  "stream_summary_zh_tw": "風真伊呂波久違舉辦的以清唱為主的歌回。開場先進行英文問候與觀眾點歌募集，因伴奏音源與音訊設定問題，改以搭配節拍器的清唱搭配部分伴奏曲目進行，共演唱《Alice in Musicland》、《メルト》、《CITRUS》、《たばこ》、《地球最後の告白を》等 12 段演出。",
+  "track_count": 12,
+  "playable_track_count": 12,
+  "talk_chapter_count": 2,
+  "clip_count": 9,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_5cbdc41c74",
+      "start_seconds": 833,
+      "end_seconds": 925,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ハイドアンド・シーク",
+      "title_canonical": "ハイドアンド・シーク",
+      "original_artist": "19-iku",
+      "singers": [
+        "Kazama Iroha"
+      ],
+      "version_note": "アカペラ",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_1759cb807d",
+      "start_seconds": 1080,
+      "end_seconds": 1278,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "おじゃま虫",
+      "title_canonical": "おじゃま虫",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Kazama Iroha"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_4b647925b0",
+      "start_seconds": 1553,
+      "end_seconds": 1715,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Alice in Musicland",
+      "title_canonical": "Alice in Musicland",
+      "original_artist": "OSTER project",
+      "singers": [
+        "Kazama Iroha"
+      ],
+      "version_note": "アカペラ・抜粋",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_4b647925b0",
+      "start_seconds": 1787,
+      "end_seconds": 2058,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Alice in Musicland",
+      "title_canonical": "Alice in Musicland",
+      "original_artist": "OSTER project",
+      "singers": [
+        "Kazama Iroha"
+      ],
+      "version_note": "アカペラ・鏡音リン＆女王パート",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_05a2835af0",
+      "start_seconds": 2314,
+      "end_seconds": 2555,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "メルト",
+      "title_canonical": "メルト",
+      "original_artist": "supercell",
+      "singers": [
+        "Kazama Iroha"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_bdb775785d",
+      "start_seconds": 2728,
+      "end_seconds": 2776,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "フォニイ",
+      "title_canonical": "フォニイ",
+      "original_artist": "ツミキ",
+      "singers": [
+        "Kazama Iroha"
+      ],
+      "version_note": "アカペラ・サビのみ",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_f72879d8b4",
+      "start_seconds": 2925,
+      "end_seconds": 3015,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "LIFE",
+      "title_canonical": "LIFE",
+      "original_artist": "YUI",
+      "singers": [
+        "Kazama Iroha"
+      ],
+      "version_note": "アカペラ・ショートver.",
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_0b017a9d97",
+      "start_seconds": 3294,
+      "end_seconds": 3364,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "シネマ",
+      "title_canonical": "シネマ",
+      "original_artist": "Ayase",
+      "singers": [
+        "Kazama Iroha"
+      ],
+      "version_note": "アカペラ・ショートver.",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_f18e6c19b6",
+      "start_seconds": 3454,
+      "end_seconds": 3688,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "CITRUS",
+      "title_canonical": "CITRUS",
+      "original_artist": "Da-iCE",
+      "singers": [
+        "Kazama Iroha"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_9f68d52f1d",
+      "start_seconds": 3900,
+      "end_seconds": 4034,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "たばこ",
+      "title_canonical": "たばこ",
+      "original_artist": "コレサワ",
+      "singers": [
+        "Kazama Iroha"
+      ],
+      "version_note": "ショートver.",
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_483f2df354",
+      "start_seconds": 4202,
+      "end_seconds": 4445,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "地球最後の告白を",
+      "title_canonical": "地球最後の告白を",
+      "original_artist": "kemu",
+      "singers": [
+        "Kazama Iroha"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_faf2d24702",
+      "start_seconds": 4560,
+      "end_seconds": 4804,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "sweets parade",
+      "title_canonical": "sweets parade",
+      "original_artist": "髏々宮カルタ (花澤香菜)",
+      "singers": [
+        "Kazama Iroha"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 832,
+      "title_zh_tw": "待機、英文問候與音訊調整",
+      "summary_zh_tw": "開場進行日英雙語問候並募集點歌，因伴奏音源問題花時間調整設定並改採節拍器清唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 4805,
+      "end_seconds": 5012,
+      "title_zh_tw": "結尾預告與道別",
+      "summary_zh_tw": "聊到 hololive Summer 與隔天的《健身環大冒險》直播預告，最後向觀眾道別。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "4vC9SPdw9eA",
+      "title": "Iroha's ability to get lost comes from her family's gene - Kazama Iroha",
+      "channel_name": "NextD the Sloth",
+      "published_at": null,
+      "duration_seconds": 131,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "5OA_flQqgwQ",
+      "title": "【7/15】ホロライブの昨日の見所まとめてみました【博衣こより・風真いろは・夏色まつり・さくらみこ・白銀ノエル・宝鐘マリン・沙花叉クロヱ・角巻わため/ホロライブ切り抜き】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 1263,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "6KrRrx4pHVo",
+      "title": "Getting Lost Runs In The Family (Kazama Iroha / Hololive) [Eng Subs]",
+      "channel_name": "Yura",
+      "published_at": null,
+      "duration_seconds": 86,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "77Ljf9RsV08",
+      "title": "【なんでぇ〜】久々の歌枠でPONするいろはが可愛いw【風真いろは 切り抜き/かざまいろは/ホロライブ6期生/holoX】",
+      "channel_name": "風真いろは 切り抜き隊【ホロライブ】",
+      "published_at": null,
+      "duration_seconds": 199,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "8erdb56fJCM",
+      "title": "【新事実発覚】都会で家族と待ち合わせて、なぜか安心したいろはw【風真いろは 切り抜き/かざまいろは/ホロライブ6期生/holoX】",
+      "channel_name": "風真いろは 切り抜き隊【ホロライブ】",
+      "published_at": null,
+      "duration_seconds": 102,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Av0X9NxY7cM",
+      "title": "感動したマネちゃんからチャットが来る風真いろは【風真いろはホロライブ切り抜き】",
+      "channel_name": "ほろこれ[ホロライブ切り抜き]",
+      "published_at": null,
+      "duration_seconds": 35,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "CZThAA7J5ao",
+      "title": "風真發現自己的家人跟自己一樣會迷路...知道是遺傳後讓風真瞬間安心了起來www【風真いろは】【Hololive/ホロライブ】【vtuber中文字幕】",
+      "channel_name": "Hololive大好き台湾勢",
+      "published_at": null,
+      "duration_seconds": 101,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "XJHH37u_Gto",
+      "title": "Iroha Makes Chat & Manager-chan Cry (Kazama Iroha / Hololive) [Eng Subs]",
+      "channel_name": "Yura",
+      "published_at": null,
+      "duration_seconds": 102,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ZHPqUsmNJxo",
+      "title": "家族とお出かけした結果、風真一家の悲しい現実が判明してしまう…【風真いろは切り抜き/ホロライブ/6期生/切り抜き/holoX】",
+      "channel_name": "かざま隊 切り抜き侍 / ゆずみかん【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 147,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b043",
+  "source_generated_at": "2026-12-14T09:06:00Z"
+}

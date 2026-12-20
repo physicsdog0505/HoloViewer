@@ -1,0 +1,270 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "jGZ0-WIjArU",
+  "channel_id": "UCqm3BQLlJfvkTsX_hvm0UmA",
+  "channel_name": "Tsunomaki Watame",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】第１１８回！わためぇ Night Fever!! Singing Stream🎤【角巻わため/ホロライブ４期生】",
+  "published_at": "2024-11-22T17:09:55Z",
+  "duration_seconds": 10501,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "partial_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "角巻わため"
+  ],
+  "stream_summary_zh_tw": "角巻わため的第 118 回「わためのうた」歌回，演唱〈吉原ラメント〉、〈はいよろこんで〉、〈雪の華〉、〈ダイアモンド クレバス〉、〈from Y to Y〉與〈チューリングラブ〉等 14 首已確認曲目。",
+  "track_count": 14,
+  "playable_track_count": 14,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_53aee4a75d",
+      "start_seconds": 738,
+      "end_seconds": 927,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "吉原ラメント",
+      "title_canonical": "吉原ラメント",
+      "original_artist": "亜沙 feat. 重音テト",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_d9bf79d588",
+      "start_seconds": 1091,
+      "end_seconds": 1280,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "はいよろこんで",
+      "title_canonical": "はいよろこんで",
+      "original_artist": "こっちのけんと",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_d541b66577",
+      "start_seconds": 1637,
+      "end_seconds": 1856,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "シャカビーチ 〜Laka Laka La〜",
+      "title_canonical": "シャカビーチ 〜Laka Laka La〜",
+      "original_artist": "UVERworld",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_bd92482deb",
+      "start_seconds": 2052,
+      "end_seconds": 2160,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "酔いどれ知らず",
+      "title_canonical": "酔いどれ知らず",
+      "original_artist": "Kanaria",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_02253d9119",
+      "start_seconds": 2415,
+      "end_seconds": 2696,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "雪の華",
+      "title_canonical": "雪の華",
+      "original_artist": "中島美嘉",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_6506481d02",
+      "start_seconds": 2923,
+      "end_seconds": 3205,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "愛のうた",
+      "title_canonical": "愛のうた",
+      "original_artist": "倖田來未",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_0a8ee526e7",
+      "start_seconds": 3601,
+      "end_seconds": 3844,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ハロ／ハワユ",
+      "title_canonical": "ハロ／ハワユ",
+      "original_artist": "ナノウ feat. 初音ミク",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_646b7a3d51",
+      "start_seconds": 4194,
+      "end_seconds": 4465,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "サボテン",
+      "title_canonical": "サボテン",
+      "original_artist": "ポルノグラフィティ",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_5dc1d6a038",
+      "start_seconds": 4839,
+      "end_seconds": 5153,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ダイアモンド クレバス",
+      "title_canonical": "ダイアモンド クレバス",
+      "original_artist": "シェリル・ノーム starring May'n",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_b2ece06bbe",
+      "start_seconds": 5386,
+      "end_seconds": 5649,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "妄想感傷代償連盟",
+      "title_canonical": "妄想感傷代償連盟",
+      "original_artist": "DECO*27 feat. 初音ミク",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_9740f95302",
+      "start_seconds": 6034,
+      "end_seconds": 6342,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "from Y to Y",
+      "title_canonical": "from Y to Y",
+      "original_artist": "ジミーサムP feat. 初音ミク",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_7eb194c325",
+      "start_seconds": 6494,
+      "end_seconds": 6741,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ヘミソフィア",
+      "title_canonical": "ヘミソフィア",
+      "original_artist": "坂本真綾",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_7b4f319c89",
+      "start_seconds": 7921,
+      "end_seconds": 8000,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "もののけ姫",
+      "title_canonical": "もののけ姫",
+      "original_artist": "米良美一",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_61c2a8e314",
+      "start_seconds": 9245,
+      "end_seconds": 9431,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "チューリングラブ",
+      "title_canonical": "チューリングラブ",
+      "original_artist": "ナナヲアカリ feat. Sou",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 738,
+      "title_zh_tw": "開場問候與雜談",
+      "summary_zh_tw": "開場與觀眾打招呼並介紹第 118 回夜唱直播。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 9431,
+      "end_seconds": 10500,
+      "title_zh_tw": "讀 SC 與收尾",
+      "summary_zh_tw": "感謝 Super Chat 並與觀眾道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w3-b006",
+  "source_generated_at": "2026-12-13T19:52:00Z"
+}

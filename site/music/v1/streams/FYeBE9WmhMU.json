@@ -1,0 +1,568 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "FYeBE9WmhMU",
+  "channel_id": "UC5CwaMl1eIgY8h02uZw7u8A",
+  "channel_name": "Hoshimachi Suisei",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】しっとりめが多いかも / SINGING STREAM【ホロライブ / 星街すいせい】",
+  "published_at": "2021-07-29T13:14:22Z",
+  "duration_seconds": 3795,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Hoshimachi Suisei"
+  ],
+  "stream_summary_zh_tw": "本場為星街彗星以沉穩抒情為主調的深夜歌回，共演唱 11 首曲目，包含《龍與雀斑公主》主題曲《歌よ》與《U》、米津玄師、ずっと真夜中でいいのに。、ヨルシカ與 Aimer 的作品，並於壓軸獻唱與 TAKU INOUE 合作的原創曲《3時12分》。",
+  "track_count": 11,
+  "playable_track_count": 0,
+  "talk_chapter_count": 1,
+  "clip_count": 27,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_b2f448a192",
+      "start_seconds": 184,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "歌よ",
+      "title_canonical": "歌よ",
+      "original_artist": "中村佳穂",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_53587d945e",
+      "start_seconds": 435,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "U",
+      "title_canonical": "U",
+      "original_artist": "millennium parade × Belle",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_0eedfd8e9b",
+      "start_seconds": 755,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "怪盗",
+      "title_canonical": "怪盗",
+      "original_artist": "back number",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_7e0b416681",
+      "start_seconds": 995,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "A Perfect Sky",
+      "title_canonical": "A Perfect Sky",
+      "original_artist": "BONNIE PINK",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_64e49b3e71",
+      "start_seconds": 1295,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "Pale Blue",
+      "title_canonical": "Pale Blue",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_4ee0e355fb",
+      "start_seconds": 1715,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "脳裏上のクラッカー",
+      "title_canonical": "脳裏上のクラッカー",
+      "original_artist": "ずっと真夜中でいいのに。",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_1b0f955bce",
+      "start_seconds": 2105,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "死神",
+      "title_canonical": "死神",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_a9fdde0519",
+      "start_seconds": 2315,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "春ひさぎ",
+      "title_canonical": "春ひさぎ",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "fbF-cC6LqTU",
+          "title": "【English lyrics】春ひさぎ(haruhisagi)・ヨルシカ(yorushika)【HoshimachiSuisei/stream(2021/7/29)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 218,
+          "source_start_seconds": 2315,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_739b3323d9",
+      "start_seconds": 2599,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "対象a",
+      "title_canonical": "対象a",
+      "original_artist": "anNina",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_8a5e43cc63",
+      "start_seconds": 2929,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "カタオモイ",
+      "title_canonical": "カタオモイ",
+      "original_artist": "Aimer",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_cfd8238a0b",
+      "start_seconds": 3225,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "3時12分",
+      "title_canonical": "3時12分",
+      "original_artist": "TAKU INOUE & 星街すいせい",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "AdTAwZckdIY",
+          "title": "【星街すいせい】怪盜【vtuber歌枠/中日字幕】",
+          "channel_name": "島灰",
+          "published_at": null,
+          "duration_seconds": 196,
+          "source_start_seconds": 3225,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "MqGTVRcyWSw",
+          "title": "『ナスのドリア』を\"ナス抜き\"で頼んだすいちゃんに爆笑するとこちゃん【星街すいせい/戌亥とこ/ホロライブ切り抜き/にじさんじ切り抜き】",
+          "channel_name": "ホロライブ切り抜きSAI【Vtuber切り抜き】",
+          "published_at": null,
+          "duration_seconds": 151,
+          "source_start_seconds": 3225,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "kRZFyX0a9I4",
+          "title": "(附歌詞)星街彗星 2021下半年 歌枠精選 【星街彗星/星街すいせい】",
+          "channel_name": "美兎推し單人翻譯隊",
+          "published_at": null,
+          "duration_seconds": 3715,
+          "source_start_seconds": 3225,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "m4f_VnobuGQ",
+          "title": "【歌詞付き】3時12分(Sanjijyūnihun)・TAKU INOUE & 星街すいせい(Hoshimachi Suisei)【星街すいせい/歌枠(2021/7/29)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 190,
+          "source_start_seconds": 3225,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "swjcMkLpWXw",
+          "title": "【Hololive精華/星街すいせい】彗醬會是櫻巫女的三周年演唱會來賓!?讓彗醬本人來告訴你~",
+          "channel_name": "Hoshihan星ハン",
+          "published_at": null,
+          "duration_seconds": 88,
+          "source_start_seconds": 3225,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "voqavSuTvrI",
+          "title": "みこち生誕祭ゲスト出演かと思いきや出ねえよ告知をしてしまうすいちゃん【ホロライブ切り抜き/星街すいせい】",
+          "channel_name": "ば一ちゃるこれくしょん",
+          "published_at": null,
+          "duration_seconds": 94,
+          "source_start_seconds": 3225,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 184,
+      "title_zh_tw": "開場問候與歌回主題說明",
+      "summary_zh_tw": "向觀眾打招呼並預告本場將以較為抒情沉穩的選曲為主。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "-NfekRzYcTA",
+      "title": "【Hololive歌枠/星街彗星/星街すいせい】Aimer-kataomoi(カタオモイ)【中日字幕】",
+      "channel_name": "Karasgee",
+      "published_at": null,
+      "duration_seconds": 206,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "-uUYmggRxSc",
+      "title": "【ホロライブ/切り抜き】すいちゃんが歌う\"対象a\"【星街すいせい】",
+      "channel_name": "ひなん【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 237,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "85lIy5I5tPE",
+      "title": "Sui-chan wa~",
+      "channel_name": "tsurumi Ch.",
+      "published_at": null,
+      "duration_seconds": 27,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "C8-kvsWuWDk",
+      "title": "【歌詞付き】脳裏上のクラッカー(Nouriuenokurakkā)・ずっと真夜中でいいのに。(zutomayo)【星街すいせい/歌枠(2021/7/29)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 264,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "DJ2o9UnSp7E",
+      "title": "【歌詞付き】対象a(Taishou a)・anNina【星街すいせい/歌枠(2021/7/29)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 243,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "G-cr70pmQrk",
+      "title": "【歌詞付き】怪盗(Phantom thief)・back number【星街すいせい/歌枠(2021/7/29)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 194,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "LU9jWf_BMgE",
+      "title": "【歌詞付き】U・millennium parade【星街すいせい/歌枠(2021/7/29)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 182,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Lc9F9ypVB0Y",
+      "title": "Suisei without context for 1 minute and 40 seconds",
+      "channel_name": "tsurumi Ch.",
+      "published_at": null,
+      "duration_seconds": 100,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Ox3jDIX-I2Y",
+      "title": "【Romaji lyrics】Pale Blue・米津玄師(YonezuKenshi)【HoshimachiSuisei/stream(2021/7/29)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 294,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "PfLFFQ__68c",
+      "title": "公開調音的星姊 今天也很可愛 ! ! ! 【Hololive / 星街彗星 / 中文字幕】",
+      "channel_name": "七年起步 - Vtuber中文烤肉",
+      "published_at": null,
+      "duration_seconds": 54,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Wqi8FJGWySo",
+      "title": "【Hololive/星街彗星】彗醬想告訴大家永遠不要忘記桐生可可",
+      "channel_name": "馬的齁又贏",
+      "published_at": null,
+      "duration_seconds": 74,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "_F5X9SjfPp4",
+      "title": "【Romaji lyrics】死神(Shinigami)・米津玄師(Yonezu Kenshi)【HoshimachiSuisei/stream(2021/7/29)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 182,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "g-lgQR4ntSg",
+      "title": "Suisei clears up misunderstanding about the silhouette suspected as her [Hololive/Eng sub]",
+      "channel_name": "Sushi Clips",
+      "published_at": null,
+      "duration_seconds": 60,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "gHDkLpYwdsg",
+      "title": "妳到底在哼什麼",
+      "channel_name": "卯紗やき【星街すいせい単推し】",
+      "published_at": null,
+      "duration_seconds": 13,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "i_viAKWKnV4",
+      "title": "【歌詞付き】カタオモイ(kataomoi)・Aimer【星街すいせい/歌枠(2021/7/29)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 203,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "j14JCIY9gdw",
+      "title": "millennium parade - U // Hoshimachi Suisei (星街すいせい) x IRyS [Mashup]",
+      "channel_name": "tsurumi Ch.",
+      "published_at": null,
+      "duration_seconds": 180,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "m84_dM7PHCw",
+      "title": "【歌詞付き】A Perfect Sky・BONNIE PINK【星街すいせい/歌枠(2021/7/29)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 238,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "xUZGOxWbqYI",
+      "title": "【歌詞付き】歌よ(Utayo)・Belle【星街すいせい/歌枠(2021/7/29)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 233,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "xm6DqChT6TU",
+      "title": "【Hololive/星街彗星】彗醬各種千奇百怪的調音方式",
+      "channel_name": "馬的齁又贏",
+      "published_at": null,
+      "duration_seconds": 28,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "zmM0VX7lTbo",
+      "title": "すいちゃんが歌う『U』millennium parade × Belle【ホロライブ切り抜き/星街すいせい】",
+      "channel_name": "ホロライブ切り抜き隊",
+      "published_at": null,
+      "duration_seconds": 180,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b074",
+  "source_generated_at": "2026-12-14T09:30:00Z"
+}

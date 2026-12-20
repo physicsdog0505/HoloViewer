@@ -1,0 +1,330 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "48goMtKgKdw",
+  "channel_id": "UCHsx4Hqa-1ORjQTh9TYDhww",
+  "channel_name": "Takanashi Kiara",
+  "group": "EN",
+  "member_status": "active",
+  "title": "【ARCHIVED】ALLROUNDER KARAOKE PART TWOOOO #kfp #キアライブ",
+  "published_at": "2021-09-26T20:20:46Z",
+  "duration_seconds": 5503,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Takanashi Kiara"
+  ],
+  "stream_summary_zh_tw": "小鳥遊琪亞拉的留檔日語歌回「ALLROUNDER KARAOKE PART TWO」，全場共演唱 11 首作品。開場連續帶來生物股長的三首經典名曲，接著演唱《紅蓮華》、《夜に駆ける》以及《物語》系列的《恋愛サーキュレーション》與《白金ディスコ》，後段則獻唱早安少女組。與卡莉怪妞的活潑流行曲目，展現多變唱腔與滿滿活力。",
+  "track_count": 11,
+  "playable_track_count": 11,
+  "talk_chapter_count": 12,
+  "clip_count": 2,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_20e2fe7f10",
+      "start_seconds": 505,
+      "end_seconds": 725,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ブルーバード",
+      "title_canonical": "ブルーバード",
+      "original_artist": "いきものがかり",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_57da7d189c",
+      "start_seconds": 841,
+      "end_seconds": 1100,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ホタルノヒカリ",
+      "title_canonical": "ホタルノヒカリ",
+      "original_artist": "いきものがかり",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_b6f6dbf16e",
+      "start_seconds": 1581,
+      "end_seconds": 1795,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "じょいふる",
+      "title_canonical": "じょいふる",
+      "original_artist": "いきものがかり",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_4dc526b546",
+      "start_seconds": 1983,
+      "end_seconds": 2255,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "紅蓮華",
+      "title_canonical": "紅蓮華",
+      "original_artist": "LiSA",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_5a2c63ecbb",
+      "start_seconds": 2419,
+      "end_seconds": 2645,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "夜に駆ける",
+      "title_canonical": "夜に駆ける",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_4bdd38ed74",
+      "start_seconds": 2764,
+      "end_seconds": 3025,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "恋愛サーキュレーション",
+      "title_canonical": "恋愛サーキュレーション",
+      "original_artist": "千石撫子（花澤香菜）",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_cea364447a",
+      "start_seconds": 3440,
+      "end_seconds": 3670,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "白金ディスコ",
+      "title_canonical": "白金ディスコ",
+      "original_artist": "阿良々木月火（井口裕香）",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_d8dbbc6d8e",
+      "start_seconds": 3899,
+      "end_seconds": 4105,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "色っぽい じれったい",
+      "title_canonical": "色っぽい じれったい",
+      "original_artist": "モーニング娘。",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "9Jq--6vxNrw",
+          "title": "Kiara Sings \"Iroppoi Jirettai\"【Takanashi Kiara / Hololive EN】",
+          "channel_name": "Pudding Ch.",
+          "published_at": null,
+          "duration_seconds": 262,
+          "source_start_seconds": 3899,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_a3bd4bde33",
+      "start_seconds": 4344,
+      "end_seconds": 4620,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "リゾナント ブルー",
+      "title_canonical": "リゾナント ブルー",
+      "original_artist": "モーニング娘。",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_7a26ff194c",
+      "start_seconds": 4790,
+      "end_seconds": 4955,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ゆめのはじまりんりん",
+      "title_canonical": "ゆめのはじまりんりん",
+      "original_artist": "きゃりーぱみゅぱみゅ",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_8e24aa4ebf",
+      "start_seconds": 5040,
+      "end_seconds": 5215,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "キミに100パーセント",
+      "title_canonical": "キミに100パーセント",
+      "original_artist": "きゃりーぱみゅぱみゅ",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 505,
+      "title_zh_tw": "開場問候與歌回說明",
+      "summary_zh_tw": "開場打招呼、測試麥克風與伴奏音量，並說明本場留檔歌回的選曲方向。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 725,
+      "end_seconds": 841,
+      "title_zh_tw": "曲間雜談：生物股長連唱",
+      "summary_zh_tw": "聊《ブルーバード》的演唱表現後繼續點播生物股長的下一首曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1100,
+      "end_seconds": 1581,
+      "title_zh_tw": "中場休息與喉嚨調整",
+      "summary_zh_tw": "喝水休息並與聊天室互動，聊到歌唱技巧後準備熱鬧的《じょいふる》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1795,
+      "end_seconds": 1983,
+      "title_zh_tw": "曲間雜談：切換動漫熱血曲",
+      "summary_zh_tw": "感受完《じょいふる》的歡樂氣氛後準備挑戰《紅蓮華》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2255,
+      "end_seconds": 2419,
+      "title_zh_tw": "曲間雜談：挑戰快節奏流行曲",
+      "summary_zh_tw": "調整呼吸並與觀眾聊天，準備演唱 YOASOBI 的《夜に駆ける》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2645,
+      "end_seconds": 2764,
+      "title_zh_tw": "曲間雜談：物語系列單元",
+      "summary_zh_tw": "切換成可愛聲線準備演唱《恋愛サーキュレーション》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 3025,
+      "end_seconds": 3440,
+      "title_zh_tw": "中場聊天與超級留言互動",
+      "summary_zh_tw": "休息喝水並與聊天室聊偶像與動漫話題，接著接續下一首物語系列曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 3670,
+      "end_seconds": 3899,
+      "title_zh_tw": "曲間雜談：早安少女組。時間",
+      "summary_zh_tw": "表達對早安少女組。的喜愛並準備連續演唱兩首經典作品。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 4105,
+      "end_seconds": 4344,
+      "title_zh_tw": "曲間雜談：再唱一首早安少女組。",
+      "summary_zh_tw": "回味剛剛的表現後，挑選較帥氣曲風的《リゾナント ブルー》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 4620,
+      "end_seconds": 4790,
+      "title_zh_tw": "曲間雜談：進入卡莉怪妞單元",
+      "summary_zh_tw": "進入最後階段，挑選兩首卡莉怪妞的輕快流行歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 4955,
+      "end_seconds": 5040,
+      "title_zh_tw": "曲間雜談：宣布最終曲",
+      "summary_zh_tw": "短暫喘息後準備最後一首《キミに100パーセント》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 12,
+      "start_seconds": 5215,
+      "end_seconds": 5502,
+      "title_zh_tw": "結尾感謝與道別",
+      "summary_zh_tw": "感謝所有收看留檔歌回的觀眾，聊及後續活動並道晚安。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "xe6QF2ThGP4",
+      "title": "Ayame's Request for Clippers【ENG Sub】【Nakiri Ayame/Hololive】",
+      "channel_name": "Holo Master",
+      "published_at": null,
+      "duration_seconds": 137,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b069",
+  "source_generated_at": "2026-12-14T09:10:00Z"
+}

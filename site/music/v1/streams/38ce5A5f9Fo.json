@@ -1,0 +1,490 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "38ce5A5f9Fo",
+  "channel_id": "UCL_qhgtOy0dy1Agp8vkySQg",
+  "channel_name": "Mori Calliope",
+  "group": "EN",
+  "member_status": "active",
+  "title": "【3D Karaoke】Singing For a Cause!!!!!! #calliolive #GOLIVEforLOVE",
+  "published_at": "2026-02-18T04:02:35Z",
+  "duration_seconds": 3430,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Mori Calliope",
+    "Koseki Bijou",
+    "Hakos Baelz"
+  ],
+  "stream_summary_zh_tw": "本場為 Mori Calliope 攜手 Hakos Baelz 與 Koseki Bijou 共同舉辦的 #GOLIVEforLOVE 動物公益 3D 歌回，三人演唱〈READY STEADY GO〉、〈Animals〉、〈真夜中のドア〉與〈ジョジョ 〜その血の運命〜〉等 9 首曲目，期間並播放來自 Amelia Watson 的驚喜語音訊息。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 3,
+  "clip_count": 22,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_7af5619d13",
+      "start_seconds": 311,
+      "end_seconds": 530,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "READY STEADY GO",
+      "title_canonical": "READY STEADY GO",
+      "original_artist": "L'Arc〜en〜Ciel",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_7947ed93e2",
+      "start_seconds": 625,
+      "end_seconds": 830,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "怪物",
+      "title_canonical": "怪物",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_51ad4f305a",
+      "start_seconds": 900,
+      "end_seconds": 1135,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Animals",
+      "title_canonical": "Animals",
+      "original_artist": "Maroon 5",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_fe9382a87d",
+      "start_seconds": 1340,
+      "end_seconds": 1650,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "真夜中のドア〜stay with me",
+      "title_canonical": "真夜中のドア〜stay with me",
+      "original_artist": "松原みき",
+      "singers": [
+        "Mori Calliope",
+        "Hakos Baelz",
+        "Koseki Bijou"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_20e2fe7f10",
+      "start_seconds": 1805,
+      "end_seconds": 2000,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ブルーバード",
+      "title_canonical": "ブルーバード",
+      "original_artist": "いきものがかり",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_2fbbf3336f",
+      "start_seconds": 2090,
+      "end_seconds": 2325,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "深い森",
+      "title_canonical": "深い森",
+      "original_artist": "Do As Infinity",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_474af72894",
+      "start_seconds": 2390,
+      "end_seconds": 2715,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "My Will",
+      "title_canonical": "My Will",
+      "original_artist": "dream",
+      "singers": [
+        "Mori Calliope",
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_457d5ebd00",
+      "start_seconds": 2825,
+      "end_seconds": 3070,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "はじめてのチュウ",
+      "title_canonical": "はじめてのチュウ",
+      "original_artist": "あんしんパパ",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_ac859d6201",
+      "start_seconds": 3140,
+      "end_seconds": 3390,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ジョジョ 〜その血の運命〜",
+      "title_canonical": "ジョジョ 〜その血の運命〜",
+      "original_artist": "富永TOMMY弘明",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 311,
+      "title_zh_tw": "開場介紹與公益募款說明",
+      "summary_zh_tw": "介紹 Best Friends Animal Society 動物公益接力直播與參與成員。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1135,
+      "end_seconds": 1340,
+      "title_zh_tw": "Amelia Watson 驚喜語音留言",
+      "summary_zh_tw": "播放來自 2021 年 Amelia Watson 的應援語音訊息，三人感動不已。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 3390,
+      "end_seconds": 3430,
+      "title_zh_tw": "募款成果致謝與接棒預告",
+      "summary_zh_tw": "感謝觀眾慷慨捐款並宣布接棒給下一棒成員。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "3gUMw6sj5wg",
+      "title": "連坐在地板上也很可愛的Biboo,鴨子坐居然是她最自然的坐姿?【Biboo/Calli/Bae】【hololive中文精華】",
+      "channel_name": "我不是DD",
+      "published_at": null,
+      "duration_seconds": 94,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "65CZgsH_jL0",
+      "title": "Bae Proved Her Insane Dance Performance Skills",
+      "channel_name": "Vtuber I Like Sub (VeeSub)",
+      "published_at": null,
+      "duration_seconds": 41,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "8_Foakwjm-U",
+      "title": "Contrast between Cute and Metal Biboo is amazing",
+      "channel_name": "ShiroClips Ch.",
+      "published_at": null,
+      "duration_seconds": 178,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "9P46zVrFMc8",
+      "title": "收到Ame來自2021年的訊息!? 曾經為同一個機構舉辦過慈善直播的Ame也來支持holo EN的大家【Calli/Bae/Biboo/Ame】【hololive中文精華】",
+      "channel_name": "我不是DD",
+      "published_at": null,
+      "duration_seconds": 131,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ApJ4KXaWxh8",
+      "title": "Ame驚喜現身,Calli的慈善直播中來自2021年的訊息",
+      "channel_name": "瑋哥wayne liu的渣翻頻道【hololive EN中字翻譯】",
+      "published_at": null,
+      "duration_seconds": 149,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "D7FE7FJNgVo",
+      "title": "Biboo Knows How to Distract Calli Instantly!",
+      "channel_name": "Chikara clip",
+      "published_at": null,
+      "duration_seconds": 69,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "DrxfEZR31Ks",
+      "title": "WAKE UP TEAMATES!!! AME FROM 2021 JUST VISITED CALLI'S CHARITY STREAM!!!",
+      "channel_name": "Kazuki ICh. 【Ame Clip】",
+      "published_at": null,
+      "duration_seconds": 129,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "G1Ri7a4bIjc",
+      "title": "\"HoloEN Bloopers\" |  『Hololive』",
+      "channel_name": "Clozt Hololive Clips Compilations",
+      "published_at": null,
+      "duration_seconds": 1642,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "GalKBavuSVE",
+      "title": "𝗔𝗺𝗲 𝗵𝗮𝗱 𝗮 𝘀𝘂𝗿𝗽𝗿𝗶𝘀𝗲 𝗺𝗲𝘀𝘀𝗮𝗴𝗲 𝗱𝘂𝗿𝗶𝗻𝗴 𝘁𝗵𝗲 𝗛𝗼𝗹𝗼𝗘𝗡 𝗰𝗵𝗮𝗿𝗶𝘁𝘆 𝘀𝘁𝗿𝗲𝗮𝗺",
+      "channel_name": "Gomi Simpington Ch.",
+      "published_at": null,
+      "duration_seconds": 146,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "JBhBjxFIR5s",
+      "title": "AMELIA WATSON IS BACK?! 🕵️‍♀️ The Shocking Raid That Broke Calli's Stream",
+      "channel_name": "VClips Ch",
+      "published_at": null,
+      "duration_seconds": 160,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Nj3qXJ1nizg",
+      "title": "Ame Appeard To Help The Animal Society",
+      "channel_name": "Flameium Ch.",
+      "published_at": null,
+      "duration_seconds": 82,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Wt84y-auzZk",
+      "title": "\"Biboo is GONE on the Hinges! (Calli is Suffering)\"",
+      "channel_name": "VClips Ch",
+      "published_at": null,
+      "duration_seconds": 71,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Z1k0vhj_vWc",
+      "title": "Ame Made a Surprise Appearance in HoloEN's Charity Stream...",
+      "channel_name": "HoloSimper Ch.",
+      "published_at": null,
+      "duration_seconds": 177,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "_lRp0GCQZRc",
+      "title": "𝗖𝗮𝗹𝗹𝗶, 𝗕𝗶𝗯𝗼𝗼, 𝗮𝗻𝗱 𝗕𝗮𝗲 𝗿𝗲𝗮𝗰𝘁𝗶𝗼𝗻 𝘄𝗵𝗲𝗻 𝗔𝗺𝗲 𝘀𝘂𝗱𝗱𝗲𝗻𝗹𝘆 𝗮𝗽𝗽𝗲𝗮𝗿𝗲𝗱 𝗼𝗻 𝘁𝗵𝗲𝗶𝗿 𝗰𝗵𝗮𝗿𝗶𝘁𝘆 𝘀𝘁𝗿𝗲𝗮𝗺",
+      "channel_name": "Holy Mizu",
+      "published_at": null,
+      "duration_seconds": 170,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "av8Cxmnfhv0",
+      "title": "Ame Suddenly COMES to Calli's Charity Stream Karaoke",
+      "channel_name": "Sashimi Clips",
+      "published_at": null,
+      "duration_seconds": 73,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "h6Fe1GNp8ec",
+      "title": "Kiara Reacts To Ame's Video On Calli's Stream, DMs Her And Says She Talks To Gura Often",
+      "channel_name": "Aiko Okonomiyaki",
+      "published_at": null,
+      "duration_seconds": 256,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "lqjk-M6-w8Y",
+      "title": "Ina Becomes Self Aware of How Introverted Her Stream Is 【Nimomae Ina'nis / HololiveEN】",
+      "channel_name": "Sashimi Clips",
+      "published_at": null,
+      "duration_seconds": 74,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ntKRLs_YerM",
+      "title": "🩵被欺負又生氣的Fuwawa太可愛了!四人各種互相貼貼、攻擊、混亂的遊戲派對...!!【FUWAMOCO/Gigi/Calli/Bijou】【hololive中文精華】",
+      "channel_name": "阿包包【 翻譯剪輯頻道 】",
+      "published_at": null,
+      "duration_seconds": 835,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "q3PyAw96BLM",
+      "title": "Ame Suddenly Returned",
+      "channel_name": "VP Ch.",
+      "published_at": null,
+      "duration_seconds": 128,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "r0y2ICkUdmM",
+      "title": "Ame Come To The Charity Stream And Suprised Eveyone【Hololive EN】",
+      "channel_name": "Perrino Ch.",
+      "published_at": null,
+      "duration_seconds": 161,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ylvPFiHnTPI",
+      "title": "【過去からのメッセージ】アメからのサプライズメッセージに感激するカリ・ベー・ビブー【森カリオペ/ワトソン・アメリア/ホロライブ切り抜き/日本語翻訳】",
+      "channel_name": "日々ホロライブ",
+      "published_at": null,
+      "duration_seconds": 157,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "yy8zMqjRsg0",
+      "title": "上一秒還在瘋狂開趴嗨翻的外向3人組 下一秒瞬間切台到隔壁房安靜一人的內向Ina 這反差也太大了吧w【Calli Bijou Bae Ina】【Hololive 中文精華】",
+      "channel_name": "單推的DD烤肉Man",
+      "published_at": null,
+      "duration_seconds": 146,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w1-b016",
+  "source_generated_at": "2026-12-13T19:00:00Z"
+}

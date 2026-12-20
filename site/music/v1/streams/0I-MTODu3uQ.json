@@ -1,0 +1,272 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "0I-MTODu3uQ",
+  "channel_id": "UCK9V2B22uJYu3N7eR_BT9QA",
+  "channel_name": "Omaru Polka",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【OHAPOL雑談歌枠/KARAOKE】しゃべったり歌ったりしたいや～つ【尾丸ポルカ/ホロライブ】",
+  "published_at": "2023-06-21T03:11:27Z",
+  "duration_seconds": 7077,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Omaru Polka"
+  ],
+  "stream_summary_zh_tw": "尾丸ポルカ的早安「OHAPOL」雜談兼歌回。前半段進行約一小時的深度雜談，談及因身體不適缺席活動致歉、特攝劇《ドゲンジャーズ》演出心得與演唱會門票話題；後半段開始飆唱，帶來〈踊〉、〈アイドル〉、〈夜に駆ける〉、〈REFLECT〉、〈失礼しますが、RIP♡〉等 10 首歌曲。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 2,
+  "clip_count": 5,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_79e7f1c82f",
+      "start_seconds": 3695,
+      "end_seconds": 3930,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "踊",
+      "title_canonical": "踊",
+      "original_artist": "Ado",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_516da7f90d",
+      "start_seconds": 4050,
+      "end_seconds": 4245,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "可愛くてごめん",
+      "title_canonical": "可愛くてごめん",
+      "original_artist": "HoneyWorks feat. かぴ",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_561cfeab3f",
+      "start_seconds": 4320,
+      "end_seconds": 4515,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "アイドル",
+      "title_canonical": "アイドル",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_5a2c63ecbb",
+      "start_seconds": 4565,
+      "end_seconds": 4805,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "夜に駆ける",
+      "title_canonical": "夜に駆ける",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_be9132c6fa",
+      "start_seconds": 4868,
+      "end_seconds": 5105,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "残酷な天使のテーゼ",
+      "title_canonical": "残酷な天使のテーゼ",
+      "original_artist": "高橋洋子",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_cfafc2ad9d",
+      "start_seconds": 5150,
+      "end_seconds": 5415,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "魂のルフラン",
+      "title_canonical": "魂のルフラン",
+      "original_artist": "高橋洋子",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_35c931c845",
+      "start_seconds": 5472,
+      "end_seconds": 5685,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "新宝島",
+      "title_canonical": "新宝島",
+      "original_artist": "サカナクション",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_91b56f3550",
+      "start_seconds": 6004,
+      "end_seconds": 6205,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "REFLECT",
+      "title_canonical": "REFLECT",
+      "original_artist": "Gawr Gura",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_c48f3c625c",
+      "start_seconds": 6402,
+      "end_seconds": 6635,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "失礼しますが、RIP♡",
+      "title_canonical": "失礼しますが、RIP♡",
+      "original_artist": "Mori Calliope",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_e448825ea9",
+      "start_seconds": 6731,
+      "end_seconds": 6925,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "エジソン",
+      "title_canonical": "エジソン",
+      "original_artist": "水曜日のカンパネラ",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 3695,
+      "title_zh_tw": "早安雜談：身體近況、特攝出演與演唱會話題",
+      "summary_zh_tw": "開場問候並為日前身體不適缺席《SCHOOL OF LOCK!》致歉（感謝白上吹雪代打），分享參與《ドゲンジャーズ》配音與角色歌心得，並真誠回應粉絲關於 ねぽらぼ 演唱會門票與黃牛的煩惱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 6925,
+      "end_seconds": 7076,
+      "title_zh_tw": "音訊同步檢討與合作宣傳道別",
+      "summary_zh_tw": "感謝觀眾收聽，檢討今天歌回的音訊延遲調整問題，並宣傳 7-Eleven 合作活動資料夾與後續直播安排。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "BRNdBpIgt-Y",
+      "title": "Polka Goes Off On Bae When She Denies Her Heritage【Hololive】",
+      "channel_name": "Vtube Tengoku",
+      "published_at": null,
+      "duration_seconds": 131,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "FzvQYQW5F40",
+      "title": "【神対応】闇堕ちリスナーと向き合うポルカ【 ホロライブ切り抜き/尾丸ポルカ 】",
+      "channel_name": "ホロライブboX 【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 253,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "_IsqAJKpKBo",
+      "title": "弱っている人がいれば否定することなく寄り添うポルカ【ホロライブ切り抜き】",
+      "channel_name": "きりぬき研究所",
+      "published_at": null,
+      "duration_seconds": 951,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "k0OsGWOBBGM",
+      "title": "べーちゃんの素晴らしさを語り突然古参マウントを取る尾丸ポルカw【ホロライブ/切り抜き/ハコス・ベールズ】",
+      "channel_name": "VTuber速報",
+      "published_at": null,
+      "duration_seconds": 149,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "xHX9K2iY9_c",
+      "title": "ライブチケットの抽選が外れて傷心の赤スパに対して語りかけるようにゆっくり話すポルカ【ホロライブ切り抜き】",
+      "channel_name": "きりぬき研究所",
+      "published_at": null,
+      "duration_seconds": 492,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b019",
+  "source_generated_at": "2026-12-14T09:35:00Z"
+}

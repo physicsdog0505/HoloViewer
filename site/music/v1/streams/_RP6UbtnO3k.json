@@ -1,0 +1,364 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "_RP6UbtnO3k",
+  "channel_id": "UC8eitCE9Z6EwUCs-VUi1blg",
+  "channel_name": "Achichi Mela",
+  "group": "JP / ASOBI",
+  "member_status": "active",
+  "title": "【歌枠】はじめての歌枠なのじゃ！！！【ホロライブ/アソビ★まわり隊！/熱千めら】",
+  "published_at": "2026-10-01T11:20:11Z",
+  "duration_seconds": 4591,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "熱千めら (Achichi Mela)"
+  ],
+  "stream_summary_zh_tw": "熱千めら在出道一週年……口誤成出道一週的首次個人歌回中，以充滿元氣的「のじゃ」語氣演唱七首涵蓋動畫歌、Vocaloid 與 hololive 團體曲的作品，途中分享緊張心情、飲水打翻插曲，以及受〈Our Bright Parade〉感召加入 hololive 的契機。",
+  "track_count": 7,
+  "playable_track_count": 7,
+  "talk_chapter_count": 8,
+  "clip_count": 12,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_ecedfc1ea8",
+      "start_seconds": 600,
+      "end_seconds": 785,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "すいみん不足",
+      "title_canonical": "すいみん不足",
+      "original_artist": "CHICKS",
+      "singers": [
+        "熱千めら (Achichi Mela)"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_27c44d1399",
+      "start_seconds": 1081,
+      "end_seconds": 1263,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "モニタリング",
+      "title_canonical": "モニタリング",
+      "original_artist": "DECO*27",
+      "singers": [
+        "熱千めら (Achichi Mela)"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_0c67e8351d",
+      "start_seconds": 1548,
+      "end_seconds": 1785,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Sparkling Daydream",
+      "title_canonical": "Sparkling Daydream",
+      "original_artist": "ZAQ",
+      "singers": [
+        "熱千めら (Achichi Mela)"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_bdb775785d",
+      "start_seconds": 2050,
+      "end_seconds": 2244,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "フォニイ",
+      "title_canonical": "フォニイ",
+      "original_artist": "ツミキ",
+      "singers": [
+        "熱千めら (Achichi Mela)"
+      ],
+      "version_note": "戴上面具道具演唱",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_908bbdb45b",
+      "start_seconds": 2622,
+      "end_seconds": 2837,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "アイヲウタエ",
+      "title_canonical": "アイヲウタエ",
+      "original_artist": "春奈るな",
+      "singers": [
+        "熱千めら (Achichi Mela)"
+      ],
+      "version_note": "開頭因忘記開啟回音而中斷重唱",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_409dc868a5",
+      "start_seconds": 3143,
+      "end_seconds": 3310,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "トウキョウ・シャンディ・ランデヴ",
+      "title_canonical": "トウキョウ・シャンディ・ランデヴ",
+      "original_artist": "MAISONdes feat. 花譜, ツミキ",
+      "singers": [
+        "熱千めら (Achichi Mela)"
+      ],
+      "version_note": "自述為 hololive 甄選時提交並熱烈談論的曲目",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_1aa47a8f60",
+      "start_seconds": 3778,
+      "end_seconds": 4036,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Our Bright Parade",
+      "title_canonical": "Our Bright Parade",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "熱千めら (Achichi Mela)"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "1CO0OIp9Lzo",
+          "title": "老夫出道「一週年」了!啊不不不講錯了啦! #hololive中文字幕 #vtuber",
+          "channel_name": "Hololive台灣應援烤肉屋",
+          "published_at": null,
+          "duration_seconds": 34,
+          "source_start_seconds": 3778,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "5nYt_wxB5t4",
+          "title": "大家緊張的話就來跟老夫一起來深呼吸吧! #hololive中文字幕 #vtuber",
+          "channel_name": "Hololive台灣應援烤肉屋",
+          "published_at": null,
+          "duration_seconds": 36,
+          "source_start_seconds": 3778,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "8Tay93Y5TtM",
+          "title": "太過緊張不小心打翻水啦!冷靜下來玫拉親! #hololive中文字幕 #vtuber",
+          "channel_name": "Hololive台灣應援烤肉屋",
+          "published_at": null,
+          "duration_seconds": 35,
+          "source_start_seconds": 3778,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "C0eQM0Mbqn8",
+          "title": "小小熱千有著大大的夢想,老夫將來會不會也是照亮某人的存在呢?【熱千めら】【Hololive中文翻譯】",
+          "channel_name": "瑪魯萊伊 Marulaiiyoo ch.",
+          "published_at": null,
+          "duration_seconds": 165,
+          "source_start_seconds": 3778,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "CDUa916IHKY",
+          "title": "薩拉曼達也想鼓舞別人 #熱千めら #めら組出動中 #hololive",
+          "channel_name": "Bangcock邦卡【バンカー】",
+          "published_at": null,
+          "duration_seconds": 58,
+          "source_start_seconds": 3778,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "TyR_YS0t0Q8",
+          "title": "のじゃ~~【ホロライブ切り抜き/Hololive】#shorts",
+          "channel_name": "ホロライブ物語【ホロライブ切り抜き】",
+          "published_at": null,
+          "duration_seconds": 15,
+          "source_start_seconds": 3778,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "XjJSdfKV5wE",
+          "title": "真心誠意說出肉麻話的玫拉 #熱千めら #めら組出動中 #hololive",
+          "channel_name": "Bangcock邦卡【バンカー】",
+          "published_at": null,
+          "duration_seconds": 32,
+          "source_start_seconds": 3778,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "aN213kjS1GY",
+          "title": "老夫能這麼可愛的理由是⋯? #hololive中文字幕 #vtuber",
+          "channel_name": "Hololive台灣應援烤肉屋",
+          "published_at": null,
+          "duration_seconds": 13,
+          "source_start_seconds": 3778,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "coiubgt_Sbs",
+          "title": "想當老夫的爸爸媽媽?老夫年紀可比爾等大多數都大喔 #hololive中文字幕 #vtuber",
+          "channel_name": "Hololive台灣應援烤肉屋",
+          "published_at": null,
+          "duration_seconds": 18,
+          "source_start_seconds": 3778,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "luwzF6SIQYQ",
+          "title": "老夫才不是幼稚園生!被說像「幼稚園發表會」的唱歌超可愛玫拉親 #hololive中文字幕 #vtuber",
+          "channel_name": "Hololive台灣應援烤肉屋",
+          "published_at": null,
+          "duration_seconds": 36,
+          "source_start_seconds": 3778,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 600,
+      "title_zh_tw": "開場問候、打翻水與禁止剪輯說明",
+      "summary_zh_tw": "以火消蠑螈的口吻與觀眾寒暄，慌張打翻紙杯裡的水、把出道一週口誤成一週年，並提醒使用 JOYSOUND 音源禁止剪輯演唱片段。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 785,
+      "end_seconds": 1081,
+      "title_zh_tw": "緩解緊張與深呼吸時間",
+      "summary_zh_tw": "唱完首曲後坦言心跳加速、聲音發抖，邀觀眾一起深呼吸，並介紹接下來的 Vocaloid 曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1263,
+      "end_seconds": 1548,
+      "title_zh_tw": "聊天室稱讚與 ZAQ 動畫歌話題",
+      "summary_zh_tw": "感謝觀眾對歌聲的鼓勵，暢談對 Vocaloid 與 ZAQ 創作曲目的喜愛，預告演唱《中二病也想談戀愛！》片頭曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1785,
+      "end_seconds": 2050,
+      "title_zh_tw": "補水與最喜歡的 Vocaloid P ツミキ",
+      "summary_zh_tw": "從飲水機取水後大讚 ZAQ 作曲實力，並介紹自己非常欣賞的創作者 ツミキ，戴上面具準備演唱〈フォニイ〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2244,
+      "end_seconds": 2622,
+      "title_zh_tw": "緊張消退與じん作曲物語系列話題",
+      "summary_zh_tw": "表示漸入佳境且剩餘三首曲目，介紹由じん創作、春奈るな演唱的《物語系列》片尾曲，並因忘開回音而小重唱一次。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2837,
+      "end_seconds": 3143,
+      "title_zh_tw": "四百歲設定與甄選曲目回憶",
+      "summary_zh_tw": "笑談自己雖活了四百年但都是靠網路認識流行歌，並分享當年参加 hololive 甄選時提交〈トウキョウ・シャンディ・ランデヴ〉的往事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 3310,
+      "end_seconds": 3778,
+      "title_zh_tw": "接力歌回預告與入團契機",
+      "summary_zh_tw": "預告 10 月 4 日「アソビ★まわり隊！」出道紀念歌回接力，含著喉糖分享堀江晶太創作的〈Our Bright Parade〉如何讓她落淚並成為入團契機。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 4036,
+      "end_seconds": 4591,
+      "title_zh_tw": "感想感言、休息承諾與明日預告",
+      "summary_zh_tw": "感動想像未來登上 3D 舞台的模樣，承諾每週會休一至兩天以長久陪伴大家，預告隔日遊玩《8號出口》並以「さらばじゃー」道別。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "ZFwNlfTIljs",
+      "title": "有沒有人很期待めら的歌回所以努力做完工作的喏!? #shorts #めら組出動中  #熱千めら",
+      "channel_name": "瑪魯萊伊 Marulaiiyoo ch.",
+      "published_at": null,
+      "duration_seconds": 36,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "mOczxse9T0s",
+      "title": "問老夫為什麼這麼可愛?因為大家一直誇獎啊! #shorts #めら組出動中  #熱千めら",
+      "channel_name": "瑪魯萊伊 Marulaiiyoo ch.",
+      "published_at": null,
+      "duration_seconds": 39,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w1-b005",
+  "source_generated_at": "2026-12-13T17:05:00Z"
+}

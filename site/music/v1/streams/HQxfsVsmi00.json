@@ -1,0 +1,454 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "HQxfsVsmi00",
+  "channel_id": "UCAWSyEs_Io8MtpY3m-zqILA",
+  "channel_name": "Momosuzu Nene",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】AMAZING SINGING【桃鈴ねね/ホロライブ】",
+  "published_at": "2020-10-25T16:17:45Z",
+  "duration_seconds": 5691,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Momosuzu Nene"
+  ],
+  "stream_summary_zh_tw": "桃鈴音音的 95 分鐘歌回直播，接連演唱了〈Catch the Moment〉、〈気まぐれロマンティック〉、〈天使にふれたよ!〉、〈天体観測〉與 Vocaloid 經典曲〈からくりピエロ〉、〈モザイクロール〉等共 17 首歌曲，曲風橫跨動畫歌、J-POP 與 Vocaloid。",
+  "track_count": 17,
+  "playable_track_count": 17,
+  "talk_chapter_count": 2,
+  "clip_count": 10,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_c6ec72b55a",
+      "start_seconds": 125,
+      "end_seconds": 404,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Catch the Moment",
+      "title_canonical": "Catch the Moment",
+      "original_artist": "LiSA",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "5EIprxvvX4M",
+          "title": "【桃鈴ねね/歌枠】就算唱錯歌詞,能然繼續享受唱歌的捏捏 !!\"Catch the Moment\" 【Vtuber中文】",
+          "channel_name": "NENE社長の遜炮事務所Δ_所長",
+          "published_at": null,
+          "duration_seconds": 303,
+          "source_start_seconds": 125,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_dbc60da5b7",
+      "start_seconds": 514,
+      "end_seconds": 760,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "大阪LOVER",
+      "title_canonical": "大阪LOVER",
+      "original_artist": "DREAMS COME TRUE",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_ab5df6e50f",
+      "start_seconds": 834,
+      "end_seconds": 1064,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "気まぐれロマンティック",
+      "title_canonical": "気まぐれロマンティック",
+      "original_artist": "いきものがかり",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_e13eed8899",
+      "start_seconds": 1144,
+      "end_seconds": 1397,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ぴゅあぴゅあはーと",
+      "title_canonical": "ぴゅあぴゅあはーと",
+      "original_artist": "放課後ティータイム",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_8624e9b17b",
+      "start_seconds": 1431,
+      "end_seconds": 1711,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "天使にふれたよ!",
+      "title_canonical": "天使にふれたよ!",
+      "original_artist": "放課後ティータイム",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "5KTA28sHUMI",
+          "title": "【桃鈴ねね】相遇天使/天使にふれたよ【歌枠/中文字幕】",
+          "channel_name": "Claudia Li [Holo翻譯站]",
+          "published_at": null,
+          "duration_seconds": 280,
+          "source_start_seconds": 1431,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_5a3efa7267",
+      "start_seconds": 1786,
+      "end_seconds": 2040,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "恋愛サーキュレーション",
+      "title_canonical": "恋愛サーキュレーション",
+      "original_artist": "千石撫子 (CV. 花澤香菜)",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "-BRMFp-crvs",
+          "title": "【桃鈴ねね/獅白ぼたん】恋愛サーキュレーション【ホロライブ切り抜き】",
+          "channel_name": "Another One",
+          "published_at": null,
+          "duration_seconds": 258,
+          "source_start_seconds": 1786,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_fd89b41a7c",
+      "start_seconds": 2086,
+      "end_seconds": 2377,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハナミズキ",
+      "title_canonical": "ハナミズキ",
+      "original_artist": "一青窈",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "KoWC3kOilhc",
+          "title": "【桃鈴ねね】花水木/ハナミズキ【歌枠/中文字幕】",
+          "channel_name": "Claudia Li [Holo翻譯站]",
+          "published_at": null,
+          "duration_seconds": 305,
+          "source_start_seconds": 2086,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_008d177b07",
+      "start_seconds": 2499,
+      "end_seconds": 2720,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "DANZEN! ふたりはプリキュア",
+      "title_canonical": "DANZEN! ふたりはプリキュア",
+      "original_artist": "五條真由美",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_7ad6384a43",
+      "start_seconds": 2773,
+      "end_seconds": 2967,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "バラライカ",
+      "title_canonical": "バラライカ",
+      "original_artist": "月島きらり starring 久住小春",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "_ePi6BKR2_s",
+          "title": "【やらないか♂】ねねちゃんが歌う\"バラライカ\"が可愛い!!なお\"やらないか\"は知らない模様...これは清楚【桃鈴ねね】",
+          "channel_name": "ホロライブ切り抜きSAI【Vtuber切り抜き】",
+          "published_at": null,
+          "duration_seconds": 216,
+          "source_start_seconds": 2773,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_12c2e38bca",
+      "start_seconds": 3044,
+      "end_seconds": 3295,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "おしゃかしゃま",
+      "title_canonical": "おしゃかしゃま",
+      "original_artist": "RADWIMPS",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_bf8a36a912",
+      "start_seconds": 3534,
+      "end_seconds": 3763,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "天体観測",
+      "title_canonical": "天体観測",
+      "original_artist": "BUMP OF CHICKEN",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_fcc4f8ad84",
+      "start_seconds": 3809,
+      "end_seconds": 4024,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "100万回の「I love you」",
+      "title_canonical": "100万回の「I love you」",
+      "original_artist": "Rake",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_133f2cc3fe",
+      "start_seconds": 4117,
+      "end_seconds": 4362,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "視力検査",
+      "title_canonical": "視力検査",
+      "original_artist": "40mP feat. GUMI",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_825b6a2219",
+      "start_seconds": 4410,
+      "end_seconds": 4646,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "からくりピエロ",
+      "title_canonical": "からくりピエロ",
+      "original_artist": "40mP feat. 初音ミク",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_36a8ff32ae",
+      "start_seconds": 4798,
+      "end_seconds": 4910,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "かくしん的☆めたまるふぉ〜ぜっ!",
+      "title_canonical": "かくしん的☆めたまるふぉ〜ぜっ!",
+      "original_artist": "土間うまる (CV. 田中あいみ)",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_e0e9a58079",
+      "start_seconds": 5160,
+      "end_seconds": 5323,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "モザイクロール",
+      "title_canonical": "モザイクロール",
+      "original_artist": "DECO*27 feat. GUMI",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_9c5647cc75",
+      "start_seconds": 5342,
+      "end_seconds": 5548,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ゆめゆめ",
+      "title_canonical": "ゆめゆめ",
+      "original_artist": "DECO*27 feat. 初音ミク",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 124,
+      "title_zh_tw": "開場問候與音響調整",
+      "summary_zh_tw": "桃鈴音音開場打招呼，調整設備後隨即進入歌回演唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 5549,
+      "end_seconds": 5691,
+      "title_zh_tw": "謝幕與道別",
+      "summary_zh_tw": "演唱完最後一首 Vocaloid 曲目後向觀眾道謝並結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "2OBj8YzOJY8",
+      "title": "【hololive】Momosuzu Nene was laughed at Takanashi Kiara when she told her favorite movies/dramas.【eng",
+      "channel_name": "miyuu【hololive ENG translation Vtuber clips】",
+      "published_at": null,
+      "duration_seconds": 175,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "XxBQ154s17c",
+      "title": "【vtuber中文】被火鸡嘲笑了的音音“你看的都是小女孩才喜欢的\"【桃铃音音】【Hololive 五期生】",
+      "channel_name": "ArcadeGrey",
+      "published_at": null,
+      "duration_seconds": 150,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ZWrPisSRDFM",
+      "title": "會長最後的推文,以及大家的祝福!【Hololive/桐生ココ/中文字幕】",
+      "channel_name": "Cinderella",
+      "published_at": null,
+      "duration_seconds": 206,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "anYIByolRQQ",
+      "title": "[Hololive] \"Балалайка\" в исполнении Ватаме, Марин, Аква, Шион, Нене, Каната и Олли.",
+      "channel_name": "holo fragments",
+      "published_at": null,
+      "duration_seconds": 237,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "g9whChKGDl0",
+      "title": "ホロライブ毎日切り抜きランキング【2020年10月25日】/Daily Hololive Ranking",
+      "channel_name": "ほぼ日刊ホロライブ",
+      "published_at": null,
+      "duration_seconds": 562,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b101",
+  "source_generated_at": "2026-12-14T11:15:00Z"
+}

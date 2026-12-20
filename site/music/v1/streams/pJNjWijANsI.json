@@ -1,0 +1,443 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "pJNjWijANsI",
+  "channel_id": "UC0TXe_LYZ4scaW2XMyi5_kw",
+  "channel_name": "AZKi",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】重大告知があります！！！！！Singing Stream【ホロライブ / AZKi】",
+  "published_at": "2023-11-10T11:06:41Z",
+  "duration_seconds": 3643,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "AZKi"
+  ],
+  "stream_summary_zh_tw": "AZKi 在重大告知前夕舉行的元氣系一小時歌回，精選 HoneyWorks、動漫、Vocaloid 病嬌曲與大神澪、寶鐘瑪琳等 hololive 成員原創曲，中段透過觀眾投票選出〈恋愛サーキュレーション〉，最後以〈ω猫〉收尾並正式宣布 11 月 15 日五週年 3D 新衣裝發表與紀念演唱會消息。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 4,
+  "clip_count": 18,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_11252e6bde",
+      "start_seconds": 265,
+      "end_seconds": 432,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "すきっちゅーの！",
+      "title_canonical": "すきっちゅーの！",
+      "original_artist": "HoneyWorks feat. ちゅーたん(CV:早見沙織)",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_516da7f90d",
+      "start_seconds": 505,
+      "end_seconds": 719,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "可愛くてごめん",
+      "title_canonical": "可愛くてごめん",
+      "original_artist": "HoneyWorks feat. かぴ",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_6a45f209e8",
+      "start_seconds": 798,
+      "end_seconds": 1019,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "サインはB",
+      "title_canonical": "サインはB",
+      "original_artist": "B小町",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_dec6354186",
+      "start_seconds": 1134,
+      "end_seconds": 1375,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "恋は渾沌の隷也",
+      "title_canonical": "恋は渾沌の隷也",
+      "original_artist": "後ろから這いより隊G",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_4bdd38ed74",
+      "start_seconds": 1584,
+      "end_seconds": 1838,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "恋愛サーキュレーション",
+      "title_canonical": "恋愛サーキュレーション",
+      "original_artist": "千石撫子(花澤香菜)",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_14b4655633",
+      "start_seconds": 2035,
+      "end_seconds": 2161,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ド屑",
+      "title_canonical": "ド屑",
+      "original_artist": "なきそ feat. 歌愛ユキ",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_9efd1886ea",
+      "start_seconds": 2337,
+      "end_seconds": 2538,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夜光通信",
+      "title_canonical": "夜光通信",
+      "original_artist": "大神ミオ",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_30fcce08ce",
+      "start_seconds": 2756,
+      "end_seconds": 3005,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "I'm Your Treasure Box ＊あなたは マリンせんちょうを たからばこからみつけた。",
+      "title_canonical": "I'm Your Treasure Box ＊あなたは マリンせんちょうを たからばこからみつけた。",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "HG3xSPxmJl8",
+          "title": "マリ箱で見せたあずきちの清楚なセリフw【ホロライブ/切り抜き】#shors",
+          "channel_name": "名無し",
+          "published_at": null,
+          "duration_seconds": 24,
+          "source_start_seconds": 2756,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_4ced59f250",
+      "start_seconds": 3145,
+      "end_seconds": 3310,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ω猫",
+      "title_canonical": "ω猫",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "7SM4_Zn6yMA",
+          "title": "AZ的病嬌ASMR嗎?? ...不要廢話了 到底哪裡能聽到這樣的好東西啊!?!?【Hololive中翻精華】【AZKi】",
+          "channel_name": "野生的全熟肉G / 野生のこんがり肉G",
+          "published_at": null,
+          "duration_seconds": 92,
+          "source_start_seconds": 3145,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "CrcqXQ-85to",
+          "title": "AZKi Yandere ASMR?! (AZKi / Hololive) [Eng Subs]",
+          "channel_name": "Yura",
+          "published_at": null,
+          "duration_seconds": 142,
+          "source_start_seconds": 3145,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "QYHaVeFkp2Y",
+          "title": "【歌詞付き】ω猫(Omeganeko)・AZKi【AZKi/歌枠(2023/11/10)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 167,
+          "source_start_seconds": 3145,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "QpgwAymdG1I",
+          "title": "AZKiはヤンデレASMRを出す可能性がある #shorts #hololive #ホロライブ切り抜き #ホロライブ",
+          "channel_name": "ああがう_陳阿搞",
+          "published_at": null,
+          "duration_seconds": 35,
+          "source_start_seconds": 3145,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "XTihiedJ1Q4",
+          "title": "AZKiのヤンデレASMRを聞くのが楽しみ!",
+          "channel_name": "ああがう_陳阿搞",
+          "published_at": null,
+          "duration_seconds": 123,
+          "source_start_seconds": 3145,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "gZEz9pKL-qI",
+          "title": "AZKi想嘗試病嬌ASMR?!!誠心邀請各路大神進行新衣服猜測大喜利www【AZKi】【Hololive中文精華】",
+          "channel_name": "單推AZKiの開拓者",
+          "published_at": null,
+          "duration_seconds": 169,
+          "source_start_seconds": 3145,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "hVswNx2dQdI",
+          "title": "AZKi Is Excited To Do The Outfit Guessing Thing With Her New Outfit (AZKi / Hololive) [Eng Subs]",
+          "channel_name": "Yura",
+          "published_at": null,
+          "duration_seconds": 162,
+          "source_start_seconds": 3145,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 98,
+      "end_seconds": 260,
+      "title_zh_tw": "開場問候與爆音 BGM 小插曲",
+      "summary_zh_tw": "向觀眾打招呼並預告稍後 20:00 有尾丸波爾卡三週年紀念演唱會，設定曲目時意外放出爆音 BGM 後隨即修正。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1375,
+      "end_seconds": 1580,
+      "title_zh_tw": "二選一歌單投票",
+      "summary_zh_tw": "發起觀眾投票在〈青飛行〉與〈恋愛サーキュレーション〉之間二選一，最終由〈恋愛サーキュレーション〉勝出。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1838,
+      "end_seconds": 2030,
+      "title_zh_tw": "ASMR 語音宣傳與病嬌曲轉換",
+      "summary_zh_tw": "宣傳當日 18:00 發售的 32 分鐘 ASMR 語音商品，接著切換曲風挑戰なきそ的暗黑 Vocaloid 曲〈ド屑〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 3310,
+      "end_seconds": 3640,
+      "title_zh_tw": "重大告知：五週年紀念演唱會與 3D 新衣裝剪影公開",
+      "summary_zh_tw": "正式宣布 11 月 15 日 20:00 舉辦五週年紀念 3D 演唱會「with U」並公開全新 3D 衣裝，預告會員限定安可場及新衣裝剪影預測活動。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "-h_islK-fIE",
+      "title": "【Romaji lyrics】サインはB(sign wa B)・B小町(B komachi)【AZKi/stream(2023/11/10)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 222,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "18WSj18FQXo",
+      "title": "【歌詞付き】I'm Your Treasure Box*あなたは マリンせんちょうを たからばこからみつけた。・宝鐘マリン(Houshou Marine)【AZKi/歌枠(2023/11/10)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 252,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "KP10GAvdFTk",
+      "title": "【歌詞付き】恋愛サーキュレーション(renai circulation)・千石撫子(sengokunadeko)【AZKi/歌枠(2023/11/10)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 252,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "M52Zss4Hg1c",
+      "title": "【歌詞付き】すきっちゅーの!(Sukichuuno!)・HoneyWorks【AZKi/歌枠(2023/11/10)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 169,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "MLfGMHJg2ng",
+      "title": "【Romaji lyrics】可愛くてごめん(kawaikutegomen)・HoneyWorks【AZKi/stream(2023/11/10)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 217,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "eS4O3ZRTEkQ",
+      "title": "【歌詞付き】ド屑(Dokuzu)・なきそ(Nakiso)【AZKi/歌枠(2023/11/10)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 127,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "jCLSPoaWmPA",
+      "title": "すきっちゅーの!feat. ちゅーたん(CV：早見沙織) - HoneyWorks【AZKi】【歌回中文翻譯】",
+      "channel_name": "Fir3k0",
+      "published_at": null,
+      "duration_seconds": 170,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "mQVA9opBORc",
+      "title": "【歌詞付き】恋は渾沌の隷也(Koi wa Kaosu no Shimobe nari)・後ろから這いより隊G(UshirokarahaiyoritaiG)【AZKi/歌枠(2023/11/10)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 242,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "sBDGBXWUFPc",
+      "title": "I'm Your Treasure Box - 宝鐘マリン【AZKi】【歌回中文翻譯】",
+      "channel_name": "Fir3k0",
+      "published_at": null,
+      "duration_seconds": 252,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "vvC77O7BTWA",
+      "title": "【Romaji lyrics】夜光通信(yakoutsushin)・大神ミオ(ookamimio)【AZKi/stream(2023/11/10)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 215,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b009",
+  "source_generated_at": "2026-12-14T06:40:00Z"
+}

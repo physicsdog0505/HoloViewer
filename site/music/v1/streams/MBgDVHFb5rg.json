@@ -1,0 +1,470 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "MBgDVHFb5rg",
+  "channel_id": "UCgmPnx-EEeOrZSg5Tiw7ZRQ",
+  "channel_name": "Hakos Baelz",
+  "group": "EN",
+  "member_status": "active",
+  "title": "≪KARAOKE≫ casual singing",
+  "published_at": "2022-11-13T04:30:20Z",
+  "duration_seconds": 8571,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Hakos Baelz"
+  ],
+  "stream_summary_zh_tw": "Hakos Baelz 的隨興日語歌回實況。本場共演唱 21 首曲目（含安可 2 首），選曲橫跨動畫歌曲、J-POP、Vocaloid 與 Hololive 成員原創曲，包含《マジLOVE1000%》、《Tot Musica》、《Stellar Stellar》、《fairyland》、《Berserker》、《うっせぇわ》、《残酷な天使のテーゼ》、《only my railgun》等，並在安可時段再度演唱《Stellar Stellar》與 IRyS 的《Gravity》。",
+  "track_count": 21,
+  "playable_track_count": 21,
+  "talk_chapter_count": 3,
+  "clip_count": 6,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_75e8049e3f",
+      "start_seconds": 410,
+      "end_seconds": 627,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "マジLOVE1000%",
+      "title_canonical": "マジLOVE1000%",
+      "original_artist": "ST☆RISH",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_208f6cd166",
+      "start_seconds": 797,
+      "end_seconds": 996,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Tot Musica",
+      "title_canonical": "Tot Musica",
+      "original_artist": "Ado / ウタ",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_40dcbf1cdd",
+      "start_seconds": 1096,
+      "end_seconds": 1309,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Snow fairy",
+      "title_canonical": "Snow fairy",
+      "original_artist": "FUNKIST",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_bcd481d6c0",
+      "start_seconds": 1500,
+      "end_seconds": 1775,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Stellar Stellar",
+      "title_canonical": "Stellar Stellar",
+      "original_artist": "星街すいせい",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_a303965f5f",
+      "start_seconds": 1960,
+      "end_seconds": 2266,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "fairyland",
+      "title_canonical": "fairyland",
+      "original_artist": "浜崎あゆみ",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_3bb6d1d0de",
+      "start_seconds": 2449,
+      "end_seconds": 2652,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Magia",
+      "title_canonical": "Magia",
+      "original_artist": "Kalafina",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": "2389 秒處曾短暫錯拍重來",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_e6deb9b967",
+      "start_seconds": 2815,
+      "end_seconds": 3012,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Berserker",
+      "title_canonical": "Berserker",
+      "original_artist": "IRyS",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_b3b866fb1b",
+      "start_seconds": 3163,
+      "end_seconds": 3395,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "狂乱 Hey Kids!!",
+      "title_canonical": "狂乱 Hey Kids!!",
+      "original_artist": "THE ORAL CIGARETTES",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_5a3efa7267",
+      "start_seconds": 3526,
+      "end_seconds": 3781,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "恋愛サーキュレーション",
+      "title_canonical": "恋愛サーキュレーション",
+      "original_artist": "千石撫子 (CV：花澤香菜)",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_c4696d2e53",
+      "start_seconds": 3882,
+      "end_seconds": 4134,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "secret base 〜君がくれたもの〜",
+      "title_canonical": "secret base 〜君がくれたもの〜",
+      "original_artist": "ZONE",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_30fcce08ce",
+      "start_seconds": 4224,
+      "end_seconds": 4451,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "I’m Your Treasure Box ＊あなたは マリンせんちょうを たからばこからみつけた。",
+      "title_canonical": "I’m Your Treasure Box ＊あなたは マリンせんちょうを たからばこからみつけた。",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "Sh3fIcSb0Ss",
+          "title": "Ten Holomen sang I'm Your Treasure Box [hololive/ Eng sub]",
+          "channel_name": "Matu [hololive clips]",
+          "published_at": null,
+          "duration_seconds": 251,
+          "source_start_seconds": 4224,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_b4ca1417a3",
+      "start_seconds": 4648,
+      "end_seconds": 4852,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "うっせぇわ",
+      "title_canonical": "うっせぇわ",
+      "original_artist": "Ado",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_be9132c6fa",
+      "start_seconds": 5025,
+      "end_seconds": 5268,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "残酷な天使のテーゼ",
+      "title_canonical": "残酷な天使のテーゼ",
+      "original_artist": "高橋洋子",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_f101c54030",
+      "start_seconds": 5390,
+      "end_seconds": 5625,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ニッポン笑顔百景",
+      "title_canonical": "ニッポン笑顔百景",
+      "original_artist": "桃黒亭一門",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_01fa37e5d4",
+      "start_seconds": 5880,
+      "end_seconds": 6131,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "only my railgun",
+      "title_canonical": "only my railgun",
+      "original_artist": "fripSide",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_ac3d4ac5d5",
+      "start_seconds": 6254,
+      "end_seconds": 6495,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ロミオとシンデレラ",
+      "title_canonical": "ロミオとシンデレラ",
+      "original_artist": "doriko feat. 初音ミク",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_4dc526b546",
+      "start_seconds": 6571,
+      "end_seconds": 6794,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "紅蓮華",
+      "title_canonical": "紅蓮華",
+      "original_artist": "LiSA",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_6e8e12ca12",
+      "start_seconds": 6861,
+      "end_seconds": 7135,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "カワキヲアメク",
+      "title_canonical": "カワキヲアメク",
+      "original_artist": "美波",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 19,
+      "song_id": "song_73081cfbff",
+      "start_seconds": 7260,
+      "end_seconds": 7495,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "THE HERO !! 〜怒れる拳に火をつけろ〜",
+      "title_canonical": "THE HERO !! 〜怒れる拳に火をつけろ〜",
+      "original_artist": "JAM Project",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 20,
+      "song_id": "song_bcd481d6c0",
+      "start_seconds": 7673,
+      "end_seconds": 7972,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Stellar Stellar",
+      "title_canonical": "Stellar Stellar",
+      "original_artist": "星街すいせい",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": "安可曲（Encore）",
+      "clips": []
+    },
+    {
+      "track_index": 21,
+      "song_id": "song_30698ce1a1",
+      "start_seconds": 8083,
+      "end_seconds": 8314,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Gravity",
+      "title_canonical": "Gravity",
+      "original_artist": "IRyS",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": "安可曲（Encore）",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 409,
+      "title_zh_tw": "開場問候與暖身雜談",
+      "summary_zh_tw": "開場與觀眾打招呼並調整歌唱音訊設定。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 7496,
+      "end_seconds": 7672,
+      "title_zh_tw": "安可呼聲與加碼討論",
+      "summary_zh_tw": "本篇結束後回應觀眾安可請求並準備最後兩首安可曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 8315,
+      "end_seconds": 8571,
+      "title_zh_tw": "謝幕與道別",
+      "summary_zh_tw": "感謝觀眾陪伴本次隨興歌回並道別收播。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "0eMk4lbgOhE",
+      "title": "Bae writing an essay",
+      "channel_name": "Kanauru",
+      "published_at": null,
+      "duration_seconds": 17,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "3n0qrRVaSyg",
+      "title": "Chat is Down Bad to Hear Bae's 𝐁𝐋𝐄𝐒𝐒𝐄𝐃 𝐍𝐎𝐈𝐒𝐄𝐒 【Hakos Baelz / HololiveEN】",
+      "channel_name": "Sashimi Clips",
+      "published_at": null,
+      "duration_seconds": 41,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "6OLy6927aR4",
+      "title": "냉혹한 땃쥐의 \"영업전략\" ㄷㄷㄷㄷ [홀로라이브 하코스 벨즈]",
+      "channel_name": "클립애호가 Clip Devotee",
+      "published_at": null,
+      "duration_seconds": 91,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "VfislgsNbUs",
+      "title": "The Stellar Stellar of Hololive 【Compilation】",
+      "channel_name": "Onion Dealer [TL]",
+      "published_at": null,
+      "duration_seconds": 258,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "tdzXM6atZ74",
+      "title": "【Hakos Baelz】剛講完加入會員就可以聽到完整版瑪琳藏寶箱,馬上就湧入大量會員人潮【HololiveEN中文翻譯】",
+      "channel_name": "Kayama-混沌老鼠的烤起司攤 Bae’s Cheese Vendor",
+      "published_at": null,
+      "duration_seconds": 108,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b035",
+  "source_generated_at": "2026-12-14T06:05:00Z"
+}

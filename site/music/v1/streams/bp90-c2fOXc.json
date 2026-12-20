@@ -1,0 +1,158 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "bp90-c2fOXc",
+  "channel_id": "UCQ0UDLQCjY0rmuxCDE38FGg",
+  "channel_name": "Natsuiro Matsuri",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】まつり成分補充しろ～！/singing【ホロライブ/夏色まつり】",
+  "published_at": "2021-02-24T10:27:30Z",
+  "duration_seconds": 4951,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Natsuiro Matsuri"
+  ],
+  "stream_summary_zh_tw": "夏色祭「まつり成分補充」歌回，活力十足地演唱〈ダダダダ天使〉、〈DAILY DIARY〉、光之美少女主題曲〈イェイ!イェイ!イェイ!〉、寶鐘瑪琳原創曲〈Ahoy!! 我ら宝鐘海賊団☆〉與經典〈タッチ〉，最後以〈あすいろClearSky〉溫柔收尾，後段為聊天室互動與道謝。",
+  "track_count": 6,
+  "playable_track_count": 6,
+  "talk_chapter_count": 4,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_6fec76bca4",
+      "start_seconds": 391,
+      "end_seconds": 606,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ダダダダ天使",
+      "title_canonical": "ダダダダ天使",
+      "original_artist": "ナナヲアカリ",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_f92fa1be4f",
+      "start_seconds": 932,
+      "end_seconds": 1120,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "DAILY DIARY",
+      "title_canonical": "DAILY DIARY",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_40ccf18cff",
+      "start_seconds": 1471,
+      "end_seconds": 1681,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "イェイ!イェイ!イェイ!",
+      "title_canonical": "イェイ!イェイ!イェイ!",
+      "original_artist": "吉田仁美",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_e290d796dd",
+      "start_seconds": 1795,
+      "end_seconds": 2115,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Ahoy!! 我ら宝鐘海賊団☆",
+      "title_canonical": "Ahoy!! 我ら宝鐘海賊団☆",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_dd99a1863e",
+      "start_seconds": 2420,
+      "end_seconds": 2606,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "タッチ",
+      "title_canonical": "タッチ",
+      "original_artist": "岩崎良美",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_02f7792a40",
+      "start_seconds": 2926,
+      "end_seconds": 3200,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "あすいろClearSky",
+      "title_canonical": "あすいろClearSky",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 388,
+      "title_zh_tw": "開場問候與補充祭成分宣言",
+      "summary_zh_tw": "活力向祭絲打招呼並開啟今天想唱就唱的歌回。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1122,
+      "end_seconds": 1468,
+      "title_zh_tw": "曲間雜談與日常分享",
+      "summary_zh_tw": "唱完〈DAILY DIARY〉後和觀眾閒聊近況。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 2118,
+      "end_seconds": 2418,
+      "title_zh_tw": "海賊團歌曲感想與休息",
+      "summary_zh_tw": "笑聊演唱船長原創曲的趣事並喝水休息。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 3202,
+      "end_seconds": 4951,
+      "title_zh_tw": "唱後長談與SuperChat致謝",
+      "summary_zh_tw": "結束歌唱段落後與聊天室互動聊天並感謝贊助。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b088",
+  "source_generated_at": "2026-12-14T10:50:00Z"
+}

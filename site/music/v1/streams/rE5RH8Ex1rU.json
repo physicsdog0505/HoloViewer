@@ -1,0 +1,518 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "rE5RH8Ex1rU",
+  "channel_id": "UC0TXe_LYZ4scaW2XMyi5_kw",
+  "channel_name": "AZKi",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】3月最初の歌枠！Singing Stream【ホロライブ / AZKi】",
+  "published_at": "2023-03-05T14:14:30Z",
+  "duration_seconds": 3727,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "AZKi"
+  ],
+  "stream_summary_zh_tw": "AZKi 三月首場歌回直播，開頭笑談最近太常玩 GeoGuessr 而必須好好展現 V-Singer 本業。原定演唱 8 首橫跨動畫歌、Vocaloid 與 J-POP 的精選曲目（包含新學會的〈トウキョウ・シャンディ・ランデヴ〉與〈ちゅ、多様性。〉，以及經典的〈残響散歌〉、〈ヘミソフィア〉與〈夜明けとホタル〉），尾聲應觀眾點歌加碼獻唱〈少女レイ〉，共計 9 首。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 6,
+  "clip_count": 22,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_dd16b2fbf8",
+      "start_seconds": 420,
+      "end_seconds": 587,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "残響散歌",
+      "title_canonical": "残響散歌",
+      "original_artist": "Aimer",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "TCmJdMPSv28",
+          "title": "【歌詞付き】残響散歌(Zankyou Sanka)・Aimer【AZKi/歌枠(2023/3/5)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 183,
+          "source_start_seconds": 420,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_eeedef304a",
+      "start_seconds": 680,
+      "end_seconds": 880,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヒバナ",
+      "title_canonical": "ヒバナ",
+      "original_artist": "DECO*27",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "QlBgBCwW8Wg",
+          "title": "【歌詞付き】ヒバナ(hibana)・DECO*27【AZKi/歌枠(2023/3/5)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 206,
+          "source_start_seconds": 680,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_7eb194c325",
+      "start_seconds": 1015,
+      "end_seconds": 1266,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヘミソフィア",
+      "title_canonical": "ヘミソフィア",
+      "original_artist": "坂本真綾",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "FHrLBSauGyc",
+          "title": "【歌詞付き】ヘミソフィア(hemisophia)・坂本真綾(sakamotomaaya)【AZKi/歌枠(2023/3/5)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 255,
+          "source_start_seconds": 1015,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_409dc868a5",
+      "start_seconds": 1412,
+      "end_seconds": 1590,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "トウキョウ・シャンディ・ランデヴ",
+      "title_canonical": "トウキョウ・シャンディ・ランデヴ",
+      "original_artist": "MAISONdes feat. 花譜, ツミキ",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": "初披露",
+      "clips": [
+        {
+          "clip_video_id": "bxh54cJ2FfM",
+          "title": "わ! わ! わ! わ! #shorts 【トウキョウ・シャンディ・ランデヴ】【白上フブキ/星街すいせい/AZKi/角巻わため/白銀ノエル】",
+          "channel_name": "CLAP",
+          "published_at": null,
+          "duration_seconds": 36,
+          "source_start_seconds": 1412,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "vlAOwnlLgyA",
+          "title": "【歌詞付き】トウキョウ・シャンディ・ランデヴ(tokyo shandy rendezvous)・MAISONdes【AZKi/歌枠(2023/3/5)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 184,
+          "source_start_seconds": 1412,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_04df1c3141",
+      "start_seconds": 1785,
+      "end_seconds": 1962,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ちゅ、多様性。",
+      "title_canonical": "ちゅ、多様性。",
+      "original_artist": "ano",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": "初披露",
+      "clips": [
+        {
+          "clip_video_id": "Lnu2cPSwLq8",
+          "title": "【歌詞付き】ちゅ、多様性。(chu,tayousei)・ano【AZKi/歌枠(2023/3/5)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 186,
+          "source_start_seconds": 1785,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "QCCpyA0QAYk",
+          "title": "あずきちが歌うチェンソーマンED「ちゅ、多様性。」が可愛すぎる。ゲロチュー【ホロライブ/AZKi】",
+          "channel_name": "開拓者-ホロメガネ 【Hololive_clip】",
+          "published_at": null,
+          "duration_seconds": 27,
+          "source_start_seconds": 1785,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_6fec76bca4",
+      "start_seconds": 2120,
+      "end_seconds": 2326,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ダダダダ天使",
+      "title_canonical": "ダダダダ天使",
+      "original_artist": "ナナヲアカリ",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "855iDl_rVaI",
+          "title": "【歌詞付き】ダダダダ天使(dadadadatenshi)・ナナヲアカリ(nanawoakari)【AZKi/歌枠(2023/3/5)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 222,
+          "source_start_seconds": 2120,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_c52fc6757c",
+      "start_seconds": 2478,
+      "end_seconds": 2712,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "光るなら",
+      "title_canonical": "光るなら",
+      "original_artist": "Goose house",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "t47b6ftVx2c",
+          "title": "【歌詞付き】光るなら(hikarunara)・Goose house【AZKi/歌枠(2023/3/5)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 249,
+          "source_start_seconds": 2478,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_5c47520b47",
+      "start_seconds": 2890,
+      "end_seconds": 3160,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夜明けとホタル",
+      "title_canonical": "夜明けとホタル",
+      "original_artist": "n-buna",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "41OftKH0Wo4",
+          "title": "【歌詞付き】夜明けと蛍(yoaketohotaru)・n-buna【AZKi/歌枠(2023/3/5)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 309,
+          "source_start_seconds": 2890,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_b06c9f7e22",
+      "start_seconds": 3295,
+      "end_seconds": 3556,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "少女レイ",
+      "title_canonical": "少女レイ",
+      "original_artist": "みきとP",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": "リクエスト追加曲",
+      "clips": [
+        {
+          "clip_video_id": "qf0Cp53Je-k",
+          "title": "【歌詞付き】少女レイ(Shojo Rei)・みきとP(mikitop)【AZKi/歌枠(2023/3/5)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 283,
+          "source_start_seconds": 3295,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 120,
+      "end_seconds": 420,
+      "title_zh_tw": "開場問候、EXPO 美食節目回顧與歌單介紹",
+      "summary_zh_tw": "回顧前一天出演官方 EXPO 美食介紹節目的感想，笑談 GeoGuessr 與 V-Singer 本業的平衡，並預告今天準備了 8 首曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 880,
+      "end_seconds": 1015,
+      "title_zh_tw": "開播前撞到腳小指插曲",
+      "summary_zh_tw": "分享開播前急忙拿水時不小心撞到腳小指的疼痛插曲，接著介紹自己非常喜愛的坂本真綾歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1590,
+      "end_seconds": 1785,
+      "title_zh_tw": "饒舌段空耳笑談與新曲預告",
+      "summary_zh_tw": "與觀眾開玩笑說饒舌段的「Yes」被 GeoGuessr 玩家聽成「Guess」，並預告下一首新學的〈ちゅ、多様性。〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2712,
+      "end_seconds": 2890,
+      "title_zh_tw": "募集點歌與抒情壓軸決定",
+      "summary_zh_tw": "感謝觀眾點歌並決定以抒情曲〈夜明けとホタル〉作為原定 8 首歌單的結尾。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 3160,
+      "end_seconds": 3295,
+      "title_zh_tw": "臨時加碼第九首觀眾點歌",
+      "summary_zh_tw": "唱完後意猶未盡，從觀眾留言點歌中挑選〈少女レイ〉作為安可加碼曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 3556,
+      "end_seconds": 3655,
+      "title_zh_tw": "收播道別與明日預告",
+      "summary_zh_tw": "感謝觀眾的會員禮物與 Super Chat，回顧本場多元曲風並預告隔天的 GeoGuessr 直播。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "1m11VXAgTrk",
+      "title": "あずきちが「トウキョウ•シャンディ•ランデヴ」を歌った結果、ある単語が空耳でGuessに聞こえてしまうw【ホロライブ/AZKi】",
+      "channel_name": "開拓者-ホロメガネ 【Hololive_clip】",
+      "published_at": null,
+      "duration_seconds": 268,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "7cOPxb5oG08",
+      "title": "我們地圖大師AZKi是Vsinger不是Vguessr!開歌回終究也變成義務了嗎w【あずき/AZKi】【Hololive中文】",
+      "channel_name": "白菜【はくさい】小烤肉攤",
+      "published_at": null,
+      "duration_seconds": 106,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Hhincezgmww",
+      "title": "【星街すいせい/AZKi】難しい歌でも完璧にシンクロする二人【ホロライブ】#shorts",
+      "channel_name": "名無し",
+      "published_at": null,
+      "duration_seconds": 32,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "OQhtRFK1rCA",
+      "title": "歌うまに囲まれても違和感のないノエル団長w【ホロライブ/切り抜き】#shorts",
+      "channel_name": "名無し",
+      "published_at": null,
+      "duration_seconds": 32,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "QYCr3N-APL0",
+      "title": "地図のお姉さんになりかけて自分でも大爆笑するAZKiちゃんw【ホロライブ/切り抜き】",
+      "channel_name": "VTuber速報",
+      "published_at": null,
+      "duration_seconds": 82,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Roe1xqbnZ7g",
+      "title": "連歌回都能唱到GeoGuessr...果然是上癮了呢w|【ホロライブ/Hololive】【AZKi】",
+      "channel_name": "Noki_ch.",
+      "published_at": null,
+      "duration_seconds": 103,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "XctzXwnL4Ss",
+      "title": "あずきちが「トウキョウ•シャンディ•ランデヴ」を歌った結果、ある単語が空耳でGuessに聞こえてしまうw【ホロライブ/AZKi】",
+      "channel_name": "開拓者-ホロメガネ 【Hololive_clip】",
+      "published_at": null,
+      "duration_seconds": 34,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ZDeazvXsTDE",
+      "title": "【3/5】ホロライブの昨日の見所まとめてみました【白銀ノエル・鷹嶺ルイ・風真いろは・さくらみこ・天音かなた・桃鈴ねね・博衣こより・AZKi・兎田ぺこら・角巻わため・不知火フレア/ホロライブ切り抜き】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 1274,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ct7LnXKwCNU",
+      "title": "후훗.",
+      "channel_name": "브이킹 VKing",
+      "published_at": null,
+      "duration_seconds": 20,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "dSLekB4U87A",
+      "title": "不只AZKi沉迷地圖遊戲,連觀眾也中毒過深w【あずき/AZKi】【Hololive中文】",
+      "channel_name": "白菜【はくさい】小烤肉攤",
+      "published_at": null,
+      "duration_seconds": 89,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "jw9KFPjZmog",
+      "title": "심각한 지도 중독입니다. [ AZKi아즈키 우타와꾸中 / 홀로라이브 ]",
+      "channel_name": "브이킹 VKing",
+      "published_at": null,
+      "duration_seconds": 74,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b025",
+  "source_generated_at": "2026-12-14T10:45:00Z"
+}

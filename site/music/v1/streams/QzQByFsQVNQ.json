@@ -1,0 +1,334 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "QzQByFsQVNQ",
+  "channel_id": "UCp6993wxpyDPHUpavwDFqgg",
+  "channel_name": "Tokino Sora",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【オリ曲歌枠】アルバムデビュー4周年だから歌う。【#ときのそら生放送 】",
+  "published_at": "2023-03-27T13:29:26Z",
+  "duration_seconds": 4721,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Tokino Sora"
+  ],
+  "stream_summary_zh_tw": "本場為時乃空慶祝主流專輯出道 4 週年的原創曲歌回，從首張專輯《Dreaming!》到《Sign》精選 12 首代表性曲目，回顧一路以來的音樂軌跡並感謝粉絲長年支持。",
+  "track_count": 12,
+  "playable_track_count": 12,
+  "talk_chapter_count": 14,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_9f325ba4c5",
+      "start_seconds": 283,
+      "end_seconds": 541,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヒロイック・ヒロイン",
+      "title_canonical": "ヒロイック・ヒロイン",
+      "original_artist": "ときのそら",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_22ba890206",
+      "start_seconds": 613,
+      "end_seconds": 853,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "コトバカゼ",
+      "title_canonical": "コトバカゼ",
+      "original_artist": "ときのそら",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_1463625ff8",
+      "start_seconds": 974,
+      "end_seconds": 1215,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "好き、泣いちゃいそうだ",
+      "title_canonical": "好き、泣いちゃいそうだ",
+      "original_artist": "ときのそら",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_82c032dba3",
+      "start_seconds": 1307,
+      "end_seconds": 1536,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Wonderland",
+      "title_canonical": "Wonderland",
+      "original_artist": "ときのそら",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_099fff514c",
+      "start_seconds": 1585,
+      "end_seconds": 1786,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "フレーフレーLOVE",
+      "title_canonical": "フレーフレーLOVE",
+      "original_artist": "ときのそら",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_119448d372",
+      "start_seconds": 1912,
+      "end_seconds": 2121,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ゆっくり走れば風は吹く",
+      "title_canonical": "ゆっくり走れば風は吹く",
+      "original_artist": "ときのそら",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_01e0a0f739",
+      "start_seconds": 2248,
+      "end_seconds": 2508,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Step and Go!!",
+      "title_canonical": "Step and Go!!",
+      "original_artist": "ときのそら",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_b8fca7e127",
+      "start_seconds": 2814,
+      "end_seconds": 3160,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "花時の空",
+      "title_canonical": "花時の空",
+      "original_artist": "ときのそら",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_19f2564b03",
+      "start_seconds": 3301,
+      "end_seconds": 3581,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "そらのとき",
+      "title_canonical": "そらのとき",
+      "original_artist": "ときのそら",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_d636880729",
+      "start_seconds": 3645,
+      "end_seconds": 3816,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "エレクトリカル・サーフィン",
+      "title_canonical": "エレクトリカル・サーフィン",
+      "original_artist": "ときのそら",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_ea15c1ab41",
+      "start_seconds": 3891,
+      "end_seconds": 4169,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ピッ！としてマーマレード",
+      "title_canonical": "ピッ！としてマーマレード",
+      "original_artist": "ときのそら",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_baf6a06be2",
+      "start_seconds": 4333,
+      "end_seconds": 4606,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ユメゾラ☆ファンファーレ",
+      "title_canonical": "ユメゾラ☆ファンファーレ",
+      "original_artist": "ときのそら",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 138,
+      "title_zh_tw": "開場待機與輕哼",
+      "summary_zh_tw": "開台前的片頭待機與輕哼暖身。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 138,
+      "end_seconds": 283,
+      "title_zh_tw": "開場問候與專輯出道 4 週年說明",
+      "summary_zh_tw": "向觀眾打招呼並慶祝主流專輯出道 4 週年，說明將按時間順序回顧歷年原創曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 541,
+      "end_seconds": 613,
+      "title_zh_tw": "1st Fes 回憶與〈コトバカゼ〉介紹",
+      "summary_zh_tw": "回憶曾在 1st Fes 演唱〈ヒロイック・ヒロイン〉，並介紹同樣收錄於《Dreaming!》的〈コトバカゼ〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 853,
+      "end_seconds": 974,
+      "title_zh_tw": "模型自動亂動插曲與出道初期催淚曲",
+      "summary_zh_tw": "笑談模型突然自動晃動，接著介紹當年讓自己與粉絲聽了都想哭的〈好き、泣いちゃいそうだ〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1215,
+      "end_seconds": 1307,
+      "title_zh_tw": "迷你專輯選曲與舞台樂團介紹",
+      "summary_zh_tw": "進入迷你專輯時代，提起去年演唱會上曾搭配樂團介紹演出的〈Wonderland〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 1536,
+      "end_seconds": 1585,
+      "title_zh_tw": "曲庫突破 50 首的感慨",
+      "summary_zh_tw": "準備時隔約兩年再次演唱〈フレーフレーLOVE〉，感嘆自己原創曲已累積約 50 首。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 1786,
+      "end_seconds": 1912,
+      "title_zh_tw": "音域成長與〈ゆっくり走れば風は吹く〉",
+      "summary_zh_tw": "坦言當年唱〈フレーフレーLOVE〉高音相當吃力，如今已能順利駕馭，並唱錯一段歌詞小自嘲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 2121,
+      "end_seconds": 2248,
+      "title_zh_tw": "歷程曲回顧與自創曲話題",
+      "summary_zh_tw": "分享寫在《ON STAGE!》時期的歷程與自創曲〈青空のシンフォニー〉，接著演唱 3rd Fes 曾唱的〈Step and Go!!〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 2508,
+      "end_seconds": 2814,
+      "title_zh_tw": "吃螺絲插曲與伴奏檔尋找",
+      "summary_zh_tw": "與聊天室互動點歌時不小心咬到舌頭，急忙尋找〈花時の空〉伴奏並調整音量。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 3160,
+      "end_seconds": 3301,
+      "title_zh_tw": "《Sign》專輯最後三首選曲說明",
+      "summary_zh_tw": "因擔心鄰居與喉嚨考量調整《Sign》選曲，決定臨時加碼演唱〈エレクトリカル・サーフィン〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 3581,
+      "end_seconds": 3645,
+      "title_zh_tw": "臨時加碼應援曲準備",
+      "summary_zh_tw": "期待未來能辦 Call & Response 現場，並準備臨時加唱的高情緒曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 12,
+      "start_seconds": 3816,
+      "end_seconds": 3891,
+      "title_zh_tw": "最後兩首曲序安排",
+      "summary_zh_tw": "在〈ポラリス〉與〈ピッ！としてマーマレード〉之間抉擇，為保留壓軸氛圍而選擇後者。",
+      "clips": []
+    },
+    {
+      "chapter_index": 13,
+      "start_seconds": 4169,
+      "end_seconds": 4333,
+      "title_zh_tw": "4 週年感言與壓軸曲介紹",
+      "summary_zh_tw": "回顧在 Victor 音樂旗下度過嚴峻卻充滿支持的 4 年，感謝大家每年應援，並獻上 4th Fes 演唱曲〈ユメゾラ☆ファンファーレ〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 14,
+      "start_seconds": 4606,
+      "end_seconds": 4721,
+      "title_zh_tw": "結尾道別",
+      "summary_zh_tw": "感謝觀眾前來慶祝 4 週年歌回，約定未來繼續一起慢慢前行。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b024",
+  "source_generated_at": "2026-12-14T10:30:00Z"
+}

@@ -1,0 +1,302 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "w6hiMwLSzuI",
+  "channel_id": "UCAWSyEs_Io8MtpY3m-zqILA",
+  "channel_name": "Momosuzu Nene",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【 歌枠 】ホワイトデー歌枠✨歌練習する！【 桃鈴ねね / hololive 】",
+  "published_at": "2025-03-14T12:22:55Z",
+  "duration_seconds": 7487,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Momosuzu Nene"
+  ],
+  "stream_summary_zh_tw": "本場為桃鈴ねね於 2025 年 3 月 14 日舉辦的白色情人節練唱雜談歌回，以迎接即將到來的生誕祭並幫助開嗓為主軸。全場演唱 15 首涵蓋 Vocaloid 經典、動畫主題曲與 hololive 原創曲的曲目，包含〈帝国少女〉、〈ANIMA〉、〈ODDS&ENDS〉、〈テトリス〉、〈晴る〉、〈ラミィズバリバリワークアウト〉及〈Hyper Jumpin'〉等，曲間穿插花粉症近況、5th fes 感想與《排球少年!!》等輕鬆雜談。",
+  "track_count": 15,
+  "playable_track_count": 15,
+  "talk_chapter_count": 4,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_4c127d17d7",
+      "start_seconds": 845,
+      "end_seconds": 1078,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "帝国少女",
+      "title_canonical": "帝国少女",
+      "original_artist": "R Sound Design",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_b03d95f58f",
+      "start_seconds": 1110,
+      "end_seconds": 1362,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ANIMA",
+      "title_canonical": "ANIMA",
+      "original_artist": "ReoNa",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_78efad82d5",
+      "start_seconds": 1476,
+      "end_seconds": 1778,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ODDS&ENDS",
+      "title_canonical": "ODDS&ENDS",
+      "original_artist": "ryo (supercell) feat. 初音ミク",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_36296c25d3",
+      "start_seconds": 1865,
+      "end_seconds": 2114,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "メルト",
+      "title_canonical": "メルト",
+      "original_artist": "supercell feat. 初音ミク",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_41e150d0d7",
+      "start_seconds": 2181,
+      "end_seconds": 2317,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "強風オールバック",
+      "title_canonical": "強風オールバック",
+      "original_artist": "ゆこぴ",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_7c72d765e9",
+      "start_seconds": 2325,
+      "end_seconds": 2553,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シャルル",
+      "title_canonical": "シャルル",
+      "original_artist": "バルーン",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_4d3c54a251",
+      "start_seconds": 2670,
+      "end_seconds": 2813,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "テトリス",
+      "title_canonical": "テトリス",
+      "original_artist": "柊マグネタイト",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_78294cc16c",
+      "start_seconds": 2871,
+      "end_seconds": 3170,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "かくれんぼ",
+      "title_canonical": "かくれんぼ",
+      "original_artist": "AliA",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_61b2be0734",
+      "start_seconds": 3730,
+      "end_seconds": 4003,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "晴る",
+      "title_canonical": "晴る",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_245dd228fd",
+      "start_seconds": 4072,
+      "end_seconds": 4268,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヒバナ -Reloaded-",
+      "title_canonical": "ヒバナ -Reloaded-",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_dcff0541db",
+      "start_seconds": 4370,
+      "end_seconds": 4578,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "オレンジ",
+      "title_canonical": "オレンジ",
+      "original_artist": "SPYAIR",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_dc175636cd",
+      "start_seconds": 4718,
+      "end_seconds": 4958,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Let's go! スマイルプリキュア！",
+      "title_canonical": "Let's go! スマイルプリキュア！",
+      "original_artist": "池田彩",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_958d7993ce",
+      "start_seconds": 4962,
+      "end_seconds": 5261,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヒーロー",
+      "title_canonical": "ヒーロー",
+      "original_artist": "supercell",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_48f6f2e378",
+      "start_seconds": 5350,
+      "end_seconds": 5520,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ラミィズバリバリワークアウト",
+      "title_canonical": "ラミィズバリバリワークアウト",
+      "original_artist": "雪花ラミィ",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_f53c6bdb13",
+      "start_seconds": 6051,
+      "end_seconds": 6278,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Hyper Jumpin'",
+      "title_canonical": "Hyper Jumpin'",
+      "original_artist": "桃鈴ねね",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 110,
+      "end_seconds": 845,
+      "title_zh_tw": "開場問候、花粉症與 5th fes 感想",
+      "summary_zh_tw": "向觀眾打招呼，分享嚴重花粉症與肌膚乾燥困擾、發想社團標籤企劃的趣事，並感謝粉絲對 5th fes 演出的支持與關心成員健康狀況，隨後預告透過歌回開嗓迎接 3 月 29 日生誕祭。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3170,
+      "end_seconds": 3730,
+      "title_zh_tw": "《排球少年!!》角色與動畫熱聊",
+      "summary_zh_tw": "聊到 Jump 官方頻道期間限定播映《排球少年!!》，熱烈分享對黑尾鐵朗、木兔光太郎、月島螢、宮兄弟及北信介等角色的喜愛與劇場版心得，最後決定嘗試練習演唱〈晴る〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 5520,
+      "end_seconds": 6051,
+      "title_zh_tw": "曲間閒聊與壓軸曲目搜尋",
+      "summary_zh_tw": "回憶在 fes 現場聽見〈ラミィズバリバリワークアウト〉吉他現場演奏的震撼感，並即興哼唱抒情版片段，隨後在歌單系統中搜尋〈Hyper Jumpin'〉作為壓軸演出。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 6278,
+      "end_seconds": 7471,
+      "title_zh_tw": "唱後雜談、內部趣事與道別收播",
+      "summary_zh_tw": "談論希望未來在大型演唱會演唱〈Hyper Jumpin'〉的願望、在內部頻道誤發全體通知的烏龍經歷、與英語圈觀眾互動及分享晚餐計畫後道別結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w2-b026",
+  "source_generated_at": "2026-12-14T03:50:00Z"
+}

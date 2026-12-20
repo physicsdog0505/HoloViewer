@@ -1,0 +1,176 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "1QtzHnTVBLQ",
+  "channel_id": "UCENwRMx5Yh42zWpzURebzTw",
+  "channel_name": "La+ Darknesss",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【#ホロサマ歌枠リレー 】おっはよ～！！朝からぶち上げていこう！夏！ 🌻【ラプラス・ダークネス/ホロライブ】",
+  "published_at": "2023-07-29T22:58:42Z",
+  "duration_seconds": 1273,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "La+ Darknesss"
+  ],
+  "stream_summary_zh_tw": "拉普拉斯·達克尼斯於 Hololive Summer 歌回接力早晨場登場，雖然開播因系統更新導致 Live2D 模型完全定格，仍敬業以靜止畫面幽默開場並演唱《群青日和》、《少女レイ》與《PLAYBACK》三首歌曲，最後交棒給小鳥遊琪亞拉。",
+  "track_count": 3,
+  "playable_track_count": 3,
+  "talk_chapter_count": 4,
+  "clip_count": 5,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_bbd3a2b5dc",
+      "start_seconds": 462,
+      "end_seconds": 648,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "群青日和 (Gunjou biyori) / 東京事変 (Tokyo Jihen)",
+      "title_canonical": "群青日和",
+      "original_artist": "東京事変",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_b06c9f7e22",
+      "start_seconds": 689,
+      "end_seconds": 942,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "少女レイ (Shoujo Rei) / MikitoP",
+      "title_canonical": "少女レイ",
+      "original_artist": "みきとP",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_51fb17e066",
+      "start_seconds": 965,
+      "end_seconds": 1160,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "PLAYBACK / JUJU",
+      "title_canonical": "PLAYBACK",
+      "original_artist": "JUJU",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 462,
+      "title_zh_tw": "模型定格排障與幽默開場",
+      "summary_zh_tw": "因軟體更新導致模型無法動彈，花費七分鐘嘗試修復未果後，幽默自稱「移動太快所以看起來像靜止」並正式開唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 648,
+      "end_seconds": 689,
+      "title_zh_tw": "天氣預報模仿與泳裝遺憾",
+      "summary_zh_tw": "唱完後即興模仿天氣預報提醒觀眾週日小心中暑，並對未能展示會動的泳裝造型向觀眾致歉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 942,
+      "end_seconds": 965,
+      "title_zh_tw": "夏日氛圍感言與壓軸預告",
+      "summary_zh_tw": "表示《少女レイ》充滿夏日氣息，接著喊話要帶大家一起變身陽光派並預告最後一首舞曲風格曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1160,
+      "end_seconds": 1272,
+      "title_zh_tw": "交棒小鳥遊琪亞拉與嗓音近況",
+      "summary_zh_tw": "承諾等封印解除後會再穿泳裝補唱，預告下一棒為小鳥遊琪亞拉，並聊到打算聽從沙花叉克蘿耶建議去練發聲改善嗓音。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "1yGzIeK1y5A",
+      "title": "歌枠リレーで機材トラブルになり駄々っ子みたいになってしまうラプ様【ラプラス・ダークネス/ホロライブ】",
+      "channel_name": "ホロライブンブンブン",
+      "published_at": null,
+      "duration_seconds": 302,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "GcANxgs2wBE",
+      "title": "光速のラプラスダークネス #ホロライブ #ホロライブ切り抜き #ラプラスダークネス",
+      "channel_name": "推しが尊い【ホロライブ大好き】",
+      "published_at": null,
+      "duration_seconds": 13,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "IrhomaejZKQ",
+      "title": "수영복 릴레이 방송에 기계와 투닥거린 총수 [ 홀로라이브 / 라플라스 다크니스 ]",
+      "channel_name": "라플라스最強伝説🛸💜",
+      "published_at": null,
+      "duration_seconds": 225,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "YNWutY3Z-jc",
+      "title": "いろんな場面で聴きたいホロサマ歌枠2023",
+      "channel_name": "ホロライブ切り抜き【満月印】",
+      "published_at": null,
+      "duration_seconds": 7223,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "xv7takPeGJI",
+      "title": "機械トラブルが発生していることをオープニングで伝えてくるラプラスダークネス【ラプラスダークネス/ホロライブ/切り抜き】",
+      "channel_name": "毎日ラプラス！【ホロライブ６期生ラプラス・ダークネス切り抜き】",
+      "published_at": null,
+      "duration_seconds": 293,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b017",
+  "source_generated_at": "2026-12-14T09:15:00Z"
+}

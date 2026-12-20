@@ -1,0 +1,254 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "y3Ed1eCwuOA",
+  "channel_id": "UC0TXe_LYZ4scaW2XMyi5_kw",
+  "channel_name": "AZKi",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【3D LIVE】#AZKi生誕祭2022 【ゲスト：ときのそら / 星街すいせい】",
+  "published_at": "2022-07-03T13:09:20Z",
+  "duration_seconds": 3867,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "AZKi",
+    "Tokino Sora",
+    "Hoshimachi Suisei"
+  ],
+  "stream_summary_zh_tw": "AZKi 移籍 Hololive 後首次舉辦的第 4 回生日紀念 3D 現場演唱會，邀請ときのそら與星街すいせい擔任特別嘉賓。全場共現場演唱 11 首歌曲，包含個人代表曲、雙人及三人合唱曲，並於後半段發表連續 4 個月數位單曲發行企劃與首次公開新曲「afterglow」。",
+  "track_count": 11,
+  "playable_track_count": 11,
+  "talk_chapter_count": 5,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_676a64432a",
+      "start_seconds": 165,
+      "end_seconds": 370,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "オーバーライト",
+      "title_canonical": "オーバーライト",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_418d538702",
+      "start_seconds": 410,
+      "end_seconds": 670,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Existlog",
+      "title_canonical": "Existlog",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_82a73a330e",
+      "start_seconds": 760,
+      "end_seconds": 946,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "画面の中の君が好き",
+      "title_canonical": "画面の中の君が好き",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_9e1f4ea5bc",
+      "start_seconds": 967,
+      "end_seconds": 1205,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "猫ならばいける",
+      "title_canonical": "猫ならばいける",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_455bb4129e",
+      "start_seconds": 1375,
+      "end_seconds": 1635,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "紅のクロニクル",
+      "title_canonical": "紅のクロニクル",
+      "original_artist": "ときのそら",
+      "singers": [
+        "AZKi",
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_eb7d12b5b6",
+      "start_seconds": 1675,
+      "end_seconds": 1865,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "未練レコード",
+      "title_canonical": "未練レコード",
+      "original_artist": "ときのそら",
+      "singers": [
+        "AZKi",
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_5e48e6aa43",
+      "start_seconds": 2012,
+      "end_seconds": 2280,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "The Last Frontier",
+      "title_canonical": "The Last Frontier",
+      "original_artist": "AZKi & 星街すいせい",
+      "singers": [
+        "AZKi",
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_0533712e27",
+      "start_seconds": 2325,
+      "end_seconds": 2545,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "天球、彗星は夜を跨いで",
+      "title_canonical": "天球、彗星は夜を跨いで",
+      "original_artist": "星街すいせい",
+      "singers": [
+        "AZKi",
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_ad967fccad",
+      "start_seconds": 2667,
+      "end_seconds": 2860,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Intersection",
+      "title_canonical": "Intersection",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi",
+        "Tokino Sora",
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_664c54a183",
+      "start_seconds": 3079,
+      "end_seconds": 3310,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "afterglow",
+      "title_canonical": "afterglow",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": "Premiere performance",
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_0bcca684ac",
+      "start_seconds": 3514,
+      "end_seconds": 3760,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "いのち",
+      "title_canonical": "いのち",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 691,
+      "end_seconds": 755,
+      "title_zh_tw": "開場問候與直播簡介",
+      "summary_zh_tw": "感謝觀眾前來慶生，說明本次為全篇現場演唱並預告將有嘉賓與重大發表。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1245,
+      "end_seconds": 1375,
+      "title_zh_tw": "嘉賓ときのそら登場與換裝",
+      "summary_zh_tw": "歡迎第一位嘉賓ときのそら登場，AZKi 也換上偶像服裝準備合唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1872,
+      "end_seconds": 2012,
+      "title_zh_tw": "嘉賓星街すいせい登場",
+      "summary_zh_tw": "歡迎第二位嘉賓星街すいせい登場，兩人暢聊移籍 Hololive 後的近況。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2875,
+      "end_seconds": 3079,
+      "title_zh_tw": "三人感言與重大發表：連續四個月單曲企劃",
+      "summary_zh_tw": "與ときのそら、星街すいせい道別後，發表連續 4 個月數位單曲發行企劃並介紹第一彈「afterglow」。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 3323,
+      "end_seconds": 3514,
+      "title_zh_tw": "生日紀念周邊告知與感謝致詞",
+      "summary_zh_tw": "介紹移籍 Hololive 後首款生日紀念周邊，並向開拓者與成員表達感謝之情。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b044",
+  "source_generated_at": "2026-12-14T09:06:00Z"
+}

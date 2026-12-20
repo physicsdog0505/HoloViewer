@@ -1,0 +1,1083 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "JTVA3yn2GyU",
+  "channel_id": "UC7fk0CB07ly8oSl0aqKkqFg",
+  "channel_name": "Nakiri Ayame",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】久しぶりの歌枠！！！発散するぞおぉぉぉ！！！",
+  "published_at": "2020-12-04T16:16:56Z",
+  "duration_seconds": 6820,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "百鬼あやめ"
+  ],
+  "stream_summary_zh_tw": "百鬼あやめ久違的純歌回直播。開場先與觀眾輕鬆聊天近17分鐘後，接連演唱《高嶺の花子さん》、《空色デイズ》、《だから僕は音楽を辞めた》、《炎》及《花に亡霊》等12首歌曲，最後以《Ring of Fortune》作結並感謝觀眾陪伴。",
+  "track_count": 12,
+  "playable_track_count": 12,
+  "talk_chapter_count": 2,
+  "clip_count": 64,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_e84c920498",
+      "start_seconds": 1042,
+      "end_seconds": 1297,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "高嶺の花子さん",
+      "title_canonical": "高嶺の花子さん",
+      "original_artist": "back number",
+      "singers": [
+        "百鬼あやめ"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "ozojny73faA",
+          "title": "【百鬼あやめ】高嶺之花/高嶺の花子さん【歌枠/中日字幕】",
+          "channel_name": "Claudia Li [Holo翻譯站]",
+          "published_at": null,
+          "duration_seconds": 293,
+          "source_start_seconds": 1042,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_1fe7d7c334",
+      "start_seconds": 1558,
+      "end_seconds": 1859,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハッピーエンド",
+      "title_canonical": "ハッピーエンド",
+      "original_artist": "back number",
+      "singers": [
+        "百鬼あやめ"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "bDPFwW0aUgU",
+          "title": "【百鬼あやめ】Happy End/ハッピーエンド 【歌枠/中文字幕】",
+          "channel_name": "Claudia Li [Holo翻譯站]",
+          "published_at": null,
+          "duration_seconds": 326,
+          "source_start_seconds": 1558,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_aaa2cb58a6",
+      "start_seconds": 2035,
+      "end_seconds": 2278,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "空色デイズ",
+      "title_canonical": "空色デイズ",
+      "original_artist": "中川翔子",
+      "singers": [
+        "百鬼あやめ"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "Tsjh499TsqY",
+          "title": "【歌詞付き】空色デイズ(sorairodays)・中川翔子(nakagawa syoko)【百鬼あやめ/歌枠(2020/12/4)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 252,
+          "source_start_seconds": 2035,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "W79SawPu4ho",
+          "title": "【百鬼あやめ】余的可愛 是突破天際的可愛! 天元突破紅蓮螺巖OP-空色デイズ【vtuber歌枠/中文字幕】",
+          "channel_name": "島灰",
+          "published_at": null,
+          "duration_seconds": 250,
+          "source_start_seconds": 2035,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_beb751b545",
+      "start_seconds": 2407,
+      "end_seconds": 2635,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "熱情のスペクトラム",
+      "title_canonical": "熱情のスペクトラム",
+      "original_artist": "いきものがかり",
+      "singers": [
+        "百鬼あやめ"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "TdbhwgXdLTw",
+          "title": "【百鬼あやめ】熱情光譜/熱情のスペクトラム【歌枠/中文字幕】",
+          "channel_name": "Claudia Li [Holo翻譯站]",
+          "published_at": null,
+          "duration_seconds": 227,
+          "source_start_seconds": 2407,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "nbNmK2OkFuQ",
+          "title": "【歌詞付き】熱情のスペクトラム(Netsujou no Spectrum)・いきものがかり(ikimonogakari)【百鬼あやめ/歌枠(2020/12/4)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 225,
+          "source_start_seconds": 2407,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_a3bffa7d2a",
+      "start_seconds": 2839,
+      "end_seconds": 3114,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "コネクト",
+      "title_canonical": "コネクト",
+      "original_artist": "ClariS",
+      "singers": [
+        "百鬼あやめ"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "UplSK88fhu4",
+          "title": "【百鬼あやめ】Connect/コネクト【歌枠/中日字幕】",
+          "channel_name": "Claudia Li [Holo翻譯站]",
+          "published_at": null,
+          "duration_seconds": 270,
+          "source_start_seconds": 2839,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "k1roYn0JG_E",
+          "title": "【歌詞付き】コネクト(connect)・ClariS【百鬼あやめ/歌枠(2020/12/4)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 271,
+          "source_start_seconds": 2839,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "rNYh64BuGiQ",
+          "title": "【百鬼あやめ】Yagoo:和我訂下契約成為偶像吧!魔法少女小圓OP - コネクト【vtuber歌枠/中文字幕】",
+          "channel_name": "島灰",
+          "published_at": null,
+          "duration_seconds": 270,
+          "source_start_seconds": 2839,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_1f041d138e",
+      "start_seconds": 3315,
+      "end_seconds": 3563,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "だから僕は音楽を辞めた",
+      "title_canonical": "だから僕は音楽を辞めた",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "百鬼あやめ"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "hc_tjDwR1ng",
+          "title": "歌の最後を上手く歌えず恥ずかしがるお嬢が最高にかわ余『だから僕は音楽を辞めた』【百鬼あやめ/歌枠(2020/12/4)】#shorts",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 36,
+          "source_start_seconds": 3315,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_c52fc6757c",
+      "start_seconds": 3804,
+      "end_seconds": 3883,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "光るなら",
+      "title_canonical": "光るなら",
+      "original_artist": "Goose house",
+      "singers": [
+        "百鬼あやめ"
+      ],
+      "version_note": "短版清唱",
+      "clips": [
+        {
+          "clip_video_id": "N7GP0-ol-0E",
+          "title": "Hikaru Nara Covers / Recopilación - Hololive Nijisanji Riot Music Holostars SubEspañol",
+          "channel_name": "ProyectoSimp [Subs]",
+          "published_at": null,
+          "duration_seconds": 2695,
+          "source_start_seconds": 3804,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "NY5V3ViG1ps",
+          "title": "Hikaru nara cover - Recopilacion de Hololive y Nijisanji",
+          "channel_name": "ProyectoSimp [Subs]",
+          "published_at": null,
+          "duration_seconds": 1246,
+          "source_start_seconds": 3804,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "Z31Z4j2l7rY",
+          "title": "Ayame y Mikoto cantan Hikaru Nara - Goose House [Hololive y Nijisanji Sub Español]",
+          "channel_name": "Zeth [Clips vtubers Sub-Esp]",
+          "published_at": null,
+          "duration_seconds": 157,
+          "source_start_seconds": 3804,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "msLj2Ot2yNM",
+          "title": "【A cappella】Nakiri Ayame - Hikaru Nara【ENG SUB】【Hololive】",
+          "channel_name": "Daily Dose of Vtuber",
+          "published_at": null,
+          "duration_seconds": 78,
+          "source_start_seconds": 3804,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "wlc3PUGw39E",
+          "title": "美しいアカペラで聴かせるお嬢の『光るなら』(hikarunara)・Goose house【百鬼あやめ/歌詞付き/歌枠(2020/12/4)】#shorts",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 30,
+          "source_start_seconds": 3804,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "wu-oqgO0KyY",
+          "title": "美しいアカペラで聴かせるお嬢の光るなら(hikarunara)・Goose house【百鬼あやめ/歌詞付き/歌枠(2020/12/4)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 69,
+          "source_start_seconds": 3804,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_b03d95f58f",
+      "start_seconds": 4007,
+      "end_seconds": 4167,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ANIMA",
+      "title_canonical": "ANIMA",
+      "original_artist": "ReoNa",
+      "singers": [
+        "百鬼あやめ"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "3IaqgOXXZeI",
+          "title": "難しさのあまり途中で断念するお嬢の『ANIMA』・ReoNa【百鬼あやめ/歌詞付き/歌枠(2020/12/4)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 184,
+          "source_start_seconds": 4007,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "wzQ1bOXWAlQ",
+          "title": "カッコ余なANIMAを歌うお嬢【百鬼あやめ】【歌枠切り抜き】",
+          "channel_name": "ビーバー【Vtuber切り抜き】",
+          "published_at": null,
+          "duration_seconds": 223,
+          "source_start_seconds": 4007,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "xdXxUm4X04A",
+          "title": "【百鬼あやめ】ANIMA【歌枠/中文字幕】",
+          "channel_name": "Claudia Li [Holo翻譯站]",
+          "published_at": null,
+          "duration_seconds": 181,
+          "source_start_seconds": 4007,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_f978a508a1",
+      "start_seconds": 4294,
+      "end_seconds": 4556,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "炎",
+      "title_canonical": "炎",
+      "original_artist": "LiSA",
+      "singers": [
+        "百鬼あやめ"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "3deVk5QcQ3E",
+          "title": "【鬼滅の刃】あやめちゃんが歌う\"炎\"が綺麗すぎて聴き惚れる(歌詞付き)【百鬼あやめ × LiSA】(ホロライブ / hololive)",
+          "channel_name": "ホロライブ切り抜きSAI【Vtuber切り抜き】",
+          "published_at": null,
+          "duration_seconds": 277,
+          "source_start_seconds": 4294,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "hwS9OxXdEVY",
+          "title": "Ayame canta Homura de LiSA (Demon slayer movie) [Hololive] sub español",
+          "channel_name": "Mithra | · Д ·) ノ",
+          "published_at": null,
+          "duration_seconds": 267,
+          "source_start_seconds": 4294,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "yNzAgzaIsDs",
+          "title": "【歌詞付き】炎(homura)・LiSA【百鬼あやめ/歌枠(2020/12/4)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 273,
+          "source_start_seconds": 4294,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_155181613d",
+      "start_seconds": 4718,
+      "end_seconds": 4997,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "変わらないもの",
+      "title_canonical": "変わらないもの",
+      "original_artist": "奥華子",
+      "singers": [
+        "百鬼あやめ"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "4OUyO05xX-E",
+          "title": "【歌詞付き】変わらないもの(kawaranaimono)・奥華子(okunhanako)【百鬼あやめ/歌枠(2020/12/4)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 282,
+          "source_start_seconds": 4718,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_fbc6af5cbb",
+      "start_seconds": 5132,
+      "end_seconds": 5395,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "花に亡霊",
+      "title_canonical": "花に亡霊",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "百鬼あやめ"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "n78B8TrJ9oo",
+          "title": "囁くように歌い出すお嬢の『花に亡霊』が最高にかわ余【百鬼あやめ/歌枠(2020/12/4)】#shorts",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 44,
+          "source_start_seconds": 5132,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_eadcef733e",
+      "start_seconds": 5643,
+      "end_seconds": 5915,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Ring of Fortune",
+      "title_canonical": "Ring of Fortune",
+      "original_artist": "佐々木恵梨",
+      "singers": [
+        "百鬼あやめ"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "NH6NcjCtbs4",
+          "title": "【歌詞付き】Ring of Fortune・佐々木恵梨(sasakieri)【百鬼あやめ/歌枠(2020/12/4)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 265,
+          "source_start_seconds": 5643,
+          "attach_type": "track",
+          "track_index": 12,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 1041,
+      "title_zh_tw": "開場問候與近況雜談",
+      "summary_zh_tw": "あやめ向觀眾打招呼，聊起久違開歌回的心情與近況後準備開唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 5916,
+      "end_seconds": 6819,
+      "title_zh_tw": "結尾感想與道別",
+      "summary_zh_tw": "演唱完畢後與觀眾聊天致謝，並向大家道別結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "-AK6yN3kJlE",
+      "title": "【かわ余】お嬢の腰からヤバい音が!?【百鬼あやめ・ホロライブ・切り抜き】",
+      "channel_name": "百鬼あやめMemorysチャンネル",
+      "published_at": null,
+      "duration_seconds": 120,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "-x2NaZrPXGw",
+      "title": "【12/4】ホロライブの昨日の見所まとめてみました【桃鈴ねね・さくらみこ・姫森ルーナ・潤羽るしあ・猫又おかゆ・星街すいせい・紫咲シオン・アキロゼ・百鬼あやめ・大空スバル・姫森ルーナ・白銀ノエル】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 790,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "0IFQHkmC6Ww",
+      "title": "Ayame was so Scared of Marine she Hid Behind Mio [ENG]",
+      "channel_name": "CMT",
+      "published_at": null,
+      "duration_seconds": 225,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "2FDa9RjdCTk",
+      "title": "Nakiri Ayame tidak percaya orang manggil dirinya Kawaii~【ID CLIP/STREAM LAMA】",
+      "channel_name": "Alice Ch。",
+      "published_at": null,
+      "duration_seconds": 76,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "3R_ljB08eZI",
+      "title": "【Hololive/百鬼綾目】對船長的不斷逼近感到害怕的大小姐!【中文字幕】【ホロライブ】",
+      "channel_name": "Hololive台灣應援烤肉屋",
+      "published_at": null,
+      "duration_seconds": 128,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "4e7oK2oMl9s",
+      "title": "【百鬼あやめ】炎【歌枠/中文字幕】",
+      "channel_name": "Claudia Li [Holo翻譯站]",
+      "published_at": null,
+      "duration_seconds": 274,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "7cXArlSn_dk",
+      "title": "Nakiri Ayame panik ketika bertemu Marine【ID CLIP/STREAM LAMA】",
+      "channel_name": "Alice Ch。",
+      "published_at": null,
+      "duration_seconds": 132,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "C5QfyzukRP8",
+      "title": "【かわ余】お嬢ダンスレッスンでもPONしてしまう!?【百鬼あやめ・ホロライブ・切り抜き】",
+      "channel_name": "百鬼あやめMemorysチャンネル",
+      "published_at": null,
+      "duration_seconds": 202,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "JBrhyGlSmsA",
+      "title": "ハ【かわ余】ハードルを上げすぎてすぐに下げるお嬢が可愛すぎる⁉ 百鬼あやめ切り抜き【百鬼あやめ・ホロライブ】",
+      "channel_name": "百鬼あやめMemorysチャンネル",
+      "published_at": null,
+      "duration_seconds": 172,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "MJrkb4xcbIM",
+      "title": "Ojou's birthday is coming soon on 13th Dec [Nakiri Ayame]",
+      "channel_name": "Hotcake",
+      "published_at": null,
+      "duration_seconds": 104,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "PCIcZag-ZdI",
+      "title": "【ホロライブ 切り抜き】ダンスレッスンでも安定のかわ余【百鬼あやめ】",
+      "channel_name": "とまらないホロライブ 切り抜き",
+      "published_at": null,
+      "duration_seconds": 182,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "PWRZB1aK8xI",
+      "title": "【Vtuber中字】練舞時無法克制恍神的可愛鬼神【百鬼綾目/百鬼あやめ/Hololive/ホロライブ】",
+      "channel_name": "美兎推し單人翻譯隊",
+      "published_at": null,
+      "duration_seconds": 134,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "QQNGtA3hQmg",
+      "title": "歌詞を間違えて照れ隠しをするのが最高にかわ余なお嬢【百鬼あやめ/歌枠(2020/12/4)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 121,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "RRWZlcAS2Ag",
+      "title": "【歌詞付き】花に亡霊(hananibourei)・ヨルシカ(yorushika)【百鬼あやめ/歌枠(2020/12/4)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 245,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "SUEQEFR6E3w",
+      "title": "Nakiri Ayame le teme a Houshou Marine [Sub-Español] [Hololive] [VTuber]",
+      "channel_name": "Otsalia",
+      "published_at": null,
+      "duration_seconds": 280,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Sjy2hjqlIeU",
+      "title": "Ayame's Memory Gets Tested in Papers, Please [Hololive/EN Subbed]",
+      "channel_name": "IonXepH",
+      "published_at": null,
+      "duration_seconds": 156,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "TC5xWugt15w",
+      "title": "[Eng Sub] Ayame: \"I was scared of Marine...\" (Nakiri Ayame/Houshou Marine)[Hololive]",
+      "channel_name": "Vtuber Collection",
+      "published_at": null,
+      "duration_seconds": 130,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "VwwchqiXepc",
+      "title": "グイグイ来る船長の圧にどうしていいか分からず怯えるお嬢【ホロライブ切り抜き】",
+      "channel_name": "ば一ちゃるこれくしょん",
+      "published_at": null,
+      "duration_seconds": 231,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "WOku_XRukLA",
+      "title": "船長が怖くてミオちゃんに隠れたお話/ミオちゃんとデートに行って嬉しそうなあやめちゃん【百鬼あやめ/ホロライブ切り抜き】",
+      "channel_name": "あかりんきりぬき部",
+      "published_at": null,
+      "duration_seconds": 324,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "YjeHw2ikVhI",
+      "title": "Ayame talks about voice lessons and slams table [ENG SUB]",
+      "channel_name": "IAmVisco",
+      "published_at": null,
+      "duration_seconds": 144,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ee_QF3N5V00",
+      "title": "요(余) 허리에서 나온 소리",
+      "channel_name": "홀로라이브 키리누키",
+      "published_at": null,
+      "duration_seconds": 72,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "fEjsJJ_0N6s",
+      "title": "身長が伸びないことに憤りを表すあやめ嬢「伸びてない余!ﾊﾞﾝﾊﾞﾝ」【百鬼あやめ/ホロライブ切り抜き】",
+      "channel_name": "あかりんきりぬき部",
+      "published_at": null,
+      "duration_seconds": 225,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "fgEwjWSdWnA",
+      "title": "【ｸﾞｲｸﾞｲ船長】ガチすぎる船長に恐怖してしまったお嬢【百鬼あやめ/ホロライブ切り抜き】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 204,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "gwEbd_vwW5E",
+      "title": "【歌詞付き】ハッピーエンド(happyend)・back number【百鬼あやめ/歌枠(2020/12/4)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 315,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "j2iH3z_Zjzk",
+      "title": "【ミオ余てぇてぇ】ミオママにはめちゃくちゃ懐いてるあやめかわ余【大神ミオ/近況報告雑談】",
+      "channel_name": "ぶいてぇちゃんねる",
+      "published_at": null,
+      "duration_seconds": 243,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "l3BPKdEF92g",
+      "title": "【歌詞付き】だから僕は音楽を辞めた(moonlight)・ヨルシカ(yorushika)【百鬼あやめ/歌枠(2020/12/4)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 258,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "l_8DHnJMiVw",
+      "title": "【歌詞付き】高嶺の花子さん(takanenohanakosan)・back number【百鬼あやめ/歌枠(2020/12/4)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 293,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "o7B5RoNJYBI",
+      "title": "【HoloPro】Karaoke Compilation Vol.1",
+      "channel_name": "GUSTI SDY",
+      "published_at": null,
+      "duration_seconds": 2291,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "o8kOZS_khN4",
+      "title": "目を合わせたらグイグイ接近してくるマリン船長に恐怖する百鬼あやめ 【ホロライブ 百鬼あやめ 宝鐘マリン】",
+      "channel_name": "ホロライブ切り抜き速報",
+      "published_at": null,
+      "duration_seconds": 166,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "pRQr9uxS6R0",
+      "title": "【かわ余】もっと大きくなると思ってたのに...!? ○○が想定より小さくてショックを受けるお嬢!!【百鬼あやめ・ホロライブ・切り抜き】",
+      "channel_name": "百鬼あやめMemorysチャンネル",
+      "published_at": null,
+      "duration_seconds": 122,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "puKn5vUi3E8",
+      "title": "Nakiri Ayame doesn't believe Marine when she calls her cute too often [Eng sub]",
+      "channel_name": "LachsBoySubs",
+      "published_at": null,
+      "duration_seconds": 75,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "qxyl6Et_ATo",
+      "title": "【百鬼あやめ】深信著可以長高的鬼神",
+      "channel_name": "阿冷アレイ",
+      "published_at": null,
+      "duration_seconds": 243,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "svF8d6BKwR4",
+      "title": "Ayame Falsely Claims She is 180cm Tall【ENG Sub】【Nakiri Ayame/Hololive】",
+      "channel_name": "Holo Master",
+      "published_at": null,
+      "duration_seconds": 149,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "tsdgYUbdEFA",
+      "title": "【かわ余】あのカードゲームの大会で百鬼あやめが優勝!? お嬢が辞めてしまった訳とは!!【百鬼あやめ・ホロライブ・切り抜き】",
+      "channel_name": "百鬼あやめMemorysチャンネル",
+      "published_at": null,
+      "duration_seconds": 138,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "vG_ZTZ504fg",
+      "title": "【百鬼あやめ】「余の腰から出た音」【ホロライブ 切り抜き】",
+      "channel_name": "はやこじ",
+      "published_at": null,
+      "duration_seconds": 66,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "vh4eMUPHskM",
+      "title": "【かわ余】船長がグイグイ過ぎ⁉ マジ顔でキレる船長に怯えるお嬢!!【百鬼あやめ・ホロライブ・切り抜き】",
+      "channel_name": "百鬼あやめMemorysチャンネル",
+      "published_at": null,
+      "duration_seconds": 216,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "vxqiV8UJMVg",
+      "title": "【百鬼あやめ/百鬼綾目 】直播中的余把身體座直 結果腰卻傳來閃到的聲音????【​​​hololive中文​​​​​​】",
+      "channel_name": "沒有耳膜的烤肉men",
+      "published_at": null,
+      "duration_seconds": 95,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "yPTQd_Eqrfk",
+      "title": "【百鬼あやめ】只要相處的次數不夠多,就會進入傲嬌模式的鬼神【宝鐘マリン】",
+      "channel_name": "無切梨グミ【御奈加板威】",
+      "published_at": null,
+      "duration_seconds": 405,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "zdnbmvw-Nws",
+      "title": "【かわ余】皆はお嬢の変化に気づけるかな?女の子の些細な変化に気づくことは大事!? 【百鬼あやめ・ホロライブ・切り抜き】",
+      "channel_name": "百鬼あやめMemorysチャンネル",
+      "published_at": null,
+      "duration_seconds": 132,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b097",
+  "source_generated_at": "2026-12-14T10:52:00Z"
+}

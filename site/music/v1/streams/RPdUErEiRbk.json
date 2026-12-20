@@ -1,0 +1,433 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "RPdUErEiRbk",
+  "channel_id": "UC5CwaMl1eIgY8h02uZw7u8A",
+  "channel_name": "Hoshimachi Suisei",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠⚠重大告知!?】50万人突破するまで歌い続ける【ホロライブ / 星街すいせい】",
+  "published_at": "2020-09-27T13:11:21Z",
+  "duration_seconds": 3308,
+  "category": "endurance_karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Hoshimachi Suisei"
+  ],
+  "stream_summary_zh_tw": "星街彗星挑戰訂閱數突破 50 萬人的紀念耐久歌回。她在直播中熱唱多首搖滾、動畫與流行金曲，成功於直播途中達成 50 萬訂閱里程碑，並在最後宣布將於 10 月 19 日晚間 21 點舉辦免費 3D YouTube Live 作為重大告知。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 2,
+  "clip_count": 18,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_7b87264d19",
+      "start_seconds": 141,
+      "end_seconds": 331,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Make you happy",
+      "title_canonical": "Make you happy",
+      "original_artist": "NiziU",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "5Y5BvGaGgVM",
+          "title": "【歌詞付き】Make you happy・NiziU【星街すいせい/歌枠(2020/9/27)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 181,
+          "source_start_seconds": 141,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "eHb4ESNAwa0",
+          "title": "【星街すいせい】Make you happy【歌枠/中文字幕】",
+          "channel_name": "Claudia Li [Holo翻譯站]",
+          "published_at": null,
+          "duration_seconds": 188,
+          "source_start_seconds": 141,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_2b9858b2a9",
+      "start_seconds": 336,
+      "end_seconds": 580,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Mela!",
+      "title_canonical": "Mela!",
+      "original_artist": "緑黄色社会",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "MpGghGeiOVQ",
+          "title": "【歌詞付き】Mela!・緑黄色社会(ryokuoushokushakai)【星街すいせい/歌枠(2020/9/27)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 244,
+          "source_start_seconds": 336,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_cfb1db384b",
+      "start_seconds": 590,
+      "end_seconds": 811,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "UNION",
+      "title_canonical": "UNION",
+      "original_artist": "OxT",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "-ggV4A30ujo",
+          "title": "【歌詞付き】UNION・OxT【星街すいせい/歌枠(2020/9/27)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 224,
+          "source_start_seconds": 590,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_10424efe7d",
+      "start_seconds": 953,
+      "end_seconds": 1214,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "たぶん",
+      "title_canonical": "たぶん",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "KxXz3oiRdZ8",
+          "title": "【歌詞付き】たぶん(tabun)・YOASOBI【星街すいせい/歌枠(2020/9/27)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 255,
+          "source_start_seconds": 953,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "jkIVpZHo0js",
+          "title": "【Fanmade MV】YOASOBI's たぶん / tabun - covered by Hoshimachi Suisei",
+          "channel_name": "a chewin gum",
+          "published_at": null,
+          "duration_seconds": 256,
+          "source_start_seconds": 953,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "nb32mybmQsA",
+          "title": "Hoshimachi Suisei - Tabun (たぶん) [Cover] (Congratulations on 500k Subscribers!)",
+          "channel_name": "YELEL",
+          "published_at": null,
+          "duration_seconds": 260,
+          "source_start_seconds": 953,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "yzhlGo6USbg",
+          "title": "【星街すいせい】大概/たぶん【歌枠/中文字幕】",
+          "channel_name": "Claudia Li [Holo翻譯站]",
+          "published_at": null,
+          "duration_seconds": 265,
+          "source_start_seconds": 953,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_80772c0854",
+      "start_seconds": 1244,
+      "end_seconds": 1509,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "飛行艇",
+      "title_canonical": "飛行艇",
+      "original_artist": "King Gnu",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "AGQvdfLPlY0",
+          "title": "【歌詞付き】飛行艇(hikoutei)・King Gnu【星街すいせい/歌枠(2020/9/27)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 261,
+          "source_start_seconds": 1244,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_ecdb9b0361",
+      "start_seconds": 1528,
+      "end_seconds": 1778,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "本能",
+      "title_canonical": "本能",
+      "original_artist": "椎名林檎",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "KQ04QoxjUwM",
+          "title": "【歌詞付き】本能(honnou)・椎名林檎(shiinaringo)【星街すいせい/歌枠(2020/9/27)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 260,
+          "source_start_seconds": 1528,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_6f52deb7f7",
+      "start_seconds": 1895,
+      "end_seconds": 2155,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "言って。",
+      "title_canonical": "言って。",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "fsOR-NQjUXY",
+          "title": "【Romaji lyrics】言って。(itte)・ヨルシカ(yorushika)【HoshimachiSuisei/stream(2020/9/27)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 242,
+          "source_start_seconds": 1895,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_48c61f2dc6",
+      "start_seconds": 2159,
+      "end_seconds": 2488,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Everlasting Guilty Crown",
+      "title_canonical": "Everlasting Guilty Crown",
+      "original_artist": "EGOIST",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_b6678b0567",
+      "start_seconds": 2808,
+      "end_seconds": 3157,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "My Dearest",
+      "title_canonical": "My Dearest",
+      "original_artist": "supercell",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "i7aDLnDvB5s",
+          "title": "Hoshimachi Suisei sings Guilty Crown Opening - My Dearest",
+          "channel_name": "Virtuals Translated",
+          "published_at": null,
+          "duration_seconds": 410,
+          "source_start_seconds": 2808,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "tuhyxY7XENc",
+          "title": "【歌詞付き】My Dearest・supercell【星街すいせい/歌枠(2020/9/27)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 334,
+          "source_start_seconds": 2808,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 2489,
+      "end_seconds": 2794,
+      "title_zh_tw": "突破 50 萬訂閱感言與重大告知",
+      "summary_zh_tw": "星街在演唱完畢後與觀眾一同慶祝頻道突破 50 萬訂閱，並正式宣布 10 月 19 日 21 點將舉辦免費 3D 線上演唱會。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3158,
+      "end_seconds": 3293,
+      "title_zh_tw": "謝幕與感謝",
+      "summary_zh_tw": "唱完安可曲《My Dearest》後再次感謝星詠者們的支持並結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "5L5kNQGJJKA",
+      "title": "【歌詞付き】The Everlasting Guilty Crown・EGOIST【星街すいせい/歌枠(2020/9/27)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 324,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ChO05Vu1ItE",
+      "title": "The moment Hoshimachi Suisei reached 2 million subscribers",
+      "channel_name": "tsurumi Ch.",
+      "published_at": null,
+      "duration_seconds": 66,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Ep5PsAJlkZ4",
+      "title": "【ホロメンとあの頃に戻れる】懐メロシリーズ・Part9〈12年・13年〉",
+      "channel_name": "ホロライブゲーマーズ【切り抜き】",
+      "published_at": null,
+      "duration_seconds": 9898,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "FrxVKdps0Os",
+      "title": "[Hololive][Holostars] Weekly Idol Behavior #14 Sept 21 - Sept 27, 2020",
+      "channel_name": "Ponkotsu Subs",
+      "published_at": null,
+      "duration_seconds": 532,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "WensxYzPSY4",
+      "title": "【ホロメンとあの頃に戻れる】懐メロシリーズ・Part3〈00年・01年〉",
+      "channel_name": "ホロライブゲーマーズ【切り抜き】",
+      "published_at": null,
+      "duration_seconds": 7891,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b104",
+  "source_generated_at": "2026-12-14T11:59:31Z"
+}

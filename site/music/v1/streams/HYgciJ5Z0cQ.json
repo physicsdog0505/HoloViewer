@@ -1,0 +1,364 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "HYgciJ5Z0cQ",
+  "channel_id": "UCp-5t9SrOQwXMU7iIjQfARg",
+  "channel_name": "Ookami Mio",
+  "group": "JP",
+  "member_status": "active",
+  "title": "深夜にまったりウクレレを弾き語り",
+  "published_at": "2021-05-24T16:41:51Z",
+  "duration_seconds": 4842,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Ookami Mio"
+  ],
+  "stream_summary_zh_tw": "本場為大神澪搭配海浪環境音進行的深夜烏克麗麗自彈自唱療癒歌回，共演唱 19 首經典 J-Pop 與抒情名曲，包含 SMAP、南方之星、一青窈、秦基博、無限開關、米津玄師與松任谷由實等代表作，整體氛圍溫柔放鬆。",
+  "track_count": 19,
+  "playable_track_count": 19,
+  "talk_chapter_count": 2,
+  "clip_count": 1,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_f1e955ed2b",
+      "start_seconds": 300,
+      "end_seconds": 497,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夜空ノムコウ",
+      "title_canonical": "夜空ノムコウ",
+      "original_artist": "SMAP",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": "ウクレレ弾き語り",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_ffceb53497",
+      "start_seconds": 541,
+      "end_seconds": 643,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "いとしのエリー",
+      "title_canonical": "いとしのエリー",
+      "original_artist": "サザンオールスターズ",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": "ウクレレ弾き語り",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_fd89b41a7c",
+      "start_seconds": 724,
+      "end_seconds": 953,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハナミズキ",
+      "title_canonical": "ハナミズキ",
+      "original_artist": "一青窈",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": "ウクレレ弾き語り",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_fa2f74e440",
+      "start_seconds": 1056,
+      "end_seconds": 1167,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ひまわりの約束",
+      "title_canonical": "ひまわりの約束",
+      "original_artist": "秦基博",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": "ウクレレ弾き語り",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_04345dd2a7",
+      "start_seconds": 1311,
+      "end_seconds": 1494,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "奏（かなで）",
+      "title_canonical": "奏（かなで）",
+      "original_artist": "スキマスイッチ",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": "ウクレレ弾き語り",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_ab32d8a0fb",
+      "start_seconds": 1547,
+      "end_seconds": 1753,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "3月9日",
+      "title_canonical": "3月9日",
+      "original_artist": "レミオロメン",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": "ウクレレ弾き語り",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_1e7821a915",
+      "start_seconds": 1863,
+      "end_seconds": 2017,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "未来へ",
+      "title_canonical": "未来へ",
+      "original_artist": "Kiroro",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": "ウクレレ弾き語り",
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_356633fbed",
+      "start_seconds": 2128,
+      "end_seconds": 2248,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "君をのせて",
+      "title_canonical": "君をのせて",
+      "original_artist": "井上あずみ",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": "ウクレレ弾き語り",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_68269379c2",
+      "start_seconds": 2304,
+      "end_seconds": 2446,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アイネクライネ",
+      "title_canonical": "アイネクライネ",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": "ウクレレ弾き語り",
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_fd8ff46d97",
+      "start_seconds": 2515,
+      "end_seconds": 2665,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Hello, Again 〜昔からある場所〜",
+      "title_canonical": "Hello, Again 〜昔からある場所〜",
+      "original_artist": "MY LITTLE LOVER",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": "ウクレレ弾き語り",
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_34151fd1a2",
+      "start_seconds": 2740,
+      "end_seconds": 2913,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "チェリー",
+      "title_canonical": "チェリー",
+      "original_artist": "スピッツ",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": "ウクレレ弾き語り",
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_6bd2318fe8",
+      "start_seconds": 3016,
+      "end_seconds": 3122,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ひこうき雲",
+      "title_canonical": "ひこうき雲",
+      "original_artist": "荒井由実",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": "ウクレレ弾き語り",
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_f8b5aa6e41",
+      "start_seconds": 3211,
+      "end_seconds": 3365,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "マリーゴールド",
+      "title_canonical": "マリーゴールド",
+      "original_artist": "あいみょん",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": "ウクレレ弾き語り",
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_97808b4639",
+      "start_seconds": 3557,
+      "end_seconds": 3708,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ひだまりの詩",
+      "title_canonical": "ひだまりの詩",
+      "original_artist": "Le Couple",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": "ウクレレ弾き語り",
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_8b45af73e9",
+      "start_seconds": 3763,
+      "end_seconds": 3918,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "つつみ込むように…",
+      "title_canonical": "つつみ込むように…",
+      "original_artist": "MISIA",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": "ウクレレ弾き語り",
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_7843396677",
+      "start_seconds": 3967,
+      "end_seconds": 4076,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "まちがいさがし",
+      "title_canonical": "まちがいさがし",
+      "original_artist": "菅田将暉",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": "ウクレレ弾き語り",
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_49970a6362",
+      "start_seconds": 4125,
+      "end_seconds": 4271,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "春よ、来い",
+      "title_canonical": "春よ、来い",
+      "original_artist": "松任谷由実",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": "ウクレレ弾き語り",
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_cb8565511a",
+      "start_seconds": 4354,
+      "end_seconds": 4488,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "想い出がいっぱい",
+      "title_canonical": "想い出がいっぱい",
+      "original_artist": "H2O",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": "ウクレレ弾き語り",
+      "clips": []
+    },
+    {
+      "track_index": 19,
+      "song_id": "song_d081b08393",
+      "start_seconds": 4582,
+      "end_seconds": 4697,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Lemon",
+      "title_canonical": "Lemon",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": "ウクレレ弾き語り",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 298,
+      "title_zh_tw": "開場問候與烏克麗麗調音",
+      "summary_zh_tw": "伴隨海浪聲向深夜觀眾問好，進行烏克麗麗調音並準備開始彈唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 4700,
+      "end_seconds": 4841,
+      "title_zh_tw": "結尾感言與晚安道別",
+      "summary_zh_tw": "結束 19 首烏克麗麗彈唱後感謝觀眾陪伴，並溫柔道晚安結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "B4hV-LKwAlw",
+      "title": "Mio噴嚏合集【大神澪】",
+      "channel_name": "ふみ / Fumi",
+      "published_at": null,
+      "duration_seconds": 144,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b080",
+  "source_generated_at": "2026-12-14T10:15:00Z"
+}

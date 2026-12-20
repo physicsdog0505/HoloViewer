@@ -1,0 +1,319 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "Xn-PA_pvIlg",
+  "channel_id": "UCvInZx9h3jC2JzsIzoOebWg",
+  "channel_name": "Shiranui Flare",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】明日も沢山遊ぶために沢山歌うぞ！【ホロライブ/不知火フレア】",
+  "published_at": "2020-09-20T11:14:33Z",
+  "duration_seconds": 3951,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Shiranui Flare"
+  ],
+  "stream_summary_zh_tw": "不知火フレア舉辦的充滿熱情與懷舊氣息的歌枠，接連演唱了〈ignited -イグナイテッド-〉、〈グロウアップ〉、〈地上の星〉、〈太陽曰く燃えよカオス〉、〈Preserved Roses〉、〈ハナミズキ〉與〈君の知らない物語〉等 12 首動畫歌與經典名曲。",
+  "track_count": 12,
+  "playable_track_count": 12,
+  "talk_chapter_count": 2,
+  "clip_count": 6,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_297fedf4ca",
+      "start_seconds": 396,
+      "end_seconds": 573,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ignited -イグナイテッド-",
+      "title_canonical": "ignited -イグナイテッド-",
+      "original_artist": "T.M.Revolution",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_097ec87a0a",
+      "start_seconds": 672,
+      "end_seconds": 835,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "グロウアップ",
+      "title_canonical": "グロウアップ",
+      "original_artist": "Hysteric Blue / Sabao",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_5c5d050f7e",
+      "start_seconds": 912,
+      "end_seconds": 1110,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "はなまるぴっぴはよいこだけ",
+      "title_canonical": "はなまるぴっぴはよいこだけ",
+      "original_artist": "A応P",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_440fc2dfc9",
+      "start_seconds": 1177,
+      "end_seconds": 1424,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "地上の星",
+      "title_canonical": "地上の星",
+      "original_artist": "中島みゆき",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "PPBhxNc6hOo",
+          "title": "【不知火芙蕾雅】空火連動!一起唱的地上之星【Vtuber中文字幕】",
+          "channel_name": "失去推的頻道",
+          "published_at": null,
+          "duration_seconds": 301,
+          "source_start_seconds": 1177,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_dd99a1863e",
+      "start_seconds": 1515,
+      "end_seconds": 1710,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "タッチ",
+      "title_canonical": "タッチ",
+      "original_artist": "岩崎良美",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_80cfb6b917",
+      "start_seconds": 1784,
+      "end_seconds": 1977,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "太陽曰く燃えよカオス",
+      "title_canonical": "太陽曰く燃えよカオス",
+      "original_artist": "後ろから這いより隊G",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_b28bbec828",
+      "start_seconds": 2037,
+      "end_seconds": 2300,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "嵐の中で輝いて",
+      "title_canonical": "嵐の中で輝いて",
+      "original_artist": "米倉千尋",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_ba92129e12",
+      "start_seconds": 2343,
+      "end_seconds": 2573,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "シャルル",
+      "title_canonical": "シャルル",
+      "original_artist": "バルーン (須田景凪)",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_473da4e940",
+      "start_seconds": 2627,
+      "end_seconds": 2835,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Preserved Roses",
+      "title_canonical": "Preserved Roses",
+      "original_artist": "T.M.Revolution × 水樹奈々",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_70cefb2415",
+      "start_seconds": 2915,
+      "end_seconds": 3160,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ハヤテのごとく!",
+      "title_canonical": "ハヤテのごとく!",
+      "original_artist": "KOTOKO",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_fd89b41a7c",
+      "start_seconds": 3207,
+      "end_seconds": 3506,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ハナミズキ",
+      "title_canonical": "ハナミズキ",
+      "original_artist": "一青窈",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "IOEqfQx-4lI",
+          "title": "HOLO QUIZ!Who sings this? 【ハナミズキ】",
+          "channel_name": "ふみ / Fumi",
+          "published_at": null,
+          "duration_seconds": 283,
+          "source_start_seconds": 3207,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "uJ4kFXGlqOU",
+          "title": "ハナミズキ限定 hololive聽歌猜人【第五回】",
+          "channel_name": "ふみ / Fumi",
+          "published_at": null,
+          "duration_seconds": 283,
+          "source_start_seconds": 3207,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_48050c149b",
+      "start_seconds": 3547,
+      "end_seconds": 3885,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "君の知らない物語",
+      "title_canonical": "君の知らない物語",
+      "original_artist": "supercell",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 396,
+      "title_zh_tw": "開場問候與歌枠準備",
+      "summary_zh_tw": "不知火フレア與觀眾問候，聊到明天有許多遊玩行程，今晚要盡情唱歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3506,
+      "end_seconds": 3547,
+      "title_zh_tw": "聯動預告",
+      "summary_zh_tw": "預告隔天晚間 8 點在船長頻道的 3D 聯動直播。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "FILUfK-1Ybs",
+      "title": "【歌枠】格好いい地上の星から一人二役シャルルまでダイジェスト【不知火フレア】",
+      "channel_name": "ERAN",
+      "published_at": null,
+      "duration_seconds": 136,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ilTKvWTh9Tk",
+      "title": "Shiranui Flare - Love Destiny [Sub Español/Romaji] [Hololive] [Vtuber]",
+      "channel_name": "Proyecto Darkness subs",
+      "published_at": null,
+      "duration_seconds": 274,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "jY-JmoUb8Ys",
+      "title": "Other Hololive Idols go SHUBA SHUBA SHUBA SHUBA - featuring Choco, Rushia, Coco, Aqua & Flare (pt1?)",
+      "channel_name": "Rice Bowl Ch.",
+      "published_at": null,
+      "duration_seconds": 50,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b104",
+  "source_generated_at": "2026-12-14T12:00:00Z"
+}

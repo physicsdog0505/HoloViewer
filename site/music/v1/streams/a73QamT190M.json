@@ -1,0 +1,401 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "a73QamT190M",
+  "channel_id": "UCdn5BQ06XqgXoAxIhbqw5Rg",
+  "channel_name": "Shirakami Fubuki",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】今年最後の歌枠もやはりのんびり歌っていきます。【ホロライブ/白上フブキ】",
+  "published_at": "2022-12-30T13:26:24Z",
+  "duration_seconds": 4526,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Shirakami Fubuki"
+  ],
+  "stream_summary_zh_tw": "白上フブキ 2022 年歲末最後一場個人歌回，身穿久違的新年和服登場，悠閒演唱「可愛くてごめん」「だいしきゅーだいしゅき」「KICK BACK」「夜空ノムコウ」及「いろはにほへっと あやふぶみ」組合原創曲等 10 首歌曲，尾聲展示單眼遮蓋髮型與圓眼鏡配件並預告跨年行程。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 3,
+  "clip_count": 14,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_e10ff894cb",
+      "start_seconds": 462,
+      "end_seconds": 668,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "可愛くてごめん",
+      "title_canonical": "可愛くてごめん",
+      "original_artist": "HoneyWorks",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "18bhmn0o-bU",
+          "title": "細かすぎるリレー合唱 可愛くてごめん【ホロライブ切り抜き(白上フブキ/夏色まつり/湊あくあ/紫咲シオン/猫又おかゆ/IRyS)】",
+          "channel_name": "Another One",
+          "published_at": null,
+          "duration_seconds": 218,
+          "source_start_seconds": 462,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_f61e63015c",
+      "start_seconds": 957,
+      "end_seconds": 1035,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "だいしきゅーだいしゅき",
+      "title_canonical": "だいしきゅーだいしゅき",
+      "original_artist": "femme fatale",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_20d6a25e73",
+      "start_seconds": 1167,
+      "end_seconds": 1345,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヴィーナスとジーザス",
+      "title_canonical": "ヴィーナスとジーザス",
+      "original_artist": "やくしまるえつこ",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_88e46e15b4",
+      "start_seconds": 1490,
+      "end_seconds": 1735,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "砕月 (We Are Japanese Goblin)",
+      "title_canonical": "砕月 (We Are Japanese Goblin)",
+      "original_artist": "ビートまりお / COOL&CREATE",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": "無伴奏清唱",
+      "clips": [
+        {
+          "clip_video_id": "zKjL9mKhntU",
+          "title": "WE ARE JAPANESE GOBLIN 후부키 리믹스 2022ver(?)",
+          "channel_name": "여우무침",
+          "published_at": null,
+          "duration_seconds": 55,
+          "source_start_seconds": 1490,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_483f2df354",
+      "start_seconds": 1881,
+      "end_seconds": 2005,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "地球最後の告白を",
+      "title_canonical": "地球最後の告白を",
+      "original_artist": "kemu",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": "僅演唱第一段",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_0029f1c9e8",
+      "start_seconds": 2108,
+      "end_seconds": 2265,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "KICK BACK",
+      "title_canonical": "KICK BACK",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "7NfwKSbe7AU",
+          "title": "뭔가 이상한 후부키의 \"KICK BACK\" [ 홀로라이브 / 시라카미 후부키 ]",
+          "channel_name": "여우무침",
+          "published_at": null,
+          "duration_seconds": 37,
+          "source_start_seconds": 2108,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_f1e955ed2b",
+      "start_seconds": 2384,
+      "end_seconds": 2670,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夜空ノムコウ",
+      "title_canonical": "夜空ノムコウ",
+      "original_artist": "SMAP",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": "+3 key",
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_61c2a8e314",
+      "start_seconds": 2840,
+      "end_seconds": 2990,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "チューリングラブ",
+      "title_canonical": "チューリングラブ",
+      "original_artist": "ナナヲアカリ feat. Sou",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_ab2daf0b3a",
+      "start_seconds": 3168,
+      "end_seconds": 3420,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "鬼灯日和",
+      "title_canonical": "鬼灯日和",
+      "original_artist": "いろはにほへっと あやふぶみ",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_fc7a217228",
+      "start_seconds": 3600,
+      "end_seconds": 3825,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "恋情詩",
+      "title_canonical": "恋情詩",
+      "original_artist": "いろはにほへっと あやふぶみ",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "PC5yZ-qTWUo",
+          "title": "恋情詩歌裏話をする白上フブキ【白上フブキホロライブ切り抜き】",
+          "channel_name": "ほろこれ[ホロライブ切り抜き]",
+          "published_at": null,
+          "duration_seconds": 63,
+          "source_start_seconds": 3600,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 458,
+      "title_zh_tw": "開場問候、和服登場與選曲測試",
+      "summary_zh_tw": "以和服造型登場向すこん部打招呼，提到聖誕歌枠リレー時間不夠唱「可愛くてごめん」，測試伴奏音量後正式開唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 672,
+      "end_seconds": 952,
+      "title_zh_tw": "回音關閉設定與曲後感想",
+      "summary_zh_tw": "說明今日不開回音以免伴奏產生澡堂／KTV 包廂感，笑稱用ホワイトブリニャン聲線唱起來會更做作。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 3900,
+      "end_seconds": 4526,
+      "title_zh_tw": "新年和服造型展示、眼鏡配件與歲末道別",
+      "summary_zh_tw": "睽違許久在直播中詳細展示和服衣裝、單眼遮蓋髮型與文學少女風圓眼鏡配件，最後說明隔日將參與年末特別節目與成員跨年，向大家送上歲末祝福。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "1tl7OplqUqk",
+      "title": "3個字  超級可愛|【ホロライブ / Hololive】【白上フブキ / 白上吹雪】",
+      "channel_name": "亥華です",
+      "published_at": null,
+      "duration_seconds": 224,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "2FsblaQ7ztQ",
+      "title": "ホワブリに脱獄され神父様で懺悔をし、聖夜を満喫して蕎麦をすすって新年へと差し掛かる、見所満載の2022年12月の白上フブキさん振り返り【白上フブキ/切り抜き/ホロライブ】",
+      "channel_name": "ホロのすこんな切り抜き部【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 920,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "7KhSwynb5bs",
+      "title": "お風呂配信みたいになるフブちゃんのエコーW【白上フブキ/shirakamifubuki/ホロライブ/切り抜き】#shorts",
+      "channel_name": "ホロライブ切り抜き【hololive cutout】",
+      "published_at": null,
+      "duration_seconds": 46,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "8mfY4ktnwVM",
+      "title": "【白上フブキ】破壊力抜群の音響やアカペラにメン限でも見れなかった見た目チェンジで、すこん部を終始ドキドキさせてやまない晴れ着で舞い降りた白上さん【切り抜き/ホロライブ】",
+      "channel_name": "ホロのすこんな切り抜き部【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 218,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "9EyoReGKqP8",
+      "title": "ふぶちゃんのお正月衣装が可愛すぎる!【白上フブキ/shirakamifubuki/ホロライブ/切り抜き】#shorts",
+      "channel_name": "ホロライブ切り抜き【hololive cutout】",
+      "published_at": null,
+      "duration_seconds": 21,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Q2YcTqxK3nA",
+      "title": "마린:\"그야 물론 엣찌한 짓들을...\" [홀로라이브/호쇼 마린]",
+      "channel_name": "여우무침",
+      "published_at": null,
+      "duration_seconds": 93,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "n7N1ePPTpl4",
+      "title": "お正月衣装で色々な髪型を披露してくれるフブちゃん【白上フブキ /ホロライブ切り抜き】",
+      "channel_name": "Ch. MEMO CLIP",
+      "published_at": null,
+      "duration_seconds": 485,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "sxQj9k6LMXA",
+      "title": "最新のお正月verを披露し可愛さが限界突破した白上フブキ【ホロライブ/切り抜き】",
+      "channel_name": "VTuber速報",
+      "published_at": null,
+      "duration_seconds": 195,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "y7CtHqV-XWs",
+      "title": "白上吹雪的正月衣裝模組更新!【hololive中文字幕精華】",
+      "channel_name": "えりっくEric",
+      "published_at": null,
+      "duration_seconds": 241,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "yJeamvcGtpI",
+      "title": "好久不見的正月衣裝!圓眼鏡、齊瀏海、居然還有FubuMio貼貼?|【ホロライブ/Hololive】【白上フブキ/白上吹雪】",
+      "channel_name": "Noki_ch.",
+      "published_at": null,
+      "duration_seconds": 227,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b030",
+  "source_generated_at": "2026-12-14T11:25:00Z"
+}

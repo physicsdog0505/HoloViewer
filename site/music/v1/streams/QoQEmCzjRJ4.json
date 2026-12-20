@@ -1,0 +1,284 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "QoQEmCzjRJ4",
+  "channel_id": "UC1iA6_NT4mtAcIII6ygrvCw",
+  "channel_name": "Todoroki Hajime",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【歌枠】歌うぜるんるーん！【轟はじめ/ReGLOSS】＃hololiveDEV_IS",
+  "published_at": "2023-10-17T12:07:46Z",
+  "duration_seconds": 3788,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Todoroki Hajime"
+  ],
+  "stream_summary_zh_tw": "轟はじめ的個人歌回，久違地換上新房間背景開唱。本次選曲以充滿熱血與活力的經典動畫歌曲為主，包含《光之美少女》、《七龍珠超》、《幸運星》、《迴轉企鵝罐》與《化物語》等作品名曲，最後由觀眾投票選出〈戀愛循環〉作為安可壓軸。",
+  "track_count": 8,
+  "playable_track_count": 8,
+  "talk_chapter_count": 9,
+  "clip_count": 4,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_7e43ee162f",
+      "start_seconds": 190,
+      "end_seconds": 421,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "DANZEN! ふたりはプリキュア (Ver. Max Heart)",
+      "title_canonical": "DANZEN! ふたりはプリキュア (Ver. Max Heart)",
+      "original_artist": "五條真由美",
+      "singers": [
+        "Todoroki Hajime"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_ab5df6e50f",
+      "start_seconds": 775,
+      "end_seconds": 1002,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "気まぐれロマンティック",
+      "title_canonical": "気まぐれロマンティック",
+      "original_artist": "いきものがかり",
+      "singers": [
+        "Todoroki Hajime"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_2c4da3a778",
+      "start_seconds": 1148,
+      "end_seconds": 1412,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Don't say \"lazy\"",
+      "title_canonical": "Don't say \"lazy\"",
+      "original_artist": "桜高軽音部",
+      "singers": [
+        "Todoroki Hajime"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_4d40c693a5",
+      "start_seconds": 1590,
+      "end_seconds": 1820,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "限界突破×サバイバー",
+      "title_canonical": "限界突破×サバイバー",
+      "original_artist": "氷川きよし",
+      "singers": [
+        "Todoroki Hajime"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_c874113f7a",
+      "start_seconds": 2072,
+      "end_seconds": 2342,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "もってけ!セーラーふく",
+      "title_canonical": "もってけ!セーラーふく",
+      "original_artist": "泉こなた・柊かがみ・柊つかさ・高良みゆき",
+      "singers": [
+        "Todoroki Hajime"
+      ],
+      "version_note": "此前曾於 32:10 試唱一小段後重新開始完整演唱",
+      "clips": [
+        {
+          "clip_video_id": "zvk-O_LjDv8",
+          "title": "【轟一】番長說唱系列\"もってけ!セーラーふく\"(幸運☆星)雙字幕🐧⚡【Hololive/ホロライブ/ReGLOSS/轟はじめ】 | 渣翻譯Vtuber | 歌曲翻譯剪輯",
+          "channel_name": "R.P.S. Channel",
+          "published_at": null,
+          "duration_seconds": 266,
+          "source_start_seconds": 2072,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_6dbeb0d032",
+      "start_seconds": 2483,
+      "end_seconds": 2862,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "少年よ我に帰れ",
+      "title_canonical": "少年よ我に帰れ",
+      "original_artist": "やくしまるえつこメトロオーケストラ",
+      "singers": [
+        "Todoroki Hajime"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_9e8449f798",
+      "start_seconds": 3004,
+      "end_seconds": 3268,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "BLACK CHERRY",
+      "title_canonical": "BLACK CHERRY",
+      "original_artist": "Acid Black Cherry",
+      "singers": [
+        "Todoroki Hajime"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_4bdd38ed74",
+      "start_seconds": 3445,
+      "end_seconds": 3698,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "恋愛サーキュレーション",
+      "title_canonical": "恋愛サーキュレーション",
+      "original_artist": "千石撫子 (花澤香菜)",
+      "singers": [
+        "Todoroki Hajime"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 88,
+      "end_seconds": 189,
+      "title_zh_tw": "開場問候與房間背景介紹",
+      "summary_zh_tw": "向觀眾打招呼、展示房間背景並測試麥克風與音源延遲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 422,
+      "end_seconds": 774,
+      "title_zh_tw": "音訊設定調整與選曲方向閒聊",
+      "summary_zh_tw": "確認聲音同步狀況、聊聊光之美少女回憶，並重啟音樂軟體準備下一首。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1003,
+      "end_seconds": 1147,
+      "title_zh_tw": "歌單風格討論與喝水休息",
+      "summary_zh_tw": "提到今天偏重熱血動畫歌，並提醒觀眾補充水分。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1413,
+      "end_seconds": 1589,
+      "title_zh_tw": "聊哥哥彈吉他的回憶與準備下首",
+      "summary_zh_tw": "分享小時候聽到哥哥反覆練吉他的趣事，隨後準備演唱《七龍珠超》主題曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1821,
+      "end_seconds": 2071,
+      "title_zh_tw": "《七龍珠》感想與水手服試唱重開",
+      "summary_zh_tw": "聊《七龍珠超》片頭曲的熱血感，並在試唱〈拿去吧！水手服〉遇到延遲後重新對拍開唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2343,
+      "end_seconds": 2482,
+      "title_zh_tw": "喉嚨狀況與制服話題",
+      "summary_zh_tw": "笑稱唱完快歌喉嚨快不行了，聊起學生時期穿西裝制服的經驗。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 2863,
+      "end_seconds": 3003,
+      "title_zh_tw": "長曲挑戰感想與切換抒情氛圍",
+      "summary_zh_tw": "開心終於找到〈少年よ我に帰れ〉的伴奏音檔，預告接下來轉換氣氛。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 3269,
+      "end_seconds": 3444,
+      "title_zh_tw": "媽媽車上播放的歌曲回憶與最終曲投票",
+      "summary_zh_tw": "分享小時候搭媽媽的車常聽 Acid Black Cherry，並讓觀眾在兩首候選曲中挑選壓軸曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 3699,
+      "end_seconds": 3788,
+      "title_zh_tw": "謝幕與感謝 Super Chat",
+      "summary_zh_tw": "感謝觀眾收聽與支持，預告隔天將會開雜談台並道別。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "B-D72y_CTRU",
+      "title": "お部屋の窓にガラスが着いているが不安になってしまう番長【ホロライブ切り抜き/轟はじめ】",
+      "channel_name": "ばんきちゃ【ホロライブ 轟はじめ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 182,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "hJ7GqBjBX9o",
+      "title": "番長嘗試跟歌詞對話真的超級可愛#hololive #vtuber中文 #regloss #轟はじめ",
+      "channel_name": "lol HotDog",
+      "published_at": null,
+      "duration_seconds": 50,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "iIjmntcN2-I",
+      "title": "【hololiveDEV_IS】ReGLOSS歌枠メドレー誰が好き?【ホロライブ/切り抜き】#shors",
+      "channel_name": "名無し",
+      "published_at": null,
+      "duration_seconds": 61,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b011",
+  "source_generated_at": "2026-12-14T08:00:00Z"
+}

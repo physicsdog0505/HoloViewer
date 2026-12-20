@@ -1,0 +1,560 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "Hd7jLinwSwg",
+  "channel_id": "UCt9H_RpQzhxzlyBxFqrdHqA",
+  "channel_name": "Fuwawa Abyssgard / Mococo Abyssgard",
+  "group": "EN",
+  "member_status": "active",
+  "title": "【ADVENT KARAOKE OFF-COLLAB】just jammin' to our 1st anniversary 🐾 #holoAdvent【ANNOUNCEMENT】",
+  "published_at": "2024-07-26T02:56:03Z",
+  "duration_seconds": 6852,
+  "category": "collab_karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "partial_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "FUWAMOCO",
+    "Shiori Novella",
+    "Koseki Bijou",
+    "Nerissa Ravencroft"
+  ],
+  "stream_summary_zh_tw": "hololive English -Advent- 全員首次線下連動慶祝一週年歌回，已確認收錄 14 首動畫、Vocaloid 與原創曲，另有 1 首曲目未確認。",
+  "track_count": 14,
+  "playable_track_count": 14,
+  "talk_chapter_count": 3,
+  "clip_count": 18,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_be9132c6fa",
+      "start_seconds": 580,
+      "end_seconds": 836,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "残酷な天使のテーゼ",
+      "title_canonical": "残酷な天使のテーゼ",
+      "original_artist": "高橋洋子",
+      "singers": [
+        "FUWAMOCO",
+        "Shiori Novella",
+        "Koseki Bijou",
+        "Nerissa Ravencroft"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_a60f25e5e5",
+      "start_seconds": 1008,
+      "end_seconds": 1162,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Bling-Bang-Bang-Born",
+      "title_canonical": "Bling-Bang-Bang-Born",
+      "original_artist": "Creepy Nuts",
+      "singers": [
+        "FUWAMOCO",
+        "Shiori Novella",
+        "Koseki Bijou",
+        "Nerissa Ravencroft"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_df6422225b",
+      "start_seconds": 1333,
+      "end_seconds": 1539,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "unravel",
+      "title_canonical": "unravel",
+      "original_artist": "TK from 凛として時雨",
+      "singers": [
+        "FUWAMOCO",
+        "Shiori Novella",
+        "Koseki Bijou",
+        "Nerissa Ravencroft"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_f59aff16ae",
+      "start_seconds": 1737,
+      "end_seconds": 1946,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "PONPONPON",
+      "title_canonical": "PONPONPON",
+      "original_artist": "きゃりーぱみゅぱみゅ",
+      "singers": [
+        "FUWAMOCO",
+        "Shiori Novella",
+        "Koseki Bijou",
+        "Nerissa Ravencroft"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_678b1d4702",
+      "start_seconds": 2126,
+      "end_seconds": 2394,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "RIDE ON TIME",
+      "title_canonical": "RIDE ON TIME",
+      "original_artist": "山下達郎",
+      "singers": [
+        "FUWAMOCO",
+        "Shiori Novella",
+        "Koseki Bijou",
+        "Nerissa Ravencroft"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_0b407a6c74",
+      "start_seconds": 2550,
+      "end_seconds": 2806,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ワールドイズマイン",
+      "title_canonical": "ワールドイズマイン",
+      "original_artist": "supercell feat. 初音ミク",
+      "singers": [
+        "FUWAMOCO",
+        "Shiori Novella",
+        "Koseki Bijou",
+        "Nerissa Ravencroft"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_a3bffa7d2a",
+      "start_seconds": 2989,
+      "end_seconds": 3241,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "コネクト",
+      "title_canonical": "コネクト",
+      "original_artist": "ClariS",
+      "singers": [
+        "FUWAMOCO",
+        "Shiori Novella",
+        "Koseki Bijou",
+        "Nerissa Ravencroft"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_23780c5971",
+      "start_seconds": 3325,
+      "end_seconds": 3592,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "炉心融解",
+      "title_canonical": "炉心融解",
+      "original_artist": "iroha(sasaki) feat. 鏡音リン",
+      "singers": [
+        "FUWAMOCO",
+        "Shiori Novella",
+        "Koseki Bijou",
+        "Nerissa Ravencroft"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_7ad6384a43",
+      "start_seconds": 3774,
+      "end_seconds": 3966,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "バラライカ",
+      "title_canonical": "バラライカ",
+      "original_artist": "月島きらり starring 久住小春",
+      "singers": [
+        "FUWAMOCO",
+        "Shiori Novella",
+        "Koseki Bijou",
+        "Nerissa Ravencroft"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "8F1-uT3FhH8",
+          "title": "何故かバラライカの替え歌をご存じなフワモコとシオリン【ホロライブ切り抜き/フワモコ/ネリッサ/シオリ/ビジュー】",
+          "channel_name": "たー【ホロライブわいわい切り抜きch】",
+          "published_at": null,
+          "duration_seconds": 97,
+          "source_start_seconds": 3774,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_ba4d6d9abd",
+      "start_seconds": 4104,
+      "end_seconds": 4370,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "素敵だね",
+      "title_canonical": "素敵だね",
+      "original_artist": "RIKKI",
+      "singers": [
+        "FUWAMOCO",
+        "Shiori Novella",
+        "Koseki Bijou",
+        "Nerissa Ravencroft"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_fc78061842",
+      "start_seconds": 4553,
+      "end_seconds": 4820,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "恋愛サーキュレーション",
+      "title_canonical": "恋愛サーキュレーション",
+      "original_artist": "千石撫子",
+      "singers": [
+        "FUWAMOCO",
+        "Shiori Novella",
+        "Koseki Bijou",
+        "Nerissa Ravencroft"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_bcd481d6c0",
+      "start_seconds": 4943,
+      "end_seconds": 5210,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Stellar Stellar",
+      "title_canonical": "Stellar Stellar",
+      "original_artist": "星街すいせい",
+      "singers": [
+        "FUWAMOCO",
+        "Shiori Novella",
+        "Koseki Bijou",
+        "Nerissa Ravencroft"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_3ab5b8ed19",
+      "start_seconds": 5750,
+      "end_seconds": 6063,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Sticking Out Your Gyatt for Nerizzler",
+      "title_canonical": "Biboo Tax",
+      "original_artist": "Koseki Bijou",
+      "singers": [
+        "FUWAMOCO",
+        "Shiori Novella",
+        "Koseki Bijou",
+        "Nerissa Ravencroft"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_37e2eacd09",
+      "start_seconds": 6350,
+      "end_seconds": 6572,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Rebellion",
+      "title_canonical": "Rebellion",
+      "original_artist": "hololive English -Advent-",
+      "singers": [
+        "FUWAMOCO",
+        "Shiori Novella",
+        "Koseki Bijou",
+        "Nerissa Ravencroft"
+      ],
+      "version_note": "安可曲",
+      "clips": [
+        {
+          "clip_video_id": "4WH1m2GtTEE",
+          "title": "Adventのみんなからいじられ、配信から抜けようとするネリッサ【ホロライブ切り抜き/フワモコ/ネリッサ/シオリ/ビジュー】",
+          "channel_name": "たー【ホロライブわいわい切り抜きch】",
+          "published_at": null,
+          "duration_seconds": 82,
+          "source_start_seconds": 6350,
+          "attach_type": "track",
+          "track_index": 14,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "DAeLNDyL4OI",
+          "title": "Nerissa keeps getting bullied by Advent and she wants to report them to Yagoo",
+          "channel_name": "Fuyukai Clip",
+          "published_at": null,
+          "duration_seconds": 61,
+          "source_start_seconds": 6350,
+          "attach_type": "track",
+          "track_index": 14,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "Eq91IGkKMKo",
+          "title": "Nerissa Suddenly Speaks German IRL, Confuses Advent, Gets Bullied and Leaves Stream 【Hololive EN】",
+          "channel_name": "HoloSimper Ch.",
+          "published_at": null,
+          "duration_seconds": 110,
+          "source_start_seconds": 6350,
+          "attach_type": "track",
+          "track_index": 14,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "gL5hBlpinQY",
+          "title": "𝗕𝗶𝗯𝗼𝗼 𝗧𝗿𝗶𝗴𝗴𝗲𝗿𝘀 𝗙𝘂𝘄𝗮𝘄𝗮 𝗕𝘆 𝗦𝗮𝘆𝗶𝗻𝗴 𝗧𝗵𝗶𝘀 [𝗔𝗱𝘃𝗲𝗻𝘁 𝗙𝗶𝗿𝘀𝘁 𝗢𝗳𝗳-𝗖𝗼𝗹𝗹𝗮𝗯 𝗞𝗮𝗿𝗮𝗼𝗸𝗲]",
+          "channel_name": "RisaKura Rsws Ch.",
+          "published_at": null,
+          "duration_seconds": 162,
+          "source_start_seconds": 6350,
+          "attach_type": "track",
+          "track_index": 14,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "tzRUAJYq5fM",
+          "title": "Bijou有王冠是公主,那麼Moco醬呢? 我有髮箍...【Advent 烤肉】",
+          "channel_name": "逃獄後的日常",
+          "published_at": null,
+          "duration_seconds": 89,
+          "source_start_seconds": 6350,
+          "attach_type": "track",
+          "track_index": 14,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "vXUQ2z3xx08",
+          "title": "【ホロライブ切り抜き】デビュー1周年記念歌枠の選曲が予想外すぎるholoAdvent【ホロライブEN】",
+          "channel_name": "初風",
+          "published_at": null,
+          "duration_seconds": 123,
+          "source_start_seconds": 6350,
+          "attach_type": "track",
+          "track_index": 14,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 580,
+      "title_zh_tw": "",
+      "summary_zh_tw": "",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 6160,
+      "end_seconds": 6350,
+      "title_zh_tw": "",
+      "summary_zh_tw": "",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 6572,
+      "end_seconds": 6852,
+      "title_zh_tw": "",
+      "summary_zh_tw": "",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "5bRV-T4Chw0",
+      "title": "Biboo's 𝐒𝐄𝐍𝐒𝐔𝐀𝐋 𝐕𝐎𝐈𝐂𝐄 Caught Mococo Off Guard 【HololiveEN】",
+      "channel_name": "Sashimi Clips",
+      "published_at": null,
+      "duration_seconds": 47,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "JEtwWSj3fHU",
+      "title": "Biboo's growling in Unravel, Nerissa needs Mogojyan to tell her something【Hololive / HoloAdvent】",
+      "channel_name": "Orenji Jusu",
+      "published_at": null,
+      "duration_seconds": 72,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "N3zOMVC2_zM",
+      "title": "STICKING OUT YOUR GYATT FOR NERIZZLER (HoloAdvent Version)",
+      "channel_name": "Nina Singson",
+      "published_at": null,
+      "duration_seconds": 373,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Tm_QZjxf0lE",
+      "title": "Biboo's PON impressed everyone during their trip [FuwaMoco/Advent] [EngSub]",
+      "channel_name": "Yabaii Ch.",
+      "published_at": null,
+      "duration_seconds": 89,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Vkn7WpMUsvU",
+      "title": "*Advent Singing The Cruel Angel's Thesis* Shiori :   [Shiori Novella]",
+      "channel_name": "Dvlprm",
+      "published_at": null,
+      "duration_seconds": 76,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "VsYMSBgvg8o",
+      "title": "線下歌回時成員們在聞Nerissa的味道結果瞬間變成霸凌現場了?【FuwaMoco Bijou Shiori Nerissa】【Hololive 中文】",
+      "channel_name": "小恐龍烤肉屋【Vtuber中文精華】",
+      "published_at": null,
+      "duration_seconds": 102,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "WUY8kTQkFGE",
+      "title": "Nerissa Accidentally HIT Biboo IRL 【HololiveEN】",
+      "channel_name": "Sashimi Clips",
+      "published_at": null,
+      "duration_seconds": 43,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "bVsyxLWlqOI",
+      "title": "Fuwamoco and Shiori know a different version of this song - Yaranaika",
+      "channel_name": "ShiroClips Ch.",
+      "published_at": null,
+      "duration_seconds": 77,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ojsv5QdOB3o",
+      "title": "Best Of Fuwamoco - JULY",
+      "channel_name": "Hota Ch •",
+      "published_at": null,
+      "duration_seconds": 1907,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "rHj65zLIeWY",
+      "title": "Biboo到底在日本跌倒了多少次?Calli擔心Biboo會死掉w【Bijou/FUWAMOCO/Shiori /Nerissa】【hololive-EN】【中英字幕】",
+      "channel_name": "DD烤肉MAN",
+      "published_at": null,
+      "duration_seconds": 176,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "zDJLaTJIOPU",
+      "title": "Shiori's song hint breaks Nerissa - Off-collab Karaoke【Shiori Novella / HololiveEN】",
+      "channel_name": "NuruNuru Clips",
+      "published_at": null,
+      "duration_seconds": 60,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w3-b013",
+  "source_generated_at": "2026-12-14T04:40:00Z"
+}

@@ -1,0 +1,244 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "tKGjrJy6Ic8",
+  "channel_id": "UCDqI2jOz0weumE8s7paEk6g",
+  "channel_name": "Robocosan",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【 縦型/歌枠】NO21.春を最近感じまして🌸🎤ろぼめろでぃ～ Midnight RBmelody  🎶 【ホロライブ/ ロボ子さん #ろぼめろでぃ】",
+  "published_at": "2026-03-21T15:21:30Z",
+  "duration_seconds": 4461,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Robocosan"
+  ],
+  "stream_summary_zh_tw": "蘿蔔子深夜直式歌回《ろぼめろでぃ～》，以近期感受到春天氣息為題，選唱《ハナミズキ》、《One Love》、《115万キロのフィルム》、原創曲《コトノハ》與《スイーツパレード》等 11 首曲目。",
+  "track_count": 11,
+  "playable_track_count": 11,
+  "talk_chapter_count": 3,
+  "clip_count": 1,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_fd89b41a7c",
+      "start_seconds": 374,
+      "end_seconds": 665,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハナミズキ",
+      "title_canonical": "ハナミズキ",
+      "original_artist": "一青窈",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_5aa90c05bc",
+      "start_seconds": 825,
+      "end_seconds": 902,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "One Love",
+      "title_canonical": "One Love",
+      "original_artist": "嵐",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_ef0ac4e99d",
+      "start_seconds": 1053,
+      "end_seconds": 1260,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "115万キロのフィルム",
+      "title_canonical": "115万キロのフィルム",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_09e1faec1b",
+      "start_seconds": 1364,
+      "end_seconds": 1552,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "丸の内サディスティック",
+      "title_canonical": "丸の内サディスティック",
+      "original_artist": "椎名林檎",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_275a00d7a8",
+      "start_seconds": 1620,
+      "end_seconds": 1865,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ぎゅっと。",
+      "title_canonical": "ぎゅっと。",
+      "original_artist": "もさを。",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_0155dd2d8b",
+      "start_seconds": 2173,
+      "end_seconds": 2378,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ドナーソング",
+      "title_canonical": "ドナーソング",
+      "original_artist": "れるりり",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_be996bac3b",
+      "start_seconds": 2474,
+      "end_seconds": 2735,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "みちしるべ",
+      "title_canonical": "みちしるべ",
+      "original_artist": "茅原実里",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_371ee7add2",
+      "start_seconds": 2966,
+      "end_seconds": 3200,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "コトノハ",
+      "title_canonical": "コトノハ",
+      "original_artist": "ロボ子さん",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_20d6a25e73",
+      "start_seconds": 3294,
+      "end_seconds": 3460,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヴィーナスとジーザス",
+      "title_canonical": "ヴィーナスとジーザス",
+      "original_artist": "やくしまるえつこ",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_709f2cdbd4",
+      "start_seconds": 3530,
+      "end_seconds": 3755,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "プラチナ",
+      "title_canonical": "プラチナ",
+      "original_artist": "坂本真綾",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_ae00b86d98",
+      "start_seconds": 3776,
+      "end_seconds": 4010,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "スイーツパレード",
+      "title_canonical": "スイーツパレード",
+      "original_artist": "花澤香菜",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 370,
+      "title_zh_tw": "深夜開場與春意雜談",
+      "summary_zh_tw": "與觀眾聊起春天的氣息並展開深夜歌回。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1870,
+      "end_seconds": 2170,
+      "title_zh_tw": "中場休息與聊天室互動",
+      "summary_zh_tw": "回應觀眾留言並分享生活近況。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 4015,
+      "end_seconds": 4460,
+      "title_zh_tw": "結尾道晚安",
+      "summary_zh_tw": "感謝深夜收聽並向觀眾道晚安。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "6Jz_kugEHAM",
+      "title": "聽說你各位很想聽蘿蔔子唱歌?蘿蔔子知道了!只要喉嚨狀況OK,歌回就會盡量照常開的。蘿蔔子：以前有時候晚上要打電動就沒辦法唱歌了,所以以後...【蘿蔔子/ロボ子/ROBOCO】【HOLOLIVE中文】",
+      "channel_name": "【時坂】高性能ロボ子烤肉店【復健模式】",
+      "published_at": null,
+      "duration_seconds": 91,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w1-b014",
+  "source_generated_at": "2026-12-13T18:31:29Z"
+}

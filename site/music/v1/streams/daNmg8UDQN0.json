@@ -1,0 +1,275 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "daNmg8UDQN0",
+  "channel_id": "UCFTLzh12_nrtzqBPsTCqenA",
+  "channel_name": "Aki Rosenthal",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】33万人ありがとう！Sing streaming【Hololive/アキロゼ】",
+  "published_at": "2020-11-17T16:55:05Z",
+  "duration_seconds": 9421,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Aki Rosenthal"
+  ],
+  "stream_summary_zh_tw": "亞綺・羅森塔爾慶祝 YouTube 訂閱數突破 33 萬人的感謝歌回。直播中演唱了六首經典動畫與流行抒情曲目，包含《夜に駆ける》、《炎》與壓軸獻唱的《First Love》，曲間並穿插與觀眾的輕鬆雜談及合作活動告知。",
+  "track_count": 6,
+  "playable_track_count": 6,
+  "talk_chapter_count": 2,
+  "clip_count": 10,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_5a2c63ecbb",
+      "start_seconds": 1038,
+      "end_seconds": 1300,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夜に駆ける",
+      "title_canonical": "夜に駆ける",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "Y1gGy8cpVMU",
+          "title": "Aki Rosenthal Sing \"YOASOBI - Yoru ni Kakeru\" (Cover)",
+          "channel_name": "Vaan Ch.",
+          "published_at": null,
+          "duration_seconds": 258,
+          "source_start_seconds": 1038,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_c85ef5780a",
+      "start_seconds": 1704,
+      "end_seconds": 1935,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "微笑みの爆弾",
+      "title_canonical": "微笑みの爆弾",
+      "original_artist": "馬渡松子",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_dd99a1863e",
+      "start_seconds": 2274,
+      "end_seconds": 2460,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "タッチ",
+      "title_canonical": "タッチ",
+      "original_artist": "岩崎良美",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_211c5eb971",
+      "start_seconds": 3084,
+      "end_seconds": 3440,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Precious",
+      "title_canonical": "Precious",
+      "original_artist": "伊藤由奈",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_f978a508a1",
+      "start_seconds": 4248,
+      "end_seconds": 4502,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "炎",
+      "title_canonical": "炎",
+      "original_artist": "LiSA",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_8f2194ab2c",
+      "start_seconds": 5217,
+      "end_seconds": 5458,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "First Love",
+      "title_canonical": "First Love",
+      "original_artist": "宇多田ヒカル",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "UE67bAqP5pU",
+          "title": "[Karaoke Clip's] Akirose - First Love (utada hikaru)",
+          "channel_name": "ganryu clipper",
+          "published_at": null,
+          "duration_seconds": 252,
+          "source_start_seconds": 5217,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 1038,
+      "title_zh_tw": "開場問候與 33 萬訂閱感謝",
+      "summary_zh_tw": "亞綺感謝觀眾支持達成 33 萬人訂閱里程碑，並分享近況後準備開始歌唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 5458,
+      "end_seconds": 9420,
+      "title_zh_tw": "告知事項與 Super Chat 感謝",
+      "summary_zh_tw": "演唱完壓軸曲《First Love》後，宣布 hololive 聯名活動資訊並閱讀觀眾的 Super Chat。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "BEwj1ZZIP-c",
+      "title": "A time when Aki ran out of tissues (Hololive)",
+      "channel_name": "Vikanya",
+      "published_at": null,
+      "duration_seconds": 114,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "U2zv3WE6Vgo",
+      "title": "Aki Is Turning Into A Real Goat",
+      "channel_name": "Vaan Ch.",
+      "published_at": null,
+      "duration_seconds": 60,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "UHOj1NUdC10",
+      "title": "【ENG Sub】Aki gives a lesson about sheep and goat sounds",
+      "channel_name": "kairo",
+      "published_at": null,
+      "duration_seconds": 105,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "_RPvY2k_7BE",
+      "title": "Taylor Swift - I Knew You Were Trouble ft. YagiRosenthal/HitsujiAki",
+      "channel_name": "Vikanya",
+      "published_at": null,
+      "duration_seconds": 52,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "dh8zCXltsG8",
+      "title": "【ホロライブ切り抜き】鼻のデビューがいつまでたっても決まらないアキロゼ【アキロゼ/ 切り抜きロゼ】",
+      "channel_name": "ホロライブ切り抜き/ホロ切り",
+      "published_at": null,
+      "duration_seconds": 274,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "v1EXYrptJfs",
+      "title": "A daily dose of Akirose #37",
+      "channel_name": "Murasaki Ringo Vtuber Events & Collabs",
+      "published_at": null,
+      "duration_seconds": 51,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "v4I4YDUYpF4",
+      "title": "My \"BIG\" hololive collection",
+      "channel_name": "Holostars Clip & More",
+      "published_at": null,
+      "duration_seconds": 490,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "z6rQV1dRGwQ",
+      "title": "A daily dose of Akirose #83 (GOAT)",
+      "channel_name": "Murasaki Ringo Vtuber Events & Collabs",
+      "published_at": null,
+      "duration_seconds": 173,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b099",
+  "source_generated_at": "2026-12-14T11:16:00Z"
+}

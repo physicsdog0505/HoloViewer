@@ -1,0 +1,350 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "8bpP4NqRvPI",
+  "channel_id": "UCqm3BQLlJfvkTsX_hvm0UmA",
+  "channel_name": "Tsunomaki Watame",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】第８４回！わためぇ Night Fever!!【角巻わため/ホロライブ４期生】",
+  "published_at": "2022-05-22T16:53:37Z",
+  "duration_seconds": 9076,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Tsunomaki Watame"
+  ],
+  "stream_summary_zh_tw": "角卷綿芽（Tsunomaki Watame）的第 84 回「わためぇ Night Fever!!」夜間歌回。開場先慶祝頻道突破 122 萬訂閱與原創曲〈My song〉達成 200 萬次觀看，接著帶來橫跨動畫歌曲、Vocaloid、演歌與日語搖滾流行樂的 13 首豐富歌單，包含〈第六感〉、〈God knows...〉、〈天城越え〉、〈Gamble Rumble〉（中途重唱）與自己的代表曲〈My song〉等，尾聲在感謝超級留言時也短暫清唱了生日快樂歌祝福壽星觀眾。",
+  "track_count": 13,
+  "playable_track_count": 13,
+  "talk_chapter_count": 4,
+  "clip_count": 6,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_28fec16a69",
+      "start_seconds": 999,
+      "end_seconds": 1195,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "第六感",
+      "title_canonical": "第六感",
+      "original_artist": "Reol",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_2bdf194a60",
+      "start_seconds": 1487,
+      "end_seconds": 1666,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "回る空うさぎ",
+      "title_canonical": "回る空うさぎ",
+      "original_artist": "Orangestar",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_222eb3cfdb",
+      "start_seconds": 1770,
+      "end_seconds": 2041,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "シザーハンズ",
+      "title_canonical": "シザーハンズ",
+      "original_artist": "Nem feat. 初音ミク",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_a0bdcb3e9a",
+      "start_seconds": 2245,
+      "end_seconds": 2494,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "God knows...",
+      "title_canonical": "God knows...",
+      "original_artist": "涼宮ハルヒ(平野綾)",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_ca7bdbbcdd",
+      "start_seconds": 2707,
+      "end_seconds": 2963,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "天城越え",
+      "title_canonical": "天城越え",
+      "original_artist": "石川さゆり",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_dd8a425560",
+      "start_seconds": 3203,
+      "end_seconds": 3375,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ultra soul",
+      "title_canonical": "ultra soul",
+      "original_artist": "B'z",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_b5bcf78150",
+      "start_seconds": 3647,
+      "end_seconds": 4011,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Gamble Rumble",
+      "title_canonical": "Gamble Rumble",
+      "original_artist": "m.o.v.e",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "中途於 1:02:48 重新演唱",
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_bef89f8baf",
+      "start_seconds": 4289,
+      "end_seconds": 4578,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Pretender",
+      "title_canonical": "Pretender",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_be883a82ec",
+      "start_seconds": 5093,
+      "end_seconds": 5387,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Love,too Death,too",
+      "title_canonical": "Love,too Death,too",
+      "original_artist": "ポルノグラフィティ",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_48050c149b",
+      "start_seconds": 5734,
+      "end_seconds": 6078,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "君の知らない物語",
+      "title_canonical": "君の知らない物語",
+      "original_artist": "supercell",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_274cd27e9a",
+      "start_seconds": 6661,
+      "end_seconds": 6933,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "traveling",
+      "title_canonical": "traveling",
+      "original_artist": "宇多田ヒカル",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_a58bd48bc5",
+      "start_seconds": 7159,
+      "end_seconds": 7367,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "My song",
+      "title_canonical": "My song",
+      "original_artist": "角巻わため",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "OKEF8DGhPD8",
+          "title": "ロボ子さんの誕生日逆凸を１日間違えて待機してたホロメン達ｗ【ロボ子さん/角巻わため/ラプラス・ダークネス/鷹嶺ルイ】",
+          "channel_name": "ホロライブはさみ",
+          "published_at": null,
+          "duration_seconds": 266,
+          "source_start_seconds": 7159,
+          "attach_type": "track",
+          "track_index": 12,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "OYFL5ELMS1w",
+          "title": "【角巻わため】ギリわるに変化があるかもしれないと話すわためぇ【ホロライブ/切り抜き/Vtuber/ギリギリわるくないわため】",
+          "channel_name": "ホロライブ切り抜き・憩いのひととき",
+          "published_at": null,
+          "duration_seconds": 106,
+          "source_start_seconds": 7159,
+          "attach_type": "track",
+          "track_index": 12,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "ffVcy6JhRNI",
+          "title": "2次会へ置いていかれそうになり、慌ててわためいとを引き止めるわためw【ホロライブ切り抜き/角巻わため】",
+          "channel_name": "ホロの休憩部屋",
+          "published_at": null,
+          "duration_seconds": 148,
+          "source_start_seconds": 7159,
+          "attach_type": "track",
+          "track_index": 12,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "jp__mRFVETk",
+          "title": "慣例的安可環節不喊安可還開始揪團續攤的綿友們w【hololive中文】【Vtuber精華】【角巻わため】【角卷綿芽】",
+          "channel_name": "角卷Hippo",
+          "published_at": null,
+          "duration_seconds": 174,
+          "source_start_seconds": 7159,
+          "attach_type": "track",
+          "track_index": 12,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "nqaVAVczq5w",
+          "title": "被前輩爆料的後輩w 果然同事的蠢事都是...【角巻わため】【角卷綿芽】【ロボ子】【蘿蔔子】【拉普拉斯】【ラプラス・ダークネス】【Vtuber中文翻譯】",
+          "channel_name": "タク-ふーみ專門店",
+          "published_at": null,
+          "duration_seconds": 90,
+          "source_start_seconds": 7159,
+          "attach_type": "track",
+          "track_index": 12,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_f3b781ecda",
+      "start_seconds": 7651,
+      "end_seconds": 7857,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "HOT LIMIT",
+      "title_canonical": "HOT LIMIT",
+      "original_artist": "T.M.Revolution",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 281,
+      "end_seconds": 994,
+      "title_zh_tw": "開場慶祝與近況雜談",
+      "summary_zh_tw": "慶祝頻道突破 122 萬訂閱與原創曲〈My song〉達成 200 萬次觀看，並與觀眾閒聊暖身。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 4580,
+      "end_seconds": 5090,
+      "title_zh_tw": "中場休息與曲目聊天",
+      "summary_zh_tw": "在〈Pretender〉後稍作休息、補充水分並與聊天室互動。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 6080,
+      "end_seconds": 6655,
+      "title_zh_tw": "動畫與懷舊金曲話題",
+      "summary_zh_tw": "聊到〈君の知らない物語〉的回憶與後續選曲想法。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 7860,
+      "end_seconds": 9046,
+      "title_zh_tw": "超級留言感謝與生日祝福",
+      "summary_zh_tw": "念讀並感謝觀眾的超級留言，期間還短暫清唱生日快樂歌為觀眾慶生，最後溫馨結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "35QlTNrq35E",
+      "title": "Oveja Watame Siendo Adorable (Momento N°293/∞)",
+      "channel_name": "Holo Subs ES",
+      "published_at": null,
+      "duration_seconds": 124,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b047",
+  "source_generated_at": "2026-12-14T09:25:00Z"
+}

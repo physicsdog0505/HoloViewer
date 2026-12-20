@@ -1,0 +1,134 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "wZZJqzpi6PA",
+  "channel_id": "UCUKD-uaobj9jiqB-VXt71mA",
+  "channel_name": "Shishiro Botan",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【#ホロライブクリスマス】クリスマスは歌っていくでしょ！歌リレー配信（12:30の枠）【獅白ぼたん/ホロライブ】",
+  "published_at": "2020-12-25T04:03:51Z",
+  "duration_seconds": 1727,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Shishiro Botan"
+  ],
+  "stream_summary_zh_tw": "獅白牡丹參與 2020 hololive 聖誕歌回接力的個人時段（12:30 檔次），共演唱 4 首 1990 年代經典冬日與情歌金曲。",
+  "track_count": 4,
+  "playable_track_count": 4,
+  "talk_chapter_count": 0,
+  "clip_count": 3,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_9c2becd34b",
+      "start_seconds": 199,
+      "end_seconds": 537,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "White Love",
+      "title_canonical": "White Love",
+      "original_artist": "SPEED",
+      "singers": [
+        "Shishiro Botan"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "C4lr8TL6Ig8",
+          "title": "【Hololive歌回】《White Love》cover by——獅白ぼたん",
+          "channel_name": "為己[ためき]",
+          "published_at": null,
+          "duration_seconds": 341,
+          "source_start_seconds": 199,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_12c8744a47",
+      "start_seconds": 619,
+      "end_seconds": 908,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "甘い運命",
+      "title_canonical": "甘い運命",
+      "original_artist": "UA",
+      "singers": [
+        "Shishiro Botan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_44daf04f06",
+      "start_seconds": 1027,
+      "end_seconds": 1333,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "DEPARTURES",
+      "title_canonical": "DEPARTURES",
+      "original_artist": "globe",
+      "singers": [
+        "Shishiro Botan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_b88df777d3",
+      "start_seconds": 1370,
+      "end_seconds": 1662,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ロマンスの神様",
+      "title_canonical": "ロマンスの神様",
+      "original_artist": "広瀬香美",
+      "singers": [
+        "Shishiro Botan"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [],
+  "clips": [
+    {
+      "clip_video_id": "fY53ou8iQ2A",
+      "title": "【Hololive】回到最初的原點  YAGOO的夢想實現了?年末的聖誕節12小時歌回接力!【歌枠/純切片】【ホロライブ】",
+      "channel_name": "Hololive台灣應援烤肉屋",
+      "published_at": null,
+      "duration_seconds": 6947,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "pdzmWqdKDnU",
+      "title": "ホロライブクリスマス歌リレー配信まとめ【ホロライブ切り抜き】",
+      "channel_name": "ば一ちゃるこれくしょん",
+      "published_at": null,
+      "duration_seconds": 327,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b094",
+  "source_generated_at": "2026-12-14T12:20:00Z"
+}

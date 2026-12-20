@@ -1,0 +1,398 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "kpL7afPk0TA",
+  "channel_id": "UCK9V2B22uJYu3N7eR_BT9QA",
+  "channel_name": "Omaru Polka",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠/KARAOKE】春はJ-POP？ボカロ？まったりしながら今週もがんばろ🎶【尾丸ポルカ/ホロライブ】",
+  "published_at": "2026-04-27T15:19:07Z",
+  "duration_seconds": 7371,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Omaru Polka"
+  ],
+  "stream_summary_zh_tw": "尾丸ポルカ原訂舉辦春歌與 J-POP 主題歌回，因開播後卡拉 OK 伴唱系統突發故障無法啟動，臨機應變改以純清唱搭配敲桌打拍與卡祖笛伴奏完成整場演出。全場共演唱十五首曲目，涵蓋 YUI、aiko、YUKI、つじあやの、Spitz 等春季與 J-POP 經典，並延伸至《島唄》、《風になりたい》、《島人ぬ宝》等沖繩風曲目、昭和歌謠與 hololive 團體曲《夢見る空へ》、《あすいろClearSky》，曲間穿插動畫心得、ASMR 器材與未來演唱會夢想等輕鬆雜談。",
+  "track_count": 15,
+  "playable_track_count": 15,
+  "talk_chapter_count": 16,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_796b330dd6",
+      "start_seconds": 571,
+      "end_seconds": 749,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "CHE.R.RY",
+      "title_canonical": "CHE.R.RY",
+      "original_artist": "YUI",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": "アカペラ（無伴奏清唱）",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_f0c737fea0",
+      "start_seconds": 892,
+      "end_seconds": 1134,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "桜の時",
+      "title_canonical": "桜の時",
+      "original_artist": "aiko",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": "アカペラ（無伴奏清唱）",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_236f6c6c8c",
+      "start_seconds": 1172,
+      "end_seconds": 1413,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ボーイフレンド",
+      "title_canonical": "ボーイフレンド",
+      "original_artist": "aiko",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": "アカペラ（無伴奏清唱）",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_150190ceb0",
+      "start_seconds": 1490,
+      "end_seconds": 1732,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ビスケット",
+      "title_canonical": "ビスケット",
+      "original_artist": "YUKI",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": "アカペラ（無伴奏清唱）",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_c20b76eae8",
+      "start_seconds": 1811,
+      "end_seconds": 2041,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "風になる",
+      "title_canonical": "風になる",
+      "original_artist": "つじあやの",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": "アカペラ（無伴奏清唱）",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_9a6c382e95",
+      "start_seconds": 2130,
+      "end_seconds": 2374,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "葛飾ラプソディー",
+      "title_canonical": "葛飾ラプソディー",
+      "original_artist": "堂島孝平",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": "アカペラ・カズー伴奏",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_34151fd1a2",
+      "start_seconds": 2733,
+      "end_seconds": 2935,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "チェリー",
+      "title_canonical": "チェリー",
+      "original_artist": "スピッツ",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": "アカペラ（無伴奏清唱）",
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_693095f153",
+      "start_seconds": 3065,
+      "end_seconds": 3383,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "島唄",
+      "title_canonical": "島唄",
+      "original_artist": "THE BOOM",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": "アカペラ（無伴奏清唱）",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_4addb59e0c",
+      "start_seconds": 3405,
+      "end_seconds": 3563,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "風になりたい",
+      "title_canonical": "風になりたい",
+      "original_artist": "THE BOOM",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": "アカペラ（無伴奏清唱）",
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_1c615fcb2b",
+      "start_seconds": 3645,
+      "end_seconds": 3743,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "島人ぬ宝",
+      "title_canonical": "島人ぬ宝",
+      "original_artist": "BEGIN",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": "アカペラ・カズー伴奏",
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_5e8000aae3",
+      "start_seconds": 4131,
+      "end_seconds": 4398,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "運命共同体！",
+      "title_canonical": "運命共同体！",
+      "original_artist": "音莉飴",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": "アカペラ（無伴奏清唱）",
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_d373078507",
+      "start_seconds": 4576,
+      "end_seconds": 4815,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "かもめが翔んだ日",
+      "title_canonical": "かもめが翔んだ日",
+      "original_artist": "渡辺真知子",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": "アカペラ・カズー伴奏",
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_a40e52b101",
+      "start_seconds": 4898,
+      "end_seconds": 5181,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "後悔",
+      "title_canonical": "後悔",
+      "original_artist": "中島みゆき",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": "アカペラ（無伴奏清唱）",
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_adf6792a9e",
+      "start_seconds": 5405,
+      "end_seconds": 5732,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夢見る空へ",
+      "title_canonical": "夢見る空へ",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": "アカペラ（無伴奏清唱）",
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_02f7792a40",
+      "start_seconds": 5900,
+      "end_seconds": 6351,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "あすいろClearSky",
+      "title_canonical": "あすいろClearSky",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": "アカペラ・カズー伴奏",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 571,
+      "title_zh_tw": "開場機材故障應變與臨時純清唱模式",
+      "summary_zh_tw": "開場後發現卡拉 OK 伴唱系統無法順利啟動，與工作人員回報並嘗試重開調整後仍無解，決定順應低氣壓的慵懶心情直接改為敲桌子打節拍的臨時無伴奏清唱回，並準備以 YUI 的《CHE.R.RY》揭開序幕。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 749,
+      "end_seconds": 892,
+      "title_zh_tw": "敲桌打拍趣談與 aiko 選曲",
+      "summary_zh_tw": "笑說剛才清唱時敲的是書桌底下的木板、超想要一台木箱鼓（Cajon），正式宣告今天因機材故障改為突發純清唱歌回，隨後挑選 aiko 的春季代表曲《桜の時》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1134,
+      "end_seconds": 1172,
+      "title_zh_tw": "aiko 連續點唱《ボーイフレンド》",
+      "summary_zh_tw": "唱完《桜の時》後順勢加碼演唱同樣由 aiko 演唱的經典快節奏情歌《ボーイフレンド》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1413,
+      "end_seconds": 1490,
+      "title_zh_tw": "從 aiko 聯想到 YUKI 的春季記憶",
+      "summary_zh_tw": "聊到每次唱完 aiko 就會想接著唱 YUKI 的歌，在《JOY》與《ビスケット》之間決定選唱平時常唱的《ビスケット》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1732,
+      "end_seconds": 1811,
+      "title_zh_tw": "清唱聊天節奏與卡祖笛試吹",
+      "summary_zh_tw": "感嘆進入清唱模式後連說話語氣都變得柔和起來，提到如果有烏克麗麗很想伴奏《風になる》，並試吹手邊的卡祖笛後決定還是直接清唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2041,
+      "end_seconds": 2130,
+      "title_zh_tw": "卡祖笛伴奏登場與塑膠響板心得",
+      "summary_zh_tw": "興致勃勃地拿出卡祖笛與塑膠響板嘗試替間奏配樂，認為這首《葛飾ラプソディー》的前奏特別適合用卡祖笛來吹奏。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 2374,
+      "end_seconds": 2733,
+      "title_zh_tw": "ボカロ春季曲閒聊與 Spitz《チェリー》",
+      "summary_zh_tw": "聊到原本想唱 J-POP 與ボカロ，想起《桜ノ雨》、《桜前線異常なし》、《メルト》及近期因動畫《超かぐや姫》翻紅的《ハッピーシンセサイザ》，最後決定接棒演唱 Spitz 的《チェリー》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 2935,
+      "end_seconds": 3065,
+      "title_zh_tw": "低八度和聲討論與《島唄》音準確認",
+      "summary_zh_tw": "分享《チェリー》副歌低八度和聲在腦中揮之不去，接著點唱 THE BOOM 的《島唄》，起唱第一段後暫停確認一下原曲音高再重新開唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 3383,
+      "end_seconds": 3405,
+      "title_zh_tw": "THE BOOM 連發《風になりたい》",
+      "summary_zh_tw": "唱完《島唄》後意猶未盡，立刻接續選唱同樂團的熱鬧名曲《風になりたい》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 3563,
+      "end_seconds": 3645,
+      "title_zh_tw": "手指敲桌伴奏與沖繩名曲《島人ぬ宝》",
+      "summary_zh_tw": "笑稱這場的樂器擔當是「尾丸ポルカ的指甲與書桌」，接著靈機一動決定繼續唱充滿沖繩風情的 BEGIN《島人ぬ宝》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 3743,
+      "end_seconds": 4131,
+      "title_zh_tw": "卡祖笛入坑故事、椎名林檎試吹與《女神的咖啡廳》話題",
+      "summary_zh_tw": "回憶學生時期祭典唱過《島人ぬ宝》，介紹手邊卡祖笛的由來並現場吹奏一小段椎名林檎曲目讓觀眾猜歌；接著宣布改唱近期無限循環的《女神的咖啡廳》片頭曲《運命共同体！》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 12,
+      "start_seconds": 4398,
+      "end_seconds": 4576,
+      "title_zh_tw": "《女神的咖啡廳》後宮戀愛漫心得與《かもめが翔んだ日》",
+      "summary_zh_tw": "大聊最近沉迷動畫《女神的咖啡廳》還去買了漫畫，再三叮嚀觀眾千萬別劇透最終結局，隨後挑選昭和歌謠經典《かもめが翔んだ日》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 13,
+      "start_seconds": 4815,
+      "end_seconds": 4898,
+      "title_zh_tw": "點唱中島美雪冷門專輯曲《後悔》",
+      "summary_zh_tw": "表示想唱一首平時較少在歌回出現、適合鋼琴伴奏的孤寂曲風，從中島美雪專輯曲庫中選出《後悔》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 14,
+      "start_seconds": 5181,
+      "end_seconds": 5405,
+      "title_zh_tw": "「ポルカ小吃部」玩笑與《夢見る空へ》找音準",
+      "summary_zh_tw": "看到聊天室建議乾脆開「スナックポルカ」小吃部，笑說全日本搞不好真有二十家叫這名字的店；接著轉回 hololive 偶像企劃曲，開頭清唱找不準音後找回導唱參考再正式開唱《夢見る空へ》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 15,
+      "start_seconds": 5732,
+      "end_seconds": 5900,
+      "title_zh_tw": "全場清唱感想與壓軸《あすいろClearSky》",
+      "summary_zh_tw": "回顧今晚因突發狀況從原本預定的春歌與 J-POP 一路變成純清唱雜談回，也算是難得的練習體驗，隨後拿出卡祖笛準備壓軸演唱《あすいろClearSky》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 16,
+      "start_seconds": 6351,
+      "end_seconds": 7371,
+      "title_zh_tw": "收尾閒聊、ASMR 機材與ねぽらぼ開唱夢想",
+      "summary_zh_tw": "分享《あすいろClearSky》中與 T4U 相關的感人回憶並宣告今晚唱到這裡告一段落。最後雜談聊到連日低氣壓頭暈、週二會員限定 KU100 ASMR 器材測試、看著後輩登台讓ねぽらぼ更想辦大型演唱會與個人 Solo Live 的心願，以及《朝こよ》睡衣問卷與《友コレ》月底更新預告，向觀眾道晚安結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w1-b013",
+  "source_generated_at": "2026-12-13T18:27:23Z"
+}

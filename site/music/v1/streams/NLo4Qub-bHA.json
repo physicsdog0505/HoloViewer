@@ -1,0 +1,230 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "NLo4Qub-bHA",
+  "channel_id": "UCvInZx9h3jC2JzsIzoOebWg",
+  "channel_name": "Shiranui Flare",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】歌って夏の暑さを乗り切れぃ！【ホロライブ/不知火フレア】",
+  "published_at": "2020-06-25T13:16:23Z",
+  "duration_seconds": 3804,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "不知火フレア"
+  ],
+  "stream_summary_zh_tw": "不知火芙蕾雅的夏日消暑歌回直播。開場宣傳了寶鐘瑪琳的東方專輯並調整音訊與位元率設定，接著演唱 11 首涵蓋動畫、遊戲主題曲、Vocaloid 與抒情流行的曲目，中場也聊到兎田佩克拉深夜傳來的《ARK》Discord 訊息趣事。",
+  "track_count": 11,
+  "playable_track_count": 11,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_5edf55b6d9",
+      "start_seconds": 481,
+      "end_seconds": 680,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "resonance",
+      "title_canonical": "resonance",
+      "original_artist": "T.M.Revolution",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_97a077fdaf",
+      "start_seconds": 794,
+      "end_seconds": 1028,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "七転八起☆至上主義!",
+      "title_canonical": "七転八起☆至上主義!",
+      "original_artist": "KOTOKO",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_cffe91abef",
+      "start_seconds": 1088,
+      "end_seconds": 1312,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ピースサイン",
+      "title_canonical": "ピースサイン",
+      "original_artist": "米津玄師",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_80cfb6b917",
+      "start_seconds": 1461,
+      "end_seconds": 1682,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "太陽曰く燃えよカオス",
+      "title_canonical": "太陽曰く燃えよカオス",
+      "original_artist": "後ろから這いより隊G",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_5ffca808cb",
+      "start_seconds": 1769,
+      "end_seconds": 2005,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ロビンソン",
+      "title_canonical": "ロビンソン",
+      "original_artist": "スピッツ",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_9ecf4fc255",
+      "start_seconds": 2084,
+      "end_seconds": 2319,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "経験値上昇中☆",
+      "title_canonical": "経験値上昇中☆",
+      "original_artist": "南家三姉妹",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_8c4e2a2bff",
+      "start_seconds": 2402,
+      "end_seconds": 2585,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "トリノコシティ",
+      "title_canonical": "トリノコシティ",
+      "original_artist": "40mP",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_92101875d0",
+      "start_seconds": 2728,
+      "end_seconds": 2997,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "追想のディスペア",
+      "title_canonical": "追想のディスペア",
+      "original_artist": "いとうかなこ",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_a248d0e703",
+      "start_seconds": 3054,
+      "end_seconds": 3119,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "コンプレックス・イマージュ",
+      "title_canonical": "コンプレックス・イマージュ",
+      "original_artist": "彩音",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": "Chorus only",
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_0fddc09824",
+      "start_seconds": 3134,
+      "end_seconds": 3297,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ダンデライオン",
+      "title_canonical": "ダンデライオン",
+      "original_artist": "BUMP OF CHICKEN",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_e9f3d57d71",
+      "start_seconds": 3353,
+      "end_seconds": 3652,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Always",
+      "title_canonical": "Always",
+      "original_artist": "西野カナ",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 108,
+      "end_seconds": 464,
+      "title_zh_tw": "開場宣傳瑪琳專輯與音訊設定",
+      "summary_zh_tw": "開場宣傳寶鐘瑪琳的東方專輯，一邊喝水準備並調整直播音訊與位元率設定。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 2586,
+      "end_seconds": 2725,
+      "title_zh_tw": "佩克拉的深夜 ARK 訊息趣事",
+      "summary_zh_tw": "中場休息時分享兎田佩克拉深夜在 Discord 傳來關於《ARK》的訊息趣事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 3653,
+      "end_seconds": 3712,
+      "title_zh_tw": "結尾道別",
+      "summary_zh_tw": "感謝觀眾收聽本次歌回並道別結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b109",
+  "source_generated_at": "2026-12-14T11:10:00Z"
+}

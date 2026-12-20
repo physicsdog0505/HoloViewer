@@ -1,0 +1,482 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "F7Av1v1QxGw",
+  "channel_id": "UCdyqAaZDKHXg4Ahi7VENThQ",
+  "channel_name": "Shirogane Noel",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】久々に歌いたい気分！楽しいをモットーに🎶【白銀ノエル/ホロライブ】",
+  "published_at": "2023-05-23T11:09:10Z",
+  "duration_seconds": 3678,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Shirogane Noel"
+  ],
+  "stream_summary_zh_tw": "白銀諾艾爾於 2023 年 5 月 23 日舉辦的睽違一個月 1 小時歌回，以開心唱歌為宗旨，從原創曲〈はっぴー〉開場，接連演唱〈POP STAR〉、〈イケナイ太陽〉、〈インフェルノ〉、〈アイドル〉與〈STORM〉等男女聲線話題曲及經典動畫歌，並預告後續大空昴新衣裝與蘿蔔子紀念直播後圓滿收尾。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 7,
+  "clip_count": 18,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_089d3ca32b",
+      "start_seconds": 0,
+      "end_seconds": 172,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "はっぴー",
+      "title_canonical": "はっぴー",
+      "original_artist": "白銀ノエル",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "-DTzOu_79nA",
+          "title": "既完美又無敵的朗讀偶像【白銀ノエル / 白銀諾艾爾】",
+          "channel_name": "亥華です",
+          "published_at": null,
+          "duration_seconds": 60,
+          "source_start_seconds": 0,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "37A5cJEcaBc",
+          "title": "【ENG SUB】Noel's impersonation of Coco Kaichou【hololiveJP / Shirogane Noel】",
+          "channel_name": "Hyper Kawaii Clips ♡",
+          "published_at": null,
+          "duration_seconds": 40,
+          "source_start_seconds": 0,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "t1vq2kEaTHk",
+          "title": "【伝説】白銀ノエルの唯一無二すぎる爆笑朗読会まとめpart1【作業用BGM/ホロライブ/切り抜き】",
+          "channel_name": "あいらV【Vtuber切り抜き】",
+          "published_at": null,
+          "duration_seconds": 2827,
+          "source_start_seconds": 0,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "vQpvRWIovTs",
+          "title": "【5/23】ホロライブの昨日の見所まとめてみました【白上フブキ・アキロゼ・星街すいせい・鷹嶺ルイ・白銀ノエル・大空スバル・角巻わため・ロボ子・兎田ぺこら・不知火フレア/ホロライブ切り抜き】",
+          "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+          "published_at": null,
+          "duration_seconds": 1484,
+          "source_start_seconds": 0,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_80bad4b86f",
+      "start_seconds": 413,
+      "end_seconds": 654,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "POP STAR",
+      "title_canonical": "POP STAR",
+      "original_artist": "平井堅",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_b24a12352b",
+      "start_seconds": 840,
+      "end_seconds": 1075,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "イケナイ太陽",
+      "title_canonical": "イケナイ太陽",
+      "original_artist": "ORANGE RANGE",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_708b4e168d",
+      "start_seconds": 1205,
+      "end_seconds": 1400,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "インフェルノ",
+      "title_canonical": "インフェルノ",
+      "original_artist": "Mrs. GREEN APPLE",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_30e0c12bc7",
+      "start_seconds": 1495,
+      "end_seconds": 1705,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アイワナムチュー feat. asmi, すりぃ",
+      "title_canonical": "アイワナムチュー",
+      "original_artist": "MAISONdes feat. asmi, すりぃ",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_561cfeab3f",
+      "start_seconds": 1900,
+      "end_seconds": 2105,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アイドル",
+      "title_canonical": "アイドル",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_768d714692",
+      "start_seconds": 2270,
+      "end_seconds": 2485,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "STORM",
+      "title_canonical": "STORM",
+      "original_artist": "JAM Project",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_041b016685",
+      "start_seconds": 2710,
+      "end_seconds": 2825,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "キャットラビング",
+      "title_canonical": "キャットラビング",
+      "original_artist": "香椎モイミ",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_bd92482deb",
+      "start_seconds": 2990,
+      "end_seconds": 3116,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "酔いどれ知らず",
+      "title_canonical": "酔いどれ知らず",
+      "original_artist": "Kanaria",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_30fcce08ce",
+      "start_seconds": 3241,
+      "end_seconds": 3498,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "I'm Your Treasure Box ＊あなたは マリンせんちょうを たからばこから みつけた。",
+      "title_canonical": "I'm Your Treasure Box ＊あなたは マリンせんちょうを たからばこから みつけた。",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 173,
+      "end_seconds": 412,
+      "title_zh_tw": "開場問候與音效調整",
+      "summary_zh_tw": "睽違一個月開歌回並說明本日預計唱滿一小時，同時調整回音設定。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 655,
+      "end_seconds": 839,
+      "title_zh_tw": "工商預告與夏日選曲",
+      "summary_zh_tw": "預告大空昴新衣裝與蘿蔔子生日直播，並因應炎熱天氣點唱夏日歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1076,
+      "end_seconds": 1204,
+      "title_zh_tw": "空調調整與音域閒聊",
+      "summary_zh_tw": "調整冷氣溫度並笑談自己不會看樂譜也不太清楚音域。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1706,
+      "end_seconds": 1899,
+      "title_zh_tw": "初唱心得與折返閒聊",
+      "summary_zh_tw": "分享首次演唱〈アイワナムチュー〉的心得，並為〈アイドル〉做準備。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2106,
+      "end_seconds": 2269,
+      "title_zh_tw": "「ゲッター」迷因與選曲",
+      "summary_zh_tw": "聊到因迷因認識的熱血曲並查歌詞挑戰 JAM Project 的〈STORM〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2826,
+      "end_seconds": 2989,
+      "title_zh_tw": "晚餐夏野菜素麵閒聊",
+      "summary_zh_tw": "聊起今晚打算自己煮夏野菜素麵，並從聊天室挑選下一首點歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 3499,
+      "end_seconds": 3678,
+      "title_zh_tw": "結尾預告與宣傳",
+      "summary_zh_tw": "預告下次歌回想唱的曲風、說明週日早活讀 SC，並宣傳同日晚間成員直播。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "AXVBorokgng",
+      "title": "【白銀諾艾爾】妳就是完美究極的朗讀偶像啊!!\"アイドル/YOASOBI\"我推的孩子主題曲(雙字幕)⚔【Hololive/ホロライブ/白銀ノエル】 | 歌曲翻譯剪輯",
+      "channel_name": "R.P.S. Channel",
+      "published_at": null,
+      "duration_seconds": 227,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Ae4LsAUmY3Q",
+      "title": "【ホロライブ切り抜き】「ポップスター」を歌うだけで面白い団長【白銀ノエル】",
+      "channel_name": "白銀聖騎士団広報部【白銀ノエル切り抜き】",
+      "published_at": null,
+      "duration_seconds": 275,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "I5sccLQnLQc",
+      "title": "최애의 아이(X)단장 - 아이돌 [시로가네 노엘,단장][홀로라이브][Hololive]",
+      "channel_name": "지크 Zicc🐢",
+      "published_at": null,
+      "duration_seconds": 231,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "IGPSgyXysro",
+      "title": "【朗読会】推しの子のOP「アイドル」を歌った結果、ラップパートでダメになる団長w【ホロライブ切り抜き/白銀ノエル】",
+      "channel_name": "ホロライブ切り抜きCH・ゆにーん",
+      "published_at": null,
+      "duration_seconds": 260,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "KlU680KbZwI",
+      "title": "【白銀ノエル/白銀諾艾爾】團長為大家帶來極具個人特色的アイドル!!!【hololive中文​​​​】",
+      "channel_name": "沒有耳膜的烤肉men",
+      "published_at": null,
+      "duration_seconds": 220,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Sg2ZR7gZPnA",
+      "title": "【大空スバル新衣装まとめ】スバルの新衣装を楽しみにしていたノエル団長、可愛さを堪能していたわための反応まとめ【ホロライブ/切り抜き/ノエスバ/わたスバ/新衣装予想】",
+      "channel_name": "3Dアニメch 【ホロまとめ】",
+      "published_at": null,
+      "duration_seconds": 497,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ZiDbbf3aMxg",
+      "title": "Noel covers trending song \"Idol\" with her cute singing【hololiveJP / Shirogane Noel】",
+      "channel_name": "Hyper Kawaii Clips ♡",
+      "published_at": null,
+      "duration_seconds": 234,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "coxcEgUgG9Y",
+      "title": "無敵のアイドルなノエル団長 #ホロライブ #ホロライブ切り抜き #白銀ノエル",
+      "channel_name": "推しが尊い【ホロライブ大好き】",
+      "published_at": null,
+      "duration_seconds": 16,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "eYMrvIeIvoM",
+      "title": "天才的な棒読みで推しの子の「アイドル」を歌った結果、ある意味究極のアイドルになったノエルw【白銀ノエル/ホロライブ/切り抜き】",
+      "channel_name": "あいらV【Vtuber切り抜き】",
+      "published_at": null,
+      "duration_seconds": 240,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "iq2wPm1JItA",
+      "title": "君は完璧で究極のゲッター 白銀ノエルver.【ホロライブ切り抜き/アイドル/推しの子】",
+      "channel_name": "ddd",
+      "published_at": null,
+      "duration_seconds": 30,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "jF-8c83NXiU",
+      "title": "君は完璧で究極のゲッター #shorts #アイドル #推しの子 #ホロライブ #白銀ノエル #不知火フレア",
+      "channel_name": "とりぷる / Tripl3",
+      "published_at": null,
+      "duration_seconds": 16,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "lbB2Th3JoRU",
+      "title": "白銀ノエルが歌う「アイドル/YOASOBI」",
+      "channel_name": "ホロライブ切り抜き太郎",
+      "published_at": null,
+      "duration_seconds": 223,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "tP8pVcqQCYw",
+      "title": "【姊姊組】アイドル / YOASOBI【不知火芙蕾雅/白銀諾艾爾/寶鐘瑪琳】",
+      "channel_name": "星火(セイカ) Clip",
+      "published_at": null,
+      "duration_seconds": 230,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "vuevI3SUzj0",
+      "title": "【姊姊組】アイドル / YOASOBI【不知火芙蕾雅/白銀諾艾爾/寶鐘瑪琳】",
+      "channel_name": "星火(セイカ) Clip",
+      "published_at": null,
+      "duration_seconds": 216,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b021",
+  "source_generated_at": "2026-12-14T09:53:00Z"
+}

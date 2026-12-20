@@ -1,0 +1,220 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "D4ZXE3EktJ4",
+  "channel_id": "UCYz_5n-uDuChHtLo7My1HnQ",
+  "channel_name": "Kureiji Ollie",
+  "group": "ID",
+  "member_status": "active",
+  "title": "【#LovellieUnion - KARAOKE】 STARTING THE STREAM MARATHON WITH A BANG!! KARAOKE!! 【Kureiji Ollie】",
+  "published_at": "2025-12-04T04:12:30Z",
+  "duration_seconds": 3605,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Kureiji Ollie"
+  ],
+  "stream_summary_zh_tw": "本場為 Kureiji Ollie 出道五週年「LovellieUnion」接力馬拉松企劃的第一棒歌回，為方便留檔全場以日語歌曲為主，共演唱 7 首曲目。她先以《START:DASH!!》與《crossing field》展現偶像初心與動畫魂，接著挑戰高難度的《レディメイド》、懷舊舞曲《ハッピーシンセサイザ》與高音暗黑名曲《愛して愛して愛して》，最後挑戰抒情歌《心做し》並以個人全新原創曲《Kureiji for you》歡樂收尾。",
+  "track_count": 7,
+  "playable_track_count": 7,
+  "talk_chapter_count": 8,
+  "clip_count": 1,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_ef1530af20",
+      "start_seconds": 508,
+      "end_seconds": 755,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "START:DASH!!",
+      "title_canonical": "START:DASH!!",
+      "original_artist": "μ's",
+      "singers": [
+        "Kureiji Ollie"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_b9506b5c48",
+      "start_seconds": 996,
+      "end_seconds": 1246,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "crossing field",
+      "title_canonical": "crossing field",
+      "original_artist": "LiSA",
+      "singers": [
+        "Kureiji Ollie"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_6bc2188e23",
+      "start_seconds": 1571,
+      "end_seconds": 1794,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "レディメイド",
+      "title_canonical": "レディメイド",
+      "original_artist": "Ado",
+      "singers": [
+        "Kureiji Ollie"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_abcd0b86e2",
+      "start_seconds": 2055,
+      "end_seconds": 2265,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハッピーシンセサイザ",
+      "title_canonical": "ハッピーシンセサイザ",
+      "original_artist": "EasyPop",
+      "singers": [
+        "Kureiji Ollie"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_ea82fe7be6",
+      "start_seconds": 2490,
+      "end_seconds": 2740,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "愛して愛して愛して",
+      "title_canonical": "愛して愛して愛して",
+      "original_artist": "きくお",
+      "singers": [
+        "Kureiji Ollie"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_4743f79db4",
+      "start_seconds": 2935,
+      "end_seconds": 3188,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "心做し",
+      "title_canonical": "心做し",
+      "original_artist": "蝶々P",
+      "singers": [
+        "Kureiji Ollie"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_6729f674d3",
+      "start_seconds": 3258,
+      "end_seconds": 3420,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Kureiji for you",
+      "title_canonical": "Kureiji for you",
+      "original_artist": "Kureiji Ollie",
+      "singers": [
+        "Kureiji Ollie"
+      ],
+      "version_note": "原創曲，尾段因看錯歌詞而提前中斷",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 508,
+      "title_zh_tw": "五週年馬拉松開場與音訊測試",
+      "summary_zh_tw": "歡慶出道五週年並揭開馬拉松直播序幕，與前來打招呼的 Nerissa Ravencroft 互動，說明為了留檔將以日語歌為主，並測試伴奏延遲後準備開唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 755,
+      "end_seconds": 996,
+      "title_zh_tw": "《START:DASH!!》唱後感言與高中回憶",
+      "summary_zh_tw": "分享生前練習《Love Live!》舞步與高中參加校內日語競賽卻沒入選歌謠比賽的往事，笑稱今天是為了當年的自己一雪前恥。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1246,
+      "end_seconds": 1571,
+      "title_zh_tw": "聊歌回緊張感、讀 SC 與《レディメイド》前導",
+      "summary_zh_tw": "坦言每次唱現場歌回都會莫名緊張鎖喉，感謝觀眾的紅 SC 並給予聖誕卡拉 OK 建議，隨後表示要挑戰出道後一直不敢翻唱的 Ado 歌曲《レディメイド》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1794,
+      "end_seconds": 2055,
+      "title_zh_tw": "唱後心得、會員贈禮致謝與連動幻想",
+      "summary_zh_tw": "笑說《レディメイド》歌詞實在太難反而證明當初沒翻唱是對的，感謝觀眾大量贈送會員，並興奮幻想與 Ado 組團「Adollie」唱可愛歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2265,
+      "end_seconds": 2490,
+      "title_zh_tw": "討論早晨點粥與 OBS 斷線插曲",
+      "summary_zh_tw": "分享東南亞早晨吃皮蛋瘦肉粥的習慣並準備點早餐，確認下首歌授權時 OBS 意外因印尼風雨網路不穩斷線，重連後順利繼續。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2740,
+      "end_seconds": 2935,
+      "title_zh_tw": "きくお曲目感想與抒情歌挑戰預告",
+      "summary_zh_tw": "回憶小時候常聽きくお的暗黑系 VOCALOID 歌曲而被歌詞嚇到的趣事，接著預告要挑戰自己不擅長的抒情曲風《心做し》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 3188,
+      "end_seconds": 3258,
+      "title_zh_tw": "《心做し》唱後感言與壓軸預告",
+      "summary_zh_tw": "自嘲剛才唱得很揪心卻感謝觀眾的鼓勵，隨即請大家準備好應援棒迎接最後一首新原創曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 3420,
+      "end_seconds": 3604,
+      "title_zh_tw": "新原創曲宣傳與謝幕道別",
+      "summary_zh_tw": "笑著承認剛才看錯歌詞不小心唱歪自己的歌，順勢宣傳已上架各大串流平台的全新原創曲《Kureiji for you》，並預告稍後繼續進行馬拉松下一場直播。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "8jJp34HZ8iA",
+      "title": "Ollie Wants To RETRY Something She FAILED To Do During Highschool",
+      "channel_name": "Virtual Crush",
+      "published_at": null,
+      "duration_seconds": 87,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w2-b004",
+  "source_generated_at": "2026-12-13T20:50:00Z"
+}

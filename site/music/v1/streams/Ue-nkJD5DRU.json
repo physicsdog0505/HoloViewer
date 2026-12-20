@@ -1,0 +1,531 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "Ue-nkJD5DRU",
+  "channel_id": "UC1opHUrw8rvnsadT-iGp7Cg",
+  "channel_name": "Minato Aqua",
+  "group": "JP",
+  "member_status": "graduated",
+  "title": "【歌枠】Singing｜いいツインテールの日いいい！！！【湊あくあ/ホロライブ】",
+  "published_at": "2020-11-22T16:39:19Z",
+  "duration_seconds": 9376,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Minato Aqua"
+  ],
+  "stream_summary_zh_tw": "本場為湊阿庫婭「好雙馬尾日」主題歌回直播，前半段演唱 9 首 Vocaloid、動畫歌與抒情流行金曲，後半段讀 Superchat 並與觀眾聊及愛貓近況、Hololive 運動會與歌唱練習心得，中途也挑戰試唱〈My Dearest〉英文開頭段。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 3,
+  "clip_count": 24,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_cc9cf66502",
+      "start_seconds": 211,
+      "end_seconds": 300,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "みくみくにしてあげる♪【してやんよ】 - ika feat. 初音ミク",
+      "title_canonical": "みくみくにしてあげる♪【してやんよ】",
+      "original_artist": "ika feat. 初音ミク",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_ab5df6e50f",
+      "start_seconds": 504,
+      "end_seconds": 732,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "気まぐれロマンティック - いきものがかり",
+      "title_canonical": "気まぐれロマンティック",
+      "original_artist": "いきものがかり",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_c52fc6757c",
+      "start_seconds": 773,
+      "end_seconds": 1003,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "光るなら - Goose house",
+      "title_canonical": "光るなら",
+      "original_artist": "Goose house",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "N7GP0-ol-0E",
+          "title": "Hikaru Nara Covers / Recopilación - Hololive Nijisanji Riot Music Holostars SubEspañol",
+          "channel_name": "ProyectoSimp [Subs]",
+          "published_at": null,
+          "duration_seconds": 2695,
+          "source_start_seconds": 773,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "NY5V3ViG1ps",
+          "title": "Hikaru nara cover - Recopilacion de Hololive y Nijisanji",
+          "channel_name": "ProyectoSimp [Subs]",
+          "published_at": null,
+          "duration_seconds": 1246,
+          "source_start_seconds": 773,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "WYoyjC7aexw",
+          "title": "Minato Aqua canta Hikaru Nara / Goose House - Hololive SubEspañol",
+          "channel_name": "ProyectoSimp [Subs]",
+          "published_at": null,
+          "duration_seconds": 250,
+          "source_start_seconds": 773,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_e9f0e49b58",
+      "start_seconds": 1435,
+      "end_seconds": 1740,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "The Everlasting Guilty Crown - EGOIST",
+      "title_canonical": "The Everlasting Guilty Crown",
+      "original_artist": "EGOIST",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_d1bce572dc",
+      "start_seconds": 2168,
+      "end_seconds": 2400,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Snow halation - μ's",
+      "title_canonical": "Snow halation",
+      "original_artist": "μ's",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "gtvLwadxFWU",
+          "title": "Snow halation(cover by 湊あくあ/ホロライブ)中文字幕",
+          "channel_name": "島灰",
+          "published_at": null,
+          "duration_seconds": 261,
+          "source_start_seconds": 2168,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_99d70ae68b",
+      "start_seconds": 2643,
+      "end_seconds": 2933,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "クリスマスソング - back number",
+      "title_canonical": "クリスマスソング",
+      "original_artist": "back number",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "3VsKfWLNNEo",
+          "title": "【Hololive歌回翻譯】【湊あくあ】クリスマスソング 中日字幕對照歌曲【湊阿庫婭/Vtuber】",
+          "channel_name": "Nicholas",
+          "published_at": null,
+          "duration_seconds": 339,
+          "source_start_seconds": 2643,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "f4qAuJ9q0y8",
+          "title": "【湊あくあ】Christmas Song/クリスマスソング【歌枠/中文字幕】",
+          "channel_name": "Claudia Li [Holo翻譯站]",
+          "published_at": null,
+          "duration_seconds": 334,
+          "source_start_seconds": 2643,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_1e86625ef0",
+      "start_seconds": 3231,
+      "end_seconds": 3502,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "猫 - DISH//",
+      "title_canonical": "猫",
+      "original_artist": "DISH//",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_5c8930e281",
+      "start_seconds": 3768,
+      "end_seconds": 3990,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "好きだよ。〜100回の後悔〜 - ソナーポケット",
+      "title_canonical": "好きだよ。〜100回の後悔〜",
+      "original_artist": "ソナーポケット",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_fa2f74e440",
+      "start_seconds": 4123,
+      "end_seconds": 4410,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ひまわりの約束 - 秦基博",
+      "title_canonical": "ひまわりの約束",
+      "original_artist": "秦基博",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "8EzMRW2mwKg",
+          "title": "Aqua Sing Himawari no Yakusoku by Motohiro Nata",
+          "channel_name": "Bayu Hololive Clip",
+          "published_at": null,
+          "duration_seconds": 306,
+          "source_start_seconds": 4123,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "hCvPJcWKcmk",
+          "title": "【湊 あくあ】無言憑闌意【ひまわりの約束】【中日雙字】",
+          "channel_name": "つきみ新幹線",
+          "published_at": null,
+          "duration_seconds": 306,
+          "source_start_seconds": 4123,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "tZxfBdatiNI",
+          "title": "【HoloSing】Mio & Aqua - Himawari no Yakusoku [with lyric]",
+          "channel_name": "Holostars Clip & More",
+          "published_at": null,
+          "duration_seconds": 315,
+          "source_start_seconds": 4123,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_b6678b0567",
+      "start_seconds": 6916,
+      "end_seconds": 7065,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "My Dearest - supercell",
+      "title_canonical": "My Dearest",
+      "original_artist": "supercell",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": "英文歌詞練習兼試唱",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 205,
+      "title_zh_tw": "開場問候與雙馬尾日主題介紹",
+      "summary_zh_tw": "向觀眾打招呼並呼應雙馬尾日主題。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 4463,
+      "end_seconds": 6900,
+      "title_zh_tw": "Superchat 回覆與近況雜談",
+      "summary_zh_tw": "感謝安可與斗內支持，並聊聊後續課題曲規劃。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 7070,
+      "end_seconds": 9376,
+      "title_zh_tw": "英文歌詞討論、愛貓趣事與結尾致謝",
+      "summary_zh_tw": "研究〈My Dearest〉英文詞句、分享家中貓咪互動與兩週年紀念感言，並預告隔日直播。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "9LSF3VrS6Ko",
+      "title": "【11/22】ホロライブの昨日の見所まとめてみました【白銀ノエル・天音かなた・白銀ノエル・潤羽るしあ・猫又おかゆ・湊あくあ・雪花ラミィ・赤井はあと・角巻わため/ホロライブ切り抜き】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 821,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "9tpLTNE3JaQ",
+      "title": "自分のPCがハッキングされたと勘違いして絶句する湊あくあ",
+      "channel_name": "切り抜きすぎて",
+      "published_at": null,
+      "duration_seconds": 60,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "BMmJYLXGclY",
+      "title": "月曜日からホロメンに煽られるの最高だよなまとめ",
+      "channel_name": "ホロライブ切り抜き/なめたけ",
+      "published_at": null,
+      "duration_seconds": 50,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "DCUeaVxGZYs",
+      "title": "The everlasting guilty crown(cover by 湊あくあ/ホロライブ)中文字幕",
+      "channel_name": "島灰",
+      "published_at": null,
+      "duration_seconds": 324,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Hw-YAV8xpJY",
+      "title": "【Hololive/湊阿庫婭】貓耳洋蔥突變成真正的貓了?【中文字幕】【ホロライブ】",
+      "channel_name": "Hololive台灣應援烤肉屋",
+      "published_at": null,
+      "duration_seconds": 80,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "IWUUxwh8etA",
+      "title": "思い込みの狂気がとまらないあくあちゃん【湊あくあ/ホロライブ】",
+      "channel_name": "あてぃしの!【切り抜きちゃんねる】",
+      "published_at": null,
+      "duration_seconds": 186,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "UvfjpAfK_DU",
+      "title": "【ギルクラ】あくあちゃんが歌う\"The Everlasting Guilty Crown\"がかっこよすぎる!!【湊あくあ × EGOIST】",
+      "channel_name": "ホロライブ切り抜きSAI【Vtuber切り抜き】",
+      "published_at": null,
+      "duration_seconds": 323,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Wd-GaTyjVC4",
+      "title": "Aqua thought her PC was hacked, but it was just her PON moment 【Hololive/ENG Sub】",
+      "channel_name": "Hololive are Idols [TL]",
+      "published_at": null,
+      "duration_seconds": 100,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "YNA5Snl7_Vk",
+      "title": "【Vtuber翻譯】阿夸ASMR的生日通知【湊阿庫婭/hololive/ホロライブ 】",
+      "channel_name": "Vtuber烤肉趴",
+      "published_at": null,
+      "duration_seconds": 85,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "dg3BaMDb5Y4",
+      "title": "ASMR(風)あくたん【湊あくあ/ホロライブ切り抜き】",
+      "channel_name": "カットライブ / CutLive",
+      "published_at": null,
+      "duration_seconds": 91,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "gLR433JIXYs",
+      "title": "ASMR(風)あくたん(口元だけversion)【湊あくあ/ホロライブ切り抜き】",
+      "channel_name": "カットライブ / CutLive",
+      "published_at": null,
+      "duration_seconds": 91,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "hGtbVcRQtgY",
+      "title": "Aqua Meowth, Noel Suck at the Crucial Moment",
+      "channel_name": "subartapov",
+      "published_at": null,
+      "duration_seconds": 175,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "lapj71ye71A",
+      "title": "【湊あくあ】猫【歌枠/中文字幕】",
+      "channel_name": "Claudia Li [Holo翻譯站]",
+      "published_at": null,
+      "duration_seconds": 279,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "lpQzzPICung",
+      "title": "おかゆとるしあがキスをする理由を都合よく勘違いしてしまうあくたん【湊あくあ/猫又おかゆ/潤羽るしあ】",
+      "channel_name": "あかりんきりぬき部",
+      "published_at": null,
+      "duration_seconds": 204,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "t3r8-po5Ha0",
+      "title": "[Hololive Compilation] Ritore's Translator Choice #19 [11/29]",
+      "channel_name": "subartapov",
+      "published_at": null,
+      "duration_seconds": 606,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b098",
+  "source_generated_at": "2026-12-14T10:52:00Z"
+}

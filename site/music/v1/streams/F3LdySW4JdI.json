@@ -1,0 +1,385 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "F3LdySW4JdI",
+  "channel_id": "UCIBY1ollUsauvVi4hW4cumw",
+  "channel_name": "Sakamata Chloe",
+  "group": "JP",
+  "member_status": "affiliate",
+  "title": "【耐久歌枠】77.7万人目指して歌います！singing!!【沙花叉クロヱ/ホロライブ】",
+  "published_at": "2022-03-14T15:47:56Z",
+  "duration_seconds": 19914,
+  "category": "endurance_karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Sakamata Chloe"
+  ],
+  "stream_summary_zh_tw": "本場為沙花叉クロヱ挑戰訂閱數 77.7 萬人目標的耐久歌回，順利達成目標並演唱 17 首歌曲，後半段為長時間的 Superchat 感謝雜談。",
+  "track_count": 17,
+  "playable_track_count": 17,
+  "talk_chapter_count": 2,
+  "clip_count": 5,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_a761a6f6fe",
+      "start_seconds": 465,
+      "end_seconds": 685,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "さんぽ",
+      "title_canonical": "さんぽ",
+      "original_artist": "井上あずみ",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_5815ac902d",
+      "start_seconds": 970,
+      "end_seconds": 1215,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Cry Baby",
+      "title_canonical": "Cry Baby",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_39c63b810c",
+      "start_seconds": 1484,
+      "end_seconds": 1776,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "別の人の彼女になったよ",
+      "title_canonical": "別の人の彼女になったよ",
+      "original_artist": "wacci",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_ba0359d16e",
+      "start_seconds": 2329,
+      "end_seconds": 2545,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ただ君に晴れ",
+      "title_canonical": "ただ君に晴れ",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_bdb775785d",
+      "start_seconds": 3023,
+      "end_seconds": 3220,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "フォニイ",
+      "title_canonical": "フォニイ",
+      "original_artist": "ツミキ",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_8031123137",
+      "start_seconds": 3530,
+      "end_seconds": 3720,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "阿修羅ちゃん",
+      "title_canonical": "阿修羅ちゃん",
+      "original_artist": "Ado",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_0d54213670",
+      "start_seconds": 3874,
+      "end_seconds": 4115,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ルミナス",
+      "title_canonical": "ルミナス",
+      "original_artist": "ClariS",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_89655055d1",
+      "start_seconds": 4404,
+      "end_seconds": 4688,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "創聖のアクエリオン",
+      "title_canonical": "創聖のアクエリオン",
+      "original_artist": "AKINO",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_ff9563559e",
+      "start_seconds": 4940,
+      "end_seconds": 5185,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "One Last Kiss",
+      "title_canonical": "One Last Kiss",
+      "original_artist": "宇多田ヒカル",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_cad69e2d32",
+      "start_seconds": 5513,
+      "end_seconds": 5785,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ライオン",
+      "title_canonical": "ライオン",
+      "original_artist": "May'n / 中島愛",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_aeabb36ab6",
+      "start_seconds": 6035,
+      "end_seconds": 6275,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "秒針を噛む",
+      "title_canonical": "秒針を噛む",
+      "original_artist": "ずっと真夜中でいいのに。",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_539baad8e3",
+      "start_seconds": 6520,
+      "end_seconds": 6650,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "MIRA",
+      "title_canonical": "MIRA",
+      "original_artist": "Kanaria",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": "使用鷹嶺ルイ伴奏音源",
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_a65af6c04e",
+      "start_seconds": 6980,
+      "end_seconds": 7010,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "青春アミーゴ",
+      "title_canonical": "青春アミーゴ",
+      "original_artist": "修二と彰",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": "短版",
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_4173f9e87a",
+      "start_seconds": 7284,
+      "end_seconds": 7512,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "小さな恋のうた",
+      "title_canonical": "小さな恋のうた",
+      "original_artist": "MONGOL800",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_b06c9f7e22",
+      "start_seconds": 7869,
+      "end_seconds": 8138,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "少女レイ",
+      "title_canonical": "少女レイ",
+      "original_artist": "みきとP",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "HY9MxMBPZaM",
+          "title": "【中日字幕】少女レイ【沙花叉クロヱ/Sakamata Chloe/ホロライブ/Hololive】【Vtuber 中文翻譯】",
+          "channel_name": "Fir3k0",
+          "published_at": null,
+          "duration_seconds": 287,
+          "source_start_seconds": 7869,
+          "attach_type": "track",
+          "track_index": 15,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_5d718581c0",
+      "start_seconds": 8421,
+      "end_seconds": 8660,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ファンサ",
+      "title_canonical": "ファンサ",
+      "original_artist": "mona (HoneyWorks)",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": "達成77.7萬訂閱紀念演唱",
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_b42b5cd9de",
+      "start_seconds": 8895,
+      "end_seconds": 9145,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "群青",
+      "title_canonical": "群青",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 465,
+      "title_zh_tw": "開場問候與 77.7 萬訂閱目標說明",
+      "summary_zh_tw": "說明本次耐久歌回的 77.7 萬訂閱目標並與觀眾互動暖場。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 9145,
+      "end_seconds": 19913,
+      "title_zh_tw": "Superchat 感謝與達標雜談",
+      "summary_zh_tw": "慶祝訂閱數達成 77.7 萬人，逐一朗讀並感謝觀眾的 Superchat。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "EyDuY5x2b6Q",
+      "title": "【沙花叉クロヱ/沙花叉克蘿】這算超能力了吧!?只要前天睡多久隔天起床就能醒著多久的虎鯨牌生理時鐘?!?!?!?【hololive中文​​​​】",
+      "channel_name": "沒有耳膜的烤肉men",
+      "published_at": null,
+      "duration_seconds": 104,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Sah-QLSeyxY",
+      "title": "ルイ姉と船長がイチャついてたことを知ったさかまた【ホロライブ/沙花叉クロヱ/鷹嶺ルイ/宝鐘マリン/切り抜き】",
+      "channel_name": "ばさみ",
+      "published_at": null,
+      "duration_seconds": 134,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "TnUD1D1cojY",
+      "title": "最近一番嬉しかったことは●●をたっぷりしたこと【沙花叉クロヱ🎣,ホロライブ,切り抜き】",
+      "channel_name": "さかまた水族館【沙花叉クロヱ🎣,ホロライブ,切り抜き】",
+      "published_at": null,
+      "duration_seconds": 115,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "d3eYfOJBBDM",
+      "title": "Sakamata Chloe Gets Jealous that Lui-nee and Marine were Flirting【Hololive / Eng sub】",
+      "channel_name": "azuki",
+      "published_at": null,
+      "duration_seconds": 84,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b053",
+  "source_generated_at": "2026-12-14T09:42:00Z"
+}

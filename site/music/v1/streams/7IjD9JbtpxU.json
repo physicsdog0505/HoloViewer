@@ -1,0 +1,422 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "7IjD9JbtpxU",
+  "channel_id": "UChgTyjG-pdNvxxhdsXfHQ5Q",
+  "channel_name": "Pavolia Reine",
+  "group": "ID",
+  "member_status": "active",
+  "title": "【ARCHIVED KARAOKE】Showcase Thank You!!! SINGING IN NEW KIMONO!!!【Pavolia Reine/hololiveID 2nd gen】",
+  "published_at": "2023-02-05T06:38:50Z",
+  "duration_seconds": 7792,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Pavolia Reine"
+  ],
+  "stream_summary_zh_tw": "Pavolia Reine 慶祝新和服公開感謝的兩小時有留檔歌回，開場發揮早晨低沉嗓音演唱《KICK BACK》、《Overdose》、《カタオモイ》、《Last Stardust》、《Brave Shine》等動漫與抒情名曲，中後段轉向熱血高亢曲風，接連帶來《Love Dramatic》、《COLORS》、《フィクション》、《夜に駆ける》、《Driver's High》、《GO!!!》與安可曲《ウィーアー!》，全場共演唱 22 首曲目。",
+  "track_count": 22,
+  "playable_track_count": 22,
+  "talk_chapter_count": 5,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_0029f1c9e8",
+      "start_seconds": 240,
+      "end_seconds": 474,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "KICK BACK",
+      "title_canonical": "KICK BACK",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_3e1b9310ae",
+      "start_seconds": 583,
+      "end_seconds": 782,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Overdose",
+      "title_canonical": "Overdose",
+      "original_artist": "なとり",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_5c5d050f7e",
+      "start_seconds": 870,
+      "end_seconds": 1070,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "はなまるぴっぴはよいこだけ",
+      "title_canonical": "はなまるぴっぴはよいこだけ",
+      "original_artist": "A応P",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_8a5e43cc63",
+      "start_seconds": 1150,
+      "end_seconds": 1383,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "カタオモイ",
+      "title_canonical": "カタオモイ",
+      "original_artist": "Aimer",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_10424efe7d",
+      "start_seconds": 1441,
+      "end_seconds": 1716,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "たぶん",
+      "title_canonical": "たぶん",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_e5af958d8d",
+      "start_seconds": 1751,
+      "end_seconds": 2076,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Last Stardust",
+      "title_canonical": "Last Stardust",
+      "original_artist": "Aimer",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_3a1aa90be9",
+      "start_seconds": 2150,
+      "end_seconds": 2391,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Brave Shine",
+      "title_canonical": "Brave Shine",
+      "original_artist": "Aimer",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_6a3e4b47b1",
+      "start_seconds": 2520,
+      "end_seconds": 2811,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ミュージック・アワー",
+      "title_canonical": "ミュージック・アワー",
+      "original_artist": "ポルノグラフィティ",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_f79095551e",
+      "start_seconds": 2871,
+      "end_seconds": 3150,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "SHIORI",
+      "title_canonical": "SHIORI",
+      "original_artist": "ClariS",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_6eca7e88f4",
+      "start_seconds": 3220,
+      "end_seconds": 3493,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "DADDY! DADDY! DO!",
+      "title_canonical": "DADDY! DADDY! DO! feat. 鈴木愛理",
+      "original_artist": "鈴木雅之 feat. 鈴木愛理",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": "原 Key 演唱",
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_7d43f1a70f",
+      "start_seconds": 3541,
+      "end_seconds": 3806,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ラブ・ドラマティック",
+      "title_canonical": "ラブ・ドラマティック feat. 伊原六花",
+      "original_artist": "鈴木雅之 feat. 伊原六花",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_f42aea4ace",
+      "start_seconds": 3890,
+      "end_seconds": 4113,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "COLORS",
+      "title_canonical": "COLORS",
+      "original_artist": "FLOW",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_ab5df6e50f",
+      "start_seconds": 4230,
+      "end_seconds": 4480,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "気まぐれロマンティック",
+      "title_canonical": "気まぐれロマンティック",
+      "original_artist": "いきものがかり",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_9552b3c49a",
+      "start_seconds": 4590,
+      "end_seconds": 4823,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "フィクション",
+      "title_canonical": "フィクション",
+      "original_artist": "sumika",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_0b174650e4",
+      "start_seconds": 4960,
+      "end_seconds": 5180,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "MOON PRIDE",
+      "title_canonical": "MOON PRIDE",
+      "original_artist": "ももいろクローバーZ",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_5a2c63ecbb",
+      "start_seconds": 5226,
+      "end_seconds": 5511,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夜に駆ける",
+      "title_canonical": "夜に駆ける",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_3f38543cd1",
+      "start_seconds": 5565,
+      "end_seconds": 5831,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Driver's High",
+      "title_canonical": "Driver's High",
+      "original_artist": "L'Arc〜en〜Ciel",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_26e5e91fe3",
+      "start_seconds": 5907,
+      "end_seconds": 6160,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Invisible Sensation",
+      "title_canonical": "Invisible Sensation",
+      "original_artist": "UNISON SQUARE GARDEN",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 19,
+      "song_id": "song_56971f5c81",
+      "start_seconds": 6231,
+      "end_seconds": 6480,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヒトリノ夜",
+      "title_canonical": "ヒトリノ夜",
+      "original_artist": "ポルノグラフィティ",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 20,
+      "song_id": "song_0029f1c9e8",
+      "start_seconds": 6530,
+      "end_seconds": 6730,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "KICK BACK",
+      "title_canonical": "KICK BACK",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": "不同調性（轉調）重唱版",
+      "clips": []
+    },
+    {
+      "track_index": 21,
+      "song_id": "song_e4ecae1025",
+      "start_seconds": 6855,
+      "end_seconds": 7103,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "GO!!!",
+      "title_canonical": "GO!!!",
+      "original_artist": "FLOW",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 22,
+      "song_id": "song_a3dd6f93de",
+      "start_seconds": 7190,
+      "end_seconds": 7430,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ウィーアー!",
+      "title_canonical": "ウィーアー!",
+      "original_artist": "きただにひろし",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": "安可壓軸曲",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 474,
+      "end_seconds": 583,
+      "title_zh_tw": "開場問候與和服發表會感謝",
+      "summary_zh_tw": "感謝觀眾收看和服展示與廣告企劃，提到自己剛起床正好趁早晨低音域多唱些偏低沉的曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 2076,
+      "end_seconds": 2150,
+      "title_zh_tw": "早晨低音嗓與 Aimer 選曲",
+      "summary_zh_tw": "笑稱剛醒來的微啞嗓音很適合唱 Aimer 的歌曲，並與觀眾互動決定繼續選唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 2811,
+      "end_seconds": 2871,
+      "title_zh_tw": "歌回節奏調整與中場預告",
+      "summary_zh_tw": "預告本次歌回大約兩小時，唱完九首後準備逐步轉向更熱血活潑的曲風。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 4823,
+      "end_seconds": 4960,
+      "title_zh_tw": "《阿宅的戀愛太難》與新合唱預告",
+      "summary_zh_tw": "分享偶然認識 sumika 樂團的契機，並預告預計約兩個月後將推出期待已久的合唱翻唱作品。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 7430,
+      "end_seconds": 7791,
+      "title_zh_tw": "結尾感謝、和服接力與聯動預告",
+      "summary_zh_tw": "回顧今日共唱 22 首歌並邀請大家使用專屬標籤分享和服感想，預告晚間與 Kiara 的和服聯動教室後道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b027",
+  "source_generated_at": "2026-12-14T11:00:00Z"
+}

@@ -1,0 +1,270 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "kGVUL5fKQZc",
+  "channel_id": "UCKMWFR6lAstLa7Vbf5dH7ig",
+  "channel_name": "Rindo Chihaya",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【 縦型歌枠/KARAOKE】　すきま時間にうたっちゃお～～【 #輪堂千速 / #hololivedev_is  #FLOWGLOW 】",
+  "published_at": "2025-09-02T10:26:45Z",
+  "duration_seconds": 3999,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Rindo Chihaya"
+  ],
+  "stream_summary_zh_tw": "本場為輪堂千速因提早返家而在空檔臨時加開的直式突發歌回。從想唱〈セプテンバーさん〉開始，順勢演變成全程 10 首皆為 RADWIMPS 歌曲的限定歌回，包含〈君と羊と青〉、〈会心の一撃〉、〈ふたりごと〉、〈いいんですか?〉、電影《你的名字。》四首名曲以及個人最愛的〈トレモロ〉。過程中穿插了音訊介面設定排查、感謝訂閱突破 43.7 萬人、忘記更換封面圖的趣味插曲，並預告晚間 8 點的遊戲直播。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 10,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_d5042ba3fa",
+      "start_seconds": 327,
+      "end_seconds": 637,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "セプテンバーさん (September San)／RADWIMPS",
+      "title_canonical": "セプテンバーさん",
+      "original_artist": "RADWIMPS",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_9d0e922aa8",
+      "start_seconds": 823,
+      "end_seconds": 984,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "君と羊と青 (Kimi to Hitsuji to Ao)／RADWIMPS",
+      "title_canonical": "君と羊と青",
+      "original_artist": "RADWIMPS",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_87cfc34b65",
+      "start_seconds": 1060,
+      "end_seconds": 1331,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "会心の一撃 (Kaishin no Ichigeki)／RADWIMPS",
+      "title_canonical": "会心の一撃",
+      "original_artist": "RADWIMPS",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_92f9f2d202",
+      "start_seconds": 1594,
+      "end_seconds": 1882,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ふたりごと (Futarigoto)／RADWIMPS",
+      "title_canonical": "ふたりごと",
+      "original_artist": "RADWIMPS",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_f49d992d9d",
+      "start_seconds": 2103,
+      "end_seconds": 2355,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "いいんですか? (Iindesuka?)／RADWIMPS",
+      "title_canonical": "いいんですか?",
+      "original_artist": "RADWIMPS",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_cf140147b4",
+      "start_seconds": 2450,
+      "end_seconds": 2722,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "前前前世 (Zenzenzense)／RADWIMPS",
+      "title_canonical": "前前前世",
+      "original_artist": "RADWIMPS",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_fa117a487d",
+      "start_seconds": 2733,
+      "end_seconds": 3075,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "なんでもないや (Nandemonaiya)／RADWIMPS",
+      "title_canonical": "なんでもないや",
+      "original_artist": "RADWIMPS",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_acdcf15790",
+      "start_seconds": 3081,
+      "end_seconds": 3484,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "スパークル (Sparkle)／RADWIMPS",
+      "title_canonical": "スパークル",
+      "original_artist": "RADWIMPS",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_7e48102c0d",
+      "start_seconds": 3515,
+      "end_seconds": 3644,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夢灯籠 (Dream Lantern)／RADWIMPS",
+      "title_canonical": "夢灯籠",
+      "original_artist": "RADWIMPS",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_805c20362f",
+      "start_seconds": 3704,
+      "end_seconds": 3899,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "トレモロ (Tremolo)／RADWIMPS",
+      "title_canonical": "トレモロ",
+      "original_artist": "RADWIMPS",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 121,
+      "end_seconds": 326,
+      "title_zh_tw": "突發開播問候與伴奏音量測試",
+      "summary_zh_tw": "說明因提早回家而臨時加開直式歌回，換上背心造型後嘗試設定伴奏輸出與麥克風。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 638,
+      "end_seconds": 822,
+      "title_zh_tw": "談論〈セプテンバーさん〉現場版與選曲感想",
+      "summary_zh_tw": "分享很喜歡 RADWIMPS 現場演唱時的觀眾互動與長音詮釋，並決定繼續演唱〈君と羊と青〉一雪前恥。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 985,
+      "end_seconds": 1059,
+      "title_zh_tw": "自嘲咬字太趕並挑戰〈会心の一撃〉",
+      "summary_zh_tw": "笑稱剛才快歌咬字差點跟不上，感謝新訂閱觀眾後決定接著挑戰難度更高的〈会心の一撃〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1332,
+      "end_seconds": 1593,
+      "title_zh_tw": "43.7 萬訂閱感謝與伴奏中斷排查",
+      "summary_zh_tw": "感謝頻道訂閱人數突破 43 萬 7 千人並呼籲朝 50 萬邁進；隨後在準備演唱〈ふたりごと〉時因音訊設定問題導致伴奏屢次中斷，反覆排查並試唱調整。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1883,
+      "end_seconds": 2102,
+      "title_zh_tw": "說明錄音介面設定烏龍與決定 RADWIMPS 主題",
+      "summary_zh_tw": "解釋剛才伴奏中斷是因為卡拉 OK 軟體偵測不到麥克風輸入的設定問題，並笑說乾脆順勢繼續唱 RADWIMPS 的高人氣曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2356,
+      "end_seconds": 2449,
+      "title_zh_tw": "即興改詞謝訂閱與封面烏龍插曲",
+      "summary_zh_tw": "用〈いいんですか?〉旋律即興改詞感謝觀眾訂閱，並突然發現直播忘記換成新做的背心封面而笑稱「逆詐欺」。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 2723,
+      "end_seconds": 2732,
+      "title_zh_tw": "轉換氣氛進入《你的名字。》組曲",
+      "summary_zh_tw": "唱完〈前前前世〉後簡短切換心情，隨即接唱〈なんでもないや〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 3485,
+      "end_seconds": 3514,
+      "title_zh_tw": "《你的名字。》配樂愛曲分享",
+      "summary_zh_tw": "回味剛才接連演唱的三首《你的名字。》歌曲，表示睡前常循環聆聽原聲帶，決定再加唱〈夢灯籠〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 3645,
+      "end_seconds": 3703,
+      "title_zh_tw": "預告最後一首與私心最愛曲目",
+      "summary_zh_tw": "開播滿一小時後宣布迎來最後一首，特地挑選無關電影作品、純粹是個人最愛的 RADWIMPS 歌曲〈トレモロ〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 3900,
+      "end_seconds": 3998,
+      "title_zh_tw": "結尾道別與預告 20 點《7 Days to Die》直播",
+      "summary_zh_tw": "回顧這場意外成行的 RADWIMPS 全曲目歌回，感謝新舊觀眾支持，並預告晚上 8 點將接續遊玩《7 Days to Die》。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w2-b010",
+  "source_generated_at": "2026-12-13T23:08:00Z"
+}

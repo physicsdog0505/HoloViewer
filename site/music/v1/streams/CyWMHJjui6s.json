@@ -1,0 +1,507 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "CyWMHJjui6s",
+  "channel_id": "UCqm3BQLlJfvkTsX_hvm0UmA",
+  "channel_name": "Tsunomaki Watame",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】やっはー！ただいまー！！！【角巻わため/ホロライブ４期生】",
+  "published_at": "2022-04-28T18:15:54Z",
+  "duration_seconds": 20889,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Tsunomaki Watame"
+  ],
+  "stream_summary_zh_tw": "角巻わため回歸後的「わためぇ Night Fever!!」番外篇歌回，前半約兩小時演唱13首歌曲（期間穿插King Gnu〈BOY〉MV同時視聽並首度於歌回現場演唱原創曲〈おはようのうた〉），尾聲向海內外觀眾朗讀親筆信並紀念突破121萬訂閱，後半段則為長時段Super Chat感謝讀念。",
+  "track_count": 13,
+  "playable_track_count": 13,
+  "talk_chapter_count": 4,
+  "clip_count": 18,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_79e7f1c82f",
+      "start_seconds": 809,
+      "end_seconds": 1026,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "踊",
+      "title_canonical": "踊",
+      "original_artist": "Ado",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "fBWZlXU7yQE",
+          "title": "Adorable Oveja Causa Estragos Masivos al Corazón",
+          "channel_name": "Holo Subs ES",
+          "published_at": null,
+          "duration_seconds": 112,
+          "source_start_seconds": 809,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_a85e274b92",
+      "start_seconds": 1168,
+      "end_seconds": 1359,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ベノム",
+      "title_canonical": "ベノム",
+      "original_artist": "かいりきベア feat. flower",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_cdc286f9e5",
+      "start_seconds": 1482,
+      "end_seconds": 1705,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Clattanoia",
+      "title_canonical": "Clattanoia",
+      "original_artist": "OxT",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_28fec16a69",
+      "start_seconds": 1930,
+      "end_seconds": 2134,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "第六感",
+      "title_canonical": "第六感",
+      "original_artist": "Reol",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_7c3411ad96",
+      "start_seconds": 2407,
+      "end_seconds": 2645,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "乙女解剖",
+      "title_canonical": "乙女解剖",
+      "original_artist": "DECO*27 feat. 初音ミク",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_7ad6384a43",
+      "start_seconds": 2776,
+      "end_seconds": 2978,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "バラライカ",
+      "title_canonical": "バラライカ",
+      "original_artist": "月島きらり starring 久住小春",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_084185edc5",
+      "start_seconds": 3281,
+      "end_seconds": 3562,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "あくあ色ぱれっと",
+      "title_canonical": "あくあ色ぱれっと",
+      "original_artist": "湊あくあ",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_d62dc0e6b4",
+      "start_seconds": 4499,
+      "end_seconds": 4755,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ジョバイロ",
+      "title_canonical": "ジョバイロ",
+      "original_artist": "ポルノグラフィティ",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_aa06500ce1",
+      "start_seconds": 5075,
+      "end_seconds": 5325,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "おはようのうた",
+      "title_canonical": "おはようのうた",
+      "original_artist": "角巻わため",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "First live performance in a karaoke stream",
+      "clips": [
+        {
+          "clip_video_id": "-9ZgZ9NwaAc",
+          "title": "【茶番】アンコール前に帰ろうとするわためいとを食べちゃうわためぇ【角巻わため/ホロライブ切り抜き】",
+          "channel_name": "カットライブ / CutLive",
+          "published_at": null,
+          "duration_seconds": 85,
+          "source_start_seconds": 5075,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "6oaNok1RgFI",
+          "title": "BLに疎くてアンジャッシュしちゃうわためぇ【角巻わため/ホロライブ切り抜き】",
+          "channel_name": "カットライブ / CutLive",
+          "published_at": null,
+          "duration_seconds": 61,
+          "source_start_seconds": 5075,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "9QmqmI3oQoc",
+          "title": "きんに君になる角巻わため【ホロライブ/切り抜き】",
+          "channel_name": "Vtuberで目と耳が幸せ【わため切り抜き】",
+          "published_at": null,
+          "duration_seconds": 42,
+          "source_start_seconds": 5075,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "HuHMCyh-D48",
+          "title": "綿芽一聽說有十連休...馬上就開始擔心起綿友的身體了w【角巻わため】【角卷綿芽】【Vtuber中文翻譯】",
+          "channel_name": "タク-ふーみ專門店",
+          "published_at": null,
+          "duration_seconds": 62,
+          "source_start_seconds": 5075,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "ODq5u2Yvd1I",
+          "title": "【4/28】ホロライブの昨日の見所まとめてみました【夜空メル・不知火フレア・雪花ラミィ・ラプラス・さくらみこ・尾丸ポルカ・常闇トワ・博衣こより・天音かなた・戌神ころね・角巻わため/ホロライブ切り抜き】",
+          "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+          "published_at": null,
+          "duration_seconds": 1332,
+          "source_start_seconds": 5075,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "QPSL3Ry8wY8",
+          "title": "3連休中に生活リズムが変わり、おばあちゃんみたいになっていたわためw【ホロライブ切り抜き/角巻わため】",
+          "channel_name": "ホロの休憩部屋",
+          "published_at": null,
+          "duration_seconds": 87,
+          "source_start_seconds": 5075,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "SyWg8BhwA3U",
+          "title": "這兩人在火鍋店犯蠢時...還剛好被店員看到了w【角巻わため】【角卷綿芽】【Vtuber中文翻譯】",
+          "channel_name": "タク-ふーみ專門店",
+          "published_at": null,
+          "duration_seconds": 92,
+          "source_start_seconds": 5075,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "YsCpNvoA6wg",
+          "title": "わためいとを食べる角巻わため【ホロライブ/切り抜き】",
+          "channel_name": "Vtuberで目と耳が幸せ【わため切り抜き】",
+          "published_at": null,
+          "duration_seconds": 70,
+          "source_start_seconds": 5075,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "cafE_yeas3g",
+          "title": "渾身のギャグでわためと店員さんを爆笑させたルイ姉【角巻わため/ホロライブ/切り抜き】",
+          "channel_name": "ホロライブ研究所 / ホロライブ切り抜き",
+          "published_at": null,
+          "duration_seconds": 161,
+          "source_start_seconds": 5075,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "yIc5KcTxtTI",
+          "title": "三連休後就是要開到爽阿 說要去睡的給我出來!!【hololive中文】【Vtuber精華】【角巻わため】【角卷綿芽】",
+          "channel_name": "角卷Hippo",
+          "published_at": null,
+          "duration_seconds": 105,
+          "source_start_seconds": 5075,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_aed98194d8",
+      "start_seconds": 5834,
+      "end_seconds": 6124,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "白日",
+      "title_canonical": "白日",
+      "original_artist": "King Gnu",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_8a8860c2f3",
+      "start_seconds": 6542,
+      "end_seconds": 6670,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "EYE",
+      "title_canonical": "EYE",
+      "original_artist": "Kanaria",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_bdb775785d",
+      "start_seconds": 6765,
+      "end_seconds": 6965,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "フォニイ",
+      "title_canonical": "フォニイ",
+      "original_artist": "ツミキ",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_f59aff16ae",
+      "start_seconds": 7160,
+      "end_seconds": 7418,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "PONPONPON",
+      "title_canonical": "PONPONPON",
+      "original_artist": "きゃりーぱみゅぱみゅ",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 809,
+      "title_zh_tw": "開場問候與わためぇ Night Fever!! 番外篇開啟",
+      "summary_zh_tw": "向大家高喊「ただいまー！」，介紹本次回歸歌回並開始暖場。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3725,
+      "end_seconds": 3955,
+      "title_zh_tw": "King Gnu〈BOY〉MV 同時視聽",
+      "summary_zh_tw": "與觀眾一起觀看King Gnu的〈BOY〉MV並分享感想（非現場演唱曲目）。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 7418,
+      "end_seconds": 8084,
+      "title_zh_tw": "給海內外粉絲的親筆信與紀念截圖",
+      "summary_zh_tw": "朗讀寫給日本與海外粉絲的日文、英文親筆信，感謝大家陪伴達成121萬訂閱並一起拍攝紀念截圖。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 8084,
+      "end_seconds": 20888,
+      "title_zh_tw": "Super Chat 感謝讀念",
+      "summary_zh_tw": "後半段進入長時段的Super Chat讀念環節，逐一感謝觀眾的支持與鼓勵。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "263Za_JqocE",
+      "title": "【バラライカ Balalaika】 綿芽的9倍快樂!!【角巻わため】【角卷綿芽】【Vtuber中文翻譯】【Vtuber精華】【hololive中文】",
+      "channel_name": "萌毒的廢片專門店",
+      "published_at": null,
+      "duration_seconds": 222,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "eV1flTSNT4M",
+      "title": "【中日字幕】乙女解剖【角巻わため/角卷綿芽/Tsunomaki Watame/ホロライブ/Hololive】【Vtuber 中文翻譯】",
+      "channel_name": "Fir3k0",
+      "published_at": null,
+      "duration_seconds": 229,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "hFLdUJyKszs",
+      "title": "So many memberships gifting in Watame ch.【Eng sub/Hololive clip】",
+      "channel_name": "【Hololive TL】Holo for you",
+      "published_at": null,
+      "duration_seconds": 191,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "lTn9jMJ37pA",
+      "title": "¡(Mis) Mejores Momentos de Hololive 2022!",
+      "channel_name": "Holo Subs ES",
+      "published_at": null,
+      "duration_seconds": 2284,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "mRWR3T9Uxh0",
+      "title": "EYE - Kanaria【角巻わため/角卷綿芽/Tsunomaki Watame/ホロライブ/Hololive】【Vtuber 中文翻譯/中日字幕】",
+      "channel_name": "Fir3k0",
+      "published_at": null,
+      "duration_seconds": 135,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "uUVmNWcVCmg",
+      "title": "【ホロメンとあの頃に戻れる】懐メロシリーズ・Part10〈14年・15年〉",
+      "channel_name": "ホロライブゲーマーズ【切り抜き】",
+      "published_at": null,
+      "duration_seconds": 9019,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "xloRS4ShaKg",
+      "title": "Face Dancing Watame【Eng sub/Hololive clip】 #shorts",
+      "channel_name": "【Hololive TL】Holo for you",
+      "published_at": null,
+      "duration_seconds": 16,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b049",
+  "source_generated_at": "2026-12-14T09:42:00Z"
+}

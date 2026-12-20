@@ -1,0 +1,618 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "_pC9JaHyyjQ",
+  "channel_id": "UCZlDXzGoo7d44bwdNObFacg",
+  "channel_name": "Amane Kanata",
+  "group": "JP",
+  "member_status": "graduated",
+  "title": "【3DLIVE】バーチャルアイドルが踊ってみた！ #かなたんしか勝たん【天音かなた/ホロライブ】",
+  "published_at": "2022-04-22T13:02:47Z",
+  "duration_seconds": 3680,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Amane Kanata",
+    "Minato Aqua",
+    "Aki Rosenthal",
+    "Yozora Mel",
+    "Oozora Subaru",
+    "Momosuzu Nene"
+  ],
+  "stream_summary_zh_tw": "天音彼方親自擔任企劃與演出導演的 3D 生日紀念 Live，主題為「虛擬偶像挑戰高難度舞蹈」，邀請湊阿庫婭、亞綺・羅森塔爾、夜空梅露、大空昴與桃鈴音音作為來賓共演，並帶來雙彼方共舞、新原創曲《中空の庭》以及多首唱跳代表作。",
+  "track_count": 13,
+  "playable_track_count": 13,
+  "talk_chapter_count": 3,
+  "clip_count": 26,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_63c8d9371f",
+      "start_seconds": 159,
+      "end_seconds": 245,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アニマル",
+      "title_canonical": "アニマル",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "XUH9vl24f7Y",
+          "title": "アニマル限定 hololive聽歌猜人【第四回】",
+          "channel_name": "ふみ / Fumi",
+          "published_at": null,
+          "duration_seconds": 147,
+          "source_start_seconds": 159,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_c4174d88ed",
+      "start_seconds": 323,
+      "end_seconds": 538,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "お願いマッスル",
+      "title_canonical": "お願いマッスル",
+      "original_artist": "紗倉ひびき(ファイルーズあい) & 街雄鳴造(石川界人)",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_7e195f1329",
+      "start_seconds": 558,
+      "end_seconds": 800,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "宵々古今",
+      "title_canonical": "宵々古今",
+      "original_artist": "REOL",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_5e0da97141",
+      "start_seconds": 880,
+      "end_seconds": 1070,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "神っぽいな",
+      "title_canonical": "神っぽいな",
+      "original_artist": "ピノキオピー",
+      "singers": [
+        "Amane Kanata",
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "km0AOhLSrS4",
+          "title": "Kanata and Aqua duet - Kamippoi na - 神っぽいな【Hololive/ENG Sub】",
+          "channel_name": "Hololive are Idols [TL]",
+          "published_at": null,
+          "duration_seconds": 206,
+          "source_start_seconds": 880,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_b5671cabd9",
+      "start_seconds": 1075,
+      "end_seconds": 1205,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "トンデモワンダーズ",
+      "title_canonical": "トンデモワンダーズ",
+      "original_artist": "sasakure.UK",
+      "singers": [
+        "Amane Kanata",
+        "Aki Rosenthal",
+        "Yozora Mel",
+        "Oozora Subaru",
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_62ecc1c1dd",
+      "start_seconds": 1215,
+      "end_seconds": 1470,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "GO! GO! MANIAC",
+      "title_canonical": "GO! GO! MANIAC",
+      "original_artist": "放課後ティータイム",
+      "singers": [
+        "Amane Kanata",
+        "Aki Rosenthal",
+        "Yozora Mel",
+        "Oozora Subaru",
+        "Momosuzu Nene"
+      ],
+      "version_note": "3D樂團演出",
+      "clips": [
+        {
+          "clip_video_id": "9ppa3mxkAMY",
+          "title": "🎤 [3D LIVE] GO! GO! MANIAC  [카나타,멜,아키,스바루,네네]",
+          "channel_name": "츠유 Tsuyu",
+          "published_at": null,
+          "duration_seconds": 250,
+          "source_start_seconds": 1215,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_7669c9e2e9",
+      "start_seconds": 1480,
+      "end_seconds": 1715,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "GETCHA!",
+      "title_canonical": "GETCHA!",
+      "original_artist": "Giga & KIRA",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": "雙彼方共演",
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_ff9563559e",
+      "start_seconds": 1870,
+      "end_seconds": 2185,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "One Last Kiss",
+      "title_canonical": "One Last Kiss",
+      "original_artist": "宇多田ヒカル",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_be35b72e44",
+      "start_seconds": 2191,
+      "end_seconds": 2415,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Beautiful World",
+      "title_canonical": "Beautiful World",
+      "original_artist": "宇多田ヒカル",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_3776023d5c",
+      "start_seconds": 2468,
+      "end_seconds": 2746,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "中空の庭",
+      "title_canonical": "中空の庭",
+      "original_artist": "天音かなた",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": "原創曲初公開",
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_42b7e0a3a6",
+      "start_seconds": 2875,
+      "end_seconds": 3075,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "恋",
+      "title_canonical": "恋",
+      "original_artist": "星野源",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_e9a547fd68",
+      "start_seconds": 3150,
+      "end_seconds": 3365,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "特者生存ワンダラダー!!",
+      "title_canonical": "特者生存ワンダラダー!!",
+      "original_artist": "天音かなた",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_6fec76bca4",
+      "start_seconds": 3375,
+      "end_seconds": 3590,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ダダダダ天使",
+      "title_canonical": "ダダダダ天使",
+      "original_artist": "ナナヲアカリ",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 155,
+      "title_zh_tw": "3D Live 開場與演出導覽",
+      "summary_zh_tw": "天音彼方開場問候，介紹本次親自監製的 3D 唱跳 Live 主題。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1720,
+      "end_seconds": 1865,
+      "title_zh_tw": "來賓共演段落回顧 MC",
+      "summary_zh_tw": "感謝湊阿庫婭與亞綺・羅森塔爾、夜空梅露、大空昴、桃鈴音音參與高難度唱跳與樂團企劃。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 2750,
+      "end_seconds": 2870,
+      "title_zh_tw": "新原創曲《中空の庭》介紹",
+      "summary_zh_tw": "分享新曲製作心得與柳凪、bermei.inazawa 合作感想。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "0U_kc_MeBQE",
+      "title": "Kanata Makes Everyone Embarrassed By Saying The Line (April Fool 2023)",
+      "channel_name": "Gorira Ch.",
+      "published_at": null,
+      "duration_seconds": 34,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "6V0ygkeCXdw",
+      "title": "【ホロメンとあの頃に戻れる】懐メロシリーズ・Part8〈10年・11年〉",
+      "channel_name": "ホロライブゲーマーズ【切り抜き】",
+      "published_at": null,
+      "duration_seconds": 9710,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "7IkEzeoZFto",
+      "title": "スバルってこんな技持ってたっけ?w【ホロライブ切り抜き/大空スバル/3D】#shorts",
+      "channel_name": "ホロライブ切り抜きch / V沼のシュバ元",
+      "published_at": null,
+      "duration_seconds": 7,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "8DVQLnEE8PQ",
+      "title": "【耳が幸せ♥】天音かなたと湊あくあの神っぽいな【ホロライブ/切り抜き】 #shorts",
+      "channel_name": "あいらV【Vtuber切り抜き】",
+      "published_at": null,
+      "duration_seconds": 27,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "B70EkTlfQN4",
+      "title": "駆け寄るあくたん神っぽいかなたん【ホロライブ切り抜き/天音かなた】 #shorts",
+      "channel_name": "Holopon【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 28,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "DZ3vuQfifD4",
+      "title": "3周年記念ライブに関する告知をしてくれるかなたん【ホロライブ切り抜き/天音かなた】",
+      "channel_name": "★切り抜きかなたん★",
+      "published_at": null,
+      "duration_seconds": 364,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "FbmKs_bJ8tQ",
+      "title": "【記念MAD/4th fes】ホロライブが好きな全ての人へ【空色デイズ/大空スバル】",
+      "channel_name": "VTuber速報",
+      "published_at": null,
+      "duration_seconds": 261,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "QIKOVHwQx9g",
+      "title": "[FAN MV] Fansa - 키류 코코 (feat. HoloForce) ~ 1Y later",
+      "channel_name": "하땃쥐 Hatachi",
+      "published_at": null,
+      "duration_seconds": 311,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "YIQiwNKvLhY",
+      "title": "Kanata has a message for her audience",
+      "channel_name": "yamete kudasubs",
+      "published_at": null,
+      "duration_seconds": 23,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "b6MxnROomLU",
+      "title": "ホロライブの技術ってすげー!【天音かなた / ホロライブ / 切り抜き】",
+      "channel_name": "ホロライブ切り抜き / 灯clip",
+      "published_at": null,
+      "duration_seconds": 129,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "bX4cGGL5QUg",
+      "title": "最高に可愛い所厳選、かなたそ2周年【ホロライブ切り抜き/天音かなた/大空スバル/夜空メル/桃鈴ねね/アキロゼ/3D】#shorts",
+      "channel_name": "ホロライブ切り抜きch / V沼のシュバ元",
+      "published_at": null,
+      "duration_seconds": 61,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "bqnu58kAJMQ",
+      "title": "Kanata calls her overseas viewers \"Hi honey\" on her 3D live concert [Hololive/Eng sub]",
+      "channel_name": "Sushi Clips",
+      "published_at": null,
+      "duration_seconds": 33,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "e-VXnJwAxi0",
+      "title": "【無編集版】世界一_双獅激天 GETCHA_分断・閃光玉・罠禁止_04\"49\"48討伐【廢片】",
+      "channel_name": "失去推的頻道",
+      "published_at": null,
+      "duration_seconds": 290,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "eFgEfQBxVv0",
+      "title": "【中日字幕】中空の庭 (Live ver.)【天音かなた/天音彼方/Amane Kanata/ホロライブ/Hololive】【Vtuber 中文剪輯】",
+      "channel_name": "Fir3k0",
+      "published_at": null,
+      "duration_seconds": 311,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "eRSO6crRUfA",
+      "title": "【雑談まとめ】ダンスの先生に褒められて恥ずかしくなっちゃうかなたんw他8本【ホロライブ切り抜き/天音かなた】",
+      "channel_name": "ホロライブ切り抜きまとめ💫",
+      "published_at": null,
+      "duration_seconds": 829,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "gByQyLWMC-Y",
+      "title": "トンデモワンダーズ【ホロライブ/さくらみこ・夜空メル・アキロゼ・大空スバル・猫又おかゆ・戌神ころね・不知火フレア・天音かなた・雪花ラミィ・桃鈴ねね・尾丸ポルカ/切り抜き】",
+      "channel_name": "ひなん【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 195,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "kspNVJPbFj8",
+      "title": "【ホロライブ切り抜き】完璧かなたんとライブかなたんのダンス演出が素晴らしすぎるGETCHA!【天音かなた】",
+      "channel_name": "みにホロ!",
+      "published_at": null,
+      "duration_seconds": 267,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "nX_es_3uqH4",
+      "title": "3Dライブでトラウマの曲と向き合うかなたんw【ホロライブ切り抜き/天音かなた】",
+      "channel_name": "ホロライブ切り抜きまとめ💫",
+      "published_at": null,
+      "duration_seconds": 120,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "r3uip246cZg",
+      "title": "真っ白な怪力天使が歌う3DLIVEで\"特者生存ワンダラダー!!\"が良すぎた【ホロライブ切り抜き/#かなたんしか勝たん/天音かなた】#shorts",
+      "channel_name": "ホロロ",
+      "published_at": null,
+      "duration_seconds": 58,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ug6mqgL08l8",
+      "title": "筋肉系天使アイドル天音かなたのお願いマッスル!!【ホロライブ切り抜き/天音かなた】#Shorts",
+      "channel_name": "ホロライブ切り抜きまとめ💫",
+      "published_at": null,
+      "duration_seconds": 42,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "vkvJqFXqGbs",
+      "title": "フクムラダッシュの再現をしたくてあくあちゃんにあくあジェットをしてもらったかなたん【天音かなた/湊あくあ/ホロライブ】",
+      "channel_name": "あてぃしの!【切り抜きちゃんねる】",
+      "published_at": null,
+      "duration_seconds": 357,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "wGelbHzhsNU",
+      "title": "かなたんが伝えてくれた愛まとめ💫【天音かなた/ホロライブ切り抜き】",
+      "channel_name": "カットライブ / CutLive",
+      "published_at": null,
+      "duration_seconds": 112,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "x0pEYhIZvIU",
+      "title": "トコトコ走るあくたんが可愛くて・・・【ホロライブ切り抜き/湊あくあ/天音かなた/3D】#shorts",
+      "channel_name": "ホロライブ切り抜きch / V沼のシュバ元",
+      "published_at": null,
+      "duration_seconds": 59,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b049",
+  "source_generated_at": "2026-12-14T09:40:00Z"
+}

@@ -1,0 +1,136 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "RQn7biOiqHs",
+  "channel_id": "UC8rcEBzJSleTkf_-agPM20g",
+  "channel_name": "IRyS",
+  "group": "EN",
+  "member_status": "active",
+  "title": "【THE DEVIL WEARS HOPE 3D LIVE】 IRyS Anniversary LIVE #DevilWearsHope",
+  "published_at": "2024-11-17T04:03:06Z",
+  "duration_seconds": 3654,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "partial_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "IRyS",
+    "兎田ぺこら"
+  ],
+  "stream_summary_zh_tw": "IRyS 的三週年紀念 3D 演唱會「THE DEVIL WEARS HOPE」，以天使與惡魔為主題並邀請來賓合唱組曲，壓軸首次公開原創曲〈Twilight〉，共確認 5 首曲目。",
+  "track_count": 5,
+  "playable_track_count": 5,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_ec0387cf00",
+      "start_seconds": 538,
+      "end_seconds": 750,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "悪魔の子",
+      "title_canonical": "悪魔の子",
+      "original_artist": "ヒグチアイ",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_54cf146d9e",
+      "start_seconds": 1707,
+      "end_seconds": 1925,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "撲殺天使ドクロちゃん",
+      "title_canonical": "撲殺天使ドクロちゃん",
+      "original_artist": "ドクロちゃん (CV. 千葉紗子)",
+      "singers": [
+        "IRyS",
+        "兎田ぺこら"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_520894f842",
+      "start_seconds": 2062,
+      "end_seconds": 2125,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "フォニイ",
+      "title_canonical": "フォニイ",
+      "original_artist": "ツミキ feat. 可不",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_02253d9119",
+      "start_seconds": 2429,
+      "end_seconds": 2710,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "雪の華",
+      "title_canonical": "雪の華",
+      "original_artist": "中島美嘉",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_56d56ea8e3",
+      "start_seconds": 3403,
+      "end_seconds": 3600,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Twilight",
+      "title_canonical": "Twilight",
+      "original_artist": "IRyS",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": "新曲初披露",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 794,
+      "end_seconds": 927,
+      "title_zh_tw": "三週年開場致詞",
+      "summary_zh_tw": "歡迎觀眾收看三週年紀念演唱會並介紹天使與惡魔雙舞台概念。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 2742,
+      "end_seconds": 2875,
+      "title_zh_tw": "來賓組曲感想",
+      "summary_zh_tw": "感謝前輩與來賓參與合唱並預告壓軸新曲發表。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 3261,
+      "end_seconds": 3403,
+      "title_zh_tw": "新曲〈Twilight〉發表",
+      "summary_zh_tw": "宣布緊接著將公開新原創曲〈Twilight〉MV 並於現場首唱。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w3-b006",
+  "source_generated_at": "2026-12-13T19:52:00Z"
+}

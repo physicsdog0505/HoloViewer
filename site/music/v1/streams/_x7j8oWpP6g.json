@@ -1,0 +1,304 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "_x7j8oWpP6g",
+  "channel_id": "UCZlDXzGoo7d44bwdNObFacg",
+  "channel_name": "Amane Kanata",
+  "group": "JP",
+  "member_status": "graduated",
+  "title": "【げつよる歌枠】バーロー！コナン主題歌特集～倉木麻衣多めで～【天音かなた/ホロライブ4期生】",
+  "published_at": "2020-06-15T16:52:36Z",
+  "duration_seconds": 9078,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Amane Kanata"
+  ],
+  "stream_summary_zh_tw": "天音かなた的週一深夜「名偵探柯南」主題曲特集歌回，以倉木麻衣與 GARNET CROW 等經典曲目為主軸；期間因 Cubase 試用期到期而將部分曲目改以清唱呈現，後半段則進行約 1.5 小時的 Super Chat 感謝與雜談。",
+  "track_count": 12,
+  "playable_track_count": 12,
+  "talk_chapter_count": 2,
+  "clip_count": 5,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_72fa5283b7",
+      "start_seconds": 348,
+      "end_seconds": 627,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "謎",
+      "title_canonical": "謎",
+      "original_artist": "小松未歩",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_fad7a450de",
+      "start_seconds": 767,
+      "end_seconds": 985,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Secret of my heart",
+      "title_canonical": "Secret of my heart",
+      "original_artist": "倉木麻衣",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_3ea98d7f23",
+      "start_seconds": 1094,
+      "end_seconds": 1328,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "As the Dew",
+      "title_canonical": "As the Dew",
+      "original_artist": "GARNET CROW",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_9ba3300095",
+      "start_seconds": 1423,
+      "end_seconds": 1517,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "恋はスリル、ショック、サスペンス",
+      "title_canonical": "恋はスリル、ショック、サスペンス",
+      "original_artist": "愛内里菜",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": "アカペラ",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_e0be289ad2",
+      "start_seconds": 1586,
+      "end_seconds": 1856,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夢みたあとで",
+      "title_canonical": "夢みたあとで",
+      "original_artist": "GARNET CROW",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_02915f6a27",
+      "start_seconds": 1957,
+      "end_seconds": 2194,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Time after time ～花舞う街で～",
+      "title_canonical": "Time after time ～花舞う街で～",
+      "original_artist": "倉木麻衣",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_832062385b",
+      "start_seconds": 2246,
+      "end_seconds": 2516,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Winter Bells",
+      "title_canonical": "Winter Bells",
+      "original_artist": "倉木麻衣",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_61c8f646dc",
+      "start_seconds": 2588,
+      "end_seconds": 2810,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "PUZZLE",
+      "title_canonical": "PUZZLE",
+      "original_artist": "倉木麻衣",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_edf3e7d918",
+      "start_seconds": 2861,
+      "end_seconds": 2910,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ギリギリchop",
+      "title_canonical": "ギリギリchop",
+      "original_artist": "B'z",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": "アカペラ（一部）",
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_7313f446f9",
+      "start_seconds": 2920,
+      "end_seconds": 2990,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "always",
+      "title_canonical": "always",
+      "original_artist": "倉木麻衣",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": "アカペラ（一部）",
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_5758f7109c",
+      "start_seconds": 3000,
+      "end_seconds": 3066,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "運命のルーレット廻して",
+      "title_canonical": "運命のルーレット廻して",
+      "original_artist": "ZARD",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": "アカペラ（一部）",
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_0d7747d35e",
+      "start_seconds": 3197,
+      "end_seconds": 3487,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "君という光",
+      "title_canonical": "君という光",
+      "original_artist": "GARNET CROW",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 347,
+      "title_zh_tw": "開場與柯南主題歌回介紹",
+      "summary_zh_tw": "向週一深夜到場的觀眾問候，介紹本次受到精選輯啟發的名偵探柯南主題曲歌回，並提到 Cubase 試用期到期的狀況。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3635,
+      "end_seconds": 9077,
+      "title_zh_tw": "Super Chat 感謝與雜談",
+      "summary_zh_tw": "演唱結束後進行長達約 1.5 小時的 Super Chat 唸讀與日常雜談。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "IF7u5NlJ0Tc",
+      "title": "Okayu and Shion Can't Speak English, Matsuri Become a Wife, Edogawa Kanatan",
+      "channel_name": "subartapov",
+      "published_at": null,
+      "duration_seconds": 243,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "WDTmj3KvTPI",
+      "title": "【天音メドレー】げつよる歌枠Conan回​(星期一晚上歌回合集)【作業用BGM】歌回剪輯【天音彼方】(2020/06/15)",
+      "channel_name": "天宮まや音楽盒",
+      "published_at": null,
+      "duration_seconds": 2318,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "WensxYzPSY4",
+      "title": "【ホロメンとあの頃に戻れる】懐メロシリーズ・Part3〈00年・01年〉",
+      "channel_name": "ホロライブゲーマーズ【切り抜き】",
+      "published_at": null,
+      "duration_seconds": 7891,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "fcx7hsfEFuk",
+      "title": "【天音かなた】オー!リバル/ポルノグラフィティ【歌枠切り抜き】歌回剪輯【天音彼方】中日字幕",
+      "channel_name": "天宮まや音楽盒",
+      "published_at": null,
+      "duration_seconds": 40,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "nN0Km_SLy1c",
+      "title": "【6/15】ホロライブの昨日の見所まとめてみました【ときのそら・紫咲シオン・猫又おかゆ・姫森ルーナ・さくらみこ・桐生ココ・夏色まつり・猫又おかゆ・天音かなた・ロボ子・角巻わため】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 913,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b110",
+  "source_generated_at": "2026-12-14T11:10:00Z"
+}

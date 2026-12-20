@@ -1,0 +1,214 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "kFEOWsCKPTU",
+  "channel_id": "UCDqI2jOz0weumE8s7paEk6g",
+  "channel_name": "Robocosan",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【 歌枠】ウィスパー系の優しい歌うたいたいヨル【ホロライブ/ ロボ子さん #ロボ子生放送】",
+  "published_at": "2026-11-18T15:18:49Z",
+  "duration_seconds": 4174,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Robocosan"
+  ],
+  "stream_summary_zh_tw": "ロボ子さん因為睡不著而在深夜突發開啟的「想唱氣音系溫柔歌曲」歌回。全場演唱8首溫柔抒情與輕快曲目，包括西野カナ〈Darling〉、ロクデナシ〈愛が灯る〉、幾田りら〈Answer〉、島谷ひとみ〈夢日和〉、ReoNa〈Amore〉、自己的新原創曲〈微熱〉、苦思許久終於在觀眾提示下想起歌名的上野優華〈好きな人〉，以及 Tani Yuuki〈W / X / Y〉，中間穿插學生時代數學考進特待班、網路斷線、《吉伊卡哇》周邊與飯店門鈴靜音等趣味雜談。",
+  "track_count": 8,
+  "playable_track_count": 8,
+  "talk_chapter_count": 7,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_b5f70e6b2c",
+      "start_seconds": 280,
+      "end_seconds": 520,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Darling",
+      "title_canonical": "Darling",
+      "original_artist": "西野カナ",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_20cfc983ff",
+      "start_seconds": 704,
+      "end_seconds": 880,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "愛がともる",
+      "title_canonical": "愛が灯る",
+      "original_artist": "ロクデナシ",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_b704e5331f",
+      "start_seconds": 1120,
+      "end_seconds": 1364,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アン",
+      "title_canonical": "Answer",
+      "original_artist": "幾田りら",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_b661626370",
+      "start_seconds": 1764,
+      "end_seconds": 1988,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夢びより",
+      "title_canonical": "夢日和",
+      "original_artist": "島谷ひとみ",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_d2ba1cd3ed",
+      "start_seconds": 2153,
+      "end_seconds": 2430,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アモーレ",
+      "title_canonical": "Amore",
+      "original_artist": "ReoNa",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_1856329b0b",
+      "start_seconds": 2707,
+      "end_seconds": 2945,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "微熱",
+      "title_canonical": "微熱",
+      "original_artist": "ロボ子さん",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_f376fe82ed",
+      "start_seconds": 3751,
+      "end_seconds": 3880,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "好きな人",
+      "title_canonical": "好きな人",
+      "original_artist": "上野優華",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": "清唱（記憶片段）",
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_98e97da964",
+      "start_seconds": 3962,
+      "end_seconds": 4071,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "WXY",
+      "title_canonical": "W / X / Y",
+      "original_artist": "Tani Yuuki",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": "部分演唱",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 280,
+      "title_zh_tw": "深夜突發開場與「3」的趣事",
+      "summary_zh_tw": "表示明天中午有收錄但睡不著，所以開台唱些溫柔的歌；聊到 X 上「ロボコ」的「ロ」字看起來很像「3」的話題。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 520,
+      "end_seconds": 704,
+      "title_zh_tw": "電腦網路斷線插曲",
+      "summary_zh_tw": "聊開台前電腦網路一直連不上線、以及剛才直播稍微斷線的小插曲，並歡迎初見觀眾。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 880,
+      "end_seconds": 1120,
+      "title_zh_tw": "腳抽響與歌單檔案遺失",
+      "summary_zh_tw": "唱歌時抱膝坐姿讓腳關節發出「啪」一聲嚇到自己，還發現先前下載的歌單檔案被自己誤刪了。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1364,
+      "end_seconds": 1764,
+      "title_zh_tw": "考試建議與數學特待生回憶",
+      "summary_zh_tw": "給明天要考試的觀眾打氣並自嘲國語漢字很慘，但分享自己小時候僅靠解開一題數學就進入免費夏期講習特待班的往事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2430,
+      "end_seconds": 2707,
+      "title_zh_tw": "動畫推薦與《吉伊卡哇》周邊",
+      "summary_zh_tw": "推薦〈Amore〉搭配的動畫《與妳相戀到生命盡頭》非常催淚，接著聊到《吉伊卡哇》衣服不斷寄來與自己新曲〈微熱〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2945,
+      "end_seconds": 3751,
+      "title_zh_tw": "苦尋奧華子作曲的失戀曲名",
+      "summary_zh_tw": "想唱一首由奧華子提供樂曲、藍色青春校園MV的失戀歌卻怎麼都想不起歌名，翻找許久終於在觀眾提示下想起是上野優華的〈好きな人〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 4071,
+      "end_seconds": 4174,
+      "title_zh_tw": "飯店門鈴烏龍與結尾宣傳",
+      "summary_zh_tw": "聊起住飯店時亂按按鈕把門鈴靜音導致漏接電話的趣事，感謝觀眾深夜陪伴、宣傳首張專輯《Jewel Memory》並道晚安。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w1-b002",
+  "source_generated_at": "2026-12-14T00:46:00Z"
+}

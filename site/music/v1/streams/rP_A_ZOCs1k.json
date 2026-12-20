@@ -1,0 +1,158 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "rP_A_ZOCs1k",
+  "channel_id": "UCa9Y57gfeY0Zro_noHRVrnw",
+  "channel_name": "Himemori Luna",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【 #ホロサマ歌枠リレー 】新作水着お披露目＆盛り上がる曲を歌うのら！【姫森ルーナ/ホロライブ】",
+  "published_at": "2023-07-30T07:32:32Z",
+  "duration_seconds": 1852,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Himemori Luna"
+  ],
+  "stream_summary_zh_tw": "本場為 Hololive Summer 2023 歌枠接力的一棒，由姬森露娜帶來 5 首炒熱氣氛的經典曲目，並在後半段換上新泳裝造型登場，最後接棒給 AZKi。",
+  "track_count": 5,
+  "playable_track_count": 5,
+  "talk_chapter_count": 6,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_0b407a6c74",
+      "start_seconds": 123,
+      "end_seconds": 380,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ワールドイズマイン",
+      "title_canonical": "ワールドイズマイン",
+      "original_artist": "supercell feat. 初音ミク",
+      "singers": [
+        "Himemori Luna"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_6f50273864",
+      "start_seconds": 475,
+      "end_seconds": 770,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "粉雪",
+      "title_canonical": "粉雪",
+      "original_artist": "レミオロメン",
+      "singers": [
+        "Himemori Luna"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_020b08e5e1",
+      "start_seconds": 865,
+      "end_seconds": 1072,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "seasons",
+      "title_canonical": "seasons",
+      "original_artist": "浜崎あゆみ",
+      "singers": [
+        "Himemori Luna"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_61aa1b0427",
+      "start_seconds": 1220,
+      "end_seconds": 1460,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "紅",
+      "title_canonical": "紅",
+      "original_artist": "X JAPAN",
+      "singers": [
+        "Himemori Luna"
+      ],
+      "version_note": "換裝期間演唱",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_ee755f9da2",
+      "start_seconds": 1555,
+      "end_seconds": 1825,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Get Wild",
+      "title_canonical": "Get Wild",
+      "original_artist": "TM NETWORK",
+      "singers": [
+        "Himemori Luna"
+      ],
+      "version_note": "開頭清唱後重唱",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 120,
+      "title_zh_tw": "開場問候與歌枠接力介紹",
+      "summary_zh_tw": "向觀眾打招呼並預告本場將帶來多首帶動氣氛的歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 382,
+      "end_seconds": 472,
+      "title_zh_tw": "喉嚨狀況與後半段換裝預告",
+      "summary_zh_tw": "提到剛睡醒喉嚨有點卡痰，並預告後半段會有泳裝換裝環節。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 772,
+      "end_seconds": 862,
+      "title_zh_tw": "補水休息與選曲說明",
+      "summary_zh_tw": "笑稱雖然選曲不太像夏歌，但都是自己拿手且能炒熱氣氛的曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1075,
+      "end_seconds": 1215,
+      "title_zh_tw": "換裝準備與待機片段",
+      "summary_zh_tw": "表示要去更換泳裝造型，並先播放一段音樂過場。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1462,
+      "end_seconds": 1552,
+      "title_zh_tw": "新泳裝披露與壓軸曲介紹",
+      "summary_zh_tw": "以新泳裝造型登場並介紹最後一首壓軸歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 1826,
+      "end_seconds": 1852,
+      "title_zh_tw": "結尾道別與接棒預告",
+      "summary_zh_tw": "感謝觀眾收聽並將接力棒交給下一棒的 AZKi。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b016",
+  "source_generated_at": "2026-12-14T09:06:42Z"
+}

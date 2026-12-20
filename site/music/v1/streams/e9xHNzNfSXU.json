@@ -1,0 +1,190 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "e9xHNzNfSXU",
+  "channel_id": "UCQ0UDLQCjY0rmuxCDE38FGg",
+  "channel_name": "Natsuiro Matsuri",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】バラードとか【ホロライブ/夏色まつり】",
+  "published_at": "2022-02-05T10:08:08Z",
+  "duration_seconds": 3640,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Natsuiro Matsuri"
+  ],
+  "stream_summary_zh_tw": "夏色祭以抒情慢歌為主軸的約一小時歌回直播，溫柔詮釋 9 首 VOCALOID 抒情名曲、日劇與動畫電影配樂，包括〈心做し〉、〈変わらないもの〉與〈いのちの名前〉。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_55c70dad17",
+      "start_seconds": 198,
+      "end_seconds": 479,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ナノウ - ハロ/ハワユ",
+      "title_canonical": "ハロ/ハワユ",
+      "original_artist": "ナノウ (ほえほえP)",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_1f041d138e",
+      "start_seconds": 636,
+      "end_seconds": 894,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ヨルシカ - だから僕は音楽を辞めた",
+      "title_canonical": "だから僕は音楽を辞めた",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_4743f79db4",
+      "start_seconds": 1013,
+      "end_seconds": 1285,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "蝶々P - 心做し",
+      "title_canonical": "心做し",
+      "original_artist": "蝶々P",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_a63fc8764b",
+      "start_seconds": 1368,
+      "end_seconds": 1575,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "想太 - いかないで",
+      "title_canonical": "いかないで",
+      "original_artist": "想太",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_8a5e43cc63",
+      "start_seconds": 1743,
+      "end_seconds": 1950,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Aimer - カタオモイ",
+      "title_canonical": "カタオモイ",
+      "original_artist": "Aimer",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_155181613d",
+      "start_seconds": 2046,
+      "end_seconds": 2313,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "奥華子 - 変わらないもの",
+      "title_canonical": "変わらないもの",
+      "original_artist": "奥華子",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_ac21b1032c",
+      "start_seconds": 2403,
+      "end_seconds": 2678,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "n-buna - 夜明けと蛍",
+      "title_canonical": "夜明けと蛍",
+      "original_artist": "n-buna",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_25c6c49a8c",
+      "start_seconds": 2850,
+      "end_seconds": 3148,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "優里 - ドライフラワー",
+      "title_canonical": "ドライフラワー",
+      "original_artist": "優里",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_a0a2d2078c",
+      "start_seconds": 3230,
+      "end_seconds": 3446,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "木村弓 - いのちの名前",
+      "title_canonical": "いのちの名前",
+      "original_artist": "木村弓",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 121,
+      "end_seconds": 197,
+      "title_zh_tw": "開場問候與抒情主題說明",
+      "summary_zh_tw": "向觀眾打招呼，預告今天將演唱偏抒情曲風的歌單。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3450,
+      "end_seconds": 3636,
+      "title_zh_tw": "收尾雜談與後續連動預告",
+      "summary_zh_tw": "分享房間擺設與直播間歇規劃，並預告晚上 8 點的連動直播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b056",
+  "source_generated_at": "2026-12-14T10:00:00Z"
+}

@@ -1,0 +1,782 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "HViPZmjIa14",
+  "channel_id": "UC1DCedRgGHBdm81E1llLhOQ",
+  "channel_name": "Usada Pekora",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【3D】＃ホロライブ歌うま大賞【生放送】",
+  "published_at": "2026-06-14T13:12:48Z",
+  "duration_seconds": 7640,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Usada Pekora",
+    "IRyS",
+    "Mori Calliope",
+    "Hakos Baelz",
+    "Koseki Bijou",
+    "Nerissa Ravencroft",
+    "Takanashi Kiara",
+    "Vestia Zeta",
+    "Ayunda Risu",
+    "Moona Hoshinova",
+    "Kobo Kanaeru",
+    "Isaki Riona",
+    "Koganei Niko"
+  ],
+  "stream_summary_zh_tw": "兎田ぺこら主辦、IRyS 擔任共同主持的 3D 歌唱企劃「hololive 歌唱大賞」，集結 hololive EN、ID 與 DEV_IS（FLOW GLOW）共 12 位實力派唱將（含線上參戰的 Takanashi Kiara 與 Ayunda Risu）輪番獻唱代表曲，舞台同步呈現卡拉 OK AI 評分柱。最終由全體出演者互相投票選出本屆大賞得主，由 FLOW GLOW 同期成員響咲リオナ與虎金妃笑虎以同票並列第一名奪得獎盃。",
+  "track_count": 12,
+  "playable_track_count": 12,
+  "talk_chapter_count": 13,
+  "clip_count": 34,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_8f41081d6e",
+      "start_seconds": 764,
+      "end_seconds": 1050,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "恋におちて -Fall in love-",
+      "title_canonical": "恋におちて -Fall in love-",
+      "original_artist": "小林明子",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_19620eb250",
+      "start_seconds": 1258,
+      "end_seconds": 1525,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "もう恋なんてしない",
+      "title_canonical": "もう恋なんてしない",
+      "original_artist": "槇原敬之",
+      "singers": [
+        "Kobo Kanaeru"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_6b0433c4b8",
+      "start_seconds": 1729,
+      "end_seconds": 2068,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "歌鳥風月",
+      "title_canonical": "歌鳥風月",
+      "original_artist": "Aimer",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_19b4a06a9e",
+      "start_seconds": 2267,
+      "end_seconds": 2554,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "桜色舞うころ",
+      "title_canonical": "桜色舞うころ",
+      "original_artist": "中島美嘉",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_a895f360b6",
+      "start_seconds": 2781,
+      "end_seconds": 3068,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "CHANGE THE WORLD",
+      "title_canonical": "CHANGE THE WORLD",
+      "original_artist": "V6",
+      "singers": [
+        "Vestia Zeta"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_22f5f4f105",
+      "start_seconds": 3301,
+      "end_seconds": 3508,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Catch You Catch Me",
+      "title_canonical": "Catch You Catch Me",
+      "original_artist": "グミ",
+      "singers": [
+        "Koseki Bijou"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_ef178c4249",
+      "start_seconds": 3769,
+      "end_seconds": 3941,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "グッバイ宣言",
+      "title_canonical": "グッバイ宣言",
+      "original_artist": "Chinozo",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_6358fa564b",
+      "start_seconds": 4228,
+      "end_seconds": 4467,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "♥Lonely in Gorgeous♥",
+      "title_canonical": "Lonely in Gorgeous",
+      "original_artist": "Tommy february6",
+      "singers": [
+        "Nerissa Ravencroft"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "i9_rknJ3b70",
+          "title": "Nerissa SHOCKS Everyone with her Performance of ♥Lonely in Gorgeous♥ at Pekora's Singing Conteste",
+          "channel_name": "Sena Clips -【HoloEN Bloodraven & Friends】",
+          "published_at": null,
+          "duration_seconds": 451,
+          "source_start_seconds": 4228,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_ba4d6d9abd",
+      "start_seconds": 4689,
+      "end_seconds": 4998,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "素敵だね",
+      "title_canonical": "素敵だね",
+      "original_artist": "RIKKI",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_f629b460f2",
+      "start_seconds": 5243,
+      "end_seconds": 5482,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "生きるよすが",
+      "title_canonical": "生きるよすが",
+      "original_artist": "月詠み",
+      "singers": [
+        "Ayunda Risu"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_6bc2188e23",
+      "start_seconds": 5779,
+      "end_seconds": 6012,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "レディメイド",
+      "title_canonical": "レディメイド",
+      "original_artist": "Ado",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_3e4ceadc9d",
+      "start_seconds": 6220,
+      "end_seconds": 6437,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "心臓",
+      "title_canonical": "心臓",
+      "original_artist": "TOOBOE",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 764,
+      "title_zh_tw": "開場動畫、13 名出演者介紹與 AI 評分規則",
+      "summary_zh_tw": "播放片頭動畫後，由主辦人兎田ぺこら與 MC IRyS 共同開場，依序介紹來自 hololive EN、ID 與 DEV_IS（FLOW GLOW）的 12 位參賽成員（含線上預錄參戰的 Takanashi Kiara 與 Ayunda Risu），說明本企劃緣起於想在最前排近距離聆聽歌回，並示範舞台後方以卡拉 OK AI 採點為基準的紅色高分計分柱，隨後揭曉第一位登台的 IRyS。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1050,
+      "end_seconds": 1258,
+      "title_zh_tw": "IRyS 訪談、父親愛歌故事與專輯宣傳",
+      "summary_zh_tw": "IRyS 坦言擔任首位開唱極度緊張，分享會選唱這首老歌是因為父親從小總在房間開最大音量播放，讓她耳熟能詳；現場揭曉橘色高分成績後，IRyS 宣傳首張正規專輯《DANGERiS》CD 與 LP 黑膠版本，並正式回到 MC 席與兎田ぺこら共同主持。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1525,
+      "end_seconds": 1729,
+      "title_zh_tw": "Kobo Kanaeru 選曲契機與原創曲告知",
+      "summary_zh_tw": "Kobo 表示這首懷舊歌謠曲在印尼相當爆紅，自己也很喜歡其旋律，希望日本觀眾也能聽得開心；兩人提及自兩年前 hololive fes. 後久違見面，Kobo 看到紅色高分計分柱感動落淚，並宣傳最新原創單曲《初恋》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2068,
+      "end_seconds": 2267,
+      "title_zh_tw": "虎金妃笑虎歌聲感動全場與新企劃發表",
+      "summary_zh_tw": "兎田ぺこら聽完直呼感動落淚，稱讚她細膩的情感與抖音表現，笑虎也分享自己對動態抒情曲的喜愛。揭曉高分後，笑虎現場首次公開下週起將開播個人歌唱企劃《歌ってニコネクト》，邀請來賓對談並合唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2554,
+      "end_seconds": 2781,
+      "title_zh_tw": "Moona Hoshinova 抒情選曲與近況訪談",
+      "summary_zh_tw": "Moona 分享最近常唱舞曲與快節奏歌曲，這次特地挑選常駐播放清單的抒情曲轉換心情，並笑說自己在印尼大多待在家裡唱歌。公開高分成績後，Moona 推薦近期發布的原創曲《Distortion》與《Lasting Freedom》MV。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 3068,
+      "end_seconds": 3301,
+      "title_zh_tw": "Vestia Zeta 懷舊動畫歌訪談與新曲預告",
+      "summary_zh_tw": "聊到選唱《犬夜叉》經典主題曲的緣由，Zeta 笑說自己體內有六種人格剛好能分飾原唱六人團體，隨後被兎田ぺこら考最近學到的日文台詞時竟脫口而出網路看來的奇怪句子讓全場急忙喊停。揭曉高分後，Zeta 宣傳近期原創曲《Closer》並預告新作準備中。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 3508,
+      "end_seconds": 3769,
+      "title_zh_tw": "Koseki Bijou 可愛系演出與寶鐘瑪琳教日文插曲",
+      "summary_zh_tw": "兩位 MC 盛讚 Bijou 的可愛魅力與應援打氣，Bijou 表示非常喜歡《庫洛魔法使》才選唱此曲，提到最難咬字的是「誰にも」，並自爆最近從船長寶鐘瑪琳那學到「プリケツ見て」等搞笑日文讓全場笑翻。最後預告《ROCK IN》即將突破 300 萬次觀看。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 3941,
+      "end_seconds": 4228,
+      "title_zh_tw": "Takanashi Kiara 高音挑戰與日本卡拉 OK 趣談",
+      "summary_zh_tw": "兎田ぺこら佩服 Kiara 挑戰《グッバイ宣言》高難度音域的勇氣，Kiara 笑說五年前翻唱過後這次生唱有點小後悔，也分享奧地利沒有像日本那樣的單人卡拉 OK，拿手曲是松浦亞彌的歌。揭曉分數後宣傳專輯代表曲與向日本觀眾介紹 EN 成員的節目《holoEN Wine》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 4467,
+      "end_seconds": 4689,
+      "title_zh_tw": "Nerissa Ravencroft 聲線反差示範與百萬訂閱慶祝",
+      "summary_zh_tw": "兎田ぺこら直呼《Paradise Kiss》片頭曲勾起滿滿回憶，隨後請 Nerissa 現場示範最低沉帥氣與最高亢可愛的聲線反差萌。揭曉高分後，Nerissa 感謝大家陪伴達成頻道 100 萬訂閱，並宣傳新曲《Fear of a Blue World》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 4998,
+      "end_seconds": 5243,
+      "title_zh_tw": "Hakos Baelz《FFX》名曲感動與日本健身日常",
+      "summary_zh_tw": "兎田ぺこら表示過去實況《Final Fantasy X》時曾被這首歌弄哭，因此聽到現場演繹格外感動；Baelz 則分享平時與 IRyS 去唱卡拉 OK 常合唱《薄櫻鬼》曲目，在日本也喜歡攀岩、跳舞、皮拉提斯與重訓。揭曉高分後宣傳原創曲《SNAKE EYES》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 5482,
+      "end_seconds": 5779,
+      "title_zh_tw": "Ayunda Risu 爆發力選曲與雙聲線新歌告知",
+      "summary_zh_tw": "Risu 表示看到大家多選抒情歌，刻意挑選能展現張力的曲目為歌單增添變化，並約定下次來日本要和大家一起去卡拉 OK，也提到自己在《Metropolis》中嘗試過饒舌。揭曉高分後宣布距離百萬訂閱只差一步，並預告 6 月將推出包含「Ayunda」與「Risu」雙聲線版本的新曲《Mirror》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 12,
+      "start_seconds": 6012,
+      "end_seconds": 6220,
+      "title_zh_tw": "響咲リオナ熱血毛遂自薦與生日原創曲宣傳",
+      "summary_zh_tw": "リオナ熱情唱跳令攝影機差點跟不上，她透露當初得知企劃後主動毛遂自薦想用歌聲與舞蹈展現對舞台的熱愛，與 IRyS 初次正式打招呼也備受讚賞。揭曉高分後，リオナ宣傳上個月生誕祭公開的首支原創曲《Ring My Name》MV。",
+      "clips": []
+    },
+    {
+      "chapter_index": 13,
+      "start_seconds": 6437,
+      "end_seconds": 7640,
+      "title_zh_tw": "森カリオペ壓軸演出、全員投票評選與同點大賞頒獎",
+      "summary_zh_tw": "森カリオペ解釋選唱《心臓》是因為 AI 採點對饒舌極度不友善（彩排唱《Bling-Bang-Bang-Born》分數慘不忍睹），這次只想單純享受最喜歡的音樂，並宣傳動畫電影《機動警察 PATLABOR EZY》主題曲《黎明コンパス》。全部演唱結束後，宣布大賞不由 AI 決定，而是由全體參演者與兎田ぺこら一人一票選出最動人的演出；最終出現罕見的同票結果，由 FLOW GLOW 的響咲リオナ與虎金妃笑虎並列第一名，兩人激動落淚並共同高舉獎盃，最後全體 13 人依序發表感言道別。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "-VKSq0RodUQ",
+      "title": "老鼠和石頭太矮了!坐下時腳居然碰不到地面www【Hololive中文】",
+      "channel_name": "山寨猫 Copy Cat",
+      "published_at": null,
+      "duration_seconds": 92,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "1BPn5ottTrk",
+      "title": "ぺこらの配信で注目を浴びたアユンダさん、今年の目標を一瞬で達成【ホロライブ切り抜き / 英語解説】",
+      "channel_name": "がるぜん",
+      "published_at": null,
+      "duration_seconds": 167,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "3jQdIhVeOcs",
+      "title": "Pekora Rejects Kiara but Immediately Invites Risu to Karaoke",
+      "channel_name": "NousagiTL",
+      "published_at": null,
+      "duration_seconds": 145,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "4sQ4NCjfl0Y",
+      "title": "𝗪𝗵𝗲𝗻 𝗞𝗼𝗯𝗼 𝗰𝗵𝗼𝘀𝗲 𝘁𝗵𝗶𝘀 𝘃𝗶𝗿𝗮𝗹 𝘀𝗼𝗻𝗴 𝗳𝗼𝗿 𝘁𝗵𝗲 𝘀𝗶𝗻𝗴𝗶𝗻𝗴 𝗰𝗼𝗺𝗽𝗲𝘁𝗶𝘁𝗶𝗼𝗻 𝗵𝗲𝗹𝗱 𝗯𝘆 𝗣𝗲𝗸𝗼𝗿𝗮",
+      "channel_name": "Holy Mizu",
+      "published_at": null,
+      "duration_seconds": 160,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "5Cpu4jwE7zY",
+      "title": "Bae and Biboo Are So Smol, Their Feet Don't Touch The Floor When They're Sitting【Hololive EN】",
+      "channel_name": "Random Tako",
+      "published_at": null,
+      "duration_seconds": 73,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ChO-S0S4yHk",
+      "title": "Pekora Realized the Appeal of BaeRyS in Real Time on Stream...",
+      "channel_name": "TheRealDreik2",
+      "published_at": null,
+      "duration_seconds": 187,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ETnpgdfuGk0",
+      "title": "兎田ぺこらがオレのケツを心配した?【虎金妃笑虎/ホロライブ/切り抜き/CC/clip】",
+      "channel_name": "ホロライブ きりぬきやさん",
+      "published_at": null,
+      "duration_seconds": 188,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "HABPLGsiGkk",
+      "title": "Kobo menyanyikan lagu viral si pria ITU lagi 【Hololive SUB INDO】",
+      "channel_name": "Angin Font",
+      "published_at": null,
+      "duration_seconds": 121,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "HDxRY1bwZpw",
+      "title": "ZETA WIGGLE MAN...",
+      "channel_name": "Ninja Zombie ch",
+      "published_at": null,
+      "duration_seconds": 20,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "HMRzDYyuJkA",
+      "title": "Bae and IRyS's Reaction When Even Pekora Thinks BaeRyS Have Amazing Chemistry【Hololive】",
+      "channel_name": "Random Tako",
+      "published_at": null,
+      "duration_seconds": 126,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "QubWTtLP7xs",
+      "title": "Nerissa用低沉聲音壁咚佩克拉?! 讓IRyS吃醋也想要 結果瞬間轉變聲線可愛撒嬌【兔田佩克拉 Nerissa IRyS】【Hololive 中文】",
+      "channel_name": "小恐龍烤肉屋【Vtuber中文精華】",
+      "published_at": null,
+      "duration_seconds": 60,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "R3BKRbN4lh8",
+      "title": "歌唱比賽不唱歌的佩克拉w #hololive #hololive精華 #vtuber中文 #hololive中文 #兔田佩克拉",
+      "channel_name": "ふみ / Fumi",
+      "published_at": null,
+      "duration_seconds": 31,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "T0nHOjUK1sc",
+      "title": "老鼠和石頭太矮了!坐下時腳居然碰不到地面www【Hololive中文】",
+      "channel_name": "山寨猫 Copy Cat",
+      "published_at": null,
+      "duration_seconds": 90,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "UBy2Mn4Oe0A",
+      "title": "Kocak nya Kobo malah nge-meme “PRIA OSLO ITU LAGI\" waktu kontes karaoke nya Pekora wwww 🤣",
+      "channel_name": "imyu Ch",
+      "published_at": null,
+      "duration_seconds": 221,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ZWCZos5SCi8",
+      "title": "Kiara Try To Invite Pekora For Karaoke Together With Her But...【Hololive EN】",
+      "channel_name": "Perrino Ch.",
+      "published_at": null,
+      "duration_seconds": 142,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "_mep40iGrqs",
+      "title": "Nerissa's Gap Moe is TOO MUCH for Pekora and IRyS to Handle (Hololive)",
+      "channel_name": "Whatopia",
+      "published_at": null,
+      "duration_seconds": 88,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "as35uG5F21c",
+      "title": "ぺこらの企画に参加した海外勢、事の重大さにド緊張【ホロライブ切り抜き / 英語解説 / IRyS】",
+      "channel_name": "がるぜん",
+      "published_at": null,
+      "duration_seconds": 174,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "b84Vtq8nTMI",
+      "title": "【歌唱企劃】Riona跟笑虎雙雙在箱內歌唱企劃獲獎!來聽聽她們的選曲理由跟得獎感想吧!【響咲莉歐娜/虎金妃笑虎/hololive中文翻譯】",
+      "channel_name": "響咲小姐讓人想笑",
+      "published_at": null,
+      "duration_seconds": 356,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "cCSHyBvTCVE",
+      "title": "Irys was JEALOUS when Nerissa Rizzed up Pekora #hololive #vtuber #holoen",
+      "channel_name": "Sena Clips -【HoloEN Bloodraven & Friends】",
+      "published_at": null,
+      "duration_seconds": 59,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "c_nsTiYUHbE",
+      "title": "INTROVERT Pekora DESPERATELY REFUSE Karaoke Invites From EVERYONE! 😂😭 | Hololive Clip",
+      "channel_name": "NekoNation Ch. 【Hololive Clips】",
+      "published_at": null,
+      "duration_seconds": 18,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "fF-24CscVfA",
+      "title": "Pekora Surprised By Biboo And Nerissa During 3D Collab【Hololive】",
+      "channel_name": "Pekora Clips",
+      "published_at": null,
+      "duration_seconds": 147,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "fNa-H6WE3CY",
+      "title": "ぺこら先輩に壁ドンするネリッサ、嫉妬するIRyS【ホロライブ切り抜き/兎田ぺこら/IRyS/ネリッサ・レイヴンクロフト】",
+      "channel_name": "たー【ホロライブわいわい切り抜きch】",
+      "published_at": null,
+      "duration_seconds": 115,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "fvoNfWKyGiw",
+      "title": "INTROVERT Pekora DESPERATELY REFUSE Karaoke Invites From EVERYONE! 😂😭 | Hololive Clip",
+      "channel_name": "NekoNation Ch. 【Hololive Clips】",
+      "published_at": null,
+      "duration_seconds": 194,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "gM9L8xdzkAA",
+      "title": "Pekora Got Rizzed by Nerissa IRL, Meanwhile IRyS: 【Hololive】",
+      "channel_name": "HoloSimper Ch.",
+      "published_at": null,
+      "duration_seconds": 117,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "hDV9ALaFKp4",
+      "title": "Biboo Showed the Japanese Phrases She Learned and Everyone Couldn't Stop Laughing",
+      "channel_name": "Jello Clips",
+      "published_at": null,
+      "duration_seconds": 127,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "kNLhxkO_Fq8",
+      "title": "It has been 2 long years since Kobo and Pekora last met.",
+      "channel_name": "BaliAga Ch.",
+      "published_at": null,
+      "duration_seconds": 226,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "nuR4Qor0qLo",
+      "title": "瘋狂邀請族長去唱卡拉OK的成員 VS 拼命拒絕的族長【兔田佩克拉】【hololive中文精華】【ホロライブ切り抜き】",
+      "channel_name": "Cxcat烤肉店",
+      "published_at": null,
+      "duration_seconds": 317,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "pt4MGPxlH8A",
+      "title": "Pekora is surprised, when Risu can sing with two voices",
+      "channel_name": "Hololive Reaction",
+      "published_at": null,
+      "duration_seconds": 256,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ri-5Hr8yxg4",
+      "title": "カラオケこの後行きます?【ホロライブ切り抜き/Hololive】#shorts",
+      "channel_name": "ホロライブ物語【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 16,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "u55JADhH_iE",
+      "title": "最近覚えた日本語を披露するゼータとビブーだが...【ホロライブ切り抜き/兎田ぺこら/古石ビジュー/ベスティア・ゼータ/IRyS】",
+      "channel_name": "たー【ホロライブわいわい切り抜きch】",
+      "published_at": null,
+      "duration_seconds": 127,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "v3tJkLUXqNg",
+      "title": "Risu was losing confidence about reaching 1 Million subs and then Pekora's Singing Award happens..",
+      "channel_name": "Ninja Zombie ch",
+      "published_at": null,
+      "duration_seconds": 289,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "vkhOT6bFOOc",
+      "title": "當佩克拉問Biboo最近學到了什麼日文單字...一句話讓眾人都笑死w 真的太可愛了【Bijou 兔田佩克拉 IRyS】【Hololive中文精華】",
+      "channel_name": "單推的DD烤肉Man",
+      "published_at": null,
+      "duration_seconds": 93,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "zFFmkIPWQLU",
+      "title": "當佩克拉稱讚BaeRyS的默契關係超好時...兩人瞬間變臉裝不熟w 【Bae Irys 兔田佩克拉】【Hololive 中文】",
+      "channel_name": "小恐龍烤肉屋【Vtuber中文精華】",
+      "published_at": null,
+      "duration_seconds": 81,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w1-b010",
+  "source_generated_at": "2026-12-13T17:45:50Z"
+}

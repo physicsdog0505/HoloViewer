@@ -1,0 +1,118 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "Buv5NZA0UJs",
+  "channel_id": "UCFTLzh12_nrtzqBPsTCqenA",
+  "channel_name": "Aki Rosenthal",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【#ホロクリスマス歌枠リレー 】メリークリスマス！歌っちゃうよ～【アキ・ローゼンタール/ホロライブ】",
+  "published_at": "2023-12-25T08:23:05Z",
+  "duration_seconds": 1224,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Aki Rosenthal"
+  ],
+  "stream_summary_zh_tw": "本場為 2023 年 Hololive 聖誕歌回接力的一棒，由 Aki Rosenthal 接棒開唱。儘管嗓音略帶疲態，仍帶來〈CHE.R.RY〉、〈メリクリ〉等冬季戀曲，並壓軸演唱個人原創曲〈キミにまつわる運命事情〉與〈ヒロインオーディション〉後順利交棒給不知火フレア。",
+  "track_count": 4,
+  "playable_track_count": 4,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_796b330dd6",
+      "start_seconds": 225,
+      "end_seconds": 428,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "CHE.R.RY",
+      "title_canonical": "CHE.R.RY",
+      "original_artist": "YUI",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_898bb5f6e7",
+      "start_seconds": 456,
+      "end_seconds": 794,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "メリクリ",
+      "title_canonical": "メリクリ",
+      "original_artist": "BoA",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_7096a1b8ec",
+      "start_seconds": 910,
+      "end_seconds": 1114,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "キミにまつわる運命事情",
+      "title_canonical": "キミにまつわる運命事情",
+      "original_artist": "アキ・ローゼンタール",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_a3c3f3d2f1",
+      "start_seconds": 1124,
+      "end_seconds": 1200,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヒロインオーディション",
+      "title_canonical": "ヒロインオーディション",
+      "original_artist": "アキ・ローゼンタール",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": "時間關係僅演唱部分段落",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 225,
+      "title_zh_tw": "開場問候與歌回接力說明",
+      "summary_zh_tw": "從夜空メル接棒後向觀眾問候乾杯，提及喉嚨狀態略顯沙啞，並說明本次 20 分鐘聖誕接力的選曲主題。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 795,
+      "end_seconds": 910,
+      "title_zh_tw": "中場雜談與原創曲介紹",
+      "summary_zh_tw": "確認剩餘時間並應觀眾點歌決定演唱個人原創曲，提醒結束後將自動跳轉至不知火フレア的接力棒次，也順道介紹自家歌曲已上架 JOYSOUND 卡拉OK。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1200,
+      "end_seconds": 1223,
+      "title_zh_tw": "結尾道別與交棒",
+      "summary_zh_tw": "向觀眾道賀聖誕快樂並感謝收看，引導大家前往下一棒不知火フレア的直播間。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b006",
+  "source_generated_at": "2026-12-14T06:00:00Z"
+}

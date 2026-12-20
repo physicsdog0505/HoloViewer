@@ -1,0 +1,180 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "h4SZDhJtTW4",
+  "channel_id": "UC1iA6_NT4mtAcIII6ygrvCw",
+  "channel_name": "Todoroki Hajime",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【歌枠】うたううううう♪【轟はじめ/ReGLOSS】",
+  "published_at": "2026-03-30T13:31:22Z",
+  "duration_seconds": 3821,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Todoroki Hajime"
+  ],
+  "stream_summary_zh_tw": "轟一的個人歌唱直播，選唱 Vaundy、水樹奈奈、syudou、米津玄師、Yorushika 與 DECO*27 等多首節奏感十足且具張力的日語名曲。",
+  "track_count": 7,
+  "playable_track_count": 7,
+  "talk_chapter_count": 3,
+  "clip_count": 1,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_9d14188033",
+      "start_seconds": 452,
+      "end_seconds": 682,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "怪獣の花唄",
+      "title_canonical": "怪獣の花唄",
+      "original_artist": "Vaundy",
+      "singers": [
+        "Todoroki Hajime"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_77179301cf",
+      "start_seconds": 899,
+      "end_seconds": 1208,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ETERNAL BLAZE",
+      "title_canonical": "ETERNAL BLAZE",
+      "original_artist": "水樹奈々",
+      "singers": [
+        "Todoroki Hajime"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_74e9b5cd42",
+      "start_seconds": 1420,
+      "end_seconds": 1605,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "コールボーイ",
+      "title_canonical": "コールボーイ",
+      "original_artist": "syudou",
+      "singers": [
+        "Todoroki Hajime"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_6d80fe9722",
+      "start_seconds": 1946,
+      "end_seconds": 2070,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "IRIS OUT",
+      "title_canonical": "IRIS OUT",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Todoroki Hajime"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_fbc6af5cbb",
+      "start_seconds": 2211,
+      "end_seconds": 2454,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "花に亡霊",
+      "title_canonical": "花に亡霊",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Todoroki Hajime"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_6dbeb0d032",
+      "start_seconds": 2687,
+      "end_seconds": 3065,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "少年よ我に帰れ",
+      "title_canonical": "少年よ我に帰れ",
+      "original_artist": "やくしまるえつこメトロオーケストラ",
+      "singers": [
+        "Todoroki Hajime"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_de012e3af7",
+      "start_seconds": 3450,
+      "end_seconds": 3715,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "妄想感傷代償連盟",
+      "title_canonical": "妄想感傷代償連盟",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Todoroki Hajime"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 450,
+      "title_zh_tw": "開場問候與閒聊",
+      "summary_zh_tw": "向觀眾打招呼並聊起近期生活與歌唱狀態。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3070,
+      "end_seconds": 3445,
+      "title_zh_tw": "中後段雜談",
+      "summary_zh_tw": "與聊天室互動討論選曲與日常話題。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 3720,
+      "end_seconds": 3820,
+      "title_zh_tw": "結尾致謝與道別",
+      "summary_zh_tw": "感謝觀眾陪伴並預告下次直播。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "9UoUR1JvtC4",
+      "title": "真っす組の新たな扉を開きそうになっちゃうばんちょー【ホロライブ切り抜き/轟はじめ】",
+      "channel_name": "ばんきちゃ【ホロライブ 轟はじめ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 253,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w1-b014",
+  "source_generated_at": "2026-12-13T18:31:29Z"
+}

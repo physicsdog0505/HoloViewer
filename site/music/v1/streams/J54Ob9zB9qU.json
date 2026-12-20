@@ -1,0 +1,308 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "J54Ob9zB9qU",
+  "channel_id": "UCAWSyEs_Io8MtpY3m-zqILA",
+  "channel_name": "Momosuzu Nene",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【 歌枠 】2024年もありがとうございました！個人枠ラスト！【 桃鈴ねね / hololive 】",
+  "published_at": "2024-12-30T15:07:34Z",
+  "duration_seconds": 6753,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "桃鈴ねね"
+  ],
+  "stream_summary_zh_tw": "桃鈴ねね的年末歌回直播，連續演唱了多首 Vocaloid 經典曲、流行歌曲以及個人原創曲，尾聲則與觀眾分享五期生回憶與未來活動規劃。",
+  "track_count": 13,
+  "playable_track_count": 13,
+  "talk_chapter_count": 2,
+  "clip_count": 4,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_3f36925095",
+      "start_seconds": 482,
+      "end_seconds": 707,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "愛言葉Ⅲ",
+      "title_canonical": "愛言葉Ⅲ",
+      "original_artist": "DECO*27 feat. 初音ミク",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_6506481d02",
+      "start_seconds": 855,
+      "end_seconds": 1170,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "愛のうた",
+      "title_canonical": "愛のうた",
+      "original_artist": "倖田來未",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_634cb130f7",
+      "start_seconds": 1366,
+      "end_seconds": 1561,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "チルドレンレコード",
+      "title_canonical": "チルドレンレコード",
+      "original_artist": "じん",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_7e6e5ca07b",
+      "start_seconds": 1810,
+      "end_seconds": 2021,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "サマータイムレコード",
+      "title_canonical": "サマータイムレコード",
+      "original_artist": "じん",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_b88df777d3",
+      "start_seconds": 2150,
+      "end_seconds": 2374,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ロマンスの神様",
+      "title_canonical": "ロマンスの神様",
+      "original_artist": "広瀬香美",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_c689159005",
+      "start_seconds": 2430,
+      "end_seconds": 2640,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ロキ",
+      "title_canonical": "ロキ",
+      "original_artist": "みきとP",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_dbb8c49f38",
+      "start_seconds": 2770,
+      "end_seconds": 3015,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "かわいいだけじゃだめですか？",
+      "title_canonical": "かわいいだけじゃだめですか？",
+      "original_artist": "CUTIE STREET",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_13758945a6",
+      "start_seconds": 3073,
+      "end_seconds": 3325,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ポッピンキャンディ☆フィーバー！",
+      "title_canonical": "ポッピンキャンディ☆フィーバー！",
+      "original_artist": "キノシタ feat. 音街ウナ・鏡音リン",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_97a077fdaf",
+      "start_seconds": 3351,
+      "end_seconds": 3620,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "七転八起☆至上主義!",
+      "title_canonical": "七転八起☆至上主義!",
+      "original_artist": "KOTOKO",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_98f1806a29",
+      "start_seconds": 3707,
+      "end_seconds": 3850,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ビビデバ",
+      "title_canonical": "ビビデバ",
+      "original_artist": "星街すいせい",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "BctwhYU2vJs",
+          "title": "Nene Talks About Aloe on Stream【Hololive】",
+          "channel_name": "Hololive Addict",
+          "published_at": null,
+          "duration_seconds": 181,
+          "source_start_seconds": 3707,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_11b47541b2",
+      "start_seconds": 3950,
+      "end_seconds": 4190,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ねねちのギラギラファンミーティング",
+      "title_canonical": "ねねちのギラギラファンミーティング",
+      "original_artist": "桃鈴ねね",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_c3c407d10a",
+      "start_seconds": 4342,
+      "end_seconds": 4583,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Ring-A-Linger",
+      "title_canonical": "Ring-A-Linger",
+      "original_artist": "桃鈴ねね",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_d06f133b54",
+      "start_seconds": 4731,
+      "end_seconds": 4990,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ねねねねねねねね!大爆走",
+      "title_canonical": "ねねねねねねねね!大爆走",
+      "original_artist": "桃鈴ねね",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": "於 4760 秒處重新開始演唱",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 482,
+      "title_zh_tw": "開場與音量調整",
+      "summary_zh_tw": "向觀眾問候並進行歌回前的伴奏與麥克風音量確認。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 4990,
+      "end_seconds": 6751,
+      "title_zh_tw": "五期生回憶與活動規劃雜談",
+      "summary_zh_tw": "歌唱段落結束後與觀眾閒聊五期生過往回憶與後續活動規劃直到收播。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "FwDBfeZ1T5I",
+      "title": "【ホロライブ切り抜き/桃鈴ねね】ホロライブ5期生は5人・・・ねぽらぼ誕生秘話と当時5期生をビビらせた先輩ホロメンを語るねねち",
+      "channel_name": "ホロライブ面白シーン切り抜きチャンネル【ホロクリップ】",
+      "published_at": null,
+      "duration_seconds": 560,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "iEssR4kr240",
+      "title": "Nene explains why they call themselves 'NePoLaBo.'",
+      "channel_name": "Hololive in English and Japanese",
+      "published_at": null,
+      "duration_seconds": 180,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "yP1LSwUIYg4",
+      "title": "不是不能講,只是怕講出來感到寂寞!【桃鈴ねね/hololive】【Vtuber遜炮中翻】",
+      "channel_name": "NENE社長の遜炮事務所Δ_所長",
+      "published_at": null,
+      "duration_seconds": 573,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w3-b001",
+  "source_generated_at": "2026-12-14T02:20:00Z"
+}

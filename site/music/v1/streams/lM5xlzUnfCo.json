@@ -1,0 +1,216 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "lM5xlzUnfCo",
+  "channel_id": "UCMGfV7TVTmHhEErVJg1oHBQ",
+  "channel_name": "Hiodoshi Ao",
+  "group": "DEV_IS",
+  "member_status": "graduated",
+  "title": "【#ReGLOSS歌枠リレー②】 低音ボイスでかっこよく✨【火威青 】#hololiveDEV_IS #ReGLOSS",
+  "published_at": "2023-10-29T10:33:07Z",
+  "duration_seconds": 1742,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Hiodoshi Ao"
+  ],
+  "stream_summary_zh_tw": "本場為 ReGLOSS 第二屆歌回接力（Vocaloid 主題）第四棒，火威青以帥氣低音嗓音演唱 5 首人氣 Vocaloid 曲目，曲間充滿幽默自嘲與接棒預告。",
+  "track_count": 5,
+  "playable_track_count": 5,
+  "talk_chapter_count": 3,
+  "clip_count": 6,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_797f1e86ee",
+      "start_seconds": 85,
+      "end_seconds": 265,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヴァンパイア",
+      "title_canonical": "ヴァンパイア",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Hiodoshi Ao"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_5e0da97141",
+      "start_seconds": 500,
+      "end_seconds": 705,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "神っぽいな",
+      "title_canonical": "神っぽいな",
+      "original_artist": "ピノキオピー",
+      "singers": [
+        "Hiodoshi Ao"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "gZy5XW4wFYw",
+          "title": "【歌詞付き】神っぽいな(kamippoina)・ピノキオピー(pinokiop)【火威青/歌枠(2023/10/29)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 205,
+          "source_start_seconds": 500,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_2d4ed9990b",
+      "start_seconds": 925,
+      "end_seconds": 1085,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シンデレラ",
+      "title_canonical": "シンデレラ",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Hiodoshi Ao"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_46645a5161",
+      "start_seconds": 1190,
+      "end_seconds": 1412,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "恋愛裁判",
+      "title_canonical": "恋愛裁判",
+      "original_artist": "40mP",
+      "singers": [
+        "Hiodoshi Ao"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "SZCF4Rarrno",
+          "title": "【歌詞付き】恋愛裁判(Love Trial)・40mP【火威青/歌枠(2023/10/29)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 222,
+          "source_start_seconds": 1190,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_108b1e7a88",
+      "start_seconds": 1473,
+      "end_seconds": 1678,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヴィラン",
+      "title_canonical": "ヴィラン",
+      "original_artist": "てにをは",
+      "singers": [
+        "Hiodoshi Ao"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "0znuoXCohy8",
+          "title": "【歌詞付き】ヴィラン(Villain)・てにをは(Teniwoha)【火威青/歌枠(2023/10/29)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 201,
+          "source_start_seconds": 1473,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 268,
+      "end_seconds": 498,
+      "title_zh_tw": "自我介紹與歌回接力說明",
+      "summary_zh_tw": "唱完第一首後補上自我介紹，並補充置頂下一棒儒烏風亭らでん的直播連結。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 706,
+      "end_seconds": 924,
+      "title_zh_tw": "曲間雜談與觀眾互動",
+      "summary_zh_tw": "分享與轟はじめ撞歌〈神っぽいな〉的趣事，並吐槽聊天室預言接下來會唱〈ヴィラン〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1680,
+      "end_seconds": 1741,
+      "title_zh_tw": "結尾致謝與壓軸預告",
+      "summary_zh_tw": "感謝觀眾支持並引導大家前往壓軸儒烏風亭らでん的直播間。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "OQMxWJfJLEc",
+      "title": "【歌詞付き】シンデレラ(Cinderella)・DECO*27【火威青/歌枠(2023/10/29)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 160,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "qUeRyf2m2H0",
+      "title": "青君帥氣歌回!帥不過三秒就PON!|「公主們回來了?太好了!」|「今天真完美!(PON)」【火威青】【hololive中文】【Vtuber精華】【ReGLOSS】",
+      "channel_name": "夢女製造姫 Yohime ch.",
+      "published_at": null,
+      "duration_seconds": 345,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "tjfIxkSTtiI",
+      "title": "【歌詞付き】ヴァンパイア(Vampire)・DECO*27【火威青/歌枠(2023/10/29)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 178,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b010",
+  "source_generated_at": "2026-12-14T08:00:00Z"
+}

@@ -1,0 +1,369 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "dgVHUGPtREA",
+  "channel_id": "UC9LSiN9hXI55svYEBrrK-tw",
+  "channel_name": "Isaki Riona",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【縦型雑談歌枠】朝から歌おう🎵おはよおお【ホロライブ DEV_IS 響咲リオナ】",
+  "published_at": "2025-07-06T00:08:28Z",
+  "duration_seconds": 7465,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Isaki Riona"
+  ],
+  "stream_summary_zh_tw": "本場為響咲里歐娜於清晨七點展開的直式晨間雜談歌回，共演唱 13 首歌曲，曲風橫跨清爽晨曲、經典昭和與平成歌謠、樂團搖滾與翻唱新曲，其中也包含首次現場獻唱的〈華奢なリップ〉以及使用五千日圓吉他自彈自唱的〈SUMMER SONG〉。直播間她與觀眾聊起徹夜未眠的宵夜趣事、祭典美食、高中輕音部貝斯經歷，還即興開發出「用彈舌音吹青蛙之歌」的新特技，最後在〈うるわしきひと〉的歌聲與招牌「印度正念」收尾中與大家相約晚上再見。",
+  "track_count": 13,
+  "playable_track_count": 13,
+  "talk_chapter_count": 13,
+  "clip_count": 2,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_5f667ea418",
+      "start_seconds": 1160,
+      "end_seconds": 1415,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "YUI - Good-bye days",
+      "title_canonical": "Good-bye days",
+      "original_artist": "YUI",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_42b7e0a3a6",
+      "start_seconds": 1558,
+      "end_seconds": 1804,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "星野源 - 恋",
+      "title_canonical": "恋",
+      "original_artist": "星野源",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_f8b5aa6e41",
+      "start_seconds": 1878,
+      "end_seconds": 2158,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "あいみょん - マリーゴールド",
+      "title_canonical": "マリーゴールド",
+      "original_artist": "あいみょん",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_2053eb4554",
+      "start_seconds": 2955,
+      "end_seconds": 3220,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ジェニーハイ - 華奢なリップ",
+      "title_canonical": "華奢なリップ",
+      "original_artist": "ジェニーハイ",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": "首次直播現場演唱",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_0d287e98c2",
+      "start_seconds": 3433,
+      "end_seconds": 3643,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "YUI - SUMMER SONG",
+      "title_canonical": "SUMMER SONG",
+      "original_artist": "YUI",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": "吉他彈唱（5000日圓吉他）",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_2fbe4a0d06",
+      "start_seconds": 3874,
+      "end_seconds": 4122,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "斉藤由貴 - 卒業",
+      "title_canonical": "卒業",
+      "original_artist": "斉藤由貴",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_f836d38d58",
+      "start_seconds": 4172,
+      "end_seconds": 4360,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "石川ひとみ - まちぶせ",
+      "title_canonical": "まちぶせ",
+      "original_artist": "石川ひとみ",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_d32b2a79f0",
+      "start_seconds": 4456,
+      "end_seconds": 4700,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "PRINCESS PRINCESS - M",
+      "title_canonical": "M",
+      "original_artist": "PRINCESS PRINCESS",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_bc3195b912",
+      "start_seconds": 4705,
+      "end_seconds": 4815,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "PRINCESS PRINCESS - Diamonds",
+      "title_canonical": "Diamonds",
+      "original_artist": "PRINCESS PRINCESS",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_87cfc34b65",
+      "start_seconds": 4886,
+      "end_seconds": 5143,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "RADWIMPS - 会心の一撃",
+      "title_canonical": "会心の一撃",
+      "original_artist": "RADWIMPS",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_c6d7e2430b",
+      "start_seconds": 5448,
+      "end_seconds": 5702,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "back number - わたがし",
+      "title_canonical": "わたがし",
+      "original_artist": "back number",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_ba1e41747e",
+      "start_seconds": 6676,
+      "end_seconds": 6978,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "いきものがかり - コイスルオトメ",
+      "title_canonical": "コイスルオトメ",
+      "original_artist": "いきものがかり",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_26becf679c",
+      "start_seconds": 7078,
+      "end_seconds": 7322,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "いきものがかり - うるわしきひと",
+      "title_canonical": "うるわしきひと",
+      "original_artist": "いきものがかり",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 1160,
+      "title_zh_tw": "開場問候、宵夜話題與晨間活動初體驗",
+      "summary_zh_tw": "播放開場動畫後於日本時間早上七點向大家道早安，分享會限台後吃了炒麵與香草冰淇淋而睡不著的近況，也應觀眾要求即興演練「剛睡醒的電話突襲」和晨間問候。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1415,
+      "end_seconds": 1558,
+      "title_zh_tw": "回顧首曲與準備〈恋〉",
+      "summary_zh_tw": "笑稱唱完後半段才發現忘記開回音效果，祝福當日壽星生日快樂後，調整音調準備唱跳〈恋〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1804,
+      "end_seconds": 1878,
+      "title_zh_tw": "晨間氛圍選曲",
+      "summary_zh_tw": "感謝觀眾點歌，覺得這類明亮輕快的歌曲非常適合早晨，接著挑選愛繆的〈マリーゴールド〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2158,
+      "end_seconds": 2955,
+      "title_zh_tw": "早安光束、白飯哲學與新翻唱預告",
+      "summary_zh_tw": "發射「早安光束」並詢問大家早餐吃什麼，暢談自己吃飯細嚼慢嚥、熱愛單吃白飯與起司蛋炒麵，以及想把燒肉店岩鹽板帶回家的趣事；短暫離席後預告將首次現場演唱最近發布的翻唱曲〈華奢なリップ〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 3220,
+      "end_seconds": 3433,
+      "title_zh_tw": "首唱〈華奢なリップ〉感想與吉他準備",
+      "summary_zh_tw": "表示第一次在直播現場唱這首歌非常緊張，開心看到觀眾稱讚很有魅力，隨後拿出在會限台練習過的五千日圓吉他準備自彈自唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 3643,
+      "end_seconds": 3874,
+      "title_zh_tw": "五千日圓吉他與輕音部貝斯回憶",
+      "summary_zh_tw": "分享自己從國中起就買平價二手吉他練習，並聊到高中輕音部擔任貝斯手兼主唱時非常喜愛的 Greco 貝斯，接著準備演唱歌謠曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 4122,
+      "end_seconds": 4172,
+      "title_zh_tw": "歌謠曲再一首",
+      "summary_zh_tw": "覺得歌謠曲也很適合早晨氣氛，招呼新觀眾後決定再唱一首昭和歌謠。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 4360,
+      "end_seconds": 4456,
+      "title_zh_tw": "自彈自唱和聲與爸爸喜歡的〈M〉",
+      "summary_zh_tw": "笑說自己還自己配和聲，並表示雖然也想多學流行新歌，但總是不自覺唱起老歌，接著點了爸爸很喜歡的〈M〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 4815,
+      "end_seconds": 4886,
+      "title_zh_tw": "樂團歌單閒聊與選唱 RADWIMPS",
+      "summary_zh_tw": "請觀眾推薦更多 BUMP OF CHICKEN 的歌曲，並決定挑戰熱血的 RADWIMPS 曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 5143,
+      "end_seconds": 5448,
+      "title_zh_tw": "兩度拿水迷糊插曲與 back number 選曲",
+      "summary_zh_tw": "離席去拿水卻空手回來、只好再跑一趟而笑翻自己，隨後和觀眾聊起喜歡的 back number 歌曲並選唱〈わたがし〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 5702,
+      "end_seconds": 6676,
+      "title_zh_tw": "夏日祭典美食與即興開發新特技",
+      "summary_zh_tw": "從〈わたがし〉聊到七、八月夏日祭典與最愛的關西風花枝燒、葡萄糖與雞蛋糕，接著玩起「有趣的女人」台詞梗，還意外開發出能吹出《青蛙之歌》音階的新特技，並預告晚上還會有直播。",
+      "clips": []
+    },
+    {
+      "chapter_index": 12,
+      "start_seconds": 6978,
+      "end_seconds": 7078,
+      "title_zh_tw": "睡意來襲與最後一首選曲",
+      "summary_zh_tw": "唱完〈コイスルオトメ〉後開始感到想睡，決定再唱一首生物股長的輕快歌曲作為本場壓軸。",
+      "clips": []
+    },
+    {
+      "chapter_index": 13,
+      "start_seconds": 7322,
+      "end_seconds": 7465,
+      "title_zh_tw": "謝幕道別與「印度正念」時間",
+      "summary_zh_tw": "感謝大家一早陪伴聊天唱歌，相約晚上直播再見並讀超級留言，最後播放招牌的「印度正念」放鬆旁白結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "0EUBxobSboA",
+      "title": "【耍寶】沒睡的Riona在朝活直播上耍寶卻一直被前輩看見w【響咲リオナ/時乃空/角卷綿芽/hololive中文翻譯】",
+      "channel_name": "響咲小姐讓人想笑",
+      "published_at": null,
+      "duration_seconds": 353,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "YpEyS9QVmTs",
+      "title": "每次在做害羞的事情時總會被綿芽發現的Riona..【角卷綿芽/響咲莉歐娜】【hololive中文】【Vtuber精華】",
+      "channel_name": "角卷Hippo",
+      "published_at": null,
+      "duration_seconds": 194,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w2-b017",
+  "source_generated_at": "2026-12-14T01:29:21Z"
+}

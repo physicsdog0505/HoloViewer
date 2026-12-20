@@ -1,0 +1,254 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "BOk1-yHb7UE",
+  "channel_id": "UCp-5t9SrOQwXMU7iIjQfARg",
+  "channel_name": "Ookami Mio",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【懐メロ】しっとり深夜の懐メロ歌枠【ノスタルジック】",
+  "published_at": "2020-10-06T16:01:08Z",
+  "duration_seconds": 6495,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Ookami Mio"
+  ],
+  "stream_summary_zh_tw": "大神澪的深夜懷舊金曲歌回，以溫柔沉穩的嗓音演唱了13首經典名曲，包含スピッツ〈空も飛べるはず〉、My Little Lover〈Hello, Again 〜昔からある場所〜〉、今井美樹〈PRIDE〉、中島美嘉〈桜色舞うころ〉、Kiroro〈長い間〉、荒井由実〈やさしさに包まれたなら〉，以及〈Pretender〉與〈Shiny Smily Story〉。",
+  "track_count": 13,
+  "playable_track_count": 13,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_57a45edc16",
+      "start_seconds": 327,
+      "end_seconds": 573,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "空も飛べるはず",
+      "title_canonical": "空も飛べるはず",
+      "original_artist": "スピッツ",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_fd8ff46d97",
+      "start_seconds": 772,
+      "end_seconds": 1063,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Hello, Again 〜昔からある場所〜",
+      "title_canonical": "Hello, Again 〜昔からある場所〜",
+      "original_artist": "My Little Lover",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_89055a38ba",
+      "start_seconds": 1300,
+      "end_seconds": 1645,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "PRIDE",
+      "title_canonical": "PRIDE",
+      "original_artist": "今井美樹",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_74f79ac30d",
+      "start_seconds": 1890,
+      "end_seconds": 2185,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ALONE",
+      "title_canonical": "ALONE",
+      "original_artist": "岡本真夜",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_19b4a06a9e",
+      "start_seconds": 2348,
+      "end_seconds": 2628,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "桜色舞うころ",
+      "title_canonical": "桜色舞うころ",
+      "original_artist": "中島美嘉",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_69839cf2f0",
+      "start_seconds": 2781,
+      "end_seconds": 3051,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "長い間",
+      "title_canonical": "長い間",
+      "original_artist": "Kiroro",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_95328c6986",
+      "start_seconds": 3181,
+      "end_seconds": 3358,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "やさしさに包まれたなら",
+      "title_canonical": "やさしさに包まれたなら",
+      "original_artist": "荒井由実",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_5fe6559cb5",
+      "start_seconds": 3552,
+      "end_seconds": 3851,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "イロトリドリ ノ セカイ",
+      "title_canonical": "イロトリドリ ノ セカイ",
+      "original_artist": "JUDY AND MARY",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_97808b4639",
+      "start_seconds": 4014,
+      "end_seconds": 4241,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ひだまりの詩",
+      "title_canonical": "ひだまりの詩",
+      "original_artist": "Le Couple",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_fa2f74e440",
+      "start_seconds": 4413,
+      "end_seconds": 4702,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ひまわりの約束",
+      "title_canonical": "ひまわりの約束",
+      "original_artist": "秦基博",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_e9f3439bf6",
+      "start_seconds": 5024,
+      "end_seconds": 5292,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "fragile",
+      "title_canonical": "fragile",
+      "original_artist": "Every Little Thing",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_bef89f8baf",
+      "start_seconds": 5481,
+      "end_seconds": 5768,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Pretender",
+      "title_canonical": "Pretender",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_f8df3a45a1",
+      "start_seconds": 6061,
+      "end_seconds": 6314,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Shiny Smily Story",
+      "title_canonical": "Shiny Smily Story",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 325,
+      "title_zh_tw": "深夜懷舊歌回開場",
+      "summary_zh_tw": "大神澪於深夜開播，說明今天想唱充滿懷舊氛圍的經典老歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 6320,
+      "end_seconds": 6495,
+      "title_zh_tw": "謝幕與晚安道別",
+      "summary_zh_tw": "演唱完〈Shiny Smily Story〉後感謝大家深夜收聽並互道晚安。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b103",
+  "source_generated_at": "2026-12-14T12:00:20Z"
+}

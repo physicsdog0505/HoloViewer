@@ -1,0 +1,361 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "KgEDxIOyQ78",
+  "channel_id": "UCWQtYtq9EOB4-I5P-3fh8lA",
+  "channel_name": "Otonose Kanade",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【 縦型歌枠 】とりあえず歌を歌いたいなと思っている【音乃瀬奏】#hololiveDEV_IS #ReGLOSS",
+  "published_at": "2025-12-04T12:11:37Z",
+  "duration_seconds": 7396,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Otonose Kanade"
+  ],
+  "stream_summary_zh_tw": "本場為音乃瀬奏逾兩小時的隨性縱型歌回直播，全場採即興選曲與回應觀眾點歌方式進行，共演唱十六首歌曲。曲目橫跨經典動畫歌、Vocaloid、J-POP 與 Hololive 團體及成員原創曲，中段並穿插電熱毯近況、短影音拍攝花絮及 ReGLOSS 成員的遊樂園零食大辯論等輕鬆雜談，最後以同團成員一条莉々華的〈Happiness phenomenon〉收尾。",
+  "track_count": 16,
+  "playable_track_count": 16,
+  "talk_chapter_count": 6,
+  "clip_count": 2,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_b9464786db",
+      "start_seconds": 576,
+      "end_seconds": 836,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "恋愛サーキュレーション",
+      "title_canonical": "恋愛サーキュレーション",
+      "original_artist": "花澤香菜",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_84c8ca661a",
+      "start_seconds": 963,
+      "end_seconds": 1218,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ルカルカ★ナイトフィーバー",
+      "title_canonical": "ルカルカ★ナイトフィーバー",
+      "original_artist": "samfree",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_8019244183",
+      "start_seconds": 1365,
+      "end_seconds": 1634,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Universe",
+      "title_canonical": "Universe",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_d1bce572dc",
+      "start_seconds": 1940,
+      "end_seconds": 2198,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Snow halation",
+      "title_canonical": "Snow halation",
+      "original_artist": "μ's",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_1aa47a8f60",
+      "start_seconds": 2265,
+      "end_seconds": 2534,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Our Bright Parade",
+      "title_canonical": "Our Bright Parade",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_9d14188033",
+      "start_seconds": 2650,
+      "end_seconds": 2880,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "怪獣の花唄",
+      "title_canonical": "怪獣の花唄",
+      "original_artist": "Vaundy",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_6606c32e12",
+      "start_seconds": 3324,
+      "end_seconds": 3576,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ぼなぺてぃーと♡S",
+      "title_canonical": "ぼなぺてぃーと♡S",
+      "original_artist": "ブレンド・A",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_b985ff59d0",
+      "start_seconds": 3685,
+      "end_seconds": 3941,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "POP IN 2",
+      "title_canonical": "POP IN 2",
+      "original_artist": "B小町",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_ef1b1ff634",
+      "start_seconds": 4040,
+      "end_seconds": 4281,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "不可思議のカルテ",
+      "title_canonical": "不可思議のカルテ",
+      "original_artist": "桜島麻衣・古賀朋絵・双葉理央・豊浜のどか・梓川かえで・牧之原翔子",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_fa2f74e440",
+      "start_seconds": 4415,
+      "end_seconds": 4715,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ひまわりの約束",
+      "title_canonical": "ひまわりの約束",
+      "original_artist": "秦基博",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_4743f79db4",
+      "start_seconds": 4850,
+      "end_seconds": 5130,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "心做し",
+      "title_canonical": "心做し",
+      "original_artist": "蝶々P",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_d2009751dc",
+      "start_seconds": 5435,
+      "end_seconds": 5783,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "レッド・パージ！！！",
+      "title_canonical": "レッド・パージ！！！",
+      "original_artist": "P.I.N.A.",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_27c44d1399",
+      "start_seconds": 6115,
+      "end_seconds": 6300,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "モニタリング",
+      "title_canonical": "モニタリング",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_9229e135f9",
+      "start_seconds": 6515,
+      "end_seconds": 6741,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "JANE DOE",
+      "title_canonical": "JANE DOE",
+      "original_artist": "米津玄師, 宇多田ヒカル",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_fe8522cbbb",
+      "start_seconds": 6785,
+      "end_seconds": 7000,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ソアレ",
+      "title_canonical": "ソアレ",
+      "original_artist": "星街すいせい",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_ebbadcea35",
+      "start_seconds": 7148,
+      "end_seconds": 7305,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Happiness phenomenon",
+      "title_canonical": "Happiness phenomenon",
+      "original_artist": "一条莉々華",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 576,
+      "title_zh_tw": "開場問候與電熱毯、聲樂課近況",
+      "summary_zh_tw": "向觀眾打招呼，分享剛買電熱毯睡覺的心得、跳繩練唱導致小腿痠痛，以及個人聲樂老師臨時住院的近況，隨後調整音量準備開唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1634,
+      "end_seconds": 1940,
+      "title_zh_tw": "短影音拍攝幕後與選曲閒聊",
+      "summary_zh_tw": "分享傍晚剛發布一人分飾四角的舞蹈短片拍攝花絮，並回應觀眾點歌挑選下一首曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 2880,
+      "end_seconds": 3324,
+      "title_zh_tw": "飲品話題與趣味假韓文教學",
+      "summary_zh_tw": "回應ヴィヴィ曾說她看起來像喝醉的趣事，強調自己只喝水與可口可樂，並開玩笑向觀眾推廣錯誤的韓文用法。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 5783,
+      "end_seconds": 6115,
+      "title_zh_tw": "ReGLOSS 遊樂園吉拿棒與爆米花之爭",
+      "summary_zh_tw": "聊起站著唱歌一個半小時的疲憊感，分享當天 ReGLOSS 成員在休息室爭論遊樂園吉拿棒與咖哩、焦糖爆米花口味的趣事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 6300,
+      "end_seconds": 6515,
+      "title_zh_tw": "觀眾點歌與尋找ヴィヴィ留言",
+      "summary_zh_tw": "開放最後點歌時段，發現沒給來留言的ヴィヴィ管理員權限而忙著在聊天室找人，最後接下〈JANE DOE〉與〈ソアレ〉的點歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 7305,
+      "end_seconds": 7395,
+      "title_zh_tw": "結尾道謝與訂閱呼籲",
+      "summary_zh_tw": "唱完〈Happiness phenomenon〉後感謝觀眾收聽逾兩小時的歌回，呼籲訂閱並親切道別。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "XqHHVHNaz1o",
+      "title": "\"눈 깔라고 toRl야\" [홀로라이브 | 오토노세 카나데]",
+      "channel_name": "클립애호가 Clip Devotee",
+      "published_at": null,
+      "duration_seconds": 321,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "vwohjf3ET6o",
+      "title": "오타쿠에겐 이게 캐롤이고 크리스마스야",
+      "channel_name": "하땃쥐 Hatachi",
+      "published_at": null,
+      "duration_seconds": 38,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w2-b004",
+  "source_generated_at": "2026-12-13T20:45:00Z"
+}

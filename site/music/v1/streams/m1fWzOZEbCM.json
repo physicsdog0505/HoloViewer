@@ -1,0 +1,89 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "m1fWzOZEbCM",
+  "channel_id": "UCjLEmnpCNeisMxy134KPwWw",
+  "channel_name": "Kobo Kanaeru",
+  "group": "ID",
+  "member_status": "active",
+  "title": "【ACOUSTIC KARAOKE】MONETIZATION CELEBRATION! THANK YOU!!【Kobo Kanaeru / hololive ID】",
+  "published_at": "2022-04-01T14:13:17Z",
+  "duration_seconds": 622,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Kobo Kanaeru"
+  ],
+  "stream_summary_zh_tw": "Kobo Kanaeru 慶祝收益化開通的木吉他自彈自唱紀念歌回（第一部分），在演唱原創曲〈Mantra Hujan〉後因嚴重網路延遲與技術問題決定結束本場並另開新直播繼續。",
+  "track_count": 1,
+  "playable_track_count": 1,
+  "talk_chapter_count": 2,
+  "clip_count": 2,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_e11e35f75a",
+      "start_seconds": 393,
+      "end_seconds": 485,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Mantra Hujan",
+      "title_canonical": "Mantra Hujan",
+      "original_artist": "Kobo Kanaeru",
+      "singers": [
+        "Kobo Kanaeru"
+      ],
+      "version_note": "木吉他彈唱版",
+      "clips": [
+        {
+          "clip_video_id": "5zZFMWpTbqM",
+          "title": "Kobo直播時被觀眾說很卡哭著跟麻內醬求助?超慌張又可愛的Kobo! 【Kobo Kanaeru】【Hololive 中文精華】",
+          "channel_name": "單推的DD烤肉Man",
+          "published_at": null,
+          "duration_seconds": 153,
+          "source_start_seconds": 393,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "F_j78VvAziw",
+          "title": "Kobo gelud dengan internet yang ngeleg-ngeleg 【Kobo Kanaeru】",
+          "channel_name": "KatsuiRiku Ch",
+          "published_at": null,
+          "duration_seconds": 128,
+          "source_start_seconds": 393,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 392,
+      "title_zh_tw": "開場與網路測試",
+      "summary_zh_tw": "慶祝收益化開通並嘗試調整嚴重延遲與卡頓的直播連線。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 486,
+      "end_seconds": 622,
+      "title_zh_tw": "技術問題說明與重開預告",
+      "summary_zh_tw": "因連線狀況仍未改善，決定關閉本場直播並另開第二場繼續進行。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b051",
+  "source_generated_at": "2026-12-14T09:35:00Z"
+}

@@ -1,0 +1,200 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "jRX_EeOZc-I",
+  "channel_id": "UCp-5t9SrOQwXMU7iIjQfARg",
+  "channel_name": "Ookami Mio",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】オフコラボでカラオケだ～～～！！！！【 アキロゼ / AZKi / 大神ミオ 】",
+  "published_at": "2026-02-19T11:19:45Z",
+  "duration_seconds": 4001,
+  "category": "collab_karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Ookami Mio",
+    "Aki Rosenthal",
+    "AZKi"
+  ],
+  "stream_summary_zh_tw": "本場為大神澪、亞綺・羅森塔爾與 AZKi 的線下聯動卡拉 OK 歌回，三人輪流獨唱、對唱並大合唱〈Our Bright Parade〉與〈Shiny Smily Story〉等共 7 首曲目，氣氛溫馨熱鬧。",
+  "track_count": 7,
+  "playable_track_count": 7,
+  "talk_chapter_count": 3,
+  "clip_count": 2,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_1aa47a8f60",
+      "start_seconds": 375,
+      "end_seconds": 635,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Our Bright Parade",
+      "title_canonical": "Our Bright Parade",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Ookami Mio",
+        "Aki Rosenthal",
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_709f2cdbd4",
+      "start_seconds": 815,
+      "end_seconds": 1065,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "プラチナ",
+      "title_canonical": "プラチナ",
+      "original_artist": "坂本真綾",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_c9a04e32da",
+      "start_seconds": 1170,
+      "end_seconds": 1325,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ムーンライト伝説",
+      "title_canonical": "ムーンライト伝説",
+      "original_artist": "DALI",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_b733cf24f0",
+      "start_seconds": 1545,
+      "end_seconds": 1820,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "青空のラプソディ",
+      "title_canonical": "青空のラプソディ",
+      "original_artist": "fhána",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_2fbbf3336f",
+      "start_seconds": 2020,
+      "end_seconds": 2255,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "深い森",
+      "title_canonical": "深い森",
+      "original_artist": "Do As Infinity",
+      "singers": [
+        "AZKi",
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_37aaa935f1",
+      "start_seconds": 2610,
+      "end_seconds": 2840,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "月のワルツ",
+      "title_canonical": "月のワルツ",
+      "original_artist": "諫山実生",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_f8df3a45a1",
+      "start_seconds": 3635,
+      "end_seconds": 3885,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Shiny Smily Story",
+      "title_canonical": "Shiny Smily Story",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Ookami Mio",
+        "Aki Rosenthal",
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 375,
+      "title_zh_tw": "線下聯動開場與問候",
+      "summary_zh_tw": "三位成員集合進行線下卡拉 OK 開場並閒聊近況。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 2840,
+      "end_seconds": 3635,
+      "title_zh_tw": "中場大聊近況與點歌互動",
+      "summary_zh_tw": "三人輕鬆暢聊日常與過往演出回憶，隨後準備大合唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 3885,
+      "end_seconds": 4332,
+      "title_zh_tw": "收尾感謝與道別",
+      "summary_zh_tw": "感謝觀眾收聽並道別結束本次線下聯動歌回。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "0p-kV2IwWKk",
+      "title": "ダネフシッ‼について説明して2人にイントネーションをレクチャーするミオしゃ #shorts  #ホロライブ #切り抜き #vtuber  #アキロゼ #AZKi #大神ミオ #ホロ切り抜き",
+      "channel_name": "あてぃしの!【切り抜きちゃんねる】",
+      "published_at": null,
+      "duration_seconds": 51,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ncrEHYq8ucI",
+      "title": "Mio傳授\"妙蛙種子\"的發音技巧w【Hololive中文精華】【大神ミオ/ホロライブ切り抜き】 #vtuber #hololive #shorts",
+      "channel_name": "陽馬 〈ヨウマ〉",
+      "published_at": null,
+      "duration_seconds": 51,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w1-b016",
+  "source_generated_at": "2026-12-13T19:00:00Z"
+}

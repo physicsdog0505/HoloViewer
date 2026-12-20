@@ -1,0 +1,455 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "i-bsg-7qA-A",
+  "channel_id": "UCgmPnx-EEeOrZSg5Tiw7ZRQ",
+  "channel_name": "Hakos Baelz",
+  "group": "EN",
+  "member_status": "active",
+  "title": "≪SUMMER KARAOKE≫ more (S)ummer (S)wimsuit (S)inging",
+  "published_at": "2023-08-05T03:32:13Z",
+  "duration_seconds": 7095,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Hakos Baelz"
+  ],
+  "stream_summary_zh_tw": "Hakos Baelz 舉辦的夏日泳裝復仇歌回，彌補前次歌回因技術問題僅唱 30 分鐘的遺憾，一口氣獻唱 18 首日文與 hololive 原創曲，包含兩首同名〈Blue Bird〉、Yorushika、LiSA 與〈飛んでK！ホロライブサマー〉等夏日與動畫經典，後段分享日本抱石攀岩趣事、被蚊子狂咬插曲及音樂里程碑，最後以〈Shiny Smily Story〉收尾並導流至 Nanashi Mumei 生日台。",
+  "track_count": 18,
+  "playable_track_count": 18,
+  "talk_chapter_count": 12,
+  "clip_count": 3,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_fa117a487d",
+      "start_seconds": 715,
+      "end_seconds": 1050,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "なんでもないや",
+      "title_canonical": "なんでもないや",
+      "original_artist": "RADWIMPS",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_1605a413e1",
+      "start_seconds": 1115,
+      "end_seconds": 1368,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ベテルギウス",
+      "title_canonical": "ベテルギウス",
+      "original_artist": "優里",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_25c9c2cbb6",
+      "start_seconds": 1505,
+      "end_seconds": 1755,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "BLUE BIRD",
+      "title_canonical": "BLUE BIRD",
+      "original_artist": "浜崎あゆみ",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_20e2fe7f10",
+      "start_seconds": 1788,
+      "end_seconds": 1998,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ブルーバード",
+      "title_canonical": "ブルーバード",
+      "original_artist": "いきものがかり",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_9e0570f9b9",
+      "start_seconds": 2070,
+      "end_seconds": 2278,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "POISON 〜言いたい事も言えないこんな世の中は〜",
+      "title_canonical": "POISON 〜言いたい事も言えないこんな世の中は〜",
+      "original_artist": "反町隆史",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_1f041d138e",
+      "start_seconds": 2425,
+      "end_seconds": 2685,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "だから僕は音楽を辞めた",
+      "title_canonical": "だから僕は音楽を辞めた",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_ba0359d16e",
+      "start_seconds": 2725,
+      "end_seconds": 2925,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ただ君に晴れ",
+      "title_canonical": "ただ君に晴れ",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_9071892fbf",
+      "start_seconds": 3029,
+      "end_seconds": 3225,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "いつも何度でも",
+      "title_canonical": "いつも何度でも",
+      "original_artist": "木村弓",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_d25dbfa958",
+      "start_seconds": 3260,
+      "end_seconds": 3421,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "崖の上のポニョ",
+      "title_canonical": "崖の上のポニョ",
+      "original_artist": "藤岡藤巻と大橋のぞみ",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_25c6c49a8c",
+      "start_seconds": 3510,
+      "end_seconds": 3776,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ドライフラワー",
+      "title_canonical": "ドライフラワー",
+      "original_artist": "優里",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_c4696d2e53",
+      "start_seconds": 3840,
+      "end_seconds": 4102,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "secret base 〜君がくれたもの〜",
+      "title_canonical": "secret base 〜君がくれたもの〜",
+      "original_artist": "ZONE",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_f978a508a1",
+      "start_seconds": 4200,
+      "end_seconds": 4455,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "炎",
+      "title_canonical": "炎",
+      "original_artist": "LiSA",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_4dc526b546",
+      "start_seconds": 4500,
+      "end_seconds": 4735,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "紅蓮華",
+      "title_canonical": "紅蓮華",
+      "original_artist": "LiSA",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_9b227fd9fd",
+      "start_seconds": 4950,
+      "end_seconds": 5175,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "みそじ岬",
+      "title_canonical": "みそじ岬",
+      "original_artist": "小神あきら（今野宏美）",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_85e8ae1201",
+      "start_seconds": 5265,
+      "end_seconds": 5474,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "A New Start",
+      "title_canonical": "A New Start",
+      "original_artist": "Nanashi Mumei",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_0fc94ee702",
+      "start_seconds": 5545,
+      "end_seconds": 5830,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "飛んでK！ホロライブサマー",
+      "title_canonical": "飛んでK！ホロライブサマー",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_4f577b5395",
+      "start_seconds": 5875,
+      "end_seconds": 6134,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "打上花火",
+      "title_canonical": "打上花火",
+      "original_artist": "DAOKO × 米津玄師",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_f8df3a45a1",
+      "start_seconds": 6714,
+      "end_seconds": 6945,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Shiny Smily Story",
+      "title_canonical": "Shiny Smily Story",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "DWvYWyi2ZBQ",
+          "title": "【Hakos Baelz】老鼠的發聲練習?這隻老鼠會汪汪叫不如我們... ft. 不肯放棄頭上網子的bae【hololiveEN/齁樓中英雙字】",
+          "channel_name": "(號稱)10分鐘精華",
+          "published_at": null,
+          "duration_seconds": 130,
+          "source_start_seconds": 6714,
+          "attach_type": "track",
+          "track_index": 18,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "mxFb70LLMZI",
+          "title": "𝗕𝗮𝗲'𝘀 𝗳𝗲𝗲𝗹𝗶𝗻𝗴 𝗮𝗯𝗼𝘂𝘁 𝘀𝗼 𝗺𝗮𝗻𝘆 𝗘𝗡 𝘀𝘁𝗿𝗲𝗮𝗺𝘀 𝗻𝗼𝘄𝗮𝗱𝗮𝘆𝘀【HololiveEN】",
+          "channel_name": "smkTKJ",
+          "published_at": null,
+          "duration_seconds": 33,
+          "source_start_seconds": 6714,
+          "attach_type": "track",
+          "track_index": 18,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 714,
+      "title_zh_tw": "開場待機、泳裝展示與復仇歌回說明",
+      "summary_zh_tw": "因技術問題延遲開場，展示可愛泳裝搭配 T 恤造型，說明本次是為上次 30 分鐘歌回雪恥的留檔歌回。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1051,
+      "end_seconds": 1114,
+      "title_zh_tw": "開嗓熱身與曲名拼字討論",
+      "summary_zh_tw": "笑稱剛開嗓還沒暖開，請聊天室協助確認〈ベテルギウス〉的日文拼字。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1369,
+      "end_seconds": 1504,
+      "title_zh_tw": "導流 Mumei 生日預告與兩首青鳥之選",
+      "summary_zh_tw": "提醒等一下要準時導流至 Mumei 生日台，並介紹充滿夏日氣息的濱崎步〈BLUE BIRD〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1756,
+      "end_seconds": 2069,
+      "title_zh_tw": "夏日曲風玩笑與選曲預告",
+      "summary_zh_tw": "唱完兩首同名曲後開玩笑自己故意走音，並把〈POISON〉戲稱為最具夏日感的歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2279,
+      "end_seconds": 2424,
+      "title_zh_tw": "泳圈道具穿戴與模型花絮",
+      "summary_zh_tw": "嘗試戴上泳圈道具卻差點讓追蹤軟體卡死，乾脆維持漂浮狀態繼續演唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2686,
+      "end_seconds": 3028,
+      "title_zh_tw": "開嗓漸入佳境與音效測試",
+      "summary_zh_tw": "開心表示喉嚨終於暖開，並在演唱吉卜力曲前玩了一下 Auto-Tune 效果器。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 3226,
+      "end_seconds": 3509,
+      "title_zh_tw": "中場喘息與抒情歌預告",
+      "summary_zh_tw": "連續高音後稍作喘息，挑選〈ドライフラワー〉挑戰較少練習的悲傷情歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 3777,
+      "end_seconds": 4199,
+      "title_zh_tw": "忘詞自嘲與沙灘泳圈氛圍",
+      "summary_zh_tw": "坦言剛才沒背熟中間段落，接著戴著泳圈營造沙灘氣氛準備進入 LiSA 組曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 4736,
+      "end_seconds": 4949,
+      "title_zh_tw": "賓果玩笑與演歌清唱準備",
+      "summary_zh_tw": "回應聊天室賓果話題後，調整殘響準備挑戰〈みそじ岬〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 5176,
+      "end_seconds": 5544,
+      "title_zh_tw": "點唱 Mumei 原創曲與標題釣魚玩笑",
+      "summary_zh_tw": "應觀眾要求唱〈A New Start〉祝賀 Mumei 生日，並笑稱標題的 SSS 其實是釣魚。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 6135,
+      "end_seconds": 6713,
+      "title_zh_tw": "日本抱石攀岩分享、蚊蟲插曲與音樂里程碑",
+      "summary_zh_tw": "分享在日本抱石攀岩館的樂趣、抱怨在室內被蚊子狂咬，並感謝粉絲讓〈PLAY DICE!〉與新 EP 創下播放里程碑。",
+      "clips": []
+    },
+    {
+      "chapter_index": 12,
+      "start_seconds": 6946,
+      "end_seconds": 7095,
+      "title_zh_tw": "結尾道別與導流生日台",
+      "summary_zh_tw": "感謝大家陪伴並正式導流觀眾前往 Mumei 的生日直播。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "f5RiwogsFBU",
+      "title": "【Hakos Baelz】攀岩(抱石)館  日本 vs. 澳洲!  寶貝鼠的攀岩心得",
+      "channel_name": "Gary的渣翻烤肉",
+      "published_at": null,
+      "duration_seconds": 167,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b015",
+  "source_generated_at": "2026-12-14T08:52:00Z"
+}

@@ -1,0 +1,435 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "k_PwQRxMMXM",
+  "channel_id": "UCIBY1ollUsauvVi4hW4cumw",
+  "channel_name": "Sakamata Chloe",
+  "group": "JP",
+  "member_status": "affiliate",
+  "title": "【singing】オリ曲公開まで歌枠！【沙花叉クロヱ/ホロライブ】",
+  "published_at": "2022-04-30T14:16:17Z",
+  "duration_seconds": 16673,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Sakamata Chloe"
+  ],
+  "stream_summary_zh_tw": "沙花叉クロヱ在第三首原創曲《Hurt you》公開前的倒數歌回，前半小時連續演唱8首曲目（包含宇多田ヒカル兩首福音戰士主題曲及紀念從短尺原創曲畢業的〈旅立ちの日に〉），19點整於頻道首播新曲MV後，後半段進行長達三個半小時的感想分享與Super Chat感謝讀念。",
+  "track_count": 8,
+  "playable_track_count": 8,
+  "talk_chapter_count": 3,
+  "clip_count": 19,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_28fec16a69",
+      "start_seconds": 465,
+      "end_seconds": 675,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "第六感",
+      "title_canonical": "第六感",
+      "original_artist": "Reol",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "VyL3V3XEQEo",
+          "title": "【歌詞付き】第六感(The Sixth Sense)・Reol【沙花叉クロヱ/歌枠(2022/4/30)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 195,
+          "source_start_seconds": 465,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_9c40a38c38",
+      "start_seconds": 776,
+      "end_seconds": 1018,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "心に穴が空いた",
+      "title_canonical": "心に穴が空いた",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "3XDC89Hzt-o",
+          "title": "【歌詞付き】心に穴が空いた(KokoroniAnagaAita)・ヨルシカ(yorushika)【沙花叉クロヱ/歌枠(2022/4/30)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 266,
+          "source_start_seconds": 776,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_923b9dd327",
+      "start_seconds": 1257,
+      "end_seconds": 1510,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "天ノ弱",
+      "title_canonical": "天ノ弱",
+      "original_artist": "164 feat. GUMI",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_611b8e0241",
+      "start_seconds": 1713,
+      "end_seconds": 1915,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ゴーストルール",
+      "title_canonical": "ゴーストルール",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "IkSF9bUIZs0",
+          "title": "【歌詞付き】ゴーストルール(Ghost Rule)・DECO*27【沙花叉クロヱ/歌枠(2022/4/30)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 210,
+          "source_start_seconds": 1713,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "JlbQCEQ1P9Q",
+          "title": "【中日字幕】ゴーストルール【沙花叉クロヱ/Sakamata Chloe/ホロライブ/Hololive】【Vtuber 中文翻譯】",
+          "channel_name": "Fir3k0",
+          "published_at": null,
+          "duration_seconds": 216,
+          "source_start_seconds": 1713,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_ff9563559e",
+      "start_seconds": 1996,
+      "end_seconds": 2288,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "One Last Kiss",
+      "title_canonical": "One Last Kiss",
+      "original_artist": "宇多田ヒカル",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_be35b72e44",
+      "start_seconds": 2311,
+      "end_seconds": 2620,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Beautiful World",
+      "title_canonical": "Beautiful World",
+      "original_artist": "宇多田ヒカル",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_9fd3dc8825",
+      "start_seconds": 2795,
+      "end_seconds": 2922,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "エンヴィーベイビー",
+      "title_canonical": "エンヴィーベイビー",
+      "original_artist": "Kanaria",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "nlAovMT1KNg",
+          "title": "【歌詞付き】エンヴィーベイビー(envybaby)・Kanaria【沙花叉クロヱ/歌枠(2022/4/30)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 138,
+          "source_start_seconds": 2795,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_69795bb98e",
+      "start_seconds": 3071,
+      "end_seconds": 3320,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "旅立ちの日に",
+      "title_canonical": "旅立ちの日に",
+      "original_artist": "坂本浩美・小嶋登",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": "Dedicated to graduating from short-length original songs",
+      "clips": [
+        {
+          "clip_video_id": "RlUwemcEKn8",
+          "title": "【歌詞付き】旅立ちの日に【沙花叉クロヱ/歌枠(2022/4/30)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 279,
+          "source_start_seconds": 3071,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 465,
+      "title_zh_tw": "開場談話與新原創曲公開倒數",
+      "summary_zh_tw": "與觀眾打招呼，預告19點即將公開自己作詞作曲的第三首原創曲《Hurt you》，並開始歌回暖身。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3320,
+      "end_seconds": 4080,
+      "title_zh_tw": "原創曲《Hurt you》首播與會員限定日文版公開",
+      "summary_zh_tw": "19點準時引導觀眾前往首播新原創曲《Hurt you》，隨後同步公開會員限定日文版本並分享創作幕後。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 4080,
+      "end_seconds": 16672,
+      "title_zh_tw": "Super Chat 感謝讀念與五月活動預告",
+      "summary_zh_tw": "長時段讀念並感謝觀眾的Super Chat留言，暢談出道五個月感想、未來全動畫MV夢想與五月預定企劃。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "5qi1X21XNLw",
+      "title": "【歌詞付き】One Last Kiss・宇多田ヒカル(utadahikaru)【沙花叉クロヱ/歌枠(2022/4/30)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 255,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "866ee55Z4zs",
+      "title": "【歌詞付き】ベテルギウス(Betelgeuse)・優里(yuuri)【宝鐘マリン/紫咲シオン/沙花叉クロヱ/3DLive(2024/9/21)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 233,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "GE2YHQDU-oY",
+      "title": "【歌詞付き】On Your Side・魔法少女ホロウィッチ!【天音かなた/さくらみこ/姫森ルーナ/宝鐘マリン/紫咲シオン/沙花叉クロヱ/3DLive(2024/9/21)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 224,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "IP7vU-nq9TY",
+      "title": "自分が思う縛りプランを語る沙花叉クロヱ【ホロライブ切り抜き】",
+      "channel_name": "aaa11",
+      "published_at": null,
+      "duration_seconds": 111,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "L1V-qD2uzvg",
+      "title": "【歌詞付き】アドベンチャー(Adventure)・YOASOBI【天音かなた/さくらみこ/姫森ルーナ/宝鐘マリン/紫咲シオン/沙花叉クロヱ/3DLive(2024/9/21)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 203,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Qs7GO-MoM38",
+      "title": "【歌詞付き】はじまりの魔法-charm-・魔法少女ホロウィッチ!【天音かなた/さくらみこ/姫森ルーナ/宝鐘マリン/紫咲シオン/沙花叉クロヱ/3DLive(2024/9/21)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 206,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "RdupmswcR5M",
+      "title": "【イヤホン推奨】お腹が鳴り続けるさかまた【ホロライブ6期生/沙花叉クロヱ/切り抜き】#SSholoX",
+      "channel_name": "ばさみ",
+      "published_at": null,
+      "duration_seconds": 112,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "f_fdccPNAIM",
+      "title": "オケが流れずにキレてるさかまた可愛い【ホロライブ6期生/沙花叉クロヱ/切り抜き】#SSholoX",
+      "channel_name": "ばさみ",
+      "published_at": null,
+      "duration_seconds": 103,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "iZV-20JRySE",
+      "title": "幼少期に母を泣かせた感動話!の裏がPONで衝撃的な処世術【沙花叉クロヱ🎣,ホロライブ,切り抜き】",
+      "channel_name": "さかまた水族館【沙花叉クロヱ🎣,ホロライブ,切り抜き】",
+      "published_at": null,
+      "duration_seconds": 248,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "nxIzTYVA6Rw",
+      "title": "バブみに溢れた沙花叉がオギャる飼育員を育児放棄宣言【沙花叉クロヱ🎣,ホロライブ,切り抜き】",
+      "channel_name": "さかまた水族館【沙花叉クロヱ🎣,ホロライブ,切り抜き】",
+      "published_at": null,
+      "duration_seconds": 156,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "qwUv2m__v7w",
+      "title": "【4/30】ホロライブの昨日の見所まとめてみました【鷹嶺ルイ・ラプラス・白銀ノエル・大空スバル・猫又おかゆ・博衣こより・宝鐘マリン・雪花ラミィ・沙花叉クロヱ・角巻わため/ホロライブ切り抜き】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 1086,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "vz0Tx8-xhOs",
+      "title": "【歌詞付き】愛して愛して愛して(AishiteAishiteAishite)・Kikuo【天音かなた/さくらみこ/姫森ルーナ/宝鐘マリン/紫咲シオン/沙花叉クロヱ/3DLive(2024/9/21)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 255,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ywaulfuOK3Q",
+      "title": "【かなたのわだい】かなたんのサムネがオシャレでクソダサの頃のさみしさを感じるポルカw他5選【ホロライブ切り抜き/沙花叉クロヱ/尾丸ポルカ/宝鐘マリン/るるど/雪花ラミィ/風真いろは】",
+      "channel_name": "ホロライブ切り抜きまとめ💫",
+      "published_at": null,
+      "duration_seconds": 681,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b049",
+  "source_generated_at": "2026-12-14T09:40:00Z"
+}

@@ -1,0 +1,629 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "RzgBF2XsT8k",
+  "channel_id": "UC3n5uGu18FoCy23ggWWp8tA",
+  "channel_name": "Nanashi Mumei",
+  "group": "EN",
+  "member_status": "graduated",
+  "title": "【歌枠 SINGING + 告知！】Weird Karaoke + ANNOUNCEMENT! :D",
+  "published_at": "2023-05-30T02:40:31Z",
+  "duration_seconds": 5393,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Nanashi Mumei"
+  ],
+  "stream_summary_zh_tw": "本場為 Nanashi Mumei 的特別歌回與重大告知直播，因近期咳嗽傷及聲帶，改以預錄歌聲搭配即時聊天方式呈現，演唱多首日文 Vocaloid、動畫歌曲與原創曲，並於中段公開 77.4 萬訂閱紀念周邊以及即將休養兩週的消息。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 6,
+  "clip_count": 31,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_8c4e2a2bff",
+      "start_seconds": 540,
+      "end_seconds": 754,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "TORINOKO CITY",
+      "title_canonical": "トリノコシティ",
+      "original_artist": "40mP",
+      "singers": [
+        "Nanashi Mumei"
+      ],
+      "version_note": "預錄歌聲",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_065e4a0b09",
+      "start_seconds": 942,
+      "end_seconds": 1225,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "NAMONONEDARI",
+      "title_canonical": "ないものねだり",
+      "original_artist": "KANA-BOON",
+      "singers": [
+        "Nanashi Mumei"
+      ],
+      "version_note": "預錄歌聲",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_637e72c3eb",
+      "start_seconds": 1320,
+      "end_seconds": 1476,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "KING",
+      "title_canonical": "KING",
+      "original_artist": "Kanaria",
+      "singers": [
+        "Nanashi Mumei"
+      ],
+      "version_note": "預錄歌聲",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_0029f1c9e8",
+      "start_seconds": 1670,
+      "end_seconds": 1882,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "KICKBACK",
+      "title_canonical": "KICK BACK",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Nanashi Mumei"
+      ],
+      "version_note": "預錄歌聲；低沉嗓音演繹",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_46645a5161",
+      "start_seconds": 2040,
+      "end_seconds": 2265,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "LOVE TRIAL :)",
+      "title_canonical": "恋愛裁判",
+      "original_artist": "40mP",
+      "singers": [
+        "Nanashi Mumei"
+      ],
+      "version_note": "預錄歌聲",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_3a1aa90be9",
+      "start_seconds": 2370,
+      "end_seconds": 2607,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "BRAVE SHINE",
+      "title_canonical": "Brave Shine",
+      "original_artist": "Aimer",
+      "singers": [
+        "Nanashi Mumei"
+      ],
+      "version_note": "預錄歌聲",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_aed0a9284c",
+      "start_seconds": 2810,
+      "end_seconds": 3079,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "おきにめすまま",
+      "title_canonical": "お気に召すまま",
+      "original_artist": "Eve",
+      "singers": [
+        "Nanashi Mumei"
+      ],
+      "version_note": "預錄歌聲",
+      "clips": [
+        {
+          "clip_video_id": "Mi-FZHkV4dA",
+          "title": "Mumei's Deep Mommy Voice Caught Everyone Off Guard...",
+          "channel_name": "Hakichu",
+          "published_at": null,
+          "duration_seconds": 41,
+          "source_start_seconds": 2810,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "doiIIuobmew",
+          "title": "Mumei Sings Okinimesumama/As You Like It (Eve)",
+          "channel_name": "Rayzorexe",
+          "published_at": null,
+          "duration_seconds": 250,
+          "source_start_seconds": 2810,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "lLoDfxo8C5g",
+          "title": "Mumei Shocked Everyone With Her Beautiful Deep Voice",
+          "channel_name": "VP Ch.",
+          "published_at": null,
+          "duration_seconds": 51,
+          "source_start_seconds": 2810,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_561cfeab3f",
+      "start_seconds": 3830,
+      "end_seconds": 4075,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "IDOL",
+      "title_canonical": "アイドル",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Nanashi Mumei"
+      ],
+      "version_note": "預錄歌聲",
+      "clips": [
+        {
+          "clip_video_id": "mkYA2bdnHTU",
+          "title": "Mumei sings「Idol」by YOASOBI",
+          "channel_name": "jibrilia",
+          "published_at": null,
+          "duration_seconds": 217,
+          "source_start_seconds": 3830,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_85e8ae1201",
+      "start_seconds": 4170,
+      "end_seconds": 4457,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "A New Start",
+      "title_canonical": "A New Start",
+      "original_artist": "Nanashi Mumei",
+      "singers": [
+        "Nanashi Mumei"
+      ],
+      "version_note": "預錄歌聲",
+      "clips": [
+        {
+          "clip_video_id": "0WxJvzSiL3I",
+          "title": "【お知らせ】七詩ムメイ、しばらくお休みです【ホロライブ切り抜き】",
+          "channel_name": "がるぜん",
+          "published_at": null,
+          "duration_seconds": 154,
+          "source_start_seconds": 4170,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "cnB6kMFj8JY",
+          "title": "突然愛上飛機的貓頭鷹!! | \"這是我這輩子看過最酷的東西!\"【hololive-EN 中文精華】【Nanashi Mumei】",
+          "channel_name": "黑白烤雞肉串【 Vtuber翻譯頻道 】",
+          "published_at": null,
+          "duration_seconds": 114,
+          "source_start_seconds": 4170,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "lAb4yD0be2I",
+          "title": "Mumei決定休假2週好好休養聲帶!希望能早日康復!Nanashi Mumei】【Hololive 中文】",
+          "channel_name": "小恐龍烤肉屋【Vtuber中文精華】",
+          "published_at": null,
+          "duration_seconds": 89,
+          "source_start_seconds": 4170,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "uloKEL14_Ok",
+          "title": "#Shorts【Nanashi Mumei】木苺突然展示震驚全場的低沉嗓音🪶【HoloCouncil/hololive-EN/七詩無名/七詩ムメイ】 | 渣翻譯Vtuber",
+          "channel_name": "R.P.S. Channel",
+          "published_at": null,
+          "duration_seconds": 36,
+          "source_start_seconds": 4170,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 540,
+      "title_zh_tw": "開場問候與喉嚨狀況說明",
+      "summary_zh_tw": "向觀眾說明這次歌回採用預錄歌聲搭配即時聊天的原因，並宣布接下來將進行兩週的完全禁聲休養與就醫檢查。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 755,
+      "end_seconds": 942,
+      "title_zh_tw": "歌單展示與預錄趣事",
+      "summary_zh_tw": "一邊整理畫面上的歌單文字，一邊分享預錄歌聲與即時互動的奇妙體驗。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1477,
+      "end_seconds": 1670,
+      "title_zh_tw": "歌詞練習心得與會議趣事",
+      "summary_zh_tw": "提到終於把 KING 歌詞練熟，並分享在會議中咳嗽卻被同事說「保重（Bless you）」的有趣小故事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2608,
+      "end_seconds": 2810,
+      "title_zh_tw": "冰淇淋與護嗓話題",
+      "summary_zh_tw": "聊到買冰淇淋被尺寸落差驚訝的趣事，以及唱歌前不宜攝取乳製品的合唱團經驗。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 3080,
+      "end_seconds": 3830,
+      "title_zh_tw": "77.4 萬訂閱紀念周邊重大告知",
+      "summary_zh_tw": "揭曉結合姓名諧音（774 / ななし）的 77.4 萬訂閱紀念周邊，包含牙刷漱口杯、憤怒表情擦手巾與套組特典貼紙。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 4458,
+      "end_seconds": 5393,
+      "title_zh_tw": "航空迷話題、電影雜談與休養告別",
+      "summary_zh_tw": "分享因影集入坑飛機與太空梭起降影片的過程，聊到近期重溫迪士尼經典動畫的感想，最後再次向觀眾道別並相約兩週後見。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "10kErjoqxhw",
+      "title": "𝘔𝘶𝘮𝘦𝘪'𝘴 𝘥𝘢𝘥𝘥𝘺 𝘷𝘰𝘪𝘤𝘦 𝘢𝘤𝘵𝘪𝘷𝘢𝘵𝘦𝘥 𝘤𝘩𝘢𝘵𝘴 𝘯𝘦𝘶𝘳𝘰𝘯𝘴【𝘏𝘰𝘭𝘰𝘭𝘪𝘷𝘦𝘌𝘕】",
+      "channel_name": "smkTKJ",
+      "published_at": null,
+      "duration_seconds": 44,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "1ah9P4-fxiw",
+      "title": "登録者77万4千人を記念したグッズを発表するムメイちゃん【日英両字幕】",
+      "channel_name": "ホロガイドン 英語解説チャンネル",
+      "published_at": null,
+      "duration_seconds": 181,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "5i5PSWoXT-c",
+      "title": "Mumei Pre-Recorded Her Singing To Avoid Coughing",
+      "channel_name": "HoloChips Ch.",
+      "published_at": null,
+      "duration_seconds": 81,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "7rwIM3SQB58",
+      "title": "VTuber Surprise Mommy Voice Compilation [Hololive, Phase Connect, PRISM Project]",
+      "channel_name": "Turtle Subs",
+      "published_at": null,
+      "duration_seconds": 283,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "8hivTGjnKzA",
+      "title": "Mumei 突然用低沉的嗓音演唱\"Kick Back\"讓觀眾們都驚艷了?!【Nanashi Mumei】【Hololive 中文】",
+      "channel_name": "小恐龍烤肉屋【Vtuber中文精華】",
+      "published_at": null,
+      "duration_seconds": 63,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "HRF7NjgVeVw",
+      "title": "Mumei likes airplanes now【HololiveEN】",
+      "channel_name": "HoloBean Ch.【Vtuber Clips】",
+      "published_at": null,
+      "duration_seconds": 128,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "IBqYn8r_5pA",
+      "title": "HoloEN Moments That'll (Maybe) Comfort You... - HoloCap #56",
+      "channel_name": "Alpha.K",
+      "published_at": null,
+      "duration_seconds": 2312,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "KU2s0BT9BbU",
+      "title": "Mumei Suddenly Sings with Her DEEP Voice and Surprises Everyone 【Nanashi Mumei / HololiveEN】",
+      "channel_name": "Sashimi Clips",
+      "published_at": null,
+      "duration_seconds": 45,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ORJu0rJeJiI",
+      "title": "[COVER] IDOWL 「アイドル」 by Nanashi Mumei",
+      "channel_name": "The Arrow 🎥 草 Clipper",
+      "published_at": null,
+      "duration_seconds": 221,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Qz-J3HDJQjo",
+      "title": "화난 올빼미 굿즈를 보고 화나지 않았다고 변명중인 무메이",
+      "channel_name": "뭄메이 물적분할",
+      "published_at": null,
+      "duration_seconds": 45,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "_r5VCWlf5gY",
+      "title": "Nervous Mumei in 3D",
+      "channel_name": "HoloChips Ch.",
+      "published_at": null,
+      "duration_seconds": 52,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "argsnSVKwys",
+      "title": "Mumei's Sudden Deep Singing Voice Makes Chat Go SPEED",
+      "channel_name": "HoloSimper Ch.",
+      "published_at": null,
+      "duration_seconds": 53,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ddh6JOg2WMU",
+      "title": "La razón por la cual la manager de Mumei le prohibió hacer streams [HololiveEN] [Sub Español]",
+      "channel_name": "vivalahololive sub",
+      "published_at": null,
+      "duration_seconds": 182,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "fVqKtA-C0ww",
+      "title": "【YOASOBI】  アイドル -Idol- / Nanashi Mumei 【cover】",
+      "channel_name": "たるたる / ホロライブEN和訳ch",
+      "published_at": null,
+      "duration_seconds": 90,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "nbghnOXPIYw",
+      "title": "最強偶像Mumei獻唱YOASOBI的「アイドル」!【Nanashi Mumei】【hololive-EN】【中日字幕】",
+      "channel_name": "DD烤肉MAN",
+      "published_at": null,
+      "duration_seconds": 220,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "nsE7ATP5ZiE",
+      "title": "Mumei翻唱米津玄師的KICKBACK!低音聲線簡直像換了個中之人?!【Nanashi Mumei/七詩無名】【Hololive EN翻譯精華/中文字幕】",
+      "channel_name": "烤HoloEN的星詠み",
+      "published_at": null,
+      "duration_seconds": 53,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "qElV5-iz8pI",
+      "title": "[ENG SUB/Hololive] Mumei has been banned from streaming",
+      "channel_name": "The Arrow 🎥 草 Clipper",
+      "published_at": null,
+      "duration_seconds": 56,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "qYZF-YwsNu8",
+      "title": "Mumei's Highlights (as seen on HOLOTALK!)",
+      "channel_name": "LC_Clippen【Vtuber Clips】",
+      "published_at": null,
+      "duration_seconds": 379,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "rRMNZBV5RN0",
+      "title": "노래부르다 갑자기 목소리 확 깔아버린 무메이",
+      "channel_name": "오리고기 ORIGOGI",
+      "published_at": null,
+      "duration_seconds": 70,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "uyCtFgJzPzU",
+      "title": "Mumei denies being an ANGY TOWL",
+      "channel_name": "Zell Ch.",
+      "published_at": null,
+      "duration_seconds": 42,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "vZI7uEQWxqw",
+      "title": "Mumei Was Told To Stop Streaming COMPLETELY For Her Vocal Chord Recovery",
+      "channel_name": "Osekkaiおせっかい",
+      "published_at": null,
+      "duration_seconds": 143,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "y5kCoTyIKAc",
+      "title": "НИКТО НЕ ОЖИДАЛ ТАКОГО ОТ МУМЕЙ [Hololive RU Sub]",
+      "channel_name": "MoonRee Clips🍑",
+      "published_at": null,
+      "duration_seconds": 86,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "z_bDbDgiDoA",
+      "title": "𝘔𝘢𝘯𝘢𝘨𝘦𝘮𝘦𝘯𝘵 𝘵𝘰𝘭𝘥𝘴 𝘔𝘶𝘮𝘦𝘪 𝘯𝘰𝘵 𝘵𝘰 𝘥𝘰 𝘢𝘯𝘺𝘵𝘩𝘪𝘯𝘨 𝘥𝘶𝘳𝘪𝘯𝘨 𝘩𝘦𝘳 𝘩𝘪𝘢𝘵𝘶𝘴【𝘏𝘰𝘭𝘰𝘭𝘪𝘷𝘦𝘌𝘕】",
+      "channel_name": "smkTKJ",
+      "published_at": null,
+      "duration_seconds": 45,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b021",
+  "source_generated_at": "2026-12-14T09:45:00Z"
+}

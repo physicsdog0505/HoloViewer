@@ -1,0 +1,242 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "YHsKnajBKHk",
+  "channel_id": "UC1CfXB_kRs3C-zaeTG3oGyg",
+  "channel_name": "Akai Haato",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】アニソン！虫歯の激痛やばめ！がんばる！！！【ホロライブ/赤井はあと】",
+  "published_at": "2022-10-04T10:09:03Z",
+  "duration_seconds": 3504,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Akai Haato"
+  ],
+  "stream_summary_zh_tw": "赤井心忍著蛀牙劇痛開台挑戰的動畫歌回，開場自爆搭配止痛藥小酌紅酒遭觀眾勸阻，席間分享看牙醫照 X 光、與星川莎拉及波爾卡逛街、代餐減肥與宇宙靈性話題，演唱 5 首動畫與經典曲目。",
+  "track_count": 5,
+  "playable_track_count": 5,
+  "talk_chapter_count": 5,
+  "clip_count": 7,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_22f5f4f105",
+      "start_seconds": 543,
+      "end_seconds": 715,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Catch You Catch Me",
+      "title_canonical": "Catch You Catch Me",
+      "original_artist": "グミ",
+      "singers": [
+        "Akai Haato"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_36296c25d3",
+      "start_seconds": 1200,
+      "end_seconds": 1435,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "メルト",
+      "title_canonical": "メルト",
+      "original_artist": "supercell feat. 初音ミク",
+      "singers": [
+        "Akai Haato"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_27592c5ab4",
+      "start_seconds": 2176,
+      "end_seconds": 2425,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ファンサ",
+      "title_canonical": "ファンサ",
+      "original_artist": "mona (CV: 夏川椎菜) / HoneyWorks",
+      "singers": [
+        "Akai Haato"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_bc5ab40e97",
+      "start_seconds": 2721,
+      "end_seconds": 2950,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "白金ディスコ",
+      "title_canonical": "白金ディスコ",
+      "original_artist": "阿良々木月火 (CV: 井口裕香)",
+      "singers": [
+        "Akai Haato"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_89092a853c",
+      "start_seconds": 3110,
+      "end_seconds": 3328,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "世界の約束",
+      "title_canonical": "世界の約束",
+      "original_artist": "倍賞千恵子",
+      "singers": [
+        "Akai Haato"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 165,
+      "end_seconds": 540,
+      "title_zh_tw": "蛀牙劇痛與紅酒配止痛藥插曲",
+      "summary_zh_tw": "說明因蛀牙劇痛取消恐怖遊戲改開歌回，並因喝紅酒配止痛藥被聊天室提醒。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 720,
+      "end_seconds": 1195,
+      "title_zh_tw": "蛋白質棒減肥與星川、波爾卡逛街記",
+      "summary_zh_tw": "分享代餐減肥心得，以及和星川莎拉、尾丸波爾卡逛街買衣服的趣事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1440,
+      "end_seconds": 2170,
+      "title_zh_tw": "整骨院尬聊與牙醫治療宣告",
+      "summary_zh_tw": "分享去整骨院的尷尬對話，並提到看牙醫照 X 光發現神經快壞死需治療兩個月。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2430,
+      "end_seconds": 2715,
+      "title_zh_tw": "會員部落格與宇宙靈性話題",
+      "summary_zh_tw": "談論每天早上寫會員部落格的習慣，以及對宇宙與陰謀論影片的興趣。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 3330,
+      "end_seconds": 3495,
+      "title_zh_tw": "結尾道歉與道別",
+      "summary_zh_tw": "為改期恐怖遊戲再次致歉並感謝觀眾前來陪伴。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "HdMIkte0R5Y",
+      "title": "星川サラと相性のいい理由を分析するはあちゃま【ホロライブ 切り抜き/赤井はあと/星川サラ/にじさんじ】",
+      "channel_name": "the モータースポーツ",
+      "published_at": null,
+      "duration_seconds": 144,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ICp0urqhkJ8",
+      "title": "尾丸ポルカに服を買ってもらいラプラス・ダークネスに化粧を教わろうとするはあちゃま【赤井はあとホロライブ切り抜き】",
+      "channel_name": "ほろこれ[ホロライブ切り抜き]",
+      "published_at": null,
+      "duration_seconds": 65,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "KnTLrjsD1pA",
+      "title": "はあちゃまの「なんでー」が可愛い【赤井はあと/akaihaato/ホロライブ/切り抜き】#shorts",
+      "channel_name": "ホロライブ切り抜き【hololive cutout】",
+      "published_at": null,
+      "duration_seconds": 10,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "MeBWrLeWnNo",
+      "title": "スピリチュアルはあちゃま【赤井はあと/akaihaato/ホロライブ/切り抜き】#shorts",
+      "channel_name": "ホロライブ切り抜き【hololive cutout】",
+      "published_at": null,
+      "duration_seconds": 82,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Ob-e3ArspT8",
+      "title": "会話のキャッチボールは苦手【赤井はあと/akaihaato/ホロライブ/切り抜き】#shorts",
+      "channel_name": "ホロライブ切り抜き【hololive cutout】",
+      "published_at": null,
+      "duration_seconds": 26,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "YH5bCjHQRi4",
+      "title": "【10/4】ホロライブの昨日の見所まとめてみました【夏色まつり・赤井はあと・ラプラス・風真いろは・大空スバル・天音かなた・獅白ぼたん・白上フブキ・猫又おかゆ・沙花叉クロヱ/ホロライブ切り抜き】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 1449,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "z4JZFfkFxRk",
+      "title": "星川の家に遊びに行った際に服装が似てる事をツッコまれるはあちゃまw【ホロライブ切り抜き/赤井はあと/星川サラ/尾丸ポルカ】",
+      "channel_name": "ば一ちゃるこれくしょん",
+      "published_at": null,
+      "duration_seconds": 179,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b037",
+  "source_generated_at": "2026-12-14T07:07:00Z"
+}

@@ -1,0 +1,224 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "wgT-WyXsJp0",
+  "channel_id": "UCDqI2jOz0weumE8s7paEk6g",
+  "channel_name": "Robocosan",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【 歌枠】NO37 新曲がでたりわちゃ学イベントあったりてんてこ森だからうたう 【ホロライブ/ ロボ子さん #ろぼめろでぃ】",
+  "published_at": "2026-11-13T15:34:16Z",
+  "duration_seconds": 5303,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "ロボ子さん"
+  ],
+  "stream_summary_zh_tw": "ロボ子さん第 37 回直式歌回「ろぼめろでぃ」。因為近期忙於新歌、專輯宣傳與「わちゃわちゃ学園」活動，加上前幾天穿著蓬鬆襪子從樓梯摔下來並經歷電腦螢幕故障，特地趁空檔開台唱歌與大家聊天。直播中大半時間分享《吉伊卡哇》周邊搶購與夾娃娃戰利品、摔下樓梯就醫的趣事，並演唱了〈Amore〉、〈島のうた〉、〈シザーハンズ〉、〈デビットビット〉與〈ひとりごつ〉等曲目。",
+  "track_count": 5,
+  "playable_track_count": 5,
+  "talk_chapter_count": 6,
+  "clip_count": 5,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_d2ba1cd3ed",
+      "start_seconds": 820,
+      "end_seconds": 1088,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Amore",
+      "title_canonical": "Amore",
+      "original_artist": "ReoNa",
+      "singers": [
+        "ロボ子さん"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_0eaf94301f",
+      "start_seconds": 2304,
+      "end_seconds": 2365,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "島のうた",
+      "title_canonical": "島のうた",
+      "original_artist": "島民",
+      "singers": [
+        "ロボ子さん"
+      ],
+      "version_note": "短版清唱",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_beb9dcd6b8",
+      "start_seconds": 2824,
+      "end_seconds": 3045,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シザーハンズ",
+      "title_canonical": "シザーハンズ",
+      "original_artist": "Nem",
+      "singers": [
+        "ロボ子さん"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_39152fd7ab",
+      "start_seconds": 3200,
+      "end_seconds": 3340,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "デビットビット",
+      "title_canonical": "デビットビット",
+      "original_artist": "アボガド6",
+      "singers": [
+        "ロボ子さん"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_2bd5b64b84",
+      "start_seconds": 4176,
+      "end_seconds": 4265,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ひとりごつ",
+      "title_canonical": "ひとりごつ",
+      "original_artist": "ハチワレ(CV:田中誠人)",
+      "singers": [
+        "ロボ子さん"
+      ],
+      "version_note": "清唱",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 59,
+      "end_seconds": 819,
+      "title_zh_tw": "開場問候、摔下樓梯與新曲情報",
+      "summary_zh_tw": "解釋本次為直式歌回，分享穿蓬鬆襪子抱著一堆東西從樓梯摔下來、電腦螢幕一度打不開的慘劇，以及新曲〈微熱〉與專輯宣傳。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1091,
+      "end_seconds": 2303,
+      "title_zh_tw": "《吉伊卡哇》周邊搶購與夾娃娃戰利品",
+      "summary_zh_tw": "大聊「ちいかわクリニック」與各種實體周邊抽獎，分享和經紀人去扭蛋、跟あやめ一起夾娃娃狂抓小桃與兔兔玩偶的趣事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 2366,
+      "end_seconds": 2823,
+      "title_zh_tw": "食慾回復與摔傷就醫照 X 光",
+      "summary_zh_tw": "唱完〈島のうた〉後大喊想吃炒麵，接著詳細講述摔下樓梯兩三天後全身痠痛、和 ChatGPT 辯論後乖乖去醫院照 X 光的經過。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 3057,
+      "end_seconds": 3199,
+      "title_zh_tw": "聊〈シザーハンズ〉與挑戰新歌",
+      "summary_zh_tw": "懷念許久沒唱的〈シザーハンズ〉，接著預告要首次挑戰演唱〈デビットビット〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 3345,
+      "end_seconds": 4175,
+      "title_zh_tw": "新曲感想、戀愛觀與小八貓推活",
+      "summary_zh_tw": "聊到〈微熱〉與時下流行的「外遇檢查表」，接著分享對推活同性夥伴的堅持，以及對《吉伊卡哇》最新漫畫中小八貓喜怒哀樂劇情的感動。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 4267,
+      "end_seconds": 5301,
+      "title_zh_tw": "《吉伊卡哇》電影特典推薦、SC 感謝與結尾",
+      "summary_zh_tw": "推薦《吉伊卡哇》電影入場特典、聊到還沒登入 X 帳號的困擾，最後唸完會員與禮物感謝名單並向大家道別。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "3N2XHxHn0GI",
+      "title": "摔下樓梯還心存僥倖的蘿蔔子跟GPT展開了辯論,隨後發現就算吵贏了也沒用,最後只好乖乖認命去看醫生了。蘿蔔子：這比落枕還要痛啊。【蘿蔔子/ロボ子/ROBOCO】【HOLOLIVE中文】",
+      "channel_name": "【時坂】高性能ロボ子烤肉店【復健模式】",
+      "published_at": null,
+      "duration_seconds": 120,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "A_cAwxi4pOQ",
+      "title": "三個狀況接連發生,最後一個狀況究竟是禍不單行還是咎由自取呢?蘿蔔子：我超級慘的啊~【蘿蔔子/ロボ子/ROBOCO】【HOLOLIVE中文】",
+      "channel_name": "【時坂】高性能ロボ子烤肉店【復健模式】",
+      "published_at": null,
+      "duration_seconds": 132,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "MoKUCoOlrCI",
+      "title": "蘿蔔子摔下樓梯的事情上了YAHOO新聞,大家看到都擔心得要命,然而她本人卻一點都不擔心。蘿蔔子：沒事的~沒事的~沒事的~【蘿蔔子/ロボ子/ROBOCO】【HOLOLIVE中文】",
+      "channel_name": "【時坂】高性能ロボ子烤肉店【復健模式】",
+      "published_at": null,
+      "duration_seconds": 72,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "_zMGtjD6VdE",
+      "title": "蘿蔔子直到要開台前才發現電腦都還沒有插上線,然而接上之後又發現一堆事情都不能做,只能乖乖的等馬內醬起床。蘿蔔子：我想看個齁夢的圖都不行。【蘿蔔子/ロボ子/ROBOCO】【HOLOLIVE中文】",
+      "channel_name": "【時坂】高性能ロボ子烤肉店【復健模式】",
+      "published_at": null,
+      "duration_seconds": 117,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "n19vFno2hIc",
+      "title": "한국판 치이카와를 자주 보는 로보코",
+      "channel_name": "하땃쥐 Hatachi",
+      "published_at": null,
+      "duration_seconds": 94,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w1-b002",
+  "source_generated_at": "2026-12-14T00:46:00Z"
+}

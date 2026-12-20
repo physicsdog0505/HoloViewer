@@ -1,0 +1,201 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "YBFSEFf5YZk",
+  "channel_id": "UCFTLzh12_nrtzqBPsTCqenA",
+  "channel_name": "Aki Rosenthal",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌謡曲縛り歌枠】第3夜 | アキロゼの #火曜に歌謡曲 /Japanese old CITY POP【Aki Rosenthal/ホロライブ】",
+  "published_at": "2022-08-02T14:31:03Z",
+  "duration_seconds": 3842,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Aki Rosenthal"
+  ],
+  "stream_summary_zh_tw": "亞綺・羅森塔爾「Snack Akirose」第三夜昭和歌謠與 City Pop 歌回，在全新裝潢的小酒館場景中與觀眾舉杯，演唱 Candies、Pink Lady、The Peanuts 等經典昭和名曲，最後應觀眾點歌演唱〈待つわ〉。",
+  "track_count": 5,
+  "playable_track_count": 5,
+  "talk_chapter_count": 3,
+  "clip_count": 5,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_9c3ce2f990",
+      "start_seconds": 817,
+      "end_seconds": 1008,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "年下の男の子",
+      "title_canonical": "年下の男の子",
+      "original_artist": "キャンディーズ",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "ePIR760VHAM",
+          "title": "【アキロゼ/ 宝鐘マリン】年下の男の子 (Toshishita No Otokonoko)【ホロライブ切り抜き】",
+          "channel_name": "Another One",
+          "published_at": null,
+          "duration_seconds": 206,
+          "source_start_seconds": 817,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_71f74e578d",
+      "start_seconds": 1531,
+      "end_seconds": 1725,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "サウスポー",
+      "title_canonical": "サウスポー",
+      "original_artist": "ピンク・レディー",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_dd0acb7e32",
+      "start_seconds": 2148,
+      "end_seconds": 2301,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "恋のバカンス",
+      "title_canonical": "恋のバカンス",
+      "original_artist": "ザ・ピーナッツ",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_17947f5007",
+      "start_seconds": 2744,
+      "end_seconds": 2951,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ダンシング・ヒーロー",
+      "title_canonical": "ダンシング・ヒーロー (Eat You Up)",
+      "original_artist": "荻野目洋子",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_70c27e6703",
+      "start_seconds": 3313,
+      "end_seconds": 3550,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "待つわ",
+      "title_canonical": "待つわ",
+      "original_artist": "あみん",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": "觀眾點歌",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 817,
+      "title_zh_tw": "Snack Akirose 開店與新裝潢介紹",
+      "summary_zh_tw": "展示小酒館新室內場景與開店祝賀擺設，與觀眾乾杯並談及近期參與寶鐘瑪琳 3D Live 的趣事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 2301,
+      "end_seconds": 2744,
+      "title_zh_tw": "〈恋のバカンス〉和聲示範與雜談",
+      "summary_zh_tw": "自彈自錄疊加示範〈恋のバカンス〉和聲，並聊到想舉辦一人分飾兩角的和聲企劃。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 3550,
+      "end_seconds": 3842,
+      "title_zh_tw": "點歌募集與閉店收尾",
+      "summary_zh_tw": "邀請觀眾在留言區點歌並募集小酒館裝飾素材，感謝大家陪伴度過週二夜晚。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "FWY8QmQlz9Y",
+      "title": "Do you wanna hold me tight?",
+      "channel_name": "Murasaki Ringo Vtuber Events & Collabs",
+      "published_at": null,
+      "duration_seconds": 236,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "gjCQZJnqS_w",
+      "title": "【ホロライブ切り抜き/アキ・ローゼンタール】ホロライブもなんとかしてくれないわ・・・アキロゼが音源許諾の難しさを語る。",
+      "channel_name": "ホロライブ面白シーン切り抜きチャンネル【ホロクリップ】",
+      "published_at": null,
+      "duration_seconds": 173,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "hEUSNMadCtE",
+      "title": "總有觀眾突然都變成女生的時候【アキロゼ/AkiRose/亞綺羅森】【HOLOLIVE中文】【小酒館AKIROSE】",
+      "channel_name": "【時坂】高性能ロボ子烤肉店【復健模式】",
+      "published_at": null,
+      "duration_seconds": 159,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "k_XdrKEVfW4",
+      "title": "人生の辛酸をなめてきたアキロゼ【アキロゼホロライブ切り抜き】",
+      "channel_name": "ほろこれ[ホロライブ切り抜き]",
+      "published_at": null,
+      "duration_seconds": 40,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b042",
+  "source_generated_at": "2026-12-14T08:07:00Z"
+}

@@ -1,0 +1,110 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "_H0wcyOYqBE",
+  "channel_id": "UCDqI2jOz0weumE8s7paEk6g",
+  "channel_name": "Robocosan",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【#ホロクリスマス歌枠リレー】Xmasに届けボクの歌～～✨🎄✨【ホロライブ/ロボ子さん】",
+  "published_at": "2021-12-25T08:04:49Z",
+  "duration_seconds": 1356,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Robocosan"
+  ],
+  "stream_summary_zh_tw": "本場為 2021 年 hololive 聖誕歌回接力的蘿蔔子場次，帶來〈おねだり Shall We～?〉、〈手紙 ～拝啓 十五の君へ～〉與首次嘗試的〈ルル〉共三首歌曲，並穿插聖誕老人趣事與點歌分享，最後交棒給大空昴。",
+  "track_count": 3,
+  "playable_track_count": 3,
+  "talk_chapter_count": 4,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_e80c6a9436",
+      "start_seconds": 135,
+      "end_seconds": 378,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "おねだり Shall We～?",
+      "title_canonical": "おねだり Shall We～?",
+      "original_artist": "前川みく（CV: 高森奈津美）",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_700c8b664c",
+      "start_seconds": 585,
+      "end_seconds": 891,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "手紙 ～拝啓 十五の君へ～",
+      "title_canonical": "手紙 ～拝啓 十五の君へ～",
+      "original_artist": "アンジェラ・アキ",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_e1fb74b010",
+      "start_seconds": 1045,
+      "end_seconds": 1257,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ルル",
+      "title_canonical": "ルル",
+      "original_artist": "やくしまるえつこ",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 134,
+      "title_zh_tw": "待機畫面與開播準備",
+      "summary_zh_tw": "待機準備後直接以第一首可愛偶像曲揭開序幕。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 379,
+      "end_seconds": 584,
+      "title_zh_tw": "歡迎新觀眾與點歌募集說明",
+      "summary_zh_tw": "歡迎從亞綺場次過來的觀眾，宣傳聖誕語音並說明接下來兩首是推特募集的點歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 892,
+      "end_seconds": 1044,
+      "title_zh_tw": "聖誕老人與房間紙箱趣談",
+      "summary_zh_tw": "笑談房間玄關堆滿紙箱且沒有煙囪導致聖誕老人進不來的趣事，接著介紹首次挑戰的〈ルル〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1258,
+      "end_seconds": 1356,
+      "title_zh_tw": "結尾哼唱與交棒給大空昴",
+      "summary_zh_tw": "邊哼唱聖誕旋律邊道別，引導觀眾前往下一棒大空昴的頻道。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b060",
+  "source_generated_at": "2026-12-14T10:15:00Z"
+}

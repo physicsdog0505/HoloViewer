@@ -1,0 +1,199 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "tXZzaZqs0FQ",
+  "channel_id": "UC1CfXB_kRs3C-zaeTG3oGyg",
+  "channel_name": "Akai Haato",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】新学期・・・とっても刺激的でしたわ♪【ホロライブ/赤井はあと】",
+  "published_at": "2022-04-11T15:14:51Z",
+  "duration_seconds": 3810,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Akai Haato"
+  ],
+  "stream_summary_zh_tw": "赤井心於新學期開學之際舉辦的歌回直播，開場分享選課與校園生活近況，並演唱《戀愛循環》、《小魔女DoReMi》、《打上花火》與原創曲《REDHEART》等 7 首曲目。",
+  "track_count": 7,
+  "playable_track_count": 7,
+  "talk_chapter_count": 2,
+  "clip_count": 3,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_4bdd38ed74",
+      "start_seconds": 355,
+      "end_seconds": 610,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "恋愛サーキュレーション",
+      "title_canonical": "恋愛サーキュレーション",
+      "original_artist": "千石撫子（花澤香菜）",
+      "singers": [
+        "Akai Haato"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_28de26e148",
+      "start_seconds": 832,
+      "end_seconds": 1060,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "おジャ魔女カーニバル!!",
+      "title_canonical": "おジャ魔女カーニバル!!",
+      "original_artist": "MAHO堂",
+      "singers": [
+        "Akai Haato"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_06a5479bcd",
+      "start_seconds": 1216,
+      "end_seconds": 1358,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "REDHEART",
+      "title_canonical": "REDHEART",
+      "original_artist": "赤井はあと",
+      "singers": [
+        "Akai Haato"
+      ],
+      "version_note": "慢速實驗編曲（途中中斷）",
+      "clips": [
+        {
+          "clip_video_id": "9mHYS2Bj6hg",
+          "title": "【ホロメン関係性】わためを巡る恋敵・ししろんに対抗したいが､『赤井はあと』と『はあちゃま』の狭間で葛藤するはあちゃま【ホロライブ切り抜き/はあちゃま/赤井はあと/角巻わため/獅白ぼたん/ししわた】",
+          "channel_name": "【ホロライブ切り抜きch】🐧ペンギン",
+          "published_at": null,
+          "duration_seconds": 297,
+          "source_start_seconds": 1216,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "F5_JmZP5Ius",
+          "title": "動画だけ見るとみこちがゲスに見えて、赤井はあとが真人間に見えます【ホロライブ切り抜き/赤井はあと/さくらみこ/博衣こより/みっこよ】",
+          "channel_name": "ホロライブ切り抜きch / V沼のシュバ元",
+          "published_at": null,
+          "duration_seconds": 135,
+          "source_start_seconds": 1216,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_4f577b5395",
+      "start_seconds": 1484,
+      "end_seconds": 1755,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "打上花火",
+      "title_canonical": "打上花火",
+      "original_artist": "DAOKO × 米津玄師",
+      "singers": [
+        "Akai Haato"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_709f2cdbd4",
+      "start_seconds": 2299,
+      "end_seconds": 2528,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "プラチナ",
+      "title_canonical": "プラチナ",
+      "original_artist": "坂本真綾",
+      "singers": [
+        "Akai Haato"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_acd0c961df",
+      "start_seconds": 2946,
+      "end_seconds": 3203,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "桃色片想い",
+      "title_canonical": "桃色片想い",
+      "original_artist": "松浦亜弥",
+      "singers": [
+        "Akai Haato"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_9216843041",
+      "start_seconds": 3314,
+      "end_seconds": 3523,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "赤いスイートピー",
+      "title_canonical": "赤いスイートピー",
+      "original_artist": "松田聖子",
+      "singers": [
+        "Akai Haato"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 355,
+      "title_zh_tw": "開學近況與選課雜談",
+      "summary_zh_tw": "分享新學期開學的刺激感受以及學校選課等生活近況。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3523,
+      "end_seconds": 3810,
+      "title_zh_tw": "收尾雜談",
+      "summary_zh_tw": "感謝觀眾參與歌回並進行結尾互動。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "fzBLHHrbE7o",
+      "title": "𝐒𝐄𝐍𝐒𝐄𝐈, 𝐘𝐎𝐔'𝐑𝐄 𝐀 𝐏𝐈𝐆 𝐓𝐎𝐎?!",
+      "channel_name": "Hololive Clips",
+      "published_at": null,
+      "duration_seconds": 85,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b050",
+  "source_generated_at": "2026-12-14T09:35:00Z"
+}

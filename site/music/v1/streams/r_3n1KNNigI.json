@@ -1,0 +1,45 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "r_3n1KNNigI",
+  "channel_id": "UCvInZx9h3jC2JzsIzoOebWg",
+  "channel_name": "Shiranui Flare",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【3DLIVE/アンコール】「オツキミリサイタル」歌ってみた🌕 【＃不知火フレア2周年記念ライブ】",
+  "published_at": "2021-08-07T13:15:13Z",
+  "duration_seconds": 228,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "description",
+  "participants": [
+    "Shiranui Flare"
+  ],
+  "stream_summary_zh_tw": "本支影片為不知火芙蕾雅兩週年紀念3D LIVE的安可單曲片段，在月夜舞台背景下深情獻唱じん的代表作《オツキミリサイタル》。",
+  "track_count": 1,
+  "playable_track_count": 1,
+  "talk_chapter_count": 0,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_bee844daee",
+      "start_seconds": 40,
+      "end_seconds": 216,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "オツキミリサイタル",
+      "title_canonical": "オツキミリサイタル",
+      "original_artist": "じん",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": "アンコール",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [],
+  "clips": [],
+  "source_batch_id": "r-b073",
+  "source_generated_at": "2026-12-14T09:30:00Z"
+}

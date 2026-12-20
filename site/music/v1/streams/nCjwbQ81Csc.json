@@ -1,0 +1,305 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "nCjwbQ81Csc",
+  "channel_id": "UCqm3BQLlJfvkTsX_hvm0UmA",
+  "channel_name": "Tsunomaki Watame",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】第１２８回！わためぇ Night Fever!! Singing Stream🎤【角巻わため/ホロライブ４期生】",
+  "published_at": "2025-10-26T17:49:12Z",
+  "duration_seconds": 16107,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Tsunomaki Watame"
+  ],
+  "stream_summary_zh_tw": "角巻わため第 128 回「わためぇ Night Fever!!」歌枠直播，全長約 268.4 分鐘。正篇共演唱 10 首曲目，包含〈イケナイ太陽〉、〈キューティーハニー〉、〈pink monsoon〉、〈ハナミズキ〉、〈ギラギラ〉、〈IRIS OUT〉、〈唱〉、〈炉心融解〉、〈いーあるふぁんくらぶ〉與〈ガッツだぜ!!〉，隨後於安可時段追加演唱〈ジレンマ〉、〈YATTA!〉及原創曲〈My song〉，合計 13 首歌曲。演唱〈ギラギラ〉與正篇結束後皆曾因音ズレ狀況重試與排查音訊設定；歌枠結束後進入長篇雜談，分享過往直播播放清單整理、Minecraft 建築計畫、配音工作及近期活動規劃。",
+  "track_count": 13,
+  "playable_track_count": 13,
+  "talk_chapter_count": 5,
+  "clip_count": 2,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_b24a12352b",
+      "start_seconds": 765,
+      "end_seconds": 993,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "イケナイ太陽",
+      "title_canonical": "イケナイ太陽",
+      "original_artist": "ORANGE RANGE",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "第1首演唱曲目",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_1e3d77f331",
+      "start_seconds": 1345,
+      "end_seconds": 1505,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "キューティーハニー",
+      "title_canonical": "キューティーハニー",
+      "original_artist": "倖田來未",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "選唱倖田來未翻唱版本",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_72ba92fddd",
+      "start_seconds": 1721,
+      "end_seconds": 2017,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ピンクモンスーン",
+      "title_canonical": "pink monsoon",
+      "original_artist": "シェリル・ノーム starring May'n",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_fd89b41a7c",
+      "start_seconds": 2214,
+      "end_seconds": 2530,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ハナミズキ",
+      "title_canonical": "ハナミズキ",
+      "original_artist": "一青窈",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_8d17bf61db",
+      "start_seconds": 3802,
+      "end_seconds": 4060,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ギラギラ",
+      "title_canonical": "ギラギラ",
+      "original_artist": "Ado",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "完整版為第4次演唱（63:22-67:40）；先前於47:29-51:45初唱（部分忘詞）、53:32-58:00清唱練習、59:13-60:25及61:07-62:43因音ズレ調整中斷重試",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_6d80fe9722",
+      "start_seconds": 4265,
+      "end_seconds": 4415,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "IRIS OUT",
+      "title_canonical": "IRIS OUT",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "劇場版《鏈鋸人 蕾潔篇》主題曲",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_b67a09ef97",
+      "start_seconds": 4585,
+      "end_seconds": 4790,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "唱",
+      "title_canonical": "唱",
+      "original_artist": "Ado",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_23780c5971",
+      "start_seconds": 5005,
+      "end_seconds": 5304,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "炉心融解",
+      "title_canonical": "炉心融解",
+      "original_artist": "iroha(sasaki) feat. 鏡音リン",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_10796a6239",
+      "start_seconds": 5844,
+      "end_seconds": 6060,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "いーあるふぁんくらぶ",
+      "title_canonical": "いーあるふぁんくらぶ",
+      "original_artist": "みきとP feat. GUMI & 鏡音リン",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_44f5880ae8",
+      "start_seconds": 6202,
+      "end_seconds": 6436,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ガッツだぜ!!",
+      "title_canonical": "ガッツだぜ!!",
+      "original_artist": "ウルフルズ",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "正篇壓軸曲目",
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_2815ff0edc",
+      "start_seconds": 8030,
+      "end_seconds": 8234,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ジレンマ",
+      "title_canonical": "ジレンマ",
+      "original_artist": "ポルノグラフィティ",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "安可曲；首次於131:53-133:05開唱因預設+2 Key中斷，調整後於133:50重唱完整版",
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_0fa5b81334",
+      "start_seconds": 8442,
+      "end_seconds": 8697,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "YATTA!",
+      "title_canonical": "YATTA!",
+      "original_artist": "はっぱ隊",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "安可曲",
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_a58bd48bc5",
+      "start_seconds": 8799,
+      "end_seconds": 9002,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "My song",
+      "title_canonical": "My song",
+      "original_artist": "角巻わため",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "安可壓軸原創曲；先前於120:04-122:10試音時曾清唱測試片段",
+      "clips": [
+        {
+          "clip_video_id": "6uVqdPbv2OM",
+          "title": "わため初耳!いろはがお嫁にしたいホロメン【角巻わため/風真いろは/ホロライブ/ホロライブ切り抜き/切り抜き/clip】",
+          "channel_name": "ホロライブ きりぬきやさん",
+          "published_at": null,
+          "duration_seconds": 262,
+          "source_start_seconds": 8799,
+          "attach_type": "track",
+          "track_index": 13,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "jMzFnl3H4WY",
+          "title": "聽說風真想讓自己當女婿...馬上就開始直播點餐的綿芽w【角巻わため】【角卷綿芽】【Vtuber中文翻譯】",
+          "channel_name": "タク-ふーみ專門店",
+          "published_at": null,
+          "duration_seconds": 74,
+          "source_start_seconds": 8799,
+          "attach_type": "track",
+          "track_index": 13,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 765,
+      "title_zh_tw": "開場待機與歌枠暖場",
+      "summary_zh_tw": "播放片頭動畫後正式問候觀眾，並閒聊第 128 回「わためぇ Night Fever!!」歌枠的開場話題與準備曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 2530,
+      "end_seconds": 3802,
+      "title_zh_tw": "〈ギラギラ〉歌詞確認與音ズレ調整",
+      "summary_zh_tw": "初次演唱〈ギラギラ〉因部分忘詞決定重練，穿插清唱練習後又遇上聲音延遲狀況，反覆測試與調整設定後才順利完成完整演唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 5304,
+      "end_seconds": 5844,
+      "title_zh_tw": "中場休息與曲間閒聊",
+      "summary_zh_tw": "完成〈炉心融解〉後暫時離席休息，回來後與觀眾聊天並準備進入下一首曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 6436,
+      "end_seconds": 8030,
+      "title_zh_tw": "正篇結束後音ズレ排查與安可準備",
+      "summary_zh_tw": "唱完正篇壓軸〈ガッツだぜ!!〉後再次排查大約每 32 至 35 分鐘就會出現的音ズレ問題，期間清唱〈My song〉片段測試音訊，接著進入安可環節並調整〈ジレンマ〉的伴奏升降調設定。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 9002,
+      "end_seconds": 16106,
+      "title_zh_tw": "安可後長篇雜談與近期活動預告",
+      "summary_zh_tw": "獻唱原創曲〈My song〉收尾並播放片尾動畫「おつのまき」後展開長篇雜談，聊及 228 場直播的雜談播放清單整理、Minecraft 鐵塊 1000 計畫與賭場設施製作、Iroha 的料理與可麗餅話題、聲音延遲故障排除心得、配音工作以及 11 月行程與寶可夢相關規劃，最後道別下播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w2-b007",
+  "source_generated_at": "2026-12-13T21:59:00Z"
+}

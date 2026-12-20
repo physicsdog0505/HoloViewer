@@ -1,0 +1,521 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "BA-YWCSgkQo",
+  "channel_id": "UCDqI2jOz0weumE8s7paEk6g",
+  "channel_name": "Robocosan",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【３DLIVE】新衣装初お披露目❤本日限定開店！はろーぼ飯店へようこそ🐉　【ホロライブ/  #ロボ子爆誕2025】",
+  "published_at": "2025-05-23T14:10:56Z",
+  "duration_seconds": 4023,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "ロボ子さん",
+    "Elizabeth Rose Bloodflame",
+    "Mori Calliope",
+    "La",
+    "Ryushen",
+    "Harutya"
+  ],
+  "stream_summary_zh_tw": "本場為蘿蔔子（Robocosan）睽違兩年舉辦的 2025 年生誕紀念 3D 演唱會「はろーぼ飯店」，全場以中華飯店與龍為舞台主題，共演唱 10 首曲目，並邀請 Elizabeth Rose Bloodflame、La+ Darknesss、Mori Calliope、緑仙與春茶五位來賓同台合唱與互動。演出中段於〈踊〉期間驚喜換裝首度公開帥氣又可愛的中華風新 3D 衣裝，尾聲則介紹 2025 年生誕紀念周邊商品，並於〈DAN DAN 心魅かれてく〉乘龍畫下精彩句點。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 7,
+  "clip_count": 20,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_ae8521893d",
+      "start_seconds": 264,
+      "end_seconds": 465,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "with∅",
+      "title_canonical": "with∅",
+      "original_artist": "ロボ子さん",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "3J14CaAPAz4",
+          "title": "因為名字的關係,綠仙成了蘿蔔子為期一天的青梅竹馬。【蘿蔔子/ロボ子/ROBOCO】【綠仙】【彩虹社中文】【HOLOLIVE中文】",
+          "channel_name": "【時坂】高性能ロボ子烤肉店【復健模式】",
+          "published_at": null,
+          "duration_seconds": 256,
+          "source_start_seconds": 264,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "cWgntEeRZ_I",
+          "title": "【にじホロ】ルンルンとロボ子さんのダジャレの違い【ホロライブ/にじさんじ/切り抜き】",
+          "channel_name": "あいらV【Vtuber切り抜き】",
+          "published_at": null,
+          "duration_seconds": 28,
+          "source_start_seconds": 264,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "d_IY5hEWvFI",
+          "title": "就算變成肖像畫還是點燃全場的女王與高性能機器人🔥【HoloEN|中文翻譯】#hololive中文  #robocosan #holoen #elizabethrosebloodflame",
+          "channel_name": "Sour",
+          "published_at": null,
+          "duration_seconds": 168,
+          "source_start_seconds": 264,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "l0VLEOnFyzc",
+          "title": "【ホロライブ切り抜き/さくらみこ/ロボ子さん/AZKi】ロボ子さんの新衣装を見てホロライブの最近の新衣装の流行に爆笑するみこちとあずきちw",
+          "channel_name": "ホロライブ面白シーン切り抜きチャンネル【ホロクリップ】",
+          "published_at": null,
+          "duration_seconds": 565,
+          "source_start_seconds": 264,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_9d8333b29d",
+      "start_seconds": 471,
+      "end_seconds": 720,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ないない",
+      "title_canonical": "ないない",
+      "original_artist": "ReoNa",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_a16a479c41",
+      "start_seconds": 996,
+      "end_seconds": 1150,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "モエチァッカファイア with Elizabeth",
+      "title_canonical": "モエチャッカファイア",
+      "original_artist": "弌誠",
+      "singers": [
+        "Robocosan",
+        "Elizabeth Rose Bloodflame"
+      ],
+      "version_note": "with Elizabeth Rose Bloodflame",
+      "clips": [
+        {
+          "clip_video_id": "2lzwGFtXGPQ",
+          "title": "🎵 モエチャッカファイア 中日歌詞【ロボ子🤖 x Elizabeth Rose Bloodflame💄】【hololive中文】",
+          "channel_name": "咖哩歐趴糖",
+          "published_at": null,
+          "duration_seconds": 166,
+          "source_start_seconds": 996,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "xBPom6J7Re4",
+          "title": "【歌詞付き】モエチャッカファイア(MoeChakkaFire)・弌誠(issey)【ロボ子/Elizabeth Rose Bloodflame/3DLive(2025/5/23)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 160,
+          "source_start_seconds": 996,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_c99ed5f6fd",
+      "start_seconds": 1157,
+      "end_seconds": 1338,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "G4L with ラプラス＆Calliope",
+      "title_canonical": "G4L",
+      "original_artist": "Giga",
+      "singers": [
+        "ロボ子さん",
+        "Mori Calliope",
+        "La"
+      ],
+      "version_note": "with La+ Darknesss & Mori Calliope",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_79e7f1c82f",
+      "start_seconds": 1343,
+      "end_seconds": 1555,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "踊",
+      "title_canonical": "踊",
+      "original_artist": "Ado",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "eny_oC0yzTo",
+          "title": "Roboco New 3D Outfit is TOO ADORABLE! (Hololive)",
+          "channel_name": "Whatopia",
+          "published_at": null,
+          "duration_seconds": 62,
+          "source_start_seconds": 1343,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "fHf-SzM1Qk4",
+          "title": "【歌詞付き】踊(odo)・Ado【ロボ子/3DLive(2025/5/23)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 215,
+          "source_start_seconds": 1343,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_5d79f301bb",
+      "start_seconds": 1559,
+      "end_seconds": 1725,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シャンティ",
+      "title_canonical": "シャンティ",
+      "original_artist": "wotaku",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_f5c5d57b6a",
+      "start_seconds": 2049,
+      "end_seconds": 2286,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "いーあるふぁんくらぶ with 緑仙",
+      "title_canonical": "いーあるふぁんくらぶ",
+      "original_artist": "みきとP",
+      "singers": [
+        "Robocosan",
+        "Ryushen"
+      ],
+      "version_note": "with 緑仙",
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_8d72aeb081",
+      "start_seconds": 2544,
+      "end_seconds": 2725,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "チャイナアドバイス with 春茶",
+      "title_canonical": "チャイナアドバイス",
+      "original_artist": "相対性理論",
+      "singers": [
+        "ロボ子さん",
+        "Harutya"
+      ],
+      "version_note": "with 春茶",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_2734320b73",
+      "start_seconds": 2988,
+      "end_seconds": 3165,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "許嫁っきゅん",
+      "title_canonical": "許嫁っきゅん",
+      "original_artist": "ano",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_750a79265d",
+      "start_seconds": 3710,
+      "end_seconds": 3925,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "DAN DAN 心魅かれてく",
+      "title_canonical": "DAN DAN 心魅かれてく",
+      "original_artist": "FIELD OF VIEW",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "8Sl9GoH7ikI",
+          "title": "【歌詞付き】DAN DAN 心魅かれてく(DanDanKokoroHikareteku)・FIELD OF VIEW【ロボ子/3DLive(2025/5/23)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 218,
+          "source_start_seconds": 3710,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 263,
+      "title_zh_tw": "序幕動畫與はろーぼ飯店開店開場",
+      "summary_zh_tw": "播放生誕紀念開場動畫後，正式歡迎觀眾光臨一日限定的「はろーぼ飯店」，準備帶來開場曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 721,
+      "end_seconds": 995,
+      "title_zh_tw": "開場 MC：9 歲宣言與舞台彩蛋",
+      "summary_zh_tw": "蘿蔔子向觀眾打招呼並宣告邁入 9 歲，介紹本場標籤「#ロボ子爆誕2025」，分享以狼尾短髮搭配〈with∅〉與〈ないない〉的心得，並找出藏在舞台角落的機器人粉絲吉祥物。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1726,
+      "end_seconds": 2048,
+      "title_zh_tw": "中華風新衣裝初披露與舞台巨龍介紹",
+      "summary_zh_tw": "細部展示在〈踊〉中段驚喜換上的中華風新 3D 衣裝（墨鏡、厚底靴、皮帶、金色飾品、丸子頭與圓框眼鏡），回顧與 Elizabeth、La+、Calliope 合唱及獨唱的感想，並介紹舞台上的龍夥伴。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2287,
+      "end_seconds": 2543,
+      "title_zh_tw": "與來賓緑仙的 MC 互動",
+      "summary_zh_tw": "合唱完〈いーあるふぁんくらぶ〉後與緑仙閒聊新衣裝看點、一起擺出擊退惡意留言的強力出拳姿勢供觀眾截圖，並笑談彼此的暱稱呼喚。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2726,
+      "end_seconds": 2987,
+      "title_zh_tw": "與來賓春茶的 MC 互動",
+      "summary_zh_tw": "與來賓春茶回憶私下互送伴手禮的交情，提到兩人聲線相近因此特別挑選〈チャイナアドバイス〉合唱，並一起比出愛心手勢讓觀眾截圖留念。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 3166,
+      "end_seconds": 3709,
+      "title_zh_tw": "2025 生日紀念周邊介紹與會員安可預告",
+      "summary_zh_tw": "詳細介紹 2025 生日紀念周邊（B2 掛軸、餃子盤、中華玻璃杯、坐姿玩偶、情境語音與 hololive 官方卡牌特典等），並預告直播結束後將舉辦首次會員限定安可場，接著乘龍進入最後一首曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 3926,
+      "end_seconds": 4022,
+      "title_zh_tw": "結尾致謝與安可場引導",
+      "summary_zh_tw": "感謝觀眾收看本場 3D 生日演唱會，再次提醒會員限定安可場與周邊開賣資訊後道別。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "Ct0XblWYpjE",
+      "title": "【lyrics】G4L・Giga【ロボ子/3DLive(2025/5/23)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 185,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "OnwuJQecyiQ",
+      "title": "회사가 생기기도 전부터 존재했던 버튜버",
+      "channel_name": "하땃쥐 Hatachi",
+      "published_at": null,
+      "duration_seconds": 28,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "TQLRibcLqMU",
+      "title": "【UNDERTALE】(※ネタバレあり)トリエル戦でまさかのゲームオーバーとなるあずきち【ホロライブ/AZKi】",
+      "channel_name": "開拓者-ホロメガネ 【Hololive_clip】",
+      "published_at": null,
+      "duration_seconds": 191,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "UNCv757HasY",
+      "title": "진짜 왕만두네",
+      "channel_name": "Blue Guppy Ch. 青グッピー",
+      "published_at": null,
+      "duration_seconds": 74,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "mZNz087buDU",
+      "title": "Wait, our cute high-spec Roboco can't be this cool! 😲",
+      "channel_name": "Tama タマ - Hololive clipper",
+      "published_at": null,
+      "duration_seconds": 60,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "mgwiTvG3dyU",
+      "title": "3Dモデルなしで3Dライブに出る方法",
+      "channel_name": "High-Spec Robotto-san",
+      "published_at": null,
+      "duration_seconds": 59,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "mi1qVLQKBok",
+      "title": "有名歌うまゲスト達が生誕ライブに登場し驚くリスナー達と新衣装で可愛すぎるロボ子【ゲストまとめ】【ホロライブ 切り抜き Vtuber ロボ子 緑仙 春茶 】",
+      "channel_name": "Vの記憶",
+      "published_at": null,
+      "duration_seconds": 487,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "obR9OeU8TMM",
+      "title": "Roboco Compares Thighs With Ryushen (Roboco / Hololive) (Ryushen / Nijisanji) [Eng Sub]",
+      "channel_name": "Yura",
+      "published_at": null,
+      "duration_seconds": 268,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "rr0MSL_V0qQ",
+      "title": "逐漸變成惡勢力的0期生...? 要是AZ變成魔王的話 恐怕一眾開拓者會受不住呀!!【Hololive中文精華】【AZKi】",
+      "channel_name": "野生的全熟肉G / 野生のこんがり肉G",
+      "published_at": null,
+      "duration_seconds": 207,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ybrEQyi3oN8",
+      "title": "【2025.05.24】みこちの金コイ耐久凸待ちここすき2【ホロライブ切り抜き】",
+      "channel_name": "ホロライブ切り抜き/なめたけ",
+      "published_at": null,
+      "duration_seconds": 555,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "z1G1mybLM-Q",
+      "title": "【G4L】見てると癖になる三人の腰ダンス【ロボ子さん/ラプラス・ダークネス/森カリオペ/ホロライブ/切り抜き】",
+      "channel_name": "あいらV【Vtuber切り抜き】",
+      "published_at": null,
+      "duration_seconds": 19,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w2-b021",
+  "source_generated_at": "2026-12-14T02:29:00Z"
+}

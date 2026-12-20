@@ -1,0 +1,485 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "h0jykfxgmj0",
+  "channel_id": "UCjk2nKmHzgH5Xy-C5qYRd5A",
+  "channel_name": "Mizumiya Su",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【 3DLIVE 】Step Into Dreams【水宮枢／ホロライブDEV_IS】#水宮枢生誕祭2026",
+  "published_at": "2026-06-16T13:05:49Z",
+  "duration_seconds": 3786,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Mizumiya Su",
+    "Robocosan",
+    "Otonose Kanade",
+    "Kazama Iroha",
+    "Aki Rosenthal",
+    "Houshou Marine",
+    "Isaki Riona",
+    "Koganei Niko",
+    "Rindo Chihaya",
+    "Kikirara Vivi",
+    "Oozora Subaru",
+    "Hakos Baelz",
+    "Todoroki Hajime"
+  ],
+  "stream_summary_zh_tw": "水宮枢於 2026 年 6 月 16 日舉辦的生誕祭 3D 紀念演唱會《Step Into Dreams》，實現進入 hololive 後首次舉辦個人生誕 3D Live 的夢想。全場共演出 12 首曲目，除了獨唱《群青》、《IRIS OUT》、《波に名前をつけること、僕らの呼吸に終わりがあること。》、《UNDEAD》、《HOWL》與《偽顔》展現首度挑戰的 House 舞步與高難度舞蹈動作外，也邀請 12 位 hololive 前輩與 FLOW GLOW 夥伴同台合唱《おこちゃま戦争》、《リードコントロール》、《サイバーパンクデッドボーイ》、《ぷ・れ・あ・で・す！》與《SPEED》，並播放にじさんじ所屬的司賀りこ驚喜祝賀影片。最後首度公開個人首支原創單曲《うみゃうにゃはっぴーらいふ》與 2026 生日紀念周邊，並在直播結束後直接跳轉至新曲 MV 首播。",
+  "track_count": 12,
+  "playable_track_count": 12,
+  "talk_chapter_count": 5,
+  "clip_count": 15,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_b42b5cd9de",
+      "start_seconds": 455,
+      "end_seconds": 713,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "群青",
+      "title_canonical": "群青",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_6d80fe9722",
+      "start_seconds": 719,
+      "end_seconds": 868,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "IRIS OUT",
+      "title_canonical": "IRIS OUT",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "ZnN4uZzxkqY",
+          "title": "各個Holo成員在IRIS OUT「這就是弱點?」的唱法 #hololive中文字幕 #vtuber",
+          "channel_name": "Hololive台灣應援烤肉屋",
+          "published_at": null,
+          "duration_seconds": 18,
+          "source_start_seconds": 719,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_6e2d729d50",
+      "start_seconds": 1100,
+      "end_seconds": 1313,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "おこちゃま戦争",
+      "title_canonical": "おこちゃま戦争",
+      "original_artist": "ギガP",
+      "singers": [
+        "Mizumiya Su",
+        "Robocosan",
+        "Otonose Kanade",
+        "Kazama Iroha"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_b3a4237eff",
+      "start_seconds": 1326,
+      "end_seconds": 1474,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "リードコントロール",
+      "title_canonical": "リードコントロール",
+      "original_artist": "なるみや",
+      "singers": [
+        "Mizumiya Su",
+        "Aki Rosenthal",
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_5cfb223abe",
+      "start_seconds": 1486,
+      "end_seconds": 1711,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "サイバーパンクデッドボーイ",
+      "title_canonical": "サイバーパンクデッドボーイ",
+      "original_artist": "マイキP",
+      "singers": [
+        "Mizumiya Su",
+        "Isaki Riona",
+        "Koganei Niko",
+        "Rindo Chihaya",
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_2f32d8c143",
+      "start_seconds": 1851,
+      "end_seconds": 2128,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "波に名前をつけること、僕らの呼吸に終わりがあること。",
+      "title_canonical": "波に名前をつけること、僕らの呼吸に終わりがあること。",
+      "original_artist": "こんにちは谷田さん",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_bdc1cb6def",
+      "start_seconds": 2138,
+      "end_seconds": 2324,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "UNDEAD",
+      "title_canonical": "UNDEAD",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_081b294987",
+      "start_seconds": 2328,
+      "end_seconds": 2569,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ぷ・れ・あ・で・す！",
+      "title_canonical": "ぷ・れ・あ・で・す！",
+      "original_artist": "大空スバル",
+      "singers": [
+        "Mizumiya Su",
+        "Oozora Subaru"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "KupLwkjkpnQ",
+          "title": "影響力の拡大に不安を感じた本音【大空スバル/ホロライブ/切り抜き/CC/clip】",
+          "channel_name": "ホロライブ きりぬきやさん",
+          "published_at": null,
+          "duration_seconds": 155,
+          "source_start_seconds": 2328,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_8afdc7f22f",
+      "start_seconds": 2588,
+      "end_seconds": 2714,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "SPEED",
+      "title_canonical": "SPEED",
+      "original_artist": "natori",
+      "singers": [
+        "Mizumiya Su",
+        "Hakos Baelz",
+        "Todoroki Hajime"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_049f6fa664",
+      "start_seconds": 2725,
+      "end_seconds": 2918,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "HOWL",
+      "title_canonical": "HOWL",
+      "original_artist": "Ayumu Imazu",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_16388d3c91",
+      "start_seconds": 2926,
+      "end_seconds": 3079,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "偽顔",
+      "title_canonical": "偽顔",
+      "original_artist": "yama",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_8d4bc75df8",
+      "start_seconds": 3222,
+      "end_seconds": 3408,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "うみゃうにゃはっぴーらいふ",
+      "title_canonical": "うみゃうにゃはっぴーらいふ",
+      "original_artist": "水宮枢",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": "新曲初披露",
+      "clips": [
+        {
+          "clip_video_id": "-ll-CKYFzPM",
+          "title": "Too Cute Mini Miyu Birthday Merch Reveal!【ホロライブ切り抜き/水宮枢】",
+          "channel_name": "Bankicha【Holo Clips】",
+          "published_at": null,
+          "duration_seconds": 208,
+          "source_start_seconds": 3222,
+          "attach_type": "track",
+          "track_index": 12,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "CEY1_9wP56w",
+          "title": "欲望解放 わりとやりたい放題だったスバル先輩とのステージを振り返る枢ちゃん【ホロライブ切り抜き/水宮枢】",
+          "channel_name": "ばんきちゃ【ホロライブ 轟はじめ切り抜き】",
+          "published_at": null,
+          "duration_seconds": 384,
+          "source_start_seconds": 3222,
+          "attach_type": "track",
+          "track_index": 12,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "PxTXklYoE-0",
+          "title": "6/16 草コメント数ランキング第3位 #水宮枢 0時間29分ごろ",
+          "channel_name": "ホロライブの草コメ",
+          "published_at": null,
+          "duration_seconds": 60,
+          "source_start_seconds": 3222,
+          "attach_type": "track",
+          "track_index": 12,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 876,
+      "end_seconds": 1094,
+      "title_zh_tw": "MC1：開場問候、舞蹈挑戰預告與司賀りこ祝賀影片",
+      "summary_zh_tw": "水宮枢在完成前兩首個人演出後向觀眾打招呼，分享首度舉辦個人生誕 3D 演唱會的緊張與喜悅，預告本次將挑戰滿滿舞步與全新舞風，並播放好友司賀りこ（にじさんじ）錄製的生日祝賀訊息影片。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1714,
+      "end_seconds": 1844,
+      "title_zh_tw": "MC2：FLOW GLOW 成員同台祝壽互動",
+      "summary_zh_tw": "合唱《サイバーパンクデッドボーイ》後，響咲リオナ、虎金妃笑虎、輪堂千速與綺々羅々ヴィヴィ一同為水宮枢慶生，現場鬧成一團並輪流送上生日祝福與加油喊話。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 2572,
+      "end_seconds": 2584,
+      "title_zh_tw": "MC3：與大空スバル的舞台道別互動",
+      "summary_zh_tw": "水宮枢向同台合唱《ぷ・れ・あ・で・す！》的大空スバル表達感謝，大空スバル也熱情送上生日祝福並為接下來的演出加油。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 3085,
+      "end_seconds": 3218,
+      "title_zh_tw": "MC4：House 舞風挑戰心得、來賓回顧與首支原創曲公開預告",
+      "summary_zh_tw": "分享花費兩個月密集練習首次挑戰的 House 舞風，以及在《波に名前をつけること、僕らの呼吸に終わりがあること。》中嘗試托舉旋轉的感想，回顧各組來賓舞台後，宣布個人首支原創曲將於直播結束後公開 MV 並於凌晨 0 點數位上架。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 3418,
+      "end_seconds": 3705,
+      "title_zh_tw": "MC5：新曲感想、2026 生日紀念周邊介紹與謝幕感言",
+      "summary_zh_tw": "分享首度演唱原創單曲《うみゃうにゃはっぴーらいふ》的感想，隨後由ミニ枢依序介紹極光壓克力板、愛心徽章、包巾娃娃、推活斜背包與情境／ASMR 音聲等 2026 生日紀念周邊，最後水宮枢感謝大家一路以來的支持並預告即將跳轉至新曲 MV 首播。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "-eROEedILRI",
+      "title": "오늘도 이쁜 내 아내",
+      "channel_name": "Blue Guppy Ch. 青グッピー",
+      "published_at": null,
+      "duration_seconds": 107,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ASVss-FFOig",
+      "title": "【音MAD】でっかぁ❤【ニコらでん】【虎金妃笑虎】【儒烏風亭らでん】【ホロライブ】【hololive】【手描き】【切り抜き】",
+      "channel_name": "ばかくん三世",
+      "published_at": null,
+      "duration_seconds": 70,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "FhDLm0D1oeY",
+      "title": "【#水宮枢生誕祭2026 】ライブステージで最推しと共演した枢ちゃんと可愛いミニ宮さん【ホロライブ切り抜き/大空スバル/水宮枢】",
+      "channel_name": "ばんきちゃ【ホロライブ 轟はじめ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 820,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "MrZ1x1yQn1k",
+      "title": "Su Went Full Ahijo and Secretly Blew Subaru a Kiss on Her Birthday Concert",
+      "channel_name": "Wiselion Clips",
+      "published_at": null,
+      "duration_seconds": 290,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Youx4mme32Y",
+      "title": "眺めるだけ【ホロライブ切り抜き/Hololive】#shorts",
+      "channel_name": "ホロライブ物語【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 8,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "giABevYEqqM",
+      "title": "【6月16日】ホロライブ草コメントランキング TOP10 Hololive funny moments ※ネタバレあり",
+      "channel_name": "ホロライブの草コメ",
+      "published_at": null,
+      "duration_seconds": 612,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "kKBOLly-H0U",
+      "title": "水宮枢生誕ライブ2026が最高すぎた理由【水宮枢/大空スバル/ホロライブ/切り抜き】 #ホロライブ切り抜き #切り抜き #vtuber",
+      "channel_name": "ホロライブ切りトリch【VTuber切り抜き】",
+      "published_at": null,
+      "duration_seconds": 88,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "mzg8QrHfzj0",
+      "title": "Suu-chan Going Wild During a Collab with Subaru-senpai [Hololive Clip]",
+      "channel_name": "Bankicha【Holo Clips】",
+      "published_at": null,
+      "duration_seconds": 364,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "sYHyaUi4YIo",
+      "title": "이야 이게 되네【홀로라이브 // 미즈미야 스우】",
+      "channel_name": "논리폭탄 LogicBomb",
+      "published_at": null,
+      "duration_seconds": 266,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "xi2NxSV1hjY",
+      "title": "でっかぁ❤【ニコらでん】【虎金妃笑虎】【儒烏風亭らでん】【ホロライブ】【hololive】【手描き】【切り抜き】",
+      "channel_name": "ばかくん三世",
+      "published_at": null,
+      "duration_seconds": 14,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w1-b010",
+  "source_generated_at": "2026-12-13T17:50:00Z"
+}

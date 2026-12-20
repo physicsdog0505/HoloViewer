@@ -1,0 +1,174 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "vTQaItm7tgQ",
+  "channel_id": "UCZlDXzGoo7d44bwdNObFacg",
+  "channel_name": "Amane Kanata",
+  "group": "JP",
+  "member_status": "graduated",
+  "title": "【#げつよる歌枠】singing YEAH★【天音かなた/ホロライブ4期生】",
+  "published_at": "2020-10-26T16:28:39Z",
+  "duration_seconds": 11317,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Amane Kanata"
+  ],
+  "stream_summary_zh_tw": "天音彼方的週一晚間歌回直播。前半段約一小時內演唱了〈紅蓮華〉、〈宙船〉、〈恋愛レボリューション21〉等共 8 首動畫、偶像與 Vocaloid 曲目，後半段則進行了約兩小時的超級留言感謝與雜談。",
+  "track_count": 8,
+  "playable_track_count": 8,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_4dc526b546",
+      "start_seconds": 287,
+      "end_seconds": 531,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "紅蓮華",
+      "title_canonical": "紅蓮華",
+      "original_artist": "LiSA",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_d915ed7d19",
+      "start_seconds": 683,
+      "end_seconds": 928,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シャボン玉",
+      "title_canonical": "シャボン玉",
+      "original_artist": "モーニング娘。",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_24d684e0bc",
+      "start_seconds": 1052,
+      "end_seconds": 1280,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "メランコリック",
+      "title_canonical": "メランコリック",
+      "original_artist": "Junky feat. 鏡音リン",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_133f2cc3fe",
+      "start_seconds": 1398,
+      "end_seconds": 1644,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "視力検査",
+      "title_canonical": "視力検査",
+      "original_artist": "40mP feat. GUMI",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_6dd74f247c",
+      "start_seconds": 1692,
+      "end_seconds": 1935,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "宙船",
+      "title_canonical": "宙船",
+      "original_artist": "TOKIO",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_e53192852e",
+      "start_seconds": 2175,
+      "end_seconds": 2428,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ミセスパンプキンの滑稽な夢",
+      "title_canonical": "ミセスパンプキンの滑稽な夢",
+      "original_artist": "ハチ feat. 初音ミク",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_37aaa935f1",
+      "start_seconds": 2584,
+      "end_seconds": 2851,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "月のワルツ",
+      "title_canonical": "月のワルツ",
+      "original_artist": "諫山実生",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_0b73fbbf8d",
+      "start_seconds": 3100,
+      "end_seconds": 3371,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "恋愛レボリューション21",
+      "title_canonical": "恋愛レボリューション21",
+      "original_artist": "モーニング娘。",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 286,
+      "title_zh_tw": "開場問候與歌回說明",
+      "summary_zh_tw": "天音彼方開場向觀眾打招呼，說明本次週一歌回的安排與近況。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3372,
+      "end_seconds": 11315,
+      "title_zh_tw": "唱歌結束與超級留言感謝雜談",
+      "summary_zh_tw": "結束演唱後與觀眾閒聊（含一小段清唱互動），隨後進行長時間的超級留言讀信與感謝。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b101",
+  "source_generated_at": "2026-12-14T11:15:00Z"
+}

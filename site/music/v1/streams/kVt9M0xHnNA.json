@@ -1,0 +1,228 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "kVt9M0xHnNA",
+  "channel_id": "UC1iA6_NT4mtAcIII6ygrvCw",
+  "channel_name": "Todoroki Hajime",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "新曲と告知があるホロライブ歌枠です！！【轟はじめ/ReGLOSS】#はじめの日2026",
+  "published_at": "2026-01-11T10:55:29Z",
+  "duration_seconds": 3043,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Todoroki Hajime"
+  ],
+  "stream_summary_zh_tw": "轟はじめ（Todoroki Hajime）於 2026 年 1 月 11 日「#はじめの日2026」舉辦的紀念歌回與新曲告知直播，總時長約 50.7 分鐘。前半段為前輩歌曲致敬與個人原創曲歌回，由轟はじめ單獨演唱 7 首曲目，包含常闇トワ、風真いろは、桃鈴ねね、猫又おかゆ、星街すいせい、戌神ころね的代表曲以及個人單曲〈Countach〉。後半段約 40 分起進入重大告知時段，公開全新 3D 舞蹈 MV 原創曲〈DUNK〉的 19:50 首播待機室，並詳細介紹「はじめの日記念2026」系列周邊與直筆簽名特典。",
+  "track_count": 7,
+  "playable_track_count": 7,
+  "talk_chapter_count": 4,
+  "clip_count": 4,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_561753f5be",
+      "start_seconds": 213,
+      "end_seconds": 427,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "AKUMA/常闇トワ",
+      "title_canonical": "AKUMA",
+      "original_artist": "常闇トワ",
+      "singers": [
+        "Todoroki Hajime"
+      ],
+      "version_note": "畫面左側 SETLIST 字卡顯示「AKUMA/常闇トワ」，曲畢自嘲搶拍了一點。",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_f76a0ba08e",
+      "start_seconds": 615,
+      "end_seconds": 792,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハードモード/風真いろは",
+      "title_canonical": "ハードモード",
+      "original_artist": "風真いろは",
+      "singers": [
+        "Todoroki Hajime"
+      ],
+      "version_note": "開頭 10:03 曾搶拍中斷，於 10:15 正式重新起唱並完整唱完。",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_11b47541b2",
+      "start_seconds": 895,
+      "end_seconds": 1145,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ねねちのギラギラファンミーティング/桃鈴ねね",
+      "title_canonical": "ねねちのギラギラファンミーティング",
+      "original_artist": "桃鈴ねね",
+      "singers": [
+        "Todoroki Hajime"
+      ],
+      "version_note": "包含開頭台詞完整演唱，曲畢直呼非常消耗體力。",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_66e4f9d427",
+      "start_seconds": 1285,
+      "end_seconds": 1483,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "キスだけでいいからね/猫又おかゆ",
+      "title_canonical": "キスだけでいいからね",
+      "original_artist": "猫又おかゆ",
+      "singers": [
+        "Todoroki Hajime"
+      ],
+      "version_note": "完整演唱，曲畢盛讚貓又小粥的歌聲充滿魅力與包容力。",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_132f4a67ed",
+      "start_seconds": 1660,
+      "end_seconds": 1911,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "灼熱にて純情(wii-wii-woo)/星街すいせい",
+      "title_canonical": "灼熱にて純情(wii-wii-woo)",
+      "original_artist": "星街すいせい",
+      "singers": [
+        "Todoroki Hajime"
+      ],
+      "version_note": "首次現場挑戰演唱，完整唱完後表示快嘴段落難度極高。",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_b5472556ff",
+      "start_seconds": 1992,
+      "end_seconds": 2179,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Wonky Monkey/戌神ころね",
+      "title_canonical": "Wonky Monkey",
+      "original_artist": "戌神ころね",
+      "singers": [
+        "Todoroki Hajime"
+      ],
+      "version_note": "完整演唱。",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_d133d62f06",
+      "start_seconds": 2247,
+      "end_seconds": 2453,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Countach/轟はじめ",
+      "title_canonical": "Countach",
+      "original_artist": "轟はじめ",
+      "singers": [
+        "Todoroki Hajime"
+      ],
+      "version_note": "去年於「はじめの日」發表的個人原創曲，作為告知前壓軸曲完整演唱。",
+      "clips": [
+        {
+          "clip_video_id": "HlkhYq1II-c",
+          "title": "設定が出来ずに困り果てる轟はじめ【ホロライブ/轟はじめ/切り抜き】",
+          "channel_name": "V切り抜くにょ",
+          "published_at": null,
+          "duration_seconds": 42,
+          "source_start_seconds": 2247,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "QyJfrOd3yLg",
+          "title": "設定が思い通りにいかない轟はじめ【ホロライブ/轟はじめ/切り抜き】 #shorts",
+          "channel_name": "V切り抜くにょ",
+          "published_at": null,
+          "duration_seconds": 41,
+          "source_start_seconds": 2247,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "cU0dp5DgzJw",
+          "title": "【新曲MV Dunk公開】のはずが不憫すぎて終始可愛すぎるばんちょーww 【 #轟はじめ #ホロライブ #ホロライブ切り抜き #regloss 】",
+          "channel_name": "轟はじめ切り抜き【ろきじめ】",
+          "published_at": null,
+          "duration_seconds": 388,
+          "source_start_seconds": 2247,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 213,
+      "title_zh_tw": "開場問候與「はじめの日2026」預告",
+      "summary_zh_tw": "開場向觀眾打招呼，聊到準備新曲 MV 與告知的緊張心情，並預告將在 40 分開始正式告知、在此之前先演唱前輩們的歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 427,
+      "end_seconds": 615,
+      "title_zh_tw": "甄選選曲回憶與常闇トワ曲目感想",
+      "summary_zh_tw": "分享當初參加甄選時曾考慮演唱〈AKUMA〉但最終選擇〈FACT〉的往事，並準備進入下一首風真いろは的歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1483,
+      "end_seconds": 1660,
+      "title_zh_tw": "猫又おかゆ歌聲感想與〈灼熱にて純情〉試音",
+      "summary_zh_tw": "大讚猫又おかゆ歌聲兼具色氣與包容力，接著嘗試首次演唱平時常聽但沒唱過的星街すいせい快節奏曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2453,
+      "end_seconds": 3043,
+      "title_zh_tw": "新曲〈DUNK〉MV 告知與「はじめの日記念2026」周邊介紹",
+      "summary_zh_tw": "公開 19:50 首播的新曲〈DUNK〉3D 舞蹈 MV 情報與編舞製作心得，同時介紹 T 恤、貼紙、髮夾組、麻糬吊飾與聲音商品等紀念周邊及直筆簽名特典，最後設定重新導向準備接軌 MV 首播。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "h9GfWc5l6_Y",
+      "title": "ねねちのギラファダンスのここ好きを語るばんちょー【ホロライブ切り抜き/轟はじめ】",
+      "channel_name": "ばんきちゃ【ホロライブ 轟はじめ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 246,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w1-b018",
+  "source_generated_at": "2026-12-13T19:05:30Z"
+}

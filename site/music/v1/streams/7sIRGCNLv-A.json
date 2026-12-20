@@ -1,0 +1,527 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "7sIRGCNLv-A",
+  "channel_id": "UCXTpFs_3PqI41qX2d9tL2Rw",
+  "channel_name": "Murasaki Shion",
+  "group": "JP",
+  "member_status": "graduated",
+  "title": "【歌枠】新年初の癒しの歌枠！！！【ホロライブ/紫咲シオン】",
+  "published_at": "2021-01-06T18:38:13Z",
+  "duration_seconds": 8373,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Murasaki Shion"
+  ],
+  "stream_summary_zh_tw": "紫咲シオン的新年首場療癒歌回，開場聊到前一天頭痛休息與生活趣事後，接連演唱《うっせぇわ》、《Wishing》、《コネクト》、《猫》與《ふわふわ時間》等 12 首曲目，途中還穿插玩氦氣變聲罐與牛丼話題，最後唸讀 Superchat 結束直播。",
+  "track_count": 12,
+  "playable_track_count": 12,
+  "talk_chapter_count": 5,
+  "clip_count": 20,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_b4ca1417a3",
+      "start_seconds": 960,
+      "end_seconds": 1168,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "うっせぇわ",
+      "title_canonical": "うっせぇわ",
+      "original_artist": "Ado",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "1ouLi7BQRu8",
+          "title": "【紫咲シオン】吵死了/うっせぇわ【歌枠/中日字幕】",
+          "channel_name": "Claudia Li [Holo翻譯站]",
+          "published_at": null,
+          "duration_seconds": 204,
+          "source_start_seconds": 960,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "DtlirS1K-Jo",
+          "title": "[Vtuber歌回剪輯]うっせぇわ_紫咲シオン[中日字慕]",
+          "channel_name": "上吐下瀉翻譯組【救回來了】",
+          "published_at": null,
+          "duration_seconds": 211,
+          "source_start_seconds": 960,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "dJb7IB7clNQ",
+          "title": "【紫咲シオン】うっせぇわ - Ado【Vtuber歌枠/中文字幕】",
+          "channel_name": "島灰",
+          "published_at": null,
+          "duration_seconds": 204,
+          "source_start_seconds": 960,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "pKLeh4V9Ttk",
+          "title": "クソガキだからこそしっくりくる『うっせぇわ』【紫咲シオン】【歌枠切り抜き】",
+          "channel_name": "ビーバー【Vtuber切り抜き】",
+          "published_at": null,
+          "duration_seconds": 202,
+          "source_start_seconds": 960,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_279255b113",
+      "start_seconds": 1580,
+      "end_seconds": 1919,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Wishing",
+      "title_canonical": "Wishing",
+      "original_artist": "レム (水瀬いのり)",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_a55f43588d",
+      "start_seconds": 2122,
+      "end_seconds": 2200,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハム太郎とっとこうた",
+      "title_canonical": "ハム太郎とっとこうた",
+      "original_artist": "ハムちゃんず",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_ba0359d16e",
+      "start_seconds": 2355,
+      "end_seconds": 2605,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ただ君に晴れ",
+      "title_canonical": "ただ君に晴れ",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "wIVuAC-xWic",
+          "title": "【ファンMV】花に亡霊 / ヨルシカ【紫咲シオン_歌枠切り抜き】",
+          "channel_name": "【新】紫咲シオン 切り抜きちゃんねる",
+          "published_at": null,
+          "duration_seconds": 254,
+          "source_start_seconds": 2355,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_637e72c3eb",
+      "start_seconds": 2816,
+      "end_seconds": 2933,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "KING",
+      "title_canonical": "KING",
+      "original_artist": "Kanaria",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "o7uBGY5Qkd4",
+          "title": "Recopilación de hololive cantando KING [23 voces] + karaoke | Hololive en español",
+          "channel_name": "holoducciones — hololive en español [RETIRADO]",
+          "published_at": null,
+          "duration_seconds": 3303,
+          "source_start_seconds": 2816,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "qw97Phae6HU",
+          "title": "[Vtuber歌回剪輯]KING_紫咲シオン[中日字慕]",
+          "channel_name": "上吐下瀉翻譯組【救回來了】",
+          "published_at": null,
+          "duration_seconds": 138,
+          "source_start_seconds": 2816,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_a3bffa7d2a",
+      "start_seconds": 3351,
+      "end_seconds": 3610,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "コネクト",
+      "title_canonical": "コネクト",
+      "original_artist": "ClariS",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "OdHNSIV0NVQ",
+          "title": "[Vtuber歌回剪輯]コネクト_紫咲シオン[中日字慕]",
+          "channel_name": "上吐下瀉翻譯組【救回來了】",
+          "published_at": null,
+          "duration_seconds": 271,
+          "source_start_seconds": 3351,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_2cd9ec487e",
+      "start_seconds": 4113,
+      "end_seconds": 4321,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "LOS! LOS! LOS!",
+      "title_canonical": "LOS! LOS! LOS!",
+      "original_artist": "ターニャ・デグレチャフ (悠木碧)",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_1336620345",
+      "start_seconds": 4620,
+      "end_seconds": 4732,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ふ・れ・ん・ど・し・た・い",
+      "title_canonical": "ふ・れ・ん・ど・し・た・い",
+      "original_artist": "学園生活部",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": "1番のみ",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_1e86625ef0",
+      "start_seconds": 5365,
+      "end_seconds": 5619,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "猫",
+      "title_canonical": "猫",
+      "original_artist": "DISH//",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_b155433617",
+      "start_seconds": 5951,
+      "end_seconds": 6151,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "バラライカ",
+      "title_canonical": "バラライカ",
+      "original_artist": "月島きらり starring 久住小春 (モーニング娘。)",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_2fa33209d9",
+      "start_seconds": 6512,
+      "end_seconds": 6702,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "糸",
+      "title_canonical": "糸",
+      "original_artist": "中島みゆき",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_3035e1f51e",
+      "start_seconds": 6740,
+      "end_seconds": 6955,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ふわふわ時間",
+      "title_canonical": "ふわふわ時間",
+      "original_artist": "桜高軽音部",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 237,
+      "end_seconds": 959,
+      "title_zh_tw": "開場問候與近況雜談",
+      "summary_zh_tw": "向觀眾打招呼，聊到前一天因為頭痛休息、朋友話題與枕頭趣事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1169,
+      "end_seconds": 1579,
+      "title_zh_tw": "手指受傷與髮色話題",
+      "summary_zh_tw": "分享手指割傷的小插曲與染髮顏色的感想。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 2934,
+      "end_seconds": 3350,
+      "title_zh_tw": "氦氣變聲罐玩樂",
+      "summary_zh_tw": "在歌與歌之間玩起氦氣變聲罐並與觀眾一起挑歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 3611,
+      "end_seconds": 4112,
+      "title_zh_tw": "起司牛丼與蔥花玉子牛丼話題",
+      "summary_zh_tw": "與觀眾熱烈討論起司牛丼與蔥花玉子牛丼的喜好。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 7029,
+      "end_seconds": 8371,
+      "title_zh_tw": "讀 Superchat 美食趣事雜談",
+      "summary_zh_tw": "唸讀 Superchat 並聊到苦味海膽壽司、過期布丁等日常趣事。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "459I_cm2zkE",
+      "title": "紫咲シオンのクソガキムーブまとめPart②改【ホロライブ切り抜き/hololive】",
+      "channel_name": "Vつべの助かる切り抜き",
+      "published_at": null,
+      "duration_seconds": 539,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "6HcbcK5XpR8",
+      "title": "【LINEの登録者数に家族もカウント紫咲シオン】クソガキムーブで友達の居ないリスナーを煽り倒すも、自分の現状に気付き我にかえる",
+      "channel_name": "ヨーヘーニュース",
+      "published_at": null,
+      "duration_seconds": 148,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "89dtQg1e2A4",
+      "title": "一切寝させる気がない紫咲シオンの安眠配信まとめ【ホロライブ/切り抜き】",
+      "channel_name": "【新】紫咲シオン 切り抜きちゃんねる",
+      "published_at": null,
+      "duration_seconds": 159,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "F-g-ZOwt6rE",
+      "title": "枕を濡らすに対して天才的な返しをする紫咲シオン【ホロライブ/切り抜き】",
+      "channel_name": "ホロライブ切り抜き ホロキリ!",
+      "published_at": null,
+      "duration_seconds": 123,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "GgFYk5C-hKA",
+      "title": "【ENG Sub】Kiara and Shion ROASTING each other【Hololive】",
+      "channel_name": "holoyume - ホロ夢",
+      "published_at": null,
+      "duration_seconds": 158,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "aPTXF7ZPLQA",
+      "title": "“クソガキ\"が“良い子\"になる瞬間まとめ【紫咲シオン/ラプラス・ダークネス/ホロライブ切り抜き】",
+      "channel_name": "Vつべの助かる切り抜き",
+      "published_at": null,
+      "duration_seconds": 804,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "kjd29kQJWpc",
+      "title": "【hololive/紫咲詩音】詩音對現在沒朋友的人給的建議?【vtuber中文翻譯】",
+      "channel_name": "baru ばる",
+      "published_at": null,
+      "duration_seconds": 91,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "o8iXatBiCj8",
+      "title": "【hololive/紫咲詩音】詩音的過期布丁?【vtuber中文翻譯】",
+      "channel_name": "baru ばる",
+      "published_at": null,
+      "duration_seconds": 103,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "rXWHxZ5T_18",
+      "title": "紫咲シオンの配信に現れる、破天荒なリスナーたちをまとめていく【ホロライブ/切り抜き】",
+      "channel_name": "【新】紫咲シオン 切り抜きちゃんねる",
+      "published_at": null,
+      "duration_seconds": 181,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "vXowi3HWKX4",
+      "title": "Suisei Last Scream, Nene Love is Heavy, Subaru Battered, Shion Helium Gas Runs Out",
+      "channel_name": "subartapov",
+      "published_at": null,
+      "duration_seconds": 258,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "vwTAbg_OIeA",
+      "title": "【紫咲シオン】「頭大丈夫?」と煽られまた喧嘩、一部のリスナーの心をえぐるシオンちゃん【切り抜き/ホロライブ】",
+      "channel_name": "ホロライブこれくしょん",
+      "published_at": null,
+      "duration_seconds": 306,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "zN9id7ZUTto",
+      "title": "【1/6】ホロライブの昨日の見所まとめてみました【癒月ちょこ・桃鈴ねね・兎田ぺこら・大空スバル・尾丸ポルカ・戌神ころね・白銀ノエル・星街すいせい・紫咲シオン・さくらみこ/ホロライブ切り抜き】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 873,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b093",
+  "source_generated_at": "2026-12-14T12:20:00Z"
+}

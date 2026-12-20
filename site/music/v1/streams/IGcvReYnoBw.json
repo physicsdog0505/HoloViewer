@@ -1,0 +1,318 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "IGcvReYnoBw",
+  "channel_id": "UC0TXe_LYZ4scaW2XMyi5_kw",
+  "channel_name": "AZKi",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【I've女子会】I've Soundさん公認歌枠！！ゲストが2人！！！スペシャル！！！",
+  "published_at": "2020-10-04T11:43:06Z",
+  "duration_seconds": 6063,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "AZKi",
+    "佐藤アスカ",
+    "漆原莉子"
+  ],
+  "stream_summary_zh_tw": "AZKi 邀請 I've Sound 歌手佐藤アスカ與漆原莉子舉辦的公認特別歌回「I've女子会」，三人輪流與合唱演出 15 首 I've Sound 經典曲目。",
+  "track_count": 15,
+  "playable_track_count": 15,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_2701f1c54c",
+      "start_seconds": 875,
+      "end_seconds": 1058,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "さくらんぼキッス ～爆発だも～ん～",
+      "title_canonical": "さくらんぼキッス ～爆発だも～ん～",
+      "original_artist": "KOTOKO",
+      "singers": [
+        "AZKi",
+        "佐藤アスカ",
+        "漆原莉子"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_57026dc4de",
+      "start_seconds": 1085,
+      "end_seconds": 1370,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Isolation",
+      "title_canonical": "Isolation",
+      "original_artist": "MELL",
+      "singers": [
+        "AZKi",
+        "佐藤アスカ",
+        "漆原莉子"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_665c7b2d95",
+      "start_seconds": 1428,
+      "end_seconds": 1755,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "you may be in the sky",
+      "title_canonical": "you may be in the sky",
+      "original_artist": "佐藤アスカ",
+      "singers": [
+        "AZKi",
+        "佐藤アスカ",
+        "漆原莉子"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_d609680ac2",
+      "start_seconds": 1880,
+      "end_seconds": 2134,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "leaf ticket",
+      "title_canonical": "leaf ticket",
+      "original_artist": "KOTOKO",
+      "singers": [
+        "AZKi",
+        "佐藤アスカ",
+        "漆原莉子"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_d5d8e8412c",
+      "start_seconds": 2140,
+      "end_seconds": 2330,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ねぇ、...しようよ！",
+      "title_canonical": "ねぇ、...しようよ！",
+      "original_artist": "KOTOKO",
+      "singers": [
+        "AZKi",
+        "佐藤アスカ",
+        "漆原莉子"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_57c53ebe5c",
+      "start_seconds": 2360,
+      "end_seconds": 2595,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Belvedere_crash tribe mix",
+      "title_canonical": "Belvedere -crash tribe mix-",
+      "original_artist": "佐藤アスカ",
+      "singers": [
+        "AZKi",
+        "佐藤アスカ",
+        "漆原莉子"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_a584666a62",
+      "start_seconds": 2612,
+      "end_seconds": 2840,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Princess Bride!",
+      "title_canonical": "Princess Bride!",
+      "original_artist": "KOTOKO",
+      "singers": [
+        "AZKi",
+        "佐藤アスカ",
+        "漆原莉子"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_da9b4808ca",
+      "start_seconds": 2862,
+      "end_seconds": 3044,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Princess Brave!",
+      "title_canonical": "Princess Brave!",
+      "original_artist": "KOTOKO",
+      "singers": [
+        "AZKi",
+        "佐藤アスカ",
+        "漆原莉子"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_01a59895ff",
+      "start_seconds": 3075,
+      "end_seconds": 3354,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "誰かのために高く飛べたら",
+      "title_canonical": "誰かのために高く飛べたら",
+      "original_artist": "佐藤アスカ",
+      "singers": [
+        "AZKi",
+        "佐藤アスカ",
+        "漆原莉子"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_1e5229a107",
+      "start_seconds": 3478,
+      "end_seconds": 3700,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "agony",
+      "title_canonical": "agony",
+      "original_artist": "KOTOKO",
+      "singers": [
+        "AZKi",
+        "佐藤アスカ",
+        "漆原莉子"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_2059ec01ba",
+      "start_seconds": 3752,
+      "end_seconds": 3936,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Bullshit!! Hard problem!!",
+      "title_canonical": "Bullshit!! Hard problem!!",
+      "original_artist": "佐藤アスカ",
+      "singers": [
+        "AZKi",
+        "佐藤アスカ",
+        "漆原莉子"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_c5f6fcf209",
+      "start_seconds": 3950,
+      "end_seconds": 4164,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Velocity of sound",
+      "title_canonical": "Velocity of sound",
+      "original_artist": "MOMO",
+      "singers": [
+        "AZKi",
+        "佐藤アスカ",
+        "漆原莉子"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_47b6f2af38",
+      "start_seconds": 4363,
+      "end_seconds": 4650,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "face of fact",
+      "title_canonical": "face of fact",
+      "original_artist": "KOTOKO",
+      "singers": [
+        "AZKi",
+        "佐藤アスカ",
+        "漆原莉子"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_20a96a79b9",
+      "start_seconds": 4661,
+      "end_seconds": 4943,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "jihad",
+      "title_canonical": "jihad",
+      "original_artist": "KOTOKO",
+      "singers": [
+        "AZKi",
+        "佐藤アスカ",
+        "漆原莉子"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_1495aad795",
+      "start_seconds": 4960,
+      "end_seconds": 5168,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "birthday eve（佐藤アスカver.）",
+      "title_canonical": "birthday eve",
+      "original_artist": "SHIHO",
+      "singers": [
+        "AZKi",
+        "佐藤アスカ",
+        "漆原莉子"
+      ],
+      "version_note": "佐藤アスカver.",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 875,
+      "title_zh_tw": "來賓介紹與 I've 女子會開場",
+      "summary_zh_tw": "AZKi 介紹特別來賓佐藤アスカ與漆原莉子，分享對 I've Sound 的熱愛與合作契機。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 5168,
+      "end_seconds": 6060,
+      "title_zh_tw": "演出感想與三人合體謝幕",
+      "summary_zh_tw": "完成 15 首 I've 經典曲目後，三人暢談演唱心得、宣傳各自活動並向觀眾道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b103",
+  "source_generated_at": "2026-12-14T12:01:15Z"
+}

@@ -1,0 +1,172 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "r-NQcMkTvmo",
+  "channel_id": "UCy9mgxB8pn2C4aNK_MPthDQ",
+  "channel_name": "Suzuna Tsuzuri",
+  "group": "JP / ASOBI",
+  "member_status": "active",
+  "title": "【歌枠】　はじめての歌枠!!!!楽しむぞー!!!!　【鈴鳴つづり/ホロライブ/アソビ★まわり隊！】 #ホロライブ #アソビまわり隊  #つづり配達中",
+  "published_at": "2026-10-21T13:17:00Z",
+  "duration_seconds": 4325,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Suzuna Tsuzuri"
+  ],
+  "stream_summary_zh_tw": "鈴鳴つづり於個人頻道舉辦出道後首次個人歌回，同時驚喜開放頻道會員。她坦言先前因聲音一度難以發揮而陷入低潮，如今終於能自信把歌聲帶給大家，陸續演唱《スキスキ絶頂症》、《ファンサ》、首次挑戰的抒情曲《変わらないもの》、拿手曲《秒針を噛む》以及前輩星街すいせい的《ビビデバ》。最後壓軸演唱《Shiny Smily Story》時因感念出道即將滿月與觀眾支持而激動落淚，在溫暖致謝與預告隔日與前輩們的《Minecraft》聯動後圓滿落幕。",
+  "track_count": 6,
+  "playable_track_count": 6,
+  "talk_chapter_count": 4,
+  "clip_count": 1,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_5cada045b7",
+      "start_seconds": 580,
+      "end_seconds": 788,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "koyori(電ポルP) - スキスキ絶頂症",
+      "title_canonical": "スキスキ絶頂症",
+      "original_artist": "koyori(電ポルP)",
+      "singers": [
+        "Suzuna Tsuzuri"
+      ],
+      "version_note": "直播說明欄補充更正曲名為《スキスキ絶頂症》",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_3e4bc3afd1",
+      "start_seconds": 990,
+      "end_seconds": 1242,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "mona (HoneyWorks) - ファンサ",
+      "title_canonical": "ファンサ",
+      "original_artist": "HoneyWorks",
+      "singers": [
+        "Suzuna Tsuzuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_155181613d",
+      "start_seconds": 1485,
+      "end_seconds": 1762,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "奥華子 - 変わらないもの",
+      "title_canonical": "変わらないもの",
+      "original_artist": "奥華子",
+      "singers": [
+        "Suzuna Tsuzuri"
+      ],
+      "version_note": "個人歌回首次嘗試抒情歌",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_aeabb36ab6",
+      "start_seconds": 2215,
+      "end_seconds": 2454,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ずっと真夜中でいいのに。 - 秒針を噛む",
+      "title_canonical": "秒針を噛む",
+      "original_artist": "ずっと真夜中でいいのに。",
+      "singers": [
+        "Suzuna Tsuzuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_98f1806a29",
+      "start_seconds": 2615,
+      "end_seconds": 2770,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "星街すいせい - ビビデバ",
+      "title_canonical": "ビビデバ",
+      "original_artist": "星街すいせい",
+      "singers": [
+        "Suzuna Tsuzuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_f8df3a45a1",
+      "start_seconds": 3440,
+      "end_seconds": 3705,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "hololive IDOL PROJECT - Shiny Smily Story",
+      "title_canonical": "Shiny Smily Story",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Suzuna Tsuzuri"
+      ],
+      "version_note": "演唱中因感動落淚",
+      "clips": [
+        {
+          "clip_video_id": "tiQQrwyS4xI",
+          "title": "【手描き】逃げるサボテン先輩、追うありえん後輩 [ 綺々羅々ヴィヴィ/鈴鳴つづり | ホロライブ] Cactus-Senpai as Runner and Arien-Kohai as Chaser",
+          "channel_name": "ぽんでゆす | pondeyusu",
+          "published_at": null,
+          "duration_seconds": 114,
+          "source_start_seconds": 3440,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 181,
+      "end_seconds": 579,
+      "title_zh_tw": "開場問候、會員開設與近況心聲",
+      "summary_zh_tw": "宣布頻道會員正式開設卻笑稱自己在簡介欄提前暴雷，並坦白先前曾因發聲不順失去自信，如今終於找回狀態舉辦首次個人歌回。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1763,
+      "end_seconds": 2214,
+      "title_zh_tw": "Hashtag 誤植插曲與致謝經紀人",
+      "summary_zh_tw": "經觀眾提醒才發現畫面上的 Hashtag 寫錯，慌忙放大更正為「#つづり配達中」，同時感謝經紀人協助趕工開設會員。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 2771,
+      "end_seconds": 3439,
+      "title_zh_tw": "快嘴雪恥宣言、腳抽筋突發與壓軸前感言",
+      "summary_zh_tw": "對《ビビデバ》咬字失誤誓言雪恥，期間還因右腳抽筋請大家幫忙「よしよし」，最後預告隔日將與前輩合作《Minecraft》並分享出道近一個月的心境。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 3706,
+      "end_seconds": 4324,
+      "title_zh_tw": "淚灑舞台後的感性致謝與晚安道別",
+      "summary_zh_tw": "唱完《Shiny Smily Story》後擦淚感謝粉絲一路以來的應援與陪伴，提醒歌詞片段禁止剪輯並以「おつづり」結束首次歌回。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w1-b003",
+  "source_generated_at": "2026-12-13T16:50:00Z"
+}

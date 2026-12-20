@@ -1,0 +1,158 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "T-Xc51vG18c",
+  "channel_id": "UCQ0UDLQCjY0rmuxCDE38FGg",
+  "channel_name": "Natsuiro Matsuri",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【#ホロクリスマス歌枠リレー 】めっちゃメリクリ～✨【ホロライブ/夏色まつり】",
+  "published_at": "2023-12-25T05:01:44Z",
+  "duration_seconds": 1189,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Natsuiro Matsuri"
+  ],
+  "stream_summary_zh_tw": "夏色祭於20分鐘的聖誕歌回接力中火力全開，緊湊連唱7首Vocaloid與人氣網路名曲，包含〈人マニア〉、〈ハッピーシンセサイザ〉、〈KING〉與〈ド屑〉等，最後順利將接力棒交給一條莉莉華。",
+  "track_count": 7,
+  "playable_track_count": 7,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_041b016685",
+      "start_seconds": 24,
+      "end_seconds": 141,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "キャットラビング",
+      "title_canonical": "キャットラビング",
+      "original_artist": "香椎モイミ",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_fc31afec26",
+      "start_seconds": 160,
+      "end_seconds": 266,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "人マニア",
+      "title_canonical": "人マニア",
+      "original_artist": "原口沙輔",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_abcd0b86e2",
+      "start_seconds": 289,
+      "end_seconds": 502,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハッピーシンセサイザ",
+      "title_canonical": "ハッピーシンセサイザ",
+      "original_artist": "EasyPop",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_637e72c3eb",
+      "start_seconds": 503,
+      "end_seconds": 630,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "KING",
+      "title_canonical": "KING",
+      "original_artist": "Kanaria",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_4ab76a7ed7",
+      "start_seconds": 631,
+      "end_seconds": 832,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "好き！雪！本気マジック",
+      "title_canonical": "好き！雪！本気マジック",
+      "original_artist": "Mitchie M",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_ead3c1adae",
+      "start_seconds": 850,
+      "end_seconds": 1020,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "おねがいダーリン",
+      "title_canonical": "おねがいダーリン",
+      "original_artist": "ナナホシ管弦楽団",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_802eca5f35",
+      "start_seconds": 1021,
+      "end_seconds": 1149,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ド屑",
+      "title_canonical": "ド屑",
+      "original_artist": "なきそ",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 267,
+      "end_seconds": 288,
+      "title_zh_tw": "過場談話與練歌心得",
+      "summary_zh_tw": "笑稱終於能唱普通一點的歌，提到之前直式配信時練習了很多次〈ハッピーシンセサイザ〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1150,
+      "end_seconds": 1189,
+      "title_zh_tw": "結尾感謝與交棒",
+      "summary_zh_tw": "開心表示成功唱完7首歌，感謝大家陪hololive一起過聖誕節，並引導觀眾前往下一棒一條莉莉華的直播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b005",
+  "source_generated_at": "2026-12-14T06:00:00Z"
+}

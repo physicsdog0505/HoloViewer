@@ -1,0 +1,649 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "qEABsUAnhW8",
+  "channel_id": "UCdyqAaZDKHXg4Ahi7VENThQ",
+  "channel_name": "Shirogane Noel",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【耐久歌枠】90万人見届けたい🎶全力で沢山歌いまっ💪🌟【白銀ノエル/ホロライブ】",
+  "published_at": "2021-03-06T10:59:25Z",
+  "duration_seconds": 16134,
+  "category": "endurance_karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Shirogane Noel"
+  ],
+  "stream_summary_zh_tw": "白銀諾艾爾的九十萬訂閱耐久歌回，歷時近三個小時馬拉松式演唱二十八首涵蓋動畫、J-POP、特攝與饒舌的曲目並順利達成九十萬訂閱里程碑，隨後進行約一個半小時的 Super Chat 感謝雜談。",
+  "track_count": 28,
+  "playable_track_count": 28,
+  "talk_chapter_count": 3,
+  "clip_count": 11,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_2367c6bf2b",
+      "start_seconds": 614,
+      "end_seconds": 745,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "サムライハート (Some Like It Hot!!)",
+      "title_canonical": "サムライハート (Some Like It Hot!!)",
+      "original_artist": "SPYAIR",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": "初次起音因音訊同步問題重唱",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_00d0af8efb",
+      "start_seconds": 862,
+      "end_seconds": 1095,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "消せない罪",
+      "title_canonical": "消せない罪",
+      "original_artist": "北出菜奈",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_b586542568",
+      "start_seconds": 1217,
+      "end_seconds": 1365,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "俺ら東京さ行ぐだ",
+      "title_canonical": "俺ら東京さ行ぐだ",
+      "original_artist": "吉幾三",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_bc5ab40e97",
+      "start_seconds": 1535,
+      "end_seconds": 1760,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "白金ディスコ",
+      "title_canonical": "白金ディスコ",
+      "original_artist": "阿良々木月火 (CV: 井口裕香)",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_41c996683a",
+      "start_seconds": 1903,
+      "end_seconds": 2085,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "帰り道",
+      "title_canonical": "帰り道",
+      "original_artist": "八九寺真宵 (CV: 加藤英美里)",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_708b4e168d",
+      "start_seconds": 2354,
+      "end_seconds": 2535,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "インフェルノ",
+      "title_canonical": "インフェルノ",
+      "original_artist": "Mrs. GREEN APPLE",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_ee01bd56e9",
+      "start_seconds": 2693,
+      "end_seconds": 2891,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "経験値上昇中☆",
+      "title_canonical": "経験値上昇中☆",
+      "original_artist": "みなみけ3姉妹",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_702100aa02",
+      "start_seconds": 3000,
+      "end_seconds": 3235,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ココロオドル",
+      "title_canonical": "ココロオドル",
+      "original_artist": "nobodyknows+",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "Im3UOp0Vd7Y",
+          "title": "もう朗読とは言わせない!白銀ノエルが歌う「ココロオドル」",
+          "channel_name": "きりぬきまる",
+          "published_at": null,
+          "duration_seconds": 319,
+          "source_start_seconds": 3000,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "phsZpibMg_g",
+          "title": "【白銀ノエル】ココロオドル【ホロライブ】【hololive】【手描き】",
+          "channel_name": "ばかくん三世",
+          "published_at": null,
+          "duration_seconds": 60,
+          "source_start_seconds": 3000,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_7a4ba89ac2",
+      "start_seconds": 3370,
+      "end_seconds": 3580,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "かつて天才だった俺たちへ",
+      "title_canonical": "かつて天才だった俺たちへ",
+      "original_artist": "Creepy Nuts",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_c27c4ffa4b",
+      "start_seconds": 3816,
+      "end_seconds": 4085,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "旅の途中",
+      "title_canonical": "旅の途中",
+      "original_artist": "清浦夏実",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_1321c8bb86",
+      "start_seconds": 4296,
+      "end_seconds": 4530,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Climax Jump",
+      "title_canonical": "Climax Jump",
+      "original_artist": "AAA DEN-O form",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_9400c5666c",
+      "start_seconds": 4991,
+      "end_seconds": 5254,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "オリオンをなぞる",
+      "title_canonical": "オリオンをなぞる",
+      "original_artist": "UNISON SQUARE GARDEN",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_aac2a253dd",
+      "start_seconds": 5354,
+      "end_seconds": 5555,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ボンバヘッ!",
+      "title_canonical": "Bomb A Head!",
+      "original_artist": "m.c.A・T",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_b4ca1417a3",
+      "start_seconds": 5625,
+      "end_seconds": 5815,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "うっせぇわ",
+      "title_canonical": "うっせぇわ",
+      "original_artist": "Ado",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "nbkwn6trOSQ",
+          "title": "【 白銀諾艾爾】團長朗讀之力再現!!!因為歌詞太兇遭觀眾指責!!!!【うっせぇわ 】",
+          "channel_name": "沒有耳膜的烤肉men",
+          "published_at": null,
+          "duration_seconds": 212,
+          "source_start_seconds": 5625,
+          "attach_type": "track",
+          "track_index": 14,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_d59f12fc73",
+      "start_seconds": 5972,
+      "end_seconds": 6224,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Hero's Come Back!!",
+      "title_canonical": "Hero's Come Back!!",
+      "original_artist": "nobodyknows+",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_1ed9ccbfd8",
+      "start_seconds": 6412,
+      "end_seconds": 6610,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "甲賀忍法帖",
+      "title_canonical": "甲賀忍法帖",
+      "original_artist": "陰陽座",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "DOyt2yveLUs",
+          "title": "甲賀忍法貼(バジリスクタイム)を朗読する白銀ノエル【ホロライブ切り抜き】",
+          "channel_name": "Cutting Samurai【VTuber切り抜き】",
+          "published_at": null,
+          "duration_seconds": 248,
+          "source_start_seconds": 6412,
+          "attach_type": "track",
+          "track_index": 16,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_05395fce0e",
+      "start_seconds": 6829,
+      "end_seconds": 7194,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "さよならメモリーズ",
+      "title_canonical": "さよならメモリーズ",
+      "original_artist": "supercell",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_796b330dd6",
+      "start_seconds": 7487,
+      "end_seconds": 7680,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "CHE.R.RY",
+      "title_canonical": "CHE.R.RY",
+      "original_artist": "YUI",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 19,
+      "song_id": "song_6afab1dd8d",
+      "start_seconds": 7752,
+      "end_seconds": 7930,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "春を告げる",
+      "title_canonical": "春を告げる",
+      "original_artist": "yama",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 20,
+      "song_id": "song_441661e70b",
+      "start_seconds": 7985,
+      "end_seconds": 8233,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "お願いジュンブライト",
+      "title_canonical": "お願いジュンブライト",
+      "original_artist": "牧野由依",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 21,
+      "song_id": "song_44f5880ae8",
+      "start_seconds": 8365,
+      "end_seconds": 8582,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ガッツだぜ!!",
+      "title_canonical": "ガッツだぜ!!",
+      "original_artist": "ウルフルズ",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 22,
+      "song_id": "song_b1285be37f",
+      "start_seconds": 8600,
+      "end_seconds": 8805,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "バカサバイバー",
+      "title_canonical": "バカサバイバー",
+      "original_artist": "ウルフルズ",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 23,
+      "song_id": "song_db2d24defc",
+      "start_seconds": 8821,
+      "end_seconds": 9065,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "バンビーナ",
+      "title_canonical": "バンビーナ",
+      "original_artist": "布袋寅泰",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 24,
+      "song_id": "song_058a52ed2f",
+      "start_seconds": 9105,
+      "end_seconds": 9285,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ルパン三世のテーマ",
+      "title_canonical": "ルパン三世のテーマ",
+      "original_artist": "ピートマック・ジュニア",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": "人聲演唱版",
+      "clips": []
+    },
+    {
+      "track_index": 25,
+      "song_id": "song_e7e489c12e",
+      "start_seconds": 9330,
+      "end_seconds": 9625,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ゴールデンタイムラバー",
+      "title_canonical": "ゴールデンタイムラバー",
+      "original_artist": "スキマスイッチ",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 26,
+      "song_id": "song_566fa35376",
+      "start_seconds": 9710,
+      "end_seconds": 9945,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "楽園ベイベー",
+      "title_canonical": "楽園ベイベー",
+      "original_artist": "RIP SLYME",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 27,
+      "song_id": "song_12c2e38bca",
+      "start_seconds": 10012,
+      "end_seconds": 10215,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "おしゃかしゃま",
+      "title_canonical": "おしゃかしゃま",
+      "original_artist": "RADWIMPS",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 28,
+      "song_id": "song_d3cbba6c0c",
+      "start_seconds": 10260,
+      "end_seconds": 10485,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "O2",
+      "title_canonical": "O2",
+      "original_artist": "ORANGE RANGE",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 610,
+      "title_zh_tw": "開場準備與耐久目標說明",
+      "summary_zh_tw": "開場測試音訊並說明九十萬訂閱耐久目標。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 10490,
+      "end_seconds": 11480,
+      "title_zh_tw": "九十萬訂閱達成慶祝與百萬企劃預告",
+      "summary_zh_tw": "確認訂閱突破九十萬並向觀眾道謝，談論後續聯動與百萬紀念規劃。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 11481,
+      "end_seconds": 16134,
+      "title_zh_tw": "Super Chat 感謝雜談",
+      "summary_zh_tw": "依序唸讀觀眾 Super Chat 並分享近況直到直播結束。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "7Tgbt2BP3AY",
+      "title": "뮤트된지 모르고 떠들어서 슬픈 단쵸♥ [시로가네 노엘] [홀로라이브] [Hololive]",
+      "channel_name": "지크 Zicc🐢",
+      "published_at": null,
+      "duration_seconds": 121,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "8JcGXMWdMRQ",
+      "title": "【ENG Sub】Noel GOES INSANE in her FIRST TIME Playing GTA V - Best Moments【Hololive】",
+      "channel_name": "holoyume - ホロ夢",
+      "published_at": null,
+      "duration_seconds": 413,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "J8X5_OCpQRs",
+      "title": "【白銀ノエル】90萬人直播上放錯歌又忘記開麥的白銀諾艾爾團長www",
+      "channel_name": "阿崙的熟肉製所",
+      "published_at": null,
+      "duration_seconds": 174,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "So4g5m0riZY",
+      "title": "【ホロライブ】ココロオドル【nobodyknows+】",
+      "channel_name": "ホロライブ切り抜き隊",
+      "published_at": null,
+      "duration_seconds": 143,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Sqhmw83253c",
+      "title": "Noel forgot to turn her mic 'ON' and has been speaking all by herself【Hololive/Eng sub】",
+      "channel_name": "Sushi Clips",
+      "published_at": null,
+      "duration_seconds": 92,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "VPhS-EGpHfs",
+      "title": "방송실수 핑계도 귀여운 단장♥ [시로가네 노엘] [홀로라이브] [Hololive]",
+      "channel_name": "지크 Zicc🐢",
+      "published_at": null,
+      "duration_seconds": 62,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "wlBcnAoFB38",
+      "title": "「打上花火」でノエルデラックスとの職人芸デュエットを披露する白銀ノエル【朗読/ホロライブ切り抜き】",
+      "channel_name": "Cutting Samurai【VTuber切り抜き】",
+      "published_at": null,
+      "duration_seconds": 285,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b089",
+  "source_generated_at": "2026-12-14T10:50:00Z"
+}

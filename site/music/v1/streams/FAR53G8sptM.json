@@ -1,0 +1,254 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "FAR53G8sptM",
+  "channel_id": "UCQ0UDLQCjY0rmuxCDE38FGg",
+  "channel_name": "Natsuiro Matsuri",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】ホロライブ曲限定✨/hololive only【ホロライブ/夏色まつり】",
+  "published_at": "2023-03-21T07:24:44Z",
+  "duration_seconds": 4667,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Natsuiro Matsuri"
+  ],
+  "stream_summary_zh_tw": "夏色まつり舉辦的 hololive 樂曲限定歌回，從個人原創曲〈ヒロインオーディション〉唱到多首成員個人曲與團體合唱曲，並分享花粉症近況與對英文歌詞的苦手趣事。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 10,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_943614cb0e",
+      "start_seconds": 315,
+      "end_seconds": 505,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヒロインオーディション (Heroine Audition)",
+      "title_canonical": "ヒロインオーディション",
+      "original_artist": "夏色まつり",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_7df22f236a",
+      "start_seconds": 636,
+      "end_seconds": 883,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "こらんだむぶれいん! (Korandum Brain!)",
+      "title_canonical": "ぺこらんだむぶれいん!",
+      "original_artist": "兎田ぺこら",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_d795311a70",
+      "start_seconds": 1055,
+      "end_seconds": 1303,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "至上主義アドトラック (Supremacy ad Track)",
+      "title_canonical": "至上主義アドトラック",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_30fcce08ce",
+      "start_seconds": 1492,
+      "end_seconds": 1747,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "I'm Your Treasure Box (God version)",
+      "title_canonical": "I'm Your Treasure Box ＊あなたは マリンせんちょうを たからばこからみつけた。",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": "God version",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_55e5456aba",
+      "start_seconds": 2080,
+      "end_seconds": 2365,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "キラメキライダー☆ (Kirameki Rider)",
+      "title_canonical": "キラメキライダー☆",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_134c15b010",
+      "start_seconds": 2575,
+      "end_seconds": 2773,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "もぐもぐYUMMY! (Mogu Mogu YUMMY！)",
+      "title_canonical": "もぐもぐYUMMY!",
+      "original_artist": "猫又おかゆ",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_60a2b6fb87",
+      "start_seconds": 2867,
+      "end_seconds": 3145,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Suspect",
+      "title_canonical": "Suspect",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_91b56f3550",
+      "start_seconds": 3278,
+      "end_seconds": 3521,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "REFLECT",
+      "title_canonical": "REFLECT",
+      "original_artist": "Gawr Gura",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_1aa47a8f60",
+      "start_seconds": 3728,
+      "end_seconds": 3973,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Our Bright Parade",
+      "title_canonical": "Our Bright Parade",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 315,
+      "title_zh_tw": "開場問候與試音調整",
+      "summary_zh_tw": "剛睡醒不久向觀眾打招呼，分享帶貓咪去動物醫院回來的近況並調整麥克風回音。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 505,
+      "end_seconds": 636,
+      "title_zh_tw": "最愛原創曲與回音設定閒聊",
+      "summary_zh_tw": "表示〈ヒロインオーディション〉是自己最喜歡的曲子，並檢查偏乾的回音效果。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 883,
+      "end_seconds": 1055,
+      "title_zh_tw": "英文歌詞苦戰與團體曲點歌",
+      "summary_zh_tw": "笑談〈REDHEART〉因全英文太難而無法完整演唱，並挑選觀眾喜愛的團體曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1303,
+      "end_seconds": 1492,
+      "title_zh_tw": "花粉症困擾與杉樹趣談",
+      "summary_zh_tw": "微調回音參數並抱怨花粉症流鼻水不停，聊到人類當年種植大量杉樹的歷史。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1747,
+      "end_seconds": 2080,
+      "title_zh_tw": "尋找伴奏與挑選合唱名曲",
+      "summary_zh_tw": "想唱〈ゼッタイ王政カーニバル〉卻找不到無人聲伴奏，改選經典全體曲〈キラメキライダー☆〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2365,
+      "end_seconds": 2575,
+      "title_zh_tw": "音域話題與〈もぐもぐYUMMY!〉討論",
+      "summary_zh_tw": "聊到自己低音域較吃力、高音域較擅長，並分享很喜歡鯊魚與貓又一起唱的版本。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 2773,
+      "end_seconds": 2867,
+      "title_zh_tw": "曲後致謝與選曲轉換",
+      "summary_zh_tw": "感謝觀眾支持並切換至自己私心喜愛的團體曲〈Suspect〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 3145,
+      "end_seconds": 3278,
+      "title_zh_tw": "新曲學習速度與臨時改歌單",
+      "summary_zh_tw": "坦言近期新歌太多來不及全部記熟，笑稱臨時更新歌單並挑戰〈REFLECT〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 3521,
+      "end_seconds": 3728,
+      "title_zh_tw": "英文段落苦手與尋找〈Our Bright Parade〉伴奏",
+      "summary_zh_tw": "自嘲英文段落完全唱不出來，隨後順利找到〈Our Bright Parade〉伴奏準備首唱非個人段落。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 3973,
+      "end_seconds": 4667,
+      "title_zh_tw": "結尾感言與 Super Chat 感謝讀信",
+      "summary_zh_tw": "分享首次獨唱全曲的趣事與預告隔日 Minecraft 直播，最後進行會員一週年紀念與 SC 讀信。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b024",
+  "source_generated_at": "2026-12-14T10:25:00Z"
+}

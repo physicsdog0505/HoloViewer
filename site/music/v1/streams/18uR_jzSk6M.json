@@ -1,0 +1,362 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "18uR_jzSk6M",
+  "channel_id": "UCqm3BQLlJfvkTsX_hvm0UmA",
+  "channel_name": "Tsunomaki Watame",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】第１２７回！わためぇ Night Fever!! Singing Stream🎤【角巻わため/ホロライブ４期生】",
+  "published_at": "2025-09-05T19:44:17Z",
+  "duration_seconds": 22874,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Tsunomaki Watame"
+  ],
+  "stream_summary_zh_tw": "本場為角卷綿芽第 127 回「わためぇ Night Fever!!」歌回實況，因更換新電腦與錄音介面，全程邊唱邊與觀眾測試調整麥克風音量、殘響效果與約每 30 分鐘出現的音訊延遲現象。歌單共收錄 13 首曲目（含 3 首安可曲），涵蓋 Vocaloid、動畫經典與個人原創曲，後半段則進行長達三個多小時的超級留言感謝與近期實況雜談。",
+  "track_count": 13,
+  "playable_track_count": 13,
+  "talk_chapter_count": 12,
+  "clip_count": 2,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_311efe26c7",
+      "start_seconds": 537,
+      "end_seconds": 762,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハチ feat. GUMI - パンダヒーロー",
+      "title_canonical": "パンダヒーロー",
+      "original_artist": "ハチ feat. GUMI",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_be9132c6fa",
+      "start_seconds": 1247,
+      "end_seconds": 1503,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "高橋洋子 - 残酷な天使のテーゼ",
+      "title_canonical": "残酷な天使のテーゼ",
+      "original_artist": "高橋洋子",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "Take 2 (因音訊不同步重唱)",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_de012e3af7",
+      "start_seconds": 2013,
+      "end_seconds": 2276,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "DECO*27 - 妄想感傷代償連盟",
+      "title_canonical": "妄想感傷代償連盟",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_4d40c693a5",
+      "start_seconds": 2562,
+      "end_seconds": 2792,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "氷川きよし - 限界突破×サバイバー",
+      "title_canonical": "限界突破×サバイバー",
+      "original_artist": "氷川きよし",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_7f8211f16d",
+      "start_seconds": 3245,
+      "end_seconds": 3528,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Buzy - 鯨",
+      "title_canonical": "鯨",
+      "original_artist": "Buzy",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "Take 3 (音訊不同步測試後重唱)",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_a85e274b92",
+      "start_seconds": 3940,
+      "end_seconds": 4138,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "かいりきベア feat. flower - ベノム",
+      "title_canonical": "ベノム",
+      "original_artist": "かいりきベア feat. flower",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_637e72c3eb",
+      "start_seconds": 4530,
+      "end_seconds": 4668,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Kanaria - KING",
+      "title_canonical": "KING",
+      "original_artist": "Kanaria",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "無回音測試 (エコーなし検証)",
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_45c6c0db50",
+      "start_seconds": 5154,
+      "end_seconds": 5490,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "サザンオールスターズ - 愛の言霊 ～Spiritual Message～",
+      "title_canonical": "愛の言霊 ～Spiritual Message～",
+      "original_artist": "サザンオールスターズ",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "Take 2 (無回音測試)",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_4da01ec27c",
+      "start_seconds": 6296,
+      "end_seconds": 6507,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "白銀ノエル - ほめのび",
+      "title_canonical": "ほめのび",
+      "original_artist": "白銀ノエル",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "5G-s2XI9LLY",
+          "title": "【2025年9月前半】月刊ホロライブ腹筋崩壊シーンまとめ前半戦ww【ホロライブ切り抜き/ぺこら/かなた/マリン/みこち/ころね/すぅ/スバル/ういママ/爆笑劇場/総集編】",
+          "channel_name": "ホロライブ切り抜きまとめ💫",
+          "published_at": null,
+          "duration_seconds": 5594,
+          "source_start_seconds": 6296,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_e536dca59b",
+      "start_seconds": 6710,
+      "end_seconds": 7010,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "大空スバル - ホットダック！",
+      "title_canonical": "ホットダック！",
+      "original_artist": "大空スバル",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "含 Take 2 重唱",
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_9d0cb8b328",
+      "start_seconds": 8431,
+      "end_seconds": 8622,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "B.B.クィーンズ - おどるポンポコリン",
+      "title_canonical": "おどるポンポコリン",
+      "original_artist": "B.B.クィーンズ",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "安可曲 (Encore)",
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_ef21f47edc",
+      "start_seconds": 9031,
+      "end_seconds": 9221,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "角巻わため - WataAme Pop",
+      "title_canonical": "WataAme Pop",
+      "original_artist": "角巻わため",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "安可曲 / Take 2 (因音訊不同步重唱)",
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_a58bd48bc5",
+      "start_seconds": 9669,
+      "end_seconds": 9875,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "角巻わため - My song",
+      "title_canonical": "My song",
+      "original_artist": "角巻わため",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "安可曲 (Encore)",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 535,
+      "title_zh_tw": "開場問候與新設備音效調整",
+      "summary_zh_tw": "第 127 回深夜歌回開場，說明更換新電腦、錄音介面與麥克風後的音量及殘響調整狀況，並預告可能會出現音訊不同步現象。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 765,
+      "end_seconds": 1245,
+      "title_zh_tw": "殘響測試與《残酷な天使のテーゼ》音訊不同步狀況",
+      "summary_zh_tw": "與觀眾確認伴奏與人聲比例，測試關閉與調整殘響效果，並在首次嘗試演唱時發現音訊不同步後重新調整。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1503,
+      "end_seconds": 2010,
+      "title_zh_tw": "OBS 音訊延遲現象討論與飲茶休息",
+      "summary_zh_tw": "分享實況開始約三十分鐘後輸出音訊會出現延遲的謎樣現象，並提到曾向後輩請教 OBS 設定與採樣率調整經驗。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2276,
+      "end_seconds": 2560,
+      "title_zh_tw": "音訊週期觀察與點歌閒聊",
+      "summary_zh_tw": "與觀眾討論音訊延遲約三十分鐘發生一次的週期，預告下週將請營運協助確認，並從七龍珠話題順勢決定下一首曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2792,
+      "end_seconds": 3243,
+      "title_zh_tw": "音訊延遲週期驗證與《鯨》重唱",
+      "summary_zh_tw": "持續邊唱邊測試延遲出現的時機，在演唱《鯨》時因音訊不同步多次重唱，直到雜訊後恢復同步才完成全曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 3528,
+      "end_seconds": 3938,
+      "title_zh_tw": "錄音環境與音訊異常原因推測",
+      "summary_zh_tw": "感謝觀眾耐心陪伴測試，推測是本機監聽正常但輸出端發生延遲，並討論是否與常駐軟體或電腦環境有關。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 4138,
+      "end_seconds": 4528,
+      "title_zh_tw": "麥克風音量與無殘響演唱討論",
+      "summary_zh_tw": "覺得唱高音比以前輕鬆許多，並與觀眾討論談話與唱歌時的音量落差，最後鼓起勇氣挑戰關閉殘響演唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 4668,
+      "end_seconds": 5152,
+      "title_zh_tw": "無殘響演唱感想與《愛の言霊》驗證",
+      "summary_zh_tw": "聽取觀眾對無殘響如同錄音室生歌的評價，接著不開殘響繼續驗證音訊是否仍會延遲，確認延遲與殘響無關。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 5490,
+      "end_seconds": 6294,
+      "title_zh_tw": "比例模型情報、短暫離席與音源音量調整",
+      "summary_zh_tw": "分享一番賞反派服裝比例模型登場的喜訊，說明換新電腦後需重新匯入與調整 hololive 成員伴奏音量，並短暫離席後繼續調整測試。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 7010,
+      "end_seconds": 8429,
+      "title_zh_tw": "拉麵店小劇場與安可曲準備",
+      "summary_zh_tw": "討論音訊延遲發生的規律與雜訊特徵，隨後換上服裝上演拉麵店小劇場，提及春先和香喜歡《My song》以及後輩話題，並預先調整安可曲伴奏音量。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 9875,
+      "end_seconds": 10946,
+      "title_zh_tw": "安可曲感想、截圖時間與未來演唱會展望",
+      "summary_zh_tw": "演唱《My song》後感謝工作人員與觀眾支持，開放螢幕截圖時間，並聊到想在未來演唱會加入更多即興與樂團互動。",
+      "clips": []
+    },
+    {
+      "chapter_index": 12,
+      "start_seconds": 10946,
+      "end_seconds": 22874,
+      "title_zh_tw": "超級留言感謝與近期實況回顧雜談",
+      "summary_zh_tw": "進入讀超級留言環節，感謝觀眾對新錄音介面音質與音量改善的回饋，回顧《Fork Road》、《TCG Card Shop Simulator》與《7 Days to Die》等實況趣事，並預告晚間將開披薩店遊戲實況後道別。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "RvhcKysSslY",
+      "title": "把綿芽小劇場慢速播放後你就可以看到好狐沒檢查到的..【角卷綿芽/白上吹雪】【hololive中文】【Vtuber精華】",
+      "channel_name": "角卷Hippo",
+      "published_at": null,
+      "duration_seconds": 131,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w2-b011",
+  "source_generated_at": "2026-12-13T23:58:00Z"
+}

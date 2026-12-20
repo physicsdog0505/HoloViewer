@@ -1,0 +1,326 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "2HQ83TZBq_o",
+  "channel_id": "UC5CwaMl1eIgY8h02uZw7u8A",
+  "channel_name": "Hoshimachi Suisei",
+  "group": "JP",
+  "member_status": "active",
+  "title": "新しいIF！テストがてらショート歌枠！🎶【ホロライブ / 星街すいせい】",
+  "published_at": "2020-12-16T15:16:07Z",
+  "duration_seconds": 4017,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Hoshimachi Suisei"
+  ],
+  "stream_summary_zh_tw": "星街彗星為測試新音訊介面（IF）與混響效果所進行的短篇歌回，全長約 67 分鐘，共演唱 10 首歌曲，包含多首正式演唱曲目及練習中的《群青》、《Sincerely》測試版本，並與觀眾聊及年底 2nd Live 與聖誕節歌回預告。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 5,
+  "clip_count": 7,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_14ddf815b1",
+      "start_seconds": 395,
+      "end_seconds": 590,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Arrietty's Song",
+      "title_canonical": "Arrietty's Song",
+      "original_artist": "Cécile Corbel",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_d081b08393",
+      "start_seconds": 609,
+      "end_seconds": 883,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Lemon",
+      "title_canonical": "Lemon",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "jJPmr36DpEc",
+          "title": "【星街彗星】馬と鹿 / 米津玄師 / 20201216歌回",
+          "channel_name": "卯紗やき【星街すいせい単推し】",
+          "published_at": null,
+          "duration_seconds": 271,
+          "source_start_seconds": 609,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_3da1b4ffa6",
+      "start_seconds": 968,
+      "end_seconds": 1265,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "イエスタデイ",
+      "title_canonical": "イエスタデイ",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_b03d95f58f",
+      "start_seconds": 1495,
+      "end_seconds": 1785,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ANIMA",
+      "title_canonical": "ANIMA",
+      "original_artist": "ReoNa",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_065e4a0b09",
+      "start_seconds": 1865,
+      "end_seconds": 2127,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ないものねだり",
+      "title_canonical": "ないものねだり",
+      "original_artist": "KANA-BOON",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_ab5df6e50f",
+      "start_seconds": 2195,
+      "end_seconds": 2434,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "気まぐれロマンティック",
+      "title_canonical": "気まぐれロマンティック",
+      "original_artist": "いきものがかり",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "qhaIFak0ywE",
+          "title": "【Hololive六人合唱歌回翻譯】心血來潮的浪漫 気まぐれロマンティック【Hololive精華/中文翻譯】【兔田ぺこら/湊あくあ/紫咲シオン/百鬼あやめ/星街すいせい/桃鈴ねね/Vtuber】",
+          "channel_name": "Nicholas",
+          "published_at": null,
+          "duration_seconds": 244,
+          "source_start_seconds": 2195,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_cc4fbdab92",
+      "start_seconds": 2615,
+      "end_seconds": 2805,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "カルマ",
+      "title_canonical": "カルマ",
+      "original_artist": "BUMP OF CHICKEN",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_b42b5cd9de",
+      "start_seconds": 2855,
+      "end_seconds": 3112,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "群青",
+      "title_canonical": "群青",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": "練習中 Beta版",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_1dce9d0434",
+      "start_seconds": 3209,
+      "end_seconds": 3495,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Sincerely",
+      "title_canonical": "Sincerely",
+      "original_artist": "TRUE",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": "練習中 Beta版",
+      "clips": [
+        {
+          "clip_video_id": "skuHYro_JxI",
+          "title": "【星街すいせい】不會唸歌名也能唱的很好!(這樣母街會生氣吧?)紫羅蘭永恆花園OP-Sincerely【vtuber歌枠/中文字幕】",
+          "channel_name": "島灰",
+          "published_at": null,
+          "duration_seconds": 294,
+          "source_start_seconds": 3209,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_7d73bb9dab",
+      "start_seconds": 3655,
+      "end_seconds": 3885,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "White Wishes",
+      "title_canonical": "White Wishes",
+      "original_artist": "9nine",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "95oMsRd4nVM",
+          "title": "【星街すいせい】星姐的超強唱功! まもりたい ~White Wishes~ 【vtuber歌枠/中文字幕】",
+          "channel_name": "島灰",
+          "published_at": null,
+          "duration_seconds": 211,
+          "source_start_seconds": 3655,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 395,
+      "title_zh_tw": "開場與新音訊介面測試",
+      "summary_zh_tw": "說明購入新音訊介面與麥克風設定，與觀眾測試語音與混響效果。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 883,
+      "end_seconds": 968,
+      "title_zh_tw": "混響與伴奏音量調整",
+      "summary_zh_tw": "根據觀眾回饋微調麥克風混響與背景伴奏比例。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1265,
+      "end_seconds": 1495,
+      "title_zh_tw": "自我介紹與聖誕節規劃雜談",
+      "summary_zh_tw": "補做開場自我介紹，聊及今年因疫情無法舉辦家族聖誕派對，並預告聖誕長時間歌回。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2434,
+      "end_seconds": 2615,
+      "title_zh_tw": "開放觀眾點歌與練習曲說明",
+      "summary_zh_tw": "詢問觀眾點歌需求，並預告將試唱練習中的《群青》等歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 3885,
+      "end_seconds": 4011,
+      "title_zh_tw": "結尾感謝與活動預告",
+      "summary_zh_tw": "感謝觀眾收聽與留言，提醒即將到來的 2nd Live 與聖誕節企劃後道別。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "NKd3TI6xe0Q",
+      "title": "[Vtuber歌回剪輯]群青_星街すいせい[中日字幕]",
+      "channel_name": "上吐下瀉翻譯組【救回來了】",
+      "published_at": null,
+      "duration_seconds": 255,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "fQ9v96QfdSI",
+      "title": "【星街すいせい】馬と鹿【歌枠/中文字幕】",
+      "channel_name": "Claudia Li [Holo翻譯站]",
+      "published_at": null,
+      "duration_seconds": 269,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "g2WLrYxpglw",
+      "title": "【Hololive/星街彗星】馬と鹿 唱到一半被嘴胸部小的星姐【歌枠/中日字幕】【ホロライブ】",
+      "channel_name": "Hololive台灣應援烤肉屋",
+      "published_at": null,
+      "duration_seconds": 269,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b096",
+  "source_generated_at": "2026-12-14T10:50:00Z"
+}

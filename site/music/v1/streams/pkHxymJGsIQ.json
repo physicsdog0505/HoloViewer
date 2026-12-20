@@ -1,0 +1,349 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "pkHxymJGsIQ",
+  "channel_id": "UCAWSyEs_Io8MtpY3m-zqILA",
+  "channel_name": "Momosuzu Nene",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【雑談歌枠】今日もボイトレの先生は元気【桃鈴ねね/ホロライブ】",
+  "published_at": "2020-12-17T13:54:29Z",
+  "duration_seconds": 9328,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Momosuzu Nene"
+  ],
+  "stream_summary_zh_tw": "桃鈴音音的雜談兼歌回直播，邊分享發聲訓練與日常趣事邊熱唱13首歌曲（包含數段清唱），後半段持續與觀眾輕鬆閒聊。",
+  "track_count": 13,
+  "playable_track_count": 13,
+  "talk_chapter_count": 2,
+  "clip_count": 7,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_f978a508a1",
+      "start_seconds": 903,
+      "end_seconds": 1141,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "炎",
+      "title_canonical": "炎",
+      "original_artist": "LiSA",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "wvOzqQWUCN0",
+          "title": "【HoloSing】Nene & Okayu - Homura (Cover)",
+          "channel_name": "Holostars Clip & More",
+          "published_at": null,
+          "duration_seconds": 283,
+          "source_start_seconds": 903,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_d081b08393",
+      "start_seconds": 1327,
+      "end_seconds": 1567,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Lemon",
+      "title_canonical": "Lemon",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_42b7e0a3a6",
+      "start_seconds": 1748,
+      "end_seconds": 1948,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "恋",
+      "title_canonical": "恋",
+      "original_artist": "星野源",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_d1aa3957d0",
+      "start_seconds": 2218,
+      "end_seconds": 2295,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シルシ",
+      "title_canonical": "シルシ",
+      "original_artist": "LiSA",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_aeabb36ab6",
+      "start_seconds": 2469,
+      "end_seconds": 2700,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "秒針を噛む",
+      "title_canonical": "秒針を噛む",
+      "original_artist": "ずっと真夜中でいいのに。",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_106453ebf8",
+      "start_seconds": 2904,
+      "end_seconds": 3126,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ロストワンの号哭",
+      "title_canonical": "ロストワンの号哭",
+      "original_artist": "Neru",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "gXEjAMikNpo",
+          "title": "【桃鈴ねね】這高音我震驚了 ねね的ロストワンの号哭【vtuber切リ抜き】",
+          "channel_name": "島灰",
+          "published_at": null,
+          "duration_seconds": 289,
+          "source_start_seconds": 2904,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_cc4fbdab92",
+      "start_seconds": 3536,
+      "end_seconds": 3585,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "カルマ",
+      "title_canonical": "カルマ",
+      "original_artist": "BUMP OF CHICKEN",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": "acapella snippet",
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_e8f8e54e2b",
+      "start_seconds": 3864,
+      "end_seconds": 4083,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ラフ・メイカー",
+      "title_canonical": "ラフ・メイカー",
+      "original_artist": "BUMP OF CHICKEN",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": "acapella",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_5e3e41da94",
+      "start_seconds": 4201,
+      "end_seconds": 4230,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "閉じた光",
+      "title_canonical": "閉じた光",
+      "original_artist": "RADWIMPS",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": "acapella snippet",
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_7b4d84d2cd",
+      "start_seconds": 4290,
+      "end_seconds": 4322,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヨミガエレ",
+      "title_canonical": "ヨミガエレ",
+      "original_artist": "フランシュシュ",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": "acapella snippet",
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_325773ec3e",
+      "start_seconds": 4497,
+      "end_seconds": 4720,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "完全感覚Dreamer",
+      "title_canonical": "完全感覚Dreamer",
+      "original_artist": "ONE OK ROCK",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "erMkGajHVJs",
+          "title": "【桃鈴ねね】ねねちが歌う\"完全感覚Dreamer\"がカッコ良すぎる!!【ホロライブ/hololive】",
+          "channel_name": "ホロライブ切り抜きSAI【Vtuber切り抜き】",
+          "published_at": null,
+          "duration_seconds": 249,
+          "source_start_seconds": 4497,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_c689159005",
+      "start_seconds": 4994,
+      "end_seconds": 5197,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ロキ",
+      "title_canonical": "ロキ",
+      "original_artist": "みきとP",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_05395fce0e",
+      "start_seconds": 5795,
+      "end_seconds": 6158,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "さよならメモリーズ",
+      "title_canonical": "さよならメモリーズ",
+      "original_artist": "supercell",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 902,
+      "title_zh_tw": "開場問候與發聲訓練趣談",
+      "summary_zh_tw": "桃鈴音音向觀眾打招呼，分享近況與發聲訓練老師充滿活力的趣事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 6159,
+      "end_seconds": 9328,
+      "title_zh_tw": "歌回後長談與收尾",
+      "summary_zh_tw": "結束演唱後與觀眾暢聊日常、留言互動，最後溫馨道別結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "-nN81GtFNv0",
+      "title": "ねねちの天才?ムーブまとめ【桃鈴ねね/ホロライブ切り抜き/hololive】",
+      "channel_name": "Vつべの助かる切り抜き",
+      "published_at": null,
+      "duration_seconds": 515,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "7GVtFhsQ-K8",
+      "title": "【桃鈴ねね】御姊音?蘿莉音?鹹到不行的璐娜?這個模仿我先給87分【Hololive中日字幕】",
+      "channel_name": "猫やんけ",
+      "published_at": null,
+      "duration_seconds": 378,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "OCIHwvneNTM",
+      "title": "【桃鈴ねね】重度ねね粉系列、ねね聲樂課節奏天國篇",
+      "channel_name": "ぺこXマリン入門ねね押し",
+      "published_at": null,
+      "duration_seconds": 543,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "qSQNDXC29C8",
+      "title": "リスナーのアドバイスで姫森ルーナのモノマネが上手くなったり下手になったりする桃鈴ねね【桃鈴ねね】【切り抜き】",
+      "channel_name": "あんぴしりん:好きなV切り抜き",
+      "published_at": null,
+      "duration_seconds": 245,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b096",
+  "source_generated_at": "2026-12-14T10:50:00Z"
+}

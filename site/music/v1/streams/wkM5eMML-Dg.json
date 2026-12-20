@@ -1,0 +1,94 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "wkM5eMML-Dg",
+  "channel_id": "UC6eWCld0KwmyHFbAqK3V-Rw",
+  "channel_name": "Hakui Koyori",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【 #ホロクリスマス歌枠リレー 】最初の枠！クリスマスはホロライブの歌ですごそう！🎄✨【博衣こより/ホロライブ】",
+  "published_at": "2024-12-25T03:22:57Z",
+  "duration_seconds": 1249,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "博衣こより"
+  ],
+  "stream_summary_zh_tw": "博衣こより擔任 hololive 聖誕歌回接力第一棒，演唱了 3 首應景的聖誕與冬季經典曲目，並宣傳個人紅白歌合戰與首張專輯預購資訊，最後順利交棒給大神ミオ。",
+  "track_count": 3,
+  "playable_track_count": 3,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_02a454330d",
+      "start_seconds": 254,
+      "end_seconds": 522,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "恋人がサンタクロース",
+      "title_canonical": "恋人がサンタクロース",
+      "original_artist": "松任谷由実",
+      "singers": [
+        "博衣こより"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_e096039e81",
+      "start_seconds": 602,
+      "end_seconds": 920,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "初めての恋が終わる時",
+      "title_canonical": "初めての恋が終わる時",
+      "original_artist": "supercell feat. 初音ミク",
+      "singers": [
+        "博衣こより"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_d1bce572dc",
+      "start_seconds": 1033,
+      "end_seconds": 1240,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Snow halation",
+      "title_canonical": "Snow halation",
+      "original_artist": "μ's",
+      "singers": [
+        "博衣こより"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 254,
+      "title_zh_tw": "聖誕接力開場與企劃說明",
+      "summary_zh_tw": "向觀眾祝賀聖誕快樂，說明本次代打主辦 hololive 聖誕歌回接力賽的緣由與接棒流程。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 920,
+      "end_seconds": 1033,
+      "title_zh_tw": "個人紅白歌合戰與專輯宣傳",
+      "summary_zh_tw": "宣傳 12 月 30 日的一人紅白歌合戰企劃與首張個人專輯預購資訊。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w3-b001",
+  "source_generated_at": "2026-12-14T02:23:00Z"
+}

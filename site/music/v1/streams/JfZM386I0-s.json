@@ -1,0 +1,445 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "JfZM386I0-s",
+  "channel_id": "UCgmPnx-EEeOrZSg5Tiw7ZRQ",
+  "channel_name": "Hakos Baelz",
+  "group": "EN",
+  "member_status": "active",
+  "title": "≪Valentine's Roleplay≫ Karaoke Date!",
+  "published_at": "2023-02-14T07:25:19Z",
+  "duration_seconds": 8114,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Hakos Baelz"
+  ],
+  "stream_summary_zh_tw": "Hakos Baelz 的情人節「KTV 約會」角色扮演歌回，以動畫戀愛電影與經典情歌為主題，穿插將神秘員工「Mark」關在地下室箱子裡的搞笑劇情，共演唱 13 首歌曲。",
+  "track_count": 13,
+  "playable_track_count": 13,
+  "talk_chapter_count": 11,
+  "clip_count": 9,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_4f577b5395",
+      "start_seconds": 480,
+      "end_seconds": 765,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Uchiage Hanabi",
+      "title_canonical": "打上花火",
+      "original_artist": "DAOKO × 米津玄師",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_bc4f6b606b",
+      "start_seconds": 1051,
+      "end_seconds": 1225,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Grand Escape",
+      "title_canonical": "グランドエスケープ",
+      "original_artist": "RADWIMPS feat. 三浦透子",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_cf140147b4",
+      "start_seconds": 1718,
+      "end_seconds": 1989,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Zenzenzense",
+      "title_canonical": "前前前世",
+      "original_artist": "RADWIMPS",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_df9864e2a3",
+      "start_seconds": 2115,
+      "end_seconds": 2301,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Love Ka?",
+      "title_canonical": "ラブカ？",
+      "original_artist": "柊キライ feat. flower",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_4076b087d3",
+      "start_seconds": 2439,
+      "end_seconds": 2742,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Shinpakusuu #0822",
+      "title_canonical": "心拍数♯0822",
+      "original_artist": "蝶々P feat. 初音ミク",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_8793696e75",
+      "start_seconds": 3520,
+      "end_seconds": 3831,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Sekai Ha Koi ni Ochiteiru",
+      "title_canonical": "世界は恋に落ちている",
+      "original_artist": "CHiCO with HoneyWorks",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_516da7f90d",
+      "start_seconds": 3972,
+      "end_seconds": 4185,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Kawaiikute Gomen",
+      "title_canonical": "可愛くてごめん",
+      "original_artist": "HoneyWorks feat. かぴ",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_f2c2cb9cb6",
+      "start_seconds": 4610,
+      "end_seconds": 5098,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "A million miles away",
+      "title_canonical": "離れていても",
+      "original_artist": "BELLE (中村佳穂)",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_42b7e0a3a6",
+      "start_seconds": 6028,
+      "end_seconds": 6302,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "KOI",
+      "title_canonical": "恋",
+      "original_artist": "星野源",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_457d5ebd00",
+      "start_seconds": 6345,
+      "end_seconds": 6596,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Hajimete no Chuu",
+      "title_canonical": "はじめてのチュウ",
+      "original_artist": "あんしんパパ",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_2bfd93d751",
+      "start_seconds": 6816,
+      "end_seconds": 7047,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "PLAY DICE!",
+      "title_canonical": "PLAY DICE!",
+      "original_artist": "Hakos Baelz",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "Acs2QRSgbsI",
+          "title": "【Hakos Baelz】Bae的情人節之吻!有這個誰還需要女朋友?【vtuber中文翻譯】",
+          "channel_name": "無情烤肉中心",
+          "published_at": null,
+          "duration_seconds": 101,
+          "source_start_seconds": 6816,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "hz7A6oSTthA",
+          "title": "【Hakos Baelz】只有今天限定!傲嬌鼠的情人節KISS大放送!【HololiveEN中文翻譯】",
+          "channel_name": "Kayama-混沌老鼠的烤起司攤 Bae’s Cheese Vendor",
+          "published_at": null,
+          "duration_seconds": 141,
+          "source_start_seconds": 6816,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "zIqH2ER9woc",
+          "title": "勞贖這次火力全開啦!甜度爆表的情人節!【Hakos Baelz】【hololive-EN】【中英字幕】",
+          "channel_name": "DD烤肉MAN",
+          "published_at": null,
+          "duration_seconds": 124,
+          "source_start_seconds": 6816,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_ff9563559e",
+      "start_seconds": 7177,
+      "end_seconds": 7437,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "One Last Kiss",
+      "title_canonical": "One Last Kiss",
+      "original_artist": "宇多田ヒカル",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_a0bdcb3e9a",
+      "start_seconds": 7450,
+      "end_seconds": 7748,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "God knows...",
+      "title_canonical": "God knows...",
+      "original_artist": "涼宮ハルヒ (平野綾)",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 480,
+      "title_zh_tw": "KTV 包廂開場與情歌主題介紹",
+      "summary_zh_tw": "預訂高級 KTV 包廂慶祝情人節，與約會對象決定今天主打動畫戀愛電影歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 765,
+      "end_seconds": 1051,
+      "title_zh_tw": "點歌與《天氣之子》感想閒聊",
+      "summary_zh_tw": "請對方挑選下一首歌，分享自己日前獨自觀看電影的感想。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1225,
+      "end_seconds": 1718,
+      "title_zh_tw": "外出點飲料與神祕男子 Mark 登場",
+      "summary_zh_tw": "離席點香檳時，藏在桌下的男子「Mark」現身自曝從地下室跟出來，回到包廂後繼續點唱《你的名字》歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1989,
+      "end_seconds": 2115,
+      "title_zh_tw": "練習新歌預告",
+      "summary_zh_tw": "預告接下來要演唱昨天剛學會的新歌並操作點歌機。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2301,
+      "end_seconds": 2439,
+      "title_zh_tw": "選唱懷舊 Vocaloid 曲目",
+      "summary_zh_tw": "吐槽對方聽到目瞪口呆，接著點唱經典的 Vocaloid 情歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2742,
+      "end_seconds": 3520,
+      "title_zh_tw": "紙箱裡的 Mark 講古插曲",
+      "summary_zh_tw": "離席開會期間，待在紙箱裡的 Mark 與約會對象聊起自己去年三月被雇用並住在地下室的往事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 3831,
+      "end_seconds": 3972,
+      "title_zh_tw": "唱歌分心鬥嘴與點歌互動",
+      "summary_zh_tw": "抱怨唱到一半被對方的表情分心，接著應觀眾點播準備下一首 HoneyWorks 歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 4185,
+      "end_seconds": 4610,
+      "title_zh_tw": "在點歌機尋找《龍與雀斑公主》曲目",
+      "summary_zh_tw": "因為系統版本眾多花了不少時間找歌，最後選用翻唱伴奏進行演唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 5098,
+      "end_seconds": 6028,
+      "title_zh_tw": "Mark 曝光與地下室對質事件",
+      "summary_zh_tw": "發現藏在角落的 Mark 後引爆爆笑對質，最終把 Mark 趕出包廂並拉勾約定不再隱瞞。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 6596,
+      "end_seconds": 6816,
+      "title_zh_tw": "尾聲選曲與驚見個人原創曲",
+      "summary_zh_tw": "包廂時間將至，驚訝於點歌機裡竟然收錄了自己的原創曲並即興挑戰。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 7748,
+      "end_seconds": 8113,
+      "title_zh_tw": "角色扮演收尾、活動宣傳與晚安道別",
+      "summary_zh_tw": "結束角色扮演後宣傳翻唱首播、HoloEN 視覺小說與情人節周邊，最後向觀眾道別。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "1c34BB6znug",
+      "title": "땃쥐가 귀여워서 미안해...",
+      "channel_name": "호소이누 Hosoinu",
+      "published_at": null,
+      "duration_seconds": 208,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "7FYqA7-Je6A",
+      "title": "[하코스 벨즈] 발렌타인 노래방 (데이트?) NONSTOP Edition",
+      "channel_name": "돈땃쥐미(Shrew)",
+      "published_at": null,
+      "duration_seconds": 3554,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Cp8-6eTNyqE",
+      "title": "𝐘'𝐀𝐋𝐋 Get Valentine 𝐊𝐈𝐒𝐒 From 𝐁𝐀𝐄𝐋𝐙【Hololive Clip / Eng Sub】",
+      "channel_name": "HoloChips Ch.",
+      "published_at": null,
+      "duration_seconds": 65,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "K1_HCoHNEm8",
+      "title": "[ENG SUB/Hololive] 𝙄𝙍𝙮𝙎 𝙬𝙚 𝙣𝙚𝙚𝙙 𝙩𝙤 𝙨𝙡𝙚𝙚𝙥",
+      "channel_name": "The Arrow 🎥 草 Clipper",
+      "published_at": null,
+      "duration_seconds": 44,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Zy_7dwBJY2k",
+      "title": "𝐁𝐚𝐞 𝐢𝐬 𝐞𝐱𝐭𝐫𝐚 𝐒𝐩𝐢𝐜𝐲 𝐰𝐢𝐭𝐡 𝐡𝐞𝐫 𝐑𝐨𝐥𝐞𝐩𝐥𝐚𝐲   |Hololive EN|",
+      "channel_name": "Gomi Simpington Ch.",
+      "published_at": null,
+      "duration_seconds": 48,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "c0ybrVr7xjY",
+      "title": "[Бейраль, день 14] Бей сделала нам подарок на День Святого Валентина! [RUS SUB]",
+      "channel_name": "Emotional Nito",
+      "published_at": null,
+      "duration_seconds": 85,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b027",
+  "source_generated_at": "2026-12-14T10:55:00Z"
+}

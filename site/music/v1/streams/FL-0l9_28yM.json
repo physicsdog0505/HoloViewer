@@ -1,0 +1,182 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "FL-0l9_28yM",
+  "channel_id": "UChgTyjG-pdNvxxhdsXfHQ5Q",
+  "channel_name": "Pavolia Reine",
+  "group": "ID",
+  "member_status": "active",
+  "title": "【#ホロサマ歌枠リレー】SUMMER IS HERE, LET'S SING WITH ME!!!　夏が来た！！！いっぱい歌おう！【Pavolia Reine/hololiveID 2nd gen】",
+  "published_at": "2023-07-30T06:02:56Z",
+  "duration_seconds": 1794,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Pavolia Reine"
+  ],
+  "stream_summary_zh_tw": "本場為 Hololive Summer 2023 歌枠接力的一棒，Pavolia Reine 克服開場的點歌系統故障，接連演唱包括前一天剛發布的新曲〈アバンチュール♡ホリック〉在內的 6 首熱血歌曲，最後接棒給 Hakos Baelz。",
+  "track_count": 6,
+  "playable_track_count": 6,
+  "talk_chapter_count": 7,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_def19e3860",
+      "start_seconds": 160,
+      "end_seconds": 355,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "AventureHolic",
+      "title_canonical": "アバンチュール♡ホリック",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_8cb3de8624",
+      "start_seconds": 415,
+      "end_seconds": 560,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Nagaku Mijikai Matsuri",
+      "title_canonical": "長く短い祭",
+      "original_artist": "椎名林檎",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_a969969e10",
+      "start_seconds": 718,
+      "end_seconds": 954,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シュガーソングとビターステップ",
+      "title_canonical": "シュガーソングとビターステップ",
+      "original_artist": "UNISON SQUARE GARDEN",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": "Solo ver.",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_bac5100873",
+      "start_seconds": 1010,
+      "end_seconds": 1210,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Mixed Nuts",
+      "title_canonical": "ミックスナッツ",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_79e7f1c82f",
+      "start_seconds": 1255,
+      "end_seconds": 1468,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Odo",
+      "title_canonical": "踊",
+      "original_artist": "Ado",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_3f38543cd1",
+      "start_seconds": 1510,
+      "end_seconds": 1692,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Drivers High",
+      "title_canonical": "Driver's High",
+      "original_artist": "L'Arc〜en〜Ciel",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 158,
+      "title_zh_tw": "開場時間表展示與技術排除",
+      "summary_zh_tw": "展示接力時間表並向觀眾打招呼，說明點歌系統出現錯誤而先演唱剛公開的新曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 358,
+      "end_seconds": 412,
+      "title_zh_tw": "重啟點歌系統與接力感想",
+      "summary_zh_tw": "聊到前一天企劃很有趣並提到前一棒風真伊呂波的演出，同時手動搜尋下一首伴奏。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 562,
+      "end_seconds": 715,
+      "title_zh_tw": "夏日水果閒聊與歌單整理",
+      "summary_zh_tw": "和大家聊今天吃了夏日水果，並在畫面上補寫歌單，說明這次想選些熱血帶勁的歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 956,
+      "end_seconds": 1008,
+      "title_zh_tw": "夏日活力選曲說明",
+      "summary_zh_tw": "表示即使不是直接描寫夏天的歌，充滿活力的曲風也很符合夏日氣氛。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1212,
+      "end_seconds": 1252,
+      "title_zh_tw": "海灘兜風歌單閒聊",
+      "summary_zh_tw": "形容接下來的選曲很適合開車去海邊時在車上嗨起來。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 1470,
+      "end_seconds": 1508,
+      "title_zh_tw": "壓軸兜風曲預告",
+      "summary_zh_tw": "預告最後一首是真正的兜風神曲，並詢問大家在海邊喜歡做什麼。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 1694,
+      "end_seconds": 1794,
+      "title_zh_tw": "結尾道別與接棒預告",
+      "summary_zh_tw": "感謝觀眾前來收聽並整理本場歌單，最後引導大家前往下一棒 Hakos Baelz 的直播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b016",
+  "source_generated_at": "2026-12-14T09:06:42Z"
+}

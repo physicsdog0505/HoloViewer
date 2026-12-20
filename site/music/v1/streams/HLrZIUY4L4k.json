@@ -1,0 +1,310 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "HLrZIUY4L4k",
+  "channel_id": "UCuI_opAVX6qbxZY-a-AxFuQ",
+  "channel_name": "Koganei Niko",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【歌枠】久しぶりだね、心を込めて歌うよ！【ゲスト(？)あり／告知あり／虎金妃笑虎】",
+  "published_at": "2025-11-22T11:58:52Z",
+  "duration_seconds": 3998,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [],
+  "stream_summary_zh_tw": "虎金妃笑虎於 3D 出道直播前夜舉行的個人歌回，共演唱 10 首歌曲。前半段由笑虎獨唱《Our Bright Parade》、《プロミスザスター》、《プロローグ》與《明日への手紙》等充滿回憶與情感的曲目，並深情感謝 FLOW GLOW 成員在自己低潮時期的陪伴與支持；後半段則以「預錄影像合唱（Video Singing）」的驚喜形式，陸續與綺々羅々ヴィヴィ、輪堂千早、水宮枢以及響咲リオナ合唱 4 首歌曲，尾聲在成員集體祝福與 5 人翻唱曲《アトラクトライト》公開預告中感動收尾。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 8,
+  "clip_count": 4,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_1aa47a8f60",
+      "start_seconds": 171,
+      "end_seconds": 437,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Our Bright Parade",
+      "title_canonical": "Our Bright Parade",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "JfCIF2TSRtg",
+          "title": "RioNiko 第二章 與妳 【リオニコ/響咲莉歐娜/虎金妃笑虎/hololive中文翻譯】",
+          "channel_name": "響咲小姐讓人想笑",
+          "published_at": null,
+          "duration_seconds": 25153,
+          "source_start_seconds": 171,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "Zfdln5NsnBw",
+          "title": "【FG】3D前夜開歌回的笑虎,回憶起約一個月前跟FG的大家見面的那些事【虎金妃笑虎/響咲莉歐娜/水宮樞/綺綺羅羅薇薇/輪堂千速/hololive中文翻譯】",
+          "channel_name": "響咲小姐讓人想笑",
+          "published_at": null,
+          "duration_seconds": 356,
+          "source_start_seconds": 171,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "d2r0lNOM4pc",
+          "title": "【2025年11月その②】月刊ホロライブ腹筋崩壊シーンまとめwww【ホロライブ切り抜き/スバル/莉々華/マリン/みこち/ぺこら/ねねち/ポルカ/フブキ/かなた/すぅ/ういママ/総集編】",
+          "channel_name": "ホロライブ切り抜きまとめ💫",
+          "published_at": null,
+          "duration_seconds": 6020,
+          "source_start_seconds": 171,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_2825a79780",
+      "start_seconds": 454,
+      "end_seconds": 723,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "プロミスザスター",
+      "title_canonical": "プロミスザスター",
+      "original_artist": "BiSH",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_32ef11b443",
+      "start_seconds": 825,
+      "end_seconds": 1116,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "プロローグ",
+      "title_canonical": "プロローグ",
+      "original_artist": "Uru",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_100994c2ee",
+      "start_seconds": 1643,
+      "end_seconds": 1976,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "PIECE OF MY WISH",
+      "title_canonical": "PIECE OF MY WISH",
+      "original_artist": "今井美樹",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_1dce9d0434",
+      "start_seconds": 2002,
+      "end_seconds": 2278,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Sincerely",
+      "title_canonical": "Sincerely",
+      "original_artist": "TRUE",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_69b4660e38",
+      "start_seconds": 2345,
+      "end_seconds": 2645,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "明日への手紙",
+      "title_canonical": "明日への手紙",
+      "original_artist": "手嶌葵",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_2367c6bf2b",
+      "start_seconds": 2688,
+      "end_seconds": 2885,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "サムライハート (Some Like It Hot!!)",
+      "title_canonical": "サムライハート (Some Like It Hot!!)",
+      "original_artist": "SPYAIR",
+      "singers": [
+        "Koganei Niko",
+        "Kikirara Vivi"
+      ],
+      "version_note": "預錄影像合唱（ビデオシンギング）",
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_4b327a2b6f",
+      "start_seconds": 2932,
+      "end_seconds": 3198,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ソラニン",
+      "title_canonical": "ソラニン",
+      "original_artist": "ASIAN KUNG-FU GENERATION",
+      "singers": [
+        "Koganei Niko",
+        "Rindo Chihaya"
+      ],
+      "version_note": "預錄影像合唱（ビデオシンギング）",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_f92141f49f",
+      "start_seconds": 3261,
+      "end_seconds": 3489,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夜もすがら君想ふ",
+      "title_canonical": "夜もすがら君想ふ",
+      "original_artist": "TOKOTOKO（西沢さんP）",
+      "singers": [
+        "Koganei Niko",
+        "Mizumiya Su"
+      ],
+      "version_note": "預錄影像合唱（ビデオシンギング）",
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_c4696d2e53",
+      "start_seconds": 3531,
+      "end_seconds": 3808,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "secret base 〜君がくれたもの〜",
+      "title_canonical": "secret base 〜君がくれたもの〜",
+      "original_artist": "ZONE",
+      "singers": [
+        "Koganei Niko",
+        "Isaki Riona"
+      ],
+      "version_note": "預錄影像合唱（ビデオシンギング）",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 171,
+      "title_zh_tw": "開場打招呼與暖場",
+      "summary_zh_tw": "笑虎在開播後與觀眾熱情打招呼並調整狀態，準備開啟久違的歌回。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 723,
+      "end_seconds": 825,
+      "title_zh_tw": "自我介紹、近況分享與活動預告",
+      "summary_zh_tw": "唱完兩首快歌後笑虎補上自我介紹，說明近一個月較少開台唱歌的近況，並預告稍後約半小時後會有特別來賓與重要公開內容。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1116,
+      "end_seconds": 1643,
+      "title_zh_tw": "回顧一週年與感謝成員支持",
+      "summary_zh_tw": "笑虎回顧出道一週年以來的歌回點滴，並分享近期在經歷寵物離世低潮時，FLOW GLOW 成員們在錄音室給予的溫暖擁抱與鼓勵。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2645,
+      "end_seconds": 2688,
+      "title_zh_tw": "歌後感想與邀請首位嘉賓登場",
+      "summary_zh_tw": "唱完獻給母親的《明日への手紙》後，笑虎肯定自己後半段有穩定發揮，隨即呼喚熱鬧的嘉賓登場。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2885,
+      "end_seconds": 2932,
+      "title_zh_tw": "揭曉預錄影像合唱企劃與換場",
+      "summary_zh_tw": "與ヴィヴィ合唱完畢後，笑虎揭曉嘉賓合唱其實是事先錄製的「Video Singing」驚喜企劃，接著迎接下一位嘉賓輪堂千早。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 3198,
+      "end_seconds": 3261,
+      "title_zh_tw": "感動落淚與感謝成員錄製",
+      "summary_zh_tw": "聽完千早在一週年留下的暖心訊息後笑虎忍不住感動落淚，感謝成員在忙碌時期抽空協助錄製，並迎接剛睡醒登場的水宮枢。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 3489,
+      "end_seconds": 3531,
+      "title_zh_tw": "回應成員打氣與等待壓軸嘉賓",
+      "summary_zh_tw": "唱完《夜もすがら君想ふ》後笑虎吐槽水宮枢的即興應援詞，接著呼喚遲遲未現身的壓軸嘉賓響咲リオナ。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 3808,
+      "end_seconds": 3997,
+      "title_zh_tw": "成員驚喜祝福、翻唱首播告知與收尾",
+      "summary_zh_tw": "播放 FLOW GLOW 成員的驚喜祝福語音後，笑虎感謝大家的陪伴，宣布頻道將於直播結束後公開五人翻唱曲《アトラクトライト》，並設定重新導向後道別。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "5ny5scLruig",
+      "title": "Niko-tan Opens Up About Losing Her Cat and How the Members Supported Her ( ;´꒳`;)",
+      "channel_name": "NeetDoStuff",
+      "published_at": null,
+      "duration_seconds": 368,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w2-b004",
+  "source_generated_at": "2026-12-13T20:46:00Z"
+}

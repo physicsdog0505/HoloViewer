@@ -1,0 +1,645 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "w1vDBtKSaRE",
+  "channel_id": "UC1uv2Oq6kNxgATlCiez59hw",
+  "channel_name": "Tokoyami Towa",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【50万人耐久歌枠】5000000000000000うたう。【ホロライブ / 常闇トワ】",
+  "published_at": "2021-02-08T11:00:54Z",
+  "duration_seconds": 8015,
+  "category": "endurance_karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "常闇トワ"
+  ],
+  "stream_summary_zh_tw": "常闇トワ挑戰 50 萬訂閱的耐久歌回，共演唱 17 首曲目，開場連唱多首 Official髭男dism 代表作，後半段涵蓋動畫歌曲與 Vocaloid 名曲並以《-ERROR》作結。",
+  "track_count": 17,
+  "playable_track_count": 17,
+  "talk_chapter_count": 2,
+  "clip_count": 25,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_1dc85b7fb5",
+      "start_seconds": 148,
+      "end_seconds": 330,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ノーダウト",
+      "title_canonical": "ノーダウト",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "常闇トワ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_285e8438b1",
+      "start_seconds": 457,
+      "end_seconds": 730,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "宿命",
+      "title_canonical": "宿命",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "常闇トワ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_bef89f8baf",
+      "start_seconds": 1006,
+      "end_seconds": 1300,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Pretender",
+      "title_canonical": "Pretender",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "常闇トワ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_3da1b4ffa6",
+      "start_seconds": 1595,
+      "end_seconds": 1875,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "イエスタデイ",
+      "title_canonical": "イエスタデイ",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "常闇トワ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_bb6496fb9e",
+      "start_seconds": 2119,
+      "end_seconds": 2328,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "STARDUST SONG",
+      "title_canonical": "STARDUST SONG",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "常闇トワ"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "Js1GDvqGC_8",
+          "title": "ホロライブ 2010年代ジャンプ系列アニソンメドレー",
+          "channel_name": "ホロライブゲーマーズ【切り抜き】",
+          "published_at": null,
+          "duration_seconds": 5629,
+          "source_start_seconds": 2119,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "O_JqSFJsI4A",
+          "title": "\"Don't hit 500k subscribers like this please stop!\" [Tokoyami Towa hololive] [ENG SUB]",
+          "channel_name": "Akihabara Translations [Hololive & Vtubers]",
+          "published_at": null,
+          "duration_seconds": 132,
+          "source_start_seconds": 2119,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "VQJog-ehK1k",
+          "title": "Towa reveals her Oji-san voice (Towa-izumi)【Hololive/Eng sub】",
+          "channel_name": "Sushi Clips",
+          "published_at": null,
+          "duration_seconds": 94,
+          "source_start_seconds": 2119,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "mvmSKXH4X3I",
+          "title": "Tokoyami Towa recibe un SC de Ichinose Uruha [Sub-Español] [Hololive] [VTuber]",
+          "channel_name": "Otsalia",
+          "published_at": null,
+          "duration_seconds": 55,
+          "source_start_seconds": 2119,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_6e8e12ca12",
+      "start_seconds": 2584,
+      "end_seconds": 2810,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "カワキヲアメク",
+      "title_canonical": "カワキヲアメク",
+      "original_artist": "美波",
+      "singers": [
+        "常闇トワ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_03b286c580",
+      "start_seconds": 3122,
+      "end_seconds": 3356,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "めざせポケモンマスター",
+      "title_canonical": "めざせポケモンマスター",
+      "original_artist": "松本梨香",
+      "singers": [
+        "常闇トワ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_f978a508a1",
+      "start_seconds": 3659,
+      "end_seconds": 3861,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "炎",
+      "title_canonical": "炎",
+      "original_artist": "LiSA",
+      "singers": [
+        "常闇トワ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_b4ca1417a3",
+      "start_seconds": 4116,
+      "end_seconds": 4320,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "うっせぇわ",
+      "title_canonical": "うっせぇわ",
+      "original_artist": "Ado",
+      "singers": [
+        "常闇トワ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_ceff7c46bc",
+      "start_seconds": 4500,
+      "end_seconds": 4603,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "あなたのキスを数えましょう ～You were mine～",
+      "title_canonical": "あなたのキスを数えましょう ～You were mine～",
+      "original_artist": "小柳ゆき",
+      "singers": [
+        "常闇トワ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_8f6fe91bac",
+      "start_seconds": 4796,
+      "end_seconds": 4958,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "曇天",
+      "title_canonical": "曇天",
+      "original_artist": "DOES",
+      "singers": [
+        "常闇トワ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_1c6aa883f3",
+      "start_seconds": 5168,
+      "end_seconds": 5304,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "桃源郷エイリアン",
+      "title_canonical": "桃源郷エイリアン",
+      "original_artist": "serial TV drama",
+      "singers": [
+        "常闇トワ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_6c01255c9d",
+      "start_seconds": 5419,
+      "end_seconds": 5634,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "乙女解剖",
+      "title_canonical": "乙女解剖",
+      "original_artist": "DECO*27",
+      "singers": [
+        "常闇トワ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_5040f30df9",
+      "start_seconds": 5965,
+      "end_seconds": 6173,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "そこに空があるから",
+      "title_canonical": "そこに空があるから",
+      "original_artist": "江崎とし子",
+      "singers": [
+        "常闇トワ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_1585c9a858",
+      "start_seconds": 6409,
+      "end_seconds": 6660,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "SAKURA",
+      "title_canonical": "SAKURA",
+      "original_artist": "いきものがかり",
+      "singers": [
+        "常闇トワ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_cf2989023b",
+      "start_seconds": 6861,
+      "end_seconds": 7316,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "灰色と青",
+      "title_canonical": "灰色と青",
+      "original_artist": "米津玄師 (+ 菅田将暉)",
+      "singers": [
+        "常闇トワ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_737e930feb",
+      "start_seconds": 7449,
+      "end_seconds": 7635,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "-ERROR",
+      "title_canonical": "-ERROR",
+      "original_artist": "niki",
+      "singers": [
+        "常闇トワ"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 148,
+      "title_zh_tw": "開場問候與 50 萬訂閱耐久說明",
+      "summary_zh_tw": "向觀眾打招呼並開啟 50 萬訂閱耐久歌回。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 7635,
+      "end_seconds": 8015,
+      "title_zh_tw": "達成感言與收尾",
+      "summary_zh_tw": "感謝觀眾支持並道別結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "1c8nPi5Ok7Y",
+      "title": "【100万人記念】魅力たっぷりなトワ様の悪魔的所業まとめ!【常闇トワ切り抜きまとめ】",
+      "channel_name": "Shinon切り抜き",
+      "published_at": null,
+      "duration_seconds": 754,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "5-nQAW1yhSc",
+      "title": "【hololive】TOWA因觀眾一句話就變老爺爺! TMT【常闇永遠】【vtuber 中文】",
+      "channel_name": "Hololive Vtuber 中譯與精華",
+      "published_at": null,
+      "duration_seconds": 141,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "8CPntzRvCSE",
+      "title": "小惡魔Towa一直被觀眾喊天使,所以罵觀眾是笨蛋【Vtuber精華】 【常闇トワ】【とこやみとわ】【hololive中文】【常闇永遠】",
+      "channel_name": "角卷綿羊x赤井心豚牧場",
+      "published_at": null,
+      "duration_seconds": 90,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "8qHXOgKRYgo",
+      "title": "StarDust song-常闇トワ  Solo獨唱版【歌枠切り抜き】中日歌詞付き",
+      "channel_name": "PekoMiko大股東",
+      "published_at": null,
+      "duration_seconds": 231,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "IPx5d9E8LEo",
+      "title": "Towa song list 1/4 A~F    Link to original stream【常闇トワ】【ホロライブ】【CUTOWA】【hololive】【Tokoyami Towa】",
+      "channel_name": "some",
+      "published_at": null,
+      "duration_seconds": 164,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "MaehvRfBx1U",
+      "title": "[HOLOLIVE] Towa Sing Kawaki Wo Ameku by Minami on Karaoke Stream",
+      "channel_name": "Square Ch.",
+      "published_at": null,
+      "duration_seconds": 271,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "NMpdIDiWzVc",
+      "title": "感極まってしまったトワ様の『そこに空があるから』【常闇トワ】【歌枠切り抜き】",
+      "channel_name": "ビーバー【Vtuber切り抜き】",
+      "published_at": null,
+      "duration_seconds": 248,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "OUF76wnNkT8",
+      "title": "ハ~ワ行 トワ様歌リスト3/4 本配信へのリンク【トワイライヴ】【常闇トワ】【ホロライブ】【CUTOWA】",
+      "channel_name": "some",
+      "published_at": null,
+      "duration_seconds": 85,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "TbKNm4BmyX8",
+      "title": "ア・カ行 トワ様歌リスト1/4 本配信へのリンク【トワイライヴ】【常闇トワ】【ホロライブ】【CUTOWA】",
+      "channel_name": "some",
+      "published_at": null,
+      "duration_seconds": 164,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "U4tIg-hgbSI",
+      "title": "A~Z トワ様歌リスト4/4 本配信へのリンク【トワイライヴ】【常闇トワ】【ホロライブ】【CUTOWA】",
+      "channel_name": "some",
+      "published_at": null,
+      "duration_seconds": 161,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "WABZ7kCbK2o",
+      "title": "【2/8】ホロライブの昨日の見所まとめてみました【アキロゼ・常闇トワ・潤羽るしあ・桃鈴ねね・兎田ぺこら・大空スバル・百鬼あやめ・天音かなた・宝鐘マリン・猫又おかゆ/ホロライブ切り抜き】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 968,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "XdjAppAXq2o",
+      "title": "【常闇トワ】關於トワ様延後的一周年紀念【ホロライブ切り抜き/中文翻譯】",
+      "channel_name": "um0 Holo翻譯剪輯．ホロライブ切り抜き",
+      "published_at": null,
+      "duration_seconds": 148,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ZxMQEDtsl6I",
+      "title": "Towa song list 4/4 S~Z    Link to original stream 【常闇トワ】【ホロライブ】【CUTOWA】【hololive】【Tokoyami Towa】",
+      "channel_name": "some",
+      "published_at": null,
+      "duration_seconds": 161,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ajHRbBxg2RM",
+      "title": "Towa song list 2/4 G~L    Link to original stream 【常闇トワ】【ホロライブ】【CUTOWA】【hololive】【Tokoyami Towa】",
+      "channel_name": "some",
+      "published_at": null,
+      "duration_seconds": 101,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "cVOYWuv0KDg",
+      "title": "【Hololive中文/ENG SUB】Towa sings Pokemon opening 1 (Japan ver)/ 永遠大人唱寶可夢主題曲【常闇トワ】",
+      "channel_name": "カイ翻譯 / Kai Translation",
+      "published_at": null,
+      "duration_seconds": 269,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "dQRnKuU48Xg",
+      "title": "【常闇トワ】50万人達成して万感の想いでSAKURAを唄うトワ様",
+      "channel_name": "Vを切り抜きたい",
+      "published_at": null,
+      "duration_seconds": 364,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "gD2xkyYbhik",
+      "title": "【常闇トワ】カワキヲアメク【vtuber歌枠/中日字幕】",
+      "channel_name": "島灰",
+      "published_at": null,
+      "duration_seconds": 253,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "i11G8eIxiYM",
+      "title": "サ~ナ行 トワ様歌リスト2/4 本配信へのリンク【トワイライヴ】【常闇トワ】【ホロライブ】【CUTOWA】",
+      "channel_name": "some",
+      "published_at": null,
+      "duration_seconds": 101,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "it6MKAeC1Lk",
+      "title": "【50萬歌回耐久/熟肉】唱寶可夢唱到笑場,關於一周年紀念回的事情【常闇トワ/Hololive】",
+      "channel_name": "活著就是為了常闇永遠",
+      "published_at": null,
+      "duration_seconds": 283,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "kGn91jr9MJY",
+      "title": "Towa song list 3/4  M~R    Link to original stream【常闇トワ】【ホロライブ】【CUTOWA】【hololive】【Tokoyami Towa】",
+      "channel_name": "some",
+      "published_at": null,
+      "duration_seconds": 85,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "nsMMdMO2Pdo",
+      "title": "【Hololive中文/ENG SUB】Just a normal broken Towa oji sama/只是個日常壞掉的永遠大叔大人 Towa sama【常闇トワ】",
+      "channel_name": "カイ翻譯 / Kai Translation",
+      "published_at": null,
+      "duration_seconds": 183,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b090",
+  "source_generated_at": "2026-12-14T11:58:00Z"
+}

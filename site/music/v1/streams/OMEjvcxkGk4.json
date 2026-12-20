@@ -1,0 +1,206 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "OMEjvcxkGk4",
+  "channel_id": "UCp6993wxpyDPHUpavwDFqgg",
+  "channel_name": "Tokino Sora",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【Song/歌枠】アプリでいろいろ歌っていこう～！！【#ときのそら生放送 】",
+  "published_at": "2023-04-15T09:26:48Z",
+  "duration_seconds": 4691,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Tokino Sora"
+  ],
+  "stream_summary_zh_tw": "ときのそら首次使用 JOYSOUND 音源提供的卡拉OK App 進行歌回，曲風橫跨 Vocaloid、昭和歌謠、懷舊 J-POP 與動畫歌曲共 10 首，並對導唱旋律與和聲功能讚不絕口。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_1fa9fdfb78",
+      "start_seconds": 470,
+      "end_seconds": 715,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "愛言葉Ⅲ",
+      "title_canonical": "愛言葉Ⅲ",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_bbd82137e8",
+      "start_seconds": 970,
+      "end_seconds": 1195,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "踊り子",
+      "title_canonical": "踊り子",
+      "original_artist": "村下孝蔵",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_2a5c867c50",
+      "start_seconds": 1315,
+      "end_seconds": 1590,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "会いたくて 会いたくて",
+      "title_canonical": "会いたくて 会いたくて",
+      "original_artist": "西野カナ",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_96714bb3ec",
+      "start_seconds": 1795,
+      "end_seconds": 2060,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "明日への扉",
+      "title_canonical": "明日への扉",
+      "original_artist": "I WiSH",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_b8d1bac5b9",
+      "start_seconds": 2285,
+      "end_seconds": 2525,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Butter-Fly",
+      "title_canonical": "Butter-Fly",
+      "original_artist": "和田光司",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_45b3dabea8",
+      "start_seconds": 2823,
+      "end_seconds": 3015,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "異邦人",
+      "title_canonical": "異邦人",
+      "original_artist": "久保田早紀",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_356633fbed",
+      "start_seconds": 3201,
+      "end_seconds": 3375,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "君をのせて",
+      "title_canonical": "君をのせて",
+      "original_artist": "井上あずみ",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_058d803088",
+      "start_seconds": 3572,
+      "end_seconds": 3815,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "神のまにまに",
+      "title_canonical": "神のまにまに",
+      "original_artist": "れるりり",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_bd92482deb",
+      "start_seconds": 4030,
+      "end_seconds": 4155,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "酔いどれ知らず",
+      "title_canonical": "酔いどれ知らず",
+      "original_artist": "Kanaria",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_fbb69f85a0",
+      "start_seconds": 4367,
+      "end_seconds": 4510,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ブリキノダンス",
+      "title_canonical": "ブリキノダンス",
+      "original_artist": "日向電工",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 469,
+      "title_zh_tw": "片頭動畫與卡拉OK App介紹",
+      "summary_zh_tw": "播放開場影片後向觀眾打招呼，因天氣冷穿上連帽衫，並介紹首次使用的 JOYSOUND 音源卡拉OK App。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 4511,
+      "end_seconds": 4691,
+      "title_zh_tw": "收尾感想與未來歌回展望",
+      "summary_zh_tw": "表示使用新 App 能唱許多過去沒機會唱的曲目非常開心，預告未來會多開歌回後向觀眾道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b023",
+  "source_generated_at": "2026-12-14T10:15:00Z"
+}

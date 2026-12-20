@@ -1,0 +1,296 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "ArlJDKtEyu8",
+  "channel_id": "UCdyqAaZDKHXg4Ahi7VENThQ",
+  "channel_name": "Shirogane Noel",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】Let's sing♡月末歌枠🎤1月もありがとう！【白銀ノエル/ホロライブ】",
+  "published_at": "2021-01-31T22:03:50Z",
+  "duration_seconds": 8918,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "白銀ノエル"
+  ],
+  "stream_summary_zh_tw": "白銀ノエル一月底歌回，演唱〈お願いマッスル〉、〈桃源郷エイリアン〉、〈モザイクカケラ〉、〈Ahoy!! 我ら宝鐘海賊団☆〉與〈*〜アスタリスク〜〉等 9 首歌曲，後半段並進行長時間超級留言感謝雜談。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 2,
+  "clip_count": 8,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_607d2c152e",
+      "start_seconds": 223,
+      "end_seconds": 450,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "お願いマッスル",
+      "title_canonical": "お願いマッスル",
+      "original_artist": "紗倉ひびき(ファイルーズあい)・街雄鳴造(石川界人)",
+      "singers": [
+        "白銀ノエル"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_1c6aa883f3",
+      "start_seconds": 690,
+      "end_seconds": 990,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "桃源郷エイリアン",
+      "title_canonical": "桃源郷エイリアン",
+      "original_artist": "serial TV drama",
+      "singers": [
+        "白銀ノエル"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_26cb310c5d",
+      "start_seconds": 1115,
+      "end_seconds": 1288,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "かさぶた",
+      "title_canonical": "かさぶた",
+      "original_artist": "千綿ヒデノリ",
+      "singers": [
+        "白銀ノエル"
+      ],
+      "version_note": "Stopped partway due to audio sync",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_dad026a387",
+      "start_seconds": 1460,
+      "end_seconds": 1695,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "モザイクカケラ",
+      "title_canonical": "モザイクカケラ",
+      "original_artist": "SunSet Swish",
+      "singers": [
+        "白銀ノエル"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_e290d796dd",
+      "start_seconds": 1835,
+      "end_seconds": 2125,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Ahoy!! 我ら宝鐘海賊団☆",
+      "title_canonical": "Ahoy!! 我ら宝鐘海賊団☆",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "白銀ノエル"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_4bdd38ed74",
+      "start_seconds": 2350,
+      "end_seconds": 2600,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "恋愛サーキュレーション",
+      "title_canonical": "恋愛サーキュレーション",
+      "original_artist": "千石撫子(花澤香菜)",
+      "singers": [
+        "白銀ノエル"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_b4ca1417a3",
+      "start_seconds": 2728,
+      "end_seconds": 2932,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "うっせぇわ",
+      "title_canonical": "うっせぇわ",
+      "original_artist": "Ado",
+      "singers": [
+        "白銀ノエル"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "5WPSaJ30e5A",
+          "title": "うっせぇわ合唱【白銀ノエル/角巻わため】",
+          "channel_name": "b",
+          "published_at": null,
+          "duration_seconds": 220,
+          "source_start_seconds": 2728,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_c7f954c903",
+      "start_seconds": 3035,
+      "end_seconds": 3228,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "少女S",
+      "title_canonical": "少女S",
+      "original_artist": "SCANDAL",
+      "singers": [
+        "白銀ノエル"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_47603d9e1d",
+      "start_seconds": 3362,
+      "end_seconds": 3606,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "*〜アスタリスク〜",
+      "title_canonical": "*〜アスタリスク〜",
+      "original_artist": "ORANGE RANGE",
+      "singers": [
+        "白銀ノエル"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 223,
+      "title_zh_tw": "開場問候",
+      "summary_zh_tw": "與觀眾打招呼並調整麥克風與造型。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3606,
+      "end_seconds": 8918,
+      "title_zh_tw": "超級留言感謝雜談",
+      "summary_zh_tw": "演唱結束後逐一朗讀並感謝觀眾的超級留言。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "-dnvT3TCq0c",
+      "title": "【BLEACH 千年血戦篇放送記念】懐かしのブリーチメドレー朗読調で歌ってみたまとめ【ホロライブ 切り抜き 白銀ノエル アスタリスク アフターダーク Roling star マイペース 少女S】",
+      "channel_name": "毎日ホロライブ",
+      "published_at": null,
+      "duration_seconds": 549,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "C5g4X4JPzeo",
+      "title": "ホロライブ 銀魂主題歌メドレー",
+      "channel_name": "ホロライブゲーマーズ【切り抜き】",
+      "published_at": null,
+      "duration_seconds": 3149,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "OVmBX8FVgkE",
+      "title": "宝鐘海賊団",
+      "channel_name": "きりぬきまる",
+      "published_at": null,
+      "duration_seconds": 128,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "U07ZHfo84Wc",
+      "title": "【 Hololive/兔田佩克拉/兎田ぺこら】兔田建設即將加入新的合作夥伴?!【Minecraft】【vtube中文字幕】",
+      "channel_name": "千遙",
+      "published_at": null,
+      "duration_seconds": 190,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "UIjVb1DbzKE",
+      "title": "小5のクソガキからスパチャを貰って若さを羨むも、「ホロライブが青春だから」と語る白銀ノエル【ホロライブ切り抜き】",
+      "channel_name": "ホロライブ速報【切り抜きch】",
+      "published_at": null,
+      "duration_seconds": 149,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "nzoD9yo4S88",
+      "title": "【ホロライブ切り抜き】兎田建設が麵屋に続き牛丼屋がチェーン展開か!?【白銀ノエル/hololive】",
+      "channel_name": "ぺこ抜きチャンネル",
+      "published_at": null,
+      "duration_seconds": 252,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "xOtYaz7SwN4",
+      "title": "【ホロライブ切り抜き】兎田建設に牛丼屋が参入へ 社長が認める【兎田ぺこら/白銀ノエル/hololive】",
+      "channel_name": "ぺこ抜きチャンネル",
+      "published_at": null,
+      "duration_seconds": 266,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b091",
+  "source_generated_at": "2026-12-14T11:45:00Z"
+}

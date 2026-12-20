@@ -1,0 +1,238 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "5hx8m2oRvbg",
+  "channel_id": "UCp6993wxpyDPHUpavwDFqgg",
+  "channel_name": "Tokino Sora",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌/Sign中心に】オリ曲練習枠！～ワンマンライブに向けて～【#ときのそら生放送】",
+  "published_at": "2022-10-26T12:49:52Z",
+  "duration_seconds": 5703,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Tokino Sora"
+  ],
+  "stream_summary_zh_tw": "本場為時乃空為備戰 11 月 19 日個人專場演唱會舉辦的原創曲與應援練習歌回，以新專輯《Sign》收錄曲及經典原創曲為主，邊揮舞螢光棒邊教學手拍與 Call 節奏，共完成 10 次演出練習。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 6,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_baf6a06be2",
+      "start_seconds": 199,
+      "end_seconds": 461,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ユメゾラ☆ファンファーレ",
+      "title_canonical": "ユメゾラ☆ファンファーレ",
+      "original_artist": "ときのそら",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_d636880729",
+      "start_seconds": 817,
+      "end_seconds": 968,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "エレクトリカル・サーフィン",
+      "title_canonical": "エレクトリカル・サーフィン",
+      "original_artist": "ときのそら",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": "1回目・螢光棒動作示範",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_ea15c1ab41",
+      "start_seconds": 1260,
+      "end_seconds": 1505,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ピッとして!マーマレード",
+      "title_canonical": "ピッとして!マーマレード",
+      "original_artist": "ときのそら",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_19f2564b03",
+      "start_seconds": 1873,
+      "end_seconds": 2158,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "そらのとき",
+      "title_canonical": "そらのとき",
+      "original_artist": "ときのそら",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": "1回目",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_19f2564b03",
+      "start_seconds": 2833,
+      "end_seconds": 3115,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "そらのとき",
+      "title_canonical": "そらのとき",
+      "original_artist": "ときのそら",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": "2回目・拍手應援練習",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_6904bead94",
+      "start_seconds": 3402,
+      "end_seconds": 3628,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Dream☆Story",
+      "title_canonical": "Dream☆Story",
+      "original_artist": "ときのそら",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_10bb522d28",
+      "start_seconds": 3830,
+      "end_seconds": 4005,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "メアリースイート",
+      "title_canonical": "メアリースイート",
+      "original_artist": "ときのそら",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_14e2455062",
+      "start_seconds": 4377,
+      "end_seconds": 4586,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ぐるぐる・ラブストーリー",
+      "title_canonical": "ぐるぐる・ラブストーリー",
+      "original_artist": "ときのそら",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_d636880729",
+      "start_seconds": 4770,
+      "end_seconds": 4915,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "エレクトリカル・サーフィン",
+      "title_canonical": "エレクトリカル・サーフィン",
+      "original_artist": "ときのそら",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": "2回目・應援複習",
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_19f2564b03",
+      "start_seconds": 4972,
+      "end_seconds": 5255,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "そらのとき",
+      "title_canonical": "そらのとき",
+      "original_artist": "ときのそら",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": "3回目・應援複習",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 101,
+      "end_seconds": 198,
+      "title_zh_tw": "開場問候與 MV 宣傳",
+      "summary_zh_tw": "向觀眾打招呼，提到前一天剛公開的新歌 MV，並以該曲作為開場。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 461,
+      "end_seconds": 816,
+      "title_zh_tw": "螢光棒配色與應援動作教學",
+      "summary_zh_tw": "展示主色與副色螢光棒，並示範專場演唱會上希望觀眾搭配的揮棒節奏與手勢。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1680,
+      "end_seconds": 1872,
+      "title_zh_tw": "特別嘉賓廣瀨香美介紹",
+      "summary_zh_tw": "介紹作曲家廣瀨香美將擔任專場午晚兩場的特別嘉賓，鼓勵觀眾購票參與。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2158,
+      "end_seconds": 2832,
+      "title_zh_tw": "〈そらのとき〉拍手節奏逐段拆解",
+      "summary_zh_tw": "因拍手時機較複雜，逐段放慢說明在無法出聲應援的會場中如何以拍手互動。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 3628,
+      "end_seconds": 3829,
+      "title_zh_tw": "初次演唱〈メアリースイート〉說明",
+      "summary_zh_tw": "介紹柊キライ創作的曲目，請觀眾一起思考合適的應援節奏。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 5255,
+      "end_seconds": 5702,
+      "title_zh_tw": "樂團編制介紹與練習結語",
+      "summary_zh_tw": "說明專場將採現場樂團伴奏且午晚場歌單不同，感謝觀眾一同練習。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b036",
+  "source_generated_at": "2026-12-14T06:05:00Z"
+}

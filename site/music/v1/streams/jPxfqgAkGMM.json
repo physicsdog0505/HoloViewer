@@ -1,0 +1,190 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "jPxfqgAkGMM",
+  "channel_id": "UCK9V2B22uJYu3N7eR_BT9QA",
+  "channel_name": "Omaru Polka",
+  "group": "JP",
+  "member_status": "active",
+  "title": "ごめん、歌います【ホロライブ/尾丸ポルカ】",
+  "published_at": "2020-10-14T00:05:14Z",
+  "duration_seconds": 2720,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "尾丸ポルカ"
+  ],
+  "stream_summary_zh_tw": "尾丸波爾卡緊湊暢快的深夜突擊歌回，在約46分鐘內一口氣連唱9首人氣動畫與Vocaloid經典曲目，節奏明快且情緒高昂。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_c91d54abf6",
+      "start_seconds": 175,
+      "end_seconds": 395,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Unmei♪wa♪Endless!",
+      "title_canonical": "Unmei♪wa♪Endless!",
+      "original_artist": "放課後ティータイム",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_f0b6fee392",
+      "start_seconds": 401,
+      "end_seconds": 680,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハッピーサマーウェディング",
+      "title_canonical": "ハッピーサマーウェディング",
+      "original_artist": "モーニング娘。",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_8ba2729f1e",
+      "start_seconds": 684,
+      "end_seconds": 910,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "星間飛行",
+      "title_canonical": "星間飛行",
+      "original_artist": "ランカ・リー=中島愛",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_941658bbf3",
+      "start_seconds": 941,
+      "end_seconds": 1218,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ロミオとシンデレラ",
+      "title_canonical": "ロミオとシンデレラ",
+      "original_artist": "doriko",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_e13eed8899",
+      "start_seconds": 1262,
+      "end_seconds": 1514,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ぴゅあぴゅあはーと",
+      "title_canonical": "ぴゅあぴゅあはーと",
+      "original_artist": "放課後ティータイム",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_268dfd1fcb",
+      "start_seconds": 1569,
+      "end_seconds": 1814,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "もってけ!セーラーふく",
+      "title_canonical": "もってけ!セーラーふく",
+      "original_artist": "泉こなた(CV.平野綾)、柊かがみ(CV.加藤英美里)、柊つかさ(CV.福原香織)、高良みゆき(CV.遠藤綾)",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_a3bffa7d2a",
+      "start_seconds": 1833,
+      "end_seconds": 2100,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "コネクト",
+      "title_canonical": "コネクト",
+      "original_artist": "ClariS",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_d1bce572dc",
+      "start_seconds": 2142,
+      "end_seconds": 2375,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Snow halation",
+      "title_canonical": "Snow halation",
+      "original_artist": "μ's",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_89655055d1",
+      "start_seconds": 2381,
+      "end_seconds": 2660,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "創聖のアクエリオン",
+      "title_canonical": "創聖のアクエリオン",
+      "original_artist": "AKINO",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 175,
+      "title_zh_tw": "突擊開唱前導",
+      "summary_zh_tw": "尾丸波爾卡迅速進入狀態並預告即將連唱多首歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 2660,
+      "end_seconds": 2720,
+      "title_zh_tw": "簡短道別收尾",
+      "summary_zh_tw": "唱完壓軸曲《創聖的亞庫艾里翁》後俐落向觀眾道謝並結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b102",
+  "source_generated_at": "2026-12-14T12:01:12Z"
+}

@@ -1,0 +1,366 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "WJWg8kGKoP0",
+  "channel_id": "UC1DCedRgGHBdm81E1llLhOQ",
+  "channel_name": "Usada Pekora",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【#兎田ぺこら7周年記念LIVE】7周年3D LIVE！NewOutfit BONUS!!【ホロライブ/兎田ぺこら】",
+  "published_at": "2026-07-17T13:07:52Z",
+  "duration_seconds": 3836,
+  "category": "music_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Usada Pekora",
+    "Ookami Mio",
+    "Houshou Marine",
+    "AZKi",
+    "Elizabeth Rose Bloodflame",
+    "Nerissa Ravencroft",
+    "Shiranui Flare",
+    "Koseki Bijou",
+    "Mori Calliope",
+    "Shirogane Noel",
+    "Kikirara Vivi",
+    "Isaki Riona",
+    "Oozora Subaru",
+    "Nakiri Ayame",
+    "Kazama Iroha",
+    "Omaru Polka"
+  ],
+  "stream_summary_zh_tw": "本場為兎田ぺこら 7 週年紀念 3D Live，延續廣受歡迎的「柏青哥老虎機 Live」第 3 彈主題，收錄多首柏青哥與動畫熱血名曲，並邀請高達 15 位 Hololive JP 與 EN 成員輪番登場共演。尾聲也介紹了 7 週年紀念周邊，並預告隨後的會員限定安可場。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 3,
+  "clip_count": 9,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_06297c033d",
+      "start_seconds": 494,
+      "end_seconds": 750,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "私バージョンアップ！",
+      "title_canonical": "私バージョンアップ！",
+      "original_artist": "UEサウンドチーム",
+      "singers": [
+        "Usada Pekora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_d2b948db26",
+      "start_seconds": 904,
+      "end_seconds": 1120,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "DESTINY STAR",
+      "title_canonical": "DESTINY STAR",
+      "original_artist": "谷村奈南",
+      "singers": [
+        "Usada Pekora",
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_4d530b82a1",
+      "start_seconds": 1169,
+      "end_seconds": 1390,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "WILD EYES",
+      "title_canonical": "WILD EYES",
+      "original_artist": "水樹奈々",
+      "singers": [
+        "Usada Pekora",
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_a454da241e",
+      "start_seconds": 1468,
+      "end_seconds": 1790,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "RE:I AM",
+      "title_canonical": "RE:I AM",
+      "original_artist": "Aimer",
+      "singers": [
+        "Usada Pekora",
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_5e8b7d2766",
+      "start_seconds": 1870,
+      "end_seconds": 2045,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Breakout",
+      "title_canonical": "Breakout",
+      "original_artist": "Yamasa Sound Team / project G.E.サウンドチーム",
+      "singers": [
+        "Usada Pekora",
+        "Elizabeth Rose Bloodflame",
+        "Nerissa Ravencroft"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_de6c49a00a",
+      "start_seconds": 2132,
+      "end_seconds": 2360,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "革命デュアリズム",
+      "title_canonical": "革命デュアリズム",
+      "original_artist": "水樹奈々 × T.M.Revolution",
+      "singers": [
+        "Usada Pekora",
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_734a1aab18",
+      "start_seconds": 2440,
+      "end_seconds": 2630,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Red fraction",
+      "title_canonical": "Red fraction",
+      "original_artist": "MELL",
+      "singers": [
+        "Usada Pekora",
+        "Koseki Bijou",
+        "Mori Calliope"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_506d375e20",
+      "start_seconds": 2745,
+      "end_seconds": 2925,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "重力シンパシー",
+      "title_canonical": "重力シンパシー",
+      "original_artist": "AKB48 (チームサプライズ)",
+      "singers": [
+        "Usada Pekora",
+        "Shirogane Noel",
+        "Kikirara Vivi",
+        "Isaki Riona",
+        "Oozora Subaru"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "5JEUDm9D9sg",
+          "title": "昨天兔子演唱會上,這首AKB48的神曲有多讓觀眾們感動...!#shorts #short",
+          "channel_name": "秋元カイ",
+          "published_at": null,
+          "duration_seconds": 43,
+          "source_start_seconds": 2745,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_dcd46ffefc",
+      "start_seconds": 2971,
+      "end_seconds": 3260,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "乙女フェスティバル",
+      "title_canonical": "乙女フェスティバル",
+      "original_artist": "CR熱響！乙女フェスティバル",
+      "singers": [
+        "Usada Pekora",
+        "Nakiri Ayame",
+        "Kazama Iroha",
+        "Omaru Polka",
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_9b4e7bd309",
+      "start_seconds": 3411,
+      "end_seconds": 3625,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "RADIANT FORCE",
+      "title_canonical": "RADIANT FORCE",
+      "original_artist": "立花響×風鳴翼×雪音クリス (CV: 悠木碧×水樹奈々×高垣彩陽)",
+      "singers": [
+        "Usada Pekora",
+        "Kazama Iroha",
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 247,
+      "end_seconds": 405,
+      "title_zh_tw": "柏青哥店員風開場問候與 7 週年周邊預告",
+      "summary_zh_tw": "兎田ぺこら以柏青哥店員口吻熱情開場，並搶先介紹壓克力立牌、隨機鑰匙圈、親筆字 T-shirt 與運動外套等 7 週年紀念周邊。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 763,
+      "end_seconds": 845,
+      "title_zh_tw": "首曲感言與「7 週年柏青哥老虎機 Live 第 3 彈」宣言",
+      "summary_zh_tw": "感謝大家收看並說明因為是 7 週年（Lucky 7），所以決定再次舉辦柏青哥老虎機主題 Live，隨後進入來賓演出橋段。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 3670,
+      "end_seconds": 3835,
+      "title_zh_tw": "謝幕致詞、會員限定安可預告與周邊再介紹",
+      "summary_zh_tw": "感謝觀眾收看 7 週年紀念 Live，預告稍後的會員限定新衣裝安可場，並再次詳細介紹 7 週年紀念周邊與親簽特典。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "DjSCwrIyFLA",
+      "title": "兎田ぺこら7周年記念LIVEに隠されていた『パチンコ&スロット演出』全12機種21演出元ネタまとめ①【ホロライブ切り抜き/兎田ぺこら】",
+      "channel_name": "ホロライブ切り抜きSAI【Vtuber切り抜き】",
+      "published_at": null,
+      "duration_seconds": 153,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "NtjBaq3Koqs",
+      "title": "여긴 우리 구역이다 그래 당장 꺼져",
+      "channel_name": "약돌 Yakdol",
+      "published_at": null,
+      "duration_seconds": 153,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "RFoSKPCaXWU",
+      "title": "兎田ぺこら7周年記念LIVEに隠されていた『パチンコ&スロット演出』全12機種21演出元ネタまとめ②【ホロライブ切り抜き/兎田ぺこら】",
+      "channel_name": "ホロライブ切り抜きSAI【Vtuber切り抜き】",
+      "published_at": null,
+      "duration_seconds": 162,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "T_cpthKeX_I",
+      "title": "ユニコーンガンダム&シナンジュがやって来た!ぺこみこは可能性の獣になれるか?ボイス、BGM、お台場ユニコーン変形、一周付き【ホロライブ切り抜き/さくらみこ/兎田ぺこら/ソウルキャリバー6/ガンダム】",
+      "channel_name": "のんびりホロぴっく【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 620,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ZgGUyDKUb4g",
+      "title": "兎田ぺこら7周年記念LIVEに隠されていた『パチンコ&スロット演出』全12機種21演出元ネタまとめ③【ホロライブ切り抜き/兎田ぺこら】",
+      "channel_name": "ホロライブ切り抜きSAI【Vtuber切り抜き】",
+      "published_at": null,
+      "duration_seconds": 161,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "mR7KLJJpPSg",
+      "title": "兎田ぺこら7周年記念LIVEに隠されていた『パチンコ&スロット演出』全12機種21演出元ネタまとめ④【ホロライブ切り抜き/兎田ぺこら】",
+      "channel_name": "ホロライブ切り抜きSAI【Vtuber切り抜き】",
+      "published_at": null,
+      "duration_seconds": 92,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "rCsGxaF2sUQ",
+      "title": "Nerissa and Liz doing their usual Thing while Pekora is just watching silently",
+      "channel_name": "Sena Clips -【HoloEN Bloodraven & Friends】",
+      "published_at": null,
+      "duration_seconds": 42,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "tuJeCelfBB0",
+      "title": "【※元ネタまとめ】兎田ぺこら7周年記念LIVEに隠されていた『パチンコ&スロット演出(全12機種21演出)』の元ネタを一挙解説【ホロライブ切り抜き/兎田ぺこら】",
+      "channel_name": "ホロライブ切り抜きSAI【Vtuber切り抜き】",
+      "published_at": null,
+      "duration_seconds": 573,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w1-b008",
+  "source_generated_at": "2026-12-13T17:15:00Z"
+}

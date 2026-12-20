@@ -1,0 +1,307 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "c-1fRm62oQo",
+  "channel_id": "UCYz_5n-uDuChHtLo7My1HnQ",
+  "channel_name": "Kureiji Ollie",
+  "group": "ID",
+  "member_status": "active",
+  "title": "【GUERILLA #iollie】KARAOKE TAPI MABOK BOBA【Hololive Indonesia 2nd Gen】",
+  "published_at": "2023-02-20T12:10:05Z",
+  "duration_seconds": 6924,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Kureiji Ollie",
+    "Airani Iofifteen"
+  ],
+  "stream_summary_zh_tw": "Kureiji Ollie 與 Airani Iofifteen 突襲舉辦線下雙人連動歌回，一邊喝著珍奶一邊玩音效板與變聲器，歡樂合唱多首《Love Live!》、Vocaloid、動畫經典與《id:entity voices》印尼語及日語雙版本，中後段更即興挑戰改編英文歌詞，最後以《香水》畫下句點。",
+  "track_count": 14,
+  "playable_track_count": 14,
+  "talk_chapter_count": 3,
+  "clip_count": 1,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_1ce18fa1ee",
+      "start_seconds": 345,
+      "end_seconds": 615,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Angelic Angel",
+      "title_canonical": "Angelic Angel",
+      "original_artist": "μ's",
+      "singers": [
+        "Kureiji Ollie",
+        "Airani Iofifteen"
+      ],
+      "version_note": "搭配變聲器音效歡樂合唱",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_389ee25c3f",
+      "start_seconds": 750,
+      "end_seconds": 1005,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "僕らは今のなかで",
+      "title_canonical": "僕らは今のなかで",
+      "original_artist": "μ's",
+      "singers": [
+        "Kureiji Ollie",
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_26ba2fbdfe",
+      "start_seconds": 1110,
+      "end_seconds": 1375,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ユメノトビラ",
+      "title_canonical": "ユメノトビラ",
+      "original_artist": "μ's",
+      "singers": [
+        "Kureiji Ollie",
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_8a5e43cc63",
+      "start_seconds": 1435,
+      "end_seconds": 1640,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "カタオモイ",
+      "title_canonical": "カタオモイ",
+      "original_artist": "Aimer",
+      "singers": [
+        "Kureiji Ollie",
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_36296c25d3",
+      "start_seconds": 1740,
+      "end_seconds": 2225,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "メルト",
+      "title_canonical": "メルト",
+      "original_artist": "supercell feat. 初音ミク",
+      "singers": [
+        "Kureiji Ollie",
+        "Airani Iofifteen"
+      ],
+      "version_note": "首次嘗試因音高偏高於中途重來，隨後於 33:28 重新完整演唱",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_825b6a2219",
+      "start_seconds": 2285,
+      "end_seconds": 2495,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "からくりピエロ",
+      "title_canonical": "からくりピエロ",
+      "original_artist": "40mP feat. 初音ミク",
+      "singers": [
+        "Kureiji Ollie",
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_30fcce08ce",
+      "start_seconds": 2740,
+      "end_seconds": 2985,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "I'm Your Treasure Box ＊あなたは マリンせんちょうを たからばこからみつけた。",
+      "title_canonical": "I'm Your Treasure Box ＊あなたは マリンせんちょうを たからばこからみつけた。",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "Kureiji Ollie",
+        "Airani Iofifteen"
+      ],
+      "version_note": "Ollie 主唱、Iofifteen 負責間奏與氣音和聲",
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_4213352b67",
+      "start_seconds": 3175,
+      "end_seconds": 3350,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ハッピーシンセサイザ",
+      "title_canonical": "ハッピーシンセサイザ",
+      "original_artist": "EasyPop feat. 巡音ルカ・GUMI",
+      "singers": [
+        "Kureiji Ollie",
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_e51e494640",
+      "start_seconds": 3475,
+      "end_seconds": 3715,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "This game",
+      "title_canonical": "This game",
+      "original_artist": "鈴木このみ",
+      "singers": [
+        "Kureiji Ollie",
+        "Airani Iofifteen"
+      ],
+      "version_note": "包含主歌與副歌段，後段因忘詞於 61:55 中斷",
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_ef1530af20",
+      "start_seconds": 3815,
+      "end_seconds": 4050,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "START:DASH!!",
+      "title_canonical": "START:DASH!!",
+      "original_artist": "μ's",
+      "singers": [
+        "Kureiji Ollie",
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_f8d541bb75",
+      "start_seconds": 4140,
+      "end_seconds": 4440,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "id:entity voices (Indonesian ver.)",
+      "title_canonical": "id:entity voices",
+      "original_artist": "hololive Indonesia",
+      "singers": [
+        "Kureiji Ollie",
+        "Airani Iofifteen"
+      ],
+      "version_note": "印尼語原版合唱",
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_f8d541bb75",
+      "start_seconds": 4515,
+      "end_seconds": 4745,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "id:entity voices (Japanese ver.)",
+      "title_canonical": "id:entity voices",
+      "original_artist": "hololive Indonesia",
+      "singers": [
+        "Kureiji Ollie",
+        "Airani Iofifteen"
+      ],
+      "version_note": "日語版合唱",
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_a969969e10",
+      "start_seconds": 5750,
+      "end_seconds": 5940,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "シュガーソングとビターステップ",
+      "title_canonical": "シュガーソングとビターステップ",
+      "original_artist": "UNISON SQUARE GARDEN",
+      "singers": [
+        "Kureiji Ollie",
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_a4876d4897",
+      "start_seconds": 6680,
+      "end_seconds": 6895,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "香水",
+      "title_canonical": "香水",
+      "original_artist": "瑛人",
+      "singers": [
+        "Kureiji Ollie",
+        "Airani Iofifteen"
+      ],
+      "version_note": "108:20 左右先試唱一段後，於 111:20 正式完整合唱至結尾",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 345,
+      "title_zh_tw": "線下突襲開場與音效板測試",
+      "summary_zh_tw": "兩人測試音效板與變聲器效果，在歡鬧的氣氛中決定第一首歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 4750,
+      "end_seconds": 5610,
+      "title_zh_tw": "《id:entity voices》英文歌詞即興創作",
+      "summary_zh_tw": "唱完印尼語與日語版後，兩人現場接力填詞並試唱英文改編段落。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 5940,
+      "end_seconds": 6680,
+      "title_zh_tw": "選曲討論與近況閒聊",
+      "summary_zh_tw": "討論彼此熟悉的日文流行曲並試唱片段，最後選定《香水》作為壓軸。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "bWU6WruG5S8",
+      "title": "sexy sneezes",
+      "channel_name": "Karl's Clips",
+      "published_at": null,
+      "duration_seconds": 18,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b026",
+  "source_generated_at": "2026-12-14T10:50:00Z"
+}

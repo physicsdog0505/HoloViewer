@@ -1,0 +1,549 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "oikyA7Mwm-Y",
+  "channel_id": "UChAnqc_AY5_I3Px5dig3X1Q",
+  "channel_name": "Inugami Korone",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【LIVE前夜祭】しばきあげ歌枠パンチング☆",
+  "published_at": "2020-12-20T17:39:36Z",
+  "duration_seconds": 8490,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Inugami Korone"
+  ],
+  "stream_summary_zh_tw": "戌神沁音於演唱會前夜祭舉辦的熱血歌回，網羅懷舊昭和動畫歌、流行金曲與偶像動畫歌曲共 17 首，尾段進行長篇遊戲與雜談閒聊。",
+  "track_count": 17,
+  "playable_track_count": 17,
+  "talk_chapter_count": 1,
+  "clip_count": 18,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_0b736f28bb",
+      "start_seconds": 448,
+      "end_seconds": 605,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "きてよパーマン / 三輪勝恵",
+      "title_canonical": "きてよパーマン",
+      "original_artist": "三輪勝恵",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_a55f43588d",
+      "start_seconds": 650,
+      "end_seconds": 735,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハム太郎とっとこうた / ハムちゃんず",
+      "title_canonical": "ハム太郎とっとこうた",
+      "original_artist": "ハムちゃんず",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_530bbb85e1",
+      "start_seconds": 917,
+      "end_seconds": 1063,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "とべ!グレンダイザー / ささきいさお",
+      "title_canonical": "とべ!グレンダイザー",
+      "original_artist": "ささきいさお",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_a4876d4897",
+      "start_seconds": 1366,
+      "end_seconds": 1612,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "香水 / 瑛人",
+      "title_canonical": "香水",
+      "original_artist": "瑛人",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "ffj9fpFDBo8",
+          "title": "Small Compilation of Kousui Versions [Hololive/EN Subbed]",
+          "channel_name": "IonXepH",
+          "published_at": null,
+          "duration_seconds": 340,
+          "source_start_seconds": 1366,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_fb5f9d8e64",
+      "start_seconds": 1734,
+      "end_seconds": 1890,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ラムのラブソング / 松谷祐子",
+      "title_canonical": "ラムのラブソング",
+      "original_artist": "松谷祐子",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_8c199ca2c2",
+      "start_seconds": 2015,
+      "end_seconds": 2267,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シルエット / KANA-BOON",
+      "title_canonical": "シルエット",
+      "original_artist": "KANA-BOON",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "KQ9v7k6U7Ss",
+          "title": "Korone Sings Naruto Opening 2, \"Haruka Kanata\" [romaji lyrics/hololive]",
+          "channel_name": "JShay Translations (ジェイ・シェイ)",
+          "published_at": null,
+          "duration_seconds": 277,
+          "source_start_seconds": 2015,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_aed98194d8",
+      "start_seconds": 2426,
+      "end_seconds": 2690,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "白日 / King Gnu",
+      "title_canonical": "白日",
+      "original_artist": "King Gnu",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_4b94a2869a",
+      "start_seconds": 2918,
+      "end_seconds": 3135,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ゲラゲラポーのうた / キング・クリームソーダ",
+      "title_canonical": "ゲラゲラポーのうた",
+      "original_artist": "キング・クリームソーダ",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_37aaa935f1",
+      "start_seconds": 3266,
+      "end_seconds": 3526,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "月のワルツ / 諫山実生",
+      "title_canonical": "月のワルツ",
+      "original_artist": "諫山実生",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_df6422225b",
+      "start_seconds": 3710,
+      "end_seconds": 3960,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "unravel / TK from 凛として時雨",
+      "title_canonical": "unravel",
+      "original_artist": "TK from 凛として時雨",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "4fgm6Re0x4s",
+          "title": "Unravel 【叫びあり】【戌神沁音】",
+          "channel_name": "b",
+          "published_at": null,
+          "duration_seconds": 241,
+          "source_start_seconds": 3710,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "grprIqAavO0",
+          "title": "【戌神ころね】Unravel【vtuber歌枠】",
+          "channel_name": "島灰",
+          "published_at": null,
+          "duration_seconds": 238,
+          "source_start_seconds": 3710,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_ec60bc1d84",
+      "start_seconds": 4104,
+      "end_seconds": 4326,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Believe / Folder5",
+      "title_canonical": "Believe",
+      "original_artist": "Folder5",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_59bc619989",
+      "start_seconds": 4462,
+      "end_seconds": 4710,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "撲殺天使ドクロちゃん / 千葉紗子",
+      "title_canonical": "撲殺天使ドクロちゃん",
+      "original_artist": "千葉紗子",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_01bd7ba551",
+      "start_seconds": 4855,
+      "end_seconds": 5087,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ねない ねない ねない / ザ・カスタネッツ",
+      "title_canonical": "ねない ねない ねない",
+      "original_artist": "ザ・カスタネッツ",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_5a2c63ecbb",
+      "start_seconds": 5263,
+      "end_seconds": 5542,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夜に駆ける / YOASOBI",
+      "title_canonical": "夜に駆ける",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_2c4da3a778",
+      "start_seconds": 5684,
+      "end_seconds": 5924,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Don't say \"lazy\" / 桜高軽音部",
+      "title_canonical": "Don't say \"lazy\"",
+      "original_artist": "桜高軽音部",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_a47aaf4c29",
+      "start_seconds": 6132,
+      "end_seconds": 6420,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "SUNNY DAY SONG / μ's",
+      "title_canonical": "SUNNY DAY SONG",
+      "original_artist": "μ's",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "NO6nl0FiR9s",
+          "title": "【戌神ころね】一同起舞吧! SUNNY DAY SONG 【vtuber歌枠/中文字幕】",
+          "channel_name": "島灰",
+          "published_at": null,
+          "duration_seconds": 280,
+          "source_start_seconds": 6132,
+          "attach_type": "track",
+          "track_index": 16,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_4536c46a54",
+      "start_seconds": 7099,
+      "end_seconds": 7366,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "僕たちはひとつの光 / μ's",
+      "title_canonical": "僕たちはひとつの光",
+      "original_artist": "μ's",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 7380,
+      "end_seconds": 8421,
+      "title_zh_tw": "長篇雜談與遊戲話題",
+      "summary_zh_tw": "結束歌唱後與觀眾暢聊勇者鬥惡龍 Rivals、卡牌遊戲與恐怖小段子直到結尾。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "-CU9E9yw2iQ",
+      "title": "【ホロライブ切り抜き】なんかいい感じの香水【戌神ころね/歌枠/雑炊】",
+      "channel_name": "ホロライブ切り抜き/ホロ切り",
+      "published_at": null,
+      "duration_seconds": 256,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "2LksN8juylY",
+      "title": "ホロライブ 2000年代ジャンプアニソンメドレー",
+      "channel_name": "ホロライブゲーマーズ【切り抜き】",
+      "published_at": null,
+      "duration_seconds": 6765,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "A_XW0hshSNo",
+      "title": "【MAD】欲望を抑えることも大事。",
+      "channel_name": "激レア倉庫",
+      "published_at": null,
+      "duration_seconds": 359,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "DFJfQfcHyZs",
+      "title": "ころさんが歌う『香水』がもはや新曲【戌神ころね】【歌枠切り抜き】",
+      "channel_name": "ビーバー【Vtuber切り抜き】",
+      "published_at": null,
+      "duration_seconds": 249,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Hx41zWUZwMU",
+      "title": "唱了「香水」意外發現沁音是作曲天才!?【戌神沁音】",
+      "channel_name": "Rasa mia",
+      "published_at": null,
+      "duration_seconds": 375,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "O6yoocDYZ00",
+      "title": "【12/20】ホロライブの昨日の見所まとめてみました【桐生ココ・大空スバル・白銀ノエル・兎田ぺこら・常闇トワ・さくらみこ・夏色まつり・天音かなた・百鬼あやめ・角巻わため・湊あくあ/ホロライブ切り抜き】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 809,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "VmCoUE9EOLU",
+      "title": "【ホロライブ】戌神ころね切り抜き総集編【2020年12月第4週目】",
+      "channel_name": "にじさんじ・ホロライブ切り抜き",
+      "published_at": null,
+      "duration_seconds": 517,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Z0RjvFGQyYE",
+      "title": "Korone Teaches you Japanese in...【Japanese Study Time!】 [ENG]",
+      "channel_name": "CMT",
+      "published_at": null,
+      "duration_seconds": 224,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "pKc5IrF1EkM",
+      "title": "沁音說了對自己唱歌聲音的看法and沁音my melody模仿show",
+      "channel_name": "Korone推hololive烤肉",
+      "published_at": null,
+      "duration_seconds": 129,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "rLVUrkfAE3g",
+      "title": "[戌神沁音]聽完回不去!!Korone牌香水",
+      "channel_name": "KE Ch.",
+      "published_at": null,
+      "duration_seconds": 257,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ucHd597YDXE",
+      "title": "【ライブ直前】各ホロメンの心境とエモい話【兎田ぺこら/湊あくあ/宝鐘マリン/白銀ノエル/夏色まつり/百鬼あやめ/戌神ころね/白上フブキ/天音かなた/角巻わため/桐生ココ/ホロライブ/切り抜き】",
+      "channel_name": "ホロライブ研究所 / ホロライブ切り抜き",
+      "published_at": null,
+      "duration_seconds": 907,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "uryRIFthxiw",
+      "title": "Korone teaches her viewers the Japanese word “Shiwasu.\"",
+      "channel_name": "Hololive in English and Japanese",
+      "published_at": null,
+      "duration_seconds": 165,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "zsqtTFxARfU",
+      "title": "戌神ころねのサビしか知らない「香水」が、笑ってしまう程、芸術的すぎた!!",
+      "channel_name": "ドラレコ速報",
+      "published_at": null,
+      "duration_seconds": 283,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b095",
+  "source_generated_at": "2026-12-14T12:20:00Z"
+}

@@ -1,0 +1,266 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "ZQpuEj40_8Q",
+  "channel_id": "UCDqI2jOz0weumE8s7paEk6g",
+  "channel_name": "Robocosan",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【5周年記念】お祝い最前線🎉晩酌カラオケでおめろぼー！！【ロボ子さん /ホロライブ】",
+  "published_at": "2023-03-03T17:39:18Z",
+  "duration_seconds": 9096,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Robocosan"
+  ],
+  "stream_summary_zh_tw": "蘿蔔子出道五週年紀念晚酌卡拉 OK 直播。前半段邊喝熱茶調酒邊與觀眾乾杯雜談，回顧五年活動點滴與過去打工、自己剪頭髮的趣事，隨後拿起手麥與螢光棒演唱 7 首歌曲（包含〈東京フラッシュ〉、〈創聖のアクエリオン〉、〈ようこそジャパリパークへ〉、〈食虫植物〉、個人原創曲〈社畜の歌〉、〈夜に駆ける〉與〈ココロオドル〉）；後半段切換「亂髮（ボサ髪）」造型進行超過一小時的 Super Chat 感謝與長篇雜談。",
+  "track_count": 7,
+  "playable_track_count": 7,
+  "talk_chapter_count": 4,
+  "clip_count": 7,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_195f0ffeb0",
+      "start_seconds": 2330,
+      "end_seconds": 2571,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "東京フラッシュ",
+      "title_canonical": "東京フラッシュ",
+      "original_artist": "Vaundy",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_89655055d1",
+      "start_seconds": 3060,
+      "end_seconds": 3337,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "創聖のアクエリオン",
+      "title_canonical": "創聖のアクエリオン",
+      "original_artist": "AKINO",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_ad03dec962",
+      "start_seconds": 3690,
+      "end_seconds": 3894,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ようこそジャパリパークへ",
+      "title_canonical": "ようこそジャパリパークへ",
+      "original_artist": "どうぶつビスケッツ×PPP",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_459706bf5c",
+      "start_seconds": 4095,
+      "end_seconds": 4242,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "食虫植物",
+      "title_canonical": "食虫植物",
+      "original_artist": "理芽",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_b82bc4c62a",
+      "start_seconds": 4575,
+      "end_seconds": 4675,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "社畜の歌",
+      "title_canonical": "社畜の歌",
+      "original_artist": "ロボ子さん feat. K's",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_5a2c63ecbb",
+      "start_seconds": 5000,
+      "end_seconds": 5254,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夜に駆ける",
+      "title_canonical": "夜に駆ける",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_702100aa02",
+      "start_seconds": 5340,
+      "end_seconds": 5590,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ココロオドル",
+      "title_canonical": "ココロオドル",
+      "original_artist": "nobodyknows+",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 295,
+      "end_seconds": 2330,
+      "title_zh_tw": "五週年乾杯與長篇晚酌雜談",
+      "summary_zh_tw": "慶祝五週年與觀眾乾杯，歷經短暫畫面凍結後，暢談初飲酒回憶、住家附近打工往事、曾因打結自己剪掉後腦勺頭髮的趣聞，以及展示螢光棒與手麥道具。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 2571,
+      "end_seconds": 3060,
+      "title_zh_tw": "酒意微醺互動與續杯閒聊",
+      "summary_zh_tw": "笑稱唱〈東京フラッシュ〉時意外散發成熟魅力，起身拿第三杯熱調酒並繼續五週年微醺互動。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 4242,
+      "end_seconds": 4575,
+      "title_zh_tw": "洗手間離席與〈社畜の歌〉介紹",
+      "summary_zh_tw": "短暫離席去洗手間，回來後介紹自己過去創作的原創曲〈社畜の歌〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 5590,
+      "end_seconds": 9090,
+      "title_zh_tw": "亂髮造型切換、Super Chat 感謝與夢境雜談",
+      "summary_zh_tw": "結束歌唱環節並預告隔日新髮型揭曉，切換「亂髮（ボサ髪）」造型唸讀 Super Chat，分享夢到被施咒的奇特夢境、醫療系轉生漫畫、特戰英豪觀賽與寵物近況後道別。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "0XEt6jhP_24",
+      "title": "뭐야 섹시한 로보코 돌려줘요",
+      "channel_name": "레잔의 홀로클립",
+      "published_at": null,
+      "duration_seconds": 77,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "2iAoHvNHUf4",
+      "title": "【3/3】ホロライブの昨日の見所まとめてみました【常闇トワ・白上フブキ・風真いろは・さくらみこ・アキロゼ・夜空メル・兎田ぺこら・博衣こより・戌神ころね・不知火フレア・ロボ子/ホロライブ切り抜き】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 1426,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "F76c3pEelFI",
+      "title": "Ui mama visits Roboco's stream while imitating Watame, but she immediately gets found out【Hololive】",
+      "channel_name": "さかまた見守る飼育員さん",
+      "published_at": null,
+      "duration_seconds": 55,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "NQwQRBQ0a8E",
+      "title": "Roboco's Thought About Her Original Song, “Song of a Corporate Slave\" [Roboco]",
+      "channel_name": "Steven H",
+      "published_at": null,
+      "duration_seconds": 144,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "dCHrL3Os-kA",
+      "title": "Roboco reveals her new hairstyle that makes her look like Ojousama【Hololive】",
+      "channel_name": "さかまた見守る飼育員さん",
+      "published_at": null,
+      "duration_seconds": 59,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "gQ4fhxobcOM",
+      "title": "蘿蔔子的初配信是4號還是9號?今年紀念日又是在幾號?【蘿蔔子/ロボ子/ROBOCO】【HOLOLIVE中文】",
+      "channel_name": "【時坂】高性能ロボ子烤肉店【復健模式】",
+      "published_at": null,
+      "duration_seconds": 138,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "xfjf9YNWM9A",
+      "title": "整理頭髮很麻煩? 蘿蔔子教你簡單快速的方法...會好看嗎?【ロボ子/蘿蔔子/ROBOCO】【HOLOLIVE中文】",
+      "channel_name": "【時坂】高性能ロボ子烤肉店【復健模式】",
+      "published_at": null,
+      "duration_seconds": 358,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b025",
+  "source_generated_at": "2026-12-14T10:45:00Z"
+}

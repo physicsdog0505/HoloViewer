@@ -1,0 +1,110 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "COCE2eXlkh0",
+  "channel_id": "UCp-5t9SrOQwXMU7iIjQfARg",
+  "channel_name": "Ookami Mio",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【 #ホロライブ歌枠リレー 】１２：２０～ ２番手！歌います！【大神ミオ】",
+  "published_at": "2024-12-25T03:42:20Z",
+  "duration_seconds": 1224,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Ookami Mio"
+  ],
+  "stream_summary_zh_tw": "大神澪於聖誕節參與 hololive 歌枠接力擔任第二棒的直播，在 20 分鐘的精簡時段內帶來〈promise〉、〈DEPARTURES〉與〈魂のルフラン〉三首冬季及動畫經典名曲，並以輕鬆幽默的冬季話題串場，最後順利交棒給下一位成員。",
+  "track_count": 3,
+  "playable_track_count": 3,
+  "talk_chapter_count": 4,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_a786db793c",
+      "start_seconds": 160,
+      "end_seconds": 415,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "promise",
+      "title_canonical": "promise",
+      "original_artist": "広瀬香美",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_44daf04f06",
+      "start_seconds": 504,
+      "end_seconds": 833,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "DEPARTURES",
+      "title_canonical": "DEPARTURES",
+      "original_artist": "globe",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_cfafc2ad9d",
+      "start_seconds": 931,
+      "end_seconds": 1204,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "魂のルフラン",
+      "title_canonical": "魂のルフラン",
+      "original_artist": "高橋洋子",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": null,
+      "title_zh_tw": "開場問候與歌枠接力介紹",
+      "summary_zh_tw": "大神澪以聖誕老人造型向觀眾打招呼，說明接力時間緊湊並揭曉第一首曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 0,
+      "end_seconds": null,
+      "title_zh_tw": "曲間雜談與冬季話題",
+      "summary_zh_tw": "感嘆冬季必聽名曲並聊起想見 Marc Panther 的趣談，準備演唱〈DEPARTURES〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 0,
+      "end_seconds": null,
+      "title_zh_tw": "時間感嘆與壓軸選曲",
+      "summary_zh_tw": "驚呼 20 分鐘過得飛快，決定以〈魂のルフラン〉作為最後一首歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 0,
+      "end_seconds": null,
+      "title_zh_tw": "謝幕與交棒預告",
+      "summary_zh_tw": "感謝觀眾聆聽，並引導大家前往白銀諾艾爾的頻道繼續觀看歌枠接力。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w3-b003",
+  "source_generated_at": "2026-12-14T02:42:00Z"
+}

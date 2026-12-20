@@ -1,0 +1,250 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "dRpN9GjU8I0",
+  "channel_id": "UCp6993wxpyDPHUpavwDFqgg",
+  "channel_name": "Tokino Sora",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【Sing/歌枠】新髪型で歌っていく枠【#ときのそら生放送】",
+  "published_at": "2022-08-08T14:06:24Z",
+  "duration_seconds": 5239,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "ときのそら"
+  ],
+  "stream_summary_zh_tw": "ときのそら以新髮型登場的歌回直播，適逢世界貓之日先演唱〈Happy Meowthday!!〉後，精選多首 2000 至 2005 年間陪伴童年家庭兜風的懷舊日語金曲，並穿插日常雜談與練舞趣事。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 6,
+  "clip_count": 2,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_d203324d88",
+      "start_seconds": 290,
+      "end_seconds": 458,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハッピーニャスデイ",
+      "title_canonical": "Happy Meowthday!!",
+      "original_artist": "ときのそら",
+      "singers": [
+        "ときのそら"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "Y7o-xkP1xEA",
+          "title": "[Vtuber精華]只用了兩個小時就拼死記住了Happy Meowthday舞步的空媽【Hololive中文】(時乃空/ときのそら)",
+          "channel_name": "羽月的行動烤肉攤",
+          "published_at": null,
+          "duration_seconds": 138,
+          "source_start_seconds": 290,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_3220631da0",
+      "start_seconds": 791,
+      "end_seconds": 1053,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "GLAMOROUS SKY",
+      "title_canonical": "GLAMOROUS SKY",
+      "original_artist": "NANA starring MIKA NAKASHIMA",
+      "singers": [
+        "ときのそら"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_40d9c6c3aa",
+      "start_seconds": 1240,
+      "end_seconds": 1476,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Rising Hope",
+      "title_canonical": "Rising Hope",
+      "original_artist": "LiSA",
+      "singers": [
+        "ときのそら"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_fd89b41a7c",
+      "start_seconds": 1652,
+      "end_seconds": 1961,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハナミズキ",
+      "title_canonical": "ハナミズキ",
+      "original_artist": "一青窈",
+      "singers": [
+        "ときのそら"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_46ed5a8beb",
+      "start_seconds": 2304,
+      "end_seconds": 2534,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "さくらんぼ",
+      "title_canonical": "さくらんぼ",
+      "original_artist": "大塚愛",
+      "singers": [
+        "ときのそら"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_fa2f74e440",
+      "start_seconds": 2789,
+      "end_seconds": 3044,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ひまわりの約束",
+      "title_canonical": "ひまわりの約束",
+      "original_artist": "秦基博",
+      "singers": [
+        "ときのそら"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_f1e955ed2b",
+      "start_seconds": 3561,
+      "end_seconds": 3812,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夜空ノムコウ",
+      "title_canonical": "夜空ノムコウ",
+      "original_artist": "SMAP",
+      "singers": [
+        "ときのそら"
+      ],
+      "version_note": "升 6 Key",
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_dfcdf1c958",
+      "start_seconds": 4193,
+      "end_seconds": 4460,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "月のしずく",
+      "title_canonical": "月のしずく",
+      "original_artist": "RUI(柴咲コウ)",
+      "singers": [
+        "ときのそら"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_a400f0d541",
+      "start_seconds": 4718,
+      "end_seconds": 5093,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Everything",
+      "title_canonical": "Everything",
+      "original_artist": "MISIA",
+      "singers": [
+        "ときのそら"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 120,
+      "end_seconds": 289,
+      "title_zh_tw": "開場問候與世界貓之日",
+      "summary_zh_tw": "配合世界貓之日向觀眾問候，並分享〈Happy Meowthday!!〉MV 練舞時的趣事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 465,
+      "end_seconds": 790,
+      "title_zh_tw": "新髮型介紹與懷舊歌單緣由",
+      "summary_zh_tw": "展示新髮型並說明本次挑選 2000 至 2005 年童年兜風懷舊金曲的由來。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 2041,
+      "end_seconds": 2303,
+      "title_zh_tw": "小學運動會回憶與練唱前談",
+      "summary_zh_tw": "聊到小學運動會常播放的歌曲，並為演唱〈さくらんぼ〉暖身。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 3060,
+      "end_seconds": 3560,
+      "title_zh_tw": "中場休息與動畫歌近況",
+      "summary_zh_tw": "喝水休息、談及「ときのそら構文」話題以及近期學習動畫歌曲的心得。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 4460,
+      "end_seconds": 4717,
+      "title_zh_tw": "家庭兜風歌單回憶",
+      "summary_zh_tw": "回憶童年家庭出遊車上常聽的歌單，準備挑戰 MISIA 名曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 5106,
+      "end_seconds": 5223,
+      "title_zh_tw": "收尾感言與謝幕",
+      "summary_zh_tw": "感謝觀眾收聽新髮型歌回並道別謝幕。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "RPNsnDCqiPI",
+      "title": "【時乃空】空媽演唱米希亞經典情歌-\"Everything\"(2000大和拜金女主題曲)雙字幕【Hololive/ホロライブ/ときのそら】 | 歌曲翻譯剪輯",
+      "channel_name": "R.P.S. Channel",
+      "published_at": null,
+      "duration_seconds": 412,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b041",
+  "source_generated_at": "2026-12-14T08:07:00Z"
+}

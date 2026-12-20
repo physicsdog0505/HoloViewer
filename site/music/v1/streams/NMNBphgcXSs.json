@@ -1,0 +1,262 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "NMNBphgcXSs",
+  "channel_id": "UCDqI2jOz0weumE8s7paEk6g",
+  "channel_name": "Robocosan",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌】深夜のおやすみ歌…わくわくっ！【ロボ子さん/ホロライブ】",
+  "published_at": "2022-12-26T16:25:29Z",
+  "duration_seconds": 6870,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Robocosan"
+  ],
+  "stream_summary_zh_tw": "ロボ子さん在深夜帶來溫柔治癒的晚安歌回，開場時因剛更換新的錄音介面出現雜音，先演唱《変わらないもの》測試並中斷排查、重裝 USB 驅動程式成功解決問題；之後順利演唱包括《ふゆびより》、《可愛くてごめん》、《Overdose》（試唱男女 Key 半首）與《Wherever you are》等共 13 筆演唱紀錄，尾聲進行深夜雜談與動畫聲優模仿道晚安。",
+  "track_count": 13,
+  "playable_track_count": 13,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_155181613d",
+      "start_seconds": 500,
+      "end_seconds": 557,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "変わらないもの",
+      "title_canonical": "変わらないもの",
+      "original_artist": "奥華子",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": "試音中斷版",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_155181613d",
+      "start_seconds": 741,
+      "end_seconds": 991,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "変わらないもの",
+      "title_canonical": "変わらないもの",
+      "original_artist": "奥華子",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_93ecac8b42",
+      "start_seconds": 1552,
+      "end_seconds": 1820,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ふゆびより",
+      "title_canonical": "ふゆびより",
+      "original_artist": "佐々木恵梨",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_e10ff894cb",
+      "start_seconds": 1958,
+      "end_seconds": 2155,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "可愛くてごめん",
+      "title_canonical": "可愛くてごめん",
+      "original_artist": "HoneyWorks",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_89845fb036",
+      "start_seconds": 2262,
+      "end_seconds": 2600,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "さよならミッドナイト",
+      "title_canonical": "さよならミッドナイト",
+      "original_artist": "大柴広己",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_e1fb74b010",
+      "start_seconds": 2741,
+      "end_seconds": 2942,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ルル",
+      "title_canonical": "ルル",
+      "original_artist": "やくしまるえつこ",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_3e1b9310ae",
+      "start_seconds": 3161,
+      "end_seconds": 3310,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Overdose",
+      "title_canonical": "Overdose",
+      "original_artist": "なとり",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": "試唱男Key與女Key半首版",
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_08ce1ef5d3",
+      "start_seconds": 3493,
+      "end_seconds": 3717,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "JOY",
+      "title_canonical": "JOY",
+      "original_artist": "YUKI",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_37c20be1e8",
+      "start_seconds": 3841,
+      "end_seconds": 4065,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シャル・ウィ・ダンス？",
+      "title_canonical": "シャル・ウィ・ダンス？",
+      "original_artist": "ReoNa",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_a9956063bf",
+      "start_seconds": 4111,
+      "end_seconds": 4380,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "フクロウ 〜フクロウが知らせる客が来たと〜",
+      "title_canonical": "フクロウ 〜フクロウが知らせる客が来たと〜",
+      "original_artist": "KOKIA",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_46c590aba7",
+      "start_seconds": 4738,
+      "end_seconds": 4993,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Wherever you are",
+      "title_canonical": "Wherever you are",
+      "original_artist": "ONE OK ROCK",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_86d24a3851",
+      "start_seconds": 5132,
+      "end_seconds": 5312,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "愛のままに",
+      "title_canonical": "愛のままに",
+      "original_artist": "BASI feat. 唾奇",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": "唱至第二段後段結束",
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_b777af8913",
+      "start_seconds": 5453,
+      "end_seconds": 5716,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "恋だろ",
+      "title_canonical": "恋だろ",
+      "original_artist": "wacci",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 500,
+      "title_zh_tw": "開場與新音訊介面測試",
+      "summary_zh_tw": "與觀眾問候並說明剛更換故障的錄音介面，請聊天室協助確認麥克風音質與雜音狀況。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1011,
+      "end_seconds": 1552,
+      "title_zh_tw": "音訊雜音排查與驅動重裝",
+      "summary_zh_tw": "針對測試時出現的雜音進行檢查，重新安裝 USB 驅動程式後成功消除雜音，恢復正常演唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 5716,
+      "end_seconds": 6869,
+      "title_zh_tw": "深夜雜談、聲優模仿與晚安道別",
+      "summary_zh_tw": "念讀 Superchat 並輕鬆閒聊，現場模仿《新世紀福音戰士》、《魔法少女小圓》與《寶可夢》等角色聲線後向大家道晚安。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b030",
+  "source_generated_at": "2026-12-14T11:30:39Z"
+}

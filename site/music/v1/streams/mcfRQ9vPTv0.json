@@ -1,0 +1,430 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "mcfRQ9vPTv0",
+  "channel_id": "UCK9V2B22uJYu3N7eR_BT9QA",
+  "channel_name": "Omaru Polka",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠/Singing】YAAAAAY✌ほんとに久々ああああ💖うたうよ✨✨【尾丸ポルカ/ホロライブ】",
+  "published_at": "2022-12-21T16:24:22Z",
+  "duration_seconds": 7535,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Omaru Polka"
+  ],
+  "stream_summary_zh_tw": "尾丸ポルカ於年底前夕舉辦的長時間歌回，全場共演唱 23 首曲目，涵蓋《數碼寶貝》、《寶可夢》等懷舊動畫主題曲、米津玄師與 Vocaloid 熱門曲、早安少女組、超時空要塞 Frontier 經典串燒、BUMP OF CHICKEN，以及最後的自創曲〈屋根裏のエピローグ〉。中場與配信尾聲穿插近況問候、卡祖笛演奏、寶可夢朱／紫對戰隊伍分享與年末生活雜談。",
+  "track_count": 23,
+  "playable_track_count": 23,
+  "talk_chapter_count": 4,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_b8d1bac5b9",
+      "start_seconds": 372,
+      "end_seconds": 600,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Butter-Fly",
+      "title_canonical": "Butter-Fly",
+      "original_artist": "和田光司",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_03b286c580",
+      "start_seconds": 880,
+      "end_seconds": 1110,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "めざせポケモンマスター",
+      "title_canonical": "めざせポケモンマスター",
+      "original_artist": "松本梨香",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_0029f1c9e8",
+      "start_seconds": 1210,
+      "end_seconds": 1425,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "KICK BACK",
+      "title_canonical": "KICK BACK",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_09aabae76c",
+      "start_seconds": 1457,
+      "end_seconds": 1675,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "LOSER",
+      "title_canonical": "LOSER",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_3355df1049",
+      "start_seconds": 1713,
+      "end_seconds": 1973,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "感電",
+      "title_canonical": "感電",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_c689159005",
+      "start_seconds": 2041,
+      "end_seconds": 2260,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ロキ",
+      "title_canonical": "ロキ",
+      "original_artist": "みきとP",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_fd9f635288",
+      "start_seconds": 2311,
+      "end_seconds": 2498,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ダーリンダンス",
+      "title_canonical": "ダーリンダンス",
+      "original_artist": "かいりきベア",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_2315e34563",
+      "start_seconds": 2543,
+      "end_seconds": 2728,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ベノム",
+      "title_canonical": "ベノム",
+      "original_artist": "かいりきベア",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_474e4e5a5f",
+      "start_seconds": 2758,
+      "end_seconds": 2945,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "爆笑",
+      "title_canonical": "爆笑",
+      "original_artist": "syudou",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_eeedef304a",
+      "start_seconds": 2960,
+      "end_seconds": 3165,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヒバナ",
+      "title_canonical": "ヒバナ",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_b5671cabd9",
+      "start_seconds": 3262,
+      "end_seconds": 3449,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "トンデモワンダーズ",
+      "title_canonical": "トンデモワンダーズ",
+      "original_artist": "sasakure.UK",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_220601344d",
+      "start_seconds": 3540,
+      "end_seconds": 3778,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Mr.Moonlight 〜愛のビッグバンド〜",
+      "title_canonical": "Mr.Moonlight 〜愛のビッグバンド〜",
+      "original_artist": "モーニング娘。",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_04ca5db4d2",
+      "start_seconds": 3929,
+      "end_seconds": 4210,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "射手座☆午後九時Don't be late",
+      "title_canonical": "射手座☆午後九時Don't be late",
+      "original_artist": "シェリル・ノーム starring May'n",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_8ba2729f1e",
+      "start_seconds": 4275,
+      "end_seconds": 4480,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "星間飛行",
+      "title_canonical": "星間飛行",
+      "original_artist": "ランカ・リー＝中島愛",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_cad69e2d32",
+      "start_seconds": 4520,
+      "end_seconds": 4780,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ライオン",
+      "title_canonical": "ライオン",
+      "original_artist": "May'n / 中島愛",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_39801a057c",
+      "start_seconds": 4942,
+      "end_seconds": 5060,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "水の星へ愛をこめて",
+      "title_canonical": "水の星へ愛をこめて",
+      "original_artist": "森口博子",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": "short / 1st verse",
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_ccb02d6f4d",
+      "start_seconds": 5130,
+      "end_seconds": 5385,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "才悩人応援歌",
+      "title_canonical": "才悩人応援歌",
+      "original_artist": "BUMP OF CHICKEN",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_258f1c1293",
+      "start_seconds": 5418,
+      "end_seconds": 5665,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "車輪の唄",
+      "title_canonical": "車輪の唄",
+      "original_artist": "BUMP OF CHICKEN",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 19,
+      "song_id": "song_5dc1d6a038",
+      "start_seconds": 5814,
+      "end_seconds": 6115,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ダイアモンド クレバス",
+      "title_canonical": "ダイアモンド クレバス",
+      "original_artist": "シェリル・ノーム starring May'n",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 20,
+      "song_id": "song_de012e3af7",
+      "start_seconds": 6135,
+      "end_seconds": 6378,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "妄想感傷代償連盟",
+      "title_canonical": "妄想感傷代償連盟",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 21,
+      "song_id": "song_bdb775785d",
+      "start_seconds": 6381,
+      "end_seconds": 6575,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "フォニイ",
+      "title_canonical": "フォニイ",
+      "original_artist": "ツミキ",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 22,
+      "song_id": "song_be35b72e44",
+      "start_seconds": 6581,
+      "end_seconds": 6855,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Beautiful World",
+      "title_canonical": "Beautiful World",
+      "original_artist": "宇多田ヒカル",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 23,
+      "song_id": "song_b12fe802b1",
+      "start_seconds": 6886,
+      "end_seconds": 7155,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "屋根裏のエピローグ",
+      "title_canonical": "屋根裏のエピローグ",
+      "original_artist": "尾丸ポルカ",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 371,
+      "title_zh_tw": "開場問候與近況分享",
+      "summary_zh_tw": "測試雙重音設定並與觀眾打招呼，說明身體恢復近況、對麻將相關事項致歉，並提醒大家年末注意流行性感冒。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 601,
+      "end_seconds": 879,
+      "title_zh_tw": "卡祖笛與寶可夢話題",
+      "summary_zh_tw": "現場吹奏卡祖笛，並聊到櫻巫女孵出異色寶可夢以及《寶可夢 朱／紫》的對戰隊伍構築。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 3779,
+      "end_seconds": 3928,
+      "title_zh_tw": "懷舊金曲回憶與歌單確認",
+      "summary_zh_tw": "演唱〈Mr.Moonlight〉後感嘆「20 年前」的懷舊氛圍，並順便確認接下來的歌單安排。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 7156,
+      "end_seconds": 7535,
+      "title_zh_tw": "尾聲 C-part 雜談",
+      "summary_zh_tw": "唱完收尾曲後進入 C-part 雜談，感嘆年底只剩約十天，分享近期低氣壓與室友生活趣事、廣播節目感想以及練習〈KICK BACK〉與寶可夢對戰心得後道晚安。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b032",
+  "source_generated_at": "2026-12-14T05:38:00Z"
+}

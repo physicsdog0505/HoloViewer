@@ -1,0 +1,325 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "YnUaR6IDVSQ",
+  "channel_id": "UCvInZx9h3jC2JzsIzoOebWg",
+  "channel_name": "Shiranui Flare",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】Sing a song♪平日でも楽しく歌う！【ホロライブ/不知火フレア】【ホロライブ/不知火フレア】",
+  "published_at": "2020-09-30T14:52:30Z",
+  "duration_seconds": 12717,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Shiranui Flare"
+  ],
+  "stream_summary_zh_tw": "不知火芙蕾雅於平日舉辦的長篇歌回與雜談直播，主歌回時段演唱 13 首曲目（含一小段清唱），隨後進行長達兩小時以上的 Super Chat 閱讀與雜談，最後以安可曲畫下句點。",
+  "track_count": 14,
+  "playable_track_count": 14,
+  "talk_chapter_count": 2,
+  "clip_count": 4,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_a969969e10",
+      "start_seconds": 350,
+      "end_seconds": 600,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "シュガーソングとビターステップ",
+      "title_canonical": "シュガーソングとビターステップ",
+      "original_artist": "UNISON SQUARE GARDEN",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_5220fb5704",
+      "start_seconds": 690,
+      "end_seconds": 860,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "アンパンマンのマーチ",
+      "title_canonical": "アンパンマンのマーチ",
+      "original_artist": "ドリーミング",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_e011d05649",
+      "start_seconds": 940,
+      "end_seconds": 1180,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "涙そうそう",
+      "title_canonical": "涙そうそう",
+      "original_artist": "夏川りみ",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_be9132c6fa",
+      "start_seconds": 1260,
+      "end_seconds": 1505,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "残酷な天使のテーゼ",
+      "title_canonical": "残酷な天使のテーゼ",
+      "original_artist": "高橋洋子",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_b155433617",
+      "start_seconds": 1600,
+      "end_seconds": 1820,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "バラライカ",
+      "title_canonical": "バラライカ",
+      "original_artist": "月島きらり starring 久住小春 (モーニング娘。)",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_54c755d0de",
+      "start_seconds": 1920,
+      "end_seconds": 2120,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ローリンガール",
+      "title_canonical": "ローリンガール",
+      "original_artist": "wowaka",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_7131610baa",
+      "start_seconds": 2180,
+      "end_seconds": 2391,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "さよなら大好きな人",
+      "title_canonical": "さよなら大好きな人",
+      "original_artist": "花*花",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_f8b5aa6e41",
+      "start_seconds": 2639,
+      "end_seconds": 2880,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "マリーゴールド",
+      "title_canonical": "マリーゴールド",
+      "original_artist": "あいみょん",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_b921a4db38",
+      "start_seconds": 2950,
+      "end_seconds": 3127,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "裏表ラバーズ",
+      "title_canonical": "裏表ラバーズ",
+      "original_artist": "wowaka",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_62b9d99249",
+      "start_seconds": 3204,
+      "end_seconds": 3262,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ハロ／ハワユ",
+      "title_canonical": "ハロ／ハワユ",
+      "original_artist": "ナノウ",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": "讀留言時即興清唱片段",
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_c30bf8d4c0",
+      "start_seconds": 3281,
+      "end_seconds": 3561,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "きみがいるなら",
+      "title_canonical": "きみがいるなら",
+      "original_artist": "7!!",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "YFh_oTvsMwQ",
+          "title": "新旧機材・音比較「きみがいるなら」(勇者ヨシヒコED)【不知火フレア】",
+          "channel_name": "ERAN",
+          "published_at": null,
+          "duration_seconds": 139,
+          "source_start_seconds": 3281,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_de6c49a00a",
+      "start_seconds": 3659,
+      "end_seconds": 3893,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "革命デュアリズム",
+      "title_canonical": "革命デュアリズム",
+      "original_artist": "水樹奈々×T.M.Revolution",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_e02ad43cd5",
+      "start_seconds": 3987,
+      "end_seconds": 4286,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "教室モノクローム",
+      "title_canonical": "教室モノクローム",
+      "original_artist": "雪音クリス (CV: 高垣彩陽)",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "382aKy9VZhE",
+          "title": "【歌枠】フレアちゃんの教室モノクローム short ver【不知火フレア】",
+          "channel_name": "ERAN",
+          "published_at": null,
+          "duration_seconds": 138,
+          "source_start_seconds": 3987,
+          "attach_type": "track",
+          "track_index": 13,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_1f041d138e",
+      "start_seconds": 12257,
+      "end_seconds": 12537,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "だから僕は音楽を辞めた",
+      "title_canonical": "だから僕は音楽を辞めた",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": "直播尾聲安可曲",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 495,
+      "title_zh_tw": "開場問候與平日歌回暖身",
+      "summary_zh_tw": "不知火芙蕾雅開場與觀眾寒暄，說明今日歌回安排。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 4286,
+      "end_seconds": 12257,
+      "title_zh_tw": "Super Chat 閱讀與長時間雜談",
+      "summary_zh_tw": "主歌回結束後播放片尾並進行長達兩小時以上的 Super Chat 感謝與日常雜談。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "B362GPvdwa4",
+      "title": "【30人】ホロライブのガチ恋距離まとめ【切り抜き/hololive】",
+      "channel_name": "Vつべの助かる切り抜き",
+      "published_at": null,
+      "duration_seconds": 642,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "FI2S7-AyTm8",
+      "title": "フレアちゃんの「あんたバカァ?」&「Are you fool ?」with English subtitles【不知火フレア】",
+      "channel_name": "ERAN",
+      "published_at": null,
+      "duration_seconds": 29,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b103",
+  "source_generated_at": "2026-12-14T12:01:15Z"
+}

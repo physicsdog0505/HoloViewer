@@ -1,0 +1,356 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "mu-xpzcbkd0",
+  "channel_id": "UCt9H_RpQzhxzlyBxFqrdHqA",
+  "channel_name": "Fuwawa Abyssgard / Mococo Abyssgard",
+  "group": "EN",
+  "member_status": "active",
+  "title": "【FUWAMOCO ROCK N' RAWR PARTY】summer anison + BIG ANNOUNCEMENTS?! 🐾【FUWAMOCO｜重大発表あり】",
+  "published_at": "2026-08-15T05:58:42Z",
+  "duration_seconds": 10406,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Fuwawa Abyssgard",
+    "Mococo Abyssgard"
+  ],
+  "stream_summary_zh_tw": "FUWAMOCO（Fuwawa Abyssgard 與 Mococo Abyssgard）以夏日動畫歌曲為主題的合唱歌回，共帶來 12 首經典夏番與燃系動畫曲目，中段並公布英語暑期特別節目與三週年紀念演唱會情報。",
+  "track_count": 12,
+  "playable_track_count": 12,
+  "talk_chapter_count": 2,
+  "clip_count": 8,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_f3b781ecda",
+      "start_seconds": 543,
+      "end_seconds": 773,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "HOT LIMIT",
+      "title_canonical": "HOT LIMIT",
+      "original_artist": "T.M.Revolution",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_7eb79bac25",
+      "start_seconds": 941,
+      "end_seconds": 1265,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "はじめての夏 (Hajimete no Natsu)",
+      "title_canonical": "はじめての夏",
+      "original_artist": "UNDER17",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_4ea29c3260",
+      "start_seconds": 1626,
+      "end_seconds": 1898,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "shinryaku no susume",
+      "title_canonical": "侵略ノススメ☆",
+      "original_artist": "ULTRA-PRISM with イカ娘",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_6fc493b080",
+      "start_seconds": 2004,
+      "end_seconds": 2237,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Precious memories",
+      "title_canonical": "Precious Memories",
+      "original_artist": "栗林みな実",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_46b3f1b4aa",
+      "start_seconds": 2336,
+      "end_seconds": 2613,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "黄色いバカンス",
+      "title_canonical": "黄色いバカンス",
+      "original_artist": "桃月学園1年C組 feat.片桐姫子",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_739b3323d9",
+      "start_seconds": 2787,
+      "end_seconds": 3060,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "対象a (Taishou A)",
+      "title_canonical": "対象a",
+      "original_artist": "anNina",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_3cbb2fc499",
+      "start_seconds": 3243,
+      "end_seconds": 3486,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夢想歌 (Musouka)",
+      "title_canonical": "夢想歌",
+      "original_artist": "Suara",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_7ba712ff1c",
+      "start_seconds": 3623,
+      "end_seconds": 3884,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "七つの海よりキミの海",
+      "title_canonical": "七つの海よりキミの海",
+      "original_artist": "上坂すみれ",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_4cbd3dca5f",
+      "start_seconds": 4438,
+      "end_seconds": 4709,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "MOMENT",
+      "title_canonical": "MOMENT",
+      "original_artist": "國府田マリ子",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_61943005f8",
+      "start_seconds": 4902,
+      "end_seconds": 5202,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "secret base～君がくれたもの～",
+      "title_canonical": "secret base ～君がくれたもの～",
+      "original_artist": "ZONE",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_18408157eb",
+      "start_seconds": 5295,
+      "end_seconds": 5518,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Romantic summer",
+      "title_canonical": "Romantic summer",
+      "original_artist": "SUN&LUNAR",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_f3b781ecda",
+      "start_seconds": 5869,
+      "end_seconds": 6265,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "(Encore) HOT LIMIT",
+      "title_canonical": "HOT LIMIT",
+      "original_artist": "T.M.Revolution",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": "Encore (含加速版)",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 3934,
+      "end_seconds": 4437,
+      "title_zh_tw": "暑期特別節目與三週年演唱會重大發表",
+      "summary_zh_tw": "宣布將於 8 月 22 日 21:00 舉辦「FUWAMOCO's English Summer School」，以及 8 月 29 日 20:00 的三週年紀念演唱會。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 7330,
+      "end_seconds": 10405,
+      "title_zh_tw": "Superchat 感謝與收尾",
+      "summary_zh_tw": "逐一感謝觀眾的 Superchat 留言並聊天互動至直播結束。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "0J912bud3Cw",
+      "title": "ヘビが苦手なみこち先輩に偶然見かけたヘビの写真を送るモコちゃん【ホロライブ切り抜き/フワモコ/さくらみこ】",
+      "channel_name": "たー【ホロライブわいわい切り抜きch】",
+      "published_at": null,
+      "duration_seconds": 158,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "D4dhA-pmdFQ",
+      "title": "FuwaMoco saw the biggest snake they've ever seen [Hololive/FuwaMoco]",
+      "channel_name": "Yabaii Ch.",
+      "published_at": null,
+      "duration_seconds": 151,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "LZMGt5arkJ4",
+      "title": "【🃏🩷比起POKAJAN 更要記得Moco醬!!】【FUWAMOCO】【hololive中文精華】 #fuwamoco #vtuber #hololive精華 #shorts",
+      "channel_name": "阿包包【 翻譯剪輯頻道 】",
+      "published_at": null,
+      "duration_seconds": 44,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "PORBtW_ekak",
+      "title": "Fuwawa is SCARED by Nerissa's Hugs...【Hololive EN】",
+      "channel_name": "Sena Clips -【HoloEN Bloodraven & Friends】",
+      "published_at": null,
+      "duration_seconds": 245,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "T_iszavTAA0",
+      "title": "【FUWAMOCO】知道 Miko 前輩討厭蛇還傳照片!路上差點踩到超大巨蛇!Mococo：她明明說過最討厭蛇了!【FUWAMOCO/hololive​​】#hololive中文 #VTuber中文",
+      "channel_name": "阿咽鼻咽35P",
+      "published_at": null,
+      "duration_seconds": 130,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "VKzmnGH_5qM",
+      "title": "Poor Mococo Made a Pun but Nobody Noticed 【HololiveEN】",
+      "channel_name": "Sashimi Clips",
+      "published_at": null,
+      "duration_seconds": 107,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "XH4nUee74zs",
+      "title": "Don't forget about Mocœcœ!!! [Hololive/FuwaMoco]",
+      "channel_name": "Yabaii Ch.",
+      "published_at": null,
+      "duration_seconds": 85,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "w48OltQ9Aj8",
+      "title": "你好~ 謝謝奶茶! [Fuwawa Mococo] [Hololive-EN]  #fuwamoco #vtuber #hololive中文 #hololive精華 #hololive",
+      "channel_name": "玄武烤肉屋",
+      "published_at": null,
+      "duration_seconds": 11,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w1-b007",
+  "source_generated_at": "2026-12-13T17:20:00Z"
+}

@@ -1,0 +1,282 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "XzXugYDMvrI",
+  "channel_id": "UCp-5t9SrOQwXMU7iIjQfARg",
+  "channel_name": "Ookami Mio",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】水着お披露目！歌も歌っちゃうぞ！【大神ミオ/ホロライブ】",
+  "published_at": "2022-08-11T12:03:41Z",
+  "duration_seconds": 3514,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "大神ミオ"
+  ],
+  "stream_summary_zh_tw": "大神ミオ的泳裝新衣裝披露暨歌回直播，從防音室帶來七首經典日語流行與動畫金曲，並隨著曲目推進逐步脫下連帽外套展現泳裝細節與全身造型，最後預告生日前夕與湊あくあ四週年公演。",
+  "track_count": 7,
+  "playable_track_count": 7,
+  "talk_chapter_count": 6,
+  "clip_count": 7,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_711688ee7e",
+      "start_seconds": 562,
+      "end_seconds": 843,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "プラネタリウム",
+      "title_canonical": "プラネタリウム",
+      "original_artist": "大塚愛",
+      "singers": [
+        "大神ミオ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_73a1b8439f",
+      "start_seconds": 1015,
+      "end_seconds": 1255,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "そばかす",
+      "title_canonical": "そばかす",
+      "original_artist": "JUDY AND MARY",
+      "singers": [
+        "大神ミオ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_d33c1988a3",
+      "start_seconds": 1380,
+      "end_seconds": 1653,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "オルフェンズの涙",
+      "title_canonical": "オルフェンズの涙",
+      "original_artist": "MISIA",
+      "singers": [
+        "大神ミオ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_bba1022f42",
+      "start_seconds": 1781,
+      "end_seconds": 2025,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "フライングゲット",
+      "title_canonical": "フライングゲット",
+      "original_artist": "AKB48",
+      "singers": [
+        "大神ミオ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_69b4660e38",
+      "start_seconds": 2218,
+      "end_seconds": 2499,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "明日への手紙",
+      "title_canonical": "明日への手紙",
+      "original_artist": "手嶌葵",
+      "singers": [
+        "大神ミオ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_6a3e4b47b1",
+      "start_seconds": 2660,
+      "end_seconds": 2911,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ミュージック・アワー",
+      "title_canonical": "ミュージック・アワー",
+      "original_artist": "ポルノグラフィティ",
+      "singers": [
+        "大神ミオ"
+      ],
+      "version_note": "女聲升2 Key",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_74ae06fd12",
+      "start_seconds": 2997,
+      "end_seconds": 3261,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "罪と罰",
+      "title_canonical": "罪と罰",
+      "original_artist": "椎名林檎",
+      "singers": [
+        "大神ミオ"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 257,
+      "end_seconds": 561,
+      "title_zh_tw": "開場問候與泳裝披露預告",
+      "summary_zh_tw": "與觀眾打招呼並預告本次直播將邊唱歌邊公開泳裝造型。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 845,
+      "end_seconds": 1014,
+      "title_zh_tw": "泳裝上半身展示",
+      "summary_zh_tw": "稍微脫下外套展現泳裝上半身設計，並決定下一首演唱曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1260,
+      "end_seconds": 1379,
+      "title_zh_tw": "防音室歌回說明",
+      "summary_zh_tw": "說明身處防音室能放聲盡情歌唱，並預告下一首〈オルフェンズの涙〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2030,
+      "end_seconds": 2217,
+      "title_zh_tw": "外套細節與腹部展示",
+      "summary_zh_tw": "拉開外套拉鍊展示泳裝腹部細節，並聊到粉紅連帽外套的搭配選擇。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2505,
+      "end_seconds": 2659,
+      "title_zh_tw": "完全體泳裝公開",
+      "summary_zh_tw": "正式脫下外套展示完全體泳裝造型，還借用了角巻わため的墨鏡與螢光棒道具。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 3265,
+      "end_seconds": 3485,
+      "title_zh_tw": "全身截圖時間與後續預告",
+      "summary_zh_tw": "提供泳裝全身截圖攝影時間，進行生日前夕雜談並預告湊あくあ四週年公演。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "Aog77U4Dn4c",
+      "title": "[ 11 Aug 2022 ] Mio Reveals Her New 3D Swimsuit Outfit! [ Eng Subs ]",
+      "channel_name": "Major Arcana #310 Big God Mion",
+      "published_at": null,
+      "duration_seconds": 124,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Mq7Kx8z4q80",
+      "title": "Watame's Sunglasses are maybe trending【Eng sub/Hololive clip】",
+      "channel_name": "【Hololive TL】Holo for you",
+      "published_at": null,
+      "duration_seconds": 63,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "bCh8tgY6FWw",
+      "title": "帰って来たホロライブサマー!2【ホロライブ/切り抜き】",
+      "channel_name": "ホロライブ切り抜き ホロキリ!",
+      "published_at": null,
+      "duration_seconds": 424,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "kLYuQKrHv9A",
+      "title": "ぬぎぬぎミオしゃ #ホロライブ #大神ミオ #shorts",
+      "channel_name": "おまめくん",
+      "published_at": null,
+      "duration_seconds": 7,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "mublHOUAL04",
+      "title": "ぷるぷるミオしゃ #ホロライブ #大神ミオ #shorts",
+      "channel_name": "おまめくん",
+      "published_at": null,
+      "duration_seconds": 14,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "nTibPj771ko",
+      "title": "Miko notices that Mio has curvy waist, but Miko doesn't have it [Hololive/Eng sub]",
+      "channel_name": "Sushi Clips",
+      "published_at": null,
+      "duration_seconds": 90,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "vPEnp7CtFD4",
+      "title": "スタイル抜群のミオちゃんと自分のウエストを比べてしまい、運営に修正を懇願するさくらみこw「ひどいよ...」【切り抜き/ホロライブ】",
+      "channel_name": "ホロライブこれくしょん",
+      "published_at": null,
+      "duration_seconds": 171,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b041",
+  "source_generated_at": "2026-12-14T08:07:00Z"
+}

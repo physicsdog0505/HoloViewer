@@ -1,0 +1,628 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "3N_h163kETg",
+  "channel_id": "UCuI_opAVX6qbxZY-a-AxFuQ",
+  "channel_name": "Koganei Niko",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【歌枠】新しく覚えた曲とか歌うぞ～【虎金妃笑虎】",
+  "published_at": "2025-03-19T10:20:31Z",
+  "duration_seconds": 7791,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Koganei Niko"
+  ],
+  "stream_summary_zh_tw": "本場為虎金妃笑虎的個人歌回直播，主題為演唱近期新學與練習的曲目，全場共演唱 23 首歌曲。曲風橫跨中島美雪的經典抒情名曲、三月畢業季代表作、ヨルシカ連發段落，以及《守護甜心！》《WORKING!!》等懷舊動畫歌曲，並於中段與結尾穿插近況雜談與會員限定翻唱告知。",
+  "track_count": 23,
+  "playable_track_count": 23,
+  "talk_chapter_count": 13,
+  "clip_count": 9,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_322b7ceada",
+      "start_seconds": 246,
+      "end_seconds": 631,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "銀の龍の背に乗って",
+      "title_canonical": "銀の龍の背に乗って",
+      "original_artist": "中島みゆき",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_810a09aae1",
+      "start_seconds": 641,
+      "end_seconds": 904,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "瑠璃色の地球",
+      "title_canonical": "瑠璃色の地球",
+      "original_artist": "松田聖子",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_a9856e76d7",
+      "start_seconds": 993,
+      "end_seconds": 1211,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "「ひとりで生きられそう」って それってねえ、褒めているの？",
+      "title_canonical": "「ひとりで生きられそう」って それってねえ、褒めているの？",
+      "original_artist": "Juice=Juice",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "MuJsORuK1PI",
+          "title": "【歌詞付き】「ひとりで生きられそう」って それってねえ、褒めているの?・Juice=Juice【虎金妃笑虎/縦型歌枠(2025/3/19)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 211,
+          "source_start_seconds": 993,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_d82cb8f5a5",
+      "start_seconds": 1238,
+      "end_seconds": 1502,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ViVi",
+      "title_canonical": "vivi",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "ccUznhM3dJM",
+          "title": "【歌詞付き】vivi・米津玄師(Yonezu Kenshi)【虎金妃笑虎/縦型歌枠(2025/3/19)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 264,
+          "source_start_seconds": 1238,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_4cf7616e4d",
+      "start_seconds": 1596,
+      "end_seconds": 1835,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "だれかの心臓になれたら",
+      "title_canonical": "だれかの心臓になれたら",
+      "original_artist": "ユリイ・カノン",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "_nNVDMt7iqM",
+          "title": "【歌詞付き】だれかの心臓になれたなら(DarekanoShinzouniNaretara)・ユリイ・カノン(YurryCanon)【虎金妃笑虎/縦型歌枠(2025/3/19)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 239,
+          "source_start_seconds": 1596,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_0e9f60c0a6",
+      "start_seconds": 1876,
+      "end_seconds": 2126,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "君の神様になりたい",
+      "title_canonical": "君の神様になりたい",
+      "original_artist": "カンザキイオリ",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "HYVhd9xqFyk",
+          "title": "【歌詞付き】君の神様になりたい(KiminoKamisamaninaritai)・カンザキイオリ(IoriKanzaki)【虎金妃笑虎/縦型歌枠(2025/3/19)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 245,
+          "source_start_seconds": 1876,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_dde0056e1c",
+      "start_seconds": 2224,
+      "end_seconds": 2480,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "空と君のあいだに",
+      "title_canonical": "空と君のあいだに",
+      "original_artist": "中島みゆき",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": "絢香カバー版アレンジ",
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_2fa33209d9",
+      "start_seconds": 2583,
+      "end_seconds": 2815,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "糸",
+      "title_canonical": "糸",
+      "original_artist": "中島みゆき",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_ab32d8a0fb",
+      "start_seconds": 2911,
+      "end_seconds": 3182,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "3月9日",
+      "title_canonical": "3月9日",
+      "original_artist": "レミオロメン",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_c97455c07e",
+      "start_seconds": 3197,
+      "end_seconds": 3500,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "手紙 〜拝啓 十五の君へ〜",
+      "title_canonical": "手紙 〜拝啓 十五の君へ〜",
+      "original_artist": "アンジェラ・アキ",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_28245f725a",
+      "start_seconds": 3573,
+      "end_seconds": 3924,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "YELL",
+      "title_canonical": "YELL",
+      "original_artist": "いきものがかり",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_9d7413f557",
+      "start_seconds": 3993,
+      "end_seconds": 4238,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "CRAZY FOR YOU",
+      "title_canonical": "CRAZY FOR YOU",
+      "original_artist": "Kylee",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "jcN2_DdvvvQ",
+          "title": "【歌詞付き】CRAZY FOR YOU・Kylee【虎金妃笑虎/縦型歌枠(2025/3/19)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 240,
+          "source_start_seconds": 3993,
+          "attach_type": "track",
+          "track_index": 12,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_d9f8b29844",
+      "start_seconds": 4249,
+      "end_seconds": 4503,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "君がくれた夏",
+      "title_canonical": "君がくれた夏",
+      "original_artist": "家入レオ",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_70616f098f",
+      "start_seconds": 4589,
+      "end_seconds": 4724,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "生きる",
+      "title_canonical": "生きる",
+      "original_artist": "水野あつ",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_f629b460f2",
+      "start_seconds": 4793,
+      "end_seconds": 5032,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "生きるよすが",
+      "title_canonical": "生きるよすが",
+      "original_artist": "月詠み",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_1f041d138e",
+      "start_seconds": 5160,
+      "end_seconds": 5405,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "だから僕は音楽を辞めた",
+      "title_canonical": "だから僕は音楽を辞めた",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_ba0359d16e",
+      "start_seconds": 5426,
+      "end_seconds": 5625,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ただ君に晴れ",
+      "title_canonical": "ただ君に晴れ",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_6f52deb7f7",
+      "start_seconds": 5664,
+      "end_seconds": 5920,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "言って。",
+      "title_canonical": "言って。",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 19,
+      "song_id": "song_61b2be0734",
+      "start_seconds": 5989,
+      "end_seconds": 6264,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "晴る",
+      "title_canonical": "晴る",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 20,
+      "song_id": "song_4e8bac5997",
+      "start_seconds": 6345,
+      "end_seconds": 6583,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ホントのじぶん",
+      "title_canonical": "ホントのじぶん",
+      "original_artist": "Buono!",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "A13JHOwSzfQ",
+          "title": "【歌詞付き】ホントのじぶん(HontonoJibun)・Buono!【虎金妃笑虎/縦型歌枠(2025/3/19)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 243,
+          "source_start_seconds": 6345,
+          "attach_type": "track",
+          "track_index": 20,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 21,
+      "song_id": "song_1b35fbeaff",
+      "start_seconds": 6625,
+      "end_seconds": 6885,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "COOLISH WALK",
+      "title_canonical": "COOLISH WALK",
+      "original_artist": "種島ぽぷら(阿澄佳奈)・伊波まひる(藤田咲)・轟八千代(喜多村英梨)",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "5ykPdCN9EOU",
+          "title": "【歌詞付き】COOLISH WALK・喜多村英梨、藤田咲、阿澄佳奈【虎金妃笑虎/縦型歌枠(2025/3/19)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 262,
+          "source_start_seconds": 6625,
+          "attach_type": "track",
+          "track_index": 21,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 22,
+      "song_id": "song_6bc2188e23",
+      "start_seconds": 7040,
+      "end_seconds": 7280,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "レディメイド",
+      "title_canonical": "レディメイド",
+      "original_artist": "Ado",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "4IMZXzLM_2o",
+          "title": "【歌詞付き】レディメイド(readymade)・Ado【虎金妃笑虎/縦型歌枠(2025/3/19)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 238,
+          "source_start_seconds": 7040,
+          "attach_type": "track",
+          "track_index": 22,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 23,
+      "song_id": "song_fd89b41a7c",
+      "start_seconds": 7411,
+      "end_seconds": 7724,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハナミズキ",
+      "title_canonical": "ハナミズキ",
+      "original_artist": "一青窈",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 246,
+      "title_zh_tw": "開場問候與定番互動",
+      "summary_zh_tw": "以招牌口號與觀眾打招呼互動，暖身後準備進入本日歌回。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 904,
+      "end_seconds": 993,
+      "title_zh_tw": "開場兩曲回顧與首次公開演唱預告",
+      "summary_zh_tw": "回顧前兩首在短影音獲得好評的曲目並感謝會員贈禮，接著預告首次在公開直播演唱〈「ひとりで生きられそう」って それってねえ、褒めているの？〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1502,
+      "end_seconds": 1596,
+      "title_zh_tw": "談團員與高難度連曲預告",
+      "summary_zh_tw": "聊到 FLOW GLOW 團員 ViVi 與 Riona，並預告接下來要挑戰兩首高難度曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2126,
+      "end_seconds": 2224,
+      "title_zh_tw": "翻唱印象雜談與中島美雪新曲預告",
+      "summary_zh_tw": "分享剛才演唱〈君の神様になりたい〉時混入翻唱版本印象的趣事，並預告演唱應觀眾點歌新學的中島美雪曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2480,
+      "end_seconds": 2583,
+      "title_zh_tw": "談〈空と君のあいだに〉版本差異",
+      "summary_zh_tw": "說明自己從小聽父親播放絢香翻唱版而熟悉不同節奏，隨後順勢加唱〈糸〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2815,
+      "end_seconds": 2911,
+      "title_zh_tw": "三月畢業季主題選曲閒聊",
+      "summary_zh_tw": "聊到正值畢業季節，決定接連帶來幾首應景的畢業代表歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 3924,
+      "end_seconds": 3993,
+      "title_zh_tw": "畢業話題幽默互動與選曲預告",
+      "summary_zh_tw": "鼓勵畢業季的觀眾並幽默自嘲，接著預告演唱曾在會員限定直播唱過的〈CRAZY FOR YOU〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 4503,
+      "end_seconds": 4589,
+      "title_zh_tw": "喝水休息與餘韻閒聊",
+      "summary_zh_tw": "中場喝水小憩，和觀眾輕鬆吐槽互動後進入〈生きる〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 5032,
+      "end_seconds": 5160,
+      "title_zh_tw": "高音表現道歉與歡迎初見觀眾",
+      "summary_zh_tw": "為〈生きるよすが〉的高音表現搞笑致歉，隨後熱情招呼初見觀眾並進入ヨルシカ歌曲連發。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 6264,
+      "end_seconds": 6345,
+      "title_zh_tw": "動畫《守護甜心！》懷舊選曲分享",
+      "summary_zh_tw": "分享唱完〈晴る〉後的緊張心情，並預告為《守護甜心！》世代的觀眾獻唱〈ホントのじぶん〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 6885,
+      "end_seconds": 7040,
+      "title_zh_tw": "《WORKING!!》愛談與尾聲兩曲預告",
+      "summary_zh_tw": "熱情分享對動畫《WORKING!!》與角色配對的喜愛，並說明本場不設安可，將唱完最後兩首並進行會員限定告知。",
+      "clips": []
+    },
+    {
+      "chapter_index": 12,
+      "start_seconds": 7280,
+      "end_seconds": 7411,
+      "title_zh_tw": "會員限定翻唱告知與最終曲預告",
+      "summary_zh_tw": "預告下播後將在會員限定公開與 Riona 的合唱翻唱，感謝會員支持並介紹壓軸曲〈ハナミズキ〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 13,
+      "start_seconds": 7724,
+      "end_seconds": 7790,
+      "title_zh_tw": "謝幕道別",
+      "summary_zh_tw": "感謝觀眾一路收看到最後，愉快地結束本場歌回直播。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "Z4HstxElqHE",
+      "title": "【歌詞付き】空と君のあいだに(SoratoKiminoAidani)・中島みゆき(NakajimaMiyuki)【虎金妃笑虎/縦型歌枠(2025/3/19)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 250,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w2-b026",
+  "source_generated_at": "2026-12-14T03:43:40Z"
+}

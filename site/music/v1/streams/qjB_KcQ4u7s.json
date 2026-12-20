@@ -1,0 +1,414 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "qjB_KcQ4u7s",
+  "channel_id": "UCvInZx9h3jC2JzsIzoOebWg",
+  "channel_name": "Shiranui Flare",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】楽しく歌う！🎤 singing stream【不知火フレア/ホロライブ】",
+  "published_at": "2022-10-24T03:39:44Z",
+  "duration_seconds": 9730,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "不知火フレア"
+  ],
+  "stream_summary_zh_tw": "不知火芙蕾雅的日常歌回直播，以柔和的雜談麥克風演唱 J-POP、動畫歌、Vocaloid 與感性抒情曲共 17 首（含《K》音域試唱片段），最後以原創曲《SkySonar》作結，並接續分享《斯普拉遁》周邊採購趣事與讀信。",
+  "track_count": 18,
+  "playable_track_count": 18,
+  "talk_chapter_count": 2,
+  "clip_count": 6,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_fb5f9d8e64",
+      "start_seconds": 446,
+      "end_seconds": 595,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ラムのラブソング",
+      "title_canonical": "ラムのラブソング",
+      "original_artist": "松谷祐子",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_258f1c1293",
+      "start_seconds": 671,
+      "end_seconds": 912,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "車輪の唄",
+      "title_canonical": "車輪の唄",
+      "original_artist": "BUMP OF CHICKEN",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_ff44432e8e",
+      "start_seconds": 1003,
+      "end_seconds": 1062,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "K",
+      "title_canonical": "K",
+      "original_artist": "BUMP OF CHICKEN",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": "試唱片段（因音域過低且轉高音困難而中止改唱下一首）",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_0fddc09824",
+      "start_seconds": 1107,
+      "end_seconds": 1260,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ダンデライオン",
+      "title_canonical": "ダンデライオン",
+      "original_artist": "BUMP OF CHICKEN",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_9ba3300095",
+      "start_seconds": 1289,
+      "end_seconds": 1550,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "恋はスリル、ショック、サスペンス",
+      "title_canonical": "恋はスリル、ショック、サスペンス",
+      "original_artist": "愛内里菜",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_e7e3341925",
+      "start_seconds": 1590,
+      "end_seconds": 1790,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "メランコリック",
+      "title_canonical": "メランコリック",
+      "original_artist": "Junky",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_aaa2cb58a6",
+      "start_seconds": 1845,
+      "end_seconds": 2078,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "空色デイズ",
+      "title_canonical": "空色デイズ",
+      "original_artist": "中川翔子",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_408b30b1eb",
+      "start_seconds": 2127,
+      "end_seconds": 2334,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "悲しみよこんにちは",
+      "title_canonical": "悲しみよこんにちは",
+      "original_artist": "斉藤由貴",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_9bddc63cd4",
+      "start_seconds": 2438,
+      "end_seconds": 2681,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "GRIP!",
+      "title_canonical": "GRIP!",
+      "original_artist": "Every Little Thing",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_77179301cf",
+      "start_seconds": 2771,
+      "end_seconds": 3060,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ETERNAL BLAZE",
+      "title_canonical": "ETERNAL BLAZE",
+      "original_artist": "水樹奈々",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_a31b9fb639",
+      "start_seconds": 3120,
+      "end_seconds": 3336,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "YUME日和",
+      "title_canonical": "YUME日和",
+      "original_artist": "島谷ひとみ",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_2ee003a8ae",
+      "start_seconds": 3393,
+      "end_seconds": 3600,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "からくりピエロ",
+      "title_canonical": "からくりピエロ",
+      "original_artist": "40mP",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_cfafc2ad9d",
+      "start_seconds": 3675,
+      "end_seconds": 3981,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "魂のルフラン",
+      "title_canonical": "魂のルフラン",
+      "original_artist": "高橋洋子",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_77340b24d5",
+      "start_seconds": 4010,
+      "end_seconds": 4236,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "藍二乗",
+      "title_canonical": "藍二乗",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_d33cd4a556",
+      "start_seconds": 4270,
+      "end_seconds": 4491,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ヒッチコック",
+      "title_canonical": "ヒッチコック",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_d8ded98997",
+      "start_seconds": 4541,
+      "end_seconds": 4801,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "心拍数♯0822",
+      "title_canonical": "心拍数♯0822",
+      "original_artist": "蝶々P",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_96714bb3ec",
+      "start_seconds": 4869,
+      "end_seconds": 5133,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "明日への扉",
+      "title_canonical": "明日への扉",
+      "original_artist": "I WiSH",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_a1ae392617",
+      "start_seconds": 5205,
+      "end_seconds": 5451,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "SkySonar",
+      "title_canonical": "SkySonar",
+      "original_artist": "不知火フレア",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": "壓軸原創曲",
+      "clips": [
+        {
+          "clip_video_id": "86HrGbMrka8",
+          "title": "【ホロライブ切り抜き】スプラ3をやりすぎて時空を歪めちゃったフレアちゃんw【不知火フレア】",
+          "channel_name": "初風",
+          "published_at": null,
+          "duration_seconds": 98,
+          "source_start_seconds": 5205,
+          "attach_type": "track",
+          "track_index": 18,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "EmqdbhyU2YQ",
+          "title": "【ホロライブ切り抜き】22年10月22日フレアちゃん歌枠セトリダイジェスト【不知火フレア】",
+          "channel_name": "ERAN",
+          "published_at": null,
+          "duration_seconds": 140,
+          "source_start_seconds": 5205,
+          "attach_type": "track",
+          "track_index": 18,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "hXY5ZZj4clc",
+          "title": "【hololive 精華】芙蕾雅幾乎每天都在私下玩斯普拉遁,其中一天甚至玩超過24小時?!【不知火芙蕾雅/不知火フレア 】",
+          "channel_name": "vtuber能量補充中",
+          "published_at": null,
+          "duration_seconds": 117,
+          "source_start_seconds": 5205,
+          "attach_type": "track",
+          "track_index": 18,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 445,
+      "title_zh_tw": "開場片頭與麥克風設定說明",
+      "summary_zh_tw": "播放片頭動畫後問候觀眾，說明本次改用日常雜談麥克風進行柔和曲風歌回，以保護嗓音。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 5452,
+      "end_seconds": 9729,
+      "title_zh_tw": "雜談與 Super Chat 感謝讀信",
+      "summary_zh_tw": "分享《斯普拉遁》遊玩時數、與白上吹雪前往任天堂商店及寶可夢中心採購的趣事，隨後唸讀先前與本日的 Super Chat。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "2s1IIrISQ2k",
+      "title": "게임을 너무해서 측정시간에 버그가 일어남 ㅋㅋ [시라누이 후레아]",
+      "channel_name": "츠유 Tsuyu",
+      "published_at": null,
+      "duration_seconds": 85,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "VVIr1NwcD14",
+      "title": "대답이 이상한데요..? [시라누이 후레아]",
+      "channel_name": "엘새 エルセ",
+      "published_at": null,
+      "duration_seconds": 69,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "YHT03_ODWQ0",
+      "title": "대체 뭘 본 거죠...?",
+      "channel_name": "하땃쥐 Hatachi",
+      "published_at": null,
+      "duration_seconds": 79,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b036",
+  "source_generated_at": "2026-12-14T06:05:00Z"
+}

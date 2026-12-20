@@ -1,0 +1,174 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "iciyd9IfrHA",
+  "channel_id": "UC1DCedRgGHBdm81E1llLhOQ",
+  "channel_name": "Usada Pekora",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】1周年直前！みんなと一緒に過ごすぺこ！【ホロライブ/兎田ぺこら】",
+  "published_at": "2020-07-16T15:07:54Z",
+  "duration_seconds": 3567,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Usada Pekora"
+  ],
+  "stream_summary_zh_tw": "兔田佩克拉在出道一週年前夕舉辦的紀念歌回直播。開場回顧過去一年的點滴後，一連獻唱了〈そばかす〉、〈Honey♥Come!!〉、首次歌回曾唱過的〈風になる〉、挑戰饒舌快嘴的翻唱名曲〈ディスコミュ星人〉、〈残酷な天使のテーゼ〉，以及充滿回憶的〈Shiny Smily Story〉與代表曲〈ファンサ〉共 8 首歌曲，與野兔們一同迎接一週年。",
+  "track_count": 8,
+  "playable_track_count": 8,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_73a1b8439f",
+      "start_seconds": 628,
+      "end_seconds": 875,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "そばかす",
+      "title_canonical": "そばかす",
+      "original_artist": "JUDY AND MARY",
+      "singers": [
+        "Usada Pekora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_81415cd877",
+      "start_seconds": 977,
+      "end_seconds": 1220,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Honey♥Come!!",
+      "title_canonical": "Honey♥Come!!",
+      "original_artist": "小倉唯",
+      "singers": [
+        "Usada Pekora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_c20b76eae8",
+      "start_seconds": 1385,
+      "end_seconds": 1635,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "風になる",
+      "title_canonical": "風になる",
+      "original_artist": "つじあやの",
+      "singers": [
+        "Usada Pekora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_73bb275bf7",
+      "start_seconds": 1739,
+      "end_seconds": 2005,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "黒毛和牛上塩タン焼680円",
+      "title_canonical": "黒毛和牛上塩タン焼680円",
+      "original_artist": "大塚愛",
+      "singers": [
+        "Usada Pekora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_962d5a3619",
+      "start_seconds": 2129,
+      "end_seconds": 2316,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ディスコミュ星人",
+      "title_canonical": "ディスコミュ星人",
+      "original_artist": "ナユタン星人",
+      "singers": [
+        "Usada Pekora"
+      ],
+      "version_note": "兔田佩克拉人氣翻唱曲（挑戰高速饒舌段落）",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_be9132c6fa",
+      "start_seconds": 2469,
+      "end_seconds": 2714,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "残酷な天使のテーゼ",
+      "title_canonical": "残酷な天使のテーゼ",
+      "original_artist": "高橋洋子",
+      "singers": [
+        "Usada Pekora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_f8df3a45a1",
+      "start_seconds": 2906,
+      "end_seconds": 3024,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Shiny Smily Story",
+      "title_canonical": "Shiny Smily Story",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Usada Pekora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_0432370895",
+      "start_seconds": 3141,
+      "end_seconds": 3361,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ファンサ",
+      "title_canonical": "ファンサ",
+      "original_artist": "mona (CV: 夏川椎菜)",
+      "singers": [
+        "Usada Pekora"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 627,
+      "title_zh_tw": "一週年前夕感言與開場問候",
+      "summary_zh_tw": "與野兔們回顧出道即將滿一週年的感想並準備開始歌回。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3362,
+      "end_seconds": 3567,
+      "title_zh_tw": "一週年紀念倒數與結尾道別",
+      "summary_zh_tw": "在〈ファンサ〉之後與觀眾感謝道別，迎接隔日的一週年紀念。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b108",
+  "source_generated_at": "2026-12-14T11:10:00Z"
+}

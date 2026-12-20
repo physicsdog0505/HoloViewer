@@ -1,0 +1,462 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "fUEnTLLN9sQ",
+  "channel_id": "UCMwGHR0BTZuLsmjY_NT5Pwg",
+  "channel_name": "Ninomae Ina’nis",
+  "group": "EN",
+  "member_status": "active",
+  "title": "【KARAOKE】 WWEEEEEEEEeeeeeeeee",
+  "published_at": "2023-06-18T22:24:34Z",
+  "duration_seconds": 4633,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Ninomae Ina'nis"
+  ],
+  "stream_summary_zh_tw": "一伊那爾棲睽違約兩個月舉辦的可留檔 3D 舞台歌回，採隨性點歌方式演唱多首 Vocaloid 經典曲與人氣動畫主題曲，中間穿插挑戰《アイドル》與《白日》第一段短版，最後以《Rea(s)oN》作為安可曲並預告即將休假一週與 Connect the World 演唱會。",
+  "track_count": 14,
+  "playable_track_count": 14,
+  "talk_chapter_count": 11,
+  "clip_count": 9,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_61b141b110",
+      "start_seconds": 374,
+      "end_seconds": 585,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Fuwa Fuwa Time",
+      "title_canonical": "ふわふわ時間",
+      "original_artist": "放課後ティータイム",
+      "singers": [
+        "Ninomae Ina'nis"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_ceef3ed493",
+      "start_seconds": 670,
+      "end_seconds": 869,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Matryoshka",
+      "title_canonical": "マトリョシカ",
+      "original_artist": "ハチ",
+      "singers": [
+        "Ninomae Ina'nis"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_c33e2163e1",
+      "start_seconds": 965,
+      "end_seconds": 1156,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "六兆年と一夜物語",
+      "title_canonical": "六兆年と一夜物語",
+      "original_artist": "kemu feat. IA",
+      "singers": [
+        "Ninomae Ina'nis"
+      ],
+      "version_note": "開頭曾因 Key 不合而重啟一次",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_39e7dd20ee",
+      "start_seconds": 1257,
+      "end_seconds": 1430,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "二息歩行",
+      "title_canonical": "二息歩行",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Ninomae Ina'nis"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_9425a605dc",
+      "start_seconds": 1485,
+      "end_seconds": 1697,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "独りんぼエンヴィー",
+      "title_canonical": "独りんぼエンヴィー",
+      "original_artist": "koyori (電ポルP) feat. 初音ミク",
+      "singers": [
+        "Ninomae Ina'nis"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_ec0387cf00",
+      "start_seconds": 1744,
+      "end_seconds": 1989,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "悪魔の子",
+      "title_canonical": "悪魔の子",
+      "original_artist": "ヒグチアイ",
+      "singers": [
+        "Ninomae Ina'nis"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "8GCwzy5zpbs",
+          "title": "「即使世界很殘酷,我也依然愛著祭司」Ina歌回演唱悪魔の子【Ninomae Ina'nis/一伊那爾栖】KK十字A",
+          "channel_name": "KK十字A",
+          "published_at": null,
+          "duration_seconds": 252,
+          "source_start_seconds": 1744,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_5815ac902d",
+      "start_seconds": 2047,
+      "end_seconds": 2301,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "CRY BABY",
+      "title_canonical": "Cry Baby",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "Ninomae Ina'nis"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_c09abe256a",
+      "start_seconds": 2358,
+      "end_seconds": 2624,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "i beg you",
+      "title_canonical": "I beg you",
+      "original_artist": "Aimer",
+      "singers": [
+        "Ninomae Ina'nis"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_561cfeab3f",
+      "start_seconds": 2932,
+      "end_seconds": 3022,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アイドル",
+      "title_canonical": "アイドル",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Ninomae Ina'nis"
+      ],
+      "version_note": "僅演唱第一段（畫面歌單未列出）",
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_ddda4dbac2",
+      "start_seconds": 3103,
+      "end_seconds": 3301,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハルシオン",
+      "title_canonical": "ハルジオン",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Ninomae Ina'nis"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_aed98194d8",
+      "start_seconds": 3381,
+      "end_seconds": 3508,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "白日",
+      "title_canonical": "白日",
+      "original_artist": "King Gnu",
+      "singers": [
+        "Ninomae Ina'nis"
+      ],
+      "version_note": "僅演唱第一段",
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_53587d945e",
+      "start_seconds": 3600,
+      "end_seconds": 3773,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "U",
+      "title_canonical": "U",
+      "original_artist": "millennium parade × Belle",
+      "singers": [
+        "Ninomae Ina'nis"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_bac5100873",
+      "start_seconds": 3857,
+      "end_seconds": 4056,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "MIXED NUTS",
+      "title_canonical": "ミックスナッツ",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "Ninomae Ina'nis"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_20b567ca6a",
+      "start_seconds": 4300,
+      "end_seconds": 4593,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Rea(s)oN",
+      "title_canonical": "Rea(s)oN",
+      "original_artist": "神崎エルザ starring ReoNa",
+      "singers": [
+        "Ninomae Ina'nis"
+      ],
+      "version_note": "安可曲",
+      "clips": [
+        {
+          "clip_video_id": "Be5VUmuaTGA",
+          "title": "Ina tells the reason why is it an Archived Karaoke 【Hololive EN】",
+          "channel_name": "Random Tako",
+          "published_at": null,
+          "duration_seconds": 32,
+          "source_start_seconds": 4300,
+          "attach_type": "track",
+          "track_index": 14,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 187,
+      "end_seconds": 374,
+      "title_zh_tw": "開場問候與可留檔歌回說明",
+      "summary_zh_tw": "向觀眾打招呼，提到距上次歌回已隔近兩個月，並說明因英文歌儲備不多而選擇舉辦可留檔歌回。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 585,
+      "end_seconds": 670,
+      "title_zh_tw": "隨性選歌與房間升溫",
+      "summary_zh_tw": "表示今天沒有預排固定歌單，打算從曲庫隨機挑歌來唱，並開冷氣降溫。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 869,
+      "end_seconds": 965,
+      "title_zh_tw": "Vocaloid 音域進步感言",
+      "summary_zh_tw": "感嘆 Vocaloid 歌曲很難唱，但也發現自己比出道初期更容易唱上高音。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1156,
+      "end_seconds": 1257,
+      "title_zh_tw": "高速歌詞挑戰心得",
+      "summary_zh_tw": "笑稱自己不擅長快速唸詞，但仍決定繼續挑戰沒在歌回唱過的 Vocaloid 歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1697,
+      "end_seconds": 1744,
+      "title_zh_tw": "切換非 Vocaloid 曲風",
+      "summary_zh_tw": "表示該換換口味挑一首非 Vocaloid 歌曲，試圖挑戰先前沒唱準音的曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 1989,
+      "end_seconds": 2047,
+      "title_zh_tw": "練習成果分享",
+      "summary_zh_tw": "提到自己很常拿這首和同作品歌曲來練習，覺得努力練習果然有回報。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 2624,
+      "end_seconds": 2932,
+      "title_zh_tw": "高音挑戰遇瓶頸與喉嚨調整",
+      "summary_zh_tw": "嘗試挑戰另一首高音曲目但中途因用嗓過度而放棄，決定下次降 Key 再戰並先試唱熟記第一段的歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 3022,
+      "end_seconds": 3103,
+      "title_zh_tw": "預告尚未練熟的新曲與嘗試",
+      "summary_zh_tw": "表示該曲還沒練習完整，接著從清單中挑出另一首尚未在歌回唱過的歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 3508,
+      "end_seconds": 3600,
+      "title_zh_tw": "暖嗓反思與本篇倒數",
+      "summary_zh_tw": "坦言開播前 45 分鐘才起床忘了先暖嗓，並整理歌單文字準備進入本篇尾聲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 3773,
+      "end_seconds": 3857,
+      "title_zh_tw": "加碼一首嗨歌收尾",
+      "summary_zh_tw": "表示想用令人興奮的「waku waku」氣氛結束本篇，因此再加唱一首。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 4056,
+      "end_seconds": 4300,
+      "title_zh_tw": "休假與 Connect the World 預告暨歌單截圖時間",
+      "summary_zh_tw": "宣布將因家庭事務休假約一週並於 Connect the World 演唱會後回歸，同時調整站位讓觀眾完整截圖歌單後進入安可。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "-dppEtTUKEI",
+      "title": "Ina Goes Brrrr",
+      "channel_name": "Takomachi Ch.",
+      "published_at": null,
+      "duration_seconds": 12,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "1u_p_0bmIaE",
+      "title": "Ina's \"Nyu\" is Super Cute",
+      "channel_name": "Takomachi Ch.",
+      "published_at": null,
+      "duration_seconds": 14,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "FqOh_xKQOyk",
+      "title": "Ina's King Nyu is Super Cute",
+      "channel_name": "Takomachi Ch.",
+      "published_at": null,
+      "duration_seconds": 44,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "HMWVyEPp-J4",
+      "title": "It's A FUN SING TO SONG !! | Hololive EN",
+      "channel_name": "Takomachi Ch.",
+      "published_at": null,
+      "duration_seconds": 87,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "SZHOvgewfrc",
+      "title": "Ina Said That It's a Fun Sing to Song !",
+      "channel_name": "Takomachi Ch.",
+      "published_at": null,
+      "duration_seconds": 39,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "j8_Rx8oC1iQ",
+      "title": "Ina goes brrrrrrr 【Hololive EN】",
+      "channel_name": "Random Tako",
+      "published_at": null,
+      "duration_seconds": 9,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "tOd_H-trTr4",
+      "title": "Ina歌回時的各種可愛偷笑時刻 同場加映: Ina親身傳授她練高音的方法!【Ninomae Ina'nis】【Hololive 中文】",
+      "channel_name": "Kahng",
+      "published_at": null,
+      "duration_seconds": 259,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b019",
+  "source_generated_at": "2026-12-14T09:46:00Z"
+}

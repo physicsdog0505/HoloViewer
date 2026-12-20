@@ -1,0 +1,262 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "szm6LQlpevQ",
+  "channel_id": "UCDqI2jOz0weumE8s7paEk6g",
+  "channel_name": "Robocosan",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌】ENJOY　SING　A　SONG☀ プチ告知も🎶🎶【ホロライブ/ロボ子さん】",
+  "published_at": "2021-08-06T12:28:49Z",
+  "duration_seconds": 4535,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Robocosan"
+  ],
+  "stream_summary_zh_tw": "本場為蘿蔔子的午後歌回與小告知直播，演唱了Official髭男dism、syudou與《BLEACH》、《排球少年!!》、《Free!》等人氣動畫歌曲，期間與觀眾輕鬆聊天並於尾聲公布聯動與活動預告。",
+  "track_count": 11,
+  "playable_track_count": 11,
+  "talk_chapter_count": 7,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_1f3ec03176",
+      "start_seconds": 574,
+      "end_seconds": 825,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ビンテージ",
+      "title_canonical": "ビンテージ",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_74e9b5cd42",
+      "start_seconds": 915,
+      "end_seconds": 1110,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "コールボーイ",
+      "title_canonical": "コールボーイ",
+      "original_artist": "syudou",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_52014d6316",
+      "start_seconds": 1195,
+      "end_seconds": 1345,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ドグマ",
+      "title_canonical": "ドグマ",
+      "original_artist": "シスター・クレア",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_2d9d82849e",
+      "start_seconds": 1574,
+      "end_seconds": 1985,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "灼熱スイッチ",
+      "title_canonical": "灼熱スイッチ",
+      "original_artist": "雀が原中学卓球部",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_b24a12352b",
+      "start_seconds": 2040,
+      "end_seconds": 2132,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "イケナイ太陽",
+      "title_canonical": "イケナイ太陽",
+      "original_artist": "ORANGE RANGE",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": "途中終了",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_47603d9e1d",
+      "start_seconds": 2210,
+      "end_seconds": 2375,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "*〜アスタリスク〜",
+      "title_canonical": "*〜アスタリスク〜",
+      "original_artist": "ORANGE RANGE",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_c7f954c903",
+      "start_seconds": 2450,
+      "end_seconds": 2675,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "少女S",
+      "title_canonical": "少女S",
+      "original_artist": "SCANDAL",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_474e4e5a5f",
+      "start_seconds": 2775,
+      "end_seconds": 2950,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "爆笑",
+      "title_canonical": "爆笑",
+      "original_artist": "syudou",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_9d7f4e01bf",
+      "start_seconds": 3604,
+      "end_seconds": 3700,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アポロ",
+      "title_canonical": "アポロ",
+      "original_artist": "ポルノグラフィティ",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": "ショート / 歌詞うろ覚え",
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_a9aa6d8a72",
+      "start_seconds": 3858,
+      "end_seconds": 4030,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "イマジネーション",
+      "title_canonical": "イマジネーション",
+      "original_artist": "SPYAIR",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_9b2089097c",
+      "start_seconds": 4145,
+      "end_seconds": 4385,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "SPLASH FREE",
+      "title_canonical": "SPLASH FREE",
+      "original_artist": "STYLE FIVE",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 573,
+      "title_zh_tw": "開場問候與近況閒聊",
+      "summary_zh_tw": "向ろぼさー打招呼，聊聊當天的狀態並準備開場歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 826,
+      "end_seconds": 914,
+      "title_zh_tw": "曲間雜談",
+      "summary_zh_tw": "與觀眾互動並挑選syudou的歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1346,
+      "end_seconds": 1573,
+      "title_zh_tw": "聊〈ドグマ〉與動畫話題",
+      "summary_zh_tw": "分享演唱〈ドグマ〉的心得並切換到熱血動畫歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2133,
+      "end_seconds": 2209,
+      "title_zh_tw": "《BLEACH》主題曲點歌閒聊",
+      "summary_zh_tw": "因〈イケナイ太陽〉太久沒唱而提早結束，改從觀眾點歌挑選《BLEACH》名曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2951,
+      "end_seconds": 3603,
+      "title_zh_tw": "中場長談與點歌討論",
+      "summary_zh_tw": "與聊天室深入聊天、休息喝水並試找懷舊金曲伴奏。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 3701,
+      "end_seconds": 3857,
+      "title_zh_tw": "運動動畫主題曲話題",
+      "summary_zh_tw": "聊起喜歡《排球少年!!》等運動動畫，準備演唱〈イマジネーション〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 4386,
+      "end_seconds": 4535,
+      "title_zh_tw": "小告知與收尾道別",
+      "summary_zh_tw": "公布接下來與其他成員的合作及直播行程預告，並向觀眾道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b073",
+  "source_generated_at": "2026-12-14T09:30:00Z"
+}

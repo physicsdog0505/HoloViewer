@@ -1,0 +1,247 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "WNUJdRsBi1o",
+  "channel_id": "UC5CwaMl1eIgY8h02uZw7u8A",
+  "channel_name": "Hoshimachi Suisei",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠 / 大告知アリ！】鼻ドスを乗り越えてうたう‼ 告知はみんな待望のアレ【ホロライブ / 星街すいせい】",
+  "published_at": "2025-10-24T13:13:20Z",
+  "duration_seconds": 3976,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [],
+  "stream_summary_zh_tw": "星街彗星於 2025 年 10 月 24 日舉行的含重大告知歌回，全長約 66 分鐘，以 Vaundy 的〈東京フラッシュ〉開場並以〈怪獣の花唄〉作結，共演唱 9 首歌曲。上半場她帶著剛從鼻塞與鼻腔治療恢復的狀態，選唱了なとり、HANA、ちゃんみな、ジミーサムP、King Gnu、古川本舗等人的作品以及專輯《新星目録》收錄曲的個人獨唱版；下半場約 51 分鐘起進入重大告知環節，正式宣布 2024 年巡迴《Spectra of Nova》與日本武道館演唱會《SuperNova》Blu-ray 開放預購及巡迴周邊再販資訊。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 6,
+  "clip_count": 2,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_195f0ffeb0",
+      "start_seconds": 274,
+      "end_seconds": 509,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "東京フラッシュ",
+      "title_canonical": "東京フラッシュ",
+      "original_artist": "Vaundy",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_1159c0e0e8",
+      "start_seconds": 635,
+      "end_seconds": 770,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "スリープウォーク",
+      "title_canonical": "スリープウォーク",
+      "original_artist": "なとり",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_f186494386",
+      "start_seconds": 847,
+      "end_seconds": 988,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Drop",
+      "title_canonical": "Drop",
+      "original_artist": "HANA",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_45fdc28e65",
+      "start_seconds": 1081,
+      "end_seconds": 1281,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "SAD SONG",
+      "title_canonical": "SAD SONG",
+      "original_artist": "ちゃんみな",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_f182dcbaa1",
+      "start_seconds": 1440,
+      "end_seconds": 1656,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Calc.",
+      "title_canonical": "Calc.",
+      "original_artist": "ジミーサムP",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_45fe88e338",
+      "start_seconds": 1894,
+      "end_seconds": 2086,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "DEADPOOL",
+      "title_canonical": "DEADPOOL",
+      "original_artist": "星街すいせい feat. 花譜",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": "Solo 演唱版",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_aed98194d8",
+      "start_seconds": 2171,
+      "end_seconds": 2440,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "白日",
+      "title_canonical": "白日",
+      "original_artist": "King Gnu",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_566baf6b29",
+      "start_seconds": 2570,
+      "end_seconds": 2822,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "スーパー・ノヴァ",
+      "title_canonical": "スーパー・ノヴァ",
+      "original_artist": "古川本舗",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": "降 4 Key（-4）演唱",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_9d14188033",
+      "start_seconds": 2856,
+      "end_seconds": 3072,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "怪獣の花唄",
+      "title_canonical": "怪獣の花唄",
+      "original_artist": "Vaundy",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 274,
+      "title_zh_tw": "開場待機時間",
+      "summary_zh_tw": "開播初期播放待機背景音樂，等待觀眾進場後直接以第一首歌曲揭開序幕。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 509,
+      "end_seconds": 635,
+      "title_zh_tw": "久違歌回問候與告知預告",
+      "summary_zh_tw": "向觀眾問候並說明這是近期久違的歌回，澄清今日重大告知並非演唱會再演，並預告將於 21:50 左右公開消息，同時感謝 JOYSOUND 提供伴奏音源。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1281,
+      "end_seconds": 1440,
+      "title_zh_tw": "暢聊選秀節目與偶像推活",
+      "summary_zh_tw": "分享觀看ちゃんみな企劃的《No No Girls》選秀節目深受感動，並提到自己非常喜歡成員 JISOO 及其短髮造型與新歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1656,
+      "end_seconds": 1894,
+      "title_zh_tw": "臨時加歌與選曲考量",
+      "summary_zh_tw": "確認剩餘時間後決定加唱曲目，提到原本想練習〈怪獣〉等近期熱門歌曲但時間不足，最後決定演唱曾在可口可樂現場活動上首次以獨唱形式演出的個人專輯收錄曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2440,
+      "end_seconds": 2570,
+      "title_zh_tw": "耳鼻喉科治療趣談與降 Key 挑戰",
+      "summary_zh_tw": "向觀眾解釋先前提到的上咽喉鼻腔治療經驗，接著準備挑戰降 4 個半音演唱古川本舗十多年前的經典曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 3072,
+      "end_seconds": 3976,
+      "title_zh_tw": "重大告知：巡迴與武道館演唱會 Blu-ray 發售",
+      "summary_zh_tw": "正式宣布《Spectra of Nova》巡迴與《SuperNova》日本武道館演唱會 Blu-ray 自當晚 22:00 起開放預購，詳細展示初回限定外盒、特製小冊子、貼紙、壓克力票卡磚與雙碟套組特典，說明下次公演先行抽選序號每人限領一組的規定，並同步告知巡迴周邊再販與近期合作動態後收播。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "5mkOTA0_a5k",
+      "title": "Suisei's Blu-rays Give Advance Lottery For Next Concert (Hoshimachi Suisei / Hololive) [Eng Subs]",
+      "channel_name": "Yura",
+      "published_at": null,
+      "duration_seconds": 355,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Tx7r1AXnOVw",
+      "title": "《白日》唱完完美高音馬上忘記歌詞段落 \" 欸!? \" 的反應超可愛 ! / 巡迴&武道館 LIVE BD 販售情報來了 !【星街すいせい/星街彗星】",
+      "channel_name": "星火(セイカ) Clip",
+      "published_at": null,
+      "duration_seconds": 488,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w2-b006",
+  "source_generated_at": "2026-12-13T21:59:00Z"
+}

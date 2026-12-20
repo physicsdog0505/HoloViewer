@@ -1,0 +1,467 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "HJ5Zwzd6h18",
+  "channel_id": "UCMwGHR0BTZuLsmjY_NT5Pwg",
+  "channel_name": "Ninomae Ina’nis",
+  "group": "EN",
+  "member_status": "active",
+  "title": "【Karaoke】 Ina Sing Sing Ina Ina Sing Sing",
+  "published_at": "2022-03-10T23:12:34Z",
+  "duration_seconds": 3939,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Ninomae Ina'nis"
+  ],
+  "stream_summary_zh_tw": "本場為 Ninomae Ina'nis 的歌回，演唱包含日文、韓文共 10 首歌曲，包含《龍與雀斑公主》插曲、Younha 的〈혜성〉及兩首 YOASOBI 安可曲，結尾分享喉嚨與氣喘近況並宣傳活動。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 2,
+  "clip_count": 20,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_b03d95f58f",
+      "start_seconds": 370,
+      "end_seconds": 665,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ANIMA",
+      "title_canonical": "ANIMA",
+      "original_artist": "ReoNa",
+      "singers": [
+        "Ninomae Ina'nis"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_25c6c49a8c",
+      "start_seconds": 770,
+      "end_seconds": 1055,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ドライフラワー",
+      "title_canonical": "ドライフラワー",
+      "original_artist": "優里",
+      "singers": [
+        "Ninomae Ina'nis"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_01b0613fb9",
+      "start_seconds": 1172,
+      "end_seconds": 1415,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "魔法",
+      "title_canonical": "魔法",
+      "original_artist": "Myuk",
+      "singers": [
+        "Ninomae Ina'nis"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_53587d945e",
+      "start_seconds": 1520,
+      "end_seconds": 1768,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "U",
+      "title_canonical": "U",
+      "original_artist": "millennium parade × Belle",
+      "singers": [
+        "Ninomae Ina'nis"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_ee242a411f",
+      "start_seconds": 1821,
+      "end_seconds": 2130,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "心のそばに",
+      "title_canonical": "心のそばに",
+      "original_artist": "Belle / 中村佳穂",
+      "singers": [
+        "Ninomae Ina'nis"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_0d547a2a67",
+      "start_seconds": 2213,
+      "end_seconds": 2412,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "モザイクロール",
+      "title_canonical": "モザイクロール",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Ninomae Ina'nis"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_1490e15541",
+      "start_seconds": 2520,
+      "end_seconds": 2825,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "unlasting",
+      "title_canonical": "unlasting",
+      "original_artist": "LiSA",
+      "singers": [
+        "Ninomae Ina'nis"
+      ],
+      "version_note": "提前結束",
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_243077c3e1",
+      "start_seconds": 2926,
+      "end_seconds": 3135,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "혜성 (ほうき星)",
+      "title_canonical": "혜성",
+      "original_artist": "Younha",
+      "singers": [
+        "Ninomae Ina'nis"
+      ],
+      "version_note": "韓文版",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_5a2c63ecbb",
+      "start_seconds": 3190,
+      "end_seconds": 3475,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夜に駆ける",
+      "title_canonical": "夜に駆ける",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Ninomae Ina'nis"
+      ],
+      "version_note": "安可曲",
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_b42b5cd9de",
+      "start_seconds": 3490,
+      "end_seconds": 3750,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "群青",
+      "title_canonical": "群青",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Ninomae Ina'nis"
+      ],
+      "version_note": "安可曲",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 370,
+      "title_zh_tw": "開場與 OBS 重裝、喉嚨狀況說明",
+      "summary_zh_tw": "向觀眾打招呼，聊到重裝 OBS 設定與當天的喉嚨狀態。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3750,
+      "end_seconds": 3939,
+      "title_zh_tw": "健康近況更新與 hololive Fes 宣傳",
+      "summary_zh_tw": "分享就醫與氣喘控制近況，並宣傳即將登場的 hololive Fes 活動。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "1mjvzZnC8Sk",
+      "title": "Ina Can't Wait To Meet Everyone In 3D!!!",
+      "channel_name": "Alpha.K",
+      "published_at": null,
+      "duration_seconds": 50,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "5eB0obhm088",
+      "title": "Ina喉嚨最新情況【Ninomae Inanis】【hololiveEN】【中英字幕】",
+      "channel_name": "DD烤肉MAN",
+      "published_at": null,
+      "duration_seconds": 167,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "B9qVO0ErJnE",
+      "title": "Takodachi今天也~很可愛~【Ninomae Ina'nis】【Hololive 精華】",
+      "channel_name": "單推Ina的烤餅乾工房",
+      "published_at": null,
+      "duration_seconds": 72,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "FF-nBNcoLrY",
+      "title": "【hololive/Startend】今週一番聴かれた曲は?ホロライブ歌みた週間ランキング50 most viewed cover song this week 2022/4/15~2022/4/22",
+      "channel_name": "ホロ歌は癒しの万能薬hololive songs",
+      "published_at": null,
+      "duration_seconds": 1711,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "H4MERucyNZA",
+      "title": "【創作影片】Ina與Kobo一起Wah【Ninomae Ina'nis / Kobo Kanaeru】【hololive中文精華】",
+      "channel_name": "鯊魚的深海烤肉店",
+      "published_at": null,
+      "duration_seconds": 34,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Nnu7QY8GmYs",
+      "title": "천식 걸렸을 지도 몰라서 걱정한 이나 (그리고 '혜성' 이야기)",
+      "channel_name": "하땃쥐 Hatachi",
+      "published_at": null,
+      "duration_seconds": 143,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "PFUMSLKybug",
+      "title": "[EN SUBS] Rare Korean Ina Moments (Part 2)",
+      "channel_name": "Takomachi Ch.",
+      "published_at": null,
+      "duration_seconds": 253,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "R1_B5ZMr3HA",
+      "title": "Hi :D",
+      "channel_name": "Takomachi Ch.",
+      "published_at": null,
+      "duration_seconds": 31,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "REVP8DgzfCk",
+      "title": "\"𝒕𝒉𝒆𝒏 𝒎𝒚 𝒇𝒂𝒎𝒊𝒍𝒚 𝒕𝒉𝒊𝒏𝒌𝒔, 𝒊'𝒎 𝒂 𝒍𝒊𝒕𝒕𝒍𝒆 𝒄𝒓𝒂𝒛𝒚\"",
+      "channel_name": "Aiko Okonomiyaki",
+      "published_at": null,
+      "duration_seconds": 45,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Uv6f7dbpJTk",
+      "title": "Ina 平常練習高音的方式讓家人覺得她有點瘋了?!Weeeeeeeeeee! 【Ninomae Ina'nis】【Hololive 中文精華】",
+      "channel_name": "單推的DD烤肉Man",
+      "published_at": null,
+      "duration_seconds": 55,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "YI3mwBh3h5M",
+      "title": "Eye Drop Meme #InaMeme | Hololive EN",
+      "channel_name": "Takomachi Ch.",
+      "published_at": null,
+      "duration_seconds": 22,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "a-y5efu3bMQ",
+      "title": "Ina's Family Think Ina Has Gone Crazy Because of ...",
+      "channel_name": "Takomachi Ch.",
+      "published_at": null,
+      "duration_seconds": 84,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "h3OCqA7cvjg",
+      "title": "uuuuuuuu~ (but it's Ina)",
+      "channel_name": "Takomachi Ch.",
+      "published_at": null,
+      "duration_seconds": 11,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "hbrTM6ZupgY",
+      "title": "이나가 한국어로 부른 윤하 - 혜성",
+      "channel_name": "버튜버 팬박스",
+      "published_at": null,
+      "duration_seconds": 196,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "lwE-mU6nViw",
+      "title": "uuuuuuuu (but it's Ina) | Hololive EN",
+      "channel_name": "Takomachi Ch.",
+      "published_at": null,
+      "duration_seconds": 90,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "mkzkkRJeXm8",
+      "title": "Listening To YOASOBI Be Like #InaMeme | Hololive EN",
+      "channel_name": "Takomachi Ch.",
+      "published_at": null,
+      "duration_seconds": 38,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "tOd_H-trTr4",
+      "title": "Ina歌回時的各種可愛偷笑時刻 同場加映: Ina親身傳授她練高音的方法!【Ninomae Ina'nis】【Hololive 中文】",
+      "channel_name": "Kahng",
+      "published_at": null,
+      "duration_seconds": 259,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "tmd5QpV7jhs",
+      "title": "Family thinks Ina is a little bit crazy",
+      "channel_name": "Vaan Ch.",
+      "published_at": null,
+      "duration_seconds": 48,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "vsf6L4Rdbic",
+      "title": "Space Tako Giggle :D",
+      "channel_name": "Takomachi Ch.",
+      "published_at": null,
+      "duration_seconds": 17,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "xqWqxVexajY",
+      "title": "Eye Drop Meme #InaMeme | Hololive EN",
+      "channel_name": "Takomachi Ch.",
+      "published_at": null,
+      "duration_seconds": 22,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b053",
+  "source_generated_at": "2026-12-14T09:42:00Z"
+}

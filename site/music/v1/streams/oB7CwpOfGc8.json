@@ -1,0 +1,261 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "oB7CwpOfGc8",
+  "channel_id": "UCMGfV7TVTmHhEErVJg1oHBQ",
+  "channel_name": "Hiodoshi Ao",
+  "group": "DEV_IS",
+  "member_status": "graduated",
+  "title": "【チャリ漕ぎ歌枠/ singing stream】 アイドルたるもの、動きながら歌えないと、ね！【火威青 】#hololiveDEV_IS #ReGLOSS",
+  "published_at": "2023-11-13T10:20:24Z",
+  "duration_seconds": 4051,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Hiodoshi Ao"
+  ],
+  "stream_summary_zh_tw": "ReGLOSS 成員火威青為了鍛鍊邊跳邊唱的體力，一邊踩著室內健身車一邊進行的特別歌回。精選動畫歌、饒舌與帥氣曲目展現肺活量，直播途中訂閱數順利突破 20 萬人，尾聲還幽默調教聊天室狂刷「青君好帥」維持帥氣偶像人設。",
+  "track_count": 7,
+  "playable_track_count": 7,
+  "talk_chapter_count": 5,
+  "clip_count": 6,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_411a6deb26",
+      "start_seconds": 222,
+      "end_seconds": 446,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "お願いマッスル",
+      "title_canonical": "お願いマッスル",
+      "original_artist": "紗倉ひびき(CV:ファイルーズあい) & 街雄鳴造(CV:石川界人)",
+      "singers": [
+        "Hiodoshi Ao"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_a55f43588d",
+      "start_seconds": 840,
+      "end_seconds": 910,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハム太郎とっとこうた",
+      "title_canonical": "ハム太郎とっとこうた",
+      "original_artist": "ハムちゃんず",
+      "singers": [
+        "Hiodoshi Ao"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_0724f24be5",
+      "start_seconds": 1181,
+      "end_seconds": 1415,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Stella",
+      "title_canonical": "Stella",
+      "original_artist": "Fling Posse",
+      "singers": [
+        "Hiodoshi Ao"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_8c9bd62357",
+      "start_seconds": 1690,
+      "end_seconds": 1780,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "恋のヒメヒメぺったんこ",
+      "title_canonical": "恋のヒメヒメぺったんこ",
+      "original_artist": "姫野湖鳥(CV:田村ゆかり)",
+      "singers": [
+        "Hiodoshi Ao"
+      ],
+      "version_note": "1番アカペラ",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_afa3934220",
+      "start_seconds": 1931,
+      "end_seconds": 2113,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "トンデモワンダーズ",
+      "title_canonical": "トンデモワンダーズ",
+      "original_artist": "sasakure.UK feat. 初音ミク",
+      "singers": [
+        "Hiodoshi Ao"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_6fdcbfad64",
+      "start_seconds": 2486,
+      "end_seconds": 2705,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "モノクロのキス",
+      "title_canonical": "モノクロのキス",
+      "original_artist": "シド",
+      "singers": [
+        "Hiodoshi Ao"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_75e8049e3f",
+      "start_seconds": 3120,
+      "end_seconds": 3345,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "マジLOVE1000%",
+      "title_canonical": "マジLOVE1000%",
+      "original_artist": "ST☆RISH",
+      "singers": [
+        "Hiodoshi Ao"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 446,
+      "end_seconds": 838,
+      "title_zh_tw": "踩飛輪歌回企劃說明",
+      "summary_zh_tw": "說明身為 ReGLOSS 偶像為了未來演唱會能邊跳邊唱不喘氣，決定在家踩健身車練歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1415,
+      "end_seconds": 1688,
+      "title_zh_tw": "饒舌挑戰後的喘息與萌音夢想",
+      "summary_zh_tw": "唱完高難度饒舌後補水與高蛋白，聊起喜歡《飆速宅男》以及小時候曾以為自己聲音像田村由香里的往事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 2113,
+      "end_seconds": 2484,
+      "title_zh_tw": "ReGLOSS 咖啡廳聚會與運動理由",
+      "summary_zh_tw": "分享常和 ReGLOSS 成員去可愛咖啡廳吃甜點，為了避免變胖才拼命踩車運動。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2705,
+      "end_seconds": 3115,
+      "title_zh_tw": "《黑執事》入坑與書架整理趣事",
+      "summary_zh_tw": "聊到最近迷上《黑執事》漫畫，以及因為 ReGLOSS 成員可能來家裡玩而趕緊整理充滿資料集與「魔導書」的書架。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 3345,
+      "end_seconds": 4048,
+      "title_zh_tw": "突破 20 萬訂閱與帥氣偶像保衛戰",
+      "summary_zh_tw": "邊唱〈マジLOVE1000%〉邊達成 20 萬訂閱，與前來留言的儒烏風亭螺鈿互動，並帶動觀眾刷滿「青君好帥」收尾。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "7k5mBVv0nNI",
+      "title": "火威青!!自転車も漕げて歌えるアイドル!!【2023/11/14 #ホロライブ切り抜き】",
+      "channel_name": "ホロライブの森【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 206,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "BwUOuzjIDwg",
+      "title": "聊天室欠調教只好...|為了挽回火女醬開了帥氣直播結果?|邊騎腳踏車邊唱歌,這就是偶像嗎...【火威青】【hololive 中文】【Vtuber精華】【ReGLOSS】",
+      "channel_name": "夢女製造姫 Yohime ch.",
+      "published_at": null,
+      "duration_seconds": 282,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Q96US1wjKs0",
+      "title": "【まとめ】青くゆがおかゆの後継者と知り逃げ場を無くすスバルの『ボーイッシュ対談』面白トークまとめ【大空スバル/猫又おかゆ/火威青/ホロライブ切り抜き】",
+      "channel_name": "あひるだっく",
+      "published_at": null,
+      "duration_seconds": 1021,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "VAR2oZQjc6M",
+      "title": "疲労でだんだん言動がおかしくなり、同期に隠したい一面をバッチリ同期に聞かれてしまう青くゆ【ホロライブ/火威青】",
+      "channel_name": "V切り抜き大王",
+      "published_at": null,
+      "duration_seconds": 431,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Vkp1tCnqsH4",
+      "title": "【神回】エアロバイク漕ぎながら歌枠をし、リスナーの腹筋を崩壊させて伝説になる青くん【ホロライブ切り抜き/火威青】",
+      "channel_name": "ホロライブ切りトリch【VTuber切り抜き】",
+      "published_at": null,
+      "duration_seconds": 348,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "qP84UENB4JU",
+      "title": "【火威青】マリン船長 “どうしてこうなっちゃったんだろうね\"【ホロライブ切り抜き/宝鐘マリン/ロボ子さん/鷹嶺ルイ】",
+      "channel_name": "【ホロライブ切り抜きch】🐧ペンギン",
+      "published_at": null,
+      "duration_seconds": 99,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b009",
+  "source_generated_at": "2026-12-14T06:40:00Z"
+}

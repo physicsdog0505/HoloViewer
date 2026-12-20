@@ -1,0 +1,444 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "kqIIHtxUMj0",
+  "channel_id": "UCDqI2jOz0weumE8s7paEk6g",
+  "channel_name": "Robocosan",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【縦型/歌】久々の縦型で新衣装で歌うよ💕【ロボ子さん / ホロライブ】",
+  "published_at": "2024-02-10T06:57:45Z",
+  "duration_seconds": 6467,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Robocosan"
+  ],
+  "stream_summary_zh_tw": "本場為蘿蔔子於 2024 年 2 月 10 日舉行的直式畫面新衣裝歌回，共演唱 17 首曲目，涵蓋個人原創曲〈リルビ-little bit-〉、情人節應景歌〈バレンタイン・キッス〉、熱門 VOCALOID 與 J-POP 翻唱（〈晩餐歌〉、〈きゅうくらりん〉、〈酔いどれ知らず〉、〈人マニア〉、〈踊り子〉等），以及《境界之輪迴》、《亂馬1/2》、《湯瑪士小火車》等懷舊動畫歌曲，最後以〈睡蓮花〉熱鬧收尾。",
+  "track_count": 17,
+  "playable_track_count": 17,
+  "talk_chapter_count": 16,
+  "clip_count": 1,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_69904a9764",
+      "start_seconds": 0,
+      "end_seconds": 196,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "リルビ-little bit-",
+      "title_canonical": "リルビ-little bit-",
+      "original_artist": "ロボ子さん",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "Txa5VLZZmTI",
+          "title": "蘿蔔子打算在情人節親手做餅乾送給國外的朋友們,但是嚴格上來說好像不能算是她做的?蘿蔔子：機場海關會抓唷?電池君：怕你偷藏白色粉末啊!【蘿蔔子/ロボ子/ROBOCO】【HOLOLIVE中文】",
+          "channel_name": "【時坂】高性能ロボ子烤肉店【復健模式】",
+          "published_at": null,
+          "duration_seconds": 166,
+          "source_start_seconds": 0,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_06f468dace",
+      "start_seconds": 649,
+      "end_seconds": 865,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "バレンタイン・キッス",
+      "title_canonical": "バレンタイン・キッス",
+      "original_artist": "国生さゆり with おニャン子クラブ",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_da4cae06cc",
+      "start_seconds": 1137,
+      "end_seconds": 1254,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Loveit?",
+      "title_canonical": "Loveit?",
+      "original_artist": "biz × ZERA feat. LOLUET",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": "1番のみ／ショート尺",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_711688ee7e",
+      "start_seconds": 1520,
+      "end_seconds": 1781,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "プラネタリウム",
+      "title_canonical": "プラネタリウム",
+      "original_artist": "大塚愛",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_8147b990c6",
+      "start_seconds": 1894,
+      "end_seconds": 2093,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "晩餐歌",
+      "title_canonical": "晩餐歌",
+      "original_artist": "tuki.",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_2c1ce80eea",
+      "start_seconds": 2266,
+      "end_seconds": 2488,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "忘れじの言の葉",
+      "title_canonical": "忘れじの言の葉",
+      "original_artist": "未来古代楽団 feat. 安月名莉子",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_fbc6af5cbb",
+      "start_seconds": 2614,
+      "end_seconds": 2855,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "花に亡霊",
+      "title_canonical": "花に亡霊",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_34e28402db",
+      "start_seconds": 3105,
+      "end_seconds": 3304,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "きゅうくらりん",
+      "title_canonical": "きゅうくらりん",
+      "original_artist": "いよわ feat. 可不",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_bd92482deb",
+      "start_seconds": 3311,
+      "end_seconds": 3441,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "酔いどれ知らず",
+      "title_canonical": "酔いどれ知らず",
+      "original_artist": "Kanaria",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_5252986c24",
+      "start_seconds": 3553,
+      "end_seconds": 3657,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "人マニア",
+      "title_canonical": "人マニア",
+      "original_artist": "原口沙輔 feat. 重音テト",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_e0d97253be",
+      "start_seconds": 3720,
+      "end_seconds": 3800,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "キュートなカノジョ",
+      "title_canonical": "キュートなカノジョ",
+      "original_artist": "syudou feat. 可不",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": "ショート尺",
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_1c62a37c70",
+      "start_seconds": 4226,
+      "end_seconds": 4445,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "踊り子",
+      "title_canonical": "踊り子",
+      "original_artist": "Vaundy",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_275a00d7a8",
+      "start_seconds": 4531,
+      "end_seconds": 4785,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ぎゅっと。",
+      "title_canonical": "ぎゅっと。",
+      "original_artist": "もさを。",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_895d7f38d1",
+      "start_seconds": 5406,
+      "end_seconds": 5496,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "桜花爛漫",
+      "title_canonical": "桜花爛漫",
+      "original_artist": "KEYTALK",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": "TVサイズ／ショート尺",
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_952b419c41",
+      "start_seconds": 5593,
+      "end_seconds": 5681,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "じゃじゃ馬にさせないで",
+      "title_canonical": "じゃじゃ馬にさせないで",
+      "original_artist": "西尾えつ子",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": "TVサイズ／ショート尺",
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_cbb11f664f",
+      "start_seconds": 5761,
+      "end_seconds": 5924,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "事故はおこるさ",
+      "title_canonical": "事故はおこるさ",
+      "original_artist": "きかんしゃトーマス",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_19e017c076",
+      "start_seconds": 6012,
+      "end_seconds": 6377,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "睡蓮花",
+      "title_canonical": "睡蓮花",
+      "original_artist": "湘南乃風",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 196,
+      "end_seconds": 649,
+      "title_zh_tw": "開場問候與手掌冰敷雜談",
+      "summary_zh_tw": "以直式畫面與新衣裝向觀眾問候，介紹紀念周邊與後續直播行程，並聊到左手掌挫傷趕不及看診只好先用冰敷袋降溫的插曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 865,
+      "end_seconds": 1137,
+      "title_zh_tw": "情人節餅乾製作與出國攜帶話題",
+      "summary_zh_tw": "聊到情人節想親手烤餅乾並搭配糖霜筆裝飾，還和觀眾討論餅乾是否能順利帶出國送給朋友。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1254,
+      "end_seconds": 1520,
+      "title_zh_tw": "演唱會抽票與新衣裝造型介紹",
+      "summary_zh_tw": "安慰沒抽中演唱會門票的觀眾並分享自己也常參與抽票的心得，同時介紹這次新衣裝髮型與飾品限制。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1781,
+      "end_seconds": 1894,
+      "title_zh_tw": "挑戰曲回顧與補水互動",
+      "summary_zh_tw": "回顧挑戰高音曲目〈プラネタリウム〉的心得，喝水休息並撒嬌賣萌後，決定改唱音域較低的歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2093,
+      "end_seconds": 2266,
+      "title_zh_tw": "短影音首播與夜間會員ASMR預告",
+      "summary_zh_tw": "分享成功完整唱完〈晩餐歌〉的喜悅，並預告傍晚6點將發布包含唱歌片段的短影音，晚上11點則有旅館主題的會員限定ASMR。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2488,
+      "end_seconds": 2614,
+      "title_zh_tw": "選曲契合度與觀眾留言互動",
+      "summary_zh_tw": "喝水休息並感謝觀眾留言支持，表示〈忘れじの言の葉〉相當貼合自己的聲線與新衣裝風格，接著選唱懷舊曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 2855,
+      "end_seconds": 3105,
+      "title_zh_tw": "失戀歌單構想與「光頭」剪輯梗",
+      "summary_zh_tw": "笑稱情人節沒收到巧克力歡迎來看這場直播，聊到從「光頭」剪輯入坑的新觀眾與反差萌話題，並預告下一首挑戰高音的困難曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 3441,
+      "end_seconds": 3553,
+      "title_zh_tw": "二連唱挑戰成功與擊掌互動",
+      "summary_zh_tw": "剛結束兩首高難度曲目連唱直呼累人，開心地與觀眾進行擊掌互動後，準備進入下一首節奏強烈的曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 3657,
+      "end_seconds": 3720,
+      "title_zh_tw": "演唱後互動與懷舊曲預告",
+      "summary_zh_tw": "唱完〈人マニア〉後與聊天室玩起諧音梗，接著挑選一首許久沒唱、不確定音準是否還記得的歌曲挑戰。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 3800,
+      "end_seconds": 4226,
+      "title_zh_tw": "紋身貼紙嗜好與選曲考量",
+      "summary_zh_tw": "從歌詞延伸聊到飛吻印記與最近沉迷的紋身貼紙，分享東京不少錢湯與桑拿都已開放紋身貼紙入場，並說明因存檔限制而改選其他女聲升調伴奏。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 4445,
+      "end_seconds": 4531,
+      "title_zh_tw": "貼耳輕唱互動與姿勢展示",
+      "summary_zh_tw": "笑問觀眾剛才像在耳邊輕唱的感覺如何，擺出展現身材曲線的「大姊姊」姿勢後，想起下一首甜美情歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 12,
+      "start_seconds": 4785,
+      "end_seconds": 5406,
+      "title_zh_tw": "女性粉絲增加、Siri與俊達萌模仿及新MMD分享",
+      "summary_zh_tw": "分享周邊附贈ASMR的趣事與女性觀眾比例增加的喜悅，接著即興模仿Siri與俊達萌語氣，並興奮透露剛收到新衣裝MMD模組的成果照片。",
+      "clips": []
+    },
+    {
+      "chapter_index": 13,
+      "start_seconds": 5496,
+      "end_seconds": 5593,
+      "title_zh_tw": "《境界之輪迴》與《犬夜叉》動畫雜談",
+      "summary_zh_tw": "提到因為重看《犬夜叉》而順勢迷上同作者的《境界之輪迴》，決定再唱一首大家耳熟能詳的經典動畫主題曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 14,
+      "start_seconds": 5681,
+      "end_seconds": 5761,
+      "title_zh_tw": "《亂馬1/2》懷舊感與冷門神曲預告",
+      "summary_zh_tw": "回味《亂馬1/2》主題曲後，預告下一首要唱一首超級冷門、只有老粉才認得出的神曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 15,
+      "start_seconds": 5924,
+      "end_seconds": 6012,
+      "title_zh_tw": "《湯瑪士小火車》插曲趣味分享與壓軸預告",
+      "summary_zh_tw": "笑談《湯瑪士小火車》這首〈事故はおこるさ〉歌詞其實很硬派，決定最後用一首氣氛嗨到最高點的夏日歌曲作結。",
+      "clips": []
+    },
+    {
+      "chapter_index": 16,
+      "start_seconds": 6377,
+      "end_seconds": 6467,
+      "title_zh_tw": "謝幕與本日後續行程預告",
+      "summary_zh_tw": "唱完〈睡蓮花〉後笑稱音量太大導致爆音，再次提醒觀眾傍晚6點的短影音、晚上9點的聯動與11點的ASMR直播後道別下播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b001",
+  "source_generated_at": "2026-12-14T05:00:00Z"
+}

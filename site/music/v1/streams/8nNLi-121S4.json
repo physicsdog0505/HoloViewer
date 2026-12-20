@@ -1,0 +1,385 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "8nNLi-121S4",
+  "channel_id": "UCK9V2B22uJYu3N7eR_BT9QA",
+  "channel_name": "Omaru Polka",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【OHAPOL/KARAOKE】低気圧になんて絶対まけないもん！【尾丸ポルカ/ホロライブ】",
+  "published_at": "2023-10-15T02:57:36Z",
+  "duration_seconds": 6418,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Omaru Polka"
+  ],
+  "stream_summary_zh_tw": "尾丸ポルカ早晨「OHAPOL」歌回，以不向低氣壓認輸為主題一口氣熱唱 18 首歌曲。前半接連演唱藍井艾露、キタニタツヤ、《創聖機械天使 EVOL》雙主題曲、YUKI、aiko 與色情塗鴉（Porno Graffitti）多首金曲，後半挑戰一人分飾多角的《催眠麥克風》兩首大合唱曲，最後以 Hololive 官方團體曲〈至上主義アドトラック〉與〈百花繚乱花吹雪〉劃下完美句點。",
+  "track_count": 18,
+  "playable_track_count": 18,
+  "talk_chapter_count": 5,
+  "clip_count": 2,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_e6aa1af623",
+      "start_seconds": 255,
+      "end_seconds": 532,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "INNOCENCE",
+      "title_canonical": "INNOCENCE",
+      "original_artist": "藍井エイル",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_be8a0957eb",
+      "start_seconds": 602,
+      "end_seconds": 845,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "青のすみか",
+      "title_canonical": "青のすみか",
+      "original_artist": "キタニタツヤ",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_6784056f30",
+      "start_seconds": 895,
+      "end_seconds": 1200,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "君の神話〜アクエリオン第二章",
+      "title_canonical": "君の神話〜アクエリオン第二章",
+      "original_artist": "AKINO with bless4",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_a10e812d60",
+      "start_seconds": 1215,
+      "end_seconds": 1495,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "パラドキシカルZOO",
+      "title_canonical": "パラドキシカルZOO",
+      "original_artist": "AKINO with bless4",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_08ce1ef5d3",
+      "start_seconds": 1556,
+      "end_seconds": 1775,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "JOY",
+      "title_canonical": "JOY",
+      "original_artist": "YUKI",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_147f5a1eb2",
+      "start_seconds": 1806,
+      "end_seconds": 2035,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "長い夢",
+      "title_canonical": "長い夢",
+      "original_artist": "YUKI",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_1162085d69",
+      "start_seconds": 2098,
+      "end_seconds": 2320,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ドラマチック",
+      "title_canonical": "ドラマチック",
+      "original_artist": "YUKI",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_c1420ef062",
+      "start_seconds": 2386,
+      "end_seconds": 2605,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "milk",
+      "title_canonical": "milk",
+      "original_artist": "aiko",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_ce5ba02439",
+      "start_seconds": 2635,
+      "end_seconds": 2905,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "キラキラ",
+      "title_canonical": "キラキラ",
+      "original_artist": "aiko",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_8ca26acd60",
+      "start_seconds": 2929,
+      "end_seconds": 3222,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "カブトムシ",
+      "title_canonical": "カブトムシ",
+      "original_artist": "aiko",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_646b7a3d51",
+      "start_seconds": 3281,
+      "end_seconds": 3535,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "サボテン",
+      "title_canonical": "サボテン",
+      "original_artist": "ポルノグラフィティ",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_b6c55a719a",
+      "start_seconds": 3583,
+      "end_seconds": 3805,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "黄昏ロマンス",
+      "title_canonical": "黄昏ロマンス",
+      "original_artist": "ポルノグラフィティ",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_9c531fa86e",
+      "start_seconds": 3874,
+      "end_seconds": 4105,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヴォイス",
+      "title_canonical": "ヴォイス",
+      "original_artist": "ポルノグラフィティ",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_c17e5b33d3",
+      "start_seconds": 4135,
+      "end_seconds": 4348,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ラック",
+      "title_canonical": "ラック",
+      "original_artist": "ポルノグラフィティ",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_1a3911dbdd",
+      "start_seconds": 4670,
+      "end_seconds": 4995,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヒプノシスマイク -Division Rap Battle-",
+      "title_canonical": "ヒプノシスマイク -Division Rap Battle-",
+      "original_artist": "Division All Stars",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_1036929581",
+      "start_seconds": 5025,
+      "end_seconds": 5335,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヒプノシスマイク -Division Battle Anthem-",
+      "title_canonical": "ヒプノシスマイク -Division Battle Anthem-",
+      "original_artist": "Division All Stars",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_d795311a70",
+      "start_seconds": 5835,
+      "end_seconds": 6075,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "至上主義アドトラック",
+      "title_canonical": "至上主義アドトラック",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_4dd4080035",
+      "start_seconds": 6085,
+      "end_seconds": 6305,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "百花繚乱花吹雪",
+      "title_canonical": "百花繚乱花吹雪",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 135,
+      "end_seconds": 254,
+      "title_zh_tw": "早安問候與低氣壓對抗宣言",
+      "summary_zh_tw": "Polka 向觀眾道早安，笑說今天外面晴空萬里絕對沒有低氣壓，並測試桌面音訊。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3223,
+      "end_seconds": 3280,
+      "title_zh_tw": "連唱約一小時後的喘息時間",
+      "summary_zh_tw": "唱完 YUKI 與 aiko 連發後笑稱快喘不過氣，接著因為下雨意象切換到色情塗鴉曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 4349,
+      "end_seconds": 4669,
+      "title_zh_tw": "色情塗鴉名曲猜謎與選曲閒聊",
+      "summary_zh_tw": "和觀眾一起猜自己最喜歡的色情塗鴉歌曲（正解為〈俺たちのセレブレーション〉），接著決定挑戰《催眠麥克風》饒舌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 5336,
+      "end_seconds": 5834,
+      "title_zh_tw": "《催眠麥克風》漫畫吐槽與《飛輪少年》話題",
+      "summary_zh_tw": "分享看《催眠麥克風》漫畫時用麥克風物理攻擊的搞笑場面，並大力推薦大暮維人作品《飛輪少年》與預告 Zeta 的 3D 披露。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 6306,
+      "end_seconds": 6416,
+      "title_zh_tw": "閉幕道別與低氣壓總結",
+      "summary_zh_tw": "開心表示唱完歌精神好多了，提醒觀眾適時休息並道別下播。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "KymllnFZxZo",
+      "title": "초저기압을 거스르려 하는 폴카",
+      "channel_name": "레잔의 홀로클립",
+      "published_at": null,
+      "duration_seconds": 83,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "cQ6KaS03RvU",
+      "title": "敵を煽った結果完全に○○になる兎田ぺこら他Top18【10月15日】ホロライブ全配信の1分間草コメント数ランキング",
+      "channel_name": "ホロライブの草コメ",
+      "published_at": null,
+      "duration_seconds": 1083,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b011",
+  "source_generated_at": "2026-12-14T08:00:00Z"
+}

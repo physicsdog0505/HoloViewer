@@ -1,0 +1,277 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "uzQP6qzpL_o",
+  "channel_id": "UCu2n3qHuOuQIygREMnWeQWg",
+  "channel_name": "hololive FLOW GLOW",
+  "group": "Official",
+  "member_status": "official_group",
+  "title": "【#FG3Dカラオケ】とりま20時集合で！FGとカラオケ行こっ💖",
+  "published_at": "2026-03-14T12:21:13Z",
+  "duration_seconds": 4086,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Isaki Riona",
+    "Mizumiya Su",
+    "Rindo Chihaya",
+    "Kikirara Vivi"
+  ],
+  "stream_summary_zh_tw": "FLOW GLOW 的 3D 卡拉 OK 企劃直播（響咲リオナ、水宮枢、輪堂千速、綺々羅々ヴィヴィ出演），前半段帶來合唱與各自獨唱曲，中段進行爆笑的足底按摩懲罰演唱，尾聲觀看粉絲應援影片後以〈Our Bright Parade〉大合唱收尾。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 3,
+  "clip_count": 4,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_3e4bc3afd1",
+      "start_seconds": 184,
+      "end_seconds": 425,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ファンサ / HoneyWorks",
+      "title_canonical": "ファンサ",
+      "original_artist": "HoneyWorks",
+      "singers": [
+        "Isaki Riona",
+        "Mizumiya Su",
+        "Rindo Chihaya",
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_431be08bd6",
+      "start_seconds": 594,
+      "end_seconds": 755,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "学園天国 / フィンガー5",
+      "title_canonical": "学園天国",
+      "original_artist": "フィンガー5",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_6a45f209e8",
+      "start_seconds": 803,
+      "end_seconds": 1030,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "サインはB / B小町",
+      "title_canonical": "サインはB",
+      "original_artist": "B小町",
+      "singers": [
+        "FLOW GLOW)"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_a199880695",
+      "start_seconds": 1380,
+      "end_seconds": 1605,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ALIVE / ClariS",
+      "title_canonical": "ALIVE",
+      "original_artist": "ClariS",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_b484d62b7f",
+      "start_seconds": 1666,
+      "end_seconds": 1895,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "美少女無罪♡パイレーツ / 宝鐘マリン",
+      "title_canonical": "美少女無罪♡パイレーツ",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "FLOW GLOW)"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_07bacfdee4",
+      "start_seconds": 2317,
+      "end_seconds": 2422,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "フレンズ / レベッカ",
+      "title_canonical": "フレンズ",
+      "original_artist": "レベッカ",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": "足つぼリサイタル",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_b586542568",
+      "start_seconds": 2547,
+      "end_seconds": 2670,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "俺ら東京さ行ぐだ / 吉幾三",
+      "title_canonical": "俺ら東京さ行ぐだ",
+      "original_artist": "吉幾三",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": "足つぼリサイタル",
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_c607610847",
+      "start_seconds": 2783,
+      "end_seconds": 2875,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "女々しくて / ゴールデンボンバー",
+      "title_canonical": "女々しくて",
+      "original_artist": "ゴールデンボンバー",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": "足つぼリサイタル",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_4791275b9f",
+      "start_seconds": 2970,
+      "end_seconds": 3102,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "レッツゴー！陰陽師 / 矢部野彦麿&琴姫 With 坊主ダンサーズ",
+      "title_canonical": "レッツゴー！陰陽師",
+      "original_artist": "矢部野彦麿&琴姫 With 坊主ダンサーズ",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": "足つぼリサイタル",
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_1aa47a8f60",
+      "start_seconds": 3746,
+      "end_seconds": 4012,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Our Bright Parade / hololive IDOL PROJECT",
+      "title_canonical": "Our Bright Parade",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Isaki Riona",
+        "Mizumiya Su",
+        "Rindo Chihaya",
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "-Y33352yJPs",
+          "title": "Staff桑為了緩解FG的辛勞送上了腳底按摩【綺々羅々ヴィヴィ/輪堂千速/水宮枢/響咲リオナ】【Hololive中文】",
+          "channel_name": "七成熟的烤肉Man",
+          "published_at": null,
+          "duration_seconds": 907,
+          "source_start_seconds": 3746,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "5_07KgLU37E",
+          "title": "FG團來挑戰一邊腳底按摩 一邊唱歌... 看來你們這幾人 真的都很不健康呀w【Hololive中文精華】【水宮樞+響咲莉歐娜+輪堂千速+綺綺羅羅薇薇】",
+          "channel_name": "野生的全熟肉G / 野生のこんがり肉G",
+          "published_at": null,
+          "duration_seconds": 233,
+          "source_start_seconds": 3746,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "7aG6-A43XgI",
+          "title": "Vivi最真情流露的一集【綺綺羅羅薇薇/hololive精華】",
+          "channel_name": "UIMM的烤肉派對",
+          "published_at": null,
+          "duration_seconds": 38,
+          "source_start_seconds": 3746,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 1095,
+      "end_seconds": 1380,
+      "title_zh_tw": "7th fes 回顧閒聊",
+      "summary_zh_tw": "四位成員聊起 7th fes 的演出感想與幕後趣事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1950,
+      "end_seconds": 2317,
+      "title_zh_tw": "聯名告知與足底按摩企劃說明",
+      "summary_zh_tw": "宣傳 Tower Records 與原宿相關企劃，並揭曉刺激的足底按摩歌唱挑戰規則。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 3273,
+      "end_seconds": 3746,
+      "title_zh_tw": "粉絲應援影片感動時刻",
+      "summary_zh_tw": "觀看粉絲們特別製作的應援影片並分享真摯感言。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "dg7zqcz5_VM",
+      "title": "FlowGlow Girls Tried to Sing While Getting Foot Massages !",
+      "channel_name": "SleeplessClipper",
+      "published_at": null,
+      "duration_seconds": 390,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w1-b015",
+  "source_generated_at": "2026-12-13T19:05:00Z"
+}

@@ -1,0 +1,188 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "uzbJTStOG_Y",
+  "channel_id": "UCKMWFR6lAstLa7Vbf5dH7ig",
+  "channel_name": "Rindo Chihaya",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【収益化記念歌枠リレー】歌で感謝を届けます！【#輪堂千速 / #flowglow #hololivedev_is 】",
+  "published_at": "2024-11-23T12:02:47Z",
+  "duration_seconds": 1800,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "輪堂千速"
+  ],
+  "stream_summary_zh_tw": "輪堂千速（Rindo Chihaya）的收益化紀念歌回接力實況，作為 FLOW GLOW 第四棒演唱《CORE PRIDE》、《怪獣の花唄》、《カタオモイ》、《GHOST》與《Shiny Smily Story》共 5 首曲目。",
+  "track_count": 5,
+  "playable_track_count": 5,
+  "talk_chapter_count": 1,
+  "clip_count": 5,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_e13821ba35",
+      "start_seconds": 50,
+      "end_seconds": 312,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "CORE PRIDE",
+      "title_canonical": "CORE PRIDE",
+      "original_artist": "UVERworld",
+      "singers": [
+        "輪堂千速"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "qvCwbKPORj8",
+          "title": "【English lyrics】浮世CROSSING(UkiyoCROSSING)・UVERworld【RindoChihaya/stream(2024/11/23)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 261,
+          "source_start_seconds": 50,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_9d14188033",
+      "start_seconds": 470,
+      "end_seconds": 698,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "怪獣の花唄",
+      "title_canonical": "怪獣の花唄",
+      "original_artist": "Vaundy",
+      "singers": [
+        "輪堂千速"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "WHkydb9fX6I",
+          "title": "【歌詞付き】怪獣の花唄(kaijyunohanauta)・Vaundy【輪堂千速/歌枠(2024/11/23)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 221,
+          "source_start_seconds": 470,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_8a5e43cc63",
+      "start_seconds": 870,
+      "end_seconds": 1072,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "カタオモイ",
+      "title_canonical": "カタオモイ",
+      "original_artist": "Aimer",
+      "singers": [
+        "輪堂千速"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "O4Y0x7n-bhs",
+          "title": "【歌詞付き】カタオモイ(kataomoi)・Aimer【輪堂千速/歌枠(2024/11/23)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 204,
+          "source_start_seconds": 870,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_19eceb1ad4",
+      "start_seconds": 1210,
+      "end_seconds": 1459,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "GHOST",
+      "title_canonical": "GHOST",
+      "original_artist": "星街すいせい",
+      "singers": [
+        "輪堂千速"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "nM9JnPD29WI",
+          "title": "【歌詞付き】GHOST・星街すいせい(Hoshimachi Suisei)【輪堂千速/歌枠(2024/11/23)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 282,
+          "source_start_seconds": 1210,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_f8df3a45a1",
+      "start_seconds": 1490,
+      "end_seconds": 1753,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Shiny Smily Story",
+      "title_canonical": "Shiny Smily Story",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "輪堂千速"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "532-v6hflAw",
+          "title": "【歌詞付き】Shiny Smily Story・hololive IDOL PROJECT【輪堂千速/歌枠(2024/11/23)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 251,
+          "source_start_seconds": 1490,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 312,
+      "end_seconds": 470,
+      "title_zh_tw": "收益化感謝與接力介紹",
+      "summary_zh_tw": "輪堂千速感謝觀眾達成收益化並介紹歌回接力順序。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w3-b005",
+  "source_generated_at": "2026-12-13T19:33:00Z"
+}

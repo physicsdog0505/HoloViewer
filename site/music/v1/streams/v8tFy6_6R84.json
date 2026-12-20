@@ -1,0 +1,177 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "v8tFy6_6R84",
+  "channel_id": "UChAnqc_AY5_I3Px5dig3X1Q",
+  "channel_name": "Inugami Korone",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【#おかころ2周年3Dライブ】デビューして2年になりました。みんなにありがとう！【戌神ころね/猫又おかゆ】",
+  "published_at": "2021-04-01T14:06:34Z",
+  "duration_seconds": 3323,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "戌神ころね",
+    "猫又おかゆ"
+  ],
+  "stream_summary_zh_tw": "戌神沁音與貓又小粥慶祝出道兩週年的 3D 紀念演唱會，兩人以合唱曲開場，中段各自帶來兩首個人獨唱舞台，最後再度合體獻唱《ロキ》與安可曲《チルノのパーフェクトさんすう教室》展現絕佳默契。",
+  "track_count": 7,
+  "playable_track_count": 7,
+  "talk_chapter_count": 4,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_4ef6bc60c7",
+      "start_seconds": 82,
+      "end_seconds": 297,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヒャダインのじょーじょーゆーじょー",
+      "title_canonical": "ヒャダインのじょーじょーゆーじょー",
+      "original_artist": "ヒャダイン",
+      "singers": [
+        "Inugami Korone",
+        "Nekomata Okayu"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_12244b6d90",
+      "start_seconds": 651,
+      "end_seconds": 825,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "エイリアンエイリアン",
+      "title_canonical": "エイリアンエイリアン",
+      "original_artist": "ナユタン星人",
+      "singers": [
+        "戌神ころね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_cc21324042",
+      "start_seconds": 955,
+      "end_seconds": 1180,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "彗星ハネムーン",
+      "title_canonical": "彗星ハネムーン",
+      "original_artist": "ナユタン星人",
+      "singers": [
+        "戌神ころね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_ead3c1adae",
+      "start_seconds": 1196,
+      "end_seconds": 1400,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "おねがいダーリン",
+      "title_canonical": "おねがいダーリン",
+      "original_artist": "ナナホシ管弦楽団",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_84c8ca661a",
+      "start_seconds": 1517,
+      "end_seconds": 1765,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ルカルカ★ナイトフィーバー",
+      "title_canonical": "ルカルカ★ナイトフィーバー",
+      "original_artist": "samfree",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_c689159005",
+      "start_seconds": 2355,
+      "end_seconds": 2600,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ロキ",
+      "title_canonical": "ロキ",
+      "original_artist": "みきとP",
+      "singers": [
+        "Inugami Korone",
+        "Nekomata Okayu"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_439315fe54",
+      "start_seconds": 2994,
+      "end_seconds": 3280,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "チルノのパーフェクトさんすう教室",
+      "title_canonical": "チルノのパーフェクトさんすう教室",
+      "original_artist": "IOSYS",
+      "singers": [
+        "戌神ころね"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 81,
+      "title_zh_tw": "開場 3D 倒數與問候",
+      "summary_zh_tw": "兩人於 3D 舞台登場，慶祝出道兩週年並向觀眾問候。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 298,
+      "end_seconds": 650,
+      "title_zh_tw": "兩週年回顧與雜談",
+      "summary_zh_tw": "分享成軍兩週年的感謝與後續個人獨唱橋段預告。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1766,
+      "end_seconds": 2354,
+      "title_zh_tw": "中場互動與紀念周邊宣傳",
+      "summary_zh_tw": "兩人重聚進行互動挑戰並介紹兩週年紀念周邊。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2601,
+      "end_seconds": 2993,
+      "title_zh_tw": "本篇謝幕與安可準備",
+      "summary_zh_tw": "感謝觀眾與工作人員支持並迎接安可曲。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b085",
+  "source_generated_at": "2026-12-14T10:35:00Z"
+}

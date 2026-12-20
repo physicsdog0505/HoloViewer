@@ -1,0 +1,2104 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "k_GC79zwuT4",
+  "channel_id": "UC0TXe_LYZ4scaW2XMyi5_kw",
+  "channel_name": "AZKi",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【100曲耐久歌枠】#AZKi100万人 負けない！！！！！！！！！！1M SUBS ENDURANCE SINGING STREAM【ホロライブ / AZKi】",
+  "published_at": "2024-04-27T14:39:14Z",
+  "duration_seconds": 25125,
+  "category": "endurance_karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "AZKi"
+  ],
+  "stream_summary_zh_tw": "本場為 AZKi 挑戰百萬訂閱的 100 曲耐久歌回後半段（第 37 至 100 曲），因前半場中場休息播放 MV 發生意外中斷而重開本場直播。全場橫跨 Vocaloid、網路懷舊動畫曲、昭和懷舊老歌、抒情歌、動畫歌、Hololive 原創曲與 AZKi 原創曲等七大區塊共 64 首曲目，並於演唱《猫ならばいける》時達成 100 萬訂閱里程碑，尾聲宣布《いのち》2024 年版與外景節目第二彈情報。",
+  "track_count": 64,
+  "playable_track_count": 36,
+  "talk_chapter_count": 6,
+  "clip_count": 77,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_b06c9f7e22",
+      "start_seconds": 653,
+      "end_seconds": 933,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "少女レイ",
+      "title_canonical": "少女レイ",
+      "original_artist": "みきとP",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_483f2df354",
+      "start_seconds": 1016,
+      "end_seconds": 1283,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "地球最後の告白を",
+      "title_canonical": "地球最後の告白を",
+      "original_artist": "kemu",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_89e6dacf29",
+      "start_seconds": 1316,
+      "end_seconds": 1530,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "六兆年と一夜物語",
+      "title_canonical": "六兆年と一夜物語",
+      "original_artist": "kemu",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_ecd4b2c830",
+      "start_seconds": 1600,
+      "end_seconds": 1871,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "命に嫌われている。",
+      "title_canonical": "命に嫌われている。",
+      "original_artist": "カンザキイオリ",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_802eca5f35",
+      "start_seconds": 1937,
+      "end_seconds": 2074,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ド屑",
+      "title_canonical": "ド屑",
+      "original_artist": "なきそ",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_de012e3af7",
+      "start_seconds": 2143,
+      "end_seconds": 2410,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "妄想感傷代償連盟",
+      "title_canonical": "妄想感傷代償連盟",
+      "original_artist": "DECO*27",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_1fa9fdfb78",
+      "start_seconds": 2438,
+      "end_seconds": 2681,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "愛言葉III",
+      "title_canonical": "愛言葉III",
+      "original_artist": "DECO*27",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_caaa1dac7a",
+      "start_seconds": 2723,
+      "end_seconds": 2960,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "千本桜",
+      "title_canonical": "千本桜",
+      "original_artist": "黒うさP",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_9e1f4ea5bc",
+      "start_seconds": 3052,
+      "end_seconds": 3292,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "猫ならばいける",
+      "title_canonical": "猫ならばいける",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_05a2835af0",
+      "start_seconds": 4067,
+      "end_seconds": 4326,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "メルト",
+      "title_canonical": "メルト",
+      "original_artist": "supercell",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_4791275b9f",
+      "start_seconds": 4481,
+      "end_seconds": 4800,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "レッツゴー！陰陽師",
+      "title_canonical": "レッツゴー！陰陽師",
+      "original_artist": "矢部野彦麿＆琴姫 With 坊主ダンサーズ",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_89655055d1",
+      "start_seconds": 4832,
+      "end_seconds": 5110,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "創聖のアクエリオン",
+      "title_canonical": "創聖のアクエリオン",
+      "original_artist": "AKINO",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_7941933d8b",
+      "start_seconds": 5174,
+      "end_seconds": 5405,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ガチャガチャきゅ～と・ふぃぎゅ＠メイト",
+      "title_canonical": "ガチャガチャきゅ〜と・ふぃぎゅ@メイト",
+      "original_artist": "MOSAIC.WAV",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_06101ce471",
+      "start_seconds": 5450,
+      "end_seconds": 5655,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ラブリー☆えんじぇる！！",
+      "title_canonical": "ラブリー☆えんじぇる！！",
+      "original_artist": "ave;new feat.あべにゅうぷろじぇくと",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_c874113f7a",
+      "start_seconds": 5725,
+      "end_seconds": 5985,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "もってけ！セーラーふく",
+      "title_canonical": "もってけ！セーラーふく",
+      "original_artist": "泉こなた・柊かがみ・柊つかさ・高良みゆき",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_1a8b0c051b",
+      "start_seconds": 6054,
+      "end_seconds": 6265,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハレ晴レユカイ",
+      "title_canonical": "ハレ晴レユカイ",
+      "original_artist": "平野綾・茅原実里・後藤邑子",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_b2a080e030",
+      "start_seconds": 6354,
+      "end_seconds": 6618,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "雪、無音、窓辺にて。",
+      "title_canonical": "雪、無音、窓辺にて。",
+      "original_artist": "長門有希 (CV.茅原実里)",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_086c815fb6",
+      "start_seconds": 6678,
+      "end_seconds": 6953,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Shangri-La",
+      "title_canonical": "Shangri-La",
+      "original_artist": "angela",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 19,
+      "song_id": "song_a55f43588d",
+      "start_seconds": 7018,
+      "end_seconds": 7105,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハム太郎とっとこうた",
+      "title_canonical": "ハム太郎とっとこうた",
+      "original_artist": "ハムちゃんず",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 20,
+      "song_id": "song_7ca830d88f",
+      "start_seconds": 8550,
+      "end_seconds": 8755,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "津軽海峡・冬景色",
+      "title_canonical": "津軽海峡・冬景色",
+      "original_artist": "石川さゆり",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 21,
+      "song_id": "song_e66b46ca73",
+      "start_seconds": 8971,
+      "end_seconds": 9227,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "いい日旅立ち",
+      "title_canonical": "いい日旅立ち",
+      "original_artist": "山口百恵",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 22,
+      "song_id": "song_45b3dabea8",
+      "start_seconds": 9255,
+      "end_seconds": 9476,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "異邦人",
+      "title_canonical": "異邦人",
+      "original_artist": "久保田早紀",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 23,
+      "song_id": "song_49970a6362",
+      "start_seconds": 9521,
+      "end_seconds": 9808,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "春よ、来い",
+      "title_canonical": "春よ、来い",
+      "original_artist": "松任谷由実",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 24,
+      "song_id": "song_fb5f9d8e64",
+      "start_seconds": 9909,
+      "end_seconds": 10070,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ラムのラブソング",
+      "title_canonical": "ラムのラブソング",
+      "original_artist": "松谷祐子",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 25,
+      "song_id": "song_95328c6986",
+      "start_seconds": 10140,
+      "end_seconds": 10376,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "やさしさに包まれたなら",
+      "title_canonical": "やさしさに包まれたなら",
+      "original_artist": "荒井由実",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 26,
+      "song_id": "song_356633fbed",
+      "start_seconds": 10405,
+      "end_seconds": 10596,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "君をのせて",
+      "title_canonical": "君をのせて",
+      "original_artist": "井上あずみ",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 27,
+      "song_id": "song_440fc2dfc9",
+      "start_seconds": 10654,
+      "end_seconds": 10962,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "地上の星",
+      "title_canonical": "地上の星",
+      "original_artist": "中島みゆき",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 28,
+      "song_id": "song_9e5110aa49",
+      "start_seconds": 11019,
+      "end_seconds": 11314,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヘッドライト・テールライト",
+      "title_canonical": "ヘッドライト・テールライト",
+      "original_artist": "中島みゆき",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 29,
+      "song_id": "song_b4bd49aa02",
+      "start_seconds": 11406,
+      "end_seconds": 11704,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "月光",
+      "title_canonical": "月光",
+      "original_artist": "鬼束ちひろ",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 30,
+      "song_id": "song_524c0a1cbd",
+      "start_seconds": 11736,
+      "end_seconds": 12020,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "月のしずく",
+      "title_canonical": "月のしずく",
+      "original_artist": "RUI",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 31,
+      "song_id": "song_37aaa935f1",
+      "start_seconds": 12050,
+      "end_seconds": 12331,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "月のワルツ",
+      "title_canonical": "月のワルツ",
+      "original_artist": "諫山実生",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 32,
+      "song_id": "song_a0a2d2078c",
+      "start_seconds": 12385,
+      "end_seconds": 12610,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "いのちの名前",
+      "title_canonical": "いのちの名前",
+      "original_artist": "木村弓",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 33,
+      "song_id": "song_5f667ea418",
+      "start_seconds": 12745,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "Good-bye days",
+      "title_canonical": "Good-bye days",
+      "original_artist": "YUI",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 34,
+      "song_id": "song_acdcf15790",
+      "start_seconds": 13152,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "スパークル",
+      "title_canonical": "スパークル",
+      "original_artist": "RADWIMPS",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 35,
+      "song_id": "song_1dce9d0434",
+      "start_seconds": 13627,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "Sincerely",
+      "title_canonical": "Sincerely",
+      "original_artist": "TRUE",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 36,
+      "song_id": "song_bdce431cb9",
+      "start_seconds": 13963,
+      "end_seconds": 14196,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "海の幽霊",
+      "title_canonical": "海の幽霊",
+      "original_artist": "米津玄師",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 37,
+      "song_id": "song_9ffdeb475d",
+      "start_seconds": 14265,
+      "end_seconds": 14562,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Subtitle",
+      "title_canonical": "Subtitle",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 38,
+      "song_id": "song_5dc1d6a038",
+      "start_seconds": 15263,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "ダイアモンドクレバス",
+      "title_canonical": "ダイアモンド クレバス",
+      "original_artist": "シェリル・ノーム starring May'n",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 39,
+      "song_id": "song_1b51587152",
+      "start_seconds": 15664,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "うたかた花火",
+      "title_canonical": "うたかた花火",
+      "original_artist": "supercell",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 40,
+      "song_id": "song_fbc6af5cbb",
+      "start_seconds": 16077,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "花に亡霊",
+      "title_canonical": "花に亡霊",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 41,
+      "song_id": "song_dd16b2fbf8",
+      "start_seconds": 16430,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "残響散歌",
+      "title_canonical": "残響散歌",
+      "original_artist": "Aimer",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 42,
+      "song_id": "song_be9132c6fa",
+      "start_seconds": 16655,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "残酷な天使のテーゼ",
+      "title_canonical": "残酷な天使のテーゼ",
+      "original_artist": "高橋洋子",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 43,
+      "song_id": "song_cfafc2ad9d",
+      "start_seconds": 16947,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "魂のルフラン",
+      "title_canonical": "魂のルフラン",
+      "original_artist": "高橋洋子",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 44,
+      "song_id": "song_01fa37e5d4",
+      "start_seconds": 17294,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "only my railgun",
+      "title_canonical": "only my railgun",
+      "original_artist": "fripSide",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 45,
+      "song_id": "song_b733cf24f0",
+      "start_seconds": 17646,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "青空のラプソディ",
+      "title_canonical": "青空のラプソディ",
+      "original_artist": "fhána",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 46,
+      "song_id": "song_395684cc42",
+      "start_seconds": 17994,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "adrenaline!!",
+      "title_canonical": "adrenaline!!",
+      "original_artist": "TrySail",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 47,
+      "song_id": "song_f8df3a45a1",
+      "start_seconds": 18486,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "Shiny Smily Story",
+      "title_canonical": "Shiny Smily Story",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 48,
+      "song_id": "song_c34d85feb4",
+      "start_seconds": 18759,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "瞬間ハートビート",
+      "title_canonical": "瞬間ハートビート",
+      "original_artist": "ReGLOSS",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 49,
+      "song_id": "song_7d6bf9742c",
+      "start_seconds": 19020,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "WAO!!",
+      "title_canonical": "WAO!!",
+      "original_artist": "博衣こより",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 50,
+      "song_id": "song_7567f6ed44",
+      "start_seconds": 19273,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "LETTER☆彡",
+      "title_canonical": "LETTER☆彡",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 51,
+      "song_id": "song_0f813ae7f0",
+      "start_seconds": 19614,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "Palette",
+      "title_canonical": "Palette",
+      "original_artist": "常闇トワ",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 52,
+      "song_id": "song_a58bd48bc5",
+      "start_seconds": 19889,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "My song",
+      "title_canonical": "My song",
+      "original_artist": "角巻わため",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 53,
+      "song_id": "song_d531973236",
+      "start_seconds": 20176,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "夜光通信",
+      "title_canonical": "夜光通信",
+      "original_artist": "星街すいせい",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 54,
+      "song_id": "song_3f98dcbe60",
+      "start_seconds": 20479,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "ソワレ",
+      "title_canonical": "ソワレ",
+      "original_artist": "星街すいせい",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 55,
+      "song_id": "song_1aa47a8f60",
+      "start_seconds": 20814,
+      "end_seconds": 21080,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Our Bright Parade",
+      "title_canonical": "Our Bright Parade",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 56,
+      "song_id": "song_66697064d3",
+      "start_seconds": 21710,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "Creating world",
+      "title_canonical": "Creating world",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 57,
+      "song_id": "song_5a467285fa",
+      "start_seconds": 22022,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "藍深く",
+      "title_canonical": "藍深く",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 58,
+      "song_id": "song_418d538702",
+      "start_seconds": 22265,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "Existlog",
+      "title_canonical": "Existlog",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 59,
+      "song_id": "song_b1dd184f26",
+      "start_seconds": 22655,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "フェリシア",
+      "title_canonical": "フェリシア",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 60,
+      "song_id": "song_664c54a183",
+      "start_seconds": 23025,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "afterglow",
+      "title_canonical": "afterglow",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 61,
+      "song_id": "song_4ced59f250",
+      "start_seconds": 23385,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "ω猫",
+      "title_canonical": "ω猫",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 62,
+      "song_id": "song_82a73a330e",
+      "start_seconds": 23622,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "画面の中の君が好き",
+      "title_canonical": "画面の中の君が好き",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 63,
+      "song_id": "song_7a850a6f50",
+      "start_seconds": 23933,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "エンドロールは終わらない",
+      "title_canonical": "エンドロールは終わらない",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 64,
+      "song_id": "song_0bcca684ac",
+      "start_seconds": 24289,
+      "end_seconds": 24560,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "いのち",
+      "title_canonical": "いのち",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": "2024 ver.",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 653,
+      "title_zh_tw": "開場說明前段插曲與歌單編排",
+      "summary_zh_tw": "說明因前段中場休息播放原創曲 MV 觸發系統異常導致重開直播，重新問候觀眾並介紹接下來的 100 曲耐久分區歌單。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3292,
+      "end_seconds": 4067,
+      "title_zh_tw": "達成百萬訂閱感言與互動",
+      "summary_zh_tw": "演唱《猫ならばいける》期間達成 YouTube 頻道 100 萬訂閱，AZKi 感動落淚回顧近六年活動歷程並向開拓者致謝。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 7105,
+      "end_seconds": 8550,
+      "title_zh_tw": "晚餐休息與換裝再開",
+      "summary_zh_tw": "完成網路懷舊動畫曲區塊後進入約 17 分鐘的用餐休息時間，期間播放原創曲純音檔，隨後換上禮服造型開啟懷舊老歌時段。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 14562,
+      "end_seconds": 15263,
+      "title_zh_tw": "中場小憩與動畫歌區塊準備",
+      "summary_zh_tw": "結束抒情歌區塊後進行約 5 分鐘的短暫休息與喝水補充體力，接著回到舞台準備進入動畫歌曲區塊。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 21080,
+      "end_seconds": 21710,
+      "title_zh_tw": "最終原創曲區塊前小憩",
+      "summary_zh_tw": "完成 Hololive 原創曲區塊後短暫休息 5 分鐘，整理心情並準備演唱最後 9 首由開拓者票選的 AZKi 原創曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 24560,
+      "end_seconds": 25124,
+      "title_zh_tw": "兩大情報告知與百曲達成謝幕",
+      "summary_zh_tw": "圓滿唱完第 100 曲《いのち》後宣布《いのち (2024 ver.)》數位發行與 MV 公開、以及邀請兔田佩克拉擔任來賓的節目第二彈情報，最後向觀眾道別。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "-7S4ZpCs7mc",
+      "title": "【歌詞付き】いのち(inochi)・AZKi【AZKi/歌枠(2024/4/27)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 271,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "19TKjsvjSOg",
+      "title": "5年的時間足以讓《いのち》獲得新的生命~你現在的笑容代表它的存在是有意義的【AZKi】【Hololive中文】",
+      "channel_name": "單推AZKiの開拓者",
+      "published_at": null,
+      "duration_seconds": 367,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "1T_Ni87E0Bw",
+      "title": "【Romaji lyrics】Palette・常闇トワ(tokoyamitowa)【AZKi/stream(2024/4/27)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 210,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "33GN9nhx0-E",
+      "title": "【歌詞付き】青空のラプソディ(aozoranorhapsody)・fhána【AZKi/歌枠(2024/4/27)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 280,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "3g9YxX6nj_w",
+      "title": "【歌詞付き】妄想感傷代償連盟(mousoukansyoudaisyourenmei)・DECO*27【AZKi/歌枠(2024/4/27)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 266,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "40YjzNmS-9c",
+      "title": "【歌詞付き】メルト(melt)・ryo(supercell)【AZKi/歌枠(2024/4/27)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 259,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "5VOtECy-XSM",
+      "title": "【歌詞付き】津軽海峡冬景色(tsugarukaikyohuyugeshiki)・石川さゆり(ishikawasayuri)【AZKi/歌枠(2024/4/27)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 226,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "5fafycWQuBc",
+      "title": "【歌詞付き】ω猫(OmegaNeko)・AZKi【AZKi/歌枠(2024/4/27)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 167,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "7NU3aClrgyg",
+      "title": "LETTER☆彡 - 白上フブキ【AZKi】【歌回中文翻譯】",
+      "channel_name": "Fir3k0",
+      "published_at": null,
+      "duration_seconds": 233,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "7krL9S9e-AM",
+      "title": "【歌詞付き】海の幽霊(uminoyuurei)・米津玄師(YonezuKenshi)【AZKi/歌枠(2024/4/27)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 233,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "8bR5i5lQHoY",
+      "title": "【歌詞付き】WAO!!・博衣こより(hakuikoyori)【AZKi/歌枠(2024/4/27)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 159,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "8hUQR9c44lU",
+      "title": "【歌詞付き】いのちの名前(InochinoNamae)・木村弓(KimuraYumi)【AZKi/歌枠(2024/4/27)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 227,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "9Ydhr41d38k",
+      "title": "AZKi達成100萬訂閱了!!!鐵喉歌姬今後依舊會繼續唱下去的!!!【AZKi】【Hololive中文】",
+      "channel_name": "單推AZKiの開拓者",
+      "published_at": null,
+      "duration_seconds": 384,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "AgrDySDez3c",
+      "title": "【Romaji lyrics】Subtitle・Official髭男dism(OfficialHIGEDANdism)【AZKi/stream(2024/4/27)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 297,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "CCO7l1lvDY0",
+      "title": "【歌詞付き】afterglow・AZKi【AZKi/歌枠(2024/4/27)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 270,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "D78h1stcwIA",
+      "title": "【Romaji lyrics】ド屑(Dokuzu)・なきそ(Nakiso)【AZKi/stream(2024/4/27)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 126,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Dzk7ze4e6RU",
+      "title": "【歌詞付き】夜光通信(yakoutsushin)・大神ミオ(ookamimio)【AZKi/歌枠(2024/4/27)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 214,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "EPRQIyt_9eY",
+      "title": "【歌詞付き】スパークル(sparkle)・RADWIMPS【AZKi/歌枠(2024/4/27)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 406,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "GRK9G6ZfTzg",
+      "title": "ちょっと照れながらもスナックのママを演じるあずママ【AZKi/ホロライブ切り抜き】",
+      "channel_name": "はやこじ2nd",
+      "published_at": null,
+      "duration_seconds": 34,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "I-3b4C_1p84",
+      "title": "【歌詞付き】魂のルフラン(TamashiinoRufuran)・高橋洋子(takahashiyoko)【AZKi/歌枠(2024/4/27)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 312,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "IC4TcHWkOzU",
+      "title": "【歌詞付き】君をのせて(Kimi wo Nosete)・井上あずみ(Inoue Azumi)【AZKi/歌枠(2024/4/27)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 193,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "IkgBjxsWtNw",
+      "title": "【歌詞付き】ヘッドライト・テールライト(Head Light Tail Light)・中島みゆき(Nakajima Miyuki)【AZKi/歌枠(2024/4/27)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 292,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "KF3UqxEbceA",
+      "title": "AZKi Is Emotional When Reaching 1 Million Subs (Hololive) [Eng Subs]",
+      "channel_name": "Yura",
+      "published_at": null,
+      "duration_seconds": 422,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "KgAFwZ5Z-AI",
+      "title": "【歌詞付き】Sincerely・TRUE【AZKi/歌枠(2024/4/27)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 273,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "L4Zmc8LJ6UY",
+      "title": "【歌詞付き】春よ、来い(Haruyo,Koi)・松任谷由実(MatsutouyaYumi)【AZKi/歌枠(2024/4/27)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 288,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "MN-pcjew3CU",
+      "title": "【歌詞付き】月光(Gekkou)・鬼束ちひろ(OnitsukaChihiro)【AZKi/歌枠(2024/4/27)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 298,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "NGQYzy3gzOo",
+      "title": "ド屑 - なきそ【AZKi】【歌回中文翻譯】",
+      "channel_name": "Fir3k0",
+      "published_at": null,
+      "duration_seconds": 128,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "NT3edO-bTR8",
+      "title": "【Romaji lyrics】藍深く(Aifukaku)・AZKi【AZKi/stream(2024/4/27)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 206,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ONFFKxNxS0A",
+      "title": "【歌詞付き】Shangri-La・angela【AZKi/歌枠(2024/4/27)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 277,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "PMjVoeSY19A",
+      "title": "【歌詞付き】レッツゴー!陰陽師(Let's go onmyouji)・矢部野彦麿 & 琴姫 With 坊主ダンサーズ【AZKi/歌枠(2024/4/27)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 320,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "PYgiZcIWW80",
+      "title": "【Romaji lyrics】残響散歌(Zankyou Sanka)・Aimer【AZKi/stream(2024/4/27)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 181,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Q0l5iA4xMjA",
+      "title": "【Romaji lyrics】少女レイ(Shojo Rei)・みきとP(mikitop)【AZKi/stream(2024/4/27)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 280,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "RVrb69DRBPs",
+      "title": "【Romaji lyrics】うたかた花火(utakatahanabi)・supercell【AZKi/stream(2024/4/27)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 357,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "StMARnl-0AM",
+      "title": "【Romaji lyrics】雪、無音、窓辺にて。(Yuki,Muon,Madobenite)・茅原実里(ChiharaMinori)【AZKi/stream(2024/4/27)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 264,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Syff8C0xytM",
+      "title": "【歌詞付き】ラムのラブソング(ramunolovesong)・松谷祐子(matsutaniyuuko)【AZKi/歌枠(2024/4/27)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 159,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "TjnBO9V5fI8",
+      "title": "【Hololive】Azki說到做到 上次才說要再找Pekora去吃漢堡排 沒想到竟然真的和族長一起去靜岡錄了外景【兎田ぺこら/兔田佩可拉/AZKi】【ホロライブ切り抜き】",
+      "channel_name": "賈納修爾的曾邦邦狗園",
+      "published_at": null,
+      "duration_seconds": 180,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "UIx_UKk-wtw",
+      "title": "【歌詞付き】LETTER☆彡・白上フブキ(ShirakamiFubuki)【AZKi/歌枠(2024/4/27)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 231,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "URhV225ZaD8",
+      "title": "【Romaji lyrics】花に亡霊(hananibourei)・ヨルシカ(yorushika)【AZKi/stream(2024/4/27)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 239,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "VRDOL72_hIo",
+      "title": "【Romaji lyrics】ダイアモンドクレバス(diamond crevasse)・May'n【AZKi/stream(2024/4/27)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 350,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "VoD0mItmzE8",
+      "title": "【Romaji lyrics】My song・角巻わため(tsunomakiwatame)【AZKi/stream(2024/4/27)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 201,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "WBGE1cyV2wI",
+      "title": "【Romaji lyrics】月のワルツ(The moon walt)・諫山実生(isayamamio)【AZKi/stream(2024/4/27)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 280,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "WN916yERr9o",
+      "title": "【歌詞付き】Existlong・AZKi【AZKi/歌枠(2024/4/27)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 300,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "WW2ghWIC9TI",
+      "title": "AZKi外景第二回嘉賓竟然是超級難邀的那隻...? 【hololive中文/AZKi/兎田ぺこら】",
+      "channel_name": "公園草",
+      "published_at": null,
+      "duration_seconds": 128,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "YBbGXyyN1q4",
+      "title": "【歌詞付き】愛言葉Ⅲ(aikotoba)・DECO*27【AZKi/歌枠(2024/4/27)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 248,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "YLVjUBV7V_c",
+      "title": "【歌詞付き】やさしさに包まれたなら(Yasashisa ni Tsutsumaretanara)・松任谷由実(MatsutouyaYumi)【AZKi/歌枠(2024/4/27)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 236,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "YMqJzGgbs5c",
+      "title": "【歌詞付き】いい日旅立ち(Iihi Tabidachi)・山口百恵(Yamaguchi Momoe)【AZKi/歌枠(2024/4/27)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 257,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Zk_mJESbnXc",
+      "title": "【歌詞付き】もってけ!セーラーふく(motteke!sailorfuku)・らき☆すた(rakisuta)【AZKi/歌枠(2024/4/27)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 259,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ZuIfE0yflRE",
+      "title": "【歌詞付き】命に嫌われている。(Inochi ni kirawareteiru)・カンザキイオリ(IoriKanzaki)【AZKi/歌枠(2024/4/27)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 272,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "_JMhl-RVE0Q",
+      "title": "【歌詞付き】画面の中の君が好き(gamennnonakanokimigasuki)・AZKi【AZKi/歌枠(2024/4/27)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 205,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "bUmjEr85DKE",
+      "title": "【歌詞付き】地上の星(Chijo no Hoshi)・中島みゆき(Nakajima Miyuki)【AZKi/歌枠(2024/4/27)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 308,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "cqYZxQ-ZcuE",
+      "title": "【歌詞付き】残酷な天使のテーゼ(ACruelAngel'sThesis)・高橋洋子(takahashiyoko)【AZKi/歌枠(2024/4/27)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 241,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "dqffaRtu6b4",
+      "title": "【歌詞付き】ラブリー☆えんじぇる!!(Lovely Angel)・ave;new【AZKi/歌枠(2024/4/27)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 204,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "e5ZvxLlehH0",
+      "title": "【Romaji lyrics】エンドロールは終わらない(EndrollhaOwaranai)・AZKi【AZKi/stream(2024/4/27)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 191,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "gOgCFUOUbis",
+      "title": "【歌詞付き】Shiny Smily Story・hololive IDOL PROJECT【AZKi/歌枠(2024/4/27)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 251,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "i2mKlS4wIvI",
+      "title": "【Romaji lyrics】千本桜(senbonsakura)・黒うさP(kurousap)【AZKi/stream(2024/4/27)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 240,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "iUaSGfzgTZs",
+      "title": "【Romaji lyrics】Creating world・AZKi【AZKi/stream(2024/4/27)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 258,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "jM921-iu64s",
+      "title": "【Hololive】Azki說到做到 上次才說要再找Pekora去吃漢堡排 沒想到竟然真的和族長一起去靜岡錄了外景【兎田ぺこら/兔田佩可拉/AZKi】【ホロライブ切り抜き】",
+      "channel_name": "賈納修爾的曾邦邦狗園",
+      "published_at": null,
+      "duration_seconds": 180,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "jhn1AYf0W7M",
+      "title": "【歌詞付き】Good-bye days・YUI【AZKi/歌枠(2024/4/27)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 265,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "kDFxsxiBjzk",
+      "title": "【歌詞付き】ハレ晴レユカイ(harehareyukai)・平野綾, 茅原実里, 後藤邑子【AZKi/歌枠(2024/4/27)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 212,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "lPL4VAUW8Zs",
+      "title": "【歌詞付き】adrenaline!!!・TrySai【AZKi/歌枠(2024/4/27)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 271,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "lQUro8g1GYE",
+      "title": "【歌詞付き】異邦人(Ihoujin)・久保田早紀(KubotaSaki)【AZKi/歌枠(2024/4/27)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 221,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "lxJQx7cplbA",
+      "title": "【歌詞付き】六兆年と一夜物語(Six trillion years and Overnight story)・kemu【AZKi/歌枠(2024/4/27)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 214,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "nOBuc5I4S0I",
+      "title": "ソワレ - 星街すいせい【AZKi】【歌回中文翻譯】",
+      "channel_name": "Fir3k0",
+      "published_at": null,
+      "duration_seconds": 229,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "nQyqwEmfOC0",
+      "title": "【歌詞付き】ソワレ(soiree)・星街すいせい(HoshimachiSuisei)【AZKi/歌枠(2024/4/27)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 227,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "pYHySfl_Aak",
+      "title": "【歌詞付き】創聖のアクエリオン(genesis of aquarion)・AKINO from bless4【AZKi/歌枠(2024/4/27)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 279,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "psYLx0YD7qM",
+      "title": "【歌詞付き】ガチャガチャきゅ〜と・ふぃぎゅ@メイト(gatyagatyakyuutofigyuattomeito)・MOSAIC.WAV【AZKi/歌枠(2020/6/3)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 230,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "qpvrYBPz9XM",
+      "title": "AZKi Gets So Emotional When She Reaches 1M Subs 😭【Hololive】",
+      "channel_name": "Hololive Flat",
+      "published_at": null,
+      "duration_seconds": 68,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "rs4nYbcavQc",
+      "title": "【Romaji lyrics】only my railgun・fripside【AZKi/stream(2024/4/27)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 252,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "u9sWoVbTX9E",
+      "title": "【歌詞付き】Our Bright Parade・hololive IDOL PROJECT【AZKi/歌枠(2024/4/27)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 265,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ujs8Ql2HU74",
+      "title": "AZKi Can Do It!【Hololive/AZKi/Eng sub】",
+      "channel_name": "HololiveEnglishSub Tokyo",
+      "published_at": null,
+      "duration_seconds": 221,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "vtRGNdwNZzI",
+      "title": "【歌詞付き】猫ならばいける(nekonarabaikeru)・AZKi【AZKi/歌枠(2024/4/27)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 244,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "vzpkMUdKEyc",
+      "title": "【歌詞付き】月のしずく(Tsuki no Sizuku)・RUI【AZKi/歌枠(2024/4/27)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 282,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "wgxciDpSTlY",
+      "title": "【歌詞付き】フェリシア(felicia)・AZKi【AZKi/歌枠(2024/4/27)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 293,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "yDpd6RhIUmQ",
+      "title": "【歌詞付き】瞬間ハートビート(Shunkan Heartbeat)・ReGLOSS【AZKi/歌枠(2024/4/27)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 211,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "yYXfpyjYLJU",
+      "title": "【ホロライブ切り抜き/AZKi】感動の100万人達成の瞬間とぺこーらとのロケコラボの告知を行うあずきち",
+      "channel_name": "ホロライブ面白シーン切り抜きチャンネル【ホロクリップ】",
+      "published_at": null,
+      "duration_seconds": 485,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "zQZX4o0VhRY",
+      "title": "【Romaji lyrics】地球最後の告白を(chikyusaigonokokuhakuwo)・kemu【AZKi/stream(2024/4/27)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 268,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "zZGcov-n70w",
+      "title": "【歌詞付き】ハム太郎とっとこうた(hamutaroutottokouta)・ハムちゃんず【AZKi/歌枠(2024/4/27)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 89,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b002",
+  "source_generated_at": "2026-12-14T05:00:00Z"
+}

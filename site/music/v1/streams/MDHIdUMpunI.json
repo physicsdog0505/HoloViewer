@@ -1,0 +1,710 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "MDHIdUMpunI",
+  "channel_id": "UCZlDXzGoo7d44bwdNObFacg",
+  "channel_name": "Amane Kanata",
+  "group": "JP",
+  "member_status": "graduated",
+  "title": "【歌枠】深夜のゆるゆる歌枠！！！singing【天音かなた/ホロライブ】",
+  "published_at": "2021-09-19T18:18:08Z",
+  "duration_seconds": 14132,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Amane Kanata"
+  ],
+  "stream_summary_zh_tw": "天音彼方將近四小時的深夜悠閒歌回直播。全場演唱高達三十九首橫跨昭和懷舊金曲、經典動畫歌曲、Vocaloid 與現代流行樂的曲目，包含〈Catch You Catch Me〉、〈アンインストール〉、〈UFO〉、〈白日〉、〈ユニゾン〉、〈駆けろ〉與〈初音ミクの消失〉等，穿插許多生活與家族趣事雜談。",
+  "track_count": 41,
+  "playable_track_count": 41,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_22f5f4f105",
+      "start_seconds": 485,
+      "end_seconds": 723,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Catch You Catch Me",
+      "title_canonical": "Catch You Catch Me",
+      "original_artist": "グミ",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_709f2cdbd4",
+      "start_seconds": 785,
+      "end_seconds": 1040,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "プラチナ",
+      "title_canonical": "プラチナ",
+      "original_artist": "坂本真綾",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_a94c5a9e37",
+      "start_seconds": 1116,
+      "end_seconds": 1376,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "春擬き",
+      "title_canonical": "春擬き",
+      "original_artist": "やなぎなぎ",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_4e217393c0",
+      "start_seconds": 1432,
+      "end_seconds": 1740,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "What 'bout my star?",
+      "title_canonical": "What 'bout my star?",
+      "original_artist": "シェリル・ノーム starring May'n",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_a1d006b2d0",
+      "start_seconds": 1817,
+      "end_seconds": 2059,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "アンインストール",
+      "title_canonical": "アンインストール",
+      "original_artist": "石川智晶",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_a3dd6f93de",
+      "start_seconds": 2130,
+      "end_seconds": 2345,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ウィーアー!",
+      "title_canonical": "ウィーアー!",
+      "original_artist": "きただにひろし",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_ef178c4249",
+      "start_seconds": 2412,
+      "end_seconds": 2576,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "グッバイ宣言",
+      "title_canonical": "グッバイ宣言",
+      "original_artist": "Chinozo",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_637e72c3eb",
+      "start_seconds": 2620,
+      "end_seconds": 2747,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "KING",
+      "title_canonical": "KING",
+      "original_artist": "Kanaria",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_0432370895",
+      "start_seconds": 2772,
+      "end_seconds": 3046,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ファンサ",
+      "title_canonical": "ファンサ",
+      "original_artist": "mona (CV：夏川椎菜)",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_e0c24c4f55",
+      "start_seconds": 3074,
+      "end_seconds": 3354,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "破滅の純情",
+      "title_canonical": "破滅の純情",
+      "original_artist": "ワルキューレ",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_b07c72ba80",
+      "start_seconds": 3433,
+      "end_seconds": 3650,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "妄想税",
+      "title_canonical": "妄想税",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_46645a5161",
+      "start_seconds": 3729,
+      "end_seconds": 3922,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "恋愛裁判",
+      "title_canonical": "恋愛裁判",
+      "original_artist": "40mP",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_4974c631b1",
+      "start_seconds": 3993,
+      "end_seconds": 4200,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "やさしい気持ち",
+      "title_canonical": "やさしい気持ち",
+      "original_artist": "Chara",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_67fdd6fb89",
+      "start_seconds": 4293,
+      "end_seconds": 4500,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "指輪",
+      "title_canonical": "指輪",
+      "original_artist": "坂本真綾",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_081fc61ee9",
+      "start_seconds": 4611,
+      "end_seconds": 4777,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "イカナイデ",
+      "title_canonical": "イカナイデ",
+      "original_artist": "想太",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_30289999f5",
+      "start_seconds": 4869,
+      "end_seconds": 5100,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "トコハナ",
+      "title_canonical": "トコハナ",
+      "original_artist": "やなぎなぎ",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_df6bfd4719",
+      "start_seconds": 5190,
+      "end_seconds": 5423,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "GOOD-BYE DAYS",
+      "title_canonical": "GOOD-BYE DAYS",
+      "original_artist": "YUI for 雨音薫",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_678b1d4702",
+      "start_seconds": 5468,
+      "end_seconds": 5548,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "RIDE ON TIME",
+      "title_canonical": "RIDE ON TIME",
+      "original_artist": "山下達郎",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": "僅唱前段後中斷",
+      "clips": []
+    },
+    {
+      "track_index": 19,
+      "song_id": "song_c241d5ff1e",
+      "start_seconds": 5671,
+      "end_seconds": 5858,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "イミテイション・ゴールド",
+      "title_canonical": "イミテイション・ゴールド",
+      "original_artist": "山口百恵",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 20,
+      "song_id": "song_d3db32ccf5",
+      "start_seconds": 5952,
+      "end_seconds": 6115,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "UFO",
+      "title_canonical": "UFO",
+      "original_artist": "ピンク・レディー",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 21,
+      "song_id": "song_dd0acb7e32",
+      "start_seconds": 6166,
+      "end_seconds": 6316,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "恋のバカンス",
+      "title_canonical": "恋のバカンス",
+      "original_artist": "ザ・ピーナッツ",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 22,
+      "song_id": "song_356633fbed",
+      "start_seconds": 6376,
+      "end_seconds": 6555,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "君をのせて",
+      "title_canonical": "君をのせて",
+      "original_artist": "井上あずみ",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 23,
+      "song_id": "song_c18f8933ab",
+      "start_seconds": 6613,
+      "end_seconds": 6845,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "夏の幻",
+      "title_canonical": "夏の幻",
+      "original_artist": "GARNET CROW",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 24,
+      "song_id": "song_20743d3784",
+      "start_seconds": 6919,
+      "end_seconds": 7110,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Everlasting",
+      "title_canonical": "Everlasting",
+      "original_artist": "B'z",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 25,
+      "song_id": "song_27ab710ee7",
+      "start_seconds": 7260,
+      "end_seconds": 7446,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "独りんぼエンヴィー",
+      "title_canonical": "独りんぼエンヴィー",
+      "original_artist": "koyori (電ポルP)",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 26,
+      "song_id": "song_7df22f236a",
+      "start_seconds": 7587,
+      "end_seconds": 7837,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ぺこらんだむぶれいん!",
+      "title_canonical": "ぺこらんだむぶれいん!",
+      "original_artist": "兎田ぺこら",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 27,
+      "song_id": "song_2765ef4599",
+      "start_seconds": 7947,
+      "end_seconds": 8260,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "tune the rainbow",
+      "title_canonical": "tune the rainbow",
+      "original_artist": "坂本真綾",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 28,
+      "song_id": "song_3ff924818c",
+      "start_seconds": 8380,
+      "end_seconds": 8601,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ユニゾン",
+      "title_canonical": "ユニゾン",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 29,
+      "song_id": "song_db247572dc",
+      "start_seconds": 8680,
+      "end_seconds": 8850,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "孤独の宗教",
+      "title_canonical": "孤独の宗教",
+      "original_artist": "syudou",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 30,
+      "song_id": "song_d4c40c71cd",
+      "start_seconds": 9058,
+      "end_seconds": 9270,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "駆けろ",
+      "title_canonical": "駆けろ",
+      "original_artist": "星街すいせい",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 31,
+      "song_id": "song_a858095488",
+      "start_seconds": 9337,
+      "end_seconds": 9510,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "夜咄ディセイブ",
+      "title_canonical": "夜咄ディセイブ",
+      "original_artist": "じん",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 32,
+      "song_id": "song_7947ed93e2",
+      "start_seconds": 9596,
+      "end_seconds": 9805,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "怪物",
+      "title_canonical": "怪物",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 33,
+      "song_id": "song_524c0a1cbd",
+      "start_seconds": 9969,
+      "end_seconds": 10215,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "月のしずく",
+      "title_canonical": "月のしずく",
+      "original_artist": "RUI",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 34,
+      "song_id": "song_7e7b906f95",
+      "start_seconds": 10271,
+      "end_seconds": 10525,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Lovers Again",
+      "title_canonical": "Lovers Again",
+      "original_artist": "EXILE",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 35,
+      "song_id": "song_b42b5cd9de",
+      "start_seconds": 10630,
+      "end_seconds": 10880,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "群青",
+      "title_canonical": "群青",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 36,
+      "song_id": "song_aeabb36ab6",
+      "start_seconds": 10935,
+      "end_seconds": 11180,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "秒針を噛む",
+      "title_canonical": "秒針を噛む",
+      "original_artist": "ずっと真夜中でいいのに。",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 37,
+      "song_id": "song_156138a963",
+      "start_seconds": 11383,
+      "end_seconds": 11672,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "オー!リバル",
+      "title_canonical": "オー!リバル",
+      "original_artist": "ポルノグラフィティ",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 38,
+      "song_id": "song_d5049d9d45",
+      "start_seconds": 12387,
+      "end_seconds": 12616,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "愛の病",
+      "title_canonical": "愛の病",
+      "original_artist": "aiko",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 39,
+      "song_id": "song_aed98194d8",
+      "start_seconds": 12655,
+      "end_seconds": 12935,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "白日",
+      "title_canonical": "白日",
+      "original_artist": "King Gnu",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 40,
+      "song_id": "song_a55f43588d",
+      "start_seconds": 13396,
+      "end_seconds": 13478,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ハム太郎とっとこうた",
+      "title_canonical": "ハム太郎とっとこうた",
+      "original_artist": "ハムちゃんず",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 41,
+      "song_id": "song_fee1c2a9e1",
+      "start_seconds": 13697,
+      "end_seconds": 13963,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "初音ミクの消失",
+      "title_canonical": "初音ミクの消失",
+      "original_artist": "cosMo@暴走P",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 485,
+      "title_zh_tw": "深夜開場雜談",
+      "summary_zh_tw": "天音彼方在深夜開啟歌回，調整音效與麥克風設定。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 11675,
+      "end_seconds": 12385,
+      "title_zh_tw": "鼻塞與過敏話題雜談",
+      "summary_zh_tw": "聊到鼻塞過敏問題、學生時代朝會貧血昏倒以及母親的小故事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 13965,
+      "end_seconds": 14131,
+      "title_zh_tw": "收尾道別",
+      "summary_zh_tw": "唱完〈初音ミクの消失〉後向觀眾道晚安並結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b070",
+  "source_generated_at": "2026-12-14T09:20:00Z"
+}

@@ -1,0 +1,289 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "myPVBM0MHXk",
+  "channel_id": "UCHsx4Hqa-1ORjQTh9TYDhww",
+  "channel_name": "Takanashi Kiara",
+  "group": "EN",
+  "member_status": "active",
+  "title": "【ALBUM KARAOKE】Singing my NEW songs for the FIRST time!!! RELEASE PARTY✨✨ #kfp #キアライブ",
+  "published_at": "2023-08-30T19:35:55Z",
+  "duration_seconds": 13806,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Takanashi Kiara"
+  ],
+  "stream_summary_zh_tw": "Takanashi Kiara 首張個人專輯《Point of View》發行紀念歌回派對。依序演唱過去發行的原創單曲與首次現場獻唱的專輯新曲，分享每首歌的製作幕後故事、和聲編排與混音趣聞，並於安可與感謝 Super Chat 時段加碼演唱多首曲目。",
+  "track_count": 13,
+  "playable_track_count": 13,
+  "talk_chapter_count": 3,
+  "clip_count": 2,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_931c86b77d",
+      "start_seconds": 645,
+      "end_seconds": 853,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Takanashi Kiara - HINOTORI",
+      "title_canonical": "HINOTORI",
+      "original_artist": "Takanashi Kiara",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_511a67e3ec",
+      "start_seconds": 1065,
+      "end_seconds": 1341,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Takanashi Kiara - Heart Challenger",
+      "title_canonical": "Heart Challenger",
+      "original_artist": "Takanashi Kiara",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_38fc7f725a",
+      "start_seconds": 1675,
+      "end_seconds": 1892,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Takanashi Kiara - SPARKS",
+      "title_canonical": "SPARKS",
+      "original_artist": "Takanashi Kiara",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_d4c3a261b0",
+      "start_seconds": 2231,
+      "end_seconds": 2443,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Takanashi Kiara - Fever Night",
+      "title_canonical": "Fever Night",
+      "original_artist": "Takanashi Kiara",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_92343d7c0d",
+      "start_seconds": 2891,
+      "end_seconds": 3082,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Takanashi Kiara - DO U",
+      "title_canonical": "DO U",
+      "original_artist": "Takanashi Kiara",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_9569770556",
+      "start_seconds": 3530,
+      "end_seconds": 3734,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Takanashi Kiara - Pineapple",
+      "title_canonical": "Pineapple",
+      "original_artist": "Takanashi Kiara",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_e19d1a10f6",
+      "start_seconds": 4105,
+      "end_seconds": 4352,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Takanashi Kiara - Love Rush",
+      "title_canonical": "Love Rush",
+      "original_artist": "Takanashi Kiara",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_03e5f01964",
+      "start_seconds": 4523,
+      "end_seconds": 4750,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Takanashi Kiara - The Great Wanderer",
+      "title_canonical": "The Great Wanderer",
+      "original_artist": "Takanashi Kiara",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_c332aa87b4",
+      "start_seconds": 5355,
+      "end_seconds": 5603,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Takanashi Kiara - Retrospective",
+      "title_canonical": "Retrospective",
+      "original_artist": "Takanashi Kiara",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_351e4a281a",
+      "start_seconds": 6020,
+      "end_seconds": 6231,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Takanashi Kiara - Sleep Talking",
+      "title_canonical": "Sleep Talking",
+      "original_artist": "Takanashi Kiara",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_03e5f01964",
+      "start_seconds": 7185,
+      "end_seconds": 7403,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Takanashi Kiara - The Great Wanderer (Encore)",
+      "title_canonical": "The Great Wanderer",
+      "original_artist": "Takanashi Kiara",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": "安可",
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_c332aa87b4",
+      "start_seconds": 7450,
+      "end_seconds": 7701,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Takanashi Kiara - Retrospective (Encore)",
+      "title_canonical": "Retrospective",
+      "original_artist": "Takanashi Kiara",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": "安可",
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_9569770556",
+      "start_seconds": 8050,
+      "end_seconds": 8134,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Takanashi Kiara - Pineapple (Encore)",
+      "title_canonical": "Pineapple",
+      "original_artist": "Takanashi Kiara",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": "安可",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 644,
+      "title_zh_tw": "開場問候與專輯發行介紹",
+      "summary_zh_tw": "介紹首張專輯《Point of View》數位上架與實體版預購資訊，並播放《Pineapple》預告片。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 6232,
+      "end_seconds": 7184,
+      "title_zh_tw": "和聲版試聽與金屬混音搶先聽",
+      "summary_zh_tw": "播放〈Sleep Talking〉清唱和聲版並搶先揭露實體專輯限定曲〈SPARKS (Dark Remix)〉製作中片段。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 8135,
+      "end_seconds": 13805,
+      "title_zh_tw": "Super Chat 感謝與雜談",
+      "summary_zh_tw": "讀念觀眾 Super Chat、分享近期活動計畫與生活近況直到直播結束。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "BSVVxp68zQI",
+      "title": "Kiara Thinks She was Gaslighted by Staff in Her HoloGra Video【Hololive】",
+      "channel_name": "Z 67",
+      "published_at": null,
+      "duration_seconds": 44,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "DEHIEmkEeek",
+      "title": "Kiara Got Threatened With Legal Action By A Company",
+      "channel_name": "VP Ch.",
+      "published_at": null,
+      "duration_seconds": 206,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b014",
+  "source_generated_at": "2026-12-14T08:50:00Z"
+}

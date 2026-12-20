@@ -1,0 +1,246 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "7rM8cNIX5Cw",
+  "channel_id": "UCa9Y57gfeY0Zro_noHRVrnw",
+  "channel_name": "Himemori Luna",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【 耐久歌枠 】６０万人突破まで歌うのらああああ！【#姫森ルーナ/ホロライブ】",
+  "published_at": "2021-06-24T15:13:18Z",
+  "duration_seconds": 3529,
+  "category": "endurance_karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Himemori Luna"
+  ],
+  "stream_summary_zh_tw": "姬森璐娜慶祝新房間佈置完成並挑戰 60 萬訂閱的耐久歌回，開唱前即順利突破 60 萬訂閱，隨後接連演唱〈Climax Jump〉、〈ロキ〉、〈紅〉、〈千本桜〉等 5 首高燃名曲，尾聲預告四期生原創曲〈キセキ結び〉發布與黑帶 LIVE。",
+  "track_count": 5,
+  "playable_track_count": 5,
+  "talk_chapter_count": 2,
+  "clip_count": 9,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_1321c8bb86",
+      "start_seconds": 560,
+      "end_seconds": 802,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Climax Jump",
+      "title_canonical": "Climax Jump",
+      "original_artist": "AAA DEN-O form",
+      "singers": [
+        "Himemori Luna"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "dNzy_qd1fM4",
+          "title": "【 無字幕歌回剪輯】公主可愛程度Climax的Climax Jump【姫森ルーナ】",
+          "channel_name": "阿尼ch.【烤肉Man&VTyper】",
+          "published_at": null,
+          "duration_seconds": 245,
+          "source_start_seconds": 560,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_c689159005",
+      "start_seconds": 1200,
+      "end_seconds": 1392,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ロキ",
+      "title_canonical": "ロキ",
+      "original_artist": "みきとP",
+      "singers": [
+        "Himemori Luna"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_61aa1b0427",
+      "start_seconds": 1884,
+      "end_seconds": 2230,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "紅",
+      "title_canonical": "紅",
+      "original_artist": "X JAPAN",
+      "singers": [
+        "Himemori Luna"
+      ],
+      "version_note": "Restarted mid-song",
+      "clips": [
+        {
+          "clip_video_id": "PWlOAp7uEVE",
+          "title": "姫森ルーナの「くれにゃい(紅-X japan)」3重奏",
+          "channel_name": "ドラレコ速報",
+          "published_at": null,
+          "duration_seconds": 355,
+          "source_start_seconds": 1884,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "vW-iLmhYncM",
+          "title": "姫森ルーナ 紅 原唱 X japan Hololive",
+          "channel_name": "PT烤肉",
+          "published_at": null,
+          "duration_seconds": 381,
+          "source_start_seconds": 1884,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_caaa1dac7a",
+      "start_seconds": 2535,
+      "end_seconds": 2767,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "千本桜",
+      "title_canonical": "千本桜",
+      "original_artist": "黒うさP",
+      "singers": [
+        "Himemori Luna"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_457d5ebd00",
+      "start_seconds": 3061,
+      "end_seconds": 3290,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "はじめてのチュウ",
+      "title_canonical": "はじめてのチュウ",
+      "original_artist": "あんしんパパ",
+      "singers": [
+        "Himemori Luna"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 180,
+      "end_seconds": 555,
+      "title_zh_tw": "新房間背景展示與 60 萬訂閱突破慶祝",
+      "summary_zh_tw": "剛換上新房間背景便突破 60 萬訂閱，興奮感謝魯騎士們一路以來的支持。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3314,
+      "end_seconds": 3463,
+      "title_zh_tw": "四期生原創曲〈キセキ結び〉與近期活動預告",
+      "summary_zh_tw": "預告午夜 24 時公開的四期生原創曲〈キセキ結び〉以及即將登場的黑帶 LIVE 活動。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "A5vDgMjJ7Jk",
+      "title": "ルーナ姫の歌とエレクトーンを合わせてみた【姫森ルーナ/ホロライブ切り抜き】",
+      "channel_name": "ホロライブ切り抜き あ～るす",
+      "published_at": null,
+      "duration_seconds": 151,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "CMQ1YPTiql4",
+      "title": "#Shorts【姬森璐娜】嗯吶戰歌~嗯吶嗯吶嗯吶!!(╬￣皿￣)【Hololive/ホロライブ/姫森ルーナ】 | 渣翻譯Vtuber",
+      "channel_name": "R.P.S. Channel",
+      "published_at": null,
+      "duration_seconds": 30,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "KjoSmtF7_Uo",
+      "title": "チャンネル登録者数100万人おめでとうございます!ルーナ姫の100万人見守り配信【姫森ルーナ/ホロライブ切り抜き】",
+      "channel_name": "ホロライブ切り抜き あ～るす",
+      "published_at": null,
+      "duration_seconds": 476,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Nmi8koy46PI",
+      "title": "BRRRRRRRRRRRRUNAUNAUNAUNAUNUANA",
+      "channel_name": "wow?",
+      "published_at": null,
+      "duration_seconds": 111,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "WQX3dWoZ9Gw",
+      "title": "曲のテンポに全くついて行けてない「ルーナ」のロキ(2重奏)【ホロライブ/姫森ルーナ】",
+      "channel_name": "ドラレコ速報",
+      "published_at": null,
+      "duration_seconds": 225,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "X9uWc70NrEE",
+      "title": "新居に引っ越して今までの10倍も動いているルーナ姫【姫森ルーナ切り抜き/ホロライブ】",
+      "channel_name": "【毎日ルーナ姫切り抜き】うまいささみ",
+      "published_at": null,
+      "duration_seconds": 104,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b078",
+  "source_generated_at": "2026-12-14T09:45:00Z"
+}

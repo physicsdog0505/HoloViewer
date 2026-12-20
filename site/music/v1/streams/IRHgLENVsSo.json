@@ -1,0 +1,254 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "IRHgLENVsSo",
+  "channel_id": "UCp6993wxpyDPHUpavwDFqgg",
+  "channel_name": "Tokino Sora",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌/Sing】日曜日のまったり歌枠！！【ホロライブ/ときのそら】",
+  "published_at": "2023-10-08T09:06:16Z",
+  "duration_seconds": 4754,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Tokino Sora"
+  ],
+  "stream_summary_zh_tw": "ときのそら的週日悠閒歌回，延續前一天直播的觀眾點歌清單，共演唱十一首涵蓋經典動畫曲、Vocaloid、冬季情歌與個人原創曲〈Beyond〉的曲目，最後以〈可愛くてごめん〉作結。",
+  "track_count": 11,
+  "playable_track_count": 11,
+  "talk_chapter_count": 6,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_be9132c6fa",
+      "start_seconds": 285,
+      "end_seconds": 535,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "残酷な天使のテーゼ",
+      "title_canonical": "残酷な天使のテーゼ",
+      "original_artist": "高橋洋子",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_b88df777d3",
+      "start_seconds": 620,
+      "end_seconds": 872,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ロマンスの神様",
+      "title_canonical": "ロマンスの神様",
+      "original_artist": "広瀬香美",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_825b6a2219",
+      "start_seconds": 1077,
+      "end_seconds": 1305,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "からくりピエロ",
+      "title_canonical": "からくりピエロ",
+      "original_artist": "40mP feat. 初音ミク",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_898bb5f6e7",
+      "start_seconds": 1421,
+      "end_seconds": 1735,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "メリクリ",
+      "title_canonical": "メリクリ",
+      "original_artist": "BoA",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_8793696e75",
+      "start_seconds": 1891,
+      "end_seconds": 2205,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "世界は恋に落ちている",
+      "title_canonical": "世界は恋に落ちている",
+      "original_artist": "CHiCO with HoneyWorks",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_77850f5abf",
+      "start_seconds": 2312,
+      "end_seconds": 2555,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "恋しさと せつなさと 心強さと",
+      "title_canonical": "恋しさと せつなさと 心強さと",
+      "original_artist": "篠原涼子 with t.komuro",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_0e6a13e9b6",
+      "start_seconds": 2700,
+      "end_seconds": 2960,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Beyond",
+      "title_canonical": "Beyond",
+      "original_artist": "ときのそら",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_9d5f18c955",
+      "start_seconds": 3149,
+      "end_seconds": 3395,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "あの夢をなぞって",
+      "title_canonical": "あの夢をなぞって",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_9bddc63cd4",
+      "start_seconds": 3599,
+      "end_seconds": 3870,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "GRIP!",
+      "title_canonical": "GRIP!",
+      "original_artist": "Every Little Thing",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_4213352b67",
+      "start_seconds": 4003,
+      "end_seconds": 4245,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ハッピーシンセサイザ",
+      "title_canonical": "ハッピーシンセサイザ",
+      "original_artist": "EasyPop feat. 巡音ルカ・GUMI",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_af883400fc",
+      "start_seconds": 4364,
+      "end_seconds": 4635,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "可愛くてごめん",
+      "title_canonical": "可愛くてごめん",
+      "original_artist": "HoneyWorks feat. ちゅーたん (CV: 早見沙織)",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 284,
+      "title_zh_tw": "開場問候與點歌說明",
+      "summary_zh_tw": "向觀眾打招呼並說明今天將從前一天直播未唱完的點歌開始演唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 873,
+      "end_seconds": 1076,
+      "title_zh_tw": "升降 Key 調整與繼續點歌",
+      "summary_zh_tw": "聊到〈ロマンスの神様〉卡拉OK版本的升 Key 差異，隨後挑選觀眾點播的〈からくりピエロ〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 2556,
+      "end_seconds": 2699,
+      "title_zh_tw": "筆記不熟悉的點歌曲目",
+      "summary_zh_tw": "感謝初見與留言觀眾，表示還不熟悉的歌曲已記下來未來再學，接著準備演唱原創曲〈Beyond〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2961,
+      "end_seconds": 3148,
+      "title_zh_tw": "歌詞趣事與挑選下首點歌",
+      "summary_zh_tw": "聊起自己歌曲歌詞與現場版差異的趣事，接著決定演唱〈あの夢をなぞって〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 3871,
+      "end_seconds": 4002,
+      "title_zh_tw": "猜拳話題與晚間連動預告",
+      "summary_zh_tw": "與聊天室互動玩猜拳，並提到晚上八點有與尾丸ポルカ的《世界遊戲大全51》連動。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 4636,
+      "end_seconds": 4753,
+      "title_zh_tw": "結尾感謝與音質小聊",
+      "summary_zh_tw": "感謝大家陪伴這次點歌歌回，提到歌回時會特別開啟回音機效果，並約定晚上直播再見。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b011",
+  "source_generated_at": "2026-12-14T08:00:00Z"
+}

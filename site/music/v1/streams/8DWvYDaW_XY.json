@@ -1,0 +1,326 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "8DWvYDaW_XY",
+  "channel_id": "UC8rcEBzJSleTkf_-agPM20g",
+  "channel_name": "IRyS",
+  "group": "EN",
+  "member_status": "active",
+  "title": "【KARAOKE / 歌枠】Singing some songs because why not :D",
+  "published_at": "2025-05-19T05:58:01Z",
+  "duration_seconds": 6459,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "IRyS"
+  ],
+  "stream_summary_zh_tw": "本場為 IRyS 久違的有存檔歌回直播，雖因早起僅睡約四小時而略顯疲憊，仍帶來 13 首橫跨動畫歌曲、Vocaloid 與流行金曲的精彩演出。曲目涵蓋《超時空要塞》系列、《鈴芽之旅》、《地。-關於地球的運動-》與星街彗星等作品，中後段因觀眾熱情支持即將截止預購的《YaBAI》EP 而加碼安可，最後以新歌《DIAMOND GIRLFRIEND feat. MOTSU》作結。",
+  "track_count": 13,
+  "playable_track_count": 13,
+  "talk_chapter_count": 11,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_a16a479c41",
+      "start_seconds": 551,
+      "end_seconds": 701,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "MoeChakkafire - issey",
+      "title_canonical": "モエチャッカファイア",
+      "original_artist": "弌誠",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_4a0a973607",
+      "start_seconds": 961,
+      "end_seconds": 1240,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Watashi No Tsubasa - Masami Nakatsukasa",
+      "title_canonical": "わたしのつばさ",
+      "original_artist": "中司雅美",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_9a70c40f50",
+      "start_seconds": 1448,
+      "end_seconds": 1695,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Namidame Bakuhatsuon - Walküre",
+      "title_canonical": "涙目爆発音",
+      "original_artist": "ワルキューレ",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_dd3d40c3e0",
+      "start_seconds": 1830,
+      "end_seconds": 2075,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Suzume - RADWIMPS",
+      "title_canonical": "すずめ",
+      "original_artist": "RADWIMPS feat. 十明",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_d9bf79d588",
+      "start_seconds": 2285,
+      "end_seconds": 2433,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Hai Yorokonde - Kocchi no Kento",
+      "title_canonical": "はいよろこんで",
+      "original_artist": "こっちのけんと",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_6eb89a7fc8",
+      "start_seconds": 2575,
+      "end_seconds": 2795,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Meryuu - n-buna",
+      "title_canonical": "メリュー",
+      "original_artist": "n-buna",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_ba296c0e35",
+      "start_seconds": 3001,
+      "end_seconds": 3300,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Seishoujo Ryouiki - ALI PROJECT",
+      "title_canonical": "聖少女領域",
+      "original_artist": "ALI PROJECT",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_039ee87361",
+      "start_seconds": 3397,
+      "end_seconds": 3625,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "If… - DA PUMP",
+      "title_canonical": "if...",
+      "original_artist": "DA PUMP",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_98f1806a29",
+      "start_seconds": 3855,
+      "end_seconds": 4023,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "BIBBIDIBA - Hoshimachi Suisei",
+      "title_canonical": "ビビデバ",
+      "original_artist": "星街すいせい",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_0574f24634",
+      "start_seconds": 4100,
+      "end_seconds": 4353,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Kaijuu - sakanaction",
+      "title_canonical": "怪獣",
+      "original_artist": "サカナクション",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_b7d484a7fb",
+      "start_seconds": 4543,
+      "end_seconds": 4849,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Ai Oboete Imasu Ka - Mari Iijima",
+      "title_canonical": "愛・おぼえていますか",
+      "original_artist": "飯島真理",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_9f68d52f1d",
+      "start_seconds": 5186,
+      "end_seconds": 5552,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Tabako - Koresawa",
+      "title_canonical": "たばこ",
+      "original_artist": "コレサワ",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_acc1a7ed77",
+      "start_seconds": 5797,
+      "end_seconds": 6030,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "DIAMOND GLRFRIEND feat MOTSU - IRyS",
+      "title_canonical": "DIAMOND GIRLFRIEND feat. MOTSU",
+      "original_artist": "IRyS",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 551,
+      "title_zh_tw": "開場問候、睡眠近況與播放清單整理",
+      "summary_zh_tw": "結束上一場直播不到兩小時便開台，笑稱只睡約四小時且跟 Apple Watch 說自己沒事；聊到熬夜後反而會進入亢奮狀態的經驗，隨後整理分頁並抱怨 YouTube 播放清單按鈕介面改版，準備開始第一首歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 701,
+      "end_seconds": 961,
+      "title_zh_tw": "捲舌音困擾與《YaBAI》EP 預購宣傳",
+      "summary_zh_tw": "坦言自己完全不會捲舌（R 音），即使別人教方法也學不會；提及自己習慣唱完才把歌名放進歌單，並宣傳《YaBAI》EP 實體預購只到今晚七點，接著挑選一首童年回憶動畫片尾曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1240,
+      "end_seconds": 1448,
+      "title_zh_tw": "卡拉OK 計分感想與《小魔女DoReMi》萬聖節回憶",
+      "summary_zh_tw": "看到卡拉OK 系統自動給了 92 分，表示這首《小魔女DoReMi》片尾曲小時候總是跳過，長大後才發現如此動人；分享童年萬聖節曾扮成 DoReMi 卻沒人認出來的趣事，隨後應聊天室機甲氣氛挑選一首機甲動畫歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1695,
+      "end_seconds": 1830,
+      "title_zh_tw": "《超時空要塞Δ》心得與新作選角話題",
+      "summary_zh_tw": "關掉計分模式後聊到剛唱的是《超時空要塞Δ》曲目，興奮提及系列新作正在舉辦試鏡，並分享自己相較於《超時空要塞F》更喜歡《Δ》的角色群。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2075,
+      "end_seconds": 2285,
+      "title_zh_tw": "《鈴芽之旅》與新海誠電影心得分享",
+      "summary_zh_tw": "清唱一段後笑稱《鈴芽之旅》是「帥哥變成椅子的電影」，討論新海誠從《你的名字。》之後作品常圍繞拯救世界，表示《你的名字。》仍是自己最喜歡、角色最有共鳴的一部，想唱首快樂的歌於是選擇《はいよろこんで》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2795,
+      "end_seconds": 3001,
+      "title_zh_tw": "歌曲記詞感想與播放清單缺漏檢查",
+      "summary_zh_tw": "驚訝自己竟然幾乎記得整首《メリュー》的歌詞，數完已唱六首後感嘆或許因睡眠不足而有點累，並發現常用歌單中有 13 部影片失效無法播放，接著挑選《聖少女領域》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 3625,
+      "end_seconds": 3855,
+      "title_zh_tw": "隨興哼唱、短版歌回預告與選曲思索",
+      "summary_zh_tw": "邊哼著 BGM 邊笑說自己絕對做不到後空翻，表示今天打算唱得比平常短一些，期間聊到想學近期的熱門曲目並思考下一首要唱的 hololive 歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 4353,
+      "end_seconds": 4543,
+      "title_zh_tw": "《地。-關於地球的運動-》感想與《愛・おぼえていますか》版本挑選",
+      "summary_zh_tw": "盛讚《地。》動畫改編得非常出色且一次完整改編，並提到主題曲名稱與作品標題不同；進入最後衝刺階段時，為了挑選合適音域的《愛・おぼえていますか》伴奏版本花了一番功夫試聽。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 4849,
+      "end_seconds": 5186,
+      "title_zh_tw": "EP 促銷安可加碼與禁菸宣導前奏",
+      "summary_zh_tw": "一度表示最後一首唱完了，但看到觀眾意猶未盡便笑說如果大家去買《YaBAI》EP 就多唱幾首，看到大家紛紛下單後開心答應加碼，並預告接下來要唱一首「好聽但主題對身體很不好」的歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 5552,
+      "end_seconds": 5797,
+      "title_zh_tw": "戒菸勸世閒聊與《DIAMOND GIRLFRIEND》熱身",
+      "summary_zh_tw": "唱完《たばこ》後呼籲大家為了健康與長壽不要抽菸，分享聽聞尼古丁貼片對戒菸很有幫助；隨後準備演唱真正的壓軸曲《DIAMOND GIRLFRIEND》，再次提醒 EP 預購剩最後幾小時。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 6030,
+      "end_seconds": 6459,
+      "title_zh_tw": "EP 曲風介紹、謝幕道別與隱藏結尾閒聊",
+      "summary_zh_tw": "介紹《YaBAI》EP 收錄許多舞曲、復古曲風與 Eurobeat，感謝觀眾收看與斗內後表示需要先吃飯休息、明天可能會繼續玩《Clair Obscur: Expedition 33》；片尾畫面結束後短暫開麥驚呼才下午兩點四十分，聊起早起與睡眠話題後正式道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w2-b021",
+  "source_generated_at": "2026-12-14T02:29:00Z"
+}

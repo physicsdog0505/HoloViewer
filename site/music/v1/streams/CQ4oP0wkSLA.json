@@ -1,0 +1,645 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "CQ4oP0wkSLA",
+  "channel_id": "UCjk2nKmHzgH5Xy-C5qYRd5A",
+  "channel_name": "Mizumiya Su",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【歌枠 KARAOKE】縦型歌枠☁️【水宮枢／FLOW GLOW】\n#hololiveDEV_IS",
+  "published_at": "2025-06-14T07:44:49Z",
+  "duration_seconds": 14466,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Mizumiya Su"
+  ],
+  "stream_summary_zh_tw": "本場為水宮枢於 2025 年 6 月 14 日舉辦的直式歌回直播，目標衝刺 41 萬訂閱。整場共演唱 31 首曲目，橫跨 Vocaloid 經典、網路流行曲與偶像系歌曲，包含〈夜行〉、〈私、アイドル宣言〉、〈シュガーソングとビターステップ〉、〈打上花火〉及〈世界は恋に落ちている〉等作品。曲間除了分享即將到來的生日直播籌備近況外，也透過投票與觀眾互動選曲，演唱結束後進入長段 Superchat 感謝與日常體能話題雜談。",
+  "track_count": 31,
+  "playable_track_count": 31,
+  "talk_chapter_count": 5,
+  "clip_count": 6,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_8f0c79ec9b",
+      "start_seconds": 240,
+      "end_seconds": 440,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヨルシカ - 夜行",
+      "title_canonical": "夜行",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_f92141f49f",
+      "start_seconds": 545,
+      "end_seconds": 775,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "TOKOTOKO（西沢さんP） - 夜もすがら君想ふ",
+      "title_canonical": "夜もすがら君想ふ",
+      "original_artist": "TOKOTOKO（西沢さんP）",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_5a521fcdd8",
+      "start_seconds": 920,
+      "end_seconds": 1150,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "=LOVE - しゅきぴ",
+      "title_canonical": "しゅきぴ",
+      "original_artist": "=LOVE",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_13758945a6",
+      "start_seconds": 1361,
+      "end_seconds": 1581,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "キノシタ feat. 音街ウナ・鏡音リン - ポッピンキャンディ☆フィーバー！",
+      "title_canonical": "ポッピンキャンディ☆フィーバー！",
+      "original_artist": "キノシタ feat. 音街ウナ・鏡音リン",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_7e6e5ca07b",
+      "start_seconds": 1740,
+      "end_seconds": 1981,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "じん - サマータイムレコード",
+      "title_canonical": "サマータイムレコード",
+      "original_artist": "じん",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_f10a977912",
+      "start_seconds": 2252,
+      "end_seconds": 2503,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "CHiCO with HoneyWorks - 私、アイドル宣言",
+      "title_canonical": "私、アイドル宣言",
+      "original_artist": "CHiCO with HoneyWorks",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_2986e05726",
+      "start_seconds": 2615,
+      "end_seconds": 2795,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ano - スマイルあげない",
+      "title_canonical": "スマイルあげない",
+      "original_artist": "ano",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_abe8dfef05",
+      "start_seconds": 2966,
+      "end_seconds": 3165,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "薄塩指数 - だめにんげんだ!",
+      "title_canonical": "だめにんげんだ!",
+      "original_artist": "薄塩指数",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_90487253da",
+      "start_seconds": 3752,
+      "end_seconds": 3861,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "くじら - 金木犀",
+      "title_canonical": "金木犀",
+      "original_artist": "くじら",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_6e52aea49b",
+      "start_seconds": 3950,
+      "end_seconds": 4170,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "コレサワ - 死ぬこと以外かすり傷",
+      "title_canonical": "死ぬこと以外かすり傷",
+      "original_artist": "コレサワ",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_a969969e10",
+      "start_seconds": 4292,
+      "end_seconds": 4520,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "UNISON SQUARE GARDEN - シュガーソングとビターステップ",
+      "title_canonical": "シュガーソングとビターステップ",
+      "original_artist": "UNISON SQUARE GARDEN",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_970893a218",
+      "start_seconds": 4636,
+      "end_seconds": 4865,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "=LOVE - 絶対アイドル辞めないで",
+      "title_canonical": "絶対アイドル辞めないで",
+      "original_artist": "=LOVE",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_6fa43418b5",
+      "start_seconds": 4988,
+      "end_seconds": 5180,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Yunomi feat. nicamoq - インドア系ならトラックメイカー",
+      "title_canonical": "インドア系ならトラックメイカー",
+      "original_artist": "Yunomi feat. nicamoq",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_041b016685",
+      "start_seconds": 5301,
+      "end_seconds": 5430,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "香椎モイミ - キャットラビング",
+      "title_canonical": "キャットラビング",
+      "original_artist": "香椎モイミ",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_1d3b3c531f",
+      "start_seconds": 5564,
+      "end_seconds": 5700,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "すりぃ - ジブラ",
+      "title_canonical": "ジブラ",
+      "original_artist": "すりぃ",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_406f2c453c",
+      "start_seconds": 5824,
+      "end_seconds": 6015,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "P丸様。 - 地球大爆発",
+      "title_canonical": "地球大爆発",
+      "original_artist": "P丸様。",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_6c213073fa",
+      "start_seconds": 6078,
+      "end_seconds": 6223,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "柊マグネタイト - マーシャル・マキシマイザー",
+      "title_canonical": "マーシャル・マキシマイザー",
+      "original_artist": "柊マグネタイト",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_63c8d9371f",
+      "start_seconds": 6406,
+      "end_seconds": 6571,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "DECO*27 - アニマル",
+      "title_canonical": "アニマル",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 19,
+      "song_id": "song_b06c9f7e22",
+      "start_seconds": 6690,
+      "end_seconds": 6952,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "みきとP - 少女レイ",
+      "title_canonical": "少女レイ",
+      "original_artist": "みきとP",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 20,
+      "song_id": "song_4f577b5395",
+      "start_seconds": 7122,
+      "end_seconds": 7366,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "DAOKO × 米津玄師 - 打上花火",
+      "title_canonical": "打上花火",
+      "original_artist": "DAOKO × 米津玄師",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 21,
+      "song_id": "song_60d70f19c0",
+      "start_seconds": 7545,
+      "end_seconds": 7910,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "カンザキイオリ - あの夏が飽和する。",
+      "title_canonical": "あの夏が飽和する。",
+      "original_artist": "カンザキイオリ",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 22,
+      "song_id": "song_e21ff2d98e",
+      "start_seconds": 8148,
+      "end_seconds": 8225,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "煮ル果実 - バーバヤーガ",
+      "title_canonical": "バーバヤーガ",
+      "original_artist": "煮ル果実",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": "1番のみ",
+      "clips": []
+    },
+    {
+      "track_index": 23,
+      "song_id": "song_68c936fabb",
+      "start_seconds": 8290,
+      "end_seconds": 8480,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "柊マグネタイト - 撫でんな",
+      "title_canonical": "撫でんな",
+      "original_artist": "柊マグネタイト",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 24,
+      "song_id": "song_aeabb36ab6",
+      "start_seconds": 8845,
+      "end_seconds": 9074,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ずっと真夜中でいいのに。 - 秒針を噛む",
+      "title_canonical": "秒針を噛む",
+      "original_artist": "ずっと真夜中でいいのに。",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 25,
+      "song_id": "song_5a2c63ecbb",
+      "start_seconds": 9140,
+      "end_seconds": 9403,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "YOASOBI - 夜に駆ける",
+      "title_canonical": "夜に駆ける",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 26,
+      "song_id": "song_70cdcb5ef7",
+      "start_seconds": 9570,
+      "end_seconds": 9715,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "かいりきベア - バグ",
+      "title_canonical": "バグ",
+      "original_artist": "かいりきベア",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 27,
+      "song_id": "song_3d9edaf0cc",
+      "start_seconds": 9850,
+      "end_seconds": 10068,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "内緒のピアス - プロポーズ",
+      "title_canonical": "プロポーズ",
+      "original_artist": "内緒のピアス",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 28,
+      "song_id": "song_de0e04a12e",
+      "start_seconds": 10198,
+      "end_seconds": 10390,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "くじら - ねむるまち",
+      "title_canonical": "ねむるまち",
+      "original_artist": "くじら",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 29,
+      "song_id": "song_41e150d0d7",
+      "start_seconds": 10455,
+      "end_seconds": 10575,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ゆこぴ - 強風オールバック",
+      "title_canonical": "強風オールバック",
+      "original_artist": "ゆこぴ",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 30,
+      "song_id": "song_7d132e3221",
+      "start_seconds": 10705,
+      "end_seconds": 10907,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ZOC - ヒアルロンリーガール",
+      "title_canonical": "ヒアルロンリーガール",
+      "original_artist": "ZOC",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 31,
+      "song_id": "song_8793696e75",
+      "start_seconds": 10972,
+      "end_seconds": 11282,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "CHiCO with HoneyWorks - 世界は恋に落ちている",
+      "title_canonical": "世界は恋に落ちている",
+      "original_artist": "CHiCO with HoneyWorks",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 240,
+      "title_zh_tw": "開場問候與直式歌回準備",
+      "summary_zh_tw": "向觀眾打招呼並調整直式歌回畫面與麥克風設定，說明將以 41 萬訂閱為目標展開長時間歌唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3290,
+      "end_seconds": 3710,
+      "title_zh_tw": "生日直播籌備近況分享",
+      "summary_zh_tw": "提到距離生日只剩三天，分享前一天與朋友聊天同時製作生日直播素材直到清晨七點的幕後趣事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 5460,
+      "end_seconds": 5560,
+      "title_zh_tw": "曲間輕鬆互動與玩笑",
+      "summary_zh_tw": "回應觀眾的逗趣留言，吐槽大家別老是把她當成小女孩看待。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 8501,
+      "end_seconds": 8845,
+      "title_zh_tw": "觀眾投票決定下一首歌曲",
+      "summary_zh_tw": "發起歌單投票讓觀眾從四首候選曲中挑選，最終由〈秒針を噛む〉勝出並接續演唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 11282,
+      "end_seconds": 14390,
+      "title_zh_tw": "Superchat 感謝與體能雜談收尾",
+      "summary_zh_tw": "演唱完最後一首曲目後讀取並感謝觀眾的 Superchat，聊到體力、肩膀痠痛與跳舞時的身體運用方式，最後向觀眾道別結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "4k3_MOcWFZE",
+      "title": "세상 억울한 스우",
+      "channel_name": "레잔의 홀로클립",
+      "published_at": null,
+      "duration_seconds": 135,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "BBXHTjlLweM",
+      "title": "Su Mizumiya argues with her EN viewers about her voice is funny",
+      "channel_name": "Clipper for Flat Vtubers",
+      "published_at": null,
+      "duration_seconds": 44,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "H_jTK9y0mm8",
+      "title": "Suu tries to beat the loli allegations by acting MORE loli",
+      "channel_name": "chewin [Okayu & Suu Zatsudan ch.]",
+      "published_at": null,
+      "duration_seconds": 136,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "NQ_iVqq7Na8",
+      "title": "【面白まとめ60選】秒で脳とろける萌え声なホロメンまとめww【ホロライブ切り抜き/シオン/マリン/あくあ/かなた/ういママ/すいせい/トワ様/ラプラス/奏/総集編】",
+      "channel_name": "ホロライブ切り抜きまとめ💫",
+      "published_at": null,
+      "duration_seconds": 4697,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ORFCUJ-EY0Y",
+      "title": "女児の喋り方への理解が深い枢ちゃん【ホロライブ切り抜き/水宮枢】",
+      "channel_name": "ばんきちゃ【ホロライブ 轟はじめ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 309,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "l4kM3GKYpy8",
+      "title": "Su NO es una LOLI (Hololive español)",
+      "channel_name": "Holodosis",
+      "published_at": null,
+      "duration_seconds": 119,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w2-b025",
+  "source_generated_at": "2026-12-13T19:40:00Z"
+}

@@ -1,0 +1,180 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "aoa6BFc8wMU",
+  "channel_id": "UCL_qhgtOy0dy1Agp8vkySQg",
+  "channel_name": "Mori Calliope",
+  "group": "EN",
+  "member_status": "active",
+  "title": "【3 YEAR ANNIVERSARY】Concert! Celebrating! Announcements!【3周年記念】#3YearsMori",
+  "published_at": "2023-09-13T04:08:54Z",
+  "duration_seconds": 7204,
+  "category": "music_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Mori Calliope",
+    "Ninomae Ina'nis",
+    "Ouro Kronii",
+    "C-MAN"
+  ],
+  "stream_summary_zh_tw": "Mori Calliope 出道三週年紀念特別直播。開場先播放與 Amelia Watson 及 Death-sensei（CyYu 配音）共演的原創劇情動畫短片，隨後與多位 hololive 成員進行祝賀通話（Risu、Shiori、Bijou、Kronii、Mumei、Nerissa）並介紹三週年紀念周邊；壓軸為 Kanauru 執導的 3D 迷你演唱會，包含與 Ninomae Ina'nis 及 Ouro Kronii 的合唱曲目，最後引導觀眾前往〈INTERNET YAMERO〉英文翻唱 MV 首播。",
+  "track_count": 6,
+  "playable_track_count": 6,
+  "talk_chapter_count": 6,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_39b67284c7",
+      "start_seconds": 5614,
+      "end_seconds": 5804,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Black Sheep",
+      "title_canonical": "Black Sheep",
+      "original_artist": "Mori Calliope",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": "3D Live",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_be9132c6fa",
+      "start_seconds": 5807,
+      "end_seconds": 6049,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "The Cruel Angel's Thesis",
+      "title_canonical": "残酷な天使のテーゼ",
+      "original_artist": "高橋洋子",
+      "singers": [
+        "Mori Calliope",
+        "Ninomae Ina'nis"
+      ],
+      "version_note": "3D Live（與 Ninomae Ina'nis 合唱）",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_79e7f1c82f",
+      "start_seconds": 6052,
+      "end_seconds": 6262,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Odo",
+      "title_canonical": "踊",
+      "original_artist": "Ado",
+      "singers": [
+        "Mori Calliope",
+        "Ouro Kronii"
+      ],
+      "version_note": "3D Live（Smol 3D 造型擂台對決與 Ouro Kronii 合唱）",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_020d8d07ae",
+      "start_seconds": 6265,
+      "end_seconds": 6489,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "C-MAN",
+      "title_canonical": "C-MAN",
+      "original_artist": "YUNG SH1N1GAM1 B01",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": "3D Live（以 C-Man 角色演出）",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_bc41bc8849",
+      "start_seconds": 6493,
+      "end_seconds": 6678,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "MERA MERA",
+      "title_canonical": "MERA MERA",
+      "original_artist": "Mori Calliope",
+      "singers": [
+        "Mori Calliope",
+        "C-MAN"
+      ],
+      "version_note": "3D Live",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_b9464786db",
+      "start_seconds": 6682,
+      "end_seconds": 6944,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Renai Circulation",
+      "title_canonical": "恋愛サーキュレーション",
+      "original_artist": "花澤香菜",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": "3D Live（多種 Calliope 模型同台演出）",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 893,
+      "title_zh_tw": "三週年特別劇情動畫短片",
+      "summary_zh_tw": "播放原創劇情影片，包含 Amelia Watson 與 Death-sensei（CyYu 配音）登場互動。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 893,
+      "end_seconds": 2130,
+      "title_zh_tw": "三週年感想與新表情符號介紹",
+      "summary_zh_tw": "Mori Calliope 回顧出道三週年的心情，展示由 Chroneco 繪製的新會員貼圖與新房間背景。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 2130,
+      "end_seconds": 3570,
+      "title_zh_tw": "祝賀通話環節（前半）",
+      "summary_zh_tw": "依序與 Ayunda Risu、Shiori Novella、Koseki Bijou 通話慶祝三週年。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 3570,
+      "end_seconds": 4300,
+      "title_zh_tw": "三週年紀念周邊公開",
+      "summary_zh_tw": "詳細介紹三週年紀念套組與各項周邊商品內容。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 4300,
+      "end_seconds": 5614,
+      "title_zh_tw": "祝賀通話環節（後半）與演唱會倒數",
+      "summary_zh_tw": "接連與 Ouro Kronii、Nanashi Mumei、Nerissa Ravencroft 通話，隨後準備進入 3D 迷你演唱會。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 6944,
+      "end_seconds": 7204,
+      "title_zh_tw": "演唱會謝幕與 MV 首播預告",
+      "summary_zh_tw": "感謝製作團隊與觀眾支持，展示新房間並引導大家前往〈INTERNET YAMERO〉英文翻唱 MV 首播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b013",
+  "source_generated_at": "2026-12-14T09:00:00Z"
+}

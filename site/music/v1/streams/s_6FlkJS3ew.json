@@ -1,0 +1,318 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "s_6FlkJS3ew",
+  "channel_id": "UC1opHUrw8rvnsadT-iGp7Cg",
+  "channel_name": "Minato Aqua",
+  "group": "JP",
+  "member_status": "graduated",
+  "title": "【#湊あくあ生誕祭】たんじょうびまで歌ったりする！Singing♪【湊あくあ/ホロライブ】",
+  "published_at": "2021-11-30T15:50:34Z",
+  "duration_seconds": 4299,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Minato Aqua"
+  ],
+  "stream_summary_zh_tw": "湊あくあ於 2021 年 11 月 30 日深夜舉行的生日倒數歌回。上半場演唱《おちゃめ機能》、《Q&A リサイタル!》與《ダダダダ天使》迎接午夜零點生日，隨後清唱生日快樂歌並公布新原創曲《ユニバース》與《きらきら》MV 消息，下半場則首次現場獻唱《ユニバース》及《海想列車》。",
+  "track_count": 5,
+  "playable_track_count": 5,
+  "talk_chapter_count": 3,
+  "clip_count": 14,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_a85d626173",
+      "start_seconds": 636,
+      "end_seconds": 881,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "おちゃめ機能",
+      "title_canonical": "おちゃめ機能",
+      "original_artist": "ゴジマジP",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_bb9518abe2",
+      "start_seconds": 1067,
+      "end_seconds": 1336,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Q&A リサイタル!",
+      "title_canonical": "Q&A リサイタル!",
+      "original_artist": "戸松遥",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_6fec76bca4",
+      "start_seconds": 1453,
+      "end_seconds": 1655,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ダダダダ天使",
+      "title_canonical": "ダダダダ天使",
+      "original_artist": "ナナヲアカリ",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_de376e58bf",
+      "start_seconds": 2723,
+      "end_seconds": 2936,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ユニバース",
+      "title_canonical": "ユニバース",
+      "original_artist": "湊あくあ",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": "直播首次公開演唱",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_323b29adff",
+      "start_seconds": 3533,
+      "end_seconds": 3751,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "海想列車",
+      "title_canonical": "海想列車",
+      "original_artist": "湊あくあ",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "L4tYSw-V7ZA",
+          "title": "【祝我生日快樂】自唱祝我生日快樂,被觀眾嘲諷感受到獨自慶生的感覺ww唱生日快樂歌也翻車!?!?【湊阿庫婭】【Vtuber翻譯】",
+          "channel_name": "結城家的NEKO貓",
+          "published_at": null,
+          "duration_seconds": 104,
+          "source_start_seconds": 3533,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 636,
+      "title_zh_tw": "生誕祭倒數開場",
+      "summary_zh_tw": "湊あくあ開場問候並談及近期 holoX 出道話題，準備在歌聲中迎接生日到來。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1655,
+      "end_seconds": 2723,
+      "title_zh_tw": "午夜生日倒數與新曲發表",
+      "summary_zh_tw": "與觀眾一起倒數迎接生日並簡短清唱生日快樂歌，同時宣布新原創曲《ユニバース》與《きらきら》MV 公開資訊。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 3751,
+      "end_seconds": 4299,
+      "title_zh_tw": "感言分享與未來活動預告",
+      "summary_zh_tw": "分享對生日的感想與感謝，並預告接下來的 Live 演出與相關企劃活動。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "-CTheQW0Qjs",
+      "title": "誕生日を迎え、セルフで「HappyBirthday」の歌を歌っていたら急に我に返る湊あくあ【ホロライブ切り抜き】",
+      "channel_name": "ホロライブ速報【切り抜きch】",
+      "published_at": null,
+      "duration_seconds": 144,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "-fUgoiaW714",
+      "title": "Loli Kanata, Mel Leewd, Noel Checking the Trash Bin, Aqua Loner Birthday",
+      "channel_name": "subartapov",
+      "published_at": null,
+      "duration_seconds": 267,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "9QdG3qSo4UY",
+      "title": "아쿠아 (혼자서) 생일맞이 [홀로라이브/미나토 아쿠아] [한글자막]",
+      "channel_name": "하땃쥐 Hatachi",
+      "published_at": null,
+      "duration_seconds": 78,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "B-j_homgJ2U",
+      "title": "uni-birth - Minato Aqua / 湊あくあ【Hololive/ENG Sub】",
+      "channel_name": "Hololive are Idols [TL]",
+      "published_at": null,
+      "duration_seconds": 223,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "FMmxImvsSb4",
+      "title": "【11/30】ホロライブの昨日の見所まとめてみました【尾丸ポルカ・ときのそら・天音かなた・大神ミオ・夜空メル・白銀ノエル・風真いろは・ラプラス・兎田ぺこら・湊あくあ・姫森ルーナ/ホロライブ切り抜き】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 925,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Gef2ubaWAvU",
+      "title": "Aqua: Rushia-chan, Can I be on Your Route?",
+      "channel_name": "GUSTI SDY",
+      "published_at": null,
+      "duration_seconds": 18,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "H9gebz7ABiE",
+      "title": "配信後もずっとチャット欄にいる湊あくあ",
+      "channel_name": "切り抜きすぎて",
+      "published_at": null,
+      "duration_seconds": 600,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "_Aw5z3gixrA",
+      "title": "るしあちゃんに求愛するあくあちゃん【湊あくあ/潤羽るしあ/ホロライブ】",
+      "channel_name": "あてぃしの!【切り抜きちゃんねる】",
+      "published_at": null,
+      "duration_seconds": 16,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "hknUQ9nl3h8",
+      "title": "【12月1週目】今週のホロライブ爆笑シーンまとめ【2021年11月29日〜12月5日/ホロライブ切り抜き】",
+      "channel_name": "ホロライブ速報【切り抜きch】",
+      "published_at": null,
+      "duration_seconds": 1575,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "iIwLJ8oT7Xk",
+      "title": "【中日字幕】uni-birth【湊あくあ/湊阿庫婭/Minato Aqua/ホロライブ/Hololive】【Hololive 原創曲】【Vtuber 中文翻譯】",
+      "channel_name": "Fir3k0",
+      "published_at": null,
+      "duration_seconds": 224,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "n7KInHmTreI",
+      "title": "Aqua Birthday Countdown with Loner's Celebration...",
+      "channel_name": "GUSTI SDY",
+      "published_at": null,
+      "duration_seconds": 333,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "pmnNQGmoMWs",
+      "title": "誕生日おめでとうの歌を一人で歌い続けて自分でツッコむあくあちゃん【湊あくあ/ホロライブ】",
+      "channel_name": "あてぃしの!【切り抜きちゃんねる】",
+      "published_at": null,
+      "duration_seconds": 186,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "qLA5F0qVVKM",
+      "title": "Aqua celebrating by herself 【Hololive/ENG Sub】",
+      "channel_name": "Hololive are Idols [TL]",
+      "published_at": null,
+      "duration_seconds": 114,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b064",
+  "source_generated_at": "2026-12-14T08:31:11Z"
+}

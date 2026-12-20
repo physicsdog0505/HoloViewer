@@ -1,0 +1,317 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "7qy4y-lJxlw",
+  "channel_id": "UCdyqAaZDKHXg4Ahi7VENThQ",
+  "channel_name": "Shirogane Noel",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】今年最初の歌はじめ～～～🎍🐯✨【白銀ノエル/ホロライブ】",
+  "published_at": "2022-01-02T09:25:59Z",
+  "duration_seconds": 8122,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Shirogane Noel"
+  ],
+  "stream_summary_zh_tw": "白銀ノエル的2022年新年歌い初め直播，接連演唱〈バカサバイバー〉、〈スリル〉、〈KING〉、〈群青〉、〈神っぽいな〉、〈インフェルノ〉等13首搖滾、Vocaloid與動畫歌曲，並以原創曲〈ほめのび〉收尾。",
+  "track_count": 13,
+  "playable_track_count": 13,
+  "talk_chapter_count": 3,
+  "clip_count": 4,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_b1285be37f",
+      "start_seconds": 605,
+      "end_seconds": 826,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "バカサバイバー",
+      "title_canonical": "バカサバイバー",
+      "original_artist": "ウルフルズ",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_03dc0ba09e",
+      "start_seconds": 943,
+      "end_seconds": 1212,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "スリル",
+      "title_canonical": "スリル",
+      "original_artist": "布袋寅泰",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_637e72c3eb",
+      "start_seconds": 1548,
+      "end_seconds": 1675,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "KING",
+      "title_canonical": "KING",
+      "original_artist": "Kanaria",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_ef178c4249",
+      "start_seconds": 1703,
+      "end_seconds": 1875,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "グッバイ宣言",
+      "title_canonical": "グッバイ宣言",
+      "original_artist": "Chinozo",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_b42b5cd9de",
+      "start_seconds": 1980,
+      "end_seconds": 2230,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "群青",
+      "title_canonical": "群青",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_55c70dad17",
+      "start_seconds": 2442,
+      "end_seconds": 2716,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ハロ／ハワユ",
+      "title_canonical": "ハロ／ハワユ",
+      "original_artist": "ナノウ (ほえほえP)",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "xa-F6hC_KC8",
+          "title": "【癒やし】ノエル団長が歌う「ハロ/ハワユ」でめちゃくちゃ癒やされる件",
+          "channel_name": "shortsライブ.ch【ホロ切り抜き】",
+          "published_at": null,
+          "duration_seconds": 282,
+          "source_start_seconds": 2442,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_5e0da97141",
+      "start_seconds": 2993,
+      "end_seconds": 3198,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "神っぽいな",
+      "title_canonical": "神っぽいな",
+      "original_artist": "ピノキオピー",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_708b4e168d",
+      "start_seconds": 3414,
+      "end_seconds": 3585,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "インフェルノ",
+      "title_canonical": "インフェルノ",
+      "original_artist": "Mrs. GREEN APPLE",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_b08df1c761",
+      "start_seconds": 3742,
+      "end_seconds": 3895,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "テレキャスタービーボーイ",
+      "title_canonical": "テレキャスタービーボーイ",
+      "original_artist": "すりぃ",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_d541b66577",
+      "start_seconds": 4238,
+      "end_seconds": 4433,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "シャカビーチ〜Laka Laka La〜",
+      "title_canonical": "シャカビーチ〜Laka Laka La〜",
+      "original_artist": "UVERworld",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_fbc6af5cbb",
+      "start_seconds": 4667,
+      "end_seconds": 4912,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "花に亡霊",
+      "title_canonical": "花に亡霊",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_fb5f9d8e64",
+      "start_seconds": 5001,
+      "end_seconds": 5165,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ラムのラブソング",
+      "title_canonical": "ラムのラブソング",
+      "original_artist": "松谷祐子",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_4da01ec27c",
+      "start_seconds": 5591,
+      "end_seconds": 5783,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ほめのび",
+      "title_canonical": "ほめのび",
+      "original_artist": "白銀ノエル",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "UNP1AtVpOas",
+          "title": "群青限定 hololive聽歌猜人【第三回】",
+          "channel_name": "ふみ / Fumi",
+          "published_at": null,
+          "duration_seconds": 248,
+          "source_start_seconds": 5591,
+          "attach_type": "track",
+          "track_index": 13,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 604,
+      "title_zh_tw": "開場影片與新年問候",
+      "summary_zh_tw": "播放〈ほめのび〉開場BGM後向團員們拜年並開始新年歌回。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 5166,
+      "end_seconds": 5590,
+      "title_zh_tw": "安可前談話",
+      "summary_zh_tw": "與觀眾互動並提到先前短暫哼唱不算入正式歌單，隨後進入最後的原創曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 5784,
+      "end_seconds": 8121,
+      "title_zh_tw": "Super Chat唸讀與結尾雜談",
+      "summary_zh_tw": "感謝觀眾斗內與新年祝福並閒聊道別。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "CuPIoH9nj_U",
+      "title": "神っぽいな【白銀ノエル合唱団】NGシーン #shorts #白銀ノエル #ホロライブ #歌枠切り抜き",
+      "channel_name": "ホロライブ切り抜き【満月印】",
+      "published_at": null,
+      "duration_seconds": 39,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "jvEXO-GPqlQ",
+      "title": "神っぽいな【白銀ノエル合唱団】",
+      "channel_name": "ホロライブ切り抜き【満月印】",
+      "published_at": null,
+      "duration_seconds": 204,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b059",
+  "source_generated_at": "2026-12-14T10:20:00Z"
+}

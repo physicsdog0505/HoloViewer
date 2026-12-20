@@ -1,0 +1,190 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "xNxgQ3ZxUoU",
+  "channel_id": "UC1opHUrw8rvnsadT-iGp7Cg",
+  "channel_name": "Minato Aqua",
+  "group": "JP",
+  "member_status": "graduated",
+  "title": "【Singing!】Let's Party!! 80万人行っても止まらない！！【湊あくあ/ホロライブ】",
+  "published_at": "2020-11-06T14:46:54Z",
+  "duration_seconds": 8933,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "湊あくあ"
+  ],
+  "stream_summary_zh_tw": "湊あくあ慶祝達成 80 萬訂閱的紀念歌回，演唱《Q&A リサイタル!》、《オリオンをなぞる》、《ダダダダ天使》、《ANIMA》、鋼琴版《夜に駆ける》、木吉他版《夜もすがら君想ふ》以及壓軸曲《Rain Stops, Good-Bye》共九首歌曲，後半段為超級留言感謝時間。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_bb9518abe2",
+      "start_seconds": 456,
+      "end_seconds": 770,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Q&A リサイタル!",
+      "title_canonical": "Q&A リサイタル!",
+      "original_artist": "戸松遥",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_9400c5666c",
+      "start_seconds": 1082,
+      "end_seconds": 1391,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "オリオンをなぞる",
+      "title_canonical": "オリオンをなぞる",
+      "original_artist": "UNISON SQUARE GARDEN",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_89655055d1",
+      "start_seconds": 1741,
+      "end_seconds": 2038,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "創聖のアクエリオン",
+      "title_canonical": "創聖のアクエリオン",
+      "original_artist": "AKINO",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_6fec76bca4",
+      "start_seconds": 2203,
+      "end_seconds": 2436,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ダダダダ天使",
+      "title_canonical": "ダダダダ天使",
+      "original_artist": "ナナヲアカリ",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_027731bd3b",
+      "start_seconds": 2627,
+      "end_seconds": 2862,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "oath sign",
+      "title_canonical": "oath sign",
+      "original_artist": "LiSA",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_b03d95f58f",
+      "start_seconds": 2947,
+      "end_seconds": 3240,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ANIMA",
+      "title_canonical": "ANIMA",
+      "original_artist": "ReoNa",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_5a2c63ecbb",
+      "start_seconds": 3426,
+      "end_seconds": 3704,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夜に駆ける",
+      "title_canonical": "夜に駆ける",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": "鋼琴伴奏版",
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_f92141f49f",
+      "start_seconds": 3801,
+      "end_seconds": 4075,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夜もすがら君想ふ",
+      "title_canonical": "夜もすがら君想ふ",
+      "original_artist": "TOKOTOKO（西沢さんP）",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": "木吉他伴奏版",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_dcd75eaa6b",
+      "start_seconds": 4215,
+      "end_seconds": 4511,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Rain Stops, Good-Bye",
+      "title_canonical": "Rain Stops, Good-Bye",
+      "original_artist": "におP",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 456,
+      "title_zh_tw": "80 萬訂閱紀念歌回開場",
+      "summary_zh_tw": "湊あくあ感謝大家協助達成 80 萬訂閱里程碑，並準備熱鬧開場。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 4511,
+      "end_seconds": 8932,
+      "title_zh_tw": "紀念雜談與超級留言感謝",
+      "summary_zh_tw": "演唱完《Rain Stops, Good-Bye》後進入約一小時十分鐘的超級留言讀信與慶祝雜談。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b100",
+  "source_generated_at": "2026-12-14T11:15:00Z"
+}

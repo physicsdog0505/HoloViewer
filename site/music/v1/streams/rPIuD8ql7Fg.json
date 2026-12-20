@@ -1,0 +1,118 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "rPIuD8ql7Fg",
+  "channel_id": "UCy9mgxB8pn2C4aNK_MPthDQ",
+  "channel_name": "Suzuna Tsuzuri",
+  "group": "JP / ASOBI",
+  "member_status": "active",
+  "title": "【#アソビまわり隊歌枠リレー】お歌のお届けです!! #ホロライブ #アソビまわり隊",
+  "published_at": "2026-10-04T12:01:53Z",
+  "duration_seconds": 1153,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Suzuna Tsuzuri"
+  ],
+  "stream_summary_zh_tw": "鈴鳴つづり在「アソビ★まわり隊！」歌枠接力中的個人回合，雖因初次歌回有些緊張且一度忘記開啟回音效果，仍可愛又賣力地獻唱〈ドレミファロンド〉、〈晴る〉、〈スキスキ絶頂症〉與〈恋するフォーチュンクッキー〉共 4 首歌曲，最後將接力棒交給下一位成員。",
+  "track_count": 4,
+  "playable_track_count": 4,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_989f4ad18d",
+      "start_seconds": 60,
+      "end_seconds": 253,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ドレミファロンド/40mp",
+      "title_canonical": "ドレミファロンド",
+      "original_artist": "40mP feat. 初音ミク",
+      "singers": [
+        "Suzuna Tsuzuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_61b2be0734",
+      "start_seconds": 298,
+      "end_seconds": 563,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "晴る/ヨルシカ",
+      "title_canonical": "晴る",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Suzuna Tsuzuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_5cada045b7",
+      "start_seconds": 602,
+      "end_seconds": 813,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "スキスキ絶頂症/koyori(電ポルP)",
+      "title_canonical": "スキスキ絶頂症",
+      "original_artist": "koyori (電ポルP)",
+      "singers": [
+        "Suzuna Tsuzuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_83bbb48bff",
+      "start_seconds": 846,
+      "end_seconds": 1115,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "恋するフォーチュンクッキー/AKB48",
+      "title_canonical": "恋するフォーチュンクッキー",
+      "original_artist": "AKB48",
+      "singers": [
+        "Suzuna Tsuzuri"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 59,
+      "title_zh_tw": "歌枠接力開場自我介紹",
+      "summary_zh_tw": "向觀眾問候並介紹本次出道紀念歌枠接力企劃，迅速進入第一首歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 254,
+      "end_seconds": 297,
+      "title_zh_tw": "回音效果調整與緊張心情",
+      "summary_zh_tw": "發現忘記開回音而緊急調整，穩住心情後準備獻唱〈晴る〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1116,
+      "end_seconds": 1152,
+      "title_zh_tw": "接力交棒與四人集合預告",
+      "summary_zh_tw": "感謝觀眾收聽，預告下一棒百灯キョーコ及稍後四人的連動歌回。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w1-b004",
+  "source_generated_at": "2026-12-13T17:02:00Z"
+}

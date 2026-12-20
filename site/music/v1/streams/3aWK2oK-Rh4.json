@@ -1,0 +1,526 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "3aWK2oK-Rh4",
+  "channel_id": "UCK9V2B22uJYu3N7eR_BT9QA",
+  "channel_name": "Omaru Polka",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠/KARAOKE】ごきげんなテンションで歌う🎶華金💮【尾丸ポルカ/ホロライブ】",
+  "published_at": "2026-02-27T14:22:28Z",
+  "duration_seconds": 7926,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Omaru Polka"
+  ],
+  "stream_summary_zh_tw": "本場為尾丸波爾卡的週末高情緒歌回，共演唱 29 首曲目，橫跨米津玄師、YOASOBI、DECO*27 等現代流行與 VOCALOID 熱門曲、hololive 相關歌曲，以及《光之美少女》、《美少女戰士》與《K-ON!》等經典動畫歌曲。",
+  "track_count": 29,
+  "playable_track_count": 29,
+  "talk_chapter_count": 4,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_6d80fe9722",
+      "start_seconds": 289,
+      "end_seconds": 413,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "IRIS OUT",
+      "title_canonical": "IRIS OUT",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_0029f1c9e8",
+      "start_seconds": 468,
+      "end_seconds": 623,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "KICK BACK",
+      "title_canonical": "KICK BACK",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_561cfeab3f",
+      "start_seconds": 744,
+      "end_seconds": 958,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アイドル",
+      "title_canonical": "アイドル",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_b04aae8f6d",
+      "start_seconds": 1252,
+      "end_seconds": 1502,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "めにしゅき♡ラッシュっしゅ！",
+      "title_canonical": "めにしゅき♡ラッシュっしゅ！",
+      "original_artist": "ウマ娘 プリティーダービー",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_98f1806a29",
+      "start_seconds": 1635,
+      "end_seconds": 1819,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ビビデバ",
+      "title_canonical": "ビビデバ",
+      "original_artist": "星街すいせい",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_bc395ab721",
+      "start_seconds": 1887,
+      "end_seconds": 2030,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ラビットホール",
+      "title_canonical": "ラビットホール",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_27c44d1399",
+      "start_seconds": 2053,
+      "end_seconds": 2230,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "モニタリング",
+      "title_canonical": "モニタリング",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_38245b55ae",
+      "start_seconds": 2251,
+      "end_seconds": 2427,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Boooooom Boooooom Bee!!",
+      "title_canonical": "Boooooom Boooooom Bee!!",
+      "original_artist": "虹ヶ咲学園スクールアイドル同好会",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_4c2abbed7e",
+      "start_seconds": 2452,
+      "end_seconds": 2621,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "君になりたかった",
+      "title_canonical": "君になりたかった",
+      "original_artist": "Blue Journey",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_01b54f9748",
+      "start_seconds": 2658,
+      "end_seconds": 2859,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "また傷に触れる",
+      "title_canonical": "また傷に触れる",
+      "original_artist": "尾丸ポルカ",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_2d4ed9990b",
+      "start_seconds": 2926,
+      "end_seconds": 3081,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シンデレラ",
+      "title_canonical": "シンデレラ",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_1e9f2fe19c",
+      "start_seconds": 3113,
+      "end_seconds": 3251,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "チェリーポップ",
+      "title_canonical": "チェリーポップ",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_fd9f635288",
+      "start_seconds": 3313,
+      "end_seconds": 3504,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ダーリンダンス",
+      "title_canonical": "ダーリンダンス",
+      "original_artist": "かいりきベア",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_ff2edb1f25",
+      "start_seconds": 3554,
+      "end_seconds": 3740,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "お返事まだカナ？おじさん構文！",
+      "title_canonical": "お返事まだカナ？おじさん構文！",
+      "original_artist": "吉本おじさん",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_6a03248269",
+      "start_seconds": 3774,
+      "end_seconds": 3943,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "メズマライザー",
+      "title_canonical": "メズマライザー",
+      "original_artist": "サツキ",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_bdb775785d",
+      "start_seconds": 4061,
+      "end_seconds": 4260,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "フォニイ",
+      "title_canonical": "フォニイ",
+      "original_artist": "ツミキ",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_0b494a8f87",
+      "start_seconds": 4303,
+      "end_seconds": 4553,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "誇り高きアイドル",
+      "title_canonical": "誇り高きアイドル",
+      "original_artist": "HoneyWorks",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_12426a48c0",
+      "start_seconds": 4623,
+      "end_seconds": 4782,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "自堕楽",
+      "title_canonical": "自堕楽",
+      "original_artist": "コメダワラ",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 19,
+      "song_id": "song_7947ed93e2",
+      "start_seconds": 4821,
+      "end_seconds": 5031,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "怪物",
+      "title_canonical": "怪物",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 20,
+      "song_id": "song_a7e1ee0a0f",
+      "start_seconds": 5157,
+      "end_seconds": 5392,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ガンバランスdeダンス",
+      "title_canonical": "ガンバランスdeダンス",
+      "original_artist": "五條真由美",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 21,
+      "song_id": "song_63166e2c51",
+      "start_seconds": 5420,
+      "end_seconds": 5642,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Public Style",
+      "title_canonical": "Public Style",
+      "original_artist": "麻布麻衣 (いきづらい部！)",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 22,
+      "song_id": "song_5d1d7ae227",
+      "start_seconds": 5672,
+      "end_seconds": 5893,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ワンダー☆ウインター☆ヤッター!!",
+      "title_canonical": "ワンダー☆ウインター☆ヤッター!!",
+      "original_artist": "五條真由美",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 23,
+      "song_id": "song_0da5da311f",
+      "start_seconds": 5921,
+      "end_seconds": 6125,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "“らしく”いきましょ",
+      "title_canonical": "“らしく”いきましょ",
+      "original_artist": "Meu",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 24,
+      "song_id": "song_24ac2c1ee6",
+      "start_seconds": 6143,
+      "end_seconds": 6328,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "乙女のポリシー",
+      "title_canonical": "乙女のポリシー",
+      "original_artist": "石田よう子",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 25,
+      "song_id": "song_a85d626173",
+      "start_seconds": 6531,
+      "end_seconds": 6784,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "おちゃめ機能",
+      "title_canonical": "おちゃめ機能",
+      "original_artist": "ゴジマジP",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 26,
+      "song_id": "song_13373ff881",
+      "start_seconds": 6858,
+      "end_seconds": 7102,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "U&I",
+      "title_canonical": "U&I",
+      "original_artist": "放課後ティータイム",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 27,
+      "song_id": "song_1a9245e720",
+      "start_seconds": 7146,
+      "end_seconds": 7361,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "運命はエンドレス!",
+      "title_canonical": "運命はエンドレス!",
+      "original_artist": "放課後ティータイム",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 28,
+      "song_id": "song_78fe6cf20f",
+      "start_seconds": 7373,
+      "end_seconds": 7555,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ごはんはおかず",
+      "title_canonical": "ごはんはおかず",
+      "original_artist": "放課後ティータイム",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 29,
+      "song_id": "song_676161f0ce",
+      "start_seconds": 7601,
+      "end_seconds": 7830,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Fancy Baby Doll",
+      "title_canonical": "Fancy Baby Doll",
+      "original_artist": "田村ゆかり",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 289,
+      "title_zh_tw": "開場問候與暖身閒聊",
+      "summary_zh_tw": "向觀眾問候並調整狀態，準備展開週末歌回。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 958,
+      "end_seconds": 1252,
+      "title_zh_tw": "中場閒聊與選曲分享",
+      "summary_zh_tw": "分享近況並與聊天室互動挑選後續曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 6328,
+      "end_seconds": 6531,
+      "title_zh_tw": "懷舊動畫話題與休息",
+      "summary_zh_tw": "聊起懷舊動畫主題曲並稍作休息後進入後半段連唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 7830,
+      "end_seconds": 7926,
+      "title_zh_tw": "安可收尾與道別",
+      "summary_zh_tw": "感謝觀眾收聽並預告後續行程後結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w1-b016",
+  "source_generated_at": "2026-12-13T19:00:00Z"
+}

@@ -1,0 +1,680 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "jd8nzt4l3is",
+  "channel_id": "UC1DCedRgGHBdm81E1llLhOQ",
+  "channel_name": "Usada Pekora",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】３億年ぶりに歌うぺこ～！！！！！！！ぺこ！【ホロライブ/兎田ぺこら】",
+  "published_at": "2023-03-03T14:51:31Z",
+  "duration_seconds": 8660,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Usada Pekora"
+  ],
+  "stream_summary_zh_tw": "兔田佩克拉為履行與夏色祭的約定，時隔約三個月再次舉辦的個人歌回直播。以「治癒舒緩」為主題，獻唱 17 首包含〈横顔〉、〈変わらないもの〉、〈さよならエレジー〉、〈すずめ feat. 十明〉、〈大不正解〉、〈カタオモイ〉、〈トドカナイカラ〉、〈青いベンチ〉、〈春を告げる〉、〈初めての恋が終わるとき〉、〈花に亡霊〉與〈ハナミズキ〉等抒情金曲（含試唱中斷的〈高嶺の花子さん〉與〈I'm Your Treasure Box〉一段），歌回結束後並進行約 25 分鐘的即興清唱點歌與雜談。",
+  "track_count": 17,
+  "playable_track_count": 17,
+  "talk_chapter_count": 6,
+  "clip_count": 25,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_fb793e95fc",
+      "start_seconds": 660,
+      "end_seconds": 922,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "横顔",
+      "title_canonical": "横顔",
+      "original_artist": "牧野由依",
+      "singers": [
+        "Usada Pekora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_155181613d",
+      "start_seconds": 1120,
+      "end_seconds": 1405,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "変わらないもの",
+      "title_canonical": "変わらないもの",
+      "original_artist": "奥華子",
+      "singers": [
+        "Usada Pekora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_30fcce08ce",
+      "start_seconds": 1532,
+      "end_seconds": 1640,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "I'm Your Treasure Box ＊あなたは マリンせんちょうを たからばこからみつけた。",
+      "title_canonical": "I'm Your Treasure Box ＊あなたは マリンせんちょうを たからばこからみつけた。",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "Usada Pekora"
+      ],
+      "version_note": "1番のみ",
+      "clips": [
+        {
+          "clip_video_id": "FKARdNRIDM8",
+          "title": "Pekora sings the first verse of Marine's I'm Your Treasure Box  [Hololive/Eng Sub]",
+          "channel_name": "Mnicc",
+          "published_at": null,
+          "duration_seconds": 118,
+          "source_start_seconds": 1532,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "Xx4SXB408MA",
+          "title": "【マリ箱】ぺこちゃんver  歌枠より〜I'm Your Treasure Box *あなたは マリンせんちょうを たからばこからみつけた〜【兎田ぺこら/ホロライブ】",
+          "channel_name": "ホロファミ",
+          "published_at": null,
+          "duration_seconds": 147,
+          "source_start_seconds": 1532,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "hrjTwg2Oa5M",
+          "title": "探してたのはぺ・こ・ら💗マリ箱1番を歌うぺこちゃんw 【兎田ぺこら / 宝鐘マリン / 歌枠 切り抜き / ホロライブ】【高音質】",
+          "channel_name": "n3 / 切り抜きch",
+          "published_at": null,
+          "duration_seconds": 127,
+          "source_start_seconds": 1532,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "lE6uSIgc5L8",
+          "title": "兔田箱 (I'm Your Treasure Box) 【Hololive 兎田ぺこら/兔田佩克拉/Pekora】 #shorts",
+          "channel_name": "【兔月露璐的秘密音樂盒】",
+          "published_at": null,
+          "duration_seconds": 20,
+          "source_start_seconds": 1532,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "uyL_7vqCFWE",
+          "title": "レアな歌枠でマリ箱を歌う兎田ぺこら【usadapekora/ホロライブ/切り抜き】#shorts",
+          "channel_name": "ホロライブ切り抜き【hololive cutout】",
+          "published_at": null,
+          "duration_seconds": 42,
+          "source_start_seconds": 1532,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_ad1241f66d",
+      "start_seconds": 1790,
+      "end_seconds": 2013,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "さよならエレジー",
+      "title_canonical": "さよならエレジー",
+      "original_artist": "菅田将暉",
+      "singers": [
+        "Usada Pekora"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "LhNfjBCO0FU",
+          "title": "さよならエレジー - 菅田将暉【兎田ぺこら/兔田佩克拉/Usada Pekora】【歌回中文翻譯/中日歌詞】【トドメの接吻 主題歌】",
+          "channel_name": "Fir3k0",
+          "published_at": null,
+          "duration_seconds": 253,
+          "source_start_seconds": 1790,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_6481faae7f",
+      "start_seconds": 2135,
+      "end_seconds": 2345,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "すずめ feat. 十明",
+      "title_canonical": "すずめ feat. 十明",
+      "original_artist": "RADWIMPS",
+      "singers": [
+        "Usada Pekora"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "0R53h1OT5Is",
+          "title": "すずめ - RADWIMPS【兎田ぺこら/兔田佩克拉/Usada Pekora】【歌回中文翻譯/中日歌詞】【すずめの戸締まり】",
+          "channel_name": "Fir3k0",
+          "published_at": null,
+          "duration_seconds": 266,
+          "source_start_seconds": 2135,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "iSXHTMl15yA",
+          "title": "【ぺこーらの戸締まり】すずめ #Shorts #ホロライブ",
+          "channel_name": "Fir3k0",
+          "published_at": null,
+          "duration_seconds": 38,
+          "source_start_seconds": 2135,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_cae72a6117",
+      "start_seconds": 2562,
+      "end_seconds": 2758,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "大不正解",
+      "title_canonical": "大不正解",
+      "original_artist": "back number",
+      "singers": [
+        "Usada Pekora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_8a5e43cc63",
+      "start_seconds": 2848,
+      "end_seconds": 3054,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "カタオモイ",
+      "title_canonical": "カタオモイ",
+      "original_artist": "Aimer",
+      "singers": [
+        "Usada Pekora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_c38678b34b",
+      "start_seconds": 3152,
+      "end_seconds": 3387,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "トドカナイカラ",
+      "title_canonical": "トドカナイカラ",
+      "original_artist": "平井堅",
+      "singers": [
+        "Usada Pekora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_f0a3535960",
+      "start_seconds": 3485,
+      "end_seconds": 3705,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "青いベンチ",
+      "title_canonical": "青いベンチ",
+      "original_artist": "サスケ",
+      "singers": [
+        "Usada Pekora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_05c4144b0d",
+      "start_seconds": 3900,
+      "end_seconds": 4142,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ねぇ",
+      "title_canonical": "ねぇ",
+      "original_artist": "藤田麻衣子",
+      "singers": [
+        "Usada Pekora"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "TxpJbVzORKs",
+          "title": "【Pekora 兔田佩克拉】ねぇ - 藤田麻衣子 中日特效歌詞 緋色の欠片OP  (Hololive 兎田ぺこら/Usada Pekora/兔田佩可拉 歌枠)",
+          "channel_name": "【兔月露璐的秘密音樂盒】",
+          "published_at": null,
+          "duration_seconds": 255,
+          "source_start_seconds": 3900,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_6afab1dd8d",
+      "start_seconds": 4300,
+      "end_seconds": 4485,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "春を告げる",
+      "title_canonical": "春を告げる",
+      "original_artist": "yama",
+      "singers": [
+        "Usada Pekora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_e73b1d107f",
+      "start_seconds": 4742,
+      "end_seconds": 5060,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "初めての恋が終わる時",
+      "title_canonical": "初めての恋が終わる時",
+      "original_artist": "supercell",
+      "singers": [
+        "Usada Pekora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_b7d6adb840",
+      "start_seconds": 5240,
+      "end_seconds": 5547,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シンフォニー",
+      "title_canonical": "シンフォニー",
+      "original_artist": "牧野由依",
+      "singers": [
+        "Usada Pekora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_fbc6af5cbb",
+      "start_seconds": 5780,
+      "end_seconds": 6020,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "花に亡霊",
+      "title_canonical": "花に亡霊",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Usada Pekora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_e84c920498",
+      "start_seconds": 6250,
+      "end_seconds": 6305,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "高嶺の花子さん",
+      "title_canonical": "高嶺の花子さん",
+      "original_artist": "back number",
+      "singers": [
+        "Usada Pekora"
+      ],
+      "version_note": "試唱中斷（確認無導唱音軌）",
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_e84c920498",
+      "start_seconds": 6354,
+      "end_seconds": 6592,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "高嶺の花子さん",
+      "title_canonical": "高嶺の花子さん",
+      "original_artist": "back number",
+      "singers": [
+        "Usada Pekora"
+      ],
+      "version_note": "完整重唱",
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_fd89b41a7c",
+      "start_seconds": 6725,
+      "end_seconds": 7014,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハナミズキ",
+      "title_canonical": "ハナミズキ",
+      "original_artist": "一青窈",
+      "singers": [
+        "Usada Pekora"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 310,
+      "end_seconds": 660,
+      "title_zh_tw": "開場問候與歌回契機說明",
+      "summary_zh_tw": "說明距離上次聖誕接力已三個月沒開歌回，本次是為了履行與夏色祭的約定，將以療癒舒緩的抒情曲為主軸。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 922,
+      "end_seconds": 1120,
+      "title_zh_tw": "客廳烤飯糰香味插曲",
+      "summary_zh_tw": "笑稱聞到媽媽在客廳做烤飯糰的香味讓自己唱到快餓了，接著準備演唱第二首歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1405,
+      "end_seconds": 1532,
+      "title_zh_tw": "感謝夏色祭與挑戰〈マリ箱〉緩和緊張",
+      "summary_zh_tw": "再次感謝夏色祭促成這場歌回，並決定唱一段〈I'm Your Treasure Box〉來打破緊張感。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2345,
+      "end_seconds": 2562,
+      "title_zh_tw": "《鈴芽之旅》感想與電影主題曲接力",
+      "summary_zh_tw": "談論尚未進戲院看《鈴芽之旅》但先愛上主題曲，隨後改接有看過的《銀魂》電影主題曲〈大不正解〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 4485,
+      "end_seconds": 4742,
+      "title_zh_tw": "晴空塔賞櫻／賞梅趣事",
+      "summary_zh_tw": "分享稍早下班經過晴空塔附近看到粉紅花樹，跟著路人拍照卻搞不清是櫻花還是梅花的趣事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 7014,
+      "end_seconds": 8660,
+      "title_zh_tw": "歌回結束後雜談與即興清唱點歌",
+      "summary_zh_tw": "正式曲目結束後與觀眾聊天並即興清唱多首鋼彈與懷舊動漫歌片段，隨後分享稍早參加古拉 3D 披露的感想並道謝晚安。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "1DTORXjC_bc",
+      "title": "這樣不算爆雷嗎?同期瑟瑟的歌就只有那一首了啊w 佩克拉為3期生演唱會錄製瑟瑟合唱時被工作人員顧慮了w  【兎田ぺこら】【兔田佩克拉】【Hololive中文】【Vtuber精華】",
+      "channel_name": "社畜加班中",
+      "published_at": null,
+      "duration_seconds": 125,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "1o5N9_kyxpw",
+      "title": "アイドル 我推的兔子 PekoMAD 中日歌詞 (アイドル - YOASOBI 我推的孩子 OP) 【兔田佩克拉/兎田ぺこら/Usada Pekora Hololive】",
+      "channel_name": "【兔月露璐的秘密音樂盒】",
+      "published_at": null,
+      "duration_seconds": 189,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "1pSDvpdQrG0",
+      "title": "はなびら/花瓣   花瓣隨風紛飛,就像是妳陪在我身邊【兔田佩克拉/兎田ぺこら/usada pekora】2023",
+      "channel_name": "【兔月露璐的秘密音樂盒】",
+      "published_at": null,
+      "duration_seconds": 299,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "2iAoHvNHUf4",
+      "title": "【3/3】ホロライブの昨日の見所まとめてみました【常闇トワ・白上フブキ・風真いろは・さくらみこ・アキロゼ・夜空メル・兎田ぺこら・博衣こより・戌神ころね・不知火フレア・ロボ子/ホロライブ切り抜き】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 1426,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "4-IGVABzdZA",
+      "title": "時々ネコになる可愛い兎【兎田ぺこら/usadapekora/ホロライブ/切り抜き】#shorts",
+      "channel_name": "ホロライブ切り抜き【hololive cutout】",
+      "published_at": null,
+      "duration_seconds": 10,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "4dHcKBcJ25Y",
+      "title": "高嶺の花子さん - back number【兎田ぺこら/兔田佩克拉/Usada Pekora】【歌回中文翻譯/中日歌詞】",
+      "channel_name": "Fir3k0",
+      "published_at": null,
+      "duration_seconds": 294,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "9Mmaj63KuPc",
+      "title": "ぺこら箱 :D【兎田ぺこら/兔田佩可拉】【Hololive精華】",
+      "channel_name": "【まる君】神奇圈 一人炙燒屋",
+      "published_at": null,
+      "duration_seconds": 132,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "JPTC0AFTovA",
+      "title": "大不正解 - back number【兎田ぺこら/兔田佩克拉/Usada Pekora】【歌回中文翻譯/中日歌詞】【銀魂2 掟は破るためにこそある 主題歌】",
+      "channel_name": "Fir3k0",
+      "published_at": null,
+      "duration_seconds": 211,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Q1JDl3NA_kI",
+      "title": "BGMに合わせて、ぱぁっ☆ と言ってるだけ",
+      "channel_name": "Trimming N",
+      "published_at": null,
+      "duration_seconds": 8,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "VotopVrI-YI",
+      "title": "Pekomama Cooks In The Background With Pekora Sings [Hololive/Eng sub] [Usada Pekora]",
+      "channel_name": "Vtuber Fan | Pekora & Hololive",
+      "published_at": null,
+      "duration_seconds": 64,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "g9YS79OobgQ",
+      "title": "兎田ぺこらが歌う「ぺこ箱」がかわいい!【ホロライブ切り抜き/兎田ぺこら】",
+      "channel_name": "ホロライブ切り抜きch　くろな",
+      "published_at": null,
+      "duration_seconds": 51,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "iTlGBr6fvLA",
+      "title": "【兎田ぺこら】歌枠中いい匂いに釣られてお腹が減るぺこら【ホロライブ切り抜き】",
+      "channel_name": "週末の3期生切り抜きch",
+      "published_at": null,
+      "duration_seconds": 63,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "kq78U8LSPIE",
+      "title": "お宝よりも魅力的なぺこら #ホロライブ #ホロライブ切り抜き #兎田ぺこら",
+      "channel_name": "推しが尊い【ホロライブ大好き】",
+      "published_at": null,
+      "duration_seconds": 18,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "rnctgxvvKMQ",
+      "title": "【AI 兎田ぺこら 語音合成版】アイドル 我推的兔子 Pekora MAD (アイドル - YOASOBI 推しの子我推的孩子 OP)中日歌詞 【兔田佩克拉/UsadaPekora Hololive】",
+      "channel_name": "【兔月露璐的秘密音樂盒】",
+      "published_at": null,
+      "duration_seconds": 190,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "w9fCA-gBQKY",
+      "title": "♫ Overdose 想與你在朦朧的夢裡【Hololive 兎田ぺこら/兔田佩克拉/Pekora】 #shorts",
+      "channel_name": "【兔月露璐的秘密音樂盒】",
+      "published_at": null,
+      "duration_seconds": 8,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "zDmKHjYL_FE",
+      "title": "ぺこら大人の歌枠中に焼きおにぎり作る母に雰囲気がおかしくなり…【兎田ぺこら/ホロライブ 切り抜き】",
+      "channel_name": "ホロりんご",
+      "published_at": null,
+      "duration_seconds": 131,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b025",
+  "source_generated_at": "2026-12-14T10:45:00Z"
+}

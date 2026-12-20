@@ -1,0 +1,430 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "Oeqpamti0Dw",
+  "channel_id": "UCGzTVXqMQHa4AgJVJIVvtDQ",
+  "channel_name": "Kikirara Vivi",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【 歌枠 / KARAOKE 】目指せ４１万人！縦型歌枠！【 #綺々羅々ヴィヴィ #hololiveDEV_IS #FLOWGLOW】",
+  "published_at": "2025-07-18T12:18:20Z",
+  "duration_seconds": 12840,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Kikirara Vivi"
+  ],
+  "stream_summary_zh_tw": "本場為以達成 41 萬訂閱為目標的直式歌回，結合大量輕鬆雜談與共 16 首歌曲演唱，最後順利在《Shiny Smily Story》歌聲中達成 41 萬訂閱並加碼安可曲《Our Bright Parade》。",
+  "track_count": 16,
+  "playable_track_count": 16,
+  "talk_chapter_count": 13,
+  "clip_count": 3,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_1aa47a8f60",
+      "start_seconds": 1454,
+      "end_seconds": 1714,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Our Bright Parade",
+      "title_canonical": "Our Bright Parade",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_d9bf79d588",
+      "start_seconds": 2565,
+      "end_seconds": 2643,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "はいよろこんで",
+      "title_canonical": "はいよろこんで",
+      "original_artist": "こっちのけんと",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": "1番のみ",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_ae30dac9cf",
+      "start_seconds": 3590,
+      "end_seconds": 3825,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "again",
+      "title_canonical": "again",
+      "original_artist": "YUI",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_a9631e2a57",
+      "start_seconds": 4245,
+      "end_seconds": 4436,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "丸ノ内サディスティック",
+      "title_canonical": "丸ノ内サディスティック",
+      "original_artist": "椎名林檎",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_a1e4062cd3",
+      "start_seconds": 4782,
+      "end_seconds": 5110,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "One more time, One more chance",
+      "title_canonical": "One more time, One more chance",
+      "original_artist": "山崎まさよし",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_4bc71d1402",
+      "start_seconds": 5764,
+      "end_seconds": 6014,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "if",
+      "title_canonical": "if",
+      "original_artist": "西野カナ",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_a60f25e5e5",
+      "start_seconds": 6912,
+      "end_seconds": 7081,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Bling-Bang-Bang-Born",
+      "title_canonical": "Bling-Bang-Bang-Born",
+      "original_artist": "Creepy Nuts",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_5815ac902d",
+      "start_seconds": 7284,
+      "end_seconds": 7371,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Cry Baby",
+      "title_canonical": "Cry Baby",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": "1番のみ",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_5a2c63ecbb",
+      "start_seconds": 7641,
+      "end_seconds": 7902,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "夜に駆ける",
+      "title_canonical": "夜に駆ける",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_37504c756c",
+      "start_seconds": 8686,
+      "end_seconds": 8858,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Rolling star",
+      "title_canonical": "Rolling star",
+      "original_artist": "YUI",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_8ca26acd60",
+      "start_seconds": 9118,
+      "end_seconds": 9407,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "カブトムシ",
+      "title_canonical": "カブトムシ",
+      "original_artist": "aiko",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_701ea88e36",
+      "start_seconds": 9652,
+      "end_seconds": 9974,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "KissHug",
+      "title_canonical": "KissHug",
+      "original_artist": "aiko",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_970893a218",
+      "start_seconds": 10293,
+      "end_seconds": 10520,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "絶対アイドル辞めないで",
+      "title_canonical": "絶対アイドル辞めないで",
+      "original_artist": "=LOVE",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_1b1dbce839",
+      "start_seconds": 11050,
+      "end_seconds": 11256,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "浮気したらあかんで",
+      "title_canonical": "浮気したらあかんで",
+      "original_artist": "コレサワ",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_f8df3a45a1",
+      "start_seconds": 11451,
+      "end_seconds": 11705,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Shiny Smily Story",
+      "title_canonical": "Shiny Smily Story",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_1aa47a8f60",
+      "start_seconds": 11900,
+      "end_seconds": 12150,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Our Bright Parade",
+      "title_canonical": "Our Bright Parade",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": "アンコール",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 1453,
+      "title_zh_tw": "開場問候、遲到致歉與飲食閒聊",
+      "summary_zh_tw": "為開台稍晚致歉並提到觀看前輩料理企劃節目，接著與觀眾閒聊暑假、每日開台習慣、最愛的なか卯餐點及未來合作夢想。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1715,
+      "end_seconds": 2564,
+      "title_zh_tw": "回顧凸待與想見兔田佩克拉的願望",
+      "summary_zh_tw": "邊吃喉糖暖嗓邊回顧前一日六週年凸待反省會，聊到還沒機會在線下實際見到兔田佩克拉，以及還保留著以前拿到的終生許願券。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 2644,
+      "end_seconds": 3589,
+      "title_zh_tw": "ASMR 語音宣傳與日本都道府縣測驗趣事",
+      "summary_zh_tw": "宣傳 18 點剛開賣的居家懶洋洋 ASMR 語音並把連結置頂，隨後聊到大阪與東京的暑熱差異，並自爆小學都道府縣測驗只考 7 分的搞笑段子。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 3826,
+      "end_seconds": 4244,
+      "title_zh_tw": "音訊單邊故障修復與感謝贊助",
+      "summary_zh_tw": "發現麥克風一度只剩左耳有聲音並迅速排除，再度宣傳 ASMR 語音與心得標籤，並感謝觀眾的超級留言。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 4437,
+      "end_seconds": 4781,
+      "title_zh_tw": "音量平衡調整與動畫電影話題",
+      "summary_zh_tw": "依觀眾反應微調人聲與伴奏音量、飲用護嗓果凍，並分享自己非常喜歡《秒速 5 公分》及實寫化消息。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 5111,
+      "end_seconds": 5763,
+      "title_zh_tw": "《秒速 5 公分》感想與《火影忍者》角色模仿",
+      "summary_zh_tw": "深情吐露對《秒速 5 公分》第二章女配角的共鳴，接著聊到西野加奈登上 THE FIRST TAKE 以及自己喜歡的《火影忍者》宇智波鼬與大蛇丸模仿。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 6015,
+      "end_seconds": 6911,
+      "title_zh_tw": "Music Station 登場妄想與短暫離席",
+      "summary_zh_tw": "幻想 FLOW GLOW 登上 Music Station 從階梯滑倒的綜藝效果，隨後快步離席上洗手間並在 1 分鐘內準時返回，為下一首快歌做口腔暖身。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 7903,
+      "end_seconds": 8685,
+      "title_zh_tw": "童年回憶與容易放空的性格自白",
+      "summary_zh_tw": "從沒去過走失中心聊到小時候總是黏著媽媽討抱、從小成績單就被寫愛發呆與缺乏專注力，決定以正向心態接納自己的步調。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 8859,
+      "end_seconds": 9117,
+      "title_zh_tw": "夏日獨角仙飼養回憶",
+      "summary_zh_tw": "為下一首夏季代表曲暖場，分享童年家人飼養獨角仙、自己不敢徒手觸摸只能在旁觀看餵果凍的回憶。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 9975,
+      "end_seconds": 10292,
+      "title_zh_tw": "41 萬訂閱倒數與應援留言",
+      "summary_zh_tw": "喝茶休息並確認距離 41 萬訂閱只剩一點點，為隔天要參加籃球社引退賽的觀眾加油打氣。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 10521,
+      "end_seconds": 11049,
+      "title_zh_tw": "Minecraft 雞肉唱片烏龍故事",
+      "summary_zh_tw": "分享在 hololive 伺服器前輩面前裝懂 Minecraft 新唱片卻完全想不起旋律，在腦中像《破案天才伽利略》一樣拼命推算才擠出「Chicken」一詞的爆笑往事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 12,
+      "start_seconds": 11706,
+      "end_seconds": 11899,
+      "title_zh_tw": "達成 41 萬訂閱慶祝與安可請求",
+      "summary_zh_tw": "在演唱完《Shiny Smily Story》後順利達成 41 萬訂閱目標，感謝觀眾陪伴並決定以安可曲畫下「以 hololive 開始、以 hololive 結束」的句點。",
+      "clips": []
+    },
+    {
+      "chapter_index": 13,
+      "start_seconds": 12151,
+      "end_seconds": 12840,
+      "title_zh_tw": "謝幕致謝、HoloCure 預告與週五開台反省",
+      "summary_zh_tw": "再次感謝達成 41 萬訂閱，預告 22 點的 HoloCure 獎勵直播並提到作者有發推關注自己；結束問候後進行小段回音閒聊，坦言週五傍晚訂閱成長較慢一度擔心趕不上 22 點，並請教觀眾週末開台的最佳時段與預告夏季歌回接力。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "JUvqzNy1xFc",
+      "title": "Vivi Still Hasn't Met Pekora IRL – 7/18/2025",
+      "channel_name": "hololive subs",
+      "published_at": null,
+      "duration_seconds": 173,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "YDiKs1YGSdU",
+      "title": "未だにぺこらとオフで会えていなくて会える日を楽しみにしてるヴィヴィ #shorts  #ホロライブ #切り抜き #vtuber #綺々羅々ヴィヴィ #兎田ぺこら #ホロ切り抜き",
+      "channel_name": "あてぃしの!【切り抜きちゃんねる】",
+      "published_at": null,
+      "duration_seconds": 58,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "dOEgt1nP8UU",
+      "title": "還沒有遇過族長的薇薇... 不知道什麼時候才會遇到像風一樣回家的女人呢?【Hololive 中文精華⼁綺綺羅羅薇薇 / 兔田佩克拉】",
+      "channel_name": "月夜 Tsukiyo",
+      "published_at": null,
+      "duration_seconds": 232,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w2-b017",
+  "source_generated_at": "2026-12-14T01:26:01Z"
+}

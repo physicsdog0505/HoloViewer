@@ -1,0 +1,641 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "Qt0qRZziPyU",
+  "channel_id": "UCKMWFR6lAstLa7Vbf5dH7ig",
+  "channel_name": "Rindo Chihaya",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【歌枠/KARAOKE】歌い納め！？のんびり過ごそう～！【 #輪堂千速 / #hololivedev_is  #FLOWGLOW 】",
+  "published_at": "2024-12-28T16:41:54Z",
+  "duration_seconds": 10812,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Rindo Chihaya"
+  ],
+  "stream_summary_zh_tw": "輪堂千速於年末舉行的歌回直播，以〈クリスマスソング〉、〈WHITE BREATH〉、〈粉雪〉與〈雪の華〉等冬季及聖誕經典曲目開場，中後段轉向〈Pretender〉、〈リライト〉、〈Overdose〉及〈Wherever you are〉等流行與搖滾歌曲，並演唱了 ReGLOSS 與 FLOW GLOW 的團體曲目，最後以星街彗星的〈駆けろ〉與安可曲〈灼熱にて純情(wii-wii-woo)〉熱血收尾，共計 18 首曲目。",
+  "track_count": 18,
+  "playable_track_count": 18,
+  "talk_chapter_count": 6,
+  "clip_count": 21,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_99d70ae68b",
+      "start_seconds": 827,
+      "end_seconds": 1125,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "クリスマスソング",
+      "title_canonical": "クリスマスソング",
+      "original_artist": "back number",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_c04e61bae1",
+      "start_seconds": 1213,
+      "end_seconds": 1440,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "WHITE BREATH",
+      "title_canonical": "WHITE BREATH",
+      "original_artist": "T.M.Revolution",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_5e0938aef1",
+      "start_seconds": 1921,
+      "end_seconds": 2020,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "いつかのメリークリスマス",
+      "title_canonical": "いつかのメリークリスマス",
+      "original_artist": "B'z",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_bec33f6808",
+      "start_seconds": 2074,
+      "end_seconds": 2340,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "白い恋人達",
+      "title_canonical": "白い恋人達",
+      "original_artist": "桑田佳祐",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_b88df777d3",
+      "start_seconds": 2591,
+      "end_seconds": 2808,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ロマンスの神様",
+      "title_canonical": "ロマンスの神様",
+      "original_artist": "広瀬香美",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_6f50273864",
+      "start_seconds": 2977,
+      "end_seconds": 3325,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "粉雪",
+      "title_canonical": "粉雪",
+      "original_artist": "レミオロメン",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_02253d9119",
+      "start_seconds": 3586,
+      "end_seconds": 3888,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "雪の華",
+      "title_canonical": "雪の華",
+      "original_artist": "中島美嘉",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_c58db8bda7",
+      "start_seconds": 4113,
+      "end_seconds": 4369,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ヒロイン",
+      "title_canonical": "ヒロイン",
+      "original_artist": "back number",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_d5eacace1c",
+      "start_seconds": 4494,
+      "end_seconds": 4762,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "深愛",
+      "title_canonical": "深愛",
+      "original_artist": "水樹奈々",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_bef89f8baf",
+      "start_seconds": 5343,
+      "end_seconds": 5632,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Pretender",
+      "title_canonical": "Pretender",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_1026e774d4",
+      "start_seconds": 5923,
+      "end_seconds": 6128,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "リライト",
+      "title_canonical": "リライト",
+      "original_artist": "ASIAN KUNG-FU GENERATION",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_20c3229dc0",
+      "start_seconds": 6372,
+      "end_seconds": 6550,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "不可幸力",
+      "title_canonical": "不可幸力",
+      "original_artist": "Vaundy",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_3e1b9310ae",
+      "start_seconds": 6951,
+      "end_seconds": 7130,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Overdose",
+      "title_canonical": "Overdose",
+      "original_artist": "なとり",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_46c590aba7",
+      "start_seconds": 7279,
+      "end_seconds": 7560,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Wherever you are",
+      "title_canonical": "Wherever you are",
+      "original_artist": "ONE OK ROCK",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_c34d85feb4",
+      "start_seconds": 7730,
+      "end_seconds": 7932,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "瞬間ハートビート",
+      "title_canonical": "瞬間ハートビート",
+      "original_artist": "ReGLOSS",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_a142ef2163",
+      "start_seconds": 8054,
+      "end_seconds": 8341,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "FG ROADSTER",
+      "title_canonical": "FG ROADSTER",
+      "original_artist": "FLOW GLOW",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "cZjt7GQp8gQ",
+          "title": "星街家クリパで生で会話する先輩達を前に完全にリスナー目線になる輪堂千速【ホロライブ/ホロライブ切り抜き】",
+          "channel_name": "ホロライブの部屋【切り抜きch】",
+          "published_at": null,
+          "duration_seconds": 330,
+          "source_start_seconds": 8054,
+          "attach_type": "track",
+          "track_index": 16,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "o4vexjtCeVw",
+          "title": "【歌詞付き】FG ROADSTER・FLOW GLOW【輪堂千速/歌枠(2024/12/28)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 183,
+          "source_start_seconds": 8054,
+          "attach_type": "track",
+          "track_index": 16,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "zgS6PFMSdLE",
+          "title": "【ホロライブ切り抜き/常闇トワ】スバルちゃんが悪いw星街家クリパでフログロに何気なく圧をかけるスバルと配信外でも仲の良いフログロ話【輪堂千速】",
+          "channel_name": "ホロライブ面白シーン切り抜きチャンネル【ホロクリップ】",
+          "published_at": null,
+          "duration_seconds": 562,
+          "source_start_seconds": 8054,
+          "attach_type": "track",
+          "track_index": 16,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_d4c40c71cd",
+      "start_seconds": 8894,
+      "end_seconds": 9116,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "駆けろ",
+      "title_canonical": "駆けろ",
+      "original_artist": "星街すいせい",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_132f4a67ed",
+      "start_seconds": 9341,
+      "end_seconds": 9631,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "灼熱にて純情(wii-wii-woo)",
+      "title_canonical": "灼熱にて純情(wii-wii-woo)",
+      "original_artist": "星街すいせい",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": null,
+      "title_zh_tw": "開場問候與年末閒聊",
+      "summary_zh_tw": "輪堂千速與觀眾打招呼，聊起年末工作與歌回準備，隨後進入冬季歌曲演唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 0,
+      "end_seconds": null,
+      "title_zh_tw": "冬日情歌與曲間雜談",
+      "summary_zh_tw": "清唱〈いつかのメリークリスマス〉副歌後，與觀眾分享對經典冬日情歌的回憶。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 0,
+      "end_seconds": null,
+      "title_zh_tw": "中場休息與曲風轉換",
+      "summary_zh_tw": "喝水休息並調整歌單節奏，準備從抒情曲轉往流行與搖滾曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 0,
+      "end_seconds": null,
+      "title_zh_tw": "團體原創曲與周邊宣傳",
+      "summary_zh_tw": "分享演唱〈FG ROADSTER〉的心得，並介紹期間限定周邊 T 恤與冬季語音。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 0,
+      "end_seconds": null,
+      "title_zh_tw": "音源插曲與安可準備",
+      "summary_zh_tw": "因原定壓軸曲目找不到伴奏音檔，臨時改為加碼演唱星街彗星的〈灼熱にて純情(wii-wii-woo)〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 0,
+      "end_seconds": null,
+      "title_zh_tw": "聖誕派對趣事與年末展望",
+      "summary_zh_tw": "分享受邀參加星街前輩聖誕派對並收到牛舌禮物的趣事，回顧今年歌回歷程與明年目標，最後預告年末直播行程並道別。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "-YkaHCY9d24",
+      "title": "【歌詞付き】ヒロイン(Heroine)・back number【輪堂千速/歌枠(2024/12/28)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 268,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "BFkXj-sEnOk",
+      "title": "【歌詞付き】深愛(Shinai)・水樹奈々(mizuki nana)【輪堂千速/歌枠(2024/12/28)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 299,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "G2lv8vWnXQs",
+      "title": "【歌詞付き】灼熱にて純情(wii-wii-woo)・星街すいせい(Hoshimachi Suisei)【輪堂千速/歌枠(2024/12/28)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 228,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Mqt_3z3o9P0",
+      "title": "【歌詞付き】Overdose・なとり(natori)【輪堂千速/歌枠(2024/12/28)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 192,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "NGGSn7PV38s",
+      "title": "【歌詞付き】Pretender・Official髭男dism(Official HIGE DANdism)【輪堂千速/歌枠(2024/12/28)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 319,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "OWumO_mw0YU",
+      "title": "【歌詞付き】いつかのメリークリスマス short ver.(ItsukanoMerryChristmas)・B'z【輪堂千速/歌枠(2024/12/28)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 117,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "RnA9NilbXEQ",
+      "title": "【歌詞付き】ロマンスの神様(Romance no Kamisama)・広瀬香美(HiroseKohmi)【輪堂千速/歌枠(2024/12/28)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 270,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "XE9mUGF9BEU",
+      "title": "【歌詞付き】雪の華(yukinohana)・中島美嘉(nakashima mika)【輪堂千速/歌枠(2024/12/28)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 337,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ZR9cZx4DawI",
+      "title": "【歌詞付き】瞬間ハートビート(Shunkan Heartbeat)・ReGLOSS【輪堂千速/歌枠(2024/12/28)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 212,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "hOg38owd9aY",
+      "title": "【歌詞付き】不可幸力(Fukakouryoku)・Vaundy【輪堂千速/歌枠(2024/12/28)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 200,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ioPI1bnOt6k",
+      "title": "【歌詞付き】駆けろ(Kakero)・星街すいせい(Hoshimachi Suisei)【輪堂千速/歌枠(2024/12/28)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 232,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "kQMtrAxOOHk",
+      "title": "第一次跟前輩們見到面緊張到正座跟前輩們聊天 ! 現場看到前輩們的互動超貼貼 ! 忘記帶手機無法拍照PO文超扼腕 !!【星街すいせい/輪堂千速】",
+      "channel_name": "星火(セイカ) Clip",
+      "published_at": null,
+      "duration_seconds": 287,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "kqgaQwjpjmk",
+      "title": "【歌詞付き】粉雪(Konayuki)・レミオロメン(Remioromen)【輪堂千速/歌枠(2024/12/28)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 329,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "lUW0xpao-FE",
+      "title": "【歌詞付き】リライト(Rewrite)・ASIAN KUNG-FU GENERATION【輪堂千速/歌枠(2024/12/28)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 227,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "nCHV2P1k6J8",
+      "title": "すいちゃん主催のクリスマスパーティの思い出を語りつつ視聴者に対しての1つのミスを話す輪堂千速【ホロライブ 切り抜き】星街すいせい",
+      "channel_name": "ホロライブジュース2",
+      "published_at": null,
+      "duration_seconds": 221,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "oGNhuDHpM9Q",
+      "title": "【歌詞付き】白い恋人達(ShiroiKoibitotachi)・桑田佳祐(KuwataKeisuke)【輪堂千速/歌枠(2024/12/28)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 276,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "wuYKquiWRBM",
+      "title": "【歌詞付き】クリスマスソング(Christmas Song)・back number【輪堂千速/歌枠(2024/12/28)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 337,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "zyxBgD2CkoY",
+      "title": "【歌詞付き】WHITE BREATH・T.M.Revolution【輪堂千速/歌枠(2024/12/28)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 237,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w3-b002",
+  "source_generated_at": "2026-12-14T02:38:00Z"
+}

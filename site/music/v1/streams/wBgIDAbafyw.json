@@ -1,0 +1,452 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "wBgIDAbafyw",
+  "channel_id": "UCvaTdHTWBGv3MKj3KVqJVCw",
+  "channel_name": "Nekomata Okayu",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】おうたのじかんです【猫又おかゆ/ホロライブ】",
+  "published_at": "2021-02-06T13:42:47Z",
+  "duration_seconds": 5683,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Nekomata Okayu"
+  ],
+  "stream_summary_zh_tw": "貓又小粥（Nekomata Okayu）的歌回直播，因剛睡醒不久嗓音還在開嗓狀態，期間挑戰多首高難度歌曲與首次演唱曲目，包含 YOASOBI《群青》、兔田佩克拉原創曲與自我合音挑戰版的《炎》。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 2,
+  "clip_count": 20,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_e84c920498",
+      "start_seconds": 370,
+      "end_seconds": 628,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "高嶺の花子さん",
+      "title_canonical": "高嶺の花子さん",
+      "original_artist": "back number",
+      "singers": [
+        "Nekomata Okayu"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_ee9fc4a3e4",
+      "start_seconds": 850,
+      "end_seconds": 1062,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ボッカデラベリタ",
+      "title_canonical": "ボッカデラベリタ",
+      "original_artist": "柊キライ",
+      "singers": [
+        "Nekomata Okayu"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_09e1faec1b",
+      "start_seconds": 1220,
+      "end_seconds": 1435,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "丸の内サディスティック",
+      "title_canonical": "丸の内サディスティック",
+      "original_artist": "椎名林檎",
+      "singers": [
+        "Nekomata Okayu"
+      ],
+      "version_note": "降3個Key（-3）",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_b42b5cd9de",
+      "start_seconds": 1585,
+      "end_seconds": 1834,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "群青",
+      "title_canonical": "群青",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Nekomata Okayu"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_b5853d3eae",
+      "start_seconds": 1936,
+      "end_seconds": 2222,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "DADDY ! DADDY ! DO !",
+      "title_canonical": "DADDY ! DADDY ! DO !",
+      "original_artist": "鈴木雅之 feat. 鈴木愛理",
+      "singers": [
+        "Nekomata Okayu"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_7df22f236a",
+      "start_seconds": 2366,
+      "end_seconds": 2615,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ぺこらんだむぶれいん！",
+      "title_canonical": "ぺこらんだむぶれいん！",
+      "original_artist": "兎田ぺこら",
+      "singers": [
+        "Nekomata Okayu"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_f8df3a45a1",
+      "start_seconds": 2937,
+      "end_seconds": 3486,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Shiny Smily Story",
+      "title_canonical": "Shiny Smily Story",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Nekomata Okayu"
+      ],
+      "version_note": "後半段加唱降八度版本",
+      "clips": [
+        {
+          "clip_video_id": "0tC_3Wq0QwQ",
+          "title": "思わぬトラブルで過去の自分に二度敗北する猫又おかゆ【ホロライブ切り抜き】",
+          "channel_name": "ホロライブ切り抜き/なめたけ",
+          "published_at": null,
+          "duration_seconds": 239,
+          "source_start_seconds": 2937,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "9eafwbH5FWY",
+          "title": "【猫又おかゆ】小粥幫小粥合聲狀況不斷!先炎上後熄火【Hololive精華/中日字幕】",
+          "channel_name": "猫やんけ",
+          "published_at": null,
+          "duration_seconds": 186,
+          "source_start_seconds": 2937,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "LjQbkre-tCM",
+          "title": "Okayu Gets Betrayed by Her Past Self [Hololive/EN Subbed]",
+          "channel_name": "IonXepH",
+          "published_at": null,
+          "duration_seconds": 160,
+          "source_start_seconds": 2937,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "MYoINiUWztg",
+          "title": "Nekomata Okayu Dying From Laughter And Stop The Song When Chat Change The Lyrics [Hololive/Eng Sub]",
+          "channel_name": "Hololive Cut",
+          "published_at": null,
+          "duration_seconds": 42,
+          "source_start_seconds": 2937,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "OLJ6O0HViGA",
+          "title": "自分の動画にハモろうとしたら過去の自分に裏切られたおかゆ【炎 歌枠 猫又おかゆ 切り抜き ホロライブ】",
+          "channel_name": "ホロライブ切り抜き戦士",
+          "published_at": null,
+          "duration_seconds": 231,
+          "source_start_seconds": 2937,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "PW0FlvCWwXI",
+          "title": "Shiny Smily Storyに無事出入り禁止を喰らう猫又おかゆ",
+          "channel_name": "切り抜きちゃんねる",
+          "published_at": null,
+          "duration_seconds": 49,
+          "source_start_seconds": 2937,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "QbtKDduREJ8",
+          "title": "【ホロライブ切り抜き】過去の自分に二回も裏切られたおかゆん【猫又おかゆ】",
+          "channel_name": "初風",
+          "published_at": null,
+          "duration_seconds": 252,
+          "source_start_seconds": 2937,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "TJnG4sQ3n5A",
+          "title": "【ホロライブ切り抜き】『Shiny Smily Story』に出禁を食らったおかゆん【猫又おかゆ】",
+          "channel_name": "初風",
+          "published_at": null,
+          "duration_seconds": 66,
+          "source_start_seconds": 2937,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "XrX8Im6u4RM",
+          "title": "【合わせてみた】SSSを歌う低音おかゆと高音おかゆを合わせてみた【猫又おかゆ/ホロライブ切り抜き】",
+          "channel_name": "R A",
+          "published_at": null,
+          "duration_seconds": 310,
+          "source_start_seconds": 2937,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "ltusKkgv1rI",
+          "title": "【歌まとめ】猫又おかゆの歌枠中の面白可愛い撮れ高名場面まとめ【猫又おかゆ/ホロライブ切り抜き】",
+          "channel_name": "たっくる【ズバッと切り抜き!猫又おかゆch 】",
+          "published_at": null,
+          "duration_seconds": 613,
+          "source_start_seconds": 2937,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "vOuIH7nIwcA",
+          "title": "【もはやコント】過去の自分とハモろうとするも裏切られてしまうおかゆん【猫又おかゆ/ホロライブ切り抜き】",
+          "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+          "published_at": null,
+          "duration_seconds": 235,
+          "source_start_seconds": 2937,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_f978a508a1",
+      "start_seconds": 3778,
+      "end_seconds": 4195,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "炎",
+      "title_canonical": "炎",
+      "original_artist": "LiSA",
+      "singers": [
+        "Nekomata Okayu"
+      ],
+      "version_note": "搭配過往歌回錄音進行自我合音挑戰",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_f978a508a1",
+      "start_seconds": 4317,
+      "end_seconds": 4562,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "炎",
+      "title_canonical": "炎",
+      "original_artist": "LiSA",
+      "singers": [
+        "Nekomata Okayu"
+      ],
+      "version_note": "正式演唱版本",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 370,
+      "title_zh_tw": "開場問候與音訊設定測試",
+      "summary_zh_tw": "貓又小粥說明更改了音訊輸出設定並進行音量與回音測試。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 4562,
+      "end_seconds": 5683,
+      "title_zh_tw": "收尾與讀 Superchat 環節",
+      "summary_zh_tw": "演唱結束後回應觀眾留言與閱讀 Superchat，最後因臨時會議提前結束。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "2faoBY0L4HY",
+      "title": "【2/6】ホロライブの昨日の見所まとめてみました【大空スバル・獅白ぼたん・常闇トワ・猫又おかゆ・白銀ノエル・兎田ぺこら・夏色まつり・さくらみこ・角巻わため・天音かなた/ホロライブ切り抜き】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 929,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "3Y53R-0mxTU",
+      "title": "Okayu and the Past Okayu Singing 'LiSA - Homura (Demon Slayer Movie Song)' [Hololive/ENG Sub]",
+      "channel_name": "subartapov",
+      "published_at": null,
+      "duration_seconds": 242,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "3algEOY5nzk",
+      "title": "Even Okayu can't win against Okayu",
+      "channel_name": "Jin Teramachi",
+      "published_at": null,
+      "duration_seconds": 239,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Ipuj-aLBHJU",
+      "title": "【猫又おかゆ】群青【歌枠/中日字幕】",
+      "channel_name": "Claudia Li [Holo翻譯站]",
+      "published_at": null,
+      "duration_seconds": 253,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "LHzC9QYaOaU",
+      "title": "【珍場面】面白コメントに耐えれず曲を止めて笑ってしまったおかゆんの『DADDY!DADDY!DO!』【猫又おかゆ】【歌枠切り抜き】",
+      "channel_name": "ビーバー【Vtuber切り抜き】",
+      "published_at": null,
+      "duration_seconds": 325,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "NaAnKGgFG7o",
+      "title": "【合唱】ホロメン5人による『ぺこらんだむぶれいん!』【ホロライブ 切り抜き】",
+      "channel_name": "あーもんど ホロライブ切り抜き",
+      "published_at": null,
+      "duration_seconds": 267,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "OxesI6guuGc",
+      "title": "【猫又おかゆ】おかゆんが歌う\"ぺこらんだむぶれいん!\"が可愛い【兎田ぺこら/ホロライブ切り抜き/hololive】",
+      "channel_name": "ホロライブ切り抜きSAI【Vtuber切り抜き】",
+      "published_at": null,
+      "duration_seconds": 256,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ekUuXSW03Bg",
+      "title": "おかゆ",
+      "channel_name": "きりぬきまる",
+      "published_at": null,
+      "duration_seconds": 155,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "mjuDEIq1K0k",
+      "title": "【猫又おかゆ】復仇名單+1!不斷忘詞的DADDY! DADDY! 嗯?【vtuber歌枠/中日字幕】",
+      "channel_name": "島灰",
+      "published_at": null,
+      "duration_seconds": 291,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b090",
+  "source_generated_at": "2026-12-14T11:35:00Z"
+}

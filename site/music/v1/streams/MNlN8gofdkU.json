@@ -1,0 +1,286 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "MNlN8gofdkU",
+  "channel_id": "UCAWSyEs_Io8MtpY3m-zqILA",
+  "channel_name": "Momosuzu Nene",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【 歌枠 】ねねのひる【 桃鈴ねね / hololive 】#桃鈴ねね生配信",
+  "published_at": "2024-12-03T04:53:30Z",
+  "duration_seconds": 8069,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "桃鈴ねね"
+  ],
+  "stream_summary_zh_tw": "桃鈴ねね的午間歌回直播，開場分享夢見《BLEACH 死神》的趣事後以主題曲《*〜アスタリスク〜》揭開序幕，接連演唱《ココロオドル》、《前向きロケット団!》、《残響散歌》、《六兆年と一夜物語》、《ハピチョコ》與《かわいいだけじゃだめですか?》等 15 首熱鬧曲目，後半段則用英語與海外觀眾互動玩起「製作披薩與ねね漢堡/火鍋」小劇場。",
+  "track_count": 15,
+  "playable_track_count": 15,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_47603d9e1d",
+      "start_seconds": 1091,
+      "end_seconds": 1340,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "*〜アスタリスク〜",
+      "title_canonical": "*〜アスタリスク〜",
+      "original_artist": "ORANGE RANGE",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_702100aa02",
+      "start_seconds": 1423,
+      "end_seconds": 1587,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ココロオドル",
+      "title_canonical": "ココロオドル",
+      "original_artist": "nobodyknows+",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_3003832637",
+      "start_seconds": 1650,
+      "end_seconds": 1825,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "MORE! JUMP! MORE!",
+      "title_canonical": "MORE! JUMP! MORE!",
+      "original_artist": "MORE MORE JUMP!",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_6b71063f47",
+      "start_seconds": 1915,
+      "end_seconds": 2081,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "前向きロケット団!",
+      "title_canonical": "前向きロケット団!",
+      "original_artist": "ロケット団(ムサシ・コジロウ・ニャース)",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_d82126480e",
+      "start_seconds": 2233,
+      "end_seconds": 2410,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アナタボシ",
+      "title_canonical": "アナタボシ",
+      "original_artist": "MilkyWay",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_dd16b2fbf8",
+      "start_seconds": 2675,
+      "end_seconds": 2832,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "残響散歌",
+      "title_canonical": "残響散歌",
+      "original_artist": "Aimer",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_6db1bf17da",
+      "start_seconds": 2903,
+      "end_seconds": 3102,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "本日、満開ワタシ色!",
+      "title_canonical": "本日、満開ワタシ色!",
+      "original_artist": "桂ヒナギク starring 伊藤静",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_57a8892dbf",
+      "start_seconds": 3470,
+      "end_seconds": 3674,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハレ晴レユカイ",
+      "title_canonical": "ハレ晴レユカイ",
+      "original_artist": "涼宮ハルヒ(平野綾)・長門有希(茅原実里)・朝比奈みくる(後藤邑子)",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_89e6dacf29",
+      "start_seconds": 3715,
+      "end_seconds": 3894,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "六兆年と一夜物語",
+      "title_canonical": "六兆年と一夜物語",
+      "original_artist": "kemu",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_245dd228fd",
+      "start_seconds": 3944,
+      "end_seconds": 4130,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヒバナ -Reloaded-",
+      "title_canonical": "ヒバナ -Reloaded-",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_7c9363dc09",
+      "start_seconds": 4232,
+      "end_seconds": 4446,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハピチョコ",
+      "title_canonical": "ハピチョコ",
+      "original_artist": "FRUITS ZIPPER",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_fbc6af5cbb",
+      "start_seconds": 4464,
+      "end_seconds": 4715,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "花に亡霊",
+      "title_canonical": "花に亡霊",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_bdf8925564",
+      "start_seconds": 4730,
+      "end_seconds": 4911,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハウトゥー世界征服",
+      "title_canonical": "ハウトゥー世界征服",
+      "original_artist": "Neru",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_d9bf79d588",
+      "start_seconds": 5046,
+      "end_seconds": 5213,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "はいよろこんで",
+      "title_canonical": "はいよろこんで",
+      "original_artist": "こっちのけんと",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_dbb8c49f38",
+      "start_seconds": 5254,
+      "end_seconds": 5512,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "かわいいだけじゃだめですか?",
+      "title_canonical": "かわいいだけじゃだめですか?",
+      "original_artist": "CUTIE STREET",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": null,
+      "title_zh_tw": "睡過頭致歉與夢見《BLEACH 死神》趣事",
+      "summary_zh_tw": "桃鈴ねね分享睡過頭時夢見黑崎一護與山本元柳齋的搞笑夢境，並與觀眾閒聊日常。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 0,
+      "end_seconds": null,
+      "title_zh_tw": "英語互動小劇場：披薩、ねね漢堡與火鍋",
+      "summary_zh_tw": "唱完歌後以英語和海外觀眾趣味互動，上演做披薩、漢堡與日系火鍋的小劇場後收尾道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w3-b004",
+  "source_generated_at": "2026-12-13T19:45:00Z"
+}

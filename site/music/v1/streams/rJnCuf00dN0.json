@@ -1,0 +1,294 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "rJnCuf00dN0",
+  "channel_id": "UCvInZx9h3jC2JzsIzoOebWg",
+  "channel_name": "Shiranui Flare",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】楽しく歌う！🎤 singing stream【不知火フレア/ホロライブ】",
+  "published_at": "2022-11-18T17:13:10Z",
+  "duration_seconds": 13820,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Shiranui Flare"
+  ],
+  "stream_summary_zh_tw": "不知火芙蕾雅的綜合歌回直播，從開場原創應援曲起手，交替演唱懷舊金曲、J-POP、動畫歌曲與 Vocaloid 曲目共 15 首，以《君の知らない物語》與《Stellar Stellar》收尾，隨後進行長達兩個多小時的 Super Chat 讀寫與《斯普拉遁3》祭典等近況雜談。",
+  "track_count": 15,
+  "playable_track_count": 15,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_e4c74f22d9",
+      "start_seconds": 1,
+      "end_seconds": 245,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "フレ！フレ！エルフレ！",
+      "title_canonical": "フレ！フレ！エルフレ！",
+      "original_artist": "不知火フレア",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": "開場曲",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_92645d5cb6",
+      "start_seconds": 456,
+      "end_seconds": 705,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Best Friend",
+      "title_canonical": "Best Friend",
+      "original_artist": "Kiroro",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_9ef44f72a3",
+      "start_seconds": 765,
+      "end_seconds": 1008,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "おちゃめ機能",
+      "title_canonical": "おちゃめ機能",
+      "original_artist": "ゴジマジP (ラマーズP)",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_34151fd1a2",
+      "start_seconds": 1053,
+      "end_seconds": 1295,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "チェリー",
+      "title_canonical": "チェリー",
+      "original_artist": "スピッツ",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_2315e34563",
+      "start_seconds": 1363,
+      "end_seconds": 1547,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ベノム",
+      "title_canonical": "ベノム",
+      "original_artist": "かいりきベア",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_39577e33db",
+      "start_seconds": 1595,
+      "end_seconds": 1850,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "それが大事",
+      "title_canonical": "それが大事",
+      "original_artist": "大事MANブラザーズバンド",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_b86fcc93c1",
+      "start_seconds": 1986,
+      "end_seconds": 2225,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シリョクケンサ",
+      "title_canonical": "シリョクケンサ",
+      "original_artist": "40mP",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_dd1b267eca",
+      "start_seconds": 2273,
+      "end_seconds": 2506,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "NO REGRETS",
+      "title_canonical": "NO REGRETS",
+      "original_artist": "倖田來未",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_22ab31834c",
+      "start_seconds": 2613,
+      "end_seconds": 2832,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "砂の惑星",
+      "title_canonical": "砂の惑星",
+      "original_artist": "ハチ",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_743c8e877b",
+      "start_seconds": 2870,
+      "end_seconds": 3163,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ガーネット",
+      "title_canonical": "ガーネット",
+      "original_artist": "奥華子",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_83dfb1823c",
+      "start_seconds": 3200,
+      "end_seconds": 3399,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "太陽系デスコ",
+      "title_canonical": "太陽系デスコ",
+      "original_artist": "ナユタン星人",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_6f52deb7f7",
+      "start_seconds": 3453,
+      "end_seconds": 3696,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "言って。",
+      "title_canonical": "言って。",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_bdb775785d",
+      "start_seconds": 3857,
+      "end_seconds": 4047,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "フォニイ",
+      "title_canonical": "フォニイ",
+      "original_artist": "ツミキ",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_48050c149b",
+      "start_seconds": 4193,
+      "end_seconds": 4528,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "君の知らない物語",
+      "title_canonical": "君の知らない物語",
+      "original_artist": "supercell",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_bcd481d6c0",
+      "start_seconds": 4572,
+      "end_seconds": 4841,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Stellar Stellar",
+      "title_canonical": "Stellar Stellar",
+      "original_artist": "星街すいせい",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 279,
+      "end_seconds": 455,
+      "title_zh_tw": "開場問候與選曲方向",
+      "summary_zh_tw": "與觀眾打招呼並說明本次歌回以 J-POP、懷舊金曲、動畫歌與 Vocaloid 曲目為主軸。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 4860,
+      "end_seconds": 5540,
+      "title_zh_tw": "結尾談話、過夜計畫與麥克風切換",
+      "summary_zh_tw": "宣布明天要去寶鐘瑪琳家過夜並討論實況企劃，結束歌回後切換回雜談麥克風。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 5541,
+      "end_seconds": 13750,
+      "title_zh_tw": "Super Chat 讀寫與近期實況雜談",
+      "summary_zh_tw": "回顧《隻狼》、《惡靈古堡 村莊》、《魔物獵人》與《斯普拉遁3》寶可夢祭典等近期直播並逐一感謝觀眾的 Super Chat。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b034",
+  "source_generated_at": "2026-12-14T06:05:00Z"
+}

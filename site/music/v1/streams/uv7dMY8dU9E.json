@@ -1,0 +1,204 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "uv7dMY8dU9E",
+  "channel_id": "UC9LSiN9hXI55svYEBrrK-tw",
+  "channel_name": "Isaki Riona",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【歌枠】歌ってもいいですか？♡【ホロライブ DEV_IS 響咲リオナ】",
+  "published_at": "2026-05-17T13:19:56Z",
+  "duration_seconds": 3544,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Isaki Riona"
+  ],
+  "stream_summary_zh_tw": "響咲里央奈的九首歌回，從《麵包超人進行曲》、《光之美少女》開場，一路唱到 Little Glee Monster、Ado、緑黄色社会與さユり《花之塔》，展現多元曲風駕馭力。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 2,
+  "clip_count": 1,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_5220fb5704",
+      "start_seconds": 252,
+      "end_seconds": 510,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "アンパンマンのマーチ",
+      "title_canonical": "アンパンマンのマーチ",
+      "original_artist": "ドリーミング",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_7e43ee162f",
+      "start_seconds": 661,
+      "end_seconds": 865,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "DANZEN! ふたりはプリキュア (Ver. Max Heart)",
+      "title_canonical": "DANZEN! ふたりはプリキュア (Ver. Max Heart)",
+      "original_artist": "五條真由美",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_308da2b30c",
+      "start_seconds": 980,
+      "end_seconds": 1245,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "好きだ。",
+      "title_canonical": "好きだ。",
+      "original_artist": "Little Glee Monster",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_b7f5d268d8",
+      "start_seconds": 1311,
+      "end_seconds": 1485,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "天ノ弱",
+      "title_canonical": "天ノ弱",
+      "original_artist": "164",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_79e7f1c82f",
+      "start_seconds": 1592,
+      "end_seconds": 1790,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "踊",
+      "title_canonical": "踊",
+      "original_artist": "Ado",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_c689159005",
+      "start_seconds": 1890,
+      "end_seconds": 2097,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ロキ",
+      "title_canonical": "ロキ",
+      "original_artist": "みきとP",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_797f1e86ee",
+      "start_seconds": 2270,
+      "end_seconds": 2443,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ヴァンパイア",
+      "title_canonical": "ヴァンパイア",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_292cb7fc45",
+      "start_seconds": 2584,
+      "end_seconds": 2852,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Shout Baby",
+      "title_canonical": "Shout Baby",
+      "original_artist": "緑黄色社会",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_63799ee32e",
+      "start_seconds": 2925,
+      "end_seconds": 3170,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "花の塔",
+      "title_canonical": "花の塔",
+      "original_artist": "さユり",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 248,
+      "title_zh_tw": "歌回開場與觀眾互動",
+      "summary_zh_tw": "向觀眾問候並暖聲準備開唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3175,
+      "end_seconds": 3544,
+      "title_zh_tw": "唱畢雜談與道別",
+      "summary_zh_tw": "感謝觀眾支持並預告下次直播。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "QBLDJyuKdQ0",
+      "title": "【響咲莉歐娜】「22歲不能當魔法少女?」超過年齡就失格?🎤👑【Hololive/ホロライブ/FLOW GLOW/響咲リオナ】 | 渣翻譯Vtuber",
+      "channel_name": "R.P.S. Channel",
+      "published_at": null,
+      "duration_seconds": 112,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w1-b011",
+  "source_generated_at": "2026-12-13T18:18:57Z"
+}

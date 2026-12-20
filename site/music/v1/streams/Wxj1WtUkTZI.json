@@ -1,0 +1,303 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "Wxj1WtUkTZI",
+  "channel_id": "UC1iA6_NT4mtAcIII6ygrvCw",
+  "channel_name": "Todoroki Hajime",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【誕生日カウントダウン】はじめてのお誕生日！！お歌を歌うよ～！！【轟はじめ/ReGLOSS】#hololivedev_is",
+  "published_at": "2024-06-06T18:26:29Z",
+  "duration_seconds": 13603,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "轟はじめ"
+  ],
+  "stream_summary_zh_tw": "轟はじめ舉辦首次生日倒數歌回，在跨入生日零點前後接連獻唱多首新練曲目、前輩原創曲與團體歌曲，並於後半段逐一朗讀粉絲祝福與 Super Chat。",
+  "track_count": 13,
+  "playable_track_count": 13,
+  "talk_chapter_count": 3,
+  "clip_count": 3,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_62ecc1c1dd",
+      "start_seconds": 121,
+      "end_seconds": 368,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "GO! GO! MANIAC",
+      "title_canonical": "GO! GO! MANIAC",
+      "original_artist": "放課後ティータイム",
+      "singers": [
+        "轟はじめ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_b61580d686",
+      "start_seconds": 516,
+      "end_seconds": 700,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "B級",
+      "title_canonical": "B級",
+      "original_artist": "ちゃんみな",
+      "singers": [
+        "轟はじめ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_89b50d28b5",
+      "start_seconds": 769,
+      "end_seconds": 910,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "愛じゃない",
+      "title_canonical": "愛じゃない",
+      "original_artist": "ダズビー",
+      "singers": [
+        "轟はじめ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_9642e59552",
+      "start_seconds": 1055,
+      "end_seconds": 1285,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "別世界",
+      "title_canonical": "別世界",
+      "original_artist": "天音かなた",
+      "singers": [
+        "轟はじめ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_69402374c8",
+      "start_seconds": 1369,
+      "end_seconds": 1575,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ジャンキーナイトタウンオーケストラ",
+      "title_canonical": "ジャンキーナイトタウンオーケストラ",
+      "original_artist": "すりぃ",
+      "singers": [
+        "轟はじめ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_61d021f894",
+      "start_seconds": 1617,
+      "end_seconds": 1795,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "花占い",
+      "title_canonical": "花占い",
+      "original_artist": "Vaundy",
+      "singers": [
+        "轟はじめ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_f8df3a45a1",
+      "start_seconds": 1988,
+      "end_seconds": 2240,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Shiny Smily Story",
+      "title_canonical": "Shiny Smily Story",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "轟はじめ"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "B0pjZkZNySY",
+          "title": "おめでとうのコメントで距離感がわかる?距離感ソムリエはじめ番長【ホロライブ切り抜き/轟はじめ】",
+          "channel_name": "ばんきちゃ【ホロライブ 轟はじめ切り抜き】",
+          "published_at": null,
+          "duration_seconds": 701,
+          "source_start_seconds": 1988,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_702672113d",
+      "start_seconds": 2375,
+      "end_seconds": 2755,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "俺たちの明日",
+      "title_canonical": "俺たちの明日",
+      "original_artist": "エレファントカシマシ",
+      "singers": [
+        "轟はじめ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_c98c80dd83",
+      "start_seconds": 2959,
+      "end_seconds": 3210,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "拍手喝采歌合",
+      "title_canonical": "拍手喝采歌合",
+      "original_artist": "supercell",
+      "singers": [
+        "轟はじめ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_195f0ffeb0",
+      "start_seconds": 3283,
+      "end_seconds": 3530,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "東京フラッシュ",
+      "title_canonical": "東京フラッシュ",
+      "original_artist": "Vaundy",
+      "singers": [
+        "轟はじめ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_6dbeb0d032",
+      "start_seconds": 3653,
+      "end_seconds": 4035,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "少年よ我に帰れ",
+      "title_canonical": "少年よ我に帰れ",
+      "original_artist": "やくしまるえつこメトロオーケストラ",
+      "singers": [
+        "轟はじめ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_9d14188033",
+      "start_seconds": 4194,
+      "end_seconds": 4420,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "怪獣の花唄",
+      "title_canonical": "怪獣の花唄",
+      "original_artist": "Vaundy",
+      "singers": [
+        "轟はじめ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_52ab38a98e",
+      "start_seconds": 4621,
+      "end_seconds": 4820,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シンメトリー",
+      "title_canonical": "シンメトリー",
+      "original_artist": "ReGLOSS",
+      "singers": [
+        "轟はじめ"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 370,
+      "end_seconds": 515,
+      "title_zh_tw": "開場緊張心情與生日倒數",
+      "summary_zh_tw": "分享首次生日直播的緊張心情與耳鳴狀況，並預告即將邁入生日倒數。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1796,
+      "end_seconds": 1987,
+      "title_zh_tw": "迎接6月7日生日零點倒數",
+      "summary_zh_tw": "與觀眾一同倒數迎接生日到來，感謝大家的生日祝福並分享感言。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 4840,
+      "end_seconds": 13535,
+      "title_zh_tw": "Super Chat 感謝與生日感言",
+      "summary_zh_tw": "朗讀大量生日祝福留言與 Super Chat，感謝粉絲的支持與陪伴。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "7nSfrt51LNQ",
+      "title": "誕生日配信で【来なくなったリスナー】について語る番長 #轟はじめ  #ホロライブ #ホロライブ切り抜き #ReGLOSS #リグロス #新人vtuber",
+      "channel_name": "轟はじめ切り抜き【ろきじめ】",
+      "published_at": null,
+      "duration_seconds": 499,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "R6qoHqfzImA",
+      "title": "Chat Can't Stop Trolling Hajime With FUNNY Super Chats...",
+      "channel_name": "Hololive Clips",
+      "published_at": null,
+      "duration_seconds": 245,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w3-b020",
+  "source_generated_at": "2026-12-14T07:30:00Z"
+}

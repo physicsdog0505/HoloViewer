@@ -1,0 +1,173 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "1uOuambEZ-4",
+  "channel_id": "UCFTLzh12_nrtzqBPsTCqenA",
+  "channel_name": "Aki Rosenthal",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【おうち3D】Acoustic Session Live 4th【ホロライブ/アキロゼ】",
+  "published_at": "2020-11-27T15:58:57Z",
+  "duration_seconds": 5523,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Aki Rosenthal",
+    "ASHINO"
+  ],
+  "stream_summary_zh_tw": "亞綺·羅森塔爾第4回居家3D不插電吉他伴奏演唱會，邀請吉他手ASHINO現場伴奏，細膩演繹7首橫跨〈炎〉、〈月光花〉、〈アヴェ・マリア〉與〈夜空ノムコウ〉的曲目。",
+  "track_count": 7,
+  "playable_track_count": 7,
+  "talk_chapter_count": 2,
+  "clip_count": 1,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_f978a508a1",
+      "start_seconds": 771,
+      "end_seconds": 1034,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "炎",
+      "title_canonical": "炎",
+      "original_artist": "LiSA",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": "Acoustic ver.",
+      "clips": [
+        {
+          "clip_video_id": "ciZsQ90mGGc",
+          "title": "Let's learn and practice LISA's Homura with Hololive's Aki Rosenthal! reference link in description",
+          "channel_name": "Vikanya",
+          "published_at": null,
+          "duration_seconds": 506,
+          "source_start_seconds": 771,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_8a5e43cc63",
+      "start_seconds": 1383,
+      "end_seconds": 1618,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "カタオモイ",
+      "title_canonical": "カタオモイ",
+      "original_artist": "Aimer",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": "Acoustic ver.",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_20916d149e",
+      "start_seconds": 2229,
+      "end_seconds": 2512,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "月光花",
+      "title_canonical": "月光花",
+      "original_artist": "Janne Da Arc",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": "Acoustic ver.",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_5dc1d6a038",
+      "start_seconds": 3145,
+      "end_seconds": 3449,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ダイアモンド クレバス",
+      "title_canonical": "ダイアモンド クレバス",
+      "original_artist": "シェリル・ノーム starring May'n",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": "Acoustic ver.",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_d1b3e5eefd",
+      "start_seconds": 3851,
+      "end_seconds": 3974,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アヴェ・マリア",
+      "title_canonical": "Ave Maria",
+      "original_artist": "Franz Schubert",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": "Acoustic ver.",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_45389628d3",
+      "start_seconds": 4307,
+      "end_seconds": 4610,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "フリージア",
+      "title_canonical": "フリージア",
+      "original_artist": "Uru",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": "Acoustic ver.",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_f1e955ed2b",
+      "start_seconds": 4906,
+      "end_seconds": 5218,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夜空ノムコウ",
+      "title_canonical": "夜空ノムコウ",
+      "original_artist": "SMAP",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": "Acoustic ver.",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 768,
+      "title_zh_tw": "開場問候與吉他嘉賓介紹",
+      "summary_zh_tw": "於居家3D舞台向觀眾打招呼，並介紹吉他手ASHINO擔任本場不插電伴奏。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 5220,
+      "end_seconds": 5522,
+      "title_zh_tw": "謝幕感想與收播道別",
+      "summary_zh_tw": "感謝ASHINO與觀眾陪伴完成第4次不插電演唱會並道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b098",
+  "source_generated_at": "2026-12-14T10:50:00Z"
+}

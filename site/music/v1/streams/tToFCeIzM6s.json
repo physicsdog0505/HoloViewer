@@ -1,0 +1,729 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "tToFCeIzM6s",
+  "channel_id": "UCvaTdHTWBGv3MKj3KVqJVCw",
+  "channel_name": "Nekomata Okayu",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【コラボ歌枠】一緒に椎名林檎の曲縛り～～～！🌲🍙【#ミオかゆ/ホロライブ】",
+  "published_at": "2021-10-19T15:15:42Z",
+  "duration_seconds": 6859,
+  "category": "collab_karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Nekomata Okayu",
+    "Ookami Mio"
+  ],
+  "stream_summary_zh_tw": "貓又小粥與大神澪（ミオかゆ）合作的椎名林檎／東京事變專場歌回，兩人輪流獨唱並多首合唱，完整演繹十六首經典曲目，氣氛默契十足。",
+  "track_count": 16,
+  "playable_track_count": 16,
+  "talk_chapter_count": 5,
+  "clip_count": 30,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_6227ae902a",
+      "start_seconds": 337,
+      "end_seconds": 551,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "おとなの掟",
+      "title_canonical": "おとなの掟",
+      "original_artist": "Doughnuts Hole (椎名林檎)",
+      "singers": [
+        "Nekomata Okayu",
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_8c5616a912",
+      "start_seconds": 841,
+      "end_seconds": 994,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "歌舞伎町の女王",
+      "title_canonical": "歌舞伎町の女王",
+      "original_artist": "椎名林檎",
+      "singers": [
+        "Nekomata Okayu",
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_42f78d4ccc",
+      "start_seconds": 1340,
+      "end_seconds": 1505,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "遭難",
+      "title_canonical": "遭難",
+      "original_artist": "東京事変",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_098df8ad67",
+      "start_seconds": 1626,
+      "end_seconds": 1806,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "能動的三分間",
+      "title_canonical": "能動的三分間",
+      "original_artist": "東京事変",
+      "singers": [
+        "Nekomata Okayu"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_ecdb9b0361",
+      "start_seconds": 1961,
+      "end_seconds": 2176,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "本能",
+      "title_canonical": "本能",
+      "original_artist": "椎名林檎",
+      "singers": [
+        "Nekomata Okayu",
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_5c17ba9a6c",
+      "start_seconds": 2492,
+      "end_seconds": 2719,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "女の子は誰でも",
+      "title_canonical": "女の子は誰でも",
+      "original_artist": "東京事変",
+      "singers": [
+        "Nekomata Okayu",
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_a9631e2a57",
+      "start_seconds": 3045,
+      "end_seconds": 3265,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "丸ノ内サディスティック",
+      "title_canonical": "丸ノ内サディスティック",
+      "original_artist": "椎名林檎",
+      "singers": [
+        "Nekomata Okayu",
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_74ae06fd12",
+      "start_seconds": 3476,
+      "end_seconds": 3727,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "罪と罰",
+      "title_canonical": "罪と罰",
+      "original_artist": "椎名林檎",
+      "singers": [
+        "Nekomata Okayu",
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_2830951973",
+      "start_seconds": 3926,
+      "end_seconds": 4100,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "キラーチューン",
+      "title_canonical": "キラーチューン",
+      "original_artist": "東京事変",
+      "singers": [
+        "Nekomata Okayu"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_34777e9fe3",
+      "start_seconds": 4248,
+      "end_seconds": 4473,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "透明人間",
+      "title_canonical": "透明人間",
+      "original_artist": "東京事変",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "fd0ROAwOAPk",
+          "title": "【Hololive】小粥說如果變成透明人想要做的事,偷看YAGOO還有沁音...MIO表示：她會直接給你看吧【貓又小粥/大神澪/沁粥貼貼/貓狗貼貼/OkaKoro/おかころ】",
+          "channel_name": "RainLove雨雨",
+          "published_at": null,
+          "duration_seconds": 165,
+          "source_start_seconds": 4248,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_d9ad49958e",
+      "start_seconds": 4756,
+      "end_seconds": 4967,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "りんごのうた",
+      "title_canonical": "りんごのうた",
+      "original_artist": "椎名林檎",
+      "singers": [
+        "Nekomata Okayu",
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_765c968131",
+      "start_seconds": 5081,
+      "end_seconds": 5320,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ありあまる富",
+      "title_canonical": "ありあまる富",
+      "original_artist": "椎名林檎",
+      "singers": [
+        "Nekomata Okayu",
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_cb9f5a7a79",
+      "start_seconds": 5556,
+      "end_seconds": 5732,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "閃光少女",
+      "title_canonical": "閃光少女",
+      "original_artist": "東京事変",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_4d078ffb22",
+      "start_seconds": 5906,
+      "end_seconds": 6071,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "空が鳴っている",
+      "title_canonical": "空が鳴っている",
+      "original_artist": "東京事変",
+      "singers": [
+        "Nekomata Okayu"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_9c28814fdd",
+      "start_seconds": 6187,
+      "end_seconds": 6404,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "修羅場",
+      "title_canonical": "修羅場",
+      "original_artist": "東京事変",
+      "singers": [
+        "Nekomata Okayu",
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_bbd3a2b5dc",
+      "start_seconds": 6621,
+      "end_seconds": 6827,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "群青日和",
+      "title_canonical": "群青日和",
+      "original_artist": "東京事変",
+      "singers": [
+        "Nekomata Okayu",
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 337,
+      "title_zh_tw": "開場問候與企劃說明",
+      "summary_zh_tw": "兩人開場寒暄並介紹本次椎名林檎與東京事變限定歌回主題。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 994,
+      "end_seconds": 1340,
+      "title_zh_tw": "曲間雜談與互動",
+      "summary_zh_tw": "聊到選曲感想與接下來的獨唱安排。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 2176,
+      "end_seconds": 2492,
+      "title_zh_tw": "中場雜談",
+      "summary_zh_tw": "分享對椎名林檎作品的喜愛並調整歌單順序。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 4473,
+      "end_seconds": 4756,
+      "title_zh_tw": "後半場前休息雜談",
+      "summary_zh_tw": "兩人補充水分並與觀眾互動聊天。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 6827,
+      "end_seconds": 6858,
+      "title_zh_tw": "結尾道別",
+      "summary_zh_tw": "向觀眾感謝收聽並相約下次合作。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "0C1e0BXdDr8",
+      "title": "수라장 - 네코마타 오카유, 오오카미 미오",
+      "channel_name": "라플라스最強伝説🛸💜",
+      "published_at": null,
+      "duration_seconds": 249,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "4VJmWYLQ5Ys",
+      "title": "[ 19 Oct 2021 ] Okayu Holds Sixth Hokage Mio, So Mio Is The Seventh Hokage [ MiOkayu / Eng Subs ]",
+      "channel_name": "Major Arcana #310 Big God Mion",
+      "published_at": null,
+      "duration_seconds": 276,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "5DzO_HPZzNE",
+      "title": "【10月第4週】今週のホロライブセンシティブまとめ【2021年10月17日(日)〜10月23日(土)】",
+      "channel_name": "Vつべの助かる切り抜き",
+      "published_at": null,
+      "duration_seconds": 887,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "5NJyWsFsU1Q",
+      "title": "Okayu Took a Picture of Sexy Mio and Got Tons of Thanks From Mio-fam [Hololive Clip]",
+      "channel_name": "Hololive etc Cuts",
+      "published_at": null,
+      "duration_seconds": 186,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "6yNKi7SLYC4",
+      "title": "Pekora Yelling, Luna Princess Order, Korone doing Her Best, What If Okayu and Mio  Become Invisible",
+      "channel_name": "subartapov",
+      "published_at": null,
+      "duration_seconds": 230,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "AT9TfhG5dYU",
+      "title": "[ 19 Oct 2021 ] Okayu Wants To Cross That Line With Loli Mion [ MiOkayu / Eng Subs ]",
+      "channel_name": "Major Arcana #310 Big God Mion",
+      "published_at": null,
+      "duration_seconds": 210,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Ht6aAZiAh7A",
+      "title": "MiOkayu - Differing Tastes, Similar Tastes",
+      "channel_name": "Pentao ⬠",
+      "published_at": null,
+      "duration_seconds": 257,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ImEjRilE1Tk",
+      "title": "MiOkayu - What would you do if you could turn invisible?",
+      "channel_name": "Pentao ⬠",
+      "published_at": null,
+      "duration_seconds": 283,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "OrJkLE9cFmc",
+      "title": "Гениальность Окаю не знает границ【Hololive RU sub】",
+      "channel_name": "Kusa 【Hololive RU sub】",
+      "published_at": null,
+      "duration_seconds": 190,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "PpcMbw0OtTQ",
+      "title": "小粥直接在直播上公開處刑 Mio覺得超羞恥的性感Mio照【貓又小粥/大神澪】【中文字幕】",
+      "channel_name": "ふみ / Fumi",
+      "published_at": null,
+      "duration_seconds": 81,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "T1C62fK7RRs",
+      "title": "Okayu's plan to deal with loneliness from Mio's absence 【Hololive ENG/JP SUB】",
+      "channel_name": "holo and chill ♪ - VTuber Translations",
+      "published_at": null,
+      "duration_seconds": 156,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "TBB-us1P0KY",
+      "title": "[ 19 Oct 2021 ] Mio Told Okayu About The \"Kenshi\" and \"Genshi\" Thing We Had [ MiOkayu / Eng Subs ]",
+      "channel_name": "Major Arcana #310 Big God Mion",
+      "published_at": null,
+      "duration_seconds": 124,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "WrYxdU5PYNU",
+      "title": "【Hololive】小粥覺得蘿莉MIO可愛,想要更進一步...想要越過那條線!?這倒底是什麼危險發言w【cc字幕修正】【貓又小粥/大神澪】",
+      "channel_name": "RainLove雨雨",
+      "published_at": null,
+      "duration_seconds": 232,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "YoLU_ULz-04",
+      "title": "【10月4週目】今週のホロライブ爆笑シーンまとめ【2021年10月18日〜10月24日/ホロライブ切り抜き】",
+      "channel_name": "ホロライブ速報【切り抜きch】",
+      "published_at": null,
+      "duration_seconds": 1341,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "aTDasBZviMU",
+      "title": "Okayu demonstrates her perfect Cat English [ENG Subbed Hololive]",
+      "channel_name": "owlmi Holo ENG Subs",
+      "published_at": null,
+      "duration_seconds": 227,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "bFNqNxEWz0w",
+      "title": "능동적 3분간 - 사카마타 클로에, 네코마타 오카유, 호시마치 스이세이",
+      "channel_name": "라플라스最強伝説🛸💜",
+      "published_at": null,
+      "duration_seconds": 181,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "d49WJ0y6spE",
+      "title": "【10/19】ホロライブの昨日の見所まとめてみました【夏色まつり・天音かなた・さくらみこ・姫森ルーナ・星街すいせい・猫又おかゆ・ときのそら・兎田ぺこら・戌神ころね・獅白ぼたん/ホロライブ切り抜き】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 825,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "eDPC-rdI8Pw",
+      "title": "【ホロライブ切り抜き】例の画像について説明させられたミオちゃん+実はフブミオ推しのおかゆん【猫又おかゆ/大神ミオ】",
+      "channel_name": "初風",
+      "published_at": null,
+      "duration_seconds": 122,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "fnqgSjzGMto",
+      "title": "Mio, Okayu discuss the difference of crime and judgement using Subaru's sandwich [Hololive/ENG Sub]",
+      "channel_name": "Gundamfinal translator",
+      "published_at": null,
+      "duration_seconds": 140,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "fyE4nLjDm38",
+      "title": "¡Okayu habla sobre el tweet SEXY de Mio! | Hololive en español",
+      "channel_name": "holoducciones — hololive en español [RETIRADO]",
+      "published_at": null,
+      "duration_seconds": 179,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "pT6IazKT_xo",
+      "title": "セクシーミオーン推進委員猫又おかゆ渾身のメス顔ミオしゃ「やめて拡大しないで!!合わせないで!!」【切り抜き/ホロライブ】",
+      "channel_name": "ホロライブこれくしょん",
+      "published_at": null,
+      "duration_seconds": 324,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "qF4unJ2DL0U",
+      "title": "Okayu edits Mio's picture to create \"Perfection\"",
+      "channel_name": "Virtuals Translated",
+      "published_at": null,
+      "duration_seconds": 198,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "rY1Kkqn_-7Q",
+      "title": "[ 19 Oct 2021 ] Okayu Teasing Mio With Sexy Mion Picture  [ MiOkayu / Eng Subs ]",
+      "channel_name": "Major Arcana #310 Big God Mion",
+      "published_at": null,
+      "duration_seconds": 200,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "s2IK_1bzfOg",
+      "title": "せくしーみおーん推進委員長おかゆん、メス顔ミオしゃでミオファを助けるw【ホロライブ切り抜き/猫又おかゆ/大神ミオ】",
+      "channel_name": "ば一ちゃるこれくしょん",
+      "published_at": null,
+      "duration_seconds": 191,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "tFwv_37MvKk",
+      "title": "Okayu talks about Mio's tweet \"Sexy Mio's photo\" [Hololive/Eng sub]",
+      "channel_name": "Sushi Clips",
+      "published_at": null,
+      "duration_seconds": 78,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "u04gBomanCA",
+      "title": "猫又おかゆの『ロリみおーんと一線を超えたい』発言に困惑し思考が追い付かない大神ミオ【ホロライブ 切り抜き ミオかゆ 】",
+      "channel_name": "ホロライブ切り抜き戦士",
+      "published_at": null,
+      "duration_seconds": 196,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "wvLL-f6Ayg8",
+      "title": "最高の仕事をしてミオファから称賛されたセクシーみおーん推進委員会会長・猫又おかゆ、めちゃくちゃ恥ずかしがる大神ミオ【ホロライブ切り抜き】",
+      "channel_name": "ホロライブ速報【切り抜きch】",
+      "published_at": null,
+      "duration_seconds": 297,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "zAv0Ptfk1GA",
+      "title": "沁音跟Mio的髮型很像? 下雙馬尾真的很讚【歌回雜談】【貓又小粥/大神澪 Hololive中譯精華】",
+      "channel_name": "貓科獵肉",
+      "published_at": null,
+      "duration_seconds": 87,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "zztxxpYTGcE",
+      "title": "【ホロライブ切り抜き】ペンライトの代わりにいちご飴を持って、食べながら応援するおかゆん【猫又おかゆ/大神ミオ】",
+      "channel_name": "初風",
+      "published_at": null,
+      "duration_seconds": 126,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b067",
+  "source_generated_at": "2026-12-14T09:10:00Z"
+}

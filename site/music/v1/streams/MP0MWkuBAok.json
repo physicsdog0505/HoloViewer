@@ -1,0 +1,126 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "MP0MWkuBAok",
+  "channel_id": "UCDqI2jOz0weumE8s7paEk6g",
+  "channel_name": "Robocosan",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【復活】ろぼさーただいま～！！オフの話や歌枠を～～！【ロボ子さん /ホロライブ】",
+  "published_at": "2023-08-22T10:35:47Z",
+  "duration_seconds": 5495,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Robocosan"
+  ],
+  "stream_summary_zh_tw": "本場為ロボ子さん回歸雑談兼歌回，在拿掉眼罩並結束九州大分溫泉旅行後與觀眾分享旅途趣事，期間演唱四首歌曲，後半段則回應 Super Chat 並聊到《機戰傭兵 VI》與五週年周邊。",
+  "track_count": 4,
+  "playable_track_count": 4,
+  "talk_chapter_count": 4,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_62b9d99249",
+      "start_seconds": 798,
+      "end_seconds": 1054,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハロ／ハワユ",
+      "title_canonical": "ハロ／ハワユ",
+      "original_artist": "ナノウ",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_ae30dac9cf",
+      "start_seconds": 2090,
+      "end_seconds": 2315,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "again",
+      "title_canonical": "again",
+      "original_artist": "YUI",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_12d7f12fac",
+      "start_seconds": 3325,
+      "end_seconds": 3420,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "メフィスト",
+      "title_canonical": "メフィスト",
+      "original_artist": "女王蜂",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": "1番のみ",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_0c1c7490e8",
+      "start_seconds": 3510,
+      "end_seconds": 3832,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "カナタハルカ",
+      "title_canonical": "カナタハルカ",
+      "original_artist": "RADWIMPS",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 797,
+      "title_zh_tw": "回歸問候與九州大分旅行契機",
+      "summary_zh_tw": "在片頭動畫後向觀眾宣告回歸，分享眼疾康復摘下眼罩、發現國內搭機不需護照便衝動飛往大分旅行的趣事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1055,
+      "end_seconds": 2089,
+      "title_zh_tw": "別府地獄巡禮、野生動物園與導航迷路記",
+      "summary_zh_tw": "細數遭遇雷雨睡過頭、自駕逛野生動物園、買茶香伴手禮與被導航帶到迷路的爆笑經歷。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 2316,
+      "end_seconds": 3324,
+      "title_zh_tw": "溫泉體驗、藏壽司扭蛋與大空スバル靈異趣事",
+      "summary_zh_tw": "聊到淋雨泡露天溫泉、為寶可夢聯名吃藏壽司，以及旅行前與大空スバル聚餐訂位鬧出的幽靈烏龍。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 3833,
+      "end_seconds": 5494,
+      "title_zh_tw": "五週年領帶周邊與 Super Chat 感謝",
+      "summary_zh_tw": "展示五週年周邊反應，聊到《機戰傭兵 VI》發售熱潮與機場按摩椅插曲，並逐一感謝觀眾支持。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b014",
+  "source_generated_at": "2026-12-14T08:50:00Z"
+}

@@ -1,0 +1,444 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "9DaQ-cGieXw",
+  "channel_id": "UCCzUftO8KOVkV4wQG1vkUvg",
+  "channel_name": "Houshou Marine",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌ってみた】アニソン！若者の歌も覚えた！！！！！/singing anime KARAOKE【ホロライブ/宝鐘マリン】",
+  "published_at": "2021-06-30T14:48:45Z",
+  "duration_seconds": 8919,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "partial_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Houshou Marine"
+  ],
+  "stream_summary_zh_tw": "寶鐘瑪琳於 2021 年 6 月 30 日舉辦的動畫歌暨年輕人流行歌歌回，全長近兩小時半。上半場演唱〈ライバル！〉、〈乙女のポリシー〉、〈マトリョシカ〉、〈千本桜〉、〈UNION〉、〈徒花ネクロマンシー〉與〈君の知らない物語〉，期間還穿插可羅助聲線趣味演繹；後半場挑戰〈グッバイ宣言〉、〈ヴァンパイア〉等當時熱門曲目，並接連獻唱〈DESIRE -情熱-〉、〈スクランブル〉、〈冒険でしょでしょ?〉、〈God knows...〉、〈ETERNAL BLAZE〉與〈Suspect〉等經典曲。",
+  "track_count": 15,
+  "playable_track_count": 15,
+  "talk_chapter_count": 2,
+  "clip_count": 12,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_53090f4548",
+      "start_seconds": 370,
+      "end_seconds": 602,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ライバル！",
+      "title_canonical": "ライバル！",
+      "original_artist": "松本梨香",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_6c4c854993",
+      "start_seconds": 700,
+      "end_seconds": 886,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "乙女のポリシー",
+      "title_canonical": "乙女のポリシー",
+      "original_artist": "石田燿子",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_ceef3ed493",
+      "start_seconds": 959,
+      "end_seconds": 1153,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "マトリョシカ",
+      "title_canonical": "マトリョシカ",
+      "original_artist": "ハチ",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_caaa1dac7a",
+      "start_seconds": 1216,
+      "end_seconds": 1444,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "千本桜",
+      "title_canonical": "千本桜",
+      "original_artist": "黒うさP",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_cfb1db384b",
+      "start_seconds": 1899,
+      "end_seconds": 2115,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "UNION",
+      "title_canonical": "UNION",
+      "original_artist": "OxT",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_ec1d7d1a4c",
+      "start_seconds": 2161,
+      "end_seconds": 2424,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "徒花ネクロマンシー",
+      "title_canonical": "徒花ネクロマンシー",
+      "original_artist": "フランシュシュ",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_48050c149b",
+      "start_seconds": 2544,
+      "end_seconds": 2895,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "君の知らない物語",
+      "title_canonical": "君の知らない物語",
+      "original_artist": "supercell",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_ef178c4249",
+      "start_seconds": 3080,
+      "end_seconds": 3244,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "グッバイ宣言",
+      "title_canonical": "グッバイ宣言",
+      "original_artist": "Chinozo",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "dyYF4QIOOY0",
+          "title": "グッバイ宣言/Goodbye Sengen【寶鐘瑪琳/宝鐘マリン】│Vtuber歌回│日文/羅馬字幕/卡拉OK",
+          "channel_name": "御宅やきゅう / 御宅棒球",
+          "published_at": null,
+          "duration_seconds": 181,
+          "source_start_seconds": 3080,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_797f1e86ee",
+      "start_seconds": 3295,
+      "end_seconds": 3542,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ヴァンパイア",
+      "title_canonical": "ヴァンパイア",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_1a08771616",
+      "start_seconds": 3764,
+      "end_seconds": 4041,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "DESIRE -情熱-",
+      "title_canonical": "DESIRE -情熱-",
+      "original_artist": "中森明菜",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_8b07dbca37",
+      "start_seconds": 4222,
+      "end_seconds": 4436,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "スクランブル",
+      "title_canonical": "スクランブル",
+      "original_artist": "堀江由衣 with UNSCANDAL",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_19f0257913",
+      "start_seconds": 4521,
+      "end_seconds": 4833,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "冒険でしょでしょ?",
+      "title_canonical": "冒険でしょでしょ?",
+      "original_artist": "平野綾",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_a0bdcb3e9a",
+      "start_seconds": 4918,
+      "end_seconds": 5152,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "God knows...",
+      "title_canonical": "God knows...",
+      "original_artist": "涼宮ハルヒ (平野綾)",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_77179301cf",
+      "start_seconds": 5269,
+      "end_seconds": 5571,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ETERNAL BLAZE",
+      "title_canonical": "ETERNAL BLAZE",
+      "original_artist": "水樹奈々",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_60a2b6fb87",
+      "start_seconds": 5660,
+      "end_seconds": 5933,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Suspect",
+      "title_canonical": "Suspect",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "22KXao-dtXg",
+          "title": "【Vtuber 歌回半熟】激唱うまぴょい伝説🥱唱到胃食道逆流的船長(寶鐘瑪琳) Hololive",
+          "channel_name": "製樂鯊魚",
+          "published_at": null,
+          "duration_seconds": 276,
+          "source_start_seconds": 5660,
+          "attach_type": "track",
+          "track_index": 15,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "73ATL_PHB0I",
+          "title": "【寶鐘瑪琳】國中時因為這個原因,而被學校男生跟辣妹嘲笑...【hololive中文】 【Vtuber精華】【宝鐘マリン】【Houshou Marin】",
+          "channel_name": "角卷綿羊x赤井心豚牧場",
+          "published_at": null,
+          "duration_seconds": 108,
+          "source_start_seconds": 5660,
+          "attach_type": "track",
+          "track_index": 15,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "AlaF9nNUbBc",
+          "title": "【アニメ声】マリン船長が女子高に行った理由「最初声が苦手だったってぇ?よく言われるw」【切り抜き/ホロライブ】",
+          "channel_name": "ホロライブこれくしょん",
+          "published_at": null,
+          "duration_seconds": 128,
+          "source_start_seconds": 5660,
+          "attach_type": "track",
+          "track_index": 15,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "EOEPRTPTi3g",
+          "title": "秒針を噛むがアンパンマンマーチに聴こえるオジサンリスナー【宝瞳マリン】【ホロライブ切り抜き】【歌ってみた】",
+          "channel_name": "切り抜キング",
+          "published_at": null,
+          "duration_seconds": 72,
+          "source_start_seconds": 5660,
+          "attach_type": "track",
+          "track_index": 15,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "RLW07L-6gF8",
+          "title": "[Eng Sub] Marine was bullied by boys in junior high school because of her voice [Hololive]",
+          "channel_name": "Vtuber Collection",
+          "published_at": null,
+          "duration_seconds": 112,
+          "source_start_seconds": 5660,
+          "attach_type": "track",
+          "track_index": 15,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "UFVg9uf_vWo",
+          "title": "【ホロライブ】○○がキモイと言われ続けて女子高に行くハメになったマリン船長【ホロライブ/宝鐘マリン/切り抜き】",
+          "channel_name": "動画投稿終了します",
+          "published_at": null,
+          "duration_seconds": 97,
+          "source_start_seconds": 5660,
+          "attach_type": "track",
+          "track_index": 15,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "V4D06FZ5B_U",
+          "title": "歌で声が低くなりがちな船長に、痛烈な一言を出すリスナー【宝瞳マリン】【ホロライブ切り抜き】【歌ってみた】",
+          "channel_name": "切り抜キング",
+          "published_at": null,
+          "duration_seconds": 69,
+          "source_start_seconds": 5660,
+          "attach_type": "track",
+          "track_index": 15,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "ZE_etkr7l-Q",
+          "title": "Marine is very good at motivating people to quit their jobs [Hololive]",
+          "channel_name": "ShabbySubz",
+          "published_at": null,
+          "duration_seconds": 208,
+          "source_start_seconds": 5660,
+          "attach_type": "track",
+          "track_index": 15,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "_mVWUlVZTkI",
+          "title": "特徴的な声が原因で中学時代イジメられたこと話すマリン船長【ホロライブ切り抜き】",
+          "channel_name": "ホロライブ切り抜き【Marine Times】",
+          "published_at": null,
+          "duration_seconds": 115,
+          "source_start_seconds": 5660,
+          "attach_type": "track",
+          "track_index": 15,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "dh99tRGNisE",
+          "title": "壮絶な理由で女子校に進学したマリン船長【宝鐘マリン/ホロライブ切り抜き】",
+          "channel_name": "毎日マリン!![宝鐘マリン切り抜き]",
+          "published_at": null,
+          "duration_seconds": 178,
+          "source_start_seconds": 5660,
+          "attach_type": "track",
+          "track_index": 15,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "xe6QF2ThGP4",
+          "title": "Ayame's Request for Clippers【ENG Sub】【Nakiri Ayame/Hololive】",
+          "channel_name": "Holo Master",
+          "published_at": null,
+          "duration_seconds": 137,
+          "source_start_seconds": 5660,
+          "attach_type": "track",
+          "track_index": 15,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 370,
+      "title_zh_tw": "開場問候與歌單預告",
+      "summary_zh_tw": "向觀眾打招呼，分享自己為了這次歌回努力練習近期年輕人流行歌的心情。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 5933,
+      "end_seconds": 8918,
+      "title_zh_tw": "讀超級留言與清唱互動",
+      "summary_zh_tw": "歌唱環節結束後進入長時間的超級留言感謝與雜談，期間偶爾穿插簡短清唱片段並向觀眾道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b077",
+  "source_generated_at": "2026-12-14T09:50:00Z"
+}

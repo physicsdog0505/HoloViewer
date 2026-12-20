@@ -1,0 +1,363 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "3poEDEicsIA",
+  "channel_id": "UCt9H_RpQzhxzlyBxFqrdHqA",
+  "channel_name": "Fuwawa Abyssgard / Mococo Abyssgard",
+  "group": "EN",
+  "member_status": "active",
+  "title": "【FUWAMOCO ROCK N' RAWR PARTY】we're here because you're by our side ♪ #FWMCbeats 【ホロ曲縛り】",
+  "published_at": "2024-08-21T03:09:25Z",
+  "duration_seconds": 7594,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "partial_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "FUWAMOCO"
+  ],
+  "stream_summary_zh_tw": "FUWAMOCO 舉辦的 hololive 歌曲限定「ROCK N' RAWR PARTY」歌回，演唱了多首 hololive EN 與本家團體及成員原創曲。",
+  "track_count": 7,
+  "playable_track_count": 7,
+  "talk_chapter_count": 0,
+  "clip_count": 17,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_a704b6bfe4",
+      "start_seconds": 521,
+      "end_seconds": 720,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ChikuTaku",
+      "title_canonical": "ChikuTaku",
+      "original_artist": "Watson Amelia",
+      "singers": [
+        "FUWAMOCO"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_e03abe33e2",
+      "start_seconds": 1831,
+      "end_seconds": 2040,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Sirens",
+      "title_canonical": "Sirens",
+      "original_artist": "hololive English -Advent-",
+      "singers": [
+        "FUWAMOCO"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_def19e3860",
+      "start_seconds": 2271,
+      "end_seconds": 2508,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "アバンチュール♡ホリック",
+      "title_canonical": "アバンチュール♡ホリック",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "FUWAMOCO"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_1aa47a8f60",
+      "start_seconds": 2718,
+      "end_seconds": 2977,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Our Bright Parade (English ver.)",
+      "title_canonical": "Our Bright Parade",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "FUWAMOCO"
+      ],
+      "version_note": "English ver.",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_a0412ab671",
+      "start_seconds": 3556,
+      "end_seconds": 3822,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "#あくあ色ぱれっと (English ver.)",
+      "title_canonical": "#あくあ色ぱれっと",
+      "original_artist": "湊あくあ",
+      "singers": [
+        "FUWAMOCO"
+      ],
+      "version_note": "English ver.",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_ffbc78b992",
+      "start_seconds": 4500,
+      "end_seconds": 4720,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Born to Be \"BAU\"DOL!!",
+      "title_canonical": "Born to Be \"BAU\"DOL!!",
+      "original_artist": "FUWAMOCO",
+      "singers": [
+        "FUWAMOCO"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_c44bed3f91",
+      "start_seconds": 4860,
+      "end_seconds": 5061,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Breaking Dimensions",
+      "title_canonical": "Breaking Dimensions",
+      "original_artist": "hololive English",
+      "singers": [
+        "FUWAMOCO"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [],
+  "clips": [
+    {
+      "clip_video_id": "0CtYUyW1QlI",
+      "title": "【lyrics】Our Bright Parade English ver.・hololive IDOL PROJECT【FUWAMOCO/stream(2024/8/20)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 264,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "D2efvDNQxbM",
+      "title": "【English lyrics】Born to be \"BAU\"DOL☆★・FUWAMOCO【FUWAMOCO/stream(2024/8/20)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 214,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "EW0tljxp0rY",
+      "title": "【lyrics】Breaking Dimensions・hololive English【FUWAMOCO/stream(2024/8/20)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 198,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "GQgK60eZRys",
+      "title": "Mococo's Idea That BROKE Chat's Mind 【FUWAMOCO / HololiveEN】",
+      "channel_name": "Sashimi Clips",
+      "published_at": null,
+      "duration_seconds": 77,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "HWnzft2Osvs",
+      "title": "3Dコラボ中にビブーに蹴りを入れてしまったと話すフワワ【ホロライブ切り抜き/FUWAMOCO/フワモコ】",
+      "channel_name": "たー【ホロライブわいわい切り抜きch】",
+      "published_at": null,
+      "duration_seconds": 117,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "L7ReoVv2SsY",
+      "title": "【Romaji lyrics】海想列車(Kaisouressha)・湊あくあ(MinatoAqua)【FUWAMOCO/stream(2024/8/20)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 248,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "NnSSmnoHTd8",
+      "title": "【lyrics】Chiku Taku・Amelia Watson【FUWAMOCO/stream(2024/8/20)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 209,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "TPKPh2syfNI",
+      "title": "Not only did Fuwawa punch Mococo, but she also kicked Biboo multiple times IRL",
+      "channel_name": "Reivus ch. 【FWMC Clips】",
+      "published_at": null,
+      "duration_seconds": 106,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Y8NhrX87IAE",
+      "title": "Biboo是降臨組3D最大苦主?表演時一直被雙子撞到,腿最短卻需要跑最遠w【FUWAMOCO/Koseki Bijou】【hololive-EN】【中英字幕】",
+      "channel_name": "DD烤肉MAN",
+      "published_at": null,
+      "duration_seconds": 222,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "_OXqXdocmDI",
+      "title": "【Romaji lyrics】アバンチュール♡ホリック(Aventure♡Holic)・hololive IDOL PROJECT【FUWAMOCO/stream(2024/8/20)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 194,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "bmR6XDgaoSU",
+      "title": "【lyrics】aqua iro palette・湊あくあ(minato aqua)【FUWAMOCO/stream(2024/8/20)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 271,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "lLQo7SR9TU8",
+      "title": "【Romaji lyrics】あくたんのこと好きすぎ☆ソング・湊あくあ(minato aqua)【FUWAMOCO/stream(2024/8/20)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 291,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "pDCgnVW5_HA",
+      "title": "Mococo promises she won't cry on stage! [FuwaMoco/Advent] [EngSub]",
+      "channel_name": "Yabaii Ch.",
+      "published_at": null,
+      "duration_seconds": 184,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "qSQTUhMdD5c",
+      "title": "Fuwawa is too dangerous for Biboo [FuwaMoco/Advent] [EngSub]",
+      "channel_name": "Yabaii Ch.",
+      "published_at": null,
+      "duration_seconds": 149,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "uuDwhJta42Y",
+      "title": "【Romaji lyrics】瞬間ハートビート(Shunkan Heartbeat)・ReGLOSS【FUWAMOCO/stream(2024/8/20)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 209,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "vVXruuBGXz0",
+      "title": "【Romaji lyrics】キラメキライダー☆(kirameki rider)・hololive IDOL PROJECT【FUWAMOCO/stream(2024/8/20)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 286,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "wS0iDo33vS4",
+      "title": "【lyrics】Sirens・hololive English -Advent-【FUWAMOCO/stream(2024/8/20)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 198,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w3-b012",
+  "source_generated_at": "2026-12-14T04:26:00Z"
+}

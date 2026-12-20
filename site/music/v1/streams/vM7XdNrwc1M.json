@@ -1,0 +1,347 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "vM7XdNrwc1M",
+  "channel_id": "UCvInZx9h3jC2JzsIzoOebWg",
+  "channel_name": "Shiranui Flare",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】楽しく歌って告知もする🎤 singing stream【不知火フレア/ホロライブ】",
+  "published_at": "2022-08-05T14:23:19Z",
+  "duration_seconds": 4536,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "不知火フレア"
+  ],
+  "stream_summary_zh_tw": "不知火フレア歌回暨重大告知實況，全場共演唱 12 首包含經典動畫歌、J-POP 與安可曲的曲目，並於後段正式公布三週年紀念 3D LIVE「SKYSONAR」與三期生猜謎企劃消息。",
+  "track_count": 12,
+  "playable_track_count": 12,
+  "talk_chapter_count": 4,
+  "clip_count": 7,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_1c615fcb2b",
+      "start_seconds": 431,
+      "end_seconds": 691,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "島人ぬ宝",
+      "title_canonical": "島人ぬ宝",
+      "original_artist": "BEGIN",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_3b99d5f311",
+      "start_seconds": 800,
+      "end_seconds": 982,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "StaRt",
+      "title_canonical": "StaRt",
+      "original_artist": "Mrs. GREEN APPLE",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_5a2c63ecbb",
+      "start_seconds": 1073,
+      "end_seconds": 1321,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "夜に駆ける",
+      "title_canonical": "夜に駆ける",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_e863f53ebc",
+      "start_seconds": 1373,
+      "end_seconds": 1615,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ほうき雲",
+      "title_canonical": "ほうき雲",
+      "original_artist": "RYTHEM",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_aa2313e0c9",
+      "start_seconds": 1738,
+      "end_seconds": 1877,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "FALCO -ファルコ-",
+      "title_canonical": "FALCO -ファルコ-",
+      "original_artist": "島谷ひとみ",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_0c8b8c720c",
+      "start_seconds": 1938,
+      "end_seconds": 2130,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Northern lights",
+      "title_canonical": "Northern lights",
+      "original_artist": "林原めぐみ",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_34151fd1a2",
+      "start_seconds": 2180,
+      "end_seconds": 2428,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "チェリー",
+      "title_canonical": "チェリー",
+      "original_artist": "スピッツ",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_bd4bbad62e",
+      "start_seconds": 2470,
+      "end_seconds": 2738,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "あったかいんだからぁ♪",
+      "title_canonical": "あったかいんだからぁ♪",
+      "original_artist": "クマムシ",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_e9f3d57d71",
+      "start_seconds": 2830,
+      "end_seconds": 3104,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Always",
+      "title_canonical": "Always",
+      "original_artist": "西野カナ",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_f8b5aa6e41",
+      "start_seconds": 3176,
+      "end_seconds": 3395,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "マリーゴールド",
+      "title_canonical": "マリーゴールド",
+      "original_artist": "あいみょん",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_27119029de",
+      "start_seconds": 3938,
+      "end_seconds": 4168,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "恋におちたら",
+      "title_canonical": "恋におちたら",
+      "original_artist": "Crystal Kay",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": "安可曲",
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_3c2f1470b1",
+      "start_seconds": 4215,
+      "end_seconds": 4421,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "<ハジマリ>のChronicle",
+      "title_canonical": "<ハジマリ>のChronicle",
+      "original_artist": "Sound Horizon",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": "安可曲",
+      "clips": [
+        {
+          "clip_video_id": "i97jpfHm1sw",
+          "title": "Sound Horizon - <ハジマリ>のChronicle  芙蕾雅的歌聲真的讓烤肉MAN直接起飛...又戀愛了 【不知火フレア/不知火芙蕾雅】",
+          "channel_name": "星火(セイカ) Clip",
+          "published_at": null,
+          "duration_seconds": 61,
+          "source_start_seconds": 4215,
+          "attach_type": "track",
+          "track_index": 12,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 21,
+      "end_seconds": 215,
+      "title_zh_tw": "開場動畫",
+      "summary_zh_tw": "播放原創曲「全力ジャンピング！」開場動畫。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 219,
+      "end_seconds": 425,
+      "title_zh_tw": "開場問候",
+      "summary_zh_tw": "與觀眾打招呼並預告本場將有告知事項。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 3421,
+      "end_seconds": 3885,
+      "title_zh_tw": "重大告知：三週年 3D LIVE 與三期生企劃",
+      "summary_zh_tw": "預告三期生猜謎節目企劃，並正式宣布 8 月 7 日舉辦三週年 3D 紀念 LIVE「SKYSONAR」。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 4421,
+      "end_seconds": 4535,
+      "title_zh_tw": "結尾問候",
+      "summary_zh_tw": "感謝觀眾收聽並以招牌口號作結。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "9DwYkm7XfQA",
+      "title": "【ホロライブ切り抜き】エルフレの期待感高まる3周年記念ライブ告知をするフレアちゃん【不知火フレア】",
+      "channel_name": "ERAN",
+      "published_at": null,
+      "duration_seconds": 140,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "VVkzm9D15oc",
+      "title": "ぺこら200万人達成配信を語るノエルフレアわためルイ姉の反応まとめ【兎田ぺこら/白銀ノエル/不知火フレア/角巻わため/鷹嶺ルイ/ホロライブ 切り抜き】",
+      "channel_name": "ホロりんご",
+      "published_at": null,
+      "duration_seconds": 256,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "dPugosamHCY",
+      "title": "大体!!週刊不知火フレア(7月31日~8月6) 【不知火フレア】",
+      "channel_name": "しゃぼんへっど【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 516,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "fqPglLe96Nk",
+      "title": "最了解芙蕾雅的是誰? 當然會是諾艾爾了吧... 應該吧??【Hololive中文精華】【不知火芙蕾雅】",
+      "channel_name": "野生的全熟肉G / 野生のこんがり肉G",
+      "published_at": null,
+      "duration_seconds": 80,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "fuhggwmY5Rs",
+      "title": "【ノエフレ】ノエフレの絆でノエルがわかりて1位になってくてると信じてるフレア【ホロライブ切り抜き/不知火フレア】",
+      "channel_name": "週末の3期生切り抜きch",
+      "published_at": null,
+      "duration_seconds": 64,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "xuqgzsitm7o",
+      "title": "フレアのわかりてになる為に全てを捧げるノエル団長",
+      "channel_name": "ホロライブ切り抜き ホロキリ!",
+      "published_at": null,
+      "duration_seconds": 88,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b041",
+  "source_generated_at": "2026-12-14T08:07:00Z"
+}

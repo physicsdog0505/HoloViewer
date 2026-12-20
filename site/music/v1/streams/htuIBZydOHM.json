@@ -1,0 +1,464 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "htuIBZydOHM",
+  "channel_id": "UCqm3BQLlJfvkTsX_hvm0UmA",
+  "channel_name": "Tsunomaki Watame",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】第１１１回！わためぇ Night Fever!!【角巻わため/ホロライブ４期生】",
+  "published_at": "2023-10-21T18:00:03Z",
+  "duration_seconds": 16665,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Tsunomaki Watame"
+  ],
+  "stream_summary_zh_tw": "角卷綿芽第 111 回「わためぇ Night Fever!!」歌回，前半段與安可共熱唱 12 首動畫、Vocaloid、J-POP 與原創歌曲，中後段與觀眾閒聊《航海王》、《潛龍諜影》等話題並進行長時間的 Super Chat 感謝。",
+  "track_count": 12,
+  "playable_track_count": 12,
+  "talk_chapter_count": 4,
+  "clip_count": 16,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_be9132c6fa",
+      "start_seconds": 708,
+      "end_seconds": 956,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "残酷な天使のテーゼ",
+      "title_canonical": "残酷な天使のテーゼ",
+      "original_artist": "高橋洋子",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_431be08bd6",
+      "start_seconds": 1070,
+      "end_seconds": 1258,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "学園天国",
+      "title_canonical": "学園天国",
+      "original_artist": "フィンガー5",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_7ad6384a43",
+      "start_seconds": 1485,
+      "end_seconds": 1710,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "バラライカ",
+      "title_canonical": "バラライカ",
+      "original_artist": "月島きらり starring 久住小春",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_311efe26c7",
+      "start_seconds": 1920,
+      "end_seconds": 2148,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "パンダヒーロー",
+      "title_canonical": "パンダヒーロー",
+      "original_artist": "ハチ feat. GUMI",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_33255cfb0a",
+      "start_seconds": 2230,
+      "end_seconds": 2432,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "オトナブルー",
+      "title_canonical": "オトナブルー",
+      "original_artist": "新しい学校のリーダーズ",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_78f1a18a54",
+      "start_seconds": 2570,
+      "end_seconds": 2810,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "だってアタシのヒーロー。",
+      "title_canonical": "だってアタシのヒーロー。",
+      "original_artist": "LiSA",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_e2d00789b8",
+      "start_seconds": 3010,
+      "end_seconds": 3268,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Crazy Party Night ～ぱんぷきんの逆襲～",
+      "title_canonical": "Crazy Party Night ～ぱんぷきんの逆襲～",
+      "original_artist": "きゃりーぱみゅぱみゅ",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_c48bcd82c8",
+      "start_seconds": 3465,
+      "end_seconds": 3806,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "嘆きのロザリオ",
+      "title_canonical": "嘆きのロザリオ",
+      "original_artist": "JAM Project",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_646b7a3d51",
+      "start_seconds": 4158,
+      "end_seconds": 4455,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "サボテン",
+      "title_canonical": "サボテン",
+      "original_artist": "ポルノグラフィティ",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_133ed9c3e1",
+      "start_seconds": 5450,
+      "end_seconds": 5638,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "廻る空うさぎ",
+      "title_canonical": "廻る空うさぎ",
+      "original_artist": "Orangestar feat. 初音ミク",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "Encore",
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_9bb264d30c",
+      "start_seconds": 5752,
+      "end_seconds": 6022,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Mayday, Mayday",
+      "title_canonical": "Mayday, Mayday",
+      "original_artist": "角巻わため",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "Encore",
+      "clips": [
+        {
+          "clip_video_id": "-ogYAUQodfA",
+          "title": "綿芽對死神跟《潛龍諜影》的新合作曲讚嘆不已【角巻わため/角卷綿芽】KK十字A",
+          "channel_name": "KK十字A",
+          "published_at": null,
+          "duration_seconds": 73,
+          "source_start_seconds": 5752,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "R6BKaulnh3g",
+          "title": "於是綿芽也變得想玩《潛龍諜影》了...但這遊戲時長恐怕不是綿友們扛得住的(並沒有)【角巻わため/角卷綿芽】KK十字A",
+          "channel_name": "KK十字A",
+          "published_at": null,
+          "duration_seconds": 93,
+          "source_start_seconds": 5752,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "RyQH2s2rLBU",
+          "title": "謎掛けの答えに対して笑顔になるわため【ホロライブ切り抜き/角巻わため】",
+          "channel_name": "【めろん】🍈わためにちょっとお時間下さい🐏【ホロライブ切り抜き】",
+          "published_at": null,
+          "duration_seconds": 81,
+          "source_start_seconds": 5752,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "X8jrzgCBxgQ",
+          "title": "【角巻わため】運転うまい鉄道の不穏なスパチャに不思議がるわため【ホロライブ切り抜き】",
+          "channel_name": "わための研究室",
+          "published_at": null,
+          "duration_seconds": 376,
+          "source_start_seconds": 5752,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "Y5smBqqaekk",
+          "title": "視聴者のとあるコメントを読んだ時のわための反応【角巻わため/ホロライブ切り抜き】#Shorts #hololive #vtuber #ホロライブ切り抜き",
+          "channel_name": "わための研究室",
+          "published_at": null,
+          "duration_seconds": 11,
+          "source_start_seconds": 5752,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "Z_A38jBDa4g",
+          "title": "雙子來看綿芽直播?!綿芽興奮到直接BAU動了w【角巻わため】【角卷綿芽】【Vtuber中文翻譯】",
+          "channel_name": "タク-ふーみ專門店",
+          "published_at": null,
+          "duration_seconds": 85,
+          "source_start_seconds": 5752,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "_S4tnjhTffQ",
+          "title": "綿友們好奇怪喔 為什麼ED放對了還要生氣啊 綿芽不知道~【角巻わため】【角卷綿芽】【hololive中文】【Vtuber精華】",
+          "channel_name": "角卷Hippo",
+          "published_at": null,
+          "duration_seconds": 138,
+          "source_start_seconds": 5752,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "a3esPl1nqP0",
+          "title": "現役運転手さんからのコメントに思わずドキッとするわため【ホロライブ切り抜き/角巻わため】",
+          "channel_name": "【めろん】🍈わためにちょっとお時間下さい🐏【ホロライブ切り抜き】",
+          "published_at": null,
+          "duration_seconds": 76,
+          "source_start_seconds": 5752,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "b_I8FLwR6sw",
+          "title": "わためのどこが変わったのか見比べてみよう!【ホロライブ切り抜き/角巻わため】",
+          "channel_name": "【めろん】🍈わためにちょっとお時間下さい🐏【ホロライブ切り抜き】",
+          "published_at": null,
+          "duration_seconds": 769,
+          "source_start_seconds": 5752,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "lLZA21RdHyc",
+          "title": "綿芽居然把WNF的片尾放對了!? 綿友們看了感到失望(◞‸◟)【角巻わため】【角卷綿芽】【Vtuber中文翻譯】【Vtuber精華】【hololive中文】",
+          "channel_name": "萌毒的廢片專門店",
+          "published_at": null,
+          "duration_seconds": 289,
+          "source_start_seconds": 5752,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "sttFpKTc-tM",
+          "title": "怒涛の展開に大喜びし生活の中心がワンピースになり始める角巻わためw 感想まとめ【ホロライブ/切り抜き/ONE PIECE】",
+          "channel_name": "VTuber速報",
+          "published_at": null,
+          "duration_seconds": 369,
+          "source_start_seconds": 5752,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_3fafcbbf7d",
+      "start_seconds": 6323,
+      "end_seconds": 6595,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "オドループ",
+      "title_canonical": "オドループ",
+      "original_artist": "フレデリック",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "Encore",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 240,
+      "end_seconds": 708,
+      "title_zh_tw": "第 111 回開場與近況問候",
+      "summary_zh_tw": "確認網路與延遲設定，並驚喜發現 FUWAMOCO 在聊天室留言互動。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 4455,
+      "end_seconds": 5450,
+      "title_zh_tw": "換裝與安可點歌時間",
+      "summary_zh_tw": "換上黑色服裝與手持麥克風，與觀眾投票選出 3 首安可曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 6595,
+      "end_seconds": 7285,
+      "title_zh_tw": "截圖時間與 11 月告知預告",
+      "summary_zh_tw": "換裝讓觀眾拍紀念截圖，並預告 11 月與 12 月將有許多好消息。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 7285,
+      "end_seconds": 16664,
+      "title_zh_tw": "雜談與 Super Chat 感謝",
+      "summary_zh_tw": "分享《航海王》推進城篇心得與對《潛龍諜影》的興趣，並朗讀大量 Super Chat。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "263Za_JqocE",
+      "title": "【バラライカ Balalaika】 綿芽的9倍快樂!!【角巻わため】【角卷綿芽】【Vtuber中文翻譯】【Vtuber精華】【hololive中文】",
+      "channel_name": "萌毒的廢片專門店",
+      "published_at": null,
+      "duration_seconds": 222,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "7X3Ka-PL2Cs",
+      "title": "Что ФУВАМОКО думают о музыке Ватаме, и что-что там про вакипай? [Hololive RU SUB / FUWAMOCO]",
+      "channel_name": "Munpin Ch.",
+      "published_at": null,
+      "duration_seconds": 152,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "JR6ehaCelK0",
+      "title": "Watame's Reaction To Calli's New Song Collab With Metal Gear Solid 【ENG Sub Hololive】",
+      "channel_name": "holoyume - ホロ夢",
+      "published_at": null,
+      "duration_seconds": 64,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "YSUVquYhtc4",
+      "title": "FuwaMoco Made Watame Go \"Bau Bau\" and Gets Invited To Collab...【Hololive】",
+      "channel_name": "Vtube Tengoku",
+      "published_at": null,
+      "duration_seconds": 100,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "gNYTwcx6cKc",
+      "title": "*Watame Hears Calli's Metal Gear Song Collab*【Hololive】",
+      "channel_name": "Vtube Tengoku",
+      "published_at": null,
+      "duration_seconds": 88,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "r-b010",
+  "source_generated_at": "2026-12-14T08:00:00Z"
+}

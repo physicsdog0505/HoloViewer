@@ -1,0 +1,222 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "P6fyO4b5GKM",
+  "channel_id": "UCs9_O1tRPMQTHQ-N_L6FU2g",
+  "channel_name": "Takane Lui",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【 縦型歌枠】うたうぞおおおおおおおおお【鷹嶺ルイ/ホロライブ】",
+  "published_at": "2023-12-22T11:28:43Z",
+  "duration_seconds": 8374,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Takane Lui"
+  ],
+  "stream_summary_zh_tw": "本場為鷹嶺ルイ衝刺年底 85 萬訂閱目標的直式歌回，演唱了〈馬と鹿〉、〈シャルル〉、〈Everything〉、〈君の好きなうた〉、〈恋愛写真〉、〈W/X/Y〉、〈カメレオン〉與〈三日月〉等 9 首曲目（含挑戰高音〈ゲレンデがとけるほど恋したい〉第一段），後半並進行長達一小時的超級留言感謝與會員限定《小鬼當家》同時視聽預告。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 6,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_262b368b7d",
+      "start_seconds": 292,
+      "end_seconds": 596,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "馬と鹿",
+      "title_canonical": "馬と鹿",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Takane Lui"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_7c72d765e9",
+      "start_seconds": 1021,
+      "end_seconds": 1285,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シャルル",
+      "title_canonical": "シャルル",
+      "original_artist": "バルーン",
+      "singers": [
+        "Takane Lui"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_a400f0d541",
+      "start_seconds": 1706,
+      "end_seconds": 2132,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Everything",
+      "title_canonical": "Everything",
+      "original_artist": "MISIA",
+      "singers": [
+        "Takane Lui"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_979b45aba2",
+      "start_seconds": 2627,
+      "end_seconds": 2918,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "君の好きなうた",
+      "title_canonical": "君の好きなうた",
+      "original_artist": "UVERworld",
+      "singers": [
+        "Takane Lui"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_db77a791f5",
+      "start_seconds": 3105,
+      "end_seconds": 3236,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ゲレンデがとけるほど恋したい",
+      "title_canonical": "ゲレンデがとけるほど恋したい",
+      "original_artist": "広瀬香美",
+      "singers": [
+        "Takane Lui"
+      ],
+      "version_note": "僅唱第一段（因音域過高放棄）",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_9e95d90140",
+      "start_seconds": 3245,
+      "end_seconds": 3562,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "恋愛写真",
+      "title_canonical": "恋愛写真",
+      "original_artist": "大塚愛",
+      "singers": [
+        "Takane Lui"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_98e97da964",
+      "start_seconds": 3716,
+      "end_seconds": 4004,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "W/X/Y",
+      "title_canonical": "W/X/Y",
+      "original_artist": "Tani Yuuki",
+      "singers": [
+        "Takane Lui"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_9674fa3812",
+      "start_seconds": 4042,
+      "end_seconds": 4258,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "カメレオン",
+      "title_canonical": "カメレオン",
+      "original_artist": "King Gnu",
+      "singers": [
+        "Takane Lui"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_276c6f640f",
+      "start_seconds": 4406,
+      "end_seconds": 4712,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "三日月",
+      "title_canonical": "三日月",
+      "original_artist": "絢香",
+      "singers": [
+        "Takane Lui"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 292,
+      "title_zh_tw": "開場問候與 85 萬訂閱目標",
+      "summary_zh_tw": "含著喉糖開場問候，談及前晚玩恐怖遊戲的心得與剛睡醒開嗓的狀態，並宣布距離年底 85 萬訂閱目標還差 1.2 萬人。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 596,
+      "end_seconds": 1021,
+      "title_zh_tw": "直式配信見聞與《水行俠》試映會感想",
+      "summary_zh_tw": "詢問觀眾是否從 Shorts 動態牆點進來，並分享前一天去觀看《水行俠 失落王國》試映會時對蟲類場景的趣事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1285,
+      "end_seconds": 1706,
+      "title_zh_tw": "最推宝鐘マリン與新年返鄉計畫",
+      "summary_zh_tw": "聊到私下和宝鐘マリン互動的趣事、新年預定實況《特魯尼克大冒險》，以及計畫一月第二週才回老家並帶蜂蜜酒孝親。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2132,
+      "end_seconds": 2627,
+      "title_zh_tw": "鮭魚卵冷凍話題與ホロ壽司周邊",
+      "summary_zh_tw": "聊到與母親討論跨年不回家的對話、冷凍鮭魚卵趣事，以及自己作為壽司店千金終於推出ホロ壽司周邊。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 3562,
+      "end_seconds": 3716,
+      "title_zh_tw": "電影《現在，只想愛你》感想與點歌",
+      "summary_zh_tw": "分享非常喜歡〈恋愛写真〉所屬電影《現在，只想愛你》甚至買了 DVD 收藏，接著受理觀眾點歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 4712,
+      "end_seconds": 8374,
+      "title_zh_tw": "超級留言感謝與會員電影預告",
+      "summary_zh_tw": "讀念前一天與恐怖遊戲實況的超級留言、分享對アキロゼ前輩在 GTA 中擔任 Boss 的喜愛、現場展示音域與回應英文求婚留言，最後在達成 84 萬訂閱的感謝中預告晚間會員限定《小鬼當家》同時視聽。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b006",
+  "source_generated_at": "2026-12-14T06:00:00Z"
+}

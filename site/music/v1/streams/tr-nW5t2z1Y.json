@@ -1,0 +1,182 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "tr-nW5t2z1Y",
+  "channel_id": "UCp6993wxpyDPHUpavwDFqgg",
+  "channel_name": "Tokino Sora",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【そらポル歌枠】ポルカおらぬ？待ちつつ歌う？【ホロライブ/ときのそら/尾丸ポルカ】",
+  "published_at": "2024-09-24T12:23:22Z",
+  "duration_seconds": 7862,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "ときのそら",
+    "尾丸ポルカ"
+  ],
+  "stream_summary_zh_tw": "時乃空與尾丸波爾卡的線下聯動歌回直播，開場時乃空先獨唱等待，之後兩人接連合唱〈ロキ〉、〈紅蓮華〉、〈ファンサ〉與安可曲〈ETERNAL BLAZE〉等共 8 首歌曲。",
+  "track_count": 8,
+  "playable_track_count": 8,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_549d2ab4da",
+      "start_seconds": 940,
+      "end_seconds": 1150,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ラッキーセブンスホイッスル",
+      "title_canonical": "ラッキーセブンスホイッスル",
+      "original_artist": "ときのそら",
+      "singers": [
+        "ときのそら"
+      ],
+      "version_note": "待機ソロ",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_c689159005",
+      "start_seconds": 3600,
+      "end_seconds": 3804,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ロキ",
+      "title_canonical": "ロキ",
+      "original_artist": "みきとP",
+      "singers": [
+        "ときのそら",
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_d373078507",
+      "start_seconds": 4014,
+      "end_seconds": 4204,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "かもめが翔んだ日",
+      "title_canonical": "かもめが翔んだ日",
+      "original_artist": "渡辺真知子",
+      "singers": [
+        "ときのそら",
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_067d734d7e",
+      "start_seconds": 4370,
+      "end_seconds": 4543,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "テオ",
+      "title_canonical": "テオ",
+      "original_artist": "Omoi",
+      "singers": [
+        "ときのそら",
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_22fc6f3a05",
+      "start_seconds": 5112,
+      "end_seconds": 5380,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アンノウン・マザーグース",
+      "title_canonical": "アンノウン・マザーグース",
+      "original_artist": "wowaka",
+      "singers": [
+        "ときのそら",
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_4dc526b546",
+      "start_seconds": 6012,
+      "end_seconds": 6245,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "紅蓮華",
+      "title_canonical": "紅蓮華",
+      "original_artist": "LiSA",
+      "singers": [
+        "ときのそら",
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_0432370895",
+      "start_seconds": 6933,
+      "end_seconds": 7180,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ファンサ",
+      "title_canonical": "ファンサ",
+      "original_artist": "mona (CV：夏川椎菜)",
+      "singers": [
+        "ときのそら",
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_77179301cf",
+      "start_seconds": 7413,
+      "end_seconds": 7715,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ETERNAL BLAZE",
+      "title_canonical": "ETERNAL BLAZE",
+      "original_artist": "水樹奈々",
+      "singers": [
+        "ときのそら",
+        "尾丸ポルカ"
+      ],
+      "version_note": "アンコール",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 940,
+      "title_zh_tw": "開場與等待尾丸波爾卡",
+      "summary_zh_tw": "時乃空獨自開場與觀眾聊天，說明尾丸波爾卡尚未抵達並準備先唱一曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1150,
+      "end_seconds": 3600,
+      "title_zh_tw": "合流後雜談與準備",
+      "summary_zh_tw": "尾丸波爾卡抵達後兩人進行長時間輕鬆雜談與器材調整，隨後正式開始雙人合唱。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w3-b010",
+  "source_generated_at": "2026-12-14T04:01:00Z"
+}

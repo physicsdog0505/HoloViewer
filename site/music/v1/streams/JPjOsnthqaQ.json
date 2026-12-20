@@ -1,0 +1,318 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "JPjOsnthqaQ",
+  "channel_id": "UCs9_O1tRPMQTHQ-N_L6FU2g",
+  "channel_name": "Takane Lui",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【 歌枠 】久々歌枠✨寝れる曲中心に歌ってくぞ〜！！！【鷹嶺ルイ/ホロライブ】",
+  "published_at": "2024-03-07T15:53:40Z",
+  "duration_seconds": 6064,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "鷹嶺ルイ"
+  ],
+  "stream_summary_zh_tw": "鷹嶺ルイ時隔約一個月舉辦直式歌回，因喉嚨狀態尚未完全恢復，且臨近 hololive EXPO 與 Fes 需要護嗓，整場以適合睡前或夜間作業聆聽的抒情慢歌為主軸。她分享了近期發聲訓練帶來的成果，在演唱〈さよならメモリーズ〉時一度因太代入歌詞情緒而泛淚，唱〈地上の星〉時也成功飆出以往唱不上去的高音。後半段除了宣傳 3 月 14 日即將發布的翻唱曲、85 萬訂閱紀念周邊與 holoX 合作企劃外，最後以原創曲〈FIRST CRY〉作為壓軸，並於結尾簡單唸了幾則壽星的 Super Chat 後結束直播。",
+  "track_count": 12,
+  "playable_track_count": 12,
+  "talk_chapter_count": 12,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_40ac90bc0f",
+      "start_seconds": 264,
+      "end_seconds": 528,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夜撫でるメノウ",
+      "title_canonical": "夜撫でるメノウ",
+      "original_artist": "Ayase",
+      "singers": [
+        "鷹嶺ルイ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_32ef11b443",
+      "start_seconds": 759,
+      "end_seconds": 1051,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "プロローグ",
+      "title_canonical": "プロローグ",
+      "original_artist": "Uru",
+      "singers": [
+        "鷹嶺ルイ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_05395fce0e",
+      "start_seconds": 1170,
+      "end_seconds": 1542,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "さよならメモリーズ",
+      "title_canonical": "さよならメモリーズ",
+      "original_artist": "supercell",
+      "singers": [
+        "鷹嶺ルイ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_58c54991fa",
+      "start_seconds": 1730,
+      "end_seconds": 1960,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "レオ",
+      "title_canonical": "レオ",
+      "original_artist": "優里",
+      "singers": [
+        "鷹嶺ルイ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_fd89b41a7c",
+      "start_seconds": 2070,
+      "end_seconds": 2368,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハナミズキ",
+      "title_canonical": "ハナミズキ",
+      "original_artist": "一青窈",
+      "singers": [
+        "鷹嶺ルイ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_440fc2dfc9",
+      "start_seconds": 2504,
+      "end_seconds": 2791,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "地上の星",
+      "title_canonical": "地上の星",
+      "original_artist": "中島みゆき",
+      "singers": [
+        "鷹嶺ルイ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_b7e63ed0da",
+      "start_seconds": 2906,
+      "end_seconds": 3055,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "鬼の宴",
+      "title_canonical": "鬼の宴",
+      "original_artist": "友成空",
+      "singers": [
+        "鷹嶺ルイ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_ab32d8a0fb",
+      "start_seconds": 3420,
+      "end_seconds": 3677,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "3月9日",
+      "title_canonical": "3月9日",
+      "original_artist": "レミオロメン",
+      "singers": [
+        "鷹嶺ルイ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_524c0a1cbd",
+      "start_seconds": 3825,
+      "end_seconds": 4095,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "月のしずく",
+      "title_canonical": "月のしずく",
+      "original_artist": "RUI",
+      "singers": [
+        "鷹嶺ルイ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_bd65b6474c",
+      "start_seconds": 4316,
+      "end_seconds": 4569,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "I'm a mess",
+      "title_canonical": "I'm a mess",
+      "original_artist": "MY FIRST STORY",
+      "singers": [
+        "鷹嶺ルイ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_1e86625ef0",
+      "start_seconds": 5017,
+      "end_seconds": 5278,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "猫",
+      "title_canonical": "猫",
+      "original_artist": "DISH//",
+      "singers": [
+        "鷹嶺ルイ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_93567c2a98",
+      "start_seconds": 5434,
+      "end_seconds": 5626,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "FIRST CRY",
+      "title_canonical": "FIRST CRY",
+      "original_artist": "鷹嶺ルイ",
+      "singers": [
+        "鷹嶺ルイ"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 264,
+      "title_zh_tw": "開場問候與睡前歌回說明",
+      "summary_zh_tw": "以直式畫面開場與觀眾問候，說明因喉嚨狀況尚未完全恢復，本次將以適合睡前或夜間作業聆聽的抒情曲目為主，並請大家幫忙確認伴奏與人聲的音量平衡。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 528,
+      "end_seconds": 759,
+      "title_zh_tw": "久違歌回與發聲練習成果",
+      "summary_zh_tw": "談到距離上次歌回已過約一個月，表示最近持續進行發聲訓練，高音比以前更容易唱出來，同時回覆觀眾點歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1051,
+      "end_seconds": 1170,
+      "title_zh_tw": "發聲變化與挑選畢業季歌曲",
+      "summary_zh_tw": "分享改變發聲方式後面部表情肌消耗很大、最近覺得需要鍛鍊下巴，接著挑選畢業季經典歌曲〈さよならメモリーズ〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1542,
+      "end_seconds": 1730,
+      "title_zh_tw": "唱到落淚感想與點歌整理",
+      "summary_zh_tw": "表示剛才太過代入歌曲主角的心境而忍不住泛淚，並向海外觀眾打招呼，同時整理接下來要唱的〈レオ〉、〈ハナミズキ〉與〈地上の星〉等點歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2368,
+      "end_seconds": 2504,
+      "title_zh_tw": "回應點歌與《Stellar Stellar》話題",
+      "summary_zh_tw": "提到星街すいせい的歌曲節奏變化較難掌握，並決定趁大家還沒睡著前先演唱氣勢磅礡的〈地上の星〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2791,
+      "end_seconds": 2906,
+      "title_zh_tw": "高音突破喜悅與挑戰〈鬼の宴〉",
+      "summary_zh_tw": "開心地表示這次順利唱出以往一直唱不上去的最高音，接著嘗試演唱最近聽過但還沒正式練熟的〈鬼の宴〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 3055,
+      "end_seconds": 3420,
+      "title_zh_tw": "近期流行短影音閒聊與回歸睡前曲風",
+      "summary_zh_tw": "聊到〈鬼の宴〉與〈Bling-Bang-Bang-Born〉等近期爆紅歌曲以及常看的短片舞步，隨後提醒自己回到睡前安靜路線，準備演唱〈3月9日〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 3677,
+      "end_seconds": 3825,
+      "title_zh_tw": "談論大神澪前輩歌聲與挑歌",
+      "summary_zh_tw": "稱讚最近常聽大神澪的歌、音域既廣又充滿爆發力，因本次未事先取得授權而不唱前輩曲目，改為演唱〈月のしずく〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 4095,
+      "end_seconds": 4316,
+      "title_zh_tw": "歌唱技巧分享與 Fes 前護嗓計畫",
+      "summary_zh_tw": "回應觀眾對唱腔的疑問，笑說自己其實只會用假音與混聲，且因 EXPO 與 Fes 臨近需要保護喉嚨，決定大約唱滿一個半小時就休息。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 4569,
+      "end_seconds": 5017,
+      "title_zh_tw": "翻唱新曲預告與多項周邊宣傳",
+      "summary_zh_tw": "預告 3 月 14 日將公開翻唱影片，並宣傳 85 萬訂閱紀念周邊、hololive EXPO 現場領取物販與 holoX 合作企劃，同時談及想舉辦個人演唱會的目標。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 5278,
+      "end_seconds": 5434,
+      "title_zh_tw": "喉嚨到達極限與壓軸原創曲準備",
+      "summary_zh_tw": "表示喉嚨已經到達極限，決定以堀江晶太為自己創作的原創曲〈FIRST CRY〉作為本場最後一首歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 12,
+      "start_seconds": 5626,
+      "end_seconds": 6064,
+      "title_zh_tw": "結尾致謝、讀壽星留言與預告午間直播",
+      "summary_zh_tw": "確認嗓音表現後，表示隔天中午計畫開兩小時午間雜談慢慢唸 Super Chat，本場先挑選幾位生日觀眾送上祝福並為考生加油後道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w3-b021",
+  "source_generated_at": "2026-12-14T07:25:30Z"
+}

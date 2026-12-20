@@ -1,0 +1,357 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "V7QR3HKRxg8",
+  "channel_id": "UCAWSyEs_Io8MtpY3m-zqILA",
+  "channel_name": "Momosuzu Nene",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【 歌枠 】超カラオケ大会！【 桃鈴ねね / hololive 】#桃鈴ねね生配信",
+  "published_at": "2024-11-13T11:21:23Z",
+  "duration_seconds": 7323,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Momosuzu Nene"
+  ],
+  "stream_summary_zh_tw": "桃鈴音音的雜談歌回，從〈Shiny Smily Story〉開場，演唱了多首流行曲、動漫歌曲、VOCALOID 及個人原創曲，共計 14 首曲目。",
+  "track_count": 14,
+  "playable_track_count": 14,
+  "talk_chapter_count": 3,
+  "clip_count": 6,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_f8df3a45a1",
+      "start_seconds": 542,
+      "end_seconds": 795,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Shiny Smily Story",
+      "title_canonical": "Shiny Smily Story",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_8147b990c6",
+      "start_seconds": 1064,
+      "end_seconds": 1250,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "晩餐歌",
+      "title_canonical": "晩餐歌",
+      "original_artist": "tuki.",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_a16a479c41",
+      "start_seconds": 1390,
+      "end_seconds": 1545,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "モエチャッカファイア",
+      "title_canonical": "モエチャッカファイア",
+      "original_artist": "弌誠",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_dbb8c49f38",
+      "start_seconds": 1591,
+      "end_seconds": 1835,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "かわいいだけじゃだめですか？",
+      "title_canonical": "かわいいだけじゃだめですか？",
+      "original_artist": "CUTIE STREET",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_b985ff59d0",
+      "start_seconds": 1920,
+      "end_seconds": 2165,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "POP IN 2",
+      "title_canonical": "POP IN 2",
+      "original_artist": "B小町",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_fc132b9ebe",
+      "start_seconds": 2326,
+      "end_seconds": 2500,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヨドバシカメラの歌",
+      "title_canonical": "ヨドバシカメラの歌",
+      "original_artist": "ヨドバシカメラ",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_ad5df18023",
+      "start_seconds": 2552,
+      "end_seconds": 2760,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Listen!!",
+      "title_canonical": "Listen!!",
+      "original_artist": "放課後ティータイム",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_a60f25e5e5",
+      "start_seconds": 2990,
+      "end_seconds": 3175,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Bling-Bang-Bang-Born",
+      "title_canonical": "Bling-Bang-Bang-Born",
+      "original_artist": "Creepy Nuts",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_40d9c6c3aa",
+      "start_seconds": 3240,
+      "end_seconds": 3470,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Rising Hope",
+      "title_canonical": "Rising Hope",
+      "original_artist": "LiSA",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_a3bffa7d2a",
+      "start_seconds": 3660,
+      "end_seconds": 3910,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "コネクト",
+      "title_canonical": "コネクト",
+      "original_artist": "ClariS",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_98f1806a29",
+      "start_seconds": 4344,
+      "end_seconds": 4500,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ビビデバ",
+      "title_canonical": "ビビデバ",
+      "original_artist": "星街すいせい",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_11b47541b2",
+      "start_seconds": 4710,
+      "end_seconds": 4950,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ねねちのギラギラファンミーティング",
+      "title_canonical": "ねねちのギラギラファンミーティング",
+      "original_artist": "桃鈴ねね",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_b14de443b9",
+      "start_seconds": 5199,
+      "end_seconds": 5385,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "現状ディストラクション",
+      "title_canonical": "現状ディストラクション",
+      "original_artist": "SPYAIR",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_0719479172",
+      "start_seconds": 6525,
+      "end_seconds": 6775,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ファンサ",
+      "title_canonical": "ファンサ",
+      "original_artist": "mona",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 542,
+      "title_zh_tw": "開場問候與暖身雜談",
+      "summary_zh_tw": "桃鈴音音與觀眾打招呼並閒聊近況，準備進入歌唱環節。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 5385,
+      "end_seconds": 6525,
+      "title_zh_tw": "中場雜談互動",
+      "summary_zh_tw": "演唱段落結束後與觀眾輕鬆聊天互動，接著準備最後一首曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 6775,
+      "end_seconds": 7323,
+      "title_zh_tw": "收尾雜談與道別",
+      "summary_zh_tw": "演唱完安可曲〈ファンサ〉後與觀眾道謝並結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "BI2sAj3e7OA",
+      "title": "Nene is Back and Jamming to the Music",
+      "channel_name": "Mira",
+      "published_at": null,
+      "duration_seconds": 82,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "EjeNEy8YewQ",
+      "title": "NENE聊休息時培養的新興趣&發生的趣事【桃鈴音音/桃鈴ねね】【ホロライブ切り抜き】【HOLOLIVE中文】",
+      "channel_name": "Teru ch. 大島輝【翻訳切り抜き】",
+      "published_at": null,
+      "duration_seconds": 233,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "NySSHKb_nNM",
+      "title": "ドラゴンボールの知識を披露するも覚え方が独特なねねち #shorts  #ホロライブ #切り抜き   #vtuber  #桃鈴ねね",
+      "channel_name": "あてぃしの!【切り抜きちゃんねる】",
+      "published_at": null,
+      "duration_seconds": 48,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "OI5aapd0VGw",
+      "title": "Nene says that an old man lives in her heart.",
+      "channel_name": "Hololive in English and Japanese",
+      "published_at": null,
+      "duration_seconds": 95,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "V9zTe-0WRvk",
+      "title": "【ホロライブ切り抜き/桃鈴ねね】新しくホロライブに入った運営さんのまさかなひと言を明かすねねち",
+      "channel_name": "ホロライブ面白シーン切り抜きチャンネル【ホロクリップ】",
+      "published_at": null,
+      "duration_seconds": 292,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "pVsS52xa5RY",
+      "title": "【助かる】ミュートはしないねねち【桃鈴ねね/ホロライブ/切り抜き】",
+      "channel_name": "ホロライブをひとつまみ【holo clips】",
+      "published_at": null,
+      "duration_seconds": 12,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w3-b007",
+  "source_generated_at": "2026-12-14T03:41:00Z"
+}

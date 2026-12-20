@@ -1,0 +1,262 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "dnATI1YAoTU",
+  "channel_id": "UCt9H_RpQzhxzlyBxFqrdHqA",
+  "channel_name": "Fuwawa Abyssgard / Mococo Abyssgard",
+  "group": "EN",
+  "member_status": "active",
+  "title": "【NERISSA OFFCOLLAB KARAOKE】BAU BAUing and CAW CAWing all night 🎼🐾",
+  "published_at": "2024-03-16T14:38:24Z",
+  "duration_seconds": 5745,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Fuwawa Abyssgard",
+    "Mococo Abyssgard",
+    "Nerissa Ravencroft"
+  ],
+  "stream_summary_zh_tw": "本場為 FUWAMOCO 與 Nerissa Ravencroft 的首次線下合唱歌回，以友情為主題演唱多首 hololive 原創曲、經典動畫歌曲與懷舊シティポップ。",
+  "track_count": 11,
+  "playable_track_count": 11,
+  "talk_chapter_count": 4,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_635c4a10c3",
+      "start_seconds": 501,
+      "end_seconds": 727,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Connect the World",
+      "title_canonical": "Connect the World",
+      "original_artist": "hololive English",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard",
+        "Nerissa Ravencroft"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_08131f0461",
+      "start_seconds": 890,
+      "end_seconds": 1192,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Plastic Love",
+      "title_canonical": "Plastic Love",
+      "original_artist": "竹内まりや",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard",
+        "Nerissa Ravencroft"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_1a8b0c051b",
+      "start_seconds": 1350,
+      "end_seconds": 1574,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハレ晴レユカイ",
+      "title_canonical": "ハレ晴レユカイ",
+      "original_artist": "平野綾、茅原実里、後藤邑子",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard",
+        "Nerissa Ravencroft"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_30fcce08ce",
+      "start_seconds": 1820,
+      "end_seconds": 2095,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "I'm Your Treasure Box ＊あなたは マリンせんちょうを たからばこからみつけた。",
+      "title_canonical": "I'm Your Treasure Box ＊あなたは マリンせんちょうを たからばこからみつけた。",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard",
+        "Nerissa Ravencroft"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_4ccee8b926",
+      "start_seconds": 2338,
+      "end_seconds": 2637,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "end of a life",
+      "title_canonical": "end of a life",
+      "original_artist": "Mori Calliope",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard",
+        "Nerissa Ravencroft"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_92343d7c0d",
+      "start_seconds": 2784,
+      "end_seconds": 2995,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "DO U",
+      "title_canonical": "DO U",
+      "original_artist": "Takanashi Kiara",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard",
+        "Nerissa Ravencroft"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_be9132c6fa",
+      "start_seconds": 3135,
+      "end_seconds": 3385,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "残酷な天使のテーゼ",
+      "title_canonical": "残酷な天使のテーゼ",
+      "original_artist": "高橋洋子",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard",
+        "Nerissa Ravencroft"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_fe9382a87d",
+      "start_seconds": 3501,
+      "end_seconds": 3805,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "真夜中のドア〜stay with me",
+      "title_canonical": "真夜中のドア〜stay with me",
+      "original_artist": "松原みき",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard",
+        "Nerissa Ravencroft"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_bcd481d6c0",
+      "start_seconds": 4168,
+      "end_seconds": 4490,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Stellar Stellar",
+      "title_canonical": "Stellar Stellar",
+      "original_artist": "星街すいせい",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard",
+        "Nerissa Ravencroft"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_4791275b9f",
+      "start_seconds": 4615,
+      "end_seconds": 4960,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "レッツゴー！陰陽師",
+      "title_canonical": "レッツゴー！陰陽師",
+      "original_artist": "矢部野彦麿&琴姫 With 坊主ダンサーズ",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard",
+        "Nerissa Ravencroft"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_37e2eacd09",
+      "start_seconds": 5123,
+      "end_seconds": 5351,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Rebellion",
+      "title_canonical": "Rebellion",
+      "original_artist": "hololive English -Advent-",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard",
+        "Nerissa Ravencroft"
+      ],
+      "version_note": "安可曲",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 500,
+      "title_zh_tw": "開場問候與首次線下連動介紹",
+      "summary_zh_tw": "三人打招呼並說明本次在錄音室舉行首次線下歌回。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1575,
+      "end_seconds": 1819,
+      "title_zh_tw": "年齡梗與喝水互動閒聊",
+      "summary_zh_tw": "互相吐槽並討論喝水與間接接吻話題。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 3806,
+      "end_seconds": 4167,
+      "title_zh_tw": "過夜派對、醃黃瓜與成員趣談",
+      "summary_zh_tw": "聊到過夜派對想像、醃黃瓜口味與其他 Advent 成員的玩笑。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 5352,
+      "end_seconds": 5745,
+      "title_zh_tw": "活動宣傳與謝幕道別",
+      "summary_zh_tw": "安可曲後回顧出道以來的心路歷程，提醒觀眾隔天活動並道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w3-b020",
+  "source_generated_at": "2026-12-14T07:30:00Z"
+}
