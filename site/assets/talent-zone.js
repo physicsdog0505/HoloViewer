@@ -61,6 +61,7 @@
     vodById: new Map(),
     gameById: new Map(),
     memberNameById: new Map(),
+    contentAliasGroups: [],
     activeTab: "overview",
     query: "",
     // Games tab
@@ -392,25 +393,58 @@
     `;
   }
 
+  function normSearchText(s) {
+    return String(s || "").normalize("NFKC").toLowerCase().trim();
+  }
+
+  function expandSearchNeedles(q) {
+    const base = normSearchText(q);
+    if (!base) return [];
+    const out = new Set([base]);
+    for (const grp of state.contentAliasGroups) {
+      if (grp.includes(base)) {
+        grp.forEach((a) => out.add(a));
+      }
+    }
+    return [...out];
+  }
+
+  function matchesNeedles(text, needles) {
+    const hay = normSearchText(text);
+    if (!hay) return false;
+    return needles.some((n) => hay.includes(n));
+  }
+
+  fetch("/assets/search/history-content-aliases.v1.json")
+    .then((r) => (r.ok ? r.json() : null))
+    .then((payload) => {
+      const groups = Array.isArray(payload?.groups) ? payload.groups : [];
+      state.contentAliasGroups = groups
+        .map((g) => (Array.isArray(g) ? g.map(normSearchText).filter(Boolean) : []))
+        .filter((g) => g.length > 1);
+      if (state.data && state.query.trim()) renderSearchResults(state.query);
+    })
+    .catch(() => {});
+
   function renderSearchResults(q) {
-    const needle = q.trim().toLowerCase();
+    const needles = expandSearchNeedles(q);
     const { vods, games, music_videos, non_live_videos } = state.data;
 
-    const matchedGames = games.filter((g) => g.name.toLowerCase().includes(needle));
+    const matchedGames = games.filter((g) => matchesNeedles(g.name, needles));
     const matchedSongs = [];
     vods.forEach((v) => {
       (v.tracks || []).forEach((tr) => {
-        if (tr.title.toLowerCase().includes(needle) || (tr.artist || "").toLowerCase().includes(needle)) {
+        if (matchesNeedles(tr.title, needles) || matchesNeedles(tr.artist || "", needles)) {
           matchedSongs.push({ vod: v, track: tr });
         }
       });
     });
-    const matchedMv = music_videos.filter((m) => m.title.toLowerCase().includes(needle));
-    const matchedNonLive = non_live_videos.filter((m) => m.title.toLowerCase().includes(needle));
+    const matchedMv = music_videos.filter((m) => matchesNeedles(m.title, needles));
+    const matchedNonLive = non_live_videos.filter((m) => matchesNeedles(m.title, needles));
     const matchedVods = vods.filter((v) => {
-      if (v.title.toLowerCase().includes(needle)) return true;
-      if ((v.game_name || "").toLowerCase().includes(needle)) return true;
-      if ((v.collabs || []).some((id) => (state.memberNameById.get(id) || id).toLowerCase().includes(needle))) return true;
+      if (matchesNeedles(v.title, needles)) return true;
+      if (matchesNeedles(v.game_name || "", needles)) return true;
+      if ((v.collabs || []).some((id) => matchesNeedles(state.memberNameById.get(id) || id, needles))) return true;
       return false;
     });
 

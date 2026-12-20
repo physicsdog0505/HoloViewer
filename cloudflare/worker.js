@@ -96,6 +96,12 @@ function compactStream(s, origin) {
   };
 }
 
+function ageMinutes(isoString) {
+  const ms = Date.parse(String(isoString || ""));
+  if (!Number.isFinite(ms)) return Infinity;
+  return (Date.now() - ms) / 60000;
+}
+
 async function handleAiToday(request, url, ctx) {
   const origin = "https://holodocchi.com";
   return withEdgeCache(request, url, ctx, 60, 120, async () => {
@@ -109,45 +115,86 @@ async function handleAiToday(request, url, ctx) {
     const allStreams = Array.isArray(catalog?.streams) ? catalog.streams : [];
     const live = [];
     const upcoming = [];
+    const stateById = new Map();
     let endedCount = 0;
+    let unknownCount = 0;
     for (const raw of allStreams) {
       const item = compactStream(raw, origin);
       if (!item) continue;
+      stateById.set(item.video_id, item.state);
       if (item.state === "live") live.push(item);
       else if (item.state === "upcoming" || item.state === "waiting") upcoming.push(item);
       else if (item.state === "ended") endedCount += 1;
+      else unknownCount += 1;
     }
-    const activeCollabs = [];
+
+    const liveCollabs = [];
+    const upcomingCollabs = [];
     for (const ev of Array.isArray(collab?.events) ? collab.events : []) {
-      const ids = (Array.isArray(ev?.streams) ? ev.streams : [])
-        .map((st) => String(st?.video_id || "").trim())
-        .filter((id) => VIEWER_VIDEO_ID_RE.test(id));
-      const uniqueIds = [...new Set(ids)];
-      if (uniqueIds.length < 2) continue;
-      activeCollabs.push({
+      const rawStreams = Array.isArray(ev?.streams) ? ev.streams : [];
+      const seen = new Set();
+      const participants = [];
+      for (const st of rawStreams) {
+        const id = String(st?.video_id || "").trim();
+        if (!VIEWER_VIDEO_ID_RE.test(id) || seen.has(id)) continue;
+        seen.add(id);
+        const stState =
+          stateById.get(id) ||
+          String(st?.lifecycle_state || st?.state || "").toLowerCase() ||
+          "unknown";
+        participants.push({
+          video_id: id,
+          channel_name: cleanOneLine(st?.channel_name || "", 40),
+          state: stState,
+          start_at: st?.start_at || st?.actual_start || null,
+        });
+      }
+      if (participants.length < 2) continue;
+      const hasLive = participants.some((p) => p.state === "live");
+      const hasUpcoming = participants.some((p) => p.state === "upcoming" || p.state === "waiting");
+      const collabState = hasLive ? "live" : hasUpcoming ? "upcoming" : "ended";
+      const ids = participants.map((p) => p.video_id);
+      const entry = {
         label: cleanOneLine(ev?.label || "多人連動", 80),
-        channels: (Array.isArray(ev?.streams) ? ev.streams : [])
-          .map((st) => cleanOneLine(st?.channel_name || "", 40))
-          .filter(Boolean),
-        video_ids: uniqueIds,
-        multiview_url: `${origin}/viewer/?streams=${uniqueIds.join(",")}`,
-      });
+        state: collabState,
+        channels: participants.map((p) => p.channel_name).filter(Boolean),
+        video_ids: ids,
+        streams: participants,
+        multiview_url: `${origin}/viewer/?streams=${ids.join(",")}`,
+      };
+      if (collabState === "live") liveCollabs.push(entry);
+      else if (collabState === "upcoming") upcomingCollabs.push(entry);
     }
+
+    const UPCOMING_CAP = 100;
+    const upcomingReturned = upcoming.slice(0, UPCOMING_CAP);
+    const totalCount = live.length + upcoming.length + endedCount + unknownCount;
+
     return {
       schema_version: 1,
       day: today,
       generated_at: new Date().toISOString(),
       source_as_of: catalog?.as_of || null,
-      status: catalog ? "ok" : "unavailable",
+      status: catalog ? (ageMinutes(catalog?.as_of) <= 30 ? "ok" : "delayed") : "unavailable",
       counts: {
+        total: totalCount,
         live: live.length,
         upcoming: upcoming.length,
         ended: endedCount,
-        active_collabs: activeCollabs.length,
+        unknown: unknownCount,
+        live_collabs: liveCollabs.length,
+        upcoming_collabs: upcomingCollabs.length,
+      },
+      returned: {
+        live: live.length,
+        upcoming: upcomingReturned.length,
+        upcoming_truncated: upcoming.length > UPCOMING_CAP,
+        ended_included: false,
       },
       live,
-      upcoming: upcoming.slice(0, 40),
-      active_collabs: activeCollabs,
+      upcoming: upcomingReturned,
+      live_collabs: liveCollabs,
+      upcoming_collabs: upcomingCollabs,
       multiview_tip: "可任選多個 video_id 組成 https://holodocchi.com/viewer/?streams={id1},{id2},...",
     };
   });
@@ -158,7 +205,7 @@ async function handleAiStatus(request, url, env, ctx) {
     const today = taipeiTodayYmd();
     const [catalogRes, pttRes, ytRes, subRes, musicRes] = await Promise.allSettled([
       fetchUpstreamJson(`${PUBLIC_API_BASE}/v1/catalog/today`, 4000),
-      fetchUpstreamJson(`${PUBLIC_API_BASE}/v1/ptt/today?day=${encodeURIComponent(today)}&limit=1`, 4000),
+      fetchUpstreamJson(`${PUBLIC_API_BASE}/v1/ptt/today?day=${encodeURIComponent(today)}&limit=5`, 4000),
       fetchUpstreamJson(`${YOUTUBE_STATIC_BASE}/youtube/v1/manifest.json`, 4000),
       fetchUpstreamJson(`${VOD_SUBTITLE_BASE}/data/subtitles/index.json`, 4000),
       env.ASSETS.fetch(new Request(new URL("/music/v1/index/members.json", url.origin)))
@@ -174,27 +221,56 @@ async function handleAiStatus(request, url, env, ctx) {
     const months = Array.isArray(yt?.months)
       ? yt.months.map((m) => String(m?.month || "")).filter((m) => /^\d{4}-\d{2}$/.test(m)).sort()
       : [];
+
+    const catalogStreams = Array.isArray(catalog?.streams) ? catalog.streams : [];
+    const catalogAge = ageMinutes(catalog?.as_of);
+    const liveCatalogStatus = !catalog
+      ? "unavailable"
+      : catalogStreams.length === 0
+        ? "empty"
+        : catalogAge <= 30
+          ? "ok"
+          : "delayed";
+
     const pttPushes = Array.isArray(ptt?.pushes) ? ptt.pushes : [];
+    let latestPushAt = null;
+    let latestPushMs = -Infinity;
+    for (const p of pttPushes) {
+      const ts = String(p?.occurred_at || "");
+      const ms = Date.parse(ts);
+      if (Number.isFinite(ms) && ms > latestPushMs) {
+        latestPushMs = ms;
+        latestPushAt = ts;
+      }
+    }
+    const pttAge = latestPushAt ? (Date.now() - latestPushMs) / 60000 : Infinity;
+    const pttStatus = !ptt
+      ? "unavailable"
+      : pttPushes.length === 0
+        ? "empty"
+        : pttAge <= 60
+          ? "ok"
+          : "delayed";
 
     return {
       schema_version: 1,
       day: today,
       generated_at: new Date().toISOString(),
+      status_enum: ["ok", "delayed", "empty", "unavailable"],
       surfaces: {
         live_catalog: catalog
           ? {
-              status: String(catalog?.freshness?.status || "ok"),
+              status: liveCatalogStatus,
               as_of: catalog?.as_of || null,
-              last_success_at: catalog?.freshness?.last_success_at || null,
-              stream_count: Array.isArray(catalog?.streams) ? catalog.streams.length : 0,
+              stream_count: catalogStreams.length,
             }
           : { status: "unavailable" },
         ptt_today: ptt
           ? {
-              status: pttPushes.length > 0 ? String(ptt?.freshness?.status || "ok") : "empty",
+              status: pttStatus,
               day: ptt?.day || today,
               as_of: ptt?.as_of || null,
-              last_success_at: ptt?.freshness?.last_success_at || null,
+              latest_push_at: latestPushAt,
               has_pushes: pttPushes.length > 0,
             }
           : { status: "unavailable", day: today },

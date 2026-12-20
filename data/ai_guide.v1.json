@@ -28,13 +28,13 @@
   "ai_endpoints": [
     {
       "url": "https://holodocchi.com/ai/v1/today.json",
-      "title": "今日直播與進行中連動速查表",
-      "summary": "回傳今日正在直播、即將開始與進行中多人連動的精簡 JSON（含現成單窗與多視窗觀看網址），邊緣快取 2 分鐘，不需開啟瀏覽器即可快速組裝今日多視窗連結。"
+      "title": "今日直播與連動速查表",
+      "summary": "回傳今日正在直播（live）、即將開始（upcoming）、進行中連動（live_collabs）與稍後預定連動（upcoming_collabs）的精簡 JSON，含完整筆數統計（counts.total = live + upcoming + ended + unknown）與現成單窗／多視窗觀看網址，邊緣快取 2 分鐘。"
     },
     {
       "url": "https://holodocchi.com/ai/v1/status.json",
       "title": "公開系統體檢與資料新鮮度摘要",
-      "summary": "回傳今日直播更新時間、今日 PTT 專串狀態（ok／empty／unavailable）、歷史直播涵蓋月份區間、中文字幕影片總數與歌回成員數，邊緣快取 3 分鐘，用於快速排查「今天 PTT 是否停更」「資料涵蓋範圍」等客服問題。"
+      "summary": "回傳今日直播與今日 PTT 專串狀態（統一採用 ok／delayed／empty／unavailable 四種狀態，PTT 附帶最新推文時間 latest_push_at）、歷史直播涵蓋月份區間、中文字幕影片總數與歌回成員數，邊緣快取 3 分鐘。"
     }
   ],
   "excluded_subpage_dirs": [],

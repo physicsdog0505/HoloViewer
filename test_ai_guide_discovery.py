@@ -379,33 +379,41 @@ console.log("CROSS_YEAR_LOOKUP_OK");
 import assert from "node:assert/strict";
 import worker from "./cloudflare/worker.js";
 
+const nowIso = new Date().toISOString();
 const origFetch = globalThis.fetch;
 globalThis.fetch = async (url) => {
   const s = String(url);
   if (s.includes("/v1/catalog/today")) {
     return new Response(JSON.stringify({
-      as_of: "2026-12-20T06:40:00Z",
-      freshness: { status: "fresh", last_success_at: "2026-12-20T06:39:00Z" },
+      as_of: nowIso,
+      freshness: { status: "unknown", last_success_at: null },
       streams: [
-        { video_id: "AbCdEfGhIj1", title: "Live 1", channel_name: "百鬼あやめ", group: "hololive", lifecycle_state: "live", start_at: "2026-12-20T05:00:00Z" },
-        { video_id: "AbCdEfGhIj2", title: "Up 1", channel_name: "兎田ぺこら", group: "hololive", lifecycle_state: "upcoming", start_at: "2026-12-20T12:00:00Z" },
+        { video_id: "AbCdEfGhIj1", title: "Live 1", channel_name: "百鬼あやめ", group: "hololive", lifecycle_state: "live", start_at: nowIso },
+        { video_id: "AbCdEfGhIj2", title: "Up 1", channel_name: "兎田ぺこら", group: "hololive", lifecycle_state: "upcoming", start_at: nowIso },
+        { video_id: "AbCdEfGhIj4", title: "Unk 1", channel_name: "大空スバル", group: "hololive", lifecycle_state: "unknown", start_at: nowIso },
       ],
     }), { status: 200, headers: { "content-type": "application/json" } });
   }
   if (s.includes("/v1/collab/live")) {
     return new Response(JSON.stringify({
-      events: [{ label: "APEX 連動", streams: [
-        { video_id: "AbCdEfGhIj1", channel_name: "百鬼あやめ" },
-        { video_id: "AbCdEfGhIj3", channel_name: "大空スバル" },
-      ]}],
+      events: [
+        { label: "APEX 連動", streams: [
+          { video_id: "AbCdEfGhIj1", channel_name: "百鬼あやめ", lifecycle_state: "live" },
+          { video_id: "AbCdEfGhIj3", channel_name: "大空スバル", lifecycle_state: "live" },
+        ]},
+        { label: "21:00 預定連動", streams: [
+          { video_id: "AbCdEfGhIj2", channel_name: "兎田ぺこら", lifecycle_state: "upcoming" },
+          { video_id: "AbCdEfGhIj5", channel_name: "雪花ラミィ", lifecycle_state: "upcoming" },
+        ]},
+      ],
     }), { status: 200, headers: { "content-type": "application/json" } });
   }
   if (s.includes("/v1/ptt/today")) {
     return new Response(JSON.stringify({
       day: "2026-12-20",
-      as_of: "2026-12-20T06:40:00Z",
-      freshness: { status: "fresh", last_success_at: "2026-12-20T06:40:00Z" },
-      pushes: [{ push_id: "p1", content: "secret-should-not-leak" }],
+      as_of: nowIso,
+      freshness: { status: "stale", last_success_at: "2026-12-19T21:16:12.875Z" },
+      pushes: [{ push_id: "p1", occurred_at: nowIso, content: "secret-should-not-leak" }],
     }), { status: 200, headers: { "content-type": "application/json" } });
   }
   if (s.includes("/youtube/v1/manifest.json")) {
@@ -437,10 +445,18 @@ try {
   const todayText = await todayRes.text();
   assert.ok(!todayText.includes("workers.dev"), "today.json must not leak internal workers.dev URLs");
   const todayJson = JSON.parse(todayText);
+  assert.equal(todayJson.status, "ok");
+  assert.equal(todayJson.counts.total, 3);
   assert.equal(todayJson.counts.live, 1);
   assert.equal(todayJson.counts.upcoming, 1);
-  assert.equal(todayJson.counts.active_collabs, 1);
-  assert.equal(todayJson.active_collabs[0].multiview_url, "https://holodocchi.com/viewer/?streams=AbCdEfGhIj1,AbCdEfGhIj3");
+  assert.equal(todayJson.counts.unknown, 1);
+  assert.equal(todayJson.counts.live_collabs, 1);
+  assert.equal(todayJson.counts.upcoming_collabs, 1);
+  assert.equal(todayJson.live_collabs[0].state, "live");
+  assert.equal(todayJson.live_collabs[0].multiview_url, "https://holodocchi.com/viewer/?streams=AbCdEfGhIj1,AbCdEfGhIj3");
+  assert.equal(todayJson.upcoming_collabs[0].state, "upcoming");
+  assert.equal(todayJson.returned.upcoming, 1);
+  assert.equal(todayJson.returned.upcoming_truncated, false);
 
   const statusRes = await worker.fetch(new Request("https://holodocchi.com/ai/v1/status.json"), mockEnv, {});
   assert.equal(statusRes.status, 200);
@@ -449,6 +465,9 @@ try {
   assert.ok(!statusText.includes("workers.dev"), "status.json must not leak internal workers.dev URLs");
   assert.ok(!statusText.includes("secret-should-not-leak"), "status.json must not leak PTT push contents");
   const statusJson = JSON.parse(statusText);
+  assert.equal(statusJson.surfaces.live_catalog.status, "ok");
+  assert.equal(statusJson.surfaces.ptt_today.status, "ok");
+  assert.equal(statusJson.surfaces.ptt_today.latest_push_at, nowIso);
   assert.equal(statusJson.surfaces.ptt_today.has_pushes, true);
   assert.equal(statusJson.surfaces.history_streams.first_month, "2017-09");
   assert.equal(statusJson.surfaces.zh_subtitles.video_count, 1509);
