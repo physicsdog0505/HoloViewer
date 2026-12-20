@@ -281,6 +281,90 @@ console.log("UTF8_STATIC_OK");
         self.assertEqual(r.returncode, 0, r.stderr)
         self.assertIn("UTF8_STATIC_OK", r.stdout)
 
+    def test_video_metadata_resolver_cross_year_static_lookup_and_syntax(self):
+        for rel in ("site/assets/video-metadata-resolver.js", "site/assets/viewer-standalone.js"):
+            chk = subprocess.run(["node", "--check", rel], cwd=ROOT, capture_output=True, text=True)
+            self.assertEqual(chk.returncode, 0, f"Syntax error in {rel}:\n{chk.stderr}")
+
+        test_js = r"""
+import assert from "node:assert/strict";
+import fs from "node:fs";
+import vm from "node:vm";
+
+const code = fs.readFileSync("./site/assets/video-metadata-resolver.js", "utf8");
+const fetches = [];
+const sandbox = {
+  window: { HOLOVIEWER_CONFIG: { apiBase: "https://api.example", youtubeStaticBase: "https://yt.example" } },
+  URLSearchParams,
+  fetch: async (url) => {
+    fetches.push(String(url));
+    if (url.endsWith("/youtube/v1/manifest.json")) {
+      return {
+        status: 200,
+        json: async () => ({
+          schema_version: 1,
+          months: [
+            { month: "2026-12", path: "youtube/v1/months/2026-12.json" },
+            { month: "2022-03", path: "youtube/v1/months/2022-03.json" },
+          ],
+          year_indexes: [
+            { year: "2026", path: "youtube/v1/years/2026.json" },
+            { year: "2022", path: "youtube/v1/years/2022.json" },
+          ],
+        }),
+      };
+    }
+    if (url.endsWith("/youtube/v1/months/2026-12.json")) {
+      return { status: 200, json: async () => ({ schema_version: 1, videos: [] }) };
+    }
+    if (url.endsWith("/youtube/v1/years/2026.json")) {
+      return { status: 200, json: async () => ({ schema_version: 1, year: "2026", months: { "2026-12": { video_ids: [] } } }) };
+    }
+    if (url.endsWith("/youtube/v1/years/2022.json")) {
+      return { status: 200, json: async () => ({ schema_version: 1, year: "2022", months: { "2022-03": { video_ids: ["AbCdEfGhIjK"] } } }) };
+    }
+    if (url.endsWith("/youtube/v1/months/2022-03.json")) {
+      return {
+        status: 200,
+        json: async () => ({
+          schema_version: 1,
+          videos: [
+            {
+              video_id: "AbCdEfGhIjK",
+              title: "【APEX】鬼と猫",
+              actual_start: "2022-03-11T12:00:00Z",
+              actual_end: "2022-03-11T15:27:00Z",
+            },
+          ],
+        }),
+      };
+    }
+    return { status: 404, json: async () => ({ error: "not_found" }) };
+  },
+};
+sandbox.globalThis = sandbox;
+vm.runInNewContext(code, sandbox);
+
+// 1. Bare video_id with NO ?day= hint still finds 2022-03 via year_indexes!
+const resNoDay = await sandbox.window.HoloViewerVideoMetadata.resolve("AbCdEfGhIjK", { preferCatalog: false, maxAttempts: 1 });
+assert.equal(resNoDay.status, "ready");
+assert.equal(resNoDay.source, "youtube-static");
+assert.equal(resNoDay.row.lifecycle_state, "ended");
+assert.equal(resNoDay.row.actual_start, "2022-03-11T12:00:00Z");
+
+// 2. Direct historicalStaticRow with day=2022-03-11 hits 2022-03 immediately!
+fetches.length = 0;
+const rowWithDay = await sandbox.window.HoloViewerVideoMetadata.historicalStaticRow("AbCdEfGhIjK", "2022-03-11", "https://yt.example");
+assert.equal(rowWithDay.video_id, "AbCdEfGhIjK");
+assert.equal(fetches.some(u => u.endsWith("/youtube/v1/months/2022-03.json")), true);
+assert.equal(fetches.some(u => u.endsWith("/youtube/v1/years/2022.json")), false);
+
+console.log("CROSS_YEAR_LOOKUP_OK");
+"""
+        res = subprocess.run(["node", "--input-type=module", "-e", test_js], cwd=ROOT, capture_output=True, text=True)
+        self.assertEqual(res.returncode, 0, f"Cross-year lookup test failed:\n{res.stderr}")
+        self.assertIn("CROSS_YEAR_LOOKUP_OK", res.stdout)
+
     def test_local_release_ai_guide_gate_passes_on_synced_repo(self):
         res = ai_guide_gate(ROOT)
         self.assertEqual(res["status"], "PASS")

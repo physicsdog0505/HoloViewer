@@ -15,11 +15,32 @@ const EQUAL_MOUNT_BATCH_SIZE=2;
 const EQUAL_MOUNT_BATCH_MS=180;
 const HOME_FILTER_KEY='holoviewer-live-filter';
 const HOME_FILTERS=new Set(['hololive','holostars','mekpark','all']);
+function extractStreamIdParam(raw){
+ const s=String(raw||'').trim();
+ if(/^[A-Za-z0-9_-]{11}$/.test(s))return s;
+ try{
+  const u=new URL(s);
+  if(['youtube.com','www.youtube.com','m.youtube.com','youtu.be','www.youtu.be'].includes(u.hostname)){
+   const cand=u.hostname.includes('youtu.be')
+    ?u.pathname.split('/')[1]
+    :u.pathname==='/watch'
+     ?u.searchParams.get('v')
+     :['live','embed','shorts'].includes(u.pathname.split('/')[1])
+      ?u.pathname.split('/')[2]
+      :'';
+   if(/^[A-Za-z0-9_-]{11}$/.test(String(cand||'')))return String(cand);
+  }
+ }catch{}
+ return '';
+}
 const rawStreamParams=[
  ...params.getAll('stream'),
+ ...params.getAll('v'),
  ...params.getAll('streams').flatMap(v=>String(v||'').split(','))
 ];
-const streams=[...new Set(rawStreamParams.map(s=>String(s||'').trim()).filter(id=>/^[A-Za-z0-9_-]{11}$/.test(id)))].map(id=>({videoId:id,label:id,channelId:''}));
+const streams=[...new Set(rawStreamParams.map(extractStreamIdParam).filter(Boolean))].map(id=>({videoId:id,label:id,channelId:''}));
+const rawRequestedDay=String(params.get('day')||params.get('date')||'').trim();
+const requestedDay=/^\d{4}-\d{2}-\d{2}$/.test(rawRequestedDay)?rawRequestedDay:'';
 const initialGridParam=String(params.get('grid')||params.get('holodex')||'').trim();
 let pendingInitialGridParam=initialGridParam;
 if(!streams.length&&initialGridParam&&window.HoloViewerGrid24Core){
@@ -3063,11 +3084,10 @@ async function resolvePrimaryPtt(){
  resetPttFeed();
  pttPanel.hidden=false;
  pttTitle.textContent='PTT 專串';
- if(archiveVodEntry)void loadViewerVodSubtitle(id);
+ void loadViewerVodSubtitle(id);
 
  const suppliedWindow=archiveWindows.get(id);
  if(suppliedWindow){
-  void loadViewerVodSubtitle(id);
   pttContext={mode:'vod',videoId:id,start:suppliedWindow.start,end:suppliedWindow.end,
               scheduledStart:suppliedWindow.scheduledStart||'',
               day:taipeiDayForDate(suppliedWindow.start),anchorSource:suppliedWindow.anchorSource};
@@ -3079,14 +3099,25 @@ async function resolvePrimaryPtt(){
  pttMeta.textContent='判定影片狀態中';
  try{
   let row=null;
-  if(archiveVodEntry){
+  const ytStaticBase=String(window.HOLOVIEWER_CONFIG?.youtubeStaticBase||'').replace(/\/$/,'');
+  if(requestedDay&&requestedDay<taipeiDay()&&ytStaticBase&&window.HoloViewerVideoMetadata?.historicalStaticRow){
+   row=await window.HoloViewerVideoMetadata.historicalStaticRow(id,requestedDay,ytStaticBase);
+  }
+  if(!row&&archiveVodEntry){
    row=await resolveStaticVodMetadata(id);
   }
   if(!row){
    const catRow=catalogRows.find(item=>String(item?.video_id||'')===id);
    const hintStart=catRow?.actual_start||catRow?.start_at||catRow?.published_at||'';
-   const hintDay=hintStart?taipeiDayForDate(hintStart):'';
+   const hintDay=requestedDay||(hintStart?taipeiDayForDate(hintStart):'');
    row=await videoMetadata(id,{pttDay:hintDay});
+   if(token!==pttResolveToken)return;
+   const rowState=String(row?.lifecycle_state||row?.state||'').toLowerCase();
+   const hasVerifiedVod=rowState==='ended'&&Boolean(verifiedEndedVodWindow(row));
+   if(!['live','upcoming','waiting'].includes(rowState)&&!hasVerifiedVod&&ytStaticBase&&window.HoloViewerVideoMetadata?.historicalStaticRow){
+    const staticRow=await window.HoloViewerVideoMetadata.historicalStaticRow(id,hintDay,ytStaticBase);
+    if(staticRow)row=staticRow;
+   }
   }
   if(token!==pttResolveToken)return;
   const lifecycle=String(row?.lifecycle_state||row?.state||'').toLowerCase();

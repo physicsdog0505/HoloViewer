@@ -417,10 +417,11 @@ export default {
       }
     }
 
-    // 0. Dynamic Open Graph for /viewer/?stream=... (and /viewer/?streams=...)
+    // 0. Dynamic Open Graph for /viewer/?stream=... (also supports ?v=... and ?streams=...)
     if (request.method === "GET" && (url.pathname === "/viewer" || url.pathname === "/viewer/")) {
       const rawFirst =
         url.searchParams.get("stream") ||
+        url.searchParams.get("v") ||
         (url.searchParams.get("streams") || "").split(",")[0] ||
         "";
       const videoId = String(rawFirst || "").trim();

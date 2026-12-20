@@ -22,39 +22,99 @@
    return {status:0,payload:{error:'transport_error'},transportError:true};
   }
  }
+ let cachedManifestPromise=null;
+ const cachedYearIndexPromises=new Map();
+
+ async function loadStaticManifest(staticBase,signal=null){
+  if(!cachedManifestPromise){
+   cachedManifestPromise=fetchJson(staticBase,'/youtube/v1/manifest.json',null)
+    .then(res=>(res.status===200&&res.payload&&res.payload.schema_version===1?res.payload:null))
+    .catch(()=>null);
+  }
+  const manifest=await cachedManifestPromise;
+  if(signal?.aborted)return null;
+  if(!manifest){cachedManifestPromise=null;return null}
+  return manifest;
+ }
+
+ async function fetchMonthRow(videoId,month,manifest,staticBase,signal=null){
+  const entry=(Array.isArray(manifest?.months)?manifest.months:[]).find(item=>item&&String(item.month||'')===month&&typeof item.path==='string');
+  if(!entry||!String(entry.path).startsWith('youtube/v1/'))return null;
+  const monthResult=await fetchJson(staticBase,'/'+String(entry.path).replace(/^\/+/,''),signal);
+  if(monthResult.aborted||monthResult.status!==200)return null;
+  const payload=monthResult.payload||{};
+  if(payload.schema_version!==1||!Array.isArray(payload.videos))return null;
+  const row=payload.videos.find(item=>String(item?.video_id||'')===videoId);
+  const start=Date.parse(String(row?.actual_start||'')),end=Date.parse(String(row?.actual_end||''));
+  if(row&&Number.isFinite(start)&&Number.isFinite(end)&&end>start){
+   return {...row,lifecycle_state:'ended',state:'ended'};
+  }
+  return null;
+ }
+
+ async function findMonthViaYearIndexes(videoId,manifest,staticBase,signal=null){
+  const yearEntries=(Array.isArray(manifest?.year_indexes)?manifest.year_indexes:[])
+   .filter(item=>item&&typeof item.path==='string'&&String(item.path).startsWith('youtube/v1/'))
+   .slice()
+   .sort((a,b)=>String(b.year||'').localeCompare(String(a.year||'')));
+  const BATCH=4;
+  for(let i=0;i<yearEntries.length;i+=BATCH){
+   if(signal?.aborted)return '';
+   const slice=yearEntries.slice(i,i+BATCH);
+   const payloads=await Promise.all(slice.map(entry=>{
+    const key=String(entry.path);
+    if(!cachedYearIndexPromises.has(key)){
+     cachedYearIndexPromises.set(
+      key,
+      fetchJson(staticBase,'/'+key.replace(/^\/+/,''),null)
+       .then(res=>(res.status===200&&res.payload&&typeof res.payload.months==='object'?res.payload:null))
+       .catch(()=>null)
+     );
+    }
+    return cachedYearIndexPromises.get(key);
+   }));
+   if(signal?.aborted)return '';
+   for(const payload of payloads){
+    if(!payload||!payload.months)continue;
+    for(const [month,info] of Object.entries(payload.months)){
+     if(Array.isArray(info?.video_ids)&&info.video_ids.includes(videoId)){
+      return month;
+     }
+    }
+   }
+  }
+  return '';
+ }
+
  async function historicalStaticRow(videoId,day,staticBase,signal=null){
   if(!VALID_ID.test(videoId))return null;
-  const manifestResult=await fetchJson(staticBase,'/youtube/v1/manifest.json',signal);
-  if(manifestResult.aborted||manifestResult.status!==200)return null;
-  const manifest=manifestResult.payload||{};
-  if(manifest.schema_version!==1||!Array.isArray(manifest.months))return null;
+  const manifest=await loadStaticManifest(staticBase,signal);
+  if(signal?.aborted||!manifest||!Array.isArray(manifest.months))return null;
   const isPublished=(m)=>{
    const st=String(manifest.availability?.month_state?.[m]?.state||manifest.availability?.month_state?.[m]||'').toLowerCase();
    return !st||st==='published'||st==='available';
   };
+  const checkedMonths=new Set();
   const candidateMonths=[];
   const reqMonth=String(day||'').slice(0,7);
   if(/^\d{4}-\d{2}$/.test(reqMonth)&&isPublished(reqMonth))candidateMonths.push(reqMonth);
-  if(!candidateMonths.length){
-   const latest=manifest.months
-    .filter(item=>item&&/^\d{4}-\d{2}$/.test(String(item.month||''))&&typeof item.path==='string'&&isPublished(String(item.month)))
-    .sort((a,b)=>String(b.month).localeCompare(String(a.month)))[0];
-   if(latest)candidateMonths.push(String(latest.month));
-  }
+  const latest=manifest.months
+   .filter(item=>item&&/^\d{4}-\d{2}$/.test(String(item.month||''))&&typeof item.path==='string'&&isPublished(String(item.month)))
+   .sort((a,b)=>String(b.month).localeCompare(String(a.month)))[0];
+  if(latest&&!candidateMonths.includes(String(latest.month)))candidateMonths.push(String(latest.month));
+
   for(const month of candidateMonths){
-   const entry=manifest.months.find(item=>item&&String(item.month||'')===month&&typeof item.path==='string');
-   if(!entry||!String(entry.path).startsWith('youtube/v1/'))continue;
-   const monthResult=await fetchJson(staticBase,'/'+String(entry.path).replace(/^\/+/,''),signal);
-   if(monthResult.aborted||monthResult.status!==200)continue;
-   const payload=monthResult.payload||{};
-   if(payload.schema_version!==1||!Array.isArray(payload.videos))continue;
-   const row=payload.videos.find(item=>String(item?.video_id||'')===videoId);
-   const start=Date.parse(String(row?.actual_start||'')),end=Date.parse(String(row?.actual_end||''));
-   if(row&&Number.isFinite(start)&&Number.isFinite(end)&&end>start){
-    return {...row,lifecycle_state:'ended',state:'ended'};
-   }
+   checkedMonths.add(month);
+   const row=await fetchMonthRow(videoId,month,manifest,staticBase,signal);
+   if(signal?.aborted)return null;
+   if(row)return row;
   }
-  return null;
+
+  // Full-history fallback: locate exact YYYY-MM via year_indexes (2017–present) even with no ?day= hint
+  const discoveredMonth=await findMonthViaYearIndexes(videoId,manifest,staticBase,signal);
+  if(signal?.aborted||!discoveredMonth||checkedMonths.has(discoveredMonth))return null;
+  if(!isPublished(discoveredMonth))return null;
+  return fetchMonthRow(videoId,discoveredMonth,manifest,staticBase,signal);
  }
  async function resolve(videoId,options={}){
   const id=String(videoId||'');
@@ -80,7 +140,14 @@
    const result=await fetchJson(apiBase,'/v1/videos/'+encodeURIComponent(id)+'/metadata'+suffix,signal);
    if(result.aborted||signal?.aborted)return {status:'aborted',videoId:id,row:null,httpStatus:0};
    const payload=result.payload||{};
-   if(result.transportError)return {status:'error',videoId:id,row:payload,httpStatus:0,attempt};
+   if(result.transportError){
+    if(youtubeStaticBase){
+     const row=await historicalStaticRow(id,String(options.pttDay||''),youtubeStaticBase,signal);
+     if(signal?.aborted)return {status:'aborted',videoId:id,row:null,httpStatus:0};
+     if(row)return {status:'ready',videoId:id,row,httpStatus:200,source:'youtube-static',attempt};
+    }
+    return {status:'error',videoId:id,row:payload,httpStatus:0,attempt};
+   }
    if(result.status===200)return {status:'ready',videoId:id,row:payload,httpStatus:200,source:'metadata',attempt};
    const pending=result.status===202&&payload.status==='metadata_pending';
    const busy=result.status===429&&payload.error==='recovery_queue_busy';
@@ -89,7 +156,7 @@
     continue;
    }
    if(pending||busy)return {status:'pending',videoId:id,row:payload,httpStatus:result.status,attempt};
-   if(result.status===404&&youtubeStaticBase){
+   if(youtubeStaticBase){
     const row=await historicalStaticRow(id,String(options.pttDay||''),youtubeStaticBase,signal);
     if(signal?.aborted)return {status:'aborted',videoId:id,row:null,httpStatus:0};
     if(row)return {status:'ready',videoId:id,row,httpStatus:200,source:'youtube-static',attempt};
@@ -102,5 +169,5 @@
   return {status:'pending',videoId:id,row:null,httpStatus:202,attempt:maxAttempts};
  }
 
- window.HoloViewerVideoMetadata=Object.freeze({resolve,retryDelaySeconds});
+ window.HoloViewerVideoMetadata=Object.freeze({resolve,retryDelaySeconds,historicalStaticRow});
 })(window);
