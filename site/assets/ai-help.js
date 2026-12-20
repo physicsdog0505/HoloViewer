@@ -63,7 +63,7 @@
 
     var title = document.createElement("h2");
     title.id = "holodocchiAiHelpTitle";
-    title.textContent = "使用說明 🤖";
+    title.textContent = "使用說明蘿蔔";
 
     var closeBtn = document.createElement("button");
     closeBtn.type = "button";
@@ -162,7 +162,7 @@
       btn.type = "button";
       btn.id = "holodocchiAiHelpTrigger";
       btn.className = "ai-help-trigger";
-      btn.textContent = "使用說明 🤖";
+      btn.textContent = "使用說明蘿蔔";
       btn.addEventListener("click", openHelpDialog);
 
       footer.appendChild(btn);
@@ -180,7 +180,7 @@
       mBtn.type = "button";
       mBtn.id = "holodocchiAiHelpMobileTrigger";
       mBtn.className = "ai-help-mobile-trigger";
-      mBtn.textContent = "使用說明 🤖";
+      mBtn.textContent = "使用說明蘿蔔";
       mBtn.addEventListener("click", function () {
         mobileNav.hidden = true;
         openHelpDialog();
