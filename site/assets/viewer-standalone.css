@@ -1022,10 +1022,19 @@ body.immersive .viewer-workspace.workspace-focus.layout-primary{
 html[data-theme="dark"] .talent-origin-pill{
   border-color:rgba(232,126,154,.38);background:rgba(232,126,154,.14);color:#f3b0c2;
 }
-.talent-origin-pill--mobile{display:none}
+.talent-origin-mobile-bar{display:none}
 @media(max-width:760px){
+  .talent-origin-mobile-bar{
+    display:flex;align-items:center;flex:0 0 auto;
+    padding:6px 8px 2px;background:#080a0d;
+  }
   .talent-origin-pill--mobile{
-    display:inline-flex;margin-left:auto;height:26px;padding:0 10px;font-size:11.5px;
-    border-color:rgba(232,126,154,.42);background:rgba(232,126,154,.16);color:#f5b7c7;
+    display:inline-flex;height:28px;padding:0 12px;font-size:12px;
+    border-color:rgba(232,126,154,.45);background:rgba(232,126,154,.16);color:#f7c0ce;
+  }
+  body.has-talent-origin .viewer-shell{height:100dvh}
+  body.has-talent-origin .viewer-main,
+  body.has-talent-origin.settings-open .viewer-main{
+    flex:1 1 0!important;height:auto!important;min-height:0!important;
   }
 }

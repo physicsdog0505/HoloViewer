@@ -61,6 +61,7 @@
     } catch {
       // ignore
     }
+    document.body.classList.remove("has-talent-origin");
     document.querySelectorAll("[data-talent-origin-pill]").forEach((el) => el.remove());
   }
 
@@ -104,13 +105,18 @@
       if (!cfg) return;
 
       if (isViewer) {
+        document.body.classList.add("has-talent-origin");
         const topbar = document.querySelector(".viewer-topbar");
         if (topbar && !topbar.querySelector("[data-talent-origin-pill]")) {
           topbar.insertBefore(buildPill(cfg, "talent-origin-pill"), topbar.firstChild);
         }
-        const pttLine = document.querySelector(".ptt-title-line");
-        if (pttLine && !pttLine.querySelector("[data-talent-origin-pill]")) {
-          pttLine.appendChild(buildPill(cfg, "talent-origin-pill talent-origin-pill--mobile"));
+        const shell = document.querySelector(".viewer-shell");
+        if (shell && !shell.querySelector(".talent-origin-mobile-bar")) {
+          const bar = document.createElement("div");
+          bar.className = "talent-origin-mobile-bar";
+          bar.setAttribute("data-talent-origin-pill", "1");
+          bar.appendChild(buildPill(cfg, "talent-origin-pill talent-origin-pill--mobile"));
+          shell.insertBefore(bar, shell.firstChild);
         }
       } else if (isMusic) {
         const actions = document.querySelector(".mz-topbar-actions");

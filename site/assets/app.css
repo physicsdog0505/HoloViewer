@@ -990,6 +990,25 @@ html.home-preboot:not(.home-hydrated) #homeDynamic{visibility:hidden}
     letter-spacing:-.03em;
     line-height:1
   }
+  .mobile-bottom-dock a[data-mobile-dock-route="music"] span{
+    width:36px;
+    height:36px;
+    border-radius:999px;
+    background:linear-gradient(135deg,#d15684 0%,#8f67d6 55%,#5299e6 100%);
+    color:#fff;
+    font-size:20px;
+    font-weight:800;
+    border:1.5px solid rgba(255,255,255,.72);
+    box-shadow:0 3px 10px rgba(143,103,214,.32),inset 0 1px 0 rgba(255,255,255,.35);
+    transition:transform .15s ease,box-shadow .15s ease
+  }
+  .mobile-bottom-dock a[data-mobile-dock-route="music"]:active span{
+    transform:scale(.94)
+  }
+  html[data-theme="dark"] .mobile-bottom-dock a[data-mobile-dock-route="music"] span{
+    border-color:rgba(255,255,255,.26);
+    box-shadow:0 3px 12px rgba(143,103,214,.42),inset 0 1px 0 rgba(255,255,255,.28)
+  }
 }
 /* History calendar reuses Time Hub geometry with History-specific data density. */
 .history-hub .time-hub-legend .history-count{background:var(--brand-main)}
