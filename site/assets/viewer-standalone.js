@@ -129,6 +129,7 @@ const controls=document.getElementById('viewerControls');
 const persistentPlaybackControls=document.getElementById('persistentPlaybackControls');
 const settingsButton=document.getElementById('viewerSettings');
 const shareTimeButton=document.getElementById('viewerShareTime');
+const mobileShareTimeButton=document.getElementById('mobileShareTime');
 const callModeButton=document.getElementById('viewerCallMode');
 const toggleSidebarButton=document.getElementById('viewerToggleSidebar');
 const fullscreenButton=document.getElementById('viewerFullscreen');
@@ -621,9 +622,10 @@ function updateUrl(){
  refreshYoutubeChat();
  refreshVodMusicSetlist();
 }
-if(shareTimeButton){
+function bindShareTimeButton(btn,defaultLabel='分享時間點'){
+ if(!btn)return;
  let shareResetTimer=null;
- shareTimeButton.addEventListener('click',async()=>{
+ btn.addEventListener('click',async()=>{
   const sec=currentShareSeconds();
   const q=buildViewerQuery({includeTimestamp:sec>0,timestampSeconds:sec});
   const shareUrl=`${location.origin}/viewer/?${q.toString().replace(/%2C/gi,',')}`;
@@ -641,11 +643,20 @@ if(shareTimeButton){
     document.body.appendChild(ta);ta.select();copied=document.execCommand('copy');ta.remove();
    }catch{}
   }
+  if(!copied&&typeof navigator.share==='function'){
+   try{await navigator.share({url:shareUrl});copied=true;}catch{}
+  }
   clearTimeout(shareResetTimer);
-  shareTimeButton.textContent=copied?(sec>0?`已複製 ${formatShareTimestamp(sec)}`:'已複製連結'):'複製失敗';
-  shareResetTimer=setTimeout(()=>{shareTimeButton.textContent='分享時間點'},2200);
+  btn.textContent=copied?(sec>0?`已複製 ${formatShareTimestamp(sec)}`:'已複製連結'):'複製失敗';
+  btn.classList.toggle('is-copied',copied);
+  shareResetTimer=setTimeout(()=>{
+   btn.textContent=defaultLabel;
+   btn.classList.remove('is-copied');
+  },2200);
  });
 }
+bindShareTimeButton(shareTimeButton,'分享時間點');
+bindShareTimeButton(mobileShareTimeButton,'分享時間點');
 
 function callEditableTarget(target){
  if(!(target instanceof Element))return false;
