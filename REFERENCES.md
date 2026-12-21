@@ -65,6 +65,17 @@ PTT articles and pushes are third-party/user-generated content. Their
 appearance in a read-only HoloDocchi interface does not transfer ownership to
 this project and does not make that content MIT-licensed.
 
+## Holodex
+
+HoloDocchi's 24×24 custom multiview layout (`grid24`) and layout URL import
+compatibility are inspired by the open-source Holodex project:
+
+- Holodex:
+  https://github.com/HolodexNet/Holodex
+
+HoloDocchi is an independent project and is not affiliated with or endorsed by
+Holodex.
+
 ## Repository licensing
 
 Project-owned code eligible for relicensing is released under the MIT License.

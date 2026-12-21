@@ -62,8 +62,9 @@ class DiscussionFrontendTests(unittest.TestCase):
         main_block = re.search(r"\.discuss-push-main\{[^}]*\}", css)
         self.assertIsNotNone(main_block)
         main_css = main_block.group(0)
-        self.assertIn("display:grid", main_css)
-        self.assertIn("grid-template-columns:minmax(0,max-content) minmax(0,1fr)", main_css)
+        self.assertIn("display:block", main_css)
+        self.assertIn("overflow-wrap:anywhere", main_css)
+        self.assertIn("display:inline", body_css)
         self.assertIn(".discuss-push-prefix{", css)
 
         textarea_blocks = re.findall(r"\.discuss-body-field textarea\{[^}]*\}", css)

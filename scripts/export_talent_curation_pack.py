@@ -22,7 +22,7 @@ DEFAULT_STAGED_SUBS = (
     / "subtitles"
     / "videos"
 )
-DEFAULT_OUT_DIR = Path("/Users/hsuhsunshun/Holodocchi-Antigravity-Translation/working/ayame-curation-pack")
+DEFAULT_OUT_DIR = Path(__file__).resolve().parents[1] / "working" / "ayame-curation-pack"
 AYAME_CHANNEL_ID = "UC7fk0CB07ly8oSl0aqKkqFg"
 
 

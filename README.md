@@ -1,11 +1,11 @@
 # HoloDocchi
 
 > **繁體中文 / English**  
-> HoloDocchi 是一個非官方 Hololive 粉絲專案，整合直播發現、歷史直播瀏覽、多視角觀看、同時視聽、PTT 專串閱讀、字幕與日報內容。  
-> HoloDocchi is an unofficial Hololive fan project for livestream discovery, historical browsing, multi-view playback, watchalong experiences, PTT discussion timelines, subtitles, and daily digest content.
+> HoloDocchi 是一個非官方 Hololive 粉絲專案，整合直播發現、歷史直播瀏覽、24×24 自由多視角觀看、同時視聽、音樂歌回專區、推し專區、PTT 專串閱讀、字幕、日文學習與日報內容。  
+> HoloDocchi is an unofficial Hololive fan project for livestream discovery, historical browsing, 24×24 custom multi-view playback, watchalong experiences, music/karaoke archive, talent zones, PTT discussion timelines, subtitles, Japanese learning, and daily digest content.
 
-**網站 / Website:** https://holodocchi.com
-
+**網站 / Website:** https://holodocchi.com  
+**討論與許願社群 / Discord Community:** https://discord.gg/YmUbDVNb5M  
 **技術手冊 / Technical handbook:** [設計、可重現方法與失敗紀錄 / Design, reproducibility and failed approaches](handbook/README.md)
 
 > [!IMPORTANT]
@@ -18,7 +18,8 @@
 
 ### 繁體中文
 - [HoloDocchi 是什麼](#holodocchi-是什麼)
-- [目前功能](#目前功能)
+- [目前功能與頁面總覽](#目前功能與頁面總覽)
+- [目錄導覽與本地開發](#目錄導覽與本地開發)
 - [為什麼架構長這樣](#為什麼架構長這樣)
 - [資料怎麼處理](#資料怎麼處理)
 - [資料來源與資料面](#資料來源與資料面)
@@ -27,7 +28,8 @@
 
 ### English
 - [What HoloDocchi is](#what-holodocchi-is)
-- [Current features](#current-features)
+- [Current features and route overview](#current-features-and-route-overview)
+- [Repository map and quick start](#repository-map-and-quick-start)
 - [Why the architecture looks like this](#why-the-architecture-looks-like-this)
 - [How data is handled](#how-data-is-handled)
 - [Data sources and publication surfaces](#data-sources-and-publication-surfaces)
@@ -56,76 +58,68 @@ HoloDocchi 的目標不是重新託管 Hololive 影片，而是把「觀看 Holo
 
 ---
 
-## 目前功能
+## 目前功能與頁面總覽
 
-### 1. 今日直播
+| 頁面路徑 | 功能定位 |
+| --- | --- |
+| `/` | **今日直播**：正在直播、即將開始、已結束直播總覽與快速篩選（支援 `?lang=zh/ja/en` 多語介面） |
+| `/viewer/` | **單人／多人觀看介面**：預設並排、輪播、**24×24 自由多窗（支援拖拉縮放與 Holodex 版面網址匯入）**、單台播放器重載、自動錯誤恢復、直播清單定時靜默更新、字幕與 PTT／YouTube Chat 側欄 |
+| `/history` | **歷史直播**：依日期、成員、別名與 VOD 章節搜尋過往直播 |
+| `/m` | **HoloDocchi Music（歌回／音樂專區）**：整理歌回、翻唱與原創曲目時間點，支援連續點播與章節跳轉 |
+| `/oshi/` | **推し專區（Talent Zone）**：成員專屬頁面（如 `/ayame/`），整合活動公告、官方語音包索引、成員串門留言與精選內容 |
+| `/watchalong` | **同時視聽（Watchalong）**：主播時間軸與同步片源對齊、微調、段點切換與字幕彈幕 |
+| `/collab` | **多人連動**：同場活動或合作直播多視角整合觀看 |
+| `/daily/` | **Docchi News / Daily Digest**：近期直播重點與相關剪輯日報 |
+| `/learn/` | **日文學習（Hololive Textbook）**：結合直播語境的日文學習模組 |
+| `/ptt-today/` | **PTT 專串**：今日與歷史專串推文時間軸閱讀 |
+| `/discuss/` | **討論／問題回報專串 & 站方更新紀錄**：站內匿名回報、更新日誌，亦提供 [Discord 社群入口](https://discord.gg/YmUbDVNb5M) 供許願與交流 |
 
-首頁會整理正在直播、即將開始、狀態待更新與已結束的影片，讓使用者從「今天想看什麼」直接進入觀看。
+### 重點體驗細節
+- **自由多窗觀看（Grid24）**：參考 [Holodex](https://github.com/HolodexNet/Holodex) 的 24×24 多窗版面概念實作，支援 8 組預設版型、拖拉縮放、貼上 Holodex Multiview 網址直接匯入、以及單台獨立重載 `↻`。
+- **VOD 增強**：部分歷史 VOD 支援獨立發布的中文字幕、章節跳轉、歌回曲目表與成員留言彈幕。
+- **行動裝置最佳化**：提供手機底部導覽列、亮／暗色主題自動切換與防誤縮放輸入體驗。
 
-### 2. 歷史直播
+---
 
-可依日期與成員查詢過去直播，也支援常用名稱、暱稱與多語別名搜尋。
+## 目錄導覽與本地開發
 
-### 3. 自訂觀看
-
-可自由加入 YouTube 影片，建立單人或多人觀看版面，包含：
-
-- 多視角排列
-- 主視角切換
-- 主要聲音選擇
-- 連動播放／暫停
-- 沉浸模式
-- 多視角輪播
-- 搭配討論時間軸
-
-### 4. 多人連動
-
-針對同一活動或合作直播整理多個視角，方便在同一介面中快速切換與比較。
-
-### 5. 同時視聽 / Watchalong
-
-Watchalong 不只是單純把兩個播放器放在一起，而是把：
+### Repository 目錄結構
 
 ```text
-Hololive 主播時間軸
-+
-同步片源時間軸
-+
-對齊資訊
-=
-可同步觀看的同時視聽體驗
+.
+├── site/                    # 公開前端靜態網站（HTML / CSS / Vanilla JS，部署於 Cloudflare Workers Static Assets）
+│   ├── index.html           # 首頁（今日直播）
+│   ├── viewer/              # 單人／多人觀看介面（含 Grid24 自由多窗）
+│   ├── m/                   # HoloDocchi Music 音樂專區
+│   ├── oshi/                # 推し專區（Talent Zone）
+│   ├── watchalong/          # 同時視聽
+│   ├── daily/               # Docchi News 日報
+│   ├── learn/               # 日文學習模組
+│   ├── discuss/             # 討論／問題回報與站方更新紀錄
+│   └── assets/              # 前端腳本、樣式與前端核心模組
+├── cloudflare/              # Cloudflare Worker 路由與安全標頭（CSP、靜態資源整合）
+├── handbook/                # 系統設計、可重現方法與工程失敗紀錄手冊
+├── docs/                    # 補充設計文件與維運規格
+├── scripts/                 # 公開資料建置、發布前檢查與輔助腳本
+├── *-static/                # 各獨立資料面靜態發布範例與契約（daily-digest / learn / vod-subtitles / watchalong）
+└── test_*.{js,py}           # 前端單元測試（Node）與發布／衛生／契約測試（Python）
 ```
 
-介面可支援：
+### 本地預覽與測試
 
-- 主播畫面與同步片源
-- 對齊目前位置
-- 時間差微調
-- 段點切換
-- 並排／主畫面切換
-- 連動播放
-- 字幕與彈幕顯示
-- PTT / YouTube Chat 閱讀
+```bash
+# 1. 本地靜態預覽前端（或使用 Cloudflare Wrangler）
+python3 -m http.server 8080 --directory site
+# 或：cd cloudflare && npx wrangler dev
 
-### 6. PTT 專串
+# 2. 執行前端核心單元測試（Node.js >= 20）
+node --test test_multiview_grid24_core.js test_viewer_focus_playback.js test_music_zone_core.js test_vod_chapters.js test_vod_member_chats.js
 
-可閱讀今日專串與已整理的歷史專串資料。
+# 3. 執行公開倉庫衛生與靜態契約測試（Python >= 3.11）
+python3 -m unittest test_public_repo_hygiene.py test_discussion_frontend.py
+```
 
-PTT 文章與推文屬於第三方／使用者產生內容。HoloDocchi 提供閱讀、索引與時間軸整理，不主張擁有原始文字。
-
-### 7. 中文字幕
-
-HoloDocchi 可為部分 VOD 提供中文字幕。
-
-字幕資料與影片本身分離管理，避免字幕系統變成另一份重複的影片資料庫。
-
-### 8. Docchi News / Daily Digest
-
-將近期直播、重點內容與相關剪輯整理成較容易閱讀的日報形式。
-
-### 9. 行程與月曆
-
-包含直播月曆、生日、紀念日與歷史直播瀏覽，讓使用者能從時間維度回顧內容。
+歡迎透過 [GitHub Issues](https://github.com/physicsdog0505/HoloViewer/issues)、站內 `/discuss/` 或 [Discord 社群](https://discord.gg/YmUbDVNb5M) 參與討論、回報問題或提出功能許願。詳見 [CONTRIBUTING.md](CONTRIBUTING.md)。
 
 ---
 
@@ -381,76 +375,68 @@ Video playback is primarily provided through the official YouTube iframe player.
 
 ---
 
-## Current features
+## Current features and route overview
 
-### 1. Today's livestreams
+| Route | Purpose |
+| --- | --- |
+| `/` | **Today's livestreams**: live, upcoming, and ended streams with quick filters and `?lang=zh/ja/en` support |
+| `/viewer/` | **Single / multi-view player**: side-by-side, carousel, **24×24 custom grid (`grid24`) with drag/resize and Holodex Multiview URL import**, per-player reload & error recovery, silent live-rail refresh, subtitles, and PTT / YouTube Chat |
+| `/history` | **Historical streams**: search past streams by date, member, multilingual aliases, and VOD chapters |
+| `/m` | **HoloDocchi Music**: karaoke/song timestamp index, continuous playback, and setlist navigation |
+| `/oshi/` | **Talent Zone**: dedicated member hubs (e.g. `/ayame/`) with announcements, voice pack index, member-visit guestbook, and curated archives |
+| `/watchalong` | **Watchalong**: synchronized host + secondary source timeline alignment, fine offset controls, segments, and subtitles/danmaku |
+| `/collab` | **Multi-perspective collabs**: grouped views for multi-POV events and collaborations |
+| `/daily/` | **Docchi News / Daily Digest**: curated daily recaps and related clips |
+| `/learn/` | **Japanese Learning (Hololive Textbook)**: stream-contextualized Japanese study modules |
+| `/ptt-today/` | **PTT threads**: today's and archived PTT discussion timelines |
+| `/discuss/` | **Feedback & Changelog**: in-site feedback board, site changelog, plus our [Discord community](https://discord.gg/YmUbDVNb5M) |
 
-The home page organizes videos that are live, upcoming, awaiting updated status, or already ended, allowing viewers to move directly from “what should I watch today?” into playback.
+### Highlights
+- **24×24 Custom Multiview (`grid24`)**: Inspired by [Holodex](https://github.com/HolodexNet/Holodex)'s open-source multiview grid concept, supporting 8 presets, drag/resize, Holodex Multiview URL import, and independent per-player reload (`↻`).
+- **VOD Enhancements**: Independent Traditional Chinese subtitles, chapter navigation, karaoke setlists, and member-chat toast overlays for supported VODs.
+- **Mobile-friendly**: Dedicated bottom dock, light/dark themes, and mobile-safe layouts.
 
-### 2. Historical streams
+---
 
-Past streams can be searched by date and member. Common names, nicknames, and multilingual aliases are also supported.
+## Repository map and quick start
 
-### 3. Custom viewing
-
-Users can freely add YouTube videos and create single-view or multi-view layouts, including:
-
-- multi-perspective layouts;
-- primary-view switching;
-- primary-audio selection;
-- linked play / pause;
-- immersive mode;
-- rotating focus among multiple views;
-- discussion-timeline integration where applicable.
-
-### 4. Collaboration / multi-perspective viewing
-
-Multiple perspectives from the same event or collaboration can be organized together for quick switching and comparison within one interface.
-
-### 5. Watchalong
-
-Watchalong is more than simply placing two video players next to each other. It combines:
+### Repository layout
 
 ```text
-Hololive host timeline
-+
-synchronized source timeline
-+
-alignment information
-=
-a synchronized watchalong experience
+.
+├── site/                    # Public frontend (HTML / CSS / Vanilla JS, Cloudflare Workers Static Assets)
+│   ├── index.html           # Home (Today's livestreams)
+│   ├── viewer/              # Single / multi-view player (including Grid24)
+│   ├── m/                   # HoloDocchi Music zone
+│   ├── oshi/                # Talent Zone hubs
+│   ├── watchalong/          # Watchalong synchronized viewer
+│   ├── daily/               # Docchi News daily digest
+│   ├── learn/               # Japanese learning modules
+│   ├── discuss/             # Feedback board & site changelog
+│   └── assets/              # Frontend scripts, stylesheets, and core UI modules
+├── cloudflare/              # Cloudflare Worker entry, routing, and CSP security headers
+├── handbook/                # Technical handbook: architecture, reproducibility, and failed approaches
+├── docs/                    # Additional design notes and operational specs
+├── scripts/                 # Public build, verification, and helper scripts
+├── *-static/                # Static publication surface contracts (daily-digest / learn / vod-subtitles / watchalong)
+└── test_*.{js,py}           # Node frontend unit tests and Python contract / repo hygiene tests
 ```
 
-The interface can support:
+### Local preview and tests
 
-- the host video and synchronized source;
-- aligning the current playback position;
-- fine adjustment of timing differences;
-- segment switching;
-- side-by-side and primary-view switching;
-- linked playback;
-- subtitle and danmaku display;
-- PTT / YouTube Chat viewing.
+```bash
+# 1. Serve the frontend locally (or use Wrangler)
+python3 -m http.server 8080 --directory site
+# or: cd cloudflare && npx wrangler dev
 
-### 6. PTT threads
+# 2. Run frontend unit tests (Node.js >= 20)
+node --test test_multiview_grid24_core.js test_viewer_focus_playback.js test_music_zone_core.js test_vod_chapters.js test_vod_member_chats.js
 
-Users can read the current day's thread and organized historical thread data.
+# 3. Run repo hygiene & frontend contract tests (Python >= 3.11)
+python3 -m unittest test_public_repo_hygiene.py test_discussion_frontend.py
+```
 
-PTT articles and pushes are third-party / user-generated content. HoloDocchi provides reading, indexing, and timeline organization, but does not claim ownership of the original text.
-
-### 7. Traditional Chinese subtitles
-
-HoloDocchi can provide Traditional Chinese subtitles for selected VODs.
-
-Subtitle data is managed separately from the videos themselves so that the subtitle system does not become a duplicate video metadata database.
-
-### 8. Docchi News / Daily Digest
-
-Recent streams, notable content, and related clips are organized into a more readable daily digest format.
-
-### 9. Schedule and calendar
-
-The site includes stream calendars, birthdays, anniversaries, and historical-stream browsing so users can explore content from a time-based perspective.
+Feedback, bug reports, and feature requests are welcome via [GitHub Issues](https://github.com/physicsdog0505/HoloViewer/issues), `/discuss/`, or our [Discord community](https://discord.gg/YmUbDVNb5M). See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ---
 

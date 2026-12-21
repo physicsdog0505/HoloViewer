@@ -12,6 +12,7 @@ remain subject to their respective rights and terms.
 - YouTube / Google
 - PTT
 - Cloudflare
+- Holodex (open-source multiview grid layout concept & compatible layout URL format reference)
 - Streamlit (legacy smoke-preview lineage)
 - Python and JavaScript ecosystem dependencies
 

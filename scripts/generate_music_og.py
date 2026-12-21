@@ -20,8 +20,9 @@ import urllib.request
 from pathlib import Path
 
 CHROME = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
-DEFAULT_SITE = Path("/Users/hsuhsunshun/.gemini/antigravity/scratch/holoviewer-issue-594/site")
-DEFAULT_CACHE = Path("/Users/hsuhsunshun/.gemini/antigravity/scratch/holoviewer-issue-594/.cache/og-thumbs")
+REPO_ROOT = Path(__file__).resolve().parents[1]
+DEFAULT_SITE = REPO_ROOT / "site"
+DEFAULT_CACHE = REPO_ROOT / ".cache" / "og-thumbs"
 
 
 def fetch_thumb(video_id: str, cache_dir: Path) -> Path | None:
