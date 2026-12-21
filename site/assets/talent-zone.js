@@ -78,6 +78,8 @@
     programLimit: 36,
     // Music tab
     songQuery: "",
+    // Voice packs tab
+    voiceFilter: "all",
     // All streams tab
     allYear: "all",
     allCategory: "all",
@@ -174,7 +176,7 @@
   function readUrlState() {
     const params = new URLSearchParams(location.search);
     const tab = params.get("tab");
-    if (["overview", "all", "music", "games", "programs", "nonlive", "visits"].includes(tab)) {
+    if (["overview", "all", "music", "games", "programs", "nonlive", "visits", "voices"].includes(tab)) {
       state.activeTab = tab;
     }
     const game = params.get("game");
@@ -1531,6 +1533,78 @@
     `;
   }
 
+  function renderVoicesTab() {
+    const packs = (state.data && state.data.voice_packs) || [];
+    const credit = state.data && state.data.voice_packs_credit;
+    const lang = i18n.getLang();
+
+    const countByKind = {
+      all: packs.length,
+      asmr: packs.filter((p) => p.kind === "asmr").length,
+      milestone: packs.filter((p) => p.kind === "milestone").length,
+      situation: packs.filter((p) => p.kind === "situation").length,
+    };
+
+    const filtered =
+      state.voiceFilter === "all"
+        ? packs
+        : packs.filter((p) => p.kind === state.voiceFilter);
+
+    const kindLabel = (k) => {
+      if (k === "asmr") return t("voiceAsmr");
+      if (k === "milestone") return t("voiceMilestone");
+      return t("voiceSituation");
+    };
+
+    const creditHtml = credit
+      ? `<a class="tz-voice-credit" href="${esc(credit.url)}" target="_blank" rel="noopener noreferrer">
+          <span>${esc(t("voiceCredit", { name: credit.name, handle: credit.handle }))}</span>
+          ${credit.updated_at ? `<span class="tz-voice-credit-date">${esc(t("voiceUpdated", { date: credit.updated_at }))}</span>` : ""}
+          <span aria-hidden="true">↗</span>
+        </a>`
+      : "";
+
+    els.status.textContent = "";
+    els.content.innerHTML = `
+      <section class="tz-section">
+        <div class="tz-section-head tz-voice-head">
+          <h2>Voice Packs (${filtered.length})</h2>
+          ${creditHtml}
+        </div>
+        <div class="tz-filter-row" style="margin-bottom:16px;">
+          ${[
+            ["all", t("voiceAll")],
+            ["asmr", t("voiceAsmr")],
+            ["milestone", t("voiceMilestone")],
+            ["situation", t("voiceSituation")],
+          ]
+            .map(
+              ([k, label]) =>
+                `<button type="button" class="tz-chip${state.voiceFilter === k ? " active" : ""}" data-voice-filter="${k}">${esc(label)} <span class="tz-chip-count">${countByKind[k]}</span></button>`
+            )
+            .join("")}
+        </div>
+        <div class="tz-voice-grid">
+          ${filtered
+            .map((p) => {
+              const note = (lang === "ja" ? p.note_ja : lang === "en" ? p.note_en : p.note_zh) || p.note_zh || "";
+              return `
+                <a class="tz-voice-card" href="${esc(p.url)}" target="_blank" rel="noopener noreferrer">
+                  <div class="tz-voice-card-top">
+                    <span class="tz-voice-badge is-${esc(p.kind || "situation")}">${esc(kindLabel(p.kind))}</span>
+                    <span class="tz-voice-cta">${esc(t("voiceShopBtn"))}</span>
+                  </div>
+                  <h3 class="tz-voice-title">${esc(p.title)}</h3>
+                  ${note ? `<p class="tz-voice-note">${esc(note)}</p>` : ""}
+                </a>
+              `;
+            })
+            .join("")}
+        </div>
+      </section>
+    `;
+  }
+
   function renderActiveView() {
     els.tabs.querySelectorAll(".tz-tab").forEach((btn) => {
       const on = btn.dataset.tab === state.activeTab;
@@ -1561,6 +1635,9 @@
         break;
       case "visits":
         renderVisitsTab();
+        break;
+      case "voices":
+        renderVoicesTab();
         break;
       default:
         renderOverview();
@@ -1738,6 +1815,13 @@
       if (genreBtn) {
         state.gameGenre = genreBtn.dataset.gameGenre;
         renderGamesTab();
+        return;
+      }
+
+      const voiceFilterBtn = e.target.closest("[data-voice-filter]");
+      if (voiceFilterBtn) {
+        state.voiceFilter = voiceFilterBtn.dataset.voiceFilter;
+        renderVoicesTab();
         return;
       }
 

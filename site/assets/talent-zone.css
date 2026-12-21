@@ -2236,3 +2236,139 @@ html[data-theme="dark"] .tz-art-switcher {
     padding: 11px 12px;
   }
 }
+
+
+/* Voice Packs Tab */
+.tz-voice-head {
+  flex-wrap: wrap;
+  gap: 8px 14px;
+}
+
+.tz-voice-credit {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 12px;
+  border-radius: 999px;
+  border: 1px solid color-mix(in srgb, var(--tz-accent) 22%, var(--tz-card-border));
+  background: color-mix(in srgb, var(--tz-card-bg) 92%, transparent);
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: border-color 0.15s ease, color 0.15s ease, background 0.15s ease;
+}
+
+.tz-voice-credit:hover {
+  border-color: var(--tz-accent);
+  color: var(--tz-accent);
+}
+
+.tz-voice-credit-date {
+  opacity: 0.78;
+  font-variant-numeric: tabular-nums;
+}
+
+.tz-voice-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+
+@media (max-width: 1020px) {
+  .tz-voice-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .tz-voice-grid {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+}
+
+.tz-voice-card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 15px 16px;
+  border-radius: 16px;
+  background: var(--tz-card-bg);
+  border: 1px solid var(--tz-card-border);
+  text-decoration: none;
+  color: var(--text);
+  transition: transform 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.tz-voice-card:hover {
+  transform: translateY(-2px);
+  border-color: color-mix(in srgb, var(--tz-accent) 52%, var(--tz-card-border));
+  box-shadow: 0 8px 20px rgba(124, 50, 64, 0.08);
+}
+
+.tz-voice-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.tz-voice-badge {
+  font-size: 11px;
+  font-weight: 700;
+  padding: 3px 9px;
+  border-radius: 999px;
+  letter-spacing: 0.02em;
+}
+
+.tz-voice-badge.is-asmr {
+  background: rgba(143, 103, 196, 0.14);
+  color: #6f4ca0;
+}
+
+.tz-voice-badge.is-milestone {
+  background: color-mix(in srgb, var(--tz-accent) 13%, transparent);
+  color: var(--tz-accent);
+}
+
+.tz-voice-badge.is-situation {
+  background: rgba(194, 133, 66, 0.14);
+  color: #966024;
+}
+
+html[data-theme="dark"] .tz-voice-badge.is-asmr {
+  background: rgba(178, 146, 224, 0.18);
+  color: #d6c0f5;
+}
+
+html[data-theme="dark"] .tz-voice-badge.is-situation {
+  background: rgba(224, 168, 96, 0.18);
+  color: #f0c98d;
+}
+
+.tz-voice-cta {
+  font-size: 11.5px;
+  font-weight: 600;
+  color: var(--muted);
+  white-space: nowrap;
+}
+
+.tz-voice-card:hover .tz-voice-cta {
+  color: var(--tz-accent);
+}
+
+.tz-voice-title {
+  margin: 0;
+  font-size: 14.5px;
+  font-weight: 700;
+  line-height: 1.45;
+  color: var(--text);
+}
+
+.tz-voice-note {
+  margin: 0;
+  font-size: 12px;
+  line-height: 1.45;
+  color: var(--muted);
+}
