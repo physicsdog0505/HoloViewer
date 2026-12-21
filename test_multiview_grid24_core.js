@@ -123,4 +123,19 @@ for(let i=0;i<mcLayout.length;i++){
 assert.strictEqual(Core.parseHolodexMultiview('https://holodex.net/multiview').ok,false);
 assert.strictEqual(Core.parseHolodexMultiview('').ok,false);
 
+// 11. YouTube IFrame 200x200px minimum video-cell guardrail
+assert.strictEqual(Core.MIN_VIDEO_PX,200);
+const span1280=Core.minVideoGridSpan(1280/24,720/24);
+assert.deepStrictEqual(span1280,{minW:4,minH:7},'1280x720 grid requires at least 4x7 cells to stay >= 200x200px');
+const resizeBase=[
+ {id:'video:aaaaaaaaaaa',kind:'video',videoId:'aaaaaaaaaaa',x:0,y:0,w:12,h:12},
+ {id:'ptt0',kind:'ptt',chatIndex:0,x:18,y:0,w:6,h:24}
+];
+const vidResized=Core.resizeCell(resizeBase,'video:aaaaaaaaaaa',2,2,span1280);
+const vCell=vidResized.cells.find(c=>c.id==='video:aaaaaaaaaaa');
+assert.deepStrictEqual({w:vCell.w,h:vCell.h},{w:4,h:7},'video cell must clamp to >= 200x200px span');
+const pttResized=Core.resizeCell(resizeBase,'ptt0',3,4,span1280);
+const pCell=pttResized.cells.find(c=>c.id==='ptt0');
+assert.deepStrictEqual({w:pCell.w,h:pCell.h},{w:3,h:4},'ptt chat cell may still resize to MIN_W x MIN_H');
+
 console.log('test_multiview_grid24_core.js: ALL PASSED');

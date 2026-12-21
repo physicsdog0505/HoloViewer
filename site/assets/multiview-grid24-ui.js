@@ -566,7 +566,10 @@
    }else{
     const nw=dragState.orig.w+dxCols;
     const nh=dragState.orig.h+dyRows;
-    const res=Core.resizeCell(cells,dragState.cellId,nw,nh);
+    const minSpan=typeof Core.minVideoGridSpan==='function'
+     ?Core.minVideoGridSpan(dragState.colW,dragState.rowH)
+     :null;
+    const res=Core.resizeCell(cells,dragState.cellId,nw,nh,minSpan);
     const updated=res.cells.find(c=>c.id===dragState.cellId)||dragState.orig;
     dragState.preview=updated;
     dragState.action=res.changed?'resize':'blocked';
@@ -583,7 +586,7 @@
    document.body.classList.remove('grid24-interacting');
    if(ghostEl)ghostEl.hidden=true;
 
-   const {type,cellId,preview,orig}=dragState;
+   const {type,cellId,preview,orig,colW,rowH}=dragState;
    dragState=null;
 
    if(type==='move'){
@@ -595,7 +598,10 @@
      notifyChanged();
     }
    }else{
-    const res=Core.resizeCell(cells,cellId,preview.w,preview.h);
+    const minSpan=typeof Core.minVideoGridSpan==='function'
+     ?Core.minVideoGridSpan(colW,rowH)
+     :null;
+    const res=Core.resizeCell(cells,cellId,preview.w,preview.h,minSpan);
     if(res.changed&&(preview.w!==orig.w||preview.h!==orig.h)){
      activeFamily='custom';
      cells=res.cells;

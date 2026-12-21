@@ -8,6 +8,17 @@
  const GRID_ROWS=24;
  const MIN_W=3;
  const MIN_H=4;
+ const MIN_VIDEO_PX=200;
+
+ function minVideoGridSpan(colW,rowH){
+  const minW=Number.isFinite(colW)&&colW>0
+   ?Math.max(MIN_W,Math.min(GRID_COLS,Math.ceil(MIN_VIDEO_PX/colW)))
+   :MIN_W;
+  const minH=Number.isFinite(rowH)&&rowH>0
+   ?Math.max(MIN_H,Math.min(GRID_ROWS,Math.ceil(MIN_VIDEO_PX/rowH)))
+   :MIN_H;
+  return {minW,minH};
+ }
  const VIDEO_ID_RE=/^[A-Za-z0-9_-]{11}$/;
  const CHAT_ID_RE=/^chat(\d*)$/i;
  const PTT_ID_RE=/^ptt(\d*)$/i;
@@ -387,26 +398,33 @@
   return {cells:list,action:'blocked'};
  }
 
- function resizeCell(cells,id,targetW,targetH){
+ function resizeCell(cells,id,targetW,targetH,options){
   const list=cells.map(c=>({...c}));
   const idx=list.findIndex(c=>c.id===id);
   if(idx<0)return {cells:list,changed:false};
   const cell=list[idx];
-  let w=Math.max(MIN_W,Math.min(GRID_COLS-cell.x,Math.round(targetW)));
-  let h=Math.max(MIN_H,Math.min(GRID_ROWS-cell.y,Math.round(targetH)));
+  const isVideo=cell.kind==='video';
+  const effMinW=isVideo&&options&&Number.isFinite(options.minW)
+   ?Math.max(MIN_W,Math.min(GRID_COLS,Math.round(options.minW)))
+   :MIN_W;
+  const effMinH=isVideo&&options&&Number.isFinite(options.minH)
+   ?Math.max(MIN_H,Math.min(GRID_ROWS,Math.round(options.minH)))
+   :MIN_H;
+  let w=Math.max(effMinW,Math.min(GRID_COLS-cell.x,Math.round(targetW)));
+  let h=Math.max(effMinH,Math.min(GRID_ROWS-cell.y,Math.round(targetH)));
 
   // Clamp against blocking neighbors without overlapping
   const others=list.filter((_,i)=>i!==idx);
   // First clamp width against neighbors overlapping vertically with proposed height
   for(const o of others){
    if(cell.y<o.y+o.h&&cell.y+h>o.y&&o.x>=cell.x+cell.w){
-    if(cell.x+w>o.x)w=Math.max(MIN_W,o.x-cell.x);
+    if(cell.x+w>o.x)w=Math.max(effMinW,o.x-cell.x);
    }
   }
   // Then clamp height against neighbors overlapping horizontally with clamped width
   for(const o of others){
    if(cell.x<o.x+o.w&&cell.x+w>o.x&&o.y>=cell.y+cell.h){
-    if(cell.y+h>o.y)h=Math.max(MIN_H,o.y-cell.y);
+    if(cell.y+h>o.y)h=Math.max(effMinH,o.y-cell.y);
    }
   }
   // Final safety check
@@ -504,6 +522,8 @@
   GRID_ROWS,
   MIN_W,
   MIN_H,
+  MIN_VIDEO_PX,
+  minVideoGridSpan,
   parseHolodexMultiview,
   encodeHolodexMultiview,
   toHolodexUrl,
