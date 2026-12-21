@@ -3418,6 +3418,162 @@ let transcriptAutoFollow=true;
 let transcriptActiveIndex=-1;
 let transcriptRenderedCues=[];
 let transcriptRowNodes=[];
+let transcriptAliasGroups=[];
+let transcriptAliasesLoaded=false;
+
+const EXTRA_TRANSCRIPT_ALIASES=[
+ ['百鬼あやめ','百鬼','百鬼綾目','大小姐','阿鬼','阿雅咩','阿亞咩','あやめ','ayame','ojou','お嬢'],
+ ['猫又おかゆ','貓又小粥','小粥','おかゆ','okayu','阿粥'],
+ ['戌神ころね','戌神沁音','狗狗','ころね','korone'],
+ ['大空スバル','大空昴','486','鴨子','スバル','subaru'],
+ ['兎田ぺこら','兔田佩克拉','兔子','ぺこら','pekora'],
+ ['白上フブキ','白上吹雪','好狐','狐狸','フブキ','fubuki'],
+ ['大神ミオ','大神澪','mio','ミオ','澪媽']
+];
+
+function normTranscriptText(s){
+ return String(s||'').normalize('NFKC').toLowerCase().replace(/\s+/g,' ').trim();
+}
+
+function ensureTranscriptAliasesLoaded(){
+ if(transcriptAliasesLoaded)return;
+ transcriptAliasesLoaded=true;
+ const seeded=EXTRA_TRANSCRIPT_ALIASES.map(g=>g.map(normTranscriptText).filter(Boolean));
+ transcriptAliasGroups=seeded;
+ Promise.allSettled([
+  fetch('/data/search/member-aliases.v1.json').then(r=>r.ok?r.json():null),
+  fetch('/assets/search/history-content-aliases.v1.json').then(r=>r.ok?r.json():null)
+ ]).then(([memRes,contentRes])=>{
+  const merged=[...seeded];
+  const memData=memRes.status==='fulfilled'?memRes.value:null;
+  for(const m of Array.isArray(memData?.members)?memData.members:[]){
+   const vals=[
+    m.canonical_name,
+    ...(Array.isArray(m.aliases)?m.aliases.filter(a=>a&&a.enabled!==false).map(a=>a.value):[])
+   ].map(normTranscriptText).filter(v=>v.length>=2);
+   if(vals.length>1)merged.push([...new Set(vals)]);
+  }
+  const contentData=contentRes.status==='fulfilled'?contentRes.value:null;
+  for(const g of Array.isArray(contentData?.groups)?contentData.groups:[]){
+   const vals=(Array.isArray(g)?g:[]).map(normTranscriptText).filter(Boolean);
+   if(vals.length>1)merged.push([...new Set(vals)]);
+  }
+  transcriptAliasGroups=merged;
+  if(transcriptMode&&transcriptSearchQuery.trim())renderTranscriptRows();
+ }).catch(()=>{});
+}
+
+function expandTranscriptTokenGroups(query){
+ const rawTokens=normTranscriptText(query).split(/\s+/).filter(Boolean);
+ if(!rawTokens.length)return [];
+ return rawTokens.map(tok=>{
+  const set=new Set([tok]);
+  for(const grp of transcriptAliasGroups){
+   if(grp.includes(tok))grp.forEach(a=>set.add(a));
+  }
+  return [...set].sort((a,b)=>b.length-a.length);
+ });
+}
+
+function makeBigrams(text){
+ const clean=normTranscriptText(text).replace(/\s+/g,'');
+ if(clean.length<2)return clean?[clean]:[];
+ const out=new Set();
+ for(let i=0;i<clean.length-1;i++)out.add(clean.slice(i,i+2));
+ return [...out];
+}
+
+function filterTranscriptCues(cues,query){
+ const tokenGroups=expandTranscriptTokenGroups(query);
+ if(!tokenGroups.length)return {items:cues,fuzzy:false,highlightTerms:[]};
+ const highlightTerms=[...new Set(tokenGroups.flat())].filter(t=>t.length>=1);
+
+ // 1. Multi-token + alias match on same cue OR adjacent window (+/- 1 cue for split sentences)
+ const exactHits=[];
+ for(let i=0;i<cues.length;i++){
+  const selfText=normTranscriptText(cues[i].translation||'');
+  if(!selfText)continue;
+  const selfAll=tokenGroups.every(aliases=>aliases.some(a=>selfText.includes(a)));
+  if(selfAll){
+   exactHits.push({cue:cues[i],score:3});
+   continue;
+  }
+  if(tokenGroups.length>1){
+   const selfAny=tokenGroups.some(aliases=>aliases.some(a=>selfText.includes(a)));
+   if(selfAny){
+    const winText=normTranscriptText(
+     `${cues[i-1]?.translation||''} ${cues[i].translation||''} ${cues[i+1]?.translation||''}`
+    );
+    if(tokenGroups.every(aliases=>aliases.some(a=>winText.includes(a)))){
+     exactHits.push({cue:cues[i],score:2});
+    }
+   }
+  }
+ }
+ if(exactHits.length){
+  return {items:exactHits.map(h=>h.cue),fuzzy:false,highlightTerms};
+ }
+
+ // 2. Fuzzy bigram fallback when memory is approximate / wording differs slightly
+ const queryBigrams=new Set();
+ for(const aliases of tokenGroups){
+  for(const a of aliases.slice(0,4)){
+   for(const bg of makeBigrams(a))queryBigrams.add(bg);
+  }
+ }
+ const bgList=[...queryBigrams];
+ if(!bgList.length)return {items:[],fuzzy:true,highlightTerms};
+ const fuzzyHits=[];
+ for(let i=0;i<cues.length;i++){
+  const text=normTranscriptText(cues[i].translation||'');
+  if(!text)continue;
+  let hits=0;
+  for(const bg of bgList){
+   if(text.includes(bg))hits+=1;
+  }
+  if(hits>0)fuzzyHits.push({cue:cues[i],score:hits,idx:i});
+ }
+ fuzzyHits.sort((a,b)=>b.score-a.score||a.idx-b.idx);
+ return {items:fuzzyHits.slice(0,25).map(h=>h.cue),fuzzy:true,highlightTerms:bgList};
+}
+
+function appendHighlightedText(container,text,terms){
+ const raw=String(text||'');
+ if(!terms||!terms.length){
+  container.textContent=raw;
+  return;
+ }
+ const lower=raw.normalize('NFKC').toLowerCase();
+ // Find first matching term (longest first) for clean, non-noisy highlighting
+ const sorted=[...terms].filter(t=>t.length>=1).sort((a,b)=>b.length-a.length);
+ const spans=[];
+ for(const term of sorted){
+  let pos=0;
+  while(pos<lower.length){
+   const idx=lower.indexOf(term,pos);
+   if(idx<0)break;
+   const end=idx+term.length;
+   if(!spans.some(s=>idx<s[1]&&end>s[0]))spans.push([idx,end]);
+   pos=end;
+  }
+  if(spans.length>=6)break;
+ }
+ if(!spans.length){
+  container.textContent=raw;
+  return;
+ }
+ spans.sort((a,b)=>a[0]-b[0]);
+ let cursor=0;
+ for(const [start,end] of spans){
+  if(start>cursor)container.append(document.createTextNode(raw.slice(cursor,start)));
+  const mark=document.createElement('mark');
+  mark.className='vod-transcript-mark';
+  mark.textContent=raw.slice(start,end);
+  container.append(mark);
+  cursor=end;
+ }
+ if(cursor<raw.length)container.append(document.createTextNode(raw.slice(cursor)));
+}
 
 function formatTranscriptTime(sec){
  const total=Math.max(0,Math.floor(Number(sec)||0));
@@ -3438,6 +3594,7 @@ function activeTranscriptSource(){
 
 function renderTranscriptRows(){
  if(!vodTranscriptList)return;
+ ensureTranscriptAliasesLoaded();
  const src=activeTranscriptSource();
  vodTranscriptList.replaceChildren();
  transcriptRowNodes=[];
@@ -3450,15 +3607,16 @@ function renderTranscriptRows(){
   return;
  }
  transcriptVideoId=src.videoId;
- const q=transcriptSearchQuery.normalize('NFKC').toLowerCase().trim();
- const filtered=q
-  ?src.cues.filter(c=>String(c.translation||'').normalize('NFKC').toLowerCase().includes(q))
-  :src.cues;
+ const q=transcriptSearchQuery.trim();
+ const matched=q?filterTranscriptCues(src.cues,q):{items:src.cues,fuzzy:false,highlightTerms:[]};
+ const filtered=matched.items;
  if(vodTranscriptCount){
-  vodTranscriptCount.textContent=q?`${filtered.length} / ${src.cues.length}`:`${src.cues.length} 句`;
+  vodTranscriptCount.textContent=q
+   ?(matched.fuzzy?`相近 ${filtered.length} 句`:`${filtered.length} / ${src.cues.length}`)
+   :`${src.cues.length} 句`;
  }
  if(!filtered.length){
-  vodTranscriptList.append(node('div',`找不到包含「${transcriptSearchQuery.trim()}」的台詞。`,'vod-transcript-empty'));
+  vodTranscriptList.append(node('div',`找不到與「${q}」相關的台詞，可試試較短的關鍵字或暱稱。`,'vod-transcript-empty'));
   return;
  }
  const frag=document.createDocumentFragment();
@@ -3468,7 +3626,8 @@ function renderTranscriptRows(){
   row.setAttribute('role','listitem');
   const sec=Math.max(0,Math.floor(Number(cue.start)||0));
   const timeEl=node('span',formatTranscriptTime(sec),'vod-transcript-time');
-  const textEl=node('span',String(cue.translation||''),'vod-transcript-text');
+  const textEl=node('span','','vod-transcript-text');
+  appendHighlightedText(textEl,String(cue.translation||''),matched.highlightTerms);
   row.addEventListener('click',()=>{
    const p=players[primaryIndex]||players[0]||null;
    try{

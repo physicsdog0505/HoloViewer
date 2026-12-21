@@ -851,6 +851,7 @@ body.immersive .viewer-workspace.workspace-focus.layout-primary{
 }
 .vod-transcript-row.is-active .vod-transcript-time{color:#f2b8dc}
 .vod-transcript-text{min-width:0;overflow-wrap:anywhere}
+.vod-transcript-mark{background:rgba(217,132,184,.32);color:#fff;border-radius:3px;padding:0 2px}
 .vod-transcript-empty{
   padding:28px 16px;text-align:center;color:#8f99a8;font-size:13px
 }
