@@ -2347,6 +2347,52 @@
 
   /* ---- Player UI Rendering ---- */
 
+  const vodChaptersLoader =
+    typeof window !== "undefined" &&
+    window.HoloViewerVodChapters &&
+    typeof window.HoloViewerVodChapters.createLoader === "function"
+      ? window.HoloViewerVodChapters.createLoader({
+          baseUrl: String(
+            window.HOLOVIEWER_CONFIG?.vodSubtitleStaticBase ||
+              window.HOLOVIEWER_CONFIG?.vodSubtitleAvailability?.base ||
+              ""
+          ),
+          indexPath: String(
+            window.HOLOVIEWER_CONFIG?.vodSubtitleAvailability?.chaptersIndexPath ||
+              "/data/chapters/index.json"
+          ),
+        })
+      : null;
+
+  async function enhanceStreamWithVodChapters(detail) {
+    if (!vodChaptersLoader || !detail || !detail.video_id) return;
+    const vid = detail.video_id;
+    let vodCh = null;
+    try {
+      vodCh = await vodChaptersLoader.loadVideo(vid);
+    } catch {
+      return;
+    }
+    if (!vodCh || !state.currentStream || state.currentStream.video_id !== vid) return;
+    const lang = (window.HoloDocchiMusicI18n && window.HoloDocchiMusicI18n.lang) || "zh";
+    const ov = window.HoloViewerVodChapters.localizeOverview(vodCh, lang);
+    if (ov) {
+      $("mzDetailSummary").textContent = ov;
+    }
+    if (Array.isArray(vodCh.chapters) && vodCh.chapters.length > 0) {
+      const upgradedTalks = vodCh.chapters.map((ch) => {
+        const loc = window.HoloViewerVodChapters.localizeChapter(ch, lang);
+        return {
+          title_zh_tw: loc.title,
+          summary_zh_tw: loc.summary,
+          start_seconds: Math.max(0, Math.floor((Number(ch.start_ms) || 0) / 1000)),
+          clips: [],
+        };
+      });
+      renderTalkChapters({ ...detail, talk_chapters: upgradedTalks });
+    }
+  }
+
   function renderStreamDetail(detail) {
     $("mzDetailTypeBadge").textContent = detail.type_bucket === "3d_live" ? T("type3dLive") : T("typeKaraoke");
     $("mzDetailTypeBadge").className =
@@ -2363,6 +2409,7 @@
 
     renderSetlistItems(detail);
     renderTalkChapters(detail);
+    void enhanceStreamWithVodChapters(detail);
     renderClips(detail);
   }
 
