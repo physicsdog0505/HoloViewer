@@ -5,7 +5,7 @@
   "status": "seed_for_owner_review",
   "scope": {
     "source": "site/assets/app.js TIME_HUB_MEMBERS",
-    "identity_count": 72,
+    "identity_count": 81,
     "note": "V1 covers the 69 identities currently present in the frontend member registry. It is not yet a complete historical-channel registry; #50 must reconcile this against YouTube Static manifest channel_indexes before treating coverage as complete."
   },
   "normalization_contract": {
@@ -3549,6 +3549,587 @@
         },
         {
           "value": "めくぱーく",
+          "type": "alias",
+          "strength": "strong",
+          "source": "community_seed",
+          "enabled": true
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "channel_id": "UCS9uQI-jC3DE0L4IpXyvr6w",
+      "canonical_name": "桐生ココ",
+      "aliases": [
+        {
+          "value": "桐生ココ",
+          "type": "canonical",
+          "strength": "strong",
+          "source": "canonical",
+          "enabled": true
+        },
+        {
+          "value": "Kiryu Coco",
+          "type": "alias",
+          "strength": "strong",
+          "source": "community_seed",
+          "enabled": true
+        },
+        {
+          "value": "Coco",
+          "type": "alias",
+          "strength": "strong",
+          "source": "community_seed",
+          "enabled": true
+        },
+        {
+          "value": "桐生可可",
+          "type": "alias",
+          "strength": "strong",
+          "source": "community_seed",
+          "enabled": true
+        },
+        {
+          "value": "可可",
+          "type": "alias",
+          "strength": "strong",
+          "source": "community_seed",
+          "enabled": true
+        },
+        {
+          "value": "會長",
+          "type": "alias",
+          "strength": "strong",
+          "source": "community_seed",
+          "enabled": true
+        },
+        {
+          "value": "会长",
+          "type": "alias",
+          "strength": "strong",
+          "source": "community_seed",
+          "enabled": true
+        },
+        {
+          "value": "ココ",
+          "type": "alias",
+          "strength": "strong",
+          "source": "community_seed",
+          "enabled": true
+        },
+        {
+          "value": "龍",
+          "type": "ambiguous_alias",
+          "strength": "weak",
+          "source": "community_seed",
+          "enabled": true
+        },
+        {
+          "value": "龙",
+          "type": "ambiguous_alias",
+          "strength": "weak",
+          "source": "community_seed",
+          "enabled": true
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "channel_id": "UC1opHUrw8rvnsadT-iGp7Cg",
+      "canonical_name": "湊あくあ",
+      "aliases": [
+        {
+          "value": "湊あくあ",
+          "type": "canonical",
+          "strength": "strong",
+          "source": "canonical",
+          "enabled": true
+        },
+        {
+          "value": "Minato Aqua",
+          "type": "alias",
+          "strength": "strong",
+          "source": "community_seed",
+          "enabled": true
+        },
+        {
+          "value": "Aqua",
+          "type": "alias",
+          "strength": "strong",
+          "source": "community_seed",
+          "enabled": true
+        },
+        {
+          "value": "湊阿庫婭",
+          "type": "alias",
+          "strength": "strong",
+          "source": "community_seed",
+          "enabled": true
+        },
+        {
+          "value": "阿庫婭",
+          "type": "alias",
+          "strength": "strong",
+          "source": "community_seed",
+          "enabled": true
+        },
+        {
+          "value": "阿夸",
+          "type": "alias",
+          "strength": "strong",
+          "source": "community_seed",
+          "enabled": true
+        },
+        {
+          "value": "あくあ",
+          "type": "alias",
+          "strength": "strong",
+          "source": "community_seed",
+          "enabled": true
+        },
+        {
+          "value": "阿夸炭",
+          "type": "alias",
+          "strength": "strong",
+          "source": "community_seed",
+          "enabled": true
+        },
+        {
+          "value": "洋蔥",
+          "type": "alias",
+          "strength": "strong",
+          "source": "community_seed",
+          "enabled": true
+        },
+        {
+          "value": "洋葱",
+          "type": "alias",
+          "strength": "strong",
+          "source": "community_seed",
+          "enabled": true
+        },
+        {
+          "value": "夸",
+          "type": "alias",
+          "strength": "strong",
+          "source": "community_seed",
+          "enabled": true
+        },
+        {
+          "value": "44.5",
+          "type": "alias",
+          "strength": "strong",
+          "source": "community_seed",
+          "enabled": true
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "channel_id": "UCXTpFs_3PqI41qX2d9tL2Rw",
+      "canonical_name": "紫咲シオン",
+      "aliases": [
+        {
+          "value": "紫咲シオン",
+          "type": "canonical",
+          "strength": "strong",
+          "source": "canonical",
+          "enabled": true
+        },
+        {
+          "value": "Murasaki Shion",
+          "type": "alias",
+          "strength": "strong",
+          "source": "community_seed",
+          "enabled": true
+        },
+        {
+          "value": "Shion",
+          "type": "alias",
+          "strength": "strong",
+          "source": "community_seed",
+          "enabled": true
+        },
+        {
+          "value": "紫咲詩音",
+          "type": "alias",
+          "strength": "strong",
+          "source": "community_seed",
+          "enabled": true
+        },
+        {
+          "value": "詩音",
+          "type": "alias",
+          "strength": "strong",
+          "source": "community_seed",
+          "enabled": true
+        },
+        {
+          "value": "诗音",
+          "type": "alias",
+          "strength": "strong",
+          "source": "community_seed",
+          "enabled": true
+        },
+        {
+          "value": "シオン",
+          "type": "alias",
+          "strength": "strong",
+          "source": "community_seed",
+          "enabled": true
+        },
+        {
+          "value": "大蒜",
+          "type": "alias",
+          "strength": "strong",
+          "source": "community_seed",
+          "enabled": true
+        },
+        {
+          "value": "鹽水",
+          "type": "alias",
+          "strength": "strong",
+          "source": "community_seed",
+          "enabled": true
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "channel_id": "UCZlDXzGoo7d44bwdNObFacg",
+      "canonical_name": "天音かなた",
+      "aliases": [
+        {
+          "value": "天音かなた",
+          "type": "canonical",
+          "strength": "strong",
+          "source": "canonical",
+          "enabled": true
+        },
+        {
+          "value": "Amane Kanata",
+          "type": "alias",
+          "strength": "strong",
+          "source": "community_seed",
+          "enabled": true
+        },
+        {
+          "value": "Kanata",
+          "type": "alias",
+          "strength": "strong",
+          "source": "community_seed",
+          "enabled": true
+        },
+        {
+          "value": "天音彼方",
+          "type": "alias",
+          "strength": "strong",
+          "source": "community_seed",
+          "enabled": true
+        },
+        {
+          "value": "彼方",
+          "type": "alias",
+          "strength": "strong",
+          "source": "community_seed",
+          "enabled": true
+        },
+        {
+          "value": "かなた",
+          "type": "alias",
+          "strength": "strong",
+          "source": "community_seed",
+          "enabled": true
+        },
+        {
+          "value": "PPT",
+          "type": "alias",
+          "strength": "strong",
+          "source": "community_seed",
+          "enabled": true
+        },
+        {
+          "value": "PP天使",
+          "type": "alias",
+          "strength": "strong",
+          "source": "community_seed",
+          "enabled": true
+        },
+        {
+          "value": "猩猩",
+          "type": "alias",
+          "strength": "strong",
+          "source": "community_seed",
+          "enabled": true
+        },
+        {
+          "value": "握力猩猩",
+          "type": "alias",
+          "strength": "strong",
+          "source": "community_seed",
+          "enabled": true
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "channel_id": "UCMGfV7TVTmHhEErVJg1oHBQ",
+      "canonical_name": "火威青",
+      "aliases": [
+        {
+          "value": "火威青",
+          "type": "canonical",
+          "strength": "strong",
+          "source": "canonical",
+          "enabled": true
+        },
+        {
+          "value": "Hiodoshi Ao",
+          "type": "alias",
+          "strength": "strong",
+          "source": "community_seed",
+          "enabled": true
+        },
+        {
+          "value": "Ao",
+          "type": "alias",
+          "strength": "strong",
+          "source": "community_seed",
+          "enabled": true
+        },
+        {
+          "value": "青君",
+          "type": "alias",
+          "strength": "strong",
+          "source": "community_seed",
+          "enabled": true
+        },
+        {
+          "value": "青くん",
+          "type": "alias",
+          "strength": "strong",
+          "source": "community_seed",
+          "enabled": true
+        },
+        {
+          "value": "火威",
+          "type": "alias",
+          "strength": "strong",
+          "source": "community_seed",
+          "enabled": true
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "channel_id": "UCsUj0dszADCGbF3gNrQEuSQ",
+      "canonical_name": "Tsukumo Sana",
+      "aliases": [
+        {
+          "value": "Tsukumo Sana",
+          "type": "canonical",
+          "strength": "strong",
+          "source": "canonical",
+          "enabled": true
+        },
+        {
+          "value": "Sana",
+          "type": "alias",
+          "strength": "strong",
+          "source": "community_seed",
+          "enabled": true
+        },
+        {
+          "value": "九十九佐命",
+          "type": "alias",
+          "strength": "strong",
+          "source": "community_seed",
+          "enabled": true
+        },
+        {
+          "value": "佐命",
+          "type": "alias",
+          "strength": "strong",
+          "source": "community_seed",
+          "enabled": true
+        },
+        {
+          "value": "さな",
+          "type": "alias",
+          "strength": "strong",
+          "source": "community_seed",
+          "enabled": true
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "channel_id": "UCO_aKKYxn4tvrqPjcTzZ6EQ",
+      "canonical_name": "Ceres Fauna",
+      "aliases": [
+        {
+          "value": "Ceres Fauna",
+          "type": "canonical",
+          "strength": "strong",
+          "source": "canonical",
+          "enabled": true
+        },
+        {
+          "value": "Fauna",
+          "type": "alias",
+          "strength": "strong",
+          "source": "community_seed",
+          "enabled": true
+        },
+        {
+          "value": "自然",
+          "type": "alias",
+          "strength": "strong",
+          "source": "community_seed",
+          "enabled": true
+        },
+        {
+          "value": "自然媽",
+          "type": "alias",
+          "strength": "strong",
+          "source": "community_seed",
+          "enabled": true
+        },
+        {
+          "value": "法娜",
+          "type": "alias",
+          "strength": "strong",
+          "source": "community_seed",
+          "enabled": true
+        },
+        {
+          "value": "ファウナ",
+          "type": "alias",
+          "strength": "strong",
+          "source": "community_seed",
+          "enabled": true
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "channel_id": "UC3n5uGu18FoCy23ggWWp8tA",
+      "canonical_name": "Nanashi Mumei",
+      "aliases": [
+        {
+          "value": "Nanashi Mumei",
+          "type": "canonical",
+          "strength": "strong",
+          "source": "canonical",
+          "enabled": true
+        },
+        {
+          "value": "Mumei",
+          "type": "alias",
+          "strength": "strong",
+          "source": "community_seed",
+          "enabled": true
+        },
+        {
+          "value": "七詩無銘",
+          "type": "alias",
+          "strength": "strong",
+          "source": "community_seed",
+          "enabled": true
+        },
+        {
+          "value": "七詩姆梅",
+          "type": "alias",
+          "strength": "strong",
+          "source": "community_seed",
+          "enabled": true
+        },
+        {
+          "value": "文明",
+          "type": "alias",
+          "strength": "strong",
+          "source": "community_seed",
+          "enabled": true
+        },
+        {
+          "value": "無銘",
+          "type": "alias",
+          "strength": "strong",
+          "source": "community_seed",
+          "enabled": true
+        },
+        {
+          "value": "ムメイ",
+          "type": "alias",
+          "strength": "strong",
+          "source": "community_seed",
+          "enabled": true
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "channel_id": "UCoSrY_IQQVpmIRZ9Xf-y93g",
+      "canonical_name": "Gawr Gura",
+      "aliases": [
+        {
+          "value": "Gawr Gura",
+          "type": "canonical",
+          "strength": "strong",
+          "source": "canonical",
+          "enabled": true
+        },
+        {
+          "value": "Gura",
+          "type": "alias",
+          "strength": "strong",
+          "source": "community_seed",
+          "enabled": true
+        },
+        {
+          "value": "噶嗚古拉",
+          "type": "alias",
+          "strength": "strong",
+          "source": "community_seed",
+          "enabled": true
+        },
+        {
+          "value": "古拉",
+          "type": "alias",
+          "strength": "strong",
+          "source": "community_seed",
+          "enabled": true
+        },
+        {
+          "value": "鯊鯊",
+          "type": "alias",
+          "strength": "strong",
+          "source": "community_seed",
+          "enabled": true
+        },
+        {
+          "value": "鲨鲨",
+          "type": "alias",
+          "strength": "strong",
+          "source": "community_seed",
+          "enabled": true
+        },
+        {
+          "value": "鯊皇",
+          "type": "alias",
+          "strength": "strong",
+          "source": "community_seed",
+          "enabled": true
+        },
+        {
+          "value": "鲨皇",
+          "type": "alias",
+          "strength": "strong",
+          "source": "community_seed",
+          "enabled": true
+        },
+        {
+          "value": "ぐら",
           "type": "alias",
           "strength": "strong",
           "source": "community_seed",
