@@ -304,8 +304,9 @@ function streamReference(videoId,byId){
   }
   const actions=el('div','daily-stream-actions');
   if(videoId){
-    const viewerLink=el('a','daily-stream-holodocchi',tr('openHolodocchi'));
+    const viewerLink=el('a','daily-stream-youtube daily-stream-holodocchi',tr('openHolodocchi'));
     viewerLink.href='/viewer/?stream='+encodeURIComponent(videoId)+'&ptt=video';
+    viewerLink.target='_blank';viewerLink.rel='noopener noreferrer';
     actions.append(viewerLink);
   }
   const href=text(row?.youtube_url)||youtubeUrl(videoId);
