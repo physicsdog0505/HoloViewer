@@ -302,11 +302,18 @@ function streamReference(videoId,byId){
     topics.forEach(topic=>chips.append(el('span','',topic)));
     body.append(chips);
   }
+  const actions=el('div','daily-stream-actions');
+  if(videoId){
+    const viewerLink=el('a','daily-stream-holodocchi',tr('openHolodocchi'));
+    viewerLink.href='/viewer/?stream='+encodeURIComponent(videoId)+'&ptt=video';
+    actions.append(viewerLink);
+  }
   const href=text(row?.youtube_url)||youtubeUrl(videoId);
   if(href){
     const link=el('a','daily-stream-youtube',tr('openYoutube'));
-    link.href=href;link.target='_blank';link.rel='noopener noreferrer';body.append(link);
+    link.href=href;link.target='_blank';link.rel='noopener noreferrer';actions.append(link);
   }
+  if(actions.childElementCount)body.append(actions);
   details.append(body);
   return details;
 }
