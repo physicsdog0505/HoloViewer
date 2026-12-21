@@ -2304,7 +2304,7 @@ function setPttFloorVisible(show){
  pttShowFloor.checked=Boolean(show);
 }
 pttShowFloor.addEventListener('change',()=>setPttFloorVisible(pttShowFloor.checked));
-setPttFloorVisible(false);
+setPttFloorVisible(Boolean(window.matchMedia?.('(max-width: 900px)')?.matches));
 
 function pttAtBottom(){return pttFeed.scrollHeight-pttFeed.scrollTop-pttFeed.clientHeight<48}
 function youtubeChatTarget(){
