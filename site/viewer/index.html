@@ -163,7 +163,10 @@
           </div>
           <div id="mobileSubtitleAiBar" class="mobile-subtitle-ai-bar" hidden>
             <span>AI 翻譯，可能有誤</span>
-            <a id="mobileSubtitleReportLink" href="/discuss/?from=/viewer/&topic=subtitle" target="_blank" rel="noopener noreferrer">回報翻譯錯誤</a>
+            <div class="mobile-subtitle-ai-actions">
+              <button id="mobileSubtitleTranscriptBtn" class="mobile-subtitle-transcript-btn" type="button">全文逐字稿</button>
+              <a id="mobileSubtitleReportLink" href="/discuss/?from=/viewer/&topic=subtitle" target="_blank" rel="noopener noreferrer">回報翻譯錯誤</a>
+            </div>
           </div>
         </section>
         <div class="ptt-heading">
@@ -201,6 +204,17 @@
         </div>
         <div id="vodMusicSetlistPane" class="vod-music-setlist-pane" hidden></div>
         <div id="vodChaptersPane" class="vod-chapters-pane" hidden></div>
+        <section id="vodTranscriptPane" class="vod-transcript-pane" hidden aria-label="同步字幕逐字稿">
+          <header class="vod-transcript-head">
+            <div class="vod-transcript-search-wrap">
+              <input id="vodTranscriptSearch" class="vod-transcript-search" type="search" autocomplete="off" placeholder="搜尋台詞或關鍵字…">
+              <span id="vodTranscriptCount" class="vod-transcript-count"></span>
+            </div>
+            <button id="vodTranscriptBack" class="vod-transcript-back" type="button">返回 PTT</button>
+          </header>
+          <div id="vodTranscriptList" class="vod-transcript-list" role="list"></div>
+          <button id="vodTranscriptFollow" class="vod-transcript-follow" type="button" hidden>回到目前位置</button>
+        </section>
       </aside>
     </section>
   </main>

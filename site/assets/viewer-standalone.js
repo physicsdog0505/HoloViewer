@@ -182,7 +182,14 @@ const mobileSubtitleSwitch=document.getElementById('mobileSubtitleSwitch');
 const mobileSubtitleBody=document.getElementById('mobileSubtitleBody');
 const mobileSubtitleText=document.getElementById('mobileSubtitleText');
 const mobileSubtitleAiBar=document.getElementById('mobileSubtitleAiBar');
+const mobileSubtitleTranscriptBtn=document.getElementById('mobileSubtitleTranscriptBtn');
 const mobileSubtitleReportLink=document.getElementById('mobileSubtitleReportLink');
+const vodTranscriptPane=document.getElementById('vodTranscriptPane');
+const vodTranscriptSearch=document.getElementById('vodTranscriptSearch');
+const vodTranscriptCount=document.getElementById('vodTranscriptCount');
+const vodTranscriptBack=document.getElementById('vodTranscriptBack');
+const vodTranscriptList=document.getElementById('vodTranscriptList');
+const vodTranscriptFollow=document.getElementById('vodTranscriptFollow');
 const viewerLocalSubtitlePanel=document.getElementById('viewerLocalSubtitlePanel');
 const viewerSubtitleReportLink=document.getElementById('viewerSubtitleReportLink');
 const viewerMemberChatsToggle=document.getElementById('viewerMemberChatsToggle');
@@ -916,11 +923,14 @@ function createPlayerCard(index){
  const aiMeta=node('div',undefined,'viewer-subtitle-ai-meta');
  aiMeta.hidden=true;
  const aiNotice=node('span','AI 翻譯，可能有誤');
+ const aiTranscriptBtn=node('button','全文逐字稿','viewer-subtitle-transcript-btn');
+ aiTranscriptBtn.type='button';
+ aiTranscriptBtn.addEventListener('click',ev=>{ev.stopPropagation();setTranscriptMode(true)});
  const aiReport=node('a','回報翻譯錯誤');
  aiReport.href='/discuss/?from=/viewer/&topic=subtitle';
  aiReport.target='_blank';
  aiReport.rel='noopener noreferrer';
- aiMeta.append(aiNotice,aiReport);
+ aiMeta.append(aiNotice,aiTranscriptBtn,aiReport);
  subtitleOverlay.append(single,comparison,aiMeta);
  const pager=node('div',undefined,'mobile-secondary-pager');
  const previous=node('button','‹','mobile-secondary-prev');
@@ -3397,6 +3407,186 @@ function refreshMobileSubtitleAvailability(){
  }
  if(viewerSubtitleReportLink)viewerSubtitleReportLink.href=subtitleReportHref(videoId);
  if(!available&&mobileSubtitleText)mobileSubtitleText.textContent='';
+ if(!available&&transcriptMode)setTranscriptMode(false);
+ else if(transcriptMode&&transcriptVideoId!==videoId)renderTranscriptRows();
+}
+
+let transcriptMode=false;
+let transcriptVideoId='';
+let transcriptSearchQuery='';
+let transcriptAutoFollow=true;
+let transcriptActiveIndex=-1;
+let transcriptRenderedCues=[];
+let transcriptRowNodes=[];
+
+function formatTranscriptTime(sec){
+ const total=Math.max(0,Math.floor(Number(sec)||0));
+ const h=Math.floor(total/3600);
+ const m=Math.floor((total%3600)/60);
+ const s=total%60;
+ const mm=String(m).padStart(2,'0');
+ const ss=String(s).padStart(2,'0');
+ return h>0?`${h}:${mm}:${ss}`:`${mm}:${ss}`;
+}
+
+function copyTranscriptQuote(videoId,sec,text,btn){
+ const stamp=formatTranscriptTime(sec);
+ const link=`https://holodocchi.com/viewer/?stream=${encodeURIComponent(videoId)}&t=${Math.floor(sec)}`;
+ const payload=`[${stamp}] ${text}\n${link}`;
+ const done=()=>{
+  if(!btn)return;
+  const orig=btn.textContent;
+  btn.textContent='已複製';
+  setTimeout(()=>{if(btn.textContent==='已複製')btn.textContent=orig},1500);
+ };
+ if(navigator.clipboard&&typeof navigator.clipboard.writeText==='function'){
+  navigator.clipboard.writeText(payload).then(done,()=>{
+   try{
+    const ta=document.createElement('textarea');
+    ta.value=payload;ta.setAttribute('readonly','');ta.style.position='fixed';ta.style.opacity='0';
+    document.body.appendChild(ta);ta.select();document.execCommand('copy');document.body.removeChild(ta);done();
+   }catch{}
+  });
+ }
+}
+
+function activeTranscriptSource(){
+ const videoId=viewerPrimaryVideoId();
+ const slot=viewerLocalSubtitleMode==='holodocchi'?viewerVodSubtitle:viewerLocalSubtitleSlots[viewerLocalSubtitleMode];
+ if(!slot||slot.videoId!==videoId||!Array.isArray(slot.cues)||!slot.cues.length)return null;
+ return {videoId,cues:slot.cues};
+}
+
+function renderTranscriptRows(){
+ if(!vodTranscriptList)return;
+ const src=activeTranscriptSource();
+ vodTranscriptList.replaceChildren();
+ transcriptRowNodes=[];
+ transcriptRenderedCues=[];
+ transcriptActiveIndex=-1;
+ if(!src){
+  transcriptVideoId='';
+  if(vodTranscriptCount)vodTranscriptCount.textContent='';
+  vodTranscriptList.append(node('div','目前沒有可用的逐字稿。','vod-transcript-empty'));
+  return;
+ }
+ transcriptVideoId=src.videoId;
+ const q=transcriptSearchQuery.normalize('NFKC').toLowerCase().trim();
+ const filtered=q
+  ?src.cues.filter(c=>String(c.translation||'').normalize('NFKC').toLowerCase().includes(q))
+  :src.cues;
+ if(vodTranscriptCount){
+  vodTranscriptCount.textContent=q?`${filtered.length} / ${src.cues.length}`:`${src.cues.length} 句`;
+ }
+ if(!filtered.length){
+  vodTranscriptList.append(node('div',`找不到包含「${transcriptSearchQuery.trim()}」的台詞。`,'vod-transcript-empty'));
+  return;
+ }
+ const frag=document.createDocumentFragment();
+ filtered.forEach((cue,idx)=>{
+  const row=document.createElement('div');
+  row.className='vod-transcript-row';
+  row.setAttribute('role','listitem');
+  const sec=Math.max(0,Math.floor(Number(cue.start)||0));
+  const timeEl=node('span',formatTranscriptTime(sec),'vod-transcript-time');
+  const textEl=node('span',String(cue.translation||''),'vod-transcript-text');
+  const copyBtn=node('button','複製','vod-transcript-copy');
+  copyBtn.type='button';
+  copyBtn.setAttribute('aria-label','複製這句台詞與時間連結');
+  copyBtn.addEventListener('click',ev=>{
+   ev.stopPropagation();
+   copyTranscriptQuote(src.videoId,sec,String(cue.translation||''),copyBtn);
+  });
+  row.addEventListener('click',()=>{
+   const p=players[primaryIndex];
+   try{
+    p?.seekTo?.(sec,true);
+    p?.playVideo?.();
+   }catch{}
+   highlightTranscriptIndex(idx,false);
+  });
+  row.append(timeEl,textEl,copyBtn);
+  frag.append(row);
+  transcriptRowNodes.push(row);
+  transcriptRenderedCues.push(cue);
+ });
+ vodTranscriptList.append(frag);
+ syncTranscriptActiveLine(viewerPrimaryCurrentSeconds(),true);
+}
+
+function highlightTranscriptIndex(nextIdx,scrollToCenter){
+ if(nextIdx===transcriptActiveIndex&&!scrollToCenter)return;
+ if(transcriptActiveIndex>=0&&transcriptRowNodes[transcriptActiveIndex]){
+  transcriptRowNodes[transcriptActiveIndex].classList.remove('is-active');
+ }
+ transcriptActiveIndex=nextIdx;
+ const row=nextIdx>=0?transcriptRowNodes[nextIdx]:null;
+ if(row){
+  row.classList.add('is-active');
+  if(scrollToCenter&&vodTranscriptList){
+   const targetTop=Math.max(0,row.offsetTop-(vodTranscriptList.clientHeight/2)+(row.clientHeight/2));
+   vodTranscriptList.scrollTo({top:targetTop,behavior:'smooth'});
+  }
+ }
+}
+
+function findCueIndexAt(cues,currentSeconds){
+ if(!cues.length||!Number.isFinite(currentSeconds))return -1;
+ let lo=0,hi=cues.length-1,ans=-1;
+ while(lo<=hi){
+  const mid=(lo+hi)>>1;
+  if(Number(cues[mid].start)<=currentSeconds){
+   ans=mid;lo=mid+1;
+  }else{
+   hi=mid-1;
+  }
+ }
+ if(ans>=0&&currentSeconds<=Number(cues[ans].end)+2)return ans;
+ return ans;
+}
+
+function syncTranscriptActiveLine(currentSeconds,forceScroll=false){
+ if(!transcriptMode||!transcriptRenderedCues.length)return;
+ const nextIdx=findCueIndexAt(transcriptRenderedCues,currentSeconds);
+ const shouldScroll=Boolean((forceScroll||(transcriptAutoFollow&&!transcriptSearchQuery))&&nextIdx>=0);
+ highlightTranscriptIndex(nextIdx,shouldScroll);
+}
+
+function setTranscriptMode(open){
+ const next=Boolean(open&&activeTranscriptSource());
+ transcriptMode=next;
+ if(pttPanel)pttPanel.classList.toggle('transcript-mode',next);
+ if(vodTranscriptPane)vodTranscriptPane.hidden=!next;
+ if(next){
+  if(pttPanel)pttPanel.hidden=false;
+  transcriptAutoFollow=true;
+  if(vodTranscriptFollow)vodTranscriptFollow.hidden=true;
+  renderTranscriptRows();
+ }else if(vodTranscriptFollow){
+  vodTranscriptFollow.hidden=true;
+ }
+}
+
+mobileSubtitleTranscriptBtn?.addEventListener('click',()=>setTranscriptMode(true));
+vodTranscriptBack?.addEventListener('click',()=>setTranscriptMode(false));
+vodTranscriptSearch?.addEventListener('input',()=>{
+ transcriptSearchQuery=String(vodTranscriptSearch.value||'');
+ renderTranscriptRows();
+});
+vodTranscriptFollow?.addEventListener('click',()=>{
+ transcriptAutoFollow=true;
+ vodTranscriptFollow.hidden=true;
+ syncTranscriptActiveLine(viewerPrimaryCurrentSeconds(),true);
+});
+if(vodTranscriptList){
+ const pauseFollow=()=>{
+  if(!transcriptMode||!transcriptAutoFollow||transcriptSearchQuery)return;
+  transcriptAutoFollow=false;
+  if(vodTranscriptFollow)vodTranscriptFollow.hidden=false;
+ };
+ vodTranscriptList.addEventListener('wheel',pauseFollow,{passive:true});
+ vodTranscriptList.addEventListener('touchstart',pauseFollow,{passive:true});
+ vodTranscriptList.addEventListener('pointerdown',pauseFollow,{passive:true});
 }
 function renderMobileSubtitlePanel(){
  if(!mobileSubtitlePanel||!mobilePortraitMedia.matches)return;
@@ -3526,8 +3716,10 @@ function renderViewerLocalSubtitle(){
  }
  subtitleOverlayDirty=true;
  renderMobileSubtitlePanel();
+ const current=viewerPrimaryCurrentSeconds();
+ if(transcriptMode)syncTranscriptActiveLine(current);
  clearViewerLocalSubtitleOverlays();
- const current=viewerPrimaryCurrentSeconds(),overlay=viewerLocalSubtitleOverlay();
+ const overlay=viewerLocalSubtitleOverlay();
  if(!overlay||!Number.isFinite(current))return;
  const single=overlay.querySelector('.viewer-local-subtitle-single');
  const comparison=overlay.querySelector('.viewer-local-subtitle-comparison');
