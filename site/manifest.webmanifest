@@ -1,0 +1,46 @@
+{
+  "name": "HoloDocchi",
+  "short_name": "HoloDocchi",
+  "description": "Hololive livestream schedule, multi-view player, music archive, and daily digest.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#faf7f3",
+  "theme_color": "#faf7f3",
+  "icons": [
+    {
+      "src": "/assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "今日直播",
+      "short_name": "今日",
+      "url": "/"
+    },
+    {
+      "name": "HoloDocchi Music",
+      "short_name": "音樂",
+      "url": "/m"
+    },
+    {
+      "name": "歷史直播",
+      "short_name": "歷史",
+      "url": "/history"
+    },
+    {
+      "name": "討論／問題回報",
+      "short_name": "討論",
+      "url": "/discuss/"
+    }
+  ]
+}
