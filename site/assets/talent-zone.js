@@ -554,9 +554,12 @@
       .map((a) => {
         let countdownHtml = "";
         if (a.event_date) {
-          const target = Date.parse(a.event_date);
-          if (!Number.isNaN(target)) {
-            const days = Math.ceil((target - now) / 86400000);
+          const m = String(a.event_date).match(/^(\d{4})-(\d{2})-(\d{2})/);
+          if (m) {
+            const nowDate = new Date(now);
+            const todayUtc = Date.UTC(nowDate.getFullYear(), nowDate.getMonth(), nowDate.getDate());
+            const targetUtc = Date.UTC(Number(m[1]), Number(m[2]) - 1, Number(m[3]));
+            const days = Math.round((targetUtc - todayUtc) / 86400000);
             if (days > 0) countdownHtml = `<span class="tz-news-countdown">${esc(t("countdownDays", { n: days }))}</span>`;
             else if (days === 0) countdownHtml = `<span class="tz-news-countdown">${esc(t("countdownToday"))}</span>`;
           }
