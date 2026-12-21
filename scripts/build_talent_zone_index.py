@@ -94,13 +94,57 @@ TALENT_CONFIGS: dict[str, dict[str, Any]] = {
         ],
         "announcements": [
             {
+                "id": "ayafubumi-1st-live",
+                "kind": "live",
                 "tag": "LIVE 情報",
+                "tag_i18n": {"zh": "LIVE 情報", "ja": "LIVE 情報", "en": "LIVE"},
                 "title": "AyaFubuMi 1st Live「百花繚乱あやふぶみ」開催決定！",
+                "title_i18n": {
+                    "zh": "AyaFubuMi 1st Live「百花繚乱あやふぶみ」開催決定！",
+                    "ja": "AyaFubuMi 1st Live「百花繚乱あやふぶみ」開催決定！",
+                    "en": "AyaFubuMi 1st Live \"Hyakka Ryoran AyaFubuMi\" Announced!",
+                },
                 "meta": "2027/02/13 (六) 陽花の宴 ・ 02/14 (日) 月華の宴 ｜ 有明アリーナ ＆ 線上配信（白上フブキ・百鬼あやめ・大神ミオ）",
+                "meta_i18n": {
+                    "zh": "2027/02/13 (六) 陽花の宴 ・ 02/14 (日) 月華の宴 ｜ 有明アリーナ ＆ 線上配信（白上フブキ・百鬼あやめ・大神ミオ）",
+                    "ja": "2027/02/13 (土) 陽花の宴 ・ 02/14 (日) 月華の宴 ｜ 有明アリーナ ＆ オンライン配信",
+                    "en": "Feb 13–14, 2027 · Ariake Arena & Streaming (Fubuki · Ayame · Mio)",
+                },
                 "event_date": "2027-02-13T18:00:00+09:00",
                 "expires_at": "2027-02-16T00:00:00+09:00",
                 "url": "https://hyakka-ryoran-ayafubumi.hololivepro.com",
-            }
+            },
+            {
+                "id": "ayame-birthday-2026-goods",
+                "kind": "goods",
+                "tag": "生日周邊",
+                "tag_i18n": {"zh": "生日周邊", "ja": "誕生日グッズ", "en": "BD GOODS"},
+                "title": "百鬼あやめ 誕生日記念2026 周邊開放預購！",
+                "title_i18n": {
+                    "zh": "百鬼あやめ 誕生日記念2026 周邊開放預購！",
+                    "ja": "百鬼あやめ 誕生日記念2026 グッズ受注販売中！",
+                    "en": "Nakiri Ayame Birthday 2026 Merch Now Available!",
+                },
+                "meta": "百鬼組法被・和風女僕娃娃・ASMR 語音等｜受注至 2027/01/18 18:00 JST",
+                "meta_i18n": {
+                    "zh": "百鬼組法被・和風女僕娃娃・ASMR 語音等｜受注至 2027/01/18 18:00 JST",
+                    "ja": "百鬼組法被・和風メイドぬいぐるみ・ASMRボイス等｜受注締切 2027/01/18 18:00 JST",
+                    "en": "Nakiri-gumi Happi, Maid Plush, ASMR Voice & more · Until Jan 18, 2027",
+                },
+                "cta_i18n": {
+                    "zh": "官方商店 ↗",
+                    "ja": "公式ショップ ↗",
+                    "en": "Official Shop ↗",
+                },
+                "countdown_label_i18n": {
+                    "zh": "剩餘 {n} 天",
+                    "ja": "残り {n} 日",
+                    "en": "{n}d left",
+                },
+                "event_date": "2027-01-18T18:00:00+09:00",
+                "expires_at": "2027-01-19T00:00:00+09:00",
+                "url": "https://shop.hololivepro.com/products/nakiriayame_birthday_2026",
+            },
         ],
     }
 }

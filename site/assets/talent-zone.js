@@ -535,8 +535,29 @@
     els.content.innerHTML = parts.join("");
   }
 
+  let newsRotateTimer = null;
+  let newsActiveIdx = 0;
+
+  function applyNewsSlide(idx) {
+    if (!els.newsStrip) return;
+    const cards = els.newsStrip.querySelectorAll(".tz-news-card");
+    const dots = els.newsStrip.querySelectorAll(".tz-news-dot");
+    if (!cards.length) return;
+    newsActiveIdx = ((idx % cards.length) + cards.length) % cards.length;
+    cards.forEach((c, i) => c.classList.toggle("is-active", i === newsActiveIdx));
+    dots.forEach((d, i) => {
+      const on = i === newsActiveIdx;
+      d.classList.toggle("is-active", on);
+      d.setAttribute("aria-pressed", on ? "true" : "false");
+    });
+  }
+
   function renderNewsStrip() {
     if (!els.newsStrip || !state.data) return;
+    if (newsRotateTimer) {
+      clearInterval(newsRotateTimer);
+      newsRotateTimer = null;
+    }
     const now = Date.now();
     const items = (state.data.announcements || []).filter((a) => {
       if (!a.expires_at) return true;
@@ -545,13 +566,18 @@
     });
     if (!items.length) {
       els.newsStrip.hidden = true;
+      els.newsStrip.classList.remove("is-multi");
       els.newsStrip.innerHTML = "";
       return;
     }
     const lang = i18n.getLang();
+    const isMulti = items.length > 1;
     els.newsStrip.hidden = false;
-    els.newsStrip.innerHTML = items
-      .map((a) => {
+    els.newsStrip.classList.toggle("is-multi", isMulti);
+    if (newsActiveIdx >= items.length) newsActiveIdx = 0;
+
+    const cardsHtml = items
+      .map((a, idx) => {
         let countdownHtml = "";
         if (a.event_date) {
           const m = String(a.event_date).match(/^(\d{4})-(\d{2})-(\d{2})/);
@@ -560,17 +586,25 @@
             const todayUtc = Date.UTC(nowDate.getFullYear(), nowDate.getMonth(), nowDate.getDate());
             const targetUtc = Date.UTC(Number(m[1]), Number(m[2]) - 1, Number(m[3]));
             const days = Math.round((targetUtc - todayUtc) / 86400000);
-            if (days > 0) countdownHtml = `<span class="tz-news-countdown">${esc(t("countdownDays", { n: days }))}</span>`;
-            else if (days === 0) countdownHtml = `<span class="tz-news-countdown">${esc(t("countdownToday"))}</span>`;
+            if (days > 0) {
+              const customTpl = a.countdown_label_i18n && a.countdown_label_i18n[lang];
+              const label = customTpl ? customTpl.replace("{n}", String(days)) : t("countdownDays", { n: days });
+              countdownHtml = `<span class="tz-news-countdown">${esc(label)}</span>`;
+            } else if (days === 0) {
+              countdownHtml = `<span class="tz-news-countdown">${esc(t("countdownToday"))}</span>`;
+            }
           }
         }
         const tagTxt = (a.tag_i18n && a.tag_i18n[lang]) || a.tag || "LIVE";
         const titleTxt = (a.title_i18n && a.title_i18n[lang]) || a.title || "";
         const metaTxt = (a.meta_i18n && a.meta_i18n[lang]) || a.meta || "";
+        const ctaTxt = (a.cta_i18n && a.cta_i18n[lang]) || t("officialSite");
+        const tagClass = a.kind === "goods" ? "tz-news-tag is-goods" : "tz-news-tag";
+        const activeClass = idx === newsActiveIdx ? " is-active" : "";
         return `
-          <a class="tz-news-card" href="${esc(a.url)}" target="_blank" rel="noopener noreferrer">
+          <a class="tz-news-card${activeClass}" data-news-idx="${idx}" href="${esc(a.url)}" target="_blank" rel="noopener noreferrer">
             <div class="tz-news-main">
-              <span class="tz-news-tag">${esc(tagTxt)}</span>
+              <span class="${tagClass}">${esc(tagTxt)}</span>
               <div class="tz-news-text">
                 <strong>${esc(titleTxt)}</strong>
                 <span>${esc(metaTxt)}</span>
@@ -578,12 +612,38 @@
             </div>
             <div class="tz-news-right">
               ${countdownHtml}
-              <span class="tz-news-cta">${esc(t("officialSite"))}</span>
+              <span class="tz-news-cta">${esc(ctaTxt)}</span>
             </div>
           </a>
         `;
       })
       .join("");
+
+    const dotsHtml = isMulti
+      ? `<div class="tz-news-dots" role="tablist" aria-label="Announcements">${items
+          .map(
+            (_, idx) =>
+              `<button type="button" class="tz-news-dot${idx === newsActiveIdx ? " is-active" : ""}" data-news-dot="${idx}" aria-label="${idx + 1}" aria-pressed="${idx === newsActiveIdx ? "true" : "false"}"></button>`
+          )
+          .join("")}</div>`
+      : "";
+
+    els.newsStrip.innerHTML = cardsHtml + dotsHtml;
+
+    if (isMulti) {
+      els.newsStrip.querySelectorAll("[data-news-dot]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          applyNewsSlide(Number(btn.dataset.newsDot || 0));
+          if (newsRotateTimer) {
+            clearInterval(newsRotateTimer);
+            newsRotateTimer = setInterval(() => applyNewsSlide(newsActiveIdx + 1), 5000);
+          }
+        });
+      });
+      newsRotateTimer = setInterval(() => {
+        applyNewsSlide(newsActiveIdx + 1);
+      }, 5000);
+    }
   }
 
   function formatScheduleTime(iso) {

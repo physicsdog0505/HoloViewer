@@ -792,8 +792,60 @@ html[data-theme="dark"] .tz-art-switcher {
   gap: 10px;
 }
 
+.tz-news-strip.is-multi {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
 .tz-news-strip[hidden] {
   display: none !important;
+}
+
+.tz-news-dots {
+  display: none;
+}
+
+@keyframes tzNewsFade {
+  from { opacity: 0; transform: translateY(2px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (max-width: 960px) {
+  .tz-news-strip.is-multi {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+}
+
+@media (max-width: 760px) {
+  .tz-news-strip.is-multi .tz-news-card {
+    display: none;
+  }
+  .tz-news-strip.is-multi .tz-news-card.is-active {
+    display: flex;
+    animation: tzNewsFade 0.45s ease;
+  }
+  .tz-news-dots {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 6px;
+    margin-top: 2px;
+  }
+  .tz-news-dot {
+    width: 6px;
+    height: 6px;
+    padding: 0;
+    border: 0;
+    border-radius: 999px;
+    background: color-mix(in srgb, var(--tz-accent) 28%, var(--tz-card-border));
+    cursor: pointer;
+    transition: width 0.22s ease, background 0.22s ease;
+  }
+  .tz-news-dot.is-active {
+    width: 18px;
+    background: var(--tz-accent);
+  }
 }
 
 .tz-news-card {
@@ -833,6 +885,10 @@ html[data-theme="dark"] .tz-art-switcher {
   background: var(--tz-accent);
   color: #fff;
   flex-shrink: 0;
+}
+
+.tz-news-tag.is-goods {
+  background: linear-gradient(135deg, #c28542, #b85d78);
 }
 
 .tz-news-text {
