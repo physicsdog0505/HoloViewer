@@ -821,7 +821,7 @@ body.immersive .viewer-workspace.workspace-focus.layout-primary{
 }
 .vod-transcript-search{
   flex:1 1 auto;min-width:0;width:100%;border:0;background:transparent;
-  color:#f2f5f9;font-size:13px;outline:none
+  color:#f2f5f9;font-size:16px;outline:none
 }
 .vod-transcript-search::placeholder{color:#7c8594}
 .vod-transcript-count{flex:0 0 auto;font-size:11px;color:#939dac;white-space:nowrap}

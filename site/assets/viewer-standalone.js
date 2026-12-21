@@ -3422,14 +3422,37 @@ let transcriptAliasGroups=[];
 let transcriptAliasesLoaded=false;
 
 const EXTRA_TRANSCRIPT_ALIASES=[
- ['百鬼あやめ','百鬼','百鬼綾目','大小姐','阿鬼','阿雅咩','阿亞咩','あやめ','ayame','ojou','お嬢'],
- ['猫又おかゆ','貓又小粥','小粥','おかゆ','okayu','阿粥'],
- ['戌神ころね','戌神沁音','狗狗','ころね','korone'],
+ ['百鬼あやめ','百鬼','百鬼綾目','百鬼绫目','綾目','绫目','大小姐','阿鬼','阿雅咩','阿亞咩','阿亞美','阿亚美','あやめ','ayame','ojou','お嬢'],
+ ['猫又おかゆ','貓又小粥','小粥','貓又','おかゆ','okayu','阿粥'],
+ ['戌神ころね','戌神沁音','沁音','狗狗','ころね','korone'],
  ['大空スバル','大空昴','486','鴨子','スバル','subaru'],
- ['兎田ぺこら','兔田佩克拉','兔子','ぺこら','pekora'],
- ['白上フブキ','白上吹雪','好狐','狐狸','フブキ','fubuki'],
+ ['兎田ぺこら','兔田佩克拉','佩克拉','兔田','兔子','ぺこら','pekora'],
+ ['白上フブキ','白上吹雪','吹雪','白上','好狐','狐狸','フブキ','fubuki'],
  ['大神ミオ','大神澪','mio','ミオ','澪媽']
 ];
+
+function deriveMemberNameParts(aliasList){
+ const out=new Set(aliasList);
+ for(const val of aliasList){
+  // 4-char CJK full name (e.g. 百鬼綾目, 星街彗星, 白上吹雪, 角卷綿芽) -> 2-char surname + 2-char given name
+  if(/^[\u4e00-\u9fff]{4}$/.test(val)){
+   out.add(val.slice(0,2));
+   out.add(val.slice(2,4));
+  }
+  // 5-char CJK full name (e.g. 兔田佩克拉, 白銀諾艾爾, 獅白牡丹...) -> 2-char surname + 3-char given name
+  if(/^[\u4e00-\u9fff]{5}$/.test(val)){
+   out.add(val.slice(0,2));
+   out.add(val.slice(2,5));
+  }
+  // Two-word Latin name (e.g. "nakiri ayame") -> both parts if >= 3 chars
+  if(/^[a-z]+\s+[a-z]+$/.test(val)){
+   const [p1,p2]=val.split(/\s+/);
+   if(p1.length>=3)out.add(p1);
+   if(p2.length>=3)out.add(p2);
+  }
+ }
+ return [...out];
+}
 
 function normTranscriptText(s){
  return String(s||'').normalize('NFKC').toLowerCase().replace(/\s+/g,' ').trim();
@@ -3447,11 +3470,11 @@ function ensureTranscriptAliasesLoaded(){
   const merged=[...seeded];
   const memData=memRes.status==='fulfilled'?memRes.value:null;
   for(const m of Array.isArray(memData?.members)?memData.members:[]){
-   const vals=[
+   const vals=deriveMemberNameParts([
     m.canonical_name,
     ...(Array.isArray(m.aliases)?m.aliases.filter(a=>a&&a.enabled!==false).map(a=>a.value):[])
-   ].map(normTranscriptText).filter(v=>v.length>=2);
-   if(vals.length>1)merged.push([...new Set(vals)]);
+   ].map(normTranscriptText).filter(v=>v.length>=2));
+   if(vals.length>1)merged.push(vals);
   }
   const contentData=contentRes.status==='fulfilled'?contentRes.value:null;
   for(const g of Array.isArray(contentData?.groups)?contentData.groups:[]){
