@@ -330,6 +330,10 @@ html,body{height:100%;overflow:hidden}
     grid-template-columns:minmax(0,1fr);
     gap:6px;
   }
+  .discuss-nick-field input,
+  .discuss-body-field textarea{
+    font-size:16px;
+  }
   .discuss-submit-btn{width:100%}
 }
 .discuss-board[hidden],.discuss-composer[hidden],.subtle-action[hidden]{display:none!important}
