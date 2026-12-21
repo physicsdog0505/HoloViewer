@@ -1157,4 +1157,9 @@ html.home-preboot:not(.home-hydrated) #homeDynamic{visibility:hidden}
  body.mobile-bars-hidden .mobile-bottom-dock{
   pointer-events:none
  }
+ input:not([type="checkbox"]):not([type="radio"]):not([type="range"]),
+ textarea,
+ select{
+  font-size:16px!important
+ }
 }

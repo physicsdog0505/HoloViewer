@@ -192,6 +192,11 @@ button,input,select{font:inherit}
   body.mobile-bars-hidden .mobile-bottom-dock{
     pointer-events:none
   }
+  input:not([type="checkbox"]):not([type="radio"]):not([type="range"]),
+  textarea,
+  select{
+    font-size:16px!important
+  }
   .mobile-bottom-dock a{
     display:grid;
     place-items:center;
