@@ -2285,6 +2285,15 @@ html[data-theme="dark"] .tz-art-switcher {
   font-variant-numeric: tabular-nums;
 }
 
+@media (max-width: 640px) {
+  .tz-voice-credit {
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    padding: 7px 14px;
+  }
+}
+
 .tz-voice-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
