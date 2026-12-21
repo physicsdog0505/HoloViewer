@@ -89,6 +89,7 @@
     liveRecentStreams: null,
     // Member visits ("串門子紀錄") tab
     visitsFeed: null,
+    visitsChannelNames: {},
     visitsLoading: false,
     visitsDirection: "incoming",
     visitsMember: "all",
@@ -1294,12 +1295,38 @@
     return `/viewer/?${params.toString()}`;
   }
 
+  const VISITS_FEED_URL =
+    "https://holoviewer-vod-subtitles-static-assets.singlebagel.workers.dev/data/member-chats/feed.v1.json";
+
+  const VISITS_FALLBACK_CHANNELS = {
+    "UC9LSiN9hXI55svYEBrrK-tw": "響咲リオナ",
+    "UCuI_opAVX6qbxZY-a-AxFuQ": "虎金妃笑虎",
+    "UCjk2nKmHzgH5Xy-C5qYRd5A": "水宮枢",
+    "UCKMWFR6lAstLa7Vbf5dH7ig": "輪堂千速",
+    "UCGzTVXqMQHa4AgJVJIVvtDQ": "綺々羅々ヴィヴィ",
+    "UC8eitCE9Z6EwUCs-VUi1blg": "Achichi Mela",
+    "UCy9mgxB8pn2C4aNK_MPthDQ": "Sorashina Sopia",
+    "UCROQtXcp2loQEmvpe5rhJzQ": "Suzuna Tsuzuri",
+    "UCSjQDxud2HkAO2DVD3lwxmw": "百灯キョーコ",
+  };
+
   function ensureVisitsFeedLoaded() {
     if (state.visitsFeed || state.visitsLoading) return;
     state.visitsLoading = true;
-    fetch("/assets/search/member-chats-feed.v1.json")
-      .then((r) => (r.ok ? r.json() : null))
-      .then((data) => {
+    Promise.allSettled([
+      fetch(VISITS_FEED_URL).then((r) => (r.ok ? r.json() : null)),
+      fetch("/data/search/member-aliases.v1.json").then((r) => (r.ok ? r.json() : null)),
+    ])
+      .then(([feedRes, aliasRes]) => {
+        const nameMap = Object.assign({}, VISITS_FALLBACK_CHANNELS);
+        const aliasData = aliasRes.status === "fulfilled" ? aliasRes.value : null;
+        for (const m of Array.isArray(aliasData?.members) ? aliasData.members : []) {
+          const cid = String(m?.channel_id || "").trim();
+          const cname = String(m?.canonical_name || "").trim();
+          if (cid && cname) nameMap[cid] = cname;
+        }
+        state.visitsChannelNames = nameMap;
+        const data = feedRes.status === "fulfilled" ? feedRes.value : null;
         state.visitsFeed = data && Array.isArray(data.videos) ? data.videos : [];
         state.visitsLoading = false;
         if (state.activeTab === "visits") renderVisitsTab();
@@ -1319,25 +1346,29 @@
     }
 
     const cid = state.data?.talent?.channel_id || "";
+    const chNames = state.visitsChannelNames || {};
     const incoming = [];
     const outgoing = [];
     for (const v of state.visitsFeed) {
       const msgs = Array.isArray(v.m) ? v.m : [];
+      const hcid = v.hcid || "";
+      const hc = v.hc || chNames[hcid] || "";
       for (const row of msgs) {
-        const [sec, acid, aname, zh, orig] = row;
+        const [sec, acid, rawAname, zh, orig] = row;
+        const aname = chNames[acid] || String(rawAname || "").replace(/^@/, "").trim();
         const entry = {
           v: v.v,
           d: v.d || "",
           t: v.t || "",
-          hcid: v.hcid || "",
-          hc: v.hc || "",
+          hcid,
+          hc,
           sec: Number(sec) || 0,
           acid: acid || "",
-          aname: aname || "",
+          aname,
           zh: zh || "",
           orig: orig || "",
         };
-        if (v.hcid === cid) {
+        if (hcid === cid) {
           incoming.push(entry);
         } else if (acid === cid) {
           outgoing.push(entry);

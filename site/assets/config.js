@@ -9,6 +9,7 @@ window.HOLOVIEWER_CONFIG = Object.freeze({
     indexPath: "/data/subtitles/index.json",
     catalogPath: "/data/subtitles/catalog.json",
     memberChatsIndexPath: "/data/member-chats/index.json",
+    memberChatsFeedPath: "/data/member-chats/feed.v1.json",
     chaptersIndexPath: "/data/chapters/index.json",
     chaptersSearchIndexPath: "/data/chapters/search-index.v1.json"
   }),
