@@ -1146,21 +1146,14 @@ html.home-preboot:not(.home-hydrated) #homeDynamic{visibility:hidden}
  .history-chapter-results{padding-bottom:84px}
  .history-chapter-grid{grid-template-columns:minmax(0,1fr)}
  .history-chapter-card{padding:11px 12px}
- .client-topbar{
-  transform:translate3d(0,calc(var(--mobile-bars-hide,0) * -100%),0);
-  transition:none;
-  will-change:transform
- }
  .mobile-bottom-dock{
   transform:translate3d(0,calc(var(--mobile-bars-hide,0) * (100% + 42px + env(safe-area-inset-bottom))),0);
   transition:none;
   will-change:transform
  }
- body.mobile-bars-settling .client-topbar,
  body.mobile-bars-settling .mobile-bottom-dock{
   transition:transform .22s cubic-bezier(.22,1,.36,1)
  }
- body.mobile-bars-hidden .client-topbar,
  body.mobile-bars-hidden .mobile-bottom-dock{
   pointer-events:none
  }

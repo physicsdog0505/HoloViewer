@@ -136,9 +136,6 @@ button,input,select{font:inherit}
     justify-content:space-between!important;
     align-items:center!important;
     gap:16px!important;
-    transform:translate3d(0,calc(var(--mobile-bars-hide,0) * -100%),0);
-    transition:none;
-    will-change:transform;
   }
   .mobile-top-brand{
     display:block!important;
@@ -189,11 +186,9 @@ button,input,select{font:inherit}
     transition:none;
     will-change:transform
   }
-  body.mobile-bars-settling .client-topbar,
   body.mobile-bars-settling .mobile-bottom-dock{
     transition:transform .22s cubic-bezier(.22,1,.36,1)
   }
-  body.mobile-bars-hidden .client-topbar,
   body.mobile-bars-hidden .mobile-bottom-dock{
     pointer-events:none
   }
