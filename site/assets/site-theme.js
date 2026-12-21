@@ -77,15 +77,30 @@
     if (!window.matchMedia) return;
     var mq = window.matchMedia("(max-width: 760px)");
     var lastY = window.scrollY || 0;
-    var downAcc = 0;
-    var upAcc = 0;
-    var hidden = false;
+    var progress = 0; // 0 = fully visible, 1 = fully tucked off-screen
     var ticking = false;
+    var settleTimer = null;
+    var TRAVEL_PX = 68;
 
-    function setHidden(next) {
-      if (hidden === next) return;
-      hidden = next;
-      document.body.classList.toggle("mobile-bars-hidden", hidden);
+    function applyProgress(next, settle) {
+      progress = Math.max(0, Math.min(1, next));
+      var root = document.documentElement;
+      if (settle) {
+        document.body.classList.add("mobile-bars-settling");
+      } else {
+        document.body.classList.remove("mobile-bars-settling");
+      }
+      root.style.setProperty("--mobile-bars-hide", progress.toFixed(4));
+      document.body.classList.toggle("mobile-bars-hidden", progress >= 0.99);
+    }
+
+    function scheduleSettle() {
+      clearTimeout(settleTimer);
+      settleTimer = setTimeout(function () {
+        if (progress > 0.01 && progress < 0.99) {
+          applyProgress(progress >= 0.45 ? 1 : 0, true);
+        }
+      }, 130);
     }
 
     function onScroll() {
@@ -94,15 +109,14 @@
       window.requestAnimationFrame(function () {
         ticking = false;
         if (!mq.matches) {
-          setHidden(false);
+          applyProgress(0, false);
           return;
         }
         var y = Math.max(0, window.scrollY || window.pageYOffset || 0);
         var maxScroll = Math.max(0, document.documentElement.scrollHeight - window.innerHeight);
-        if (y <= 56) {
-          downAcc = 0;
-          upAcc = 0;
-          setHidden(false);
+        if (y <= 16) {
+          clearTimeout(settleTimer);
+          applyProgress(0, true);
           lastY = y;
           return;
         }
@@ -112,28 +126,26 @@
         }
         var active = document.activeElement;
         if (active && (active.tagName === "INPUT" || active.tagName === "TEXTAREA")) {
-          setHidden(false);
+          clearTimeout(settleTimer);
+          applyProgress(0, true);
           lastY = y;
           return;
         }
         var dy = y - lastY;
         lastY = y;
-        if (dy > 0) {
-          downAcc += dy;
-          upAcc = 0;
-          if (downAcc >= 18 && y > 72) setHidden(true);
-        } else if (dy < 0) {
-          upAcc += -dy;
-          downAcc = 0;
-          if (upAcc >= 12) setHidden(false);
-        }
+        if (dy === 0) return;
+        applyProgress(progress + dy / TRAVEL_PX, false);
+        scheduleSettle();
       });
     }
 
     window.addEventListener("scroll", onScroll, { passive: true });
     if (typeof mq.addEventListener === "function") {
       mq.addEventListener("change", function () {
-        if (!mq.matches) setHidden(false);
+        if (!mq.matches) {
+          clearTimeout(settleTimer);
+          applyProgress(0, false);
+        }
       });
     }
   }

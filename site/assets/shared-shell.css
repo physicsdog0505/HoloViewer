@@ -136,7 +136,8 @@ button,input,select{font:inherit}
     justify-content:space-between!important;
     align-items:center!important;
     gap:16px!important;
-    transition:transform .24s cubic-bezier(.22,1,.36,1),opacity .2s ease;
+    transform:translate3d(0,calc(var(--mobile-bars-hide,0) * -100%),0);
+    transition:none;
     will-change:transform;
   }
   .mobile-top-brand{
@@ -184,17 +185,16 @@ button,input,select{font:inherit}
     backdrop-filter:blur(20px);
     -webkit-backdrop-filter:blur(20px);
     box-shadow:0 10px 30px rgba(52,44,36,.14);
-    transition:transform .24s cubic-bezier(.22,1,.36,1),opacity .2s ease;
+    transform:translate3d(0,calc(var(--mobile-bars-hide,0) * (100% + 28px + env(safe-area-inset-bottom))),0);
+    transition:none;
     will-change:transform
   }
-  body.mobile-bars-hidden .client-topbar{
-    transform:translateY(-110%);
-    opacity:0;
-    pointer-events:none
+  body.mobile-bars-settling .client-topbar,
+  body.mobile-bars-settling .mobile-bottom-dock{
+    transition:transform .22s cubic-bezier(.22,1,.36,1)
   }
+  body.mobile-bars-hidden .client-topbar,
   body.mobile-bars-hidden .mobile-bottom-dock{
-    transform:translateY(calc(100% + 24px + env(safe-area-inset-bottom)));
-    opacity:0;
     pointer-events:none
   }
   .mobile-bottom-dock a{
