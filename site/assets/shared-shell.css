@@ -136,6 +136,8 @@ button,input,select{font:inherit}
     justify-content:space-between!important;
     align-items:center!important;
     gap:16px!important;
+    transition:transform .24s cubic-bezier(.22,1,.36,1),opacity .2s ease;
+    will-change:transform;
   }
   .mobile-top-brand{
     display:block!important;
@@ -181,7 +183,19 @@ button,input,select{font:inherit}
     background:rgba(255,253,250,.94);
     backdrop-filter:blur(20px);
     -webkit-backdrop-filter:blur(20px);
-    box-shadow:0 10px 30px rgba(52,44,36,.14)
+    box-shadow:0 10px 30px rgba(52,44,36,.14);
+    transition:transform .24s cubic-bezier(.22,1,.36,1),opacity .2s ease;
+    will-change:transform
+  }
+  body.mobile-bars-hidden .client-topbar{
+    transform:translateY(-110%);
+    opacity:0;
+    pointer-events:none
+  }
+  body.mobile-bars-hidden .mobile-bottom-dock{
+    transform:translateY(calc(100% + 24px + env(safe-area-inset-bottom)));
+    opacity:0;
+    pointer-events:none
   }
   .mobile-bottom-dock a{
     display:grid;
