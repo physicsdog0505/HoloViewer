@@ -18,6 +18,7 @@
 
   let activeTab = 'streams'; // 'streams' | 'chapters'
   let userPinnedTab = false;
+  let submittedQuery = '';
   let loadPromise = null;
   let chaptersIndex = null;
   let aliasGroups = [];
@@ -25,7 +26,6 @@
   let currentHighlightTerms = [];
   let currentFuzzy = false;
   let renderedCount = 0;
-  let debounceTimer = null;
 
   function normText(s) {
     return String(s || '').normalize('NFKC').toLowerCase().replace(/\s+/g, ' ').trim();
@@ -384,7 +384,7 @@
     if (!searchInput || !tabsWrap || !tabStreams || !tabChapters || !resultsEl) return;
 
     function applyTabVisibility() {
-      const q = String(searchInput.value || '').trim();
+      const q = submittedQuery;
       const hasQuery = q.length > 0;
       tabsWrap.hidden = !hasQuery;
       const showChapters = hasQuery && activeTab === 'chapters';
@@ -406,21 +406,26 @@
       const txt = historySummary ? String(historySummary.textContent || '') : '';
       const m = /(\d+)\s*筆/.exec(txt);
       if (m) return Number(m[1]);
-      if (historyList) return historyList.children.length;
-      return 0;
+      if (historyEmpty && !historyEmpty.hidden) return 0;
+      return null;
     }
 
     function syncStreamTabAndAutoSwitch() {
-      const q = String(searchInput.value || '').trim();
-      if (!q) {
-        if (!tabsWrap.hidden || activeTab !== 'streams') runChapterSearch();
-        else if (streamsCountEl) streamsCountEl.textContent = '';
+      const inputQ = String(searchInput.value || '').trim();
+      if (!inputQ) {
+        if (submittedQuery || !tabsWrap.hidden || activeTab !== 'streams') {
+          submittedQuery = '';
+          runChapterSearch('');
+        } else if (streamsCountEl) {
+          streamsCountEl.textContent = '';
+        }
         return;
       }
+      if (!submittedQuery) return;
       const loading = historyLoading && !historyLoading.hidden;
       const count = readStreamCount();
       if (streamsCountEl) {
-        streamsCountEl.textContent = loading && count === 0 ? '…' : '(' + count + ')';
+        streamsCountEl.textContent = (loading || count === null) ? '(…)' : '(' + count + ')';
       }
       const emptyVisible = historyEmpty && !historyEmpty.hidden && (!historyList || historyList.children.length === 0);
       if (!userPinnedTab && !loading && emptyVisible && currentMatches.length > 0 && activeTab !== 'chapters') {
@@ -429,8 +434,9 @@
       }
     }
 
-    function runChapterSearch() {
-      const q = String(searchInput.value || '').trim();
+    function runChapterSearch(query) {
+      const q = String(query || '').trim();
+      submittedQuery = q;
       if (!q) {
         activeTab = 'streams';
         userPinnedTab = false;
@@ -443,11 +449,13 @@
         return;
       }
 
+      if (streamsCountEl) streamsCountEl.textContent = '(…)';
+
       if (chaptersIndex === null) {
         if (chaptersCountEl) chaptersCountEl.textContent = '(…)';
         applyTabVisibility();
         ensureLoaded().then(() => {
-          if (String(searchInput.value || '').trim() === q) runChapterSearch();
+          if (submittedQuery === q) runChapterSearch(q);
         });
         return;
       }
@@ -475,16 +483,34 @@
       applyTabVisibility();
     });
 
+    // Sync with app.js: app.js submits search on Enter (or mobile keyboard Search)
+    // and resets search when the input is cleared.
+    searchInput.addEventListener('keydown', (e) => {
+      if (e.key !== 'Enter') return;
+      userPinnedTab = false;
+      activeTab = 'streams';
+      runChapterSearch(searchInput.value);
+    });
+
     searchInput.addEventListener('input', () => {
       if (!String(searchInput.value || '').trim()) {
-        if (debounceTimer) clearTimeout(debounceTimer);
-        runChapterSearch();
-        return;
+        runChapterSearch('');
       }
-      // Reset auto-switch eligibility when user starts a fresh query unless they explicitly pinned chapters
-      if (debounceTimer) clearTimeout(debounceTimer);
-      debounceTimer = setTimeout(runChapterSearch, 90);
     });
+
+    window.addEventListener('popstate', () => {
+      if (location.pathname !== '/history') return;
+      const q = new URLSearchParams(location.search).get('q') || '';
+      userPinnedTab = false;
+      activeTab = 'streams';
+      runChapterSearch(q);
+    });
+
+    // If page loaded directly with /history?q=...
+    const initialQ = String(searchInput.value || '').trim();
+    if (initialQ) {
+      runChapterSearch(initialQ);
+    }
 
     // Watch app.js updates to #history-list / #history-empty / #history-search-summary
     if (typeof MutationObserver !== 'undefined') {
