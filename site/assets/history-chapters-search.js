@@ -4,8 +4,6 @@
   const MEMBER_ALIASES_URL = '/data/search/member-aliases.v1.json';
   const CONTENT_ALIASES_URL = '/assets/search/history-content-aliases.v1.json';
   const PAGE_SIZE = 60;
-  const EMPTY_PREVIEW_LIMIT = 30;
-  const CHAPTER_PLACEHOLDER = '搜話題、遊戲或成員（例：大小姐 生病、486、麥塊）…';
 
   const EXTRA_ALIASES = [
     ['百鬼あやめ', '百鬼', '百鬼綾目', '百鬼绫目', '綾目', '绫目', '大小姐', '阿鬼', '阿雅咩', '阿亞咩', '阿亞美', '阿亚美', 'あやめ', 'ayame', 'ojou', 'お嬢'],
@@ -18,11 +16,10 @@
     ['水宮枢', '水宮樞', '水宮', '枢', '樞', 'すう', 'su']
   ];
 
-  let chapterMode = false;
-  let originalPlaceholder = '';
+  let activeTab = 'streams'; // 'streams' | 'chapters'
+  let userPinnedTab = false;
   let loadPromise = null;
-  let chaptersIndex = null; // [{v, d, c, t, normVideo, ch: [{s, title, summary, normTitle, normSummary}]}]
-  let indexMeta = { videos: 0, chapters: 0 };
+  let chaptersIndex = null;
   let aliasGroups = [];
   let currentMatches = [];
   let currentHighlightTerms = [];
@@ -167,17 +164,7 @@
   function searchChapters(indexList, query, groups) {
     if (!Array.isArray(indexList)) return { items: [], fuzzy: false, highlightTerms: [] };
     const tokenGroups = expandTokenGroups(query, groups);
-    if (!tokenGroups.length) {
-      const preview = [];
-      for (const vid of indexList) {
-        for (const ch of vid.ch) {
-          preview.push({ vid, ch, score: 0 });
-          if (preview.length >= EMPTY_PREVIEW_LIMIT) break;
-        }
-        if (preview.length >= EMPTY_PREVIEW_LIMIT) break;
-      }
-      return { items: preview, fuzzy: false, highlightTerms: [] };
-    }
+    if (!tokenGroups.length) return { items: [], fuzzy: false, highlightTerms: [] };
 
     const highlightTerms = [...new Set(tokenGroups.flat())].filter(t => t.length >= 1);
     const hits = [];
@@ -208,7 +195,6 @@
       return { items: hits, fuzzy: false, highlightTerms };
     }
 
-    // Fuzzy bigram fallback when exact/alias search has 0 hits
     const qBigrams = new Set();
     for (const aliases of tokenGroups) {
       for (const a of aliases.slice(0, 3)) {
@@ -249,10 +235,6 @@
         chaptersIndex = [];
         return false;
       }
-      indexMeta = {
-        videos: Number(idxData.video_count) || idxData.videos.length,
-        chapters: Number(idxData.chapter_count) || 0
-      };
       chaptersIndex = idxData.videos.map(v => ({
         v: String(v.v || ''),
         d: String(v.d || ''),
@@ -325,7 +307,7 @@
     return a;
   }
 
-  function renderResults(container, query) {
+  function renderChapterResults(container, query) {
     container.replaceChildren();
     if (chaptersIndex === null) {
       const loading = document.createElement('p');
@@ -336,17 +318,11 @@
     }
 
     const q = String(query || '').trim();
-    const res = searchChapters(chaptersIndex, q, aliasGroups);
-    currentMatches = res.items;
-    currentHighlightTerms = res.highlightTerms;
-    currentFuzzy = res.fuzzy;
     renderedCount = 0;
 
     const status = document.createElement('div');
     status.className = 'history-chapter-status';
-    if (!q) {
-      status.textContent = '共 ' + indexMeta.videos + ' 支影片、' + indexMeta.chapters.toLocaleString() + ' 個中文章節 · 以下顯示最新章節，輸入關鍵字可跨影片搜尋話題';
-    } else if (!currentMatches.length) {
+    if (!currentMatches.length) {
       status.textContent = '找不到符合「' + q + '」的中文章節，試試其他關鍵字或成員名稱。';
     } else if (currentFuzzy) {
       status.textContent = '沒有完全符合的章節，以下為「' + q + '」的相近話題（' + currentMatches.length + ' 筆）：';
@@ -389,81 +365,136 @@
   }
 
   function init() {
-    const toggleBtn = document.getElementById('historyChapterSearchToggle');
-    const resultsEl = document.getElementById('historyChapterResults');
     const searchInput = document.getElementById('historySearch');
-    const subtitleBtn = document.getElementById('historySubtitleDiscovery');
+    const tabsWrap = document.getElementById('historySearchTabs');
+    const tabStreams = document.getElementById('historyTabStreams');
+    const tabChapters = document.getElementById('historyTabChapters');
+    const streamsCountEl = document.getElementById('historyTabStreamsCount');
+    const chaptersCountEl = document.getElementById('historyTabChaptersCount');
+    const resultsEl = document.getElementById('historyChapterResults');
     const historyList = document.getElementById('history-list');
+    const historyEmpty = document.getElementById('history-empty');
+    const historyLoading = document.getElementById('history-loading');
+    const historySummary = document.getElementById('history-search-summary');
     const listSection = historyList ? historyList.closest('section.section') : null;
     const pagination = document.getElementById('history-pagination');
     const channelFilters = document.getElementById('history-channel-filters');
-    const searchIntent = document.getElementById('history-search-intent');
     const statusRow = document.querySelector('#historyDynamic .history-status-row');
-    const dateNav = document.querySelector('#history-picker .history-date-nav');
 
-    if (!toggleBtn || !resultsEl || !searchInput) return;
-    originalPlaceholder = searchInput.getAttribute('placeholder') || '';
+    if (!searchInput || !tabsWrap || !tabStreams || !tabChapters || !resultsEl) return;
 
-    function setMode(active) {
-      const next = !!active;
-      if (next && subtitleBtn && subtitleBtn.getAttribute('aria-pressed') === 'true') {
-        subtitleBtn.click();
-      }
-      chapterMode = next;
-      toggleBtn.setAttribute('aria-pressed', chapterMode ? 'true' : 'false');
-      resultsEl.hidden = !chapterMode;
-      if (listSection) listSection.hidden = chapterMode;
-      if (pagination) pagination.hidden = chapterMode;
-      if (channelFilters && chapterMode) channelFilters.hidden = true;
-      if (searchIntent && chapterMode) searchIntent.hidden = true;
-      if (statusRow) statusRow.hidden = chapterMode;
-      if (dateNav) dateNav.hidden = chapterMode;
+    function applyTabVisibility() {
+      const q = String(searchInput.value || '').trim();
+      const hasQuery = q.length > 0;
+      tabsWrap.hidden = !hasQuery;
+      const showChapters = hasQuery && activeTab === 'chapters';
 
-      if (chapterMode) {
-        searchInput.setAttribute('placeholder', CHAPTER_PLACEHOLDER);
-        renderResults(resultsEl, searchInput.value);
-        ensureLoaded().then(() => {
-          if (chapterMode) renderResults(resultsEl, searchInput.value);
-        });
-        try { searchInput.focus({ preventScroll: true }); } catch (_) {}
-      } else {
-        searchInput.setAttribute('placeholder', originalPlaceholder);
+      tabStreams.setAttribute('aria-selected', showChapters ? 'false' : 'true');
+      tabChapters.setAttribute('aria-selected', showChapters ? 'true' : 'false');
+      resultsEl.hidden = !showChapters;
+      if (listSection) listSection.hidden = showChapters;
+      if (pagination) pagination.hidden = showChapters;
+      if (statusRow) statusRow.hidden = showChapters;
+      if (channelFilters && showChapters) channelFilters.hidden = true;
+
+      if (showChapters) {
+        renderChapterResults(resultsEl, q);
       }
     }
 
-    toggleBtn.addEventListener('click', () => {
-      setMode(!chapterMode);
+    function readStreamCount() {
+      const txt = historySummary ? String(historySummary.textContent || '') : '';
+      const m = /(\d+)\s*筆/.exec(txt);
+      if (m) return Number(m[1]);
+      if (historyList) return historyList.children.length;
+      return 0;
+    }
+
+    function syncStreamTabAndAutoSwitch() {
+      const q = String(searchInput.value || '').trim();
+      if (!q) {
+        if (!tabsWrap.hidden || activeTab !== 'streams') runChapterSearch();
+        else if (streamsCountEl) streamsCountEl.textContent = '';
+        return;
+      }
+      const loading = historyLoading && !historyLoading.hidden;
+      const count = readStreamCount();
+      if (streamsCountEl) {
+        streamsCountEl.textContent = loading && count === 0 ? '…' : '(' + count + ')';
+      }
+      const emptyVisible = historyEmpty && !historyEmpty.hidden && (!historyList || historyList.children.length === 0);
+      if (!userPinnedTab && !loading && emptyVisible && currentMatches.length > 0 && activeTab !== 'chapters') {
+        activeTab = 'chapters';
+        applyTabVisibility();
+      }
+    }
+
+    function runChapterSearch() {
+      const q = String(searchInput.value || '').trim();
+      if (!q) {
+        activeTab = 'streams';
+        userPinnedTab = false;
+        currentMatches = [];
+        currentHighlightTerms = [];
+        currentFuzzy = false;
+        if (chaptersCountEl) chaptersCountEl.textContent = '';
+        if (streamsCountEl) streamsCountEl.textContent = '';
+        applyTabVisibility();
+        return;
+      }
+
+      if (chaptersIndex === null) {
+        if (chaptersCountEl) chaptersCountEl.textContent = '(…)';
+        applyTabVisibility();
+        ensureLoaded().then(() => {
+          if (String(searchInput.value || '').trim() === q) runChapterSearch();
+        });
+        return;
+      }
+
+      const res = searchChapters(chaptersIndex, q, aliasGroups);
+      currentMatches = res.items;
+      currentHighlightTerms = res.highlightTerms;
+      currentFuzzy = res.fuzzy;
+      if (chaptersCountEl) {
+        chaptersCountEl.textContent = '(' + currentMatches.length + ')';
+      }
+      applyTabVisibility();
+      syncStreamTabAndAutoSwitch();
+    }
+
+    tabStreams.addEventListener('click', () => {
+      userPinnedTab = true;
+      activeTab = 'streams';
+      applyTabVisibility();
     });
 
-    if (subtitleBtn) {
-      subtitleBtn.addEventListener('click', () => {
-        if (chapterMode) setMode(false);
-      });
-    }
+    tabChapters.addEventListener('click', () => {
+      userPinnedTab = true;
+      activeTab = 'chapters';
+      applyTabVisibility();
+    });
 
-    // Intercept input in capture phase when chapter mode is active so app.js
-    // does not fire unnecessary history date/archive fetches while typing topics.
-    searchInput.addEventListener('input', (e) => {
-      if (!chapterMode) return;
-      e.stopImmediatePropagation();
-      if (debounceTimer) clearTimeout(debounceTimer);
-      debounceTimer = setTimeout(() => {
-        renderResults(resultsEl, searchInput.value);
-      }, 80);
-    }, true);
-
-    searchInput.addEventListener('keydown', (e) => {
-      if (!chapterMode) return;
-      if (e.key === 'Escape') {
-        e.stopImmediatePropagation();
-        if (searchInput.value) {
-          searchInput.value = '';
-          renderResults(resultsEl, '');
-        } else {
-          setMode(false);
-        }
+    searchInput.addEventListener('input', () => {
+      if (!String(searchInput.value || '').trim()) {
+        if (debounceTimer) clearTimeout(debounceTimer);
+        runChapterSearch();
+        return;
       }
-    }, true);
+      // Reset auto-switch eligibility when user starts a fresh query unless they explicitly pinned chapters
+      if (debounceTimer) clearTimeout(debounceTimer);
+      debounceTimer = setTimeout(runChapterSearch, 90);
+    });
+
+    // Watch app.js updates to #history-list / #history-empty / #history-search-summary
+    if (typeof MutationObserver !== 'undefined') {
+      const mo = new MutationObserver(() => {
+        syncStreamTabAndAutoSwitch();
+      });
+      if (historySummary) mo.observe(historySummary, { childList: true, characterData: true, subtree: true });
+      if (historyEmpty) mo.observe(historyEmpty, { attributes: true, attributeFilter: ['hidden'] });
+      if (historyList) mo.observe(historyList, { childList: true });
+    }
   }
 
   if (typeof window !== 'undefined') {

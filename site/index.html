@@ -292,10 +292,7 @@
  <section id="history" class="page">
   <div id="historyDynamic">
    <div class="page-head"><div><h1>歷史直播</h1></div></div>
-   <div class="history-discovery-row">
-    <button id="historySubtitleDiscovery" class="history-subtitle-discovery" type="button" aria-pressed="false">中文字幕</button>
-    <button id="historyChapterSearchToggle" class="history-subtitle-discovery history-chapter-discovery" type="button" aria-pressed="false">搜話題章節</button>
-   </div>
+   <button id="historySubtitleDiscovery" class="history-subtitle-discovery" type="button" aria-pressed="false">中文字幕</button>
    <div id="history-picker" class="history-toolbar">
     <div class="history-date-nav" aria-label="歷史直播日期">
      <button id="historyPrevDay" class="subtle-action history-nav-button" type="button" aria-label="前一天">←</button>
@@ -305,8 +302,12 @@
     </div>
     <label class="history-search-field" for="historySearch">
      <span class="sr-only">搜尋歷史直播</span>
-     <input id="historySearch" type="search" autocomplete="off" placeholder="搜尋直播、頻道或日期（例：10/15、9/10~10/15）…">
+     <input id="historySearch" type="search" autocomplete="off" placeholder="搜尋直播、成員、話題或日期（例：10/15、大小姐 生病）…">
     </label>
+   </div>
+   <div id="historySearchTabs" class="history-search-tabs" hidden role="tablist" aria-label="搜尋結果分類">
+    <button id="historyTabStreams" class="history-search-tab" type="button" role="tab" aria-selected="true"><span>直播</span><span class="history-search-tab-count" id="historyTabStreamsCount"></span></button>
+    <button id="historyTabChapters" class="history-search-tab" type="button" role="tab" aria-selected="false"><span>話題章節</span><span class="history-search-tab-count" id="historyTabChaptersCount"></span></button>
    </div>
    <div id="history-search-intent" class="history-search-intent" hidden aria-live="polite"></div>
    <div class="history-status-row">
