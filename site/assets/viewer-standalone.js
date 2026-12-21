@@ -3434,6 +3434,11 @@ const EXTRA_TRANSCRIPT_ALIASES=[
 function deriveMemberNameParts(aliasList){
  const out=new Set(aliasList);
  for(const val of aliasList){
+  // 3-char CJK full name (e.g. 大空昴, 大神澪, 夏色祭, 櫻巫女) -> 2-char surname (and 2-char given for 1+2 like 櫻巫女)
+  if(/^[\u4e00-\u9fff]{3}$/.test(val)){
+   out.add(val.slice(0,2));
+   if(/^[櫻桜湊星兔兎]/.test(val))out.add(val.slice(1,3));
+  }
   // 4-char CJK full name (e.g. 百鬼綾目, 星街彗星, 白上吹雪, 角卷綿芽) -> 2-char surname + 2-char given name
   if(/^[\u4e00-\u9fff]{4}$/.test(val)){
    out.add(val.slice(0,2));
@@ -3443,6 +3448,12 @@ function deriveMemberNameParts(aliasList){
   if(/^[\u4e00-\u9fff]{5}$/.test(val)){
    out.add(val.slice(0,2));
    out.add(val.slice(2,5));
+  }
+  // Kanji + Kana Japanese full name (e.g. 百鬼あやめ, 大空スバル, 猫又おかゆ, 大神ミオ) -> both parts
+  const jk=/^([\u4e00-\u9fff]{1,3})([\u3040-\u30ffー]{2,})$/.exec(val);
+  if(jk){
+   if(jk[1].length>=2)out.add(jk[1]);
+   out.add(jk[2]);
   }
   // Two-word Latin name (e.g. "nakiri ayame") -> both parts if >= 3 chars
   if(/^[a-z]+\s+[a-z]+$/.test(val)){
@@ -3489,10 +3500,12 @@ function ensureTranscriptAliasesLoaded(){
 function expandTranscriptTokenGroups(query){
  const rawTokens=normTranscriptText(query).split(/\s+/).filter(Boolean);
  if(!rawTokens.length)return [];
+ const stripSuffix=t=>t.replace(/(?:醬|酱|桑|前輩|前辈|先輩|ちゃん|さん|っち|たん|老師|老师)$/,'');
  return rawTokens.map(tok=>{
-  const set=new Set([tok]);
+  const base=stripSuffix(tok)||tok;
+  const set=new Set([tok,base]);
   for(const grp of transcriptAliasGroups){
-   if(grp.includes(tok))grp.forEach(a=>set.add(a));
+   if(grp.includes(tok)||grp.includes(base))grp.forEach(a=>set.add(a));
   }
   return [...set].sort((a,b)=>b.length-a.length);
  });
