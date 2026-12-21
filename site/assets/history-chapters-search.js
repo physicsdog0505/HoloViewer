@@ -43,6 +43,7 @@
   let submittedQuery = '';
   let loadPromise = null;
   let chaptersIndex = null;
+  let videoTagsById = new Map();
   let aliasGroups = [];
   let currentMatches = [];
   let currentHighlightTerms = [];
@@ -264,12 +265,15 @@
         const cname = String(m && m.canonical_name || '').trim();
         if (cid && cname) channelNameById[cid] = cname;
       }
+      videoTagsById = new Map();
       chaptersIndex = idxData.videos.map(v => {
         const cid = String(v.cid || '');
         const c = String(v.c || channelNameById[cid] || '');
         const tags = Array.isArray(v.tags) ? v.tags.map(x => String(x || '').trim()).filter(Boolean) : [];
+        const vid = String(v.v || '');
+        if (vid && tags.length) videoTagsById.set(vid, tags.join(' '));
         return {
-          v: String(v.v || ''),
+          v: vid,
           d: String(v.d || ''),
           cid,
           c,
@@ -462,7 +466,11 @@
       const loading = historyLoading && !historyLoading.hidden;
       const count = readStreamCount();
       if (streamsCountEl) {
-        streamsCountEl.textContent = (loading || count === null) ? '(…)' : '(' + count + ')';
+        if (count === null) {
+          streamsCountEl.textContent = '(…)';
+        } else {
+          streamsCountEl.textContent = loading ? '(' + count + '+)' : '(' + count + ')';
+        }
       }
       const emptyVisible = historyEmpty && !historyEmpty.hidden && (!historyList || historyList.children.length === 0);
       if (!userPinnedTab && !loading && emptyVisible && currentMatches.length > 0 && activeTab !== 'chapters') {
@@ -556,8 +564,13 @@
       });
       if (historySummary) mo.observe(historySummary, { childList: true, characterData: true, subtree: true });
       if (historyEmpty) mo.observe(historyEmpty, { attributes: true, attributeFilter: ['hidden'] });
+      if (historyLoading) mo.observe(historyLoading, { attributes: true, attributeFilter: ['hidden'] });
       if (historyList) mo.observe(historyList, { childList: true });
     }
+  }
+
+  function getVideoTagsText(videoId) {
+    return videoTagsById.get(String(videoId || '')) || '';
   }
 
   if (typeof window !== 'undefined') {
@@ -568,7 +581,9 @@
       expandTokenGroups,
       searchChapters,
       formatTime,
-      buildViewerHref
+      buildViewerHref,
+      ensureLoaded,
+      getVideoTagsText
     };
     if (document.readyState === 'loading') {
       document.addEventListener('DOMContentLoaded', init);

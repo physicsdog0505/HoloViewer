@@ -1803,7 +1803,8 @@ function historyMemberAliases(member){
 }
 function historyMemberMatched(item,member){
  if(String(item?.channel_id||'')===String(member?.channel_id||''))return true;
- const text=[item?.title,item?.channel_name,item?.channel_title].filter(Boolean).join(' ');
+ const extraTags=window.HoloHistoryChaptersSearch?.getVideoTagsText?.(item?.video_id)||'';
+ const text=[item?.title,item?.channel_name,item?.channel_title,extraTags].filter(Boolean).join(' ');
  return historyMemberAliases(member).some(alias=>historyAliasMatchesText(text,alias));
 }
 function historyContentAliasGroups(registry){
@@ -1843,7 +1844,8 @@ function historyKeywordVariants(keyword,registry){
  return historyContentAliasIndex(registry).get(compact)||[normalized];
 }
 function historyKeywordMatches(item,keyword,contentRegistry){
- const text=[item?.title,item?.channel_name,item?.channel_title,item?.channel_id].filter(Boolean).join(' ');
+ const extraTags=window.HoloHistoryChaptersSearch?.getVideoTagsText?.(item?.video_id)||'';
+ const text=[item?.title,item?.channel_name,item?.channel_title,item?.channel_id,extraTags].filter(Boolean).join(' ');
  return historyKeywordVariants(keyword,contentRegistry).some(variant=>historyAliasMatchesText(text,variant));
 }
 function historySearchScore(item,parsed){
@@ -2103,10 +2105,11 @@ async function loadHistory({append=false}={}){
   const subtitleIndexPromise=loadVodSubtitleAvailabilityIndex();
   const aliasesPromise=searchQuery?loadHistoryMemberAliases():Promise.resolve(null);
   const contentAliasesPromise=searchQuery?loadHistoryContentAliases():Promise.resolve(null);
+  const chapterTagsPromise=searchQuery&&window.HoloHistoryChaptersSearch?.ensureLoaded?window.HoloHistoryChaptersSearch.ensureLoaded().catch(()=>false):Promise.resolve(false);
   const catalogPromise=config.apiBase
    ?(homeCatalogRows.length?Promise.resolve({streams:homeCatalogRows}):requestHomeCatalogRows().then(rows=>({streams:rows})).catch(()=>null))
    :Promise.resolve(null);
-  const [manifest,subtitleIndex,aliasRegistry,contentAliasRegistry,catalogData]=await Promise.all([manifestPromise,subtitleIndexPromise,aliasesPromise,contentAliasesPromise,catalogPromise]);
+  const [manifest,subtitleIndex,aliasRegistry,contentAliasRegistry,catalogData]=await Promise.all([manifestPromise,subtitleIndexPromise,aliasesPromise,contentAliasesPromise,catalogPromise,chapterTagsPromise]);
   if(generation!==historyLoadGeneration)return;
   if(manifest)applyHistoryAvailability(manifest,day);
   historySubtitleAvailabilityIds=subtitleIndex.available?subtitleIndex.ids:new Set();
