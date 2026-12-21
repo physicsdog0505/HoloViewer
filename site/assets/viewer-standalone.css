@@ -683,8 +683,21 @@ body.immersive .viewer-workspace.workspace-focus.layout-primary{
 
 /* Mobile Viewer V2: phone-specific geometry only. Desktop viewer remains unchanged. */
 @media(max-width:760px){
-  html,body{width:100%;min-height:100%;overflow:hidden}
-  .viewer-shell{margin-left:0!important;width:100vw;min-height:100dvh}
+  html,body{width:100%;min-height:100%;overflow:hidden;background:#050608}
+  .viewer-shell{margin-left:0!important;width:100vw;min-height:100dvh;background:#050608}
+  .mobile-bottom-dock{
+    left:20px;right:20px;
+    bottom:calc(6px + env(safe-area-inset-bottom));
+    height:46px;max-width:348px;
+    padding:3px 6px;border-radius:999px;
+    background:rgba(18,19,24,.76)!important;
+    border:1px solid rgba(255,255,255,.14)!important;
+    backdrop-filter:blur(24px) saturate(160%);
+    -webkit-backdrop-filter:blur(24px) saturate(160%);
+    box-shadow:0 8px 24px rgba(0,0,0,.48),inset 0 1px 0 rgba(255,255,255,.12)!important
+  }
+  .mobile-bottom-dock a{height:38px;color:#aeb3be!important}
+  .mobile-bottom-dock a.active{background:rgba(255,255,255,.14)!important;color:#fff!important}
   .viewer-live-rail{display:none!important}
   .viewer-mode-switch{display:none!important}
   #viewerFullscreen{display:none!important}
@@ -692,7 +705,7 @@ body.immersive .viewer-workspace.workspace-focus.layout-primary{
   .viewer-main,body.settings-open .viewer-main{
     height:100dvh!important;
     min-height:0!important;
-    padding:4px 4px calc(64px + env(safe-area-inset-bottom))!important;
+    padding:4px 4px calc(58px + env(safe-area-inset-bottom))!important;
     overflow:hidden
   }
   .viewer-workspace{

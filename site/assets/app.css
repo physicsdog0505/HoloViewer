@@ -210,16 +210,27 @@ body.home-wide .section-head{margin-bottom:9px}
 .stream-card[data-multiview-id].multi-selected:after{content:"✓ 已選取";position:absolute;right:16px;top:16px;background:#116683;color:#fff;padding:6px 10px;border-radius:999px;font-size:12px;font-weight:800;z-index:4}
 .multi-select-bar[hidden]{display:none!important}
 .multi-select-bar{position:fixed;z-index:50;bottom:24px;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:12px;padding:12px 16px;background:#17191d;color:white;border-radius:16px;box-shadow:0 10px 35px rgba(0,0,0,.27);max-width:calc(100vw - 24px)}
-.multi-select-bar button{border:1px solid #555;border-radius:9px;padding:9px 13px;color:white;background:#34393f;cursor:pointer;white-space:nowrap}
-.multi-select-bar #multiWatch{background:#fff;color:#17191d;font-weight:800}
-@media(max-width:600px){
+.multi-select-bar span{white-space:nowrap;flex-shrink:0}
+.multi-select-bar button{border:1px solid #555;border-radius:9px;padding:9px 13px;color:white;background:#34393f;cursor:pointer;white-space:nowrap;flex-shrink:0}
+.multi-select-bar #multiWatch,.multi-select-bar #historyMultiWatch{background:#fff;color:#17191d;font-weight:800}
+@media(max-width:760px){
  .multi-select-bar{
-  z-index:90;
-  bottom:calc(70px + env(safe-area-inset-bottom));
-  gap:7px;padding:8px 10px;font-size:12px;
-  max-width:calc(100vw - 32px)
+  z-index:95;
+  bottom:calc(82px + env(safe-area-inset-bottom));
+  gap:8px;padding:8px 12px;font-size:13px;
+  border-radius:999px;
+  background:rgba(23,25,29,.88);
+  backdrop-filter:blur(18px);
+  -webkit-backdrop-filter:blur(18px);
+  border:1px solid rgba(255,255,255,.14);
+  white-space:nowrap;
+  max-width:calc(100vw - 24px);
+  transition:bottom .22s cubic-bezier(.22,1,.36,1)
  }
- .multi-select-bar button{padding:8px}
+ body.mobile-bars-hidden .multi-select-bar{
+  bottom:calc(18px + env(safe-area-inset-bottom))
+ }
+ .multi-select-bar button{padding:7px 12px;border-radius:999px;font-size:12px}
 }
 
 .client-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:28px 18px}
