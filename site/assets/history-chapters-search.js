@@ -192,6 +192,15 @@
     const highlightTerms = [...new Set(tokenGroups.flat())].filter(t => t.length >= 1);
     const hits = [];
     for (const vid of indexList) {
+      let hostBonus = 0;
+      if (vid.normChannel) {
+        for (const aliases of tokenGroups) {
+          if (aliases.some(a => vid.normChannel.includes(a))) {
+            hostBonus = 1;
+            break;
+          }
+        }
+      }
       for (const ch of vid.ch) {
         let allMatched = true;
         let score = 0;
@@ -210,12 +219,17 @@
           score += tokBest;
         }
         if (allMatched) {
-          hits.push({ vid, ch, score });
+          hits.push({ vid, ch, hostBonus, score });
         }
       }
     }
     if (hits.length) {
-      hits.sort((a, b) => b.score - a.score || (b.vid.d || '').localeCompare(a.vid.d || '') || a.ch.s - b.ch.s);
+      hits.sort((a, b) =>
+        b.hostBonus - a.hostBonus ||
+        (b.vid.d || '').localeCompare(a.vid.d || '') ||
+        b.score - a.score ||
+        a.ch.s - b.ch.s
+      );
       return { items: hits, fuzzy: false, highlightTerms };
     }
 
@@ -279,6 +293,7 @@
           c,
           t: String(v.t || ''),
           tags,
+          normChannel: normText(c),
           normTags: normText(tags.join(' ')),
           normVideo: normText(c + ' ' + (v.t || '') + ' ' + (v.d || '')),
           ch: (Array.isArray(v.ch) ? v.ch : []).map(row => ({
