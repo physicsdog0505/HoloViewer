@@ -125,6 +125,7 @@ const stage=document.getElementById('stage');
 const workspace=document.querySelector('.viewer-workspace');
 const liveRail=document.getElementById('viewerLiveRail');
 const liveList=document.getElementById('viewerLiveList');
+const liveRefreshButton=document.getElementById('viewerLiveRefresh');
 const controls=document.getElementById('viewerControls');
 const persistentPlaybackControls=document.getElementById('persistentPlaybackControls');
 const settingsButton=document.getElementById('viewerSettings');
@@ -898,6 +899,14 @@ function createPlayerCard(index){
   event.stopPropagation();
   focusAudioOnIndex(Number(card.dataset.index));
  });
+ const reload=node('button','↻','player-reload');
+ reload.type='button';
+ reload.title='重新載入此播放器（不影響其他台）';
+ reload.setAttribute('aria-label','重新載入此播放器');
+ reload.addEventListener('click',event=>{
+  event.stopPropagation();
+  reloadPlayerAt(Number(card.dataset.index));
+ });
  const remove=node('button','×','player-remove');
  remove.type='button';
  remove.title='移除此直播';
@@ -941,7 +950,7 @@ function createPlayerCard(index){
  previous.addEventListener('click',event=>{event.stopPropagation();cycleMobileSecondary(-1)});
  next.addEventListener('click',event=>{event.stopPropagation();cycleMobileSecondary(1)});
  pager.append(previous,status,next);
- card.append(label,audioPick,remove,host,subtitleOverlay,pager);
+ card.append(label,audioPick,reload,remove,host,subtitleOverlay,pager);
  playerCards[index]=card;
  return card;
 }
@@ -1326,6 +1335,10 @@ function handlePlayerStateChange(player,state){
  if(state===YT.PlayerState.PLAYING){
   focusPausePending.delete(player);
   focusSuppressedPlayers.delete(player);
+  const playingIndex=players.indexOf(player);
+  if(playingIndex>=0&&streams[playingIndex]?.videoId){
+   playerErrorRetries.delete(streams[playingIndex].videoId);
+  }
  }
  if(players[primaryIndex]===player&&pttVodMode()){
   if(state===YT.PlayerState.PLAYING)pttVodHasPlayed=true;
@@ -1388,6 +1401,56 @@ function desiredMountOptions(index){
  else if(multiPlaybackIntent===false)autoplay=false;
  return {autoplay,seekSeconds:seek};
 }
+const playerErrorRetries=new Map();
+const playerErrorTimers=new Map();
+const NON_RECOVERABLE_YT_ERRORS=new Set([100,101,150]);
+function clearPlayerErrorTimer(videoId){
+ const t=playerErrorTimers.get(videoId);
+ if(t){clearTimeout(t);playerErrorTimers.delete(videoId);}
+}
+function reloadPlayerAt(index,{auto=false}={}){
+ const stream=streams[index];
+ if(!stream||!window.YT?.Player)return;
+ clearPlayerErrorTimer(stream.videoId);
+ if(!auto)playerErrorRetries.delete(stream.videoId);
+ const existing=players[index];
+ let seekSeconds=null;
+ const isLive=confirmedLiveIds.has(stream.videoId)||
+  catalogRows.some(r=>String(r?.video_id||'')===stream.videoId&&String(r?.lifecycle_state||r?.state||'').toLowerCase()==='live');
+ if(!isLive&&existing&&typeof existing.getCurrentTime==='function'){
+  try{
+   const cur=Number(existing.getCurrentTime());
+   if(Number.isFinite(cur)&&cur>0)seekSeconds=cur;
+  }catch{}
+ }
+ const card=playerCards[index];
+ const btn=card?.querySelector('.player-reload');
+ if(btn){
+  btn.classList.add('is-reloading');
+  setTimeout(()=>btn.classList.remove('is-reloading'),900);
+ }
+ destroyPlayerAt(index);
+ const autoplay=isLive||multiPlaybackIntent!==false;
+ mountPlayerAt(index,autoplay,seekSeconds);
+}
+function handlePlayerError(player,errorCode){
+ const index=players.indexOf(player);
+ if(index<0)return;
+ const stream=streams[index];
+ if(!stream||NON_RECOVERABLE_YT_ERRORS.has(Number(errorCode)))return;
+ const attempts=playerErrorRetries.get(stream.videoId)||0;
+ if(attempts>=2)return;
+ playerErrorRetries.set(stream.videoId,attempts+1);
+ clearPlayerErrorTimer(stream.videoId);
+ const delayMs=attempts===0?1500:4000;
+ playerErrorTimers.set(stream.videoId,setTimeout(()=>{
+  playerErrorTimers.delete(stream.videoId);
+  const currentIdx=streams.findIndex(s=>s.videoId===stream.videoId);
+  if(currentIdx>=0&&!focusConcealsIndex(currentIdx)){
+   reloadPlayerAt(currentIdx,{auto:true});
+  }
+ },delayMs));
+}
 function mountPlayerAt(index,autoplay=false,seekSeconds=null){
  if(!window.YT?.Player||players[index]||!streams[index])return;
  const host=document.getElementById(playerHostId(streams[index]));
@@ -1423,7 +1486,8 @@ function mountPlayerAt(index,autoplay=false,seekSeconds=null){
      try{event.target.playVideo()}catch{}
     }
    },
-   onStateChange:event=>handlePlayerStateChange(event.target,event.data)
+   onStateChange:event=>handlePlayerStateChange(event.target,event.data),
+   onError:event=>handlePlayerError(event.target,event.data)
   }
  });
 }
@@ -1543,7 +1607,8 @@ function replaceSingleStream(row){
    onReady:event=>{
     try{if(wasMuted)event.target.mute();else event.target.unMute()}catch{}
    },
-   onStateChange:event=>handlePlayerStateChange(event.target,event.data)
+   onStateChange:event=>handlePlayerStateChange(event.target,event.data),
+   onError:event=>handlePlayerError(event.target,event.data)
   }
  });
 }
@@ -2232,7 +2297,36 @@ async function loadStaticChannelProfilesMap(){
  }
  return staticChannelProfilesPromise;
 }
-async function loadCatalog(){
+const CATALOG_REFRESH_INTERVAL_MS=120_000;
+const CATALOG_MANUAL_COOLDOWN_MS=30_000;
+const CATALOG_VISIBLE_STALE_MS=60_000;
+let lastCatalogFetchAt=0;
+let lastCatalogManualAt=0;
+let catalogFetchInFlight=false;
+let catalogCooldownTimer=null;
+
+function syncLiveRefreshButtonState(){
+ if(!liveRefreshButton)return;
+ const remaining=Math.ceil((CATALOG_MANUAL_COOLDOWN_MS-(Date.now()-lastCatalogManualAt))/1000);
+ if(catalogFetchInFlight){
+  liveRefreshButton.disabled=true;
+  liveRefreshButton.classList.add('is-loading');
+  liveRefreshButton.title='正在更新直播列表…';
+ }else if(remaining>0){
+  liveRefreshButton.disabled=true;
+  liveRefreshButton.classList.remove('is-loading');
+  liveRefreshButton.title=`已更新，請於 ${remaining} 秒後再試`;
+ }else{
+  liveRefreshButton.disabled=false;
+  liveRefreshButton.classList.remove('is-loading');
+  liveRefreshButton.title='重新整理直播中頻道';
+ }
+}
+
+async function loadCatalog({silent=false}={}){
+ if(catalogFetchInFlight)return;
+ catalogFetchInFlight=true;
+ syncLiveRefreshButtonState();
  try{
   const [data,staticProfiles]=await Promise.all([api('/v1/catalog/today'),loadStaticChannelProfilesMap()]);
   const rawRows=data.streams||data.items;
@@ -2250,6 +2344,7 @@ async function loadCatalog(){
    };
   });
   catalogRows=rows;
+  lastCatalogFetchAt=Date.now();
   const byId=new Map(rows.map(row=>[String(row.video_id||''),row]));
   streams.forEach((stream,index)=>{
    const row=byId.get(stream.videoId);
@@ -2262,12 +2357,26 @@ async function loadCatalog(){
   });
   renderControls();
   renderLiveRail(rows);
-  refreshYoutubeChat({force:true});
-  refreshVodMusicSetlist();
+  if(!silent){
+   refreshYoutubeChat({force:true});
+   refreshVodMusicSetlist();
+  }
  }catch{
-  liveRail.hidden=true;
+  if(!silent)liveRail.hidden=true;
+ }finally{
+  catalogFetchInFlight=false;
+  syncLiveRefreshButtonState();
  }
 }
+
+liveRefreshButton?.addEventListener('click',()=>{
+ if(archiveVodEntry||catalogFetchInFlight)return;
+ if(Date.now()-lastCatalogManualAt<CATALOG_MANUAL_COOLDOWN_MS)return;
+ lastCatalogManualAt=Date.now();
+ clearTimeout(catalogCooldownTimer);
+ catalogCooldownTimer=setTimeout(syncLiveRefreshButtonState,CATALOG_MANUAL_COOLDOWN_MS+50);
+ void loadCatalog({silent:true});
+});
 
 function taipeiDay(){
  const parts=new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Taipei',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date());
@@ -4323,6 +4432,14 @@ async function hydrateVodStreamMetadata(){
  refreshVodMusicSetlist();
 })();
 const pttPollTimer=setInterval(()=>{if(!document.hidden)loadPtt()},PTT_POLL_MS);
+const catalogPollTimer=setInterval(()=>{
+ if(!document.hidden&&!archiveVodEntry)void loadCatalog({silent:true});
+},CATALOG_REFRESH_INTERVAL_MS);
+document.addEventListener('visibilitychange',()=>{
+ if(!document.hidden&&!archiveVodEntry&&lastCatalogFetchAt>0&&Date.now()-lastCatalogFetchAt>=CATALOG_VISIBLE_STALE_MS){
+  void loadCatalog({silent:true});
+ }
+});
 
 if(window.YT?.Player)tryMountPlayers();
 else window.onYouTubeIframeAPIReady=tryMountPlayers;

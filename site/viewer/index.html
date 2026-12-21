@@ -52,7 +52,10 @@
 </nav>
 
 <aside id="viewerLiveRail" class="viewer-live-rail" aria-label="目前直播頻道" hidden>
-  <span class="viewer-live-label">直播中</span>
+  <div class="viewer-live-head">
+    <span class="viewer-live-label">直播中</span>
+    <button id="viewerLiveRefresh" class="viewer-live-refresh" type="button" aria-label="重新整理直播中頻道" title="重新整理直播中頻道">↻</button>
+  </div>
   <div id="viewerLiveList"></div>
 </aside>
 
