@@ -19,7 +19,7 @@
   "track_count": 22,
   "playable_track_count": 22,
   "talk_chapter_count": 4,
-  "clip_count": 0,
+  "clip_count": 1,
   "tracks": [
     {
       "track_index": 1,
@@ -371,7 +371,21 @@
         "綺々羅々ヴィヴィ"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "OSGQ90mkT1E",
+          "title": "ヴィヴィのくしゃみ助かる!!【2026/12/20 #shorts  #ホロライブ #綺々羅々ヴィヴィ】",
+          "channel_name": "ホロライブの森【ホロライブ切り抜き】",
+          "published_at": null,
+          "duration_seconds": 8,
+          "source_start_seconds": 12820,
+          "attach_type": "track",
+          "track_index": 22,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
