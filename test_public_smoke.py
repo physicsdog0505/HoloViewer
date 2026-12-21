@@ -204,6 +204,7 @@ class PublicSmokeTests(unittest.TestCase):
         self.assertIn("https://holoviewer-ptt-static-assets-pilot.singlebagel.workers.dev", frontend_config)
         self.assertIn("/ptt/v1/manifests/static-assets-full-2026-08.json", frontend_config)
         self.assertIn("/ptt/v1/manifests/static-assets-full-2026-09.json", frontend_config)
+        self.assertIn("https://holoviewer-ptt-static-assets-2026-10.singlebagel.workers.dev", frontend_config)
         self.assertIn("/ptt/v1/manifests/static-assets-full-2026-10.json", frontend_config)
         self.assertIn("https://holoviewer-ptt-static-assets-2026-11.singlebagel.workers.dev", frontend_config)
         self.assertIn("/ptt/v1/manifests/static-assets-full-2026-11.json", frontend_config)

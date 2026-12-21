@@ -370,7 +370,7 @@ window.HOLOVIEWER_CONFIG = Object.freeze({
       manifest: "/ptt/v1/manifests/static-assets-full-2026-09.json"
     }),
     "2026-10": Object.freeze({
-      base: "https://holoviewer-ptt-static-assets-full-offline.singlebagel.workers.dev",
+      base: "https://holoviewer-ptt-static-assets-2026-10.singlebagel.workers.dev",
       manifest: "/ptt/v1/manifests/static-assets-full-2026-10.json"
     }),
     "2026-11": Object.freeze({
