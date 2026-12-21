@@ -936,24 +936,24 @@ html.home-preboot:not(.home-hydrated) #homeDynamic{visibility:hidden}
   .mobile-nav-button,.mobile-nav{display:none!important}
   .mobile-bottom-dock{
     position:fixed;
-    left:24px;
-    right:24px;
-    bottom:calc(8px + env(safe-area-inset-bottom));
+    left:20px;
+    right:20px;
+    bottom:calc(18px + env(safe-area-inset-bottom));
     z-index:90;
     display:grid;
     grid-template-columns:repeat(5,minmax(0,1fr));
     align-items:center;
     width:auto;
-    max-width:372px;
-    height:50px;
+    max-width:368px;
+    height:54px;
     margin-inline:auto;
-    padding:3px 6px;
-    border:1px solid rgba(230,225,218,.9);
-    border-radius:16px;
-    background:rgba(255,253,250,.94);
-    backdrop-filter:blur(20px);
-    -webkit-backdrop-filter:blur(20px);
-    box-shadow:0 10px 30px rgba(52,44,36,.14)
+    padding:4px 6px;
+    border:1px solid rgba(255,255,255,.72);
+    border-radius:999px;
+    background:rgba(255,253,250,.58);
+    backdrop-filter:blur(26px) saturate(185%);
+    -webkit-backdrop-filter:blur(26px) saturate(185%);
+    box-shadow:0 10px 30px rgba(34,28,22,.16),inset 0 1px 0 rgba(255,255,255,.85)
   }
   .mobile-bottom-dock a{
     display:grid;
@@ -962,14 +962,14 @@ html.home-preboot:not(.home-hydrated) #homeDynamic{visibility:hidden}
     height:44px;
     min-width:0;
     padding:0;
-    border-radius:12px;
+    border-radius:999px;
     color:var(--muted);
     text-decoration:none;
     box-sizing:border-box
   }
   .mobile-bottom-dock a.active{
     color:var(--brand-main);
-    background:color-mix(in srgb,var(--brand-soft) 18%,var(--surface))
+    background:rgba(166,87,136,.14)
   }
   .mobile-bottom-dock svg{
     width:24px;
@@ -1127,7 +1127,7 @@ html.home-preboot:not(.home-hydrated) #homeDynamic{visibility:hidden}
   will-change:transform
  }
  .mobile-bottom-dock{
-  transform:translate3d(0,calc(var(--mobile-bars-hide,0) * (100% + 28px + env(safe-area-inset-bottom))),0);
+  transform:translate3d(0,calc(var(--mobile-bars-hide,0) * (100% + 42px + env(safe-area-inset-bottom))),0);
   transition:none;
   will-change:transform
  }
