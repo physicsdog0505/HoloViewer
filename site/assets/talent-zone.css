@@ -2366,6 +2366,13 @@ html[data-theme="dark"] .tz-voice-badge.is-situation {
   color: var(--text);
 }
 
+.tz-voice-orig {
+  margin: -3px 0 0;
+  font-size: 12px;
+  line-height: 1.4;
+  color: var(--muted);
+}
+
 .tz-voice-note {
   margin: 0;
   font-size: 12px;

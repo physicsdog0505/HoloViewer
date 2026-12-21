@@ -1587,6 +1587,9 @@
         <div class="tz-voice-grid">
           ${filtered
             .map((p) => {
+              const mainTitle =
+                (lang === "ja" ? p.title : lang === "en" ? p.title_en : p.title_zh) || p.title;
+              const origTitle = lang !== "ja" && mainTitle !== p.title ? p.title : "";
               const note = (lang === "ja" ? p.note_ja : lang === "en" ? p.note_en : p.note_zh) || p.note_zh || "";
               return `
                 <a class="tz-voice-card" href="${esc(p.url)}" target="_blank" rel="noopener noreferrer">
@@ -1594,7 +1597,8 @@
                     <span class="tz-voice-badge is-${esc(p.kind || "situation")}">${esc(kindLabel(p.kind))}</span>
                     <span class="tz-voice-cta">${esc(t("voiceShopBtn"))}</span>
                   </div>
-                  <h3 class="tz-voice-title">${esc(p.title)}</h3>
+                  <h3 class="tz-voice-title">${esc(mainTitle)}</h3>
+                  ${origTitle ? `<p class="tz-voice-orig">${esc(origTitle)}</p>` : ""}
                   ${note ? `<p class="tz-voice-note">${esc(note)}</p>` : ""}
                 </a>
               `;
