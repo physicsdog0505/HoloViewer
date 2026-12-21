@@ -67,6 +67,7 @@
       tabGames: "遊戲櫃",
       tabPrograms: "雜談・企劃・連動",
       tabNonlive: "非直播＆Shorts",
+      tabVisits: "串門子紀錄",
       searchPlaceholder: "搜尋標題、遊戲、連動成員或曲目…",
       songSearchPlaceholder: "在 {n} 首歌回曲目中搜歌名或原唱…",
 
@@ -166,6 +167,7 @@
       tabGames: "ゲーム一覧",
       tabPrograms: "雑談・企画・コラボ",
       tabNonlive: "動画・Shorts",
+      tabVisits: "遊びに来た履歴",
       searchPlaceholder: "タイトル、ゲーム名、コラボ相手、曲名で検索…",
       songSearchPlaceholder: "{n} 曲の歌枠セトリから曲名・原曲で検索…",
 
@@ -263,6 +265,7 @@
       tabGames: "Games",
       tabPrograms: "Talk & Collabs",
       tabNonlive: "Videos & Shorts",
+      tabVisits: "Member Visits",
       searchPlaceholder: "Search titles, games, collabs, or songs…",
       songSearchPlaceholder: "Search {n} karaoke tracks by song or artist…",
 

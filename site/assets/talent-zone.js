@@ -87,6 +87,12 @@
     liveStreams: [],
     upcomingStreams: [],
     liveRecentStreams: null,
+    // Member visits ("串門子紀錄") tab
+    visitsFeed: null,
+    visitsLoading: false,
+    visitsDirection: "incoming",
+    visitsMember: "all",
+    visitsLimit: 40,
   };
 
   function esc(str) {
@@ -167,7 +173,7 @@
   function readUrlState() {
     const params = new URLSearchParams(location.search);
     const tab = params.get("tab");
-    if (["overview", "all", "music", "games", "programs", "nonlive"].includes(tab)) {
+    if (["overview", "all", "music", "games", "programs", "nonlive", "visits"].includes(tab)) {
       state.activeTab = tab;
     }
     const game = params.get("game");
@@ -1271,6 +1277,166 @@
     `;
   }
 
+  function formatVisitTime(sec) {
+    const s = Math.max(0, Math.floor(Number(sec) || 0));
+    const h = Math.floor(s / 3600);
+    const m = Math.floor((s % 3600) / 60);
+    const r = s % 60;
+    const pad = (n) => String(n).padStart(2, "0");
+    return h > 0 ? `${h}:${pad(m)}:${pad(r)}` : `${pad(m)}:${pad(r)}`;
+  }
+
+  function buildVisitViewerHref(vid, day, sec) {
+    const params = new URLSearchParams();
+    params.set("stream", vid);
+    if (day && /^\d{4}-\d{2}-\d{2}$/.test(day)) params.set("day", day);
+    if (sec > 0) params.set("t", String(Math.floor(sec)));
+    return `/viewer/?${params.toString()}`;
+  }
+
+  function ensureVisitsFeedLoaded() {
+    if (state.visitsFeed || state.visitsLoading) return;
+    state.visitsLoading = true;
+    fetch("/assets/search/member-chats-feed.v1.json")
+      .then((r) => (r.ok ? r.json() : null))
+      .then((data) => {
+        state.visitsFeed = data && Array.isArray(data.videos) ? data.videos : [];
+        state.visitsLoading = false;
+        if (state.activeTab === "visits") renderVisitsTab();
+      })
+      .catch(() => {
+        state.visitsFeed = [];
+        state.visitsLoading = false;
+        if (state.activeTab === "visits") renderVisitsTab();
+      });
+  }
+
+  function renderVisitsTab() {
+    if (!state.visitsFeed) {
+      ensureVisitsFeedLoaded();
+      els.content.innerHTML = `<div class="tz-empty">載入成員串門子紀錄中…</div>`;
+      return;
+    }
+
+    const cid = state.data?.talent?.channel_id || "";
+    const incoming = [];
+    const outgoing = [];
+    for (const v of state.visitsFeed) {
+      const msgs = Array.isArray(v.m) ? v.m : [];
+      for (const row of msgs) {
+        const [sec, acid, aname, zh, orig] = row;
+        const entry = {
+          v: v.v,
+          d: v.d || "",
+          t: v.t || "",
+          hcid: v.hcid || "",
+          hc: v.hc || "",
+          sec: Number(sec) || 0,
+          acid: acid || "",
+          aname: aname || "",
+          zh: zh || "",
+          orig: orig || "",
+        };
+        if (v.hcid === cid) {
+          incoming.push(entry);
+        } else if (acid === cid) {
+          outgoing.push(entry);
+        }
+      }
+    }
+
+    const activePool = state.visitsDirection === "outgoing" ? outgoing : incoming;
+
+    // Count messages by counterpart member for quick filter pills
+    const counterCounts = new Map();
+    for (const item of activePool) {
+      const key = state.visitsDirection === "outgoing" ? item.hc || item.hcid : item.aname || item.acid;
+      if (!key) continue;
+      counterCounts.set(key, (counterCounts.get(key) || 0) + 1);
+    }
+    const topCounters = [...counterCounts.entries()]
+      .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))
+      .slice(0, 12);
+
+    const filtered =
+      state.visitsMember === "all"
+        ? activePool
+        : activePool.filter((item) => {
+            const key = state.visitsDirection === "outgoing" ? item.hc || item.hcid : item.aname || item.acid;
+            return key === state.visitsMember;
+          });
+
+    const visible = filtered.slice(0, state.visitsLimit);
+    const uniqueVids = new Set(activePool.map((x) => x.v)).size;
+
+    els.content.innerHTML = `
+      <div class="tz-visits-head">
+        <div class="tz-visits-dirs" role="group" aria-label="串門子方向">
+          <button type="button" class="tz-chip ${state.visitsDirection === "incoming" ? "active" : ""}" data-visits-dir="incoming">誰來過她的台 (${incoming.length})</button>
+          <button type="button" class="tz-chip ${state.visitsDirection === "outgoing" ? "active" : ""}" data-visits-dir="outgoing">她去誰的台 (${outgoing.length})</button>
+        </div>
+        <p class="tz-visits-summary">${
+          state.visitsDirection === "incoming"
+            ? `共整理 ${incoming.length} 則成員來訪留言（跨 ${uniqueVids} 場直播）· 點擊直接跳到該瞬間`
+            : outgoing.length
+              ? `共整理 ${outgoing.length} 則外出串門子留言（跨 ${uniqueVids} 場直播）· 點擊直接跳到該瞬間`
+              : `目前尚未索引到她前往其他成員頻道的留言紀錄，隨全站 VOD 成員留言補齊會自動出現。`
+        }</p>
+        ${
+          topCounters.length > 1
+            ? `<div class="tz-visits-members" role="group" aria-label="篩選成員">
+                <button type="button" class="tz-chip ${state.visitsMember === "all" ? "active" : ""}" data-visits-member="all">全部 (${activePool.length})</button>
+                ${topCounters
+                  .map(
+                    ([name, cnt]) =>
+                      `<button type="button" class="tz-chip ${state.visitsMember === name ? "active" : ""}" data-visits-member="${esc(name)}">${esc(name)} (${cnt})</button>`
+                  )
+                  .join("")}
+              </div>`
+            : ""
+        }
+      </div>
+      ${
+        visible.length
+          ? `<div class="tz-visits-grid">
+              ${visible
+                .map((item) => {
+                  const href = buildVisitViewerHref(item.v, item.d, item.sec);
+                  const who =
+                    state.visitsDirection === "outgoing"
+                      ? `前往 ${item.hc || "其他頻道"}`
+                      : item.aname || "成員";
+                  const mainText = item.zh || item.orig;
+                  const showOrig = item.orig && item.zh && item.orig !== item.zh;
+                  return `
+                    <a class="tz-visit-card" href="${esc(href)}">
+                      <div class="tz-visit-meta">
+                        <span class="tz-visit-time">${esc(formatVisitTime(item.sec))}</span>
+                        <span class="tz-visit-who">${esc(who)}</span>
+                        ${item.d ? `<span class="tz-visit-date">${esc(item.d)}</span>` : ""}
+                      </div>
+                      <div class="tz-visit-zh">${esc(mainText)}</div>
+                      ${showOrig ? `<div class="tz-visit-orig">${esc(item.orig)}</div>` : ""}
+                      ${item.t ? `<div class="tz-visit-stream">${esc(item.t)}</div>` : ""}
+                    </a>
+                  `;
+                })
+                .join("")}
+            </div>`
+          : `<div class="tz-empty">${
+              state.visitsDirection === "outgoing"
+                ? "目前尚無外出串門子紀錄。"
+                : "沒有符合條件的串門子留言。"
+            }</div>`
+      }
+      ${
+        filtered.length > visible.length
+          ? `<div class="tz-load-more"><button type="button" class="tz-btn tz-btn-ghost" data-visits-more="1">${esc(t("loadMore", { n: filtered.length - visible.length }))}</button></div>`
+          : ""
+      }
+    `;
+  }
+
   function renderActiveView() {
     els.tabs.querySelectorAll(".tz-tab").forEach((btn) => {
       const on = btn.dataset.tab === state.activeTab;
@@ -1298,6 +1464,9 @@
         break;
       case "nonlive":
         renderNonLiveTab();
+        break;
+      case "visits":
+        renderVisitsTab();
         break;
       default:
         renderOverview();
@@ -1553,6 +1722,29 @@
       if (e.target.closest("[data-all-more]")) {
         state.allLimit += 36;
         renderAllStreamsTab();
+        return;
+      }
+
+      const visitsDir = e.target.closest("[data-visits-dir]");
+      if (visitsDir) {
+        state.visitsDirection = visitsDir.dataset.visitsDir === "outgoing" ? "outgoing" : "incoming";
+        state.visitsMember = "all";
+        state.visitsLimit = 40;
+        renderVisitsTab();
+        return;
+      }
+
+      const visitsMember = e.target.closest("[data-visits-member]");
+      if (visitsMember) {
+        state.visitsMember = visitsMember.dataset.visitsMember || "all";
+        state.visitsLimit = 40;
+        renderVisitsTab();
+        return;
+      }
+
+      if (e.target.closest("[data-visits-more]")) {
+        state.visitsLimit += 40;
+        renderVisitsTab();
         return;
       }
 

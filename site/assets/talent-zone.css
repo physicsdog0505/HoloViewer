@@ -2031,3 +2031,135 @@ html[data-theme="dark"] .tz-art-switcher {
   border: 1px dashed var(--tz-card-border);
   border-radius: 16px;
 }
+
+/* Member visits ("串門子紀錄") wall */
+.tz-visits-head {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.tz-visits-dirs,
+.tz-visits-members {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.tz-visits-summary {
+  margin: 0;
+  font-size: 13px;
+  color: var(--muted);
+  line-height: 1.5;
+}
+
+.tz-visits-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 310px), 1fr));
+  gap: 12px;
+  width: 100%;
+  max-width: 100%;
+}
+
+.tz-visit-card {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+  max-width: 100%;
+  box-sizing: border-box;
+  overflow: hidden;
+  padding: 12px 14px;
+  border-radius: 14px;
+  border: 1px solid var(--tz-card-border);
+  background: var(--tz-card-bg);
+  color: inherit;
+  text-decoration: none;
+  transition: border-color 0.15s ease, transform 0.12s ease;
+}
+
+.tz-visit-card:hover {
+  border-color: var(--tz-accent);
+  transform: translateY(-1px);
+}
+
+.tz-visit-meta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  min-width: 0;
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.tz-visit-time {
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+  padding: 2px 7px;
+  border-radius: 6px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 11px;
+  font-weight: 800;
+  background: color-mix(in srgb, var(--tz-accent, #c43a5a) 15%, transparent);
+  color: var(--tz-accent, #c43a5a);
+}
+
+.tz-visit-who {
+  font-weight: 800;
+  color: var(--text);
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.tz-visit-date {
+  margin-left: auto;
+  flex-shrink: 0;
+  font-variant-numeric: tabular-nums;
+}
+
+.tz-visit-zh {
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.5;
+  color: var(--text);
+  min-width: 0;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+.tz-visit-orig {
+  font-size: 12px;
+  line-height: 1.45;
+  color: var(--muted);
+  opacity: 0.85;
+  min-width: 0;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+.tz-visit-stream {
+  font-size: 11px;
+  color: var(--muted);
+  opacity: 0.85;
+  min-width: 0;
+  max-width: 100%;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  border-top: 1px solid var(--tz-card-border);
+  padding-top: 6px;
+  margin-top: auto;
+}
+
+@media (max-width: 720px) {
+  .tz-visits-grid {
+    grid-template-columns: minmax(0, 1fr);
+    padding-bottom: 84px;
+  }
+  .tz-visit-card {
+    padding: 11px 12px;
+  }
+}
