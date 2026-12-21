@@ -333,11 +333,36 @@ html,body{height:100%;overflow:hidden}
   .discuss-submit-btn{width:100%}
 }
 .discuss-board[hidden],.discuss-composer[hidden],.subtle-action[hidden]{display:none!important}
+.discuss-tabs-row{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:8px;
+  flex:0 0 auto;
+}
 .discuss-tabs{
   display:flex;
   gap:8px;
   flex:0 0 auto;
 }
+.discuss-github-link{
+  display:inline-flex;
+  align-items:center;
+  gap:5px;
+  min-height:34px;
+  padding:0 12px;
+  border-radius:10px;
+  border:1px solid var(--line);
+  background:var(--surface);
+  color:var(--text-muted, #6f7480);
+  font-size:13px;
+  font-weight:700;
+  text-decoration:none;
+  white-space:nowrap;
+  transition:background .14s ease,color .14s ease;
+}
+.discuss-github-link:hover,.discuss-github-link:focus-visible{background:var(--surface-2);color:var(--text);outline:none}
+.discuss-github-link svg{width:15px;height:15px;flex:0 0 auto}
 .discuss-tab{
   display:inline-flex;
   align-items:center;
