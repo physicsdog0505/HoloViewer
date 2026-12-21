@@ -1,0 +1,485 @@
+'use strict';
+(function () {
+  const INDEX_URL = '/assets/search/chapters-search.v1.json';
+  const MEMBER_ALIASES_URL = '/data/search/member-aliases.v1.json';
+  const CONTENT_ALIASES_URL = '/assets/search/history-content-aliases.v1.json';
+  const PAGE_SIZE = 60;
+  const EMPTY_PREVIEW_LIMIT = 30;
+  const CHAPTER_PLACEHOLDER = '搜話題、遊戲或成員（例：大小姐 生病、486、麥塊）…';
+
+  const EXTRA_ALIASES = [
+    ['百鬼あやめ', '百鬼', '百鬼綾目', '百鬼绫目', '綾目', '绫目', '大小姐', '阿鬼', '阿雅咩', '阿亞咩', '阿亞美', '阿亚美', 'あやめ', 'ayame', 'ojou', 'お嬢'],
+    ['猫又おかゆ', '貓又小粥', '小粥', '貓又', 'おかゆ', 'okayu', '阿粥'],
+    ['戌神ころね', '戌神沁音', '沁音', '狗狗', 'ころね', 'korone'],
+    ['大空スバル', '大空昴', '大空', '昴', '486', '鴨子', '鴨鴨', 'スバル', 'subaru'],
+    ['兎田ぺこら', '兔田佩克拉', '佩克拉', '兔田', '兔子', 'ぺこら', 'pekora'],
+    ['白上フブキ', '白上吹雪', '吹雪', '白上', '好狐', '狐狸', 'フブキ', 'fubuki'],
+    ['大神ミオ', '大神澪', '大神', '澪', 'mio', 'ミオ', '澪媽'],
+    ['水宮枢', '水宮樞', '水宮', '枢', '樞', 'すう', 'su']
+  ];
+
+  let chapterMode = false;
+  let originalPlaceholder = '';
+  let loadPromise = null;
+  let chaptersIndex = null; // [{v, d, c, t, normVideo, ch: [{s, title, summary, normTitle, normSummary}]}]
+  let indexMeta = { videos: 0, chapters: 0 };
+  let aliasGroups = [];
+  let currentMatches = [];
+  let currentHighlightTerms = [];
+  let currentFuzzy = false;
+  let renderedCount = 0;
+  let debounceTimer = null;
+
+  function normText(s) {
+    return String(s || '').normalize('NFKC').toLowerCase().replace(/\s+/g, ' ').trim();
+  }
+
+  function deriveMemberNameParts(aliasList) {
+    const out = new Set(aliasList);
+    for (const val of aliasList) {
+      if (/^[\u4e00-\u9fff]{3}$/.test(val)) {
+        out.add(val.slice(0, 2));
+        if (/^[櫻桜湊星兔兎]/.test(val)) out.add(val.slice(1, 3));
+      }
+      if (/^[\u4e00-\u9fff]{4}$/.test(val)) {
+        out.add(val.slice(0, 2));
+        out.add(val.slice(2, 4));
+      }
+      if (/^[\u4e00-\u9fff]{5}$/.test(val)) {
+        out.add(val.slice(0, 2));
+        out.add(val.slice(2, 5));
+      }
+      const jk = /^([\u4e00-\u9fff]{1,3})([\u3040-\u30ffー]{2,})$/.exec(val);
+      if (jk) {
+        if (jk[1].length >= 2) out.add(jk[1]);
+        out.add(jk[2]);
+      }
+      if (/^[a-z]+\s+[a-z]+$/.test(val)) {
+        const parts = val.split(/\s+/);
+        if (parts[0].length >= 3) out.add(parts[0]);
+        if (parts[1].length >= 3) out.add(parts[1]);
+      }
+    }
+    return [...out];
+  }
+
+  function buildAliasGroups(memData, contentData) {
+    const merged = EXTRA_ALIASES.map(g => g.map(normText).filter(Boolean));
+    for (const m of Array.isArray(memData && memData.members) ? memData.members : []) {
+      const raw = [
+        m.canonical_name,
+        ...(Array.isArray(m.aliases) ? m.aliases.filter(a => a && a.enabled !== false).map(a => a.value) : [])
+      ].map(normText).filter(v => v.length >= 2);
+      const vals = deriveMemberNameParts(raw);
+      if (vals.length > 1) merged.push(vals);
+    }
+    for (const g of Array.isArray(contentData && contentData.groups) ? contentData.groups : []) {
+      const vals = (Array.isArray(g) ? g : []).map(normText).filter(Boolean);
+      if (vals.length > 1) merged.push([...new Set(vals)]);
+    }
+    return merged;
+  }
+
+  function expandTokenGroups(query, groups) {
+    const rawTokens = normText(query).split(/\s+/).filter(Boolean);
+    if (!rawTokens.length) return [];
+    const stripSuffix = t => t.replace(/(?:醬|酱|桑|前輩|前辈|先輩|ちゃん|さん|っち|たん|老師|老师)$/, '');
+    return rawTokens.map(tok => {
+      const base = stripSuffix(tok) || tok;
+      const set = new Set([tok, base]);
+      for (const grp of groups) {
+        if (grp.includes(tok) || grp.includes(base)) {
+          for (const a of grp) set.add(a);
+        }
+      }
+      return [...set].sort((a, b) => b.length - a.length);
+    });
+  }
+
+  function makeBigrams(text) {
+    const clean = normText(text).replace(/\s+/g, '');
+    if (clean.length < 2) return clean ? [clean] : [];
+    const out = new Set();
+    for (let i = 0; i < clean.length - 1; i++) out.add(clean.slice(i, i + 2));
+    return [...out];
+  }
+
+  function formatTime(sec) {
+    const s = Math.max(0, Math.floor(Number(sec) || 0));
+    const h = Math.floor(s / 3600);
+    const m = Math.floor((s % 3600) / 60);
+    const r = s % 60;
+    const pad = n => String(n).padStart(2, '0');
+    return h > 0 ? h + ':' + pad(m) + ':' + pad(r) : pad(m) + ':' + pad(r);
+  }
+
+  function buildViewerHref(videoId, day, startSec) {
+    const params = new URLSearchParams();
+    params.set('stream', videoId);
+    if (day && /^\d{4}-\d{2}-\d{2}$/.test(day)) params.set('day', day);
+    if (startSec > 0) params.set('t', String(Math.floor(startSec)));
+    return '/viewer/?' + params.toString();
+  }
+
+  function appendHighlighted(el, text, terms) {
+    const str = String(text || '');
+    if (!terms || !terms.length) {
+      el.textContent = str;
+      return;
+    }
+    const lower = str.toLowerCase();
+    const sorted = terms.filter(t => t && t.length >= 1).sort((a, b) => b.length - a.length).slice(0, 24);
+    const ranges = [];
+    for (const term of sorted) {
+      let pos = 0;
+      while (pos < lower.length) {
+        const idx = lower.indexOf(term, pos);
+        if (idx === -1) break;
+        ranges.push([idx, idx + term.length]);
+        pos = idx + term.length;
+      }
+    }
+    if (!ranges.length) {
+      el.textContent = str;
+      return;
+    }
+    ranges.sort((a, b) => a[0] - b[0] || b[1] - a[1]);
+    const merged = [];
+    for (const r of ranges) {
+      if (!merged.length || r[0] > merged[merged.length - 1][1]) {
+        merged.push([r[0], r[1]]);
+      } else if (r[1] > merged[merged.length - 1][1]) {
+        merged[merged.length - 1][1] = r[1];
+      }
+    }
+    let cursor = 0;
+    for (const [start, end] of merged) {
+      if (start > cursor) el.appendChild(document.createTextNode(str.slice(cursor, start)));
+      const mark = document.createElement('mark');
+      mark.className = 'history-chapter-mark';
+      mark.textContent = str.slice(start, end);
+      el.appendChild(mark);
+      cursor = end;
+    }
+    if (cursor < str.length) el.appendChild(document.createTextNode(str.slice(cursor)));
+  }
+
+  function searchChapters(indexList, query, groups) {
+    if (!Array.isArray(indexList)) return { items: [], fuzzy: false, highlightTerms: [] };
+    const tokenGroups = expandTokenGroups(query, groups);
+    if (!tokenGroups.length) {
+      const preview = [];
+      for (const vid of indexList) {
+        for (const ch of vid.ch) {
+          preview.push({ vid, ch, score: 0 });
+          if (preview.length >= EMPTY_PREVIEW_LIMIT) break;
+        }
+        if (preview.length >= EMPTY_PREVIEW_LIMIT) break;
+      }
+      return { items: preview, fuzzy: false, highlightTerms: [] };
+    }
+
+    const highlightTerms = [...new Set(tokenGroups.flat())].filter(t => t.length >= 1);
+    const hits = [];
+    for (const vid of indexList) {
+      for (const ch of vid.ch) {
+        let allMatched = true;
+        let score = 0;
+        for (const aliases of tokenGroups) {
+          let tokBest = 0;
+          for (const a of aliases) {
+            if (ch.normTitle.includes(a)) { tokBest = Math.max(tokBest, 4); break; }
+            if (ch.normSummary.includes(a)) { tokBest = Math.max(tokBest, 3); }
+            else if (vid.normVideo.includes(a)) { tokBest = Math.max(tokBest, 1); }
+          }
+          if (tokBest === 0) {
+            allMatched = false;
+            break;
+          }
+          score += tokBest;
+        }
+        if (allMatched) {
+          hits.push({ vid, ch, score });
+        }
+      }
+    }
+    if (hits.length) {
+      hits.sort((a, b) => b.score - a.score || (b.vid.d || '').localeCompare(a.vid.d || '') || a.ch.s - b.ch.s);
+      return { items: hits, fuzzy: false, highlightTerms };
+    }
+
+    // Fuzzy bigram fallback when exact/alias search has 0 hits
+    const qBigrams = new Set();
+    for (const aliases of tokenGroups) {
+      for (const a of aliases.slice(0, 3)) {
+        for (const bg of makeBigrams(a)) qBigrams.add(bg);
+      }
+    }
+    if (!qBigrams.size) return { items: [], fuzzy: false, highlightTerms };
+    const fuzzyHits = [];
+    for (const vid of indexList) {
+      for (const ch of vid.ch) {
+        const text = ch.normTitle + ch.normSummary;
+        let overlap = 0;
+        for (const bg of qBigrams) {
+          if (text.includes(bg)) overlap++;
+        }
+        const ratio = overlap / qBigrams.size;
+        if (overlap >= 2 && ratio >= 0.25) {
+          fuzzyHits.push({ vid, ch, score: ratio * 10 + overlap });
+        }
+      }
+    }
+    fuzzyHits.sort((a, b) => b.score - a.score || (b.vid.d || '').localeCompare(a.vid.d || ''));
+    return { items: fuzzyHits.slice(0, 30), fuzzy: fuzzyHits.length > 0, highlightTerms };
+  }
+
+  function ensureLoaded() {
+    if (loadPromise) return loadPromise;
+    loadPromise = Promise.allSettled([
+      fetch(INDEX_URL).then(r => (r.ok ? r.json() : null)),
+      fetch(MEMBER_ALIASES_URL).then(r => (r.ok ? r.json() : null)),
+      fetch(CONTENT_ALIASES_URL).then(r => (r.ok ? r.json() : null))
+    ]).then(([idxRes, memRes, contentRes]) => {
+      const idxData = idxRes.status === 'fulfilled' ? idxRes.value : null;
+      const memData = memRes.status === 'fulfilled' ? memRes.value : null;
+      const contentData = contentRes.status === 'fulfilled' ? contentRes.value : null;
+      aliasGroups = buildAliasGroups(memData, contentData);
+      if (!idxData || !Array.isArray(idxData.videos)) {
+        chaptersIndex = [];
+        return false;
+      }
+      indexMeta = {
+        videos: Number(idxData.video_count) || idxData.videos.length,
+        chapters: Number(idxData.chapter_count) || 0
+      };
+      chaptersIndex = idxData.videos.map(v => ({
+        v: String(v.v || ''),
+        d: String(v.d || ''),
+        c: String(v.c || ''),
+        t: String(v.t || ''),
+        normVideo: normText((v.c || '') + ' ' + (v.t || '') + ' ' + (v.d || '')),
+        ch: (Array.isArray(v.ch) ? v.ch : []).map(row => ({
+          s: Number(row[0]) || 0,
+          title: String(row[1] || ''),
+          summary: String(row[2] || ''),
+          normTitle: normText(row[1] || ''),
+          normSummary: normText(row[2] || '')
+        }))
+      }));
+      return true;
+    }).catch(() => {
+      chaptersIndex = [];
+      return false;
+    });
+    return loadPromise;
+  }
+
+  function renderCard(item, highlightTerms) {
+    const a = document.createElement('a');
+    a.className = 'history-chapter-card';
+    a.href = buildViewerHref(item.vid.v, item.vid.d, item.ch.s);
+
+    const meta = document.createElement('div');
+    meta.className = 'history-chapter-meta';
+
+    const timePill = document.createElement('span');
+    timePill.className = 'history-chapter-time';
+    timePill.textContent = formatTime(item.ch.s);
+    meta.appendChild(timePill);
+
+    if (item.vid.c) {
+      const chName = document.createElement('span');
+      chName.className = 'history-chapter-channel';
+      appendHighlighted(chName, item.vid.c, highlightTerms);
+      meta.appendChild(chName);
+    }
+
+    if (item.vid.d) {
+      const dateEl = document.createElement('span');
+      dateEl.className = 'history-chapter-date';
+      dateEl.textContent = item.vid.d;
+      meta.appendChild(dateEl);
+    }
+    a.appendChild(meta);
+
+    const titleEl = document.createElement('div');
+    titleEl.className = 'history-chapter-title';
+    appendHighlighted(titleEl, item.ch.title, highlightTerms);
+    a.appendChild(titleEl);
+
+    if (item.ch.summary) {
+      const sumEl = document.createElement('div');
+      sumEl.className = 'history-chapter-summary';
+      appendHighlighted(sumEl, item.ch.summary, highlightTerms);
+      a.appendChild(sumEl);
+    }
+
+    if (item.vid.t) {
+      const streamEl = document.createElement('div');
+      streamEl.className = 'history-chapter-stream';
+      appendHighlighted(streamEl, item.vid.t, highlightTerms);
+      a.appendChild(streamEl);
+    }
+
+    return a;
+  }
+
+  function renderResults(container, query) {
+    container.replaceChildren();
+    if (chaptersIndex === null) {
+      const loading = document.createElement('p');
+      loading.className = 'history-chapter-status';
+      loading.textContent = '載入中文章節索引中…';
+      container.appendChild(loading);
+      return;
+    }
+
+    const q = String(query || '').trim();
+    const res = searchChapters(chaptersIndex, q, aliasGroups);
+    currentMatches = res.items;
+    currentHighlightTerms = res.highlightTerms;
+    currentFuzzy = res.fuzzy;
+    renderedCount = 0;
+
+    const status = document.createElement('div');
+    status.className = 'history-chapter-status';
+    if (!q) {
+      status.textContent = '共 ' + indexMeta.videos + ' 支影片、' + indexMeta.chapters.toLocaleString() + ' 個中文章節 · 以下顯示最新章節，輸入關鍵字可跨影片搜尋話題';
+    } else if (!currentMatches.length) {
+      status.textContent = '找不到符合「' + q + '」的中文章節，試試其他關鍵字或成員名稱。';
+    } else if (currentFuzzy) {
+      status.textContent = '沒有完全符合的章節，以下為「' + q + '」的相近話題（' + currentMatches.length + ' 筆）：';
+    } else {
+      status.textContent = '找到 ' + currentMatches.length + ' 個符合「' + q + '」的章節 · 點擊直接跳到該時間點';
+    }
+    container.appendChild(status);
+
+    if (!currentMatches.length) return;
+
+    const grid = document.createElement('div');
+    grid.className = 'history-chapter-grid';
+    container.appendChild(grid);
+
+    const moreWrap = document.createElement('div');
+    moreWrap.className = 'history-chapter-more-wrap';
+    const moreBtn = document.createElement('button');
+    moreBtn.type = 'button';
+    moreBtn.className = 'subtle-action history-chapter-more';
+
+    function appendBatch() {
+      const frag = document.createDocumentFragment();
+      const end = Math.min(currentMatches.length, renderedCount + PAGE_SIZE);
+      for (let i = renderedCount; i < end; i++) {
+        frag.appendChild(renderCard(currentMatches[i], currentHighlightTerms));
+      }
+      grid.appendChild(frag);
+      renderedCount = end;
+      if (renderedCount < currentMatches.length) {
+        moreBtn.textContent = '顯示更多（剩餘 ' + (currentMatches.length - renderedCount) + ' 筆）';
+        if (!moreWrap.parentNode) container.appendChild(moreWrap);
+      } else if (moreWrap.parentNode) {
+        moreWrap.remove();
+      }
+    }
+
+    moreBtn.addEventListener('click', appendBatch);
+    moreWrap.appendChild(moreBtn);
+    appendBatch();
+  }
+
+  function init() {
+    const toggleBtn = document.getElementById('historyChapterSearchToggle');
+    const resultsEl = document.getElementById('historyChapterResults');
+    const searchInput = document.getElementById('historySearch');
+    const subtitleBtn = document.getElementById('historySubtitleDiscovery');
+    const historyList = document.getElementById('history-list');
+    const listSection = historyList ? historyList.closest('section.section') : null;
+    const pagination = document.getElementById('history-pagination');
+    const channelFilters = document.getElementById('history-channel-filters');
+    const searchIntent = document.getElementById('history-search-intent');
+    const statusRow = document.querySelector('#historyDynamic .history-status-row');
+    const dateNav = document.querySelector('#history-picker .history-date-nav');
+
+    if (!toggleBtn || !resultsEl || !searchInput) return;
+    originalPlaceholder = searchInput.getAttribute('placeholder') || '';
+
+    function setMode(active) {
+      const next = !!active;
+      if (next && subtitleBtn && subtitleBtn.getAttribute('aria-pressed') === 'true') {
+        subtitleBtn.click();
+      }
+      chapterMode = next;
+      toggleBtn.setAttribute('aria-pressed', chapterMode ? 'true' : 'false');
+      resultsEl.hidden = !chapterMode;
+      if (listSection) listSection.hidden = chapterMode;
+      if (pagination) pagination.hidden = chapterMode;
+      if (channelFilters && chapterMode) channelFilters.hidden = true;
+      if (searchIntent && chapterMode) searchIntent.hidden = true;
+      if (statusRow) statusRow.hidden = chapterMode;
+      if (dateNav) dateNav.hidden = chapterMode;
+
+      if (chapterMode) {
+        searchInput.setAttribute('placeholder', CHAPTER_PLACEHOLDER);
+        renderResults(resultsEl, searchInput.value);
+        ensureLoaded().then(() => {
+          if (chapterMode) renderResults(resultsEl, searchInput.value);
+        });
+        try { searchInput.focus({ preventScroll: true }); } catch (_) {}
+      } else {
+        searchInput.setAttribute('placeholder', originalPlaceholder);
+      }
+    }
+
+    toggleBtn.addEventListener('click', () => {
+      setMode(!chapterMode);
+    });
+
+    if (subtitleBtn) {
+      subtitleBtn.addEventListener('click', () => {
+        if (chapterMode) setMode(false);
+      });
+    }
+
+    // Intercept input in capture phase when chapter mode is active so app.js
+    // does not fire unnecessary history date/archive fetches while typing topics.
+    searchInput.addEventListener('input', (e) => {
+      if (!chapterMode) return;
+      e.stopImmediatePropagation();
+      if (debounceTimer) clearTimeout(debounceTimer);
+      debounceTimer = setTimeout(() => {
+        renderResults(resultsEl, searchInput.value);
+      }, 80);
+    }, true);
+
+    searchInput.addEventListener('keydown', (e) => {
+      if (!chapterMode) return;
+      if (e.key === 'Escape') {
+        e.stopImmediatePropagation();
+        if (searchInput.value) {
+          searchInput.value = '';
+          renderResults(resultsEl, '');
+        } else {
+          setMode(false);
+        }
+      }
+    }, true);
+  }
+
+  if (typeof window !== 'undefined') {
+    window.HoloHistoryChaptersSearch = {
+      normText,
+      deriveMemberNameParts,
+      buildAliasGroups,
+      expandTokenGroups,
+      searchChapters,
+      formatTime,
+      buildViewerHref
+    };
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', init);
+    } else {
+      init();
+    }
+  }
+})();

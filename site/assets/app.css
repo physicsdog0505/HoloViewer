@@ -370,7 +370,7 @@ body.home-wide .section-head{margin-bottom:9px}
 .history-date-nav{display:flex;gap:8px;align-items:end;flex-wrap:wrap}
 .history-date-field{display:grid;gap:4px;font-size:11px;font-weight:800;color:var(--muted)}
 .history-date-field-hidden{display:none}
-.history-date-field input,.history-search-field input{min-height:40px;padding:7px 10px;border:1px solid var(--line);border-radius:9px;background:#fff;color:var(--text)}
+.history-date-field input,.history-search-field input{min-height:40px;padding:7px 10px;border:1px solid var(--line);border-radius:9px;background:#fff;color:var(--text);font-size:16px}
 .history-nav-button{min-width:40px}
 .history-search-field{display:block}
 .history-search-field input{width:100%}
@@ -1070,3 +1070,36 @@ html.home-preboot:not(.home-hydrated) #homeDynamic{visibility:hidden}
 .history-subtitle-filter:disabled{cursor:not-allowed;opacity:.5}
 .history-subtitle-filter-status{font-size:11px;color:var(--muted)}
 .thumb-badge.subtitle-ready{background:rgba(35,31,28,.84);color:#fff}
+
+/* Cross-video Chinese chapter topic search on /history. */
+.history-discovery-row{display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin:-2px 0 4px}
+.history-discovery-row .history-subtitle-discovery{margin:0}
+.history-chapter-discovery{background-image:linear-gradient(92deg,#4f6ef7,#8f5bd6 56%,var(--brand-main,#b44882))}
+.history-chapter-discovery[aria-pressed="true"]::after{background:linear-gradient(90deg,#4f6ef7,#8f5bd6,var(--brand-main,#b44882))}
+.history-chapter-results{margin:8px 0 24px}
+.history-chapter-status{font-size:13px;color:var(--muted);margin:0 0 12px}
+.history-chapter-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}
+.history-chapter-card{
+ display:flex;flex-direction:column;gap:6px;padding:12px 14px;border:1px solid var(--line);border-radius:12px;
+ background:var(--surface);color:var(--text);text-decoration:none;transition:border-color .15s ease,transform .12s ease
+}
+.history-chapter-card:hover{border-color:color-mix(in srgb,var(--brand-main,#b44882) 55%,var(--line));transform:translateY(-1px)}
+.history-chapter-meta{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:12px;color:var(--muted)}
+.history-chapter-time{
+ display:inline-flex;align-items:center;padding:2px 7px;border-radius:6px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;
+ font-size:11px;font-weight:800;background:color-mix(in srgb,var(--brand-main,#b44882) 14%,var(--surface-2,transparent));color:var(--brand-main,#b44882)
+}
+.history-chapter-channel{font-weight:700;color:var(--text)}
+.history-chapter-date{margin-left:auto;font-variant-numeric:tabular-nums}
+.history-chapter-title{font-size:15px;font-weight:800;line-height:1.35;color:var(--text)}
+.history-chapter-summary{font-size:13px;line-height:1.5;color:var(--muted)}
+.history-chapter-stream{
+ font-size:11px;color:var(--muted);opacity:.85;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+ border-top:1px solid var(--line);padding-top:6px;margin-top:auto
+}
+.history-chapter-mark{background:color-mix(in srgb,var(--brand-main,#b44882) 22%,transparent);color:inherit;border-radius:3px;padding:0 2px}
+.history-chapter-more-wrap{display:flex;justify-content:center;margin-top:16px}
+.history-chapter-more{min-height:38px;padding:8px 18px;font-weight:700}
+@media(max-width:760px){
+ .history-chapter-grid{grid-template-columns:1fr}
+}
