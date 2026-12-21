@@ -2404,3 +2404,16 @@ html[data-theme="dark"] .tz-voice-badge.is-situation {
   line-height: 1.45;
   color: var(--muted);
 }
+
+@media (max-width: 760px) {
+  .tz-subbar,
+  .tz-tabs {
+    transform: translate3d(0, calc(var(--mobile-bars-hide, 0) * -58px), 0);
+    transition: none;
+    will-change: transform;
+  }
+  body.mobile-bars-settling .tz-subbar,
+  body.mobile-bars-settling .tz-tabs {
+    transition: transform .22s cubic-bezier(.22, 1, .36, 1);
+  }
+}
