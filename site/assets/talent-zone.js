@@ -628,7 +628,7 @@
           .join("")}</div>`
       : "";
 
-    els.newsStrip.innerHTML = cardsHtml + dotsHtml;
+    els.newsStrip.innerHTML = `<div class="tz-news-cards">${cardsHtml}</div>${dotsHtml}`;
 
     if (isMulti) {
       els.newsStrip.querySelectorAll("[data-news-dot]").forEach((btn) => {
