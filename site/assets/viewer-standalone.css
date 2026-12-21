@@ -835,9 +835,9 @@ body.immersive .viewer-workspace.workspace-focus.layout-primary{
   display:flex;flex-direction:column;gap:4px;scroll-behavior:smooth
 }
 .vod-transcript-row{
-  display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:start;gap:8px;
-  padding:8px 10px;border-radius:8px;border-left:3px solid transparent;
-  color:#8f99a8;font-size:14px;line-height:1.5;cursor:pointer;
+  display:grid;grid-template-columns:auto minmax(0,1fr);align-items:start;gap:10px;
+  padding:9px 12px;border-radius:8px;border-left:3px solid transparent;
+  color:#8f99a8;font-size:14.5px;line-height:1.55;cursor:pointer;
   transition:background .15s ease,color .15s ease,border-color .15s ease
 }
 .vod-transcript-row:hover{background:rgba(255,255,255,.05);color:#d7dee8}
@@ -847,22 +847,15 @@ body.immersive .viewer-workspace.workspace-focus.layout-primary{
 }
 .vod-transcript-time{
   font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:11.5px;
-  color:#8d99ae;padding-top:2px;white-space:nowrap
+  color:#8d99ae;padding-top:3px;white-space:nowrap
 }
 .vod-transcript-row.is-active .vod-transcript-time{color:#f2b8dc}
 .vod-transcript-text{min-width:0;overflow-wrap:anywhere}
-.vod-transcript-copy{
-  padding:2px 7px;border:1px solid rgba(255,255,255,.14);border-radius:6px;
-  background:transparent;color:#9aa4b4;font-size:11px;cursor:pointer;opacity:.7;white-space:nowrap
-}
-.vod-transcript-row:hover .vod-transcript-copy,
-.vod-transcript-row.is-active .vod-transcript-copy{opacity:1}
-.vod-transcript-copy:hover{background:rgba(255,255,255,.1);color:#fff}
 .vod-transcript-empty{
   padding:28px 16px;text-align:center;color:#8f99a8;font-size:13px
 }
 .vod-transcript-follow{
-  position:absolute;left:50%;bottom:14px;transform:translateX(-50%);z-index:14;
+  position:absolute;left:50%;bottom:74px;transform:translateX(-50%);z-index:14;
   padding:6px 14px;border:1px solid rgba(217,132,184,.5);border-radius:999px;
   background:rgba(24,20,28,.92);color:#f8dced;font-size:12px;font-weight:700;
   box-shadow:0 6px 20px rgba(0,0,0,.45);cursor:pointer

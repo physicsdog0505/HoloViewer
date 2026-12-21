@@ -3429,27 +3429,6 @@ function formatTranscriptTime(sec){
  return h>0?`${h}:${mm}:${ss}`:`${mm}:${ss}`;
 }
 
-function copyTranscriptQuote(videoId,sec,text,btn){
- const stamp=formatTranscriptTime(sec);
- const link=`https://holodocchi.com/viewer/?stream=${encodeURIComponent(videoId)}&t=${Math.floor(sec)}`;
- const payload=`[${stamp}] ${text}\n${link}`;
- const done=()=>{
-  if(!btn)return;
-  const orig=btn.textContent;
-  btn.textContent='已複製';
-  setTimeout(()=>{if(btn.textContent==='已複製')btn.textContent=orig},1500);
- };
- if(navigator.clipboard&&typeof navigator.clipboard.writeText==='function'){
-  navigator.clipboard.writeText(payload).then(done,()=>{
-   try{
-    const ta=document.createElement('textarea');
-    ta.value=payload;ta.setAttribute('readonly','');ta.style.position='fixed';ta.style.opacity='0';
-    document.body.appendChild(ta);ta.select();document.execCommand('copy');document.body.removeChild(ta);done();
-   }catch{}
-  });
- }
-}
-
 function activeTranscriptSource(){
  const videoId=viewerPrimaryVideoId();
  const slot=viewerLocalSubtitleMode==='holodocchi'?viewerVodSubtitle:viewerLocalSubtitleSlots[viewerLocalSubtitleMode];
@@ -3490,22 +3469,15 @@ function renderTranscriptRows(){
   const sec=Math.max(0,Math.floor(Number(cue.start)||0));
   const timeEl=node('span',formatTranscriptTime(sec),'vod-transcript-time');
   const textEl=node('span',String(cue.translation||''),'vod-transcript-text');
-  const copyBtn=node('button','複製','vod-transcript-copy');
-  copyBtn.type='button';
-  copyBtn.setAttribute('aria-label','複製這句台詞與時間連結');
-  copyBtn.addEventListener('click',ev=>{
-   ev.stopPropagation();
-   copyTranscriptQuote(src.videoId,sec,String(cue.translation||''),copyBtn);
-  });
   row.addEventListener('click',()=>{
-   const p=players[primaryIndex];
+   const p=players[primaryIndex]||players[0]||null;
    try{
     p?.seekTo?.(sec,true);
     p?.playVideo?.();
    }catch{}
    highlightTranscriptIndex(idx,false);
   });
-  row.append(timeEl,textEl,copyBtn);
+  row.append(timeEl,textEl);
   frag.append(row);
   transcriptRowNodes.push(row);
   transcriptRenderedCues.push(cue);
