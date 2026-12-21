@@ -9,7 +9,8 @@ window.HOLOVIEWER_CONFIG = Object.freeze({
     indexPath: "/data/subtitles/index.json",
     catalogPath: "/data/subtitles/catalog.json",
     memberChatsIndexPath: "/data/member-chats/index.json",
-    chaptersIndexPath: "/data/chapters/index.json"
+    chaptersIndexPath: "/data/chapters/index.json",
+    chaptersSearchIndexPath: "/data/chapters/search-index.v1.json"
   }),
   dailyDigest: Object.freeze({
     base: "https://holoviewer-daily-digest-static-assets.singlebagel.workers.dev",

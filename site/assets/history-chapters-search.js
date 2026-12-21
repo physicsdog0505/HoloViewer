@@ -1,9 +1,31 @@
 'use strict';
 (function () {
-  const INDEX_URL = '/assets/search/chapters-search.v1.json';
+  const CFG = (typeof window !== 'undefined' && window.HOLOVIEWER_CONFIG) || {};
+  const SUB_BASE = String(
+    (CFG.vodSubtitleAvailability && CFG.vodSubtitleAvailability.base) ||
+    CFG.vodSubtitleStaticBase ||
+    'https://holoviewer-vod-subtitles-static-assets.singlebagel.workers.dev'
+  ).replace(/\/$/, '');
+  const INDEX_PATH = String(
+    (CFG.vodSubtitleAvailability && CFG.vodSubtitleAvailability.chaptersSearchIndexPath) ||
+    '/data/chapters/search-index.v1.json'
+  );
+  const INDEX_URL = SUB_BASE + INDEX_PATH;
   const MEMBER_ALIASES_URL = '/data/search/member-aliases.v1.json';
   const CONTENT_ALIASES_URL = '/assets/search/history-content-aliases.v1.json';
   const PAGE_SIZE = 60;
+
+  const FALLBACK_CHANNELS = {
+    'UC9LSiN9hXI55svYEBrrK-tw': '響咲リオナ',
+    'UCuI_opAVX6qbxZY-a-AxFuQ': '虎金妃笑虎',
+    'UCjk2nKmHzgH5Xy-C5qYRd5A': '水宮枢',
+    'UCKMWFR6lAstLa7Vbf5dH7ig': '輪堂千速',
+    'UCGzTVXqMQHa4AgJVJIVvtDQ': '綺々羅々ヴィヴィ',
+    'UC8eitCE9Z6EwUCs-VUi1blg': 'Achichi Mela',
+    'UCy9mgxB8pn2C4aNK_MPthDQ': 'Sorashina Sopia',
+    'UCROQtXcp2loQEmvpe5rhJzQ': 'Suzuna Tsuzuri',
+    'UCSjQDxud2HkAO2DVD3lwxmw': '百灯キョーコ'
+  };
 
   const EXTRA_ALIASES = [
     ['百鬼あやめ', '百鬼', '百鬼綾目', '百鬼绫目', '綾目', '绫目', '大小姐', '阿鬼', '阿雅咩', '阿亞咩', '阿亞美', '阿亚美', 'あやめ', 'ayame', 'ojou', 'お嬢'],
@@ -177,7 +199,8 @@
           for (const a of aliases) {
             if (ch.normTitle.includes(a)) { tokBest = Math.max(tokBest, 4); break; }
             if (ch.normSummary.includes(a)) { tokBest = Math.max(tokBest, 3); }
-            else if (vid.normVideo.includes(a)) { tokBest = Math.max(tokBest, 1); }
+            else if (vid.normTags && vid.normTags.includes(a)) { tokBest = Math.max(tokBest, 3); }
+            else if (vid.normVideo.includes(a)) { tokBest = Math.max(tokBest, 2); }
           }
           if (tokBest === 0) {
             allMatched = false;
@@ -205,7 +228,7 @@
     const fuzzyHits = [];
     for (const vid of indexList) {
       for (const ch of vid.ch) {
-        const text = ch.normTitle + ch.normSummary;
+        const text = ch.normTitle + ch.normSummary + (vid.normTags || '');
         let overlap = 0;
         for (const bg of qBigrams) {
           if (text.includes(bg)) overlap++;
@@ -235,20 +258,34 @@
         chaptersIndex = [];
         return false;
       }
-      chaptersIndex = idxData.videos.map(v => ({
-        v: String(v.v || ''),
-        d: String(v.d || ''),
-        c: String(v.c || ''),
-        t: String(v.t || ''),
-        normVideo: normText((v.c || '') + ' ' + (v.t || '') + ' ' + (v.d || '')),
-        ch: (Array.isArray(v.ch) ? v.ch : []).map(row => ({
-          s: Number(row[0]) || 0,
-          title: String(row[1] || ''),
-          summary: String(row[2] || ''),
-          normTitle: normText(row[1] || ''),
-          normSummary: normText(row[2] || '')
-        }))
-      }));
+      const channelNameById = Object.assign({}, FALLBACK_CHANNELS);
+      for (const m of Array.isArray(memData && memData.members) ? memData.members : []) {
+        const cid = String(m && m.channel_id || '').trim();
+        const cname = String(m && m.canonical_name || '').trim();
+        if (cid && cname) channelNameById[cid] = cname;
+      }
+      chaptersIndex = idxData.videos.map(v => {
+        const cid = String(v.cid || '');
+        const c = String(v.c || channelNameById[cid] || '');
+        const tags = Array.isArray(v.tags) ? v.tags.map(x => String(x || '').trim()).filter(Boolean) : [];
+        return {
+          v: String(v.v || ''),
+          d: String(v.d || ''),
+          cid,
+          c,
+          t: String(v.t || ''),
+          tags,
+          normTags: normText(tags.join(' ')),
+          normVideo: normText(c + ' ' + (v.t || '') + ' ' + (v.d || '')),
+          ch: (Array.isArray(v.ch) ? v.ch : []).map(row => ({
+            s: Number(row[0]) || 0,
+            title: String(row[1] || ''),
+            summary: String(row[2] || ''),
+            normTitle: normText(row[1] || ''),
+            normSummary: normText(row[2] || '')
+          }))
+        };
+      });
       return true;
     }).catch(() => {
       chaptersIndex = [];
