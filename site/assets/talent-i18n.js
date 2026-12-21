@@ -74,8 +74,8 @@
       voiceMilestone: "生日・週年紀念",
       voiceSituation: "情境・季節・連動",
       voiceShopBtn: "官方商店 ↗",
-      voiceCredit: "整理來源：{name}（{handle}）",
-      voiceUpdated: "{date} 更新",
+      voiceCreditPrefix: "整理來源",
+      voiceSourcePost: "原整理貼文 ↗",
       searchPlaceholder: "搜尋標題、遊戲、連動成員或曲目…",
       songSearchPlaceholder: "在 {n} 首歌回曲目中搜歌名或原唱…",
 
@@ -182,8 +182,8 @@
       voiceMilestone: "誕生日・周年記念",
       voiceSituation: "シチュ・季節・コラボ",
       voiceShopBtn: "公式ショップ ↗",
-      voiceCredit: "リスト参考：{name}（{handle}）",
-      voiceUpdated: "{date} 更新",
+      voiceCreditPrefix: "リスト参考",
+      voiceSourcePost: "元ポスト ↗",
       searchPlaceholder: "タイトル、ゲーム名、コラボ相手、曲名で検索…",
       songSearchPlaceholder: "{n} 曲の歌枠セトリから曲名・原曲で検索…",
 
@@ -288,8 +288,8 @@
       voiceMilestone: "Birthday & Anniv.",
       voiceSituation: "Situation & Collab",
       voiceShopBtn: "Official Shop ↗",
-      voiceCredit: "Curated by {name} ({handle})",
-      voiceUpdated: "Updated {date}",
+      voiceCreditPrefix: "Curated by",
+      voiceSourcePost: "Source Post ↗",
       searchPlaceholder: "Search titles, games, collabs, or songs…",
       songSearchPlaceholder: "Search {n} karaoke tracks by song or artist…",
 

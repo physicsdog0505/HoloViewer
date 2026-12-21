@@ -2247,6 +2247,7 @@ html[data-theme="dark"] .tz-art-switcher {
 .tz-voice-credit {
   display: inline-flex;
   align-items: center;
+  flex-wrap: nowrap;
   gap: 6px;
   padding: 5px 12px;
   border-radius: 999px;
@@ -2255,13 +2256,28 @@ html[data-theme="dark"] .tz-art-switcher {
   color: var(--muted);
   font-size: 12px;
   font-weight: 600;
-  text-decoration: none;
-  transition: border-color 0.15s ease, color 0.15s ease, background 0.15s ease;
+  white-space: nowrap;
+  max-width: 100%;
+  overflow-x: auto;
+  scrollbar-width: none;
 }
 
-.tz-voice-credit:hover {
-  border-color: var(--tz-accent);
+.tz-voice-credit::-webkit-scrollbar {
+  display: none;
+}
+
+.tz-voice-credit-link {
   color: var(--tz-accent);
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.tz-voice-credit-link:hover {
+  text-decoration: underline;
+}
+
+.tz-voice-credit-sep {
+  opacity: 0.45;
 }
 
 .tz-voice-credit-date {

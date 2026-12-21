@@ -1557,11 +1557,17 @@
     };
 
     const creditHtml = credit
-      ? `<a class="tz-voice-credit" href="${esc(credit.url)}" target="_blank" rel="noopener noreferrer">
-          <span>${esc(t("voiceCredit", { name: credit.name, handle: credit.handle }))}</span>
-          ${credit.updated_at ? `<span class="tz-voice-credit-date">${esc(t("voiceUpdated", { date: credit.updated_at }))}</span>` : ""}
-          <span aria-hidden="true">↗</span>
-        </a>`
+      ? (() => {
+          const handleClean = String(credit.handle || "").replace(/^@/, "");
+          const profileUrl = credit.profile_url || (handleClean ? `https://x.com/${encodeURIComponent(handleClean)}` : credit.url);
+          return `<div class="tz-voice-credit">
+            <span>${esc(t("voiceCreditPrefix"))}</span>
+            <a class="tz-voice-credit-link" href="${esc(profileUrl)}" target="_blank" rel="noopener noreferrer">${esc(credit.handle || credit.name)}</a>
+            <span class="tz-voice-credit-sep" aria-hidden="true">·</span>
+            <a class="tz-voice-credit-link" href="${esc(credit.url)}" target="_blank" rel="noopener noreferrer">${esc(t("voiceSourcePost"))}</a>
+            ${credit.updated_at ? `<span class="tz-voice-credit-sep" aria-hidden="true">·</span><span class="tz-voice-credit-date">${esc(credit.updated_at)}</span>` : ""}
+          </div>`;
+        })()
       : "";
 
     els.status.textContent = "";
