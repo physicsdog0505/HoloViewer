@@ -401,7 +401,7 @@
     svg.appendChild(bgG);
 
     // Hairline inner watched orbit rings
-    for (const r of [96, 154]) {
+    for (const r of [122, 192]) {
       svg.appendChild(svgEl("circle", {
         cx, cy, r,
         fill: "none",
@@ -422,10 +422,10 @@
     }
 
     const outerRings = [
-      { r: 198, speedClass: "me-orbit-ring-1", members: [] },
-      { r: 232, speedClass: "me-orbit-ring-2", members: [] },
-      { r: 266, speedClass: "me-orbit-ring-3", members: [] },
-      { r: 300, speedClass: "me-orbit-ring-4", members: [] },
+      { r: 234, speedClass: "me-orbit-ring-1", members: [] },
+      { r: 258, speedClass: "me-orbit-ring-2", members: [] },
+      { r: 282, speedClass: "me-orbit-ring-3", members: [] },
+      { r: 306, speedClass: "me-orbit-ring-4", members: [] },
     ];
     for (const m of unwatched) {
       outerRings[debutTierIndex(m)].members.push(m);
@@ -444,11 +444,12 @@
         "stroke-dasharray": "1.5 6",
       }));
       const orbitG = svgEl("g", { class: `me-orbit-group ${ring.speedClass}` });
+      orbitG.style.transformOrigin = `${cx}px ${cy}px`;
       const offsetAngle = ringIdx * 0.55 - Math.PI / 2;
       ring.members.forEach((m, i) => {
         const seed = (ringIdx + 1) * 31 + i * 17;
         const angleJitter = (((seed * 23) % 15) - 7) * 0.014;
-        const radialJitter = (((seed * 41) % 21) - 10) * 1.1; // ±11px natural dispersion within band
+        const radialJitter = (((seed * 41) % 15) - 7) * 1.0; // ±7px natural dispersion within band
         const angle = (i / Math.max(1, ring.members.length)) * Math.PI * 2 + offsetAngle + angleJitter;
         const dist = ring.r + radialJitter;
         const x = cx + Math.cos(angle) * dist;
@@ -496,6 +497,7 @@
 
     // Place watched members on non-overlapping inner rings + hairline stellar filaments
     const watchedOrbitG = svgEl("g", { class: "me-orbit-group me-orbit-watched" });
+    watchedOrbitG.style.transformOrigin = `${cx}px ${cy}px`;
     svg.appendChild(watchedOrbitG);
 
     const innerRing1 = watched.slice(1, 7);
@@ -504,11 +506,11 @@
 
     innerRing1.forEach((m, i) => {
       const a = (i / Math.max(1, innerRing1.length)) * Math.PI * 2 - Math.PI / 2 + 0.25;
-      placedInner.push({ m, rankIdx: i + 1, x: cx + Math.cos(a) * 96, y: cy + Math.sin(a) * 96, ring: 1 });
+      placedInner.push({ m, rankIdx: i + 1, x: cx + Math.cos(a) * 122, y: cy + Math.sin(a) * 122, ring: 1 });
     });
     innerRing2.forEach((m, i) => {
       const a = (i / Math.max(1, innerRing2.length)) * Math.PI * 2 - Math.PI / 2 + 0.75;
-      placedInner.push({ m, rankIdx: i + 1 + innerRing1.length, x: cx + Math.cos(a) * 154, y: cy + Math.sin(a) * 154, ring: 2 });
+      placedInner.push({ m, rankIdx: i + 1 + innerRing1.length, x: cx + Math.cos(a) * 192, y: cy + Math.sin(a) * 192, ring: 2 });
     });
 
     // Razor-thin constellation filaments linking primary star -> ring 1 -> ring 2
@@ -549,8 +551,8 @@
 
     function drawWatchedStar(m, rankIdx, x, y, parentG) {
       const st = statByCh.get(m.channel_id);
-      // 3 clear watched size tiers: Tier 1 (#1 center) = 44px, Tier 2 (#2..#7) = 29px, Tier 3 (#8+) = 21px
-      const radius = rankIdx === 0 ? 44 : (rankIdx <= 6 ? 29 : 21);
+      // 3 bold watched size tiers: Tier 1 (#1 center) = 60px, Tier 2 (#2..#7) = 38px, Tier 3 (#8+) = 27px
+      const radius = rankIdx === 0 ? 60 : (rankIdx <= 6 ? 38 : 27);
       const accent = m.accent || "#5b8def";
       const isFav = state.favorites.has(m.channel_id);
       const g = svgEl("g", { class: rankIdx === 0 ? "bubble-node me-watched-star is-primary" : "bubble-node me-watched-star me-bubble-upright" });
@@ -664,11 +666,11 @@
       const shortName = m.name.replace(/\s*Ch\.?$/i, "").slice(0, 6);
       const label = svgEl("text", {
         x: x.toFixed(1),
-        y: (y + radius + (rankIdx === 0 ? 17 : 14)).toFixed(1),
+        y: (y + radius + (rankIdx === 0 ? 19 : 16)).toFixed(1),
         "text-anchor": "middle",
         fill: "currentColor",
-        "fill-opacity": rankIdx === 0 ? "0.96" : (rankIdx <= 6 ? "0.88" : "0.78"),
-        "font-size": rankIdx === 0 ? "13.5" : (rankIdx <= 6 ? "11.5" : "10"),
+        "fill-opacity": rankIdx === 0 ? "0.96" : (rankIdx <= 6 ? "0.88" : "0.8"),
+        "font-size": rankIdx === 0 ? "16" : (rankIdx <= 6 ? "13" : "11.5"),
         "font-weight": rankIdx === 0 ? "700" : "600",
         "letter-spacing": "0.02em",
       });
