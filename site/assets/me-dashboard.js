@@ -89,10 +89,12 @@
     const accents = new Map();
     const names = new Map();
     const avatars = new Map();
+    const oshiMeta = new Map();
     try {
-      const [profRes, aliasRes] = await Promise.all([
+      const [profRes, aliasRes, oshiRes] = await Promise.all([
         fetch("/data/channels/profiles.v1.json"),
         fetch("/data/search/member-aliases.v1.json"),
+        fetch("/assets/oshi/oshi-registry-all-68.json"),
       ]);
       if (profRes.ok) {
         const prof = await profRes.json();
@@ -105,18 +107,32 @@
           if (r.avatar_url) avatars.set(cid, String(r.avatar_url));
         }
       }
+      if (oshiRes.ok) {
+        const oshiData = await oshiRes.json();
+        for (const m of oshiData.members || []) {
+          const cid = String(m?.channel_id || "");
+          if (!cid) continue;
+          oshiMeta.set(cid, {
+            unit: String(m.unit || ""),
+            debut_date: String(m.debut_date || ""),
+          });
+        }
+      }
       if (aliasRes.ok) {
         const aliasData = await aliasRes.json();
         for (const m of aliasData.members || []) {
           const cid = String(m.channel_id || "");
           if (!cid || memberById.has(cid)) continue;
           const allAliases = (m.aliases || []).filter((a) => a.enabled !== false).map((a) => String(a.value || ""));
+          const om = oshiMeta.get(cid) || {};
           const entry = {
             channel_id: cid,
             name: m.canonical_name || names.get(cid) || cid,
             accent: accents.get(cid) || "#5b8def",
             avatar_url: avatars.get(cid) || "",
-            searchText: `${m.canonical_name || ""} ${names.get(cid) || ""} ${allAliases.join(" ")}`.toLowerCase(),
+            unit: om.unit || "",
+            debut_date: om.debut_date || "",
+            searchText: `${m.canonical_name || ""} ${names.get(cid) || ""} ${om.unit || ""} ${allAliases.join(" ")}`.toLowerCase(),
           };
           memberDirectory.push(entry);
           memberById.set(cid, entry);
@@ -309,21 +325,10 @@
   function renderConstellation(channels, state) {
     const container = $("meConstellation");
     container.replaceChildren();
-    const size = 420;
+    const size = 460;
     const cx = size / 2;
     const cy = size / 2;
     const svg = svgEl("svg", { viewBox: `0 0 ${size} ${size}`, role: "img", "aria-label": "Hololive 成員探索星圖" });
-
-    // Concentric orbit guide rings
-    for (const r of [68, 128, 184]) {
-      svg.appendChild(svgEl("circle", {
-        cx, cy, r,
-        fill: "none",
-        stroke: "currentColor",
-        "stroke-opacity": "0.14",
-        "stroke-dasharray": r === 184 ? "3 5" : "none",
-      }));
-    }
 
     const statByCh = new Map(channels.map((c) => [c.channel_id, c]));
     const maxSec = Math.max(1, ...channels.map((c) => Number(c.watch_seconds || 0)));
@@ -332,7 +337,7 @@
     const roster = [...memberDirectory];
     for (const c of channels) {
       if (!memberById.has(c.channel_id)) {
-        roster.push({ channel_id: c.channel_id, name: c.channel_name || c.channel_id, accent: "#5b8def" });
+        roster.push({ channel_id: c.channel_id, name: c.channel_name || c.channel_id, accent: "#5b8def", unit: "", debut_date: "" });
       }
     }
 
@@ -341,40 +346,91 @@
       .sort((a, b) => Number(statByCh.get(b.channel_id).watch_seconds) - Number(statByCh.get(a.channel_id).watch_seconds));
     const unwatched = roster.filter((m) => !statByCh.has(m.channel_id));
 
-    // Place unwatched members cleanly on outer orbit (r = 184)
-    unwatched.forEach((m, i) => {
-      const angle = (i / Math.max(1, unwatched.length)) * Math.PI * 2 - Math.PI / 2;
-      const x = cx + Math.cos(angle) * 184;
-      const y = cy + Math.sin(angle) * 184;
-      const g = svgEl("g", { class: "bubble-node" });
-      g.appendChild(svgEl("circle", {
-        cx: x.toFixed(1),
-        cy: y.toFixed(1),
-        r: state.favorites.has(m.channel_id) ? 6.5 : 4.5,
-        fill: state.favorites.has(m.channel_id) ? m.accent : "currentColor",
-        "fill-opacity": state.favorites.has(m.channel_id) ? "0.75" : "0.22",
+    // Inner watched gravity rings
+    for (const r of [64, 118]) {
+      svg.appendChild(svgEl("circle", {
+        cx, cy, r,
+        fill: "none",
+        stroke: "currentColor",
+        "stroke-opacity": "0.14",
       }));
-      const title = svgEl("title");
-      title.textContent = `${m.name}（尚未探索）`;
-      g.appendChild(title);
-      g.addEventListener("click", () => renderBubbleInspector(m, null, state));
-      svg.appendChild(g);
+    }
+
+    // Group unexplored members into debut-era concentric outer rings (earliest debut -> inner, newest -> outer)
+    function debutTierIndex(m) {
+      const yr = Number(String(m.debut_date || "").slice(0, 4));
+      if (!Number.isFinite(yr) || yr <= 0) return 3;
+      if (yr <= 2019) return 0; // 0期～4期、GAMERS
+      if (yr <= 2021) return 1; // ID1/2、5期、Myth、Promise、holoX
+      if (yr <= 2024) return 2; // ID3、Advent、ReGLOSS、Justice、FLOW GLOW
+      return 3;                 // 2025+ 新世代 / 其他
+    }
+
+    const outerRings = [
+      { r: 148, speedClass: "me-orbit-ring-1", members: [] },
+      { r: 168, speedClass: "me-orbit-ring-2", members: [] },
+      { r: 188, speedClass: "me-orbit-ring-3", members: [] },
+      { r: 208, speedClass: "me-orbit-ring-4", members: [] },
+    ];
+    for (const m of unwatched) {
+      outerRings[debutTierIndex(m)].members.push(m);
+    }
+
+    // Draw outer debut-era rings and rotating grey dots
+    outerRings.forEach((ring, ringIdx) => {
+      if (ring.members.length === 0) return;
+      ring.members.sort((a, b) => String(a.debut_date || "9999").localeCompare(String(b.debut_date || "9999")));
+      svg.appendChild(svgEl("circle", {
+        cx, cy, r: ring.r,
+        fill: "none",
+        stroke: "currentColor",
+        "stroke-opacity": "0.12",
+        "stroke-dasharray": "3 5",
+      }));
+      const orbitG = svgEl("g", { class: `me-orbit-group ${ring.speedClass}` });
+      const offsetAngle = ringIdx * 0.42 - Math.PI / 2;
+      ring.members.forEach((m, i) => {
+        const angle = (i / Math.max(1, ring.members.length)) * Math.PI * 2 + offsetAngle;
+        const x = cx + Math.cos(angle) * ring.r;
+        const y = cy + Math.sin(angle) * ring.r;
+        const isFav = state.favorites.has(m.channel_id);
+        const g = svgEl("g", { class: "bubble-node" });
+        g.appendChild(svgEl("circle", {
+          cx: x.toFixed(1),
+          cy: y.toFixed(1),
+          r: isFav ? 6 : 4.4,
+          fill: isFav ? m.accent : "currentColor",
+          "fill-opacity": isFav ? "0.78" : "0.24",
+        }));
+        const title = svgEl("title");
+        title.textContent = `${m.name}${m.unit ? ` · ${m.unit}` : ""}（尚未探索）`;
+        g.appendChild(title);
+        g.addEventListener("click", () => renderBubbleInspector(m, null, state));
+        orbitG.appendChild(g);
+      });
+      svg.appendChild(orbitG);
     });
 
     // Place watched members using golden-angle gravity spiral (more watched = larger & closer to center)
     const defs = svgEl("defs");
     svg.appendChild(defs);
+    const watchedOrbitG = svgEl("g", { class: "me-orbit-group me-orbit-watched" });
+    svg.appendChild(watchedOrbitG);
+
     const goldenAngle = 2.399963229728653;
     watched.forEach((m, i) => {
       const st = statByCh.get(m.channel_id);
       const ratio = Math.sqrt(Number(st.watch_seconds || 0) / maxSec);
-      const radius = 14 + ratio * 22; // 14px .. 36px
-      const dist = i === 0 ? 0 : Math.min(146, 48 + (1 - ratio) * 86 + (i % 3) * 10);
+      const radius = 14 + ratio * 21; // 14px .. 35px
+      const dist = i === 0 ? 0 : Math.min(120, 44 + (1 - ratio) * 66 + (i % 3) * 8);
       const angle = i * goldenAngle;
       const x = cx + Math.cos(angle) * dist;
       const y = cy + Math.sin(angle) * dist;
 
-      const g = svgEl("g", { class: "bubble-node" });
+      const g = svgEl("g", { class: i === 0 ? "bubble-node" : "bubble-node me-bubble-upright" });
+      if (i > 0) {
+        g.style.transformOrigin = `${x.toFixed(1)}px ${y.toFixed(1)}px`;
+      }
       // Base accent color circle
       g.appendChild(svgEl("circle", {
         cx: x.toFixed(1),
@@ -449,7 +505,8 @@
         renderBubbleInspector(m, st, state);
         loadDashboard();
       });
-      svg.appendChild(g);
+      if (i === 0) svg.appendChild(g);
+      else watchedOrbitG.appendChild(g);
     });
 
     container.appendChild(svg);

@@ -990,3 +990,54 @@ html.dark .me-danger-btn {
     font-size: 12.5px;
   }
 }
+
+/* Constellation slow orbital rotation (pauses on hover for easy clicking) */
+@keyframes meOrbitSpin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.me-constellation .me-orbit-group {
+  transform-origin: 230px 230px;
+  animation: meOrbitSpin 120s linear infinite;
+}
+
+.me-constellation .me-orbit-watched {
+  animation-duration: 130s;
+}
+
+.me-constellation .me-bubble-upright {
+  animation: meOrbitSpin 130s linear infinite reverse;
+}
+
+.me-constellation .me-orbit-ring-1 {
+  animation-duration: 115s;
+}
+
+.me-constellation .me-orbit-ring-2 {
+  animation-duration: 145s;
+}
+
+.me-constellation .me-orbit-ring-3 {
+  animation-duration: 180s;
+}
+
+.me-constellation .me-orbit-ring-4 {
+  animation-duration: 215s;
+}
+
+.me-constellation:hover .me-orbit-group,
+.me-constellation:hover .me-bubble-upright {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .me-constellation .me-orbit-group,
+  .me-constellation .me-bubble-upright {
+    animation: none;
+  }
+}
