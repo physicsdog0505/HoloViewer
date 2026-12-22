@@ -490,8 +490,9 @@
 .me-rank-item {
   display: flex;
   flex-direction: column;
+  flex-shrink: 0;
   gap: 6px;
-  padding: 8px 11px;
+  padding: 9px 11px;
   border-radius: 10px;
   background: rgba(128, 128, 128, 0.06);
   cursor: pointer;
@@ -499,6 +500,11 @@
   min-width: 0;
   overflow: hidden;
   transition: border-color 0.15s ease, background 0.15s ease;
+}
+
+.me-rank-item .me-progress-track {
+  margin-top: 2px;
+  flex-shrink: 0;
 }
 
 .me-rank-item:hover {
