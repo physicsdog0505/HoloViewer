@@ -760,6 +760,7 @@
    activate,
    deactivate,
    render,
+   renderRoster,
    applyPreset,
    setEditMode,
    setCells,

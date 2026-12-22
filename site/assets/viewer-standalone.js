@@ -990,6 +990,7 @@ function renderControls(){
   button.addEventListener('click',()=>handleFocusAvatarClick(index));
   focusChoices.append(button);
  });
+ if(grid24Controller?.isActive())grid24Controller.renderRoster();
  const multi=watchMode==='multi'&&streams.length>1;
  const focusMode=multi&&currentLayoutPreset()!=='equal';
  playerCards.forEach(card=>{
@@ -1462,6 +1463,7 @@ function mountPlayerAt(index,autoplay=false,seekSeconds=null){
    onReady:event=>{
     index=players.indexOf(event.target);
     if(index<0)return;
+    void hydrateStreamFromPlayerData(index,event.target);
     if(Number.isFinite(seekSeconds)){try{event.target.seekTo(Math.max(0,seekSeconds),true)}catch{}}
     if(index===primaryIndex&&pttVodMode())setTimeout(()=>syncVodPttTimeline({forceFollow:true}),0);
     if(focusConcealsIndex(index)){
@@ -4418,10 +4420,47 @@ async function hydrateVodStreamMetadata(){
  });
  if(updated)renderControls();
 }
+async function hydrateStreamFromPlayerData(index,player){
+ const stream=streams[index];
+ if(!stream||stream.avatarUrl)return;
+ let author='';
+ try{author=String(player?.getVideoData?.()?.author||'').trim();}catch{}
+ if(!author)return;
+ const norm=s=>String(s||'').trim().toLowerCase();
+ const target=norm(author);
+ try{
+  const staticProfiles=await loadStaticChannelProfilesMap();
+  let matched=null;
+  for(const p of staticProfiles.values()){
+   if(norm(p?.channel_name)===target||norm(p?.display_name)===target||norm(p?.channel_title)===target){
+    matched=p;
+    break;
+   }
+  }
+  let changed=false;
+  if((!stream.label||stream.label===stream.videoId)&&author){
+   stream.label=matched?.display_name||matched?.channel_name||author;
+   const labelEl=playerCards[index]?.querySelector('.player-label');
+   if(labelEl)labelEl.textContent=playerDisplayLabel(stream);
+   changed=true;
+  }
+  if(matched){
+   const cid=String(matched.channel_id||'');
+   if(!stream.channelId&&cid){stream.channelId=cid;changed=true;}
+   const nextAvatar=safeAvatar(matched.avatar_url);
+   if(!stream.avatarUrl&&nextAvatar){stream.avatarUrl=nextAvatar;changed=true;}
+  }
+  if(changed)renderControls();
+ }catch{}
+}
 (async()=>{
  applyStashedStreamMeta();
- if(!archiveVodEntry)await loadCatalog();
- else{
+ if(!archiveVodEntry){
+  await loadCatalog();
+  if(streams.some(s=>!s.avatarUrl||!s.label||s.label===s.videoId)){
+   void hydrateVodStreamMetadata();
+  }
+ }else{
   liveRail.hidden=true;
   void hydrateVodStreamMetadata();
  }
