@@ -727,26 +727,41 @@
   }
 
   function renderHeaderAndSettings(state) {
+    const topDate = $("meTopDate");
+    if (topDate && !topDate.textContent) {
+      try {
+        const now = new Date();
+        const wk = new Intl.DateTimeFormat("en-US", { timeZone: "Asia/Taipei", weekday: "short" }).format(now).toUpperCase();
+        const mon = new Intl.DateTimeFormat("en-US", { timeZone: "Asia/Taipei", month: "short" }).format(now).toUpperCase();
+        const day = new Intl.DateTimeFormat("en-US", { timeZone: "Asia/Taipei", day: "2-digit" }).format(now);
+        const yr = new Intl.DateTimeFormat("en-US", { timeZone: "Asia/Taipei", year: "numeric" }).format(now);
+        topDate.textContent = `${wk} · ${mon} ${day}, ${yr}`;
+      } catch {
+        // ignore
+      }
+    }
     const banner = $("meModeBanner");
     const actions = $("meAuthActions");
     const syncToggle = $("meSyncToggle");
     const pauseToggle = $("mePauseToggle");
-    actions.replaceChildren();
+    if (actions) actions.replaceChildren();
 
     if (state.authenticated && state.user) {
-      banner.textContent = `已登入：${state.user.name || "Google 帳號"}（資料已同步至雲端帳號）`;
+      if (banner) banner.textContent = `已登入：${state.user.name || "Google 帳號"}（資料已同步至雲端帳號）`;
       syncToggle.disabled = false;
       syncToggle.checked = Boolean(state.user.sync_yt_embed);
       pauseToggle.disabled = false;
       pauseToggle.checked = Boolean(state.user.pause_history);
 
-      const logoutBtn = el("button", "me-secondary-btn", "登出帳號");
-      logoutBtn.type = "button";
-      logoutBtn.addEventListener("click", async () => {
-        await global.HoloUser.logout();
-        loadDashboard();
-      });
-      actions.appendChild(logoutBtn);
+      if (actions) {
+        const logoutBtn = el("button", "me-secondary-btn", "登出帳號");
+        logoutBtn.type = "button";
+        logoutBtn.addEventListener("click", async () => {
+          await global.HoloUser.logout();
+          loadDashboard();
+        });
+        actions.appendChild(logoutBtn);
+      }
     } else {
       syncToggle.disabled = true;
       syncToggle.checked = false;
@@ -754,17 +769,21 @@
       pauseToggle.checked = false;
 
       if (state.configured) {
-        banner.textContent = "目前為本機匿名紀錄模式。登入 Google 帳號後即可跨裝置同步紀錄，並解鎖「同步觀看紀錄到 YouTube」開關。";
-        const loginBtn = el("a", "me-primary-btn", "使用 Google 登入");
-        loginBtn.href = "/auth/google/start?next=%2Fme%2F";
-        actions.appendChild(loginBtn);
+        if (banner) banner.textContent = "目前為本機匿名紀錄模式。登入 Google 帳號後即可跨裝置同步紀錄，並解鎖「同步觀看紀錄到 YouTube」開關。";
+        if (actions) {
+          const loginBtn = el("a", "me-primary-btn", "使用 Google 登入");
+          loginBtn.href = "/auth/google/start?next=%2Fme%2F";
+          actions.appendChild(loginBtn);
+        }
       } else {
-        banner.textContent = isLocalPreviewHost()
-          ? "目前為本機預覽模式（已預載示範資料供檢視圖表，實際播放影片也會寫入本機紀錄；正式站設定 Google OAuth 後即自動啟用雲端同步）。"
-          : "目前為本機瀏覽器紀錄模式（站長尚未啟用雲端登入設定，本機紀錄仍可正常使用）。";
+        if (banner) {
+          banner.textContent = isLocalPreviewHost()
+            ? "目前為本機預覽模式（已預載示範資料供檢視圖表，實際播放影片也會寫入本機紀錄；正式站設定 Google OAuth 後即自動啟用雲端同步）。"
+            : "目前為本機瀏覽器紀錄模式（站長尚未啟用雲端登入設定，本機紀錄仍可正常使用）。";
+        }
       }
 
-      if (isLocalPreviewHost()) {
+      if (isLocalPreviewHost() && actions) {
         const demoBtn = el("button", "me-secondary-btn", "重載示範資料");
         demoBtn.type = "button";
         demoBtn.addEventListener("click", async () => {
@@ -1411,11 +1430,18 @@
       renderMemberPicker(state, e.target.value);
     });
 
-    // Top-level /me/ page tabs
+    // Top-level /me/ page tabs & logout button
     const pageTabs = $("mePageTabs");
     if (pageTabs) {
       pageTabs.querySelectorAll("button[data-me-tab]").forEach((btn) => {
         btn.addEventListener("click", () => setActiveMeTab(btn.dataset.meTab || "overview", true));
+      });
+    }
+    const logoutBtn = $("meLogoutBtn");
+    if (logoutBtn) {
+      logoutBtn.addEventListener("click", async () => {
+        await global.HoloUser.logout();
+        loadDashboard();
       });
     }
 
@@ -1832,6 +1858,17 @@
   }
 
   async function boot() {
+    const topDate = $("meTopDate");
+    if (topDate) {
+      try {
+        const now = new Date();
+        const wk = new Intl.DateTimeFormat("en-US", { timeZone: "Asia/Taipei", weekday: "short" }).format(now).toUpperCase();
+        const mon = new Intl.DateTimeFormat("en-US", { timeZone: "Asia/Taipei", month: "short" }).format(now).toUpperCase();
+        const day = new Intl.DateTimeFormat("en-US", { timeZone: "Asia/Taipei", day: "2-digit" }).format(now);
+        const yr = new Intl.DateTimeFormat("en-US", { timeZone: "Asia/Taipei", year: "numeric" }).format(now);
+        topDate.textContent = `${wk} · ${mon} ${day}, ${yr}`;
+      } catch {}
+    }
     populateYearMonthSelectors();
     bindControls();
     const initTab = new URLSearchParams(global.location.search).get("tab")

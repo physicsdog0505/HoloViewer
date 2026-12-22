@@ -1,9 +1,10 @@
 /* HoloViewer User Auth Topbar Pill, Quick Menu & Favorite Highlight */
 .hv-user-slot {
-  margin-left: auto;
+  margin-left: 10px;
   display: inline-flex;
   align-items: center;
   gap: 8px;
+  flex-shrink: 0;
   position: relative;
   z-index: 40;
 }

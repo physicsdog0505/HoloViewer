@@ -720,11 +720,18 @@ html.dark .me-danger-btn {
 .me-page-tabs {
   display: flex;
   flex-wrap: wrap;
+  align-items: center;
   gap: 8px;
   padding: 6px;
   border-radius: 12px;
   background: rgba(128, 128, 128, 0.08);
   border: 1px solid rgba(128, 128, 128, 0.14);
+}
+
+.me-tab-logout {
+  margin-left: auto;
+  padding: 6px 14px;
+  font-size: 13px;
 }
 
 .me-page-tab {
