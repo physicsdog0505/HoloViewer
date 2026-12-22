@@ -253,7 +253,12 @@ html.dark .hv-fav-star[aria-pressed="true"] {
   color: #f6c445;
 }
 
-/* Video bookmark button (stream cards & viewer) */
+/* Video bookmark button (stream cards & viewer) — only visible when logged in */
+html:not(.hv-authenticated) .card-bookmark-btn,
+html:not(.hv-authenticated) .player-bookmark {
+  display: none !important;
+}
+
 .hv-bookmark-svg {
   width: 15px;
   height: 15px;

@@ -106,6 +106,7 @@
       }
     }
     await loadOshiProfiles();
+    document.documentElement.classList.toggle("hv-authenticated", Boolean(userState.authenticated));
     applyPrimaryOshiTheme();
     renderTopbarSlot();
     syncHomeFavoriteCards();
@@ -338,6 +339,7 @@
       }
     }
     await loadOshiProfiles();
+    document.documentElement.classList.toggle("hv-authenticated", Boolean(userState.authenticated));
     applyPrimaryOshiTheme();
     renderTopbarSlot();
     syncHomeFavoriteCards();
@@ -386,6 +388,7 @@
     userState.favorites = loadAnonFavorites();
     userState.favoriteVideos = new Set();
     userState.primaryOshi = null;
+    document.documentElement.classList.remove("hv-authenticated");
     renderTopbarSlot();
     syncBookmarkButtons();
     emitChange();
