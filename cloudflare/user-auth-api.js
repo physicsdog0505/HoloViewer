@@ -698,19 +698,39 @@ async function handleGetDashboard(request, env, url) {
   const chPlaceholders = filterChannelIds.map(() => "?").join(",");
   const recentStmt = filterChannelIds.length > 0
     ? env.USER_DB.prepare(
-        `SELECT video_id, source, channel_id, video_title, channel_name, watch_seconds, last_position, watch_count, last_watched_at
-         FROM watch_history
-         WHERE user_id = ? AND channel_id IN (${chPlaceholders})
-         ORDER BY last_watched_at DESC
-         LIMIT 100`
-      ).bind(userId, ...filterChannelIds)
+        `SELECT * FROM (
+           SELECT video_id, source, channel_id, video_title, channel_name, watch_seconds, last_position, watch_count, last_watched_at
+           FROM watch_history
+           WHERE user_id = ? AND source = 'viewer' AND channel_id IN (${chPlaceholders})
+           ORDER BY last_watched_at DESC
+           LIMIT 50
+         )
+         UNION ALL
+         SELECT * FROM (
+           SELECT video_id, source, channel_id, video_title, channel_name, watch_seconds, last_position, watch_count, last_watched_at
+           FROM watch_history
+           WHERE user_id = ? AND source = 'music' AND channel_id IN (${chPlaceholders})
+           ORDER BY last_watched_at DESC
+           LIMIT 50
+         )`
+      ).bind(userId, ...filterChannelIds, userId, ...filterChannelIds)
     : env.USER_DB.prepare(
-        `SELECT video_id, source, channel_id, video_title, channel_name, watch_seconds, last_position, watch_count, last_watched_at
-         FROM watch_history
-         WHERE user_id = ?
-         ORDER BY last_watched_at DESC
-         LIMIT 100`
-      ).bind(userId);
+        `SELECT * FROM (
+           SELECT video_id, source, channel_id, video_title, channel_name, watch_seconds, last_position, watch_count, last_watched_at
+           FROM watch_history
+           WHERE user_id = ? AND source = 'viewer'
+           ORDER BY last_watched_at DESC
+           LIMIT 50
+         )
+         UNION ALL
+         SELECT * FROM (
+           SELECT video_id, source, channel_id, video_title, channel_name, watch_seconds, last_position, watch_count, last_watched_at
+           FROM watch_history
+           WHERE user_id = ? AND source = 'music'
+           ORDER BY last_watched_at DESC
+           LIMIT 50
+         )`
+      ).bind(userId, userId);
 
   const dailyTotalStmt = env.USER_DB.prepare(
     `SELECT stat_date, SUM(watch_seconds) AS watch_seconds
