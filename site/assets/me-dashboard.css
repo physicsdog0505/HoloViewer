@@ -1019,11 +1019,11 @@ html.dark .me-danger-btn {
 }
 
 .me-constellation .me-watched-star {
-  filter: drop-shadow(0 0 3px var(--star-glow, rgba(91, 141, 239, 0.32)));
+  filter: none;
 }
 
 .me-constellation .me-watched-star.is-primary {
-  filter: drop-shadow(0 0 6px var(--star-glow, rgba(91, 141, 239, 0.48)));
+  filter: none;
 }
 
 .me-constellation .me-halo-breathe {
@@ -1040,6 +1040,12 @@ html.dark .me-danger-btn {
   display: block;
   width: 100%;
   height: auto;
+  transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: transform;
+}
+
+.me-constellation svg.is-zoomed {
+  transform: scale(1.28);
 }
 
 .me-constellation .bubble-node {

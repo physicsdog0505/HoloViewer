@@ -556,39 +556,38 @@
       }
 
       if (rankIdx === 0) {
-        // Soft ethereal starlight aura + razor-thin orbit ring + single crisp specular glint
+        // Barely-there whisper aura + razor-thin orbit ring + crisp specular glint
         const outerGlowId = "hv-primary-halo-outer";
         const outerGrad = svgEl("radialGradient", { id: outerGlowId });
-        outerGrad.appendChild(svgEl("stop", { offset: "0%", "stop-color": accent, "stop-opacity": "0.32" }));
-        outerGrad.appendChild(svgEl("stop", { offset: "58%", "stop-color": accent, "stop-opacity": "0.1" }));
+        outerGrad.appendChild(svgEl("stop", { offset: "0%", "stop-color": accent, "stop-opacity": "0.14" }));
+        outerGrad.appendChild(svgEl("stop", { offset: "65%", "stop-color": accent, "stop-opacity": "0.04" }));
         outerGrad.appendChild(svgEl("stop", { offset: "100%", "stop-color": accent, "stop-opacity": "0" }));
         defs.appendChild(outerGrad);
         g.appendChild(svgEl("circle", {
-          cx: x.toFixed(1), cy: y.toFixed(1), r: String(radius + 24),
+          cx: x.toFixed(1), cy: y.toFixed(1), r: String(radius + 14),
           fill: `url(#${outerGlowId})`,
-          class: "me-halo-breathe",
         }));
         g.appendChild(svgEl("circle", {
-          cx: x.toFixed(1), cy: y.toFixed(1), r: String(radius + 5),
-          fill: "none", stroke: accent, "stroke-opacity": "0.38", "stroke-width": "0.75",
+          cx: x.toFixed(1), cy: y.toFixed(1), r: String(radius + 4),
+          fill: "none", stroke: accent, "stroke-opacity": "0.28", "stroke-width": "0.7",
         }));
-        const gx = x + Math.cos(-Math.PI / 4) * (radius + 5);
-        const gy = y + Math.sin(-Math.PI / 4) * (radius + 5);
+        const gx = x + Math.cos(-Math.PI / 4) * (radius + 4);
+        const gy = y + Math.sin(-Math.PI / 4) * (radius + 4);
         g.appendChild(svgEl("path", {
-          d: fourPointStarPath(gx, gy, 5.2, 1.3),
+          d: fourPointStarPath(gx, gy, 4.4, 1.1),
           fill: "#ffffff",
-          "fill-opacity": "0.95",
+          "fill-opacity": "0.9",
           class: "me-star-twinkle",
         }));
       } else {
-        // Subtle delicate starlight halo
+        // Ultra-faint whisper halo
         const starGlowId = `hv-star-glow-${rankIdx}`;
         const starGrad = svgEl("radialGradient", { id: starGlowId });
-        starGrad.appendChild(svgEl("stop", { offset: "55%", "stop-color": accent, "stop-opacity": "0.24" }));
+        starGrad.appendChild(svgEl("stop", { offset: "60%", "stop-color": accent, "stop-opacity": "0.1" }));
         starGrad.appendChild(svgEl("stop", { offset: "100%", "stop-color": accent, "stop-opacity": "0" }));
         defs.appendChild(starGrad);
         g.appendChild(svgEl("circle", {
-          cx: x.toFixed(1), cy: y.toFixed(1), r: String(radius + 7),
+          cx: x.toFixed(1), cy: y.toFixed(1), r: String(radius + 4),
           fill: `url(#${starGlowId})`,
         }));
       }
@@ -690,6 +689,20 @@
     if (watched.length > 0) {
       drawWatchedStar(watched[0], 0, cx, cy, svg);
     }
+
+    // Localized telescope hover magnification anchored to cursor region
+    svg.addEventListener("pointermove", (ev) => {
+      if (ev.pointerType === "touch") return;
+      const rect = container.getBoundingClientRect();
+      if (!rect.width || !rect.height) return;
+      const px = Math.max(8, Math.min(92, ((ev.clientX - rect.left) / rect.width) * 100));
+      const py = Math.max(8, Math.min(92, ((ev.clientY - rect.top) / rect.height) * 100));
+      svg.style.transformOrigin = `${px.toFixed(1)}% ${py.toFixed(1)}%`;
+      svg.classList.add("is-zoomed");
+    });
+    svg.addEventListener("pointerleave", () => {
+      svg.classList.remove("is-zoomed");
+    });
 
     container.appendChild(svg);
     if (watched.length > 0) {
