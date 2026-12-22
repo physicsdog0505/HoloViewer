@@ -1978,6 +1978,15 @@
       armed: false,
     };
 
+    const curStream = state.currentStream;
+    if (curStream && window.HoloUser && typeof window.HoloUser.trackVideoMeta === "function") {
+      window.HoloUser.trackVideoMeta(videoId, {
+        channel_id: String(curStream.channel_id || ""),
+        channel_name: String(curStream.channel_name || curStream.channel_title || ""),
+        video_title: String(curStream.title || ""),
+      });
+    }
+
     await ensureYouTubeApi();
 
     if (!state.ytPlayer) {
