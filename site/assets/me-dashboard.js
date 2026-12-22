@@ -449,6 +449,13 @@
           fill: isFav ? m.accent : "currentColor",
           "fill-opacity": isFav ? "0.86" : (i % 2 === 0 ? "0.34" : "0.24"),
         }));
+        g.appendChild(svgEl("circle", {
+          cx: x.toFixed(1),
+          cy: y.toFixed(1),
+          r: isFav ? "1.8" : "1.35",
+          fill: isFav ? "#ffffff" : "currentColor",
+          "fill-opacity": isFav ? "0.92" : "0.68",
+        }));
         const title = svgEl("title");
         title.textContent = `${m.name}${m.unit ? ` · ${m.unit}` : ""}（尚未探索）`;
         g.appendChild(title);
@@ -523,55 +530,44 @@
       }
 
       if (rankIdx === 0) {
-        // Multi-layer luminous radial nebula aura + pulsing corona + 4 accent star glints
+        // Subtle refined radial aura + 4 accent star glints
         const outerGlowId = "hv-primary-halo-outer";
         const outerGrad = svgEl("radialGradient", { id: outerGlowId });
-        outerGrad.appendChild(svgEl("stop", { offset: "0%", "stop-color": accent, "stop-opacity": "0.72" }));
-        outerGrad.appendChild(svgEl("stop", { offset: "45%", "stop-color": accent, "stop-opacity": "0.34" }));
-        outerGrad.appendChild(svgEl("stop", { offset: "78%", "stop-color": accent, "stop-opacity": "0.1" }));
+        outerGrad.appendChild(svgEl("stop", { offset: "0%", "stop-color": accent, "stop-opacity": "0.38" }));
+        outerGrad.appendChild(svgEl("stop", { offset: "55%", "stop-color": accent, "stop-opacity": "0.14" }));
         outerGrad.appendChild(svgEl("stop", { offset: "100%", "stop-color": accent, "stop-opacity": "0" }));
         defs.appendChild(outerGrad);
         g.appendChild(svgEl("circle", {
-          cx: x.toFixed(1), cy: y.toFixed(1), r: String(radius + 44),
+          cx: x.toFixed(1), cy: y.toFixed(1), r: String(radius + 24),
           fill: `url(#${outerGlowId})`,
           class: "me-halo-breathe",
         }));
 
-        const innerGlowId = "hv-primary-halo-inner";
-        const innerGrad = svgEl("radialGradient", { id: innerGlowId });
-        innerGrad.appendChild(svgEl("stop", { offset: "55%", "stop-color": accent, "stop-opacity": "0.8" }));
-        innerGrad.appendChild(svgEl("stop", { offset: "100%", "stop-color": accent, "stop-opacity": "0" }));
-        defs.appendChild(innerGrad);
         g.appendChild(svgEl("circle", {
-          cx: x.toFixed(1), cy: y.toFixed(1), r: String(radius + 14),
-          fill: `url(#${innerGlowId})`,
-        }));
-
-        g.appendChild(svgEl("circle", {
-          cx: x.toFixed(1), cy: y.toFixed(1), r: String(radius + 7),
-          fill: "none", stroke: accent, "stroke-opacity": "0.52", "stroke-width": "1.2", "stroke-dasharray": "2 4",
+          cx: x.toFixed(1), cy: y.toFixed(1), r: String(radius + 6),
+          fill: "none", stroke: accent, "stroke-opacity": "0.42", "stroke-width": "1.1", "stroke-dasharray": "2 4",
         }));
         for (let k = 0; k < 4; k++) {
           const ga = (k * Math.PI) / 2 + Math.PI / 4;
-          const gx = x + Math.cos(ga) * (radius + 11);
-          const gy = y + Math.sin(ga) * (radius + 11);
+          const gx = x + Math.cos(ga) * (radius + 10);
+          const gy = y + Math.sin(ga) * (radius + 10);
           g.appendChild(svgEl("path", {
-            d: fourPointStarPath(gx, gy, 5.2, 1.7),
+            d: fourPointStarPath(gx, gy, 4.6, 1.5),
             fill: accent,
-            "fill-opacity": "0.9",
+            "fill-opacity": "0.82",
             class: "me-star-twinkle",
           }));
         }
       } else {
-        // Individual member-accent penlight halo for every watched star
+        // Gentle member-accent halo for watched stars
         const starGlowId = `hv-star-glow-${rankIdx}`;
         const starGrad = svgEl("radialGradient", { id: starGlowId });
-        starGrad.appendChild(svgEl("stop", { offset: "45%", "stop-color": accent, "stop-opacity": "0.55" }));
-        starGrad.appendChild(svgEl("stop", { offset: "78%", "stop-color": accent, "stop-opacity": "0.18" }));
+        starGrad.appendChild(svgEl("stop", { offset: "52%", "stop-color": accent, "stop-opacity": "0.26" }));
+        starGrad.appendChild(svgEl("stop", { offset: "80%", "stop-color": accent, "stop-opacity": "0.08" }));
         starGrad.appendChild(svgEl("stop", { offset: "100%", "stop-color": accent, "stop-opacity": "0" }));
         defs.appendChild(starGrad);
         g.appendChild(svgEl("circle", {
-          cx: x.toFixed(1), cy: y.toFixed(1), r: String(radius + 15),
+          cx: x.toFixed(1), cy: y.toFixed(1), r: String(radius + 8),
           fill: `url(#${starGlowId})`,
         }));
       }

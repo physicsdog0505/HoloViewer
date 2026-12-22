@@ -1019,11 +1019,11 @@ html.dark .me-danger-btn {
 }
 
 .me-constellation .me-watched-star {
-  filter: drop-shadow(0 0 7px var(--star-glow, rgba(91, 141, 239, 0.55)));
+  filter: drop-shadow(0 0 3px var(--star-glow, rgba(91, 141, 239, 0.32)));
 }
 
 .me-constellation .me-watched-star.is-primary {
-  filter: drop-shadow(0 0 14px var(--star-glow, rgba(91, 141, 239, 0.75)));
+  filter: drop-shadow(0 0 6px var(--star-glow, rgba(91, 141, 239, 0.48)));
 }
 
 .me-constellation .me-halo-breathe {
