@@ -50,6 +50,7 @@ CREATE TABLE IF NOT EXISTS favorites (
   target_type TEXT NOT NULL CHECK (target_type IN ('channel', 'video')),
   target_id TEXT NOT NULL,
   is_primary INTEGER NOT NULL DEFAULT 0 CHECK (is_primary IN (0, 1)),
+  meta_json TEXT NOT NULL DEFAULT '{}',
   created_at INTEGER NOT NULL,
   PRIMARY KEY (user_id, target_type, target_id)
 );

@@ -48,6 +48,13 @@
       <div id="meAuthActions" class="me-hero-actions"></div>
     </section>
 
+    <nav id="mePageTabs" class="me-page-tabs" role="tablist" aria-label="我的專區分頁">
+      <button type="button" class="me-page-tab active" data-me-tab="overview" role="tab" aria-selected="true" aria-controls="mePaneOverview">觀看數據</button>
+      <button type="button" class="me-page-tab" data-me-tab="saved" role="tab" aria-selected="false" aria-controls="mePaneSaved">我的收藏 <span id="meSavedTabCount" class="me-tab-badge" hidden>0</span></button>
+      <button type="button" class="me-page-tab" data-me-tab="settings" role="tab" aria-selected="false" aria-controls="mePaneSettings">隱私與設定</button>
+    </nav>
+
+    <div id="mePaneOverview" class="me-tab-pane" role="tabpanel">
     <section class="me-kpi-section">
       <div class="me-section-head">
         <div>
@@ -117,32 +124,66 @@
       </section>
     </div>
 
-    <div class="me-two-col">
-      <section class="card-box me-panel">
-        <div class="me-panel-head-row">
-          <h2>我的關注成員（人）</h2>
-          <button id="meTogglePickerBtn" class="me-secondary-btn" type="button">+ 瀏覽全部 68 位成員</button>
-        </div>
-        <p class="me-panel-note">關注成員後，她在首頁開播會優先置頂並以應援色高亮（絕不隱藏其他成員）。</p>
-        <div id="meMemberPicker" class="me-picker" hidden>
-          <input id="meMemberSearch" class="me-search-input" type="search" placeholder="搜尋成員名稱（例：百鬼、蘿蔔子、Pekora、486）" autocomplete="off">
-          <div id="meMemberGrid" class="me-picker-grid"></div>
-        </div>
-        <div id="meFavList" class="me-fav-list"></div>
-      </section>
-
-      <section class="card-box me-panel">
-        <h2>我的收藏影片（稍後觀看）</h2>
-        <p class="me-panel-note">收藏的是「單支影片」（與關注成員分開），方便隨時回來補檔。</p>
-        <div id="meFavVideoList" class="me-fav-list"></div>
-      </section>
-    </div>
+    <section class="card-box me-panel">
+      <div class="me-panel-head-row">
+        <h2>我的關注成員（人）</h2>
+        <button id="meTogglePickerBtn" class="me-secondary-btn" type="button">+ 瀏覽全部 68 位成員</button>
+      </div>
+      <p class="me-panel-note">關注成員後，她在首頁開播會優先置頂並以應援色高亮（絕不隱藏其他成員）。</p>
+      <div id="meMemberPicker" class="me-picker" hidden>
+        <input id="meMemberSearch" class="me-search-input" type="search" placeholder="搜尋成員名稱（例：百鬼、蘿蔔子、Pekora、486）" autocomplete="off">
+        <div id="meMemberGrid" class="me-picker-grid"></div>
+      </div>
+      <div id="meFavList" class="me-fav-list"></div>
+    </section>
 
     <section class="card-box me-panel">
       <h2>最近觀看紀錄（點擊標題可接續播放）</h2>
       <div id="meRecentList" class="me-recent-list"></div>
     </section>
+    </div>
 
+    <div id="mePaneSaved" class="me-tab-pane" role="tabpanel" hidden>
+      <section class="card-box me-panel">
+        <div class="me-panel-head-row">
+          <div>
+            <h2>我的收藏影片（稍後觀看）</h2>
+            <p class="me-panel-note">與歷史直播相同：單擊卡片可複選多部影片一起開啟自訂多視角觀看，點「觀看」按鈕或雙擊卡片直接單窗播放。</p>
+          </div>
+        </div>
+
+        <div id="meSavedAuthGate" class="me-auth-gate" hidden>
+          <p class="me-auth-gate-title">登入 Google 帳號即可使用「我的收藏」</p>
+          <p class="me-auth-gate-desc">收藏清單會綁定你的帳號跨裝置同步，可在首頁、歷史直播或播放器中一鍵收藏想補檔的影片，並在這裡自由勾選開啟多視角觀看。</p>
+          <a class="me-primary-btn" href="/auth/google/start?next=%2Fme%2F%3Ftab%3Dsaved">使用 Google 登入</a>
+        </div>
+
+        <div id="meSavedWorkspace" hidden>
+          <div class="me-saved-toolbar">
+            <input id="meSavedSearch" class="me-search-input" type="search" placeholder="搜尋收藏的影片標題或成員名稱…" autocomplete="off">
+            <select id="meSavedChannelFilter" class="me-select" aria-label="依成員篩選收藏">
+              <option value="">全部成員</option>
+            </select>
+            <select id="meSavedStatusFilter" class="me-select" aria-label="依觀看狀態篩選收藏">
+              <option value="all">全部狀態</option>
+              <option value="unwatched">尚未觀看</option>
+              <option value="watched">已看過</option>
+            </select>
+          </div>
+          <div id="meSavedGrid" class="me-saved-grid"></div>
+        </div>
+      </section>
+
+      <div id="meSavedSelectBar" class="me-saved-select-bar" hidden>
+        <span id="meSavedSelectCount">已選 0 個影片</span>
+        <div class="me-saved-select-actions">
+          <button id="meSavedSelectClear" class="me-secondary-btn" type="button">清除選取</button>
+          <button id="meSavedSelectWatch" class="me-primary-btn" type="button">開始多視角觀看</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="mePaneSettings" class="me-tab-pane" role="tabpanel" hidden>
     <section class="me-oshi-kit card-box" aria-labelledby="meOshiKitHeading" hidden>
       <div class="me-panel-head-row">
         <h2 id="meOshiKitHeading">我的主推＆多服裝應援設定（Oshi UI Kit v2.0）</h2>
@@ -189,6 +230,7 @@
         <button id="meClearAllBtn" class="me-danger-btn" type="button">清空站內觀看紀錄</button>
       </div>
     </section>
+    </div>
   </div>
 </main>
 

@@ -418,7 +418,15 @@ body.mode-single .viewer-controls{display:none!important}
 .mode-single .player-reload{right:8px}
 .player-card:hover .player-reload,.player-reload:hover,.player-reload:focus-visible{opacity:1;background:rgba(0,0,0,.82);outline:2px solid rgba(255,255,255,.55);outline-offset:1px}
 .player-reload.is-reloading{animation:viewerSpin .75s linear infinite;opacity:1}
-.mode-multi .player-label{max-width:calc(100% - 78px);pointer-events:auto;cursor:pointer}
+.player-bookmark{
+ position:absolute;right:72px;top:8px;z-index:5;width:26px;height:26px;padding:0;border:1px solid rgba(255,255,255,.24);
+ border-radius:50%;background:rgba(0,0,0,.56);color:#fff;cursor:pointer;
+ display:grid;place-items:center;opacity:.76;transition:opacity .14s ease,background .14s ease,border-color .14s ease
+}
+.mode-single .player-bookmark{right:40px}
+.player-card:hover .player-bookmark,.player-bookmark:hover,.player-bookmark:focus-visible{opacity:1;background:rgba(0,0,0,.82);outline:2px solid rgba(255,255,255,.55);outline-offset:1px}
+.player-bookmark.is-saved{opacity:1;background:rgba(26,115,232,.9);border-color:rgba(255,255,255,.55);color:#fff}
+.mode-multi .player-label{max-width:calc(100% - 110px);pointer-events:auto;cursor:pointer}
 .mode-multi .player-label:hover{background:rgba(92,138,166,.78);color:#f4f8fb}
 
 .viewer-stage{position:relative}

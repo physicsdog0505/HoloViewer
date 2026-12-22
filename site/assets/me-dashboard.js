@@ -941,29 +941,8 @@
       }
     }
 
-    // Favorite videos (Watch Later bookmarks)
-    const favVidBox = $("meFavVideoList");
-    favVidBox.replaceChildren();
-    if (favVideos.length === 0) {
-      favVidBox.appendChild(el("div", "me-empty", "尚未收藏任何影片，可在下方最近觀看紀錄點「🔖 收藏影片」加入！"));
-    } else {
-      const recentByVid = new Map(recent.map((r) => [r.video_id, r]));
-      for (const fv of favVideos) {
-        const meta = recentByVid.get(fv.target_id);
-        const row = el("div", "me-fav-item");
-        const link = el("a", "me-recent-title", meta?.video_title || fv.target_id);
-        link.href = `/viewer/?stream=${encodeURIComponent(fv.target_id)}`;
-        row.appendChild(link);
-        const unsaveBtn = el("button", "me-secondary-btn", "移除收藏");
-        unsaveBtn.type = "button";
-        unsaveBtn.addEventListener("click", async () => {
-          await global.HoloUser.toggleFavoriteVideo(fv.target_id);
-          loadDashboard();
-        });
-        row.appendChild(unsaveBtn);
-        favVidBox.appendChild(row);
-      }
-    }
+    // Favorite videos (dedicated Saved Videos tab with VOD multi-select)
+    renderSavedVideosTab(favVideos, recent, state);
 
     // Recent watch history
     const recentBox = $("meRecentList");
@@ -997,13 +976,17 @@
         row.appendChild(info);
 
         const actWrap = el("div", "me-recent-actions");
-        const isSaved = state.favoriteVideos.has(r.video_id);
+        const isSaved = state.authenticated && state.favoriteVideos.has(r.video_id);
         const saveBtn = el("button", "me-follow-btn", isSaved ? "✓ 已收藏" : "🔖 收藏影片");
         saveBtn.type = "button";
         saveBtn.setAttribute("aria-pressed", String(isSaved));
         saveBtn.addEventListener("click", async () => {
-          await global.HoloUser.toggleFavoriteVideo(r.video_id);
-          loadDashboard();
+          const ok = await global.HoloUser.toggleFavoriteVideo(r.video_id, {
+            video_title: r.video_title,
+            channel_id: r.channel_id,
+            channel_name: r.channel_name,
+          });
+          if (state.authenticated || ok) loadDashboard();
         });
         actWrap.appendChild(saveBtn);
 
@@ -1164,6 +1147,305 @@
       const state = global.HoloUser ? global.HoloUser.getState() : { favorites: new Set() };
       renderMemberPicker(state, e.target.value);
     });
+
+    // Top-level /me/ page tabs
+    const pageTabs = $("mePageTabs");
+    if (pageTabs) {
+      pageTabs.querySelectorAll("button[data-me-tab]").forEach((btn) => {
+        btn.addEventListener("click", () => setActiveMeTab(btn.dataset.meTab || "overview", true));
+      });
+    }
+
+    // Saved Videos filters & multi-select bar
+    const savedSearch = $("meSavedSearch");
+    const savedCh = $("meSavedChannelFilter");
+    const savedStatus = $("meSavedStatusFilter");
+    const rerenderSaved = () => {
+      if (!cachedCloudData) return;
+      const st = global.HoloUser ? global.HoloUser.getState() : { authenticated: false, favoriteVideos: new Set() };
+      const favVideos = Array.isArray(cachedCloudData.favorites)
+        ? cachedCloudData.favorites.filter((f) => f.target_type === "video")
+        : [];
+      renderSavedVideosTab(favVideos, Array.isArray(cachedCloudData.recent) ? cachedCloudData.recent : [], st);
+    };
+    if (savedSearch) savedSearch.addEventListener("input", rerenderSaved);
+    if (savedCh) savedCh.addEventListener("change", rerenderSaved);
+    if (savedStatus) savedStatus.addEventListener("change", rerenderSaved);
+
+    const clearSelBtn = $("meSavedSelectClear");
+    if (clearSelBtn) {
+      clearSelBtn.addEventListener("click", () => {
+        selectedSavedVideos.clear();
+        updateSavedSelectionBar();
+      });
+    }
+    const watchSelBtn = $("meSavedSelectWatch");
+    if (watchSelBtn) {
+      watchSelBtn.addEventListener("click", () => {
+        const ids = Array.from(selectedSavedVideos);
+        if (!ids.length) return;
+        const url = ids.length > 1
+          ? `/viewer/?streams=${ids.map(encodeURIComponent).join(",")}`
+          : `/viewer/?stream=${encodeURIComponent(ids[0])}`;
+        global.location.href = url;
+      });
+    }
+  }
+
+  let activeMeTab = "overview";
+  const selectedSavedVideos = new Set();
+
+  function setActiveMeTab(tabName, updateUrl) {
+    const valid = new Set(["overview", "saved", "settings"]);
+    activeMeTab = valid.has(tabName) ? tabName : "overview";
+    const tabs = $("mePageTabs")?.querySelectorAll("button[data-me-tab]") || [];
+    for (const btn of tabs) {
+      const on = btn.dataset.meTab === activeMeTab;
+      btn.classList.toggle("active", on);
+      btn.setAttribute("aria-selected", String(on));
+    }
+    const panes = {
+      overview: $("mePaneOverview"),
+      saved: $("mePaneSaved"),
+      settings: $("mePaneSettings"),
+    };
+    for (const [k, pane] of Object.entries(panes)) {
+      if (pane) pane.hidden = k !== activeMeTab;
+    }
+    if (activeMeTab !== "saved") {
+      const bar = $("meSavedSelectBar");
+      if (bar) bar.hidden = true;
+    } else {
+      updateSavedSelectionBar();
+    }
+    if (updateUrl && global.history && typeof global.history.replaceState === "function") {
+      const u = new URL(global.location.href);
+      if (activeMeTab === "overview") u.searchParams.delete("tab");
+      else u.searchParams.set("tab", activeMeTab);
+      global.history.replaceState(null, "", u.pathname + u.search);
+    }
+  }
+
+  function updateSavedSelectionBar() {
+    const grid = $("meSavedGrid");
+    if (grid) {
+      grid.querySelectorAll(".me-saved-card[data-video-id]").forEach((card) => {
+        const on = selectedSavedVideos.has(card.dataset.videoId);
+        card.classList.toggle("is-selected", on);
+        card.setAttribute("aria-selected", String(on));
+        const pickBtn = card.querySelector(".me-saved-pick-btn");
+        if (pickBtn) {
+          pickBtn.textContent = on ? "✓ 已加入多視角" : "+ 加入多視角";
+          pickBtn.setAttribute("aria-pressed", String(on));
+        }
+      });
+    }
+    const bar = $("meSavedSelectBar");
+    const countEl = $("meSavedSelectCount");
+    const watchBtn = $("meSavedSelectWatch");
+    const n = selectedSavedVideos.size;
+    if (!bar) return;
+    bar.hidden = activeMeTab !== "saved" || n === 0;
+    if (countEl) countEl.textContent = `已選 ${n} 個影片`;
+    if (watchBtn) watchBtn.textContent = n > 1 ? "開始多視角觀看" : "觀看選取影片";
+  }
+
+  function renderSavedVideosTab(favVideos, recent, state) {
+    const badge = $("meSavedTabCount");
+    const authGate = $("meSavedAuthGate");
+    const workspace = $("meSavedWorkspace");
+    const grid = $("meSavedGrid");
+    if (!authGate || !workspace || !grid) return;
+
+    if (!state.authenticated) {
+      if (badge) badge.hidden = true;
+      authGate.hidden = false;
+      workspace.hidden = true;
+      selectedSavedVideos.clear();
+      updateSavedSelectionBar();
+      return;
+    }
+
+    authGate.hidden = true;
+    workspace.hidden = false;
+    if (badge) {
+      badge.textContent = String(favVideos.length);
+      badge.hidden = favVideos.length === 0;
+    }
+
+    const recentByVid = new Map((recent || []).map((r) => [r.video_id, r]));
+    const enriched = favVideos.map((fv) => {
+      const r = recentByVid.get(fv.target_id);
+      const m = fv.meta && typeof fv.meta === "object" ? fv.meta : {};
+      const channelId = r?.channel_id || m.channel_id || "";
+      const member = channelId ? memberById.get(channelId) : null;
+      return {
+        video_id: fv.target_id,
+        created_at: Number(fv.created_at || 0),
+        video_title: r?.video_title || m.video_title || fv.target_id,
+        channel_id: channelId,
+        channel_name: r?.channel_name || m.channel_name || member?.name || "",
+        avatar: member?.avatar || "",
+        accent: member?.accent || "",
+        watch_seconds: Number(r?.watch_seconds || 0),
+        last_position: Number(r?.last_position || 0),
+        watched: Boolean(r && Number(r.watch_seconds || 0) > 0),
+      };
+    });
+
+    // Sync channel filter options
+    const chSelect = $("meSavedChannelFilter");
+    if (chSelect) {
+      const prevVal = chSelect.value;
+      const chMap = new Map();
+      for (const item of enriched) {
+        if (item.channel_id || item.channel_name) {
+          const key = item.channel_id || item.channel_name;
+          if (!chMap.has(key)) chMap.set(key, item.channel_name || item.channel_id);
+        }
+      }
+      chSelect.replaceChildren();
+      const allOpt = el("option", "", "全部成員");
+      allOpt.value = "";
+      chSelect.appendChild(allOpt);
+      for (const [k, label] of chMap.entries()) {
+        const opt = el("option", "", label);
+        opt.value = k;
+        chSelect.appendChild(opt);
+      }
+      chSelect.value = chMap.has(prevVal) ? prevVal : "";
+    }
+
+    // Prune removed videos from current selection
+    const validIds = new Set(enriched.map((x) => x.video_id));
+    for (const id of Array.from(selectedSavedVideos)) {
+      if (!validIds.has(id)) selectedSavedVideos.delete(id);
+    }
+
+    const q = String($("meSavedSearch")?.value || "").trim().toLowerCase();
+    const chFilter = String($("meSavedChannelFilter")?.value || "");
+    const statusFilter = String($("meSavedStatusFilter")?.value || "all");
+
+    const filtered = enriched.filter((item) => {
+      if (chFilter && item.channel_id !== chFilter && item.channel_name !== chFilter) return false;
+      if (statusFilter === "unwatched" && item.watched) return false;
+      if (statusFilter === "watched" && !item.watched) return false;
+      if (q) {
+        const hay = `${item.video_title} ${item.channel_name} ${item.video_id}`.toLowerCase();
+        if (!hay.includes(q)) return false;
+      }
+      return true;
+    });
+
+    grid.replaceChildren();
+    if (enriched.length === 0) {
+      grid.appendChild(el("div", "me-empty", "尚未收藏任何影片。你可以在「今日直播」、「歷史直播」卡片左上角，或播放器右上角點擊書籤圖示加入收藏！"));
+      updateSavedSelectionBar();
+      return;
+    }
+    if (filtered.length === 0) {
+      grid.appendChild(el("div", "me-empty", "沒有符合篩選條件的收藏影片。"));
+      updateSavedSelectionBar();
+      return;
+    }
+
+    for (const item of filtered) {
+      const card = el("article", "me-saved-card");
+      card.dataset.videoId = item.video_id;
+      if (item.accent) card.style.setProperty("--me-saved-accent", item.accent);
+      const posParam = item.last_position > 10 ? `&t=${Math.floor(item.last_position)}` : "";
+      const singleHref = `/viewer/?stream=${encodeURIComponent(item.video_id)}${posParam}`;
+
+      const thumbWrap = el("div", "me-saved-thumb");
+      const img = document.createElement("img");
+      img.src = `https://i.ytimg.com/vi/${encodeURIComponent(item.video_id)}/hq720.jpg`;
+      img.alt = "";
+      img.loading = "lazy";
+      const fallback = () => {
+        if (img.dataset.fb === "1") return;
+        img.dataset.fb = "1";
+        img.src = `https://i.ytimg.com/vi/${encodeURIComponent(item.video_id)}/mqdefault.jpg`;
+      };
+      img.addEventListener("error", fallback);
+      img.addEventListener("load", () => {
+        if (img.naturalWidth > 0 && img.naturalWidth <= 120) fallback();
+      });
+      thumbWrap.appendChild(img);
+
+      const checkBadge = el("span", "me-saved-check", "✓");
+      checkBadge.setAttribute("aria-hidden", "true");
+      thumbWrap.appendChild(checkBadge);
+
+      const removeBtn = el("button", "me-saved-remove", "×");
+      removeBtn.type = "button";
+      removeBtn.title = "移除收藏";
+      removeBtn.setAttribute("aria-label", "移除收藏");
+      removeBtn.addEventListener("click", async (ev) => {
+        ev.stopPropagation();
+        await global.HoloUser.toggleFavoriteVideo(item.video_id);
+        selectedSavedVideos.delete(item.video_id);
+        loadDashboard();
+      });
+      thumbWrap.appendChild(removeBtn);
+
+      if (item.last_position > 10) {
+        thumbWrap.appendChild(el("span", "me-saved-resume", `續看 ${formatPosition(item.last_position)}`));
+      } else if (item.watched) {
+        thumbWrap.appendChild(el("span", "me-saved-resume", `已看 ${formatDuration(item.watch_seconds)}`));
+      }
+      card.appendChild(thumbWrap);
+
+      const body = el("div", "me-saved-body");
+      const titleEl = el("div", "me-saved-title", item.video_title);
+      body.appendChild(titleEl);
+
+      const metaRow = el("div", "me-saved-meta");
+      if (item.avatar) {
+        const av = el("img", "me-saved-avatar");
+        av.src = item.avatar;
+        av.alt = "";
+        av.loading = "lazy";
+        metaRow.appendChild(av);
+      }
+      const metaParts = [];
+      if (item.channel_name) metaParts.push(item.channel_name);
+      if (item.created_at) metaParts.push(`收藏於 ${formatDate(item.created_at)}`);
+      metaRow.appendChild(el("span", "", metaParts.join(" · ") || item.video_id));
+      body.appendChild(metaRow);
+
+      const actions = el("div", "me-saved-actions");
+      const watchLink = el("a", "me-secondary-btn me-saved-watch-link", item.last_position > 10 ? "接續觀看" : "單窗觀看");
+      watchLink.href = singleHref;
+      watchLink.addEventListener("click", (ev) => ev.stopPropagation());
+      actions.appendChild(watchLink);
+
+      const pickBtn = el("button", "me-follow-btn me-saved-pick-btn", "+ 加入多視角");
+      pickBtn.type = "button";
+      pickBtn.addEventListener("click", (ev) => {
+        ev.stopPropagation();
+        if (selectedSavedVideos.has(item.video_id)) selectedSavedVideos.delete(item.video_id);
+        else selectedSavedVideos.add(item.video_id);
+        updateSavedSelectionBar();
+      });
+      actions.appendChild(pickBtn);
+      body.appendChild(actions);
+      card.appendChild(body);
+
+      card.addEventListener("click", () => {
+        if (selectedSavedVideos.has(item.video_id)) selectedSavedVideos.delete(item.video_id);
+        else selectedSavedVideos.add(item.video_id);
+        updateSavedSelectionBar();
+      });
+      card.addEventListener("dblclick", (ev) => {
+        if (global.matchMedia("(max-width:760px)").matches) return;
+        if (ev.target.closest("button,a")) return;
+        global.location.href = singleHref;
+      });
+
+      grid.appendChild(card);
+    }
+
+    updateSavedSelectionBar();
   }
 
   function renderOshiKitSettings() {
@@ -1292,6 +1574,9 @@
   async function boot() {
     populateYearMonthSelectors();
     bindControls();
+    const initTab = new URLSearchParams(global.location.search).get("tab")
+      || (global.location.hash ? global.location.hash.replace(/^#/, "") : "");
+    if (initTab) setActiveMeTab(initTab, false);
     if (global.HoloOshiEngine) {
       await global.HoloOshiEngine.init({ registryUrl: "/assets/oshi/oshi-registry-all-68.json" });
       renderOshiKitSettings();

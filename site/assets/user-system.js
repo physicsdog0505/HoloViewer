@@ -109,6 +109,7 @@
     applyPrimaryOshiTheme();
     renderTopbarSlot();
     syncHomeFavoriteCards();
+    syncBookmarkButtons();
     emitChange();
     return next;
   }
@@ -321,7 +322,7 @@
           // ignore
         }
         userState.favorites = loadAnonFavorites();
-        userState.favoriteVideos = loadAnonFavoriteVideos();
+        userState.favoriteVideos = new Set();
       }
     } catch {
       userState.loaded = true;
@@ -329,7 +330,7 @@
       userState.authenticated = false;
       userState.user = null;
       userState.favorites = loadAnonFavorites();
-      userState.favoriteVideos = loadAnonFavoriteVideos();
+      userState.favoriteVideos = new Set();
       try {
         global.localStorage.removeItem(SYNC_CACHE_KEY);
       } catch {
@@ -340,6 +341,7 @@
     applyPrimaryOshiTheme();
     renderTopbarSlot();
     syncHomeFavoriteCards();
+    syncBookmarkButtons();
     emitChange();
     return getPublicState();
   }
@@ -382,8 +384,10 @@
     userState.authenticated = false;
     userState.user = null;
     userState.favorites = loadAnonFavorites();
+    userState.favoriteVideos = new Set();
     userState.primaryOshi = null;
     renderTopbarSlot();
+    syncBookmarkButtons();
     emitChange();
   }
 
@@ -410,25 +414,109 @@
     return !isFav;
   }
 
-  async function toggleFavoriteVideo(videoId) {
-    if (!VIDEO_ID_RE.test(String(videoId || ""))) return false;
-    const isFav = userState.favoriteVideos.has(videoId);
-    if (userState.authenticated) {
-      try {
-        const res = await fetch("/api/user/favorites", {
-          method: isFav ? "DELETE" : "POST",
-          credentials: "same-origin",
-          headers: { "content-type": "application/json" },
-          body: JSON.stringify({ target_type: "video", target_id: videoId }),
-        });
-        if (!res.ok) return isFav;
-      } catch {
-        return isFav;
+  let loginToastTimer = 0;
+  function showLoginPrompt(message) {
+    let toast = document.getElementById("hvLoginToast");
+    if (!toast) {
+      toast = makeEl("div", "hv-login-toast");
+      toast.id = "hvLoginToast";
+      toast.setAttribute("role", "status");
+      toast.setAttribute("aria-live", "polite");
+      document.body.appendChild(toast);
+    }
+    toast.replaceChildren();
+    toast.appendChild(makeEl("span", "hv-login-toast-msg", message || "登入 Google 帳號即可跨裝置收藏影片"));
+    const nextPath = `${global.location.pathname || "/"}${global.location.search || ""}`;
+    const loginLink = makeEl("a", "hv-login-toast-btn", "使用 Google 登入");
+    loginLink.href = `/auth/google/start?next=${encodeURIComponent(nextPath)}`;
+    toast.appendChild(loginLink);
+    const closeBtn = makeEl("button", "hv-login-toast-close", "×");
+    closeBtn.type = "button";
+    closeBtn.setAttribute("aria-label", "關閉提示");
+    closeBtn.addEventListener("click", () => {
+      toast.hidden = true;
+      if (loginToastTimer) {
+        global.clearTimeout(loginToastTimer);
+        loginToastTimer = 0;
       }
+    });
+    toast.appendChild(closeBtn);
+    toast.hidden = false;
+    if (loginToastTimer) global.clearTimeout(loginToastTimer);
+    loginToastTimer = global.setTimeout(() => {
+      toast.hidden = true;
+      loginToastTimer = 0;
+    }, 6500);
+  }
+
+  function makeBookmarkSvg(filled) {
+    const NS = "http://www.w3.org/2000/svg";
+    const svg = document.createElementNS(NS, "svg");
+    svg.setAttribute("viewBox", "0 0 24 24");
+    svg.setAttribute("class", "hv-bookmark-svg");
+    svg.setAttribute("aria-hidden", "true");
+    const p = document.createElementNS(NS, "path");
+    p.setAttribute("d", "M6 4.5A1.5 1.5 0 0 1 7.5 3h9A1.5 1.5 0 0 1 18 4.5V21l-6-3.8L6 21V4.5z");
+    p.setAttribute("fill", filled ? "currentColor" : "none");
+    p.setAttribute("stroke", "currentColor");
+    p.setAttribute("stroke-width", "1.9");
+    p.setAttribute("stroke-linejoin", "round");
+    svg.appendChild(p);
+    return svg;
+  }
+
+  function syncBookmarkButtons(root = document) {
+    const btns = root.querySelectorAll("[data-bookmark-video-id]");
+    for (const btn of btns) {
+      const vid = btn.dataset.bookmarkVideoId || "";
+      if (!VIDEO_ID_RE.test(vid)) continue;
+      const saved = userState.authenticated && userState.favoriteVideos.has(vid);
+      btn.classList.toggle("is-saved", saved);
+      btn.setAttribute("aria-pressed", String(saved));
+      const label = saved ? "已收藏（點擊取消收藏）" : userState.authenticated ? "收藏影片" : "登入後可收藏影片";
+      btn.title = label;
+      btn.setAttribute("aria-label", label);
+      if (btn.dataset.bookmarkIconOnly === "1") {
+        btn.replaceChildren(makeBookmarkSvg(saved));
+      }
+    }
+  }
+
+  async function toggleFavoriteVideo(videoId, meta) {
+    if (!VIDEO_ID_RE.test(String(videoId || ""))) return false;
+    if (!userState.authenticated) {
+      showLoginPrompt("登入 Google 帳號即可跨裝置收藏影片");
+      return false;
+    }
+    const isFav = userState.favoriteVideos.has(videoId);
+    const cachedMeta = videoMetaCache.get(videoId) || {};
+    const mergedMeta = {
+      video_title: String(meta?.video_title || cachedMeta.video_title || "").trim(),
+      channel_id: String(meta?.channel_id || cachedMeta.channel_id || "").trim(),
+      channel_name: String(meta?.channel_name || cachedMeta.channel_name || "").trim(),
+    };
+    try {
+      const res = await fetch("/api/user/favorites", {
+        method: isFav ? "DELETE" : "POST",
+        credentials: "same-origin",
+        headers: { "content-type": "application/json" },
+        body: JSON.stringify(
+          isFav
+            ? { target_type: "video", target_id: videoId }
+            : { target_type: "video", target_id: videoId, meta: mergedMeta }
+        ),
+      });
+      if (res.status === 401) {
+        showLoginPrompt("請重新登入 Google 帳號以使用收藏功能");
+        return false;
+      }
+      if (!res.ok) return isFav;
+    } catch {
+      return isFav;
     }
     if (isFav) userState.favoriteVideos.delete(videoId);
     else userState.favoriteVideos.add(videoId);
-    if (!userState.authenticated) saveAnonFavoriteVideos(userState.favoriteVideos);
+    syncBookmarkButtons();
     emitChange();
     return !isFav;
   }
@@ -700,8 +788,11 @@
     logout,
     isFavoriteChannel: (cid) => userState.favorites.has(cid),
     toggleFavoriteChannel,
-    isFavoriteVideo: (vid) => userState.favoriteVideos.has(vid),
+    isFavoriteVideo: (vid) => userState.authenticated && userState.favoriteVideos.has(vid),
     toggleFavoriteVideo,
+    makeBookmarkSvg,
+    syncBookmarkButtons,
+    showLoginPrompt,
     setPrimaryOshi,
     trackVideoMeta,
     getAnonWatchHistory,

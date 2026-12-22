@@ -352,7 +352,7 @@ async function handleGetMe(request, env) {
       .bind(userId)
       .first(),
     env.USER_DB.prepare(
-      "SELECT target_type, target_id, is_primary, created_at FROM favorites WHERE user_id = ? ORDER BY created_at DESC"
+      "SELECT target_type, target_id, is_primary, meta_json, created_at FROM favorites WHERE user_id = ? ORDER BY created_at DESC"
     )
       .bind(userId)
       .all(),
@@ -381,12 +381,21 @@ async function handleGetMe(request, env) {
       settings,
       created_at: userRow.created_at,
     },
-    favorites: (favRes.results || []).map((f) => ({
-      target_type: f.target_type,
-      target_id: f.target_id,
-      is_primary: Boolean(f.is_primary),
-      created_at: f.created_at,
-    })),
+    favorites: (favRes.results || []).map((f) => {
+      let meta = {};
+      try {
+        meta = JSON.parse(f.meta_json || "{}");
+      } catch {
+        meta = {};
+      }
+      return {
+        target_type: f.target_type,
+        target_id: f.target_id,
+        is_primary: Boolean(f.is_primary),
+        meta: meta && typeof meta === "object" ? meta : {},
+        created_at: f.created_at,
+      };
+    }),
   });
 }
 
@@ -706,7 +715,7 @@ async function handleGetDashboard(request, env, url) {
     dailyTotalStmt.all(),
     dailyMembersStmt ? dailyMembersStmt.all() : Promise.resolve({ results: [] }),
     env.USER_DB.prepare(
-      "SELECT target_type, target_id, is_primary, created_at FROM favorites WHERE user_id = ? ORDER BY created_at DESC"
+      "SELECT target_type, target_id, is_primary, meta_json, created_at FROM favorites WHERE user_id = ? ORDER BY created_at DESC"
     )
       .bind(userId)
       .all(),
@@ -744,12 +753,21 @@ async function handleGetDashboard(request, env, url) {
     recent: recentRes.results || [],
     daily: dailyRes.results || [],
     daily_by_channel: dailyByChannel,
-    favorites: (favRes.results || []).map((f) => ({
-      target_type: f.target_type,
-      target_id: f.target_id,
-      is_primary: Boolean(f.is_primary),
-      created_at: f.created_at,
-    })),
+    favorites: (favRes.results || []).map((f) => {
+      let meta = {};
+      try {
+        meta = JSON.parse(f.meta_json || "{}");
+      } catch {
+        meta = {};
+      }
+      return {
+        target_type: f.target_type,
+        target_id: f.target_id,
+        is_primary: Boolean(f.is_primary),
+        meta: meta && typeof meta === "object" ? meta : {},
+        created_at: f.created_at,
+      };
+    }),
   });
 }
 
@@ -776,6 +794,17 @@ async function handleFavorites(request, env, url) {
 
   const now = Math.floor(Date.now() / 1000);
   const isPrimary = body?.is_primary ? 1 : 0;
+  let metaObj = {};
+  if (body?.meta && typeof body.meta === "object" && !Array.isArray(body.meta)) {
+    const videoTitle = cleanText(body.meta.video_title || "", 180);
+    const channelName = cleanText(body.meta.channel_name || "", 100);
+    const rawCid = String(body.meta.channel_id || "").trim();
+    const channelId = CHANNEL_ID_RE.test(rawCid) ? rawCid : "";
+    if (videoTitle) metaObj.video_title = videoTitle;
+    if (channelId) metaObj.channel_id = channelId;
+    if (channelName) metaObj.channel_name = channelName;
+  }
+  const metaJson = JSON.stringify(metaObj);
   const stmts = [];
   if (isPrimary && targetType === "channel") {
     stmts.push(
@@ -784,13 +813,15 @@ async function handleFavorites(request, env, url) {
   }
   stmts.push(
     env.USER_DB.prepare(
-      `INSERT INTO favorites (user_id, target_type, target_id, is_primary, created_at)
-       VALUES (?, ?, ?, ?, ?)
-       ON CONFLICT(user_id, target_type, target_id) DO UPDATE SET is_primary = excluded.is_primary`
-    ).bind(userId, targetType, targetId, isPrimary, now)
+      `INSERT INTO favorites (user_id, target_type, target_id, is_primary, meta_json, created_at)
+       VALUES (?, ?, ?, ?, ?, ?)
+       ON CONFLICT(user_id, target_type, target_id) DO UPDATE SET
+         is_primary = excluded.is_primary,
+         meta_json = CASE WHEN excluded.meta_json != '{}' THEN excluded.meta_json ELSE favorites.meta_json END`
+    ).bind(userId, targetType, targetId, isPrimary, metaJson, now)
   );
   await env.USER_DB.batch(stmts);
-  return jsonResponse({ ok: true, favorited: true, target_type: targetType, target_id: targetId, is_primary: Boolean(isPrimary) });
+  return jsonResponse({ ok: true, favorited: true, target_type: targetType, target_id: targetId, is_primary: Boolean(isPrimary), meta: metaObj });
 }
 
 export async function handleUserApiRoute(request, env, url) {

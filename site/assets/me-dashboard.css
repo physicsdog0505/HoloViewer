@@ -655,3 +655,304 @@ html.dark .me-danger-btn {
   color: #f87171;
   border-color: rgba(248, 113, 113, 0.35);
 }
+
+/* Top-level /me/ page tabs */
+.me-page-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 6px;
+  border-radius: 12px;
+  background: rgba(128, 128, 128, 0.08);
+  border: 1px solid rgba(128, 128, 128, 0.14);
+}
+
+.me-page-tab {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 16px;
+  border-radius: 9px;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.14s ease, color 0.14s ease;
+}
+
+.me-page-tab:hover {
+  background: rgba(128, 128, 128, 0.12);
+}
+
+.me-page-tab.active {
+  background: #1a73e8;
+  color: #ffffff;
+}
+
+.me-tab-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 20px;
+  height: 20px;
+  padding: 0 6px;
+  border-radius: 999px;
+  font-size: 11.5px;
+  font-weight: 700;
+  background: rgba(128, 128, 128, 0.2);
+}
+
+.me-page-tab.active .me-tab-badge {
+  background: rgba(255, 255, 255, 0.24);
+  color: #ffffff;
+}
+
+.me-tab-pane {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.me-tab-pane[hidden] {
+  display: none !important;
+}
+
+/* Login-required gate for Saved Videos */
+.me-auth-gate {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 10px;
+  padding: 36px 20px;
+  border-radius: 12px;
+  border: 1px dashed rgba(128, 128, 128, 0.32);
+  background: rgba(128, 128, 128, 0.04);
+}
+
+.me-auth-gate-title {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.me-auth-gate-desc {
+  margin: 0 0 6px;
+  max-width: 460px;
+  font-size: 13.5px;
+  opacity: 0.78;
+  line-height: 1.6;
+}
+
+/* Saved Videos toolbar & card grid */
+.me-saved-toolbar {
+  display: grid;
+  grid-template-columns: minmax(200px, 1fr) auto auto;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+@media (max-width: 720px) {
+  .me-saved-toolbar {
+    grid-template-columns: 1fr;
+  }
+}
+
+.me-saved-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 14px;
+}
+
+.me-saved-card {
+  display: flex;
+  flex-direction: column;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1.5px solid rgba(128, 128, 128, 0.18);
+  background: rgba(128, 128, 128, 0.03);
+  cursor: pointer;
+  transition: transform 0.14s ease, border-color 0.14s ease, box-shadow 0.14s ease;
+}
+
+.me-saved-card:hover {
+  transform: translateY(-2px);
+  border-color: rgba(26, 115, 232, 0.45);
+}
+
+.me-saved-card.is-selected {
+  border-color: #1a73e8;
+  box-shadow: 0 0 0 2px rgba(26, 115, 232, 0.25);
+}
+
+.me-saved-thumb {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  background: #111;
+  overflow: hidden;
+}
+
+.me-saved-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.me-saved-check {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  width: 24px;
+  height: 24px;
+  border-radius: 999px;
+  border: 2px solid rgba(255, 255, 255, 0.85);
+  background: rgba(0, 0, 0, 0.48);
+  color: transparent;
+  display: grid;
+  place-items: center;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.me-saved-card.is-selected .me-saved-check {
+  background: #1a73e8;
+  border-color: #ffffff;
+  color: #ffffff;
+}
+
+.me-saved-remove {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  width: 26px;
+  height: 26px;
+  padding: 0;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  background: rgba(0, 0, 0, 0.62);
+  color: #ffffff;
+  font-size: 17px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.me-saved-remove:hover {
+  background: rgba(198, 40, 40, 0.9);
+}
+
+.me-saved-resume {
+  position: absolute;
+  right: 8px;
+  bottom: 8px;
+  padding: 2px 7px;
+  border-radius: 6px;
+  background: rgba(0, 0, 0, 0.78);
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.me-saved-body {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 12px;
+  flex: 1;
+}
+
+.me-saved-title {
+  font-size: 13.5px;
+  font-weight: 600;
+  line-height: 1.4;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.me-saved-meta {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  opacity: 0.78;
+}
+
+.me-saved-avatar {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.me-saved-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-top: auto;
+  padding-top: 4px;
+}
+
+.me-saved-watch-link {
+  padding: 5px 10px;
+  font-size: 12px;
+}
+
+/* Sticky multi-select action bar for Saved Videos */
+.me-saved-select-bar {
+  position: fixed;
+  left: 50%;
+  bottom: calc(20px + env(safe-area-inset-bottom, 0px));
+  transform: translateX(-50%);
+  z-index: 60;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 10px 16px;
+  border-radius: 999px;
+  background: rgba(24, 28, 36, 0.94);
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.28);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  font-size: 13.5px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.me-saved-select-bar[hidden] {
+  display: none !important;
+}
+
+.me-saved-select-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.me-saved-select-bar .me-secondary-btn {
+  background: rgba(255, 255, 255, 0.14);
+  color: #ffffff;
+  border-color: rgba(255, 255, 255, 0.24);
+  padding: 6px 12px;
+}
+
+.me-saved-select-bar .me-primary-btn {
+  padding: 6px 14px;
+}
+
+@media (max-width: 760px) {
+  .me-saved-select-bar {
+    bottom: calc(78px + env(safe-area-inset-bottom, 0px));
+    max-width: calc(100vw - 24px);
+    padding: 8px 12px;
+    gap: 10px;
+    font-size: 12.5px;
+  }
+}

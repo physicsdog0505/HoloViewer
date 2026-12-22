@@ -252,3 +252,115 @@ html.dark .hv-fav-star[aria-pressed="true"] {
   background: rgba(66, 52, 16, 0.92);
   color: #f6c445;
 }
+
+/* Video bookmark button (stream cards & viewer) */
+.hv-bookmark-svg {
+  width: 15px;
+  height: 15px;
+  display: block;
+}
+
+.card-bookmark-btn {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  z-index: 4;
+  width: 30px;
+  height: 30px;
+  padding: 0;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  background: rgba(15, 18, 24, 0.62);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  color: #ffffff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  opacity: 0.86;
+  transition: transform 0.14s ease, background 0.14s ease, color 0.14s ease, opacity 0.14s ease;
+}
+
+.card-bookmark-btn:hover,
+.card-bookmark-btn:focus-visible {
+  opacity: 1;
+  transform: scale(1.06);
+  background: rgba(15, 18, 24, 0.85);
+}
+
+.card-bookmark-btn.is-saved {
+  opacity: 1;
+  background: rgba(26, 115, 232, 0.92);
+  border-color: rgba(255, 255, 255, 0.55);
+  color: #ffffff;
+}
+
+/* Lightweight login prompt toast */
+.hv-login-toast {
+  position: fixed;
+  left: 50%;
+  bottom: calc(24px + env(safe-area-inset-bottom, 0px));
+  transform: translateX(-50%);
+  z-index: 9999;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  max-width: calc(100vw - 24px);
+  padding: 10px 14px;
+  border-radius: 12px;
+  background: rgba(22, 25, 32, 0.94);
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.28);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  font-size: 13px;
+}
+
+.hv-login-toast[hidden] {
+  display: none !important;
+}
+
+.hv-login-toast-msg {
+  line-height: 1.4;
+}
+
+.hv-login-toast-btn {
+  display: inline-flex;
+  align-items: center;
+  padding: 5px 11px;
+  border-radius: 8px;
+  background: #1a73e8;
+  color: #ffffff;
+  font-size: 12.5px;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.hv-login-toast-btn:hover {
+  background: #155ec0;
+}
+
+.hv-login-toast-close {
+  border: 0;
+  background: transparent;
+  color: rgba(255, 255, 255, 0.72);
+  font-size: 18px;
+  line-height: 1;
+  cursor: pointer;
+  padding: 0 2px;
+}
+
+.hv-login-toast-close:hover {
+  color: #ffffff;
+}
+
+@media (max-width: 760px) {
+  .hv-login-toast {
+    bottom: calc(82px + env(safe-area-inset-bottom, 0px));
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}

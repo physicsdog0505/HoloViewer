@@ -899,6 +899,28 @@ function createPlayerCard(index){
   event.stopPropagation();
   focusAudioOnIndex(Number(card.dataset.index));
  });
+ const bookmark=node('button',undefined,'player-bookmark');
+ bookmark.type='button';
+ const vid=String(stream?.videoId||'');
+ bookmark.dataset.bookmarkVideoId=vid;
+ bookmark.dataset.bookmarkIconOnly='1';
+ const isSaved=Boolean(window.HoloUser?.isFavoriteVideo?.(vid));
+ bookmark.classList.toggle('is-saved',isSaved);
+ bookmark.setAttribute('aria-pressed',String(isSaved));
+ const bmLabel=isSaved?'已收藏（點擊取消收藏）':(window.HoloUser?.getState?.().authenticated?'收藏影片':'登入後可收藏影片');
+ bookmark.title=bmLabel;
+ bookmark.setAttribute('aria-label',bmLabel);
+ if(window.HoloUser?.makeBookmarkSvg)bookmark.append(window.HoloUser.makeBookmarkSvg(isSaved));
+ bookmark.addEventListener('click',event=>{
+  event.stopPropagation();
+  const cur=streams[Number(card.dataset.index)]||stream;
+  const curId=String(cur?.videoId||vid);
+  window.HoloUser?.toggleFavoriteVideo?.(curId,{
+   video_title:String(cur?.title||cur?.label||''),
+   channel_id:String(cur?.channelId||''),
+   channel_name:String(cur?.channelName||cur?.channelTitle||'')
+  });
+ });
  const reload=node('button','↻','player-reload');
  reload.type='button';
  reload.title='重新載入此播放器（不影響其他台）';
@@ -950,7 +972,7 @@ function createPlayerCard(index){
  previous.addEventListener('click',event=>{event.stopPropagation();cycleMobileSecondary(-1)});
  next.addEventListener('click',event=>{event.stopPropagation();cycleMobileSecondary(1)});
  pager.append(previous,status,next);
- card.append(label,audioPick,reload,remove,host,subtitleOverlay,pager);
+ card.append(label,audioPick,bookmark,reload,remove,host,subtitleOverlay,pager);
  playerCards[index]=card;
  return card;
 }

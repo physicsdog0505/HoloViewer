@@ -824,6 +824,19 @@ function homeCard(item,container,{collabMap=homeCollabByVideo,history=false}={})
  if(lifecycleBucket!=='unknown'){card.dataset.multiviewId=id;card.setAttribute('aria-selected','false')}
  const thumb=node('div',undefined,'card-thumb');const img=node('img');img.src='https://i.ytimg.com/vi/'+id+'/hq720.jpg';img.alt='';img.loading='lazy';img.decoding='async';const fallbackThumb=()=>{if(img.dataset.thumbFallback==='1')return;img.dataset.thumbFallback='1';img.src='https://i.ytimg.com/vi/'+id+'/mqdefault.jpg'};img.addEventListener('error',fallbackThumb);img.addEventListener('load',()=>{if(img.naturalWidth>0&&img.naturalWidth<=120)fallbackThumb()});thumb.append(img);
  const youTube=node('span','YouTube ↗','youtube-source-link');youTube.role='link';youTube.tabIndex=0;youTube.dataset.youtubeHref='https://www.youtube.com/watch?v='+id;thumb.append(youTube);
+ const bookmark=node('button',undefined,'card-bookmark-btn');bookmark.type='button';bookmark.dataset.bookmarkVideoId=id;bookmark.dataset.bookmarkIconOnly='1';
+ const isSavedVid=Boolean(window.HoloUser?.isFavoriteVideo?.(id));
+ bookmark.classList.toggle('is-saved',isSavedVid);bookmark.setAttribute('aria-pressed',String(isSavedVid));
+ const bmLabel=isSavedVid?'已收藏（點擊取消收藏）':(window.HoloUser?.getState?.().authenticated?'收藏影片':'登入後可收藏影片');
+ bookmark.title=bmLabel;bookmark.setAttribute('aria-label',bmLabel);
+ if(window.HoloUser?.makeBookmarkSvg)bookmark.append(window.HoloUser.makeBookmarkSvg(isSavedVid));
+ bookmark.addEventListener('click',event=>{
+  event.preventDefault();event.stopPropagation();
+  const chTitle=String(item.channel_title||item.channel_name||'');
+  window.HoloUser?.toggleFavoriteVideo?.(id,{video_title:String(item.title||''),channel_id:chId,channel_name:chTitle});
+ });
+ bookmark.addEventListener('dblclick',event=>{event.preventDefault();event.stopPropagation()});
+ thumb.append(bookmark);
  const overlay=node('div',undefined,'thumb-overlay');
  if(!history)overlay.append(node('span',status[0],'thumb-badge '+status[1]));
  if(history&&historySubtitleAvailabilityIds.has(id))overlay.append(node('span','中文字幕','thumb-badge subtitle-ready'));
@@ -847,7 +860,7 @@ function homeCard(item,container,{collabMap=homeCollabByVideo,history=false}={})
   homeSelection();
  }
  card.addEventListener('click',event=>{
-  if(event.target.closest('.stream-collab-entry'))return;
+  if(event.target.closest('.stream-collab-entry,.card-bookmark-btn'))return;
   const source=event.target.closest('[data-youtube-href]');
   if(source){event.preventDefault();event.stopPropagation();window.open(source.dataset.youtubeHref,'_blank','noopener,noreferrer');return}
   event.preventDefault();if(!card.dataset.multiviewId){openStandaloneViewer([id]);return}
@@ -859,7 +872,7 @@ function homeCard(item,container,{collabMap=homeCollabByVideo,history=false}={})
  });
  card.addEventListener('dblclick',event=>{
   if(window.matchMedia('(max-width:760px)').matches)return;
-  if(event.target.closest('.stream-collab-entry,[data-youtube-href]'))return;
+  if(event.target.closest('.stream-collab-entry,[data-youtube-href],.card-bookmark-btn'))return;
   event.preventDefault();
   toggleCardSelection();
   location.href=href;
