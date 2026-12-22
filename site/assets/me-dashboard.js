@@ -335,13 +335,26 @@
   function renderConstellation(channels, state) {
     const container = $("meConstellation");
     container.replaceChildren();
-    const size = 460;
+    const size = 540;
     const cx = size / 2;
     const cy = size / 2;
     const svg = svgEl("svg", { viewBox: `0 0 ${size} ${size}`, role: "img", "aria-label": "Hololive 成員探索星圖" });
 
     const defs = svgEl("defs");
     svg.appendChild(defs);
+
+    // Subtle translucent galaxy nebula clouds (works delicately on both light & dark themes)
+    const neb1 = svgEl("radialGradient", { id: "hv-galaxy-neb1", cx: "36%", cy: "38%", r: "56%" });
+    neb1.appendChild(svgEl("stop", { offset: "0%", "stop-color": "#6366f1", "stop-opacity": "0.11" }));
+    neb1.appendChild(svgEl("stop", { offset: "55%", "stop-color": "#38bdf8", "stop-opacity": "0.04" }));
+    neb1.appendChild(svgEl("stop", { offset: "100%", "stop-color": "#38bdf8", "stop-opacity": "0" }));
+    defs.appendChild(neb1);
+
+    const neb2 = svgEl("radialGradient", { id: "hv-galaxy-neb2", cx: "68%", cy: "64%", r: "52%" });
+    neb2.appendChild(svgEl("stop", { offset: "0%", "stop-color": "#a855f7", "stop-opacity": "0.09" }));
+    neb2.appendChild(svgEl("stop", { offset: "58%", "stop-color": "#3b82f6", "stop-opacity": "0.035" }));
+    neb2.appendChild(svgEl("stop", { offset: "100%", "stop-color": "#3b82f6", "stop-opacity": "0" }));
+    defs.appendChild(neb2);
 
     // Shared pinpoint starlight radial gradient for unexplored stars
     const pinGrad = svgEl("radialGradient", { id: "hv-pin-star-glow" });
@@ -366,42 +379,87 @@
       .sort((a, b) => Number(statByCh.get(b.channel_id).watch_seconds) - Number(statByCh.get(a.channel_id).watch_seconds));
     const unwatched = roster.filter((m) => !statByCh.has(m.channel_id));
 
-    // Studio-Stellar inspired ultra-fine starfield dust & razor-thin astrolabe ticks
+    // Galaxy backdrop: soft nebula clouds, subtle spiral arms & fine stardust
     const bgG = svgEl("g", { class: "me-astrolabe-bg", "aria-hidden": "true" });
+    bgG.appendChild(svgEl("ellipse", {
+      cx: (cx - 24).toFixed(1), cy: (cy - 18).toFixed(1), rx: "235", ry: "165",
+      transform: `rotate(-26 ${cx} ${cy})`,
+      fill: "url(#hv-galaxy-neb1)",
+    }));
+    bgG.appendChild(svgEl("ellipse", {
+      cx: (cx + 28).toFixed(1), cy: (cy + 20).toFixed(1), rx: "215", ry: "145",
+      transform: `rotate(-26 ${cx} ${cy})`,
+      fill: "url(#hv-galaxy-neb2)",
+    }));
+
+    // Two subtle logarithmic galaxy spiral guide wisps
+    for (let arm = 0; arm < 2; arm++) {
+      let d = "";
+      for (let k = 0; k <= 44; k++) {
+        const t = k / 44;
+        const a = arm * Math.PI + t * Math.PI * 1.45 - 0.5;
+        const r = 36 + t * 224;
+        const x = cx + Math.cos(a) * r;
+        const y = cy + Math.sin(a) * r;
+        d += (k === 0 ? "M" : "L") + x.toFixed(1) + " " + y.toFixed(1) + " ";
+      }
+      bgG.appendChild(svgEl("path", {
+        d,
+        fill: "none",
+        stroke: "currentColor",
+        "stroke-opacity": "0.055",
+        "stroke-width": "1.1",
+        "stroke-dasharray": "2 8",
+      }));
+    }
+
     for (let t = 0; t < 12; t++) {
       const a = (t / 12) * Math.PI * 2;
-      const r1 = t % 3 === 0 ? 208 : 212;
-      const r2 = 218;
+      const r1 = t % 3 === 0 ? 254 : 258;
+      const r2 = 264;
       bgG.appendChild(svgEl("line", {
         x1: (cx + Math.cos(a) * r1).toFixed(1),
         y1: (cy + Math.sin(a) * r1).toFixed(1),
         x2: (cx + Math.cos(a) * r2).toFixed(1),
         y2: (cy + Math.sin(a) * r2).toFixed(1),
         stroke: "currentColor",
-        "stroke-opacity": t % 3 === 0 ? "0.26" : "0.12",
+        "stroke-opacity": t % 3 === 0 ? "0.24" : "0.11",
         "stroke-width": t % 3 === 0 ? "0.8" : "0.6",
       }));
     }
-    // Delicate pinpoint background stardust (no chunky shapes)
-    for (let s = 0; s < 42; s++) {
-      const angle = ((s * 137.5) % 360) * (Math.PI / 180);
-      const dist = 42 + ((s * 41) % 182);
-      const sx = cx + Math.cos(angle) * dist;
-      const sy = cy + Math.sin(angle) * dist;
-      const sr = s % 7 === 0 ? 1.25 : (s % 3 === 0 ? 0.85 : 0.55);
+    // Delicate galaxy stardust distributed across the spiral & background
+    for (let s = 0; s < 86; s++) {
+      let sx, sy;
+      if (s < 46) {
+        // Along the 2 spiral arms for genuine galaxy depth
+        const arm = s % 2;
+        const t = (Math.floor(s / 2) + 0.5) / 23;
+        const jitterA = (((s * 37) % 19) - 9) * 0.032;
+        const jitterR = (((s * 53) % 23) - 11) * 2.2;
+        const a = arm * Math.PI + t * Math.PI * 1.45 - 0.5 + jitterA;
+        const r = Math.max(38, Math.min(258, 42 + t * 214 + jitterR));
+        sx = cx + Math.cos(a) * r;
+        sy = cy + Math.sin(a) * r;
+      } else {
+        const angle = ((s * 137.5) % 360) * (Math.PI / 180);
+        const dist = 48 + ((s * 43) % 214);
+        sx = cx + Math.cos(angle) * dist;
+        sy = cy + Math.sin(angle) * dist;
+      }
+      const sr = s % 9 === 0 ? 1.3 : (s % 3 === 0 ? 0.85 : 0.55);
       bgG.appendChild(svgEl("circle", {
         cx: sx.toFixed(1),
         cy: sy.toFixed(1),
         r: String(sr),
         fill: "currentColor",
-        "fill-opacity": (0.14 + (s % 5) * 0.08).toFixed(2),
-        class: s % 6 === 0 ? "me-star-twinkle" : "",
+        "fill-opacity": (0.1 + (s % 5) * 0.075).toFixed(2),
+        class: s % 8 === 0 ? "me-star-twinkle" : "",
       }));
     }
     svg.appendChild(bgG);
 
     // Hairline inner watched orbit rings
-    for (const r of [72, 120]) {
+    for (const r of [74, 124]) {
       svg.appendChild(svgEl("circle", {
         cx, cy, r,
         fill: "none",
@@ -411,7 +469,7 @@
       }));
     }
 
-    // Group unexplored members into 4 debut-era concentric outer rings (earliest -> inner, newest -> outer)
+    // Group unexplored members into 4 debut-era concentric outer rings with wider spacing
     function debutTierIndex(m) {
       const yr = Number(String(m.debut_date || "").slice(0, 4));
       if (!Number.isFinite(yr) || yr <= 0) return 3;
@@ -422,10 +480,10 @@
     }
 
     const outerRings = [
-      { r: 150, speedClass: "me-orbit-ring-1", members: [] },
-      { r: 169, speedClass: "me-orbit-ring-2", members: [] },
-      { r: 188, speedClass: "me-orbit-ring-3", members: [] },
-      { r: 207, speedClass: "me-orbit-ring-4", members: [] },
+      { r: 166, speedClass: "me-orbit-ring-1", members: [] },
+      { r: 194, speedClass: "me-orbit-ring-2", members: [] },
+      { r: 222, speedClass: "me-orbit-ring-3", members: [] },
+      { r: 250, speedClass: "me-orbit-ring-4", members: [] },
     ];
     for (const m of unwatched) {
       outerRings[debutTierIndex(m)].members.push(m);
@@ -500,11 +558,11 @@
 
     innerRing1.forEach((m, i) => {
       const a = (i / Math.max(1, innerRing1.length)) * Math.PI * 2 - Math.PI / 2 + 0.25;
-      placedInner.push({ m, rankIdx: i + 1, x: cx + Math.cos(a) * 72, y: cy + Math.sin(a) * 72, ring: 1 });
+      placedInner.push({ m, rankIdx: i + 1, x: cx + Math.cos(a) * 74, y: cy + Math.sin(a) * 74, ring: 1 });
     });
     innerRing2.forEach((m, i) => {
       const a = (i / Math.max(1, innerRing2.length)) * Math.PI * 2 - Math.PI / 2 + 0.75;
-      placedInner.push({ m, rankIdx: i + 1 + innerRing1.length, x: cx + Math.cos(a) * 120, y: cy + Math.sin(a) * 120, ring: 2 });
+      placedInner.push({ m, rankIdx: i + 1 + innerRing1.length, x: cx + Math.cos(a) * 124, y: cy + Math.sin(a) * 124, ring: 2 });
     });
 
     // Razor-thin constellation filaments linking primary star -> ring 1 -> ring 2
@@ -689,20 +747,6 @@
     if (watched.length > 0) {
       drawWatchedStar(watched[0], 0, cx, cy, svg);
     }
-
-    // Localized telescope hover magnification anchored to cursor region
-    svg.addEventListener("pointermove", (ev) => {
-      if (ev.pointerType === "touch") return;
-      const rect = container.getBoundingClientRect();
-      if (!rect.width || !rect.height) return;
-      const px = Math.max(8, Math.min(92, ((ev.clientX - rect.left) / rect.width) * 100));
-      const py = Math.max(8, Math.min(92, ((ev.clientY - rect.top) / rect.height) * 100));
-      svg.style.transformOrigin = `${px.toFixed(1)}% ${py.toFixed(1)}%`;
-      svg.classList.add("is-zoomed");
-    });
-    svg.addEventListener("pointerleave", () => {
-      svg.classList.remove("is-zoomed");
-    });
 
     container.appendChild(svg);
     if (watched.length > 0) {

@@ -1040,12 +1040,6 @@ html.dark .me-danger-btn {
   display: block;
   width: 100%;
   height: auto;
-  transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1);
-  will-change: transform;
-}
-
-.me-constellation svg.is-zoomed {
-  transform: scale(1.28);
 }
 
 .me-constellation .bubble-node {
@@ -1057,7 +1051,7 @@ html.dark .me-danger-btn {
 }
 
 .me-constellation .me-orbit-group {
-  transform-origin: 230px 230px;
+  transform-origin: 270px 270px;
   animation: meOrbitSpin 130s linear infinite;
 }
 
