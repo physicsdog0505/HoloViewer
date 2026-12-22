@@ -115,21 +115,7 @@
         "Suzuna Tsuzuri"
       ],
       "version_note": "演唱中因感動落淚",
-      "clips": [
-        {
-          "clip_video_id": "tiQQrwyS4xI",
-          "title": "【手描き】逃げるサボテン先輩、追うありえん後輩 [ 綺々羅々ヴィヴィ/鈴鳴つづり | ホロライブ] Cactus-Senpai as Runner and Arien-Kohai as Chaser",
-          "channel_name": "ぽんでゆす | pondeyusu",
-          "published_at": null,
-          "duration_seconds": 114,
-          "source_start_seconds": 3440,
-          "attach_type": "track",
-          "track_index": 6,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     }
   ],
   "talk_chapters": [
@@ -166,7 +152,21 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "tiQQrwyS4xI",
+      "title": "【手描き】逃げるサボテン先輩、追うありえん後輩 [ 綺々羅々ヴィヴィ/鈴鳴つづり | ホロライブ] Cactus-Senpai as Runner and Arien-Kohai as Chaser",
+      "channel_name": "ぽんでゆす | pondeyusu",
+      "published_at": null,
+      "duration_seconds": 114,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-NQcMkTvmo",
   "source_generated_at": ""
 }

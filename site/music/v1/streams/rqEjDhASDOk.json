@@ -51,21 +51,7 @@
         "Kureiji Ollie"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "eSyxarhv4mo",
-          "title": "完全ダイジェスト!ホロライブインドネシア1周年記念カラオケ歌枠リレー配信まとめ【ホロライブID切り抜き/オリー/レイネ/イオフィ/ムーナ/アーニャ/リス/日本語翻訳】",
-          "channel_name": "ホロライブ翻訳切り抜き忍者",
-          "published_at": null,
-          "duration_seconds": 963,
-          "source_start_seconds": 700,
-          "attach_type": "track",
-          "track_index": 2,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 3,
@@ -112,19 +98,6 @@
           "needs_gemini_match": false
         },
         {
-          "clip_video_id": "b8qZbnSmLZs",
-          "title": "【Kureiji Ollie】 Ollie sing 今宵はHalloween Night【#365hariholoID】",
-          "channel_name": "Avla Ch",
-          "published_at": null,
-          "duration_seconds": 214,
-          "source_start_seconds": 1310,
-          "attach_type": "track",
-          "track_index": 4,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
           "clip_video_id": "lPtfekitbQU",
           "title": "【Kureiji Ollie】 Ollie sing ID:Entity Voices 【#365hariholoID】",
           "channel_name": "Avla Ch",
@@ -159,6 +132,32 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "eSyxarhv4mo",
+      "title": "完全ダイジェスト!ホロライブインドネシア1周年記念カラオケ歌枠リレー配信まとめ【ホロライブID切り抜き/オリー/レイネ/イオフィ/ムーナ/アーニャ/リス/日本語翻訳】",
+      "channel_name": "ホロライブ翻訳切り抜き忍者",
+      "published_at": null,
+      "duration_seconds": 963,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "b8qZbnSmLZs",
+      "title": "【Kureiji Ollie】 Ollie sing 今宵はHalloween Night【#365hariholoID】",
+      "channel_name": "Avla Ch",
+      "published_at": null,
+      "duration_seconds": 214,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "3JlZBmJOPzI",
       "title": "[Hololive/Karaoke] Ollie - 今宵はHalloween Night! (HoloID Birthday)",

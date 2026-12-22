@@ -99,21 +99,7 @@
         "Aki Rosenthal"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "QaeEYu6iItc",
-          "title": "不知不覺已經過去四年了,AKI今年終於迎來了新衣服,你各位趕快去投稿新衣猜想圖啊!AKI：我太興奮不小心把東西弄倒啦!【アキロゼ/AkiRose/亞綺羅森】【HOLOLIVE中文】",
-          "channel_name": "【時坂】高性能ロボ子烤肉店【復健模式】",
-          "published_at": null,
-          "duration_seconds": 105,
-          "source_start_seconds": 2241,
-          "attach_type": "track",
-          "track_index": 5,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 6,
@@ -222,7 +208,21 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "QaeEYu6iItc",
+      "title": "不知不覺已經過去四年了,AKI今年終於迎來了新衣服,你各位趕快去投稿新衣猜想圖啊!AKI：我太興奮不小心把東西弄倒啦!【アキロゼ/AkiRose/亞綺羅森】【HOLOLIVE中文】",
+      "channel_name": "【時坂】高性能ロボ子烤肉店【復健模式】",
+      "published_at": null,
+      "duration_seconds": 105,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "EqspF6VTp58",
   "source_generated_at": ""
 }

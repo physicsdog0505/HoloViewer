@@ -515,34 +515,7 @@
         "夏色まつり"
       ],
       "version_note": "達成150萬訂閱",
-      "clips": [
-        {
-          "clip_video_id": "Hjao2ty_jFs",
-          "title": "Matsuri tries a \"gap moe\" appeal【Eng Sub】【Hololive/Natsuiro Matsuri】",
-          "channel_name": "soranodays",
-          "published_at": null,
-          "duration_seconds": 339,
-          "source_start_seconds": 13718,
-          "attach_type": "track",
-          "track_index": 31,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "_ZVphAbP_YE",
-          "title": "ホロの収益に対して自分の存在が損害なのではというまさかの可能性に気づく夏色まつり【ホロライブ/ホロライブ切り抜き】【ホロライブ/ホロライブ切り抜き】",
-          "channel_name": "ホロライブの部屋【切り抜きch】",
-          "published_at": null,
-          "duration_seconds": 345,
-          "source_start_seconds": 13718,
-          "attach_type": "track",
-          "track_index": 31,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 32,
@@ -587,7 +560,34 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "Hjao2ty_jFs",
+      "title": "Matsuri tries a \"gap moe\" appeal【Eng Sub】【Hololive/Natsuiro Matsuri】",
+      "channel_name": "soranodays",
+      "published_at": null,
+      "duration_seconds": 339,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "_ZVphAbP_YE",
+      "title": "ホロの収益に対して自分の存在が損害なのではというまさかの可能性に気づく夏色まつり【ホロライブ/ホロライブ切り抜き】【ホロライブ/ホロライブ切り抜き】",
+      "channel_name": "ホロライブの部屋【切り抜きch】",
+      "published_at": null,
+      "duration_seconds": 345,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "ZunoqvjsyKQ",
   "source_generated_at": ""
 }

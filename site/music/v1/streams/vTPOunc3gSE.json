@@ -195,47 +195,7 @@
         "Shiranui Flare"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "Hq8wnCVQUBc",
-          "title": "Miko Feels Moved & Shares Nostalgic Memories of Flare After Seeing Flare Reach 1 Million [Hololive]",
-          "channel_name": "HoloLover",
-          "published_at": null,
-          "duration_seconds": 289,
-          "source_start_seconds": 3091,
-          "attach_type": "track",
-          "track_index": 11,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "PThJOGkviqk",
-          "title": "Flare Teared Up After Reaching 1 Million Subscribers【Hololive | Eng Sub】",
-          "channel_name": "OtakMori Clips",
-          "published_at": null,
-          "duration_seconds": 97,
-          "source_start_seconds": 3091,
-          "attach_type": "track",
-          "track_index": 11,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "fsg7G1maI7o",
-          "title": "火建全體一同為社長獻上祝福!因阿火達到百萬訂閱流下開心淚水的MIKO【櫻巫女/さくらみこ】【ホロライブ切り抜き】【HOLOLIVE中文】",
-          "channel_name": "Teru ch. 大島輝【翻訳切り抜き】",
-          "published_at": null,
-          "duration_seconds": 225,
-          "source_start_seconds": 3091,
-          "attach_type": "track",
-          "track_index": 11,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 12,
@@ -321,6 +281,45 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "Hq8wnCVQUBc",
+      "title": "Miko Feels Moved & Shares Nostalgic Memories of Flare After Seeing Flare Reach 1 Million [Hololive]",
+      "channel_name": "HoloLover",
+      "published_at": null,
+      "duration_seconds": 289,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "PThJOGkviqk",
+      "title": "Flare Teared Up After Reaching 1 Million Subscribers【Hololive | Eng Sub】",
+      "channel_name": "OtakMori Clips",
+      "published_at": null,
+      "duration_seconds": 97,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "fsg7G1maI7o",
+      "title": "火建全體一同為社長獻上祝福!因阿火達到百萬訂閱流下開心淚水的MIKO【櫻巫女/さくらみこ】【ホロライブ切り抜き】【HOLOLIVE中文】",
+      "channel_name": "Teru ch. 大島輝【翻訳切り抜き】",
+      "published_at": null,
+      "duration_seconds": 225,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "-X9hayzQc8k",
       "title": "Flare hit 1 million subscribers and cried【EN&JPsubtitles】",

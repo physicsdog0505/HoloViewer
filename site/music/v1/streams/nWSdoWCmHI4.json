@@ -188,21 +188,7 @@
         "Mori Calliope"
       ],
       "version_note": "Lo-Fi ver.",
-      "clips": [
-        {
-          "clip_video_id": "bn2_qwM4rYs",
-          "title": "𝐃𝐞𝐚𝐝𝐛𝐞𝐚𝐭𝐬 𝐰𝐚𝐧𝐭 𝐭𝐨 𝐛𝐮𝐲 𝐂𝐚𝐥𝐥𝐢𝐨𝐩𝐞 𝐌𝐞𝐫𝐜𝐡 𝐀𝐬𝐤𝐢𝐧𝐠 𝐃𝐚𝐝 𝐂𝐫𝐞𝐝𝐢𝐭 𝐂𝐚𝐫𝐝",
-          "channel_name": "Clozt Hololive Clips Compilations",
-          "published_at": null,
-          "duration_seconds": 50,
-          "source_start_seconds": 3660,
-          "attach_type": "track",
-          "track_index": 8,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 9,
@@ -328,6 +314,19 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "bn2_qwM4rYs",
+      "title": "𝐃𝐞𝐚𝐝𝐛𝐞𝐚𝐭𝐬 𝐰𝐚𝐧𝐭 𝐭𝐨 𝐛𝐮𝐲 𝐂𝐚𝐥𝐥𝐢𝐨𝐩𝐞 𝐌𝐞𝐫𝐜𝐡 𝐀𝐬𝐤𝐢𝐧𝐠 𝐃𝐚𝐝 𝐂𝐫𝐞𝐝𝐢𝐭 𝐂𝐚𝐫𝐝",
+      "channel_name": "Clozt Hololive Clips Compilations",
+      "published_at": null,
+      "duration_seconds": 50,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "08zn8O9A17k",
       "title": "ホロスターズENデビューを控えて森カリオペから真面目なお願い",

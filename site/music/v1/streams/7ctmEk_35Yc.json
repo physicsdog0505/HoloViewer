@@ -200,60 +200,7 @@
         "Sakura Miko"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "ASVSVJ-u3yQ",
-          "title": "今日も元気にこよクロ解散!?【ホロライブ切り抜き/】#shorts",
-          "channel_name": "ホロロ",
-          "published_at": null,
-          "duration_seconds": 60,
-          "source_start_seconds": 2548,
-          "attach_type": "track",
-          "track_index": 10,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "L5_-KSAuqpI",
-          "title": "Koyori's Hips Doesn't Lie (Hololive)",
-          "channel_name": "Whatopia",
-          "published_at": null,
-          "duration_seconds": 8,
-          "source_start_seconds": 2548,
-          "attach_type": "track",
-          "track_index": 10,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "Tuz97_oo1x8",
-          "title": "Emo scenes after the live show and a message from Koyori.【Hololive/HoloX/English subtitles】",
-          "channel_name": "Hololover 切り抜き(Hololive Clips)",
-          "published_at": null,
-          "duration_seconds": 219,
-          "source_start_seconds": 2548,
-          "attach_type": "track",
-          "track_index": 10,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "ua_NfHFqUNk",
-          "title": "ホロプロ並べてみた 3Dライブ編 Part2【ホロライブ/ホロスターズ切り抜き】",
-          "channel_name": "Sammy-ホロプロ切り抜き",
-          "published_at": null,
-          "duration_seconds": 463,
-          "source_start_seconds": 2548,
-          "attach_type": "track",
-          "track_index": 10,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 11,
@@ -316,6 +263,58 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "ASVSVJ-u3yQ",
+      "title": "今日も元気にこよクロ解散!?【ホロライブ切り抜き/】#shorts",
+      "channel_name": "ホロロ",
+      "published_at": null,
+      "duration_seconds": 60,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "L5_-KSAuqpI",
+      "title": "Koyori's Hips Doesn't Lie (Hololive)",
+      "channel_name": "Whatopia",
+      "published_at": null,
+      "duration_seconds": 8,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Tuz97_oo1x8",
+      "title": "Emo scenes after the live show and a message from Koyori.【Hololive/HoloX/English subtitles】",
+      "channel_name": "Hololover 切り抜き(Hololive Clips)",
+      "published_at": null,
+      "duration_seconds": 219,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ua_NfHFqUNk",
+      "title": "ホロプロ並べてみた 3Dライブ編 Part2【ホロライブ/ホロスターズ切り抜き】",
+      "channel_name": "Sammy-ホロプロ切り抜き",
+      "published_at": null,
+      "duration_seconds": 463,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "-FbsXZfQx88",
       "title": "Koyori asking Towa we are best friend in her 3D birthday stream",

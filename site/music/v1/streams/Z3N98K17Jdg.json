@@ -202,21 +202,7 @@
       "original_artist": "不知火フレア",
       "singers": [],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "rhskMHNl6Ck",
-          "title": "Shiranui Flare's Husky Voice【Hololive/不知火フレア】",
-          "channel_name": "MofuZilla Translation",
-          "published_at": null,
-          "duration_seconds": 48,
-          "source_start_seconds": 7071,
-          "attach_type": "track",
-          "track_index": 12,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 13,
@@ -336,6 +322,19 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "rhskMHNl6Ck",
+      "title": "Shiranui Flare's Husky Voice【Hololive/不知火フレア】",
+      "channel_name": "MofuZilla Translation",
+      "published_at": null,
+      "duration_seconds": 48,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "0vmGoBHZntI",
       "title": "全てを理解したフレア【宝鐘マリン,不知火フレア/切り抜き】",

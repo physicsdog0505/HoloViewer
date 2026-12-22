@@ -211,73 +211,7 @@
         "Shiranui Flare"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "9kaM0FbVkDU",
-          "title": "【不知火フレア生誕祭2026 】ポップンの筐体を撤収されて膝から崩れ落ちるフレアちゃんw【不知火フレア/ホロライブ/ホロライブ切り抜き】",
-          "channel_name": "しゃぼんへっど【ホロライブ切り抜き】",
-          "published_at": null,
-          "duration_seconds": 30,
-          "source_start_seconds": 4176,
-          "attach_type": "track",
-          "track_index": 11,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "OypbiIyh-C8",
-          "title": "【ホロライブ切り抜き】フレアの生誕祭ライブで懐かしい気持ちになり、ポップン再開したくなったと語るアキロゼ【不知火フレア】",
-          "channel_name": "初風",
-          "published_at": null,
-          "duration_seconds": 128,
-          "source_start_seconds": 4176,
-          "attach_type": "track",
-          "track_index": 11,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "Vz2QElqahSw",
-          "title": "居然在生日LIVE上打音遊機台!! 以Vtuber來說很少見吧~ 阿火其實蠻厲害的耶!【不知火フレア/不知火芙蕾雅】",
-          "channel_name": "星火(セイカ) Clip",
-          "published_at": null,
-          "duration_seconds": 241,
-          "source_start_seconds": 4176,
-          "attach_type": "track",
-          "track_index": 11,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "fwsYg3qkorU",
-          "title": "【ホロライブ切り抜き】楽しくポップンをプレイした後に運営さんに筐体を没収されて膝から崩れ落ちたフレアちゃんw【不知火フレア】",
-          "channel_name": "初風",
-          "published_at": null,
-          "duration_seconds": 74,
-          "source_start_seconds": 4176,
-          "attach_type": "track",
-          "track_index": 11,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "jEsJ93dy05o",
-          "title": "【ホロライブ切り抜き】裏でもずっとポップンの練習をしてたフレアちゃんの話をするちょこ先生【癒月ちょこ 不知火フレア】",
-          "channel_name": "初風",
-          "published_at": null,
-          "duration_seconds": 105,
-          "source_start_seconds": 4176,
-          "attach_type": "track",
-          "track_index": 11,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     }
   ],
   "talk_chapters": [
@@ -315,6 +249,71 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "9kaM0FbVkDU",
+      "title": "【不知火フレア生誕祭2026 】ポップンの筐体を撤収されて膝から崩れ落ちるフレアちゃんw【不知火フレア/ホロライブ/ホロライブ切り抜き】",
+      "channel_name": "しゃぼんへっど【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 30,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "OypbiIyh-C8",
+      "title": "【ホロライブ切り抜き】フレアの生誕祭ライブで懐かしい気持ちになり、ポップン再開したくなったと語るアキロゼ【不知火フレア】",
+      "channel_name": "初風",
+      "published_at": null,
+      "duration_seconds": 128,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Vz2QElqahSw",
+      "title": "居然在生日LIVE上打音遊機台!! 以Vtuber來說很少見吧~ 阿火其實蠻厲害的耶!【不知火フレア/不知火芙蕾雅】",
+      "channel_name": "星火(セイカ) Clip",
+      "published_at": null,
+      "duration_seconds": 241,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "fwsYg3qkorU",
+      "title": "【ホロライブ切り抜き】楽しくポップンをプレイした後に運営さんに筐体を没収されて膝から崩れ落ちたフレアちゃんw【不知火フレア】",
+      "channel_name": "初風",
+      "published_at": null,
+      "duration_seconds": 74,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "jEsJ93dy05o",
+      "title": "【ホロライブ切り抜き】裏でもずっとポップンの練習をしてたフレアちゃんの話をするちょこ先生【癒月ちょこ 不知火フレア】",
+      "channel_name": "初風",
+      "published_at": null,
+      "duration_seconds": 105,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "6qn3FucQQmY",
       "title": "【ENG Subs】Hololive Literally Built An Arcade Machine in 3D for Flare (Hololive)",

@@ -81,34 +81,7 @@
         "Himemori Luna"
       ],
       "version_note": "Restarted mid-song",
-      "clips": [
-        {
-          "clip_video_id": "PWlOAp7uEVE",
-          "title": "姫森ルーナの「くれにゃい(紅-X japan)」3重奏",
-          "channel_name": "ドラレコ速報",
-          "published_at": null,
-          "duration_seconds": 355,
-          "source_start_seconds": 1884,
-          "attach_type": "track",
-          "track_index": 3,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "vW-iLmhYncM",
-          "title": "姫森ルーナ 紅 原唱 X japan Hololive",
-          "channel_name": "PT烤肉",
-          "published_at": null,
-          "duration_seconds": 381,
-          "source_start_seconds": 1884,
-          "attach_type": "track",
-          "track_index": 3,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 4,
@@ -162,6 +135,32 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "PWlOAp7uEVE",
+      "title": "姫森ルーナの「くれにゃい(紅-X japan)」3重奏",
+      "channel_name": "ドラレコ速報",
+      "published_at": null,
+      "duration_seconds": 355,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "vW-iLmhYncM",
+      "title": "姫森ルーナ 紅 原唱 X japan Hololive",
+      "channel_name": "PT烤肉",
+      "published_at": null,
+      "duration_seconds": 381,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "A5vDgMjJ7Jk",
       "title": "ルーナ姫の歌とエレクトーンを合わせてみた【姫森ルーナ/ホロライブ切り抜き】",

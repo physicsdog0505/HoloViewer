@@ -99,21 +99,7 @@
         "Nekomata Okayu"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "HsAnc5GZ1L4",
-          "title": "【10/16】ホロライブの昨日の見所まとめてみました【桃鈴ねね・大空スバル・星街すいせい・猫又おかゆ・獅白ぼたん・雪花ラミィ・アキロゼ・角巻わため・不知火フレア・夏色まつり/ホロライブ切り抜き】",
-          "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
-          "published_at": null,
-          "duration_seconds": 768,
-          "source_start_seconds": 1644,
-          "attach_type": "track",
-          "track_index": 5,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 6,
@@ -166,7 +152,21 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "HsAnc5GZ1L4",
+      "title": "【10/16】ホロライブの昨日の見所まとめてみました【桃鈴ねね・大空スバル・星街すいせい・猫又おかゆ・獅白ぼたん・雪花ラミィ・アキロゼ・角巻わため・不知火フレア・夏色まつり/ホロライブ切り抜き】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 768,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "EfV2XqAdCCU",
   "source_generated_at": ""
 }

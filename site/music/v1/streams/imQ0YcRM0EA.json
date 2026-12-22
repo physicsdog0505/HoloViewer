@@ -193,34 +193,7 @@
         "Nekomata Okayu"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "UW4Qlsj2hcI",
-          "title": "戌神ころねが完全復活してとっても嬉しい猫又おかゆ【猫又おかゆ/ホロライブ切り抜き】",
-          "channel_name": "たっくる【ズバッと切り抜き!猫又おかゆch 】",
-          "published_at": null,
-          "duration_seconds": 89,
-          "source_start_seconds": 3438,
-          "attach_type": "track",
-          "track_index": 10,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "bfR_eSjvdkA",
-          "title": "図らずとも心がシンクロしてしまうおかころがてぇてぇ【猫又おかゆ・戌神ころね/ホロライブ切り抜き】",
-          "channel_name": "R A",
-          "published_at": null,
-          "duration_seconds": 257,
-          "source_start_seconds": 3438,
-          "attach_type": "track",
-          "track_index": 10,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     }
   ],
   "talk_chapters": [
@@ -242,6 +215,32 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "UW4Qlsj2hcI",
+      "title": "戌神ころねが完全復活してとっても嬉しい猫又おかゆ【猫又おかゆ/ホロライブ切り抜き】",
+      "channel_name": "たっくる【ズバッと切り抜き!猫又おかゆch 】",
+      "published_at": null,
+      "duration_seconds": 89,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "bfR_eSjvdkA",
+      "title": "図らずとも心がシンクロしてしまうおかころがてぇてぇ【猫又おかゆ・戌神ころね/ホロライブ切り抜き】",
+      "channel_name": "R A",
+      "published_at": null,
+      "duration_seconds": 257,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "4K98EejgcLg",
       "title": "OkaKoro: Singing Stream Relay",

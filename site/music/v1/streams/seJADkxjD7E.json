@@ -180,21 +180,7 @@
         "Ookami Mio"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "pRq6P4vAVpQ",
-          "title": "金コイ凸待ちをした結果、石しゃと幻のポルカに1時間ちょいで金コイゲットのフブさんにビビるみこち これ好きまとめ【さくらみこ/白上フブキ/大神ミオ/切り抜き】",
-          "channel_name": "ホロライブノート",
-          "published_at": null,
-          "duration_seconds": 912,
-          "source_start_seconds": 4933,
-          "attach_type": "track",
-          "track_index": 10,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     }
   ],
   "talk_chapters": [
@@ -239,7 +225,21 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "pRq6P4vAVpQ",
+      "title": "金コイ凸待ちをした結果、石しゃと幻のポルカに1時間ちょいで金コイゲットのフブさんにビビるみこち これ好きまとめ【さくらみこ/白上フブキ/大神ミオ/切り抜き】",
+      "channel_name": "ホロライブノート",
+      "published_at": null,
+      "duration_seconds": 912,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "seJADkxjD7E",
   "source_generated_at": ""
 }

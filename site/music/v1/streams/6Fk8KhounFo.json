@@ -71,21 +71,7 @@
         "Todoroki Hajime"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "u5RGLNMmDho",
-          "title": "[HOLOLIVE] Another Holomem Failed The Hajime Listening Test [ Robocosan / Todoroki Hajime ]",
-          "channel_name": "Jinyas Zero",
-          "published_at": null,
-          "duration_seconds": 215,
-          "source_start_seconds": 1509,
-          "attach_type": "track",
-          "track_index": 3,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 4,
@@ -198,6 +184,19 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "u5RGLNMmDho",
+      "title": "[HOLOLIVE] Another Holomem Failed The Hajime Listening Test [ Robocosan / Todoroki Hajime ]",
+      "channel_name": "Jinyas Zero",
+      "published_at": null,
+      "duration_seconds": 215,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "GayfOrsj140",
       "title": "ロボ子さんの事を「てくてぃ〜赤ちゃん」と呼ぶばんちょー【手描き/轟はじめ/ロボ子さん/ホロライブ切り抜き】",

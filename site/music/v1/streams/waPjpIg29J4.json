@@ -114,34 +114,7 @@
         "Ouro Kronii"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "5oucsu7iORo",
-          "title": "Kronii Accidentally Shows Her Browser Tab, Chat:",
-          "channel_name": "HoloSimper Ch.",
-          "published_at": null,
-          "duration_seconds": 101,
-          "source_start_seconds": 1338,
-          "attach_type": "track",
-          "track_index": 4,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "u_2nYHsQqAw",
-          "title": "Subaru's ENGLISH is so good and adorable",
-          "channel_name": "Ninja Zombie ch",
-          "published_at": null,
-          "duration_seconds": 282,
-          "source_start_seconds": 1338,
-          "attach_type": "track",
-          "track_index": 4,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 5,
@@ -204,34 +177,7 @@
         "Ouro Kronii"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "W9nk83WDG58",
-          "title": "Kronii won't ever beat the PETPLAY Allegations ever again... #kroniisekai",
-          "channel_name": "Sena Clips -【HoloEN Bloodraven & Friends】",
-          "published_at": null,
-          "duration_seconds": 339,
-          "source_start_seconds": 2008,
-          "attach_type": "track",
-          "track_index": 7,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "eLUyU15nB5A",
-          "title": "CCGG Still Bullied Kronii On Pure Instinct Even In Isekai",
-          "channel_name": "Chaser Clips 【HoloEN Justice English Sub】",
-          "published_at": null,
-          "duration_seconds": 245,
-          "source_start_seconds": 2008,
-          "attach_type": "track",
-          "track_index": 7,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 8,
@@ -310,6 +256,58 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "5oucsu7iORo",
+      "title": "Kronii Accidentally Shows Her Browser Tab, Chat:",
+      "channel_name": "HoloSimper Ch.",
+      "published_at": null,
+      "duration_seconds": 101,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "u_2nYHsQqAw",
+      "title": "Subaru's ENGLISH is so good and adorable",
+      "channel_name": "Ninja Zombie ch",
+      "published_at": null,
+      "duration_seconds": 282,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "W9nk83WDG58",
+      "title": "Kronii won't ever beat the PETPLAY Allegations ever again... #kroniisekai",
+      "channel_name": "Sena Clips -【HoloEN Bloodraven & Friends】",
+      "published_at": null,
+      "duration_seconds": 339,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "eLUyU15nB5A",
+      "title": "CCGG Still Bullied Kronii On Pure Instinct Even In Isekai",
+      "channel_name": "Chaser Clips 【HoloEN Justice English Sub】",
+      "published_at": null,
+      "duration_seconds": 245,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "2A4JnzbwAF8",
       "title": "The Warden of Time Can't Escape Truck-kun |  『Hololive』",

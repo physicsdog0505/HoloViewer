@@ -228,60 +228,7 @@
         "Isaki Riona"
       ],
       "version_note": "含 5 段連續舞蹈組曲演出",
-      "clips": [
-        {
-          "clip_video_id": "aFhjWPv_6aI",
-          "title": "莉歐娜的地板舞真的太好看了吧 #hololive #hololive精華 #vtuber中文 #hololive中文 #響咲莉歐娜",
-          "channel_name": "ふみ / Fumi",
-          "published_at": null,
-          "duration_seconds": 27,
-          "source_start_seconds": 3022,
-          "attach_type": "track",
-          "track_index": 11,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "eSU4xy1We6k",
-          "title": "Riona Took Pekora's Words About Her Dance To Heart【Hololive】",
-          "channel_name": "Pekora Clips",
-          "published_at": null,
-          "duration_seconds": 131,
-          "source_start_seconds": 3022,
-          "attach_type": "track",
-          "track_index": 11,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "lL5ZoVio-uI",
-          "title": "【Riona生日Live】直播上笑虎談著昨天莉歐娜Live的感想,以及合唱,還有未釋出的幕後照!?【虎金妃笑虎/響咲莉歐娜/hololive中文翻譯】",
-          "channel_name": "響咲小姐讓人想笑",
-          "published_at": null,
-          "duration_seconds": 634,
-          "source_start_seconds": 3022,
-          "attach_type": "track",
-          "track_index": 11,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "wbAOwDBzwmU",
-          "title": "【5月29日】ホロライブ草コメントランキング TOP9 Hololive funny moments ※ネタバレあり",
-          "channel_name": "ホロライブの草コメ",
-          "published_at": null,
-          "duration_seconds": 553,
-          "source_start_seconds": 3022,
-          "attach_type": "track",
-          "track_index": 11,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 12,
@@ -297,21 +244,7 @@
         "Isaki Riona"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "FLvgclbOhhI",
-          "title": "5/29 草コメント数ランキング第1位 #響咲リオナ 0時間32分ごろ",
-          "channel_name": "ホロライブの草コメ",
-          "published_at": null,
-          "duration_seconds": 60,
-          "source_start_seconds": 3201,
-          "attach_type": "track",
-          "track_index": 12,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     }
   ],
   "talk_chapters": [
@@ -341,6 +274,71 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "aFhjWPv_6aI",
+      "title": "莉歐娜的地板舞真的太好看了吧 #hololive #hololive精華 #vtuber中文 #hololive中文 #響咲莉歐娜",
+      "channel_name": "ふみ / Fumi",
+      "published_at": null,
+      "duration_seconds": 27,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "eSU4xy1We6k",
+      "title": "Riona Took Pekora's Words About Her Dance To Heart【Hololive】",
+      "channel_name": "Pekora Clips",
+      "published_at": null,
+      "duration_seconds": 131,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "lL5ZoVio-uI",
+      "title": "【Riona生日Live】直播上笑虎談著昨天莉歐娜Live的感想,以及合唱,還有未釋出的幕後照!?【虎金妃笑虎/響咲莉歐娜/hololive中文翻譯】",
+      "channel_name": "響咲小姐讓人想笑",
+      "published_at": null,
+      "duration_seconds": 634,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "wbAOwDBzwmU",
+      "title": "【5月29日】ホロライブ草コメントランキング TOP9 Hololive funny moments ※ネタバレあり",
+      "channel_name": "ホロライブの草コメ",
+      "published_at": null,
+      "duration_seconds": 553,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "FLvgclbOhhI",
+      "title": "5/29 草コメント数ランキング第1位 #響咲リオナ 0時間32分ごろ",
+      "channel_name": "ホロライブの草コメ",
+      "published_at": null,
+      "duration_seconds": 60,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "7GgM8U6Agno",
       "title": "ちはの事､だ~い好きだもんね♪【ホロライブDEV IS/FLOW GLOW/虎金妃笑虎/切り抜き】",

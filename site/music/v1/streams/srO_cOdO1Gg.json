@@ -179,21 +179,7 @@
         "Tsunomaki Watame"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "Xrg2PC8ZO0E",
-          "title": "Watame Caught Calliope Saying Bad Word During Her Jump King Stream 【ENG Sub/Hololive】",
-          "channel_name": "Vtube Tengoku",
-          "published_at": null,
-          "duration_seconds": 112,
-          "source_start_seconds": 5136,
-          "attach_type": "track",
-          "track_index": 10,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 11,
@@ -303,6 +289,19 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "Xrg2PC8ZO0E",
+      "title": "Watame Caught Calliope Saying Bad Word During Her Jump King Stream 【ENG Sub/Hololive】",
+      "channel_name": "Vtube Tengoku",
+      "published_at": null,
+      "duration_seconds": 112,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "4z_yEZVYwRA",
       "title": "【中日字幕】あくあ色ぱれっと【角巻わため/角卷綿芽/Tsunomaki Watame/ホロライブ/Hololive】【Vtuber 中文翻譯】",

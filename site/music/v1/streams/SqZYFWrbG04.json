@@ -125,21 +125,7 @@
         "響咲リオナ"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "dtZDA6UwmIE",
-          "title": "【歌詞付き】おもかげ(produced by Vaundy)・milet×Aimer×幾田りら【響咲リオナ/歌枠(2025/1/6)】",
-          "channel_name": "hololive Singing Stream Clipping",
-          "published_at": null,
-          "duration_seconds": 196,
-          "source_start_seconds": 1552,
-          "attach_type": "track",
-          "track_index": 4,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 5,
@@ -303,6 +289,19 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "dtZDA6UwmIE",
+      "title": "【歌詞付き】おもかげ(produced by Vaundy)・milet×Aimer×幾田りら【響咲リオナ/歌枠(2025/1/6)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 196,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "30gr3GS53tY",
       "title": "【歌詞付き】側にいて(Soba ni ite)・阿部真央(Abe Mao)【響咲リオナ/歌枠(2025/1/6)】",

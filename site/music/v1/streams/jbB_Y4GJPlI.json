@@ -95,19 +95,6 @@
           "needs_gemini_match": false
         },
         {
-          "clip_video_id": "FdcMOeiojUQ",
-          "title": "之前沒什麼交流 ! 加入火建之後跟彗醬的距離縮短了 ! 感情也變好了 !【白銀ノエル/星街すいせい】",
-          "channel_name": "星火(セイカ) Clip",
-          "published_at": null,
-          "duration_seconds": 202,
-          "source_start_seconds": 1420,
-          "attach_type": "track",
-          "track_index": 3,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
           "clip_video_id": "LgvQPIz7ZyI",
           "title": "ホロメンによる Stellar Stellar【星街すいせい/さくらみこ/アユンダ・リス/AZKi/天音かなた/博衣こより/こぼ・かなえる/クレイジー・オリー/白銀ノエル/沙花叉クロヱ/えーちゃん】",
           "channel_name": "ホロタロの切り抜き置場",
@@ -194,21 +181,7 @@
         "Shirogane Noel"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "dl1oglNyi1I",
-          "title": "【6/6】ホロライブの昨日の見所まとめてみました【猫又おかゆ・不知火フレア・ラプラス・赤井はあと・白銀ノエル・常闇トワ・雪花ラミィ・博衣こより・鷹嶺ルイ・紫咲シオン・さくらみこ/ホロライブ切り抜き】",
-          "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
-          "published_at": null,
-          "duration_seconds": 1184,
-          "source_start_seconds": 2742,
-          "attach_type": "track",
-          "track_index": 6,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 7,
@@ -237,32 +210,6 @@
           "talk_index": null,
           "match_method": "title_alias_match",
           "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "FTMOdo9Lqo4",
-          "title": "【ホロライブ切り抜き】初配信前にマリンに裏切られていたノエル【白銀ノエル/宝鐘マリン】",
-          "channel_name": "咲く咲くホロライブ",
-          "published_at": null,
-          "duration_seconds": 109,
-          "source_start_seconds": 3230,
-          "attach_type": "track",
-          "track_index": 7,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "WUXKXtPpJ18",
-          "title": "出道前被船長勸年齡報高一點的團長...啊妳怎麼說自己17歲??【白銀諾艾爾/白銀ノエル】【寶鐘瑪琳/宝鐘マリン】【Hololive中文精華】",
-          "channel_name": "白的烤肉頻道",
-          "published_at": null,
-          "duration_seconds": 129,
-          "source_start_seconds": 3230,
-          "attach_type": "track",
-          "track_index": 7,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
         }
       ]
     }
@@ -278,6 +225,58 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "FdcMOeiojUQ",
+      "title": "之前沒什麼交流 ! 加入火建之後跟彗醬的距離縮短了 ! 感情也變好了 !【白銀ノエル/星街すいせい】",
+      "channel_name": "星火(セイカ) Clip",
+      "published_at": null,
+      "duration_seconds": 202,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "dl1oglNyi1I",
+      "title": "【6/6】ホロライブの昨日の見所まとめてみました【猫又おかゆ・不知火フレア・ラプラス・赤井はあと・白銀ノエル・常闇トワ・雪花ラミィ・博衣こより・鷹嶺ルイ・紫咲シオン・さくらみこ/ホロライブ切り抜き】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 1184,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "FTMOdo9Lqo4",
+      "title": "【ホロライブ切り抜き】初配信前にマリンに裏切られていたノエル【白銀ノエル/宝鐘マリン】",
+      "channel_name": "咲く咲くホロライブ",
+      "published_at": null,
+      "duration_seconds": 109,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "WUXKXtPpJ18",
+      "title": "出道前被船長勸年齡報高一點的團長...啊妳怎麼說自己17歲??【白銀諾艾爾/白銀ノエル】【寶鐘瑪琳/宝鐘マリン】【Hololive中文精華】",
+      "channel_name": "白的烤肉頻道",
+      "published_at": null,
+      "duration_seconds": 129,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "4voFPNj5Bjg",
       "title": "年齢についてメタい話をする白銀ノエル【白銀ノエルホロライブ切り抜き】",

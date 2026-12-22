@@ -196,19 +196,6 @@
           "talk_index": null,
           "match_method": "title_alias_match",
           "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "i9LftU0-VK4",
-          "title": "【Hololive Event】Hololive New Year's Cup: A Mario Kart Tournament【EN SUB】",
-          "channel_name": "Mechanico (Fan Productions)",
-          "published_at": null,
-          "duration_seconds": 20056,
-          "source_start_seconds": 2004,
-          "attach_type": "track",
-          "track_index": 6,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
         }
       ]
     },
@@ -354,6 +341,19 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "i9LftU0-VK4",
+      "title": "【Hololive Event】Hololive New Year's Cup: A Mario Kart Tournament【EN SUB】",
+      "channel_name": "Mechanico (Fan Productions)",
+      "published_at": null,
+      "duration_seconds": 20056,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "4W_yorI85_4",
       "title": "어처구니 없지만 납득되는 버튜버의 수익화 정지 사유",

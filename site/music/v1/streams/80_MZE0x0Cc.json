@@ -71,47 +71,7 @@
         "Vestia Zeta"
       ],
       "version_note": "合唱",
-      "clips": [
-        {
-          "clip_video_id": "1Y9nRK10nNc",
-          "title": "莉々華と一緒に初めての「もんじゃ焼き」に挑戦したゼータちゃんの感想【ホロライブID切り抜き/一条莉々華/ベスティア・ゼータ/日本語翻訳】",
-          "channel_name": "ホロライブ翻訳切り抜き忍者【新】",
-          "published_at": null,
-          "duration_seconds": 412,
-          "source_start_seconds": 3560,
-          "attach_type": "track",
-          "track_index": 3,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "Bl6rlau-ie0",
-          "title": "もんじゃ焼きを初めて食べたゼータちゃんの反応【ホロライブ 切り抜き】",
-          "channel_name": "ももじゃー【ホロ好きな人】",
-          "published_at": null,
-          "duration_seconds": 754,
-          "source_start_seconds": 3560,
-          "attach_type": "track",
-          "track_index": 3,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "jGkSr3zHuvE",
-          "title": "魚アレルギーなのにアレルギーテストを受けずにアンコウを食べようとするゼータと、それを突っ込む莉々華【一条莉々華/ベスティア・ゼータ/ホロライブ切り抜き】",
-          "channel_name": "ホロライブが好きすぎるんだ【切り抜き】",
-          "published_at": null,
-          "duration_seconds": 164,
-          "source_start_seconds": 3560,
-          "attach_type": "track",
-          "track_index": 3,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     }
   ],
   "talk_chapters": [
@@ -125,6 +85,45 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "1Y9nRK10nNc",
+      "title": "莉々華と一緒に初めての「もんじゃ焼き」に挑戦したゼータちゃんの感想【ホロライブID切り抜き/一条莉々華/ベスティア・ゼータ/日本語翻訳】",
+      "channel_name": "ホロライブ翻訳切り抜き忍者【新】",
+      "published_at": null,
+      "duration_seconds": 412,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Bl6rlau-ie0",
+      "title": "もんじゃ焼きを初めて食べたゼータちゃんの反応【ホロライブ 切り抜き】",
+      "channel_name": "ももじゃー【ホロ好きな人】",
+      "published_at": null,
+      "duration_seconds": 754,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "jGkSr3zHuvE",
+      "title": "魚アレルギーなのにアレルギーテストを受けずにアンコウを食べようとするゼータと、それを突っ込む莉々華【一条莉々華/ベスティア・ゼータ/ホロライブ切り抜き】",
+      "channel_name": "ホロライブが好きすぎるんだ【切り抜き】",
+      "published_at": null,
+      "duration_seconds": 164,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "8GpNBJvaK8Y",
       "title": "Zeta finally bought MORE Indomie for Ririka【Holo JP/EN Sub】",

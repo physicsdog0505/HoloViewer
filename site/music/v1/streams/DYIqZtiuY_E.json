@@ -185,19 +185,6 @@
           "needs_gemini_match": false
         },
         {
-          "clip_video_id": "nD1sv8emQO8",
-          "title": "【面白まとめ】突如爆笑と照れを誘い出すホロメンのアカペラまとめ15選【ホロライブ切り抜き/湊あくあ/大神ミオ/姫森ルーナ/宝鐘マリン/兎田ぺこら/さくらみこ/天音かなた/SMOK】",
-          "channel_name": "ホロライブ切り抜きまとめ💫",
-          "published_at": null,
-          "duration_seconds": 1114,
-          "source_start_seconds": 2607,
-          "attach_type": "track",
-          "track_index": 7,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
           "clip_video_id": "thI4OuuV6PM",
           "title": "【博衣こより】マリ箱をアカペラで歌っていた事に気づいたこよの反応www【ホロライブ切り抜き】",
           "channel_name": "Vを切り抜きたい",
@@ -243,32 +230,6 @@
       ],
       "version_note": "使用Minus-One伴奏",
       "clips": [
-        {
-          "clip_video_id": "8Ljp60S05oA",
-          "title": "【Hololive】郊狼不小心用清唱唱《瑪琳箱》 差點引發BAN台危機【博衣こより】",
-          "channel_name": "米凱胡烤起來【ミケフ切り抜きch】",
-          "published_at": null,
-          "duration_seconds": 157,
-          "source_start_seconds": 3409,
-          "attach_type": "track",
-          "track_index": 9,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "D2OWXqtAbYQ",
-          "title": "Koyori演唱「瑪琳箱」..不小心變成清唱...唱了好幾句才發現(つд⊂)!?  害羞的郊狼真可愛呢!!【hololive中文】 【Vtuber精華】 【博衣こより】【holoX】",
-          "channel_name": "角卷綿羊x赤井心豚牧場",
-          "published_at": null,
-          "duration_seconds": 86,
-          "source_start_seconds": 3409,
-          "attach_type": "track",
-          "track_index": 9,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
         {
           "clip_video_id": "_l2uk-1TUuk",
           "title": "Koyori Expresses How Special Watame's \"My Song\" Is For Her 【ENG Sub Hololive】",
@@ -336,6 +297,45 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "nD1sv8emQO8",
+      "title": "【面白まとめ】突如爆笑と照れを誘い出すホロメンのアカペラまとめ15選【ホロライブ切り抜き/湊あくあ/大神ミオ/姫森ルーナ/宝鐘マリン/兎田ぺこら/さくらみこ/天音かなた/SMOK】",
+      "channel_name": "ホロライブ切り抜きまとめ💫",
+      "published_at": null,
+      "duration_seconds": 1114,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "8Ljp60S05oA",
+      "title": "【Hololive】郊狼不小心用清唱唱《瑪琳箱》 差點引發BAN台危機【博衣こより】",
+      "channel_name": "米凱胡烤起來【ミケフ切り抜きch】",
+      "published_at": null,
+      "duration_seconds": 157,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "D2OWXqtAbYQ",
+      "title": "Koyori演唱「瑪琳箱」..不小心變成清唱...唱了好幾句才發現(つд⊂)!?  害羞的郊狼真可愛呢!!【hololive中文】 【Vtuber精華】 【博衣こより】【holoX】",
+      "channel_name": "角卷綿羊x赤井心豚牧場",
+      "published_at": null,
+      "duration_seconds": 86,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "Sh3fIcSb0Ss",
       "title": "Ten Holomen sang I'm Your Treasure Box [hololive/ Eng sub]",

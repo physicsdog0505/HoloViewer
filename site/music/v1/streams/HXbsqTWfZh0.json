@@ -127,47 +127,7 @@
         "Murasaki Shion"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "EJiCBA1rtFU",
-          "title": "Shion gets surprised when she thought her boing boing were shaking【Hololive】",
-          "channel_name": "Sushi Clips",
-          "published_at": null,
-          "duration_seconds": 45,
-          "source_start_seconds": 3955,
-          "attach_type": "track",
-          "track_index": 5,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "VbjhJFh035g",
-          "title": "Shion thought people were talking about real \"honey\" when they use it to call her dearly【Hololive】",
-          "channel_name": "Sushi Clips",
-          "published_at": null,
-          "duration_seconds": 80,
-          "source_start_seconds": 3955,
-          "attach_type": "track",
-          "track_index": 5,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "qw_GGCS_kL4",
-          "title": "Pekora Whistle Ramune, Shion Voice Change, Paradise Fubuking, Botan Wink Kiss, Suisei God Aim",
-          "channel_name": "subartapov",
-          "published_at": null,
-          "duration_seconds": 222,
-          "source_start_seconds": 3955,
-          "attach_type": "track",
-          "track_index": 5,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 6,
@@ -315,6 +275,45 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "EJiCBA1rtFU",
+      "title": "Shion gets surprised when she thought her boing boing were shaking【Hololive】",
+      "channel_name": "Sushi Clips",
+      "published_at": null,
+      "duration_seconds": 45,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "VbjhJFh035g",
+      "title": "Shion thought people were talking about real \"honey\" when they use it to call her dearly【Hololive】",
+      "channel_name": "Sushi Clips",
+      "published_at": null,
+      "duration_seconds": 80,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "qw_GGCS_kL4",
+      "title": "Pekora Whistle Ramune, Shion Voice Change, Paradise Fubuking, Botan Wink Kiss, Suisei God Aim",
+      "channel_name": "subartapov",
+      "published_at": null,
+      "duration_seconds": 222,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "-43wJJJSw9o",
       "title": "새로운 아이패드를 산 시온【홀로라이브 / 무라사키 시온】",

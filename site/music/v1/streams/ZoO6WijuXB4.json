@@ -206,21 +206,7 @@
         "桐生ココ"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "TQqo3kOlBiA",
-          "title": "Coco - Secret Base ~Kimi ga Kureta Mono~ [ZONE/Hololive ENG Sub]",
-          "channel_name": "subartapov",
-          "published_at": null,
-          "duration_seconds": 299,
-          "source_start_seconds": 3737,
-          "attach_type": "track",
-          "track_index": 10,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 11,
@@ -305,6 +291,19 @@
   ],
   "talk_chapters": [],
   "clips": [
+    {
+      "clip_video_id": "TQqo3kOlBiA",
+      "title": "Coco - Secret Base ~Kimi ga Kureta Mono~ [ZONE/Hololive ENG Sub]",
+      "channel_name": "subartapov",
+      "published_at": null,
+      "duration_seconds": 299,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "-9jWt15zmco",
       "title": "Coco's Japanese is so good that she can't imitate Luna【 Hololive ▷ Eng sub】",

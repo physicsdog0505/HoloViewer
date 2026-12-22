@@ -48,19 +48,6 @@
           "talk_index": null,
           "match_method": "title_alias_match",
           "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "sWfydPv4Yos",
-          "title": "【3/7】ホロライブの昨日の見所まとめてみました【大神ミオ・鷹嶺ルイ・ときのそら・夏色まつり・ラプラス・雪花ラミィ・さくらみこ・獅白ぼたん・博衣こより・不知火フレア・兎田ぺこら/ホロライブ切り抜き】",
-          "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
-          "published_at": null,
-          "duration_seconds": 1294,
-          "source_start_seconds": 312,
-          "attach_type": "track",
-          "track_index": 1,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
         }
       ]
     },
@@ -241,7 +228,21 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "sWfydPv4Yos",
+      "title": "【3/7】ホロライブの昨日の見所まとめてみました【大神ミオ・鷹嶺ルイ・ときのそら・夏色まつり・ラプラス・雪花ラミィ・さくらみこ・獅白ぼたん・博衣こより・不知火フレア・兎田ぺこら/ホロライブ切り抜き】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 1294,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "CWy_fOtgEAY",
   "source_generated_at": ""
 }

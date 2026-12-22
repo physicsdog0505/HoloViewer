@@ -115,34 +115,7 @@
         "Houshou Marine"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "8Ucku7VkjCg",
-          "title": "YAGOO Talks About Recent Graduations At Press Conference [ENG SUB] Hololive",
-          "channel_name": "ADKch [Vtuber Translation Clips]",
-          "published_at": null,
-          "duration_seconds": 248,
-          "source_start_seconds": 2391,
-          "attach_type": "track",
-          "track_index": 6,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "YFjMOCtwiko",
-          "title": "【面白まとめ38選】推したくなる理由が見えるホロメン配信哲学まとめ【ホロライブ切り抜き/スバル/みこち/ぺこら/マリン/ういママ/こより/かなた/トワ様/総集編】",
-          "channel_name": "ホロライブ切り抜きまとめ💫",
-          "published_at": null,
-          "duration_seconds": 5139,
-          "source_start_seconds": 2391,
-          "attach_type": "track",
-          "track_index": 6,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 7,
@@ -316,6 +289,32 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "8Ucku7VkjCg",
+      "title": "YAGOO Talks About Recent Graduations At Press Conference [ENG SUB] Hololive",
+      "channel_name": "ADKch [Vtuber Translation Clips]",
+      "published_at": null,
+      "duration_seconds": 248,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "YFjMOCtwiko",
+      "title": "【面白まとめ38選】推したくなる理由が見えるホロメン配信哲学まとめ【ホロライブ切り抜き/スバル/みこち/ぺこら/マリン/ういママ/こより/かなた/トワ様/総集編】",
+      "channel_name": "ホロライブ切り抜きまとめ💫",
+      "published_at": null,
+      "duration_seconds": 5139,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "1ahOrnZ4j6U",
       "title": "Marine has reached 4 million subscribers—what's the next goal?",

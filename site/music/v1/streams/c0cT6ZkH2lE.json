@@ -227,21 +227,7 @@
         "Nekomata Okayu"
       ],
       "version_note": "原創曲 / JOYSOUND 評分（89.849分）",
-      "clips": [
-        {
-          "clip_video_id": "lvIG6pmcYJE",
-          "title": "【猫又おかゆ】みんなが好きなハンドジェスチャーを出してしまうおかゆ【ホロライブ切り抜き】",
-          "channel_name": "切り抜きちゃんねる",
-          "published_at": null,
-          "duration_seconds": 116,
-          "source_start_seconds": 3458,
-          "attach_type": "track",
-          "track_index": 13,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     }
   ],
   "talk_chapters": [
@@ -262,7 +248,21 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "lvIG6pmcYJE",
+      "title": "【猫又おかゆ】みんなが好きなハンドジェスチャーを出してしまうおかゆ【ホロライブ切り抜き】",
+      "channel_name": "切り抜きちゃんねる",
+      "published_at": null,
+      "duration_seconds": 116,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "c0cT6ZkH2lE",
   "source_generated_at": ""
 }

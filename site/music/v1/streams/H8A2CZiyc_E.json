@@ -70,34 +70,7 @@
         "角巻わため"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "5vdCFW2Jdk0",
-          "title": "【歌詞付き】Overdose・なとり(natori)【常闇トワ/3DLive(2025/1/5)】",
-          "channel_name": "hololive Singing Stream Clipping",
-          "published_at": null,
-          "duration_seconds": 198,
-          "source_start_seconds": 673,
-          "attach_type": "track",
-          "track_index": 3,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "XLQrNSCHiIQ",
-          "title": "Overdose - なとり【常闇トワ/Tokoyami Towa】【歌詞中文翻譯】",
-          "channel_name": "Fir3k0",
-          "published_at": null,
-          "duration_seconds": 194,
-          "source_start_seconds": 673,
-          "attach_type": "track",
-          "track_index": 3,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 4,
@@ -194,37 +167,11 @@
       "version_note": "新曲初披露",
       "clips": [
         {
-          "clip_video_id": "HEm3mGCKzMI",
-          "title": "ロキ - みきとP【常闇トワ/角巻わため/姫森ルーナ/天音かなた】【歌詞中文翻譯】",
-          "channel_name": "Fir3k0",
-          "published_at": null,
-          "duration_seconds": 229,
-          "source_start_seconds": 1925,
-          "attach_type": "track",
-          "track_index": 8,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
           "clip_video_id": "Il7hVFQeepg",
           "title": "【歌詞付き】Our step・角巻わため(TsunomakiWatame)【角巻わため/3DLive(2025/1/5)】",
           "channel_name": "hololive Singing Stream Clipping",
           "published_at": null,
           "duration_seconds": 232,
-          "source_start_seconds": 1925,
-          "attach_type": "track",
-          "track_index": 8,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "pAEKHMcyOFs",
-          "title": "【Hololive四期生】蛤?蛤?蛤?蛤?哈啊啊啊...【Hololive/ホロライブ/天音かなた/角巻わため/常闇トワ/姫森ルーナ】 | 渣翻譯Vtuber",
-          "channel_name": "R.P.S. Channel",
-          "published_at": null,
-          "duration_seconds": 16,
           "source_start_seconds": 1925,
           "attach_type": "track",
           "track_index": 8,
@@ -248,7 +195,34 @@
         "常闇トワ"
       ],
       "version_note": "MC 中確認由角巻わため演唱",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "5vdCFW2Jdk0",
+          "title": "【歌詞付き】Overdose・なとり(natori)【常闇トワ/3DLive(2025/1/5)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 198,
+          "source_start_seconds": 2164,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "XLQrNSCHiIQ",
+          "title": "Overdose - なとり【常闇トワ/Tokoyami Towa】【歌詞中文翻譯】",
+          "channel_name": "Fir3k0",
+          "published_at": null,
+          "duration_seconds": 194,
+          "source_start_seconds": 2164,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 10,
@@ -298,6 +272,32 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "HEm3mGCKzMI",
+      "title": "ロキ - みきとP【常闇トワ/角巻わため/姫森ルーナ/天音かなた】【歌詞中文翻譯】",
+      "channel_name": "Fir3k0",
+      "published_at": null,
+      "duration_seconds": 229,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "pAEKHMcyOFs",
+      "title": "【Hololive四期生】蛤?蛤?蛤?蛤?哈啊啊啊...【Hololive/ホロライブ/天音かなた/角巻わため/常闇トワ/姫森ルーナ】 | 渣翻譯Vtuber",
+      "channel_name": "R.P.S. Channel",
+      "published_at": null,
+      "duration_seconds": 16,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "-k9ZFv1Zjj8",
       "title": "【歌詞付き】メリーゴーランド(merry go round)・優里(Yuuri)【常闇トワ/角巻わため/3DLive(2025/1/5)】",

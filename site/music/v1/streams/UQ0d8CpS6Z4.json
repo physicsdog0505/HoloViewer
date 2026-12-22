@@ -124,19 +124,6 @@
           "talk_index": null,
           "match_method": "title_alias_match",
           "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "LuR70HeNVzI",
-          "title": "【歌詞付き】君と羊と青(Kimi to Hitsuji to Ao)・RADWIMPS【虎金妃笑虎/歌枠(2024/12/3)】",
-          "channel_name": "hololive Singing Stream Clipping",
-          "published_at": null,
-          "duration_seconds": 158,
-          "source_start_seconds": 1650,
-          "attach_type": "track",
-          "track_index": 4,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
         }
       ]
     },
@@ -273,19 +260,6 @@
           "talk_index": null,
           "match_method": "title_alias_match",
           "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "b17sEx82CD0",
-          "title": "【歌詞付き】月光花(Gekkouka)・Janne Da Arc【虎金妃笑虎/歌枠(2024/12/3)】",
-          "channel_name": "hololive Singing Stream Clipping",
-          "published_at": null,
-          "duration_seconds": 269,
-          "source_start_seconds": 4143,
-          "attach_type": "track",
-          "track_index": 9,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
         }
       ]
     },
@@ -407,6 +381,32 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "LuR70HeNVzI",
+      "title": "【歌詞付き】君と羊と青(Kimi to Hitsuji to Ao)・RADWIMPS【虎金妃笑虎/歌枠(2024/12/3)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 158,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "b17sEx82CD0",
+      "title": "【歌詞付き】月光花(Gekkouka)・Janne Da Arc【虎金妃笑虎/歌枠(2024/12/3)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 269,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "w04KydU4NOk",
       "title": "이게 부끄러움을 더 큰 부끄러움으로 숨기는 그런건가?  【코가네이 니코】",

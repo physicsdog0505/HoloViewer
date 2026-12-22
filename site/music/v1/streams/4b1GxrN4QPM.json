@@ -99,21 +99,7 @@
         "Natsuiro Matsuri"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "P0TeJx2q4E0",
-          "title": "【Hololive歌回翻譯】【夏色まつり】白日 — King Gnu【Hololive精華/中文翻譯】【夏色祭/Vtuber】",
-          "channel_name": "Nicholas",
-          "published_at": null,
-          "duration_seconds": 269,
-          "source_start_seconds": 2618,
-          "attach_type": "track",
-          "track_index": 5,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 6,
@@ -175,6 +161,19 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "P0TeJx2q4E0",
+      "title": "【Hololive歌回翻譯】【夏色まつり】白日 — King Gnu【Hololive精華/中文翻譯】【夏色祭/Vtuber】",
+      "channel_name": "Nicholas",
+      "published_at": null,
+      "duration_seconds": 269,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "-xPv3Xo_Wkk",
       "title": "【Hololive 夏色祭】觀眾突如其來的舉動嚇壞了馬自立!?",

@@ -57,21 +57,7 @@
         "Usada Pekora"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "aQcj66Iy9p8",
-          "title": "初めてのカレーメシに感動し日清さんに萌え声で全力のウインクを送るさくらみこw【ホロライブ 切り抜き/さくらみこ/マイクラ】",
-          "channel_name": "ddd",
-          "published_at": null,
-          "duration_seconds": 64,
-          "source_start_seconds": 714,
-          "attach_type": "track",
-          "track_index": 2,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     }
   ],
   "talk_chapters": [
@@ -93,6 +79,19 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "aQcj66Iy9p8",
+      "title": "初めてのカレーメシに感動し日清さんに萌え声で全力のウインクを送るさくらみこw【ホロライブ 切り抜き/さくらみこ/マイクラ】",
+      "channel_name": "ddd",
+      "published_at": null,
+      "duration_seconds": 64,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "6pSeT3Ky6UI",
       "title": "帰ってきたスパイスラブ!【大空スバル/湊あくあ/兎田ぺこら】#shorts",

@@ -195,21 +195,7 @@
         "Ookami Mio"
       ],
       "version_note": "原創曲首度現場演唱",
-      "clips": [
-        {
-          "clip_video_id": "YVlTMneH8mk",
-          "title": "メルちゃんとのけじめをつけ前を向いて生きていく事を決心するミオしゃ【ホロライブ/大神ミオ/夜空メル/切り抜き】",
-          "channel_name": "ば一ちゃるこれくしょん",
-          "published_at": null,
-          "duration_seconds": 166,
-          "source_start_seconds": 4146,
-          "attach_type": "track",
-          "track_index": 11,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 12,
@@ -407,6 +393,19 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "YVlTMneH8mk",
+      "title": "メルちゃんとのけじめをつけ前を向いて生きていく事を決心するミオしゃ【ホロライブ/大神ミオ/夜空メル/切り抜き】",
+      "channel_name": "ば一ちゃるこれくしょん",
+      "published_at": null,
+      "duration_seconds": 166,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "EAMFwQsue0M",
       "title": "Mio Promises That She Will Not Cry Anymore 【Native Japanese Translation】",

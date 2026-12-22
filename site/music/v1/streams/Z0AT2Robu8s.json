@@ -190,73 +190,7 @@
         "Mococo Abyssgard"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "9A5hpqKFP-w",
-          "title": "ROBOT FUWAMOCO Makes A Sudden And Unexpected Appearance!!",
-          "channel_name": "Alpha.K",
-          "published_at": null,
-          "duration_seconds": 113,
-          "source_start_seconds": 4382,
-          "attach_type": "track",
-          "track_index": 10,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "9ggvf3YdaLs",
-          "title": "🤖機器惡魔犬回歸!🥰哪裡找這麼可愛的機器犬?生日Live沒有邀請機器人...沒有排擠Roboco🥺 Cecilia到底是什麼?妳都怎麼念「自動人形」?【FUWAMOCO】【hololive中文精華】",
-          "channel_name": "阿包包【 翻譯剪輯頻道 】",
-          "published_at": null,
-          "duration_seconds": 157,
-          "source_start_seconds": 4382,
-          "attach_type": "track",
-          "track_index": 10,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "CYCRlr-1znc",
-          "title": "FuwaMoco are confident in their love for Nerissa's new original song [Hololive/FuwaMoco]",
-          "channel_name": "Yabaii Ch.",
-          "published_at": null,
-          "duration_seconds": 108,
-          "source_start_seconds": 4382,
-          "attach_type": "track",
-          "track_index": 10,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "bLw-xz4Sn2E",
-          "title": "和同期生比誰更推?Fuwamoco自信覺得自己會比粉絲更喜歡Nerissa的新歌!Jailbirds們會同意嗎?[Fuwawa Mococo] [Hololive-EN]",
-          "channel_name": "玄武烤肉屋",
-          "published_at": null,
-          "duration_seconds": 111,
-          "source_start_seconds": 4382,
-          "attach_type": "track",
-          "track_index": 10,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "x8k3FeeDNxI",
-          "title": "Youtube bonked FuwaMoco for singing this song [Hololive/FuwaMoco]",
-          "channel_name": "Yabaii Ch.",
-          "published_at": null,
-          "duration_seconds": 141,
-          "source_start_seconds": 4382,
-          "attach_type": "track",
-          "track_index": 10,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 11,
@@ -375,6 +309,71 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "9A5hpqKFP-w",
+      "title": "ROBOT FUWAMOCO Makes A Sudden And Unexpected Appearance!!",
+      "channel_name": "Alpha.K",
+      "published_at": null,
+      "duration_seconds": 113,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "9ggvf3YdaLs",
+      "title": "🤖機器惡魔犬回歸!🥰哪裡找這麼可愛的機器犬?生日Live沒有邀請機器人...沒有排擠Roboco🥺 Cecilia到底是什麼?妳都怎麼念「自動人形」?【FUWAMOCO】【hololive中文精華】",
+      "channel_name": "阿包包【 翻譯剪輯頻道 】",
+      "published_at": null,
+      "duration_seconds": 157,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "CYCRlr-1znc",
+      "title": "FuwaMoco are confident in their love for Nerissa's new original song [Hololive/FuwaMoco]",
+      "channel_name": "Yabaii Ch.",
+      "published_at": null,
+      "duration_seconds": 108,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "bLw-xz4Sn2E",
+      "title": "和同期生比誰更推?Fuwamoco自信覺得自己會比粉絲更喜歡Nerissa的新歌!Jailbirds們會同意嗎?[Fuwawa Mococo] [Hololive-EN]",
+      "channel_name": "玄武烤肉屋",
+      "published_at": null,
+      "duration_seconds": 111,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "x8k3FeeDNxI",
+      "title": "Youtube bonked FuwaMoco for singing this song [Hololive/FuwaMoco]",
+      "channel_name": "Yabaii Ch.",
+      "published_at": null,
+      "duration_seconds": 141,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "4b8sbDZPPN4",
       "title": "Mococo had a fun idea but Fuwawa refused to do it",

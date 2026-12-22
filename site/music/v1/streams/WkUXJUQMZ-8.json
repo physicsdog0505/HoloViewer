@@ -39,34 +39,7 @@
         "Murasaki Shion"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "0CGfFgVXvaA",
-          "title": "鯊鯊對詩音說「好矮」之後馬上被回嗆,兩人互動就像姊妹一樣好可愛啊www【紫咲詩音 x Gura】【Hololive/ホロライブ】【vtuber中文字幕】",
-          "channel_name": "Hololive大好き台湾勢",
-          "published_at": null,
-          "duration_seconds": 96,
-          "source_start_seconds": 354,
-          "attach_type": "track",
-          "track_index": 1,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "bMbdipS2lAE",
-          "title": "【熟肉 · 湊阿库娅】久違的鹽水組!夸寶質疑被紫寶當做替代品【湊阿庫婭】【紫咲詩音】【Vtuber翻譯】",
-          "channel_name": "御坂老琴",
-          "published_at": null,
-          "duration_seconds": 403,
-          "source_start_seconds": 354,
-          "attach_type": "track",
-          "track_index": 1,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 2,
@@ -247,6 +220,32 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "0CGfFgVXvaA",
+      "title": "鯊鯊對詩音說「好矮」之後馬上被回嗆,兩人互動就像姊妹一樣好可愛啊www【紫咲詩音 x Gura】【Hololive/ホロライブ】【vtuber中文字幕】",
+      "channel_name": "Hololive大好き台湾勢",
+      "published_at": null,
+      "duration_seconds": 96,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "bMbdipS2lAE",
+      "title": "【熟肉 · 湊阿库娅】久違的鹽水組!夸寶質疑被紫寶當做替代品【湊阿庫婭】【紫咲詩音】【Vtuber翻譯】",
+      "channel_name": "御坂老琴",
+      "published_at": null,
+      "duration_seconds": 403,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "-_2TQGzcJas",
       "title": "The way Shion bullies Laplus looks very adorable [Hololive/Eng sub]",

@@ -151,21 +151,7 @@
         "Rindo Chihaya"
       ],
       "version_note": "ギター弾き語り・トロンボーン演奏（収録映像）",
-      "clips": [
-        {
-          "clip_video_id": "ho9zr1Rlb6Q",
-          "title": "千速的3D大腿..啊嘶.... #shorts  #輪堂千速 #FG3Dライブ",
-          "channel_name": "瑪魯萊伊 Marulaiiyoo ch.",
-          "published_at": null,
-          "duration_seconds": 22,
-          "source_start_seconds": 1845,
-          "attach_type": "track",
-          "track_index": 7,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 8,
@@ -181,21 +167,7 @@
         "Kikirara Vivi"
       ],
       "version_note": "ソロパート（収録映像）",
-      "clips": [
-        {
-          "clip_video_id": "n02m3lgPYpQ",
-          "title": "【大叔兔】Pekora看著太過魅惑的ViVi不禁感到擔心了起來【兎田ぺこら/綺々羅々ヴィヴィ】【hololive中文】#shorts #vtuber  #ホロライブ",
-          "channel_name": "辣醬烤肉　タバスコ切り抜きチャンネル",
-          "published_at": null,
-          "duration_seconds": 43,
-          "source_start_seconds": 2050,
-          "attach_type": "track",
-          "track_index": 8,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 9,
@@ -211,47 +183,7 @@
         "Koganei Niko"
       ],
       "version_note": "ソロパート（収録映像）",
-      "clips": [
-        {
-          "clip_video_id": "BUxuFe_J9Wo",
-          "title": "【久違朝活】談起這一個月狀況的笑虎、Live裡RioNiko新情報以及兩人一起出去吃飯的事【虎金妃笑虎/響咲莉歐娜/hololive中文翻譯】",
-          "channel_name": "響咲小姐讓人想笑",
-          "published_at": null,
-          "duration_seconds": 368,
-          "source_start_seconds": 2312,
-          "attach_type": "track",
-          "track_index": 9,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "QUlQtZs4cvU",
-          "title": "3Dライブで多くの魅力を発揮して、翌日にカチューシャ化される等FLOWGLOWライブのニコたん反応まとめ【ホロライブ 切り抜き】【虎金妃笑虎】",
-          "channel_name": "ホロ切り抜きクエスト",
-          "published_at": null,
-          "duration_seconds": 334,
-          "source_start_seconds": 2312,
-          "attach_type": "track",
-          "track_index": 9,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "eo8Ck-FhH7k",
-          "title": "【6th fes】FG 3D前,看完前輩們的Live後互相稱讚彼此的Riona和笑虎【響咲莉歐娜/虎金妃笑虎/hololive中文翻譯】",
-          "channel_name": "響咲小姐讓人想笑",
-          "published_at": null,
-          "duration_seconds": 393,
-          "source_start_seconds": 2312,
-          "attach_type": "track",
-          "track_index": 9,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 10,
@@ -397,6 +329,71 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "ho9zr1Rlb6Q",
+      "title": "千速的3D大腿..啊嘶.... #shorts  #輪堂千速 #FG3Dライブ",
+      "channel_name": "瑪魯萊伊 Marulaiiyoo ch.",
+      "published_at": null,
+      "duration_seconds": 22,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "n02m3lgPYpQ",
+      "title": "【大叔兔】Pekora看著太過魅惑的ViVi不禁感到擔心了起來【兎田ぺこら/綺々羅々ヴィヴィ】【hololive中文】#shorts #vtuber  #ホロライブ",
+      "channel_name": "辣醬烤肉　タバスコ切り抜きチャンネル",
+      "published_at": null,
+      "duration_seconds": 43,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "BUxuFe_J9Wo",
+      "title": "【久違朝活】談起這一個月狀況的笑虎、Live裡RioNiko新情報以及兩人一起出去吃飯的事【虎金妃笑虎/響咲莉歐娜/hololive中文翻譯】",
+      "channel_name": "響咲小姐讓人想笑",
+      "published_at": null,
+      "duration_seconds": 368,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "QUlQtZs4cvU",
+      "title": "3Dライブで多くの魅力を発揮して、翌日にカチューシャ化される等FLOWGLOWライブのニコたん反応まとめ【ホロライブ 切り抜き】【虎金妃笑虎】",
+      "channel_name": "ホロ切り抜きクエスト",
+      "published_at": null,
+      "duration_seconds": 334,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "eo8Ck-FhH7k",
+      "title": "【6th fes】FG 3D前,看完前輩們的Live後互相稱讚彼此的Riona和笑虎【響咲莉歐娜/虎金妃笑虎/hololive中文翻譯】",
+      "channel_name": "響咲小姐讓人想笑",
+      "published_at": null,
+      "duration_seconds": 393,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "22uLaWWBFHc",
       "title": "Justice Wants to Arrest Flow Glow for Their Driving... Meanwhile Cecilia :",

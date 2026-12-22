@@ -179,21 +179,7 @@
         "Robocosan"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "7JXTBgoHDD8",
-          "title": "對於詩音的畢業,蘿蔔子認為現在的情況是處在一個分歧點上。蘿蔔子：沒想到公司現在會變得如此壯大、只是隨著公司壯大,各種的聲音也會越來越多...【蘿蔔子/ロボ子/ROBOCO】【HOLOLIVE中文】",
-          "channel_name": "【時坂】高性能ロボ子烤肉店【復健模式】",
-          "published_at": null,
-          "duration_seconds": 96,
-          "source_start_seconds": 7162,
-          "attach_type": "track",
-          "track_index": 10,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     }
   ],
   "talk_chapters": [
@@ -287,6 +273,19 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "7JXTBgoHDD8",
+      "title": "對於詩音的畢業,蘿蔔子認為現在的情況是處在一個分歧點上。蘿蔔子：沒想到公司現在會變得如此壯大、只是隨著公司壯大,各種的聲音也會越來越多...【蘿蔔子/ロボ子/ROBOCO】【HOLOLIVE中文】",
+      "channel_name": "【時坂】高性能ロボ子烤肉店【復健模式】",
+      "published_at": null,
+      "duration_seconds": 96,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "9-F13DQRqN0",
       "title": "Roboco: Do Pathetic Looking Pictures of Robocosan Even Exist?",

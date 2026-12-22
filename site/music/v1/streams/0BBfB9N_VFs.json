@@ -99,21 +99,7 @@
         "Tokoyami Towa"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "5PN4_ypQoHE",
-          "title": "觀眾用紅SC投了超長文噁心(?)內容,讓Towa直接說感到噁心ww【hololive中文】 【Vtuber精華】 【常闇永遠】",
-          "channel_name": "角卷綿羊x赤井心豚牧場",
-          "published_at": null,
-          "duration_seconds": 99,
-          "source_start_seconds": 2660,
-          "attach_type": "track",
-          "track_index": 5,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 6,
@@ -175,6 +161,19 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "5PN4_ypQoHE",
+      "title": "觀眾用紅SC投了超長文噁心(?)內容,讓Towa直接說感到噁心ww【hololive中文】 【Vtuber精華】 【常闇永遠】",
+      "channel_name": "角卷綿羊x赤井心豚牧場",
+      "published_at": null,
+      "duration_seconds": 99,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "-xWMagQ4aD4",
       "title": "マドロミ裏話!【常闇トワ切り抜き】",

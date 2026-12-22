@@ -205,86 +205,7 @@
         "Otonose Kanade"
       ],
       "version_note": "第2首原創曲・Live 初披露",
-      "clips": [
-        {
-          "clip_video_id": "17fFvPO35_o",
-          "title": "奏邀請彗醬一起合唱的歌曲難度超高 ! 讓彗醬從4個月前決定合唱開始就在練習和聲 ! 【星街すいせい/音乃瀬奏】",
-          "channel_name": "星火(セイカ) Clip",
-          "published_at": null,
-          "duration_seconds": 161,
-          "source_start_seconds": 3846,
-          "attach_type": "track",
-          "track_index": 11,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "CZuWRPqhiEw",
-          "title": "4/20 草コメント数ランキング第2位 #音乃瀬奏 0時間16分ごろ",
-          "channel_name": "ホロライブの草コメ",
-          "published_at": null,
-          "duration_seconds": 60,
-          "source_start_seconds": 3846,
-          "attach_type": "track",
-          "track_index": 11,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "SJkwVmZE1uw",
-          "title": "Kanade & Suisei Goof Off With Their Mic Stands (Otonose Kanade / Hololive) [Eng Subs]",
-          "channel_name": "Yura",
-          "published_at": null,
-          "duration_seconds": 164,
-          "source_start_seconds": 3846,
-          "attach_type": "track",
-          "track_index": 11,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "gHN6uCcV534",
-          "title": "小雞生日快樂~ 周邊滿滿的星期一梗 趕快買起來讓自己星期一更有精神 【音乃瀬奏】【hololive中文/翻譯】",
-          "channel_name": "中貝烤肉",
-          "published_at": null,
-          "duration_seconds": 35,
-          "source_start_seconds": 3846,
-          "attach_type": "track",
-          "track_index": 11,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "j43GsjSpkaI",
-          "title": "ママの前で今まで「隠していた心」を打ち明けた音乃瀬奏",
-          "channel_name": "ユウシア .勇者04",
-          "published_at": null,
-          "duration_seconds": 1625,
-          "source_start_seconds": 3846,
-          "attach_type": "track",
-          "track_index": 11,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "vwkL4A8sF60",
-          "title": "ダンサーさんに無茶振りする奏ちゃんwww【ホロライブ切り抜き/音乃瀬奏/ReGLOSS/DEV_IS】#shorts",
-          "channel_name": "DEV_ISちょきちょき",
-          "published_at": null,
-          "duration_seconds": 56,
-          "source_start_seconds": 3846,
-          "attach_type": "track",
-          "track_index": 11,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     }
   ],
   "talk_chapters": [
@@ -354,6 +275,84 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "17fFvPO35_o",
+      "title": "奏邀請彗醬一起合唱的歌曲難度超高 ! 讓彗醬從4個月前決定合唱開始就在練習和聲 ! 【星街すいせい/音乃瀬奏】",
+      "channel_name": "星火(セイカ) Clip",
+      "published_at": null,
+      "duration_seconds": 161,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "CZuWRPqhiEw",
+      "title": "4/20 草コメント数ランキング第2位 #音乃瀬奏 0時間16分ごろ",
+      "channel_name": "ホロライブの草コメ",
+      "published_at": null,
+      "duration_seconds": 60,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "SJkwVmZE1uw",
+      "title": "Kanade & Suisei Goof Off With Their Mic Stands (Otonose Kanade / Hololive) [Eng Subs]",
+      "channel_name": "Yura",
+      "published_at": null,
+      "duration_seconds": 164,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "gHN6uCcV534",
+      "title": "小雞生日快樂~ 周邊滿滿的星期一梗 趕快買起來讓自己星期一更有精神 【音乃瀬奏】【hololive中文/翻譯】",
+      "channel_name": "中貝烤肉",
+      "published_at": null,
+      "duration_seconds": 35,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "j43GsjSpkaI",
+      "title": "ママの前で今まで「隠していた心」を打ち明けた音乃瀬奏",
+      "channel_name": "ユウシア .勇者04",
+      "published_at": null,
+      "duration_seconds": 1625,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "vwkL4A8sF60",
+      "title": "ダンサーさんに無茶振りする奏ちゃんwww【ホロライブ切り抜き/音乃瀬奏/ReGLOSS/DEV_IS】#shorts",
+      "channel_name": "DEV_ISちょきちょき",
+      "published_at": null,
+      "duration_seconds": 56,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "C3SvrQs_if8",
       "title": "【4月20日】ホロライブ草コメントランキング TOP10 Hololive funny moments ※ネタバレあり",

@@ -167,21 +167,7 @@
         "Takane Lui"
       ],
       "version_note": "預錄合唱",
-      "clips": [
-        {
-          "clip_video_id": "CXhFWk69P-c",
-          "title": "Bijou's first collab outside Advent with Mumei didn't go as planned [BIJOUVER]",
-          "channel_name": "HoloAdvent Clips",
-          "published_at": null,
-          "duration_seconds": 125,
-          "source_start_seconds": 2980,
-          "attach_type": "track",
-          "track_index": 8,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 9,
@@ -299,6 +285,19 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "CXhFWk69P-c",
+      "title": "Bijou's first collab outside Advent with Mumei didn't go as planned [BIJOUVER]",
+      "channel_name": "HoloAdvent Clips",
+      "published_at": null,
+      "duration_seconds": 125,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "0_QlGzBkZg8",
       "title": "𝙆𝙧𝙤𝙣𝙞𝙞 𝙬𝙖𝙣𝙩𝙨 𝙩𝙤 𝙙𝙞𝙚 𝙤𝙣 𝙈𝙪𝙢𝙚𝙞'𝙨 𝙗𝙞𝙧𝙩𝙝𝙙𝙖𝙮 𝙗𝙪𝙩 𝙚𝙫𝙚𝙧𝙮𝙤𝙣𝙚 𝙧𝙚𝙛𝙪𝙨𝙚𝙨 𝙞𝙩",

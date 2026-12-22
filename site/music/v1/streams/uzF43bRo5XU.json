@@ -183,25 +183,24 @@
         "Anya Melfissa"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "sGUVNhRZ284",
-          "title": "M@GICAL☆CURE! LOVE ♥ SHOT! - Anya Melfissa & Hatsune Miku 【Anya 3DLIVE BDAY 2026】",
-          "channel_name": "3FatRick",
-          "published_at": null,
-          "duration_seconds": 208,
-          "source_start_seconds": 2567,
-          "attach_type": "track",
-          "track_index": 9,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     }
   ],
   "talk_chapters": [],
   "clips": [
+    {
+      "clip_video_id": "sGUVNhRZ284",
+      "title": "M@GICAL☆CURE! LOVE ♥ SHOT! - Anya Melfissa & Hatsune Miku 【Anya 3DLIVE BDAY 2026】",
+      "channel_name": "3FatRick",
+      "published_at": null,
+      "duration_seconds": 208,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "BAv3cDNtsXg",
       "title": "Anya shares her thought on the \"Yagoo's daughter\" joke",

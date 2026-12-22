@@ -187,73 +187,7 @@
         "Kazama Iroha"
       ],
       "version_note": "新原創曲初披露",
-      "clips": [
-        {
-          "clip_video_id": "2whrJVAnYhU",
-          "title": "風真突然在二周年演唱會時下跪道歉?! 原來是要宣布事情啊ww【hololive中文】 【Vtuber精華】 【holoX】【風真いろは】",
-          "channel_name": "角卷綿羊x赤井心豚牧場",
-          "published_at": null,
-          "duration_seconds": 130,
-          "source_start_seconds": 3308,
-          "attach_type": "track",
-          "track_index": 10,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "QgVdml0eUJE",
-          "title": "生誕祭の振り返りをし手紙の件であまりに可愛く照れる風真いろはw【ホロライブ/切り抜き】",
-          "channel_name": "VTuber速報",
-          "published_at": null,
-          "duration_seconds": 146,
-          "source_start_seconds": 3308,
-          "attach_type": "track",
-          "track_index": 10,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "X7QQNs1VLcI",
-          "title": "風真いろは在二周年紀念live上真情流露寫給六期生全員的信 真的看哭 果然還是要いろはす!!最高!【hololive中文】【ホロライブ】【切り抜き】【風真いろは】【風真伊波呂】",
-          "channel_name": "Dar烤肉!",
-          "published_at": null,
-          "duration_seconds": 156,
-          "source_start_seconds": 3308,
-          "attach_type": "track",
-          "track_index": 10,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "dGHiYfuFW5o",
-          "title": "【※內含洋蔥】168小天使在2周年Live中寫給holoX成員的信,滿滿的深情告白,另外附贈土下座向大家道歉【風真いろは/風真伊呂波】",
-          "channel_name": "KenSanけんさん",
-          "published_at": null,
-          "duration_seconds": 314,
-          "source_start_seconds": 3308,
-          "attach_type": "track",
-          "track_index": 10,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "o7ASZjRX1KQ",
-          "title": "【※內含洋蔥】168小天使在2周年Live中寫給holoX成員的信,滿滿的深情告白,另外附贈土下座向大家道歉【風真いろは/風真伊呂波】",
-          "channel_name": "KenSanけんさん",
-          "published_at": null,
-          "duration_seconds": 314,
-          "source_start_seconds": 3308,
-          "attach_type": "track",
-          "track_index": 10,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 11,
@@ -355,6 +289,71 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "2whrJVAnYhU",
+      "title": "風真突然在二周年演唱會時下跪道歉?! 原來是要宣布事情啊ww【hololive中文】 【Vtuber精華】 【holoX】【風真いろは】",
+      "channel_name": "角卷綿羊x赤井心豚牧場",
+      "published_at": null,
+      "duration_seconds": 130,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "QgVdml0eUJE",
+      "title": "生誕祭の振り返りをし手紙の件であまりに可愛く照れる風真いろはw【ホロライブ/切り抜き】",
+      "channel_name": "VTuber速報",
+      "published_at": null,
+      "duration_seconds": 146,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "X7QQNs1VLcI",
+      "title": "風真いろは在二周年紀念live上真情流露寫給六期生全員的信 真的看哭 果然還是要いろはす!!最高!【hololive中文】【ホロライブ】【切り抜き】【風真いろは】【風真伊波呂】",
+      "channel_name": "Dar烤肉!",
+      "published_at": null,
+      "duration_seconds": 156,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "dGHiYfuFW5o",
+      "title": "【※內含洋蔥】168小天使在2周年Live中寫給holoX成員的信,滿滿的深情告白,另外附贈土下座向大家道歉【風真いろは/風真伊呂波】",
+      "channel_name": "KenSanけんさん",
+      "published_at": null,
+      "duration_seconds": 314,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "o7ASZjRX1KQ",
+      "title": "【※內含洋蔥】168小天使在2周年Live中寫給holoX成員的信,滿滿的深情告白,另外附贈土下座向大家道歉【風真いろは/風真伊呂波】",
+      "channel_name": "KenSanけんさん",
+      "published_at": null,
+      "duration_seconds": 314,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "2Ug-ESlMTZw",
       "title": "Hololive 2023: The holoX Meta",

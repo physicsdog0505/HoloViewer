@@ -255,86 +255,7 @@
         "Mococo Abyssgard"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "2jhzWg4Ha_8",
-          "title": "FUWAMOCO waffled【waffle meme/FUWAMOCO】",
-          "channel_name": "SSSPJ_EN",
-          "published_at": null,
-          "duration_seconds": 26,
-          "source_start_seconds": 5191,
-          "attach_type": "track",
-          "track_index": 13,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "FZbEoC9iosE",
-          "title": "𝗠𝗼𝗰𝗼𝗰𝗼 𝗥𝗔𝗣 𝗗𝗢𝗚【𝗙𝘂𝘄𝗮𝗺𝗼𝗰𝗼】",
-          "channel_name": "Hota Ch •",
-          "published_at": null,
-          "duration_seconds": 242,
-          "source_start_seconds": 5191,
-          "attach_type": "track",
-          "track_index": 13,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "GfQeiR3kvak",
-          "title": "FuwaMoco Sing ぽ / Po",
-          "channel_name": "Mira",
-          "published_at": null,
-          "duration_seconds": 166,
-          "source_start_seconds": 5191,
-          "attach_type": "track",
-          "track_index": 13,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "LkbcHSN3i7Y",
-          "title": "ぽ (PO) - Fuwamoco English Cover【Fan Animation】",
-          "channel_name": "Ludokano",
-          "published_at": null,
-          "duration_seconds": 6,
-          "source_start_seconds": 5191,
-          "attach_type": "track",
-          "track_index": 13,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "VpVGY_QSJs0",
-          "title": "Mocococo is Always Using Her Big Dog Voice 「𝗙𝘂𝘄𝗮M𝗼𝗰𝗼」",
-          "channel_name": "Mira",
-          "published_at": null,
-          "duration_seconds": 46,
-          "source_start_seconds": 5191,
-          "attach_type": "track",
-          "track_index": 13,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "bgCpNfQDLQs",
-          "title": "FuwaMoco realized after singing...",
-          "channel_name": "Onion Dealer [TL]",
-          "published_at": null,
-          "duration_seconds": 145,
-          "source_start_seconds": 5191,
-          "attach_type": "track",
-          "track_index": 13,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 14,
@@ -398,6 +319,84 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "2jhzWg4Ha_8",
+      "title": "FUWAMOCO waffled【waffle meme/FUWAMOCO】",
+      "channel_name": "SSSPJ_EN",
+      "published_at": null,
+      "duration_seconds": 26,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "FZbEoC9iosE",
+      "title": "𝗠𝗼𝗰𝗼𝗰𝗼 𝗥𝗔𝗣 𝗗𝗢𝗚【𝗙𝘂𝘄𝗮𝗺𝗼𝗰𝗼】",
+      "channel_name": "Hota Ch •",
+      "published_at": null,
+      "duration_seconds": 242,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "GfQeiR3kvak",
+      "title": "FuwaMoco Sing ぽ / Po",
+      "channel_name": "Mira",
+      "published_at": null,
+      "duration_seconds": 166,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "LkbcHSN3i7Y",
+      "title": "ぽ (PO) - Fuwamoco English Cover【Fan Animation】",
+      "channel_name": "Ludokano",
+      "published_at": null,
+      "duration_seconds": 6,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "VpVGY_QSJs0",
+      "title": "Mocococo is Always Using Her Big Dog Voice 「𝗙𝘂𝘄𝗮M𝗼𝗰𝗼」",
+      "channel_name": "Mira",
+      "published_at": null,
+      "duration_seconds": 46,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "bgCpNfQDLQs",
+      "title": "FuwaMoco realized after singing...",
+      "channel_name": "Onion Dealer [TL]",
+      "published_at": null,
+      "duration_seconds": 145,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "1k48z4Ahwho",
       "title": "【lyrics】aqua iro palette・湊あくあ(minato aqua)【FUWAMOCO/stream(2023/8/13)】",

@@ -243,47 +243,7 @@
         "Shiranui Flare"
       ],
       "version_note": "バビル2世惡搞改詞版",
-      "clips": [
-        {
-          "clip_video_id": "03kVh3CI0Rg",
-          "title": "【手描き】ホロライブ入門編「3期生」(宝鐘マリン/不知火フレア/白銀ノエル/兎田ぺこら/潤羽るしあ)【手描きホロライブ】",
-          "channel_name": "愛楽優人 [Airaku-Yuuto]",
-          "published_at": null,
-          "duration_seconds": 660,
-          "source_start_seconds": 5817,
-          "attach_type": "track",
-          "track_index": 14,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "7SOlcT-OvFE",
-          "title": "【手描きホロライブ】ホロライブ入門編「3期生」(ぺこら/潤羽るしあ/宝鐘マリン/白銀ノエル/不知火フレア)【ホロライブ切り抜き/切り抜き漫画】",
-          "channel_name": "愛楽優人 [Airaku-Yuuto]",
-          "published_at": null,
-          "duration_seconds": 660,
-          "source_start_seconds": 5817,
-          "attach_type": "track",
-          "track_index": 14,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "9cXaIHCLZT0",
-          "title": "【手描き】情に厚く涙もろい不知火フレア【手描きホロライブ】",
-          "channel_name": "愛楽優人 [Airaku-Yuuto]",
-          "published_at": null,
-          "duration_seconds": 110,
-          "source_start_seconds": 5817,
-          "attach_type": "track",
-          "track_index": 14,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 15,
@@ -377,6 +337,45 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "03kVh3CI0Rg",
+      "title": "【手描き】ホロライブ入門編「3期生」(宝鐘マリン/不知火フレア/白銀ノエル/兎田ぺこら/潤羽るしあ)【手描きホロライブ】",
+      "channel_name": "愛楽優人 [Airaku-Yuuto]",
+      "published_at": null,
+      "duration_seconds": 660,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "7SOlcT-OvFE",
+      "title": "【手描きホロライブ】ホロライブ入門編「3期生」(ぺこら/潤羽るしあ/宝鐘マリン/白銀ノエル/不知火フレア)【ホロライブ切り抜き/切り抜き漫画】",
+      "channel_name": "愛楽優人 [Airaku-Yuuto]",
+      "published_at": null,
+      "duration_seconds": 660,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "9cXaIHCLZT0",
+      "title": "【手描き】情に厚く涙もろい不知火フレア【手描きホロライブ】",
+      "channel_name": "愛楽優人 [Airaku-Yuuto]",
+      "published_at": null,
+      "duration_seconds": 110,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "1zX68KwdtrU",
       "title": "【歌枠】豊洲を思い出すフレアちゃんの天ノ弱【不知火フレア】",

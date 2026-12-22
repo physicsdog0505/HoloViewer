@@ -117,19 +117,6 @@
       "version_note": null,
       "clips": [
         {
-          "clip_video_id": "5ycNMfSnIz4",
-          "title": "【ホロライブ切り抜き/博衣こより】なぜか説明がエッッになる水樹奈々オタクこより【ホロライブ6期生(holoX)】",
-          "channel_name": "見たことないホロライブ切り抜き【あすまる】",
-          "published_at": null,
-          "duration_seconds": 162,
-          "source_start_seconds": 2721,
-          "attach_type": "track",
-          "track_index": 6,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
           "clip_video_id": "wCEvxBVR7no",
           "title": "【博衣こより歌回剪輯】 Hakui Koyori - 魔法少女奈葉主題曲—ETERNAL BLAZE  博衣こより| Hololive Sings【中日羅馬拼音字幕】",
           "channel_name": "ハイブリッド焼肉屋",
@@ -274,6 +261,19 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "5ycNMfSnIz4",
+      "title": "【ホロライブ切り抜き/博衣こより】なぜか説明がエッッになる水樹奈々オタクこより【ホロライブ6期生(holoX)】",
+      "channel_name": "見たことないホロライブ切り抜き【あすまる】",
+      "published_at": null,
+      "duration_seconds": 162,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "9Ka1W76jfB8",
       "title": "【ホロライブ】地声がバレたホロメン7選【ゆっくり解説】",

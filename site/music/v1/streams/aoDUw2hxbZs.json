@@ -67,21 +67,7 @@
         "Tsunomaki Watame"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "rhC2s8v2a4o",
-          "title": "【ホロライブ切り抜き/角巻わため】ししわた旅行!!ししろんにお土産にされない秘策を語るわためぇ",
-          "channel_name": "ホロライブ面白シーン切り抜きチャンネル【ホロクリップ】",
-          "published_at": null,
-          "duration_seconds": 176,
-          "source_start_seconds": 2359,
-          "attach_type": "track",
-          "track_index": 3,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 4,
@@ -287,6 +273,19 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "rhC2s8v2a4o",
+      "title": "【ホロライブ切り抜き/角巻わため】ししわた旅行!!ししろんにお土産にされない秘策を語るわためぇ",
+      "channel_name": "ホロライブ面白シーン切り抜きチャンネル【ホロクリップ】",
+      "published_at": null,
+      "duration_seconds": 176,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "HOtefrSvjOk",
       "title": "這週就要去溫泉旅行!! 綿芽...要活著回來啊!【角巻わため】【角卷綿芽】【獅白ぼたん】【獅白牡丹】【Vtuber中文翻譯】",

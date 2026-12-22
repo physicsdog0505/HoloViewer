@@ -35,86 +35,7 @@
         "角巻わため"
       ],
       "version_note": "1st verse + partial",
-      "clips": [
-        {
-          "clip_video_id": "_V8KtpcIaBI",
-          "title": "壽司之歌/スシ食いねェ【hololive中文】【角捲綿芽/角巻わため】",
-          "channel_name": "猴樓燒肉",
-          "published_at": null,
-          "duration_seconds": 205,
-          "source_start_seconds": 856,
-          "attach_type": "track",
-          "track_index": 1,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "hBhNjhnQtmc",
-          "title": "【呸呸】brrrrrrrrrrrrrrrrrrr【hololive/角巻わため】",
-          "channel_name": "貼貼",
-          "published_at": null,
-          "duration_seconds": 85,
-          "source_start_seconds": 856,
-          "attach_type": "track",
-          "track_index": 1,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "oa7ahGKuXbM",
-          "title": "【7/5】ホロライブの昨日の見所まとめてみました【大空スバル・天音かなた・潤羽るしあ・白銀ノエル・兎田ぺこら・星街すいせい・夏色まつり・紫咲シオン・湊あくあ・角巻わため】",
-          "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
-          "published_at": null,
-          "duration_seconds": 909,
-          "source_start_seconds": 856,
-          "attach_type": "track",
-          "track_index": 1,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "rV3fBfzTonY",
-          "title": "さくらみこ先輩からのモーニングコールをガチの寝起きで受け、回線も寝起きだったのか、久しぶりのクソザコ回線を披露してしまう角巻わため【ホロライブ】",
-          "channel_name": "Vtuberで目と耳が幸せ【わため切り抜き】",
-          "published_at": null,
-          "duration_seconds": 326,
-          "source_start_seconds": 856,
-          "attach_type": "track",
-          "track_index": 1,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "sz7HR_puDPE",
-          "title": "【助かる】リスナーに唾を吐きかけるわため【角巻わため】",
-          "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
-          "published_at": null,
-          "duration_seconds": 113,
-          "source_start_seconds": 856,
-          "attach_type": "track",
-          "track_index": 1,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "v4PtcxNzHas",
-          "title": "角巻わためのセンシティブまとめ【ホロライブ切り抜き】",
-          "channel_name": "Vつべの助かる切り抜き",
-          "published_at": null,
-          "duration_seconds": 521,
-          "source_start_seconds": 856,
-          "attach_type": "track",
-          "track_index": 1,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 2,
@@ -336,6 +257,84 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "_V8KtpcIaBI",
+      "title": "壽司之歌/スシ食いねェ【hololive中文】【角捲綿芽/角巻わため】",
+      "channel_name": "猴樓燒肉",
+      "published_at": null,
+      "duration_seconds": 205,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "hBhNjhnQtmc",
+      "title": "【呸呸】brrrrrrrrrrrrrrrrrrr【hololive/角巻わため】",
+      "channel_name": "貼貼",
+      "published_at": null,
+      "duration_seconds": 85,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "oa7ahGKuXbM",
+      "title": "【7/5】ホロライブの昨日の見所まとめてみました【大空スバル・天音かなた・潤羽るしあ・白銀ノエル・兎田ぺこら・星街すいせい・夏色まつり・紫咲シオン・湊あくあ・角巻わため】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 909,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "rV3fBfzTonY",
+      "title": "さくらみこ先輩からのモーニングコールをガチの寝起きで受け、回線も寝起きだったのか、久しぶりのクソザコ回線を披露してしまう角巻わため【ホロライブ】",
+      "channel_name": "Vtuberで目と耳が幸せ【わため切り抜き】",
+      "published_at": null,
+      "duration_seconds": 326,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "sz7HR_puDPE",
+      "title": "【助かる】リスナーに唾を吐きかけるわため【角巻わため】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 113,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "v4PtcxNzHas",
+      "title": "角巻わためのセンシティブまとめ【ホロライブ切り抜き】",
+      "channel_name": "Vつべの助かる切り抜き",
+      "published_at": null,
+      "duration_seconds": 521,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "-7NUyOo24MY",
       "title": "壽司之歌(寿司食いねぇ)【角卷綿芽】",

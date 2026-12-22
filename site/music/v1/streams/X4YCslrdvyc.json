@@ -229,19 +229,6 @@
           "needs_gemini_match": false
         },
         {
-          "clip_video_id": "XrUCs5v0LqU",
-          "title": "Kiara Sing Houshou Marine's Original Song (Unofficial with English Lyrics)",
-          "channel_name": "GUSTI SDY",
-          "published_at": null,
-          "duration_seconds": 379,
-          "source_start_seconds": 2840,
-          "attach_type": "track",
-          "track_index": 7,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
           "clip_video_id": "feBdgDTP1u4",
           "title": "Kiara Sings Ahoy! We are the Houshou Pirates  / Takanashi Kiara Sings / HoloLive EN Songs",
           "channel_name": "HoloLive Sings",
@@ -306,6 +293,19 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "XrUCs5v0LqU",
+      "title": "Kiara Sing Houshou Marine's Original Song (Unofficial with English Lyrics)",
+      "channel_name": "GUSTI SDY",
+      "published_at": null,
+      "duration_seconds": 379,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "1b7-6Lhfjac",
       "title": "(ENG SUB) Kiara and Nene sing the same song at the same time!!!!!",

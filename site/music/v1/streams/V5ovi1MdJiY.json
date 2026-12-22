@@ -195,21 +195,7 @@
         "Ookami Mio"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "yj5U43PTr38",
-          "title": "【ホロライブ/大神ミオ🐺】奏 BY 大神ミオ🐺",
-          "channel_name": "重大OuO",
-          "published_at": null,
-          "duration_seconds": 301,
-          "source_start_seconds": 4350,
-          "attach_type": "track",
-          "track_index": 11,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 12,
@@ -246,7 +232,21 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "yj5U43PTr38",
+      "title": "【ホロライブ/大神ミオ🐺】奏 BY 大神ミオ🐺",
+      "channel_name": "重大OuO",
+      "published_at": null,
+      "duration_seconds": 301,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "V5ovi1MdJiY",
   "source_generated_at": ""
 }

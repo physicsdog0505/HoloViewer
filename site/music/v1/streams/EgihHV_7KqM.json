@@ -167,73 +167,7 @@
         "Rindo Chihaya"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "Ar7oiumviaI",
-          "title": "【5月1日】ホロライブ草コメントランキング TOP10 Hololive funny moments ※ネタバレあり",
-          "channel_name": "ホロライブの草コメ",
-          "published_at": null,
-          "duration_seconds": 612,
-          "source_start_seconds": 3576,
-          "attach_type": "track",
-          "track_index": 9,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "ejgwpdDunNg",
-          "title": "初めての密室3Dカラオケコラボで選曲中にイチャイチャが止まらないちはヴィヴィ【綺々羅々ヴィヴィ 輪堂千速 ホロライブ 切り抜き Vtuber】",
-          "channel_name": "ホロライブ切り抜き戦士",
-          "published_at": null,
-          "duration_seconds": 615,
-          "source_start_seconds": 3576,
-          "attach_type": "track",
-          "track_index": 9,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "tpnkf6boY54",
-          "title": "【貼貼注意】千速ViVi貼貼【綺々羅々ヴィヴィ/輪堂千速】【hololive中文/精華】",
-          "channel_name": "中貝烤肉",
-          "published_at": null,
-          "duration_seconds": 33,
-          "source_start_seconds": 3576,
-          "attach_type": "track",
-          "track_index": 9,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "vMOXi76z3Ag",
-          "title": "久違的千速Vivi貼貼,千速又親了Vivi【3Dカラオケ】【輪堂千速/綺々羅々ヴィヴィ】【Hololive中文】",
-          "channel_name": "七成熟的烤肉Man",
-          "published_at": null,
-          "duration_seconds": 493,
-          "source_start_seconds": 3576,
-          "attach_type": "track",
-          "track_index": 9,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "vfRRalyteB4",
-          "title": "無時無刻都在對Vivi表現愛意的千速!【綺綺羅羅薇薇×輪堂千速】【hololive中文/ホロライブ 切り抜き】",
-          "channel_name": "Cxcat烤肉店",
-          "published_at": null,
-          "duration_seconds": 337,
-          "source_start_seconds": 3576,
-          "attach_type": "track",
-          "track_index": 9,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     }
   ],
   "talk_chapters": [
@@ -319,6 +253,71 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "Ar7oiumviaI",
+      "title": "【5月1日】ホロライブ草コメントランキング TOP10 Hololive funny moments ※ネタバレあり",
+      "channel_name": "ホロライブの草コメ",
+      "published_at": null,
+      "duration_seconds": 612,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ejgwpdDunNg",
+      "title": "初めての密室3Dカラオケコラボで選曲中にイチャイチャが止まらないちはヴィヴィ【綺々羅々ヴィヴィ 輪堂千速 ホロライブ 切り抜き Vtuber】",
+      "channel_name": "ホロライブ切り抜き戦士",
+      "published_at": null,
+      "duration_seconds": 615,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "tpnkf6boY54",
+      "title": "【貼貼注意】千速ViVi貼貼【綺々羅々ヴィヴィ/輪堂千速】【hololive中文/精華】",
+      "channel_name": "中貝烤肉",
+      "published_at": null,
+      "duration_seconds": 33,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "vMOXi76z3Ag",
+      "title": "久違的千速Vivi貼貼,千速又親了Vivi【3Dカラオケ】【輪堂千速/綺々羅々ヴィヴィ】【Hololive中文】",
+      "channel_name": "七成熟的烤肉Man",
+      "published_at": null,
+      "duration_seconds": 493,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "vfRRalyteB4",
+      "title": "無時無刻都在對Vivi表現愛意的千速!【綺綺羅羅薇薇×輪堂千速】【hololive中文/ホロライブ 切り抜き】",
+      "channel_name": "Cxcat烤肉店",
+      "published_at": null,
+      "duration_seconds": 337,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "UrLBbA9NZzM",
       "title": "북극이 녹을 때까지!!!",

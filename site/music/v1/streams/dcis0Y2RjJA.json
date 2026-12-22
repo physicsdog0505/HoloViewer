@@ -43,7 +43,21 @@
         "Mococo Abyssgard"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "SFh2sTIc1jw",
+          "title": "HoloAdvent 2 years of being C̶o̶m̶e̶d̶i̶a̶n̶s̶ Idols |  『Hololive』",
+          "channel_name": "Clozt Hololive Clips Compilations",
+          "published_at": null,
+          "duration_seconds": 556,
+          "source_start_seconds": 460,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 2,
@@ -103,47 +117,7 @@
         "Mococo Abyssgard"
       ],
       "version_note": "English ver.",
-      "clips": [
-        {
-          "clip_video_id": "SFh2sTIc1jw",
-          "title": "HoloAdvent 2 years of being C̶o̶m̶e̶d̶i̶a̶n̶s̶ Idols |  『Hololive』",
-          "channel_name": "Clozt Hololive Clips Compilations",
-          "published_at": null,
-          "duration_seconds": 556,
-          "source_start_seconds": 1622,
-          "attach_type": "track",
-          "track_index": 4,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "oQYFyTvvDD4",
-          "title": "デビュー前にみんなで一緒に観た映画の話や、当時の気持ちなどを話すAdventメンバー達【ホロライブ切り抜き/ネリッサ/シオリ/ビジュー/フワモコ】",
-          "channel_name": "たー【ホロライブわいわい切り抜きch】",
-          "published_at": null,
-          "duration_seconds": 146,
-          "source_start_seconds": 1622,
-          "attach_type": "track",
-          "track_index": 4,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "vLNCHNoeTcM",
-          "title": "降臨組兩歲啦! 眾人分享出道前看電影的小故事,還有當初的感受....【Nerissa \\ Bijou \\ Shiori \\ FuwaMoco】【Hololive EN】",
-          "channel_name": "R-YONG的DD烤肉頻道",
-          "published_at": null,
-          "duration_seconds": 171,
-          "source_start_seconds": 1622,
-          "attach_type": "track",
-          "track_index": 4,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 5,
@@ -321,6 +295,32 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "oQYFyTvvDD4",
+      "title": "デビュー前にみんなで一緒に観た映画の話や、当時の気持ちなどを話すAdventメンバー達【ホロライブ切り抜き/ネリッサ/シオリ/ビジュー/フワモコ】",
+      "channel_name": "たー【ホロライブわいわい切り抜きch】",
+      "published_at": null,
+      "duration_seconds": 146,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "vLNCHNoeTcM",
+      "title": "降臨組兩歲啦! 眾人分享出道前看電影的小故事,還有當初的感受....【Nerissa \\ Bijou \\ Shiori \\ FuwaMoco】【Hololive EN】",
+      "channel_name": "R-YONG的DD烤肉頻道",
+      "published_at": null,
+      "duration_seconds": 171,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "LXnc8aAlTQQ",
       "title": "Mococo Exposes How Nerissa Recorded These Moans For The Hologra",

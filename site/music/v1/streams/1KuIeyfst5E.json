@@ -170,60 +170,7 @@
         "Juufuutei Raden"
       ],
       "version_note": "新全體曲初公開",
-      "clips": [
-        {
-          "clip_video_id": "D6SS2cGEdcE",
-          "title": "Koseki Bijou, Matsuri And Raden Run In 3D Was So Adorable [Hololive]",
-          "channel_name": "VClips Ch",
-          "published_at": null,
-          "duration_seconds": 81,
-          "source_start_seconds": 2881,
-          "attach_type": "track",
-          "track_index": 9,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "YZJmexz1b38",
-          "title": "[ENG SUB/Hololive] Biboo was too excited in an official Hololive stream and hurts her knee",
-          "channel_name": "The Arrow 🎥 草 Clipper",
-          "published_at": null,
-          "duration_seconds": 91,
-          "source_start_seconds": 2881,
-          "attach_type": "track",
-          "track_index": 9,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "dqXjT3_gUx8",
-          "title": "Biboo Falls Down And Dies 【Hololive】",
-          "channel_name": "HoloSimper Ch.",
-          "published_at": null,
-          "duration_seconds": 168,
-          "source_start_seconds": 2881,
-          "attach_type": "track",
-          "track_index": 9,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "qM53djFNBNU",
-          "title": "Bae and Biboo is an Absolute MENACE to Matsuri and Raden! (Hololive)",
-          "channel_name": "Whatopia",
-          "published_at": null,
-          "duration_seconds": 106,
-          "source_start_seconds": 2881,
-          "attach_type": "track",
-          "track_index": 9,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     }
   ],
   "talk_chapters": [
@@ -309,6 +256,58 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "D6SS2cGEdcE",
+      "title": "Koseki Bijou, Matsuri And Raden Run In 3D Was So Adorable [Hololive]",
+      "channel_name": "VClips Ch",
+      "published_at": null,
+      "duration_seconds": 81,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "YZJmexz1b38",
+      "title": "[ENG SUB/Hololive] Biboo was too excited in an official Hololive stream and hurts her knee",
+      "channel_name": "The Arrow 🎥 草 Clipper",
+      "published_at": null,
+      "duration_seconds": 91,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "dqXjT3_gUx8",
+      "title": "Biboo Falls Down And Dies 【Hololive】",
+      "channel_name": "HoloSimper Ch.",
+      "published_at": null,
+      "duration_seconds": 168,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "qM53djFNBNU",
+      "title": "Bae and Biboo is an Absolute MENACE to Matsuri and Raden! (Hololive)",
+      "channel_name": "Whatopia",
+      "published_at": null,
+      "duration_seconds": 106,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "284uYMVtsLs",
       "title": "3D配信で最高に面白いことをするホロメンまとめ【ホロライブ/切り抜き/VTuber】",

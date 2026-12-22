@@ -254,51 +254,50 @@
         "湊あくあ"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "PsINm6z4v40",
-          "title": "Kaisou Ressha - Minato Aqua / 海想列車 - 湊あくあ【Hololive/ENG Sub】",
-          "channel_name": "Hololive are Idols [TL]",
-          "published_at": null,
-          "duration_seconds": 277,
-          "source_start_seconds": 4899,
-          "attach_type": "track",
-          "track_index": 13,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "Ywqjso7zuFM",
-          "title": "胸ぐらを掴んで離さないあくあちゃん【湊あくあ/ホロライブ】",
-          "channel_name": "あてぃしの!【切り抜きちゃんねる】",
-          "published_at": null,
-          "duration_seconds": 142,
-          "source_start_seconds": 4899,
-          "attach_type": "track",
-          "track_index": 13,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "kZQ0kiKU9ic",
-          "title": "【8/15】ホロライブの昨日の見所まとめてみました【さくらみこ・白銀ノエル・兎田ぺこら・大空スバル・紫咲シオン・湊あくあ・星街すいせい・宝鐘マリン・尾丸ポルカ・猫又おかゆ/ホロライブ切り抜き】",
-          "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
-          "published_at": null,
-          "duration_seconds": 746,
-          "source_start_seconds": 4899,
-          "attach_type": "track",
-          "track_index": 13,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     }
   ],
   "talk_chapters": [],
   "clips": [
+    {
+      "clip_video_id": "PsINm6z4v40",
+      "title": "Kaisou Ressha - Minato Aqua / 海想列車 - 湊あくあ【Hololive/ENG Sub】",
+      "channel_name": "Hololive are Idols [TL]",
+      "published_at": null,
+      "duration_seconds": 277,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Ywqjso7zuFM",
+      "title": "胸ぐらを掴んで離さないあくあちゃん【湊あくあ/ホロライブ】",
+      "channel_name": "あてぃしの!【切り抜きちゃんねる】",
+      "published_at": null,
+      "duration_seconds": 142,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "kZQ0kiKU9ic",
+      "title": "【8/15】ホロライブの昨日の見所まとめてみました【さくらみこ・白銀ノエル・兎田ぺこら・大空スバル・紫咲シオン・湊あくあ・星街すいせい・宝鐘マリン・尾丸ポルカ・猫又おかゆ/ホロライブ切り抜き】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 746,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "G9WFp8EPeQg",
       "title": "Ollie first time hearing Kaisou Ressha from Aqua 【Hololive/ENG Sub】",

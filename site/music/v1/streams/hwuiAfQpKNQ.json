@@ -115,34 +115,7 @@
         "Sakura Miko"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "Haj2e-MKVGI",
-          "title": "【さくらみこ】百萬訂閲突破,開心得忍不住哭了的Miko,向35P的感謝和送花,感謝這三年走來的陪伴",
-          "channel_name": "白色可頌烤肉MAN",
-          "published_at": null,
-          "duration_seconds": 519,
-          "source_start_seconds": 3462,
-          "attach_type": "track",
-          "track_index": 6,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "PHTq9zere-M",
-          "title": "【100万人登録記念!!】みこちと35Pに届いたおかあたんからの手紙を読むさくらみこ【sakura miko clip】",
-          "channel_name": "さくらみこ切り抜き隊",
-          "published_at": null,
-          "duration_seconds": 209,
-          "source_start_seconds": 3462,
-          "attach_type": "track",
-          "track_index": 6,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 7,
@@ -238,47 +211,7 @@
         "Sakura Miko"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "9Qd-bUFmkYg",
-          "title": "Мико получила письмо от мамы [Hololive RU SUB]",
-          "channel_name": "UwU.Translations [RU]",
-          "published_at": null,
-          "duration_seconds": 257,
-          "source_start_seconds": 5824,
-          "attach_type": "track",
-          "track_index": 12,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "amS8uRGhokg",
-          "title": "Miko: Llega al 1 MILLÓN de suscriptores y recibe cartas de su madre【Hololive Sub Español】",
-          "channel_name": "Yogurt Clips",
-          "published_at": null,
-          "duration_seconds": 285,
-          "source_start_seconds": 5824,
-          "attach_type": "track",
-          "track_index": 12,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "mv-NVYWAy6c",
-          "title": "【Hololive】Miko's Mother Wrote Letters for Miko & 35p【1 Million Subscribers】【Eng Sub】",
-          "channel_name": "OtakMori Clips",
-          "published_at": null,
-          "duration_seconds": 262,
-          "source_start_seconds": 5824,
-          "attach_type": "track",
-          "track_index": 12,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     }
   ],
   "talk_chapters": [
@@ -308,6 +241,71 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "Haj2e-MKVGI",
+      "title": "【さくらみこ】百萬訂閲突破,開心得忍不住哭了的Miko,向35P的感謝和送花,感謝這三年走來的陪伴",
+      "channel_name": "白色可頌烤肉MAN",
+      "published_at": null,
+      "duration_seconds": 519,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "PHTq9zere-M",
+      "title": "【100万人登録記念!!】みこちと35Pに届いたおかあたんからの手紙を読むさくらみこ【sakura miko clip】",
+      "channel_name": "さくらみこ切り抜き隊",
+      "published_at": null,
+      "duration_seconds": 209,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "9Qd-bUFmkYg",
+      "title": "Мико получила письмо от мамы [Hololive RU SUB]",
+      "channel_name": "UwU.Translations [RU]",
+      "published_at": null,
+      "duration_seconds": 257,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "amS8uRGhokg",
+      "title": "Miko: Llega al 1 MILLÓN de suscriptores y recibe cartas de su madre【Hololive Sub Español】",
+      "channel_name": "Yogurt Clips",
+      "published_at": null,
+      "duration_seconds": 285,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "mv-NVYWAy6c",
+      "title": "【Hololive】Miko's Mother Wrote Letters for Miko & 35p【1 Million Subscribers】【Eng Sub】",
+      "channel_name": "OtakMori Clips",
+      "published_at": null,
+      "duration_seconds": 262,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "-s1WyR15I78",
       "title": "【ホロライブ】涙無しには語れない。ホロメンの感動シーン7選【ゆっくり解説】",

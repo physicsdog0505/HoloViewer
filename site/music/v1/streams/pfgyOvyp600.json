@@ -131,21 +131,7 @@
         "Otonose Kanade"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "c9iU6zk-Bxk",
-          "title": "ばんちょーとおそろっちを買ったお話【ホロライブ切り抜き/音乃瀬奏】",
-          "channel_name": "ばんきちゃ【ホロライブ 轟はじめ切り抜き】",
-          "published_at": null,
-          "duration_seconds": 256,
-          "source_start_seconds": 2310,
-          "attach_type": "track",
-          "track_index": 7,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 8,
@@ -287,6 +273,19 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "c9iU6zk-Bxk",
+      "title": "ばんちょーとおそろっちを買ったお話【ホロライブ切り抜き/音乃瀬奏】",
+      "channel_name": "ばんきちゃ【ホロライブ 轟はじめ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 256,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "-Rm00c1cPNg",
       "title": "番長のオリ曲を本人の目の前で歌って照れっ照れにさせる奏ちゃん #shorts #ReGLOSS #轟はじめ #音乃瀬奏 #ホロライブ #切り抜き #vtuber #ホロ切り抜き",

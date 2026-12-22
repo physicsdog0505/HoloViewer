@@ -323,34 +323,7 @@
         "AZKi"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "wTmE3kvavcE",
-          "title": "【天音かなた3DLIVE】世界五分前仮説/marina【歌枠切り抜き】歌回剪輯【天音彼方】【Azki】中日字幕",
-          "channel_name": "天宮まや音楽盒",
-          "published_at": null,
-          "duration_seconds": 303,
-          "source_start_seconds": 1279,
-          "attach_type": "track",
-          "track_index": 5,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "xqDCA0Wg5EI",
-          "title": "[Hololive] Kanata and AZKi sing | The 5 Minute Hypothesis (UKRampage) | Birthday Celebration LIVE",
-          "channel_name": "Docchi Docchi",
-          "published_at": null,
-          "duration_seconds": 302,
-          "source_start_seconds": 1279,
-          "attach_type": "track",
-          "track_index": 5,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 6,
@@ -607,6 +580,32 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "wTmE3kvavcE",
+      "title": "【天音かなた3DLIVE】世界五分前仮説/marina【歌枠切り抜き】歌回剪輯【天音彼方】【Azki】中日字幕",
+      "channel_name": "天宮まや音楽盒",
+      "published_at": null,
+      "duration_seconds": 303,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "xqDCA0Wg5EI",
+      "title": "[Hololive] Kanata and AZKi sing | The 5 Minute Hypothesis (UKRampage) | Birthday Celebration LIVE",
+      "channel_name": "Docchi Docchi",
+      "published_at": null,
+      "duration_seconds": 302,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "0dZntWJq8Mo",
       "title": "【HOLOLIVE中文】Miko參加Kanatan生日演唱會彩排 天使要請客 肚子餓卻不好意思點餐的Miko【hololive/櫻巫女/天音彼方】【ホロライブ/さくらみこ/天音かなた】",

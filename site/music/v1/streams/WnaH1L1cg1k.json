@@ -177,19 +177,6 @@
           "talk_index": null,
           "match_method": "title_alias_match",
           "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "tJzWKBzHt-w",
-          "title": "#365hariholoid - Wishes And Behind The Scene Stories【HololiveID English Sub】",
-          "channel_name": "Kiriku Translation",
-          "published_at": null,
-          "duration_seconds": 910,
-          "source_start_seconds": 2192,
-          "attach_type": "track",
-          "track_index": 5,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
         }
       ]
     }
@@ -213,6 +200,19 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "tJzWKBzHt-w",
+      "title": "#365hariholoid - Wishes And Behind The Scene Stories【HololiveID English Sub】",
+      "channel_name": "Kiriku Translation",
+      "published_at": null,
+      "duration_seconds": 910,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "1-x2x0Dt-9Q",
       "title": "Ayunda Risu canta Shallys - Risu & Ayunda Version [Sub-Español/English/Japanese][HololiveID][VTuber]",

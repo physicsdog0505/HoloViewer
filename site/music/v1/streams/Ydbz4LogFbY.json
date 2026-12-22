@@ -143,21 +143,7 @@
         "Mori Calliope"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "WNXGNeS8CJ0",
-          "title": "配信中にマイクを食べようとするカリ【日本語/ホロライブen/切り抜き】",
-          "channel_name": "【活動休止】春雨 / ホロライブENを和訳切り抜きch",
-          "published_at": null,
-          "duration_seconds": 172,
-          "source_start_seconds": 1859,
-          "attach_type": "track",
-          "track_index": 6,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 7,
@@ -226,6 +212,19 @@
   ],
   "talk_chapters": [],
   "clips": [
+    {
+      "clip_video_id": "WNXGNeS8CJ0",
+      "title": "配信中にマイクを食べようとするカリ【日本語/ホロライブen/切り抜き】",
+      "channel_name": "【活動休止】春雨 / ホロライブENを和訳切り抜きch",
+      "published_at": null,
+      "duration_seconds": 172,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "-tXRCTUkf6c",
       "title": "Setsuna Yamai / Mori Calliope Sings / HoloLive EN Songs",

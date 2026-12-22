@@ -181,19 +181,6 @@
           "talk_index": null,
           "match_method": "title_alias_match",
           "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "uLirP_PTKgU",
-          "title": "星街すいせいのハガレン多めのカラオケ歌枠より 「ゴルデンタイムラバー(スキマスイッチ)」 アニメ風字幕入り",
-          "channel_name": "ホロライブ切り抜き /みーちゃ",
-          "published_at": null,
-          "duration_seconds": 344,
-          "source_start_seconds": 1610,
-          "attach_type": "track",
-          "track_index": 5,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
         }
       ]
     },
@@ -312,6 +299,19 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "uLirP_PTKgU",
+      "title": "星街すいせいのハガレン多めのカラオケ歌枠より 「ゴルデンタイムラバー(スキマスイッチ)」 アニメ風字幕入り",
+      "channel_name": "ホロライブ切り抜き /みーちゃ",
+      "published_at": null,
+      "duration_seconds": 344,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "0ue_wpe0wI0",
       "title": "【ENG Sub】Suisei REACTS to Flare's HOUSE and SHADY BASEMENT - Minecraft【Hololive】",

@@ -35,86 +35,7 @@
         "夏色まつり"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "DrmOVBbkt1E",
-          "title": "【Hololive中文翻譯】馬自立表示已經喜歡阿夸跟Koyo到想對她們親來親去的程度了www【夏色まつり/夏色祭】",
-          "channel_name": "阿尼ch.【烤肉Man&VTyper】",
-          "published_at": null,
-          "duration_seconds": 119,
-          "source_start_seconds": 311,
-          "attach_type": "track",
-          "track_index": 1,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "IoaEnwNIxvQ",
-          "title": "#夏色まつり切り抜き #ホロライブ切り抜き #vtuber切り抜き #夏色まつり いっぱい食べれてえらい",
-          "channel_name": "がるたんch",
-          "published_at": null,
-          "duration_seconds": 51,
-          "source_start_seconds": 311,
-          "attach_type": "track",
-          "track_index": 1,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "OSOtIpe_psE",
-          "title": "【夏色まつり】夏色式治療法【ホロライブ切り抜き】",
-          "channel_name": "がるたんch",
-          "published_at": null,
-          "duration_seconds": 51,
-          "source_start_seconds": 311,
-          "attach_type": "track",
-          "track_index": 1,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "maswznIzdKo",
-          "title": "所以才常流奇怪的汗 馬自立坐在椅子上時 腳都踩不到地上 所以一直是用體育坐姿抱著膝蓋坐 也太清楚了吧!【夏色まつり】【hololive中文/翻譯】",
-          "channel_name": "Dar烤肉!",
-          "published_at": null,
-          "duration_seconds": 87,
-          "source_start_seconds": 311,
-          "attach_type": "track",
-          "track_index": 1,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "n2x14VX3m1g",
-          "title": "夏色まつりと食欲【2024/06/17 #ホロライブ #ホロライブ切り抜き #夏色まつり】",
-          "channel_name": "ホロライブの森【ホロライブ切り抜き】",
-          "published_at": null,
-          "duration_seconds": 221,
-          "source_start_seconds": 311,
-          "attach_type": "track",
-          "track_index": 1,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "nD0ucpLbHqI",
-          "title": "馬自立坐在椅子上時 腳都踩不到地 所以一直是用體育坐姿抱著膝蓋來坐 這也太清楚了吧!【夏色まつり】【hololive中文/翻譯】",
-          "channel_name": "Dar烤肉!",
-          "published_at": null,
-          "duration_seconds": 196,
-          "source_start_seconds": 311,
-          "attach_type": "track",
-          "track_index": 1,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 2,
@@ -232,6 +153,84 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "DrmOVBbkt1E",
+      "title": "【Hololive中文翻譯】馬自立表示已經喜歡阿夸跟Koyo到想對她們親來親去的程度了www【夏色まつり/夏色祭】",
+      "channel_name": "阿尼ch.【烤肉Man&VTyper】",
+      "published_at": null,
+      "duration_seconds": 119,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "IoaEnwNIxvQ",
+      "title": "#夏色まつり切り抜き #ホロライブ切り抜き #vtuber切り抜き #夏色まつり いっぱい食べれてえらい",
+      "channel_name": "がるたんch",
+      "published_at": null,
+      "duration_seconds": 51,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "OSOtIpe_psE",
+      "title": "【夏色まつり】夏色式治療法【ホロライブ切り抜き】",
+      "channel_name": "がるたんch",
+      "published_at": null,
+      "duration_seconds": 51,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "maswznIzdKo",
+      "title": "所以才常流奇怪的汗 馬自立坐在椅子上時 腳都踩不到地上 所以一直是用體育坐姿抱著膝蓋坐 也太清楚了吧!【夏色まつり】【hololive中文/翻譯】",
+      "channel_name": "Dar烤肉!",
+      "published_at": null,
+      "duration_seconds": 87,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "n2x14VX3m1g",
+      "title": "夏色まつりと食欲【2024/06/17 #ホロライブ #ホロライブ切り抜き #夏色まつり】",
+      "channel_name": "ホロライブの森【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 221,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "nD0ucpLbHqI",
+      "title": "馬自立坐在椅子上時 腳都踩不到地 所以一直是用體育坐姿抱著膝蓋來坐 這也太清楚了吧!【夏色まつり】【hololive中文/翻譯】",
+      "channel_name": "Dar烤肉!",
+      "published_at": null,
+      "duration_seconds": 196,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "eXwX9G_veh0",
       "title": "Matsuri Loves Pink Hololive Members (Natsuiro Matsuri / Hololive) [Eng Subs]",

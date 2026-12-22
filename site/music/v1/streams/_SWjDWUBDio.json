@@ -123,34 +123,7 @@
         "姫森ルーナ"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "2T_bewQjtL8",
-          "title": "復帰するみこにぺこらところねが贈るおかえりプレゼントまとめ【ホロライブ】",
-          "channel_name": "ホロライブ切り抜き/なめたけ",
-          "published_at": null,
-          "duration_seconds": 811,
-          "source_start_seconds": 2910,
-          "attach_type": "track",
-          "track_index": 5,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "LMDVki7ttqM",
-          "title": "【ホロライブ切り抜き】おジャ魔女ホロライブ3D Full version【MAD】",
-          "channel_name": "Another One",
-          "published_at": null,
-          "duration_seconds": 215,
-          "source_start_seconds": 2910,
-          "attach_type": "track",
-          "track_index": 5,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 6,
@@ -226,6 +199,32 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "2T_bewQjtL8",
+      "title": "復帰するみこにぺこらところねが贈るおかえりプレゼントまとめ【ホロライブ】",
+      "channel_name": "ホロライブ切り抜き/なめたけ",
+      "published_at": null,
+      "duration_seconds": 811,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "LMDVki7ttqM",
+      "title": "【ホロライブ切り抜き】おジャ魔女ホロライブ3D Full version【MAD】",
+      "channel_name": "Another One",
+      "published_at": null,
+      "duration_seconds": 215,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "2gGT3r91w3Q",
       "title": "さくらみこの3Dセンシティブまとめ【ホロライブ切り抜き】",

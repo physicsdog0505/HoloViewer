@@ -187,99 +187,7 @@
         "Usada Pekora"
       ],
       "version_note": "組曲：ぺこらんだむぶれいん! / いいわけバニー / ララララビット!! / 全人類兎化計画！",
-      "clips": [
-        {
-          "clip_video_id": "1X-jSLnbvbU",
-          "title": "【#ぺこーら24SpecialLive】オリ曲メドレー (Original Song Medley)【兎田ぺこら/兔田佩克拉/Usada Pekora】【歌詞中文翻譯/特效字幕】",
-          "channel_name": "Fir3k0",
-          "published_at": null,
-          "duration_seconds": 440,
-          "source_start_seconds": 2140,
-          "attach_type": "track",
-          "track_index": 8,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "ID1X4bnfGP8",
-          "title": "【イヤホン推奨】そう嘘はとびきりの愛だ【兎田ぺこら/ホロライブ】#shorts",
-          "channel_name": "【ホロライブ切り抜き】",
-          "published_at": null,
-          "duration_seconds": 39,
-          "source_start_seconds": 2140,
-          "attach_type": "track",
-          "track_index": 8,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "OqOVKpaRoLc",
-          "title": "「タッタンッ」の振り付け可愛過ぎませんか? #ホロライブ #ホロライブ切り抜き #兎田ぺこら #天音かなた",
-          "channel_name": "推しが尊い【ホロライブ大好き】",
-          "published_at": null,
-          "duration_seconds": 31,
-          "source_start_seconds": 2140,
-          "attach_type": "track",
-          "track_index": 8,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "VeywBTf0lEw",
-          "title": "ぺこらもあくあもだいしゅきーです #ホロライブ #ホロライブ切り抜き #兎田ぺこら #湊あくあ",
-          "channel_name": "推しが尊い【ホロライブ大好き】",
-          "published_at": null,
-          "duration_seconds": 25,
-          "source_start_seconds": 2140,
-          "attach_type": "track",
-          "track_index": 8,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "jDnu6UW3bt4",
-          "title": "【兔田佩克拉】瑪莉歐3代打BOSS合輯上篇 + 片尾 天才兔子偶像MAD (天穗之咲稻姬/天穂のサクナヒメ)【兎田ぺこら/Usada Pekora Hololive】#兔田 #pekora #ぺこら",
-          "channel_name": "【兔月露璐的秘密音樂盒】",
-          "published_at": null,
-          "duration_seconds": 361,
-          "source_start_seconds": 2140,
-          "attach_type": "track",
-          "track_index": 8,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "lLYcI-1dGx8",
-          "title": "ロウアー【兎田ぺこら/AZKi/ホロライブ】#shorts",
-          "channel_name": "【ホロライブ切り抜き】",
-          "published_at": null,
-          "duration_seconds": 39,
-          "source_start_seconds": 2140,
-          "attach_type": "track",
-          "track_index": 8,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "ok_kiP6Ae4M",
-          "title": "ぺこらに頭の中洗脳されたい#ホロライブ #ホロライブ切り抜き #兎田ぺこら",
-          "channel_name": "推しが尊い【ホロライブ大好き】",
-          "published_at": null,
-          "duration_seconds": 16,
-          "source_start_seconds": 2140,
-          "attach_type": "track",
-          "track_index": 8,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     }
   ],
   "talk_chapters": [
@@ -309,6 +217,97 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "1X-jSLnbvbU",
+      "title": "【#ぺこーら24SpecialLive】オリ曲メドレー (Original Song Medley)【兎田ぺこら/兔田佩克拉/Usada Pekora】【歌詞中文翻譯/特效字幕】",
+      "channel_name": "Fir3k0",
+      "published_at": null,
+      "duration_seconds": 440,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ID1X4bnfGP8",
+      "title": "【イヤホン推奨】そう嘘はとびきりの愛だ【兎田ぺこら/ホロライブ】#shorts",
+      "channel_name": "【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 39,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "OqOVKpaRoLc",
+      "title": "「タッタンッ」の振り付け可愛過ぎませんか? #ホロライブ #ホロライブ切り抜き #兎田ぺこら #天音かなた",
+      "channel_name": "推しが尊い【ホロライブ大好き】",
+      "published_at": null,
+      "duration_seconds": 31,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "VeywBTf0lEw",
+      "title": "ぺこらもあくあもだいしゅきーです #ホロライブ #ホロライブ切り抜き #兎田ぺこら #湊あくあ",
+      "channel_name": "推しが尊い【ホロライブ大好き】",
+      "published_at": null,
+      "duration_seconds": 25,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "jDnu6UW3bt4",
+      "title": "【兔田佩克拉】瑪莉歐3代打BOSS合輯上篇 + 片尾 天才兔子偶像MAD (天穗之咲稻姬/天穂のサクナヒメ)【兎田ぺこら/Usada Pekora Hololive】#兔田 #pekora #ぺこら",
+      "channel_name": "【兔月露璐的秘密音樂盒】",
+      "published_at": null,
+      "duration_seconds": 361,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "lLYcI-1dGx8",
+      "title": "ロウアー【兎田ぺこら/AZKi/ホロライブ】#shorts",
+      "channel_name": "【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 39,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ok_kiP6Ae4M",
+      "title": "ぺこらに頭の中洗脳されたい#ホロライブ #ホロライブ切り抜き #兎田ぺこら",
+      "channel_name": "推しが尊い【ホロライブ大好き】",
+      "published_at": null,
+      "duration_seconds": 16,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "0fYP5lyAjXI",
       "title": "ホロプロ並べてみた 3Dライブ編 Part3【ホロライブ/ホロスターズ切り抜き】",

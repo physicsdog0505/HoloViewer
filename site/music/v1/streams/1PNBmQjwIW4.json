@@ -280,50 +280,11 @@
       "version_note": null,
       "clips": [
         {
-          "clip_video_id": "4RrkR0P5DSk",
-          "title": "Kanata's Gorilla Screams Wake up Houshou Marine [ENG]",
-          "channel_name": "CMT",
-          "published_at": null,
-          "duration_seconds": 106,
-          "source_start_seconds": 3627,
-          "attach_type": "track",
-          "track_index": 11,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
           "clip_video_id": "S0m23wz35-c",
           "title": "マリン船長がかなたんの歌枠に突如乱入!天音かなたが歌う「Ahoy!!我ら宝鐘海賊団☆」with宝鐘マリン",
           "channel_name": "きりぬきまる",
           "published_at": null,
           "duration_seconds": 525,
-          "source_start_seconds": 3627,
-          "attach_type": "track",
-          "track_index": 11,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "bLFwW7SiSss",
-          "title": "【ホロライブ】お腹空いて眠れない船長が可愛い【天音かなた・宝鐘マリン】",
-          "channel_name": "V切り抜き大王",
-          "published_at": null,
-          "duration_seconds": 180,
-          "source_start_seconds": 3627,
-          "attach_type": "track",
-          "track_index": 11,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "dUorKchp4Q8",
-          "title": "剛睡醒的船長向かなたん媽媽討飯吃【ホロライブ/天音かなた/宝鐘マリン】",
-          "channel_name": "ぶなか",
-          "published_at": null,
-          "duration_seconds": 497,
           "source_start_seconds": 3627,
           "attach_type": "track",
           "track_index": 11,
@@ -353,6 +314,45 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "4RrkR0P5DSk",
+      "title": "Kanata's Gorilla Screams Wake up Houshou Marine [ENG]",
+      "channel_name": "CMT",
+      "published_at": null,
+      "duration_seconds": 106,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "bLFwW7SiSss",
+      "title": "【ホロライブ】お腹空いて眠れない船長が可愛い【天音かなた・宝鐘マリン】",
+      "channel_name": "V切り抜き大王",
+      "published_at": null,
+      "duration_seconds": 180,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "dUorKchp4Q8",
+      "title": "剛睡醒的船長向かなたん媽媽討飯吃【ホロライブ/天音かなた/宝鐘マリン】",
+      "channel_name": "ぶなか",
+      "published_at": null,
+      "duration_seconds": 497,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "1clKu3tL7_I",
       "title": "【音量注意】成長した初号機を聞かせるかなたん【天音かなた/ホロライブ切り抜き】",

@@ -243,60 +243,7 @@
         "沙花叉クロヱ"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "7nDyosP6bf4",
-          "title": "バズってるすいちゃんの新曲のビビデバをアカペラでノリと雰囲気で歌うさかまた【沙花叉クロヱ/星街すいせい/切り抜き/ホロライブ/hololive/holoX】",
-          "channel_name": "切り抜きするか【雨海ルカ切り抜き】",
-          "published_at": null,
-          "duration_seconds": 77,
-          "source_start_seconds": 5498,
-          "attach_type": "track",
-          "track_index": 14,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "gi0fDioxUCI",
-          "title": "うろ覚えの曲を雰囲気で歌うさかまた【沙花叉クロヱ/星街すいせい/切り抜き/ホロライブ/hololive/holoX】#shorts",
-          "channel_name": "切り抜きするか【雨海ルカ切り抜き】",
-          "published_at": null,
-          "duration_seconds": 32,
-          "source_start_seconds": 5498,
-          "attach_type": "track",
-          "track_index": 14,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "w-Pjwfiszu4",
-          "title": "【歌詞付き】瞬間ハートビート(Shunkan Heartbeat)・ReGLOSS【沙花叉クロヱ/縦型歌枠(2024/4/19)】",
-          "channel_name": "hololive Singing Stream Clipping",
-          "published_at": null,
-          "duration_seconds": 211,
-          "source_start_seconds": 5498,
-          "attach_type": "track",
-          "track_index": 14,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "xcRYpcOGSE4",
-          "title": "バズってるすいちゃんの新曲のビビデバをアカペラでノリと雰囲気で歌うさかまた【沙花叉クロヱ/星街すいせい/切り抜き/ホロライブ/hololive/holoX】#shorts",
-          "channel_name": "切り抜きするか【雨海ルカ切り抜き】",
-          "published_at": null,
-          "duration_seconds": 32,
-          "source_start_seconds": 5498,
-          "attach_type": "track",
-          "track_index": 14,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 15,
@@ -397,6 +344,58 @@
   ],
   "talk_chapters": [],
   "clips": [
+    {
+      "clip_video_id": "7nDyosP6bf4",
+      "title": "バズってるすいちゃんの新曲のビビデバをアカペラでノリと雰囲気で歌うさかまた【沙花叉クロヱ/星街すいせい/切り抜き/ホロライブ/hololive/holoX】",
+      "channel_name": "切り抜きするか【雨海ルカ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 77,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "gi0fDioxUCI",
+      "title": "うろ覚えの曲を雰囲気で歌うさかまた【沙花叉クロヱ/星街すいせい/切り抜き/ホロライブ/hololive/holoX】#shorts",
+      "channel_name": "切り抜きするか【雨海ルカ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 32,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "w-Pjwfiszu4",
+      "title": "【歌詞付き】瞬間ハートビート(Shunkan Heartbeat)・ReGLOSS【沙花叉クロヱ/縦型歌枠(2024/4/19)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 211,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "xcRYpcOGSE4",
+      "title": "バズってるすいちゃんの新曲のビビデバをアカペラでノリと雰囲気で歌うさかまた【沙花叉クロヱ/星街すいせい/切り抜き/ホロライブ/hololive/holoX】#shorts",
+      "channel_name": "切り抜きするか【雨海ルカ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 32,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "2K61zvZhMdI",
       "title": "【歌詞付き】酔いどれ知らず(yoidoreshirazu)・Kanaria【沙花叉クロヱ/縦型歌枠(2024/4/19)】",

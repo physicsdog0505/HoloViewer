@@ -163,34 +163,7 @@
         "猫又おかゆ"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "5tfNUdI9cqI",
-          "title": "【11/18】ホロライブの昨日の見所まとめてみました【天音かなた・猫又おかゆ・白銀ノエル・赤井はあと・兎田ぺこら・大神ミオ・不知火フレア・星街すいせい・さくらみこ/ホロライブ切り抜き】",
-          "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
-          "published_at": null,
-          "duration_seconds": 737,
-          "source_start_seconds": 3211,
-          "attach_type": "track",
-          "track_index": 9,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "irR5OyVD96g",
-          "title": "【猫又おかゆ】ホロライブの悪党になりたいおかゆ【ホロライブ切り抜き】",
-          "channel_name": "切り抜きちゃんねる",
-          "published_at": null,
-          "duration_seconds": 131,
-          "source_start_seconds": 3211,
-          "attach_type": "track",
-          "track_index": 9,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     }
   ],
   "talk_chapters": [
@@ -212,6 +185,32 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "5tfNUdI9cqI",
+      "title": "【11/18】ホロライブの昨日の見所まとめてみました【天音かなた・猫又おかゆ・白銀ノエル・赤井はあと・兎田ぺこら・大神ミオ・不知火フレア・星街すいせい・さくらみこ/ホロライブ切り抜き】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 737,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "irR5OyVD96g",
+      "title": "【猫又おかゆ】ホロライブの悪党になりたいおかゆ【ホロライブ切り抜き】",
+      "channel_name": "切り抜きちゃんねる",
+      "published_at": null,
+      "duration_seconds": 131,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "FO-9VBvKi5g",
       "title": "【歌詞付き】ヴィラン(Villain)・てにをは(Teniwoha)【猫又おかゆ/歌枠(2021/11/18)】",

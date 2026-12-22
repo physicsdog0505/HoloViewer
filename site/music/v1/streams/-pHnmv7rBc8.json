@@ -117,19 +117,6 @@
       "version_note": null,
       "clips": [
         {
-          "clip_video_id": "PiY8mx74RyM",
-          "title": "[MMDホロライブ]どんぐりころころ/ラプラス・ダークネス",
-          "channel_name": "ドラレコ速報",
-          "published_at": null,
-          "duration_seconds": 28,
-          "source_start_seconds": 2820,
-          "attach_type": "track",
-          "track_index": 6,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
           "clip_video_id": "tzHmwBJRQbc",
           "title": "団長の前でほめのびを見事に歌うもお腹が鳴っちゃう可愛いこよちゃんｗ【博衣こより/白銀ノエル/holoX/ホロライブ切り抜き】",
           "channel_name": "ホロライブはさみ",
@@ -360,6 +347,19 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "PiY8mx74RyM",
+      "title": "[MMDホロライブ]どんぐりころころ/ラプラス・ダークネス",
+      "channel_name": "ドラレコ速報",
+      "published_at": null,
+      "duration_seconds": 28,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "1_FtUEEE6Kw",
       "title": "総勢25名でファンサ+ういビーム【ホロライブ】",

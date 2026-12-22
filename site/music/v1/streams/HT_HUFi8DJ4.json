@@ -57,47 +57,7 @@
         "Ninomae Ina'nis"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "mVAOl6pfj3E",
-          "title": "Kiara's Dance Made Everyone Go Wild 😳 #hololive #shorts #vtuber",
-          "channel_name": "Aiko Okonomiyaki",
-          "published_at": null,
-          "duration_seconds": 12,
-          "source_start_seconds": 742,
-          "attach_type": "track",
-          "track_index": 2,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "t808asPbiNY",
-          "title": "Calli and Kiara Found Out Ina has been Terrorizing Her Fans... (Hololive)",
-          "channel_name": "Whatopia",
-          "published_at": null,
-          "duration_seconds": 103,
-          "source_start_seconds": 742,
-          "attach_type": "track",
-          "track_index": 2,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "tXgRgSUYpmk",
-          "title": "祭司在神話組五週年LIVE各種可愛的瞬間!站不穩差點滑倒真的有夠可愛XD【Ina/Kiara/Calli】【hololive-EN】【中英字幕】",
-          "channel_name": "DD烤肉MAN",
-          "published_at": null,
-          "duration_seconds": 194,
-          "source_start_seconds": 742,
-          "attach_type": "track",
-          "track_index": 2,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 3,
@@ -284,6 +244,45 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "mVAOl6pfj3E",
+      "title": "Kiara's Dance Made Everyone Go Wild 😳 #hololive #shorts #vtuber",
+      "channel_name": "Aiko Okonomiyaki",
+      "published_at": null,
+      "duration_seconds": 12,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "t808asPbiNY",
+      "title": "Calli and Kiara Found Out Ina has been Terrorizing Her Fans... (Hololive)",
+      "channel_name": "Whatopia",
+      "published_at": null,
+      "duration_seconds": 103,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "tXgRgSUYpmk",
+      "title": "祭司在神話組五週年LIVE各種可愛的瞬間!站不穩差點滑倒真的有夠可愛XD【Ina/Kiara/Calli】【hololive-EN】【中英字幕】",
+      "channel_name": "DD烤肉MAN",
+      "published_at": null,
+      "duration_seconds": 194,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "GQuqt0AM_2M",
       "title": "Ina Spends So Much Time On The Floor She Got An Award For It!!!",

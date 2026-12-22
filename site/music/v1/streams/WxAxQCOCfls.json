@@ -243,47 +243,7 @@
         "Minato Aqua"
       ],
       "version_note": "1コーラス",
-      "clips": [
-        {
-          "clip_video_id": "GWeP5Ehiwpw",
-          "title": "Aqua's hiding her gaming addiction just like four years ago 【Hololive】",
-          "channel_name": "Sanest Tamanegi",
-          "published_at": null,
-          "duration_seconds": 184,
-          "source_start_seconds": 4563,
-          "attach_type": "track",
-          "track_index": 14,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "Wxz_fGHBa0Y",
-          "title": "Aqua tiene una dulce forma de prepararse antes de una canción dura. [Hololive Sub Español]",
-          "channel_name": "Genki Damas y mas. [Clips de Vtubers Diarios]",
-          "published_at": null,
-          "duration_seconds": 67,
-          "source_start_seconds": 4563,
-          "attach_type": "track",
-          "track_index": 14,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "riJmctwabPw",
-          "title": "【阿夸的煩惱】學會了一個人看電影的阿夸(^ρ^)/,但還是無法跨越一個人買爆米花的高牆...[Hololive 中文]",
-          "channel_name": "NaCl fish",
-          "published_at": null,
-          "duration_seconds": 433,
-          "source_start_seconds": 4563,
-          "attach_type": "track",
-          "track_index": 14,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 15,
@@ -449,6 +409,45 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "GWeP5Ehiwpw",
+      "title": "Aqua's hiding her gaming addiction just like four years ago 【Hololive】",
+      "channel_name": "Sanest Tamanegi",
+      "published_at": null,
+      "duration_seconds": 184,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Wxz_fGHBa0Y",
+      "title": "Aqua tiene una dulce forma de prepararse antes de una canción dura. [Hololive Sub Español]",
+      "channel_name": "Genki Damas y mas. [Clips de Vtubers Diarios]",
+      "published_at": null,
+      "duration_seconds": 67,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "riJmctwabPw",
+      "title": "【阿夸的煩惱】學會了一個人看電影的阿夸(^ρ^)/,但還是無法跨越一個人買爆米花的高牆...[Hololive 中文]",
+      "channel_name": "NaCl fish",
+      "published_at": null,
+      "duration_seconds": 433,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "-md_hfPcl-8",
       "title": "味を聞かれるとテンパって食べたい味を間違える陰キャの王w【ホロライブ/切り抜き】",

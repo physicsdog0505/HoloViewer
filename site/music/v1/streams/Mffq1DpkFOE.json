@@ -147,34 +147,7 @@
         "Shirogane Noel"
       ],
       "version_note": "安可曲",
-      "clips": [
-        {
-          "clip_video_id": "IW6-Zt-8ggU",
-          "title": "【総集編】エッッなセンシティブ発言をするホロメンまとめ【ホロライブ 切り抜き、作業用】",
-          "channel_name": "マリアージュ【V切り抜きch】",
-          "published_at": null,
-          "duration_seconds": 3015,
-          "source_start_seconds": 4070,
-          "attach_type": "track",
-          "track_index": 8,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "g1bJ3maoFfk",
-          "title": "【手描き】ホロライブ2024総集編②【かたくりこ/ホロライブ切り抜き/切り抜き漫画】Best of Hololive 2024: The CUTEST Moments",
-          "channel_name": "かたくりこ",
-          "published_at": null,
-          "duration_seconds": 897,
-          "source_start_seconds": 4070,
-          "attach_type": "track",
-          "track_index": 8,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     }
   ],
   "talk_chapters": [
@@ -220,6 +193,32 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "IW6-Zt-8ggU",
+      "title": "【総集編】エッッなセンシティブ発言をするホロメンまとめ【ホロライブ 切り抜き、作業用】",
+      "channel_name": "マリアージュ【V切り抜きch】",
+      "published_at": null,
+      "duration_seconds": 3015,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "g1bJ3maoFfk",
+      "title": "【手描き】ホロライブ2024総集編②【かたくりこ/ホロライブ切り抜き/切り抜き漫画】Best of Hololive 2024: The CUTEST Moments",
+      "channel_name": "かたくりこ",
+      "published_at": null,
+      "duration_seconds": 897,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "6LoRKDjEhWY",
       "title": "【手描き】食べまくるノエル #shorts 【白銀ノエル/火威青/ホロライブ切り抜き/切り抜き漫画】",

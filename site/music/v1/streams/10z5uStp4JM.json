@@ -211,21 +211,7 @@
         "Houshou Marine"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "fQgahnNKehg",
-          "title": "Marine doesn't believe Ao-kun's words.",
-          "channel_name": "Hololive in English and Japanese",
-          "published_at": null,
-          "duration_seconds": 177,
-          "source_start_seconds": 4950,
-          "attach_type": "track",
-          "track_index": 12,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 13,
@@ -303,6 +289,19 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "fQgahnNKehg",
+      "title": "Marine doesn't believe Ao-kun's words.",
+      "channel_name": "Hololive in English and Japanese",
+      "published_at": null,
+      "duration_seconds": 177,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "2FYnmQ1jr98",
       "title": "【面白まとめ】マリン船長ですら恐怖するヤバいリスナーpart11【宝鐘マリン/ホロライブ切り抜き】",

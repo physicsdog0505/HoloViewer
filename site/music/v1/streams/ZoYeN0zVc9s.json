@@ -211,21 +211,7 @@
         "Kureiji Ollie"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "mSKpybUaUWQ",
-          "title": "Ollie releasing a new game【Hololive EN Sub】",
-          "channel_name": "Holy Coconut Clips",
-          "published_at": null,
-          "duration_seconds": 219,
-          "source_start_seconds": 4823,
-          "attach_type": "track",
-          "track_index": 12,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 13,
@@ -375,6 +361,19 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "mSKpybUaUWQ",
+      "title": "Ollie releasing a new game【Hololive EN Sub】",
+      "channel_name": "Holy Coconut Clips",
+      "published_at": null,
+      "duration_seconds": 219,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "N2eXZ9UWd-8",
       "title": "[Not an April fool prank] Ollie is releasing a game",

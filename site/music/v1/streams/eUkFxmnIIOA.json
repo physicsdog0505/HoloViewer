@@ -275,34 +275,7 @@
         "Otonose Kanade"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "v1IHHDxH2iM",
-          "title": "Ui-mama Shows Up In Kanade's Chat (Shigure Ui & Otonose Kanade / Hololive) [Eng Subs]",
-          "channel_name": "Yura",
-          "published_at": null,
-          "duration_seconds": 116,
-          "source_start_seconds": 7100,
-          "attach_type": "track",
-          "track_index": 16,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "vK-2HPmCHAk",
-          "title": "奏ちゃんが連休最終日に現れておまえらを煽った日の歌枠雑談まとめ【ホロライブ切り抜き/音乃瀬奏】",
-          "channel_name": "リコーダー【音乃瀬奏切り抜きチャンネル】",
-          "published_at": null,
-          "duration_seconds": 418,
-          "source_start_seconds": 7100,
-          "attach_type": "track",
-          "track_index": 16,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     }
   ],
   "talk_chapters": [
@@ -444,6 +417,32 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "v1IHHDxH2iM",
+      "title": "Ui-mama Shows Up In Kanade's Chat (Shigure Ui & Otonose Kanade / Hololive) [Eng Subs]",
+      "channel_name": "Yura",
+      "published_at": null,
+      "duration_seconds": 116,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "vK-2HPmCHAk",
+      "title": "奏ちゃんが連休最終日に現れておまえらを煽った日の歌枠雑談まとめ【ホロライブ切り抜き/音乃瀬奏】",
+      "channel_name": "リコーダー【音乃瀬奏切り抜きチャンネル】",
+      "published_at": null,
+      "duration_seconds": 418,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "GUIwu9fCxK4",
       "title": "リスナーに紛れてコメントするういおばあちゃんに反応する奏ちゃん【ホロライブ切り抜き/音乃瀬奏/しぐれうい/DEV_IS/ReGLOSS】",

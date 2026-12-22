@@ -403,21 +403,7 @@
         "AZKi"
       ],
       "version_note": "演唱期間達成 1,234,567 訂閱目標",
-      "clips": [
-        {
-          "clip_video_id": "myjaDNHH8Rw",
-          "title": "這些Holomem加上如此嶄新的3D企劃www 不愧是AZKi~開拓出了全新的ASMR系列ww【AZKi 】【Hololive中文精華】",
-          "channel_name": "單推AZKiの開拓者",
-          "published_at": null,
-          "duration_seconds": 269,
-          "source_start_seconds": 9933,
-          "attach_type": "track",
-          "track_index": 24,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     }
   ],
   "talk_chapters": [
@@ -486,7 +472,21 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "myjaDNHH8Rw",
+      "title": "這些Holomem加上如此嶄新的3D企劃www 不愧是AZKi~開拓出了全新的ASMR系列ww【AZKi 】【Hololive中文精華】",
+      "channel_name": "單推AZKiの開拓者",
+      "published_at": null,
+      "duration_seconds": 269,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "FQ7oSUS1TcA",
   "source_generated_at": ""
 }

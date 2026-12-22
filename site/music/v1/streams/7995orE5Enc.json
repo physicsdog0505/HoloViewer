@@ -83,34 +83,7 @@
         "Shirakami Fubuki"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "aBxQtYIHy-Q",
-          "title": "AZKi瘋狂稱讚白上吹雪的生日LIVE和原創曲,讓好狐害羞臉紅得一直把玩外套的拉鏈www【hololive中文字幕精華】",
-          "channel_name": "えりっくEric",
-          "published_at": null,
-          "duration_seconds": 165,
-          "source_start_seconds": 1410,
-          "attach_type": "track",
-          "track_index": 4,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "aPIqqwlDCGs",
-          "title": "白上吹雪在生日LIVE上突然變身成了新3D模組!和新2D一樣超可愛!【hololive中文字幕精華】",
-          "channel_name": "えりっくEric",
-          "published_at": null,
-          "duration_seconds": 130,
-          "source_start_seconds": 1410,
-          "attach_type": "track",
-          "track_index": 4,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 5,
@@ -292,6 +265,32 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "aBxQtYIHy-Q",
+      "title": "AZKi瘋狂稱讚白上吹雪的生日LIVE和原創曲,讓好狐害羞臉紅得一直把玩外套的拉鏈www【hololive中文字幕精華】",
+      "channel_name": "えりっくEric",
+      "published_at": null,
+      "duration_seconds": 165,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "aPIqqwlDCGs",
+      "title": "白上吹雪在生日LIVE上突然變身成了新3D模組!和新2D一樣超可愛!【hololive中文字幕精華】",
+      "channel_name": "えりっくEric",
+      "published_at": null,
+      "duration_seconds": 130,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "7wuv10AVBuk",
       "title": "褒めちぎるあずきちにガチ照れするフブキングが可愛すぎる!【ホロライブ/AZKi/白上フブキ】",

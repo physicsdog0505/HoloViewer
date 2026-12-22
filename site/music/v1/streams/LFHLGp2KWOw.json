@@ -179,34 +179,7 @@
         "Kikirara Vivi"
       ],
       "version_note": "Encore",
-      "clips": [
-        {
-          "clip_video_id": "M0DSKWdJaJ8",
-          "title": "ヴィヴィすうちゃんの支えに涙とぺこらのヴィヴィ野郎とちいかわパーク枠に気付き爆笑【綺々羅々ヴィヴィ/兎田ぺこら/水宮枢/ホロライブ切り抜き】",
-          "channel_name": "ホロDEV_ISの部屋",
-          "published_at": null,
-          "duration_seconds": 634,
-          "source_start_seconds": 6159,
-          "attach_type": "track",
-          "track_index": 10,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "QsILNv5rETI",
-          "title": "ヴィヴィの涙とチャットの向こうで泣いていた枢ちゃん【水宮枢/綺々羅々ヴィヴィ/ホロライブ/DEV_IS/切り抜き/CC/clip】",
-          "channel_name": "ホロライブ きりぬきやさん",
-          "published_at": null,
-          "duration_seconds": 346,
-          "source_start_seconds": 6159,
-          "attach_type": "track",
-          "track_index": 10,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     }
   ],
   "talk_chapters": [
@@ -236,6 +209,32 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "M0DSKWdJaJ8",
+      "title": "ヴィヴィすうちゃんの支えに涙とぺこらのヴィヴィ野郎とちいかわパーク枠に気付き爆笑【綺々羅々ヴィヴィ/兎田ぺこら/水宮枢/ホロライブ切り抜き】",
+      "channel_name": "ホロDEV_ISの部屋",
+      "published_at": null,
+      "duration_seconds": 634,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "QsILNv5rETI",
+      "title": "ヴィヴィの涙とチャットの向こうで泣いていた枢ちゃん【水宮枢/綺々羅々ヴィヴィ/ホロライブ/DEV_IS/切り抜き/CC/clip】",
+      "channel_name": "ホロライブ きりぬきやさん",
+      "published_at": null,
+      "duration_seconds": 346,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "0eKaGiv6z-Y",
       "title": "PekoVivi Went to Chiikawa Park",

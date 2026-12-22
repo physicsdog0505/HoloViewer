@@ -99,21 +99,7 @@
         "Nekomata Okayu"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "6KWQhWJ9k_s",
-          "title": "【ホロ7DTDハード】2ヶ月に渡る期間の最終日を終えたホロメン11人の感想まとめ「終わっちゃうの寂しい」【ホロライブ 切り抜き/大神ミオ】",
-          "channel_name": "せん【ホロライブ切り抜き】",
-          "published_at": null,
-          "duration_seconds": 689,
-          "source_start_seconds": 1793,
-          "attach_type": "track",
-          "track_index": 5,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 6,
@@ -238,7 +224,21 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "6KWQhWJ9k_s",
+      "title": "【ホロ7DTDハード】2ヶ月に渡る期間の最終日を終えたホロメン11人の感想まとめ「終わっちゃうの寂しい」【ホロライブ 切り抜き/大神ミオ】",
+      "channel_name": "せん【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 689,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "Mh0Vo6stuGI",
   "source_generated_at": ""
 }

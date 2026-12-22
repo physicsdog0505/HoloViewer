@@ -163,21 +163,7 @@
         "AZKi"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "SlqkyRLrivQ",
-          "title": "即使心中充滿不舍和悲傷,我們也要祝福青君有個幸福快樂,健健康康的未來【AZKi x 火威青】【hololive中文】",
-          "channel_name": "單推AZKiの開拓者",
-          "published_at": null,
-          "duration_seconds": 160,
-          "source_start_seconds": 3910,
-          "attach_type": "track",
-          "track_index": 9,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 10,
@@ -246,7 +232,21 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "SlqkyRLrivQ",
+      "title": "即使心中充滿不舍和悲傷,我們也要祝福青君有個幸福快樂,健健康康的未來【AZKi x 火威青】【hololive中文】",
+      "channel_name": "單推AZKiの開拓者",
+      "published_at": null,
+      "duration_seconds": 160,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "8dcekJBktfA",
   "source_generated_at": ""
 }

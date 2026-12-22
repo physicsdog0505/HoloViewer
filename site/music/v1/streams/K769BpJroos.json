@@ -209,47 +209,7 @@
         "IRyS"
       ],
       "version_note": "片尾清唱片段",
-      "clips": [
-        {
-          "clip_video_id": "10Cjek7hVLw",
-          "title": "IRyS才剛拆完聖誕老人,Ollie馬上回來再做!原來Ollie來En伺服器做聖誕老人要變成常態了!?【HoloID/HoloEn/Ollie/IRyS】",
-          "channel_name": "自由な男",
-          "published_at": null,
-          "duration_seconds": 358,
-          "source_start_seconds": 8567,
-          "attach_type": "track",
-          "track_index": 11,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "2WYp_59kpO4",
-          "title": "IRyS can't stop saying C-T-R-L",
-          "channel_name": "Myth CH",
-          "published_at": null,
-          "duration_seconds": 51,
-          "source_start_seconds": 8567,
-          "attach_type": "track",
-          "track_index": 11,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "fqIK5CoiZF4",
-          "title": "IRySoda汽水配方完全公開!【IRyS】【中文字幕】【HololiveEN】",
-          "channel_name": "みらくる",
-          "published_at": null,
-          "duration_seconds": 22,
-          "source_start_seconds": 8567,
-          "attach_type": "track",
-          "track_index": 11,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     }
   ],
   "talk_chapters": [
@@ -271,6 +231,45 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "10Cjek7hVLw",
+      "title": "IRyS才剛拆完聖誕老人,Ollie馬上回來再做!原來Ollie來En伺服器做聖誕老人要變成常態了!?【HoloID/HoloEn/Ollie/IRyS】",
+      "channel_name": "自由な男",
+      "published_at": null,
+      "duration_seconds": 358,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "2WYp_59kpO4",
+      "title": "IRyS can't stop saying C-T-R-L",
+      "channel_name": "Myth CH",
+      "published_at": null,
+      "duration_seconds": 51,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "fqIK5CoiZF4",
+      "title": "IRySoda汽水配方完全公開!【IRyS】【中文字幕】【HololiveEN】",
+      "channel_name": "みらくる",
+      "published_at": null,
+      "duration_seconds": 22,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "_fesJBTPGd8",
       "title": "WE LOVE YOU!",

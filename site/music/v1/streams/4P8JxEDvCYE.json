@@ -158,63 +158,11 @@
       "version_note": "さかずき特別合唱版",
       "clips": [
         {
-          "clip_video_id": "-r5jtxK4Qto",
-          "title": "AZKi和沙花叉在測試YT Ban頻道的禁忌邊緣線www【Hololive中文精華】【AZKi x 沙花叉克蘿耶/ 沙花叉クロヱ】",
-          "channel_name": "單推AZKiの開拓者",
-          "published_at": null,
-          "duration_seconds": 99,
-          "source_start_seconds": 3301,
-          "attach_type": "track",
-          "track_index": 8,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "47DORc-1cmo",
-          "title": "聽到AZKi蘿莉版咬咬的虎鯨,差點不獸控制w 【沙花叉クロヱ】【hololive精華】",
-          "channel_name": "沙花叉の可愛飼育員",
-          "published_at": null,
-          "duration_seconds": 111,
-          "source_start_seconds": 3301,
-          "attach_type": "track",
-          "track_index": 8,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
           "clip_video_id": "4L1h48Q00so",
           "title": "【歌詞付き】擬態ごっこ(gitaigokko)・沙花叉クロヱ(sakamatakuroe)【AZKi/沙花叉クロヱ/歌枠(2023/7/18)】",
           "channel_name": "hololive Singing Stream Clipping",
           "published_at": null,
           "duration_seconds": 149,
-          "source_start_seconds": 3301,
-          "attach_type": "track",
-          "track_index": 8,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "fj1ONe-t0mY",
-          "title": "煩惱中的AZKi也好可愛,虎鯨的天才命名AZKi極度好評【沙花叉クロヱ】【hololive精華】",
-          "channel_name": "沙花叉の可愛飼育員",
-          "published_at": null,
-          "duration_seconds": 99,
-          "source_start_seconds": 3301,
-          "attach_type": "track",
-          "track_index": 8,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "mVksHquK-GM",
-          "title": "當AZKi說出虎鯨的招呼語的時候,似乎會變成蘿莉?!【AZKi】【沙花叉クロヱ】【hololive中文】",
-          "channel_name": "辣醬烤肉　タバスコ切り抜きチャンネル",
-          "published_at": null,
-          "duration_seconds": 168,
           "source_start_seconds": 3301,
           "attach_type": "track",
           "track_index": 8,
@@ -239,34 +187,7 @@
         "Sakamata Chloe"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "FNUZK_RTUXc",
-          "title": "【7/18】ホロライブの昨日の見所まとめてみました【博衣こより・姫森ルーナ・白上フブキ・風真いろは・AZKi・鷹嶺ルイ・湊あくあ・猫又おかゆ/ホロライブ切り抜き】",
-          "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
-          "published_at": null,
-          "duration_seconds": 1767,
-          "source_start_seconds": 3560,
-          "attach_type": "track",
-          "track_index": 9,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "g5wU27x2OzY",
-          "title": "【手描き】みぎ ホロライブ切り抜きまとめ③2023年12月〜【Hololive/ホロライブ切り抜き/ReGLOSS/Hololive English】",
-          "channel_name": "みぎ_Migi",
-          "published_at": null,
-          "duration_seconds": 1124,
-          "source_start_seconds": 3560,
-          "attach_type": "track",
-          "track_index": 9,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     }
   ],
   "talk_chapters": [
@@ -352,6 +273,84 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "-r5jtxK4Qto",
+      "title": "AZKi和沙花叉在測試YT Ban頻道的禁忌邊緣線www【Hololive中文精華】【AZKi x 沙花叉克蘿耶/ 沙花叉クロヱ】",
+      "channel_name": "單推AZKiの開拓者",
+      "published_at": null,
+      "duration_seconds": 99,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "47DORc-1cmo",
+      "title": "聽到AZKi蘿莉版咬咬的虎鯨,差點不獸控制w 【沙花叉クロヱ】【hololive精華】",
+      "channel_name": "沙花叉の可愛飼育員",
+      "published_at": null,
+      "duration_seconds": 111,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "fj1ONe-t0mY",
+      "title": "煩惱中的AZKi也好可愛,虎鯨的天才命名AZKi極度好評【沙花叉クロヱ】【hololive精華】",
+      "channel_name": "沙花叉の可愛飼育員",
+      "published_at": null,
+      "duration_seconds": 99,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "mVksHquK-GM",
+      "title": "當AZKi說出虎鯨的招呼語的時候,似乎會變成蘿莉?!【AZKi】【沙花叉クロヱ】【hololive中文】",
+      "channel_name": "辣醬烤肉　タバスコ切り抜きチャンネル",
+      "published_at": null,
+      "duration_seconds": 168,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "FNUZK_RTUXc",
+      "title": "【7/18】ホロライブの昨日の見所まとめてみました【博衣こより・姫森ルーナ・白上フブキ・風真いろは・AZKi・鷹嶺ルイ・湊あくあ・猫又おかゆ/ホロライブ切り抜き】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 1767,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "g5wU27x2OzY",
+      "title": "【手描き】みぎ ホロライブ切り抜きまとめ③2023年12月〜【Hololive/ホロライブ切り抜き/ReGLOSS/Hololive English】",
+      "channel_name": "みぎ_Migi",
+      "published_at": null,
+      "duration_seconds": 1124,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "1XQPf2kNH6o",
       "title": "何故かロリに?可愛すぎるあずきちのばっくばっく♡【ホロライブ/AZKi/沙花叉クロヱ】",

@@ -147,34 +147,7 @@
         "Ichijou Ririka"
       ],
       "version_note": "清唱一小段",
-      "clips": [
-        {
-          "clip_video_id": "nIUuVsbQnqM",
-          "title": "【エイプリルフール】ホロライブ配信エイプリルフールこれ好きまとめ【天音かなた/音乃瀬奏/白銀ノエル/水宮枢/輪堂千速/一条莉々華/角巻わため/大空スバル/さくらみこ/猫又おかゆ/ホロライブ/切り抜き】",
-          "channel_name": "ホロライブノート",
-          "published_at": null,
-          "duration_seconds": 966,
-          "source_start_seconds": 2507,
-          "attach_type": "track",
-          "track_index": 8,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "wNtWupx7VvA",
-          "title": "一片帶你看完2025年hololive愚人節企劃精華-(共20人)【兎田ぺこら/天音かなた/大空スバル/さくらみこ/音乃瀬奏/白銀ノエル/角巻わため/水宮枢/輪堂千速/一条莉々華/猫又おかゆ】",
-          "channel_name": "KenSanけんさん",
-          "published_at": null,
-          "duration_seconds": 1130,
-          "source_start_seconds": 2507,
-          "attach_type": "track",
-          "track_index": 8,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 9,
@@ -348,6 +321,32 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "nIUuVsbQnqM",
+      "title": "【エイプリルフール】ホロライブ配信エイプリルフールこれ好きまとめ【天音かなた/音乃瀬奏/白銀ノエル/水宮枢/輪堂千速/一条莉々華/角巻わため/大空スバル/さくらみこ/猫又おかゆ/ホロライブ/切り抜き】",
+      "channel_name": "ホロライブノート",
+      "published_at": null,
+      "duration_seconds": 966,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "wNtWupx7VvA",
+      "title": "一片帶你看完2025年hololive愚人節企劃精華-(共20人)【兎田ぺこら/天音かなた/大空スバル/さくらみこ/音乃瀬奏/白銀ノエル/角巻わため/水宮枢/輪堂千速/一条莉々華/猫又おかゆ】",
+      "channel_name": "KenSanけんさん",
+      "published_at": null,
+      "duration_seconds": 1130,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "0fjOm0NK_a4",
       "title": "【歌詞付き】翼をください(Tsubasa wo Kudasai)【一条莉々華/歌枠(2025/4/1)】",

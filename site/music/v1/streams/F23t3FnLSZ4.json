@@ -155,19 +155,6 @@
           "talk_index": null,
           "match_method": "title_alias_match",
           "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "Fe9u6zUg5-8",
-          "title": "【10/5】ホロライブの昨日の見所まとめてみました【桃鈴ねね・宝鐘マリン・不知火フレア・天音かなた・獅白ぼたん・角巻わため・兎田ぺこら・湊あくあ/ホロライブ切り抜き】",
-          "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
-          "published_at": null,
-          "duration_seconds": 723,
-          "source_start_seconds": 2200,
-          "attach_type": "track",
-          "track_index": 6,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
         }
       ]
     },
@@ -207,6 +194,19 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "Fe9u6zUg5-8",
+      "title": "【10/5】ホロライブの昨日の見所まとめてみました【桃鈴ねね・宝鐘マリン・不知火フレア・天音かなた・獅白ぼたん・角巻わため・兎田ぺこら・湊あくあ/ホロライブ切り抜き】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 723,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "7UmknKDfExQ",
       "title": "Kanata Meets A Kid And Awakens Her Maternal Instinct",

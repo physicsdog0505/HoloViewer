@@ -68,34 +68,7 @@
         "AZKi"
       ],
       "version_note": "由風真いろは於旁應援合聲",
-      "clips": [
-        {
-          "clip_video_id": "HNws4tFqedQ",
-          "title": "クリスマスイブに2人で一緒に5回行動するあずいろまとめ【AZKi/風真いろは/ホロライブ切り抜き/ #あずいろ 】",
-          "channel_name": "かざま隊 切り抜き侍 / ゆずみかん【ホロライブ切り抜き】",
-          "published_at": null,
-          "duration_seconds": 1421,
-          "source_start_seconds": 681,
-          "attach_type": "track",
-          "track_index": 3,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "pSsFDRVVVao",
-          "title": "【中文字幕】風真和AZKi在平安夜, 五連貼貼!!!【風真いろは/AZKi/兎田ぺこら/天音かなた/ホロライブ/風真伊呂波/AZKi/兔田佩克拉/天音彼方/Hololive】",
-          "channel_name": "忍者村烤肉機",
-          "published_at": null,
-          "duration_seconds": 673,
-          "source_start_seconds": 681,
-          "attach_type": "track",
-          "track_index": 3,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 4,
@@ -141,7 +114,34 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "HNws4tFqedQ",
+      "title": "クリスマスイブに2人で一緒に5回行動するあずいろまとめ【AZKi/風真いろは/ホロライブ切り抜き/ #あずいろ 】",
+      "channel_name": "かざま隊 切り抜き侍 / ゆずみかん【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 1421,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "pSsFDRVVVao",
+      "title": "【中文字幕】風真和AZKi在平安夜, 五連貼貼!!!【風真いろは/AZKi/兎田ぺこら/天音かなた/ホロライブ/風真伊呂波/AZKi/兔田佩克拉/天音彼方/Hololive】",
+      "channel_name": "忍者村烤肉機",
+      "published_at": null,
+      "duration_seconds": 673,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "_vCzHm4ZQcE",
   "source_generated_at": ""
 }

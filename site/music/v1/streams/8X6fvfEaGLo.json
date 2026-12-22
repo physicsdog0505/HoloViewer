@@ -147,73 +147,7 @@
         "Tsunomaki Watame"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "0evUKq5XpaM",
-          "title": "【6/19】ホロライブの昨日の見所まとめてみました【戌神ころね・癒月ちょこ・白銀ノエル・大空スバル・兎田ぺこら・桐生ココ・夏色まつり・猫又おかゆ・常闇トワ・宝鐘マリン・湊あくあ/ホロライブ切り抜き】",
-          "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
-          "published_at": null,
-          "duration_seconds": 725,
-          "source_start_seconds": 4330,
-          "attach_type": "track",
-          "track_index": 8,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "YeB_aKWtTQA",
-          "title": "【hololive中文】【角卷綿芽】被觀眾發現わため看的YT頻道是哪個w【中文翻譯】",
-          "channel_name": "Hololiveが単推し",
-          "published_at": null,
-          "duration_seconds": 122,
-          "source_start_seconds": 4330,
-          "attach_type": "track",
-          "track_index": 8,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "_y9xb3I3ILY",
-          "title": "【角巻わため】因劇本要求,切換成綿芽妹妹的大叔羊 與 已經壞掉的哥哥【角卷綿芽】【Hololive中文/Vtuber精華】",
-          "channel_name": "席可翻譯【星川烤肉屋】",
-          "published_at": null,
-          "duration_seconds": 62,
-          "source_start_seconds": 4330,
-          "attach_type": "track",
-          "track_index": 8,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "iEVcEdbWAbc",
-          "title": "【角巻わため】綿芽非常順的講出露西亞是砧板...看來羽衣媽媽在冰箱不會孤單了 【角卷綿芽/露西亞】【Hololive中文/Vtuber精華】",
-          "channel_name": "席可翻譯【星川烤肉屋】",
-          "published_at": null,
-          "duration_seconds": 89,
-          "source_start_seconds": 4330,
-          "attach_type": "track",
-          "track_index": 8,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "uIO1iWpF5Is",
-          "title": "【角巻わため】還沒買生日套組的注意! 趁綿芽親簽還沒喊停之前趕快購買!!【角卷綿芽】【Hololive中文/Vtuber精華】",
-          "channel_name": "席可翻譯【星川烤肉屋】",
-          "published_at": null,
-          "duration_seconds": 20,
-          "source_start_seconds": 4330,
-          "attach_type": "track",
-          "track_index": 8,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 9,
@@ -366,6 +300,71 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "0evUKq5XpaM",
+      "title": "【6/19】ホロライブの昨日の見所まとめてみました【戌神ころね・癒月ちょこ・白銀ノエル・大空スバル・兎田ぺこら・桐生ココ・夏色まつり・猫又おかゆ・常闇トワ・宝鐘マリン・湊あくあ/ホロライブ切り抜き】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 725,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "YeB_aKWtTQA",
+      "title": "【hololive中文】【角卷綿芽】被觀眾發現わため看的YT頻道是哪個w【中文翻譯】",
+      "channel_name": "Hololiveが単推し",
+      "published_at": null,
+      "duration_seconds": 122,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "_y9xb3I3ILY",
+      "title": "【角巻わため】因劇本要求,切換成綿芽妹妹的大叔羊 與 已經壞掉的哥哥【角卷綿芽】【Hololive中文/Vtuber精華】",
+      "channel_name": "席可翻譯【星川烤肉屋】",
+      "published_at": null,
+      "duration_seconds": 62,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "iEVcEdbWAbc",
+      "title": "【角巻わため】綿芽非常順的講出露西亞是砧板...看來羽衣媽媽在冰箱不會孤單了 【角卷綿芽/露西亞】【Hololive中文/Vtuber精華】",
+      "channel_name": "席可翻譯【星川烤肉屋】",
+      "published_at": null,
+      "duration_seconds": 89,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "uIO1iWpF5Is",
+      "title": "【角巻わため】還沒買生日套組的注意! 趁綿芽親簽還沒喊停之前趕快購買!!【角卷綿芽】【Hololive中文/Vtuber精華】",
+      "channel_name": "席可翻譯【星川烤肉屋】",
+      "published_at": null,
+      "duration_seconds": 20,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "BpMmfih6aZ4",
       "title": "【Vtuber中文】綿芽其實是野原新之助!?【角巻わため】",

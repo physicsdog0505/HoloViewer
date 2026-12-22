@@ -147,21 +147,7 @@
         "Omaru Polka"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "v_ZlvlN93g8",
-          "title": "【#宝鐘マリン生誕祭2022】ポルカが語る､マリン船長LIVEの最高さとオリ曲の『4つの属性』【ホロライブ切り抜き/尾丸ポルカ/宝鐘マリン】",
-          "channel_name": "【ホロライブ切り抜きch】🐧ペンギン",
-          "published_at": null,
-          "duration_seconds": 101,
-          "source_start_seconds": 2267,
-          "attach_type": "track",
-          "track_index": 8,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 9,
@@ -223,6 +209,19 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "v_ZlvlN93g8",
+      "title": "【#宝鐘マリン生誕祭2022】ポルカが語る､マリン船長LIVEの最高さとオリ曲の『4つの属性』【ホロライブ切り抜き/尾丸ポルカ/宝鐘マリン】",
+      "channel_name": "【ホロライブ切り抜きch】🐧ペンギン",
+      "published_at": null,
+      "duration_seconds": 101,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "2LksN8juylY",
       "title": "ホロライブ 2000年代ジャンプアニソンメドレー",

@@ -206,45 +206,6 @@
           "talk_index": null,
           "match_method": "title_alias_match",
           "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "Igy1QlK8BkI",
-          "title": "Anya也是愛麗絲!生日live主題參考了漫遊奇境!埋藏了很多用心的隱藏要素!选曲的编排也有深意?渐渐疯狂...?【Anya Melfissa】【hololive中文】",
-          "channel_name": "Vtuber烤肉聯盟[歡迎加入]",
-          "published_at": null,
-          "duration_seconds": 427,
-          "source_start_seconds": 3168,
-          "attach_type": "track",
-          "track_index": 10,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "jIviHj5aYa8",
-          "title": "原來讓 IRyS大受打擊的兩歲Anya是即興發揮!起源還要追溯到 IRyS的八歲海中牛奶【Anya Melfissa | 不知火フレア | IRyS | 姫森ルーナ】【hololive中文】",
-          "channel_name": "Vtuber烤肉聯盟[歡迎加入]",
-          "published_at": null,
-          "duration_seconds": 173,
-          "source_start_seconds": 3168,
-          "attach_type": "track",
-          "track_index": 10,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "sIrGU6aYif8",
-          "title": "被好狐誇讚的Anya化身超級司空部,並說出了變態大叔般的言語...【Anya Melfissa | 白上フブキ】【hololive中文】",
-          "channel_name": "Vtuber烤肉聯盟[歡迎加入]",
-          "published_at": null,
-          "duration_seconds": 177,
-          "source_start_seconds": 3168,
-          "attach_type": "track",
-          "track_index": 10,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
         }
       ]
     }
@@ -292,6 +253,45 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "Igy1QlK8BkI",
+      "title": "Anya也是愛麗絲!生日live主題參考了漫遊奇境!埋藏了很多用心的隱藏要素!选曲的编排也有深意?渐渐疯狂...?【Anya Melfissa】【hololive中文】",
+      "channel_name": "Vtuber烤肉聯盟[歡迎加入]",
+      "published_at": null,
+      "duration_seconds": 427,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "jIviHj5aYa8",
+      "title": "原來讓 IRyS大受打擊的兩歲Anya是即興發揮!起源還要追溯到 IRyS的八歲海中牛奶【Anya Melfissa | 不知火フレア | IRyS | 姫森ルーナ】【hololive中文】",
+      "channel_name": "Vtuber烤肉聯盟[歡迎加入]",
+      "published_at": null,
+      "duration_seconds": 173,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "sIrGU6aYif8",
+      "title": "被好狐誇讚的Anya化身超級司空部,並說出了變態大叔般的言語...【Anya Melfissa | 白上フブキ】【hololive中文】",
+      "channel_name": "Vtuber烤肉聯盟[歡迎加入]",
+      "published_at": null,
+      "duration_seconds": 177,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "-LzM3y74jc0",
       "title": "【lyrics】モエチャッカファイア(MoeChakkaFire)・弌誠(issey)【Anya Melfissa/3DLive(2025/3/12)】",

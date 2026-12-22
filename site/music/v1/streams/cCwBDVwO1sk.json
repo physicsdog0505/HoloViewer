@@ -163,34 +163,7 @@
         "Momosuzu Nene"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "LdQYljH1_as",
-          "title": "ねねちの考えるラインの話と知らない間に解禁していたラミィのラインにあわせてラインをずらした話【ホロライブ切り抜き】",
-          "channel_name": "きりぬき研究所",
-          "published_at": null,
-          "duration_seconds": 535,
-          "source_start_seconds": 3965,
-          "attach_type": "track",
-          "track_index": 9,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "nfPWU4yVL_w",
-          "title": "配信終了と思いきやヤンデレっぽく迫って来るねねち(全画面推奨)【ホロライブ切り抜き】",
-          "channel_name": "きりぬき研究所",
-          "published_at": null,
-          "duration_seconds": 129,
-          "source_start_seconds": 3965,
-          "attach_type": "track",
-          "track_index": 9,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 10,
@@ -276,6 +249,32 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "LdQYljH1_as",
+      "title": "ねねちの考えるラインの話と知らない間に解禁していたラミィのラインにあわせてラインをずらした話【ホロライブ切り抜き】",
+      "channel_name": "きりぬき研究所",
+      "published_at": null,
+      "duration_seconds": 535,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "nfPWU4yVL_w",
+      "title": "配信終了と思いきやヤンデレっぽく迫って来るねねち(全画面推奨)【ホロライブ切り抜き】",
+      "channel_name": "きりぬき研究所",
+      "published_at": null,
+      "duration_seconds": 129,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "AfCJAVKVSm4",
       "title": "『ラインの向こう側のねねち』『ラインを超えてくるラミィ』『普通にむっつりなおまるんししろん』とねぽらぼがスケベ集団過ぎて戦慄する桃鈴ねね【ホロライブ/桃鈴ねね】",

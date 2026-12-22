@@ -123,60 +123,7 @@
         "Ouro Kronii"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "1UwEIF_qtyM",
-          "title": "Ame回來了!! 特別嘉賓出現在Kronii的3D生日Live!! 2024年的道別說好的會再次見面真的成真了!!【Ouro Kronii】【Amelia Watson】【Hololive 中文精華】",
-          "channel_name": "單推的DD烤肉Man",
-          "published_at": null,
-          "duration_seconds": 148,
-          "source_start_seconds": 1908,
-          "attach_type": "track",
-          "track_index": 6,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "A5ysimHpHlA",
-          "title": "AMEEEEEEEEE!!! did you know Ouro Kronii invited The Famous Announcer from Paladins Amelia Watson on",
-          "channel_name": "Kazuki ICh. 【Ame Clip】",
-          "published_at": null,
-          "duration_seconds": 15,
-          "source_start_seconds": 1908,
-          "attach_type": "track",
-          "track_index": 6,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "RicOxo_lEZM",
-          "title": "違反天界法規的女神Kronii慘遭囚禁! 她能成功說服IRyS解救她嗎?【Ouro Kronii】【IRyS】【Hololive 中文】",
-          "channel_name": "Kahng",
-          "published_at": null,
-          "duration_seconds": 507,
-          "source_start_seconds": 1908,
-          "attach_type": "track",
-          "track_index": 6,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "bFYjtO2AlFU",
-          "title": "面對空媽突然的一句我愛妳, 女神型態的Kronii會被原地硬控嗎?【Ouro Kronii】【ときのそら】【Hololive 中文】",
-          "channel_name": "Kahng",
-          "published_at": null,
-          "duration_seconds": 149,
-          "source_start_seconds": 1908,
-          "attach_type": "track",
-          "track_index": 6,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 7,
@@ -263,6 +210,58 @@
   ],
   "talk_chapters": [],
   "clips": [
+    {
+      "clip_video_id": "1UwEIF_qtyM",
+      "title": "Ame回來了!! 特別嘉賓出現在Kronii的3D生日Live!! 2024年的道別說好的會再次見面真的成真了!!【Ouro Kronii】【Amelia Watson】【Hololive 中文精華】",
+      "channel_name": "單推的DD烤肉Man",
+      "published_at": null,
+      "duration_seconds": 148,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "A5ysimHpHlA",
+      "title": "AMEEEEEEEEE!!! did you know Ouro Kronii invited The Famous Announcer from Paladins Amelia Watson on",
+      "channel_name": "Kazuki ICh. 【Ame Clip】",
+      "published_at": null,
+      "duration_seconds": 15,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "RicOxo_lEZM",
+      "title": "違反天界法規的女神Kronii慘遭囚禁! 她能成功說服IRyS解救她嗎?【Ouro Kronii】【IRyS】【Hololive 中文】",
+      "channel_name": "Kahng",
+      "published_at": null,
+      "duration_seconds": 507,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "bFYjtO2AlFU",
+      "title": "面對空媽突然的一句我愛妳, 女神型態的Kronii會被原地硬控嗎?【Ouro Kronii】【ときのそら】【Hololive 中文】",
+      "channel_name": "Kahng",
+      "published_at": null,
+      "duration_seconds": 149,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "6PTqqbhCOGk",
       "title": "【ホロライブ切り抜き】今年のフェスを通じてクロニー達とめちゃくちゃ仲良くなったベイビーそらちゃん【ときのそら/オーロ・クロニー/エリザベス・ローズ・ブラッドフレイム/セシリア・イマーグリーン】",

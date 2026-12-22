@@ -473,19 +473,6 @@
           "talk_index": null,
           "match_method": "title_alias_match",
           "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "8L-kB7sJSH0",
-          "title": "Minato Aqua: 100K to 1M Celebration Compilation【ENG SUB】【Hololive】",
-          "channel_name": "Daily Dose of Vtuber",
-          "published_at": null,
-          "duration_seconds": 727,
-          "source_start_seconds": 7362,
-          "attach_type": "track",
-          "track_index": 13,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
         }
       ]
     }
@@ -509,6 +496,19 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "8L-kB7sJSH0",
+      "title": "Minato Aqua: 100K to 1M Celebration Compilation【ENG SUB】【Hololive】",
+      "channel_name": "Daily Dose of Vtuber",
+      "published_at": null,
+      "duration_seconds": 727,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "Bya2l9q0Y8M",
       "title": "Aqua English (eng sub cc) (sub. español)",

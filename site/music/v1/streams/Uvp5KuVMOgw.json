@@ -99,21 +99,7 @@
         "Akai Haato"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "7UreXW4bz_Y",
-          "title": "Haachama Cavities DROP",
-          "channel_name": "subartapov",
-          "published_at": null,
-          "duration_seconds": 35,
-          "source_start_seconds": 1667,
-          "attach_type": "track",
-          "track_index": 5,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 6,
@@ -183,6 +169,19 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "7UreXW4bz_Y",
+      "title": "Haachama Cavities DROP",
+      "channel_name": "subartapov",
+      "published_at": null,
+      "duration_seconds": 35,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "Oj28QzS6tsg",
       "title": "【5/4】ホロライブの昨日の見所まとめてみました【大神ミオ・雪花ラミィ・天音かなた・桃鈴ねね・獅白ぼたん・尾丸ポルカ・常闇トワ・赤井はあと・桐生ココ・ロボ子・紫咲シオン/ホロライブ切り抜き】",

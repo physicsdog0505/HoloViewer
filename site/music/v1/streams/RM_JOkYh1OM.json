@@ -83,21 +83,7 @@
         "Aki Rosenthal"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "87SzfBddOAE",
-          "title": "公式の歌枠リレー企画で配信出来ない状況になるも、先輩たちの神フォローで無事救われる沙花叉クロヱ【アキロゼ/不知火フレア/ホロライブ切り抜き】",
-          "channel_name": "ホロライブ速報【切り抜きch】",
-          "published_at": null,
-          "duration_seconds": 394,
-          "source_start_seconds": 1556,
-          "attach_type": "track",
-          "track_index": 4,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     }
   ],
   "talk_chapters": [
@@ -143,6 +129,19 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "87SzfBddOAE",
+      "title": "公式の歌枠リレー企画で配信出来ない状況になるも、先輩たちの神フォローで無事救われる沙花叉クロヱ【アキロゼ/不知火フレア/ホロライブ切り抜き】",
+      "channel_name": "ホロライブ速報【切り抜きch】",
+      "published_at": null,
+      "duration_seconds": 394,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "Eflf9BmI7g4",
       "title": "途絶えかけたバトンが繋がれた物語 #ホロサマ歌枠リレー 【アキ・ローゼンタール/不知火フレア/沙花叉クロヱ/ホロライブ】",

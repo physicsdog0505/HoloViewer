@@ -69,19 +69,6 @@
       "version_note": null,
       "clips": [
         {
-          "clip_video_id": "ShEaUEgwQSA",
-          "title": "Hololive 4th Generation KINGs",
-          "channel_name": "礫川美玖の夫 かっこかりYDWDWDHDaegor 鋤田「すきだ」剣",
-          "published_at": null,
-          "duration_seconds": 140,
-          "source_start_seconds": 1529,
-          "attach_type": "track",
-          "track_index": 3,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
           "clip_video_id": "i6ttQZc18yQ",
           "title": "ホロライブ毎日切り抜きランキング【2020年12月19日】/Daily Hololive Ranking",
           "channel_name": "ほぼ日刊ホロライブ",
@@ -236,6 +223,19 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "ShEaUEgwQSA",
+      "title": "Hololive 4th Generation KINGs",
+      "channel_name": "礫川美玖の夫 かっこかりYDWDWDHDaegor 鋤田「すきだ」剣",
+      "published_at": null,
+      "duration_seconds": 140,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "1A9DOSWT9kI",
       "title": "【ver2.0】アップデートで王冠が取れて姫じゃなくなった森ルーナ【ホロライブ切り抜き】",

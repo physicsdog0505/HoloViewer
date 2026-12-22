@@ -286,21 +286,7 @@
         "Usada Pekora"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "TxpJbVzORKs",
-          "title": "【Pekora 兔田佩克拉】ねぇ - 藤田麻衣子 中日特效歌詞 緋色の欠片OP  (Hololive 兎田ぺこら/Usada Pekora/兔田佩可拉 歌枠)",
-          "channel_name": "【兔月露璐的秘密音樂盒】",
-          "published_at": null,
-          "duration_seconds": 255,
-          "source_start_seconds": 3900,
-          "attach_type": "track",
-          "track_index": 10,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 11,
@@ -466,6 +452,19 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "TxpJbVzORKs",
+      "title": "【Pekora 兔田佩克拉】ねぇ - 藤田麻衣子 中日特效歌詞 緋色の欠片OP  (Hololive 兎田ぺこら/Usada Pekora/兔田佩可拉 歌枠)",
+      "channel_name": "【兔月露璐的秘密音樂盒】",
+      "published_at": null,
+      "duration_seconds": 255,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "1DTORXjC_bc",
       "title": "這樣不算爆雷嗎?同期瑟瑟的歌就只有那一首了啊w 佩克拉為3期生演唱會錄製瑟瑟合唱時被工作人員顧慮了w  【兎田ぺこら】【兔田佩克拉】【Hololive中文】【Vtuber精華】",

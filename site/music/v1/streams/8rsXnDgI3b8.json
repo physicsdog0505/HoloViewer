@@ -290,21 +290,7 @@
         "Shishiro Botan"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "kE_ALkfssns",
-          "title": "【獅白ぼたん】promise(歌枠切り抜き)",
-          "channel_name": "白菜【はくさい】小烤肉攤",
-          "published_at": null,
-          "duration_seconds": 285,
-          "source_start_seconds": 3835,
-          "attach_type": "track",
-          "track_index": 11,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 12,
@@ -356,6 +342,19 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "kE_ALkfssns",
+      "title": "【獅白ぼたん】promise(歌枠切り抜き)",
+      "channel_name": "白菜【はくさい】小烤肉攤",
+      "published_at": null,
+      "duration_seconds": 285,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "6Sn6BztC_9U",
       "title": "登録者50万人を突破しデビュー当時からの悩みを打ち明けるししろん【獅白ぼたん/ホロライブ】",

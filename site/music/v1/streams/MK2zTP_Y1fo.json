@@ -274,21 +274,7 @@
         "Nakiri Ayame"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "oU7TaWWkDKo",
-          "title": "【English lyrics】勇者(TheBrave)・YOASOBI【Nakiri Ayame/stream(2024/12/24)】",
-          "channel_name": "hololive Singing Stream Clipping",
-          "published_at": null,
-          "duration_seconds": 202,
-          "source_start_seconds": 6661,
-          "attach_type": "track",
-          "track_index": 9,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 10,
@@ -334,21 +320,7 @@
         "Nakiri Ayame"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "zrrITIrgOT4",
-          "title": "【歌詞付き】The Biggest Dreamer・和田光司(wadakoji)【百鬼あやめ/歌枠(2024/12/24)】",
-          "channel_name": "hololive Singing Stream Clipping",
-          "published_at": null,
-          "duration_seconds": 229,
-          "source_start_seconds": 7368,
-          "attach_type": "track",
-          "track_index": 11,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 12,
@@ -468,6 +440,32 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "oU7TaWWkDKo",
+      "title": "【English lyrics】勇者(TheBrave)・YOASOBI【Nakiri Ayame/stream(2024/12/24)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 202,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "zrrITIrgOT4",
+      "title": "【歌詞付き】The Biggest Dreamer・和田光司(wadakoji)【百鬼あやめ/歌枠(2024/12/24)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 229,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "5WzsJXnLr_Q",
       "title": "世界に一つだけのコラボグッズを売らないように圧をかけるあやめ【百鬼あやめ/ホロライブ切り抜き】",

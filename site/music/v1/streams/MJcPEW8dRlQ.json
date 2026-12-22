@@ -51,21 +51,7 @@
         "Todoroki Hajime"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "I9HR2LA6mvw",
-          "title": "110万人様達成! お歌も褒められうきうきなばんちょー【ホロライブ切り抜き/轟はじめ】",
-          "channel_name": "ばんきちゃ【ホロライブ 轟はじめ切り抜き】",
-          "published_at": null,
-          "duration_seconds": 192,
-          "source_start_seconds": 819,
-          "attach_type": "track",
-          "track_index": 2,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 3,
@@ -262,7 +248,21 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "I9HR2LA6mvw",
+      "title": "110万人様達成! お歌も褒められうきうきなばんちょー【ホロライブ切り抜き/轟はじめ】",
+      "channel_name": "ばんきちゃ【ホロライブ 轟はじめ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 192,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "MJcPEW8dRlQ",
   "source_generated_at": ""
 }

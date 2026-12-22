@@ -166,47 +166,7 @@
         "Robocosan"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "XtJKD6kOw9k",
-          "title": "【ホロライブ切り抜き】お互いの天然とPONに振り回されるロボみぉーんの二人w【ロボ子さん 大神ミオ】",
-          "channel_name": "初風",
-          "published_at": null,
-          "duration_seconds": 130,
-          "source_start_seconds": 3593,
-          "attach_type": "track",
-          "track_index": 8,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "aZ411rIl2KM",
-          "title": "ミオしゃとのオフコラボで開始早々PONをするロボ子さん【大神ミオ/ロボ子さん/ホロライブ切り抜き】#shorts #vtuber #ホロライブ切り抜き",
-          "channel_name": "ホロライブ推し【切り抜き】",
-          "published_at": null,
-          "duration_seconds": 23,
-          "source_start_seconds": 3593,
-          "attach_type": "track",
-          "track_index": 8,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "xvH-4h468XM",
-          "title": "到Mio家合作的高性能蘿蔔子 開場不到3分鐘就又PON了w【ロボ子さん/大神ミオ/ホロライブ切り抜き】 #shorts",
-          "channel_name": "陽馬 〈ヨウマ〉",
-          "published_at": null,
-          "duration_seconds": 40,
-          "source_start_seconds": 3593,
-          "attach_type": "track",
-          "track_index": 8,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     }
   ],
   "talk_chapters": [
@@ -284,6 +244,45 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "XtJKD6kOw9k",
+      "title": "【ホロライブ切り抜き】お互いの天然とPONに振り回されるロボみぉーんの二人w【ロボ子さん 大神ミオ】",
+      "channel_name": "初風",
+      "published_at": null,
+      "duration_seconds": 130,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "aZ411rIl2KM",
+      "title": "ミオしゃとのオフコラボで開始早々PONをするロボ子さん【大神ミオ/ロボ子さん/ホロライブ切り抜き】#shorts #vtuber #ホロライブ切り抜き",
+      "channel_name": "ホロライブ推し【切り抜き】",
+      "published_at": null,
+      "duration_seconds": 23,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "xvH-4h468XM",
+      "title": "到Mio家合作的高性能蘿蔔子 開場不到3分鐘就又PON了w【ロボ子さん/大神ミオ/ホロライブ切り抜き】 #shorts",
+      "channel_name": "陽馬 〈ヨウマ〉",
+      "published_at": null,
+      "duration_seconds": 40,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "0jyiZmYpLBY",
       "title": "もはやコントのロボみおーん",

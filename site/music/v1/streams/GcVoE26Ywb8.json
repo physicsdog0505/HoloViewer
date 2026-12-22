@@ -35,21 +35,7 @@
         "Aki Rosenthal"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "5Vk4aM1lefU",
-          "title": "別の女の名前を叫んでしまったラプ様についての話をするこよちゃん【ホロライブ切り抜き/博衣こより/ラプラス・ダークネス/アキ・ローゼンタール/秘密結社holoX】",
-          "channel_name": "ばさみ",
-          "published_at": null,
-          "duration_seconds": 283,
-          "source_start_seconds": 25,
-          "attach_type": "track",
-          "track_index": 1,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 2,
@@ -143,6 +129,19 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "5Vk4aM1lefU",
+      "title": "別の女の名前を叫んでしまったラプ様についての話をするこよちゃん【ホロライブ切り抜き/博衣こより/ラプラス・ダークネス/アキ・ローゼンタール/秘密結社holoX】",
+      "channel_name": "ばさみ",
+      "published_at": null,
+      "duration_seconds": 283,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "5IdJqPbJYm8",
       "title": "【共18人】直播中叫錯女人名字的holo成員,『妳叫成別的女人的名字了!!』引發不得了的修羅場大戰合集【兎田ぺこら/戌神ころね/大空スバル/さくらみこ/宝鐘マリン/大神ミオ/hololive】",

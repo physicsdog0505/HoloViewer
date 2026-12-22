@@ -44,99 +44,7 @@
         "Yukihana Lamy"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "HRe1_ikjqqA",
-          "title": "雪民初登場!菈米馬上送上滿滿的愛!【雪花菈米 / Hololive】",
-          "channel_name": "雪花居酒屋",
-          "published_at": null,
-          "duration_seconds": 286,
-          "source_start_seconds": 79,
-          "attach_type": "track",
-          "track_index": 1,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "O8Xx6Q-DpLw",
-          "title": "【雪花菈米活動三周年紀念商品情報】雪民大膽?竟然偷拍菈米醬?【雪花菈米 / Hololive】",
-          "channel_name": "雪花居酒屋",
-          "published_at": null,
-          "duration_seconds": 114,
-          "source_start_seconds": 79,
-          "attach_type": "track",
-          "track_index": 1,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "QBoHx98WXAU",
-          "title": "雪民3D初登場就滿滿的福利...? 能當上雪民 真的是太好了喇(吐血【Hololive中文精華】【雪花菈米】",
-          "channel_name": "野生的全熟肉G / 野生のこんがり肉G",
-          "published_at": null,
-          "duration_seconds": 151,
-          "source_start_seconds": 79,
-          "attach_type": "track",
-          "track_index": 1,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "SrvFwHlX19o",
-          "title": "Lamy wakes Yukimin-san up during her live stream 【Hololive】",
-          "channel_name": "PuniPuniClips",
-          "published_at": null,
-          "duration_seconds": 83,
-          "source_start_seconds": 79,
-          "attach_type": "track",
-          "track_index": 1,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "fLL1H60CtZU",
-          "title": "あなたは らみいせんちょうを たからばこからみつけた。【ホロライブ/切り抜き】#shors",
-          "channel_name": "名無し",
-          "published_at": null,
-          "duration_seconds": 37,
-          "source_start_seconds": 79,
-          "attach_type": "track",
-          "track_index": 1,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "g--HId6VTgE",
-          "title": "スト6とホロライブの実況を同時にこなすKOGプロ格ゲーマー・小路KOG【SF6 / ストリートファイター6】【小路KOG切り抜き】",
-          "channel_name": "ばななもーめんと",
-          "published_at": null,
-          "duration_seconds": 481,
-          "source_start_seconds": 79,
-          "attach_type": "track",
-          "track_index": 1,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "sBA0dpffezU",
-          "title": "夢幻般的三周年!菈米很感激一直有雪民桑在身邊!【雪花菈米 / Hololive】",
-          "channel_name": "雪花居酒屋",
-          "published_at": null,
-          "duration_seconds": 88,
-          "source_start_seconds": 79,
-          "attach_type": "track",
-          "track_index": 1,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 2,
@@ -337,21 +245,7 @@
         "Yukihana Lamy"
       ],
       "version_note": "新曲初披露",
-      "clips": [
-        {
-          "clip_video_id": "yPlSR-fFTys",
-          "title": "【ラミィちゃん誕生日記念】ラミィちゃんが歌った曲まとめ(2022.11~2023.10)【雪花ラミィ/切り抜き】",
-          "channel_name": "松ぼっくりタケシ",
-          "published_at": null,
-          "duration_seconds": 957,
-          "source_start_seconds": 3335,
-          "attach_type": "track",
-          "track_index": 13,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     }
   ],
   "talk_chapters": [
@@ -389,6 +283,110 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "HRe1_ikjqqA",
+      "title": "雪民初登場!菈米馬上送上滿滿的愛!【雪花菈米 / Hololive】",
+      "channel_name": "雪花居酒屋",
+      "published_at": null,
+      "duration_seconds": 286,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "O8Xx6Q-DpLw",
+      "title": "【雪花菈米活動三周年紀念商品情報】雪民大膽?竟然偷拍菈米醬?【雪花菈米 / Hololive】",
+      "channel_name": "雪花居酒屋",
+      "published_at": null,
+      "duration_seconds": 114,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "QBoHx98WXAU",
+      "title": "雪民3D初登場就滿滿的福利...? 能當上雪民 真的是太好了喇(吐血【Hololive中文精華】【雪花菈米】",
+      "channel_name": "野生的全熟肉G / 野生のこんがり肉G",
+      "published_at": null,
+      "duration_seconds": 151,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "SrvFwHlX19o",
+      "title": "Lamy wakes Yukimin-san up during her live stream 【Hololive】",
+      "channel_name": "PuniPuniClips",
+      "published_at": null,
+      "duration_seconds": 83,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "fLL1H60CtZU",
+      "title": "あなたは らみいせんちょうを たからばこからみつけた。【ホロライブ/切り抜き】#shors",
+      "channel_name": "名無し",
+      "published_at": null,
+      "duration_seconds": 37,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "g--HId6VTgE",
+      "title": "スト6とホロライブの実況を同時にこなすKOGプロ格ゲーマー・小路KOG【SF6 / ストリートファイター6】【小路KOG切り抜き】",
+      "channel_name": "ばななもーめんと",
+      "published_at": null,
+      "duration_seconds": 481,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "sBA0dpffezU",
+      "title": "夢幻般的三周年!菈米很感激一直有雪民桑在身邊!【雪花菈米 / Hololive】",
+      "channel_name": "雪花居酒屋",
+      "published_at": null,
+      "duration_seconds": 88,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "yPlSR-fFTys",
+      "title": "【ラミィちゃん誕生日記念】ラミィちゃんが歌った曲まとめ(2022.11~2023.10)【雪花ラミィ/切り抜き】",
+      "channel_name": "松ぼっくりタケシ",
+      "published_at": null,
+      "duration_seconds": 957,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "2hxKtlj4OAU",
       "title": "激ニャースからお色気ニャースまで\"夢はソロライブ\"アイドルの前フリたっぷり恐怖のリズム地獄【雪花ラミィ/ホロライブ/ラミィ切り抜き/リズム天国/ラミたん/ニャース】",

@@ -38,86 +38,7 @@
         "Himemori Luna"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "27-GeksCaO8",
-          "title": "ルーナ姫の4周年記念ライブのゲストパートの裏話【姫森ルーナ/ホロライブ切り抜き】",
-          "channel_name": "ホロライブ切り抜き あ～るす",
-          "published_at": null,
-          "duration_seconds": 434,
-          "source_start_seconds": 91,
-          "attach_type": "track",
-          "track_index": 1,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "JACQUWhdAEM",
-          "title": "ルーナたんの4周年記念ライブにゲストで呼ばれたわためぇ【角巻わため/姫森ルーナ/ホロライブ切り抜き】",
-          "channel_name": "ホロライブ切り抜き あ～るす",
-          "published_at": null,
-          "duration_seconds": 179,
-          "source_start_seconds": 91,
-          "attach_type": "track",
-          "track_index": 1,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "OBMXBeJiuQE",
-          "title": "姫森ルーナ生誕アニソンLIVEを見たみこちとスバル【姫森ルーナ/さくらみこ/大空スバル/ホロライブ切り抜き】",
-          "channel_name": "ホロライブ切り抜き あ～るす",
-          "published_at": null,
-          "duration_seconds": 299,
-          "source_start_seconds": 91,
-          "attach_type": "track",
-          "track_index": 1,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "PdhZucx5EbY",
-          "title": "2024年も沢山の楽しいをくれたルーナ姫~ルーナ姫専門切り抜きルーナイトが切り抜いた2024総集編~【2024振り返り切り抜き/姫森ルーナ/ホロライブ切り抜き】",
-          "channel_name": "【毎日ルーナ姫切り抜き】うまいささみ",
-          "published_at": null,
-          "duration_seconds": 3960,
-          "source_start_seconds": 91,
-          "attach_type": "track",
-          "track_index": 1,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "u2qd_xiBDUY",
-          "title": "新ステージで遂に宇宙へと進出したルーナ姫!~歴代のライブステージ紹介まとめ~【姫森ルーナ/ホロライブ切り抜き】",
-          "channel_name": "【毎日ルーナ姫切り抜き】うまいささみ",
-          "published_at": null,
-          "duration_seconds": 413,
-          "source_start_seconds": 91,
-          "attach_type": "track",
-          "track_index": 1,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "z59yuVlZMOg",
-          "title": "匂わせはしない!?ルーナ姫の4周年ライブと選曲の偶然【姫森ルーナ/ホロライブ切り抜き】",
-          "channel_name": "ホロライブ切り抜き あ～るす",
-          "published_at": null,
-          "duration_seconds": 553,
-          "source_start_seconds": 91,
-          "attach_type": "track",
-          "track_index": 1,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 2,
@@ -345,6 +266,84 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "27-GeksCaO8",
+      "title": "ルーナ姫の4周年記念ライブのゲストパートの裏話【姫森ルーナ/ホロライブ切り抜き】",
+      "channel_name": "ホロライブ切り抜き あ～るす",
+      "published_at": null,
+      "duration_seconds": 434,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "JACQUWhdAEM",
+      "title": "ルーナたんの4周年記念ライブにゲストで呼ばれたわためぇ【角巻わため/姫森ルーナ/ホロライブ切り抜き】",
+      "channel_name": "ホロライブ切り抜き あ～るす",
+      "published_at": null,
+      "duration_seconds": 179,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "OBMXBeJiuQE",
+      "title": "姫森ルーナ生誕アニソンLIVEを見たみこちとスバル【姫森ルーナ/さくらみこ/大空スバル/ホロライブ切り抜き】",
+      "channel_name": "ホロライブ切り抜き あ～るす",
+      "published_at": null,
+      "duration_seconds": 299,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "PdhZucx5EbY",
+      "title": "2024年も沢山の楽しいをくれたルーナ姫~ルーナ姫専門切り抜きルーナイトが切り抜いた2024総集編~【2024振り返り切り抜き/姫森ルーナ/ホロライブ切り抜き】",
+      "channel_name": "【毎日ルーナ姫切り抜き】うまいささみ",
+      "published_at": null,
+      "duration_seconds": 3960,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "u2qd_xiBDUY",
+      "title": "新ステージで遂に宇宙へと進出したルーナ姫!~歴代のライブステージ紹介まとめ~【姫森ルーナ/ホロライブ切り抜き】",
+      "channel_name": "【毎日ルーナ姫切り抜き】うまいささみ",
+      "published_at": null,
+      "duration_seconds": 413,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "z59yuVlZMOg",
+      "title": "匂わせはしない!?ルーナ姫の4周年ライブと選曲の偶然【姫森ルーナ/ホロライブ切り抜き】",
+      "channel_name": "ホロライブ切り抜き あ～るす",
+      "published_at": null,
+      "duration_seconds": 553,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "IbJgtGHzn0U",
       "title": "루나이트들과 함께하는 문라이트 전설",

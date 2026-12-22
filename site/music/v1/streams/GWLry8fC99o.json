@@ -126,21 +126,7 @@
         "Shirogane Noel"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "dTzAFiJvavM",
-          "title": "途中まで上手かったが、やはり壊れていく団長の歌【白銀ノエル/ホロライブ】【promise】",
-          "channel_name": "ホロライブ日記",
-          "published_at": null,
-          "duration_seconds": 211,
-          "source_start_seconds": 2084,
-          "attach_type": "track",
-          "track_index": 5,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 6,
@@ -216,6 +202,19 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "dTzAFiJvavM",
+      "title": "途中まで上手かったが、やはり壊れていく団長の歌【白銀ノエル/ホロライブ】【promise】",
+      "channel_name": "ホロライブ日記",
+      "published_at": null,
+      "duration_seconds": 211,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "0KvcSAg1kdM",
       "title": "【白銀諾艾爾】團長的Wink還不收下嗎 【vtuber中文字幕】",

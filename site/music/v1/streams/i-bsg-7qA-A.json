@@ -307,34 +307,7 @@
         "Hakos Baelz"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "DWvYWyi2ZBQ",
-          "title": "【Hakos Baelz】老鼠的發聲練習?這隻老鼠會汪汪叫不如我們... ft. 不肯放棄頭上網子的bae【hololiveEN/齁樓中英雙字】",
-          "channel_name": "(號稱)10分鐘精華",
-          "published_at": null,
-          "duration_seconds": 130,
-          "source_start_seconds": 6714,
-          "attach_type": "track",
-          "track_index": 18,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "mxFb70LLMZI",
-          "title": "𝗕𝗮𝗲'𝘀 𝗳𝗲𝗲𝗹𝗶𝗻𝗴 𝗮𝗯𝗼𝘂𝘁 𝘀𝗼 𝗺𝗮𝗻𝘆 𝗘𝗡 𝘀𝘁𝗿𝗲𝗮𝗺𝘀 𝗻𝗼𝘄𝗮𝗱𝗮𝘆𝘀【HololiveEN】",
-          "channel_name": "smkTKJ",
-          "published_at": null,
-          "duration_seconds": 33,
-          "source_start_seconds": 6714,
-          "attach_type": "track",
-          "track_index": 18,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     }
   ],
   "talk_chapters": [
@@ -436,6 +409,32 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "DWvYWyi2ZBQ",
+      "title": "【Hakos Baelz】老鼠的發聲練習?這隻老鼠會汪汪叫不如我們... ft. 不肯放棄頭上網子的bae【hololiveEN/齁樓中英雙字】",
+      "channel_name": "(號稱)10分鐘精華",
+      "published_at": null,
+      "duration_seconds": 130,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "mxFb70LLMZI",
+      "title": "𝗕𝗮𝗲'𝘀 𝗳𝗲𝗲𝗹𝗶𝗻𝗴 𝗮𝗯𝗼𝘂𝘁 𝘀𝗼 𝗺𝗮𝗻𝘆 𝗘𝗡 𝘀𝘁𝗿𝗲𝗮𝗺𝘀 𝗻𝗼𝘄𝗮𝗱𝗮𝘆𝘀【HololiveEN】",
+      "channel_name": "smkTKJ",
+      "published_at": null,
+      "duration_seconds": 33,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "f5RiwogsFBU",
       "title": "【Hakos Baelz】攀岩(抱石)館  日本 vs. 澳洲!  寶貝鼠的攀岩心得",

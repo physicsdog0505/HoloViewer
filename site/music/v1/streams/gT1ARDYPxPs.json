@@ -867,21 +867,7 @@
         "Otonose Kanade"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "4Ds-ZfJ7h60",
-          "title": "竟出現比星期一嘲諷還有效的嘲諷!?這小奏是真的皮!才剛上七十萬訂閱就敢進行Swtich2嘲諷 在訂閱數大量減少前 就先一步閃人了w【音乃瀬奏】【hololive中文/翻譯】",
-          "channel_name": "Dar烤肉!",
-          "published_at": null,
-          "duration_seconds": 127,
-          "source_start_seconds": 18294,
-          "attach_type": "track",
-          "track_index": 53,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     }
   ],
   "talk_chapters": [
@@ -943,6 +929,19 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "4Ds-ZfJ7h60",
+      "title": "竟出現比星期一嘲諷還有效的嘲諷!?這小奏是真的皮!才剛上七十萬訂閱就敢進行Swtich2嘲諷 在訂閱數大量減少前 就先一步閃人了w【音乃瀬奏】【hololive中文/翻譯】",
+      "channel_name": "Dar烤肉!",
+      "published_at": null,
+      "duration_seconds": 127,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "5in4A5aVjGw",
       "title": "Kanade's Moms Were Secretly Planning Her Future (ft.Subaru)【Hololive JP】(ENG SUB)",

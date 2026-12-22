@@ -37,19 +37,6 @@
       "version_note": null,
       "clips": [
         {
-          "clip_video_id": "U9pYfdYzDvM",
-          "title": "聊天室你們都讓偶像學了什麼?這個不乖的學生請在放學後來我的房間…辦公室!| 大型學校霸凌現場,Reine老師被學生懷疑是火雞…【Hololive中文 | Pavolia Reine | 尾丸波爾卡】",
-          "channel_name": "東巴小熊與阿熊雙人烤肉組Little Kuma's Translations",
-          "published_at": null,
-          "duration_seconds": 273,
-          "source_start_seconds": 423,
-          "attach_type": "track",
-          "track_index": 1,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
           "clip_video_id": "ymQwqFg1zVk",
           "title": "Reine唱《HOLOGRAM CIRCUS》ft. 座長の卡祖笛(日羅字幕)【Hololive中文 | Pavolia Reine】",
           "channel_name": "東巴小熊與阿熊雙人烤肉組Little Kuma's Translations",
@@ -136,19 +123,6 @@
           "talk_index": null,
           "match_method": "title_alias_match",
           "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "tJzWKBzHt-w",
-          "title": "#365hariholoid - Wishes And Behind The Scene Stories【HololiveID English Sub】",
-          "channel_name": "Kiriku Translation",
-          "published_at": null,
-          "duration_seconds": 910,
-          "source_start_seconds": 1560,
-          "attach_type": "track",
-          "track_index": 4,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
         }
       ]
     }
@@ -172,6 +146,32 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "U9pYfdYzDvM",
+      "title": "聊天室你們都讓偶像學了什麼?這個不乖的學生請在放學後來我的房間…辦公室!| 大型學校霸凌現場,Reine老師被學生懷疑是火雞…【Hololive中文 | Pavolia Reine | 尾丸波爾卡】",
+      "channel_name": "東巴小熊與阿熊雙人烤肉組Little Kuma's Translations",
+      "published_at": null,
+      "duration_seconds": 273,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "tJzWKBzHt-w",
+      "title": "#365hariholoid - Wishes And Behind The Scene Stories【HololiveID English Sub】",
+      "channel_name": "Kiriku Translation",
+      "published_at": null,
+      "duration_seconds": 910,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "4CwaajywY3o",
       "title": "Reine react to Jojo Reference Henry Stickmin",

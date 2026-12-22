@@ -147,37 +147,11 @@
       "version_note": null,
       "clips": [
         {
-          "clip_video_id": "6nikRx7KdZE",
-          "title": "【宝鐘マリン/ラプラス・ダークネス】ラプラスが語る､マリン船長オリ曲『アイトレ』を歌える事の凄さ【ホロライブ切り抜き/I'm Your Treasure Box】",
-          "channel_name": "【ホロライブ切り抜きch】🐧ペンギン",
-          "published_at": null,
-          "duration_seconds": 62,
-          "source_start_seconds": 2190,
-          "attach_type": "track",
-          "track_index": 7,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
           "clip_video_id": "Qk3CnvSj4iE",
           "title": "初めての歌枠の時に宝鐘マリンからもらった音源で歌う「Ahoy!! 我ら宝鐘海賊団」【ラプラスダークネス/ホロライブ/切り抜き】",
           "channel_name": "毎日ラプラス！【ホロライブ６期生ラプラス・ダークネス切り抜き】",
           "published_at": null,
           "duration_seconds": 154,
-          "source_start_seconds": 2190,
-          "attach_type": "track",
-          "track_index": 7,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "y0dz7PVKmYQ",
-          "title": "【V最前線の一人】カリスマVTuber、宝鐘マリンの凄いところ・面白いところまとめ【ホロライブ切り抜き/#宝鐘マリン】",
-          "channel_name": "笑えるホロライブ",
-          "published_at": null,
-          "duration_seconds": 1719,
           "source_start_seconds": 2190,
           "attach_type": "track",
           "track_index": 7,
@@ -319,6 +293,32 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "6nikRx7KdZE",
+      "title": "【宝鐘マリン/ラプラス・ダークネス】ラプラスが語る､マリン船長オリ曲『アイトレ』を歌える事の凄さ【ホロライブ切り抜き/I'm Your Treasure Box】",
+      "channel_name": "【ホロライブ切り抜きch】🐧ペンギン",
+      "published_at": null,
+      "duration_seconds": 62,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "y0dz7PVKmYQ",
+      "title": "【V最前線の一人】カリスマVTuber、宝鐘マリンの凄いところ・面白いところまとめ【ホロライブ切り抜き/#宝鐘マリン】",
+      "channel_name": "笑えるホロライブ",
+      "published_at": null,
+      "duration_seconds": 1719,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "-30hLCGnHCw",
       "title": "Lapus pretends that she's having a bad signal  [Hololive/Eng sub]",

@@ -236,19 +236,6 @@
           "talk_index": null,
           "match_method": "title_alias_match",
           "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "jgJCqQlfp50",
-          "title": "Thank you, Amane Kanata! 【Tribute MV】",
-          "channel_name": "Boubon Clipper Ch.",
-          "published_at": null,
-          "duration_seconds": 199,
-          "source_start_seconds": 2390,
-          "attach_type": "track",
-          "track_index": 11,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
         }
       ]
     },
@@ -312,6 +299,19 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "jgJCqQlfp50",
+      "title": "Thank you, Amane Kanata! 【Tribute MV】",
+      "channel_name": "Boubon Clipper Ch.",
+      "published_at": null,
+      "duration_seconds": 199,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "5HeJO9u91aw",
       "title": "【lyrics】Preserved Roses・T.M.Revolution×水樹奈々(mizuki nana)【天音かなた/Ayunda Risu/3DLive(2025/4/22)】",

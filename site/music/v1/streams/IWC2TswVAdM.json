@@ -211,21 +211,7 @@
         "Momosuzu Nene"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "08LgIgNDrPY",
-          "title": "ねっ子の一言で無言になってしまうねねちw【ホロライブ切り抜き】",
-          "channel_name": "きりぬき研究所",
-          "published_at": null,
-          "duration_seconds": 70,
-          "source_start_seconds": 3313,
-          "attach_type": "track",
-          "track_index": 12,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 13,
@@ -430,7 +416,21 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "08LgIgNDrPY",
+      "title": "ねっ子の一言で無言になってしまうねねちw【ホロライブ切り抜き】",
+      "channel_name": "きりぬき研究所",
+      "published_at": null,
+      "duration_seconds": 70,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "IWC2TswVAdM",
   "source_generated_at": ""
 }

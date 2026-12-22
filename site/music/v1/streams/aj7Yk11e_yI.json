@@ -227,21 +227,7 @@
         "角巻わため"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "x7DXpkx1dFs",
-          "title": "Tsunomaki Watame is faster than sound",
-          "channel_name": "TOKI Vtuber Clips",
-          "published_at": null,
-          "duration_seconds": 36,
-          "source_start_seconds": 6389,
-          "attach_type": "track",
-          "track_index": 13,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 14,
@@ -279,6 +265,19 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "x7DXpkx1dFs",
+      "title": "Tsunomaki Watame is faster than sound",
+      "channel_name": "TOKI Vtuber Clips",
+      "published_at": null,
+      "duration_seconds": 36,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "2faoBY0L4HY",
       "title": "【2/6】ホロライブの昨日の見所まとめてみました【大空スバル・獅白ぼたん・常闇トワ・猫又おかゆ・白銀ノエル・兎田ぺこら・夏色まつり・さくらみこ・角巻わため・天音かなた/ホロライブ切り抜き】",

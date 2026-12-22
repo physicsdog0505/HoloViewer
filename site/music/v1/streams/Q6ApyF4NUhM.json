@@ -291,73 +291,7 @@
         "Pavolia Reine"
       ],
       "version_note": "DJ 混音串燒版",
-      "clips": [
-        {
-          "clip_video_id": "8HfqV6PvI6E",
-          "title": "[SPICY] Reine H*ndholding On Stream",
-          "channel_name": "Pavonini Clips ch.",
-          "published_at": null,
-          "duration_seconds": 55,
-          "source_start_seconds": 1475,
-          "attach_type": "track",
-          "track_index": 17,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "HmivamhlhxM",
-          "title": "Reine wants us to say \"She's improved!\" next Fes",
-          "channel_name": "Pavonini Clips ch.",
-          "published_at": null,
-          "duration_seconds": 368,
-          "source_start_seconds": 1475,
-          "attach_type": "track",
-          "track_index": 17,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "L_NCBPuPPec",
-          "title": "Reine finds a hat and it's CUTE AF",
-          "channel_name": "Pavonini Clips ch.",
-          "published_at": null,
-          "duration_seconds": 146,
-          "source_start_seconds": 1475,
-          "attach_type": "track",
-          "track_index": 17,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "cNmrdtjxzKA",
-          "title": "that one time Reine was proud of the MERAKyats",
-          "channel_name": "Pavonini Clips ch.",
-          "published_at": null,
-          "duration_seconds": 140,
-          "source_start_seconds": 1475,
-          "attach_type": "track",
-          "track_index": 17,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "t73xjGLTSvs",
-          "title": "Reine talks about wanting to DJ",
-          "channel_name": "Pavonini Clips ch.",
-          "published_at": null,
-          "duration_seconds": 143,
-          "source_start_seconds": 1475,
-          "attach_type": "track",
-          "track_index": 17,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 18,
@@ -523,6 +457,71 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "8HfqV6PvI6E",
+      "title": "[SPICY] Reine H*ndholding On Stream",
+      "channel_name": "Pavonini Clips ch.",
+      "published_at": null,
+      "duration_seconds": 55,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "HmivamhlhxM",
+      "title": "Reine wants us to say \"She's improved!\" next Fes",
+      "channel_name": "Pavonini Clips ch.",
+      "published_at": null,
+      "duration_seconds": 368,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "L_NCBPuPPec",
+      "title": "Reine finds a hat and it's CUTE AF",
+      "channel_name": "Pavonini Clips ch.",
+      "published_at": null,
+      "duration_seconds": 146,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "cNmrdtjxzKA",
+      "title": "that one time Reine was proud of the MERAKyats",
+      "channel_name": "Pavonini Clips ch.",
+      "published_at": null,
+      "duration_seconds": 140,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "t73xjGLTSvs",
+      "title": "Reine talks about wanting to DJ",
+      "channel_name": "Pavonini Clips ch.",
+      "published_at": null,
+      "duration_seconds": 143,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "7fkIn0SBJpo",
       "title": "【Pavolia Reine】диджей в 3д",

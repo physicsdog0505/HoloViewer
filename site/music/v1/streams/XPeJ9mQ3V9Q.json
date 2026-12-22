@@ -131,60 +131,7 @@
         "戌神ころね"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "-eKdGhMfkVQ",
-          "title": "【厳選】最高の面白さと神がかったタイミングで出てしまうころさんのクシャミ名シーン8選【 戌神ころね ホロライブ切り抜き】",
-          "channel_name": "ころね一択【戌神ころね切り抜きch】",
-          "published_at": null,
-          "duration_seconds": 199,
-          "source_start_seconds": 2387,
-          "attach_type": "track",
-          "track_index": 7,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "7ORfmrIQy90",
-          "title": "くしゃみを連発し鼻先もかゆいが、花粉症を認めないころさんw【ホロライブ切り抜き/戌神ころね】",
-          "channel_name": "ホロライブ切り抜き物語【hololive clip】",
-          "published_at": null,
-          "duration_seconds": 91,
-          "source_start_seconds": 2387,
-          "attach_type": "track",
-          "track_index": 7,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "PX4sHR2STnA",
-          "title": "【戌神ころね/戌神沁音】歌回時伴奏出來 一開口第一句不是歌詞而是打噴嚏的可愛狗狗?!?!?!?【​​​hololive中文​​​​​​】",
-          "channel_name": "沒有耳膜的烤肉men",
-          "published_at": null,
-          "duration_seconds": 71,
-          "source_start_seconds": 2387,
-          "attach_type": "track",
-          "track_index": 7,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "n_esrdXVkSg",
-          "title": "沁音的花粉症精神勝利法【戌神沁音/戌神ころね】【ホロライブ切り抜き】【HOLOLIVE中文】",
-          "channel_name": "Teru ch. 大島輝【翻訳切り抜き】",
-          "published_at": null,
-          "duration_seconds": 93,
-          "source_start_seconds": 2387,
-          "attach_type": "track",
-          "track_index": 7,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 8,
@@ -262,6 +209,58 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "-eKdGhMfkVQ",
+      "title": "【厳選】最高の面白さと神がかったタイミングで出てしまうころさんのクシャミ名シーン8選【 戌神ころね ホロライブ切り抜き】",
+      "channel_name": "ころね一択【戌神ころね切り抜きch】",
+      "published_at": null,
+      "duration_seconds": 199,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "7ORfmrIQy90",
+      "title": "くしゃみを連発し鼻先もかゆいが、花粉症を認めないころさんw【ホロライブ切り抜き/戌神ころね】",
+      "channel_name": "ホロライブ切り抜き物語【hololive clip】",
+      "published_at": null,
+      "duration_seconds": 91,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "PX4sHR2STnA",
+      "title": "【戌神ころね/戌神沁音】歌回時伴奏出來 一開口第一句不是歌詞而是打噴嚏的可愛狗狗?!?!?!?【​​​hololive中文​​​​​​】",
+      "channel_name": "沒有耳膜的烤肉men",
+      "published_at": null,
+      "duration_seconds": 71,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "n_esrdXVkSg",
+      "title": "沁音的花粉症精神勝利法【戌神沁音/戌神ころね】【ホロライブ切り抜き】【HOLOLIVE中文】",
+      "channel_name": "Teru ch. 大島輝【翻訳切り抜き】",
+      "published_at": null,
+      "duration_seconds": 93,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "FtGU7lJHyvw",
       "title": "ホロライブ 特撮ソングメドレー",

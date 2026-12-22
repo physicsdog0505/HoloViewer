@@ -355,34 +355,7 @@
         "Shiranui Flare"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "F0scUZae6c8",
-          "title": "フレア80万人までの足取りとその後まとめ【不知火フレア/ホロライブ/切り抜き】",
-          "channel_name": "ホロりんご",
-          "published_at": null,
-          "duration_seconds": 265,
-          "source_start_seconds": 7029,
-          "attach_type": "track",
-          "track_index": 21,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "uqCeekGvU6w",
-          "title": "【白上フブキ/戌神ころね/宝鐘マリン/不知火フレア】ロマンス歌い出し比較【ホロライブ切り抜き】",
-          "channel_name": "Another One",
-          "published_at": null,
-          "duration_seconds": 227,
-          "source_start_seconds": 7029,
-          "attach_type": "track",
-          "track_index": 21,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 22,
@@ -668,6 +641,32 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "F0scUZae6c8",
+      "title": "フレア80万人までの足取りとその後まとめ【不知火フレア/ホロライブ/切り抜き】",
+      "channel_name": "ホロりんご",
+      "published_at": null,
+      "duration_seconds": 265,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "uqCeekGvU6w",
+      "title": "【白上フブキ/戌神ころね/宝鐘マリン/不知火フレア】ロマンス歌い出し比較【ホロライブ切り抜き】",
+      "channel_name": "Another One",
+      "published_at": null,
+      "duration_seconds": 227,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "-DTzOu_79nA",
       "title": "既完美又無敵的朗讀偶像【白銀ノエル / 白銀諾艾爾】",

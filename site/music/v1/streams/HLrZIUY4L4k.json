@@ -33,47 +33,7 @@
         "Koganei Niko"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "JfCIF2TSRtg",
-          "title": "RioNiko 第二章 與妳 【リオニコ/響咲莉歐娜/虎金妃笑虎/hololive中文翻譯】",
-          "channel_name": "響咲小姐讓人想笑",
-          "published_at": null,
-          "duration_seconds": 25153,
-          "source_start_seconds": 171,
-          "attach_type": "track",
-          "track_index": 1,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "Zfdln5NsnBw",
-          "title": "【FG】3D前夜開歌回的笑虎,回憶起約一個月前跟FG的大家見面的那些事【虎金妃笑虎/響咲莉歐娜/水宮樞/綺綺羅羅薇薇/輪堂千速/hololive中文翻譯】",
-          "channel_name": "響咲小姐讓人想笑",
-          "published_at": null,
-          "duration_seconds": 356,
-          "source_start_seconds": 171,
-          "attach_type": "track",
-          "track_index": 1,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "d2r0lNOM4pc",
-          "title": "【2025年11月その②】月刊ホロライブ腹筋崩壊シーンまとめwww【ホロライブ切り抜き/スバル/莉々華/マリン/みこち/ぺこら/ねねち/ポルカ/フブキ/かなた/すぅ/ういママ/総集編】",
-          "channel_name": "ホロライブ切り抜きまとめ💫",
-          "published_at": null,
-          "duration_seconds": 6020,
-          "source_start_seconds": 171,
-          "attach_type": "track",
-          "track_index": 1,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 2,
@@ -291,6 +251,45 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "JfCIF2TSRtg",
+      "title": "RioNiko 第二章 與妳 【リオニコ/響咲莉歐娜/虎金妃笑虎/hololive中文翻譯】",
+      "channel_name": "響咲小姐讓人想笑",
+      "published_at": null,
+      "duration_seconds": 25153,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Zfdln5NsnBw",
+      "title": "【FG】3D前夜開歌回的笑虎,回憶起約一個月前跟FG的大家見面的那些事【虎金妃笑虎/響咲莉歐娜/水宮樞/綺綺羅羅薇薇/輪堂千速/hololive中文翻譯】",
+      "channel_name": "響咲小姐讓人想笑",
+      "published_at": null,
+      "duration_seconds": 356,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "d2r0lNOM4pc",
+      "title": "【2025年11月その②】月刊ホロライブ腹筋崩壊シーンまとめwww【ホロライブ切り抜き/スバル/莉々華/マリン/みこち/ぺこら/ねねち/ポルカ/フブキ/かなた/すぅ/ういママ/総集編】",
+      "channel_name": "ホロライブ切り抜きまとめ💫",
+      "published_at": null,
+      "duration_seconds": 6020,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "5ny5scLruig",
       "title": "Niko-tan Opens Up About Losing Her Cat and How the Members Supported Her ( ;´꒳`;)",

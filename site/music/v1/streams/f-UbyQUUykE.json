@@ -265,19 +265,6 @@
           "needs_gemini_match": false
         },
         {
-          "clip_video_id": "MTdrKwDMBfI",
-          "title": "店長生日LIVE變成大型霸凌現場!?作為參加LIVE的代價,Mint得徒手為Kiara打掃舞台…【Hololive中文 | Takanashi Kiara | Mint Fantôme】",
-          "channel_name": "東巴小熊與阿熊雙人烤肉組Little Kuma's Translations",
-          "published_at": null,
-          "duration_seconds": 238,
-          "source_start_seconds": 3760,
-          "attach_type": "track",
-          "track_index": 12,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
           "clip_video_id": "UUjYYTfJ5wA",
           "title": "這歌詞真的不會被Ban台嗎...Kiara 新歌 \"Tasty\" 翻譯!【Kiara Tasty翻譯】 #hololive中文 #takanashikiara #KiaraBDay2025",
           "channel_name": "Sour",
@@ -336,6 +323,19 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "MTdrKwDMBfI",
+      "title": "店長生日LIVE變成大型霸凌現場!?作為參加LIVE的代價,Mint得徒手為Kiara打掃舞台…【Hololive中文 | Takanashi Kiara | Mint Fantôme】",
+      "channel_name": "東巴小熊與阿熊雙人烤肉組Little Kuma's Translations",
+      "published_at": null,
+      "duration_seconds": 238,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "1hTwBe77H4g",
       "title": "Kiara and Mint Being Cute",

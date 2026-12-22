@@ -147,34 +147,7 @@
         "Ookami Mio"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "EzFRtkwZ61g",
-          "title": "ホロライブで初のグッズ復刻化、きっかけを作ってくれたUMAしゃに感謝するミオしゃw【ホロライブ/大神ミオ/切り抜き】",
-          "channel_name": "ば一ちゃるこれくしょん",
-          "published_at": null,
-          "duration_seconds": 253,
-          "source_start_seconds": 3184,
-          "attach_type": "track",
-          "track_index": 8,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "rjzcdZZUXvQ",
-          "title": "土日の癖&GWの予定発表!【2024/04/27 #ホロライブ切り抜き #ホロライブ #大神ミオ】",
-          "channel_name": "ホロライブの森【ホロライブ切り抜き】",
-          "published_at": null,
-          "duration_seconds": 340,
-          "source_start_seconds": 3184,
-          "attach_type": "track",
-          "track_index": 8,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     }
   ],
   "talk_chapters": [
@@ -204,6 +177,32 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "EzFRtkwZ61g",
+      "title": "ホロライブで初のグッズ復刻化、きっかけを作ってくれたUMAしゃに感謝するミオしゃw【ホロライブ/大神ミオ/切り抜き】",
+      "channel_name": "ば一ちゃるこれくしょん",
+      "published_at": null,
+      "duration_seconds": 253,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "rjzcdZZUXvQ",
+      "title": "土日の癖&GWの予定発表!【2024/04/27 #ホロライブ切り抜き #ホロライブ #大神ミオ】",
+      "channel_name": "ホロライブの森【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 340,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "D_MUSX9OY5Y",
       "title": "大家一起來說UMA蝦~謝謝你!萬眾期待的MIO帕卡終於復刻!推出復刻版開創了hololive的先例!而且今年黃金週也要弄逆凸!又能聽到大家軟萌的聲音了啊!【大神ミオ】【hololive中文/精華】",

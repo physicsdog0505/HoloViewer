@@ -239,47 +239,7 @@
         "Airani Iofifteen"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "GYuxFrnBXiA",
-          "title": "【2025年7月】アイドルライン越えした下ネタ・センシティブシーン総集編www【ホロライブ切り抜き/マリン/ねねち/ラプラス/おかゆ/みこち/ラミィ/莉々華/総集編】",
-          "channel_name": "ホロライブ切り抜きまとめ💫",
-          "published_at": null,
-          "duration_seconds": 4112,
-          "source_start_seconds": 5751,
-          "attach_type": "track",
-          "track_index": 12,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "T_fKn-G1hZ8",
-          "title": "【2025年7月】月刊ホロライブ腹筋崩壊シーンまとめ後半戦www【ホロライブ切り抜き/マリン/かなた/スバル/ミオ/ころね/みこち/総集編】",
-          "channel_name": "ホロライブ切り抜きまとめ💫",
-          "published_at": null,
-          "duration_seconds": 3451,
-          "source_start_seconds": 5751,
-          "attach_type": "track",
-          "track_index": 12,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "ze_pvAH8Je0",
-          "title": "お尻相撲で有名声優に名前を呼ばれて発狂するイオフィ!【2025/07/27 #ホロライブ  #ioLyfe  #Airani_Iofifteen】",
-          "channel_name": "ホロライブの森【ホロライブ切り抜き】",
-          "published_at": null,
-          "duration_seconds": 297,
-          "source_start_seconds": 5751,
-          "attach_type": "track",
-          "track_index": 12,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     }
   ],
   "talk_chapters": [
@@ -389,6 +349,45 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "GYuxFrnBXiA",
+      "title": "【2025年7月】アイドルライン越えした下ネタ・センシティブシーン総集編www【ホロライブ切り抜き/マリン/ねねち/ラプラス/おかゆ/みこち/ラミィ/莉々華/総集編】",
+      "channel_name": "ホロライブ切り抜きまとめ💫",
+      "published_at": null,
+      "duration_seconds": 4112,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "T_fKn-G1hZ8",
+      "title": "【2025年7月】月刊ホロライブ腹筋崩壊シーンまとめ後半戦www【ホロライブ切り抜き/マリン/かなた/スバル/ミオ/ころね/みこち/総集編】",
+      "channel_name": "ホロライブ切り抜きまとめ💫",
+      "published_at": null,
+      "duration_seconds": 3451,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ze_pvAH8Je0",
+      "title": "お尻相撲で有名声優に名前を呼ばれて発狂するイオフィ!【2025/07/27 #ホロライブ  #ioLyfe  #Airani_Iofifteen】",
+      "channel_name": "ホロライブの森【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 297,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "FfOkzWc0fMc",
       "title": "當聲優宅iofi聽到自己的名子被竹內順子唸到的時興奮到只能尖叫了【Hololive中文】【iofi】【HoloID】",

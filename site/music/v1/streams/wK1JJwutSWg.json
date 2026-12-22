@@ -105,21 +105,7 @@
         "猫又おかゆ"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "4GGumK5uOtk",
-          "title": "Kanatan and Okayu Sing \"We Are\" One Piece OP 1 with Romaji Lyrics! ウィーアー! / きただにひろし【Hololive JP】",
-          "channel_name": "HoloSimper Ch.",
-          "published_at": null,
-          "duration_seconds": 244,
-          "source_start_seconds": 2053,
-          "attach_type": "track",
-          "track_index": 5,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 6,
@@ -277,6 +263,19 @@
   ],
   "talk_chapters": [],
   "clips": [
+    {
+      "clip_video_id": "4GGumK5uOtk",
+      "title": "Kanatan and Okayu Sing \"We Are\" One Piece OP 1 with Romaji Lyrics! ウィーアー! / きただにひろし【Hololive JP】",
+      "channel_name": "HoloSimper Ch.",
+      "published_at": null,
+      "duration_seconds": 244,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "-IG3fcn3AUw",
       "title": "突然聞こえる未知の声に驚きと笑いが止まらない天音かなたと猫又おかゆ【#あまねこ/ホロライブ切り抜き】",

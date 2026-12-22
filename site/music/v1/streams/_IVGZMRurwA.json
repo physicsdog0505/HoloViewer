@@ -177,21 +177,7 @@
         "湊あくあ"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "vgM0LyQKbME",
-          "title": "【7/4】ホロライブの昨日の見所まとめてみました【白銀ノエル・不知火フレア・ときのそら・兎田ぺこら・天音かなた・大空スバル・潤羽るしあ・さくらみこ・宝鐘マリン・湊あくあ/ホロライブ切り抜き】",
-          "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
-          "published_at": null,
-          "duration_seconds": 837,
-          "source_start_seconds": 4636,
-          "attach_type": "track",
-          "track_index": 9,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 10,
@@ -245,6 +231,19 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "vgM0LyQKbME",
+      "title": "【7/4】ホロライブの昨日の見所まとめてみました【白銀ノエル・不知火フレア・ときのそら・兎田ぺこら・天音かなた・大空スバル・潤羽るしあ・さくらみこ・宝鐘マリン・湊あくあ/ホロライブ切り抜き】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 837,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "5ep0IHTtRPM",
       "title": "【湊あくあ】ふぁいと1時間耐久【ホロライブ/耐久】",

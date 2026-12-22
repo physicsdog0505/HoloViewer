@@ -224,32 +224,6 @@
           "talk_index": null,
           "match_method": "title_alias_match",
           "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "NtLwWlQpctw",
-          "title": "【ラプラス・ダークネス】風真いろはの3D告知を見て自分のことのようにはしゃぐ総帥が可愛すぎたw【ホロライブ/切り抜き/Vtuber】",
-          "channel_name": "ホロライブ切り抜き・憩いのひととき",
-          "published_at": null,
-          "duration_seconds": 67,
-          "source_start_seconds": 3634,
-          "attach_type": "track",
-          "track_index": 12,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "hRmUgo9bpeA",
-          "title": "在歌回使出超帥死腔的拉普(自認),卻被觀眾說是在模仿不爽的狗W【ラプラス・ダークネス】",
-          "channel_name": "Yen",
-          "published_at": null,
-          "duration_seconds": 68,
-          "source_start_seconds": 3634,
-          "attach_type": "track",
-          "track_index": 12,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
         }
       ]
     }
@@ -281,6 +255,32 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "NtLwWlQpctw",
+      "title": "【ラプラス・ダークネス】風真いろはの3D告知を見て自分のことのようにはしゃぐ総帥が可愛すぎたw【ホロライブ/切り抜き/Vtuber】",
+      "channel_name": "ホロライブ切り抜き・憩いのひととき",
+      "published_at": null,
+      "duration_seconds": 67,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "hRmUgo9bpeA",
+      "title": "在歌回使出超帥死腔的拉普(自認),卻被觀眾說是在模仿不爽的狗W【ラプラス・ダークネス】",
+      "channel_name": "Yen",
+      "published_at": null,
+      "duration_seconds": 68,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "D-oAez8aEg8",
       "title": "ベノム - かいりきベア【拉普拉斯・達克妮絲/ラプラス・ダークネス/Laplus Darknesss/ホロライブ/Hololive】【Vtuber 中文翻譯】",

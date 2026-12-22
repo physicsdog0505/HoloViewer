@@ -183,21 +183,7 @@
         "Oozora Subaru"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "KupLwkjkpnQ",
-          "title": "影響力の拡大に不安を感じた本音【大空スバル/ホロライブ/切り抜き/CC/clip】",
-          "channel_name": "ホロライブ きりぬきやさん",
-          "published_at": null,
-          "duration_seconds": 155,
-          "source_start_seconds": 2328,
-          "attach_type": "track",
-          "track_index": 8,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 9,
@@ -263,47 +249,7 @@
         "Mizumiya Su"
       ],
       "version_note": "新曲初披露",
-      "clips": [
-        {
-          "clip_video_id": "-ll-CKYFzPM",
-          "title": "Too Cute Mini Miyu Birthday Merch Reveal!【ホロライブ切り抜き/水宮枢】",
-          "channel_name": "Bankicha【Holo Clips】",
-          "published_at": null,
-          "duration_seconds": 208,
-          "source_start_seconds": 3222,
-          "attach_type": "track",
-          "track_index": 12,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "CEY1_9wP56w",
-          "title": "欲望解放 わりとやりたい放題だったスバル先輩とのステージを振り返る枢ちゃん【ホロライブ切り抜き/水宮枢】",
-          "channel_name": "ばんきちゃ【ホロライブ 轟はじめ切り抜き】",
-          "published_at": null,
-          "duration_seconds": 384,
-          "source_start_seconds": 3222,
-          "attach_type": "track",
-          "track_index": 12,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "PxTXklYoE-0",
-          "title": "6/16 草コメント数ランキング第3位 #水宮枢 0時間29分ごろ",
-          "channel_name": "ホロライブの草コメ",
-          "published_at": null,
-          "duration_seconds": 60,
-          "source_start_seconds": 3222,
-          "attach_type": "track",
-          "track_index": 12,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     }
   ],
   "talk_chapters": [
@@ -349,6 +295,58 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "KupLwkjkpnQ",
+      "title": "影響力の拡大に不安を感じた本音【大空スバル/ホロライブ/切り抜き/CC/clip】",
+      "channel_name": "ホロライブ きりぬきやさん",
+      "published_at": null,
+      "duration_seconds": 155,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "-ll-CKYFzPM",
+      "title": "Too Cute Mini Miyu Birthday Merch Reveal!【ホロライブ切り抜き/水宮枢】",
+      "channel_name": "Bankicha【Holo Clips】",
+      "published_at": null,
+      "duration_seconds": 208,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "CEY1_9wP56w",
+      "title": "欲望解放 わりとやりたい放題だったスバル先輩とのステージを振り返る枢ちゃん【ホロライブ切り抜き/水宮枢】",
+      "channel_name": "ばんきちゃ【ホロライブ 轟はじめ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 384,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "PxTXklYoE-0",
+      "title": "6/16 草コメント数ランキング第3位 #水宮枢 0時間29分ごろ",
+      "channel_name": "ホロライブの草コメ",
+      "published_at": null,
+      "duration_seconds": 60,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "-eROEedILRI",
       "title": "오늘도 이쁜 내 아내",

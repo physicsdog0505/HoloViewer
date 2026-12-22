@@ -65,21 +65,7 @@
         "猫又おかゆ"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "fxCgILp12bY",
-          "title": "【歌詞付き】EYE・Kanaria【猫又おかゆ/歌枠(2022/4/5)】",
-          "channel_name": "hololive Singing Stream Clipping",
-          "published_at": null,
-          "duration_seconds": 135,
-          "source_start_seconds": 683,
-          "attach_type": "track",
-          "track_index": 2,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 3,
@@ -277,6 +263,19 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "fxCgILp12bY",
+      "title": "【歌詞付き】EYE・Kanaria【猫又おかゆ/歌枠(2022/4/5)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 135,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "04jKXfgzu-A",
       "title": "湊あくあから歌の好みを把握されている猫又おかゆw【猫又おかゆホロライブ切り抜き】",

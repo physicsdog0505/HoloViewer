@@ -59,34 +59,7 @@
         "Watson Amelia"
       ],
       "version_note": "30秒プレビュー (カバー音源)",
-      "clips": [
-        {
-          "clip_video_id": "ELnU54zsrmQ",
-          "title": "【hololiveEN 翻譯】小小Ame給Ame的生日祝福【Watson Amelia】",
-          "channel_name": "77魯加字幕組【holoEN 翻譯】",
-          "published_at": null,
-          "duration_seconds": 188,
-          "source_start_seconds": 5515,
-          "attach_type": "track",
-          "track_index": 2,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "Km0OjMu3_V8",
-          "title": "老司機Kiara對肌肉阿梅的壁咚要求【Watson Amelia】【vtuber中文翻譯】",
-          "channel_name": "無情烤肉中心",
-          "published_at": null,
-          "duration_seconds": 123,
-          "source_start_seconds": 5515,
-          "attach_type": "track",
-          "track_index": 2,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     }
   ],
   "talk_chapters": [
@@ -140,6 +113,32 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "ELnU54zsrmQ",
+      "title": "【hololiveEN 翻譯】小小Ame給Ame的生日祝福【Watson Amelia】",
+      "channel_name": "77魯加字幕組【holoEN 翻譯】",
+      "published_at": null,
+      "duration_seconds": 188,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Km0OjMu3_V8",
+      "title": "老司機Kiara對肌肉阿梅的壁咚要求【Watson Amelia】【vtuber中文翻譯】",
+      "channel_name": "無情烤肉中心",
+      "published_at": null,
+      "duration_seconds": 123,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "--7mqpDlxg0",
       "title": "Kiara Asks Buff Ame to Twerk",

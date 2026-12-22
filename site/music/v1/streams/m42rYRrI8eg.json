@@ -179,60 +179,7 @@
         "Tsunomaki Watame"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "070IW3g7O4I",
-          "title": "【ホロライブ】ロリわためを配信中に誘拐し、美味しく食べてしまう白上フブキ【ホロライブ/角巻わため/白上フブキ/切り抜き】",
-          "channel_name": "動画投稿終了します",
-          "published_at": null,
-          "duration_seconds": 152,
-          "source_start_seconds": 3439,
-          "attach_type": "track",
-          "track_index": 10,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "5sbr0KF1dbs",
-          "title": "白上吹雪把綿芽吃掉了!?【hololive中文】【角巻わため】 【Vtuber精華】【角卷綿芽】",
-          "channel_name": "角卷綿羊x赤井心豚牧場",
-          "published_at": null,
-          "duration_seconds": 114,
-          "source_start_seconds": 3439,
-          "attach_type": "track",
-          "track_index": 10,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "LnRbDKRrWiw",
-          "title": "【角巻わため】白上のおねーさんから面白い〇〇があると聞いて、ホイホイついていった結果【衝撃】",
-          "channel_name": "わための研究室",
-          "published_at": null,
-          "duration_seconds": 256,
-          "source_start_seconds": 3439,
-          "attach_type": "track",
-          "track_index": 10,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "dbafKkQhE_E",
-          "title": "蘿莉WTM被狐狸拐走之後.....【Hololive翻譯剪輯/ホロライブ切り抜き​​​​​​​​】【角巻わため/角卷綿芽】",
-          "channel_name": "meno咩肉",
-          "published_at": null,
-          "duration_seconds": 142,
-          "source_start_seconds": 3439,
-          "attach_type": "track",
-          "track_index": 10,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 11,
@@ -294,6 +241,58 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "070IW3g7O4I",
+      "title": "【ホロライブ】ロリわためを配信中に誘拐し、美味しく食べてしまう白上フブキ【ホロライブ/角巻わため/白上フブキ/切り抜き】",
+      "channel_name": "動画投稿終了します",
+      "published_at": null,
+      "duration_seconds": 152,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "5sbr0KF1dbs",
+      "title": "白上吹雪把綿芽吃掉了!?【hololive中文】【角巻わため】 【Vtuber精華】【角卷綿芽】",
+      "channel_name": "角卷綿羊x赤井心豚牧場",
+      "published_at": null,
+      "duration_seconds": 114,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "LnRbDKRrWiw",
+      "title": "【角巻わため】白上のおねーさんから面白い〇〇があると聞いて、ホイホイついていった結果【衝撃】",
+      "channel_name": "わための研究室",
+      "published_at": null,
+      "duration_seconds": 256,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "dbafKkQhE_E",
+      "title": "蘿莉WTM被狐狸拐走之後.....【Hololive翻譯剪輯/ホロライブ切り抜き​​​​​​​​】【角巻わため/角卷綿芽】",
+      "channel_name": "meno咩肉",
+      "published_at": null,
+      "duration_seconds": 142,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "5pV2_6tJvz8",
       "title": "ホロライブ ロリまとめ【11分でわかる切り抜き】",

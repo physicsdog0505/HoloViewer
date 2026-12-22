@@ -36,34 +36,7 @@
         "Robocosan"
       ],
       "version_note": "Opening / Original Song",
-      "clips": [
-        {
-          "clip_video_id": "Ff46yOZx3bg",
-          "title": "0期生と最も新人とは思えないほど距離感が近いロボ子さんとすぅちゃん",
-          "channel_name": "ホロライブきりぬき便",
-          "published_at": null,
-          "duration_seconds": 485,
-          "source_start_seconds": 136,
-          "attach_type": "track",
-          "track_index": 1,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "z--c5QNIsAI",
-          "title": "ロボ子さんが叫ぶだけの柔軟",
-          "channel_name": "ホロライブきりぬき便",
-          "published_at": null,
-          "duration_seconds": 15,
-          "source_start_seconds": 136,
-          "attach_type": "track",
-          "track_index": 1,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 2,
@@ -163,21 +136,7 @@
         "Mizumiya Su"
       ],
       "version_note": "3D Karaoke Cover (含 Take 2 重唱)",
-      "clips": [
-        {
-          "clip_video_id": "2JCghQDwQ5s",
-          "title": "お子様バッテリーの可愛いじゃんけん【2026/06/24 #shorts  #ホロライブ #お子様バッテリー】",
-          "channel_name": "ホロライブの森【ホロライブ切り抜き】",
-          "published_at": null,
-          "duration_seconds": 24,
-          "source_start_seconds": 2410,
-          "attach_type": "track",
-          "track_index": 7,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 8,
@@ -273,6 +232,45 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "Ff46yOZx3bg",
+      "title": "0期生と最も新人とは思えないほど距離感が近いロボ子さんとすぅちゃん",
+      "channel_name": "ホロライブきりぬき便",
+      "published_at": null,
+      "duration_seconds": 485,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "z--c5QNIsAI",
+      "title": "ロボ子さんが叫ぶだけの柔軟",
+      "channel_name": "ホロライブきりぬき便",
+      "published_at": null,
+      "duration_seconds": 15,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "2JCghQDwQ5s",
+      "title": "お子様バッテリーの可愛いじゃんけん【2026/06/24 #shorts  #ホロライブ #お子様バッテリー】",
+      "channel_name": "ホロライブの森【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 24,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "_6z7ApeVJC4",
       "title": "This stream was absolute PEAK yuri",

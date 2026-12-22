@@ -179,21 +179,7 @@
         "Otonose Kanade"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "CT4NgRSB4DA",
-          "title": "Kanade ragebaiting and speaking different languages in a single stream",
-          "channel_name": "Clipper for Flat Vtubers",
-          "published_at": null,
-          "duration_seconds": 164,
-          "source_start_seconds": 3625,
-          "attach_type": "track",
-          "track_index": 10,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 11,
@@ -743,6 +729,19 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "CT4NgRSB4DA",
+      "title": "Kanade ragebaiting and speaking different languages in a single stream",
+      "channel_name": "Clipper for Flat Vtubers",
+      "published_at": null,
+      "duration_seconds": 164,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "7X_H01h4juQ",
       "title": "我好餓我愛你!精通多國語言的小奏連中文都會說!?也太可愛了吧w【音乃瀨奏】【hololive中文/翻譯/精華】",

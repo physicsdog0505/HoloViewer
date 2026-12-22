@@ -205,19 +205,6 @@
       "version_note": null,
       "clips": [
         {
-          "clip_video_id": "-X-YqETrOwU",
-          "title": "【五月病】※現在是7月※大家有被五月病困擾嗎?? 百鬼應該和平常沒什麼兩樣啦www【百鬼あやめ】【hololive中文】",
-          "channel_name": "辣醬烤肉　タバスコ切り抜きチャンネル",
-          "published_at": null,
-          "duration_seconds": 100,
-          "source_start_seconds": 2072,
-          "attach_type": "track",
-          "track_index": 4,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
           "clip_video_id": "2OrBnx-i4K8",
           "title": "【歌詞付き】ビビデバ(Bibbidiba)・星街すいせい(HoshimachiSuisei)【百鬼あやめ/歌枠(2024/5/18)】",
           "channel_name": "hololive Singing Stream Clipping",
@@ -236,32 +223,6 @@
           "channel_name": "Fir3k0",
           "published_at": null,
           "duration_seconds": 19,
-          "source_start_seconds": 2072,
-          "attach_type": "track",
-          "track_index": 4,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "F0s7tK0ms70",
-          "title": "【五月病】※現在是7月※大家有被五月病困擾嗎?? 百鬼應該和平常沒什麼兩樣啦www【百鬼あやめ】【hololive中文】",
-          "channel_name": "辣醬烤肉　タバスコ切り抜きチャンネル",
-          "published_at": null,
-          "duration_seconds": 100,
-          "source_start_seconds": 2072,
-          "attach_type": "track",
-          "track_index": 4,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "juzWNn0oBjo",
-          "title": "人氣排名第二的阿烏拉 想必她一定是很重要的角色吧... 嗯???【Hololive中文精華】【百鬼綾目】",
-          "channel_name": "野生的全熟肉G / 野生のこんがり肉G",
-          "published_at": null,
-          "duration_seconds": 211,
           "source_start_seconds": 2072,
           "attach_type": "track",
           "track_index": 4,
@@ -354,19 +315,6 @@
           "talk_index": null,
           "match_method": "title_alias_match",
           "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "W9IsEVpWAFE",
-          "title": "晴る - ヨルシカ【百鬼あやめ】【歌回中文翻譯】",
-          "channel_name": "Fir3k0",
-          "published_at": null,
-          "duration_seconds": 274,
-          "source_start_seconds": 3023,
-          "attach_type": "track",
-          "track_index": 6,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
         }
       ]
     },
@@ -391,19 +339,6 @@
           "channel_name": "Fir3k0",
           "published_at": null,
           "duration_seconds": 204,
-          "source_start_seconds": 3558,
-          "attach_type": "track",
-          "track_index": 7,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "o3sDICRW98g",
-          "title": "【歌詞付き】勇者(TheBrave)・YOASOBI【百鬼あやめ/歌枠(2024/5/18)】",
-          "channel_name": "hololive Singing Stream Clipping",
-          "published_at": null,
-          "duration_seconds": 202,
           "source_start_seconds": 3558,
           "attach_type": "track",
           "track_index": 7,
@@ -513,19 +448,6 @@
           "talk_index": null,
           "match_method": "title_alias_match",
           "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "GMbeh4sqkEg",
-          "title": "奏 - スキマスイッチ【百鬼あやめ】【歌回中文翻譯】",
-          "channel_name": "Fir3k0",
-          "published_at": null,
-          "duration_seconds": 330,
-          "source_start_seconds": 4910,
-          "attach_type": "track",
-          "track_index": 10,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
         }
       ]
     },
@@ -592,6 +514,84 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "-X-YqETrOwU",
+      "title": "【五月病】※現在是7月※大家有被五月病困擾嗎?? 百鬼應該和平常沒什麼兩樣啦www【百鬼あやめ】【hololive中文】",
+      "channel_name": "辣醬烤肉　タバスコ切り抜きチャンネル",
+      "published_at": null,
+      "duration_seconds": 100,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "F0s7tK0ms70",
+      "title": "【五月病】※現在是7月※大家有被五月病困擾嗎?? 百鬼應該和平常沒什麼兩樣啦www【百鬼あやめ】【hololive中文】",
+      "channel_name": "辣醬烤肉　タバスコ切り抜きチャンネル",
+      "published_at": null,
+      "duration_seconds": 100,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "juzWNn0oBjo",
+      "title": "人氣排名第二的阿烏拉 想必她一定是很重要的角色吧... 嗯???【Hololive中文精華】【百鬼綾目】",
+      "channel_name": "野生的全熟肉G / 野生のこんがり肉G",
+      "published_at": null,
+      "duration_seconds": 211,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "W9IsEVpWAFE",
+      "title": "晴る - ヨルシカ【百鬼あやめ】【歌回中文翻譯】",
+      "channel_name": "Fir3k0",
+      "published_at": null,
+      "duration_seconds": 274,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "o3sDICRW98g",
+      "title": "【歌詞付き】勇者(TheBrave)・YOASOBI【百鬼あやめ/歌枠(2024/5/18)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 202,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "GMbeh4sqkEg",
+      "title": "奏 - スキマスイッチ【百鬼あやめ】【歌回中文翻譯】",
+      "channel_name": "Fir3k0",
+      "published_at": null,
+      "duration_seconds": 330,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "8CoqDFMM6ZA",
       "title": "新年最初のかわ余です。今年も宜しくお願い致します!【百鬼あやめ/ホロライブ切り抜き】",

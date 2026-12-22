@@ -243,34 +243,7 @@
         "IRyS"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "rRtLKwP29u4",
-          "title": "IRyS【短片】反正就很可愛|wink發送拿非利信號😉✨| 你各位快cue我EN-core🥺【中文字幕】",
-          "channel_name": "Evan W.《IRyS Only》",
-          "published_at": null,
-          "duration_seconds": 94,
-          "source_start_seconds": 6984,
-          "attach_type": "track",
-          "track_index": 14,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "uJDgj4SoJo8",
-          "title": "日本のアイスのサイズに言いたいことがあるアイリス【アイリス /IRyS /切り抜き/ホロライブ】",
-          "channel_name": "俺的ココ好き丸",
-          "published_at": null,
-          "duration_seconds": 108,
-          "source_start_seconds": 6984,
-          "attach_type": "track",
-          "track_index": 14,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     }
   ],
   "talk_chapters": [
@@ -292,6 +265,32 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "rRtLKwP29u4",
+      "title": "IRyS【短片】反正就很可愛|wink發送拿非利信號😉✨| 你各位快cue我EN-core🥺【中文字幕】",
+      "channel_name": "Evan W.《IRyS Only》",
+      "published_at": null,
+      "duration_seconds": 94,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "uJDgj4SoJo8",
+      "title": "日本のアイスのサイズに言いたいことがあるアイリス【アイリス /IRyS /切り抜き/ホロライブ】",
+      "channel_name": "俺的ココ好き丸",
+      "published_at": null,
+      "duration_seconds": 108,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "FcGZqfETIDM",
       "title": "시청자를 쥐락펴락하는 아이리스",

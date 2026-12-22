@@ -147,21 +147,7 @@
         "夏色まつり"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "lqIz6U7LScw",
-          "title": "【7/2】ホロライブの昨日の見所まとめてみました【猫又おかゆ・白上フブキ・雪花ラミィ・獅白ぼたん・常闇トワ・夏色まつり・桃鈴ねね・大空スバル・兎田ぺこら・宝鐘マリン・さくらみこ/ホロライブ切り抜き】",
-          "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
-          "published_at": null,
-          "duration_seconds": 792,
-          "source_start_seconds": 2745,
-          "attach_type": "track",
-          "track_index": 8,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 9,
@@ -223,6 +209,19 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "lqIz6U7LScw",
+      "title": "【7/2】ホロライブの昨日の見所まとめてみました【猫又おかゆ・白上フブキ・雪花ラミィ・獅白ぼたん・常闇トワ・夏色まつり・桃鈴ねね・大空スバル・兎田ぺこら・宝鐘マリン・さくらみこ/ホロライブ切り抜き】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 792,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "1cbTAyZ40ZA",
       "title": "【Hololive】馬自立對於她在『病嬌榜』榜上有名的看法【夏色祭/夏色まつり】",

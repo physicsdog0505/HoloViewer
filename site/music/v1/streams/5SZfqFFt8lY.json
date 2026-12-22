@@ -380,19 +380,6 @@
           "needs_gemini_match": false
         },
         {
-          "clip_video_id": "Sk5dVdwHCCg",
-          "title": "[Hololive] Why Oozora Subaru Tries Her Best Singing [EN Subs]",
-          "channel_name": "Gundamfinal translator",
-          "published_at": null,
-          "duration_seconds": 229,
-          "source_start_seconds": 3272,
-          "attach_type": "track",
-          "track_index": 9,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
           "clip_video_id": "jNoace6vsgA",
           "title": "【歌詞付き】夢見る空へ(yumemirusorahe)・hololive IDOL PROJECT【大空スバル/歌枠(2020/8/23)】",
           "channel_name": "hololive Singing Stream Clipping",
@@ -435,6 +422,19 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "Sk5dVdwHCCg",
+      "title": "[Hololive] Why Oozora Subaru Tries Her Best Singing [EN Subs]",
+      "channel_name": "Gundamfinal translator",
+      "published_at": null,
+      "duration_seconds": 229,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "YIvtlNp4DuA",
       "title": "【歌詞付き】Rising Hope・LiSA【大空スバル/歌枠(2020/8/23)】",

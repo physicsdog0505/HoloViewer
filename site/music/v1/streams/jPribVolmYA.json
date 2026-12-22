@@ -287,19 +287,6 @@
           "needs_gemini_match": false
         },
         {
-          "clip_video_id": "9hAINGiH6AY",
-          "title": "登録者数100万人を達成し、これまで歌わなかった桐生ココ会長の「あの曲」を歌う角巻わため【ホロライブ切り抜き】",
-          "channel_name": "ホロライブ速報【切り抜きch】",
-          "published_at": null,
-          "duration_seconds": 368,
-          "source_start_seconds": 7253,
-          "attach_type": "track",
-          "track_index": 15,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
           "clip_video_id": "Kdr2JDvv14I",
           "title": "わためぇの歌う会長のオリ曲『Weather Hackers☆』!!【角巻わため】【歌ってみた】",
           "channel_name": "ビーバー【Vtuber切り抜き】",
@@ -392,6 +379,19 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "9hAINGiH6AY",
+      "title": "登録者数100万人を達成し、これまで歌わなかった桐生ココ会長の「あの曲」を歌う角巻わため【ホロライブ切り抜き】",
+      "channel_name": "ホロライブ速報【切り抜きch】",
+      "published_at": null,
+      "duration_seconds": 368,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "C4JP1FYqxOU",
       "title": "Watame WWE Entrance with Bgm",

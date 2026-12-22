@@ -143,19 +143,6 @@
       "version_note": null,
       "clips": [
         {
-          "clip_video_id": "N2BtWkg-Ib4",
-          "title": "VTuberへの偏見が少なくなる未来を想像し格言を残す沙花叉クロヱw【ホロライブ/切り抜き/星街すいせい/宝鐘マリン】",
-          "channel_name": "VTuber速報",
-          "published_at": null,
-          "duration_seconds": 191,
-          "source_start_seconds": 2475,
-          "attach_type": "track",
-          "track_index": 5,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
           "clip_video_id": "QXtT3fSYmg4",
           "title": "【Romaji lyrics】美少女無罪♡パイレーツ(BisyojyoMuzai♡Pirates)・宝鐘マリン【Sakamata Chloe/stream(2023/12/22)】",
           "channel_name": "hololive Singing Stream Clipping",
@@ -305,6 +292,19 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "N2BtWkg-Ib4",
+      "title": "VTuberへの偏見が少なくなる未来を想像し格言を残す沙花叉クロヱw【ホロライブ/切り抜き/星街すいせい/宝鐘マリン】",
+      "channel_name": "VTuber速報",
+      "published_at": null,
+      "duration_seconds": 191,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "CYipGeYE_5c",
       "title": "【Romaji lyrics】いけないボーダーライン(ikenaiborderline)・ワルキューレ(walkure)【Sakamata Chloe/stream(2023/12/22)】",

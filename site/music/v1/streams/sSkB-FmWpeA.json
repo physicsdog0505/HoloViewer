@@ -192,21 +192,7 @@
         "Nerissa Ravencroft"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "YFHDlig10xM",
-          "title": "IRyS Says She's NOT a Babe But Everyone Wants to See her Shake It...",
-          "channel_name": "TheRealDreik2",
-          "published_at": null,
-          "duration_seconds": 208,
-          "source_start_seconds": 4331,
-          "attach_type": "track",
-          "track_index": 10,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 11,
@@ -357,6 +343,19 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "YFHDlig10xM",
+      "title": "IRyS Says She's NOT a Babe But Everyone Wants to See her Shake It...",
+      "channel_name": "TheRealDreik2",
+      "published_at": null,
+      "duration_seconds": 208,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "20jCAXUEjAE",
       "title": "IRyS 再次被嘴最老!那死神進來是不是要叫曾祖母了w【IRyS / Bae / Bijou / Nerissa|hololive精華】",

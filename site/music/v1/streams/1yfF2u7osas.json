@@ -115,21 +115,7 @@
         "Ookami Mio"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "2ExcabDdJ9Y",
-          "title": "青くんの卒業発表を見たホロメン+外部の総勢50人の反応まとめ【火威青/桃鈴ねね/大神ミオ/白上フブキ/宝鐘マリン/ホロライブ/切り抜き】",
-          "channel_name": "ホロライブ切りトリch【VTuber切り抜き】",
-          "published_at": null,
-          "duration_seconds": 929,
-          "source_start_seconds": 2756,
-          "attach_type": "track",
-          "track_index": 6,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 7,
@@ -215,6 +201,19 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "2ExcabDdJ9Y",
+      "title": "青くんの卒業発表を見たホロメン+外部の総勢50人の反応まとめ【火威青/桃鈴ねね/大神ミオ/白上フブキ/宝鐘マリン/ホロライブ/切り抜き】",
+      "channel_name": "ホロライブ切りトリch【VTuber切り抜き】",
+      "published_at": null,
+      "duration_seconds": 929,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "f7mCDwHkMCg",
       "title": "看到官方發出青君本日畢業的告知,狼媽說出他的想法【大神澪】【Hololive中文精華】",

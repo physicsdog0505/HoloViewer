@@ -87,47 +87,7 @@
         "Takanashi Kiara"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "DfLSIRHYT3U",
-          "title": "\"𝐂𝐚𝐥𝐥𝐢 𝐲𝐨𝐮 𝐔𝐍𝐂𝐔𝐋𝐓𝐔𝐑𝐄𝐃!\" |Hololive EN|",
-          "channel_name": "Gomi Simpington Ch.",
-          "published_at": null,
-          "duration_seconds": 70,
-          "source_start_seconds": 2030,
-          "attach_type": "track",
-          "track_index": 4,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "kjxFmKKJ9wc",
-          "title": "Kiara and Calli Rode a Horse Carriage and Shared a Chocolate Together 【HololiveEN】",
-          "channel_name": "Sashimi Clips",
-          "published_at": null,
-          "duration_seconds": 54,
-          "source_start_seconds": 2030,
-          "attach_type": "track",
-          "track_index": 4,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "ssl663ykqM8",
-          "title": "Calli can't Stop Laughing at a German Word \"Fährt\" 【HololiveEN】",
-          "channel_name": "Sashimi Clips",
-          "published_at": null,
-          "duration_seconds": 90,
-          "source_start_seconds": 2030,
-          "attach_type": "track",
-          "track_index": 4,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 5,
@@ -216,6 +176,45 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "DfLSIRHYT3U",
+      "title": "\"𝐂𝐚𝐥𝐥𝐢 𝐲𝐨𝐮 𝐔𝐍𝐂𝐔𝐋𝐓𝐔𝐑𝐄𝐃!\" |Hololive EN|",
+      "channel_name": "Gomi Simpington Ch.",
+      "published_at": null,
+      "duration_seconds": 70,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "kjxFmKKJ9wc",
+      "title": "Kiara and Calli Rode a Horse Carriage and Shared a Chocolate Together 【HololiveEN】",
+      "channel_name": "Sashimi Clips",
+      "published_at": null,
+      "duration_seconds": 54,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ssl663ykqM8",
+      "title": "Calli can't Stop Laughing at a German Word \"Fährt\" 【HololiveEN】",
+      "channel_name": "Sashimi Clips",
+      "published_at": null,
+      "duration_seconds": 90,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "-7EdLmwQfM0",
       "title": "帶 Calli 吃奧地利食物",

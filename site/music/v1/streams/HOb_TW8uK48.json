@@ -233,21 +233,7 @@
         "Murasaki Shion"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "o5lKRFAcFIE",
-          "title": "12/8 草コメント数ランキング第6位 #紫咲シオン 0時間22分ごろ",
-          "channel_name": "ホロライブの草コメ",
-          "published_at": null,
-          "duration_seconds": 60,
-          "source_start_seconds": 3424,
-          "attach_type": "track",
-          "track_index": 12,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     }
   ],
   "talk_chapters": [
@@ -277,6 +263,19 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "o5lKRFAcFIE",
+      "title": "12/8 草コメント数ランキング第6位 #紫咲シオン 0時間22分ごろ",
+      "channel_name": "ホロライブの草コメ",
+      "published_at": null,
+      "duration_seconds": 60,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "G4AlE8-uW-I",
       "title": "【歌詞付き】限界突破×サバイバー(GenkaitppaSurvivor)・氷川きよし(HikawaKiyoshi)【紫咲シオン/3DLive(2024/12/8)】",

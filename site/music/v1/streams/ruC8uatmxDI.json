@@ -195,47 +195,7 @@
         "夏色まつり"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "9lA8ZdgODFE",
-          "title": "【ホロライブ切り抜き】生で「ぽ」を歌うまつりちゃんが凄すぎるwww【夏色まつり】",
-          "channel_name": "初風",
-          "published_at": null,
-          "duration_seconds": 117,
-          "source_start_seconds": 4215,
-          "attach_type": "track",
-          "track_index": 11,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "NeMeDcw6LtA",
-          "title": "夏色まつりのソロライブについてとまつりちゃんからのお願い【ホロライブ切り抜き/夏色まつり】",
-          "channel_name": "コアラの街【ホロライブ切り抜き】",
-          "published_at": null,
-          "duration_seconds": 174,
-          "source_start_seconds": 4215,
-          "attach_type": "track",
-          "track_index": 11,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "u9PgTW1OEuY",
-          "title": "【夏色まつり】 復活の圧 【ホロライブ切り抜き】",
-          "channel_name": "がるたんch",
-          "published_at": null,
-          "duration_seconds": 63,
-          "source_start_seconds": 4215,
-          "attach_type": "track",
-          "track_index": 11,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     }
   ],
   "talk_chapters": [
@@ -257,6 +217,45 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "9lA8ZdgODFE",
+      "title": "【ホロライブ切り抜き】生で「ぽ」を歌うまつりちゃんが凄すぎるwww【夏色まつり】",
+      "channel_name": "初風",
+      "published_at": null,
+      "duration_seconds": 117,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "NeMeDcw6LtA",
+      "title": "夏色まつりのソロライブについてとまつりちゃんからのお願い【ホロライブ切り抜き/夏色まつり】",
+      "channel_name": "コアラの街【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 174,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "u9PgTW1OEuY",
+      "title": "【夏色まつり】 復活の圧 【ホロライブ切り抜き】",
+      "channel_name": "がるたんch",
+      "published_at": null,
+      "duration_seconds": 63,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "-AdxIAAgqzk",
       "title": "【11/21】I'm Not a Menhera / Matsuri's Living Ahoge【Natsuiro Matsuri 夏色まつり hololive ENGSUB】",

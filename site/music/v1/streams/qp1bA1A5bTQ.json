@@ -114,21 +114,7 @@
         "Mori Calliope"
       ],
       "version_note": "メドレー",
-      "clips": [
-        {
-          "clip_video_id": "xVebgFlBTSY",
-          "title": "【8月11日】ホロライブ草コメントランキング TOP10 Hololive funny moments ※ネタバレあり",
-          "channel_name": "ホロライブの草コメ",
-          "published_at": null,
-          "duration_seconds": 612,
-          "source_start_seconds": 1194,
-          "attach_type": "track",
-          "track_index": 4,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 5,
@@ -293,6 +279,19 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "xVebgFlBTSY",
+      "title": "【8月11日】ホロライブ草コメントランキング TOP10 Hololive funny moments ※ネタバレあり",
+      "channel_name": "ホロライブの草コメ",
+      "published_at": null,
+      "duration_seconds": 612,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "08uY03jQKEo",
       "title": "想讓小羽衣興奮的新泳裝船長太賣力www...#shorts #short",

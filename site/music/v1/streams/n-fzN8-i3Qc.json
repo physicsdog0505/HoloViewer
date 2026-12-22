@@ -458,45 +458,6 @@
       "version_note": null,
       "clips": [
         {
-          "clip_video_id": "FwLWz4y11jY",
-          "title": "【踊/Ado】を歌うトワ様の声が好きすぎる#ホロライブ #ホロライブ切り抜き #常闇トワ #星街すいせい #角巻わため",
-          "channel_name": "推しが尊い【ホロライブ大好き】",
-          "published_at": null,
-          "duration_seconds": 15,
-          "source_start_seconds": 3205,
-          "attach_type": "track",
-          "track_index": 13,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "WGqWsPJDTpA",
-          "title": "【Ado】常闇トワの力強い踊【常闇トワ/星街すいせい/角巻わため/トワ様/切り抜き/ホロライブ】",
-          "channel_name": "tokotokoloveトワ様切り抜きch",
-          "published_at": null,
-          "duration_seconds": 19,
-          "source_start_seconds": 3205,
-          "attach_type": "track",
-          "track_index": 13,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "f94R0Db3zCE",
-          "title": "Ado街Ado闇Ado巻【ホロライブ切り抜き/星街すいせい/常闇トワ/角巻わため】 #shorts",
-          "channel_name": "Holopon【ホロライブ切り抜き】",
-          "published_at": null,
-          "duration_seconds": 38,
-          "source_start_seconds": 3205,
-          "attach_type": "track",
-          "track_index": 13,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
           "clip_video_id": "lzH4B5tzf0s",
           "title": "踊 (Odo) - Ado【星街すいせい/常闇トワ/角巻わため】【中日歌詞/中文翻譯】",
           "channel_name": "Fir3k0",
@@ -580,6 +541,45 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "FwLWz4y11jY",
+      "title": "【踊/Ado】を歌うトワ様の声が好きすぎる#ホロライブ #ホロライブ切り抜き #常闇トワ #星街すいせい #角巻わため",
+      "channel_name": "推しが尊い【ホロライブ大好き】",
+      "published_at": null,
+      "duration_seconds": 15,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "WGqWsPJDTpA",
+      "title": "【Ado】常闇トワの力強い踊【常闇トワ/星街すいせい/角巻わため/トワ様/切り抜き/ホロライブ】",
+      "channel_name": "tokotokoloveトワ様切り抜きch",
+      "published_at": null,
+      "duration_seconds": 19,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "f94R0Db3zCE",
+      "title": "Ado街Ado闇Ado巻【ホロライブ切り抜き/星街すいせい/常闇トワ/角巻わため】 #shorts",
+      "channel_name": "Holopon【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 38,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "-2HEWD77bIs",
       "title": "【入れ替えメドレー】角巻わため / 常闇トワ衣装 #shorts",

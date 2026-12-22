@@ -37,47 +37,7 @@
         "大神ミオ"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "d4Ng3Sb7R8Y",
-          "title": "【湊あくあ/大神ミオ】明年也要聖誕快樂!【中文翻譯/ホロライブ切り抜き】",
-          "channel_name": "um0 Holo翻譯剪輯．ホロライブ切り抜き",
-          "published_at": null,
-          "duration_seconds": 59,
-          "source_start_seconds": 97,
-          "attach_type": "track",
-          "track_index": 1,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "eAsESH0WHmk",
-          "title": "【Vtuber】Aqua Neeeee BGM 0.5X~2.0X【湊あくあ】",
-          "channel_name": "西瓜Suika",
-          "published_at": null,
-          "duration_seconds": 146,
-          "source_start_seconds": 97,
-          "attach_type": "track",
-          "track_index": 1,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "pCq1IHoejMU",
-          "title": "ミオしゃが入社して大躍進するAKUKIN建設!新入社員の追加面接も決定!大神ミオ入社経緯まとめ【ホロライブ/湊あくあ/切り抜き】",
-          "channel_name": "ホロライブ切り抜き隊",
-          "published_at": null,
-          "duration_seconds": 218,
-          "source_start_seconds": 97,
-          "attach_type": "track",
-          "track_index": 1,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 2,
@@ -181,6 +141,45 @@
   ],
   "talk_chapters": [],
   "clips": [
+    {
+      "clip_video_id": "d4Ng3Sb7R8Y",
+      "title": "【湊あくあ/大神ミオ】明年也要聖誕快樂!【中文翻譯/ホロライブ切り抜き】",
+      "channel_name": "um0 Holo翻譯剪輯．ホロライブ切り抜き",
+      "published_at": null,
+      "duration_seconds": 59,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "eAsESH0WHmk",
+      "title": "【Vtuber】Aqua Neeeee BGM 0.5X~2.0X【湊あくあ】",
+      "channel_name": "西瓜Suika",
+      "published_at": null,
+      "duration_seconds": 146,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "pCq1IHoejMU",
+      "title": "ミオしゃが入社して大躍進するAKUKIN建設!新入社員の追加面接も決定!大神ミオ入社経緯まとめ【ホロライブ/湊あくあ/切り抜き】",
+      "channel_name": "ホロライブ切り抜き隊",
+      "published_at": null,
+      "duration_seconds": 218,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "2LksN8juylY",
       "title": "ホロライブ 2000年代ジャンプアニソンメドレー",

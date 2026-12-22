@@ -211,21 +211,7 @@
         "Kureiji Ollie"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "atvhpXSfCZE",
-          "title": "Ollie reveals her secret perfect diet【Kureiji Ollie】",
-          "channel_name": "Phalnoa Ch",
-          "published_at": null,
-          "duration_seconds": 99,
-          "source_start_seconds": 6716,
-          "attach_type": "track",
-          "track_index": 12,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 13,
@@ -271,6 +257,19 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "atvhpXSfCZE",
+      "title": "Ollie reveals her secret perfect diet【Kureiji Ollie】",
+      "channel_name": "Phalnoa Ch",
+      "published_at": null,
+      "duration_seconds": 99,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "D2y_yHHmqRg",
       "title": "[ Hololive sub indo ] Reaksi ollie dibilang cantik sama moona senpai !!",

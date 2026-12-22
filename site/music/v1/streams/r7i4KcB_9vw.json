@@ -147,21 +147,7 @@
         "Todoroki Hajime"
       ],
       "version_note": "安可曲",
-      "clips": [
-        {
-          "clip_video_id": "tv-itgAjt3E",
-          "title": "歌い終わった時のお顔が可愛いばんちょー【ホロライブ切り抜き/轟はじめ】",
-          "channel_name": "ばんきちゃ【ホロライブ 轟はじめ切り抜き】",
-          "published_at": null,
-          "duration_seconds": 493,
-          "source_start_seconds": 4395,
-          "attach_type": "track",
-          "track_index": 8,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     }
   ],
   "talk_chapters": [
@@ -239,6 +225,19 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "tv-itgAjt3E",
+      "title": "歌い終わった時のお顔が可愛いばんちょー【ホロライブ切り抜き/轟はじめ】",
+      "channel_name": "ばんきちゃ【ホロライブ 轟はじめ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 493,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "Z3QkjHpoqio",
       "title": "滑舌も声も可愛すぎるが、みんなを癒してる自覚がないばんちょー【 #轟はじめ #ホロライブ #ホロライブ切り抜き #regloss 】",

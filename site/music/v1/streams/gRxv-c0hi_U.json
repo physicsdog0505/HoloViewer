@@ -176,19 +176,6 @@
       "version_note": null,
       "clips": [
         {
-          "clip_video_id": "eycZLbocO-A",
-          "title": "狼媽唱YOASOBI的神曲,必須要一邊神遊才有辦法唱下去【大神澪/大神ミオ】【ホロライブ切り抜き】【HOLOLIVE中文】",
-          "channel_name": "Teru ch. 大島輝【翻訳切り抜き】",
-          "published_at": null,
-          "duration_seconds": 79,
-          "source_start_seconds": 3595,
-          "attach_type": "track",
-          "track_index": 8,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
           "clip_video_id": "lrSIQeZqHhA",
           "title": "【大神澪】溫柔的歌聲唱出感人的歌曲-\"優しい彗星\"(雙字幕)♪【Hololive/ホロライブ/大神ミオ】 | 歌曲翻譯剪輯",
           "channel_name": "R.P.S. Channel",
@@ -262,7 +249,21 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "eycZLbocO-A",
+      "title": "狼媽唱YOASOBI的神曲,必須要一邊神遊才有辦法唱下去【大神澪/大神ミオ】【ホロライブ切り抜き】【HOLOLIVE中文】",
+      "channel_name": "Teru ch. 大島輝【翻訳切り抜き】",
+      "published_at": null,
+      "duration_seconds": 79,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "gRxv-c0hi_U",
   "source_generated_at": ""
 }

@@ -136,19 +136,6 @@
           "needs_gemini_match": false
         },
         {
-          "clip_video_id": "RSlDvrDX9Wc",
-          "title": "Sexy spicy opening when Reine, Ollie, Anya together #holoroshow",
-          "channel_name": "Nouhasaurus ch",
-          "published_at": null,
-          "duration_seconds": 82,
-          "source_start_seconds": 3569,
-          "attach_type": "track",
-          "track_index": 5,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
           "clip_video_id": "V-OnN4pxdhk",
           "title": "Holoro core🔥 #holoro #kureijiollie #pavoliareine #anya #holoid",
           "channel_name": "Nero id",
@@ -270,6 +257,19 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "RSlDvrDX9Wc",
+      "title": "Sexy spicy opening when Reine, Ollie, Anya together #holoroshow",
+      "channel_name": "Nouhasaurus ch",
+      "published_at": null,
+      "duration_seconds": 82,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "9lX-1q4Pb3Q",
       "title": "8 Minutes Of Hololive ID 3D (THEY ARE CRAZY)",

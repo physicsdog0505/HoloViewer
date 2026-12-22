@@ -163,21 +163,7 @@
         "Tsunomaki Watame"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "5G-s2XI9LLY",
-          "title": "【2025年9月前半】月刊ホロライブ腹筋崩壊シーンまとめ前半戦ww【ホロライブ切り抜き/ぺこら/かなた/マリン/みこち/ころね/すぅ/スバル/ういママ/爆笑劇場/総集編】",
-          "channel_name": "ホロライブ切り抜きまとめ💫",
-          "published_at": null,
-          "duration_seconds": 5594,
-          "source_start_seconds": 6296,
-          "attach_type": "track",
-          "track_index": 9,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 10,
@@ -343,6 +329,19 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "5G-s2XI9LLY",
+      "title": "【2025年9月前半】月刊ホロライブ腹筋崩壊シーンまとめ前半戦ww【ホロライブ切り抜き/ぺこら/かなた/マリン/みこち/ころね/すぅ/スバル/ういママ/爆笑劇場/総集編】",
+      "channel_name": "ホロライブ切り抜きまとめ💫",
+      "published_at": null,
+      "duration_seconds": 5594,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "RvhcKysSslY",
       "title": "把綿芽小劇場慢速播放後你就可以看到好狐沒檢查到的..【角卷綿芽/白上吹雪】【hololive中文】【Vtuber精華】",

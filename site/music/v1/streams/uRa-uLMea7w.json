@@ -202,19 +202,6 @@
       "version_note": null,
       "clips": [
         {
-          "clip_video_id": "St9Galk_F0s",
-          "title": "阿鬼的木屐隱藏著細節 #百鬼あやめ  #vtuber  #百鬼綾目 #百鬼あやめ切り抜き",
-          "channel_name": "江玉",
-          "published_at": null,
-          "duration_seconds": 45,
-          "source_start_seconds": 3420,
-          "attach_type": "track",
-          "track_index": 10,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
           "clip_video_id": "_x0saK5_jF0",
           "title": "【百鬼あやめ】!!阿鬼超好聽新歌!! 花吹雪 中文歌詞渣翻 #百鬼あやめ7周年新衣裝3D",
           "channel_name": "江玉",
@@ -278,6 +265,19 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "St9Galk_F0s",
+      "title": "阿鬼的木屐隱藏著細節 #百鬼あやめ  #vtuber  #百鬼綾目 #百鬼あやめ切り抜き",
+      "channel_name": "江玉",
+      "published_at": null,
+      "duration_seconds": 45,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "10jKaws4gfM",
       "title": "渡月橋~君 想ふ~ - 倉木麻衣【百鬼あやめ】【歌詞中文翻譯】",

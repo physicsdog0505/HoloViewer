@@ -99,21 +99,7 @@
         "Ayunda Risu"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "R-BN7AhAxyE",
-          "title": "【アキロゼ】シャルイースのLIVE演出が凄すぎる3つの理由|“ Historic ROUTE 5 \"アキ・ローゼンタール 5周年LIVE感想【ホロライブ切り抜き】",
-          "channel_name": "【ホロライブ切り抜きch】🐧ペンギン",
-          "published_at": null,
-          "duration_seconds": 175,
-          "source_start_seconds": 1245,
-          "attach_type": "track",
-          "track_index": 5,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 6,
@@ -130,19 +116,6 @@
       ],
       "version_note": null,
       "clips": [
-        {
-          "clip_video_id": "DPIkGHai108",
-          "title": "【星街すいせい/アユンダ リス】2人でStellarStellar【ホロライブ切り抜き】",
-          "channel_name": "Another One",
-          "published_at": null,
-          "duration_seconds": 298,
-          "source_start_seconds": 1515,
-          "attach_type": "track",
-          "track_index": 6,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
         {
           "clip_video_id": "VfislgsNbUs",
           "title": "The Stellar Stellar of Hololive 【Compilation】",
@@ -191,6 +164,32 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "R-BN7AhAxyE",
+      "title": "【アキロゼ】シャルイースのLIVE演出が凄すぎる3つの理由|“ Historic ROUTE 5 \"アキ・ローゼンタール 5周年LIVE感想【ホロライブ切り抜き】",
+      "channel_name": "【ホロライブ切り抜きch】🐧ペンギン",
+      "published_at": null,
+      "duration_seconds": 175,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "DPIkGHai108",
+      "title": "【星街すいせい/アユンダ リス】2人でStellarStellar【ホロライブ切り抜き】",
+      "channel_name": "Another One",
+      "published_at": null,
+      "duration_seconds": 298,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "0BnHjSNKp20",
       "title": "見た目とのギャップが凄い、日本の楽曲を歌うホロIDの歌姫メドレー【ホロライブ切り抜き/アユンダ・リス/ムーナ・ホシノヴァ/こぼ・かなえる】",

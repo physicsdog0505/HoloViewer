@@ -183,19 +183,6 @@
           "talk_index": null,
           "match_method": "title_alias_match",
           "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "wfbyzftn5Ek",
-          "title": "Chloe entra en pánico al notar que su micrófono no está silenciado【Hololive Sub Español】",
-          "channel_name": "Yogurt Clips",
-          "published_at": null,
-          "duration_seconds": 97,
-          "source_start_seconds": 2930,
-          "attach_type": "track",
-          "track_index": 6,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
         }
       ]
     },
@@ -421,6 +408,19 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "wfbyzftn5Ek",
+      "title": "Chloe entra en pánico al notar que su micrófono no está silenciado【Hololive Sub Español】",
+      "channel_name": "Yogurt Clips",
+      "published_at": null,
+      "duration_seconds": 97,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "2YfqxfnGqIM",
       "title": "【噁】一週不洗澡的虎鯨你還愛嗎❓(°ω°;)這珍貴的姊妹共浴聲音檔應該與全世界分享【Hololive中文】【沙花叉克蘿耶/沙花叉クロヱ】",

@@ -115,21 +115,7 @@
         "Shiranui Flare"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "Bnq2TBz8n1w",
-          "title": "【ホロライブ切り抜き】ホロライブ3期生1stライブ前歌枠リレー・フレアちゃん枠ダイジェスト【不知火フレア】",
-          "channel_name": "ERAN",
-          "published_at": null,
-          "duration_seconds": 131,
-          "source_start_seconds": 1564,
-          "attach_type": "track",
-          "track_index": 6,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     }
   ],
   "talk_chapters": [
@@ -159,6 +145,19 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "Bnq2TBz8n1w",
+      "title": "【ホロライブ切り抜き】ホロライブ3期生1stライブ前歌枠リレー・フレアちゃん枠ダイジェスト【不知火フレア】",
+      "channel_name": "ERAN",
+      "published_at": null,
+      "duration_seconds": 131,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "xHYCGbHplvA",
       "title": "창성의 아쿠에리온 듀엣 [시라누이 후레아 / 호쇼 마린 ]",

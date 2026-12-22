@@ -176,60 +176,7 @@
         "Koseki Bijou"
       ],
       "version_note": "FUWAMOCO 卡祖笛伴奏（Calli 擔當 Fuwawa、Biboo 擔當 Mococo）",
-      "clips": [
-        {
-          "clip_video_id": "3rXEHCdQBMM",
-          "title": "FuwaMoco Exposed Calli That's Make Everyone Laughing About That",
-          "channel_name": "Perrino Ch.",
-          "published_at": null,
-          "duration_seconds": 152,
-          "source_start_seconds": 5130,
-          "attach_type": "track",
-          "track_index": 9,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "Q9KQ8RuWZfU",
-          "title": "𝗙𝘂𝘄𝗮𝗺𝗼𝗰𝗼 𝗮𝗻𝗱 𝗕𝗶𝗯𝗼𝗼 𝘂𝘀𝗲 𝗞𝗔𝗭𝗢𝗢 𝘁𝗼 𝗹𝗮𝘂𝗴𝗵 𝗮𝘁 𝗖𝗮𝗹𝗹𝗶",
-          "channel_name": "VClips Ch",
-          "published_at": null,
-          "duration_seconds": 83,
-          "source_start_seconds": 5130,
-          "attach_type": "track",
-          "track_index": 9,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "b3Hz5pZbJOs",
-          "title": "𝗖𝗮𝗹𝗹𝗶 𝗚𝗼𝘁 𝗘𝘅𝗽𝗼𝘀𝗲𝗱 𝗔𝗻𝗱 𝗙𝗨𝗪𝗔𝗠𝗢𝗖𝗢, 𝗕𝗶𝗯𝗼𝗼 𝗖𝗮𝗻'𝘁 𝗦𝘁𝗼𝗽 𝗟𝗮𝘂𝗴𝗵𝗶𝗻𝗴 𝗢𝗻 𝗧𝗵𝗲𝗶𝗿 𝗞𝗮𝘇𝗼𝗼𝘀",
-          "channel_name": "RisaKura Rsws Ch.",
-          "published_at": null,
-          "duration_seconds": 200,
-          "source_start_seconds": 5130,
-          "attach_type": "track",
-          "track_index": 9,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "lCx3bX9gV0w",
-          "title": "𝗙𝘂𝘄𝗮𝗺𝗼𝗰𝗼 𝘄𝗮𝘀 𝗮𝗺𝗮𝘇𝗲𝗱 𝗯𝘆 𝗖𝗮𝗹𝗹𝗶 𝗮𝗻𝗱 𝗕𝗶𝗯𝗼𝗼 𝘀𝗶𝗻𝗴𝗶𝗻𝗴 𝗞𝗔𝗭𝗢𝗢 \"𝗕𝗔𝗨\" 𝗗𝗢𝗟 𝘀𝗼𝗻𝗴",
-          "channel_name": "VClips Ch",
-          "published_at": null,
-          "duration_seconds": 313,
-          "source_start_seconds": 5130,
-          "attach_type": "track",
-          "track_index": 9,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 10,
@@ -248,34 +195,7 @@
         "Mococo Abyssgard"
       ],
       "version_note": "全員卡祖笛演奏版（Shiny Smily Kazoo Story）",
-      "clips": [
-        {
-          "clip_video_id": "Q4x_nqiMLws",
-          "title": "Biboo Accidentally Takes Over Calli's Body IRL !【HololiveEN】",
-          "channel_name": "Sashimi Clips",
-          "published_at": null,
-          "duration_seconds": 81,
-          "source_start_seconds": 5534,
-          "attach_type": "track",
-          "track_index": 10,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "oHPEtxV9dsE",
-          "title": "'Calli gets self-conscious of her breath IRL during off-collab' 𝙈𝙤𝙘𝙤𝙘𝙤:               |Hololive|",
-          "channel_name": "Gomi Simpington Ch.",
-          "published_at": null,
-          "duration_seconds": 60,
-          "source_start_seconds": 5534,
-          "attach_type": "track",
-          "track_index": 10,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     }
   ],
   "talk_chapters": [
@@ -369,6 +289,84 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "3rXEHCdQBMM",
+      "title": "FuwaMoco Exposed Calli That's Make Everyone Laughing About That",
+      "channel_name": "Perrino Ch.",
+      "published_at": null,
+      "duration_seconds": 152,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Q9KQ8RuWZfU",
+      "title": "𝗙𝘂𝘄𝗮𝗺𝗼𝗰𝗼 𝗮𝗻𝗱 𝗕𝗶𝗯𝗼𝗼 𝘂𝘀𝗲 𝗞𝗔𝗭𝗢𝗢 𝘁𝗼 𝗹𝗮𝘂𝗴𝗵 𝗮𝘁 𝗖𝗮𝗹𝗹𝗶",
+      "channel_name": "VClips Ch",
+      "published_at": null,
+      "duration_seconds": 83,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "b3Hz5pZbJOs",
+      "title": "𝗖𝗮𝗹𝗹𝗶 𝗚𝗼𝘁 𝗘𝘅𝗽𝗼𝘀𝗲𝗱 𝗔𝗻𝗱 𝗙𝗨𝗪𝗔𝗠𝗢𝗖𝗢, 𝗕𝗶𝗯𝗼𝗼 𝗖𝗮𝗻'𝘁 𝗦𝘁𝗼𝗽 𝗟𝗮𝘂𝗴𝗵𝗶𝗻𝗴 𝗢𝗻 𝗧𝗵𝗲𝗶𝗿 𝗞𝗮𝘇𝗼𝗼𝘀",
+      "channel_name": "RisaKura Rsws Ch.",
+      "published_at": null,
+      "duration_seconds": 200,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "lCx3bX9gV0w",
+      "title": "𝗙𝘂𝘄𝗮𝗺𝗼𝗰𝗼 𝘄𝗮𝘀 𝗮𝗺𝗮𝘇𝗲𝗱 𝗯𝘆 𝗖𝗮𝗹𝗹𝗶 𝗮𝗻𝗱 𝗕𝗶𝗯𝗼𝗼 𝘀𝗶𝗻𝗴𝗶𝗻𝗴 𝗞𝗔𝗭𝗢𝗢 \"𝗕𝗔𝗨\" 𝗗𝗢𝗟 𝘀𝗼𝗻𝗴",
+      "channel_name": "VClips Ch",
+      "published_at": null,
+      "duration_seconds": 313,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Q4x_nqiMLws",
+      "title": "Biboo Accidentally Takes Over Calli's Body IRL !【HololiveEN】",
+      "channel_name": "Sashimi Clips",
+      "published_at": null,
+      "duration_seconds": 81,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "oHPEtxV9dsE",
+      "title": "'Calli gets self-conscious of her breath IRL during off-collab' 𝙈𝙤𝙘𝙤𝙘𝙤:               |Hololive|",
+      "channel_name": "Gomi Simpington Ch.",
+      "published_at": null,
+      "duration_seconds": 60,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "-INGaryCSds",
       "title": "Calli第二場個人演唱會一分鐘內就完售了?Calli對這事以及黃牛高價轉賣的想法【Mori Calliope/FUWAMOCO/Koseki Bijou】【hololive-EN】【中英字幕】",

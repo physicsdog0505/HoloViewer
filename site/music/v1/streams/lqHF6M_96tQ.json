@@ -51,34 +51,7 @@
         "Moona Hoshinova"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "3oi20FzrVFM",
-          "title": "【Pekora 兔田佩克拉】Pekora算數各種出錯  2.5x0.5=3? 野兔們還不趕快來幫族長算好   (Hololive 兎田ぺこら)",
-          "channel_name": "【兔月露璐的秘密音樂盒】",
-          "published_at": null,
-          "duration_seconds": 92,
-          "source_start_seconds": 559,
-          "attach_type": "track",
-          "track_index": 2,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "W_hcXinMaV0",
-          "title": "【Pekora 兔田佩可拉】Pekora對胸部一點興趣都沒有! 我才不會被誘惑咧 我又不是那群色色野兔  片尾月兔虛空合唱 中文字幕  (Hololive 兎田ぺこら 勇者鬥惡龍 怪獸仙境)",
-          "channel_name": "【兔月露璐的秘密音樂盒】",
-          "published_at": null,
-          "duration_seconds": 70,
-          "source_start_seconds": 559,
-          "attach_type": "track",
-          "track_index": 2,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 3,
@@ -272,32 +245,6 @@
       "version_note": "Koplo ver.",
       "clips": [
         {
-          "clip_video_id": "I-epuzW2bBQ",
-          "title": "【作業用BGM】Moona的哪裡哪裡之歌1小時耐久 | Moona's Docchi-Docchi Song for 1 hour loop【Hololive中文 | Moona Hoshinova】",
-          "channel_name": "東巴小熊與阿熊雙人烤肉組Little Kuma's Translations",
-          "published_at": null,
-          "duration_seconds": 3591,
-          "source_start_seconds": 5092,
-          "attach_type": "track",
-          "track_index": 14,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "kEDgLSjGIiE",
-          "title": "【Moona Hoshinova】可愛到破防!Moona版在哪在哪之歌【Vtuber中文翻譯】",
-          "channel_name": "無情烤肉中心",
-          "published_at": null,
-          "duration_seconds": 51,
-          "source_start_seconds": 5092,
-          "attach_type": "track",
-          "track_index": 14,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
           "clip_video_id": "xmNxz63OtEM",
           "title": "Moona Hoshinova - Ai no Chiisana Uta KOPLO VER. [Romaji Lyric]",
           "channel_name": "Ninja Shark clips",
@@ -332,6 +279,58 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "3oi20FzrVFM",
+      "title": "【Pekora 兔田佩克拉】Pekora算數各種出錯  2.5x0.5=3? 野兔們還不趕快來幫族長算好   (Hololive 兎田ぺこら)",
+      "channel_name": "【兔月露璐的秘密音樂盒】",
+      "published_at": null,
+      "duration_seconds": 92,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "W_hcXinMaV0",
+      "title": "【Pekora 兔田佩可拉】Pekora對胸部一點興趣都沒有! 我才不會被誘惑咧 我又不是那群色色野兔  片尾月兔虛空合唱 中文字幕  (Hololive 兎田ぺこら 勇者鬥惡龍 怪獸仙境)",
+      "channel_name": "【兔月露璐的秘密音樂盒】",
+      "published_at": null,
+      "duration_seconds": 70,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "I-epuzW2bBQ",
+      "title": "【作業用BGM】Moona的哪裡哪裡之歌1小時耐久 | Moona's Docchi-Docchi Song for 1 hour loop【Hololive中文 | Moona Hoshinova】",
+      "channel_name": "東巴小熊與阿熊雙人烤肉組Little Kuma's Translations",
+      "published_at": null,
+      "duration_seconds": 3591,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "kEDgLSjGIiE",
+      "title": "【Moona Hoshinova】可愛到破防!Moona版在哪在哪之歌【Vtuber中文翻譯】",
+      "channel_name": "無情烤肉中心",
+      "published_at": null,
+      "duration_seconds": 51,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "HOmg-xb1HMo",
       "title": "Tanpa Moona Hari 2",

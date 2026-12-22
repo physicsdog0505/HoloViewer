@@ -309,19 +309,6 @@
           "talk_index": null,
           "match_method": "title_alias_match",
           "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "y1a9Ichj73s",
-          "title": "【lyrics】勇者(TheBrave)・YOASOBI【Ninomae Ina'nis/3DLive(2025/5/22)】",
-          "channel_name": "hololive Singing Stream Clipping",
-          "published_at": null,
-          "duration_seconds": 196,
-          "source_start_seconds": 3445,
-          "attach_type": "track",
-          "track_index": 10,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
         }
       ]
     }
@@ -369,6 +356,19 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "y1a9Ichj73s",
+      "title": "【lyrics】勇者(TheBrave)・YOASOBI【Ninomae Ina'nis/3DLive(2025/5/22)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 196,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "2KiJoYjwf3I",
       "title": "Chat Goes Wild When Ina Does Aki's Belly Dance 【Hololive EN】",

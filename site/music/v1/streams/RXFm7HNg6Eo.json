@@ -239,60 +239,7 @@
         "Mori Calliope"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "2ZoVGU66jM8",
-          "title": "[Mori Calliope] Really Willy Billy Kelly Really XD",
-          "channel_name": "Tora Clips",
-          "published_at": null,
-          "duration_seconds": 26,
-          "source_start_seconds": 6560,
-          "attach_type": "track",
-          "track_index": 12,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "3MzQMjzZy8k",
-          "title": "Shinjitsu no Uta / Mori Calliope Sings / HoloLive EN Songs",
-          "channel_name": "HoloLive Sings",
-          "published_at": null,
-          "duration_seconds": 444,
-          "source_start_seconds": 6560,
-          "attach_type": "track",
-          "track_index": 12,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "7njPZPBCizo",
-          "title": "Ready, Steady, Go / Mori Calliope Sings / HoloLive EN Songs",
-          "channel_name": "HoloLive Sings",
-          "published_at": null,
-          "duration_seconds": 226,
-          "source_start_seconds": 6560,
-          "attach_type": "track",
-          "track_index": 12,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "Iq__JBZ359Q",
-          "title": "[Mori Calliope] Message From Reaper To You",
-          "channel_name": "Tora Clips",
-          "published_at": null,
-          "duration_seconds": 167,
-          "source_start_seconds": 6560,
-          "attach_type": "track",
-          "track_index": 12,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 13,
@@ -330,6 +277,58 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "2ZoVGU66jM8",
+      "title": "[Mori Calliope] Really Willy Billy Kelly Really XD",
+      "channel_name": "Tora Clips",
+      "published_at": null,
+      "duration_seconds": 26,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "3MzQMjzZy8k",
+      "title": "Shinjitsu no Uta / Mori Calliope Sings / HoloLive EN Songs",
+      "channel_name": "HoloLive Sings",
+      "published_at": null,
+      "duration_seconds": 444,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "7njPZPBCizo",
+      "title": "Ready, Steady, Go / Mori Calliope Sings / HoloLive EN Songs",
+      "channel_name": "HoloLive Sings",
+      "published_at": null,
+      "duration_seconds": 226,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Iq__JBZ359Q",
+      "title": "[Mori Calliope] Message From Reaper To You",
+      "channel_name": "Tora Clips",
+      "published_at": null,
+      "duration_seconds": 167,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "1anXAYy-rHI",
       "title": "Calli Reacts and Opinion To Gura's Reflect Original Song!【Eng Sub/Hololive】",

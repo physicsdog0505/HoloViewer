@@ -181,34 +181,7 @@
         "Shishiro Botan"
       ],
       "version_note": "新曲初披露",
-      "clips": [
-        {
-          "clip_video_id": "0LNzWqkzwog",
-          "title": "9/19 草コメント数ランキング第3位 #獅白ぼたん 0時間49分ごろ",
-          "channel_name": "ホロライブの草コメ",
-          "published_at": null,
-          "duration_seconds": 60,
-          "source_start_seconds": 3004,
-          "attach_type": "track",
-          "track_index": 9,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "5VE6gNE_Om8",
-          "title": "This was Pure BLISS... | Nerissa and Shishiro Sing \"Crystall Fall\" #獅白ぼたん生誕祭2026",
-          "channel_name": "Sena Clips -【HoloEN Bloodraven & Friends】",
-          "published_at": null,
-          "duration_seconds": 332,
-          "source_start_seconds": 3004,
-          "attach_type": "track",
-          "track_index": 9,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 10,
@@ -241,6 +214,32 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "0LNzWqkzwog",
+      "title": "9/19 草コメント数ランキング第3位 #獅白ぼたん 0時間49分ごろ",
+      "channel_name": "ホロライブの草コメ",
+      "published_at": null,
+      "duration_seconds": 60,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "5VE6gNE_Om8",
+      "title": "This was Pure BLISS... | Nerissa and Shishiro Sing \"Crystall Fall\" #獅白ぼたん生誕祭2026",
+      "channel_name": "Sena Clips -【HoloEN Bloodraven & Friends】",
+      "published_at": null,
+      "duration_seconds": 332,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "-3Tb6ukroSg",
       "title": "【9月19日】ホロライブ草コメントランキング TOP10 Hololive funny moments ※ネタバレあり",

@@ -131,73 +131,7 @@
         "常闇トワ"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "-R1Azam6bvU",
-          "title": "最初は抵抗するも過去最高に媚びはじめ激かわボイスを出す常闇トワw【ホロライブ/切り抜き】",
-          "channel_name": "VTuber速報",
-          "published_at": null,
-          "duration_seconds": 241,
-          "source_start_seconds": 5630,
-          "attach_type": "track",
-          "track_index": 7,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "4fOBVY0ZdYE",
-          "title": "【熟肉】首次個人演唱會BD套組預購活動開始,數量有限要買要快【常闇トワ/Hololive】",
-          "channel_name": "活著就是為了常闇永遠",
-          "published_at": null,
-          "duration_seconds": 276,
-          "source_start_seconds": 5630,
-          "attach_type": "track",
-          "track_index": 7,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "e-CBcCCND5c",
-          "title": "【スト6】素晴らしい立川プロのコーチングでついに動きが覚醒し始めたトワ様【ホロライブ切り抜き/常闇トワ】",
-          "channel_name": "ホロライブ切り抜き隊",
-          "published_at": null,
-          "duration_seconds": 610,
-          "source_start_seconds": 5630,
-          "attach_type": "track",
-          "track_index": 7,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "hqwDYCncDFc",
-          "title": "Towa被觀眾過分的留言弄哭了(假的)..這表情真是太可愛了!!【hololive中文】【Vtuber精華】【常闇トワ】【常闇永遠】",
-          "channel_name": "角卷綿羊x赤井心豚牧場",
-          "published_at": null,
-          "duration_seconds": 187,
-          "source_start_seconds": 5630,
-          "attach_type": "track",
-          "track_index": 7,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "xAISex3VMIc",
-          "title": "立川さんのコーチ就任が綺麗な伏線回収になり大爆笑するトワ様【ホロライブ/常闇トワ様/切り抜き】【Burning Core Toyama/立川さん】",
-          "channel_name": "こやっち",
-          "published_at": null,
-          "duration_seconds": 181,
-          "source_start_seconds": 5630,
-          "attach_type": "track",
-          "track_index": 7,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     }
   ],
   "talk_chapters": [
@@ -219,6 +153,71 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "-R1Azam6bvU",
+      "title": "最初は抵抗するも過去最高に媚びはじめ激かわボイスを出す常闇トワw【ホロライブ/切り抜き】",
+      "channel_name": "VTuber速報",
+      "published_at": null,
+      "duration_seconds": 241,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "4fOBVY0ZdYE",
+      "title": "【熟肉】首次個人演唱會BD套組預購活動開始,數量有限要買要快【常闇トワ/Hololive】",
+      "channel_name": "活著就是為了常闇永遠",
+      "published_at": null,
+      "duration_seconds": 276,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "e-CBcCCND5c",
+      "title": "【スト6】素晴らしい立川プロのコーチングでついに動きが覚醒し始めたトワ様【ホロライブ切り抜き/常闇トワ】",
+      "channel_name": "ホロライブ切り抜き隊",
+      "published_at": null,
+      "duration_seconds": 610,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "hqwDYCncDFc",
+      "title": "Towa被觀眾過分的留言弄哭了(假的)..這表情真是太可愛了!!【hololive中文】【Vtuber精華】【常闇トワ】【常闇永遠】",
+      "channel_name": "角卷綿羊x赤井心豚牧場",
+      "published_at": null,
+      "duration_seconds": 187,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "xAISex3VMIc",
+      "title": "立川さんのコーチ就任が綺麗な伏線回収になり大爆笑するトワ様【ホロライブ/常闇トワ様/切り抜き】【Burning Core Toyama/立川さん】",
+      "channel_name": "こやっち",
+      "published_at": null,
+      "duration_seconds": 181,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "-hUX1ak-Tk8",
       "title": "【歌詞付き】それがあなたの幸せとしても(Sore ga Anata no Shiawase to shitemo)・ヘブンズP(heavenzp)【常闇トワ/歌枠(2024/3/27)】",

@@ -147,21 +147,7 @@
         "Mizumiya Su"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "rRZRENcphL4",
-          "title": "先輩方のオリ曲を歌いセクシー・お姉さん味が溢れ出た?枢ちゃん【ホロライブ切り抜き/水宮枢】",
-          "channel_name": "ばんきちゃ【ホロライブ 轟はじめ切り抜き】",
-          "published_at": null,
-          "duration_seconds": 222,
-          "source_start_seconds": 3200,
-          "attach_type": "track",
-          "track_index": 8,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     }
   ],
   "talk_chapters": [
@@ -238,7 +224,21 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "rRZRENcphL4",
+      "title": "先輩方のオリ曲を歌いセクシー・お姉さん味が溢れ出た?枢ちゃん【ホロライブ切り抜き/水宮枢】",
+      "channel_name": "ばんきちゃ【ホロライブ 轟はじめ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 222,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "KkgAmb5n7bk",
   "source_generated_at": ""
 }

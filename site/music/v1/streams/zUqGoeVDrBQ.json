@@ -132,21 +132,7 @@
         "Isaki Riona"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "8BTEv_9c_dw",
-          "title": "【順便貼貼】回公司拿錢包並突襲Riona歌回的笑虎,最後又忘了錢包就回去了【響咲莉歐娜/虎金妃笑虎/hololive中文翻譯】",
-          "channel_name": "響咲小姐讓人想笑",
-          "published_at": null,
-          "duration_seconds": 166,
-          "source_start_seconds": 2330,
-          "attach_type": "track",
-          "track_index": 7,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 8,
@@ -265,6 +251,19 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "8BTEv_9c_dw",
+      "title": "【順便貼貼】回公司拿錢包並突襲Riona歌回的笑虎,最後又忘了錢包就回去了【響咲莉歐娜/虎金妃笑虎/hololive中文翻譯】",
+      "channel_name": "響咲小姐讓人想笑",
+      "published_at": null,
+      "duration_seconds": 166,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "5ljbcBIow8U",
       "title": "RioNiko全集 預告",

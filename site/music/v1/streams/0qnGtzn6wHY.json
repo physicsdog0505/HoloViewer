@@ -124,21 +124,7 @@
         "Usada Pekora"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "9Sy2Y5aeTnY",
-          "title": "【Pekora 兔田佩克拉】踊 - Ado 秀了一下族長擅長的彈舌 最後忘詞開始即興亂唱  中日歌詞  (Hololive 兎田ぺこら/Usada Pekora/兔田佩可拉 歌枠)",
-          "channel_name": "【兔月露璐的秘密音樂盒】",
-          "published_at": null,
-          "duration_seconds": 137,
-          "source_start_seconds": 1838,
-          "attach_type": "track",
-          "track_index": 4,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 5,
@@ -615,6 +601,19 @@
   ],
   "talk_chapters": [],
   "clips": [
+    {
+      "clip_video_id": "9Sy2Y5aeTnY",
+      "title": "【Pekora 兔田佩克拉】踊 - Ado 秀了一下族長擅長的彈舌 最後忘詞開始即興亂唱  中日歌詞  (Hololive 兎田ぺこら/Usada Pekora/兔田佩可拉 歌枠)",
+      "channel_name": "【兔月露璐的秘密音樂盒】",
+      "published_at": null,
+      "duration_seconds": 137,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "-IE9zWmxboU",
       "title": "'神っぽいな'っぽい【ぺこら音頭】がクセになる!",

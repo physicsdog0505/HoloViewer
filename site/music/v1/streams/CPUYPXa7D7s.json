@@ -179,21 +179,7 @@
         "TAKU INOUE"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "GMLCOldXVAc",
-          "title": "委員長に認知された瞬間から緊張で手が震え出してアル中を疑われるのどかちゃんw【ホロライブ切り抜き/にじさんじ/月ノ美兎/春先のどか】",
-          "channel_name": "ば一ちゃるこれくしょん",
-          "published_at": null,
-          "duration_seconds": 168,
-          "source_start_seconds": 2017,
-          "attach_type": "track",
-          "track_index": 8,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 9,
@@ -295,6 +281,19 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "GMLCOldXVAc",
+      "title": "委員長に認知された瞬間から緊張で手が震え出してアル中を疑われるのどかちゃんw【ホロライブ切り抜き/にじさんじ/月ノ美兎/春先のどか】",
+      "channel_name": "ば一ちゃるこれくしょん",
+      "published_at": null,
+      "duration_seconds": 168,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "24IJGGDLeJ4",
       "title": "Suisei makes an epic return with a 2nd album, Sololive and nendoroid announcements【Eng Sub】",

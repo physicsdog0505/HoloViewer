@@ -70,32 +70,6 @@
           "talk_index": null,
           "match_method": "title_alias_match",
           "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "EH1vSERe5MQ",
-          "title": "Mococo Reaction When Fuwawa Suddenly Does This To Her [Fuwamoco]",
-          "channel_name": "Dvlprm",
-          "published_at": null,
-          "duration_seconds": 74,
-          "source_start_seconds": 455,
-          "attach_type": "track",
-          "track_index": 2,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "tTPrCwwuXjQ",
-          "title": "Marine took over the camera and immediately showed us FUWAMOCO's shima-shima \"shorts\"",
-          "channel_name": "Reivus ch. 【FWMC Clips】",
-          "published_at": null,
-          "duration_seconds": 169,
-          "source_start_seconds": 455,
-          "attach_type": "track",
-          "track_index": 2,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
         }
       ]
     },
@@ -173,21 +147,7 @@
         "Fuwawa Abyssgard"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "4UkS6gHojeg",
-          "title": "【lyrics】MUGO・ん…色っぽい(Mugon…Iroppoi)・工藤静香(KudoShizuka)【FUWAWA/3DLive(2025/2/2)】",
-          "channel_name": "hololive Singing Stream Clipping",
-          "published_at": null,
-          "duration_seconds": 233,
-          "source_start_seconds": 1587,
-          "attach_type": "track",
-          "track_index": 5,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 6,
@@ -293,86 +253,7 @@
         "Mococo Abyssgard"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "-DKKh2EaYuc",
-          "title": "Fuwawa Was So Excited Can Hug Mococo's Dakimakura [Hololive]",
-          "channel_name": "VClips Ch",
-          "published_at": null,
-          "duration_seconds": 112,
-          "source_start_seconds": 3548,
-          "attach_type": "track",
-          "track_index": 10,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "HQ_ZCDr5SGI",
-          "title": "Fuwawa Can't Hide Her Excitement while Hugging Mococo's Body Pillow (Hololive)",
-          "channel_name": "Whatopia",
-          "published_at": null,
-          "duration_seconds": 66,
-          "source_start_seconds": 3548,
-          "attach_type": "track",
-          "track_index": 10,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "MKfQTas6M-Q",
-          "title": "\"Mococo is Sexy Right Ruffians~?\" (Hololive)",
-          "channel_name": "Whatopia",
-          "published_at": null,
-          "duration_seconds": 62,
-          "source_start_seconds": 3548,
-          "attach_type": "track",
-          "track_index": 10,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "W1OUafv2esg",
-          "title": "The Perfect Gift [Hololive Animation]",
-          "channel_name": "Applisaur",
-          "published_at": null,
-          "duration_seconds": 86,
-          "source_start_seconds": 3548,
-          "attach_type": "track",
-          "track_index": 10,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "rybug9q1_Pg",
-          "title": "【面白まとめ25選】爆笑不可避!アウトすぎるセクハラにツッコミ殺到ww【ホロライブ切り抜き/おかゆ/ねねち/かなたん/スバル/船長/ラミィ/沙花叉/あくたん/ういママ/千速/総集編】",
-          "channel_name": "ホロライブ切り抜きまとめ💫",
-          "published_at": null,
-          "duration_seconds": 3790,
-          "source_start_seconds": 3548,
-          "attach_type": "track",
-          "track_index": 10,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "tZSrQU_fPLI",
-          "title": "Fuwawa's Jiggle Physics Are Too Much for Her Birthday Stream 【Hololive EN】",
-          "channel_name": "Aiko Okonomiyaki",
-          "published_at": null,
-          "duration_seconds": 71,
-          "source_start_seconds": 3548,
-          "attach_type": "track",
-          "track_index": 10,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 11,
@@ -468,6 +349,123 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "EH1vSERe5MQ",
+      "title": "Mococo Reaction When Fuwawa Suddenly Does This To Her [Fuwamoco]",
+      "channel_name": "Dvlprm",
+      "published_at": null,
+      "duration_seconds": 74,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "tTPrCwwuXjQ",
+      "title": "Marine took over the camera and immediately showed us FUWAMOCO's shima-shima \"shorts\"",
+      "channel_name": "Reivus ch. 【FWMC Clips】",
+      "published_at": null,
+      "duration_seconds": 169,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "4UkS6gHojeg",
+      "title": "【lyrics】MUGO・ん…色っぽい(Mugon…Iroppoi)・工藤静香(KudoShizuka)【FUWAWA/3DLive(2025/2/2)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 233,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "-DKKh2EaYuc",
+      "title": "Fuwawa Was So Excited Can Hug Mococo's Dakimakura [Hololive]",
+      "channel_name": "VClips Ch",
+      "published_at": null,
+      "duration_seconds": 112,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "HQ_ZCDr5SGI",
+      "title": "Fuwawa Can't Hide Her Excitement while Hugging Mococo's Body Pillow (Hololive)",
+      "channel_name": "Whatopia",
+      "published_at": null,
+      "duration_seconds": 66,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "MKfQTas6M-Q",
+      "title": "\"Mococo is Sexy Right Ruffians~?\" (Hololive)",
+      "channel_name": "Whatopia",
+      "published_at": null,
+      "duration_seconds": 62,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "W1OUafv2esg",
+      "title": "The Perfect Gift [Hololive Animation]",
+      "channel_name": "Applisaur",
+      "published_at": null,
+      "duration_seconds": 86,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "rybug9q1_Pg",
+      "title": "【面白まとめ25選】爆笑不可避!アウトすぎるセクハラにツッコミ殺到ww【ホロライブ切り抜き/おかゆ/ねねち/かなたん/スバル/船長/ラミィ/沙花叉/あくたん/ういママ/千速/総集編】",
+      "channel_name": "ホロライブ切り抜きまとめ💫",
+      "published_at": null,
+      "duration_seconds": 3790,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "tZSrQU_fPLI",
+      "title": "Fuwawa's Jiggle Physics Are Too Much for Her Birthday Stream 【Hololive EN】",
+      "channel_name": "Aiko Okonomiyaki",
+      "published_at": null,
+      "duration_seconds": 71,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "-G-lNF7C6_U",
       "title": "버튜버가 되기 위해 4번이나 도전한 쌍둥이",

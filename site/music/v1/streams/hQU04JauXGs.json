@@ -99,34 +99,7 @@
         "Natsuiro Matsuri"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "G0oPn0Yyd1Q",
-          "title": "頑張っててエラいリスナーたち全員が寝てる間にキスしようとしたらやめてねと言われて動揺するまつりちゃん #shorts #ホロライブ #切り抜き #vtuber #夏色まつり #ホロ切り抜き",
-          "channel_name": "あてぃしの!【切り抜きちゃんねる】",
-          "published_at": null,
-          "duration_seconds": 58,
-          "source_start_seconds": 2318,
-          "attach_type": "track",
-          "track_index": 5,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "nuXfC5bvuOo",
-          "title": "ホロドリの核心に触れる夏色まつりw",
-          "channel_name": "ほろこれ[ホロライブ切り抜き]",
-          "published_at": null,
-          "duration_seconds": 130,
-          "source_start_seconds": 2318,
-          "attach_type": "track",
-          "track_index": 5,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 6,
@@ -172,6 +145,32 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "G0oPn0Yyd1Q",
+      "title": "頑張っててエラいリスナーたち全員が寝てる間にキスしようとしたらやめてねと言われて動揺するまつりちゃん #shorts #ホロライブ #切り抜き #vtuber #夏色まつり #ホロ切り抜き",
+      "channel_name": "あてぃしの!【切り抜きちゃんねる】",
+      "published_at": null,
+      "duration_seconds": 58,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "nuXfC5bvuOo",
+      "title": "ホロドリの核心に触れる夏色まつりw",
+      "channel_name": "ほろこれ[ホロライブ切り抜き]",
+      "published_at": null,
+      "duration_seconds": 130,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "x2AD2fw8lCk",
       "title": "사람은 진짜 착함....",

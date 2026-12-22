@@ -223,19 +223,6 @@
           "needs_gemini_match": false
         },
         {
-          "clip_video_id": "7XtjoyDb27w",
-          "title": "Miko misses Haachama and hopes that she will quickly come back",
-          "channel_name": "35P Nakama🌸",
-          "published_at": null,
-          "duration_seconds": 97,
-          "source_start_seconds": 3332,
-          "attach_type": "track",
-          "track_index": 10,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
           "clip_video_id": "DX-nJXP7xow",
           "title": "REDHEART - 赤井はあと【さくらみこ】【櫻語歌回中文翻譯】",
           "channel_name": "Fir3k0",
@@ -249,50 +236,11 @@
           "needs_gemini_match": false
         },
         {
-          "clip_video_id": "LDywvLrAyLY",
-          "title": "はあちゃまの復帰を待ち望むみこち【ホロライブ切り抜き/さくらみこ】",
-          "channel_name": "切り抜き阿鼻叫喚",
-          "published_at": null,
-          "duration_seconds": 98,
-          "source_start_seconds": 3332,
-          "attach_type": "track",
-          "track_index": 10,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
           "clip_video_id": "MY-mEv7Of1g",
           "title": "【櫻巫女】用歌聲大聲呼喚愛~哈洽馬快回來啊\"RED HEART\"(赤井心/哈洽馬)雙字幕!!🌸【Hololive/ホロライブ/さくらみこ/赤井はあと/はあちゃま】",
           "channel_name": "R.P.S. Channel",
           "published_at": null,
           "duration_seconds": 284,
-          "source_start_seconds": 3332,
-          "attach_type": "track",
-          "track_index": 10,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "OQ6hhrKbCrg",
-          "title": "Miko wants to be abused by Haachama when she comes back 【Hololive/ENG Sub】",
-          "channel_name": "Onion Dealer [TL]",
-          "published_at": null,
-          "duration_seconds": 124,
-          "source_start_seconds": 3332,
-          "attach_type": "track",
-          "track_index": 10,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "UcY2sVZ1qwE",
-          "title": "Miko misses Haachama so much, can't wait for her come back [Hololive/Eng sub]",
-          "channel_name": "Sushi Clips",
-          "published_at": null,
-          "duration_seconds": 57,
           "source_start_seconds": 3332,
           "attach_type": "track",
           "track_index": 10,
@@ -355,21 +303,7 @@
         "Sakura Miko"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "mZSmx1QchPk",
-          "title": "傳說中讓好狐跟Miko驚慌失措的BAN男真的被BAN了W【Hololive 中文】【Vtuber中文】【さくらみこ】【白上フブキ】",
-          "channel_name": "哈酷納瑪塔塔",
-          "published_at": null,
-          "duration_seconds": 117,
-          "source_start_seconds": 3737,
-          "attach_type": "track",
-          "track_index": 11,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 12,
@@ -461,6 +395,71 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "7XtjoyDb27w",
+      "title": "Miko misses Haachama and hopes that she will quickly come back",
+      "channel_name": "35P Nakama🌸",
+      "published_at": null,
+      "duration_seconds": 97,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "LDywvLrAyLY",
+      "title": "はあちゃまの復帰を待ち望むみこち【ホロライブ切り抜き/さくらみこ】",
+      "channel_name": "切り抜き阿鼻叫喚",
+      "published_at": null,
+      "duration_seconds": 98,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "OQ6hhrKbCrg",
+      "title": "Miko wants to be abused by Haachama when she comes back 【Hololive/ENG Sub】",
+      "channel_name": "Onion Dealer [TL]",
+      "published_at": null,
+      "duration_seconds": 124,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "UcY2sVZ1qwE",
+      "title": "Miko misses Haachama so much, can't wait for her come back [Hololive/Eng sub]",
+      "channel_name": "Sushi Clips",
+      "published_at": null,
+      "duration_seconds": 57,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "mZSmx1QchPk",
+      "title": "傳說中讓好狐跟Miko驚慌失措的BAN男真的被BAN了W【Hololive 中文】【Vtuber中文】【さくらみこ】【白上フブキ】",
+      "channel_name": "哈酷納瑪塔塔",
+      "published_at": null,
+      "duration_seconds": 117,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "-A7TtBHS3GU",
       "title": "미코TV 프리미엄 영상 폼 미쳤다;",

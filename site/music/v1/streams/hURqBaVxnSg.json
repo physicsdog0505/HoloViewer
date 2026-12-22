@@ -105,99 +105,7 @@
         "Natsuiro Matsuri"
       ],
       "version_note": "w/ YOKOHAMA ROBINS",
-      "clips": [
-        {
-          "clip_video_id": "6bUbcdikpGY",
-          "title": "【NTR現場】目睹自己的司空部變成其他女人形狀的吹雪【hololive一期生】",
-          "channel_name": "ふみ / Fumi",
-          "published_at": null,
-          "duration_seconds": 163,
-          "source_start_seconds": 2342,
-          "attach_type": "track",
-          "track_index": 4,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "DgvlPKm1cRI",
-          "title": "【前編】ホロライブにドハマりしすぎた結果、本業がちょっと怪しくなってくるプロゲーマー・小路KOG【ホロライブ切り抜き】",
-          "channel_name": "ホロライブ速報【切り抜きch】",
-          "published_at": null,
-          "duration_seconds": 892,
-          "source_start_seconds": 2342,
-          "attach_type": "track",
-          "track_index": 4,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "J3hS_xolLdw",
-          "title": "振り向きマリン船長の破壊力 #ホロライブ #ホロライブ切り抜き #宝鐘マリン",
-          "channel_name": "推しが尊い【ホロライブ大好き】",
-          "published_at": null,
-          "duration_seconds": 11,
-          "source_start_seconds": 2342,
-          "attach_type": "track",
-          "track_index": 4,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "Jj_avaUrEh0",
-          "title": "相性バッチリなダンスが可愛いねねちとごさる #ホロライブ #ホロライブ切り抜き #桃鈴ねね #風真いろは",
-          "channel_name": "推しが尊い【ホロライブ大好き】",
-          "published_at": null,
-          "duration_seconds": 11,
-          "source_start_seconds": 2342,
-          "attach_type": "track",
-          "track_index": 4,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "_T1En2AAu4U",
-          "title": "店長讓我們去看Aki前輩的5週年LIVE!因為有...【Takanashi Kiara】【hololive-EN】【中英字幕】",
-          "channel_name": "DD烤肉MAN",
-          "published_at": null,
-          "duration_seconds": 153,
-          "source_start_seconds": 2342,
-          "attach_type": "track",
-          "track_index": 4,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "czJGltmZlBs",
-          "title": "One Of The Best Live Concerts In Hololive!",
-          "channel_name": "Just Egg-san",
-          "published_at": null,
-          "duration_seconds": 428,
-          "source_start_seconds": 2342,
-          "attach_type": "track",
-          "track_index": 4,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "j7Lw-moyuTc",
-          "title": "Aki crea un momento incomodo irl -Hololive",
-          "channel_name": "Waifus Virtuales para Todos",
-          "published_at": null,
-          "duration_seconds": 105,
-          "source_start_seconds": 2342,
-          "attach_type": "track",
-          "track_index": 4,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 5,
@@ -311,6 +219,97 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "6bUbcdikpGY",
+      "title": "【NTR現場】目睹自己的司空部變成其他女人形狀的吹雪【hololive一期生】",
+      "channel_name": "ふみ / Fumi",
+      "published_at": null,
+      "duration_seconds": 163,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "DgvlPKm1cRI",
+      "title": "【前編】ホロライブにドハマりしすぎた結果、本業がちょっと怪しくなってくるプロゲーマー・小路KOG【ホロライブ切り抜き】",
+      "channel_name": "ホロライブ速報【切り抜きch】",
+      "published_at": null,
+      "duration_seconds": 892,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "J3hS_xolLdw",
+      "title": "振り向きマリン船長の破壊力 #ホロライブ #ホロライブ切り抜き #宝鐘マリン",
+      "channel_name": "推しが尊い【ホロライブ大好き】",
+      "published_at": null,
+      "duration_seconds": 11,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Jj_avaUrEh0",
+      "title": "相性バッチリなダンスが可愛いねねちとごさる #ホロライブ #ホロライブ切り抜き #桃鈴ねね #風真いろは",
+      "channel_name": "推しが尊い【ホロライブ大好き】",
+      "published_at": null,
+      "duration_seconds": 11,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "_T1En2AAu4U",
+      "title": "店長讓我們去看Aki前輩的5週年LIVE!因為有...【Takanashi Kiara】【hololive-EN】【中英字幕】",
+      "channel_name": "DD烤肉MAN",
+      "published_at": null,
+      "duration_seconds": 153,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "czJGltmZlBs",
+      "title": "One Of The Best Live Concerts In Hololive!",
+      "channel_name": "Just Egg-san",
+      "published_at": null,
+      "duration_seconds": 428,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "j7Lw-moyuTc",
+      "title": "Aki crea un momento incomodo irl -Hololive",
+      "channel_name": "Waifus Virtuales para Todos",
+      "published_at": null,
+      "duration_seconds": 105,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "0I4WEnUHEXQ",
       "title": "Kiara is a bit embarrassed about this move during Aki's concert",

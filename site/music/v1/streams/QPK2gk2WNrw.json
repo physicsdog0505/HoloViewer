@@ -105,34 +105,7 @@
         "Milky Queen"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "4-aZ6NL3i5I",
-          "title": "【vtuber中文】死神說漏嘴,承認她和Kiara是柏拉圖式的愛情【Calli/Milky】【hololive EN】",
-          "channel_name": "ArcadeGrey",
-          "published_at": null,
-          "duration_seconds": 61,
-          "source_start_seconds": 2360,
-          "attach_type": "track",
-          "track_index": 5,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "QCnLc44ikq8",
-          "title": "【Calli/Milky】不小心進到身體裏?妳們初次見面就在講什麼啦!【Hololive精華/中文翻譯】【森美聲/Milky Queen/Vtuber】",
-          "channel_name": "Nicholas",
-          "published_at": null,
-          "duration_seconds": 58,
-          "source_start_seconds": 2360,
-          "attach_type": "track",
-          "track_index": 5,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 6,
@@ -338,6 +311,32 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "4-aZ6NL3i5I",
+      "title": "【vtuber中文】死神說漏嘴,承認她和Kiara是柏拉圖式的愛情【Calli/Milky】【hololive EN】",
+      "channel_name": "ArcadeGrey",
+      "published_at": null,
+      "duration_seconds": 61,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "QCnLc44ikq8",
+      "title": "【Calli/Milky】不小心進到身體裏?妳們初次見面就在講什麼啦!【Hololive精華/中文翻譯】【森美聲/Milky Queen/Vtuber】",
+      "channel_name": "Nicholas",
+      "published_at": null,
+      "duration_seconds": 58,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "Bve-2xIBFJU",
       "title": "Calli y Milky Queen aman a Kiara | HoloEN | Sub Español",

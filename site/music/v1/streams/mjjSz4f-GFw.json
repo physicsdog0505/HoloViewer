@@ -51,21 +51,7 @@
         "Robocosan"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "zKyjmUXcj4g",
-          "title": "ロボ子さんのあくび可愛い【2026/03/28 #shorts  #ホロライブ #ロボ子さん】",
-          "channel_name": "ホロライブの森【ホロライブ切り抜き】",
-          "published_at": null,
-          "duration_seconds": 8,
-          "source_start_seconds": 765,
-          "attach_type": "track",
-          "track_index": 2,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 3,
@@ -183,6 +169,19 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "zKyjmUXcj4g",
+      "title": "ロボ子さんのあくび可愛い【2026/03/28 #shorts  #ホロライブ #ロボ子さん】",
+      "channel_name": "ホロライブの森【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 8,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "SKtt5utymcs",
       "title": "巧可老師到蘿蔔子家玩,然後在蘿蔔子睡覺的時候開台,然後她就PON了。蘿蔔子：我都幫她設定好了說。【蘿蔔子/ロボ子/ROBOCO】【HOLOLIVE中文】",

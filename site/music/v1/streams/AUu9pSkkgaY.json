@@ -128,34 +128,7 @@
         "ロボ子さん"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "XYhDRsRx-dU",
-          "title": "AZKi Conducts The Gen 0 Train (Feat. Sora, Roboco, Suisei, Miko / Hololive) [Eng Subs]",
-          "channel_name": "Yura",
-          "published_at": null,
-          "duration_seconds": 130,
-          "source_start_seconds": 2061,
-          "attach_type": "track",
-          "track_index": 5,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "ZazvbKoBpxk",
-          "title": "【咻咻咻—!】在拍照環節AZKi突然提起了玩0期生列車,讓Miko意識到0期生天然呆好像有點多w【Hololive中文】",
-          "channel_name": "羽月的行動烤肉攤",
-          "published_at": null,
-          "duration_seconds": 234,
-          "source_start_seconds": 2061,
-          "attach_type": "track",
-          "track_index": 5,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 6,
@@ -208,6 +181,32 @@
   ],
   "talk_chapters": [],
   "clips": [
+    {
+      "clip_video_id": "XYhDRsRx-dU",
+      "title": "AZKi Conducts The Gen 0 Train (Feat. Sora, Roboco, Suisei, Miko / Hololive) [Eng Subs]",
+      "channel_name": "Yura",
+      "published_at": null,
+      "duration_seconds": 130,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ZazvbKoBpxk",
+      "title": "【咻咻咻—!】在拍照環節AZKi突然提起了玩0期生列車,讓Miko意識到0期生天然呆好像有點多w【Hololive中文】",
+      "channel_name": "羽月的行動烤肉攤",
+      "published_at": null,
+      "duration_seconds": 234,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "24KjqOosFSY",
       "title": "【歌詞付き】いのち 2024ver.(Inochi)・AZKi【ロボ子/星街すいせい/AZKi/3DLive(2024/9/7)】",

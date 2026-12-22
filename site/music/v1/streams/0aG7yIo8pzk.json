@@ -211,21 +211,7 @@
         "Tokino Sora"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "ysk9dYL_btA",
-          "title": "【假如...】假如沒能當上偶像,空媽的本命工作會是...?【Hololive中文】(時乃空/ときのそら)",
-          "channel_name": "羽月的行動烤肉攤",
-          "published_at": null,
-          "duration_seconds": 190,
-          "source_start_seconds": 5401,
-          "attach_type": "track",
-          "track_index": 12,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     }
   ],
   "talk_chapters": [
@@ -335,6 +321,19 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "ysk9dYL_btA",
+      "title": "【假如...】假如沒能當上偶像,空媽的本命工作會是...?【Hololive中文】(時乃空/ときのそら)",
+      "channel_name": "羽月的行動烤肉攤",
+      "published_at": null,
+      "duration_seconds": 190,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "-bhHSifOas8",
       "title": "【時乃空】空媽可愛獻唱~物語系列第外季&第怪季主題曲「UNDEAD」(中日歌詞)!!🐻【Hololive/ホロライブ/ときのそら】 | 渣翻譯Vtuber | 歌曲翻譯剪輯",

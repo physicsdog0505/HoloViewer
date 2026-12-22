@@ -75,34 +75,7 @@
         "Hyakuto Kyoko"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "RNek5SUJqT0",
-          "title": "実はデビュー前、ユニット略称を出し合っていたがその時には既に異才を放っていた鈴鳴つづりｗ【アソビ隊 アソビ★まわり隊！ 百灯キョーコ 宙科そぴあ 熱千めら ホロライブ 切り抜き Vtuber】",
-          "channel_name": "ホロライブ切り抜き戦士",
-          "published_at": null,
-          "duration_seconds": 899,
-          "source_start_seconds": 2636,
-          "attach_type": "track",
-          "track_index": 3,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "VvxxVDA0rnA",
-          "title": "実はデビュー前ユニット略称を出し合っていた時から既に異才を放っていた鈴鳴つづりw【アソビ隊 アソビ★まわり隊! 百灯キョーコ 宙科そぴあ 熱千めら ホロライブ 切り抜き Vtuber】",
-          "channel_name": "ホロライブ切り抜き戦士",
-          "published_at": null,
-          "duration_seconds": 899,
-          "source_start_seconds": 2636,
-          "attach_type": "track",
-          "track_index": 3,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     }
   ],
   "talk_chapters": [
@@ -132,6 +105,32 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "RNek5SUJqT0",
+      "title": "実はデビュー前、ユニット略称を出し合っていたがその時には既に異才を放っていた鈴鳴つづりｗ【アソビ隊 アソビ★まわり隊！ 百灯キョーコ 宙科そぴあ 熱千めら ホロライブ 切り抜き Vtuber】",
+      "channel_name": "ホロライブ切り抜き戦士",
+      "published_at": null,
+      "duration_seconds": 899,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "VvxxVDA0rnA",
+      "title": "実はデビュー前ユニット略称を出し合っていた時から既に異才を放っていた鈴鳴つづりw【アソビ隊 アソビ★まわり隊! 百灯キョーコ 宙科そぴあ 熱千めら ホロライブ 切り抜き Vtuber】",
+      "channel_name": "ホロライブ切り抜き戦士",
+      "published_at": null,
+      "duration_seconds": 899,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "3MSx6johpM8",
       "title": "妞ki妞ki麥克風太高了の架#vtuber #hololive中文翻譯",

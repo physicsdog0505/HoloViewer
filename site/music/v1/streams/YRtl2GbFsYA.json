@@ -629,19 +629,6 @@
           "needs_gemini_match": false
         },
         {
-          "clip_video_id": "ShEaUEgwQSA",
-          "title": "Hololive 4th Generation KINGs",
-          "channel_name": "礫川美玖の夫 かっこかりYDWDWDHDaegor 鋤田「すきだ」剣",
-          "published_at": null,
-          "duration_seconds": 140,
-          "source_start_seconds": 10645,
-          "attach_type": "track",
-          "track_index": 32,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
           "clip_video_id": "fTAqDnzecsg",
           "title": "【天音かなた】KING【歌枠】",
           "channel_name": "404 Not Found",
@@ -697,6 +684,19 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "ShEaUEgwQSA",
+      "title": "Hololive 4th Generation KINGs",
+      "channel_name": "礫川美玖の夫 かっこかりYDWDWDHDaegor 鋤田「すきだ」剣",
+      "published_at": null,
+      "duration_seconds": 140,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "2UklXAXj8hg",
       "title": "【天音かなた】紅蓮華/LiSA【歌枠切り抜き】歌回剪輯【天音彼方】中日羅字幕",

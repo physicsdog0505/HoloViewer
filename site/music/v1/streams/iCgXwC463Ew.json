@@ -206,86 +206,7 @@
         "Hoshimachi Suisei"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "DKCbxA3LRw4",
-          "title": "【星街彗星/星街すいせい】星街挑戰邊玩方塊邊唱歌 (附中日歌詞) 【Hololive中文翻譯】",
-          "channel_name": "TAKU 【 星詠み & アステラー 】",
-          "published_at": null,
-          "duration_seconds": 236,
-          "source_start_seconds": 3116,
-          "attach_type": "track",
-          "track_index": 10,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "EBXputZ8NWA",
-          "title": "Suisei's tetris stream is really chaos【Hololive/Eng sub】",
-          "channel_name": "Sushi Clips",
-          "published_at": null,
-          "duration_seconds": 64,
-          "source_start_seconds": 3116,
-          "attach_type": "track",
-          "track_index": 10,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "YVi0v-nITX4",
-          "title": "【Hololive精華/星街すいせい】邊唱歌邊打塊大挑戰!?途中慘遭廣告訊息gank,因而哭笑不得的慧醬",
-          "channel_name": "Hoshihan星ハン",
-          "published_at": null,
-          "duration_seconds": 87,
-          "source_start_seconds": 3116,
-          "attach_type": "track",
-          "track_index": 10,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "YqLGYXzgKnc",
-          "title": "【hololive中文】【星街彗星】星街邊玩邊唱玩到快中風了 星街:這裡是地獄嗎?【中文翻譯】",
-          "channel_name": "Yi-Ting Ch 我好愛星空OuOb",
-          "published_at": null,
-          "duration_seconds": 122,
-          "source_start_seconds": 3116,
-          "attach_type": "track",
-          "track_index": 10,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "_S5ICJtbvOU",
-          "title": "When Suisei Tries To Sing While Playing Tetris【Hololive | Hoshimachi Suisei】",
-          "channel_name": "Osekkaiおせっかい",
-          "published_at": null,
-          "duration_seconds": 276,
-          "source_start_seconds": 3116,
-          "attach_type": "track",
-          "track_index": 10,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "h1NjTa49ykU",
-          "title": "My Top 5 Favorite Virtual YouTubers! [Hololive/Nijisanji/Independent]",
-          "channel_name": "Leveret Translations",
-          "published_at": null,
-          "duration_seconds": 1232,
-          "source_start_seconds": 3116,
-          "attach_type": "track",
-          "track_index": 10,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     }
   ],
   "talk_chapters": [
@@ -307,6 +228,84 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "DKCbxA3LRw4",
+      "title": "【星街彗星/星街すいせい】星街挑戰邊玩方塊邊唱歌 (附中日歌詞) 【Hololive中文翻譯】",
+      "channel_name": "TAKU 【 星詠み & アステラー 】",
+      "published_at": null,
+      "duration_seconds": 236,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "EBXputZ8NWA",
+      "title": "Suisei's tetris stream is really chaos【Hololive/Eng sub】",
+      "channel_name": "Sushi Clips",
+      "published_at": null,
+      "duration_seconds": 64,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "YVi0v-nITX4",
+      "title": "【Hololive精華/星街すいせい】邊唱歌邊打塊大挑戰!?途中慘遭廣告訊息gank,因而哭笑不得的慧醬",
+      "channel_name": "Hoshihan星ハン",
+      "published_at": null,
+      "duration_seconds": 87,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "YqLGYXzgKnc",
+      "title": "【hololive中文】【星街彗星】星街邊玩邊唱玩到快中風了 星街:這裡是地獄嗎?【中文翻譯】",
+      "channel_name": "Yi-Ting Ch 我好愛星空OuOb",
+      "published_at": null,
+      "duration_seconds": 122,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "_S5ICJtbvOU",
+      "title": "When Suisei Tries To Sing While Playing Tetris【Hololive | Hoshimachi Suisei】",
+      "channel_name": "Osekkaiおせっかい",
+      "published_at": null,
+      "duration_seconds": 276,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "h1NjTa49ykU",
+      "title": "My Top 5 Favorite Virtual YouTubers! [Hololive/Nijisanji/Independent]",
+      "channel_name": "Leveret Translations",
+      "published_at": null,
+      "duration_seconds": 1232,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "-OX07JG77tk",
       "title": "【Hoshimachi Suisei】Nueva dificultad de tetris \"SUISEI\" 💫 【Holosubs Español】",

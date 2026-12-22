@@ -147,21 +147,7 @@
         "Nanashi Mumei"
       ],
       "version_note": "清唱片段",
-      "clips": [
-        {
-          "clip_video_id": "Vu5SFkdcvr4",
-          "title": "𝐍𝐚𝐧𝐚𝐬𝐡𝐢 𝐌𝐮𝐦𝐞𝐢; 𝐘𝐨𝐮𝐭𝐮𝐛𝐞 𝐢𝐬 𝐚 𝐬𝐚𝐟𝐞𝐫 𝐩𝐥𝐚𝐜𝐞 𝐭𝐡𝐚𝐧 𝐓𝐰𝐢𝐭𝐭𝐞𝐫 『 | Hololive』",
-          "channel_name": "Clozt Hololive Clips Compilations",
-          "published_at": null,
-          "duration_seconds": 40,
-          "source_start_seconds": 3933,
-          "attach_type": "track",
-          "track_index": 8,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 9,
@@ -381,6 +367,19 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "Vu5SFkdcvr4",
+      "title": "𝐍𝐚𝐧𝐚𝐬𝐡𝐢 𝐌𝐮𝐦𝐞𝐢; 𝐘𝐨𝐮𝐭𝐮𝐛𝐞 𝐢𝐬 𝐚 𝐬𝐚𝐟𝐞𝐫 𝐩𝐥𝐚𝐜𝐞 𝐭𝐡𝐚𝐧 𝐓𝐰𝐢𝐭𝐭𝐞𝐫 『 | Hololive』",
+      "channel_name": "Clozt Hololive Clips Compilations",
+      "published_at": null,
+      "duration_seconds": 40,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "0RKSIBQD2DI",
       "title": "有觀眾在公司用擴音器放Mumei的歌回直播讓她尷尬到忍不住發出可愛叫聲?【Nanashi Mumei】【Hololive 中文精華】",

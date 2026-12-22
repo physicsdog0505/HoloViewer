@@ -116,37 +116,11 @@
       "version_note": null,
       "clips": [
         {
-          "clip_video_id": "2Ug-ESlMTZw",
-          "title": "Hololive 2023: The holoX Meta",
-          "channel_name": "KnightCrown",
-          "published_at": null,
-          "duration_seconds": 473,
-          "source_start_seconds": 1136,
-          "attach_type": "track",
-          "track_index": 4,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
           "clip_video_id": "DGRaI9P5ln4",
           "title": "HOLOX - 두근거림 라비린스ドキドキラビリンス",
           "channel_name": "라플라스最強伝説🛸💜",
           "published_at": null,
           "duration_seconds": 249,
-          "source_start_seconds": 1136,
-          "attach_type": "track",
-          "track_index": 4,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "WJDFIMeqI3k",
-          "title": "總帥二週年 holoX MC環節 宣傳同期Live 不忘自肥的總帥WWW 風真：你缺乏的偶像元素是身高 【拉普拉斯 鷹嶺琉衣 沙花叉克蘿伊 博衣小夜璃 風真伊呂波 hololive 中文】",
-          "channel_name": "葬送的YESYMD烤肉精華攤oO切り抜きチャンネル",
-          "published_at": null,
-          "duration_seconds": 192,
           "source_start_seconds": 1136,
           "attach_type": "track",
           "track_index": 4,
@@ -355,6 +329,32 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "2Ug-ESlMTZw",
+      "title": "Hololive 2023: The holoX Meta",
+      "channel_name": "KnightCrown",
+      "published_at": null,
+      "duration_seconds": 473,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "WJDFIMeqI3k",
+      "title": "總帥二週年 holoX MC環節 宣傳同期Live 不忘自肥的總帥WWW 風真：你缺乏的偶像元素是身高 【拉普拉斯 鷹嶺琉衣 沙花叉克蘿伊 博衣小夜璃 風真伊呂波 hololive 中文】",
+      "channel_name": "葬送的YESYMD烤肉精華攤oO切り抜きチャンネル",
+      "published_at": null,
+      "duration_seconds": 192,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "-Yvz60cgOL0",
       "title": "總帥週年LIVE小劇場2：身為偶像該有的元素【拉普拉斯.達克尼絲】",

@@ -99,60 +99,7 @@
         "常闇トワ"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "Js1GDvqGC_8",
-          "title": "ホロライブ 2010年代ジャンプ系列アニソンメドレー",
-          "channel_name": "ホロライブゲーマーズ【切り抜き】",
-          "published_at": null,
-          "duration_seconds": 5629,
-          "source_start_seconds": 2119,
-          "attach_type": "track",
-          "track_index": 5,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "O_JqSFJsI4A",
-          "title": "\"Don't hit 500k subscribers like this please stop!\" [Tokoyami Towa hololive] [ENG SUB]",
-          "channel_name": "Akihabara Translations [Hololive & Vtubers]",
-          "published_at": null,
-          "duration_seconds": 132,
-          "source_start_seconds": 2119,
-          "attach_type": "track",
-          "track_index": 5,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "VQJog-ehK1k",
-          "title": "Towa reveals her Oji-san voice (Towa-izumi)【Hololive/Eng sub】",
-          "channel_name": "Sushi Clips",
-          "published_at": null,
-          "duration_seconds": 94,
-          "source_start_seconds": 2119,
-          "attach_type": "track",
-          "track_index": 5,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "mvmSKXH4X3I",
-          "title": "Tokoyami Towa recibe un SC de Ichinose Uruha [Sub-Español] [Hololive] [VTuber]",
-          "channel_name": "Otsalia",
-          "published_at": null,
-          "duration_seconds": 55,
-          "source_start_seconds": 2119,
-          "attach_type": "track",
-          "track_index": 5,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 6,
@@ -366,6 +313,58 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "Js1GDvqGC_8",
+      "title": "ホロライブ 2010年代ジャンプ系列アニソンメドレー",
+      "channel_name": "ホロライブゲーマーズ【切り抜き】",
+      "published_at": null,
+      "duration_seconds": 5629,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "O_JqSFJsI4A",
+      "title": "\"Don't hit 500k subscribers like this please stop!\" [Tokoyami Towa hololive] [ENG SUB]",
+      "channel_name": "Akihabara Translations [Hololive & Vtubers]",
+      "published_at": null,
+      "duration_seconds": 132,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "VQJog-ehK1k",
+      "title": "Towa reveals her Oji-san voice (Towa-izumi)【Hololive/Eng sub】",
+      "channel_name": "Sushi Clips",
+      "published_at": null,
+      "duration_seconds": 94,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "mvmSKXH4X3I",
+      "title": "Tokoyami Towa recibe un SC de Ichinose Uruha [Sub-Español] [Hololive] [VTuber]",
+      "channel_name": "Otsalia",
+      "published_at": null,
+      "duration_seconds": 55,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "1c8nPi5Ok7Y",
       "title": "【100万人記念】魅力たっぷりなトワ様の悪魔的所業まとめ!【常闇トワ切り抜きまとめ】",

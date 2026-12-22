@@ -227,34 +227,7 @@
         "Tsunomaki Watame"
       ],
       "version_note": "安可壓軸原創曲；先前於120:04-122:10試音時曾清唱測試片段",
-      "clips": [
-        {
-          "clip_video_id": "6uVqdPbv2OM",
-          "title": "わため初耳!いろはがお嫁にしたいホロメン【角巻わため/風真いろは/ホロライブ/ホロライブ切り抜き/切り抜き/clip】",
-          "channel_name": "ホロライブ きりぬきやさん",
-          "published_at": null,
-          "duration_seconds": 262,
-          "source_start_seconds": 8799,
-          "attach_type": "track",
-          "track_index": 13,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "jMzFnl3H4WY",
-          "title": "聽說風真想讓自己當女婿...馬上就開始直播點餐的綿芽w【角巻わため】【角卷綿芽】【Vtuber中文翻譯】",
-          "channel_name": "タク-ふーみ專門店",
-          "published_at": null,
-          "duration_seconds": 74,
-          "source_start_seconds": 8799,
-          "attach_type": "track",
-          "track_index": 13,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     }
   ],
   "talk_chapters": [
@@ -299,7 +272,34 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "6uVqdPbv2OM",
+      "title": "わため初耳!いろはがお嫁にしたいホロメン【角巻わため/風真いろは/ホロライブ/ホロライブ切り抜き/切り抜き/clip】",
+      "channel_name": "ホロライブ きりぬきやさん",
+      "published_at": null,
+      "duration_seconds": 262,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "jMzFnl3H4WY",
+      "title": "聽說風真想讓自己當女婿...馬上就開始直播點餐的綿芽w【角巻わため】【角卷綿芽】【Vtuber中文翻譯】",
+      "channel_name": "タク-ふーみ專門店",
+      "published_at": null,
+      "duration_seconds": 74,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "nCjwbQ81Csc",
   "source_generated_at": ""
 }

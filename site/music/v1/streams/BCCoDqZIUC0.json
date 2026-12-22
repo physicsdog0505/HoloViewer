@@ -403,21 +403,7 @@
         "Hakos Baelz"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "p2H3MUYvLPs",
-          "title": "Bae Gets Emotional After Hitting 1 Million Subscribers [Hakos Baelz | holoPromise]",
-          "channel_name": "Rayzorexe [2]",
-          "published_at": null,
-          "duration_seconds": 322,
-          "source_start_seconds": 11940,
-          "attach_type": "track",
-          "track_index": 24,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 25,
@@ -479,6 +465,19 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "p2H3MUYvLPs",
+      "title": "Bae Gets Emotional After Hitting 1 Million Subscribers [Hakos Baelz | holoPromise]",
+      "channel_name": "Rayzorexe [2]",
+      "published_at": null,
+      "duration_seconds": 322,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "EGIVndmiUb0",
       "title": "【Hakos Baelz】在達成一百萬的那瞬間還是忍不住流下感動淚水的Bae...這真的不是做夢嗎😭?【HololiveEN中文翻譯】",

@@ -99,60 +99,7 @@
         "Ouro Kronii"
       ],
       "version_note": "第二首原創曲現場演唱",
-      "clips": [
-        {
-          "clip_video_id": "0ovD6U0UAKs",
-          "title": "果然在這世界上只有Kronii有資格對付Kronii...【Hololive中文】【Ouro Kronii】",
-          "channel_name": "山寨猫 Copy Cat",
-          "published_at": null,
-          "duration_seconds": 113,
-          "source_start_seconds": 1940,
-          "attach_type": "track",
-          "track_index": 5,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "O01FCFWEEHs",
-          "title": "Someone give Kronii Birthday's Camera man a pay raise【Ouro Kronii】【Hololive】",
-          "channel_name": "SleeplessClipper",
-          "published_at": null,
-          "duration_seconds": 139,
-          "source_start_seconds": 1940,
-          "attach_type": "track",
-          "track_index": 5,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "sF828opvrVM",
-          "title": "3D惡魔Kronii? 這角度畫面也太香了吧!快給攝影師加雞腿!【Ouro Kronii】【Hololive 中文】",
-          "channel_name": "小恐龍烤肉屋【Vtuber中文精華】",
-          "published_at": null,
-          "duration_seconds": 115,
-          "source_start_seconds": 1940,
-          "attach_type": "track",
-          "track_index": 5,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "uig47yot5Fs",
-          "title": "HELLoHALO 【Ouro Kronii/Ceres Fauna/Nanashi Mumei/Hakos Baelz/IRyS】【Hololive Animation】",
-          "channel_name": "Fongban 法巴",
-          "published_at": null,
-          "duration_seconds": 68,
-          "source_start_seconds": 1940,
-          "attach_type": "track",
-          "track_index": 5,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 6,
@@ -206,6 +153,58 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "0ovD6U0UAKs",
+      "title": "果然在這世界上只有Kronii有資格對付Kronii...【Hololive中文】【Ouro Kronii】",
+      "channel_name": "山寨猫 Copy Cat",
+      "published_at": null,
+      "duration_seconds": 113,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "O01FCFWEEHs",
+      "title": "Someone give Kronii Birthday's Camera man a pay raise【Ouro Kronii】【Hololive】",
+      "channel_name": "SleeplessClipper",
+      "published_at": null,
+      "duration_seconds": 139,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "sF828opvrVM",
+      "title": "3D惡魔Kronii? 這角度畫面也太香了吧!快給攝影師加雞腿!【Ouro Kronii】【Hololive 中文】",
+      "channel_name": "小恐龍烤肉屋【Vtuber中文精華】",
+      "published_at": null,
+      "duration_seconds": 115,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "uig47yot5Fs",
+      "title": "HELLoHALO 【Ouro Kronii/Ceres Fauna/Nanashi Mumei/Hakos Baelz/IRyS】【Hololive Animation】",
+      "channel_name": "Fongban 法巴",
+      "published_at": null,
+      "duration_seconds": 68,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "2K5SxNcdhgE",
       "title": "Kronii is now a Vegetarian | 『Hololive』",

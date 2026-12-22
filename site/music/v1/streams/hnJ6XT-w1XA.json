@@ -419,47 +419,7 @@
         "Pavolia Reine"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "avIFKU_aorw",
-          "title": "Reine collecting (and dumping) a bunch of books (ft. Fauna Ceres)",
-          "channel_name": "Pavonini Clips ch.",
-          "published_at": null,
-          "duration_seconds": 122,
-          "source_start_seconds": 11395,
-          "attach_type": "track",
-          "track_index": 25,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "cn7Hmri4JZc",
-          "title": "Reine kaget waktu beli oleh² di maldives  ternyata pemilik toko nya wibu ..",
-          "channel_name": "imyu Ch",
-          "published_at": null,
-          "duration_seconds": 72,
-          "source_start_seconds": 11395,
-          "attach_type": "track",
-          "track_index": 25,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "zA1mEA_uypg",
-          "title": "Reine and Kiara met a fellow \"weeb\" during their Maldives Vacation...",
-          "channel_name": "Ninja Shark clips",
-          "published_at": null,
-          "duration_seconds": 54,
-          "source_start_seconds": 11395,
-          "attach_type": "track",
-          "track_index": 25,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 26,
@@ -688,7 +648,47 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "avIFKU_aorw",
+      "title": "Reine collecting (and dumping) a bunch of books (ft. Fauna Ceres)",
+      "channel_name": "Pavonini Clips ch.",
+      "published_at": null,
+      "duration_seconds": 122,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "cn7Hmri4JZc",
+      "title": "Reine kaget waktu beli oleh² di maldives  ternyata pemilik toko nya wibu ..",
+      "channel_name": "imyu Ch",
+      "published_at": null,
+      "duration_seconds": 72,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "zA1mEA_uypg",
+      "title": "Reine and Kiara met a fellow \"weeb\" during their Maldives Vacation...",
+      "channel_name": "Ninja Shark clips",
+      "published_at": null,
+      "duration_seconds": 54,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "hnJ6XT-w1XA",
   "source_generated_at": ""
 }

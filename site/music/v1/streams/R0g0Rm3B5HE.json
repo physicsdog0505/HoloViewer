@@ -41,21 +41,7 @@
         "赤井はあと"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "FsMssMhwt7w",
-          "title": "「白金ディスコ」かと思ったら「白金ディスコも無ェ」で焦るアキロゼ【ホロライブ切り抜き/アキ・ローゼンタール/赤井はあと/夏色まつり/白上フブキ】",
-          "channel_name": "ホロライブ切り抜き隊",
-          "published_at": null,
-          "duration_seconds": 271,
-          "source_start_seconds": 370,
-          "attach_type": "track",
-          "track_index": 1,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 2,
@@ -197,7 +183,21 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "FsMssMhwt7w",
+      "title": "「白金ディスコ」かと思ったら「白金ディスコも無ェ」で焦るアキロゼ【ホロライブ切り抜き/アキ・ローゼンタール/赤井はあと/夏色まつり/白上フブキ】",
+      "channel_name": "ホロライブ切り抜き隊",
+      "published_at": null,
+      "duration_seconds": 271,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "R0g0Rm3B5HE",
   "source_generated_at": ""
 }

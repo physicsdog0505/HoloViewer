@@ -35,21 +35,7 @@
         "Robocosan"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "Txa5VLZZmTI",
-          "title": "蘿蔔子打算在情人節親手做餅乾送給國外的朋友們,但是嚴格上來說好像不能算是她做的?蘿蔔子：機場海關會抓唷?電池君：怕你偷藏白色粉末啊!【蘿蔔子/ロボ子/ROBOCO】【HOLOLIVE中文】",
-          "channel_name": "【時坂】高性能ロボ子烤肉店【復健模式】",
-          "published_at": null,
-          "duration_seconds": 166,
-          "source_start_seconds": 0,
-          "attach_type": "track",
-          "track_index": 1,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 2,
@@ -438,7 +424,21 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "Txa5VLZZmTI",
+      "title": "蘿蔔子打算在情人節親手做餅乾送給國外的朋友們,但是嚴格上來說好像不能算是她做的?蘿蔔子：機場海關會抓唷?電池君：怕你偷藏白色粉末啊!【蘿蔔子/ロボ子/ROBOCO】【HOLOLIVE中文】",
+      "channel_name": "【時坂】高性能ロボ子烤肉店【復健模式】",
+      "published_at": null,
+      "duration_seconds": 166,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "kqIIHtxUMj0",
   "source_generated_at": ""
 }

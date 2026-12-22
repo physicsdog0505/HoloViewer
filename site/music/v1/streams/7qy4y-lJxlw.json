@@ -241,21 +241,7 @@
         "Shirogane Noel"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "UNP1AtVpOas",
-          "title": "群青限定 hololive聽歌猜人【第三回】",
-          "channel_name": "ふみ / Fumi",
-          "published_at": null,
-          "duration_seconds": 248,
-          "source_start_seconds": 5591,
-          "attach_type": "track",
-          "track_index": 13,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     }
   ],
   "talk_chapters": [
@@ -285,6 +271,19 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "UNP1AtVpOas",
+      "title": "群青限定 hololive聽歌猜人【第三回】",
+      "channel_name": "ふみ / Fumi",
+      "published_at": null,
+      "duration_seconds": 248,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "CuPIoH9nj_U",
       "title": "神っぽいな【白銀ノエル合唱団】NGシーン #shorts #白銀ノエル #ホロライブ #歌枠切り抜き",

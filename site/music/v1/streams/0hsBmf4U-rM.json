@@ -96,19 +96,6 @@
           "talk_index": null,
           "match_method": "title_alias_match",
           "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "oht7tdgUaqs",
-          "title": "Inugami Korone- Korone's Saikyou Tensai Wonderful World [English Lyrics]",
-          "channel_name": "JShay Translations (ジェイ・シェイ)",
-          "published_at": null,
-          "duration_seconds": 230,
-          "source_start_seconds": 1289,
-          "attach_type": "track",
-          "track_index": 4,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
         }
       ]
     },
@@ -254,60 +241,7 @@
         "Nekomata Okayu"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "MNy60WyJiIE",
-          "title": "【猫又おかゆ 】「ころねの最凶天災☆わんだふぉー❤わーるど」【ホロライブ歌枠切り抜き/歌詞中文CC字幕】",
-          "channel_name": "ウルトラP的毛球烘焙屋",
-          "published_at": null,
-          "duration_seconds": 236,
-          "source_start_seconds": 4952,
-          "attach_type": "track",
-          "track_index": 13,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "ZlWYM20n8aQ",
-          "title": "Okayu's amaaaaiziiiiing 1M subs moment!【Hololive/Nekomata Okayu/Eng sub】",
-          "channel_name": "HololiveEnglishSub Tokyo",
-          "published_at": null,
-          "duration_seconds": 209,
-          "source_start_seconds": 4952,
-          "attach_type": "track",
-          "track_index": 13,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "d16wd9U-UAg",
-          "title": "【猫又おかゆ】ころねの最凶天災【hololive】",
-          "channel_name": "MBO",
-          "published_at": null,
-          "duration_seconds": 222,
-          "source_start_seconds": 4952,
-          "attach_type": "track",
-          "track_index": 13,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "sajBDuJfo5o",
-          "title": "【猫又おかゆ】炎【歌枠/中日字幕】",
-          "channel_name": "Claudia Li [Holo翻譯站]",
-          "published_at": null,
-          "duration_seconds": 275,
-          "source_start_seconds": 4952,
-          "attach_type": "track",
-          "track_index": 13,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 14,
@@ -385,6 +319,71 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "oht7tdgUaqs",
+      "title": "Inugami Korone- Korone's Saikyou Tensai Wonderful World [English Lyrics]",
+      "channel_name": "JShay Translations (ジェイ・シェイ)",
+      "published_at": null,
+      "duration_seconds": 230,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "MNy60WyJiIE",
+      "title": "【猫又おかゆ 】「ころねの最凶天災☆わんだふぉー❤わーるど」【ホロライブ歌枠切り抜き/歌詞中文CC字幕】",
+      "channel_name": "ウルトラP的毛球烘焙屋",
+      "published_at": null,
+      "duration_seconds": 236,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ZlWYM20n8aQ",
+      "title": "Okayu's amaaaaiziiiiing 1M subs moment!【Hololive/Nekomata Okayu/Eng sub】",
+      "channel_name": "HololiveEnglishSub Tokyo",
+      "published_at": null,
+      "duration_seconds": 209,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "d16wd9U-UAg",
+      "title": "【猫又おかゆ】ころねの最凶天災【hololive】",
+      "channel_name": "MBO",
+      "published_at": null,
+      "duration_seconds": 222,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "sajBDuJfo5o",
+      "title": "【猫又おかゆ】炎【歌枠/中日字幕】",
+      "channel_name": "Claudia Li [Holo翻譯站]",
+      "published_at": null,
+      "duration_seconds": 275,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "3_lU2Fe6RfI",
       "title": "Nekomata Okayu - Kousui / Eito",

@@ -95,58 +95,6 @@
           "talk_index": null,
           "match_method": "title_alias_match",
           "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "HYwQQ0AKoeQ",
-          "title": "告知用の台本の一人称がまたあてぃしになっているあくあちゃん【湊あくあ/ホロライブ】",
-          "channel_name": "あてぃしの!【切り抜きちゃんねる】",
-          "published_at": null,
-          "duration_seconds": 36,
-          "source_start_seconds": 2661,
-          "attach_type": "track",
-          "track_index": 3,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "LBpY9ePJNCY",
-          "title": "Minato Aqua Sololive trailer + Loading screen NEKO 【Hololive】",
-          "channel_name": "Hololive are Idols [TL]",
-          "published_at": null,
-          "duration_seconds": 75,
-          "source_start_seconds": 2661,
-          "attach_type": "track",
-          "track_index": 3,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "j_rqLwNCRmo",
-          "title": "答えを忘れるポンをして3D配信で綺麗な土下座をするあくあちゃん【湊あくあ/癒月ちょこ/ホロライブ】",
-          "channel_name": "あてぃしの!【切り抜きちゃんねる】",
-          "published_at": null,
-          "duration_seconds": 284,
-          "source_start_seconds": 2661,
-          "attach_type": "track",
-          "track_index": 3,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "xD9QFi7sJ44",
-          "title": "【11/8】ホロライブの昨日の見所まとめてみました【大神ミオ・猫又おかゆ・さくらみこ・宝鐘マリン・湊あくあ・天音かなた・兎田ぺこら・潤羽るしあ・夏色まつり/ホロライブ切り抜き】",
-          "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
-          "published_at": null,
-          "duration_seconds": 854,
-          "source_start_seconds": 2661,
-          "attach_type": "track",
-          "track_index": 3,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
         }
       ]
     }
@@ -178,6 +126,58 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "HYwQQ0AKoeQ",
+      "title": "告知用の台本の一人称がまたあてぃしになっているあくあちゃん【湊あくあ/ホロライブ】",
+      "channel_name": "あてぃしの!【切り抜きちゃんねる】",
+      "published_at": null,
+      "duration_seconds": 36,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "LBpY9ePJNCY",
+      "title": "Minato Aqua Sololive trailer + Loading screen NEKO 【Hololive】",
+      "channel_name": "Hololive are Idols [TL]",
+      "published_at": null,
+      "duration_seconds": 75,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "j_rqLwNCRmo",
+      "title": "答えを忘れるポンをして3D配信で綺麗な土下座をするあくあちゃん【湊あくあ/癒月ちょこ/ホロライブ】",
+      "channel_name": "あてぃしの!【切り抜きちゃんねる】",
+      "published_at": null,
+      "duration_seconds": 284,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "xD9QFi7sJ44",
+      "title": "【11/8】ホロライブの昨日の見所まとめてみました【大神ミオ・猫又おかゆ・さくらみこ・宝鐘マリン・湊あくあ・天音かなた・兎田ぺこら・潤羽るしあ・夏色まつり/ホロライブ切り抜き】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 854,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "173JD35LXoY",
       "title": "ディスコミュ星人 社恐貼貼純聲版  請使用耳機 【兎田ぺこら/Usada Pekora 湊あくあ/MinatoAqua Hololive】",

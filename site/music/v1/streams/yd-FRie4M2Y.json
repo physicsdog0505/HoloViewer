@@ -207,73 +207,7 @@
         "Sakura Miko"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "LyYBf90hxZQ",
-          "title": "【9月18日】ホロライブ草コメントランキング TOP10 Hololive funny moments ※ネタバレあり",
-          "channel_name": "ホロライブの草コメ",
-          "published_at": null,
-          "duration_seconds": 612,
-          "source_start_seconds": 3382,
-          "attach_type": "track",
-          "track_index": 11,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "MZ3hstLKLmo",
-          "title": "【2025/9月】8番出口新異変にNo, I'm not a Human!さくらみこ厳選9月切り抜きまとめ!【ホロライブ/さくらみこ/切り抜き】 #さくらみこ",
-          "channel_name": "mikoみこ切り抜きチャンネル【さくらみこ切り抜きch🌸】",
-          "published_at": null,
-          "duration_seconds": 9395,
-          "source_start_seconds": 3382,
-          "attach_type": "track",
-          "track_index": 11,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "_OLaGNCT4Nw",
-          "title": "【コメ付き】ロボ子さんの頭に寄生したさくらみこ【ホロライブ/さくらみこ/切り抜き】 #さくらみこ",
-          "channel_name": "mikoみこ切り抜きチャンネル【さくらみこ切り抜きch🌸】",
-          "published_at": null,
-          "duration_seconds": 618,
-          "source_start_seconds": 3382,
-          "attach_type": "track",
-          "track_index": 11,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "hYKjSFizeCs",
-          "title": "MIKO終於來到心心念念的蘿蔔子家了,不過出了點小問題,導致大家看不到她的本體,只好暫時先寄生在蘿蔔子身上了。【蘿蔔子/ロボ子/ROBOCO】【櫻巫女/さくらみこ】【HOLOLIVE中文】",
-          "channel_name": "【時坂】高性能ロボ子烤肉店【復健模式】",
-          "published_at": null,
-          "duration_seconds": 107,
-          "source_start_seconds": 3382,
-          "attach_type": "track",
-          "track_index": 11,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "z6uCel35azE",
-          "title": "【2025/9/13~9/19】ソウルキャリバーⅥに突発ホロAmongUs!週刊さくらみこ9月号【ホロライブ/さくらみこ/切り抜き】 #さくらみこ",
-          "channel_name": "mikoみこ切り抜きチャンネル【さくらみこ切り抜きch🌸】",
-          "published_at": null,
-          "duration_seconds": 5135,
-          "source_start_seconds": 3382,
-          "attach_type": "track",
-          "track_index": 11,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     }
   ],
   "talk_chapters": [
@@ -335,6 +269,71 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "LyYBf90hxZQ",
+      "title": "【9月18日】ホロライブ草コメントランキング TOP10 Hololive funny moments ※ネタバレあり",
+      "channel_name": "ホロライブの草コメ",
+      "published_at": null,
+      "duration_seconds": 612,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "MZ3hstLKLmo",
+      "title": "【2025/9月】8番出口新異変にNo, I'm not a Human!さくらみこ厳選9月切り抜きまとめ!【ホロライブ/さくらみこ/切り抜き】 #さくらみこ",
+      "channel_name": "mikoみこ切り抜きチャンネル【さくらみこ切り抜きch🌸】",
+      "published_at": null,
+      "duration_seconds": 9395,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "_OLaGNCT4Nw",
+      "title": "【コメ付き】ロボ子さんの頭に寄生したさくらみこ【ホロライブ/さくらみこ/切り抜き】 #さくらみこ",
+      "channel_name": "mikoみこ切り抜きチャンネル【さくらみこ切り抜きch🌸】",
+      "published_at": null,
+      "duration_seconds": 618,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "hYKjSFizeCs",
+      "title": "MIKO終於來到心心念念的蘿蔔子家了,不過出了點小問題,導致大家看不到她的本體,只好暫時先寄生在蘿蔔子身上了。【蘿蔔子/ロボ子/ROBOCO】【櫻巫女/さくらみこ】【HOLOLIVE中文】",
+      "channel_name": "【時坂】高性能ロボ子烤肉店【復健模式】",
+      "published_at": null,
+      "duration_seconds": 107,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "z6uCel35azE",
+      "title": "【2025/9/13~9/19】ソウルキャリバーⅥに突発ホロAmongUs!週刊さくらみこ9月号【ホロライブ/さくらみこ/切り抜き】 #さくらみこ",
+      "channel_name": "mikoみこ切り抜きチャンネル【さくらみこ切り抜きch🌸】",
+      "published_at": null,
+      "duration_seconds": 5135,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "th_Bkk4p6i0",
       "title": "一触即発⁉️みこちVSロボ子さんのちいかわ戦争w",

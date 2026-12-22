@@ -66,19 +66,6 @@
           "needs_gemini_match": false
         },
         {
-          "clip_video_id": "8UQo7CqD_KI",
-          "title": "【3/13】ホロライブの昨日の見所まとめてみました【大神ミオ・常闇トワ・桃鈴ねね・ラプラス・さくらみこ・博衣こより・宝鐘マリン・兎田ぺこら・雪花ラミィ・湊あくあ・ときのそら/ホロライブ切り抜き】",
-          "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
-          "published_at": null,
-          "duration_seconds": 1452,
-          "source_start_seconds": 600,
-          "attach_type": "track",
-          "track_index": 2,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
           "clip_video_id": "KjEGOHrb2CA",
           "title": "拉普跟船長說想唱瑪琳箱結果本人來看了!用可愛御姐聲唱《I'm Your Treasure Box *你在寶箱中找到了瑪琳船長》的總帥【ラプラス.ダークネス/拉普拉斯】【Hololive中文字幕】",
           "channel_name": "蝦子烤肉",
@@ -272,34 +259,7 @@
         "La+ Darknesss"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "Pi92e4aZNdQ",
-          "title": "逆張りを貫いてたが遂に敗北し大爆笑するラプラス・ダークネス【ホロライブ/切り抜き】",
-          "channel_name": "VTuber速報",
-          "published_at": null,
-          "duration_seconds": 77,
-          "source_start_seconds": 2165,
-          "attach_type": "track",
-          "track_index": 10,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "npwdM6ILAb0",
-          "title": "ラプラスが夜中に悲しくなってたときにYouTubeのオススメに出たあるものを見たら可愛くて元気が出た話【ラプラス・ダークネス/ホロライブ切り抜き】",
-          "channel_name": "ホロつべ(ホロライブ切り抜き)",
-          "published_at": null,
-          "duration_seconds": 102,
-          "source_start_seconds": 2165,
-          "attach_type": "track",
-          "track_index": 10,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 11,
@@ -481,6 +441,45 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "8UQo7CqD_KI",
+      "title": "【3/13】ホロライブの昨日の見所まとめてみました【大神ミオ・常闇トワ・桃鈴ねね・ラプラス・さくらみこ・博衣こより・宝鐘マリン・兎田ぺこら・雪花ラミィ・湊あくあ・ときのそら/ホロライブ切り抜き】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 1452,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Pi92e4aZNdQ",
+      "title": "逆張りを貫いてたが遂に敗北し大爆笑するラプラス・ダークネス【ホロライブ/切り抜き】",
+      "channel_name": "VTuber速報",
+      "published_at": null,
+      "duration_seconds": 77,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "npwdM6ILAb0",
+      "title": "ラプラスが夜中に悲しくなってたときにYouTubeのオススメに出たあるものを見たら可愛くて元気が出た話【ラプラス・ダークネス/ホロライブ切り抜き】",
+      "channel_name": "ホロつべ(ホロライブ切り抜き)",
+      "published_at": null,
+      "duration_seconds": 102,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "-mmqmmxxQoA",
       "title": "ラプ様がマリ箱を歌わせてもらう為にマリン船長への連絡を試みた結果...【ホロライブ/ラプラス・ダークネス/宝鐘マリン/切り抜き】",

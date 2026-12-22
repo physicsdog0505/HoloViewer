@@ -51,34 +51,7 @@
         "音乃瀬奏"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "lhuGpXJIHYI",
-          "title": "【音乃瀬奏】自「50萬」這數字的解脫",
-          "channel_name": "WiTo",
-          "published_at": null,
-          "duration_seconds": 1075,
-          "source_start_seconds": 564,
-          "attach_type": "track",
-          "track_index": 2,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "sLOsFuemm8U",
-          "title": "【1時間耐久 / 作業用BGM】音乃瀬奏の歌枠メドレー Vol.3【ホロライブ】",
-          "channel_name": "WiTo",
-          "published_at": null,
-          "duration_seconds": 3833,
-          "source_start_seconds": 564,
-          "attach_type": "track",
-          "track_index": 2,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 3,
@@ -206,21 +179,7 @@
         "音乃瀬奏"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "vcbNppn5DCs",
-          "title": "Kanade Opens Up About Her Struggles and Bursts Into Tears After Reaching 500K[Hololive/EngSub/JpSub]",
-          "channel_name": "Hect / Hololive Clips[ENG & JP Sub]",
-          "published_at": null,
-          "duration_seconds": 282,
-          "source_start_seconds": 2845,
-          "attach_type": "track",
-          "track_index": 10,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 11,
@@ -417,6 +376,45 @@
   ],
   "talk_chapters": [],
   "clips": [
+    {
+      "clip_video_id": "lhuGpXJIHYI",
+      "title": "【音乃瀬奏】自「50萬」這數字的解脫",
+      "channel_name": "WiTo",
+      "published_at": null,
+      "duration_seconds": 1075,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "sLOsFuemm8U",
+      "title": "【1時間耐久 / 作業用BGM】音乃瀬奏の歌枠メドレー Vol.3【ホロライブ】",
+      "channel_name": "WiTo",
+      "published_at": null,
+      "duration_seconds": 3833,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "vcbNppn5DCs",
+      "title": "Kanade Opens Up About Her Struggles and Bursts Into Tears After Reaching 500K[Hololive/EngSub/JpSub]",
+      "channel_name": "Hect / Hololive Clips[ENG & JP Sub]",
+      "published_at": null,
+      "duration_seconds": 282,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "2eX7RJlFdpA",
       "title": "Kanade talks about Lui-mama looking out for her + emotional 500k moment",

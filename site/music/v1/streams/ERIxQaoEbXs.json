@@ -256,47 +256,7 @@
         "Yukihana Lamy"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "_yk0HtAUugc",
-          "title": "【面白まとめ3月】アイドルライン超えしたホロメンの 下ネタ・センシティブシーン月刊総集編【ホロライブ切り抜き/おかゆ/AZKi先生/そら/みこち/こより/かなた/千速/ぺこら/まつり/】",
-          "channel_name": "ホロライブ切り抜きまとめ💫",
-          "published_at": null,
-          "duration_seconds": 4848,
-          "source_start_seconds": 3284,
-          "attach_type": "track",
-          "track_index": 14,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "f6JtBBKSFGc",
-          "title": "【面白まとめ3月86選】3月のホロメンの爆笑腹筋崩壊・神回まとめwww【ホロライブ切り抜き/みこち/スバル/シオン/ころね/ぺこら/ルイ/ニコたん/マリン/かなた/ういママ/奏/総集編】",
-          "channel_name": "ホロライブ切り抜きまとめ💫",
-          "published_at": null,
-          "duration_seconds": 8362,
-          "source_start_seconds": 3284,
-          "attach_type": "track",
-          "track_index": 14,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "q559sJonvNA",
-          "title": "【ラミィちゃん誕生日記念2025】ここ1年で歌ったお歌まとめ【雪花ラミィ/切り抜き】",
-          "channel_name": "松ぼっくりタケシ",
-          "published_at": null,
-          "duration_seconds": 1560,
-          "source_start_seconds": 3284,
-          "attach_type": "track",
-          "track_index": 14,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 15,
@@ -358,6 +318,45 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "_yk0HtAUugc",
+      "title": "【面白まとめ3月】アイドルライン超えしたホロメンの 下ネタ・センシティブシーン月刊総集編【ホロライブ切り抜き/おかゆ/AZKi先生/そら/みこち/こより/かなた/千速/ぺこら/まつり/】",
+      "channel_name": "ホロライブ切り抜きまとめ💫",
+      "published_at": null,
+      "duration_seconds": 4848,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "f6JtBBKSFGc",
+      "title": "【面白まとめ3月86選】3月のホロメンの爆笑腹筋崩壊・神回まとめwww【ホロライブ切り抜き/みこち/スバル/シオン/ころね/ぺこら/ルイ/ニコたん/マリン/かなた/ういママ/奏/総集編】",
+      "channel_name": "ホロライブ切り抜きまとめ💫",
+      "published_at": null,
+      "duration_seconds": 8362,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "q559sJonvNA",
+      "title": "【ラミィちゃん誕生日記念2025】ここ1年で歌ったお歌まとめ【雪花ラミィ/切り抜き】",
+      "channel_name": "松ぼっくりタケシ",
+      "published_at": null,
+      "duration_seconds": 1560,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "11ZOFrVtslw",
       "title": "Shigure Ui appear with her gamer posture",

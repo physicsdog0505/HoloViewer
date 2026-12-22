@@ -173,21 +173,7 @@
         "Sakamata Chloe"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "KAaQEOsbFfc",
-          "title": "【歌詞付き】M・浜崎あゆみ(HamasakiAyumi)【沙花叉クロヱ/歌枠(2021/12/4)】",
-          "channel_name": "hololive Singing Stream Clipping",
-          "published_at": null,
-          "duration_seconds": 271,
-          "source_start_seconds": 1927,
-          "attach_type": "track",
-          "track_index": 3,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 4,
@@ -249,19 +235,6 @@
           "channel_name": "ホロライブ戦記【切り抜き】",
           "published_at": null,
           "duration_seconds": 235,
-          "source_start_seconds": 2791,
-          "attach_type": "track",
-          "track_index": 4,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "FcadhbSR3to",
-          "title": "Chloe canta tan bien que los espectadores piensan que es otra persona【Hololive Sub Español】",
-          "channel_name": "Yogurt Clips",
-          "published_at": null,
-          "duration_seconds": 71,
           "source_start_seconds": 2791,
           "attach_type": "track",
           "track_index": 4,
@@ -483,6 +456,32 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "KAaQEOsbFfc",
+      "title": "【歌詞付き】M・浜崎あゆみ(HamasakiAyumi)【沙花叉クロヱ/歌枠(2021/12/4)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 271,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "FcadhbSR3to",
+      "title": "Chloe canta tan bien que los espectadores piensan que es otra persona【Hololive Sub Español】",
+      "channel_name": "Yogurt Clips",
+      "published_at": null,
+      "duration_seconds": 71,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "0Boik2IJV2A",
       "title": "Chloe Was About to Expose Takane Lui, But It Turns Out to be 100% TeeTee【Hololive Clip/Chloe/Lui】",

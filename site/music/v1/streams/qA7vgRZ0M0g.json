@@ -227,73 +227,7 @@
         "Tsunomaki Watame"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "KVpM1_6xoRI",
-          "title": "わためいとに手を出したパチ●スだけは許せず、ブチギレる角巻わため【ホロライブ切り抜き】",
-          "channel_name": "ホロライブ切り抜き速報",
-          "published_at": null,
-          "duration_seconds": 97,
-          "source_start_seconds": 7291,
-          "attach_type": "track",
-          "track_index": 13,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "Kh4Y9b9zpho",
-          "title": "自分の配信を見返して、また感情が溢れちゃうわためぇ【角巻わため/ホロライブ切り抜き】",
-          "channel_name": "カットライブ / CutLive",
-          "published_at": null,
-          "duration_seconds": 78,
-          "source_start_seconds": 7291,
-          "attach_type": "track",
-          "track_index": 13,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "YOwOtkEmi74",
-          "title": "二次会に行こうとするわためいとを食べようとするわためぇ【角巻わため/ホロライブ切り抜き】",
-          "channel_name": "ほろホロ【ホロライブ切り抜き】",
-          "published_at": null,
-          "duration_seconds": 119,
-          "source_start_seconds": 7291,
-          "attach_type": "track",
-          "track_index": 13,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "kLpUnegXp8M",
-          "title": "【茶番】アンコール前に二次会に行こうとするわためいとを食べちゃうわためぇ【角巻わため/ホロライブ切り抜き】",
-          "channel_name": "カットライブ / CutLive",
-          "published_at": null,
-          "duration_seconds": 125,
-          "source_start_seconds": 7291,
-          "attach_type": "track",
-          "track_index": 13,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "n-Oz535EVhU",
-          "title": "【6/26】ホロライブの昨日の見所まとめてみました【夏色まつり・雪花ラミィ・常闇トワ・白上フブキ・戌神ころね・猫又おかゆ・桃鈴ねね・白銀ノエル・角巻わため/ホロライブ切り抜き】",
-          "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
-          "published_at": null,
-          "duration_seconds": 1018,
-          "source_start_seconds": 7291,
-          "attach_type": "track",
-          "track_index": 13,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     }
   ],
   "talk_chapters": [
@@ -323,6 +257,71 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "KVpM1_6xoRI",
+      "title": "わためいとに手を出したパチ●スだけは許せず、ブチギレる角巻わため【ホロライブ切り抜き】",
+      "channel_name": "ホロライブ切り抜き速報",
+      "published_at": null,
+      "duration_seconds": 97,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Kh4Y9b9zpho",
+      "title": "自分の配信を見返して、また感情が溢れちゃうわためぇ【角巻わため/ホロライブ切り抜き】",
+      "channel_name": "カットライブ / CutLive",
+      "published_at": null,
+      "duration_seconds": 78,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "YOwOtkEmi74",
+      "title": "二次会に行こうとするわためいとを食べようとするわためぇ【角巻わため/ホロライブ切り抜き】",
+      "channel_name": "ほろホロ【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 119,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "kLpUnegXp8M",
+      "title": "【茶番】アンコール前に二次会に行こうとするわためいとを食べちゃうわためぇ【角巻わため/ホロライブ切り抜き】",
+      "channel_name": "カットライブ / CutLive",
+      "published_at": null,
+      "duration_seconds": 125,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "n-Oz535EVhU",
+      "title": "【6/26】ホロライブの昨日の見所まとめてみました【夏色まつり・雪花ラミィ・常闇トワ・白上フブキ・戌神ころね・猫又おかゆ・桃鈴ねね・白銀ノエル・角巻わため/ホロライブ切り抜き】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 1018,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "1-Tz2kNZPkc",
       "title": "來到WNF第87回 綿芽終於學會了怎麼放ED..嗎?【hololive中文】【Vtuber精華】【角巻わため】【角卷綿芽】",

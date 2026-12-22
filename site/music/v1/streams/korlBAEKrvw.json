@@ -35,47 +35,7 @@
         "轟はじめ"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "E0w2_S6v3CI",
-          "title": "スバルとみこちのやり取りを観て流れ弾を食らう轟はじめ【ホロライブ 切り抜き/轟はじめ】",
-          "channel_name": "VTuber切り抜きch / ねぎとろちゃん",
-          "published_at": null,
-          "duration_seconds": 123,
-          "source_start_seconds": 290,
-          "attach_type": "track",
-          "track_index": 1,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "TRz0imFYbQw",
-          "title": "はじめ語とみこちのにぇが同じだとスバルのドッキリを見て気付くばんちょー【轟はじめ/ホロライブ】",
-          "channel_name": "ホロDEV_ISの部屋",
-          "published_at": null,
-          "duration_seconds": 284,
-          "source_start_seconds": 290,
-          "attach_type": "track",
-          "track_index": 1,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "uSjsORh_vmU",
-          "title": "リグロスの絆?デビュー半年歌枠開幕ポンポンな奏とはじめ【ホロライブ切り抜き/轟はじめ】",
-          "channel_name": "ばんきちゃ【ホロライブ 轟はじめ切り抜き】",
-          "published_at": null,
-          "duration_seconds": 352,
-          "source_start_seconds": 290,
-          "attach_type": "track",
-          "track_index": 1,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 2,
@@ -331,6 +291,45 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "E0w2_S6v3CI",
+      "title": "スバルとみこちのやり取りを観て流れ弾を食らう轟はじめ【ホロライブ 切り抜き/轟はじめ】",
+      "channel_name": "VTuber切り抜きch / ねぎとろちゃん",
+      "published_at": null,
+      "duration_seconds": 123,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "TRz0imFYbQw",
+      "title": "はじめ語とみこちのにぇが同じだとスバルのドッキリを見て気付くばんちょー【轟はじめ/ホロライブ】",
+      "channel_name": "ホロDEV_ISの部屋",
+      "published_at": null,
+      "duration_seconds": 284,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "uSjsORh_vmU",
+      "title": "リグロスの絆?デビュー半年歌枠開幕ポンポンな奏とはじめ【ホロライブ切り抜き/轟はじめ】",
+      "channel_name": "ばんきちゃ【ホロライブ 轟はじめ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 352,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "8FCP5BaN9ww",
       "title": "番長は「むにょーん」なんて言ってません!  #轟はじめ  #ホロライブ #ホロライブ切り抜き #ReGLOSS #リグロス #新人vtuber",

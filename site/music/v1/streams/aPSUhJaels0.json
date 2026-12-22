@@ -38,34 +38,7 @@
         "FUWAMOCO"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "HRPaMRZAZ0M",
-          "title": "This Might Be the BADDEST Biboo We've Ever Seen [Hololive EN]",
-          "channel_name": "HOLOLIVE-STARS D-Lay Days",
-          "published_at": null,
-          "duration_seconds": 159,
-          "source_start_seconds": 80,
-          "attach_type": "track",
-          "track_index": 1,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "pqYpWJmfD4w",
-          "title": "Cecilia and Gigi Had the Most Violent 3D Live Ever【Hololive EN】",
-          "channel_name": "Random Tako",
-          "published_at": null,
-          "duration_seconds": 164,
-          "source_start_seconds": 80,
-          "attach_type": "track",
-          "track_index": 1,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 2,
@@ -136,6 +109,32 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "HRPaMRZAZ0M",
+      "title": "This Might Be the BADDEST Biboo We've Ever Seen [Hololive EN]",
+      "channel_name": "HOLOLIVE-STARS D-Lay Days",
+      "published_at": null,
+      "duration_seconds": 159,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "pqYpWJmfD4w",
+      "title": "Cecilia and Gigi Had the Most Violent 3D Live Ever【Hololive EN】",
+      "channel_name": "Random Tako",
+      "published_at": null,
+      "duration_seconds": 164,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "0N6C7TPPyPA",
       "title": "Bae Snaps the Moment She Realizes Gigi and Cecilia Are Trolling Her!!! With Towa and Su!!!",

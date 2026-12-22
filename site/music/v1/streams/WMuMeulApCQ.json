@@ -129,21 +129,7 @@
         "兎田ぺこら"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "v5sVF56mSpk",
-          "title": "Pekora says ClariS's name with rolling R's  [Hololive/#Shorts]",
-          "channel_name": "Mnicc",
-          "published_at": null,
-          "duration_seconds": 14,
-          "source_start_seconds": 2879,
-          "attach_type": "track",
-          "track_index": 6,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 7,
@@ -221,6 +207,19 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "v5sVF56mSpk",
+      "title": "Pekora says ClariS's name with rolling R's  [Hololive/#Shorts]",
+      "channel_name": "Mnicc",
+      "published_at": null,
+      "duration_seconds": 14,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "-X1z2sKjPDU",
       "title": "新しいiPhoneで早速やらかしたが、九死に一生を得た兎田ぺこら【ホロライブ/兎田ぺこら /切り抜き】",

@@ -216,19 +216,6 @@
           "needs_gemini_match": false
         },
         {
-          "clip_video_id": "Hgl2dfAJLHo",
-          "title": "【3/17】ホロライブの昨日の見所まとめてみました【夏色まつり・姫森ルーナ・兎田ぺこら・桃鈴ねね・アキロゼ・宝鐘マリン・戌神ころね/ホロライブ切り抜き】",
-          "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
-          "published_at": null,
-          "duration_seconds": 679,
-          "source_start_seconds": 3575,
-          "attach_type": "track",
-          "track_index": 8,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
           "clip_video_id": "JInNrn-SKqE",
           "title": "【オケありver.】戌神ころねが歌う「ぺこらんだむぶれいん！」",
           "channel_name": "きりぬきまる",
@@ -300,6 +287,19 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "Hgl2dfAJLHo",
+      "title": "【3/17】ホロライブの昨日の見所まとめてみました【夏色まつり・姫森ルーナ・兎田ぺこら・桃鈴ねね・アキロゼ・宝鐘マリン・戌神ころね/ホロライブ切り抜き】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 679,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "7AKKcd6LpRI",
       "title": "Korone revela su nuevo Control y lo puede sostener!",

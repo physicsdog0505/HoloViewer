@@ -35,99 +35,7 @@
         "Shiranui Flare"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "0IIswDFaTRk",
-          "title": "【ホロライブ切り抜き】アーニャの変顔再現でツボってしまうフレアちゃん【不知火フレア】",
-          "channel_name": "ERAN",
-          "published_at": null,
-          "duration_seconds": 52,
-          "source_start_seconds": 0,
-          "attach_type": "track",
-          "track_index": 1,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "7Y3oEihKQpM",
-          "title": "Flare Giggles at Her Own Perfect Anya Face! (Spy Family) [Shiranui Flare/不知火フレア]",
-          "channel_name": "NuiGuruMiniClips",
-          "published_at": null,
-          "duration_seconds": 49,
-          "source_start_seconds": 0,
-          "attach_type": "track",
-          "track_index": 1,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "Jju_58IV1HE",
-          "title": "浮気の瞬間をキレイに目撃されてしまうワキの甘かった一味【不知火フレア/ホロライブ切り抜き】",
-          "channel_name": "Flare road LINDA [不知火フレア切り抜き]",
-          "published_at": null,
-          "duration_seconds": 239,
-          "source_start_seconds": 0,
-          "attach_type": "track",
-          "track_index": 1,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "PJ7dboVkHDI",
-          "title": "【ホロライブ切り抜き】自分の締めの挨拶を忘れちゃったフレアちゃんw【不知火フレア】",
-          "channel_name": "初風",
-          "published_at": null,
-          "duration_seconds": 95,
-          "source_start_seconds": 0,
-          "attach_type": "track",
-          "track_index": 1,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "VeCx37DS53s",
-          "title": "フレアにこっそり愛を伝える一味を見逃さなかったマリン船長【不知火フレア/宝鐘マリン】",
-          "channel_name": "きりぬきまる",
-          "published_at": null,
-          "duration_seconds": 60,
-          "source_start_seconds": 0,
-          "attach_type": "track",
-          "track_index": 1,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "aMrogzw_7FA",
-          "title": "【ホロライブ切り抜き】今日もスパチャ読みまで見てるマリン船長とチャットでやり取りするフレアちゃん【不知火フレア 宝鐘マリン】",
-          "channel_name": "初風",
-          "published_at": null,
-          "duration_seconds": 135,
-          "source_start_seconds": 0,
-          "attach_type": "track",
-          "track_index": 1,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "sM_xwG_75pY",
-          "title": "一味的花心現場,直接被瑪琳抓個正著w 阿阿~ 這是修羅場了吧w【不知火フレア/不知火芙蕾雅】",
-          "channel_name": "星火(セイカ) Clip",
-          "published_at": null,
-          "duration_seconds": 133,
-          "source_start_seconds": 0,
-          "attach_type": "track",
-          "track_index": 1,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 2,
@@ -349,6 +257,97 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "0IIswDFaTRk",
+      "title": "【ホロライブ切り抜き】アーニャの変顔再現でツボってしまうフレアちゃん【不知火フレア】",
+      "channel_name": "ERAN",
+      "published_at": null,
+      "duration_seconds": 52,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "7Y3oEihKQpM",
+      "title": "Flare Giggles at Her Own Perfect Anya Face! (Spy Family) [Shiranui Flare/不知火フレア]",
+      "channel_name": "NuiGuruMiniClips",
+      "published_at": null,
+      "duration_seconds": 49,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Jju_58IV1HE",
+      "title": "浮気の瞬間をキレイに目撃されてしまうワキの甘かった一味【不知火フレア/ホロライブ切り抜き】",
+      "channel_name": "Flare road LINDA [不知火フレア切り抜き]",
+      "published_at": null,
+      "duration_seconds": 239,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "PJ7dboVkHDI",
+      "title": "【ホロライブ切り抜き】自分の締めの挨拶を忘れちゃったフレアちゃんw【不知火フレア】",
+      "channel_name": "初風",
+      "published_at": null,
+      "duration_seconds": 95,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "VeCx37DS53s",
+      "title": "フレアにこっそり愛を伝える一味を見逃さなかったマリン船長【不知火フレア/宝鐘マリン】",
+      "channel_name": "きりぬきまる",
+      "published_at": null,
+      "duration_seconds": 60,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "aMrogzw_7FA",
+      "title": "【ホロライブ切り抜き】今日もスパチャ読みまで見てるマリン船長とチャットでやり取りするフレアちゃん【不知火フレア 宝鐘マリン】",
+      "channel_name": "初風",
+      "published_at": null,
+      "duration_seconds": 135,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "sM_xwG_75pY",
+      "title": "一味的花心現場,直接被瑪琳抓個正著w 阿阿~ 這是修羅場了吧w【不知火フレア/不知火芙蕾雅】",
+      "channel_name": "星火(セイカ) Clip",
+      "published_at": null,
+      "duration_seconds": 133,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "EI0mMYXFs48",
       "title": "Flare has mysterious dreams【hololive/clip】",

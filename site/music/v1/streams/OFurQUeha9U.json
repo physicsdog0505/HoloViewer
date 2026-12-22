@@ -101,19 +101,6 @@
       "version_note": null,
       "clips": [
         {
-          "clip_video_id": "O2AWN4tI40c",
-          "title": "【櫻巫女】Miko對Aqua成功挑戰Solo Master的看法【湊阿庫婭/hololive】",
-          "channel_name": "Skylive - Vtuber翻譯頻道",
-          "published_at": null,
-          "duration_seconds": 78,
-          "source_start_seconds": 1922,
-          "attach_type": "track",
-          "track_index": 5,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
           "clip_video_id": "y4X229aVJhM",
           "title": "Sakura Miko - Aqua iro Palette 【Hololive/ENG Sub】",
           "channel_name": "Hololive are Idols [TL]",
@@ -349,6 +336,19 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "O2AWN4tI40c",
+      "title": "【櫻巫女】Miko對Aqua成功挑戰Solo Master的看法【湊阿庫婭/hololive】",
+      "channel_name": "Skylive - Vtuber翻譯頻道",
+      "published_at": null,
+      "duration_seconds": 78,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "0xzkJHix9oY",
       "title": "귀멸의 칼날 성대모사를 수상하게 잘하는 미코",

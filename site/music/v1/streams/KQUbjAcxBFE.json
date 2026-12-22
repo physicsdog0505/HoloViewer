@@ -83,21 +83,7 @@
         "Amane Kanata"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "erAP2uhXbA4",
-          "title": "Kanata cree tener un virus y se asusta -Hololive",
-          "channel_name": "Waifus Virtuales para Todos",
-          "published_at": null,
-          "duration_seconds": 212,
-          "source_start_seconds": 1647,
-          "attach_type": "track",
-          "track_index": 4,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 5,
@@ -177,21 +163,7 @@
         "Amane Kanata"
       ],
       "version_note": "無伴奏清唱安可（部分）",
-      "clips": [
-        {
-          "clip_video_id": "iRbmthlADKM",
-          "title": "彼方練會一首歌的時間及覺得詩音記歌很快是才能【天音彼方/天音かなた】",
-          "channel_name": "ブルーバードグゥイ",
-          "published_at": null,
-          "duration_seconds": 167,
-          "source_start_seconds": 3450,
-          "attach_type": "track",
-          "track_index": 9,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     }
   ],
   "talk_chapters": [
@@ -213,6 +185,32 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "erAP2uhXbA4",
+      "title": "Kanata cree tener un virus y se asusta -Hololive",
+      "channel_name": "Waifus Virtuales para Todos",
+      "published_at": null,
+      "duration_seconds": 212,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "iRbmthlADKM",
+      "title": "彼方練會一首歌的時間及覺得詩音記歌很快是才能【天音彼方/天音かなた】",
+      "channel_name": "ブルーバードグゥイ",
+      "published_at": null,
+      "duration_seconds": 167,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "0Z_DZhQQSMs",
       "title": "【天使】あと少しで学校に行けそうな不登校の中学生にかける言葉が天使すぎる天音かなた【ホロライブ切り抜き/天音かなた】",

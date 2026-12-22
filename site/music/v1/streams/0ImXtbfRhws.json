@@ -83,21 +83,7 @@
         "Tokino Sora"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "Vn52LuSTcLU",
-          "title": "【時乃空】怪物 - YOASOBI (coverときのそら/ホロライブ)【歌枠】【中日字幕】",
-          "channel_name": "空友ふうさん",
-          "published_at": null,
-          "duration_seconds": 206,
-          "source_start_seconds": 1773,
-          "attach_type": "track",
-          "track_index": 4,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 5,
@@ -253,6 +239,19 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "Vn52LuSTcLU",
+      "title": "【時乃空】怪物 - YOASOBI (coverときのそら/ホロライブ)【歌枠】【中日字幕】",
+      "channel_name": "空友ふうさん",
+      "published_at": null,
+      "duration_seconds": 206,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "U26e-zWB7Xg",
       "title": "【ホロメンとあの頃に戻れる】懐メロシリーズ・Part5〈04年・05年〉",

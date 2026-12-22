@@ -226,34 +226,7 @@
         "Koganei Niko"
       ],
       "version_note": "首支原創單曲初披露 (作曲：miwa)",
-      "clips": [
-        {
-          "clip_video_id": "b7-vGsXOF_Q",
-          "title": "エモい感じだと思ったら思ったよりもやりたい放題やってたニコたんw【ホロライブ/鷹嶺ルイ/虎金妃笑虎/切り抜き】",
-          "channel_name": "切り抜きルイ姉ch【ホロライブ切り抜き】",
-          "published_at": null,
-          "duration_seconds": 245,
-          "source_start_seconds": 3993,
-          "attach_type": "track",
-          "track_index": 12,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "ghZxNgM96d4",
-          "title": "朝からコーヒーを準備するもリアル凸待ち0人の実績解除してしまうニコたん【ホロライブ切り抜き/虎金妃笑虎】",
-          "channel_name": "ホロライブ切り抜き隊",
-          "published_at": null,
-          "duration_seconds": 919,
-          "source_start_seconds": 3993,
-          "attach_type": "track",
-          "track_index": 12,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     }
   ],
   "talk_chapters": [
@@ -291,6 +264,32 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "b7-vGsXOF_Q",
+      "title": "エモい感じだと思ったら思ったよりもやりたい放題やってたニコたんw【ホロライブ/鷹嶺ルイ/虎金妃笑虎/切り抜き】",
+      "channel_name": "切り抜きルイ姉ch【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 245,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ghZxNgM96d4",
+      "title": "朝からコーヒーを準備するもリアル凸待ち0人の実績解除してしまうニコたん【ホロライブ切り抜き/虎金妃笑虎】",
+      "channel_name": "ホロライブ切り抜き隊",
+      "published_at": null,
+      "duration_seconds": 919,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "6FpJ9YA5oZ8",
       "title": "Niko, Nerissa and Calli's Performance was PEAK AURAFARMING【Hololive EN】",

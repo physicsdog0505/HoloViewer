@@ -209,21 +209,7 @@
         "Akai Haato"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "NU0d7FQDfbM",
-          "title": "35發現哈洽馬是不是太喜歡她了!? 怎麼突然就把她拉到前排觀眾席了呢!?【hololive中文】 【Vtuber精華】【哈洽馬】【hololive中文】【はあちゃま切り抜き】【赤井心】【赤井はあと】",
-          "channel_name": "角卷綿羊x赤井心豚牧場",
-          "published_at": null,
-          "duration_seconds": 77,
-          "source_start_seconds": 2988,
-          "attach_type": "track",
-          "track_index": 11,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 12,
@@ -261,6 +247,19 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "NU0d7FQDfbM",
+      "title": "35發現哈洽馬是不是太喜歡她了!? 怎麼突然就把她拉到前排觀眾席了呢!?【hololive中文】 【Vtuber精華】【哈洽馬】【hololive中文】【はあちゃま切り抜き】【赤井心】【赤井はあと】",
+      "channel_name": "角卷綿羊x赤井心豚牧場",
+      "published_at": null,
+      "duration_seconds": 77,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "LRs_1T5_8p0",
       "title": "HOLOLIVE 哈洽馬サクラカゼ 傲嬌全開 35はーと 指日可待[赤井はあと][哈洽馬][さくらみこ][櫻巫女][HOLOLIVE 中文]",

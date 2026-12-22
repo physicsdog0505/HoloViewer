@@ -129,21 +129,7 @@
         "響咲リオナ"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "eMuWm4y8mCk",
-          "title": "【洗窗戶】Calli與粉絲Riona和笑虎一起3D歌回!聽說FG下首原創曲是Wash The Window!?【Mori Calliope/響咲莉歐娜/虎金妃笑虎/hololive中文翻譯】",
-          "channel_name": "響咲小姐讓人想笑",
-          "published_at": null,
-          "duration_seconds": 317,
-          "source_start_seconds": 2935,
-          "attach_type": "track",
-          "track_index": 6,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 7,
@@ -335,6 +321,19 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "eMuWm4y8mCk",
+      "title": "【洗窗戶】Calli與粉絲Riona和笑虎一起3D歌回!聽說FG下首原創曲是Wash The Window!?【Mori Calliope/響咲莉歐娜/虎金妃笑虎/hololive中文翻譯】",
+      "channel_name": "響咲小姐讓人想笑",
+      "published_at": null,
+      "duration_seconds": 317,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "1Nh-vEqrgfM",
       "title": "Riona 100% picked this up from Niko, LOL ( ๑‾̀◡‾́)",

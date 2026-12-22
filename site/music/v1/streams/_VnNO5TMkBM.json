@@ -147,34 +147,7 @@
         "FUWAMOCO"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "7KzbUsMaEuc",
-          "title": "FuwaMoco Saves The Long-Awaited AZKi-Aqua Singing Collab...",
-          "channel_name": "Hololive Clips",
-          "published_at": null,
-          "duration_seconds": 182,
-          "source_start_seconds": 2680,
-          "attach_type": "track",
-          "track_index": 7,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "wyWlTKnSgEU",
-          "title": "Azki and Fuwamoco Prepared a Letter to Aqua and Read it to her...",
-          "channel_name": "Noises V",
-          "published_at": null,
-          "duration_seconds": 314,
-          "source_start_seconds": 2680,
-          "attach_type": "track",
-          "track_index": 7,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 8,
@@ -192,21 +165,7 @@
         "FUWAMOCO"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "8WfOsguSUIw",
-          "title": "Aqua Is Amazed by Fuwamoco's Perfect Sync On Stream 【Hololive】",
-          "channel_name": "HoloSimper Ch.",
-          "published_at": null,
-          "duration_seconds": 113,
-          "source_start_seconds": 3000,
-          "attach_type": "track",
-          "track_index": 8,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 9,
@@ -247,6 +206,45 @@
   ],
   "talk_chapters": [],
   "clips": [
+    {
+      "clip_video_id": "7KzbUsMaEuc",
+      "title": "FuwaMoco Saves The Long-Awaited AZKi-Aqua Singing Collab...",
+      "channel_name": "Hololive Clips",
+      "published_at": null,
+      "duration_seconds": 182,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "wyWlTKnSgEU",
+      "title": "Azki and Fuwamoco Prepared a Letter to Aqua and Read it to her...",
+      "channel_name": "Noises V",
+      "published_at": null,
+      "duration_seconds": 314,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "8WfOsguSUIw",
+      "title": "Aqua Is Amazed by Fuwamoco's Perfect Sync On Stream 【Hololive】",
+      "channel_name": "HoloSimper Ch.",
+      "published_at": null,
+      "duration_seconds": 113,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "-htexaH4uck",
       "title": "阿庫婭第一次見證到雙子的完美同步時直接被嚇了一跳!【Hololive中文】【AZKi/湊阿庫婭/FUWAMOCO】",

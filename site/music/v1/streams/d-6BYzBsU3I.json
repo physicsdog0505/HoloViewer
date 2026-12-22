@@ -65,21 +65,7 @@
         "沙花叉クロヱ"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "myogAlDkjv4",
-          "title": "【歌詞付き】花になって(HananiNatte)・緑黄色社会(ryokuoushokushakai)【沙花叉クロヱ/歌枠(2024/12/31)】",
-          "channel_name": "hololive Singing Stream Clipping",
-          "published_at": null,
-          "duration_seconds": 199,
-          "source_start_seconds": 740,
-          "attach_type": "track",
-          "track_index": 2,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 3,
@@ -125,21 +111,7 @@
         "沙花叉クロヱ"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "JcG-i64Zcps",
-          "title": "【歌詞付き】メフィスト(Mephisto)・女王蜂(Queen Bee)【沙花叉クロヱ/歌枠(2024/12/31)】",
-          "channel_name": "hololive Singing Stream Clipping",
-          "published_at": null,
-          "duration_seconds": 227,
-          "source_start_seconds": 1332,
-          "attach_type": "track",
-          "track_index": 4,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 5,
@@ -155,21 +127,7 @@
         "沙花叉クロヱ"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "8lw9mR0oA6k",
-          "title": "【歌詞付き】シアワセ√コヨリニウム(Shiawase√Koyoriniumu)・博衣こより(hakuikoyori)【沙花叉クロヱ/歌枠(2024/12/31)】",
-          "channel_name": "hololive Singing Stream Clipping",
-          "published_at": null,
-          "duration_seconds": 204,
-          "source_start_seconds": 1815,
-          "attach_type": "track",
-          "track_index": 5,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 6,
@@ -217,21 +175,7 @@
         "沙花叉クロヱ"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "Ua4L5shUlLY",
-          "title": "【歌詞付き】ずうっといっしょ!(Always be with you)・キタニタツヤ(KitaniTatsuya)【沙花叉クロヱ/歌枠(2024/12/31)】",
-          "channel_name": "hololive Singing Stream Clipping",
-          "published_at": null,
-          "duration_seconds": 178,
-          "source_start_seconds": 2537,
-          "attach_type": "track",
-          "track_index": 8,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 9,
@@ -247,25 +191,76 @@
         "沙花叉クロヱ"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "cUD0l3qnbNM",
-          "title": "【歌詞付き】はいよろこんで(Hai Yorokonde)・こっちのけんと(Kocchi no Kento)【沙花叉クロヱ/歌枠(2024/12/31)】",
-          "channel_name": "hololive Singing Stream Clipping",
-          "published_at": null,
-          "duration_seconds": 157,
-          "source_start_seconds": 2778,
-          "attach_type": "track",
-          "track_index": 9,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     }
   ],
   "talk_chapters": [],
   "clips": [
+    {
+      "clip_video_id": "myogAlDkjv4",
+      "title": "【歌詞付き】花になって(HananiNatte)・緑黄色社会(ryokuoushokushakai)【沙花叉クロヱ/歌枠(2024/12/31)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 199,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "JcG-i64Zcps",
+      "title": "【歌詞付き】メフィスト(Mephisto)・女王蜂(Queen Bee)【沙花叉クロヱ/歌枠(2024/12/31)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 227,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "8lw9mR0oA6k",
+      "title": "【歌詞付き】シアワセ√コヨリニウム(Shiawase√Koyoriniumu)・博衣こより(hakuikoyori)【沙花叉クロヱ/歌枠(2024/12/31)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 204,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Ua4L5shUlLY",
+      "title": "【歌詞付き】ずうっといっしょ!(Always be with you)・キタニタツヤ(KitaniTatsuya)【沙花叉クロヱ/歌枠(2024/12/31)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 178,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "cUD0l3qnbNM",
+      "title": "【歌詞付き】はいよろこんで(Hai Yorokonde)・こっちのけんと(Kocchi no Kento)【沙花叉クロヱ/歌枠(2024/12/31)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 157,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "-3wTE4_zHCY",
       "title": "【ホロライブ】2024→2025年越しの瞬間まとめ+初日の出",

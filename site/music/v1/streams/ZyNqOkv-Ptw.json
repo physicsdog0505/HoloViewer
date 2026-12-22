@@ -501,21 +501,7 @@
         "虎金妃笑虎"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "hGDE8H8qRng",
-          "title": "【歌詞付き】たった1つの想い(TattaHitotsunoOmoi)・KOKIA【虎金妃笑虎/縦型歌枠(2025/2/24)】",
-          "channel_name": "hololive Singing Stream Clipping",
-          "published_at": null,
-          "duration_seconds": 250,
-          "source_start_seconds": 9580,
-          "attach_type": "track",
-          "track_index": 24,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 25,
@@ -576,7 +562,21 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "hGDE8H8qRng",
+      "title": "【歌詞付き】たった1つの想い(TattaHitotsunoOmoi)・KOKIA【虎金妃笑虎/縦型歌枠(2025/2/24)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 250,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "ZyNqOkv-Ptw",
   "source_generated_at": ""
 }

@@ -348,21 +348,7 @@
         "Amane Kanata"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "gHV6MVEOBUo",
-          "title": "【星街すいせいx天音かなた】踊 (Odo) / Ado",
-          "channel_name": "Ernst",
-          "published_at": null,
-          "duration_seconds": 217,
-          "source_start_seconds": 5702,
-          "attach_type": "track",
-          "track_index": 18,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 19,
@@ -620,6 +606,19 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "gHV6MVEOBUo",
+      "title": "【星街すいせいx天音かなた】踊 (Odo) / Ado",
+      "channel_name": "Ernst",
+      "published_at": null,
+      "duration_seconds": 217,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "-3okP332P7c",
       "title": "歌枠で唐突に湊あくあのモノマネをしてリスナーを喜ばせるかなた【天音かなた】【湊あくあ】【歌枠】【ホロライブ切り抜き】",

@@ -83,47 +83,7 @@
         "Pavolia Reine"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "DJGcydTQDXw",
-          "title": "Kiara Watches and Reacts to Reine's SPARKS Rendition",
-          "channel_name": "KFP y Basuras Varias [Sub Esp]",
-          "published_at": null,
-          "duration_seconds": 263,
-          "source_start_seconds": 1974,
-          "attach_type": "track",
-          "track_index": 4,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "yzl32JxqF1A",
-          "title": "Kiara's reaction on Reine singing Sparks【HoloEN】",
-          "channel_name": "Boubon Clipper Ch.",
-          "published_at": null,
-          "duration_seconds": 226,
-          "source_start_seconds": 1974,
-          "attach_type": "track",
-          "track_index": 4,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "zN15Ue2DgHo",
-          "title": "Pavolia Reine & Kobo Kanaeru singing 𝗦𝗣𝗔𝗥𝗞𝗦",
-          "channel_name": "Kowkarot",
-          "published_at": null,
-          "duration_seconds": 250,
-          "source_start_seconds": 1974,
-          "attach_type": "track",
-          "track_index": 4,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 5,
@@ -193,6 +153,45 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "DJGcydTQDXw",
+      "title": "Kiara Watches and Reacts to Reine's SPARKS Rendition",
+      "channel_name": "KFP y Basuras Varias [Sub Esp]",
+      "published_at": null,
+      "duration_seconds": 263,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "yzl32JxqF1A",
+      "title": "Kiara's reaction on Reine singing Sparks【HoloEN】",
+      "channel_name": "Boubon Clipper Ch.",
+      "published_at": null,
+      "duration_seconds": 226,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "zN15Ue2DgHo",
+      "title": "Pavolia Reine & Kobo Kanaeru singing 𝗦𝗣𝗔𝗥𝗞𝗦",
+      "channel_name": "Kowkarot",
+      "published_at": null,
+      "duration_seconds": 250,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "AGVrKeOIEjg",
       "title": "그때가 그리운 레이네 [홀로라이브ID 클립]",

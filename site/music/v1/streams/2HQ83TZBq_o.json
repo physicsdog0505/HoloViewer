@@ -51,21 +51,7 @@
         "Hoshimachi Suisei"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "jJPmr36DpEc",
-          "title": "【星街彗星】馬と鹿 / 米津玄師 / 20201216歌回",
-          "channel_name": "卯紗やき【星街すいせい単推し】",
-          "published_at": null,
-          "duration_seconds": 271,
-          "source_start_seconds": 609,
-          "attach_type": "track",
-          "track_index": 2,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 3,
@@ -281,6 +267,19 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "jJPmr36DpEc",
+      "title": "【星街彗星】馬と鹿 / 米津玄師 / 20201216歌回",
+      "channel_name": "卯紗やき【星街すいせい単推し】",
+      "published_at": null,
+      "duration_seconds": 271,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "NKd3TI6xe0Q",
       "title": "[Vtuber歌回剪輯]群青_星街すいせい[中日字幕]",

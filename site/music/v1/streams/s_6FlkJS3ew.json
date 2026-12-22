@@ -99,21 +99,7 @@
         "Minato Aqua"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "L4tYSw-V7ZA",
-          "title": "【祝我生日快樂】自唱祝我生日快樂,被觀眾嘲諷感受到獨自慶生的感覺ww唱生日快樂歌也翻車!?!?【湊阿庫婭】【Vtuber翻譯】",
-          "channel_name": "結城家的NEKO貓",
-          "published_at": null,
-          "duration_seconds": 104,
-          "source_start_seconds": 3533,
-          "attach_type": "track",
-          "track_index": 5,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     }
   ],
   "talk_chapters": [
@@ -143,6 +129,19 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "L4tYSw-V7ZA",
+      "title": "【祝我生日快樂】自唱祝我生日快樂,被觀眾嘲諷感受到獨自慶生的感覺ww唱生日快樂歌也翻車!?!?【湊阿庫婭】【Vtuber翻譯】",
+      "channel_name": "結城家的NEKO貓",
+      "published_at": null,
+      "duration_seconds": 104,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "-CTheQW0Qjs",
       "title": "誕生日を迎え、セルフで「HappyBirthday」の歌を歌っていたら急に我に返る湊あくあ【ホロライブ切り抜き】",

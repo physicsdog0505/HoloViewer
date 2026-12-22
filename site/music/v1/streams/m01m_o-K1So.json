@@ -227,19 +227,6 @@
       "version_note": "挑戰曲，搭配雙聲線與口白演繹",
       "clips": [
         {
-          "clip_video_id": "6s0pYTtKCDk",
-          "title": "【10/18】ホロライブの昨日の見所まとめてみました【博衣こより・桃鈴ねね・ラプラス・姫森ルーナ・宝鐘マリン・白上フブキ・雪花ラミィ・沙花叉クロヱ・兎田ぺこら・不知火フレア/ホロライブ切り抜き】",
-          "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
-          "published_at": null,
-          "duration_seconds": 1452,
-          "source_start_seconds": 4352,
-          "attach_type": "track",
-          "track_index": 12,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
           "clip_video_id": "9WZ3g3oOzaw",
           "title": "【10/18】夜空メルスペース沙花叉マリ箱の話【ホロライブ切り抜き/夜空メル/沙花叉クロヱ/博衣こより】#shorts",
           "channel_name": "こより情報局【ホロライブ切り抜き】",
@@ -313,6 +300,19 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "6s0pYTtKCDk",
+      "title": "【10/18】ホロライブの昨日の見所まとめてみました【博衣こより・桃鈴ねね・ラプラス・姫森ルーナ・宝鐘マリン・白上フブキ・雪花ラミィ・沙花叉クロヱ・兎田ぺこら・不知火フレア/ホロライブ切り抜き】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 1452,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "1mvQCgj9JrY",
       "title": "全ての男性必見!女の子と喧嘩した時の解決方法を伝授する沙花叉クロヱ【ホロライブ/切り抜き】",

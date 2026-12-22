@@ -51,21 +51,7 @@
         "Nekomata Okayu"
       ],
       "version_note": "アカペラ・囁き子守唄Ver.",
-      "clips": [
-        {
-          "clip_video_id": "s8IwbfA2DK4",
-          "title": "6時間耐久!安眠確定!おかゆんの子守歌ループ【猫又おかゆ/ASMR歌枠(2023/8/23)】",
-          "channel_name": "hololive Singing Stream Clipping",
-          "published_at": null,
-          "duration_seconds": 21198,
-          "source_start_seconds": 353,
-          "attach_type": "track",
-          "track_index": 2,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 3,
@@ -198,7 +184,21 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "s8IwbfA2DK4",
+      "title": "6時間耐久!安眠確定!おかゆんの子守歌ループ【猫又おかゆ/ASMR歌枠(2023/8/23)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 21198,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "ZYAJxKf9hTM",
   "source_generated_at": ""
 }

@@ -198,21 +198,7 @@
         "白銀ノエル"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "y3Gc57XqMSg",
-          "title": "Shirogane Noel gives a masochistic fan his heartbreaking request: \"Stay home, trash.\" [Eng / Sub]",
-          "channel_name": "Dran Ch.",
-          "published_at": null,
-          "duration_seconds": 133,
-          "source_start_seconds": 2672,
-          "attach_type": "track",
-          "track_index": 7,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 8,
@@ -280,6 +266,19 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "y3Gc57XqMSg",
+      "title": "Shirogane Noel gives a masochistic fan his heartbreaking request: \"Stay home, trash.\" [Eng / Sub]",
+      "channel_name": "Dran Ch.",
+      "published_at": null,
+      "duration_seconds": 133,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "4Hewh7Xksts",
       "title": "【ENG Sub】Shirogane Noel - Gets Asked by Viewer to do Lewd Armpit Things",

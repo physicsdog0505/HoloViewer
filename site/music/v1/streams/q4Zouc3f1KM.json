@@ -67,21 +67,7 @@
         "Natsuiro Matsuri"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "KogpQQ1Z04I",
-          "title": "あてぃしと声の高さや声質が似ているため息の量を増やしていくと声が寄っていくと話すまつりちゃん #shorts  #ホロライブ #切り抜き #vtuber #夏色まつり #湊あくあ #ホロ切り抜き",
-          "channel_name": "あてぃしの!【切り抜きちゃんねる】",
-          "published_at": null,
-          "duration_seconds": 60,
-          "source_start_seconds": 1392,
-          "attach_type": "track",
-          "track_index": 3,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 4,
@@ -255,6 +241,19 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "KogpQQ1Z04I",
+      "title": "あてぃしと声の高さや声質が似ているため息の量を増やしていくと声が寄っていくと話すまつりちゃん #shorts  #ホロライブ #切り抜き #vtuber #夏色まつり #湊あくあ #ホロ切り抜き",
+      "channel_name": "あてぃしの!【切り抜きちゃんねる】",
+      "published_at": null,
+      "duration_seconds": 60,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "DU1ONeEbu68",
       "title": "馬自立老人講古!以前是沒有「推」的 都是講「嫁」 推這個概念其實是近幾年才有的!?還提到拉普醬就是標準的現代宅宅w【夏色まつり】【hololive中文/精華】",

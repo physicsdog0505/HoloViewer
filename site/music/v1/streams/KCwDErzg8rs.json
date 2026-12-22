@@ -190,99 +190,7 @@
         "Tsunomaki Watame"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "0cDRNGYlWcg",
-          "title": "綿芽很開心能在羽衣媽媽3D回上合法發射「羽衣光線」...但直播提到這件事後居然又偷偷來了一發www【角卷綿芽】【Hololive/ホロライブ】【vtuber中文字幕】",
-          "channel_name": "Hololive大好き台湾勢",
-          "published_at": null,
-          "duration_seconds": 108,
-          "source_start_seconds": 5105,
-          "attach_type": "track",
-          "track_index": 9,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "1lyeAY7fWvg",
-          "title": "原來綿芽也有出現在羽衣的直播?!還合法地射了一發羽衣光線www【角巻わため】【角卷綿芽】【時雨羽衣】【Vtuber中文翻譯】",
-          "channel_name": "タク-ふーみ專門店",
-          "published_at": null,
-          "duration_seconds": 67,
-          "source_start_seconds": 5105,
-          "attach_type": "track",
-          "track_index": 9,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "4mfdkmYeyYM",
-          "title": "【ホロライブ切り抜き】ういママ3Dお披露目配信の感想を語って、最後にお祝いのういビームを撃つわためぇ【角巻わため/しぐれうい】",
-          "channel_name": "初風",
-          "published_at": null,
-          "duration_seconds": 87,
-          "source_start_seconds": 5105,
-          "attach_type": "track",
-          "track_index": 9,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "lOhMS10pr34",
-          "title": "合法的にういビームが撃ててご満悦だったが、結局非合法ういビームを撃ち逃げする角巻わため【ホロライブ切り抜き】",
-          "channel_name": "ホロライブ速報【切り抜きch】",
-          "published_at": null,
-          "duration_seconds": 128,
-          "source_start_seconds": 5105,
-          "attach_type": "track",
-          "track_index": 9,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "mkAo1r9yN-8",
-          "title": "本家よりういビームを撃つわためまとめ【角巻わため/ホロライブ切り抜き】#Shorts",
-          "channel_name": "わための研究室",
-          "published_at": null,
-          "duration_seconds": 60,
-          "source_start_seconds": 5105,
-          "attach_type": "track",
-          "track_index": 9,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "o7ATIoBoS0E",
-          "title": "オフで会ったアイリスからWikiに載ってる好物をお土産で貰ったわため【角巻わため/IRyS/ホロライブ/切り抜き】",
-          "channel_name": "ホロライブ研究所 / ホロライブ切り抜き",
-          "published_at": null,
-          "duration_seconds": 154,
-          "source_start_seconds": 5105,
-          "attach_type": "track",
-          "track_index": 9,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "sFB3X5VWJyw",
-          "title": "【3年分】勝手にういビームを撃つわためまとめ【角巻わため/ホロライブ切り抜き】",
-          "channel_name": "わための研究室",
-          "published_at": null,
-          "duration_seconds": 3762,
-          "source_start_seconds": 5105,
-          "attach_type": "track",
-          "track_index": 9,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 10,
@@ -328,6 +236,97 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "0cDRNGYlWcg",
+      "title": "綿芽很開心能在羽衣媽媽3D回上合法發射「羽衣光線」...但直播提到這件事後居然又偷偷來了一發www【角卷綿芽】【Hololive/ホロライブ】【vtuber中文字幕】",
+      "channel_name": "Hololive大好き台湾勢",
+      "published_at": null,
+      "duration_seconds": 108,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "1lyeAY7fWvg",
+      "title": "原來綿芽也有出現在羽衣的直播?!還合法地射了一發羽衣光線www【角巻わため】【角卷綿芽】【時雨羽衣】【Vtuber中文翻譯】",
+      "channel_name": "タク-ふーみ專門店",
+      "published_at": null,
+      "duration_seconds": 67,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "4mfdkmYeyYM",
+      "title": "【ホロライブ切り抜き】ういママ3Dお披露目配信の感想を語って、最後にお祝いのういビームを撃つわためぇ【角巻わため/しぐれうい】",
+      "channel_name": "初風",
+      "published_at": null,
+      "duration_seconds": 87,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "lOhMS10pr34",
+      "title": "合法的にういビームが撃ててご満悦だったが、結局非合法ういビームを撃ち逃げする角巻わため【ホロライブ切り抜き】",
+      "channel_name": "ホロライブ速報【切り抜きch】",
+      "published_at": null,
+      "duration_seconds": 128,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "mkAo1r9yN-8",
+      "title": "本家よりういビームを撃つわためまとめ【角巻わため/ホロライブ切り抜き】#Shorts",
+      "channel_name": "わための研究室",
+      "published_at": null,
+      "duration_seconds": 60,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "o7ATIoBoS0E",
+      "title": "オフで会ったアイリスからWikiに載ってる好物をお土産で貰ったわため【角巻わため/IRyS/ホロライブ/切り抜き】",
+      "channel_name": "ホロライブ研究所 / ホロライブ切り抜き",
+      "published_at": null,
+      "duration_seconds": 154,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "sFB3X5VWJyw",
+      "title": "【3年分】勝手にういビームを撃つわためまとめ【角巻わため/ホロライブ切り抜き】",
+      "channel_name": "わための研究室",
+      "published_at": null,
+      "duration_seconds": 3762,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "2lzse9TiKL0",
       "title": "Watame legally shot \"Ui beam\" in Ui-mama's 3D stream [Hololive/Eng sub]",

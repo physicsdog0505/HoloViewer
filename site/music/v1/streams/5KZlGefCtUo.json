@@ -238,73 +238,7 @@
         "Minato Aqua"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "4DxK56hy2Ec",
-          "title": "【熟肉 · 湊阿庫婭】偷走哥哥叉燒的屑女僕用牙膏洗臉【湊阿庫婭】【Vtuber翻譯】",
-          "channel_name": "御坂老琴",
-          "published_at": null,
-          "duration_seconds": 1165,
-          "source_start_seconds": 6821,
-          "attach_type": "track",
-          "track_index": 12,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "JHrxg6_KF-U",
-          "title": "Yagoo: 現在的我 看不見未來...  社長你到底是在幹甚麼喇www 【Hololive中文精華】【湊阿庫婭】",
-          "channel_name": "野生的全熟肉G / 野生のこんがり肉G",
-          "published_at": null,
-          "duration_seconds": 162,
-          "source_start_seconds": 6821,
-          "attach_type": "track",
-          "track_index": 12,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "KRdFpXsS9oI",
-          "title": "【大肥貓】把麥醬餵到6公斤的夸,竟想讓牠變成跟自己一樣的Debu(悲)【湊阿庫婭】【Vtuber翻譯】",
-          "channel_name": "結城家的NEKO貓",
-          "published_at": null,
-          "duration_seconds": 183,
-          "source_start_seconds": 6821,
-          "attach_type": "track",
-          "track_index": 12,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "XBnZKMxSLzQ",
-          "title": "在直播前網路炸掉,慌張到爆哭的夸【湊阿庫婭】【Vtuber翻譯】",
-          "channel_name": "結城家的NEKO貓",
-          "published_at": null,
-          "duration_seconds": 147,
-          "source_start_seconds": 6821,
-          "attach_type": "track",
-          "track_index": 12,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "xreYWKsNjSI",
-          "title": "沒睡醒的阿夸...居然用洗面乳來刷牙...還常常在洗澡時發呆,犯了各種蠢蠢的錯誤【hololive中文】 【Vtuber精華】【阿夸】 【湊阿庫婭】",
-          "channel_name": "角卷綿羊x赤井心豚牧場",
-          "published_at": null,
-          "duration_seconds": 119,
-          "source_start_seconds": 6821,
-          "attach_type": "track",
-          "track_index": 12,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     }
   ],
   "talk_chapters": [
@@ -326,6 +260,71 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "4DxK56hy2Ec",
+      "title": "【熟肉 · 湊阿庫婭】偷走哥哥叉燒的屑女僕用牙膏洗臉【湊阿庫婭】【Vtuber翻譯】",
+      "channel_name": "御坂老琴",
+      "published_at": null,
+      "duration_seconds": 1165,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "JHrxg6_KF-U",
+      "title": "Yagoo: 現在的我 看不見未來...  社長你到底是在幹甚麼喇www 【Hololive中文精華】【湊阿庫婭】",
+      "channel_name": "野生的全熟肉G / 野生のこんがり肉G",
+      "published_at": null,
+      "duration_seconds": 162,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "KRdFpXsS9oI",
+      "title": "【大肥貓】把麥醬餵到6公斤的夸,竟想讓牠變成跟自己一樣的Debu(悲)【湊阿庫婭】【Vtuber翻譯】",
+      "channel_name": "結城家的NEKO貓",
+      "published_at": null,
+      "duration_seconds": 183,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "XBnZKMxSLzQ",
+      "title": "在直播前網路炸掉,慌張到爆哭的夸【湊阿庫婭】【Vtuber翻譯】",
+      "channel_name": "結城家的NEKO貓",
+      "published_at": null,
+      "duration_seconds": 147,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "xreYWKsNjSI",
+      "title": "沒睡醒的阿夸...居然用洗面乳來刷牙...還常常在洗澡時發呆,犯了各種蠢蠢的錯誤【hololive中文】 【Vtuber精華】【阿夸】 【湊阿庫婭】",
+      "channel_name": "角卷綿羊x赤井心豚牧場",
+      "published_at": null,
+      "duration_seconds": 119,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "1OwuV3wMSmk",
       "title": "お兄ちゃんのチャーシューとラズベリーで完全犯罪について学んだあくあちゃん【湊あくあ/ホロライブ】",

@@ -237,32 +237,6 @@
           "talk_index": null,
           "match_method": "title_alias_match",
           "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "Drd_UGTtEuc",
-          "title": "【鷹嶺琉衣】Yes, Your Highness!! 遵命, 我的殿下!!🥀【Hololive/ホロライブ/holoX/鷹嶺ルイ】 | 渣翻譯Vtuber",
-          "channel_name": "R.P.S. Channel",
-          "published_at": null,
-          "duration_seconds": 24,
-          "source_start_seconds": 3524,
-          "attach_type": "track",
-          "track_index": 12,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "w4i3fzfOXiQ",
-          "title": "明明只是來當MC的兩人卻被拉去一起唱歌ww 【hololive/ホロライブ】【鷹嶺ルイ/白上フブキ/尾丸ポルカ/百鬼あやめ】【vtuber中文翻譯】",
-          "channel_name": "tako",
-          "published_at": null,
-          "duration_seconds": 118,
-          "source_start_seconds": 3524,
-          "attach_type": "track",
-          "track_index": 12,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
         }
       ]
     }
@@ -342,6 +316,32 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "Drd_UGTtEuc",
+      "title": "【鷹嶺琉衣】Yes, Your Highness!! 遵命, 我的殿下!!🥀【Hololive/ホロライブ/holoX/鷹嶺ルイ】 | 渣翻譯Vtuber",
+      "channel_name": "R.P.S. Channel",
+      "published_at": null,
+      "duration_seconds": 24,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "w4i3fzfOXiQ",
+      "title": "明明只是來當MC的兩人卻被拉去一起唱歌ww 【hololive/ホロライブ】【鷹嶺ルイ/白上フブキ/尾丸ポルカ/百鬼あやめ】【vtuber中文翻譯】",
+      "channel_name": "tako",
+      "published_at": null,
+      "duration_seconds": 118,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "0YYLHfVJXOI",
       "title": "貓鷹 61奏 訪談 不經主人同意多邀成員的小粥  到現在還是不願當奏的媽媽 【 音乃瀬奏 尾丸波爾卡 白上フブキ 猫又おかゆ 】",

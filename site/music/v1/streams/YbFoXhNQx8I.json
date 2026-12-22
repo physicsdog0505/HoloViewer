@@ -156,19 +156,6 @@
           "talk_index": null,
           "match_method": "title_alias_match",
           "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "osO1sA1mDvg",
-          "title": "[Hololive/Karaoke] Towa - CORE PRIDE / UVERworld (Blue Exorcist / Ao no Exorcist Opening)",
-          "channel_name": "Docchi Docchi",
-          "published_at": null,
-          "duration_seconds": 256,
-          "source_start_seconds": 2562,
-          "attach_type": "track",
-          "track_index": 6,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
         }
       ]
     },
@@ -188,19 +175,6 @@
       "version_note": null,
       "clips": [
         {
-          "clip_video_id": "7MKDcN3K8yk",
-          "title": "The two hosts met.【Clip】【Tokoyami Towa】【hololive】【CUTOWA】2021/4/19",
-          "channel_name": "some",
-          "published_at": null,
-          "duration_seconds": 230,
-          "source_start_seconds": 3092,
-          "attach_type": "track",
-          "track_index": 7,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
           "clip_video_id": "7NbpQuJ_h6s",
           "title": "Tokoyami Towa canta Palette - Canción Original [Sub-English/Español] [Hololive] [VTuber]",
           "channel_name": "Otsalia",
@@ -219,19 +193,6 @@
           "channel_name": "Docchi Docchi",
           "published_at": null,
           "duration_seconds": 211,
-          "source_start_seconds": 3092,
-          "attach_type": "track",
-          "track_index": 7,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "aWXRz3dw1mg",
-          "title": "Towa emerges in the devilest form [Tokoyami Towa Hololive] [ENG SUB]",
-          "channel_name": "Akihabara Translations [Hololive & Vtubers]",
-          "published_at": null,
-          "duration_seconds": 89,
           "source_start_seconds": 3092,
           "attach_type": "track",
           "track_index": 7,
@@ -277,6 +238,45 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "osO1sA1mDvg",
+      "title": "[Hololive/Karaoke] Towa - CORE PRIDE / UVERworld (Blue Exorcist / Ao no Exorcist Opening)",
+      "channel_name": "Docchi Docchi",
+      "published_at": null,
+      "duration_seconds": 256,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "7MKDcN3K8yk",
+      "title": "The two hosts met.【Clip】【Tokoyami Towa】【hololive】【CUTOWA】2021/4/19",
+      "channel_name": "some",
+      "published_at": null,
+      "duration_seconds": 230,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "aWXRz3dw1mg",
+      "title": "Towa emerges in the devilest form [Tokoyami Towa Hololive] [ENG SUB]",
+      "channel_name": "Akihabara Translations [Hololive & Vtubers]",
+      "published_at": null,
+      "duration_seconds": 89,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "2Vn6JtWDHIg",
       "title": "towa loves what",

@@ -40,60 +40,7 @@
         "Robocosan"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "3J14CaAPAz4",
-          "title": "因為名字的關係,綠仙成了蘿蔔子為期一天的青梅竹馬。【蘿蔔子/ロボ子/ROBOCO】【綠仙】【彩虹社中文】【HOLOLIVE中文】",
-          "channel_name": "【時坂】高性能ロボ子烤肉店【復健模式】",
-          "published_at": null,
-          "duration_seconds": 256,
-          "source_start_seconds": 264,
-          "attach_type": "track",
-          "track_index": 1,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "cWgntEeRZ_I",
-          "title": "【にじホロ】ルンルンとロボ子さんのダジャレの違い【ホロライブ/にじさんじ/切り抜き】",
-          "channel_name": "あいらV【Vtuber切り抜き】",
-          "published_at": null,
-          "duration_seconds": 28,
-          "source_start_seconds": 264,
-          "attach_type": "track",
-          "track_index": 1,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "d_IY5hEWvFI",
-          "title": "就算變成肖像畫還是點燃全場的女王與高性能機器人🔥【HoloEN|中文翻譯】#hololive中文  #robocosan #holoen #elizabethrosebloodflame",
-          "channel_name": "Sour",
-          "published_at": null,
-          "duration_seconds": 168,
-          "source_start_seconds": 264,
-          "attach_type": "track",
-          "track_index": 1,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "l0VLEOnFyzc",
-          "title": "【ホロライブ切り抜き/さくらみこ/ロボ子さん/AZKi】ロボ子さんの新衣装を見てホロライブの最近の新衣装の流行に爆笑するみこちとあずきちw",
-          "channel_name": "ホロライブ面白シーン切り抜きチャンネル【ホロクリップ】",
-          "published_at": null,
-          "duration_seconds": 565,
-          "source_start_seconds": 264,
-          "attach_type": "track",
-          "track_index": 1,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 2,
@@ -188,19 +135,6 @@
       ],
       "version_note": null,
       "clips": [
-        {
-          "clip_video_id": "eny_oC0yzTo",
-          "title": "Roboco New 3D Outfit is TOO ADORABLE! (Hololive)",
-          "channel_name": "Whatopia",
-          "published_at": null,
-          "duration_seconds": 62,
-          "source_start_seconds": 1343,
-          "attach_type": "track",
-          "track_index": 5,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
         {
           "clip_video_id": "fHf-SzM1Qk4",
           "title": "【歌詞付き】踊(odo)・Ado【ロボ子/3DLive(2025/5/23)】",
@@ -372,6 +306,71 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "3J14CaAPAz4",
+      "title": "因為名字的關係,綠仙成了蘿蔔子為期一天的青梅竹馬。【蘿蔔子/ロボ子/ROBOCO】【綠仙】【彩虹社中文】【HOLOLIVE中文】",
+      "channel_name": "【時坂】高性能ロボ子烤肉店【復健模式】",
+      "published_at": null,
+      "duration_seconds": 256,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "cWgntEeRZ_I",
+      "title": "【にじホロ】ルンルンとロボ子さんのダジャレの違い【ホロライブ/にじさんじ/切り抜き】",
+      "channel_name": "あいらV【Vtuber切り抜き】",
+      "published_at": null,
+      "duration_seconds": 28,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "d_IY5hEWvFI",
+      "title": "就算變成肖像畫還是點燃全場的女王與高性能機器人🔥【HoloEN|中文翻譯】#hololive中文  #robocosan #holoen #elizabethrosebloodflame",
+      "channel_name": "Sour",
+      "published_at": null,
+      "duration_seconds": 168,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "l0VLEOnFyzc",
+      "title": "【ホロライブ切り抜き/さくらみこ/ロボ子さん/AZKi】ロボ子さんの新衣装を見てホロライブの最近の新衣装の流行に爆笑するみこちとあずきちw",
+      "channel_name": "ホロライブ面白シーン切り抜きチャンネル【ホロクリップ】",
+      "published_at": null,
+      "duration_seconds": 565,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "eny_oC0yzTo",
+      "title": "Roboco New 3D Outfit is TOO ADORABLE! (Hololive)",
+      "channel_name": "Whatopia",
+      "published_at": null,
+      "duration_seconds": 62,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "Ct0XblWYpjE",
       "title": "【lyrics】G4L・Giga【ロボ子/3DLive(2025/5/23)】",

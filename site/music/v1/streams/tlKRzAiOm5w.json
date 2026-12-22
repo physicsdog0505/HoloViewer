@@ -339,60 +339,7 @@
         "不知火フレア"
       ],
       "version_note": "ED",
-      "clips": [
-        {
-          "clip_video_id": "3i3dP9TLvYo",
-          "title": "戴著眼罩手又像是被綁在後面w 怎麼看都是奇怪的女人阿!! 介紹新髮型跟配件的直播也玩得太開心w【不知火フレア/不知火芙蕾雅】",
-          "channel_name": "星火(セイカ) Clip",
-          "published_at": null,
-          "duration_seconds": 470,
-          "source_start_seconds": 17960,
-          "attach_type": "track",
-          "track_index": 20,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "M-hvIZo1Bog",
-          "title": "解像度の高いエルフレの物真似をするフレアさん【不知火フレア/ホロライブ/ホロライブ切り抜き】#shorts #不知火フレア #ホロライブ #ホロライブ切り抜き",
-          "channel_name": "しゃぼんへっど【ホロライブ切り抜き】",
-          "published_at": null,
-          "duration_seconds": 60,
-          "source_start_seconds": 17960,
-          "attach_type": "track",
-          "track_index": 20,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "WREJu4CGkms",
-          "title": "働いてほしいハニーのお願いを一瞬で断ってすぐに説教される相変わらずダメニートなダーリンたち【不知火フレア/ホロライブ切り抜き】",
-          "channel_name": "Flare road LINDA [不知火フレア切り抜き]",
-          "published_at": null,
-          "duration_seconds": 543,
-          "source_start_seconds": 17960,
-          "attach_type": "track",
-          "track_index": 20,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "qsrPN8Hd4uA",
-          "title": "【ホロライブ切り抜き】清楚感溢れる新髪型&新アクセサリーを披露するフレアちゃん【不知火フレア】",
-          "channel_name": "初風",
-          "published_at": null,
-          "duration_seconds": 144,
-          "source_start_seconds": 17960,
-          "attach_type": "track",
-          "track_index": 20,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     }
   ],
   "talk_chapters": [
@@ -406,6 +353,58 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "3i3dP9TLvYo",
+      "title": "戴著眼罩手又像是被綁在後面w 怎麼看都是奇怪的女人阿!! 介紹新髮型跟配件的直播也玩得太開心w【不知火フレア/不知火芙蕾雅】",
+      "channel_name": "星火(セイカ) Clip",
+      "published_at": null,
+      "duration_seconds": 470,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "M-hvIZo1Bog",
+      "title": "解像度の高いエルフレの物真似をするフレアさん【不知火フレア/ホロライブ/ホロライブ切り抜き】#shorts #不知火フレア #ホロライブ #ホロライブ切り抜き",
+      "channel_name": "しゃぼんへっど【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 60,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "WREJu4CGkms",
+      "title": "働いてほしいハニーのお願いを一瞬で断ってすぐに説教される相変わらずダメニートなダーリンたち【不知火フレア/ホロライブ切り抜き】",
+      "channel_name": "Flare road LINDA [不知火フレア切り抜き]",
+      "published_at": null,
+      "duration_seconds": 543,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "qsrPN8Hd4uA",
+      "title": "【ホロライブ切り抜き】清楚感溢れる新髪型&新アクセサリーを披露するフレアちゃん【不知火フレア】",
+      "channel_name": "初風",
+      "published_at": null,
+      "duration_seconds": 144,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "a-rh_mFRsC4",
       "title": "【ホロライブ切り抜き】歌う側も聴く側も大変すぎたフレアちゃんの『ロマンス』【不知火フレア】",

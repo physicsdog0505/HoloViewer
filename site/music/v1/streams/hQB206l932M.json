@@ -39,21 +39,7 @@
         "Tsunomaki Watame"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "kd8lbUcriPg",
-          "title": "【ホロライブ切り抜き】ノリノリでオペラ調なバカタレ共【不知火フレア/白上フブキ/角巻わため/#バカタレ2周年記念LIVE】",
-          "channel_name": "ERAN",
-          "published_at": null,
-          "duration_seconds": 34,
-          "source_start_seconds": 89,
-          "attach_type": "track",
-          "track_index": 1,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 2,
@@ -268,6 +254,19 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "kd8lbUcriPg",
+      "title": "【ホロライブ切り抜き】ノリノリでオペラ調なバカタレ共【不知火フレア/白上フブキ/角巻わため/#バカタレ2周年記念LIVE】",
+      "channel_name": "ERAN",
+      "published_at": null,
+      "duration_seconds": 34,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "-BIrTbu1uXU",
       "title": "Fubuki, Watame, and Flare start suspecting they are each other's business friend",

@@ -35,34 +35,7 @@
         "不知火フレア"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "1U3trCw-1-c",
-          "title": "【告知歌回】和聲超大超容易被釣走的啊ww 【#不知火フレア/ホロライブ】",
-          "channel_name": "イリンの翻訳小部屋",
-          "published_at": null,
-          "duration_seconds": 421,
-          "source_start_seconds": 19,
-          "attach_type": "track",
-          "track_index": 1,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "7Ph44-spW00",
-          "title": "芙蕾雅生日LIVE 2024 即時翻譯台預告片【#不知火フレア/ホロライブ】",
-          "channel_name": "イリンの翻訳小部屋",
-          "published_at": null,
-          "duration_seconds": 51,
-          "source_start_seconds": 19,
-          "attach_type": "track",
-          "track_index": 1,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 2,
@@ -226,7 +199,34 @@
     }
   ],
   "talk_chapters": [],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "1U3trCw-1-c",
+      "title": "【告知歌回】和聲超大超容易被釣走的啊ww 【#不知火フレア/ホロライブ】",
+      "channel_name": "イリンの翻訳小部屋",
+      "published_at": null,
+      "duration_seconds": 421,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "7Ph44-spW00",
+      "title": "芙蕾雅生日LIVE 2024 即時翻譯台預告片【#不知火フレア/ホロライブ】",
+      "channel_name": "イリンの翻訳小部屋",
+      "published_at": null,
+      "duration_seconds": 51,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "_bdTgwV_XpA",
   "source_generated_at": ""
 }

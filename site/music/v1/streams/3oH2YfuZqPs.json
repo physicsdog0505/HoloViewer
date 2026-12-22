@@ -51,99 +51,7 @@
         "桃鈴ねね"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "0HHlQGQiFGM",
-          "title": "【魔乃アロエ1周年】桃鈴ねねと魔乃アロエ総まとめ【桃鈴ねね 魔乃アロエ ホロライブ 切り抜き動画】",
-          "channel_name": "ねっ子の切り抜きチャンネル(仮)",
-          "published_at": null,
-          "duration_seconds": 1143,
-          "source_start_seconds": 708,
-          "attach_type": "track",
-          "track_index": 2,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "3lAZl5liqxQ",
-          "title": "音音覺得至今為止最可怕的事情...【hololive中文】【Vtuber精華】【桃鈴ねね】【MomosuzuNene】【桃鈴音音】",
-          "channel_name": "角卷綿羊x赤井心豚牧場",
-          "published_at": null,
-          "duration_seconds": 95,
-          "source_start_seconds": 708,
-          "attach_type": "track",
-          "track_index": 2,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "6VK89JA_Kus",
-          "title": "關於後陣子想稍微休息一下的預定 先和觀眾們說 這陣子十分忙碌的ねねち【hololive/桃鈴ねね】",
-          "channel_name": "lol HotDog",
-          "published_at": null,
-          "duration_seconds": 207,
-          "source_start_seconds": 708,
-          "attach_type": "track",
-          "track_index": 2,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "6op7S9XO81U",
-          "title": "【狂気】異様すぎる桃鈴ねねのジェットコースターの乗り方【切り抜き/ホロライブ】",
-          "channel_name": "ホロライブこれくしょん",
-          "published_at": null,
-          "duration_seconds": 272,
-          "source_start_seconds": 708,
-          "attach_type": "track",
-          "track_index": 2,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "8AnZt-jX6Hs",
-          "title": "【7/18】ホロライブの昨日の見所まとめてみました【獅白ぼたん・常闇トワ・大空スバル・兎田ぺこら・さくらみこ・戌神ころね・潤羽るしあ・湊あくあ・桃鈴ねね/ホロライブ切り抜き】",
-          "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
-          "published_at": null,
-          "duration_seconds": 841,
-          "source_start_seconds": 708,
-          "attach_type": "track",
-          "track_index": 2,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "pIorlscF8es",
-          "title": "追求刺激感的ねね分享了她特別能享受雲霄飛車快感的玩法&中二的腦內劇場【hololive/桃鈴ねね】",
-          "channel_name": "lol HotDog",
-          "published_at": null,
-          "duration_seconds": 422,
-          "source_start_seconds": 708,
-          "attach_type": "track",
-          "track_index": 2,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "rlr8q_FqSSM",
-          "title": "為了變得更像海豹,所以音音要去水族館看看真正的海豹!?【hololive中文】【Vtuber精華】【桃鈴ねね】【MomosuzuNene】【桃鈴音音】",
-          "channel_name": "角卷綿羊x赤井心豚牧場",
-          "published_at": null,
-          "duration_seconds": 87,
-          "source_start_seconds": 708,
-          "attach_type": "track",
-          "track_index": 2,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 3,
@@ -453,6 +361,97 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "0HHlQGQiFGM",
+      "title": "【魔乃アロエ1周年】桃鈴ねねと魔乃アロエ総まとめ【桃鈴ねね 魔乃アロエ ホロライブ 切り抜き動画】",
+      "channel_name": "ねっ子の切り抜きチャンネル(仮)",
+      "published_at": null,
+      "duration_seconds": 1143,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "3lAZl5liqxQ",
+      "title": "音音覺得至今為止最可怕的事情...【hololive中文】【Vtuber精華】【桃鈴ねね】【MomosuzuNene】【桃鈴音音】",
+      "channel_name": "角卷綿羊x赤井心豚牧場",
+      "published_at": null,
+      "duration_seconds": 95,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "6VK89JA_Kus",
+      "title": "關於後陣子想稍微休息一下的預定 先和觀眾們說 這陣子十分忙碌的ねねち【hololive/桃鈴ねね】",
+      "channel_name": "lol HotDog",
+      "published_at": null,
+      "duration_seconds": 207,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "6op7S9XO81U",
+      "title": "【狂気】異様すぎる桃鈴ねねのジェットコースターの乗り方【切り抜き/ホロライブ】",
+      "channel_name": "ホロライブこれくしょん",
+      "published_at": null,
+      "duration_seconds": 272,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "8AnZt-jX6Hs",
+      "title": "【7/18】ホロライブの昨日の見所まとめてみました【獅白ぼたん・常闇トワ・大空スバル・兎田ぺこら・さくらみこ・戌神ころね・潤羽るしあ・湊あくあ・桃鈴ねね/ホロライブ切り抜き】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 841,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "pIorlscF8es",
+      "title": "追求刺激感的ねね分享了她特別能享受雲霄飛車快感的玩法&中二的腦內劇場【hololive/桃鈴ねね】",
+      "channel_name": "lol HotDog",
+      "published_at": null,
+      "duration_seconds": 422,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "rlr8q_FqSSM",
+      "title": "為了變得更像海豹,所以音音要去水族館看看真正的海豹!?【hololive中文】【Vtuber精華】【桃鈴ねね】【MomosuzuNene】【桃鈴音音】",
+      "channel_name": "角卷綿羊x赤井心豚牧場",
+      "published_at": null,
+      "duration_seconds": 87,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "3LKYRF1npZ8",
       "title": "Nene reveals the secret to enjoying roller coasters",

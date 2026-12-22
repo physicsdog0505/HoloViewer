@@ -166,86 +166,7 @@
         "Tsunomaki Watame"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "9AUZecoSUrI",
-          "title": "Watame Discovered Hololive Because of OkaKoro",
-          "channel_name": "Just Egg-san",
-          "published_at": null,
-          "duration_seconds": 247,
-          "source_start_seconds": 2840,
-          "attach_type": "track",
-          "track_index": 8,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "hQIAYSPaxDw",
-          "title": "Watame and Calli start flirting on her live concert【Hololive】",
-          "channel_name": "さかまた見守る飼育員さん",
-          "published_at": null,
-          "duration_seconds": 52,
-          "source_start_seconds": 2840,
-          "attach_type": "track",
-          "track_index": 8,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "hy-YJ-xGlwo",
-          "title": "Watame is almost eaten by AZKi and Sora.【Hololive/English subtitles】",
-          "channel_name": "Hololover 切り抜き(Hololive Clips)",
-          "published_at": null,
-          "duration_seconds": 58,
-          "source_start_seconds": 2840,
-          "attach_type": "track",
-          "track_index": 8,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "iPji24z6xyI",
-          "title": "遂にホロリスとして世界大会へエントリーする、ルーナイト化したホロ沼ドハマりわためいと・小路KOG【ホロライブ切り抜き】",
-          "channel_name": "ホロライブ速報【切り抜きch】",
-          "published_at": null,
-          "duration_seconds": 2060,
-          "source_start_seconds": 2840,
-          "attach_type": "track",
-          "track_index": 8,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "rcsMJY4ZylE",
-          "title": "Tokino Sora, 2022's all clips 【Hololive/English subtitles】",
-          "channel_name": "Hololover 切り抜き(Hololive Clips)",
-          "published_at": null,
-          "duration_seconds": 4468,
-          "source_start_seconds": 2840,
-          "attach_type": "track",
-          "track_index": 8,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "xFST7YcQ8WI",
-          "title": "Washing Meowscarada, Flare Feels like Doing Something Inappropriate [Hololive Clip Compilation]",
-          "channel_name": "subartapov",
-          "published_at": null,
-          "duration_seconds": 756,
-          "source_start_seconds": 2840,
-          "attach_type": "track",
-          "track_index": 8,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 9,
@@ -356,6 +277,84 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "9AUZecoSUrI",
+      "title": "Watame Discovered Hololive Because of OkaKoro",
+      "channel_name": "Just Egg-san",
+      "published_at": null,
+      "duration_seconds": 247,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "hQIAYSPaxDw",
+      "title": "Watame and Calli start flirting on her live concert【Hololive】",
+      "channel_name": "さかまた見守る飼育員さん",
+      "published_at": null,
+      "duration_seconds": 52,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "hy-YJ-xGlwo",
+      "title": "Watame is almost eaten by AZKi and Sora.【Hololive/English subtitles】",
+      "channel_name": "Hololover 切り抜き(Hololive Clips)",
+      "published_at": null,
+      "duration_seconds": 58,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "iPji24z6xyI",
+      "title": "遂にホロリスとして世界大会へエントリーする、ルーナイト化したホロ沼ドハマりわためいと・小路KOG【ホロライブ切り抜き】",
+      "channel_name": "ホロライブ速報【切り抜きch】",
+      "published_at": null,
+      "duration_seconds": 2060,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "rcsMJY4ZylE",
+      "title": "Tokino Sora, 2022's all clips 【Hololive/English subtitles】",
+      "channel_name": "Hololover 切り抜き(Hololive Clips)",
+      "published_at": null,
+      "duration_seconds": 4468,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "xFST7YcQ8WI",
+      "title": "Washing Meowscarada, Flare Feels like Doing Something Inappropriate [Hololive Clip Compilation]",
+      "channel_name": "subartapov",
+      "published_at": null,
+      "duration_seconds": 756,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "0EFoYcsKS20",
       "title": "【にじホロ】チキチキバンバンの違い【角巻わため/兎田ぺこら/大神ミオ/獅白ぼたん/三枝明那/ホロライブ/にじさんじ/切り抜き】",

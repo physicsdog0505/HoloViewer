@@ -51,21 +51,7 @@
         "Robocosan"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "ibOvJLude14",
-          "title": "何問わかる?ロボ子さんとホロメンに関するクイズ",
-          "channel_name": "High-Spec Robotto-san",
-          "published_at": null,
-          "duration_seconds": 470,
-          "source_start_seconds": 1262,
-          "attach_type": "track",
-          "track_index": 2,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 3,
@@ -167,6 +153,19 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "ibOvJLude14",
+      "title": "何問わかる?ロボ子さんとホロメンに関するクイズ",
+      "channel_name": "High-Spec Robotto-san",
+      "published_at": null,
+      "duration_seconds": 470,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "26HpjH_jxdk",
       "title": "近期沉迷ARC Raiders的蘿蔔子,想找巧可老師一起來玩,只是她的電腦...蘿蔔子：遊戲安裝好了。巧可：遊戲崩潰了。【蘿蔔子/ロボ子/ROBOCO】【癒月ちょこ/癒月巧可】【HOLOLIVE中文】",

@@ -115,19 +115,6 @@
       "version_note": null,
       "clips": [
         {
-          "clip_video_id": "IE612mXItu8",
-          "title": "【螺鈿一週年回顧】初配信初事故!?觀眾：這傢伙真的沒問題嗎?跟著螺鈿來一起回顧一整年吧(2023年9月篇)【儒烏風亭螺鈿/儒烏風亭らでん/ホロライブ/hololive中文/ReGLOSS】",
-          "channel_name": "哈利 CH. ハリー燒肉屋",
-          "published_at": null,
-          "duration_seconds": 589,
-          "source_start_seconds": 2976,
-          "attach_type": "track",
-          "track_index": 5,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
           "clip_video_id": "cW-wqsbX3eg",
           "title": "【ReGLOSS】『Shiny Smily Story』を5人で歌ってる風 【火威青/音乃瀬奏/一条莉々華/儒烏風亭らでん/轟はじめ/ホロライブ/切り抜き】",
           "channel_name": "ホロライブノート",
@@ -212,6 +199,19 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "IE612mXItu8",
+      "title": "【螺鈿一週年回顧】初配信初事故!?觀眾：這傢伙真的沒問題嗎?跟著螺鈿來一起回顧一整年吧(2023年9月篇)【儒烏風亭螺鈿/儒烏風亭らでん/ホロライブ/hololive中文/ReGLOSS】",
+      "channel_name": "哈利 CH. ハリー燒肉屋",
+      "published_at": null,
+      "duration_seconds": 589,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "AAqaD5CZMYs",
       "title": "【接力歌回】ReGLOSS全員接力歌回,5人輪番獻唱!! 【儒烏風亭らでん/轟はじめ/音乃瀬奏/一条莉々華/火威青】",

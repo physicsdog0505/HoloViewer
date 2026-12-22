@@ -127,45 +127,6 @@
       "version_note": null,
       "clips": [
         {
-          "clip_video_id": "0vawNJ1ZYLI",
-          "title": "【ホロライブリレー合唱】\"怪物\"【湊あくあ/猫又おかゆ/潤羽るしあ/桃鈴ねね/星街すいせい/ホロライブ 切り抜き/YOASOBI/ホロライブ 歌ってみた】",
-          "channel_name": "ホロライブ切り抜きSAI【Vtuber切り抜き】",
-          "published_at": null,
-          "duration_seconds": 204,
-          "source_start_seconds": 1478,
-          "attach_type": "track",
-          "track_index": 4,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "JDs7Yz3n3y0",
-          "title": "【Hololive/星街彗星】星姐獻唱!手持金斧的「怪物」- YOASOBI【歌枠/中日字幕】【ホロライブ】",
-          "channel_name": "Hololive台灣應援烤肉屋",
-          "published_at": null,
-          "duration_seconds": 205,
-          "source_start_seconds": 1478,
-          "attach_type": "track",
-          "track_index": 4,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "Jr-MMnbY-eI",
-          "title": "【Fan made】 YOASOBI「怪物」/ 星街すいせい (Hoshimati Suisei)☄️(Cover from Singing Stream)",
-          "channel_name": "Fir3k0",
-          "published_at": null,
-          "duration_seconds": 207,
-          "source_start_seconds": 1478,
-          "attach_type": "track",
-          "track_index": 4,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
           "clip_video_id": "Oyq59IvJODU",
           "title": "【Fanmade MV Preview/ファンMV Preview】 YOASOBI「怪物」(Kaibutsu) / 星街すいせい☄️(Cover from Singing Stream)",
           "channel_name": "Fir3k0",
@@ -213,6 +174,45 @@
   ],
   "talk_chapters": [],
   "clips": [
+    {
+      "clip_video_id": "0vawNJ1ZYLI",
+      "title": "【ホロライブリレー合唱】\"怪物\"【湊あくあ/猫又おかゆ/潤羽るしあ/桃鈴ねね/星街すいせい/ホロライブ 切り抜き/YOASOBI/ホロライブ 歌ってみた】",
+      "channel_name": "ホロライブ切り抜きSAI【Vtuber切り抜き】",
+      "published_at": null,
+      "duration_seconds": 204,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "JDs7Yz3n3y0",
+      "title": "【Hololive/星街彗星】星姐獻唱!手持金斧的「怪物」- YOASOBI【歌枠/中日字幕】【ホロライブ】",
+      "channel_name": "Hololive台灣應援烤肉屋",
+      "published_at": null,
+      "duration_seconds": 205,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Jr-MMnbY-eI",
+      "title": "【Fan made】 YOASOBI「怪物」/ 星街すいせい (Hoshimati Suisei)☄️(Cover from Singing Stream)",
+      "channel_name": "Fir3k0",
+      "published_at": null,
+      "duration_seconds": 207,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "0ix9B45yBw4",
       "title": "【歌詞付き】TAO・Do As Infinity【星街すいせい/歌枠(2021/4/21)】",

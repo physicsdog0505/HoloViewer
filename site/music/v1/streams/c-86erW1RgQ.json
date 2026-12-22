@@ -438,21 +438,7 @@
         "Nakiri Ayame"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "EpHvtQJEnig",
-          "title": "【English lyrics】渡月橋〜君想ふ〜(Togetsukyou〜KimiOmofu〜)・倉木麻衣(KurakiMai)【Nakiri Ayame/stream(2020/11/12)】",
-          "channel_name": "hololive Singing Stream Clipping",
-          "published_at": null,
-          "duration_seconds": 241,
-          "source_start_seconds": 7782,
-          "attach_type": "track",
-          "track_index": 11,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     }
   ],
   "talk_chapters": [
@@ -482,6 +468,19 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "EpHvtQJEnig",
+      "title": "【English lyrics】渡月橋〜君想ふ〜(Togetsukyou〜KimiOmofu〜)・倉木麻衣(KurakiMai)【Nakiri Ayame/stream(2020/11/12)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 241,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "5Uq4qR2RssQ",
       "title": "【vtuber中文】お嬢50萬的瞬間 恭喜お嬢【百鬼あやめ】",

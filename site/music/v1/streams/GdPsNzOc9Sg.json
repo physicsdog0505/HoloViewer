@@ -209,19 +209,6 @@
       "version_note": null,
       "clips": [
         {
-          "clip_video_id": "7QJ3xm4BUFk",
-          "title": "【10/30】ホロライブの昨日の見所まとめてみました【白銀ノエル・雪花ラミィ・大空スバル・天音かなた・兎田ぺこら・ときのそら・宝鐘マリン・不知火フレア・博衣こより・沙花叉クロヱ/ホロライブ切り抜き】",
-          "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
-          "published_at": null,
-          "duration_seconds": 1472,
-          "source_start_seconds": 4571,
-          "attach_type": "track",
-          "track_index": 10,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
           "clip_video_id": "Sh3fIcSb0Ss",
           "title": "Ten Holomen sang I'm Your Treasure Box [hololive/ Eng sub]",
           "channel_name": "Matu [hololive clips]",
@@ -288,6 +275,19 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "7QJ3xm4BUFk",
+      "title": "【10/30】ホロライブの昨日の見所まとめてみました【白銀ノエル・雪花ラミィ・大空スバル・天音かなた・兎田ぺこら・ときのそら・宝鐘マリン・不知火フレア・博衣こより・沙花叉クロヱ/ホロライブ切り抜き】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 1472,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "FQrQCxF-F_k",
       "title": "【沙花叉クロヱ】 注意喚起と思いきや急に圧をかけてくるさかまた【切り抜き】【ホロライブ】#shorts",

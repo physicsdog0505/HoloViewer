@@ -101,19 +101,6 @@
       "version_note": null,
       "clips": [
         {
-          "clip_video_id": "YaTTZuqLf5M",
-          "title": "Why No Individual Swimsuits For Hololive Summer (Natsuiro Matsuri / Hololive) [Eng Subs]",
-          "channel_name": "Yura",
-          "published_at": null,
-          "duration_seconds": 143,
-          "source_start_seconds": 2110,
-          "attach_type": "track",
-          "track_index": 5,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
           "clip_video_id": "gLxIjr9ZwvQ",
           "title": "Matusri The Bibideba Extremist (Natsuiro Matsuri / Hololive) [Eng Subs]",
           "channel_name": "Yura",
@@ -244,6 +231,19 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "YaTTZuqLf5M",
+      "title": "Why No Individual Swimsuits For Hololive Summer (Natsuiro Matsuri / Hololive) [Eng Subs]",
+      "channel_name": "Yura",
+      "published_at": null,
+      "duration_seconds": 143,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "5rfYAO1yO3I",
       "title": "超大ヒット曲ビビデバをなぜか絶対に歌わないと豪語する理由を話す夏色まつり【ホロライブ/ホロライブ切り抜き】",

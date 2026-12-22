@@ -48,19 +48,6 @@
           "talk_index": null,
           "match_method": "title_alias_match",
           "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "JxvJ3S8_Djo",
-          "title": "【惡搞向xHololive】白金DISCO也沒有  (白上吹雪、井口裕香、IKZO)",
-          "channel_name": "黑喵神",
-          "published_at": null,
-          "duration_seconds": 268,
-          "source_start_seconds": 588,
-          "attach_type": "track",
-          "track_index": 1,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
         }
       ]
     },
@@ -541,6 +528,19 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "JxvJ3S8_Djo",
+      "title": "【惡搞向xHololive】白金DISCO也沒有  (白上吹雪、井口裕香、IKZO)",
+      "channel_name": "黑喵神",
+      "published_at": null,
+      "duration_seconds": 268,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "DVjK3RG0Z9I",
       "title": "【Hololive】Fubuki's Punai Punai song which will stack in your mind and keep you awake",

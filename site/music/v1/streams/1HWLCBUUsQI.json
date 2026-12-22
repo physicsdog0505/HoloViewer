@@ -155,21 +155,7 @@
         "Amane Kanata"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "5RIJJQJYvSg",
-          "title": "【天音かなた】白日/King Gnu【歌枠切り抜き】歌回剪輯【天音彼方】中日字幕",
-          "channel_name": "天宮まや音楽盒",
-          "published_at": null,
-          "duration_seconds": 278,
-          "source_start_seconds": 1620,
-          "attach_type": "track",
-          "track_index": 5,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 6,
@@ -436,19 +422,6 @@
       "version_note": null,
       "clips": [
         {
-          "clip_video_id": "DcriEZpZSNg",
-          "title": "【2/22】ホロライブの昨日の見所まとめてみました【大神ミオ・雪花ラミィ・白上フブキ・戌神ころね・さくらみこ・猫又おかゆ・天音かなた・常闇トワ・宝鐘マリン・角巻わため・紫咲シオン/ホロライブ切り抜き】",
-          "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
-          "published_at": null,
-          "duration_seconds": 739,
-          "source_start_seconds": 4763,
-          "attach_type": "track",
-          "track_index": 13,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
           "clip_video_id": "qavwsE7u0ag",
           "title": "【天音かなた】Ahoy!! 我ら宝鐘海賊団☆/宝鐘マリン【歌枠切り抜き】歌回剪輯【天音彼方】中日字幕",
           "channel_name": "天宮まや音楽盒",
@@ -563,6 +536,32 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "5RIJJQJYvSg",
+      "title": "【天音かなた】白日/King Gnu【歌枠切り抜き】歌回剪輯【天音彼方】中日字幕",
+      "channel_name": "天宮まや音楽盒",
+      "published_at": null,
+      "duration_seconds": 278,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "DcriEZpZSNg",
+      "title": "【2/22】ホロライブの昨日の見所まとめてみました【大神ミオ・雪花ラミィ・白上フブキ・戌神ころね・さくらみこ・猫又おかゆ・天音かなた・常闇トワ・宝鐘マリン・角巻わため・紫咲シオン/ホロライブ切り抜き】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 739,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "3dkyq0pOryY",
       "title": "Kanata holding back her tears while singing 初音ミクの消失 (The Disappearance Of Hatsune Miku) [ENG sub CC]",

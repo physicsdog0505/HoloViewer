@@ -328,21 +328,29 @@
         }
       }
 
-      const trackMatchIds = new Set();
+      const memberHighlightIds = new Set();
       if (collabDuetTrackIds.size > 0) {
-        for (const ti of collabDuetTrackIds) trackMatchIds.add(ti);
+        for (const ti of collabDuetTrackIds) memberHighlightIds.add(ti);
       } else if (memberFilters.length > 0 && !isHostMatch && memberMatchedTrackIds.size > 0) {
-        for (const ti of memberMatchedTrackIds) trackMatchIds.add(ti);
+        for (const ti of memberMatchedTrackIds) memberHighlightIds.add(ti);
       } else if (memberMode === "and" && memberFilters.length >= 2 && memberMatchedTrackIds.size > 0) {
-        for (const ti of memberMatchedTrackIds) trackMatchIds.add(ti);
+        for (const ti of memberMatchedTrackIds) memberHighlightIds.add(ti);
       }
+
+      const keywordTrackMatchIds = new Set();
       let streamMatchesAllTokens = true;
+      let onlyStreamTokens = false;
 
       if (tokens.length > 0) {
         // Check which tokens match stream-level metadata vs track-level metadata
         const nonStreamTokens = tokens.filter((tok) => !streamBlob.includes(tok));
+        onlyStreamTokens = nonStreamTokens.length === 0;
 
         for (const t of stream.tracks || []) {
+          // Strict intersection: when member filters are active, only test tracks sung by selected member(s)
+          if (collabDuetTrackIds.size > 0 && !collabDuetTrackIds.has(t.i)) continue;
+          if (memberFilters.length > 0 && !memberMatchedTrackIds.has(t.i)) continue;
+
           if (t._trackBlob === undefined) {
             const song = songMap.get(t.sid);
             if (song && song._aliasBlob === undefined) {
@@ -365,16 +373,21 @@
           const trackHitsDirect =
             nonStreamTokens.length > 0 || tokens.some((tok) => trackBlob.includes(tok));
           if (trackHitsDirect) {
-            trackMatchIds.add(t.i);
+            keywordTrackMatchIds.add(t.i);
           }
         }
 
-        if (nonStreamTokens.length > 0 && trackMatchIds.size === 0) {
+        if (nonStreamTokens.length > 0 && keywordTrackMatchIds.size === 0) {
           streamMatchesAllTokens = false;
         }
       }
 
       if (!streamMatchesAllTokens) continue;
+
+      const trackMatchIds =
+        tokens.length > 0 && keywordTrackMatchIds.size > 0
+          ? keywordTrackMatchIds
+          : memberHighlightIds;
 
       const isGuestMemberMatch = Boolean(memberFilters.length > 0 && !isHostMatch);
       matchedStreams.push({
@@ -394,10 +407,12 @@
           if (memberFilters.length > 0 && !memberMatchedTrackIds.has(t.i)) {
             continue;
           }
-          if (tokens.length > 0 && !trackMatchIds.has(t.i)) {
-            // If query only matched stream/member (e.g. searching just "虎鯨"), include all tracks of that stream
-            const onlyStreamTokens = tokens.every((tok) => streamBlob.includes(tok));
-            if (!onlyStreamTokens) continue;
+          if (tokens.length > 0) {
+            if (keywordTrackMatchIds.size > 0) {
+              if (!keywordTrackMatchIds.has(t.i)) continue;
+            } else if (!onlyStreamTokens) {
+              continue;
+            }
           }
           const sid = t.sid || `${t.t}||${t.a || ""}`;
           let group = matchedPerformancesBySong.get(sid);

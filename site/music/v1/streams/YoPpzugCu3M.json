@@ -53,19 +53,6 @@
       "version_note": null,
       "clips": [
         {
-          "clip_video_id": "TRb4fx6h2iQ",
-          "title": "Miko gets mad after someone asking her \"Are you Trash bag-sama?\" [Hololive/Eng sub]",
-          "channel_name": "Sushi Clips",
-          "published_at": null,
-          "duration_seconds": 37,
-          "source_start_seconds": 960,
-          "attach_type": "track",
-          "track_index": 2,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
           "clip_video_id": "UPbzTKqV5ZQ",
           "title": "「king temer killer killer king yaw bee」に隠された真実に気付くさくらみこ【さくらみこ切り抜き/Sakura Miko Clips】【ホロライブ切り抜き】",
           "channel_name": "さくらみこ切り抜き隊",
@@ -372,6 +359,19 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "TRb4fx6h2iQ",
+      "title": "Miko gets mad after someone asking her \"Are you Trash bag-sama?\" [Hololive/Eng sub]",
+      "channel_name": "Sushi Clips",
+      "published_at": null,
+      "duration_seconds": 37,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "-LU3Zg26gFY",
       "title": "Miko accidentally says a naughty word because of Superchat baby's trap [Hololive/Eng sub]",

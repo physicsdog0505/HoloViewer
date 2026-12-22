@@ -179,21 +179,7 @@
         "桃鈴ねね"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "BctwhYU2vJs",
-          "title": "Nene Talks About Aloe on Stream【Hololive】",
-          "channel_name": "Hololive Addict",
-          "published_at": null,
-          "duration_seconds": 181,
-          "source_start_seconds": 3707,
-          "attach_type": "track",
-          "track_index": 10,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 11,
@@ -263,6 +249,19 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "BctwhYU2vJs",
+      "title": "Nene Talks About Aloe on Stream【Hololive】",
+      "channel_name": "Hololive Addict",
+      "published_at": null,
+      "duration_seconds": 181,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "FwDBfeZ1T5I",
       "title": "【ホロライブ切り抜き/桃鈴ねね】ホロライブ5期生は5人・・・ねぽらぼ誕生秘話と当時5期生をビビらせた先輩ホロメンを語るねねち",

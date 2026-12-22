@@ -355,47 +355,7 @@
         "Shirakami Fubuki"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "GQkLG2IzXV8",
-          "title": "【うますぎ】オートチューンが難しく最初は苦戦するが段々上手くなるフブちゃん!【白上フブキ】",
-          "channel_name": "Vびより！ 切り抜きch",
-          "published_at": null,
-          "duration_seconds": 57,
-          "source_start_seconds": 6943,
-          "attach_type": "track",
-          "track_index": 21,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "Oq7uKXyonR0",
-          "title": "【再投稿】オートチューンが難しく最初は苦戦するが段々上手くなるフブちゃん!【白上フブキ】",
-          "channel_name": "Vびより！ 切り抜きch",
-          "published_at": null,
-          "duration_seconds": 77,
-          "source_start_seconds": 6943,
-          "attach_type": "track",
-          "track_index": 21,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "cGW8TfGAbg8",
-          "title": "黒上フブキが歌う『嘘』がイケメン!!【白上フブキ】【歌ってみた】",
-          "channel_name": "ビーバー【Vtuber切り抜き】",
-          "published_at": null,
-          "duration_seconds": 207,
-          "source_start_seconds": 6943,
-          "attach_type": "track",
-          "track_index": 21,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 22,
@@ -427,21 +387,7 @@
         "Shirakami Fubuki"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "URWOp1lu3Qg",
-          "title": "ホロライブ 90年代ジャンプアニソンメドレー",
-          "channel_name": "ホロライブゲーマーズ【切り抜き】",
-          "published_at": null,
-          "duration_seconds": 4283,
-          "source_start_seconds": 7205,
-          "attach_type": "track",
-          "track_index": 23,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 24,
@@ -495,6 +441,58 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "GQkLG2IzXV8",
+      "title": "【うますぎ】オートチューンが難しく最初は苦戦するが段々上手くなるフブちゃん!【白上フブキ】",
+      "channel_name": "Vびより！ 切り抜きch",
+      "published_at": null,
+      "duration_seconds": 57,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Oq7uKXyonR0",
+      "title": "【再投稿】オートチューンが難しく最初は苦戦するが段々上手くなるフブちゃん!【白上フブキ】",
+      "channel_name": "Vびより！ 切り抜きch",
+      "published_at": null,
+      "duration_seconds": 77,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "cGW8TfGAbg8",
+      "title": "黒上フブキが歌う『嘘』がイケメン!!【白上フブキ】【歌ってみた】",
+      "channel_name": "ビーバー【Vtuber切り抜き】",
+      "published_at": null,
+      "duration_seconds": 207,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "URWOp1lu3Qg",
+      "title": "ホロライブ 90年代ジャンプアニソンメドレー",
+      "channel_name": "ホロライブゲーマーズ【切り抜き】",
+      "published_at": null,
+      "duration_seconds": 4283,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "2lkRP3zxzD8",
       "title": "ボイチェンを使いこなすボーカロイドきーつね♪【ホロライブ 白上フブキ 切り抜き 】",

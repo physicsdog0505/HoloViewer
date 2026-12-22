@@ -147,21 +147,7 @@
         "宝鐘マリン"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "r1-63RRKVt4",
-          "title": "Everyone Loves Me [ENG SUB] Houshou Marine clips",
-          "channel_name": "ADKch [Vtuber Translation Clips]",
-          "published_at": null,
-          "duration_seconds": 122,
-          "source_start_seconds": 2900,
-          "attach_type": "track",
-          "track_index": 8,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 9,
@@ -290,6 +276,19 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "r1-63RRKVt4",
+      "title": "Everyone Loves Me [ENG SUB] Houshou Marine clips",
+      "channel_name": "ADKch [Vtuber Translation Clips]",
+      "published_at": null,
+      "duration_seconds": 122,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "-DdHw44JS48",
       "title": "マリン船長と仲良しになるためについに沙花叉を捨てる覚悟をする鷹嶺ルイ【宝鐘マリン/沙花叉クロヱ/ホロライブ/切り抜き】",

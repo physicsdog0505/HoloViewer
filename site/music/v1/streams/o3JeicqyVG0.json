@@ -231,19 +231,6 @@
           "talk_index": null,
           "match_method": "title_alias_match",
           "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "c_-yWIWLt1A",
-          "title": "如願與主推狗狗同台演唱的Risu,其實很羨慕被踩的ころねすきー…?【Hololive中文 | Ayunda Risu】",
-          "channel_name": "東巴小熊與阿熊雙人烤肉組Little Kuma's Translations",
-          "published_at": null,
-          "duration_seconds": 83,
-          "source_start_seconds": 2472,
-          "attach_type": "track",
-          "track_index": 9,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
         }
       ]
     },
@@ -318,34 +305,7 @@
         "Inugami Korone"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "PX93TWDsfJo",
-          "title": "彷彿夢回2021年,2023最熟悉的貓狗又草又甜,客串沁音出道四周年,這是小粥趁機偷抱的節奏嗎?總之我好了(*´∀`)~♥【戌神沁音/貓又小粥/おかころ/貓狗貼貼/沁粥貼貼/OkaKoro】",
-          "channel_name": "RainLove雨雨",
-          "published_at": null,
-          "duration_seconds": 227,
-          "source_start_seconds": 3516,
-          "attach_type": "track",
-          "track_index": 11,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "jAyw6U73BtI",
-          "title": "意料之外的嘉賓? 居然是狗狗主動要求邀請他的嗎?【Hololive中文精華】【戌神沁音】",
-          "channel_name": "野生的全熟肉G / 野生のこんがり肉G",
-          "published_at": null,
-          "duration_seconds": 165,
-          "source_start_seconds": 3516,
-          "attach_type": "track",
-          "track_index": 11,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     }
   ],
   "talk_chapters": [
@@ -399,6 +359,45 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "c_-yWIWLt1A",
+      "title": "如願與主推狗狗同台演唱的Risu,其實很羨慕被踩的ころねすきー…?【Hololive中文 | Ayunda Risu】",
+      "channel_name": "東巴小熊與阿熊雙人烤肉組Little Kuma's Translations",
+      "published_at": null,
+      "duration_seconds": 83,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "PX93TWDsfJo",
+      "title": "彷彿夢回2021年,2023最熟悉的貓狗又草又甜,客串沁音出道四周年,這是小粥趁機偷抱的節奏嗎?總之我好了(*´∀`)~♥【戌神沁音/貓又小粥/おかころ/貓狗貼貼/沁粥貼貼/OkaKoro】",
+      "channel_name": "RainLove雨雨",
+      "published_at": null,
+      "duration_seconds": 227,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "jAyw6U73BtI",
+      "title": "意料之外的嘉賓? 居然是狗狗主動要求邀請他的嗎?【Hololive中文精華】【戌神沁音】",
+      "channel_name": "野生的全熟肉G / 野生のこんがり肉G",
+      "published_at": null,
+      "duration_seconds": 165,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "-VYAKgP_RPY",
       "title": "Korone Couldn't Get Enough Of Debi's Cuteness 【Hololive / Eng Sub】#shorts",

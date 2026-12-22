@@ -35,60 +35,7 @@
         "Ayunda Risu"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "Cdl5hn5SRLs",
-          "title": "Risu Yang Tiba-tiba Nyanyiin Meme Fiesta Chicken Nugget Bikin Ngakak【Hololive ID】",
-          "channel_name": "Neya Clips. Ch•",
-          "published_at": null,
-          "duration_seconds": 72,
-          "source_start_seconds": 778,
-          "attach_type": "track",
-          "track_index": 1,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "fGndKKC4pr8",
-          "title": "【Hololive中文呢】Risu突然唱起最近在ID很火紅的雞肉塊歌www",
-          "channel_name": "Rainy CH. 被淋濕的烤肉",
-          "published_at": null,
-          "duration_seconds": 63,
-          "source_start_seconds": 778,
-          "attach_type": "track",
-          "track_index": 1,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "hQTLtFQ5DV8",
-          "title": "Orang-orang Kaget Sama Nyanyian Risu Yang Mirip Kayak Hatsune Miku【Hololive ID】",
-          "channel_name": "Neya Clips. Ch•",
-          "published_at": null,
-          "duration_seconds": 94,
-          "source_start_seconds": 778,
-          "attach_type": "track",
-          "track_index": 1,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "mQ_JCf_BA_A",
-          "title": "Ketika Risu Dapat Donasi Dari Tukang Cukur Rambut Rusdi【Hololive ID】",
-          "channel_name": "Neya Clips. Ch•",
-          "published_at": null,
-          "duration_seconds": 51,
-          "source_start_seconds": 778,
-          "attach_type": "track",
-          "track_index": 1,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 2,
@@ -510,6 +457,58 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "Cdl5hn5SRLs",
+      "title": "Risu Yang Tiba-tiba Nyanyiin Meme Fiesta Chicken Nugget Bikin Ngakak【Hololive ID】",
+      "channel_name": "Neya Clips. Ch•",
+      "published_at": null,
+      "duration_seconds": 72,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "fGndKKC4pr8",
+      "title": "【Hololive中文呢】Risu突然唱起最近在ID很火紅的雞肉塊歌www",
+      "channel_name": "Rainy CH. 被淋濕的烤肉",
+      "published_at": null,
+      "duration_seconds": 63,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "hQTLtFQ5DV8",
+      "title": "Orang-orang Kaget Sama Nyanyian Risu Yang Mirip Kayak Hatsune Miku【Hololive ID】",
+      "channel_name": "Neya Clips. Ch•",
+      "published_at": null,
+      "duration_seconds": 94,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "mQ_JCf_BA_A",
+      "title": "Ketika Risu Dapat Donasi Dari Tukang Cukur Rambut Rusdi【Hololive ID】",
+      "channel_name": "Neya Clips. Ch•",
+      "published_at": null,
+      "duration_seconds": 51,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "4MLjzdDjBNM",
       "title": "Risu talks about her improvement in her singing",

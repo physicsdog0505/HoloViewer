@@ -83,34 +83,7 @@
         "Shirakami Fubuki"
       ],
       "version_note": "因器材與音訊故障於曲末異常循環而中斷",
-      "clips": [
-        {
-          "clip_video_id": "7iUXtSLWTD0",
-          "title": "發光狐【白上フブキ / 白上吹雪】",
-          "channel_name": "亥華です",
-          "published_at": null,
-          "duration_seconds": 52,
-          "source_start_seconds": 2699,
-          "attach_type": "track",
-          "track_index": 4,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "U6etSVc8sDg",
-          "title": "辣妹狐【白上フブキ / 白上吹雪】",
-          "channel_name": "亥華です",
-          "published_at": null,
-          "duration_seconds": 61,
-          "source_start_seconds": 2699,
-          "attach_type": "track",
-          "track_index": 4,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 5,
@@ -188,6 +161,32 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "7iUXtSLWTD0",
+      "title": "發光狐【白上フブキ / 白上吹雪】",
+      "channel_name": "亥華です",
+      "published_at": null,
+      "duration_seconds": 52,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "U6etSVc8sDg",
+      "title": "辣妹狐【白上フブキ / 白上吹雪】",
+      "channel_name": "亥華です",
+      "published_at": null,
+      "duration_seconds": 61,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "9UHu34cm0Rw",
       "title": "【2025年10月その①】月刊ホロライブ腹筋崩壊シーンまとめ前半戦ww【ホロライブ切り抜き/かなた/ころね/リオナ/ニコたん/スバル/ミオ/フブミオ/ミmiComet/ぺこヴィヴィ/総集編】",

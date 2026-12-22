@@ -190,21 +190,7 @@
         "博衣こより"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "JE3RENwsx3A",
-          "title": "9/12 草コメント数ランキング第3位 #博衣こより 0時間36分ごろ",
-          "channel_name": "ホロライブの草コメ",
-          "published_at": null,
-          "duration_seconds": 60,
-          "source_start_seconds": 2860,
-          "attach_type": "track",
-          "track_index": 10,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 11,
@@ -224,86 +210,7 @@
         "Koganei Niko"
       ],
       "version_note": "全員大合唱安可收尾曲",
-      "clips": [
-        {
-          "clip_video_id": "ABIfJnpM-mI",
-          "title": "【9月12日】ホロライブ草コメントランキング TOP10 Hololive funny moments ※ネタバレあり",
-          "channel_name": "ホロライブの草コメ",
-          "published_at": null,
-          "duration_seconds": 612,
-          "source_start_seconds": 3691,
-          "attach_type": "track",
-          "track_index": 11,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "KErn8en5F1M",
-          "title": "Kobo Falls Asleep On Stream and Beats Towa For Waking Her Up【Hololive】",
-          "channel_name": "Random Tako",
-          "published_at": null,
-          "duration_seconds": 66,
-          "source_start_seconds": 3691,
-          "attach_type": "track",
-          "track_index": 11,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "LF8s1aThG3Q",
-          "title": "Kobo fell Asleep during Koyori 3D Live is too Adorable! (Hololive)",
-          "channel_name": "Whatopia",
-          "published_at": null,
-          "duration_seconds": 97,
-          "source_start_seconds": 3691,
-          "attach_type": "track",
-          "track_index": 11,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "XgF60n14Qxk",
-          "title": "Kobo在Koyori發佈公告時直接睡著,結果被Towa踢醒了www【Hololive中文】",
-          "channel_name": "山寨猫 Copy Cat",
-          "published_at": null,
-          "duration_seconds": 109,
-          "source_start_seconds": 3691,
-          "attach_type": "track",
-          "track_index": 11,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "u2ii3fNO4Rc",
-          "title": "The WORST Hololive WILD 3D Moments",
-          "channel_name": "Holy Shrimp Ch.",
-          "published_at": null,
-          "duration_seconds": 842,
-          "source_start_seconds": 3691,
-          "attach_type": "track",
-          "track_index": 11,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "xJss7TPwUts",
-          "title": "重現划船迷因動作的小夜璃、kobo、笑虎 #hololive #hololive中文字幕",
-          "channel_name": "Hololive台灣應援烤肉屋",
-          "published_at": null,
-          "duration_seconds": 39,
-          "source_start_seconds": 3691,
-          "attach_type": "track",
-          "track_index": 11,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     }
   ],
   "talk_chapters": [
@@ -333,6 +240,97 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "JE3RENwsx3A",
+      "title": "9/12 草コメント数ランキング第3位 #博衣こより 0時間36分ごろ",
+      "channel_name": "ホロライブの草コメ",
+      "published_at": null,
+      "duration_seconds": 60,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ABIfJnpM-mI",
+      "title": "【9月12日】ホロライブ草コメントランキング TOP10 Hololive funny moments ※ネタバレあり",
+      "channel_name": "ホロライブの草コメ",
+      "published_at": null,
+      "duration_seconds": 612,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "KErn8en5F1M",
+      "title": "Kobo Falls Asleep On Stream and Beats Towa For Waking Her Up【Hololive】",
+      "channel_name": "Random Tako",
+      "published_at": null,
+      "duration_seconds": 66,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "LF8s1aThG3Q",
+      "title": "Kobo fell Asleep during Koyori 3D Live is too Adorable! (Hololive)",
+      "channel_name": "Whatopia",
+      "published_at": null,
+      "duration_seconds": 97,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "XgF60n14Qxk",
+      "title": "Kobo在Koyori發佈公告時直接睡著,結果被Towa踢醒了www【Hololive中文】",
+      "channel_name": "山寨猫 Copy Cat",
+      "published_at": null,
+      "duration_seconds": 109,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "u2ii3fNO4Rc",
+      "title": "The WORST Hololive WILD 3D Moments",
+      "channel_name": "Holy Shrimp Ch.",
+      "published_at": null,
+      "duration_seconds": 842,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "xJss7TPwUts",
+      "title": "重現划船迷因動作的小夜璃、kobo、笑虎 #hololive #hololive中文字幕",
+      "channel_name": "Hololive台灣應援烤肉屋",
+      "published_at": null,
+      "duration_seconds": 39,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "EcmyNhoKqJI",
       "title": "小夜璃宣傳時,在後面打架的小鬼們www...#shorts #short",

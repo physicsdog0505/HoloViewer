@@ -175,21 +175,7 @@
         "Natsuiro Matsuri"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "P3hT8wOe1u0",
-          "title": "Where Did Matsuri's Beer Came From???【Hololive | Natsuiro Matsuri】",
-          "channel_name": "Osekkaiおせっかい",
-          "published_at": null,
-          "duration_seconds": 106,
-          "source_start_seconds": 2924,
-          "attach_type": "track",
-          "track_index": 8,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 9,
@@ -256,7 +242,21 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "P3hT8wOe1u0",
+      "title": "Where Did Matsuri's Beer Came From???【Hololive | Natsuiro Matsuri】",
+      "channel_name": "Osekkaiおせっかい",
+      "published_at": null,
+      "duration_seconds": 106,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "nToOodtxjgY",
   "source_generated_at": ""
 }

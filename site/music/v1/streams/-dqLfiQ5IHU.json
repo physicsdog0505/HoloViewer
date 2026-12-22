@@ -229,21 +229,7 @@
         "Rindo Chihaya"
       ],
       "version_note": "1st 個人原創曲首唱",
-      "clips": [
-        {
-          "clip_video_id": "fAXyT6yp5Ik",
-          "title": "笑虎在千速LIVE邊唱邊在那邊怪動作ww #shorts #輪堂千速 #虎金妃笑虎",
-          "channel_name": "瑪魯萊伊 Marulaiiyoo ch.",
-          "published_at": null,
-          "duration_seconds": 26,
-          "source_start_seconds": 3944,
-          "attach_type": "track",
-          "track_index": 11,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     }
   ],
   "talk_chapters": [
@@ -304,7 +290,21 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "fAXyT6yp5Ik",
+      "title": "笑虎在千速LIVE邊唱邊在那邊怪動作ww #shorts #輪堂千速 #虎金妃笑虎",
+      "channel_name": "瑪魯萊伊 Marulaiiyoo ch.",
+      "published_at": null,
+      "duration_seconds": 26,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "-dqLfiQ5IHU",
   "source_generated_at": ""
 }

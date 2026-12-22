@@ -547,21 +547,7 @@
         "Momosuzu Nene"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "d2t3u67QCK0",
-          "title": "Miko的\"猜禮物是誰送的\"企劃,有三分之一都像是Nene會送的是否搞錯了什麼? w【さくらみこ /大神ミオ/桃鈴ねね/hololive】【Vtuber遜炮中翻】",
-          "channel_name": "NENE社長の遜炮事務所Δ_所長",
-          "published_at": null,
-          "duration_seconds": 594,
-          "source_start_seconds": 9776,
-          "attach_type": "track",
-          "track_index": 33,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 34,
@@ -623,6 +609,19 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "d2t3u67QCK0",
+      "title": "Miko的\"猜禮物是誰送的\"企劃,有三分之一都像是Nene會送的是否搞錯了什麼? w【さくらみこ /大神ミオ/桃鈴ねね/hololive】【Vtuber遜炮中翻】",
+      "channel_name": "NENE社長の遜炮事務所Δ_所長",
+      "published_at": null,
+      "duration_seconds": 594,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "FwaKZkvaYVE",
       "title": "130万人突破して運営さんにソロライブアピールするねねち【ホロライブ切り抜き】",

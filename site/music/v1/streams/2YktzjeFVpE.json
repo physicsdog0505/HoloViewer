@@ -35,34 +35,7 @@
         "Robocosan"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "qPB3udz9eRY",
-          "title": "強くて優しいお母さんの話をするロボ子さんw【ホロライブ切り抜き/ロボ子さん】",
-          "channel_name": "ホロライブショートCLIPチャンネル",
-          "published_at": null,
-          "duration_seconds": 107,
-          "source_start_seconds": 5,
-          "attach_type": "track",
-          "track_index": 1,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "xjYbtxMXjTY",
-          "title": "強くて優しいお母さんの話をするロボ子さんw【ホロライブ切り抜き/ロボ子さん】#shorts",
-          "channel_name": "ホロライブショートCLIPチャンネル",
-          "published_at": null,
-          "duration_seconds": 56,
-          "source_start_seconds": 5,
-          "attach_type": "track",
-          "track_index": 1,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 2,
@@ -244,6 +217,32 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "qPB3udz9eRY",
+      "title": "強くて優しいお母さんの話をするロボ子さんw【ホロライブ切り抜き/ロボ子さん】",
+      "channel_name": "ホロライブショートCLIPチャンネル",
+      "published_at": null,
+      "duration_seconds": 107,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "xjYbtxMXjTY",
+      "title": "強くて優しいお母さんの話をするロボ子さんw【ホロライブ切り抜き/ロボ子さん】#shorts",
+      "channel_name": "ホロライブショートCLIPチャンネル",
+      "published_at": null,
+      "duration_seconds": 56,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "IeQLAtDl1Io",
       "title": "Roboco wants a high spec caretaker robot.",

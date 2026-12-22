@@ -232,21 +232,7 @@
         "湊あくあ"
       ],
       "version_note": "安可曲；開頭曾短暫重唱",
-      "clips": [
-        {
-          "clip_video_id": "O1A6jipumyw",
-          "title": "【hololive/湊あくあ】炎 -LiSA『中日字幕』",
-          "channel_name": "lol HotDog",
-          "published_at": null,
-          "duration_seconds": 265,
-          "source_start_seconds": 3592,
-          "attach_type": "track",
-          "track_index": 9,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     }
   ],
   "talk_chapters": [
@@ -268,6 +254,19 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "O1A6jipumyw",
+      "title": "【hololive/湊あくあ】炎 -LiSA『中日字幕』",
+      "channel_name": "lol HotDog",
+      "published_at": null,
+      "duration_seconds": 265,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "5r2KS4Piq8g",
       "title": "【感動MAD】ホロライブが好きな全ての人へ 心に残る台詞・名言集【ホロライブ/切り抜き/変わらないもの/星街すいせい/セリフ入り】",

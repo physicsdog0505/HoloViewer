@@ -67,21 +67,7 @@
         "Natsuiro Matsuri"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "PVQSU-xPiDc",
-          "title": "春のmocopiホロライブ祭 #shorts #ホロライブ #星街すいせい #さくらみこ #白銀ノエル",
-          "channel_name": "ホロライブ切り抜き【満月印】",
-          "published_at": null,
-          "duration_seconds": 42,
-          "source_start_seconds": 1523,
-          "attach_type": "track",
-          "track_index": 3,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 4,
@@ -159,6 +145,19 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "PVQSU-xPiDc",
+      "title": "春のmocopiホロライブ祭 #shorts #ホロライブ #星街すいせい #さくらみこ #白銀ノエル",
+      "channel_name": "ホロライブ切り抜き【満月印】",
+      "published_at": null,
+      "duration_seconds": 42,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "-lQiES7h6XU",
       "title": "Matsuri lifts up her leg and performs an adorable kick pose",

@@ -67,47 +67,7 @@
         "Robocosan"
       ],
       "version_note": "Take 2",
-      "clips": [
-        {
-          "clip_video_id": "2GKb_QQdvW8",
-          "title": "難以置信,蘿蔔子居然知道牛奶不能放太久。蘿蔔子：做料理要用牛奶也只能買小瓶的,因為用剩下的我怕喝不完...【蘿蔔子/ロボ子/ROBOCO】【HOLOLIVE中文】",
-          "channel_name": "【時坂】高性能ロボ子烤肉店【復健模式】",
-          "published_at": null,
-          "duration_seconds": 95,
-          "source_start_seconds": 2339,
-          "attach_type": "track",
-          "track_index": 3,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "GgyOiKKREkY",
-          "title": "MIKO在蘿蔔子家的廚房裡,見識到了非常先進的水槽而覺得很感動,一旁的蘿蔔子只覺得很好笑。蘿蔔子：我大手一揮!水就出來了。【蘿蔔子/ロボ子/ROBOCO】【櫻巫女/さくらみこ】【HOLOLIVE中文】",
-          "channel_name": "【時坂】高性能ロボ子烤肉店【復健模式】",
-          "published_at": null,
-          "duration_seconds": 118,
-          "source_start_seconds": 2339,
-          "attach_type": "track",
-          "track_index": 3,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "k_Rqb4beHeo",
-          "title": "換季的準備工作總是那麼的麻煩。蘿蔔子：我一直都是夏天的女人。【蘿蔔子/ロボ子/ROBOCO】【HOLOLIVE中文】",
-          "channel_name": "【時坂】高性能ロボ子烤肉店【復健模式】",
-          "published_at": null,
-          "duration_seconds": 82,
-          "source_start_seconds": 2339,
-          "attach_type": "track",
-          "track_index": 3,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 4,
@@ -216,7 +176,47 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "2GKb_QQdvW8",
+      "title": "難以置信,蘿蔔子居然知道牛奶不能放太久。蘿蔔子：做料理要用牛奶也只能買小瓶的,因為用剩下的我怕喝不完...【蘿蔔子/ロボ子/ROBOCO】【HOLOLIVE中文】",
+      "channel_name": "【時坂】高性能ロボ子烤肉店【復健模式】",
+      "published_at": null,
+      "duration_seconds": 95,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "GgyOiKKREkY",
+      "title": "MIKO在蘿蔔子家的廚房裡,見識到了非常先進的水槽而覺得很感動,一旁的蘿蔔子只覺得很好笑。蘿蔔子：我大手一揮!水就出來了。【蘿蔔子/ロボ子/ROBOCO】【櫻巫女/さくらみこ】【HOLOLIVE中文】",
+      "channel_name": "【時坂】高性能ロボ子烤肉店【復健模式】",
+      "published_at": null,
+      "duration_seconds": 118,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "k_Rqb4beHeo",
+      "title": "換季的準備工作總是那麼的麻煩。蘿蔔子：我一直都是夏天的女人。【蘿蔔子/ロボ子/ROBOCO】【HOLOLIVE中文】",
+      "channel_name": "【時坂】高性能ロボ子烤肉店【復健模式】",
+      "published_at": null,
+      "duration_seconds": 82,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "lksK_q99uhM",
   "source_generated_at": ""
 }

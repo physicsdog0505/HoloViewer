@@ -147,34 +147,7 @@
         "Todoroki Hajime"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "kN5rAifTFxk",
-          "title": "数学にブチ切ればんちょー  姪っ子ちゃんのお顔、成長にビックリしちゃう【ホロライブ切り抜き/轟はじめ】",
-          "channel_name": "ばんきちゃ【ホロライブ 轟はじめ切り抜き】",
-          "published_at": null,
-          "duration_seconds": 446,
-          "source_start_seconds": 4410,
-          "attach_type": "track",
-          "track_index": 8,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "rYSTct-c_f0",
-          "title": "赤ちゃんが自分にそっくりで驚く番長の歌枠雑談まとめww【 #ろきじめ #轟はじめ #ホロライブ #ホロライブ切り抜き #hololivedev_is #新人vtuber #regloss 】",
-          "channel_name": "轟はじめ切り抜き【ろきじめ】",
-          "published_at": null,
-          "duration_seconds": 485,
-          "source_start_seconds": 4410,
-          "attach_type": "track",
-          "track_index": 8,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 9,
@@ -243,7 +216,34 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "kN5rAifTFxk",
+      "title": "数学にブチ切ればんちょー  姪っ子ちゃんのお顔、成長にビックリしちゃう【ホロライブ切り抜き/轟はじめ】",
+      "channel_name": "ばんきちゃ【ホロライブ 轟はじめ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 446,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "rYSTct-c_f0",
+      "title": "赤ちゃんが自分にそっくりで驚く番長の歌枠雑談まとめww【 #ろきじめ #轟はじめ #ホロライブ #ホロライブ切り抜き #hololivedev_is #新人vtuber #regloss 】",
+      "channel_name": "轟はじめ切り抜き【ろきじめ】",
+      "published_at": null,
+      "duration_seconds": 485,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "_J9hHSFa09A",
   "source_generated_at": ""
 }

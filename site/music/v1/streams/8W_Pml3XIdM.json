@@ -135,47 +135,7 @@
         "La+ Darknesss"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "62JnzCQ1ZJ0",
-          "title": "お姉さま♡ラヴコール - ラプラス・ダークネス【拉普拉斯・暗黑 / Laplus Darknesss】【歌詞中文翻譯】",
-          "channel_name": "Fir3k0",
-          "published_at": null,
-          "duration_seconds": 141,
-          "source_start_seconds": 2464,
-          "attach_type": "track",
-          "track_index": 7,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "ClVEIh6daYg",
-          "title": "お姉さま♡ラヴコール - ラプラス・ダークネス【拉普拉斯・暗黑 / Laplus Darknesss】【歌詞中文翻譯】",
-          "channel_name": "Fir3k0",
-          "published_at": null,
-          "duration_seconds": 234,
-          "source_start_seconds": 2464,
-          "attach_type": "track",
-          "track_index": 7,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "NmUyzl7QKtM",
-          "title": "5/25 草コメント数ランキング第1位 #ラプラス・ダークネス 0時間14分ごろ",
-          "channel_name": "ホロライブの草コメ",
-          "published_at": null,
-          "duration_seconds": 60,
-          "source_start_seconds": 2464,
-          "attach_type": "track",
-          "track_index": 7,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 8,
@@ -237,6 +197,45 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "62JnzCQ1ZJ0",
+      "title": "お姉さま♡ラヴコール - ラプラス・ダークネス【拉普拉斯・暗黑 / Laplus Darknesss】【歌詞中文翻譯】",
+      "channel_name": "Fir3k0",
+      "published_at": null,
+      "duration_seconds": 141,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ClVEIh6daYg",
+      "title": "お姉さま♡ラヴコール - ラプラス・ダークネス【拉普拉斯・暗黑 / Laplus Darknesss】【歌詞中文翻譯】",
+      "channel_name": "Fir3k0",
+      "published_at": null,
+      "duration_seconds": 234,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "NmUyzl7QKtM",
+      "title": "5/25 草コメント数ランキング第1位 #ラプラス・ダークネス 0時間14分ごろ",
+      "channel_name": "ホロライブの草コメ",
+      "published_at": null,
+      "duration_seconds": 60,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "3FteOTK7wvg",
       "title": "拉普拉斯對莉歐娜跟千速的差別待遇www...#shorts #short",

@@ -199,45 +199,6 @@
           "talk_index": null,
           "match_method": "title_alias_match",
           "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "Z7fi6V4Xyo4",
-          "title": "【歌詞付き】優しい彗星(yasashiisuisei)・YOASOBI【星街すいせい/歌枠(2021/6/21)】",
-          "channel_name": "hololive Singing Stream Clipping",
-          "published_at": null,
-          "duration_seconds": 218,
-          "source_start_seconds": 2185,
-          "attach_type": "track",
-          "track_index": 7,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "aCwSpsui8kQ",
-          "title": "【星街すいせい】優しい彗星-YOASOBI【vtuber歌枠/中日字幕】",
-          "channel_name": "島灰",
-          "published_at": null,
-          "duration_seconds": 216,
-          "source_start_seconds": 2185,
-          "attach_type": "track",
-          "track_index": 7,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "cRV91eaD8rQ",
-          "title": "【Hololive/星街彗星】優しい彗星/YOASOBI",
-          "channel_name": "馬的齁又贏",
-          "published_at": null,
-          "duration_seconds": 218,
-          "source_start_seconds": 2185,
-          "attach_type": "track",
-          "track_index": 7,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
         }
       ]
     },
@@ -385,6 +346,45 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "Z7fi6V4Xyo4",
+      "title": "【歌詞付き】優しい彗星(yasashiisuisei)・YOASOBI【星街すいせい/歌枠(2021/6/21)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 218,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "aCwSpsui8kQ",
+      "title": "【星街すいせい】優しい彗星-YOASOBI【vtuber歌枠/中日字幕】",
+      "channel_name": "島灰",
+      "published_at": null,
+      "duration_seconds": 216,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "cRV91eaD8rQ",
+      "title": "【Hololive/星街彗星】優しい彗星/YOASOBI",
+      "channel_name": "馬的齁又贏",
+      "published_at": null,
+      "duration_seconds": 218,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "A9j83KjyBV4",
       "title": "【歌詞付き】春を告げる(Announce spring)・yama【星街すいせい/歌枠(2021/6/21)】",

@@ -147,99 +147,7 @@
         "Momosuzu Nene"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "216cXWTCHog",
-          "title": "四徹状態でハイになってたねねち・・・【桃鈴ねね切り抜き】",
-          "channel_name": "ほろこれ[ホロライブ切り抜き]",
-          "published_at": null,
-          "duration_seconds": 84,
-          "source_start_seconds": 3290,
-          "attach_type": "track",
-          "track_index": 8,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "6JPYMqKrCQ0",
-          "title": "想對大家說的話 失眠4天造成身體無法負荷倒下&從無法在家唱歌陰霾中走出的ねね【hololive/桃鈴ねね】",
-          "channel_name": "lol HotDog",
-          "published_at": null,
-          "duration_seconds": 206,
-          "source_start_seconds": 3290,
-          "attach_type": "track",
-          "track_index": 8,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "Cn0SOtLNkKo",
-          "title": "ハイになりすぎて、体と精神が壊れてしまった桃鈴ねね【ホロライブ/切り抜き】",
-          "channel_name": "Vtuberで目と耳が幸せ【わため切り抜き】",
-          "published_at": null,
-          "duration_seconds": 160,
-          "source_start_seconds": 3290,
-          "attach_type": "track",
-          "track_index": 8,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "J_KawHTL2ik",
-          "title": "周りの人に恵まれているな、と実感するねねち【桃鈴ねね/ホロライブ/切り抜き】",
-          "channel_name": "ホロライブを切り抜くネコ / モネ",
-          "published_at": null,
-          "duration_seconds": 248,
-          "source_start_seconds": 3290,
-          "attach_type": "track",
-          "track_index": 8,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "ZxxaY-OISig",
-          "title": "【11/9】ホロライブの昨日の見所まとめてみました【潤羽るしあ・ロボ子・大空スバル・桃鈴ねね・夏色まつり・兎田ぺこら・戌神ころね・白上フブキ・さくらみこ/ホロライブ切り抜き】",
-          "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
-          "published_at": null,
-          "duration_seconds": 797,
-          "source_start_seconds": 3290,
-          "attach_type": "track",
-          "track_index": 8,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "nXBjm0QIlUA",
-          "title": "ラミィ水、ねね水に続く新商品(?)が少し猟奇的だった【桃鈴ねね/ホロライブ/切り抜き】",
-          "channel_name": "ホロライブを切り抜くネコ / モネ",
-          "published_at": null,
-          "duration_seconds": 123,
-          "source_start_seconds": 3290,
-          "attach_type": "track",
-          "track_index": 8,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "yv3Cp3_Bo34",
-          "title": "【hololive】Nene連續4天睡不著太累暈倒了一整天,經紀人也超級擔心【桃鈴音音】【vtuber 中文】",
-          "channel_name": "Hololive Vtuber 中譯與精華",
-          "published_at": null,
-          "duration_seconds": 95,
-          "source_start_seconds": 3290,
-          "attach_type": "track",
-          "track_index": 8,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     }
   ],
   "talk_chapters": [
@@ -277,6 +185,97 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "216cXWTCHog",
+      "title": "四徹状態でハイになってたねねち・・・【桃鈴ねね切り抜き】",
+      "channel_name": "ほろこれ[ホロライブ切り抜き]",
+      "published_at": null,
+      "duration_seconds": 84,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "6JPYMqKrCQ0",
+      "title": "想對大家說的話 失眠4天造成身體無法負荷倒下&從無法在家唱歌陰霾中走出的ねね【hololive/桃鈴ねね】",
+      "channel_name": "lol HotDog",
+      "published_at": null,
+      "duration_seconds": 206,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Cn0SOtLNkKo",
+      "title": "ハイになりすぎて、体と精神が壊れてしまった桃鈴ねね【ホロライブ/切り抜き】",
+      "channel_name": "Vtuberで目と耳が幸せ【わため切り抜き】",
+      "published_at": null,
+      "duration_seconds": 160,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "J_KawHTL2ik",
+      "title": "周りの人に恵まれているな、と実感するねねち【桃鈴ねね/ホロライブ/切り抜き】",
+      "channel_name": "ホロライブを切り抜くネコ / モネ",
+      "published_at": null,
+      "duration_seconds": 248,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ZxxaY-OISig",
+      "title": "【11/9】ホロライブの昨日の見所まとめてみました【潤羽るしあ・ロボ子・大空スバル・桃鈴ねね・夏色まつり・兎田ぺこら・戌神ころね・白上フブキ・さくらみこ/ホロライブ切り抜き】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 797,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "nXBjm0QIlUA",
+      "title": "ラミィ水、ねね水に続く新商品(?)が少し猟奇的だった【桃鈴ねね/ホロライブ/切り抜き】",
+      "channel_name": "ホロライブを切り抜くネコ / モネ",
+      "published_at": null,
+      "duration_seconds": 123,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "yv3Cp3_Bo34",
+      "title": "【hololive】Nene連續4天睡不著太累暈倒了一整天,經紀人也超級擔心【桃鈴音音】【vtuber 中文】",
+      "channel_name": "Hololive Vtuber 中譯與精華",
+      "published_at": null,
+      "duration_seconds": 95,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "9G3HKkfAsBU",
       "title": "[RU SUB] Ненечи упала на пол из-за недосыпа",

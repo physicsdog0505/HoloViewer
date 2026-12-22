@@ -179,60 +179,7 @@
         "Sakamata Chloe"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "1AUj8cvo754",
-          "title": "後輩の6期生から見る さくらみこの凄さ&イメージ【さくらみこ みこち ホロライブ 切り抜き】",
-          "channel_name": "みこ切りちゃん【さくらみこ みこち 切り抜き ホロライブ】",
-          "published_at": null,
-          "duration_seconds": 488,
-          "source_start_seconds": 3784,
-          "attach_type": "track",
-          "track_index": 10,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "SqbidtqaD6c",
-          "title": "【面白まとめ23選】真面目な顔で大爆笑wホロメンの茶番会見まとめ【ホロライブ切り抜き/みこち/スバル/ころね/らでん/シオン/ういママ/かなた/ポルカ/ぺこら/ココ会長】",
-          "channel_name": "ホロライブ切り抜きまとめ💫",
-          "published_at": null,
-          "duration_seconds": 4104,
-          "source_start_seconds": 3784,
-          "attach_type": "track",
-          "track_index": 10,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "Yqg9kN0WjHY",
-          "title": "Сакамата. Зимний вид на пролив Цугару. Караоке. [Hololive RU SUB]",
-          "channel_name": "Bakatare Subs",
-          "published_at": null,
-          "duration_seconds": 219,
-          "source_start_seconds": 3784,
-          "attach_type": "track",
-          "track_index": 10,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "bAsSdqmDX90",
-          "title": "【面白まとめ】リスナーのツボを理解してるあざと可愛いホロメンまとめw【ホロライブ切り抜き/ラミィ/かなた/クロヱ/いろは/こより/フブキ/シオン/みこち】",
-          "channel_name": "ホロライブ切り抜きまとめ💫",
-          "published_at": null,
-          "duration_seconds": 2052,
-          "source_start_seconds": 3784,
-          "attach_type": "track",
-          "track_index": 10,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 11,
@@ -469,45 +416,6 @@
           "talk_index": null,
           "match_method": "title_alias_match",
           "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "VOmjtmmvoWQ",
-          "title": "Sakamata Chloe - Tottoko Hamutaro",
-          "channel_name": "Bakatare Subs",
-          "published_at": null,
-          "duration_seconds": 131,
-          "source_start_seconds": 10106,
-          "attach_type": "track",
-          "track_index": 24,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "YWsiK5EI3rk",
-          "title": "沙花叉Chloe達成100萬訂閱!!!感謝飼育員的大家(*´▽`*)還要更加努力往200萬邁進!!!【沙花叉クロヱ】",
-          "channel_name": "千夜Chiya",
-          "published_at": null,
-          "duration_seconds": 160,
-          "source_start_seconds": 10106,
-          "attach_type": "track",
-          "track_index": 24,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "vq_afdhRO7s",
-          "title": "【沙花叉クロヱ】One Last Kiss・宇多田ヒカル(utadahikaru)【歌枠(2023/2/18)】",
-          "channel_name": "hololive Singing Stream Clipping",
-          "published_at": null,
-          "duration_seconds": 253,
-          "source_start_seconds": 10106,
-          "attach_type": "track",
-          "track_index": 24,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
         }
       ]
     },
@@ -627,6 +535,97 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "1AUj8cvo754",
+      "title": "後輩の6期生から見る さくらみこの凄さ&イメージ【さくらみこ みこち ホロライブ 切り抜き】",
+      "channel_name": "みこ切りちゃん【さくらみこ みこち 切り抜き ホロライブ】",
+      "published_at": null,
+      "duration_seconds": 488,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "SqbidtqaD6c",
+      "title": "【面白まとめ23選】真面目な顔で大爆笑wホロメンの茶番会見まとめ【ホロライブ切り抜き/みこち/スバル/ころね/らでん/シオン/ういママ/かなた/ポルカ/ぺこら/ココ会長】",
+      "channel_name": "ホロライブ切り抜きまとめ💫",
+      "published_at": null,
+      "duration_seconds": 4104,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Yqg9kN0WjHY",
+      "title": "Сакамата. Зимний вид на пролив Цугару. Караоке. [Hololive RU SUB]",
+      "channel_name": "Bakatare Subs",
+      "published_at": null,
+      "duration_seconds": 219,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "bAsSdqmDX90",
+      "title": "【面白まとめ】リスナーのツボを理解してるあざと可愛いホロメンまとめw【ホロライブ切り抜き/ラミィ/かなた/クロヱ/いろは/こより/フブキ/シオン/みこち】",
+      "channel_name": "ホロライブ切り抜きまとめ💫",
+      "published_at": null,
+      "duration_seconds": 2052,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "VOmjtmmvoWQ",
+      "title": "Sakamata Chloe - Tottoko Hamutaro",
+      "channel_name": "Bakatare Subs",
+      "published_at": null,
+      "duration_seconds": 131,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "YWsiK5EI3rk",
+      "title": "沙花叉Chloe達成100萬訂閱!!!感謝飼育員的大家(*´▽`*)還要更加努力往200萬邁進!!!【沙花叉クロヱ】",
+      "channel_name": "千夜Chiya",
+      "published_at": null,
+      "duration_seconds": 160,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "vq_afdhRO7s",
+      "title": "【沙花叉クロヱ】One Last Kiss・宇多田ヒカル(utadahikaru)【歌枠(2023/2/18)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 253,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "0-h8cjFvizw",
       "title": "One Million Subs Moment of Sakamata Chloe!【Hololive/Sakamata Chloe/Eng sub】",

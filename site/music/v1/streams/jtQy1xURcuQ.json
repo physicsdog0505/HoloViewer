@@ -54,21 +54,7 @@
         "Himemori Luna"
       ],
       "version_note": "原創曲組曲第2首（短版）",
-      "clips": [
-        {
-          "clip_video_id": "2Pzyyytf6AM",
-          "title": "Polka Collapses From Luna's Cuteness (Himemori Luna / Hololive) [Eng Subs]",
-          "channel_name": "Yura",
-          "published_at": null,
-          "duration_seconds": 221,
-          "source_start_seconds": 228,
-          "attach_type": "track",
-          "track_index": 2,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 3,
@@ -277,6 +263,19 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "2Pzyyytf6AM",
+      "title": "Polka Collapses From Luna's Cuteness (Himemori Luna / Hololive) [Eng Subs]",
+      "channel_name": "Yura",
+      "published_at": null,
+      "duration_seconds": 221,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "KAG2iUC5YFA",
       "title": "신3D 공주님 어떡해 진짜 저 땡글땡글한 볼따구 아 참을수가 없다",

@@ -51,99 +51,7 @@
         "Tokoyami Towa"
       ],
       "version_note": "清唱（抒情改編）",
-      "clips": [
-        {
-          "clip_video_id": "IPx5d9E8LEo",
-          "title": "Towa song list 1/4 A~F    Link to original stream【常闇トワ】【ホロライブ】【CUTOWA】【hololive】【Tokoyami Towa】",
-          "channel_name": "some",
-          "published_at": null,
-          "duration_seconds": 164,
-          "source_start_seconds": 782,
-          "attach_type": "track",
-          "track_index": 2,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "TbKNm4BmyX8",
-          "title": "ア・カ行 トワ様歌リスト1/4 本配信へのリンク【トワイライヴ】【常闇トワ】【ホロライブ】【CUTOWA】",
-          "channel_name": "some",
-          "published_at": null,
-          "duration_seconds": 164,
-          "source_start_seconds": 782,
-          "attach_type": "track",
-          "track_index": 2,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "U4tIg-hgbSI",
-          "title": "A~Z トワ様歌リスト4/4 本配信へのリンク【トワイライヴ】【常闇トワ】【ホロライブ】【CUTOWA】",
-          "channel_name": "some",
-          "published_at": null,
-          "duration_seconds": 161,
-          "source_start_seconds": 782,
-          "attach_type": "track",
-          "track_index": 2,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "ZxMQEDtsl6I",
-          "title": "Towa song list 4/4 S~Z    Link to original stream 【常闇トワ】【ホロライブ】【CUTOWA】【hololive】【Tokoyami Towa】",
-          "channel_name": "some",
-          "published_at": null,
-          "duration_seconds": 161,
-          "source_start_seconds": 782,
-          "attach_type": "track",
-          "track_index": 2,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "ajHRbBxg2RM",
-          "title": "Towa song list 2/4 G~L    Link to original stream 【常闇トワ】【ホロライブ】【CUTOWA】【hololive】【Tokoyami Towa】",
-          "channel_name": "some",
-          "published_at": null,
-          "duration_seconds": 101,
-          "source_start_seconds": 782,
-          "attach_type": "track",
-          "track_index": 2,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "i11G8eIxiYM",
-          "title": "サ~ナ行 トワ様歌リスト2/4 本配信へのリンク【トワイライヴ】【常闇トワ】【ホロライブ】【CUTOWA】",
-          "channel_name": "some",
-          "published_at": null,
-          "duration_seconds": 101,
-          "source_start_seconds": 782,
-          "attach_type": "track",
-          "track_index": 2,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "kGn91jr9MJY",
-          "title": "Towa song list 3/4  M~R    Link to original stream【常闇トワ】【ホロライブ】【CUTOWA】【hololive】【Tokoyami Towa】",
-          "channel_name": "some",
-          "published_at": null,
-          "duration_seconds": 85,
-          "source_start_seconds": 782,
-          "attach_type": "track",
-          "track_index": 2,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 3,
@@ -277,6 +185,97 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "IPx5d9E8LEo",
+      "title": "Towa song list 1/4 A~F    Link to original stream【常闇トワ】【ホロライブ】【CUTOWA】【hololive】【Tokoyami Towa】",
+      "channel_name": "some",
+      "published_at": null,
+      "duration_seconds": 164,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "TbKNm4BmyX8",
+      "title": "ア・カ行 トワ様歌リスト1/4 本配信へのリンク【トワイライヴ】【常闇トワ】【ホロライブ】【CUTOWA】",
+      "channel_name": "some",
+      "published_at": null,
+      "duration_seconds": 164,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "U4tIg-hgbSI",
+      "title": "A~Z トワ様歌リスト4/4 本配信へのリンク【トワイライヴ】【常闇トワ】【ホロライブ】【CUTOWA】",
+      "channel_name": "some",
+      "published_at": null,
+      "duration_seconds": 161,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ZxMQEDtsl6I",
+      "title": "Towa song list 4/4 S~Z    Link to original stream 【常闇トワ】【ホロライブ】【CUTOWA】【hololive】【Tokoyami Towa】",
+      "channel_name": "some",
+      "published_at": null,
+      "duration_seconds": 161,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ajHRbBxg2RM",
+      "title": "Towa song list 2/4 G~L    Link to original stream 【常闇トワ】【ホロライブ】【CUTOWA】【hololive】【Tokoyami Towa】",
+      "channel_name": "some",
+      "published_at": null,
+      "duration_seconds": 101,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "i11G8eIxiYM",
+      "title": "サ~ナ行 トワ様歌リスト2/4 本配信へのリンク【トワイライヴ】【常闇トワ】【ホロライブ】【CUTOWA】",
+      "channel_name": "some",
+      "published_at": null,
+      "duration_seconds": 101,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "kGn91jr9MJY",
+      "title": "Towa song list 3/4  M~R    Link to original stream【常闇トワ】【ホロライブ】【CUTOWA】【hololive】【Tokoyami Towa】",
+      "channel_name": "some",
+      "published_at": null,
+      "duration_seconds": 85,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "5c-0vOIMzzk",
       "title": "トワ様「んな… んなんな… …!!」",

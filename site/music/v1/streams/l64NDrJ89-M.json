@@ -229,37 +229,11 @@
           "needs_gemini_match": false
         },
         {
-          "clip_video_id": "E4i2tHLeXoo",
-          "title": "Singing Chloe is a DIFFERENT Person「HoloLive/EngSub」",
-          "channel_name": "Jihuu Translation.",
-          "published_at": null,
-          "duration_seconds": 74,
-          "source_start_seconds": 2696,
-          "attach_type": "track",
-          "track_index": 7,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
           "clip_video_id": "InWOmIIEMxk",
           "title": "ビビデバ - 星街すいせい【沙花叉クロヱ】【歌回中文翻譯】",
           "channel_name": "Fir3k0",
           "published_at": null,
           "duration_seconds": 165,
-          "source_start_seconds": 2696,
-          "attach_type": "track",
-          "track_index": 7,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "cvvJIXqQPjQ",
-          "title": "歌うときとトークの時で声質のギャップがすごい【沙花叉クロヱ/さかまたクロエ/切り抜き/ホロライブ/hololive/holoX】",
-          "channel_name": "切り抜きするか【雨海ルカ切り抜き】",
-          "published_at": null,
-          "duration_seconds": 46,
           "source_start_seconds": 2696,
           "attach_type": "track",
           "track_index": 7,
@@ -545,6 +519,32 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "E4i2tHLeXoo",
+      "title": "Singing Chloe is a DIFFERENT Person「HoloLive/EngSub」",
+      "channel_name": "Jihuu Translation.",
+      "published_at": null,
+      "duration_seconds": 74,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "cvvJIXqQPjQ",
+      "title": "歌うときとトークの時で声質のギャップがすごい【沙花叉クロヱ/さかまたクロエ/切り抜き/ホロライブ/hololive/holoX】",
+      "channel_name": "切り抜きするか【雨海ルカ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 46,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "9F9SfoqTeUY",
       "title": "こよクロで\"bling-bang-bang-born\"ならぬ\"purin-purin-bang-born\" #hololive #ホロライブ切り抜き #博衣こより #沙花叉クロヱ #ssholox",

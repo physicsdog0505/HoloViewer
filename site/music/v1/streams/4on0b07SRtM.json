@@ -35,21 +35,7 @@
         "Shirogane Noel"
       ],
       "version_note": "開場直接開唱，未設前置雜談",
-      "clips": [
-        {
-          "clip_video_id": "yOMC8-ZHS7c",
-          "title": "是偶像的諾艾爾嗎?【Hololive中文精華】【白銀ノエル/ホロライブ切り抜き】#vtuber #hololive #shorts",
-          "channel_name": "陽馬 〈ヨウマ〉",
-          "published_at": null,
-          "duration_seconds": 42,
-          "source_start_seconds": 2,
-          "attach_type": "track",
-          "track_index": 1,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 2,
@@ -254,7 +240,21 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "yOMC8-ZHS7c",
+      "title": "是偶像的諾艾爾嗎?【Hololive中文精華】【白銀ノエル/ホロライブ切り抜き】#vtuber #hololive #shorts",
+      "channel_name": "陽馬 〈ヨウマ〉",
+      "published_at": null,
+      "duration_seconds": 42,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "4on0b07SRtM",
   "source_generated_at": ""
 }

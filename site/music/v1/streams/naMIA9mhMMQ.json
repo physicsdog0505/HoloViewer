@@ -94,19 +94,6 @@
           "talk_index": null,
           "match_method": "title_alias_match",
           "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "zLJdGLYPxck",
-          "title": "【夏色まつり】本名陽子『カントリーロード』【歌枠/中日字幕】【夏色祭】",
-          "channel_name": "Claudia Li [Holo翻譯站]",
-          "published_at": null,
-          "duration_seconds": 188,
-          "source_start_seconds": 1544,
-          "attach_type": "track",
-          "track_index": 3,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
         }
       ]
     },
@@ -240,6 +227,19 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "zLJdGLYPxck",
+      "title": "【夏色まつり】本名陽子『カントリーロード』【歌枠/中日字幕】【夏色祭】",
+      "channel_name": "Claudia Li [Holo翻譯站]",
+      "published_at": null,
+      "duration_seconds": 188,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "4u4Jc1Tn4ns",
       "title": "【夏色まつり/夏色祭】你想被馬自立用本音罵笨蛋嗎?【Hololive精華/中日字幕】",

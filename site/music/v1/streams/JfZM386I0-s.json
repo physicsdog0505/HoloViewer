@@ -195,47 +195,7 @@
         "Hakos Baelz"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "Acs2QRSgbsI",
-          "title": "【Hakos Baelz】Bae的情人節之吻!有這個誰還需要女朋友?【vtuber中文翻譯】",
-          "channel_name": "無情烤肉中心",
-          "published_at": null,
-          "duration_seconds": 101,
-          "source_start_seconds": 6816,
-          "attach_type": "track",
-          "track_index": 11,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "hz7A6oSTthA",
-          "title": "【Hakos Baelz】只有今天限定!傲嬌鼠的情人節KISS大放送!【HololiveEN中文翻譯】",
-          "channel_name": "Kayama-混沌老鼠的烤起司攤 Bae’s Cheese Vendor",
-          "published_at": null,
-          "duration_seconds": 141,
-          "source_start_seconds": 6816,
-          "attach_type": "track",
-          "track_index": 11,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "zIqH2ER9woc",
-          "title": "勞贖這次火力全開啦!甜度爆表的情人節!【Hakos Baelz】【hololive-EN】【中英字幕】",
-          "channel_name": "DD烤肉MAN",
-          "published_at": null,
-          "duration_seconds": 124,
-          "source_start_seconds": 6816,
-          "attach_type": "track",
-          "track_index": 11,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 12,
@@ -361,6 +321,45 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "Acs2QRSgbsI",
+      "title": "【Hakos Baelz】Bae的情人節之吻!有這個誰還需要女朋友?【vtuber中文翻譯】",
+      "channel_name": "無情烤肉中心",
+      "published_at": null,
+      "duration_seconds": 101,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "hz7A6oSTthA",
+      "title": "【Hakos Baelz】只有今天限定!傲嬌鼠的情人節KISS大放送!【HololiveEN中文翻譯】",
+      "channel_name": "Kayama-混沌老鼠的烤起司攤 Bae’s Cheese Vendor",
+      "published_at": null,
+      "duration_seconds": 141,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "zIqH2ER9woc",
+      "title": "勞贖這次火力全開啦!甜度爆表的情人節!【Hakos Baelz】【hololive-EN】【中英字幕】",
+      "channel_name": "DD烤肉MAN",
+      "published_at": null,
+      "duration_seconds": 124,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "1c34BB6znug",
       "title": "땃쥐가 귀여워서 미안해...",

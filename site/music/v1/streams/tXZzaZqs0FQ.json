@@ -67,34 +67,7 @@
         "Akai Haato"
       ],
       "version_note": "慢速實驗編曲（途中中斷）",
-      "clips": [
-        {
-          "clip_video_id": "9mHYS2Bj6hg",
-          "title": "【ホロメン関係性】わためを巡る恋敵・ししろんに対抗したいが､『赤井はあと』と『はあちゃま』の狭間で葛藤するはあちゃま【ホロライブ切り抜き/はあちゃま/赤井はあと/角巻わため/獅白ぼたん/ししわた】",
-          "channel_name": "【ホロライブ切り抜きch】🐧ペンギン",
-          "published_at": null,
-          "duration_seconds": 297,
-          "source_start_seconds": 1216,
-          "attach_type": "track",
-          "track_index": 3,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "F5_JmZP5Ius",
-          "title": "動画だけ見るとみこちがゲスに見えて、赤井はあとが真人間に見えます【ホロライブ切り抜き/赤井はあと/さくらみこ/博衣こより/みっこよ】",
-          "channel_name": "ホロライブ切り抜きch / V沼のシュバ元",
-          "published_at": null,
-          "duration_seconds": 135,
-          "source_start_seconds": 1216,
-          "attach_type": "track",
-          "track_index": 3,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 4,
@@ -180,6 +153,32 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "9mHYS2Bj6hg",
+      "title": "【ホロメン関係性】わためを巡る恋敵・ししろんに対抗したいが､『赤井はあと』と『はあちゃま』の狭間で葛藤するはあちゃま【ホロライブ切り抜き/はあちゃま/赤井はあと/角巻わため/獅白ぼたん/ししわた】",
+      "channel_name": "【ホロライブ切り抜きch】🐧ペンギン",
+      "published_at": null,
+      "duration_seconds": 297,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "F5_JmZP5Ius",
+      "title": "動画だけ見るとみこちがゲスに見えて、赤井はあとが真人間に見えます【ホロライブ切り抜き/赤井はあと/さくらみこ/博衣こより/みっこよ】",
+      "channel_name": "ホロライブ切り抜きch / V沼のシュバ元",
+      "published_at": null,
+      "duration_seconds": 135,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "fzBLHHrbE7o",
       "title": "𝐒𝐄𝐍𝐒𝐄𝐈, 𝐘𝐎𝐔'𝐑𝐄 𝐀 𝐏𝐈𝐆 𝐓𝐎𝐎?!",

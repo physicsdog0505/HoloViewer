@@ -80,19 +80,6 @@
           "talk_index": null,
           "match_method": "title_alias_match",
           "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "2TY5AUnXx1I",
-          "title": "難得約會居然還要照顧野孩子Kobo...  對啦 我今年五歲!  中文字幕【Hololive ID Moona Hoshinova/Kobo Kanaeru/Kaela Kovalskia】",
-          "channel_name": "【兔月露璐的秘密音樂盒】",
-          "published_at": null,
-          "duration_seconds": 104,
-          "source_start_seconds": 1113,
-          "attach_type": "track",
-          "track_index": 3,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
         }
       ]
     },
@@ -536,6 +523,19 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "2TY5AUnXx1I",
+      "title": "難得約會居然還要照顧野孩子Kobo...  對啦 我今年五歲!  中文字幕【Hololive ID Moona Hoshinova/Kobo Kanaeru/Kaela Kovalskia】",
+      "channel_name": "【兔月露璐的秘密音樂盒】",
+      "published_at": null,
+      "duration_seconds": 104,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "DYUDpQU5brg",
       "title": "Moona唱《unravel》- TK from 凛として時雨(東京喰種OP | 中日羅字幕)【Hololive中文 | Moona Hoshinova】",

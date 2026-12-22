@@ -138,21 +138,7 @@
         "音乃瀬奏"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "fnRAvc2raGI",
-          "title": "【歌詞付き】ソワレ(soiree)・星街すいせい(HoshimachiSuisei)【音乃瀬奏/歌枠(2024/7/7)】",
-          "channel_name": "hololive Singing Stream Clipping",
-          "published_at": null,
-          "duration_seconds": 229,
-          "source_start_seconds": 1257,
-          "attach_type": "track",
-          "track_index": 4,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 5,
@@ -250,6 +236,19 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "fnRAvc2raGI",
+      "title": "【歌詞付き】ソワレ(soiree)・星街すいせい(HoshimachiSuisei)【音乃瀬奏/歌枠(2024/7/7)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 229,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "sLOsFuemm8U",
       "title": "【1時間耐久 / 作業用BGM】音乃瀬奏の歌枠メドレー Vol.3【ホロライブ】",

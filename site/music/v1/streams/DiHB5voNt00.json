@@ -41,47 +41,7 @@
         "Todoroki Hajime"
       ],
       "version_note": "初披露",
-      "clips": [
-        {
-          "clip_video_id": "Cg7Yv69xveo",
-          "title": "笑いから始まったReGLOSS新曲のカラオケ 終始動きまくったはじめ番長【ホロライブ切り抜き/一条莉々華/音乃瀬奏/儒烏風亭らでん/轟はじめ】",
-          "channel_name": "ばんきちゃ【ホロライブ 轟はじめ切り抜き】",
-          "published_at": null,
-          "duration_seconds": 288,
-          "source_start_seconds": 123,
-          "attach_type": "track",
-          "track_index": 1,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "Kb-ty0EOJK4",
-          "title": "笑いから始まったReGLOSS新曲のカラオケ 終始動きまくったはじめ番長【ホロライブ切り抜き/一条莉々華/音乃瀬奏/儒烏風亭らでん/轟はじめ】",
-          "channel_name": "ばんきちゃ【ホロライブ 轟はじめ切り抜き】",
-          "published_at": null,
-          "duration_seconds": 339,
-          "source_start_seconds": 123,
-          "attach_type": "track",
-          "track_index": 1,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "e-LpbXrHcPc",
-          "title": "ririka's thoughts on ReGLOSS' 2nd anniversary【hololive/Ichijou Ririka】",
-          "channel_name": "little ghost",
-          "published_at": null,
-          "duration_seconds": 433,
-          "source_start_seconds": 123,
-          "attach_type": "track",
-          "track_index": 1,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 2,
@@ -325,7 +285,47 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "Cg7Yv69xveo",
+      "title": "笑いから始まったReGLOSS新曲のカラオケ 終始動きまくったはじめ番長【ホロライブ切り抜き/一条莉々華/音乃瀬奏/儒烏風亭らでん/轟はじめ】",
+      "channel_name": "ばんきちゃ【ホロライブ 轟はじめ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 288,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Kb-ty0EOJK4",
+      "title": "笑いから始まったReGLOSS新曲のカラオケ 終始動きまくったはじめ番長【ホロライブ切り抜き/一条莉々華/音乃瀬奏/儒烏風亭らでん/轟はじめ】",
+      "channel_name": "ばんきちゃ【ホロライブ 轟はじめ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 339,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "e-LpbXrHcPc",
+      "title": "ririka's thoughts on ReGLOSS' 2nd anniversary【hololive/Ichijou Ririka】",
+      "channel_name": "little ghost",
+      "published_at": null,
+      "duration_seconds": 433,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "DiHB5voNt00",
   "source_generated_at": ""
 }

@@ -91,21 +91,7 @@
         "Tokino Sora"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "ACTsaDx2al8",
-          "title": "【ホロライブ切り抜き】カリオペの誕生日ライブでEN勢の食のこだわりを知るそらちゃんまとめ【ときのそら/森カリオペ/ネリッサ・レイブンクロフト】",
-          "channel_name": "クロミドリ",
-          "published_at": null,
-          "duration_seconds": 534,
-          "source_start_seconds": 1055,
-          "attach_type": "track",
-          "track_index": 4,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 5,
@@ -122,7 +108,21 @@
         "Tokino Sora"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "ACTsaDx2al8",
+          "title": "【ホロライブ切り抜き】カリオペの誕生日ライブでEN勢の食のこだわりを知るそらちゃんまとめ【ときのそら/森カリオペ/ネリッサ・レイブンクロフト】",
+          "channel_name": "クロミドリ",
+          "published_at": null,
+          "duration_seconds": 534,
+          "source_start_seconds": 1391,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 6,

@@ -129,21 +129,7 @@
         "不知火フレア"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "zOwrNWYZArk",
-          "title": "【ENG Sub】You've NEVER seen Flare like THIS - GTA V Exposes another Holomember's DARK SIDE【Hololive】",
-          "channel_name": "holoyume - ホロ夢",
-          "published_at": null,
-          "duration_seconds": 623,
-          "source_start_seconds": 1778,
-          "attach_type": "track",
-          "track_index": 6,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 7,
@@ -251,6 +237,19 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "zOwrNWYZArk",
+      "title": "【ENG Sub】You've NEVER seen Flare like THIS - GTA V Exposes another Holomember's DARK SIDE【Hololive】",
+      "channel_name": "holoyume - ホロ夢",
+      "published_at": null,
+      "duration_seconds": 623,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "5HLu5HUDoAs",
       "title": "【ENG Sub】Flare Cute and Funny Moments GTA V【Hololive】",

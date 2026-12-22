@@ -655,21 +655,7 @@
         "Shirogane Noel"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "1R7fVdxSOoE",
-          "title": "【9/12】ホロライブの昨日の見所まとめてみました【角巻わため・白銀ノエル・大空スバル・ロボ子・兎田ぺこら・宝鐘マリン・潤羽るしあ・桃鈴ねね・角巻わため・不知火フレア・紫咲シオン/ホロライブ切り抜き】",
-          "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
-          "published_at": null,
-          "duration_seconds": 646,
-          "source_start_seconds": 15147,
-          "attach_type": "track",
-          "track_index": 38,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     }
   ],
   "talk_chapters": [
@@ -691,6 +677,19 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "1R7fVdxSOoE",
+      "title": "【9/12】ホロライブの昨日の見所まとめてみました【角巻わため・白銀ノエル・大空スバル・ロボ子・兎田ぺこら・宝鐘マリン・潤羽るしあ・桃鈴ねね・角巻わため・不知火フレア・紫咲シオン/ホロライブ切り抜き】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 646,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "-dnvT3TCq0c",
       "title": "【BLEACH 千年血戦篇放送記念】懐かしのブリーチメドレー朗読調で歌ってみたまとめ【ホロライブ 切り抜き 白銀ノエル アスタリスク アフターダーク Roling star マイペース 少女S】",

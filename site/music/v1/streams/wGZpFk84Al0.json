@@ -195,21 +195,7 @@
         "ラプラス・ダークネス"
       ],
       "version_note": "1番のみ",
-      "clips": [
-        {
-          "clip_video_id": "dJ983Ax0aQU",
-          "title": "可愛的總帥說中文 我很開心 謝謝 | 喝了放置兩星期的飲料而肚痛的總帥 在不能抱怨SC與想吐槽的心情反覆橫跳www 拉普醬?拉普大人吶! 【拉普拉斯 hololive 中文精華】",
-          "channel_name": "YESYMD【Vtuber剪輯頻道與烤肉精華】",
-          "published_at": null,
-          "duration_seconds": 308,
-          "source_start_seconds": 3120,
-          "attach_type": "track",
-          "track_index": 11,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 12,
@@ -302,7 +288,21 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "dJ983Ax0aQU",
+      "title": "可愛的總帥說中文 我很開心 謝謝 | 喝了放置兩星期的飲料而肚痛的總帥 在不能抱怨SC與想吐槽的心情反覆橫跳www 拉普醬?拉普大人吶! 【拉普拉斯 hololive 中文精華】",
+      "channel_name": "YESYMD【Vtuber剪輯頻道與烤肉精華】",
+      "published_at": null,
+      "duration_seconds": 308,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "wGZpFk84Al0",
   "source_generated_at": ""
 }

@@ -117,19 +117,6 @@
       "version_note": null,
       "clips": [
         {
-          "clip_video_id": "J-NMQHNOcgc",
-          "title": "Nene來替大家發聲!?希望未來不要再有其他人受到職業傷害!【桃鈴ねね / hololive 】【Vtuber遜炮中翻】",
-          "channel_name": "NENE社長の遜炮事務所Δ_所長",
-          "published_at": null,
-          "duration_seconds": 354,
-          "source_start_seconds": 2384,
-          "attach_type": "track",
-          "track_index": 6,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
           "clip_video_id": "hn57hRsjj4o",
           "title": "[ENG SUB] すいちゃんの応援をもらってカバーした話をするねねち The story behind the BIBIDIBA cover. 【桃鈴ねね/星街すいせい/ホロライブ/切り抜き】",
           "channel_name": "ホロライブをひとつまみ【holo clips】",
@@ -396,6 +383,19 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "J-NMQHNOcgc",
+      "title": "Nene來替大家發聲!?希望未來不要再有其他人受到職業傷害!【桃鈴ねね / hololive 】【Vtuber遜炮中翻】",
+      "channel_name": "NENE社長の遜炮事務所Δ_所長",
+      "published_at": null,
+      "duration_seconds": 354,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "-9URlkCE1Zw",
       "title": "【#雪花ラミィ】脳内メーカー事故・元気に返事するラミィさん【切り抜き】",

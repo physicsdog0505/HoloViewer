@@ -61,86 +61,7 @@
         "Tsunomaki Watame"
       ],
       "version_note": "與不知火フレア、角巻わため合唱",
-      "clips": [
-        {
-          "clip_video_id": "5Xl0f69stq4",
-          "title": "【歴史が動いた】もうシナジーがないとは言わせない 「新生・ババドナ」が爆誕したサクラ大戦コラボ【ホロライブ切り抜き/大空スバル/宝鐘マリン】",
-          "channel_name": "大空どうでしょう",
-          "published_at": null,
-          "duration_seconds": 910,
-          "source_start_seconds": 529,
-          "attach_type": "track",
-          "track_index": 2,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "FbmKs_bJ8tQ",
-          "title": "【記念MAD/4th fes】ホロライブが好きな全ての人へ【空色デイズ/大空スバル】",
-          "channel_name": "VTuber速報",
-          "published_at": null,
-          "duration_seconds": 261,
-          "source_start_seconds": 529,
-          "attach_type": "track",
-          "track_index": 2,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "l5w4lbPOqSc",
-          "title": "歴史的和解を果たすババドナ【#ホロライブ/#切り抜き/#きりぬきスバル/#わかるマリン】宝鐘マリン 大空スバル",
-          "channel_name": "ホロロ【ホロライブ切り抜きチャンネル】",
-          "published_at": null,
-          "duration_seconds": 264,
-          "source_start_seconds": 529,
-          "attach_type": "track",
-          "track_index": 2,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "pngxbwcCHGE",
-          "title": "ミオしゃの小足【ホロライブ切り抜き】#shorts",
-          "channel_name": "ホロライブ切り抜き ホロキリ!",
-          "published_at": null,
-          "duration_seconds": 6,
-          "source_start_seconds": 529,
-          "attach_type": "track",
-          "track_index": 2,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "rLIqFmM8fG8",
-          "title": "最高にカワイイこよりウィンク【博衣こより/hakuikoyori/ホロライブ/切り抜き】#shorts",
-          "channel_name": "ホロライブ切り抜き【hololive cutout】",
-          "published_at": null,
-          "duration_seconds": 6,
-          "source_start_seconds": 529,
-          "attach_type": "track",
-          "track_index": 2,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "vPTmf_7Hkmc",
-          "title": "笑ってはいけないホロライブ【ホロライブ切り抜き】#shorts",
-          "channel_name": "ホロライブ切り抜き ホロキリ!",
-          "published_at": null,
-          "duration_seconds": 16,
-          "source_start_seconds": 529,
-          "attach_type": "track",
-          "track_index": 2,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 3,
@@ -320,6 +241,84 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "5Xl0f69stq4",
+      "title": "【歴史が動いた】もうシナジーがないとは言わせない 「新生・ババドナ」が爆誕したサクラ大戦コラボ【ホロライブ切り抜き/大空スバル/宝鐘マリン】",
+      "channel_name": "大空どうでしょう",
+      "published_at": null,
+      "duration_seconds": 910,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "FbmKs_bJ8tQ",
+      "title": "【記念MAD/4th fes】ホロライブが好きな全ての人へ【空色デイズ/大空スバル】",
+      "channel_name": "VTuber速報",
+      "published_at": null,
+      "duration_seconds": 261,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "l5w4lbPOqSc",
+      "title": "歴史的和解を果たすババドナ【#ホロライブ/#切り抜き/#きりぬきスバル/#わかるマリン】宝鐘マリン 大空スバル",
+      "channel_name": "ホロロ【ホロライブ切り抜きチャンネル】",
+      "published_at": null,
+      "duration_seconds": 264,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "pngxbwcCHGE",
+      "title": "ミオしゃの小足【ホロライブ切り抜き】#shorts",
+      "channel_name": "ホロライブ切り抜き ホロキリ!",
+      "published_at": null,
+      "duration_seconds": 6,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "rLIqFmM8fG8",
+      "title": "最高にカワイイこよりウィンク【博衣こより/hakuikoyori/ホロライブ/切り抜き】#shorts",
+      "channel_name": "ホロライブ切り抜き【hololive cutout】",
+      "published_at": null,
+      "duration_seconds": 6,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "vPTmf_7Hkmc",
+      "title": "笑ってはいけないホロライブ【ホロライブ切り抜き】#shorts",
+      "channel_name": "ホロライブ切り抜き ホロキリ!",
+      "published_at": null,
+      "duration_seconds": 16,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "2MUf0yc4PPc",
       "title": "【mocopi】リングフィット中何故かミオしゃステップを踏み出すずのー!【博衣こより/切り抜き/ホロライブ/hololive 】",

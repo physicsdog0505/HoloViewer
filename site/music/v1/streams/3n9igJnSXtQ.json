@@ -207,21 +207,7 @@
         "Ninomae Ina'nis"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "ridZWpGWhEg",
-          "title": "𝗜𝗻𝗮 𝗶𝘀 𝗯𝗲𝗶𝗻𝗴 𝗴𝗼𝗼𝗳𝘆 𝘄𝗶𝘁𝗵 𝗲𝘃𝗲𝗿𝘆𝗼𝗻𝗲 𝗮𝗳𝘁𝗲𝗿 𝘁𝗵𝗲 𝟯𝗗 𝗹𝗶𝘃𝗲",
-          "channel_name": "Vaan Ch.",
-          "published_at": null,
-          "duration_seconds": 161,
-          "source_start_seconds": 2597,
-          "attach_type": "track",
-          "track_index": 10,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 11,
@@ -237,21 +223,7 @@
         "Ninomae Ina'nis"
       ],
       "version_note": "新原創曲首次公開演唱",
-      "clips": [
-        {
-          "clip_video_id": "rpzPWLC5l5E",
-          "title": "🎵 バグ 中日歌詞【Ninomae Ina'nis🐙 x Gawr Gura🔱 x 宝鐘マリン🏴‍☠️ x 桃鈴ねね🍑🥟 x 雪花ラミィ☃】【hololive中文】",
-          "channel_name": "咖哩歐趴糖",
-          "published_at": null,
-          "duration_seconds": 181,
-          "source_start_seconds": 2933,
-          "attach_type": "track",
-          "track_index": 11,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     }
   ],
   "talk_chapters": [
@@ -265,6 +237,32 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "ridZWpGWhEg",
+      "title": "𝗜𝗻𝗮 𝗶𝘀 𝗯𝗲𝗶𝗻𝗴 𝗴𝗼𝗼𝗳𝘆 𝘄𝗶𝘁𝗵 𝗲𝘃𝗲𝗿𝘆𝗼𝗻𝗲 𝗮𝗳𝘁𝗲𝗿 𝘁𝗵𝗲 𝟯𝗗 𝗹𝗶𝘃𝗲",
+      "channel_name": "Vaan Ch.",
+      "published_at": null,
+      "duration_seconds": 161,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "rpzPWLC5l5E",
+      "title": "🎵 バグ 中日歌詞【Ninomae Ina'nis🐙 x Gawr Gura🔱 x 宝鐘マリン🏴‍☠️ x 桃鈴ねね🍑🥟 x 雪花ラミィ☃】【hololive中文】",
+      "channel_name": "咖哩歐趴糖",
+      "published_at": null,
+      "duration_seconds": 181,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "-zzw875JTbY",
       "title": "Ina couldn't have done the 3D Live without Bae? 【Hololive EN】",

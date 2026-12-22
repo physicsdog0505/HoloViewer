@@ -126,21 +126,7 @@
         "Amane Kanata"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "dKFcKU2gCnU",
-          "title": "怪獣 - サカナクション【天音かなた】【歌回中文翻譯】",
-          "channel_name": "Fir3k0",
-          "published_at": null,
-          "duration_seconds": 260,
-          "source_start_seconds": 1857,
-          "attach_type": "track",
-          "track_index": 5,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 6,
@@ -172,34 +158,7 @@
         "Amane Kanata"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "2uRlexXdfvg",
-          "title": "Kanata Gives Kiara A Flying Kiss (Amane Kanata & Takanashi Kiara / Hololive) [Eng Subs]",
-          "channel_name": "Yura",
-          "published_at": null,
-          "duration_seconds": 83,
-          "source_start_seconds": 2834,
-          "attach_type": "track",
-          "track_index": 7,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "RQB1A4KTW80",
-          "title": "AZKi & Lamy Won't Let Kanata Escape (AZKi, Amane Kanata / Hololive) [Eng Subs]",
-          "channel_name": "Yura",
-          "published_at": null,
-          "duration_seconds": 266,
-          "source_start_seconds": 2834,
-          "attach_type": "track",
-          "track_index": 7,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     }
   ],
   "talk_chapters": [
@@ -277,6 +236,45 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "dKFcKU2gCnU",
+      "title": "怪獣 - サカナクション【天音かなた】【歌回中文翻譯】",
+      "channel_name": "Fir3k0",
+      "published_at": null,
+      "duration_seconds": 260,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "2uRlexXdfvg",
+      "title": "Kanata Gives Kiara A Flying Kiss (Amane Kanata & Takanashi Kiara / Hololive) [Eng Subs]",
+      "channel_name": "Yura",
+      "published_at": null,
+      "duration_seconds": 83,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "RQB1A4KTW80",
+      "title": "AZKi & Lamy Won't Let Kanata Escape (AZKi, Amane Kanata / Hololive) [Eng Subs]",
+      "channel_name": "Yura",
+      "published_at": null,
+      "duration_seconds": 266,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "u0hQOLx-Ia8",
       "title": "For Us This is The Day Kanata Sang Brilliantly and Wanted to Be Makima's Pig, For Kanata its Tuesday",

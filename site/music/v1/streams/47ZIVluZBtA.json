@@ -211,21 +211,7 @@
         "Rindo Chihaya"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "c3VGzf3rUrc",
-          "title": "對自己聲音沒自信的千速,被隊長莉歐娜大力稱讚給拯救了【輪堂千速】【Hololive中文翻譯】",
-          "channel_name": "瑪魯萊伊 Marulaiiyoo ch.",
-          "published_at": null,
-          "duration_seconds": 120,
-          "source_start_seconds": 4844,
-          "attach_type": "track",
-          "track_index": 12,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     }
   ],
   "talk_chapters": [
@@ -310,7 +296,21 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "c3VGzf3rUrc",
+      "title": "對自己聲音沒自信的千速,被隊長莉歐娜大力稱讚給拯救了【輪堂千速】【Hololive中文翻譯】",
+      "channel_name": "瑪魯萊伊 Marulaiiyoo ch.",
+      "published_at": null,
+      "duration_seconds": 120,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "47ZIVluZBtA",
   "source_generated_at": ""
 }

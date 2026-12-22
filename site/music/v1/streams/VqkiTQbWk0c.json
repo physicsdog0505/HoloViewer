@@ -149,21 +149,7 @@
         "Nerissa Ravencroft"
       ],
       "version_note": "安可原曲伴唱（因缺少純伴奏而搭配原曲合唱）",
-      "clips": [
-        {
-          "clip_video_id": "JGIPCH72I1s",
-          "title": "Bae將釋出新的全動畫MV!! 又繼續欠債沒錢了...【Hakos Baelz】【Nerissa Ravencroft】【Hololive 中文】",
-          "channel_name": "小恐龍烤肉屋【Vtuber中文精華】",
-          "published_at": null,
-          "duration_seconds": 101,
-          "source_start_seconds": 4497,
-          "attach_type": "track",
-          "track_index": 8,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     }
   ],
   "talk_chapters": [
@@ -193,6 +179,19 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "JGIPCH72I1s",
+      "title": "Bae將釋出新的全動畫MV!! 又繼續欠債沒錢了...【Hakos Baelz】【Nerissa Ravencroft】【Hololive 中文】",
+      "channel_name": "小恐龍烤肉屋【Vtuber中文精華】",
+      "published_at": null,
+      "duration_seconds": 101,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "3Xj-qaF3084",
       "title": "Nerissa也成為Ceci釣魚執法的受害者? Rissa向Bae解釋在CC的直播上到底發生什麼事w【Nerissa Baelz Cecilia】【Hololive EN】",

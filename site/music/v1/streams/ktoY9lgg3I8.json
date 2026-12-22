@@ -99,21 +99,7 @@
         "Ookami Mio"
       ],
       "version_note": "オリジナル曲",
-      "clips": [
-        {
-          "clip_video_id": "MnatTRVSC3E",
-          "title": "配慮のミオ【2025/02/06 #ホロライブ #大神ミオ #ホロライブ切り抜き】",
-          "channel_name": "ホロライブの森【ホロライブ切り抜き】",
-          "published_at": null,
-          "duration_seconds": 117,
-          "source_start_seconds": 2602,
-          "attach_type": "track",
-          "track_index": 5,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 6,
@@ -335,6 +321,19 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "MnatTRVSC3E",
+      "title": "配慮のミオ【2025/02/06 #ホロライブ #大神ミオ #ホロライブ切り抜き】",
+      "channel_name": "ホロライブの森【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 117,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "DHW80a5QqLs",
       "title": "【大神澪】療癒歌聲細膩歌詞感人旋律\"晩餐歌\"(雙字幕)♪【Hololive/ホロライブ/大神ミオ】 | 歌曲翻譯剪輯",

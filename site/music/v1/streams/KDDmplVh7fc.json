@@ -163,73 +163,7 @@
         "Tokoyami Towa"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "1aqAKmUnew8",
-          "title": "Startendがきっかけで好きになったリスナーの正直なコメントを読んだトワ様【常闇トワホロライブ切り抜き】",
-          "channel_name": "ほろこれ[ホロライブ切り抜き]",
-          "published_at": null,
-          "duration_seconds": 60,
-          "source_start_seconds": 3583,
-          "attach_type": "track",
-          "track_index": 9,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "61rLiJJHZrU",
-          "title": "【暈船現場】直播各種萌音真的...太可愛啦!【常闇トワ】【常闇永遠】【Vtuber中文翻譯】",
-          "channel_name": "タク-ふーみ專門店",
-          "published_at": null,
-          "duration_seconds": 64,
-          "source_start_seconds": 3583,
-          "attach_type": "track",
-          "track_index": 9,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "M-uyntUtAO8",
-          "title": "回線速度が80Mbpsが発覚し連鎖的に不幸に見舞われるトワ様w【常闇トワ ホロライブ切り抜き】",
-          "channel_name": "ホロライブジュース",
-          "published_at": null,
-          "duration_seconds": 111,
-          "source_start_seconds": 3583,
-          "attach_type": "track",
-          "track_index": 9,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "nTUBAd7jicQ",
-          "title": "Towa大人好可憐!電腦死機、歌單遺失,想處理的時候手還撞到了...很痛啊! 【hololive中文】 【Vtuber精華】【常闇トワ】【とこやみとわ】【常闇永遠】",
-          "channel_name": "角卷綿羊x赤井心豚牧場",
-          "published_at": null,
-          "duration_seconds": 133,
-          "source_start_seconds": 3583,
-          "attach_type": "track",
-          "track_index": 9,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "q0pg8fdr7ls",
-          "title": "久々のソロ配信なのに不運に見舞われ開幕からヘラってイヤイヤ期を迎える常闇トワ【ホロライブ切り抜き】",
-          "channel_name": "ホロライブ速報【切り抜きch】",
-          "published_at": null,
-          "duration_seconds": 209,
-          "source_start_seconds": 3583,
-          "attach_type": "track",
-          "track_index": 9,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     }
   ],
   "talk_chapters": [
@@ -251,6 +185,71 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "1aqAKmUnew8",
+      "title": "Startendがきっかけで好きになったリスナーの正直なコメントを読んだトワ様【常闇トワホロライブ切り抜き】",
+      "channel_name": "ほろこれ[ホロライブ切り抜き]",
+      "published_at": null,
+      "duration_seconds": 60,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "61rLiJJHZrU",
+      "title": "【暈船現場】直播各種萌音真的...太可愛啦!【常闇トワ】【常闇永遠】【Vtuber中文翻譯】",
+      "channel_name": "タク-ふーみ專門店",
+      "published_at": null,
+      "duration_seconds": 64,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "M-uyntUtAO8",
+      "title": "回線速度が80Mbpsが発覚し連鎖的に不幸に見舞われるトワ様w【常闇トワ ホロライブ切り抜き】",
+      "channel_name": "ホロライブジュース",
+      "published_at": null,
+      "duration_seconds": 111,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "nTUBAd7jicQ",
+      "title": "Towa大人好可憐!電腦死機、歌單遺失,想處理的時候手還撞到了...很痛啊! 【hololive中文】 【Vtuber精華】【常闇トワ】【とこやみとわ】【常闇永遠】",
+      "channel_name": "角卷綿羊x赤井心豚牧場",
+      "published_at": null,
+      "duration_seconds": 133,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "q0pg8fdr7ls",
+      "title": "久々のソロ配信なのに不運に見舞われ開幕からヘラってイヤイヤ期を迎える常闇トワ【ホロライブ切り抜き】",
+      "channel_name": "ホロライブ速報【切り抜きch】",
+      "published_at": null,
+      "duration_seconds": 209,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "1Q2z1GxNYLs",
       "title": "Towa Has Too Many Plushies",

@@ -131,21 +131,7 @@
         "猫又おかゆ"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "kx4PwUXALew",
-          "title": "【8月第3週】今週のホロライブセンシティブまとめ【2021年8月15日(日)〜8月21日(土)】",
-          "channel_name": "Vつべの助かる切り抜き",
-          "published_at": null,
-          "duration_seconds": 875,
-          "source_start_seconds": 3000,
-          "attach_type": "track",
-          "track_index": 7,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 8,
@@ -161,21 +147,7 @@
         "猫又おかゆ"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "VaWyaiS6W-Y",
-          "title": "對小學生全肯定的小粥【貓又小粥/猫又おかゆ】",
-          "channel_name": "ブルーバードグゥイ",
-          "published_at": null,
-          "duration_seconds": 82,
-          "source_start_seconds": 3350,
-          "attach_type": "track",
-          "track_index": 8,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     }
   ],
   "talk_chapters": [
@@ -197,6 +169,32 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "kx4PwUXALew",
+      "title": "【8月第3週】今週のホロライブセンシティブまとめ【2021年8月15日(日)〜8月21日(土)】",
+      "channel_name": "Vつべの助かる切り抜き",
+      "published_at": null,
+      "duration_seconds": 875,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "VaWyaiS6W-Y",
+      "title": "對小學生全肯定的小粥【貓又小粥/猫又おかゆ】",
+      "channel_name": "ブルーバードグゥイ",
+      "published_at": null,
+      "duration_seconds": 82,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "1BSH7T5aPvY",
       "title": "【紫咲詩音/紫咲シオン】3周年3D企劃及原創曲裏話【貓又小粥/猫又おかゆ】",

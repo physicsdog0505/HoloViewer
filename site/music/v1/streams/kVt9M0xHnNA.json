@@ -131,47 +131,7 @@
         "Todoroki Hajime"
       ],
       "version_note": "去年於「はじめの日」發表的個人原創曲，作為告知前壓軸曲完整演唱。",
-      "clips": [
-        {
-          "clip_video_id": "HlkhYq1II-c",
-          "title": "設定が出来ずに困り果てる轟はじめ【ホロライブ/轟はじめ/切り抜き】",
-          "channel_name": "V切り抜くにょ",
-          "published_at": null,
-          "duration_seconds": 42,
-          "source_start_seconds": 2247,
-          "attach_type": "track",
-          "track_index": 7,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "QyJfrOd3yLg",
-          "title": "設定が思い通りにいかない轟はじめ【ホロライブ/轟はじめ/切り抜き】 #shorts",
-          "channel_name": "V切り抜くにょ",
-          "published_at": null,
-          "duration_seconds": 41,
-          "source_start_seconds": 2247,
-          "attach_type": "track",
-          "track_index": 7,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "cU0dp5DgzJw",
-          "title": "【新曲MV Dunk公開】のはずが不憫すぎて終始可愛すぎるばんちょーww 【 #轟はじめ #ホロライブ #ホロライブ切り抜き #regloss 】",
-          "channel_name": "轟はじめ切り抜き【ろきじめ】",
-          "published_at": null,
-          "duration_seconds": 388,
-          "source_start_seconds": 2247,
-          "attach_type": "track",
-          "track_index": 7,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     }
   ],
   "talk_chapters": [
@@ -209,6 +169,45 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "HlkhYq1II-c",
+      "title": "設定が出来ずに困り果てる轟はじめ【ホロライブ/轟はじめ/切り抜き】",
+      "channel_name": "V切り抜くにょ",
+      "published_at": null,
+      "duration_seconds": 42,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "QyJfrOd3yLg",
+      "title": "設定が思い通りにいかない轟はじめ【ホロライブ/轟はじめ/切り抜き】 #shorts",
+      "channel_name": "V切り抜くにょ",
+      "published_at": null,
+      "duration_seconds": 41,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "cU0dp5DgzJw",
+      "title": "【新曲MV Dunk公開】のはずが不憫すぎて終始可愛すぎるばんちょーww 【 #轟はじめ #ホロライブ #ホロライブ切り抜き #regloss 】",
+      "channel_name": "轟はじめ切り抜き【ろきじめ】",
+      "published_at": null,
+      "duration_seconds": 388,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "h9GfWc5l6_Y",
       "title": "ねねちのギラファダンスのここ好きを語るばんちょー【ホロライブ切り抜き/轟はじめ】",

@@ -211,21 +211,7 @@
         "Tokoyami Towa"
       ],
       "version_note": "新原創曲初披露",
-      "clips": [
-        {
-          "clip_video_id": "H76HNH0S-vk",
-          "title": "永遠大人跳舞可愛的地方 #hololive #常闇トワ4周年記念LIVE",
-          "channel_name": "活著就是為了常闇永遠",
-          "published_at": null,
-          "duration_seconds": 46,
-          "source_start_seconds": 3039,
-          "attach_type": "track",
-          "track_index": 12,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     }
   ],
   "talk_chapters": [
@@ -263,6 +249,19 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "H76HNH0S-vk",
+      "title": "永遠大人跳舞可愛的地方 #hololive #常闇トワ4周年記念LIVE",
+      "channel_name": "活著就是為了常闇永遠",
+      "published_at": null,
+      "duration_seconds": 46,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "-KidXXsOhJY",
       "title": "Towas Deep Voice Is Something Else 🙏",

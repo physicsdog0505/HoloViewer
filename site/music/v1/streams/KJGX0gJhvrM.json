@@ -97,60 +97,7 @@
         "Tsunomaki Watame"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "3OF34fw6ItA",
-          "title": "How Subaru Dedicated Her 6th Fes Performance To Shion's Graduation (And Us)【Hololive / Eng Sub】",
-          "channel_name": "Shubarashii",
-          "published_at": null,
-          "duration_seconds": 549,
-          "source_start_seconds": 937,
-          "attach_type": "track",
-          "track_index": 4,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "9330npSjTBs",
-          "title": "【 #ホロ7DTDハード|Day8 】Miko桑用腦子過度會眉毛癢? 吹雪:要被寫進非公式Wiki了 開起演唱會的眾人 排隊是在這嗎?w【Hololive中文精華】【大神ミオ/さくらみこ/白上フブキ】",
-          "channel_name": "陽馬 〈ヨウマ〉",
-          "published_at": null,
-          "duration_seconds": 768,
-          "source_start_seconds": 937,
-          "attach_type": "track",
-          "track_index": 4,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "AnV5DYTPbZs",
-          "title": "許願池受害者+2! 認真許願後發現被騙而暴怒的35ww【角卷綿芽/櫻巫女/貓又小粥/白銀諾艾爾】【hololive中文】【Vtuber精華】",
-          "channel_name": "角卷Hippo",
-          "published_at": null,
-          "duration_seconds": 312,
-          "source_start_seconds": 937,
-          "attach_type": "track",
-          "track_index": 4,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "ArM97tUCtMY",
-          "title": "Su Being A Massive Fangirl After Watching Subaru's 3D LIVE【Hololive/FLOW GLOW/ENG SUB】",
-          "channel_name": "DomibabaTL",
-          "published_at": null,
-          "duration_seconds": 258,
-          "source_start_seconds": 937,
-          "attach_type": "track",
-          "track_index": 4,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 5,
@@ -326,6 +273,58 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "3OF34fw6ItA",
+      "title": "How Subaru Dedicated Her 6th Fes Performance To Shion's Graduation (And Us)【Hololive / Eng Sub】",
+      "channel_name": "Shubarashii",
+      "published_at": null,
+      "duration_seconds": 549,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "9330npSjTBs",
+      "title": "【 #ホロ7DTDハード|Day8 】Miko桑用腦子過度會眉毛癢? 吹雪:要被寫進非公式Wiki了 開起演唱會的眾人 排隊是在這嗎?w【Hololive中文精華】【大神ミオ/さくらみこ/白上フブキ】",
+      "channel_name": "陽馬 〈ヨウマ〉",
+      "published_at": null,
+      "duration_seconds": 768,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "AnV5DYTPbZs",
+      "title": "許願池受害者+2! 認真許願後發現被騙而暴怒的35ww【角卷綿芽/櫻巫女/貓又小粥/白銀諾艾爾】【hololive中文】【Vtuber精華】",
+      "channel_name": "角卷Hippo",
+      "published_at": null,
+      "duration_seconds": 312,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ArM97tUCtMY",
+      "title": "Su Being A Massive Fangirl After Watching Subaru's 3D LIVE【Hololive/FLOW GLOW/ENG SUB】",
+      "channel_name": "DomibabaTL",
+      "published_at": null,
+      "duration_seconds": 258,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "-48U5G4BmgE",
       "title": "君が飛び降りるのならば - Omoi【大空スバル/Oozora Subaru】【歌詞中文翻譯】",

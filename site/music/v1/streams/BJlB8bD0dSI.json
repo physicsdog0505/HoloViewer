@@ -177,21 +177,7 @@
         "Murasaki Shion"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "1Km39WNK6r8",
-          "title": "【3/19】ホロライブの昨日の見所まとめてみました【白銀ノエル・星街すいせい・猫又おかゆ・天音かなた・宝鐘マリン・大空スバル・雪花ラミィ・百鬼あやめ・紫咲シオン・角巻わため/ホロライブ切り抜き】",
-          "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
-          "published_at": null,
-          "duration_seconds": 805,
-          "source_start_seconds": 6143,
-          "attach_type": "track",
-          "track_index": 9,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     }
   ],
   "talk_chapters": [
@@ -221,6 +207,19 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "1Km39WNK6r8",
+      "title": "【3/19】ホロライブの昨日の見所まとめてみました【白銀ノエル・星街すいせい・猫又おかゆ・天音かなた・宝鐘マリン・大空スバル・雪花ラミィ・百鬼あやめ・紫咲シオン・角巻わため/ホロライブ切り抜き】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 805,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "0wLP7Rc47y0",
       "title": "世界で一番おいしい食べ物が決まった話【紫咲シオン/切り抜き】",

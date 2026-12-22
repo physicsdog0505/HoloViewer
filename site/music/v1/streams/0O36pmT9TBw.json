@@ -125,21 +125,7 @@
         "Otonose Kanade"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "4vlhKxyIGAQ",
-          "title": "【歌詞付き】Answer・幾田りら(Ikuta Lilas)【音乃瀬奏/歌枠(2024/5/5)】",
-          "channel_name": "hololive Singing Stream Clipping",
-          "published_at": null,
-          "duration_seconds": 241,
-          "source_start_seconds": 1522,
-          "attach_type": "track",
-          "track_index": 4,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 5,
@@ -156,19 +142,6 @@
       ],
       "version_note": null,
       "clips": [
-        {
-          "clip_video_id": "4KvwdQ0ESk8",
-          "title": "【ごめんね?】可愛すぎて繰り返し再生されている音乃瀬奏のごめんね【ホロライブ切り抜き/ReGLOSS/音乃瀬奏】#ホロライブ  #ホロライブ切り抜き #音乃瀬奏 #生音乃瀬 #shorts",
-          "channel_name": "リコーダー【音乃瀬奏切り抜きチャンネル】",
-          "published_at": null,
-          "duration_seconds": 4,
-          "source_start_seconds": 1835,
-          "attach_type": "track",
-          "track_index": 5,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
         {
           "clip_video_id": "FENSuJqwRs4",
           "title": "【歌詞付き】シンメトリー(Symmetry)・ReGLOSS【音乃瀬奏/歌枠(2024/5/5)】",
@@ -196,6 +169,32 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "4vlhKxyIGAQ",
+      "title": "【歌詞付き】Answer・幾田りら(Ikuta Lilas)【音乃瀬奏/歌枠(2024/5/5)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 241,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "4KvwdQ0ESk8",
+      "title": "【ごめんね?】可愛すぎて繰り返し再生されている音乃瀬奏のごめんね【ホロライブ切り抜き/ReGLOSS/音乃瀬奏】#ホロライブ  #ホロライブ切り抜き #音乃瀬奏 #生音乃瀬 #shorts",
+      "channel_name": "リコーダー【音乃瀬奏切り抜きチャンネル】",
+      "published_at": null,
+      "duration_seconds": 4,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "-s3AK2vQ9Yk",
       "title": "めちゃくちゃかわいい「ごめんね」【音乃瀬奏/ホロライブ切り抜き】",

@@ -35,60 +35,7 @@
         "Shirogane Noel"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "-DTzOu_79nA",
-          "title": "既完美又無敵的朗讀偶像【白銀ノエル / 白銀諾艾爾】",
-          "channel_name": "亥華です",
-          "published_at": null,
-          "duration_seconds": 60,
-          "source_start_seconds": 0,
-          "attach_type": "track",
-          "track_index": 1,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "37A5cJEcaBc",
-          "title": "【ENG SUB】Noel's impersonation of Coco Kaichou【hololiveJP / Shirogane Noel】",
-          "channel_name": "Hyper Kawaii Clips ♡",
-          "published_at": null,
-          "duration_seconds": 40,
-          "source_start_seconds": 0,
-          "attach_type": "track",
-          "track_index": 1,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "t1vq2kEaTHk",
-          "title": "【伝説】白銀ノエルの唯一無二すぎる爆笑朗読会まとめpart1【作業用BGM/ホロライブ/切り抜き】",
-          "channel_name": "あいらV【Vtuber切り抜き】",
-          "published_at": null,
-          "duration_seconds": 2827,
-          "source_start_seconds": 0,
-          "attach_type": "track",
-          "track_index": 1,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "vQpvRWIovTs",
-          "title": "【5/23】ホロライブの昨日の見所まとめてみました【白上フブキ・アキロゼ・星街すいせい・鷹嶺ルイ・白銀ノエル・大空スバル・角巻わため・ロボ子・兎田ぺこら・不知火フレア/ホロライブ切り抜き】",
-          "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
-          "published_at": null,
-          "duration_seconds": 1484,
-          "source_start_seconds": 0,
-          "attach_type": "track",
-          "track_index": 1,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 2,
@@ -294,6 +241,58 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "-DTzOu_79nA",
+      "title": "既完美又無敵的朗讀偶像【白銀ノエル / 白銀諾艾爾】",
+      "channel_name": "亥華です",
+      "published_at": null,
+      "duration_seconds": 60,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "37A5cJEcaBc",
+      "title": "【ENG SUB】Noel's impersonation of Coco Kaichou【hololiveJP / Shirogane Noel】",
+      "channel_name": "Hyper Kawaii Clips ♡",
+      "published_at": null,
+      "duration_seconds": 40,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "t1vq2kEaTHk",
+      "title": "【伝説】白銀ノエルの唯一無二すぎる爆笑朗読会まとめpart1【作業用BGM/ホロライブ/切り抜き】",
+      "channel_name": "あいらV【Vtuber切り抜き】",
+      "published_at": null,
+      "duration_seconds": 2827,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "vQpvRWIovTs",
+      "title": "【5/23】ホロライブの昨日の見所まとめてみました【白上フブキ・アキロゼ・星街すいせい・鷹嶺ルイ・白銀ノエル・大空スバル・角巻わため・ロボ子・兎田ぺこら・不知火フレア/ホロライブ切り抜き】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 1484,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "AXVBorokgng",
       "title": "【白銀諾艾爾】妳就是完美究極的朗讀偶像啊!!\"アイドル/YOASOBI\"我推的孩子主題曲(雙字幕)⚔【Hololive/ホロライブ/白銀ノエル】 | 歌曲翻譯剪輯",

@@ -39,21 +39,7 @@
         "Ookami Mio"
       ],
       "version_note": "アコースティックアレンジ",
-      "clips": [
-        {
-          "clip_video_id": "FTanno5yCaQ",
-          "title": "AZKi Happy To Be Youngest Sibling When With Mio & Aki (AZKi / Hololive) [Eng Subs]",
-          "channel_name": "Yura",
-          "published_at": null,
-          "duration_seconds": 260,
-          "source_start_seconds": 301,
-          "attach_type": "track",
-          "track_index": 1,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 2,
@@ -210,7 +196,21 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "FTanno5yCaQ",
+      "title": "AZKi Happy To Be Youngest Sibling When With Mio & Aki (AZKi / Hololive) [Eng Subs]",
+      "channel_name": "Yura",
+      "published_at": null,
+      "duration_seconds": 260,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "PlDgodRmrn0",
   "source_generated_at": ""
 }

@@ -99,21 +99,7 @@
         "Amane Kanata"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "uHRt0lr_bwY",
-          "title": "彼方的重大告知...卻被官方搶先發推特了...讓她感到難過....【天音彼方】【Vtuber精華】 【hololive中文】",
-          "channel_name": "角卷綿羊x赤井心豚牧場",
-          "published_at": null,
-          "duration_seconds": 109,
-          "source_start_seconds": 1582,
-          "attach_type": "track",
-          "track_index": 5,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     }
   ],
   "talk_chapters": [
@@ -134,7 +120,21 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "uHRt0lr_bwY",
+      "title": "彼方的重大告知...卻被官方搶先發推特了...讓她感到難過....【天音彼方】【Vtuber精華】 【hololive中文】",
+      "channel_name": "角卷綿羊x赤井心豚牧場",
+      "published_at": null,
+      "duration_seconds": 109,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "q4ufQoIUvPo",
   "source_generated_at": ""
 }

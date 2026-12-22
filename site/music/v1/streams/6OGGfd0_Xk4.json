@@ -99,21 +99,7 @@
         "Tokino Sora"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "J8p4WLalNuE",
-          "title": "面對YT的轉圈圈,空媽使出了把觀眾召喚回來的咒語!#hololive中文 #時乃空",
-          "channel_name": "羽月的行動烤肉攤",
-          "published_at": null,
-          "duration_seconds": 71,
-          "source_start_seconds": 2375,
-          "attach_type": "track",
-          "track_index": 5,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 6,
@@ -334,7 +320,21 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "J8p4WLalNuE",
+      "title": "面對YT的轉圈圈,空媽使出了把觀眾召喚回來的咒語!#hololive中文 #時乃空",
+      "channel_name": "羽月的行動烤肉攤",
+      "published_at": null,
+      "duration_seconds": 71,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "6OGGfd0_Xk4",
   "source_generated_at": ""
 }

@@ -69,21 +69,7 @@
         "Tokoyami Towa"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "kmpufic1ucc",
-          "title": "トワ様とレイネ歌枠中の雑談まとめ #towareine 【常闇トワ/PavoliaReine/トワ様/reine/ホロライブ】",
-          "channel_name": "tokotokoloveトワ様切り抜きch",
-          "published_at": null,
-          "duration_seconds": 217,
-          "source_start_seconds": 1201,
-          "attach_type": "track",
-          "track_index": 3,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 4,
@@ -220,6 +206,19 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "kmpufic1ucc",
+      "title": "トワ様とレイネ歌枠中の雑談まとめ #towareine 【常闇トワ/PavoliaReine/トワ様/reine/ホロライブ】",
+      "channel_name": "tokotokoloveトワ様切り抜きch",
+      "published_at": null,
+      "duration_seconds": 217,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "EkYKD_2ONNc",
       "title": "Reine趁TMT不注意時把臉埋進她的歐派裡…【Hololive中文 | Pavolia Reine | 常闇永遠】",

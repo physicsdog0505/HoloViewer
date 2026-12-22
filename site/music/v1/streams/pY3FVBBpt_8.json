@@ -237,19 +237,6 @@
           "talk_index": null,
           "match_method": "title_alias_match",
           "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "c-39AolvZNQ",
-          "title": "明明是兒子的生日,死神卻連一句話都不跟Kobo說…【Hololive中文 | Kobo Kanaeru | Mori Calliope | Takanashi Kiara】",
-          "channel_name": "東巴小熊與阿熊雙人烤肉組Little Kuma's Translations",
-          "published_at": null,
-          "duration_seconds": 83,
-          "source_start_seconds": 3634,
-          "attach_type": "track",
-          "track_index": 10,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
         }
       ]
     },
@@ -341,6 +328,19 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "c-39AolvZNQ",
+      "title": "明明是兒子的生日,死神卻連一句話都不跟Kobo說…【Hololive中文 | Kobo Kanaeru | Mori Calliope | Takanashi Kiara】",
+      "channel_name": "東巴小熊與阿熊雙人烤肉組Little Kuma's Translations",
+      "published_at": null,
+      "duration_seconds": 83,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "0Ct86KKkh7I",
       "title": "Kobo Failed To Censor Haachama's Booba On Her Birthday Stream【Hololive】",

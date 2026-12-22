@@ -227,37 +227,11 @@
       "version_note": "原創新曲首度公開演出",
       "clips": [
         {
-          "clip_video_id": "CUyhXtBI9YM",
-          "title": "【白上フブキ】FBKINGDOMPROLOGUE影片中文翻譯【2024生日祭/中文翻譯】",
-          "channel_name": "Fir3k0",
-          "published_at": null,
-          "duration_seconds": 206,
-          "source_start_seconds": 3799,
-          "attach_type": "track",
-          "track_index": 12,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
           "clip_video_id": "HrHCHJIfhSg",
           "title": "SUPERNOVA - 白上フブキ【白上吹雪/Shirakami Fubuki】【歌詞中文翻譯】",
           "channel_name": "Fir3k0",
           "published_at": null,
           "duration_seconds": 229,
-          "source_start_seconds": 3799,
-          "attach_type": "track",
-          "track_index": 12,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "px9B-tP8LMs",
-          "title": "Dr. FUBUKI Became Villain 【Shirakami Fubuki】",
-          "channel_name": "3FatRick",
-          "published_at": null,
-          "duration_seconds": 57,
           "source_start_seconds": 3799,
           "attach_type": "track",
           "track_index": 12,
@@ -319,6 +293,32 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "CUyhXtBI9YM",
+      "title": "【白上フブキ】FBKINGDOMPROLOGUE影片中文翻譯【2024生日祭/中文翻譯】",
+      "channel_name": "Fir3k0",
+      "published_at": null,
+      "duration_seconds": 206,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "px9B-tP8LMs",
+      "title": "Dr. FUBUKI Became Villain 【Shirakami Fubuki】",
+      "channel_name": "3FatRick",
+      "published_at": null,
+      "duration_seconds": 57,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "2LBteW0GG5E",
       "title": "Fubuki Might've Gotten 𝘽𝙐𝙁𝙁𝙀𝘿 a Little Too Much in Her New Outfit...【Hololive】",

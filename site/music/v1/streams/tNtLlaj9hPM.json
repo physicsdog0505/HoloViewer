@@ -675,73 +675,7 @@
         "Takane Lui"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "9gqDyIZUEw8",
-          "title": "【鷹嶺ルイ】男子トイレにルイ姉が?まさかの真相を告白!?【ホロライブ/切り抜き】",
-          "channel_name": "Lumi_AITuber",
-          "published_at": null,
-          "duration_seconds": 142,
-          "source_start_seconds": 16522,
-          "attach_type": "track",
-          "track_index": 41,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "AOYbNWKQe6Y",
-          "title": "EXPOの男子トイレにルイ姉(コスプレニキ)がいた件でツッコみまくるルイ姉【ホロライブ切り抜き/鷹嶺ルイ】",
-          "channel_name": "よぞら",
-          "published_at": null,
-          "duration_seconds": 183,
-          "source_start_seconds": 16522,
-          "attach_type": "track",
-          "track_index": 41,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "E1_ORyuYCI0",
-          "title": "耐久開始直後から順調にPONを重ねていくルイ姉w【ホロライブ切り抜き/鷹嶺ルイ】",
-          "channel_name": "切り抜きルイ姉ch【ホロライブ切り抜き】",
-          "published_at": null,
-          "duration_seconds": 192,
-          "source_start_seconds": 16522,
-          "attach_type": "track",
-          "track_index": 41,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "E3XTVPQIbGE",
-          "title": "【鷹嶺ルイ】男子トイレにルイ姉が?まさかの真相を告白!?【 #ホロライブ  / #切り抜き 】#vtuber #hololive #shorts",
-          "channel_name": "Lumi_AITuber",
-          "published_at": null,
-          "duration_seconds": 59,
-          "source_start_seconds": 16522,
-          "attach_type": "track",
-          "track_index": 41,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "LPhEHcu_Lv8",
-          "title": "【鷹嶺ルイ】男子トイレにルイ姉が?まさかの真相を告白!?【ホロライブ/切り抜き】",
-          "channel_name": "Lumi_AITuber",
-          "published_at": null,
-          "duration_seconds": 142,
-          "source_start_seconds": 16522,
-          "attach_type": "track",
-          "track_index": 41,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     }
   ],
   "talk_chapters": [
@@ -795,6 +729,71 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "9gqDyIZUEw8",
+      "title": "【鷹嶺ルイ】男子トイレにルイ姉が?まさかの真相を告白!?【ホロライブ/切り抜き】",
+      "channel_name": "Lumi_AITuber",
+      "published_at": null,
+      "duration_seconds": 142,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "AOYbNWKQe6Y",
+      "title": "EXPOの男子トイレにルイ姉(コスプレニキ)がいた件でツッコみまくるルイ姉【ホロライブ切り抜き/鷹嶺ルイ】",
+      "channel_name": "よぞら",
+      "published_at": null,
+      "duration_seconds": 183,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "E1_ORyuYCI0",
+      "title": "耐久開始直後から順調にPONを重ねていくルイ姉w【ホロライブ切り抜き/鷹嶺ルイ】",
+      "channel_name": "切り抜きルイ姉ch【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 192,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "E3XTVPQIbGE",
+      "title": "【鷹嶺ルイ】男子トイレにルイ姉が?まさかの真相を告白!?【 #ホロライブ  / #切り抜き 】#vtuber #hololive #shorts",
+      "channel_name": "Lumi_AITuber",
+      "published_at": null,
+      "duration_seconds": 59,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "LPhEHcu_Lv8",
+      "title": "【鷹嶺ルイ】男子トイレにルイ姉が?まさかの真相を告白!?【ホロライブ/切り抜き】",
+      "channel_name": "Lumi_AITuber",
+      "published_at": null,
+      "duration_seconds": 142,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "U1HEdAfU64I",
       "title": "61姐 恭喜70萬人達成  還有順便pon了一下 打翻水 忘了開殘響音效 又不小心誤按音效w  【鷹嶺琉衣/hololive】",

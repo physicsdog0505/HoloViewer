@@ -227,21 +227,7 @@
         "湊あくあ"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "rqeL8jeYjL0",
-          "title": "【中日雙字歌回剪輯/湊あくあ】 奏/スキマスイッチ",
-          "channel_name": "ケロベロス所属の魑魅魍魎",
-          "published_at": null,
-          "duration_seconds": 331,
-          "source_start_seconds": 6842,
-          "attach_type": "track",
-          "track_index": 13,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 14,
@@ -262,6 +248,19 @@
   ],
   "talk_chapters": [],
   "clips": [
+    {
+      "clip_video_id": "rqeL8jeYjL0",
+      "title": "【中日雙字歌回剪輯/湊あくあ】 奏/スキマスイッチ",
+      "channel_name": "ケロベロス所属の魑魅魍魎",
+      "published_at": null,
+      "duration_seconds": 331,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "--kWzm-jrGA",
       "title": "Aqua Got Traumatized Really Hard!!!!",

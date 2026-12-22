@@ -38,21 +38,7 @@
         "宝鐘マリン"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "BGg-vGv6xU0",
-          "title": "生誕ライブ振り返りでエモい裏話をしたり、ミオマリンの真実に気付くミオしゃw【大神ミオ ホロライブ/尾丸ポルカ/兎田ぺこら/白上フブキ/宝鐘マリン/AZKi 】",
-          "channel_name": "ホロの面白シーン集",
-          "published_at": null,
-          "duration_seconds": 601,
-          "source_start_seconds": 1650,
-          "attach_type": "track",
-          "track_index": 1,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 2,
@@ -101,6 +87,19 @@
   ],
   "talk_chapters": [],
   "clips": [
+    {
+      "clip_video_id": "BGg-vGv6xU0",
+      "title": "生誕ライブ振り返りでエモい裏話をしたり、ミオマリンの真実に気付くミオしゃw【大神ミオ ホロライブ/尾丸ポルカ/兎田ぺこら/白上フブキ/宝鐘マリン/AZKi 】",
+      "channel_name": "ホロの面白シーン集",
+      "published_at": null,
+      "duration_seconds": 601,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "hXqlEp7czAE",
       "title": "【歌詞付き】晴る(Haru)・ヨルシカ(yorushika)【大神ミオ/常闇トワ/3DLive(2024/8/20)】",

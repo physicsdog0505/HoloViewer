@@ -225,21 +225,7 @@
         "Inugami Korone"
       ],
       "version_note": "原創曲・Live 初披露",
-      "clips": [
-        {
-          "clip_video_id": "auCKMkj205E",
-          "title": "這位Koronesuki的手指應該還在吧?船長當面NTR沁音根本超勇w 【戌神ころね】【宝鐘マリン】【戌神沁音】【寶鐘瑪琳】【Hololive中文】【Vtuber精華】",
-          "channel_name": "社畜加班中",
-          "published_at": null,
-          "duration_seconds": 153,
-          "source_start_seconds": 3092,
-          "attach_type": "track",
-          "track_index": 11,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     }
   ],
   "talk_chapters": [
@@ -285,6 +271,19 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "auCKMkj205E",
+      "title": "這位Koronesuki的手指應該還在吧?船長當面NTR沁音根本超勇w 【戌神ころね】【宝鐘マリン】【戌神沁音】【寶鐘瑪琳】【Hololive中文】【Vtuber精華】",
+      "channel_name": "社畜加班中",
+      "published_at": null,
+      "duration_seconds": 153,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "02WXhNPXc0c",
       "title": "Miko & Korone Rapper outfit",

@@ -211,34 +211,7 @@
         "Shiranui Flare"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "Fj3jD0ccyZk",
-          "title": "【ホロライブ切り抜き】22年10月28日フレアちゃんVARK前夜祭歌枠セトリダイジェスト【不知火フレア】",
-          "channel_name": "ERAN",
-          "published_at": null,
-          "duration_seconds": 128,
-          "source_start_seconds": 3780,
-          "attach_type": "track",
-          "track_index": 12,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "OvH9C18fNbY",
-          "title": "【不知火フレア】100万人目前!!この配信・この歌。見たこと聞いたことある?おススメをご紹介!!!まだ登録してない人がいるなら今すぐ登録にいこう♪【エルフレンド】",
-          "channel_name": "みんなで楽しむホロライブ切り抜きch",
-          "published_at": null,
-          "duration_seconds": 392,
-          "source_start_seconds": 3780,
-          "attach_type": "track",
-          "track_index": 12,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     }
   ],
   "talk_chapters": [
@@ -283,7 +256,34 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "Fj3jD0ccyZk",
+      "title": "【ホロライブ切り抜き】22年10月28日フレアちゃんVARK前夜祭歌枠セトリダイジェスト【不知火フレア】",
+      "channel_name": "ERAN",
+      "published_at": null,
+      "duration_seconds": 128,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "OvH9C18fNbY",
+      "title": "【不知火フレア】100万人目前!!この配信・この歌。見たこと聞いたことある?おススメをご紹介!!!まだ登録してない人がいるなら今すぐ登録にいこう♪【エルフレンド】",
+      "channel_name": "みんなで楽しむホロライブ切り抜きch",
+      "published_at": null,
+      "duration_seconds": 392,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "ZHsOa2Jk3q8",
   "source_generated_at": ""
 }

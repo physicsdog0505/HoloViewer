@@ -163,47 +163,7 @@
         "Sakura Miko"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "CkuvJj5ubKI",
-          "title": "Vampire Survivorsの成績でリスナーにマウントを取るさくらみこ",
-          "channel_name": "きりぬきまる",
-          "published_at": null,
-          "duration_seconds": 138,
-          "source_start_seconds": 2688,
-          "attach_type": "track",
-          "track_index": 9,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "NBWJgVu8eBo",
-          "title": "線上玩一條蟲,線下玩一條龍!35默默全破了吸血鬼倖存者【さくらみこ / 櫻巫女】",
-          "channel_name": "花心大叔的Holo廚房",
-          "published_at": null,
-          "duration_seconds": 134,
-          "source_start_seconds": 2688,
-          "attach_type": "track",
-          "track_index": 9,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "p9CGVdz8T0o",
-          "title": "Miko看見真情流露的35P,最後卻發現説的不是自己【櫻巫女/さくらみこ】",
-          "channel_name": "白色可頌烤肉MAN",
-          "published_at": null,
-          "duration_seconds": 62,
-          "source_start_seconds": 2688,
-          "attach_type": "track",
-          "track_index": 9,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 10,
@@ -313,6 +273,45 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "CkuvJj5ubKI",
+      "title": "Vampire Survivorsの成績でリスナーにマウントを取るさくらみこ",
+      "channel_name": "きりぬきまる",
+      "published_at": null,
+      "duration_seconds": 138,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "NBWJgVu8eBo",
+      "title": "線上玩一條蟲,線下玩一條龍!35默默全破了吸血鬼倖存者【さくらみこ / 櫻巫女】",
+      "channel_name": "花心大叔的Holo廚房",
+      "published_at": null,
+      "duration_seconds": 134,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "p9CGVdz8T0o",
+      "title": "Miko看見真情流露的35P,最後卻發現説的不是自己【櫻巫女/さくらみこ】",
+      "channel_name": "白色可頌烤肉MAN",
+      "published_at": null,
+      "duration_seconds": 62,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "1PgaDrUdV50",
       "title": "妹チとお母たんから手作りの生チョコと桜クッキーと手紙が送られてきたさくらみこ【ホロライブ切り抜き】",

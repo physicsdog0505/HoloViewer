@@ -147,50 +147,11 @@
       "version_note": null,
       "clips": [
         {
-          "clip_video_id": "CWdjn1HCNNQ",
-          "title": "いろはちゃんが歌う船長のあの曲がキツくないと話題に【風真いろは切り抜き/宝鐘マリン/ホロライブ/6期生/切り抜き/holoX】",
-          "channel_name": "かざま隊 切り抜き侍 / ゆずみかん【ホロライブ切り抜き】",
-          "published_at": null,
-          "duration_seconds": 300,
-          "source_start_seconds": 3312,
-          "attach_type": "track",
-          "track_index": 7,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
           "clip_video_id": "TdkPFJuHIls",
           "title": "\"AHOY!! 우리는 호쇼 해적단☆\"",
           "channel_name": "Chegoda",
           "published_at": null,
           "duration_seconds": 305,
-          "source_start_seconds": 3312,
-          "attach_type": "track",
-          "track_index": 7,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "UA7H3rFTXKM",
-          "title": "いろは本番でも重りつけてフルコンにノエルマリンフレアねねちルイ姉騒然…【 風真いろは/宝鐘マリン/鷹嶺ルイ/桃鈴ねね/白銀ノエル/不知火フレア/ホロライブ/切り抜き】",
-          "channel_name": "ホロりんご",
-          "published_at": null,
-          "duration_seconds": 208,
-          "source_start_seconds": 3312,
-          "attach_type": "track",
-          "track_index": 7,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "Y9K-TX7J5kg",
-          "title": "かなたん いろはコメントブロックでマリン配信を心配する【天音かなた/風真いろは/宝鐘マリン/ホロライブ/切り抜き】",
-          "channel_name": "ホロりんご",
-          "published_at": null,
-          "duration_seconds": 79,
           "source_start_seconds": 3312,
           "attach_type": "track",
           "track_index": 7,
@@ -244,6 +205,45 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "CWdjn1HCNNQ",
+      "title": "いろはちゃんが歌う船長のあの曲がキツくないと話題に【風真いろは切り抜き/宝鐘マリン/ホロライブ/6期生/切り抜き/holoX】",
+      "channel_name": "かざま隊 切り抜き侍 / ゆずみかん【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 300,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "UA7H3rFTXKM",
+      "title": "いろは本番でも重りつけてフルコンにノエルマリンフレアねねちルイ姉騒然…【 風真いろは/宝鐘マリン/鷹嶺ルイ/桃鈴ねね/白銀ノエル/不知火フレア/ホロライブ/切り抜き】",
+      "channel_name": "ホロりんご",
+      "published_at": null,
+      "duration_seconds": 208,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Y9K-TX7J5kg",
+      "title": "かなたん いろはコメントブロックでマリン配信を心配する【天音かなた/風真いろは/宝鐘マリン/ホロライブ/切り抜き】",
+      "channel_name": "ホロりんご",
+      "published_at": null,
+      "duration_seconds": 79,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "7kBBDj_VoTY",
       "title": "カフェ店員ねねちの暴走を監視するポルカ【尾丸ポルカ/桃鈴ねね/ホロライブ/切り抜き】",

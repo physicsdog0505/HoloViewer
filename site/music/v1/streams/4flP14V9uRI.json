@@ -83,34 +83,7 @@
         "音乃瀬奏"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "5ur7djpGaEM",
-          "title": "Monday-chan Can't be this Cute... Right? ✨ 【Otonose Kanade】",
-          "channel_name": "3FatRick",
-          "published_at": null,
-          "duration_seconds": 106,
-          "source_start_seconds": 1550,
-          "attach_type": "track",
-          "track_index": 4,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "BLbT4bsMuac",
-          "title": "Kanade crash out when she found out people now calls her \"Monday\"",
-          "channel_name": "Clipper for Flat Vtubers",
-          "published_at": null,
-          "duration_seconds": 103,
-          "source_start_seconds": 1550,
-          "attach_type": "track",
-          "track_index": 4,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 5,
@@ -388,6 +361,32 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "5ur7djpGaEM",
+      "title": "Monday-chan Can't be this Cute... Right? ✨ 【Otonose Kanade】",
+      "channel_name": "3FatRick",
+      "published_at": null,
+      "duration_seconds": 106,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "BLbT4bsMuac",
+      "title": "Kanade crash out when she found out people now calls her \"Monday\"",
+      "channel_name": "Clipper for Flat Vtubers",
+      "published_at": null,
+      "duration_seconds": 103,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "9dN7s2Ai5TE",
       "title": "자자 잠시 소란이 있었어요",

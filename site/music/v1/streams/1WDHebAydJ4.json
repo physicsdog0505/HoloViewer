@@ -326,21 +326,7 @@
         "Kikirara Vivi"
       ],
       "version_note": "新曲初披露",
-      "clips": [
-        {
-          "clip_video_id": "HBXW9zo4isc",
-          "title": "8/27 草コメント数ランキング第2位 #綺々羅々ヴィヴィ 0時間38分ごろ",
-          "channel_name": "ホロライブの草コメ",
-          "published_at": null,
-          "duration_seconds": 60,
-          "source_start_seconds": 3538,
-          "attach_type": "track",
-          "track_index": 12,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     }
   ],
   "talk_chapters": [
@@ -386,6 +372,19 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "HBXW9zo4isc",
+      "title": "8/27 草コメント数ランキング第2位 #綺々羅々ヴィヴィ 0時間38分ごろ",
+      "channel_name": "ホロライブの草コメ",
+      "published_at": null,
+      "duration_seconds": 60,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "23OAzMIg52I",
       "title": "남자들이 어디를 보는지 너무 잘 알고 있는 페코라",

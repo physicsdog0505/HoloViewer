@@ -93,21 +93,7 @@
         "Yukihana Lamy"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "9M5zYN11_AA",
-          "title": "ラミィちゃんが1年間で歌った曲まとめ ver.2026【雪花ラミィ/切り抜き】",
-          "channel_name": "松ぼっくりタケシ",
-          "published_at": null,
-          "duration_seconds": 2066,
-          "source_start_seconds": 1679,
-          "attach_type": "track",
-          "track_index": 4,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 5,
@@ -229,6 +215,19 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "9M5zYN11_AA",
+      "title": "ラミィちゃんが1年間で歌った曲まとめ ver.2026【雪花ラミィ/切り抜き】",
+      "channel_name": "松ぼっくりタケシ",
+      "published_at": null,
+      "duration_seconds": 2066,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "Mm7ixJpUso8",
       "title": "2/14 草コメント数ランキング第3位 #癒月ちょこ 0時間11分ごろ",

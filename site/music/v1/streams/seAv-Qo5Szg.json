@@ -35,34 +35,7 @@
         "Natsuiro Matsuri"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "l4oyFAulaEc",
-          "title": "【4/4】ホロライブの昨日の見所まとめてみました【夏色まつり・桃鈴ねね・博衣こより・大神ミオ・天音かなた・ラプラス・沙花叉クロヱ・猫又おかゆ・白銀ノエル・百鬼あやめ・戌神ころねホロライブ切り抜き】",
-          "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
-          "published_at": null,
-          "duration_seconds": 1672,
-          "source_start_seconds": 300,
-          "attach_type": "track",
-          "track_index": 1,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "mblieOwWXmM",
-          "title": "過去に監獄居酒屋(ナース服)で働いてた事を告白し大爆笑する夏色まつり【ホロライブ/切り抜き】",
-          "channel_name": "VTuber速報",
-          "published_at": null,
-          "duration_seconds": 108,
-          "source_start_seconds": 300,
-          "attach_type": "track",
-          "track_index": 1,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 2,
@@ -211,7 +184,34 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "l4oyFAulaEc",
+      "title": "【4/4】ホロライブの昨日の見所まとめてみました【夏色まつり・桃鈴ねね・博衣こより・大神ミオ・天音かなた・ラプラス・沙花叉クロヱ・猫又おかゆ・白銀ノエル・百鬼あやめ・戌神ころねホロライブ切り抜き】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 1672,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "mblieOwWXmM",
+      "title": "過去に監獄居酒屋(ナース服)で働いてた事を告白し大爆笑する夏色まつり【ホロライブ/切り抜き】",
+      "channel_name": "VTuber速報",
+      "published_at": null,
+      "duration_seconds": 108,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "seAv-Qo5Szg",
   "source_generated_at": ""
 }

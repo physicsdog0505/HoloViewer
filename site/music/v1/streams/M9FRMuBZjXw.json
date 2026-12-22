@@ -67,21 +67,7 @@
         "Robocosan"
       ],
       "version_note": "本人原創曲",
-      "clips": [
-        {
-          "clip_video_id": "wXISUTGp1RY",
-          "title": "平常壽司吃不了幾貫的蘿蔔子,這次碰到她極其喜歡但是量大的烏薩奇鬆餅,她該如何解決這個問題呢?蘿蔔子：我吃下去肚子可能會爆炸。【蘿蔔子/ロボ子/ROBOCO】【HOLOLIVE中文】",
-          "channel_name": "【時坂】高性能ロボ子烤肉店【復健模式】",
-          "published_at": null,
-          "duration_seconds": 112,
-          "source_start_seconds": 2645,
-          "attach_type": "track",
-          "track_index": 3,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 4,
@@ -198,7 +184,21 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "wXISUTGp1RY",
+      "title": "平常壽司吃不了幾貫的蘿蔔子,這次碰到她極其喜歡但是量大的烏薩奇鬆餅,她該如何解決這個問題呢?蘿蔔子：我吃下去肚子可能會爆炸。【蘿蔔子/ロボ子/ROBOCO】【HOLOLIVE中文】",
+      "channel_name": "【時坂】高性能ロボ子烤肉店【復健模式】",
+      "published_at": null,
+      "duration_seconds": 112,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "M9FRMuBZjXw",
   "source_generated_at": ""
 }

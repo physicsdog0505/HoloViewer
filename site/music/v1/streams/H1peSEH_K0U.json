@@ -57,34 +57,7 @@
         "Kobo Kanaeru"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "8Z04oybYSE8",
-          "title": "Reaksi Fans Hololive ID Yang Akhirnya Dapat Konser Offline [CHROMATIC FUTURE]",
-          "channel_name": "At Da Moment【 RORIN 】",
-          "published_at": null,
-          "duration_seconds": 105,
-          "source_start_seconds": 885,
-          "attach_type": "track",
-          "track_index": 2,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "u6AqMQ732wI",
-          "title": "Reaksi Kiara Waktu Tahu Kalau Member ID Dapat Konser | Hololive Clip",
-          "channel_name": "DS Clip",
-          "published_at": null,
-          "duration_seconds": 284,
-          "source_start_seconds": 885,
-          "attach_type": "track",
-          "track_index": 2,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 3,
@@ -244,6 +217,32 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "8Z04oybYSE8",
+      "title": "Reaksi Fans Hololive ID Yang Akhirnya Dapat Konser Offline [CHROMATIC FUTURE]",
+      "channel_name": "At Da Moment【 RORIN 】",
+      "published_at": null,
+      "duration_seconds": 105,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "u6AqMQ732wI",
+      "title": "Reaksi Kiara Waktu Tahu Kalau Member ID Dapat Konser | Hololive Clip",
+      "channel_name": "DS Clip",
+      "published_at": null,
+      "duration_seconds": 284,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "CAw9DXxSrMc",
       "title": "Rasanya Aneh Tahun Ini Gak Ada HoloID Cup. Tapi, Dapet Yang LEBIH 🔥",

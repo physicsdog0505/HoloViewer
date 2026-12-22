@@ -275,34 +275,7 @@
         "Houshou Marine"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "2Sk_buXLQis",
-          "title": "宝鐘マリン17歳がホロメンとリスナーに伝えたいこと+おまけ",
-          "channel_name": "きりぬきまる",
-          "published_at": null,
-          "duration_seconds": 303,
-          "source_start_seconds": 5441,
-          "attach_type": "track",
-          "track_index": 16,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "vcgvB2WpWkk",
-          "title": "【宝鐘マリン】目元に皺が出来て発狂するマリン船長(17)",
-          "channel_name": "Vを切り抜きたい",
-          "published_at": null,
-          "duration_seconds": 113,
-          "source_start_seconds": 5441,
-          "attach_type": "track",
-          "track_index": 16,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 17,
@@ -318,47 +291,7 @@
         "Houshou Marine"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "0ej9jHOOy5c",
-          "title": "乾燥で目元のしわが限界を迎え、団長に嘆くマリン船長【ホロライブ切り抜き】",
-          "channel_name": "ホロライブ切り抜き【Marine Times】",
-          "published_at": null,
-          "duration_seconds": 174,
-          "source_start_seconds": 5971,
-          "attach_type": "track",
-          "track_index": 17,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "1r7DJsG9XEI",
-          "title": "ホロライブメンバーの「はにゃ?」っぽいもの集めてみた【ホロライブ切り抜き】 #Shorts",
-          "channel_name": "ホロライブ切り抜き あ～るす",
-          "published_at": null,
-          "duration_seconds": 13,
-          "source_start_seconds": 5971,
-          "attach_type": "track",
-          "track_index": 17,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "MepYAwVc9Nk",
-          "title": "ホロライブメンバーの「はにゃ?」と「はにゃ」っぽいもの集めてみた【ホロライブ切り抜き】",
-          "channel_name": "ホロライブ切り抜き あ～るす",
-          "published_at": null,
-          "duration_seconds": 367,
-          "source_start_seconds": 5971,
-          "attach_type": "track",
-          "track_index": 17,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     }
   ],
   "talk_chapters": [
@@ -380,6 +313,71 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "2Sk_buXLQis",
+      "title": "宝鐘マリン17歳がホロメンとリスナーに伝えたいこと+おまけ",
+      "channel_name": "きりぬきまる",
+      "published_at": null,
+      "duration_seconds": 303,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "vcgvB2WpWkk",
+      "title": "【宝鐘マリン】目元に皺が出来て発狂するマリン船長(17)",
+      "channel_name": "Vを切り抜きたい",
+      "published_at": null,
+      "duration_seconds": 113,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "0ej9jHOOy5c",
+      "title": "乾燥で目元のしわが限界を迎え、団長に嘆くマリン船長【ホロライブ切り抜き】",
+      "channel_name": "ホロライブ切り抜き【Marine Times】",
+      "published_at": null,
+      "duration_seconds": 174,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "1r7DJsG9XEI",
+      "title": "ホロライブメンバーの「はにゃ?」っぽいもの集めてみた【ホロライブ切り抜き】 #Shorts",
+      "channel_name": "ホロライブ切り抜き あ～るす",
+      "published_at": null,
+      "duration_seconds": 13,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "MepYAwVc9Nk",
+      "title": "ホロライブメンバーの「はにゃ?」と「はにゃ」っぽいもの集めてみた【ホロライブ切り抜き】",
+      "channel_name": "ホロライブ切り抜き あ～るす",
+      "published_at": null,
+      "duration_seconds": 367,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "5AvFNSeeEhM",
       "title": "お肌の曲がり角が気になりだした船長【ホロライブ/宝鐘マリン/切り抜き】",

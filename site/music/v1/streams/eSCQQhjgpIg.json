@@ -67,34 +67,7 @@
         "白銀ノエル"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "2s8HfVQQxp0",
-          "title": "リスナーに辛辣過ぎる一言を言われてしまう白銀ノエル",
-          "channel_name": "ホロライブ切り抜き太郎",
-          "published_at": null,
-          "duration_seconds": 245,
-          "source_start_seconds": 1595,
-          "attach_type": "track",
-          "track_index": 3,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "j-SeR5EOeBQ",
-          "title": "ホロGTA後、トワ様に片思いショタなラプ様にキュンキュンし始めてしまったノエル団長【白銀ノエル ラプラス・ダークネス 常闇トワ ホロライブ】",
-          "channel_name": "ホロまっする",
-          "published_at": null,
-          "duration_seconds": 496,
-          "source_start_seconds": 1595,
-          "attach_type": "track",
-          "track_index": 3,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 4,
@@ -228,6 +201,32 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "2s8HfVQQxp0",
+      "title": "リスナーに辛辣過ぎる一言を言われてしまう白銀ノエル",
+      "channel_name": "ホロライブ切り抜き太郎",
+      "published_at": null,
+      "duration_seconds": 245,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "j-SeR5EOeBQ",
+      "title": "ホロGTA後、トワ様に片思いショタなラプ様にキュンキュンし始めてしまったノエル団長【白銀ノエル ラプラス・ダークネス 常闇トワ ホロライブ】",
+      "channel_name": "ホロまっする",
+      "published_at": null,
+      "duration_seconds": 496,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "AIrZgpiQky4",
       "title": "㊗DB40周年!【悟空、ピッコロ、フリーザ】がやって来た!みこちはZ戦士になれるか?ボイス、必殺技付き【ホロライブ切り抜き/さくらみこ/ソウルキャリバー6/ドラゴンボール/宝鐘マリン/白銀ノエル】",

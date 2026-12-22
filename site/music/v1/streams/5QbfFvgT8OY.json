@@ -139,19 +139,6 @@
           "needs_gemini_match": false
         },
         {
-          "clip_video_id": "s9wM7WZxacQ",
-          "title": "誕生日のういビームをういママに拒否されたが、強行突破で発射しようと考えるわためぇ【角巻わため/しぐれうい/ホロライブ切り抜き】",
-          "channel_name": "カットライブ / CutLive",
-          "published_at": null,
-          "duration_seconds": 122,
-          "source_start_seconds": 1461,
-          "attach_type": "track",
-          "track_index": 5,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
           "clip_video_id": "vF6lUb6OUbE",
           "title": "Miko And Ui-Mama Sing Loli God's Requiem In 3D『粛聖!! ロリ神レクイエム☆』",
           "channel_name": "Mira",
@@ -248,21 +235,7 @@
         "湊あくあ"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "0Ydu8r3Bgpg",
-          "title": "歌い終わって即帰宅する湊あくあ「ホロライブ/切り抜き」",
-          "channel_name": "せーや",
-          "published_at": null,
-          "duration_seconds": 11,
-          "source_start_seconds": 2997,
-          "attach_type": "track",
-          "track_index": 10,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 11,
@@ -292,6 +265,32 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "s9wM7WZxacQ",
+      "title": "誕生日のういビームをういママに拒否されたが、強行突破で発射しようと考えるわためぇ【角巻わため/しぐれうい/ホロライブ切り抜き】",
+      "channel_name": "カットライブ / CutLive",
+      "published_at": null,
+      "duration_seconds": 122,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "0Ydu8r3Bgpg",
+      "title": "歌い終わって即帰宅する湊あくあ「ホロライブ/切り抜き」",
+      "channel_name": "せーや",
+      "published_at": null,
+      "duration_seconds": 11,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "-jaZSiVruc4",
       "title": "【さくらみこ/3DLIVE】グリズリーに襲われたら♡/生誕祭/2024年【ホロライブ/切り抜き/ホロライブ切り抜き】",

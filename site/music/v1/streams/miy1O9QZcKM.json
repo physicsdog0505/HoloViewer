@@ -67,21 +67,7 @@
         "Kiryu Coco"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "ShEaUEgwQSA",
-          "title": "Hololive 4th Generation KINGs",
-          "channel_name": "礫川美玖の夫 かっこかりYDWDWDHDaegor 鋤田「すきだ」剣",
-          "published_at": null,
-          "duration_seconds": 140,
-          "source_start_seconds": 971,
-          "attach_type": "track",
-          "track_index": 3,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 4,
@@ -509,6 +495,19 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "ShEaUEgwQSA",
+      "title": "Hololive 4th Generation KINGs",
+      "channel_name": "礫川美玖の夫 かっこかりYDWDWDHDaegor 鋤田「すきだ」剣",
+      "published_at": null,
+      "duration_seconds": 140,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "jxcDPpBZIGk",
       "title": "ほぼ単語単位でリレー合唱 ロマンスの神様【ホロライブ切り抜き(大神ミオ/不知火フレア/宝鐘マリン/桐生ココ/桃鈴ねね/沙花叉クロエ)】",

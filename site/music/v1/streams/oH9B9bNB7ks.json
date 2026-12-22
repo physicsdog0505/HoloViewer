@@ -152,19 +152,6 @@
           "talk_index": null,
           "match_method": "title_alias_match",
           "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "ixUljVal2ZM",
-          "title": "\"잘 못 들었습니다?\" [홀로라이브 | AZKi | 오토노세 카나데]",
-          "channel_name": "클립애호가 Clip Devotee",
-          "published_at": null,
-          "duration_seconds": 203,
-          "source_start_seconds": 2950,
-          "attach_type": "track",
-          "track_index": 7,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
         }
       ]
     },
@@ -205,6 +192,19 @@
   ],
   "talk_chapters": [],
   "clips": [
+    {
+      "clip_video_id": "ixUljVal2ZM",
+      "title": "\"잘 못 들었습니다?\" [홀로라이브 | AZKi | 오토노세 카나데]",
+      "channel_name": "클립애호가 Clip Devotee",
+      "published_at": null,
+      "duration_seconds": 203,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "-Gj03S5PPBY",
       "title": "前日に「瞬間ハートビート」を100回歌った奏ちゃんに鬼のような提案をするあずきちw【ホロライブ/AZKi/音乃瀬奏/あずきち】",

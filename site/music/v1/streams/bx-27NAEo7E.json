@@ -147,47 +147,7 @@
         "Natsuiro Matsuri"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "R6OSLy3Us44",
-          "title": "リオーナと一生友達でいるために弁護士に相談してガチガチに固めた契約書をまこうと考えるまつりちゃん #shorts  #ホロライブ #切り抜き #vtuber #響咲リオナ #夏色まつり #ホロ切り抜き",
-          "channel_name": "あてぃしの!【切り抜きちゃんねる】",
-          "published_at": null,
-          "duration_seconds": 60,
-          "source_start_seconds": 3428,
-          "attach_type": "track",
-          "track_index": 8,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "hIp8jTOmvgE",
-          "title": "一直不換的祭典BGM❤️【Hololive中文精華】【夏色まつり/ホロライブ切り抜き】 #vtuber #shorts",
-          "channel_name": "陽馬 〈ヨウマ〉",
-          "published_at": null,
-          "duration_seconds": 43,
-          "source_start_seconds": 3428,
-          "attach_type": "track",
-          "track_index": 8,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "jwLW6Wj85DE",
-          "title": "リオナの凄さが皆に認められ誇らしいけど不安になってしまうまつりw【夏色まつり/ホロライブ】",
-          "channel_name": "ホロDEV_ISの部屋",
-          "published_at": null,
-          "duration_seconds": 512,
-          "source_start_seconds": 3428,
-          "attach_type": "track",
-          "track_index": 8,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 9,
@@ -289,6 +249,45 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "R6OSLy3Us44",
+      "title": "リオーナと一生友達でいるために弁護士に相談してガチガチに固めた契約書をまこうと考えるまつりちゃん #shorts  #ホロライブ #切り抜き #vtuber #響咲リオナ #夏色まつり #ホロ切り抜き",
+      "channel_name": "あてぃしの!【切り抜きちゃんねる】",
+      "published_at": null,
+      "duration_seconds": 60,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "hIp8jTOmvgE",
+      "title": "一直不換的祭典BGM❤️【Hololive中文精華】【夏色まつり/ホロライブ切り抜き】 #vtuber #shorts",
+      "channel_name": "陽馬 〈ヨウマ〉",
+      "published_at": null,
+      "duration_seconds": 43,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "jwLW6Wj85DE",
+      "title": "リオナの凄さが皆に認められ誇らしいけど不安になってしまうまつりw【夏色まつり/ホロライブ】",
+      "channel_name": "ホロDEV_ISの部屋",
+      "published_at": null,
+      "duration_seconds": 512,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "3xS5V0qIdGE",
       "title": "跟我訂下契約 來當一輩子的朋友吧... 真不愧是馬自立 對待新人也是絕不手軟的啊w【Hololive中文精華】【夏色祭+響咲莉歐娜】",

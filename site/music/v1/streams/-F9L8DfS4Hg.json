@@ -117,19 +117,6 @@
       "version_note": null,
       "clips": [
         {
-          "clip_video_id": "-kGVeueQEnA",
-          "title": "Cute Bikini Diva AZKi  [Hololive Summer 23]",
-          "channel_name": "Murasaki Ringo Vtuber Events & Collabs",
-          "published_at": null,
-          "duration_seconds": 193,
-          "source_start_seconds": 1488,
-          "attach_type": "track",
-          "track_index": 6,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
           "clip_video_id": "eA66G3tE5sA",
           "title": "【歌詞付き】猫ならばいける(nekonarabaikeru)・AZKi【AZKi/歌枠(2023/7/30)】",
           "channel_name": "hololive Singing Stream Clipping",
@@ -188,6 +175,19 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "-kGVeueQEnA",
+      "title": "Cute Bikini Diva AZKi  [Hololive Summer 23]",
+      "channel_name": "Murasaki Ringo Vtuber Events & Collabs",
+      "published_at": null,
+      "duration_seconds": 193,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "8niPMdse0IA",
       "title": "【歌詞付き】可愛くてごめん(kawaikutegomen)・HoneyWorks【AZKi/歌枠(2023/7/30)】",

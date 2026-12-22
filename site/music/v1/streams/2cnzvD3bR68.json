@@ -159,21 +159,7 @@
         "Amane Kanata"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "CNQ7WjF02w4",
-          "title": "【天音かなた/ホロライブ切り抜き】天音かなたが歌う『踊』がかっこよすぎる",
-          "channel_name": "ホロライブ切り抜きマスカット",
-          "published_at": null,
-          "duration_seconds": 228,
-          "source_start_seconds": 2431,
-          "attach_type": "track",
-          "track_index": 7,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 8,
@@ -243,6 +229,19 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "CNQ7WjF02w4",
+      "title": "【天音かなた/ホロライブ切り抜き】天音かなたが歌う『踊』がかっこよすぎる",
+      "channel_name": "ホロライブ切り抜きマスカット",
+      "published_at": null,
+      "duration_seconds": 228,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "WjfMkSyc57M",
       "title": "Kanata sing Mogu Mogu Yummy 【Music Archive】",

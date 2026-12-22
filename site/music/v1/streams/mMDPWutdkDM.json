@@ -127,21 +127,7 @@
         "Moona Hoshinova"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "DlreH_0jNkg",
-          "title": "【悠閒拉滿☆】剛唱完歌結果下一秒就坐在了篝火面前聊天的MC環節讓空媽也忍不住吐槽w,Iofi還忘了自己是主角w【Hololive中文】(時乃空/ときのそら/Airani Iofifteen)",
-          "channel_name": "羽月的行動烤肉攤",
-          "published_at": null,
-          "duration_seconds": 298,
-          "source_start_seconds": 2432,
-          "attach_type": "track",
-          "track_index": 6,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 7,
@@ -237,6 +223,19 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "DlreH_0jNkg",
+      "title": "【悠閒拉滿☆】剛唱完歌結果下一秒就坐在了篝火面前聊天的MC環節讓空媽也忍不住吐槽w,Iofi還忘了自己是主角w【Hololive中文】(時乃空/ときのそら/Airani Iofifteen)",
+      "channel_name": "羽月的行動烤肉攤",
+      "published_at": null,
+      "duration_seconds": 298,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "3as5nxzwrrM",
       "title": "鋼琴自彈自唱原來要感謝妹妹?...Live的背後是靠無數次練習堆疊而成【Hololive中文】【iofi】【HoloID】【#iofiLucidDream】",

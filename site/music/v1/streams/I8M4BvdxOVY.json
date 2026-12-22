@@ -131,58 +131,6 @@
       "version_note": null,
       "clips": [
         {
-          "clip_video_id": "4Hg7Bs6c0rI",
-          "title": "A Takamori documentary by Takanashi Kiara | Hololive EN",
-          "channel_name": "Yuriko Kun",
-          "published_at": null,
-          "duration_seconds": 86,
-          "source_start_seconds": 1554,
-          "attach_type": "track",
-          "track_index": 4,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "VN8T9NkC37A",
-          "title": "Kiara's letter to Calli【Takanashi Kiara / Mori Calliope / Hololive EN】",
-          "channel_name": "Pudding Ch.",
-          "published_at": null,
-          "duration_seconds": 276,
-          "source_start_seconds": 1554,
-          "attach_type": "track",
-          "track_index": 4,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "fOoRZJb5iLU",
-          "title": "一封離別信,送給我最愛最愛的你!by Kiara【HololiveEN/Takanashi Kiara/Mori Calliope/中文字幕】",
-          "channel_name": "Cinderella",
-          "published_at": null,
-          "duration_seconds": 276,
-          "source_start_seconds": 1554,
-          "attach_type": "track",
-          "track_index": 4,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "i8mz2hrN-nU",
-          "title": "【TAKAMORI】Kiara's Farewell Message To Calli Before Leaving Japan【Takanashi Kiara/Mori Calliope】",
-          "channel_name": "FlurryWow【Vtuber Clips】",
-          "published_at": null,
-          "duration_seconds": 278,
-          "source_start_seconds": 1554,
-          "attach_type": "track",
-          "track_index": 4,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
           "clip_video_id": "vKKRsgI-BrY",
           "title": "Hinotori (Duet) / TakaMori Sings / HoloLive EN Songs",
           "channel_name": "HoloLive Sings",
@@ -315,6 +263,58 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "4Hg7Bs6c0rI",
+      "title": "A Takamori documentary by Takanashi Kiara | Hololive EN",
+      "channel_name": "Yuriko Kun",
+      "published_at": null,
+      "duration_seconds": 86,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "VN8T9NkC37A",
+      "title": "Kiara's letter to Calli【Takanashi Kiara / Mori Calliope / Hololive EN】",
+      "channel_name": "Pudding Ch.",
+      "published_at": null,
+      "duration_seconds": 276,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "fOoRZJb5iLU",
+      "title": "一封離別信,送給我最愛最愛的你!by Kiara【HololiveEN/Takanashi Kiara/Mori Calliope/中文字幕】",
+      "channel_name": "Cinderella",
+      "published_at": null,
+      "duration_seconds": 276,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "i8mz2hrN-nU",
+      "title": "【TAKAMORI】Kiara's Farewell Message To Calli Before Leaving Japan【Takanashi Kiara/Mori Calliope】",
+      "channel_name": "FlurryWow【Vtuber Clips】",
+      "published_at": null,
+      "duration_seconds": 278,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "0X8W_MSoWVM",
       "title": "日本を離れるキアラからカリオペに別れの手紙【森カリオペ、小鳥遊キアラ】【ホロライブEN切り抜き】",

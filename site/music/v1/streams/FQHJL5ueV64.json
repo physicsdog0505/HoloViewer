@@ -48,21 +48,7 @@
         "Sakura Miko"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "urex6rvMlzY",
-          "title": "Sakura Miko's In Search of Lost Elite[Mikomonogatari]",
-          "channel_name": "YUUSHA04 .勇者04",
-          "published_at": null,
-          "duration_seconds": 2078,
-          "source_start_seconds": 263,
-          "attach_type": "track",
-          "track_index": 1,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 2,
@@ -322,6 +308,19 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "urex6rvMlzY",
+      "title": "Sakura Miko's In Search of Lost Elite[Mikomonogatari]",
+      "channel_name": "YUUSHA04 .勇者04",
+      "published_at": null,
+      "duration_seconds": 2078,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "-0T1i8KCde4",
       "title": "私の一番かわいいところ 3DLIVE【ホロライブ さくらみこ 湊あくあ 猫又おかゆ 沙花叉クロヱ 白上フブキ】",

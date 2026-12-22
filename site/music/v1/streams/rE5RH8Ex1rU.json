@@ -271,21 +271,7 @@
         "AZKi"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "41OftKH0Wo4",
-          "title": "【歌詞付き】夜明けと蛍(yoaketohotaru)・n-buna【AZKi/歌枠(2023/3/5)】",
-          "channel_name": "hololive Singing Stream Clipping",
-          "published_at": null,
-          "duration_seconds": 309,
-          "source_start_seconds": 2890,
-          "attach_type": "track",
-          "track_index": 8,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 9,
@@ -369,6 +355,19 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "41OftKH0Wo4",
+      "title": "【歌詞付き】夜明けと蛍(yoaketohotaru)・n-buna【AZKi/歌枠(2023/3/5)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 309,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "1m11VXAgTrk",
       "title": "あずきちが「トウキョウ•シャンディ•ランデヴ」を歌った結果、ある単語が空耳でGuessに聞こえてしまうw【ホロライブ/AZKi】",

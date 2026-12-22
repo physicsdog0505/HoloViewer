@@ -156,21 +156,7 @@
         "Momosuzu Nene"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "lv_8kguDT6Y",
-          "title": "現在看到お知らせ還是會ㄘㄨㄚˋ一下欸 哭啊 | Until now, I am still scared when I see お知らせ /[桃鈴ねね/星街彗星]",
-          "channel_name": "Karasgee",
-          "published_at": null,
-          "duration_seconds": 7,
-          "source_start_seconds": 2615,
-          "attach_type": "track",
-          "track_index": 8,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 9,
@@ -188,19 +174,6 @@
       ],
       "version_note": null,
       "clips": [
-        {
-          "clip_video_id": "8HTLOywLApU",
-          "title": "Introducing Hoshimachi Suisei",
-          "channel_name": "Yucup Ch",
-          "published_at": null,
-          "duration_seconds": 20,
-          "source_start_seconds": 2965,
-          "attach_type": "track",
-          "track_index": 9,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
         {
           "clip_video_id": "Q60wpvm7LVg",
           "title": "【3D卡拉OK】Bluerose / 星街すいせい 中文歌詞",
@@ -257,6 +230,32 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "lv_8kguDT6Y",
+      "title": "現在看到お知らせ還是會ㄘㄨㄚˋ一下欸 哭啊 | Until now, I am still scared when I see お知らせ /[桃鈴ねね/星街彗星]",
+      "channel_name": "Karasgee",
+      "published_at": null,
+      "duration_seconds": 7,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "8HTLOywLApU",
+      "title": "Introducing Hoshimachi Suisei",
+      "channel_name": "Yucup Ch",
+      "published_at": null,
+      "duration_seconds": 20,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "-iN2ODJxGPg",
       "title": "【星街すいせい/桃鈴ねね】原來這才是真正為粉絲著想的偶像【hololive中文翻譯】",

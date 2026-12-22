@@ -48,50 +48,11 @@
       "version_note": null,
       "clips": [
         {
-          "clip_video_id": "AH44lR6vkmA",
-          "title": "ゾンビに襲われる演出に総ツッコミを受ける莉々華が\"トワルイ\"とアイスをぺろぺろしたり仲良し\"ReGLOSSの大喜利\"にツッコむ初の生誕祭幕間まとめ【一条莉々華/ホロライブ/一条莉々華生誕祭2025】",
-          "channel_name": "ホロ番長",
-          "published_at": null,
-          "duration_seconds": 613,
-          "source_start_seconds": 235,
-          "attach_type": "track",
-          "track_index": 1,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "ZOYsiWn-EbY",
-          "title": "連彗星都自領媽媽位! 在生日live期間被成員各種寵愛的莉莉華社長 再次感到holo太溫暖【一条莉々華/Hololive中文精華/ホロライブ切り抜き】",
-          "channel_name": "陽馬 〈ヨウマ〉",
-          "published_at": null,
-          "duration_seconds": 482,
-          "source_start_seconds": 235,
-          "attach_type": "track",
-          "track_index": 1,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
           "clip_video_id": "fiPwNncKlhM",
           "title": "【歌詞付き】今日も大天才っ!・一条莉々華(IchijouRirika)【一条莉々華/3DLive(2025/5/12】",
           "channel_name": "hololive Singing Stream Clipping",
           "published_at": null,
           "duration_seconds": 200,
-          "source_start_seconds": 235,
-          "attach_type": "track",
-          "track_index": 1,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "h5mzVeDUxVs",
-          "title": "生誕祭で運営と揉めた理由を包み隠さず正直に話す、一条莉々華【ホロライブ 切り抜き】",
-          "channel_name": "ホロライブジュース2",
-          "published_at": null,
-          "duration_seconds": 466,
           "source_start_seconds": 235,
           "attach_type": "track",
           "track_index": 1,
@@ -292,6 +253,45 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "AH44lR6vkmA",
+      "title": "ゾンビに襲われる演出に総ツッコミを受ける莉々華が\"トワルイ\"とアイスをぺろぺろしたり仲良し\"ReGLOSSの大喜利\"にツッコむ初の生誕祭幕間まとめ【一条莉々華/ホロライブ/一条莉々華生誕祭2025】",
+      "channel_name": "ホロ番長",
+      "published_at": null,
+      "duration_seconds": 613,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ZOYsiWn-EbY",
+      "title": "連彗星都自領媽媽位! 在生日live期間被成員各種寵愛的莉莉華社長 再次感到holo太溫暖【一条莉々華/Hololive中文精華/ホロライブ切り抜き】",
+      "channel_name": "陽馬 〈ヨウマ〉",
+      "published_at": null,
+      "duration_seconds": 482,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "h5mzVeDUxVs",
+      "title": "生誕祭で運営と揉めた理由を包み隠さず正直に話す、一条莉々華【ホロライブ 切り抜き】",
+      "channel_name": "ホロライブジュース2",
+      "published_at": null,
+      "duration_seconds": 466,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "68h9TPFXbew",
       "title": "【歌詞付き】特者生存ワンダラダー!!(TokusyaSeizonWondelader)・天音かなた(AmaneKanata)【一条莉々華/天音かなた/3DLive(2025/5/12】",

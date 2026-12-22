@@ -179,47 +179,7 @@
         "Hakui Koyori"
       ],
       "version_note": "投票統計時間演唱",
-      "clips": [
-        {
-          "clip_video_id": "7IJjYOAQMNI",
-          "title": "【実録】やはり二人いた博衣こより【ホロライブ切り抜き】【博衣こより】",
-          "channel_name": "ここ好き博衣こより【ホロライブ切り抜き】",
-          "published_at": null,
-          "duration_seconds": 207,
-          "source_start_seconds": 3261,
-          "attach_type": "track",
-          "track_index": 10,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "M0VYkr015aU",
-          "title": "【ほぇ~】沙花叉クロヱと歌った曲について色々話してくれるずの~!【博衣こより/切り抜き/ホロライブ】",
-          "channel_name": "俺的ココ好き丸",
-          "published_at": null,
-          "duration_seconds": 187,
-          "source_start_seconds": 3261,
-          "attach_type": "track",
-          "track_index": 10,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "SNv9jtL066g",
-          "title": "【12/30】ホロライブの昨日の見所まとめてみました【風真いろは・鷹嶺ルイ・雪花ラミィ・博衣こより・大空スバル・星街すいせい・宝鐘マリン・猫又おかゆ・戌神ころね・沙花叉クロヱ/ホロライブ切り抜き】",
-          "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
-          "published_at": null,
-          "duration_seconds": 1473,
-          "source_start_seconds": 3261,
-          "attach_type": "track",
-          "track_index": 10,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     }
   ],
   "talk_chapters": [
@@ -257,6 +217,45 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "7IJjYOAQMNI",
+      "title": "【実録】やはり二人いた博衣こより【ホロライブ切り抜き】【博衣こより】",
+      "channel_name": "ここ好き博衣こより【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 207,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "M0VYkr015aU",
+      "title": "【ほぇ~】沙花叉クロヱと歌った曲について色々話してくれるずの~!【博衣こより/切り抜き/ホロライブ】",
+      "channel_name": "俺的ココ好き丸",
+      "published_at": null,
+      "duration_seconds": 187,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "SNv9jtL066g",
+      "title": "【12/30】ホロライブの昨日の見所まとめてみました【風真いろは・鷹嶺ルイ・雪花ラミィ・博衣こより・大空スバル・星街すいせい・宝鐘マリン・猫又おかゆ・戌神ころね・沙花叉クロヱ/ホロライブ切り抜き】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 1473,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "JsNoyUK0KIc",
       "title": "Momentos Random de Hololive 18",

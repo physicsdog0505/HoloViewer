@@ -236,19 +236,6 @@
           "talk_index": null,
           "match_method": "title_alias_match",
           "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "KxuW38J2a2w",
-          "title": "【近距離追星(?)】和香給出的歌單幾乎全部都是想聽空媽唱的歌,貌似忘記了自己其實也需要唱w【Hololive中文】(時乃空/春先和香)",
-          "channel_name": "羽月的行動烤肉攤",
-          "published_at": null,
-          "duration_seconds": 434,
-          "source_start_seconds": 3526,
-          "attach_type": "track",
-          "track_index": 7,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
         }
       ]
     }
@@ -320,6 +307,19 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "KxuW38J2a2w",
+      "title": "【近距離追星(?)】和香給出的歌單幾乎全部都是想聽空媽唱的歌,貌似忘記了自己其實也需要唱w【Hololive中文】(時乃空/春先和香)",
+      "channel_name": "羽月的行動烤肉攤",
+      "published_at": null,
+      "duration_seconds": 434,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "RbXGBrkGP7A",
       "title": "So that is how Aka-chan's legend started",

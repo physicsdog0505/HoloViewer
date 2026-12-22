@@ -35,34 +35,7 @@
         "Hakui Koyori"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "_8EjHt0qf_w",
-          "title": "Rare! Koyori's good-looking Deep Voice! [Eng sub/Hololive clip/Koyori]",
-          "channel_name": "Banzai【Hololive / Eng sub】",
-          "published_at": null,
-          "duration_seconds": 82,
-          "source_start_seconds": 472,
-          "attach_type": "track",
-          "track_index": 1,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "sQSbc62T3pM",
-          "title": "Rare! Koyori's good-looking Deep Voice! [Eng sub/Hololive clip/Koyori]",
-          "channel_name": "Banzai【Hololive / Eng sub】",
-          "published_at": null,
-          "duration_seconds": 82,
-          "source_start_seconds": 472,
-          "attach_type": "track",
-          "track_index": 1,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 2,
@@ -236,6 +209,32 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "_8EjHt0qf_w",
+      "title": "Rare! Koyori's good-looking Deep Voice! [Eng sub/Hololive clip/Koyori]",
+      "channel_name": "Banzai【Hololive / Eng sub】",
+      "published_at": null,
+      "duration_seconds": 82,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "sQSbc62T3pM",
+      "title": "Rare! Koyori's good-looking Deep Voice! [Eng sub/Hololive clip/Koyori]",
+      "channel_name": "Banzai【Hololive / Eng sub】",
+      "published_at": null,
+      "duration_seconds": 82,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "VfislgsNbUs",
       "title": "The Stellar Stellar of Hololive 【Compilation】",

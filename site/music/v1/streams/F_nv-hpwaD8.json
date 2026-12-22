@@ -51,21 +51,7 @@
         "Mori Calliope"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "dFKMuRSbXSA",
-          "title": "Calli's trip to the mountains and something appeared.. 【HololiveEN | Calliope Mori】",
-          "channel_name": "Yunaユナ Ch",
-          "published_at": null,
-          "duration_seconds": 260,
-          "source_start_seconds": 6170,
-          "attach_type": "track",
-          "track_index": 2,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 3,
@@ -141,6 +127,19 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "dFKMuRSbXSA",
+      "title": "Calli's trip to the mountains and something appeared.. 【HololiveEN | Calliope Mori】",
+      "channel_name": "Yunaユナ Ch",
+      "published_at": null,
+      "duration_seconds": 260,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "0gSF0KLIxkE",
       "title": "【Mori Calliope】幫新的動畫配音效!?DeadBeats會喜歡嗎?",

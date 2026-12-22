@@ -163,21 +163,7 @@
         "Mizumiya Su"
       ],
       "version_note": "1番のみ (僅唱第1段)",
-      "clips": [
-        {
-          "clip_video_id": "zAgHu64m42c",
-          "title": "ついつい味覚のおじさんか漏れ出す枢ちゃん【ホロライブ切り抜き/水宮枢】",
-          "channel_name": "ばんきちゃ【ホロライブ 轟はじめ切り抜き】",
-          "published_at": null,
-          "duration_seconds": 242,
-          "source_start_seconds": 2875,
-          "attach_type": "track",
-          "track_index": 9,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 10,
@@ -430,7 +416,21 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "zAgHu64m42c",
+      "title": "ついつい味覚のおじさんか漏れ出す枢ちゃん【ホロライブ切り抜き/水宮枢】",
+      "channel_name": "ばんきちゃ【ホロライブ 轟はじめ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 242,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "OttQK5hqQOk",
   "source_generated_at": ""
 }

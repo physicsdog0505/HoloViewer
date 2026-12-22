@@ -177,21 +177,7 @@
         "Otonose Kanade"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "wYuAoDkmZls",
-          "title": "2回目だけど映画を一緒に見てくれたぽぅぽぅの優しさに感謝する奏ちゃん #shorts  #ReGLOSS #音乃瀬奏 #尾丸ポルカ #ホロライブ #切り抜き #vtuber #ホロ切り抜き",
-          "channel_name": "あてぃしの!【切り抜きちゃんねる】",
-          "published_at": null,
-          "duration_seconds": 57,
-          "source_start_seconds": 3668,
-          "attach_type": "track",
-          "track_index": 9,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     }
   ],
   "talk_chapters": [
@@ -268,7 +254,21 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "wYuAoDkmZls",
+      "title": "2回目だけど映画を一緒に見てくれたぽぅぽぅの優しさに感謝する奏ちゃん #shorts  #ReGLOSS #音乃瀬奏 #尾丸ポルカ #ホロライブ #切り抜き #vtuber #ホロ切り抜き",
+      "channel_name": "あてぃしの!【切り抜きちゃんねる】",
+      "published_at": null,
+      "duration_seconds": 57,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "CCjz0q-Rbwk",
   "source_generated_at": ""
 }

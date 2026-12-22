@@ -115,47 +115,7 @@
         "Akai Haato"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "AwhyXj62_8c",
-          "title": "【hololive】What did Akai Haato do on her three week break?【Haachama Vtuber translation, Eng Sub】",
-          "channel_name": "miyuu【hololive ENG translation Vtuber clips】",
-          "published_at": null,
-          "duration_seconds": 197,
-          "source_start_seconds": 2174,
-          "attach_type": "track",
-          "track_index": 6,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "E3sgQdM3oaw",
-          "title": "毎日ホロメンにだる絡みをしていたはあちゃま【赤井はあと/ホロライブ】",
-          "channel_name": "ホロライブ切り抜き隊",
-          "published_at": null,
-          "duration_seconds": 170,
-          "source_start_seconds": 2174,
-          "attach_type": "track",
-          "track_index": 6,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "I4fTCO5kSLs",
-          "title": "【hololive】Akai Haato can now wink. 【Haachama Vtuber translation, Eng Sub】",
-          "channel_name": "miyuu【hololive ENG translation Vtuber clips】",
-          "published_at": null,
-          "duration_seconds": 13,
-          "source_start_seconds": 2174,
-          "attach_type": "track",
-          "track_index": 6,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 7,
@@ -247,6 +207,45 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "AwhyXj62_8c",
+      "title": "【hololive】What did Akai Haato do on her three week break?【Haachama Vtuber translation, Eng Sub】",
+      "channel_name": "miyuu【hololive ENG translation Vtuber clips】",
+      "published_at": null,
+      "duration_seconds": 197,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "E3sgQdM3oaw",
+      "title": "毎日ホロメンにだる絡みをしていたはあちゃま【赤井はあと/ホロライブ】",
+      "channel_name": "ホロライブ切り抜き隊",
+      "published_at": null,
+      "duration_seconds": 170,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "I4fTCO5kSLs",
+      "title": "【hololive】Akai Haato can now wink. 【Haachama Vtuber translation, Eng Sub】",
+      "channel_name": "miyuu【hololive ENG translation Vtuber clips】",
+      "published_at": null,
+      "duration_seconds": 13,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "NIbu823WSsE",
       "title": "[湊あくあ] 跟著阿夸一起扁安德 (Vtuber中文翻譯)",

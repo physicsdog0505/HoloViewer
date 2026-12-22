@@ -113,21 +113,7 @@
         "紫咲シオン"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "wIVuAC-xWic",
-          "title": "【ファンMV】花に亡霊 / ヨルシカ【紫咲シオン_歌枠切り抜き】",
-          "channel_name": "【新】紫咲シオン 切り抜きちゃんねる",
-          "published_at": null,
-          "duration_seconds": 254,
-          "source_start_seconds": 8080,
-          "attach_type": "track",
-          "track_index": 5,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 6,
@@ -196,6 +182,19 @@
   ],
   "talk_chapters": [],
   "clips": [
+    {
+      "clip_video_id": "wIVuAC-xWic",
+      "title": "【ファンMV】花に亡霊 / ヨルシカ【紫咲シオン_歌枠切り抜き】",
+      "channel_name": "【新】紫咲シオン 切り抜きちゃんねる",
+      "published_at": null,
+      "duration_seconds": 254,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "3r5nhNuW9F8",
       "title": "声が老けたと指摘されキレる紫咲シオン",

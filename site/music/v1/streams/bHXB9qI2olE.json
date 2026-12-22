@@ -190,21 +190,7 @@
         "AZKi"
       ],
       "version_note": "新曲預告片段",
-      "clips": [
-        {
-          "clip_video_id": "Vqolek72Xe8",
-          "title": "AZKi女王施壓瞬間  #hololive #hololive精華 #vtuber中文 #hololive中文  #AZKi",
-          "channel_name": "ふみ / Fumi",
-          "published_at": null,
-          "duration_seconds": 39,
-          "source_start_seconds": 3570,
-          "attach_type": "track",
-          "track_index": 10,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     }
   ],
   "talk_chapters": [
@@ -242,6 +228,19 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "Vqolek72Xe8",
+      "title": "AZKi女王施壓瞬間  #hololive #hololive精華 #vtuber中文 #hololive中文  #AZKi",
+      "channel_name": "ふみ / Fumi",
+      "published_at": null,
+      "duration_seconds": 39,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "2wCBkYm0NG8",
       "title": "千本桜 - 黒うさP【AZKi】【歌詞中文翻譯】",

@@ -98,19 +98,6 @@
           "talk_index": null,
           "match_method": "title_alias_match",
           "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "_kUaj9YylMM",
-          "title": "𝘿𝙖𝙣𝙘𝙞𝙣𝙜 𝘼𝙠𝙞 𝙍𝙤𝙨𝙚𝙣𝙩𝙝𝙖𝙡 Couldn't Get Out Of Fuwamoco's Head...",
-          "channel_name": "Desu Clip",
-          "published_at": null,
-          "duration_seconds": 59,
-          "source_start_seconds": 1375,
-          "attach_type": "track",
-          "track_index": 3,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
         }
       ]
     },
@@ -146,21 +133,7 @@
         "Mococo Abyssgard"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "TDESM4yaFlE",
-          "title": "【Romaji lyrics】マドロミ(Madoromi)・天音かなた・常闇トワ(AmaneKanata,TokoyamiTowa)【FUWAMOCO/stream(2023/11/19)】",
-          "channel_name": "hololive Singing Stream Clipping",
-          "published_at": null,
-          "duration_seconds": 282,
-          "source_start_seconds": 1917,
-          "attach_type": "track",
-          "track_index": 5,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 6,
@@ -365,6 +338,32 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "_kUaj9YylMM",
+      "title": "𝘿𝙖𝙣𝙘𝙞𝙣𝙜 𝘼𝙠𝙞 𝙍𝙤𝙨𝙚𝙣𝙩𝙝𝙖𝙡 Couldn't Get Out Of Fuwamoco's Head...",
+      "channel_name": "Desu Clip",
+      "published_at": null,
+      "duration_seconds": 59,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "TDESM4yaFlE",
+      "title": "【Romaji lyrics】マドロミ(Madoromi)・天音かなた・常闇トワ(AmaneKanata,TokoyamiTowa)【FUWAMOCO/stream(2023/11/19)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 282,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "0t7YioqLPko",
       "title": "Fuwamoco Felt The PRESSURE From Their Senpais Watching Them",

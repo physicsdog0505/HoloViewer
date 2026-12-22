@@ -213,34 +213,7 @@
         "Amane Kanata"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "Rf1F3qfwDq0",
-          "title": "在最後再次突破了極限的彼方... 這雙犬要繼承握力的地位 還差得有億點點遠呀w【Hololive中文精華】【Fuwamoco+天音彼方】",
-          "channel_name": "野生的全熟肉G / 野生のこんがり肉G",
-          "published_at": null,
-          "duration_seconds": 248,
-          "source_start_seconds": 4808,
-          "attach_type": "track",
-          "track_index": 10,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "a0y0gx5i-1E",
-          "title": "FuwaMoco和Kanata前輩的最後連動..Moco醬在最後忍不住哭了【FuwaMoco】【天音彼方】【Hololive 中文】",
-          "channel_name": "小恐龍烤肉屋【Vtuber中文精華】",
-          "published_at": null,
-          "duration_seconds": 59,
-          "source_start_seconds": 4808,
-          "attach_type": "track",
-          "track_index": 10,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     }
   ],
   "talk_chapters": [
@@ -334,6 +307,32 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "Rf1F3qfwDq0",
+      "title": "在最後再次突破了極限的彼方... 這雙犬要繼承握力的地位 還差得有億點點遠呀w【Hololive中文精華】【Fuwamoco+天音彼方】",
+      "channel_name": "野生的全熟肉G / 野生のこんがり肉G",
+      "published_at": null,
+      "duration_seconds": 248,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "a0y0gx5i-1E",
+      "title": "FuwaMoco和Kanata前輩的最後連動..Moco醬在最後忍不住哭了【FuwaMoco】【天音彼方】【Hololive 中文】",
+      "channel_name": "小恐龍烤肉屋【Vtuber中文精華】",
+      "published_at": null,
+      "duration_seconds": 59,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "-m5Ei2q9JDk",
       "title": "Kanata Squeezes Mococo and Fuwawa's Hands IRL After Breaking Her Grip Strength Record【Hololive】",

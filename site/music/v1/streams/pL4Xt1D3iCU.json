@@ -195,34 +195,7 @@
         "Ichijou Ririka"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "S3PPNtkJmHI",
-          "title": "8/7 草コメント数ランキング第3位 #一条莉々華 0時間42分ごろ",
-          "channel_name": "ホロライブの草コメ",
-          "published_at": null,
-          "duration_seconds": 60,
-          "source_start_seconds": 3579,
-          "attach_type": "track",
-          "track_index": 11,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "kP0aybJXEjs",
-          "title": "身體各處很僵硬的莉莉華社長‪🤣‬【Hololive中文精華】【一条莉々華/ホロライブ切り抜き】",
-          "channel_name": "陽馬 〈ヨウマ〉",
-          "published_at": null,
-          "duration_seconds": 42,
-          "source_start_seconds": 3579,
-          "attach_type": "track",
-          "track_index": 11,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 12,
@@ -260,6 +233,32 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "S3PPNtkJmHI",
+      "title": "8/7 草コメント数ランキング第3位 #一条莉々華 0時間42分ごろ",
+      "channel_name": "ホロライブの草コメ",
+      "published_at": null,
+      "duration_seconds": 60,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "kP0aybJXEjs",
+      "title": "身體各處很僵硬的莉莉華社長‪🤣‬【Hololive中文精華】【一条莉々華/ホロライブ切り抜き】",
+      "channel_name": "陽馬 〈ヨウマ〉",
+      "published_at": null,
+      "duration_seconds": 42,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "dKqrq04PaZU",
       "title": "【8月7日】ホロライブ草コメントランキング TOP10 Hololive funny moments ※ネタバレあり",

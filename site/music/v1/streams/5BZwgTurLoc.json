@@ -144,19 +144,6 @@
       "version_note": null,
       "clips": [
         {
-          "clip_video_id": "9uYGsRrG3qI",
-          "title": "【天音彼方】小小的身軀~爆發出威猛的歌唱力~\"唱/Ado\"(雙字幕)💫【Hololive/ホロライブ/天音かなた】 | 渣翻譯Vtuber | 歌曲翻譯剪輯",
-          "channel_name": "R.P.S. Channel",
-          "published_at": null,
-          "duration_seconds": 215,
-          "source_start_seconds": 3245,
-          "attach_type": "track",
-          "track_index": 6,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
           "clip_video_id": "eRYtADBaVNg",
           "title": "Kanata Sings Show (唱) By Ado",
           "channel_name": "Mira",
@@ -198,7 +185,21 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "9uYGsRrG3qI",
+      "title": "【天音彼方】小小的身軀~爆發出威猛的歌唱力~\"唱/Ado\"(雙字幕)💫【Hololive/ホロライブ/天音かなた】 | 渣翻譯Vtuber | 歌曲翻譯剪輯",
+      "channel_name": "R.P.S. Channel",
+      "published_at": null,
+      "duration_seconds": 215,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "5BZwgTurLoc",
   "source_generated_at": ""
 }

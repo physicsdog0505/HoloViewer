@@ -161,19 +161,6 @@
       "version_note": null,
       "clips": [
         {
-          "clip_video_id": "UOHo9wDon08",
-          "title": "Bad boy Rosetai wants to replace Aki's nose with an apple [Aki Rosenthal] [Hololive/ENG Sub]",
-          "channel_name": "tripmode the 2nd [Vtuber clips]",
-          "published_at": null,
-          "duration_seconds": 150,
-          "source_start_seconds": 3662,
-          "attach_type": "track",
-          "track_index": 7,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
           "clip_video_id": "XoxWysre0M8",
           "title": "#shorts 【亞綺·羅森塔爾】羅森隊的福利真好~不只被踩~亞綺甚至在上面跳舞呢🍎【Hololive/ホロライブ/アキロゼAkirose】 | 渣翻譯Vtuber",
           "channel_name": "R.P.S. Channel",
@@ -187,37 +174,11 @@
           "needs_gemini_match": false
         },
         {
-          "clip_video_id": "hGuSvgCvYr4",
-          "title": "Rosetai wants to become Aki's pet [Aki Rosenthal] [Hololive/ENG Sub]",
-          "channel_name": "tripmode the 2nd [Vtuber clips]",
-          "published_at": null,
-          "duration_seconds": 44,
-          "source_start_seconds": 3662,
-          "attach_type": "track",
-          "track_index": 7,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
           "clip_video_id": "vJrLQNnt8Es",
           "title": "#shorts 【亞綺·羅森塔爾】大家比較想成為亞綺姊姊的寵物而不是老公呢~!?🍎【Hololive/ホロライブ/アキロゼAkirose】 | 渣翻譯Vtuber",
           "channel_name": "R.P.S. Channel",
           "published_at": null,
           "duration_seconds": 39,
-          "source_start_seconds": 3662,
-          "attach_type": "track",
-          "track_index": 7,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "yNM2WHNXxGs",
-          "title": "Yagoo named Aki \"Aki Rosenthal\" after an anime character [Hololive/Eng sub]",
-          "channel_name": "Sushi Clips",
-          "published_at": null,
-          "duration_seconds": 65,
           "source_start_seconds": 3662,
           "attach_type": "track",
           "track_index": 7,
@@ -247,6 +208,45 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "UOHo9wDon08",
+      "title": "Bad boy Rosetai wants to replace Aki's nose with an apple [Aki Rosenthal] [Hololive/ENG Sub]",
+      "channel_name": "tripmode the 2nd [Vtuber clips]",
+      "published_at": null,
+      "duration_seconds": 150,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "hGuSvgCvYr4",
+      "title": "Rosetai wants to become Aki's pet [Aki Rosenthal] [Hololive/ENG Sub]",
+      "channel_name": "tripmode the 2nd [Vtuber clips]",
+      "published_at": null,
+      "duration_seconds": 44,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "yNM2WHNXxGs",
+      "title": "Yagoo named Aki \"Aki Rosenthal\" after an anime character [Hololive/Eng sub]",
+      "channel_name": "Sushi Clips",
+      "published_at": null,
+      "duration_seconds": 65,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "Ebq-cVKMjBk",
       "title": "Okay! Touch my Boing boing! [Hololive Aki Rose​]",

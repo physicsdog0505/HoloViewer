@@ -134,21 +134,7 @@
         "KAF"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "yscAa98_XXs",
-          "title": "Suisei flirth with KAF in her 3d anniversary",
-          "channel_name": "Bayu Hololive Clip",
-          "published_at": null,
-          "duration_seconds": 98,
-          "source_start_seconds": 1564,
-          "attach_type": "track",
-          "track_index": 7,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 8,
@@ -189,32 +175,6 @@
           "channel_name": "Mirumoru Ch. (Hololive Clips & Subs)",
           "published_at": null,
           "duration_seconds": 107,
-          "source_start_seconds": 2111,
-          "attach_type": "track",
-          "track_index": 9,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "p7Dield29Ms",
-          "title": "Suisei Fangirling Over \"Raise a Suilen\" When They Perform as Guest in Her 5th Anniversary [Hololive]",
-          "channel_name": "HoloLover",
-          "published_at": null,
-          "duration_seconds": 235,
-          "source_start_seconds": 2111,
-          "attach_type": "track",
-          "track_index": 9,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "vjeXiAA1N2k",
-          "title": "Sui-chan gets super excited for collabing with Bandori Group \"RAISE A SUILEN\" [Hololive Eng Sub]",
-          "channel_name": "PuniPuniClips",
-          "published_at": null,
-          "duration_seconds": 69,
           "source_start_seconds": 2111,
           "attach_type": "track",
           "track_index": 9,
@@ -286,21 +246,7 @@
         "Hoshimachi Suisei"
       ],
       "version_note": "2023 ver.",
-      "clips": [
-        {
-          "clip_video_id": "RyhsP8u1QhI",
-          "title": "Hoshimachi Suisei's nickname collection Part4【hololive/clip/Eng sub】",
-          "channel_name": "hololive clipland EN",
-          "published_at": null,
-          "duration_seconds": 579,
-          "source_start_seconds": 3747,
-          "attach_type": "track",
-          "track_index": 13,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     }
   ],
   "talk_chapters": [
@@ -354,6 +300,58 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "yscAa98_XXs",
+      "title": "Suisei flirth with KAF in her 3d anniversary",
+      "channel_name": "Bayu Hololive Clip",
+      "published_at": null,
+      "duration_seconds": 98,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "p7Dield29Ms",
+      "title": "Suisei Fangirling Over \"Raise a Suilen\" When They Perform as Guest in Her 5th Anniversary [Hololive]",
+      "channel_name": "HoloLover",
+      "published_at": null,
+      "duration_seconds": 235,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "vjeXiAA1N2k",
+      "title": "Sui-chan gets super excited for collabing with Bandori Group \"RAISE A SUILEN\" [Hololive Eng Sub]",
+      "channel_name": "PuniPuniClips",
+      "published_at": null,
+      "duration_seconds": 69,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "RyhsP8u1QhI",
+      "title": "Hoshimachi Suisei's nickname collection Part4【hololive/clip/Eng sub】",
+      "channel_name": "hololive clipland EN",
+      "published_at": null,
+      "duration_seconds": 579,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "0APktpURjuc",
       "title": "How Hololive Taught Me To Never Give Up",

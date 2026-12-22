@@ -83,21 +83,7 @@
         "ときのそら"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "Bz27SoCT2-Y",
-          "title": "HoloJP's 2025 - Hololive",
-          "channel_name": "Waifus Virtuales para Todos",
-          "published_at": null,
-          "duration_seconds": 454,
-          "source_start_seconds": 1102,
-          "attach_type": "track",
-          "track_index": 4,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 5,
@@ -239,6 +225,19 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "Bz27SoCT2-Y",
+      "title": "HoloJP's 2025 - Hololive",
+      "channel_name": "Waifus Virtuales para Todos",
+      "published_at": null,
+      "duration_seconds": 454,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "gSGN74PkBok",
       "title": "Sora Feels Suisei's Bibideba Is Too Low For Her (Tokino Sora / Hololive) [Eng Subs]",

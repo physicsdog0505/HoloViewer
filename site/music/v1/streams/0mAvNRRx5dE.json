@@ -35,34 +35,7 @@
         "Tokino Sora"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "B3snDEPyf8w",
-          "title": "可愛いbot、限界化ときのそら",
-          "channel_name": "ああがう_陳阿搞",
-          "published_at": null,
-          "duration_seconds": 317,
-          "source_start_seconds": 0,
-          "attach_type": "track",
-          "track_index": 1,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        },
-        {
-          "clip_video_id": "rcsMJY4ZylE",
-          "title": "Tokino Sora, 2022's all clips 【Hololive/English subtitles】",
-          "channel_name": "Hololover 切り抜き(Hololive Clips)",
-          "published_at": null,
-          "duration_seconds": 4468,
-          "source_start_seconds": 0,
-          "attach_type": "track",
-          "track_index": 1,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 2,
@@ -220,6 +193,32 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "B3snDEPyf8w",
+      "title": "可愛いbot、限界化ときのそら",
+      "channel_name": "ああがう_陳阿搞",
+      "published_at": null,
+      "duration_seconds": 317,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "rcsMJY4ZylE",
+      "title": "Tokino Sora, 2022's all clips 【Hololive/English subtitles】",
+      "channel_name": "Hololover 切り抜き(Hololive Clips)",
+      "published_at": null,
+      "duration_seconds": 4468,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "_hmmiZebxf8",
       "title": "Sora entertains everyone with her moving on stream.【Hololive/English subtitles】",

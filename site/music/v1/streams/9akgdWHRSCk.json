@@ -115,21 +115,7 @@
         "轟はじめ"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "b6mzDb18IgQ",
-          "title": "【歌枠】ReGLOSS次のデュエット曲 莉々華ちゃんと出すならどんな曲か悩むばんちょ―【ホロライブ切り抜き/轟はじめ】",
-          "channel_name": "ばんきちゃ【ホロライブ 轟はじめ切り抜き】",
-          "published_at": null,
-          "duration_seconds": 279,
-          "source_start_seconds": 2134,
-          "attach_type": "track",
-          "track_index": 6,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 7,
@@ -286,7 +272,21 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "b6mzDb18IgQ",
+      "title": "【歌枠】ReGLOSS次のデュエット曲 莉々華ちゃんと出すならどんな曲か悩むばんちょ―【ホロライブ切り抜き/轟はじめ】",
+      "channel_name": "ばんきちゃ【ホロライブ 轟はじめ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 279,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "9akgdWHRSCk",
   "source_generated_at": ""
 }

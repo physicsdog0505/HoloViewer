@@ -163,21 +163,7 @@
         "Tsunomaki Watame"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "eulggv86BEE",
-          "title": "【9/5】ホロライブの昨日の見所まとめてみました【大神ミオ・白上フブキ・宝鐘マリン・博衣こより・百鬼あやめ・天音かなた・兎田ぺこら・角巻わため・沙花叉クロヱ・雪花ラミィ/ホロライブ切り抜き】",
-          "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
-          "published_at": null,
-          "duration_seconds": 1186,
-          "source_start_seconds": 4795,
-          "attach_type": "track",
-          "track_index": 9,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 10,
@@ -231,6 +217,19 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "eulggv86BEE",
+      "title": "【9/5】ホロライブの昨日の見所まとめてみました【大神ミオ・白上フブキ・宝鐘マリン・博衣こより・百鬼あやめ・天音かなた・兎田ぺこら・角巻わため・沙花叉クロヱ・雪花ラミィ/ホロライブ切り抜き】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 1186,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "49PdctmPrbg",
       "title": "【4年分】わためは悪くないよね?まとめ【角巻わため/ホロライブ切り抜き】",

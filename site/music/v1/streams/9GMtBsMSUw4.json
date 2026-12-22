@@ -297,21 +297,7 @@
         "IRyS"
       ],
       "version_note": null,
-      "clips": [
-        {
-          "clip_video_id": "u7VAqO4Rhj0",
-          "title": "Samurai Hearts / IRyS Sings / HoloLive EN Songs",
-          "channel_name": "HoloLive Sings",
-          "published_at": null,
-          "duration_seconds": 190,
-          "source_start_seconds": 3762,
-          "attach_type": "track",
-          "track_index": 8,
-          "talk_index": null,
-          "match_method": "title_alias_match",
-          "needs_gemini_match": false
-        }
-      ]
+      "clips": []
     },
     {
       "track_index": 9,
@@ -376,6 +362,19 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "u7VAqO4Rhj0",
+      "title": "Samurai Hearts / IRyS Sings / HoloLive EN Songs",
+      "channel_name": "HoloLive Sings",
+      "published_at": null,
+      "duration_seconds": 190,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "-68lmQvg0PM",
       "title": "Irys Compilación de covers/ Hololive Música #2",
