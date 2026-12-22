@@ -1,7 +1,7 @@
 {
   "schema_version": "holodocchi.music.glossary.v1",
-  "generated_at": "2026-12-22T01:40:16Z",
-  "song_count": 7943,
+  "generated_at": "2026-12-22T12:21:40Z",
+  "song_count": 7956,
   "songs": {
     "song_0016f34e66": {
       "song_id": "song_0016f34e66",
@@ -189,7 +189,7 @@
       ],
       "performance_count": 20,
       "first_seen_at": "2026-12-13T14:50:16Z",
-      "updated_at": "2026-12-22T01:40:16Z"
+      "updated_at": "2026-12-22T12:21:40Z"
     },
     "song_004746b587": {
       "song_id": "song_004746b587",
@@ -1119,7 +1119,7 @@
         "うっせぇわ / Usseewa (feat. Nekomata Okayu)",
         "Ado"
       ],
-      "performance_count": 1,
+      "performance_count": 0,
       "first_seen_at": "2026-12-22T01:40:05Z",
       "updated_at": "2026-12-22T01:40:05Z"
     },
@@ -1297,7 +1297,7 @@
       ],
       "performance_count": 98,
       "first_seen_at": "2026-12-13T14:50:16Z",
-      "updated_at": "2026-12-22T01:40:16Z"
+      "updated_at": "2026-12-22T12:21:40Z"
     },
     "song_0208389f54": {
       "song_id": "song_0208389f54",
@@ -2338,7 +2338,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-22T01:40:16Z"
+      "updated_at": "2026-12-22T12:21:40Z"
     },
     "song_03f9e54932": {
       "song_id": "song_03f9e54932",
@@ -2423,7 +2423,7 @@
       ],
       "performance_count": 34,
       "first_seen_at": "2026-12-13T18:28:35Z",
-      "updated_at": "2026-12-22T01:40:16Z"
+      "updated_at": "2026-12-22T12:21:40Z"
     },
     "song_042cf4ad1d": {
       "song_id": "song_042cf4ad1d",
@@ -2511,7 +2511,7 @@
       ],
       "performance_count": 56,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-22T01:40:16Z"
+      "updated_at": "2026-12-22T12:21:40Z"
     },
     "song_043c7a4059": {
       "song_id": "song_043c7a4059",
@@ -3318,7 +3318,7 @@
       ],
       "performance_count": 25,
       "first_seen_at": "2026-12-13T14:34:54Z",
-      "updated_at": "2026-12-22T01:40:16Z"
+      "updated_at": "2026-12-22T12:21:40Z"
     },
     "song_058fef3a1d": {
       "song_id": "song_058fef3a1d",
@@ -4198,7 +4198,7 @@
       ],
       "performance_count": 4,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-22T01:40:16Z"
+      "updated_at": "2026-12-22T12:21:40Z"
     },
     "song_06eb8b31ce": {
       "song_id": "song_06eb8b31ce",
@@ -4226,11 +4226,12 @@
       "original_artist": "DAOKO×米津玄師",
       "aliases": [
         "打上花火 / Uchiage Hanabi",
-        "DAOKO×米津玄師"
+        "DAOKO×米津玄師",
+        "打上花火 / Uchiage Hanabi (feat. Nakiri Ayame, Houshou Marine)"
       ],
-      "performance_count": 1,
+      "performance_count": 2,
       "first_seen_at": "2026-12-22T01:32:35Z",
-      "updated_at": "2026-12-22T01:32:35Z"
+      "updated_at": "2026-12-22T12:21:40Z"
     },
     "song_06f037a625": {
       "song_id": "song_06f037a625",
@@ -6842,7 +6843,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-22T01:40:16Z"
+      "updated_at": "2026-12-22T12:21:40Z"
     },
     "song_0c504e6fed": {
       "song_id": "song_0c504e6fed",
@@ -7111,7 +7112,7 @@
         "感電 / Kanden (feat. Nekomata Okayu)",
         "米津玄師"
       ],
-      "performance_count": 1,
+      "performance_count": 0,
       "first_seen_at": "2026-12-22T01:40:05Z",
       "updated_at": "2026-12-22T01:40:05Z"
     },
@@ -7415,7 +7416,7 @@
       ],
       "performance_count": 26,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-22T01:40:16Z"
+      "updated_at": "2026-12-22T12:21:40Z"
     },
     "song_0d543d9fe6": {
       "song_id": "song_0d543d9fe6",
@@ -7789,7 +7790,7 @@
         "夢見る空へ / Yumemiru Sora He (feat. Nakiri Ayame, Houshou Marine)",
         "hololive IDOL PROJECT"
       ],
-      "performance_count": 1,
+      "performance_count": 0,
       "first_seen_at": "2026-12-22T01:40:05Z",
       "updated_at": "2026-12-22T01:40:05Z"
     },
@@ -10431,7 +10432,7 @@
       ],
       "performance_count": 26,
       "first_seen_at": "2026-12-13T18:28:35Z",
-      "updated_at": "2026-12-22T01:40:16Z"
+      "updated_at": "2026-12-22T12:21:40Z"
     },
     "song_133ed9c3e1": {
       "song_id": "song_133ed9c3e1",
@@ -10507,7 +10508,7 @@
       ],
       "performance_count": 50,
       "first_seen_at": "2026-12-13T14:50:16Z",
-      "updated_at": "2026-12-22T01:40:16Z"
+      "updated_at": "2026-12-22T12:21:40Z"
     },
     "song_1352c04018": {
       "song_id": "song_1352c04018",
@@ -10778,7 +10779,7 @@
       ],
       "performance_count": 4,
       "first_seen_at": "2026-12-14T05:33:30Z",
-      "updated_at": "2026-12-22T01:40:16Z"
+      "updated_at": "2026-12-22T12:21:40Z"
     },
     "song_1425ab445e": {
       "song_id": "song_1425ab445e",
@@ -11216,7 +11217,7 @@
       ],
       "performance_count": 18,
       "first_seen_at": "2026-12-14T05:33:30Z",
-      "updated_at": "2026-12-22T01:40:16Z"
+      "updated_at": "2026-12-22T12:21:40Z"
     },
     "song_14e2455062": {
       "song_id": "song_14e2455062",
@@ -13190,7 +13191,7 @@
         "ハレ晴レユカイ / Hare Hare Yukai (feat. Nekomata Okayu)",
         "平野 綾、茅原実里、後藤邑子"
       ],
-      "performance_count": 1,
+      "performance_count": 0,
       "first_seen_at": "2026-12-22T01:40:05Z",
       "updated_at": "2026-12-22T01:40:05Z"
     },
@@ -13342,7 +13343,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-13T18:28:35Z",
-      "updated_at": "2026-12-22T01:40:16Z"
+      "updated_at": "2026-12-22T12:21:40Z"
     },
     "song_18b372b01b": {
       "song_id": "song_18b372b01b",
@@ -14321,7 +14322,7 @@
       ],
       "performance_count": 104,
       "first_seen_at": "2026-12-13T14:50:16Z",
-      "updated_at": "2026-12-22T01:40:16Z"
+      "updated_at": "2026-12-22T12:21:40Z"
     },
     "song_1acab5c8a7": {
       "song_id": "song_1acab5c8a7",
@@ -14555,7 +14556,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-22T01:40:16Z"
+      "updated_at": "2026-12-22T12:21:40Z"
     },
     "song_1b3a724374": {
       "song_id": "song_1b3a724374",
@@ -15082,7 +15083,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-22T01:40:16Z"
+      "updated_at": "2026-12-22T12:21:40Z"
     },
     "song_1c615fcb2b": {
       "song_id": "song_1c615fcb2b",
@@ -15233,6 +15234,20 @@
       "performance_count": 15,
       "first_seen_at": "2026-12-13T14:50:16Z",
       "updated_at": "2026-12-14T12:06:29Z"
+    },
+    "song_1cb70f9961": {
+      "song_id": "song_1cb70f9961",
+      "canonical_key": "残酷な天使のテーゼacruelangelsthesis||高橋洋子",
+      "title_canonical": "残酷な天使のテーゼ / A Cruel Angel's Thesis",
+      "original_artist": "高橋洋子",
+      "aliases": [
+        "残酷な天使のテーゼ / A Cruel Angel's Thesis",
+        "残酷な天使のテーゼ / A Cruel Angel's Thesis (feat. Nakiri Ayame, Houshou Marine)",
+        "高橋洋子"
+      ],
+      "performance_count": 1,
+      "first_seen_at": "2026-12-22T12:21:40Z",
+      "updated_at": "2026-12-22T12:21:40Z"
     },
     "song_1cc4bc5b2d": {
       "song_id": "song_1cc4bc5b2d",
@@ -16936,7 +16951,7 @@
         "ヴィラン / Villain (feat. Nekomata Okayu)",
         "てにをは"
       ],
-      "performance_count": 1,
+      "performance_count": 0,
       "first_seen_at": "2026-12-22T01:40:05Z",
       "updated_at": "2026-12-22T01:40:05Z"
     },
@@ -17525,7 +17540,7 @@
         "おちゃめ機能 / Ochame Kinou (ft. Zeta)",
         "ゴジマジP feat. 重音テト"
       ],
-      "performance_count": 1,
+      "performance_count": 0,
       "first_seen_at": "2026-12-22T01:40:05Z",
       "updated_at": "2026-12-22T01:40:05Z"
     },
@@ -17710,7 +17725,7 @@
         "秒針を噛む / Byoushin wo Kamu (feat. Nakiri Ayame, Houshou Marine)",
         "ずっと真夜中でいいのに。"
       ],
-      "performance_count": 1,
+      "performance_count": 0,
       "first_seen_at": "2026-12-22T01:40:05Z",
       "updated_at": "2026-12-22T01:40:05Z"
     },
@@ -18610,7 +18625,7 @@
         "乙女解剖 / Otome Kaibou (feat. Nekomata Okayu)",
         "DECO*27"
       ],
-      "performance_count": 1,
+      "performance_count": 0,
       "first_seen_at": "2026-12-22T01:40:05Z",
       "updated_at": "2026-12-22T01:40:05Z"
     },
@@ -23003,7 +23018,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T05:33:30Z",
-      "updated_at": "2026-12-22T01:40:16Z"
+      "updated_at": "2026-12-22T12:21:40Z"
     },
     "song_2b5dc0c225": {
       "song_id": "song_2b5dc0c225",
@@ -23573,7 +23588,7 @@
       ],
       "performance_count": 53,
       "first_seen_at": "2026-12-13T14:50:16Z",
-      "updated_at": "2026-12-22T01:40:16Z"
+      "updated_at": "2026-12-22T12:21:40Z"
     },
     "song_2c50072e79": {
       "song_id": "song_2c50072e79",
@@ -25218,7 +25233,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-13T18:28:35Z",
-      "updated_at": "2026-12-22T01:40:16Z"
+      "updated_at": "2026-12-22T12:21:40Z"
     },
     "song_300709181a": {
       "song_id": "song_300709181a",
@@ -25620,11 +25635,12 @@
       "original_artist": "YOASOBI",
       "aliases": [
         "夜に駆ける / Yoru ni Kakeru",
-        "YOASOBI"
+        "YOASOBI",
+        "夜に駆ける / Yoru ni Kakeru (feat. Nekomata Okayu)"
       ],
-      "performance_count": 4,
+      "performance_count": 5,
       "first_seen_at": "2026-12-22T01:32:35Z",
-      "updated_at": "2026-12-22T01:32:35Z"
+      "updated_at": "2026-12-22T12:21:40Z"
     },
     "song_30a1982a37": {
       "song_id": "song_30a1982a37",
@@ -28781,6 +28797,20 @@
       "first_seen_at": "2026-12-13T18:28:13Z",
       "updated_at": "2026-12-20T01:31:11Z"
     },
+    "song_37070567d9": {
+      "song_id": "song_37070567d9",
+      "canonical_key": "snowhalationtake1||μs",
+      "title_canonical": "Snow halation (Take 1)",
+      "original_artist": "μ's",
+      "aliases": [
+        "Snow halation (Take 1)",
+        "Snow halation (ft. Zeta) (Take 1)",
+        "μ's"
+      ],
+      "performance_count": 1,
+      "first_seen_at": "2026-12-22T12:21:40Z",
+      "updated_at": "2026-12-22T12:21:40Z"
+    },
     "song_3708a2dc32": {
       "song_id": "song_3708a2dc32",
       "canonical_key": "waterbluenewworld||aqours",
@@ -29280,7 +29310,7 @@
         "Snow halation (ft. Zeta) (Take 1)",
         "μ's"
       ],
-      "performance_count": 1,
+      "performance_count": 0,
       "first_seen_at": "2026-12-22T01:40:05Z",
       "updated_at": "2026-12-22T01:40:05Z"
     },
@@ -30658,11 +30688,13 @@
       "original_artist": "ずっと真夜中でいいのに。",
       "aliases": [
         "秒針を噛む / Byoushin wo Kamu",
-        "ずっと真夜中でいいのに。"
+        "ずっと真夜中でいいのに。",
+        "秒針を噛む / Byoushin wo Kamu (feat. Nakiri Ayame, Houshou Marine)",
+        "秒針を噛む / Byoushin wo Kamu (feat. Nekomata Okayu)"
       ],
-      "performance_count": 1,
+      "performance_count": 3,
       "first_seen_at": "2026-12-22T01:40:05Z",
-      "updated_at": "2026-12-22T01:40:05Z"
+      "updated_at": "2026-12-22T12:21:40Z"
     },
     "song_3aa89b6dd3": {
       "song_id": "song_3aa89b6dd3",
@@ -30853,7 +30885,7 @@
       ],
       "performance_count": 11,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-22T01:40:16Z"
+      "updated_at": "2026-12-22T12:21:40Z"
     },
     "song_3b489e91df": {
       "song_id": "song_3b489e91df",
@@ -32098,7 +32130,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T05:33:30Z",
-      "updated_at": "2026-12-22T01:40:16Z"
+      "updated_at": "2026-12-22T12:21:40Z"
     },
     "song_3d87e835d0": {
       "song_id": "song_3d87e835d0",
@@ -32874,11 +32906,12 @@
       "original_artist": "米津玄師",
       "aliases": [
         "感電 / Kanden",
-        "米津玄師"
+        "米津玄師",
+        "感電 / Kanden (feat. Nekomata Okayu)"
       ],
-      "performance_count": 1,
+      "performance_count": 2,
       "first_seen_at": "2026-12-22T01:40:05Z",
-      "updated_at": "2026-12-22T01:40:05Z"
+      "updated_at": "2026-12-22T12:21:40Z"
     },
     "song_3ed23b0ec7": {
       "song_id": "song_3ed23b0ec7",
@@ -33273,7 +33306,7 @@
       ],
       "performance_count": 4,
       "first_seen_at": "2026-12-13T18:28:35Z",
-      "updated_at": "2026-12-22T01:40:16Z"
+      "updated_at": "2026-12-22T12:21:40Z"
     },
     "song_3fa81ebcb0": {
       "song_id": "song_3fa81ebcb0",
@@ -33297,7 +33330,7 @@
         "グッバイ宣言 / Good-Bye Declaration (feat. Nekomata Okayu)",
         "Chinozo"
       ],
-      "performance_count": 1,
+      "performance_count": 0,
       "first_seen_at": "2026-12-22T01:40:05Z",
       "updated_at": "2026-12-22T01:40:05Z"
     },
@@ -34379,7 +34412,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T05:33:30Z",
-      "updated_at": "2026-12-22T01:40:16Z"
+      "updated_at": "2026-12-22T12:21:40Z"
     },
     "song_41c996683a": {
       "song_id": "song_41c996683a",
@@ -34552,7 +34585,7 @@
       ],
       "performance_count": 13,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-22T01:40:16Z"
+      "updated_at": "2026-12-22T12:21:40Z"
     },
     "song_421919bdc0": {
       "song_id": "song_421919bdc0",
@@ -34616,7 +34649,7 @@
       ],
       "performance_count": 6,
       "first_seen_at": "2026-12-13T14:50:16Z",
-      "updated_at": "2026-12-22T01:40:16Z"
+      "updated_at": "2026-12-22T12:21:40Z"
     },
     "song_4228a0eb8a": {
       "song_id": "song_4228a0eb8a",
@@ -35348,7 +35381,7 @@
         "怪物 / Monster (feat. Nekomata Okayu)",
         "YOASOBI"
       ],
-      "performance_count": 1,
+      "performance_count": 0,
       "first_seen_at": "2026-12-22T01:40:05Z",
       "updated_at": "2026-12-22T01:40:05Z"
     },
@@ -35583,7 +35616,7 @@
         "天城越え / Amagi Goe (feat. Nakiri Ayame, Houshou Marine)",
         "石川さゆり"
       ],
-      "performance_count": 1,
+      "performance_count": 0,
       "first_seen_at": "2026-12-22T01:40:05Z",
       "updated_at": "2026-12-22T01:40:05Z"
     },
@@ -35611,7 +35644,7 @@
         "可愛くてごめん / Kawaikute Gomen (ft. Zeta)",
         "HoneyWorks"
       ],
-      "performance_count": 1,
+      "performance_count": 0,
       "first_seen_at": "2026-12-22T01:40:05Z",
       "updated_at": "2026-12-22T01:40:05Z"
     },
@@ -36110,7 +36143,7 @@
       ],
       "performance_count": 14,
       "first_seen_at": "2026-12-13T18:28:35Z",
-      "updated_at": "2026-12-22T01:40:16Z"
+      "updated_at": "2026-12-22T12:21:40Z"
     },
     "song_451d86e8ce": {
       "song_id": "song_451d86e8ce",
@@ -36390,7 +36423,7 @@
       ],
       "performance_count": 21,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-22T01:40:16Z"
+      "updated_at": "2026-12-22T12:21:40Z"
     },
     "song_45975784d8": {
       "song_id": "song_45975784d8",
@@ -36683,7 +36716,7 @@
       ],
       "performance_count": 13,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-22T01:40:16Z"
+      "updated_at": "2026-12-22T12:21:40Z"
     },
     "song_461b47b87d": {
       "song_id": "song_461b47b87d",
@@ -36752,7 +36785,7 @@
       ],
       "performance_count": 2,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-22T01:40:16Z"
+      "updated_at": "2026-12-22T12:21:40Z"
     },
     "song_4647cf69cb": {
       "song_id": "song_4647cf69cb",
@@ -37025,7 +37058,7 @@
         "残酷な天使のテーゼ / A Cruel Angel's Thesis (feat. Nakiri Ayame, Houshou Marine)",
         "高橋洋子"
       ],
-      "performance_count": 1,
+      "performance_count": 0,
       "first_seen_at": "2026-12-22T01:40:05Z",
       "updated_at": "2026-12-22T01:40:05Z"
     },
@@ -40565,7 +40598,7 @@
       ],
       "performance_count": 11,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-22T01:40:16Z"
+      "updated_at": "2026-12-22T12:21:40Z"
     },
     "song_4c7f2bd47b": {
       "song_id": "song_4c7f2bd47b",
@@ -41703,7 +41736,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-22T01:40:16Z"
+      "updated_at": "2026-12-22T12:21:40Z"
     },
     "song_4e3e46f784": {
       "song_id": "song_4e3e46f784",
@@ -43460,7 +43493,7 @@
       ],
       "performance_count": 7,
       "first_seen_at": "2026-12-13T19:13:52Z",
-      "updated_at": "2026-12-22T01:40:16Z"
+      "updated_at": "2026-12-22T12:21:40Z"
     },
     "song_5208350b5f": {
       "song_id": "song_5208350b5f",
@@ -44728,11 +44761,12 @@
       "original_artist": "YOASOBI",
       "aliases": [
         "怪物 / Monster",
-        "YOASOBI"
+        "YOASOBI",
+        "怪物 / Monster (feat. Nekomata Okayu)"
       ],
-      "performance_count": 2,
+      "performance_count": 3,
       "first_seen_at": "2026-12-22T01:32:35Z",
-      "updated_at": "2026-12-22T01:32:35Z"
+      "updated_at": "2026-12-22T12:21:40Z"
     },
     "song_54112e6f35": {
       "song_id": "song_54112e6f35",
@@ -44984,11 +45018,12 @@
       "original_artist": "Tatsuro Yamashita",
       "aliases": [
         "Ride on Time",
-        "Tatsuro Yamashita"
+        "Tatsuro Yamashita",
+        "Ride On Time (ft. Zeta)"
       ],
-      "performance_count": 1,
+      "performance_count": 2,
       "first_seen_at": "2026-12-22T01:40:05Z",
-      "updated_at": "2026-12-22T01:40:05Z"
+      "updated_at": "2026-12-22T12:21:40Z"
     },
     "song_54984aa7ed": {
       "song_id": "song_54984aa7ed",
@@ -45769,7 +45804,7 @@
       ],
       "performance_count": 120,
       "first_seen_at": "2026-12-13T14:34:54Z",
-      "updated_at": "2026-12-22T01:40:16Z"
+      "updated_at": "2026-12-22T12:21:40Z"
     },
     "song_56285f51ec": {
       "song_id": "song_56285f51ec",
@@ -46147,7 +46182,7 @@
       ],
       "performance_count": 20,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-22T01:40:16Z"
+      "updated_at": "2026-12-22T12:21:40Z"
     },
     "song_56b937b1b8": {
       "song_id": "song_56b937b1b8",
@@ -46348,7 +46383,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-22T01:40:16Z"
+      "updated_at": "2026-12-22T12:21:40Z"
     },
     "song_56f8fbe80c": {
       "song_id": "song_56f8fbe80c",
@@ -46647,7 +46682,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-22T01:40:16Z"
+      "updated_at": "2026-12-22T12:21:40Z"
     },
     "song_576e9ed57e": {
       "song_id": "song_576e9ed57e",
@@ -47760,11 +47795,12 @@
       "original_artist": "AKINO",
       "aliases": [
         "創聖のアクエリオン / Sousei No Aquarion",
-        "AKINO"
+        "AKINO",
+        "創聖のアクエリオン / Sousei no Aquarion (feat. Nakiri Ayame, Houshou Marine)"
       ],
-      "performance_count": 8,
+      "performance_count": 9,
       "first_seen_at": "2026-12-22T01:40:05Z",
-      "updated_at": "2026-12-22T01:40:05Z"
+      "updated_at": "2026-12-22T12:21:40Z"
     },
     "song_5a2c63ecbb": {
       "song_id": "song_5a2c63ecbb",
@@ -49187,7 +49223,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-22T01:40:16Z"
+      "updated_at": "2026-12-22T12:21:40Z"
     },
     "song_5cfb223abe": {
       "song_id": "song_5cfb223abe",
@@ -49448,7 +49484,7 @@
       ],
       "performance_count": 16,
       "first_seen_at": "2026-12-13T19:13:52Z",
-      "updated_at": "2026-12-22T01:40:16Z"
+      "updated_at": "2026-12-22T12:21:40Z"
     },
     "song_5d94df6300": {
       "song_id": "song_5d94df6300",
@@ -49726,11 +49762,12 @@
       "original_artist": "石川さゆり",
       "aliases": [
         "天城越え / Amagi Goe",
-        "石川さゆり"
+        "石川さゆり",
+        "天城越え / Amagi Goe (feat. Nakiri Ayame, Houshou Marine)"
       ],
-      "performance_count": 1,
+      "performance_count": 2,
       "first_seen_at": "2026-12-22T01:40:05Z",
-      "updated_at": "2026-12-22T01:40:05Z"
+      "updated_at": "2026-12-22T12:21:40Z"
     },
     "song_5e136fcdaa": {
       "song_id": "song_5e136fcdaa",
@@ -50372,7 +50409,7 @@
         "夜に駆ける / Yoru ni Kakeru (feat. Nekomata Okayu)",
         "YOASOBI"
       ],
-      "performance_count": 1,
+      "performance_count": 0,
       "first_seen_at": "2026-12-22T01:40:05Z",
       "updated_at": "2026-12-22T01:40:05Z"
     },
@@ -50912,6 +50949,20 @@
       "first_seen_at": "2026-12-14T13:24:51Z",
       "updated_at": "2026-12-14T13:24:51Z"
     },
+    "song_60e020f02b": {
+      "song_id": "song_60e020f02b",
+      "canonical_key": "グッバイ宣言goodbyedeclaration||chinozo",
+      "title_canonical": "グッバイ宣言 / Good-Bye Declaration",
+      "original_artist": "Chinozo",
+      "aliases": [
+        "グッバイ宣言 / Good-Bye Declaration",
+        "グッバイ宣言 / Good-Bye Declaration (feat. Nekomata Okayu)",
+        "Chinozo"
+      ],
+      "performance_count": 1,
+      "first_seen_at": "2026-12-22T12:21:40Z",
+      "updated_at": "2026-12-22T12:21:40Z"
+    },
     "song_60e3dd8439": {
       "song_id": "song_60e3dd8439",
       "canonical_key": "明日はあたしの風が吹く||前田愛",
@@ -51035,6 +51086,21 @@
       "performance_count": 4,
       "first_seen_at": "2026-12-13T18:28:35Z",
       "updated_at": "2026-12-14T05:33:30Z"
+    },
+    "song_6120fcc880": {
+      "song_id": "song_6120fcc880",
+      "canonical_key": "うっせぇわusseewa||ado",
+      "title_canonical": "うっせぇわ / Usseewa",
+      "original_artist": "Ado",
+      "aliases": [
+        "うっせぇわ / Usseewa",
+        "うっせぇわ / Usseewa (feat. Nakiri Ayame, Houshou Marine)",
+        "Ado",
+        "うっせぇわ / Usseewa (feat. Nekomata Okayu)"
+      ],
+      "performance_count": 2,
+      "first_seen_at": "2026-12-22T12:21:40Z",
+      "updated_at": "2026-12-22T12:21:40Z"
     },
     "song_6123f92de1": {
       "song_id": "song_6123f92de1",
@@ -51883,7 +51949,7 @@
         "うまぴょい伝説 / Umapyoi Densetsu (feat. Nekomata Okayu)",
         "ウマ娘"
       ],
-      "performance_count": 1,
+      "performance_count": 0,
       "first_seen_at": "2026-12-22T01:40:05Z",
       "updated_at": "2026-12-22T01:40:05Z"
     },
@@ -53831,7 +53897,7 @@
       ],
       "performance_count": 8,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-22T01:40:16Z"
+      "updated_at": "2026-12-22T12:21:40Z"
     },
     "song_660b704a5a": {
       "song_id": "song_660b704a5a",
@@ -56325,7 +56391,7 @@
       ],
       "performance_count": 3,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-22T01:40:16Z"
+      "updated_at": "2026-12-22T12:21:40Z"
     },
     "song_6a8488b7b0": {
       "song_id": "song_6a8488b7b0",
@@ -57844,7 +57910,7 @@
       ],
       "performance_count": 67,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-22T01:40:16Z"
+      "updated_at": "2026-12-22T12:21:40Z"
     },
     "song_6d8309e6cb": {
       "song_id": "song_6d8309e6cb",
@@ -59732,7 +59798,7 @@
       ],
       "performance_count": 9,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-22T01:40:16Z"
+      "updated_at": "2026-12-22T12:21:40Z"
     },
     "song_70bc258a67": {
       "song_id": "song_70bc258a67",
@@ -60511,7 +60577,7 @@
       ],
       "performance_count": 33,
       "first_seen_at": "2026-12-13T14:34:54Z",
-      "updated_at": "2026-12-22T01:40:16Z"
+      "updated_at": "2026-12-22T12:21:40Z"
     },
     "song_721f9b2850": {
       "song_id": "song_721f9b2850",
@@ -60701,7 +60767,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-22T01:40:16Z"
+      "updated_at": "2026-12-22T12:21:40Z"
     },
     "song_7288deccf7": {
       "song_id": "song_7288deccf7",
@@ -61236,7 +61302,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-22T01:40:16Z"
+      "updated_at": "2026-12-22T12:21:40Z"
     },
     "song_7373eedc4f": {
       "song_id": "song_7373eedc4f",
@@ -61986,7 +62052,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-22T01:40:16Z"
+      "updated_at": "2026-12-22T12:21:40Z"
     },
     "song_750a79265d": {
       "song_id": "song_750a79265d",
@@ -62352,7 +62418,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T05:33:30Z",
-      "updated_at": "2026-12-22T01:40:16Z"
+      "updated_at": "2026-12-22T12:21:40Z"
     },
     "song_75c9490da1": {
       "song_id": "song_75c9490da1",
@@ -64135,11 +64201,12 @@
       "original_artist": "ClariS",
       "aliases": [
         "コネクト / Connect",
-        "ClariS"
+        "ClariS",
+        "コネクト / Connect (feat. Nakiri Ayame, Houshou Marine)"
       ],
-      "performance_count": 2,
+      "performance_count": 3,
       "first_seen_at": "2026-12-22T01:32:35Z",
-      "updated_at": "2026-12-22T01:32:35Z"
+      "updated_at": "2026-12-22T12:21:40Z"
     },
     "song_78e89c08bc": {
       "song_id": "song_78e89c08bc",
@@ -64219,7 +64286,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T05:33:30Z",
-      "updated_at": "2026-12-22T01:40:16Z"
+      "updated_at": "2026-12-22T12:21:40Z"
     },
     "song_78f5373706": {
       "song_id": "song_78f5373706",
@@ -64735,7 +64802,7 @@
       ],
       "performance_count": 125,
       "first_seen_at": "2026-12-13T14:34:54Z",
-      "updated_at": "2026-12-22T01:40:16Z"
+      "updated_at": "2026-12-22T12:21:40Z"
     },
     "song_79ea29a8e7": {
       "song_id": "song_79ea29a8e7",
@@ -64860,7 +64927,7 @@
         "ウィーアー! / We Are! (feat. Nekomata Okayu)",
         "きただにひろし"
       ],
-      "performance_count": 1,
+      "performance_count": 0,
       "first_seen_at": "2026-12-22T01:40:05Z",
       "updated_at": "2026-12-22T01:40:05Z"
     },
@@ -65384,6 +65451,20 @@
       "performance_count": 1,
       "first_seen_at": "2026-12-14T12:06:29Z",
       "updated_at": "2026-12-14T12:06:29Z"
+    },
+    "song_7b73253fa8": {
+      "song_id": "song_7b73253fa8",
+      "canonical_key": "可愛くてごめんkawaikutegomen||honeyworks",
+      "title_canonical": "可愛くてごめん / Kawaikute Gomen",
+      "original_artist": "HoneyWorks",
+      "aliases": [
+        "可愛くてごめん / Kawaikute Gomen",
+        "可愛くてごめん / Kawaikute Gomen (ft. Zeta)",
+        "HoneyWorks"
+      ],
+      "performance_count": 1,
+      "first_seen_at": "2026-12-22T12:21:40Z",
+      "updated_at": "2026-12-22T12:21:40Z"
     },
     "song_7b7422eb28": {
       "song_id": "song_7b7422eb28",
@@ -67818,7 +67899,7 @@
         "Ride On Time (ft. Zeta)",
         "Tatsuro Yamashita"
       ],
-      "performance_count": 1,
+      "performance_count": 0,
       "first_seen_at": "2026-12-22T01:40:05Z",
       "updated_at": "2026-12-22T01:40:05Z"
     },
@@ -70576,7 +70657,7 @@
         "ヴァンパイア / The Vampire (feat. Nekomata Okayu)",
         "DECO*27"
       ],
-      "performance_count": 1,
+      "performance_count": 0,
       "first_seen_at": "2026-12-22T01:40:05Z",
       "updated_at": "2026-12-22T01:40:05Z"
     },
@@ -71489,7 +71570,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-13T18:28:35Z",
-      "updated_at": "2026-12-22T01:40:16Z"
+      "updated_at": "2026-12-22T12:21:40Z"
     },
     "song_870ba1d6e2": {
       "song_id": "song_870ba1d6e2",
@@ -72691,7 +72772,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T05:33:30Z",
-      "updated_at": "2026-12-22T01:40:16Z"
+      "updated_at": "2026-12-22T12:21:40Z"
     },
     "song_8952bfe6dc": {
       "song_id": "song_8952bfe6dc",
@@ -73551,7 +73632,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-22T01:40:16Z"
+      "updated_at": "2026-12-22T12:21:40Z"
     },
     "song_8aa8656932": {
       "song_id": "song_8aa8656932",
@@ -73984,7 +74065,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-22T01:40:16Z"
+      "updated_at": "2026-12-22T12:21:40Z"
     },
     "song_8bb8619c7f": {
       "song_id": "song_8bb8619c7f",
@@ -74117,7 +74198,7 @@
       ],
       "performance_count": 59,
       "first_seen_at": "2026-12-13T18:28:35Z",
-      "updated_at": "2026-12-22T01:40:16Z"
+      "updated_at": "2026-12-22T12:21:40Z"
     },
     "song_8c1d72a8bc": {
       "song_id": "song_8c1d72a8bc",
@@ -78328,7 +78409,7 @@
       ],
       "performance_count": 3,
       "first_seen_at": "2026-12-13T18:28:35Z",
-      "updated_at": "2026-12-22T01:40:16Z"
+      "updated_at": "2026-12-22T12:21:40Z"
     },
     "song_954eceed43": {
       "song_id": "song_954eceed43",
@@ -78895,7 +78976,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T05:33:30Z",
-      "updated_at": "2026-12-22T01:40:16Z"
+      "updated_at": "2026-12-22T12:21:40Z"
     },
     "song_9645eff9d4": {
       "song_id": "song_9645eff9d4",
@@ -79179,7 +79260,7 @@
       ],
       "performance_count": 21,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-22T01:40:16Z"
+      "updated_at": "2026-12-22T12:21:40Z"
     },
     "song_96a51fd5b9": {
       "song_id": "song_96a51fd5b9",
@@ -79334,11 +79415,12 @@
       "original_artist": "あんしんパパ",
       "aliases": [
         "はじめてのチュウ / Hajimete no Chuu",
-        "あんしんパパ"
+        "あんしんパパ",
+        "はじめてのチュウ / Hajimete No Chuu (ft. Zeta)"
       ],
-      "performance_count": 1,
+      "performance_count": 2,
       "first_seen_at": "2026-12-22T01:40:05Z",
-      "updated_at": "2026-12-22T01:40:05Z"
+      "updated_at": "2026-12-22T12:21:40Z"
     },
     "song_96f103cb18": {
       "song_id": "song_96f103cb18",
@@ -79349,7 +79431,7 @@
         "コネクト / Connect (feat. Nakiri Ayame, Houshou Marine)",
         "ClariS"
       ],
-      "performance_count": 1,
+      "performance_count": 0,
       "first_seen_at": "2026-12-22T01:40:05Z",
       "updated_at": "2026-12-22T01:40:05Z"
     },
@@ -80149,11 +80231,12 @@
       "original_artist": "May'n & 中島愛",
       "aliases": [
         "ライオン / Lion",
-        "May'n & 中島愛"
+        "May'n & 中島愛",
+        "ライオン / Lion (feat. Nakiri Ayame, Houshou Marine)"
       ],
-      "performance_count": 1,
+      "performance_count": 2,
       "first_seen_at": "2026-12-22T01:32:35Z",
-      "updated_at": "2026-12-22T01:32:35Z"
+      "updated_at": "2026-12-22T12:21:40Z"
     },
     "song_98702e4c5d": {
       "song_id": "song_98702e4c5d",
@@ -80369,7 +80452,7 @@
       ],
       "performance_count": 99,
       "first_seen_at": "2026-12-13T14:34:54Z",
-      "updated_at": "2026-12-22T01:40:16Z"
+      "updated_at": "2026-12-22T12:21:40Z"
     },
     "song_98f5c1913f": {
       "song_id": "song_98f5c1913f",
@@ -80953,7 +81036,7 @@
         "創聖のアクエリオン / Sousei no Aquarion (feat. Nakiri Ayame, Houshou Marine)",
         "AKINO"
       ],
-      "performance_count": 1,
+      "performance_count": 0,
       "first_seen_at": "2026-12-22T01:40:05Z",
       "updated_at": "2026-12-22T01:40:05Z"
     },
@@ -81906,7 +81989,7 @@
         "Ahoy!! 我ら宝鐘海賊団☆ (feat. Nakiri Ayame, Houshou Marine)",
         "宝鐘マリン"
       ],
-      "performance_count": 1,
+      "performance_count": 0,
       "first_seen_at": "2026-12-22T01:40:05Z",
       "updated_at": "2026-12-22T01:40:05Z"
     },
@@ -84168,7 +84251,7 @@
         "炎 / homura (feat. Nekomata Okayu)",
         "LiSA"
       ],
-      "performance_count": 1,
+      "performance_count": 0,
       "first_seen_at": "2026-12-22T01:40:05Z",
       "updated_at": "2026-12-22T01:40:05Z"
     },
@@ -84560,7 +84643,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T05:33:30Z",
-      "updated_at": "2026-12-22T01:40:16Z"
+      "updated_at": "2026-12-22T12:21:40Z"
     },
     "song_a142ef2163": {
       "song_id": "song_a142ef2163",
@@ -84706,7 +84789,7 @@
       ],
       "performance_count": 28,
       "first_seen_at": "2026-12-13T19:13:52Z",
-      "updated_at": "2026-12-22T01:40:16Z"
+      "updated_at": "2026-12-22T12:21:40Z"
     },
     "song_a179123606": {
       "song_id": "song_a179123606",
@@ -85169,7 +85252,7 @@
       ],
       "performance_count": 64,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-22T01:40:16Z"
+      "updated_at": "2026-12-22T12:21:40Z"
     },
     "song_a23b66c956": {
       "song_id": "song_a23b66c956",
@@ -86001,7 +86084,7 @@
       ],
       "performance_count": 169,
       "first_seen_at": "2026-12-13T14:34:54Z",
-      "updated_at": "2026-12-22T01:40:16Z"
+      "updated_at": "2026-12-22T12:21:40Z"
     },
     "song_a3c3f3d2f1": {
       "song_id": "song_a3c3f3d2f1",
@@ -86022,7 +86105,7 @@
       ],
       "performance_count": 23,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-22T01:40:16Z"
+      "updated_at": "2026-12-22T12:21:40Z"
     },
     "song_a3cbf04d4f": {
       "song_id": "song_a3cbf04d4f",
@@ -86349,7 +86432,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-22T01:40:16Z"
+      "updated_at": "2026-12-22T12:21:40Z"
     },
     "song_a4719cb581": {
       "song_id": "song_a4719cb581",
@@ -87538,7 +87621,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-22T01:40:16Z"
+      "updated_at": "2026-12-22T12:21:40Z"
     },
     "song_a69b40ce8a": {
       "song_id": "song_a69b40ce8a",
@@ -87547,11 +87630,12 @@
       "original_artist": "LiSA",
       "aliases": [
         "炎 / homura",
-        "LiSA"
+        "LiSA",
+        "炎 / homura (feat. Nekomata Okayu)"
       ],
-      "performance_count": 3,
+      "performance_count": 4,
       "first_seen_at": "2026-12-22T01:32:35Z",
-      "updated_at": "2026-12-22T01:32:35Z"
+      "updated_at": "2026-12-22T12:21:40Z"
     },
     "song_a6a07576de": {
       "song_id": "song_a6a07576de",
@@ -87586,6 +87670,20 @@
       "performance_count": 2,
       "first_seen_at": "2026-12-14T05:33:30Z",
       "updated_at": "2026-12-14T05:33:30Z"
+    },
+    "song_a6a2a4cc5b": {
+      "song_id": "song_a6a2a4cc5b",
+      "canonical_key": "君をのせてkimiwonosete||井上あずみ",
+      "title_canonical": "君をのせて / Kimi wo Nosete",
+      "original_artist": "井上あずみ",
+      "aliases": [
+        "君をのせて / Kimi wo Nosete",
+        "君をのせて / Kimi wo Nosete (feat. Nakiri Ayame, Houshou Marine)",
+        "井上あずみ"
+      ],
+      "performance_count": 1,
+      "first_seen_at": "2026-12-22T12:21:40Z",
+      "updated_at": "2026-12-22T12:21:40Z"
     },
     "song_a6acb12ebc": {
       "song_id": "song_a6acb12ebc",
@@ -87686,7 +87784,7 @@
         "はじめてのチュウ / Hajimete No Chuu (ft. Zeta)",
         "あんしんパパ"
       ],
-      "performance_count": 1,
+      "performance_count": 0,
       "first_seen_at": "2026-12-22T01:40:05Z",
       "updated_at": "2026-12-22T01:40:05Z"
     },
@@ -88110,6 +88208,20 @@
       "performance_count": 2,
       "first_seen_at": "2026-12-14T01:48:35Z",
       "updated_at": "2026-12-14T12:06:29Z"
+    },
+    "song_a7a5891e3e": {
+      "song_id": "song_a7a5891e3e",
+      "canonical_key": "ヴァンパイアthevampire||deco*27",
+      "title_canonical": "ヴァンパイア / The Vampire",
+      "original_artist": "DECO*27",
+      "aliases": [
+        "ヴァンパイア / The Vampire",
+        "ヴァンパイア / The Vampire (feat. Nekomata Okayu)",
+        "DECO*27"
+      ],
+      "performance_count": 1,
+      "first_seen_at": "2026-12-22T12:21:40Z",
+      "updated_at": "2026-12-22T12:21:40Z"
     },
     "song_a7a8d8122b": {
       "song_id": "song_a7a8d8122b",
@@ -88631,7 +88743,7 @@
       ],
       "performance_count": 10,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-22T01:40:16Z"
+      "updated_at": "2026-12-22T12:21:40Z"
     },
     "song_a873668091": {
       "song_id": "song_a873668091",
@@ -90905,7 +91017,7 @@
         "ライオン / Lion (feat. Nakiri Ayame, Houshou Marine)",
         "May'n & 中島愛"
       ],
-      "performance_count": 1,
+      "performance_count": 0,
       "first_seen_at": "2026-12-22T01:40:05Z",
       "updated_at": "2026-12-22T01:40:05Z"
     },
@@ -92740,7 +92852,7 @@
       ],
       "performance_count": 12,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-22T01:40:16Z"
+      "updated_at": "2026-12-22T12:21:40Z"
     },
     "song_b01522012a": {
       "song_id": "song_b01522012a",
@@ -94255,7 +94367,7 @@
       ],
       "performance_count": 2,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-22T01:40:16Z"
+      "updated_at": "2026-12-22T12:21:40Z"
     },
     "song_b2cedbfff5": {
       "song_id": "song_b2cedbfff5",
@@ -95220,7 +95332,7 @@
       ],
       "performance_count": 64,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-22T01:40:16Z"
+      "updated_at": "2026-12-22T12:21:40Z"
     },
     "song_b487a211cd": {
       "song_id": "song_b487a211cd",
@@ -96435,6 +96547,20 @@
       "first_seen_at": "2026-12-13T18:28:35Z",
       "updated_at": "2026-12-14T05:33:30Z"
     },
+    "song_b674a4820a": {
+      "song_id": "song_b674a4820a",
+      "canonical_key": "うまぴょい伝説umapyoidensetsu||ウマ娘",
+      "title_canonical": "うまぴょい伝説 / Umapyoi Densetsu",
+      "original_artist": "ウマ娘",
+      "aliases": [
+        "うまぴょい伝説 / Umapyoi Densetsu",
+        "うまぴょい伝説 / Umapyoi Densetsu (feat. Nekomata Okayu)",
+        "ウマ娘"
+      ],
+      "performance_count": 1,
+      "first_seen_at": "2026-12-22T12:21:40Z",
+      "updated_at": "2026-12-22T12:21:40Z"
+    },
     "song_b67a09ef97": {
       "song_id": "song_b67a09ef97",
       "canonical_key": "唱||ado",
@@ -96461,7 +96587,7 @@
       ],
       "performance_count": 35,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-22T01:40:16Z"
+      "updated_at": "2026-12-22T12:21:40Z"
     },
     "song_b67fcc09aa": {
       "song_id": "song_b67fcc09aa",
@@ -96701,7 +96827,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-22T01:40:16Z"
+      "updated_at": "2026-12-22T12:21:40Z"
     },
     "song_b6ef176af9": {
       "song_id": "song_b6ef176af9",
@@ -97196,6 +97322,20 @@
       "performance_count": 1,
       "first_seen_at": "2026-12-14T12:06:29Z",
       "updated_at": "2026-12-14T12:06:29Z"
+    },
+    "song_b7d6be3d87": {
+      "song_id": "song_b7d6be3d87",
+      "canonical_key": "ヴィランvillain||てにをは",
+      "title_canonical": "ヴィラン / Villain",
+      "original_artist": "てにをは",
+      "aliases": [
+        "ヴィラン / Villain",
+        "ヴィラン / Villain (feat. Nekomata Okayu)",
+        "てにをは"
+      ],
+      "performance_count": 1,
+      "first_seen_at": "2026-12-22T12:21:40Z",
+      "updated_at": "2026-12-22T12:21:40Z"
     },
     "song_b7d8da8b34": {
       "song_id": "song_b7d8da8b34",
@@ -100764,11 +100904,12 @@
       "original_artist": "中川 翔子",
       "aliases": [
         "空色デイズ / Sorairo Days",
-        "中川 翔子"
+        "中川 翔子",
+        "空色デイズ / Sorairo Days (feat. Nakiri Ayame, Houshou Marine)"
       ],
-      "performance_count": 1,
+      "performance_count": 2,
       "first_seen_at": "2026-12-22T01:40:05Z",
-      "updated_at": "2026-12-22T01:40:05Z"
+      "updated_at": "2026-12-22T12:21:40Z"
     },
     "song_bdf78cfc81": {
       "song_id": "song_bdf78cfc81",
@@ -101195,7 +101336,7 @@
       ],
       "performance_count": 28,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-22T01:40:16Z"
+      "updated_at": "2026-12-22T12:21:40Z"
     },
     "song_be9132c6fa": {
       "song_id": "song_be9132c6fa",
@@ -101241,7 +101382,7 @@
       ],
       "performance_count": 190,
       "first_seen_at": "2026-12-13T14:50:16Z",
-      "updated_at": "2026-12-22T01:40:16Z"
+      "updated_at": "2026-12-22T12:21:40Z"
     },
     "song_be996bac3b": {
       "song_id": "song_be996bac3b",
@@ -101474,7 +101615,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-22T01:40:16Z"
+      "updated_at": "2026-12-22T12:21:40Z"
     },
     "song_bef89f8baf": {
       "song_id": "song_bef89f8baf",
@@ -104277,6 +104418,20 @@
       "first_seen_at": "2026-12-14T01:48:35Z",
       "updated_at": "2026-12-14T05:33:30Z"
     },
+    "song_c45242d5e9": {
+      "song_id": "song_c45242d5e9",
+      "canonical_key": "ハレ晴レユカイharehareyukai||平野綾茅原実里後藤邑子",
+      "title_canonical": "ハレ晴レユカイ / Hare Hare Yukai",
+      "original_artist": "平野 綾、茅原実里、後藤邑子",
+      "aliases": [
+        "ハレ晴レユカイ / Hare Hare Yukai",
+        "ハレ晴レユカイ / Hare Hare Yukai (feat. Nekomata Okayu)",
+        "平野 綾、茅原実里、後藤邑子"
+      ],
+      "performance_count": 1,
+      "first_seen_at": "2026-12-22T12:21:40Z",
+      "updated_at": "2026-12-22T12:21:40Z"
+    },
     "song_c4696d2e53": {
       "song_id": "song_c4696d2e53",
       "canonical_key": "secretbase〜君がくれたもの〜||zone",
@@ -104371,7 +104526,7 @@
       ],
       "performance_count": 4,
       "first_seen_at": "2026-12-13T19:13:52Z",
-      "updated_at": "2026-12-22T01:40:16Z"
+      "updated_at": "2026-12-22T12:21:40Z"
     },
     "song_c4991536c8": {
       "song_id": "song_c4991536c8",
@@ -105274,7 +105429,7 @@
       ],
       "performance_count": 99,
       "first_seen_at": "2026-12-13T14:50:16Z",
-      "updated_at": "2026-12-22T01:40:16Z"
+      "updated_at": "2026-12-22T12:21:40Z"
     },
     "song_c68b1108b1": {
       "song_id": "song_c68b1108b1",
@@ -105552,7 +105707,7 @@
       ],
       "performance_count": 42,
       "first_seen_at": "2026-12-13T14:50:16Z",
-      "updated_at": "2026-12-22T01:40:16Z"
+      "updated_at": "2026-12-22T12:21:40Z"
     },
     "song_c6fbfe98e4": {
       "song_id": "song_c6fbfe98e4",
@@ -107037,6 +107192,20 @@
       "performance_count": 1,
       "first_seen_at": "2026-12-14T12:06:29Z",
       "updated_at": "2026-12-14T12:06:29Z"
+    },
+    "song_ca456e3d18": {
+      "song_id": "song_ca456e3d18",
+      "canonical_key": "おちゃめ機能ochamekinou||ゴジマジpfeat重音テト",
+      "title_canonical": "おちゃめ機能 / Ochame Kinou",
+      "original_artist": "ゴジマジP feat. 重音テト",
+      "aliases": [
+        "おちゃめ機能 / Ochame Kinou",
+        "おちゃめ機能 / Ochame Kinou (ft. Zeta)",
+        "ゴジマジP feat. 重音テト"
+      ],
+      "performance_count": 1,
+      "first_seen_at": "2026-12-22T12:21:40Z",
+      "updated_at": "2026-12-22T12:21:40Z"
     },
     "song_ca494fa782": {
       "song_id": "song_ca494fa782",
@@ -111308,11 +111477,12 @@
         "すのーはれーしょん",
         "雪之光暈",
         "μ’s",
-        "Love Live!插入曲"
+        "Love Live!插入曲",
+        "Snow halation (ft. Zeta)"
       ],
-      "performance_count": 59,
+      "performance_count": 60,
       "first_seen_at": "2026-12-13T14:50:16Z",
-      "updated_at": "2026-12-14T13:24:51Z"
+      "updated_at": "2026-12-22T12:21:40Z"
     },
     "song_d1bd91f118": {
       "song_id": "song_d1bd91f118",
@@ -111856,7 +112026,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-22T01:40:16Z"
+      "updated_at": "2026-12-22T12:21:40Z"
     },
     "song_d2fc1c998e": {
       "song_id": "song_d2fc1c998e",
@@ -112823,7 +112993,7 @@
       ],
       "performance_count": 9,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-22T01:40:16Z"
+      "updated_at": "2026-12-22T12:21:40Z"
     },
     "song_d4db97e68a": {
       "song_id": "song_d4db97e68a",
@@ -113029,7 +113199,7 @@
       ],
       "performance_count": 3,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-22T01:40:16Z"
+      "updated_at": "2026-12-22T12:21:40Z"
     },
     "song_d50e922ed2": {
       "song_id": "song_d50e922ed2",
@@ -113395,7 +113565,7 @@
       ],
       "performance_count": 3,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-22T01:40:16Z"
+      "updated_at": "2026-12-22T12:21:40Z"
     },
     "song_d5bc0fc321": {
       "song_id": "song_d5bc0fc321",
@@ -114330,11 +114500,12 @@
       "original_artist": "DECO*27",
       "aliases": [
         "乙女解剖 / Otome Kaibou",
-        "DECO*27"
+        "DECO*27",
+        "乙女解剖 / Otome Kaibou (feat. Nekomata Okayu)"
       ],
-      "performance_count": 1,
+      "performance_count": 2,
       "first_seen_at": "2026-12-22T01:40:05Z",
-      "updated_at": "2026-12-22T01:40:05Z"
+      "updated_at": "2026-12-22T12:21:40Z"
     },
     "song_d745f3e60b": {
       "song_id": "song_d745f3e60b",
@@ -114738,7 +114909,7 @@
       ],
       "performance_count": 4,
       "first_seen_at": "2026-12-14T05:33:30Z",
-      "updated_at": "2026-12-22T01:40:16Z"
+      "updated_at": "2026-12-22T12:21:40Z"
     },
     "song_d82d2847a8": {
       "song_id": "song_d82d2847a8",
@@ -114778,7 +114949,7 @@
         "空色デイズ / Sorairo Days (feat. Nakiri Ayame, Houshou Marine)",
         "中川 翔子"
       ],
-      "performance_count": 1,
+      "performance_count": 0,
       "first_seen_at": "2026-12-22T01:40:05Z",
       "updated_at": "2026-12-22T01:40:05Z"
     },
@@ -115906,6 +116077,20 @@
       "performance_count": 1,
       "first_seen_at": "2026-12-14T13:24:51Z",
       "updated_at": "2026-12-14T13:24:51Z"
+    },
+    "song_daa76c9ca6": {
+      "song_id": "song_daa76c9ca6",
+      "canonical_key": "夢見る空へyumemirusorahe||hololiveidolproject",
+      "title_canonical": "夢見る空へ / Yumemiru Sora He",
+      "original_artist": "hololive IDOL PROJECT",
+      "aliases": [
+        "夢見る空へ / Yumemiru Sora He",
+        "夢見る空へ / Yumemiru Sora He (feat. Nakiri Ayame, Houshou Marine)",
+        "hololive IDOL PROJECT"
+      ],
+      "performance_count": 1,
+      "first_seen_at": "2026-12-22T12:21:40Z",
+      "updated_at": "2026-12-22T12:21:40Z"
     },
     "song_daa7d8b1d2": {
       "song_id": "song_daa7d8b1d2",
@@ -117328,7 +117513,7 @@
       ],
       "performance_count": 18,
       "first_seen_at": "2026-12-13T19:13:52Z",
-      "updated_at": "2026-12-22T01:40:16Z"
+      "updated_at": "2026-12-22T12:21:40Z"
     },
     "song_dd9f9781fe": {
       "song_id": "song_dd9f9781fe",
@@ -118062,7 +118247,7 @@
       ],
       "performance_count": 9,
       "first_seen_at": "2026-12-13T19:13:52Z",
-      "updated_at": "2026-12-22T01:40:16Z"
+      "updated_at": "2026-12-22T12:21:40Z"
     },
     "song_de74bb0f69": {
       "song_id": "song_de74bb0f69",
@@ -118210,6 +118395,20 @@
       "performance_count": 6,
       "first_seen_at": "2026-12-13T19:13:52Z",
       "updated_at": "2026-12-14T13:24:51Z"
+    },
+    "song_dea316da88": {
+      "song_id": "song_dea316da88",
+      "canonical_key": "ウィーアーweare||きただにひろし",
+      "title_canonical": "ウィーアー! / We Are!",
+      "original_artist": "きただにひろし",
+      "aliases": [
+        "ウィーアー! / We Are!",
+        "ウィーアー! / We Are! (feat. Nekomata Okayu)",
+        "きただにひろし"
+      ],
+      "performance_count": 1,
+      "first_seen_at": "2026-12-22T12:21:40Z",
+      "updated_at": "2026-12-22T12:21:40Z"
     },
     "song_deb257826d": {
       "song_id": "song_deb257826d",
@@ -118426,7 +118625,7 @@
       ],
       "performance_count": 11,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-22T01:40:16Z"
+      "updated_at": "2026-12-22T12:21:40Z"
     },
     "song_def0f49036": {
       "song_id": "song_def0f49036",
@@ -118622,7 +118821,7 @@
       ],
       "performance_count": 63,
       "first_seen_at": "2026-12-13T18:28:35Z",
-      "updated_at": "2026-12-22T01:40:16Z"
+      "updated_at": "2026-12-22T12:21:40Z"
     },
     "song_df6bfd4719": {
       "song_id": "song_df6bfd4719",
@@ -120270,7 +120469,7 @@
       ],
       "performance_count": 9,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-22T01:40:16Z"
+      "updated_at": "2026-12-22T12:21:40Z"
     },
     "song_e23d266d17": {
       "song_id": "song_e23d266d17",
@@ -120601,11 +120800,12 @@
         "AHOY! by Houshou Marine",
         "AHOY!",
         "Ahoy",
-        "あほーいわれらほうしょうかいぞくだん"
+        "あほーいわれらほうしょうかいぞくだん",
+        "Ahoy!! 我ら宝鐘海賊団☆ (feat. Nakiri Ayame, Houshou Marine)"
       ],
-      "performance_count": 158,
+      "performance_count": 159,
       "first_seen_at": "2026-12-13T14:50:16Z",
-      "updated_at": "2026-12-20T01:31:11Z"
+      "updated_at": "2026-12-22T12:21:40Z"
     },
     "song_e2930ce9bb": {
       "song_id": "song_e2930ce9bb",
@@ -123290,7 +123490,7 @@
         "秒針を噛む / Byoushin wo Kamu (feat. Nekomata Okayu)",
         "ずっと真夜中でいいのに。"
       ],
-      "performance_count": 1,
+      "performance_count": 0,
       "first_seen_at": "2026-12-22T01:40:05Z",
       "updated_at": "2026-12-22T01:40:05Z"
     },
@@ -123574,7 +123774,7 @@
       ],
       "performance_count": 16,
       "first_seen_at": "2026-12-13T18:28:35Z",
-      "updated_at": "2026-12-22T01:40:16Z"
+      "updated_at": "2026-12-22T12:21:40Z"
     },
     "song_e935dfbc95": {
       "song_id": "song_e935dfbc95",
@@ -123879,7 +124079,7 @@
         "うっせぇわ / Usseewa (feat. Nakiri Ayame, Houshou Marine)",
         "Ado"
       ],
-      "performance_count": 1,
+      "performance_count": 0,
       "first_seen_at": "2026-12-22T01:40:05Z",
       "updated_at": "2026-12-22T01:40:05Z"
     },
@@ -124911,7 +125111,7 @@
         "君をのせて / Kimi wo Nosete (feat. Nakiri Ayame, Houshou Marine)",
         "井上あずみ"
       ],
-      "performance_count": 1,
+      "performance_count": 0,
       "first_seen_at": "2026-12-22T01:40:05Z",
       "updated_at": "2026-12-22T01:40:05Z"
     },
@@ -128837,7 +129037,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-13T18:28:35Z",
-      "updated_at": "2026-12-22T01:40:16Z"
+      "updated_at": "2026-12-22T12:21:40Z"
     },
     "song_f2e8a6ccca": {
       "song_id": "song_f2e8a6ccca",
@@ -129301,7 +129501,7 @@
       ],
       "performance_count": 91,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-22T01:40:16Z"
+      "updated_at": "2026-12-22T12:21:40Z"
     },
     "song_f3c2c4aff6": {
       "song_id": "song_f3c2c4aff6",
@@ -130161,7 +130361,7 @@
         "月のワルツ / Tsuki no Waltz (feat. Nekomata Okayu)",
         "諫山実生"
       ],
-      "performance_count": 1,
+      "performance_count": 0,
       "first_seen_at": "2026-12-22T01:40:05Z",
       "updated_at": "2026-12-22T01:40:05Z"
     },
@@ -130537,7 +130737,7 @@
       ],
       "performance_count": 46,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-22T01:40:16Z"
+      "updated_at": "2026-12-22T12:21:40Z"
     },
     "song_f6226b3443": {
       "song_id": "song_f6226b3443",
@@ -132697,7 +132897,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-22T01:40:16Z"
+      "updated_at": "2026-12-22T12:21:40Z"
     },
     "song_fa688c1285": {
       "song_id": "song_fa688c1285",
@@ -132828,7 +133028,7 @@
         "打上花火 / Uchiage Hanabi (feat. Nakiri Ayame, Houshou Marine)",
         "DAOKO×米津玄師"
       ],
-      "performance_count": 1,
+      "performance_count": 0,
       "first_seen_at": "2026-12-22T01:40:05Z",
       "updated_at": "2026-12-22T01:40:05Z"
     },
@@ -133712,7 +133912,7 @@
         "Snow halation (ft. Zeta)",
         "μ's"
       ],
-      "performance_count": 1,
+      "performance_count": 0,
       "first_seen_at": "2026-12-22T01:40:05Z",
       "updated_at": "2026-12-22T01:40:05Z"
     },
@@ -135480,11 +135680,12 @@
       "original_artist": "諫山実生",
       "aliases": [
         "月のワルツ / Tsuki no Waltz",
-        "諫山実生"
+        "諫山実生",
+        "月のワルツ / Tsuki no Waltz (feat. Nekomata Okayu)"
       ],
-      "performance_count": 1,
+      "performance_count": 2,
       "first_seen_at": "2026-12-22T01:40:05Z",
-      "updated_at": "2026-12-22T01:40:05Z"
+      "updated_at": "2026-12-22T12:21:40Z"
     },
     "song_ff61338cfa": {
       "song_id": "song_ff61338cfa",
@@ -135608,7 +135809,7 @@
       ],
       "performance_count": 35,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-22T01:40:16Z"
+      "updated_at": "2026-12-22T12:21:40Z"
     },
     "song_ff99752a69": {
       "song_id": "song_ff99752a69",
