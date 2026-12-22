@@ -40,11 +40,12 @@
 
   function formatDuration(sec) {
     const s = Math.max(0, Math.round(Number(sec) || 0));
+    if (s === 0) return "0 分鐘";
     const h = Math.floor(s / 3600);
     const m = Math.floor((s % 3600) / 60);
-    if (h > 0) return `${h} 小時 ${m} 分鐘`;
+    if (h > 0) return m > 0 ? `${h} 小時 ${m} 分鐘` : `${h} 小時`;
     if (m > 0) return `${m} 分鐘`;
-    return `${s} 秒`;
+    return "不到 1 分鐘";
   }
 
   function formatShortDuration(sec) {
