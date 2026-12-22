@@ -1,0 +1,299 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "ZMstOaV22Bs",
+  "channel_id": "UCtyWhCj3AqKh2dXctLkDtng",
+  "channel_name": "Ichijou Ririka",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【#一条莉々華生誕祭2024】生誕カウントダウン歌枠!! karaoke singing!!嬉しいお披露目も!?【#一条莉々華/ hololive DEV_IS ReGLOSS #ホロライブ】",
+  "published_at": "2024-05-11T14:02:21.000Z",
+  "duration_seconds": 5265,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "holodex",
+  "participants": [
+    "一条莉々華"
+  ],
+  "stream_summary_zh_tw": "一条莉々華 的音樂直播「【#一条莉々華生誕祭2024】生誕カウントダウン歌枠!! karaoke singing!!嬉しいお披露目も!?【#一条莉々華/ hololive DEV_IS ReGLOSS #ホロライブ】」，共收錄 7 首曲目。",
+  "track_count": 7,
+  "playable_track_count": 7,
+  "talk_chapter_count": 0,
+  "clip_count": 12,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_688c44c3df",
+      "start_seconds": 317,
+      "end_seconds": 567,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シュガーソングとビターステップ / Sugar Song and Bitter Step",
+      "title_canonical": "シュガーソングとビターステップ / Sugar Song and Bitter Step",
+      "original_artist": "UNISON SQUARE GARDEN",
+      "singers": [
+        "一条莉々華"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_a69b40ce8a",
+      "start_seconds": 712,
+      "end_seconds": 982,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "炎 / homura",
+      "title_canonical": "炎 / homura",
+      "original_artist": "LiSA",
+      "singers": [
+        "一条莉々華"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "vE89LLRZSe4",
+          "title": "【歌詞付き】炎(homura)・LiSA【一条莉々華/歌枠(2024/5/11)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 273,
+          "source_start_seconds": 712,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_ffa01bb9a8",
+      "start_seconds": 1181,
+      "end_seconds": 1382,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "タイプ:ワイルド / Type:Wild",
+      "title_canonical": "タイプ:ワイルド / Type:Wild",
+      "original_artist": "松本梨香",
+      "singers": [
+        "一条莉々華"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_908bdfc763",
+      "start_seconds": 1749,
+      "end_seconds": 2098,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ダイアモンドクレバス / Diamond Crevasse",
+      "title_canonical": "ダイアモンドクレバス / Diamond Crevasse",
+      "original_artist": "シェリル・ノーム starring May'n",
+      "singers": [
+        "一条莉々華"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_ff9aaab14d",
+      "start_seconds": 2374,
+      "end_seconds": 2627,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "残酷な天使のテーゼ / The Cruel Angel's Thesis",
+      "title_canonical": "残酷な天使のテーゼ / The Cruel Angel's Thesis",
+      "original_artist": "高橋洋子",
+      "singers": [
+        "一条莉々華"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_157025a7e7",
+      "start_seconds": 2795,
+      "end_seconds": 3005,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "瞬間ハートビート / Shunkan Heartbeat",
+      "title_canonical": "瞬間ハートビート / Shunkan Heartbeat",
+      "original_artist": "ReGLOSS",
+      "singers": [
+        "一条莉々華"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_000e1be5de",
+      "start_seconds": 3238,
+      "end_seconds": 3446,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シンメトリー / Symmetry",
+      "title_canonical": "シンメトリー / Symmetry",
+      "original_artist": "ReGLOSS",
+      "singers": [
+        "一条莉々華"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [],
+  "clips": [
+    {
+      "clip_video_id": "3DJguFJMOYE",
+      "title": "【Romaji lyrics】シュガーソングとビターステップ・UNISON SQUARE GARDEN【IchijouRirika/stream(2024/5/11)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 252,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "5s1_svWhm_0",
+      "title": "莉莉華社長展示新房間 裡面竟然有透明浴室!?還能看到社長本人淋浴的場景 這福利也放太大了吧!!?【一条莉々華】【 ReGLOSS】【hololive中文/精華】",
+      "channel_name": "Dar烤肉!",
+      "published_at": null,
+      "duration_seconds": 192,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "AgD-LHsn11o",
+      "title": "Ririka's Shower Scene (Hololive) [Eng Subs]",
+      "channel_name": "Yura",
+      "published_at": null,
+      "duration_seconds": 77,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "H03wUrDx_ME",
+      "title": "【歌詞付き】シンメトリー(Symmetry)・ReGLOSS【一条莉々華/歌枠(2024/5/11)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 209,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Ila-STuSIsQ",
+      "title": "Ririka has something new she wants to show.",
+      "channel_name": "Hololive in English and Japanese",
+      "published_at": null,
+      "duration_seconds": 215,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "YLMlsj8iT2E",
+      "title": "画期的かつエッッッな背景を導入する一条莉々華www【ホロライブ切り抜き/ReGLOSS/DEV_IS 】",
+      "channel_name": "DEV_ISちょきちょき",
+      "published_at": null,
+      "duration_seconds": 213,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Z7F_D4KBdSU",
+      "title": "【歌詞付き】ダイアモンドクレバス(diamond crevasse)・May'n【一条莉々華/歌枠(2024/5/11)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 353,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "cNSMZE0qJwo",
+      "title": "【一条莉々華 /一條莉莉華】莉莉華社長的新房間公開!!!透明玻璃淋浴???這也太澀了吧!!!!【hololive中文​​​​】",
+      "channel_name": "沒有耳膜的烤肉men",
+      "published_at": null,
+      "duration_seconds": 159,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "fyeQUyO1kKY",
+      "title": "【歌詞付き】瞬間ハートビート(Shunkan Heartbeat)・ReGLOSS【一条莉々華/歌枠(2024/5/11)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 212,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "kdh8qphwxjY",
+      "title": "【歌詞付き】タイプ:ワイルド(Type Wild)・松本梨香(Matsumoto Rika)【一条莉々華/歌枠(2024/5/11)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 205,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "zpLJndGmsW8",
+      "title": "【歌詞付き】残酷な天使のテーゼ(ACruelAngel'sThesis)・高橋洋子(takahashiyoko)【一条莉々華/歌枠(2024/5/11)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 243,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "ZMstOaV22Bs",
+  "source_generated_at": "2026-12-22T20:19:32Z"
+}

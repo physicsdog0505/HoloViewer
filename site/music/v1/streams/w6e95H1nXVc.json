@@ -1,0 +1,227 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "w6e95H1nXVc",
+  "channel_id": "UC-hM6YJuNYVAmUWxeIr9FeA",
+  "channel_name": "Sakura Miko",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【作業用】#さくらみこ3D新衣装 LIVE 全曲総集編 【ホロライブ/さくらみこ】",
+  "published_at": "2022-05-29T13:00:16.000Z",
+  "duration_seconds": 1904,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "holodex",
+  "participants": [
+    "さくらみこ",
+    "桃鈴ねね",
+    "百鬼あやめ",
+    "白上フブキ",
+    "大神ミオ"
+  ],
+  "stream_summary_zh_tw": "さくらみこ 的音樂直播「【作業用】#さくらみこ3D新衣装 LIVE 全曲総集編 【ホロライブ/さくらみこ】」，共收錄 8 首曲目。",
+  "track_count": 8,
+  "playable_track_count": 8,
+  "talk_chapter_count": 0,
+  "clip_count": 3,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_bd2112f00f",
+      "start_seconds": 0,
+      "end_seconds": 222,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "花月ノ夢 / Kagetsu no Yume [3D Live]",
+      "title_canonical": "花月ノ夢 / Kagetsu no Yume",
+      "original_artist": "さくらみこ",
+      "singers": [
+        "さくらみこ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_eef64bdfb0",
+      "start_seconds": 222,
+      "end_seconds": 469,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "花ハ踊レヤいろはにほ / Hana wa Odore ya Irohaniho (feat. Momosuzu Nene & Nakiri Ayame) [3D Live]",
+      "title_canonical": "花ハ踊レヤいろはにほ / Hana wa Odore ya Irohaniho",
+      "original_artist": "チーム\"ハナヤマタ\"",
+      "singers": [
+        "さくらみこ",
+        "桃鈴ねね",
+        "百鬼あやめ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_29a5b4dc5d",
+      "start_seconds": 469,
+      "end_seconds": 691,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "百花繚乱花吹雪 / Hyakka Ryoran Hanafubuki (feat. Shirakami Fubuki, Ookami Mio) [3D Live]",
+      "title_canonical": "百花繚乱花吹雪 / Hyakka Ryoran Hanafubuki",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "さくらみこ",
+        "桃鈴ねね",
+        "百鬼あやめ",
+        "白上フブキ",
+        "大神ミオ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_54b6748d47",
+      "start_seconds": 690,
+      "end_seconds": 919,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "拍手喝采歌合 / Hakushu Kassai Utaawase [3D Live]",
+      "title_canonical": "拍手喝采歌合 / Hakushu Kassai Utaawase",
+      "original_artist": "supercell",
+      "singers": [
+        "さくらみこ",
+        "桃鈴ねね",
+        "百鬼あやめ",
+        "白上フブキ",
+        "大神ミオ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_ee3a674eb1",
+      "start_seconds": 931,
+      "end_seconds": 1163,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "回レ!雪月花 / Maware! Setsugetsuka [3D Live]",
+      "title_canonical": "回レ!雪月花 / Maware! Setsugetsuka",
+      "original_artist": "歌組雪月花 夜々(CV:原田ひとみ)、いろり(CV:茅野愛衣)、小紫(CV:小倉唯)",
+      "singers": [
+        "さくらみこ",
+        "桃鈴ねね",
+        "百鬼あやめ",
+        "白上フブキ",
+        "大神ミオ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_e65ae7700e",
+      "start_seconds": 1164,
+      "end_seconds": 1389,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "吉原ラメント / Yoshiwara Lament [3D Live]",
+      "title_canonical": "吉原ラメント / Yoshiwara Lament",
+      "original_artist": "亜沙",
+      "singers": [
+        "さくらみこ",
+        "桃鈴ねね",
+        "百鬼あやめ",
+        "白上フブキ",
+        "大神ミオ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_a56fdc5c85",
+      "start_seconds": 1392,
+      "end_seconds": 1633,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "千本桜 / Senbonzakura [3D Live]",
+      "title_canonical": "千本桜 / Senbonzakura",
+      "original_artist": "黒うさP",
+      "singers": [
+        "さくらみこ",
+        "桃鈴ねね",
+        "百鬼あやめ",
+        "白上フブキ",
+        "大神ミオ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_544ac74bbd",
+      "start_seconds": 1634,
+      "end_seconds": 1883,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アシタノハナタチ / Ashita no Hanatachi [3D Live]",
+      "title_canonical": "アシタノハナタチ / Ashita no Hanatachi",
+      "original_artist": "讃州中学勇者部(照井春佳、三森すずこ、内山夕実、黒沢ともよ、長妻樹里、花澤香菜)",
+      "singers": [
+        "さくらみこ",
+        "桃鈴ねね",
+        "百鬼あやめ",
+        "白上フブキ",
+        "大神ミオ"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [],
+  "clips": [
+    {
+      "clip_video_id": "56sLhS9pUns",
+      "title": "【感動MAD】さくらみこが好きな全ての人へ 心に残る台詞・名場面集【ホロライブ/切り抜き/奏】",
+      "channel_name": "VTuber速報",
+      "published_at": null,
+      "duration_seconds": 293,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "SpoxRVVxSto",
+      "title": "Miko dancing in the new outfit (Pháo-Phut Hon)",
+      "channel_name": "Old gentleman's VT clip",
+      "published_at": null,
+      "duration_seconds": 31,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "znwGl7iiTWU",
+      "title": "【※元動画合成】吉原ラメントのダンスである人の腰の動きを参考に上達する さくらみこ 【ホロライブ切り抜き/さくらみこ】",
+      "channel_name": "ホロライブ切り抜き /みーちゃ",
+      "published_at": null,
+      "duration_seconds": 120,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w6e95H1nXVc",
+  "source_generated_at": "2026-12-22T20:19:32Z"
+}

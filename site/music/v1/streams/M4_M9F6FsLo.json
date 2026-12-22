@@ -1,0 +1,132 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "M4_M9F6FsLo",
+  "channel_id": "UCJFZiqLMntJufDCHc6bQixg",
+  "channel_name": "hololive ホロライブ - VTuber Group",
+  "group": "Official",
+  "member_status": "official_group",
+  "title": "【#ホロアースライブ】AZKi × Mori Calliopeプロトライブ同時中継!",
+  "published_at": "2022-12-26T11:45:15.000Z",
+  "duration_seconds": 2039,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "holodex",
+  "participants": [
+    "hololive ホロライブ - VTuber Group",
+    "AZKi",
+    "Mori Calliope"
+  ],
+  "stream_summary_zh_tw": "hololive ホロライブ - VTuber Group 的音樂直播「【#ホロアースライブ】AZKi × Mori Calliopeプロトライブ同時中継!」，共收錄 3 首曲目。",
+  "track_count": 3,
+  "playable_track_count": 3,
+  "talk_chapter_count": 0,
+  "clip_count": 4,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_26c24116c6",
+      "start_seconds": 979,
+      "end_seconds": 1228,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Dawn Blue (Mori Calliope) [3D Live]",
+      "title_canonical": "Dawn Blue (Mori Calliope)",
+      "original_artist": "Mori Calliope",
+      "singers": [
+        "hololive ホロライブ - VTuber Group"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_0f80a26585",
+      "start_seconds": 1280,
+      "end_seconds": 1480,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "canopus (AZKi) [3D Live]",
+      "title_canonical": "canopus (AZKi)",
+      "original_artist": "AZKi",
+      "singers": [
+        "hololive ホロライブ - VTuber Group"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_08985c2883",
+      "start_seconds": 1556,
+      "end_seconds": 1772,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "story time (AZKi & Mori Calliope) [3D Live]",
+      "title_canonical": "story time (AZKi & Mori Calliope)",
+      "original_artist": "星街すいせい, AZKi, Moona Hoshinova & IRyS",
+      "singers": [
+        "hololive ホロライブ - VTuber Group"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [],
+  "clips": [
+    {
+      "clip_video_id": "XRtYeUNV8-o",
+      "title": "プロトライブ イン ホロアース",
+      "channel_name": "Trimming N",
+      "published_at": null,
+      "duration_seconds": 59,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "eQLU9KWtqUU",
+      "title": "Yagoo Discusses The Future of hololive",
+      "channel_name": "noun",
+      "published_at": null,
+      "duration_seconds": 606,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "h4xUDOR6Nq8",
+      "title": "PROTOLIVEin Holoearth",
+      "channel_name": "Trimming N",
+      "published_at": null,
+      "duration_seconds": 95,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "lRh5sR1qVj4",
+      "title": "PROTOLIVEin Holoearth AZKI",
+      "channel_name": "Trimming N",
+      "published_at": null,
+      "duration_seconds": 108,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "M4_M9F6FsLo",
+  "source_generated_at": "2026-12-22T20:19:32Z"
+}

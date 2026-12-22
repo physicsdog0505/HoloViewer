@@ -1,0 +1,233 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "jEaTxwIKamw",
+  "channel_id": "UCK9V2B22uJYu3N7eR_BT9QA",
+  "channel_name": "Omaru Polka",
+  "group": "JP",
+  "member_status": "active",
+  "title": "舞台 「尾丸ポルカ」~あゝ素晴らしきアイドル人生かな~【#尾丸ポルカ2周年】",
+  "published_at": "2022-08-16T10:58:58.000Z",
+  "duration_seconds": 3022,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "holodex",
+  "participants": [
+    "尾丸ポルカ"
+  ],
+  "stream_summary_zh_tw": "尾丸ポルカ 的音樂直播「舞台 「尾丸ポルカ」~あゝ素晴らしきアイドル人生かな~【#尾丸ポルカ2周年】」，共收錄 7 首曲目。",
+  "track_count": 7,
+  "playable_track_count": 7,
+  "talk_chapter_count": 0,
+  "clip_count": 7,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_092b7e4f47",
+      "start_seconds": 239,
+      "end_seconds": 496,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "誇り高きアイドル（Hokori Takaki Idol）「3D Live」",
+      "title_canonical": "誇り高きアイドル（Hokori Takaki Idol）「3D Live」",
+      "original_artist": "HoneyWorks",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_25bc51a67c",
+      "start_seconds": 637,
+      "end_seconds": 834,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ルーザーガール／Loser Girl「3D Live」",
+      "title_canonical": "ルーザーガール／Loser Girl「3D Live」",
+      "original_artist": "ツユ",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_6ab496cf2e",
+      "start_seconds": 997,
+      "end_seconds": 1292,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ペルソナ／Persona「3D Live」",
+      "title_canonical": "ペルソナ／Persona「3D Live」",
+      "original_artist": "尾丸ポルカ",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_315a40eabc",
+      "start_seconds": 1350,
+      "end_seconds": 1602,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "エヴァーブルー／EverBlue「3D Live」",
+      "title_canonical": "エヴァーブルー／EverBlue「3D Live」",
+      "original_artist": "尾丸ポルカ",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_8cc202f70c",
+      "start_seconds": 1671,
+      "end_seconds": 1903,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "サイキョウチックポルカ／Saikyoutic Polka「3D Live」",
+      "title_canonical": "サイキョウチックポルカ／Saikyoutic Polka「3D Live」",
+      "original_artist": "尾丸ポルカ",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_8b9a95d82f",
+      "start_seconds": 1916,
+      "end_seconds": 2186,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "HOLOGRAM CIRCUS「3D Live」",
+      "title_canonical": "HOLOGRAM CIRCUS「3D Live」",
+      "original_artist": "尾丸ポルカ",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_0318078fb5",
+      "start_seconds": 2221,
+      "end_seconds": 2494,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "屋根裏のエピローグ／Epilogue in Attic「3D Live」",
+      "title_canonical": "屋根裏のエピローグ／Epilogue in Attic「3D Live」",
+      "original_artist": "尾丸ポルカ",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [],
+  "clips": [
+    {
+      "clip_video_id": "1klih76zcZg",
+      "title": "A world where idols don't laugh.【Hololive/English subtitles】",
+      "channel_name": "Hololover 切り抜き(Hololive Clips)",
+      "published_at": null,
+      "duration_seconds": 168,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "CF_qiTF7EV8",
+      "title": "大空警察に連行されそうになる尾丸ポルカ【ホロライブ切り抜き 大空スバル】",
+      "channel_name": "ホロライブジュース",
+      "published_at": null,
+      "duration_seconds": 37,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "MaJPuIwkRQ0",
+      "title": "Polka almost gets arrested by Oozora Police during her live concert [Hololive/Eng sub]",
+      "channel_name": "Sushi Clips",
+      "published_at": null,
+      "duration_seconds": 42,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "QRKBxN4b3Cg",
+      "title": "Polka almost gets arrested by Oozora Police during her live concert",
+      "channel_name": "Bayu Hololive Clip",
+      "published_at": null,
+      "duration_seconds": 58,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Wx94HRiAwDw",
+      "title": "【雪花ラミィ/博衣こより】尾丸ポルカが語る､2周年3DLIVEの『至福の時間』【ホロライブ切り抜き/#尾丸ポルカ2周年】",
+      "channel_name": "【ホロライブ切り抜きch】🐧ペンギン",
+      "published_at": null,
+      "duration_seconds": 88,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "pl4AIqxde08",
+      "title": "【小短劇】因為違反事項「偶像不准綻放笑容」而被大空警察追捕,內心逐漸崩壞的波爾卡【尾丸波爾卡】【Hololive/ホロライブ】【vtuber中文字幕】",
+      "channel_name": "Hololive大好き台湾勢",
+      "published_at": null,
+      "duration_seconds": 334,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "xmLZ2utDXWE",
+      "title": "これがアイドルだ!|這就是偶像!【尾丸座廢片】",
+      "channel_name": "雨宮澪【洗波の屋根裏】",
+      "published_at": null,
+      "duration_seconds": 8,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "jEaTxwIKamw",
+  "source_generated_at": "2026-12-22T20:19:32Z"
+}

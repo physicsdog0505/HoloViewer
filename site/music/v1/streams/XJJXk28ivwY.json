@@ -1,0 +1,123 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "XJJXk28ivwY",
+  "channel_id": "UCJFZiqLMntJufDCHc6bQixg",
+  "channel_name": "hololive ホロライブ - VTuber Group",
+  "group": "Official",
+  "member_status": "official_group",
+  "title": "【チラ見せ】hololive 3rd Generation Live#きゅるるん大作戦〜最強アイドル、推すしかないでしょ〜【DAY2】",
+  "published_at": "2026-01-18T07:30:16.000Z",
+  "duration_seconds": 3426,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "holodex",
+  "participants": [
+    "hololive ホロライブ - VTuber Group"
+  ],
+  "stream_summary_zh_tw": "hololive ホロライブ - VTuber Group 的音樂直播「【チラ見せ】hololive 3rd Generation Live#きゅるるん大作戦〜最強アイドル、推すしかないでしょ〜【DAY2】」，共收錄 5 首曲目。",
+  "track_count": 5,
+  "playable_track_count": 5,
+  "talk_chapter_count": 0,
+  "clip_count": 1,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_817fc85e96",
+      "start_seconds": 1949,
+      "end_seconds": 2173,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "よくばり電脳ガール / Yokubari Denno Girl (hololive 3rd generation) [3D Live]",
+      "title_canonical": "よくばり電脳ガール / Yokubari Denno Girl (hololive 3rd generation)",
+      "original_artist": "hololive 3rd Generation",
+      "singers": [
+        "hololive ホロライブ - VTuber Group"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_ff62e2ef89",
+      "start_seconds": 2175,
+      "end_seconds": 2315,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "OURS (Flare) [3D Live]",
+      "title_canonical": "OURS (Flare)",
+      "original_artist": "白銀ノエル",
+      "singers": [
+        "hololive ホロライブ - VTuber Group"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_1e28dfbe8c",
+      "start_seconds": 2317,
+      "end_seconds": 2446,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "いいわけバニー / Alibi Bunny (Marine) [3D Live]",
+      "title_canonical": "いいわけバニー / Alibi Bunny (Marine)",
+      "original_artist": "兎田ぺこら",
+      "singers": [
+        "hololive ホロライブ - VTuber Group"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_23b0ac4022",
+      "start_seconds": 2447,
+      "end_seconds": 2584,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "全力ジャンピング! / Zenryoku-Jumping! (Pekora) [3D Live]",
+      "title_canonical": "全力ジャンピング! / Zenryoku-Jumping! (Pekora)",
+      "original_artist": "不知火フレア",
+      "singers": [
+        "hololive ホロライブ - VTuber Group"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_28f075609f",
+      "start_seconds": 2585,
+      "end_seconds": 2745,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "パイパイ仮面でどうかしらん? / How about Paipai Mask? (Noel) [3D Live]",
+      "title_canonical": "パイパイ仮面でどうかしらん? / How about Paipai Mask? (Noel)",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "hololive ホロライブ - VTuber Group"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [],
+  "clips": [
+    {
+      "clip_video_id": "JbYgC3mWyjo",
+      "title": "答えを合わせろ!!→ THE 三期生【兎田ぺこら/不知火フレア/白銀ノエル/宝鐘マリン/ホロライブ】",
+      "channel_name": "ホロファミ",
+      "published_at": null,
+      "duration_seconds": 292,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "XJJXk28ivwY",
+  "source_generated_at": "2026-12-22T20:19:32Z"
+}

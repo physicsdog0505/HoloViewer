@@ -1,0 +1,91 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "PEEgPJ5mj0Y",
+  "channel_id": "UCMGfV7TVTmHhEErVJg1oHBQ",
+  "channel_name": "Hiodoshi Ao",
+  "group": "DEV_IS",
+  "member_status": "graduated",
+  "title": "【1周年カウントダウン】記念すべき瞬間をキミと!【火威青 】#hololiveDEV_IS #ReGLOSS",
+  "published_at": "2024-09-08T14:33:02.000Z",
+  "duration_seconds": 3351,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "holodex",
+  "participants": [
+    "火威青"
+  ],
+  "stream_summary_zh_tw": "火威青 的音樂直播「【1周年カウントダウン】記念すべき瞬間をキミと!【火威青 】#hololiveDEV_IS #ReGLOSS」，共收錄 3 首曲目。",
+  "track_count": 3,
+  "playable_track_count": 3,
+  "talk_chapter_count": 0,
+  "clip_count": 1,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_71002741cc",
+      "start_seconds": 1332,
+      "end_seconds": 1543,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "瞬間ハートビート / Shunkan Heartbeat",
+      "title_canonical": "瞬間ハートビート / Shunkan Heartbeat",
+      "original_artist": "火威青,音乃瀬奏,一条莉々華,儒烏風亭らでん,轟はじめ",
+      "singers": [
+        "火威青"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_000e1be5de",
+      "start_seconds": 1861,
+      "end_seconds": 2069,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シンメトリー / Symmetry",
+      "title_canonical": "シンメトリー / Symmetry",
+      "original_artist": "ReGLOSS",
+      "singers": [
+        "火威青"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_685720baca",
+      "start_seconds": 2100,
+      "end_seconds": 2262,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "泡沫メイビー / bubble maybe",
+      "title_canonical": "泡沫メイビー / bubble maybe",
+      "original_artist": "ReGLOSS",
+      "singers": [
+        "火威青"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [],
+  "clips": [
+    {
+      "clip_video_id": "PeCvbRNY9DA",
+      "title": "【9月8日】ホロライブ草コメントランキング TOP10 Hololive funny moments ※ネタバレあり",
+      "channel_name": "ホロライブの草コメ",
+      "published_at": null,
+      "duration_seconds": 611,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "PEEgPJ5mj0Y",
+  "source_generated_at": "2026-12-22T20:19:32Z"
+}

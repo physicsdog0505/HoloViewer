@@ -1,0 +1,175 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "XuQm_HL2ntg",
+  "channel_id": "UCJFZiqLMntJufDCHc6bQixg",
+  "channel_name": "hololive ホロライブ - VTuber Group",
+  "group": "Official",
+  "member_status": "official_group",
+  "title": "【#hololivefesEXPO24_DAY2】hololive 5th fes. Capture the Moment HoneyWorks stage DAY2【チラ見せ】",
+  "published_at": "2024-03-17T03:00:17.000Z",
+  "duration_seconds": 6115,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "holodex",
+  "participants": [
+    "hololive ホロライブ - VTuber Group"
+  ],
+  "stream_summary_zh_tw": "hololive ホロライブ - VTuber Group 的音樂直播「【#hololivefesEXPO24_DAY2】hololive 5th fes. Capture the Moment HoneyWorks stage DAY2【チラ見せ】」，共收錄 5 首曲目。",
+  "track_count": 5,
+  "playable_track_count": 5,
+  "talk_chapter_count": 0,
+  "clip_count": 5,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_25ef7900d0",
+      "start_seconds": 4011,
+      "end_seconds": 4268,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ファンサ / Fansa (FubuMatsuNoelFlare) [3D Live]",
+      "title_canonical": "ファンサ / Fansa (FubuMatsuNoelFlare)",
+      "original_artist": "夜空メル, 白上フブキ, 夏色まつり, 不知火フレア & 白銀ノエル",
+      "singers": [
+        "hololive ホロライブ - VTuber Group"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_879a8023c8",
+      "start_seconds": 4671,
+      "end_seconds": 4857,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "かわいこちぇっく! / Kawaiko Check! (Korone) [3D Live]",
+      "title_canonical": "かわいこちぇっく! / Kawaiko Check! (Korone)",
+      "original_artist": "戌神ころね",
+      "singers": [
+        "hololive ホロライブ - VTuber Group"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_172b202471",
+      "start_seconds": 4860,
+      "end_seconds": 5086,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シス×ラブ / Sis x Love (AnyOllie) [3D Live]",
+      "title_canonical": "シス×ラブ / Sis x Love (AnyOllie)",
+      "original_artist": "Kureiji Ollie & アーニャ・メルフィッサ",
+      "singers": [
+        "hololive ホロライブ - VTuber Group"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_42b5a543a9",
+      "start_seconds": 5088,
+      "end_seconds": 5252,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アイドル十ヶ条 / Idol 10 Rules (OkaLuna) [3D Live]",
+      "title_canonical": "アイドル十ヶ条 / Idol 10 Rules (OkaLuna)",
+      "original_artist": "猫又おかゆ & 姫森ルーナ",
+      "singers": [
+        "hololive ホロライブ - VTuber Group"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_f2c74a1034",
+      "start_seconds": 5256,
+      "end_seconds": 5518,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "同担☆拒否 / Doutan Kyohi (Nene) [3D Live]",
+      "title_canonical": "同担☆拒否 / Doutan Kyohi (Nene)",
+      "original_artist": "桃鈴ねね",
+      "singers": [
+        "hololive ホロライブ - VTuber Group"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [],
+  "clips": [
+    {
+      "clip_video_id": "0-T1mu742nY",
+      "title": "Hololive Fans Bow To Korone & Fubuki",
+      "channel_name": "Just Egg-san",
+      "published_at": null,
+      "duration_seconds": 105,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "3FpldoNv2dY",
+      "title": "【現地参加】ホロライブEXPO2024&5th Fes  私とホロリスたちの現地レポート動画【#hololivefesEXPO24/ホロライブ切り抜き】",
+      "channel_name": "ホロライブ速報【切り抜きch】",
+      "published_at": null,
+      "duration_seconds": 1799,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "mVNve9DEb6k",
+      "title": "Korone's Fluffy Tail!",
+      "channel_name": "Just Egg-san",
+      "published_at": null,
+      "duration_seconds": 51,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "rCvotAJnvBE",
+      "title": "整個會場都對好狐和狗狗進行了行禮!場面極為震撼!【Hololive中文】【白上吹雪/戌神沁音】",
+      "channel_name": "山寨猫 Copy Cat",
+      "published_at": null,
+      "duration_seconds": 94,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "rKLdxuHWZ20",
+      "title": "【雪花ラミィ誕生日記念2024】ラミィちゃんがここ1年で歌った曲まとめ【概要欄に各リンクあります】",
+      "channel_name": "松ぼっくりタケシ",
+      "published_at": null,
+      "duration_seconds": 889,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "XuQm_HL2ntg",
+  "source_generated_at": "2026-12-22T20:19:32Z"
+}

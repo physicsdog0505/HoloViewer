@@ -1,0 +1,391 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "sflyOJD5y50",
+  "channel_id": "UCp6993wxpyDPHUpavwDFqgg",
+  "channel_name": "Tokino Sora",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【#ときのそらお披露目誕生日2026】10年目に向けた最高のパフォーマンスを!~告知もあるよ~【ホロライブ/ときのそら】",
+  "published_at": "2026-05-15T10:57:26.000Z",
+  "duration_seconds": 3766,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "holodex",
+  "participants": [
+    "ときのそら",
+    "響咲リオナ",
+    "風真いろは"
+  ],
+  "stream_summary_zh_tw": "ときのそら 的音樂直播「【#ときのそらお披露目誕生日2026】10年目に向けた最高のパフォーマンスを!~告知もあるよ~【ホロライブ/ときのそら】」，共收錄 9 首曲目。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 0,
+  "clip_count": 16,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_74b728f220",
+      "start_seconds": 162,
+      "end_seconds": 351,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Diva [3D Live]",
+      "title_canonical": "Diva",
+      "original_artist": "ときのそら",
+      "singers": [
+        "ときのそら"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_f50ecd266f",
+      "start_seconds": 357,
+      "end_seconds": 562,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Dancing Reed [3D Live]",
+      "title_canonical": "Dancing Reed",
+      "original_artist": "ときのそら",
+      "singers": [
+        "ときのそら"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_9f4390a9cf",
+      "start_seconds": 743,
+      "end_seconds": 924,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "明星ギャラクティカ / Morning Star Galactica (ft. Dennou Shojo Siro) [3D Live]",
+      "title_canonical": "明星ギャラクティカ / Morning Star Galactica (ft. Dennou Shojo Siro)",
+      "original_artist": "ナユタン星人",
+      "singers": [
+        "ときのそら"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_e909421cf2",
+      "start_seconds": 1211,
+      "end_seconds": 1371,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ダイダイダイダイダイキライ / DaiDaiDaiDaiDaikirai (ft. Hizuki Yui) [3D Live]",
+      "title_canonical": "ダイダイダイダイダイキライ / DaiDaiDaiDaiDaikirai (ft. Hizuki Yui)",
+      "original_artist": "雨良",
+      "singers": [
+        "ときのそら"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_1f341913cf",
+      "start_seconds": 1594,
+      "end_seconds": 1774,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "モニタリング / Monitoring (Best Friend Remix) [3D Live]",
+      "title_canonical": "モニタリング / Monitoring (Best Friend Remix)",
+      "original_artist": "DECO*27",
+      "singers": [
+        "ときのそら"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_bd4def629f",
+      "start_seconds": 1833,
+      "end_seconds": 2023,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "拍動 / Hakudo (ft. Riona) [3D Live]",
+      "title_canonical": "拍動 / Hakudo",
+      "original_artist": "Giga & 堀江晶太",
+      "singers": [
+        "ときのそら",
+        "響咲リオナ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_77e075b6ed",
+      "start_seconds": 2341,
+      "end_seconds": 2599,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヒビカセ / Hibikase (ft. Iroha) [3D Live]",
+      "title_canonical": "ヒビカセ / Hibikase",
+      "original_artist": "Giga",
+      "singers": [
+        "ときのそら",
+        "響咲リオナ",
+        "風真いろは"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_a85f5538ae",
+      "start_seconds": 2865,
+      "end_seconds": 3025,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "プレイ / PLAY [3D Live]",
+      "title_canonical": "プレイ / PLAY",
+      "original_artist": "Giga",
+      "singers": [
+        "ときのそら",
+        "響咲リオナ",
+        "風真いろは"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_5a0258de8f",
+      "start_seconds": 3466,
+      "end_seconds": 3723,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "決意のソラへ / Ketsui no Sora e [3D Live]",
+      "title_canonical": "決意のソラへ / Ketsui no Sora e",
+      "original_artist": "ときのそら",
+      "singers": [
+        "ときのそら",
+        "響咲リオナ",
+        "風真いろは"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [],
+  "clips": [
+    {
+      "clip_video_id": "05SR3t16c_Y",
+      "title": "偶像感MAX的空醬可愛到讓觀眾跟後輩瘋狂...#shorts #short",
+      "channel_name": "秋元カイ",
+      "published_at": null,
+      "duration_seconds": 31,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "2UL9HiRvSks",
+      "title": "ホロライブの先輩たちに\"セクシー\"を教えるリオーナwww【ホロライブ切り抜き/響咲リオナ/ときのそら/AZKi/博衣こより/音乃瀬奏/虎金妃笑虎/FLOW GLOW/DEV_IS】",
+      "channel_name": "DEV_ISちょきちょき",
+      "published_at": null,
+      "duration_seconds": 693,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "3qgbnKQTOZk",
+      "title": "ときのそら生誕祭にバニー姿で現れ、まさかの壁尻を披露して帰っていく電脳少女シロちゃん【ホロライブ切り抜き】",
+      "channel_name": "ホロライブ速報【切り抜きch】",
+      "published_at": null,
+      "duration_seconds": 265,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "BsONnWcDuwY",
+      "title": "Sora-chan received some Bday flowers from Yagoo",
+      "channel_name": "Imca Ch.櫻井 イムカ",
+      "published_at": null,
+      "duration_seconds": 59,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "GCnYWa_tkRY",
+      "title": "ダイダイダイダイダイキライ - 雨良 Amala【ときのそら/緋月ゆい】【歌詞中文翻譯】",
+      "channel_name": "Fir3k0",
+      "published_at": null,
+      "duration_seconds": 159,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "JNdYPfkdNzw",
+      "title": "Turning Sora Into A Bunny Girl, By Cyber Girl Siro (Tokino Sora / Hololive) [Eng Subs]",
+      "channel_name": "Yura",
+      "published_at": null,
+      "duration_seconds": 231,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "QDUseBYnTYQ",
+      "title": "Riona teaching Sora-chan some sexy pose",
+      "channel_name": "Imca Ch.櫻井 イムカ",
+      "published_at": null,
+      "duration_seconds": 109,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Ub-Gi18kzpk",
+      "title": "ライブに懸けるそら先輩の想いに感銘を受けるござるさん",
+      "channel_name": "ホロライブきりぬき便",
+      "published_at": null,
+      "duration_seconds": 790,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "UqEYZZqdmwE",
+      "title": "【ホロライブ切り抜き】最高の新衣装でゲストが大暴れしたそらちゃんの生誕祭2026まとめ【ときのそら/大空スバル/鷹嶺ルイ/風真いろは/響咲リオナ/電脳少女シロ】",
+      "channel_name": "クロミドリ",
+      "published_at": null,
+      "duration_seconds": 702,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "WCa_D_QN3tY",
+      "title": "엄멤메 뭘 가르쳐주는 거야",
+      "channel_name": "하땃쥐 Hatachi",
+      "published_at": null,
+      "duration_seconds": 142,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "bmqFRwLHVq4",
+      "title": "【新衣裝精華】為了給空媽的新衣裝拍照而親自傳授性感照姿勢的Riona,結果第一個姿勢就差點出局了w【Hololive中文】(時乃空/響咲Riona)",
+      "channel_name": "羽月的行動烤肉攤",
+      "published_at": null,
+      "duration_seconds": 363,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "jYppyJFPe68",
+      "title": "Riona Knows How to Bring Out Sora's Naughty Side! (Hololive)",
+      "channel_name": "Whatopia",
+      "published_at": null,
+      "duration_seconds": 88,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "rzPWZmjef5s",
+      "title": "ヒビカセ - Reol/Giga【ときのそら/風真いろは】【歌詞中文翻譯】",
+      "channel_name": "Fir3k0",
+      "published_at": null,
+      "duration_seconds": 260,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ufSG0pNkt4w",
+      "title": "可愛すぎるそらちゃん【ホロライブ】#shorts",
+      "channel_name": "ホロライブの雑学",
+      "published_at": null,
+      "duration_seconds": 46,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "vYHqwqwJAec",
+      "title": "リオナを吸うそらちゃん【ホロライブ】#shorts",
+      "channel_name": "ホロライブの雑学",
+      "published_at": null,
+      "duration_seconds": 43,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "wFTepnatGSI",
+      "title": "來教導空媽做性感動作的莉歐娜... 這樣蹲下去的話 很多東西都要被看到了呀!!【Hololive中文精華】【時乃空+響咲莉歐娜】",
+      "channel_name": "野生的全熟肉G / 野生のこんがり肉G",
+      "published_at": null,
+      "duration_seconds": 217,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "sflyOJD5y50",
+  "source_generated_at": "2026-12-22T20:19:32Z"
+}

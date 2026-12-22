@@ -1,0 +1,91 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "BRiz6VMcL8c",
+  "channel_id": "UCdn5BQ06XqgXoAxIhbqw5Rg",
+  "channel_name": "Shirakami Fubuki",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【チラ見せ】Shirakami Fubuki 1stLIVE FBKINGDOM “ANTHEM\"",
+  "published_at": "2025-02-13T09:00:26.000Z",
+  "duration_seconds": 3416,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "holodex",
+  "participants": [
+    "白上フブキ"
+  ],
+  "stream_summary_zh_tw": "白上フブキ 的音樂直播「【チラ見せ】Shirakami Fubuki 1stLIVE FBKINGDOM “ANTHEM\"」，共收錄 3 首曲目。",
+  "track_count": 3,
+  "playable_track_count": 3,
+  "talk_chapter_count": 0,
+  "clip_count": 1,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_09a1fdf822",
+      "start_seconds": 1953,
+      "end_seconds": 2204,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Say!ファンファーレ! / Say! Fanfare! [3D Live]",
+      "title_canonical": "Say!ファンファーレ! / Say! Fanfare!",
+      "original_artist": "白上フブキ",
+      "singers": [
+        "白上フブキ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_6cfa8d1709",
+      "start_seconds": 2204,
+      "end_seconds": 2485,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Hi Fine FOX!! [3D Live]",
+      "title_canonical": "Hi Fine FOX!!",
+      "original_artist": "白上フブキ",
+      "singers": [
+        "白上フブキ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_0926c77db3",
+      "start_seconds": 2508,
+      "end_seconds": 2794,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "閃光のように / Senko no yoni [3D Live]",
+      "title_canonical": "閃光のように / Senko no yoni",
+      "original_artist": "白上フブキ",
+      "singers": [
+        "白上フブキ"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [],
+  "clips": [
+    {
+      "clip_video_id": "b2mEIJSP7zU",
+      "title": "Fox Friend Go To Concert Today【Shirakami Fubuki】",
+      "channel_name": "3FatRick",
+      "published_at": null,
+      "duration_seconds": 77,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "BRiz6VMcL8c",
+  "source_generated_at": "2026-12-22T20:19:32Z"
+}

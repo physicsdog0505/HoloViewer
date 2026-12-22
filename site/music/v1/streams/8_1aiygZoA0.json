@@ -1,0 +1,283 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "8_1aiygZoA0",
+  "channel_id": "UCOyYb1c43VlX9rc_lT6NKQw",
+  "channel_name": "Ayunda Risu",
+  "group": "ID",
+  "member_status": "active",
+  "title": "【hololiveID】#CongRISUlation : 6 Months Anniversary !!!!【Ayunda Risu】",
+  "published_at": "2020-10-10T13:00:34.000Z",
+  "duration_seconds": 9671,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "holodex",
+  "participants": [
+    "Ayunda Risu"
+  ],
+  "stream_summary_zh_tw": "Ayunda Risu 的音樂直播「【hololiveID】#CongRISUlation : 6 Months Anniversary !!!!【Ayunda Risu】」，共收錄 10 首曲目。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 0,
+  "clip_count": 7,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_83e013679a",
+      "start_seconds": 530,
+      "end_seconds": 836,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Neo-Aspect",
+      "title_canonical": "Neo-Aspect",
+      "original_artist": "Roselia",
+      "singers": [
+        "Ayunda Risu"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "nT27pNhGl7w",
+          "title": "Ayunda Risu canta Neo Aspect - Roselia - Acapela [Sub-Español] [Hololive] [VTuber]",
+          "channel_name": "Otsalia",
+          "published_at": null,
+          "duration_seconds": 321,
+          "source_start_seconds": 530,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_1ce824f1f4",
+      "start_seconds": 4290,
+      "end_seconds": 4555,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "白日 / Hakujitsu",
+      "title_canonical": "白日 / Hakujitsu",
+      "original_artist": "King Gnu",
+      "singers": [
+        "Ayunda Risu"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_3092c1065a",
+      "start_seconds": 4628,
+      "end_seconds": 4886,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夜に駆ける / Yoru ni Kakeru",
+      "title_canonical": "夜に駆ける / Yoru ni Kakeru",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Ayunda Risu"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_65e81192c0",
+      "start_seconds": 4960,
+      "end_seconds": 5156,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハルジオン / Harujion",
+      "title_canonical": "ハルジオン / Harujion",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Ayunda Risu"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_2435a6ce7b",
+      "start_seconds": 5338,
+      "end_seconds": 5570,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "たぶん / Probably",
+      "title_canonical": "たぶん / Probably",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Ayunda Risu"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_eccd10e94e",
+      "start_seconds": 5680,
+      "end_seconds": 5813,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "KING (Acapella Ver.)",
+      "title_canonical": "KING (Acapella Ver.)",
+      "original_artist": "Kanaria",
+      "singers": [
+        "Ayunda Risu"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_8880d613c4",
+      "start_seconds": 5937,
+      "end_seconds": 6292,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "プラスティック・ラブ / Plastic Love",
+      "title_canonical": "プラスティック・ラブ / Plastic Love",
+      "original_artist": "竹内まりや",
+      "singers": [
+        "Ayunda Risu"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_dbad60af79",
+      "start_seconds": 6379,
+      "end_seconds": 6660,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Midnight Pretenders",
+      "title_canonical": "Midnight Pretenders",
+      "original_artist": "亜蘭知子",
+      "singers": [
+        "Ayunda Risu"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_ffc2e81117",
+      "start_seconds": 6706,
+      "end_seconds": 7019,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "真夜中のドア/Stay With Me",
+      "title_canonical": "真夜中のドア/Stay With Me",
+      "original_artist": "松原みき",
+      "singers": [
+        "Ayunda Risu"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_7f70373a37",
+      "start_seconds": 7515,
+      "end_seconds": 7790,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "flos",
+      "title_canonical": "flos",
+      "original_artist": "R Sound Design",
+      "singers": [
+        "Ayunda Risu"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "P9oigdMpnzg",
+          "title": "Ayunda Risu canta Flos - Hatsune Miku - Acapela [Sub-Español] [Hololive] [VTuber]",
+          "channel_name": "Otsalia",
+          "published_at": null,
+          "duration_seconds": 284,
+          "source_start_seconds": 7515,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "_HxEfDblbEA",
+          "title": "[Ayunda x Risu] - Flos (Cover mashup)",
+          "channel_name": "MAD Shade Ch.",
+          "published_at": null,
+          "duration_seconds": 271,
+          "source_start_seconds": 7515,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    }
+  ],
+  "talk_chapters": [],
+  "clips": [
+    {
+      "clip_video_id": "6PQ-h4wyD8Q",
+      "title": "Ayunda Risu canta King - Kanaria - Acapela [Sub-Español] [HololiveID] [VTuber]",
+      "channel_name": "Otsalia",
+      "published_at": null,
+      "duration_seconds": 140,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "B1ru3ZM7GHg",
+      "title": "【GuraRisu】Plastic Love / Covered by Gura feat.Ayunda (With Lyrics)",
+      "channel_name": "GUSTI SDY",
+      "published_at": null,
+      "duration_seconds": 288,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "eCKH7TSWOLY",
+      "title": "Ayunda Risu canta Hakujitsu - King Gnu - Acapela [Sub-Español] [Hololive] [VTuber]",
+      "channel_name": "Otsalia",
+      "published_at": null,
+      "duration_seconds": 281,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "xigjYcOD0z0",
+      "title": "【Ayunda Risu】『真夜中のドア~stay with me~』(short ver.)|Hololive-ID|【中日字幕】|#CongRISUlation",
+      "channel_name": "休耕DD-Peanut花生 【Clip.Translation】",
+      "published_at": null,
+      "duration_seconds": 109,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "8_1aiygZoA0",
+  "source_generated_at": "2026-12-22T20:19:32Z"
+}

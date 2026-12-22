@@ -1,0 +1,75 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "fJ2LcadjJQ4",
+  "channel_id": "UCKMWFR6lAstLa7Vbf5dH7ig",
+  "channel_name": "Rindo Chihaya",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【誕生日カウントダウン】みんなと迎える初めての誕生日【#輪堂千速 / #hololivedev_is  #FLOWGLOW 】",
+  "published_at": "2025-07-07T13:59:15.000Z",
+  "duration_seconds": 4442,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "holodex",
+  "participants": [
+    "輪堂千速"
+  ],
+  "stream_summary_zh_tw": "輪堂千速 的音樂直播「【誕生日カウントダウン】みんなと迎える初めての誕生日【#輪堂千速 / #hololivedev_is  #FLOWGLOW 】」，共收錄 2 首曲目。",
+  "track_count": 2,
+  "playable_track_count": 2,
+  "talk_chapter_count": 0,
+  "clip_count": 1,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_27132a1442",
+      "start_seconds": 569,
+      "end_seconds": 837,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "CHANCE!",
+      "title_canonical": "CHANCE!",
+      "original_artist": "UVERworld",
+      "singers": [
+        "輪堂千速"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_bef3707148",
+      "start_seconds": 3249,
+      "end_seconds": 3515,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "浮世CROSSING / Ukiyo Crossing",
+      "title_canonical": "浮世CROSSING / Ukiyo Crossing",
+      "original_artist": "UVERworld",
+      "singers": [
+        "輪堂千速"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [],
+  "clips": [
+    {
+      "clip_video_id": "PWzbMT65pWU",
+      "title": "【7月7日】ホロライブ草コメントランキング TOP10 Hololive funny moments ※ネタバレあり",
+      "channel_name": "ホロライブの草コメ",
+      "published_at": null,
+      "duration_seconds": 611,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "fJ2LcadjJQ4",
+  "source_generated_at": "2026-12-22T20:19:32Z"
+}

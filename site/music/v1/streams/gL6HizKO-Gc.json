@@ -1,0 +1,484 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "gL6HizKO-Gc",
+  "channel_id": "UCp6993wxpyDPHUpavwDFqgg",
+  "channel_name": "Tokino Sora",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【#ときのそらお披露目生誕祭】アイドルになりたいわたしの生誕祭!【ホロライブ/ときのそら】",
+  "published_at": "2024-05-15T10:58:24.000Z",
+  "duration_seconds": 4194,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "holodex",
+  "participants": [
+    "ときのそら",
+    "Hakos Baelz",
+    "夏色まつり",
+    "博衣こより"
+  ],
+  "stream_summary_zh_tw": "ときのそら 的音樂直播「【#ときのそらお披露目生誕祭】アイドルになりたいわたしの生誕祭!【ホロライブ/ときのそら】」，共收錄 10 首曲目。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 0,
+  "clip_count": 21,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_9811352d6b",
+      "start_seconds": 118,
+      "end_seconds": 312,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "STILL TIME [3D Live]",
+      "title_canonical": "STILL TIME",
+      "original_artist": "徳山秀典",
+      "singers": [
+        "ときのそら"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "XrhM4EQoMqg",
+          "title": "【ときのそら】STILL TIME/3DLIVE/2024年【ホロライブ/切り抜き/ホロライブ切り抜き】",
+          "channel_name": "ホロライブ切り抜き いえるく",
+          "published_at": null,
+          "duration_seconds": 21,
+          "source_start_seconds": 118,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_64ea0c0cf6",
+      "start_seconds": 317,
+      "end_seconds": 644,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "空にかける橋 / Sora ni Kakeru Hashi (ft. MaiR) [3D Live]",
+      "title_canonical": "空にかける橋 / Sora ni Kakeru Hashi (ft. MaiR)",
+      "original_artist": "奥井雅美",
+      "singers": [
+        "ときのそら"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_63e727f3f7",
+      "start_seconds": 932,
+      "end_seconds": 1185,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シュガーソングとビターステップ / Sugar Song and Bitter Step (ft. Shishigami Leona) [3D Live]",
+      "title_canonical": "シュガーソングとビターステップ / Sugar Song and Bitter Step (ft. Shishigami Leona)",
+      "original_artist": "UNISON SQUARE GARDEN",
+      "singers": [
+        "ときのそら"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_70e3e5a075",
+      "start_seconds": 1476,
+      "end_seconds": 1773,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Chu-Chu-Lu [3D Live]",
+      "title_canonical": "Chu-Chu-Lu",
+      "original_artist": "ときのそら",
+      "singers": [
+        "ときのそら"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "o_W_JKGNylw",
+          "title": "【ときのそら】Chu-Chu-Lu/3DLIVE/2024年【ホロライブ/切り抜き/ホロライブ切り抜き】",
+          "channel_name": "ホロライブ切り抜き いえるく",
+          "published_at": null,
+          "duration_seconds": 34,
+          "source_start_seconds": 1476,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_85292cd194",
+      "start_seconds": 1776,
+      "end_seconds": 2039,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Shiny Smily Story (2022 ver.) [3D Live]",
+      "title_canonical": "Shiny Smily Story (2022 ver.)",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "ときのそら"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "osFHJpMgPkY",
+          "title": "【ときのそら】Shiny Smily Story/3DLIVE/2024年【ホロライブ/切り抜き/ホロライブ切り抜き】",
+          "channel_name": "ホロライブ切り抜き いえるく",
+          "published_at": null,
+          "duration_seconds": 27,
+          "source_start_seconds": 1776,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_9bddc63cd4",
+      "start_seconds": 2174,
+      "end_seconds": 2467,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Grip! (ft. Bae) [3D Live]",
+      "title_canonical": "Grip!",
+      "original_artist": "Every Little Thing",
+      "singers": [
+        "ときのそら",
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "SGWW0c2JPf8",
+          "title": "【ときのそら】Grip!/3DLIVE/2024年【ホロライブ/切り抜き/ホロライブ切り抜き】",
+          "channel_name": "ホロライブ切り抜き いえるく",
+          "published_at": null,
+          "duration_seconds": 36,
+          "source_start_seconds": 2174,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_a6f5878d7b",
+      "start_seconds": 2478,
+      "end_seconds": 2665,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "青春アーカイブ / Seishun Archive (ft. Matsuri & Koyori) [3D Live]",
+      "title_canonical": "青春アーカイブ / Seishun Archive",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "ときのそら",
+        "Hakos Baelz",
+        "夏色まつり",
+        "博衣こより"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_95edacbdf0",
+      "start_seconds": 2989,
+      "end_seconds": 3204,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アイドル / Idol [3D Live]",
+      "title_canonical": "アイドル / Idol",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "ときのそら",
+        "Hakos Baelz",
+        "夏色まつり",
+        "博衣こより"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_1aa47a8f60",
+      "start_seconds": 3218,
+      "end_seconds": 3487,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Our Bright Parade [3D Live]",
+      "title_canonical": "Our Bright Parade",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "ときのそら",
+        "Hakos Baelz",
+        "夏色まつり",
+        "博衣こより"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "oVUST2FU8O4",
+          "title": "【ときのそら】Our Bright Parade/3DLIVE/2024年【ホロライブ/切り抜き/ホロライブ切り抜き】",
+          "channel_name": "ホロライブ切り抜き いえるく",
+          "published_at": null,
+          "duration_seconds": 44,
+          "source_start_seconds": 3218,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_7d6d38f2ad",
+      "start_seconds": 3817,
+      "end_seconds": 4074,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "誇り高きアイドル / Hokori Takaki Idol [3D Live]",
+      "title_canonical": "誇り高きアイドル / Hokori Takaki Idol",
+      "original_artist": "ときのそら",
+      "singers": [
+        "ときのそら",
+        "Hakos Baelz",
+        "夏色まつり",
+        "博衣こより"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [],
+  "clips": [
+    {
+      "clip_video_id": "0m9J3PQbkHQ",
+      "title": "生誕祭でトレンド1位獲得の件と楽屋でゲストに驚かれたとある裏話を語るときのそらw【ホロライブ/切り抜き】",
+      "channel_name": "VTuber速報",
+      "published_at": null,
+      "duration_seconds": 485,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "38OLGGSV1X4",
+      "title": "【5月15日】ホロライブ草コメントランキング TOP10 Hololive funny moments ※ネタバレあり",
+      "channel_name": "ホロライブの草コメ",
+      "published_at": null,
+      "duration_seconds": 611,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "A7dxfMjBtdc",
+      "title": "【ホロライブ切り抜き】そらちゃんから離れたくなくて床になろうとする博衣こよりとハコス・ベールズ【ときのそら 夏色まつり】",
+      "channel_name": "初風",
+      "published_at": null,
+      "duration_seconds": 47,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "AppUNp7-k_U",
+      "title": "【ときのそら】青春アーカイブ/3DLIVE/2024年【ホロライブ/切り抜き/ホロライブ切り抜き】",
+      "channel_name": "ホロライブ切り抜き いえるく",
+      "published_at": null,
+      "duration_seconds": 27,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "FTLVaPqomxw",
+      "title": "【ときのそら】空にかける橋/3DLIVE/2024年【ホロライブ/切り抜き/ホロライブ切り抜き】",
+      "channel_name": "ホロライブ切り抜き いえるく",
+      "published_at": null,
+      "duration_seconds": 32,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "GhWkySgVkNk",
+      "title": "【ときのそら】シュガーソングとビターステップ/3DLIVE/2024年【ホロライブ/切り抜き/ホロライブ切り抜き】",
+      "channel_name": "ホロライブ切り抜き いえるく",
+      "published_at": null,
+      "duration_seconds": 26,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "QwIugeEiSpE",
+      "title": "Koyori Wants Sora To Step On Her (feat. Matsuri & Bae / Hololive) [Eng Subs]",
+      "channel_name": "Yura",
+      "published_at": null,
+      "duration_seconds": 220,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "UW2iGy0b7EU",
+      "title": "時乃空的可愛新造型!! 可愛到後輩們向她求婚..還變成地板想要被她踩!【hololive中文】【Vtuber精華】【時乃空】",
+      "channel_name": "角卷綿羊x赤井心豚牧場",
+      "published_at": null,
+      "duration_seconds": 255,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Ww2kfPx1kjk",
+      "title": "소라는 초카와이 아이돌이 맞다!",
+      "channel_name": "뭄메이 물적분할",
+      "published_at": null,
+      "duration_seconds": 146,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "d_pXSABtOM8",
+      "title": "【ときのそら】アイドル/3DLIVE/2024年【ホロライブ/切り抜き/ホロライブ切り抜き】",
+      "channel_name": "ホロライブ切り抜き いえるく",
+      "published_at": null,
+      "duration_seconds": 24,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "i_0NKrQnEBg",
+      "title": "【ホロライブ切り抜き】ホロアースでデートをしたりぬんぬんにボコられたりする青くんとそらちゃん【ときのそら/火威青】",
+      "channel_name": "クロミドリ",
+      "published_at": null,
+      "duration_seconds": 523,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "kCanhrlMLJY",
+      "title": "Bae Asks To Marry Sora (feat. Matsuri & Koyori / Hololive) [Eng Subs]",
+      "channel_name": "Yura",
+      "published_at": null,
+      "duration_seconds": 67,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "npcwXDsH3N4",
+      "title": "【幼化再上一層樓】空媽今年的新服裝再次回歸偶像風啦!配色髮型全換給出煥然一新的幼化感w【Hololive中文】(時乃空/ときのそら)",
+      "channel_name": "羽月的行動烤肉攤",
+      "published_at": null,
+      "duration_seconds": 192,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "onR1wUTlKkM",
+      "title": "【ときのそら】誇り高きアイドル/3DLIVE/2024年【ホロライブ/切り抜き/ホロライブ切り抜き】",
+      "channel_name": "ホロライブ切り抜き いえるく",
+      "published_at": null,
+      "duration_seconds": 25,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "qAdV_P_vBxs",
+      "title": "Yagoo는 AKB48같은 아이돌회사를 꿈꿨다 - Heavy Rotation",
+      "channel_name": "GaHwaYang🍬(ガワヤン)",
+      "published_at": null,
+      "duration_seconds": 113,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "up3950fSCYY",
+      "title": "Bae being Bae during Sora's 3D Birthday Live",
+      "channel_name": "Aiko Okonomiyaki",
+      "published_at": null,
+      "duration_seconds": 38,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "gL6HizKO-Gc",
+  "source_generated_at": "2026-12-22T20:19:32Z"
+}

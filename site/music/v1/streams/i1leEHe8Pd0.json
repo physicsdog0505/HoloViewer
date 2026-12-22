@@ -1,0 +1,230 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "i1leEHe8Pd0",
+  "channel_id": "UCvInZx9h3jC2JzsIzoOebWg",
+  "channel_name": "Shiranui Flare",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【誕生日カウントダウン】 あ、あした誕生日なの!?【不知火フレア/ホロライブ】",
+  "published_at": "2023-04-01T14:32:14.000Z",
+  "duration_seconds": 4495,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "holodex",
+  "participants": [
+    "不知火フレア"
+  ],
+  "stream_summary_zh_tw": "不知火フレア 的音樂直播「【誕生日カウントダウン】 あ、あした誕生日なの!?【不知火フレア/ホロライブ】」，共收錄 6 首曲目。",
+  "track_count": 6,
+  "playable_track_count": 6,
+  "talk_chapter_count": 0,
+  "clip_count": 8,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_3f2318bca9",
+      "start_seconds": 618,
+      "end_seconds": 827,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "オラはにんきもの / Orahaninkimono",
+      "title_canonical": "オラはにんきもの / Orahaninkimono",
+      "original_artist": "のはらしんのすけ",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_5a2c63ecbb",
+      "start_seconds": 952,
+      "end_seconds": 1217,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夜に駆ける",
+      "title_canonical": "夜に駆ける",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_a6ea80cf54",
+      "start_seconds": 1338,
+      "end_seconds": 1657,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "魂のルフラン / Soul's Refrain",
+      "title_canonical": "魂のルフラン / Soul's Refrain",
+      "original_artist": "高橋洋子",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_9bf43b9083",
+      "start_seconds": 2853,
+      "end_seconds": 3080,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Wind Climbing ~風にあそばれて~ (feat. 奥井亜紀)",
+      "title_canonical": "Wind Climbing ~風にあそばれて~ (feat. 奥井亜紀)",
+      "original_artist": "TECHNOBOYS PULCRAFT GREEN-FUND feat. 奥井亜紀",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_a1ae392617",
+      "start_seconds": 3234,
+      "end_seconds": 3502,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "SKYSONAR",
+      "title_canonical": "SKYSONAR",
+      "original_artist": "不知火フレア",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_d53a864d84",
+      "start_seconds": 3648,
+      "end_seconds": 3916,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "晴れてハレルヤ / Harete Hallelujah",
+      "title_canonical": "晴れてハレルヤ / Harete Hallelujah",
+      "original_artist": "奥井亜紀",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [],
+  "clips": [
+    {
+      "clip_video_id": "1fBhhtLgSdI",
+      "title": "【尾丸雷達】這就是座員各位的愚人節啦!|座長雷達23年4月上【尾丸ポルカ|不知火フレア|角巻わため|風真いろは|ときのそら|Iofi|さくらみこ|桃鈴ねね|姫森ルーナ|博衣こより 】【尾丸座中文翻譯】",
+      "channel_name": "雨宮澪【洗波の屋根裏】",
+      "published_at": null,
+      "duration_seconds": 829,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "UGXJ5_1dD8Q",
+      "title": "「ノエルとのんびりお酒呑みたい!」フレアからの一言で大喜びするノエちゃんw【白銀ノエル/不知火フレア/ホロライブ切り抜き】",
+      "channel_name": "【旧】",
+      "published_at": null,
+      "duration_seconds": 145,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "YYU_AzRsWwY",
+      "title": "【hololive 精華】因為生日而異常興奮的芙炭,以及一些好消息和壞消息的告示【不知火芙蕾雅/不知火フレア 】",
+      "channel_name": "vtuber能量補充中",
+      "published_at": null,
+      "duration_seconds": 257,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "dZFHBGMgeqk",
+      "title": "【ホロライブ切り抜き】誕生日前日全力でしんちゃんの声真似しながら『オラはにんきもの』を歌う不知火フレアちゃんw",
+      "channel_name": "初風",
+      "published_at": null,
+      "duration_seconds": 133,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "oHLRZodUTAU",
+      "title": "また一つ歳を取って…ないかもしれません、これからもよろしくお願いします。【不知火フレア/ホロライブ切り抜き】",
+      "channel_name": "Flare road LINDA [不知火フレア切り抜き]",
+      "published_at": null,
+      "duration_seconds": 118,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "raAvUsUVGgM",
+      "title": "おでんに行った時のてぇてぇな話をする不知火フレアと白銀ノエル【ホロライブ切り抜き】",
+      "channel_name": "ホロライブ切り抜き太郎",
+      "published_at": null,
+      "duration_seconds": 232,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "xh80N5hRBwk",
+      "title": "到底誰會在生日倒數上唱這首歌啦ww!! 永遠221歲的芙蕾雅~今年也請多指教!【不知火フレア/不知火芙蕾雅】",
+      "channel_name": "星火(セイカ) Clip",
+      "published_at": null,
+      "duration_seconds": 287,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "yaXVgUTEhfw",
+      "title": "생일 라이브가!!!",
+      "channel_name": "엘새 エルセ",
+      "published_at": null,
+      "duration_seconds": 181,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "i1leEHe8Pd0",
+  "source_generated_at": "2026-12-22T20:19:32Z"
+}

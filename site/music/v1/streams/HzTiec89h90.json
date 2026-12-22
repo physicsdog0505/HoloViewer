@@ -1,0 +1,209 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "HzTiec89h90",
+  "channel_id": "UCotXwY6s8pWmuWd_snKYjhg",
+  "channel_name": "hololive English",
+  "group": "Official",
+  "member_status": "official_group",
+  "title": "【Day 1】hololive English 3rd Concert -All for One-【Free Preview】",
+  "published_at": "2025-08-23T21:30:27.000Z",
+  "duration_seconds": 3595,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "holodex",
+  "participants": [
+    "hololive English"
+  ],
+  "stream_summary_zh_tw": "hololive English 的音樂直播「【Day 1】hololive English 3rd Concert -All for One-【Free Preview】」，共收錄 3 首曲目。",
+  "track_count": 3,
+  "playable_track_count": 3,
+  "talk_chapter_count": 0,
+  "clip_count": 10,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_b219ae9df7",
+      "start_seconds": 2111,
+      "end_seconds": 2348,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "All for One [3D Live]",
+      "title_canonical": "All for One",
+      "original_artist": "hololive English",
+      "singers": [
+        "hololive English"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "up6rgsbXhdg",
+          "title": "Wizard Oji-chan Appears at The HoloEN Concert 【Hololive EN】",
+          "channel_name": "HoloSimper Ch.",
+          "published_at": null,
+          "duration_seconds": 99,
+          "source_start_seconds": 2111,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_725ec6668a",
+      "start_seconds": 2381,
+      "end_seconds": 2617,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Genesis (-Advent-) [3D Live]",
+      "title_canonical": "Genesis (-Advent-)",
+      "original_artist": "hololive English -Advent-",
+      "singers": [
+        "hololive English"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_56f5f00dfc",
+      "start_seconds": 2619,
+      "end_seconds": 2871,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "TEMARI (Ina) [3D Live]",
+      "title_canonical": "TEMARI (Ina)",
+      "original_artist": "Ninomae Ina'nis",
+      "singers": [
+        "hololive English"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [],
+  "clips": [
+    {
+      "clip_video_id": "-BI-cp0ypFM",
+      "title": "Bae mishears Fuwauwa's boss song as bar song【Bae x FWMC/HololiveEN】",
+      "channel_name": "Lelouch",
+      "published_at": null,
+      "duration_seconds": 96,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "5K68qpctEFo",
+      "title": "She's an Idol Now",
+      "channel_name": "UffUff",
+      "published_at": null,
+      "duration_seconds": 355,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "7uan7aJMFaE",
+      "title": "She's an Idol now",
+      "channel_name": "UffUff",
+      "published_at": null,
+      "duration_seconds": 324,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "XLFclaIOcnM",
+      "title": "Ina: You know the drill, guys! I say WAH, you say WAH!",
+      "channel_name": "TheRealDreik2",
+      "published_at": null,
+      "duration_seconds": 162,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ZLrkLz5qv5A",
+      "title": "Rat at AFO",
+      "channel_name": "VTuber-Lounge",
+      "published_at": null,
+      "duration_seconds": 61,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "nmZbHZfzZdI",
+      "title": "Calli's Trauma Reaches Its Peak IRL |  『Hololive』",
+      "channel_name": "Clozt Hololive Clips Compilations",
+      "published_at": null,
+      "duration_seconds": 1444,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "o4X4QIrNxvI",
+      "title": "Mococo can't stop looking at Ina's fang【Bae x FWMC/HololiveEN】#shorts",
+      "channel_name": "Lelouch",
+      "published_at": null,
+      "duration_seconds": 30,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ogvXcdVGPfU",
+      "title": "When Ina Sees Pako sensei Eating His Cucumbers",
+      "channel_name": "Takomachi Ch.",
+      "published_at": null,
+      "duration_seconds": 6,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "zy52VwgO76Y",
+      "title": "Nerissa Accidentally Flipped Her Skirt On Stage with Raora at HoloAllForOne Concert",
+      "channel_name": "Bruh Ch.",
+      "published_at": null,
+      "duration_seconds": 194,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "HzTiec89h90",
+  "source_generated_at": "2026-12-22T20:19:32Z"
+}

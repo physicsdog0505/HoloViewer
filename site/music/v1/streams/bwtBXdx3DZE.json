@@ -1,0 +1,188 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "bwtBXdx3DZE",
+  "channel_id": "UCOyYb1c43VlX9rc_lT6NKQw",
+  "channel_name": "Ayunda Risu",
+  "group": "ID",
+  "member_status": "active",
+  "title": "【HoloID】COUNTDOWN TO 2ND YEAR DEBUT ANNIVERSARY !!!!【Ayunda Risu】",
+  "published_at": "2022-04-09T15:57:14.000Z",
+  "duration_seconds": 4988,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "holodex",
+  "participants": [
+    "Ayunda Risu"
+  ],
+  "stream_summary_zh_tw": "Ayunda Risu 的音樂直播「【HoloID】COUNTDOWN TO 2ND YEAR DEBUT ANNIVERSARY !!!!【Ayunda Risu】」，共收錄 5 首曲目。",
+  "track_count": 5,
+  "playable_track_count": 5,
+  "talk_chapter_count": 0,
+  "clip_count": 6,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_f9f1f149f1",
+      "start_seconds": 1089,
+      "end_seconds": 1355,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "About Me (Acapella)",
+      "title_canonical": "About Me (Acapella)",
+      "original_artist": "GUMI",
+      "singers": [
+        "Ayunda Risu"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_5414a7d796",
+      "start_seconds": 1413,
+      "end_seconds": 1698,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Departures 〜あなたにおくるアイの歌〜 (Acapella)",
+      "title_canonical": "Departures 〜あなたにおくるアイの歌〜 (Acapella)",
+      "original_artist": "EGOIST",
+      "singers": [
+        "Ayunda Risu"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_fd24406497",
+      "start_seconds": 1756,
+      "end_seconds": 1923,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "惑星ループ / Wakusei Loop / Planet Loop (Acapella)",
+      "title_canonical": "惑星ループ / Wakusei Loop / Planet Loop (Acapella)",
+      "original_artist": "ナユタン星人 / NayutalieN",
+      "singers": [
+        "Ayunda Risu"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_69f0e60c11",
+      "start_seconds": 2012,
+      "end_seconds": 2281,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "flos (Acapella)",
+      "title_canonical": "flos (Acapella)",
+      "original_artist": "R Sound Design",
+      "singers": [
+        "Ayunda Risu"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_721969ffcd",
+      "start_seconds": 2528,
+      "end_seconds": 2807,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アンコール / Encore (Acapella)",
+      "title_canonical": "アンコール / Encore (Acapella)",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Ayunda Risu"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [],
+  "clips": [
+    {
+      "clip_video_id": "DcctbpViOv0",
+      "title": "It's Ok To Be Floor Gang...",
+      "channel_name": "Deskitex",
+      "published_at": null,
+      "duration_seconds": 79,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "OgfUIjzRusc",
+      "title": "People Start Calling Her 𝓐𝓫𝓾𝓷𝓭𝓪 𝓡𝓲𝓼𝓾",
+      "channel_name": "GUSTI SDY",
+      "published_at": null,
+      "duration_seconds": 121,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "W4mUpuTRDgs",
+      "title": "Risu pindah rumah dan jadi lesehan",
+      "channel_name": "Alice Ch。",
+      "published_at": null,
+      "duration_seconds": 48,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "WTtkx8pvLhg",
+      "title": "【母性光輝】渾沌松鼠今天不渾沌!隨著後輩們的來臨越來越展露出自己母性本能的Risu【Vtuber精華/切り抜き】",
+      "channel_name": "D time切り抜き-精華頻道",
+      "published_at": null,
+      "duration_seconds": 115,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "s-YtpKxNH54",
+      "title": "3期生のデビュー以降、リスちゃんにママみを見出すリスナーが増えているらしいです【ホロライブID切り抜き/アユンダ・リス/日本語翻訳】",
+      "channel_name": "ホロライブ翻訳切り抜き忍者",
+      "published_at": null,
+      "duration_seconds": 121,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "uxU3JfW7Qm8",
+      "title": "[Ayunda Risu] Hello chat, I'm dumb",
+      "channel_name": "Tora Clips",
+      "published_at": null,
+      "duration_seconds": 61,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "bwtBXdx3DZE",
+  "source_generated_at": "2026-12-22T20:19:32Z"
+}

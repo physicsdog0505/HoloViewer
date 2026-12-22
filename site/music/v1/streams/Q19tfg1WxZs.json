@@ -1,0 +1,172 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "Q19tfg1WxZs",
+  "channel_id": "UCp6993wxpyDPHUpavwDFqgg",
+  "channel_name": "Tokino Sora",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【#ときのそら8周年】みんなでお祝いパーティ~無限大の年にしよう~【ホロライブ/ときのそら】",
+  "published_at": "2025-09-07T09:56:43.000Z",
+  "duration_seconds": 4073,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "holodex",
+  "participants": [
+    "ときのそら"
+  ],
+  "stream_summary_zh_tw": "ときのそら 的音樂直播「【#ときのそら8周年】みんなでお祝いパーティ~無限大の年にしよう~【ホロライブ/ときのそら】」，共收錄 4 首曲目。",
+  "track_count": 4,
+  "playable_track_count": 4,
+  "talk_chapter_count": 0,
+  "clip_count": 6,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_01d57e7a50",
+      "start_seconds": 250,
+      "end_seconds": 478,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Swallow Tail (Piano Ver.)",
+      "title_canonical": "Swallow Tail (Piano Ver.)",
+      "original_artist": "ときのそら",
+      "singers": [
+        "ときのそら"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_1d243a44a3",
+      "start_seconds": 713,
+      "end_seconds": 969,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "おかえりなさい / Okaerinasai (Piano Ver.)",
+      "title_canonical": "おかえりなさい / Okaerinasai (Piano Ver.)",
+      "original_artist": "ときのそら",
+      "singers": [
+        "ときのそら"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_ce6b1bf32d",
+      "start_seconds": 1921,
+      "end_seconds": 2240,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ユメゾラ☆ファンファーレ / Yumezora☆Fanfare (Piano Ver.)",
+      "title_canonical": "ユメゾラ☆ファンファーレ / Yumezora☆Fanfare (Piano Ver.)",
+      "original_artist": "ときのそら",
+      "singers": [
+        "ときのそら"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_c1c83289a7",
+      "start_seconds": 3592,
+      "end_seconds": 3851,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Dancing Reed (Jazz Ver.)",
+      "title_canonical": "Dancing Reed (Jazz Ver.)",
+      "original_artist": "ときのそら",
+      "singers": [
+        "ときのそら"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [],
+  "clips": [
+    {
+      "clip_video_id": "5G-s2XI9LLY",
+      "title": "【2025年9月前半】月刊ホロライブ腹筋崩壊シーンまとめ前半戦ww【ホロライブ切り抜き/ぺこら/かなた/マリン/みこち/ころね/すぅ/スバル/ういママ/爆笑劇場/総集編】",
+      "channel_name": "ホロライブ切り抜きまとめ💫",
+      "published_at": null,
+      "duration_seconds": 5594,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "AT3xdJxRDbU",
+      "title": "【ホロライブ切り抜き】電脳少女シロさんからのお祝いメッセージ動画にツッコミが止まらないそらちゃんw【ときのそら】",
+      "channel_name": "初風",
+      "published_at": null,
+      "duration_seconds": 109,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "DmNiB_Fk2Po",
+      "title": "[hololive] Sora And Congratulatory Messages From Colleagues and Friends [ Tokino Sora ]",
+      "channel_name": "Jinyas Zero",
+      "published_at": null,
+      "duration_seconds": 636,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Dr8N9j-5Uuk",
+      "title": "세상에 두 명뿐인 선배가 너무 좋은 '후배 버튜버'【홀로라이브 // 토키노 소라】",
+      "channel_name": "논리폭탄 LogicBomb",
+      "published_at": null,
+      "duration_seconds": 488,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "PvzRfJLXVaE",
+      "title": "8周年お祝いメッセージで、キズナアイちゃんから先輩風を吹かされるそらちゃんw【ときのそら/緋月ゆい/YuNi/電脳少女シロ/富士 葵/キズナアイ/ホロライブ/切り抜き】",
+      "channel_name": "ホロライブ切りトリch【VTuber切り抜き】",
+      "published_at": null,
+      "duration_seconds": 664,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "y8VGHDv5Og8",
+      "title": "【重量級祝賀】空媽八週年紀念直播,來祝賀的一個個來頭都不小,甚至有一個自稱新人的八年前輩w【Hololive中文】(時乃空/ときのそら)",
+      "channel_name": "羽月的行動烤肉攤",
+      "published_at": null,
+      "duration_seconds": 609,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "Q19tfg1WxZs",
+  "source_generated_at": "2026-12-22T20:19:32Z"
+}

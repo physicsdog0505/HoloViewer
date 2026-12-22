@@ -1,0 +1,182 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "ScI02LHlT-w",
+  "channel_id": "UCfrWoRGlawPQDQxxeIDRP0Q",
+  "channel_name": "hololive Indonesia",
+  "group": "Official",
+  "member_status": "official_group",
+  "title": "【#holoIDChromaticFuture 】Free Partial - hololive Indonesia 5th Anniversary LIVE Chromatic Future",
+  "published_at": "2025-11-23T02:59:06.000Z",
+  "duration_seconds": 1892,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "holodex",
+  "participants": [
+    "hololive Indonesia",
+    "Moona Hoshinova",
+    "Vestia Zeta",
+    "Kaela Kovalskia",
+    "Kureiji Ollie",
+    "Anya Melfissa",
+    "Pavolia Reine",
+    "Kobo Kanaeru",
+    "Ayunda Risu",
+    "Airani Iofifteen"
+  ],
+  "stream_summary_zh_tw": "hololive Indonesia 的音樂直播「【#holoIDChromaticFuture 】Free Partial - hololive Indonesia 5th Anniversary LIVE Chromatic Future」，共收錄 4 首曲目。",
+  "track_count": 4,
+  "playable_track_count": 4,
+  "talk_chapter_count": 0,
+  "clip_count": 4,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_ee21a859be",
+      "start_seconds": 113,
+      "end_seconds": 361,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "100% (ft. Moona, Zeta, Kaela & Ollie) [3D Live]",
+      "title_canonical": "100%",
+      "original_artist": "Moona Hoshinova",
+      "singers": [
+        "hololive Indonesia",
+        "Moona Hoshinova",
+        "Vestia Zeta",
+        "Kaela Kovalskia",
+        "Kureiji Ollie"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_6fe77767e1",
+      "start_seconds": 363,
+      "end_seconds": 572,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "NEW[zom]BIE!! (ft. Anya, Ollie & Reine) [3D Live]",
+      "title_canonical": "NEW[zom]BIE!!",
+      "original_artist": "Kureiji Ollie",
+      "singers": [
+        "hololive Indonesia",
+        "Moona Hoshinova",
+        "Vestia Zeta",
+        "Kaela Kovalskia",
+        "Kureiji Ollie",
+        "Anya Melfissa",
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_02e25849a8",
+      "start_seconds": 579,
+      "end_seconds": 771,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "dahlah. (ft. Kobo, Kaela & Zeta) [3D Live]",
+      "title_canonical": "dahlah.",
+      "original_artist": "Kaela Kovalskia",
+      "singers": [
+        "hololive Indonesia",
+        "Moona Hoshinova",
+        "Vestia Zeta",
+        "Kaela Kovalskia",
+        "Kureiji Ollie",
+        "Anya Melfissa",
+        "Pavolia Reine",
+        "Kobo Kanaeru"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "irmCYjNAjcw",
+          "title": "dahlah by Holoh3ro #vestiazeta #kobokanaeru #kaelakovalskia #hololive",
+          "channel_name": "Valskiela",
+          "published_at": null,
+          "duration_seconds": 53,
+          "source_start_seconds": 579,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_2fd4e80861",
+      "start_seconds": 1665,
+      "end_seconds": 1856,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Sip Some Tea (ft. Reine, Risu, Iofi & Ollie) [3D Live]",
+      "title_canonical": "Sip Some Tea",
+      "original_artist": "Pavolia Reine",
+      "singers": [
+        "hololive Indonesia",
+        "Moona Hoshinova",
+        "Vestia Zeta",
+        "Kaela Kovalskia",
+        "Kureiji Ollie",
+        "Anya Melfissa",
+        "Pavolia Reine",
+        "Kobo Kanaeru",
+        "Ayunda Risu",
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [],
+  "clips": [
+    {
+      "clip_video_id": "5lL41g62BYE",
+      "title": "lonely December without Ela-chan #kaelakovalskia #kaelaugh #kaelaif #hololive",
+      "channel_name": "Valskiela",
+      "published_at": null,
+      "duration_seconds": 24,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "JDJeTpP3FPk",
+      "title": "dont let holol3mao give you a message #vestiazeta  #kobokanaeru  #kaelakovalskia",
+      "channel_name": "Valskiela",
+      "published_at": null,
+      "duration_seconds": 39,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "iVbdglTx8xA",
+      "title": "HOLO ID ROCKING THE STAGE",
+      "channel_name": "VTuber-Lounge",
+      "published_at": null,
+      "duration_seconds": 49,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "ScI02LHlT-w",
+  "source_generated_at": "2026-12-22T20:19:32Z"
+}

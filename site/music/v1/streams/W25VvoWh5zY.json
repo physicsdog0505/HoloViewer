@@ -1,0 +1,429 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "W25VvoWh5zY",
+  "channel_id": "UCK9V2B22uJYu3N7eR_BT9QA",
+  "channel_name": "Omaru Polka",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【#尾丸ポルカ生誕祭2024】POL ROCK 2024 開催!!!!【尾丸ポルカ/ホロライブ】",
+  "published_at": "2024-01-30T11:55:26.000Z",
+  "duration_seconds": 4200,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "holodex",
+  "participants": [
+    "尾丸ポルカ",
+    "Hakos Baelz",
+    "Kureiji Ollie",
+    "Mori Calliope",
+    "Ouro Kronii"
+  ],
+  "stream_summary_zh_tw": "尾丸ポルカ 的音樂直播「【#尾丸ポルカ生誕祭2024】POL ROCK 2024 開催!!!!【尾丸ポルカ/ホロライブ】」，共收錄 14 首曲目。",
+  "track_count": 14,
+  "playable_track_count": 14,
+  "talk_chapter_count": 0,
+  "clip_count": 10,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_c6ec72b55a",
+      "start_seconds": 372,
+      "end_seconds": 655,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Catch the Moment [3D Live]",
+      "title_canonical": "Catch the Moment",
+      "original_artist": "LiSA",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_e51c49a095",
+      "start_seconds": 658,
+      "end_seconds": 868,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ゴーストルール / Ghost Rule (ft. Bae) [3D Live]",
+      "title_canonical": "ゴーストルール / Ghost Rule",
+      "original_artist": "DECO*27",
+      "singers": [
+        "尾丸ポルカ",
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_399b4b54ab",
+      "start_seconds": 870,
+      "end_seconds": 1077,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヒバナ / Hibana (ft. Bae) [3D Live]",
+      "title_canonical": "ヒバナ / Hibana",
+      "original_artist": "DECO*27",
+      "singers": [
+        "尾丸ポルカ",
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_eb3908e105",
+      "start_seconds": 1086,
+      "end_seconds": 1316,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ロキ / Roki (ft. Ollie) [3D Live]",
+      "title_canonical": "ロキ / Roki",
+      "original_artist": "みきとP",
+      "singers": [
+        "尾丸ポルカ",
+        "Hakos Baelz",
+        "Kureiji Ollie"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_75cbbd28c8",
+      "start_seconds": 1320,
+      "end_seconds": 1536,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "インフェルノ / Inferno [3D Live]",
+      "title_canonical": "インフェルノ / Inferno",
+      "original_artist": "Mrs. GREEN APPLE",
+      "singers": [
+        "尾丸ポルカ",
+        "Hakos Baelz",
+        "Kureiji Ollie"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_e38a8e55c4",
+      "start_seconds": 1538,
+      "end_seconds": 1752,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "踊 / Odo (ft. Ollie) [3D Live]",
+      "title_canonical": "踊 / Odo",
+      "original_artist": "Ado",
+      "singers": [
+        "尾丸ポルカ",
+        "Hakos Baelz",
+        "Kureiji Ollie"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_701172b95d",
+      "start_seconds": 1755,
+      "end_seconds": 1995,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "DISCOTHEQUE (ft. Calli) [3D Live]",
+      "title_canonical": "DISCOTHEQUE",
+      "original_artist": "水樹奈々",
+      "singers": [
+        "尾丸ポルカ",
+        "Hakos Baelz",
+        "Kureiji Ollie",
+        "Mori Calliope"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "G1lsXXH5nM0",
+          "title": "🎵 DISCOTHEQUE 中日歌詞【尾丸ポルカ🎪 x Mori Calliope💀】【hololive中文】",
+          "channel_name": "咖哩歐趴糖",
+          "published_at": null,
+          "duration_seconds": 247,
+          "source_start_seconds": 1755,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_ebec7107c5",
+      "start_seconds": 2005,
+      "end_seconds": 2233,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "モラトリアムダンスフロア / Moratorium Dance Floor (ft. Kronii) [3D Live]",
+      "title_canonical": "モラトリアムダンスフロア / Moratorium Dance Floor",
+      "original_artist": "内田真礼",
+      "singers": [
+        "尾丸ポルカ",
+        "Hakos Baelz",
+        "Kureiji Ollie",
+        "Mori Calliope",
+        "Ouro Kronii"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_49c82ea88b",
+      "start_seconds": 2237,
+      "end_seconds": 2499,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "拝啓ドッペルゲンガー / Haikei Doppelganger (ft. Calli & Kronii) [3D Live]",
+      "title_canonical": "拝啓ドッペルゲンガー / Haikei Doppelganger",
+      "original_artist": "SILVANA",
+      "singers": [
+        "尾丸ポルカ",
+        "Hakos Baelz",
+        "Kureiji Ollie",
+        "Mori Calliope",
+        "Ouro Kronii"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_dc3926f9b5",
+      "start_seconds": 2507,
+      "end_seconds": 2755,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Crow Song [3D Live]",
+      "title_canonical": "Crow Song",
+      "original_artist": "MARINa",
+      "singers": [
+        "尾丸ポルカ",
+        "Hakos Baelz",
+        "Kureiji Ollie",
+        "Mori Calliope",
+        "Ouro Kronii"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "8WHyOi888jw",
+          "title": "Crow Song - Girls Dead Monster【尾丸ポルカ】【歌詞中文翻譯】",
+          "channel_name": "Fir3k0",
+          "published_at": null,
+          "duration_seconds": 248,
+          "source_start_seconds": 2507,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_cc3db7f234",
+      "start_seconds": 2755,
+      "end_seconds": 3015,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "感情のピクセル / Kanjo no pixel [3D Live]",
+      "title_canonical": "感情のピクセル / Kanjo no pixel",
+      "original_artist": "岡崎体育",
+      "singers": [
+        "尾丸ポルカ",
+        "Hakos Baelz",
+        "Kureiji Ollie",
+        "Mori Calliope",
+        "Ouro Kronii"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_de7334d612",
+      "start_seconds": 3019,
+      "end_seconds": 3323,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夢で逢えたら / Yume De Aetara [3D Live]",
+      "title_canonical": "夢で逢えたら / Yume De Aetara",
+      "original_artist": "山根万理奈",
+      "singers": [
+        "尾丸ポルカ",
+        "Hakos Baelz",
+        "Kureiji Ollie",
+        "Mori Calliope",
+        "Ouro Kronii"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_57c2a8851f",
+      "start_seconds": 3372,
+      "end_seconds": 3679,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "世界はそれを愛と呼ぶんだぜ / Sekaiwa Soreo Aito Yobundaze [3D Live]",
+      "title_canonical": "世界はそれを愛と呼ぶんだぜ / Sekaiwa Soreo Aito Yobundaze",
+      "original_artist": "サンボマスター",
+      "singers": [
+        "尾丸ポルカ",
+        "Hakos Baelz",
+        "Kureiji Ollie",
+        "Mori Calliope",
+        "Ouro Kronii"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_688c44c3df",
+      "start_seconds": 3892,
+      "end_seconds": 4147,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シュガーソングとビターステップ / Sugar Song and Bitter Step [3D Live]",
+      "title_canonical": "シュガーソングとビターステップ / Sugar Song and Bitter Step",
+      "original_artist": "UNISON SQUARE GARDEN",
+      "singers": [
+        "尾丸ポルカ",
+        "Hakos Baelz",
+        "Kureiji Ollie",
+        "Mori Calliope",
+        "Ouro Kronii"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [],
+  "clips": [
+    {
+      "clip_video_id": "-yBbhpmq-wg",
+      "title": "춤추는 크로니가 나타났다!",
+      "channel_name": "Blue Guppy Ch. 青グッピー",
+      "published_at": null,
+      "duration_seconds": 117,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "4jBdMg3tc7o",
+      "title": "판사님! 저는 크로니를 무지 좋아하며 팬심에서 비롯된 영상입니다!!",
+      "channel_name": "뭄메이 물적분할",
+      "published_at": null,
+      "duration_seconds": 379,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "9jTZkKvkZtQ",
+      "title": "拝啓ドッペルゲンガー - kemu【尾丸ポルカ/Mori Calliope/Ouro Kronii】【歌詞中文翻譯】",
+      "channel_name": "Fir3k0",
+      "published_at": null,
+      "duration_seconds": 263,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "A-lISpV2cP4",
+      "title": "춤만 추면 뭔가 웃긴 크로니 누나....",
+      "channel_name": "Blue Guppy Ch. 青グッピー",
+      "published_at": null,
+      "duration_seconds": 67,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "MAoIEb-a5no",
+      "title": "Polka Really Wants Ollie Off The Stage",
+      "channel_name": "Mira",
+      "published_at": null,
+      "duration_seconds": 44,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "PbbVo1lFFsQ",
+      "title": "【Hakos Baelz】雖然歌詞有唱到,但其實不知道什麼是MP5的Bae...XD【HololiveEN中文翻譯】",
+      "channel_name": "Kayama-混沌老鼠的烤起司攤 Bae’s Cheese Vendor",
+      "published_at": null,
+      "duration_seconds": 97,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "YF36-3ln91A",
+      "title": "ヒバナ - DECO*27【尾丸ポルカ/Hakos Baelz】【歌詞中文翻譯】",
+      "channel_name": "Fir3k0",
+      "published_at": null,
+      "duration_seconds": 210,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "cVBtwpQj1g4",
+      "title": "拝啓ドッペルゲンガー - kemu【尾丸ポルカ/Mori Calliope/Ouro Kronii】【歌詞中文翻譯】",
+      "channel_name": "Fir3k0",
+      "published_at": null,
+      "duration_seconds": 263,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "W25VvoWh5zY",
+  "source_generated_at": "2026-12-22T20:19:32Z"
+}

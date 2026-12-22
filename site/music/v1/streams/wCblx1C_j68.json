@@ -1,0 +1,162 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "wCblx1C_j68",
+  "channel_id": "UCJFZiqLMntJufDCHc6bQixg",
+  "channel_name": "hololive ホロライブ - VTuber Group",
+  "group": "Official",
+  "member_status": "official_group",
+  "title": "【#hololivefesEXPO25_DAY2】hololive 6th fes. Color Rise Harmony CREATORS' STAGE【チラ見せ】",
+  "published_at": "2025-03-09T03:30:38.000Z",
+  "duration_seconds": 4565,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "holodex",
+  "participants": [
+    "hololive ホロライブ - VTuber Group"
+  ],
+  "stream_summary_zh_tw": "hololive ホロライブ - VTuber Group 的音樂直播「【#hololivefesEXPO25_DAY2】hololive 6th fes. Color Rise Harmony CREATORS' STAGE【チラ見せ】」，共收錄 5 首曲目。",
+  "track_count": 5,
+  "playable_track_count": 5,
+  "talk_chapter_count": 0,
+  "clip_count": 4,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_1aa47a8f60",
+      "start_seconds": 2513,
+      "end_seconds": 2794,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Our Bright Parade [3D Live]",
+      "title_canonical": "Our Bright Parade",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "hololive ホロライブ - VTuber Group"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_88db261b62",
+      "start_seconds": 2808,
+      "end_seconds": 3034,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "いいわけバニー / Alibi Bunny (Flare & Ollie ft. Pekora) [3D Live]",
+      "title_canonical": "いいわけバニー / Alibi Bunny (Flare & Ollie ft. Pekora)",
+      "original_artist": "兎田ぺこら",
+      "singers": [
+        "hololive ホロライブ - VTuber Group"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_cbd2a450f1",
+      "start_seconds": 3039,
+      "end_seconds": 3269,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "美少女無罪♡パイレーツ / Bishoujyo Muzai Pirates (Marine & Koyori ft. Bijou & Zeta) [3D Live]",
+      "title_canonical": "美少女無罪♡パイレーツ / Bishoujyo Muzai Pirates (Marine & Koyori ft. Bijou & Zeta)",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "hololive ホロライブ - VTuber Group"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_42d428d04e",
+      "start_seconds": 3274,
+      "end_seconds": 3508,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Play Dice! (Bae) [3D Live]",
+      "title_canonical": "Play Dice! (Bae)",
+      "original_artist": "Hakos Baelz",
+      "singers": [
+        "hololive ホロライブ - VTuber Group"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_18cbbc624e",
+      "start_seconds": 3512,
+      "end_seconds": 3688,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ビビデバ / Bibbidiba (Gen 0 ver.) [3D Live]",
+      "title_canonical": "ビビデバ / Bibbidiba (Gen 0 ver.)",
+      "original_artist": "星街すいせい",
+      "singers": [
+        "hololive ホロライブ - VTuber Group"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [],
+  "clips": [
+    {
+      "clip_video_id": "5wlMJ6EiWd8",
+      "title": "Thank you cameraman.",
+      "channel_name": "Aiko Okonomiyaki",
+      "published_at": null,
+      "duration_seconds": 63,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "CwVyuvAMbuA",
+      "title": "Biboo Noticed People Calling Her 'Kosexy' After Her Performance with Marine【Hololive EN】",
+      "channel_name": "Aiko Okonomiyaki",
+      "published_at": null,
+      "duration_seconds": 64,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "fAARJL3JI1g",
+      "title": "0期生全員合體共唱星街神曲【ビビデバ】!#shorts #short",
+      "channel_name": "秋元カイ",
+      "published_at": null,
+      "duration_seconds": 52,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "hJJt2V5ZQFQ",
+      "title": "ハコス•ベールズ | ダンスも歌も盛り上げも｡ 熱狂の反応と“自作\"裏話 | 水宮枢 輪堂千速 響咲リオナ 虎金妃笑虎 綺々羅々ヴィヴィ 尾丸ポルカ 轟はじめ | ホロライブEN",
+      "channel_name": "【ホロライブ切り抜きch】🐧ペンギン",
+      "published_at": null,
+      "duration_seconds": 184,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "wCblx1C_j68",
+  "source_generated_at": "2026-12-22T20:19:32Z"
+}

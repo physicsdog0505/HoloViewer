@@ -1,0 +1,236 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "L3-VtHNm9oA",
+  "channel_id": "UCJFZiqLMntJufDCHc6bQixg",
+  "channel_name": "hololive ホロライブ - VTuber Group",
+  "group": "Official",
+  "member_status": "official_group",
+  "title": "【チラ見せ】hololive 7th fes. Ridin' on Dreams STAGE3【#hololivefesEXPO26_DAY2】",
+  "published_at": "2026-03-07T09:00:17.000Z",
+  "duration_seconds": 4345,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "holodex",
+  "participants": [
+    "hololive ホロライブ - VTuber Group"
+  ],
+  "stream_summary_zh_tw": "hololive ホロライブ - VTuber Group 的音樂直播「【チラ見せ】hololive 7th fes. Ridin' on Dreams STAGE3【#hololivefesEXPO26_DAY2】」，共收錄 8 首曲目。",
+  "track_count": 8,
+  "playable_track_count": 8,
+  "talk_chapter_count": 0,
+  "clip_count": 6,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_ae4190597d",
+      "start_seconds": 1981,
+      "end_seconds": 2243,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Color Rise Harmony [3D Live]",
+      "title_canonical": "Color Rise Harmony",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "hololive ホロライブ - VTuber Group"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_1aa47a8f60",
+      "start_seconds": 2246,
+      "end_seconds": 2542,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Our Bright Parade [3D Live]",
+      "title_canonical": "Our Bright Parade",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "hololive ホロライブ - VTuber Group"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_0995642eb0",
+      "start_seconds": 2561,
+      "end_seconds": 2794,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Sparkling!! (Matsuri) [3D Live]",
+      "title_canonical": "Sparkling!! (Matsuri)",
+      "original_artist": "夏色まつり",
+      "singers": [
+        "hololive ホロライブ - VTuber Group"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_c780943bff",
+      "start_seconds": 2797,
+      "end_seconds": 3015,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Figure It Out (Reine) [3D Live]",
+      "title_canonical": "Figure It Out (Reine)",
+      "original_artist": "Pavolia Reine",
+      "singers": [
+        "hololive ホロライブ - VTuber Group"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_6b4f95e496",
+      "start_seconds": 3016,
+      "end_seconds": 3290,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Trevian Gyu-Don Medley (Noel) [3D Live]",
+      "title_canonical": "Trevian Gyu-Don Medley (Noel)",
+      "original_artist": "白銀ノエル",
+      "singers": [
+        "hololive ホロライブ - VTuber Group"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_ac4c79b77d",
+      "start_seconds": 3017,
+      "end_seconds": 3112,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "トレビアンナイト / Trevian Knight (Noel Medley ver.) [3D Live]",
+      "title_canonical": "トレビアンナイト / Trevian Knight (Noel Medley ver.)",
+      "original_artist": "白銀ノエル",
+      "singers": [
+        "hololive ホロライブ - VTuber Group"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_3e10b52d4f",
+      "start_seconds": 3112,
+      "end_seconds": 3290,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ぎゅーどんかーにばる! / Gyu-Don Carnival! (Noel Medley ver.) [3D Live]",
+      "title_canonical": "ぎゅーどんかーにばる! / Gyu-Don Carnival! (Noel Medley ver.)",
+      "original_artist": "白銀ノエル",
+      "singers": [
+        "hololive ホロライブ - VTuber Group"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_ae16645e99",
+      "start_seconds": 3328,
+      "end_seconds": 3491,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "MAKE IT, BREAK IT (-FLOW GLOW-) [3D Live]",
+      "title_canonical": "MAKE IT, BREAK IT (-FLOW GLOW-)",
+      "original_artist": "FLOW GLOW",
+      "singers": [
+        "hololive ホロライブ - VTuber Group"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [],
+  "clips": [
+    {
+      "clip_video_id": "68tb0X2msE4",
+      "title": "Gura Spotted Flashing Penlight at Hololive Expo 2026",
+      "channel_name": "HoloSimper Ch.",
+      "published_at": null,
+      "duration_seconds": 120,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "fiuBiUTB21w",
+      "title": "NOBARIN HOLOEXPO 2026 + FES STAGE 3",
+      "channel_name": "VSI",
+      "published_at": null,
+      "duration_seconds": 13242,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "h6h0xexKVLc",
+      "title": "아..",
+      "channel_name": "벨다",
+      "published_at": null,
+      "duration_seconds": 376,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "iHWfw7JUuOw",
+      "title": "Matsuri did a dark soul roll (almost)【Matsuri /Hololive】#shorts",
+      "channel_name": "Lelouch",
+      "published_at": null,
+      "duration_seconds": 16,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "tjQohBeDO-E",
+      "title": "Natsuiro Matsuri Performance! 🏮 | #hololivefesEXPO26",
+      "channel_name": "Yamu Ch。やむ",
+      "published_at": null,
+      "duration_seconds": 29,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "zHyZ3jnbzDE",
+      "title": "앗..",
+      "channel_name": "벨다",
+      "published_at": null,
+      "duration_seconds": 369,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "L3-VtHNm9oA",
+  "source_generated_at": "2026-12-22T20:19:32Z"
+}

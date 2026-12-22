@@ -1,0 +1,414 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "gl7CwlEg2ZI",
+  "channel_id": "UC3n5uGu18FoCy23ggWWp8tA",
+  "channel_name": "Nanashi Mumei",
+  "group": "EN",
+  "member_status": "graduated",
+  "title": "【3D LIVE】「 Outside the Box 」Nanashi Mumei Birthday Celebration 2024 【#MoomsDay3DLIVE】",
+  "published_at": "2024-08-05T03:00:16.000Z",
+  "duration_seconds": 3445,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "holodex",
+  "participants": [
+    "Nanashi Mumei",
+    "Hakos Baelz",
+    "IRyS",
+    "桃鈴ねね",
+    "博衣こより",
+    "猫又おかゆ",
+    "戌神ころね"
+  ],
+  "stream_summary_zh_tw": "Nanashi Mumei 的音樂直播「【3D LIVE】「 Outside the Box 」Nanashi Mumei Birthday Celebration 2024 【#MoomsDay3DLIVE】」，共收錄 10 首曲目。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 0,
+  "clip_count": 15,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_59027bc5c5",
+      "start_seconds": 190,
+      "end_seconds": 442,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "清廉なるHeretics / Seirennaru Heretics [3D Live]",
+      "title_canonical": "清廉なるHeretics / Seirennaru Heretics",
+      "original_artist": "Fate/Grand Order",
+      "singers": [
+        "Nanashi Mumei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_2a21ff5e90",
+      "start_seconds": 449,
+      "end_seconds": 709,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ninelie [3D Live]",
+      "title_canonical": "ninelie",
+      "original_artist": "Aimer",
+      "singers": [
+        "Nanashi Mumei"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "a4nQRXttG-c",
+          "title": "ninelie - Aimer【七詩ムメイ/Nanashi Mumei】【歌詞中文翻譯】",
+          "channel_name": "Fir3k0",
+          "published_at": null,
+          "duration_seconds": 262,
+          "source_start_seconds": 449,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_920681fdb7",
+      "start_seconds": 717,
+      "end_seconds": 976,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "LET IT OUT [3D Live]",
+      "title_canonical": "LET IT OUT",
+      "original_artist": "福原みほ",
+      "singers": [
+        "Nanashi Mumei"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "DnlwgJA646o",
+          "title": "Nanashi Mumei & Hakos Baelz - LET IT OUT 【Song Mash Up】| Fullmetal Alchemist Brotherhood ED2",
+          "channel_name": "Rayzorexe",
+          "published_at": null,
+          "duration_seconds": 255,
+          "source_start_seconds": 717,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "pbDUL3HRGdA",
+          "title": "Nanashi Mumei - LET IT OUT 【Mumei's 3D BIRTHDAY LIVE】",
+          "channel_name": "Rayzorexe",
+          "published_at": null,
+          "duration_seconds": 256,
+          "source_start_seconds": 717,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_00ebf10c27",
+      "start_seconds": 979,
+      "end_seconds": 1251,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "晴る / Sunny [3D Live]",
+      "title_canonical": "晴る / Sunny",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Nanashi Mumei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_6f7b3d51f9",
+      "start_seconds": 1262,
+      "end_seconds": 1522,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "memories [3D Live]",
+      "title_canonical": "memories",
+      "original_artist": "大槻 真希",
+      "singers": [
+        "Nanashi Mumei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_6ac27ffcfe",
+      "start_seconds": 1624,
+      "end_seconds": 1899,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ぼくらのレットイットビー / Bokurano Let It Be [3D Live]",
+      "title_canonical": "ぼくらのレットイットビー / Bokurano Let It Be",
+      "original_artist": "はりーP",
+      "singers": [
+        "Nanashi Mumei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_02fc58eb0d",
+      "start_seconds": 2100,
+      "end_seconds": 2382,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夏の日と君の声 / Natsu no Hi to Kimi no Koe (ft. Bae, IRyS, Nene & Koyori) [3D Live]",
+      "title_canonical": "夏の日と君の声 / Natsu no Hi to Kimi no Koe",
+      "original_artist": "ChouCho",
+      "singers": [
+        "Nanashi Mumei",
+        "Hakos Baelz",
+        "IRyS",
+        "桃鈴ねね",
+        "博衣こより"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_e306b3ad0a",
+      "start_seconds": 2391,
+      "end_seconds": 2584,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "森のくまさん / The Other Day, I Met a Bear (ft. Bae, IRyS, Nene & Koyori) [3D Live]",
+      "title_canonical": "森のくまさん / The Other Day, I Met a Bear",
+      "original_artist": "Scout Song",
+      "singers": [
+        "Nanashi Mumei",
+        "Hakos Baelz",
+        "IRyS",
+        "桃鈴ねね",
+        "博衣こより"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_a3c170c3bd",
+      "start_seconds": 2594,
+      "end_seconds": 2793,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ちいさな冒険者 / Chiisana Boukensha (ft. Gura, Okayu & Korone) [3D Live]",
+      "title_canonical": "ちいさな冒険者 / Chiisana Boukensha",
+      "original_artist": "アクア (CV: 雨宮天)、めぐみん (CV: 高橋李依)、ダクネス (CV: 茅野愛衣)",
+      "singers": [
+        "Nanashi Mumei",
+        "Hakos Baelz",
+        "IRyS",
+        "桃鈴ねね",
+        "博衣こより",
+        "猫又おかゆ",
+        "戌神ころね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_6c1e67d726",
+      "start_seconds": 3171,
+      "end_seconds": 3410,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Alice [3D Live]",
+      "title_canonical": "Alice",
+      "original_artist": "古川本舗",
+      "singers": [
+        "Nanashi Mumei",
+        "Hakos Baelz",
+        "IRyS",
+        "桃鈴ねね",
+        "博衣こより",
+        "猫又おかゆ",
+        "戌神ころね"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "VusFhwvsBO0",
+          "title": "Alice - 古川本舗【七詩ムメイ/Nanashi Mumei】【歌詞中文翻譯】",
+          "channel_name": "Fir3k0",
+          "published_at": null,
+          "duration_seconds": 241,
+          "source_start_seconds": 3171,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    }
+  ],
+  "talk_chapters": [],
+  "clips": [
+    {
+      "clip_video_id": "61-wgLoFEAI",
+      "title": "Thank you Mumei!",
+      "channel_name": "Boubon Clipper Ch.",
+      "published_at": null,
+      "duration_seconds": 259,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "KDFodWZBuRg",
+      "title": "Bjou tries to sing \"I Met A Bear\" from memory...  [Hololive/clip]",
+      "channel_name": "Mnicc",
+      "published_at": null,
+      "duration_seconds": 38,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "OyY4ufUp2AA",
+      "title": "TOP 10 CANTANTES DE HOLOLIVE (Hololive español)",
+      "channel_name": "Holodosis",
+      "published_at": null,
+      "duration_seconds": 927,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "SDtEO9Qs8vs",
+      "title": "안보면 손해보는 귀여운 무메이 생일 3D 라이브!",
+      "channel_name": "뭄메이 물적분할",
+      "published_at": null,
+      "duration_seconds": 124,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Sc84zVA8dco",
+      "title": "Bae Immediately Makes Fun of IRyS for Burning her Marshmallow",
+      "channel_name": "TheRealDreik2",
+      "published_at": null,
+      "duration_seconds": 114,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "WIa0u0vnbg0",
+      "title": "Mumei, Korone, Okayu & Gura - Chiisana Boukensha (Konosuba ED 1) #MoomsDay3DLIVE",
+      "channel_name": "Just Egg-san",
+      "published_at": null,
+      "duration_seconds": 57,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ismdplFzu2Y",
+      "title": "晴る - ヨルシカ【七詩ムメイ/Nanashi Mumei】【歌詞中文翻譯】",
+      "channel_name": "Fir3k0",
+      "published_at": null,
+      "duration_seconds": 276,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "mgxl3BofISI",
+      "title": "【ホロライブ切り抜き】森のくまさんを歌うこの5人が可愛すぎるw【桃鈴ねね 博衣こより 七詩ムメイ IRyS ハコス・ベールズ】",
+      "channel_name": "初風",
+      "published_at": null,
+      "duration_seconds": 196,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "oeFKNcv5Oss",
+      "title": "Happy MoomsBDay 🦉【Ceres Fauna/Ouro Kronii/Nanashi Mumei/Hakos Baelz/IRyS】【Hololive Animation】",
+      "channel_name": "Fongban 法巴",
+      "published_at": null,
+      "duration_seconds": 110,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "wlqxN48ROmg",
+      "title": "Never Give IRyS Your Marshmallow... (Hololive)",
+      "channel_name": "Whatopia",
+      "published_at": null,
+      "duration_seconds": 62,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "zCMza5MTao4",
+      "title": "Cecilia's Thoughts On Shiori and Biboo's 3D and Her Plans For Her Future 3D Stream",
+      "channel_name": "TheHolyOtomos",
+      "published_at": null,
+      "duration_seconds": 66,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "gl7CwlEg2ZI",
+  "source_generated_at": "2026-12-22T20:19:32Z"
+}

@@ -1,0 +1,159 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "rWEkFYqz5rI",
+  "channel_id": "UCdXAk5MpyLD8594lm_OvtGQ",
+  "channel_name": "Juufuutei Raden",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【 #儒烏風亭らでん生誕祭2026 】静岡トリエンらーでん2026!やりたいこと全部やって重大発表も!?【儒烏風亭らでん #ReGLOSS 】",
+  "published_at": "2026-02-04T11:59:30.000Z",
+  "duration_seconds": 5539,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "holodex",
+  "participants": [
+    "儒烏風亭らでん"
+  ],
+  "stream_summary_zh_tw": "儒烏風亭らでん 的音樂直播「【 #儒烏風亭らでん生誕祭2026 】静岡トリエンらーでん2026!やりたいこと全部やって重大発表も!?【儒烏風亭らでん #ReGLOSS 】」，共收錄 4 首曲目。",
+  "track_count": 4,
+  "playable_track_count": 4,
+  "talk_chapter_count": 0,
+  "clip_count": 5,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_9002ceac66",
+      "start_seconds": 191,
+      "end_seconds": 387,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "1000年生きてる / Living Millennium [3D Live]",
+      "title_canonical": "1000年生きてる / Living Millennium",
+      "original_artist": "いよわ",
+      "singers": [
+        "儒烏風亭らでん"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_4af90a9916",
+      "start_seconds": 3761,
+      "end_seconds": 4045,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "MOTHER [3D Live]",
+      "title_canonical": "MOTHER",
+      "original_artist": "平沢進 / Susumu Hirasawa",
+      "singers": [
+        "儒烏風亭らでん"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_7ad899c2f4",
+      "start_seconds": 4621,
+      "end_seconds": 4893,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "エンバーミング / Embalming [3D Live]",
+      "title_canonical": "エンバーミング / Embalming",
+      "original_artist": "カロンズベカラズ",
+      "singers": [
+        "儒烏風亭らでん"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_1f0eafa61b",
+      "start_seconds": 5214,
+      "end_seconds": 5431,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "出囃子ジャポニズム / debayashi japonism [3D Live]",
+      "title_canonical": "出囃子ジャポニズム / debayashi japonism",
+      "original_artist": "儒烏風亭らでん",
+      "singers": [
+        "儒烏風亭らでん"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [],
+  "clips": [
+    {
+      "clip_video_id": "2CJ7fMgK9y4",
+      "title": "【ENG Subs】From VTuber to Art Expert: Raden Became a Museum Guide (Hololive)",
+      "channel_name": "Hatachi Vtuber Clips",
+      "published_at": null,
+      "duration_seconds": 727,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "4ANXv-RLLXM",
+      "title": "【2月4日】ホロライブ草コメントランキング TOP10 Hololive funny moments ※ネタバレあり",
+      "channel_name": "ホロライブの草コメ",
+      "published_at": null,
+      "duration_seconds": 612,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "6B2KnDqeA9o",
+      "title": "【全熟風味】誕生日突擊!! 在靜岡縣立美術館過生日的螺鈿!! 還能與畫家本人直接對談的難得機會!? 一次逛三展覽大滿足!! 【儒烏風亭らでん】【Vtuber中文翻譯】【HoloLive】【中文翻譯】",
+      "channel_name": "黃金瑪琳號的醬油DD",
+      "published_at": null,
+      "duration_seconds": 3962,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "o4vYDZJ-Eso",
+      "title": "우리 집에 있던 낯선 남자의 충격적인 정체 【오토노세 카나데】｜【and Roger】",
+      "channel_name": "하땃쥐 Hatachi",
+      "published_at": null,
+      "duration_seconds": 1668,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "rfBHZOQFxvw",
+      "title": "국가기관이 직접 모셔가는 전설의 버튜버... 이거 진짜 실화냐",
+      "channel_name": "하땃쥐 Hatachi",
+      "published_at": null,
+      "duration_seconds": 727,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "rWEkFYqz5rI",
+  "source_generated_at": "2026-12-22T20:19:32Z"
+}

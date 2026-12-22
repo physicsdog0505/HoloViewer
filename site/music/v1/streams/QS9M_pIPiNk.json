@@ -1,0 +1,101 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "QS9M_pIPiNk",
+  "channel_id": "UCdn5BQ06XqgXoAxIhbqw5Rg",
+  "channel_name": "Shirakami Fubuki",
+  "group": "JP",
+  "member_status": "active",
+  "title": "白上フブキ「Congratulations!! FUBUKI BIRTHDAY PARTY.2019」",
+  "published_at": "2019-11-29T12:00:21.000Z",
+  "duration_seconds": 930,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "holodex",
+  "participants": [
+    "白上フブキ"
+  ],
+  "stream_summary_zh_tw": "白上フブキ 的音樂直播「白上フブキ「Congratulations!! FUBUKI BIRTHDAY PARTY.2019」」，共收錄 2 首曲目。",
+  "track_count": 2,
+  "playable_track_count": 2,
+  "talk_chapter_count": 0,
+  "clip_count": 3,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_28333d663f",
+      "start_seconds": 477,
+      "end_seconds": 690,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Brand New Life [3D Live]",
+      "title_canonical": "Brand New Life",
+      "original_artist": "トマト組 & 白上フブキ",
+      "singers": [
+        "白上フブキ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_f8df3a45a1",
+      "start_seconds": 710,
+      "end_seconds": 866,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Shiny Smily Story [3D Live]",
+      "title_canonical": "Shiny Smily Story",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "白上フブキ"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [],
+  "clips": [
+    {
+      "clip_video_id": "6q_qhg1amNE",
+      "title": "【白上吹雪】世界觀就是那時候誕生的 《Hololive Alternative的企劃起源》 (能在賣一次嗎QAQ",
+      "channel_name": "なぞなぞ仮面",
+      "published_at": null,
+      "duration_seconds": 147,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "UeGWtjbx_TI",
+      "title": "伺服器掛了QQ 只能先玩其他遊戲來充數了#",
+      "channel_name": "なぞなぞ仮面",
+      "published_at": null,
+      "duration_seconds": 0,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "gZEOQSgLxxM",
+      "title": "URUSE! (LowRes Kurokami 3D)",
+      "channel_name": "GUSTI SDY",
+      "published_at": null,
+      "duration_seconds": 60,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "QS9M_pIPiNk",
+  "source_generated_at": "2026-12-22T20:19:32Z"
+}

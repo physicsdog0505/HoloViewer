@@ -1,0 +1,206 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "ZWgDzimmYgA",
+  "channel_id": "UCXTpFs_3PqI41qX2d9tL2Rw",
+  "channel_name": "Murasaki Shion",
+  "group": "JP",
+  "member_status": "graduated",
+  "title": "【誕生日カウントダウン】もうすぐBirthday!!ドキドキ💓【ホロライブ/紫咲シオン】",
+  "published_at": "2020-12-07T14:02:02.000Z",
+  "duration_seconds": 5935,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "holodex",
+  "participants": [
+    "紫咲シオン"
+  ],
+  "stream_summary_zh_tw": "紫咲シオン 的音樂直播「【誕生日カウントダウン】もうすぐBirthday!!ドキドキ💓【ホロライブ/紫咲シオン】」，共收錄 2 首曲目。",
+  "track_count": 2,
+  "playable_track_count": 2,
+  "talk_chapter_count": 0,
+  "clip_count": 11,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_f9bce9f5a0",
+      "start_seconds": 2613,
+      "end_seconds": 2880,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Yoru Ni Kakeru",
+      "title_canonical": "Yoru Ni Kakeru",
+      "original_artist": "Clay K Slider",
+      "singers": [
+        "紫咲シオン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_637e72c3eb",
+      "start_seconds": 3048,
+      "end_seconds": 3183,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "KING",
+      "title_canonical": "KING",
+      "original_artist": "Kanaria",
+      "singers": [
+        "紫咲シオン"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "ZiPO9MOpxjU",
+          "title": "ホロライブ毎日切り抜きランキング【2020年12月7日】/Daily Hololive Ranking",
+          "channel_name": "ほぼ日刊ホロライブ",
+          "published_at": null,
+          "duration_seconds": 257,
+          "source_start_seconds": 3048,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    }
+  ],
+  "talk_chapters": [],
+  "clips": [
+    {
+      "clip_video_id": "-O3kP54xXKU",
+      "title": "Shion Turns Six and Asserts Dominance Over Aqua [ENG]",
+      "channel_name": "CMT",
+      "published_at": null,
+      "duration_seconds": 269,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "1P_w0bkLghQ",
+      "title": "紫咲シオンの、たぶん言っても大丈夫だろう失言集【切り抜き】",
+      "channel_name": "【新】紫咲シオン 切り抜きちゃんねる",
+      "published_at": null,
+      "duration_seconds": 474,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "26zCQwsihlc",
+      "title": "【12/7】ホロライブの昨日の見所まとめてみました【桃鈴ねね・潤羽るしあ・常闇トワ・白銀ノエル・大神ミオ・大空スバル・戌神ころね・天音かなた・紫咲シオン・湊あくあ・さくらみこ/ホロライブ切り抜き】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 1002,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "459I_cm2zkE",
+      "title": "紫咲シオンのクソガキムーブまとめPart②改【ホロライブ切り抜き/hololive】",
+      "channel_name": "Vつべの助かる切り抜き",
+      "published_at": null,
+      "duration_seconds": 539,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "4GMKT1vpweQ",
+      "title": "[祝] 紫咲シオンの年齢…? ホロメンもお祝いに駆けつける! [ホロライブ / 切り抜き]",
+      "channel_name": "【新】紫咲シオン 切り抜きちゃんねる",
+      "published_at": null,
+      "duration_seconds": 236,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "6Sr7Cu98CD4",
+      "title": "【年上ﾏｳﾝﾄ】誕生日を迎えてさっそくあくあにマウントを取るシオン【紫咲シオン/ホロライブ切り抜き】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 119,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "9NzK9TeFTag",
+      "title": "헬륨 마시고 놀기 [홀로라이브 / 무라사키 시온]",
+      "channel_name": "쿠모",
+      "published_at": null,
+      "duration_seconds": 148,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "GlndWp8DaAE",
+      "title": "リスナーの地雷を軽く踏んでいく紫咲シオンさん(クリスマスまとめ) 【ホロライブ/切り抜き】",
+      "channel_name": "【新】紫咲シオン 切り抜きちゃんねる",
+      "published_at": null,
+      "duration_seconds": 195,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "NxYyHtOCJQg",
+      "title": "【紫咲シオン ホロライブ】食レポをするシオン【誕生日カウントダウン】",
+      "channel_name": "Trimming N",
+      "published_at": null,
+      "duration_seconds": 139,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ScCdVVSsIF8",
+      "title": "雰囲気で歌っていたらあくあちゃん(ガチ勢)にツッコまれるキッズ【あくしお/湊あくあ/紫咲シオン】",
+      "channel_name": "あてぃしの!【切り抜きちゃんねる】",
+      "published_at": null,
+      "duration_seconds": 302,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "ZWgDzimmYgA",
+  "source_generated_at": "2026-12-22T20:19:32Z"
+}

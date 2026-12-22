@@ -1,0 +1,224 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "_w1U9ZpC_dU",
+  "channel_id": "UCdn5BQ06XqgXoAxIhbqw5Rg",
+  "channel_name": "Shirakami Fubuki",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【#FBK3rdAnniv】3周年記念!そして100万人のアレがついに!?【 ホロライブ/白上フブキ 】",
+  "published_at": "2021-06-01T12:57:17.000Z",
+  "duration_seconds": 3827,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "holodex",
+  "participants": [
+    "白上フブキ"
+  ],
+  "stream_summary_zh_tw": "白上フブキ 的音樂直播「【#FBK3rdAnniv】3周年記念!そして100万人のアレがついに!?【 ホロライブ/白上フブキ 】」，共收錄 4 首曲目。",
+  "track_count": 4,
+  "playable_track_count": 4,
+  "talk_chapter_count": 0,
+  "clip_count": 10,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_7617fdb795",
+      "start_seconds": 188,
+      "end_seconds": 487,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "瞳 / Hitomi",
+      "title_canonical": "瞳 / Hitomi",
+      "original_artist": "大原櫻子",
+      "singers": [
+        "白上フブキ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_9e8e9a8c55",
+      "start_seconds": 491,
+      "end_seconds": 735,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "愛言葉III / Ai Kotoba III",
+      "title_canonical": "愛言葉III / Ai Kotoba III",
+      "original_artist": "DECO*27",
+      "singers": [
+        "白上フブキ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_09a1fdf822",
+      "start_seconds": 737,
+      "end_seconds": 990,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Say!ファンファーレ! / Say! Fanfare!",
+      "title_canonical": "Say!ファンファーレ! / Say! Fanfare!",
+      "original_artist": "白上フブキ",
+      "singers": [
+        "白上フブキ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_87975a77ec",
+      "start_seconds": 1003,
+      "end_seconds": 1249,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Plasmagic Seasons!",
+      "title_canonical": "Plasmagic Seasons!",
+      "original_artist": "夜空メル, アキ・ローゼンタール, 赤井はあと, 白上フブキ & 夏色まつり",
+      "singers": [
+        "白上フブキ"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [],
+  "clips": [
+    {
+      "clip_video_id": "-fzY7fubq00",
+      "title": "뭘 좋아할지 몰라서 다 가져왔어 #1 [ 홀로라이브 / 모든 멤버 ]",
+      "channel_name": "네네의 당근",
+      "published_at": null,
+      "duration_seconds": 511,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "1-zyCNF5MaU",
+      "title": "¡Tu mejor amiga Fubuki te enseña sus nuevos lentes! [Hololive][Sub. Español]",
+      "channel_name": "Augenblick Subs Español",
+      "published_at": null,
+      "duration_seconds": 123,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "8SoKgSznAp0",
+      "title": "【Hololive JP】Ternyata Fubuki Makin Lama Makin Tembem【ID Sub】",
+      "channel_name": "Riansa",
+      "published_at": null,
+      "duration_seconds": 121,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Lv2aEjqbUj0",
+      "title": "昔のフォルダの中身に笑いが止まらない白上フブキ【ホロライブ 切り抜き】",
+      "channel_name": "ホロライブ切り抜き戦士",
+      "published_at": null,
+      "duration_seconds": 152,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "g2Dcg_wFCeA",
+      "title": "三周年拿到新玩具的白上狐  開心的瘋狂飛機耳【Hololive/白上吹雪】【Vtuber中文】",
+      "channel_name": "JustDD",
+      "published_at": null,
+      "duration_seconds": 314,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "nEFFAASGrl8",
+      "title": "Shirakami Fubuki Glasses and New Features from #FBK3rdAnniv",
+      "channel_name": "GUSTI SDY",
+      "published_at": null,
+      "duration_seconds": 186,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "u_rej88U3wM",
+      "title": "Fubuki Burst Out Laugh at Her Own Drawing | 3rd Anniversary [Hololive/Eng Sub]",
+      "channel_name": "Hololive Cut",
+      "published_at": null,
+      "duration_seconds": 73,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "yJjXuc_9t7g",
+      "title": "You can see the changes on Fubuki's face over the years through her thumbnails",
+      "channel_name": "Pamomi",
+      "published_at": null,
+      "duration_seconds": 121,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "z-j6xqPc_eY",
+      "title": "【白上吹雪】從剛出道時的縮圖發現Fubuki三年來的改變【Hololive中文】",
+      "channel_name": "Su",
+      "published_at": null,
+      "duration_seconds": 257,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "zzBqV2Qc1GI",
+      "title": "СРОЧНО: Мечта Фубуки осуществилась! [Hololive RU SUB]",
+      "channel_name": "Chotto!",
+      "published_at": null,
+      "duration_seconds": 79,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "_w1U9ZpC_dU",
+  "source_generated_at": "2026-12-22T20:19:32Z"
+}

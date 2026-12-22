@@ -1,0 +1,483 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "IYyaKpi9GkE",
+  "channel_id": "UCjLEmnpCNeisMxy134KPwWw",
+  "channel_name": "Kobo Kanaeru",
+  "group": "ID",
+  "member_status": "active",
+  "title": "【#KOBORNDAY2024】YIPPIE!!!!!!!!!",
+  "published_at": "2024-12-12T12:30:17.000Z",
+  "duration_seconds": 10427,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "holodex",
+  "participants": [
+    "Kobo Kanaeru"
+  ],
+  "stream_summary_zh_tw": "Kobo Kanaeru 的音樂直播「【#KOBORNDAY2024】YIPPIE!!!!!!!!!」，共收錄 12 首曲目。",
+  "track_count": 12,
+  "playable_track_count": 12,
+  "talk_chapter_count": 0,
+  "clip_count": 20,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_6aaf544959",
+      "start_seconds": 3937,
+      "end_seconds": 4211,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "WHITE ALBUM",
+      "title_canonical": "WHITE ALBUM",
+      "original_artist": "森川由綺",
+      "singers": [
+        "Kobo Kanaeru"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_5747769d3e",
+      "start_seconds": 4390,
+      "end_seconds": 4794,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "希望の鐘音 / Kibou No Kane Oto ~Love goes on~ (Acoustic ver.)",
+      "title_canonical": "希望の鐘音 / Kibou No Kane Oto ~Love goes on~ (Acoustic ver.)",
+      "original_artist": "中田あすみ (七海るちあ), 浅野まゆみ (洞院リナ) & 寺門仁美 (宝生波音)",
+      "singers": [
+        "Kobo Kanaeru"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_687c840109",
+      "start_seconds": 4997,
+      "end_seconds": 5285,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "こころをこめて / Kokoro wo Komete",
+      "title_canonical": "こころをこめて / Kokoro wo Komete",
+      "original_artist": "手嶌葵",
+      "singers": [
+        "Kobo Kanaeru"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_625a55f712",
+      "start_seconds": 5637,
+      "end_seconds": 5945,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夏実 / Kajitsu",
+      "title_canonical": "夏実 / Kajitsu",
+      "original_artist": "AKASAKI",
+      "singers": [
+        "Kobo Kanaeru"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_5e5554ae80",
+      "start_seconds": 6154,
+      "end_seconds": 6487,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "瞳の住人 / Hitomi no Jyuunin",
+      "title_canonical": "瞳の住人 / Hitomi no Jyuunin",
+      "original_artist": "L'Arc〜en〜Ciel",
+      "singers": [
+        "Kobo Kanaeru"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_3b219c3135",
+      "start_seconds": 7228,
+      "end_seconds": 7447,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Bunny Girl",
+      "title_canonical": "Bunny Girl",
+      "original_artist": "AKASAKI",
+      "singers": [
+        "Kobo Kanaeru"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "rYt22z36yXc",
+          "title": "【AKASAKI】Bunny Girl cover by Kobo Kanaeru",
+          "channel_name": "Chisei Ch.",
+          "published_at": null,
+          "duration_seconds": 220,
+          "source_start_seconds": 7228,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_3dd7c7c1c9",
+      "start_seconds": 7534,
+      "end_seconds": 7722,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "オトノケ / Otonoke",
+      "title_canonical": "オトノケ / Otonoke",
+      "original_artist": "Creepy Nuts",
+      "singers": [
+        "Kobo Kanaeru"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_f49875111e",
+      "start_seconds": 7807,
+      "end_seconds": 8135,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "フリージア / Freesia",
+      "title_canonical": "フリージア / Freesia",
+      "original_artist": "Uru",
+      "singers": [
+        "Kobo Kanaeru"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_b4618fa5d5",
+      "start_seconds": 8320,
+      "end_seconds": 8656,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "雪の華 / Yuki no Hana",
+      "title_canonical": "雪の華 / Yuki no Hana",
+      "original_artist": "中島 美嘉",
+      "singers": [
+        "Kobo Kanaeru"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_a60f25e5e5",
+      "start_seconds": 8747,
+      "end_seconds": 8918,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Bling-Bang-Bang-Born",
+      "title_canonical": "Bling-Bang-Bang-Born",
+      "original_artist": "Creepy Nuts",
+      "singers": [
+        "Kobo Kanaeru"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_3dd7c7c1c9",
+      "start_seconds": 9569,
+      "end_seconds": 9756,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "オトノケ / Otonoke",
+      "title_canonical": "オトノケ / Otonoke",
+      "original_artist": "Creepy Nuts",
+      "singers": [
+        "Kobo Kanaeru"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_3add714254",
+      "start_seconds": 9897,
+      "end_seconds": 10039,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "冬のプレゼント / Fuyunopresent (Acoustic ver.)",
+      "title_canonical": "冬のプレゼント / Fuyunopresent (Acoustic ver.)",
+      "original_artist": "もさを。",
+      "singers": [
+        "Kobo Kanaeru"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [],
+  "clips": [
+    {
+      "clip_video_id": "2KQ7_i1MQuY",
+      "title": "Kobo Kanaeru cover Creepy Nuts - Otonoke dandadan op #hololiveclip #shorts",
+      "channel_name": "jack the clipper",
+      "published_at": null,
+      "duration_seconds": 60,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Cmxo4Ivsex0",
+      "title": "Kobo New Outfit Tapi Dengan Pesona Pak Vincent",
+      "channel_name": "At Da Moment【 RORIN 】",
+      "published_at": null,
+      "duration_seconds": 136,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "HUZPSCDLAWE",
+      "title": "일단 한 번 볼까요",
+      "channel_name": "호소이누 Hosoinu",
+      "published_at": null,
+      "duration_seconds": 74,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "L6GtO6SXjXo",
+      "title": "Kelakuan Kobo dan mami sela nyobain makan kue dari Kaela [ Kobo Kanaeru | HoloID Clips ]",
+      "channel_name": "Lemper ID [Hololive & Vtuber Clip]",
+      "published_at": null,
+      "duration_seconds": 270,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "MkgQCSc84-w",
+      "title": "𝗞𝗼𝗯𝗼'𝘀 𝗔𝗠𝗔𝗭𝗜𝗡𝗚 𝗡𝗲𝘄 𝗖𝗼𝘀𝘁𝘂𝗺𝗲 𝗥𝗘𝗩𝗘𝗔𝗟𝗘𝗗 𝗳𝗼𝗿 8𝘁𝗵 𝗕𝗶𝗿𝘁𝗵𝗱𝗮𝘆",
+      "channel_name": "VClips Ch",
+      "published_at": null,
+      "duration_seconds": 341,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "N8i-z-FRr9o",
+      "title": "【English lyrics】雪の華(yukinohana)・中島美嘉(nakashima mika)【KoboKanaeru/stream(2024/12/13)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 314,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "OQRFFBlpQFw",
+      "title": "Kobo Accidentalmente dice una PELIGROSA palabra en Stream",
+      "channel_name": "Zeratul Clips ES",
+      "published_at": null,
+      "duration_seconds": 71,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "QRF6Shkdwck",
+      "title": "Kobo Pak Vincent & Paket Phoenix #shorts",
+      "channel_name": "Skyshine Clips",
+      "published_at": null,
+      "duration_seconds": 24,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "UJmu0Z9HF0w",
+      "title": "Kobo Kanaeru cover  L'Arc~en~Ciel - Hitomi no Jyuunin (Accoustic ver. ) #hololiveclip",
+      "channel_name": "jack the clipper",
+      "published_at": null,
+      "duration_seconds": 59,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "W3H-N-JHCxg",
+      "title": "kobo Freesia cover #hololiveclip #kobokanaeru #shorts",
+      "channel_name": "jack the clipper",
+      "published_at": null,
+      "duration_seconds": 60,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ZYGRYDUhWgY",
+      "title": "Kobo When reviewing new Outfit But became funny",
+      "channel_name": "BaliAga Ch.",
+      "published_at": null,
+      "duration_seconds": 203,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "_GTPGSCzJDA",
+      "title": "【Hololive中文翻譯】Kobo在直播上展示新衣裝時不小心把呆毛給唸成阿O顏 導致畫面變得極度生草www【博衣こより/博衣小夜璃】",
+      "channel_name": "阿尼ch.【烤肉Man&VTyper】",
+      "published_at": null,
+      "duration_seconds": 201,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "_GmzHTbEaEQ",
+      "title": "Kokoro wo Komete - Aoi Teshima Kobo Kanaeru cover #hololiveclip  #shorts",
+      "channel_name": "jack the clipper",
+      "published_at": null,
+      "duration_seconds": 60,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "f4J9UTVqRQI",
+      "title": "【English lyrics】フリージア(Freesia)・Uru【KoboKanaeru/stream(2024/12/13)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 334,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ljD9eVwa0qk",
+      "title": "久違的Kobo親媽媽再次登場?! 所以\"Yagoo哥\"什麼時候才要組Holo媽媽呢? Kobo新衣裝太可愛了!【Kobo Kaneru】【Hololive 中文精華】",
+      "channel_name": "單推的DD烤肉Man",
+      "published_at": null,
+      "duration_seconds": 339,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "nIgLniKLngA",
+      "title": "Kobo's mom comes to Kobo stream and ask new outfit to Yagoo !!!",
+      "channel_name": "Ninja Zombie ch",
+      "published_at": null,
+      "duration_seconds": 96,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "oDLiraylCCI",
+      "title": "Kobo new outfit look so Fluffy and Fuzzy (also Kobo short hair)",
+      "channel_name": "Ninja Zombie ch",
+      "published_at": null,
+      "duration_seconds": 238,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "rMFUrGHa3oA",
+      "title": "Kobo 𝑨𝒄𝒄𝒊𝒅𝒆𝒏𝒕𝒂𝒍𝒍𝒚 says Yabai Word on Stream Instead 【Kobo Kanaeru / HololiveID】",
+      "channel_name": "Sashimi Clips",
+      "published_at": null,
+      "duration_seconds": 44,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "xoR_OE1G-20",
+      "title": "Outfit Baru Kobo & Nihongo Brutal | Hololive Clip",
+      "channel_name": "DS Clip",
+      "published_at": null,
+      "duration_seconds": 169,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "IYyaKpi9GkE",
+  "source_generated_at": "2026-12-22T20:19:32Z"
+}

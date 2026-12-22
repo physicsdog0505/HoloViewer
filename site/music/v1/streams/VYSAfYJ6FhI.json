@@ -1,0 +1,290 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "VYSAfYJ6FhI",
+  "channel_id": "UCOyYb1c43VlX9rc_lT6NKQw",
+  "channel_name": "Ayunda Risu",
+  "group": "ID",
+  "member_status": "active",
+  "title": "【Ayunda Risu 3D Birthday】The Rise of the NUT Warrior 【#TheNutWarrior】",
+  "published_at": "2026-01-15T12:59:42.000Z",
+  "duration_seconds": 3110,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "holodex",
+  "participants": [
+    "Ayunda Risu",
+    "Nerissa Ravencroft",
+    "Elizabeth Rose Bloodflame"
+  ],
+  "stream_summary_zh_tw": "Ayunda Risu 的音樂直播「【Ayunda Risu 3D Birthday】The Rise of the NUT Warrior 【#TheNutWarrior】」，共收錄 8 首曲目。",
+  "track_count": 8,
+  "playable_track_count": 8,
+  "talk_chapter_count": 0,
+  "clip_count": 9,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_17cbbfd015",
+      "start_seconds": 286,
+      "end_seconds": 524,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "紅蓮華 / Gurenge [3D Live]",
+      "title_canonical": "紅蓮華 / Gurenge",
+      "original_artist": "LiSA",
+      "singers": [
+        "Ayunda Risu"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_986c91b8e6",
+      "start_seconds": 587,
+      "end_seconds": 891,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ライオン / Lion (ft. Nerissa) [3D Live]",
+      "title_canonical": "ライオン / Lion",
+      "original_artist": "May'n & 中島愛",
+      "singers": [
+        "Ayunda Risu",
+        "Nerissa Ravencroft"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_ebb5b608e7",
+      "start_seconds": 910,
+      "end_seconds": 1139,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "星が降る / As Star Fall [3D Live]",
+      "title_canonical": "星が降る / As Star Fall",
+      "original_artist": "Ayunda Risu",
+      "singers": [
+        "Ayunda Risu",
+        "Nerissa Ravencroft"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_93a7fc7e6f",
+      "start_seconds": 1228,
+      "end_seconds": 1465,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Dragon Screamer (ft. Liz) [3D Live]",
+      "title_canonical": "Dragon Screamer",
+      "original_artist": "DA PUMP",
+      "singers": [
+        "Ayunda Risu",
+        "Nerissa Ravencroft",
+        "Elizabeth Rose Bloodflame"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "VT0s_1leWGo",
+          "title": "Risu x Elizabeth 3D合唱《Dragon Screamer - Da Pump 》!燃燒經費的足球小將翼神曲重現",
+          "channel_name": "影子貓精華剪輯",
+          "published_at": null,
+          "duration_seconds": 273,
+          "source_start_seconds": 1228,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_2c0283fecf",
+      "start_seconds": 1548,
+      "end_seconds": 1757,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "おおかみは赤ずきんに恋をした / Wolf fell in love with Little Red Riding Hood [3D Live]",
+      "title_canonical": "おおかみは赤ずきんに恋をした / Wolf fell in love with Little Red Riding Hood",
+      "original_artist": "ひとしずく",
+      "singers": [
+        "Ayunda Risu",
+        "Nerissa Ravencroft",
+        "Elizabeth Rose Bloodflame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_ec5f1ab0cf",
+      "start_seconds": 1801,
+      "end_seconds": 2043,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "FLY HIGH!! [3D Live]",
+      "title_canonical": "FLY HIGH!!",
+      "original_artist": "BURNOUT SYNDROMES",
+      "singers": [
+        "Ayunda Risu",
+        "Nerissa Ravencroft",
+        "Elizabeth Rose Bloodflame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_1784dce28b",
+      "start_seconds": 2097,
+      "end_seconds": 2348,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "MIR//or [3D Live]",
+      "title_canonical": "MIR//or",
+      "original_artist": "Ayunda Risu",
+      "singers": [
+        "Ayunda Risu",
+        "Nerissa Ravencroft",
+        "Elizabeth Rose Bloodflame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_10717e8d87",
+      "start_seconds": 2432,
+      "end_seconds": 2699,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヒバリ / Hibari [3D Live]",
+      "title_canonical": "ヒバリ / Hibari",
+      "original_artist": "HIMEHINA",
+      "singers": [
+        "Ayunda Risu",
+        "Nerissa Ravencroft",
+        "Elizabeth Rose Bloodflame"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [],
+  "clips": [
+    {
+      "clip_video_id": "1poHRPZBgZ8",
+      "title": "Liz Bestows the Nut Blade upon Risu...",
+      "channel_name": "TheRealDreik2",
+      "published_at": null,
+      "duration_seconds": 102,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Frk1SMnrhOU",
+      "title": "Risu Performed Her New Original Song '星が降る' During Her 2026 3D Birthday Performance",
+      "channel_name": "EMUL Clips",
+      "published_at": null,
+      "duration_seconds": 56,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "L5RAweByA_g",
+      "title": "The MOST POWERFUL Voices in Hololive Collabing",
+      "channel_name": "Just Egg-san",
+      "published_at": null,
+      "duration_seconds": 221,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "NXB8iSLEKkA",
+      "title": "RISU'S RAP IS FIRE BRO",
+      "channel_name": "Ninja Zombie ch",
+      "published_at": null,
+      "duration_seconds": 47,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "j8DFCB7aDLM",
+      "title": "Bangkit dari kubur. meng nobar Ayunda Risu",
+      "channel_name": "Neya Clips. Ch•",
+      "published_at": null,
+      "duration_seconds": 5328,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "qHL2TMSUw50",
+      "title": "開場就演很大?Risu x Nerissa《Lion》神級合唱!超時空要塞F OP 完美還原 (中文字幕)",
+      "channel_name": "影子貓精華剪輯",
+      "published_at": null,
+      "duration_seconds": 378,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "t9kw35S9CPw",
+      "title": "Some Cool and Fun Moments from Risu 2026 3D Birthday Performance | Ayunda Risu | holo ID",
+      "channel_name": "EMUL Clips",
+      "published_at": null,
+      "duration_seconds": 147,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "y35ZRfh6wRw",
+      "title": "Risu So Talented, She's Vibing With Her... #hololive #shorts",
+      "channel_name": "Jomiruji",
+      "published_at": null,
+      "duration_seconds": 26,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "VYSAfYJ6FhI",
+  "source_generated_at": "2026-12-22T20:19:32Z"
+}

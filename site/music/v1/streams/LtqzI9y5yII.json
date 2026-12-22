@@ -1,0 +1,117 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "LtqzI9y5yII",
+  "channel_id": "UC5CwaMl1eIgY8h02uZw7u8A",
+  "channel_name": "Hoshimachi Suisei",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【チラ見せ】Hoshimachi Suisei 1st Solo Live \"STELLAR into the GALAXY\" Supported By Bushiroad",
+  "published_at": "2021-10-21T08:30:13.000Z",
+  "duration_seconds": 3601,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "holodex",
+  "participants": [
+    "星街すいせい"
+  ],
+  "stream_summary_zh_tw": "星街すいせい 的音樂直播「【チラ見せ】Hoshimachi Suisei 1st Solo Live \"STELLAR into the GALAXY\" Supported By Bushiroad」，共收錄 3 首曲目。",
+  "track_count": 3,
+  "playable_track_count": 3,
+  "talk_chapter_count": 0,
+  "clip_count": 3,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_19eceb1ad4",
+      "start_seconds": 1943,
+      "end_seconds": 2223,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "GHOST [3D Live]",
+      "title_canonical": "GHOST",
+      "original_artist": "星街すいせい",
+      "singers": [
+        "星街すいせい"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_5d1992fb34",
+      "start_seconds": 2224,
+      "end_seconds": 2453,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "駆けろ (Kakero) / Run [3D Live]",
+      "title_canonical": "駆けろ (Kakero) / Run",
+      "original_artist": "星街すいせい",
+      "singers": [
+        "星街すいせい"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_2325d26e3e",
+      "start_seconds": 2455,
+      "end_seconds": 2667,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "バイバイレイニー / Bye Bye Rainy [3D Live]",
+      "title_canonical": "バイバイレイニー / Bye Bye Rainy",
+      "original_artist": "星街すいせい",
+      "singers": [
+        "星街すいせい"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [],
+  "clips": [
+    {
+      "clip_video_id": "L5itmuE9_LU",
+      "title": "【Hololive中文】【談話全熟】\"STELLAR into the GALAXY\"演唱會「稍微看看版 」【星街すいせい】【星街彗星】",
+      "channel_name": "一人万事屋",
+      "published_at": null,
+      "duration_seconds": 474,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Rd8BkuXW8i0",
+      "title": "All about Suisei's Stellar Into The Galaxy Blu-ray Disc Package【Hololive | Eng Sub】",
+      "channel_name": "Yunaユナ Ch",
+      "published_at": null,
+      "duration_seconds": 464,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ddu2qBQfmPs",
+      "title": "星街すいせい8年の軌跡",
+      "channel_name": "ユウシア .勇者04",
+      "published_at": null,
+      "duration_seconds": 162,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "LtqzI9y5yII",
+  "source_generated_at": "2026-12-22T20:19:32Z"
+}

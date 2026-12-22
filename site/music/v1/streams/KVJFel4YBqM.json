@@ -1,0 +1,207 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "KVJFel4YBqM",
+  "channel_id": "UCHsx4Hqa-1ORjQTh9TYDhww",
+  "channel_name": "Takanashi Kiara",
+  "group": "EN",
+  "member_status": "active",
+  "title": "【Free Preview】Takanashi Kiara / Ninomae Ina'nis 1st Concert \"Drawn to Dawn\"【DAY1】",
+  "published_at": "2026-03-28T02:30:31.000Z",
+  "duration_seconds": 5086,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "holodex",
+  "participants": [
+    "Takanashi Kiara",
+    "Ninomae Ina'nis"
+  ],
+  "stream_summary_zh_tw": "Takanashi Kiara 的音樂直播「【Free Preview】Takanashi Kiara / Ninomae Ina'nis 1st Concert \"Drawn to Dawn\"【DAY1】」，共收錄 5 首曲目。",
+  "track_count": 5,
+  "playable_track_count": 5,
+  "talk_chapter_count": 0,
+  "clip_count": 7,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_931c86b77d",
+      "start_seconds": 3658,
+      "end_seconds": 3923,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "HINOTORI [3D Live]",
+      "title_canonical": "HINOTORI",
+      "original_artist": "Takanashi Kiara",
+      "singers": [
+        "Takanashi Kiara",
+        "Ninomae Ina'nis"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_38fc7f725a",
+      "start_seconds": 3923,
+      "end_seconds": 4136,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "SPARKS [3D Live]",
+      "title_canonical": "SPARKS",
+      "original_artist": "Takanashi Kiara",
+      "singers": [
+        "Takanashi Kiara",
+        "Ninomae Ina'nis"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_237ae05d12",
+      "start_seconds": 4444,
+      "end_seconds": 4743,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Dawn Medley [3D Live]",
+      "title_canonical": "Dawn Medley",
+      "original_artist": "Takanashi Kiara",
+      "singers": [
+        "Takanashi Kiara",
+        "Ninomae Ina'nis"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_5893cc22a5",
+      "start_seconds": 4445,
+      "end_seconds": 4584,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "The Great Wanderer (Dawn Medley ver.) [3D Live]",
+      "title_canonical": "The Great Wanderer (Dawn Medley ver.)",
+      "original_artist": "Takanashi Kiara",
+      "singers": [
+        "Takanashi Kiara",
+        "Ninomae Ina'nis"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_4e53a55051",
+      "start_seconds": 4584,
+      "end_seconds": 4743,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Fever Night (Dawn Medley ver.) [3D Live]",
+      "title_canonical": "Fever Night (Dawn Medley ver.)",
+      "original_artist": "Takanashi Kiara",
+      "singers": [
+        "Takanashi Kiara",
+        "Ninomae Ina'nis"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [],
+  "clips": [
+    {
+      "clip_video_id": "6EgQV_DMRgQ",
+      "title": "Ollie wants to eat WHAT???",
+      "channel_name": "Ninja Zombie ch",
+      "published_at": null,
+      "duration_seconds": 26,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ACaa6azCFzo",
+      "title": "The CALMEST Ollie in 2026【TH/EN Sub】",
+      "channel_name": "Akane TH Sub",
+      "published_at": null,
+      "duration_seconds": 89,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "CJ7c0tsfv4c",
+      "title": "Everyone Got Caught Off Guard When Kiara's Backup Dancers Showed Up",
+      "channel_name": "Aiko Okonomiyaki",
+      "published_at": null,
+      "duration_seconds": 89,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "TunDTkZI-D4",
+      "title": "𝗛𝗼𝗹𝗼𝗘𝗡 𝘄𝗲𝗻𝘁 𝘄𝗶𝗹𝗱 𝗼𝘃𝗲𝗿 𝗞𝗶𝗮𝗿𝗮'𝘀 𝗻𝗲𝘄 𝟯𝗗 𝗼𝘂𝘁𝗳𝗶𝘁 𝗳𝗿𝗼𝗺 𝗗𝗿𝗮𝘄𝗻 𝗧𝗼 𝗗𝗮𝘄𝗻 𝘁𝗵𝗮𝘁 𝗴𝗲𝘁𝘀 𝗯𝗹𝗼𝘄𝗻 𝗯𝘆 𝘁𝗵𝗲 𝘄𝗶𝗻𝗱",
+      "channel_name": "Gomi Simpington Ch.",
+      "published_at": null,
+      "duration_seconds": 255,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "cUWli7kRnAI",
+      "title": "Ollie being down bad to Kiara's new 3D outfit is hilarious !!!",
+      "channel_name": "Ninja Zombie ch",
+      "published_at": null,
+      "duration_seconds": 237,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "o30mSfwFWn8",
+      "title": "The Duality of Calli and IRyS During TakoTori Concert 【HololiveEN】",
+      "channel_name": "Sashimi Clips",
+      "published_at": null,
+      "duration_seconds": 120,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "s9Q5RMDO2zQ",
+      "title": "Ollie lets her GAY out during the drawn by dawn watchalong",
+      "channel_name": "Karl's Clips",
+      "published_at": null,
+      "duration_seconds": 211,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "KVJFel4YBqM",
+  "source_generated_at": "2026-12-22T20:19:32Z"
+}

@@ -1,0 +1,221 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "m05vKpU8_4A",
+  "channel_id": "UCdn5BQ06XqgXoAxIhbqw5Rg",
+  "channel_name": "Shirakami Fubuki",
+  "group": "JP",
+  "member_status": "active",
+  "title": "宴だぁ!ホロライブ1期生の2周年記念カウントダウン放送【ホロライブ/白上フブキ】",
+  "published_at": "2020-05-31T14:29:20.000Z",
+  "duration_seconds": 4005,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "holodex",
+  "participants": [
+    "白上フブキ"
+  ],
+  "stream_summary_zh_tw": "白上フブキ 的音樂直播「宴だぁ!ホロライブ1期生の2周年記念カウントダウン放送【ホロライブ/白上フブキ】」，共收錄 3 首曲目。",
+  "track_count": 3,
+  "playable_track_count": 3,
+  "talk_chapter_count": 0,
+  "clip_count": 11,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_f8df3a45a1",
+      "start_seconds": 3019,
+      "end_seconds": 3270,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Shiny Smily Story",
+      "title_canonical": "Shiny Smily Story",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "白上フブキ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_daa76c9ca6",
+      "start_seconds": 3285,
+      "end_seconds": 3521,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夢見る空へ / Yumemiru Sora He",
+      "title_canonical": "夢見る空へ / Yumemiru Sora He",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "白上フブキ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_a8700f4e9a",
+      "start_seconds": 3623,
+      "end_seconds": 3875,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Say!ファンファーレ! / Say! Fanfare!",
+      "title_canonical": "Say!ファンファーレ! / Say! Fanfare!",
+      "original_artist": "白上フブキ / Shirakami Fubuki",
+      "singers": [
+        "白上フブキ"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [],
+  "clips": [
+    {
+      "clip_video_id": "-G9eXW1i_5c",
+      "title": "42 Holomems Reacting to Their Own Debut Streams",
+      "channel_name": "hololive subs",
+      "published_at": null,
+      "duration_seconds": 3813,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "1raNFKLXfik",
+      "title": "[ENG & JP sub] Fubuki watches her first stream, and talks to her past self [Hololive Clip]",
+      "channel_name": "Duckman / Hololive Translation",
+      "published_at": null,
+      "duration_seconds": 239,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "3Np8DkYaTeo",
+      "title": "홀로 멤버들이 데뷔 방송을 돌아본다면? (1편)",
+      "channel_name": "하땃쥐 Hatachi",
+      "published_at": null,
+      "duration_seconds": 641,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "EFHzhqhcIEQ",
+      "title": "[Shirakami Fubuki ]Fubuki sees Fubuki [Vtuber Eng Sub] [Vtuber translation] [Hololive Eng Sub]",
+      "channel_name": "Nexus [Vtuber Eng, Jpn Sub]",
+      "published_at": null,
+      "duration_seconds": 140,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "PNN8euShh6s",
+      "title": "白上フブキ2周年 泣きながら手紙を読む【ホロライブ 切り抜き】",
+      "channel_name": "はやこじ",
+      "published_at": null,
+      "duration_seconds": 334,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "jNzoaU-VbRc",
+      "title": "【総集編】初配信を振り返るホロメンまとめ!0~5期生総勢22人!!一気に駆け抜けろ!!※概要欄必読【ホロライブ/切り抜き/Vtuber】",
+      "channel_name": "ホロライブ切り抜き・憩いのひととき",
+      "published_at": null,
+      "duration_seconds": 3431,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "jlbhqqOhRsA",
+      "title": "ホロライブ 初配信振り返りまとめ【12分でわかる切り抜き】",
+      "channel_name": "ホロまとめ",
+      "published_at": null,
+      "duration_seconds": 730,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "l8GzCHNz2JE",
+      "title": "[ENG SUB] Shirakami Fubuki - Debut 2nd Anniversary Letter to Fans",
+      "channel_name": "Ailuria",
+      "published_at": null,
+      "duration_seconds": 509,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "s2fAyMpOOJQ",
+      "title": "【総集編】あまりの恥ずかしさに絶叫と悶絶が止まらないホロメンの初配信同時視聴まとめ【ホロライブ/戌神ころね/兎田ぺこら/雪花ラミィ/綺々羅々ヴィヴィ/響咲リオナ/切り抜き】",
+      "channel_name": "ホロ切りスタジオ【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 1931,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "uJ0bktLJDqk",
+      "title": "ホロライブ毎日切り抜きランキング【2020年6月1日】",
+      "channel_name": "ほぼ日刊ホロライブ",
+      "published_at": null,
+      "duration_seconds": 875,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "w6BB7qjzCwA",
+      "title": "【白上フブキ】2周年記念に初期白上を見てみたらツッコミどころ満載だったw【shirakami fubuki】",
+      "channel_name": "ホロライブ切り抜きしぐれ煮",
+      "published_at": null,
+      "duration_seconds": 364,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "m05vKpU8_4A",
+  "source_generated_at": "2026-12-22T20:19:32Z"
+}

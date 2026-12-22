@@ -1,0 +1,240 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "4C3kreEOk1Q",
+  "channel_id": "UCJFZiqLMntJufDCHc6bQixg",
+  "channel_name": "hololive ホロライブ - VTuber Group",
+  "group": "Official",
+  "member_status": "official_group",
+  "title": "【#hololivefesEXPO25_DAY1】hololive 6th fes. Color Rise Harmony hololive STAGE2【チラ見せ】",
+  "published_at": "2025-03-08T09:00:31.000Z",
+  "duration_seconds": 4190,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "holodex",
+  "participants": [
+    "hololive ホロライブ - VTuber Group"
+  ],
+  "stream_summary_zh_tw": "hololive ホロライブ - VTuber Group 的音樂直播「【#hololivefesEXPO25_DAY1】hololive 6th fes. Color Rise Harmony hololive STAGE2【チラ見せ】」，共收錄 5 首曲目。",
+  "track_count": 5,
+  "playable_track_count": 5,
+  "talk_chapter_count": 0,
+  "clip_count": 10,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_0c5058ce23",
+      "start_seconds": 2207,
+      "end_seconds": 2489,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Capture the Moment [3D Live]",
+      "title_canonical": "Capture the Moment",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "hololive ホロライブ - VTuber Group"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_b328eb0e85",
+      "start_seconds": 2505,
+      "end_seconds": 2657,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ぽ / Po (Polka) [3D Live]",
+      "title_canonical": "ぽ / Po (Polka)",
+      "original_artist": "尾丸ポルカ",
+      "singers": [
+        "hololive ホロライブ - VTuber Group"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_bcecae4be4",
+      "start_seconds": 2663,
+      "end_seconds": 2864,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "唱 / Show (Bae) [3D Live]",
+      "title_canonical": "唱 / Show (Bae)",
+      "original_artist": "Ado",
+      "singers": [
+        "hololive ホロライブ - VTuber Group"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_4181a24ca9",
+      "start_seconds": 2905,
+      "end_seconds": 3206,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "パイパイ仮面でどうかしらん? / How about Paipai Mask? (Marine) [3D Live]",
+      "title_canonical": "パイパイ仮面でどうかしらん? / How about Paipai Mask? (Marine)",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "hololive ホロライブ - VTuber Group"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_ff481e4369",
+      "start_seconds": 3243,
+      "end_seconds": 3480,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "フィーリングラデーション / feelingradation (ReGLOSS) [3D Live]",
+      "title_canonical": "フィーリングラデーション / feelingradation (ReGLOSS)",
+      "original_artist": "ReGLOSS",
+      "singers": [
+        "hololive ホロライブ - VTuber Group"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [],
+  "clips": [
+    {
+      "clip_video_id": "AqTKns5uxgw",
+      "title": "BAE was ROCKIN that STAGE #vtuber #baelzbrush",
+      "channel_name": "VTuber-Lounge",
+      "published_at": null,
+      "duration_seconds": 51,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "DAX6ENwqbOM",
+      "title": "Bae cheated during her performance at Hololive 6th fes 【Hololive EN】",
+      "channel_name": "Random Tako",
+      "published_at": null,
+      "duration_seconds": 124,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "L0nLQjPcfLo",
+      "title": "【尾丸ポルカ/エヴァーブルー】各界が震撼 ｢ぽ｣ から10日後── 2年前のトワ様3Dライブと共に､魅力を振り返り!!【ホロライブ切り抜き/常闇トワ/ホロステ】",
+      "channel_name": "【ホロライブ切り抜きch】🐧ペンギン",
+      "published_at": null,
+      "duration_seconds": 78,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "NSjcUz7msGY",
+      "title": "Thank you, Hiodoshi Ao! 【Tribute MV】",
+      "channel_name": "Boubon Clipper Ch.",
+      "published_at": null,
+      "duration_seconds": 127,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Xz_ocAS15uE",
+      "title": "Kanata talks about the \"Crisis\" that happened during HoloFes (Amane Kanata) [Eng subs]",
+      "channel_name": "Wooper subs",
+      "published_at": null,
+      "duration_seconds": 212,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "_ahse0oVWNg",
+      "title": "Best Dancers in Hololive",
+      "channel_name": "Just Egg-san",
+      "published_at": null,
+      "duration_seconds": 242,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "c3oIapAgZ-4",
+      "title": "Marine Sits in Front of a Huge Crowd",
+      "channel_name": "Aiko Okonomiyaki",
+      "published_at": null,
+      "duration_seconds": 51,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "hJJt2V5ZQFQ",
+      "title": "ハコス•ベールズ | ダンスも歌も盛り上げも｡ 熱狂の反応と“自作\"裏話 | 水宮枢 輪堂千速 響咲リオナ 虎金妃笑虎 綺々羅々ヴィヴィ 尾丸ポルカ 轟はじめ | ホロライブEN",
+      "channel_name": "【ホロライブ切り抜きch】🐧ペンギン",
+      "published_at": null,
+      "duration_seconds": 184,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "tnXEXfhtifs",
+      "title": "Hakos的地板動作真的好帥..#shorts #short",
+      "channel_name": "秋元カイ",
+      "published_at": null,
+      "duration_seconds": 17,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "zABmPNEZ8_w",
+      "title": "How Did Ina Manage To Do THAT !?",
+      "channel_name": "Takomachi Ch.",
+      "published_at": null,
+      "duration_seconds": 92,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "4C3kreEOk1Q",
+  "source_generated_at": "2026-12-22T20:19:32Z"
+}

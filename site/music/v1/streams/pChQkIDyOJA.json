@@ -1,0 +1,104 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "pChQkIDyOJA",
+  "channel_id": "UCp-5t9SrOQwXMU7iIjQfARg",
+  "channel_name": "Ookami Mio",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【 チラ見せ】大神ミオ 1st Live.「Our Sparkle」ぴあアリーナMM",
+  "published_at": "2025-09-10T09:00:30.000Z",
+  "duration_seconds": 3311,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "holodex",
+  "participants": [
+    "大神ミオ"
+  ],
+  "stream_summary_zh_tw": "大神ミオ 的音樂直播「【 チラ見せ】大神ミオ 1st Live.「Our Sparkle」ぴあアリーナMM」，共收錄 3 首曲目。",
+  "track_count": 3,
+  "playable_track_count": 3,
+  "talk_chapter_count": 0,
+  "clip_count": 2,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_5ffafea208",
+      "start_seconds": 1920,
+      "end_seconds": 2149,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Howling [3D Live]",
+      "title_canonical": "Howling",
+      "original_artist": "大神ミオ",
+      "singers": [
+        "大神ミオ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_45fbc46a73",
+      "start_seconds": 2159,
+      "end_seconds": 2419,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "深く紺になる / Fukaku Kon Ni Naru [3D Live]",
+      "title_canonical": "深く紺になる / Fukaku Kon Ni Naru",
+      "original_artist": "大神ミオ",
+      "singers": [
+        "大神ミオ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_6459fab69a",
+      "start_seconds": 2430,
+      "end_seconds": 2604,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Colorful Universe [3D Live]",
+      "title_canonical": "Colorful Universe",
+      "original_artist": "大神ミオ",
+      "singers": [
+        "大神ミオ"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [],
+  "clips": [
+    {
+      "clip_video_id": "EBVbdX8n-w8",
+      "title": "【9月10日】ホロライブ草コメントランキング TOP10 Hololive funny moments ※ネタバレあり",
+      "channel_name": "ホロライブの草コメ",
+      "published_at": null,
+      "duration_seconds": 612,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "GenNxAP0yyg",
+      "title": "狼媽的新尾巴形式~Mio debuts her new tail style!!【Hololive中文精華】【大神ミオ/ホロライブ切り抜き】#vtuber #hololive",
+      "channel_name": "陽馬 〈ヨウマ〉",
+      "published_at": null,
+      "duration_seconds": 54,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "pChQkIDyOJA",
+  "source_generated_at": "2026-12-22T20:19:32Z"
+}

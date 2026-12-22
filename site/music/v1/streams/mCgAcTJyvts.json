@@ -1,0 +1,301 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "mCgAcTJyvts",
+  "channel_id": "UCJFZiqLMntJufDCHc6bQixg",
+  "channel_name": "hololive ホロライブ - VTuber Group",
+  "group": "Official",
+  "member_status": "official_group",
+  "title": "【チラ見せ】hololive 7th fes. Ridin' on Dreams STAGE4【#hololivefesEXPO26_DAY3】",
+  "published_at": "2026-03-08T03:30:52.000Z",
+  "duration_seconds": 4350,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "holodex",
+  "participants": [
+    "hololive ホロライブ - VTuber Group"
+  ],
+  "stream_summary_zh_tw": "hololive ホロライブ - VTuber Group 的音樂直播「【チラ見せ】hololive 7th fes. Ridin' on Dreams STAGE4【#hololivefesEXPO26_DAY3】」，共收錄 8 首曲目。",
+  "track_count": 8,
+  "playable_track_count": 8,
+  "talk_chapter_count": 0,
+  "clip_count": 11,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_ae4190597d",
+      "start_seconds": 1950,
+      "end_seconds": 2212,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Color Rise Harmony [3D Live]",
+      "title_canonical": "Color Rise Harmony",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "hololive ホロライブ - VTuber Group"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_1aa47a8f60",
+      "start_seconds": 2214,
+      "end_seconds": 2511,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Our Bright Parade [3D Live]",
+      "title_canonical": "Our Bright Parade",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "hololive ホロライブ - VTuber Group"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_795acf92b1",
+      "start_seconds": 2525,
+      "end_seconds": 2734,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シルべ / Shirube (Towa) [3D Live]",
+      "title_canonical": "シルべ / Shirube (Towa)",
+      "original_artist": "常闇トワ",
+      "singers": [
+        "hololive ホロライブ - VTuber Group"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_980570d939",
+      "start_seconds": 2738,
+      "end_seconds": 2993,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "お嫁♡HOLIC / OYOME♡HOLIC (Nerissa JP ver.) [3D Live]",
+      "title_canonical": "お嫁♡HOLIC / OYOME♡HOLIC (Nerissa JP ver.)",
+      "original_artist": "Nerissa Ravencroft",
+      "singers": [
+        "hololive ホロライブ - VTuber Group"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_4656e71427",
+      "start_seconds": 2996,
+      "end_seconds": 3291,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Horny Muzai Medley (Marine) [3D Live]",
+      "title_canonical": "Horny Muzai Medley (Marine)",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "hololive ホロライブ - VTuber Group"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_b6c6f83255",
+      "start_seconds": 2997,
+      "end_seconds": 3135,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "A Horny Money World 〜伝説の夜〜 (Marine Medley ver.) [3D Live]",
+      "title_canonical": "A Horny Money World 〜伝説の夜〜 (Marine Medley ver.)",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "hololive ホロライブ - VTuber Group"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_9b95ee7366",
+      "start_seconds": 3135,
+      "end_seconds": 3291,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "美少女無罪♡パイレーツ / Bishoujyo Muzai Pirates (Marine Medley ver.) [3D Live]",
+      "title_canonical": "美少女無罪♡パイレーツ / Bishoujyo Muzai Pirates (Marine Medley ver.)",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "hololive ホロライブ - VTuber Group"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_d62a2d70cb",
+      "start_seconds": 3327,
+      "end_seconds": 3545,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Flashpoint (ReGLOSS) [3D Live]",
+      "title_canonical": "Flashpoint (ReGLOSS)",
+      "original_artist": "ReGLOSS",
+      "singers": [
+        "hololive ホロライブ - VTuber Group"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [],
+  "clips": [
+    {
+      "clip_video_id": "1EU1m7hluAM",
+      "title": "Polka Can't Believe Kanade Got The Sunday Slot At FES 😂【ENG Sub Hololive】",
+      "channel_name": "holoyume - ホロ夢",
+      "published_at": null,
+      "duration_seconds": 73,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "FEQNccaxATg",
+      "title": "Kanade Confronted The Staff About Her Sunday Slot At FES 😂【ENG Sub Hololive】",
+      "channel_name": "holoyume - ホロ夢",
+      "published_at": null,
+      "duration_seconds": 114,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "IngjcIE4Hjg",
+      "title": "Biboo and Kaela are Paired Together, Even When They're on Stage [ Hololive ]",
+      "channel_name": "Z 67",
+      "published_at": null,
+      "duration_seconds": 66,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "LTEc_ep3K1o",
+      "title": "Tokoyami Towa Performance! 👾 | #hololivefesEXPO26",
+      "channel_name": "Yamu Ch。やむ",
+      "published_at": null,
+      "duration_seconds": 29,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "UzyzXEun1Gc",
+      "title": "still unable to move on from KAELA IDOL mode #kaelaif #kaelaugh",
+      "channel_name": "Valskiela",
+      "published_at": null,
+      "duration_seconds": 19,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "V8IOe9nVNHU",
+      "title": "The only reason why Kanade always perform on Sunday at Hololive Expo:",
+      "channel_name": "Whatopia",
+      "published_at": null,
+      "duration_seconds": 86,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "VsRa_f-xBMQ",
+      "title": "Monday-Chan.exe 【Otonose Kanade】",
+      "channel_name": "3FatRick",
+      "published_at": null,
+      "duration_seconds": 102,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "aimiLi5DDSM",
+      "title": "Kanade Perform on Sunday Just Reason is.. \"TOMORROW IS...\"【Hololive】",
+      "channel_name": "3FatRick",
+      "published_at": null,
+      "duration_seconds": 90,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "fz-JFxWJTWE",
+      "title": "Kanade reminding everyone what day tomorrow is 【HololiveJP】#hololive #vtuber",
+      "channel_name": "HoloClips Ch.",
+      "published_at": null,
+      "duration_seconds": 31,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ijYJK9q_dxk",
+      "title": "Kusogaki Kanade DROPS The MONDAY Joke Even At The EXPO! 😭💀 | Hololive Clip",
+      "channel_name": "NekoNation Ch. 【Hololive Clips】",
+      "published_at": null,
+      "duration_seconds": 44,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "kqfJ6VRprtA",
+      "title": "Kusogaki Kanade DROPS The MONDAY Joke Even At The EXPO! 😭💀 | Hololive Clip",
+      "channel_name": "NekoNation Ch. 【Hololive Clips】",
+      "published_at": null,
+      "duration_seconds": 122,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "mCgAcTJyvts",
+  "source_generated_at": "2026-12-22T20:19:32Z"
+}

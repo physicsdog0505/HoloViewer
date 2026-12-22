@@ -1,0 +1,91 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "E_iKhAPx9d4",
+  "channel_id": "UCs9_O1tRPMQTHQ-N_L6FU2g",
+  "channel_name": "Takane Lui",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【 誕生日カウントダウン 】明日はバンドライブ‼歌いながら誕生日を迎えよう♪ #鷹嶺ルイ生誕祭2024【鷹嶺ルイ/ホロライブ】",
+  "published_at": "2024-06-10T14:31:41.000Z",
+  "duration_seconds": 2585,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "holodex",
+  "participants": [
+    "鷹嶺ルイ"
+  ],
+  "stream_summary_zh_tw": "鷹嶺ルイ 的音樂直播「【 誕生日カウントダウン 】明日はバンドライブ‼歌いながら誕生日を迎えよう♪ #鷹嶺ルイ生誕祭2024【鷹嶺ルイ/ホロライブ】」，共收錄 3 首曲目。",
+  "track_count": 3,
+  "playable_track_count": 3,
+  "talk_chapter_count": 0,
+  "clip_count": 1,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_a400f0d541",
+      "start_seconds": 532,
+      "end_seconds": 946,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Everything",
+      "title_canonical": "Everything",
+      "original_artist": "MISIA",
+      "singers": [
+        "鷹嶺ルイ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_0e04f385c2",
+      "start_seconds": 1558,
+      "end_seconds": 1711,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アイデンティティ / identity",
+      "title_canonical": "アイデンティティ / identity",
+      "original_artist": "Kanaria",
+      "singers": [
+        "鷹嶺ルイ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_2c51cfc449",
+      "start_seconds": 2088,
+      "end_seconds": 2384,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "プロローグ / Prologue",
+      "title_canonical": "プロローグ / Prologue",
+      "original_artist": "Uru",
+      "singers": [
+        "鷹嶺ルイ"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [],
+  "clips": [
+    {
+      "clip_video_id": "CU_LtXdqd1o",
+      "title": "在生日倒數時 61聲音沙啞地突然講起葛根湯的功效 讓大家都摸不著頭腦【鷹嶺ルイ】【hololive中文/精華】",
+      "channel_name": "Dar烤肉!",
+      "published_at": null,
+      "duration_seconds": 218,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "E_iKhAPx9d4",
+  "source_generated_at": "2026-12-22T20:19:32Z"
+}

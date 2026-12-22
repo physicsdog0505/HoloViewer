@@ -1,0 +1,389 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "EsJ98-AdtD4",
+  "channel_id": "UC9LSiN9hXI55svYEBrrK-tw",
+  "channel_name": "Isaki Riona",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【告知あり】LIVE打ち上げ!3Dカラオケ♡",
+  "published_at": "2025-11-24T10:00:17.000Z",
+  "duration_seconds": 5440,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "holodex",
+  "participants": [
+    "響咲リオナ"
+  ],
+  "stream_summary_zh_tw": "響咲リオナ 的音樂直播「【告知あり】LIVE打ち上げ!3Dカラオケ♡」，共收錄 11 首曲目。",
+  "track_count": 11,
+  "playable_track_count": 11,
+  "talk_chapter_count": 0,
+  "clip_count": 14,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_1aa47a8f60",
+      "start_seconds": 410,
+      "end_seconds": 675,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Our Bright Parade [3D Karaoke]",
+      "title_canonical": "Our Bright Parade",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "響咲リオナ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_f5af5f2d6c",
+      "start_seconds": 1004,
+      "end_seconds": 1204,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Fighting My Way [3D Karaoke]",
+      "title_canonical": "Fighting My Way",
+      "original_artist": "初星学園 & 花海咲季",
+      "singers": [
+        "響咲リオナ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_d83fe1054b",
+      "start_seconds": 1661,
+      "end_seconds": 1928,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Image [3D Karaoke]",
+      "title_canonical": "Image",
+      "original_artist": "SCANDAL",
+      "singers": [
+        "響咲リオナ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_f22ef80c77",
+      "start_seconds": 1979,
+      "end_seconds": 2218,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "スイッチ / Switch [3D Karaoke]",
+      "title_canonical": "スイッチ / Switch",
+      "original_artist": "SCANDAL",
+      "singers": [
+        "響咲リオナ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_02dd7ac600",
+      "start_seconds": 2401,
+      "end_seconds": 2637,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "milk boy [3D Karaoke]",
+      "title_canonical": "milk boy",
+      "original_artist": "Silent Siren",
+      "singers": [
+        "響咲リオナ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_eb3908e105",
+      "start_seconds": 2733,
+      "end_seconds": 2960,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ロキ / Roki [3D Karaoke]",
+      "title_canonical": "ロキ / Roki",
+      "original_artist": "みきとP",
+      "singers": [
+        "響咲リオナ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_a5abc49399",
+      "start_seconds": 3429,
+      "end_seconds": 3692,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Luna say maybe [3D Karaoke]",
+      "title_canonical": "Luna say maybe",
+      "original_artist": "初星学園 & 月村手毬",
+      "singers": [
+        "響咲リオナ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_e27771f7e0",
+      "start_seconds": 3969,
+      "end_seconds": 4012,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "stay by my side (1 chorus) [3D Karaoke]",
+      "title_canonical": "stay by my side (1 chorus)",
+      "original_artist": "FLOW GLOW",
+      "singers": [
+        "響咲リオナ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_b4086448fa",
+      "start_seconds": 4155,
+      "end_seconds": 4430,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "花の塔 / Tower of Flower [3D Karaoke]",
+      "title_canonical": "花の塔 / Tower of Flower",
+      "original_artist": "さユり",
+      "singers": [
+        "響咲リオナ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_9ae5704bd2",
+      "start_seconds": 4496,
+      "end_seconds": 4755,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "SHINY DAYS [3D Karaoke]",
+      "title_canonical": "SHINY DAYS",
+      "original_artist": "亜咲花",
+      "singers": [
+        "響咲リオナ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_a142ef2163",
+      "start_seconds": 4818,
+      "end_seconds": 5001,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "FG ROADSTER [3D Karaoke]",
+      "title_canonical": "FG ROADSTER",
+      "original_artist": "FLOW GLOW",
+      "singers": [
+        "響咲リオナ"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "Qhm4uzWQ32M",
+          "title": "Riona & Chihaya Can't Control Their Cute Aggression Toward Su-chan!【Hololive DEV_IS | EN SUBS】",
+          "channel_name": "Rayin",
+          "published_at": null,
+          "duration_seconds": 166,
+          "source_start_seconds": 4818,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "ZQjs_ZSRf9w",
+          "title": "Riona's Cuteness in 3D is Unmatched【Isaki Riona | Hololive DEV_IS】",
+          "channel_name": "Rayin",
+          "published_at": null,
+          "duration_seconds": 198,
+          "source_start_seconds": 4818,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "jLW1oUUpxX8",
+          "title": "The truth behind Riona's 3D Live【Isaki Riona | Hololive DEV_IS】",
+          "channel_name": "Rayin",
+          "published_at": null,
+          "duration_seconds": 255,
+          "source_start_seconds": 4818,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    }
+  ],
+  "talk_chapters": [],
+  "clips": [
+    {
+      "clip_video_id": "58O2Zoj8X-s",
+      "title": "【初見ホイホイ】3Dになると動きが騒がしくなってしまい『ライブ時とのギャップ』で初見さんが困惑する事を危惧するりおーなw【ホロライブ切り抜き/響咲リオナ】",
+      "channel_name": "ホロライブ切り抜きSAI【Vtuber切り抜き】",
+      "published_at": null,
+      "duration_seconds": 524,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "9cEXDoJyulY",
+      "title": "3Dライブで途中までオケなしで歌ってた裏話を明かす響咲リオナw【響咲リオナ/ホロライブ/切り抜き】",
+      "channel_name": "ホロライブ切りトリch【VTuber切り抜き】",
+      "published_at": null,
+      "duration_seconds": 566,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "I1L68WHE3vE",
+      "title": "3D演唱會大受好評的莉歐娜... 真希望之後她也吸引到更多的觀眾去看她呀【Hololive中文精華】【響咲莉歐娜】",
+      "channel_name": "野生的全熟肉G / 野生のこんがり肉G",
+      "published_at": null,
+      "duration_seconds": 282,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Pir2JpCvhTk",
+      "title": "【即興原創曲!?】如果Riona實裝進Hololive Dreams的話(純屬娛樂)【響咲莉歐娜/hololive中文翻譯】",
+      "channel_name": "響咲小姐讓人想笑",
+      "published_at": null,
+      "duration_seconds": 326,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ZL9bOnGmWh8",
+      "title": "Just Riona Do RIONA KICK!!!! and Others!!!",
+      "channel_name": "Noises V",
+      "published_at": null,
+      "duration_seconds": 101,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "d2r0lNOM4pc",
+      "title": "【2025年11月その②】月刊ホロライブ腹筋崩壊シーンまとめwww【ホロライブ切り抜き/スバル/莉々華/マリン/みこち/ぺこら/ねねち/ポルカ/フブキ/かなた/すぅ/ういママ/総集編】",
+      "channel_name": "ホロライブ切り抜きまとめ💫",
+      "published_at": null,
+      "duration_seconds": 6020,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "fC6D0YWwsuw",
+      "title": "[JP/ENG SUB] リオナのパフォーマンスを褒めちぎるキアラと、リオナの想い She's a Japanese diva!【小鳥遊キアラ/響咲リオナ/ホロライブ/切り抜き】",
+      "channel_name": "ホロライブをひとつまみ【holo clips】",
+      "published_at": null,
+      "duration_seconds": 157,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "nFKzs6YAKOU",
+      "title": "【11月24日】ホロライブ草コメントランキング TOP10 Hololive funny moments ※ネタバレあり",
+      "channel_name": "ホロライブの草コメ",
+      "published_at": null,
+      "duration_seconds": 612,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "pkAP73izLlc",
+      "title": "リスナーを爆笑させるホロメン5選【ホロライブ】#shorts",
+      "channel_name": "ホロライブの雑学",
+      "published_at": null,
+      "duration_seconds": 66,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "qCAbQUN6PHM",
+      "title": "3Dでより可愛いくなった響咲リオナ【2025/11/24 #shorts  #ホロライブ #響咲リオナ】",
+      "channel_name": "ホロライブの森【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 109,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "tWgDR_-znt8",
+      "title": "【慶功歌回】用新衣裝開3D歌回的Riona,聊起FG成員的厲害之處與做起各種可愛的動作【響咲莉歐娜/hololive中文翻譯】",
+      "channel_name": "響咲小姐讓人想笑",
+      "published_at": null,
+      "duration_seconds": 531,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "EsJ98-AdtD4",
+  "source_generated_at": "2026-12-22T20:19:32Z"
+}

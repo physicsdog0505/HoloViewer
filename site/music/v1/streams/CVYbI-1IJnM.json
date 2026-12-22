@@ -1,0 +1,214 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "CVYbI-1IJnM",
+  "channel_id": "UCJFZiqLMntJufDCHc6bQixg",
+  "channel_name": "hololive ホロライブ - VTuber Group",
+  "group": "Official",
+  "member_status": "official_group",
+  "title": "【#hololivefesEXPO24_DAY2】hololive 5th fes. Capture the Moment hololive stage3 DAY2【チラ見せ】",
+  "published_at": "2024-03-17T08:30:18.000Z",
+  "duration_seconds": 5756,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "holodex",
+  "participants": [
+    "hololive ホロライブ - VTuber Group"
+  ],
+  "stream_summary_zh_tw": "hololive ホロライブ - VTuber Group 的音樂直播「【#hololivefesEXPO24_DAY2】hololive 5th fes. Capture the Moment hololive stage3 DAY2【チラ見せ】」，共收錄 5 首曲目。",
+  "track_count": 5,
+  "playable_track_count": 5,
+  "talk_chapter_count": 0,
+  "clip_count": 8,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_91260ace17",
+      "start_seconds": 3772,
+      "end_seconds": 4071,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "キラメキライダー☆ / Kirameki Rider☆ [3D Live]",
+      "title_canonical": "キラメキライダー☆ / Kirameki Rider☆",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "hololive ホロライブ - VTuber Group"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_ffa0799d49",
+      "start_seconds": 4075,
+      "end_seconds": 4323,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Lamy*Love♡Fest☆ [3D Live]",
+      "title_canonical": "Lamy*Love♡Fest☆",
+      "original_artist": "雪花ラミィ",
+      "singers": [
+        "hololive ホロライブ - VTuber Group"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_a906bbeac3",
+      "start_seconds": 4327,
+      "end_seconds": 4506,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ω猫 / Omega Cat [3D Live]",
+      "title_canonical": "ω猫 / Omega Cat",
+      "original_artist": "AZKi",
+      "singers": [
+        "hololive ホロライブ - VTuber Group"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_02d23dff96",
+      "start_seconds": 4511,
+      "end_seconds": 4718,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ソングオブザデッド / Song of the Dead (Ollie) [3D Live]",
+      "title_canonical": "ソングオブザデッド / Song of the Dead (Ollie)",
+      "original_artist": "KANA-BOON",
+      "singers": [
+        "hololive ホロライブ - VTuber Group"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_7745e66bc6",
+      "start_seconds": 4752,
+      "end_seconds": 4981,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "むげんだいすき / Mugen Daisuki (FubuMiko) [3D Live]",
+      "title_canonical": "むげんだいすき / Mugen Daisuki (FubuMiko)",
+      "original_artist": "iLiFE!",
+      "singers": [
+        "hololive ホロライブ - VTuber Group"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [],
+  "clips": [
+    {
+      "clip_video_id": "3FpldoNv2dY",
+      "title": "【現地参加】ホロライブEXPO2024&5th Fes  私とホロリスたちの現地レポート動画【#hololivefesEXPO24/ホロライブ切り抜き】",
+      "channel_name": "ホロライブ速報【切り抜きch】",
+      "published_at": null,
+      "duration_seconds": 1799,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "6wvw9MuUumE",
+      "title": "日本語の勉強をした結果、パチンコの看板を見て高らかに叫ぶクレイジー・オリー【ホロライブ切り抜き】",
+      "channel_name": "ホロライブ速報【切り抜きch】",
+      "published_at": null,
+      "duration_seconds": 226,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "YdkhT9GQ5KA",
+      "title": "Ollie requested her performance during 5th Fes to be during the free section",
+      "channel_name": "Karl's Clips",
+      "published_at": null,
+      "duration_seconds": 198,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "_c5YSJsYTXg",
+      "title": "Ollie ร้อง Song of The Dead ในงาน Hololive 5th Fes【Vtuber Hololive ซับไทย】",
+      "channel_name": "Akane TH Sub",
+      "published_at": null,
+      "duration_seconds": 208,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "r6Q32I6WdJI",
+      "title": "活動終了の世界線を超え、5th Fesのラストで一緒にオリ曲を歌って涙する星街すいせい・AZKi【ホロライブ切り抜き】",
+      "channel_name": "ホロライブ速報【切り抜きch】",
+      "published_at": null,
+      "duration_seconds": 1350,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "rKLdxuHWZ20",
+      "title": "【雪花ラミィ誕生日記念2024】ラミィちゃんがここ1年で歌った曲まとめ【概要欄に各リンクあります】",
+      "channel_name": "松ぼっくりタケシ",
+      "published_at": null,
+      "duration_seconds": 889,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "veu_HmPJQ-g",
+      "title": "Biboo Tells Fubuki She Can Lick Her【Hololive】",
+      "channel_name": "Vtube Tengoku",
+      "published_at": null,
+      "duration_seconds": 134,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "wskjb5N5QWo",
+      "title": "【Tribute MV】Thank you, Ceres Fauna!",
+      "channel_name": "Boubon Clipper Ch.",
+      "published_at": null,
+      "duration_seconds": 262,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "CVYbI-1IJnM",
+  "source_generated_at": "2026-12-22T20:19:32Z"
+}

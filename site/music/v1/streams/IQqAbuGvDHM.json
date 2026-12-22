@@ -1,0 +1,130 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "IQqAbuGvDHM",
+  "channel_id": "UCotXwY6s8pWmuWd_snKYjhg",
+  "channel_name": "hololive English",
+  "group": "Official",
+  "member_status": "official_group",
+  "title": "hololive production x DreamHack Melbourne 2024: Down Under [Free Preview]",
+  "published_at": "2024-04-27T08:30:19.000Z",
+  "duration_seconds": 3481,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "holodex",
+  "participants": [
+    "hololive English"
+  ],
+  "stream_summary_zh_tw": "hololive English 的音樂直播「hololive production x DreamHack Melbourne 2024: Down Under [Free Preview]」，共收錄 3 首曲目。",
+  "track_count": 3,
+  "playable_track_count": 3,
+  "talk_chapter_count": 0,
+  "clip_count": 4,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_914cddfc05",
+      "start_seconds": 2097,
+      "end_seconds": 2321,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Journey Like a Thousand Years 〜千年の旅〜 (Calli, Bae & Towa) [3D Live]",
+      "title_canonical": "Journey Like a Thousand Years 〜千年の旅〜 (Calli, Bae & Towa)",
+      "original_artist": "Mori Calliope, 小鳥遊キアラ, 一伊那尓栖, Gawr Gura & Watson Amelia",
+      "singers": [
+        "hololive English"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_84af6f9d39",
+      "start_seconds": 2326,
+      "end_seconds": 2570,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "JOLLIE JOLLIE (Ollie) [3D Live]",
+      "title_canonical": "JOLLIE JOLLIE (Ollie)",
+      "original_artist": "Kureiji Ollie",
+      "singers": [
+        "hololive English"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_2666a05126",
+      "start_seconds": 2576,
+      "end_seconds": 2803,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "美少女無罪♡パイレーツ / Bishoujyo Muzai Pirates (Marine) [3D Live]",
+      "title_canonical": "美少女無罪♡パイレーツ / Bishoujyo Muzai Pirates (Marine)",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "hololive English"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [],
+  "clips": [
+    {
+      "clip_video_id": "3sHIdAhr7m8",
+      "title": "Calli Reacts to The Takamori Plush KISS Live on DreamHack Concert 【HololiveEN】",
+      "channel_name": "Sashimi Clips",
+      "published_at": null,
+      "duration_seconds": 43,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Be3JVUP3qYI",
+      "title": "Calli看到觀眾群有人在拿著TakaMori的娃娃互相親親?! 看到了你休想逃跑【Hakos Baelz】【Mori Calliope】【Hololive 中文精華】",
+      "channel_name": "單推的DD烤肉Man",
+      "published_at": null,
+      "duration_seconds": 115,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "d80w3fg9WJg",
+      "title": "Bae看到了在墨爾本演唱會粉絲舉著的看板...本尊竟然現身留言了?【Hakos Baelz】【Hololive 中文精華】",
+      "channel_name": "單推的DD烤肉Man",
+      "published_at": null,
+      "duration_seconds": 66,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "kRcp7EW31aI",
+      "title": "[ENG Sub] Kanade talks about her goals while encouraging people to join HoloPro - Hololive (CC)",
+      "channel_name": "Zero Sponge",
+      "published_at": null,
+      "duration_seconds": 332,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "IQqAbuGvDHM",
+  "source_generated_at": "2026-12-22T20:19:32Z"
+}

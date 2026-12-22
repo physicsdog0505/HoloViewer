@@ -1,0 +1,127 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "dU3UiVZJLxw",
+  "channel_id": "UCAWSyEs_Io8MtpY3m-zqILA",
+  "channel_name": "Momosuzu Nene",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【チラ見せ】桃鈴ねね 1st Live 「花咲く*ねねねねねねねね超開花!」【 #ねね超開花】",
+  "published_at": "2026-07-29T09:00:21.000Z",
+  "duration_seconds": 3420,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "holodex",
+  "participants": [
+    "桃鈴ねね"
+  ],
+  "stream_summary_zh_tw": "桃鈴ねね 的音樂直播「【チラ見せ】桃鈴ねね 1st Live 「花咲く*ねねねねねねねね超開花!」【 #ねね超開花】」，共收錄 2 首曲目。",
+  "track_count": 2,
+  "playable_track_count": 2,
+  "talk_chapter_count": 0,
+  "clip_count": 5,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_adabf965b2",
+      "start_seconds": 2416,
+      "end_seconds": 2616,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "カラカラ! / Karakara! [3D Live]",
+      "title_canonical": "カラカラ! / Karakara!",
+      "original_artist": "桃鈴ねね",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_6a1ac7cdc5",
+      "start_seconds": 2844,
+      "end_seconds": 3081,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "last note [3D Live]",
+      "title_canonical": "last note",
+      "original_artist": "Momosuzu Nene",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [],
+  "clips": [
+    {
+      "clip_video_id": "7JjS8L0vZf0",
+      "title": "ソロライブの感想配信で裏話を話していたらママちが帰って来て配信で感想を喋ってもらう桃鈴ねね【ホロライブ切り抜き】",
+      "channel_name": "ホロライブ速報【切り抜きch】",
+      "published_at": null,
+      "duration_seconds": 489,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "9M5zYN11_AA",
+      "title": "ラミィちゃんが1年間で歌った曲まとめ ver.2026【雪花ラミィ/切り抜き】",
+      "channel_name": "松ぼっくりタケシ",
+      "published_at": null,
+      "duration_seconds": 2066,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "EODT_0hr_Pg",
+      "title": "關於Nene演唱會中出現的那位\"偶像外送\"的姊姊!【Vtuber遜炮中翻】#桃鈴ねね #桃鈴音音 #MomosuzuNene #切り抜き #vtuber中文 #hololive中文 #ホロライブ",
+      "channel_name": "NENE社長の遜炮事務所Δ_所長",
+      "published_at": null,
+      "duration_seconds": 55,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "if7dbN3zdjQ",
+      "title": "7/29 草コメント数ランキング第5位 #桃鈴ねね 0時間34分ごろ",
+      "channel_name": "ホロライブの草コメ",
+      "published_at": null,
+      "duration_seconds": 60,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "yP636FKobsY",
+      "title": "【7月29日】ホロライブ草コメントランキング TOP10 Hololive funny moments ※ネタバレあり",
+      "channel_name": "ホロライブの草コメ",
+      "published_at": null,
+      "duration_seconds": 612,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "dU3UiVZJLxw",
+  "source_generated_at": "2026-12-22T20:19:32Z"
+}

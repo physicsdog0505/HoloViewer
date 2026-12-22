@@ -1,0 +1,146 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "RRH29-R71T0",
+  "channel_id": "UCJFZiqLMntJufDCHc6bQixg",
+  "channel_name": "hololive ホロライブ - VTuber Group",
+  "group": "Official",
+  "member_status": "official_group",
+  "title": "【チラ見せ】hololive 5th Generation Live \"Twinkle 4 You\" 【#ねぽらぼT4U】",
+  "published_at": "2023-07-07T09:30:28.000Z",
+  "duration_seconds": 3350,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "holodex",
+  "participants": [
+    "hololive ホロライブ - VTuber Group"
+  ],
+  "stream_summary_zh_tw": "hololive ホロライブ - VTuber Group 的音樂直播「【チラ見せ】hololive 5th Generation Live \"Twinkle 4 You\" 【#ねぽらぼT4U】」，共收錄 4 首曲目。",
+  "track_count": 4,
+  "playable_track_count": 4,
+  "talk_chapter_count": 0,
+  "clip_count": 4,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_272685e6c4",
+      "start_seconds": 1918,
+      "end_seconds": 2208,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "キラメキライダー☆ / Kirameki Rider☆ (NePoLaBo) [3D Live]",
+      "title_canonical": "キラメキライダー☆ / Kirameki Rider☆ (NePoLaBo)",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "hololive ホロライブ - VTuber Group"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_a4445c1c29",
+      "start_seconds": 2209,
+      "end_seconds": 2416,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Cosmic Wonderful Tour! (NePoLaBo) [3D Live]",
+      "title_canonical": "Cosmic Wonderful Tour! (NePoLaBo)",
+      "original_artist": "雪花ラミィ, 桃鈴ねね, 獅白ぼたん & 尾丸ポルカ",
+      "singers": [
+        "hololive ホロライブ - VTuber Group"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_353a0859af",
+      "start_seconds": 2906,
+      "end_seconds": 3141,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "劣等上等 / BRING IT ON (NePoLaBo) [3D Live]",
+      "title_canonical": "劣等上等 / BRING IT ON (NePoLaBo)",
+      "original_artist": "Giga",
+      "singers": [
+        "hololive ホロライブ - VTuber Group"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_23b105e792",
+      "start_seconds": 3144,
+      "end_seconds": 3159,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Bad Apple!! (Intro Only For 3D Stream)",
+      "title_canonical": "Bad Apple!! (Intro Only For 3D Stream)",
+      "original_artist": "nomico",
+      "singers": [
+        "hololive ホロライブ - VTuber Group"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [],
+  "clips": [
+    {
+      "clip_video_id": "6d5QMmEeBM8",
+      "title": "我也想玩我愛獅白!!一反常態在演唱會上想撒嬌的大白貓讓聊天室直呼非常稀有!!【獅白牡丹/雪花菈米/桃鈴音音/尾丸波爾卡】【hololive精華】",
+      "channel_name": "Fumichi CH.符咪焼肉屋",
+      "published_at": null,
+      "duration_seconds": 189,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "8ZpYy6fniVg",
+      "title": "CRカップからホロライブにドハマりし、有料ライブで大興奮するプロ格ゲーマー・小路KOGの8日間【ホロライブ切り抜き】",
+      "channel_name": "ホロライブ速報【切り抜きch】",
+      "published_at": null,
+      "duration_seconds": 1124,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "kMVGdIxb-D0",
+      "title": "レアすぎる獅白ぼたんの愛せなーい!!ねぽらぼT4U【ホロライブ切り抜き】#short",
+      "channel_name": "ホロライブンブンブン",
+      "published_at": null,
+      "duration_seconds": 32,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "yPlSR-fFTys",
+      "title": "【ラミィちゃん誕生日記念】ラミィちゃんが歌った曲まとめ(2022.11~2023.10)【雪花ラミィ/切り抜き】",
+      "channel_name": "松ぼっくりタケシ",
+      "published_at": null,
+      "duration_seconds": 957,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "RRH29-R71T0",
+  "source_generated_at": "2026-12-22T20:19:32Z"
+}

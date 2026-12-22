@@ -1,0 +1,104 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "wlPLYUOmtHE",
+  "channel_id": "UC10wVt6hoQiwySRhz7RdOUA",
+  "channel_name": "hololive ReGLOSS",
+  "group": "Official",
+  "member_status": "official_group",
+  "title": "【チラ見せ】ReGLOSS 1st Live \"Flashpoint\"【有明アリーナ】",
+  "published_at": "2025-12-16T09:00:17.000Z",
+  "duration_seconds": 3316,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "holodex",
+  "participants": [
+    "hololive ReGLOSS"
+  ],
+  "stream_summary_zh_tw": "hololive ReGLOSS 的音樂直播「【チラ見せ】ReGLOSS 1st Live \"Flashpoint\"【有明アリーナ】」，共收錄 3 首曲目。",
+  "track_count": 3,
+  "playable_track_count": 3,
+  "talk_chapter_count": 0,
+  "clip_count": 2,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_b5eb521cac",
+      "start_seconds": 2031,
+      "end_seconds": 2243,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "フィーリングラデーション / feelingradation [3D Live]",
+      "title_canonical": "フィーリングラデーション / feelingradation",
+      "original_artist": "ReGLOSS",
+      "singers": [
+        "hololive ReGLOSS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_cc9356602b",
+      "start_seconds": 2292,
+      "end_seconds": 2458,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "bvdiz [3D Live]",
+      "title_canonical": "bvdiz",
+      "original_artist": "ReGLOSS",
+      "singers": [
+        "hololive ReGLOSS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_76d19e5fea",
+      "start_seconds": 2804,
+      "end_seconds": 3002,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "SKAVLA [3D Live]",
+      "title_canonical": "SKAVLA",
+      "original_artist": "ReGLOSS",
+      "singers": [
+        "hololive ReGLOSS"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [],
+  "clips": [
+    {
+      "clip_video_id": "NZTm1Dq3ZbI",
+      "title": "[JP/ENG SUB] 寂しくなり青くんにラインして、元気そうで安心するみこち I Reached Out to Ao-kun!【さくらみこ/火威青/ホロライブ/切り抜き】",
+      "channel_name": "ホロライブをひとつまみ【holo clips】",
+      "published_at": null,
+      "duration_seconds": 134,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "VlRUvclQ9nA",
+      "title": "장래희망 칸에 공무원이라고 적은 아이가 아이돌이 되기까찌",
+      "channel_name": "하땃쥐 Hatachi",
+      "published_at": null,
+      "duration_seconds": 43,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "wlPLYUOmtHE",
+  "source_generated_at": "2026-12-22T20:19:32Z"
+}

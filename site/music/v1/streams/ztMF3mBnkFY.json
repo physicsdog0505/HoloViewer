@@ -1,0 +1,165 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "ztMF3mBnkFY",
+  "channel_id": "UCK9V2B22uJYu3N7eR_BT9QA",
+  "channel_name": "Omaru Polka",
+  "group": "JP",
+  "member_status": "active",
+  "title": "お歌うたって誕生日をいっしょにお迎えしよう!!!!~当日のライブとかの話~【尾丸ポルカ/ホロライブ】",
+  "published_at": "2022-01-29T14:06:16.000Z",
+  "duration_seconds": 4167,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "holodex",
+  "participants": [
+    "尾丸ポルカ"
+  ],
+  "stream_summary_zh_tw": "尾丸ポルカ 的音樂直播「お歌うたって誕生日をいっしょにお迎えしよう!!!!~当日のライブとかの話~【尾丸ポルカ/ホロライブ】」，共收錄 6 首曲目。",
+  "track_count": 6,
+  "playable_track_count": 6,
+  "talk_chapter_count": 0,
+  "clip_count": 3,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_5db9a15e50",
+      "start_seconds": 1237,
+      "end_seconds": 1476,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Over the Future",
+      "title_canonical": "Over the Future",
+      "original_artist": "可憐Girl's",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_b674a4820a",
+      "start_seconds": 1506,
+      "end_seconds": 1769,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "うまぴょい伝説 (Umapyoi Densetsu)",
+      "title_canonical": "うまぴょい伝説 (Umapyoi Densetsu)",
+      "original_artist": "ウマ娘",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_e38a8e55c4",
+      "start_seconds": 1816,
+      "end_seconds": 2030,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "踊 (Odo)",
+      "title_canonical": "踊 (Odo)",
+      "original_artist": "Ado",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_a2721b2d5a",
+      "start_seconds": 2151,
+      "end_seconds": 2344,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "フォニイ / Phony",
+      "title_canonical": "フォニイ / Phony",
+      "original_artist": "ツミキ",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_8bae43c20a",
+      "start_seconds": 2387,
+      "end_seconds": 2589,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "神っぽいな / God-Ish",
+      "title_canonical": "神っぽいな / God-Ish",
+      "original_artist": "ピノキオピー",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_6c92a9db3e",
+      "start_seconds": 2944,
+      "end_seconds": 3201,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ROCK-mode",
+      "title_canonical": "ROCK-mode",
+      "original_artist": "LiSA",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [],
+  "clips": [
+    {
+      "clip_video_id": "KRXtQsbIC8g",
+      "title": "【2022生日倒數!】第一次請人來的LIVE,驚訝的嘉賓們,把能做的事做到後一刻,可能是最特別的生日LIVE!【#尾丸ポルカ】【尾丸座中文翻譯】",
+      "channel_name": "雨宮澪【洗波の屋根裏】",
+      "published_at": null,
+      "duration_seconds": 640,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "PjgyU7u4jb8",
+      "title": "誕生日ライブに主催の尾丸ポルカの歌うパートが無い事に驚く湊あくあ【ホロライブ切り抜き】",
+      "channel_name": "ホロライブ切り抜き速報",
+      "published_at": null,
+      "duration_seconds": 70,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ZPzQZXhvYCQ",
+      "title": "None of the members knew, they needed to sing alone, when they accepted Polka's invitation",
+      "channel_name": "Hololive are Idols [TL]",
+      "published_at": null,
+      "duration_seconds": 94,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "ztMF3mBnkFY",
+  "source_generated_at": "2026-12-22T20:19:32Z"
+}

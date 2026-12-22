@@ -1,0 +1,156 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "cgvMVU2sO_U",
+  "channel_id": "UCJFZiqLMntJufDCHc6bQixg",
+  "channel_name": "hololive ホロライブ - VTuber Group",
+  "group": "Official",
+  "member_status": "official_group",
+  "title": "【チラ見せ】hololive 3rd Generation Live#きゅるるん大作戦〜最強アイドル、推すしかないでしょ〜【DAY1】",
+  "published_at": "2026-01-17T08:30:21.000Z",
+  "duration_seconds": 3481,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "holodex",
+  "participants": [
+    "hololive ホロライブ - VTuber Group"
+  ],
+  "stream_summary_zh_tw": "hololive ホロライブ - VTuber Group 的音樂直播「【チラ見せ】hololive 3rd Generation Live#きゅるるん大作戦〜最強アイドル、推すしかないでしょ〜【DAY1】」，共收錄 3 首曲目。",
+  "track_count": 3,
+  "playable_track_count": 3,
+  "talk_chapter_count": 0,
+  "clip_count": 6,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_b0734da52a",
+      "start_seconds": 1944,
+      "end_seconds": 2174,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "あいあいあいあい♡あいらぶゆー / Ai Ai Ai Ai♡Ai Love You (hololive 3rd generation) [3D Live]",
+      "title_canonical": "あいあいあいあい♡あいらぶゆー / Ai Ai Ai Ai♡Ai Love You (hololive 3rd generation)",
+      "original_artist": "hololive 3rd Generation",
+      "singers": [
+        "hololive ホロライブ - VTuber Group"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_39595027f3",
+      "start_seconds": 2175,
+      "end_seconds": 2417,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "きゅる☆ちあ / kyuru☆cheer (hololive 3rd generation) [3D Live]",
+      "title_canonical": "きゅる☆ちあ / kyuru☆cheer (hololive 3rd generation)",
+      "original_artist": "hololive 3rd Generation",
+      "singers": [
+        "hololive ホロライブ - VTuber Group"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_9850912cd7",
+      "start_seconds": 2962,
+      "end_seconds": 3174,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "REALITY FANTASY (hololive 3rd generation) [3D Live]",
+      "title_canonical": "REALITY FANTASY (hololive 3rd generation)",
+      "original_artist": "ホロライブファンタジー",
+      "singers": [
+        "hololive ホロライブ - VTuber Group"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [],
+  "clips": [
+    {
+      "clip_video_id": "BQJux7Ll1_U",
+      "title": "3期生ライブを同時視聴していたら特大ファンサをしてもらい大喜びのヴィヴィw【ホロライブ切り抜き/綺々羅々ヴィヴィ/兎田ぺこら/宝鐘マリン/白銀ノエル/不知火フレア】",
+      "channel_name": "ホロライ部【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 519,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "IipHsfRuYUo",
+      "title": "【あ!ぺこら先輩かんだw】かわいい連発!愛しのぺこらに外からツッコムヴィがきゅるるん大作戦を同時視聴!コーレスを楽しんでいたはずがちっさすぎぺこらに次第に危ない匂いに…【綺々羅々ヴィヴィ/兎田ぺこら】",
+      "channel_name": "ホロ番長",
+      "published_at": null,
+      "duration_seconds": 638,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "JbYgC3mWyjo",
+      "title": "答えを合わせろ!!→ THE 三期生【兎田ぺこら/不知火フレア/白銀ノエル/宝鐘マリン/ホロライブ】",
+      "channel_name": "ホロファミ",
+      "published_at": null,
+      "duration_seconds": 292,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "QxvtH8kfVZs",
+      "title": "Marine Silences Viewers Wanting Pekora Mama's Snacks with Her RIGHT BOOB | Hololive EN Subs",
+      "channel_name": "Onigiri Ninja [Hololive JP to EN]",
+      "published_at": null,
+      "duration_seconds": 556,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ldIoJGWx1Zg",
+      "title": "【きゅるるん大作戦から爆速帰宅】\"バーコードで買える物\"で一味とプロレスを決め込む船長がぺこマミーの差し入れを公開実食するも一味にはマリンのパイがあるのであげませんする病みマリン【宝鐘マリン】",
+      "channel_name": "ホロ番長",
+      "published_at": null,
+      "duration_seconds": 508,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "m2oGLNuJ4E8",
+      "title": "【月間総集編】2026年10月 ホロライブ爆笑シーンまとめ【白上フブキ/水宮枢/宝鐘マリン/輪堂千速/大空スバル/アソビ★まわり隊!/ホロライブ/切り抜き】",
+      "channel_name": "ホロきゅん道場【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 2524,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "cgvMVU2sO_U",
+  "source_generated_at": "2026-12-22T20:19:32Z"
+}

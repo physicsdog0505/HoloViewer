@@ -1,0 +1,240 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "rLLo8WirwhM",
+  "channel_id": "UCgmPnx-EEeOrZSg5Tiw7ZRQ",
+  "channel_name": "Hakos Baelz",
+  "group": "EN",
+  "member_status": "active",
+  "title": "【Free Preview】 Hakos Baelz 1st Concert \"REGALIA\"【#Baelz1stConcert】",
+  "published_at": "2026-12-01T09:00:28.000Z",
+  "duration_seconds": 3711,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "holodex",
+  "participants": [
+    "Hakos Baelz"
+  ],
+  "stream_summary_zh_tw": "Hakos Baelz 的音樂直播「【Free Preview】 Hakos Baelz 1st Concert \"REGALIA\"【#Baelz1stConcert】」，共收錄 5 首曲目。",
+  "track_count": 5,
+  "playable_track_count": 5,
+  "talk_chapter_count": 0,
+  "clip_count": 10,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_36ee3a2b20",
+      "start_seconds": 1997,
+      "end_seconds": 2169,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "HEADSHOT [3D Live]",
+      "title_canonical": "HEADSHOT",
+      "original_artist": "Hakos Baelz",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_84262f98ed",
+      "start_seconds": 2186,
+      "end_seconds": 2413,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "R×R×R [3D Live]",
+      "title_canonical": "R×R×R",
+      "original_artist": "Hakos Baelz",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_d496f63f8e",
+      "start_seconds": 2453,
+      "end_seconds": 2631,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "PSYCHO [3D Live]",
+      "title_canonical": "PSYCHO",
+      "original_artist": "Hakos Baelz",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_d805333da8",
+      "start_seconds": 2630,
+      "end_seconds": 2711,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "REGALIA ROLL CALL [3D Live]",
+      "title_canonical": "REGALIA ROLL CALL",
+      "original_artist": "Hakos Baelz",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_34b13c1294",
+      "start_seconds": 2712,
+      "end_seconds": 2929,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "GIMME MORE [3D Live]",
+      "title_canonical": "GIMME MORE",
+      "original_artist": "Hakos Baelz",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [],
+  "clips": [
+    {
+      "clip_video_id": "0oQsIAGi4S8",
+      "title": "Hajime & Su Ponder on The Meaning of Hips That Don't Lie Whilst Watching Bae's Live",
+      "channel_name": "Iduno",
+      "published_at": null,
+      "duration_seconds": 21,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "AhfVYP_aRY4",
+      "title": "Everyone got Emotional when Bae and Towa Sung \"Mumei\"... 【Hololive】",
+      "channel_name": "Sena Clips -【HoloEN Bloodraven & Friends】",
+      "published_at": null,
+      "duration_seconds": 323,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "GLBlfR3Ggow",
+      "title": "Bae starts aura farming on stage and everyone goes crazy!",
+      "channel_name": "ShiroClips Ch.",
+      "published_at": null,
+      "duration_seconds": 140,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "J1hJ0NK1vo4",
+      "title": "첫 단독 콘서트에서 자기 노래를 돌려받은 버튜버",
+      "channel_name": "하땃쥐 Hatachi",
+      "published_at": null,
+      "duration_seconds": 29,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "PQSWELdOKRg",
+      "title": "Bae Realized Mumei should had been on that Stage with her... 【Baelz Hakos/ Hololive】",
+      "channel_name": "Sena Clips -【HoloEN Bloodraven & Friends】",
+      "published_at": null,
+      "duration_seconds": 183,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "StA81beqRF0",
+      "title": "ハコスのライブを見ておかしくなるぶんしゅぴの2人【ホロライブ切り抜き/水宮枢/轟はじめ/FLOW GLOW/ReGLOSS】",
+      "channel_name": "DEV_ISちょきちょき",
+      "published_at": null,
+      "duration_seconds": 443,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "VAUo4Uoch0A",
+      "title": "Bae 帥到犯規!同步視聽的大家超級暴動w【Baelz / IRyS|hololive精華】",
+      "channel_name": "HoloPromise 文和烤肉譯站",
+      "published_at": null,
+      "duration_seconds": 93,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "XyU3ZvJmX3M",
+      "title": "Everyone's Reaction to Bae Aura Farming in Her Solo Live",
+      "channel_name": "Jello Clips",
+      "published_at": null,
+      "duration_seconds": 88,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "rmj-bW0juC4",
+      "title": "𝗘𝘃𝗲𝗿𝘆𝗼𝗻𝗲'𝘀 𝗥𝗲𝗮𝗰𝘁𝗶𝗼𝗻 𝗧𝗼 𝗕𝗮𝗲'𝘀 𝗡𝗲𝘄 𝟯𝗗 𝗢𝘂𝘁𝗳𝗶𝘁 𝗜𝘀 𝗣𝗿𝗶𝗰𝗲𝗹𝗲𝘀𝘀, 𝗜𝗿𝘆𝘀 𝗟𝗼𝘀𝘁 𝗛𝗲𝗿 𝗚𝗮𝗹𝗹𝗼𝗻𝘀",
+      "channel_name": "RisaKura Rsws Ch.",
+      "published_at": null,
+      "duration_seconds": 403,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "tZ7IgZ3TETU",
+      "title": "Bae現在才發現自己把演唱會的規定講反了! 同場加映也在同一句翻車的IRyS【Bae/IRyS】【hololive中文精華】",
+      "channel_name": "我不是DD",
+      "published_at": null,
+      "duration_seconds": 76,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "rLLo8WirwhM",
+  "source_generated_at": "2026-12-22T20:19:32Z"
+}

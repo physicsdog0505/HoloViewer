@@ -1,0 +1,288 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "bMSCnMmG1FE",
+  "channel_id": "UCK9V2B22uJYu3N7eR_BT9QA",
+  "channel_name": "Omaru Polka",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【カウントダウン】3周年COUNTDOWN🎪くるぞポルカの日~~~~!!!!!【尾丸ポルカ/ホロライブ】",
+  "published_at": "2023-08-15T14:29:53.000Z",
+  "duration_seconds": 4288,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "holodex",
+  "participants": [
+    "尾丸ポルカ"
+  ],
+  "stream_summary_zh_tw": "尾丸ポルカ 的音樂直播「【カウントダウン】3周年COUNTDOWN🎪くるぞポルカの日~~~~!!!!!【尾丸ポルカ/ホロライブ】」，共收錄 8 首曲目。",
+  "track_count": 8,
+  "playable_track_count": 8,
+  "talk_chapter_count": 0,
+  "clip_count": 10,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_4963870abc",
+      "start_seconds": 472,
+      "end_seconds": 847,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Hyper Jumpin’",
+      "title_canonical": "Hyper Jumpin’",
+      "original_artist": "hololive 5th Generation",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_e594fc04aa",
+      "start_seconds": 913,
+      "end_seconds": 1208,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ペルソナ / Persona",
+      "title_canonical": "ペルソナ / Persona",
+      "original_artist": "尾丸ポルカ",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_0f71738991",
+      "start_seconds": 1393,
+      "end_seconds": 1671,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "HOLOGRAM CIRCUS / Hologram Circus",
+      "title_canonical": "HOLOGRAM CIRCUS / Hologram Circus",
+      "original_artist": "尾丸ポルカ",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_94e8d22cd2",
+      "start_seconds": 2289,
+      "end_seconds": 2332,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "サイキョウチックポルカ / Saikyou tic Polka (acapella ver.)",
+      "title_canonical": "サイキョウチックポルカ / Saikyou tic Polka (acapella ver.)",
+      "original_artist": "尾丸ポルカ",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_4eb3971ca1",
+      "start_seconds": 2448,
+      "end_seconds": 2682,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "サイキョウチックポルカ / Saikyou tic Polka",
+      "title_canonical": "サイキョウチックポルカ / Saikyou tic Polka",
+      "original_artist": "尾丸ポルカ",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_5a26f03b20",
+      "start_seconds": 2811,
+      "end_seconds": 3096,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "創聖のアクエリオン / Sousei No Aquarion",
+      "title_canonical": "創聖のアクエリオン / Sousei No Aquarion",
+      "original_artist": "AKINO",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_ec77902077",
+      "start_seconds": 3146,
+      "end_seconds": 3380,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "真赤な誓い / Makka Na Chikai",
+      "title_canonical": "真赤な誓い / Makka Na Chikai",
+      "original_artist": "福山芳樹",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_c13139e636",
+      "start_seconds": 3427,
+      "end_seconds": 3689,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "うまぴょい伝説 / Umapyoi Densetsu",
+      "title_canonical": "うまぴょい伝説 / Umapyoi Densetsu",
+      "original_artist": "ウオッカ (CV. 大橋彩香), ダイワスカーレット (CV. 木村千咲) & ゴールドシップ (CV. 上田 瞳)",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [],
+  "clips": [
+    {
+      "clip_video_id": "-U6SJlKsLJE",
+      "title": "Kobo Made Polka Squeal During Her Outfit Reveal Stream...【Hololive】",
+      "channel_name": "Vtube Tengoku",
+      "published_at": null,
+      "duration_seconds": 121,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "6MmrncLRtX0",
+      "title": "Polka Got a Call From Kronii's Manager After Scaring Kronii with Bungee Jumping",
+      "channel_name": "Nerrev⏳",
+      "published_at": null,
+      "duration_seconds": 98,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "82kEBPMMbg4",
+      "title": "ホロID3期生・新衣装お披露目リレー配信まとめ!【ホロライブID切り抜き/カエラ・コヴァルスキア/ベスティア・ゼータ/こぼ・かなえる/尾丸ポルカ/日本語翻訳】",
+      "channel_name": "ホロライブ翻訳切り抜き忍者【新】",
+      "published_at": null,
+      "duration_seconds": 808,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "KreYNW4LGjQ",
+      "title": "Kelakuan lucu Polka liat Outfit baru Kobo",
+      "channel_name": "Alice Ch。",
+      "published_at": null,
+      "duration_seconds": 120,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "NlebB6jVCRs",
+      "title": "【ホロライブ切り抜き/尾丸ポルカ】3周年凸待ちでホロメンを地獄に連れて行くある質問を計画するポルカ",
+      "channel_name": "ホロライブ面白シーン切り抜きチャンネル【ホロクリップ】",
+      "published_at": null,
+      "duration_seconds": 315,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Xc6A5vPigFw",
+      "title": "クロニーをバンジージャンプに誘うぽるぽるw【ホロライブ切り抜き/尾丸ポルカ】",
+      "channel_name": "ホロライブショートCLIPチャンネル",
+      "published_at": null,
+      "duration_seconds": 185,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "htSpBA5fV8g",
+      "title": "PCが重い原因だった脅威の『デスクトップにファイル1000件ぶち込み』状態からついに脱却したことを報告する尾丸ポルカw【ホロライブ切り抜き/尾丸ポルカ】",
+      "channel_name": "ホロライブ切り抜き物語【hololive clip】",
+      "published_at": null,
+      "duration_seconds": 146,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "iGCwGxs3nX8",
+      "title": "座長正盤算著一個超讚的邪惡企劃w不只是JP還把海外成員給拖下了水ww【尾丸波爾卡/尾丸ポルカ】【ホロライブ切り抜き】【HOLOLIVE中文】",
+      "channel_name": "Teru ch. 大島輝【翻訳切り抜き】",
+      "published_at": null,
+      "duration_seconds": 203,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "in6n4jsx-vE",
+      "title": "クロニーをバンジージャンプに誘うぽるぽるw【ホロライブ切り抜き/尾丸ポルカ】#shorts",
+      "channel_name": "ホロライブショートCLIPチャンネル",
+      "published_at": null,
+      "duration_seconds": 58,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "l-EeO9gJx6Y",
+      "title": "\"ぽぅぽぅ\"から派生がされていきどんどん新しい呼び名が誕生していく尾丸ポルカw【ホロライブ切り抜き/尾丸ポルカ】",
+      "channel_name": "ホロライブ切り抜き物語【hololive clip】",
+      "published_at": null,
+      "duration_seconds": 109,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "bMSCnMmG1FE",
+  "source_generated_at": "2026-12-22T20:19:32Z"
+}

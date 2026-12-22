@@ -1,0 +1,157 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "ge0wzL9hFOY",
+  "channel_id": "UCCzUftO8KOVkV4wQG1vkUvg",
+  "channel_name": "Houshou Marine",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【チラ見せ】宝鐘マリン1stライブ「Ahoy!! キミたちみんなパイレーツ♡」【DAY1】",
+  "published_at": "2024-12-07T08:30:21.000Z",
+  "duration_seconds": 3416,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "holodex",
+  "participants": [
+    "宝鐘マリン"
+  ],
+  "stream_summary_zh_tw": "宝鐘マリン 的音樂直播「【チラ見せ】宝鐘マリン1stライブ「Ahoy!! キミたちみんなパイレーツ♡」【DAY1】」，共收錄 3 首曲目。",
+  "track_count": 3,
+  "playable_track_count": 3,
+  "talk_chapter_count": 0,
+  "clip_count": 6,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_e290d796dd",
+      "start_seconds": 1995,
+      "end_seconds": 2300,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Ahoy!! 我ら宝鐘海賊団☆ [3D Live]",
+      "title_canonical": "Ahoy!! 我ら宝鐘海賊団☆",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "FKtWbuxFZsY",
+          "title": "#キミパイ が開演する前、リハ中の船長の様子を教えてくれるミオしゃ【ホロライブ/切り抜き/VTuber/ 大神ミオ / 宝鐘マリン / Ahoy!! キミたちみんなパイレーツ♡ 】",
+          "channel_name": "ホロライブ切り抜き・憩いのひととき",
+          "published_at": null,
+          "duration_seconds": 317,
+          "source_start_seconds": 1995,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_8864102fed",
+      "start_seconds": 2302,
+      "end_seconds": 2520,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "美少女無罪♡パイレーツ / Bishoujyo Muzai Pirates [3D Live]",
+      "title_canonical": "美少女無罪♡パイレーツ / Bishoujyo Muzai Pirates",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_c14e47eb40",
+      "start_seconds": 2607,
+      "end_seconds": 2797,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "センチメンタル・ジャーニー / Sentimental Journey [3D Live]",
+      "title_canonical": "センチメンタル・ジャーニー / Sentimental Journey",
+      "original_artist": "松本伊代",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [],
+  "clips": [
+    {
+      "clip_video_id": "93y2XFIsxOA",
+      "title": "𝗙𝘂𝘄𝗮𝗺𝗼𝗰𝗼'𝘀 𝘀𝘆𝗻𝗰 𝘄𝗵𝗶𝗹𝗲 𝗹𝗶𝘀𝘁𝗲𝗻𝗶𝗻𝗴 𝘁𝗼 𝗠𝗮𝗿𝗶𝗻𝗲 𝗦𝗼𝗹𝗼 𝗖𝗼𝗻𝗰𝗲𝗿𝘁",
+      "channel_name": "VClips Ch",
+      "published_at": null,
+      "duration_seconds": 228,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "RS1cgsgcFR4",
+      "title": "マリン船長がライブで年齢確認をした結果【宝鐘マリン/ホロライブ】",
+      "channel_name": "推しが尊い【ホロライブ大好き】",
+      "published_at": null,
+      "duration_seconds": 23,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "cWVnoQ-BzAM",
+      "title": "Ollie wants Marine to do what? Marine´s 1st Live drove Ollie crazy",
+      "channel_name": "VTuber-Lounge",
+      "published_at": null,
+      "duration_seconds": 26,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "pvlzvjy3iEU",
+      "title": "Ollie and Zeta show restraint during Marine Senchou's First Live",
+      "channel_name": "Karl's Clips",
+      "published_at": null,
+      "duration_seconds": 225,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "q559sJonvNA",
+      "title": "【ラミィちゃん誕生日記念2025】ここ1年で歌ったお歌まとめ【雪花ラミィ/切り抜き】",
+      "channel_name": "松ぼっくりタケシ",
+      "published_at": null,
+      "duration_seconds": 1560,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "ge0wzL9hFOY",
+  "source_generated_at": "2026-12-22T20:19:32Z"
+}

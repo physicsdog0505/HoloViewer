@@ -1,0 +1,388 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "qBR8t8DIukY",
+  "channel_id": "UCvInZx9h3jC2JzsIzoOebWg",
+  "channel_name": "Shiranui Flare",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【誕生日カウントダウン】歌って話して誕生日を迎えたい🍰【不知火フレア/ホロライブ】",
+  "published_at": "2022-04-01T14:30:32.000Z",
+  "duration_seconds": 6355,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "holodex",
+  "participants": [
+    "不知火フレア"
+  ],
+  "stream_summary_zh_tw": "不知火フレア 的音樂直播「【誕生日カウントダウン】歌って話して誕生日を迎えたい🍰【不知火フレア/ホロライブ】」，共收錄 11 首曲目。",
+  "track_count": 11,
+  "playable_track_count": 11,
+  "talk_chapter_count": 0,
+  "clip_count": 14,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_34153f9eb8",
+      "start_seconds": 907,
+      "end_seconds": 1227,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ループ / Loop",
+      "title_canonical": "ループ / Loop",
+      "original_artist": "坂本真綾",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_bca5dd7930",
+      "start_seconds": 1346,
+      "end_seconds": 1732,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "スパークル / Sparkle",
+      "title_canonical": "スパークル / Sparkle",
+      "original_artist": "RADWIMPS",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_f6e384cdf7",
+      "start_seconds": 2453,
+      "end_seconds": 2757,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "心拍数#0822 / Shinpakusuu#0822",
+      "title_canonical": "心拍数#0822 / Shinpakusuu#0822",
+      "original_artist": "蝶々P",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_c978ce8fe9",
+      "start_seconds": 2789,
+      "end_seconds": 3037,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Overflows~言葉にできなくて~ / Overflows~Kotoba ni Dekinakute~",
+      "title_canonical": "Overflows~言葉にできなくて~ / Overflows~Kotoba ni Dekinakute~",
+      "original_artist": "ナオト・インティライミ",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_07ec976931",
+      "start_seconds": 3070,
+      "end_seconds": 3376,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "手紙 〜拝啓 十五の君へ〜 / Tegami - Haikei Jyugo No Kimie -",
+      "title_canonical": "手紙 〜拝啓 十五の君へ〜 / Tegami - Haikei Jyugo No Kimie -",
+      "original_artist": "アンジェラ・アキ",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_1eccb65f11",
+      "start_seconds": 3950,
+      "end_seconds": 4213,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "恋におちたら / Koi ni Ochitara",
+      "title_canonical": "恋におちたら / Koi ni Ochitara",
+      "original_artist": "Crystal Kay",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_2a247a7bee",
+      "start_seconds": 4242,
+      "end_seconds": 4494,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ココロオドル  / Kokoro Odoru",
+      "title_canonical": "ココロオドル / Kokoro Odoru",
+      "original_artist": "nobodyknows+",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_bba934840c",
+      "start_seconds": 4576,
+      "end_seconds": 4799,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Wind Climbing -風にあそばれて- / Wind Climbing - Kaze ni Asobarete -",
+      "title_canonical": "Wind Climbing -風にあそばれて- / Wind Climbing - Kaze ni Asobarete -",
+      "original_artist": "奥井亜紀",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_d53a864d84",
+      "start_seconds": 4965,
+      "end_seconds": 5219,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "晴れてハレルヤ / Harete Hallelujah",
+      "title_canonical": "晴れてハレルヤ / Harete Hallelujah",
+      "original_artist": "奥井亜紀",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_cf62c41c25",
+      "start_seconds": 5254,
+      "end_seconds": 5472,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "三原色 / RGB",
+      "title_canonical": "三原色 / RGB",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_1c68b28a71",
+      "start_seconds": 5488,
+      "end_seconds": 5755,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "カラフル / Colorful",
+      "title_canonical": "カラフル / Colorful",
+      "original_artist": "ClariS",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [],
+  "clips": [
+    {
+      "clip_video_id": "-UFLNLm19sY",
+      "title": "HOLOLIVE  生日不斷向觀眾表達喜歡的芙蕾雅 喜歡說要說出來 愛她就要說出來  [不知火フレア][不知火芙蕾雅][Hololive 中文]",
+      "channel_name": "PT烤肉",
+      "published_at": null,
+      "duration_seconds": 112,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "3jG3awlKHgs",
+      "title": "【ホロライブ切り抜き】22年4月1日誕生日カウントダウン・歌ダイジェスト【不知火フレア】",
+      "channel_name": "ERAN",
+      "published_at": null,
+      "duration_seconds": 135,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "EM7jZeNU_kc",
+      "title": "精靈友的錢包撐住....啊來不及了 ! 明明才月初..謝謝大家的SC!!【不知火フレア/不知火芙蕾雅】",
+      "channel_name": "星火(セイカ) Clip",
+      "published_at": null,
+      "duration_seconds": 422,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "EnQxdNLfYJU",
+      "title": "【ホロライブ切り抜き】謎ポーズを連発するフレアちゃんが可愛すぎるw【不知火フレア】",
+      "channel_name": "初風",
+      "published_at": null,
+      "duration_seconds": 138,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "F7DttwuPiOI",
+      "title": "今日はたくさん動けるし、お家3Dがアプデもされたフレアちゃん【ホロライブ/不知火フレア/切り抜き】",
+      "channel_name": "ひなん【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 130,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "H4x2Aohkvzw",
+      "title": "저도.. 저도 사랑합니다..!! [시라누이 후레아]",
+      "channel_name": "엘새 エルセ",
+      "published_at": null,
+      "duration_seconds": 73,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "OnP14TL3F9A",
+      "title": "HOLOLIVE  人生只做過兩次凸待 差點忘記火是交流障礙  [不知火フレア][不知火芙蕾雅][Hololive 中文]",
+      "channel_name": "PT烤肉",
+      "published_at": null,
+      "duration_seconds": 96,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "QDN35F87zyU",
+      "title": "Flare Shows Off Armpits... and other poses. (Shiranui Flare / Hololive) [Eng Subs]",
+      "channel_name": "Yura",
+      "published_at": null,
+      "duration_seconds": 102,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "TuI43VRn0Js",
+      "title": "【ホロライブ切り抜き 不知火フレア】フレアの社畜時代!?推し活に限界まで課金して『貧乏飯』生活も日常茶飯事?",
+      "channel_name": "ホロライブ面白シーン切り抜きチャンネル【ホロクリップ】",
+      "published_at": null,
+      "duration_seconds": 119,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "bSLlkMxuUpo",
+      "title": "They Were Dirt Poor?! 11 Hololive Members Who Hid Their Struggles【Hololive/ENG sub】",
+      "channel_name": "HoloKami Moments",
+      "published_at": null,
+      "duration_seconds": 1723,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "cmw_iMosplg",
+      "title": "이젠 마네쨩과도 테에테에하는 후땅  [시라누이 후레아]",
+      "channel_name": "엘새 エルセ",
+      "published_at": null,
+      "duration_seconds": 139,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "pQipKQenA7k",
+      "title": "Lack Family congratulating Flare's birthday 【Nijisanji + Holostars EngSub】",
+      "channel_name": "Oboretai Writing ch.",
+      "published_at": null,
+      "duration_seconds": 116,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "rfeVNnrcyrk",
+      "title": "수상할 정도로 이상한 포즈가 많은 하프엘프 [시라누이 후레아]",
+      "channel_name": "엘새 エルセ",
+      "published_at": null,
+      "duration_seconds": 183,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "zCV6s3L_2d4",
+      "title": "Flare Worries About Her Viewers Wallets (Shiranui Flare / Hololive) [Eng Subs]",
+      "channel_name": "Yura",
+      "published_at": null,
+      "duration_seconds": 119,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "qBR8t8DIukY",
+  "source_generated_at": "2026-12-22T20:19:32Z"
+}

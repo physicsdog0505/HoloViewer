@@ -1,0 +1,157 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "mdwnjFl_Gvg",
+  "channel_id": "UCp6993wxpyDPHUpavwDFqgg",
+  "channel_name": "Tokino Sora",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【mocopi】オリ曲歌う朝の配信【ときのそら/Tokinosora/ホロライブ 】",
+  "published_at": "2023-08-15T00:30:58.000Z",
+  "duration_seconds": 3143,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "holodex",
+  "participants": [
+    "ときのそら"
+  ],
+  "stream_summary_zh_tw": "ときのそら 的音樂直播「【mocopi】オリ曲歌う朝の配信【ときのそら/Tokinosora/ホロライブ 】」，共收錄 8 首曲目。",
+  "track_count": 8,
+  "playable_track_count": 8,
+  "talk_chapter_count": 0,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_352202620f",
+      "start_seconds": 292,
+      "end_seconds": 583,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "そらのとき / Sora no Toki",
+      "title_canonical": "そらのとき / Sora no Toki",
+      "original_artist": "ときのそら / Tokino Sora",
+      "singers": [
+        "ときのそら"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_47ddfbcf82",
+      "start_seconds": 724,
+      "end_seconds": 898,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "エレクトリカル・サーフィン / Electrical Surfing",
+      "title_canonical": "エレクトリカル・サーフィン / Electrical Surfing",
+      "original_artist": "ときのそら / Tokino Sora",
+      "singers": [
+        "ときのそら"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_bf999d7709",
+      "start_seconds": 952,
+      "end_seconds": 1229,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ユメゾラ☆ファンファーレ / Yumezora Fanfare",
+      "title_canonical": "ユメゾラ☆ファンファーレ / Yumezora Fanfare",
+      "original_artist": "ときのそら / Tokino Sora",
+      "singers": [
+        "ときのそら"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_bb65104d2e",
+      "start_seconds": 1329,
+      "end_seconds": 1568,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "羽を手にして / Hane o Te ni Shite",
+      "title_canonical": "羽を手にして / Hane o Te ni Shite",
+      "original_artist": "ときのそら / Tokino Sora",
+      "singers": [
+        "ときのそら"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_d596f60ce1",
+      "start_seconds": 1724,
+      "end_seconds": 1937,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ポラリスソラリス / PolarisSoraris",
+      "title_canonical": "ポラリスソラリス / PolarisSoraris",
+      "original_artist": "ときのそら / Tokino Sora",
+      "singers": [
+        "ときのそら"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_74d3fc4b1c",
+      "start_seconds": 2033,
+      "end_seconds": 2279,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "好き、泣いちゃいそうだ / Sukinaichaisouda",
+      "title_canonical": "好き、泣いちゃいそうだ / Sukinaichaisouda",
+      "original_artist": "ときのそら / Tokino Sora",
+      "singers": [
+        "ときのそら"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_1c2fa4f00a",
+      "start_seconds": 2395,
+      "end_seconds": 2657,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "コトバカゼ / Kotobakaze",
+      "title_canonical": "コトバカゼ / Kotobakaze",
+      "original_artist": "ときのそら / Tokino Sora",
+      "singers": [
+        "ときのそら"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_81caabb375",
+      "start_seconds": 2745,
+      "end_seconds": 3019,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ピッとして!マーマレード / Pittoshite! Marmalade",
+      "title_canonical": "ピッとして!マーマレード / Pittoshite! Marmalade",
+      "original_artist": "ときのそら / Tokino Sora",
+      "singers": [
+        "ときのそら"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [],
+  "clips": [],
+  "source_batch_id": "mdwnjFl_Gvg",
+  "source_generated_at": "2026-12-22T20:19:32Z"
+}

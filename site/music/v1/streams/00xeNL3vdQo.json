@@ -1,0 +1,149 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "00xeNL3vdQo",
+  "channel_id": "UCJFZiqLMntJufDCHc6bQixg",
+  "channel_name": "hololive ホロライブ - VTuber Group",
+  "group": "Official",
+  "member_status": "official_group",
+  "title": "【#hololivefesEXPO24_DAY1】hololive 5th fes. Capture the Moment hololive stage1 DAY1【チラ見せ】",
+  "published_at": "2024-03-16T03:00:17.000Z",
+  "duration_seconds": 6115,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "holodex",
+  "participants": [
+    "hololive ホロライブ - VTuber Group"
+  ],
+  "stream_summary_zh_tw": "hololive ホロライブ - VTuber Group 的音樂直播「【#hololivefesEXPO24_DAY1】hololive 5th fes. Capture the Moment hololive stage1 DAY1【チラ見せ】」，共收錄 5 首曲目。",
+  "track_count": 5,
+  "playable_track_count": 5,
+  "talk_chapter_count": 0,
+  "clip_count": 3,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_1aa47a8f60",
+      "start_seconds": 4069,
+      "end_seconds": 4346,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Our Bright Parade [3D Live]",
+      "title_canonical": "Our Bright Parade",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "hololive ホロライブ - VTuber Group"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_8864102fed",
+      "start_seconds": 4351,
+      "end_seconds": 4580,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "美少女無罪♡パイレーツ / Bishoujyo Muzai Pirates [3D Live]",
+      "title_canonical": "美少女無罪♡パイレーツ / Bishoujyo Muzai Pirates",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "hololive ホロライブ - VTuber Group"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_f41ac0da09",
+      "start_seconds": 4584,
+      "end_seconds": 4799,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ばーちゃらぶ / Virtualove [3D Live]",
+      "title_canonical": "ばーちゃらぶ / Virtualove",
+      "original_artist": "夏色まつり",
+      "singers": [
+        "hololive ホロライブ - VTuber Group"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_100b1629a1",
+      "start_seconds": 4804,
+      "end_seconds": 5066,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ぎゅーどんかーにばる! / Gyu-Don Carnival! [3D Live]",
+      "title_canonical": "ぎゅーどんかーにばる! / Gyu-Don Carnival!",
+      "original_artist": "白銀ノエル",
+      "singers": [
+        "hololive ホロライブ - VTuber Group"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_db8a92b4d4",
+      "start_seconds": 5102,
+      "end_seconds": 5440,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "特者生存ワンダラダー!! Tokusya-Seizon Wonder-la-der!! VS. Ahoy!! 我ら宝鐘海賊団☆ [3D Live]",
+      "title_canonical": "特者生存ワンダラダー!! Tokusya-Seizon Wonder-la-der!! VS. Ahoy!! 我ら宝鐘海賊団☆",
+      "original_artist": "天音かなた, 宝鐘マリン",
+      "singers": [
+        "hololive ホロライブ - VTuber Group"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [],
+  "clips": [
+    {
+      "clip_video_id": "3FpldoNv2dY",
+      "title": "【現地参加】ホロライブEXPO2024&5th Fes  私とホロリスたちの現地レポート動画【#hololivefesEXPO24/ホロライブ切り抜き】",
+      "channel_name": "ホロライブ速報【切り抜きch】",
+      "published_at": null,
+      "duration_seconds": 1799,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Bp8oYwqp_jA",
+      "title": "Kanata Snubs Marine",
+      "channel_name": "Mira",
+      "published_at": null,
+      "duration_seconds": 38,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "_YWupY4dK2E",
+      "title": "FUWAMOCO帶來的經濟效益..讓團長覺得很羨慕!【hololive中文】 【Vtuber精華】【白銀諾艾爾】",
+      "channel_name": "角卷綿羊x赤井心豚牧場",
+      "published_at": null,
+      "duration_seconds": 160,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "00xeNL3vdQo",
+  "source_generated_at": "2026-12-22T20:19:32Z"
+}

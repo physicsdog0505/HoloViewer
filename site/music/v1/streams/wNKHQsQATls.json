@@ -1,0 +1,120 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "wNKHQsQATls",
+  "channel_id": "UCyl1z3jo3XHR1riLFKG5UAg",
+  "channel_name": "Watson Amelia",
+  "group": "EN",
+  "member_status": "affiliate",
+  "title": "【360】Mythaversary Reupload ( 2KHD + Spatial Audio )",
+  "published_at": "2022-09-16T18:42:54.000Z",
+  "duration_seconds": 6314,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "holodex",
+  "participants": [
+    "Watson Amelia"
+  ],
+  "stream_summary_zh_tw": "Watson Amelia 的音樂直播「【360】Mythaversary Reupload ( 2KHD + Spatial Audio )」，共收錄 4 首曲目。",
+  "track_count": 4,
+  "playable_track_count": 4,
+  "talk_chapter_count": 0,
+  "clip_count": 2,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_b748724a91",
+      "start_seconds": 2579,
+      "end_seconds": 2612,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Red (Calli Practice) [Virtual 3D Live]",
+      "title_canonical": "Red (Calli Practice)",
+      "original_artist": "Mori Calliope",
+      "singers": [
+        "Watson Amelia"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_56bcff70ed",
+      "start_seconds": 2668,
+      "end_seconds": 2735,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "恋愛サーキュレーション / Renai Circulation (Kiara Practice) [Virtual 3D Live]",
+      "title_canonical": "恋愛サーキュレーション / Renai Circulation (Kiara Practice)",
+      "original_artist": "千石撫子（花澤香菜）",
+      "singers": [
+        "Watson Amelia"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_16d43592bd",
+      "start_seconds": 2882,
+      "end_seconds": 2951,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ふしぎ・プルプル・プルリン・リン! / Fushigi Purupuru Pururin Rin! (Ame Practice) [Virtual 3D Live]",
+      "title_canonical": "ふしぎ・プルプル・プルリン・リン! / Fushigi Purupuru Pururin Rin! (Ame Practice)",
+      "original_artist": "宍戸留美",
+      "singers": [
+        "Watson Amelia"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_9c4cf7a3df",
+      "start_seconds": 3596,
+      "end_seconds": 3867,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "コネクト / Connect (ft. holoMyth) [Virtual 3D Live]",
+      "title_canonical": "コネクト / Connect (ft. holoMyth)",
+      "original_artist": "ClariS",
+      "singers": [
+        "Watson Amelia"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [],
+  "clips": [
+    {
+      "clip_video_id": "V7mPpkUQHf8",
+      "title": "Calli提到要她玩英雄聯盟的條件,這次有了些辦活動的新想法,但Kiara的提議怎麼聽起來更誘人?【Calli/Kiara】【hololive中文精華】",
+      "channel_name": "我不是DD",
+      "published_at": null,
+      "duration_seconds": 134,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "XxbWmCpSGCo",
+      "title": "『기획의 신』 왓슨 아멜리아 -  홀로EN 3D 역사에 한 획을 긋다",
+      "channel_name": "요리사 클립 Yorisa",
+      "published_at": null,
+      "duration_seconds": 556,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "wNKHQsQATls",
+  "source_generated_at": "2026-12-22T20:19:32Z"
+}

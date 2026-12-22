@@ -1,0 +1,109 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "5Cy0vzUhQhE",
+  "channel_id": "UCJFZiqLMntJufDCHc6bQixg",
+  "channel_name": "hololive ホロライブ - VTuber Group",
+  "group": "Official",
+  "member_status": "official_group",
+  "title": "【チラ見せ】秘密結社holoX Live 2026「First MISSION」【 #SSholoX世界リペイント計画】",
+  "published_at": "2026-04-29T08:30:12.000Z",
+  "duration_seconds": 3311,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "holodex",
+  "participants": [
+    "hololive ホロライブ - VTuber Group"
+  ],
+  "stream_summary_zh_tw": "hololive ホロライブ - VTuber Group 的音樂直播「【チラ見せ】秘密結社holoX Live 2026「First MISSION」【 #SSholoX世界リペイント計画】」，共收錄 5 首曲目。",
+  "track_count": 5,
+  "playable_track_count": 5,
+  "talk_chapter_count": 0,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_1998110771",
+      "start_seconds": 1904,
+      "end_seconds": 2566,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "暁闇エクスデス / Gyouan Xdeath (I packed everyone's special moves into this! ver.) [3D Live]",
+      "title_canonical": "暁闇エクスデス / Gyouan Xdeath (I packed everyone's special moves into this! ver.)",
+      "original_artist": "秘密結社holoX",
+      "singers": [
+        "hololive ホロライブ - VTuber Group"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_1f1dd87d48",
+      "start_seconds": 2010,
+      "end_seconds": 2129,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Dark Breath (Gyouan Xdeath ver.) [3D Live]",
+      "title_canonical": "Dark Breath (Gyouan Xdeath ver.)",
+      "original_artist": "ラプラス・ダークネス",
+      "singers": [
+        "hololive ホロライブ - VTuber Group"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_d38e4ca945",
+      "start_seconds": 2125,
+      "end_seconds": 2258,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "魔眼ウインク / Evil Eye Wink (Gyouan Xdeath ver.) [3D Live]",
+      "title_canonical": "魔眼ウインク / Evil Eye Wink (Gyouan Xdeath ver.)",
+      "original_artist": "鷹嶺ルイ",
+      "singers": [
+        "hololive ホロライブ - VTuber Group"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_c798ebe65f",
+      "start_seconds": 2256,
+      "end_seconds": 2392,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シアワセ√コヨリニウム / SHIAWASE√KOYORINIUM (Gyouan Xdeath ver.) [3D Live]",
+      "title_canonical": "シアワセ√コヨリニウム / SHIAWASE√KOYORINIUM (Gyouan Xdeath ver.)",
+      "original_artist": "博衣こより",
+      "singers": [
+        "hololive ホロライブ - VTuber Group"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_b69ce4f2cd",
+      "start_seconds": 2390,
+      "end_seconds": 2505,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "風を仰ぎし麗容な / Kazewo Aogishi Reiyona (Gyouan Xdeath ver.) [3D Live]",
+      "title_canonical": "風を仰ぎし麗容な / Kazewo Aogishi Reiyona (Gyouan Xdeath ver.)",
+      "original_artist": "風真いろは",
+      "singers": [
+        "hololive ホロライブ - VTuber Group"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [],
+  "clips": [],
+  "source_batch_id": "5Cy0vzUhQhE",
+  "source_generated_at": "2026-12-22T20:19:32Z"
+}

@@ -1,0 +1,91 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "WubP90C6KlY",
+  "channel_id": "UCp6993wxpyDPHUpavwDFqgg",
+  "channel_name": "Tokino Sora",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【チラ見せ枠・DAY2】ときのそら 8th Anniversary Party「Starry Bl∞min'」",
+  "published_at": "2025-10-02T09:56:05.000Z",
+  "duration_seconds": 1235,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "holodex",
+  "participants": [
+    "ときのそら"
+  ],
+  "stream_summary_zh_tw": "ときのそら 的音樂直播「【チラ見せ枠・DAY2】ときのそら 8th Anniversary Party「Starry Bl∞min'」」，共收錄 3 首曲目。",
+  "track_count": 3,
+  "playable_track_count": 3,
+  "talk_chapter_count": 0,
+  "clip_count": 1,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_869d9842b2",
+      "start_seconds": 346,
+      "end_seconds": 484,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "デジタリックリリック / Digitalic Lyric [3D Live]",
+      "title_canonical": "デジタリックリリック / Digitalic Lyric",
+      "original_artist": "ときのそら",
+      "singers": [
+        "ときのそら"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_7ac99f9110",
+      "start_seconds": 486,
+      "end_seconds": 688,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "そらを超えて / Sora o Koete [3D Live]",
+      "title_canonical": "そらを超えて / Sora o Koete",
+      "original_artist": "ときのそら",
+      "singers": [
+        "ときのそら"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_e39becd6fd",
+      "start_seconds": 689,
+      "end_seconds": 886,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "スタースタースタート / Star Star Start [3D Live]",
+      "title_canonical": "スタースタースタート / Star Star Start",
+      "original_artist": "ときのそら",
+      "singers": [
+        "ときのそら"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [],
+  "clips": [
+    {
+      "clip_video_id": "LiGgFNM4i0w",
+      "title": "そらちゃんのライブを見終えた感想がエモい響咲リオナ【ホロライブ切り抜き】",
+      "channel_name": "はやこじ2nd",
+      "published_at": null,
+      "duration_seconds": 53,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "WubP90C6KlY",
+  "source_generated_at": "2026-12-22T20:19:32Z"
+}

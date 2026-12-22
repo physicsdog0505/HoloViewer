@@ -1,0 +1,91 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "_ijnDeD7FEI",
+  "channel_id": "UCp6993wxpyDPHUpavwDFqgg",
+  "channel_name": "Tokino Sora",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【チラ見せ枠・昼公演】ときのそら6th Anniversary Party『Keep Shinin'』【 #そらぱ昼公演2024 】",
+  "published_at": "2024-04-06T04:51:49.000Z",
+  "duration_seconds": 1421,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "holodex",
+  "participants": [
+    "ときのそら"
+  ],
+  "stream_summary_zh_tw": "ときのそら 的音樂直播「【チラ見せ枠・昼公演】ときのそら6th Anniversary Party『Keep Shinin'』【 #そらぱ昼公演2024 】」，共收錄 3 首曲目。",
+  "track_count": 3,
+  "playable_track_count": 3,
+  "talk_chapter_count": 0,
+  "clip_count": 1,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_eae39ba211",
+      "start_seconds": 113,
+      "end_seconds": 329,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ブルーディスコ / Blue Disco [3D Live]",
+      "title_canonical": "ブルーディスコ / Blue Disco",
+      "original_artist": "ときのそら",
+      "singers": [
+        "ときのそら"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_e238b723d6",
+      "start_seconds": 334,
+      "end_seconds": 588,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "コトバカゼ / Kotobakaze [3D Live]",
+      "title_canonical": "コトバカゼ / Kotobakaze",
+      "original_artist": "ときのそら",
+      "singers": [
+        "ときのそら"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_1124532d74",
+      "start_seconds": 594,
+      "end_seconds": 798,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ポラリスソラリス / PolarisSoraris [3D Live]",
+      "title_canonical": "ポラリスソラリス / PolarisSoraris",
+      "original_artist": "ときのそら",
+      "singers": [
+        "ときのそら"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [],
+  "clips": [
+    {
+      "clip_video_id": "FZBIfD3qj2U",
+      "title": "Sora walks in on Arusan and Ao-kun doing kiddy poop skits【Hololive Holostars EngSub】",
+      "channel_name": "Oboretai Writing ch.",
+      "published_at": null,
+      "duration_seconds": 188,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "_ijnDeD7FEI",
+  "source_generated_at": "2026-12-22T20:19:32Z"
+}

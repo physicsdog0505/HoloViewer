@@ -1,0 +1,237 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "FJjYRZBabJ8",
+  "channel_id": "UCAoy6rzhSf4ydcYjJw3WoVg",
+  "channel_name": "Airani Iofifteen",
+  "group": "ID",
+  "member_status": "active",
+  "title": "#iofiWithYou2 おうち3Dで2nd ANNIVERSARY COUNTDOWN! I LOVE YOU!",
+  "published_at": "2022-04-11T16:00:42.000Z",
+  "duration_seconds": 5753,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "holodex",
+  "participants": [
+    "Airani Iofifteen"
+  ],
+  "stream_summary_zh_tw": "Airani Iofifteen 的音樂直播「#iofiWithYou2 おうち3Dで2nd ANNIVERSARY COUNTDOWN! I LOVE YOU!」，共收錄 13 首曲目。",
+  "track_count": 13,
+  "playable_track_count": 13,
+  "talk_chapter_count": 0,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_df2e43a161",
+      "start_seconds": 711,
+      "end_seconds": 759,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Blue Moon [acapella short ver.]",
+      "title_canonical": "Blue Moon",
+      "original_artist": "ほしな歌唄 (CV:水樹奈々) / Hoshina Utau, CV: Mizuki Nana",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_721bf0f422",
+      "start_seconds": 806,
+      "end_seconds": 1040,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "DISCOTHEQUE",
+      "title_canonical": "DISCOTHEQUE",
+      "original_artist": "水樹奈々 / Mizuki Nana",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_addcee1e4e",
+      "start_seconds": 1250,
+      "end_seconds": 1504,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Happy Birthday",
+      "title_canonical": "Happy Birthday",
+      "original_artist": "BoA",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_e360020a93",
+      "start_seconds": 1561,
+      "end_seconds": 1893,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Smile for...",
+      "title_canonical": "Smile for...",
+      "original_artist": "上戸彩 / Ueto Aya",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_5d6d00b981",
+      "start_seconds": 1979,
+      "end_seconds": 2213,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "88",
+      "title_canonical": "88",
+      "original_artist": "LM.C",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_be16759328",
+      "start_seconds": 2309,
+      "end_seconds": 2365,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Falco-ファルコ- [acapella short ver.]",
+      "title_canonical": "Falco-ファルコ-",
+      "original_artist": "島谷ひとみ / Shimatani Hitomi",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_46c590aba7",
+      "start_seconds": 2432,
+      "end_seconds": 2725,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Wherever you are",
+      "title_canonical": "Wherever you are",
+      "original_artist": "ONE OK ROCK",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_9925292a42",
+      "start_seconds": 2854,
+      "end_seconds": 3098,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Follow Me",
+      "title_canonical": "Follow Me",
+      "original_artist": "E-girls",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_f592858cb9",
+      "start_seconds": 3168,
+      "end_seconds": 3467,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "眩暈 / Memai",
+      "title_canonical": "眩暈 / Memai",
+      "original_artist": "鬼束ちひろ / Onitsuka Chihiro",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_e0dc347571",
+      "start_seconds": 4082,
+      "end_seconds": 4344,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Q&A=E",
+      "title_canonical": "Q&A=E",
+      "original_artist": "Airani Iofifteen",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_ce0531c3af",
+      "start_seconds": 4504,
+      "end_seconds": 4774,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アイシテル / Aishiteru",
+      "title_canonical": "アイシテル / Aishiteru",
+      "original_artist": "MONKEY MAJIK",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_7fc4f342eb",
+      "start_seconds": 5144,
+      "end_seconds": 5400,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヒロイン / Heroine",
+      "title_canonical": "ヒロイン / Heroine",
+      "original_artist": "back number",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_721bf0f422",
+      "start_seconds": 5438,
+      "end_seconds": 5673,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "DISCOTHEQUE [#2]",
+      "title_canonical": "DISCOTHEQUE",
+      "original_artist": "水樹奈々 / Mizuki Nana",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [],
+  "clips": [],
+  "source_batch_id": "FJjYRZBabJ8",
+  "source_generated_at": "2026-12-22T20:19:32Z"
+}

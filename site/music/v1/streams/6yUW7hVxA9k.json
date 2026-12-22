@@ -1,0 +1,127 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "6yUW7hVxA9k",
+  "channel_id": "UCMGfV7TVTmHhEErVJg1oHBQ",
+  "channel_name": "Hiodoshi Ao",
+  "group": "DEV_IS",
+  "member_status": "graduated",
+  "title": "【スペシャルゲスト】青くんわかりて選手権【火威青一周年記念 】#hololiveDEV_IS #ReGLOSS",
+  "published_at": "2024-09-11T10:00:35.000Z",
+  "duration_seconds": 5291,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "holodex",
+  "participants": [
+    "火威青"
+  ],
+  "stream_summary_zh_tw": "火威青 的音樂直播「【スペシャルゲスト】青くんわかりて選手権【火威青一周年記念 】#hololiveDEV_IS #ReGLOSS」，共收錄 2 首曲目。",
+  "track_count": 2,
+  "playable_track_count": 2,
+  "talk_chapter_count": 0,
+  "clip_count": 5,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_a60f25e5e5",
+      "start_seconds": 2366,
+      "end_seconds": 2534,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Bling-Bang-Bang-Born",
+      "title_canonical": "Bling-Bang-Bang-Born",
+      "original_artist": "Creepy Nuts",
+      "singers": [
+        "火威青"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_b5eb521cac",
+      "start_seconds": 2577,
+      "end_seconds": 2808,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "フィーリングラデーション / feelingradation",
+      "title_canonical": "フィーリングラデーション / feelingradation",
+      "original_artist": "ReGLOSS",
+      "singers": [
+        "火威青"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [],
+  "clips": [
+    {
+      "clip_video_id": "3kdZdCqr-IE",
+      "title": "【青君的多元宇宙】在這麼多青君裡,到底誰才是最了解青君的青君呢?【Hololive中文】(火威青)",
+      "channel_name": "羽月的行動烤肉攤",
+      "published_at": null,
+      "duration_seconds": 872,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "EY9tC9dWkVw",
+      "title": "ReGLOSS脱退を考えていた\"らでんちゃん\"。衝撃告白の裏側を話します【ホロライブ/儒烏風亭らでん/火威青/ReGLOSS/切り抜き】",
+      "channel_name": "儒烏風亭らでんの楽屋(毎日切り抜き)",
+      "published_at": null,
+      "duration_seconds": 1040,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "i1WNleKk5qc",
+      "title": "【9月11日】ホロライブ草コメントランキング TOP10 Hololive funny moments ※ネタバレあり",
+      "channel_name": "ホロライブの草コメ",
+      "published_at": null,
+      "duration_seconds": 611,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "lwYW0eFVC5s",
+      "title": "ReGLOSS永遠都會是5個人!在螺鈿最想放棄辭掉的時候,是青君盡了最大的努力把螺鈿拉回來了【火威青】【ReGLOSS】【【Hololive中文】【Vtuber精華】",
+      "channel_name": "社畜加班中",
+      "published_at": null,
+      "duration_seconds": 165,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ujGdNIrTpv0",
+      "title": "Ao Kun Was So Glad She Stopped Raden From Quitting Hololive【Hololive】",
+      "channel_name": "Hololive Addict",
+      "published_at": null,
+      "duration_seconds": 157,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "6yUW7hVxA9k",
+  "source_generated_at": "2026-12-22T20:19:32Z"
+}

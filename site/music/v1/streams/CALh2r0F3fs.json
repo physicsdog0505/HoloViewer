@@ -1,0 +1,182 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "CALh2r0F3fs",
+  "channel_id": "UCp6993wxpyDPHUpavwDFqgg",
+  "channel_name": "Tokino Sora",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【再現できるか!?】わたしの理想のデート~告知もあるよ~【#ときのそら生放送】",
+  "published_at": "2022-11-08T12:01:22.000Z",
+  "duration_seconds": 5817,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "holodex",
+  "participants": [
+    "ときのそら"
+  ],
+  "stream_summary_zh_tw": "ときのそら 的音樂直播「【再現できるか!?】わたしの理想のデート~告知もあるよ~【#ときのそら生放送】」，共收錄 3 首曲目。",
+  "track_count": 3,
+  "playable_track_count": 3,
+  "talk_chapter_count": 0,
+  "clip_count": 8,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_fd7a8cb0d9",
+      "start_seconds": 4914,
+      "end_seconds": 5084,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "エレクトリカル・サーフィン / Electrical Surfing",
+      "title_canonical": "エレクトリカル・サーフィン / Electrical Surfing",
+      "original_artist": "ときのそら",
+      "singers": [
+        "ときのそら"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_e9550592d2",
+      "start_seconds": 5101,
+      "end_seconds": 5374,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ユメゾラ☆ファンファーレ / Yumezora Fanfare",
+      "title_canonical": "ユメゾラ☆ファンファーレ / Yumezora Fanfare",
+      "original_artist": "ときのそら",
+      "singers": [
+        "ときのそら"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_1124532d74",
+      "start_seconds": 5405,
+      "end_seconds": 5610,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ポラリスソラリス / PolarisSoraris",
+      "title_canonical": "ポラリスソラリス / PolarisSoraris",
+      "original_artist": "ときのそら",
+      "singers": [
+        "ときのそら"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [],
+  "clips": [
+    {
+      "clip_video_id": "De8NhGC5fKE",
+      "title": "Sora chan wants her I love you",
+      "channel_name": "Imca Ch.櫻井 イムカ",
+      "published_at": null,
+      "duration_seconds": 153,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "JTnYsllOjOk",
+      "title": "처음이자 마지막이었던 소라의 바다에서의 추억 ㅋㅋㅋㅋㅋㅋ",
+      "channel_name": "홀로스터딩",
+      "published_at": null,
+      "duration_seconds": 118,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "LbScKuaWYLc",
+      "title": "【時乃空】新機能搭載~與空媽一起度過一場理想中的約會吧❤!!(๑╹ᆺ╹)【Hololive/ホロライブ/ときのそら】 | 渣翻譯Vtuber",
+      "channel_name": "R.P.S. Channel",
+      "published_at": null,
+      "duration_seconds": 197,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "RDHgS1fhkYE",
+      "title": "【11/8】ホロライブの昨日の見所まとめてみました【博衣こより・桃鈴ねね・常闇トワ・大空スバル・白上フブキ・兎田ぺこら・ときのそら・獅白ぼたん・博衣こより・紫咲シオン/ホロライブ切り抜き】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 1239,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "SQU4rBl6Wfc",
+      "title": "【2022年11月】ホロライブ爆笑シーンまとめ【2022年11月1日〜11月30日/ホロライブ切り抜き】",
+      "channel_name": "ホロライブ速報【切り抜きch】",
+      "published_at": null,
+      "duration_seconds": 3162,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "WQGs9D7AeKc",
+      "title": "理想のデートのはずがツッコミだらけの超おもしろ配信になってしまうそらちゃん【ホロライブ切り抜き】",
+      "channel_name": "ホロライブ切り抜き【Marine Times】",
+      "published_at": null,
+      "duration_seconds": 260,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "XwObP551KSk",
+      "title": "Sora chan tried to ask what do female adventures wear",
+      "channel_name": "Imca Ch.櫻井 イムカ",
+      "published_at": null,
+      "duration_seconds": 42,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "aNYbjTVQgHw",
+      "title": "[Vtuber精華]開播不到一分鐘就主動下播的空媽,其實只是為了和觀眾一起體驗完美約會啦(【Hololive中文】(時乃空/ときのそら)",
+      "channel_name": "羽月的行動烤肉攤",
+      "published_at": null,
+      "duration_seconds": 231,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "CALh2r0F3fs",
+  "source_generated_at": "2026-12-22T20:19:32Z"
+}

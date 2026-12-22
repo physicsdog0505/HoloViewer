@@ -1,0 +1,136 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "OaUf00UG6sQ",
+  "channel_id": "UCdn5BQ06XqgXoAxIhbqw5Rg",
+  "channel_name": "Shirakami Fubuki",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【#白上フブキ生誕2026】お誕生日のカウントダウンをする【ホロライブ/白上フブキ】",
+  "published_at": "2026-10-04T14:49:28.000Z",
+  "duration_seconds": 2138,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "holodex",
+  "participants": [
+    "白上フブキ"
+  ],
+  "stream_summary_zh_tw": "白上フブキ 的音樂直播「【#白上フブキ生誕2026】お誕生日のカウントダウンをする【ホロライブ/白上フブキ】」，共收錄 5 首曲目。",
+  "track_count": 5,
+  "playable_track_count": 5,
+  "talk_chapter_count": 0,
+  "clip_count": 2,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_387397cce2",
+      "start_seconds": 241,
+      "end_seconds": 485,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Plasmagic Seasons!",
+      "title_canonical": "Plasmagic Seasons!",
+      "original_artist": "夜空メル, アキ・ローゼンタール, 赤井はあと, 白上フブキ & 夏色まつり / Yozora Mel, Aki Rosenthal, Akai Haato, Shirakami Fubuki & Natsuiro Matsuri",
+      "singers": [
+        "白上フブキ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_304a4e6732",
+      "start_seconds": 726,
+      "end_seconds": 992,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Ridin' on Dreams",
+      "title_canonical": "Ridin' on Dreams",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "白上フブキ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_6ee5270162",
+      "start_seconds": 1246,
+      "end_seconds": 1417,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "KONKON Beats",
+      "title_canonical": "KONKON Beats",
+      "original_artist": "白上フブキ / Shirakami Fubuki",
+      "singers": [
+        "白上フブキ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_3d50b58980",
+      "start_seconds": 1644,
+      "end_seconds": 1856,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "KINGWORLD",
+      "title_canonical": "KINGWORLD",
+      "original_artist": "白上フブキ / Shirakami Fubuki",
+      "singers": [
+        "白上フブキ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_8092b4e982",
+      "start_seconds": 1858,
+      "end_seconds": 2110,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "僕らの星座 / Bokuranoseiza",
+      "title_canonical": "僕らの星座 / Bokuranoseiza",
+      "original_artist": "白上フブキ / Shirakami Fubuki",
+      "singers": [
+        "白上フブキ"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [],
+  "clips": [
+    {
+      "clip_video_id": "JJkHV6g5dqk",
+      "title": "白上吹雪來倒數2026的生日啦!好狐淺談生日的願景以及目標【hololive中文字幕精華】",
+      "channel_name": "えりっくEric",
+      "published_at": null,
+      "duration_seconds": 276,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "i7Lw6kIB0ao",
+      "title": "Fubuki Holds a 2026 Birthday Countdown and Talks about Her Future Goals",
+      "channel_name": "Mizumi ch",
+      "published_at": null,
+      "duration_seconds": 170,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "OaUf00UG6sQ",
+  "source_generated_at": "2026-12-22T20:19:32Z"
+}

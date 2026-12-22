@@ -1,0 +1,200 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "qFK00nopb1Y",
+  "channel_id": "UC727SQYUvx5pDDGQpTICNWg",
+  "channel_name": "Anya Melfissa",
+  "group": "ID",
+  "member_status": "active",
+  "title": "【BIRTHDAY 2021】Let's Party! 誕生日パーティーだあああああぁぁあああ!!【hololive Indonesia 2nd Generation】",
+  "published_at": "2021-03-12T12:00:51.000Z",
+  "duration_seconds": 4503,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "holodex",
+  "participants": [
+    "Anya Melfissa",
+    "hololive Indonesia"
+  ],
+  "stream_summary_zh_tw": "Anya Melfissa 的音樂直播「【BIRTHDAY 2021】Let's Party! 誕生日パーティーだあああああぁぁあああ!!【hololive Indonesia 2nd Generation】」，共收錄 6 首曲目。",
+  "track_count": 6,
+  "playable_track_count": 6,
+  "talk_chapter_count": 0,
+  "clip_count": 5,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_c09abe256a",
+      "start_seconds": 525,
+      "end_seconds": 796,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "I beg you",
+      "title_canonical": "I beg you",
+      "original_artist": "Aimer",
+      "singers": [
+        "Anya Melfissa",
+        "hololive Indonesia"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "yXREe9zJSXM",
+          "title": "Anya sings \"I Beg You\" by Aimer",
+          "channel_name": "Rickchama ch.",
+          "published_at": null,
+          "duration_seconds": 273,
+          "source_start_seconds": 525,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_7964bc445b",
+      "start_seconds": 1028,
+      "end_seconds": 1354,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Pretender",
+      "title_canonical": "Pretender",
+      "original_artist": "Official髭男dism - Official Hige Dandism",
+      "singers": [
+        "Anya Melfissa",
+        "hololive Indonesia"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "9k4jyiUZWCI",
+          "title": "Anya sings \"Pretender\" by Official髭男dism",
+          "channel_name": "Rickchama ch.",
+          "published_at": null,
+          "duration_seconds": 325,
+          "source_start_seconds": 1028,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_983d985c09",
+      "start_seconds": 1749,
+      "end_seconds": 1985,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "daze (feat. Maria)",
+      "title_canonical": "daze (feat. Maria)",
+      "original_artist": "じん",
+      "singers": [
+        "Anya Melfissa",
+        "hololive Indonesia"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_8a5617e7ec",
+      "start_seconds": 2440,
+      "end_seconds": 2647,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "愛を伝えたいだとか / Ai wo Tsutaetai da toka",
+      "title_canonical": "愛を伝えたいだとか / Ai wo Tsutaetai da toka",
+      "original_artist": "あいみょん  / Aimyon",
+      "singers": [
+        "Anya Melfissa",
+        "hololive Indonesia"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_6308a1f515",
+      "start_seconds": 2985,
+      "end_seconds": 3176,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "丸ノ内サディスティック / Marunouchi Sadistic (Neetskills Remix)",
+      "title_canonical": "丸ノ内サディスティック / Marunouchi Sadistic (Neetskills Remix)",
+      "original_artist": "椎名林檎",
+      "singers": [
+        "Anya Melfissa",
+        "hololive Indonesia"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_983d985c09",
+      "start_seconds": 4106,
+      "end_seconds": 4342,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "daze (feat. Maria)",
+      "title_canonical": "daze (feat. Maria)",
+      "original_artist": "じん",
+      "singers": [
+        "Anya Melfissa",
+        "hololive Indonesia"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [],
+  "clips": [
+    {
+      "clip_video_id": "Dnm_TGKT_TQ",
+      "title": "Anya sings \"Ai wo Tsutaetaida Toka\" by Aimyon",
+      "channel_name": "Rickchama ch.",
+      "published_at": null,
+      "duration_seconds": 234,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "cnePlLbOSXo",
+      "title": "Anya sings \"daze\" by Jin ft. MARiA from GARNiDELiA",
+      "channel_name": "Rickchama ch.",
+      "published_at": null,
+      "duration_seconds": 234,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "wOtt_Cq_e2Y",
+      "title": "Anya sings \"Marunouchi Sadistic\" by Sheena Ringo",
+      "channel_name": "Rickchama ch.",
+      "published_at": null,
+      "duration_seconds": 211,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "qFK00nopb1Y",
+  "source_generated_at": "2026-12-22T20:19:32Z"
+}

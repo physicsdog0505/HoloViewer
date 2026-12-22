@@ -1,0 +1,236 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "6J3nveFtBws",
+  "channel_id": "UC3n5uGu18FoCy23ggWWp8tA",
+  "channel_name": "Nanashi Mumei",
+  "group": "EN",
+  "member_status": "graduated",
+  "title": "【3 YEAR ANNIVERSARY】Moomin' .. with a TWIST !!! #mumeiAnniversary",
+  "published_at": "2024-10-13T03:19:22.000Z",
+  "duration_seconds": 14062,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "holodex",
+  "participants": [
+    "Nanashi Mumei",
+    "Nerissa Ravencroft",
+    "Cecilia Immergreen",
+    "Koseki Bijou"
+  ],
+  "stream_summary_zh_tw": "Nanashi Mumei 的音樂直播「【3 YEAR ANNIVERSARY】Moomin' .. with a TWIST !!! #mumeiAnniversary」，共收錄 7 首曲目。",
+  "track_count": 7,
+  "playable_track_count": 7,
+  "talk_chapter_count": 0,
+  "clip_count": 6,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_827646a758",
+      "start_seconds": 1181,
+      "end_seconds": 1689,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "mumei (0.5x Speed)",
+      "title_canonical": "mumei (0.5x Speed)",
+      "original_artist": "Nanashi Mumei",
+      "singers": [
+        "Nanashi Mumei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_0c6ba5dc80",
+      "start_seconds": 2164,
+      "end_seconds": 2421,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "mumei (Rainy Day Autotune ver.)",
+      "title_canonical": "mumei (Rainy Day Autotune ver.)",
+      "original_artist": "Nanashi Mumei",
+      "singers": [
+        "Nanashi Mumei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_0f805ab83f",
+      "start_seconds": 2669,
+      "end_seconds": 2896,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "mumei (A New Start ver.)",
+      "title_canonical": "mumei (A New Start ver.)",
+      "original_artist": "Nanashi Mumei",
+      "singers": [
+        "Nanashi Mumei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_8fee0a9f92",
+      "start_seconds": 4422,
+      "end_seconds": 4679,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "mumei (ft. Nerissa, Cecilia & Bijou)",
+      "title_canonical": "mumei",
+      "original_artist": "Nanashi Mumei",
+      "singers": [
+        "Nanashi Mumei",
+        "Nerissa Ravencroft",
+        "Cecilia Immergreen",
+        "Koseki Bijou"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "4tdPEl2GBhI",
+          "title": "[ENG SUB/Hololive] Mumei absolutely cannot stand \"Debut Mumei\"",
+          "channel_name": "The Arrow 🎥 草 Clipper",
+          "published_at": null,
+          "duration_seconds": 376,
+          "source_start_seconds": 4422,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "XO9OE6IwjdI",
+          "title": "Mumei reacciona a su debut (Hololive español)",
+          "channel_name": "Holodosis",
+          "published_at": null,
+          "duration_seconds": 363,
+          "source_start_seconds": 4422,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "gWd2eUQEZns",
+          "title": "Mumei got blushed after Nerissa called her Baby Girl [Hololive EN]",
+          "channel_name": "Siel Ch.",
+          "published_at": null,
+          "duration_seconds": 120,
+          "source_start_seconds": 4422,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "v-7SQkht0bA",
+          "title": "Nerissa and Cecilia Come to Mumei Anniversary Stream At The Wrong Time",
+          "channel_name": "Perrino Ch.",
+          "published_at": null,
+          "duration_seconds": 253,
+          "source_start_seconds": 4422,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_2b7349db69",
+      "start_seconds": 5088,
+      "end_seconds": 5264,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "mumei (1.5x Speed)",
+      "title_canonical": "mumei (1.5x Speed)",
+      "original_artist": "Nanashi Mumei",
+      "singers": [
+        "Nanashi Mumei",
+        "Nerissa Ravencroft",
+        "Cecilia Immergreen",
+        "Koseki Bijou"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_a044049bc7",
+      "start_seconds": 5499,
+      "end_seconds": 5751,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "mumei (Marshmallow ver.)",
+      "title_canonical": "mumei (Marshmallow ver.)",
+      "original_artist": "Nanashi Mumei",
+      "singers": [
+        "Nanashi Mumei",
+        "Nerissa Ravencroft",
+        "Cecilia Immergreen",
+        "Koseki Bijou"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_81cb8c52e3",
+      "start_seconds": 6824,
+      "end_seconds": 7078,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "mumei (Xbox mic ver.)",
+      "title_canonical": "mumei (Xbox mic ver.)",
+      "original_artist": "Nanashi Mumei",
+      "singers": [
+        "Nanashi Mumei",
+        "Nerissa Ravencroft",
+        "Cecilia Immergreen",
+        "Koseki Bijou"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [],
+  "clips": [
+    {
+      "clip_video_id": "-G9eXW1i_5c",
+      "title": "42 Holomems Reacting to Their Own Debut Streams",
+      "channel_name": "hololive subs",
+      "published_at": null,
+      "duration_seconds": 3813,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "GhSvoxr1TZY",
+      "title": "자기는 맛난 칵테일 타먹고 무메이한텐 이상한거 추천하는 세실리아 ㅋㅋㅋ",
+      "channel_name": "뭄메이 물적분할",
+      "published_at": null,
+      "duration_seconds": 159,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "6J3nveFtBws",
+  "source_generated_at": "2026-12-22T20:19:32Z"
+}
