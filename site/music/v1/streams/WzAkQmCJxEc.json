@@ -1,0 +1,349 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "WzAkQmCJxEc",
+  "channel_id": "UC1opHUrw8rvnsadT-iGp7Cg",
+  "channel_name": "Minato Aqua",
+  "group": "JP",
+  "member_status": "graduated",
+  "title": "【歌枠】Singing|うたうよおおおお!!!【湊あくあ/ホロライブ】",
+  "published_at": "2020-11-20T12:01:24.000Z",
+  "duration_seconds": 6624,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "holodex",
+  "participants": [
+    "湊あくあ"
+  ],
+  "stream_summary_zh_tw": "湊あくあ 的音樂直播「【歌枠】Singing|うたうよおおおお!!!【湊あくあ/ホロライブ】」，共收錄 15 首曲目。",
+  "track_count": 15,
+  "playable_track_count": 15,
+  "talk_chapter_count": 0,
+  "clip_count": 6,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_9c2074d880",
+      "start_seconds": 271,
+      "end_seconds": 361,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "侵略ノススメ☆ / Shinryaku no Susume",
+      "title_canonical": "侵略ノススメ☆ / Shinryaku no Susume",
+      "original_artist": "ULTRA-PRISM",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_395684cc42",
+      "start_seconds": 660,
+      "end_seconds": 929,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "adrenaline!!!",
+      "title_canonical": "adrenaline!!!",
+      "original_artist": "TrySail",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_28bf92a703",
+      "start_seconds": 1064,
+      "end_seconds": 1318,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アイマイモコ / Aimaimoko",
+      "title_canonical": "アイマイモコ / Aimaimoko",
+      "original_artist": "水瀬いのり",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_e51e494640",
+      "start_seconds": 1482,
+      "end_seconds": 1776,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "This game",
+      "title_canonical": "This game",
+      "original_artist": "鈴木このみ",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "BdXfMJ1exsk",
+          "title": "【ノゲノラ】あくあちゃんが歌う\"This game\"がかっこいい!!【湊あくあ】",
+          "channel_name": "ホロライブ切り抜きSAI【Vtuber切り抜き】",
+          "published_at": null,
+          "duration_seconds": 266,
+          "source_start_seconds": 1482,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "Wqkm1U-F3uY",
+          "title": "This game(cover by 湊あくあ/ホロライブ)中文字幕",
+          "channel_name": "島灰",
+          "published_at": null,
+          "duration_seconds": 302,
+          "source_start_seconds": 1482,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_17cbbfd015",
+      "start_seconds": 1907,
+      "end_seconds": 2144,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "紅蓮華 / Gurenge",
+      "title_canonical": "紅蓮華 / Gurenge",
+      "original_artist": "LiSA",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_3f32c1f2be",
+      "start_seconds": 2345,
+      "end_seconds": 2555,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ADAMAS",
+      "title_canonical": "ADAMAS",
+      "original_artist": "LiSA",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_b03d95f58f",
+      "start_seconds": 2737,
+      "end_seconds": 3004,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ANIMA",
+      "title_canonical": "ANIMA",
+      "original_artist": "ReoNa",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_027731bd3b",
+      "start_seconds": 3215,
+      "end_seconds": 3458,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "oath sign",
+      "title_canonical": "oath sign",
+      "original_artist": "LiSA",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_0a94bab151",
+      "start_seconds": 3588,
+      "end_seconds": 3824,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "恋は渾沌の隷也 / Koi wa Chaos no Shimobe nari",
+      "title_canonical": "恋は渾沌の隷也 / Koi wa Chaos no Shimobe nari",
+      "original_artist": "後ろから這いより隊G",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_8ab12dfa1d",
+      "start_seconds": 3948,
+      "end_seconds": 4165,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ウラオモテ・フォーチュン / Uraomote Fortune",
+      "title_canonical": "ウラオモテ・フォーチュン / Uraomote Fortune",
+      "original_artist": "佐倉千代(CV:小澤亜李)",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_4b8830e2fa",
+      "start_seconds": 4289,
+      "end_seconds": 4559,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ぴゅあぴゅあはーと / Pure Pure Heart",
+      "title_canonical": "ぴゅあぴゅあはーと / Pure Pure Heart",
+      "original_artist": "放課後ティータイム",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_eef64bdfb0",
+      "start_seconds": 4715,
+      "end_seconds": 4962,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "花ハ踊レヤいろはにほ / Hana wa Odore ya Irohaniho",
+      "title_canonical": "花ハ踊レヤいろはにほ / Hana wa Odore ya Irohaniho",
+      "original_artist": "チーム\"ハナヤマタ\"",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_b8d6717d66",
+      "start_seconds": 5095,
+      "end_seconds": 5338,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "花に亡霊 / Ghost In A Flower",
+      "title_canonical": "花に亡霊 / Ghost In A Flower",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_a69b40ce8a",
+      "start_seconds": 5471,
+      "end_seconds": 5736,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "炎 / homura",
+      "title_canonical": "炎 / homura",
+      "original_artist": "LiSA",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_e9f0e49b58",
+      "start_seconds": 6040,
+      "end_seconds": 6361,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "The Everlasting Guilty Crown",
+      "title_canonical": "The Everlasting Guilty Crown",
+      "original_artist": "EGOIST",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [],
+  "clips": [
+    {
+      "clip_video_id": "6V0ygkeCXdw",
+      "title": "【ホロメンとあの頃に戻れる】懐メロシリーズ・Part8〈10年・11年〉",
+      "channel_name": "ホロライブゲーマーズ【切り抜き】",
+      "published_at": null,
+      "duration_seconds": 9710,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "7-rYyJaCiXU",
+      "title": "【放送事故】那個夸和團長就是遜啦【湊阿庫婭/白銀諾艾爾】",
+      "channel_name": "izu ru",
+      "published_at": null,
+      "duration_seconds": 201,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "FNEkLufN970",
+      "title": "かんじがよめないあくあちゃんのためにきりぬきどうがつくたよ こたえはこめんとらんにゆうしきしゃがかいてくれるとおもうからあんしんして こんしゅうもいそがしいとおもうけどがんばてね えいえいおー",
+      "channel_name": "切り抜きすぎて",
+      "published_at": null,
+      "duration_seconds": 60,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "bYBRKOi2Bo8",
+      "title": "【ホロライブ】チーターNPC相手に完全勝利する湊あくあ【切り抜き/21Survival+】",
+      "channel_name": "ホロライブ切り抜き隊",
+      "published_at": null,
+      "duration_seconds": 696,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "WzAkQmCJxEc",
+  "source_generated_at": "2026-12-22T01:32:12Z"
+}

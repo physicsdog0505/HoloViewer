@@ -1,0 +1,422 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "rY4giBtbtlo",
+  "channel_id": "UC1opHUrw8rvnsadT-iGp7Cg",
+  "channel_name": "Minato Aqua",
+  "group": "JP",
+  "member_status": "graduated",
+  "title": "うたああああああああああああ【湊あくあ/ホロライブ】",
+  "published_at": "2021-08-15T12:03:38.000Z",
+  "duration_seconds": 6204,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "holodex",
+  "participants": [
+    "湊あくあ"
+  ],
+  "stream_summary_zh_tw": "湊あくあ 的音樂直播「うたああああああああああああ【湊あくあ/ホロライブ】」，共收錄 13 首曲目。",
+  "track_count": 13,
+  "playable_track_count": 13,
+  "talk_chapter_count": 0,
+  "clip_count": 14,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_a6693bab94",
+      "start_seconds": 700,
+      "end_seconds": 918,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "チューリングラブ / Turing Love",
+      "title_canonical": "チューリングラブ / Turing Love",
+      "original_artist": "ナナヲアカリ",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_37f9304669",
+      "start_seconds": 1028,
+      "end_seconds": 1269,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夢をかなえてドラえもん / Yume wo Kanaete Doraemon",
+      "title_canonical": "夢をかなえてドラえもん / Yume wo Kanaete Doraemon",
+      "original_artist": "mao",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_18b65bf973",
+      "start_seconds": 1402,
+      "end_seconds": 1677,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "風になる / Kaze ni Naru",
+      "title_canonical": "風になる / Kaze ni Naru",
+      "original_artist": "つじあやの",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_796b330dd6",
+      "start_seconds": 1769,
+      "end_seconds": 1976,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "CHE.R.RY",
+      "title_canonical": "CHE.R.RY",
+      "original_artist": "YUI",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_06efb2f1a3",
+      "start_seconds": 2069,
+      "end_seconds": 2352,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "打上花火 / Uchiage Hanabi",
+      "title_canonical": "打上花火 / Uchiage Hanabi",
+      "original_artist": "DAOKO×米津玄師",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_1b0f3c26e8",
+      "start_seconds": 2455,
+      "end_seconds": 2704,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "同担☆拒否 / Doutan☆Kyohi",
+      "title_canonical": "同担☆拒否 / Doutan☆Kyohi",
+      "original_artist": "HoneyWorks",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_0f0cf83be5",
+      "start_seconds": 2822,
+      "end_seconds": 3138,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "世界は恋に落ちている / Sekai wa Koi ni Ochiteiru",
+      "title_canonical": "世界は恋に落ちている / Sekai wa Koi ni Ochiteiru",
+      "original_artist": "CHiCO with HoneyWorks",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_7929d3db79",
+      "start_seconds": 3336,
+      "end_seconds": 3551,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ゆめゆめ / Yumeyume",
+      "title_canonical": "ゆめゆめ / Yumeyume",
+      "original_artist": "DECO*27",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_5815ac902d",
+      "start_seconds": 3637,
+      "end_seconds": 3741,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Cry Baby",
+      "title_canonical": "Cry Baby",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "Av7e-W-hpXY",
+          "title": "Noel Mad, Akirose vs Piglin, Aqua Tokyo Revengers OP, Miko Elite Drive, Reine and Nene Anjing Laut",
+          "channel_name": "subartapov",
+          "published_at": null,
+          "duration_seconds": 293,
+          "source_start_seconds": 3637,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "oB9dMjSY7KQ",
+          "title": "Aqua sings two verses of Cry Baby in one sentence 【Hololive/ENG Sub】",
+          "channel_name": "Hololive are Idols [TL]",
+          "published_at": null,
+          "duration_seconds": 80,
+          "source_start_seconds": 3637,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_e9fb1804e7",
+      "start_seconds": 3781,
+      "end_seconds": 3878,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Cry Baby (2)",
+      "title_canonical": "Cry Baby (2)",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_e26e72195f",
+      "start_seconds": 3963,
+      "end_seconds": 4207,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "あの夢をなぞって / Ano Yume wo Nazotte",
+      "title_canonical": "あの夢をなぞって / Ano Yume wo Nazotte",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_075aacd931",
+      "start_seconds": 4518,
+      "end_seconds": 4713,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "つまりはいつもくじけない! / Tsumari Wa Itsumo Kujikenai!",
+      "title_canonical": "つまりはいつもくじけない! / Tsumari Wa Itsumo Kujikenai!",
+      "original_artist": "NEGI☆U",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_4b03df1e45",
+      "start_seconds": 4899,
+      "end_seconds": 5146,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "海想列車 / Kaisou Ressha",
+      "title_canonical": "海想列車 / Kaisou Ressha",
+      "original_artist": "湊あくあ",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "PsINm6z4v40",
+          "title": "Kaisou Ressha - Minato Aqua / 海想列車 - 湊あくあ【Hololive/ENG Sub】",
+          "channel_name": "Hololive are Idols [TL]",
+          "published_at": null,
+          "duration_seconds": 277,
+          "source_start_seconds": 4899,
+          "attach_type": "track",
+          "track_index": 13,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "Ywqjso7zuFM",
+          "title": "胸ぐらを掴んで離さないあくあちゃん【湊あくあ/ホロライブ】",
+          "channel_name": "あてぃしの!【切り抜きちゃんねる】",
+          "published_at": null,
+          "duration_seconds": 142,
+          "source_start_seconds": 4899,
+          "attach_type": "track",
+          "track_index": 13,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "kZQ0kiKU9ic",
+          "title": "【8/15】ホロライブの昨日の見所まとめてみました【さくらみこ・白銀ノエル・兎田ぺこら・大空スバル・紫咲シオン・湊あくあ・星街すいせい・宝鐘マリン・尾丸ポルカ・猫又おかゆ/ホロライブ切り抜き】",
+          "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+          "published_at": null,
+          "duration_seconds": 746,
+          "source_start_seconds": 4899,
+          "attach_type": "track",
+          "track_index": 13,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    }
+  ],
+  "talk_chapters": [],
+  "clips": [
+    {
+      "clip_video_id": "G9WFp8EPeQg",
+      "title": "Ollie first time hearing Kaisou Ressha from Aqua 【Hololive/ENG Sub】",
+      "channel_name": "Hololive are Idols [TL]",
+      "published_at": null,
+      "duration_seconds": 250,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Gh87NNUMm38",
+      "title": "minato aqua  nyan にゃん",
+      "channel_name": "akarineko kari 明かり猫 佳里",
+      "published_at": null,
+      "duration_seconds": 21,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "HxLB7RjT5-I",
+      "title": "Hololive Animation Compilation in 2022!!【Eng sub】",
+      "channel_name": "Tripl3 [EN sub]",
+      "published_at": null,
+      "duration_seconds": 2316,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "PPskLmWMCkk",
+      "title": "胸ぐらを掴まれ続けるあくたん 他2本🪓🌙",
+      "channel_name": "とりぷる / Tripl3",
+      "published_at": null,
+      "duration_seconds": 63,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "TrUz3ZD5dQM",
+      "title": "【手描き】ホロライブ手描き総集編!!②【とりぷる/Hololive/切り抜き】",
+      "channel_name": "とりぷる / Tripl3",
+      "published_at": null,
+      "duration_seconds": 2316,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "YLDrWvxr3rk",
+      "title": "【コメ付き】ホロライブ手描きまとめ②【とりぷる/ホロライブ切り抜き】",
+      "channel_name": "とりぷる / Tripl3",
+      "published_at": null,
+      "duration_seconds": 633,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "kx4PwUXALew",
+      "title": "【8月第3週】今週のホロライブセンシティブまとめ【2021年8月15日(日)〜8月21日(土)】",
+      "channel_name": "Vつべの助かる切り抜き",
+      "published_at": null,
+      "duration_seconds": 875,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "qduDhc1GmZU",
+      "title": "\"Small today too\" And two others🌙⚓ [Animated Hololive/Eng sub][Suisei/Shion/Aqua]",
+      "channel_name": "Tripl3 [EN sub]",
+      "published_at": null,
+      "duration_seconds": 63,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "unLszoDruJc",
+      "title": "Aqua sang the ED of Jahy-sama, chat said she sang as good as the original singer 【Hololive/ENG Sub】",
+      "channel_name": "Hololive are Idols [TL]",
+      "published_at": null,
+      "duration_seconds": 98,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "rY4giBtbtlo",
+  "source_generated_at": "2026-12-22T01:32:07Z"
+}

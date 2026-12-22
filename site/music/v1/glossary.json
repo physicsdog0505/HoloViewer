@@ -1,7 +1,7 @@
 {
   "schema_version": "holodocchi.music.glossary.v1",
-  "generated_at": "2026-12-22T01:30:36Z",
-  "song_count": 7605,
+  "generated_at": "2026-12-22T01:32:39Z",
+  "song_count": 7664,
   "songs": {
     "song_0016f34e66": {
       "song_id": "song_0016f34e66",
@@ -189,7 +189,7 @@
       ],
       "performance_count": 20,
       "first_seen_at": "2026-12-13T14:50:16Z",
-      "updated_at": "2026-12-22T01:30:36Z"
+      "updated_at": "2026-12-22T01:32:39Z"
     },
     "song_004746b587": {
       "song_id": "song_004746b587",
@@ -1017,6 +1017,19 @@
       "first_seen_at": "2026-12-14T12:06:29Z",
       "updated_at": "2026-12-14T12:06:29Z"
     },
+    "song_01c56d6d31": {
+      "song_id": "song_01c56d6d31",
+      "canonical_key": "春擬きharumodoki||やなぎなぎ",
+      "title_canonical": "春擬き / Harumodoki",
+      "original_artist": "やなぎなぎ",
+      "aliases": [
+        "春擬き / Harumodoki",
+        "やなぎなぎ"
+      ],
+      "performance_count": 1,
+      "first_seen_at": "2026-12-22T01:32:35Z",
+      "updated_at": "2026-12-22T01:32:35Z"
+    },
     "song_01ccf8dd1d": {
       "song_id": "song_01ccf8dd1d",
       "canonical_key": "ハローハロー||superfly",
@@ -1206,7 +1219,7 @@
       ],
       "performance_count": 97,
       "first_seen_at": "2026-12-13T14:50:16Z",
-      "updated_at": "2026-12-22T01:30:36Z"
+      "updated_at": "2026-12-22T01:32:39Z"
     },
     "song_020b08e5e1": {
       "song_id": "song_020b08e5e1",
@@ -1415,7 +1428,7 @@
         "オース・サイン",
         "oath sign - LiSA"
       ],
-      "performance_count": 19,
+      "performance_count": 20,
       "first_seen_at": "2026-12-14T01:48:35Z",
       "updated_at": "2026-12-14T12:06:29Z"
     },
@@ -2234,7 +2247,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-22T01:30:36Z"
+      "updated_at": "2026-12-22T01:32:39Z"
     },
     "song_03f9e54932": {
       "song_id": "song_03f9e54932",
@@ -2319,7 +2332,7 @@
       ],
       "performance_count": 34,
       "first_seen_at": "2026-12-13T18:28:35Z",
-      "updated_at": "2026-12-22T01:30:36Z"
+      "updated_at": "2026-12-22T01:32:39Z"
     },
     "song_042cf4ad1d": {
       "song_id": "song_042cf4ad1d",
@@ -2407,7 +2420,7 @@
       ],
       "performance_count": 56,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-22T01:30:36Z"
+      "updated_at": "2026-12-22T01:32:39Z"
     },
     "song_043c7a4059": {
       "song_id": "song_043c7a4059",
@@ -3202,7 +3215,7 @@
       ],
       "performance_count": 25,
       "first_seen_at": "2026-12-13T14:34:54Z",
-      "updated_at": "2026-12-22T01:30:36Z"
+      "updated_at": "2026-12-22T01:32:39Z"
     },
     "song_058fef3a1d": {
       "song_id": "song_058fef3a1d",
@@ -4069,7 +4082,7 @@
       ],
       "performance_count": 4,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-22T01:30:36Z"
+      "updated_at": "2026-12-22T01:32:39Z"
     },
     "song_06eb8b31ce": {
       "song_id": "song_06eb8b31ce",
@@ -4089,6 +4102,19 @@
       "performance_count": 4,
       "first_seen_at": "2026-12-14T01:48:35Z",
       "updated_at": "2026-12-14T12:06:29Z"
+    },
+    "song_06efb2f1a3": {
+      "song_id": "song_06efb2f1a3",
+      "canonical_key": "打上花火uchiagehanabi||daoko×米津玄師",
+      "title_canonical": "打上花火 / Uchiage Hanabi",
+      "original_artist": "DAOKO×米津玄師",
+      "aliases": [
+        "打上花火 / Uchiage Hanabi",
+        "DAOKO×米津玄師"
+      ],
+      "performance_count": 1,
+      "first_seen_at": "2026-12-22T01:32:35Z",
+      "updated_at": "2026-12-22T01:32:35Z"
     },
     "song_06f037a625": {
       "song_id": "song_06f037a625",
@@ -4369,6 +4395,19 @@
       "performance_count": 6,
       "first_seen_at": "2026-12-14T12:06:29Z",
       "updated_at": "2026-12-14T12:06:29Z"
+    },
+    "song_075aacd931": {
+      "song_id": "song_075aacd931",
+      "canonical_key": "つまりはいつもくじけないtsumariwaitsumokujikenai||negi☆u",
+      "title_canonical": "つまりはいつもくじけない! / Tsumari Wa Itsumo Kujikenai!",
+      "original_artist": "NEGI☆U",
+      "aliases": [
+        "つまりはいつもくじけない! / Tsumari Wa Itsumo Kujikenai!",
+        "NEGI☆U"
+      ],
+      "performance_count": 1,
+      "first_seen_at": "2026-12-22T01:32:35Z",
+      "updated_at": "2026-12-22T01:32:35Z"
     },
     "song_076ca32f54": {
       "song_id": "song_076ca32f54",
@@ -5838,6 +5877,19 @@
       "first_seen_at": "2026-12-14T05:33:30Z",
       "updated_at": "2026-12-14T12:06:29Z"
     },
+    "song_0a94bab151": {
+      "song_id": "song_0a94bab151",
+      "canonical_key": "恋は渾沌の隷也koiwachaosnoshimobenari||後ろから這いより隊g",
+      "title_canonical": "恋は渾沌の隷也 / Koi wa Chaos no Shimobe nari",
+      "original_artist": "後ろから這いより隊G",
+      "aliases": [
+        "恋は渾沌の隷也 / Koi wa Chaos no Shimobe nari",
+        "後ろから這いより隊G"
+      ],
+      "performance_count": 1,
+      "first_seen_at": "2026-12-22T01:32:35Z",
+      "updated_at": "2026-12-22T01:32:35Z"
+    },
     "song_0aa2d9598f": {
       "song_id": "song_0aa2d9598f",
       "canonical_key": "theloneliestgirl||naibrxx&celeinaann",
@@ -6596,7 +6648,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-22T01:30:36Z"
+      "updated_at": "2026-12-22T01:32:39Z"
     },
     "song_0c504e6fed": {
       "song_id": "song_0c504e6fed",
@@ -7143,7 +7195,7 @@
       ],
       "performance_count": 26,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-22T01:30:36Z"
+      "updated_at": "2026-12-22T01:32:39Z"
     },
     "song_0d543d9fe6": {
       "song_id": "song_0d543d9fe6",
@@ -7798,6 +7850,19 @@
       "performance_count": 9,
       "first_seen_at": "2026-12-13T18:28:13Z",
       "updated_at": "2026-12-14T12:06:29Z"
+    },
+    "song_0f0cf83be5": {
+      "song_id": "song_0f0cf83be5",
+      "canonical_key": "世界は恋に落ちているsekaiwakoiniochiteiru||chicowithhoneyworks",
+      "title_canonical": "世界は恋に落ちている / Sekai wa Koi ni Ochiteiru",
+      "original_artist": "CHiCO with HoneyWorks",
+      "aliases": [
+        "世界は恋に落ちている / Sekai wa Koi ni Ochiteiru",
+        "CHiCO with HoneyWorks"
+      ],
+      "performance_count": 2,
+      "first_seen_at": "2026-12-22T01:32:35Z",
+      "updated_at": "2026-12-22T01:32:35Z"
     },
     "song_0f0fa9f991": {
       "song_id": "song_0f0fa9f991",
@@ -8461,6 +8526,18 @@
       "performance_count": 3,
       "first_seen_at": "2026-12-13T18:28:35Z",
       "updated_at": "2026-12-14T01:48:35Z"
+    },
+    "song_105c9bd1ce": {
+      "song_id": "song_105c9bd1ce",
+      "canonical_key": "06秒針を噛むずっと真夜中でいいのに||",
+      "title_canonical": "06.秒針を噛む/ずっと真夜中でいいのに。",
+      "original_artist": null,
+      "aliases": [
+        "06.秒針を噛む/ずっと真夜中でいいのに。"
+      ],
+      "performance_count": 1,
+      "first_seen_at": "2026-12-22T01:32:35Z",
+      "updated_at": "2026-12-22T01:32:35Z"
     },
     "song_105fbc0aaa": {
       "song_id": "song_105fbc0aaa",
@@ -10055,7 +10132,7 @@
       ],
       "performance_count": 26,
       "first_seen_at": "2026-12-13T18:28:35Z",
-      "updated_at": "2026-12-22T01:30:36Z"
+      "updated_at": "2026-12-22T01:32:39Z"
     },
     "song_133ed9c3e1": {
       "song_id": "song_133ed9c3e1",
@@ -10131,7 +10208,7 @@
       ],
       "performance_count": 50,
       "first_seen_at": "2026-12-13T14:50:16Z",
-      "updated_at": "2026-12-22T01:30:36Z"
+      "updated_at": "2026-12-22T01:32:39Z"
     },
     "song_1352c04018": {
       "song_id": "song_1352c04018",
@@ -10389,7 +10466,7 @@
       ],
       "performance_count": 4,
       "first_seen_at": "2026-12-14T05:33:30Z",
-      "updated_at": "2026-12-22T01:30:36Z"
+      "updated_at": "2026-12-22T01:32:39Z"
     },
     "song_1425ab445e": {
       "song_id": "song_1425ab445e",
@@ -10827,7 +10904,7 @@
       ],
       "performance_count": 18,
       "first_seen_at": "2026-12-14T05:33:30Z",
-      "updated_at": "2026-12-22T01:30:36Z"
+      "updated_at": "2026-12-22T01:32:39Z"
     },
     "song_14e2455062": {
       "song_id": "song_14e2455062",
@@ -10957,6 +11034,19 @@
       "first_seen_at": "2026-12-14T12:06:29Z",
       "updated_at": "2026-12-14T12:06:29Z"
     },
+    "song_1522eba51e": {
+      "song_id": "song_1522eba51e",
+      "canonical_key": "ドライフラワーdryflower||優里",
+      "title_canonical": "ドライフラワー / Dry Flower",
+      "original_artist": "優里",
+      "aliases": [
+        "ドライフラワー / Dry Flower",
+        "優里"
+      ],
+      "performance_count": 1,
+      "first_seen_at": "2026-12-22T01:32:35Z",
+      "updated_at": "2026-12-22T01:32:35Z"
+    },
     "song_1525c30e73": {
       "song_id": "song_1525c30e73",
       "canonical_key": "未来島||moricalliope",
@@ -11028,6 +11118,19 @@
       "performance_count": 1,
       "first_seen_at": "2026-12-14T12:06:29Z",
       "updated_at": "2026-12-14T12:06:29Z"
+    },
+    "song_154c50eff9": {
+      "song_id": "song_154c50eff9",
+      "canonical_key": "115万キロのフィルム115millionkilometerfilm||official髭男dism",
+      "title_canonical": "115万キロのフィルム / 115 Million Kilometer Film",
+      "original_artist": "Official髭男dism",
+      "aliases": [
+        "115万キロのフィルム / 115 Million Kilometer Film",
+        "Official髭男dism"
+      ],
+      "performance_count": 1,
+      "first_seen_at": "2026-12-22T01:32:35Z",
+      "updated_at": "2026-12-22T01:32:35Z"
     },
     "song_155181613d": {
       "song_id": "song_155181613d",
@@ -11736,7 +11839,7 @@
         "合唱曲 COSMOS",
         "ミマス"
       ],
-      "performance_count": 4,
+      "performance_count": 5,
       "first_seen_at": "2026-12-14T05:33:30Z",
       "updated_at": "2026-12-14T12:06:29Z"
     },
@@ -12402,6 +12505,19 @@
       "first_seen_at": "2026-12-14T12:06:29Z",
       "updated_at": "2026-12-14T13:24:51Z"
     },
+    "song_17cbbfd015": {
+      "song_id": "song_17cbbfd015",
+      "canonical_key": "紅蓮華gurenge||lisa",
+      "title_canonical": "紅蓮華 / Gurenge",
+      "original_artist": "LiSA",
+      "aliases": [
+        "紅蓮華 / Gurenge",
+        "LiSA"
+      ],
+      "performance_count": 1,
+      "first_seen_at": "2026-12-22T01:32:35Z",
+      "updated_at": "2026-12-22T01:32:35Z"
+    },
     "song_17d08b70c9": {
       "song_id": "song_17d08b70c9",
       "canonical_key": "打ち上げ花火||daoko×米津玄師",
@@ -12836,7 +12952,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-13T18:28:35Z",
-      "updated_at": "2026-12-22T01:30:36Z"
+      "updated_at": "2026-12-22T01:32:39Z"
     },
     "song_18b372b01b": {
       "song_id": "song_18b372b01b",
@@ -12851,6 +12967,19 @@
       "performance_count": 1,
       "first_seen_at": "2026-12-14T12:06:29Z",
       "updated_at": "2026-12-14T12:06:29Z"
+    },
+    "song_18b65bf973": {
+      "song_id": "song_18b65bf973",
+      "canonical_key": "風になるkazeninaru||つじあやの",
+      "title_canonical": "風になる / Kaze ni Naru",
+      "original_artist": "つじあやの",
+      "aliases": [
+        "風になる / Kaze ni Naru",
+        "つじあやの"
+      ],
+      "performance_count": 1,
+      "first_seen_at": "2026-12-22T01:32:35Z",
+      "updated_at": "2026-12-22T01:32:35Z"
     },
     "song_18c01bc199": {
       "song_id": "song_18c01bc199",
@@ -12935,6 +13064,18 @@
       "performance_count": 1,
       "first_seen_at": "2026-12-13T14:50:16Z",
       "updated_at": "2026-12-13T14:50:16Z"
+    },
+    "song_18ed68303f": {
+      "song_id": "song_18ed68303f",
+      "canonical_key": "02ダダダダ天使ナナヲアカリ||",
+      "title_canonical": "02.ダダダダ天使/ナナヲアカリ",
+      "original_artist": null,
+      "aliases": [
+        "02.ダダダダ天使/ナナヲアカリ"
+      ],
+      "performance_count": 1,
+      "first_seen_at": "2026-12-22T01:32:35Z",
+      "updated_at": "2026-12-22T01:32:35Z"
     },
     "song_18f3b6699a": {
       "song_id": "song_18f3b6699a",
@@ -13548,6 +13689,18 @@
       "first_seen_at": "2026-12-14T05:33:30Z",
       "updated_at": "2026-12-14T12:06:29Z"
     },
+    "song_1a4b371091": {
+      "song_id": "song_1a4b371091",
+      "canonical_key": "05オリオンをなぞるunisonsquaregarden||",
+      "title_canonical": "05.オリオンをなぞる/UNISON SQUARE GARDEN",
+      "original_artist": null,
+      "aliases": [
+        "05.オリオンをなぞる/UNISON SQUARE GARDEN"
+      ],
+      "performance_count": 1,
+      "first_seen_at": "2026-12-22T01:32:35Z",
+      "updated_at": "2026-12-22T01:32:35Z"
+    },
     "song_1a4c9a89ae": {
       "song_id": "song_1a4c9a89ae",
       "canonical_key": "おどりゃんせ||ユリイカノン",
@@ -13765,7 +13918,7 @@
       ],
       "performance_count": 104,
       "first_seen_at": "2026-12-13T14:50:16Z",
-      "updated_at": "2026-12-22T01:30:36Z"
+      "updated_at": "2026-12-22T01:32:39Z"
     },
     "song_1acab5c8a7": {
       "song_id": "song_1acab5c8a7",
@@ -13887,6 +14040,19 @@
       "first_seen_at": "2026-12-14T12:06:29Z",
       "updated_at": "2026-12-14T12:06:29Z"
     },
+    "song_1b0f3c26e8": {
+      "song_id": "song_1b0f3c26e8",
+      "canonical_key": "同担☆拒否doutan☆kyohi||honeyworks",
+      "title_canonical": "同担☆拒否 / Doutan☆Kyohi",
+      "original_artist": "HoneyWorks",
+      "aliases": [
+        "同担☆拒否 / Doutan☆Kyohi",
+        "HoneyWorks"
+      ],
+      "performance_count": 1,
+      "first_seen_at": "2026-12-22T01:32:35Z",
+      "updated_at": "2026-12-22T01:32:35Z"
+    },
     "song_1b0f955bce": {
       "song_id": "song_1b0f955bce",
       "canonical_key": "死神||米津玄師",
@@ -13986,7 +14152,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-22T01:30:36Z"
+      "updated_at": "2026-12-22T01:32:39Z"
     },
     "song_1b3a724374": {
       "song_id": "song_1b3a724374",
@@ -14500,7 +14666,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-22T01:30:36Z"
+      "updated_at": "2026-12-22T01:32:39Z"
     },
     "song_1c615fcb2b": {
       "song_id": "song_1c615fcb2b",
@@ -15577,6 +15743,19 @@
       "performance_count": 39,
       "first_seen_at": "2026-12-13T18:28:13Z",
       "updated_at": "2026-12-14T12:06:29Z"
+    },
+    "song_1e9840c59a": {
+      "song_id": "song_1e9840c59a",
+      "canonical_key": "シルヴプレジデントsilvouspresident||p丸様",
+      "title_canonical": "シル・ヴ・プレジデント / S’il Vous President",
+      "original_artist": "P丸様。",
+      "aliases": [
+        "シル・ヴ・プレジデント / S’il Vous President",
+        "P丸様。"
+      ],
+      "performance_count": 1,
+      "first_seen_at": "2026-12-22T01:32:35Z",
+      "updated_at": "2026-12-22T01:32:35Z"
     },
     "song_1e9d5f9fef": {
       "song_id": "song_1e9d5f9fef",
@@ -20940,6 +21119,19 @@
       "first_seen_at": "2026-12-14T12:06:29Z",
       "updated_at": "2026-12-14T12:06:29Z"
     },
+    "song_28bf92a703": {
+      "song_id": "song_28bf92a703",
+      "canonical_key": "アイマイモコaimaimoko||水瀬いのり",
+      "title_canonical": "アイマイモコ / Aimaimoko",
+      "original_artist": "水瀬いのり",
+      "aliases": [
+        "アイマイモコ / Aimaimoko",
+        "水瀬いのり"
+      ],
+      "performance_count": 1,
+      "first_seen_at": "2026-12-22T01:32:35Z",
+      "updated_at": "2026-12-22T01:32:35Z"
+    },
     "song_28c6ae1da1": {
       "song_id": "song_28c6ae1da1",
       "canonical_key": "roundzero〜bladebrave||相川七瀬",
@@ -22136,7 +22328,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T05:33:30Z",
-      "updated_at": "2026-12-22T01:30:36Z"
+      "updated_at": "2026-12-22T01:32:39Z"
     },
     "song_2b5dc0c225": {
       "song_id": "song_2b5dc0c225",
@@ -22553,6 +22745,19 @@
       "first_seen_at": "2026-12-14T12:06:29Z",
       "updated_at": "2026-12-14T12:06:29Z"
     },
+    "song_2c273232ee": {
+      "song_id": "song_2c273232ee",
+      "canonical_key": "バラライカbalalaika||月島きらり",
+      "title_canonical": "バラライカ / Balalaika",
+      "original_artist": "月島きらり",
+      "aliases": [
+        "バラライカ / Balalaika",
+        "月島きらり"
+      ],
+      "performance_count": 1,
+      "first_seen_at": "2026-12-22T01:32:35Z",
+      "updated_at": "2026-12-22T01:32:35Z"
+    },
     "song_2c295218e0": {
       "song_id": "song_2c295218e0",
       "canonical_key": "会いたくて||ado",
@@ -22693,7 +22898,7 @@
       ],
       "performance_count": 53,
       "first_seen_at": "2026-12-13T14:50:16Z",
-      "updated_at": "2026-12-22T01:30:36Z"
+      "updated_at": "2026-12-22T01:32:39Z"
     },
     "song_2c50072e79": {
       "song_id": "song_2c50072e79",
@@ -22891,6 +23096,19 @@
       "performance_count": 6,
       "first_seen_at": "2026-12-14T01:48:35Z",
       "updated_at": "2026-12-14T12:06:29Z"
+    },
+    "song_2ce5e23b8e": {
+      "song_id": "song_2ce5e23b8e",
+      "canonical_key": "#あくあ色ぱれっとaquairopalette||湊あくあ",
+      "title_canonical": "#あくあ色ぱれっと / Aqua Iro Palette",
+      "original_artist": "湊あくあ",
+      "aliases": [
+        "#あくあ色ぱれっと / Aqua Iro Palette",
+        "湊あくあ"
+      ],
+      "performance_count": 2,
+      "first_seen_at": "2026-12-22T01:32:35Z",
+      "updated_at": "2026-12-22T01:32:35Z"
     },
     "song_2cebc9f470": {
       "song_id": "song_2cebc9f470",
@@ -24286,7 +24504,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-13T18:28:35Z",
-      "updated_at": "2026-12-22T01:30:36Z"
+      "updated_at": "2026-12-22T01:32:39Z"
     },
     "song_300709181a": {
       "song_id": "song_300709181a",
@@ -24680,6 +24898,19 @@
       "performance_count": 2,
       "first_seen_at": "2026-12-14T12:06:29Z",
       "updated_at": "2026-12-14T12:06:29Z"
+    },
+    "song_3092c1065a": {
+      "song_id": "song_3092c1065a",
+      "canonical_key": "夜に駆けるyorunikakeru||yoasobi",
+      "title_canonical": "夜に駆ける / Yoru ni Kakeru",
+      "original_artist": "YOASOBI",
+      "aliases": [
+        "夜に駆ける / Yoru ni Kakeru",
+        "YOASOBI"
+      ],
+      "performance_count": 1,
+      "first_seen_at": "2026-12-22T01:32:35Z",
+      "updated_at": "2026-12-22T01:32:35Z"
     },
     "song_30a1982a37": {
       "song_id": "song_30a1982a37",
@@ -25261,6 +25492,19 @@
       "performance_count": 1,
       "first_seen_at": "2026-12-14T05:33:30Z",
       "updated_at": "2026-12-20T01:31:11Z"
+    },
+    "song_31b1f38cd9": {
+      "song_id": "song_31b1f38cd9",
+      "canonical_key": "カブトムシkabutomushi||aiko",
+      "title_canonical": "カブトムシ / Kabutomushi",
+      "original_artist": "aiko",
+      "aliases": [
+        "カブトムシ / Kabutomushi",
+        "aiko"
+      ],
+      "performance_count": 1,
+      "first_seen_at": "2026-12-22T01:32:35Z",
+      "updated_at": "2026-12-22T01:32:35Z"
     },
     "song_31c2fe63ef": {
       "song_id": "song_31c2fe63ef",
@@ -26245,6 +26489,19 @@
       "performance_count": 1,
       "first_seen_at": "2026-12-13T19:13:52Z",
       "updated_at": "2026-12-13T19:13:52Z"
+    },
+    "song_33ba6bfab7": {
+      "song_id": "song_33ba6bfab7",
+      "canonical_key": "優しさの理由yasashisanoriyuu||choucho",
+      "title_canonical": "優しさの理由 / Yasashisa no Riyuu",
+      "original_artist": "ChouCho",
+      "aliases": [
+        "優しさの理由 / Yasashisa no Riyuu",
+        "ChouCho"
+      ],
+      "performance_count": 1,
+      "first_seen_at": "2026-12-22T01:32:35Z",
+      "updated_at": "2026-12-22T01:32:35Z"
     },
     "song_33c49799c1": {
       "song_id": "song_33c49799c1",
@@ -27369,6 +27626,19 @@
       "first_seen_at": "2026-12-13T14:50:16Z",
       "updated_at": "2026-12-20T01:31:11Z"
     },
+    "song_364f6ccc05": {
+      "song_id": "song_364f6ccc05",
+      "canonical_key": "ファンサfansa||honeyworks",
+      "title_canonical": "ファンサ / Fansa",
+      "original_artist": "HoneyWorks",
+      "aliases": [
+        "ファンサ / Fansa",
+        "HoneyWorks"
+      ],
+      "performance_count": 1,
+      "first_seen_at": "2026-12-22T01:32:35Z",
+      "updated_at": "2026-12-22T01:32:35Z"
+    },
     "song_36616dbde2": {
       "song_id": "song_36616dbde2",
       "canonical_key": "likelikelike||らっぷびとfeat桃井はるこ",
@@ -28223,6 +28493,19 @@
       "first_seen_at": "2026-12-13T18:28:13Z",
       "updated_at": "2026-12-14T12:06:29Z"
     },
+    "song_37f9304669": {
+      "song_id": "song_37f9304669",
+      "canonical_key": "夢をかなえてドラえもんyumewokanaetedoraemon||mao",
+      "title_canonical": "夢をかなえてドラえもん / Yume wo Kanaete Doraemon",
+      "original_artist": "mao",
+      "aliases": [
+        "夢をかなえてドラえもん / Yume wo Kanaete Doraemon",
+        "mao"
+      ],
+      "performance_count": 1,
+      "first_seen_at": "2026-12-22T01:32:35Z",
+      "updated_at": "2026-12-22T01:32:35Z"
+    },
     "song_37fc277f0a": {
       "song_id": "song_37fc277f0a",
       "canonical_key": "overlap||kimeru",
@@ -28836,7 +29119,7 @@
         "エロマンガ先生 ED",
         "adrenaline!!"
       ],
-      "performance_count": 18,
+      "performance_count": 20,
       "first_seen_at": "2026-12-13T18:28:13Z",
       "updated_at": "2026-12-14T12:06:29Z"
     },
@@ -29674,7 +29957,7 @@
       ],
       "performance_count": 11,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-22T01:30:36Z"
+      "updated_at": "2026-12-22T01:32:39Z"
     },
     "song_3b489e91df": {
       "song_id": "song_3b489e91df",
@@ -30867,7 +31150,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T05:33:30Z",
-      "updated_at": "2026-12-22T01:30:36Z"
+      "updated_at": "2026-12-22T01:32:39Z"
     },
     "song_3d87e835d0": {
       "song_id": "song_3d87e835d0",
@@ -31780,7 +32063,7 @@
         "アダマス",
         "刀劍神域 Alicization"
       ],
-      "performance_count": 2,
+      "performance_count": 3,
       "first_seen_at": "2026-12-14T12:06:29Z",
       "updated_at": "2026-12-14T12:06:29Z"
     },
@@ -31989,7 +32272,7 @@
       ],
       "performance_count": 4,
       "first_seen_at": "2026-12-13T18:28:35Z",
-      "updated_at": "2026-12-22T01:30:36Z"
+      "updated_at": "2026-12-22T01:32:39Z"
     },
     "song_3fa81ebcb0": {
       "song_id": "song_3fa81ebcb0",
@@ -33069,7 +33352,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T05:33:30Z",
-      "updated_at": "2026-12-22T01:30:36Z"
+      "updated_at": "2026-12-22T01:32:39Z"
     },
     "song_41c996683a": {
       "song_id": "song_41c996683a",
@@ -33242,7 +33525,7 @@
       ],
       "performance_count": 13,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-22T01:30:36Z"
+      "updated_at": "2026-12-22T01:32:39Z"
     },
     "song_421919bdc0": {
       "song_id": "song_421919bdc0",
@@ -33306,7 +33589,7 @@
       ],
       "performance_count": 6,
       "first_seen_at": "2026-12-13T14:50:16Z",
-      "updated_at": "2026-12-22T01:30:36Z"
+      "updated_at": "2026-12-22T01:32:39Z"
     },
     "song_4228a0eb8a": {
       "song_id": "song_4228a0eb8a",
@@ -33750,6 +34033,19 @@
       "performance_count": 1,
       "first_seen_at": "2026-12-13T18:28:13Z",
       "updated_at": "2026-12-13T18:28:13Z"
+    },
+    "song_42e0f6d027": {
+      "song_id": "song_42e0f6d027",
+      "canonical_key": "今好きになるimasukininaru||honeyworksfeat瀬戸口雛cv麻倉もも",
+      "title_canonical": "今好きになる。 / Ima Suki Ni Naru",
+      "original_artist": "HoneyWorks feat. 瀬戸口雛 (CV:麻倉もも)",
+      "aliases": [
+        "今好きになる。 / Ima Suki Ni Naru",
+        "HoneyWorks feat. 瀬戸口雛 (CV:麻倉もも)"
+      ],
+      "performance_count": 1,
+      "first_seen_at": "2026-12-22T01:32:35Z",
+      "updated_at": "2026-12-22T01:32:35Z"
     },
     "song_42e7f8ef5b": {
       "song_id": "song_42e7f8ef5b",
@@ -34722,7 +35018,7 @@
       ],
       "performance_count": 14,
       "first_seen_at": "2026-12-13T18:28:35Z",
-      "updated_at": "2026-12-22T01:30:36Z"
+      "updated_at": "2026-12-22T01:32:39Z"
     },
     "song_451d86e8ce": {
       "song_id": "song_451d86e8ce",
@@ -35002,7 +35298,7 @@
       ],
       "performance_count": 21,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-22T01:30:36Z"
+      "updated_at": "2026-12-22T01:32:39Z"
     },
     "song_45975784d8": {
       "song_id": "song_45975784d8",
@@ -35295,7 +35591,7 @@
       ],
       "performance_count": 13,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-22T01:30:36Z"
+      "updated_at": "2026-12-22T01:32:39Z"
     },
     "song_461b47b87d": {
       "song_id": "song_461b47b87d",
@@ -35364,7 +35660,7 @@
       ],
       "performance_count": 2,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-22T01:30:36Z"
+      "updated_at": "2026-12-22T01:32:39Z"
     },
     "song_4647cf69cb": {
       "song_id": "song_4647cf69cb",
@@ -38114,6 +38410,19 @@
       "first_seen_at": "2026-12-14T01:48:35Z",
       "updated_at": "2026-12-14T01:48:35Z"
     },
+    "song_4b03df1e45": {
+      "song_id": "song_4b03df1e45",
+      "canonical_key": "海想列車kaisouressha||湊あくあ",
+      "title_canonical": "海想列車 / Kaisou Ressha",
+      "original_artist": "湊あくあ",
+      "aliases": [
+        "海想列車 / Kaisou Ressha",
+        "湊あくあ"
+      ],
+      "performance_count": 1,
+      "first_seen_at": "2026-12-22T01:32:35Z",
+      "updated_at": "2026-12-22T01:32:35Z"
+    },
     "song_4b08e86322": {
       "song_id": "song_4b08e86322",
       "canonical_key": "suspect||hololiveidolprojectロボ子さんアキローゼンタール百鬼あやめ",
@@ -38540,6 +38849,19 @@
       "performance_count": 1,
       "first_seen_at": "2026-12-14T12:06:29Z",
       "updated_at": "2026-12-14T12:06:29Z"
+    },
+    "song_4b8830e2fa": {
+      "song_id": "song_4b8830e2fa",
+      "canonical_key": "ぴゅあぴゅあはーとpurepureheart||放課後ティータイム",
+      "title_canonical": "ぴゅあぴゅあはーと / Pure Pure Heart",
+      "original_artist": "放課後ティータイム",
+      "aliases": [
+        "ぴゅあぴゅあはーと / Pure Pure Heart",
+        "放課後ティータイム"
+      ],
+      "performance_count": 1,
+      "first_seen_at": "2026-12-22T01:32:35Z",
+      "updated_at": "2026-12-22T01:32:35Z"
     },
     "song_4b89a5b430": {
       "song_id": "song_4b89a5b430",
@@ -39047,7 +39369,7 @@
       ],
       "performance_count": 11,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-22T01:30:36Z"
+      "updated_at": "2026-12-22T01:32:39Z"
     },
     "song_4c7f2bd47b": {
       "song_id": "song_4c7f2bd47b",
@@ -40185,7 +40507,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-22T01:30:36Z"
+      "updated_at": "2026-12-22T01:32:39Z"
     },
     "song_4e3e46f784": {
       "song_id": "song_4e3e46f784",
@@ -41916,7 +42238,7 @@
       ],
       "performance_count": 7,
       "first_seen_at": "2026-12-13T19:13:52Z",
-      "updated_at": "2026-12-22T01:30:36Z"
+      "updated_at": "2026-12-22T01:32:39Z"
     },
     "song_5208350b5f": {
       "song_id": "song_5208350b5f",
@@ -41972,6 +42294,19 @@
       "performance_count": 1,
       "first_seen_at": "2026-12-13T18:28:13Z",
       "updated_at": "2026-12-13T18:28:13Z"
+    },
+    "song_520bb1fd39": {
+      "song_id": "song_520bb1fd39",
+      "canonical_key": "たばこtabako||コレサワ",
+      "title_canonical": "たばこ / Tabako",
+      "original_artist": "コレサワ",
+      "aliases": [
+        "たばこ / Tabako",
+        "コレサワ"
+      ],
+      "performance_count": 1,
+      "first_seen_at": "2026-12-22T01:32:35Z",
+      "updated_at": "2026-12-22T01:32:35Z"
     },
     "song_5211767096": {
       "song_id": "song_5211767096",
@@ -43164,6 +43499,19 @@
       "first_seen_at": "2026-12-14T12:06:29Z",
       "updated_at": "2026-12-14T12:06:29Z"
     },
+    "song_540efa384e": {
+      "song_id": "song_540efa384e",
+      "canonical_key": "怪物monster||yoasobi",
+      "title_canonical": "怪物 / Monster",
+      "original_artist": "YOASOBI",
+      "aliases": [
+        "怪物 / Monster",
+        "YOASOBI"
+      ],
+      "performance_count": 1,
+      "first_seen_at": "2026-12-22T01:32:35Z",
+      "updated_at": "2026-12-22T01:32:35Z"
+    },
     "song_54112e6f35": {
       "song_id": "song_54112e6f35",
       "canonical_key": "みんなだいすき||buono",
@@ -44160,7 +44508,7 @@
       ],
       "performance_count": 120,
       "first_seen_at": "2026-12-13T14:34:54Z",
-      "updated_at": "2026-12-22T01:30:36Z"
+      "updated_at": "2026-12-22T01:32:39Z"
     },
     "song_56285f51ec": {
       "song_id": "song_56285f51ec",
@@ -44538,7 +44886,7 @@
       ],
       "performance_count": 20,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-22T01:30:36Z"
+      "updated_at": "2026-12-22T01:32:39Z"
     },
     "song_56b937b1b8": {
       "song_id": "song_56b937b1b8",
@@ -44739,7 +45087,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-22T01:30:36Z"
+      "updated_at": "2026-12-22T01:32:39Z"
     },
     "song_57001e50a9": {
       "song_id": "song_57001e50a9",
@@ -45025,7 +45373,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-22T01:30:36Z"
+      "updated_at": "2026-12-22T01:32:39Z"
     },
     "song_576e9ed57e": {
       "song_id": "song_576e9ed57e",
@@ -45314,7 +45662,7 @@
         "Cry Baby (OFFICIAL HIGE DANDISM)",
         "OFFICIAL HIGE DANDISM"
       ],
-      "performance_count": 43,
+      "performance_count": 44,
       "first_seen_at": "2026-12-13T18:28:13Z",
       "updated_at": "2026-12-14T12:06:29Z"
     },
@@ -46113,7 +46461,7 @@
         "【Together/あきよしふみえ】",
         "寶可夢 鑽石&珍珠"
       ],
-      "performance_count": 17,
+      "performance_count": 18,
       "first_seen_at": "2026-12-13T18:28:13Z",
       "updated_at": "2026-12-14T12:06:29Z"
     },
@@ -47526,7 +47874,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-22T01:30:36Z"
+      "updated_at": "2026-12-22T01:32:39Z"
     },
     "song_5cfb223abe": {
       "song_id": "song_5cfb223abe",
@@ -47761,7 +48109,7 @@
       ],
       "performance_count": 16,
       "first_seen_at": "2026-12-13T19:13:52Z",
-      "updated_at": "2026-12-22T01:30:36Z"
+      "updated_at": "2026-12-22T01:32:39Z"
     },
     "song_5d94df6300": {
       "song_id": "song_5d94df6300",
@@ -51478,6 +51826,19 @@
       "first_seen_at": "2026-12-14T01:48:35Z",
       "updated_at": "2026-12-14T12:06:29Z"
     },
+    "song_6506cf8d21": {
+      "song_id": "song_6506cf8d21",
+      "canonical_key": "クリスマスソングchristmassong||backnumber",
+      "title_canonical": "クリスマスソング / Christmas Song",
+      "original_artist": "back number",
+      "aliases": [
+        "クリスマスソング / Christmas Song",
+        "back number"
+      ],
+      "performance_count": 1,
+      "first_seen_at": "2026-12-22T01:32:35Z",
+      "updated_at": "2026-12-22T01:32:35Z"
+    },
     "song_65081aad94": {
       "song_id": "song_65081aad94",
       "canonical_key": "ノンデリシャス||猫又おかゆ",
@@ -51949,7 +52310,7 @@
       ],
       "performance_count": 8,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-22T01:30:36Z"
+      "updated_at": "2026-12-22T01:32:39Z"
     },
     "song_660b704a5a": {
       "song_id": "song_660b704a5a",
@@ -52360,6 +52721,19 @@
       "performance_count": 1,
       "first_seen_at": "2026-12-13T18:28:13Z",
       "updated_at": "2026-12-13T18:28:13Z"
+    },
+    "song_66db615d58": {
+      "song_id": "song_66db615d58",
+      "canonical_key": "金曜日のおはようkinyoubinoohayouanotherstory||honeyworksfeat成海聖奈cv雨宮天",
+      "title_canonical": "金曜日のおはよう / Kinyoubi no Ohayou -another story-",
+      "original_artist": "HoneyWorks feat. 成海聖奈 (CV:雨宮天)",
+      "aliases": [
+        "金曜日のおはよう / Kinyoubi no Ohayou -another story-",
+        "HoneyWorks feat. 成海聖奈 (CV:雨宮天)"
+      ],
+      "performance_count": 1,
+      "first_seen_at": "2026-12-22T01:32:35Z",
+      "updated_at": "2026-12-22T01:32:35Z"
     },
     "song_66e06805bc": {
       "song_id": "song_66e06805bc",
@@ -54195,6 +54569,18 @@
       "first_seen_at": "2026-12-13T14:50:16Z",
       "updated_at": "2026-12-14T13:24:51Z"
     },
+    "song_6a3eaaeee3": {
+      "song_id": "song_6a3eaaeee3",
+      "canonical_key": "04カタオモイaimer||",
+      "title_canonical": "04.カタオモイ/Aimer",
+      "original_artist": null,
+      "aliases": [
+        "04.カタオモイ/Aimer"
+      ],
+      "performance_count": 1,
+      "first_seen_at": "2026-12-22T01:32:35Z",
+      "updated_at": "2026-12-22T01:32:35Z"
+    },
     "song_6a45f209e8": {
       "song_id": "song_6a45f209e8",
       "canonical_key": "サインはb||b小町",
@@ -54366,7 +54752,7 @@
       ],
       "performance_count": 3,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-22T01:30:36Z"
+      "updated_at": "2026-12-22T01:32:39Z"
     },
     "song_6a8488b7b0": {
       "song_id": "song_6a8488b7b0",
@@ -55201,6 +55587,19 @@
       "first_seen_at": "2026-12-14T12:06:29Z",
       "updated_at": "2026-12-14T12:06:29Z"
     },
+    "song_6c06c52169": {
+      "song_id": "song_6c06c52169",
+      "canonical_key": "ヒロイン育成計画heroineikuseikeikaku||chicowithhoneyworks",
+      "title_canonical": "ヒロイン育成計画 / Heroine ikusei keikaku",
+      "original_artist": "CHiCO with HoneyWorks",
+      "aliases": [
+        "ヒロイン育成計画 / Heroine ikusei keikaku",
+        "CHiCO with HoneyWorks"
+      ],
+      "performance_count": 1,
+      "first_seen_at": "2026-12-22T01:32:35Z",
+      "updated_at": "2026-12-22T01:32:35Z"
+    },
     "song_6c0fc6763e": {
       "song_id": "song_6c0fc6763e",
       "canonical_key": "mythortreat||hololiveenglishmyth",
@@ -55872,7 +56271,7 @@
       ],
       "performance_count": 67,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-22T01:30:36Z"
+      "updated_at": "2026-12-22T01:32:39Z"
     },
     "song_6d8309e6cb": {
       "song_id": "song_6d8309e6cb",
@@ -55978,6 +56377,19 @@
       "performance_count": 2,
       "first_seen_at": "2026-12-14T05:33:30Z",
       "updated_at": "2026-12-14T13:24:51Z"
+    },
+    "song_6db1dadf02": {
+      "song_id": "song_6db1dadf02",
+      "canonical_key": "ぼなぺてぃーと♡sbonappetits||ブレンドa",
+      "title_canonical": "ぼなぺてぃーと♡Ｓ / Bon Appetit S",
+      "original_artist": "ブレンド・A",
+      "aliases": [
+        "ぼなぺてぃーと♡S / Bon Appetit S",
+        "ブレンド・A"
+      ],
+      "performance_count": 1,
+      "first_seen_at": "2026-12-22T01:32:35Z",
+      "updated_at": "2026-12-22T01:32:35Z"
     },
     "song_6dbcc0d8a0": {
       "song_id": "song_6dbcc0d8a0",
@@ -57695,7 +58107,7 @@
       ],
       "performance_count": 9,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-22T01:30:36Z"
+      "updated_at": "2026-12-22T01:32:39Z"
     },
     "song_70bc258a67": {
       "song_id": "song_70bc258a67",
@@ -58226,6 +58638,19 @@
       "first_seen_at": "2026-12-14T12:06:29Z",
       "updated_at": "2026-12-14T12:06:29Z"
     },
+    "song_71f1a2991b": {
+      "song_id": "song_71f1a2991b",
+      "canonical_key": "君の知らない物語kiminoshiranaimonogatari||supercell",
+      "title_canonical": "君の知らない物語 / Kimi no Shiranai Monogatari",
+      "original_artist": "supercell",
+      "aliases": [
+        "君の知らない物語 / Kimi no Shiranai Monogatari",
+        "supercell"
+      ],
+      "performance_count": 1,
+      "first_seen_at": "2026-12-22T01:32:35Z",
+      "updated_at": "2026-12-22T01:32:35Z"
+    },
     "song_71f603b3af": {
       "song_id": "song_71f603b3af",
       "canonical_key": "秘密||東京事変",
@@ -58435,7 +58860,7 @@
       ],
       "performance_count": 33,
       "first_seen_at": "2026-12-13T14:34:54Z",
-      "updated_at": "2026-12-22T01:30:36Z"
+      "updated_at": "2026-12-22T01:32:39Z"
     },
     "song_721f9b2850": {
       "song_id": "song_721f9b2850",
@@ -58625,7 +59050,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-22T01:30:36Z"
+      "updated_at": "2026-12-22T01:32:39Z"
     },
     "song_7288deccf7": {
       "song_id": "song_7288deccf7",
@@ -59160,7 +59585,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-22T01:30:36Z"
+      "updated_at": "2026-12-22T01:32:39Z"
     },
     "song_7373eedc4f": {
       "song_id": "song_7373eedc4f",
@@ -59897,7 +60322,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-22T01:30:36Z"
+      "updated_at": "2026-12-22T01:32:39Z"
     },
     "song_750a79265d": {
       "song_id": "song_750a79265d",
@@ -60263,7 +60688,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T05:33:30Z",
-      "updated_at": "2026-12-22T01:30:36Z"
+      "updated_at": "2026-12-22T01:32:39Z"
     },
     "song_75c9490da1": {
       "song_id": "song_75c9490da1",
@@ -62000,6 +62425,19 @@
       "first_seen_at": "2026-12-14T05:33:30Z",
       "updated_at": "2026-12-14T12:06:29Z"
     },
+    "song_78dfe6dca1": {
+      "song_id": "song_78dfe6dca1",
+      "canonical_key": "コネクトconnect||claris",
+      "title_canonical": "コネクト / Connect",
+      "original_artist": "ClariS",
+      "aliases": [
+        "コネクト / Connect",
+        "ClariS"
+      ],
+      "performance_count": 1,
+      "first_seen_at": "2026-12-22T01:32:35Z",
+      "updated_at": "2026-12-22T01:32:35Z"
+    },
     "song_78e89c08bc": {
       "song_id": "song_78e89c08bc",
       "canonical_key": "glassslipper||moricalliope",
@@ -62078,7 +62516,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T05:33:30Z",
-      "updated_at": "2026-12-22T01:30:36Z"
+      "updated_at": "2026-12-22T01:32:39Z"
     },
     "song_78f5373706": {
       "song_id": "song_78f5373706",
@@ -62159,6 +62597,19 @@
       "performance_count": 5,
       "first_seen_at": "2026-12-14T05:33:30Z",
       "updated_at": "2026-12-14T12:06:29Z"
+    },
+    "song_7929d3db79": {
+      "song_id": "song_7929d3db79",
+      "canonical_key": "ゆめゆめyumeyume||deco*27",
+      "title_canonical": "ゆめゆめ / Yumeyume",
+      "original_artist": "DECO*27",
+      "aliases": [
+        "ゆめゆめ / Yumeyume",
+        "DECO*27"
+      ],
+      "performance_count": 1,
+      "first_seen_at": "2026-12-22T01:32:35Z",
+      "updated_at": "2026-12-22T01:32:35Z"
     },
     "song_79316f8e0c": {
       "song_id": "song_79316f8e0c",
@@ -62371,7 +62822,7 @@
         "YUI CHE.R.RY",
         "5. CHE.R.RY (YUI)"
       ],
-      "performance_count": 45,
+      "performance_count": 46,
       "first_seen_at": "2026-12-13T18:28:13Z",
       "updated_at": "2026-12-14T12:06:29Z"
     },
@@ -62581,7 +63032,7 @@
       ],
       "performance_count": 125,
       "first_seen_at": "2026-12-13T14:34:54Z",
-      "updated_at": "2026-12-22T01:30:36Z"
+      "updated_at": "2026-12-22T01:32:39Z"
     },
     "song_79ea29a8e7": {
       "song_id": "song_79ea29a8e7",
@@ -63899,6 +64350,19 @@
       "performance_count": 1,
       "first_seen_at": "2026-12-14T12:06:29Z",
       "updated_at": "2026-12-14T12:06:29Z"
+    },
+    "song_7d452f4476": {
+      "song_id": "song_7d452f4476",
+      "canonical_key": "センパイsenpai||honeyworks&trysail",
+      "title_canonical": "センパイ。 / Senpai.",
+      "original_artist": "HoneyWorks & TrySail",
+      "aliases": [
+        "センパイ。 / Senpai.",
+        "HoneyWorks & TrySail"
+      ],
+      "performance_count": 1,
+      "first_seen_at": "2026-12-22T01:32:35Z",
+      "updated_at": "2026-12-22T01:32:35Z"
     },
     "song_7d484d625f": {
       "song_id": "song_7d484d625f",
@@ -66999,6 +67463,19 @@
       "first_seen_at": "2026-12-14T12:06:29Z",
       "updated_at": "2026-12-14T12:06:29Z"
     },
+    "song_8293770a23": {
+      "song_id": "song_8293770a23",
+      "canonical_key": "奏かなでkanade||スキマスイッチ",
+      "title_canonical": "奏(かなで) / Kanade",
+      "original_artist": "スキマスイッチ",
+      "aliases": [
+        "奏(かなで) / Kanade",
+        "スキマスイッチ"
+      ],
+      "performance_count": 1,
+      "first_seen_at": "2026-12-22T01:32:35Z",
+      "updated_at": "2026-12-22T01:32:35Z"
+    },
     "song_8296e94cbb": {
       "song_id": "song_8296e94cbb",
       "canonical_key": "フライデーナイト||なとり",
@@ -68479,6 +68956,18 @@
       "first_seen_at": "2026-12-14T12:06:29Z",
       "updated_at": "2026-12-14T12:06:29Z"
     },
+    "song_8598b2890f": {
+      "song_id": "song_8598b2890f",
+      "canonical_key": "01夜に駆けるyoasobi||",
+      "title_canonical": "01.夜に駆ける/YOASOBI",
+      "original_artist": null,
+      "aliases": [
+        "01.夜に駆ける/YOASOBI"
+      ],
+      "performance_count": 1,
+      "first_seen_at": "2026-12-22T01:32:35Z",
+      "updated_at": "2026-12-22T01:32:35Z"
+    },
     "song_85adaac8df": {
       "song_id": "song_85adaac8df",
       "canonical_key": "空想フォレスト||じんfeatia",
@@ -69115,7 +69604,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-13T18:28:35Z",
-      "updated_at": "2026-12-22T01:30:36Z"
+      "updated_at": "2026-12-22T01:32:39Z"
     },
     "song_870ba1d6e2": {
       "song_id": "song_870ba1d6e2",
@@ -70278,7 +70767,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T05:33:30Z",
-      "updated_at": "2026-12-22T01:30:36Z"
+      "updated_at": "2026-12-22T01:32:39Z"
     },
     "song_8952bfe6dc": {
       "song_id": "song_8952bfe6dc",
@@ -71138,7 +71627,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-22T01:30:36Z"
+      "updated_at": "2026-12-22T01:32:39Z"
     },
     "song_8aa8656932": {
       "song_id": "song_8aa8656932",
@@ -71153,6 +71642,19 @@
       "performance_count": 1,
       "first_seen_at": "2026-12-14T12:06:29Z",
       "updated_at": "2026-12-14T12:06:29Z"
+    },
+    "song_8ab12dfa1d": {
+      "song_id": "song_8ab12dfa1d",
+      "canonical_key": "ウラオモテフォーチュンuraomotefortune||佐倉千代cv小澤亜李",
+      "title_canonical": "ウラオモテ・フォーチュン / Uraomote Fortune",
+      "original_artist": "佐倉千代(CV:小澤亜李)",
+      "aliases": [
+        "ウラオモテ・フォーチュン / Uraomote Fortune",
+        "佐倉千代(CV:小澤亜李)"
+      ],
+      "performance_count": 1,
+      "first_seen_at": "2026-12-22T01:32:35Z",
+      "updated_at": "2026-12-22T01:32:35Z"
     },
     "song_8ac7910db3": {
       "song_id": "song_8ac7910db3",
@@ -71545,7 +72047,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-22T01:30:36Z"
+      "updated_at": "2026-12-22T01:32:39Z"
     },
     "song_8bb8619c7f": {
       "song_id": "song_8bb8619c7f",
@@ -71678,7 +72180,7 @@
       ],
       "performance_count": 59,
       "first_seen_at": "2026-12-13T18:28:35Z",
-      "updated_at": "2026-12-22T01:30:36Z"
+      "updated_at": "2026-12-22T01:32:39Z"
     },
     "song_8c1d72a8bc": {
       "song_id": "song_8c1d72a8bc",
@@ -75811,7 +76313,7 @@
       ],
       "performance_count": 3,
       "first_seen_at": "2026-12-13T18:28:35Z",
-      "updated_at": "2026-12-22T01:30:36Z"
+      "updated_at": "2026-12-22T01:32:39Z"
     },
     "song_954eceed43": {
       "song_id": "song_954eceed43",
@@ -76352,7 +76854,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T05:33:30Z",
-      "updated_at": "2026-12-22T01:30:36Z"
+      "updated_at": "2026-12-22T01:32:39Z"
     },
     "song_9645eff9d4": {
       "song_id": "song_9645eff9d4",
@@ -76623,7 +77125,7 @@
       ],
       "performance_count": 21,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-22T01:30:36Z"
+      "updated_at": "2026-12-22T01:32:39Z"
     },
     "song_96a51fd5b9": {
       "song_id": "song_96a51fd5b9",
@@ -77560,6 +78062,19 @@
       "first_seen_at": "2026-12-14T12:06:29Z",
       "updated_at": "2026-12-14T12:06:29Z"
     },
+    "song_986c91b8e6": {
+      "song_id": "song_986c91b8e6",
+      "canonical_key": "ライオンlion||mayn&中島愛",
+      "title_canonical": "ライオン / Lion",
+      "original_artist": "May'n & 中島愛",
+      "aliases": [
+        "ライオン / Lion",
+        "May'n & 中島愛"
+      ],
+      "performance_count": 1,
+      "first_seen_at": "2026-12-22T01:32:35Z",
+      "updated_at": "2026-12-22T01:32:35Z"
+    },
     "song_98702e4c5d": {
       "song_id": "song_98702e4c5d",
       "canonical_key": "とても素敵な六月でした||eight",
@@ -77774,7 +78289,7 @@
       ],
       "performance_count": 99,
       "first_seen_at": "2026-12-13T14:34:54Z",
-      "updated_at": "2026-12-22T01:30:36Z"
+      "updated_at": "2026-12-22T01:32:39Z"
     },
     "song_98f5c1913f": {
       "song_id": "song_98f5c1913f",
@@ -79275,6 +79790,19 @@
       "performance_count": 1,
       "first_seen_at": "2026-12-14T19:13:23Z",
       "updated_at": "2026-12-14T19:13:23Z"
+    },
+    "song_9c2074d880": {
+      "song_id": "song_9c2074d880",
+      "canonical_key": "侵略ノススメ☆shinryakunosusume||ultraprism",
+      "title_canonical": "侵略ノススメ☆ / Shinryaku no Susume",
+      "original_artist": "ULTRA-PRISM",
+      "aliases": [
+        "侵略ノススメ☆ / Shinryaku no Susume",
+        "ULTRA-PRISM"
+      ],
+      "performance_count": 1,
+      "first_seen_at": "2026-12-22T01:32:35Z",
+      "updated_at": "2026-12-22T01:32:35Z"
     },
     "song_9c28814fdd": {
       "song_id": "song_9c28814fdd",
@@ -81835,7 +82363,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T05:33:30Z",
-      "updated_at": "2026-12-22T01:30:36Z"
+      "updated_at": "2026-12-22T01:32:39Z"
     },
     "song_a142ef2163": {
       "song_id": "song_a142ef2163",
@@ -81968,7 +82496,7 @@
       ],
       "performance_count": 28,
       "first_seen_at": "2026-12-13T19:13:52Z",
-      "updated_at": "2026-12-22T01:30:36Z"
+      "updated_at": "2026-12-22T01:32:39Z"
     },
     "song_a179123606": {
       "song_id": "song_a179123606",
@@ -82404,7 +82932,7 @@
       ],
       "performance_count": 64,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-22T01:30:36Z"
+      "updated_at": "2026-12-22T01:32:39Z"
     },
     "song_a23b66c956": {
       "song_id": "song_a23b66c956",
@@ -82579,6 +83107,19 @@
       "performance_count": 3,
       "first_seen_at": "2026-12-13T19:13:52Z",
       "updated_at": "2026-12-20T01:31:11Z"
+    },
+    "song_a2721b2d5a": {
+      "song_id": "song_a2721b2d5a",
+      "canonical_key": "フォニイphony||ツミキ",
+      "title_canonical": "フォニイ / Phony",
+      "original_artist": "ツミキ",
+      "aliases": [
+        "フォニイ / Phony",
+        "ツミキ"
+      ],
+      "performance_count": 1,
+      "first_seen_at": "2026-12-22T01:32:35Z",
+      "updated_at": "2026-12-22T01:32:35Z"
     },
     "song_a2726cb51e": {
       "song_id": "song_a2726cb51e",
@@ -83223,7 +83764,7 @@
       ],
       "performance_count": 169,
       "first_seen_at": "2026-12-13T14:34:54Z",
-      "updated_at": "2026-12-22T01:30:36Z"
+      "updated_at": "2026-12-22T01:32:39Z"
     },
     "song_a3c3f3d2f1": {
       "song_id": "song_a3c3f3d2f1",
@@ -83244,7 +83785,7 @@
       ],
       "performance_count": 23,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-22T01:30:36Z"
+      "updated_at": "2026-12-22T01:32:39Z"
     },
     "song_a3cbf04d4f": {
       "song_id": "song_a3cbf04d4f",
@@ -83571,7 +84112,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-22T01:30:36Z"
+      "updated_at": "2026-12-22T01:32:39Z"
     },
     "song_a4719cb581": {
       "song_id": "song_a4719cb581",
@@ -84563,6 +85104,19 @@
       "first_seen_at": "2026-12-14T12:06:29Z",
       "updated_at": "2026-12-14T12:06:29Z"
     },
+    "song_a6693bab94": {
+      "song_id": "song_a6693bab94",
+      "canonical_key": "チューリングラブturinglove||ナナヲアカリ",
+      "title_canonical": "チューリングラブ / Turing Love",
+      "original_artist": "ナナヲアカリ",
+      "aliases": [
+        "チューリングラブ / Turing Love",
+        "ナナヲアカリ"
+      ],
+      "performance_count": 1,
+      "first_seen_at": "2026-12-22T01:32:35Z",
+      "updated_at": "2026-12-22T01:32:35Z"
+    },
     "song_a670ab5994": {
       "song_id": "song_a670ab5994",
       "canonical_key": "泣き出しそうだよ||radwimps",
@@ -84695,7 +85249,20 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-22T01:30:36Z"
+      "updated_at": "2026-12-22T01:32:39Z"
+    },
+    "song_a69b40ce8a": {
+      "song_id": "song_a69b40ce8a",
+      "canonical_key": "炎homura||lisa",
+      "title_canonical": "炎 / homura",
+      "original_artist": "LiSA",
+      "aliases": [
+        "炎 / homura",
+        "LiSA"
+      ],
+      "performance_count": 2,
+      "first_seen_at": "2026-12-22T01:32:35Z",
+      "updated_at": "2026-12-22T01:32:35Z"
     },
     "song_a6a07576de": {
       "song_id": "song_a6a07576de",
@@ -85723,7 +86290,7 @@
       ],
       "performance_count": 10,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-22T01:30:36Z"
+      "updated_at": "2026-12-22T01:32:39Z"
     },
     "song_a873668091": {
       "song_id": "song_a873668091",
@@ -88768,6 +89335,19 @@
       "first_seen_at": "2026-12-14T01:48:35Z",
       "updated_at": "2026-12-14T05:33:30Z"
     },
+    "song_adcf00beb9": {
+      "song_id": "song_adcf00beb9",
+      "canonical_key": "きらきらkirakira||湊あくあ",
+      "title_canonical": "きらきら / Kira Kira",
+      "original_artist": "湊あくあ",
+      "aliases": [
+        "きらきら / Kira Kira",
+        "湊あくあ"
+      ],
+      "performance_count": 1,
+      "first_seen_at": "2026-12-22T01:32:35Z",
+      "updated_at": "2026-12-22T01:32:35Z"
+    },
     "song_add3e935f9": {
       "song_id": "song_add3e935f9",
       "canonical_key": "終端の王と異世界の騎士||soundhorizon",
@@ -89767,7 +90347,7 @@
       ],
       "performance_count": 12,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-22T01:30:36Z"
+      "updated_at": "2026-12-22T01:32:39Z"
     },
     "song_b01522012a": {
       "song_id": "song_b01522012a",
@@ -89896,7 +90476,7 @@
         "刀劍神域OP",
         "刀劍神域 Alicization War of Underworld OP2"
       ],
-      "performance_count": 51,
+      "performance_count": 53,
       "first_seen_at": "2026-12-13T18:28:13Z",
       "updated_at": "2026-12-14T12:06:29Z"
     },
@@ -91230,7 +91810,7 @@
       ],
       "performance_count": 2,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-22T01:30:36Z"
+      "updated_at": "2026-12-22T01:32:39Z"
     },
     "song_b2cedbfff5": {
       "song_id": "song_b2cedbfff5",
@@ -92143,7 +92723,7 @@
       ],
       "performance_count": 64,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-22T01:30:36Z"
+      "updated_at": "2026-12-22T01:32:39Z"
     },
     "song_b487a211cd": {
       "song_id": "song_b487a211cd",
@@ -93345,7 +93925,7 @@
       ],
       "performance_count": 35,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-22T01:30:36Z"
+      "updated_at": "2026-12-22T01:32:39Z"
     },
     "song_b67fcc09aa": {
       "song_id": "song_b67fcc09aa",
@@ -93572,7 +94152,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-22T01:30:36Z"
+      "updated_at": "2026-12-22T01:32:39Z"
     },
     "song_b6ef176af9": {
       "song_id": "song_b6ef176af9",
@@ -93636,6 +94216,18 @@
       "performance_count": 20,
       "first_seen_at": "2026-12-14T01:48:35Z",
       "updated_at": "2026-12-14T12:06:29Z"
+    },
+    "song_b70228b33c": {
+      "song_id": "song_b70228b33c",
+      "canonical_key": "07mprincessprincess||",
+      "title_canonical": "07.M/PRINCESS PRINCESS",
+      "original_artist": null,
+      "aliases": [
+        "07.M/PRINCESS PRINCESS"
+      ],
+      "performance_count": 1,
+      "first_seen_at": "2026-12-22T01:32:35Z",
+      "updated_at": "2026-12-22T01:32:35Z"
     },
     "song_b70420962d": {
       "song_id": "song_b70420962d",
@@ -94648,6 +95240,19 @@
       "first_seen_at": "2026-12-13T18:28:13Z",
       "updated_at": "2026-12-14T12:06:29Z"
     },
+    "song_b8d6717d66": {
+      "song_id": "song_b8d6717d66",
+      "canonical_key": "花に亡霊ghostinaflower||ヨルシカ",
+      "title_canonical": "花に亡霊 / Ghost In A Flower",
+      "original_artist": "ヨルシカ",
+      "aliases": [
+        "花に亡霊 / Ghost In A Flower",
+        "ヨルシカ"
+      ],
+      "performance_count": 1,
+      "first_seen_at": "2026-12-22T01:32:35Z",
+      "updated_at": "2026-12-22T01:32:35Z"
+    },
     "song_b8d6c9aa0a": {
       "song_id": "song_b8d6c9aa0a",
       "canonical_key": "褒めろッ||沙花叉クロヱ",
@@ -94714,6 +95319,18 @@
       "performance_count": 8,
       "first_seen_at": "2026-12-14T01:48:35Z",
       "updated_at": "2026-12-20T01:31:11Z"
+    },
+    "song_b900f2c033": {
+      "song_id": "song_b900f2c033",
+      "canonical_key": "03猫dish||",
+      "title_canonical": "03.猫/DISH//",
+      "original_artist": null,
+      "aliases": [
+        "03.猫/DISH//"
+      ],
+      "performance_count": 1,
+      "first_seen_at": "2026-12-22T01:32:35Z",
+      "updated_at": "2026-12-22T01:32:35Z"
     },
     "song_b908789b26": {
       "song_id": "song_b908789b26",
@@ -95985,6 +96602,19 @@
       "first_seen_at": "2026-12-14T05:33:30Z",
       "updated_at": "2026-12-14T12:06:29Z"
     },
+    "song_bb2860dda3": {
+      "song_id": "song_bb2860dda3",
+      "canonical_key": "東京サマーセッションfeatchico||honeyworks",
+      "title_canonical": "東京サマーセッション (feat. Chico)",
+      "original_artist": "HoneyWorks",
+      "aliases": [
+        "東京サマーセッション (feat. Chico)",
+        "HoneyWorks"
+      ],
+      "performance_count": 1,
+      "first_seen_at": "2026-12-22T01:32:35Z",
+      "updated_at": "2026-12-22T01:32:35Z"
+    },
     "song_bb367f1e7c": {
       "song_id": "song_bb367f1e7c",
       "canonical_key": "boy||kinggnu",
@@ -96810,6 +97440,19 @@
       "performance_count": 1,
       "first_seen_at": "2026-12-14T12:06:29Z",
       "updated_at": "2026-12-14T12:06:29Z"
+    },
+    "song_bca5dd7930": {
+      "song_id": "song_bca5dd7930",
+      "canonical_key": "スパークルsparkle||radwimps",
+      "title_canonical": "スパークル / Sparkle",
+      "original_artist": "RADWIMPS",
+      "aliases": [
+        "スパークル / Sparkle",
+        "RADWIMPS"
+      ],
+      "performance_count": 1,
+      "first_seen_at": "2026-12-22T01:32:35Z",
+      "updated_at": "2026-12-22T01:32:35Z"
     },
     "song_bcb189e8f6": {
       "song_id": "song_bcb189e8f6",
@@ -97951,7 +98594,7 @@
       ],
       "performance_count": 28,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-22T01:30:36Z"
+      "updated_at": "2026-12-22T01:32:39Z"
     },
     "song_be9132c6fa": {
       "song_id": "song_be9132c6fa",
@@ -97997,7 +98640,7 @@
       ],
       "performance_count": 190,
       "first_seen_at": "2026-12-13T14:50:16Z",
-      "updated_at": "2026-12-22T01:30:36Z"
+      "updated_at": "2026-12-22T01:32:39Z"
     },
     "song_be996bac3b": {
       "song_id": "song_be996bac3b",
@@ -98230,7 +98873,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-22T01:30:36Z"
+      "updated_at": "2026-12-22T01:32:39Z"
     },
     "song_bef89f8baf": {
       "song_id": "song_bef89f8baf",
@@ -101101,7 +101744,7 @@
       ],
       "performance_count": 4,
       "first_seen_at": "2026-12-13T19:13:52Z",
-      "updated_at": "2026-12-22T01:30:36Z"
+      "updated_at": "2026-12-22T01:32:39Z"
     },
     "song_c4991536c8": {
       "song_id": "song_c4991536c8",
@@ -101504,6 +102147,19 @@
       "performance_count": 1,
       "first_seen_at": "2026-12-13T18:28:13Z",
       "updated_at": "2026-12-13T18:28:13Z"
+    },
+    "song_c5bd89f52a": {
+      "song_id": "song_c5bd89f52a",
+      "canonical_key": "大嫌いなはずだったdaikirainahazudatta||honeyworksさゆりんご軍団&真夏さんリスペクト軍団",
+      "title_canonical": "大嫌いなはずだった。 / Daikiraina Hazu Datta",
+      "original_artist": "HoneyWorks, さゆりんご軍団 & 真夏さんリスペクト軍団",
+      "aliases": [
+        "大嫌いなはずだった。 / Daikiraina Hazu Datta",
+        "HoneyWorks, さゆりんご軍団 & 真夏さんリスペクト軍団"
+      ],
+      "performance_count": 1,
+      "first_seen_at": "2026-12-22T01:32:35Z",
+      "updated_at": "2026-12-22T01:32:35Z"
     },
     "song_c5bda4abd0": {
       "song_id": "song_c5bda4abd0",
@@ -101965,7 +102621,7 @@
       ],
       "performance_count": 99,
       "first_seen_at": "2026-12-13T14:50:16Z",
-      "updated_at": "2026-12-22T01:30:36Z"
+      "updated_at": "2026-12-22T01:32:39Z"
     },
     "song_c68b1108b1": {
       "song_id": "song_c68b1108b1",
@@ -102243,7 +102899,7 @@
       ],
       "performance_count": 42,
       "first_seen_at": "2026-12-13T14:50:16Z",
-      "updated_at": "2026-12-22T01:30:36Z"
+      "updated_at": "2026-12-22T01:32:39Z"
     },
     "song_c6fbfe98e4": {
       "song_id": "song_c6fbfe98e4",
@@ -107858,7 +108514,7 @@
         "μ’s",
         "Love Live!插入曲"
       ],
-      "performance_count": 58,
+      "performance_count": 59,
       "first_seen_at": "2026-12-13T14:50:16Z",
       "updated_at": "2026-12-14T13:24:51Z"
     },
@@ -108365,7 +109021,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-22T01:30:36Z"
+      "updated_at": "2026-12-22T01:32:39Z"
     },
     "song_d2fce07df7": {
       "song_id": "song_d2fce07df7",
@@ -109254,7 +109910,7 @@
       ],
       "performance_count": 9,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-22T01:30:36Z"
+      "updated_at": "2026-12-22T01:32:39Z"
     },
     "song_d4db97e68a": {
       "song_id": "song_d4db97e68a",
@@ -109460,7 +110116,7 @@
       ],
       "performance_count": 3,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-22T01:30:36Z"
+      "updated_at": "2026-12-22T01:32:39Z"
     },
     "song_d50e922ed2": {
       "song_id": "song_d50e922ed2",
@@ -109813,7 +110469,7 @@
       ],
       "performance_count": 3,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-22T01:30:36Z"
+      "updated_at": "2026-12-22T01:32:39Z"
     },
     "song_d5bc0fc321": {
       "song_id": "song_d5bc0fc321",
@@ -111117,7 +111773,7 @@
       ],
       "performance_count": 4,
       "first_seen_at": "2026-12-14T05:33:30Z",
-      "updated_at": "2026-12-22T01:30:36Z"
+      "updated_at": "2026-12-22T01:32:39Z"
     },
     "song_d82d2847a8": {
       "song_id": "song_d82d2847a8",
@@ -113577,7 +114233,7 @@
       ],
       "performance_count": 18,
       "first_seen_at": "2026-12-13T19:13:52Z",
-      "updated_at": "2026-12-22T01:30:36Z"
+      "updated_at": "2026-12-22T01:32:39Z"
     },
     "song_dd9f9781fe": {
       "song_id": "song_dd9f9781fe",
@@ -114311,7 +114967,7 @@
       ],
       "performance_count": 9,
       "first_seen_at": "2026-12-13T19:13:52Z",
-      "updated_at": "2026-12-22T01:30:36Z"
+      "updated_at": "2026-12-22T01:32:39Z"
     },
     "song_de74bb0f69": {
       "song_id": "song_de74bb0f69",
@@ -114675,7 +115331,7 @@
       ],
       "performance_count": 11,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-22T01:30:36Z"
+      "updated_at": "2026-12-22T01:32:39Z"
     },
     "song_def0f49036": {
       "song_id": "song_def0f49036",
@@ -114871,7 +115527,7 @@
       ],
       "performance_count": 60,
       "first_seen_at": "2026-12-13T18:28:35Z",
-      "updated_at": "2026-12-22T01:30:36Z"
+      "updated_at": "2026-12-22T01:32:39Z"
     },
     "song_df6bfd4719": {
       "song_id": "song_df6bfd4719",
@@ -116493,7 +117149,7 @@
       ],
       "performance_count": 9,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-22T01:30:36Z"
+      "updated_at": "2026-12-22T01:32:39Z"
     },
     "song_e23d266d17": {
       "song_id": "song_e23d266d17",
@@ -116638,6 +117294,19 @@
       "performance_count": 1,
       "first_seen_at": "2026-12-13T18:28:35Z",
       "updated_at": "2026-12-13T18:28:35Z"
+    },
+    "song_e26e72195f": {
+      "song_id": "song_e26e72195f",
+      "canonical_key": "あの夢をなぞってanoyumewonazotte||yoasobi",
+      "title_canonical": "あの夢をなぞって / Ano Yume wo Nazotte",
+      "original_artist": "YOASOBI",
+      "aliases": [
+        "あの夢をなぞって / Ano Yume wo Nazotte",
+        "YOASOBI"
+      ],
+      "performance_count": 2,
+      "first_seen_at": "2026-12-22T01:32:35Z",
+      "updated_at": "2026-12-22T01:32:35Z"
     },
     "song_e26ecc3785": {
       "song_id": "song_e26ecc3785",
@@ -117824,7 +118493,7 @@
         "NO GAME NO LIFE 遊戲人生 OP",
         "でぃすげーむ"
       ],
-      "performance_count": 18,
+      "performance_count": 20,
       "first_seen_at": "2026-12-13T19:13:52Z",
       "updated_at": "2026-12-14T13:24:51Z"
     },
@@ -119640,7 +120309,7 @@
       ],
       "performance_count": 16,
       "first_seen_at": "2026-12-13T18:28:35Z",
-      "updated_at": "2026-12-22T01:30:36Z"
+      "updated_at": "2026-12-22T01:32:39Z"
     },
     "song_e935dfbc95": {
       "song_id": "song_e935dfbc95",
@@ -120118,7 +120787,7 @@
         "The Everlasting Guilty Crown - EGOIST",
         "EGOIST - The Everlasting Guilty Crown"
       ],
-      "performance_count": 11,
+      "performance_count": 12,
       "first_seen_at": "2026-12-13T14:50:16Z",
       "updated_at": "2026-12-14T12:06:29Z"
     },
@@ -120167,6 +120836,19 @@
       "performance_count": 8,
       "first_seen_at": "2026-12-14T12:06:29Z",
       "updated_at": "2026-12-20T01:31:11Z"
+    },
+    "song_e9fb1804e7": {
+      "song_id": "song_e9fb1804e7",
+      "canonical_key": "crybaby2||official髭男dism",
+      "title_canonical": "Cry Baby (2)",
+      "original_artist": "Official髭男dism",
+      "aliases": [
+        "Cry Baby (2)",
+        "Official髭男dism"
+      ],
+      "performance_count": 1,
+      "first_seen_at": "2026-12-22T01:32:35Z",
+      "updated_at": "2026-12-22T01:32:35Z"
     },
     "song_ea0114c6c5": {
       "song_id": "song_ea0114c6c5",
@@ -121420,6 +122102,19 @@
       "performance_count": 3,
       "first_seen_at": "2026-12-14T12:06:29Z",
       "updated_at": "2026-12-14T12:06:29Z"
+    },
+    "song_ec77902077": {
+      "song_id": "song_ec77902077",
+      "canonical_key": "真赤な誓いmakkanachikai||福山芳樹",
+      "title_canonical": "真赤な誓い / Makka na Chikai",
+      "original_artist": "福山芳樹",
+      "aliases": [
+        "真赤な誓い / Makka na Chikai",
+        "福山芳樹"
+      ],
+      "performance_count": 1,
+      "first_seen_at": "2026-12-22T01:32:35Z",
+      "updated_at": "2026-12-22T01:32:35Z"
     },
     "song_ec83de4f83": {
       "song_id": "song_ec83de4f83",
@@ -122711,6 +123406,19 @@
       "first_seen_at": "2026-12-14T01:48:35Z",
       "updated_at": "2026-12-20T01:31:11Z"
     },
+    "song_eee88f90ed": {
+      "song_id": "song_eee88f90ed",
+      "canonical_key": "ファンサfansa||monacv夏川椎菜",
+      "title_canonical": "ファンサ / Fansa",
+      "original_artist": "mona(CV:夏川椎菜)",
+      "aliases": [
+        "ファンサ / Fansa",
+        "mona(CV:夏川椎菜)"
+      ],
+      "performance_count": 1,
+      "first_seen_at": "2026-12-22T01:32:35Z",
+      "updated_at": "2026-12-22T01:32:35Z"
+    },
     "song_eeeacb7e10": {
       "song_id": "song_eeeacb7e10",
       "canonical_key": "ドリドリ||中川翔子",
@@ -122769,6 +123477,19 @@
       "performance_count": 1,
       "first_seen_at": "2026-12-14T12:06:29Z",
       "updated_at": "2026-12-14T12:06:29Z"
+    },
+    "song_eef64bdfb0": {
+      "song_id": "song_eef64bdfb0",
+      "canonical_key": "花ハ踊レヤいろはにほhanawaodoreyairohaniho||チームハナヤマタ",
+      "title_canonical": "花ハ踊レヤいろはにほ / Hana wa Odore ya Irohaniho",
+      "original_artist": "チーム\"ハナヤマタ\"",
+      "aliases": [
+        "花ハ踊レヤいろはにほ / Hana wa Odore ya Irohaniho",
+        "チーム\"ハナヤマタ\""
+      ],
+      "performance_count": 1,
+      "first_seen_at": "2026-12-22T01:32:35Z",
+      "updated_at": "2026-12-22T01:32:35Z"
     },
     "song_ef086cef3d": {
       "song_id": "song_ef086cef3d",
@@ -123628,6 +124349,19 @@
       "performance_count": 1,
       "first_seen_at": "2026-12-14T01:48:35Z",
       "updated_at": "2026-12-14T01:48:35Z"
+    },
+    "song_f08bda066c": {
+      "song_id": "song_f08bda066c",
+      "canonical_key": "プライド革命priderevolution||chicowithhoneyworks",
+      "title_canonical": "プライド革命 / Pride revolution",
+      "original_artist": "CHiCO with HoneyWorks",
+      "aliases": [
+        "プライド革命 / Pride revolution",
+        "CHiCO with HoneyWorks"
+      ],
+      "performance_count": 1,
+      "first_seen_at": "2026-12-22T01:32:35Z",
+      "updated_at": "2026-12-22T01:32:35Z"
     },
     "song_f0a3535960": {
       "song_id": "song_f0a3535960",
@@ -124495,6 +125229,19 @@
       "first_seen_at": "2026-12-14T01:48:35Z",
       "updated_at": "2026-12-14T05:33:30Z"
     },
+    "song_f24b1e99d5": {
+      "song_id": "song_f24b1e99d5",
+      "canonical_key": "可愛くなりたいkawaikunaritai||chicowithhoneyworks",
+      "title_canonical": "可愛くなりたい / Kawaikunaritai",
+      "original_artist": "CHiCO with HoneyWorks",
+      "aliases": [
+        "可愛くなりたい / Kawaikunaritai",
+        "CHiCO with HoneyWorks"
+      ],
+      "performance_count": 1,
+      "first_seen_at": "2026-12-22T01:32:35Z",
+      "updated_at": "2026-12-22T01:32:35Z"
+    },
     "song_f24bb090fd": {
       "song_id": "song_f24bb090fd",
       "canonical_key": "シュキピ||=love",
@@ -124695,7 +125442,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-13T18:28:35Z",
-      "updated_at": "2026-12-22T01:30:36Z"
+      "updated_at": "2026-12-22T01:32:39Z"
     },
     "song_f2e8a6ccca": {
       "song_id": "song_f2e8a6ccca",
@@ -125146,7 +125893,7 @@
       ],
       "performance_count": 90,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-22T01:30:36Z"
+      "updated_at": "2026-12-22T01:32:39Z"
     },
     "song_f3c2c4aff6": {
       "song_id": "song_f3c2c4aff6",
@@ -125362,7 +126109,7 @@
         "反叛的魯路修 OP",
         "からーず"
       ],
-      "performance_count": 38,
+      "performance_count": 39,
       "first_seen_at": "2026-12-13T14:50:16Z",
       "updated_at": "2026-12-14T13:24:51Z"
     },
@@ -126343,7 +127090,7 @@
       ],
       "performance_count": 46,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-22T01:30:36Z"
+      "updated_at": "2026-12-22T01:32:39Z"
     },
     "song_f6226b3443": {
       "song_id": "song_f6226b3443",
@@ -128237,6 +128984,19 @@
       "first_seen_at": "2026-12-13T18:28:13Z",
       "updated_at": "2026-12-14T12:06:29Z"
     },
+    "song_fa1289dda1": {
+      "song_id": "song_fa1289dda1",
+      "canonical_key": "departures〜あなたにおくるアイの歌〜departures〜anataniokuruainouta〜||egoist",
+      "title_canonical": "Departures 〜あなたにおくるアイの歌〜 / Departures 〜Anata Ni Okuru Ai No Uta〜",
+      "original_artist": "EGOIST",
+      "aliases": [
+        "Departures 〜あなたにおくるアイの歌〜 / Departures 〜Anata Ni Okuru Ai No Uta〜",
+        "EGOIST"
+      ],
+      "performance_count": 1,
+      "first_seen_at": "2026-12-22T01:32:35Z",
+      "updated_at": "2026-12-22T01:32:35Z"
+    },
     "song_fa147ef98e": {
       "song_id": "song_fa147ef98e",
       "canonical_key": "8ミリフィルム||アカシック",
@@ -128451,7 +129211,7 @@
       ],
       "performance_count": 1,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-22T01:30:36Z"
+      "updated_at": "2026-12-22T01:32:39Z"
     },
     "song_fa688c1285": {
       "song_id": "song_fa688c1285",
@@ -131258,7 +132018,7 @@
       ],
       "performance_count": 33,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-22T01:30:36Z"
+      "updated_at": "2026-12-22T01:32:39Z"
     },
     "song_ff99752a69": {
       "song_id": "song_ff99752a69",

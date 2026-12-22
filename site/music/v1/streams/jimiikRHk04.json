@@ -1,0 +1,419 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "jimiikRHk04",
+  "channel_id": "UC1opHUrw8rvnsadT-iGp7Cg",
+  "channel_name": "Minato Aqua",
+  "group": "JP",
+  "member_status": "graduated",
+  "title": "【緊急ゲリラ!】60万人達成まで歌い続ける!!!!!【感謝】",
+  "published_at": "2020-08-05T09:01:28.000Z",
+  "duration_seconds": 4874,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "湊あくあ"
+  ],
+  "stream_summary_zh_tw": "湊あくあ 的音樂直播「【緊急ゲリラ!】60万人達成まで歌い続ける!!!!!【感謝】」，共收錄 7 首曲目。",
+  "track_count": 7,
+  "playable_track_count": 7,
+  "talk_chapter_count": 2,
+  "clip_count": 20,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_8598b2890f",
+      "start_seconds": 498,
+      "end_seconds": 738,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "01.夜に駆ける/YOASOBI",
+      "title_canonical": "01.夜に駆ける/YOASOBI",
+      "original_artist": null,
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_18ed68303f",
+      "start_seconds": 1287,
+      "end_seconds": 1527,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "02.ダダダダ天使/ナナヲアカリ",
+      "title_canonical": "02.ダダダダ天使/ナナヲアカリ",
+      "original_artist": null,
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_b900f2c033",
+      "start_seconds": 1959,
+      "end_seconds": 2199,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "03.猫/DISH//",
+      "title_canonical": "03.猫/DISH//",
+      "original_artist": null,
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_6a3eaaeee3",
+      "start_seconds": 2576,
+      "end_seconds": 2816,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "04.カタオモイ/Aimer",
+      "title_canonical": "04.カタオモイ/Aimer",
+      "original_artist": null,
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_1a4b371091",
+      "start_seconds": 3080,
+      "end_seconds": 3320,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "05.オリオンをなぞる/UNISON SQUARE GARDEN",
+      "title_canonical": "05.オリオンをなぞる/UNISON SQUARE GARDEN",
+      "original_artist": null,
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_105c9bd1ce",
+      "start_seconds": 3581,
+      "end_seconds": 3821,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "06.秒針を噛む/ずっと真夜中でいいのに。",
+      "title_canonical": "06.秒針を噛む/ずっと真夜中でいいのに。",
+      "original_artist": null,
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_b70228b33c",
+      "start_seconds": 4285,
+      "end_seconds": 4525,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "07.M/PRINCESS PRINCESS",
+      "title_canonical": "07.M/PRINCESS PRINCESS",
+      "original_artist": null,
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 184,
+      "end_seconds": null,
+      "title_zh_tw": "開始",
+      "summary_zh_tw": "",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 4766,
+      "end_seconds": null,
+      "title_zh_tw": "ED",
+      "summary_zh_tw": "",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "6xijDp4d9-c",
+      "title": "【湊あくあ】カタオモイ / Aimer【歌枠】",
+      "channel_name": "404 Not Found",
+      "published_at": null,
+      "duration_seconds": 210,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "8L-kB7sJSH0",
+      "title": "Minato Aqua: 100K to 1M Celebration Compilation【ENG SUB】【Hololive】",
+      "channel_name": "Daily Dose of Vtuber",
+      "published_at": null,
+      "duration_seconds": 727,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "EHc3qsi_3Ps",
+      "title": "[Hololive] [Holostars] Weekly Idol Highlights #7",
+      "channel_name": "Ponkotsu Subs",
+      "published_at": null,
+      "duration_seconds": 404,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "G-f1-HrIJMo",
+      "title": "【湊あくあ】阿夸媽媽竟然親自給阿夸點歌 【中文字幕】",
+      "channel_name": "結城家的NEKO貓",
+      "published_at": null,
+      "duration_seconds": 187,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "H9gebz7ABiE",
+      "title": "配信後もずっとチャット欄にいる湊あくあ",
+      "channel_name": "切り抜きすぎて",
+      "published_at": null,
+      "duration_seconds": 600,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "RuwRzYxW-V4",
+      "title": "【湊あくあ】傻氣溢出的洋蔥迎接60萬的瞬間",
+      "channel_name": "忘歸人的恩公",
+      "published_at": null,
+      "duration_seconds": 90,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Txw102jqbes",
+      "title": "Aqua Minato - Are ya singing, Daughter?",
+      "channel_name": "S-Panda VTuber Translations",
+      "published_at": null,
+      "duration_seconds": 379,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "YV4uWulkpjc",
+      "title": "【湊阿庫婭】反被後輩教學錄影軟體的前輩",
+      "channel_name": "Vtuber箱推",
+      "published_at": null,
+      "duration_seconds": 194,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Ys0vai2yydE",
+      "title": "【Vtuber 歌曲剪輯】秒針を噛む 【湊あくあ】【8/5】",
+      "channel_name": "天界學園媒體部地上分部",
+      "published_at": null,
+      "duration_seconds": 255,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "_Nhfm_p5tK4",
+      "title": "おかゆとの妄想こじらせが止まらない湊あくあ【猫又おかゆ･ホロライブ】",
+      "channel_name": "ホロライブ切り抜き/なめたけ",
+      "published_at": null,
+      "duration_seconds": 129,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "d-TUKeifSG4",
+      "title": "La delirante historia de Aqua [Sub-Español] [Hololive] [VTuber]",
+      "channel_name": "TamaVtuber",
+      "published_at": null,
+      "duration_seconds": 218,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "hbEinRqU8Ns",
+      "title": "【Vtuber精華中字】湊あくあ、60萬登錄前一直唱歌【湊あくあ/Hololive/ホロライブ】",
+      "channel_name": "美兎推し單人翻譯隊",
+      "published_at": null,
+      "duration_seconds": 206,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "j2lITRjaA6Q",
+      "title": "Neko( 猫) - DISH// (Covered by Minato Aqua) [Rom & Eng sub)",
+      "channel_name": "VtuberHQ",
+      "published_at": null,
+      "duration_seconds": 270,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "lrbtMMTyfm8",
+      "title": "【Hololive Clip】Congratulations 600K Aqua-Chan 【ENG SUB】",
+      "channel_name": "Just Clipper Ch.",
+      "published_at": null,
+      "duration_seconds": 227,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "n7gSpL1t5SQ",
+      "title": "Aqua sings Neko (猫) [600k Subs]",
+      "channel_name": "noctuural",
+      "published_at": null,
+      "duration_seconds": 273,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "szpa1g-vlMg",
+      "title": "【湊あくあ】秒針を噛む /ずっと真夜中でいいのに【歌枠】CC中文",
+      "channel_name": "404 Not Found",
+      "published_at": null,
+      "duration_seconds": 254,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "tC0EuTrqIJo",
+      "title": "【Hololive/Eng sub】Aqua's delusional story goes beyond love story and makes viewers feel strange",
+      "channel_name": "Sushi Clips",
+      "published_at": null,
+      "duration_seconds": 217,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "tGfyrDZ6ztY",
+      "title": "ホロライブ毎日切り抜きランキング【2020年8月5日】",
+      "channel_name": "ほぼ日刊ホロライブ",
+      "published_at": null,
+      "duration_seconds": 439,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "tnwiCLqJbfE",
+      "title": "Aqua makes up an emotional (and imaginary) music video about Okayu [Hololive English sub]",
+      "channel_name": "TeeTeeSubs",
+      "published_at": null,
+      "duration_seconds": 215,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "w2QrUGEiZ8s",
+      "title": "【8/5】ホロライブの昨日の見所まとめみました【湊あくあ・潤羽るしあ・星街すいせい・兎田ぺこら・夏色まつり・戌神ころね・桐生ココ】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 683,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "jimiikRHk04",
+  "source_generated_at": "2026-12-22T01:32:14Z"
+}

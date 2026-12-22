@@ -1,0 +1,239 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "lerk9192c3s",
+  "channel_id": "UC1opHUrw8rvnsadT-iGp7Cg",
+  "channel_name": "Minato Aqua",
+  "group": "JP",
+  "member_status": "graduated",
+  "title": "【 #ホロライブクリスマス】フィナーレ!寝るまでがクリスマス!だよね?!?【湊あくあ/ホロライブ】",
+  "published_at": "2020-12-25T15:01:09.000Z",
+  "duration_seconds": 2193,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "holodex",
+  "participants": [
+    "湊あくあ",
+    "大神ミオ"
+  ],
+  "stream_summary_zh_tw": "湊あくあ 的音樂直播「【 #ホロライブクリスマス】フィナーレ!寝るまでがクリスマス!だよね?!?【湊あくあ/ホロライブ】」，共收錄 6 首曲目。",
+  "track_count": 6,
+  "playable_track_count": 6,
+  "talk_chapter_count": 0,
+  "clip_count": 8,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_2ce5e23b8e",
+      "start_seconds": 97,
+      "end_seconds": 366,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "#あくあ色ぱれっと / Aqua Iro Palette",
+      "title_canonical": "#あくあ色ぱれっと / Aqua Iro Palette",
+      "original_artist": "湊あくあ",
+      "singers": [
+        "湊あくあ",
+        "大神ミオ"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "d4Ng3Sb7R8Y",
+          "title": "【湊あくあ/大神ミオ】明年也要聖誕快樂!【中文翻譯/ホロライブ切り抜き】",
+          "channel_name": "um0 Holo翻譯剪輯．ホロライブ切り抜き",
+          "published_at": null,
+          "duration_seconds": 59,
+          "source_start_seconds": 97,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "eAsESH0WHmk",
+          "title": "【Vtuber】Aqua Neeeee BGM 0.5X~2.0X【湊あくあ】",
+          "channel_name": "西瓜Suika",
+          "published_at": null,
+          "duration_seconds": 146,
+          "source_start_seconds": 97,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "pCq1IHoejMU",
+          "title": "ミオしゃが入社して大躍進するAKUKIN建設!新入社員の追加面接も決定!大神ミオ入社経緯まとめ【ホロライブ/湊あくあ/切り抜き】",
+          "channel_name": "ホロライブ切り抜き隊",
+          "published_at": null,
+          "duration_seconds": 218,
+          "source_start_seconds": 97,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_ec77902077",
+      "start_seconds": 436,
+      "end_seconds": 653,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "真赤な誓い / Makka na Chikai",
+      "title_canonical": "真赤な誓い / Makka na Chikai",
+      "original_artist": "福山芳樹",
+      "singers": [
+        "湊あくあ",
+        "大神ミオ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_d1bce572dc",
+      "start_seconds": 720,
+      "end_seconds": 973,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Snow halation",
+      "title_canonical": "Snow halation",
+      "original_artist": "μ's",
+      "singers": [
+        "湊あくあ",
+        "大神ミオ"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "j5NtH2oAxLw",
+          "title": "【Hololive】聖誕限定組合!請將螢光棒由白轉橙!~絕撞的snow halation!【歌枠/中日字幕】【ホロライブ】",
+          "channel_name": "Hololive台灣應援烤肉屋",
+          "published_at": null,
+          "duration_seconds": 267,
+          "source_start_seconds": 720,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_fa1289dda1",
+      "start_seconds": 1031,
+      "end_seconds": 1279,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Departures 〜あなたにおくるアイの歌〜 / Departures 〜Anata Ni Okuru Ai No Uta〜",
+      "title_canonical": "Departures 〜あなたにおくるアイの歌〜 / Departures 〜Anata Ni Okuru Ai No Uta〜",
+      "original_artist": "EGOIST",
+      "singers": [
+        "湊あくあ",
+        "大神ミオ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_a69b40ce8a",
+      "start_seconds": 1330,
+      "end_seconds": 1596,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "炎 / homura",
+      "title_canonical": "炎 / homura",
+      "original_artist": "LiSA",
+      "singers": [
+        "湊あくあ",
+        "大神ミオ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_16a63bcfc1",
+      "start_seconds": 1710,
+      "end_seconds": 1830,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "cosmos",
+      "title_canonical": "cosmos",
+      "original_artist": "アクアマリン",
+      "singers": [
+        "湊あくあ",
+        "大神ミオ"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [],
+  "clips": [
+    {
+      "clip_video_id": "2LksN8juylY",
+      "title": "ホロライブ 2000年代ジャンプアニソンメドレー",
+      "channel_name": "ホロライブゲーマーズ【切り抜き】",
+      "published_at": null,
+      "duration_seconds": 6765,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "fY53ou8iQ2A",
+      "title": "【Hololive】回到最初的原點  YAGOO的夢想實現了?年末的聖誕節12小時歌回接力!【歌枠/純切片】【ホロライブ】",
+      "channel_name": "Hololive台灣應援烤肉屋",
+      "published_at": null,
+      "duration_seconds": 6947,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "pdzmWqdKDnU",
+      "title": "ホロライブクリスマス歌リレー配信まとめ【ホロライブ切り抜き】",
+      "channel_name": "ば一ちゃるこれくしょん",
+      "published_at": null,
+      "duration_seconds": 327,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "quxxCyZt0dY",
+      "title": "Shion Steals Okayu from Aqua on Christmas [Hololive/EN Subbed]",
+      "channel_name": "IonXepH",
+      "published_at": null,
+      "duration_seconds": 184,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "lerk9192c3s",
+  "source_generated_at": "2026-12-22T01:32:11Z"
+}
