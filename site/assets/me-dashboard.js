@@ -1238,7 +1238,8 @@
             : `/m/${encodeURIComponent(r.video_id)}`;
         } else {
           const posParam = posSec > 10 ? `&t=${posSec}` : "";
-          titleLink.href = `/viewer/?stream=${encodeURIComponent(r.video_id)}${posParam}`;
+          const chParam = r.channel_id ? `&ch=${encodeURIComponent(r.channel_id)}` : "";
+          titleLink.href = `/viewer/?stream=${encodeURIComponent(r.video_id)}${posParam}${chParam}`;
         }
         info.appendChild(titleLink);
 
@@ -1928,6 +1929,9 @@
       global.addEventListener("holodocchi:oshi-change", renderOshiKitSettings);
     }
     loadDashboard();
+    global.addEventListener("pageshow", (e) => {
+      if (e.persisted) loadDashboard();
+    });
   }
 
   if (document.readyState === "loading") {

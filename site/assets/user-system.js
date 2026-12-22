@@ -729,8 +729,15 @@
 
   function handlePlayerState(session, ytState) {
     if (ytState === 1) {
-      // PLAYING
+      // PLAYING: start wall-clock timer (timeline scrubbing never inflates watch time)
       if (!session.playingSince) session.playingSince = Date.now();
+    } else if (ytState === 3) {
+      // BUFFERING (e.g. while scrubbing timeline): bank elapsed playing time and pause clock
+      if (session.playingSince) {
+        const elapsed = Math.round((Date.now() - session.playingSince) / 1000);
+        if (elapsed > 0 && elapsed <= 1800) session.pendingSec += elapsed;
+        session.playingSince = null;
+      }
     } else if (ytState === 2 || ytState === 0) {
       // PAUSED or ENDED
       if (session.playingSince) {

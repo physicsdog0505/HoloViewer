@@ -39,6 +39,11 @@ const rawStreamParams=[
  ...params.getAll('streams').flatMap(v=>String(v||'').split(','))
 ];
 const streams=[...new Set(rawStreamParams.map(extractStreamIdParam).filter(Boolean))].map(id=>({videoId:id,label:id,channelId:''}));
+const rawChParam=String(params.get('ch')||'').trim();
+if(streams.length===1&&/^UC[A-Za-z0-9_-]{22}$/.test(rawChParam)){
+ streams[0].channelId=rawChParam;
+ window.HoloUser?.trackVideoMeta?.(streams[0].videoId,{channel_id:rawChParam,channel_name:'',video_title:''});
+}
 const rawRequestedDay=String(params.get('day')||params.get('date')||'').trim();
 const requestedDay=/^\d{4}-\d{2}-\d{2}$/.test(rawRequestedDay)?rawRequestedDay:'';
 const initialGridParam=String(params.get('grid')||params.get('holodex')||'').trim();
@@ -1367,6 +1372,9 @@ function handlePlayerStateChange(player,state){
   const playingIndex=players.indexOf(player);
   if(playingIndex>=0&&streams[playingIndex]?.videoId){
    playerErrorRetries.delete(streams[playingIndex].videoId);
+   if(!streams[playingIndex].channelId||!streams[playingIndex].title){
+    void hydrateStreamFromPlayerData(playingIndex,player);
+   }
   }
  }
  if(players[primaryIndex]===player&&pttVodMode()){
@@ -1484,15 +1492,18 @@ function mountPlayerAt(index,autoplay=false,seekSeconds=null){
  if(!window.YT?.Player||players[index]||!streams[index])return;
  const host=document.getElementById(playerHostId(streams[index]));
  if(!host)return;
+ const startSec=Number.isFinite(seekSeconds)&&seekSeconds>0?Math.floor(seekSeconds):null;
+ const playerVars={playsinline:1,rel:0,enablejsapi:1,origin:location.origin};
+ if(startSec)playerVars.start=startSec;
  players[index]=window.HoloViewerYoutubeEmbed.mount(YT,host,{
   videoId:streams[index].videoId,
-  playerVars:{playsinline:1,rel:0,enablejsapi:1,origin:location.origin},
+  playerVars,
   events:{
    onReady:event=>{
     index=players.indexOf(event.target);
     if(index<0)return;
     void hydrateStreamFromPlayerData(index,event.target);
-    if(Number.isFinite(seekSeconds)){try{event.target.seekTo(Math.max(0,seekSeconds),true)}catch{}}
+    if(autoplay&&Number.isFinite(seekSeconds)&&seekSeconds>0){try{event.target.seekTo(Math.max(0,seekSeconds),true)}catch{}}
     if(index===primaryIndex&&pttVodMode())setTimeout(()=>syncVodPttTimeline({forceFollow:true}),0);
     if(focusConcealsIndex(index)){
      try{if(index!==audioMaster)event.target.mute()}catch{}
