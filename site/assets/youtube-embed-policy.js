@@ -26,11 +26,8 @@
     iframe.allow = withAllow(playerAllow);
     iframe.allowFullscreen = true;
     iframe.referrerPolicy = "strict-origin-when-cross-origin";
-    const useMusic = options && options.context === "music";
-    const embedOrigin = useMusic
-      ? ((global.HoloUser && typeof global.HoloUser.getMusicYtEmbedOrigin === "function")
-          ? global.HoloUser.getMusicYtEmbedOrigin()
-          : "https://www.youtube-nocookie.com")
+    const embedOrigin = (options && options.noSync)
+      ? "https://www.youtube-nocookie.com"
       : ((global.HoloUser && typeof global.HoloUser.getYtEmbedOrigin === "function")
           ? global.HoloUser.getYtEmbedOrigin()
           : "https://www.youtube-nocookie.com");

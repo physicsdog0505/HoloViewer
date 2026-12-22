@@ -322,40 +322,26 @@
     box.appendChild(btn);
   }
 
-  let constellationRafId = 0;
+  function fourPointStarPath(x, y, outerR, innerR) {
+    const pts = [];
+    for (let k = 0; k < 8; k++) {
+      const a = (k * Math.PI) / 4 - Math.PI / 2;
+      const r = k % 2 === 0 ? outerR : innerR;
+      pts.push(`${(x + Math.cos(a) * r).toFixed(1)},${(y + Math.sin(a) * r).toFixed(1)}`);
+    }
+    return `M${pts.join(" L")} Z`;
+  }
 
   function renderConstellation(channels, state) {
-    if (constellationRafId) {
-      global.cancelAnimationFrame(constellationRafId);
-      constellationRafId = 0;
-    }
     const container = $("meConstellation");
     container.replaceChildren();
-    const width = 480;
-    const height = 390;
-    const cx = width / 2;
-    const cy = height / 2 + 4;
-    const fov = 560;
-    const svg = svgEl("svg", {
-      viewBox: `0 0 ${width} ${height}`,
-      role: "img",
-      "aria-label": "Hololive 成員 3D 探索星圖",
-    });
+    const size = 460;
+    const cx = size / 2;
+    const cy = size / 2;
+    const svg = svgEl("svg", { viewBox: `0 0 ${size} ${size}`, role: "img", "aria-label": "Hololive 成員探索星圖" });
 
     const defs = svgEl("defs");
     svg.appendChild(defs);
-
-    // Subtle deterministic starfield backdrop
-    const starG = svgEl("g", { class: "me-starfield", "aria-hidden": "true" });
-    for (let s = 0; s < 54; s++) {
-      const sx = ((s * 97 + 31) % width);
-      const sy = ((s * 67 + 19) % height);
-      const sr = (s % 5 === 0) ? 1.4 : (s % 3 === 0 ? 1.0 : 0.7);
-      const sop = (0.18 + ((s * 29) % 55) / 100).toFixed(2);
-      const col = s % 7 === 0 ? "#a5c8ff" : (s % 11 === 0 ? "#ffe7a8" : "#ffffff");
-      starG.appendChild(svgEl("circle", { cx: sx, cy: sy, r: sr, fill: col, opacity: sop }));
-    }
-    svg.appendChild(starG);
 
     const statByCh = new Map(channels.map((c) => [c.channel_id, c]));
     const maxSec = Math.max(1, ...channels.map((c) => Number(c.watch_seconds || 0)));
@@ -373,7 +359,49 @@
       .sort((a, b) => Number(statByCh.get(b.channel_id).watch_seconds) - Number(statByCh.get(a.channel_id).watch_seconds));
     const unwatched = roster.filter((m) => !statByCh.has(m.channel_id));
 
-    // Group unexplored members into 4 debut-era concentric outer rings
+    // Delicate astrolabe backdrop: subtle radial ticks & decorative mini sparkles
+    const bgG = svgEl("g", { class: "me-astrolabe-bg", "aria-hidden": "true" });
+    for (let t = 0; t < 12; t++) {
+      const a = (t / 12) * Math.PI * 2;
+      const r1 = t % 3 === 0 ? 204 : 208;
+      const r2 = 216;
+      bgG.appendChild(svgEl("line", {
+        x1: (cx + Math.cos(a) * r1).toFixed(1),
+        y1: (cy + Math.sin(a) * r1).toFixed(1),
+        x2: (cx + Math.cos(a) * r2).toFixed(1),
+        y2: (cy + Math.sin(a) * r2).toFixed(1),
+        stroke: "currentColor",
+        "stroke-opacity": t % 3 === 0 ? "0.22" : "0.12",
+        "stroke-width": t % 3 === 0 ? "1.2" : "0.9",
+      }));
+    }
+    const decoCoords = [
+      [54, 72, 4.2], [402, 84, 3.6], [76, 388, 3.8], [392, 376, 4.4],
+      [230, 14, 4.0], [444, 230, 3.8], [230, 446, 4.0], [16, 230, 3.8],
+      [118, 44, 2.8], [346, 48, 3.0], [48, 150, 2.6], [414, 314, 2.8],
+    ];
+    decoCoords.forEach(([dx, dy, dr], idx) => {
+      bgG.appendChild(svgEl("path", {
+        d: fourPointStarPath(dx, dy, dr, dr * 0.34),
+        fill: "currentColor",
+        "fill-opacity": idx % 2 === 0 ? "0.22" : "0.14",
+        class: idx % 3 === 0 ? "me-star-twinkle" : "",
+      }));
+    });
+    svg.appendChild(bgG);
+
+    // Inner watched orbit guide rings
+    for (const r of [68, 114]) {
+      svg.appendChild(svgEl("circle", {
+        cx, cy, r,
+        fill: "none",
+        stroke: "currentColor",
+        "stroke-opacity": "0.13",
+        "stroke-width": "1",
+      }));
+    }
+
+    // Group unexplored members into 4 debut-era concentric outer rings (earliest -> inner, newest -> outer)
     function debutTierIndex(m) {
       const yr = Number(String(m.debut_date || "").slice(0, 4));
       if (!Number.isFinite(yr) || yr <= 0) return 3;
@@ -383,108 +411,145 @@
       return 3;                 // 2025+ 新世代 / 其他
     }
 
-    const outerRingDefs = [
-      { r: 150, speed: 0.0024, members: [] },
-      { r: 172, speed: 0.0019, members: [] },
-      { r: 194, speed: 0.0015, members: [] },
-      { r: 216, speed: 0.0012, members: [] },
+    const outerRings = [
+      { r: 146, speedClass: "me-orbit-ring-1", members: [] },
+      { r: 166, speedClass: "me-orbit-ring-2", members: [] },
+      { r: 186, speedClass: "me-orbit-ring-3", members: [] },
+      { r: 206, speedClass: "me-orbit-ring-4", members: [] },
     ];
     for (const m of unwatched) {
-      outerRingDefs[debutTierIndex(m)].members.push(m);
+      outerRings[debutTierIndex(m)].members.push(m);
     }
 
-    // Orbit ring paths layer (behind/through nodes)
-    const orbitLayer = svgEl("g", { class: "me-3d-orbits", "aria-hidden": "true" });
-    svg.appendChild(orbitLayer);
-
-    const orbitMeta = [
-      { r: 68, dashed: false, opacity: 0.22 },
-      { r: 114, dashed: false, opacity: 0.18 },
-      ...outerRingDefs.filter((o) => o.members.length > 0).map((o) => ({ r: o.r, dashed: true, opacity: 0.17 })),
-    ];
-    const orbitPaths = orbitMeta.map((om) => {
-      const p = svgEl("path", {
-        fill: "none",
-        stroke: "#9cb8ff",
-        "stroke-opacity": String(om.opacity),
-        "stroke-width": om.dashed ? "1" : "1.1",
-        "stroke-dasharray": om.dashed ? "3 5" : "none",
-      });
-      orbitLayer.appendChild(p);
-      return { r: om.r, el: p };
-    });
-
-    const nodeLayer = svgEl("g", { class: "me-3d-nodes" });
-    svg.appendChild(nodeLayer);
-
-    const nodes = [];
-    let isDragging = false;
-    let dragMoved = false;
-
-    // 1. Unexplored outer debut-era ring nodes (grey dots, sorted by debut_date)
-    outerRingDefs.forEach((ring, ringIdx) => {
+    // Draw outer debut-era rings and rotating 4-point grey stars
+    outerRings.forEach((ring, ringIdx) => {
       if (ring.members.length === 0) return;
       ring.members.sort((a, b) => String(a.debut_date || "9999").localeCompare(String(b.debut_date || "9999")));
-      const offset = ringIdx * 0.45;
+      svg.appendChild(svgEl("circle", {
+        cx, cy, r: ring.r,
+        fill: "none",
+        stroke: "currentColor",
+        "stroke-opacity": "0.11",
+        "stroke-dasharray": "2 6",
+      }));
+      const orbitG = svgEl("g", { class: `me-orbit-group ${ring.speedClass}` });
+      const offsetAngle = ringIdx * 0.42 - Math.PI / 2;
       ring.members.forEach((m, i) => {
-        const baseAngle = (i / Math.max(1, ring.members.length)) * Math.PI * 2 + offset;
+        const angle = (i / Math.max(1, ring.members.length)) * Math.PI * 2 + offsetAngle;
+        const x = cx + Math.cos(angle) * ring.r;
+        const y = cy + Math.sin(angle) * ring.r;
         const isFav = state.favorites.has(m.channel_id);
+        const starOuter = isFav ? 7.6 : (i % 3 === 0 ? 6.2 : 5.1);
+        const starInner = starOuter * 0.36;
         const g = svgEl("g", { class: "bubble-node" });
-        g.appendChild(svgEl("circle", {
-          cx: "0",
-          cy: "0",
-          r: isFav ? "5.6" : "4.1",
-          fill: isFav ? (m.accent || "#8fb3ff") : "#9aa8c7",
-          "fill-opacity": isFav ? "0.9" : "0.52",
+        // Invisible hit area for effortless clicking
+        g.appendChild(svgEl("circle", { cx: x.toFixed(1), cy: y.toFixed(1), r: "10", fill: "transparent" }));
+        g.appendChild(svgEl("path", {
+          d: fourPointStarPath(x, y, starOuter, starInner),
+          fill: isFav ? m.accent : "currentColor",
+          "fill-opacity": isFav ? "0.86" : (i % 2 === 0 ? "0.34" : "0.24"),
         }));
         const title = svgEl("title");
         title.textContent = `${m.name}${m.unit ? ` · ${m.unit}` : ""}（尚未探索）`;
         g.appendChild(title);
-        g.addEventListener("click", () => {
-          if (dragMoved) return;
-          renderBubbleInspector(m, null, state);
-        });
-        nodeLayer.appendChild(g);
-        nodes.push({
-          el: g,
-          orbitR: ring.r,
-          baseAngle,
-          speed: ring.speed,
-          y3: 0,
-          isSun: false,
-          isWatched: false,
-          z: 0,
-        });
+        g.addEventListener("click", () => renderBubbleInspector(m, null, state));
+        orbitG.appendChild(g);
       });
+      svg.appendChild(orbitG);
     });
 
-    // 2. Watched inner planets (rank #1 = glowing center sun; others evenly spaced on non-overlapping inner rings)
-    const innerRing1 = watched.slice(1, 7);  // up to 6 planets on r = 68
-    const innerRing2 = watched.slice(7);     // remaining planets on r = 114
+    // Place watched members on non-overlapping inner rings + constellation lines
+    const watchedOrbitG = svgEl("g", { class: "me-orbit-group me-orbit-watched" });
+    svg.appendChild(watchedOrbitG);
 
-    function buildWatchedNode(m, rankIdx, orbitR, baseAngle, speed, y3) {
+    const innerRing1 = watched.slice(1, 7);
+    const innerRing2 = watched.slice(7);
+    const placedInner = [];
+
+    innerRing1.forEach((m, i) => {
+      const a = (i / Math.max(1, innerRing1.length)) * Math.PI * 2 - Math.PI / 2 + 0.25;
+      placedInner.push({ m, rankIdx: i + 1, x: cx + Math.cos(a) * 68, y: cy + Math.sin(a) * 68, ring: 1 });
+    });
+    innerRing2.forEach((m, i) => {
+      const a = (i / Math.max(1, innerRing2.length)) * Math.PI * 2 - Math.PI / 2 + 0.75;
+      placedInner.push({ m, rankIdx: i + 1 + innerRing1.length, x: cx + Math.cos(a) * 114, y: cy + Math.sin(a) * 114, ring: 2 });
+    });
+
+    // Draw subtle constellation lines linking primary star -> ring 1 -> ring 2
+    const linesG = svgEl("g", { class: "me-constellation-lines", "aria-hidden": "true" });
+    const ring1Pts = placedInner.filter((p) => p.ring === 1);
+    const ring2Pts = placedInner.filter((p) => p.ring === 2);
+    for (const p of ring1Pts) {
+      linesG.appendChild(svgEl("line", {
+        x1: cx, y1: cy, x2: p.x.toFixed(1), y2: p.y.toFixed(1),
+        stroke: "currentColor", "stroke-opacity": "0.14", "stroke-width": "1",
+      }));
+    }
+    for (let i = 0; i < ring1Pts.length; i++) {
+      const a = ring1Pts[i];
+      const b = ring1Pts[(i + 1) % ring1Pts.length];
+      if (ring1Pts.length > 2) {
+        linesG.appendChild(svgEl("line", {
+          x1: a.x.toFixed(1), y1: a.y.toFixed(1), x2: b.x.toFixed(1), y2: b.y.toFixed(1),
+          stroke: "currentColor", "stroke-opacity": "0.1", "stroke-width": "0.9", "stroke-dasharray": "2 4",
+        }));
+      }
+    }
+    for (const p2 of ring2Pts) {
+      if (ring1Pts.length > 0) {
+        let nearest = ring1Pts[0];
+        let bestD = Infinity;
+        for (const p1 of ring1Pts) {
+          const d = Math.hypot(p2.x - p1.x, p2.y - p1.y);
+          if (d < bestD) { bestD = d; nearest = p1; }
+        }
+        linesG.appendChild(svgEl("line", {
+          x1: nearest.x.toFixed(1), y1: nearest.y.toFixed(1), x2: p2.x.toFixed(1), y2: p2.y.toFixed(1),
+          stroke: "currentColor", "stroke-opacity": "0.11", "stroke-width": "0.9",
+        }));
+      }
+    }
+    watchedOrbitG.appendChild(linesG);
+
+    function drawWatchedStar(m, rankIdx, x, y, parentG) {
       const st = statByCh.get(m.channel_id);
       const ratio = Math.sqrt(Number(st.watch_seconds || 0) / maxSec);
-      const radius = rankIdx === 0 ? 31 : Math.round(14 + ratio * 14); // 14..28px, sun=31px
-      const g = svgEl("g", { class: "bubble-node" });
+      const radius = rankIdx === 0 ? 31 : Math.round(14 + ratio * 13); // 14..27px, primary=31px
+      const g = svgEl("g", { class: rankIdx === 0 ? "bubble-node" : "bubble-node me-bubble-upright" });
+      if (rankIdx > 0) {
+        g.style.transformOrigin = `${x.toFixed(1)}px ${y.toFixed(1)}px`;
+      }
 
       if (rankIdx === 0) {
-        const glowId = "hv-sun-glow";
+        // Subtle celestial halo & 4 accent star glints around primary star
+        const glowId = "hv-primary-halo";
         const radGrad = svgEl("radialGradient", { id: glowId });
-        const c1 = svgEl("stop", { offset: "0%", "stop-color": m.accent || "#5b8def", "stop-opacity": "0.65" });
-        const c2 = svgEl("stop", { offset: "65%", "stop-color": m.accent || "#5b8def", "stop-opacity": "0.18" });
-        const c3 = svgEl("stop", { offset: "100%", "stop-color": m.accent || "#5b8def", "stop-opacity": "0" });
-        radGrad.appendChild(c1);
-        radGrad.appendChild(c2);
-        radGrad.appendChild(c3);
+        radGrad.appendChild(svgEl("stop", { offset: "0%", "stop-color": m.accent || "#5b8def", "stop-opacity": "0.34" }));
+        radGrad.appendChild(svgEl("stop", { offset: "70%", "stop-color": m.accent || "#5b8def", "stop-opacity": "0.1" }));
+        radGrad.appendChild(svgEl("stop", { offset: "100%", "stop-color": m.accent || "#5b8def", "stop-opacity": "0" }));
         defs.appendChild(radGrad);
-        g.appendChild(svgEl("circle", { cx: "0", cy: "0", r: String(radius + 22), fill: `url(#${glowId})` }));
+        g.appendChild(svgEl("circle", { cx: x.toFixed(1), cy: y.toFixed(1), r: String(radius + 16), fill: `url(#${glowId})` }));
+        g.appendChild(svgEl("circle", {
+          cx: x.toFixed(1), cy: y.toFixed(1), r: String(radius + 6),
+          fill: "none", stroke: m.accent || "#5b8def", "stroke-opacity": "0.35", "stroke-dasharray": "2 4",
+        }));
+        for (let k = 0; k < 4; k++) {
+          const ga = (k * Math.PI) / 2 + Math.PI / 4;
+          const gx = x + Math.cos(ga) * (radius + 9);
+          const gy = y + Math.sin(ga) * (radius + 9);
+          g.appendChild(svgEl("path", {
+            d: fourPointStarPath(gx, gy, 4.4, 1.5),
+            fill: m.accent || "#5b8def",
+            "fill-opacity": "0.75",
+            class: "me-star-twinkle",
+          }));
+        }
       }
 
       // Base accent color circle
       g.appendChild(svgEl("circle", {
-        cx: "0",
-        cy: "0",
+        cx: x.toFixed(1),
+        cy: y.toFixed(1),
         r: String(radius),
         fill: m.accent || "#5b8def",
         "fill-opacity": "0.94",
@@ -494,51 +559,51 @@
       if (m.avatar_url) {
         const clipId = `hv-bclip-${rankIdx}`;
         const clip = svgEl("clipPath", { id: clipId });
-        clip.appendChild(svgEl("circle", { cx: "0", cy: "0", r: String(radius) }));
+        clip.appendChild(svgEl("circle", { cx: x.toFixed(1), cy: y.toFixed(1), r: String(radius) }));
         defs.appendChild(clip);
 
         g.appendChild(svgEl("image", {
           href: m.avatar_url,
-          x: String(-radius),
-          y: String(-radius),
+          x: (x - radius).toFixed(1),
+          y: (y - radius).toFixed(1),
           width: String(radius * 2),
           height: String(radius * 2),
           preserveAspectRatio: "xMidYMid slice",
           "clip-path": `url(#${clipId})`,
-          opacity: "0.46",
+          opacity: "0.45",
         }));
 
         g.appendChild(svgEl("circle", {
-          cx: "0",
-          cy: "0",
+          cx: x.toFixed(1),
+          cy: y.toFixed(1),
           r: String(radius),
           fill: "#000000",
           "fill-opacity": "0.22",
         }));
       }
 
-      // Crisp ring border (gold for followed, soft luminous white for explored)
+      // Crisp ring border (gold for followed, white for explored)
       g.appendChild(svgEl("circle", {
-        cx: "0",
-        cy: "0",
+        cx: x.toFixed(1),
+        cy: y.toFixed(1),
         r: String(radius),
         fill: "none",
-        stroke: state.favorites.has(m.channel_id) ? "#ffd54f" : "rgba(255,255,255,0.88)",
+        stroke: state.favorites.has(m.channel_id) ? "#ffd54f" : "#ffffff",
         "stroke-width": state.favorites.has(m.channel_id) ? "2.6" : "1.5",
       }));
 
       if (radius >= 14) {
         const shortName = m.name.slice(0, 4);
         const label = svgEl("text", {
-          x: "0",
-          y: "3.5",
+          x: x.toFixed(1),
+          y: (y + 3.5).toFixed(1),
           "text-anchor": "middle",
           fill: "#ffffff",
           "font-size": radius >= 25 ? "11.5" : "9.5",
           "font-weight": "800",
           "paint-order": "stroke",
-          stroke: "rgba(0,0,0,0.68)",
-          "stroke-width": "2.4",
+          stroke: "rgba(0,0,0,0.62)",
+          "stroke-width": "2.2",
         });
         label.textContent = shortName;
         g.appendChild(label);
@@ -548,151 +613,22 @@
       title.textContent = `${m.name}：${st.percentage}%（${formatDuration(st.watch_seconds)}）— 點擊複選疊加趨勢`;
       g.appendChild(title);
       g.addEventListener("click", () => {
-        if (dragMoved) return;
         if (selectedChannelIds.has(m.channel_id)) selectedChannelIds.delete(m.channel_id);
         else selectedChannelIds.add(m.channel_id);
         renderBubbleInspector(m, st, state);
         loadDashboard();
       });
-      nodeLayer.appendChild(g);
-      nodes.push({
-        el: g,
-        orbitR,
-        baseAngle,
-        speed,
-        y3,
-        isSun: rankIdx === 0,
-        isWatched: true,
-        z: 0,
-      });
+      parentG.appendChild(g);
     }
 
+    for (const p of placedInner) {
+      drawWatchedStar(p.m, p.rankIdx, p.x, p.y, watchedOrbitG);
+    }
     if (watched.length > 0) {
-      buildWatchedNode(watched[0], 0, 0, 0, 0, 0);
-    }
-    innerRing1.forEach((m, i) => {
-      const angle = (i / Math.max(1, innerRing1.length)) * Math.PI * 2 + 0.35;
-      buildWatchedNode(m, i + 1, 68, angle, 0.0034, (i % 2 === 0 ? -5 : 5));
-    });
-    innerRing2.forEach((m, i) => {
-      const angle = (i / Math.max(1, innerRing2.length)) * Math.PI * 2 + 0.9;
-      buildWatchedNode(m, i + 1 + innerRing1.length, 114, angle, 0.0027, (i % 2 === 0 ? 6 : -6));
-    });
-
-    // 3D state & interactive drag/hover
-    let tilt = 0.66; // ~38 deg planetary perspective
-    let yawOffset = 0;
-    let timeTick = 0;
-    let isHovered = false;
-    let lastPtrX = 0;
-    let lastPtrY = 0;
-    let dragDist = 0;
-    const reducedMotion = Boolean(global.matchMedia && global.matchMedia("(prefers-reduced-motion: reduce)").matches);
-
-    function project3D(x3, y3, z3) {
-      const sinT = Math.sin(tilt);
-      const cosT = Math.cos(tilt);
-      const py = y3 * cosT - z3 * sinT;
-      const pz = y3 * sinT + z3 * cosT;
-      const scale = fov / (fov + pz);
-      return { sx: cx + x3 * scale, sy: cy + py * scale, scale, pz };
+      drawWatchedStar(watched[0], 0, cx, cy, svg);
     }
 
-    function updateOrbitPaths() {
-      const steps = 60;
-      for (const op of orbitPaths) {
-        let d = "";
-        for (let k = 0; k <= steps; k++) {
-          const a = (k / steps) * Math.PI * 2;
-          const p = project3D(Math.cos(a) * op.r, 0, Math.sin(a) * op.r);
-          d += (k === 0 ? "M" : "L") + p.sx.toFixed(1) + " " + p.sy.toFixed(1) + " ";
-        }
-        op.el.setAttribute("d", d + "Z");
-      }
-    }
-
-    let lastTiltRendered = -1;
-    function renderFrame() {
-      if (Math.abs(tilt - lastTiltRendered) > 0.0005) {
-        updateOrbitPaths();
-        lastTiltRendered = tilt;
-      }
-
-      for (const n of nodes) {
-        if (n.isSun) {
-          n.z = 0;
-          n.el.setAttribute("transform", `translate(${cx.toFixed(1)},${cy.toFixed(1)})`);
-          n.el.setAttribute("opacity", "1");
-          continue;
-        }
-        const a = n.baseAngle + yawOffset + timeTick * n.speed;
-        const x3 = Math.cos(a) * n.orbitR;
-        const z3 = Math.sin(a) * n.orbitR;
-        const p = project3D(x3, n.y3, z3);
-        n.z = p.pz;
-        const depthNorm = Math.max(0, Math.min(1, (220 - p.pz) / 440)); // 0=back, 1=front
-        const op = n.isWatched
-          ? (0.64 + depthNorm * 0.36).toFixed(2)
-          : (0.35 + depthNorm * 0.65).toFixed(2);
-        n.el.setAttribute("transform", `translate(${p.sx.toFixed(1)},${p.sy.toFixed(1)}) scale(${p.scale.toFixed(3)})`);
-        n.el.setAttribute("opacity", op);
-      }
-
-      // Painter's algorithm: farthest back (largest pz) rendered first
-      nodes.sort((a, b) => b.z - a.z);
-      for (const n of nodes) {
-        nodeLayer.appendChild(n.el);
-      }
-    }
-
-    function tick() {
-      if (!document.hidden && !isHovered && !isDragging && !reducedMotion) {
-        timeTick += 1;
-        renderFrame();
-      }
-      constellationRafId = global.requestAnimationFrame(tick);
-    }
-
-    svg.addEventListener("pointerenter", () => { isHovered = true; });
-    svg.addEventListener("pointerleave", () => { isHovered = false; });
-    svg.addEventListener("pointerdown", (ev) => {
-      isDragging = true;
-      dragMoved = false;
-      dragDist = 0;
-      lastPtrX = ev.clientX;
-      lastPtrY = ev.clientY;
-      svg.classList.add("is-dragging");
-      try { svg.setPointerCapture(ev.pointerId); } catch {}
-    });
-    svg.addEventListener("pointermove", (ev) => {
-      if (!isDragging) return;
-      const dx = ev.clientX - lastPtrX;
-      const dy = ev.clientY - lastPtrY;
-      lastPtrX = ev.clientX;
-      lastPtrY = ev.clientY;
-      dragDist += Math.hypot(dx, dy);
-      if (dragDist >= 6) dragMoved = true;
-      yawOffset += dx * 0.008;
-      tilt = Math.max(0.22, Math.min(1.18, tilt + dy * 0.006));
-      renderFrame();
-    });
-    const endDrag = (ev) => {
-      if (!isDragging) return;
-      isDragging = false;
-      svg.classList.remove("is-dragging");
-      try { svg.releasePointerCapture(ev.pointerId); } catch {}
-      if (dragMoved) {
-        global.setTimeout(() => { dragMoved = false; }, 50);
-      }
-    };
-    svg.addEventListener("pointerup", endDrag);
-    svg.addEventListener("pointercancel", endDrag);
-
-    renderFrame();
     container.appendChild(svg);
-    if (!reducedMotion) {
-      constellationRafId = global.requestAnimationFrame(tick);
-    }
     if (watched.length > 0) {
       renderBubbleInspector(watched[0], statByCh.get(watched[0].channel_id), state);
     }
@@ -726,7 +662,6 @@
     const banner = $("meModeBanner");
     const actions = $("meAuthActions");
     const syncToggle = $("meSyncToggle");
-    const musicSyncToggle = $("meMusicSyncToggle");
     const pauseToggle = $("mePauseToggle");
     actions.replaceChildren();
 
@@ -734,10 +669,6 @@
       banner.textContent = `已登入：${state.user.name || "Google 帳號"}（資料已同步至雲端帳號）`;
       syncToggle.disabled = false;
       syncToggle.checked = Boolean(state.user.sync_yt_embed);
-      if (musicSyncToggle) {
-        musicSyncToggle.disabled = false;
-        musicSyncToggle.checked = Boolean(state.user.settings && state.user.settings.sync_yt_music);
-      }
       pauseToggle.disabled = false;
       pauseToggle.checked = Boolean(state.user.pause_history);
 
@@ -1330,24 +1261,6 @@
         ? (checked ? "已開啟：下次載入播放器將改用標準 YouTube 嵌入" : "已關閉：改回 youtube-nocookie 隱私模式")
         : "儲存失敗，請稍後再試";
     });
-
-    const musicSyncToggle = $("meMusicSyncToggle");
-    if (musicSyncToggle) {
-      musicSyncToggle.addEventListener("change", async (e) => {
-        const checked = e.target.checked;
-        $("meSettingStatus").textContent = "儲存中…";
-        const curState = global.HoloUser ? global.HoloUser.getState() : null;
-        const prevSettings = (curState && curState.user && curState.user.settings && typeof curState.user.settings === "object")
-          ? curState.user.settings
-          : {};
-        const res = await global.HoloUser.updateSettings({
-          settings: { ...prevSettings, sync_yt_music: checked },
-        });
-        $("meSettingStatus").textContent = res.ok
-          ? (checked ? "已開啟：下次載入歌回播放器將改用標準 YouTube 嵌入" : "已關閉：歌回改回 youtube-nocookie 隱私模式")
-          : "儲存失敗，請稍後再試";
-      });
-    }
 
     $("mePauseToggle").addEventListener("change", async (e) => {
       const checked = e.target.checked;

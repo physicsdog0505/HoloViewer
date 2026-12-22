@@ -964,28 +964,83 @@ html.dark .me-danger-btn {
   }
 }
 
-/* 3D Deep-Space Constellation */
+/* Flat 2D Starry Constellation (clean theme surface, slow orbital spin, pauses on hover) */
+@keyframes meOrbitSpin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes meStarTwinkle {
+  0%, 100% {
+    opacity: 0.28;
+  }
+  50% {
+    opacity: 0.85;
+  }
+}
+
 .me-constellation {
   border-radius: 14px;
   overflow: hidden;
-  background: radial-gradient(circle at 50% 45%, #172142 0%, #0b1024 54%, #050712 100%);
-  border: 1px solid rgba(148, 179, 255, 0.2);
-  box-shadow: inset 0 0 36px rgba(91, 141, 239, 0.14);
+  background: transparent;
 }
 
 .me-constellation svg {
   display: block;
   width: 100%;
   height: auto;
-  touch-action: none;
-  user-select: none;
-  cursor: grab;
-}
-
-.me-constellation svg.is-dragging {
-  cursor: grabbing;
 }
 
 .me-constellation .bubble-node {
   cursor: pointer;
+}
+
+.me-constellation .me-star-twinkle {
+  animation: meStarTwinkle 3.8s ease-in-out infinite;
+}
+
+.me-constellation .me-orbit-group {
+  transform-origin: 230px 230px;
+  animation: meOrbitSpin 130s linear infinite;
+}
+
+.me-constellation .me-orbit-watched {
+  animation-duration: 140s;
+}
+
+.me-constellation .me-bubble-upright {
+  animation: meOrbitSpin 140s linear infinite reverse;
+}
+
+.me-constellation .me-orbit-ring-1 {
+  animation-duration: 120s;
+}
+
+.me-constellation .me-orbit-ring-2 {
+  animation-duration: 155s;
+}
+
+.me-constellation .me-orbit-ring-3 {
+  animation-duration: 190s;
+}
+
+.me-constellation .me-orbit-ring-4 {
+  animation-duration: 225s;
+}
+
+.me-constellation:hover .me-orbit-group,
+.me-constellation:hover .me-bubble-upright {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .me-constellation .me-orbit-group,
+  .me-constellation .me-bubble-upright,
+  .me-constellation .me-star-twinkle {
+    animation: none;
+  }
 }
