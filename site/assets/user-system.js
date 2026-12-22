@@ -602,13 +602,20 @@
     return !isFav;
   }
 
+  function detectDefaultSource() {
+    const p = String(global.location?.pathname || "");
+    return p === "/m" || p.startsWith("/m/") ? "music" : "viewer";
+  }
+
   function trackVideoMeta(videoId, meta) {
     if (!VIDEO_ID_RE.test(String(videoId || "")) || !meta) return;
     const prev = videoMetaCache.get(videoId) || {};
+    const src = meta.source === "music" ? "music" : meta.source === "viewer" ? "viewer" : (prev.source || detectDefaultSource());
     videoMetaCache.set(videoId, {
       channel_id: CHANNEL_ID_RE.test(String(meta.channel_id || "")) ? meta.channel_id : prev.channel_id || "",
       channel_name: String(meta.channel_name || prev.channel_name || "").trim(),
       video_title: String(meta.video_title || prev.video_title || "").trim(),
+      source: src,
     });
   }
 
@@ -643,6 +650,7 @@
       channel_id: meta.channel_id,
       channel_name: meta.channel_name || "",
       video_title: meta.video_title || "",
+      source: meta.source === "music" ? "music" : detectDefaultSource(),
       delta_seconds: delta,
       last_position: Math.max(0, Math.round(session.lastPosition || 0)),
       stat_date: localDateStr(),

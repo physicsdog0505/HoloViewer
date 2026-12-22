@@ -9,7 +9,7 @@
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="stylesheet" href="/assets/shared-shell.css?v=2">
 <link rel="stylesheet" href="/assets/user-system.css?v=2">
-<link rel="stylesheet" href="/assets/me-dashboard.css?v=2">
+<link rel="stylesheet" href="/assets/me-dashboard.css?v=3">
 <script src="/assets/site-theme.js"></script>
 <link rel="stylesheet" href="/assets/site-dark.css">
 <link rel="stylesheet" href="/assets/oshi/oshi-ui-base.css">
@@ -61,6 +61,11 @@
           <h2>觀看總覽</h2>
         </div>
         <div class="me-filter-bar">
+          <div id="meSourceTabs" class="me-range-tabs me-source-tabs" role="tablist" aria-label="資料來源篩選">
+            <button type="button" data-source="all" class="active" role="tab" aria-selected="true">全部</button>
+            <button type="button" data-source="viewer" role="tab" aria-selected="false">直播</button>
+            <button type="button" data-source="music" role="tab" aria-selected="false">歌回</button>
+          </div>
           <div id="meRangeTabs" class="me-range-tabs" role="tablist" aria-label="統計時間範圍">
             <button type="button" data-range="all" class="active" role="tab" aria-selected="true">全部</button>
             <button type="button" data-range="30d" role="tab" aria-selected="false">近 30 天</button>
@@ -81,7 +86,7 @@
           <div id="kpiHours" class="me-kpi-value">0 分鐘</div>
         </div>
         <div class="me-kpi-card card-box">
-          <div class="me-kpi-label">區間觀看影片</div>
+          <div id="kpiVideosLabel" class="me-kpi-label">區間觀看影片</div>
           <div id="kpiVideos" class="me-kpi-value">0 支</div>
         </div>
         <div class="me-kpi-card card-box">
@@ -135,6 +140,11 @@
     <section class="card-box me-panel">
       <h2>最近觀看紀錄</h2>
       <div id="meRecentList" class="me-recent-list"></div>
+    </section>
+
+    <section class="card-box me-panel">
+      <h2>最近聽過</h2>
+      <div id="meRecentMusicList" class="me-recent-list"></div>
     </section>
     </div>
 
@@ -222,7 +232,7 @@
 </main>
 
 <script src="/assets/config.js"></script>
-<script src="/assets/user-system.js"></script>
-<script src="/assets/me-dashboard.js"></script>
+<script src="/assets/user-system.js?v=3"></script>
+<script src="/assets/me-dashboard.js?v=3"></script>
 </body>
 </html>

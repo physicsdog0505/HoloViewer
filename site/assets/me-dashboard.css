@@ -385,6 +385,20 @@
   gap: 6px;
 }
 
+.me-source-tabs {
+  padding-right: 8px;
+  margin-right: 2px;
+  border-right: 1px solid rgba(128, 128, 128, 0.22);
+}
+
+@media (max-width: 640px) {
+  .me-source-tabs {
+    padding-right: 0;
+    margin-right: 0;
+    border-right: 0;
+  }
+}
+
 .me-range-tabs button {
   padding: 5px 12px;
   border-radius: 999px;

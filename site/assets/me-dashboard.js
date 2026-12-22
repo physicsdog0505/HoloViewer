@@ -10,6 +10,7 @@
   const SITE_LAUNCH_YEAR = 2026; // Years prior to site launch have no watch records and render disabled
   const DEMO_SEEDED_KEY = "hv_local_demo_seeded_v2";
   let currentRange = "all"; // all | 30d | 7d | year | month
+  let currentSource = "all"; // all | viewer | music
   let selectedYear = "";
   let selectedMonth = "";
   const selectedChannelIds = new Set(); // multi-select member overlay for trend chart & recent list
@@ -1112,9 +1113,13 @@
     const favVideos = Array.isArray(data.favorites) ? data.favorites.filter((f) => f.target_type === "video") : [];
     const totalRoster = Math.max(68, memberDirectory.length);
 
+    const srcLabel = currentSource === "viewer" ? "直播觀看時長" : currentSource === "music" ? "歌回聆聽時長" : "累計總觀看時長";
+    const vidLabel = currentSource === "viewer" ? "區間觀看直播" : currentSource === "music" ? "區間聆聽歌回" : "區間觀看影片";
     const rangeHintEl = $("meRangeHint");
     if (rangeHintEl) rangeHintEl.textContent = `目前統計範圍：${rangeLabel}（總時長、探索星圖、每日趨勢與成員佔比皆同步連動）`;
-    $("kpiHoursLabel").textContent = `累計總觀看時長（${rangeLabel}）`;
+    $("kpiHoursLabel").textContent = `${srcLabel}（${rangeLabel}）`;
+    const vidLblEl = $("kpiVideosLabel");
+    if (vidLblEl) vidLblEl.textContent = vidLabel;
     $("kpiHours").textContent = formatDuration(summary.total_seconds);
     $("kpiVideos").textContent = `${summary.total_videos} 支`;
     const explored = Math.min(totalRoster, Number(summary.total_channels || 0));
@@ -1208,13 +1213,15 @@
     // Favorite videos (dedicated Saved Videos tab with VOD multi-select)
     renderSavedVideosTab(favVideos, recent, state);
 
-    // Recent watch history
-    const recentBox = $("meRecentList");
-    recentBox.replaceChildren();
-    if (recent.length === 0) {
-      recentBox.appendChild(el("div", "me-empty", "目前沒有觀看紀錄。"));
-    } else {
-      for (const r of recent) {
+    // Recent watch history (viewer) & Recent music history (/m/) in two separate sections
+    function renderHistoryRows(container, list, isMusic, emptyText) {
+      if (!container) return;
+      container.replaceChildren();
+      if (list.length === 0) {
+        container.appendChild(el("div", "me-empty", emptyText));
+        return;
+      }
+      for (const r of list) {
         const row = el("div", "me-recent-item");
         const img = el("img", "me-recent-thumb");
         img.src = `https://i.ytimg.com/vi/${encodeURIComponent(r.video_id)}/mqdefault.jpg`;
@@ -1224,16 +1231,23 @@
 
         const info = el("div");
         const titleLink = el("a", "me-recent-title", r.video_title || r.video_id);
-        const posParam = Number(r.last_position || 0) > 10 ? `&t=${Math.floor(r.last_position)}` : "";
-        titleLink.href = `/viewer/?stream=${encodeURIComponent(r.video_id)}${posParam}`;
+        const posSec = Math.floor(Number(r.last_position || 0));
+        if (isMusic) {
+          titleLink.href = posSec > 10
+            ? `/m/${encodeURIComponent(r.video_id)}/${posSec}`
+            : `/m/${encodeURIComponent(r.video_id)}`;
+        } else {
+          const posParam = posSec > 10 ? `&t=${posSec}` : "";
+          titleLink.href = `/viewer/?stream=${encodeURIComponent(r.video_id)}${posParam}`;
+        }
         info.appendChild(titleLink);
 
         const subParts = [
           r.channel_name || memberById.get(r.channel_id)?.name || r.channel_id,
           `累計 ${formatDuration(r.watch_seconds)}`,
         ];
-        if (Number(r.last_position || 0) > 10) {
-          subParts.push(`續看點 ${formatPosition(r.last_position)}`);
+        if (posSec > 10) {
+          subParts.push(`${isMusic ? "續聽點" : "續看點"} ${formatPosition(posSec)}`);
         }
         if (r.last_watched_at) subParts.push(formatDate(r.last_watched_at));
         info.appendChild(el("div", "me-recent-sub", subParts.join(" · ")));
@@ -1257,8 +1271,9 @@
         const delBtn = el("button", "me-secondary-btn", "移除");
         delBtn.type = "button";
         delBtn.addEventListener("click", async () => {
+          const srcKey = isMusic ? "music" : "viewer";
           if (state.authenticated) {
-            await fetch(`/api/user/watch?video_id=${encodeURIComponent(r.video_id)}`, {
+            await fetch(`/api/user/watch?video_id=${encodeURIComponent(r.video_id)}&source=${srcKey}`, {
               method: "DELETE",
               credentials: "same-origin",
             });
@@ -1269,9 +1284,14 @@
         });
         actWrap.appendChild(delBtn);
         row.appendChild(actWrap);
-        recentBox.appendChild(row);
+        container.appendChild(row);
       }
     }
+
+    const viewerRecent = recent.filter((r) => r.source !== "music").slice(0, 50);
+    const musicRecent = recent.filter((r) => r.source === "music").slice(0, 50);
+    renderHistoryRows($("meRecentList"), viewerRecent, false, "目前沒有直播觀看紀錄。");
+    renderHistoryRows($("meRecentMusicList"), musicRecent, true, "目前沒有歌回聆聽紀錄，去 HoloDocchi Music 聽幾首歌就會出現在這裡。");
   }
 
   async function loadDashboard() {
@@ -1307,7 +1327,7 @@
     renderHeaderAndSettings(fresh);
 
     try {
-      const q = new URLSearchParams({ range: currentRange });
+      const q = new URLSearchParams({ range: currentRange, source: currentSource });
       if (currentRange === "year" && selectedYear) q.set("year", selectedYear);
       if (currentRange === "month" && selectedMonth) q.set("month", selectedMonth);
       if (selectedChannelIds.size > 0) q.set("channel_ids", Array.from(selectedChannelIds).join(","));
@@ -1324,6 +1344,19 @@
   }
 
   function updateRangeControlStyles() {
+    const sourceTabs = $("meSourceTabs")?.querySelectorAll("button[data-source]") || [];
+    for (const btn of sourceTabs) {
+      btn.addEventListener("click", () => {
+        currentSource = btn.dataset.source || "all";
+        for (const b of sourceTabs) {
+          const active = b.dataset.source === currentSource;
+          b.classList.toggle("active", active);
+          b.setAttribute("aria-selected", String(active));
+        }
+        loadDashboard();
+      });
+    }
+
     const tabs = $("meRangeTabs").querySelectorAll("button[data-range]");
     for (const b of tabs) {
       const active = b.dataset.range === currentRange;
@@ -1369,6 +1402,19 @@
       $("meSettingStatus").textContent = "已清空站內觀看紀錄";
       loadDashboard();
     });
+
+    const sourceTabs = $("meSourceTabs")?.querySelectorAll("button[data-source]") || [];
+    for (const btn of sourceTabs) {
+      btn.addEventListener("click", () => {
+        currentSource = btn.dataset.source || "all";
+        for (const b of sourceTabs) {
+          const active = b.dataset.source === currentSource;
+          b.classList.toggle("active", active);
+          b.setAttribute("aria-selected", String(active));
+        }
+        loadDashboard();
+      });
+    }
 
     const tabs = $("meRangeTabs").querySelectorAll("button[data-range]");
     for (const btn of tabs) {

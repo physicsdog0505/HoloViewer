@@ -471,13 +471,14 @@ async function handlePostWatch(request, env, url) {
   const videoTitle = cleanText(body.video_title, 200);
   const channelName = cleanText(body.channel_name, 100);
   const statDate = STAT_DATE_RE.test(String(body.stat_date || "")) ? String(body.stat_date) : utcDateStr(now);
+  const source = body.source === "music" ? "music" : "viewer";
 
   const stmts = [
     env.USER_DB.prepare(
       `INSERT INTO watch_history
-         (user_id, video_id, channel_id, video_title, channel_name, watch_seconds, last_position, watch_count, first_watched_at, last_watched_at)
-       VALUES (?, ?, ?, ?, ?, ?, ?, 1, ?, ?)
-       ON CONFLICT(user_id, video_id) DO UPDATE SET
+         (user_id, video_id, source, channel_id, video_title, channel_name, watch_seconds, last_position, watch_count, first_watched_at, last_watched_at)
+       VALUES (?, ?, ?, ?, ?, ?, ?, ?, 1, ?, ?)
+       ON CONFLICT(user_id, video_id, source) DO UPDATE SET
          channel_id = CASE WHEN excluded.channel_id != '' THEN excluded.channel_id ELSE watch_history.channel_id END,
          video_title = CASE WHEN excluded.video_title != '' THEN excluded.video_title ELSE watch_history.video_title END,
          channel_name = CASE WHEN excluded.channel_name != '' THEN excluded.channel_name ELSE watch_history.channel_name END,
@@ -485,18 +486,18 @@ async function handlePostWatch(request, env, url) {
          last_position = CASE WHEN excluded.last_position > 0 THEN excluded.last_position ELSE watch_history.last_position END,
          watch_count = CASE WHEN (excluded.last_watched_at - watch_history.last_watched_at) > 1800 THEN watch_history.watch_count + 1 ELSE watch_history.watch_count END,
          last_watched_at = excluded.last_watched_at`
-    ).bind(userId, videoId, channelId, videoTitle, channelName, deltaSec, lastPos, now, now),
+    ).bind(userId, videoId, source, channelId, videoTitle, channelName, deltaSec, lastPos, now, now),
   ];
 
   if (deltaSec > 0) {
     stmts.push(
       env.USER_DB.prepare(
-        `INSERT INTO watch_daily_stats (user_id, channel_id, channel_name, stat_date, watch_seconds)
-         VALUES (?, ?, ?, ?, ?)
-         ON CONFLICT(user_id, channel_id, stat_date) DO UPDATE SET
+        `INSERT INTO watch_daily_stats (user_id, channel_id, channel_name, stat_date, source, watch_seconds)
+         VALUES (?, ?, ?, ?, ?, ?)
+         ON CONFLICT(user_id, channel_id, stat_date, source) DO UPDATE SET
            channel_name = CASE WHEN excluded.channel_name != '' THEN excluded.channel_name ELSE watch_daily_stats.channel_name END,
            watch_seconds = watch_daily_stats.watch_seconds + excluded.watch_seconds`
-      ).bind(userId, channelId, channelName, statDate, deltaSec)
+      ).bind(userId, channelId, channelName, statDate, source, deltaSec)
     );
   }
 
@@ -525,16 +526,17 @@ async function handleMergeWatch(request, env, url) {
     const lastAt = Math.min(now, Math.max(1500000000, Math.round(Number(item.last_watched_at) || now)));
     const title = cleanText(item.video_title, 200);
     const chName = cleanText(item.channel_name, 100);
+    const src = item.source === "music" ? "music" : "viewer";
     stmts.push(
       env.USER_DB.prepare(
         `INSERT INTO watch_history
-           (user_id, video_id, channel_id, video_title, channel_name, watch_seconds, last_position, watch_count, first_watched_at, last_watched_at)
-         VALUES (?, ?, ?, ?, ?, ?, ?, 1, ?, ?)
-         ON CONFLICT(user_id, video_id) DO UPDATE SET
+           (user_id, video_id, source, channel_id, video_title, channel_name, watch_seconds, last_position, watch_count, first_watched_at, last_watched_at)
+         VALUES (?, ?, ?, ?, ?, ?, ?, ?, 1, ?, ?)
+         ON CONFLICT(user_id, video_id, source) DO UPDATE SET
            watch_seconds = MAX(watch_history.watch_seconds, excluded.watch_seconds),
            last_position = CASE WHEN excluded.last_watched_at > watch_history.last_watched_at THEN excluded.last_position ELSE watch_history.last_position END,
            last_watched_at = MAX(watch_history.last_watched_at, excluded.last_watched_at)`
-      ).bind(userId, videoId, channelId, title, chName, sec, pos, lastAt, lastAt)
+      ).bind(userId, videoId, src, channelId, title, chName, sec, pos, lastAt, lastAt)
     );
   }
   if (stmts.length > 0) {
@@ -550,12 +552,19 @@ async function handleDeleteWatch(request, env, url) {
   if (!userId) return jsonResponse({ error: "unauthorized" }, 401);
 
   const videoId = url.searchParams.get("video_id");
+  const sourceParam = url.searchParams.get("source");
   if (videoId) {
     if (!VIDEO_ID_RE.test(videoId)) return jsonResponse({ error: "invalid_video_id" }, 400);
-    await env.USER_DB.prepare("DELETE FROM watch_history WHERE user_id = ? AND video_id = ?")
-      .bind(userId, videoId)
-      .run();
-    return jsonResponse({ ok: true, deleted: videoId });
+    if (sourceParam === "viewer" || sourceParam === "music") {
+      await env.USER_DB.prepare("DELETE FROM watch_history WHERE user_id = ? AND video_id = ? AND source = ?")
+        .bind(userId, videoId, sourceParam)
+        .run();
+    } else {
+      await env.USER_DB.prepare("DELETE FROM watch_history WHERE user_id = ? AND video_id = ?")
+        .bind(userId, videoId)
+        .run();
+    }
+    return jsonResponse({ ok: true, deleted: videoId, source: sourceParam || "all" });
   }
 
   await env.USER_DB.batch([
@@ -573,6 +582,10 @@ async function handleGetDashboard(request, env, url) {
   if (!userId) return jsonResponse({ error: "unauthorized" }, 401);
 
   const range = url.searchParams.get("range") || "all";
+  const rawSource = url.searchParams.get("source") || "all";
+  const sourceFilter = rawSource === "viewer" || rawSource === "music" ? rawSource : "all";
+  const srcClause = sourceFilter === "all" ? "" : " AND source = ?";
+  const srcBind = sourceFilter === "all" ? [] : [sourceFilter];
   const yearParam = String(url.searchParams.get("year") || "");
   const monthParam = String(url.searchParams.get("month") || "");
   const rawChIds = String(url.searchParams.get("channel_ids") || url.searchParams.get("channel_id") || "");
@@ -599,16 +612,16 @@ async function handleGetDashboard(request, env, url) {
       env.USER_DB.prepare(
         `SELECT channel_id, MAX(channel_name) AS channel_name, SUM(watch_seconds) AS watch_seconds
          FROM watch_daily_stats
-         WHERE user_id = ? AND stat_date >= ? AND stat_date <= ?
+         WHERE user_id = ? AND stat_date >= ? AND stat_date <= ?${srcClause}
          GROUP BY channel_id
          ORDER BY watch_seconds DESC`
       )
-        .bind(userId, startStr, endStr)
+        .bind(userId, startStr, endStr, ...srcBind)
         .all(),
       env.USER_DB.prepare(
-        "SELECT COUNT(*) AS cnt FROM watch_history WHERE user_id = ? AND last_watched_at >= ? AND last_watched_at <= ?"
+        `SELECT COUNT(DISTINCT video_id) AS cnt FROM watch_history WHERE user_id = ? AND last_watched_at >= ? AND last_watched_at <= ?${srcClause}`
       )
-        .bind(userId, startTs, endTs)
+        .bind(userId, startTs, endTs, ...srcBind)
         .first(),
     ]);
     channelRows = chRes.results || [];
@@ -624,16 +637,16 @@ async function handleGetDashboard(request, env, url) {
       env.USER_DB.prepare(
         `SELECT channel_id, MAX(channel_name) AS channel_name, SUM(watch_seconds) AS watch_seconds
          FROM watch_daily_stats
-         WHERE user_id = ? AND stat_date >= ? AND stat_date <= ?
+         WHERE user_id = ? AND stat_date >= ? AND stat_date <= ?${srcClause}
          GROUP BY channel_id
          ORDER BY watch_seconds DESC`
       )
-        .bind(userId, startStr, endStr)
+        .bind(userId, startStr, endStr, ...srcBind)
         .all(),
       env.USER_DB.prepare(
-        "SELECT COUNT(*) AS cnt FROM watch_history WHERE user_id = ? AND last_watched_at >= ? AND last_watched_at <= ?"
+        `SELECT COUNT(DISTINCT video_id) AS cnt FROM watch_history WHERE user_id = ? AND last_watched_at >= ? AND last_watched_at <= ?${srcClause}`
       )
-        .bind(userId, startTs, endTs)
+        .bind(userId, startTs, endTs, ...srcBind)
         .first(),
     ]);
     channelRows = chRes.results || [];
@@ -647,16 +660,16 @@ async function handleGetDashboard(request, env, url) {
       env.USER_DB.prepare(
         `SELECT channel_id, MAX(channel_name) AS channel_name, SUM(watch_seconds) AS watch_seconds
          FROM watch_daily_stats
-         WHERE user_id = ? AND stat_date >= ?
+         WHERE user_id = ? AND stat_date >= ?${srcClause}
          GROUP BY channel_id
          ORDER BY watch_seconds DESC`
       )
-        .bind(userId, cutoffDate)
+        .bind(userId, cutoffDate, ...srcBind)
         .all(),
       env.USER_DB.prepare(
-        "SELECT COUNT(*) AS cnt FROM watch_history WHERE user_id = ? AND last_watched_at >= ?"
+        `SELECT COUNT(DISTINCT video_id) AS cnt FROM watch_history WHERE user_id = ? AND last_watched_at >= ?${srcClause}`
       )
-        .bind(userId, cutoffTs)
+        .bind(userId, cutoffTs, ...srcBind)
         .first(),
     ]);
     channelRows = chRes.results || [];
@@ -665,17 +678,17 @@ async function handleGetDashboard(request, env, url) {
     const [chRes, vidCountRow] = await Promise.all([
       env.USER_DB.prepare(
         `SELECT channel_id, MAX(channel_name) AS channel_name,
-                SUM(watch_seconds) AS watch_seconds, COUNT(*) AS video_count,
+                SUM(watch_seconds) AS watch_seconds, COUNT(DISTINCT video_id) AS video_count,
                 MAX(last_watched_at) AS last_watched_at
          FROM watch_history
-         WHERE user_id = ?
+         WHERE user_id = ?${srcClause}
          GROUP BY channel_id
          ORDER BY watch_seconds DESC`
       )
-        .bind(userId)
+        .bind(userId, ...srcBind)
         .all(),
-      env.USER_DB.prepare("SELECT COUNT(*) AS cnt FROM watch_history WHERE user_id = ?")
-        .bind(userId)
+      env.USER_DB.prepare(`SELECT COUNT(DISTINCT video_id) AS cnt FROM watch_history WHERE user_id = ?${srcClause}`)
+        .bind(userId, ...srcBind)
         .first(),
     ]);
     channelRows = chRes.results || [];
@@ -685,36 +698,36 @@ async function handleGetDashboard(request, env, url) {
   const chPlaceholders = filterChannelIds.map(() => "?").join(",");
   const recentStmt = filterChannelIds.length > 0
     ? env.USER_DB.prepare(
-        `SELECT video_id, channel_id, video_title, channel_name, watch_seconds, last_position, watch_count, last_watched_at
+        `SELECT video_id, source, channel_id, video_title, channel_name, watch_seconds, last_position, watch_count, last_watched_at
          FROM watch_history
          WHERE user_id = ? AND channel_id IN (${chPlaceholders})
          ORDER BY last_watched_at DESC
-         LIMIT 50`
+         LIMIT 100`
       ).bind(userId, ...filterChannelIds)
     : env.USER_DB.prepare(
-        `SELECT video_id, channel_id, video_title, channel_name, watch_seconds, last_position, watch_count, last_watched_at
+        `SELECT video_id, source, channel_id, video_title, channel_name, watch_seconds, last_position, watch_count, last_watched_at
          FROM watch_history
          WHERE user_id = ?
          ORDER BY last_watched_at DESC
-         LIMIT 50`
+         LIMIT 100`
       ).bind(userId);
 
   const dailyTotalStmt = env.USER_DB.prepare(
     `SELECT stat_date, SUM(watch_seconds) AS watch_seconds
      FROM watch_daily_stats
-     WHERE user_id = ? AND stat_date >= ? AND stat_date <= ?
+     WHERE user_id = ? AND stat_date >= ? AND stat_date <= ?${srcClause}
      GROUP BY stat_date
      ORDER BY stat_date ASC`
-  ).bind(userId, dailyStartDate, dailyEndDate);
+  ).bind(userId, dailyStartDate, dailyEndDate, ...srcBind);
 
   const dailyMembersStmt = filterChannelIds.length > 0
     ? env.USER_DB.prepare(
         `SELECT channel_id, stat_date, SUM(watch_seconds) AS watch_seconds
          FROM watch_daily_stats
-         WHERE user_id = ? AND channel_id IN (${chPlaceholders}) AND stat_date >= ? AND stat_date <= ?
+         WHERE user_id = ? AND channel_id IN (${chPlaceholders}) AND stat_date >= ? AND stat_date <= ?${srcClause}
          GROUP BY channel_id, stat_date
          ORDER BY stat_date ASC`
-      ).bind(userId, ...filterChannelIds, dailyStartDate, dailyEndDate)
+      ).bind(userId, ...filterChannelIds, dailyStartDate, dailyEndDate, ...srcBind)
     : null;
 
   const [recentRes, dailyRes, dailyMembersRes, favRes] = await Promise.all([
@@ -751,6 +764,7 @@ async function handleGetDashboard(request, env, url) {
     configured: true,
     authenticated: true,
     range,
+    source: sourceFilter,
     summary: {
       total_seconds: totalSeconds,
       total_videos: totalVideos,

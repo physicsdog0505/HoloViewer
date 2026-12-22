@@ -16,6 +16,7 @@ CREATE TABLE IF NOT EXISTS users (
 CREATE TABLE IF NOT EXISTS watch_history (
   user_id TEXT NOT NULL,
   video_id TEXT NOT NULL,
+  source TEXT NOT NULL DEFAULT 'viewer' CHECK (source IN ('viewer', 'music')),
   channel_id TEXT NOT NULL,
   video_title TEXT NOT NULL DEFAULT '',
   channel_name TEXT NOT NULL DEFAULT '',
@@ -24,7 +25,7 @@ CREATE TABLE IF NOT EXISTS watch_history (
   watch_count INTEGER NOT NULL DEFAULT 1,
   first_watched_at INTEGER NOT NULL,
   last_watched_at INTEGER NOT NULL,
-  PRIMARY KEY (user_id, video_id)
+  PRIMARY KEY (user_id, video_id, source)
 );
 
 CREATE INDEX IF NOT EXISTS idx_watch_history_user_last
@@ -33,17 +34,24 @@ CREATE INDEX IF NOT EXISTS idx_watch_history_user_last
 CREATE INDEX IF NOT EXISTS idx_watch_history_user_channel
   ON watch_history (user_id, channel_id);
 
+CREATE INDEX IF NOT EXISTS idx_watch_history_user_source_last
+  ON watch_history (user_id, source, last_watched_at DESC);
+
 CREATE TABLE IF NOT EXISTS watch_daily_stats (
   user_id TEXT NOT NULL,
   channel_id TEXT NOT NULL,
   channel_name TEXT NOT NULL DEFAULT '',
   stat_date TEXT NOT NULL,                  -- YYYY-MM-DD (local date reported by client or UTC)
+  source TEXT NOT NULL DEFAULT 'viewer' CHECK (source IN ('viewer', 'music')),
   watch_seconds INTEGER NOT NULL DEFAULT 0,
-  PRIMARY KEY (user_id, channel_id, stat_date)
+  PRIMARY KEY (user_id, channel_id, stat_date, source)
 );
 
 CREATE INDEX IF NOT EXISTS idx_watch_daily_user_date
   ON watch_daily_stats (user_id, stat_date DESC);
+
+CREATE INDEX IF NOT EXISTS idx_watch_daily_user_source_date
+  ON watch_daily_stats (user_id, source, stat_date DESC);
 
 CREATE TABLE IF NOT EXISTS favorites (
   user_id TEXT NOT NULL,
