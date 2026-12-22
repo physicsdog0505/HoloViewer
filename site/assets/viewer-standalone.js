@@ -972,7 +972,13 @@ function createPlayerCard(index){
  previous.addEventListener('click',event=>{event.stopPropagation();cycleMobileSecondary(-1)});
  next.addEventListener('click',event=>{event.stopPropagation();cycleMobileSecondary(1)});
  pager.append(previous,status,next);
- card.append(label,audioPick,bookmark,reload,remove,host,subtitleOverlay,pager);
+ const chromeBar=node('div',undefined,'player-chrome-bar');
+ const chromeLeft=node('div',undefined,'player-chrome-left');
+ const chromeRight=node('div',undefined,'player-chrome-right');
+ chromeLeft.append(audioPick,label);
+ chromeRight.append(bookmark,reload,remove);
+ chromeBar.append(chromeLeft,chromeRight);
+ card.append(host,subtitleOverlay,pager,chromeBar);
  playerCards[index]=card;
  return card;
 }
