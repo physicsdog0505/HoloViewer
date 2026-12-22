@@ -364,6 +364,41 @@ html:not(.hv-authenticated) .player-bookmark {
 }
 
 @media (max-width: 760px) {
+  .client-topbar {
+    padding-left: 14px !important;
+    padding-right: 14px !important;
+    gap: 8px !important;
+  }
+  .client-topbar .mobile-top-brand {
+    margin-left: 0 !important;
+    flex-shrink: 0 !important;
+    font-size: 17px !important;
+  }
+  .client-topbar .top-status {
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    font-size: 12px !important;
+    letter-spacing: 0.035em !important;
+  }
+  .client-topbar .site-theme-topbar-btn {
+    margin-left: 0 !important;
+    width: 32px;
+    height: 32px;
+  }
+  .hv-user-slot {
+    margin-left: 0;
+    gap: 6px;
+  }
+  .hv-user-btn {
+    height: 32px;
+    min-width: 32px;
+    padding: 0 3px;
+  }
+  .hv-user-avatar {
+    width: 24px;
+    height: 24px;
+  }
   .hv-login-toast {
     bottom: calc(82px + env(safe-area-inset-bottom, 0px));
     flex-wrap: wrap;

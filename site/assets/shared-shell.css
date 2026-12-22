@@ -129,26 +129,31 @@ button,input,select{font:inherit}
 /* Keep standalone mobile topbar aligned with the SPA shell. */
 @media(max-width:760px){
   .client-topbar{
-    height:58px;
+    height:56px;
     margin-left:0;
-    padding-left:20px!important;
-    padding-right:20px!important;
+    padding-left:14px!important;
+    padding-right:14px!important;
     justify-content:space-between!important;
     align-items:center!important;
-    gap:16px!important;
+    gap:8px!important;
   }
   .mobile-top-brand{
     display:block!important;
     margin-left:0!important;
+    flex-shrink:0!important;
     color:var(--brand-main);
-    font-size:18px!important;
+    font-size:17px!important;
     font-weight:900!important;
     letter-spacing:-.02em!important;
     line-height:1!important;
   }
   .top-status{
     margin-left:auto!important;
-    font-size:14px!important;
+    min-width:0!important;
+    overflow:hidden!important;
+    text-overflow:ellipsis!important;
+    font-size:12px!important;
+    letter-spacing:.035em!important;
     line-height:1!important;
     text-align:right!important;
     white-space:nowrap!important;
