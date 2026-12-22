@@ -13,7 +13,11 @@
   "verification_status": "verified_setlist",
   "setlist_source": "holodex",
   "participants": [
-    "hololive ホロライブ - VTuber Group"
+    "hololive ホロライブ - VTuber Group",
+    "白上フブキ",
+    "さくらみこ",
+    "百鬼あやめ",
+    "大神ミオ"
   ],
   "stream_summary_zh_tw": "hololive ホロライブ - VTuber Group 的音樂直播「【#ホロアース】「Protolive#2 〜ヤマトファンタジア〜」ライブ前半の映像をお届け!」，共收錄 4 首曲目。",
   "track_count": 4,
@@ -23,64 +27,64 @@
   "tracks": [
     {
       "track_index": 1,
-      "song_id": "song_b128ff46fd",
+      "song_id": "song_6049e722ab",
       "start_seconds": 515,
       "end_seconds": 689,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "KONKON Beats (Yamato Phantasia ver.) (Fubuki) [3D Live]",
-      "title_canonical": "KONKON Beats (Yamato Phantasia ver.) (Fubuki)",
+      "title_canonical": "KONKON Beats (Yamato Phantasia ver.)",
       "original_artist": "白上フブキ",
       "singers": [
-        "hololive ホロライブ - VTuber Group"
+        "白上フブキ"
       ],
       "version_note": null,
       "clips": []
     },
     {
       "track_index": 2,
-      "song_id": "song_2064c3f009",
+      "song_id": "song_35f3034d49",
       "start_seconds": 694,
       "end_seconds": 910,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "乙女のススメ♡! / Otome No Susume♡! (Miko) [3D Live]",
-      "title_canonical": "乙女のススメ♡! / Otome No Susume♡! (Miko)",
+      "title_canonical": "乙女のススメ♡! / Otome No Susume♡!",
       "original_artist": "さくらみこ",
       "singers": [
-        "hololive ホロライブ - VTuber Group"
+        "さくらみこ"
       ],
       "version_note": null,
       "clips": []
     },
     {
       "track_index": 3,
-      "song_id": "song_b305ba75c4",
+      "song_id": "song_25dba6a3b6",
       "start_seconds": 913,
       "end_seconds": 1146,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "夢花火 / YumeHanabi (Ayame) [3D Live]",
-      "title_canonical": "夢花火 / YumeHanabi (Ayame)",
+      "title_canonical": "夢花火 / YumeHanabi",
       "original_artist": "百鬼あやめ",
       "singers": [
-        "hololive ホロライブ - VTuber Group"
+        "百鬼あやめ"
       ],
       "version_note": null,
       "clips": []
     },
     {
       "track_index": 4,
-      "song_id": "song_66eb612634",
+      "song_id": "song_fec3dd0e16",
       "start_seconds": 1149,
       "end_seconds": 1384,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "Howling (Yamato Phantasia ver.) (Mio) [3D Live]",
-      "title_canonical": "Howling (Yamato Phantasia ver.) (Mio)",
+      "title_canonical": "Howling (Yamato Phantasia ver.)",
       "original_artist": "大神ミオ",
       "singers": [
-        "hololive ホロライブ - VTuber Group"
+        "大神ミオ"
       ],
       "version_note": null,
       "clips": []

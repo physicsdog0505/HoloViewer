@@ -13,7 +13,8 @@
   "verification_status": "verified_setlist",
   "setlist_source": "holodex",
   "participants": [
-    "hololive ホロライブ - VTuber Group"
+    "hololive ホロライブ - VTuber Group",
+    "Kureiji Ollie"
   ],
   "stream_summary_zh_tw": "hololive ホロライブ - VTuber Group 的音樂直播「【#hololivefesEXPO24_DAY2】hololive 5th fes. Capture the Moment hololive stage3 DAY2【チラ見せ】」，共收錄 5 首曲目。",
   "track_count": 5,
@@ -71,16 +72,16 @@
     },
     {
       "track_index": 4,
-      "song_id": "song_02d23dff96",
+      "song_id": "song_e053d36897",
       "start_seconds": 4511,
       "end_seconds": 4718,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "ソングオブザデッド / Song of the Dead (Ollie) [3D Live]",
-      "title_canonical": "ソングオブザデッド / Song of the Dead (Ollie)",
+      "title_canonical": "ソングオブザデッド / Song of the Dead",
       "original_artist": "KANA-BOON",
       "singers": [
-        "hololive ホロライブ - VTuber Group"
+        "Kureiji Ollie"
       ],
       "version_note": null,
       "clips": []

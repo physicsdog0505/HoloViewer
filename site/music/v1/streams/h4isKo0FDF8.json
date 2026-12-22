@@ -13,7 +13,14 @@
   "verification_status": "verified_setlist",
   "setlist_source": "holodex",
   "participants": [
-    "hololive English"
+    "hololive English",
+    "Mori Calliope",
+    "IRyS",
+    "Nerissa Ravencroft",
+    "Elizabeth Rose Bloodflame",
+    "Koseki Bijou",
+    "Gigi Murin",
+    "Takanashi Kiara"
   ],
   "stream_summary_zh_tw": "hololive English 的音樂直播「【Day 2】hololive English 3rd Concert -All for One-【Free Preview】」，共收錄 4 首曲目。",
   "track_count": 4,
@@ -23,64 +30,68 @@
   "tracks": [
     {
       "track_index": 1,
-      "song_id": "song_b78c9d0d7d",
+      "song_id": "song_1c7e6b3c47",
       "start_seconds": 2117,
       "end_seconds": 2345,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "START AGAIN (Calli, IRyS, Nerissa, & Elizabeth) [3D Live]",
-      "title_canonical": "START AGAIN (Calli, IRyS, Nerissa, & Elizabeth)",
+      "title_canonical": "START AGAIN",
       "original_artist": "Mori Calliope , IRyS , Nerissa Ravencroft , Elizabeth Rose Bloodflame",
       "singers": [
-        "hololive English"
+        "Mori Calliope",
+        "IRyS",
+        "Nerissa Ravencroft",
+        "Elizabeth Rose Bloodflame"
       ],
       "version_note": null,
       "clips": []
     },
     {
       "track_index": 2,
-      "song_id": "song_6e7ac5e9d4",
+      "song_id": "song_d8db7cd866",
       "start_seconds": 2347,
       "end_seconds": 2619,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "幽霊船戦 / Dead Ma’am’s Chest (Bijou) [3D Live]",
-      "title_canonical": "幽霊船戦 / Dead Ma’am’s Chest (Bijou)",
+      "title_canonical": "幽霊船戦 / Dead Ma’am’s Chest",
       "original_artist": "宝鐘マリン",
       "singers": [
-        "hololive English"
+        "Koseki Bijou"
       ],
       "version_note": null,
       "clips": []
     },
     {
       "track_index": 3,
-      "song_id": "song_2d00818b93",
+      "song_id": "song_b5472556ff",
       "start_seconds": 2622,
       "end_seconds": 2822,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "Wonky Monkey (Gigi) [3D Live]",
-      "title_canonical": "Wonky Monkey (Gigi)",
+      "title_canonical": "Wonky Monkey",
       "original_artist": "戌神ころね",
       "singers": [
-        "hololive English"
+        "Gigi Murin"
       ],
       "version_note": null,
       "clips": []
     },
     {
       "track_index": 4,
-      "song_id": "song_4dd2441b1e",
+      "song_id": "song_05c1193329",
       "start_seconds": 2849,
       "end_seconds": 3053,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "CHIMERA (Kiara & IRyS) [3D Live]",
-      "title_canonical": "CHIMERA (Kiara & IRyS)",
+      "title_canonical": "CHIMERA",
       "original_artist": "Takanashi Kiara",
       "singers": [
-        "hololive English"
+        "Takanashi Kiara",
+        "IRyS"
       ],
       "version_note": null,
       "clips": []

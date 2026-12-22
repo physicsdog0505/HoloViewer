@@ -13,7 +13,12 @@
   "verification_status": "verified_setlist",
   "setlist_source": "holodex",
   "participants": [
-    "hololive English"
+    "hololive English",
+    "Mori Calliope",
+    "Hakos Baelz",
+    "常闇トワ",
+    "Kureiji Ollie",
+    "宝鐘マリン"
   ],
   "stream_summary_zh_tw": "hololive English 的音樂直播「hololive production x DreamHack Melbourne 2024: Down Under [Free Preview]」，共收錄 3 首曲目。",
   "track_count": 3,
@@ -23,48 +28,50 @@
   "tracks": [
     {
       "track_index": 1,
-      "song_id": "song_914cddfc05",
+      "song_id": "song_c297282aff",
       "start_seconds": 2097,
       "end_seconds": 2321,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "Journey Like a Thousand Years 〜千年の旅〜 (Calli, Bae & Towa) [3D Live]",
-      "title_canonical": "Journey Like a Thousand Years 〜千年の旅〜 (Calli, Bae & Towa)",
+      "title_canonical": "Journey Like a Thousand Years 〜千年の旅〜",
       "original_artist": "Mori Calliope, 小鳥遊キアラ, 一伊那尓栖, Gawr Gura & Watson Amelia",
       "singers": [
-        "hololive English"
+        "Mori Calliope",
+        "Hakos Baelz",
+        "常闇トワ"
       ],
       "version_note": null,
       "clips": []
     },
     {
       "track_index": 2,
-      "song_id": "song_84af6f9d39",
+      "song_id": "song_f10792f0db",
       "start_seconds": 2326,
       "end_seconds": 2570,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "JOLLIE JOLLIE (Ollie) [3D Live]",
-      "title_canonical": "JOLLIE JOLLIE (Ollie)",
+      "title_canonical": "JOLLIE JOLLIE",
       "original_artist": "Kureiji Ollie",
       "singers": [
-        "hololive English"
+        "Kureiji Ollie"
       ],
       "version_note": null,
       "clips": []
     },
     {
       "track_index": 3,
-      "song_id": "song_2666a05126",
+      "song_id": "song_8864102fed",
       "start_seconds": 2576,
       "end_seconds": 2803,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "美少女無罪♡パイレーツ / Bishoujyo Muzai Pirates (Marine) [3D Live]",
-      "title_canonical": "美少女無罪♡パイレーツ / Bishoujyo Muzai Pirates (Marine)",
+      "title_canonical": "美少女無罪♡パイレーツ / Bishoujyo Muzai Pirates",
       "original_artist": "宝鐘マリン",
       "singers": [
-        "hololive English"
+        "宝鐘マリン"
       ],
       "version_note": null,
       "clips": []

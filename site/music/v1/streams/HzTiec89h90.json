@@ -13,7 +13,8 @@
   "verification_status": "verified_setlist",
   "setlist_source": "holodex",
   "participants": [
-    "hololive English"
+    "hololive English",
+    "Ninomae Ina'nis"
   ],
   "stream_summary_zh_tw": "hololive English 的音樂直播「【Day 1】hololive English 3rd Concert -All for One-【Free Preview】」，共收錄 3 首曲目。",
   "track_count": 3,
@@ -69,16 +70,16 @@
     },
     {
       "track_index": 3,
-      "song_id": "song_56f5f00dfc",
+      "song_id": "song_421919bdc0",
       "start_seconds": 2619,
       "end_seconds": 2871,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "TEMARI (Ina) [3D Live]",
-      "title_canonical": "TEMARI (Ina)",
+      "title_canonical": "TEMARI",
       "original_artist": "Ninomae Ina'nis",
       "singers": [
-        "hololive English"
+        "Ninomae Ina'nis"
       ],
       "version_note": null,
       "clips": []

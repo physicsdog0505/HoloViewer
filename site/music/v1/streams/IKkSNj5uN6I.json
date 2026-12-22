@@ -13,7 +13,10 @@
   "verification_status": "verified_setlist",
   "setlist_source": "holodex",
   "participants": [
-    "hololive ホロライブ - VTuber Group"
+    "hololive ホロライブ - VTuber Group",
+    "星街すいせい",
+    "博衣こより",
+    "Kureiji Ollie"
   ],
   "stream_summary_zh_tw": "hololive ホロライブ - VTuber Group 的音樂直播「【#hololivefesEXPO25_DAY1】hololive 6th fes. Color Rise Harmony hololive STAGE1【チラ見せ】」，共收錄 5 首曲目。",
   "track_count": 5,
@@ -23,16 +26,16 @@
   "tracks": [
     {
       "track_index": 1,
-      "song_id": "song_370ed8c397",
+      "song_id": "song_bcd481d6c0",
       "start_seconds": 2557,
       "end_seconds": 2869,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "Stellar Stellar (Suisei) [3D Live]",
-      "title_canonical": "Stellar Stellar (Suisei)",
+      "title_canonical": "Stellar Stellar",
       "original_artist": "星街すいせい",
       "singers": [
-        "hololive ホロライブ - VTuber Group"
+        "星街すいせい"
       ],
       "version_note": null,
       "clips": []
@@ -55,32 +58,32 @@
     },
     {
       "track_index": 3,
-      "song_id": "song_6911878192",
+      "song_id": "song_5f7d25b1ff",
       "start_seconds": 3185,
       "end_seconds": 3403,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "シアワセ√コヨリニウム / SHIAWASE√KOYORINIUM (Koyori) [3D Live]",
-      "title_canonical": "シアワセ√コヨリニウム / SHIAWASE√KOYORINIUM (Koyori)",
+      "title_canonical": "シアワセ√コヨリニウム / SHIAWASE√KOYORINIUM",
       "original_artist": "博衣こより",
       "singers": [
-        "hololive ホロライブ - VTuber Group"
+        "博衣こより"
       ],
       "version_note": null,
       "clips": []
     },
     {
       "track_index": 4,
-      "song_id": "song_2212826b9c",
+      "song_id": "song_90b2786fd4",
       "start_seconds": 3408,
       "end_seconds": 3608,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "チルドレンレコード / Children Record (Re:boot) (Ollie) [3D Live]",
-      "title_canonical": "チルドレンレコード / Children Record (Re:boot) (Ollie)",
+      "title_canonical": "チルドレンレコード / Children Record (Re:boot)",
       "original_artist": "じん",
       "singers": [
-        "hololive ホロライブ - VTuber Group"
+        "Kureiji Ollie"
       ],
       "version_note": null,
       "clips": []

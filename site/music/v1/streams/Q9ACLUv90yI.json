@@ -13,7 +13,9 @@
   "verification_status": "verified_setlist",
   "setlist_source": "holodex",
   "participants": [
-    "hololive ホロライブ - VTuber Group"
+    "hololive ホロライブ - VTuber Group",
+    "大空スバル",
+    "Takanashi Kiara"
   ],
   "stream_summary_zh_tw": "hololive ホロライブ - VTuber Group 的音樂直播「【チラ見せ】hololive 7th fes. Ridin' on Dreams STAGE2【#hololivefesEXPO26_DAY2】」，共收錄 6 首曲目。",
   "track_count": 6,
@@ -55,32 +57,32 @@
     },
     {
       "track_index": 3,
-      "song_id": "song_2ef50e769a",
+      "song_id": "song_daaf54d593",
       "start_seconds": 2556,
       "end_seconds": 2763,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "ラブミ! / Love Me! (Subaru) [3D Live]",
-      "title_canonical": "ラブミ! / Love Me! (Subaru)",
+      "title_canonical": "ラブミ! / Love Me!",
       "original_artist": "大空スバル",
       "singers": [
-        "hololive ホロライブ - VTuber Group"
+        "大空スバル"
       ],
       "version_note": null,
       "clips": []
     },
     {
       "track_index": 4,
-      "song_id": "song_e633908674",
+      "song_id": "song_d75df85ed3",
       "start_seconds": 2766,
       "end_seconds": 2944,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "EGO (Kiara) [3D Live]",
-      "title_canonical": "EGO (Kiara)",
+      "title_canonical": "EGO",
       "original_artist": "Takanashi Kiara",
       "singers": [
-        "hololive ホロライブ - VTuber Group"
+        "Takanashi Kiara"
       ],
       "version_note": null,
       "clips": []

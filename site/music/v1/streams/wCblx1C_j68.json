@@ -13,7 +13,8 @@
   "verification_status": "verified_setlist",
   "setlist_source": "holodex",
   "participants": [
-    "hololive ホロライブ - VTuber Group"
+    "hololive ホロライブ - VTuber Group",
+    "Hakos Baelz"
   ],
   "stream_summary_zh_tw": "hololive ホロライブ - VTuber Group 的音樂直播「【#hololivefesEXPO25_DAY2】hololive 6th fes. Color Rise Harmony CREATORS' STAGE【チラ見せ】」，共收錄 5 首曲目。",
   "track_count": 5,
@@ -71,16 +72,16 @@
     },
     {
       "track_index": 4,
-      "song_id": "song_42d428d04e",
+      "song_id": "song_2bfd93d751",
       "start_seconds": 3274,
       "end_seconds": 3508,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "Play Dice! (Bae) [3D Live]",
-      "title_canonical": "Play Dice! (Bae)",
+      "title_canonical": "Play Dice!",
       "original_artist": "Hakos Baelz",
       "singers": [
-        "hololive ホロライブ - VTuber Group"
+        "Hakos Baelz"
       ],
       "version_note": null,
       "clips": []

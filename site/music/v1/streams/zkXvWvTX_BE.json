@@ -13,7 +13,15 @@
   "verification_status": "verified_setlist",
   "setlist_source": "holodex",
   "participants": [
-    "hololive ホロライブ - VTuber Group"
+    "hololive ホロライブ - VTuber Group",
+    "宝鐘マリン",
+    "白上フブキ",
+    "天音かなた",
+    "尾丸ポルカ",
+    "戌神ころね",
+    "大空スバル",
+    "夏色まつり",
+    "桃鈴ねね"
   ],
   "stream_summary_zh_tw": "hololive ホロライブ - VTuber Group 的音樂直播「【#つながるホロライブDAY1】hololive 3rd fes. Link Your Wish【チラ見せ】」，共收錄 6 首曲目。",
   "track_count": 6,
@@ -39,80 +47,83 @@
     },
     {
       "track_index": 2,
-      "song_id": "song_b61511a066",
+      "song_id": "song_74f5327a70",
       "start_seconds": 4103,
       "end_seconds": 4383,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "Happiness World (Marine & Fubuki) [3D Live]",
-      "title_canonical": "Happiness World (Marine & Fubuki)",
+      "title_canonical": "Happiness World",
       "original_artist": "BABACORN(宝鐘マリン/白上フブキ)",
       "singers": [
-        "hololive ホロライブ - VTuber Group"
+        "宝鐘マリン",
+        "白上フブキ"
       ],
       "version_note": null,
       "clips": []
     },
     {
       "track_index": 3,
-      "song_id": "song_2a7d4a9176",
+      "song_id": "song_87420ea444",
       "start_seconds": 4751,
       "end_seconds": 5015,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "特者生存ワンダラダー!! / Tokusya-Seizon Wonder-la-der!! (Kanata) [3D Live]",
-      "title_canonical": "特者生存ワンダラダー!! / Tokusya-Seizon Wonder-la-der!! (Kanata)",
+      "title_canonical": "特者生存ワンダラダー!! / Tokusya-Seizon Wonder-la-der!!",
       "original_artist": "天音かなた",
       "singers": [
-        "hololive ホロライブ - VTuber Group"
+        "天音かなた"
       ],
       "version_note": null,
       "clips": []
     },
     {
       "track_index": 4,
-      "song_id": "song_b00827623c",
+      "song_id": "song_c4129d52c3",
       "start_seconds": 5028,
       "end_seconds": 5299,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "HOLOGRAM CIRCUS (Polka) [3D Live]",
-      "title_canonical": "HOLOGRAM CIRCUS (Polka)",
+      "title_canonical": "HOLOGRAM CIRCUS",
       "original_artist": "尾丸ポルカ",
       "singers": [
-        "hololive ホロライブ - VTuber Group"
+        "尾丸ポルカ"
       ],
       "version_note": null,
       "clips": []
     },
     {
       "track_index": 5,
-      "song_id": "song_7083982e67",
+      "song_id": "song_3992544851",
       "start_seconds": 5311,
       "end_seconds": 5540,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "エアーマンが倒せない / Air Man ga Taosenai (Korone) [3D Live]",
-      "title_canonical": "エアーマンが倒せない / Air Man ga Taosenai (Korone)",
+      "title_canonical": "エアーマンが倒せない / Air Man ga Taosenai",
       "original_artist": "Team.ねこかん[猫]",
       "singers": [
-        "hololive ホロライブ - VTuber Group"
+        "戌神ころね"
       ],
       "version_note": null,
       "clips": []
     },
     {
       "track_index": 6,
-      "song_id": "song_e62b219f8a",
+      "song_id": "song_00e835022b",
       "start_seconds": 5581,
       "end_seconds": 5822,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "Candy-Go-Round (Subaru, Matsuri & Nene) [3D LIve]",
-      "title_canonical": "Candy-Go-Round (Subaru, Matsuri & Nene)",
+      "title_canonical": "Candy-Go-Round",
       "original_artist": "hololive IDOL PROJECT",
       "singers": [
-        "hololive ホロライブ - VTuber Group"
+        "大空スバル",
+        "夏色まつり",
+        "桃鈴ねね"
       ],
       "version_note": null,
       "clips": []

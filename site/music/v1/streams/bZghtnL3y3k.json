@@ -13,7 +13,9 @@
   "verification_status": "verified_setlist",
   "setlist_source": "holodex",
   "participants": [
-    "Watson Amelia"
+    "Watson Amelia",
+    "Mori Calliope",
+    "Takanashi Kiara"
   ],
   "stream_summary_zh_tw": "Watson Amelia 的音樂直播「【1 YEAR ANNIVERSARY】A Whole Year of...!?!? #Mythiversary」，共收錄 6 首曲目。",
   "track_count": 6,
@@ -23,32 +25,32 @@
   "tracks": [
     {
       "track_index": 1,
-      "song_id": "song_7fbf5b133b",
+      "song_id": "song_80fdecd947",
       "start_seconds": 1630,
       "end_seconds": 1822,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "The Grim Reaper is a Live-Streamer (Calli) [3D Live]",
-      "title_canonical": "The Grim Reaper is a Live-Streamer (Calli)",
+      "title_canonical": "The Grim Reaper is a Live-Streamer",
       "original_artist": "Mori Calliope",
       "singers": [
-        "Watson Amelia"
+        "Mori Calliope"
       ],
       "version_note": null,
       "clips": []
     },
     {
       "track_index": 2,
-      "song_id": "song_afdd7d5539",
+      "song_id": "song_4fa11ce226",
       "start_seconds": 2571,
       "end_seconds": 2780,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "SPARKS (Kiara) [3D Live]",
-      "title_canonical": "SPARKS (Kiara)",
+      "title_canonical": "SPARKS",
       "original_artist": "小鳥遊キアラ",
       "singers": [
-        "Watson Amelia"
+        "Takanashi Kiara"
       ],
       "version_note": null,
       "clips": []

@@ -13,7 +13,14 @@
   "verification_status": "verified_setlist",
   "setlist_source": "holodex",
   "participants": [
-    "hololive ホロライブ - VTuber Group"
+    "hololive ホロライブ - VTuber Group",
+    "鷹嶺ルイ",
+    "FUWAMOCO",
+    "兎田ぺこら",
+    "不知火フレア",
+    "白上フブキ",
+    "角巻わため",
+    "尾丸ポルカ"
   ],
   "stream_summary_zh_tw": "hololive ホロライブ - VTuber Group 的音樂直播「【チラ見せ】hololive 7th fes. Ridin' on Dreams STAGE1【#hololivefesEXPO26_DAY1】」，共收錄 6 首曲目。",
   "track_count": 6,
@@ -55,64 +62,67 @@
     },
     {
       "track_index": 3,
-      "song_id": "song_6953bc44bd",
+      "song_id": "song_4ad2b6c180",
       "start_seconds": 2603,
       "end_seconds": 2794,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "get lucky (Lui) [3D Live]",
-      "title_canonical": "get lucky (Lui)",
+      "title_canonical": "get lucky",
       "original_artist": "鷹嶺ルイ",
       "singers": [
-        "hololive ホロライブ - VTuber Group"
+        "鷹嶺ルイ"
       ],
       "version_note": null,
       "clips": []
     },
     {
       "track_index": 4,
-      "song_id": "song_4a2e221f75",
+      "song_id": "song_8e61829eb2",
       "start_seconds": 2796,
       "end_seconds": 3034,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "Lifetime Showtime (EN+JP Mix) (FUWAMOCO) [3D Live]",
-      "title_canonical": "Lifetime Showtime (EN+JP Mix) (FUWAMOCO)",
+      "title_canonical": "Lifetime Showtime (EN+JP Mix)",
       "original_artist": "FUWAMOCO",
       "singers": [
-        "hololive ホロライブ - VTuber Group"
+        "FUWAMOCO"
       ],
       "version_note": null,
       "clips": []
     },
     {
       "track_index": 5,
-      "song_id": "song_d671b87c5a",
+      "song_id": "song_8de865626e",
       "start_seconds": 3037,
       "end_seconds": 3311,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "ぺこぺこ!! チキンフィーバー☆ / Peko Peko!! Chicken Fever☆ (Pekora) [3D Live]",
-      "title_canonical": "ぺこぺこ!! チキンフィーバー☆ / Peko Peko!! Chicken Fever☆ (Pekora)",
+      "title_canonical": "ぺこぺこ!! チキンフィーバー☆ / Peko Peko!! Chicken Fever☆",
       "original_artist": "兎田ぺこら",
       "singers": [
-        "hololive ホロライブ - VTuber Group"
+        "兎田ぺこら"
       ],
       "version_note": null,
       "clips": []
     },
     {
       "track_index": 6,
-      "song_id": "song_5b26fe1f95",
+      "song_id": "song_69671ce443",
       "start_seconds": 3347,
       "end_seconds": 3572,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "Vivid Stampede!!!! (Flare, Fubuki, Watame, & Polka) [3D Live]",
-      "title_canonical": "Vivid Stampede!!!! (Flare, Fubuki, Watame, & Polka)",
+      "title_canonical": "Vivid Stampede!!!!",
       "original_artist": "バカタレサーカス",
       "singers": [
-        "hololive ホロライブ - VTuber Group"
+        "不知火フレア",
+        "白上フブキ",
+        "角巻わため",
+        "尾丸ポルカ"
       ],
       "version_note": null,
       "clips": []

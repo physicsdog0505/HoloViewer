@@ -13,7 +13,10 @@
   "verification_status": "verified_setlist",
   "setlist_source": "holodex",
   "participants": [
-    "hololive ホロライブ - VTuber Group"
+    "hololive ホロライブ - VTuber Group",
+    "夏色まつり",
+    "Pavolia Reine",
+    "白銀ノエル"
   ],
   "stream_summary_zh_tw": "hololive ホロライブ - VTuber Group 的音樂直播「【チラ見せ】hololive 7th fes. Ridin' on Dreams STAGE3【#hololivefesEXPO26_DAY2】」，共收錄 8 首曲目。",
   "track_count": 8,
@@ -55,48 +58,48 @@
     },
     {
       "track_index": 3,
-      "song_id": "song_0995642eb0",
+      "song_id": "song_2fec4a3c3c",
       "start_seconds": 2561,
       "end_seconds": 2794,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "Sparkling!! (Matsuri) [3D Live]",
-      "title_canonical": "Sparkling!! (Matsuri)",
+      "title_canonical": "Sparkling!!",
       "original_artist": "夏色まつり",
       "singers": [
-        "hololive ホロライブ - VTuber Group"
+        "夏色まつり"
       ],
       "version_note": null,
       "clips": []
     },
     {
       "track_index": 4,
-      "song_id": "song_c780943bff",
+      "song_id": "song_9110edc24f",
       "start_seconds": 2797,
       "end_seconds": 3015,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "Figure It Out (Reine) [3D Live]",
-      "title_canonical": "Figure It Out (Reine)",
+      "title_canonical": "Figure It Out",
       "original_artist": "Pavolia Reine",
       "singers": [
-        "hololive ホロライブ - VTuber Group"
+        "Pavolia Reine"
       ],
       "version_note": null,
       "clips": []
     },
     {
       "track_index": 5,
-      "song_id": "song_6b4f95e496",
+      "song_id": "song_a6b2172a1b",
       "start_seconds": 3016,
       "end_seconds": 3290,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "Trevian Gyu-Don Medley (Noel) [3D Live]",
-      "title_canonical": "Trevian Gyu-Don Medley (Noel)",
+      "title_canonical": "Trevian Gyu-Don Medley",
       "original_artist": "白銀ノエル",
       "singers": [
-        "hololive ホロライブ - VTuber Group"
+        "白銀ノエル"
       ],
       "version_note": null,
       "clips": []

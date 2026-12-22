@@ -13,7 +13,11 @@
   "verification_status": "verified_setlist",
   "setlist_source": "holodex",
   "participants": [
-    "hololive ホロライブ - VTuber Group"
+    "hololive ホロライブ - VTuber Group",
+    "赤井はあと",
+    "博衣こより",
+    "白銀ノエル",
+    "姫森ルーナ"
   ],
   "stream_summary_zh_tw": "hololive ホロライブ - VTuber Group 的音樂直播「【#ひろがるホロライブDAY1】hololive 4th fes. Our Bright Parade hololive stage DAY1【チラ見せ】」，共收錄 6 首曲目。",
   "track_count": 6,
@@ -39,48 +43,48 @@
     },
     {
       "track_index": 2,
-      "song_id": "song_e7f6c909e2",
+      "song_id": "song_e61f811ac0",
       "start_seconds": 4168,
       "end_seconds": 4368,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "BUTA (Haachama) [3D Live]",
-      "title_canonical": "BUTA (Haachama)",
+      "title_canonical": "BUTA",
       "original_artist": "赤井はあと",
       "singers": [
-        "hololive ホロライブ - VTuber Group"
+        "赤井はあと"
       ],
       "version_note": null,
       "clips": []
     },
     {
       "track_index": 3,
-      "song_id": "song_1c92fcba7e",
+      "song_id": "song_7d6bf9742c",
       "start_seconds": 4377,
       "end_seconds": 4539,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "WAO!! (Koyori) [3D Live]",
-      "title_canonical": "WAO!! (Koyori)",
+      "title_canonical": "WAO!!",
       "original_artist": "博衣こより",
       "singers": [
-        "hololive ホロライブ - VTuber Group"
+        "博衣こより"
       ],
       "version_note": null,
       "clips": []
     },
     {
       "track_index": 4,
-      "song_id": "song_68e99fd707",
+      "song_id": "song_12a08a0f21",
       "start_seconds": 4550,
       "end_seconds": 4787,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "リリカルMonster / Lyrical Monster (Noel) [3D Live]",
-      "title_canonical": "リリカルMonster / Lyrical Monster (Noel)",
+      "title_canonical": "リリカルMonster / Lyrical Monster",
       "original_artist": "白銀ノエル",
       "singers": [
-        "hololive ホロライブ - VTuber Group"
+        "白銀ノエル"
       ],
       "version_note": null,
       "clips": []
@@ -103,16 +107,16 @@
     },
     {
       "track_index": 6,
-      "song_id": "song_eea8bea0f6",
+      "song_id": "song_e3c8187557",
       "start_seconds": 5028,
       "end_seconds": 5251,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "ワールドイズマイン / World Is Mine (Luna) [3D Live]",
-      "title_canonical": "ワールドイズマイン / World Is Mine (Luna)",
+      "title_canonical": "ワールドイズマイン / World Is Mine",
       "original_artist": "ryo (supercell)",
       "singers": [
-        "hololive ホロライブ - VTuber Group"
+        "姫森ルーナ"
       ],
       "version_note": null,
       "clips": []

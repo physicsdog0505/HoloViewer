@@ -13,7 +13,9 @@
   "verification_status": "verified_setlist",
   "setlist_source": "holodex",
   "participants": [
-    "hololive ホロライブ - VTuber Group"
+    "hololive ホロライブ - VTuber Group",
+    "戌神ころね",
+    "桃鈴ねね"
   ],
   "stream_summary_zh_tw": "hololive ホロライブ - VTuber Group 的音樂直播「【#hololivefesEXPO24_DAY2】hololive 5th fes. Capture the Moment HoneyWorks stage DAY2【チラ見せ】」，共收錄 5 首曲目。",
   "track_count": 5,
@@ -39,16 +41,16 @@
     },
     {
       "track_index": 2,
-      "song_id": "song_879a8023c8",
+      "song_id": "song_cfa91b6914",
       "start_seconds": 4671,
       "end_seconds": 4857,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "かわいこちぇっく! / Kawaiko Check! (Korone) [3D Live]",
-      "title_canonical": "かわいこちぇっく! / Kawaiko Check! (Korone)",
+      "title_canonical": "かわいこちぇっく! / Kawaiko Check!",
       "original_artist": "戌神ころね",
       "singers": [
-        "hololive ホロライブ - VTuber Group"
+        "戌神ころね"
       ],
       "version_note": null,
       "clips": []
@@ -87,16 +89,16 @@
     },
     {
       "track_index": 5,
-      "song_id": "song_f2c74a1034",
+      "song_id": "song_e5b0285155",
       "start_seconds": 5256,
       "end_seconds": 5518,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "同担☆拒否 / Doutan Kyohi (Nene) [3D Live]",
-      "title_canonical": "同担☆拒否 / Doutan Kyohi (Nene)",
+      "title_canonical": "同担☆拒否 / Doutan Kyohi",
       "original_artist": "桃鈴ねね",
       "singers": [
-        "hololive ホロライブ - VTuber Group"
+        "桃鈴ねね"
       ],
       "version_note": null,
       "clips": []

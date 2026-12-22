@@ -13,7 +13,11 @@
   "verification_status": "verified_setlist",
   "setlist_source": "holodex",
   "participants": [
-    "hololive ホロライブ - VTuber Group"
+    "hololive ホロライブ - VTuber Group",
+    "博衣こより",
+    "ラプラス・ダークネス",
+    "風真いろは",
+    "鷹嶺ルイ"
   ],
   "stream_summary_zh_tw": "hololive ホロライブ - VTuber Group 的音樂直播「【重大告知アリ&3D LIVE】秘密結社holoX4周年 3DLIVE【#SSholoX4周年】」，共收錄 9 首曲目。",
   "track_count": 9,
@@ -39,96 +43,99 @@
     },
     {
       "track_index": 2,
-      "song_id": "song_50e573dd47",
+      "song_id": "song_948c089585",
       "start_seconds": 992,
       "end_seconds": 1162,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "爆ラブ+ケミストリー / BAKU LOVE CHEMISTRY (Koyori) [3D Live]",
-      "title_canonical": "爆ラブ+ケミストリー / BAKU LOVE CHEMISTRY (Koyori)",
+      "title_canonical": "爆ラブ+ケミストリー / BAKU LOVE CHEMISTRY",
       "original_artist": "博衣こより",
       "singers": [
-        "hololive ホロライブ - VTuber Group"
+        "博衣こより"
       ],
       "version_note": null,
       "clips": []
     },
     {
       "track_index": 3,
-      "song_id": "song_cc1e87ef2b",
+      "song_id": "song_205bc0da5c",
       "start_seconds": 1178,
       "end_seconds": 1359,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "興味ないよ / Not Interested (Laplus) [3D Live]",
-      "title_canonical": "興味ないよ / Not Interested (Laplus)",
+      "title_canonical": "興味ないよ / Not Interested",
       "original_artist": "ラプラス・ダークネス",
       "singers": [
-        "hololive ホロライブ - VTuber Group"
+        "ラプラス・ダークネス"
       ],
       "version_note": null,
       "clips": []
     },
     {
       "track_index": 4,
-      "song_id": "song_ff0cedd4dd",
+      "song_id": "song_6b1100e98f",
       "start_seconds": 1377,
       "end_seconds": 1593,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "ホントノワタシ / My True Self (Iroha) [3D Live]",
-      "title_canonical": "ホントノワタシ / My True Self (Iroha)",
+      "title_canonical": "ホントノワタシ / My True Self",
       "original_artist": "風真いろは",
       "singers": [
-        "hololive ホロライブ - VTuber Group"
+        "風真いろは"
       ],
       "version_note": null,
       "clips": []
     },
     {
       "track_index": 5,
-      "song_id": "song_4f3fb0db96",
+      "song_id": "song_7f26ad46ea",
       "start_seconds": 1605,
       "end_seconds": 1791,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "アナスタシスガール / Anastasis Girl (Lui & Laplus) [3D Live]",
-      "title_canonical": "アナスタシスガール / Anastasis Girl (Lui & Laplus)",
+      "title_canonical": "アナスタシスガール / Anastasis Girl",
       "original_artist": "鷹嶺ルイ",
       "singers": [
-        "hololive ホロライブ - VTuber Group"
+        "鷹嶺ルイ",
+        "ラプラス・ダークネス"
       ],
       "version_note": null,
       "clips": []
     },
     {
       "track_index": 6,
-      "song_id": "song_8cce57f3b0",
+      "song_id": "song_f7b467cd5c",
       "start_seconds": 1804,
       "end_seconds": 2003,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "スキデカ!~スキはデカく回顧録?~ / SUKIDEKA!!~BIGLOVE????~ (Laplus & Koyori) [3D Live]",
-      "title_canonical": "スキデカ!~スキはデカく回顧録?~ / SUKIDEKA!!~BIGLOVE????~ (Laplus & Koyori)",
+      "title_canonical": "スキデカ!~スキはデカく回顧録?~ / SUKIDEKA!!~BIGLOVE????~",
       "original_artist": "秘密結社holoX, ラプラス・ダークネス & 博衣こより",
       "singers": [
-        "hololive ホロライブ - VTuber Group"
+        "ラプラス・ダークネス",
+        "博衣こより"
       ],
       "version_note": null,
       "clips": []
     },
     {
       "track_index": 7,
-      "song_id": "song_f85b31e034",
+      "song_id": "song_2166b666fe",
       "start_seconds": 2013,
       "end_seconds": 2200,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "Private EyeZ (Lui & Iroha) [3D Live]",
-      "title_canonical": "Private EyeZ (Lui & Iroha)",
+      "title_canonical": "Private EyeZ",
       "original_artist": "秘密結社holoX, 鷹嶺ルイ & 風真いろは",
       "singers": [
-        "hololive ホロライブ - VTuber Group"
+        "鷹嶺ルイ",
+        "風真いろは"
       ],
       "version_note": null,
       "clips": []

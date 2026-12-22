@@ -13,7 +13,9 @@
   "verification_status": "verified_setlist",
   "setlist_source": "holodex",
   "participants": [
-    "hololive English"
+    "hololive English",
+    "IRyS",
+    "Takanashi Kiara"
   ],
   "stream_summary_zh_tw": "hololive English 的音樂直播「【Day 1】hololive English 4th Concert -Serendipity-【Free Preview】」，共收錄 7 首曲目。",
   "track_count": 7,
@@ -101,16 +103,16 @@
     },
     {
       "track_index": 5,
-      "song_id": "song_94ab5f5c55",
+      "song_id": "song_f2c25c411b",
       "start_seconds": 2232,
       "end_seconds": 2512,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "BE MY FLAME (IRyS) [3D Live]",
-      "title_canonical": "BE MY FLAME (IRyS)",
+      "title_canonical": "BE MY FLAME",
       "original_artist": "IRyS",
       "singers": [
-        "hololive English"
+        "IRyS"
       ],
       "version_note": null,
       "clips": [
@@ -147,16 +149,16 @@
     },
     {
       "track_index": 7,
-      "song_id": "song_a2697e1e01",
+      "song_id": "song_b03d42e67e",
       "start_seconds": 3054,
       "end_seconds": 3272,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "Martyr (Kiara) [3D Live]",
-      "title_canonical": "Martyr (Kiara)",
+      "title_canonical": "Martyr",
       "original_artist": "Takanashi Kiara",
       "singers": [
-        "hololive English"
+        "Takanashi Kiara"
       ],
       "version_note": null,
       "clips": []

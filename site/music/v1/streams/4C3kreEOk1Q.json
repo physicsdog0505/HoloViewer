@@ -13,7 +13,10 @@
   "verification_status": "verified_setlist",
   "setlist_source": "holodex",
   "participants": [
-    "hololive ホロライブ - VTuber Group"
+    "hololive ホロライブ - VTuber Group",
+    "尾丸ポルカ",
+    "Hakos Baelz",
+    "宝鐘マリン"
   ],
   "stream_summary_zh_tw": "hololive ホロライブ - VTuber Group 的音樂直播「【#hololivefesEXPO25_DAY1】hololive 6th fes. Color Rise Harmony hololive STAGE2【チラ見せ】」，共收錄 5 首曲目。",
   "track_count": 5,
@@ -39,48 +42,48 @@
     },
     {
       "track_index": 2,
-      "song_id": "song_b328eb0e85",
+      "song_id": "song_151cbb2dfe",
       "start_seconds": 2505,
       "end_seconds": 2657,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "ぽ / Po (Polka) [3D Live]",
-      "title_canonical": "ぽ / Po (Polka)",
+      "title_canonical": "ぽ / Po",
       "original_artist": "尾丸ポルカ",
       "singers": [
-        "hololive ホロライブ - VTuber Group"
+        "尾丸ポルカ"
       ],
       "version_note": null,
       "clips": []
     },
     {
       "track_index": 3,
-      "song_id": "song_bcecae4be4",
+      "song_id": "song_09db6ad5e4",
       "start_seconds": 2663,
       "end_seconds": 2864,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "唱 / Show (Bae) [3D Live]",
-      "title_canonical": "唱 / Show (Bae)",
+      "title_canonical": "唱 / Show",
       "original_artist": "Ado",
       "singers": [
-        "hololive ホロライブ - VTuber Group"
+        "Hakos Baelz"
       ],
       "version_note": null,
       "clips": []
     },
     {
       "track_index": 4,
-      "song_id": "song_4181a24ca9",
+      "song_id": "song_67a9ddfa75",
       "start_seconds": 2905,
       "end_seconds": 3206,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "パイパイ仮面でどうかしらん? / How about Paipai Mask? (Marine) [3D Live]",
-      "title_canonical": "パイパイ仮面でどうかしらん? / How about Paipai Mask? (Marine)",
+      "title_canonical": "パイパイ仮面でどうかしらん? / How about Paipai Mask?",
       "original_artist": "宝鐘マリン",
       "singers": [
-        "hololive ホロライブ - VTuber Group"
+        "宝鐘マリン"
       ],
       "version_note": null,
       "clips": []

@@ -13,7 +13,16 @@
   "verification_status": "verified_setlist",
   "setlist_source": "holodex",
   "participants": [
-    "hololive ホロライブ - VTuber Group"
+    "hololive ホロライブ - VTuber Group",
+    "アキ・ローゼンタール",
+    "不知火フレア",
+    "雪花ラミィ",
+    "紫咲シオン",
+    "百鬼あやめ",
+    "獅白ぼたん",
+    "兎田ぺこら",
+    "角巻わため",
+    "大神ミオ"
   ],
   "stream_summary_zh_tw": "hololive ホロライブ - VTuber Group 的音樂直播「【#つながるホロライブDAY2】hololive 3rd fes. Link Your Wish【チラ見せ】」，共收錄 5 首曲目。",
   "track_count": 5,
@@ -39,64 +48,69 @@
     },
     {
       "track_index": 2,
-      "song_id": "song_5f9e348cdb",
+      "song_id": "song_a274a64783",
       "start_seconds": 4150,
       "end_seconds": 4401,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "神のまにまに / Kami no Mani Mani (Aki, Flare & Lamy) [3D Live]",
-      "title_canonical": "神のまにまに / Kami no Mani Mani (Aki, Flare & Lamy)",
+      "title_canonical": "神のまにまに / Kami no Mani Mani",
       "original_artist": "れるりりfeat.ミク&リン&GUMI",
       "singers": [
-        "hololive ホロライブ - VTuber Group"
+        "アキ・ローゼンタール",
+        "不知火フレア",
+        "雪花ラミィ"
       ],
       "version_note": null,
       "clips": []
     },
     {
       "track_index": 3,
-      "song_id": "song_a5a11a037b",
+      "song_id": "song_621734a184",
       "start_seconds": 4731,
       "end_seconds": 4911,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "メイジ・オブ・ヴァイオレット / Mage of Violet (Shion) [3D Live]",
-      "title_canonical": "メイジ・オブ・ヴァイオレット / Mage of Violet (Shion)",
+      "title_canonical": "メイジ・オブ・ヴァイオレット / Mage of Violet",
       "original_artist": "紫咲シオン",
       "singers": [
-        "hololive ホロライブ - VTuber Group"
+        "紫咲シオン"
       ],
       "version_note": null,
       "clips": []
     },
     {
       "track_index": 4,
-      "song_id": "song_9167dc9a02",
+      "song_id": "song_78141dde5f",
       "start_seconds": 4924,
       "end_seconds": 5188,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "宵の余、良い! / Yoi no Yo,Yoi! (Ayame) [3D Live]",
-      "title_canonical": "宵の余、良い! / Yoi no Yo,Yoi! (Ayame)",
+      "title_canonical": "宵の余、良い! / Yoi no Yo,Yoi!",
       "original_artist": "百鬼あやめ",
       "singers": [
-        "hololive ホロライブ - VTuber Group"
+        "百鬼あやめ"
       ],
       "version_note": null,
       "clips": []
     },
     {
       "track_index": 5,
-      "song_id": "song_b5734374b9",
+      "song_id": "song_97ce1a9b83",
       "start_seconds": 5225,
       "end_seconds": 5520,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "どうぶつ占い / Doubutsu Uranai (Botan, Pekora, Watame & Mio) [3D Live]",
-      "title_canonical": "どうぶつ占い / Doubutsu Uranai (Botan, Pekora, Watame & Mio)",
+      "title_canonical": "どうぶつ占い / Doubutsu Uranai",
       "original_artist": "すこっぷ",
       "singers": [
-        "hololive ホロライブ - VTuber Group"
+        "獅白ぼたん",
+        "兎田ぺこら",
+        "角巻わため",
+        "大神ミオ"
       ],
       "version_note": null,
       "clips": []
