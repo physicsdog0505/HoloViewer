@@ -1,0 +1,569 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "wK1JJwutSWg",
+  "channel_id": "UCZlDXzGoo7d44bwdNObFacg",
+  "channel_name": "Amane Kanata",
+  "group": "JP",
+  "member_status": "graduated",
+  "title": "【 #あまねこ 】ふたりで歌う🎵【猫又おかゆ&天音かなた/ホロライブ】",
+  "published_at": "2021-06-28T10:01:32.000Z",
+  "duration_seconds": 7147,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "holodex",
+  "participants": [
+    "天音かなた",
+    "猫又おかゆ"
+  ],
+  "stream_summary_zh_tw": "天音かなた 的音樂直播「【 #あまねこ 】ふたりで歌う🎵【猫又おかゆ&天音かなた/ホロライブ】」，共收錄 14 首曲目。",
+  "track_count": 14,
+  "playable_track_count": 14,
+  "talk_chapter_count": 0,
+  "clip_count": 23,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_3fac2e8d10",
+      "start_seconds": 428,
+      "end_seconds": 600,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "グッバイ宣言 / Good-Bye Declaration (feat. Nekomata Okayu)",
+      "title_canonical": "グッバイ宣言 / Good-Bye Declaration (feat. Nekomata Okayu)",
+      "original_artist": "Chinozo",
+      "singers": [
+        "天音かなた",
+        "猫又おかゆ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_629f43cc3f",
+      "start_seconds": 786,
+      "end_seconds": 1049,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "うまぴょい伝説 / Umapyoi Densetsu (feat. Nekomata Okayu)",
+      "title_canonical": "うまぴょい伝説 / Umapyoi Densetsu (feat. Nekomata Okayu)",
+      "original_artist": "ウマ娘",
+      "singers": [
+        "天音かなた",
+        "猫又おかゆ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_85275a157c",
+      "start_seconds": 1271,
+      "end_seconds": 1452,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヴァンパイア / The Vampire (feat. Nekomata Okayu)",
+      "title_canonical": "ヴァンパイア / The Vampire (feat. Nekomata Okayu)",
+      "original_artist": "DECO*27",
+      "singers": [
+        "天音かなた",
+        "猫又おかゆ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_201af53145",
+      "start_seconds": 1721,
+      "end_seconds": 1921,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヴィラン / Villain (feat. Nekomata Okayu)",
+      "title_canonical": "ヴィラン / Villain (feat. Nekomata Okayu)",
+      "original_artist": "てにをは",
+      "singers": [
+        "天音かなた",
+        "猫又おかゆ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_7a1e588b0c",
+      "start_seconds": 2053,
+      "end_seconds": 2292,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ウィーアー! / We Are! (feat. Nekomata Okayu)",
+      "title_canonical": "ウィーアー! / We Are! (feat. Nekomata Okayu)",
+      "original_artist": "きただにひろし",
+      "singers": [
+        "天音かなた",
+        "猫又おかゆ"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "4GGumK5uOtk",
+          "title": "Kanatan and Okayu Sing \"We Are\" One Piece OP 1 with Romaji Lyrics! ウィーアー! / きただにひろし【Hololive JP】",
+          "channel_name": "HoloSimper Ch.",
+          "published_at": null,
+          "duration_seconds": 244,
+          "source_start_seconds": 2053,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_f5626df104",
+      "start_seconds": 2354,
+      "end_seconds": 2625,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "月のワルツ / Tsuki no Waltz (feat. Nekomata Okayu)",
+      "title_canonical": "月のワルツ / Tsuki no Waltz (feat. Nekomata Okayu)",
+      "original_artist": "諫山実生",
+      "singers": [
+        "天音かなた",
+        "猫又おかゆ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_01cd317b2d",
+      "start_seconds": 2914,
+      "end_seconds": 3121,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "うっせぇわ / Usseewa (feat. Nekomata Okayu)",
+      "title_canonical": "うっせぇわ / Usseewa (feat. Nekomata Okayu)",
+      "original_artist": "Ado",
+      "singers": [
+        "天音かなた",
+        "猫又おかゆ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_0ca1b519a2",
+      "start_seconds": 3578,
+      "end_seconds": 3841,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "感電 / Kanden (feat. Nekomata Okayu)",
+      "title_canonical": "感電 / Kanden (feat. Nekomata Okayu)",
+      "original_artist": "米津玄師",
+      "singers": [
+        "天音かなた",
+        "猫又おかゆ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_e894f3f615",
+      "start_seconds": 4052,
+      "end_seconds": 4306,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "秒針を噛む / Byoushin wo Kamu (feat. Nekomata Okayu)",
+      "title_canonical": "秒針を噛む / Byoushin wo Kamu (feat. Nekomata Okayu)",
+      "original_artist": "ずっと真夜中でいいのに。",
+      "singers": [
+        "天音かなた",
+        "猫又おかゆ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_a05a73c327",
+      "start_seconds": 4944,
+      "end_seconds": 5213,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "炎 / homura (feat. Nekomata Okayu)",
+      "title_canonical": "炎 / homura (feat. Nekomata Okayu)",
+      "original_artist": "LiSA",
+      "singers": [
+        "天音かなた",
+        "猫又おかゆ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_2319d650b7",
+      "start_seconds": 5471,
+      "end_seconds": 5696,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "乙女解剖 / Otome Kaibou (feat. Nekomata Okayu)",
+      "title_canonical": "乙女解剖 / Otome Kaibou (feat. Nekomata Okayu)",
+      "original_artist": "DECO*27",
+      "singers": [
+        "天音かなた",
+        "猫又おかゆ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_5f723cee8a",
+      "start_seconds": 5829,
+      "end_seconds": 6095,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夜に駆ける / Yoru ni Kakeru (feat. Nekomata Okayu)",
+      "title_canonical": "夜に駆ける / Yoru ni Kakeru (feat. Nekomata Okayu)",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "天音かなた",
+        "猫又おかゆ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_436de5ad73",
+      "start_seconds": 6190,
+      "end_seconds": 6398,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "怪物 / Monster (feat. Nekomata Okayu)",
+      "title_canonical": "怪物 / Monster (feat. Nekomata Okayu)",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "天音かなた",
+        "猫又おかゆ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_185bdb19c9",
+      "start_seconds": 6740,
+      "end_seconds": 6951,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハレ晴レユカイ / Hare Hare Yukai (feat. Nekomata Okayu)",
+      "title_canonical": "ハレ晴レユカイ / Hare Hare Yukai (feat. Nekomata Okayu)",
+      "original_artist": "平野 綾、茅原実里、後藤邑子",
+      "singers": [
+        "天音かなた",
+        "猫又おかゆ"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [],
+  "clips": [
+    {
+      "clip_video_id": "-IG3fcn3AUw",
+      "title": "突然聞こえる未知の声に驚きと笑いが止まらない天音かなたと猫又おかゆ【#あまねこ/ホロライブ切り抜き】",
+      "channel_name": "たっくる【ズバッと切り抜き!猫又おかゆch 】",
+      "published_at": null,
+      "duration_seconds": 162,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "16rJnPCA_U0",
+      "title": "【天音かなた/猫又おかゆ/ホロライブ切り抜き】元カレの私物を捨てないタイプなおかゆんとおかゆんをかばっていたかなたん",
+      "channel_name": "ホロライブ切り抜きマスカット",
+      "published_at": null,
+      "duration_seconds": 259,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "2Fxes4r5Kgg",
+      "title": "【ホロライブ】ウィーアー!【ONE PIECE/OP曲/MAD/マインクラフト切り抜き】",
+      "channel_name": "ホロライブ切り抜き隊",
+      "published_at": null,
+      "duration_seconds": 207,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "3Nn0DaaZAj4",
+      "title": "『巨乳の証明』をするため\"全○\"を見せようとするもおかゆんに断られるかなたん【猫又おかゆ/天音かなた/ホロライブ切り抜き】",
+      "channel_name": "ホロライブ切り抜きSAI【Vtuber切り抜き】",
+      "published_at": null,
+      "duration_seconds": 72,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "4PYau4_ntDs",
+      "title": "【ホロライブ切り抜き】真面目な話から一転うんち派かうんこ派かで盛り上がるかなたんとおかゆん【天音かなた/猫又おかゆ】",
+      "channel_name": "みにホロ!",
+      "published_at": null,
+      "duration_seconds": 190,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "5een4bi8dJQ",
+      "title": "【天貓メドレー】天貓歌回合輯(2)【作業用BGM】歌回剪輯【天音彼方】【貓又小粥】",
+      "channel_name": "天宮まや音楽盒",
+      "published_at": null,
+      "duration_seconds": 3225,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "BFm5uIaQ0wA",
+      "title": "【面白まとめ】笑いを抑えきれずにツボったホロメンまとめw[part9]【ホロライブ切り抜き/おかゆ/かなた/ころね/スバル/常MOS/ふわもこ/奏/フブキ/マリン船長/ルーナ/...】",
+      "channel_name": "ホロライブ切り抜きまとめ💫",
+      "published_at": null,
+      "duration_seconds": 2865,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "GOuHpXCajiY",
+      "title": "もう可愛いと言わないおかゆんに対して、ドス声でお願いするかなたんw【ホロライブ切り抜き/天音かなた/猫又おかゆ】",
+      "channel_name": "ホロライブ切り抜きまとめ💫",
+      "published_at": null,
+      "duration_seconds": 166,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "OF_pJaC6VIk",
+      "title": "We Are! the Singing Hololive Members.(MAD)",
+      "channel_name": "Clips Video Hololive JP",
+      "published_at": null,
+      "duration_seconds": 240,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Qn-13cfkSn0",
+      "title": "Kanata explains pantie shots and cleavage in great detail [ENG Subbed Hololive]",
+      "channel_name": "owlmi Holo ENG Subs",
+      "published_at": null,
+      "duration_seconds": 128,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "TxQmkriKgpQ",
+      "title": "Kanata wants to prove her that she has big... [Hololive/Eng sub]",
+      "channel_name": "Sushi Clips",
+      "published_at": null,
+      "duration_seconds": 61,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "_EwbxcTd5LQ",
+      "title": "おしお家の鉄の掟について触れる猫又おかゆ、一瞬で察する天音かなた【ホロライブ切り抜き】",
+      "channel_name": "ホロライブ速報【切り抜きch】",
+      "published_at": null,
+      "duration_seconds": 193,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "aU42ANk7AQY",
+      "title": "かなたが唐突に出した地獄みたいな声が船長の叫び声と完全一致してる【天音かなた】【猫又おかゆ】【ホロライブ切り抜き】【歌枠】",
+      "channel_name": "切り抜キング",
+      "published_at": null,
+      "duration_seconds": 108,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "eR9Q7IGQ51I",
+      "title": "【猫又おかゆ/天音かなた】握力算術教室! 一個花山薰等於幾個彼方幾個小粥?【vtuber中文翻譯】",
+      "channel_name": "無情烤肉中心",
+      "published_at": null,
+      "duration_seconds": 144,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ebwLwKodJ04",
+      "title": "Okayu and Kanata couldn't Stop Laughing after a Youtube Ad suddenly started playing (eng sub)",
+      "channel_name": "a chewin gum",
+      "published_at": null,
+      "duration_seconds": 188,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "elio63IqnJo",
+      "title": "おかゆんの珍しい訛りの瞬間まとめ【猫又おかゆ/ホロライブ切り抜き】",
+      "channel_name": "たっくる【ズバッと切り抜き!猫又おかゆch 】",
+      "published_at": null,
+      "duration_seconds": 534,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "j1p_O1ozdDw",
+      "title": "【天音かなた】4かなた=花山薫の公式をつくるおかゆんと愉悦かなたん【猫又おかゆ ホロライブ 切り抜き】",
+      "channel_name": "切り抜けホロにじ",
+      "published_at": null,
+      "duration_seconds": 295,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "k-1RzI3kwfs",
+      "title": "【ホロライブ】突然の広告でビクゥッ!となるかなたんにツボるおかゆん【天音かなた･猫又おかゆ】",
+      "channel_name": "Vびより！ 切り抜きch",
+      "published_at": null,
+      "duration_seconds": 169,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "kBgaPpOOMYE",
+      "title": "PP天使全裸宣言!小菜卻說不想看...【hololive/ホロライブ】【貓又小粥/猫又おかゆ】【天音彼方/天音かなた】",
+      "channel_name": "偶像撿到槍【じぇんだうちゃん】翻訳切り抜き",
+      "published_at": null,
+      "duration_seconds": 120,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "kWqWHnjTjwo",
+      "title": "あまねこで歌ってくれた『グッバイ宣言』が最高すぎる!!【天音かなた/猫又おかゆ】【歌ってみた】",
+      "channel_name": "ビーバー【Vtuber切り抜き】",
+      "published_at": null,
+      "duration_seconds": 175,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ltusKkgv1rI",
+      "title": "【歌まとめ】猫又おかゆの歌枠中の面白可愛い撮れ高名場面まとめ【猫又おかゆ/ホロライブ切り抜き】",
+      "channel_name": "たっくる【ズバッと切り抜き!猫又おかゆch 】",
+      "published_at": null,
+      "duration_seconds": 613,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "zVo_4qBMNQY",
+      "title": "【総集編】これはつられるw...配信中にツボにハマって抜け出せなくなるホロメンの爆笑シーン46連発w【戌神ころね/兎田ぺこら/百鬼あやめ/宝鐘マリン/さくらみこ/ホロライブ/Vtuber/切り抜き】",
+      "channel_name": "ホロきゅん道場【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 3304,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "wK1JJwutSWg",
+  "source_generated_at": "2026-12-22T01:39:57Z"
+}

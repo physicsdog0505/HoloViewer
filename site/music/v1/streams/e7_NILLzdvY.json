@@ -1,0 +1,480 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "e7_NILLzdvY",
+  "channel_id": "UCIBY1ollUsauvVi4hW4cumw",
+  "channel_name": "Sakamata Chloe",
+  "group": "JP",
+  "member_status": "affiliate",
+  "title": "【#shorts 】ボイトレ後の歌枠じゃ〜〜〜!【ホロライブ/hololive】",
+  "published_at": "2024-02-28T14:00:45.000Z",
+  "duration_seconds": 13946,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "holodex",
+  "participants": [
+    "沙花叉クロヱ"
+  ],
+  "stream_summary_zh_tw": "沙花叉クロヱ 的音樂直播「【#shorts 】ボイトレ後の歌枠じゃ〜〜〜!【ホロライブ/hololive】」，共收錄 15 首曲目。",
+  "track_count": 15,
+  "playable_track_count": 15,
+  "talk_chapter_count": 0,
+  "clip_count": 16,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_b4e48ada85",
+      "start_seconds": 608,
+      "end_seconds": 821,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "inside you",
+      "title_canonical": "inside you",
+      "original_artist": "milet",
+      "singers": [
+        "沙花叉クロヱ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_43b2367aed",
+      "start_seconds": 951,
+      "end_seconds": 1166,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "晩餐歌 / Bansanka",
+      "title_canonical": "晩餐歌 / Bansanka",
+      "original_artist": "tuki.",
+      "singers": [
+        "沙花叉クロヱ"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "K-WkAViWXWA",
+          "title": "晩餐歌 - tuki.【沙花叉クロヱ/Sakamata Chloe】【歌回中文翻譯】",
+          "channel_name": "Fir3k0",
+          "published_at": null,
+          "duration_seconds": 217,
+          "source_start_seconds": 951,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_b4086448fa",
+      "start_seconds": 1453,
+      "end_seconds": 1728,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "花の塔 / Tower of Flower",
+      "title_canonical": "花の塔 / Tower of Flower",
+      "original_artist": "さユり",
+      "singers": [
+        "沙花叉クロヱ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_957fba0cab",
+      "start_seconds": 1926,
+      "end_seconds": 2233,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ツキミソウ / Evening Primrose",
+      "title_canonical": "ツキミソウ / Evening Primrose",
+      "original_artist": "Novelbright",
+      "singers": [
+        "沙花叉クロヱ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_0b28c6ee30",
+      "start_seconds": 2367,
+      "end_seconds": 2633,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "旅立ちの日に / Tabidachi no Hi ni",
+      "title_canonical": "旅立ちの日に / Tabidachi no Hi ni",
+      "original_artist": "タンポポ児童合唱団",
+      "singers": [
+        "沙花叉クロヱ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_cc9ea93512",
+      "start_seconds": 3074,
+      "end_seconds": 3305,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "カゲロウデイズ / Kagerou Days",
+      "title_canonical": "カゲロウデイズ / Kagerou Days",
+      "original_artist": "じん",
+      "singers": [
+        "沙花叉クロヱ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_5b4606027e",
+      "start_seconds": 3441,
+      "end_seconds": 3653,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ロストワンの号哭 / Lost One's Weeping",
+      "title_canonical": "ロストワンの号哭 / Lost One's Weeping",
+      "original_artist": "Neru",
+      "singers": [
+        "沙花叉クロヱ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_d314a73897",
+      "start_seconds": 3953,
+      "end_seconds": 4240,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ブラック★ロックシューター / Black★Rock Shooter",
+      "title_canonical": "ブラック★ロックシューター / Black★Rock Shooter",
+      "original_artist": "ryo(supercell) feat. 初音ミク",
+      "singers": [
+        "沙花叉クロヱ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_27f50fe615",
+      "start_seconds": 4326,
+      "end_seconds": 4533,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "脳漿炸裂ガール / Nousyou Sakuretsu Girl",
+      "title_canonical": "脳漿炸裂ガール / Nousyou Sakuretsu Girl",
+      "original_artist": "れるりり",
+      "singers": [
+        "沙花叉クロヱ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_187d990ead",
+      "start_seconds": 4665,
+      "end_seconds": 4856,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アタシは問題作 / I’m a Controversy",
+      "title_canonical": "アタシは問題作 / I’m a Controversy",
+      "original_artist": "Ado",
+      "singers": [
+        "沙花叉クロヱ"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "KYl9XDiheR4",
+          "title": "アタシは問題作 - Ado【沙花叉クロヱ/Sakamata Chloe】【歌回中文翻譯】",
+          "channel_name": "Fir3k0",
+          "published_at": null,
+          "duration_seconds": 193,
+          "source_start_seconds": 4665,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_13cc1efe25",
+      "start_seconds": 4958,
+      "end_seconds": 5171,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "きゅうくらりん / Kyu-Kurarin",
+      "title_canonical": "きゅうくらりん / Kyu-Kurarin",
+      "original_artist": "いよわ",
+      "singers": [
+        "沙花叉クロヱ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_709fea7004",
+      "start_seconds": 5363,
+      "end_seconds": 5489,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "人マニア / Hito Mania",
+      "title_canonical": "人マニア / Hito Mania",
+      "original_artist": "原口沙輔",
+      "singers": [
+        "沙花叉クロヱ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_0029f1c9e8",
+      "start_seconds": 5639,
+      "end_seconds": 5831,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "KICK BACK",
+      "title_canonical": "KICK BACK",
+      "original_artist": "米津玄師",
+      "singers": [
+        "沙花叉クロヱ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_5815ac902d",
+      "start_seconds": 5963,
+      "end_seconds": 6199,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Cry Baby",
+      "title_canonical": "Cry Baby",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "沙花叉クロヱ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_af5fb3e176",
+      "start_seconds": 6527,
+      "end_seconds": 6763,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "すずめ / Suzume",
+      "title_canonical": "すずめ / Suzume",
+      "original_artist": "RADWIMPS",
+      "singers": [
+        "沙花叉クロヱ"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [],
+  "clips": [
+    {
+      "clip_video_id": "BA-2S4SnN1k",
+      "title": "【Hololive中文翻譯】臭臭鯨在把人弄哭之後 還一臉欠奏的嘲笑對方是雜魚【沙花叉クロヱ/沙花叉克蘿耶】",
+      "channel_name": "阿尼ch.【烤肉Man&VTyper】",
+      "published_at": null,
+      "duration_seconds": 69,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "EEatd3IWXoQ",
+      "title": "推しのよだれなら受け入れてしまう心情を理解するさかまた【沙花叉クロヱ/切り抜き/ホロライブ/hololive/holoX】#shorts",
+      "channel_name": "切り抜きするか【雨海ルカ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 57,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "HTcFCpIzWC0",
+      "title": "推しのよだれなら受け入れてしまう心情を理解するさかまた【沙花叉クロヱ/切り抜き/ホロライブ/hololive/holoX】",
+      "channel_name": "切り抜きするか【雨海ルカ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 209,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "HwbmVyMyiXk",
+      "title": "晩餐歌 / Sakamata Chloe 沙花叉クロヱ【FanMix】",
+      "channel_name": "NekoNation Ch. 【Hololive Clips】",
+      "published_at": null,
+      "duration_seconds": 228,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "KDOWLX67gJU",
+      "title": "是虎鯨的堅持!聊天室：有夠麻煩耶!【沙花叉クロヱ】【hololive精華】",
+      "channel_name": "沙花叉の可愛飼育員",
+      "published_at": null,
+      "duration_seconds": 141,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "OGkujy9xk7I",
+      "title": "懐かしい歌でインターネット老人会の雰囲気を感じるさかまた【沙花叉クロヱ/切り抜き/ホロライブ/hololive/holoX】#shorts",
+      "channel_name": "切り抜きするか【雨海ルカ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 26,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "RiaVe-iODMI",
+      "title": "Sakamata Chloe's Final Message, Goodbye Chloe-chan!! 💔|Hololive Clip",
+      "channel_name": "NekoNation Ch. 【Hololive Clips】",
+      "published_at": null,
+      "duration_seconds": 229,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "c5e76uBEUm8",
+      "title": "さかまたの花粉に対する表現がアレすぎるwww【ホロライブ切り抜き/沙花叉クロヱ/秘密結社holoX】",
+      "channel_name": "ばさみ",
+      "published_at": null,
+      "duration_seconds": 203,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "e8nco7tqkbI",
+      "title": "おじさんを罵るが逆にご褒美になってしまうw【ホロライブ/ホロライブ切り抜き/沙花叉クロヱ】#shorts",
+      "channel_name": "ホロライブの雑談日誌[ホロライブ切り抜き.ch]",
+      "published_at": null,
+      "duration_seconds": 11,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "fBxXgMT-wsE",
+      "title": "【上級者向け】ヨダレの話がなかなかにぶっ飛んじゃうさかまた…w【ホロライブ切り抜き/沙花叉クロヱ/秘密結社holoX】",
+      "channel_name": "ばさみ",
+      "published_at": null,
+      "duration_seconds": 288,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "kXASjPhaBCQ",
+      "title": "推しのよだれなら受け入れてしまう心情を理解するさかまた【沙花叉クロヱ/切り抜き/ホロライブ/hololive/holoX】#shorts",
+      "channel_name": "切り抜きするか【雨海ルカ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 53,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "oBQf8d3Jkw8",
+      "title": "最近見てるアニメについて意外な姿勢を見せつつリスナーと盛り上がる沙花叉クロヱ【ホロライブ/切り抜き/沙花叉クロヱ】",
+      "channel_name": "ホロライブの教室 【ホロライブ切り抜き】Hololive's classroom",
+      "published_at": null,
+      "duration_seconds": 712,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "qXXzKBJbaVw",
+      "title": "ホロメンで最近流行りの猫ミームを歌ってくれるクロエがかわいい!【ホロライブ 切り抜き/沙花叉クロヱ】",
+      "channel_name": "コメット",
+      "published_at": null,
+      "duration_seconds": 16,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "wAfXx4oHi0Q",
+      "title": "クソガキムーブと最近流行のミ~ムをする沙花叉【2024/02/28 #ホロライブ #ホロライブ切り抜き #沙花叉クロヱ 】",
+      "channel_name": "ホロライブの森【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 73,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "e7_NILLzdvY",
+  "source_generated_at": "2026-12-22T01:39:52Z"
+}

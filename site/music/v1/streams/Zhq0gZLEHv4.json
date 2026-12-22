@@ -1,0 +1,495 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "Zhq0gZLEHv4",
+  "channel_id": "UCZlDXzGoo7d44bwdNObFacg",
+  "channel_name": "Amane Kanata",
+  "group": "JP",
+  "member_status": "graduated",
+  "title": "【歌枠】人気アニソン多め🎵新しい曲も歌うよおお!!!【天音かなた/ホロライブ】",
+  "published_at": "2021-08-29T12:00:43.000Z",
+  "duration_seconds": 11608,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "holodex",
+  "participants": [
+    "天音かなた"
+  ],
+  "stream_summary_zh_tw": "天音かなた 的音樂直播「【歌枠】人気アニソン多め🎵新しい曲も歌うよおお!!!【天音かなた/ホロライブ】」，共收錄 12 首曲目。",
+  "track_count": 12,
+  "playable_track_count": 12,
+  "talk_chapter_count": 0,
+  "clip_count": 21,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_ce31fb09fd",
+      "start_seconds": 259,
+      "end_seconds": 542,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Go Tight!",
+      "title_canonical": "Go Tight!",
+      "original_artist": "AKINO",
+      "singers": [
+        "天音かなた"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_5a26f03b20",
+      "start_seconds": 576,
+      "end_seconds": 855,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "創聖のアクエリオン / Sousei No Aquarion",
+      "title_canonical": "創聖のアクエリオン / Sousei No Aquarion",
+      "original_artist": "AKINO",
+      "singers": [
+        "天音かなた"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_9352cb45c8",
+      "start_seconds": 907,
+      "end_seconds": 1103,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "春を告げる / Haru Wo Tsugeru",
+      "title_canonical": "春を告げる / Haru Wo Tsugeru",
+      "original_artist": "yama",
+      "singers": [
+        "天音かなた"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_1e9840c59a",
+      "start_seconds": 1258,
+      "end_seconds": 1451,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シル・ヴ・プレジデント / S’il Vous President",
+      "title_canonical": "シル・ヴ・プレジデント / S’il Vous President",
+      "original_artist": "P丸様。",
+      "singers": [
+        "天音かなた"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_a69b40ce8a",
+      "start_seconds": 1526,
+      "end_seconds": 1795,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "炎 / homura",
+      "title_canonical": "炎 / homura",
+      "original_artist": "LiSA",
+      "singers": [
+        "天音かなた"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_dca8c3292e",
+      "start_seconds": 1844,
+      "end_seconds": 2100,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "覚醒 / Kakusei",
+      "title_canonical": "覚醒 / Kakusei",
+      "original_artist": "Superfly",
+      "singers": [
+        "天音かなた"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_b96a0c536a",
+      "start_seconds": 2162,
+      "end_seconds": 2410,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "群青 / Gunjou",
+      "title_canonical": "群青 / Gunjou",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "天音かなた"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_628fb81d65",
+      "start_seconds": 2493,
+      "end_seconds": 2627,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "エンヴィーベイビー / Envy Baby",
+      "title_canonical": "エンヴィーベイビー / Envy Baby",
+      "original_artist": "Kanaria",
+      "singers": [
+        "天音かなた"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_ff572299bd",
+      "start_seconds": 2670,
+      "end_seconds": 2947,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "月のワルツ / Tsuki no Waltz",
+      "title_canonical": "月のワルツ / Tsuki no Waltz",
+      "original_artist": "諫山実生",
+      "singers": [
+        "天音かなた"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_b03d95f58f",
+      "start_seconds": 2981,
+      "end_seconds": 3252,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ANIMA",
+      "title_canonical": "ANIMA",
+      "original_artist": "ReoNa",
+      "singers": [
+        "天音かなた"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_01fa37e5d4",
+      "start_seconds": 3899,
+      "end_seconds": 4149,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "only my railgun",
+      "title_canonical": "only my railgun",
+      "original_artist": "fripSide",
+      "singers": [
+        "天音かなた"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_5d1992fb34",
+      "start_seconds": 4217,
+      "end_seconds": 4446,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "駆けろ (Kakero) / Run",
+      "title_canonical": "駆けろ (Kakero) / Run",
+      "original_artist": "星街すいせい",
+      "singers": [
+        "天音かなた"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [],
+  "clips": [
+    {
+      "clip_video_id": "2veDXiDeZVc",
+      "title": "【信頼】ホロメンにはビビり散らかしているかなたんの兎は●●になら懐くよ【ホロライブ切り抜き/天音かなた】",
+      "channel_name": "ホロライブ切り抜きまとめ💫",
+      "published_at": null,
+      "duration_seconds": 92,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "3p649cxHf8I",
+      "title": "Amane Kanata Shows Off Her Knuckles Cracking Skill [Hololive]",
+      "channel_name": "Hololive etc Cuts",
+      "published_at": null,
+      "duration_seconds": 130,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "6e9t2IvXA1Y",
+      "title": "【天音メドレー】PP歌回合集【作業用BGM】歌回剪輯【天音彼方】",
+      "channel_name": "天宮まや音楽盒",
+      "published_at": null,
+      "duration_seconds": 2884,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "7tQe38_mC5s",
+      "title": "【天音かなた】瘋狂燃燒者かなたそ覺醒!!【中文翻譯/hololive/ホロライブ切り抜き】",
+      "channel_name": "um0 Holo翻譯剪輯．ホロライブ切り抜き",
+      "published_at": null,
+      "duration_seconds": 290,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "GwcSbrNT3vw",
+      "title": "【天音かなた/ホロライブ切り抜き】辛辣な言い合いとかで皆が不安にならないか杞憂してしまうかなたん",
+      "channel_name": "ホロライブ切り抜きマスカット",
+      "published_at": null,
+      "duration_seconds": 253,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "HBmvmGRV--o",
+      "title": "【ホロライブ切り抜き】病気で音楽を諦めかけたが乗り越えて更に成長したかなたん【天音かなた】",
+      "channel_name": "みにホロ!",
+      "published_at": null,
+      "duration_seconds": 229,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "N_GQYNtaVSs",
+      "title": "어둠의 조직 보스 천사 (홀로라이브, 카나타)",
+      "channel_name": "로딩",
+      "published_at": null,
+      "duration_seconds": 268,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "OLMKqC_YNxU",
+      "title": "【vtuber中翻精華】會把手指折出聲音的偶像【天音彼方】",
+      "channel_name": "野生的全熟肉G / 野生のこんがり肉G",
+      "published_at": null,
+      "duration_seconds": 141,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "TUl8jsEm-1g",
+      "title": "【ホロライブ切り抜き】裏でもプロレスな2人だが何故か優しかった船長【天音かなた/宝鐘マリン】",
+      "channel_name": "ホロライブ切り抜きヤマト",
+      "published_at": null,
+      "duration_seconds": 95,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Tuf-BQpsNZM",
+      "title": "Kanata Grip Strength Would be 85 kg if She is Male, Fan Suggests【ENG Sub】【Amane Kanata/Hololive】",
+      "channel_name": "Holo Master",
+      "published_at": null,
+      "duration_seconds": 126,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "U8S7apQqWFc",
+      "title": "握力50kgの指ポキ音を響かせリスナーをカツアゲするかなたん【ホロライブ切り抜き/天音かなた】",
+      "channel_name": "ば一ちゃるこれくしょん",
+      "published_at": null,
+      "duration_seconds": 123,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "UNP1AtVpOas",
+      "title": "群青限定 hololive聽歌猜人【第三回】",
+      "channel_name": "ふみ / Fumi",
+      "published_at": null,
+      "duration_seconds": 248,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "WLCO_mLtGeg",
+      "title": "リスナーの事を考えると杞憂してしまうかなたんのマリン船長に対する行動とは【ホロライブ切り抜き/天音かなた/宝鐘マリン】",
+      "channel_name": "ホロライブ切り抜き祭りだぞっ♪ / Sukiyaki【hololive&Vtubers clips】",
+      "published_at": null,
+      "duration_seconds": 677,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "We7ECxhQUUc",
+      "title": "かなたんのツイートをバカにする船長からのチャットを勝手に晒すかなたん【ホロライブ切り抜き/天音かなた】",
+      "channel_name": "ば一ちゃるこれくしょん",
+      "published_at": null,
+      "duration_seconds": 137,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "b0Dp8E9Waes",
+      "title": "【アイドル??】過去一の〇〇でスパチ読み中止の代わりにあるプレゼントをする天音かなた【ホロライブ切り抜き/天音かなた】",
+      "channel_name": "ホロライブ切り抜きまとめ💫",
+      "published_at": null,
+      "duration_seconds": 89,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "cUyd9ZjSO_U",
+      "title": "Kanata's pun falls flat with Marine, and twitter in general. [Eng sub/Hololive]",
+      "channel_name": "Dran Ch.",
+      "published_at": null,
+      "duration_seconds": 169,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "f9S4D6aTtyE",
+      "title": "普段なら罵倒してくる船長が突然優しくなり体調の心配をするかなたん【ホロライブ切り抜き/天音かなた】",
+      "channel_name": "ば一ちゃるこれくしょん",
+      "published_at": null,
+      "duration_seconds": 162,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "gqHv2QWqgYk",
+      "title": "かなたんの\"病気や負の連鎖を乗り越えて来れた理由\"で涙が止まらなくなるへい民たち【天音かなた ホロライブ 切り抜き 】",
+      "channel_name": "ホロライブ切り抜き戦士",
+      "published_at": null,
+      "duration_seconds": 203,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "iWihuPi4u6A",
+      "title": "【ホロライブ切り抜き】自分でネタにしてはいたが、バケモノ級の自覚がなかったかなたん【天音かなた】",
+      "channel_name": "みにホロ!",
+      "published_at": null,
+      "duration_seconds": 87,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "teCMbhkdRYk",
+      "title": "【デレ期】いつも辛辣なやり取りをしてるマリン船長が妙に優しくて気持ち悪がる天音かなた【切り抜き/ホロライブ】",
+      "channel_name": "ホロライブこれくしょん",
+      "published_at": null,
+      "duration_seconds": 216,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "u81RkBTyA58",
+      "title": "【カツアゲ天使】握力50kgの天音かなたの気持ちいい関節ボキボキ【切り抜き/ホロライブ】",
+      "channel_name": "ホロライブこれくしょん",
+      "published_at": null,
+      "duration_seconds": 251,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "Zhq0gZLEHv4",
+  "source_generated_at": "2026-12-22T01:39:56Z"
+}

@@ -1,0 +1,152 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "8Odt3B33Aww",
+  "channel_id": "UCS9uQI-jC3DE0L4IpXyvr6w",
+  "channel_name": "Kiryu Coco",
+  "group": "JP",
+  "member_status": "graduated",
+  "title": "くりすます歌れー",
+  "published_at": "2020-12-25T15:31:05.000Z",
+  "duration_seconds": 1828,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "holodex",
+  "participants": [
+    "桐生ココ"
+  ],
+  "stream_summary_zh_tw": "桐生ココ 的音樂直播「くりすます歌れー」，共收錄 6 首曲目。",
+  "track_count": 6,
+  "playable_track_count": 6,
+  "talk_chapter_count": 0,
+  "clip_count": 2,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_21c375d3c5",
+      "start_seconds": 145,
+      "end_seconds": 245,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Jingle Bells",
+      "title_canonical": "Jingle Bells",
+      "original_artist": null,
+      "singers": [
+        "桐生ココ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_fe2cf98c9b",
+      "start_seconds": 322,
+      "end_seconds": 520,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "あわてんぼうのサンタクロース / Awatenbou no Santa Claus",
+      "title_canonical": "あわてんぼうのサンタクロース / Awatenbou no Santa Claus",
+      "original_artist": "戸田恵子(アンパンマン), かないみか(メロンパンナ), 長沢美樹(クリームパンダ), 中尾隆聖(ばいきんまん) & 鶴ひろみ(ドキンちゃん)",
+      "singers": [
+        "桐生ココ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_0460200fe5",
+      "start_seconds": 598,
+      "end_seconds": 733,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Santa Claus Is Comin' to Town",
+      "title_canonical": "Santa Claus Is Comin' to Town",
+      "original_artist": null,
+      "singers": [
+        "桐生ココ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_216c8a294e",
+      "start_seconds": 1019,
+      "end_seconds": 1199,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "失礼しますが、RIP♡ / Excuse My Rudeness, But Could You Please RIP?",
+      "title_canonical": "失礼しますが、RIP♡ / Excuse My Rudeness, But Could You Please RIP?",
+      "original_artist": "Mori Calliope",
+      "singers": [
+        "桐生ココ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_870c700b62",
+      "start_seconds": 1372,
+      "end_seconds": 1552,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "失礼しますが、RIP♡ / Excuse My Rudeness, But Could You Please RIP? (2)",
+      "title_canonical": "失礼しますが、RIP♡ / Excuse My Rudeness, But Could You Please RIP? (2)",
+      "original_artist": "Mori Calliope",
+      "singers": [
+        "桐生ココ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_82d52c6e1e",
+      "start_seconds": 1647,
+      "end_seconds": 1827,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "失礼しますが、RIP♡ / Excuse My Rudeness, But Could You Please RIP? (3)",
+      "title_canonical": "失礼しますが、RIP♡ / Excuse My Rudeness, But Could You Please RIP? (3)",
+      "original_artist": "Mori Calliope",
+      "singers": [
+        "桐生ココ"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [],
+  "clips": [
+    {
+      "clip_video_id": "DC2_HgxJ0fQ",
+      "title": "【Kiryu Coco】Santa Claus is coming to town",
+      "channel_name": "Felix172【Coco Clips Only】",
+      "published_at": null,
+      "duration_seconds": 140,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Zw3NZ2fkOY8",
+      "title": "【Part 2】 Kiryu Coco Timeline!【Hololive/KiryuCoco/EngSub】",
+      "channel_name": "Yamu Ch。やむ",
+      "published_at": null,
+      "duration_seconds": 970,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "8Odt3B33Aww",
+  "source_generated_at": "2026-12-22T01:40:00Z"
+}

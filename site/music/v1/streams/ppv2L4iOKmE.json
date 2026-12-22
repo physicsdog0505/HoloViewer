@@ -1,0 +1,168 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "ppv2L4iOKmE",
+  "channel_id": "UC3n5uGu18FoCy23ggWWp8tA",
+  "channel_name": "Nanashi Mumei",
+  "group": "EN",
+  "member_status": "graduated",
+  "title": "【歌枠 KARAOKE】 Totally Singing In Real Time ! #shorts",
+  "published_at": "2024-05-22T03:42:27.000Z",
+  "duration_seconds": 4398,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "holodex",
+  "participants": [
+    "Nanashi Mumei"
+  ],
+  "stream_summary_zh_tw": "Nanashi Mumei 的音樂直播「【歌枠 KARAOKE】 Totally Singing In Real Time ! #shorts」，共收錄 7 首曲目。",
+  "track_count": 7,
+  "playable_track_count": 7,
+  "talk_chapter_count": 0,
+  "clip_count": 2,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_56f8fbe80c",
+      "start_seconds": 344,
+      "end_seconds": 583,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シルエット / Silhouette",
+      "title_canonical": "シルエット / Silhouette",
+      "original_artist": "KANA-BOON",
+      "singers": [
+        "Nanashi Mumei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_d1ceeba09f",
+      "start_seconds": 1105,
+      "end_seconds": 1371,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ないものねだり / Naimononedari",
+      "title_canonical": "ないものねだり / Naimononedari",
+      "original_artist": "KANA-BOON",
+      "singers": [
+        "Nanashi Mumei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_dd9d4ebaae",
+      "start_seconds": 1688,
+      "end_seconds": 1928,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Sign",
+      "title_canonical": "Sign",
+      "original_artist": "FLOW",
+      "singers": [
+        "Nanashi Mumei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_8fee0a9f92",
+      "start_seconds": 2427,
+      "end_seconds": 2680,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "mumei",
+      "title_canonical": "mumei",
+      "original_artist": "Nanashi Mumei",
+      "singers": [
+        "Nanashi Mumei"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "0-g6jk5siAg",
+          "title": "Mumei一直推遲直播,只為了看Bae在痛苦中不斷掙扎w【Hakos Baelz/Nanashi Mumei】【hololive-EN】【中英字幕】",
+          "channel_name": "DD烤肉MAN",
+          "published_at": null,
+          "duration_seconds": 370,
+          "source_start_seconds": 2427,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "uvCP5n7F6dA",
+          "title": "Mumei Gets Exposed",
+          "channel_name": "Vadur",
+          "published_at": null,
+          "duration_seconds": 22,
+          "source_start_seconds": 2427,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_7c57045d1b",
+      "start_seconds": 3220,
+      "end_seconds": 3463,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "言って。/ Say It.",
+      "title_canonical": "言って。/ Say It.",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Nanashi Mumei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_482abc064d",
+      "start_seconds": 3632,
+      "end_seconds": 3880,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "狂乱 Hey Kids!! / Kyouran Hey Kids!!",
+      "title_canonical": "狂乱 Hey Kids!! / Kyouran Hey Kids!!",
+      "original_artist": "THE ORAL CIGARETTES",
+      "singers": [
+        "Nanashi Mumei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_ae30dac9cf",
+      "start_seconds": 3978,
+      "end_seconds": 4233,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "again",
+      "title_canonical": "again",
+      "original_artist": "YUI",
+      "singers": [
+        "Nanashi Mumei"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [],
+  "clips": [],
+  "source_batch_id": "ppv2L4iOKmE",
+  "source_generated_at": "2026-12-22T01:40:04Z"
+}

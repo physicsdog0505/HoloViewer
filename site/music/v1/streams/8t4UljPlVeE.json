@@ -1,0 +1,520 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "8t4UljPlVeE",
+  "channel_id": "UCS9uQI-jC3DE0L4IpXyvr6w",
+  "channel_name": "Kiryu Coco",
+  "group": "JP",
+  "member_status": "graduated",
+  "title": "歌えアイドル桐生ココ! SING IT!!!🎤",
+  "published_at": "2021-02-19T13:02:47.000Z",
+  "duration_seconds": 17709,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "holodex",
+  "participants": [
+    "桐生ココ"
+  ],
+  "stream_summary_zh_tw": "桐生ココ 的音樂直播「歌えアイドル桐生ココ! SING IT!!!🎤」，共收錄 20 首曲目。",
+  "track_count": 20,
+  "playable_track_count": 20,
+  "talk_chapter_count": 0,
+  "clip_count": 13,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_395d970f9e",
+      "start_seconds": 80,
+      "end_seconds": 402,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "レッツゴー!陰陽師 / Let's Go! Onmyouji",
+      "title_canonical": "レッツゴー!陰陽師 / Let's Go! Onmyouji",
+      "original_artist": "矢部野彦麿&琴姫With坊主ダンサーズ",
+      "singers": [
+        "桐生ココ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_a197286402",
+      "start_seconds": 588,
+      "end_seconds": 827,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "甲賀忍法帖 / Kouga Ninpouchou",
+      "title_canonical": "甲賀忍法帖 / Kouga Ninpouchou",
+      "original_artist": "陰陽座 / Onmyo-Za",
+      "singers": [
+        "桐生ココ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_f715279593",
+      "start_seconds": 1027,
+      "end_seconds": 1281,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "VOICE",
+      "title_canonical": "VOICE",
+      "original_artist": "Perfume",
+      "singers": [
+        "桐生ココ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_f8df3a45a1",
+      "start_seconds": 1433,
+      "end_seconds": 1685,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Shiny Smily Story",
+      "title_canonical": "Shiny Smily Story",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "桐生ココ"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "DxDVJRWCcfc",
+          "title": "【桐生ココ】Staff出包!!! 疑似客串在hololive短片裡的爸爸龍???",
+          "channel_name": "阿崙的熟肉製所",
+          "published_at": null,
+          "duration_seconds": 66,
+          "source_start_seconds": 1433,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "IihYdvFz1Ro",
+          "title": "Coco Reveals that the Dragon being thrown in the alternative movie is actually her【Hololive/Eng sub】",
+          "channel_name": "Sushi Clips",
+          "published_at": null,
+          "duration_seconds": 105,
+          "source_start_seconds": 1433,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "KiFyUoc4g5g",
+          "title": "會長本人確認在\"Hololive Alternative \"被團長扔出去的就是她...【Hololive中文】",
+          "channel_name": "山寨猫 Copy Cat",
+          "published_at": null,
+          "duration_seconds": 80,
+          "source_start_seconds": 1433,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "PcR68r9jQAM",
+          "title": "[Coco/Hololive] Are there only stran..funny guys in Tatsunoko? lol [ENG Sub]",
+          "channel_name": "Welcome to the Rabbit Hole",
+          "published_at": null,
+          "duration_seconds": 135,
+          "source_start_seconds": 1433,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "RkF6pwBqGnw",
+          "title": "【ホロライブ切り抜き】『ホロライブ・オルタナティブ』を見たホロメンの感想まとめ【兎田ぺこら/さくらみこ/湊あくあ/不知火フレア/白銀ノエル/百鬼あやめ/紫咲シオン/雪花ラミィ/大空スバルなど】",
+          "channel_name": "ぺこ抜きチャンネル",
+          "published_at": null,
+          "duration_seconds": 749,
+          "source_start_seconds": 1433,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "UPe1iLblnbQ",
+          "title": "ホロオルタで団長に投げられたドラゴンが会長だと発覚する【ホロライブ切り抜き】",
+          "channel_name": "ば一ちゃるこれくしょん",
+          "published_at": null,
+          "duration_seconds": 133,
+          "source_start_seconds": 1433,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "gosy2R1IzcU",
+          "title": "【認真】可可表明,被團長甩出去的龍真的是自己沒錯【hololive 中文】【桐生可可】",
+          "channel_name": "hololive 露西婭監視中",
+          "published_at": null,
+          "duration_seconds": 96,
+          "source_start_seconds": 1433,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "vLtzuGrpm0c",
+          "title": "Hololive Members Talk About Hololive Alternative",
+          "channel_name": "Hololive etc Cuts",
+          "published_at": null,
+          "duration_seconds": 435,
+          "source_start_seconds": 1433,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "wuAT-dU3344",
+          "title": "【桐生ココ】hololive alternative的PV裡的龍原來是會長?",
+          "channel_name": "秋元カイ",
+          "published_at": null,
+          "duration_seconds": 107,
+          "source_start_seconds": 1433,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_b2ff8e4407",
+      "start_seconds": 1819,
+      "end_seconds": 2006,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "囚われのBabel / Toraware no Babel",
+      "title_canonical": "囚われのBabel / Toraware no Babel",
+      "original_artist": "水樹奈々/ Nana Mizuki",
+      "singers": [
+        "桐生ココ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_629b7f7f1c",
+      "start_seconds": 2135,
+      "end_seconds": 2407,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アンインストール / Uninstall",
+      "title_canonical": "アンインストール / Uninstall",
+      "original_artist": "石川智晶 / Chiaki Ishikawa",
+      "singers": [
+        "桐生ココ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_6dfb8fafea",
+      "start_seconds": 2612,
+      "end_seconds": 2912,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Rise",
+      "title_canonical": "Rise",
+      "original_artist": "ORIGA",
+      "singers": [
+        "桐生ココ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_363c483dd8",
+      "start_seconds": 3073,
+      "end_seconds": 3365,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "明日への扉 / Asueno Tobira",
+      "title_canonical": "明日への扉 / Asueno Tobira",
+      "original_artist": "I Wish",
+      "singers": [
+        "桐生ココ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_7da61226e2",
+      "start_seconds": 3448,
+      "end_seconds": 3704,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "そばかす / Sobakasu",
+      "title_canonical": "そばかす / Sobakasu",
+      "original_artist": "JUDY AND MARY",
+      "singers": [
+        "桐生ココ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_0adead3d02",
+      "start_seconds": 3824,
+      "end_seconds": 4076,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "残酷な天使のテーゼ / A Cruel Angel's Thesis",
+      "title_canonical": "残酷な天使のテーゼ / A Cruel Angel's Thesis",
+      "original_artist": "高橋洋子 / Yoko Takahashi",
+      "singers": [
+        "桐生ココ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_5a26f03b20",
+      "start_seconds": 4094,
+      "end_seconds": 4372,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "創聖のアクエリオン / Sousei No Aquarion",
+      "title_canonical": "創聖のアクエリオン / Sousei No Aquarion",
+      "original_artist": "AKINO",
+      "singers": [
+        "桐生ココ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_0c601bfdef",
+      "start_seconds": 4615,
+      "end_seconds": 4859,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "甲賀忍法帖 / Kouga Ninpouchou (2)",
+      "title_canonical": "甲賀忍法帖 / Kouga Ninpouchou (2)",
+      "original_artist": "陰陽座 / Onmyo-Za",
+      "singers": [
+        "桐生ココ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_48ad225891",
+      "start_seconds": 7348,
+      "end_seconds": 7590,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "甲賀忍法帖 / Kouga Ninpouchou (3)",
+      "title_canonical": "甲賀忍法帖 / Kouga Ninpouchou (3)",
+      "original_artist": "陰陽座 / Onmyo-Za",
+      "singers": [
+        "桐生ココ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_f4589af2f8",
+      "start_seconds": 8841,
+      "end_seconds": 9081,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "甲賀忍法帖 / Kouga Ninpouchou (4)",
+      "title_canonical": "甲賀忍法帖 / Kouga Ninpouchou (4)",
+      "original_artist": "陰陽座 / Onmyo-Za",
+      "singers": [
+        "桐生ココ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_c3872f47e5",
+      "start_seconds": 13124,
+      "end_seconds": 13363,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "甲賀忍法帖 / Kouga Ninpouchou (5)",
+      "title_canonical": "甲賀忍法帖 / Kouga Ninpouchou (5)",
+      "original_artist": "陰陽座 / Onmyo-Za",
+      "singers": [
+        "桐生ココ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_cdd3e09678",
+      "start_seconds": 15299,
+      "end_seconds": 15539,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "甲賀忍法帖 / Kouga Ninpouchou (6)",
+      "title_canonical": "甲賀忍法帖 / Kouga Ninpouchou (6)",
+      "original_artist": "陰陽座 / Onmyo-Za",
+      "singers": [
+        "桐生ココ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_9fdfd41d57",
+      "start_seconds": 15963,
+      "end_seconds": 16204,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "甲賀忍法帖 / Kouga Ninpouchou (7)",
+      "title_canonical": "甲賀忍法帖 / Kouga Ninpouchou (7)",
+      "original_artist": "陰陽座 / Onmyo-Za",
+      "singers": [
+        "桐生ココ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_d67705b5ec",
+      "start_seconds": 16522,
+      "end_seconds": 16763,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "甲賀忍法帖 / Kouga Ninpouchou (8)",
+      "title_canonical": "甲賀忍法帖 / Kouga Ninpouchou (8)",
+      "original_artist": "陰陽座 / Onmyo-Za",
+      "singers": [
+        "桐生ココ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 19,
+      "song_id": "song_ed277c0ed4",
+      "start_seconds": 16856,
+      "end_seconds": 17096,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "甲賀忍法帖 / Kouga Ninpouchou (9)",
+      "title_canonical": "甲賀忍法帖 / Kouga Ninpouchou (9)",
+      "original_artist": "陰陽座 / Onmyo-Za",
+      "singers": [
+        "桐生ココ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 20,
+      "song_id": "song_e2702aa77a",
+      "start_seconds": 17417,
+      "end_seconds": 17656,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "甲賀忍法帖 / Kouga Ninpouchou (10)",
+      "title_canonical": "甲賀忍法帖 / Kouga Ninpouchou (10)",
+      "original_artist": "陰陽座 / Onmyo-Za",
+      "singers": [
+        "桐生ココ"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [],
+  "clips": [
+    {
+      "clip_video_id": "MNn4NXGoBaA",
+      "title": "【桐生ココ】キリュウココタイム【甲賀忍法帖/歌枠より】",
+      "channel_name": "ぶいてぇちゃんねる",
+      "published_at": null,
+      "duration_seconds": 260,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "R-_4QRbei9A",
+      "title": "SLAPS for Perverts",
+      "channel_name": "Felix172【Coco Clips Only】",
+      "published_at": null,
+      "duration_seconds": 31,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "nx7bVv1GwEI",
+      "title": "【桐生ココ】PV裡被團長甩飛的龍,其實就是會長啦w",
+      "channel_name": "單推人【野兔】【飯糰】【雪民】【座員】【眷屬】【船員】【スバ友】",
+      "published_at": null,
+      "duration_seconds": 58,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "uPCyQSTwqJg",
+      "title": "Kiryu Coco Karaoke Playlist 2021 - Best Japanese Songs Collection 【桐生ココ】2021歌枠ベスト28曲",
+      "channel_name": "Felix172【Coco Clips Only】",
+      "published_at": null,
+      "duration_seconds": 7213,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "8t4UljPlVeE",
+  "source_generated_at": "2026-12-22T01:40:00Z"
+}

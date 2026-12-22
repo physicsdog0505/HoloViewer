@@ -1,0 +1,266 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "orTap5eCZk8",
+  "channel_id": "UCO_aKKYxn4tvrqPjcTzZ6EQ",
+  "channel_name": "Ceres Fauna",
+  "group": "EN",
+  "member_status": "graduated",
+  "title": "The Stream Where Fauna Speedruns Writing and Performing an Original Rap Song",
+  "published_at": "2024-07-24T22:00:19.000Z",
+  "duration_seconds": 7830,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "holodex",
+  "participants": [
+    "Ceres Fauna"
+  ],
+  "stream_summary_zh_tw": "Ceres Fauna 的音樂直播「The Stream Where Fauna Speedruns Writing and Performing an Original Rap Song」，共收錄 5 首曲目。",
+  "track_count": 5,
+  "playable_track_count": 5,
+  "talk_chapter_count": 0,
+  "clip_count": 12,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_67c5b79c3b",
+      "start_seconds": 2037,
+      "end_seconds": 2076,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Coffee Sucks (working title) (It Was a Good Day ver.)",
+      "title_canonical": "Coffee Sucks (working title) (It Was a Good Day ver.)",
+      "original_artist": "Ceres Fauna, Ice Cube",
+      "singers": [
+        "Ceres Fauna"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_e6a1de5dbc",
+      "start_seconds": 3964,
+      "end_seconds": 4010,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Coffee Sucks (working title) (Version 1)",
+      "title_canonical": "Coffee Sucks (working title) (Version 1)",
+      "original_artist": "Ceres Fauna, Saplings",
+      "singers": [
+        "Ceres Fauna"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_c5ee70fcbf",
+      "start_seconds": 4616,
+      "end_seconds": 4670,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Coffee Sucks (working title) (Verison 2)",
+      "title_canonical": "Coffee Sucks (working title) (Verison 2)",
+      "original_artist": "Ceres Fauna, Saplings",
+      "singers": [
+        "Ceres Fauna"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_01c81bf3ed",
+      "start_seconds": 4777,
+      "end_seconds": 4829,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Coffee Sucks (working title) (Final)",
+      "title_canonical": "Coffee Sucks (working title) (Final)",
+      "original_artist": "Ceres Fauna, Saplings",
+      "singers": [
+        "Ceres Fauna"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_72077a7415",
+      "start_seconds": 6667,
+      "end_seconds": 6727,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Coffee Sucks (working title) (Master)",
+      "title_canonical": "Coffee Sucks (working title) (Master)",
+      "original_artist": "Ceres Fauna, Saplings",
+      "singers": [
+        "Ceres Fauna"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [],
+  "clips": [
+    {
+      "clip_video_id": "7cKf_m76e8A",
+      "title": "Fauna花了兩小時寫一首嗆聲咖啡的饒舌歌,還後製大小姐笑聲ww【Ceres Fauna】【hololive-EN】【hololive 中文】",
+      "channel_name": "HoloNya貓烤肉",
+      "published_at": null,
+      "duration_seconds": 306,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "B12xXj9X38g",
+      "title": "Fauna Woke Up and Decided to Drop a Banger",
+      "channel_name": "Sakasandayo",
+      "published_at": null,
+      "duration_seconds": 543,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "OHdV20E6_WQ",
+      "title": "Calli's been real quiet after Fauna dropped this",
+      "channel_name": "ShiroClips Ch.",
+      "published_at": null,
+      "duration_seconds": 84,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "OKv7_Nxe_TU",
+      "title": "Coffee Sucks - Ceres Fauna the Princess Rap God behind the scenes |  『Hololive』",
+      "channel_name": "Clozt Hololive Clips Compilations",
+      "published_at": null,
+      "duration_seconds": 612,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ccCCr9WGDEA",
+      "title": "【Ceres Fauna】Fauna 新RAP 這個在某個業界可能是種獎勵!?【HololiveEN精華/中文翻譯】",
+      "channel_name": "胖海豹烤肉",
+      "published_at": null,
+      "duration_seconds": 93,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "gPX5lVDzzLY",
+      "title": "𝗟𝗶𝘇 𝗥𝗮𝗶𝗱𝗲𝗱 𝗙𝗮𝘂𝗻𝗮 𝗦𝘁𝗿𝗲𝗮𝗺 𝗔𝘁 𝗧𝗵𝗲 𝗣𝗲𝗿𝗳𝗲𝗰𝘁 𝗧𝗶𝗺𝗲",
+      "channel_name": "RisaKura Rsws Ch.",
+      "published_at": null,
+      "duration_seconds": 244,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "jIvQH2YynRE",
+      "title": "兩種方式說明喝茶的好處",
+      "channel_name": "多國語言隨意翻 Multilingual Hololive Translations",
+      "published_at": null,
+      "duration_seconds": 177,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "mzhCPhz0AEc",
+      "title": "*Fauna Starts Rapping* 𝗘𝗹𝗶𝘇𝗮𝗯𝗲𝘁𝗵: 【Hololive EN】",
+      "channel_name": "HoloSimper Ch.",
+      "published_at": null,
+      "duration_seconds": 136,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "rjWQIzY0LRg",
+      "title": "Raora & Fauna Rap大賽 (CC 中文字幕)",
+      "channel_name": "黑街白子",
+      "published_at": null,
+      "duration_seconds": 159,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "uOKyACpW2mA",
+      "title": "Fauna Trying to do a Cool Mic Drop But FAIL Horribly (Hololive)",
+      "channel_name": "Whatopia",
+      "published_at": null,
+      "duration_seconds": 42,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "wskjb5N5QWo",
+      "title": "【Tribute MV】Thank you, Ceres Fauna!",
+      "channel_name": "Boubon Clipper Ch.",
+      "published_at": null,
+      "duration_seconds": 262,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "yyteV_r2YEs",
+      "title": "Ceres Fauna (aka Master T) - Coffee Diss Track #hololive #shorts",
+      "channel_name": "Ranivus Ch",
+      "published_at": null,
+      "duration_seconds": 52,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "orTap5eCZk8",
+  "source_generated_at": "2026-12-22T01:40:03Z"
+}

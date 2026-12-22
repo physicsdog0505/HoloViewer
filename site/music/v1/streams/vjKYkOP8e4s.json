@@ -1,0 +1,808 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "vjKYkOP8e4s",
+  "channel_id": "UCZlDXzGoo7d44bwdNObFacg",
+  "channel_name": "Amane Kanata",
+  "group": "JP",
+  "member_status": "graduated",
+  "title": "【歌枠】真夜中いぱいSING🎶【天音かなた/ホロライブ】",
+  "published_at": "2020-11-26T15:00:23.000Z",
+  "duration_seconds": 14534,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "holodex",
+  "participants": [
+    "天音かなた"
+  ],
+  "stream_summary_zh_tw": "天音かなた 的音樂直播「【歌枠】真夜中いぱいSING🎶【天音かなた/ホロライブ】」，共收錄 37 首曲目。",
+  "track_count": 37,
+  "playable_track_count": 37,
+  "talk_chapter_count": 0,
+  "clip_count": 14,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_cdeab2a356",
+      "start_seconds": 624,
+      "end_seconds": 936,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Real Face",
+      "title_canonical": "Real Face",
+      "original_artist": "KAT-TUN",
+      "singers": [
+        "天音かなた"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "HYmhwAGQbN0",
+          "title": "【天音かなた】Real Face/KAT-TUN【歌枠切り抜き】歌回剪輯【天音彼方】中日字幕",
+          "channel_name": "天宮まや音楽盒",
+          "published_at": null,
+          "duration_seconds": 317,
+          "source_start_seconds": 624,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_3df76a1a2e",
+      "start_seconds": 1020,
+      "end_seconds": 1257,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "丸ノ内サディスティック / Marunouchi Sadistic",
+      "title_canonical": "丸ノ内サディスティック / Marunouchi Sadistic",
+      "original_artist": "椎名林檎",
+      "singers": [
+        "天音かなた"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_5e10203dd2",
+      "start_seconds": 1327,
+      "end_seconds": 1618,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "天城越え / Amagi Goe",
+      "title_canonical": "天城越え / Amagi Goe",
+      "original_artist": "石川さゆり",
+      "singers": [
+        "天音かなた"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_8293770a23",
+      "start_seconds": 1849,
+      "end_seconds": 2153,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "奏(かなで) / Kanade",
+      "title_canonical": "奏(かなで) / Kanade",
+      "original_artist": "スキマスイッチ",
+      "singers": [
+        "天音かなた"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_d432a56582",
+      "start_seconds": 2200,
+      "end_seconds": 2454,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "全力少年 / Zenryoku Shounen",
+      "title_canonical": "全力少年 / Zenryoku Shounen",
+      "original_artist": "スキマスイッチ",
+      "singers": [
+        "天音かなた"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_796b330dd6",
+      "start_seconds": 2545,
+      "end_seconds": 2758,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "CHE.R.RY",
+      "title_canonical": "CHE.R.RY",
+      "original_artist": "YUI",
+      "singers": [
+        "天音かなた"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_5466356cbd",
+      "start_seconds": 2800,
+      "end_seconds": 3118,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "POP TEAM EPIC",
+      "title_canonical": "POP TEAM EPIC",
+      "original_artist": "上坂すみれ",
+      "singers": [
+        "天音かなた"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_8465b2c264",
+      "start_seconds": 3236,
+      "end_seconds": 3480,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夢幻クライマックス / Dreamlike Climax",
+      "title_canonical": "夢幻クライマックス / Dreamlike Climax",
+      "original_artist": "℃-ute",
+      "singers": [
+        "天音かなた"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_3aa8032846",
+      "start_seconds": 3560,
+      "end_seconds": 3815,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "秒針を噛む / Byoushin wo Kamu",
+      "title_canonical": "秒針を噛む / Byoushin wo Kamu",
+      "original_artist": "ずっと真夜中でいいのに。",
+      "singers": [
+        "天音かなた"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_119b3335d9",
+      "start_seconds": 3870,
+      "end_seconds": 4122,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "かたちあるもの / Katachi Aru Mono",
+      "title_canonical": "かたちあるもの / Katachi Aru Mono",
+      "original_artist": "柴咲コウ",
+      "singers": [
+        "天音かなた"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "wIsk0WpDwFo",
+          "title": "【天音かなた】かたちあるもの/柴咲コウ(feat.初音ミク)【歌枠切り抜き】歌回剪輯【天音彼方】中日字幕",
+          "channel_name": "天宮まや音楽盒",
+          "published_at": null,
+          "duration_seconds": 252,
+          "source_start_seconds": 3870,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_22f978edf1",
+      "start_seconds": 4212,
+      "end_seconds": 4465,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "長く短い祭 (Nagaku Mijikai Matsuri) / No Verao, As Noites",
+      "title_canonical": "長く短い祭 (Nagaku Mijikai Matsuri) / No Verao, As Noites",
+      "original_artist": "椎名林檎",
+      "singers": [
+        "天音かなた"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_ff9aaab14d",
+      "start_seconds": 4576,
+      "end_seconds": 4828,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "残酷な天使のテーゼ / The Cruel Angel's Thesis",
+      "title_canonical": "残酷な天使のテーゼ / The Cruel Angel's Thesis",
+      "original_artist": "高橋洋子",
+      "singers": [
+        "天音かなた"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_e290d796dd",
+      "start_seconds": 4933,
+      "end_seconds": 5238,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Ahoy!! 我ら宝鐘海賊団☆",
+      "title_canonical": "Ahoy!! 我ら宝鐘海賊団☆",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "天音かなた"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "hF7ylNcHv3M",
+          "title": "【天音かなた】Ahoy!!我ら宝鐘海賊団☆【ホロライブ 切り抜き】",
+          "channel_name": "はやこじ",
+          "published_at": null,
+          "duration_seconds": 98,
+          "source_start_seconds": 4933,
+          "attach_type": "track",
+          "track_index": 13,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_8fa20b5020",
+      "start_seconds": 5343,
+      "end_seconds": 5555,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "「ひとりで生きられそう」って それってねえ、褒めているの? / \"You can live on your own.\" Is this a compliment or what?",
+      "title_canonical": "「ひとりで生きられそう」って それってねえ、褒めているの? / \"You can live on your own.\" Is this a compliment or what?",
+      "original_artist": "Juice=Juice",
+      "singers": [
+        "天音かなた"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_eff27d8f87",
+      "start_seconds": 5620,
+      "end_seconds": 5868,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "恋 / Koi",
+      "title_canonical": "恋 / Koi",
+      "original_artist": "星野源",
+      "singers": [
+        "天音かなた"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_7bf4703c05",
+      "start_seconds": 5959,
+      "end_seconds": 6258,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "キラキラ / Kira Kira",
+      "title_canonical": "キラキラ / Kira Kira",
+      "original_artist": "aiko",
+      "singers": [
+        "天音かなた"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_2c51cfc449",
+      "start_seconds": 6403,
+      "end_seconds": 6696,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "プロローグ / Prologue",
+      "title_canonical": "プロローグ / Prologue",
+      "original_artist": "Uru",
+      "singers": [
+        "天音かなた"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_5feca8a6a4",
+      "start_seconds": 6813,
+      "end_seconds": 7093,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "月のしずく / Tsuki no Shizuku",
+      "title_canonical": "月のしずく / Tsuki no Shizuku",
+      "original_artist": "rui",
+      "singers": [
+        "天音かなた"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 19,
+      "song_id": "song_a53ef46701",
+      "start_seconds": 7171,
+      "end_seconds": 7451,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Choo Choo TRAIN",
+      "title_canonical": "Choo Choo TRAIN",
+      "original_artist": "ZOO",
+      "singers": [
+        "天音かなた"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 20,
+      "song_id": "song_066e992984",
+      "start_seconds": 7510,
+      "end_seconds": 7824,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "オオカミ少年独白 / A Soliloquy of The Boy who Cried Wolf",
+      "title_canonical": "オオカミ少年独白 / A Soliloquy of The Boy who Cried Wolf",
+      "original_artist": "sasakure.UK",
+      "singers": [
+        "天音かなた"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 21,
+      "song_id": "song_9c2becd34b",
+      "start_seconds": 7936,
+      "end_seconds": 8275,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "White Love",
+      "title_canonical": "White Love",
+      "original_artist": "SPEED",
+      "singers": [
+        "天音かなた"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 22,
+      "song_id": "song_1ce824f1f4",
+      "start_seconds": 8321,
+      "end_seconds": 8598,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "白日 / Hakujitsu",
+      "title_canonical": "白日 / Hakujitsu",
+      "original_artist": "King Gnu",
+      "singers": [
+        "天音かなた"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 23,
+      "song_id": "song_71f1a2991b",
+      "start_seconds": 8723,
+      "end_seconds": 9065,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "君の知らない物語 / Kimi no Shiranai Monogatari",
+      "title_canonical": "君の知らない物語 / Kimi no Shiranai Monogatari",
+      "original_artist": "supercell",
+      "singers": [
+        "天音かなた"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 24,
+      "song_id": "song_3ec1e13337",
+      "start_seconds": 9100,
+      "end_seconds": 9363,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "感電 / Kanden",
+      "title_canonical": "感電 / Kanden",
+      "original_artist": "米津玄師",
+      "singers": [
+        "天音かなた"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 25,
+      "song_id": "song_0208389f54",
+      "start_seconds": 9441,
+      "end_seconds": 9629,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "タッチ / Touch",
+      "title_canonical": "タッチ / Touch",
+      "original_artist": "岩崎良美",
+      "singers": [
+        "天音かなた"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 26,
+      "song_id": "song_b2467494d8",
+      "start_seconds": 9924,
+      "end_seconds": 10153,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "C/C (シンデレラ/コンプレックス) / Cinderella / Complex",
+      "title_canonical": "C/C (シンデレラ/コンプレックス) / Cinderella / Complex",
+      "original_artist": "High-King",
+      "singers": [
+        "天音かなた"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 27,
+      "song_id": "song_a0537ab24e",
+      "start_seconds": 10305,
+      "end_seconds": 10419,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "白金ディスコ / Platinum Disco (short ver.)",
+      "title_canonical": "白金ディスコ / Platinum Disco (short ver.)",
+      "original_artist": "阿良々木月火（井口裕香）",
+      "singers": [
+        "天音かなた"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 28,
+      "song_id": "song_d927f15680",
+      "start_seconds": 10491,
+      "end_seconds": 10693,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "独りんぼエンヴィー / Hitorinbo Envy",
+      "title_canonical": "独りんぼエンヴィー / Hitorinbo Envy",
+      "original_artist": "koyori(電ポルP) feat. 初音ミク",
+      "singers": [
+        "天音かなた"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 29,
+      "song_id": "song_3614b25278",
+      "start_seconds": 10847,
+      "end_seconds": 11166,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Blindness",
+      "title_canonical": "Blindness",
+      "original_artist": "ELECTROCUTICA",
+      "singers": [
+        "天音かなた"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 30,
+      "song_id": "song_8864d5ab26",
+      "start_seconds": 11277,
+      "end_seconds": 11551,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Chaining Intention",
+      "title_canonical": "Chaining Intention",
+      "original_artist": "ELECTROCUTICA",
+      "singers": [
+        "天音かなた"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 31,
+      "song_id": "song_65ee6f680e",
+      "start_seconds": 11621,
+      "end_seconds": 11878,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "リンネ / Rinne",
+      "title_canonical": "リンネ / Rinne",
+      "original_artist": "ハチ",
+      "singers": [
+        "天音かなた"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 32,
+      "song_id": "song_3092c1065a",
+      "start_seconds": 11924,
+      "end_seconds": 12189,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夜に駆ける / Yoru ni Kakeru",
+      "title_canonical": "夜に駆ける / Yoru ni Kakeru",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "天音かなた"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 33,
+      "song_id": "song_0f10eaba47",
+      "start_seconds": 12274,
+      "end_seconds": 12512,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ピースサイン / Peace Sign",
+      "title_canonical": "ピースサイン / Peace Sign",
+      "original_artist": "米津玄師",
+      "singers": [
+        "天音かなた"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 34,
+      "song_id": "song_122ecc7c4f",
+      "start_seconds": 12620,
+      "end_seconds": 12857,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "TRIal HEART ~恋の違反チケット~",
+      "title_canonical": "TRIal HEART ~恋の違反チケット~",
+      "original_artist": "南みれぃ(cv.芹澤 優)",
+      "singers": [
+        "天音かなた"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 35,
+      "song_id": "song_20d1b6f8c0",
+      "start_seconds": 13060,
+      "end_seconds": 13386,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "炉心融解 / Meltdown",
+      "title_canonical": "炉心融解 / Meltdown",
+      "original_artist": "iroha(sasaki)",
+      "singers": [
+        "天音かなた"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 36,
+      "song_id": "song_8552e366cf",
+      "start_seconds": 13718,
+      "end_seconds": 14038,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "粉雪 / Konayuki",
+      "title_canonical": "粉雪 / Konayuki",
+      "original_artist": "レミオロメン",
+      "singers": [
+        "天音かなた"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 37,
+      "song_id": "song_df6422225b",
+      "start_seconds": 14141,
+      "end_seconds": 14379,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "unravel",
+      "title_canonical": "unravel",
+      "original_artist": "TK from 凛として時雨",
+      "singers": [
+        "天音かなた"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "n46aJC_gHcc",
+          "title": "【天音かなた】Unravel/TK from 凛として時雨(東京喰種トーキョーグール)【歌枠切り抜き】(歌回剪輯)【天音彼方】中日字幕",
+          "channel_name": "天宮まや音楽盒",
+          "published_at": null,
+          "duration_seconds": 236,
+          "source_start_seconds": 14141,
+          "attach_type": "track",
+          "track_index": 37,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "qpwzbu5lXXI",
+          "title": "Hololive 唱 Unravel 嘶吼精華",
+          "channel_name": "多國語言隨意翻 Multilingual Hololive Translations",
+          "published_at": null,
+          "duration_seconds": 32,
+          "source_start_seconds": 14141,
+          "attach_type": "track",
+          "track_index": 37,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "vNXOk91Q-uA",
+          "title": "Kanata Amane Insane Unravel Cover From Before & Now...【Hololive】",
+          "channel_name": "Booz VTuber Clipz",
+          "published_at": null,
+          "duration_seconds": 87,
+          "source_start_seconds": 14141,
+          "attach_type": "track",
+          "track_index": 37,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    }
+  ],
+  "talk_chapters": [],
+  "clips": [
+    {
+      "clip_video_id": "73NohiCZOqY",
+      "title": "Towa Learns about Coco's Pet [Hololive/EN Subbed]",
+      "channel_name": "IonXepH",
+      "published_at": null,
+      "duration_seconds": 132,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "AfPovuEbbU8",
+      "title": "【天音メドレー】天音かなた 歌枠メドレV.1【1hour作業用BGM】(歌回剪輯)【天音彼方】",
+      "channel_name": "天宮まや音楽盒",
+      "published_at": null,
+      "duration_seconds": 3840,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "U26e-zWB7Xg",
+      "title": "【ホロメンとあの頃に戻れる】懐メロシリーズ・Part5〈04年・05年〉",
+      "channel_name": "ホロライブゲーマーズ【切り抜き】",
+      "published_at": null,
+      "duration_seconds": 10030,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "l7DvKaGb7Q8",
+      "title": "【天音かなた】アイドルの恋愛について語るドルオタかなたん【ホロライブ切り抜き】",
+      "channel_name": "ホロぽい動画",
+      "published_at": null,
+      "duration_seconds": 182,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "qh5Trl8DZK0",
+      "title": "【天音メドレー】げつよる歌枠​(星期一晚上歌回合集)【作業用BGM】歌回剪輯【天音彼方】(2020/11/26)",
+      "channel_name": "天宮まや音楽盒",
+      "published_at": null,
+      "duration_seconds": 9944,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "vbsoYtmikmw",
+      "title": "新垣結衣の結婚報告で脳を破壊される天音かなた",
+      "channel_name": "ホロライブ切り抜き/なめたけ",
+      "published_at": null,
+      "duration_seconds": 144,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "xXsNMTRyAjQ",
+      "title": "【ホロメンとあの頃に戻れる】懐メロシリーズ・Part6〈06年・07年〉",
+      "channel_name": "ホロライブゲーマーズ【切り抜き】",
+      "published_at": null,
+      "duration_seconds": 10515,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "z15Md2pngs4",
+      "title": "【天音かなた】リンネ/ハチ(feat.初音ミク)【歌枠切り抜き】歌回剪輯【天音彼方】中日羅字幕",
+      "channel_name": "天宮まや音楽盒",
+      "published_at": null,
+      "duration_seconds": 260,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "vjKYkOP8e4s",
+  "source_generated_at": "2026-12-22T01:39:58Z"
+}
