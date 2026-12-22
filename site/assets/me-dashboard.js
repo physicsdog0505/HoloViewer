@@ -1020,25 +1020,43 @@
       await global.HoloUser.refresh();
     }
     const fresh = global.HoloUser.getState();
+
+    const loginGate = $("meLoginGate");
+    const authedContent = $("meAuthedContent");
+    if (!fresh.authenticated) {
+      if (loginGate) {
+        loginGate.hidden = false;
+        const btn = $("meLoginGateBtn");
+        if (btn) {
+          const nextPath = `${global.location.pathname || "/me/"}${global.location.search || ""}`;
+          btn.href = `/auth/google/start?next=${encodeURIComponent(nextPath)}`;
+        }
+      }
+      if (authedContent) authedContent.hidden = true;
+      const bar = $("meSavedSelectBar");
+      if (bar) bar.hidden = true;
+      return;
+    }
+
+    if (loginGate) loginGate.hidden = true;
+    if (authedContent) authedContent.hidden = false;
     renderHeaderAndSettings(fresh);
 
-    if (fresh.authenticated) {
-      try {
-        const q = new URLSearchParams({ range: currentRange });
-        if (currentRange === "year" && selectedYear) q.set("year", selectedYear);
-        if (currentRange === "month" && selectedMonth) q.set("month", selectedMonth);
-        if (selectedChannelIds.size > 0) q.set("channel_ids", Array.from(selectedChannelIds).join(","));
-        const res = await fetch(`/api/user/dashboard?${q.toString()}`, { credentials: "same-origin" });
-        if (res.ok) {
-          const data = await res.json();
-          renderDashboardData(data, fresh);
-          return;
-        }
-      } catch {
-        // fallback to local
+    try {
+      const q = new URLSearchParams({ range: currentRange });
+      if (currentRange === "year" && selectedYear) q.set("year", selectedYear);
+      if (currentRange === "month" && selectedMonth) q.set("month", selectedMonth);
+      if (selectedChannelIds.size > 0) q.set("channel_ids", Array.from(selectedChannelIds).join(","));
+      const res = await fetch(`/api/user/dashboard?${q.toString()}`, { credentials: "same-origin" });
+      if (res.ok) {
+        const data = await res.json();
+        renderDashboardData(data, fresh);
+        return;
       }
+    } catch {
+      // fallback to empty structure
     }
-    renderDashboardData(buildLocalDashboard(), fresh);
+    renderDashboardData({ summary: { total_seconds: 0, total_videos: 0, total_channels: 0 }, channels: [], recent: [], daily: [], daily_by_channel: {}, favorites: [] }, fresh);
   }
 
   function updateRangeControlStyles() {

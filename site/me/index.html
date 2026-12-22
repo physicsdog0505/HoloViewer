@@ -40,6 +40,13 @@
 
 <main class="me-main">
   <div class="me-container">
+    <section id="meLoginGate" class="card-box me-login-gate" hidden>
+      <h1>尚未登入</h1>
+      <p class="me-subtitle">登入 Google 帳號後即可使用觀看紀錄、收藏影片與同步設定。</p>
+      <a id="meLoginGateBtn" class="me-primary-btn" href="/auth/google/start?next=%2Fme%2F">使用 Google 登入</a>
+    </section>
+
+    <div id="meAuthedContent" class="me-authed-content" hidden>
     <section class="me-hero card-box">
       <div class="me-hero-left">
         <h1>我的觀看儀表板</h1>
@@ -230,6 +237,7 @@
         <button id="meClearAllBtn" class="me-danger-btn" type="button">清空站內觀看紀錄</button>
       </div>
     </section>
+    </div>
     </div>
   </div>
 </main>

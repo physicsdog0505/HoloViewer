@@ -568,7 +568,6 @@
     };
 
     if (!userState.authenticated) {
-      recordAnonWatch(payload);
       return;
     }
     if (userState.user && userState.user.pause_history) return;
