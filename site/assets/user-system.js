@@ -9,6 +9,9 @@
   const STANDARD_ORIGIN = "https://www.youtube.com";
   const YT_ORIGINS = new Set([NOCOOKIE_ORIGIN, STANDARD_ORIGIN]);
   const SYNC_CACHE_KEY = "hv_sync_yt_embed_v1";
+  const ME_CACHE_KEY = "hv_user_me_cache_v1";
+  const ME_SLIDING_TTL_MS = 60 * 60 * 1000; // 1 hour sliding TTL
+  const ME_HARD_TTL_MS = 6 * 60 * 60 * 1000; // 6 hour max cache age before background revalidation
   const ANON_WATCH_KEY = "hv_anon_watch_v1";
   const ANON_FAV_KEY = "hv_anon_favs_v1";
   const ANON_FAV_VIDEOS_KEY = "hv_anon_fav_videos_v1";
@@ -288,6 +291,73 @@
     }
   }
 
+  function readMeCache() {
+    const raw = readStorageJson(ME_CACHE_KEY, null);
+    if (!raw || typeof raw !== "object") return null;
+    return raw;
+  }
+
+  function writeMeCache(resetCachedAt) {
+    const now = Date.now();
+    const prev = readMeCache();
+    const cachedAt = resetCachedAt || !prev || !Number.isFinite(prev.cachedAt) ? now : prev.cachedAt;
+    const payload = {
+      configured: Boolean(userState.configured),
+      authenticated: Boolean(userState.authenticated),
+      user: userState.authenticated && userState.user ? {
+        id: userState.user.id,
+        name: userState.user.name,
+        avatar: userState.user.avatar,
+        sync_yt_embed: Boolean(userState.user.sync_yt_embed),
+        pause_history: Boolean(userState.user.pause_history),
+        settings: userState.user.settings || {},
+      } : null,
+      favorites: Array.from(userState.favorites),
+      favoriteVideos: Array.from(userState.favoriteVideos),
+      primaryOshi: userState.primaryOshi || null,
+      cachedAt,
+      expiresAt: now + ME_SLIDING_TTL_MS,
+    };
+    writeStorageJson(ME_CACHE_KEY, payload);
+  }
+
+  function clearMeCache() {
+    try {
+      global.localStorage.removeItem(ME_CACHE_KEY);
+    } catch {
+      // ignore
+    }
+  }
+
+  function hydrateFromMeCache() {
+    const cache = readMeCache();
+    if (!cache) return { hit: false, fresh: false };
+    const now = Date.now();
+    userState.loaded = true;
+    userState.configured = Boolean(cache.configured);
+    userState.authenticated = Boolean(cache.authenticated && cache.user);
+    userState.user = userState.authenticated ? cache.user : null;
+    userState.favorites = new Set(Array.isArray(cache.favorites) ? cache.favorites.filter((id) => CHANNEL_ID_RE.test(String(id))) : []);
+    userState.favoriteVideos = new Set(userState.authenticated && Array.isArray(cache.favoriteVideos) ? cache.favoriteVideos.filter((id) => VIDEO_ID_RE.test(String(id))) : []);
+    userState.primaryOshi = cache.primaryOshi || loadLocalPrimaryOshi();
+
+    document.documentElement.classList.toggle("hv-authenticated", Boolean(userState.authenticated));
+    renderTopbarSlot();
+    syncHomeFavoriteCards();
+    syncBookmarkButtons();
+    emitChange();
+
+    const fresh = Number.isFinite(cache.expiresAt)
+      && Number.isFinite(cache.cachedAt)
+      && now < cache.expiresAt
+      && (now - cache.cachedAt) < ME_HARD_TTL_MS;
+    if (fresh) {
+      // Slide TTL forward on navigation
+      writeStorageJson(ME_CACHE_KEY, { ...cache, expiresAt: now + ME_SLIDING_TTL_MS });
+    }
+    return { hit: true, fresh };
+  }
+
   async function refreshUser() {
     try {
       const res = await fetch("/api/user/me", { credentials: "same-origin" });
@@ -339,6 +409,7 @@
       }
     }
     await loadOshiProfiles();
+    writeMeCache(true);
     document.documentElement.classList.toggle("hv-authenticated", Boolean(userState.authenticated));
     applyPrimaryOshiTheme();
     renderTopbarSlot();
@@ -370,6 +441,7 @@
         // ignore
       }
     }
+    writeMeCache(false);
     renderTopbarSlot();
     emitChange();
     return data;
@@ -386,6 +458,7 @@
     } catch {
       // ignore
     }
+    clearMeCache();
     userState.authenticated = false;
     userState.user = null;
     userState.favorites = loadAnonFavorites();
@@ -416,6 +489,7 @@
     if (isFav) userState.favorites.delete(channelId);
     else userState.favorites.add(channelId);
     if (!userState.authenticated) saveAnonFavorites(userState.favorites);
+    else writeMeCache(false);
     emitChange();
     return !isFav;
   }
@@ -522,6 +596,7 @@
     }
     if (isFav) userState.favoriteVideos.delete(videoId);
     else userState.favoriteVideos.add(videoId);
+    writeMeCache(false);
     syncBookmarkButtons();
     emitChange();
     return !isFav;
@@ -781,6 +856,18 @@
         global.HoloOshiEngine.highlightCardsByChannel(document);
         renderTopbarSlot();
       });
+    }
+    const { hit, fresh } = hydrateFromMeCache();
+    const isMePage = /^\/me(\/|$)/.test(global.location.pathname || "");
+    const hasAuthParam = /(?:^|[?&])auth_error=/.test(global.location.search || "");
+    if (hit && fresh && !isMePage && !hasAuthParam) {
+      if (userState.primaryOshi) {
+        loadOshiProfiles().then(() => {
+          applyPrimaryOshiTheme();
+          renderTopbarSlot();
+        });
+      }
+      return;
     }
     refreshUser();
   }

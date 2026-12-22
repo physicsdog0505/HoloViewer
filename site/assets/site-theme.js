@@ -100,10 +100,15 @@
       topBtn.setAttribute("data-site-theme-toggle", "topbar");
       topBtn.innerHTML = svgIcons();
       topBtn.addEventListener("click", toggleTheme);
-      topbar.appendChild(topBtn);
+      var userSlot = topbar.querySelector("#hvUserSlot");
+      if (userSlot) topbar.insertBefore(topBtn, userSlot);
+      else topbar.appendChild(topBtn);
+      updateButtons();
+      return true;
     }
 
     updateButtons();
+    return Boolean(topbar);
   }
 
   function initMobileAutoHideBars() {
@@ -201,7 +206,18 @@
   window.__holoSyncThemeChrome = syncThemeChrome;
 
   if (document.readyState === "loading") {
-    document.addEventListener("DOMContentLoaded", boot);
+    if (typeof MutationObserver !== "undefined" && document.documentElement) {
+      var earlyObs = new MutationObserver(function () {
+        if (mountToggles()) earlyObs.disconnect();
+      });
+      earlyObs.observe(document.documentElement, { childList: true, subtree: true });
+      document.addEventListener("DOMContentLoaded", function () {
+        earlyObs.disconnect();
+        boot();
+      });
+    } else {
+      document.addEventListener("DOMContentLoaded", boot);
+    }
   } else {
     boot();
   }
