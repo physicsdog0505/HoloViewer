@@ -9,6 +9,7 @@
   const STANDARD_ORIGIN = "https://www.youtube.com";
   const YT_ORIGINS = new Set([NOCOOKIE_ORIGIN, STANDARD_ORIGIN]);
   const SYNC_CACHE_KEY = "hv_sync_yt_embed_v1";
+  const MUSIC_SYNC_CACHE_KEY = "hv_sync_yt_music_v1";
   const ANON_WATCH_KEY = "hv_anon_watch_v1";
   const ANON_FAV_KEY = "hv_anon_favs_v1";
   const ANON_FAV_VIDEOS_KEY = "hv_anon_fav_videos_v1";
@@ -177,6 +178,19 @@
     }
   }
 
+  function getMusicYtEmbedOrigin() {
+    if (userState.loaded) {
+      return userState.authenticated && userState.user && Boolean(userState.user.settings && userState.user.settings.sync_yt_music)
+        ? STANDARD_ORIGIN
+        : NOCOOKIE_ORIGIN;
+    }
+    try {
+      return global.localStorage.getItem(MUSIC_SYNC_CACHE_KEY) === "1" ? STANDARD_ORIGIN : NOCOOKIE_ORIGIN;
+    } catch {
+      return NOCOOKIE_ORIGIN;
+    }
+  }
+
   function loadAnonFavorites() {
     const arr = readStorageJson(ANON_FAV_KEY, []);
     return new Set(Array.isArray(arr) ? arr.filter((id) => CHANNEL_ID_RE.test(String(id))) : []);
@@ -304,6 +318,7 @@
       if (userState.authenticated) {
         try {
           global.localStorage.setItem(SYNC_CACHE_KEY, userState.user.sync_yt_embed ? "1" : "0");
+          global.localStorage.setItem(MUSIC_SYNC_CACHE_KEY, userState.user.settings && userState.user.settings.sync_yt_music ? "1" : "0");
         } catch {
           // ignore
         }
@@ -319,6 +334,7 @@
       } else {
         try {
           global.localStorage.removeItem(SYNC_CACHE_KEY);
+          global.localStorage.removeItem(MUSIC_SYNC_CACHE_KEY);
         } catch {
           // ignore
         }
@@ -361,8 +377,12 @@
     if (userState.user) {
       userState.user.sync_yt_embed = Boolean(data.sync_yt_embed);
       userState.user.pause_history = Boolean(data.pause_history);
+      if (data.settings && typeof data.settings === "object") {
+        userState.user.settings = data.settings;
+      }
       try {
         global.localStorage.setItem(SYNC_CACHE_KEY, userState.user.sync_yt_embed ? "1" : "0");
+        global.localStorage.setItem(MUSIC_SYNC_CACHE_KEY, userState.user.settings && userState.user.settings.sync_yt_music ? "1" : "0");
       } catch {
         // ignore
       }
@@ -785,6 +805,7 @@
   global.HoloUser = Object.freeze({
     getState: getPublicState,
     getYtEmbedOrigin,
+    getMusicYtEmbedOrigin,
     refresh: refreshUser,
     updateSettings,
     logout,

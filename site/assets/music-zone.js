@@ -1984,6 +1984,7 @@
       state.ytLoadedVideoId = videoId;
       state.ytPlayerReady = false;
       state.ytPlayer = window.HoloViewerYoutubeEmbed.mount(window.YT,"mzYtPlayerHost", {
+        context: "music",
         videoId,
         playerVars: {
           autoplay: 1,

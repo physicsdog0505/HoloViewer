@@ -991,53 +991,28 @@ html.dark .me-danger-btn {
   }
 }
 
-/* Constellation slow orbital rotation (pauses on hover for easy clicking) */
-@keyframes meOrbitSpin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+/* 3D Deep-Space Constellation */
+.me-constellation {
+  border-radius: 14px;
+  overflow: hidden;
+  background: radial-gradient(circle at 50% 45%, #172142 0%, #0b1024 54%, #050712 100%);
+  border: 1px solid rgba(148, 179, 255, 0.2);
+  box-shadow: inset 0 0 36px rgba(91, 141, 239, 0.14);
 }
 
-.me-constellation .me-orbit-group {
-  transform-origin: 230px 230px;
-  animation: meOrbitSpin 120s linear infinite;
+.me-constellation svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  touch-action: none;
+  user-select: none;
+  cursor: grab;
 }
 
-.me-constellation .me-orbit-watched {
-  animation-duration: 130s;
+.me-constellation svg.is-dragging {
+  cursor: grabbing;
 }
 
-.me-constellation .me-bubble-upright {
-  animation: meOrbitSpin 130s linear infinite reverse;
-}
-
-.me-constellation .me-orbit-ring-1 {
-  animation-duration: 115s;
-}
-
-.me-constellation .me-orbit-ring-2 {
-  animation-duration: 145s;
-}
-
-.me-constellation .me-orbit-ring-3 {
-  animation-duration: 180s;
-}
-
-.me-constellation .me-orbit-ring-4 {
-  animation-duration: 215s;
-}
-
-.me-constellation:hover .me-orbit-group,
-.me-constellation:hover .me-bubble-upright {
-  animation-play-state: paused;
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .me-constellation .me-orbit-group,
-  .me-constellation .me-bubble-upright {
-    animation: none;
-  }
+.me-constellation .bubble-node {
+  cursor: pointer;
 }

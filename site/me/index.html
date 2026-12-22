@@ -115,7 +115,7 @@
     <div class="me-two-col">
       <section class="card-box me-panel">
         <h2>Hololive 68 人探索星圖（引力氣泡圖）</h2>
-        <p class="me-panel-note">越常看的成員泡泡越大、離中心越近，以頭像＋應援色點亮；尚未探索的成員依出道時期由內而外分層排佈，整個星圖緩慢旋轉（滑鼠移上即暫停方便點擊）。</p>
+        <p class="me-panel-note">最常看的成員為主星居中，其餘成員與未探索的出道期數沿 3D 軌道由內而外繞行（可拖曳旋轉視角，滑鼠移上暫停方便點擊）。</p>
         <div class="me-constellation-wrap">
           <div id="meConstellation" class="me-constellation" aria-label="Hololive 成員探索引力星圖"></div>
           <div id="meBubbleInspector" class="me-bubble-inspector">
@@ -217,6 +217,19 @@
           </div>
           <label class="me-switch">
             <input id="meSyncToggle" type="checkbox" disabled>
+            <span class="me-switch-slider" aria-hidden="true"></span>
+          </label>
+        </div>
+
+        <div class="me-setting-row">
+          <div class="me-setting-info">
+            <div class="me-setting-title">同步歌回播放紀錄到 YouTube 主帳號（HoloDocchi Music）</div>
+            <div class="me-setting-desc">
+              預設關閉（使用 youtube-nocookie 隱私模式）。開啟後在 HoloDocchi Music 聽歌回時將改用標準 YouTube 播放器同步紀錄（需當前瀏覽器已登入 YouTube 且未攔截第三方 Cookie）。<strong>請注意：若未訂閱 YouTube Premium，開啟後播放歌回時也可能一併顯示 YouTube 廣告。</strong>
+            </div>
+          </div>
+          <label class="me-switch">
+            <input id="meMusicSyncToggle" type="checkbox" disabled>
             <span class="me-switch-slider" aria-hidden="true"></span>
           </label>
         </div>

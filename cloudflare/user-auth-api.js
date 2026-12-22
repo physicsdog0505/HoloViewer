@@ -430,10 +430,17 @@ async function handlePatchSettings(request, env, url) {
     .bind(syncYt, pauseHist, nextSettings, now, userId)
     .run();
 
+  let parsedNextSettings = {};
+  try {
+    parsedNextSettings = JSON.parse(nextSettings || "{}");
+  } catch {
+    parsedNextSettings = {};
+  }
   return jsonResponse({
     ok: true,
     sync_yt_embed: Boolean(syncYt),
     pause_history: Boolean(pauseHist),
+    settings: parsedNextSettings,
   });
 }
 

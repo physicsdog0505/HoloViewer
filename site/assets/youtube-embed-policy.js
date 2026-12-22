@@ -26,9 +26,14 @@
     iframe.allow = withAllow(playerAllow);
     iframe.allowFullscreen = true;
     iframe.referrerPolicy = "strict-origin-when-cross-origin";
-    const embedOrigin = (global.HoloUser && typeof global.HoloUser.getYtEmbedOrigin === "function")
-      ? global.HoloUser.getYtEmbedOrigin()
-      : "https://www.youtube-nocookie.com";
+    const useMusic = options && options.context === "music";
+    const embedOrigin = useMusic
+      ? ((global.HoloUser && typeof global.HoloUser.getMusicYtEmbedOrigin === "function")
+          ? global.HoloUser.getMusicYtEmbedOrigin()
+          : "https://www.youtube-nocookie.com")
+      : ((global.HoloUser && typeof global.HoloUser.getYtEmbedOrigin === "function")
+          ? global.HoloUser.getYtEmbedOrigin()
+          : "https://www.youtube-nocookie.com");
     const url = new URL(embedOrigin + "/embed/" + (options.videoId ? encodeURIComponent(options.videoId) : "videoseries"));
     const vars = { ...options.playerVars, enablejsapi: 1, origin: location.origin };
     for (const [name, value] of Object.entries(vars)) {
