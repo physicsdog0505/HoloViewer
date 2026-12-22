@@ -1,0 +1,406 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "QA8KoMko9u8",
+  "channel_id": "UCDqI2jOz0weumE8s7paEk6g",
+  "channel_name": "Robocosan",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【3D全身】3周年記念🎉泣いて笑って…バラードオンリーライブ-Robot Memory-【ホロライブ/ロボ子さん】",
+  "published_at": "2021-03-20T12:03:07.000Z",
+  "duration_seconds": 3898,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "holodex",
+  "participants": [
+    "ロボ子さん"
+  ],
+  "stream_summary_zh_tw": "ロボ子さん 的音樂直播「【3D全身】3周年記念🎉泣いて笑って…バラードオンリーライブ-Robot Memory-【ホロライブ/ロボ子さん】」，共收錄 8 首曲目。",
+  "track_count": 8,
+  "playable_track_count": 8,
+  "talk_chapter_count": 0,
+  "clip_count": 19,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_b6bdf5ddf6",
+      "start_seconds": 60,
+      "end_seconds": 313,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "JOY / Joy [3D Live]",
+      "title_canonical": "JOY / Joy",
+      "original_artist": "YUKI",
+      "singers": [
+        "ロボ子さん"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_d20d3cabb3",
+      "start_seconds": 520,
+      "end_seconds": 839,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "好きな人 / Suki na hito [3D Live]",
+      "title_canonical": "好きな人 / Suki na hito",
+      "original_artist": "上野優華",
+      "singers": [
+        "ロボ子さん"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_a69b40ce8a",
+      "start_seconds": 1060,
+      "end_seconds": 1332,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "炎（homura） [3D Live]",
+      "title_canonical": "炎（homura）",
+      "original_artist": "LiSA",
+      "singers": [
+        "ロボ子さん"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_dcd75eaa6b",
+      "start_seconds": 1410,
+      "end_seconds": 1747,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "rain stops, good-bye [3D Live]",
+      "title_canonical": "rain stops, good-bye",
+      "original_artist": "におP",
+      "singers": [
+        "ロボ子さん"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "FoYiY1tCP90",
+          "title": "[Hololive] Roboco | rain stops, good-bye - Nio-P におP (3rd Anniversary Live)",
+          "channel_name": "Docchi Docchi",
+          "published_at": null,
+          "duration_seconds": 334,
+          "source_start_seconds": 1410,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_d1cd12c97b",
+      "start_seconds": 1850,
+      "end_seconds": 2113,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "バーモント・キス / Vermont Kiss [3D Live]",
+      "title_canonical": "バーモント・キス / Vermont Kiss",
+      "original_artist": "相対性理論",
+      "singers": [
+        "ロボ子さん"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_605a34741f",
+      "start_seconds": 2235,
+      "end_seconds": 2522,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ドライフラワー / Dried Flower [3D Live]",
+      "title_canonical": "ドライフラワー / Dried Flower",
+      "original_artist": "優里",
+      "singers": [
+        "ロボ子さん"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_a0ecf1a725",
+      "start_seconds": 2630,
+      "end_seconds": 2942,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "はなびら / Hanabira [3D Live]",
+      "title_canonical": "はなびら / Hanabira",
+      "original_artist": "back number",
+      "singers": [
+        "ロボ子さん"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_430e80dc0a",
+      "start_seconds": 3360,
+      "end_seconds": 3638,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ぎゅっと。 / Gyutto. [3D Live]",
+      "title_canonical": "ぎゅっと。 / Gyutto.",
+      "original_artist": "もさを。",
+      "singers": [
+        "ロボ子さん"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [],
+  "clips": [
+    {
+      "clip_video_id": "DvwQTj6Wyeo",
+      "title": "[Hololive] Roboco | Vermont Kiss - Sōtaisei Riron (バーモント・キッス - 相対性理论) (3rd Anniversary Live)",
+      "channel_name": "Docchi Docchi",
+      "published_at": null,
+      "duration_seconds": 261,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "HlS_nTWEqgo",
+      "title": "Roboco accidentally made a mistake in her signature【Hololive/Eng sub】",
+      "channel_name": "Sushi Clips",
+      "published_at": null,
+      "duration_seconds": 72,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "OtFL6uaifbU",
+      "title": "Roboco celebra su 3er aniversario en Hololive [Sub-Español] [Hololive] [Vtuber]",
+      "channel_name": "Otsalia",
+      "published_at": null,
+      "duration_seconds": 981,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "SJjIp12S-d4",
+      "title": "【蘿蔔子】3周年紀念-\"バーモント・キッス\"(佛蒙特之吻)雙字幕【Hololive/ホロライブ】 | 歌曲翻譯剪輯",
+      "channel_name": "R.P.S. Channel",
+      "published_at": null,
+      "duration_seconds": 267,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Ui3sPqCX1nM",
+      "title": "[Hololive] Roboco | Gyutto ぎゅっと - Mosawo もさを (3rd Anniversary Live)",
+      "channel_name": "Docchi Docchi",
+      "published_at": null,
+      "duration_seconds": 273,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ZrHOwID8gRM",
+      "title": "[Hololive] Roboco | Dry Flower ドライフラワー - Yuuri 優里 (3rd Anniversary Live)",
+      "channel_name": "Docchi Docchi",
+      "published_at": null,
+      "duration_seconds": 287,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "auu8SpUoL_Q",
+      "title": "[Hololive] Roboco | Homura 炎 - LiSA (3rd Anniversary Live)",
+      "channel_name": "Docchi Docchi",
+      "published_at": null,
+      "duration_seconds": 273,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "fZr9ddHI1WM",
+      "title": "[Hololive] Roboco | Hanabira はなびら - back number (3rd Anniversary Live)",
+      "channel_name": "Docchi Docchi",
+      "published_at": null,
+      "duration_seconds": 315,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "gQ4fhxobcOM",
+      "title": "蘿蔔子的初配信是4號還是9號?今年紀念日又是在幾號?【蘿蔔子/ロボ子/ROBOCO】【HOLOLIVE中文】",
+      "channel_name": "【時坂】高性能ロボ子烤肉店【復健模式】",
+      "published_at": null,
+      "duration_seconds": 138,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "jCK1zfcyf4I",
+      "title": "蘿蔔子發現自己把簽名寫錯之後馬上\"土下座\"道歉!【Hololive中文】",
+      "channel_name": "山寨猫 Copy Cat",
+      "published_at": null,
+      "duration_seconds": 129,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "jl0_HmtzKIg",
+      "title": "\"Rest Assured, No Pants Yet\" -Roboco [Robocosan]",
+      "channel_name": "Steven H",
+      "published_at": null,
+      "duration_seconds": 266,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "m_zTfN49uwI",
+      "title": "Choco and Good Voice NPC, Roboco Ponkotsu, Pekora Kitira, Marine SOX, Miko Elite English",
+      "channel_name": "subartapov",
+      "published_at": null,
+      "duration_seconds": 221,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "md0mQcvX7V4",
+      "title": "[Hololive] Roboco | JOY - YUKI (3rd Anniversary Live)",
+      "channel_name": "Docchi Docchi",
+      "published_at": null,
+      "duration_seconds": 257,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "pO0nEK69RF4",
+      "title": "Roboco comete un error con su firma [Sub-español] [Hololive] [VTuber]",
+      "channel_name": "TamaVtuber",
+      "published_at": null,
+      "duration_seconds": 88,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "wQUpJIcNQ_k",
+      "title": "Preview of Roboco's 3D Ballad Concert [Robocosan]",
+      "channel_name": "Steven H",
+      "published_at": null,
+      "duration_seconds": 117,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "wfsdUCS8S3k",
+      "title": "【3/20】ホロライブの昨日の見所まとめてみました【大空スバル・さくらみこ・癒月ちょこ・白上フブキ・夏色まつり・兎田ぺこら・宝鐘マリン・ロボ子・天音かなた/ホロライブ切り抜き】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 757,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "y59CWq59aSc",
+      "title": "[Hololive] Roboco | Suki na hito 好きな人 - Yuuka Ueno 上野優華 (3rd Anniversary Live)",
+      "channel_name": "Docchi Docchi",
+      "published_at": null,
+      "duration_seconds": 314,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "zbeK6L5ZfA0",
+      "title": "홀로라이브 의상을 모아보았다! [로보코 편]",
+      "channel_name": "츠유 Tsuyu",
+      "published_at": null,
+      "duration_seconds": 259,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "QA8KoMko9u8",
+  "source_generated_at": "2026-12-22T20:14:42Z"
+}
