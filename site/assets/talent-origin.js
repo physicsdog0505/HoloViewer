@@ -18,6 +18,21 @@
         en: "Back to Ayame Zone",
       },
     },
+    roboco: {
+      href: "/roboco/",
+      channelId: "UCDqI2jOz0weumE8s7paEk6g",
+      icon: "/assets/oshi/mascots/mascot_02_robosa.svg",
+      label: {
+        zh: "← 蘿蔔子專區",
+        ja: "← ロボ子さん専区",
+        en: "← Roboco Zone",
+      },
+      ariaLabel: {
+        zh: "返回蘿蔔粉充電站",
+        ja: "ロボ子さん専区へ戻る",
+        en: "Back to Roboco Zone",
+      },
+    },
   };
 
   function getLang() {

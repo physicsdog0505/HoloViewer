@@ -251,8 +251,19 @@
 
   function renderHero() {
     const { talent, stats } = state.data;
+    const lang = i18n.getLang();
     applyTheme(talent.theme);
-    els.eyebrow.textContent = t("zoneEyebrow");
+    const eyebrowText =
+      (talent.eyebrow_i18n && (talent.eyebrow_i18n[lang] || talent.eyebrow_i18n.zh)) ||
+      (talent.zone_subtitle ? `${talent.zone_subtitle} · ${talent.generation || ""}` : t("zoneEyebrow"));
+    els.eyebrow.textContent = eyebrowText;
+    if (els.randomBtn && talent.energy_btn_i18n) {
+      els.randomBtn.textContent = talent.energy_btn_i18n[lang] || talent.energy_btn_i18n.zh || t("energyBtn");
+    }
+    const voicesTabBtn = els.tabs && els.tabs.querySelector('[data-tab="voices"]');
+    if (voicesTabBtn) {
+      voicesTabBtn.hidden = !(Array.isArray(state.data.voice_packs) && state.data.voice_packs.length > 0);
+    }
     const officialUrl = talent.official_url || talent.youtube_url || "#";
     const subName = i18n.getLang() === "en" ? talent.name_en : i18n.getLang() === "ja" ? "" : talent.name_zh;
     els.title.innerHTML = `<a class="tz-title-link" href="${esc(officialUrl)}" target="_blank" rel="noopener noreferrer"><span class="tz-title-main">${esc(talent.name_jp)}</span>${subName ? `<span class="tz-title-sub">${esc(subName)}</span>` : ""}<span class="tz-title-ext" aria-hidden="true">↗</span></a>`;
@@ -1668,11 +1679,17 @@
     const tag = pick.game_name || (pick.sub_tags && pick.sub_tags[0]) || categoryLabel(pick.category) || "";
     const dur = formatDuration(pick.duration);
 
+    const lang = i18n.getLang();
+    const talent = state.data.talent || {};
+    const energyKicker =
+      (talent.energy_kicker_i18n && (talent.energy_kicker_i18n[lang] || talent.energy_kicker_i18n.zh)) ||
+      t("energyKicker");
+
     els.energyStage.innerHTML = "";
     const cardHtml = `
       <div class="tz-energy-card">
         <div class="tz-energy-top">
-          <span class="tz-energy-kicker">${esc(t("energyKicker"))}</span>
+          <span class="tz-energy-kicker">${esc(energyKicker)}</span>
           <button type="button" class="tz-energy-close" data-close-energy="1" aria-label="${esc(t("close"))}">×</button>
         </div>
         <a class="tz-energy-media" href="${viewerUrl(pick.id)}">
@@ -2049,25 +2066,41 @@
       });
     }
 
-    // Automatic cross-fade hero artwork carousel (exact 20s static hold + 2.6s smooth cross-fade)
+    // Hero artwork carousel initialized dynamically in setupHeroCarousel() after talent JSON loads
+  }
+
+  let heroCarouselStarted = false;
+  function setupHeroCarousel() {
+    if (heroCarouselStarted || !state.data) return;
+    heroCarouselStarted = true;
+    const talent = state.data.talent || {};
     const imgA = document.getElementById("tzHeroArtA");
     const imgB = document.getElementById("tzHeroArtB");
     const artCreditEl = document.getElementById("tzArtCredit");
     const reducedMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    const slides = [
-      { src: "/assets/talent/ayame/hero-classic.jpg", pos: "50% 15%", url: "https://x.com/physics_dog/status/2074187034776969629" },
-      { src: "/assets/talent/ayame/hero-new-outfit.jpg", pos: "50% 14%", url: "https://x.com/physics_dog/status/1974371792698675299" },
-      { src: "/assets/talent/ayame/hero-maid.jpg", pos: "50% 16%", url: "https://x.com/physics_dog/status/2053747235742167471" },
-      { src: "/assets/talent/ayame/hero-birthday-2025.jpg", pos: "50% 12%", url: "https://x.com/physics_dog/status/2000392414922784958" },
-      { src: "/assets/talent/ayame/hero-military.jpg", pos: "50% 12%", url: "https://x.com/physics_dog/status/1988867787205337421" },
-    ];
+    const slides = Array.isArray(talent.hero_slides) && talent.hero_slides.length
+      ? talent.hero_slides
+      : (imgA && imgA.getAttribute("src") ? [{ src: imgA.getAttribute("src"), pos: "50% 15%" }] : []);
+    if (!slides.length || !imgA) return;
+
+    imgA.style.objectPosition = slides[0].pos || "50% 15%";
+    if (imgA.getAttribute("src") !== slides[0].src) imgA.src = slides[0].src;
+    imgA.classList.add("is-active");
+    if (imgB) imgB.classList.remove("is-active");
+
     if (artCreditEl) {
-      artCreditEl.href = slides[0].url;
-      artCreditEl.textContent = "Illust. @physics_dog ↗";
-      artCreditEl.hidden = false;
+      const creditLabel = talent.illustrator && (talent.illustrator.label || talent.illustrator.handle);
+      const creditUrl = slides[0].url || (talent.illustrator && talent.illustrator.url);
+      if (creditLabel && creditUrl) {
+        artCreditEl.href = creditUrl;
+        artCreditEl.textContent = `Illust. ${creditLabel} ↗`;
+        artCreditEl.hidden = false;
+      } else {
+        artCreditEl.hidden = true;
+      }
     }
-    if (imgA && imgB && !reducedMotion) {
-      // Preload all 5 artworks into browser cache so decode never stalls a transition
+
+    if (slides.length > 1 && imgB && !reducedMotion) {
       slides.forEach((s) => {
         const pre = new Image();
         pre.src = s.src;
@@ -2088,7 +2121,7 @@
         new Promise((resolve) => {
           img.onload = null;
           img.onerror = null;
-          img.style.objectPosition = slide.pos;
+          img.style.objectPosition = slide.pos || "50% 15%";
           const finish = () => {
             if (typeof img.decode === "function") {
               img.decode().catch(() => {}).finally(resolve);
@@ -2122,12 +2155,11 @@
         const outgoing = showingA ? imgA : imgB;
 
         await loadImage(incoming, nextSlide);
-        // Ensure browser commits opacity:0 frame before starting 2.6s CSS transition
         requestAnimationFrame(() => {
           requestAnimationFrame(() => {
             incoming.classList.add("is-active");
             outgoing.classList.remove("is-active");
-            if (artCreditEl) artCreditEl.href = nextSlide.url;
+            if (artCreditEl && nextSlide.url) artCreditEl.href = nextSlide.url;
             showingA = !showingA;
             scheduleNext(FADE_MS + HOLD_MS);
           });
@@ -2150,6 +2182,7 @@
       data.games.forEach((g) => state.gameById.set(g.id, g));
       data.collab_roster.forEach((m) => state.memberNameById.set(m.id, m.name));
       renderHero();
+      setupHeroCarousel();
       renderNewsStrip();
       renderRecentStrip();
       renderActiveView();

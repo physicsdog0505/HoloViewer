@@ -49,6 +49,28 @@ TALENT_CONFIGS: dict[str, dict[str, Any]] = {
         "fan_name": "百鬼組",
         "greeting": "こんちなきり！",
         "zone_subtitle": "百鬼組集散地",
+        "eyebrow_i18n": {
+            "zh": "百鬼組集散地 · HOLOLIVE JP 2期生",
+            "ja": "百鬼組アーカイブ · HOLOLIVE JP 2期生",
+            "en": "NAKIRIGUMI HUB · HOLOLIVE JP GEN 2",
+        },
+        "energy_btn_i18n": {
+            "zh": "✦ 補充百鬼能量",
+            "ja": "✦ 百鬼リウム補給",
+            "en": "✦ Nakirium Boost",
+        },
+        "energy_kicker_i18n": {
+            "zh": "✦ 百鬼能量補給",
+            "ja": "✦ 百鬼リウム補給",
+            "en": "✦ NAKIRIUM DOSE",
+        },
+        "hero_slides": [
+            {"src": "/assets/talent/ayame/hero-classic.jpg", "pos": "50% 15%", "url": "https://x.com/physics_dog/status/2074187034776969629"},
+            {"src": "/assets/talent/ayame/hero-new-outfit.jpg", "pos": "50% 14%", "url": "https://x.com/physics_dog/status/1974371792698675299"},
+            {"src": "/assets/talent/ayame/hero-maid.jpg", "pos": "50% 16%", "url": "https://x.com/physics_dog/status/2053747235742167471"},
+            {"src": "/assets/talent/ayame/hero-birthday-2025.jpg", "pos": "50% 12%", "url": "https://x.com/physics_dog/status/2000392414922784958"},
+            {"src": "/assets/talent/ayame/hero-military.jpg", "pos": "50% 12%", "url": "https://x.com/physics_dog/status/1988867787205337421"},
+        ],
         "official_url": "https://hololive.hololivepro.com/talents/nakiri-ayame/",
         "bio": "😈バーチャル鬼神😈の百鬼あやめ (なきり あやめ)というぞ✨式神と共に幽世からやってきた！ 実は生徒会長もやっていたり… 色々なことを放送して現世の皆と仲良くしていけたらいいなと思っている！ 💭母上：【@nana_kaguraaa】",
         "tagline": "😈バーチャル鬼神😈の百鬼あやめ (なきり あやめ)というぞ✨式神と共に幽世からやってきた！ 実は生徒会長もやっていたり… 色々なことを放送して現世の皆と仲良くしていけたらいいなと思っている！ 💭母上：【@nana_kaguraaa】",
@@ -206,7 +228,80 @@ TALENT_CONFIGS: dict[str, dict[str, Any]] = {
             {"title": "スターティングボイス", "title_zh": "入門自我介紹語音（Starting Voice）", "title_en": "Starting Voice", "kind": "milestone", "note_zh": "常駐入門自我介紹語音", "note_ja": "常設スターティングボイス", "note_en": "Permanent starter voice pack", "url": "https://shop.hololivepro.com/products/startingvoice_nakiriayame"},
             {"title": "初ボイス / 活動1–3周年記念 / 誕生日記念2020（アーカイブ）", "title_zh": "初期語音歸檔合輯（初語音・1–3 週年・2020 生日）", "title_en": "Voice Archive (Debut, 1st–3rd Anniv., Birthday 2020)", "kind": "milestone", "note_zh": "含初ボイス、1–3 週年、2020 生日語音合輯", "note_ja": "初ボイス・1〜3周年記念・誕生日2020 アーカイブ", "note_en": "Archive bundle: Debut, 1st–3rd Anniv., Birthday 2020", "url": "https://shop.hololivepro.com/products/nakiriayame_voicearchive"},
         ],
-    }
+    },
+    "roboco": {
+        "slug": "roboco",
+        "channel_id": "UCDqI2jOz0weumE8s7paEk6g",
+        "name_zh": "蘿蔔子",
+        "nickname_zh": "蘿蔔子",
+        "name_jp": "ロボ子さん",
+        "name_en": "Robocosan",
+        "generation": "hololive JP 0期生",
+        "debut_date": "2018-03-04",
+        "birthday": "05-23",
+        "oshi_mark": "🤖",
+        "fan_name": "蘿蔔粉",
+        "greeting": "はろーぼー！",
+        "zone_subtitle": "蘿蔔粉充電站",
+        "eyebrow_i18n": {
+            "zh": "蘿蔔粉充電站 · HOLOLIVE JP 0期生",
+            "ja": "ろぼさーアーカイブ · HOLOLIVE JP 0期生",
+            "en": "ROBOSAA ARCHIVE · HOLOLIVE JP GEN 0",
+        },
+        "energy_btn_i18n": {
+            "zh": "⚡ 補充蘿蔔電力",
+            "ja": "⚡ ロボ子パワー補給",
+            "en": "⚡ Roboco Recharge",
+        },
+        "energy_kicker_i18n": {
+            "zh": "⚡ 高性能電力補給",
+            "ja": "⚡ ロボ子パワー補給",
+            "en": "⚡ HIGH-SPEC RECHARGE",
+        },
+        "hero_slides": [
+            {"src": "/assets/talent/roboco/preview.jpg", "pos": "50% 15%"},
+        ],
+        "official_url": "https://hololive.hololivepro.com/talents/roboco-san/",
+        "bio": "🤖はろーぼー！ホロライブ0期生の高性能ロボット「ロボ子さん」だよ✨ ゲーム・歌枠・雑談・ASMRまで、ろぼさーのみんなとゆるっと楽しく配信中！",
+        "tagline": "🤖はろーぼー！ホロライブ0期生の高性能ロボット「ロボ子さん」だよ✨ ゲーム・歌枠・雑談・ASMRまで、ろぼさーのみんなとゆるっと楽しく配信中！",
+        "theme": {
+            "accent": "#9c4c72",
+            "accent_soft": "#f6edf2",
+            "accent_deep": "#6e2f4f",
+            "gold": "#7b89c9",
+        },
+        "youtube_url": "https://www.youtube.com/@Robocosan",
+        "links": [
+            {"id": "youtube", "label": "Roboco Ch. - ロボ子", "sub": "YouTube · @Robocosan", "avatar": "/assets/talent/roboco/avatar-yt.jpg", "url": "https://www.youtube.com/@Robocosan"},
+            {"id": "twitter", "label": "ロボ子さん", "sub": "X 主帳 · @robocosan", "avatar": "/assets/talent/roboco/avatar-yt.jpg", "url": "https://x.com/robocosan"},
+        ],
+        "avatar_url": "/assets/talent/roboco/avatar-yt.jpg",
+        "unit_presets": [
+            {"id": "gen0", "label": "0期生", "members": ["sora", "miko", "suisei", "azki"]},
+            {"id": "debimeta", "label": "デビメタ（與常闇永遠）", "members": ["towa"]},
+            {"id": "robofubu", "label": "ロボフブ（與白上吹雪）", "members": ["fubuki"]},
+            {"id": "roboaki", "label": "ロボアキ（與亞綺）", "members": ["aki"]},
+            {"id": "robochoco", "label": "ロボちょこ（與巧可）", "members": ["choco"]},
+            {"id": "ayarobo", "label": "あやロボ（與百鬼）", "members": ["ayame"]},
+            {"id": "okosama", "label": "お子様バッテリー（與水宮樞）", "members": ["su"]},
+        ],
+        "non_live_ids": {
+            "original": [],
+            "cover": [],
+            "special": [],
+            "shorts": [],
+        },
+        "featured_vod_ids": [
+            "9uv6ihLUXtQ",  # 2026-08-02 生誕紀念深海 3D LIVE #ロボ子海底3Dライブ
+            "BA-YWCSgkQo",  # 2025-05-23 爆誕2025 3D LIVE（はろーぼ飯店・新衣裝披露）
+            "2ISrlJUE08A",  # 2023-05-23 爆誕2023 3D LIVE Glory Days
+            "Lw3sBpkC3Rw",  # 2022-03-04 4週年 3D IDOL LIVE
+            "Y69lP9a12ug",  # 2021-05-23 爆誕2021 3D LIVE
+            "QA8KoMko9u8",  # 2021-03-20 3週年 3D 抒情 LIVE -Robot Memory-
+        ],
+        "announcements": [],
+        "voice_packs": [],
+    },
 }
 
 # Canonical game normalization rules: (id, display_name_zh, genre, regex_patterns)
@@ -373,7 +468,150 @@ COLLAB_MEMBERS: list[tuple[str, str, list[str]]] = [
     ("kaela", "卡埃拉·科瓦爾斯基亞", [r"カエラ", r"kaela"]),
     ("kobo", "可波·卡娜埃露", [r"こぼ", r"kobo"]),
     ("chihaya", "輪堂千速", [r"輪堂千速", r"千速ちゃん"]),
+    ("ayame", "百鬼綾目", [r"あやめ", r"百鬼", r"お嬢", r"あやロボ"]),
+    ("bae", "哈庫斯·貝爾茲", [r"ベールズ", r"baelz", r"\bbae\b"]),
+    ("cecilia", "塞西莉亞", [r"セシリア", r"cecilia"]),
+    ("fauna", "塞蕾絲·法娜", [r"ファウナ", r"fauna"]),
+    ("iofi", "艾拉妮·伊歐菲芙婷", [r"イオフィ", r"iofi"]),
+    ("anya", "阿妮婭·梅爾菲莎", [r"アーニャ", r"anya"]),
+    ("shiori", "詩織·諾維拉", [r"シオリ", r"shiori"]),
+    ("bijou", "古石碧珠", [r"ビジュー", r"bijou"]),
+    ("nerissa", "納瑞莎·雷文克羅夫特", [r"ネリッサ", r"nerissa"]),
+    ("fuwamoco", "FUWAMOCO", [r"フワモコ", r"fuwamoco"]),
+    ("elizabeth", "伊麗莎白·蘿絲", [r"エリザベス", r"elizabeth"]),
+    ("gigi", "吉吉·穆林", [r"ジジ", r"gigi"]),
+    ("raora", "拉歐拉·潘泰拉", [r"ラオーラ", r"raora"]),
 ]
+
+CURATED_GAME_ALIASES: dict[str, str] = {
+    "rust": "vcr-rust",
+    "apex-legends": "apex",
+    "dbd": "dead-by-daylight",
+    "splatoon-2": "splatoon",
+    "splatoon-3": "splatoon",
+    "mario-kart-8": "mario-kart",
+    "mario-kart-8-deluxe": "mario-kart",
+    "mario-kart-world": "mario-kart",
+    "pokemon-sv": "pokemon",
+    "pokemon-unite": "pokemon",
+    "pokemon-legends": "pokemon",
+    "monster-hunter-rise": "monster-hunter",
+    "monster-hunter-wilds": "monster-hunter",
+    "monster-hunter-world": "monster-hunter",
+    "ark-survival-evolved": "ark",
+    "ark-survival-ascended": "ark",
+}
+
+CANONICAL_GAME_DISPLAY: dict[str, tuple[str, str]] = {
+    gid: (name, genre) for gid, name, genre, _ in GAME_RULES
+}
+CANONICAL_GAME_DISPLAY.update({
+    "fortnite": ("Fortnite 要塞英雄", "fps"),
+    "hololive-dreams": ("hololive Dreams（ホロドリ）", "other"),
+    "holo-jong": ("hololive 麻將 -ホロじゃん-", "party"),
+    "geoguessr": ("GeoGuessr", "other"),
+    "uma-musume": ("賽馬娘 Pretty Derby", "other"),
+    "arc-raiders": ("ARC Raiders", "fps"),
+    "feign": ("FEIGN 笨蛋狼人殺", "party"),
+})
+
+# Strict canonical sub_tag normalization (keeps filter pills clean & consistent across ALL talents)
+ZATSUDAN_TAG_RULES: list[tuple[str, str]] = [
+    ("ASMR／助眠", r"asmr|助眠|掏耳|雙耳|低語|耳語|耳邊|陪睡|心跳|失眠|鼻音"),
+    ("朝活", r"朝活|早安|早餐|星期一|週一|早起|喚醒早晨"),
+    ("料理／開箱", r"料理|下廚|自炊|手做|手作|烘焙|露手|開箱|卡牌|一番賞|禮物|實拍|攝影會|自拍|丼飯|義大利麵|漢堡排|煎餅|吉拿棒|甜點製作|甜點實作|史萊姆"),
+    ("吃播／晩酌", r"吃播|吃飯|美食|晩酌|晚酌|微醺|下酒|零食|下午茶|激辛|晚餐|甜點分享|聚餐|流水素麵|章魚燒|養生餐飲|pocky"),
+    ("貓咪日常", r"貓|寵物|恰恰|伊芙|可洛莫|哈比|吉魯|嗚醬"),
+    ("家族趣事", r"家族|家人|母上"),
+    ("慶祝回顧", r"慶祝|回顧|感想|幕後|後談|週年|周年|生日|新年|元旦|聖誕|年末|忘年會|百萬|十萬|里程碑|告知|發表|紀念|情人節|七夕|黃金週"),
+    ("工商／企劃", r"工商|企劃|連動|對談|英文|duolingo|繪圖|貼圖|棉花糖|問答|諮詢|同時視聽|同看|3d全身|3d連動|測驗|占卜|彩券|樂透|挑戰|教學|會議|方言|台詞|推活|房間鑑賞|桌面|模型|衣裝|造型|投稿|募集|徵集"),
+]
+
+SINGING_TAG_RULES: list[tuple[str, str]] = [
+    ("3D LIVE／紀念", r"3d|live|ライブ|紀念|記念|週年|周年|生日|生誕|爆誕|演唱"),
+    ("耐久／接力", r"耐久|接力|リレー|萬人|万人|衝刺"),
+]
+
+EVENT_TAG_RULES: list[tuple[str, str]] = [
+    ("生日／週年", r"生日|生誕|爆誕|週年|周年|anniv|birthday|倒數|紀念|記念"),
+    ("新衣裝／3D", r"新衣裝|新衣装|衣裝|髮型|3d|模型|披露|發表|造型|初配信"),
+    ("同時視聽", r"同時視聽|同時視聴|鑑賞|同看|watchalong"),
+    ("凸待", r"凸待|逆凸|リア凸|電話"),
+]
+
+GAME_TAG_RULES: list[tuple[str, str]] = [
+    ("大賽／活動", r"大賽|大會|杯|盃|cup|聯賽|リーグ|活動|祭|運動會|賽事"),
+    ("多人連動", r"連動|多人|雙人|三人|四人|合作|對決|對戰|聯機|參加型|觀眾場"),
+    ("初見", r"初見|首次|試玩"),
+]
+
+
+def normalize_sub_tags(category: str, raw_tags: list[str], title: str = "") -> list[str]:
+    joined = " ".join(str(x or "") for x in raw_tags)
+    title_clean = str(title or "").replace("ホロライブ", "")
+    out: list[str] = []
+
+    if category == "zatsudan":
+        # Preserve exact canonical tags if already canonical
+        canonical_set = {"日常閒聊", "朝活", "ASMR／助眠", "吃播／晩酌", "料理／開箱", "慶祝回顧", "工商／企劃", "貓咪日常", "家族趣事"}
+        for rt in raw_tags:
+            if rt in canonical_set and rt not in out:
+                out.append(rt)
+        for label, pat in ZATSUDAN_TAG_RULES:
+            if re.search(pat, joined, re.I) and label not in out:
+                out.append(label)
+        if not out:
+            out.append("日常閒聊")
+        return out[:2]
+
+    if category == "singing":
+        for label, pat in SINGING_TAG_RULES:
+            if re.search(pat, joined + " " + title_clean, re.I) and label not in out:
+                out.append(label)
+        if not out:
+            out.append("一般歌回")
+        return out[:2]
+
+    if category == "event":
+        for label, pat in EVENT_TAG_RULES:
+            if re.search(pat, joined + " " + title_clean, re.I) and label not in out:
+                out.append(label)
+        if not out:
+            out.append("特別企劃")
+        return out[:2]
+
+    if category == "game":
+        for label, pat in GAME_TAG_RULES:
+            if re.search(pat, joined, re.I) and label not in out:
+                out.append(label)
+        if not out:
+            out.append("單人實況")
+        return out[:2]
+
+    return [str(x).strip() for x in raw_tags if str(x).strip()][:2]
+
+
+def auto_pick_featured_lives(vods: list[dict[str, Any]], limit: int = 6) -> list[str]:
+    """Automatically pick up to `limit` latest Birthday/Anniversary 3D LIVE VODs."""
+    import unicodedata
+
+    scored: list[tuple[int, str, str]] = []
+    for v in vods:
+        if v.get("duration", 0) < 1200:
+            continue
+        t = unicodedata.normalize("NFKC", v.get("title") or "").replace("ホロライブ", "")
+        if re.search(r"振り返り|カウントダウン|countdown|凸待ち|同時視聴|感想会|裏トーク", t, re.I):
+            continue
+        is_3d_live = bool(re.search(r"3d\s*live|3dライブ|idol\s*live|3d.*ライブ|バラードオンリーライブ|生誕ライブ|記念live|記念ライブ", t, re.I))
+        is_bd_anniv = bool(re.search(r"生誕|爆誕|誕生|周年|週年|birthday|anniv", t, re.I))
+        if is_3d_live and is_bd_anniv:
+            scored.append((3, v.get("date", ""), v["id"]))
+        elif is_3d_live:
+            scored.append((2, v.get("date", ""), v["id"]))
+        elif is_bd_anniv and v.get("category") == "singing" and v.get("is_milestone"):
+            scored.append((1, v.get("date", ""), v["id"]))
+    scored.sort(key=lambda x: (x[0], x[1]), reverse=True)
+    return [vid for _, _, vid in scored[:limit]]
 
 
 def parse_iso_duration(dur: str | None) -> int:
@@ -679,14 +917,21 @@ def build_talent_index(
         tracks = load_music_tracks(music_streams_dir, vid)
         if curated and curated.get("category") in ("game", "zatsudan", "singing", "event"):
             cat = curated["category"]
+            raw_gid = curated.get("game_id") if cat == "game" else None
+            norm_gid = CURATED_GAME_ALIASES.get(str(raw_gid).strip(), str(raw_gid).strip()) if raw_gid else None
+            if norm_gid and norm_gid in CANONICAL_GAME_DISPLAY:
+                norm_gname, norm_ggenre = CANONICAL_GAME_DISPLAY[norm_gid]
+            else:
+                norm_gname = curated.get("game_name") if cat == "game" else None
+                norm_ggenre = (curated.get("game_genre") or "other") if cat == "game" else None
             meta = {
                 "category": cat,
-                "sub_tags": list(curated.get("sub_tags") or []),
-                "game_id": curated.get("game_id") if cat == "game" else None,
-                "game_name": curated.get("game_name") if cat == "game" else None,
-                "game_genre": (curated.get("game_genre") or "other") if cat == "game" else None,
+                "sub_tags": normalize_sub_tags(cat, list(curated.get("sub_tags") or []), title),
+                "game_id": norm_gid,
+                "game_name": norm_gname,
+                "game_genre": norm_ggenre,
                 "is_milestone": bool(curated.get("is_milestone", False)),
-                "collabs": list(curated.get("collabs") or []),
+                "collabs": [c for c in (curated.get("collabs") or []) if c != talent_key],
             }
         else:
             meta = classify_vod(title, desc, bool(tracks))
@@ -810,6 +1055,8 @@ def build_talent_index(
         "year_span": f"{years_all[-1]}–{years_all[0]}" if years_all else "",
     }
 
+    featured_vod_ids = cfg.get("featured_vod_ids") or auto_pick_featured_lives(vods, limit=6)
+
     payload = {
         "schema_version": 1,
         "generated_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
@@ -819,7 +1066,7 @@ def build_talent_index(
             if k not in ("non_live_ids", "featured_vod_ids", "voice_packs", "voice_packs_credit")
         },
         "stats": stats,
-        "featured_vod_ids": cfg["featured_vod_ids"],
+        "featured_vod_ids": featured_vod_ids,
         "announcements": cfg.get("announcements", []),
         "voice_packs_credit": cfg.get("voice_packs_credit"),
         "voice_packs": cfg.get("voice_packs", []),

@@ -82,13 +82,18 @@ html[data-theme="dark"] .oshi-card--ayame {
 
 .oshi-card--roboco {
   background: linear-gradient(125deg, var(--surface) 0%, #f6edf2 72%, #eff2f8 100%);
-  border-color: rgba(178, 102, 136, 0.24);
-  opacity: 0.88;
+  border-color: rgba(156, 76, 114, 0.28);
 }
 
 html[data-theme="dark"] .oshi-card--roboco {
   background: linear-gradient(125deg, #1f1b21 0%, #2c202a 72%, #1e222b 100%);
-  border-color: rgba(216, 132, 168, 0.28);
+  border-color: rgba(216, 132, 168, 0.34);
+}
+
+.oshi-card--roboco:hover {
+  transform: translateY(-3px);
+  border-color: #9c4c72;
+  box-shadow: 0 16px 36px rgba(110, 47, 79, 0.14);
 }
 
 .oshi-card-art {
@@ -111,7 +116,8 @@ html[data-theme="dark"] .oshi-card--roboco {
   transition: transform 0.3s ease;
 }
 
-.oshi-card--ayame:hover .oshi-card-art img {
+.oshi-card--ayame:hover .oshi-card-art img,
+.oshi-card--roboco:hover .oshi-card-art img {
   transform: scale(1.04);
 }
 
