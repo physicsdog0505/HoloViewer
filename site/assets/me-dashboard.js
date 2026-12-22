@@ -335,26 +335,13 @@
   function renderConstellation(channels, state) {
     const container = $("meConstellation");
     container.replaceChildren();
-    const size = 540;
+    const size = 640;
     const cx = size / 2;
     const cy = size / 2;
     const svg = svgEl("svg", { viewBox: `0 0 ${size} ${size}`, role: "img", "aria-label": "Hololive 成員探索星圖" });
 
     const defs = svgEl("defs");
     svg.appendChild(defs);
-
-    // Subtle translucent galaxy nebula clouds (works delicately on both light & dark themes)
-    const neb1 = svgEl("radialGradient", { id: "hv-galaxy-neb1", cx: "36%", cy: "38%", r: "56%" });
-    neb1.appendChild(svgEl("stop", { offset: "0%", "stop-color": "#6366f1", "stop-opacity": "0.11" }));
-    neb1.appendChild(svgEl("stop", { offset: "55%", "stop-color": "#38bdf8", "stop-opacity": "0.04" }));
-    neb1.appendChild(svgEl("stop", { offset: "100%", "stop-color": "#38bdf8", "stop-opacity": "0" }));
-    defs.appendChild(neb1);
-
-    const neb2 = svgEl("radialGradient", { id: "hv-galaxy-neb2", cx: "68%", cy: "64%", r: "52%" });
-    neb2.appendChild(svgEl("stop", { offset: "0%", "stop-color": "#a855f7", "stop-opacity": "0.09" }));
-    neb2.appendChild(svgEl("stop", { offset: "58%", "stop-color": "#3b82f6", "stop-opacity": "0.035" }));
-    neb2.appendChild(svgEl("stop", { offset: "100%", "stop-color": "#3b82f6", "stop-opacity": "0" }));
-    defs.appendChild(neb2);
 
     // Shared pinpoint starlight radial gradient for unexplored stars
     const pinGrad = svgEl("radialGradient", { id: "hv-pin-star-glow" });
@@ -379,44 +366,12 @@
       .sort((a, b) => Number(statByCh.get(b.channel_id).watch_seconds) - Number(statByCh.get(a.channel_id).watch_seconds));
     const unwatched = roster.filter((m) => !statByCh.has(m.channel_id));
 
-    // Galaxy backdrop: soft nebula clouds, subtle spiral arms & fine stardust
+    // Clean starry backdrop (no nebula clouds) + outer astrolabe ticks
     const bgG = svgEl("g", { class: "me-astrolabe-bg", "aria-hidden": "true" });
-    bgG.appendChild(svgEl("ellipse", {
-      cx: (cx - 24).toFixed(1), cy: (cy - 18).toFixed(1), rx: "235", ry: "165",
-      transform: `rotate(-26 ${cx} ${cy})`,
-      fill: "url(#hv-galaxy-neb1)",
-    }));
-    bgG.appendChild(svgEl("ellipse", {
-      cx: (cx + 28).toFixed(1), cy: (cy + 20).toFixed(1), rx: "215", ry: "145",
-      transform: `rotate(-26 ${cx} ${cy})`,
-      fill: "url(#hv-galaxy-neb2)",
-    }));
-
-    // Two subtle logarithmic galaxy spiral guide wisps
-    for (let arm = 0; arm < 2; arm++) {
-      let d = "";
-      for (let k = 0; k <= 44; k++) {
-        const t = k / 44;
-        const a = arm * Math.PI + t * Math.PI * 1.45 - 0.5;
-        const r = 36 + t * 224;
-        const x = cx + Math.cos(a) * r;
-        const y = cy + Math.sin(a) * r;
-        d += (k === 0 ? "M" : "L") + x.toFixed(1) + " " + y.toFixed(1) + " ";
-      }
-      bgG.appendChild(svgEl("path", {
-        d,
-        fill: "none",
-        stroke: "currentColor",
-        "stroke-opacity": "0.055",
-        "stroke-width": "1.1",
-        "stroke-dasharray": "2 8",
-      }));
-    }
-
     for (let t = 0; t < 12; t++) {
       const a = (t / 12) * Math.PI * 2;
-      const r1 = t % 3 === 0 ? 254 : 258;
-      const r2 = 264;
+      const r1 = t % 3 === 0 ? 306 : 310;
+      const r2 = 316;
       bgG.appendChild(svgEl("line", {
         x1: (cx + Math.cos(a) * r1).toFixed(1),
         y1: (cy + Math.sin(a) * r1).toFixed(1),
@@ -427,26 +382,13 @@
         "stroke-width": t % 3 === 0 ? "0.8" : "0.6",
       }));
     }
-    // Delicate galaxy stardust distributed across the spiral & background
-    for (let s = 0; s < 86; s++) {
-      let sx, sy;
-      if (s < 46) {
-        // Along the 2 spiral arms for genuine galaxy depth
-        const arm = s % 2;
-        const t = (Math.floor(s / 2) + 0.5) / 23;
-        const jitterA = (((s * 37) % 19) - 9) * 0.032;
-        const jitterR = (((s * 53) % 23) - 11) * 2.2;
-        const a = arm * Math.PI + t * Math.PI * 1.45 - 0.5 + jitterA;
-        const r = Math.max(38, Math.min(258, 42 + t * 214 + jitterR));
-        sx = cx + Math.cos(a) * r;
-        sy = cy + Math.sin(a) * r;
-      } else {
-        const angle = ((s * 137.5) % 360) * (Math.PI / 180);
-        const dist = 48 + ((s * 43) % 214);
-        sx = cx + Math.cos(angle) * dist;
-        sy = cy + Math.sin(angle) * dist;
-      }
-      const sr = s % 9 === 0 ? 1.3 : (s % 3 === 0 ? 0.85 : 0.55);
+    // Delicate background stardust scattered cleanly across the canvas
+    for (let s = 0; s < 72; s++) {
+      const angle = ((s * 137.508) % 360) * (Math.PI / 180);
+      const dist = 56 + ((s * 53) % 256);
+      const sx = cx + Math.cos(angle) * dist;
+      const sy = cy + Math.sin(angle) * dist;
+      const sr = s % 9 === 0 ? 1.35 : (s % 3 === 0 ? 0.9 : 0.55);
       bgG.appendChild(svgEl("circle", {
         cx: sx.toFixed(1),
         cy: sy.toFixed(1),
@@ -459,17 +401,17 @@
     svg.appendChild(bgG);
 
     // Hairline inner watched orbit rings
-    for (const r of [80, 132]) {
+    for (const r of [96, 154]) {
       svg.appendChild(svgEl("circle", {
         cx, cy, r,
         fill: "none",
         stroke: "currentColor",
         "stroke-opacity": "0.14",
-        "stroke-width": "0.7",
+        "stroke-width": "0.75",
       }));
     }
 
-    // Group unexplored members into 4 debut-era concentric outer rings with wider spacing
+    // Group unexplored members into 4 wide, naturally scattered debut-era outer bands
     function debutTierIndex(m) {
       const yr = Number(String(m.debut_date || "").slice(0, 4));
       if (!Number.isFinite(yr) || yr <= 0) return 3;
@@ -480,16 +422,16 @@
     }
 
     const outerRings = [
-      { r: 166, speedClass: "me-orbit-ring-1", members: [] },
-      { r: 194, speedClass: "me-orbit-ring-2", members: [] },
-      { r: 222, speedClass: "me-orbit-ring-3", members: [] },
-      { r: 250, speedClass: "me-orbit-ring-4", members: [] },
+      { r: 198, speedClass: "me-orbit-ring-1", members: [] },
+      { r: 232, speedClass: "me-orbit-ring-2", members: [] },
+      { r: 266, speedClass: "me-orbit-ring-3", members: [] },
+      { r: 300, speedClass: "me-orbit-ring-4", members: [] },
     ];
     for (const m of unwatched) {
       outerRings[debutTierIndex(m)].members.push(m);
     }
 
-    // Draw outer debut-era rings with delicate pinpoint starlight nodes
+    // Draw outer debut-era rings with naturally dispersed pinpoint starlight nodes
     outerRings.forEach((ring, ringIdx) => {
       if (ring.members.length === 0) return;
       ring.members.sort((a, b) => String(a.debut_date || "9999").localeCompare(String(b.debut_date || "9999")));
@@ -497,16 +439,20 @@
         cx, cy, r: ring.r,
         fill: "none",
         stroke: "currentColor",
-        "stroke-opacity": "0.1",
+        "stroke-opacity": "0.09",
         "stroke-width": "0.65",
-        "stroke-dasharray": "1.5 5.5",
+        "stroke-dasharray": "1.5 6",
       }));
       const orbitG = svgEl("g", { class: `me-orbit-group ${ring.speedClass}` });
-      const offsetAngle = ringIdx * 0.42 - Math.PI / 2;
+      const offsetAngle = ringIdx * 0.55 - Math.PI / 2;
       ring.members.forEach((m, i) => {
-        const angle = (i / Math.max(1, ring.members.length)) * Math.PI * 2 + offsetAngle;
-        const x = cx + Math.cos(angle) * ring.r;
-        const y = cy + Math.sin(angle) * ring.r;
+        const seed = (ringIdx + 1) * 31 + i * 17;
+        const angleJitter = (((seed * 23) % 15) - 7) * 0.014;
+        const radialJitter = (((seed * 41) % 21) - 10) * 1.1; // ±11px natural dispersion within band
+        const angle = (i / Math.max(1, ring.members.length)) * Math.PI * 2 + offsetAngle + angleJitter;
+        const dist = ring.r + radialJitter;
+        const x = cx + Math.cos(angle) * dist;
+        const y = cy + Math.sin(angle) * dist;
         const isFav = state.favorites.has(m.channel_id);
         const g = svgEl("g", { class: "bubble-node" });
         // Invisible hit target
@@ -558,11 +504,11 @@
 
     innerRing1.forEach((m, i) => {
       const a = (i / Math.max(1, innerRing1.length)) * Math.PI * 2 - Math.PI / 2 + 0.25;
-      placedInner.push({ m, rankIdx: i + 1, x: cx + Math.cos(a) * 80, y: cy + Math.sin(a) * 80, ring: 1 });
+      placedInner.push({ m, rankIdx: i + 1, x: cx + Math.cos(a) * 96, y: cy + Math.sin(a) * 96, ring: 1 });
     });
     innerRing2.forEach((m, i) => {
       const a = (i / Math.max(1, innerRing2.length)) * Math.PI * 2 - Math.PI / 2 + 0.75;
-      placedInner.push({ m, rankIdx: i + 1 + innerRing1.length, x: cx + Math.cos(a) * 132, y: cy + Math.sin(a) * 132, ring: 2 });
+      placedInner.push({ m, rankIdx: i + 1 + innerRing1.length, x: cx + Math.cos(a) * 154, y: cy + Math.sin(a) * 154, ring: 2 });
     });
 
     // Razor-thin constellation filaments linking primary star -> ring 1 -> ring 2
@@ -603,8 +549,8 @@
 
     function drawWatchedStar(m, rankIdx, x, y, parentG) {
       const st = statByCh.get(m.channel_id);
-      const ratio = Math.sqrt(Number(st.watch_seconds || 0) / maxSec);
-      const radius = rankIdx === 0 ? 36 : Math.round(17 + ratio * 11); // larger & clearer 17..28px, primary=36px
+      // 3 clear watched size tiers: Tier 1 (#1 center) = 44px, Tier 2 (#2..#7) = 29px, Tier 3 (#8+) = 21px
+      const radius = rankIdx === 0 ? 44 : (rankIdx <= 6 ? 29 : 21);
       const accent = m.accent || "#5b8def";
       const isFav = state.favorites.has(m.channel_id);
       const g = svgEl("g", { class: rankIdx === 0 ? "bubble-node me-watched-star is-primary" : "bubble-node me-watched-star me-bubble-upright" });
@@ -718,11 +664,11 @@
       const shortName = m.name.replace(/\s*Ch\.?$/i, "").slice(0, 6);
       const label = svgEl("text", {
         x: x.toFixed(1),
-        y: (y + radius + (rankIdx === 0 ? 15 : 12)).toFixed(1),
+        y: (y + radius + (rankIdx === 0 ? 17 : 14)).toFixed(1),
         "text-anchor": "middle",
         fill: "currentColor",
-        "fill-opacity": rankIdx === 0 ? "0.95" : "0.84",
-        "font-size": rankIdx === 0 ? "12" : "10",
+        "fill-opacity": rankIdx === 0 ? "0.96" : (rankIdx <= 6 ? "0.88" : "0.78"),
+        "font-size": rankIdx === 0 ? "13.5" : (rankIdx <= 6 ? "11.5" : "10"),
         "font-weight": rankIdx === 0 ? "700" : "600",
         "letter-spacing": "0.02em",
       });

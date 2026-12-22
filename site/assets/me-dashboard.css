@@ -1051,7 +1051,7 @@ html.dark .me-danger-btn {
 }
 
 .me-constellation .me-orbit-group {
-  transform-origin: 270px 270px;
+  transform-origin: 320px 320px;
   animation: meOrbitSpin 130s linear infinite;
 }
 
