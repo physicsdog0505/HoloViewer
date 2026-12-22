@@ -552,10 +552,10 @@
     }
     const delta = Math.min(1800, Math.round(session.pendingSec));
     if (delta < 3) return;
-    session.pendingSec = 0;
 
     const meta = videoMetaCache.get(session.videoId) || {};
     if (!CHANNEL_ID_RE.test(meta.channel_id || "")) return;
+    session.pendingSec = 0;
 
     const payload = {
       video_id: session.videoId,
