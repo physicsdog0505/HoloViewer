@@ -9,8 +9,11 @@ const state={multi:Array.isArray(stored)?stored.filter(x=>typeof x==='string'&&/
 function node(tag,text,cls){const el=document.createElement(tag);if(text!==undefined)el.textContent=text;if(cls)el.className=cls;return el}
 function message(target,text){const box=$(target);box.replaceChildren(node('div',text,'notice'))}
 function videoId(input){let t=input.trim();if(/^[\w-]{11}$/.test(t))return t;try{const u=new URL(t);if(!['youtube.com','www.youtube.com','m.youtube.com','youtu.be','www.youtu.be'].includes(u.hostname))return null;t=u.hostname.includes('youtu.be')?u.pathname.split('/')[1]:u.pathname==='/watch'?u.searchParams.get('v'):['live','embed','shorts'].includes(u.pathname.split('/')[1])?u.pathname.split('/')[2]:null;return /^[\w-]{11}$/.test(t||'')?t:null}catch{return null}}
+function ytEmbedOrigin(){
+ return (window.HoloUser&&typeof window.HoloUser.getYtEmbedOrigin==='function')?window.HoloUser.getYtEmbedOrigin():'https://www.youtube-nocookie.com';
+}
 function youtubeEmbedUrl(id){
- const url=new URL('https://www.youtube-nocookie.com/embed/'+encodeURIComponent(id));
+ const url=new URL(ytEmbedOrigin()+'/embed/'+encodeURIComponent(id));
  url.searchParams.set('enablejsapi','1');
  // Tie iframe API commands to this Public site; never copy a fixed test origin.
  if(/^https?:$/.test(window.location.protocol))url.searchParams.set('origin',window.location.origin);
@@ -335,7 +338,7 @@ function homeHoverPreviewSupported(){
  return window.matchMedia('(hover:hover) and (pointer:fine)').matches;
 }
 function homeHoverPreviewUrl(id){
- const url=new URL('https://www.youtube-nocookie.com/embed/'+encodeURIComponent(id));
+ const url=new URL(ytEmbedOrigin()+'/embed/'+encodeURIComponent(id));
  url.searchParams.set('autoplay','1');
  url.searchParams.set('mute','1');
  url.searchParams.set('controls','0');
@@ -811,8 +814,11 @@ function homeCard(item,container,{collabMap=homeCollabByVideo,history=false}={})
  const archiveWindow=history?trustedArchiveWindow(item):null;
  if(history&&archiveWindow)historyVodWindows.set(id,{...archiveWindow,scheduledStart:archiveScheduledStart(item,archiveWindow)});
  const href=standaloneViewerUrl([id],{vodWindows:history?historyVodWindows:null,pttMode:history?'video':''});
- const card=node('a',undefined,'client-card stream-card');card.href=href;card.dataset.group=group;card.id='stream-'+id;
+ const card=node('a',undefined,'client-card stream-card');card.href=href;card.dataset.group=group;card.dataset.channelId=String(item.channel_id||'');card.id='stream-'+id;
  applyHomeSupportStyle(card,item);
+ const chId=String(item.channel_id||'');
+ const isFavChannel=Boolean(chId&&window.HoloUser?.isFavoriteChannel?.(chId));
+ if(isFavChannel)card.classList.add('hv-fav-card-highlight');
  const states={live:['LIVE','live'],waiting:['等待中','upcoming'],upcoming:['即將開始','upcoming'],ended:['已結束','ended'],unknown:['狀態待更新','']};
  const status=lifecycleBucket==='unknown'?states.unknown:(states[lifecycle]||states.unknown);
  if(lifecycleBucket!=='unknown'){card.dataset.multiviewId=id;card.setAttribute('aria-selected','false')}
@@ -830,7 +836,11 @@ function homeCard(item,container,{collabMap=homeCollabByVideo,history=false}={})
  card.append(thumb);
  const meta=node('div',undefined,'yt-meta');const ring=node('span',undefined,'channel-avatar-ring');const name=String(item.channel_title||item.channel_name||'頻道資訊待補');
  ring.append(homeAvatarChild(item,name));meta.append(ring);
- const copy=node('div',undefined,'yt-copy');copy.append(node('h3',String(item.title||id),'stream-title'));copy.append(node('div',name,'channel-name'));const viewers=Number(item.concurrent_viewers);if(lifecycleBucket==='live'&&Number.isInteger(viewers)&&viewers>0)copy.append(node('div',new Intl.NumberFormat('zh-TW').format(viewers)+' 人正在觀看','live-viewers'));meta.append(copy);card.append(meta);
+ const copy=node('div',undefined,'yt-copy');copy.append(node('h3',String(item.title||id),'stream-title'));
+ const chNameEl=node('div',name,'channel-name');
+ if(isFavChannel)chNameEl.append(node('span','關注','hv-fav-badge'));
+ copy.append(chNameEl);
+ const viewers=Number(item.concurrent_viewers);if(lifecycleBucket==='live'&&Number.isInteger(viewers)&&viewers>0)copy.append(node('div',new Intl.NumberFormat('zh-TW').format(viewers)+' 人正在觀看','live-viewers'));meta.append(copy);card.append(meta);
  const collab=collabMap.get(id);const collabButton=collabEntry(collab);if(collabButton)card.append(collabButton);
  function toggleCardSelection(){
   if(selectedHomeVideos.has(id))selectedHomeVideos.delete(id);else selectedHomeVideos.add(id);
@@ -855,7 +865,7 @@ function homeCard(item,container,{collabMap=homeCollabByVideo,history=false}={})
   location.href=href;
  });
  card.addEventListener('keydown',event=>{if((event.key==='Enter'||event.key===' ')&&event.target.matches('[data-youtube-href]')){event.preventDefault();event.stopPropagation();window.open(event.target.dataset.youtubeHref,'_blank','noopener,noreferrer')}});
- container.append(card);
+ if(!history&&isFavChannel)container.prepend(card);else container.append(card);
 }
 function homeRail(items){const box=$('live-channel-list');box.replaceChildren();const seen=new Set();
  items.forEach(item=>{const id=item.video_id;if(!/^[A-Za-z0-9_-]{11}$/.test(id||''))return;const key=item.channel_id||item.channel_name||item.channel_title||id;if(seen.has(key))return;seen.add(key);
@@ -2905,7 +2915,7 @@ async function loadCustomHistory(day){
 }
 function sessionMute(iframe,mute){
  if(!iframe?.contentWindow)return;
- iframe.contentWindow.postMessage(JSON.stringify({event:'command',func:mute?'mute':'unMute',args:[]}), 'https://www.youtube-nocookie.com');
+ iframe.contentWindow.postMessage(JSON.stringify({event:'command',func:mute?'mute':'unMute',args:[]}), ytEmbedOrigin());
 }
 const viewing={ids:[],layout:'auto',primary:0,audio:0,ptt:'video'};
 const viewerPttPanel=$('custom-session-ptt-panel');
@@ -2935,7 +2945,7 @@ new MutationObserver(syncWatchImmersive).observe(document.body,{attributes:true,
 function youtubeCommand(iframe,command,args=[]){
  // YouTube documented iframe postMessage player API: no iframe recreation.
  if(!iframe?.contentWindow)return;
- iframe.contentWindow.postMessage(JSON.stringify({event:'command',func:command,args}),'https://www.youtube-nocookie.com');
+ iframe.contentWindow.postMessage(JSON.stringify({event:'command',func:command,args}),ytEmbedOrigin());
 }
 // 4174-style linked play/pause. Player state is accepted only from the
 // specific mounted YouTube iframe; no polling, guessed seek offsets or reloads.
@@ -2968,7 +2978,7 @@ function alignVerifiedFollower(iframe,origin){
 }
 function registerViewerPlayer(iframe){
  if(!iframe?.contentWindow)return;
- iframe.contentWindow.postMessage(JSON.stringify({event:'listening',id:String(iframe.closest('.player-card')?.dataset.index||'0')}),'https://www.youtube-nocookie.com');
+ iframe.contentWindow.postMessage(JSON.stringify({event:'listening',id:String(iframe.closest('.player-card')?.dataset.index||'0')}),ytEmbedOrigin());
 }
 function linkedPlayPause(event){
  if(!$('syncPlayback').checked||!$('custom-session').classList.contains('active'))return;

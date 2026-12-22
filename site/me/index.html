@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>我的觀看儀表板 · HoloDocchi</title>
+<meta name="description" content="查看你在 HoloDocchi 的觀看紀錄、最常看成員佔比、68 人探索星圖、關注成員、收藏影片與 YouTube 同步設定。">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="stylesheet" href="/assets/shared-shell.css">
+<link rel="stylesheet" href="/assets/user-system.css">
+<link rel="stylesheet" href="/assets/me-dashboard.css">
+<script src="/assets/site-theme.js"></script>
+<link rel="stylesheet" href="/assets/site-dark.css">
+<link rel="stylesheet" href="/assets/oshi/oshi-ui-base.css">
+<link rel="stylesheet" href="/assets/oshi/oshi-skins-all-68.css">
+<script src="/assets/oshi/oshi-theme-engine.js"></script>
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/icon-192.png?v=2"><link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png?v=2"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#faf7f3" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#141418" media="(prefers-color-scheme: dark)"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="apple-mobile-web-app-title" content="HoloDocchi"></head>
+<body>
+<div data-oshi-slot="ambient" aria-hidden="true"></div>
+<aside class="client-rail" aria-label="主要功能">
+  <a class="rail-brand" href="/" aria-label="HoloDocchi 首頁"><span class="rail-icon">H</span><span class="rail-label">HoloDocchi</span></a>
+  <nav class="rail-nav">
+    <a href="/"><span class="rail-icon">今</span><span class="rail-label">今日直播</span></a>
+    <a href="/history"><span class="rail-icon">史</span><span class="rail-label">歷史直播</span></a>
+    <a href="/watchalong"><span class="rail-icon">視</span><span class="rail-label">同時視聽</span></a>
+    <a href="/daily/"><span class="rail-icon">報</span><span class="rail-label">Docchi News</span></a>
+    <a href="/oshi/"><span class="rail-icon">推</span><span class="rail-label">推し專區</span></a>
+    <a href="/collab"><span class="rail-icon" aria-hidden="true"></span><span class="rail-label">多人連動</span></a>
+    <a href="/ptt-today/"><span class="rail-icon">PTT</span><span class="rail-label">PTT 今日專串</span></a>
+    <a href="/discuss/"><span class="rail-icon">論</span><span class="rail-label">討論／問題回報</span></a>
+    <a href="/me/" class="active"><span class="rail-icon">我</span><span class="rail-label">我的專區</span></a>
+  </nav>
+</aside>
+
+<header class="client-topbar" data-oshi-slot="shell-topbar">
+  <a class="mobile-top-brand" href="/">HoloDocchi</a>
+  <span class="top-status">我的觀看儀表板</span>
+</header>
+
+<main class="me-main">
+  <div class="me-container">
+    <section class="me-hero card-box">
+      <div class="me-hero-left">
+        <h1>我的觀看儀表板</h1>
+        <p id="meModeBanner" class="me-subtitle">載入帳號狀態中…</p>
+      </div>
+      <div id="meAuthActions" class="me-hero-actions"></div>
+    </section>
+
+    <section class="me-kpi-section">
+      <div class="me-section-head">
+        <div>
+          <h2>觀看總覽</h2>
+          <p id="meRangeHint" class="me-range-hint">目前統計範圍：全站累計全部（下方所有圖表與成員佔比皆同步連動）</p>
+        </div>
+        <div class="me-filter-bar">
+          <div id="meRangeTabs" class="me-range-tabs" role="tablist" aria-label="統計時間範圍">
+            <button type="button" data-range="all" class="active" role="tab" aria-selected="true">全部</button>
+            <button type="button" data-range="30d" role="tab" aria-selected="false">近 30 天</button>
+            <button type="button" data-range="7d" role="tab" aria-selected="false">近 7 天</button>
+          </div>
+          <select id="meYearSelect" class="me-select" aria-label="依年份篩選">
+            <option value="">依年份…</option>
+          </select>
+          <select id="meMonthSelect" class="me-select" aria-label="依月份篩選" disabled>
+            <option value="">請先選年份</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="me-kpi-grid">
+        <div class="me-kpi-card card-box">
+          <div id="kpiHoursLabel" class="me-kpi-label">累計總觀看時長（全部）</div>
+          <div id="kpiHours" class="me-kpi-value">0 分鐘</div>
+        </div>
+        <div class="me-kpi-card card-box">
+          <div class="me-kpi-label">區間觀看影片</div>
+          <div id="kpiVideos" class="me-kpi-value">0 支</div>
+        </div>
+        <div class="me-kpi-card card-box">
+          <div class="me-kpi-label">Hololive 探索進度</div>
+          <div id="kpiExplored" class="me-kpi-value">0 / 68</div>
+          <div class="me-progress-track"><div id="kpiExploredBar" class="me-progress-fill"></div></div>
+        </div>
+        <div class="me-kpi-card card-box">
+          <div class="me-kpi-label">關注成員 / 收藏影片</div>
+          <div id="kpiFavorites" class="me-kpi-value">0 位 / 0 支</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="card-box me-panel">
+      <div class="me-panel-head-row">
+        <h2 id="meTrendHeading">近期每日觀看時長趨勢</h2>
+        <button id="meTrendClearFilter" class="me-secondary-btn" type="button" hidden>× 顯示全體趨勢</button>
+      </div>
+      <div id="meDailyChart" class="me-daily-chart" aria-label="每日觀看時長趨勢圖"></div>
+    </section>
+
+    <div class="me-two-col">
+      <section class="card-box me-panel">
+        <h2>Hololive 68 人探索星圖（引力氣泡圖）</h2>
+        <p class="me-panel-note">越常看的成員泡泡越大、離中心越近，以頭像＋應援色點亮；外圈灰點為尚未探索的成員。點擊任意圓點可查看資訊或直接關注。</p>
+        <div class="me-constellation-wrap">
+          <div id="meConstellation" class="me-constellation" aria-label="Hololive 成員探索引力星圖"></div>
+          <div id="meBubbleInspector" class="me-bubble-inspector">
+            點選星圖中的任意成員泡泡，查看觀看佔比或直接加入關注。
+          </div>
+        </div>
+      </section>
+
+      <section class="card-box me-panel">
+        <h2>最常看成員與觀看佔比</h2>
+        <p id="meRankNote" class="me-panel-note">佔比會隨上方時間範圍（全部／近 30 天／近 7 天／指定年月）同步重新計算。</p>
+        <div id="meChannelRank" class="me-rank-list"></div>
+      </section>
+    </div>
+
+    <div class="me-two-col">
+      <section class="card-box me-panel">
+        <div class="me-panel-head-row">
+          <h2>我的關注成員（人）</h2>
+          <button id="meTogglePickerBtn" class="me-secondary-btn" type="button">+ 瀏覽全部 68 位成員</button>
+        </div>
+        <p class="me-panel-note">關注成員後，她在首頁開播會優先置頂並以應援色高亮（絕不隱藏其他成員）。</p>
+        <div id="meMemberPicker" class="me-picker" hidden>
+          <input id="meMemberSearch" class="me-search-input" type="search" placeholder="搜尋成員名稱（例：百鬼、蘿蔔子、Pekora、486）" autocomplete="off">
+          <div id="meMemberGrid" class="me-picker-grid"></div>
+        </div>
+        <div id="meFavList" class="me-fav-list"></div>
+      </section>
+
+      <section class="card-box me-panel">
+        <h2>我的收藏影片（稍後觀看）</h2>
+        <p class="me-panel-note">收藏的是「單支影片」（與關注成員分開），方便隨時回來補檔。</p>
+        <div id="meFavVideoList" class="me-fav-list"></div>
+      </section>
+    </div>
+
+    <section class="card-box me-panel">
+      <h2>最近觀看紀錄（點擊標題可接續播放）</h2>
+      <div id="meRecentList" class="me-recent-list"></div>
+    </section>
+
+    <section class="me-oshi-kit card-box" aria-labelledby="meOshiKitHeading">
+      <div class="me-panel-head-row">
+        <h2 id="meOshiKitHeading">我的主推＆多服裝應援設定（Oshi UI Kit v2.0）</h2>
+        <a class="me-secondary-btn" href="/oshi/">前往 68 人試穿牆 →</a>
+      </div>
+      <p class="me-panel-note">最多可選 5 位主推、為每位個別挑選正／副服裝風格，並切換複數主推呈現模式（免登入立即套用全站）。</p>
+      <div id="meOshiModeRow" class="me-oshi-mode-row" role="group" aria-label="複數主推模式"></div>
+      <div id="meOshiSelectedList" class="me-oshi-selected-list"></div>
+      <div class="me-oshi-add-row">
+        <input id="meOshiAddSearch" class="me-search-input" type="search" placeholder="搜尋 68 位成員加入主推（最多 5 位）" autocomplete="off">
+        <div id="meOshiAddChips" class="me-picker-grid"></div>
+      </div>
+    </section>
+
+    <section class="me-settings card-box" aria-labelledby="meSettingsHeading">
+      <h2 id="meSettingsHeading">隱私與播放器同步設定</h2>
+      <div class="me-setting-list">
+        <div class="me-setting-row">
+          <div class="me-setting-info">
+            <div class="me-setting-title">同步觀看紀錄到 YouTube 主帳號（標準嵌入模式）</div>
+            <div id="meSyncHint" class="me-setting-desc">
+              預設關閉（使用 youtube-nocookie 隱私模式，不傳送資料至 YouTube）。登入 Google 後可手動開啟，開啟後需當前瀏覽器已登入 YouTube 且未攔截第三方 Cookie（Safari / 無痕模式可能不生效）。
+            </div>
+          </div>
+          <label class="me-switch">
+            <input id="meSyncToggle" type="checkbox" disabled>
+            <span class="me-switch-slider" aria-hidden="true"></span>
+          </label>
+        </div>
+
+        <div class="me-setting-row">
+          <div class="me-setting-info">
+            <div class="me-setting-title">暫停站內觀看紀錄</div>
+            <div class="me-setting-desc">開啟後將不再累計新的站內觀看時長與影片紀錄。</div>
+          </div>
+          <label class="me-switch">
+            <input id="mePauseToggle" type="checkbox" disabled>
+            <span class="me-switch-slider" aria-hidden="true"></span>
+          </label>
+        </div>
+      </div>
+      <div class="me-setting-footer">
+        <span id="meSettingStatus" class="me-status-text" aria-live="polite"></span>
+        <button id="meClearAllBtn" class="me-danger-btn" type="button">清空站內觀看紀錄</button>
+      </div>
+    </section>
+  </div>
+</main>
+
+<script src="/assets/config.js"></script>
+<script src="/assets/user-system.js"></script>
+<script src="/assets/me-dashboard.js"></script>
+</body>
+</html>

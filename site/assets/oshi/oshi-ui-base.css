@@ -1,0 +1,252 @@
+/* ==========================================================================
+   HoloDocchi Oshi UI Kit — Layout-Agnostic Shared Component Base (v2.0)
+   Design Goals:
+   1. Zero Layout Coupling: Styles bind ONLY to opt-in [data-oshi-slot="*"]
+      primitives and CSS custom properties. Main-site DOM restructuring,
+      adding/removing features, or changing grid columns NEVER requires
+      re-pulling or rewriting member themes.
+   2. Multi-Variant Ready: Supports [data-oshi-variant="default|<outfit_id>"]
+      per member so multiple outfits/moods coexist cleanly.
+   3. Multi-Oshi Ready (All 3 Modes Supported Simultaneously):
+      - Mode A (Layered / Scoped): <html data-oshi="A"> sets global shell while
+        any container/card/pill can carry [data-oshi-scope="B"] independently.
+      - Mode B (Dual/Multi Blend): <html data-oshi-mode="blend"> blends
+        --oshi-blend-1 and --oshi-blend-2 across topbar rails, ambient glows,
+        and penlight rings.
+      - Mode C (Live Dynamic Takeover): JS swaps <html data-oshi="<live_key>">
+        based on live status while keeping all Oshis in [data-oshi-slot="tray"].
+   ========================================================================== */
+
+:root {
+  /* Core Neutral Fallbacks (when data-oshi="none") */
+  --oshi-primary: var(--brand-main, #a65788);
+  --oshi-secondary: var(--accent, #6faec9);
+  --oshi-tertiary: #b8925a;
+  --oshi-surface-tint: transparent;
+  --oshi-border-tint: var(--line, #e6e1da);
+  --oshi-glow: rgba(166, 87, 136, 0.16);
+  --oshi-heading-font: Inter, "Noto Sans TC", "PingFang TC", system-ui, sans-serif;
+  --oshi-mono-font: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Multi-Oshi Blend Channels (override via inline style when 2+ Oshis selected) */
+  --oshi-blend-1: var(--oshi-primary);
+  --oshi-blend-2: var(--oshi-secondary);
+  --oshi-blend-gradient: linear-gradient(135deg, var(--oshi-blend-1) 0%, var(--oshi-blend-2) 100%);
+
+  /* Decorative Slot Hooks (populated by each member's skin.css) */
+  --oshi-pattern-image: none;
+  --oshi-pattern-size: 64px 64px;
+  --oshi-pattern-opacity: 0.05;
+  --oshi-topbar-trim: linear-gradient(90deg, var(--oshi-primary), var(--oshi-secondary));
+  --oshi-card-inset-shadow: none;
+  --oshi-card-corner-bg: none;
+  --oshi-card-corner-pos: 6px 6px;
+  --oshi-card-corner-size: 10px 10px;
+}
+
+/* --------------------------------------------------------------------------
+   1. Universal Icon / Mascot Slot ([data-oshi-slot="icon"])
+      Works identically for 01-31 2D Pixel Mascot SVGs & 32-68 Geometric Crests
+   -------------------------------------------------------------------------- */
+[data-oshi-slot="icon"] {
+  display: inline-grid;
+  place-items: center;
+  vertical-align: middle;
+  line-height: 0;
+  flex-shrink: 0;
+  user-select: none;
+}
+[data-oshi-slot="icon"] svg,
+[data-oshi-slot="icon"] img {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+[data-oshi-slot="icon"][data-icon-kind="pixel"] svg,
+[data-oshi-slot="icon"][data-icon-kind="pixel"] img {
+  shape-rendering: crispEdges;
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+}
+[data-icon-size="16"] { width: 16px; height: 16px; }
+[data-icon-size="20"] { width: 20px; height: 20px; }
+[data-icon-size="24"] { width: 24px; height: 24px; }
+[data-icon-size="28"] { width: 28px; height: 28px; }
+[data-icon-size="36"] { width: 36px; height: 36px; }
+[data-icon-size="44"] { width: 44px; height: 44px; }
+[data-icon-size="48"] { width: 48px; height: 48px; }
+[data-icon-size="48-wide"] { width: 60px; height: 48px; }
+
+/* --------------------------------------------------------------------------
+   2. Non-Intrusive Ambient Layer ([data-oshi-slot="ambient"])
+      Always pointer-events: none and fixed/absolute; zero impact on layout flow
+   -------------------------------------------------------------------------- */
+[data-oshi-slot="ambient"] {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  overflow: hidden;
+  transition: opacity 0.25s ease;
+}
+:root[data-oshi="none"] [data-oshi-slot="ambient"] {
+  opacity: 0;
+}
+[data-oshi-slot="ambient"]::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(circle at 10% 14%, color-mix(in srgb, var(--oshi-blend-1) 11%, transparent) 0%, transparent 42%),
+    radial-gradient(circle at 88% 82%, color-mix(in srgb, var(--oshi-blend-2) 12%, transparent) 0%, transparent 44%);
+}
+[data-oshi-slot="ambient"]::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: var(--oshi-pattern-image);
+  background-size: var(--oshi-pattern-size);
+  opacity: var(--oshi-pattern-opacity);
+}
+
+/* --------------------------------------------------------------------------
+   3. Portable Card / Container Frame ([data-oshi-slot="frame"])
+      Attach to ANY card (stream, clip, schedule, music, dashboard KPI).
+      Uses inset box-shadow & background-image reticles -> 0px box-model shift!
+   -------------------------------------------------------------------------- */
+[data-oshi-slot="frame"] {
+  position: relative;
+  border-color: color-mix(in srgb, var(--oshi-primary) 22%, var(--line, #e6e1da));
+  box-shadow: var(--oshi-card-inset-shadow);
+  background-image: var(--oshi-card-corner-bg);
+  background-position: var(--oshi-card-corner-pos);
+  background-size: var(--oshi-card-corner-size);
+  background-repeat: no-repeat;
+  transition: border-color 0.16s ease, box-shadow 0.16s ease, background-color 0.16s ease;
+}
+[data-oshi-slot="frame"][data-oshi-spotlight="true"] {
+  border-color: var(--oshi-primary) !important;
+  background-color: color-mix(in srgb, var(--oshi-primary) 6%, var(--surface, #fffdfa)) !important;
+  box-shadow:
+    var(--oshi-card-inset-shadow),
+    0 0 0 1.5px color-mix(in srgb, var(--oshi-secondary) 62%, transparent),
+    0 10px 26px var(--oshi-glow);
+}
+:root[data-oshi-mode="blend"] [data-oshi-slot="frame"][data-oshi-spotlight="true"] {
+  box-shadow:
+    0 0 0 2px color-mix(in srgb, var(--oshi-blend-1) 65%, var(--oshi-blend-2)),
+    0 10px 28px color-mix(in srgb, var(--oshi-blend-2) 24%, transparent);
+}
+
+/* --------------------------------------------------------------------------
+   4. Composable Oshi Status HUD ([data-oshi-slot="hud"])
+      Supports 3 layout densities:
+      - data-hud-density="bar"  (Header horizontal bar)
+      - data-hud-density="pill" (Compact stackable pill for Multi-Oshi trays)
+      - data-hud-density="card" (Sidebar / dashboard standalone widget card)
+   -------------------------------------------------------------------------- */
+[data-oshi-slot="hud"] {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  border-radius: 16px;
+  border: 1px solid color-mix(in srgb, var(--oshi-primary) 38%, var(--line, #e6e1da));
+  background: linear-gradient(
+    132deg,
+    color-mix(in srgb, var(--oshi-primary) 8%, var(--surface, #fffdfa)) 0%,
+    color-mix(in srgb, var(--oshi-secondary) 10%, var(--surface, #fffdfa)) 100%
+  );
+  box-shadow: var(--oshi-card-inset-shadow), 0 8px 22px var(--oshi-glow);
+  padding: 8px 14px 8px 10px;
+  min-width: 0;
+}
+[data-oshi-slot="hud"][data-hud-density="pill"] {
+  display: inline-flex;
+  border-radius: 999px;
+  padding: 5px 12px 5px 7px;
+  gap: 8px;
+  box-shadow: 0 3px 10px var(--oshi-glow);
+}
+[data-oshi-slot="hud"][data-hud-density="card"] {
+  flex-direction: column;
+  align-items: stretch;
+  padding: 16px;
+  gap: 12px;
+}
+
+/* Multi-Oshi Tray ([data-oshi-slot="multi-tray"]) */
+[data-oshi-slot="multi-tray"] {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+/* --------------------------------------------------------------------------
+   5. Universal Section Heading, Divider, Pill & Callout Primitives
+   -------------------------------------------------------------------------- */
+[data-oshi-slot="heading"] {
+  font-family: var(--oshi-heading-font);
+}
+[data-oshi-slot="divider"] {
+  height: 2px;
+  width: 100%;
+  border: 0;
+  background: var(--oshi-topbar-trim);
+  opacity: 0.75;
+}
+:root[data-oshi-mode="blend"] [data-oshi-slot="divider"],
+:root[data-oshi-mode="blend"] [data-oshi-slot="shell-topbar"]::after {
+  background: linear-gradient(90deg, var(--oshi-blend-1) 0%, var(--oshi-blend-2) 100%) !important;
+}
+[data-oshi-slot="pill"] {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 11px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 750;
+  border: 1px solid color-mix(in srgb, var(--oshi-primary) 36%, var(--line, #e6e1da));
+  background: color-mix(in srgb, var(--oshi-primary) 10%, var(--surface, #fffdfa));
+  color: var(--text);
+}
+[data-oshi-slot="pill"][data-pill-active="true"] {
+  background: linear-gradient(135deg, var(--oshi-primary), color-mix(in srgb, var(--oshi-secondary) 45%, var(--oshi-primary)));
+  color: #ffffff;
+  border-color: var(--oshi-secondary);
+}
+[data-oshi-slot="callout"] {
+  border-radius: 14px;
+  padding: 10px 15px;
+  border: 1px solid color-mix(in srgb, var(--oshi-secondary) 45%, var(--line, #e6e1da));
+  border-left: 4px solid var(--oshi-primary);
+  background: linear-gradient(
+    90deg,
+    color-mix(in srgb, var(--oshi-primary) 8%, var(--surface, #fffdfa)),
+    color-mix(in srgb, var(--oshi-secondary) 8%, var(--surface, #fffdfa))
+  );
+}
+
+/* --------------------------------------------------------------------------
+   2b. Topbar Trim Rail ([data-oshi-slot="shell-topbar"])
+       Zero-shift bottom accent rail for .client-topbar or any header bar
+   -------------------------------------------------------------------------- */
+[data-oshi-slot="shell-topbar"] {
+  position: relative;
+}
+[data-oshi-slot="shell-topbar"]::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 3px;
+  background: var(--oshi-topbar-trim);
+  opacity: 0.92;
+  pointer-events: none;
+  transition: opacity 0.2s ease;
+}
+:root[data-oshi="none"] [data-oshi-slot="shell-topbar"]::after {
+  opacity: 0;
+}

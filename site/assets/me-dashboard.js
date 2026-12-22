@@ -1,0 +1,1309 @@
+/* HoloViewer Watch Dashboard (/me/) Controller
+ * - Safe DOM/SVG construction only, strictly CSP-compliant.
+ * - Supports all/30d/7d/year/month synced filtering, 68-member radial exploration constellation,
+ *   full 68-member follow picker, and separate video bookmarks (Watch Later).
+ */
+(function (global) {
+  "use strict";
+
+  const SVG_NS = "http://www.w3.org/2000/svg";
+  const SITE_LAUNCH_YEAR = 2026; // Years prior to site launch have no watch records and render disabled
+  const DEMO_SEEDED_KEY = "hv_local_demo_seeded_v2";
+  let currentRange = "all"; // all | 30d | 7d | year | month
+  let selectedYear = "";
+  let selectedMonth = "";
+  const selectedChannelIds = new Set(); // multi-select member overlay for trend chart & recent list
+  let memberDirectory = []; // [{ channel_id, name, accent, searchText }]
+  let memberById = new Map();
+  let cachedCloudData = null; // single-fetch cache for instant zero-API filtering
+
+  const $ = (id) => document.getElementById(id);
+
+  function isLocalPreviewHost() {
+    return global.location.hostname === "127.0.0.1" || global.location.hostname === "localhost";
+  }
+
+  function el(tag, cls, text) {
+    const node = document.createElement(tag);
+    if (cls) node.className = cls;
+    if (text !== undefined) node.textContent = text;
+    return node;
+  }
+
+  function svgEl(tag, attrs) {
+    const node = document.createElementNS(SVG_NS, tag);
+    for (const [k, v] of Object.entries(attrs || {})) {
+      node.setAttribute(k, String(v));
+    }
+    return node;
+  }
+
+  function formatDuration(sec) {
+    const s = Math.max(0, Math.round(Number(sec) || 0));
+    const h = Math.floor(s / 3600);
+    const m = Math.floor((s % 3600) / 60);
+    if (h > 0) return `${h} 小時 ${m} 分鐘`;
+    if (m > 0) return `${m} 分鐘`;
+    return `${s} 秒`;
+  }
+
+  function formatShortDuration(sec) {
+    const s = Math.max(0, Math.round(Number(sec) || 0));
+    const h = s / 3600;
+    if (h >= 1) return `${Math.round(h * 10) / 10}h`;
+    const m = Math.round(s / 60);
+    return m > 0 ? `${m}m` : "0";
+  }
+
+  function formatPosition(sec) {
+    const s = Math.max(0, Math.round(Number(sec) || 0));
+    const h = Math.floor(s / 3600);
+    const m = Math.floor((s % 3600) / 60);
+    const r = s % 60;
+    const mm = String(m).padStart(2, "0");
+    const ss = String(r).padStart(2, "0");
+    return h > 0 ? `${h}:${mm}:${ss}` : `${mm}:${ss}`;
+  }
+
+  function formatDate(unixSec) {
+    if (!unixSec) return "";
+    const d = new Date(Number(unixSec) * 1000);
+    if (!Number.isFinite(d.getTime())) return "";
+    const y = d.getFullYear();
+    const m = String(d.getMonth() + 1).padStart(2, "0");
+    const day = String(d.getDate()).padStart(2, "0");
+    return `${y}-${m}-${day}`;
+  }
+
+  function rangeDisplayLabel() {
+    if (currentRange === "7d") return "近 7 天";
+    if (currentRange === "30d") return "近 30 天";
+    if (currentRange === "year" && selectedYear) return `${selectedYear} 年`;
+    if (currentRange === "month" && selectedMonth) return `${selectedMonth}`;
+    return "全站累計全部";
+  }
+
+  async function loadMemberDirectory() {
+    if (memberDirectory.length > 0) return;
+    const accents = new Map();
+    const names = new Map();
+    const avatars = new Map();
+    try {
+      const [profRes, aliasRes] = await Promise.all([
+        fetch("/data/channels/profiles.v1.json"),
+        fetch("/data/search/member-aliases.v1.json"),
+      ]);
+      if (profRes.ok) {
+        const prof = await profRes.json();
+        const rows = Array.isArray(prof) ? prof : prof.channels || prof.profiles || Object.values(prof.by_channel || {});
+        for (const r of rows || []) {
+          const cid = String(r?.channel_id || "");
+          if (!cid) continue;
+          if (r.member_accent) accents.set(cid, String(r.member_accent));
+          if (r.channel_name || r.display_name) names.set(cid, String(r.display_name || r.channel_name));
+          if (r.avatar_url) avatars.set(cid, String(r.avatar_url));
+        }
+      }
+      if (aliasRes.ok) {
+        const aliasData = await aliasRes.json();
+        for (const m of aliasData.members || []) {
+          const cid = String(m.channel_id || "");
+          if (!cid || memberById.has(cid)) continue;
+          const allAliases = (m.aliases || []).filter((a) => a.enabled !== false).map((a) => String(a.value || ""));
+          const entry = {
+            channel_id: cid,
+            name: m.canonical_name || names.get(cid) || cid,
+            accent: accents.get(cid) || "#5b8def",
+            avatar_url: avatars.get(cid) || "",
+            searchText: `${m.canonical_name || ""} ${names.get(cid) || ""} ${allAliases.join(" ")}`.toLowerCase(),
+          };
+          memberDirectory.push(entry);
+          memberById.set(cid, entry);
+        }
+      }
+    } catch {
+      // Graceful fallback
+    }
+  }
+
+  function populateYearMonthSelectors() {
+    const yearSel = $("meYearSelect");
+    const monthSel = $("meMonthSelect");
+    const curY = new Date().getFullYear();
+
+    yearSel.replaceChildren(el("option", "", "依年份…"));
+    yearSel.options[0].value = "";
+    for (let y = curY; y >= curY - 4; y--) {
+      const preLaunch = y < SITE_LAUNCH_YEAR;
+      const opt = el("option", "", preLaunch ? `${y} 年（建站前無資料）` : `${y} 年`);
+      opt.value = String(y);
+      if (preLaunch) opt.disabled = true;
+      yearSel.appendChild(opt);
+    }
+
+    resetMonthSelector(false);
+  }
+
+  function resetMonthSelector(enabled) {
+    const monthSel = $("meMonthSelect");
+    monthSel.replaceChildren();
+    if (!enabled) {
+      const placeholder = el("option", "", "請先選年份");
+      placeholder.value = "";
+      monthSel.appendChild(placeholder);
+      monthSel.disabled = true;
+      return;
+    }
+    const allOpt = el("option", "", "全年（1–12月）");
+    allOpt.value = "";
+    monthSel.appendChild(allOpt);
+    for (let m = 1; m <= 12; m++) {
+      const mm = String(m).padStart(2, "0");
+      const opt = el("option", "", `${m} 月`);
+      opt.value = mm;
+      monthSel.appendChild(opt);
+    }
+    monthSel.disabled = false;
+  }
+
+  function seedLocalPreviewData(force) {
+    if (!isLocalPreviewHost()) return false;
+    try {
+      const existing = global.HoloUser ? global.HoloUser.getAnonWatchHistory() : [];
+      if (!force && (existing.length > 0 || global.localStorage.getItem(DEMO_SEEDED_KEY) === "1")) {
+        return false;
+      }
+      const now = Math.floor(Date.now() / 1000);
+      const day = 86400;
+      const samples = [
+        { video_id: "YD37OQtILAQ", channel_id: "UC7fk0CB07ly8oSl0aqKkqFg", channel_name: "百鬼あやめ", video_title: "【#ホロ年末CUP2026】大会本番！！！目指せ優勝！！！！【百鬼あやめ/ホロライブ】", watch_seconds: 6420, last_position: 1845, last_watched_at: now - 900 },
+        { video_id: "Dv5fgdBYCMU", channel_id: "UC7fk0CB07ly8oSl0aqKkqFg", channel_name: "百鬼あやめ", video_title: "【#ホロ年末CUP2026】大会前最後の合同練習会！！【百鬼あやめ/ホロライブ】", watch_seconds: 4100, last_position: 920, last_watched_at: now - day },
+        { video_id: "INEwkXtZDo0", channel_id: "UCDqI2jOz0weumE8s7paEk6g", channel_name: "ロボ子さん", video_title: "【雑談】ロボ子さんの深夜まったり雑談回", watch_seconds: 5100, last_position: 1200, last_watched_at: now - 2 * day },
+        { video_id: "IQL8IuJL3gQ", channel_id: "UCvzGlP9oQwU--Y0r9id_jnA", channel_name: "大空スバル", video_title: "【朝活】おはすば！今週の振り返り雑談", watch_seconds: 3300, last_position: 610, last_watched_at: now - 3 * day },
+        { video_id: "PF_SyyzvJKY", channel_id: "UC1DCedRgGHBdm81E1llLhOQ", channel_name: "兎田ぺこら", video_title: "【ゲーム】ぺこらの長時間耐久配信ぺこ！", watch_seconds: 2700, last_position: 430, last_watched_at: now - 5 * day },
+        { video_id: "dwm5mJyGS9o", channel_id: "UCdn5BQ06XqgXoAxIhbqw5Rg", channel_name: "白上フブキ", video_title: "【歌枠】ふぶきのお昼まったり歌枠！", watch_seconds: 1950, last_position: 520, last_watched_at: now - 9 * day },
+        { video_id: "FqkB5iLK5MQ", channel_id: "UC5CwaMl1eIgY8h02uZw7u8A", channel_name: "星街すいせい", video_title: "【歌枠】すいちゃんの新曲振り返りミニライブ", watch_seconds: 1620, last_position: 310, last_watched_at: now - 14 * day },
+        { video_id: "0pht6KJC_Jw", channel_id: "UCp-5t9SrOQwXMU7iIjQfARg", channel_name: "大神ミオ", video_title: "【朝ミオ】月曜の朝はミオと一緒に！", watch_seconds: 1280, last_position: 240, last_watched_at: now - 35 * day },
+      ];
+      global.localStorage.setItem("hv_anon_watch_v1", JSON.stringify(samples));
+      global.localStorage.setItem("hv_anon_favs_v1", JSON.stringify(["UC7fk0CB07ly8oSl0aqKkqFg", "UCDqI2jOz0weumE8s7paEk6g"]));
+      global.localStorage.setItem("hv_anon_fav_videos_v1", JSON.stringify(["YD37OQtILAQ", "INEwkXtZDo0"]));
+      global.localStorage.setItem(DEMO_SEEDED_KEY, "1");
+      return true;
+    } catch {
+      return false;
+    }
+  }
+
+  function buildLocalDashboard() {
+    const items = global.HoloUser ? global.HoloUser.getAnonWatchHistory() : [];
+    const now = Math.floor(Date.now() / 1000);
+    const filtered = items.filter((it) => {
+      const ts = Number(it.last_watched_at || 0);
+      if (currentRange === "7d") return ts >= now - 7 * 86400;
+      if (currentRange === "30d") return ts >= now - 30 * 86400;
+      if (currentRange === "year" && selectedYear) return formatDate(ts).startsWith(`${selectedYear}-`);
+      if (currentRange === "month" && selectedMonth) return formatDate(ts).startsWith(selectedMonth);
+      return true;
+    });
+
+    const byCh = new Map();
+    const byDayTotal = new Map();
+    const byDayByCh = new Map(); // cid -> Map(date -> sec)
+    let totalSec = 0;
+    for (const it of filtered) {
+      const cid = it.channel_id;
+      const sec = Math.max(0, Number(it.watch_seconds || 0));
+      totalSec += sec;
+      const prev = byCh.get(cid) || {
+        channel_id: cid,
+        channel_name: it.channel_name || memberById.get(cid)?.name || cid,
+        watch_seconds: 0,
+        video_count: 0,
+        last_watched_at: 0,
+      };
+      prev.watch_seconds += sec;
+      prev.video_count += 1;
+      prev.last_watched_at = Math.max(prev.last_watched_at, Number(it.last_watched_at || 0));
+      if (it.channel_name) prev.channel_name = it.channel_name;
+      byCh.set(cid, prev);
+
+      const dStr = formatDate(it.last_watched_at);
+      if (dStr) {
+        byDayTotal.set(dStr, (byDayTotal.get(dStr) || 0) + sec);
+        if (selectedChannelIds.has(cid)) {
+          let chMap = byDayByCh.get(cid);
+          if (!chMap) {
+            chMap = new Map();
+            byDayByCh.set(cid, chMap);
+          }
+          chMap.set(dStr, (chMap.get(dStr) || 0) + sec);
+        }
+      }
+    }
+
+    const channels = Array.from(byCh.values())
+      .sort((a, b) => b.watch_seconds - a.watch_seconds)
+      .map((c) => ({
+        ...c,
+        percentage: totalSec > 0 ? Math.round((c.watch_seconds / totalSec) * 1000) / 10 : 0,
+      }));
+
+    const daily = Array.from(byDayTotal.entries())
+      .sort((a, b) => a[0].localeCompare(b[0]))
+      .map(([stat_date, watch_seconds]) => ({ stat_date, watch_seconds }));
+
+    const daily_by_channel = {};
+    for (const [cid, chMap] of byDayByCh.entries()) {
+      daily_by_channel[cid] = Array.from(chMap.entries())
+        .sort((a, b) => a[0].localeCompare(b[0]))
+        .map(([stat_date, watch_seconds]) => ({ stat_date, watch_seconds }));
+    }
+
+    const state = global.HoloUser ? global.HoloUser.getState() : { favorites: new Set(), favoriteVideos: new Set() };
+    const favorites = [
+      ...Array.from(state.favorites || []).map((cid) => ({ target_type: "channel", target_id: cid })),
+      ...Array.from(state.favoriteVideos || []).map((vid) => ({ target_type: "video", target_id: vid })),
+    ];
+
+    const recentFiltered = selectedChannelIds.size > 0
+      ? items.filter((it) => selectedChannelIds.has(it.channel_id))
+      : items;
+
+    return {
+      summary: {
+        total_seconds: totalSec,
+        total_videos: filtered.length,
+        total_channels: channels.length,
+      },
+      channels,
+      daily,
+      daily_by_channel,
+      recent: recentFiltered.slice(0, 50),
+      favorites,
+    };
+  }
+
+  function renderBubbleInspector(memberInfo, stat, state) {
+    const box = $("meBubbleInspector");
+    box.replaceChildren();
+    const left = el("div");
+    const statusText = stat
+      ? `${memberInfo.name} · ${stat.percentage}%（${formatDuration(stat.watch_seconds)}）`
+      : `${memberInfo.name} · 尚未探索（去首頁或歷史直播點開她的影片就能點亮這顆星！）`;
+    left.appendChild(el("strong", "", statusText));
+    box.appendChild(left);
+
+    const isFav = state.favorites.has(memberInfo.channel_id);
+    const btn = el("button", "me-follow-btn", isFav ? "✓ 已關注成員" : "+ 關注成員");
+    btn.type = "button";
+    btn.setAttribute("aria-pressed", String(isFav));
+    btn.addEventListener("click", async () => {
+      await global.HoloUser.toggleFavoriteChannel(memberInfo.channel_id);
+      loadDashboard();
+    });
+    box.appendChild(btn);
+  }
+
+  function renderConstellation(channels, state) {
+    const container = $("meConstellation");
+    container.replaceChildren();
+    const size = 420;
+    const cx = size / 2;
+    const cy = size / 2;
+    const svg = svgEl("svg", { viewBox: `0 0 ${size} ${size}`, role: "img", "aria-label": "Hololive 成員探索星圖" });
+
+    // Concentric orbit guide rings
+    for (const r of [68, 128, 184]) {
+      svg.appendChild(svgEl("circle", {
+        cx, cy, r,
+        fill: "none",
+        stroke: "currentColor",
+        "stroke-opacity": "0.14",
+        "stroke-dasharray": r === 184 ? "3 5" : "none",
+      }));
+    }
+
+    const statByCh = new Map(channels.map((c) => [c.channel_id, c]));
+    const maxSec = Math.max(1, ...channels.map((c) => Number(c.watch_seconds || 0)));
+
+    // Build full list of members (from directory, plus any watched channel not in directory)
+    const roster = [...memberDirectory];
+    for (const c of channels) {
+      if (!memberById.has(c.channel_id)) {
+        roster.push({ channel_id: c.channel_id, name: c.channel_name || c.channel_id, accent: "#5b8def" });
+      }
+    }
+
+    const watched = roster
+      .filter((m) => statByCh.has(m.channel_id))
+      .sort((a, b) => Number(statByCh.get(b.channel_id).watch_seconds) - Number(statByCh.get(a.channel_id).watch_seconds));
+    const unwatched = roster.filter((m) => !statByCh.has(m.channel_id));
+
+    // Place unwatched members cleanly on outer orbit (r = 184)
+    unwatched.forEach((m, i) => {
+      const angle = (i / Math.max(1, unwatched.length)) * Math.PI * 2 - Math.PI / 2;
+      const x = cx + Math.cos(angle) * 184;
+      const y = cy + Math.sin(angle) * 184;
+      const g = svgEl("g", { class: "bubble-node" });
+      g.appendChild(svgEl("circle", {
+        cx: x.toFixed(1),
+        cy: y.toFixed(1),
+        r: state.favorites.has(m.channel_id) ? 6.5 : 4.5,
+        fill: state.favorites.has(m.channel_id) ? m.accent : "currentColor",
+        "fill-opacity": state.favorites.has(m.channel_id) ? "0.75" : "0.22",
+      }));
+      const title = svgEl("title");
+      title.textContent = `${m.name}（尚未探索）`;
+      g.appendChild(title);
+      g.addEventListener("click", () => renderBubbleInspector(m, null, state));
+      svg.appendChild(g);
+    });
+
+    // Place watched members using golden-angle gravity spiral (more watched = larger & closer to center)
+    const defs = svgEl("defs");
+    svg.appendChild(defs);
+    const goldenAngle = 2.399963229728653;
+    watched.forEach((m, i) => {
+      const st = statByCh.get(m.channel_id);
+      const ratio = Math.sqrt(Number(st.watch_seconds || 0) / maxSec);
+      const radius = 14 + ratio * 22; // 14px .. 36px
+      const dist = i === 0 ? 0 : Math.min(146, 48 + (1 - ratio) * 86 + (i % 3) * 10);
+      const angle = i * goldenAngle;
+      const x = cx + Math.cos(angle) * dist;
+      const y = cy + Math.sin(angle) * dist;
+
+      const g = svgEl("g", { class: "bubble-node" });
+      // Base accent color circle
+      g.appendChild(svgEl("circle", {
+        cx: x.toFixed(1),
+        cy: y.toFixed(1),
+        r: radius.toFixed(1),
+        fill: m.accent || "#5b8def",
+        "fill-opacity": "0.92",
+      }));
+
+      // Clipped member avatar blended at subtle opacity over accent color
+      if (m.avatar_url) {
+        const clipId = `hv-bclip-${i}`;
+        const clip = svgEl("clipPath", { id: clipId });
+        clip.appendChild(svgEl("circle", { cx: x.toFixed(1), cy: y.toFixed(1), r: radius.toFixed(1) }));
+        defs.appendChild(clip);
+
+        const img = svgEl("image", {
+          href: m.avatar_url,
+          x: (x - radius).toFixed(1),
+          y: (y - radius).toFixed(1),
+          width: (radius * 2).toFixed(1),
+          height: (radius * 2).toFixed(1),
+          preserveAspectRatio: "xMidYMid slice",
+          "clip-path": `url(#${clipId})`,
+          opacity: "0.42",
+        });
+        g.appendChild(img);
+
+        // Subtle dark tint overlay so white name label stays crisp
+        g.appendChild(svgEl("circle", {
+          cx: x.toFixed(1),
+          cy: y.toFixed(1),
+          r: radius.toFixed(1),
+          fill: "#000000",
+          "fill-opacity": "0.22",
+        }));
+      }
+
+      // Crisp ring border (gold for favorited/oshi, white for explored)
+      g.appendChild(svgEl("circle", {
+        cx: x.toFixed(1),
+        cy: y.toFixed(1),
+        r: radius.toFixed(1),
+        fill: "none",
+        stroke: state.favorites.has(m.channel_id) ? "#ffd54f" : "#ffffff",
+        "stroke-width": state.favorites.has(m.channel_id) ? "2.6" : "1.4",
+      }));
+
+      if (radius >= 15) {
+        const shortName = m.name.slice(0, 4);
+        const label = svgEl("text", {
+          x: x.toFixed(1),
+          y: (y + 3.5).toFixed(1),
+          "text-anchor": "middle",
+          fill: "#ffffff",
+          "font-size": radius >= 26 ? "11.5" : "9.5",
+          "font-weight": "800",
+          "paint-order": "stroke",
+          stroke: "rgba(0,0,0,0.55)",
+          "stroke-width": "2.2",
+        });
+        label.textContent = shortName;
+        g.appendChild(label);
+      }
+
+      const title = svgEl("title");
+      title.textContent = `${m.name}：${st.percentage}%（${formatDuration(st.watch_seconds)}）— 點擊複選疊加趨勢`;
+      g.appendChild(title);
+      g.addEventListener("click", () => {
+        if (selectedChannelIds.has(m.channel_id)) selectedChannelIds.delete(m.channel_id);
+        else selectedChannelIds.add(m.channel_id);
+        renderBubbleInspector(m, st, state);
+        loadDashboard();
+      });
+      svg.appendChild(g);
+    });
+
+    container.appendChild(svg);
+    if (watched.length > 0) {
+      renderBubbleInspector(watched[0], statByCh.get(watched[0].channel_id), state);
+    }
+  }
+
+  function renderMemberPicker(state, query) {
+    const grid = $("meMemberGrid");
+    grid.replaceChildren();
+    const q = String(query || "").trim().toLowerCase();
+    const list = q
+      ? memberDirectory.filter((m) => m.searchText.includes(q))
+      : memberDirectory;
+    if (list.length === 0) {
+      grid.appendChild(el("div", "me-empty", "找不到符合的成員。"));
+      return;
+    }
+    for (const m of list) {
+      const isFav = state.favorites.has(m.channel_id);
+      const chip = el("button", "me-picker-chip", `${isFav ? "✓ " : "+ "}${m.name}`);
+      chip.type = "button";
+      chip.setAttribute("aria-pressed", String(isFav));
+      chip.addEventListener("click", async () => {
+        await global.HoloUser.toggleFavoriteChannel(m.channel_id);
+        loadDashboard();
+      });
+      grid.appendChild(chip);
+    }
+  }
+
+  function renderHeaderAndSettings(state) {
+    const banner = $("meModeBanner");
+    const actions = $("meAuthActions");
+    const syncToggle = $("meSyncToggle");
+    const pauseToggle = $("mePauseToggle");
+    actions.replaceChildren();
+
+    if (state.authenticated && state.user) {
+      banner.textContent = `已登入：${state.user.name || "Google 帳號"}（資料已同步至雲端帳號）`;
+      syncToggle.disabled = false;
+      syncToggle.checked = Boolean(state.user.sync_yt_embed);
+      pauseToggle.disabled = false;
+      pauseToggle.checked = Boolean(state.user.pause_history);
+
+      const logoutBtn = el("button", "me-secondary-btn", "登出帳號");
+      logoutBtn.type = "button";
+      logoutBtn.addEventListener("click", async () => {
+        await global.HoloUser.logout();
+        loadDashboard();
+      });
+      actions.appendChild(logoutBtn);
+    } else {
+      syncToggle.disabled = true;
+      syncToggle.checked = false;
+      pauseToggle.disabled = true;
+      pauseToggle.checked = false;
+
+      if (state.configured) {
+        banner.textContent = "目前為本機匿名紀錄模式。登入 Google 帳號後即可跨裝置同步紀錄，並解鎖「同步觀看紀錄到 YouTube」開關。";
+        const loginBtn = el("a", "me-primary-btn", "使用 Google 登入");
+        loginBtn.href = "/auth/google/start?next=%2Fme%2F";
+        actions.appendChild(loginBtn);
+      } else {
+        banner.textContent = isLocalPreviewHost()
+          ? "目前為本機預覽模式（已預載示範資料供檢視圖表，實際播放影片也會寫入本機紀錄；正式站設定 Google OAuth 後即自動啟用雲端同步）。"
+          : "目前為本機瀏覽器紀錄模式（站長尚未啟用雲端登入設定，本機紀錄仍可正常使用）。";
+      }
+
+      if (isLocalPreviewHost()) {
+        const demoBtn = el("button", "me-secondary-btn", "重載示範資料");
+        demoBtn.type = "button";
+        demoBtn.addEventListener("click", async () => {
+          seedLocalPreviewData(true);
+          await global.HoloUser.refresh();
+          loadDashboard();
+        });
+        actions.appendChild(demoBtn);
+      }
+    }
+  }
+
+  function buildSmoothPaths(points, baseY) {
+    if (points.length <= 1) return { lineD: "", areaD: "" };
+    let lineD = `M ${points[0].x.toFixed(1)} ${points[0].y.toFixed(1)}`;
+    for (let i = 1; i < points.length; i++) {
+      const p0 = points[i - 1];
+      const p1 = points[i];
+      const midX = ((p0.x + p1.x) / 2).toFixed(1);
+      lineD += ` C ${midX} ${p0.y.toFixed(1)}, ${midX} ${p1.y.toFixed(1)}, ${p1.x.toFixed(1)} ${p1.y.toFixed(1)}`;
+    }
+    const areaD = `${lineD} L ${points[points.length - 1].x.toFixed(1)} ${baseY.toFixed(1)} L ${points[0].x.toFixed(1)} ${baseY.toFixed(1)} Z`;
+    return { lineD, areaD };
+  }
+
+  function renderDailyChart(dailyTotalRows, dailyByChannelObj) {
+    const box = $("meDailyChart");
+    box.replaceChildren();
+    const totalMap = new Map((dailyTotalRows || []).map((r) => [r.stat_date, Number(r.watch_seconds || 0)]));
+    const activeIds = Array.from(selectedChannelIds);
+    const memberMaps = new Map();
+    for (const cid of activeIds) {
+      const rows = (dailyByChannelObj && dailyByChannelObj[cid]) || [];
+      memberMaps.set(cid, new Map(rows.map((r) => [r.stat_date, Number(r.watch_seconds || 0)])));
+    }
+
+    const keys = [];
+    if (currentRange === "all" || currentRange === "year") {
+      const targetYear = currentRange === "year" && selectedYear ? selectedYear : String(new Date().getFullYear());
+      const byMonthTotal = new Map();
+      for (const [dStr, sec] of totalMap.entries()) {
+        if (currentRange === "year" && !dStr.startsWith(`${targetYear}-`)) continue;
+        const ym = dStr.slice(0, 7);
+        byMonthTotal.set(ym, (byMonthTotal.get(ym) || 0) + sec);
+      }
+      const byMonthMembers = new Map();
+      for (const [cid, mMap] of memberMaps.entries()) {
+        const mm = new Map();
+        for (const [dStr, sec] of mMap.entries()) {
+          if (currentRange === "year" && !dStr.startsWith(`${targetYear}-`)) continue;
+          const ym = dStr.slice(0, 7);
+          mm.set(ym, (mm.get(ym) || 0) + sec);
+        }
+        byMonthMembers.set(cid, mm);
+      }
+      for (let m = 1; m <= 12; m++) {
+        const mm = String(m).padStart(2, "0");
+        const ym = `${targetYear}-${mm}`;
+        const perMember = {};
+        for (const cid of activeIds) perMember[cid] = byMonthMembers.get(cid)?.get(ym) || 0;
+        keys.push({
+          key: ym,
+          label: `${m}月`,
+          totalSec: byMonthTotal.get(ym) || 0,
+          perMember,
+          drillMonth: { year: targetYear, mm },
+        });
+      }
+    } else if (currentRange === "month" && selectedMonth) {
+      const [yStr, mStr] = selectedMonth.split("-");
+      const daysInMonth = new Date(Number(yStr), Number(mStr), 0).getDate();
+      for (let d = 1; d <= daysInMonth; d++) {
+        const dd = String(d).padStart(2, "0");
+        const key = `${selectedMonth}-${dd}`;
+        const perMember = {};
+        for (const cid of activeIds) perMember[cid] = memberMaps.get(cid)?.get(key) || 0;
+        keys.push({ key, label: `${d}日`, totalSec: totalMap.get(key) || 0, perMember });
+      }
+    } else {
+      const daysToShow = currentRange === "7d" ? 7 : 30;
+      for (let i = daysToShow - 1; i >= 0; i--) {
+        const d = new Date(Date.now() - i * 86400 * 1000);
+        const y = d.getFullYear();
+        const m = String(d.getMonth() + 1).padStart(2, "0");
+        const day = String(d.getDate()).padStart(2, "0");
+        const key = `${y}-${m}-${day}`;
+        const perMember = {};
+        for (const cid of activeIds) perMember[cid] = memberMaps.get(cid)?.get(key) || 0;
+        keys.push({ key, label: `${m}/${day}`, totalSec: totalMap.get(key) || 0, perMember });
+      }
+    }
+
+    const hasOverlay = activeIds.length > 0;
+    const headingEl = $("meTrendHeading");
+    const clearBtn = $("meTrendClearFilter");
+    const legend = el("div", "me-trend-legend");
+    if (hasOverlay) {
+      headingEl.textContent = `觀看時長趨勢 · 已複選 ${activeIds.length} 位成員（對比全體總量）`;
+      clearBtn.hidden = false;
+      const totalPill = el("span", "me-legend-pill");
+      const totalDot = el("span", "me-legend-dot");
+      totalDot.style.background = "rgba(26, 115, 232, 0.45)";
+      totalPill.append(totalDot, document.createTextNode("全體總量（淡色背景）"));
+      legend.appendChild(totalPill);
+      for (const cid of activeIds) {
+        const info = memberById.get(cid);
+        const pill = el("button", "me-legend-pill");
+        pill.type = "button";
+        pill.title = "點擊移除此成員";
+        const dot = el("span", "me-legend-dot");
+        dot.style.background = info?.accent || "#e53935";
+        pill.append(dot, document.createTextNode(`${info?.name || cid} ×`));
+        pill.addEventListener("click", () => {
+          selectedChannelIds.delete(cid);
+          loadDashboard();
+        });
+        legend.appendChild(pill);
+      }
+    } else {
+      headingEl.textContent = "近期每日觀看時長趨勢";
+      clearBtn.hidden = true;
+      const totalPill = el("span", "me-legend-pill");
+      const totalDot = el("span", "me-legend-dot");
+      totalDot.style.background = "#1a73e8";
+      totalPill.append(totalDot, document.createTextNode("全體總量（點擊下方成員可單選或複選疊加對比）"));
+      legend.appendChild(totalPill);
+    }
+    box.appendChild(legend);
+
+    const W = 920;
+    const H = 176;
+    const padL = 42;
+    const padR = 24;
+    const padT = 22;
+    const padB = 28;
+    const plotW = W - padL - padR;
+    const plotH = H - padT - padB;
+    const baseY = padT + plotH;
+    const maxSec = Math.max(600, ...keys.map((s) => s.totalSec));
+
+    const svg = svgEl("svg", { viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": "觀看時長趨勢圖" });
+    const defs = svgEl("defs");
+
+    const totalGrad = svgEl("linearGradient", { id: "hv-total-grad", x1: "0", y1: "0", x2: "0", y2: "1" });
+    totalGrad.appendChild(svgEl("stop", { offset: "0%", "stop-color": "#1a73e8", "stop-opacity": hasOverlay ? "0.13" : "0.32" }));
+    totalGrad.appendChild(svgEl("stop", { offset: "100%", "stop-color": "#1a73e8", "stop-opacity": "0.02" }));
+    defs.appendChild(totalGrad);
+
+    activeIds.forEach((cid, idx) => {
+      const color = memberById.get(cid)?.accent || "#e53935";
+      const g = svgEl("linearGradient", { id: `hv-mem-grad-${idx}`, x1: "0", y1: "0", x2: "0", y2: "1" });
+      g.appendChild(svgEl("stop", { offset: "0%", "stop-color": color, "stop-opacity": activeIds.length > 1 ? "0.32" : "0.48" }));
+      g.appendChild(svgEl("stop", { offset: "100%", "stop-color": color, "stop-opacity": "0.04" }));
+      defs.appendChild(g);
+    });
+    svg.appendChild(defs);
+
+    // Reference gridlines
+    for (const frac of [0, 0.5, 1]) {
+      const y = padT + plotH * (1 - frac);
+      svg.appendChild(svgEl("line", {
+        x1: padL, y1: y.toFixed(1), x2: W - padR, y2: y.toFixed(1),
+        stroke: "currentColor", "stroke-opacity": frac === 0 ? "0.2" : "0.1",
+        "stroke-dasharray": frac === 0 ? "none" : "3 4",
+      }));
+      const lbl = svgEl("text", {
+        x: padL - 8, y: (y + 3.5).toFixed(1),
+        "text-anchor": "end", fill: "currentColor", "fill-opacity": "0.55", "font-size": "10.5",
+      });
+      lbl.textContent = frac === 0 ? "0" : formatShortDuration(maxSec * frac);
+      svg.appendChild(lbl);
+    }
+
+    const totalPts = keys.map((pt, i) => ({
+      ...pt,
+      x: keys.length === 1 ? padL + plotW / 2 : padL + (i / (keys.length - 1)) * plotW,
+      y: padT + plotH * (1 - pt.totalSec / maxSec),
+    }));
+
+    // Layer 1 (Background): Total trend
+    const totalPaths = buildSmoothPaths(totalPts, baseY);
+    if (totalPaths.areaD) {
+      svg.appendChild(svgEl("path", { d: totalPaths.areaD, fill: "url(#hv-total-grad)" }));
+      svg.appendChild(svgEl("path", {
+        d: totalPaths.lineD,
+        fill: "none",
+        stroke: "#1a73e8",
+        "stroke-opacity": hasOverlay ? "0.32" : "1",
+        "stroke-width": hasOverlay ? "1.8" : "2.4",
+        "stroke-dasharray": hasOverlay ? "4 4" : "none",
+        "stroke-linecap": "round",
+      }));
+    }
+
+    // Layer 2+ (Foreground): Each selected member in her own accent color
+    const labelStep = keys.length > 15 ? 3 : 1;
+    if (hasOverlay) {
+      const placedLabelsByCol = new Map(); // colIndex -> array of label Y positions to avoid overlap
+      activeIds.forEach((cid, idx) => {
+        const info = memberById.get(cid);
+        const color = info?.accent || "#e53935";
+        const mPts = keys.map((pt, i) => {
+          const mSec = Number(pt.perMember[cid] || 0);
+          return { ...pt, colIndex: i, mSec, x: totalPts[i].x, y: padT + plotH * (1 - mSec / maxSec) };
+        });
+        const mPaths = buildSmoothPaths(mPts, baseY);
+        if (mPaths.areaD) {
+          svg.appendChild(svgEl("path", { d: mPaths.areaD, fill: `url(#hv-mem-grad-${idx})` }));
+          svg.appendChild(svgEl("path", {
+            d: mPaths.lineD,
+            fill: "none",
+            stroke: color,
+            "stroke-width": "2.5",
+            "stroke-linecap": "round",
+          }));
+        }
+        mPts.forEach((pt) => {
+          if (pt.mSec <= 0) return;
+          const dot = svgEl("circle", {
+            cx: pt.x.toFixed(1),
+            cy: pt.y.toFixed(1),
+            r: "4.2",
+            fill: color,
+            stroke: "#ffffff",
+            "stroke-width": "1.5",
+            class: "me-trend-dot",
+          });
+          const pct = pt.totalSec > 0 ? Math.round((pt.mSec / pt.totalSec) * 100) : 0;
+          const t = svgEl("title");
+          t.textContent = `${pt.key} · ${info?.name || cid}：${formatDuration(pt.mSec)} / 全體 ${formatDuration(pt.totalSec)}（${pct}%）`;
+          dot.appendChild(t);
+          svg.appendChild(dot);
+          if (keys.length <= 14) {
+            const usedYs = placedLabelsByCol.get(pt.colIndex) || [];
+            let lblY = pt.y - 9;
+            while (usedYs.some((uy) => Math.abs(uy - lblY) < 12)) {
+              lblY -= 12;
+            }
+            lblY = Math.max(11, lblY);
+            usedYs.push(lblY);
+            placedLabelsByCol.set(pt.colIndex, usedYs);
+            const valLbl = svgEl("text", {
+              x: pt.x.toFixed(1),
+              y: lblY.toFixed(1),
+              "text-anchor": "middle",
+              fill: color,
+              "font-size": "10.5",
+              "font-weight": "700",
+            });
+            valLbl.textContent = formatShortDuration(pt.mSec);
+            svg.appendChild(valLbl);
+          }
+        });
+      });
+    } else {
+      totalPts.forEach((pt) => {
+        if (pt.totalSec <= 0 && keys.length > 12) return;
+        const dot = svgEl("circle", {
+          cx: pt.x.toFixed(1),
+          cy: pt.y.toFixed(1),
+          r: pt.totalSec > 0 ? "4.2" : "2.6",
+          fill: pt.totalSec > 0 ? "#1a73e8" : "currentColor",
+          "fill-opacity": pt.totalSec > 0 ? "1" : "0.22",
+          stroke: "#ffffff",
+          "stroke-width": "1.5",
+          class: "me-trend-dot",
+        });
+        const t = svgEl("title");
+        t.textContent = `${pt.key}：${formatDuration(pt.totalSec)}${pt.drillMonth ? "（點擊切換至該月）" : ""}`;
+        dot.appendChild(t);
+        if (pt.drillMonth) {
+          dot.addEventListener("click", () => {
+            selectedYear = pt.drillMonth.year;
+            selectedMonth = `${pt.drillMonth.year}-${pt.drillMonth.mm}`;
+            currentRange = "month";
+            $("meYearSelect").value = selectedYear;
+            resetMonthSelector(true);
+            $("meMonthSelect").value = pt.drillMonth.mm;
+            updateRangeControlStyles();
+            loadDashboard();
+          });
+        }
+        svg.appendChild(dot);
+        if (pt.totalSec > 0 && keys.length <= 14) {
+          const valLbl = svgEl("text", {
+            x: pt.x.toFixed(1),
+            y: (pt.y - 9).toFixed(1),
+            "text-anchor": "middle",
+            fill: "currentColor",
+            "fill-opacity": "0.75",
+            "font-size": "10.5",
+            "font-weight": "600",
+          });
+          valLbl.textContent = formatShortDuration(pt.totalSec);
+          svg.appendChild(valLbl);
+        }
+      });
+    }
+
+    // X-axis labels
+    totalPts.forEach((pt, i) => {
+      if (i % labelStep === 0 || i === totalPts.length - 1) {
+        const xLbl = svgEl("text", {
+          x: pt.x.toFixed(1),
+          y: (H - 8).toFixed(1),
+          "text-anchor": "middle",
+          fill: "currentColor",
+          "fill-opacity": "0.65",
+          "font-size": "11",
+        });
+        xLbl.textContent = pt.label;
+        svg.appendChild(xLbl);
+      }
+    });
+
+    box.appendChild(svg);
+  }
+
+  function renderDashboardData(data, state) {
+    cachedCloudData = data;
+    const rangeLabel = rangeDisplayLabel();
+    const summary = data.summary || { total_seconds: 0, total_videos: 0, total_channels: 0 };
+    const channels = Array.isArray(data.channels) ? data.channels : [];
+    const recent = Array.isArray(data.recent) ? data.recent : [];
+    const favChannels = Array.isArray(data.favorites) ? data.favorites.filter((f) => f.target_type === "channel") : [];
+    const favVideos = Array.isArray(data.favorites) ? data.favorites.filter((f) => f.target_type === "video") : [];
+    const totalRoster = Math.max(68, memberDirectory.length);
+
+    $("meRangeHint").textContent = `目前統計範圍：${rangeLabel}（總時長、探索星圖、每日趨勢與成員佔比皆同步連動）`;
+    $("kpiHoursLabel").textContent = `累計總觀看時長（${rangeLabel}）`;
+    $("kpiHours").textContent = formatDuration(summary.total_seconds);
+    $("kpiVideos").textContent = `${summary.total_videos} 支`;
+    const explored = Math.min(totalRoster, Number(summary.total_channels || 0));
+    $("kpiExplored").textContent = `${explored} / ${totalRoster}`;
+    $("kpiExploredBar").style.width = `${Math.round((explored / totalRoster) * 100)}%`;
+    $("kpiFavorites").textContent = `${favChannels.length} 位 / ${favVideos.length} 支`;
+
+    renderConstellation(channels, state);
+    renderDailyChart(data.daily || [], data.daily_by_channel || {});
+    renderMemberPicker(state, $("meMemberSearch").value);
+
+    // Channel ranking (synced with time filter)
+    const rankBox = $("meChannelRank");
+    rankBox.replaceChildren();
+    if (channels.length === 0) {
+      rankBox.appendChild(el("div", "me-empty", `在「${rangeLabel}」範圍內尚無觀看統計。`));
+    } else {
+      for (const c of channels.slice(0, 20)) {
+        const isSelected = selectedChannelIds.has(c.channel_id);
+        const item = el("div", isSelected ? "me-rank-item is-selected" : "me-rank-item");
+        const accent = memberById.get(c.channel_id)?.accent;
+        if (accent) item.style.setProperty("--me-selected-accent", accent);
+        item.title = isSelected ? "再次點擊取消複選" : "點擊複選疊加到上方趨勢圖";
+        item.addEventListener("click", (e) => {
+          if (e.target.closest("button")) return;
+          if (selectedChannelIds.has(c.channel_id)) selectedChannelIds.delete(c.channel_id);
+          else selectedChannelIds.add(c.channel_id);
+          loadDashboard();
+        });
+        const top = el("div", "me-rank-top");
+        top.appendChild(el("span", "me-rank-name", c.channel_name || memberById.get(c.channel_id)?.name || c.channel_id));
+
+        const meta = el("span", "me-rank-meta");
+        meta.appendChild(el("span", "", `${c.percentage}% · ${formatDuration(c.watch_seconds)}`));
+        const isFav = state.favorites.has(c.channel_id);
+        const followBtn = el("button", "me-follow-btn", isFav ? "✓ 已關注" : "+ 關注成員");
+        followBtn.type = "button";
+        followBtn.setAttribute("aria-pressed", String(isFav));
+        followBtn.addEventListener("click", async () => {
+          await global.HoloUser.toggleFavoriteChannel(c.channel_id);
+          loadDashboard();
+        });
+        meta.appendChild(followBtn);
+        top.appendChild(meta);
+
+        const track = el("div", "me-progress-track");
+        const fill = el("div", "me-progress-fill");
+        fill.style.width = `${Math.max(2, Math.min(100, Number(c.percentage || 0)))}%`;
+        if (accent) fill.style.background = accent;
+        track.appendChild(fill);
+
+        item.appendChild(top);
+        item.appendChild(track);
+        rankBox.appendChild(item);
+      }
+    }
+
+    // Favorite channels (people)
+    const favBox = $("meFavList");
+    favBox.replaceChildren();
+    if (favChannels.length === 0) {
+      favBox.appendChild(el("div", "me-empty", "尚未關注任何成員，點右上角「+ 瀏覽全部 68 位成員」或星圖即可加入！"));
+    } else {
+      const chNameMap = new Map(channels.map((c) => [c.channel_id, c.channel_name]));
+      for (const f of favChannels) {
+        const row = el("div", "me-fav-item");
+        const name = chNameMap.get(f.target_id) || memberById.get(f.target_id)?.name || f.target_id;
+        const isPrimary = state.primaryOshi === f.target_id;
+        row.appendChild(el("span", "me-rank-name", isPrimary ? `👑 ${name}（主推）` : name));
+        const act = el("div", "me-recent-actions");
+        const oshiBtn = el("button", "me-follow-btn", isPrimary ? "取消主推" : "設為主推");
+        oshiBtn.type = "button";
+        oshiBtn.setAttribute("aria-pressed", String(isPrimary));
+        oshiBtn.addEventListener("click", async () => {
+          await global.HoloUser.setPrimaryOshi(isPrimary ? null : f.target_id);
+          loadDashboard();
+        });
+        act.appendChild(oshiBtn);
+        const removeBtn = el("button", "me-secondary-btn", "取消關注");
+        removeBtn.type = "button";
+        removeBtn.addEventListener("click", async () => {
+          await global.HoloUser.toggleFavoriteChannel(f.target_id);
+          loadDashboard();
+        });
+        act.appendChild(removeBtn);
+        row.appendChild(act);
+        favBox.appendChild(row);
+      }
+    }
+
+    // Favorite videos (Watch Later bookmarks)
+    const favVidBox = $("meFavVideoList");
+    favVidBox.replaceChildren();
+    if (favVideos.length === 0) {
+      favVidBox.appendChild(el("div", "me-empty", "尚未收藏任何影片，可在下方最近觀看紀錄點「🔖 收藏影片」加入！"));
+    } else {
+      const recentByVid = new Map(recent.map((r) => [r.video_id, r]));
+      for (const fv of favVideos) {
+        const meta = recentByVid.get(fv.target_id);
+        const row = el("div", "me-fav-item");
+        const link = el("a", "me-recent-title", meta?.video_title || fv.target_id);
+        link.href = `/viewer/?stream=${encodeURIComponent(fv.target_id)}`;
+        row.appendChild(link);
+        const unsaveBtn = el("button", "me-secondary-btn", "移除收藏");
+        unsaveBtn.type = "button";
+        unsaveBtn.addEventListener("click", async () => {
+          await global.HoloUser.toggleFavoriteVideo(fv.target_id);
+          loadDashboard();
+        });
+        row.appendChild(unsaveBtn);
+        favVidBox.appendChild(row);
+      }
+    }
+
+    // Recent watch history
+    const recentBox = $("meRecentList");
+    recentBox.replaceChildren();
+    if (recent.length === 0) {
+      recentBox.appendChild(el("div", "me-empty", "目前沒有觀看紀錄。"));
+    } else {
+      for (const r of recent) {
+        const row = el("div", "me-recent-item");
+        const img = el("img", "me-recent-thumb");
+        img.src = `https://i.ytimg.com/vi/${encodeURIComponent(r.video_id)}/mqdefault.jpg`;
+        img.alt = "";
+        img.loading = "lazy";
+        row.appendChild(img);
+
+        const info = el("div");
+        const titleLink = el("a", "me-recent-title", r.video_title || r.video_id);
+        const posParam = Number(r.last_position || 0) > 10 ? `&t=${Math.floor(r.last_position)}` : "";
+        titleLink.href = `/viewer/?stream=${encodeURIComponent(r.video_id)}${posParam}`;
+        info.appendChild(titleLink);
+
+        const subParts = [
+          r.channel_name || memberById.get(r.channel_id)?.name || r.channel_id,
+          `累計 ${formatDuration(r.watch_seconds)}`,
+        ];
+        if (Number(r.last_position || 0) > 10) {
+          subParts.push(`續看點 ${formatPosition(r.last_position)}`);
+        }
+        if (r.last_watched_at) subParts.push(formatDate(r.last_watched_at));
+        info.appendChild(el("div", "me-recent-sub", subParts.join(" · ")));
+        row.appendChild(info);
+
+        const actWrap = el("div", "me-recent-actions");
+        const isSaved = state.favoriteVideos.has(r.video_id);
+        const saveBtn = el("button", "me-follow-btn", isSaved ? "✓ 已收藏" : "🔖 收藏影片");
+        saveBtn.type = "button";
+        saveBtn.setAttribute("aria-pressed", String(isSaved));
+        saveBtn.addEventListener("click", async () => {
+          await global.HoloUser.toggleFavoriteVideo(r.video_id);
+          loadDashboard();
+        });
+        actWrap.appendChild(saveBtn);
+
+        const delBtn = el("button", "me-secondary-btn", "移除");
+        delBtn.type = "button";
+        delBtn.addEventListener("click", async () => {
+          if (state.authenticated) {
+            await fetch(`/api/user/watch?video_id=${encodeURIComponent(r.video_id)}`, {
+              method: "DELETE",
+              credentials: "same-origin",
+            });
+          } else {
+            global.HoloUser.clearAnonWatchHistory(r.video_id);
+          }
+          loadDashboard();
+        });
+        actWrap.appendChild(delBtn);
+        row.appendChild(actWrap);
+        recentBox.appendChild(row);
+      }
+    }
+  }
+
+  async function loadDashboard() {
+    await loadMemberDirectory();
+    if (seedLocalPreviewData(false) && global.HoloUser) {
+      await global.HoloUser.refresh();
+    }
+    const state = global.HoloUser ? global.HoloUser.getState() : { loaded: false, authenticated: false, favorites: new Set(), favoriteVideos: new Set() };
+    if (!state.loaded && global.HoloUser) {
+      await global.HoloUser.refresh();
+    }
+    const fresh = global.HoloUser.getState();
+    renderHeaderAndSettings(fresh);
+
+    if (fresh.authenticated) {
+      try {
+        const q = new URLSearchParams({ range: currentRange });
+        if (currentRange === "year" && selectedYear) q.set("year", selectedYear);
+        if (currentRange === "month" && selectedMonth) q.set("month", selectedMonth);
+        if (selectedChannelIds.size > 0) q.set("channel_ids", Array.from(selectedChannelIds).join(","));
+        const res = await fetch(`/api/user/dashboard?${q.toString()}`, { credentials: "same-origin" });
+        if (res.ok) {
+          const data = await res.json();
+          renderDashboardData(data, fresh);
+          return;
+        }
+      } catch {
+        // fallback to local
+      }
+    }
+    renderDashboardData(buildLocalDashboard(), fresh);
+  }
+
+  function updateRangeControlStyles() {
+    const tabs = $("meRangeTabs").querySelectorAll("button[data-range]");
+    for (const b of tabs) {
+      const active = b.dataset.range === currentRange;
+      b.classList.toggle("active", active);
+      b.setAttribute("aria-selected", String(active));
+    }
+    const isYearOrMonth = currentRange === "year" || currentRange === "month";
+    $("meYearSelect").classList.toggle("active", isYearOrMonth);
+    $("meMonthSelect").classList.toggle("active", currentRange === "month");
+    if (!isYearOrMonth) {
+      $("meYearSelect").value = "";
+      resetMonthSelector(false);
+    }
+  }
+
+  function bindControls() {
+    $("meSyncToggle").addEventListener("change", async (e) => {
+      const checked = e.target.checked;
+      $("meSettingStatus").textContent = "儲存中…";
+      const res = await global.HoloUser.updateSettings({ sync_yt_embed: checked });
+      $("meSettingStatus").textContent = res.ok
+        ? (checked ? "已開啟：下次載入播放器將改用標準 YouTube 嵌入" : "已關閉：改回 youtube-nocookie 隱私模式")
+        : "儲存失敗，請稍後再試";
+    });
+
+    $("mePauseToggle").addEventListener("change", async (e) => {
+      const checked = e.target.checked;
+      $("meSettingStatus").textContent = "儲存中…";
+      const res = await global.HoloUser.updateSettings({ pause_history: checked });
+      $("meSettingStatus").textContent = res.ok
+        ? (checked ? "已暫停站內觀看紀錄" : "已恢復站內觀看紀錄")
+        : "儲存失敗，請稍後再試";
+    });
+
+    $("meClearAllBtn").addEventListener("click", async () => {
+      if (!global.confirm("確定要清空所有站內觀看紀錄嗎？此動作無法復原。")) return;
+      const state = global.HoloUser.getState();
+      if (state.authenticated) {
+        await fetch("/api/user/watch", { method: "DELETE", credentials: "same-origin" });
+      } else {
+        global.HoloUser.clearAnonWatchHistory();
+      }
+      $("meSettingStatus").textContent = "已清空站內觀看紀錄";
+      loadDashboard();
+    });
+
+    const tabs = $("meRangeTabs").querySelectorAll("button[data-range]");
+    for (const btn of tabs) {
+      btn.addEventListener("click", () => {
+        currentRange = btn.dataset.range || "all";
+        selectedYear = "";
+        selectedMonth = "";
+        updateRangeControlStyles();
+        loadDashboard();
+      });
+    }
+
+    $("meYearSelect").addEventListener("change", (e) => {
+      const val = e.target.value;
+      if (!val) {
+        currentRange = "all";
+        selectedYear = "";
+        selectedMonth = "";
+        updateRangeControlStyles();
+        loadDashboard();
+        return;
+      }
+      currentRange = "year";
+      selectedYear = val;
+      selectedMonth = "";
+      resetMonthSelector(true);
+      updateRangeControlStyles();
+      loadDashboard();
+    });
+
+    $("meMonthSelect").addEventListener("change", (e) => {
+      const mm = e.target.value;
+      if (!selectedYear) return;
+      if (!mm) {
+        currentRange = "year";
+        selectedMonth = "";
+      } else {
+        currentRange = "month";
+        selectedMonth = `${selectedYear}-${mm}`;
+      }
+      updateRangeControlStyles();
+      loadDashboard();
+    });
+
+    $("meTrendClearFilter").addEventListener("click", () => {
+      selectedChannelIds.clear();
+      loadDashboard();
+    });
+
+    $("meTogglePickerBtn").addEventListener("click", () => {
+      const picker = $("meMemberPicker");
+      picker.hidden = !picker.hidden;
+      $("meTogglePickerBtn").textContent = picker.hidden ? "+ 瀏覽全部 68 位成員" : "收合 68 位成員清單";
+      if (!picker.hidden) $("meMemberSearch").focus();
+    });
+
+    $("meMemberSearch").addEventListener("input", (e) => {
+      const state = global.HoloUser ? global.HoloUser.getState() : { favorites: new Set() };
+      renderMemberPicker(state, e.target.value);
+    });
+  }
+
+  function renderOshiKitSettings() {
+    const engine = global.HoloOshiEngine;
+    const modeRow = $("meOshiModeRow");
+    const listBox = $("meOshiSelectedList");
+    const chipsBox = $("meOshiAddChips");
+    if (!engine || !modeRow || !listBox || !chipsBox) return;
+    const reg = engine.getRegistry();
+    if (!reg) return;
+    const st = engine.loadState();
+
+    // 1. Mode selector (Layered / Blend / Live-Auto)
+    modeRow.replaceChildren();
+    const modes = [
+      { id: "layered", label: "Layered（主副分層）" },
+      { id: "blend", label: "Blend（雙推手燈混色）" },
+      { id: "live-auto", label: "Live-Auto（開播動態接管）" },
+    ];
+    for (const m of modes) {
+      const btn = el("button", "me-follow-btn", m.label);
+      btn.type = "button";
+      btn.setAttribute("aria-pressed", String((st.mode || "layered") === m.id));
+      btn.addEventListener("click", () => {
+        engine.saveState({ mode: m.id });
+        renderOshiKitSettings();
+      });
+      modeRow.appendChild(btn);
+    }
+
+    // 2. Selected Oshis (1..5) with per-member costume Variant dropdown
+    listBox.replaceChildren();
+    if (st.selectedOshis.length === 0) {
+      listBox.appendChild(el("div", "me-empty", "尚未選取主推，請從下方搜尋加入 1～5 位成員，或前往 /oshi/ 試穿牆挑選。"));
+    } else {
+      for (const key of st.selectedOshis) {
+        const mem = engine.getMember(key);
+        if (!mem) continue;
+        const isPrimary = st.primaryOshi === key;
+        const vId = (st.variants && st.variants[key]) || "default";
+
+        const row = el("div", "me-oshi-row");
+        row.setAttribute("data-oshi-scope", key);
+        row.setAttribute("data-oshi-variant", vId);
+
+        const left = el("div", "me-oshi-row-left");
+        left.appendChild(engine.createIconElement(key, { size: 24, usePixelAsset: true }));
+        left.appendChild(el("span", "", `${isPrimary ? "👑 " : ""}#${mem.no} ${mem.name_jp}（${mem.name_zh || ""}）`));
+        row.appendChild(left);
+
+        const right = el("div", "me-oshi-row-right");
+        const varSel = document.createElement("select");
+        varSel.className = "me-select";
+        varSel.setAttribute("aria-label", `${mem.name_jp} 服裝風格`);
+        for (const [vk, vo] of Object.entries(mem.variants || {})) {
+          const opt = el("option", "", vo?.label_zh || vk);
+          opt.value = vk;
+          if (vk === vId) opt.selected = true;
+          varSel.appendChild(opt);
+        }
+        varSel.addEventListener("change", () => {
+          const nextVars = { ...(engine.loadState().variants || {}), [key]: varSel.value };
+          engine.saveState({ variants: nextVars });
+          renderOshiKitSettings();
+        });
+        right.appendChild(varSel);
+
+        if (!isPrimary) {
+          const promBtn = el("button", "me-follow-btn", "設為第 1 主推");
+          promBtn.type = "button";
+          promBtn.addEventListener("click", () => {
+            engine.saveState({ primaryOshi: key });
+            if (global.HoloUser && mem.channel_id) global.HoloUser.setPrimaryOshi(mem.channel_id);
+            renderOshiKitSettings();
+          });
+          right.appendChild(promBtn);
+        }
+
+        const rmBtn = el("button", "me-secondary-btn", "移除");
+        rmBtn.type = "button";
+        rmBtn.addEventListener("click", () => {
+          const nextSel = st.selectedOshis.filter((k) => k !== key);
+          const nextPri = st.primaryOshi === key ? (nextSel[0] || "none") : st.primaryOshi;
+          engine.saveState({ selectedOshis: nextSel, primaryOshi: nextPri });
+          const nextMem = nextPri !== "none" ? engine.getMember(nextPri) : null;
+          if (global.HoloUser) global.HoloUser.setPrimaryOshi(nextMem ? nextMem.channel_id : null);
+          renderOshiKitSettings();
+        });
+        right.appendChild(rmBtn);
+
+        row.appendChild(right);
+        listBox.appendChild(row);
+      }
+    }
+
+    // 3. Quick add chips (filtered by search)
+    chipsBox.replaceChildren();
+    const q = String($("meOshiAddSearch")?.value || "").trim().toLowerCase();
+    const candidates = (reg.members || []).filter((m) => {
+      if (!q) return true;
+      return `${m.no} ${m.name_jp} ${m.name_zh || ""} ${m.nickname_zh || ""} ${m.name_en || ""}`.toLowerCase().includes(q);
+    });
+    for (const m of candidates.slice(0, q ? 30 : 18)) {
+      const selected = st.selectedOshis.includes(m.member_key);
+      const chip = el("button", "me-picker-chip", `${selected ? "✓ " : "+ "}#${m.no} ${m.name_zh || m.name_jp}`);
+      chip.type = "button";
+      chip.setAttribute("aria-pressed", String(selected));
+      chip.addEventListener("click", () => {
+        const cur = engine.loadState();
+        let nextSel;
+        if (cur.selectedOshis.includes(m.member_key)) {
+          nextSel = cur.selectedOshis.filter((k) => k !== m.member_key);
+        } else {
+          nextSel = [...cur.selectedOshis, m.member_key].slice(0, 5);
+        }
+        const nextPri = cur.primaryOshi === "none" && nextSel.length > 0 ? nextSel[0] : (nextSel.includes(cur.primaryOshi) ? cur.primaryOshi : (nextSel[0] || "none"));
+        engine.saveState({ selectedOshis: nextSel, primaryOshi: nextPri });
+        const priMem = nextPri !== "none" ? engine.getMember(nextPri) : null;
+        if (global.HoloUser) global.HoloUser.setPrimaryOshi(priMem ? priMem.channel_id : null);
+        renderOshiKitSettings();
+      });
+      chipsBox.appendChild(chip);
+    }
+  }
+
+  async function boot() {
+    populateYearMonthSelectors();
+    bindControls();
+    if (global.HoloOshiEngine) {
+      await global.HoloOshiEngine.init({ registryUrl: "/assets/oshi/oshi-registry-all-68.json" });
+      renderOshiKitSettings();
+      const addInput = $("meOshiAddSearch");
+      if (addInput) addInput.addEventListener("input", renderOshiKitSettings);
+      global.addEventListener("holodocchi:oshi-change", renderOshiKitSettings);
+    }
+    loadDashboard();
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", boot, { once: true });
+  } else {
+    boot();
+  }
+})(window);

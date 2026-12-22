@@ -8,6 +8,8 @@
  *     3. Member playlists & keyword search shares (/m/?member=...&q=...)
  */
 
+import { handleUserApiRoute } from "./user-auth-api.js";
+
 const MUSIC_ROUTE_RE = /^\/m\/([A-Za-z0-9_-]{11})(?:\/(\d+))?\/?$/;
 const VIEWER_VIDEO_ID_RE = /^[A-Za-z0-9_-]{11}$/;
 const PUBLIC_API_BASE = "https://holoviewer-public-api.singlebagel.workers.dev";
@@ -1050,6 +1052,12 @@ function rewriteHtml(htmlRes, meta) {
 export default {
   async fetch(request, env, ctx) {
     const url = new URL(request.url);
+
+    // -4. User Auth (/auth/*) and Watch History API (/api/user/*)
+    if (url.pathname.startsWith("/auth/") || url.pathname.startsWith("/api/user/")) {
+      const apiRes = await handleUserApiRoute(request, env, url);
+      if (apiRes) return apiRes;
+    }
 
     // -3. Edge-cached lightweight AI quick-lookup endpoints (/ai/v1/today.json, /ai/v1/status.json, find-video, find-song)
     if (request.method === "GET" || request.method === "HEAD") {
