@@ -66,7 +66,6 @@
       <div class="me-section-head">
         <div>
           <h2>觀看總覽</h2>
-          <p id="meRangeHint" class="me-range-hint">目前統計範圍：全站累計全部（下方所有圖表與成員佔比皆同步連動）</p>
         </div>
         <div class="me-filter-bar">
           <div id="meRangeTabs" class="me-range-tabs" role="tablist" aria-label="統計時間範圍">
@@ -114,8 +113,7 @@
 
     <div class="me-two-col">
       <section class="card-box me-panel">
-        <h2>Hololive 68 人探索星圖（引力氣泡圖）</h2>
-        <p class="me-panel-note">最常看的成員為主星居中，其餘成員與未探索的出道期數沿 3D 軌道由內而外繞行（可拖曳旋轉視角，滑鼠移上暫停方便點擊）。</p>
+        <h2>Hololive 68 人探索星圖</h2>
         <div class="me-constellation-wrap">
           <div id="meConstellation" class="me-constellation" aria-label="Hololive 成員探索引力星圖"></div>
           <div id="meBubbleInspector" class="me-bubble-inspector">
@@ -126,7 +124,6 @@
 
       <section class="card-box me-panel">
         <h2>最常看成員與觀看佔比</h2>
-        <p id="meRankNote" class="me-panel-note">佔比會隨上方時間範圍（全部／近 30 天／近 7 天／指定年月）同步重新計算。</p>
         <div id="meChannelRank" class="me-rank-list"></div>
       </section>
     </div>
@@ -136,7 +133,6 @@
         <h2>我的關注成員（人）</h2>
         <button id="meTogglePickerBtn" class="me-secondary-btn" type="button">+ 瀏覽全部 68 位成員</button>
       </div>
-      <p class="me-panel-note">關注成員後，她在首頁開播會優先置頂並以應援色高亮（絕不隱藏其他成員）。</p>
       <div id="meMemberPicker" class="me-picker" hidden>
         <input id="meMemberSearch" class="me-search-input" type="search" placeholder="搜尋成員名稱（例：百鬼、蘿蔔子、Pekora、486）" autocomplete="off">
         <div id="meMemberGrid" class="me-picker-grid"></div>
@@ -145,7 +141,7 @@
     </section>
 
     <section class="card-box me-panel">
-      <h2>最近觀看紀錄（點擊標題可接續播放）</h2>
+      <h2>最近觀看紀錄</h2>
       <div id="meRecentList" class="me-recent-list"></div>
     </section>
     </div>
@@ -153,19 +149,10 @@
     <div id="mePaneSaved" class="me-tab-pane" role="tabpanel" hidden>
       <section class="card-box me-panel">
         <div class="me-panel-head-row">
-          <div>
-            <h2>我的收藏影片（稍後觀看）</h2>
-            <p class="me-panel-note">與歷史直播相同：單擊卡片可複選多部影片一起開啟自訂多視角觀看，點「觀看」按鈕或雙擊卡片直接單窗播放。</p>
-          </div>
+          <h2>我的收藏影片</h2>
         </div>
 
-        <div id="meSavedAuthGate" class="me-auth-gate" hidden>
-          <p class="me-auth-gate-title">登入 Google 帳號即可使用「我的收藏」</p>
-          <p class="me-auth-gate-desc">收藏清單會綁定你的帳號跨裝置同步，可在首頁、歷史直播或播放器中一鍵收藏想補檔的影片，並在這裡自由勾選開啟多視角觀看。</p>
-          <a class="me-primary-btn" href="/auth/google/start?next=%2Fme%2F%3Ftab%3Dsaved">使用 Google 登入</a>
-        </div>
-
-        <div id="meSavedWorkspace" hidden>
+        <div id="meSavedWorkspace">
           <div class="me-saved-toolbar">
             <input id="meSavedSearch" class="me-search-input" type="search" placeholder="搜尋收藏的影片標題或成員名稱…" autocomplete="off">
             <select id="meSavedChannelFilter" class="me-select" aria-label="依成員篩選收藏">

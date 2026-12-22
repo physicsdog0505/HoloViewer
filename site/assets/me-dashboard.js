@@ -1094,7 +1094,8 @@
     const favVideos = Array.isArray(data.favorites) ? data.favorites.filter((f) => f.target_type === "video") : [];
     const totalRoster = Math.max(68, memberDirectory.length);
 
-    $("meRangeHint").textContent = `目前統計範圍：${rangeLabel}（總時長、探索星圖、每日趨勢與成員佔比皆同步連動）`;
+    const rangeHintEl = $("meRangeHint");
+    if (rangeHintEl) rangeHintEl.textContent = `目前統計範圍：${rangeLabel}（總時長、探索星圖、每日趨勢與成員佔比皆同步連動）`;
     $("kpiHoursLabel").textContent = `累計總觀看時長（${rangeLabel}）`;
     $("kpiHours").textContent = formatDuration(summary.total_seconds);
     $("kpiVideos").textContent = `${summary.total_videos} 支`;
@@ -1533,21 +1534,18 @@
 
   function renderSavedVideosTab(favVideos, recent, state) {
     const badge = $("meSavedTabCount");
-    const authGate = $("meSavedAuthGate");
     const workspace = $("meSavedWorkspace");
     const grid = $("meSavedGrid");
-    if (!authGate || !workspace || !grid) return;
+    if (!workspace || !grid) return;
 
     if (!state.authenticated) {
       if (badge) badge.hidden = true;
-      authGate.hidden = false;
       workspace.hidden = true;
       selectedSavedVideos.clear();
       updateSavedSelectionBar();
       return;
     }
 
-    authGate.hidden = true;
     workspace.hidden = false;
     if (badge) {
       badge.textContent = String(favVideos.length);

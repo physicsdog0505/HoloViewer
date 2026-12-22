@@ -753,33 +753,6 @@ html.dark .me-danger-btn {
   display: none !important;
 }
 
-/* Login-required gate for Saved Videos */
-.me-auth-gate {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  text-align: center;
-  gap: 10px;
-  padding: 36px 20px;
-  border-radius: 12px;
-  border: 1px dashed rgba(128, 128, 128, 0.32);
-  background: rgba(128, 128, 128, 0.04);
-}
-
-.me-auth-gate-title {
-  margin: 0;
-  font-size: 16px;
-  font-weight: 700;
-}
-
-.me-auth-gate-desc {
-  margin: 0 0 6px;
-  max-width: 460px;
-  font-size: 13.5px;
-  opacity: 0.78;
-  line-height: 1.6;
-}
-
 /* Saved Videos toolbar & card grid */
 .me-saved-toolbar {
   display: grid;
