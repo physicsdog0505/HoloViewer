@@ -482,7 +482,7 @@
     for (const p of ring1Pts) {
       linesG.appendChild(svgEl("line", {
         x1: cx, y1: cy, x2: p.x.toFixed(1), y2: p.y.toFixed(1),
-        stroke: "currentColor", "stroke-opacity": "0.14", "stroke-width": "1",
+        stroke: "currentColor", "stroke-opacity": "0.2", "stroke-width": "1.1",
       }));
     }
     for (let i = 0; i < ring1Pts.length; i++) {
@@ -515,35 +515,65 @@
       const st = statByCh.get(m.channel_id);
       const ratio = Math.sqrt(Number(st.watch_seconds || 0) / maxSec);
       const radius = rankIdx === 0 ? 31 : Math.round(14 + ratio * 13); // 14..27px, primary=31px
-      const g = svgEl("g", { class: rankIdx === 0 ? "bubble-node" : "bubble-node me-bubble-upright" });
+      const accent = m.accent || "#5b8def";
+      const g = svgEl("g", { class: rankIdx === 0 ? "bubble-node me-watched-star is-primary" : "bubble-node me-watched-star me-bubble-upright" });
+      g.style.setProperty("--star-glow", accent);
       if (rankIdx > 0) {
         g.style.transformOrigin = `${x.toFixed(1)}px ${y.toFixed(1)}px`;
       }
 
       if (rankIdx === 0) {
-        // Subtle celestial halo & 4 accent star glints around primary star
-        const glowId = "hv-primary-halo";
-        const radGrad = svgEl("radialGradient", { id: glowId });
-        radGrad.appendChild(svgEl("stop", { offset: "0%", "stop-color": m.accent || "#5b8def", "stop-opacity": "0.34" }));
-        radGrad.appendChild(svgEl("stop", { offset: "70%", "stop-color": m.accent || "#5b8def", "stop-opacity": "0.1" }));
-        radGrad.appendChild(svgEl("stop", { offset: "100%", "stop-color": m.accent || "#5b8def", "stop-opacity": "0" }));
-        defs.appendChild(radGrad);
-        g.appendChild(svgEl("circle", { cx: x.toFixed(1), cy: y.toFixed(1), r: String(radius + 16), fill: `url(#${glowId})` }));
+        // Multi-layer luminous radial nebula aura + pulsing corona + 4 accent star glints
+        const outerGlowId = "hv-primary-halo-outer";
+        const outerGrad = svgEl("radialGradient", { id: outerGlowId });
+        outerGrad.appendChild(svgEl("stop", { offset: "0%", "stop-color": accent, "stop-opacity": "0.72" }));
+        outerGrad.appendChild(svgEl("stop", { offset: "45%", "stop-color": accent, "stop-opacity": "0.34" }));
+        outerGrad.appendChild(svgEl("stop", { offset: "78%", "stop-color": accent, "stop-opacity": "0.1" }));
+        outerGrad.appendChild(svgEl("stop", { offset: "100%", "stop-color": accent, "stop-opacity": "0" }));
+        defs.appendChild(outerGrad);
         g.appendChild(svgEl("circle", {
-          cx: x.toFixed(1), cy: y.toFixed(1), r: String(radius + 6),
-          fill: "none", stroke: m.accent || "#5b8def", "stroke-opacity": "0.35", "stroke-dasharray": "2 4",
+          cx: x.toFixed(1), cy: y.toFixed(1), r: String(radius + 44),
+          fill: `url(#${outerGlowId})`,
+          class: "me-halo-breathe",
+        }));
+
+        const innerGlowId = "hv-primary-halo-inner";
+        const innerGrad = svgEl("radialGradient", { id: innerGlowId });
+        innerGrad.appendChild(svgEl("stop", { offset: "55%", "stop-color": accent, "stop-opacity": "0.8" }));
+        innerGrad.appendChild(svgEl("stop", { offset: "100%", "stop-color": accent, "stop-opacity": "0" }));
+        defs.appendChild(innerGrad);
+        g.appendChild(svgEl("circle", {
+          cx: x.toFixed(1), cy: y.toFixed(1), r: String(radius + 14),
+          fill: `url(#${innerGlowId})`,
+        }));
+
+        g.appendChild(svgEl("circle", {
+          cx: x.toFixed(1), cy: y.toFixed(1), r: String(radius + 7),
+          fill: "none", stroke: accent, "stroke-opacity": "0.52", "stroke-width": "1.2", "stroke-dasharray": "2 4",
         }));
         for (let k = 0; k < 4; k++) {
           const ga = (k * Math.PI) / 2 + Math.PI / 4;
-          const gx = x + Math.cos(ga) * (radius + 9);
-          const gy = y + Math.sin(ga) * (radius + 9);
+          const gx = x + Math.cos(ga) * (radius + 11);
+          const gy = y + Math.sin(ga) * (radius + 11);
           g.appendChild(svgEl("path", {
-            d: fourPointStarPath(gx, gy, 4.4, 1.5),
-            fill: m.accent || "#5b8def",
-            "fill-opacity": "0.75",
+            d: fourPointStarPath(gx, gy, 5.2, 1.7),
+            fill: accent,
+            "fill-opacity": "0.9",
             class: "me-star-twinkle",
           }));
         }
+      } else {
+        // Individual member-accent penlight halo for every watched star
+        const starGlowId = `hv-star-glow-${rankIdx}`;
+        const starGrad = svgEl("radialGradient", { id: starGlowId });
+        starGrad.appendChild(svgEl("stop", { offset: "45%", "stop-color": accent, "stop-opacity": "0.55" }));
+        starGrad.appendChild(svgEl("stop", { offset: "78%", "stop-color": accent, "stop-opacity": "0.18" }));
+        starGrad.appendChild(svgEl("stop", { offset: "100%", "stop-color": accent, "stop-opacity": "0" }));
+        defs.appendChild(starGrad);
+        g.appendChild(svgEl("circle", {
+          cx: x.toFixed(1), cy: y.toFixed(1), r: String(radius + 15),
+          fill: `url(#${starGlowId})`,
+        }));
       }
 
       // Base accent color circle

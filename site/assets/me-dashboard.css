@@ -1009,6 +1009,27 @@ html.dark .me-danger-btn {
   }
 }
 
+@keyframes meHaloBreathe {
+  0%, 100% {
+    opacity: 0.72;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+.me-constellation .me-watched-star {
+  filter: drop-shadow(0 0 7px var(--star-glow, rgba(91, 141, 239, 0.55)));
+}
+
+.me-constellation .me-watched-star.is-primary {
+  filter: drop-shadow(0 0 14px var(--star-glow, rgba(91, 141, 239, 0.75)));
+}
+
+.me-constellation .me-halo-breathe {
+  animation: meHaloBreathe 4.2s ease-in-out infinite;
+}
+
 .me-constellation {
   border-radius: 14px;
   overflow: hidden;
