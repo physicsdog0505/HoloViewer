@@ -955,8 +955,8 @@ html.home-preboot:not(.home-hydrated) #homeDynamic{visibility:hidden}
 
 .mobile-bottom-dock{display:none}
 @media(max-width:760px){
-  body{padding-bottom:calc(76px + env(safe-area-inset-bottom))}
-  .client-main{padding-bottom:calc(86px + env(safe-area-inset-bottom))}
+  body{padding-bottom:calc(64px + env(safe-area-inset-bottom))}
+  .client-main{padding-bottom:12px}
   .client-rail{display:none!important}
   .mobile-nav-button,.mobile-nav{display:none!important}
   .mobile-bottom-dock{
@@ -1143,7 +1143,7 @@ html.home-preboot:not(.home-hydrated) #homeDynamic{visibility:hidden}
 .history-chapter-more-wrap{display:flex;justify-content:center;margin-top:16px}
 .history-chapter-more{min-height:38px;padding:8px 18px;font-weight:700}
 @media(max-width:760px){
- .history-chapter-results{padding-bottom:84px}
+ .history-chapter-results{padding-bottom:16px}
  .history-chapter-grid{grid-template-columns:minmax(0,1fr)}
  .history-chapter-card{padding:11px 12px}
  .mobile-bottom-dock{

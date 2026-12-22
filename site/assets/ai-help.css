@@ -173,6 +173,7 @@ body.custom-session-watching .ai-help-footer{
 }
 @media(max-width:760px){
   .ai-help-footer{
-    margin-bottom:calc(74px + env(safe-area-inset-bottom));
+    margin:14px auto 8px;
+    padding:12px 16px;
   }
 }
