@@ -459,7 +459,7 @@
     svg.appendChild(bgG);
 
     // Hairline inner watched orbit rings
-    for (const r of [74, 124]) {
+    for (const r of [80, 132]) {
       svg.appendChild(svgEl("circle", {
         cx, cy, r,
         fill: "none",
@@ -558,11 +558,11 @@
 
     innerRing1.forEach((m, i) => {
       const a = (i / Math.max(1, innerRing1.length)) * Math.PI * 2 - Math.PI / 2 + 0.25;
-      placedInner.push({ m, rankIdx: i + 1, x: cx + Math.cos(a) * 74, y: cy + Math.sin(a) * 74, ring: 1 });
+      placedInner.push({ m, rankIdx: i + 1, x: cx + Math.cos(a) * 80, y: cy + Math.sin(a) * 80, ring: 1 });
     });
     innerRing2.forEach((m, i) => {
       const a = (i / Math.max(1, innerRing2.length)) * Math.PI * 2 - Math.PI / 2 + 0.75;
-      placedInner.push({ m, rankIdx: i + 1 + innerRing1.length, x: cx + Math.cos(a) * 124, y: cy + Math.sin(a) * 124, ring: 2 });
+      placedInner.push({ m, rankIdx: i + 1 + innerRing1.length, x: cx + Math.cos(a) * 132, y: cy + Math.sin(a) * 132, ring: 2 });
     });
 
     // Razor-thin constellation filaments linking primary star -> ring 1 -> ring 2
@@ -604,7 +604,7 @@
     function drawWatchedStar(m, rankIdx, x, y, parentG) {
       const st = statByCh.get(m.channel_id);
       const ratio = Math.sqrt(Number(st.watch_seconds || 0) / maxSec);
-      const radius = rankIdx === 0 ? 28 : Math.round(13 + ratio * 10); // crisp jewel-like 13..23px, primary=28px
+      const radius = rankIdx === 0 ? 36 : Math.round(17 + ratio * 11); // larger & clearer 17..28px, primary=36px
       const accent = m.accent || "#5b8def";
       const isFav = state.favorites.has(m.channel_id);
       const g = svgEl("g", { class: rankIdx === 0 ? "bubble-node me-watched-star is-primary" : "bubble-node me-watched-star me-bubble-upright" });
@@ -718,11 +718,11 @@
       const shortName = m.name.replace(/\s*Ch\.?$/i, "").slice(0, 6);
       const label = svgEl("text", {
         x: x.toFixed(1),
-        y: (y + radius + (rankIdx === 0 ? 13 : 11)).toFixed(1),
+        y: (y + radius + (rankIdx === 0 ? 15 : 12)).toFixed(1),
         "text-anchor": "middle",
         fill: "currentColor",
-        "fill-opacity": rankIdx === 0 ? "0.95" : "0.78",
-        "font-size": rankIdx === 0 ? "10.5" : "8.8",
+        "fill-opacity": rankIdx === 0 ? "0.95" : "0.84",
+        "font-size": rankIdx === 0 ? "12" : "10",
         "font-weight": rankIdx === 0 ? "700" : "600",
         "letter-spacing": "0.02em",
       });
