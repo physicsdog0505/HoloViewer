@@ -1063,7 +1063,7 @@
         const meta = el("span", "me-rank-meta");
         meta.appendChild(el("span", "", `${c.percentage}% · ${formatDuration(c.watch_seconds)}`));
         const isFav = state.favorites.has(c.channel_id);
-        const followBtn = el("button", "me-follow-btn", isFav ? "✓ 已關注" : "+ 關注成員");
+        const followBtn = el("button", "me-follow-btn", isFav ? "✓ 已關注" : "+ 關注");
         followBtn.type = "button";
         followBtn.setAttribute("aria-pressed", String(isFav));
         followBtn.addEventListener("click", async () => {

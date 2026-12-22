@@ -454,11 +454,18 @@
   gap: 10px;
 }
 
+.me-rank-list {
+  max-height: 495px;
+  overflow-y: auto;
+  padding-right: 4px;
+  gap: 8px;
+}
+
 .me-rank-item {
   display: flex;
   flex-direction: column;
-  gap: 5px;
-  padding: 10px 12px;
+  gap: 6px;
+  padding: 8px 11px;
   border-radius: 10px;
   background: rgba(128, 128, 128, 0.06);
   cursor: pointer;
@@ -480,11 +487,30 @@
   justify-content: space-between;
   align-items: center;
   gap: 8px;
+  min-width: 0;
 }
 
 .me-rank-name {
-  font-size: 14px;
+  font-size: 13.5px;
   font-weight: 700;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.me-rank-meta {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.me-rank-meta .me-follow-btn {
+  white-space: nowrap;
+  flex-shrink: 0;
 }
 
 .me-rank-meta {
