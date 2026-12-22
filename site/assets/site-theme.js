@@ -21,6 +21,38 @@
     return Boolean(window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches);
   }
 
+  function syncThemeChrome() {
+    var head = document.head;
+    if (!head) return;
+    var metas = Array.prototype.slice.call(head.querySelectorAll('meta[name="theme-color"]'));
+    // Preserve pages with a fixed non-media theme-color (e.g. /viewer/ #050608)
+    if (
+      metas.length === 1 &&
+      !metas[0].hasAttribute("media") &&
+      metas[0].dataset.siteThemeManaged !== "1"
+    ) {
+      return;
+    }
+    var dark = isDarkNow();
+    var color = dark ? "#111113" : "#faf7f3";
+    var managed = head.querySelector('meta[name="theme-color"][data-site-theme-managed="1"]');
+    metas.forEach(function (m) {
+      if (m !== managed) m.remove();
+    });
+    if (!managed) {
+      managed = document.createElement("meta");
+      managed.name = "theme-color";
+      managed.dataset.siteThemeManaged = "1";
+      head.appendChild(managed);
+    }
+    managed.setAttribute("content", color);
+
+    var appleStatus = head.querySelector('meta[name="apple-mobile-web-app-status-bar-style"]');
+    if (appleStatus) {
+      appleStatus.setAttribute("content", dark ? "black" : "default");
+    }
+  }
+
   function svgIcons() {
     return (
       '<svg class="st-ico st-ico-moon" viewBox="0 0 24 24" aria-hidden="true">' +
@@ -52,6 +84,7 @@
       localStorage.setItem(STORAGE_KEY, next);
     } catch (_) {}
     updateButtons();
+    syncThemeChrome();
   }
 
   function mountToggles() {
@@ -151,9 +184,21 @@
   }
 
   function boot() {
+    syncThemeChrome();
     mountToggles();
     initMobileAutoHideBars();
+    if (window.matchMedia) {
+      var colorMq = window.matchMedia("(prefers-color-scheme: dark)");
+      if (typeof colorMq.addEventListener === "function") {
+        colorMq.addEventListener("change", function () {
+          updateButtons();
+          syncThemeChrome();
+        });
+      }
+    }
   }
+
+  window.__holoSyncThemeChrome = syncThemeChrome;
 
   if (document.readyState === "loading") {
     document.addEventListener("DOMContentLoaded", boot);

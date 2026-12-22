@@ -63,6 +63,7 @@
 :root[data-theme="dark"] {
   color-scheme: dark;
   --bg: #111113;
+  background-color: var(--bg);
   --surface: #1b1b1f;
   --surface-2: #26262c;
   --text: #f3f2f0;
@@ -639,6 +640,7 @@
   :root:not([data-theme="light"]) {
     color-scheme: dark;
     --bg: #111113;
+    background-color: var(--bg);
     --surface: #1b1b1f;
     --surface-2: #26262c;
     --text: #f3f2f0;

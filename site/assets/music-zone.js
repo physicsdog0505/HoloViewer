@@ -2675,6 +2675,9 @@
           localStorage.setItem("holodocchi.music.theme", next);
         } catch (_) {}
         syncThemeBtnLabel();
+        if (typeof window.__holoSyncMusicThemeChrome === "function") {
+          window.__holoSyncMusicThemeChrome();
+        }
       };
     }
     $("mzBackToBrowse").onclick = () => openBrowseRoute(true, { minimize: true });
@@ -2717,6 +2720,9 @@
         } else if (pocketPrevThemeColor !== null) {
           meta.setAttribute("content", pocketPrevThemeColor);
           pocketPrevThemeColor = null;
+        }
+        if (typeof window.__holoSyncMusicThemeChrome === "function") {
+          window.__holoSyncMusicThemeChrome();
         }
       }
     }
