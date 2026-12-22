@@ -2719,6 +2719,11 @@ function showPttUnavailable(message,meta='無可用專串'){
  pttFeed.replaceChildren(node('div',message,'ptt-empty'));
  pttNewest.hidden=true;
 }
+function shiftTaipeiDay(day,deltaDays){
+ const ms=Date.parse(String(day||'')+'T12:00:00+08:00');
+ if(!Number.isFinite(ms))return '';
+ return taipeiDayForDate(new Date(ms+deltaDays*86400000));
+}
 async function loadLivePtt(){
  pttPanel.hidden=false;
  pttTitle.textContent='PTT 今日專串';
@@ -2729,7 +2734,27 @@ async function loadLivePtt(){
   if(data?.schema_version!=='public-consumer-v1'||!Array.isArray(data.pushes))throw new Error('資料格式錯誤');
   const rows=data.pushes.filter(row=>row&&typeof row.content==='string');
   if(!pttLoaded){
-   pttFeed.replaceChildren(...rows.map(pttRow));
+   let combined=rows;
+   if(rows.length<300){
+    const prevDay=shiftTaipeiDay(day,-1);
+    const need=Math.min(300,300-rows.length);
+    if(prevDay&&need>0){
+     try{
+      const prevData=await api('/v1/ptt/today?day='+encodeURIComponent(prevDay)+'&limit='+need);
+      if(prevData?.schema_version==='public-consumer-v1'&&Array.isArray(prevData.pushes)){
+       const prevRows=prevData.pushes.filter(row=>row&&typeof row.content==='string');
+       const seen=new Set();
+       combined=[];
+       for(const r of [...prevRows,...rows]){
+        const key=pttKey(r);
+        if(!seen.has(key)){seen.add(key);combined.push(r);}
+       }
+       if(combined.length>300)combined=combined.slice(-300);
+      }
+     }catch{}
+    }
+   }
+   pttFeed.replaceChildren(...combined.map(pttRow));
    pttLoaded=true;
   }else{
    const seen=new Set([...pttFeed.children].map(el=>el.dataset.pushId));
