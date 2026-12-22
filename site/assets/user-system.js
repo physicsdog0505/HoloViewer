@@ -632,153 +632,31 @@
     if (!userState.loaded) return;
 
     const oshiProf = userState.primaryOshi && oshiProfilesCache ? oshiProfilesCache.get(userState.primaryOshi) : null;
-    const btn = makeEl("button", oshiProf ? "hv-user-btn has-oshi" : "hv-user-btn");
-    btn.type = "button";
-    btn.setAttribute("aria-expanded", "false");
-    btn.setAttribute("aria-haspopup", "menu");
-    btn.setAttribute(
-      "aria-label",
-      oshiProf ? `我的主推：${oshiProf.name}（開啟帳號與版面選單）` : "使用者登入與我的專區"
-    );
-    btn.title = oshiProf ? `我的主推：${oshiProf.name}` : (userState.authenticated ? (userState.user?.name || "我的帳號") : "登入 / 切換主推版面");
+    const link = makeEl("a", oshiProf ? "hv-user-btn has-oshi" : "hv-user-btn");
+    link.href = "/me/";
+    const label = userState.authenticated
+      ? `${userState.user?.name || "我的帳號"}（前往我的專區）`
+      : "登入 / 我的專區";
+    link.setAttribute("aria-label", label);
+    link.title = label;
 
     if (oshiProf && oshiProf.avatar_url) {
       const img = makeEl("img", "hv-user-avatar");
       img.src = oshiProf.avatar_url;
       img.alt = "";
       img.referrerPolicy = "no-referrer";
-      btn.appendChild(img);
+      link.appendChild(img);
     } else if (userState.authenticated && userState.user && userState.user.avatar) {
       const img = makeEl("img", "hv-user-avatar");
       img.src = userState.user.avatar;
       img.alt = "";
       img.referrerPolicy = "no-referrer";
-      btn.appendChild(img);
+      link.appendChild(img);
     } else {
-      btn.appendChild(makeUserSilhouetteSvg());
+      link.appendChild(makeUserSilhouetteSvg());
     }
 
-    const menu = makeEl("div", "hv-user-menu");
-    menu.hidden = true;
-
-    // Header: account status + current primary oshi
-    const head = makeEl("div", "hv-user-menu-head");
-    if (oshiProf && oshiProf.avatar_url) {
-      const img2 = makeEl("img");
-      img2.src = oshiProf.avatar_url;
-      img2.alt = "";
-      img2.referrerPolicy = "no-referrer";
-      head.appendChild(img2);
-    } else if (userState.authenticated && userState.user && userState.user.avatar) {
-      const img2 = makeEl("img");
-      img2.src = userState.user.avatar;
-      img2.alt = "";
-      img2.referrerPolicy = "no-referrer";
-      head.appendChild(img2);
-    }
-    const headText = makeEl("div");
-    headText.appendChild(
-      makeEl(
-        "div",
-        "hv-user-menu-name",
-        userState.authenticated ? (userState.user?.name || "已登入帳號") : "訪客模式（未登入）"
-      )
-    );
-    headText.appendChild(
-      makeEl(
-        "div",
-        "hv-user-menu-sub",
-        oshiProf ? `目前主推：${oshiProf.name}` : "尚未設定主推（免登入即可切換）"
-      )
-    );
-    head.appendChild(headText);
-    menu.appendChild(head);
-
-    // Quick Primary Oshi switcher (works WITHOUT login!)
-    const pickerWrap = makeEl("div", "hv-oshi-mini-picker");
-    const searchInput = document.createElement("input");
-    searchInput.type = "search";
-    searchInput.placeholder = "切換我的主推（免登入，換頭像與應援色）";
-    const listBox = makeEl("div", "hv-oshi-mini-list");
-
-    function renderMiniOshiList(query) {
-      listBox.replaceChildren();
-      const q = String(query || "").trim().toLowerCase();
-      const all = oshiProfilesCache ? Array.from(oshiProfilesCache.values()) : [];
-      const filtered = q ? all.filter((m) => m.name.toLowerCase().includes(q)) : all.slice(0, 14);
-      for (const m of filtered.slice(0, 20)) {
-        const active = userState.primaryOshi === m.channel_id;
-        const chip = makeEl("button", "hv-oshi-mini-chip", active ? `✓ ${m.name}` : m.name);
-        chip.type = "button";
-        chip.setAttribute("aria-pressed", String(active));
-        chip.addEventListener("click", () => {
-          setPrimaryOshi(active ? null : m.channel_id);
-        });
-        listBox.appendChild(chip);
-      }
-    }
-    searchInput.addEventListener("input", () => renderMiniOshiList(searchInput.value));
-    renderMiniOshiList("");
-    pickerWrap.appendChild(searchInput);
-    pickerWrap.appendChild(listBox);
-    menu.appendChild(pickerWrap);
-
-    if (userState.authenticated && userState.user) {
-      const syncLabel = makeEl("label", "hv-user-toggle-row");
-      syncLabel.appendChild(makeEl("span", "", "同步觀看紀錄到 YouTube"));
-      const syncInput = document.createElement("input");
-      syncInput.type = "checkbox";
-      syncInput.checked = Boolean(userState.user.sync_yt_embed);
-      syncInput.addEventListener("change", async () => {
-        syncInput.disabled = true;
-        await updateSettings({ sync_yt_embed: syncInput.checked });
-        syncInput.disabled = false;
-      });
-      syncLabel.appendChild(syncInput);
-      menu.appendChild(syncLabel);
-      menu.appendChild(
-        makeEl(
-          "div",
-          "hv-user-toggle-note",
-          "開啟後將改用標準 YouTube 播放器（需瀏覽器已登入 YT 且允許第三方 Cookie；Safari / 無痕可能不生效）。"
-        )
-      );
-    } else if (userState.configured) {
-      const loginLink = makeEl("a", "hv-user-menu-link", "使用 Google 登入（跨裝置同步）");
-      const next = encodeURIComponent(global.location.pathname + global.location.search);
-      loginLink.href = `/auth/google/start?next=${next}`;
-      menu.appendChild(loginLink);
-    }
-
-    const dashLink = makeEl("a", "hv-user-menu-link", "前往觀看儀表板 →");
-    dashLink.href = "/me/";
-    menu.appendChild(dashLink);
-
-    if (userState.authenticated) {
-      const logoutBtn = makeEl("button", "hv-user-menu-logout", "登出");
-      logoutBtn.type = "button";
-      logoutBtn.addEventListener("click", () => {
-        menu.hidden = true;
-        logout();
-      });
-      menu.appendChild(logoutBtn);
-    }
-
-    btn.addEventListener("click", (e) => {
-      e.stopPropagation();
-      const nextOpen = menu.hidden;
-      menu.hidden = !nextOpen;
-      btn.setAttribute("aria-expanded", String(nextOpen));
-    });
-    document.addEventListener("click", (e) => {
-      if (!slot.contains(e.target)) {
-        menu.hidden = true;
-        btn.setAttribute("aria-expanded", "false");
-      }
-    });
-
-    slot.appendChild(btn);
-    slot.appendChild(menu);
+    slot.appendChild(link);
   }
 
   function boot() {
