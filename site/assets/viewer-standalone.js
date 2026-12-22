@@ -2725,42 +2725,23 @@ function showPttUnavailable(message,meta='無可用專串'){
  pttFeed.replaceChildren(node('div',message,'ptt-empty'));
  pttNewest.hidden=true;
 }
-function shiftTaipeiDay(day,deltaDays){
- const ms=Date.parse(String(day||'')+'T12:00:00+08:00');
- if(!Number.isFinite(ms))return '';
- return taipeiDayForDate(new Date(ms+deltaDays*86400000));
-}
+let pttRetryTimer=0;
 async function loadLivePtt(){
  pttPanel.hidden=false;
  pttTitle.textContent='PTT 今日專串';
  const day=taipeiDay();
  const beforeAtBottom=pttFollowing||pttAtBottom();
  try{
-  const data=await api('/v1/ptt/today?day='+encodeURIComponent(day)+'&limit=300');
+  let data;
+  try{
+   data=await api('/v1/ptt/recent?limit=300');
+  }catch{
+   data=await api('/v1/ptt/today?day='+encodeURIComponent(day)+'&limit=300');
+  }
   if(data?.schema_version!=='public-consumer-v1'||!Array.isArray(data.pushes))throw new Error('資料格式錯誤');
   const rows=data.pushes.filter(row=>row&&typeof row.content==='string');
   if(!pttLoaded){
-   let combined=rows;
-   if(rows.length<300){
-    const prevDay=shiftTaipeiDay(day,-1);
-    const need=Math.min(300,300-rows.length);
-    if(prevDay&&need>0){
-     try{
-      const prevData=await api('/v1/ptt/today?day='+encodeURIComponent(prevDay)+'&limit='+need);
-      if(prevData?.schema_version==='public-consumer-v1'&&Array.isArray(prevData.pushes)){
-       const prevRows=prevData.pushes.filter(row=>row&&typeof row.content==='string');
-       const seen=new Set();
-       combined=[];
-       for(const r of [...prevRows,...rows]){
-        const key=pttKey(r);
-        if(!seen.has(key)){seen.add(key);combined.push(r);}
-       }
-       if(combined.length>300)combined=combined.slice(-300);
-      }
-     }catch{}
-    }
-   }
-   pttFeed.replaceChildren(...combined.map(pttRow));
+   pttFeed.replaceChildren(...rows.map(pttRow));
    pttLoaded=true;
   }else{
    const seen=new Set([...pttFeed.children].map(el=>el.dataset.pushId));
@@ -2770,12 +2751,18 @@ async function loadLivePtt(){
    });
    while(pttFeed.children.length>300)pttFeed.firstElementChild?.remove();
   }
+  if(pttRetryTimer){clearTimeout(pttRetryTimer);pttRetryTimer=0;}
   const freshness=String(data.freshness?.status||'unknown');
   pttMeta.textContent=day.replaceAll('-','/')+' · '+pttFeed.children.length+' 則 · '+(freshness==='fresh'?'即時':freshness==='stale'?'資料稍舊':'狀態未知');
   if(beforeAtBottom)requestAnimationFrame(pttToLatest);
  }catch{
   pttMeta.textContent=day.replaceAll('-','/')+' · 讀取失敗';
-  if(!pttLoaded)pttFeed.replaceChildren(node('div','PTT 暫時無法讀取，稍後會自動重試。','ptt-empty'));
+  if(!pttLoaded){
+   pttFeed.replaceChildren(node('div','PTT 暫時無法讀取，稍後會自動重試。','ptt-empty'));
+   if(!pttRetryTimer){
+    pttRetryTimer=setTimeout(()=>{pttRetryTimer=0;if(!pttLoaded&&pttContext.mode==='live')void loadLivePtt();},3000);
+   }
+  }
  }
 }
 function verifiedEndedVodWindow(row){
