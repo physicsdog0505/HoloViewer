@@ -20,7 +20,7 @@
   "track_count": 7,
   "playable_track_count": 7,
   "talk_chapter_count": 1,
-  "clip_count": 3,
+  "clip_count": 5,
   "tracks": [
     {
       "track_index": 1,
@@ -159,6 +159,32 @@
       "channel_name": "Random WaEi",
       "published_at": null,
       "duration_seconds": 286,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "WohRR93HDC8",
+      "title": "RioNiko的聖誕歌回接力發表會,莫名其妙變成了互相確認體味的大會w【響咲リオナ/虎金妃笑虎/Hololive 中文精華】",
+      "channel_name": "暴走烤肉君【Hololive精華】",
+      "published_at": null,
+      "duration_seconds": 584,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ZdPZ6nyqFJ4",
+      "title": "Riona & Niko Have a BIG Christmas Announcement… 【Isaki Riona | Koganei Niko】",
+      "channel_name": "Rayin",
+      "published_at": null,
+      "duration_seconds": 501,
       "source_start_seconds": null,
       "attach_type": "stream",
       "track_index": null,

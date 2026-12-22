@@ -19,7 +19,7 @@
   "track_count": 16,
   "playable_track_count": 16,
   "talk_chapter_count": 0,
-  "clip_count": 2,
+  "clip_count": 3,
   "tracks": [
     {
       "track_index": 1,
@@ -299,6 +299,19 @@
       "channel_name": "ホロDEV_ISの部屋",
       "published_at": null,
       "duration_seconds": 496,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "uZFl8vbWtvg",
+      "title": "わためが足ツンツンできるホロメン、できないホロメン【ホロライブ切り抜き/角巻わため】",
+      "channel_name": "ぺこららら【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 164,
       "source_start_seconds": null,
       "attach_type": "stream",
       "track_index": null,

@@ -19,7 +19,7 @@
   "track_count": 14,
   "playable_track_count": 14,
   "talk_chapter_count": 14,
-  "clip_count": 0,
+  "clip_count": 2,
   "tracks": [
     {
       "track_index": 1,
@@ -360,7 +360,34 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "Fk43iqVDblw",
+      "title": "Riona Lost a Fight With Her Own Echo Effect 【Isaki Riona | FLOW GLOW】",
+      "channel_name": "Rayin",
+      "published_at": null,
+      "duration_seconds": 204,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "gLjsOfqt13Y",
+      "title": "Riona Sang So Loud the Studio Asked Her to Step Back From the Mic 【Isaki Riona | FLOW GLOW】",
+      "channel_name": "Rayin",
+      "published_at": null,
+      "duration_seconds": 252,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "Syd7I6aPyDo",
   "source_generated_at": ""
 }
