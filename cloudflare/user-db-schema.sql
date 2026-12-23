@@ -53,6 +53,19 @@ CREATE INDEX IF NOT EXISTS idx_watch_daily_user_date
 CREATE INDEX IF NOT EXISTS idx_watch_daily_user_source_date
   ON watch_daily_stats (user_id, source, stat_date DESC);
 
+CREATE TABLE IF NOT EXISTS watch_hourly_stats (
+  user_id TEXT NOT NULL,
+  channel_id TEXT NOT NULL,
+  stat_date TEXT NOT NULL,
+  stat_hour INTEGER NOT NULL CHECK (stat_hour >= 0 AND stat_hour <= 23),
+  source TEXT NOT NULL DEFAULT 'viewer' CHECK (source IN ('viewer', 'music')),
+  watch_seconds INTEGER NOT NULL DEFAULT 0,
+  PRIMARY KEY (user_id, channel_id, stat_date, stat_hour, source)
+);
+
+CREATE INDEX IF NOT EXISTS idx_watch_hourly_user_date
+  ON watch_hourly_stats (user_id, stat_date, stat_hour);
+
 CREATE TABLE IF NOT EXISTS favorites (
   user_id TEXT NOT NULL,
   target_type TEXT NOT NULL CHECK (target_type IN ('channel', 'video')),

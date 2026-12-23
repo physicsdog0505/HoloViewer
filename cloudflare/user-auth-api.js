@@ -471,6 +471,8 @@ async function handlePostWatch(request, env, url) {
   const videoTitle = cleanText(body.video_title, 200);
   const channelName = cleanText(body.channel_name, 100);
   const statDate = STAT_DATE_RE.test(String(body.stat_date || "")) ? String(body.stat_date) : utcDateStr(now);
+  const rawHour = Number(body.stat_hour);
+  const statHour = Number.isInteger(rawHour) && rawHour >= 0 && rawHour <= 23 ? rawHour : new Date(now * 1000).getUTCHours();
   const source = body.source === "music" ? "music" : "viewer";
 
   const stmts = [
@@ -497,7 +499,13 @@ async function handlePostWatch(request, env, url) {
          ON CONFLICT(user_id, channel_id, stat_date, source) DO UPDATE SET
            channel_name = CASE WHEN excluded.channel_name != '' THEN excluded.channel_name ELSE watch_daily_stats.channel_name END,
            watch_seconds = watch_daily_stats.watch_seconds + excluded.watch_seconds`
-      ).bind(userId, channelId, channelName, statDate, source, deltaSec)
+      ).bind(userId, channelId, channelName, statDate, source, deltaSec),
+      env.USER_DB.prepare(
+        `INSERT INTO watch_hourly_stats (user_id, channel_id, stat_date, stat_hour, source, watch_seconds)
+         VALUES (?, ?, ?, ?, ?, ?)
+         ON CONFLICT(user_id, channel_id, stat_date, stat_hour, source) DO UPDATE SET
+           watch_seconds = watch_hourly_stats.watch_seconds + excluded.watch_seconds`
+      ).bind(userId, channelId, statDate, statHour, source, deltaSec)
     );
   }
 
@@ -570,6 +578,7 @@ async function handleDeleteWatch(request, env, url) {
   await env.USER_DB.batch([
     env.USER_DB.prepare("DELETE FROM watch_history WHERE user_id = ?").bind(userId),
     env.USER_DB.prepare("DELETE FROM watch_daily_stats WHERE user_id = ?").bind(userId),
+    env.USER_DB.prepare("DELETE FROM watch_hourly_stats WHERE user_id = ?").bind(userId),
   ]);
   return jsonResponse({ ok: true, cleared: true });
 }
@@ -767,6 +776,50 @@ async function handleGetDashboard(request, env, url) {
     dailyByChannel[r.channel_id].push({ stat_date: r.stat_date, watch_seconds: Number(r.watch_seconds || 0) });
   }
 
+  // When the user only has 1 day of data in this range, also return 24-hour breakdown (00..23)
+  let hourlyDate = null;
+  let hourly = [];
+  const hourlyByChannel = {};
+  const dailyRows = dailyRes.results || [];
+  if (dailyRows.length === 1 && dailyRows[0]?.stat_date) {
+    hourlyDate = dailyRows[0].stat_date;
+    try {
+      const hourlyTotalStmt = env.USER_DB.prepare(
+        `SELECT stat_hour, SUM(watch_seconds) AS watch_seconds
+         FROM watch_hourly_stats
+         WHERE user_id = ? AND stat_date = ?${srcClause}
+         GROUP BY stat_hour
+         ORDER BY stat_hour ASC`
+      ).bind(userId, hourlyDate, ...srcBind);
+      const hourlyMembersStmt = filterChannelIds.length > 0
+        ? env.USER_DB.prepare(
+            `SELECT channel_id, stat_hour, SUM(watch_seconds) AS watch_seconds
+             FROM watch_hourly_stats
+             WHERE user_id = ? AND channel_id IN (${chPlaceholders}) AND stat_date = ?${srcClause}
+             GROUP BY channel_id, stat_hour
+             ORDER BY stat_hour ASC`
+          ).bind(userId, ...filterChannelIds, hourlyDate, ...srcBind)
+        : null;
+      const [hRes, hMemRes] = await Promise.all([
+        hourlyTotalStmt.all(),
+        hourlyMembersStmt ? hourlyMembersStmt.all() : Promise.resolve({ results: [] }),
+      ]);
+      hourly = (hRes.results || []).map((r) => ({
+        stat_hour: Number(r.stat_hour || 0),
+        watch_seconds: Number(r.watch_seconds || 0),
+      }));
+      for (const r of hMemRes.results || []) {
+        if (!hourlyByChannel[r.channel_id]) hourlyByChannel[r.channel_id] = [];
+        hourlyByChannel[r.channel_id].push({
+          stat_hour: Number(r.stat_hour || 0),
+          watch_seconds: Number(r.watch_seconds || 0),
+        });
+      }
+    } catch {
+      // Graceful fallback if watch_hourly_stats table is not yet migrated
+    }
+  }
+
   const totalSeconds = channelRows.reduce((sum, r) => sum + Number(r.watch_seconds || 0), 0);
   const channels = channelRows.map((r) => {
     const sec = Number(r.watch_seconds || 0);
@@ -794,6 +847,9 @@ async function handleGetDashboard(request, env, url) {
     recent: recentRes.results || [],
     daily: dailyRes.results || [],
     daily_by_channel: dailyByChannel,
+    hourly_date: hourlyDate,
+    hourly,
+    hourly_by_channel: hourlyByChannel,
     favorites: (favRes.results || []).map((f) => {
       let meta = {};
       try {

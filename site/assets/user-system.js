@@ -689,6 +689,7 @@
       delta_seconds: delta,
       last_position: Math.max(0, Math.round(session.lastPosition || 0)),
       stat_date: localDateStr(),
+      stat_hour: new Date().getHours(),
     };
 
     if (!userState.authenticated) {

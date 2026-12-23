@@ -810,7 +810,7 @@
     return { lineD, areaD };
   }
 
-  function renderDailyChart(dailyTotalRows, dailyByChannelObj) {
+  function renderDailyChart(dailyTotalRows, dailyByChannelObj, hourlyMeta, recentRows) {
     const box = $("meDailyChart");
     box.replaceChildren();
     const totalMap = new Map((dailyTotalRows || []).map((r) => [r.stat_date, Number(r.watch_seconds || 0)]));
@@ -937,12 +937,78 @@
       pushDailySpan(startStr, todayStr, "md");
     }
 
+    let isHourlyView = false;
+    let hourlyViewDate = "";
+    if (keys.length === 1) {
+      isHourlyView = true;
+      hourlyViewDate = keys[0].key;
+      const hTotalMap = new Map();
+      const hMemberMaps = new Map();
+      for (const cid of activeIds) hMemberMaps.set(cid, new Map());
+
+      const hasCloudHourly = Boolean(
+        hourlyMeta &&
+        hourlyMeta.hourly_date === hourlyViewDate &&
+        Array.isArray(hourlyMeta.hourly) &&
+        hourlyMeta.hourly.length > 0
+      );
+      if (hasCloudHourly) {
+        for (const r of hourlyMeta.hourly) {
+          const hr = Number(r.stat_hour);
+          if (hr >= 0 && hr <= 23) hTotalMap.set(hr, (hTotalMap.get(hr) || 0) + Number(r.watch_seconds || 0));
+        }
+        const hByCh = hourlyMeta.hourly_by_channel || {};
+        for (const cid of activeIds) {
+          for (const r of hByCh[cid] || []) {
+            const hr = Number(r.stat_hour);
+            if (hr >= 0 && hr <= 23) {
+              const mm = hMemberMaps.get(cid);
+              mm.set(hr, (mm.get(hr) || 0) + Number(r.watch_seconds || 0));
+            }
+          }
+        }
+      } else if (Array.isArray(recentRows) && recentRows.length > 0) {
+        // Graceful fallback for records captured before watch_hourly_stats existed: bucket by last_watched_at local hour
+        for (const r of recentRows) {
+          if (currentSource !== "all" && r.source && r.source !== currentSource) continue;
+          const ts = Number(r.last_watched_at || 0);
+          if (ts <= 0) continue;
+          const dt = new Date(ts * 1000);
+          const dStr = `${dt.getFullYear()}-${String(dt.getMonth() + 1).padStart(2, "0")}-${String(dt.getDate()).padStart(2, "0")}`;
+          if (dStr !== hourlyViewDate) continue;
+          const hr = dt.getHours();
+          const sec = Number(r.watch_seconds || 0);
+          if (sec <= 0) continue;
+          hTotalMap.set(hr, (hTotalMap.get(hr) || 0) + sec);
+          if (hMemberMaps.has(r.channel_id)) {
+            const mm = hMemberMaps.get(r.channel_id);
+            mm.set(hr, (mm.get(hr) || 0) + sec);
+          }
+        }
+      }
+
+      keys.length = 0;
+      for (let hr = 0; hr < 24; hr++) {
+        const hh = String(hr).padStart(2, "0");
+        const perMember = {};
+        for (const cid of activeIds) perMember[cid] = hMemberMaps.get(cid)?.get(hr) || 0;
+        keys.push({
+          key: `${hourlyViewDate} ${hh}:00`,
+          label: `${hh}:00`,
+          totalSec: hTotalMap.get(hr) || 0,
+          perMember,
+        });
+      }
+    }
+
     const hasOverlay = activeIds.length > 0;
     const headingEl = $("meTrendHeading");
     const clearBtn = $("meTrendClearFilter");
     const legend = el("div", "me-trend-legend");
     if (hasOverlay) {
-      headingEl.textContent = `觀看時長趨勢 · 已複選 ${activeIds.length} 位成員（對比全體總量）`;
+      headingEl.textContent = isHourlyView
+        ? `${hourlyViewDate} 24 小時觀看趨勢 · 已複選 ${activeIds.length} 位成員`
+        : `觀看時長趨勢 · 已複選 ${activeIds.length} 位成員（對比全體總量）`;
       clearBtn.hidden = false;
       const totalPill = el("span", "me-legend-pill");
       const totalDot = el("span", "me-legend-dot");
@@ -964,7 +1030,7 @@
         legend.appendChild(pill);
       }
     } else {
-      headingEl.textContent = "近期每日觀看時長趨勢";
+      headingEl.textContent = isHourlyView ? `${hourlyViewDate} 24 小時觀看時長趨勢` : "近期每日觀看時長趨勢";
       clearBtn.hidden = true;
       const totalPill = el("span", "me-legend-pill");
       const totalDot = el("span", "me-legend-dot");
@@ -1205,7 +1271,16 @@
     $("kpiFavorites").textContent = `${favChannels.length} 位 / ${favVideos.length} 支`;
 
     renderConstellation(channels, state);
-    renderDailyChart(data.daily || [], data.daily_by_channel || {});
+    renderDailyChart(
+      data.daily || [],
+      data.daily_by_channel || {},
+      {
+        hourly_date: data.hourly_date || null,
+        hourly: data.hourly || [],
+        hourly_by_channel: data.hourly_by_channel || {},
+      },
+      data.recent || []
+    );
     renderMemberPicker(state, $("meMemberSearch").value);
 
     // Channel ranking (synced with time filter)
