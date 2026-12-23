@@ -257,25 +257,25 @@ html[data-theme="dark"] [data-talent="roboco"] .tz-hero-pattern {
 
 .tz-spark {
   position: absolute;
-  bottom: -18px;
+  top: -18px;
   width: 9px;
   height: 9px;
   border-radius: 2px;
   background: linear-gradient(135deg, #ffd1e6 0%, #e86ca0 100%);
-  box-shadow: 0 0 10px rgba(232, 108, 160, 0.55);
+  box-shadow: 0 0 10px rgba(232, 108, 160, 0.62);
   opacity: 0;
   transform: rotate(45deg);
-  animation: tz-cyber-rise 10s ease-in-out infinite;
+  animation: tz-cyber-fall 10.5s linear infinite;
 }
 
 .tz-spark.is-cyan {
   background: linear-gradient(135deg, #d6f4ff 0%, #6f9eff 100%);
-  box-shadow: 0 0 10px rgba(111, 158, 255, 0.58);
+  box-shadow: 0 0 10px rgba(111, 158, 255, 0.65);
 }
 
 .tz-spark.is-plus {
-  width: 11px;
-  height: 11px;
+  width: 12px;
+  height: 12px;
   border-radius: 0;
   background: transparent;
   box-shadow: none;
@@ -291,40 +291,40 @@ html[data-theme="dark"] [data-talent="roboco"] .tz-hero-pattern {
   transform: translate(-50%, -50%);
   background: linear-gradient(135deg, #ffb8d9 0%, #86a4ff 100%);
   border-radius: 999px;
-  box-shadow: 0 0 8px rgba(196, 77, 126, 0.45);
+  box-shadow: 0 0 8px rgba(196, 77, 126, 0.55);
 }
 
-.tz-spark.is-plus::before { width: 11px; height: 2px; }
-.tz-spark.is-plus::after  { width: 2px; height: 11px; }
+.tz-spark.is-plus::before { width: 12px; height: 2px; }
+.tz-spark.is-plus::after  { width: 2px; height: 12px; }
 
-.tz-spark.s1  { left: 7%;  width: 8px;  height: 8px;  animation-duration: 9.6s;  animation-delay: 0s; }
-.tz-spark.s2  { left: 17%; animation-duration: 11.8s; animation-delay: 1.8s; }
-.tz-spark.s3  { left: 28%; width: 7px;  height: 7px;  animation-duration: 8.8s;  animation-delay: 3.6s; }
-.tz-spark.s4  { left: 39%; width: 10px; height: 10px; animation-duration: 12.4s; animation-delay: 0.9s; }
-.tz-spark.s5  { left: 49%; animation-duration: 10.6s; animation-delay: 5.2s; }
-.tz-spark.s6  { left: 60%; width: 7px;  height: 7px;  animation-duration: 9.2s;  animation-delay: 2.7s; }
-.tz-spark.s7  { left: 71%; width: 9px;  height: 9px;  animation-duration: 11.2s; animation-delay: 4.4s; }
-.tz-spark.s8  { left: 82%; animation-duration: 13.0s; animation-delay: 1.3s; }
-.tz-spark.s9  { left: 91%; width: 6px;  height: 6px;  animation-duration: 9.9s;  animation-delay: 6.1s; }
-.tz-spark.s10 { left: 34%; width: 6px;  height: 6px;  animation-duration: 12.8s; animation-delay: 7.4s; }
+.tz-spark.s1  { left: 7%;  width: 8px;  height: 8px;  animation-duration: 9.6s;  animation-delay: -2.0s; }
+.tz-spark.s2  { left: 17%; animation-duration: 11.4s; animation-delay: -5.2s; }
+.tz-spark.s3  { left: 28%; width: 7px;  height: 7px;  animation-duration: 8.8s;  animation-delay: -0.8s; }
+.tz-spark.s4  { left: 39%; width: 10px; height: 10px; animation-duration: 12.0s; animation-delay: -7.1s; }
+.tz-spark.s5  { left: 49%; animation-duration: 10.6s; animation-delay: -3.4s; }
+.tz-spark.s6  { left: 60%; width: 7px;  height: 7px;  animation-duration: 9.2s;  animation-delay: -1.5s; }
+.tz-spark.s7  { left: 71%; width: 9px;  height: 9px;  animation-duration: 11.0s; animation-delay: -6.0s; }
+.tz-spark.s8  { left: 82%; animation-duration: 12.6s; animation-delay: -2.8s; }
+.tz-spark.s9  { left: 91%; width: 7px;  height: 7px;  animation-duration: 9.8s;  animation-delay: -4.6s; }
+.tz-spark.s10 { left: 34%; width: 7px;  height: 7px;  animation-duration: 12.2s; animation-delay: -8.2s; }
 
-@keyframes tz-cyber-rise {
+@keyframes tz-cyber-fall {
   0% {
-    transform: translate3d(0, 10px, 0) rotate(45deg) scale(0.7);
+    transform: translate3d(0, -10px, 0) rotate(0deg) scale(0.75);
     opacity: 0;
   }
-  16% {
-    opacity: 0.72;
+  12% {
+    opacity: 0.82;
   }
-  55% {
-    transform: translate3d(16px, -180px, 0) rotate(90deg) scale(1);
-    opacity: 0.56;
+  52% {
+    transform: translate3d(18px, 210px, 0) rotate(90deg) scale(1);
+    opacity: 0.68;
   }
   86% {
-    opacity: 0.28;
+    opacity: 0.32;
   }
   100% {
-    transform: translate3d(-12px, -360px, 0) rotate(135deg) scale(0.65);
+    transform: translate3d(-14px, 420px, 0) rotate(180deg) scale(0.65);
     opacity: 0;
   }
 }
