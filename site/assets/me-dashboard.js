@@ -821,12 +821,46 @@
       memberMaps.set(cid, new Map(rows.map((r) => [r.stat_date, Number(r.watch_seconds || 0)])));
     }
 
-    const keys = [];
-    if (currentRange === "all" || currentRange === "year") {
-      const targetYear = currentRange === "year" && selectedYear ? selectedYear : String(new Date().getFullYear());
+    const parseDayMs = (dStr) => {
+      const [y, m, d] = String(dStr || "").split("-").map(Number);
+      if (!y || !m || !d) return NaN;
+      return Date.UTC(y, m - 1, d, 12, 0, 0);
+    };
+    const fmtDayMs = (ms) => {
+      const d = new Date(ms);
+      return `${d.getUTCFullYear()}-${String(d.getUTCMonth() + 1).padStart(2, "0")}-${String(d.getUTCDate()).padStart(2, "0")}`;
+    };
+    const nowLocal = new Date();
+    const todayStr = `${nowLocal.getFullYear()}-${String(nowLocal.getMonth() + 1).padStart(2, "0")}-${String(nowLocal.getDate()).padStart(2, "0")}`;
+    const activeDates = Array.from(totalMap.entries())
+      .filter(([, sec]) => sec > 0)
+      .map(([dStr]) => dStr)
+      .sort();
+    const earliestDateStr = activeDates.length ? activeDates[0] : todayStr;
+    const latestDateStr = activeDates.length ? activeDates[activeDates.length - 1] : todayStr;
+
+    const pushDailySpan = (startStr, endStr, labelStyle) => {
+      const sMs = parseDayMs(startStr);
+      const eMs = parseDayMs(endStr);
+      if (!Number.isFinite(sMs) || !Number.isFinite(eMs) || sMs > eMs) return;
+      for (let ms = sMs; ms <= eMs; ms += 86400 * 1000) {
+        const key = fmtDayMs(ms);
+        const [, mm, dd] = key.split("-");
+        const perMember = {};
+        for (const cid of activeIds) perMember[cid] = memberMaps.get(cid)?.get(key) || 0;
+        keys.push({
+          key,
+          label: labelStyle === "day" ? `${Number(dd)}日` : `${mm}/${dd}`,
+          totalSec: totalMap.get(key) || 0,
+          perMember,
+        });
+      }
+    };
+
+    const pushMonthlySpan = (startYm, endYm, filterYear) => {
       const byMonthTotal = new Map();
       for (const [dStr, sec] of totalMap.entries()) {
-        if (currentRange === "year" && !dStr.startsWith(`${targetYear}-`)) continue;
+        if (filterYear && !dStr.startsWith(`${filterYear}-`)) continue;
         const ym = dStr.slice(0, 7);
         byMonthTotal.set(ym, (byMonthTotal.get(ym) || 0) + sec);
       }
@@ -834,47 +868,73 @@
       for (const [cid, mMap] of memberMaps.entries()) {
         const mm = new Map();
         for (const [dStr, sec] of mMap.entries()) {
-          if (currentRange === "year" && !dStr.startsWith(`${targetYear}-`)) continue;
+          if (filterYear && !dStr.startsWith(`${filterYear}-`)) continue;
           const ym = dStr.slice(0, 7);
           mm.set(ym, (mm.get(ym) || 0) + sec);
         }
         byMonthMembers.set(cid, mm);
       }
-      for (let m = 1; m <= 12; m++) {
-        const mm = String(m).padStart(2, "0");
-        const ym = `${targetYear}-${mm}`;
+      let [cy, cm] = startYm.split("-").map(Number);
+      const [ey, em] = endYm.split("-").map(Number);
+      const multiYear = cy !== ey;
+      while (cy < ey || (cy === ey && cm <= em)) {
+        const mm = String(cm).padStart(2, "0");
+        const ym = `${cy}-${mm}`;
         const perMember = {};
         for (const cid of activeIds) perMember[cid] = byMonthMembers.get(cid)?.get(ym) || 0;
         keys.push({
           key: ym,
-          label: `${m}月`,
+          label: multiYear ? `${String(cy).slice(2)}/${mm}` : `${cm}月`,
           totalSec: byMonthTotal.get(ym) || 0,
           perMember,
-          drillMonth: { year: targetYear, mm },
+          drillMonth: { year: String(cy), mm },
         });
+        cm += 1;
+        if (cm > 12) {
+          cm = 1;
+          cy += 1;
+        }
+      }
+    };
+
+    const keys = [];
+    if (currentRange === "all") {
+      const endStr = latestDateStr > todayStr ? latestDateStr : todayStr;
+      const spanDays = Math.round((parseDayMs(endStr) - parseDayMs(earliestDateStr)) / (86400 * 1000)) + 1;
+      if (spanDays <= 31) {
+        pushDailySpan(earliestDateStr, endStr, "md");
+      } else {
+        pushMonthlySpan(earliestDateStr.slice(0, 7), endStr.slice(0, 7), "");
+      }
+    } else if (currentRange === "year") {
+      const targetYear = selectedYear || String(nowLocal.getFullYear());
+      const yearDates = activeDates.filter((d) => d.startsWith(`${targetYear}-`));
+      const yearEndCap = targetYear === String(nowLocal.getFullYear()) ? todayStr : `${targetYear}-12-31`;
+      if (yearDates.length > 0) {
+        const yStart = yearDates[0];
+        const yEnd = yearDates[yearDates.length - 1] > yearEndCap ? yearDates[yearDates.length - 1] : yearEndCap;
+        const spanDays = Math.round((parseDayMs(yEnd) - parseDayMs(yStart)) / (86400 * 1000)) + 1;
+        if (spanDays <= 31) {
+          pushDailySpan(yStart, yEnd, "md");
+        } else {
+          pushMonthlySpan(yStart.slice(0, 7), yEnd.slice(0, 7), targetYear);
+        }
+      } else {
+        pushMonthlySpan(`${targetYear}-01`, `${targetYear}-12`, targetYear);
       }
     } else if (currentRange === "month" && selectedMonth) {
       const [yStr, mStr] = selectedMonth.split("-");
       const daysInMonth = new Date(Number(yStr), Number(mStr), 0).getDate();
-      for (let d = 1; d <= daysInMonth; d++) {
-        const dd = String(d).padStart(2, "0");
-        const key = `${selectedMonth}-${dd}`;
-        const perMember = {};
-        for (const cid of activeIds) perMember[cid] = memberMaps.get(cid)?.get(key) || 0;
-        keys.push({ key, label: `${d}日`, totalSec: totalMap.get(key) || 0, perMember });
-      }
+      const monthStart = `${selectedMonth}-01`;
+      const monthEnd = `${selectedMonth}-${String(daysInMonth).padStart(2, "0")}`;
+      const startStr = earliestDateStr > monthStart && earliestDateStr <= monthEnd ? earliestDateStr : monthStart;
+      const endStr = todayStr < monthEnd && todayStr >= startStr ? todayStr : monthEnd;
+      pushDailySpan(startStr, endStr, "day");
     } else {
       const daysToShow = currentRange === "7d" ? 7 : 30;
-      for (let i = daysToShow - 1; i >= 0; i--) {
-        const d = new Date(Date.now() - i * 86400 * 1000);
-        const y = d.getFullYear();
-        const m = String(d.getMonth() + 1).padStart(2, "0");
-        const day = String(d.getDate()).padStart(2, "0");
-        const key = `${y}-${m}-${day}`;
-        const perMember = {};
-        for (const cid of activeIds) perMember[cid] = memberMaps.get(cid)?.get(key) || 0;
-        keys.push({ key, label: `${m}/${day}`, totalSec: totalMap.get(key) || 0, perMember });
-      }
+      const windowStartStr = fmtDayMs(parseDayMs(todayStr) - (daysToShow - 1) * 86400 * 1000);
+      const startStr = earliestDateStr > windowStartStr && earliestDateStr <= todayStr ? earliestDateStr : windowStartStr;
+      pushDailySpan(startStr, todayStr, "md");
     }
 
     const hasOverlay = activeIds.length > 0;
@@ -965,18 +1025,35 @@
     }));
 
     // Layer 1 (Background): Total trend
-    const totalPaths = buildSmoothPaths(totalPts, baseY);
-    if (totalPaths.areaD) {
-      svg.appendChild(svgEl("path", { d: totalPaths.areaD, fill: "url(#hv-total-grad)" }));
-      svg.appendChild(svgEl("path", {
-        d: totalPaths.lineD,
-        fill: "none",
+    if (totalPts.length === 1 && totalPts[0].totalSec > 0) {
+      const p0 = totalPts[0];
+      const barW = 36;
+      const barH = Math.max(2, baseY - p0.y);
+      svg.appendChild(svgEl("rect", {
+        x: (p0.x - barW / 2).toFixed(1),
+        y: p0.y.toFixed(1),
+        width: String(barW),
+        height: barH.toFixed(1),
+        rx: "6",
+        fill: "url(#hv-total-grad)",
         stroke: "#1a73e8",
-        "stroke-opacity": hasOverlay ? "0.32" : "1",
-        "stroke-width": hasOverlay ? "1.8" : "2.4",
-        "stroke-dasharray": hasOverlay ? "4 4" : "none",
-        "stroke-linecap": "round",
+        "stroke-opacity": hasOverlay ? "0.32" : "0.65",
+        "stroke-width": "1.5",
       }));
+    } else {
+      const totalPaths = buildSmoothPaths(totalPts, baseY);
+      if (totalPaths.areaD) {
+        svg.appendChild(svgEl("path", { d: totalPaths.areaD, fill: "url(#hv-total-grad)" }));
+        svg.appendChild(svgEl("path", {
+          d: totalPaths.lineD,
+          fill: "none",
+          stroke: "#1a73e8",
+          "stroke-opacity": hasOverlay ? "0.32" : "1",
+          "stroke-width": hasOverlay ? "1.8" : "2.4",
+          "stroke-dasharray": hasOverlay ? "4 4" : "none",
+          "stroke-linecap": "round",
+        }));
+      }
     }
 
     // Layer 2+ (Foreground): Each selected member in her own accent color
