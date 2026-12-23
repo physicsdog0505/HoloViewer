@@ -19,7 +19,7 @@
       },
     },
     roboco: {
-      href: "/roboco/",
+      href: "/robocosan/",
       channelId: "UCDqI2jOz0weumE8s7paEk6g",
       icon: "/assets/oshi/mascots/mascot_02_robosa.svg",
       label: {
