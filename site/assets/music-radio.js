@@ -1252,7 +1252,22 @@
       el("span", "mz-radio-meta-pill", T("radioListenersCount", { count: Math.max(1, radioState.listenerCount) }))
     );
 
-    const driftNode = el("span", "mz-radio-meta-pill is-synced", T("radioSyncedBadge"));
+    const isHostPaused = Boolean(
+      radioState.syncSnapshot &&
+        radioState.syncSnapshot.mode === "dj_live" &&
+        radioState.syncSnapshot.dj_state &&
+        radioState.syncSnapshot.dj_state.paused
+    );
+    const driftCls =
+      radioState.localPausedFollow || isHostPaused
+        ? "mz-radio-meta-pill is-drifted"
+        : "mz-radio-meta-pill is-synced";
+    const driftTxt = radioState.localPausedFollow
+      ? T("radioLocalPausedBadge")
+      : isHostPaused
+        ? T("radioHostPausedBadge")
+        : T("radioSyncedBadge");
+    const driftNode = el("span", driftCls, driftTxt);
     driftNode.id = "mzRadioDriftBadge";
     statusWrap.appendChild(driftNode);
 
@@ -1705,12 +1720,27 @@
 
   function notifyUserToggledPause(nowPaused) {
     if (!radioState.activeRoom) return;
-    radioState.localPausedFollow = Boolean(nowPaused);
-    if (!nowPaused) {
+    if (radioState.switchingTrack) return;
+    const isHostPaused = Boolean(
+      radioState.syncSnapshot &&
+        radioState.syncSnapshot.mode === "dj_live" &&
+        radioState.syncSnapshot.dj_state &&
+        radioState.syncSnapshot.dj_state.paused
+    );
+    if (nowPaused && isHostPaused) return;
+    const nextVal = Boolean(nowPaused);
+    if (radioState.localPausedFollow === nextVal) return;
+    radioState.localPausedFollow = nextVal;
+    if (!nextVal) {
       reconcileNow(true);
+      renderLiveRadioBar();
     } else {
       renderLiveRadioBar();
     }
+  }
+
+  function isLocalPausedFollow() {
+    return Boolean(radioState.localPausedFollow);
   }
 
   function bindMusicApp(appBridge) {
@@ -1746,6 +1776,7 @@
     handleQueueSelect,
     handleTransportStep,
     notifyUserToggledPause,
+    isLocalPausedFollow,
     onChatTabVisible,
     onChatTabHidden,
   });

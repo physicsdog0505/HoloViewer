@@ -759,6 +759,15 @@
   color: var(--muted);
 }
 
+/* Visually indicate locked prev/next transport buttons for non-host radio listeners */
+.is-radio-locked {
+  opacity: 0.36 !important;
+  cursor: not-allowed !important;
+}
+.is-radio-locked:hover {
+  opacity: 0.52 !important;
+}
+
 /* Public Playlists Discovery Sub-header inside Playlists tab */
 .mz-pl-public-section {
   margin-top: 26px;

@@ -1507,10 +1507,10 @@
       main.appendChild(titleLine);
 
       const subLine = el("div", "mz-pl-item-sub");
-      const singerTxt =
-        Array.isArray(item.singers) && item.singers.length > 0
-          ? item.singers.join(" · ")
-          : item.channel_name || "";
+      const uniqueSingers = Array.isArray(item.singers)
+        ? [...new Set(item.singers.map((s) => String(s || "").trim()).filter(Boolean))]
+        : [];
+      const singerTxt = uniqueSingers.length > 0 ? uniqueSingers.join(" · ") : item.channel_name || "";
       if (singerTxt) subLine.appendChild(el("span", "", singerTxt));
 
       const hasCustom = Boolean(item.is_custom_start || item.is_custom_end);

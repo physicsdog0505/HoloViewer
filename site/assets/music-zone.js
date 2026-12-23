@@ -1650,8 +1650,8 @@
 
       const singersEl = document.createElement("span");
       singersEl.className = "mz-track-singers";
-      const resolvedSingers = (t.sg || []).map((sg) =>
-        resolveMemberDisplayName(state.memberIndex, sg, null)
+      const resolvedSingers = dedupeStrings(
+        (t.sg || []).map((sg) => resolveMemberDisplayName(state.memberIndex, sg, null))
       );
       const isSoloHost =
         resolvedSingers.length === 1 && normalizeText(resolvedSingers[0]) === normHost;
@@ -2184,6 +2184,36 @@
     return state.playbackDriver.getCurrentOverride();
   }
 
+  function dedupeStrings(arr) {
+    if (!Array.isArray(arr) || arr.length <= 1) return Array.isArray(arr) ? arr : [];
+    const seen = new Set();
+    const out = [];
+    for (const raw of arr) {
+      const s = String(raw || "").trim();
+      if (!s || seen.has(s)) continue;
+      seen.add(s);
+      out.push(s);
+    }
+    return out;
+  }
+
+  function updateRadioTransportLockUI() {
+    const locked = Boolean(
+      state.playMode === "sync_radio" &&
+        root.HoloMusicRadio &&
+        root.HoloMusicRadio.isActive() &&
+        !root.HoloMusicRadio.isHost()
+    );
+    const tip = locked ? "同步電台由台主控制切歌" : "";
+    for (const id of ["mzPrevBtn", "mzNextBtn", "mzMiniPrevBtn", "mzMiniNextBtn", "mzPocketPrevBtn", "mzPocketNextBtn"]) {
+      const btn = $(id);
+      if (!btn) continue;
+      btn.classList.toggle("is-radio-locked", locked);
+      if (tip) btn.title = tip;
+      else btn.removeAttribute("title");
+    }
+  }
+
   async function startSyncRadioPlayback(spec, opts = {}) {
     if (!spec || !spec.room || !Array.isArray(spec.items) || spec.items.length === 0) return;
     if (!root.HoloMusicPlaylists || typeof root.HoloMusicPlaylists.createPlaybackDriver !== "function") return;
@@ -2211,6 +2241,7 @@
     if (modeSelect) modeSelect.value = "sync_radio";
     invalidatePrefetch();
     updateMiniModeUI();
+    updateRadioTransportLockUI();
 
     const item = state.playbackDriver.getCurrentItem();
     const ov = state.playbackDriver.getCurrentOverride();
@@ -2300,6 +2331,7 @@
         }
       }
     }
+    updateRadioTransportLockUI();
   }
 
   async function playCustomPlaylist(bundle, startIndex = 0, opts = {}) {
@@ -2480,10 +2512,27 @@
       $("mzAutoplayGate").hidden = true;
       setPlayPauseIcon(true);
       startPlaybackPolling();
+      if (
+        state.playMode === "sync_radio" &&
+        root.HoloMusicRadio &&
+        typeof root.HoloMusicRadio.isLocalPausedFollow === "function" &&
+        root.HoloMusicRadio.isLocalPausedFollow()
+      ) {
+        root.HoloMusicRadio.notifyUserToggledPause(false);
+      }
     } else if (ev.data === YTState.PAUSED) {
       state.isPlaying = false;
       restoreFadeVolume();
       setPlayPauseIcon(false);
+      if (
+        state.playMode === "sync_radio" &&
+        root.HoloMusicRadio &&
+        root.HoloMusicRadio.isActive() &&
+        typeof root.HoloMusicRadio.notifyUserToggledPause === "function" &&
+        !root.HoloMusicRadio.isLocalPausedFollow()
+      ) {
+        root.HoloMusicRadio.notifyUserToggledPause(true);
+      }
     } else if (ev.data === YTState.CUED) {
       // Browser may have blocked autoplay after cross-stream transition
       state.isPlaying = false;
@@ -3050,7 +3099,8 @@
           mid.appendChild(title);
 
           const subParts = [];
-          if (it.singers && it.singers.length > 0) subParts.push(it.singers.join("、"));
+          const cleanSingers = dedupeStrings(it.singers || []);
+          if (cleanSingers.length > 0) subParts.push(cleanSingers.join("、"));
           else if (it.channel_name) subParts.push(it.channel_name);
           if (it.is_custom_start || it.is_custom_end) subParts.push(T("plTrimActiveBadge"));
           if (subParts.length) {
@@ -3062,7 +3112,14 @@
 
           const ts = document.createElement("div");
           ts.className = "mz-setlist-ts";
-          ts.textContent = formatTime(it.effective_start_seconds);
+          const durSec =
+            Number(it.duration_seconds) > 0
+              ? Number(it.duration_seconds)
+              : it.effective_end_seconds != null && it.effective_end_seconds > it.effective_start_seconds
+                ? it.effective_end_seconds - it.effective_start_seconds
+                : null;
+          ts.textContent = durSec ? formatTime(durSec) : "--:--";
+          ts.title = "歌曲長度";
 
           btn.append(num, mid, ts);
           scroll.appendChild(btn);
