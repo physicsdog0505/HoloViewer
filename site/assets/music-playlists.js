@@ -361,9 +361,9 @@
     return { ok: res.ok, status: res.status, data };
   }
 
-  function notify(msg) {
+  function notify(msg, durationMs) {
     if (uiState.musicApp && typeof uiState.musicApp.showToast === "function") {
-      uiState.musicApp.showToast(msg);
+      uiState.musicApp.showToast(msg, durationMs);
     }
   }
 
@@ -1701,8 +1701,10 @@
           discord_already_linked: "此 Discord 帳號已綁定在另一個 HoloDocchi 帳號，已取消綁定以避免資料遺失",
           google_already_linked: "此 Google 帳號已綁定在另一個 HoloDocchi 帳號，已取消綁定以避免資料遺失",
           link_requires_session: "請先登入帳號後再進行綁定",
+          invalid_discord_state: "Discord 登入驗證已逾時，請重新點擊登入一次",
         };
-        notify(errMap[authErr] || `驗證未完成（${authErr}）`);
+        const msg = errMap[authErr] || `登入／綁定未完成（${authErr}）`;
+        setTimeout(() => notify(msg, 6500), 120);
         params.delete("auth_error");
         const clean = `${location.pathname}${params.toString() ? `?${params.toString()}` : ""}${location.hash || ""}`;
         history.replaceState(null, "", clean);

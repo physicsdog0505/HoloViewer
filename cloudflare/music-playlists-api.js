@@ -352,8 +352,9 @@ async function handleDiscordStart(request, env, url, helpers) {
   );
   const redirectUri = `${url.origin}/auth/discord/callback`;
 
+  const clientId = String(env.DISCORD_CLIENT_ID || "").trim();
   const authUrl = new URL("https://discord.com/api/oauth2/authorize");
-  authUrl.searchParams.set("client_id", env.DISCORD_CLIENT_ID);
+  authUrl.searchParams.set("client_id", clientId);
   authUrl.searchParams.set("redirect_uri", redirectUri);
   authUrl.searchParams.set("response_type", "code");
   authUrl.searchParams.set("scope", "identify");
@@ -419,12 +420,17 @@ async function handleDiscordCallback(request, env, url, helpers) {
   }
 
   const redirectUri = `${url.origin}/auth/discord/callback`;
+  const discordClientId = String(env.DISCORD_CLIENT_ID || "").trim();
+  const discordClientSecret = String(env.DISCORD_CLIENT_SECRET || "").trim();
   const tokenRes = await fetch("https://discord.com/api/oauth2/token", {
     method: "POST",
-    headers: { "content-type": "application/x-www-form-urlencoded" },
+    headers: {
+      "content-type": "application/x-www-form-urlencoded",
+      "user-agent": "HoloDocchi-OAuth/1.0 (https://holodocchi.com)",
+    },
     body: new URLSearchParams({
-      client_id: env.DISCORD_CLIENT_ID,
-      client_secret: env.DISCORD_CLIENT_SECRET,
+      client_id: discordClientId,
+      client_secret: discordClientSecret,
       grant_type: "authorization_code",
       code,
       redirect_uri: redirectUri,
@@ -433,7 +439,10 @@ async function handleDiscordCallback(request, env, url, helpers) {
   if (!tokenRes.ok) {
     return new Response(null, {
       status: 302,
-      headers: { location: appendAuthError(nextPath, "discord_token_failed", helpers.sanitizeNextPath), "set-cookie": clearState },
+      headers: {
+        location: appendAuthError(nextPath, `discord_token_failed_${tokenRes.status}`, helpers.sanitizeNextPath),
+        "set-cookie": clearState,
+      },
     });
   }
   const tokenData = await tokenRes.json();
@@ -445,12 +454,18 @@ async function handleDiscordCallback(request, env, url, helpers) {
   }
 
   const userRes = await fetch("https://discord.com/api/users/@me", {
-    headers: { authorization: `Bearer ${tokenData.access_token}` },
+    headers: {
+      authorization: `Bearer ${tokenData.access_token}`,
+      "user-agent": "HoloDocchi-OAuth/1.0 (https://holodocchi.com)",
+    },
   });
   if (!userRes.ok) {
     return new Response(null, {
       status: 302,
-      headers: { location: appendAuthError(nextPath, "discord_userinfo_failed", helpers.sanitizeNextPath), "set-cookie": clearState },
+      headers: {
+        location: appendAuthError(nextPath, `discord_userinfo_failed_${userRes.status}`, helpers.sanitizeNextPath),
+        "set-cookie": clearState,
+      },
     });
   }
   const profile = await userRes.json();

@@ -1088,7 +1088,7 @@
   /* ---- Toast ---- */
 
   let toastTimer = null;
-  function showToast(msg) {
+  function showToast(msg, durationMs) {
     const el = $("mzToast");
     if (!el) return;
     el.textContent = msg;
@@ -1096,7 +1096,7 @@
     clearTimeout(toastTimer);
     toastTimer = setTimeout(() => {
       el.hidden = true;
-    }, 2600);
+    }, Number(durationMs) > 0 ? Number(durationMs) : 2600);
   }
 
   async function copyText(text, successMsg) {
