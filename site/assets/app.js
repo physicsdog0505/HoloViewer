@@ -1242,7 +1242,7 @@ function renderHistorySubtitleControls(){
  entry.hidden=!configured;
  entry.disabled=configured&&historySubtitleIndexState==='unavailable';
  entry.setAttribute('aria-pressed',String(active));
- entry.textContent=active?'✓ 只看中文字幕':'只看中文字幕';
+ entry.textContent=active?'✓ 中文字幕':'中文字幕';
  status.hidden=true;status.textContent='';
 }
 function historyStateUrl(day,query=''){
@@ -1603,7 +1603,8 @@ async function loadYoutubeHistoryDiscovery({manifest,parsedSearch=null,subtitleO
  const months=historyPublishedMonths(manifest).slice().sort().reverse();
  const hasReadyIndex=subtitleOnly&&historySubtitleIndexState==='ready'&&historySubtitleAvailabilityIds.size>0;
  const effectiveTarget=hasReadyIndex?Math.max(target,historySubtitleAvailabilityIds.size):target;
- const collected=[];const matchedSubIds=new Set();let scanned=0;
+ const multiMemberSearch=Boolean(parsedSearch&&parsedSearch.members&&parsedSearch.members.length>=2);
+ const collected=[];const partialCollected=[];const matchedSubIds=new Set();let scanned=0;
  for(const month of months){
   let monthIds=null;
   if(subtitleOnly){
@@ -1624,9 +1625,21 @@ async function loadYoutubeHistoryDiscovery({manifest,parsedSearch=null,subtitleO
     return true;
    });
   }
-  if(parsedSearch)rows=historySearchRows(rows,parsedSearch).map(row=>row.item);
   const before=collected.length;
-  collected.push(...rows);scanned+=1;
+  if(parsedSearch){
+   const scoredRows=historySearchRows(rows,parsedSearch);
+   if(multiMemberSearch){
+    for(const r of scoredRows){
+     if(r.score.allMembers)collected.push(r.item);
+     else if(partialCollected.length<effectiveTarget)partialCollected.push(r.item);
+    }
+   }else{
+    collected.push(...scoredRows.map(r=>r.item));
+   }
+  }else{
+   collected.push(...rows);
+  }
+  scanned+=1;
   const hasMore=scanned<months.length&&(!hasReadyIndex||matchedSubIds.size<historySubtitleAvailabilityIds.size);
   if(collected.length>before&&typeof onProgress==='function'){
    await onProgress({items:uniqueSortedHistoryRows(collected),has_more:hasMore,months_scanned:scanned});
@@ -1634,7 +1647,10 @@ async function loadYoutubeHistoryDiscovery({manifest,parsedSearch=null,subtitleO
   if(hasReadyIndex&&matchedSubIds.size>=historySubtitleAvailabilityIds.size)break;
   if(collected.length>=effectiveTarget)break;
  }
- const items=uniqueSortedHistoryRows(collected);
+ const finalPool=multiMemberSearch&&collected.length<10
+  ?[...collected,...partialCollected.slice(0,Math.max(0,effectiveTarget-collected.length))]
+  :collected;
+ const items=uniqueSortedHistoryRows(finalPool);
  const hasMore=scanned<months.length&&(!hasReadyIndex||matchedSubIds.size<historySubtitleAvailabilityIds.size);
  return {items,total:items.length,has_more:hasMore,source:'youtube-static-discovery',months_scanned:scanned};
 }
@@ -1924,7 +1940,7 @@ function renderHistorySearchIntent(parsed,rows){
  if(historySubtitleIndexState==='ready'){
   const subtitle=document.createElement('button');
   const subActive=historySubtitleConstraintEnabled();
-  subtitle.type='button';subtitle.className='history-subtitle-filter';subtitle.textContent=subActive?'✓ 只看中文字幕':'只看中文字幕';
+  subtitle.type='button';subtitle.className='history-subtitle-filter';subtitle.textContent=subActive?'✓ 中文字幕':'中文字幕';
   subtitle.setAttribute('aria-pressed',String(subActive));
   subtitle.onclick=()=>{
    if(historySubtitleConstraintEnabled()){
@@ -2248,7 +2264,7 @@ async function loadHistory({append=false}={}){
    if(dateIntent?.kind==='range'){
     $('history-empty').textContent=searchQuery?'已搜尋此日期區間，找不到符合條件的直播。':'這個日期區間沒有可顯示的已結束直播。';
    }else{
-    const subHint=historySubtitleConstraintEnabled()?'（目前已開啟「只看中文字幕」，關閉後可搜尋更多存檔）':'';
+    const subHint=historySubtitleConstraintEnabled()?'（目前已開啟「中文字幕」，關閉後可搜尋更多存檔）':'';
     $('history-empty').textContent='已搜尋完所有可用月份，找不到符合條件的直播。'+subHint;
    }
    updateHistorySearchSummary(facetResult);
