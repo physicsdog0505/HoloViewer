@@ -25,7 +25,7 @@
   <script src="/assets/music-theme-init.js"></script>
   <link rel="stylesheet" href="/assets/music-zone.css?v=2">
   <link rel="stylesheet" href="/assets/music-playlists.css?v=4">
-  <link rel="stylesheet" href="/assets/music-radio.css?v=2">
+  <link rel="stylesheet" href="/assets/music-radio.css?v=3">
   <link rel="stylesheet" href="/assets/user-system.css?v=6">
 <link rel="alternate" type="text/markdown" href="/llms.txt" title="HoloDocchi AI Reference"><link rel="stylesheet" href="/assets/ai-help.css"><link rel="icon" type="image/png" sizes="192x192" href="/assets/icon-192.png?v=2"><link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png?v=2"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#faf7f3" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#141418" media="(prefers-color-scheme: dark)"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="apple-mobile-web-app-title" content="HoloDocchi"></head>
 <body>
@@ -364,10 +364,12 @@
             <div class="mz-setlist-mode-tabs">
               <button id="mzSetlistTabPlaylist" class="mz-pl-mini-btn is-active" type="button" data-i18n="plSetlistViewPlaylist">自訂歌單佇列</button>
               <button id="mzSetlistTabStream" class="mz-pl-mini-btn" type="button" data-i18n="plSetlistViewStream">本場原歌單</button>
+              <button id="mzSetlistTabChat" class="mz-pl-mini-btn mz-radio-chat-tab" type="button" hidden><span>聊天室</span><span id="mzRadioChatUnread" class="mz-radio-chat-unread" hidden></span></button>
             </div>
             <button id="mzSetlistEditPlBtn" class="mz-pl-mini-btn" type="button" hidden data-i18n="plTrimBtn">微調切點</button>
           </div>
           <div id="mzSetlistScroll" class="mz-setlist-scroll"></div>
+          <div id="mzRadioChatPanel" class="mz-radio-chat-panel" hidden></div>
           <div id="mzMiniResizeHandle" class="mz-mini-resize-handle" title="拖曳調整歌單高度" aria-hidden="true"><span></span></div>
         </aside>
       </div>
@@ -448,8 +450,8 @@
   <script src="/assets/vod-chapters.js"></script>
   <script src="/assets/youtube-embed-policy.js?v=2"></script>
   <script src="/assets/music-playlists.js?v=9"></script>
-  <script src="/assets/music-radio.js?v=3"></script>
-  <script src="/assets/music-zone.js?v=8"></script>
+  <script src="/assets/music-radio.js?v=4"></script>
+  <script src="/assets/music-zone.js?v=9"></script>
 <script src="/assets/ai-help.js" defer></script><script src="/assets/talent-origin.js" defer></script>
 </body>
 </html>

@@ -24,6 +24,9 @@ const VIDEO_ID_RE = /^[A-Za-z0-9_-]{11}$/;
 
 const MAX_ACTIVE_ROOMS_PER_USER = 5;
 const REACTION_COOLDOWN_MS = 750;
+const CHAT_COOLDOWN_MS = 1500;
+const CHAT_HISTORY_LIMIT = 50;
+const MAX_CHAT_TEXT_LEN = 200;
 const SPEAKING_MIN_INTERVAL_MS = 120;
 const MAX_WS_MESSAGE_BYTES = 2048;
 const MAX_RTC_SIGNAL_BYTES = 12288;
@@ -1008,10 +1011,29 @@ async function handleRadioWebSocketUpgrade(request, env, url, roomId, helpers) {
 
   const sessionUserId = await helpers.getSessionUserId(request, env);
   const isHost = Boolean(sessionUserId && sessionUserId === roomRow.owner_user_id);
+  let displayName = "";
+  if (sessionUserId && env?.USER_DB) {
+    try {
+      const uRow = await env.USER_DB.prepare(
+        `SELECT u.name,
+                (SELECT ui.provider_username FROM user_identities ui WHERE ui.user_id = u.id AND ui.provider = 'discord' LIMIT 1) AS dc_name
+         FROM users u
+         WHERE u.id = ?`
+      )
+        .bind(sessionUserId)
+        .first();
+      if (uRow) {
+        displayName = cleanLine(uRow.dc_name || uRow.name || "", 40);
+      }
+    } catch {
+      // Non-fatal fallback
+    }
+  }
 
   const doHeaders = new Headers(request.headers);
   doHeaders.set("x-radio-room-id", roomId);
   doHeaders.set("x-radio-user-id", sessionUserId || "");
+  doHeaders.set("x-radio-user-name", encodeURIComponent(displayName || ""));
   doHeaders.set("x-radio-role", isHost ? "host" : "listener");
   doHeaders.set("x-radio-peer-id", `p_${helpers.randomToken(9)}`);
 
@@ -1145,7 +1167,10 @@ export class MusicRadioRoomDO {
     this.env = env;
     this.roomId = null;
     this.lastReactionBySocket = new WeakMap();
+    this.lastChatAtBySocket = new WeakMap();
     this.lastSpeakingAtBySocket = new WeakMap();
+    this.chatHistory = [];
+    this._chatSeq = 0;
     this.lastPersistedCount = -1;
     this.lastPersistedAtMs = 0;
     this.cachedRoomBundle = null;
@@ -1292,6 +1317,7 @@ export class MusicRadioRoomDO {
         this.hostVoiceActive = false;
         this.hostSpeaking = false;
         this.activeRtcListeners.clear();
+        this.chatHistory = [];
         for (const ws of this.getActiveSockets()) {
           try {
             ws.close(1000, "room_ended");
@@ -1309,6 +1335,12 @@ export class MusicRadioRoomDO {
       const roomId = request.headers.get("x-radio-room-id") || "";
       const role = request.headers.get("x-radio-role") === "host" ? "host" : "listener";
       const userId = request.headers.get("x-radio-user-id") || "";
+      let userName = "";
+      try {
+        userName = cleanLine(decodeURIComponent(request.headers.get("x-radio-user-name") || ""), 40);
+      } catch {
+        userName = "";
+      }
       const peerId = request.headers.get("x-radio-peer-id") || this.nextFallbackPeerId();
       this.roomId = roomId;
 
@@ -1319,7 +1351,7 @@ export class MusicRadioRoomDO {
       const pair = new WebSocketPair();
       const [client, server] = Object.values(pair);
 
-      const metaObj = { roomId, role, userId, peerId };
+      const metaObj = { roomId, role, userId, userName, peerId };
       if (this.state && typeof this.state.acceptWebSocket === "function") {
         this.state.acceptWebSocket(server, [role, roomId, peerId]);
         if (typeof server.serializeAttachment === "function") {
@@ -1359,6 +1391,7 @@ export class MusicRadioRoomDO {
         peer_id: peerId,
         listener_count: count,
         snapshot,
+        chat_history: this.chatHistory,
         voice_status: {
           voice_source: roomVoiceSource,
           voice_config: roomVoiceConfig,
@@ -1444,6 +1477,55 @@ export class MusicRadioRoomDO {
         from_role: meta.role,
         server_now_ms: nowMs,
       });
+      return;
+    }
+
+    if (msg.type === "chat_send") {
+      if (!meta.userId) {
+        this.sendToSocket(ws, { type: "chat_error", error: "login_required", server_now_ms: nowMs });
+        return;
+      }
+      const lastChatAt = this.lastChatAtBySocket.get(ws) || 0;
+      if (nowMs - lastChatAt < CHAT_COOLDOWN_MS) {
+        this.sendToSocket(ws, { type: "chat_error", error: "rate_limited", server_now_ms: nowMs });
+        return;
+      }
+      const text = cleanLine(msg.text || "", MAX_CHAT_TEXT_LEN);
+      if (!text) return;
+      this.lastChatAtBySocket.set(ws, nowMs);
+      this._chatSeq += 1;
+      const chatMsg = {
+        id: `cm_${nowMs.toString(36)}_${this._chatSeq}`,
+        text,
+        author: meta.userName || (meta.role === "host" ? "台主" : "聽眾"),
+        role: meta.role,
+        ts: nowMs,
+      };
+      this.chatHistory.push(chatMsg);
+      if (this.chatHistory.length > CHAT_HISTORY_LIMIT) {
+        this.chatHistory.splice(0, this.chatHistory.length - CHAT_HISTORY_LIMIT);
+      }
+      this.broadcastJson({
+        type: "chat_message",
+        message: chatMsg,
+        server_now_ms: nowMs,
+      });
+      return;
+    }
+
+    if (msg.type === "chat_delete") {
+      if (meta.role !== "host") return;
+      const targetId = String(msg.id || "").trim();
+      if (!targetId) return;
+      const prevLen = this.chatHistory.length;
+      this.chatHistory = this.chatHistory.filter((m) => m.id !== targetId);
+      if (this.chatHistory.length !== prevLen) {
+        this.broadcastJson({
+          type: "chat_deleted",
+          id: targetId,
+          server_now_ms: nowMs,
+        });
+      }
       return;
     }
 

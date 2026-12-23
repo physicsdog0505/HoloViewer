@@ -2279,6 +2279,13 @@
 
   function exitSyncRadioMode() {
     state.activeRadioRoom = null;
+    if (state.setlistPanelMode === "chat") {
+      state.setlistPanelMode = "playlist";
+    }
+    const chatTab = $("mzSetlistTabChat");
+    const chatPanel = $("mzRadioChatPanel");
+    if (chatTab) chatTab.hidden = true;
+    if (chatPanel) chatPanel.hidden = true;
     if (state.playMode === "sync_radio") {
       state.playMode = "site_newest";
       const modeSelect = $("mzPlayModeSelect");
@@ -2968,12 +2975,42 @@
       modeBar.hidden = !hasActivePl;
       const tabPl = $("mzSetlistTabPlaylist");
       const tabSt = $("mzSetlistTabStream");
+      const tabChat = $("mzSetlistTabChat");
+      const chatPanel = $("mzRadioChatPanel");
       const editPlBtn = $("mzSetlistEditPlBtn");
-      const showPlQueue = hasActivePl && isPlaylistDrivenMode() && state.setlistPanelMode !== "stream";
+      const isRadio = state.playMode === "sync_radio";
+      if (!isRadio && state.setlistPanelMode === "chat") {
+        state.setlistPanelMode = "playlist";
+      }
+      const showChat = isRadio && state.setlistPanelMode === "chat";
+      const showPlQueue = hasActivePl && isPlaylistDrivenMode() && state.setlistPanelMode !== "stream" && !showChat;
+      const showStream = !showPlQueue && !showChat;
       if (tabPl) tabPl.classList.toggle("is-active", showPlQueue);
-      if (tabSt) tabSt.classList.toggle("is-active", !showPlQueue);
+      if (tabSt) tabSt.classList.toggle("is-active", showStream);
+      if (tabChat) {
+        tabChat.hidden = !isRadio;
+        tabChat.classList.toggle("is-active", showChat);
+      }
+      if (scroll) scroll.hidden = showChat;
+      if (chatPanel) chatPanel.hidden = !showChat;
+      if (root.HoloMusicRadio) {
+        if (showChat && typeof root.HoloMusicRadio.onChatTabVisible === "function") {
+          root.HoloMusicRadio.onChatTabVisible();
+        } else if (!showChat && typeof root.HoloMusicRadio.onChatTabHidden === "function") {
+          root.HoloMusicRadio.onChatTabHidden();
+        }
+      }
       if (editPlBtn) {
-        editPlBtn.hidden = !(hasActivePl && state.activePlaylist.playlist && state.activePlaylist.playlist.is_owner);
+        editPlBtn.hidden = showChat || !(hasActivePl && state.activePlaylist.playlist && state.activePlaylist.playlist.is_owner);
+      }
+
+      if (showChat) {
+        const headingEl = document.querySelector("#mzSetlistBlock [data-i18n='setlistHeading']");
+        if (headingEl) {
+          headingEl.textContent = (state.activeRadioRoom && state.activeRadioRoom.title) || "電台聊天室";
+        }
+        $("mzSetlistMeta").textContent = "即時聊天室 · 不留存紀錄";
+        return;
       }
 
       if (showPlQueue) {
@@ -3882,11 +3919,18 @@
     if ($("mzSetlistTabPlaylist")) {
       $("mzSetlistTabPlaylist").onclick = () => {
         state.setlistPanelMode = "playlist";
-        if (state.activePlaylist && state.playMode !== "custom_playlist") {
+        if (state.activePlaylist && !isPlaylistDrivenMode()) {
           state.playMode = "custom_playlist";
           $("mzPlayModeSelect").value = "custom_playlist";
           updateMiniModeUI();
         }
+        if (state.currentStream) renderSetlistItems(state.currentStream);
+      };
+    }
+    if ($("mzSetlistTabChat")) {
+      $("mzSetlistTabChat").onclick = () => {
+        if (state.playMode !== "sync_radio") return;
+        state.setlistPanelMode = "chat";
         if (state.currentStream) renderSetlistItems(state.currentStream);
       };
     }

@@ -317,6 +317,9 @@
     localPausedFollow: false,
     lastDriftSec: 0,
     reactionCounts: {},
+    chatMessages: [],
+    chatUnread: 0,
+    chatTabOpen: false,
   };
 
   function estimatedServerNowMs() {
@@ -746,6 +749,10 @@
     radioState.listenerCount = Math.max(1, Number(room.listener_count || 1));
     radioState.localPausedFollow = false;
     radioState.reactionCounts = {};
+    radioState.chatMessages = [];
+    radioState.chatUnread = 0;
+    radioState.chatTabOpen = false;
+    updateChatUnreadBadge();
     radioState.lastAutoSeekAtMs = Date.now();
 
     if (root.HoloMusicVoice && typeof root.HoloMusicVoice.attachRoomSession === "function") {
@@ -898,6 +905,10 @@
     }
 
     if (msg.type === "hello" || msg.type === "sync_state") {
+      if (msg.type === "hello" && Array.isArray(msg.chat_history)) {
+        radioState.chatMessages = msg.chat_history.slice(-50);
+        renderRadioChatPanel(true);
+      }
       if (msg.playlist_changed && radioState.activeRoom) {
         // Reload room playlist items when DJ hot-swapped playlist
         const detail = await apiFetch(`/api/radio/rooms/${encodeURIComponent(radioState.activeRoom.id)}`);
@@ -931,6 +942,32 @@
       radioState.reactionCounts[msg.emoji] = (radioState.reactionCounts[msg.emoji] || 0) + 1;
       spawnReactionBurstChip(msg.emoji);
       updateReactionCountNodes();
+      return;
+    }
+
+    if (msg.type === "chat_message" && msg.message) {
+      radioState.chatMessages.push(msg.message);
+      if (radioState.chatMessages.length > 50) {
+        radioState.chatMessages.splice(0, radioState.chatMessages.length - 50);
+      }
+      if (!radioState.chatTabOpen) {
+        radioState.chatUnread = Math.min(99, radioState.chatUnread + 1);
+        updateChatUnreadBadge();
+      } else {
+        renderRadioChatPanel(false);
+      }
+      return;
+    }
+
+    if (msg.type === "chat_deleted" && msg.id) {
+      radioState.chatMessages = radioState.chatMessages.filter((m) => m.id !== msg.id);
+      if (radioState.chatTabOpen) renderRadioChatPanel(false);
+      return;
+    }
+
+    if (msg.type === "chat_error") {
+      if (msg.error === "login_required") notify("請先登入帳號即可在聊天室發言");
+      else if (msg.error === "rate_limited") notify("發言太快了，請稍候一下");
       return;
     }
 
@@ -1009,6 +1046,10 @@
     radioState.activeTimeline = null;
     radioState.syncSnapshot = null;
     radioState.localPausedFollow = false;
+    radioState.chatMessages = [];
+    radioState.chatUnread = 0;
+    radioState.chatTabOpen = false;
+    updateChatUnreadBadge();
     updateRadioCountBadges();
     renderLiveRadioBar();
     if (radioState.musicApp && typeof radioState.musicApp.exitSyncRadioMode === "function") {
@@ -1234,25 +1275,6 @@
     top.append(statusWrap, actWrap);
     bar.appendChild(top);
 
-    // Bottom row: Penlight reactions + burst feed
-    const bottom = el("div", "mz-radio-bar-bottom");
-    const reactGroup = el("div", "mz-radio-reactions");
-    reactGroup.appendChild(el("span", "mz-radio-section-tag", "應援"));
-    for (const emoji of REACTIONS) {
-      const btn = el("button", "mz-radio-react-btn");
-      btn.type = "button";
-      btn.dataset.reactionEmoji = emoji;
-      btn.appendChild(el("span", "", emoji));
-      const cnt = el("span", "mz-radio-react-cnt", radioState.reactionCounts[emoji] ? String(radioState.reactionCounts[emoji]) : "");
-      btn.appendChild(cnt);
-      btn.onclick = () => sendReaction(emoji);
-      reactGroup.appendChild(btn);
-    }
-    const burstFeed = el("div", "mz-radio-burst-feed");
-    burstFeed.id = "mzRadioBurstFeed";
-    bottom.append(reactGroup, burstFeed);
-    bar.appendChild(bottom);
-
     // Host DJ Control Strip (only rendered for room host!)
     if (room.is_host) {
       const djStrip = el("div", "mz-radio-dj-strip");
@@ -1367,6 +1389,160 @@
     }, 1850);
   }
 
+  /* ---------------- Radio Live Chatroom UI ---------------- */
+
+  function formatChatTime(tsMs) {
+    try {
+      const d = new Date(Number(tsMs) || Date.now());
+      const hh = String(d.getHours()).padStart(2, "0");
+      const mm = String(d.getMinutes()).padStart(2, "0");
+      return `${hh}:${mm}`;
+    } catch {
+      return "";
+    }
+  }
+
+  function updateChatUnreadBadge() {
+    const badge = $("mzRadioChatUnread");
+    if (!badge) return;
+    if (radioState.chatUnread > 0 && !radioState.chatTabOpen && radioState.activeRoom) {
+      badge.textContent = radioState.chatUnread >= 99 ? "99+" : String(radioState.chatUnread);
+      badge.hidden = false;
+    } else {
+      badge.textContent = "";
+      badge.hidden = true;
+    }
+  }
+
+  function renderRadioChatPanel(forceScrollBottom) {
+    const panel = $("mzRadioChatPanel");
+    if (!panel || !radioState.activeRoom) return;
+
+    const prevList = panel.querySelector(".mz-radio-chat-list");
+    const wasNearBottom =
+      forceScrollBottom ||
+      !prevList ||
+      prevList.scrollHeight - prevList.scrollTop - prevList.clientHeight < 64;
+
+    let listEl = prevList;
+    let composeEl = panel.querySelector(".mz-radio-chat-compose");
+
+    if (!listEl || !composeEl) {
+      panel.replaceChildren();
+      listEl = el("div", "mz-radio-chat-list");
+      composeEl = el("div", "mz-radio-chat-compose");
+      panel.append(listEl, composeEl);
+    }
+
+    // Render message list
+    listEl.replaceChildren();
+    if (radioState.chatMessages.length === 0) {
+      const empty = el("div", "mz-radio-chat-empty");
+      empty.appendChild(el("div", "mz-radio-chat-empty-title", "還沒有人說話"));
+      empty.appendChild(el("div", "mz-radio-chat-empty-sub", "邊聽歌邊跟同房聽眾打個招呼吧"));
+      listEl.appendChild(empty);
+    } else {
+      const isRoomHost = Boolean(radioState.activeRoom && radioState.activeRoom.is_host);
+      for (const m of radioState.chatMessages) {
+        const item = el("div", "mz-radio-chat-msg" + (m.role === "host" ? " is-host" : ""));
+        const meta = el("div", "mz-radio-chat-msg-meta");
+        const authorWrap = el("div", "mz-radio-chat-author-wrap");
+        authorWrap.appendChild(el("span", "mz-radio-chat-author", m.author || "聽眾"));
+        if (m.role === "host") {
+          authorWrap.appendChild(el("span", "mz-radio-chat-host-tag", "台主"));
+        }
+        meta.appendChild(authorWrap);
+
+        const rightMeta = el("div", "mz-radio-chat-meta-right");
+        rightMeta.appendChild(el("span", "mz-radio-chat-time", formatChatTime(m.ts)));
+        if (isRoomHost && m.id) {
+          const delBtn = el("button", "mz-radio-chat-del", "×");
+          delBtn.type = "button";
+          delBtn.title = "刪除訊息";
+          delBtn.onclick = () => sendWsJson({ type: "chat_delete", id: m.id });
+          rightMeta.appendChild(delBtn);
+        }
+        meta.appendChild(rightMeta);
+
+        item.append(meta, el("div", "mz-radio-chat-text", m.text || ""));
+        listEl.appendChild(item);
+      }
+    }
+
+    if (wasNearBottom) {
+      listEl.scrollTop = listEl.scrollHeight;
+    }
+
+    // Render composer once per auth state
+    const authMode = isAuthenticated() ? "auth" : "guest";
+    if (composeEl.dataset.authMode !== authMode) {
+      composeEl.dataset.authMode = authMode;
+      composeEl.replaceChildren();
+      if (authMode === "auth") {
+        const input = el("input", "mz-radio-chat-input");
+        input.type = "text";
+        input.maxLength = 200;
+        input.placeholder = "輸入訊息與同房聽眾聊聊…";
+        input.autocomplete = "off";
+
+        const sendBtn = el("button", "mz-radio-chat-send");
+        sendBtn.type = "button";
+        sendBtn.title = "送出訊息";
+        sendBtn.setAttribute("aria-label", "送出訊息");
+        sendBtn.appendChild(
+          makeRadioSvg(["M17 3L9.5 10.5", "M17 3l-4.5 14-3-6.5L3 7.5 17 3z"], "mz-radio-btn-ico")
+        );
+
+        const doSend = () => {
+          const text = input.value.trim();
+          if (!text) return;
+          if (!radioState.wsConnected) {
+            notify("連線中，請稍候再發送");
+            return;
+          }
+          if (sendWsJson({ type: "chat_send", text })) {
+            input.value = "";
+          }
+        };
+
+        sendBtn.onclick = doSend;
+        input.addEventListener("keydown", (ev) => {
+          if (ev.isComposing || ev.keyCode === 229) return;
+          if (ev.key === "Enter") {
+            ev.preventDefault();
+            doSend();
+          }
+        });
+        composeEl.append(input, sendBtn);
+      } else {
+        const guestBar = el("div", "mz-radio-chat-guest");
+        guestBar.appendChild(el("span", "", "登入帳號即可加入聊天"));
+        const loginBtn = el("button", "mz-radio-action-btn", "登入");
+        loginBtn.type = "button";
+        loginBtn.onclick = () => {
+          if (root.HoloUser && typeof root.HoloUser.showLoginPrompt === "function") {
+            root.HoloUser.showLoginPrompt("登入後即可在電台聊天室發言");
+          } else {
+            location.href = `/auth/google/start?next=${encodeURIComponent(location.pathname + location.search)}`;
+          }
+        };
+        guestBar.appendChild(loginBtn);
+        composeEl.appendChild(guestBar);
+      }
+    }
+  }
+
+  function onChatTabVisible() {
+    radioState.chatTabOpen = true;
+    radioState.chatUnread = 0;
+    updateChatUnreadBadge();
+    renderRadioChatPanel(true);
+  }
+
+  function onChatTabHidden() {
+    radioState.chatTabOpen = false;
+  }
+
   /* ---------------- Hooks Invoked by music-zone.js ---------------- */
 
   function isActive() {
@@ -1447,5 +1623,7 @@
     handleQueueSelect,
     handleTransportStep,
     notifyUserToggledPause,
+    onChatTabVisible,
+    onChatTabHidden,
   });
 })(typeof window !== "undefined" ? window : globalThis);
