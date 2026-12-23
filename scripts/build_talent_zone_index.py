@@ -262,10 +262,10 @@ TALENT_CONFIGS: dict[str, dict[str, Any]] = {
             {"src": "/assets/talent/roboco/hero-summer-2026.jpg", "pos": "50% 15%", "url": "https://x.com/physics_dog/status/2076525219263676451"},
             {"src": "/assets/talent/roboco/hero-bunny.jpg", "pos": "50% 14%", "url": "https://x.com/physics_dog/status/1980311129781072217"},
             {"src": "/assets/talent/roboco/hero-summer-outfit.jpg", "pos": "50% 15%", "url": "https://x.com/physics_dog/status/1963328465064870305"},
+            {"src": "/assets/talent/roboco/hero-ribbon-dress.jpg", "pos": "50% 12%", "url": "https://x.com/physics_dog/status/1991968885554495511"},
             {"src": "/assets/talent/roboco/hero-new-outfit-2026.jpg", "pos": "50% 14%", "url": "https://x.com/physics_dog/status/2059989295738540210"},
             {"src": "/assets/talent/roboco/hero-birthday-2026.jpg", "pos": "50% 14%", "url": "https://x.com/physics_dog/status/2058772351756734960"},
             {"src": "/assets/talent/roboco/hero-long-hair.jpg", "pos": "50% 14%", "url": "https://x.com/physics_dog/status/2040219044432027740"},
-            {"src": "/assets/talent/roboco/preview.jpg", "pos": "50% 15%", "url": "https://x.com/physics_dog/status/1991968885554495511"},
             {"src": "/assets/talent/roboco/hero-new-hair.jpg", "pos": "50% 14%", "url": "https://x.com/physics_dog/status/1938781288280006804"},
         ],
         "illustrator": {
