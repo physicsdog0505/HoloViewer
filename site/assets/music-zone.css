@@ -365,12 +365,13 @@ code {
 /* Track preview list inside stream card */
 .mz-track-preview { display: grid; grid-template-columns: minmax(0, 1fr); gap: 4px; }
 .mz-track-row {
-  display: grid; grid-template-columns: 56px minmax(0, 1fr) auto; align-items: start; gap: 6px 10px;
+  display: grid; grid-template-columns: 56px minmax(0, 1fr) auto auto; align-items: center; gap: 6px 10px;
   padding: 7px 10px; border-radius: 10px; border: 1px solid transparent;
   background: #faf8f5; cursor: pointer; text-align: left; width: 100%;
   user-select: text;
   transition: background .12s ease, border-color .12s ease;
 }
+.mz-track-row > .mz-add-pl-btn { grid-column: 4; justify-self: end; }
 .mz-track-row:hover { background: var(--accent-soft); border-color: #c5e0ec; }
 .mz-track-row.is-match { background: #fdf3f8; border-color: #ebd0e0; }
 .mz-track-ts {
@@ -408,11 +409,12 @@ code {
 .mz-song-aliases { font-size: 11.5px; color: var(--muted); }
 .mz-perf-list { display: grid; grid-template-columns: minmax(0, 1fr); gap: 6px; }
 .mz-perf-btn {
-  display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 10px;
+  display: grid; grid-template-columns: auto minmax(0, 1fr) auto auto; align-items: center; gap: 10px;
   padding: 8px 12px; border-radius: 10px; border: 1px solid var(--line);
   background: #faf8f5; cursor: pointer; text-align: left; width: 100%;
   user-select: text;
 }
+.mz-perf-btn > .mz-add-pl-btn { grid-column: 4; justify-self: end; }
 .mz-perf-btn:hover { background: var(--accent-soft); border-color: var(--accent); }
 .mz-perf-stream {
   font-size: 12.5px; color: var(--muted);
@@ -694,11 +696,12 @@ body.has-mini-player .mz-main { padding-bottom: 120px; }
   overflow-y: auto; padding: 8px; display: grid; grid-template-columns: minmax(0, 1fr); gap: 4px;
 }
 .mz-setlist-item {
-  display: grid; grid-template-columns: 28px minmax(0, 1fr) auto; align-items: start; gap: 8px;
+  display: grid; grid-template-columns: 28px minmax(0, 1fr) auto auto; align-items: center; gap: 8px;
   padding: 9px 10px; border-radius: 11px; border: 1px solid transparent;
   background: transparent; cursor: pointer; text-align: left; width: 100%;
   user-select: text;
 }
+.mz-setlist-item > .mz-add-pl-btn { grid-column: 4; justify-self: end; }
 .mz-setlist-item:hover { background: var(--surface-2); }
 .mz-setlist-item.is-active {
   background: var(--brand-soft); border-color: #dfbdd2;
@@ -861,8 +864,9 @@ body.has-mini-player .mz-main { padding-bottom: 120px; }
   .mz-sort-label { flex-shrink: 0; }
   .mz-sort-label select { height: 34px; padding: 0 8px; }
   .mz-stream-card { grid-template-columns: minmax(0, 1fr); gap: 10px; }
-  .mz-track-row { grid-template-columns: 48px minmax(0, 1fr); gap: 3px 8px; }
+  .mz-track-row { grid-template-columns: 48px minmax(0, 1fr) auto; gap: 3px 8px; align-items: center; }
   .mz-track-singers { grid-column: 2; max-width: none; text-align: left; }
+  .mz-track-row > .mz-add-pl-btn { grid-column: 3; grid-row: 1; align-self: center; }
   .mz-clip-list { grid-template-columns: minmax(0, 1fr); }
 
   /* Mobile player: rock-solid fixed topbar + 16:9 video in portrait (zero iOS sticky jitter or top hairline gap) */
