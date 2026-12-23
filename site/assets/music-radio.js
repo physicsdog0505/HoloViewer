@@ -1150,6 +1150,25 @@
 
   /* ---------------- Player Live Radio Bar Rendering ---------------- */
 
+  function makeRadioSvg(paths, cls) {
+    const NS = "http://www.w3.org/2000/svg";
+    const svg = document.createElementNS(NS, "svg");
+    svg.setAttribute("viewBox", "0 0 20 20");
+    svg.setAttribute("aria-hidden", "true");
+    if (cls) svg.setAttribute("class", cls);
+    for (const d of paths) {
+      const p = document.createElementNS(NS, "path");
+      p.setAttribute("d", d);
+      p.setAttribute("fill", "none");
+      p.setAttribute("stroke", "currentColor");
+      p.setAttribute("stroke-width", "1.7");
+      p.setAttribute("stroke-linecap", "round");
+      p.setAttribute("stroke-linejoin", "round");
+      svg.appendChild(p);
+    }
+    return svg;
+  }
+
   function renderLiveRadioBar() {
     const bar = $("mzRadioLiveBar");
     if (!bar) return;
@@ -1163,16 +1182,15 @@
     bar.replaceChildren();
     const room = radioState.activeRoom;
     const isDjMode = room.mode === "dj_live";
+    bar.classList.toggle("is-dj-mode", isDjMode);
 
     // Top row: Live status + Room Title + Listeners + Drift + Sync/Share/Leave
     const top = el("div", "mz-radio-bar-top");
     const statusWrap = el("div", "mz-radio-bar-status");
 
-    const pill = el(
-      "span",
-      "mz-radio-live-pill" + (isDjMode ? " is-dj" : ""),
-      isDjMode ? `🎙️ ${T("radioModeDjBadge")}` : `🔴 ${T("radioMode24hBadge")}`
-    );
+    const pill = el("span", "mz-radio-live-pill" + (isDjMode ? " is-dj" : ""));
+    pill.appendChild(el("span", "mz-radio-live-dot"));
+    pill.appendChild(el("span", "", isDjMode ? "DJ 控場" : "24H 連播"));
     statusWrap.appendChild(pill);
     statusWrap.appendChild(el("span", "mz-radio-room-name", room.title));
     statusWrap.appendChild(
@@ -1184,8 +1202,13 @@
     statusWrap.appendChild(driftNode);
 
     const actWrap = el("div", "mz-radio-bar-actions");
-    const syncNowBtn = el("button", "mz-pl-mini-btn", `⚡ ${T("radioAlignNowBtn")}`);
+    const syncNowBtn = el("button", "mz-radio-action-btn");
     syncNowBtn.type = "button";
+    syncNowBtn.title = T("radioAlignNowBtn");
+    syncNowBtn.append(
+      makeRadioSvg(["M16 10a6 6 0 1 1-1.76-4.24", "M16 4v3.5h-3.5"], "mz-radio-btn-ico"),
+      el("span", "", "對齊")
+    );
     syncNowBtn.onclick = () => {
       radioState.localPausedFollow = false;
       reconcileNow(true);
@@ -1193,12 +1216,17 @@
     };
     actWrap.appendChild(syncNowBtn);
 
-    const shareBtn = el("button", "mz-pl-mini-btn", `🔗 ${T("radioShareRoomBtn")}`);
+    const shareBtn = el("button", "mz-radio-action-btn");
     shareBtn.type = "button";
+    shareBtn.title = T("radioShareRoomBtn");
+    shareBtn.append(
+      makeRadioSvg(["M8.5 11.5l3-3", "M7 9.5l-1.5 1.5a2.8 2.8 0 0 0 4 4L11 13.5", "M13 10.5l1.5-1.5a2.8 2.8 0 0 0-4-4L9 6.5"], "mz-radio-btn-ico"),
+      el("span", "", "分享")
+    );
     shareBtn.onclick = () => copyRadioShareLink(room);
     actWrap.appendChild(shareBtn);
 
-    const leaveBtn = el("button", "mz-pl-mini-btn is-danger", T("radioLeaveBtn"));
+    const leaveBtn = el("button", "mz-radio-action-btn is-subtle-danger", T("radioLeaveBtn"));
     leaveBtn.type = "button";
     leaveBtn.onclick = () => leaveRadioRoom({ silent: false });
     actWrap.appendChild(leaveBtn);
@@ -1209,6 +1237,7 @@
     // Bottom row: Penlight reactions + burst feed
     const bottom = el("div", "mz-radio-bar-bottom");
     const reactGroup = el("div", "mz-radio-reactions");
+    reactGroup.appendChild(el("span", "mz-radio-section-tag", "應援"));
     for (const emoji of REACTIONS) {
       const btn = el("button", "mz-radio-react-btn");
       btn.type = "button";
@@ -1227,7 +1256,7 @@
     // Host DJ Control Strip (only rendered for room host!)
     if (room.is_host) {
       const djStrip = el("div", "mz-radio-dj-strip");
-      djStrip.appendChild(el("span", "mz-radio-dj-label", `🎛️ ${T("radioDjControlsLabel")}`));
+      djStrip.appendChild(el("span", "mz-radio-dj-label", T("radioDjControlsLabel")));
 
       const djBtns = el("div", "mz-radio-dj-btns");
 
@@ -1238,19 +1267,22 @@
           radioState.syncSnapshot.dj_state.paused
       );
 
-      const pauseResumeBtn = el(
-        "button",
-        "mz-pl-mini-btn",
-        isPaused ? `▶ ${T("radioDjResumeAll")}` : `⏸ ${T("radioDjPauseAll")}`
-      );
+      const pauseResumeBtn = el("button", "mz-radio-action-btn");
       pauseResumeBtn.type = "button";
+      pauseResumeBtn.append(
+        makeRadioSvg(
+          isPaused ? ["M7 5.5l8 4.5-8 4.5z"] : ["M7.5 5.5v9", "M12.5 5.5v9"],
+          "mz-radio-btn-ico"
+        ),
+        el("span", "", isPaused ? T("radioDjResumeAll") : T("radioDjPauseAll"))
+      );
       pauseResumeBtn.onclick = () => sendHostCommand({ action: isPaused ? "resume" : "pause" });
       djBtns.appendChild(pauseResumeBtn);
 
       const toggleModeBtn = el(
         "button",
-        "mz-pl-mini-btn",
-        isDjMode ? `🔁 ${T("radioSwitchTo24h")}` : `🎙️ ${T("radioSwitchToDj")}`
+        "mz-radio-action-btn",
+        isDjMode ? "轉為 24H 連播" : "切換 DJ 控場"
       );
       toggleModeBtn.type = "button";
       toggleModeBtn.onclick = async () => {
@@ -1262,7 +1294,7 @@
       };
       djBtns.appendChild(toggleModeBtn);
 
-      const endRoomBtn = el("button", "mz-pl-mini-btn is-danger", T("radioEndBtn"));
+      const endRoomBtn = el("button", "mz-radio-action-btn is-subtle-danger", T("radioEndBtn"));
       endRoomBtn.type = "button";
       endRoomBtn.onclick = async () => {
         if (!window.confirm(T("radioEndConfirm", { title: room.title }))) return;

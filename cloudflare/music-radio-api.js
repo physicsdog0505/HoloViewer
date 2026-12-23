@@ -1111,23 +1111,24 @@ export async function fetchPublicRadioOgMeta(roomId, url, env) {
     const np = snap.now_playing;
     const coverVid = (np && np.video_id) || roomRow.cover_video_id || "";
     const ogImage = VIDEO_ID_RE.test(coverVid)
-      ? `https://i.ytimg.com/vi/${coverVid}/hqdefault.jpg`
+      ? `https://i.ytimg.com/vi/${coverVid}/mqdefault.jpg`
       : `${url.origin}/assets/og-music.png`;
 
-    const modeBadge = roomRow.mode === "dj_live" ? "🎙️ DJ 同步電台" : "🔴 24H 歌回連播台";
-    const heading = `${modeBadge}｜${cleanLine(roomRow.title, 52)}`;
-    const nowPlayingPart = np && np.title ? `正在播放：♪ ${cleanLine(np.title, 36)} · ` : "";
-    const hostPart = roomRow.owner_name ? `台主 ${cleanLine(roomRow.owner_name, 20)} · ` : "";
-    const listenerPart = Number(roomRow.listener_count) > 0 ? `${roomRow.listener_count} 人收聽中 · ` : "";
-    const desc = `${nowPlayingPart}${listenerPart}${hostPart}共 ${itemRows.length} 首純聽歌自動跳雜談同步連播`;
+    const modeBadge = roomRow.mode === "dj_live" ? "DJ 同步電台" : "24H 同步電台";
+    const heading = `${cleanLine(roomRow.title, 48)} · ${modeBadge}`;
+    const descParts = [];
+    if (np && np.title) descParts.push(`♪ ${cleanLine(np.title, 36)}`);
+    descParts.push(`共 ${itemRows.length} 首純聽歌同步連播`);
+    if (Number(roomRow.listener_count) > 0) descParts.push(`${roomRow.listener_count} 人收聽中`);
+    const desc = descParts.join(" · ");
 
     return {
       title: `${heading}｜HoloDocchi Music`,
       ogTitle: `${heading}｜HoloDocchi Music`,
       description: cleanLine(desc, 160),
       ogImage,
-      ogImageWidth: VIDEO_ID_RE.test(coverVid) ? "480" : "1200",
-      ogImageHeight: VIDEO_ID_RE.test(coverVid) ? "360" : "630",
+      ogImageWidth: VIDEO_ID_RE.test(coverVid) ? "320" : "1200",
+      ogImageHeight: VIDEO_ID_RE.test(coverVid) ? "180" : "630",
       ogImageAlt: heading,
       ogUrl: `${url.origin}/m/radio/${roomRow.id}`,
     };

@@ -712,7 +712,7 @@ async function runPhase2ApiAndDurableObjectTests(ctx) {
   const ogMeta = await fetchPublicRadioOgMeta(roomId, new URL(`https://holodocchi.com/m/radio/${roomId}`), env);
   assert.ok(ogMeta);
   assert.ok(ogMeta.title.includes("星街 24H 作業用歌回連播台"));
-  assert.ok(ogMeta.description.includes("正在播放：♪"));
+  assert.ok(ogMeta.description.includes("♪ "));
   assert.equal(ogMeta.ogUrl, `https://holodocchi.com/m/radio/${roomId}`);
 
   // Connect Host & Listener via WebSocket upgrade into MusicRadioRoomDO!
