@@ -1238,9 +1238,11 @@ function historySubtitleFilterRows(rows){return historySubtitleConstraintEnabled
 function renderHistorySubtitleControls(){
  const entry=$('historySubtitleDiscovery'),status=$('historySubtitleFilterStatus');if(!entry||!status)return;
  const configured=Boolean(vodSubtitleAvailabilityUrl());
+ const active=historySubtitleConstraintEnabled();
  entry.hidden=!configured;
  entry.disabled=configured&&historySubtitleIndexState==='unavailable';
- entry.setAttribute('aria-pressed',String(historySubtitleDiscoveryEnabled));
+ entry.setAttribute('aria-pressed',String(active));
+ entry.textContent=active?'✓ 只看中文字幕':'只看中文字幕';
  status.hidden=true;status.textContent='';
 }
 function historyStateUrl(day,query=''){
@@ -1921,13 +1923,14 @@ function renderHistorySearchIntent(parsed,rows){
  }
  if(historySubtitleIndexState==='ready'){
   const subtitle=document.createElement('button');
-  subtitle.type='button';subtitle.className='history-subtitle-filter';subtitle.textContent='中文字幕';
-  subtitle.setAttribute('aria-pressed',String(historySubtitleConstraintEnabled()));
+  const subActive=historySubtitleConstraintEnabled();
+  subtitle.type='button';subtitle.className='history-subtitle-filter';subtitle.textContent=subActive?'✓ 只看中文字幕':'只看中文字幕';
+  subtitle.setAttribute('aria-pressed',String(subActive));
   subtitle.onclick=()=>{
-   if(historySubtitleDiscoveryEnabled){
+   if(historySubtitleConstraintEnabled()){
     historySubtitleDiscoveryEnabled=false;historySubtitleFilterEnabled=false;
    }else{
-    historySubtitleFilterEnabled=!historySubtitleFilterEnabled;
+    historySubtitleFilterEnabled=true;
    }
    state.offset=0;historyChannelSelection.clear();historyChannelFacetContext='';resetHistoryDiscoveryTarget();
    history.pushState(null,'',historyStateUrl($('historyDate').value,historyQuery()));
@@ -2243,9 +2246,10 @@ async function loadHistory({append=false}={}){
 
   if(query){
    if(dateIntent?.kind==='range'){
-    $('history-empty').textContent=searchQuery?'這個日期區間沒有符合搜尋條件的已結束直播。':'這個日期區間沒有可顯示的已結束直播。';
+    $('history-empty').textContent=searchQuery?'已搜尋此日期區間，找不到符合條件的直播。':'這個日期區間沒有可顯示的已結束直播。';
    }else{
-    $('history-empty').textContent='目前沒有符合搜尋條件的歷史直播。';
+    const subHint=historySubtitleConstraintEnabled()?'（目前已開啟「只看中文字幕」，關閉後可搜尋更多存檔）':'';
+    $('history-empty').textContent='已搜尋完所有可用月份，找不到符合條件的直播。'+subHint;
    }
    updateHistorySearchSummary(facetResult);
   }else if(historySubtitleDiscoveryEnabled){
@@ -3244,7 +3248,8 @@ document.querySelectorAll('[data-mobile-dock-route]').forEach(link=>link.addEven
  renderHistorySubtitleControls();
  $('historySubtitleDiscovery').addEventListener('click',()=>{
   if(historySubtitleIndexState==='unavailable')return;
-  historySubtitleDiscoveryEnabled=!historySubtitleDiscoveryEnabled;
+  const active=historySubtitleConstraintEnabled();
+  historySubtitleDiscoveryEnabled=!active;
   historySubtitleFilterEnabled=false;state.offset=0;historyChannelSelection.clear();historyChannelFacetContext='';resetHistoryDiscoveryTarget();
   history.pushState(null,'',historyStateUrl($('historyDate').value,historyQuery()));
   loadHistory();

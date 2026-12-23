@@ -480,11 +480,16 @@
       if (!submittedQuery) return;
       const loading = historyLoading && !historyLoading.hidden;
       const count = readStreamCount();
+      tabStreams.classList.toggle('is-loading', Boolean(loading));
       if (streamsCountEl) {
-        if (count === null) {
-          streamsCountEl.textContent = '(…)';
+        if (loading) {
+          streamsCountEl.textContent = count > 0 ? '(搜尋中 ' + count + '+)' : '(搜尋中…)';
+        } else if (count === null) {
+          streamsCountEl.textContent = '(搜尋中…)';
+        } else if (count === 0) {
+          streamsCountEl.textContent = '(0 · 無結果)';
         } else {
-          streamsCountEl.textContent = loading ? '(' + count + '+)' : '(' + count + ')';
+          streamsCountEl.textContent = '(' + count + ')';
         }
       }
       const emptyVisible = historyEmpty && !historyEmpty.hidden && (!historyList || historyList.children.length === 0);
