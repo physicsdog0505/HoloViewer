@@ -1530,10 +1530,35 @@
 
   let activeMeTab = "overview";
   const selectedSavedVideos = new Set();
+  const justArrivedSubIds = new Set();
   let savedSubFilter = "all"; // all | ready | queued | pending | no_captions | unavailable
   let liveSubtitleIdsCache = null; // Set<string>
   let favTranslationStatusCache = null; // { queued, unavailable, completed }
   let subtitleMetaLoading = false;
+
+  function syncSavedNewBadge() {
+    const newBadge = $("meSavedNewBadge");
+    if (!newBadge) return;
+    const unread = global.HoloUser && typeof global.HoloUser.getUnreadSubtitleNotifs === "function"
+      ? global.HoloUser.getUnreadSubtitleNotifs()
+      : [];
+    if (activeMeTab === "saved" && unread.length > 0) {
+      for (const n of unread) justArrivedSubIds.add(n.video_id);
+      const maxTs = Math.max(...unread.map((n) => Number(n.completed_at || 0)), Math.floor(Date.now() / 1000));
+      if (global.HoloUser && typeof global.HoloUser.markSubtitleNotifsSeen === "function") {
+        global.HoloUser.markSubtitleNotifsSeen(unread.map((n) => n.video_id), maxTs);
+      }
+      newBadge.hidden = true;
+      return;
+    }
+    if (unread.length > 0) {
+      newBadge.textContent = `+${unread.length > 9 ? "9+" : unread.length}`;
+      newBadge.title = `${unread.length} 支收藏影片已完成中文字幕`;
+      newBadge.hidden = false;
+    } else {
+      newBadge.hidden = true;
+    }
+  }
 
   async function ensureSavedSubtitleMeta(onLoaded) {
     if (liveSubtitleIdsCache && favTranslationStatusCache) return;
@@ -1627,6 +1652,7 @@
       if (bar) bar.hidden = true;
     } else {
       updateSavedSelectionBar();
+      syncSavedNewBadge();
     }
     if (updateUrl && global.history && typeof global.history.replaceState === "function") {
       const u = new URL(global.location.href);
@@ -1679,6 +1705,7 @@
       badge.textContent = String(favVideos.length);
       badge.hidden = favVideos.length === 0;
     }
+    syncSavedNewBadge();
 
     // Load live subtitle index + favorites queue status asynchronously on first render
     if (!liveSubtitleIdsCache || !favTranslationStatusCache) {
@@ -1860,6 +1887,9 @@
         const statusPill = el("span", `me-sub-badge is-${item.subStatus.key}`, item.subStatus.label);
         statusPill.title = item.subStatus.title || item.subStatus.label;
         statusRow.appendChild(statusPill);
+        if (justArrivedSubIds.has(item.video_id)) {
+          statusRow.appendChild(el("span", "me-sub-new-pill", "NEW"));
+        }
         body.appendChild(statusRow);
       }
       const titleEl = el("div", "me-saved-title", item.video_title);

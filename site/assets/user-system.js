@@ -37,7 +37,6 @@
 
   let favSubStatusCache = null; // { updated_at, queued, unavailable, completed }
   let favSubStatusPromise = null;
-  let notifPopoverOpen = false;
 
   const listeners = new Set();
   const videoMetaCache = new Map(); // videoId -> { channel_id, channel_name, video_title }
@@ -443,7 +442,13 @@
     syncHomeFavoriteCards();
     syncBookmarkButtons();
     if (userState.authenticated && userState.favoriteVideos.size > 0) {
-      getFavoritesTranslationStatus().then(() => renderTopbarSlot()).catch(() => {});
+      getFavoritesTranslationStatus()
+        .then(() => {
+          maybeClearCurrentViewerNotif();
+          renderTopbarSlot();
+          emitChange();
+        })
+        .catch(() => {});
     }
     emitChange();
     return getPublicState();
@@ -856,26 +861,6 @@
     return svg;
   }
 
-  function makeBellSvg() {
-    const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
-    svg.setAttribute("viewBox", "0 0 24 24");
-    svg.setAttribute("width", "18");
-    svg.setAttribute("height", "18");
-    svg.setAttribute("fill", "none");
-    svg.setAttribute("stroke", "currentColor");
-    svg.setAttribute("stroke-width", "1.9");
-    svg.setAttribute("stroke-linecap", "round");
-    svg.setAttribute("stroke-linejoin", "round");
-    svg.setAttribute("aria-hidden", "true");
-    const p1 = document.createElementNS("http://www.w3.org/2000/svg", "path");
-    p1.setAttribute("d", "M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9");
-    const p2 = document.createElementNS("http://www.w3.org/2000/svg", "path");
-    p2.setAttribute("d", "M13.73 21a2 2 0 0 1-3.46 0");
-    svg.appendChild(p1);
-    svg.appendChild(p2);
-    return svg;
-  }
-
   async function getFavoritesTranslationStatus(forceRefresh) {
     if (!forceRefresh && favSubStatusCache) return favSubStatusCache;
     if (!forceRefresh) {
@@ -990,6 +975,32 @@
     }
   }
 
+  function getUnreadSubtitleNotifs() {
+    return computeSubtitleNotifications().filter((n) => n.unread);
+  }
+
+  function maybeClearCurrentViewerNotif() {
+    if (!userState.authenticated) return;
+    if (!/^\/viewer(\/|$)/.test(global.location.pathname || "")) return;
+    const params = new URLSearchParams(global.location.search || "");
+    const vids = [];
+    const single = params.get("stream") || params.get("v") || "";
+    if (VIDEO_ID_RE.test(single)) vids.push(single);
+    const multi = params.get("streams") || "";
+    if (multi) {
+      for (const part of multi.split(",")) {
+        const s = part.trim();
+        if (VIDEO_ID_RE.test(s)) vids.push(s);
+      }
+    }
+    if (!vids.length) return;
+    const unreadSet = new Set(getUnreadSubtitleNotifs().map((n) => n.video_id));
+    const matched = vids.filter((v) => unreadSet.has(v));
+    if (matched.length > 0) {
+      markSubtitleNotifsSeen(matched, 0);
+    }
+  }
+
   function renderTopbarSlot() {
     const topbar = document.querySelector(".client-topbar") || document.querySelector(".viewer-topbar");
     if (!topbar) return;
@@ -1004,89 +1015,14 @@
 
     if (!userState.loaded) return;
 
-    // In-site subtitle completion notification bell (authenticated users only)
-    if (userState.authenticated) {
-      const notifs = computeSubtitleNotifications();
-      const unreadCount = notifs.filter((n) => n.unread).length;
-      const notifWrap = makeEl("div", "hv-notif-wrap");
-
-      const bellBtn = makeEl("button", unreadCount > 0 ? "hv-notif-btn has-unread" : "hv-notif-btn");
-      bellBtn.type = "button";
-      bellBtn.setAttribute("aria-label", unreadCount > 0 ? `中文字幕通知（${unreadCount} 則未讀）` : "中文字幕通知");
-      bellBtn.setAttribute("aria-expanded", notifPopoverOpen ? "true" : "false");
-      bellBtn.title = unreadCount > 0 ? `${unreadCount} 支收藏影片已完成中文字幕` : "中文字幕通知";
-      bellBtn.appendChild(makeBellSvg());
-      if (unreadCount > 0) {
-        bellBtn.appendChild(makeEl("span", "hv-notif-dot", unreadCount > 9 ? "9+" : String(unreadCount)));
-      }
-      bellBtn.addEventListener("click", (ev) => {
-        ev.stopPropagation();
-        notifPopoverOpen = !notifPopoverOpen;
-        if (notifPopoverOpen && !favSubStatusCache) {
-          getFavoritesTranslationStatus(true).then(() => renderTopbarSlot()).catch(() => {});
-        }
-        renderTopbarSlot();
-      });
-      notifWrap.appendChild(bellBtn);
-
-      if (notifPopoverOpen) {
-        const pop = makeEl("div", "hv-notif-popover");
-        pop.setAttribute("role", "dialog");
-        pop.setAttribute("aria-label", "中文字幕通知");
-        pop.addEventListener("click", (ev) => ev.stopPropagation());
-
-        const head = makeEl("div", "hv-notif-head");
-        head.appendChild(makeEl("span", "hv-notif-title", "中文字幕通知"));
-        if (unreadCount > 0) {
-          const readAllBtn = makeEl("button", "hv-notif-readall", "全部已讀");
-          readAllBtn.type = "button";
-          readAllBtn.addEventListener("click", () => {
-            const maxTs = Math.max(...notifs.map((n) => n.completed_at), Math.floor(Date.now() / 1000));
-            markSubtitleNotifsSeen(notifs.map((n) => n.video_id), maxTs);
-          });
-          head.appendChild(readAllBtn);
-        }
-        pop.appendChild(head);
-
-        const list = makeEl("div", "hv-notif-list");
-        if (notifs.length === 0) {
-          list.appendChild(makeEl("div", "hv-notif-empty", "目前沒有新的字幕通知。收藏尚未翻譯的影片，翻譯完成後會在這裡通知你。"));
-        } else {
-          for (const n of notifs) {
-            const row = makeEl("a", n.unread ? "hv-notif-item is-unread" : "hv-notif-item");
-            row.href = `/viewer/?stream=${encodeURIComponent(n.video_id)}`;
-            row.addEventListener("click", () => {
-              notifPopoverOpen = false;
-              if (n.unread) markSubtitleNotifsSeen([n.video_id], 0);
-            });
-            const titleRow = makeEl("div", "hv-notif-item-title", n.video_title);
-            const subRow = makeEl("div", "hv-notif-item-sub");
-            subRow.appendChild(makeEl("span", "hv-notif-pill", "中文字幕"));
-            if (n.channel_name) subRow.appendChild(makeEl("span", "", n.channel_name));
-            row.appendChild(titleRow);
-            row.appendChild(subRow);
-            list.appendChild(row);
-          }
-        }
-        pop.appendChild(list);
-
-        const foot = makeEl("a", "hv-notif-foot", "前往我的收藏 →");
-        foot.href = "/me/?tab=saved";
-        foot.addEventListener("click", () => {
-          notifPopoverOpen = false;
-        });
-        pop.appendChild(foot);
-        notifWrap.appendChild(pop);
-      }
-
-      slot.appendChild(notifWrap);
-    }
-
+    const unreadCount = userState.authenticated ? getUnreadSubtitleNotifs().length : 0;
     const oshiProf = userState.primaryOshi && oshiProfilesCache ? oshiProfilesCache.get(userState.primaryOshi) : null;
     const link = makeEl("a", oshiProf ? "hv-user-btn has-oshi" : "hv-user-btn");
-    link.href = "/me/";
+    link.href = unreadCount > 0 ? "/me/?tab=saved" : "/me/";
     const label = userState.authenticated
-      ? `${userState.user?.name || "我的帳號"}（前往我的專區）`
+      ? (unreadCount > 0
+          ? `${userState.user?.name || "我的帳號"}（${unreadCount} 支收藏影片已完成中文字幕）`
+          : `${userState.user?.name || "我的帳號"}（前往我的專區）`)
       : "登入 / 我的專區";
     link.setAttribute("aria-label", label);
     link.title = label;
@@ -1107,23 +1043,15 @@
       link.appendChild(makeUserSilhouetteSvg());
     }
 
+    if (unreadCount > 0) {
+      link.appendChild(makeEl("span", "hv-user-notif-dot", unreadCount > 9 ? "9+" : String(unreadCount)));
+    }
+
     slot.appendChild(link);
   }
 
   function boot() {
     global.addEventListener("message", handleYouTubeMessage);
-    document.addEventListener("click", () => {
-      if (notifPopoverOpen) {
-        notifPopoverOpen = false;
-        renderTopbarSlot();
-      }
-    });
-    document.addEventListener("keydown", (ev) => {
-      if (ev.key === "Escape" && notifPopoverOpen) {
-        notifPopoverOpen = false;
-        renderTopbarSlot();
-      }
-    });
     global.setInterval(() => flushAllSessions(false), FLUSH_INTERVAL_MS);
     global.addEventListener("pagehide", () => flushAllSessions(true));
     document.addEventListener("visibilitychange", () => {
@@ -1157,7 +1085,13 @@
     const hasAuthParam = /(?:^|[?&])auth_error=/.test(global.location.search || "");
     if (hit && fresh && !isMePage && !hasAuthParam) {
       if (userState.authenticated && userState.favoriteVideos.size > 0) {
-        getFavoritesTranslationStatus().then(() => renderTopbarSlot()).catch(() => {});
+        getFavoritesTranslationStatus()
+          .then(() => {
+            maybeClearCurrentViewerNotif();
+            renderTopbarSlot();
+            emitChange();
+          })
+          .catch(() => {});
       }
       if (userState.primaryOshi) {
         loadOshiProfiles().then(() => {
@@ -1181,6 +1115,8 @@
     isFavoriteVideo: (vid) => userState.authenticated && userState.favoriteVideos.has(vid),
     toggleFavoriteVideo,
     getFavoritesTranslationStatus,
+    getUnreadSubtitleNotifs,
+    markSubtitleNotifsSeen,
     makeBookmarkSvg,
     syncBookmarkButtons,
     showLoginPrompt,
