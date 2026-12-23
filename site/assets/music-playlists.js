@@ -915,6 +915,26 @@
     return T("plVisPrivate");
   }
 
+  async function confirmAndDeletePlaylist(pl, btnEl) {
+    if (!pl || !pl.id) return;
+    if (!window.confirm(T("plDeleteConfirm", { title: pl.title }))) return;
+    if (btnEl) btnEl.disabled = true;
+    const r = await apiFetch(`/api/user/playlists/${encodeURIComponent(pl.id)}`, { method: "DELETE" });
+    if (r.ok) {
+      if (uiState.editingPlaylist && uiState.editingPlaylist.playlist && uiState.editingPlaylist.playlist.id === pl.id) {
+        uiState.editingPlaylist = null;
+        uiState.openTrimItemId = null;
+      }
+      await loadMyPlaylists(true);
+      await loadPublicPlaylists(true);
+      renderPlaylistsPanel();
+      notify("已刪除歌單");
+    } else {
+      if (btnEl) btnEl.disabled = false;
+      notify(`刪除失敗：${(r.data && r.data.error) || r.status}`);
+    }
+  }
+
   function openPlaylistsTab() {
     if (uiState.musicApp && typeof uiState.musicApp.switchToPlaylistsTab === "function") {
       uiState.musicApp.switchToPlaylistsTab();
@@ -1080,7 +1100,11 @@
       shareBtn.type = "button";
       shareBtn.onclick = () => copyPlaylistShareLink(pl);
 
-      act.append(playBtn, editBtn, shareBtn);
+      const delBtn = el("button", "mz-pl-mini-btn is-danger", T("plDeleteBtn"));
+      delBtn.type = "button";
+      delBtn.onclick = () => confirmAndDeletePlaylist(pl, delBtn);
+
+      act.append(playBtn, editBtn, shareBtn, delBtn);
       if (pl.item_count > 0 && root.HoloMusicRadio && typeof root.HoloMusicRadio.openCreateRadioModal === "function") {
         const radioBtn = el("button", "mz-btn mz-btn-sm", `📻 ${T("plStartRadioBtn")}`);
         radioBtn.type = "button";
@@ -1166,16 +1190,7 @@
     if (isOwner) {
       const delBtn = el("button", "mz-pl-mini-btn is-danger", T("plDeleteBtn"));
       delBtn.type = "button";
-      delBtn.onclick = async () => {
-        if (!window.confirm(T("plDeleteConfirm", { title: pl.title }))) return;
-        const r = await apiFetch(`/api/user/playlists/${encodeURIComponent(pl.id)}`, { method: "DELETE" });
-        if (r.ok) {
-          uiState.editingPlaylist = null;
-          await loadMyPlaylists(true);
-          renderPlaylistsPanel();
-          notify("已刪除歌單");
-        }
-      };
+      delBtn.onclick = () => confirmAndDeletePlaylist(pl, delBtn);
       topRight.appendChild(delBtn);
     }
 
