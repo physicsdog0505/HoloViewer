@@ -1203,13 +1203,17 @@
     });
   }
 
-  function syncBrowseUrl() {
-    if (state.activeView !== "browse" || state.miniPlayerActive) return;
+  function syncBrowseUrl(pushHistory) {
+    if (state.activeView !== "browse") return;
     if (parseMusicRoute(location.pathname).mode === "player") return;
     const target = currentBrowseUrl();
     const current = `${location.pathname}${location.search}`;
     if (current !== target) {
-      history.replaceState({ view: "browse" }, "", target);
+      if (pushHistory) {
+        history.pushState({ view: "browse", viewTab: state.viewTab }, "", target);
+      } else {
+        history.replaceState({ view: "browse", viewTab: state.viewTab }, "", target);
+      }
     }
   }
 
@@ -3266,7 +3270,23 @@
   function wireEvents() {
     $("mzBrandLink").onclick = (e) => {
       e.preventDefault();
-      openBrowseRoute(true, { minimize: state.activeView === "player" });
+      const wasPlayer = state.activeView === "player";
+      const prevTab = state.viewTab;
+      state.viewTab = "streams";
+      document.querySelectorAll("[data-view-tab]").forEach((b) => {
+        const active = b.dataset.viewTab === "streams";
+        b.classList.toggle("active", active);
+        b.setAttribute("aria-selected", String(active));
+      });
+      if (wasPlayer) {
+        openBrowseRoute(true, { minimize: true });
+      } else {
+        if (prevTab !== "streams") {
+          syncBrowseUrl(true);
+        }
+        renderBrowseResults();
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      }
     };
     const themeBtn = $("mzThemeToggle");
     if (themeBtn) {
@@ -3518,12 +3538,15 @@
 
     document.querySelectorAll("[data-view-tab]").forEach((btn) => {
       btn.onclick = () => {
-        state.viewTab = btn.dataset.viewTab;
+        const nextTab = btn.dataset.viewTab;
+        const changed = state.viewTab !== nextTab;
+        state.viewTab = nextTab;
         document.querySelectorAll("[data-view-tab]").forEach((b) => {
           const active = b.dataset.viewTab === state.viewTab;
           b.classList.toggle("active", active);
           b.setAttribute("aria-selected", String(active));
         });
+        if (changed) syncBrowseUrl(true);
         renderBrowseResults();
       };
     });
@@ -3901,15 +3924,19 @@
   }
 
   function switchToPlaylistsTab() {
-    if (state.activeView === "player") {
-      openBrowseRoute(true, { minimize: true });
-    }
+    const wasPlayer = state.activeView === "player";
+    const changed = state.viewTab !== "playlists";
     state.viewTab = "playlists";
     document.querySelectorAll("[data-view-tab]").forEach((b) => {
       const act = b.dataset.viewTab === "playlists";
       b.classList.toggle("active", act);
       b.setAttribute("aria-selected", String(act));
     });
+    if (wasPlayer) {
+      openBrowseRoute(true, { minimize: true });
+    } else if (changed) {
+      syncBrowseUrl(true);
+    }
     renderBrowseResults();
   }
 
@@ -3950,6 +3977,8 @@
       await openPlayerRoute(route.videoId, route.startSeconds, false);
     } else {
       showView("browse", { minimize: Boolean(state.currentStream && state.ytPlayer) });
+      applyBrowseParamsFromUrl();
+      renderBrowseResults();
     }
   }
 
