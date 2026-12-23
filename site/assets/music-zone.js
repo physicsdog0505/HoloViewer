@@ -1707,23 +1707,27 @@
       root.HoloMusicPlaylists &&
       typeof root.HoloMusicPlaylists.createBulkAddStreamButton === "function"
     ) {
-      const bulkTracks = stream.tracks.map((t) => {
-        const tSingers = (t.singers || []).map((sg) =>
-          resolveMemberDisplayName(state.memberIndex, sg, null)
-        );
-        return {
-          video_id: stream.video_id,
-          track_index: t.track_index,
-          song_id: t.song_id || "",
-          base_start_seconds: t.start_seconds,
-          base_end_seconds: t.end_seconds !== undefined ? t.end_seconds : null,
-          title: t.title_canonical,
-          original_artist: t.original_artist || "",
-          channel_id: stream.channel_id || "",
-          channel_name: hostDisplayName,
-          singers: tSingers,
-        };
-      });
+      const bulkTracks = stream.tracks
+        .map((t) => {
+          const rawStart = t.s !== undefined ? t.s : t.start_seconds;
+          const rawEnd = t.e !== undefined ? t.e : t.end_seconds;
+          const tSingers = (t.sg || t.singers || []).map((sg) =>
+            resolveMemberDisplayName(state.memberIndex, sg, null)
+          );
+          return {
+            video_id: stream.video_id,
+            track_index: t.i !== undefined ? t.i : t.track_index,
+            song_id: t.sid || t.song_id || "",
+            base_start_seconds: rawStart,
+            base_end_seconds: rawEnd !== undefined ? rawEnd : null,
+            title: t.t || t.title_canonical || "",
+            original_artist: t.a || t.original_artist || "",
+            channel_id: stream.channel_id || "",
+            channel_name: hostDisplayName,
+            singers: tSingers,
+          };
+        })
+        .filter((it) => Number.isFinite(Number(it.base_start_seconds)) && Number(it.base_start_seconds) >= 0);
       cardFooter.appendChild(
         root.HoloMusicPlaylists.createBulkAddStreamButton({
           title: stream.title,

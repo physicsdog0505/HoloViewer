@@ -257,8 +257,10 @@ function sanitizeIncomingItem(raw) {
   let baseEnd = null;
   const rawBaseEnd = raw.base_end_seconds !== undefined ? raw.base_end_seconds : raw.end_seconds;
   if (rawBaseEnd !== null && rawBaseEnd !== undefined && rawBaseEnd !== "") {
-    baseEnd = clampInt(rawBaseEnd, baseStart + 1, MAX_VIDEO_SECONDS);
-    if (baseEnd === null) return { error: "invalid_base_end_seconds" };
+    const parsedEnd = clampInt(rawBaseEnd, 0, MAX_VIDEO_SECONDS);
+    if (parsedEnd !== null && parsedEnd > baseStart) {
+      baseEnd = parsedEnd;
+    }
   }
 
   let customStart = null;
