@@ -27,6 +27,8 @@
   const userState = {
     loaded: false,
     configured: false,
+    google_configured: false,
+    discord_configured: false,
     authenticated: false,
     user: null,
     favorites: new Set(),
@@ -164,6 +166,8 @@
     return {
       loaded: userState.loaded,
       configured: userState.configured,
+      google_configured: userState.google_configured,
+      discord_configured: userState.discord_configured,
       authenticated: userState.authenticated,
       user: userState.user ? { ...userState.user } : null,
       favorites: new Set(userState.favorites),
@@ -310,6 +314,8 @@
     const cachedAt = resetCachedAt || !prev || !Number.isFinite(prev.cachedAt) ? now : prev.cachedAt;
     const payload = {
       configured: Boolean(userState.configured),
+      google_configured: Boolean(userState.google_configured),
+      discord_configured: Boolean(userState.discord_configured),
       authenticated: Boolean(userState.authenticated),
       user: userState.authenticated && userState.user ? {
         id: userState.user.id,
@@ -343,6 +349,8 @@
     const now = Date.now();
     userState.loaded = true;
     userState.configured = Boolean(cache.configured);
+    userState.google_configured = Boolean(cache.google_configured ?? cache.configured);
+    userState.discord_configured = Boolean(cache.discord_configured);
     userState.authenticated = Boolean(cache.authenticated && cache.user);
     userState.user = userState.authenticated ? cache.user : null;
     userState.favorites = new Set(Array.isArray(cache.favorites) ? cache.favorites.filter((id) => CHANNEL_ID_RE.test(String(id))) : []);
@@ -381,6 +389,8 @@
       const data = await res.json();
       userState.loaded = true;
       userState.configured = Boolean(data.configured);
+      userState.google_configured = Boolean(data.google_configured ?? data.configured);
+      userState.discord_configured = Boolean(data.discord_configured);
       userState.authenticated = Boolean(data.authenticated && data.user);
       userState.user = userState.authenticated ? data.user : null;
       userState.favorites = new Set();
@@ -540,11 +550,18 @@
       document.body.appendChild(toast);
     }
     toast.replaceChildren();
-    toast.appendChild(makeEl("span", "hv-login-toast-msg", message || "登入 Google 帳號即可跨裝置收藏影片"));
+    toast.appendChild(makeEl("span", "hv-login-toast-msg", message || "登入帳號即可跨裝置收藏影片與管理歌單"));
     const nextPath = `${global.location.pathname || "/"}${global.location.search || ""}`;
-    const loginLink = makeEl("a", "hv-login-toast-btn", "使用 Google 登入");
-    loginLink.href = `/auth/google/start?next=${encodeURIComponent(nextPath)}`;
-    toast.appendChild(loginLink);
+    if (userState.google_configured !== false) {
+      const loginLink = makeEl("a", "hv-login-toast-btn", "Google 登入");
+      loginLink.href = `/auth/google/start?next=${encodeURIComponent(nextPath)}`;
+      toast.appendChild(loginLink);
+    }
+    if (userState.discord_configured) {
+      const discordLink = makeEl("a", "hv-login-toast-btn hv-login-toast-discord", "Discord 登入");
+      discordLink.href = `/auth/discord/start?next=${encodeURIComponent(nextPath)}`;
+      toast.appendChild(discordLink);
+    }
     const closeBtn = makeEl("button", "hv-login-toast-close", "×");
     closeBtn.type = "button";
     closeBtn.setAttribute("aria-label", "關閉提示");

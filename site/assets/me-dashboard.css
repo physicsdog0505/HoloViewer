@@ -1367,3 +1367,88 @@ html.dark .me-sub-badge.is-unavailable {
     animation: none;
   }
 }
+
+.me-login-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.me-discord-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px 20px;
+  border-radius: 999px;
+  background: #5865f2;
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 0.95rem;
+  text-decoration: none;
+  border: 1px solid transparent;
+  cursor: pointer;
+  transition: background 0.15s ease, transform 0.15s ease;
+}
+
+.me-discord-btn:hover {
+  background: #4752c4;
+}
+
+.me-auth-error {
+  margin: 10px auto 0;
+  padding: 10px 14px;
+  max-width: 520px;
+  border-radius: 10px;
+  background: rgba(217, 65, 82, 0.12);
+  border: 1px solid rgba(217, 65, 82, 0.35);
+  color: #b42334;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+:root[data-theme="dark"] .me-auth-error {
+  background: rgba(235, 92, 108, 0.16);
+  border-color: rgba(235, 92, 108, 0.42);
+  color: #ff9da8;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .me-auth-error {
+    background: rgba(235, 92, 108, 0.16);
+    border-color: rgba(235, 92, 108, 0.42);
+    color: #ff9da8;
+  }
+}
+
+.me-identity-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.me-identity-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  background: rgba(45, 131, 160, 0.12);
+  color: var(--brand-main, #2d83a0);
+}
+
+:root[data-theme="dark"] .me-identity-badge {
+  background: rgba(111, 174, 201, 0.2);
+  color: #a9d5e8;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .me-identity-badge {
+    background: rgba(111, 174, 201, 0.2);
+    color: #a9d5e8;
+  }
+}

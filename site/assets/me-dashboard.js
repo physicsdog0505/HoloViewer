@@ -1458,15 +1458,163 @@
     }
     const fresh = global.HoloUser.getState();
 
+  const AUTH_ERROR_MESSAGES = {
+    discord_already_linked: "此 Discord 帳號已經綁定在另一個 HoloDocchi 帳號，為避免資料遺失已取消本次綁定。",
+    google_already_linked: "此 Google 帳號已經綁定在另一個 HoloDocchi 帳號，為避免資料遺失已取消本次綁定。",
+    invalid_state: "登入驗證已逾時或狀態無效，請重新操作一次。",
+    invalid_discord_state: "Discord 登入驗證已逾時或狀態無效，請重新操作一次。",
+    link_requires_session: "請先登入原帳號，再進行帳號綁定。",
+    discord_token_failed: "Discord 驗證暫時失敗，請稍後再試。",
+    token_exchange_failed: "Google 驗證暫時失敗，請稍後再試。",
+  };
+
+  function consumeAuthErrorParam() {
+    try {
+      const params = new URLSearchParams(global.location.search || "");
+      const code = params.get("auth_error");
+      if (!code) return "";
+      params.delete("auth_error");
+      const nextUrl = `${global.location.pathname}${params.toString() ? `?${params.toString()}` : ""}${global.location.hash || ""}`;
+      global.history.replaceState(null, "", nextUrl);
+      return AUTH_ERROR_MESSAGES[code] || `驗證未完成（${code}），請稍後再試。`;
+    } catch {
+      return "";
+    }
+  }
+
+  let pendingAuthErrorMsg = consumeAuthErrorParam();
+
+  async function loadAndRenderIdentities() {
+    const listEl = $("meIdentitiesList");
+    const statusEl = $("meIdentityStatus");
+    const errEl = $("meIdentityErrorBanner");
+    if (!listEl) return;
+    if (errEl) {
+      if (pendingAuthErrorMsg) {
+        errEl.textContent = pendingAuthErrorMsg;
+        errEl.hidden = false;
+      } else {
+        errEl.hidden = true;
+      }
+    }
+    try {
+      const res = await fetch("/api/user/identities", { credentials: "same-origin" });
+      if (!res.ok) return;
+      const data = await res.json();
+      const identities = Array.isArray(data.identities) ? data.identities : [];
+      const googleIdent = identities.find((i) => i.provider === "google");
+      const discordIdent = identities.find((i) => i.provider === "discord");
+      const canUnlink = Boolean(googleIdent && discordIdent);
+      const nextTarget = encodeURIComponent("/me/?tab=settings");
+
+      const rows = [
+        {
+          provider: "google",
+          label: "Google 帳號",
+          configured: Boolean(data.google_configured),
+          ident: googleIdent,
+          linkUrl: `/auth/google/start?mode=link&next=${nextTarget}`,
+          unlinkUrl: "/api/user/identities/google",
+        },
+        {
+          provider: "discord",
+          label: "Discord 帳號",
+          configured: Boolean(data.discord_configured),
+          ident: discordIdent,
+          linkUrl: `/auth/discord/start?mode=link&next=${nextTarget}`,
+          unlinkUrl: "/api/user/identities/discord",
+        },
+      ];
+
+      listEl.replaceChildren();
+      for (const r of rows) {
+        const rowEl = document.createElement("div");
+        rowEl.className = "me-setting-row";
+
+        const info = document.createElement("div");
+        info.className = "me-setting-info";
+        const titleEl = document.createElement("div");
+        titleEl.className = "me-setting-title";
+        titleEl.textContent = r.label;
+        const descEl = document.createElement("div");
+        descEl.className = "me-setting-desc";
+        if (r.ident) {
+          descEl.textContent = r.ident.provider_username
+            ? `已連結：${r.ident.provider_username}`
+            : `已連結（ID: ${r.ident.provider_user_id}）`;
+        } else if (!r.configured) {
+          descEl.textContent = "目前尚未啟用此登入方式。";
+        } else {
+          descEl.textContent = "尚未連結，點擊右側按鈕即可綁定至目前帳號。";
+        }
+        info.append(titleEl, descEl);
+
+        const actions = document.createElement("div");
+        actions.className = "me-identity-actions";
+
+        if (r.ident) {
+          const badge = document.createElement("span");
+          badge.className = "me-identity-badge";
+          badge.textContent = "已連結";
+          actions.appendChild(badge);
+          if (canUnlink) {
+            const unlinkBtn = document.createElement("button");
+            unlinkBtn.type = "button";
+            unlinkBtn.className = "me-secondary-btn";
+            unlinkBtn.textContent = "解除綁定";
+            unlinkBtn.addEventListener("click", async () => {
+              if (!global.confirm(`確定要解除 ${r.label} 的綁定嗎？`)) return;
+              if (statusEl) statusEl.textContent = "處理中…";
+              const uRes = await fetch(r.unlinkUrl, { method: "DELETE", credentials: "same-origin" });
+              if (uRes.ok) {
+                if (statusEl) statusEl.textContent = `已解除 ${r.label} 綁定`;
+                await loadAndRenderIdentities();
+              } else {
+                if (statusEl) statusEl.textContent = "無法解除唯一的登入方式";
+              }
+            });
+            actions.appendChild(unlinkBtn);
+          }
+        } else if (r.configured) {
+          const linkBtn = document.createElement("a");
+          linkBtn.className = r.provider === "discord" ? "me-discord-btn" : "me-primary-btn";
+          linkBtn.href = r.linkUrl;
+          linkBtn.textContent = `綁定 ${r.label}`;
+          actions.appendChild(linkBtn);
+        }
+
+        rowEl.append(info, actions);
+        listEl.appendChild(rowEl);
+      }
+    } catch {
+      // ignore
+    }
+  }
+
     const loginGate = $("meLoginGate");
     const authedContent = $("meAuthedContent");
     if (!fresh.authenticated) {
       if (loginGate) {
         loginGate.hidden = false;
+        const nextPath = `${global.location.pathname || "/me/"}${global.location.search || ""}`;
         const btn = $("meLoginGateBtn");
         if (btn) {
-          const nextPath = `${global.location.pathname || "/me/"}${global.location.search || ""}`;
           btn.href = `/auth/google/start?next=${encodeURIComponent(nextPath)}`;
+          btn.hidden = fresh.google_configured === false;
+        }
+        const dcBtn = $("meDiscordLoginBtn");
+        if (dcBtn) {
+          dcBtn.href = `/auth/discord/start?next=${encodeURIComponent(nextPath)}`;
+          dcBtn.hidden = !fresh.discord_configured;
+        }
+        const errBanner = $("meAuthErrorBanner");
+        if (errBanner) {
+          if (pendingAuthErrorMsg) {
+            errBanner.textContent = pendingAuthErrorMsg;
+            errBanner.hidden = false;
+          } else {
+            errBanner.hidden = true;
+          }
         }
       }
       if (authedContent) authedContent.hidden = true;
@@ -1478,6 +1626,7 @@
     if (loginGate) loginGate.hidden = true;
     if (authedContent) authedContent.hidden = false;
     renderHeaderAndSettings(fresh);
+    loadAndRenderIdentities();
 
     try {
       const q = new URLSearchParams({ range: currentRange, source: currentSource });

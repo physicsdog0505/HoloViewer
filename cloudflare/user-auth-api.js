@@ -8,6 +8,8 @@
  * - All SQL queries are indexed and use UPSERT batching to stay well inside D1 Free Tier limits.
  */
 
+import { handleMusicPlaylistsApiRoute, isDiscordAuthConfigured } from "./music-playlists-api.js";
+
 const SESSION_COOKIE = "hv_session";
 const OAUTH_STATE_COOKIE = "hv_oauth_state";
 const SESSION_TTL_SEC = 60 * 60 * 24 * 30; // 30 days
@@ -187,13 +189,27 @@ async function parseJsonBody(request) {
   }
 }
 
+function appendQueryParam(path, key, value) {
+  const safe = sanitizeNextPath(path);
+  const sep = safe.includes("?") ? "&" : "?";
+  return `${safe}${sep}${encodeURIComponent(key)}=${encodeURIComponent(value)}`;
+}
+
 async function handleGoogleStart(request, env, url) {
   if (!isAuthConfigured(env)) {
     return jsonResponse({ error: "auth_not_configured" }, 503);
   }
   const nextPath = sanitizeNextPath(url.searchParams.get("next"));
+  const mode = url.searchParams.get("mode") === "link" ? "link" : "login";
+  const currentUserId = await getSessionUserId(request, env);
+  if (mode === "link" && !currentUserId) {
+    return jsonResponse({ error: "unauthorized_link_requires_session" }, 401);
+  }
+
   const nonce = randomToken(18);
-  const statePayload = toBase64Url(new TextEncoder().encode(JSON.stringify({ n: nonce, next: nextPath })));
+  const statePayload = toBase64Url(
+    new TextEncoder().encode(JSON.stringify({ n: nonce, next: nextPath, mode }))
+  );
   const redirectUri = `${url.origin}/auth/google/callback`;
 
   const authUrl = new URL("https://accounts.google.com/o/oauth2/v2/auth");
@@ -236,6 +252,7 @@ async function handleGoogleCallback(request, env, url) {
   const cookieNonce = cookies[OAUTH_STATE_COOKIE];
 
   let nextPath = "/me/";
+  let mode = "login";
   try {
     const parsedState = JSON.parse(new TextDecoder().decode(fromBase64Url(stateParam || "")));
     if (!code || !cookieNonce || !parsedState || !timingSafeEqual(String(parsedState.n || ""), cookieNonce)) {
@@ -245,6 +262,7 @@ async function handleGoogleCallback(request, env, url) {
       });
     }
     nextPath = sanitizeNextPath(parsedState.next);
+    mode = parsedState.mode === "link" ? "link" : "login";
   } catch {
     return new Response(null, {
       status: 302,
@@ -267,14 +285,14 @@ async function handleGoogleCallback(request, env, url) {
   if (!tokenRes.ok) {
     return new Response(null, {
       status: 302,
-      headers: { location: "/me/?auth_error=token_exchange_failed", "set-cookie": clearState },
+      headers: { location: appendQueryParam(nextPath, "auth_error", "token_exchange_failed"), "set-cookie": clearState },
     });
   }
   const tokenData = await tokenRes.json();
   if (!tokenData.access_token) {
     return new Response(null, {
       status: 302,
-      headers: { location: "/me/?auth_error=missing_access_token", "set-cookie": clearState },
+      headers: { location: appendQueryParam(nextPath, "auth_error", "missing_access_token"), "set-cookie": clearState },
     });
   }
 
@@ -284,14 +302,14 @@ async function handleGoogleCallback(request, env, url) {
   if (!userRes.ok) {
     return new Response(null, {
       status: 302,
-      headers: { location: "/me/?auth_error=userinfo_failed", "set-cookie": clearState },
+      headers: { location: appendQueryParam(nextPath, "auth_error", "userinfo_failed"), "set-cookie": clearState },
     });
   }
   const profile = await userRes.json();
   if (!profile || typeof profile.sub !== "string" || !profile.sub) {
     return new Response(null, {
       status: 302,
-      headers: { location: "/me/?auth_error=invalid_profile", "set-cookie": clearState },
+      headers: { location: appendQueryParam(nextPath, "auth_error", "invalid_profile"), "set-cookie": clearState },
     });
   }
 
@@ -300,20 +318,94 @@ async function handleGoogleCallback(request, env, url) {
   const email = cleanText(profile.email || "", 120);
   const avatar = cleanText(profile.picture || "", 300);
 
-  await env.USER_DB.prepare(
-    `INSERT INTO users (id, email, name, avatar, sync_yt_embed, pause_history, settings_json, created_at, updated_at)
-     VALUES (?, ?, ?, ?, 0, 0, '{}', ?, ?)
-     ON CONFLICT(id) DO UPDATE SET
-       email = excluded.email,
-       name = excluded.name,
-       avatar = excluded.avatar,
-       updated_at = excluded.updated_at`
-  )
-    .bind(profile.sub, email, name, avatar, now, now)
-    .run();
+  const sessionUserId = await getSessionUserId(request, env);
+  let existingIdentity = null;
+  try {
+    existingIdentity = await env.USER_DB.prepare(
+      "SELECT user_id FROM user_identities WHERE provider = 'google' AND provider_user_id = ?"
+    )
+      .bind(profile.sub)
+      .first();
+  } catch {
+    existingIdentity = null;
+  }
+
+  let targetUserId = profile.sub;
+
+  if (mode === "link") {
+    if (!sessionUserId) {
+      return new Response(null, {
+        status: 302,
+        headers: { location: appendQueryParam(nextPath, "auth_error", "link_requires_session"), "set-cookie": clearState },
+      });
+    }
+    // Check if this Google account is already bound to a different user (via user_identities or legacy users.id)
+    let legacyGoogleUser = null;
+    if (profile.sub !== sessionUserId) {
+      legacyGoogleUser = await env.USER_DB.prepare("SELECT id FROM users WHERE id = ?")
+        .bind(profile.sub)
+        .first();
+    }
+    if (
+      (existingIdentity && existingIdentity.user_id && existingIdentity.user_id !== sessionUserId) ||
+      (legacyGoogleUser && legacyGoogleUser.id && legacyGoogleUser.id !== sessionUserId)
+    ) {
+      return new Response(null, {
+        status: 302,
+        headers: { location: appendQueryParam(nextPath, "auth_error", "google_already_linked"), "set-cookie": clearState },
+      });
+    }
+    targetUserId = sessionUserId;
+    if (email) {
+      await env.USER_DB.prepare(
+        "UPDATE users SET email = CASE WHEN email = '' OR email IS NULL THEN ? ELSE email END, updated_at = ? WHERE id = ?"
+      )
+        .bind(email, now, targetUserId)
+        .run();
+    }
+  } else if (existingIdentity && existingIdentity.user_id) {
+    targetUserId = existingIdentity.user_id;
+    await env.USER_DB.prepare(
+      `UPDATE users SET
+         email = CASE WHEN ? != '' THEN ? ELSE email END,
+         updated_at = ?
+       WHERE id = ?`
+    )
+      .bind(email, email, now, targetUserId)
+      .run();
+  } else {
+    targetUserId = profile.sub;
+    await env.USER_DB.prepare(
+      `INSERT INTO users (id, email, name, avatar, sync_yt_embed, pause_history, settings_json, created_at, updated_at)
+       VALUES (?, ?, ?, ?, 0, 0, '{}', ?, ?)
+       ON CONFLICT(id) DO UPDATE SET
+         email = excluded.email,
+         name = excluded.name,
+         avatar = excluded.avatar,
+         updated_at = excluded.updated_at`
+    )
+      .bind(profile.sub, email, name, avatar, now, now)
+      .run();
+  }
+
+  try {
+    await env.USER_DB.prepare(
+      `INSERT INTO user_identities (provider, provider_user_id, user_id, provider_username, provider_avatar, created_at, updated_at)
+       VALUES ('google', ?, ?, ?, ?, ?, ?)
+       ON CONFLICT(provider, provider_user_id) DO UPDATE SET
+         user_id = excluded.user_id,
+         provider_username = excluded.provider_username,
+         provider_avatar = excluded.provider_avatar,
+         updated_at = excluded.updated_at`
+    )
+      .bind(profile.sub, targetUserId, email || name, avatar, now, now)
+      .run();
+  } catch {
+    // Graceful fallback before 0002_music_playlists.sql migration is applied
+  }
 
   const sessionJwt = await signSessionToken(
-    { sub: profile.sub, iat: now, exp: now + SESSION_TTL_SEC },
+    { sub: targetUserId, iat: now, exp: now + SESSION_TTL_SEC },
     env.SESSION_SECRET
   );
 
@@ -338,12 +430,28 @@ async function handleLogout(request, url) {
 }
 
 async function handleGetMe(request, env) {
-  if (!isAuthConfigured(env)) {
-    return jsonResponse({ configured: false, authenticated: false, user: null, favorites: [] });
+  const googleConfigured = isAuthConfigured(env);
+  const discordConfigured = isDiscordAuthConfigured(env);
+  if (!googleConfigured && !discordConfigured) {
+    return jsonResponse({
+      configured: false,
+      google_configured: false,
+      discord_configured: false,
+      authenticated: false,
+      user: null,
+      favorites: [],
+    });
   }
   const userId = await getSessionUserId(request, env);
   if (!userId) {
-    return jsonResponse({ configured: true, authenticated: false, user: null, favorites: [] });
+    return jsonResponse({
+      configured: true,
+      google_configured: googleConfigured,
+      discord_configured: discordConfigured,
+      authenticated: false,
+      user: null,
+      favorites: [],
+    });
   }
   const [userRow, favRes] = await Promise.all([
     env.USER_DB.prepare(
@@ -359,7 +467,14 @@ async function handleGetMe(request, env) {
   ]);
 
   if (!userRow) {
-    return jsonResponse({ configured: true, authenticated: false, user: null, favorites: [] });
+    return jsonResponse({
+      configured: true,
+      google_configured: googleConfigured,
+      discord_configured: discordConfigured,
+      authenticated: false,
+      user: null,
+      favorites: [],
+    });
   }
 
   let settings = {};
@@ -371,6 +486,8 @@ async function handleGetMe(request, env) {
 
   return jsonResponse({
     configured: true,
+    google_configured: googleConfigured,
+    discord_configured: discordConfigured,
     authenticated: true,
     user: {
       id: userRow.id,
@@ -1099,5 +1216,22 @@ export async function handleUserApiRoute(request, env, url) {
   if (pathname === "/api/internal/favorites-status" && request.method === "POST") {
     return handleInternalPostFavoritesStatus(request, env);
   }
+  const playlistRes = await handleMusicPlaylistsApiRoute(request, env, url, {
+    jsonResponse,
+    parseCookies,
+    toBase64Url,
+    fromBase64Url,
+    randomToken,
+    timingSafeEqual,
+    signSessionToken,
+    buildCookie,
+    sanitizeNextPath,
+    isSameOriginMutation,
+    isAuthConfigured,
+    getSessionUserId,
+    parseJsonBody,
+    isInternalAuthorized,
+  });
+  if (playlistRes) return playlistRes;
   return null;
 }

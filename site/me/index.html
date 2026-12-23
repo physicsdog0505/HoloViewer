@@ -42,8 +42,12 @@
   <div class="me-container">
     <section id="meLoginGate" class="card-box me-login-gate" hidden>
       <h1>尚未登入</h1>
-      <p class="me-subtitle">登入 Google 帳號後即可使用觀看紀錄、收藏影片與同步設定。</p>
-      <a id="meLoginGateBtn" class="me-primary-btn" href="/auth/google/start?next=%2Fme%2F">使用 Google 登入</a>
+      <p class="me-subtitle">登入 Google 或 Discord 帳號後即可使用觀看紀錄、收藏影片、自建歌單與同步設定。</p>
+      <p id="meAuthErrorBanner" class="me-auth-error" role="alert" hidden></p>
+      <div class="me-login-actions">
+        <a id="meLoginGateBtn" class="me-primary-btn" href="/auth/google/start?next=%2Fme%2F">使用 Google 登入</a>
+        <a id="meDiscordLoginBtn" class="me-discord-btn" href="/auth/discord/start?next=%2Fme%2F" hidden>使用 Discord 登入</a>
+      </div>
     </section>
 
     <div id="meAuthedContent" class="me-authed-content" hidden>
@@ -195,6 +199,16 @@
       </div>
     </section>
 
+    <section id="meIdentitiesSection" class="me-settings card-box" aria-labelledby="meIdentitiesHeading">
+      <h2 id="meIdentitiesHeading">連結帳號（Google / Discord）</h2>
+      <p class="me-panel-note">同時綁定 Google 與 Discord 後，未來任選其中一種方式登入都會進到同一個 HoloDocchi 帳號，共用觀看紀錄、收藏與自建歌單。</p>
+      <p id="meIdentityErrorBanner" class="me-auth-error" role="alert" hidden></p>
+      <div id="meIdentitiesList" class="me-setting-list"></div>
+      <div class="me-setting-footer">
+        <span id="meIdentityStatus" class="me-status-text" aria-live="polite"></span>
+      </div>
+    </section>
+
     <section class="me-settings card-box" aria-labelledby="meSettingsHeading">
       <h2 id="meSettingsHeading">隱私與播放器同步設定</h2>
       <div class="me-setting-list">
@@ -233,7 +247,7 @@
 </main>
 
 <script src="/assets/config.js"></script>
-<script src="/assets/user-system.js?v=8"></script>
-<script src="/assets/me-dashboard.js?v=8"></script>
+<script src="/assets/user-system.js?v=9"></script>
+<script src="/assets/me-dashboard.js?v=9"></script>
 </body>
 </html>

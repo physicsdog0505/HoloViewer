@@ -27,6 +27,8 @@
     "stop_after_stream",
     "random_stream",
     "random_track",
+    "custom_playlist",
+    "sync_radio",
   ]);
 
   /* ---------------- Pure Utility & Search / Queue Core ---------------- */
@@ -59,6 +61,14 @@
 
   function parseMusicRoute(pathname) {
     const clean = String(pathname || "/m").replace(/\/+$/, "") || "/m";
+    const pl = clean.match(/^\/m\/pl\/(pl_[A-Za-z0-9_-]{8,32})$/);
+    if (pl) {
+      return { mode: "playlist", playlistId: pl[1], videoId: null, startSeconds: null };
+    }
+    const rd = clean.match(/^\/m\/radio\/(rm_[A-Za-z0-9_-]{8,32})$/);
+    if (rd) {
+      return { mode: "radio", roomId: rd[1], videoId: null, startSeconds: null };
+    }
     const m = clean.match(/^\/m(?:\/([A-Za-z0-9_-]{11})(?:\/(\d+))?)?$/);
     if (!m) return { mode: "browse", videoId: null, startSeconds: null };
     if (!m[1]) return { mode: "browse", videoId: null, startSeconds: null };
@@ -685,20 +695,44 @@
     };
   }
 
-  function computeTrackWindow(tracks, trackIndex, durationSeconds) {
+  function computeTrackWindow(tracks, trackIndex, durationSeconds, customOverride) {
+    const ov = customOverride && typeof customOverride === "object" ? customOverride : null;
+    const hasCustomStart =
+      ov && ov.customStartSeconds !== null && ov.customStartSeconds !== undefined && Number.isFinite(Number(ov.customStartSeconds));
+    const hasCustomEnd =
+      ov && ov.customEndSeconds !== null && ov.customEndSeconds !== undefined && Number.isFinite(Number(ov.customEndSeconds));
+
     const list = Array.isArray(tracks) ? tracks : [];
     const idx = list.findIndex((t) => t && t.track_index === trackIndex);
-    if (idx < 0) return { effectiveStart: 0, fadeStart: null, hardEnd: null };
-    const track = list[idx];
+    if (idx < 0 && !hasCustomStart && !hasCustomEnd) {
+      return { effectiveStart: 0, fadeStart: null, hardEnd: null };
+    }
+    const track = idx >= 0 ? list[idx] : { start_seconds: 0, end_seconds: null };
     const prevTrack = idx > 0 ? list[idx - 1] : null;
-    const nextTrack = idx + 1 < list.length ? list[idx + 1] : null;
+    const nextTrack = idx >= 0 && idx + 1 < list.length ? list[idx + 1] : null;
 
-    const rawStart = Math.max(0, Number(track.start_seconds || 0));
-    const minStart =
-      prevTrack && prevTrack.end_seconds !== null && prevTrack.end_seconds !== undefined
-        ? Math.max(0, Number(prevTrack.end_seconds))
-        : 0;
-    const effectiveStart = Math.max(0, Math.min(rawStart, Math.max(minStart, rawStart - TRACK_START_PAD_SEC)));
+    let effectiveStart;
+    if (hasCustomStart) {
+      effectiveStart = Math.max(0, Number(ov.customStartSeconds));
+    } else {
+      const rawStart = Math.max(0, Number(track.start_seconds || 0));
+      const minStart =
+        prevTrack && prevTrack.end_seconds !== null && prevTrack.end_seconds !== undefined
+          ? Math.max(0, Number(prevTrack.end_seconds))
+          : 0;
+      effectiveStart = Math.max(0, Math.min(rawStart, Math.max(minStart, rawStart - TRACK_START_PAD_SEC)));
+    }
+
+    if (hasCustomEnd) {
+      let maxDur = Infinity;
+      if (Number.isFinite(Number(durationSeconds)) && Number(durationSeconds) > 0) {
+        maxDur = Number(durationSeconds);
+      }
+      const hardEnd = Math.max(effectiveStart + 0.5, Math.min(Number(ov.customEndSeconds), maxDur));
+      const customFadeSpan = Math.min(1.2, Math.max(0, (hardEnd - effectiveStart) * 0.25));
+      const fadeStart = Math.max(effectiveStart, hardEnd - customFadeSpan);
+      return { effectiveStart, fadeStart, hardEnd };
+    }
 
     if (track.end_seconds === null || track.end_seconds === undefined) {
       return { effectiveStart, fadeStart: null, hardEnd: null };
@@ -732,6 +766,8 @@
     if (members.length > 1 && o.memberMode === "and") params.set("mode", "and");
     if (o.typeFilter === "karaoke" || o.typeFilter === "3d_live") params.set("type", o.typeFilter);
     if (o.viewTab === "songs") params.set("tab", "songs");
+    else if (o.viewTab === "playlists") params.set("tab", "playlists");
+    else if (o.viewTab === "radio") params.set("tab", "radio");
     if (o.sortBy === "oldest") params.set("sort", "oldest");
     const qs = params.toString();
     return qs ? `/m/?${qs}` : "/m";
@@ -747,7 +783,8 @@
     const memberMode = params.get("mode") === "and" ? "and" : "or";
     const rawType = params.get("type");
     const typeFilter = rawType === "karaoke" || rawType === "3d_live" ? rawType : "all";
-    const viewTab = params.get("tab") === "songs" ? "songs" : "streams";
+    const rawTab = params.get("tab");
+    const viewTab = rawTab === "songs" ? "songs" : rawTab === "playlists" ? "playlists" : rawTab === "radio" ? "radio" : "streams";
     const rawSort = params.get("sort");
     const sortBy = rawSort === "oldest" ? "oldest" : "latest";
     return { query, members: rawMembers, memberMode, typeFilter, viewTab, sortBy };
@@ -840,6 +877,14 @@
     recentHistory: [],
     filteredRandomPool: null, // Optional scoped track pool when playing random from search results
     lastSearchCandidates: [],
+
+    // Custom Playlist & PlaybackDriver state
+    activePlaylist: null, // { playlist, items }
+    activeRadioRoom: null,
+    activePlaylistCursor: -1,
+    playbackDriver: null,
+    setlistPanelMode: "playlist", // "playlist" | "stream"
+    previewStopAtSec: null,
   };
 
   /* ---- LocalStorage helpers ---- */
@@ -847,7 +892,7 @@
   function loadLocalPrefs() {
     try {
       const savedMode = localStorage.getItem(STORAGE_KEY_MODE);
-      if (savedMode && VALID_PLAY_MODES.has(savedMode)) {
+      if (savedMode && VALID_PLAY_MODES.has(savedMode) && savedMode !== "custom_playlist" && savedMode !== "sync_radio") {
         state.playMode = savedMode;
       }
       const rawRecent = localStorage.getItem(STORAGE_KEY_RECENT);
@@ -901,7 +946,11 @@
     const isFilteredRandom =
       state.playMode === "random_track" && state.filteredRandomPool && state.filteredRandomPool.length > 0;
     const isShuffle = state.playMode === "random_track" || state.playMode === "random_stream";
-    const isSeq = state.playMode === "site_newest" || state.playMode === "channel_newest";
+    const isSeq =
+      state.playMode === "site_newest" ||
+      state.playMode === "channel_newest" ||
+      state.playMode === "custom_playlist" ||
+      state.playMode === "sync_radio";
 
     const labels = {
       site_newest: T("miniModeSiteNewest"),
@@ -909,6 +958,14 @@
       stop_after_stream: T("miniModeStopAfter"),
       random_stream: T("miniModeRandomStream"),
       random_track: isFilteredRandom ? T("miniModeFilteredRandom") : T("miniModeRandomTrack"),
+      custom_playlist:
+        state.activePlaylist && state.activePlaylist.playlist
+          ? state.activePlaylist.playlist.title
+          : T("miniModeCustomPlaylist"),
+      sync_radio:
+        state.activeRadioRoom && state.activeRadioRoom.title
+          ? `🔴 ${state.activeRadioRoom.title}`
+          : T("miniModeSyncRadio"),
     };
     const label = labels[state.playMode] || labels.site_newest;
 
@@ -1416,6 +1473,43 @@
       shareFilterBtn.dataset.songCount = String(songCountDisplay);
     }
 
+    const plPanel = $("mzPlaylistsPanel");
+    const radioPanel = $("mzRadioPanel");
+    const topPlTrigger = $("mzPlaylistsTrigger");
+    const topRadioTrigger = $("mzRadioTrigger");
+    if (topPlTrigger) {
+      topPlTrigger.classList.toggle("is-active", state.viewTab === "playlists" && state.activeView === "browse");
+    }
+    if (topRadioTrigger) {
+      topRadioTrigger.classList.toggle("is-active", state.viewTab === "radio" && state.activeView === "browse");
+    }
+
+    if (state.viewTab === "playlists") {
+      $("mzEmptyState").hidden = true;
+      $("mzStreamsPanel").hidden = true;
+      $("mzSongsPanel").hidden = true;
+      if (radioPanel) radioPanel.hidden = true;
+      if (plPanel) plPanel.hidden = false;
+      if (root.HoloMusicPlaylists && typeof root.HoloMusicPlaylists.renderPlaylistsPanel === "function") {
+        root.HoloMusicPlaylists.renderPlaylistsPanel();
+      }
+      return;
+    }
+
+    if (state.viewTab === "radio") {
+      $("mzEmptyState").hidden = true;
+      $("mzStreamsPanel").hidden = true;
+      $("mzSongsPanel").hidden = true;
+      if (plPanel) plPanel.hidden = true;
+      if (radioPanel) radioPanel.hidden = false;
+      if (root.HoloMusicRadio && typeof root.HoloMusicRadio.renderRadioPanel === "function") {
+        root.HoloMusicRadio.renderRadioPanel();
+      }
+      return;
+    }
+
+    if (plPanel) plPanel.hidden = true;
+    if (radioPanel) radioPanel.hidden = true;
     const isEmpty =
       state.viewTab === "streams" ? matchedStreams.length === 0 : matchedSongs.length === 0;
     $("mzEmptyState").hidden = !isEmpty;
@@ -1564,6 +1658,22 @@
       }
 
       row.append(ts, info, singersEl);
+      if (root.HoloMusicPlaylists && typeof root.HoloMusicPlaylists.createAddTrackButton === "function") {
+        row.appendChild(
+          root.HoloMusicPlaylists.createAddTrackButton({
+            video_id: stream.video_id,
+            track_index: t.i,
+            song_id: t.sid || "",
+            base_start_seconds: t.s,
+            base_end_seconds: t.e !== undefined ? t.e : null,
+            title: t.t,
+            original_artist: t.a || "",
+            channel_id: stream.channel_id || "",
+            channel_name: hostDisplayName,
+            singers: resolvedSingers,
+          })
+        );
+      }
       preview.appendChild(row);
     }
     body.appendChild(preview);
@@ -1693,6 +1803,26 @@
       ts.querySelector("span").textContent = formatTime(track.s);
 
       btn.append(who, streamInfo, ts);
+      if (root.HoloMusicPlaylists && typeof root.HoloMusicPlaylists.createAddTrackButton === "function") {
+        const resolvedPerfSingers =
+          track.sg && track.sg.length > 0
+            ? track.sg.map((sg) => resolveMemberDisplayName(state.memberIndex, sg, null))
+            : [];
+        btn.appendChild(
+          root.HoloMusicPlaylists.createAddTrackButton({
+            video_id: stream.video_id,
+            track_index: track.i,
+            song_id: song.song_id || track.sid || "",
+            base_start_seconds: track.s,
+            base_end_seconds: track.e !== undefined ? track.e : null,
+            title: song.title_canonical || track.t,
+            original_artist: song.original_artist || track.a || "",
+            channel_id: stream.channel_id || "",
+            channel_name: resolveMemberDisplayName(state.memberIndex, stream.channel_name, stream.channel_id),
+            singers: resolvedPerfSingers,
+          })
+        );
+      }
       perfList.appendChild(btn);
     }
     card.appendChild(perfList);
@@ -1884,9 +2014,16 @@
   async function openPlayerRoute(videoId, startSeconds, pushHistory, opts) {
     const options = opts || {};
     const stayMini = Boolean(options.keepMini || (options.fromBrowse && state.miniPlayerActive));
+    state.previewStopAtSec = Number.isFinite(options.previewStopAtSec) ? Number(options.previewStopAtSec) : null;
     // Per #589: clicking a specific stream or song from browse/search plays from that track
-    // and continues in the original stream's setlist order (never hijacked by random_track).
-    if (options.fromBrowse && state.playMode === "random_track") {
+    // and continues in the original stream's setlist order (never hijacked by random_track or custom_playlist).
+    if (
+      options.fromBrowse &&
+      (state.playMode === "random_track" || state.playMode === "custom_playlist" || state.playMode === "sync_radio")
+    ) {
+      if (state.playMode === "sync_radio" && root.HoloMusicRadio && root.HoloMusicRadio.isActive()) {
+        root.HoloMusicRadio.leaveRadioRoom({ silent: true });
+      }
       state.filteredRandomPool = null;
       savePlayMode("site_newest");
       const modeSelect = $("mzPlayModeSelect");
@@ -1938,12 +2075,25 @@
     state.currentTrackIndex = chosenIdx;
     invalidatePrefetch();
 
-    const targetUrl = buildTrackUrl(videoId, chosenStart);
+    let targetUrl = buildTrackUrl(videoId, chosenStart);
+    let histState = { view: "player", videoId, startSeconds: chosenStart };
+    if (state.playMode === "sync_radio" && state.activeRadioRoom && state.activeRadioRoom.id) {
+      targetUrl = `/m/radio/${encodeURIComponent(state.activeRadioRoom.id)}`;
+      histState = { view: "radio", roomId: state.activeRadioRoom.id };
+    } else if (
+      state.playMode === "custom_playlist" &&
+      state.activePlaylist &&
+      state.activePlaylist.playlist &&
+      state.activePlaylist.playlist.id
+    ) {
+      targetUrl = `/m/pl/${encodeURIComponent(state.activePlaylist.playlist.id)}`;
+      histState = { view: "playlist", playlistId: state.activePlaylist.playlist.id };
+    }
     if (state.activeView === "player" || state.miniPlayerActive) {
       if (pushHistory && !state.miniPlayerActive) {
-        history.pushState({ view: "player", videoId, startSeconds: chosenStart }, "", targetUrl);
-      } else {
-        history.replaceState({ view: "player", videoId, startSeconds: chosenStart }, "", targetUrl);
+        history.pushState(histState, "", targetUrl);
+      } else if (!state.miniPlayerActive) {
+        history.replaceState(histState, "", targetUrl);
       }
     }
 
@@ -1951,9 +2101,18 @@
     updateNowPlayingUI(detail, targetTrack);
     if (targetTrack) recordRecentPlay(detail, targetTrack);
 
-    const win = targetTrack
-      ? computeTrackWindow(tracks, targetTrack.track_index, detail.duration_seconds)
-      : { effectiveStart: chosenStart };
+    const activeOverride = options.customOverride || getCurrentCustomOverride(videoId);
+    const win =
+      options.exactSeekSeconds !== undefined && options.exactSeekSeconds !== null
+        ? { effectiveStart: Number(options.exactSeekSeconds) }
+        : targetTrack || activeOverride
+          ? computeTrackWindow(
+              tracks,
+              targetTrack ? targetTrack.track_index : -1,
+              detail.duration_seconds,
+              activeOverride
+            )
+          : { effectiveStart: chosenStart };
     await playVideoAt(videoId, win.effectiveStart);
   }
 
@@ -1963,6 +2122,220 @@
       (state.currentStream.tracks || []).find((t) => t.track_index === state.currentTrackIndex) ||
       null
     );
+  }
+
+  function isPlaylistDrivenMode() {
+    return state.playMode === "custom_playlist" || state.playMode === "sync_radio";
+  }
+
+  function getActivePlaylistItem() {
+    if (!isPlaylistDrivenMode() || !state.playbackDriver) return null;
+    return state.playbackDriver.getCurrentItem();
+  }
+
+  function getCurrentCustomOverride(forVideoId) {
+    if (!isPlaylistDrivenMode() || !state.playbackDriver) return null;
+    const item = state.playbackDriver.getCurrentItem();
+    const vid = forVideoId || (state.currentStream && state.currentStream.video_id);
+    if (!item || (vid && item.video_id !== vid)) return null;
+    return state.playbackDriver.getCurrentOverride();
+  }
+
+  async function startSyncRadioPlayback(spec, opts = {}) {
+    if (!spec || !spec.room || !Array.isArray(spec.items) || spec.items.length === 0) return;
+    if (!root.HoloMusicPlaylists || typeof root.HoloMusicPlaylists.createPlaybackDriver !== "function") return;
+
+    const idx = Math.max(0, Math.min(spec.items.length - 1, Number(spec.cursor || 0)));
+    state.activeRadioRoom = spec.room;
+    state.activePlaylist = {
+      playlist: {
+        id: spec.room.playlist_id,
+        title: spec.room.title,
+        is_owner: false,
+      },
+      items: spec.items,
+    };
+    state.activePlaylistCursor = idx;
+    state.setlistPanelMode = "playlist";
+    state.filteredRandomPool = null;
+    state.playbackDriver = root.HoloMusicPlaylists.createPlaybackDriver("sync", {
+      items: spec.items,
+      startIndex: idx,
+      epochStartSec: spec.room.epoch_start_sec,
+    });
+    state.playMode = "sync_radio";
+    const modeSelect = $("mzPlayModeSelect");
+    if (modeSelect) modeSelect.value = "sync_radio";
+    invalidatePrefetch();
+    updateMiniModeUI();
+
+    const item = state.playbackDriver.getCurrentItem();
+    const ov = state.playbackDriver.getCurrentOverride();
+    await openPlayerRoute(item.video_id, item.base_start_seconds, Boolean(opts.pushHistory), {
+      keepMini: Boolean(opts.keepMini || state.miniPlayerActive),
+      customOverride: ov,
+      exactSeekSeconds: spec.seekSeconds,
+    });
+    if (spec.paused && state.ytPlayer && typeof state.ytPlayer.pauseVideo === "function") {
+      try {
+        state.ytPlayer.pauseVideo();
+      } catch {}
+    }
+  }
+
+  async function applySyncRadioTarget(target) {
+    if (state.playMode !== "sync_radio" || !state.playbackDriver || !target || !target.item) return;
+    state.playbackDriver.selectIndex(target.index);
+    state.activePlaylistCursor = target.index;
+    const ov = state.playbackDriver.getCurrentOverride();
+    await openPlayerRoute(target.item.video_id, target.item.base_start_seconds, false, {
+      keepMini: state.miniPlayerActive,
+      customOverride: ov,
+      exactSeekSeconds: target.seekSeconds,
+    });
+    if (target.paused && state.ytPlayer && typeof state.ytPlayer.pauseVideo === "function") {
+      try {
+        state.ytPlayer.pauseVideo();
+      } catch {}
+    }
+  }
+
+  function refreshSyncRadioBundle(room, items) {
+    if (state.playMode !== "sync_radio" || !room || !Array.isArray(items) || !items.length) return;
+    state.activeRadioRoom = room;
+    state.activePlaylist = {
+      playlist: { id: room.playlist_id, title: room.title, is_owner: false },
+      items,
+    };
+    const nextCursor = Math.max(0, Math.min(items.length - 1, state.activePlaylistCursor));
+    state.activePlaylistCursor = nextCursor;
+    if (root.HoloMusicPlaylists) {
+      state.playbackDriver = root.HoloMusicPlaylists.createPlaybackDriver("sync", {
+        items,
+        startIndex: nextCursor,
+        epochStartSec: room.epoch_start_sec,
+      });
+    }
+    updateMiniModeUI();
+    if (state.currentStream) renderSetlistItems(state.currentStream);
+  }
+
+  function seekAndSetPlayState(seekSec, shouldPlay) {
+    if (!state.ytPlayer) return;
+    try {
+      if (Number.isFinite(seekSec) && typeof state.ytPlayer.seekTo === "function") {
+        state.ytPlayer.seekTo(Math.max(0, seekSec), true);
+      }
+      if (shouldPlay && typeof state.ytPlayer.playVideo === "function") {
+        state.ytPlayer.playVideo();
+      } else if (!shouldPlay && typeof state.ytPlayer.pauseVideo === "function") {
+        state.ytPlayer.pauseVideo();
+      }
+    } catch {}
+  }
+
+  function exitSyncRadioMode() {
+    state.activeRadioRoom = null;
+    if (state.playMode === "sync_radio") {
+      state.playMode = "site_newest";
+      const modeSelect = $("mzPlayModeSelect");
+      if (modeSelect) modeSelect.value = "site_newest";
+      updateMiniModeUI();
+      if (state.currentStream) {
+        renderSetlistItems(state.currentStream);
+        const track = getCurrentTrack();
+        const url = buildTrackUrl(state.currentStream.video_id, track ? track.start_seconds : 0);
+        if (!state.miniPlayerActive && state.activeView === "player") {
+          history.replaceState({ view: "player", videoId: state.currentStream.video_id }, "", url);
+        }
+      }
+    }
+  }
+
+  async function playCustomPlaylist(bundle, startIndex = 0, opts = {}) {
+    if (!bundle || !Array.isArray(bundle.items) || bundle.items.length === 0) {
+      showToast("此歌單目前沒有可播放的曲目");
+      return;
+    }
+    if (!root.HoloMusicPlaylists || typeof root.HoloMusicPlaylists.createPlaybackDriver !== "function") {
+      return;
+    }
+    if (state.playMode === "sync_radio" && root.HoloMusicRadio && root.HoloMusicRadio.isActive()) {
+      root.HoloMusicRadio.leaveRadioRoom({ silent: true });
+    }
+    const idx = Math.max(0, Math.min(bundle.items.length - 1, Number(startIndex || 0)));
+    state.activeRadioRoom = null;
+    state.activePlaylist = bundle;
+    state.activePlaylistCursor = idx;
+    state.setlistPanelMode = "playlist";
+    state.filteredRandomPool = null;
+    state.playbackDriver = root.HoloMusicPlaylists.createPlaybackDriver("local", {
+      items: bundle.items,
+      startIndex: idx,
+      loop: false,
+    });
+    state.playMode = "custom_playlist";
+    const modeSelect = $("mzPlayModeSelect");
+    if (modeSelect) modeSelect.value = "custom_playlist";
+    invalidatePrefetch();
+    updateMiniModeUI();
+
+    const item = state.playbackDriver.getCurrentItem();
+    const ov = state.playbackDriver.getCurrentOverride();
+    await openPlayerRoute(item.video_id, item.base_start_seconds, Boolean(opts.pushHistory), {
+      keepMini: Boolean(opts.keepMini || state.miniPlayerActive),
+      customOverride: ov,
+      playlistTrackIndex: item.track_index,
+    });
+    if (opts.pushHistory && !state.miniPlayerActive && bundle.playlist && bundle.playlist.id) {
+      history.replaceState(
+        { view: "playlist", playlistId: bundle.playlist.id },
+        "",
+        `/m/pl/${encodeURIComponent(bundle.playlist.id)}`
+      );
+    }
+  }
+
+  function refreshActivePlaylistBundle(bundle) {
+    if (!bundle || !state.activePlaylist || state.activePlaylist.playlist.id !== bundle.playlist.id) return;
+    const prevItem = state.playbackDriver ? state.playbackDriver.getCurrentItem() : null;
+    let nextCursor = Math.max(0, Math.min(bundle.items.length - 1, state.activePlaylistCursor));
+    if (prevItem) {
+      const found = bundle.items.findIndex((x) => x.id === prevItem.id);
+      if (found >= 0) nextCursor = found;
+    }
+    state.activePlaylist = bundle;
+    state.activePlaylistCursor = nextCursor;
+    if (root.HoloMusicPlaylists && bundle.items.length > 0) {
+      state.playbackDriver = root.HoloMusicPlaylists.createPlaybackDriver("local", {
+        items: bundle.items,
+        startIndex: nextCursor,
+        loop: false,
+      });
+    }
+    updateMiniModeUI();
+    if (state.currentStream) {
+      renderSetlistItems(state.currentStream);
+      updateNowPlayingUI(state.currentStream, getCurrentTrack());
+    }
+  }
+
+  async function previewSegment(videoId, startSec, stopAtSec) {
+    const keepMini = state.activeView === "browse";
+    if (keepMini && (!state.currentStream || !state.ytPlayer)) {
+      // Mount player first then immediately minimize back to browse editor
+      await openPlayerRoute(videoId, startSec, false, {
+        exactSeekSeconds: startSec,
+        previewStopAtSec: stopAtSec,
+      });
+      showView("browse", { minimize: true });
+      return;
+    }
+    await openPlayerRoute(videoId, startSec, false, {
+      keepMini,
+      exactSeekSeconds: startSec,
+      previewStopAtSec: stopAtSec,
+    });
   }
 
   async function playVideoAt(videoId, startSeconds) {
@@ -2127,22 +2500,50 @@
     const now = state.ytPlayer.getCurrentTime();
     if (!Number.isFinite(now)) return;
 
+    if (
+      state.isPlaying &&
+      state.previewStopAtSec !== null &&
+      Number.isFinite(state.previewStopAtSec) &&
+      now >= state.previewStopAtSec
+    ) {
+      state.previewStopAtSec = null;
+      restoreFadeVolume();
+      try {
+        state.ytPlayer.pauseVideo();
+      } catch {}
+      return;
+    }
+
     const track = getCurrentTrack();
     const tracks = state.currentStream.tracks || [];
-    const win = track
-      ? computeTrackWindow(tracks, track.track_index, state.currentStream.duration_seconds)
-      : null;
+    const customOv = getCurrentCustomOverride(state.currentStream.video_id);
+    const win =
+      track || customOv
+        ? computeTrackWindow(
+            tracks,
+            track ? track.track_index : -1,
+            state.currentStream.duration_seconds,
+            customOv
+          )
+        : null;
 
-    if (track && win) {
-      const endLabel = track.end_seconds !== null ? formatTime(track.end_seconds) : "--:--";
+    const dispStart = customOv ? customOv.effectiveStartSeconds : track ? track.start_seconds : 0;
+    const dispEnd = customOv
+      ? customOv.effectiveEndSeconds
+      : track
+        ? track.end_seconds
+        : null;
+
+    if ((track || customOv) && win) {
+      const endLabel = dispEnd !== null && dispEnd !== undefined ? formatTime(dispEnd) : "--:--";
       $("mzNpTime").textContent = `${formatTime(now)} / ${endLabel}`;
       const pCur = $("mzPocketTimeCur");
       const pEnd = $("mzPocketTimeEnd");
       const pFill = $("mzPocketBarFill");
       if (pCur && pEnd && pFill) {
-        const elapsed = Math.max(0, now - track.start_seconds);
-        const total = track.end_seconds !== null && track.end_seconds > track.start_seconds
-          ? track.end_seconds - track.start_seconds
+        const elapsed = Math.max(0, now - dispStart);
+        const total = dispEnd !== null && dispEnd !== undefined && dispEnd > dispStart
+          ? dispEnd - dispStart
           : 0;
         pCur.textContent = formatTime(elapsed);
         pEnd.textContent = total > 0 ? formatTime(total) : "--:--";
@@ -2165,11 +2566,24 @@
     if (Date.now() < state.autoSkipLockUntil) return;
     if (!state.isPlaying) return;
 
+    // In Sync Radio mode, unified radio timeline / DJ controls track transitions & drift reconciliation
+    if (state.playMode === "sync_radio") {
+      if (root.HoloMusicRadio && typeof root.HoloMusicRadio.reconcileNow === "function") {
+        root.HoloMusicRadio.reconcileNow(false);
+      }
+      return;
+    }
+
     // Warm up upcoming track queue + prefetch next stream JSON in background
     ensurePrefetchedNext();
 
-    // Pure-music auto-skip with +2s natural tail and 0.8s smooth fade-out
-    if (track && win && track.auto_skip_eligible && win.hardEnd !== null) {
+    const canAutoSkip = Boolean(
+      win &&
+        win.hardEnd !== null &&
+        ((customOv && customOv.effectiveEndSeconds !== null) || (track && track.auto_skip_eligible))
+    );
+    // Pure-music auto-skip (respecting custom playlist cut-point overrides)
+    if (canAutoSkip) {
       if (now >= win.hardEnd) {
         restoreFadeVolume();
         advanceToNext("track_end_autoskip");
@@ -2203,7 +2617,8 @@
       restoreFadeVolume();
     }
 
-    // If user manually scrubbed inside the same video to another track, sync active highlight
+    // If user manually scrubbed inside the same video to another track (outside custom_playlist), sync active highlight
+    if (state.playMode === "custom_playlist") return;
     const matching = tracks.find((t) => {
       const tw = computeTrackWindow(tracks, t.track_index, state.currentStream.duration_seconds);
       return now >= tw.effectiveStart && (tw.hardEnd !== null ? now < tw.hardEnd : false);
@@ -2247,6 +2662,21 @@
   }
 
   function computeNextTarget() {
+    if (state.playMode === "custom_playlist" && state.playbackDriver) {
+      const items = state.playbackDriver.getItems();
+      const cur = state.playbackDriver.getCursor();
+      if (cur + 1 < items.length) {
+        const nxt = items[cur + 1];
+        return {
+          action: "play_playlist_item",
+          playlistCursor: cur + 1,
+          videoId: nxt.video_id,
+          startSeconds: nxt.base_start_seconds,
+          sameStream: Boolean(state.currentStream && state.currentStream.video_id === nxt.video_id),
+        };
+      }
+      return { action: "stop", reason: "playlist_completed" };
+    }
     if (state.playMode === "random_track" && state.filteredRandomPool && state.filteredRandomPool.length > 0) {
       return pickFromCandidatePool(state.filteredRandomPool, state.recentTrackKeys, state.failedVideoIds);
     }
@@ -2264,7 +2694,8 @@
   function currentPrefetchKey() {
     if (!state.currentStream) return null;
     const poolLen = state.filteredRandomPool ? state.filteredRandomPool.length : 0;
-    return `${state.currentStream.video_id}:${state.currentTrackIndex}:${state.playMode}:${poolLen}`;
+    const plCur = state.playMode === "custom_playlist" ? state.activePlaylistCursor : -1;
+    return `${state.currentStream.video_id}:${state.currentTrackIndex}:${state.playMode}:${poolLen}:${plCur}`;
   }
 
   function ensurePrefetchedNext() {
@@ -2280,7 +2711,7 @@
     const next = computeNextTarget();
     state.prefetchedForKey = key;
     state.prefetchedNext = next;
-    if (next && next.action === "play" && !next.sameStream && next.videoId) {
+    if (next && (next.action === "play" || next.action === "play_playlist_item") && !next.sameStream && next.videoId) {
       loadStreamDetail(next.videoId).catch(() => {});
     }
   }
@@ -2312,6 +2743,14 @@
   }
 
   async function advanceToNext(reason) {
+    if (state.playMode === "sync_radio" && root.HoloMusicRadio && root.HoloMusicRadio.isActive()) {
+      if (reason === "manual_next") {
+        await root.HoloMusicRadio.handleTransportStep(1);
+      } else {
+        await root.HoloMusicRadio.reconcileNow(true);
+      }
+      return;
+    }
     restoreFadeVolume();
     state.autoSkipLockUntil = Date.now() + 1800;
     const key = currentPrefetchKey();
@@ -2339,8 +2778,25 @@
         site_end: T("stopSiteEnd"),
         single_candidate_exhausted: T("stopSingleExhausted"),
         no_candidates: T("stopNoCandidates"),
+        playlist_completed: T("stopPlaylistCompleted"),
       };
       showToast(msgMap[next.reason] || T("stopStreamCompleted"));
+      return;
+    }
+
+    if (next.action === "play_playlist_item" && state.playbackDriver) {
+      const item = state.playbackDriver.selectIndex(next.playlistCursor);
+      state.activePlaylistCursor = next.playlistCursor;
+      if (item) {
+        const ov = state.playbackDriver.getCurrentOverride();
+        await openPlayerRoute(item.video_id, item.base_start_seconds, false, {
+          keepMini: state.miniPlayerActive,
+          customOverride: ov,
+        });
+        if (reason === "track_end_autoskip") {
+          showToast(T("autoSkippedTo", { title: item.title || "" }));
+        }
+      }
       return;
     }
 
@@ -2360,6 +2816,23 @@
   }
 
   async function goToPreviousTrack() {
+    if (state.playMode === "sync_radio" && root.HoloMusicRadio && root.HoloMusicRadio.isActive()) {
+      await root.HoloMusicRadio.handleTransportStep(-1);
+      return;
+    }
+    if (state.playMode === "custom_playlist" && state.playbackDriver) {
+      const cur = state.playbackDriver.getCursor();
+      const targetIdx = cur > 0 ? cur - 1 : 0;
+      const item = state.playbackDriver.selectIndex(targetIdx);
+      state.activePlaylistCursor = targetIdx;
+      if (item) {
+        await openPlayerRoute(item.video_id, item.base_start_seconds, false, {
+          keepMini: state.miniPlayerActive,
+          customOverride: state.playbackDriver.getCurrentOverride(),
+        });
+      }
+      return;
+    }
     if (!state.currentStream) return;
     const tracks = state.currentStream.tracks || [];
     const idx = tracks.findIndex((t) => t.track_index === state.currentTrackIndex);
@@ -2441,6 +2914,90 @@
   function renderSetlistItems(detail) {
     const scroll = $("mzSetlistScroll");
     scroll.innerHTML = "";
+
+    const modeBar = $("mzSetlistModeBar");
+    const hasActivePl = Boolean(
+      state.activePlaylist &&
+        Array.isArray(state.activePlaylist.items) &&
+        state.activePlaylist.items.length > 0
+    );
+    if (modeBar) {
+      modeBar.hidden = !hasActivePl;
+      const tabPl = $("mzSetlistTabPlaylist");
+      const tabSt = $("mzSetlistTabStream");
+      const editPlBtn = $("mzSetlistEditPlBtn");
+      const showPlQueue = hasActivePl && isPlaylistDrivenMode() && state.setlistPanelMode !== "stream";
+      if (tabPl) tabPl.classList.toggle("is-active", showPlQueue);
+      if (tabSt) tabSt.classList.toggle("is-active", !showPlQueue);
+      if (editPlBtn) {
+        editPlBtn.hidden = !(hasActivePl && state.activePlaylist.playlist && state.activePlaylist.playlist.is_owner);
+      }
+
+      if (showPlQueue) {
+        const pl = state.activePlaylist.playlist;
+        const plItems = state.activePlaylist.items;
+        const headingEl = document.querySelector("#mzSetlistBlock [data-i18n='setlistHeading']");
+        if (headingEl) headingEl.textContent = pl.title;
+        $("mzSetlistMeta").textContent = `${plItems.length} 首 · ${state.playMode === "sync_radio" ? T("miniModeSyncRadio") : T("miniModeCustomPlaylist")}`;
+
+        plItems.forEach((it, idx) => {
+          const btn = document.createElement("div");
+          btn.className = "mz-setlist-item" + (idx === state.activePlaylistCursor ? " is-active" : "");
+          btn.dataset.playlistCursor = String(idx);
+          makeSelectableClickable(btn, () => {
+            if (state.playMode === "sync_radio" && root.HoloMusicRadio && root.HoloMusicRadio.isActive()) {
+              root.HoloMusicRadio.handleQueueSelect(idx);
+              return;
+            }
+            if (state.playbackDriver) {
+              state.playbackDriver.selectIndex(idx);
+              state.activePlaylistCursor = idx;
+              openPlayerRoute(it.video_id, it.base_start_seconds, false, {
+                keepMini: state.miniPlayerActive,
+                customOverride: state.playbackDriver.getCurrentOverride(),
+              });
+            }
+          });
+
+          const num = document.createElement("span");
+          num.className = "mz-setlist-num";
+          num.textContent = String(idx + 1);
+
+          const mid = document.createElement("div");
+          const title = document.createElement("div");
+          title.className = "mz-setlist-title";
+          title.textContent = it.title || "未命名歌曲";
+          mid.appendChild(title);
+
+          const subParts = [];
+          if (it.singers && it.singers.length > 0) subParts.push(it.singers.join("、"));
+          else if (it.channel_name) subParts.push(it.channel_name);
+          if (it.is_custom_start || it.is_custom_end) subParts.push(T("plTrimActiveBadge"));
+          if (subParts.length) {
+            const sub = document.createElement("div");
+            sub.className = "mz-setlist-sub";
+            sub.textContent = subParts.join(" · ");
+            mid.appendChild(sub);
+          }
+
+          const ts = document.createElement("div");
+          ts.className = "mz-setlist-ts";
+          ts.textContent = formatTime(it.effective_start_seconds);
+
+          btn.append(num, mid, ts);
+          scroll.appendChild(btn);
+        });
+        return;
+      }
+    }
+
+    const headingEl = document.querySelector("#mzSetlistBlock [data-i18n='setlistHeading']");
+    if (headingEl) headingEl.textContent = T("setlistHeading");
+    $("mzSetlistMeta").textContent = T("setlistMeta", {
+      total: detail.track_count,
+      playable: detail.playable_track_count,
+    });
+
     for (const t of detail.tracks || []) {
       const btn = document.createElement("div");
       btn.className = "mz-setlist-item" + (t.track_index === state.currentTrackIndex ? " is-active" : "");
@@ -2488,6 +3045,22 @@
       ts.textContent = formatTime(t.start_seconds);
 
       btn.append(num, mid, ts);
+      if (root.HoloMusicPlaylists && typeof root.HoloMusicPlaylists.createAddTrackButton === "function") {
+        btn.appendChild(
+          root.HoloMusicPlaylists.createAddTrackButton({
+            video_id: detail.video_id,
+            track_index: t.track_index,
+            song_id: t.song_id || "",
+            base_start_seconds: t.start_seconds,
+            base_end_seconds: t.end_seconds !== undefined ? t.end_seconds : null,
+            title: t.title_canonical,
+            original_artist: t.original_artist || "",
+            channel_id: detail.channel_id || "",
+            channel_name: setlistHostName,
+            singers: resolvedTrackSingers,
+          })
+        );
+      }
       scroll.appendChild(btn);
     }
   }
@@ -2628,8 +3201,14 @@
       return;
     }
 
-    $("mzNpIndex").textContent = `#${track.track_index} / ${detail.track_count}`;
-    $("mzNpSongTitle").textContent = track.title_canonical;
+    const plItem = getActivePlaylistItem();
+    if (plItem && state.activePlaylist && plItem.video_id === detail.video_id) {
+      $("mzNpIndex").textContent = `#${state.activePlaylistCursor + 1} / ${state.activePlaylist.items.length}`;
+      $("mzNpSongTitle").textContent = plItem.title || track.title_canonical;
+    } else {
+      $("mzNpIndex").textContent = `#${track.track_index} / ${detail.track_count}`;
+      $("mzNpSongTitle").textContent = track.title_canonical;
+    }
 
     const subParts = [];
     if (track.original_artist) subParts.push(T("originalArtist", { artist: track.original_artist }));
@@ -2645,17 +3224,24 @@
     if (track.version_note) subParts.push(track.version_note);
     $("mzNpSubline").textContent = subParts.join(" · ");
 
+    const customOv = getCurrentCustomOverride(detail.video_id);
     const badge = $("mzNpAutoSkipBadge");
-    if (track.auto_skip_eligible) {
-      badge.textContent = T("autoSkipActive");
+    const hasCustomSkip = Boolean(customOv && customOv.effectiveEndSeconds !== null);
+    if (hasCustomSkip || track.auto_skip_eligible) {
+      badge.textContent =
+        customOv && (customOv.customStartSeconds !== null || customOv.customEndSeconds !== null)
+          ? `${T("autoSkipActive")} · ${T("plTrimActiveBadge")}`
+          : T("autoSkipActive");
       badge.className = "mz-badge mz-badge-soft";
     } else {
       badge.textContent = T("autoSkipManual");
       badge.className = "mz-badge mz-badge-warn";
     }
 
-    const endLabel = track.end_seconds !== null ? formatTime(track.end_seconds) : "--:--";
-    $("mzNpTime").textContent = `${formatTime(track.start_seconds)} / ${endLabel}`;
+    const dispStart = customOv ? customOv.effectiveStartSeconds : track.start_seconds;
+    const dispEnd = customOv ? customOv.effectiveEndSeconds : track.end_seconds;
+    const endLabel = dispEnd !== null && dispEnd !== undefined ? formatTime(dispEnd) : "--:--";
+    $("mzNpTime").textContent = `${formatTime(dispStart)} / ${endLabel}`;
     document.title = `${track.title_canonical} · ${detailHostDisplay} · HoloDocchi Music`;
     syncPocketMeta(detail, track);
 
@@ -2663,7 +3249,10 @@
     const scroll = $("mzSetlistScroll");
     let activeEl = null;
     for (const item of scroll.querySelectorAll(".mz-setlist-item")) {
-      const isAct = Number(item.dataset.trackIndex) === track.track_index;
+      const isAct =
+        item.dataset.playlistCursor !== undefined
+          ? Number(item.dataset.playlistCursor) === state.activePlaylistCursor
+          : Number(item.dataset.trackIndex) === track.track_index;
       item.classList.toggle("is-active", isAct);
       if (isAct) activeEl = item;
     }
@@ -3086,10 +3675,14 @@
     $("mzNextBtn").onclick = () => advanceToNext("manual_next");
     $("mzPlayPauseBtn").onclick = () => {
       if (!state.ytPlayer) return;
+      const willPause = Boolean(state.isPlaying);
       try {
-        if (state.isPlaying) state.ytPlayer.pauseVideo();
+        if (willPause) state.ytPlayer.pauseVideo();
         else state.ytPlayer.playVideo();
       } catch {}
+      if (state.playMode === "sync_radio" && root.HoloMusicRadio && root.HoloMusicRadio.isActive()) {
+        root.HoloMusicRadio.notifyUserToggledPause(willPause);
+      }
     };
     $("mzAutoplayResume").onclick = () => {
       $("mzAutoplayGate").hidden = true;
@@ -3098,14 +3691,34 @@
           state.ytPlayer.playVideo();
         } catch {}
       }
+      if (state.playMode === "sync_radio" && root.HoloMusicRadio && root.HoloMusicRadio.isActive()) {
+        root.HoloMusicRadio.reconcileNow(true);
+      }
     };
 
     const modeSelect = $("mzPlayModeSelect");
     modeSelect.value = state.playMode;
     updateMiniModeUI();
     modeSelect.addEventListener("change", (e) => {
+      if (e.target.value === "sync_radio" && (!state.activeRadioRoom || !root.HoloMusicRadio || !root.HoloMusicRadio.isActive())) {
+        e.target.value = state.playMode;
+        switchToRadioTab();
+        showToast("請從「同步電台」大廳選擇或開設一間電台開始收聽");
+        return;
+      }
+      if (e.target.value === "custom_playlist" && (!state.activePlaylist || !state.activePlaylist.items.length)) {
+        e.target.value = state.playMode;
+        switchToPlaylistsTab();
+        showToast("請先從「我的歌單」選擇一張歌單開始連播");
+        return;
+      }
+      if (state.playMode === "sync_radio" && e.target.value !== "sync_radio" && root.HoloMusicRadio && root.HoloMusicRadio.isActive()) {
+        root.HoloMusicRadio.leaveRadioRoom({ silent: true });
+      }
       if (e.target.value !== "random_track") state.filteredRandomPool = null;
+      if (e.target.value === "custom_playlist") state.setlistPanelMode = "playlist";
       savePlayMode(e.target.value);
+      if (state.currentStream) renderSetlistItems(state.currentStream);
       showToast(T("modeSwitched", { mode: e.target.options[e.target.selectedIndex].text }));
     });
 
@@ -3137,6 +3750,60 @@
         modeSelect.value = nextMode;
         const caption = $("mzMiniModeCaption");
         showToast(T("modeSwitched", { mode: caption ? caption.textContent : nextMode }));
+      };
+    }
+
+    if ($("mzAddCurrentTrackBtn")) {
+      $("mzAddCurrentTrackBtn").onclick = () => {
+        if (!state.currentStream || !root.HoloMusicPlaylists) return;
+        const track = getCurrentTrack();
+        const hostName = resolveMemberDisplayName(
+          state.memberIndex,
+          state.currentStream.channel_name,
+          state.currentStream.channel_id
+        );
+        const singers =
+          track && Array.isArray(track.singers)
+            ? track.singers.map((sg) => resolveMemberDisplayName(state.memberIndex, sg, null))
+            : [];
+        root.HoloMusicPlaylists.openAddTrackModal({
+          video_id: state.currentStream.video_id,
+          track_index: track ? track.track_index : 1,
+          song_id: track ? track.song_id || "" : "",
+          base_start_seconds: track ? track.start_seconds : 0,
+          base_end_seconds: track && track.end_seconds !== undefined ? track.end_seconds : null,
+          title: track ? track.title_canonical : state.currentStream.title,
+          original_artist: track ? track.original_artist || "" : "",
+          channel_id: state.currentStream.channel_id || "",
+          channel_name: hostName,
+          singers,
+        });
+      };
+    }
+
+    if ($("mzSetlistTabPlaylist")) {
+      $("mzSetlistTabPlaylist").onclick = () => {
+        state.setlistPanelMode = "playlist";
+        if (state.activePlaylist && state.playMode !== "custom_playlist") {
+          state.playMode = "custom_playlist";
+          $("mzPlayModeSelect").value = "custom_playlist";
+          updateMiniModeUI();
+        }
+        if (state.currentStream) renderSetlistItems(state.currentStream);
+      };
+    }
+    if ($("mzSetlistTabStream")) {
+      $("mzSetlistTabStream").onclick = () => {
+        state.setlistPanelMode = "stream";
+        if (state.currentStream) renderSetlistItems(state.currentStream);
+      };
+    }
+    if ($("mzSetlistEditPlBtn")) {
+      $("mzSetlistEditPlBtn").onclick = () => {
+        if (!state.activePlaylist || !root.HoloMusicPlaylists) return;
+        const plId = state.activePlaylist.playlist.id;
+        openBrowseRoute(true, { minimize: true });
+        root.HoloMusicPlaylists.openPlaylistEditor(plId, true);
       };
     }
 
@@ -3233,8 +3900,52 @@
     });
   }
 
+  function switchToPlaylistsTab() {
+    if (state.activeView === "player") {
+      openBrowseRoute(true, { minimize: true });
+    }
+    state.viewTab = "playlists";
+    document.querySelectorAll("[data-view-tab]").forEach((b) => {
+      const act = b.dataset.viewTab === "playlists";
+      b.classList.toggle("active", act);
+      b.setAttribute("aria-selected", String(act));
+    });
+    renderBrowseResults();
+  }
+
+  function switchToRadioTab() {
+    if (state.activeView === "player") {
+      openBrowseRoute(true, { minimize: true });
+    }
+    state.viewTab = "radio";
+    document.querySelectorAll("[data-view-tab]").forEach((b) => {
+      const act = b.dataset.viewTab === "radio";
+      b.classList.toggle("active", act);
+      b.setAttribute("aria-selected", String(act));
+    });
+    renderBrowseResults();
+  }
+
   async function handleCurrentRoute() {
     const route = parseMusicRoute(location.pathname);
+    if (route.mode === "radio" && route.roomId && root.HoloMusicRadio) {
+      await root.HoloMusicRadio.joinRadioRoom(route.roomId, { pushHistory: false });
+      return;
+    }
+    const qpRadio = new URLSearchParams(location.search || "").get("radio");
+    if (qpRadio && /^rm_[A-Za-z0-9_-]{8,32}$/.test(qpRadio) && root.HoloMusicRadio) {
+      await root.HoloMusicRadio.joinRadioRoom(qpRadio, { pushHistory: false });
+      return;
+    }
+    if (route.mode === "playlist" && route.playlistId && root.HoloMusicPlaylists) {
+      await root.HoloMusicPlaylists.openPlaylistById(route.playlistId, true);
+      return;
+    }
+    const qpPl = new URLSearchParams(location.search || "").get("pl");
+    if (qpPl && /^pl_[A-Za-z0-9_-]{8,32}$/.test(qpPl) && root.HoloMusicPlaylists) {
+      await root.HoloMusicPlaylists.openPlaylistById(qpPl, true);
+      return;
+    }
     if (route.mode === "player" && route.videoId) {
       await openPlayerRoute(route.videoId, route.startSeconds, false);
     } else {
@@ -3242,13 +3953,44 @@
     }
   }
 
+  const MUSIC_APP_BRIDGE = Object.freeze({
+    getState: () => state,
+    showToast,
+    copyText,
+    switchToPlaylistsTab,
+    switchToRadioTab,
+    playCustomPlaylist,
+    refreshActivePlaylistBundle,
+    startSyncRadioPlayback,
+    applySyncRadioTarget,
+    refreshSyncRadioBundle,
+    seekAndSetPlayState,
+    exitSyncRadioMode,
+    previewSegment,
+    getCurrentPlaybackInfo: () => ({
+      videoId: state.currentStream ? state.currentStream.video_id : null,
+      currentTime:
+        state.ytPlayer && typeof state.ytPlayer.getCurrentTime === "function"
+          ? state.ytPlayer.getCurrentTime()
+          : NaN,
+      isPlaying: state.isPlaying,
+    }),
+  });
+  root.__HOLODOCCHI_MUSIC_APP__ = MUSIC_APP_BRIDGE;
+
   async function boot() {
     I18N.applyDomI18n();
     loadLocalPrefs();
     wireEvents();
+    if (root.HoloMusicPlaylists && typeof root.HoloMusicPlaylists.bindMusicApp === "function") {
+      root.HoloMusicPlaylists.bindMusicApp(MUSIC_APP_BRIDGE);
+    }
+    if (root.HoloMusicRadio && typeof root.HoloMusicRadio.bindMusicApp === "function") {
+      root.HoloMusicRadio.bindMusicApp(MUSIC_APP_BRIDGE);
+    }
     const initialRoute = parseMusicRoute(location.pathname);
     try {
-      if (initialRoute.mode === "player" && initialRoute.videoId) {
+      if ((initialRoute.mode === "player" && initialRoute.videoId) || initialRoute.mode === "playlist" || initialRoute.mode === "radio") {
         // Direct player link: open player immediately in parallel instead of blocking on 11MB browse indexes
         const indexesPromise = loadIndexes();
         await handleCurrentRoute();
