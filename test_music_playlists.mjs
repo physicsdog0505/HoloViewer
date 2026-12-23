@@ -727,8 +727,8 @@ async function runAllTests() {
   const mHtml = fs.readFileSync(path.resolve("site/m/index.html"), "utf8");
   assert.equal(mHtml.includes("<style"), false, "site/m/index.html must not contain inline <style>");
   assert.equal(/\sstyle\s*=/.test(mHtml), false, "site/m/index.html must not contain inline style= attributes");
-  assert.equal(mHtml.includes("music-radio.js"), false, "Phase 1 build must not load deferred Phase 2 radio script");
-  assert.equal(mHtml.includes("music-voice.js"), false, "Phase 1 build must not load deferred Phase 3 voice script");
+  assert.equal(mHtml.includes("music-radio.js"), true, "Phase 2 build must load music-radio.js");
+  assert.equal(mHtml.includes("music-voice.js"), false, "Phase 2 build must not load deferred Phase 3 voice script");
 
   console.log("ALL MUSIC PLAYLISTS, CUT-POINT FINE-TUNER, CALIBRATION & HYGIENE TESTS PASSED!");
 }

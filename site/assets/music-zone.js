@@ -3941,15 +3941,19 @@
   }
 
   function switchToRadioTab() {
-    if (state.activeView === "player") {
-      openBrowseRoute(true, { minimize: true });
-    }
+    const wasPlayer = state.activeView === "player";
+    const changed = state.viewTab !== "radio";
     state.viewTab = "radio";
     document.querySelectorAll("[data-view-tab]").forEach((b) => {
       const act = b.dataset.viewTab === "radio";
       b.classList.toggle("active", act);
       b.setAttribute("aria-selected", String(act));
     });
+    if (wasPlayer) {
+      openBrowseRoute(true, { minimize: true });
+    } else if (changed) {
+      syncBrowseUrl(true);
+    }
     renderBrowseResults();
   }
 

@@ -9,6 +9,7 @@
  */
 
 import { handleMusicPlaylistsApiRoute, isDiscordAuthConfigured } from "./music-playlists-api.js";
+import { handleMusicRadioApiRoute } from "./music-radio-api.js";
 
 const SESSION_COOKIE = "hv_session";
 const OAUTH_STATE_COOKIE = "hv_oauth_state";
@@ -1233,5 +1234,14 @@ export async function handleUserApiRoute(request, env, url) {
     isInternalAuthorized,
   });
   if (playlistRes) return playlistRes;
+  const radioRes = await handleMusicRadioApiRoute(request, env, url, {
+    jsonResponse,
+    randomToken,
+    isSameOriginMutation,
+    getSessionUserId,
+    parseJsonBody,
+    isInternalAuthorized,
+  });
+  if (radioRes) return radioRes;
   return null;
 }

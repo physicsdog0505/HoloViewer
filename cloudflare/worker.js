@@ -10,8 +10,12 @@
 
 import { handleUserApiRoute } from "./user-auth-api.js";
 import { fetchPublicPlaylistOgMeta } from "./music-playlists-api.js";
+import { fetchPublicRadioOgMeta, MusicRadioRoomDO } from "./music-radio-api.js";
+
+export { MusicRadioRoomDO };
 
 const MUSIC_PLAYLIST_ROUTE_RE = /^\/m\/pl\/(pl_[A-Za-z0-9_-]{8,32})\/?$/;
+const MUSIC_RADIO_ROUTE_RE = /^\/m\/radio\/(rm_[A-Za-z0-9_-]{8,32})\/?$/;
 const MUSIC_ROUTE_RE = /^\/m\/([A-Za-z0-9_-]{11})(?:\/(\d+))?\/?$/;
 const VIEWER_VIDEO_ID_RE = /^[A-Za-z0-9_-]{11}$/;
 const PUBLIC_API_BASE = "https://holoviewer-public-api.singlebagel.workers.dev";
@@ -1060,6 +1064,7 @@ export default {
       url.pathname.startsWith("/auth/") ||
       url.pathname.startsWith("/api/user/") ||
       url.pathname.startsWith("/api/playlists/") ||
+      url.pathname.startsWith("/api/radio/") ||
       url.pathname.startsWith("/api/internal/")
     ) {
       const apiRes = await handleUserApiRoute(request, env, url);
@@ -1229,6 +1234,19 @@ export default {
       const htmlRes = await env.ASSETS.fetch(indexReq);
       if (!htmlRes.ok) return htmlRes;
       const meta = await fetchPublicPlaylistOgMeta(plMatch[1], url, env);
+      return meta ? rewriteHtml(htmlRes, meta) : htmlRes;
+    }
+
+    // 0.9 Sync Radio Room share page (/m/radio/{roomId})
+    const radioMatch = url.pathname.match(MUSIC_RADIO_ROUTE_RE);
+    if (radioMatch && (request.method === "GET" || request.method === "HEAD")) {
+      const indexReq = new Request(new URL("/m/index.html", url.origin), {
+        method: "GET",
+        headers: request.headers,
+      });
+      const htmlRes = await env.ASSETS.fetch(indexReq);
+      if (!htmlRes.ok) return htmlRes;
+      const meta = await fetchPublicRadioOgMeta(radioMatch[1], url, env);
       return meta ? rewriteHtml(htmlRes, meta) : htmlRes;
     }
 

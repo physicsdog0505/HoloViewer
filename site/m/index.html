@@ -25,6 +25,7 @@
   <script src="/assets/music-theme-init.js"></script>
   <link rel="stylesheet" href="/assets/music-zone.css?v=2">
   <link rel="stylesheet" href="/assets/music-playlists.css?v=2">
+  <link rel="stylesheet" href="/assets/music-radio.css?v=1">
   <link rel="stylesheet" href="/assets/user-system.css?v=6">
 <link rel="alternate" type="text/markdown" href="/llms.txt" title="HoloDocchi AI Reference"><link rel="stylesheet" href="/assets/ai-help.css"><link rel="icon" type="image/png" sizes="192x192" href="/assets/icon-192.png?v=2"><link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png?v=2"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#faf7f3" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#141418" media="(prefers-color-scheme: dark)"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="apple-mobile-web-app-title" content="HoloDocchi"></head>
 <body>
@@ -36,6 +37,10 @@
       </a>
       <div class="mz-topbar-actions">
         <button id="mzBackToBrowse" class="mz-btn mz-btn-ghost" type="button" hidden>← <span data-i18n="backShort">列表</span></button>
+        <button id="mzRadioTrigger" class="mz-topbar-radio-btn" type="button" data-i18n-title="tabRadio">
+          <span class="mz-radio-dot" aria-hidden="true"></span>
+          <span class="mz-topbar-radio-text" data-i18n="navRadioShort">電台</span>
+        </button>
         <button id="mzPlaylistsTrigger" class="mz-topbar-pl-btn" type="button" data-i18n-title="tabPlaylists">
           <svg class="mz-topbar-pl-ico" viewBox="0 0 20 20" aria-hidden="true"><path d="M3.5 5.5h9M3.5 10h9M3.5 14.5h6M14.8 8.2v6.2a1.6 1.6 0 1 1-1.3-1.57V7.8l3.5-.9v1.9l-2.2.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
           <span class="mz-topbar-pl-text" data-i18n="tabPlaylists">我的歌單</span>
@@ -71,6 +76,7 @@
             <button type="button" role="tab" class="mz-seg-btn active" data-view-tab="streams" aria-selected="true"><span data-i18n="tabStreams">場次列表</span> <span id="mzTabStreamsCount" class="mz-count">—</span></button>
             <button type="button" role="tab" class="mz-seg-btn" data-view-tab="songs" aria-selected="false"><span data-i18n="tabSongs">歌曲版本</span> <span id="mzTabSongsCount" class="mz-count">—</span></button>
             <button type="button" role="tab" class="mz-seg-btn" data-view-tab="playlists" aria-selected="false"><span data-i18n="tabPlaylists">我的歌單</span> <span id="mzTabPlaylistsCount" class="mz-count">—</span></button>
+            <button type="button" role="tab" class="mz-seg-btn" data-view-tab="radio" aria-selected="false"><span data-i18n="tabRadio">同步電台</span> <span id="mzTabRadioCount" class="mz-count">0</span></button>
           </div>
 
           <div class="mz-filter-group" role="group" aria-label="直播類型篩選">
@@ -158,6 +164,9 @@
       <!-- Custom Playlists browse & editor -->
       <section id="mzPlaylistsPanel" class="mz-results-panel mz-playlists-panel" hidden></section>
 
+      <!-- Sync Radio lobby (24H marathon & DJ live rooms) -->
+      <section id="mzRadioPanel" class="mz-results-panel mz-radio-panel" hidden></section>
+
       <div id="mzEmptyState" class="mz-empty" hidden>
         <p class="mz-empty-title" data-i18n="emptyTitle">找不到符合條件的歌回或歌曲</p>
         <p class="mz-empty-desc" data-i18n="emptyDesc">試試看更換關鍵字、原唱或清除類型篩選。</p>
@@ -181,6 +190,7 @@
             </div>
 
             <div class="mz-now-playing">
+              <div id="mzRadioLiveBar" class="mz-radio-live-bar" hidden></div>
               <div class="mz-np-header">
                 <div class="mz-np-meta">
                   <div class="mz-np-kicker">
@@ -269,6 +279,7 @@
                     <option value="random_stream" data-i18n="modeRandomStream">連播：隨機整場</option>
                     <option value="random_track" data-i18n="modeRandomTrack">連播：跨場隨機歌曲</option>
                     <option value="custom_playlist" data-i18n="modeCustomPlaylist">連播：自訂歌單</option>
+                    <option value="sync_radio" data-i18n="modeSyncRadio">連播：同步電台</option>
                   </select>
                 </label>
 
@@ -437,7 +448,8 @@
   <script src="/assets/vod-chapters.js"></script>
   <script src="/assets/youtube-embed-policy.js?v=2"></script>
   <script src="/assets/music-playlists.js?v=7"></script>
-  <script src="/assets/music-zone.js?v=5"></script>
+  <script src="/assets/music-radio.js?v=1"></script>
+  <script src="/assets/music-zone.js?v=6"></script>
 <script src="/assets/ai-help.js" defer></script><script src="/assets/talent-origin.js" defer></script>
 </body>
 </html>
