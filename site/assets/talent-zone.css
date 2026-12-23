@@ -257,9 +257,9 @@ html[data-theme="dark"] [data-talent="roboco"] .tz-hero-pattern {
 
 .tz-spark {
   position: absolute;
-  top: -16px;
-  width: 9px;
-  height: 8px;
+  top: -22px;
+  width: 14px;
+  height: 12px;
   background: linear-gradient(180deg, rgba(235, 148, 186, 0.72) 0%, rgba(196, 77, 126, 0.58) 100%);
   clip-path: polygon(0% 0%, 100% 0%, 50% 100%);
   opacity: 0;
@@ -272,22 +272,22 @@ html[data-theme="dark"] [data-talent="roboco"] .tz-hero-pattern {
 
 /* Delicate hollow inverted triangle outline variant */
 .tz-spark.is-plus {
-  width: 10px;
-  height: 9px;
+  width: 16px;
+  height: 14px;
   clip-path: none;
-  background: center / contain no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 11'%3E%3Cpolygon points='1,1 11,1 6,10' fill='none' stroke='%23d87da5' stroke-opacity='0.72' stroke-width='1.35' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background: center / contain no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 14'%3E%3Cpolygon points='1.5,1.5 14.5,1.5 8,12.5' fill='none' stroke='%23d87da5' stroke-opacity='0.76' stroke-width='1.5' stroke-linejoin='round'/%3E%3C/svg%3E");
 }
 
-.tz-spark.s1  { left: 8%;  width: 8px;  height: 7px; animation-duration: 10.6s; animation-delay: -2.0s; }
-.tz-spark.s2  { left: 18%; width: 10px; height: 9px; animation-duration: 12.8s; animation-delay: -5.4s; }
-.tz-spark.s3  { left: 29%; width: 7px;  height: 6px; animation-duration: 9.8s;  animation-delay: -0.9s; }
-.tz-spark.s4  { left: 40%; width: 9px;  height: 8px; animation-duration: 13.2s; animation-delay: -7.2s; }
-.tz-spark.s5  { left: 50%; width: 10px; height: 9px; animation-duration: 11.4s; animation-delay: -3.6s; }
-.tz-spark.s6  { left: 61%; width: 7px;  height: 6px; animation-duration: 10.2s; animation-delay: -1.6s; }
-.tz-spark.s7  { left: 72%; width: 8px;  height: 7px; animation-duration: 12.0s; animation-delay: -6.1s; }
-.tz-spark.s8  { left: 83%; width: 10px; height: 9px; animation-duration: 13.6s; animation-delay: -2.9s; }
-.tz-spark.s9  { left: 91%; width: 7px;  height: 6px; animation-duration: 10.8s; animation-delay: -4.8s; }
-.tz-spark.s10 { left: 35%; width: 7px;  height: 6px; animation-duration: 12.6s; animation-delay: -8.5s; }
+.tz-spark.s1  { left: 8%;  width: 13px; height: 11px; animation-duration: 10.6s; animation-delay: -2.0s; }
+.tz-spark.s2  { left: 18%; width: 16px; height: 14px; animation-duration: 12.8s; animation-delay: -5.4s; }
+.tz-spark.s3  { left: 29%; width: 12px; height: 10px; animation-duration: 9.8s;  animation-delay: -0.9s; }
+.tz-spark.s4  { left: 40%; width: 15px; height: 13px; animation-duration: 13.2s; animation-delay: -7.2s; }
+.tz-spark.s5  { left: 50%; width: 17px; height: 15px; animation-duration: 11.4s; animation-delay: -3.6s; }
+.tz-spark.s6  { left: 61%; width: 12px; height: 10px; animation-duration: 10.2s; animation-delay: -1.6s; }
+.tz-spark.s7  { left: 72%; width: 14px; height: 12px; animation-duration: 12.0s; animation-delay: -6.1s; }
+.tz-spark.s8  { left: 83%; width: 16px; height: 14px; animation-duration: 13.6s; animation-delay: -2.9s; }
+.tz-spark.s9  { left: 91%; width: 12px; height: 10px; animation-duration: 10.8s; animation-delay: -4.8s; }
+.tz-spark.s10 { left: 35%; width: 13px; height: 11px; animation-duration: 12.6s; animation-delay: -8.5s; }
 
 @keyframes tz-cyber-fall {
   0% {
