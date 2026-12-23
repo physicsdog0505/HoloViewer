@@ -410,7 +410,7 @@ async function handleGoogleCallback(request, env, url) {
   );
 
   const headers = new Headers({
-    location: nextPath,
+    location: appendQueryParam(nextPath, "auth_ok", "1"),
     "cache-control": "no-store",
   });
   headers.append("set-cookie", clearState);

@@ -540,8 +540,13 @@ async function handleDiscordCallback(request, env, url, helpers) {
     env.SESSION_SECRET
   );
 
+  const okRedirect = (() => {
+    const safe = helpers.sanitizeNextPath(nextPath || "/me/");
+    const sep = safe.includes("?") ? "&" : "?";
+    return `${safe}${sep}auth_ok=1`;
+  })();
   const headers = new Headers({
-    location: nextPath,
+    location: okRedirect,
     "cache-control": "no-store",
   });
   headers.append("set-cookie", clearState);

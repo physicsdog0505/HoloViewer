@@ -1101,7 +1101,20 @@
     }
     const { hit, fresh } = hydrateFromMeCache();
     const isMePage = /^\/me(\/|$)/.test(global.location.pathname || "");
-    const hasAuthParam = /(?:^|[?&])auth_error=/.test(global.location.search || "");
+    const searchStr = global.location.search || "";
+    const hasAuthParam = /(?:^|[?&])auth_(?:error|ok)=/.test(searchStr);
+    if (/(?:^|[?&])auth_ok=/.test(searchStr)) {
+      clearMeCache();
+      try {
+        const cleanParams = new URLSearchParams(searchStr);
+        cleanParams.delete("auth_ok");
+        const cleanQs = cleanParams.toString();
+        const cleanUrl = `${global.location.pathname}${cleanQs ? `?${cleanQs}` : ""}${global.location.hash || ""}`;
+        global.history.replaceState(null, "", cleanUrl);
+      } catch {
+        // ignore
+      }
+    }
     if (hit && fresh && !isMePage && !hasAuthParam) {
       if (userState.authenticated && userState.favoriteVideos.size > 0) {
         getFavoritesTranslationStatus()
