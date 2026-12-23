@@ -1012,10 +1012,12 @@ async function handleRadioWebSocketUpgrade(request, env, url, roomId, helpers) {
   const sessionUserId = await helpers.getSessionUserId(request, env);
   const isHost = Boolean(sessionUserId && sessionUserId === roomRow.owner_user_id);
   let displayName = "";
+  let displayAvatar = "";
   if (sessionUserId && env?.USER_DB) {
     try {
       const uRow = await env.USER_DB.prepare(
         `SELECT u.name,
+                u.avatar,
                 (SELECT ui.provider_username FROM user_identities ui WHERE ui.user_id = u.id AND ui.provider = 'discord' LIMIT 1) AS dc_name
          FROM users u
          WHERE u.id = ?`
@@ -1024,6 +1026,10 @@ async function handleRadioWebSocketUpgrade(request, env, url, roomId, helpers) {
         .first();
       if (uRow) {
         displayName = cleanLine(uRow.dc_name || uRow.name || "", 40);
+        const rawAv = String(uRow.avatar || "").trim();
+        if (rawAv.startsWith("https://") && rawAv.length <= 300) {
+          displayAvatar = rawAv;
+        }
       }
     } catch {
       // Non-fatal fallback
@@ -1034,6 +1040,7 @@ async function handleRadioWebSocketUpgrade(request, env, url, roomId, helpers) {
   doHeaders.set("x-radio-room-id", roomId);
   doHeaders.set("x-radio-user-id", sessionUserId || "");
   doHeaders.set("x-radio-user-name", encodeURIComponent(displayName || ""));
+  doHeaders.set("x-radio-user-avatar", encodeURIComponent(displayAvatar || ""));
   doHeaders.set("x-radio-role", isHost ? "host" : "listener");
   doHeaders.set("x-radio-peer-id", `p_${helpers.randomToken(9)}`);
 
@@ -1336,10 +1343,17 @@ export class MusicRadioRoomDO {
       const role = request.headers.get("x-radio-role") === "host" ? "host" : "listener";
       const userId = request.headers.get("x-radio-user-id") || "";
       let userName = "";
+      let userAvatar = "";
       try {
         userName = cleanLine(decodeURIComponent(request.headers.get("x-radio-user-name") || ""), 40);
       } catch {
         userName = "";
+      }
+      try {
+        const decAv = decodeURIComponent(request.headers.get("x-radio-user-avatar") || "").trim();
+        if (decAv.startsWith("https://") && decAv.length <= 300) userAvatar = decAv;
+      } catch {
+        userAvatar = "";
       }
       const peerId = request.headers.get("x-radio-peer-id") || this.nextFallbackPeerId();
       this.roomId = roomId;
@@ -1351,7 +1365,7 @@ export class MusicRadioRoomDO {
       const pair = new WebSocketPair();
       const [client, server] = Object.values(pair);
 
-      const metaObj = { roomId, role, userId, userName, peerId };
+      const metaObj = { roomId, role, userId, userName, userAvatar, peerId };
       if (this.state && typeof this.state.acceptWebSocket === "function") {
         this.state.acceptWebSocket(server, [role, roomId, peerId]);
         if (typeof server.serializeAttachment === "function") {
@@ -1498,6 +1512,7 @@ export class MusicRadioRoomDO {
         id: `cm_${nowMs.toString(36)}_${this._chatSeq}`,
         text,
         author: meta.userName || (meta.role === "host" ? "台主" : "聽眾"),
+        avatar: meta.userAvatar || "",
         role: meta.role,
         ts: nowMs,
       };

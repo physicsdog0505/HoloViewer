@@ -1445,26 +1445,38 @@
       const isRoomHost = Boolean(radioState.activeRoom && radioState.activeRoom.is_host);
       for (const m of radioState.chatMessages) {
         const item = el("div", "mz-radio-chat-msg" + (m.role === "host" ? " is-host" : ""));
-        const meta = el("div", "mz-radio-chat-msg-meta");
-        const authorWrap = el("div", "mz-radio-chat-author-wrap");
-        authorWrap.appendChild(el("span", "mz-radio-chat-author", m.author || "聽眾"));
-        if (m.role === "host") {
-          authorWrap.appendChild(el("span", "mz-radio-chat-host-tag", "台主"));
-        }
-        meta.appendChild(authorWrap);
 
-        const rightMeta = el("div", "mz-radio-chat-meta-right");
-        rightMeta.appendChild(el("span", "mz-radio-chat-time", formatChatTime(m.ts)));
+        if (m.avatar) {
+          const av = el("img", "mz-radio-chat-avatar");
+          av.src = m.avatar;
+          av.alt = "";
+          av.loading = "lazy";
+          av.referrerPolicy = "no-referrer";
+          item.appendChild(av);
+        } else {
+          const initial = String(m.author || "聽").trim().slice(0, 1).toUpperCase() || "♪";
+          item.appendChild(el("span", "mz-radio-chat-avatar-fallback", initial));
+        }
+
+        const content = el("div", "mz-radio-chat-content");
+        content.appendChild(el("span", "mz-radio-chat-time", formatChatTime(m.ts)));
+        const authorEl = el(
+          "span",
+          "mz-radio-chat-author" + (m.role === "host" ? " is-host-badge" : ""),
+          m.author || "聽眾"
+        );
+        content.appendChild(authorEl);
+        content.appendChild(el("span", "mz-radio-chat-text", m.text || ""));
+        item.appendChild(content);
+
         if (isRoomHost && m.id) {
           const delBtn = el("button", "mz-radio-chat-del", "×");
           delBtn.type = "button";
           delBtn.title = "刪除訊息";
           delBtn.onclick = () => sendWsJson({ type: "chat_delete", id: m.id });
-          rightMeta.appendChild(delBtn);
+          item.appendChild(delBtn);
         }
-        meta.appendChild(rightMeta);
 
-        item.append(meta, el("div", "mz-radio-chat-text", m.text || ""));
         listEl.appendChild(item);
       }
     }
