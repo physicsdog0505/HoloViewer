@@ -240,13 +240,13 @@ TALENT_CONFIGS: dict[str, dict[str, Any]] = {
         "debut_date": "2018-03-04",
         "birthday": "05-23",
         "oshi_mark": "🤖",
-        "fan_name": "蘿蔔粉",
+        "fan_name": "電池君",
         "greeting": "はろーぼー！",
-        "zone_subtitle": "蘿蔔粉充電站",
+        "zone_subtitle": "電池君充電站",
         "eyebrow_i18n": {
-            "zh": "蘿蔔粉充電站 · HOLOLIVE JP 0期生",
-            "ja": "ろぼさーアーカイブ · HOLOLIVE JP 0期生",
-            "en": "ROBOSAA ARCHIVE · HOLOLIVE JP GEN 0",
+            "zh": "電池君充電站 · HOLOLIVE JP 0期生",
+            "ja": "ろぼさー充電ステーション · HOLOLIVE JP 0期生",
+            "en": "ROBOSA CHARGING STATION · HOLOLIVE JP GEN 0",
         },
         "energy_btn_i18n": {
             "zh": "⚡ 補充蘿蔔電力",

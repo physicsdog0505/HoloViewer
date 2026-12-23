@@ -28,9 +28,9 @@
         en: "← Roboco Zone",
       },
       ariaLabel: {
-        zh: "返回蘿蔔粉充電站",
+        zh: "返回電池君充電站",
         ja: "ロボ子さん専区へ戻る",
-        en: "Back to Roboco Zone",
+        en: "Back to Robocosan Zone",
       },
     },
   };
