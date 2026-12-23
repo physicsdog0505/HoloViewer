@@ -135,6 +135,17 @@
 .mz-auth-menu-item.is-discord {
   color: #5865f2;
 }
+.mz-btn-discord {
+  background: #5865f2;
+  color: #ffffff;
+  border-color: #5865f2;
+  font-weight: 700;
+}
+.mz-btn-discord:hover {
+  background: #4752c4;
+  border-color: #4752c4;
+  color: #ffffff;
+}
 
 /* Inline "+ Add to Playlist" Button on Track / Song / Setlist Rows */
 .mz-add-pl-btn {

@@ -672,7 +672,7 @@
     card.appendChild(googleBtn);
 
     if (isDiscordEnabled()) {
-      const discordBtn = el("a", "mz-btn mz-btn-secondary", T("plSignInDiscord"));
+      const discordBtn = el("a", "mz-btn mz-btn-discord", T("plSignInDiscord"));
       discordBtn.href = `/auth/discord/start?next=${nextEnc}`;
       card.appendChild(discordBtn);
     }
@@ -1025,7 +1025,7 @@
       gBtn.href = `/auth/google/start?next=${nextEnc}`;
       btns.appendChild(gBtn);
       if (isDiscordEnabled()) {
-        const dBtn = el("a", "mz-btn mz-btn-secondary", T("plSignInDiscord"));
+        const dBtn = el("a", "mz-btn mz-btn-discord", T("plSignInDiscord"));
         dBtn.href = `/auth/discord/start?next=${nextEnc}`;
         btns.appendChild(dBtn);
       }
