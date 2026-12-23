@@ -1660,7 +1660,7 @@
       const cur = parseFlexibleTimeInput(startInput.value);
       if (cur !== null) draftStart = cur;
       if (uiState.musicApp && typeof uiState.musicApp.previewSegment === "function") {
-        uiState.musicApp.previewSegment(item.video_id, draftStart, draftStart + 3.5);
+        uiState.musicApp.previewSegment(item.video_id, draftStart, draftStart + 10);
       }
     };
 
