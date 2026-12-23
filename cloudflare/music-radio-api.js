@@ -1180,6 +1180,7 @@ export class MusicRadioRoomDO {
     this.lastChatAtBySocket = new WeakMap();
     this.lastSpeakingAtBySocket = new WeakMap();
     this.chatHistory = [];
+    this.chatHistoryLoaded = false;
     this._chatSeq = 0;
     this.lastPersistedCount = -1;
     this.lastPersistedAtMs = 0;
@@ -1262,6 +1263,43 @@ export class MusicRadioRoomDO {
     return loaded;
   }
 
+  async ensureChatHistoryLoaded() {
+    if (this.chatHistoryLoaded) return;
+    this.chatHistoryLoaded = true;
+    try {
+      if (this.state?.storage && typeof this.state.storage.get === "function") {
+        const stored = await this.state.storage.get("chat_history");
+        if (Array.isArray(stored)) {
+          this.chatHistory = stored.slice(-CHAT_HISTORY_LIMIT);
+        }
+      }
+    } catch {
+      // Non-fatal fallback to in-memory history
+    }
+  }
+
+  async persistChatHistory() {
+    try {
+      if (this.state?.storage && typeof this.state.storage.put === "function") {
+        await this.state.storage.put("chat_history", this.chatHistory.slice(-CHAT_HISTORY_LIMIT));
+      }
+    } catch {
+      // Ignore transient storage write errors
+    }
+  }
+
+  async clearPersistedChatHistory() {
+    this.chatHistory = [];
+    this.chatHistoryLoaded = true;
+    try {
+      if (this.state?.storage && typeof this.state.storage.delete === "function") {
+        await this.state.storage.delete("chat_history");
+      }
+    } catch {
+      // Ignore
+    }
+  }
+
   invalidateCachedRoomBundle() {
     this.cachedRoomBundle = null;
     this.cachedRoomBundleAtMs = 0;
@@ -1327,7 +1365,7 @@ export class MusicRadioRoomDO {
         this.hostVoiceActive = false;
         this.hostSpeaking = false;
         this.activeRtcListeners.clear();
-        this.chatHistory = [];
+        await this.clearPersistedChatHistory();
         for (const ws of this.getActiveSockets()) {
           try {
             ws.close(1000, "room_ended");
@@ -1401,6 +1439,7 @@ export class MusicRadioRoomDO {
         }
       }
 
+      await this.ensureChatHistoryLoaded();
       this.sendToSocket(server, {
         type: "hello",
         room_id: roomId,
@@ -1520,10 +1559,12 @@ export class MusicRadioRoomDO {
         role: meta.role,
         ts: nowMs,
       };
+      await this.ensureChatHistoryLoaded();
       this.chatHistory.push(chatMsg);
       if (this.chatHistory.length > CHAT_HISTORY_LIMIT) {
         this.chatHistory.splice(0, this.chatHistory.length - CHAT_HISTORY_LIMIT);
       }
+      await this.persistChatHistory();
       this.broadcastJson({
         type: "chat_message",
         message: chatMsg,
@@ -1556,9 +1597,11 @@ export class MusicRadioRoomDO {
       if (meta.role !== "host") return;
       const targetId = String(msg.id || "").trim();
       if (!targetId) return;
+      await this.ensureChatHistoryLoaded();
       const prevLen = this.chatHistory.length;
       this.chatHistory = this.chatHistory.filter((m) => m.id !== targetId);
       if (this.chatHistory.length !== prevLen) {
+        await this.persistChatHistory();
         this.broadcastJson({
           type: "chat_deleted",
           id: targetId,
