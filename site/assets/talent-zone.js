@@ -306,6 +306,63 @@
       .join("");
   }
 
+  let activeInfiniteObserver = null;
+
+  function clearInfiniteScroll() {
+    if (activeInfiniteObserver) {
+      activeInfiniteObserver.disconnect();
+      activeInfiniteObserver = null;
+    }
+  }
+
+  function attachInfiniteScroll({ container, sentinel, items, initialCount, step, renderItem, onLimitChange }) {
+    clearInfiniteScroll();
+    if (!container || !sentinel || !Array.isArray(items) || initialCount >= items.length) {
+      if (sentinel) sentinel.remove();
+      return;
+    }
+    let rendered = initialCount;
+    const appendMore = () => {
+      if (rendered >= items.length) {
+        clearInfiniteScroll();
+        sentinel.remove();
+        return;
+      }
+      const nextEnd = Math.min(items.length, rendered + step);
+      const html = items.slice(rendered, nextEnd).map(renderItem).join("");
+      container.insertAdjacentHTML("beforeend", html);
+      rendered = nextEnd;
+      if (typeof onLimitChange === "function") onLimitChange(rendered);
+      if (rendered >= items.length) {
+        clearInfiniteScroll();
+        sentinel.remove();
+      }
+    };
+
+    if ("IntersectionObserver" in window) {
+      activeInfiniteObserver = new IntersectionObserver(
+        (entries) => {
+          if (entries.some((entry) => entry.isIntersecting)) {
+            appendMore();
+          }
+        },
+        { rootMargin: "480px 0px" }
+      );
+      activeInfiniteObserver.observe(sentinel);
+    } else {
+      const onScroll = () => {
+        if (!document.body.contains(sentinel)) {
+          window.removeEventListener("scroll", onScroll);
+          return;
+        }
+        if (sentinel.getBoundingClientRect().top <= window.innerHeight + 480) {
+          appendMore();
+        }
+      };
+      window.addEventListener("scroll", onScroll, { passive: true });
+    }
+  }
+
   function renderVodCard(v, { showTracklist = false } = {}) {
     const dur = formatDuration(v.duration);
     const tags = [];
@@ -1218,15 +1275,27 @@
       ${extraFilterHtml}
       ${
         visible.length
-          ? `<div class="tz-grid">${visible.map((v) => renderVodCard(v)).join("")}</div>`
+          ? `<div class="tz-grid" id="tzProgramsGrid">${visible.map((v) => renderVodCard(v)).join("")}</div>`
           : `<div class="tz-empty">${esc(t("filterEmpty"))}</div>`
       }
       ${
         filtered.length > visible.length
-          ? `<div class="tz-load-more"><button type="button" class="tz-btn tz-btn-ghost" data-load-more="1">${esc(t("loadMore", { n: filtered.length - visible.length }))}</button></div>`
+          ? `<div class="tz-load-more tz-infinite-sentinel" id="tzInfiniteSentinel" aria-hidden="true"></div>`
           : ""
       }
     `;
+
+    attachInfiniteScroll({
+      container: document.getElementById("tzProgramsGrid"),
+      sentinel: document.getElementById("tzInfiniteSentinel"),
+      items: filtered,
+      initialCount: visible.length,
+      step: 36,
+      renderItem: (v) => renderVodCard(v),
+      onLimitChange: (n) => {
+        state.programLimit = n;
+      },
+    });
 
     const yrSel = document.getElementById("tzProgramYear");
     if (yrSel) {
@@ -1352,15 +1421,27 @@
       </div>
       ${
         visible.length
-          ? `<div class="tz-grid">${visible.map((v) => renderVodCard(v)).join("")}</div>`
+          ? `<div class="tz-grid" id="tzAllGrid">${visible.map((v) => renderVodCard(v)).join("")}</div>`
           : `<div class="tz-empty">${esc(t("filterEmpty"))}</div>`
       }
       ${
         list.length > visible.length
-          ? `<div class="tz-load-more"><button type="button" class="tz-btn tz-btn-ghost" data-all-more="1">${esc(t("loadMore", { n: list.length - visible.length }))}</button></div>`
+          ? `<div class="tz-load-more tz-infinite-sentinel" id="tzInfiniteSentinel" aria-hidden="true"></div>`
           : ""
       }
     `;
+
+    attachInfiniteScroll({
+      container: document.getElementById("tzAllGrid"),
+      sentinel: document.getElementById("tzInfiniteSentinel"),
+      items: list,
+      initialCount: visible.length,
+      step: 36,
+      renderItem: (v) => renderVodCard(v),
+      onLimitChange: (n) => {
+        state.allLimit = n;
+      },
+    });
   }
 
   function formatVisitTime(sec) {
@@ -1485,6 +1566,28 @@
     const visible = filtered.slice(0, state.visitsLimit);
     const uniqueVids = new Set(activePool.map((x) => x.v)).size;
 
+    const renderVisitCard = (item) => {
+      const href = buildVisitViewerHref(item.v, item.d, item.sec);
+      const who =
+        state.visitsDirection === "outgoing"
+          ? `前往 ${item.hc || "其他頻道"}`
+          : item.aname || "成員";
+      const mainText = item.zh || item.orig;
+      const showOrig = item.orig && item.zh && item.orig !== item.zh;
+      return `
+        <a class="tz-visit-card" href="${esc(href)}">
+          <div class="tz-visit-meta">
+            <span class="tz-visit-time">${esc(formatVisitTime(item.sec))}</span>
+            <span class="tz-visit-who">${esc(who)}</span>
+            ${item.d ? `<span class="tz-visit-date">${esc(item.d)}</span>` : ""}
+          </div>
+          <div class="tz-visit-zh">${esc(mainText)}</div>
+          ${showOrig ? `<div class="tz-visit-orig">${esc(item.orig)}</div>` : ""}
+          ${item.t ? `<div class="tz-visit-stream">${esc(item.t)}</div>` : ""}
+        </a>
+      `;
+    };
+
     els.content.innerHTML = `
       <div class="tz-visits-head">
         <div class="tz-visits-dirs" role="group" aria-label="串門子方向">
@@ -1514,31 +1617,7 @@
       </div>
       ${
         visible.length
-          ? `<div class="tz-visits-grid">
-              ${visible
-                .map((item) => {
-                  const href = buildVisitViewerHref(item.v, item.d, item.sec);
-                  const who =
-                    state.visitsDirection === "outgoing"
-                      ? `前往 ${item.hc || "其他頻道"}`
-                      : item.aname || "成員";
-                  const mainText = item.zh || item.orig;
-                  const showOrig = item.orig && item.zh && item.orig !== item.zh;
-                  return `
-                    <a class="tz-visit-card" href="${esc(href)}">
-                      <div class="tz-visit-meta">
-                        <span class="tz-visit-time">${esc(formatVisitTime(item.sec))}</span>
-                        <span class="tz-visit-who">${esc(who)}</span>
-                        ${item.d ? `<span class="tz-visit-date">${esc(item.d)}</span>` : ""}
-                      </div>
-                      <div class="tz-visit-zh">${esc(mainText)}</div>
-                      ${showOrig ? `<div class="tz-visit-orig">${esc(item.orig)}</div>` : ""}
-                      ${item.t ? `<div class="tz-visit-stream">${esc(item.t)}</div>` : ""}
-                    </a>
-                  `;
-                })
-                .join("")}
-            </div>`
+          ? `<div class="tz-visits-grid" id="tzVisitsGrid">${visible.map(renderVisitCard).join("")}</div>`
           : `<div class="tz-empty">${
               state.visitsDirection === "outgoing"
                 ? "目前尚無外出串門子紀錄。"
@@ -1547,10 +1626,22 @@
       }
       ${
         filtered.length > visible.length
-          ? `<div class="tz-load-more"><button type="button" class="tz-btn tz-btn-ghost" data-visits-more="1">${esc(t("loadMore", { n: filtered.length - visible.length }))}</button></div>`
+          ? `<div class="tz-load-more tz-infinite-sentinel" id="tzInfiniteSentinel" aria-hidden="true"></div>`
           : ""
       }
     `;
+
+    attachInfiniteScroll({
+      container: document.getElementById("tzVisitsGrid"),
+      sentinel: document.getElementById("tzInfiniteSentinel"),
+      items: filtered,
+      initialCount: visible.length,
+      step: 40,
+      renderItem: renderVisitCard,
+      onLimitChange: (n) => {
+        state.visitsLimit = n;
+      },
+    });
   }
 
   function renderVoicesTab() {
@@ -1636,6 +1727,7 @@
   }
 
   function renderActiveView() {
+    clearInfiniteScroll();
     els.tabs.querySelectorAll(".tz-tab").forEach((btn) => {
       const on = btn.dataset.tab === state.activeTab;
       btn.classList.toggle("active", on);
