@@ -286,8 +286,8 @@ TALENT_CONFIGS: dict[str, dict[str, Any]] = {
         "youtube_url": "https://www.youtube.com/@Robocosan",
         "links": [
             {"id": "youtube", "label": "Roboco Ch. - ロボ子", "sub": "YouTube · @Robocosan", "avatar": "/assets/talent/roboco/avatar-yt.jpg", "url": "https://www.youtube.com/@Robocosan"},
-            {"id": "twitter", "label": "ロボ子さん", "sub": "X 主帳 · @robocosan", "avatar": "/assets/talent/roboco/avatar-yt.jpg", "url": "https://x.com/robocosan"},
-            {"id": "twitter_sub", "label": "ろぼこさん（サブ）", "sub": "X 小帳 · @maybe_robochan", "avatar": "/assets/talent/roboco/avatar-yt.jpg", "url": "https://x.com/maybe_robochan"},
+            {"id": "twitter", "label": "ロボ子さん", "sub": "X 主帳 · @robocosan", "avatar": "/assets/talent/roboco/avatar-x-main.jpg", "url": "https://x.com/robocosan"},
+            {"id": "twitter_sub", "label": "ろぼちゃん充電中⚡️", "sub": "X 小帳 · @maybe_robochan", "avatar": "/assets/talent/roboco/avatar-x-sub.jpg", "url": "https://x.com/maybe_robochan"},
         ],
         "avatar_url": "/assets/talent/roboco/avatar-yt.jpg",
         "unit_presets": [
