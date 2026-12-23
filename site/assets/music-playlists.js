@@ -367,6 +367,15 @@
     }
   }
 
+  function isDiscordEnabled() {
+    if (uiState.discordConfigured) return true;
+    try {
+      return Boolean(root.HoloUser && typeof root.HoloUser.getState === "function" && root.HoloUser.getState().discord_configured);
+    } catch {
+      return false;
+    }
+  }
+
   function isAuthenticated() {
     return Boolean(root.HoloUser && root.HoloUser.getState().authenticated);
   }
@@ -590,7 +599,7 @@
         menu.appendChild(unlinkGoogleBtn);
       }
 
-      if (uiState.discordConfigured) {
+      if (isDiscordEnabled()) {
         if (!discordIdent) {
           const linkDiscord = el("a", "mz-auth-menu-item is-discord", T("plLinkDiscord"));
           linkDiscord.href = `/auth/discord/start?mode=link&next=${encodeURIComponent(currentNextUrl())}`;
@@ -662,7 +671,7 @@
     googleBtn.href = `/auth/google/start?next=${nextEnc}`;
     card.appendChild(googleBtn);
 
-    if (uiState.discordConfigured) {
+    if (isDiscordEnabled()) {
       const discordBtn = el("a", "mz-btn mz-btn-secondary", T("plSignInDiscord"));
       discordBtn.href = `/auth/discord/start?next=${nextEnc}`;
       card.appendChild(discordBtn);
@@ -1015,7 +1024,7 @@
       const gBtn = el("a", "mz-btn mz-btn-primary", T("plSignInGoogle"));
       gBtn.href = `/auth/google/start?next=${nextEnc}`;
       btns.appendChild(gBtn);
-      if (uiState.discordConfigured) {
+      if (isDiscordEnabled()) {
         const dBtn = el("a", "mz-btn mz-btn-secondary", T("plSignInDiscord"));
         dBtn.href = `/auth/discord/start?next=${nextEnc}`;
         btns.appendChild(dBtn);
@@ -1735,6 +1744,9 @@
 
     if (root.HoloUser && typeof root.HoloUser.subscribe === "function") {
       root.HoloUser.subscribe((u) => {
+        if (typeof u.discord_configured === "boolean") {
+          uiState.discordConfigured = u.discord_configured;
+        }
         renderTopbarAuth();
         if (u.authenticated) {
           loadMyPlaylists(false).then(() => {

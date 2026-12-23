@@ -373,6 +373,7 @@
 
     const fresh = Number.isFinite(cache.expiresAt)
       && Number.isFinite(cache.cachedAt)
+      && typeof cache.discord_configured === "boolean"
       && now < cache.expiresAt
       && (now - cache.cachedAt) < ME_HARD_TTL_MS;
     if (fresh) {
