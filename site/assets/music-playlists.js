@@ -737,6 +737,152 @@
     }
   }
 
+  async function openBulkAddTracksModal(spec) {
+    const tracks = Array.isArray(spec && spec.tracks) ? spec.tracks.filter(Boolean) : [];
+    if (tracks.length === 0) return;
+    if (!isAuthenticated()) {
+      openLoginModal();
+      return;
+    }
+    await loadMyPlaylists(false);
+    const backdrop = $("mzPlaylistModal");
+    if (!backdrop) return;
+    backdrop.replaceChildren();
+
+    const card = el("div", "mz-modal-card");
+    card.onclick = (e) => e.stopPropagation();
+
+    const head = el("div", "mz-modal-head");
+    head.appendChild(el("h3", "mz-modal-title", "匯入整場至歌單"));
+    const closeBtn = el("button", "mz-pl-mini-btn", "×");
+    closeBtn.type = "button";
+    closeBtn.onclick = () => {
+      backdrop.hidden = true;
+    };
+    head.appendChild(closeBtn);
+    card.appendChild(head);
+
+    const preview = el("div", "mz-modal-track-preview");
+    preview.appendChild(el("div", "mz-modal-track-title", spec.title || "未命名場次"));
+    const subParts = [`共 ${tracks.length} 首歌曲`];
+    if (spec.channelName) subParts.push(spec.channelName);
+    preview.appendChild(el("div", "mz-modal-track-sub", subParts.join(" · ")));
+    card.appendChild(preview);
+
+    const listWrap = el("div", "mz-modal-pl-list");
+    if (uiState.myPlaylists.length === 0) {
+      listWrap.appendChild(el("p", "mz-trim-hint", T("plEmptyTitle")));
+    } else {
+      for (const pl of uiState.myPlaylists) {
+        const pickBtn = el("button", "mz-modal-pl-pick");
+        pickBtn.type = "button";
+        const left = el("div", "");
+        left.appendChild(el("div", "mz-modal-pl-name", pl.title));
+        left.appendChild(
+          el("div", "mz-modal-pl-meta", `${visibilityLabel(pl.visibility)} · ${pl.item_count} 首`)
+        );
+        const plus = el("span", "mz-badge mz-badge-soft", `+${tracks.length}`);
+        pickBtn.append(left, plus);
+        pickBtn.onclick = async () => {
+          pickBtn.disabled = true;
+          const res = await apiFetch(`/api/user/playlists/${encodeURIComponent(pl.id)}/items`, {
+            method: "POST",
+            json: { items: tracks },
+          });
+          backdrop.hidden = true;
+          if (res.ok && res.data) {
+            await loadMyPlaylists(true);
+            if (uiState.editingPlaylist && uiState.editingPlaylist.playlist.id === pl.id) {
+              await openPlaylistEditor(pl.id, false);
+            }
+            const added = Number(res.data.added_count || 0);
+            const skipped = Number(res.data.skipped_count || 0);
+            const truncated = Number(res.data.truncated_count || 0);
+            const notes = [];
+            if (skipped > 0) notes.push(`略過 ${skipped} 首重複`);
+            if (truncated > 0) notes.push(`${truncated} 首超出上限`);
+            const suffix = notes.length > 0 ? `（${notes.join("，")}）` : "";
+            notify(`已匯入 ${added} 首至「${pl.title}」${suffix}`);
+          } else {
+            notify(`匯入失敗：${(res.data && res.data.error) || res.status}`);
+          }
+        };
+        listWrap.appendChild(pickBtn);
+      }
+    }
+    card.appendChild(listWrap);
+
+    // Quick create new playlist + bulk import immediately
+    const quickRow = el("div", "mz-modal-quick-create");
+    const titleInput = el("input", "mz-pl-input");
+    titleInput.type = "text";
+    titleInput.maxLength = 80;
+    titleInput.placeholder = T("addQuickTitlePlaceholder");
+    titleInput.value = String(spec.title || "").trim().slice(0, 80);
+    const createBtn = el("button", "mz-btn mz-btn-primary mz-btn-sm", "建立並匯入");
+    createBtn.type = "button";
+
+    let isSubmittingBulk = false;
+    const submitBulkCreate = async () => {
+      if (isSubmittingBulk) return;
+      const title = titleInput.value.trim();
+      if (!title) {
+        titleInput.focus();
+        return;
+      }
+      isSubmittingBulk = true;
+      createBtn.disabled = true;
+      titleInput.disabled = true;
+      const res = await apiFetch("/api/user/playlists", {
+        method: "POST",
+        json: {
+          title,
+          visibility: "unlisted",
+          initial_items: tracks,
+        },
+      });
+      if (res.ok && res.data && res.data.playlist) {
+        backdrop.hidden = true;
+        await loadMyPlaylists(true);
+        renderPlaylistsPanel();
+        const cnt = Number(res.data.added_count ?? tracks.length);
+        notify(`已建立「${res.data.playlist.title}」並匯入 ${cnt} 首歌曲`);
+      } else {
+        isSubmittingBulk = false;
+        createBtn.disabled = false;
+        titleInput.disabled = false;
+        notify(`建立失敗：${(res.data && res.data.error) || res.status}`);
+      }
+    };
+
+    createBtn.onclick = submitBulkCreate;
+    titleInput.addEventListener("keydown", (ev) => {
+      if (ev.isComposing || ev.keyCode === 229) return;
+      if (ev.key === "Enter") {
+        ev.preventDefault();
+        submitBulkCreate();
+      }
+    });
+
+    quickRow.append(titleInput, createBtn);
+    card.appendChild(quickRow);
+
+    backdrop.appendChild(card);
+    backdrop.hidden = false;
+  }
+
+  function createBulkAddStreamButton(spec) {
+    const btn = el("button", "mz-pl-bulk-btn", "＋ 匯入整場");
+    btn.type = "button";
+    btn.title = `匯入整場（共 ${(spec && spec.tracks && spec.tracks.length) || 0} 首）至自訂歌單`;
+    btn.onclick = (e) => {
+      e.preventDefault();
+      e.stopPropagation();
+      openBulkAddTracksModal(spec);
+    };
+    return btn;
+  }
+
   function openCreateEmptyPlaylistModal() {
     if (!isAuthenticated()) {
       openLoginModal();
@@ -1203,11 +1349,141 @@
         ? appState.activePlaylist.playlist.id
         : null;
 
+    let dragFromIdx = null;
+    let touchDragState = null;
+
+    function clearDropIndicators() {
+      listEl.querySelectorAll(".mz-pl-item-card").forEach((c) => {
+        c.classList.remove("is-drop-before", "is-drop-after", "is-dragging");
+      });
+    }
+
+    function computeTargetDropIndex(fromIdx, overIdx, placeAfter) {
+      let target = placeAfter ? overIdx + 1 : overIdx;
+      if (fromIdx < target) target -= 1;
+      return Math.max(0, Math.min(items.length - 1, target));
+    }
+
     items.forEach((item, idx) => {
       const isPlayingItem = activePlId === pl.id && appState && appState.activePlaylistCursor === idx;
       const itemCard = el("div", "mz-pl-item-card" + (isPlayingItem ? " is-playing" : ""));
+      itemCard.dataset.itemIdx = String(idx);
 
       const row = el("div", "mz-pl-item-row");
+      if (isOwner && items.length > 1) {
+        itemCard.draggable = true;
+        const handle = el("span", "mz-pl-drag-handle", "⋮⋮");
+        handle.title = "拖曳調整順序";
+        handle.setAttribute("aria-label", "拖曳調整順序");
+        row.appendChild(handle);
+
+        // Desktop HTML5 Drag & Drop
+        itemCard.addEventListener("dragstart", (ev) => {
+          const tTag = ev.target && ev.target.tagName;
+          if (tTag === "INPUT" || tTag === "TEXTAREA" || tTag === "BUTTON" || tTag === "SELECT") {
+            ev.preventDefault();
+            return;
+          }
+          dragFromIdx = idx;
+          itemCard.classList.add("is-dragging");
+          if (ev.dataTransfer) {
+            ev.dataTransfer.effectAllowed = "move";
+            try {
+              ev.dataTransfer.setData("text/plain", String(idx));
+            } catch {}
+          }
+        });
+
+        itemCard.addEventListener("dragover", (ev) => {
+          if (dragFromIdx === null || dragFromIdx === idx) return;
+          ev.preventDefault();
+          if (ev.dataTransfer) ev.dataTransfer.dropEffect = "move";
+          const rect = itemCard.getBoundingClientRect();
+          const placeAfter = ev.clientY > rect.top + rect.height / 2;
+          listEl.querySelectorAll(".mz-pl-item-card").forEach((c) => {
+            if (c !== itemCard) c.classList.remove("is-drop-before", "is-drop-after");
+          });
+          itemCard.classList.toggle("is-drop-before", !placeAfter);
+          itemCard.classList.toggle("is-drop-after", placeAfter);
+        });
+
+        itemCard.addEventListener("dragleave", () => {
+          itemCard.classList.remove("is-drop-before", "is-drop-after");
+        });
+
+        itemCard.addEventListener("drop", (ev) => {
+          if (dragFromIdx === null) return;
+          ev.preventDefault();
+          const rect = itemCard.getBoundingClientRect();
+          const placeAfter = ev.clientY > rect.top + rect.height / 2;
+          const from = dragFromIdx;
+          const to = computeTargetDropIndex(from, idx, placeAfter);
+          dragFromIdx = null;
+          clearDropIndicators();
+          if (from !== to) {
+            movePlaylistItem(bundle, from, to);
+          }
+        });
+
+        itemCard.addEventListener("dragend", () => {
+          dragFromIdx = null;
+          clearDropIndicators();
+        });
+
+        // Mobile / Touch Pointer Drag on the grip handle
+        handle.addEventListener("pointerdown", (ev) => {
+          if (ev.pointerType !== "touch") return;
+          ev.preventDefault();
+          touchDragState = {
+            pointerId: ev.pointerId,
+            fromIdx: idx,
+            overIdx: idx,
+            placeAfter: false,
+          };
+          itemCard.classList.add("is-dragging");
+          try {
+            handle.setPointerCapture(ev.pointerId);
+          } catch {}
+        });
+
+        handle.addEventListener("pointermove", (ev) => {
+          if (!touchDragState || ev.pointerId !== touchDragState.pointerId) return;
+          ev.preventDefault();
+          const cards = [...listEl.querySelectorAll(".mz-pl-item-card")];
+          let matchedIdx = touchDragState.overIdx;
+          let matchedAfter = touchDragState.placeAfter;
+          for (let i = 0; i < cards.length; i++) {
+            const rect = cards[i].getBoundingClientRect();
+            if (ev.clientY >= rect.top && ev.clientY <= rect.bottom) {
+              matchedIdx = i;
+              matchedAfter = ev.clientY > rect.top + rect.height / 2;
+              break;
+            }
+          }
+          touchDragState.overIdx = matchedIdx;
+          touchDragState.placeAfter = matchedAfter;
+          cards.forEach((c, i) => {
+            c.classList.toggle("is-drop-before", i === matchedIdx && i !== touchDragState.fromIdx && !matchedAfter);
+            c.classList.toggle("is-drop-after", i === matchedIdx && i !== touchDragState.fromIdx && matchedAfter);
+          });
+        });
+
+        const finishTouchDrag = (ev) => {
+          if (!touchDragState || ev.pointerId !== touchDragState.pointerId) return;
+          const { fromIdx: from, overIdx, placeAfter } = touchDragState;
+          touchDragState = null;
+          clearDropIndicators();
+          const to = computeTargetDropIndex(from, overIdx, placeAfter);
+          if (from !== to) {
+            movePlaylistItem(bundle, from, to);
+          }
+        };
+        handle.addEventListener("pointerup", finishTouchDrag);
+        handle.addEventListener("pointercancel", () => {
+          touchDragState = null;
+          clearDropIndicators();
+        });
+      }
       row.appendChild(el("span", "mz-pl-item-order", String(idx + 1)));
 
       const thumb = el("img", "mz-pl-item-thumb");
@@ -1263,18 +1539,6 @@
         };
         ctrls.appendChild(trimBtn);
 
-        const upBtn = el("button", "mz-pl-mini-btn", "↑");
-        upBtn.type = "button";
-        upBtn.disabled = idx === 0;
-        upBtn.title = "上移";
-        upBtn.onclick = () => movePlaylistItem(bundle, idx, idx - 1);
-
-        const downBtn = el("button", "mz-pl-mini-btn", "↓");
-        downBtn.type = "button";
-        downBtn.disabled = idx === items.length - 1;
-        downBtn.title = "下移";
-        downBtn.onclick = () => movePlaylistItem(bundle, idx, idx + 1);
-
         const rmBtn = el("button", "mz-pl-mini-btn is-danger", "×");
         rmBtn.type = "button";
         rmBtn.title = "從歌單移除";
@@ -1296,7 +1560,7 @@
           }
         };
 
-        ctrls.append(upBtn, downBtn, rmBtn);
+        ctrls.append(rmBtn);
         row.appendChild(ctrls);
       }
 
@@ -1673,7 +1937,9 @@
     ...PLAYLIST_CORE_API,
     bindMusicApp,
     createAddTrackButton,
+    createBulkAddStreamButton,
     openAddTrackModal,
+    openBulkAddTracksModal,
     openPlaylistById,
     openPlaylistEditor,
     renderPlaylistsPanel,

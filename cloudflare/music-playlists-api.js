@@ -704,23 +704,34 @@ async function handleCreatePlaylist(request, env, url, helpers) {
   const now = Math.floor(Date.now() / 1000);
   const playlistId = makePrefixedId("pl", helpers.randomToken);
 
-  let initialItem = null;
-  if (body.initial_item && typeof body.initial_item === "object") {
+  const initialItems = [];
+  if (Array.isArray(body.initial_items) && body.initial_items.length > 0) {
+    const seenKeys = new Set();
+    for (const raw of body.initial_items.slice(0, MAX_ITEMS_PER_PLAYLIST)) {
+      const parsedItem = sanitizeIncomingItem(raw);
+      if (parsedItem.error) return helpers.jsonResponse({ error: parsedItem.error }, 400);
+      const dedupeKey = `${parsedItem.value.videoId}:${parsedItem.value.baseStart}`;
+      if (seenKeys.has(dedupeKey)) continue;
+      seenKeys.add(dedupeKey);
+      initialItems.push(parsedItem.value);
+    }
+  } else if (body.initial_item && typeof body.initial_item === "object") {
     const parsedItem = sanitizeIncomingItem(body.initial_item);
     if (parsedItem.error) return helpers.jsonResponse({ error: parsedItem.error }, 400);
-    initialItem = parsedItem.value;
+    initialItems.push(parsedItem.value);
   }
 
-  const itemCount = initialItem ? 1 : 0;
-  const coverVideoId = initialItem ? initialItem.videoId : "";
-  const initialDuration = initialItem
-    ? computeEffectiveItemWindow({
-        base_start_seconds: initialItem.baseStart,
-        base_end_seconds: initialItem.baseEnd,
-        custom_start_seconds: initialItem.customStart,
-        custom_end_seconds: initialItem.customEnd,
-      }).durationSeconds
-    : 0;
+  const itemCount = initialItems.length;
+  const coverVideoId = itemCount > 0 ? initialItems[0].videoId : "";
+  let initialDuration = 0;
+  for (const it of initialItems) {
+    initialDuration += computeEffectiveItemWindow({
+      base_start_seconds: it.baseStart,
+      base_end_seconds: it.baseEnd,
+      custom_start_seconds: it.customStart,
+      custom_end_seconds: it.customEnd,
+    }).durationSeconds;
+  }
 
   const stmts = [
     env.USER_DB.prepare(
@@ -741,53 +752,54 @@ async function handleCreatePlaylist(request, env, url, helpers) {
     ),
   ];
 
-  let createdItemRow = null;
-  if (initialItem) {
+  const createdItemRows = [];
+  initialItems.forEach((it, idx) => {
     const itemId = makePrefixedId("pli", helpers.randomToken);
     stmts.push(
       env.USER_DB.prepare(
         `INSERT INTO playlist_items
            (id, playlist_id, video_id, track_index, song_id, base_start_seconds, base_end_seconds, custom_start_seconds, custom_end_seconds, title_snapshot, artist_snapshot, channel_id_snapshot, channel_name_snapshot, singers_json, sort_order, created_at, updated_at)
-         VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, 0, ?, ?)`
+         VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`
       ).bind(
         itemId,
         playlistId,
-        initialItem.videoId,
-        initialItem.trackIndex,
-        initialItem.songId,
-        initialItem.baseStart,
-        initialItem.baseEnd,
-        initialItem.customStart,
-        initialItem.customEnd,
-        initialItem.title,
-        initialItem.artist,
-        initialItem.channelId,
-        initialItem.channelName,
-        initialItem.singersJson,
+        it.videoId,
+        it.trackIndex,
+        it.songId,
+        it.baseStart,
+        it.baseEnd,
+        it.customStart,
+        it.customEnd,
+        it.title,
+        it.artist,
+        it.channelId,
+        it.channelName,
+        it.singersJson,
+        idx,
         now,
         now
       )
     );
-    createdItemRow = {
+    createdItemRows.push({
       id: itemId,
       playlist_id: playlistId,
-      video_id: initialItem.videoId,
-      track_index: initialItem.trackIndex,
-      song_id: initialItem.songId,
-      base_start_seconds: initialItem.baseStart,
-      base_end_seconds: initialItem.baseEnd,
-      custom_start_seconds: initialItem.customStart,
-      custom_end_seconds: initialItem.customEnd,
-      title_snapshot: initialItem.title,
-      artist_snapshot: initialItem.artist,
-      channel_id_snapshot: initialItem.channelId,
-      channel_name_snapshot: initialItem.channelName,
-      singers_json: initialItem.singersJson,
-      sort_order: 0,
+      video_id: it.videoId,
+      track_index: it.trackIndex,
+      song_id: it.songId,
+      base_start_seconds: it.baseStart,
+      base_end_seconds: it.baseEnd,
+      custom_start_seconds: it.customStart,
+      custom_end_seconds: it.customEnd,
+      title_snapshot: it.title,
+      artist_snapshot: it.artist,
+      channel_id_snapshot: it.channelId,
+      channel_name_snapshot: it.channelName,
+      singers_json: it.singersJson,
+      sort_order: idx,
       created_at: now,
       updated_at: now,
-    };
-  }
+    });
+  });
 
   await env.USER_DB.batch(stmts);
 
@@ -813,7 +825,8 @@ async function handleCreatePlaylist(request, env, url, helpers) {
     {
       ok: true,
       playlist: playlistObj,
-      items: createdItemRow ? [serializePlaylistItemRow(createdItemRow)] : [],
+      items: createdItemRows.map(serializePlaylistItemRow),
+      added_count: createdItemRows.length,
     },
     201
   );
@@ -1093,6 +1106,110 @@ async function handleAddPlaylistItem(request, env, url, playlistId, helpers) {
   }
 
   const body = await helpers.parseJsonBody(request);
+  if (body && Array.isArray(body.items)) {
+    if (body.items.length === 0) {
+      return helpers.jsonResponse({ error: "items_required" }, 400);
+    }
+    const existingRes = await env.USER_DB.prepare(
+      "SELECT video_id, base_start_seconds, sort_order FROM playlist_items WHERE playlist_id = ? ORDER BY sort_order ASC"
+    )
+      .bind(playlistId)
+      .all();
+    const existingRows = existingRes.results || [];
+    const existingKeys = new Set(existingRows.map((r) => `${r.video_id}:${Number(r.base_start_seconds || 0)}`));
+    const remainingSlots = Math.max(0, MAX_ITEMS_PER_PLAYLIST - existingRows.length);
+    if (remainingSlots === 0) {
+      return helpers.jsonResponse({ error: "playlist_item_limit_reached", max: MAX_ITEMS_PER_PLAYLIST }, 409);
+    }
+
+    let nextOrder = existingRows.length > 0 ? Math.max(...existingRows.map((r) => Number(r.sort_order || 0))) + 1 : 0;
+    const now = Math.floor(Date.now() / 1000);
+    const toInsert = [];
+    let skippedCount = 0;
+    let truncatedCount = 0;
+
+    for (const raw of body.items) {
+      const parsedItem = sanitizeIncomingItem(raw);
+      if (parsedItem.error) return helpers.jsonResponse({ error: parsedItem.error }, 400);
+      const it = parsedItem.value;
+      const key = `${it.videoId}:${it.baseStart}`;
+      if (existingKeys.has(key)) {
+        skippedCount += 1;
+        continue;
+      }
+      if (toInsert.length >= remainingSlots) {
+        truncatedCount += 1;
+        continue;
+      }
+      existingKeys.add(key);
+      toInsert.push(it);
+    }
+
+    const createdRows = [];
+    if (toInsert.length > 0) {
+      const stmts = toInsert.map((it) => {
+        const itemId = makePrefixedId("pli", helpers.randomToken);
+        const sortOrder = nextOrder++;
+        createdRows.push({
+          id: itemId,
+          playlist_id: playlistId,
+          video_id: it.videoId,
+          track_index: it.trackIndex,
+          song_id: it.songId,
+          base_start_seconds: it.baseStart,
+          base_end_seconds: it.baseEnd,
+          custom_start_seconds: it.customStart,
+          custom_end_seconds: it.customEnd,
+          title_snapshot: it.title,
+          artist_snapshot: it.artist,
+          channel_id_snapshot: it.channelId,
+          channel_name_snapshot: it.channelName,
+          singers_json: it.singersJson,
+          sort_order: sortOrder,
+          created_at: now,
+          updated_at: now,
+        });
+        return env.USER_DB.prepare(
+          `INSERT INTO playlist_items
+             (id, playlist_id, video_id, track_index, song_id, base_start_seconds, base_end_seconds, custom_start_seconds, custom_end_seconds, title_snapshot, artist_snapshot, channel_id_snapshot, channel_name_snapshot, singers_json, sort_order, created_at, updated_at)
+           VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`
+        ).bind(
+          itemId,
+          playlistId,
+          it.videoId,
+          it.trackIndex,
+          it.songId,
+          it.baseStart,
+          it.baseEnd,
+          it.customStart,
+          it.customEnd,
+          it.title,
+          it.artist,
+          it.channelId,
+          it.channelName,
+          it.singersJson,
+          sortOrder,
+          now,
+          now
+        );
+      });
+      await env.USER_DB.batch(stmts);
+    }
+
+    const summary = await recalculatePlaylistSummary(env, playlistId, now);
+    return helpers.jsonResponse(
+      {
+        ok: true,
+        added_count: createdRows.length,
+        skipped_count: skippedCount,
+        truncated_count: truncatedCount,
+        items: createdRows.map(serializePlaylistItemRow),
+        playlist_summary: summary,
+      },
+      201
+    );
+  }
+
   const parsed = sanitizeIncomingItem(body);
   if (parsed.error) return helpers.jsonResponse({ error: parsed.error }, 400);
   const it = parsed.value;

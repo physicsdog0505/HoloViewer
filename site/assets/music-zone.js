@@ -1682,6 +1682,8 @@
     }
     body.appendChild(preview);
 
+    const cardFooter = document.createElement("div");
+    cardFooter.className = "mz-stream-card-footer";
     if (stream.tracks.length > PREVIEW_COUNT) {
       const expBtn = document.createElement("button");
       expBtn.type = "button";
@@ -1698,7 +1700,40 @@
         // Replace only this card in-place instead of rebuilding the whole list
         card.replaceWith(createStreamCardElement(entry));
       };
-      body.appendChild(expBtn);
+      cardFooter.appendChild(expBtn);
+    }
+    if (
+      stream.tracks.length > 0 &&
+      root.HoloMusicPlaylists &&
+      typeof root.HoloMusicPlaylists.createBulkAddStreamButton === "function"
+    ) {
+      const bulkTracks = stream.tracks.map((t) => {
+        const tSingers = (t.singers || []).map((sg) =>
+          resolveMemberDisplayName(state.memberIndex, sg, null)
+        );
+        return {
+          video_id: stream.video_id,
+          track_index: t.track_index,
+          song_id: t.song_id || "",
+          base_start_seconds: t.start_seconds,
+          base_end_seconds: t.end_seconds !== undefined ? t.end_seconds : null,
+          title: t.title_canonical,
+          original_artist: t.original_artist || "",
+          channel_id: stream.channel_id || "",
+          channel_name: hostDisplayName,
+          singers: tSingers,
+        };
+      });
+      cardFooter.appendChild(
+        root.HoloMusicPlaylists.createBulkAddStreamButton({
+          title: stream.title,
+          channelName: hostDisplayName,
+          tracks: bulkTracks,
+        })
+      );
+    }
+    if (cardFooter.childNodes.length > 0) {
+      body.appendChild(cardFooter);
     }
 
     card.append(thumbCol, body);
@@ -2997,10 +3032,46 @@
 
     const headingEl = document.querySelector("#mzSetlistBlock [data-i18n='setlistHeading']");
     if (headingEl) headingEl.textContent = T("setlistHeading");
-    $("mzSetlistMeta").textContent = T("setlistMeta", {
-      total: detail.track_count,
-      playable: detail.playable_track_count,
-    });
+    const setlistMetaEl = $("mzSetlistMeta");
+    setlistMetaEl.replaceChildren();
+    setlistMetaEl.appendChild(
+      document.createTextNode(
+        T("setlistMeta", {
+          total: detail.track_count,
+          playable: detail.playable_track_count,
+        })
+      )
+    );
+    if (
+      Array.isArray(detail.tracks) &&
+      detail.tracks.length > 0 &&
+      root.HoloMusicPlaylists &&
+      typeof root.HoloMusicPlaylists.createBulkAddStreamButton === "function"
+    ) {
+      const detailHostName = resolveMemberDisplayName(state.memberIndex, detail.channel_name, detail.channel_id);
+      const bulkTracks = detail.tracks.map((t) => ({
+        video_id: detail.video_id,
+        track_index: t.track_index,
+        song_id: t.song_id || "",
+        base_start_seconds: t.start_seconds,
+        base_end_seconds: t.end_seconds !== undefined ? t.end_seconds : null,
+        title: t.title_canonical,
+        original_artist: t.original_artist || "",
+        channel_id: detail.channel_id || "",
+        channel_name: detailHostName,
+        singers: (t.singers || []).map((sg) => resolveMemberDisplayName(state.memberIndex, sg, null)),
+      }));
+      const wrap = document.createElement("span");
+      wrap.className = "mz-setlist-bulk-wrap";
+      wrap.appendChild(
+        root.HoloMusicPlaylists.createBulkAddStreamButton({
+          title: detail.title,
+          channelName: detailHostName,
+          tracks: bulkTracks,
+        })
+      );
+      setlistMetaEl.appendChild(wrap);
+    }
 
     for (const t of detail.tracks || []) {
       const btn = document.createElement("div");
