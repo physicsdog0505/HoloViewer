@@ -781,13 +781,17 @@
     const createBtn = el("button", "mz-btn mz-btn-primary mz-btn-sm", T("addCreateAndSave"));
     createBtn.type = "button";
 
+    let isSubmittingQuick = false;
     const submitQuickCreate = async () => {
+      if (isSubmittingQuick) return;
       const title = titleInput.value.trim();
       if (!title) {
         titleInput.focus();
         return;
       }
+      isSubmittingQuick = true;
       createBtn.disabled = true;
+      titleInput.disabled = true;
       const res = await apiFetch("/api/user/playlists", {
         method: "POST",
         json: {
@@ -796,18 +800,22 @@
           initial_item: trackPayload,
         },
       });
-      backdrop.hidden = true;
       if (res.ok && res.data && res.data.playlist) {
+        backdrop.hidden = true;
         await loadMyPlaylists(true);
         renderPlaylistsPanel();
         notify(T("addedToPlaylistToast", { title: res.data.playlist.title }));
       } else {
+        isSubmittingQuick = false;
+        createBtn.disabled = false;
+        titleInput.disabled = false;
         notify(`建立失敗：${(res.data && res.data.error) || res.status}`);
       }
     };
 
     createBtn.onclick = submitQuickCreate;
     titleInput.addEventListener("keydown", (ev) => {
+      if (ev.isComposing || ev.keyCode === 229) return;
       if (ev.key === "Enter") {
         ev.preventDefault();
         submitQuickCreate();
@@ -870,13 +878,17 @@
 
     const saveBtn = el("button", "mz-btn mz-btn-primary", "建立歌單");
     saveBtn.type = "button";
+    let isCreatingPl = false;
     saveBtn.onclick = async () => {
+      if (isCreatingPl) return;
       const title = titleInput.value.trim();
       if (!title) {
         titleInput.focus();
         return;
       }
+      isCreatingPl = true;
       saveBtn.disabled = true;
+      titleInput.disabled = true;
       const res = await apiFetch("/api/user/playlists", {
         method: "POST",
         json: { title, visibility: visSelect.value },
