@@ -19,7 +19,7 @@
   "track_count": 3,
   "playable_track_count": 3,
   "talk_chapter_count": 4,
-  "clip_count": 3,
+  "clip_count": 4,
   "tracks": [
     {
       "track_index": 1,
@@ -105,6 +105,19 @@
     }
   ],
   "clips": [
+    {
+      "clip_video_id": "5eVzARnr8xM",
+      "title": "內有ASMR。【蘿蔔子/ロボ子/ROBOCO】【HOLOLIVE中文】",
+      "channel_name": "【時坂】高性能ロボ子烤肉店【復健模式】",
+      "published_at": null,
+      "duration_seconds": 86,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "FAOPEimFCa4",
       "title": "김치 먹고 노래 방송을 켜면 안 되는 이유",

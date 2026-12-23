@@ -1,0 +1,77 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "9ZQ4eOjYX1w",
+  "channel_id": "UC6eWCld0KwmyHFbAqK3V-Rw",
+  "channel_name": "Hakui Koyori",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【チラ見せ枠】博衣こより 1st Live “Dream Spark\"【 #夢煌めけこより 】",
+  "published_at": "2026-12-22T09:00:38.000Z",
+  "duration_seconds": 4233,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "holodex",
+  "participants": [
+    "博衣こより"
+  ],
+  "stream_summary_zh_tw": "博衣こより 1st Live “Dream Spark” 於東京 Garden Theater 舉辦之 YouTube 官方免費搶先看（時長 70 分 46 秒、逾 25.2 萬觀看）。影片無 YouTube 逐字稿，僅能依官方影片資訊與同日《#朝こよ》、ルイ／フブキ氣相席及ラプラス現場回顧交叉驗證票價（一般 ¥6,800、定點 ¥2,000、HoloFocus ¥2,500、套票 ¥4,000，販售至 2027/01/22 20:00 JST）與 JOYSOUND みるハコ檔期（2027/01/23–03/07）。",
+  "track_count": 3,
+  "playable_track_count": 3,
+  "talk_chapter_count": 0,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_63256a965f",
+      "start_seconds": 2555,
+      "end_seconds": 2824,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Tear-Gazer [3D Live]",
+      "title_canonical": "Tear-Gazer",
+      "original_artist": "博衣こより",
+      "singers": [
+        "博衣こより"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_948c089585",
+      "start_seconds": 2824,
+      "end_seconds": 2992,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "爆ラブ+ケミストリー / BAKU LOVE CHEMISTRY [3D Live]",
+      "title_canonical": "爆ラブ+ケミストリー / BAKU LOVE CHEMISTRY",
+      "original_artist": "博衣こより",
+      "singers": [
+        "博衣こより"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_08e8a9e10b",
+      "start_seconds": 2994,
+      "end_seconds": 3216,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "史上最大のQUESTION! / Shijyo Saidai no QUESTION! [3D Live]",
+      "title_canonical": "史上最大のQUESTION! / Shijyo Saidai no QUESTION!",
+      "original_artist": "博衣こより",
+      "singers": [
+        "博衣こより"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [],
+  "clips": [],
+  "source_batch_id": "9ZQ4eOjYX1w",
+  "source_generated_at": "2026-12-23T01:31:09Z"
+}
