@@ -10,6 +10,9 @@
   const YT_ORIGINS = new Set([NOCOOKIE_ORIGIN, STANDARD_ORIGIN]);
   const SYNC_CACHE_KEY = "hv_sync_yt_embed_v1";
   const ME_CACHE_KEY = "hv_user_me_cache_v1";
+  const FAV_STATUS_CACHE_KEY = "hv_fav_sub_status_v1";
+  const FAV_STATUS_TTL_MS = 2 * 60 * 1000; // 2 minutes
+  const SEEN_NOTIF_LOCAL_KEY = "hv_seen_sub_notifs_v1";
   const ME_SLIDING_TTL_MS = 60 * 60 * 1000; // 1 hour sliding TTL
   const ME_HARD_TTL_MS = 6 * 60 * 60 * 1000; // 6 hour max cache age before background revalidation
   const ANON_WATCH_KEY = "hv_anon_watch_v1";
@@ -28,8 +31,13 @@
     user: null,
     favorites: new Set(),
     favoriteVideos: new Set(),
+    favoriteVideoDetails: new Map(), // videoId -> { created_at, video_title, channel_id, channel_name }
     primaryOshi: null,
   };
+
+  let favSubStatusCache = null; // { updated_at, queued, unavailable, completed }
+  let favSubStatusPromise = null;
+  let notifPopoverOpen = false;
 
   const listeners = new Set();
   const videoMetaCache = new Map(); // videoId -> { channel_id, channel_name, video_title }
@@ -314,6 +322,7 @@
       } : null,
       favorites: Array.from(userState.favorites),
       favoriteVideos: Array.from(userState.favoriteVideos),
+      favoriteVideoDetails: Array.from(userState.favoriteVideoDetails.entries()),
       primaryOshi: userState.primaryOshi || null,
       cachedAt,
       expiresAt: now + ME_SLIDING_TTL_MS,
@@ -339,6 +348,14 @@
     userState.user = userState.authenticated ? cache.user : null;
     userState.favorites = new Set(Array.isArray(cache.favorites) ? cache.favorites.filter((id) => CHANNEL_ID_RE.test(String(id))) : []);
     userState.favoriteVideos = new Set(userState.authenticated && Array.isArray(cache.favoriteVideos) ? cache.favoriteVideos.filter((id) => VIDEO_ID_RE.test(String(id))) : []);
+    userState.favoriteVideoDetails = new Map();
+    if (userState.authenticated && Array.isArray(cache.favoriteVideoDetails)) {
+      for (const pair of cache.favoriteVideoDetails) {
+        if (Array.isArray(pair) && VIDEO_ID_RE.test(String(pair[0])) && pair[1] && typeof pair[1] === "object") {
+          userState.favoriteVideoDetails.set(String(pair[0]), pair[1]);
+        }
+      }
+    }
     userState.primaryOshi = cache.primaryOshi || loadLocalPrimaryOshi();
 
     document.documentElement.classList.toggle("hv-authenticated", Boolean(userState.authenticated));
@@ -369,6 +386,7 @@
       userState.user = userState.authenticated ? data.user : null;
       userState.favorites = new Set();
       userState.favoriteVideos = new Set();
+      userState.favoriteVideoDetails = new Map();
       userState.primaryOshi = loadLocalPrimaryOshi();
 
       if (userState.authenticated) {
@@ -383,6 +401,13 @@
             if (f.is_primary) userState.primaryOshi = f.target_id;
           } else if (f.target_type === "video" && VIDEO_ID_RE.test(f.target_id)) {
             userState.favoriteVideos.add(f.target_id);
+            const m = f.meta && typeof f.meta === "object" ? f.meta : {};
+            userState.favoriteVideoDetails.set(f.target_id, {
+              created_at: Number(f.created_at || 0),
+              video_title: String(m.video_title || ""),
+              channel_id: String(m.channel_id || ""),
+              channel_name: String(m.channel_name || ""),
+            });
           }
         }
         await maybeMergeAnonData(userState.user.id);
@@ -394,6 +419,7 @@
         }
         userState.favorites = loadAnonFavorites();
         userState.favoriteVideos = new Set();
+        userState.favoriteVideoDetails = new Map();
       }
     } catch {
       userState.loaded = true;
@@ -402,6 +428,7 @@
       userState.user = null;
       userState.favorites = loadAnonFavorites();
       userState.favoriteVideos = new Set();
+      userState.favoriteVideoDetails = new Map();
       try {
         global.localStorage.removeItem(SYNC_CACHE_KEY);
       } catch {
@@ -415,6 +442,9 @@
     renderTopbarSlot();
     syncHomeFavoriteCards();
     syncBookmarkButtons();
+    if (userState.authenticated && userState.favoriteVideos.size > 0) {
+      getFavoritesTranslationStatus().then(() => renderTopbarSlot()).catch(() => {});
+    }
     emitChange();
     return getPublicState();
   }
@@ -826,6 +856,140 @@
     return svg;
   }
 
+  function makeBellSvg() {
+    const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+    svg.setAttribute("viewBox", "0 0 24 24");
+    svg.setAttribute("width", "18");
+    svg.setAttribute("height", "18");
+    svg.setAttribute("fill", "none");
+    svg.setAttribute("stroke", "currentColor");
+    svg.setAttribute("stroke-width", "1.9");
+    svg.setAttribute("stroke-linecap", "round");
+    svg.setAttribute("stroke-linejoin", "round");
+    svg.setAttribute("aria-hidden", "true");
+    const p1 = document.createElementNS("http://www.w3.org/2000/svg", "path");
+    p1.setAttribute("d", "M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9");
+    const p2 = document.createElementNS("http://www.w3.org/2000/svg", "path");
+    p2.setAttribute("d", "M13.73 21a2 2 0 0 1-3.46 0");
+    svg.appendChild(p1);
+    svg.appendChild(p2);
+    return svg;
+  }
+
+  async function getFavoritesTranslationStatus(forceRefresh) {
+    if (!forceRefresh && favSubStatusCache) return favSubStatusCache;
+    if (!forceRefresh) {
+      try {
+        const raw = global.sessionStorage.getItem(FAV_STATUS_CACHE_KEY);
+        if (raw) {
+          const cached = JSON.parse(raw);
+          if (cached && cached.data && Number.isFinite(cached.fetchedAt) && Date.now() - cached.fetchedAt < FAV_STATUS_TTL_MS) {
+            favSubStatusCache = cached.data;
+            return favSubStatusCache;
+          }
+        }
+      } catch {
+        // ignore
+      }
+    }
+    if (favSubStatusPromise && !forceRefresh) return favSubStatusPromise;
+    favSubStatusPromise = fetch("/api/user/favorites-status", { credentials: "same-origin" })
+      .then((res) => (res.ok ? res.json() : null))
+      .then((data) => {
+        const normalized = data && typeof data === "object"
+          ? {
+              updated_at: data.updated_at || null,
+              queued: data.queued && typeof data.queued === "object" ? data.queued : {},
+              unavailable: data.unavailable && typeof data.unavailable === "object" ? data.unavailable : {},
+              completed: data.completed && typeof data.completed === "object" ? data.completed : {},
+            }
+          : { updated_at: null, queued: {}, unavailable: {}, completed: {} };
+        favSubStatusCache = normalized;
+        try {
+          global.sessionStorage.setItem(FAV_STATUS_CACHE_KEY, JSON.stringify({ fetchedAt: Date.now(), data: normalized }));
+        } catch {
+          // ignore
+        }
+        return normalized;
+      })
+      .catch(() => favSubStatusCache || { updated_at: null, queued: {}, unavailable: {}, completed: {} })
+      .finally(() => {
+        favSubStatusPromise = null;
+      });
+    return favSubStatusPromise;
+  }
+
+  function getSeenNotifState() {
+    const cloudSettings = userState.user && userState.user.settings && typeof userState.user.settings === "object"
+      ? userState.user.settings
+      : {};
+    const localSeen = readStorageJson(SEEN_NOTIF_LOCAL_KEY, { ids: [], before: 0 });
+    const ids = new Set([
+      ...(Array.isArray(cloudSettings.seen_sub_notifs) ? cloudSettings.seen_sub_notifs : []),
+      ...(Array.isArray(localSeen.ids) ? localSeen.ids : []),
+    ]);
+    const before = Math.max(
+      Number(cloudSettings.seen_sub_notifs_before || 0),
+      Number(localSeen.before || 0)
+    );
+    return { ids, before };
+  }
+
+  function computeSubtitleNotifications() {
+    if (!userState.authenticated || !favSubStatusCache) return [];
+    const completed = favSubStatusCache.completed || {};
+    const { ids: seenIds, before: seenBefore } = getSeenNotifState();
+    const items = [];
+    for (const vid of userState.favoriteVideos) {
+      const completedAt = Number(completed[vid] || 0);
+      if (completedAt <= 0) continue;
+      const detail = userState.favoriteVideoDetails.get(vid) || {};
+      const favCreatedAt = Number(detail.created_at || 0);
+      // Only notify if subtitle finished after (or at) the user favorited the video
+      if (favCreatedAt > 0 && completedAt < favCreatedAt) continue;
+      const unread = !seenIds.has(vid) && completedAt > seenBefore;
+      items.push({
+        video_id: vid,
+        completed_at: completedAt,
+        video_title: detail.video_title || vid,
+        channel_name: detail.channel_name || "",
+        unread,
+      });
+    }
+    items.sort((a, b) => b.completed_at - a.completed_at);
+    return items.slice(0, 15);
+  }
+
+  async function markSubtitleNotifsSeen(videoIds, markAllBeforeTs) {
+    if (!userState.authenticated) return;
+    const { ids: seenIds, before: prevBefore } = getSeenNotifState();
+    for (const vid of videoIds || []) {
+      if (VIDEO_ID_RE.test(String(vid))) seenIds.add(String(vid));
+    }
+    const nextBefore = markAllBeforeTs ? Math.max(prevBefore, Number(markAllBeforeTs)) : prevBefore;
+    // Cap stored IDs to latest 80 so settings_json stays tiny
+    const nextIds = Array.from(seenIds).slice(-80);
+    writeStorageJson(SEEN_NOTIF_LOCAL_KEY, { ids: nextIds, before: nextBefore });
+    if (userState.user) {
+      const prevSettings = userState.user.settings && typeof userState.user.settings === "object"
+        ? { ...userState.user.settings }
+        : {};
+      const nextSettings = {
+        ...prevSettings,
+        seen_sub_notifs: nextIds,
+        seen_sub_notifs_before: nextBefore,
+      };
+      userState.user.settings = nextSettings;
+      writeMeCache(false);
+      renderTopbarSlot();
+      try {
+        await updateSettings({ settings: nextSettings });
+      } catch {
+        // local cache still prevents re-alerting
+      }
+    }
+  }
+
   function renderTopbarSlot() {
     const topbar = document.querySelector(".client-topbar") || document.querySelector(".viewer-topbar");
     if (!topbar) return;
@@ -839,6 +1003,84 @@
     slot.replaceChildren();
 
     if (!userState.loaded) return;
+
+    // In-site subtitle completion notification bell (authenticated users only)
+    if (userState.authenticated) {
+      const notifs = computeSubtitleNotifications();
+      const unreadCount = notifs.filter((n) => n.unread).length;
+      const notifWrap = makeEl("div", "hv-notif-wrap");
+
+      const bellBtn = makeEl("button", unreadCount > 0 ? "hv-notif-btn has-unread" : "hv-notif-btn");
+      bellBtn.type = "button";
+      bellBtn.setAttribute("aria-label", unreadCount > 0 ? `中文字幕通知（${unreadCount} 則未讀）` : "中文字幕通知");
+      bellBtn.setAttribute("aria-expanded", notifPopoverOpen ? "true" : "false");
+      bellBtn.title = unreadCount > 0 ? `${unreadCount} 支收藏影片已完成中文字幕` : "中文字幕通知";
+      bellBtn.appendChild(makeBellSvg());
+      if (unreadCount > 0) {
+        bellBtn.appendChild(makeEl("span", "hv-notif-dot", unreadCount > 9 ? "9+" : String(unreadCount)));
+      }
+      bellBtn.addEventListener("click", (ev) => {
+        ev.stopPropagation();
+        notifPopoverOpen = !notifPopoverOpen;
+        if (notifPopoverOpen && !favSubStatusCache) {
+          getFavoritesTranslationStatus(true).then(() => renderTopbarSlot()).catch(() => {});
+        }
+        renderTopbarSlot();
+      });
+      notifWrap.appendChild(bellBtn);
+
+      if (notifPopoverOpen) {
+        const pop = makeEl("div", "hv-notif-popover");
+        pop.setAttribute("role", "dialog");
+        pop.setAttribute("aria-label", "中文字幕通知");
+        pop.addEventListener("click", (ev) => ev.stopPropagation());
+
+        const head = makeEl("div", "hv-notif-head");
+        head.appendChild(makeEl("span", "hv-notif-title", "中文字幕通知"));
+        if (unreadCount > 0) {
+          const readAllBtn = makeEl("button", "hv-notif-readall", "全部已讀");
+          readAllBtn.type = "button";
+          readAllBtn.addEventListener("click", () => {
+            const maxTs = Math.max(...notifs.map((n) => n.completed_at), Math.floor(Date.now() / 1000));
+            markSubtitleNotifsSeen(notifs.map((n) => n.video_id), maxTs);
+          });
+          head.appendChild(readAllBtn);
+        }
+        pop.appendChild(head);
+
+        const list = makeEl("div", "hv-notif-list");
+        if (notifs.length === 0) {
+          list.appendChild(makeEl("div", "hv-notif-empty", "目前沒有新的字幕通知。收藏尚未翻譯的影片，翻譯完成後會在這裡通知你。"));
+        } else {
+          for (const n of notifs) {
+            const row = makeEl("a", n.unread ? "hv-notif-item is-unread" : "hv-notif-item");
+            row.href = `/viewer/?stream=${encodeURIComponent(n.video_id)}`;
+            row.addEventListener("click", () => {
+              notifPopoverOpen = false;
+              if (n.unread) markSubtitleNotifsSeen([n.video_id], 0);
+            });
+            const titleRow = makeEl("div", "hv-notif-item-title", n.video_title);
+            const subRow = makeEl("div", "hv-notif-item-sub");
+            subRow.appendChild(makeEl("span", "hv-notif-pill", "中文字幕"));
+            if (n.channel_name) subRow.appendChild(makeEl("span", "", n.channel_name));
+            row.appendChild(titleRow);
+            row.appendChild(subRow);
+            list.appendChild(row);
+          }
+        }
+        pop.appendChild(list);
+
+        const foot = makeEl("a", "hv-notif-foot", "前往我的收藏 →");
+        foot.href = "/me/?tab=saved";
+        foot.addEventListener("click", () => {
+          notifPopoverOpen = false;
+        });
+        pop.appendChild(foot);
+        notifWrap.appendChild(pop);
+      }
+
+      slot.appendChild(notifWrap);
+    }
 
     const oshiProf = userState.primaryOshi && oshiProfilesCache ? oshiProfilesCache.get(userState.primaryOshi) : null;
     const link = makeEl("a", oshiProf ? "hv-user-btn has-oshi" : "hv-user-btn");
@@ -870,6 +1112,18 @@
 
   function boot() {
     global.addEventListener("message", handleYouTubeMessage);
+    document.addEventListener("click", () => {
+      if (notifPopoverOpen) {
+        notifPopoverOpen = false;
+        renderTopbarSlot();
+      }
+    });
+    document.addEventListener("keydown", (ev) => {
+      if (ev.key === "Escape" && notifPopoverOpen) {
+        notifPopoverOpen = false;
+        renderTopbarSlot();
+      }
+    });
     global.setInterval(() => flushAllSessions(false), FLUSH_INTERVAL_MS);
     global.addEventListener("pagehide", () => flushAllSessions(true));
     document.addEventListener("visibilitychange", () => {
@@ -902,6 +1156,9 @@
     const isMePage = /^\/me(\/|$)/.test(global.location.pathname || "");
     const hasAuthParam = /(?:^|[?&])auth_error=/.test(global.location.search || "");
     if (hit && fresh && !isMePage && !hasAuthParam) {
+      if (userState.authenticated && userState.favoriteVideos.size > 0) {
+        getFavoritesTranslationStatus().then(() => renderTopbarSlot()).catch(() => {});
+      }
       if (userState.primaryOshi) {
         loadOshiProfiles().then(() => {
           applyPrimaryOshiTheme();
@@ -923,6 +1180,7 @@
     toggleFavoriteChannel,
     isFavoriteVideo: (vid) => userState.authenticated && userState.favoriteVideos.has(vid),
     toggleFavoriteVideo,
+    getFavoritesTranslationStatus,
     makeBookmarkSvg,
     syncBookmarkButtons,
     showLoginPrompt,

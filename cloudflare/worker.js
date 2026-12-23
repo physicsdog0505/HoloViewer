@@ -1053,8 +1053,12 @@ export default {
   async fetch(request, env, ctx) {
     const url = new URL(request.url);
 
-    // -4. User Auth (/auth/*) and Watch History API (/api/user/*)
-    if (url.pathname.startsWith("/auth/") || url.pathname.startsWith("/api/user/")) {
+    // -4. User Auth (/auth/*), Watch History API (/api/user/*), and Internal Sync API (/api/internal/*)
+    if (
+      url.pathname.startsWith("/auth/") ||
+      url.pathname.startsWith("/api/user/") ||
+      url.pathname.startsWith("/api/internal/")
+    ) {
       const apiRes = await handleUserApiRoute(request, env, url);
       if (apiRes) return apiRes;
     }

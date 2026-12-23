@@ -65,3 +65,12 @@ CREATE TABLE IF NOT EXISTS favorites (
 
 CREATE INDEX IF NOT EXISTS idx_favorites_user_type
   ON favorites (user_id, target_type, created_at DESC);
+
+CREATE INDEX IF NOT EXISTS idx_favorites_type_target
+  ON favorites (target_type, target_id, created_at);
+
+CREATE TABLE IF NOT EXISTS system_kv (
+  key TEXT PRIMARY KEY,
+  value_json TEXT NOT NULL,
+  updated_at INTEGER NOT NULL
+);

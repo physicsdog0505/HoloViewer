@@ -13,6 +13,7 @@ function createMockD1() {
   const watchHistory = new Map();
   const watchDaily = new Map();
   const favorites = new Map();
+  const systemKv = new Map();
 
   function makeStmt(sql, params = []) {
     return {
@@ -104,15 +105,50 @@ function createMockD1() {
       return { results: rows };
     }
     if (s.startsWith("INSERT INTO favorites")) {
-      const [uid, type, tid, isPrimary, createdAt] = p;
+      const [uid, type, tid, isPrimary, metaJson, createdAt] = p;
       favorites.set(`${uid}:${type}:${tid}`, {
         user_id: uid,
         target_type: type,
         target_id: tid,
         is_primary: isPrimary,
-        created_at: createdAt,
+        meta_json: typeof metaJson === "string" ? metaJson : "{}",
+        created_at: typeof createdAt === "number" ? createdAt : metaJson,
       });
       return { results: [] };
+    }
+    if (s.startsWith("SELECT target_id AS video_id")) {
+      const byVid = new Map();
+      for (const f of favorites.values()) {
+        if (f.target_type !== "video") continue;
+        const prev = byVid.get(f.target_id);
+        if (prev) {
+          prev.fav_count += 1;
+          prev.first_favorited_at = Math.min(prev.first_favorited_at, f.created_at);
+          prev.latest_favorited_at = Math.max(prev.latest_favorited_at, f.created_at);
+          if (!prev.sample_meta_json && f.meta_json && f.meta_json !== "{}") prev.sample_meta_json = f.meta_json;
+        } else {
+          byVid.set(f.target_id, {
+            video_id: f.target_id,
+            fav_count: 1,
+            first_favorited_at: f.created_at,
+            latest_favorited_at: f.created_at,
+            sample_meta_json: f.meta_json && f.meta_json !== "{}" ? f.meta_json : "",
+          });
+        }
+      }
+      const rows = [...byVid.values()].sort(
+        (a, b) => b.fav_count - a.fav_count || a.first_favorited_at - b.first_favorited_at
+      );
+      return { results: rows };
+    }
+    if (s.startsWith("INSERT INTO system_kv")) {
+      const [k, v, u] = p;
+      systemKv.set(k, { key: k, value_json: v, updated_at: u });
+      return { results: [] };
+    }
+    if (s.startsWith("SELECT value_json, updated_at FROM system_kv")) {
+      const row = systemKv.get(p[0]);
+      return { results: row ? [row] : [] };
     }
     if (s.startsWith("DELETE FROM favorites")) {
       favorites.delete(`${p[0]}:${p[1]}:${p[2]}`);
@@ -268,6 +304,61 @@ async function runTests() {
   assert.equal(dash.channels[0].channel_id, "UC7fk0CB07ly8oSl0aqKkqFg");
   assert.equal(dash.channels[0].percentage, 75);
   assert.equal(dash.favorites.length, 1);
+
+  // 3b. Internal Favorites Export + Status Sync + Public Status Readback
+  const favVidReq = new Request("https://holodocchi.com/api/user/favorites", {
+    method: "POST",
+    headers: { cookie: cookieHeader, origin: "https://holodocchi.com", "content-type": "application/json" },
+    body: JSON.stringify({
+      target_type: "video",
+      target_id: "YD37OQtILAQ",
+      meta: { video_title: "Test Stream 1", channel_id: "UC7fk0CB07ly8oSl0aqKkqFg", channel_name: "百鬼あやめ" },
+    }),
+  });
+  assert.equal((await handleUserApiRoute(favVidReq, env, new URL(favVidReq.url))).status, 200);
+
+  const envWithInternal = { ...env, INTERNAL_SYNC_TOKEN: "test-internal-sync-secret-123456" };
+  const unauthPendingReq = new Request("https://holodocchi.com/api/internal/favorites-pending");
+  assert.equal((await handleUserApiRoute(unauthPendingReq, envWithInternal, new URL(unauthPendingReq.url))).status, 401);
+
+  const authPendingReq = new Request("https://holodocchi.com/api/internal/favorites-pending", {
+    headers: { authorization: "Bearer test-internal-sync-secret-123456" },
+  });
+  const pendingRes = await handleUserApiRoute(authPendingReq, envWithInternal, new URL(authPendingReq.url));
+  assert.equal(pendingRes.status, 200);
+  const pendingData = await pendingRes.json();
+  assert.equal(pendingData.ok, true);
+  assert.equal(pendingData.total, 1);
+  assert.equal(pendingData.items[0].video_id, "YD37OQtILAQ");
+  assert.equal(pendingData.items[0].fav_count, 1);
+
+  const postStatusReq = new Request("https://holodocchi.com/api/internal/favorites-status", {
+    method: "POST",
+    headers: {
+      authorization: "Bearer test-internal-sync-secret-123456",
+      "content-type": "application/json",
+    },
+    body: JSON.stringify({
+      updated_at: "2026-12-23T04:00:00Z",
+      queued: { YD37OQtILAQ: { position: 1, lane: "favorites" } },
+      unavailable: { aqz_KE_bpKQ: { reason: "no_captions", checked_at: "2026-12-23T04:00:00Z" } },
+      completed: { fanR5mMMtyM: 1798000000 },
+    }),
+  });
+  const postStatusRes = await handleUserApiRoute(postStatusReq, envWithInternal, new URL(postStatusReq.url));
+  assert.equal(postStatusRes.status, 200);
+  const postStatusData = await postStatusRes.json();
+  assert.equal(postStatusData.queued_count, 1);
+  assert.equal(postStatusData.unavailable_count, 1);
+  assert.equal(postStatusData.completed_count, 1);
+
+  const getStatusReq = new Request("https://holodocchi.com/api/user/favorites-status");
+  const getStatusRes = await handleUserApiRoute(getStatusReq, envWithInternal, new URL(getStatusReq.url));
+  assert.equal(getStatusRes.status, 200);
+  const getStatusData = await getStatusRes.json();
+  assert.equal(getStatusData.queued.YD37OQtILAQ.position, 1);
+  assert.equal(getStatusData.unavailable.aqz_KE_bpKQ.reason, "no_captions");
+  assert.equal(getStatusData.completed.fanR5mMMtyM, 1798000000);
 
   // 4. Static CSP & security hygiene check on all new frontend assets
   for (const rel of ["site/assets/user-system.js", "site/assets/me-dashboard.js"]) {

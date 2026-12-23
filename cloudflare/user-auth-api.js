@@ -865,6 +865,143 @@ async function handleFavorites(request, env, url) {
   return jsonResponse({ ok: true, favorited: true, target_type: targetType, target_id: targetId, is_primary: Boolean(isPrimary), meta: metaObj });
 }
 
+const FAVORITES_STATUS_KV_KEY = "favorites_translation_status";
+const MAX_FAVORITES_STATUS_BYTES = 512 * 1024;
+
+function isInternalAuthorized(request, env) {
+  const expected = String(env?.INTERNAL_SYNC_TOKEN || "").trim();
+  if (expected.length < 16) return false;
+  const authHeader = String(request.headers.get("authorization") || "");
+  if (!authHeader.startsWith("Bearer ")) return false;
+  const provided = authHeader.slice(7).trim();
+  if (provided.length !== expected.length) return false;
+  let diff = 0;
+  for (let i = 0; i < expected.length; i += 1) {
+    diff |= expected.charCodeAt(i) ^ provided.charCodeAt(i);
+  }
+  return diff === 0;
+}
+
+async function handleInternalFavoritesPending(request, env) {
+  if (!env?.USER_DB) return jsonResponse({ error: "db_not_configured" }, 503);
+  if (!isInternalAuthorized(request, env)) return jsonResponse({ error: "unauthorized" }, 401);
+
+  const res = await env.USER_DB.prepare(
+    `SELECT
+       target_id AS video_id,
+       COUNT(*) AS fav_count,
+       MIN(created_at) AS first_favorited_at,
+       MAX(created_at) AS latest_favorited_at,
+       MAX(CASE WHEN meta_json != '{}' THEN meta_json ELSE '' END) AS sample_meta_json
+     FROM favorites
+     WHERE target_type = 'video'
+     GROUP BY target_id
+     ORDER BY fav_count DESC, first_favorited_at ASC`
+  ).all();
+
+  const items = (res.results || []).map((row) => {
+    let meta = {};
+    try {
+      if (row.sample_meta_json) meta = JSON.parse(row.sample_meta_json);
+    } catch {
+      meta = {};
+    }
+    return {
+      video_id: row.video_id,
+      fav_count: Number(row.fav_count || 1),
+      first_favorited_at: Number(row.first_favorited_at || 0),
+      latest_favorited_at: Number(row.latest_favorited_at || 0),
+      meta: meta && typeof meta === "object" ? meta : {},
+    };
+  });
+
+  return jsonResponse({
+    ok: true,
+    total: items.length,
+    items,
+  });
+}
+
+async function handleInternalPostFavoritesStatus(request, env) {
+  if (!env?.USER_DB) return jsonResponse({ error: "db_not_configured" }, 503);
+  if (!isInternalAuthorized(request, env)) return jsonResponse({ error: "unauthorized" }, 401);
+
+  const body = await parseJsonBody(request);
+  if (!body || typeof body !== "object" || Array.isArray(body)) {
+    return jsonResponse({ error: "invalid_json" }, 400);
+  }
+
+  const now = Math.floor(Date.now() / 1000);
+  const sanitized = {
+    schema_version: 1,
+    updated_at: typeof body.updated_at === "string" && body.updated_at ? body.updated_at : new Date(now * 1000).toISOString(),
+    queued: body.queued && typeof body.queued === "object" && !Array.isArray(body.queued) ? body.queued : {},
+    unavailable:
+      body.unavailable && typeof body.unavailable === "object" && !Array.isArray(body.unavailable) ? body.unavailable : {},
+    completed: body.completed && typeof body.completed === "object" && !Array.isArray(body.completed) ? body.completed : {},
+  };
+
+  const serialized = JSON.stringify(sanitized);
+  if (serialized.length > MAX_FAVORITES_STATUS_BYTES) {
+    return jsonResponse({ error: "payload_too_large" }, 413);
+  }
+
+  await env.USER_DB.prepare(
+    `INSERT INTO system_kv (key, value_json, updated_at)
+     VALUES (?, ?, ?)
+     ON CONFLICT(key) DO UPDATE SET
+       value_json = excluded.value_json,
+       updated_at = excluded.updated_at`
+  )
+    .bind(FAVORITES_STATUS_KV_KEY, serialized, now)
+    .run();
+
+  return jsonResponse({
+    ok: true,
+    updated_at: sanitized.updated_at,
+    queued_count: Object.keys(sanitized.queued).length,
+    unavailable_count: Object.keys(sanitized.unavailable).length,
+    completed_count: Object.keys(sanitized.completed).length,
+  });
+}
+
+async function handleGetFavoritesStatus(env) {
+  const empty = {
+    ok: true,
+    schema_version: 1,
+    updated_at: null,
+    queued: {},
+    unavailable: {},
+    completed: {},
+  };
+  if (!env?.USER_DB) {
+    return jsonResponse(empty, 200, { "cache-control": "public, max-age=60" });
+  }
+  try {
+    const row = await env.USER_DB.prepare("SELECT value_json, updated_at FROM system_kv WHERE key = ?")
+      .bind(FAVORITES_STATUS_KV_KEY)
+      .first();
+    if (!row || !row.value_json) {
+      return jsonResponse(empty, 200, { "cache-control": "public, max-age=60" });
+    }
+    const parsed = JSON.parse(row.value_json);
+    return jsonResponse(
+      {
+        ok: true,
+        schema_version: 1,
+        updated_at: parsed.updated_at || null,
+        queued: parsed.queued && typeof parsed.queued === "object" ? parsed.queued : {},
+        unavailable: parsed.unavailable && typeof parsed.unavailable === "object" ? parsed.unavailable : {},
+        completed: parsed.completed && typeof parsed.completed === "object" ? parsed.completed : {},
+      },
+      200,
+      { "cache-control": "public, max-age=60" }
+    );
+  } catch {
+    return jsonResponse(empty, 200, { "cache-control": "public, max-age=30" });
+  }
+}
+
 export async function handleUserApiRoute(request, env, url) {
   const { pathname } = url;
   if (pathname === "/auth/google/start" && request.method === "GET") {
@@ -896,6 +1033,15 @@ export async function handleUserApiRoute(request, env, url) {
   }
   if (pathname === "/api/user/favorites" && (request.method === "POST" || request.method === "DELETE")) {
     return handleFavorites(request, env, url);
+  }
+  if (pathname === "/api/user/favorites-status" && request.method === "GET") {
+    return handleGetFavoritesStatus(env);
+  }
+  if (pathname === "/api/internal/favorites-pending" && request.method === "GET") {
+    return handleInternalFavoritesPending(request, env);
+  }
+  if (pathname === "/api/internal/favorites-status" && request.method === "POST") {
+    return handleInternalPostFavoritesStatus(request, env);
   }
   return null;
 }

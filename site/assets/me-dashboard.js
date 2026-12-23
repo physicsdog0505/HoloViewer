@@ -1530,6 +1530,80 @@
 
   let activeMeTab = "overview";
   const selectedSavedVideos = new Set();
+  let savedSubFilter = "all"; // all | ready | queued | pending | no_captions | unavailable
+  let liveSubtitleIdsCache = null; // Set<string>
+  let favTranslationStatusCache = null; // { queued, unavailable, completed }
+  let subtitleMetaLoading = false;
+
+  async function ensureSavedSubtitleMeta(onLoaded) {
+    if (liveSubtitleIdsCache && favTranslationStatusCache) return;
+    if (subtitleMetaLoading) return;
+    subtitleMetaLoading = true;
+    try {
+      const cfg = global.HOLOVIEWER_CONFIG && global.HOLOVIEWER_CONFIG.vodSubtitleAvailability;
+      const indexUrl = cfg && cfg.base && cfg.indexPath ? `${cfg.base}${cfg.indexPath}` : "";
+      const [idxRes, statusRes] = await Promise.all([
+        indexUrl ? fetch(indexUrl).then((r) => (r.ok ? r.json() : null)).catch(() => null) : Promise.resolve(null),
+        global.HoloUser && typeof global.HoloUser.getFavoritesTranslationStatus === "function"
+          ? global.HoloUser.getFavoritesTranslationStatus()
+          : fetch("/api/user/favorites-status", { credentials: "same-origin" }).then((r) => (r.ok ? r.json() : null)).catch(() => null),
+      ]);
+
+      const idSet = new Set();
+      if (idxRes) {
+        const rawList = Array.isArray(idxRes)
+          ? idxRes
+          : idxRes.video_ids || idxRes.videos || idxRes.items || (idxRes.by_video ? Object.keys(idxRes.by_video) : []);
+        for (const item of rawList || []) {
+          const vid = typeof item === "string" ? item : item && (item.video_id || item.id);
+          if (vid) idSet.add(String(vid));
+        }
+      }
+      liveSubtitleIdsCache = idSet;
+      favTranslationStatusCache = statusRes && typeof statusRes === "object"
+        ? {
+            queued: statusRes.queued && typeof statusRes.queued === "object" ? statusRes.queued : {},
+            unavailable: statusRes.unavailable && typeof statusRes.unavailable === "object" ? statusRes.unavailable : {},
+            completed: statusRes.completed && typeof statusRes.completed === "object" ? statusRes.completed : {},
+          }
+        : { queued: {}, unavailable: {}, completed: {} };
+      if (typeof onLoaded === "function") onLoaded();
+    } finally {
+      subtitleMetaLoading = false;
+    }
+  }
+
+  function resolveSavedSubtitleStatus(videoId) {
+    // Chinese subtitle ALWAYS takes precedence — even if previously marked no_captions!
+    if (
+      (liveSubtitleIdsCache && liveSubtitleIdsCache.has(videoId)) ||
+      (favTranslationStatusCache && favTranslationStatusCache.completed && favTranslationStatusCache.completed[videoId])
+    ) {
+      return { key: "ready", label: "中文字幕", title: "已有繁體中文字幕" };
+    }
+    const qInfo = favTranslationStatusCache && favTranslationStatusCache.queued && favTranslationStatusCache.queued[videoId];
+    if (qInfo) {
+      const pos = Number(qInfo.position || 0);
+      return {
+        key: "queued",
+        label: "翻譯排隊中",
+        title: pos > 0 ? `已排入翻譯佇列（第 ${pos} 順位）` : "已排入翻譯佇列",
+      };
+    }
+    const uInfo = favTranslationStatusCache && favTranslationStatusCache.unavailable && favTranslationStatusCache.unavailable[videoId];
+    if (uInfo) {
+      const reason = String(uInfo.reason || "no_captions");
+      if (reason === "no_captions") {
+        return { key: "no_captions", label: "無字幕檔", title: "此影片無公開字幕檔供翻譯" };
+      }
+      return {
+        key: "unavailable",
+        label: "無法翻譯",
+        title: reason === "members_only" ? "會員限定影片，無法自動翻譯" : "私人或已下架影片",
+      };
+    }
+    return { key: "pending", label: "待排程", title: "等待排程檢查字幕" };
+  }
 
   function setActiveMeTab(tabName, updateUrl) {
     const valid = new Set(["overview", "saved", "settings"]);
@@ -1606,12 +1680,26 @@
       badge.hidden = favVideos.length === 0;
     }
 
+    // Load live subtitle index + favorites queue status asynchronously on first render
+    if (!liveSubtitleIdsCache || !favTranslationStatusCache) {
+      ensureSavedSubtitleMeta(() => {
+        if (cachedCloudData) {
+          const stNow = global.HoloUser ? global.HoloUser.getState() : state;
+          const favsNow = Array.isArray(cachedCloudData.favorites)
+            ? cachedCloudData.favorites.filter((f) => f.target_type === "video")
+            : favVideos;
+          renderSavedVideosTab(favsNow, Array.isArray(cachedCloudData.recent) ? cachedCloudData.recent : recent, stNow);
+        }
+      });
+    }
+
     const recentByVid = new Map((recent || []).map((r) => [r.video_id, r]));
     const enriched = favVideos.map((fv) => {
       const r = recentByVid.get(fv.target_id);
       const m = fv.meta && typeof fv.meta === "object" ? fv.meta : {};
       const channelId = r?.channel_id || m.channel_id || "";
       const member = channelId ? memberById.get(channelId) : null;
+      const subStatus = resolveSavedSubtitleStatus(fv.target_id);
       return {
         video_id: fv.target_id,
         created_at: Number(fv.created_at || 0),
@@ -1623,8 +1711,45 @@
         watch_seconds: Number(r?.watch_seconds || 0),
         last_position: Number(r?.last_position || 0),
         watched: Boolean(r && Number(r.watch_seconds || 0) > 0),
+        subStatus,
       };
     });
+
+    // Render subtitle status quick-filter chips
+    const chipsWrap = $("meSavedSubChips");
+    if (chipsWrap) {
+      const counts = { all: enriched.length, ready: 0, queued: 0, pending: 0, no_captions: 0, unavailable: 0 };
+      for (const item of enriched) {
+        if (item.subStatus && Object.prototype.hasOwnProperty.call(counts, item.subStatus.key)) {
+          counts[item.subStatus.key] += 1;
+        }
+      }
+      const chipDefs = [
+        { key: "all", label: "全部" },
+        { key: "ready", label: "中文字幕" },
+        { key: "queued", label: "翻譯排隊中" },
+        { key: "pending", label: "待排程" },
+        { key: "no_captions", label: "無字幕檔" },
+      ];
+      if (counts.unavailable > 0) chipDefs.push({ key: "unavailable", label: "無法翻譯" });
+      if (savedSubFilter !== "all" && !counts[savedSubFilter]) savedSubFilter = "all";
+
+      chipsWrap.replaceChildren();
+      chipsWrap.hidden = enriched.length === 0;
+      for (const def of chipDefs) {
+        const btn = el("button", `me-sub-chip${savedSubFilter === def.key ? " active" : ""}`);
+        btn.type = "button";
+        btn.setAttribute("role", "tab");
+        btn.setAttribute("aria-selected", String(savedSubFilter === def.key));
+        btn.appendChild(document.createTextNode(def.label));
+        btn.appendChild(el("span", "me-sub-chip-count", String(counts[def.key] || 0)));
+        btn.addEventListener("click", () => {
+          savedSubFilter = def.key;
+          renderSavedVideosTab(favVideos, recent, state);
+        });
+        chipsWrap.appendChild(btn);
+      }
+    }
 
     // Sync channel filter options
     const chSelect = $("meSavedChannelFilter");
@@ -1663,6 +1788,7 @@
       if (chFilter && item.channel_id !== chFilter && item.channel_name !== chFilter) return false;
       if (statusFilter === "unwatched" && item.watched) return false;
       if (statusFilter === "watched" && !item.watched) return false;
+      if (savedSubFilter !== "all" && item.subStatus?.key !== savedSubFilter) return false;
       if (q) {
         const hay = `${item.video_title} ${item.channel_name} ${item.video_id}`.toLowerCase();
         if (!hay.includes(q)) return false;
@@ -1729,6 +1855,13 @@
       card.appendChild(thumbWrap);
 
       const body = el("div", "me-saved-body");
+      if (item.subStatus) {
+        const statusRow = el("div", "me-saved-sub-row");
+        const statusPill = el("span", `me-sub-badge is-${item.subStatus.key}`, item.subStatus.label);
+        statusPill.title = item.subStatus.title || item.subStatus.label;
+        statusRow.appendChild(statusPill);
+        body.appendChild(statusRow);
+      }
       const titleEl = el("div", "me-saved-title", item.video_title);
       body.appendChild(titleEl);
 

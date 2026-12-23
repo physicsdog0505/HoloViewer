@@ -1064,6 +1064,120 @@ html.dark .me-danger-btn {
   font-size: 12px;
 }
 
+/* Subtitle status quick-filter chips & card badges */
+.me-saved-sub-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 10px;
+}
+
+.me-sub-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 10px;
+  border-radius: 999px;
+  border: 1px solid rgba(128, 128, 128, 0.25);
+  background: transparent;
+  color: inherit;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.14s ease, border-color 0.14s ease, color 0.14s ease;
+}
+
+.me-sub-chip:hover {
+  background: rgba(128, 128, 128, 0.1);
+}
+
+.me-sub-chip.active {
+  background: var(--hv-oshi-accent, #2563eb);
+  border-color: var(--hv-oshi-accent, #2563eb);
+  color: #ffffff;
+}
+
+.me-sub-chip-count {
+  font-size: 11px;
+  opacity: 0.78;
+}
+
+.me-sub-chip.active .me-sub-chip-count {
+  opacity: 0.92;
+}
+
+.me-saved-sub-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.me-sub-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1.3;
+  letter-spacing: 0.01em;
+}
+
+.me-sub-badge.is-ready {
+  background: rgba(16, 185, 129, 0.16);
+  color: #047857;
+}
+
+.me-sub-badge.is-queued {
+  background: rgba(37, 99, 235, 0.15);
+  color: #1d4ed8;
+}
+
+.me-sub-badge.is-pending {
+  background: rgba(128, 128, 128, 0.14);
+  color: #52525b;
+}
+
+.me-sub-badge.is-no_captions {
+  background: rgba(245, 158, 11, 0.16);
+  color: #b45309;
+}
+
+.me-sub-badge.is-unavailable {
+  background: rgba(128, 128, 128, 0.16);
+  color: #71717a;
+}
+
+:root[data-theme="dark"] .me-sub-badge.is-ready,
+html.dark .me-sub-badge.is-ready {
+  background: rgba(16, 185, 129, 0.22);
+  color: #6ee7b7;
+}
+
+:root[data-theme="dark"] .me-sub-badge.is-queued,
+html.dark .me-sub-badge.is-queued {
+  background: rgba(59, 130, 246, 0.22);
+  color: #93c5fd;
+}
+
+:root[data-theme="dark"] .me-sub-badge.is-pending,
+html.dark .me-sub-badge.is-pending {
+  background: rgba(161, 161, 170, 0.18);
+  color: #d4d4d8;
+}
+
+:root[data-theme="dark"] .me-sub-badge.is-no_captions,
+html.dark .me-sub-badge.is-no_captions {
+  background: rgba(245, 158, 11, 0.22);
+  color: #fcd34d;
+}
+
+:root[data-theme="dark"] .me-sub-badge.is-unavailable,
+html.dark .me-sub-badge.is-unavailable {
+  background: rgba(161, 161, 170, 0.18);
+  color: #a1a1aa;
+}
+
 /* Sticky multi-select action bar for Saved Videos */
 .me-saved-select-bar {
   position: fixed;
