@@ -519,129 +519,25 @@
       return;
     }
 
-    const userBtn = el("button", "mz-auth-btn");
-    userBtn.type = "button";
-    userBtn.setAttribute("aria-expanded", String(uiState.authMenuOpen));
+    const userLink = el("a", "mz-auth-btn");
+    userLink.href = "/me/";
+    userLink.title = "個人觀看紀錄與設定";
     if (uState.user && uState.user.avatar) {
       const img = el("img", "mz-auth-avatar");
       img.src = uState.user.avatar;
       img.alt = "";
       img.referrerPolicy = "no-referrer";
-      userBtn.appendChild(img);
+      userLink.appendChild(img);
     } else {
-      userBtn.appendChild(
+      userLink.appendChild(
         svgIcon(
           [{ tag: "circle", cx: "10", cy: "7", r: "3.2", fill: "currentColor" }],
           "mz-auth-ico"
         )
       );
     }
-    userBtn.appendChild(el("span", "mz-auth-name", (uState.user && uState.user.name) || "User"));
-    userBtn.onclick = async (e) => {
-      e.stopPropagation();
-      uiState.authMenuOpen = !uiState.authMenuOpen;
-      if (uiState.authMenuOpen && !uiState.identitiesLoaded) {
-        await loadIdentities();
-      }
-      renderTopbarAuth();
-    };
-    host.appendChild(userBtn);
-
-    if (uiState.authMenuOpen) {
-      const menu = el("div", "mz-auth-menu");
-      menu.setAttribute("role", "menu");
-      menu.onclick = (e) => e.stopPropagation();
-
-      const head = el("div", "mz-auth-menu-head");
-      head.appendChild(el("div", "mz-auth-menu-title", (uState.user && uState.user.name) || "HoloDocchi User"));
-      const googleIdent = uiState.identities.find((i) => i.provider === "google");
-      const discordIdent = uiState.identities.find((i) => i.provider === "discord");
-      if (googleIdent) {
-        head.appendChild(
-          el("div", "mz-auth-menu-sub", `Google：${googleIdent.provider_username || "已連結"}`)
-        );
-      }
-      if (discordIdent) {
-        head.appendChild(
-          el("div", "mz-auth-menu-sub", T("plDiscordLinked", { name: discordIdent.provider_username || discordIdent.provider_user_id }))
-        );
-      }
-      menu.appendChild(head);
-
-      const myPlItem = el("button", "mz-auth-menu-item", T("tabPlaylists"));
-      myPlItem.type = "button";
-      myPlItem.onclick = () => {
-        uiState.authMenuOpen = false;
-        renderTopbarAuth();
-        openPlaylistsTab();
-      };
-      menu.appendChild(myPlItem);
-
-      const canUnlinkEither = Boolean(googleIdent && discordIdent);
-
-      if (uiState.googleConfigured !== false && !googleIdent) {
-        const linkGoogle = el("a", "mz-auth-menu-item", "綁定 Google 帳號");
-        linkGoogle.href = `/auth/google/start?mode=link&next=${encodeURIComponent(currentNextUrl())}`;
-        menu.appendChild(linkGoogle);
-      } else if (googleIdent && canUnlinkEither) {
-        const unlinkGoogleBtn = el("button", "mz-auth-menu-item", "解除 Google 綁定");
-        unlinkGoogleBtn.type = "button";
-        unlinkGoogleBtn.onclick = async () => {
-          const r = await apiFetch("/api/user/identities/google", { method: "DELETE" });
-          if (r.ok) {
-            await loadIdentities();
-            renderTopbarAuth();
-            notify("已解除 Google 綁定");
-          } else {
-            notify("無法解除唯一的登入方式");
-          }
-        };
-        menu.appendChild(unlinkGoogleBtn);
-      }
-
-      if (isDiscordEnabled()) {
-        if (!discordIdent) {
-          const linkDiscord = el("a", "mz-auth-menu-item is-discord", T("plLinkDiscord"));
-          linkDiscord.href = `/auth/discord/start?mode=link&next=${encodeURIComponent(currentNextUrl())}`;
-          menu.appendChild(linkDiscord);
-        } else if (canUnlinkEither) {
-          const unlinkBtn = el("button", "mz-auth-menu-item", T("plUnlinkDiscord"));
-          unlinkBtn.type = "button";
-          unlinkBtn.onclick = async () => {
-            const r = await apiFetch("/api/user/identities/discord", { method: "DELETE" });
-            if (r.ok) {
-              await loadIdentities();
-              renderTopbarAuth();
-              notify("已解除 Discord 綁定");
-            } else {
-              notify("無法解除唯一的登入方式");
-            }
-          };
-          menu.appendChild(unlinkBtn);
-        }
-      }
-
-      const meLink = el("a", "mz-auth-menu-item", "個人觀看紀錄與設定 (/me)");
-      meLink.href = "/me/";
-      menu.appendChild(meLink);
-
-      const logoutBtn = el("button", "mz-auth-menu-item is-danger", "登出");
-      logoutBtn.type = "button";
-      logoutBtn.onclick = async () => {
-        uiState.authMenuOpen = false;
-        if (root.HoloUser && typeof root.HoloUser.logout === "function") {
-          await root.HoloUser.logout();
-        }
-        uiState.myPlaylists = [];
-        uiState.playlistsLoaded = false;
-        uiState.editingPlaylist = null;
-        renderTopbarAuth();
-        renderPlaylistsPanel();
-      };
-      menu.appendChild(logoutBtn);
-
-      host.appendChild(menu);
-    }
+    userLink.appendChild(el("span", "mz-auth-name", (uState.user && uState.user.name) || "User"));
+    host.appendChild(userLink);
   }
 
   function openLoginModal(customReason) {
