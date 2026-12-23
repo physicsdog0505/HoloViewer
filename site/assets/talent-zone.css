@@ -246,7 +246,7 @@ html[data-theme="dark"] [data-talent="roboco"] .tz-hero-pattern {
   opacity: 0.14;
 }
 
-/* Floating Cyber Holo-Sparks — Roboco's ambient particle counterpart to Ayame's sakura */
+/* Drifting Inverted Triangles (▽) — subtle Roboco & hololive geometric prism motif */
 .tz-cyber-layer {
   position: absolute;
   inset: 0;
@@ -257,74 +257,55 @@ html[data-theme="dark"] [data-talent="roboco"] .tz-hero-pattern {
 
 .tz-spark {
   position: absolute;
-  top: -18px;
+  top: -16px;
   width: 9px;
-  height: 9px;
-  border-radius: 2px;
-  background: linear-gradient(135deg, #ffd1e6 0%, #e86ca0 100%);
-  box-shadow: 0 0 10px rgba(232, 108, 160, 0.62);
+  height: 8px;
+  background: linear-gradient(180deg, rgba(235, 148, 186, 0.72) 0%, rgba(196, 77, 126, 0.58) 100%);
+  clip-path: polygon(0% 0%, 100% 0%, 50% 100%);
   opacity: 0;
-  transform: rotate(45deg);
-  animation: tz-cyber-fall 10.5s linear infinite;
+  animation: tz-cyber-fall 11.5s linear infinite;
 }
 
 .tz-spark.is-cyan {
-  background: linear-gradient(135deg, #d6f4ff 0%, #6f9eff 100%);
-  box-shadow: 0 0 10px rgba(111, 158, 255, 0.65);
+  background: linear-gradient(180deg, rgba(168, 198, 255, 0.72) 0%, rgba(111, 134, 230, 0.52) 100%);
 }
 
+/* Delicate hollow inverted triangle outline variant */
 .tz-spark.is-plus {
-  width: 12px;
-  height: 12px;
-  border-radius: 0;
-  background: transparent;
-  box-shadow: none;
-  transform: rotate(0deg);
+  width: 10px;
+  height: 9px;
+  clip-path: none;
+  background: center / contain no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 11'%3E%3Cpolygon points='1,1 11,1 6,10' fill='none' stroke='%23d87da5' stroke-opacity='0.72' stroke-width='1.35' stroke-linejoin='round'/%3E%3C/svg%3E");
 }
 
-.tz-spark.is-plus::before,
-.tz-spark.is-plus::after {
-  content: "";
-  position: absolute;
-  left: 50%;
-  top: 50%;
-  transform: translate(-50%, -50%);
-  background: linear-gradient(135deg, #ffb8d9 0%, #86a4ff 100%);
-  border-radius: 999px;
-  box-shadow: 0 0 8px rgba(196, 77, 126, 0.55);
-}
-
-.tz-spark.is-plus::before { width: 12px; height: 2px; }
-.tz-spark.is-plus::after  { width: 2px; height: 12px; }
-
-.tz-spark.s1  { left: 7%;  width: 8px;  height: 8px;  animation-duration: 9.6s;  animation-delay: -2.0s; }
-.tz-spark.s2  { left: 17%; animation-duration: 11.4s; animation-delay: -5.2s; }
-.tz-spark.s3  { left: 28%; width: 7px;  height: 7px;  animation-duration: 8.8s;  animation-delay: -0.8s; }
-.tz-spark.s4  { left: 39%; width: 10px; height: 10px; animation-duration: 12.0s; animation-delay: -7.1s; }
-.tz-spark.s5  { left: 49%; animation-duration: 10.6s; animation-delay: -3.4s; }
-.tz-spark.s6  { left: 60%; width: 7px;  height: 7px;  animation-duration: 9.2s;  animation-delay: -1.5s; }
-.tz-spark.s7  { left: 71%; width: 9px;  height: 9px;  animation-duration: 11.0s; animation-delay: -6.0s; }
-.tz-spark.s8  { left: 82%; animation-duration: 12.6s; animation-delay: -2.8s; }
-.tz-spark.s9  { left: 91%; width: 7px;  height: 7px;  animation-duration: 9.8s;  animation-delay: -4.6s; }
-.tz-spark.s10 { left: 34%; width: 7px;  height: 7px;  animation-duration: 12.2s; animation-delay: -8.2s; }
+.tz-spark.s1  { left: 8%;  width: 8px;  height: 7px; animation-duration: 10.6s; animation-delay: -2.0s; }
+.tz-spark.s2  { left: 18%; width: 10px; height: 9px; animation-duration: 12.8s; animation-delay: -5.4s; }
+.tz-spark.s3  { left: 29%; width: 7px;  height: 6px; animation-duration: 9.8s;  animation-delay: -0.9s; }
+.tz-spark.s4  { left: 40%; width: 9px;  height: 8px; animation-duration: 13.2s; animation-delay: -7.2s; }
+.tz-spark.s5  { left: 50%; width: 10px; height: 9px; animation-duration: 11.4s; animation-delay: -3.6s; }
+.tz-spark.s6  { left: 61%; width: 7px;  height: 6px; animation-duration: 10.2s; animation-delay: -1.6s; }
+.tz-spark.s7  { left: 72%; width: 8px;  height: 7px; animation-duration: 12.0s; animation-delay: -6.1s; }
+.tz-spark.s8  { left: 83%; width: 10px; height: 9px; animation-duration: 13.6s; animation-delay: -2.9s; }
+.tz-spark.s9  { left: 91%; width: 7px;  height: 6px; animation-duration: 10.8s; animation-delay: -4.8s; }
+.tz-spark.s10 { left: 35%; width: 7px;  height: 6px; animation-duration: 12.6s; animation-delay: -8.5s; }
 
 @keyframes tz-cyber-fall {
   0% {
-    transform: translate3d(0, -10px, 0) rotate(0deg) scale(0.75);
+    transform: translate3d(0, -10px, 0) rotate(-6deg) scale(0.85);
     opacity: 0;
   }
-  12% {
-    opacity: 0.82;
+  14% {
+    opacity: 0.48;
   }
   52% {
-    transform: translate3d(18px, 210px, 0) rotate(90deg) scale(1);
-    opacity: 0.68;
+    transform: translate3d(16px, 210px, 0) rotate(12deg) scale(1);
+    opacity: 0.42;
   }
   86% {
-    opacity: 0.32;
+    opacity: 0.18;
   }
   100% {
-    transform: translate3d(-14px, 420px, 0) rotate(180deg) scale(0.65);
+    transform: translate3d(-12px, 420px, 0) rotate(-10deg) scale(0.8);
     opacity: 0;
   }
 }
