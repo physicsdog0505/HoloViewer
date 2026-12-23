@@ -661,12 +661,17 @@
     }
     fVis.appendChild(selVis);
 
-    const fDiscord = el("div", "mz-pl-field");
-    fDiscord.appendChild(el("label", "", "Discord 語音聊天室連結（選填，或開台後開啟網頁麥克風）"));
-    const inDiscordUrl = el("input", "mz-pl-input");
-    inDiscordUrl.type = "url";
-    inDiscordUrl.placeholder = "https://discord.gg/...（選填）";
-    fDiscord.appendChild(inDiscordUrl);
+    const voiceEnabled = Boolean(root.HoloMusicVoice);
+    let fDiscord = null;
+    let inDiscordUrl = null;
+    if (voiceEnabled) {
+      fDiscord = el("div", "mz-pl-field");
+      fDiscord.appendChild(el("label", "", "Discord 語音聊天室連結（選填，或開台後開啟網頁麥克風）"));
+      inDiscordUrl = el("input", "mz-pl-input");
+      inDiscordUrl.type = "url";
+      inDiscordUrl.placeholder = "https://discord.gg/...（選填）";
+      fDiscord.appendChild(inDiscordUrl);
+    }
 
     card.appendChild(el("p", "mz-trim-hint", T("radioComplianceNote")));
 
@@ -686,8 +691,8 @@
           title,
           mode: selMode.value,
           visibility: selVis.value,
-          voice_source: inDiscordUrl.value.trim() ? "discord" : "none",
-          voice_config: inDiscordUrl.value.trim() ? { discord_invite_url: inDiscordUrl.value.trim() } : {},
+          voice_source: inDiscordUrl && inDiscordUrl.value.trim() ? "discord" : "none",
+          voice_config: inDiscordUrl && inDiscordUrl.value.trim() ? { discord_invite_url: inDiscordUrl.value.trim() } : {},
           upgrade_playlist_visibility: true,
         },
       });
@@ -701,7 +706,9 @@
       }
     };
 
-    card.append(fPl, fTitle, fMode, fVis, fDiscord, launchBtn);
+    card.append(fPl, fTitle, fMode, fVis);
+    if (fDiscord) card.appendChild(fDiscord);
+    card.appendChild(launchBtn);
     backdrop.appendChild(card);
     backdrop.hidden = false;
   }
