@@ -681,7 +681,17 @@
   }
 
   function flushAllSessions(useBeacon) {
-    for (const session of activeSessions.values()) {
+    for (const [sourceWin, session] of Array.from(activeSessions.entries())) {
+      if (session.iframe && !session.iframe.isConnected) {
+        if (session.playingSince) {
+          const elapsed = Math.round((Date.now() - session.playingSince) / 1000);
+          if (elapsed > 0 && elapsed <= 1800) session.pendingSec += elapsed;
+          session.playingSince = null;
+        }
+        flushSession(session, useBeacon);
+        activeSessions.delete(sourceWin);
+        continue;
+      }
       flushSession(session, useBeacon);
     }
   }
@@ -703,7 +713,7 @@
         if (iframe.contentWindow === event.source) {
           const vid = extractVideoIdFromIframe(iframe);
           if (vid) {
-            session = { videoId: vid, playingSince: null, lastPosition: 0, pendingSec: 0 };
+            session = { videoId: vid, iframe, playingSince: null, lastPosition: 0, pendingSec: 0 };
             activeSessions.set(event.source, session);
           }
           break;
@@ -713,6 +723,22 @@
     if (!session) return;
 
     if (data.event === "infoDelivery" && data.info && typeof data.info === "object") {
+      const deliveredVid = data.info.videoData && typeof data.info.videoData.video_id === "string"
+        ? data.info.videoData.video_id.trim()
+        : "";
+      if (VIDEO_ID_RE.test(deliveredVid) && deliveredVid !== session.videoId) {
+        const wasPlaying = Boolean(session.playingSince);
+        if (session.playingSince) {
+          const elapsed = Math.round((Date.now() - session.playingSince) / 1000);
+          if (elapsed > 0 && elapsed <= 1800) session.pendingSec += elapsed;
+          session.playingSince = null;
+        }
+        flushSession(session, false);
+        session.videoId = deliveredVid;
+        session.lastPosition = 0;
+        session.pendingSec = 0;
+        if (wasPlaying) session.playingSince = Date.now();
+      }
       if (typeof data.info.currentTime === "number" && Number.isFinite(data.info.currentTime)) {
         session.lastPosition = data.info.currentTime;
       }
