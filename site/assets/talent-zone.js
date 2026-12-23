@@ -2268,9 +2268,41 @@
     }
   }
 
+  function setupTabsScrollHint() {
+    if (!els.tabs || els.tabs.parentElement.classList.contains("tz-tabs-wrap")) return;
+    const wrap = document.createElement("div");
+    wrap.className = "tz-tabs-wrap";
+    els.tabs.parentNode.insertBefore(wrap, els.tabs);
+    wrap.appendChild(els.tabs);
+
+    const hintBtn = document.createElement("button");
+    hintBtn.type = "button";
+    hintBtn.className = "tz-tabs-scroll-hint";
+    hintBtn.setAttribute("aria-label", "查看更多分頁");
+    hintBtn.textContent = "›";
+    hintBtn.hidden = true;
+    wrap.appendChild(hintBtn);
+
+    const syncHint = () => {
+      const hasOverflow = els.tabs.scrollWidth > els.tabs.clientWidth + 8;
+      const atEnd = els.tabs.scrollLeft + els.tabs.clientWidth >= els.tabs.scrollWidth - 8;
+      hintBtn.hidden = !hasOverflow || atEnd;
+      wrap.classList.toggle("is-at-end", !hasOverflow || atEnd);
+    };
+
+    hintBtn.addEventListener("click", () => {
+      els.tabs.scrollBy({ left: 220, behavior: "smooth" });
+    });
+    els.tabs.addEventListener("scroll", syncHint, { passive: true });
+    window.addEventListener("resize", syncHint, { passive: true });
+    requestAnimationFrame(syncHint);
+    window.setTimeout(syncHint, 400);
+  }
+
   async function init() {
     readUrlState();
     bindEvents();
+    setupTabsScrollHint();
     try {
       const res = await fetch(indexUrl, { cache: "no-cache" });
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
