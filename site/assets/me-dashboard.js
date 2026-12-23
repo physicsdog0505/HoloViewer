@@ -1484,6 +1484,58 @@
 
   let pendingAuthErrorMsg = consumeAuthErrorParam();
 
+  let displayNameBound = false;
+  function initDisplayNameSetting(fresh) {
+    const inp = $("meDisplayNameInput");
+    const btn = $("meDisplayNameSaveBtn");
+    const statusEl = $("meDisplayNameStatus");
+    if (!inp || !btn) return;
+    const saved =
+      fresh && fresh.user && fresh.user.settings && typeof fresh.user.settings.display_name === "string"
+        ? fresh.user.settings.display_name
+        : "";
+    inp.value = saved;
+    if (displayNameBound) return;
+    displayNameBound = true;
+
+    const doSave = async () => {
+      const nextVal = inp.value.trim().slice(0, 30);
+      btn.disabled = true;
+      if (statusEl) statusEl.textContent = "儲存中…";
+      try {
+        const res = await fetch("/api/user/settings", {
+          method: "PATCH",
+          credentials: "same-origin",
+          headers: { "content-type": "application/json" },
+          body: JSON.stringify({ settings: { display_name: nextVal } }),
+        });
+        if (res.ok) {
+          if (statusEl) {
+            statusEl.textContent = nextVal ? `已儲存暱稱「${nextVal}」` : "已清空，將使用預設名稱";
+          }
+          if (global.HoloUser && typeof global.HoloUser.refreshUser === "function") {
+            global.HoloUser.refreshUser().catch(() => {});
+          }
+        } else if (statusEl) {
+          statusEl.textContent = "儲存失敗，請稍後再試";
+        }
+      } catch {
+        if (statusEl) statusEl.textContent = "網路錯誤，請稍後再試";
+      } finally {
+        btn.disabled = false;
+      }
+    };
+
+    btn.addEventListener("click", doSave);
+    inp.addEventListener("keydown", (ev) => {
+      if (ev.isComposing || ev.keyCode === 229) return;
+      if (ev.key === "Enter") {
+        ev.preventDefault();
+        doSave();
+      }
+    });
+  }
+
   async function loadAndRenderIdentities() {
     const listEl = $("meIdentitiesList");
     const statusEl = $("meIdentityStatus");
@@ -1626,6 +1678,7 @@
     if (loginGate) loginGate.hidden = true;
     if (authedContent) authedContent.hidden = false;
     renderHeaderAndSettings(fresh);
+    initDisplayNameSetting(fresh);
     loadAndRenderIdentities();
 
     try {

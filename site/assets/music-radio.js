@@ -320,6 +320,8 @@
     chatMessages: [],
     chatUnread: 0,
     chatTabOpen: false,
+    chatDisplayName: "",
+    chatEditingName: false,
   };
 
   function estimatedServerNowMs() {
@@ -905,9 +907,14 @@
     }
 
     if (msg.type === "hello" || msg.type === "sync_state") {
-      if (msg.type === "hello" && Array.isArray(msg.chat_history)) {
-        radioState.chatMessages = msg.chat_history.slice(-50);
-        renderRadioChatPanel(true);
+      if (msg.type === "hello") {
+        if (typeof msg.chat_name === "string" && msg.chat_name) {
+          radioState.chatDisplayName = msg.chat_name;
+        }
+        if (Array.isArray(msg.chat_history)) {
+          radioState.chatMessages = msg.chat_history.slice(-50);
+          renderRadioChatPanel(true);
+        }
       }
       if (msg.playlist_changed && radioState.activeRoom) {
         // Reload room playlist items when DJ hot-swapped playlist
@@ -962,6 +969,13 @@
     if (msg.type === "chat_deleted" && msg.id) {
       radioState.chatMessages = radioState.chatMessages.filter((m) => m.id !== msg.id);
       if (radioState.chatTabOpen) renderRadioChatPanel(false);
+      return;
+    }
+
+    if (msg.type === "chat_name_updated" && typeof msg.name === "string") {
+      radioState.chatDisplayName = msg.name;
+      radioState.chatEditingName = false;
+      renderRadioChatIdentityBar();
       return;
     }
 
@@ -1414,6 +1428,98 @@
     }
   }
 
+  function renderRadioChatIdentityBar() {
+    const idBar = $("mzRadioChatIdentityBar");
+    if (!idBar) return;
+    idBar.replaceChildren();
+    if (!isAuthenticated()) {
+      idBar.hidden = true;
+      return;
+    }
+    idBar.hidden = false;
+
+    const uState = root.HoloUser ? root.HoloUser.getState() : null;
+    const savedCustom =
+      uState && uState.user && uState.user.settings && uState.user.settings.display_name
+        ? String(uState.user.settings.display_name).trim()
+        : "";
+    const curName =
+      radioState.chatDisplayName ||
+      savedCustom ||
+      (uState && uState.user && uState.user.name) ||
+      "聽眾";
+
+    if (!radioState.chatEditingName) {
+      const label = el("span", "mz-radio-chat-id-label", `以「${curName}」發言`);
+      const editBtn = el("button", "mz-radio-chat-id-btn", "改暱稱");
+      editBtn.type = "button";
+      editBtn.onclick = () => {
+        radioState.chatEditingName = true;
+        renderRadioChatIdentityBar();
+        const inp = idBar.querySelector("input");
+        if (inp) {
+          inp.focus();
+          inp.select();
+        }
+      };
+      idBar.append(label, editBtn);
+      return;
+    }
+
+    const inp = el("input", "mz-radio-chat-id-input");
+    inp.type = "text";
+    inp.maxLength = 30;
+    inp.value = curName;
+    inp.placeholder = "輸入聊天室暱稱（留空用預設）";
+
+    const saveBtn = el("button", "mz-radio-chat-id-btn is-save", "儲存");
+    saveBtn.type = "button";
+    const cancelBtn = el("button", "mz-radio-chat-id-btn", "取消");
+    cancelBtn.type = "button";
+    cancelBtn.onclick = () => {
+      radioState.chatEditingName = false;
+      renderRadioChatIdentityBar();
+    };
+
+    const doSaveName = async () => {
+      const nextVal = inp.value.trim().slice(0, 30);
+      saveBtn.disabled = true;
+      const res = await apiFetch("/api/user/settings", {
+        method: "PATCH",
+        json: { settings: { display_name: nextVal } },
+      });
+      if (res.ok) {
+        const effective =
+          nextVal || (uState && uState.user && uState.user.name) || "聽眾";
+        radioState.chatDisplayName = effective;
+        radioState.chatEditingName = false;
+        sendWsJson({ type: "chat_set_name", name: effective });
+        if (root.HoloUser && typeof root.HoloUser.refreshUser === "function") {
+          root.HoloUser.refreshUser().catch(() => {});
+        }
+        renderRadioChatIdentityBar();
+        notify(nextVal ? `暱稱已更新為「${nextVal}」` : "已恢復預設名稱");
+      } else {
+        saveBtn.disabled = false;
+        notify("暱稱儲存失敗，請稍後再試");
+      }
+    };
+
+    saveBtn.onclick = doSaveName;
+    inp.addEventListener("keydown", (ev) => {
+      if (ev.isComposing || ev.keyCode === 229) return;
+      if (ev.key === "Enter") {
+        ev.preventDefault();
+        doSaveName();
+      } else if (ev.key === "Escape") {
+        radioState.chatEditingName = false;
+        renderRadioChatIdentityBar();
+      }
+    });
+
+    idBar.append(inp, saveBtn, cancelBtn);
+  }
+
   function renderRadioChatPanel(forceScrollBottom) {
     const panel = $("mzRadioChatPanel");
     if (!panel || !radioState.activeRoom) return;
@@ -1425,13 +1531,16 @@
       prevList.scrollHeight - prevList.scrollTop - prevList.clientHeight < 64;
 
     let listEl = prevList;
+    let idBarEl = $("mzRadioChatIdentityBar");
     let composeEl = panel.querySelector(".mz-radio-chat-compose");
 
-    if (!listEl || !composeEl) {
+    if (!listEl || !composeEl || !idBarEl) {
       panel.replaceChildren();
       listEl = el("div", "mz-radio-chat-list");
+      idBarEl = el("div", "mz-radio-chat-id-bar");
+      idBarEl.id = "mzRadioChatIdentityBar";
       composeEl = el("div", "mz-radio-chat-compose");
-      panel.append(listEl, composeEl);
+      panel.append(listEl, idBarEl, composeEl);
     }
 
     // Render message list
@@ -1484,6 +1593,8 @@
     if (wasNearBottom) {
       listEl.scrollTop = listEl.scrollHeight;
     }
+
+    renderRadioChatIdentityBar();
 
     // Render composer once per auth state
     const authMode = isAuthenticated() ? "auth" : "guest";

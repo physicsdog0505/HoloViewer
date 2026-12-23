@@ -649,6 +649,61 @@
   color: #dc2626;
 }
 
+.mz-radio-chat-id-bar {
+  padding: 5px 12px;
+  border-top: 1px solid var(--line);
+  background: var(--surface-2);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  font-size: 11.5px;
+  color: var(--muted);
+}
+.mz-radio-chat-id-bar[hidden] {
+  display: none !important;
+}
+.mz-radio-chat-id-label {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.mz-radio-chat-id-input {
+  flex: 1 1 auto;
+  min-width: 0;
+  height: 26px;
+  padding: 0 9px;
+  border-radius: 7px;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--text);
+  font-size: 12px;
+  outline: none;
+}
+.mz-radio-chat-id-input:focus {
+  border-color: var(--brand);
+}
+.mz-radio-chat-id-btn {
+  padding: 2px 8px;
+  border-radius: 6px;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--text);
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+.mz-radio-chat-id-btn:hover {
+  border-color: var(--brand);
+  color: var(--brand);
+}
+.mz-radio-chat-id-btn.is-save {
+  background: var(--brand);
+  border-color: var(--brand);
+  color: #fff;
+}
+
 .mz-radio-chat-compose {
   padding: 10px 12px;
   border-top: 1px solid var(--line);

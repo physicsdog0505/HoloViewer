@@ -1018,6 +1018,7 @@ async function handleRadioWebSocketUpgrade(request, env, url, roomId, helpers) {
       const uRow = await env.USER_DB.prepare(
         `SELECT u.name,
                 u.avatar,
+                u.settings_json,
                 (SELECT ui.provider_username FROM user_identities ui WHERE ui.user_id = u.id AND ui.provider = 'discord' LIMIT 1) AS dc_name
          FROM users u
          WHERE u.id = ?`
@@ -1025,7 +1026,9 @@ async function handleRadioWebSocketUpgrade(request, env, url, roomId, helpers) {
         .bind(sessionUserId)
         .first();
       if (uRow) {
-        displayName = cleanLine(uRow.dc_name || uRow.name || "", 40);
+        const uSettings = parseJsonSafe(uRow.settings_json, {});
+        const customName = cleanLine(uSettings.display_name || "", 30);
+        displayName = customName || cleanLine(uRow.dc_name || uRow.name || "", 40);
         const rawAv = String(uRow.avatar || "").trim();
         if (rawAv.startsWith("https://") && rawAv.length <= 300) {
           displayAvatar = rawAv;
@@ -1405,6 +1408,7 @@ export class MusicRadioRoomDO {
         peer_id: peerId,
         listener_count: count,
         snapshot,
+        chat_name: userName || (role === "host" ? "台主" : "聽眾"),
         chat_history: this.chatHistory,
         voice_status: {
           voice_source: roomVoiceSource,
@@ -1523,6 +1527,26 @@ export class MusicRadioRoomDO {
       this.broadcastJson({
         type: "chat_message",
         message: chatMsg,
+        server_now_ms: nowMs,
+      });
+      return;
+    }
+
+    if (msg.type === "chat_set_name") {
+      if (!meta.userId) return;
+      const nextName = cleanLine(msg.name || "", 30);
+      const updatedMeta = {
+        ...meta,
+        userName: nextName || meta.userName || (meta.role === "host" ? "台主" : "聽眾"),
+      };
+      if (typeof ws.serializeAttachment === "function") {
+        ws.serializeAttachment(updatedMeta);
+      } else {
+        ws.__meta = updatedMeta;
+      }
+      this.sendToSocket(ws, {
+        type: "chat_name_updated",
+        name: updatedMeta.userName,
         server_now_ms: nowMs,
       });
       return;

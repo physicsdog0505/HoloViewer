@@ -537,7 +537,25 @@ async function handlePatchSettings(request, env, url) {
   const pauseHist = typeof body.pause_history === "boolean" ? (body.pause_history ? 1 : 0) : current.pause_history;
   let nextSettings = current.settings_json || "{}";
   if (body.settings && typeof body.settings === "object" && !Array.isArray(body.settings)) {
-    const serialized = JSON.stringify(body.settings);
+    let baseObj = {};
+    try {
+      const parsedCur = JSON.parse(current.settings_json || "{}");
+      if (parsedCur && typeof parsedCur === "object" && !Array.isArray(parsedCur)) {
+        baseObj = parsedCur;
+      }
+    } catch {
+      baseObj = {};
+    }
+    const merged = { ...baseObj, ...body.settings };
+    if ("display_name" in body.settings) {
+      const cleaned = String(body.settings.display_name || "")
+        .replace(/[\r\n\t]+/g, " ")
+        .trim()
+        .slice(0, 30);
+      if (cleaned) merged.display_name = cleaned;
+      else delete merged.display_name;
+    }
+    const serialized = JSON.stringify(merged);
     if (serialized.length <= 4096) nextSettings = serialized;
   }
 
