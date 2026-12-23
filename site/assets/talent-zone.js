@@ -2204,8 +2204,8 @@
         pre.src = s.src;
       });
 
-      const HOLD_MS = 20000;
-      const FADE_MS = 2600;
+      const HOLD_MS = 9000;
+      const FADE_MS = 2200;
       let idx = 0;
       let showingA = true;
       let timerId = null;
