@@ -974,7 +974,7 @@ def build_talent_index(
         if compact_w:
             vod_entry["w"] = compact_w
 
-        if len(recent_streams) < 4:
+        if len(recent_streams) < 4 and (dur_sec > 0 or r["actual_start"] or has_sub):
             recent_streams.append(vod_entry)
 
         if only_subtitled_vods and not has_sub:

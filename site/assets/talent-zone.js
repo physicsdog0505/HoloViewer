@@ -826,15 +826,21 @@
       // Non-blocking
     }
 
-    // 3. Merge with static recent_streams & refresh subtitle availability
+    // 3. Merge with static recent_streams & refresh subtitle availability (exclude active live/upcoming!)
+    const activeIds = new Set([
+      ...(state.liveStreams || []).map((r) => r.video_id),
+      ...(state.upcomingStreams || []).map((r) => r.video_id),
+    ]);
     const staticRecent = Array.isArray(state.data.recent_streams) ? state.data.recent_streams : state.data.vods.slice(0, 4);
     const merged = new Map();
     staticRecent.forEach((v) => {
+      if (activeIds.has(v.id)) return;
       const copy = { ...v, _sortTs: Date.parse(v.date || "") || 0 };
       if (subIds.size && subIds.has(v.id)) copy.has_zh_sub = true;
       merged.set(v.id, copy);
     });
     endedCandidates.forEach((liveItem, vid) => {
+      if (activeIds.has(vid)) return;
       const existing = merged.get(vid) || state.vodById.get(vid);
       if (existing) {
         const updated = {
