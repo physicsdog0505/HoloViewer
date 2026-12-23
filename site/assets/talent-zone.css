@@ -602,8 +602,8 @@ html[data-theme="dark"] .tz-title-main {
   gap: 10px 14px;
   padding: 10px 0 12px;
   margin-bottom: 16px;
-  background: color-mix(in srgb, var(--bg) 92%, transparent);
-  backdrop-filter: blur(12px);
+  background: var(--bg);
+  border-bottom: 1px solid color-mix(in srgb, var(--tz-card-border) 55%, transparent);
 }
 
 .tz-subbar .tz-tabs {
@@ -2389,7 +2389,7 @@ html[data-theme="dark"] .tz-art-switcher {
 @media (max-width: 720px) {
   .tz-visits-grid {
     grid-template-columns: minmax(0, 1fr);
-    padding-bottom: 84px;
+    padding-bottom: 12px;
   }
   .tz-visit-card {
     padding: 11px 12px;
@@ -2562,4 +2562,109 @@ html[data-theme="dark"] .tz-voice-badge.is-situation {
   font-size: 12px;
   line-height: 1.45;
   color: var(--muted);
+}
+
+/* ==========================================================================
+   Unified Mobile & Dark-Mode Visual Polish (Ayame, Roboco & all future zones)
+   ========================================================================== */
+html[data-theme="dark"] .tz-hero .tz-eyebrow {
+  color: #ffd6e6;
+}
+
+html[data-theme="dark"] .tz-hero .tz-title-main {
+  background: linear-gradient(110deg, #ffffff 0%, #fff2f7 68%, #ffd4e5 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+html[data-theme="dark"] .tz-hero .tz-title-sub {
+  color: #e9dfe6;
+}
+
+html[data-theme="dark"] .tz-hero .tz-tagline {
+  color: #e6dde4;
+}
+
+html[data-theme="dark"] .tz-hero .tz-social-card {
+  background: rgba(255, 255, 255, 0.07);
+  border-color: rgba(255, 255, 255, 0.14);
+}
+
+html[data-theme="dark"] .tz-hero .tz-stats {
+  background: rgba(255, 255, 255, 0.06);
+  border-color: rgba(255, 255, 255, 0.12);
+}
+
+@media (max-width: 760px) {
+  .tz-shell {
+    padding: 12px 14px 86px;
+  }
+
+  /* 1. Mobile Hero: showcase full character art at top instead of burying behind text */
+  .tz-hero {
+    min-height: 0;
+    border-radius: 22px;
+  }
+
+  .tz-hero-art {
+    position: relative;
+    top: auto;
+    right: auto;
+    bottom: auto;
+    width: 100%;
+    height: 300px;
+    opacity: 1;
+    -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 72%, transparent 100%);
+    mask-image: linear-gradient(to bottom, #000 0%, #000 72%, transparent 100%);
+  }
+
+  html[data-theme="dark"] .tz-hero-art-img {
+    filter: brightness(0.95) contrast(1.02);
+  }
+
+  .tz-hero-inner {
+    max-width: 100%;
+    padding: 4px 16px 18px;
+    margin-top: -26px;
+  }
+
+  .tz-art-credit {
+    top: 262px;
+    right: 12px;
+    bottom: auto;
+    opacity: 0.9;
+    background: rgba(20, 16, 24, 0.58);
+    color: #fff;
+    backdrop-filter: blur(8px);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+  }
+
+  /* 4. Sticky subbar: fully opaque full-bleed backdrop so scrolled text never bleeds through */
+  .tz-subbar {
+    margin-left: -14px;
+    margin-right: -14px;
+    padding: 10px 14px 12px;
+    background: var(--bg);
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+  }
+
+  html[data-theme="dark"] .tz-subbar {
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
+  }
+
+  /* 5. Horizontal tabs: subtle right-edge fade cue signaling scrollability */
+  .tz-subbar .tz-tabs {
+    padding-right: 28px;
+    -webkit-mask-image: linear-gradient(to right, #000 0%, #000 88%, transparent 100%);
+    mask-image: linear-gradient(to right, #000 0%, #000 88%, transparent 100%);
+  }
+
+  /* Keep floating feedback pill tucked cleanly at bottom-right above dock, never over cards */
+  body:has(#talentZoneRoot) .feedback-fab {
+    top: auto !important;
+    bottom: calc(82px + env(safe-area-inset-bottom, 0px)) !important;
+    right: 12px !important;
+    transform: none !important;
+  }
 }
