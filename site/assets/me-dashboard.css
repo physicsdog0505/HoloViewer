@@ -1112,6 +1112,10 @@ html.dark .me-danger-btn {
   gap: 6px;
 }
 
+.me-tab-new-badge[hidden] {
+  display: none !important;
+}
+
 .me-tab-new-badge {
   display: inline-flex;
   align-items: center;
