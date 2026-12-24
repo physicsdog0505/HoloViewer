@@ -22,8 +22,8 @@
     'UCKMWFR6lAstLa7Vbf5dH7ig': '輪堂千速',
     'UCGzTVXqMQHa4AgJVJIVvtDQ': '綺々羅々ヴィヴィ',
     'UC8eitCE9Z6EwUCs-VUi1blg': 'Achichi Mela',
-    'UCy9mgxB8pn2C4aNK_MPthDQ': 'Sorashina Sopia',
-    'UCROQtXcp2loQEmvpe5rhJzQ': 'Suzuna Tsuzuri',
+    'UCROQtXcp2loQEmvpe5rhJzQ': 'Sorashina Sopia',
+    'UCy9mgxB8pn2C4aNK_MPthDQ': 'Suzuna Tsuzuri',
     'UCSjQDxud2HkAO2DVD3lwxmw': '百灯キョーコ'
   };
 

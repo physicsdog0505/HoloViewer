@@ -107,8 +107,8 @@ const TIME_HUB_MEMBERS=[
 "UCKMWFR6lAstLa7Vbf5dH7ig|輪堂千速|07-08|2024-11-09",
 "UCGzTVXqMQHa4AgJVJIVvtDQ|綺々羅々ヴィヴィ|08-27|2024-11-09",
 "UC8eitCE9Z6EwUCs-VUi1blg|Achichi Mela|04-16|2026-09-24",
-"UCy9mgxB8pn2C4aNK_MPthDQ|Sorashina Sopia|06-13|2026-09-24",
-"UCROQtXcp2loQEmvpe5rhJzQ|Suzuna Tsuzuri|06-28|2026-09-25",
+"UCROQtXcp2loQEmvpe5rhJzQ|Sorashina Sopia|06-13|2026-09-24",
+"UCy9mgxB8pn2C4aNK_MPthDQ|Suzuna Tsuzuri|06-28|2026-09-25",
 "UCSjQDxud2HkAO2DVD3lwxmw|百灯キョーコ|05-08|2026-09-25"
 ].map(row=>{
  const [channelId,name,birthday,debut]=row.split('|');
