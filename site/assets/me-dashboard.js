@@ -1593,11 +1593,42 @@
     renderSavedVideosTab(favVideos, recent, state);
 
     // Recent watch history (viewer) & Recent music history (/m/) in two separate sections
-    function renderHistoryRows(container, list, isMusic, emptyText) {
+    function createEmptyCtaIcon(kind) {
+      const NS = "http://www.w3.org/2000/svg";
+      const svg = document.createElementNS(NS, "svg");
+      svg.setAttribute("viewBox", "0 0 20 20");
+      svg.setAttribute("width", "15");
+      svg.setAttribute("height", "15");
+      svg.setAttribute("aria-hidden", "true");
+      svg.setAttribute("class", "me-empty-cta-ico");
+      if (kind === "music") {
+        const p = document.createElementNS(NS, "path");
+        p.setAttribute("d", "M14.5 3.5v8.7a2.8 2.8 0 1 1-1.5-2.48V6.2l-6 1.4v6.6a2.8 2.8 0 1 1-1.5-2.48V5.6l9-2.1Z");
+        p.setAttribute("fill", "currentColor");
+        svg.appendChild(p);
+      } else {
+        const p = document.createElementNS(NS, "path");
+        p.setAttribute("d", "M6.5 4.8 15.2 10l-8.7 5.2V4.8Z");
+        p.setAttribute("fill", "currentColor");
+        svg.appendChild(p);
+      }
+      return svg;
+    }
+
+    function renderHistoryRows(container, list, isMusic, emptyText, emptyCta) {
       if (!container) return;
       container.replaceChildren();
       if (list.length === 0) {
-        container.appendChild(el("div", "me-empty", emptyText));
+        const emptyWrap = el("div", "me-empty");
+        emptyWrap.appendChild(el("div", "me-empty-text", emptyText));
+        if (emptyCta && emptyCta.href && emptyCta.label) {
+          const cta = el("a", isMusic ? "me-empty-cta is-music" : "me-empty-cta");
+          cta.href = emptyCta.href;
+          cta.appendChild(createEmptyCtaIcon(emptyCta.icon));
+          cta.appendChild(el("span", "", emptyCta.label));
+          emptyWrap.appendChild(cta);
+        }
+        container.appendChild(emptyWrap);
         return;
       }
       for (const r of list) {
@@ -1672,8 +1703,16 @@
 
     const viewerRecent = recent.filter((r) => r.source !== "music").slice(0, 50);
     const musicRecent = recent.filter((r) => r.source === "music").slice(0, 50);
-    renderHistoryRows($("meRecentList"), viewerRecent, false, "目前沒有直播觀看紀錄。");
-    renderHistoryRows($("meRecentMusicList"), musicRecent, true, "目前沒有歌回聆聽紀錄，去 HoloDocchi Music 聽幾首歌就會出現在這裡。");
+    renderHistoryRows($("meRecentList"), viewerRecent, false, "目前沒有直播觀看紀錄。", {
+      href: "/",
+      label: "前往今日直播",
+      icon: "live",
+    });
+    renderHistoryRows($("meRecentMusicList"), musicRecent, true, "目前沒有歌回聆聽紀錄，去 HoloDocchi Music 聽幾首歌就會出現在這裡。", {
+      href: "/m",
+      label: "前往 HoloDocchi Music",
+      icon: "music",
+    });
   }
 
   async function loadDashboard() {
