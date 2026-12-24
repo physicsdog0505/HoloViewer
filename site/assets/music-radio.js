@@ -591,9 +591,16 @@
           head.appendChild(x);
           card.appendChild(head);
           card.appendChild(el("p", "mz-trim-hint", T("radioLoginRequiredDesc")));
+          const nextEnc = encodeURIComponent(location.pathname + location.search);
           const gBtn = el("a", "mz-btn mz-btn-primary", T("plSignInGoogle"));
-          gBtn.href = `/auth/google/start?next=${encodeURIComponent(location.pathname + location.search)}`;
+          gBtn.href = `/auth/google/start?next=${nextEnc}`;
           card.appendChild(gBtn);
+          const uState = root.HoloUser && typeof root.HoloUser.getState === "function" ? root.HoloUser.getState() : null;
+          if (!uState || !uState.loaded || uState.discord_configured) {
+            const dBtn = el("a", "mz-btn mz-btn-discord", T("plSignInDiscord"));
+            dBtn.href = `/auth/discord/start?next=${nextEnc}`;
+            card.appendChild(dBtn);
+          }
           backdrop.appendChild(card);
           backdrop.hidden = false;
           return;

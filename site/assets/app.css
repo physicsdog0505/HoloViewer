@@ -684,7 +684,7 @@ body.watchalong-wide .client-main{max-width:1580px;width:100%}
 
 /* Verbatim accepted 4174 LIVE_RAIL_CSS from client_ui_shell.py, pinned cab0adb51. */
 .live-channel-rail{
-  position:fixed;left:0;top:524px;z-index:65;width:var(--rail-collapsed);max-height:calc(100vh - 532px);
+  position:fixed;left:0;top:478px;z-index:65;width:var(--rail-collapsed);max-height:calc(100vh - 486px);
   display:flex;flex-direction:column;gap:8px;padding:8px 8px;overflow-x:hidden;overflow-y:auto;
   background:transparent;border-radius:0;scrollbar-width:none;
   transition:width .18s ease
