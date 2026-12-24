@@ -1158,7 +1158,7 @@
   }
 
   function applyBrowseParamsFromUrl(search) {
-    const parsed = parseBrowseParams(search);
+    const parsed = parseBrowseParams(search === undefined ? location.search : search);
     state.query = parsed.query;
     state.memberMode = parsed.memberMode;
     state.viewTab = parsed.viewTab;
@@ -4157,7 +4157,7 @@
       await openPlayerRoute(route.videoId, route.startSeconds, false);
     } else {
       showView("browse", { minimize: Boolean(state.currentStream && state.ytPlayer) });
-      applyBrowseParamsFromUrl();
+      applyBrowseParamsFromUrl(location.search);
       renderBrowseResults();
     }
   }
