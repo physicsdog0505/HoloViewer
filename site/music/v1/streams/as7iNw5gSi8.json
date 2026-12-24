@@ -11,7 +11,7 @@
   "category": "3d_live",
   "type_bucket": "3d_live",
   "verification_status": "verified_setlist",
-  "setlist_source": "gemini_reconstructed",
+  "setlist_source": "holodex",
   "participants": [
     "Omaru Polka"
   ],
@@ -24,8 +24,8 @@
     {
       "track_index": 1,
       "song_id": "song_55e5456aba",
-      "start_seconds": 124,
-      "end_seconds": 431,
+      "start_seconds": 122,
+      "end_seconds": 410,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "キラメキライダー☆",
@@ -40,8 +40,8 @@
     {
       "track_index": 2,
       "song_id": "song_95ff2d0880",
-      "start_seconds": 1871,
-      "end_seconds": 2151,
+      "start_seconds": 1875,
+      "end_seconds": 2140,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "サスペクト",
@@ -56,8 +56,8 @@
     {
       "track_index": 3,
       "song_id": "song_2192d7611c",
-      "start_seconds": 2282,
-      "end_seconds": 2544,
+      "start_seconds": 2288,
+      "end_seconds": 2537,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "BLUE CLAPPER",
@@ -88,8 +88,8 @@
     {
       "track_index": 5,
       "song_id": "song_44da0314cc",
-      "start_seconds": 3420,
-      "end_seconds": 3593,
+      "start_seconds": 3425,
+      "end_seconds": 3567,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "ぽ",

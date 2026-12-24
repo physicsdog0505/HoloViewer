@@ -11,7 +11,7 @@
   "category": "3d_live",
   "type_bucket": "3d_live",
   "verification_status": "verified_setlist",
-  "setlist_source": "gemini_reconstructed",
+  "setlist_source": "holodex",
   "participants": [
     "Takanashi Kiara"
   ],
@@ -24,8 +24,8 @@
     {
       "track_index": 1,
       "song_id": "song_931c86b77d",
-      "start_seconds": 863,
-      "end_seconds": 1030,
+      "start_seconds": 832,
+      "end_seconds": 1044,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "HINOTORI",
@@ -40,8 +40,8 @@
     {
       "track_index": 2,
       "song_id": "song_38fc7f725a",
-      "start_seconds": 1384,
-      "end_seconds": 1578,
+      "start_seconds": 1369,
+      "end_seconds": 1579,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "SPARKS",
@@ -56,8 +56,8 @@
     {
       "track_index": 3,
       "song_id": "song_c332aa87b4",
-      "start_seconds": 2130,
-      "end_seconds": 2336,
+      "start_seconds": 2120,
+      "end_seconds": 2371,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "Retrospective",
@@ -72,8 +72,8 @@
     {
       "track_index": 4,
       "song_id": "song_03e5f01964",
-      "start_seconds": 2480,
-      "end_seconds": 2666,
+      "start_seconds": 2457,
+      "end_seconds": 2678,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "The Great Wanderer",
@@ -88,8 +88,8 @@
     {
       "track_index": 5,
       "song_id": "song_351e4a281a",
-      "start_seconds": 2780,
-      "end_seconds": 2992,
+      "start_seconds": 2776,
+      "end_seconds": 2991,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "Sleep Talking",

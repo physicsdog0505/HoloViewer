@@ -11,7 +11,7 @@
   "category": "3d_live",
   "type_bucket": "3d_live",
   "verification_status": "verified_setlist",
-  "setlist_source": "gemini_reconstructed",
+  "setlist_source": "holodex",
   "participants": [
     "Mori Calliope",
     "Reol"
@@ -25,8 +25,8 @@
     {
       "track_index": 1,
       "song_id": "song_87e05e5a15",
-      "start_seconds": 1185,
-      "end_seconds": 1378,
+      "start_seconds": 1190,
+      "end_seconds": 1373,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "Wanted, Wasted",
@@ -41,8 +41,8 @@
     {
       "track_index": 2,
       "song_id": "song_23d0f9b0e7",
-      "start_seconds": 1450,
-      "end_seconds": 1694,
+      "start_seconds": 1460,
+      "end_seconds": 1688,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "虚像のCarousel",
@@ -58,8 +58,8 @@
     {
       "track_index": 3,
       "song_id": "song_2711dbfc8d",
-      "start_seconds": 1698,
-      "end_seconds": 1918,
+      "start_seconds": 1714,
+      "end_seconds": 1913,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "未来島 ~Future Island~",
@@ -74,8 +74,8 @@
     {
       "track_index": 4,
       "song_id": "song_39b67284c7",
-      "start_seconds": 1955,
-      "end_seconds": 2166,
+      "start_seconds": 1972,
+      "end_seconds": 2160,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "Black Sheep",
@@ -90,8 +90,8 @@
     {
       "track_index": 5,
       "song_id": "song_5f46d4eeab",
-      "start_seconds": 2282,
-      "end_seconds": 2514,
+      "start_seconds": 2292,
+      "end_seconds": 2507,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "Six Feet Under",
@@ -106,8 +106,8 @@
     {
       "track_index": 6,
       "song_id": "song_488f620baa",
-      "start_seconds": 2544,
-      "end_seconds": 2772,
+      "start_seconds": 2556,
+      "end_seconds": 2763,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "You're Not Special",
@@ -122,8 +122,8 @@
     {
       "track_index": 7,
       "song_id": "song_5b3f9c4ace",
-      "start_seconds": 2945,
-      "end_seconds": 3255,
+      "start_seconds": 2954,
+      "end_seconds": 3254,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "Left For Dead Lullaby",

@@ -11,7 +11,7 @@
   "category": "3d_live",
   "type_bucket": "3d_live",
   "verification_status": "verified_setlist",
-  "setlist_source": "gemini_reconstructed",
+  "setlist_source": "holodex",
   "participants": [
     "Mori Calliope"
   ],
@@ -24,8 +24,8 @@
     {
       "track_index": 1,
       "song_id": "song_fa08f1eaaa",
-      "start_seconds": 255,
-      "end_seconds": 501,
+      "start_seconds": 254,
+      "end_seconds": 461,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "LET'S JUST CRASH",
@@ -40,8 +40,8 @@
     {
       "track_index": 2,
       "song_id": "song_9f2185fab0",
-      "start_seconds": 516,
-      "end_seconds": 711,
+      "start_seconds": 503,
+      "end_seconds": 712,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "Rivals and Equals",
@@ -56,8 +56,8 @@
     {
       "track_index": 3,
       "song_id": "song_15a7671b8d",
-      "start_seconds": 1083,
-      "end_seconds": 1274,
+      "start_seconds": 1082,
+      "end_seconds": 1277,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "Gold Unbalance",
@@ -72,8 +72,8 @@
     {
       "track_index": 4,
       "song_id": "song_f5e47cc12d",
-      "start_seconds": 1279,
-      "end_seconds": 1462,
+      "start_seconds": 1280,
+      "end_seconds": 1465,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "Memento",
@@ -89,7 +89,7 @@
       "track_index": 5,
       "song_id": "song_3bbc6b7c7a",
       "start_seconds": 1785,
-      "end_seconds": 1993,
+      "end_seconds": 1994,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "Seeing Stars",
@@ -105,8 +105,8 @@
     {
       "track_index": 6,
       "song_id": "song_92547380f4",
-      "start_seconds": 2000,
-      "end_seconds": 2223,
+      "start_seconds": 2001,
+      "end_seconds": 2224,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "天誅 & Mercy",
@@ -121,7 +121,7 @@
     {
       "track_index": 7,
       "song_id": "song_8d43a7b696",
-      "start_seconds": 2549,
+      "start_seconds": 2550,
       "end_seconds": 2771,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
@@ -137,7 +137,7 @@
     {
       "track_index": 8,
       "song_id": "song_a24abc0dce",
-      "start_seconds": 2775,
+      "start_seconds": 2777,
       "end_seconds": 2961,
       "end_confidence": "verified",
       "auto_skip_eligible": true,

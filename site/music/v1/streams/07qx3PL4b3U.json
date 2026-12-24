@@ -11,7 +11,7 @@
   "category": "3d_live",
   "type_bucket": "3d_live",
   "verification_status": "verified_setlist",
-  "setlist_source": "gemini_reconstructed",
+  "setlist_source": "holodex",
   "participants": [
     "Tokoyami Towa",
     "Momosuzu Nene"
@@ -26,7 +26,7 @@
       "track_index": 1,
       "song_id": "song_e7fede6dc6",
       "start_seconds": 213,
-      "end_seconds": 419,
+      "end_seconds": 423,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "魁",
@@ -41,8 +41,8 @@
     {
       "track_index": 2,
       "song_id": "song_362e12ea42",
-      "start_seconds": 428,
-      "end_seconds": 641,
+      "start_seconds": 427,
+      "end_seconds": 644,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "不可視",
@@ -74,7 +74,7 @@
     {
       "track_index": 4,
       "song_id": "song_563b649c6c",
-      "start_seconds": 2115,
+      "start_seconds": 2113,
       "end_seconds": 2289,
       "end_confidence": "verified",
       "auto_skip_eligible": true,

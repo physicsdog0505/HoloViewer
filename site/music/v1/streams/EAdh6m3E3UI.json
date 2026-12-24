@@ -11,7 +11,7 @@
   "category": "3d_live",
   "type_bucket": "3d_live",
   "verification_status": "verified_setlist",
-  "setlist_source": "gemini_reconstructed",
+  "setlist_source": "holodex",
   "participants": [
     "Gawr Gura"
   ],
@@ -24,8 +24,8 @@
     {
       "track_index": 1,
       "song_id": "song_678b1d4702",
-      "start_seconds": 105,
-      "end_seconds": 398,
+      "start_seconds": 104,
+      "end_seconds": 399,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "RIDE ON TIME",
@@ -40,8 +40,8 @@
     {
       "track_index": 2,
       "song_id": "song_91b56f3550",
-      "start_seconds": 407,
-      "end_seconds": 506,
+      "start_seconds": 408,
+      "end_seconds": 507,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "REFLECT",
@@ -56,8 +56,8 @@
     {
       "track_index": 3,
       "song_id": "song_51496be666",
-      "start_seconds": 508,
-      "end_seconds": 581,
+      "start_seconds": 506,
+      "end_seconds": 579,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "Tokyo Wabi-Sabi Lullaby",
@@ -72,7 +72,7 @@
     {
       "track_index": 4,
       "song_id": "song_f31974a3a9",
-      "start_seconds": 582,
+      "start_seconds": 579,
       "end_seconds": 648,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
@@ -88,8 +88,8 @@
     {
       "track_index": 5,
       "song_id": "song_6c0fc6763e",
-      "start_seconds": 649,
-      "end_seconds": 716,
+      "start_seconds": 646,
+      "end_seconds": 717,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "Myth or Treat",
@@ -105,7 +105,7 @@
       "track_index": 6,
       "song_id": "song_1aa47a8f60",
       "start_seconds": 717,
-      "end_seconds": 779,
+      "end_seconds": 777,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "Our Bright Parade",
@@ -120,8 +120,8 @@
     {
       "track_index": 7,
       "song_id": "song_95df1db682",
-      "start_seconds": 788,
-      "end_seconds": 1072,
+      "start_seconds": 789,
+      "end_seconds": 1073,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "Ash Again",

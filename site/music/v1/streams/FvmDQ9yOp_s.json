@@ -11,7 +11,7 @@
   "category": "music_live",
   "type_bucket": "3d_live",
   "verification_status": "verified_setlist",
-  "setlist_source": "gemini_reconstructed",
+  "setlist_source": "holodex",
   "participants": [
     "Houshou Marine",
     "Hoshimachi Suisei"
@@ -25,8 +25,8 @@
     {
       "track_index": 1,
       "song_id": "song_b2566ea175",
-      "start_seconds": 3304,
-      "end_seconds": 3455,
+      "start_seconds": 3299,
+      "end_seconds": 3464,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "Chatter Chatter",

@@ -11,7 +11,7 @@
   "category": "3d_live",
   "type_bucket": "3d_live",
   "verification_status": "verified_setlist",
-  "setlist_source": "gemini_reconstructed",
+  "setlist_source": "holodex",
   "participants": [
     "戌神ころね",
     "猫又おかゆ"
@@ -25,8 +25,8 @@
     {
       "track_index": 1,
       "song_id": "song_4ef6bc60c7",
-      "start_seconds": 82,
-      "end_seconds": 297,
+      "start_seconds": 75,
+      "end_seconds": 326,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "ヒャダインのじょーじょーゆーじょー",
@@ -42,8 +42,8 @@
     {
       "track_index": 2,
       "song_id": "song_12244b6d90",
-      "start_seconds": 651,
-      "end_seconds": 825,
+      "start_seconds": 633,
+      "end_seconds": 815,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "エイリアンエイリアン",
@@ -58,8 +58,8 @@
     {
       "track_index": 3,
       "song_id": "song_cc21324042",
-      "start_seconds": 955,
-      "end_seconds": 1180,
+      "start_seconds": 941,
+      "end_seconds": 1151,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "彗星ハネムーン",
@@ -74,8 +74,8 @@
     {
       "track_index": 4,
       "song_id": "song_ead3c1adae",
-      "start_seconds": 1196,
-      "end_seconds": 1400,
+      "start_seconds": 1176,
+      "end_seconds": 1368,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "おねがいダーリン",
@@ -90,8 +90,8 @@
     {
       "track_index": 5,
       "song_id": "song_84c8ca661a",
-      "start_seconds": 1517,
-      "end_seconds": 1765,
+      "start_seconds": 1511,
+      "end_seconds": 1751,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "ルカルカ★ナイトフィーバー",
@@ -106,8 +106,8 @@
     {
       "track_index": 6,
       "song_id": "song_c689159005",
-      "start_seconds": 2355,
-      "end_seconds": 2600,
+      "start_seconds": 2352,
+      "end_seconds": 2581,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "ロキ",
@@ -123,8 +123,8 @@
     {
       "track_index": 7,
       "song_id": "song_439315fe54",
-      "start_seconds": 2994,
-      "end_seconds": 3280,
+      "start_seconds": 3007,
+      "end_seconds": 3289,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "チルノのパーフェクトさんすう教室",

@@ -11,7 +11,7 @@
   "category": "3d_live",
   "type_bucket": "3d_live",
   "verification_status": "partial_setlist",
-  "setlist_source": "gemini_reconstructed",
+  "setlist_source": "holodex",
   "participants": [
     "Takanashi Kiara",
     "Nerissa Ravencroft",
@@ -26,8 +26,8 @@
     {
       "track_index": 1,
       "song_id": "song_511a67e3ec",
-      "start_seconds": 526,
-      "end_seconds": 735,
+      "start_seconds": 503,
+      "end_seconds": 732,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "Heart Challenger",
@@ -42,8 +42,8 @@
     {
       "track_index": 2,
       "song_id": "song_07151d72bc",
-      "start_seconds": 1387,
-      "end_seconds": 1826,
+      "start_seconds": 1370,
+      "end_seconds": 1603,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "Beat Eater",
@@ -59,8 +59,8 @@
     {
       "track_index": 3,
       "song_id": "song_92343d7c0d",
-      "start_seconds": 2033,
-      "end_seconds": 2220,
+      "start_seconds": 2015,
+      "end_seconds": 2218,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "DO U",
@@ -76,8 +76,8 @@
     {
       "track_index": 4,
       "song_id": "song_e8dd71898e",
-      "start_seconds": 3052,
-      "end_seconds": 3270,
+      "start_seconds": 3012,
+      "end_seconds": 3268,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "Blumenkranz",
@@ -92,7 +92,7 @@
     {
       "track_index": 5,
       "song_id": "song_05c1193329",
-      "start_seconds": 3490,
+      "start_seconds": 3489,
       "end_seconds": 3684,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
@@ -108,8 +108,8 @@
     {
       "track_index": 6,
       "song_id": "song_b2da3161ea",
-      "start_seconds": 3744,
-      "end_seconds": 3963,
+      "start_seconds": 3740,
+      "end_seconds": 3948,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "MIRAGE",

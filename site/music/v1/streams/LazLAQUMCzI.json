@@ -11,7 +11,7 @@
   "category": "3d_live",
   "type_bucket": "3d_live",
   "verification_status": "verified_setlist",
-  "setlist_source": "gemini_reconstructed",
+  "setlist_source": "holodex",
   "participants": [
     "Nekomata Okayu",
     "Oozora Subaru",
@@ -27,8 +27,8 @@
     {
       "track_index": 1,
       "song_id": "song_134c15b010",
-      "start_seconds": 2498,
-      "end_seconds": 2698,
+      "start_seconds": 2506,
+      "end_seconds": 2703,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "もぐもぐYUMMY！",
@@ -43,8 +43,8 @@
     {
       "track_index": 2,
       "song_id": "song_769c0c0054",
-      "start_seconds": 2940,
-      "end_seconds": 3136,
+      "start_seconds": 2928,
+      "end_seconds": 3142,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "毒の王子様",
@@ -59,8 +59,8 @@
     {
       "track_index": 3,
       "song_id": "song_080f4f1aa7",
-      "start_seconds": 3158,
-      "end_seconds": 3300,
+      "start_seconds": 3144,
+      "end_seconds": 3298,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "アデュー、サロー",
@@ -75,8 +75,8 @@
     {
       "track_index": 4,
       "song_id": "song_2712ee6821",
-      "start_seconds": 3430,
-      "end_seconds": 3675,
+      "start_seconds": 3412,
+      "end_seconds": 3613,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "毒杯スワロー",

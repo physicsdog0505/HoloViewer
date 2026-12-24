@@ -11,7 +11,7 @@
   "category": "3d_live",
   "type_bucket": "3d_live",
   "verification_status": "verified_setlist",
-  "setlist_source": "gemini_reconstructed",
+  "setlist_source": "holodex",
   "participants": [
     "Tsunomaki Watame"
   ],
@@ -24,8 +24,8 @@
     {
       "track_index": 1,
       "song_id": "song_4d11b774df",
-      "start_seconds": 264,
-      "end_seconds": 435,
+      "start_seconds": 255,
+      "end_seconds": 437,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "角巻わため - Happy day to you!",
@@ -40,8 +40,8 @@
     {
       "track_index": 2,
       "song_id": "song_da2af5381b",
-      "start_seconds": 460,
-      "end_seconds": 658,
+      "start_seconds": 443,
+      "end_seconds": 651,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "角巻わため - 夢見る羊",
@@ -56,8 +56,8 @@
     {
       "track_index": 3,
       "song_id": "song_dc14a643d8",
-      "start_seconds": 806,
-      "end_seconds": 1025,
+      "start_seconds": 781,
+      "end_seconds": 1047,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "倖田來未 - 人魚姫",
@@ -72,8 +72,8 @@
     {
       "track_index": 4,
       "song_id": "song_7f8211f16d",
-      "start_seconds": 1068,
-      "end_seconds": 1335,
+      "start_seconds": 1062,
+      "end_seconds": 1342,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "Buzy - 鯨",
@@ -88,8 +88,8 @@
     {
       "track_index": 5,
       "song_id": "song_53587d945e",
-      "start_seconds": 1383,
-      "end_seconds": 1538,
+      "start_seconds": 1352,
+      "end_seconds": 1535,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "millennium parade × Belle - U",
@@ -104,8 +104,8 @@
     {
       "track_index": 6,
       "song_id": "song_283012b50d",
-      "start_seconds": 1678,
-      "end_seconds": 1925,
+      "start_seconds": 1671,
+      "end_seconds": 1950,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "ポルノグラフィティ - サウダージ",
@@ -120,8 +120,8 @@
     {
       "track_index": 7,
       "song_id": "song_ddc6c3b655",
-      "start_seconds": 1978,
-      "end_seconds": 2195,
+      "start_seconds": 1955,
+      "end_seconds": 2216,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "ポルノグラフィティ - Zombies are standing out",
@@ -136,8 +136,8 @@
     {
       "track_index": 8,
       "song_id": "song_336a756599",
-      "start_seconds": 2224,
-      "end_seconds": 2472,
+      "start_seconds": 2222,
+      "end_seconds": 2464,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "ポルノグラフィティ - THE DAY",
@@ -152,8 +152,8 @@
     {
       "track_index": 9,
       "song_id": "song_8dd01de00b",
-      "start_seconds": 2758,
-      "end_seconds": 3025,
+      "start_seconds": 2745,
+      "end_seconds": 3018,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "角巻わため - Fins",

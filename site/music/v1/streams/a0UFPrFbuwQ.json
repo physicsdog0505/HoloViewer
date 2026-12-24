@@ -11,7 +11,7 @@
   "category": "3d_live",
   "type_bucket": "3d_live",
   "verification_status": "verified_setlist",
-  "setlist_source": "gemini_reconstructed",
+  "setlist_source": "holodex",
   "participants": [
     "桃鈴ねね",
     "星街すいせい",
@@ -26,7 +26,7 @@
     {
       "track_index": 1,
       "song_id": "song_e9274edeeb",
-      "start_seconds": 427,
+      "start_seconds": 419,
       "end_seconds": 673,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
@@ -42,8 +42,8 @@
     {
       "track_index": 2,
       "song_id": "song_9d14188033",
-      "start_seconds": 773,
-      "end_seconds": 1003,
+      "start_seconds": 780,
+      "end_seconds": 1005,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "Vaundy - 怪獣の花唄",
@@ -58,8 +58,8 @@
     {
       "track_index": 3,
       "song_id": "song_332e22b0b3",
-      "start_seconds": 1108,
-      "end_seconds": 1310,
+      "start_seconds": 1107,
+      "end_seconds": 1311,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "松本梨香 - OK!",
@@ -74,8 +74,8 @@
     {
       "track_index": 4,
       "song_id": "song_a858095488",
-      "start_seconds": 1482,
-      "end_seconds": 1666,
+      "start_seconds": 1471,
+      "end_seconds": 1665,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "じん - 夜咄ディセイブ",
@@ -92,8 +92,8 @@
     {
       "track_index": 5,
       "song_id": "song_f2e8a6ccca",
-      "start_seconds": 1734,
-      "end_seconds": 1933,
+      "start_seconds": 1729,
+      "end_seconds": 1947,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "ナナヲアカリ - チューリングラブ feat.Sou",
@@ -109,8 +109,8 @@
     {
       "track_index": 6,
       "song_id": "song_941658bbf3",
-      "start_seconds": 2030,
-      "end_seconds": 2301,
+      "start_seconds": 2025,
+      "end_seconds": 2306,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "doriko - ロミオとシンデレラ",
@@ -126,8 +126,8 @@
     {
       "track_index": 7,
       "song_id": "song_1c2d50d5c5",
-      "start_seconds": 2372,
-      "end_seconds": 2562,
+      "start_seconds": 2360,
+      "end_seconds": 2561,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "八王子P × Giga - Gimme×Gimme",
@@ -142,7 +142,7 @@
     {
       "track_index": 8,
       "song_id": "song_a969969e10",
-      "start_seconds": 2645,
+      "start_seconds": 2640,
       "end_seconds": 2895,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
@@ -160,8 +160,8 @@
     {
       "track_index": 9,
       "song_id": "song_45fdc28e65",
-      "start_seconds": 2974,
-      "end_seconds": 3045,
+      "start_seconds": 2951,
+      "end_seconds": 3060,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "ちゃんみな - SAD SONG",
@@ -176,7 +176,7 @@
     {
       "track_index": 10,
       "song_id": "song_98bc06922b",
-      "start_seconds": 3105,
+      "start_seconds": 3099,
       "end_seconds": 3371,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
@@ -194,8 +194,8 @@
     {
       "track_index": 11,
       "song_id": "song_f5127ab812",
-      "start_seconds": 3515,
-      "end_seconds": 3768,
+      "start_seconds": 3511,
+      "end_seconds": 3771,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "AiScReam - 愛♡スクリ～ム！",

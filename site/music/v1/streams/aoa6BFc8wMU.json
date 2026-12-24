@@ -11,7 +11,7 @@
   "category": "music_live",
   "type_bucket": "3d_live",
   "verification_status": "verified_setlist",
-  "setlist_source": "gemini_reconstructed",
+  "setlist_source": "holodex",
   "participants": [
     "Mori Calliope",
     "Ninomae Ina'nis",
@@ -27,8 +27,8 @@
     {
       "track_index": 1,
       "song_id": "song_39b67284c7",
-      "start_seconds": 5614,
-      "end_seconds": 5804,
+      "start_seconds": 5616,
+      "end_seconds": 5803,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "Black Sheep",
@@ -44,7 +44,7 @@
       "track_index": 2,
       "song_id": "song_be9132c6fa",
       "start_seconds": 5807,
-      "end_seconds": 6049,
+      "end_seconds": 6050,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "The Cruel Angel's Thesis",
@@ -60,7 +60,7 @@
     {
       "track_index": 3,
       "song_id": "song_79e7f1c82f",
-      "start_seconds": 6052,
+      "start_seconds": 6053,
       "end_seconds": 6262,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
@@ -77,7 +77,7 @@
     {
       "track_index": 4,
       "song_id": "song_020d8d07ae",
-      "start_seconds": 6265,
+      "start_seconds": 6266,
       "end_seconds": 6489,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
@@ -93,8 +93,8 @@
     {
       "track_index": 5,
       "song_id": "song_bc41bc8849",
-      "start_seconds": 6493,
-      "end_seconds": 6678,
+      "start_seconds": 6494,
+      "end_seconds": 6679,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "MERA MERA",
@@ -110,7 +110,7 @@
     {
       "track_index": 6,
       "song_id": "song_b9464786db",
-      "start_seconds": 6682,
+      "start_seconds": 6683,
       "end_seconds": 6944,
       "end_confidence": "verified",
       "auto_skip_eligible": true,

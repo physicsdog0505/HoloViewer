@@ -11,7 +11,7 @@
   "category": "3d_live",
   "type_bucket": "3d_live",
   "verification_status": "verified_setlist",
-  "setlist_source": "gemini_reconstructed",
+  "setlist_source": "holodex",
   "participants": [
     "AZKi",
     "Tokino Sora"
@@ -25,8 +25,8 @@
     {
       "track_index": 1,
       "song_id": "song_f00200269b",
-      "start_seconds": 126,
-      "end_seconds": 395,
+      "start_seconds": 104,
+      "end_seconds": 392,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "小さな心が決めたこと",
@@ -41,8 +41,8 @@
     {
       "track_index": 2,
       "song_id": "song_db0421fb96",
-      "start_seconds": 565,
-      "end_seconds": 820,
+      "start_seconds": 559,
+      "end_seconds": 835,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "without U",
@@ -57,8 +57,8 @@
     {
       "track_index": 3,
       "song_id": "song_fdf8a283b0",
-      "start_seconds": 855,
-      "end_seconds": 1108,
+      "start_seconds": 843,
+      "end_seconds": 1128,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "in this world",
@@ -73,8 +73,8 @@
     {
       "track_index": 4,
       "song_id": "song_82a73a330e",
-      "start_seconds": 1142,
-      "end_seconds": 1335,
+      "start_seconds": 1137,
+      "end_seconds": 1342,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "画面の中の君が好き",
@@ -89,8 +89,8 @@
     {
       "track_index": 5,
       "song_id": "song_3e28d8371a",
-      "start_seconds": 1635,
-      "end_seconds": 1880,
+      "start_seconds": 1630,
+      "end_seconds": 1900,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "大切なお知らせ",
@@ -105,8 +105,8 @@
     {
       "track_index": 6,
       "song_id": "song_0bcca684ac",
-      "start_seconds": 1910,
-      "end_seconds": 2150,
+      "start_seconds": 1906,
+      "end_seconds": 2178,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "いのち",
@@ -121,8 +121,8 @@
     {
       "track_index": 7,
       "song_id": "song_1aa47a8f60",
-      "start_seconds": 2203,
-      "end_seconds": 2445,
+      "start_seconds": 2192,
+      "end_seconds": 2459,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "Our Bright Parade",
@@ -138,8 +138,8 @@
     {
       "track_index": 8,
       "song_id": "song_1b3a724374",
-      "start_seconds": 2618,
-      "end_seconds": 2805,
+      "start_seconds": 2622,
+      "end_seconds": 2815,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "Scale the walls",
@@ -155,8 +155,8 @@
     {
       "track_index": 9,
       "song_id": "song_7a850a6f50",
-      "start_seconds": 2994,
-      "end_seconds": 3185,
+      "start_seconds": 2988,
+      "end_seconds": 3179,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "エンドロールは終わらない",

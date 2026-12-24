@@ -11,7 +11,7 @@
   "category": "music_live",
   "type_bucket": "3d_live",
   "verification_status": "verified_setlist",
-  "setlist_source": "gemini_reconstructed",
+  "setlist_source": "holodex",
   "participants": [
     "Momosuzu Nene"
   ],
@@ -24,8 +24,8 @@
     {
       "track_index": 1,
       "song_id": "song_40d9c6c3aa",
-      "start_seconds": 463,
-      "end_seconds": 714,
+      "start_seconds": 458,
+      "end_seconds": 706,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "Rising Hope",
@@ -40,8 +40,8 @@
     {
       "track_index": 2,
       "song_id": "song_28de26e148",
-      "start_seconds": 960,
-      "end_seconds": 1170,
+      "start_seconds": 940,
+      "end_seconds": 1165,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "おジャ魔女カーニバル!!",
@@ -56,8 +56,8 @@
     {
       "track_index": 3,
       "song_id": "song_825b6a2219",
-      "start_seconds": 1620,
-      "end_seconds": 1815,
+      "start_seconds": 1592,
+      "end_seconds": 1841,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "からくりピエロ",
@@ -72,8 +72,8 @@
     {
       "track_index": 4,
       "song_id": "song_fd5289b67a",
-      "start_seconds": 2669,
-      "end_seconds": 2920,
+      "start_seconds": 2655,
+      "end_seconds": 2910,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "生きてこそ",
@@ -88,8 +88,8 @@
     {
       "track_index": 5,
       "song_id": "song_19b294516f",
-      "start_seconds": 3227,
-      "end_seconds": 3492,
+      "start_seconds": 3224,
+      "end_seconds": 3481,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "流れ星キセキ",
@@ -104,8 +104,8 @@
     {
       "track_index": 6,
       "song_id": "song_48050c149b",
-      "start_seconds": 3832,
-      "end_seconds": 4177,
+      "start_seconds": 3828,
+      "end_seconds": 4168,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "君の知らない物語",

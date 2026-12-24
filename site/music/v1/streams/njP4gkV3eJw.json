@@ -11,7 +11,7 @@
   "category": "music_live",
   "type_bucket": "3d_live",
   "verification_status": "verified_setlist",
-  "setlist_source": "gemini_reconstructed",
+  "setlist_source": "holodex",
   "participants": [
     "Isaki Riona",
     "Koganei Niko",
@@ -28,8 +28,8 @@
     {
       "track_index": 1,
       "song_id": "song_a142ef2163",
-      "start_seconds": 3431,
-      "end_seconds": 3616,
+      "start_seconds": 3435,
+      "end_seconds": 3618,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "FG ROADSTER",
@@ -48,7 +48,7 @@
     {
       "track_index": 2,
       "song_id": "song_7eed48353a",
-      "start_seconds": 3619,
+      "start_seconds": 3618,
       "end_seconds": 3770,
       "end_confidence": "verified",
       "auto_skip_eligible": true,

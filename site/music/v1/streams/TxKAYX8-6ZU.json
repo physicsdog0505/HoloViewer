@@ -11,7 +11,7 @@
   "category": "music_live",
   "type_bucket": "3d_live",
   "verification_status": "verified_setlist",
-  "setlist_source": "gemini_reconstructed",
+  "setlist_source": "holodex",
   "participants": [
     "Mori Calliope"
   ],
@@ -24,8 +24,8 @@
     {
       "track_index": 1,
       "song_id": "song_c48f3c625c",
-      "start_seconds": 1120,
-      "end_seconds": 1320,
+      "start_seconds": 1126,
+      "end_seconds": 1318,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "失礼しますが、RIP♡",
@@ -40,8 +40,8 @@
     {
       "track_index": 2,
       "song_id": "song_782ead63a4",
-      "start_seconds": 1470,
-      "end_seconds": 1660,
+      "start_seconds": 1477,
+      "end_seconds": 1654,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "Resting Power",
@@ -56,8 +56,8 @@
     {
       "track_index": 3,
       "song_id": "song_b84bca372b",
-      "start_seconds": 1846,
-      "end_seconds": 2125,
+      "start_seconds": 1863,
+      "end_seconds": 2107,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "Lose-Lose Days",
@@ -72,8 +72,8 @@
     {
       "track_index": 4,
       "song_id": "song_b802594e49",
-      "start_seconds": 2380,
-      "end_seconds": 2705,
+      "start_seconds": 2362,
+      "end_seconds": 2616,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "Dead On Arrival",
@@ -88,8 +88,8 @@
     {
       "track_index": 5,
       "song_id": "song_b26d496d70",
-      "start_seconds": 2960,
-      "end_seconds": 3325,
+      "start_seconds": 2944,
+      "end_seconds": 2977,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "Scuffed Up Age",
@@ -104,7 +104,7 @@
     {
       "track_index": 6,
       "song_id": "song_45975784d8",
-      "start_seconds": 3540,
+      "start_seconds": 3546,
       "end_seconds": 3795,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
@@ -120,8 +120,8 @@
     {
       "track_index": 7,
       "song_id": "song_cf771968bf",
-      "start_seconds": 4414,
-      "end_seconds": 4725,
+      "start_seconds": 4403,
+      "end_seconds": 4719,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "UnAlive",
@@ -136,8 +136,8 @@
     {
       "track_index": 8,
       "song_id": "song_e575d7567b",
-      "start_seconds": 5355,
-      "end_seconds": 5610,
+      "start_seconds": 5353,
+      "end_seconds": 5606,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "Ouroboros",

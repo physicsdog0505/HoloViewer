@@ -11,7 +11,7 @@
   "category": "3d_live",
   "type_bucket": "3d_live",
   "verification_status": "verified_setlist",
-  "setlist_source": "gemini_reconstructed",
+  "setlist_source": "holodex",
   "participants": [
     "雪花ラミィ",
     "戌神ころね",
@@ -54,7 +54,7 @@
     {
       "track_index": 2,
       "song_id": "song_bd05559eb6",
-      "start_seconds": 598,
+      "start_seconds": 599,
       "end_seconds": 758,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
@@ -74,7 +74,7 @@
     {
       "track_index": 3,
       "song_id": "song_d50e922ed2",
-      "start_seconds": 766,
+      "start_seconds": 767,
       "end_seconds": 954,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
@@ -92,8 +92,8 @@
     {
       "track_index": 4,
       "song_id": "song_9cae84a2c0",
-      "start_seconds": 963,
-      "end_seconds": 1185,
+      "start_seconds": 984,
+      "end_seconds": 1182,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "微かな夕陽",
@@ -113,7 +113,7 @@
     {
       "track_index": 5,
       "song_id": "song_b844d282c2",
-      "start_seconds": 1188,
+      "start_seconds": 1189,
       "end_seconds": 1483,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
@@ -134,8 +134,8 @@
     {
       "track_index": 6,
       "song_id": "song_008d177b07",
-      "start_seconds": 1555,
-      "end_seconds": 1767,
+      "start_seconds": 1554,
+      "end_seconds": 1765,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "DANZEN！ふたりはプリキュア",
@@ -151,8 +151,8 @@
     {
       "track_index": 7,
       "song_id": "song_644fedf791",
-      "start_seconds": 1830,
-      "end_seconds": 2000,
+      "start_seconds": 1832,
+      "end_seconds": 1998,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "正解はいらない",
@@ -167,8 +167,8 @@
     {
       "track_index": 8,
       "song_id": "song_71be62d3e3",
-      "start_seconds": 2008,
-      "end_seconds": 2254,
+      "start_seconds": 2009,
+      "end_seconds": 2250,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "キズナ♥スペシャリティ",
@@ -186,8 +186,8 @@
     {
       "track_index": 9,
       "song_id": "song_8c79da003e",
-      "start_seconds": 2943,
-      "end_seconds": 3180,
+      "start_seconds": 2951,
+      "end_seconds": 3170,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "無敵☆本気だサバイバー！",

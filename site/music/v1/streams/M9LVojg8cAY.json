@@ -11,7 +11,7 @@
   "category": "3d_live",
   "type_bucket": "3d_live",
   "verification_status": "verified_setlist",
-  "setlist_source": "gemini_reconstructed",
+  "setlist_source": "holodex",
   "participants": [
     "角巻わため",
     "AZKi",
@@ -44,7 +44,7 @@
     {
       "track_index": 2,
       "song_id": "song_4791275b9f",
-      "start_seconds": 159,
+      "start_seconds": 164,
       "end_seconds": 483,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
@@ -63,8 +63,8 @@
     {
       "track_index": 3,
       "song_id": "song_122a0dc0be",
-      "start_seconds": 724,
-      "end_seconds": 915,
+      "start_seconds": 727,
+      "end_seconds": 923,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "花になって",
@@ -79,8 +79,8 @@
     {
       "track_index": 4,
       "song_id": "song_01fa37e5d4",
-      "start_seconds": 983,
-      "end_seconds": 1226,
+      "start_seconds": 981,
+      "end_seconds": 1229,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "only my railgun",
@@ -95,8 +95,8 @@
     {
       "track_index": 5,
       "song_id": "song_096f7ad022",
-      "start_seconds": 1284,
-      "end_seconds": 1465,
+      "start_seconds": 1287,
+      "end_seconds": 1462,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "キラー",
@@ -111,7 +111,7 @@
     {
       "track_index": 6,
       "song_id": "song_4f9760d0b5",
-      "start_seconds": 1536,
+      "start_seconds": 1537,
       "end_seconds": 1796,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
@@ -127,8 +127,8 @@
     {
       "track_index": 7,
       "song_id": "song_4213352b67",
-      "start_seconds": 1879,
-      "end_seconds": 2112,
+      "start_seconds": 1884,
+      "end_seconds": 2113,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "ハッピーシンセサイザ",
@@ -144,8 +144,8 @@
     {
       "track_index": 8,
       "song_id": "song_95555387c4",
-      "start_seconds": 2219,
-      "end_seconds": 2422,
+      "start_seconds": 2209,
+      "end_seconds": 2423,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "嗚呼、素晴らしきニャン生",
@@ -160,8 +160,8 @@
     {
       "track_index": 9,
       "song_id": "song_89655055d1",
-      "start_seconds": 2485,
-      "end_seconds": 2750,
+      "start_seconds": 2488,
+      "end_seconds": 2755,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "創聖のアクエリオン",

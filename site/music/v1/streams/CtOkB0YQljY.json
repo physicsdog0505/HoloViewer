@@ -11,7 +11,7 @@
   "category": "music_live",
   "type_bucket": "3d_live",
   "verification_status": "verified_setlist",
-  "setlist_source": "gemini_reconstructed",
+  "setlist_source": "holodex",
   "participants": [
     "Minato Aqua",
     "Nekomata Okayu"
@@ -25,8 +25,8 @@
     {
       "track_index": 1,
       "song_id": "song_a0412ab671",
-      "start_seconds": 221,
-      "end_seconds": 485,
+      "start_seconds": 220,
+      "end_seconds": 492,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "#あくあ色ぱれっと",
@@ -41,8 +41,8 @@
     {
       "track_index": 2,
       "song_id": "song_ccdaaea54b",
-      "start_seconds": 500,
-      "end_seconds": 695,
+      "start_seconds": 499,
+      "end_seconds": 692,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "お願いダーリン",
@@ -57,8 +57,8 @@
     {
       "track_index": 3,
       "song_id": "song_28537f6515",
-      "start_seconds": 900,
-      "end_seconds": 1090,
+      "start_seconds": 907,
+      "end_seconds": 1103,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "インドア系ならトラックメイカー",
@@ -73,8 +73,8 @@
     {
       "track_index": 4,
       "song_id": "song_6307418149",
-      "start_seconds": 1168,
-      "end_seconds": 1400,
+      "start_seconds": 1143,
+      "end_seconds": 1428,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "Ubiquitous dB",
@@ -89,8 +89,8 @@
     {
       "track_index": 5,
       "song_id": "song_ef178c4249",
-      "start_seconds": 1435,
-      "end_seconds": 1610,
+      "start_seconds": 1434,
+      "end_seconds": 1607,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "グッバイ宣言",
@@ -105,8 +105,8 @@
     {
       "track_index": 6,
       "song_id": "song_e26ecc3785",
-      "start_seconds": 1772,
-      "end_seconds": 2010,
+      "start_seconds": 1784,
+      "end_seconds": 2013,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "For The Win",
@@ -121,7 +121,7 @@
     {
       "track_index": 7,
       "song_id": "song_61c2a8e314",
-      "start_seconds": 2660,
+      "start_seconds": 2675,
       "end_seconds": 2895,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
@@ -138,8 +138,8 @@
     {
       "track_index": 8,
       "song_id": "song_323b29adff",
-      "start_seconds": 3135,
-      "end_seconds": 3398,
+      "start_seconds": 3143,
+      "end_seconds": 3393,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "海想列車",

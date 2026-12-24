@@ -11,7 +11,7 @@
   "category": "3d_live",
   "type_bucket": "3d_live",
   "verification_status": "verified_setlist",
-  "setlist_source": "gemini_reconstructed",
+  "setlist_source": "holodex",
   "participants": [
     "AZKi"
   ],
@@ -24,8 +24,8 @@
     {
       "track_index": 1,
       "song_id": "song_c0b5d259d1",
-      "start_seconds": 729,
-      "end_seconds": 975,
+      "start_seconds": 715,
+      "end_seconds": 972,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "AZKi - from A to Z",
@@ -40,8 +40,8 @@
     {
       "track_index": 2,
       "song_id": "song_9dd68de6f4",
-      "start_seconds": 987,
-      "end_seconds": 1260,
+      "start_seconds": 973,
+      "end_seconds": 1288,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "AZKi - Eternity Bright",
@@ -56,8 +56,8 @@
     {
       "track_index": 3,
       "song_id": "song_9e1f4ea5bc",
-      "start_seconds": 1293,
-      "end_seconds": 1538,
+      "start_seconds": 1290,
+      "end_seconds": 1540,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "AZKi - 猫ならばいける",
@@ -72,8 +72,8 @@
     {
       "track_index": 4,
       "song_id": "song_b6111fe4d5",
-      "start_seconds": 1631,
-      "end_seconds": 1870,
+      "start_seconds": 1609,
+      "end_seconds": 1843,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "AZKi - Reflection",
@@ -88,8 +88,8 @@
     {
       "track_index": 5,
       "song_id": "song_040596d5da",
-      "start_seconds": 1879,
-      "end_seconds": 2156,
+      "start_seconds": 1843,
+      "end_seconds": 2180,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "AZKi - Take me to Heaven",
@@ -104,7 +104,7 @@
     {
       "track_index": 6,
       "song_id": "song_11f2b46e86",
-      "start_seconds": 2170,
+      "start_seconds": 2183,
       "end_seconds": 2385,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
@@ -120,8 +120,8 @@
     {
       "track_index": 7,
       "song_id": "song_0f05557b84",
-      "start_seconds": 2481,
-      "end_seconds": 2716,
+      "start_seconds": 2479,
+      "end_seconds": 2711,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "AZKi - 青い夢",
@@ -136,8 +136,8 @@
     {
       "track_index": 8,
       "song_id": "song_ad967fccad",
-      "start_seconds": 2771,
-      "end_seconds": 2975,
+      "start_seconds": 2762,
+      "end_seconds": 2972,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "AZKi - Intersection",
@@ -152,8 +152,8 @@
     {
       "track_index": 9,
       "song_id": "song_10e264e854",
-      "start_seconds": 3044,
-      "end_seconds": 3258,
+      "start_seconds": 3027,
+      "end_seconds": 3255,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "AZKi - Fake.Fake.Fake",
@@ -168,8 +168,8 @@
     {
       "track_index": 10,
       "song_id": "song_0bcca684ac",
-      "start_seconds": 3317,
-      "end_seconds": 3594,
+      "start_seconds": 3319,
+      "end_seconds": 3590,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "AZKi - いのち",
