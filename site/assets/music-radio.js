@@ -664,6 +664,18 @@
     selPl.onchange = syncDefaultTitle;
     fTitle.appendChild(inTitle);
 
+    // Optional host nickname (never exposes Google real name)
+    const uStateNow = root.HoloUser ? root.HoloUser.getState() : null;
+    const savedNick = String(uStateNow?.user?.settings?.display_name || "").trim();
+    const fNick = el("div", "mz-pl-field");
+    fNick.appendChild(el("label", "", "台主暱稱（選填）"));
+    const inNick = el("input", "mz-pl-input");
+    inNick.type = "text";
+    inNick.maxLength = 30;
+    inNick.value = savedNick;
+    inNick.placeholder = "留空則使用 Discord 名稱或隱藏（不會顯示 Google 實名）";
+    fNick.appendChild(inNick);
+
     // Mode selector: marathon_24h vs dj_live
     const fMode = el("div", "mz-pl-field");
     fMode.appendChild(el("label", "", T("radioModeSelectLabel")));
@@ -715,6 +727,10 @@
         return;
       }
       launchBtn.disabled = true;
+      const nextNick = inNick.value.trim();
+      if (nextNick !== savedNick && root.HoloUser && typeof root.HoloUser.updateSettings === "function") {
+        await root.HoloUser.updateSettings({ display_name: nextNick }).catch(() => {});
+      }
       const res = await apiFetch("/api/radio/rooms", {
         method: "POST",
         json: {
@@ -737,7 +753,7 @@
       }
     };
 
-    card.append(fPl, fTitle, fMode, fVis);
+    card.append(fPl, fTitle, fNick, fMode, fVis);
     if (fDiscord) card.appendChild(fDiscord);
     card.appendChild(launchBtn);
     backdrop.appendChild(card);

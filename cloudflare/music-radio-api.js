@@ -303,12 +303,25 @@ function serializePlaylistItemForRadio(row) {
   };
 }
 
+function resolvePublicHandle(settingsJson, dcName) {
+  const s = parseJsonSafe(settingsJson, {});
+  const custom = cleanLine(s?.display_name || "", 30);
+  if (custom) return custom;
+  const dc = cleanLine(dcName || "", 40);
+  if (dc) return dc;
+  return "";
+}
+
 function serializeRoomRow(row, currentUserId, snapshot = null) {
   const voiceConfig = parseJsonSafe(row.voice_config_json, {});
+  const resolvedOwner =
+    row.owner_settings_json !== undefined || row.owner_dc_name !== undefined
+      ? resolvePublicHandle(row.owner_settings_json, row.owner_dc_name)
+      : cleanLine(row.owner_name || "", 40);
   return {
     id: row.id,
     owner_user_id: row.owner_user_id,
-    owner_name: row.owner_name || "",
+    owner_name: resolvedOwner,
     is_host: Boolean(currentUserId && currentUserId === row.owner_user_id),
     playlist_id: row.playlist_id,
     playlist_title: row.playlist_title || "",
@@ -334,7 +347,8 @@ function serializeRoomRow(row, currentUserId, snapshot = null) {
 export async function fetchRoomWithPlaylistItems(env, roomId) {
   const roomRow = await env.USER_DB.prepare(
     `SELECT r.*,
-            COALESCE(u.name, '') AS owner_name,
+            COALESCE(u.settings_json, '{}') AS owner_settings_json,
+            (SELECT ui.provider_username FROM user_identities ui WHERE ui.user_id = u.id AND ui.provider = 'discord' LIMIT 1) AS owner_dc_name,
             COALESCE(p.title, '') AS playlist_title,
             COALESCE(p.cover_video_id, '') AS cover_video_id,
             COALESCE(p.item_count, 0) AS item_count,
@@ -573,7 +587,8 @@ async function handleListRadioRooms(request, env, url, helpers) {
   const res = mineOnly
     ? await env.USER_DB.prepare(
         `SELECT r.*,
-                COALESCE(u.name, '') AS owner_name,
+                COALESCE(u.settings_json, '{}') AS owner_settings_json,
+                (SELECT ui.provider_username FROM user_identities ui WHERE ui.user_id = u.id AND ui.provider = 'discord' LIMIT 1) AS owner_dc_name,
                 COALESCE(p.title, '') AS playlist_title,
                 COALESCE(p.cover_video_id, '') AS cover_video_id,
                 COALESCE(p.item_count, 0) AS item_count,
@@ -589,7 +604,8 @@ async function handleListRadioRooms(request, env, url, helpers) {
         .all()
     : await env.USER_DB.prepare(
         `SELECT r.*,
-                COALESCE(u.name, '') AS owner_name,
+                COALESCE(u.settings_json, '{}') AS owner_settings_json,
+                (SELECT ui.provider_username FROM user_identities ui WHERE ui.user_id = u.id AND ui.provider = 'discord' LIMIT 1) AS owner_dc_name,
                 COALESCE(p.title, '') AS playlist_title,
                 COALESCE(p.cover_video_id, '') AS cover_video_id,
                 COALESCE(p.item_count, 0) AS item_count,
@@ -1028,7 +1044,7 @@ async function handleRadioWebSocketUpgrade(request, env, url, roomId, helpers) {
       if (uRow) {
         const uSettings = parseJsonSafe(uRow.settings_json, {});
         const customName = cleanLine(uSettings.display_name || "", 30);
-        displayName = customName || cleanLine(uRow.dc_name || uRow.name || "", 40);
+        displayName = customName || cleanLine(uRow.dc_name || "", 40) || "匿名聽眾";
         const rawAv = String(uRow.avatar || "").trim();
         if (rawAv.startsWith("https://") && rawAv.length <= 300) {
           displayAvatar = rawAv;

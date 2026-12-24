@@ -183,6 +183,17 @@ export function computeMedianInt(values) {
   return Math.round((nums[mid - 1] + nums[mid]) / 2);
 }
 
+function resolvePlaylistPublicHandle(settingsJson, dcName) {
+  try {
+    const s = JSON.parse(settingsJson || "{}");
+    const custom = String(s?.display_name || "").replace(/\s+/g, " ").trim().slice(0, 30);
+    if (custom) return custom;
+  } catch {
+    // ignore
+  }
+  return String(dcName || "").replace(/\s+/g, " ").trim().slice(0, 40);
+}
+
 function serializePlaylistRow(row, currentUserId, ownerName = "") {
   let voiceConfig = {};
   try {
@@ -191,10 +202,15 @@ function serializePlaylistRow(row, currentUserId, ownerName = "") {
   } catch {
     voiceConfig = {};
   }
+  const resolvedOwner =
+    ownerName ||
+    (row.owner_settings_json !== undefined || row.owner_dc_name !== undefined
+      ? resolvePlaylistPublicHandle(row.owner_settings_json, row.owner_dc_name)
+      : row.owner_name || "");
   return {
     id: row.id,
     owner_user_id: row.owner_user_id,
-    owner_name: ownerName || row.owner_name || "",
+    owner_name: resolvedOwner,
     is_owner: Boolean(currentUserId && currentUserId === row.owner_user_id),
     title: row.title,
     description: row.description || "",
@@ -650,7 +666,9 @@ async function handleListPlaylists(request, env, url, helpers) {
 
   if (discover === "public") {
     const res = await env.USER_DB.prepare(
-      `SELECT p.*, COALESCE(u.name, '') AS owner_name
+      `SELECT p.*,
+              COALESCE(u.settings_json, '{}') AS owner_settings_json,
+              (SELECT ui.provider_username FROM user_identities ui WHERE ui.user_id = u.id AND ui.provider = 'discord' LIMIT 1) AS owner_dc_name
        FROM playlists p
        LEFT JOIN users u ON u.id = p.owner_user_id
        WHERE p.visibility = 'public' AND p.item_count > 0
@@ -659,7 +677,7 @@ async function handleListPlaylists(request, env, url, helpers) {
     ).all();
     return helpers.jsonResponse({
       ok: true,
-      playlists: (res.results || []).map((r) => serializePlaylistRow(r, currentUserId, r.owner_name)),
+      playlists: (res.results || []).map((r) => serializePlaylistRow(r, currentUserId)),
     });
   }
 
@@ -840,7 +858,9 @@ async function handleGetPlaylistDetail(request, env, playlistId, helpers) {
 
   const currentUserId = await helpers.getSessionUserId(request, env);
   const plRow = await env.USER_DB.prepare(
-    `SELECT p.*, COALESCE(u.name, '') AS owner_name
+    `SELECT p.*,
+            COALESCE(u.settings_json, '{}') AS owner_settings_json,
+            (SELECT ui.provider_username FROM user_identities ui WHERE ui.user_id = u.id AND ui.provider = 'discord' LIMIT 1) AS owner_dc_name
      FROM playlists p
      LEFT JOIN users u ON u.id = p.owner_user_id
      WHERE p.id = ?`

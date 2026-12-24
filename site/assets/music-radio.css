@@ -226,10 +226,16 @@
 .mz-radio-card-actions {
   display: flex;
   align-items: center;
-  gap: 7px;
+  gap: 6px;
   margin-top: auto;
   padding-top: 4px;
-  flex-wrap: wrap;
+  flex-wrap: nowrap;
+}
+.mz-radio-card-actions .mz-pl-mini-btn {
+  padding: 0 9px;
+  font-size: 12px;
+  white-space: nowrap;
+  flex-shrink: 0;
 }
 
 /* Player Live Radio Synchronization Bar */
