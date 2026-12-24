@@ -2382,6 +2382,15 @@ html[data-theme="dark"] .tz-art-switcher {
   word-break: break-word;
 }
 
+.tz-visit-emoji {
+  display: inline-block;
+  width: 1.3em;
+  height: 1.3em;
+  vertical-align: -0.22em;
+  margin: 0 1px;
+  object-fit: contain;
+}
+
 .tz-visit-stream {
   font-size: 11px;
   color: var(--muted);

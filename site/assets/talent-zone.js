@@ -107,6 +107,30 @@
       .replace(/'/g, "&#39;");
   }
 
+  const YT_EMOJI_TOKEN_RE = /(:[^:\s]+:)?(https:\/\/(?:yt3\.ggpht\.com|yt3\.googleusercontent\.com|lh3\.googleusercontent\.com)\/[^\s<>"]+)/g;
+
+  function renderVisitTextHtml(str) {
+    const raw = String(str ?? "");
+    let out = "";
+    let lastIndex = 0;
+    YT_EMOJI_TOKEN_RE.lastIndex = 0;
+    let m;
+    while ((m = YT_EMOJI_TOKEN_RE.exec(raw)) !== null) {
+      if (m.index > lastIndex) {
+        out += esc(raw.slice(lastIndex, m.index));
+      }
+      const code = m[1] || "";
+      const url = m[2];
+      const label = code || "emoji";
+      out += `<img class="tz-visit-emoji" src="${esc(url)}" alt="${esc(label)}" title="${esc(label)}" loading="lazy" referrerpolicy="no-referrer">`;
+      lastIndex = m.index + m[0].length;
+    }
+    if (lastIndex < raw.length) {
+      out += esc(raw.slice(lastIndex));
+    }
+    return out;
+  }
+
   function thumbUrl(videoId) {
     return `https://i.ytimg.com/vi/${encodeURIComponent(videoId)}/hqdefault.jpg`;
   }
@@ -1581,8 +1605,8 @@
             <span class="tz-visit-who">${esc(who)}</span>
             ${item.d ? `<span class="tz-visit-date">${esc(item.d)}</span>` : ""}
           </div>
-          <div class="tz-visit-zh">${esc(mainText)}</div>
-          ${showOrig ? `<div class="tz-visit-orig">${esc(item.orig)}</div>` : ""}
+          <div class="tz-visit-zh">${renderVisitTextHtml(mainText)}</div>
+          ${showOrig ? `<div class="tz-visit-orig">${renderVisitTextHtml(item.orig)}</div>` : ""}
           ${item.t ? `<div class="tz-visit-stream">${esc(item.t)}</div>` : ""}
         </a>
       `;
