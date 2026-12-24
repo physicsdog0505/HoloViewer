@@ -1039,22 +1039,23 @@
     box.appendChild(legend);
 
     const W = 920;
-    const H = 176;
-    const padL = 42;
+    const H = 184;
+    const padL = 48;
     const padR = 24;
-    const padT = 22;
+    const padT = 24;
     const padB = 28;
     const plotW = W - padL - padR;
     const plotH = H - padT - padB;
     const baseY = padT + plotH;
     const maxSec = Math.max(600, ...keys.map((s) => s.totalSec));
+    const useBarChart = keys.length <= 14;
 
     const svg = svgEl("svg", { viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": "觀看時長趨勢圖" });
     const defs = svgEl("defs");
 
     const totalGrad = svgEl("linearGradient", { id: "hv-total-grad", x1: "0", y1: "0", x2: "0", y2: "1" });
-    totalGrad.appendChild(svgEl("stop", { offset: "0%", "stop-color": "#1a73e8", "stop-opacity": hasOverlay ? "0.13" : "0.32" }));
-    totalGrad.appendChild(svgEl("stop", { offset: "100%", "stop-color": "#1a73e8", "stop-opacity": "0.02" }));
+    totalGrad.appendChild(svgEl("stop", { offset: "0%", "stop-color": "#1a73e8", "stop-opacity": hasOverlay ? "0.18" : (useBarChart ? "0.88" : "0.32") }));
+    totalGrad.appendChild(svgEl("stop", { offset: "100%", "stop-color": "#1a73e8", "stop-opacity": hasOverlay ? "0.06" : (useBarChart ? "0.55" : "0.02") }));
     defs.appendChild(totalGrad);
 
     activeIds.forEach((cid, idx) => {
@@ -1082,29 +1083,113 @@
       svg.appendChild(lbl);
     }
 
+    const slotW = plotW / Math.max(1, keys.length);
     const totalPts = keys.map((pt, i) => ({
       ...pt,
-      x: keys.length === 1 ? padL + plotW / 2 : padL + (i / (keys.length - 1)) * plotW,
+      x: useBarChart
+        ? padL + slotW * (i + 0.5)
+        : (keys.length === 1 ? padL + plotW / 2 : padL + (i / (keys.length - 1)) * plotW),
       y: padT + plotH * (1 - pt.totalSec / maxSec),
     }));
 
-    // Layer 1 (Background): Total trend
-    if (totalPts.length === 1 && totalPts[0].totalSec > 0) {
-      const p0 = totalPts[0];
-      const barW = 36;
-      const barH = Math.max(2, baseY - p0.y);
-      svg.appendChild(svgEl("rect", {
-        x: (p0.x - barW / 2).toFixed(1),
-        y: p0.y.toFixed(1),
-        width: String(barW),
-        height: barH.toFixed(1),
-        rx: "6",
-        fill: "url(#hv-total-grad)",
-        stroke: "#1a73e8",
-        "stroke-opacity": hasOverlay ? "0.32" : "0.65",
-        "stroke-width": "1.5",
-      }));
+    const labelStep = keys.length > 15 ? 3 : 1;
+
+    if (useBarChart) {
+      const maxTotalBarW = Math.min(48, Math.max(14, slotW * 0.52));
+      // Layer 1: Total bars (solid blue when no overlay, soft backdrop when comparing members)
+      totalPts.forEach((pt) => {
+        if (pt.totalSec <= 0) return;
+        const barH = Math.max(3, baseY - pt.y);
+        const rect = svgEl("rect", {
+          x: (pt.x - maxTotalBarW / 2).toFixed(1),
+          y: pt.y.toFixed(1),
+          width: maxTotalBarW.toFixed(1),
+          height: barH.toFixed(1),
+          rx: "6",
+          fill: "url(#hv-total-grad)",
+          stroke: "#1a73e8",
+          "stroke-opacity": hasOverlay ? "0.28" : "0.85",
+          "stroke-width": hasOverlay ? "1" : "1.2",
+          class: pt.drillMonth ? "me-trend-dot" : "",
+        });
+        const t = svgEl("title");
+        t.textContent = `${pt.key}：${formatDuration(pt.totalSec)}${pt.drillMonth ? "（點擊切換至該月）" : ""}`;
+        rect.appendChild(t);
+        if (pt.drillMonth) {
+          rect.addEventListener("click", () => {
+            selectedYear = pt.drillMonth.year;
+            selectedMonth = `${pt.drillMonth.year}-${pt.drillMonth.mm}`;
+            currentRange = "month";
+            $("meYearSelect").value = selectedYear;
+            resetMonthSelector(true);
+            $("meMonthSelect").value = pt.drillMonth.mm;
+            updateRangeControlStyles();
+            loadDashboard();
+          });
+        }
+        svg.appendChild(rect);
+        if (!hasOverlay) {
+          const valLbl = svgEl("text", {
+            x: pt.x.toFixed(1),
+            y: Math.max(12, pt.y - 7).toFixed(1),
+            "text-anchor": "middle",
+            fill: "currentColor",
+            "fill-opacity": "0.82",
+            "font-size": "11",
+            "font-weight": "700",
+          });
+          valLbl.textContent = formatShortDuration(pt.totalSec);
+          svg.appendChild(valLbl);
+        }
+      });
+
+      // Layer 2: Member comparison grouped bars inside each slot
+      if (hasOverlay) {
+        const n = activeIds.length;
+        const innerGap = 3;
+        const groupW = Math.min(maxTotalBarW * 0.92, n * 24 + (n - 1) * innerGap);
+        const subW = Math.max(6, (groupW - (n - 1) * innerGap) / n);
+        totalPts.forEach((pt) => {
+          const startX = pt.x - groupW / 2;
+          activeIds.forEach((cid, idx) => {
+            const mSec = Number(pt.perMember[cid] || 0);
+            if (mSec <= 0) return;
+            const info = memberById.get(cid);
+            const color = info?.accent || "#e53935";
+            const my = padT + plotH * (1 - mSec / maxSec);
+            const mh = Math.max(3, baseY - my);
+            const mx = startX + idx * (subW + innerGap);
+            const rect = svgEl("rect", {
+              x: mx.toFixed(1),
+              y: my.toFixed(1),
+              width: subW.toFixed(1),
+              height: mh.toFixed(1),
+              rx: "4",
+              fill: color,
+              "fill-opacity": "0.88",
+            });
+            const pct = pt.totalSec > 0 ? Math.round((mSec / pt.totalSec) * 100) : 0;
+            const t = svgEl("title");
+            t.textContent = `${pt.key} · ${info?.name || cid}：${formatDuration(mSec)} / 全體 ${formatDuration(pt.totalSec)}（${pct}%）`;
+            rect.appendChild(t);
+            svg.appendChild(rect);
+            if (n <= 2) {
+              const valLbl = svgEl("text", {
+                x: (mx + subW / 2).toFixed(1),
+                y: Math.max(12, my - 6).toFixed(1),
+                "text-anchor": "middle",
+                fill: color,
+                "font-size": "10.5",
+                "font-weight": "700",
+              });
+              valLbl.textContent = formatShortDuration(mSec);
+              svg.appendChild(valLbl);
+            }
+          });
+        });
+      }
     } else {
+      // Polyline chart for > 14 data points (e.g. 30d, full month, 24h)
       const totalPaths = buildSmoothPaths(totalPts, baseY);
       if (totalPaths.areaD) {
         svg.appendChild(svgEl("path", { d: totalPaths.areaD, fill: "url(#hv-total-grad)" }));
@@ -1116,113 +1201,78 @@
           "stroke-width": hasOverlay ? "1.8" : "2.4",
           "stroke-dasharray": hasOverlay ? "4 4" : "none",
           "stroke-linecap": "round",
+          "stroke-linejoin": "round",
         }));
       }
-    }
 
-    // Layer 2+ (Foreground): Each selected member in her own accent color
-    const labelStep = keys.length > 15 ? 3 : 1;
-    if (hasOverlay) {
-      const placedLabelsByCol = new Map(); // colIndex -> array of label Y positions to avoid overlap
-      activeIds.forEach((cid, idx) => {
-        const info = memberById.get(cid);
-        const color = info?.accent || "#e53935";
-        const mPts = keys.map((pt, i) => {
-          const mSec = Number(pt.perMember[cid] || 0);
-          return { ...pt, colIndex: i, mSec, x: totalPts[i].x, y: padT + plotH * (1 - mSec / maxSec) };
+      if (hasOverlay) {
+        activeIds.forEach((cid, idx) => {
+          const info = memberById.get(cid);
+          const color = info?.accent || "#e53935";
+          const mPts = keys.map((pt, i) => {
+            const mSec = Number(pt.perMember[cid] || 0);
+            return { ...pt, colIndex: i, mSec, x: totalPts[i].x, y: padT + plotH * (1 - mSec / maxSec) };
+          });
+          const mPaths = buildSmoothPaths(mPts, baseY);
+          if (mPaths.areaD) {
+            svg.appendChild(svgEl("path", { d: mPaths.areaD, fill: `url(#hv-mem-grad-${idx})` }));
+            svg.appendChild(svgEl("path", {
+              d: mPaths.lineD,
+              fill: "none",
+              stroke: color,
+              "stroke-width": "2.5",
+              "stroke-linecap": "round",
+              "stroke-linejoin": "round",
+            }));
+          }
+          mPts.forEach((pt) => {
+            if (pt.mSec <= 0) return;
+            const dot = svgEl("circle", {
+              cx: pt.x.toFixed(1),
+              cy: pt.y.toFixed(1),
+              r: "4",
+              fill: color,
+              stroke: "#ffffff",
+              "stroke-width": "1.5",
+              class: "me-trend-dot",
+            });
+            const pct = pt.totalSec > 0 ? Math.round((pt.mSec / pt.totalSec) * 100) : 0;
+            const t = svgEl("title");
+            t.textContent = `${pt.key} · ${info?.name || cid}：${formatDuration(pt.mSec)} / 全體 ${formatDuration(pt.totalSec)}（${pct}%）`;
+            dot.appendChild(t);
+            svg.appendChild(dot);
+          });
         });
-        const mPaths = buildSmoothPaths(mPts, baseY);
-        if (mPaths.areaD) {
-          svg.appendChild(svgEl("path", { d: mPaths.areaD, fill: `url(#hv-mem-grad-${idx})` }));
-          svg.appendChild(svgEl("path", {
-            d: mPaths.lineD,
-            fill: "none",
-            stroke: color,
-            "stroke-width": "2.5",
-            "stroke-linecap": "round",
-          }));
-        }
-        mPts.forEach((pt) => {
-          if (pt.mSec <= 0) return;
+      } else {
+        totalPts.forEach((pt) => {
+          if (pt.totalSec <= 0) return;
           const dot = svgEl("circle", {
             cx: pt.x.toFixed(1),
             cy: pt.y.toFixed(1),
-            r: "4.2",
-            fill: color,
+            r: "3.8",
+            fill: "#1a73e8",
             stroke: "#ffffff",
             "stroke-width": "1.5",
             class: "me-trend-dot",
           });
-          const pct = pt.totalSec > 0 ? Math.round((pt.mSec / pt.totalSec) * 100) : 0;
           const t = svgEl("title");
-          t.textContent = `${pt.key} · ${info?.name || cid}：${formatDuration(pt.mSec)} / 全體 ${formatDuration(pt.totalSec)}（${pct}%）`;
+          t.textContent = `${pt.key}：${formatDuration(pt.totalSec)}${pt.drillMonth ? "（點擊切換至該月）" : ""}`;
           dot.appendChild(t);
-          svg.appendChild(dot);
-          if (keys.length <= 14) {
-            const usedYs = placedLabelsByCol.get(pt.colIndex) || [];
-            let lblY = pt.y - 9;
-            while (usedYs.some((uy) => Math.abs(uy - lblY) < 12)) {
-              lblY -= 12;
-            }
-            lblY = Math.max(11, lblY);
-            usedYs.push(lblY);
-            placedLabelsByCol.set(pt.colIndex, usedYs);
-            const valLbl = svgEl("text", {
-              x: pt.x.toFixed(1),
-              y: lblY.toFixed(1),
-              "text-anchor": "middle",
-              fill: color,
-              "font-size": "10.5",
-              "font-weight": "700",
+          if (pt.drillMonth) {
+            dot.addEventListener("click", () => {
+              selectedYear = pt.drillMonth.year;
+              selectedMonth = `${pt.drillMonth.year}-${pt.drillMonth.mm}`;
+              currentRange = "month";
+              $("meYearSelect").value = selectedYear;
+              resetMonthSelector(true);
+              $("meMonthSelect").value = pt.drillMonth.mm;
+              updateRangeControlStyles();
+              loadDashboard();
             });
-            valLbl.textContent = formatShortDuration(pt.mSec);
-            svg.appendChild(valLbl);
           }
+          svg.appendChild(dot);
         });
-      });
-    } else {
-      totalPts.forEach((pt) => {
-        if (pt.totalSec <= 0 && keys.length > 12) return;
-        const dot = svgEl("circle", {
-          cx: pt.x.toFixed(1),
-          cy: pt.y.toFixed(1),
-          r: pt.totalSec > 0 ? "4.2" : "2.6",
-          fill: pt.totalSec > 0 ? "#1a73e8" : "currentColor",
-          "fill-opacity": pt.totalSec > 0 ? "1" : "0.22",
-          stroke: "#ffffff",
-          "stroke-width": "1.5",
-          class: "me-trend-dot",
-        });
-        const t = svgEl("title");
-        t.textContent = `${pt.key}：${formatDuration(pt.totalSec)}${pt.drillMonth ? "（點擊切換至該月）" : ""}`;
-        dot.appendChild(t);
-        if (pt.drillMonth) {
-          dot.addEventListener("click", () => {
-            selectedYear = pt.drillMonth.year;
-            selectedMonth = `${pt.drillMonth.year}-${pt.drillMonth.mm}`;
-            currentRange = "month";
-            $("meYearSelect").value = selectedYear;
-            resetMonthSelector(true);
-            $("meMonthSelect").value = pt.drillMonth.mm;
-            updateRangeControlStyles();
-            loadDashboard();
-          });
-        }
-        svg.appendChild(dot);
-        if (pt.totalSec > 0 && keys.length <= 14) {
-          const valLbl = svgEl("text", {
-            x: pt.x.toFixed(1),
-            y: (pt.y - 9).toFixed(1),
-            "text-anchor": "middle",
-            fill: "currentColor",
-            "fill-opacity": "0.75",
-            "font-size": "10.5",
-            "font-weight": "600",
-          });
-          valLbl.textContent = formatShortDuration(pt.totalSec);
-          svg.appendChild(valLbl);
-        }
-      });
+      }
     }
 
     // X-axis labels

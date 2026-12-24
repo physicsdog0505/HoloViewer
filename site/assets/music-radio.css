@@ -231,9 +231,12 @@
   padding-top: 4px;
   flex-wrap: nowrap;
 }
-.mz-radio-card-actions .mz-pl-mini-btn {
+.mz-radio-card-actions > button {
   padding: 0 9px;
+  min-height: 30px;
+  height: 30px;
   font-size: 12px;
+  line-height: 1;
   white-space: nowrap;
   flex-shrink: 0;
 }

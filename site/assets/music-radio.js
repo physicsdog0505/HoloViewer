@@ -1830,6 +1830,14 @@
     }
     // Preload public room count quietly in background
     loadRadioLobby(false).catch(() => {});
+    try {
+      const sp = new URLSearchParams(location.search || "");
+      if (sp.get("tab") === "radio") {
+        openRadioTab();
+      }
+    } catch {
+      // ignore
+    }
   }
 
   root.HoloMusicRadio = Object.freeze({
