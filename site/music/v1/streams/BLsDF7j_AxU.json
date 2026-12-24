@@ -1,0 +1,179 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "BLsDF7j_AxU",
+  "channel_id": "UChAnqc_AY5_I3Px5dig3X1Q",
+  "channel_name": "Inugami Korone",
+  "group": "JP",
+  "member_status": "active",
+  "title": "クリスマスイブ🎄カウントダウン!?!?",
+  "published_at": "2026-12-23T14:41:54.000Z",
+  "duration_seconds": 4703,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "vod_transcript",
+  "participants": [
+    "戌神ころね"
+  ],
+  "stream_summary_zh_tw": "1 小時 16 分聖誕夜 3D 倒數直播：測試新 3D 打光與麥克風連唱 3 曲（〈あわてんぼうのサンタクロース〉、〈粉雪〉、〈DIAMONDS〉），午夜發生聖誕樹／蛋糕／椅子全部黏身的「塊魂」趣味穿模；透露提議「全員雪花ラミィ」連動，並預告 12/24 會員 ASMR 與 12/25 上午聖誕台。",
+  "track_count": 3,
+  "playable_track_count": 3,
+  "talk_chapter_count": 6,
+  "clip_count": 4,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_083e5d907f",
+      "start_seconds": 437,
+      "end_seconds": 613,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "あわてんぼうのサンタクロース",
+      "title_canonical": "あわてんぼうのサンタクロース",
+      "original_artist": "作詞：吉岡治 / 作曲：小林亜星",
+      "singers": [
+        "戌神ころね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_6f50273864",
+      "start_seconds": 686,
+      "end_seconds": 965,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "粉雪",
+      "title_canonical": "粉雪",
+      "original_artist": "レミオロメン",
+      "singers": [
+        "戌神ころね"
+      ],
+      "version_note": "Remioromen 經典抒情歌曲翻唱",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_bc3195b912",
+      "start_seconds": 1523,
+      "end_seconds": 1760,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "DIAMONDS",
+      "title_canonical": "DIAMONDS",
+      "original_artist": "PRINCESS PRINCESS",
+      "singers": [
+        "戌神ころね"
+      ],
+      "version_note": "PRINCESS PRINCESS 名曲翻唱",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 437,
+      "title_zh_tw": "新 3D 打光測試與開場閒聊",
+      "summary_zh_tw": "開場展示全新的 3D 燈光效果與柔焦氛圍，調整可愛的站姿與視角，並準備進行接下來的歌回測試。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 613,
+      "end_seconds": 1099,
+      "title_zh_tw": "演唱〈粉雪〉與倒數計時",
+      "summary_zh_tw": "演唱完第一首歌曲後，接著挑戰演唱レミオロメン的〈粉雪〉，並倒數迎接聖誕夜的到來。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1099,
+      "end_seconds": 1523,
+      "title_zh_tw": "聖誕夜倒數與「塊魂」穿模事故",
+      "summary_zh_tw": "平安夜倒數瞬間模型發生嚴重穿模，聖誕樹、蛋糕、電競椅全黏在身上，引發爆笑的除錯與重設房間風波。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1760,
+      "end_seconds": 2700,
+      "title_zh_tw": "歌回設定反思與麥克風音量討論",
+      "summary_zh_tw": "演唱完第三首〈DIAMONDS〉後，回顧剛才的唱歌測試，並與聊天室討論麥克風收音、破音與增益調節的問題。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2700,
+      "end_seconds": 3780,
+      "title_zh_tw": "麥克風切換測試與對「結束」的感性話題",
+      "summary_zh_tw": "嘗試切換不同的麥克風測試音質，並聊到自己急性子的個性、不擅長面對歡樂時光結束的心情，以及與觀眾之間的深厚羈絆。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 3780,
+      "end_seconds": 4575,
+      "title_zh_tw": "企劃發想、雜魚師匠與尾聲致意",
+      "summary_zh_tw": "提到想辦「全員雪花ラミィ」企劃並現場發送訊息邀約，吐槽聊天室各種搞笑梗，最後向收看直播的觀眾表達感謝並預告後續行程。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "6_KFaiweWwE",
+      "title": "ころねまたかなたんに音量と機材調整助けてもらうw【戌神ころね/ホロライブ切り抜き】",
+      "channel_name": "ホロDEV_ISの部屋",
+      "published_at": null,
+      "duration_seconds": 666,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "cs3IQIgJzUk",
+      "title": "粉雪を原曲キーで歌いサビで爆死するころさんw【戌神ころね】 #Shorts  #ホロライブ #戌神ころね #vtuber #hololive",
+      "channel_name": "エピログch【ホロライブ切り抜きエピソードログ】",
+      "published_at": null,
+      "duration_seconds": 58,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "iEYB36b6BZg",
+      "title": "【Waterpark Simulator】プールをXmas仕様にした結果 最悪のレビューをされるころね【戌神ころね/ホロライブ切り抜き】",
+      "channel_name": "エピログch【ホロライブ切り抜きエピソードログ】",
+      "published_at": null,
+      "duration_seconds": 595,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "rIK3vCjmGDw",
+      "title": "声が無限反響して増殖するころさんw【戌神ころね】 #Shorts  #ホロライブ #戌神ころね #vtuber #hololive",
+      "channel_name": "エピログch【ホロライブ切り抜きエピソードログ】",
+      "published_at": null,
+      "duration_seconds": 46,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "BLsDF7j_AxU",
+  "source_generated_at": "2026-12-24T01:30:59Z"
+}
