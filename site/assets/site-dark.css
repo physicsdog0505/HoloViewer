@@ -51,10 +51,10 @@
 .st-ico-sun {
   display: none;
 }
-/* Ensure .live-channel-rail clears all 8 .rail-nav items (bottom of 論 is at 468px) */
+/* Ensure .live-channel-rail clears all 9 .rail-nav items (including 我) */
 .live-channel-rail {
-  top: 482px;
-  max-height: calc(100vh - 494px);
+  top: 524px;
+  max-height: calc(100vh - 532px);
 }
 
 /* ==========================================================================
@@ -422,14 +422,14 @@
   background: #32323c;
 }
 
-/* 5. Left live channel avatar rail */
+/* 5. Left live channel avatar rail (unified inside .client-rail) */
 :root[data-theme="dark"] .live-channel-rail {
-  background: rgba(20, 20, 24, 0.96);
-  border: 1px solid var(--line);
+  background: transparent;
+  border: 0;
 }
 :root[data-theme="dark"] .live-channel-rail:hover,
 :root[data-theme="dark"] .live-channel-rail:focus-within {
-  box-shadow: 8px 8px 24px rgba(0, 0, 0, 0.48);
+  box-shadow: none;
 }
 :root[data-theme="dark"] .live-channel-avatar {
   background: #1b1b1f;
@@ -825,9 +825,9 @@
   :root:not([data-theme="light"]) .history-nav-button { color: var(--text); background: var(--surface-2); border-color: var(--line); }
   :root:not([data-theme="light"]) .subtle-action:hover,
   :root:not([data-theme="light"]) .history-nav-button:hover { background: #32323c; }
-  :root:not([data-theme="light"]) .live-channel-rail { background: rgba(20, 20, 24, 0.96); border: 1px solid var(--line); }
+  :root:not([data-theme="light"]) .live-channel-rail { background: transparent; border: 0; }
   :root:not([data-theme="light"]) .live-channel-rail:hover,
-  :root:not([data-theme="light"]) .live-channel-rail:focus-within { box-shadow: 8px 8px 24px rgba(0, 0, 0, 0.48); }
+  :root:not([data-theme="light"]) .live-channel-rail:focus-within { box-shadow: none; }
   :root:not([data-theme="light"]) .live-channel-avatar { background: #1b1b1f; color: #f3f2f0; }
   :root:not([data-theme="light"]) .live-channel-avatar i { border-color: #1b1b1f; }
   :root:not([data-theme="light"]) .live-channel-rail-item:hover,
