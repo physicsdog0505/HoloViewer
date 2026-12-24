@@ -496,32 +496,94 @@
       svg.appendChild(orbitG);
     });
 
-    // Place watched members on non-overlapping inner rings + hairline stellar filaments
+    // Place watched members using percentage-driven Star System Core rules:
+    // - Single Oshi (1 center star): #1 >= 50% (or only 1 watched member)
+    // - Binary Oshi (2 orbiting core stars): #1 < 50%, (#1 + #2) >= 60% and #2 >= 15%
+    // - Trinary Oshi (3 orbiting core stars): (#1 + #2 + #3) >= 60% and #3 >= 12%
+    // - DD Cluster (0 center hog): distributed rings around center
     const watchedOrbitG = svgEl("g", { class: "me-orbit-group me-orbit-watched" });
     watchedOrbitG.style.transformOrigin = `${cx}px ${cy}px`;
     svg.appendChild(watchedOrbitG);
 
-    const innerRing1 = watched.slice(1, 7);
-    const innerRing2 = watched.slice(7);
+    const pctAt = (idx) => (watched[idx] ? Number(statByCh.get(watched[idx].channel_id)?.percentage || 0) : 0);
+    let coreCount = 0;
+    if (watched.length === 1 || pctAt(0) >= 50) {
+      coreCount = Math.min(1, watched.length);
+    } else if (watched.length >= 2 && pctAt(0) + pctAt(1) >= 60 && pctAt(1) >= 15) {
+      coreCount = 2;
+    } else if (watched.length >= 3 && pctAt(0) + pctAt(1) + pctAt(2) >= 60 && pctAt(2) >= 12) {
+      coreCount = 3;
+    } else {
+      coreCount = 0;
+    }
+
+    const placedCore = [];
     const placedInner = [];
+
+    if (coreCount === 1) {
+      placedCore.push({ m: watched[0], rankIdx: 0, x: cx, y: cy, radius: 60, stationary: true });
+    } else if (coreCount === 2) {
+      for (let i = 0; i < 2; i++) {
+        const a = i * Math.PI - 0.35;
+        placedCore.push({
+          m: watched[i],
+          rankIdx: i,
+          x: cx + Math.cos(a) * 48,
+          y: cy + Math.sin(a) * 48,
+          radius: 44,
+          stationary: false,
+        });
+      }
+    } else if (coreCount === 3) {
+      for (let i = 0; i < 3; i++) {
+        const a = (i / 3) * Math.PI * 2 - Math.PI / 2;
+        placedCore.push({
+          m: watched[i],
+          rankIdx: i,
+          x: cx + Math.cos(a) * 56,
+          y: cy + Math.sin(a) * 56,
+          radius: 38,
+          stationary: false,
+        });
+      }
+    }
+
+    const restWatched = watched.slice(coreCount);
+    const ring1Cap = coreCount === 0 ? 5 : 6;
+    const innerRing1 = restWatched.slice(0, ring1Cap);
+    const innerRing2 = restWatched.slice(ring1Cap);
+    const ring1Dist = coreCount === 0 ? 84 : (coreCount === 1 ? 124 : (coreCount === 2 ? 140 : 146));
+    const ring2Dist = coreCount === 0 ? 168 : (coreCount === 1 ? 192 : 198);
+    const ring1Rad = coreCount === 0 ? 35 : (coreCount === 1 ? 37 : 32);
+    const ring2Rad = coreCount === 0 ? 27 : 25;
 
     innerRing1.forEach((m, i) => {
       const a = (i / Math.max(1, innerRing1.length)) * Math.PI * 2 - Math.PI / 2 + 0.25;
-      placedInner.push({ m, rankIdx: i + 1, x: cx + Math.cos(a) * 122, y: cy + Math.sin(a) * 122, ring: 1 });
+      placedInner.push({ m, rankIdx: coreCount + i, x: cx + Math.cos(a) * ring1Dist, y: cy + Math.sin(a) * ring1Dist, ring: 1, radius: ring1Rad });
     });
     innerRing2.forEach((m, i) => {
       const a = (i / Math.max(1, innerRing2.length)) * Math.PI * 2 - Math.PI / 2 + 0.75;
-      placedInner.push({ m, rankIdx: i + 1 + innerRing1.length, x: cx + Math.cos(a) * 192, y: cy + Math.sin(a) * 192, ring: 2 });
+      placedInner.push({ m, rankIdx: coreCount + ring1Cap + i, x: cx + Math.cos(a) * ring2Dist, y: cy + Math.sin(a) * ring2Dist, ring: 2, radius: ring2Rad });
     });
 
-    // Razor-thin constellation filaments linking primary star -> ring 1 -> ring 2
+    // Razor-thin constellation filaments linking core -> ring 1 -> ring 2
     const linesG = svgEl("g", { class: "me-constellation-lines", "aria-hidden": "true" });
+    if (placedCore.length >= 2) {
+      for (let i = 0; i < placedCore.length; i++) {
+        const a = placedCore[i];
+        const b = placedCore[(i + 1) % placedCore.length];
+        linesG.appendChild(svgEl("line", {
+          x1: a.x.toFixed(1), y1: a.y.toFixed(1), x2: b.x.toFixed(1), y2: b.y.toFixed(1),
+          stroke: "currentColor", "stroke-opacity": "0.32", "stroke-width": "1", "stroke-dasharray": "3 3",
+        }));
+      }
+    }
     const ring1Pts = placedInner.filter((p) => p.ring === 1);
     const ring2Pts = placedInner.filter((p) => p.ring === 2);
     for (const p of ring1Pts) {
       linesG.appendChild(svgEl("line", {
         x1: cx, y1: cy, x2: p.x.toFixed(1), y2: p.y.toFixed(1),
-        stroke: "currentColor", "stroke-opacity": "0.2", "stroke-width": "0.75",
+        stroke: "currentColor", "stroke-opacity": "0.18", "stroke-width": "0.75",
       }));
     }
     for (let i = 0; i < ring1Pts.length; i++) {
@@ -550,28 +612,33 @@
     }
     watchedOrbitG.appendChild(linesG);
 
-    function drawWatchedStar(m, rankIdx, x, y, parentG) {
+    function drawWatchedStar(m, rankIdx, x, y, parentG, opts = {}) {
       const st = statByCh.get(m.channel_id);
-      // 3 bold watched size tiers: Tier 1 (#1 center) = 60px, Tier 2 (#2..#7) = 38px, Tier 3 (#8+) = 27px
-      const radius = rankIdx === 0 ? 60 : (rankIdx <= 6 ? 38 : 27);
+      const radius = opts.radius || (rankIdx === 0 ? 60 : (rankIdx <= 6 ? 38 : 27));
+      const isCore = Boolean(opts.isCore);
+      const isStationary = Boolean(opts.stationary);
       const accent = m.accent || "#5b8def";
       const isFav = state.favorites.has(m.channel_id);
-      const g = svgEl("g", { class: rankIdx === 0 ? "bubble-node me-watched-star is-primary" : "bubble-node me-watched-star me-bubble-upright" });
+      const g = svgEl("g", {
+        class: isStationary
+          ? "bubble-node me-watched-star is-primary"
+          : (isCore ? "bubble-node me-watched-star is-primary me-bubble-upright" : "bubble-node me-watched-star me-bubble-upright"),
+      });
       g.style.setProperty("--star-glow", accent);
-      if (rankIdx > 0) {
+      if (!isStationary) {
         g.style.transformOrigin = `${x.toFixed(1)}px ${y.toFixed(1)}px`;
       }
 
-      if (rankIdx === 0) {
+      if (isCore) {
         // Barely-there whisper aura + razor-thin orbit ring + crisp specular glint
-        const outerGlowId = "hv-primary-halo-outer";
+        const outerGlowId = `hv-primary-halo-outer-${rankIdx}`;
         const outerGrad = svgEl("radialGradient", { id: outerGlowId });
         outerGrad.appendChild(svgEl("stop", { offset: "0%", "stop-color": accent, "stop-opacity": "0.14" }));
         outerGrad.appendChild(svgEl("stop", { offset: "65%", "stop-color": accent, "stop-opacity": "0.04" }));
         outerGrad.appendChild(svgEl("stop", { offset: "100%", "stop-color": accent, "stop-opacity": "0" }));
         defs.appendChild(outerGrad);
         g.appendChild(svgEl("circle", {
-          cx: x.toFixed(1), cy: y.toFixed(1), r: String(radius + 14),
+          cx: x.toFixed(1), cy: y.toFixed(1), r: String(radius + 12),
           fill: `url(#${outerGlowId})`,
         }));
         g.appendChild(svgEl("circle", {
@@ -691,10 +758,10 @@
     }
 
     for (const p of placedInner) {
-      drawWatchedStar(p.m, p.rankIdx, p.x, p.y, watchedOrbitG);
+      drawWatchedStar(p.m, p.rankIdx, p.x, p.y, watchedOrbitG, { radius: p.radius, isCore: false, stationary: false });
     }
-    if (watched.length > 0) {
-      drawWatchedStar(watched[0], 0, cx, cy, svg);
+    for (const c of placedCore) {
+      drawWatchedStar(c.m, c.rankIdx, c.x, c.y, c.stationary ? svg : watchedOrbitG, { radius: c.radius, isCore: true, stationary: c.stationary });
     }
 
     container.appendChild(svg);
