@@ -937,65 +937,108 @@
 
     let isHourlyView = false;
     let hourlyViewDate = "";
-    if (keys.length === 1) {
+    let bucketHours = 0; // 1 | 2 | 4 | 6 when in sub-day adaptive mode
+    const allDailyKeys = keys.length >= 1 && keys.length <= 6 && keys.every((k) => /^\d{4}-\d{2}-\d{2}$/.test(k.key));
+    if (allDailyKeys) {
+      const dayList = keys.map((k) => k.key);
+      const daySet = new Set(dayList);
+      const dayTotalsBefore = new Map(keys.map((k) => [k.key, Number(k.totalSec || 0)]));
+      bucketHours = dayList.length === 1 ? 1 : dayList.length === 2 ? 2 : dayList.length <= 4 ? 4 : 6;
       isHourlyView = true;
-      hourlyViewDate = keys[0].key;
+      hourlyViewDate = dayList.length === 1 ? dayList[0] : `${dayList[0].slice(5).replace("-", "/")}–${dayList[dayList.length - 1].slice(5).replace("-", "/")}`;
+
+      // Map "YYYY-MM-DD|hour" -> seconds
       const hTotalMap = new Map();
       const hMemberMaps = new Map();
+      const coveredDays = new Set();
       for (const cid of activeIds) hMemberMaps.set(cid, new Map());
 
-      const hasCloudHourly = Boolean(
-        hourlyMeta &&
-        hourlyMeta.hourly_date === hourlyViewDate &&
-        Array.isArray(hourlyMeta.hourly) &&
-        hourlyMeta.hourly.length > 0
-      );
-      if (hasCloudHourly) {
-        for (const r of hourlyMeta.hourly) {
-          const hr = Number(r.stat_hour);
-          if (hr >= 0 && hr <= 23) hTotalMap.set(hr, (hTotalMap.get(hr) || 0) + Number(r.watch_seconds || 0));
+      const rawHourly = Array.isArray(hourlyMeta?.hourly) ? hourlyMeta.hourly : [];
+      for (const r of rawHourly) {
+        const d = String(r.stat_date || (dayList.length === 1 ? dayList[0] : ""));
+        const hr = Number(r.stat_hour);
+        const sec = Number(r.watch_seconds || 0);
+        if (daySet.has(d) && hr >= 0 && hr <= 23 && sec > 0) {
+          const k = `${d}|${hr}`;
+          hTotalMap.set(k, (hTotalMap.get(k) || 0) + sec);
+          coveredDays.add(d);
         }
-        const hByCh = hourlyMeta.hourly_by_channel || {};
-        for (const cid of activeIds) {
-          for (const r of hByCh[cid] || []) {
-            const hr = Number(r.stat_hour);
-            if (hr >= 0 && hr <= 23) {
-              const mm = hMemberMaps.get(cid);
-              mm.set(hr, (mm.get(hr) || 0) + Number(r.watch_seconds || 0));
-            }
+      }
+      const hByCh = hourlyMeta?.hourly_by_channel || {};
+      for (const cid of activeIds) {
+        for (const r of hByCh[cid] || []) {
+          const d = String(r.stat_date || (dayList.length === 1 ? dayList[0] : ""));
+          const hr = Number(r.stat_hour);
+          const sec = Number(r.watch_seconds || 0);
+          if (daySet.has(d) && hr >= 0 && hr <= 23 && sec > 0) {
+            const k = `${d}|${hr}`;
+            const mm = hMemberMaps.get(cid);
+            mm.set(k, (mm.get(k) || 0) + sec);
           }
         }
-      } else if (Array.isArray(recentRows) && recentRows.length > 0) {
-        // Graceful fallback for records captured before watch_hourly_stats existed: bucket by last_watched_at local hour
+      }
+
+      // Graceful fallback for days captured before watch_hourly_stats existed: bucket from recentRows
+      const uncoveredDays = new Set(dayList.filter((d) => !coveredDays.has(d) && (dayTotalsBefore.get(d) || 0) > 0));
+      if (uncoveredDays.size > 0 && Array.isArray(recentRows) && recentRows.length > 0) {
         for (const r of recentRows) {
           if (currentSource !== "all" && r.source && r.source !== currentSource) continue;
           const ts = Number(r.last_watched_at || 0);
           if (ts <= 0) continue;
           const dt = new Date(ts * 1000);
           const dStr = `${dt.getFullYear()}-${String(dt.getMonth() + 1).padStart(2, "0")}-${String(dt.getDate()).padStart(2, "0")}`;
-          if (dStr !== hourlyViewDate) continue;
+          if (!uncoveredDays.has(dStr)) continue;
           const hr = dt.getHours();
           const sec = Number(r.watch_seconds || 0);
           if (sec <= 0) continue;
-          hTotalMap.set(hr, (hTotalMap.get(hr) || 0) + sec);
+          const k = `${dStr}|${hr}`;
+          hTotalMap.set(k, (hTotalMap.get(k) || 0) + sec);
+          coveredDays.add(dStr);
           if (hMemberMaps.has(r.channel_id)) {
             const mm = hMemberMaps.get(r.channel_id);
-            mm.set(hr, (mm.get(hr) || 0) + sec);
+            mm.set(k, (mm.get(k) || 0) + sec);
           }
         }
       }
 
+      // If any day still had daily total > 0 but zero hourly/recent entries, place it at 12:00 so it's never lost
+      for (const d of dayList) {
+        const dTot = dayTotalsBefore.get(d) || 0;
+        if (dTot > 0 && !coveredDays.has(d)) {
+          hTotalMap.set(`${d}|12`, dTot);
+        }
+      }
+
+      // Aggregate into adaptive N-hour buckets (1h, 2h, 4h, 6h)
       keys.length = 0;
-      for (let hr = 0; hr < 24; hr++) {
-        const hh = String(hr).padStart(2, "0");
-        const perMember = {};
-        for (const cid of activeIds) perMember[cid] = hMemberMaps.get(cid)?.get(hr) || 0;
-        keys.push({
-          key: `${hourlyViewDate} ${hh}:00`,
-          label: `${hh}:00`,
-          totalSec: hTotalMap.get(hr) || 0,
-          perMember,
-        });
+      for (const d of dayList) {
+        const shortD = `${Number(d.slice(5, 7))}/${Number(d.slice(8, 10))}`;
+        for (let startHr = 0; startHr < 24; startHr += bucketHours) {
+          let sumTotal = 0;
+          const perMember = {};
+          for (const cid of activeIds) perMember[cid] = 0;
+          for (let h = startHr; h < startHr + bucketHours; h++) {
+            const hk = `${d}|${h}`;
+            sumTotal += hTotalMap.get(hk) || 0;
+            for (const cid of activeIds) {
+              perMember[cid] += hMemberMaps.get(cid)?.get(hk) || 0;
+            }
+          }
+          const hh = String(startHr).padStart(2, "0");
+          const endHh = String(startHr + bucketHours).padStart(2, "0");
+          const label = dayList.length === 1
+            ? `${hh}:00`
+            : (startHr === 0 ? shortD : `${hh}h`);
+          const keyLabel = bucketHours === 1
+            ? `${d} ${hh}:00`
+            : `${d} ${hh}:00–${endHh}:00`;
+          keys.push({
+            key: keyLabel,
+            label,
+            totalSec: sumTotal,
+            perMember,
+          });
+        }
       }
     }
 
@@ -1003,10 +1046,13 @@
     const headingEl = $("meTrendHeading");
     const clearBtn = $("meTrendClearFilter");
     const legend = el("div", "me-trend-legend");
+    const bucketNote = bucketHours === 1
+      ? `${hourlyViewDate} 每小時觀看趨勢`
+      : bucketHours > 1
+        ? `觀看時長趨勢（${hourlyViewDate} · 每 ${bucketHours} 小時）`
+        : "近期每日觀看時長趨勢";
     if (hasOverlay) {
-      headingEl.textContent = isHourlyView
-        ? `${hourlyViewDate} 24 小時觀看趨勢 · 已複選 ${activeIds.length} 位成員`
-        : `觀看時長趨勢 · 已複選 ${activeIds.length} 位成員（對比全體總量）`;
+      headingEl.textContent = `${bucketNote} · 已複選 ${activeIds.length} 位成員`;
       clearBtn.hidden = false;
       const totalPill = el("span", "me-legend-pill");
       const totalDot = el("span", "me-legend-dot");
@@ -1028,7 +1074,7 @@
         legend.appendChild(pill);
       }
     } else {
-      headingEl.textContent = isHourlyView ? `${hourlyViewDate} 24 小時觀看時長趨勢` : "近期每日觀看時長趨勢";
+      headingEl.textContent = bucketNote;
       clearBtn.hidden = true;
       const totalPill = el("span", "me-legend-pill");
       const totalDot = el("span", "me-legend-dot");

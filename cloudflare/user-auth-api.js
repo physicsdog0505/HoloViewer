@@ -912,41 +912,49 @@ async function handleGetDashboard(request, env, url) {
     dailyByChannel[r.channel_id].push({ stat_date: r.stat_date, watch_seconds: Number(r.watch_seconds || 0) });
   }
 
-  // When the user only has 1 day of data in this range, also return 24-hour breakdown (00..23)
+  // When the user has <= 6 days of span in this range, also return hourly breakdown
+  // so the frontend can render adaptive 1h / 2h / 4h / 6h buckets instead of sparse bars.
   let hourlyDate = null;
   let hourly = [];
   const hourlyByChannel = {};
   const dailyRows = dailyRes.results || [];
-  if (dailyRows.length === 1 && dailyRows[0]?.stat_date) {
-    hourlyDate = dailyRows[0].stat_date;
+  const firstDay = dailyRows.length > 0 ? dailyRows[0]?.stat_date : null;
+  const lastDay = dailyRows.length > 0 ? dailyRows[dailyRows.length - 1]?.stat_date : null;
+  const spanDays = firstDay && lastDay
+    ? Math.floor((Date.parse(`${lastDay}T00:00:00Z`) - Date.parse(`${firstDay}T00:00:00Z`)) / 86400000) + 1
+    : 0;
+  if (firstDay && lastDay && spanDays >= 1 && spanDays <= 6) {
+    hourlyDate = dailyRows.length === 1 ? firstDay : `${firstDay}..${lastDay}`;
     try {
       const hourlyTotalStmt = env.USER_DB.prepare(
-        `SELECT stat_hour, SUM(watch_seconds) AS watch_seconds
+        `SELECT stat_date, stat_hour, SUM(watch_seconds) AS watch_seconds
          FROM watch_hourly_stats
-         WHERE user_id = ? AND stat_date = ?${srcClause}
-         GROUP BY stat_hour
-         ORDER BY stat_hour ASC`
-      ).bind(userId, hourlyDate, ...srcBind);
+         WHERE user_id = ? AND stat_date >= ? AND stat_date <= ?${srcClause}
+         GROUP BY stat_date, stat_hour
+         ORDER BY stat_date ASC, stat_hour ASC`
+      ).bind(userId, firstDay, lastDay, ...srcBind);
       const hourlyMembersStmt = filterChannelIds.length > 0
         ? env.USER_DB.prepare(
-            `SELECT channel_id, stat_hour, SUM(watch_seconds) AS watch_seconds
+            `SELECT channel_id, stat_date, stat_hour, SUM(watch_seconds) AS watch_seconds
              FROM watch_hourly_stats
-             WHERE user_id = ? AND channel_id IN (${chPlaceholders}) AND stat_date = ?${srcClause}
-             GROUP BY channel_id, stat_hour
-             ORDER BY stat_hour ASC`
-          ).bind(userId, ...filterChannelIds, hourlyDate, ...srcBind)
+             WHERE user_id = ? AND channel_id IN (${chPlaceholders}) AND stat_date >= ? AND stat_date <= ?${srcClause}
+             GROUP BY channel_id, stat_date, stat_hour
+             ORDER BY stat_date ASC, stat_hour ASC`
+          ).bind(userId, ...filterChannelIds, firstDay, lastDay, ...srcBind)
         : null;
       const [hRes, hMemRes] = await Promise.all([
         hourlyTotalStmt.all(),
         hourlyMembersStmt ? hourlyMembersStmt.all() : Promise.resolve({ results: [] }),
       ]);
       hourly = (hRes.results || []).map((r) => ({
+        stat_date: String(r.stat_date || firstDay),
         stat_hour: Number(r.stat_hour || 0),
         watch_seconds: Number(r.watch_seconds || 0),
       }));
       for (const r of hMemRes.results || []) {
         if (!hourlyByChannel[r.channel_id]) hourlyByChannel[r.channel_id] = [];
         hourlyByChannel[r.channel_id].push({
+          stat_date: String(r.stat_date || firstDay),
           stat_hour: Number(r.stat_hour || 0),
           watch_seconds: Number(r.watch_seconds || 0),
         });
