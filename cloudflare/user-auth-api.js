@@ -671,6 +671,11 @@ async function handleMergeWatch(request, env, url) {
     const title = cleanText(item.video_title, 200);
     const chName = cleanText(item.channel_name, 100);
     const src = item.source === "music" ? "music" : "viewer";
+    const statDate = STAT_DATE_RE.test(String(item.stat_date || "")) ? String(item.stat_date) : utcDateStr(lastAt);
+    const rawHour = Number(item.stat_hour);
+    const statHour = Number.isInteger(rawHour) && rawHour >= 0 && rawHour <= 23
+      ? rawHour
+      : new Date(lastAt * 1000).getUTCHours();
     stmts.push(
       env.USER_DB.prepare(
         `INSERT INTO watch_history
@@ -682,6 +687,23 @@ async function handleMergeWatch(request, env, url) {
            last_watched_at = MAX(watch_history.last_watched_at, excluded.last_watched_at)`
       ).bind(userId, videoId, src, channelId, title, chName, sec, pos, lastAt, lastAt)
     );
+    if (sec > 0) {
+      stmts.push(
+        env.USER_DB.prepare(
+          `INSERT INTO watch_daily_stats (user_id, channel_id, channel_name, stat_date, source, watch_seconds)
+           VALUES (?, ?, ?, ?, ?, ?)
+           ON CONFLICT(user_id, channel_id, stat_date, source) DO UPDATE SET
+             channel_name = CASE WHEN excluded.channel_name != '' THEN excluded.channel_name ELSE watch_daily_stats.channel_name END,
+             watch_seconds = watch_daily_stats.watch_seconds + excluded.watch_seconds`
+        ).bind(userId, channelId, chName, statDate, src, sec),
+        env.USER_DB.prepare(
+          `INSERT INTO watch_hourly_stats (user_id, channel_id, stat_date, stat_hour, source, watch_seconds)
+           VALUES (?, ?, ?, ?, ?, ?)
+           ON CONFLICT(user_id, channel_id, stat_date, stat_hour, source) DO UPDATE SET
+             watch_seconds = watch_hourly_stats.watch_seconds + excluded.watch_seconds`
+        ).bind(userId, channelId, statDate, statHour, src, sec)
+      );
+    }
   }
   if (stmts.length > 0) {
     await env.USER_DB.batch(stmts);

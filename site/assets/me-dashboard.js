@@ -9,7 +9,25 @@
   const SVG_NS = "http://www.w3.org/2000/svg";
   const SITE_LAUNCH_YEAR = 2026; // Years prior to site launch have no watch records and render disabled
   const DEMO_SEEDED_KEY = "hv_local_demo_seeded_v2";
+  const GUEST_MODE_KEY = "hv_me_guest_mode_v1";
   let currentRange = "all"; // all | 30d | 7d | year | month
+
+  function isGuestMode() {
+    try {
+      return global.sessionStorage.getItem(GUEST_MODE_KEY) === "1";
+    } catch {
+      return false;
+    }
+  }
+
+  function setGuestMode(enabled) {
+    try {
+      if (enabled) global.sessionStorage.setItem(GUEST_MODE_KEY, "1");
+      else global.sessionStorage.removeItem(GUEST_MODE_KEY);
+    } catch {
+      // ignore
+    }
+  }
   let currentSource = "all"; // all | viewer | music
   let selectedYear = "";
   let selectedMonth = "";
@@ -217,6 +235,8 @@
     const items = global.HoloUser ? global.HoloUser.getAnonWatchHistory() : [];
     const now = Math.floor(Date.now() / 1000);
     const filtered = items.filter((it) => {
+      const src = it.source === "music" ? "music" : "viewer";
+      if (currentSource !== "all" && src !== currentSource) return false;
       const ts = Number(it.last_watched_at || 0);
       if (currentRange === "7d") return ts >= now - 7 * 86400;
       if (currentRange === "30d") return ts >= now - 30 * 86400;
@@ -228,6 +248,8 @@
     const byCh = new Map();
     const byDayTotal = new Map();
     const byDayByCh = new Map(); // cid -> Map(date -> sec)
+    const byHourTotal = new Map(); // "YYYY-MM-DD|hour" -> sec
+    const byHourByCh = new Map(); // cid -> Map("YYYY-MM-DD|hour" -> sec)
     let totalSec = 0;
     for (const it of filtered) {
       const cid = it.channel_id;
@@ -246,9 +268,14 @@
       if (it.channel_name) prev.channel_name = it.channel_name;
       byCh.set(cid, prev);
 
-      const dStr = formatDate(it.last_watched_at);
+      const dStr = it.stat_date || formatDate(it.last_watched_at);
       if (dStr) {
         byDayTotal.set(dStr, (byDayTotal.get(dStr) || 0) + sec);
+        const hr = Number.isInteger(Number(it.stat_hour))
+          ? Number(it.stat_hour)
+          : new Date(Number(it.last_watched_at || now) * 1000).getHours();
+        const hk = `${dStr}|${hr}`;
+        byHourTotal.set(hk, (byHourTotal.get(hk) || 0) + sec);
         if (selectedChannelIds.has(cid)) {
           let chMap = byDayByCh.get(cid);
           if (!chMap) {
@@ -256,6 +283,12 @@
             byDayByCh.set(cid, chMap);
           }
           chMap.set(dStr, (chMap.get(dStr) || 0) + sec);
+          let chHMap = byHourByCh.get(cid);
+          if (!chHMap) {
+            chHMap = new Map();
+            byHourByCh.set(cid, chHMap);
+          }
+          chHMap.set(hk, (chHMap.get(hk) || 0) + sec);
         }
       }
     }
@@ -278,10 +311,26 @@
         .map(([stat_date, watch_seconds]) => ({ stat_date, watch_seconds }));
     }
 
+    const hourly = Array.from(byHourTotal.entries())
+      .map(([hk, watch_seconds]) => {
+        const [stat_date, hrStr] = hk.split("|");
+        return { stat_date, stat_hour: Number(hrStr), watch_seconds };
+      })
+      .sort((a, b) => a.stat_date.localeCompare(b.stat_date) || a.stat_hour - b.stat_hour);
+
+    const hourly_by_channel = {};
+    for (const [cid, chHMap] of byHourByCh.entries()) {
+      hourly_by_channel[cid] = Array.from(chHMap.entries())
+        .map(([hk, watch_seconds]) => {
+          const [stat_date, hrStr] = hk.split("|");
+          return { stat_date, stat_hour: Number(hrStr), watch_seconds };
+        })
+        .sort((a, b) => a.stat_date.localeCompare(b.stat_date) || a.stat_hour - b.stat_hour);
+    }
+
     const state = global.HoloUser ? global.HoloUser.getState() : { favorites: new Set(), favoriteVideos: new Set() };
     const favorites = [
       ...Array.from(state.favorites || []).map((cid) => ({ target_type: "channel", target_id: cid })),
-      ...Array.from(state.favoriteVideos || []).map((vid) => ({ target_type: "video", target_id: vid })),
     ];
 
     const recentFiltered = selectedChannelIds.size > 0
@@ -297,7 +346,10 @@
       channels,
       daily,
       daily_by_channel,
-      recent: recentFiltered.slice(0, 50),
+      hourly_date: daily.length > 0 ? daily[0].stat_date : null,
+      hourly,
+      hourly_by_channel,
+      recent: recentFiltered.slice(0, 100),
       favorites,
     };
   }
@@ -812,9 +864,17 @@
     const actions = $("meAuthActions");
     const syncToggle = $("meSyncToggle");
     const pauseToggle = $("mePauseToggle");
+    const guestBanner = $("meGuestBanner");
+    const logoutBtnTop = $("meLogoutBtn");
+    const nickSec = $("meNicknameSection");
+    const idSec = $("meIdentitiesSection");
     if (actions) actions.replaceChildren();
 
     if (state.authenticated && state.user) {
+      if (guestBanner) guestBanner.hidden = true;
+      if (logoutBtnTop) logoutBtnTop.textContent = "登出";
+      if (nickSec) nickSec.hidden = false;
+      if (idSec) idSec.hidden = false;
       if (banner) banner.textContent = `已登入：${state.user.name || "Google 帳號"}（資料已同步至雲端帳號）`;
       syncToggle.disabled = false;
       syncToggle.checked = Boolean(state.user.sync_yt_embed);
@@ -831,10 +891,14 @@
         actions.appendChild(logoutBtn);
       }
     } else {
+      if (guestBanner) guestBanner.hidden = false;
+      if (logoutBtnTop) logoutBtnTop.textContent = "登入";
+      if (nickSec) nickSec.hidden = true;
+      if (idSec) idSec.hidden = true;
       syncToggle.disabled = true;
       syncToggle.checked = false;
-      pauseToggle.disabled = true;
-      pauseToggle.checked = false;
+      pauseToggle.disabled = false;
+      pauseToggle.checked = Boolean(global.HoloUser && typeof global.HoloUser.getAnonPauseHistory === "function" && global.HoloUser.getAnonPauseHistory());
 
       if (state.configured) {
         if (banner) banner.textContent = "目前為本機匿名紀錄模式。登入 Google 帳號後即可跨裝置同步紀錄，並解鎖「同步觀看紀錄到 YouTube」開關。";
@@ -1570,19 +1634,21 @@
         row.appendChild(info);
 
         const actWrap = el("div", "me-recent-actions");
-        const isSaved = state.authenticated && state.favoriteVideos.has(r.video_id);
-        const saveBtn = el("button", "me-follow-btn", isSaved ? "✓ 已收藏" : "🔖 收藏影片");
-        saveBtn.type = "button";
-        saveBtn.setAttribute("aria-pressed", String(isSaved));
-        saveBtn.addEventListener("click", async () => {
-          const ok = await global.HoloUser.toggleFavoriteVideo(r.video_id, {
-            video_title: r.video_title,
-            channel_id: r.channel_id,
-            channel_name: r.channel_name,
+        if (state.authenticated) {
+          const isSaved = state.favoriteVideos.has(r.video_id);
+          const saveBtn = el("button", "me-follow-btn", isSaved ? "✓ 已收藏" : "🔖 收藏影片");
+          saveBtn.type = "button";
+          saveBtn.setAttribute("aria-pressed", String(isSaved));
+          saveBtn.addEventListener("click", async () => {
+            const ok = await global.HoloUser.toggleFavoriteVideo(r.video_id, {
+              video_title: r.video_title,
+              channel_id: r.channel_id,
+              channel_name: r.channel_name,
+            });
+            if (state.authenticated || ok) loadDashboard();
           });
-          if (state.authenticated || ok) loadDashboard();
-        });
-        actWrap.appendChild(saveBtn);
+          actWrap.appendChild(saveBtn);
+        }
 
         const delBtn = el("button", "me-secondary-btn", "移除");
         delBtn.type = "button";
@@ -1594,7 +1660,7 @@
               credentials: "same-origin",
             });
           } else {
-            global.HoloUser.clearAnonWatchHistory(r.video_id);
+            global.HoloUser.clearAnonWatchHistory(r.video_id, srcKey);
           }
           loadDashboard();
         });
@@ -1808,7 +1874,7 @@
 
     const loginGate = $("meLoginGate");
     const authedContent = $("meAuthedContent");
-    if (!fresh.authenticated) {
+    if (!fresh.authenticated && !isGuestMode()) {
       if (loginGate) {
         loginGate.hidden = false;
         const nextPath = `${global.location.pathname || "/me/"}${global.location.search || ""}`;
@@ -1841,6 +1907,13 @@
     if (loginGate) loginGate.hidden = true;
     if (authedContent) authedContent.hidden = false;
     renderHeaderAndSettings(fresh);
+
+    if (!fresh.authenticated) {
+      renderDashboardData(buildLocalDashboard(), fresh);
+      return;
+    }
+
+    setGuestMode(false);
     initDisplayNameSetting(fresh);
     loadAndRenderIdentities();
 
@@ -1902,6 +1975,14 @@
 
     $("mePauseToggle").addEventListener("change", async (e) => {
       const checked = e.target.checked;
+      const st = global.HoloUser ? global.HoloUser.getState() : { authenticated: false };
+      if (!st.authenticated) {
+        if (global.HoloUser && typeof global.HoloUser.setAnonPauseHistory === "function") {
+          global.HoloUser.setAnonPauseHistory(checked);
+        }
+        $("meSettingStatus").textContent = checked ? "已暫停本機觀看紀錄" : "已恢復本機觀看紀錄";
+        return;
+      }
       $("meSettingStatus").textContent = "儲存中…";
       const res = await global.HoloUser.updateSettings({ pause_history: checked });
       $("meSettingStatus").textContent = res.ok
@@ -2004,7 +2085,27 @@
     const logoutBtn = $("meLogoutBtn");
     if (logoutBtn) {
       logoutBtn.addEventListener("click", async () => {
+        const st = global.HoloUser ? global.HoloUser.getState() : { authenticated: false };
+        if (!st.authenticated) {
+          setGuestMode(false);
+          loadDashboard();
+          return;
+        }
         await global.HoloUser.logout();
+        loadDashboard();
+      });
+    }
+    const guestBypassBtn = $("meGuestBypassBtn");
+    if (guestBypassBtn) {
+      guestBypassBtn.addEventListener("click", () => {
+        setGuestMode(true);
+        loadDashboard();
+      });
+    }
+    const guestSignInBtn = $("meGuestSignInBtn");
+    if (guestSignInBtn) {
+      guestSignInBtn.addEventListener("click", () => {
+        setGuestMode(false);
         loadDashboard();
       });
     }
@@ -2206,17 +2307,26 @@
   function renderSavedVideosTab(favVideos, recent, state) {
     const badge = $("meSavedTabCount");
     const workspace = $("meSavedWorkspace");
+    const savedGate = $("meSavedLoginGate");
     const grid = $("meSavedGrid");
     if (!workspace || !grid) return;
 
     if (!state.authenticated) {
       if (badge) badge.hidden = true;
       workspace.hidden = true;
+      if (savedGate) {
+        savedGate.hidden = false;
+        const gBtn = $("meSavedGoogleBtn");
+        if (gBtn) gBtn.hidden = state.google_configured === false;
+        const dBtn = $("meSavedDiscordBtn");
+        if (dBtn) dBtn.hidden = !state.discord_configured;
+      }
       selectedSavedVideos.clear();
       updateSavedSelectionBar();
       return;
     }
 
+    if (savedGate) savedGate.hidden = true;
     workspace.hidden = false;
     if (badge) {
       badge.textContent = String(favVideos.length);

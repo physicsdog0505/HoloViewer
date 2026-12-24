@@ -57,6 +57,63 @@
   font-size: 14px;
 }
 
+.me-guest-bypass-btn {
+  margin-top: 4px;
+  padding: 6px 12px;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  opacity: 0.72;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.me-guest-bypass-btn:hover {
+  opacity: 1;
+}
+
+.me-guest-banner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 10px 14px;
+  border-radius: 12px;
+  background: rgba(26, 115, 232, 0.08);
+  border: 1px solid rgba(26, 115, 232, 0.24);
+  font-size: 13px;
+  line-height: 1.45;
+}
+
+.me-guest-banner[hidden],
+.me-saved-login-gate[hidden] {
+  display: none !important;
+}
+
+.me-guest-banner .me-primary-btn {
+  padding: 6px 13px;
+  font-size: 12.5px;
+  white-space: nowrap;
+}
+
+.me-saved-login-gate {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 10px;
+  padding: 36px 16px;
+}
+
+.me-saved-login-gate h3 {
+  margin: 0;
+  font-size: 17px;
+}
+
 .card-box {
   background: #ffffff;
   border: 1px solid rgba(0, 0, 0, 0.09);

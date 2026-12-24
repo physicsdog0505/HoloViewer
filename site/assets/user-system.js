@@ -209,31 +209,59 @@
     writeStorageJson(ANON_FAV_VIDEOS_KEY, Array.from(set).slice(0, 200));
   }
 
+  const ANON_PAUSE_KEY = "hv_anon_pause_v1";
+
+  function getAnonPauseHistory() {
+    try {
+      return global.localStorage.getItem(ANON_PAUSE_KEY) === "1";
+    } catch {
+      return false;
+    }
+  }
+
+  function setAnonPauseHistory(paused) {
+    try {
+      global.localStorage.setItem(ANON_PAUSE_KEY, paused ? "1" : "0");
+    } catch {
+      // ignore
+    }
+  }
+
   function recordAnonWatch(entry) {
+    if (getAnonPauseHistory()) return;
     if (!VIDEO_ID_RE.test(entry.video_id) || !CHANNEL_ID_RE.test(entry.channel_id)) return;
     const list = readStorageJson(ANON_WATCH_KEY, []);
     const arr = Array.isArray(list) ? list : [];
     const now = Math.floor(Date.now() / 1000);
-    const idx = arr.findIndex((item) => item && item.video_id === entry.video_id);
+    const src = entry.source === "music" ? "music" : "viewer";
+    const statDate = entry.stat_date || localDateStr();
+    const statHour = Number.isInteger(Number(entry.stat_hour)) ? Number(entry.stat_hour) : new Date().getHours();
+    const idx = arr.findIndex((item) => item && item.video_id === entry.video_id && (item.source || "viewer") === src);
     if (idx >= 0) {
       const prev = arr[idx];
       arr[idx] = {
         ...prev,
+        source: src,
         channel_id: entry.channel_id || prev.channel_id,
         channel_name: entry.channel_name || prev.channel_name || "",
         video_title: entry.video_title || prev.video_title || "",
         watch_seconds: Math.max(0, Number(prev.watch_seconds || 0)) + Math.max(0, Number(entry.delta_seconds || 0)),
         last_position: Number(entry.last_position || 0) > 0 ? Number(entry.last_position) : Number(prev.last_position || 0),
+        stat_date: statDate,
+        stat_hour: statHour,
         last_watched_at: now,
       };
     } else {
       arr.unshift({
         video_id: entry.video_id,
+        source: src,
         channel_id: entry.channel_id,
         channel_name: entry.channel_name || "",
         video_title: entry.video_title || "",
         watch_seconds: Math.max(0, Number(entry.delta_seconds || 0)),
         last_position: Math.max(0, Number(entry.last_position || 0)),
+        stat_date: statDate,
+        stat_hour: statHour,
         last_watched_at: now,
       });
     }
@@ -246,9 +274,14 @@
     return Array.isArray(arr) ? arr : [];
   }
 
-  function clearAnonWatchHistory(videoId) {
+  function clearAnonWatchHistory(videoId, source) {
     if (videoId) {
-      const next = getAnonWatchHistory().filter((item) => item && item.video_id !== videoId);
+      const next = getAnonWatchHistory().filter((item) => {
+        if (!item) return false;
+        if (item.video_id !== videoId) return true;
+        if (source && (item.source || "viewer") !== source) return true;
+        return false;
+      });
       writeStorageJson(ANON_WATCH_KEY, next);
       return;
     }
@@ -711,6 +744,7 @@
     };
 
     if (!userState.authenticated) {
+      recordAnonWatch(payload);
       return;
     }
     if (userState.user && userState.user.pause_history) return;
@@ -1156,6 +1190,8 @@
     trackVideoMeta,
     getAnonWatchHistory,
     clearAnonWatchHistory,
+    getAnonPauseHistory,
+    setAnonPauseHistory,
     subscribe: (fn) => {
       listeners.add(fn);
       return () => listeners.delete(fn);
