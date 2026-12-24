@@ -1028,7 +1028,7 @@
           const endHh = String(startHr + bucketHours).padStart(2, "0");
           const label = dayList.length === 1
             ? `${hh}:00`
-            : (startHr === 0 ? shortD : `${hh}h`);
+            : (startHr === 0 ? shortD : `${hh}:00`);
           const keyLabel = bucketHours === 1
             ? `${d} ${hh}:00`
             : `${d} ${hh}:00–${endHh}:00`;
