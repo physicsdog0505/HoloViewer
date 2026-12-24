@@ -943,7 +943,7 @@
       const dayList = keys.map((k) => k.key);
       const daySet = new Set(dayList);
       const dayTotalsBefore = new Map(keys.map((k) => [k.key, Number(k.totalSec || 0)]));
-      bucketHours = dayList.length === 1 ? 1 : dayList.length === 2 ? 2 : dayList.length <= 4 ? 4 : 6;
+      bucketHours = dayList.length <= 2 ? 1 : dayList.length <= 4 ? 2 : 4;
       isHourlyView = true;
       hourlyViewDate = dayList.length === 1 ? dayList[0] : `${dayList[0].slice(5).replace("-", "/")}–${dayList[dayList.length - 1].slice(5).replace("-", "/")}`;
 
@@ -1094,7 +1094,7 @@
     const plotH = H - padT - padB;
     const baseY = padT + plotH;
     const maxSec = Math.max(600, ...keys.map((s) => s.totalSec));
-    const useBarChart = keys.length <= 14;
+    const useBarChart = isHourlyView || keys.length <= 7;
 
     const svg = svgEl("svg", { viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": "觀看時長趨勢圖" });
     const defs = svgEl("defs");
@@ -1138,10 +1138,11 @@
       y: padT + plotH * (1 - pt.totalSec / maxSec),
     }));
 
-    const labelStep = keys.length > 15 ? 3 : 1;
+    const labelStep = keys.length > 36 ? 6 : keys.length > 15 ? 3 : 1;
 
     if (useBarChart) {
-      const maxTotalBarW = Math.min(48, Math.max(14, slotW * 0.52));
+      const maxTotalBarW = Math.min(48, Math.max(6, slotW * 0.62));
+      const barRx = maxTotalBarW >= 14 ? "5" : maxTotalBarW >= 8 ? "3" : "2";
       // Layer 1: Total bars (solid blue when no overlay, soft backdrop when comparing members)
       totalPts.forEach((pt) => {
         if (pt.totalSec <= 0) return;
@@ -1151,11 +1152,11 @@
           y: pt.y.toFixed(1),
           width: maxTotalBarW.toFixed(1),
           height: barH.toFixed(1),
-          rx: "6",
+          rx: barRx,
           fill: "url(#hv-total-grad)",
           stroke: "#1a73e8",
           "stroke-opacity": hasOverlay ? "0.28" : "0.85",
-          "stroke-width": hasOverlay ? "1" : "1.2",
+          "stroke-width": hasOverlay ? "0.8" : "1",
           class: pt.drillMonth ? "me-trend-dot" : "",
         });
         const t = svgEl("title");
@@ -1174,7 +1175,7 @@
           });
         }
         svg.appendChild(rect);
-        if (!hasOverlay) {
+        if (!hasOverlay && keys.length <= 14) {
           const valLbl = svgEl("text", {
             x: pt.x.toFixed(1),
             y: Math.max(12, pt.y - 7).toFixed(1),
@@ -1192,9 +1193,10 @@
       // Layer 2: Member comparison grouped bars inside each slot
       if (hasOverlay) {
         const n = activeIds.length;
-        const innerGap = 3;
+        const innerGap = keys.length > 24 ? 1 : 3;
         const groupW = Math.min(maxTotalBarW * 0.92, n * 24 + (n - 1) * innerGap);
-        const subW = Math.max(6, (groupW - (n - 1) * innerGap) / n);
+        const subW = Math.max(3, (groupW - (n - 1) * innerGap) / n);
+        const subRx = subW >= 8 ? "3" : "1.5";
         totalPts.forEach((pt) => {
           const startX = pt.x - groupW / 2;
           activeIds.forEach((cid, idx) => {
@@ -1210,7 +1212,7 @@
               y: my.toFixed(1),
               width: subW.toFixed(1),
               height: mh.toFixed(1),
-              rx: "4",
+              rx: subRx,
               fill: color,
               "fill-opacity": "0.88",
             });
@@ -1219,7 +1221,7 @@
             t.textContent = `${pt.key} · ${info?.name || cid}：${formatDuration(mSec)} / 全體 ${formatDuration(pt.totalSec)}（${pct}%）`;
             rect.appendChild(t);
             svg.appendChild(rect);
-            if (n <= 2) {
+            if (n <= 2 && keys.length <= 14) {
               const valLbl = svgEl("text", {
                 x: (mx + subW / 2).toFixed(1),
                 y: Math.max(12, my - 6).toFixed(1),
