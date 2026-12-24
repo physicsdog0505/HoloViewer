@@ -638,20 +638,51 @@ function runPhase2PureSyncMathTests() {
   });
   assert.equal(softDecision.action, "none");
 
-  // Hard drift (-4.8s > 2.5s) -> auto seek to 525
-  const hardDecision = radioCore.evaluatePlayerDrift({
+  // Soft/moderate drift (-4.8s <= 8.0s) -> NO seek (prioritize uninterrupted audio playback)
+  const modDecision = radioCore.evaluatePlayerDrift({
     currentVideoId: "3JZ_D3ELwOQ",
     currentCursor: 1,
     currentTimeSec: 520.2,
     isPlaying: true,
+    isBuffering: false,
     localPausedFollow: false,
     targetPos: cliTarget,
     forceTight: false,
     lastSeekAtMs: 0,
-    nowMs: 10000,
+    nowMs: 20000,
+  });
+  assert.equal(modDecision.action, "none");
+
+  // Severe drift (-9.2s > 8.0s) -> auto seek to 525
+  const hardDecision = radioCore.evaluatePlayerDrift({
+    currentVideoId: "3JZ_D3ELwOQ",
+    currentCursor: 1,
+    currentTimeSec: 515.8,
+    isPlaying: true,
+    isBuffering: false,
+    localPausedFollow: false,
+    targetPos: cliTarget,
+    forceTight: false,
+    lastSeekAtMs: 0,
+    nowMs: 20000,
   });
   assert.equal(hardDecision.action, "seek");
   assert.equal(hardDecision.targetSeekSeconds, 525);
+
+  // Buffering during severe drift -> NO seek (do not interrupt YouTube buffer)
+  const bufDecision = radioCore.evaluatePlayerDrift({
+    currentVideoId: "3JZ_D3ELwOQ",
+    currentCursor: 1,
+    currentTimeSec: 515.8,
+    isPlaying: false,
+    isBuffering: true,
+    localPausedFollow: false,
+    targetPos: cliTarget,
+    forceTight: false,
+    lastSeekAtMs: 0,
+    nowMs: 20000,
+  });
+  assert.equal(bufDecision.action, "none");
 
   // Different video -> load_track immediately
   const switchDecision = radioCore.evaluatePlayerDrift({

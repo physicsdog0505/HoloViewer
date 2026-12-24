@@ -4183,6 +4183,13 @@
           ? state.ytPlayer.getCurrentTime()
           : NaN,
       isPlaying: state.isPlaying,
+      isBuffering: Boolean(
+        state.ytPlayer &&
+          typeof state.ytPlayer.getPlayerState === "function" &&
+          window.YT &&
+          window.YT.PlayerState &&
+          state.ytPlayer.getPlayerState() === window.YT.PlayerState.BUFFERING
+      ),
     }),
   });
   root.__HOLODOCCHI_MUSIC_APP__ = MUSIC_APP_BRIDGE;

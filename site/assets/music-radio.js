@@ -15,9 +15,11 @@
 (function (root) {
   "use strict";
 
-  const DRIFT_SOFT_TOLERANCE_SEC = 2.2;
-  const DRIFT_HARD_RESYNC_SEC = 2.5;
-  const RESYNC_COOLDOWN_MS = 3500;
+  const DRIFT_SOFT_TOLERANCE_SEC = 4.0;
+  const DRIFT_HARD_RESYNC_SEC = 8.0;
+  const RESYNC_COOLDOWN_MS = 15000;
+  const TRACK_LOAD_GRACE_MS = 8000;
+  const PAUSE_IGNORE_AFTER_SWITCH_MS = 3500;
   const DEFAULT_OPEN_DURATION_SEC = 240;
   const REACTIONS = ["💙", "🩷", "💛", "🔥", "👏", "♪"];
 
@@ -170,10 +172,12 @@
       currentCursor,
       currentTimeSec,
       isPlaying,
+      isBuffering,
       localPausedFollow,
       targetPos,
       forceTight,
       lastSeekAtMs,
+      lastTrackSwitchAtMs,
       nowMs,
     } = params;
 
@@ -220,14 +224,35 @@
       return { action: "none", driftSeconds: drift, targetSeekSeconds: targetPos.seekSeconds };
     }
 
-    // 3. Room is playing: check drift
+    // 3. Room is playing: check drift (prioritize uninterrupted audio playback!)
     if (!Number.isFinite(currentTimeSec)) {
       return { action: "none", driftSeconds: 0, targetSeekSeconds: targetPos.seekSeconds };
     }
 
     const drift = currentTimeSec - targetPos.seekSeconds;
     const absDrift = Math.abs(drift);
-    const threshold = forceTight ? 0.5 : DRIFT_HARD_RESYNC_SEC;
+
+    // Never interrupt YouTube while it is actively buffering or right after loading a new track
+    if (!forceTight) {
+      if (isBuffering) {
+        return {
+          action: "none",
+          driftSeconds: drift,
+          withinSoftTolerance: absDrift <= DRIFT_SOFT_TOLERANCE_SEC,
+          targetSeekSeconds: targetPos.seekSeconds,
+        };
+      }
+      if (lastTrackSwitchAtMs && nowMs - lastTrackSwitchAtMs < TRACK_LOAD_GRACE_MS) {
+        return {
+          action: "none",
+          driftSeconds: drift,
+          withinSoftTolerance: absDrift <= DRIFT_SOFT_TOLERANCE_SEC,
+          targetSeekSeconds: targetPos.seekSeconds,
+        };
+      }
+    }
+
+    const threshold = forceTight ? 1.2 : DRIFT_HARD_RESYNC_SEC;
     const cooldownOk = forceTight || !lastSeekAtMs || nowMs - lastSeekAtMs >= RESYNC_COOLDOWN_MS;
 
     if (!isPlaying && forceTight) {
@@ -313,6 +338,7 @@
     fallbackPollTimer: null,
     lobbyRefreshTimer: null,
     lastAutoSeekAtMs: 0,
+    lastTrackSwitchAtMs: 0,
     switchingTrack: false,
     localPausedFollow: false,
     lastDriftSec: 0,
@@ -888,9 +914,11 @@
     if (!msg || typeof msg !== "object" || !radioState.activeRoom) return;
 
     const recvMs = Date.now();
-    if (Number.isFinite(Number(msg.server_now_ms))) {
+    // Only calibrate clockOffsetMs on true round-trip `pong` messages (with client_sent_ms)
+    // so one-way broadcasts (presence/chat/hello) never introduce RTT jitter into the timeline.
+    if (msg.type === "pong" && Number.isFinite(Number(msg.server_now_ms)) && Number.isFinite(Number(msg.client_sent_ms))) {
       radioState.clockOffsetMs = computeClockOffsetMs(
-        msg.type === "pong" ? Number(msg.client_sent_ms) : NaN,
+        Number(msg.client_sent_ms),
         recvMs,
         Number(msg.server_now_ms),
         radioState.clockOffsetMs
@@ -1107,10 +1135,12 @@
       currentCursor: appState ? appState.activePlaylistCursor : -1,
       currentTimeSec: info ? info.currentTime : NaN,
       isPlaying: info ? info.isPlaying : false,
+      isBuffering: Boolean(info && info.isBuffering),
       localPausedFollow: radioState.localPausedFollow,
       targetPos,
       forceTight,
       lastSeekAtMs: radioState.lastAutoSeekAtMs,
+      lastTrackSwitchAtMs: radioState.lastTrackSwitchAtMs,
       nowMs,
     });
 
@@ -1123,6 +1153,7 @@
     if (decision.action === "load_track") {
       radioState.switchingTrack = true;
       radioState.lastAutoSeekAtMs = nowMs;
+      radioState.lastTrackSwitchAtMs = nowMs;
       try {
         await radioState.musicApp.applySyncRadioTarget({
           index: decision.index,
@@ -1388,7 +1419,7 @@
       badge.textContent = `${T("radioSyncedBadge")} ±${abs.toFixed(1)}s`;
     } else {
       badge.className = "mz-radio-meta-pill is-drifted";
-      badge.textContent = `${T("radioSyncingBadge")} (${decision.driftSeconds > 0 ? "+" : ""}${decision.driftSeconds.toFixed(1)}s)`;
+      badge.textContent = `${decision.driftSeconds < 0 ? "落後" : "超前"} ${abs.toFixed(1)}s`;
     }
   }
 
@@ -1721,6 +1752,15 @@
   function notifyUserToggledPause(nowPaused) {
     if (!radioState.activeRoom) return;
     if (radioState.switchingTrack) return;
+    const nowMs = Date.now();
+    // Ignore transient YouTube PAUSED events emitted during track switching or seeking
+    if (
+      nowPaused &&
+      ((radioState.lastTrackSwitchAtMs && nowMs - radioState.lastTrackSwitchAtMs < PAUSE_IGNORE_AFTER_SWITCH_MS) ||
+        (radioState.lastAutoSeekAtMs && nowMs - radioState.lastAutoSeekAtMs < PAUSE_IGNORE_AFTER_SWITCH_MS))
+    ) {
+      return;
+    }
     const isHostPaused = Boolean(
       radioState.syncSnapshot &&
         radioState.syncSnapshot.mode === "dj_live" &&
@@ -1732,7 +1772,22 @@
     if (radioState.localPausedFollow === nextVal) return;
     radioState.localPausedFollow = nextVal;
     if (!nextVal) {
-      reconcileNow(true);
+      // Only force-resync on resume if meaningfully behind (>3s); otherwise let audio play smoothly
+      const info = radioState.musicApp ? radioState.musicApp.getCurrentPlaybackInfo() : null;
+      const targetPos = resolveClientRadioPosition(
+        radioState.activeTimeline,
+        radioState.syncSnapshot,
+        estimatedServerNowMs()
+      );
+      const curTime = info ? info.currentTime : NaN;
+      const needCatchup =
+        !targetPos ||
+        !Number.isFinite(curTime) ||
+        (info && info.videoId !== targetPos.item.video_id) ||
+        Math.abs(curTime - targetPos.seekSeconds) > 3.0;
+      if (needCatchup) {
+        reconcileNow(true);
+      }
       renderLiveRadioBar();
     } else {
       renderLiveRadioBar();
