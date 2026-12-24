@@ -61,6 +61,18 @@
 .mz-auth-btn:hover {
   background: var(--surface-2);
 }
+.mz-auth-btn.mz-auth-avatar-only {
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  justify-content: center;
+  border-radius: 50%;
+}
+.mz-auth-btn.mz-auth-avatar-only .mz-auth-avatar {
+  width: 28px;
+  height: 28px;
+}
+
 .mz-auth-avatar {
   width: 22px;
   height: 22px;

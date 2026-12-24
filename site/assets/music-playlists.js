@@ -519,9 +519,11 @@
       return;
     }
 
-    const userLink = el("a", "mz-auth-btn");
+    const userLink = el("a", "mz-auth-btn mz-auth-avatar-only");
     userLink.href = "/me/";
-    userLink.title = "個人觀看紀錄與設定";
+    const displayName = (uState.user && uState.user.name) || "我的帳號";
+    userLink.title = `${displayName}（前往我的專區）`;
+    userLink.setAttribute("aria-label", `${displayName}（前往我的專區）`);
     if (uState.user && uState.user.avatar) {
       const img = el("img", "mz-auth-avatar");
       img.src = uState.user.avatar;
@@ -536,7 +538,6 @@
         )
       );
     }
-    userLink.appendChild(el("span", "mz-auth-name", (uState.user && uState.user.name) || "User"));
     host.appendChild(userLink);
   }
 

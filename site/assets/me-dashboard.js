@@ -801,10 +801,8 @@
     if (points.length <= 1) return { lineD: "", areaD: "" };
     let lineD = `M ${points[0].x.toFixed(1)} ${points[0].y.toFixed(1)}`;
     for (let i = 1; i < points.length; i++) {
-      const p0 = points[i - 1];
       const p1 = points[i];
-      const midX = ((p0.x + p1.x) / 2).toFixed(1);
-      lineD += ` C ${midX} ${p0.y.toFixed(1)}, ${midX} ${p1.y.toFixed(1)}, ${p1.x.toFixed(1)} ${p1.y.toFixed(1)}`;
+      lineD += ` L ${p1.x.toFixed(1)} ${p1.y.toFixed(1)}`;
     }
     const areaD = `${lineD} L ${points[points.length - 1].x.toFixed(1)} ${baseY.toFixed(1)} L ${points[0].x.toFixed(1)} ${baseY.toFixed(1)} Z`;
     return { lineD, areaD };
