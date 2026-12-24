@@ -1,0 +1,428 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "a69cS4Y2I5Q",
+  "channel_id": "UC_sFNM0z0MWm9A6WlKPuMMg",
+  "channel_name": "Nerissa Ravencroft",
+  "group": "EN",
+  "member_status": "active",
+  "title": "PUBLIC DOMAIN CHRISTMAS CAROLING | ARCHIVED KARAOKE",
+  "published_at": "2026-12-24T00:55:11.000Z",
+  "duration_seconds": 6095,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Nerissa Ravencroft"
+  ],
+  "stream_summary_zh_tw": "Nerissa Ravencroft 的音樂直播「PUBLIC DOMAIN CHRISTMAS CAROLING | ARCHIVED KARAOKE」，共收錄 20 首曲目。",
+  "track_count": 20,
+  "playable_track_count": 20,
+  "talk_chapter_count": 0,
+  "clip_count": 6,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_9ceff08260",
+      "start_seconds": 478,
+      "end_seconds": 701,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "1.* Hark! The Herald Angels",
+      "title_canonical": "1.* Hark! The Herald Angels",
+      "original_artist": null,
+      "singers": [
+        "Nerissa Ravencroft"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_14d46689be",
+      "start_seconds": 713,
+      "end_seconds": 953,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "2.* The Twelve Days Of Christmas",
+      "title_canonical": "2.* The Twelve Days Of Christmas",
+      "original_artist": null,
+      "singers": [
+        "Nerissa Ravencroft"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_968ade1d11",
+      "start_seconds": 1108,
+      "end_seconds": 1348,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "3.* O Holy Night (Acapella)",
+      "title_canonical": "3.* O Holy Night (Acapella)",
+      "original_artist": null,
+      "singers": [
+        "Nerissa Ravencroft"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_989c1d95cf",
+      "start_seconds": 1495,
+      "end_seconds": 1735,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "4.* We Wish you a merry christmas (Acapella)",
+      "title_canonical": "4.* We Wish you a merry christmas (Acapella)",
+      "original_artist": null,
+      "singers": [
+        "Nerissa Ravencroft"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_8cba5dbfb2",
+      "start_seconds": 1936,
+      "end_seconds": 2050,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "5.* Deck the Halls (Acapella)",
+      "title_canonical": "5.* Deck the Halls (Acapella)",
+      "original_artist": null,
+      "singers": [
+        "Nerissa Ravencroft"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_75b71bcecc",
+      "start_seconds": 2062,
+      "end_seconds": 2293,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "6.* God Rest Ye Merry Gentlemen (Acapella)",
+      "title_canonical": "6.* God Rest Ye Merry Gentlemen (Acapella)",
+      "original_artist": null,
+      "singers": [
+        "Nerissa Ravencroft"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_701edbfa94",
+      "start_seconds": 2305,
+      "end_seconds": 2545,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "7.* The First Noel",
+      "title_canonical": "7.* The First Noel",
+      "original_artist": null,
+      "singers": [
+        "Nerissa Ravencroft"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_e76c523eb8",
+      "start_seconds": 2578,
+      "end_seconds": 2708,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "8.* Wassail, Wassail All Over the Town (Acapella)",
+      "title_canonical": "8.* Wassail, Wassail All Over the Town (Acapella)",
+      "original_artist": null,
+      "singers": [
+        "Nerissa Ravencroft"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_c833a61252",
+      "start_seconds": 2720,
+      "end_seconds": 2770,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "9.* Let it be",
+      "title_canonical": "9.* Let it be",
+      "original_artist": null,
+      "singers": [
+        "Nerissa Ravencroft"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_065d2b41ed",
+      "start_seconds": 2782,
+      "end_seconds": 3022,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "10.* O tannenbaum",
+      "title_canonical": "10.* O tannenbaum",
+      "original_artist": null,
+      "singers": [
+        "Nerissa Ravencroft"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_75e281070b",
+      "start_seconds": 3129,
+      "end_seconds": 3286,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "11.* Once in Royal David City (Acapella)",
+      "title_canonical": "11.* Once in Royal David City (Acapella)",
+      "original_artist": null,
+      "singers": [
+        "Nerissa Ravencroft"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_177a0cb74c",
+      "start_seconds": 3298,
+      "end_seconds": 3342,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "(Vocal Warmup",
+      "title_canonical": "(Vocal Warmup",
+      "original_artist": "Humming~)",
+      "singers": [
+        "Nerissa Ravencroft"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_2e1a380a56",
+      "start_seconds": 3347,
+      "end_seconds": 3458,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "12.* Joy to the World",
+      "title_canonical": "12.* Joy to the World",
+      "original_artist": null,
+      "singers": [
+        "Nerissa Ravencroft"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_3303a1ddb7",
+      "start_seconds": 3470,
+      "end_seconds": 3664,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "13.* Jingle Bells",
+      "title_canonical": "13.* Jingle Bells",
+      "original_artist": null,
+      "singers": [
+        "Nerissa Ravencroft"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_91727abba4",
+      "start_seconds": 3676,
+      "end_seconds": 3835,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "14.* Up on the Housetop",
+      "title_canonical": "14.* Up on the Housetop",
+      "original_artist": null,
+      "singers": [
+        "Nerissa Ravencroft"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_2dd2b8343c",
+      "start_seconds": 3847,
+      "end_seconds": 4087,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "15.* *Lyre Playing:* “We Three Kings”",
+      "title_canonical": "15.* *Lyre Playing:* “We Three Kings”",
+      "original_artist": null,
+      "singers": [
+        "Nerissa Ravencroft"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_d6fb720b18",
+      "start_seconds": 4395,
+      "end_seconds": 4606,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "16.* Angels We Have Heard on High",
+      "title_canonical": "16.* Angels We Have Heard on High",
+      "original_artist": null,
+      "singers": [
+        "Nerissa Ravencroft"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_ad10851a19",
+      "start_seconds": 4618,
+      "end_seconds": 4858,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "17.* Silent Night",
+      "title_canonical": "17.* Silent Night",
+      "original_artist": null,
+      "singers": [
+        "Nerissa Ravencroft"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 19,
+      "song_id": "song_3f2069fc5f",
+      "start_seconds": 5223,
+      "end_seconds": 5463,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "18.* Jingle Bells! *(Featuring Nerissa’s brother Malphis)",
+      "title_canonical": "18.* Jingle Bells! *(Featuring Nerissa’s brother Malphis)",
+      "original_artist": null,
+      "singers": [
+        "Nerissa Ravencroft"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 20,
+      "song_id": "song_fbf0a4c026",
+      "start_seconds": 5658,
+      "end_seconds": 5898,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "19.* Silent Night (Acapella Reprise)",
+      "title_canonical": "19.* Silent Night (Acapella Reprise)",
+      "original_artist": null,
+      "singers": [
+        "Nerissa Ravencroft"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [],
+  "clips": [
+    {
+      "clip_video_id": "HZNpalumEuE",
+      "title": "Nerissa forces her little brother to sing a christmas song before escapes...",
+      "channel_name": "TheRealDreik2",
+      "published_at": null,
+      "duration_seconds": 339,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "IpBipOzsKqc",
+      "title": "Liz appeared in Nerissa's chat to Flirt...",
+      "channel_name": "TheRealDreik2",
+      "published_at": null,
+      "duration_seconds": 154,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "QUe7E39LQS4",
+      "title": "Nerissa的弟弟來到日本上姊姊的直播了!結果被姊姊瘋狂欺負被迫唱歌受不了落跑了w【Nerissa Ravencroft】【Hololive 中文精華】",
+      "channel_name": "單推的DD烤肉Man",
+      "published_at": null,
+      "duration_seconds": 140,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "nDytMDWa3Is",
+      "title": "Female Jailbirds can't Resist Nerissa's Brother...【Nerissa Ravencroft/ Hololive】",
+      "channel_name": "Sena Clips -【HoloEN Bloodraven & Friends】",
+      "published_at": null,
+      "duration_seconds": 118,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "q76MktWfZzg",
+      "title": "Nerissa's Brother Shows Up IRL in Japan, Chat: Is He Single? 【Hololive】",
+      "channel_name": "HoloSimper Ch.",
+      "published_at": null,
+      "duration_seconds": 126,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "rTW3z-Jlwf4",
+      "title": "Nerissa was Oblivious to Liz Rizzing her up while the Christmas Karaoke...【Bloodraven/ Hololive】",
+      "channel_name": "Sena Clips -【HoloEN Bloodraven & Friends】",
+      "published_at": null,
+      "duration_seconds": 174,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "a69cS4Y2I5Q",
+  "source_generated_at": "2026-12-24T07:31:01Z"
+}

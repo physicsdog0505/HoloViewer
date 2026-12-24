@@ -19,7 +19,7 @@
   "track_count": 22,
   "playable_track_count": 22,
   "talk_chapter_count": 4,
-  "clip_count": 1,
+  "clip_count": 2,
   "tracks": [
     {
       "track_index": 1,
@@ -415,6 +415,19 @@
       "channel_name": "ホロライブの森【ホロライブ切り抜き】",
       "published_at": null,
       "duration_seconds": 8,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "kwSV7rFYQQQ",
+      "title": "打出超大聲噴嚏對大家發射遺忘光束的Vivi #vtuber #hololive中文翻譯",
+      "channel_name": "Hololive台灣應援烤肉屋",
+      "published_at": null,
+      "duration_seconds": 14,
       "source_start_seconds": null,
       "attach_type": "stream",
       "track_index": null,

@@ -1,0 +1,102 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "Mb5GhzAxK9o",
+  "channel_id": "UC9LSiN9hXI55svYEBrrK-tw",
+  "channel_name": "Isaki Riona",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【#ホロクリスマス歌枠リレー 】いよいよスタートです🎄✨【響咲リオナ/ホロライブ】",
+  "published_at": "2026-12-24T06:39:39.000Z",
+  "duration_seconds": 1232,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "響咲リオナ"
+  ],
+  "stream_summary_zh_tw": "響咲リオナ 的音樂直播「【#ホロクリスマス歌枠リレー 】いよいよスタートです🎄✨【響咲リオナ/ホロライブ】」，共收錄 4 首曲目。",
+  "track_count": 4,
+  "playable_track_count": 4,
+  "talk_chapter_count": 1,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_49cac6b054",
+      "start_seconds": 35,
+      "end_seconds": 300,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "すてきなホリデイ",
+      "title_canonical": "すてきなホリデイ",
+      "original_artist": "竹内まりや",
+      "singers": [
+        "響咲リオナ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_c9b8d9f9ad",
+      "start_seconds": 322,
+      "end_seconds": 563,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "departure!",
+      "title_canonical": "departure!",
+      "original_artist": "小野正利",
+      "singers": [
+        "響咲リオナ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_6f0ff47598",
+      "start_seconds": 580,
+      "end_seconds": 820,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ゲレンデが溶けるほど恋したい",
+      "title_canonical": "ゲレンデが溶けるほど恋したい",
+      "original_artist": "広瀬香美",
+      "singers": [
+        "響咲リオナ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_d1bce572dc",
+      "start_seconds": 870,
+      "end_seconds": 1116,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Snow halation",
+      "title_canonical": "Snow halation",
+      "original_artist": "μ's",
+      "singers": [
+        "響咲リオナ"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 1140,
+      "end_seconds": null,
+      "title_zh_tw": "今日のスケジュール",
+      "summary_zh_tw": "",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "Mb5GhzAxK9o",
+  "source_generated_at": "2026-12-24T07:31:02Z"
+}
