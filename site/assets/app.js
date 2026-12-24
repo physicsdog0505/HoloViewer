@@ -992,18 +992,26 @@ function renderHomeHighlights(rows,filter=homeFilter()){
 }
 
 const HOME_CATALOG_CACHE_KEY='holoviewer-home-catalog-v1';
+const HOME_CATALOG_FRESH_TTL_MS=120_000;
 let homeLoadInFlight=false;
 let homeCatalogRows=[];
 let homeCatalogPromise=null;
-function readHomeCatalogCache(){
+function readHomeCatalogEntry(){
  try{
-  const cached=JSON.parse(sessionStorage.getItem(HOME_CATALOG_CACHE_KEY)||'null');
-  if(!cached||cached.day!==taipeiDay()||!Array.isArray(cached.rows))return [];
-  return cached.rows;
- }catch{return []}
+  const raw=localStorage.getItem(HOME_CATALOG_CACHE_KEY)||sessionStorage.getItem(HOME_CATALOG_CACHE_KEY);
+  const cached=JSON.parse(raw||'null');
+  if(!cached||cached.day!==taipeiDay()||!Array.isArray(cached.rows))return null;
+  return cached;
+ }catch{return null}
+}
+function readHomeCatalogCache(){
+ const cached=readHomeCatalogEntry();
+ return cached?cached.rows:[];
 }
 function writeHomeCatalogCache(rows){
- try{sessionStorage.setItem(HOME_CATALOG_CACHE_KEY,JSON.stringify({day:taipeiDay(),savedAt:Date.now(),rows}))}catch{}
+ const payload=JSON.stringify({day:taipeiDay(),savedAt:Date.now(),rows});
+ try{localStorage.setItem(HOME_CATALOG_CACHE_KEY,payload)}catch{}
+ try{sessionStorage.setItem(HOME_CATALOG_CACHE_KEY,payload)}catch{}
 }
 function acceptHomeCatalogRows(rows){
  if(!Array.isArray(rows))throw Error('資料格式錯誤');
@@ -1012,7 +1020,15 @@ function acceptHomeCatalogRows(rows){
  writeHomeCatalogCache(rows);
  return rows;
 }
-function requestHomeCatalogRows(){
+function requestHomeCatalogRows({force=false}={}){
+ if(!force){
+  const cached=readHomeCatalogEntry();
+  if(cached&&cached.rows.length&&Number.isFinite(cached.savedAt)&&(Date.now()-cached.savedAt)<HOME_CATALOG_FRESH_TTL_MS){
+   homeCatalogRows=cached.rows;
+   customCatalogCache=cached.rows;
+   return loadStaticChannelProfiles().then(()=>cached.rows);
+  }
+ }
  if(homeCatalogPromise)return homeCatalogPromise;
  homeCatalogPromise=Promise.all([api('/v1/catalog/today'),loadStaticChannelProfiles()])
   .then(([data])=>acceptHomeCatalogRows(data.streams||data.items))

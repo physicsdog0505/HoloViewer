@@ -2364,13 +2364,40 @@ function syncLiveRefreshButtonState(){
  }
 }
 
-async function loadCatalog({silent=false}={}){
+const SHARED_CATALOG_CACHE_KEY='holoviewer-home-catalog-v1';
+function readSharedCatalogCache(){
+ try{
+  const raw=localStorage.getItem(SHARED_CATALOG_CACHE_KEY)||sessionStorage.getItem(SHARED_CATALOG_CACHE_KEY);
+  const cached=JSON.parse(raw||'null');
+  if(!cached||cached.day!==taipeiDay()||!Array.isArray(cached.rows)||!cached.rows.length)return null;
+  if(!Number.isFinite(cached.savedAt)||(Date.now()-cached.savedAt)>=CATALOG_REFRESH_INTERVAL_MS)return null;
+  return cached;
+ }catch{return null;}
+}
+function writeSharedCatalogCache(rows){
+ if(!Array.isArray(rows)||!rows.length)return;
+ const payload=JSON.stringify({day:taipeiDay(),savedAt:Date.now(),rows});
+ try{localStorage.setItem(SHARED_CATALOG_CACHE_KEY,payload);}catch{}
+ try{sessionStorage.setItem(SHARED_CATALOG_CACHE_KEY,payload);}catch{}
+}
+
+async function loadCatalog({silent=false,force=false}={}){
  if(catalogFetchInFlight)return;
  catalogFetchInFlight=true;
  syncLiveRefreshButtonState();
  try{
-  const [data,staticProfiles]=await Promise.all([api('/v1/catalog/today'),loadStaticChannelProfilesMap()]);
-  const rawRows=data.streams||data.items;
+  const shared=!force?readSharedCatalogCache():null;
+  let rawRows=null;
+  let staticProfiles=null;
+  if(shared){
+   staticProfiles=await loadStaticChannelProfilesMap();
+   rawRows=shared.rows;
+  }else{
+   const [data,profiles]=await Promise.all([api('/v1/catalog/today'),loadStaticChannelProfilesMap()]);
+   rawRows=data.streams||data.items;
+   staticProfiles=profiles;
+   if(Array.isArray(rawRows))writeSharedCatalogCache(rawRows);
+  }
   if(!Array.isArray(rawRows))throw new Error('資料格式錯誤');
   const rows=rawRows.map(row=>{
    const cid=String(row?.channel_id||'');
@@ -2385,7 +2412,7 @@ async function loadCatalog({silent=false}={}){
    };
   });
   catalogRows=rows;
-  lastCatalogFetchAt=Date.now();
+  lastCatalogFetchAt=shared?shared.savedAt:Date.now();
   const byId=new Map(rows.map(row=>[String(row.video_id||''),row]));
   streams.forEach((stream,index)=>{
    const row=byId.get(stream.videoId);
@@ -2423,7 +2450,7 @@ liveRefreshButton?.addEventListener('click',()=>{
  lastCatalogManualAt=Date.now();
  clearTimeout(catalogCooldownTimer);
  catalogCooldownTimer=setTimeout(syncLiveRefreshButtonState,CATALOG_MANUAL_COOLDOWN_MS+50);
- void loadCatalog({silent:true});
+ void loadCatalog({silent:true,force:true});
 });
 
 function taipeiDay(){
