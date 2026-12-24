@@ -256,9 +256,6 @@
 
     const loader = createLoader({ baseUrl, indexPath });
     let toastEnabled = true;
-    try {
-      if (localStorage.getItem(PREF_KEY) === "0") toastEnabled = false;
-    } catch {}
 
     let loadToken = 0;
     let currentVideoId = "";
@@ -271,8 +268,8 @@
 
     function updateToggleUi() {
       if (!toggleButtonEl) return;
-      const hasData = Boolean(currentAsset && currentAsset.messages.length > 0);
-      toggleButtonEl.hidden = !hasData;
+      // Keep the toolbar toggle button hidden; member chat toasts stay enabled by default.
+      toggleButtonEl.hidden = true;
       toggleButtonEl.setAttribute("aria-pressed", String(toastEnabled));
       toggleButtonEl.classList.toggle("active", toastEnabled);
       toggleButtonEl.textContent = toastEnabled ? "成員留言 ✓" : "成員留言";
