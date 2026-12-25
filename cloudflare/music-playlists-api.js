@@ -4,7 +4,7 @@
  *
  * Key Design Invariants:
  * - Strict CSRF origin enforcement (`isSameOriginMutation`) on all state-mutating endpoints.
- * - Resource caps per user (max 50 playlists, max 1500 items/playlist) to stay well inside D1 Free Tier.
+ * - Resource caps per user (max 50 playlists, max 5000 items/playlist) to stay well inside D1 Free Tier.
  * - Dual-layer timestamp model:
  *     1. `playlist_items` stores personal `custom_start_seconds` / `custom_end_seconds` without restricting user creativity.
  *     2. `timestamp_feedbacks` silently records crowdsourced calibration votes ONLY when adjustments fall within
@@ -24,7 +24,7 @@ const ITEM_ID_RE = /^pli_[A-Za-z0-9_-]{8,32}$/;
 const SONG_ID_RE = /^[A-Za-z0-9_:-]{1,64}$/;
 
 const MAX_PLAYLISTS_PER_USER = 50;
-const MAX_ITEMS_PER_PLAYLIST = 1500;
+const MAX_ITEMS_PER_PLAYLIST = 5000;
 const D1_BATCH_CHUNK_SIZE = 100;
 const MAX_VIDEO_SECONDS = 86400 * 2; // 48 hours upper bound
 
