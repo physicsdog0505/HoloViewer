@@ -4,7 +4,7 @@
  *
  * Key Design Invariants:
  * - Strict CSRF origin enforcement (`isSameOriginMutation`) on all state-mutating endpoints.
- * - Resource caps per user (max 50 playlists, max 200 items/playlist) to stay well inside D1 Free Tier.
+ * - Resource caps per user (max 50 playlists, max 1500 items/playlist) to stay well inside D1 Free Tier.
  * - Dual-layer timestamp model:
  *     1. `playlist_items` stores personal `custom_start_seconds` / `custom_end_seconds` without restricting user creativity.
  *     2. `timestamp_feedbacks` silently records crowdsourced calibration votes ONLY when adjustments fall within
@@ -24,8 +24,16 @@ const ITEM_ID_RE = /^pli_[A-Za-z0-9_-]{8,32}$/;
 const SONG_ID_RE = /^[A-Za-z0-9_:-]{1,64}$/;
 
 const MAX_PLAYLISTS_PER_USER = 50;
-const MAX_ITEMS_PER_PLAYLIST = 200;
+const MAX_ITEMS_PER_PLAYLIST = 1500;
+const D1_BATCH_CHUNK_SIZE = 100;
 const MAX_VIDEO_SECONDS = 86400 * 2; // 48 hours upper bound
+
+async function runD1BatchChunked(db, stmts, chunkSize = D1_BATCH_CHUNK_SIZE) {
+  if (!Array.isArray(stmts) || stmts.length === 0) return;
+  for (let i = 0; i < stmts.length; i += chunkSize) {
+    await db.batch(stmts.slice(i, i + chunkSize));
+  }
+}
 const DEFAULT_OPEN_TRACK_DURATION_SEC = 240; // Fallback estimate when end_seconds is null
 
 // Crowdsourced calibration filter thresholds
@@ -821,7 +829,7 @@ async function handleCreatePlaylist(request, env, url, helpers) {
     });
   });
 
-  await env.USER_DB.batch(stmts);
+  await runD1BatchChunked(env.USER_DB, stmts);
 
   const playlistObj = serializePlaylistRow(
     {
@@ -986,7 +994,7 @@ async function handleClonePlaylist(request, env, url, sourcePlaylistId, helpers)
   }
 
   const srcItemsRes = await env.USER_DB.prepare(
-    "SELECT * FROM playlist_items WHERE playlist_id = ? ORDER BY sort_order ASC, created_at ASC LIMIT 200"
+    `SELECT * FROM playlist_items WHERE playlist_id = ? ORDER BY sort_order ASC, created_at ASC LIMIT ${MAX_ITEMS_PER_PLAYLIST}`
   )
     .bind(sourcePlaylistId)
     .all();
@@ -1061,7 +1069,7 @@ async function handleClonePlaylist(request, env, url, sourcePlaylistId, helpers)
     });
   });
 
-  await env.USER_DB.batch(stmts);
+  await runD1BatchChunked(env.USER_DB, stmts);
 
   return helpers.jsonResponse(
     {
@@ -1215,7 +1223,7 @@ async function handleAddPlaylistItem(request, env, url, playlistId, helpers) {
           now
         );
       });
-      await env.USER_DB.batch(stmts);
+      await runD1BatchChunked(env.USER_DB, stmts);
     }
 
     const summary = await recalculatePlaylistSummary(env, playlistId, now);
@@ -1498,7 +1506,7 @@ async function handleReorderPlaylistItems(request, env, url, playlistId, helpers
   });
 
   if (stmts.length > 0) {
-    await env.USER_DB.batch(stmts);
+    await runD1BatchChunked(env.USER_DB, stmts);
   }
   const summary = await recalculatePlaylistSummary(env, playlistId, now);
 

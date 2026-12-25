@@ -237,8 +237,8 @@ async function runBehavioralAudit() {
     "[CP-HOME-ENDED] #home-ended-section must sit right below #home-upcoming-section above 觀看方式"
   );
   assert.ok(
-    homeHtml.includes('id="home-upcoming-toggle"') && appJs.includes("function syncHomeUpcomingFold()"),
-    "[CP-HOME-UPCOMING] Oversized upcoming / Freechat schedules must fold cleanly behind #home-upcoming-toggle"
+    !homeHtml.includes('id="home-upcoming-toggle"') && !appJs.includes("is-upcoming-folded"),
+    "[CP-HOME-UPCOMING] Upcoming waiting rooms must remain expanded by default without auto-folding"
   );
   const clsStart = appJs.indexOf("function homeLifecycleBucket(item){");
   const clsEnd = appJs.indexOf("function homeCard(", clsStart);

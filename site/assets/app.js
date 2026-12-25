@@ -420,40 +420,14 @@ async function resolveVodWindow(id){
  window.scheduledStart=archiveScheduledStart(row,window);
  return window;
 }
-const HOME_UPCOMING_INITIAL_LIMIT=12;
-let homeUpcomingExpanded=false;
 function homeFilter(){try{const x=localStorage.getItem(HOME_FILTER_KEY);return HOME_FILTERS.has(x)?x:'hololive'}catch{return 'hololive'}}
 function setHomeFilter(value){if(!HOME_FILTERS.has(value))return;try{localStorage.setItem(HOME_FILTER_KEY,value)}catch{}applyHomeFilter(value)}
-function syncHomeUpcomingFold(){
- const wrap=$('home-upcoming-fold-wrap'),btn=$('home-upcoming-toggle'),box=$('home-upcoming');
- if(!box)return;
- const allCards=[...box.querySelectorAll('.stream-card')];
- const groupCards=allCards.filter(c=>!c.hidden);
- allCards.forEach(c=>{if(c.hidden)c.classList.remove('is-upcoming-folded')});
- const nearCards=groupCards.filter(c=>c.dataset.upcomingFar!=='1');
- const initialCap=nearCards.length>0?Math.min(HOME_UPCOMING_INITIAL_LIMIT,nearCards.length):Math.min(4,groupCards.length);
- const keepSet=new Set((nearCards.length>0?nearCards:groupCards).slice(0,initialCap));
- let foldedCount=0;
- for(const card of groupCards){
-  const shouldFold=!keepSet.has(card);
-  if(shouldFold)foldedCount++;
-  card.classList.toggle('is-upcoming-folded',shouldFold&&!homeUpcomingExpanded);
- }
- if(wrap&&btn){
-  wrap.hidden=foldedCount===0;
-  btn.setAttribute('aria-expanded',String(homeUpcomingExpanded));
-  btn.textContent=homeUpcomingExpanded
-   ?'收合跨日與常駐待機室（共 '+groupCards.length+' 場）'
-   :'展開更多預定與常駐待機室（+'+foldedCount+' 場）';
- }
-}
 function applyHomeFilter(value=homeFilter()){
  document.querySelectorAll('#homeDynamic .stream-card').forEach(card=>{card.hidden=value!=='all'&&card.dataset.group!==value});
  for(const key of ['live','upcoming','ended']){
   const box=$('home-'+key),sec=$('home-'+key+'-section');
   if(box&&sec)sec.hidden=![...box.querySelectorAll('.stream-card')].some(card=>!card.hidden);
  }
- syncHomeUpcomingFold();
  document.querySelectorAll('#live-channel-list .live-channel-rail-item').forEach(card=>{card.hidden=value!=='all'&&card.dataset.group!==value});
  document.querySelectorAll('#homeDynamic .stream-filter-button').forEach(button=>button.classList.toggle('active',button.dataset.filter===value));
  renderHomeHighlights(homeCatalogRows,value);
@@ -891,13 +865,6 @@ function homeCard(item,container,{collabMap=homeCollabByVideo,history=false}={})
  if(history&&archiveWindow)historyVodWindows.set(id,{...archiveWindow,scheduledStart:archiveScheduledStart(item,archiveWindow)});
  const href=standaloneViewerUrl([id],{vodWindows:history?historyVodWindows:null,pttMode:history?'video':''});
  const card=node('a',undefined,'client-card stream-card');card.href=href;card.dataset.group=group;card.dataset.channelId=String(item.channel_id||'');card.id='stream-'+id;
- if(!history&&lifecycleBucket==='upcoming'){
-  const startMs=homeStartTimestamp(item);
-  const todayStartMs=Date.parse(taipeiDay()+'T00:00:00+08:00');
-  const isFreechat=/free\s*chat|フリーチャット|聊天室|常駐待機/i.test(String(item.title||''));
-  const isBeyond48h=startMs===null||(Number.isFinite(todayStartMs)&&startMs>=todayStartMs+48*60*60*1000);
-  if(isFreechat||isBeyond48h)card.dataset.upcomingFar='1';
- }
  applyHomeSupportStyle(card,item);
  const chId=String(item.channel_id||'');
  const isFavChannel=Boolean(chId&&window.HoloUser?.isFavoriteChannel?.(chId));
@@ -1253,11 +1220,6 @@ $('page-title').onclick=()=>{
  if(routeName==='history'){openHistoryHub();return}
 };
 $('timeHubClose').onclick=()=>$('timeHub').close();
-if($('home-upcoming-toggle'))$('home-upcoming-toggle').onclick=()=>{
- homeUpcomingExpanded=!homeUpcomingExpanded;
- syncHomeUpcomingFold();
- if(!homeUpcomingExpanded)$('home-upcoming-section')?.scrollIntoView({block:'start',behavior:'smooth'});
-};
 $('timeHubToday').onclick=()=>{timeHubMonth=taipeiDay().slice(0,7);timeHubSelected=taipeiDay();renderTimeHub()};
 $('timeHubPrev').onclick=()=>{timeHubMonth=timeHubMonthShift(timeHubMonth,-1);timeHubSelected='';renderTimeHub()};
 $('timeHubNext').onclick=()=>{timeHubMonth=timeHubMonthShift(timeHubMonth,1);timeHubSelected='';renderTimeHub()};
