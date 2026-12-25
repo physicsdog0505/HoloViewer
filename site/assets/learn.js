@@ -3,6 +3,31 @@
 
   const Core = window.HoloLearnCore;
   const assetCfg = Core.resolveLearnAssetConfig(window.HOLOVIEWER_CONFIG || {}, window.location);
+  const LEARN_PROGRESS_KEY = "holodocchi_learn_progress_v1";
+
+  function loadLearnProgress() {
+    try {
+      const raw = JSON.parse(window.localStorage.getItem(LEARN_PROGRESS_KEY) || "null");
+      if (raw && typeof raw === "object") {
+        return {
+          lastLessonId: typeof raw.lastLessonId === "string" ? raw.lastLessonId : "",
+          lastCardIndex: Number.isInteger(raw.lastCardIndex) && raw.lastCardIndex >= 0 ? raw.lastCardIndex : 0,
+          visited: raw.visited && typeof raw.visited === "object" ? raw.visited : {},
+          completed: raw.completed && typeof raw.completed === "object" ? raw.completed : {}
+        };
+      }
+    } catch (_e) {}
+    return { lastLessonId: "", lastCardIndex: 0, visited: {}, completed: {} };
+  }
+
+  function saveLearnProgress(mutator) {
+    const next = loadLearnProgress();
+    mutator(next);
+    try {
+      window.localStorage.setItem(LEARN_PROGRESS_KEY, JSON.stringify(next));
+    } catch (_e) {}
+    return next;
+  }
 
   const state = {
     indexData: null,
@@ -152,8 +177,11 @@
     });
   }
 
-  function buildLessonCard(lesson) {
-    const card = el("button", "learn-card");
+  function buildLessonCard(lesson, progress) {
+    const prog = progress || loadLearnProgress();
+    const isDone = Boolean(prog.completed[lesson.id]);
+    const isVisited = Boolean(prog.visited[lesson.id]);
+    const card = el("button", "learn-card" + (isDone ? " is-completed" : isVisited ? " is-in-progress" : ""));
     card.type = "button";
     card.addEventListener("click", function () {
       openLesson(lesson.id, true);
@@ -166,6 +194,11 @@
     img.loading = "lazy";
     thumb.appendChild(img);
     thumb.appendChild(el("span", "learn-card-level", lesson.level_label || ""));
+    if (isDone) {
+      thumb.appendChild(el("span", "learn-card-progress-badge is-done", "✓ 已完成"));
+    } else if (isVisited) {
+      thumb.appendChild(el("span", "learn-card-progress-badge is-visited", "學習中"));
+    }
     thumb.appendChild(el("span", "learn-card-duration", Core.formatDurationBadge(lesson.duration_sec)));
     card.appendChild(thumb);
 
@@ -268,14 +301,35 @@
     if (!state.indexData) {
       return;
     }
-    const filtered = Core.filterLessons(state.indexData.lessons || [], {
+    const allLessons = state.indexData.lessons || [];
+    const progress = loadLearnProgress();
+    const completedCount = allLessons.filter(function (l) { return Boolean(progress.completed[l.id]); }).length;
+    const filtered = Core.filterLessons(allLessons, {
       memberId: state.memberId,
       level: state.level,
       query: state.query
     });
 
-    els.catalogStatus.textContent = "共 " + filtered.length + " 堂教材";
+    els.catalogStatus.textContent = "共 " + filtered.length + " 堂教材" + (completedCount > 0 ? " · 已完成 " + completedCount + " / " + allLessons.length + " 堂" : "");
     clearNode(els.catalogContent);
+
+    if (progress.lastLessonId && !state.query) {
+      const resumeLesson = allLessons.find(function (l) { return l.id === progress.lastLessonId; });
+      if (resumeLesson) {
+        const banner = el("div", "learn-resume-banner");
+        const copy = el("div", "learn-resume-copy");
+        copy.appendChild(el("span", "learn-resume-eyebrow", progress.completed[resumeLesson.id] ? "✓ 上次已完成" : "繼續上次練習"));
+        copy.appendChild(el("strong", "learn-resume-title", resumeLesson.member_name + "：" + resumeLesson.title));
+        const resumeBtn = el("button", "learn-resume-btn", "▶ 繼續練習");
+        resumeBtn.type = "button";
+        resumeBtn.addEventListener("click", function () {
+          openLesson(resumeLesson.id, true);
+        });
+        banner.appendChild(copy);
+        banner.appendChild(resumeBtn);
+        els.catalogContent.appendChild(banner);
+      }
+    }
 
     if (state.catalogTab === "all") {
       if (filtered.length === 0) {
@@ -284,7 +338,7 @@
       }
       const grid = el("div", "learn-grid");
       filtered.forEach(function (lesson) {
-        grid.appendChild(buildLessonCard(lesson));
+        grid.appendChild(buildLessonCard(lesson, progress));
       });
       els.catalogContent.appendChild(grid);
     } else if (state.catalogTab === "situations") {
@@ -330,6 +384,7 @@
     document.body.classList.remove("learn-lesson-active");
     els.lessonView.hidden = true;
     els.catalogView.hidden = false;
+    renderCatalog();
     if (pushHistory) {
       updateLessonUrl(null);
     }
@@ -925,6 +980,9 @@
         pausePlayer();
         if (stoppedMode === "full-review") {
           state.reviewEnded = true;
+          if (state.activeLesson) {
+            saveLearnProgress(function (p) { p.completed[state.activeLesson.id] = Date.now(); });
+          }
           updateModeUI();
         } else if (stoppedMode === "sentence") {
           renderStudyCard();
@@ -934,6 +992,9 @@
 
       if (Core.shouldAutoPauseAtClipEnd(state.playbackMode, now, clipEnd, state.clipEndAutoPaused, nowMs, state.seekGuardUntil)) {
         state.clipEndAutoPaused = true;
+        if (state.activeLesson) {
+          saveLearnProgress(function (p) { p.completed[state.activeLesson.id] = Date.now(); });
+        }
         pausePlayer();
         els.clipClock.textContent = Core.formatClock(relDur) + " / " + Core.formatClock(relDur) + " · 已播完";
         if (state.lessonMode === "subtitle") {
@@ -1014,9 +1075,13 @@
       })
       .then(function (lesson) {
         state.activeLesson = lesson;
+        const savedProg = saveLearnProgress(function (p) {
+          p.lastLessonId = lesson.id;
+          p.visited[lesson.id] = Date.now();
+        });
         state.lessonMode = "subtitle";
         state.subLang = "ja";
-        state.cardIndex = 0;
+        state.cardIndex = savedProg.lastLessonId === lesson.id ? Math.min(savedProg.lastCardIndex || 0, Math.max(0, (lesson.cards || []).length - 1)) : 0;
         state.followVideo = true;
         state.activeSubtitleIndex = -1;
         state.playbackMode = "normal";
@@ -1131,6 +1196,14 @@
       }
       state.followVideo = false;
       state.cardIndex += 1;
+      if (state.activeLesson) {
+        saveLearnProgress(function (p) {
+          p.lastCardIndex = state.cardIndex;
+          if (state.cardIndex >= state.activeLesson.cards.length - 1) {
+            p.completed[state.activeLesson.id] = Date.now();
+          }
+        });
+      }
       renderStudyCard();
       els.contentScroll.scrollTop = 0;
     });

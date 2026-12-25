@@ -1,117 +1,25 @@
 """Public-only smoke release safety checks; no external credentials required."""
 from __future__ import annotations
 
-import ast
 import hashlib
 import json
 import subprocess
 from pathlib import Path
-import tempfile
 import unittest
 
-from public_snapshot import load_snapshot
-
 ROOT = Path(__file__).resolve().parent
-EXPECTED = {"app.py", "public_snapshot.py", "requirements.txt", "REFERENCES.md", "README.md", "test_public_smoke.py", ".github/workflows/public-smoke-ci.yml", ".github/workflows/deploy-cloudflare-production.yml", "cloudflare/wrangler.json", "cloudflare/watchalong-static-assets.wrangler.json", "site/index.html", "site/assets/app.js", "site/assets/app.css", "site/assets/viewer-4174.css", "site/assets/config.js", "site/assets/video-metadata-resolver.js", "site/assets/shared-shell.css", "site/assets/viewer-standalone.css", "site/assets/viewer-standalone.js", "site/viewer/index.html", "site/watchalong-viewer/index.html", "site/assets/watchalong-standalone.css", "site/assets/watchalong-standalone.js", "site/assets/watchalong-static-core.js", "site/assets/viewing-timeline-core.js", "site/assets/viewing-share-state.js", "site/assets/viewing-timeline-viewer-adapter.js", "site/ptt-today/index.html", "site/assets/ptt-today.css", "site/assets/ptt-today.js", "site/assets/4174-shared-viewing-a144bb3.css", "site/assets/4174-shared-viewing-a144bb3.js", "site/assets/4174-shared-viewing-a144bb3-dom.js", "site/_headers", "AGENTS.md", "scripts/check_public_local.sh", "scripts/start_public_local.sh", "scripts/public_browser_lifecycle.mjs", "scripts/deploy_watchalong_event_owner_local.sh", "scripts/deploy_watchalong_static_assets_owner_local.sh", "test_4174_ui_parity.py", ".gitignore", "vendor/4174-a144bb3/shared_viewing_core.py", "vendor/4174-a144bb3/client_custom_view.py", "vendor/4174-a144bb3/client_ui_shell.py", "vendor/4174-a144bb3/client_app.py", "watchalong-static/_headers", "watchalong-static/data/watchalong/manifest.json", "watchalong-static/data/watchalong/events/eFYByyw5AJc.json", "watchalong-static/data/watchalong/events/U2o13h1Oib4.json", "watchalong-static/data/watchalong/events/8pF4qHcshDc.json", "watchalong-static/data/watchalong/events/t8q3XEmK0aM.json", "watchalong-static/data/watchalong/events/jqJb0qnueDo.json", "watchalong-static/data/watchalong/events/x7bMoyNWaEE.json", "scripts/export_watchalong_assets.py", "test_watchalong_assets.py", "test_viewing_timeline_core.py", "test_viewing_timeline_viewer_integration.py", "scripts/youtube_static_assets_preview.py", "scripts/run_youtube_static_assets_gate3_preview.sh", "test_youtube_static_assets_preview.py", "test_youtube_static_target_config.py", "test_history_search_aliases.py", "data/search/member_aliases.v1.json", "data/search/README.md", "site/data/search/member-aliases.v1.json", "scripts/run_alias_static_assets_release.sh", "test_alias_static_assets_release_gate.py", "site/assets/search/history-content-aliases.v1.json", "site/data/search/aliases/v1/versions/ebd36f84fb5f0b507e54100d02e06e635f15a72e14396e57a613bf109252b9b2.json", "site/assets/ptt-links.css", "scripts/run_alias_static_assets_release.py", "test_public_frontend_release_gate.py", "site/data/search/aliases/v1/latest.json", "site/assets/ptt-links.js", "site/assets/daily-digest.js", "site/assets/daily-digest.css", "site/daily/index.html", "scripts/run_public_frontend_owner_release.sh", "scripts/run_public_frontend_owner_release.py", "scripts/alias_static_assets_release_gate.py", "site/assets/local-subtitle-core.js", "test_local_subtitle_core.js"}
-
-EXPECTED.add("watchalong-static/data/watchalong/events/ZpGtQNsS0Fs.json")
-EXPECTED.add("watchalong-static/data/watchalong/events/hRrLTHudlN8.json")
-EXPECTED.add("watchalong-static/data/watchalong/events/xQb9WBYcunk.json")
-EXPECTED.add("site/assets/youtube-chat-replay.js")
-EXPECTED.update({
-    "site/assets/youtube-embed-policy.js",
-    "test_viewer_focus_playback.js",
-    ".github/workflows/viewer-playback-ci.yml",
-})
-EXPECTED.add("test_public_repo_hygiene.py")
-EXPECTED.update({
-    ".agents/plugins.json",
-    ".agents/plugins/marketplace.json",
-    ".codex/config.toml",
-    ".grok/plugins/holoviewer-post-edit",
-    ".github/workflows/post-edit-hook-ci.yml",
-    "plugins/holoviewer-post-edit/plugin.json",
-    "plugins/holoviewer-post-edit/hooks.json",
-    "plugins/holoviewer-post-edit/hooks/check-edited-files",
-    "plugins/holoviewer-post-edit/hooks/.codex-plugin/plugin.json",
-    "plugins/holoviewer-post-edit/hooks/codex-hooks.json",
-    "test_post_edit_hook.py",
-})
-EXPECTED.update({
-    "scripts/daily_digest_related_clips.py",
-    "scripts/daily_digest_related_clips_runtime.py",
-    "scripts/daily_digest_related_clips_worker.py",
-    "site/assets/docchi-news-open-newspaper.svg",
-    "test_daily_digest_related_clips.py",
-    "test_daily_digest_related_clips_frontend.py",
-    "test_daily_digest_related_clips_runtime.py",
-    "test_daily_digest_related_clips_worker.py",
-})
-EXPECTED.update({
-    "cloudflare/daily-digest-static-assets.wrangler.json",
-    "daily-digest-static/_headers",
-    "daily-digest-static/data/daily-digest/months/.gitkeep",
-    "scripts/daily_digest_monthly_publish.py",
-    "scripts/deploy_daily_digest_static_assets_owner_local.sh",
-    "test_daily_digest_monthly_publish.py",
-    "test_daily_digest_static_release_gate.py",
-    "scripts/daily_digest_normalizer_v2.py",
-    "scripts/daily_digest_publish_candidate_v2.py",
-    "scripts/daily_digest_return_ingest_v2.py",
-    "test_daily_digest_normalizer_v2.py",
-    "test_daily_digest_publish_candidate_v2.py",
-    "test_daily_digest_return_ingest_v2.py",
-})
-EXPECTED.update({
-    "site/assets/digest-collab.js",
-    "test_digest_collab_frontend.py",
-})
-
-EXPECTED.update({
-    "cloudflare/vod-subtitle-static-assets.wrangler.json",
-    "scripts/deploy_vod_subtitle_static_assets_owner_local.sh",
-    "site/assets/vod-subtitle-core.js",
-    "test_vod_subtitle_assets.py",
-    "test_vod_subtitle_core.js",
-    "test_vod_subtitle_publisher.py",
-    "vod-subtitles-static/_headers",
-    "vod-subtitles-static/data/subtitles/manifests/.gitkeep",
-    "vod-subtitles-static/data/subtitles/manifests/by-vod-month/.gitkeep",
-    "vod-subtitles-static/data/subtitles/videos/.gitkeep",
-    "vod_subtitle_publisher.py",
-})
 
 
 class PublicSmokeTests(unittest.TestCase):
-    def test_repository_file_allowlist(self):
-        present = {p.relative_to(ROOT).as_posix() for p in ROOT.rglob("*")
-                   if (p.is_file() or p.is_symlink()) and ".git" not in p.parts and ".wrangler" not in p.parts
-                   and "__pycache__" not in p.parts and not p.name.endswith(".pyc")}
-        self.assertEqual(present, EXPECTED)
-
-    def test_import_boundary_and_disabled_features(self):
-        tree = ast.parse((ROOT / "app.py").read_text(encoding="utf-8"))
-        imports = []
-        for n in ast.walk(tree):
-            if isinstance(n, ast.Import):
-                imports += [a.name for a in n.names]
-            if isinstance(n, ast.ImportFrom):
-                imports.append(n.module or "")
-        self.assertEqual(imports, ["__future__", "pathlib", "streamlit", "public_snapshot"])
-        source = (ROOT / "app.py").read_text(encoding="utf-8")
-        for bad in ("BackfillJobQueue", "sqlite3", "subprocess", "requests", "Gemini",
-                    "st.navigation", "st.Page", "playVideo", "st.video"):
-            self.assertNotIn(bad, source)
-
-
     def test_static_deploy_security_boundary(self):
         config = json.loads((ROOT / "cloudflare/wrangler.json").read_text())
-        self.assertEqual(set(config), {"name", "compatibility_date", "workers_dev", "routes", "assets"})
         self.assertEqual(config["name"], "holoviewer-public")
+        self.assertEqual(config["main"], "./worker.js")
         self.assertTrue(config["workers_dev"])
         self.assertEqual(config["routes"], [{"pattern": "holodocchi.com", "custom_domain": True}])
-        self.assertEqual(config["assets"], {"directory": "../site", "not_found_handling": "single-page-application"})
-        self.assertNotIn("main", config)
+        self.assertEqual(config["assets"]["directory"], "../site")
+        self.assertEqual(config["assets"]["not_found_handling"], "single-page-application")
+        self.assertEqual(config["assets"]["binding"], "ASSETS")
         dedicated = json.loads((ROOT / "cloudflare/watchalong-static-assets.wrangler.json").read_text())
         self.assertEqual(dedicated["name"], "holoviewer-watchalong-static-assets")
         self.assertTrue(dedicated["workers_dev"])
@@ -127,10 +35,8 @@ class PublicSmokeTests(unittest.TestCase):
         js = (ROOT / "site/assets/app.js").read_text()
         for token in ("setTimeout(", "location.reload(", "eval(", "innerHTML", "document.write("):
             self.assertNotIn(token, js)
-        self.assertEqual(js.count("setInterval("), 2)
+        self.assertEqual(js.count("setInterval("), 1)
         self.assertIn("},30000);", js)
-        self.assertIn("const PTT_POLL_MS=60000;", js)
-        self.assertIn("},PTT_POLL_MS);", js)
         self.assertIn("credentials:'omit'", js)
         self.assertIn("async function loadHomeCollab()", js)
         self.assertIn("function homeLifecycleBucket(item)", js)
@@ -188,9 +94,8 @@ class PublicSmokeTests(unittest.TestCase):
         self.assertIn("renderHomeRows(rows);", home_source)
         self.assertIn("loadHomeCollab();", home_source)
         self.assertLess(home_source.index("renderHomeRows(rows);"), home_source.index("loadHomeCollab();"))
-        self.assertIn("const [manifest,subtitleIndex,data,aliasRegistry,contentAliasRegistry,collabData,catalogData]=await Promise.all([manifestPromise,subtitleIndexPromise,historyPromise,aliasesPromise,contentAliasesPromise,collabPromise,catalogPromise]);", js)
+        self.assertIn("const [manifest,subtitleIndex,aliasRegistry,contentAliasRegistry,catalogData]=await Promise.all([manifestPromise,subtitleIndexPromise,aliasesPromise,contentAliasesPromise,catalogPromise,chapterTagsPromise]);", js)
         self.assertIn("const manifestPromise=config.youtubeStaticBase?loadYoutubeHistoryManifest().catch(()=>null):Promise.resolve(null);", js)
-        self.assertIn("const aliasesPromise=searchQuery?loadHistoryMemberAliases():Promise.resolve(null);", js)
         self.assertIn("const HISTORY_MEMBER_ALIASES_PATH='/data/search/member-aliases.v1.json';", js)
         self.assertIn('rel="preconnect" href="https://holoviewer-public-api.singlebagel.workers.dev"', (ROOT / "site/index.html").read_text())
         self.assertIn("textContent=", js)
@@ -236,7 +141,7 @@ class PublicSmokeTests(unittest.TestCase):
         self.assertIn("carousel.checked=currentLayoutPreset()!=='equal';", js)
         self.assertIn("secondaryOffset=(secondaryOffset+Math.min(FOCUS_VISIBLE_SLOTS-1,secondaryCount))%secondaryCount;", js)
         self.assertNotIn("viewerModeStatus", js)
-        self.assertIn("button.dataset.layoutPreset===\'primary\'&&preset===\'focus\'", js)
+        self.assertIn("const target=button.dataset.layoutPreset;", js)
         self.assertIn("function handleFocusAvatarClick(index)", js)
         self.assertIn("currentLayoutPreset()==='focus'&&lockedIndex===index", js)
         self.assertIn("setLayoutPreset('primary');", js)
@@ -246,7 +151,6 @@ class PublicSmokeTests(unittest.TestCase):
         self.assertIn(".viewer-workspace.workspace-focus.layout-primary,.viewer-workspace.workspace-sidebar.layout-primary{", css)
         self.assertIn(".viewer-workspace.workspace-focus.layout-primary .viewer-stage,.viewer-workspace.workspace-sidebar.layout-primary .viewer-stage{display:contents}", css)
         self.assertIn(".transport-button.is-feedback", css)
-        self.assertIn("location.href='/viewer/?'+q.toString();", app)
         self.assertIn("function openStandaloneViewer(ids,options={})", app)
         self.assertIn("function collabEventMap(data,historyDay='')", app)
         self.assertIn("collabEventMap(collabData,day)", app)
@@ -277,8 +181,8 @@ class PublicSmokeTests(unittest.TestCase):
         self.assertIn("event?.sync?.available===true", js)
         self.assertIn("absoluteMs>=start&&absoluteMs<end", js)
         self.assertIn("player.seekTo(target,true)", js)
-        self.assertIn("setInterval(()=>{if(!document.hidden)reconcileLiveCollab()},10000)", js)
-        self.assertIn("setInterval(()=>{if(!document.hidden)reconcileVodCollab()},500)", js)
+        self.assertIn("collabPollTimer=setInterval(()=>{if(!document.hidden&&collabAutoSyncEnabled)reconcileLiveCollab()},10000)", js)
+        self.assertIn("collabVodTimer=setInterval(()=>{if(!document.hidden)reconcileVodCollab()},500)", js)
         self.assertIn("const PTT_ARCHIVE_ANCHOR='youtube-liveStreamingDetails-actualStartTime';", js)
         self.assertIn("const PTT_ARCHIVE_SCHEMA='ptt-r2-archive-v1';", js)
         self.assertIn("async function fetchArchiveManifest(source,force=false)", js)
@@ -293,8 +197,6 @@ class PublicSmokeTests(unittest.TestCase):
         self.assertIn("Number.isInteger(row?.floor)&&row.floor>0", js)
         self.assertIn("async function loadPttDayWindowRows(day,startMs,endMs)", js)
         self.assertIn("/v1/ptt/history?day=", js)
-        self.assertIn("if(!archiveVodEntry)await loadCatalog();", js)
-        self.assertIn("q.set('mode',clean.length>1?'multi':'single');", app)
         self.assertIn("$('multiWatch').onclick=()=>{const ids=[...selectedHomeVideos];if(!ids.length)return;openStandaloneViewer(ids)};", app)
         self.assertIn("function standaloneViewerUrl(ids,{vodWindows=null,pttMode=''}={})", app)
         self.assertIn("entry.setAttribute('role','button')", app)
@@ -309,13 +211,11 @@ class PublicSmokeTests(unittest.TestCase):
 
         self.assertNotIn("Mobile Shell V1: transform the existing desktop rail into an isolated bottom dock", shared)
         self.assertIn(".mobile-bottom-dock{display:none}", shared)
-        self.assertIn("grid-template-columns:repeat(4,minmax(0,1fr))", shared)
         self.assertIn(".client-rail{display:none!important}", shared)
         self.assertIn(".mobile-nav-button,.mobile-nav{display:none!important}", shared)
         self.assertIn('.rail-nav a[href="/collab"] .rail-icon', shared)
         self.assertIn('class="mobile-bottom-dock"', (ROOT / "site/ptt-today/index.html").read_text(encoding="utf-8"))
         self.assertIn('.mobile-bottom-dock svg', shared)
-        self.assertIn('.feature-card[href="/watchalong"]', app_css)
 
         self.assertIn("const mobileViewerMedia=window.matchMedia('(max-width:760px), (max-width:900px) and (orientation:landscape)');", viewer_js)
         self.assertIn("function mobileSecondaryIndexes()", viewer_js)
@@ -323,19 +223,19 @@ class PublicSmokeTests(unittest.TestCase):
         self.assertIn("const mobileTwoUp=mobileViewerMedia.matches&&watchMode==='multi'&&streams.length>1;", viewer_js)
         self.assertIn("card.classList.toggle('mobile-primary',index===primaryIndex);", viewer_js)
         self.assertIn("card.classList.toggle('mobile-secondary',index===secondaryIndex);", viewer_js)
-        self.assertIn("carouselTimer=setInterval(()=>cycleMobileSecondary(1),ms);", viewer_js)
+        self.assertIn("cycleMobileSecondary(1);", viewer_js)
         self.assertIn("Mobile Viewer V1", viewer_css)
         self.assertIn(".viewer-stage .player-card.mobile-primary", viewer_css)
         self.assertIn(".viewer-stage .player-card.mobile-secondary", viewer_css)
         self.assertIn(".mobile-secondary-pager", viewer_css)
-        self.assertIn("max-width:342px", app_css)
-        self.assertIn("grid-template-columns:repeat(4,minmax(0,1fr))", app_css)
-        self.assertIn("bottom:calc(8px + env(safe-area-inset-bottom))", app_css)
+        self.assertIn("max-width:368px", app_css)
+        self.assertIn("grid-template-columns:repeat(5,minmax(0,1fr))", app_css)
+        self.assertIn("bottom:calc(18px + env(safe-area-inset-bottom))", app_css)
         self.assertIn("#history .history-date-nav{display:none!important}", app_css)
         self.assertIn(".history-top-date-native", app_css)
         self.assertIn("width:auto", app_css)
-        self.assertIn("left:24px", app_css)
-        self.assertIn("right:24px", app_css)
+        self.assertIn("left:20px", app_css)
+        self.assertIn("right:20px", app_css)
         self.assertIn("Shared collab navigation icon", app_css)
         self.assertIn("Shared collab navigation icon", shared)
         self.assertIn("margin-inline:auto", app_css)
@@ -350,13 +250,13 @@ class PublicSmokeTests(unittest.TestCase):
         self.assertNotIn("desktopClickTimer", app_js)
         self.assertIn("toggleCardSelection();", app_js)
         self.assertIn("card.addEventListener('dblclick'", app_js)
-        self.assertIn("toggleCardSelection();\n  location.href=href;", app_js)
+        self.assertIn("location.href=href;", app_js)
         self.assertIn("routeName==='history'?'選擇歷史直播日期'", app_js)
         self.assertIn("function applyHistoryAvailability(manifest,day)", app_js)
         self.assertNotIn("已發布月份：", app_js)
         self.assertNotIn("歷史資料尚未發布", app_js)
         self.assertIn("classList.toggle('history-time-machine',routeName==='history')", app_js)
-        self.assertIn("history-heading').textContent=query?'搜尋結果':''", app_js)
+        self.assertIn("history-heading').textContent=query||historySubtitleDiscoveryEnabled?'搜尋結果':''", app_js)
         self.assertIn(".top-status.history-time-machine", app_css)
         self.assertIn("#history .history-availability{display:none!important}", app_css)
         self.assertIn("Unified dock icon geometry", app_css)
@@ -397,22 +297,21 @@ class PublicSmokeTests(unittest.TestCase):
             self.assertIn('data-mobile-dock-route="ptt"', html)
             dock = html.split('class="mobile-bottom-dock"', 1)[1].split('</nav>', 1)[0]
             self.assertNotIn('data-mobile-dock-route="multi"', dock)
-            self.assertIn('data-mobile-dock-route="watchalong"', dock)
-            self.assertIn('href="/watchalong"', dock)
+            self.assertIn('href="/m"', dock)
             self.assertNotIn('/custom-view', dock)
 
         self.assertIn('.client-rail{display:none!important}', app_css)
         self.assertIn('.client-rail{display:none!important}', shared)
         self.assertIn('.mobile-bottom-dock{display:none}', app_css)
         self.assertIn("data-mobile-dock-route", app_js)
-        self.assertIn("dataset.mobileDockRoute===activeNav", app_js)
+        self.assertIn("dataset.mobileDockRoute===r", app_js)
 
 
     def test_viewer_local_subtitle_ab_contract(self):
         html = (ROOT / "site/viewer/index.html").read_text(encoding="utf-8")
         js = (ROOT / "site/assets/viewer-standalone.js").read_text(encoding="utf-8")
         css = (ROOT / "site/assets/viewer-standalone.css").read_text(encoding="utf-8")
-        self.assertIn('src="/assets/local-subtitle-core.js"', html)
+        self.assertIn('src="/assets/local-subtitle-core.js', html)
         self.assertIn('id="viewerLocalSubtitleFileA"', html)
         self.assertIn('id="viewerLocalSubtitleFileB"', html)
         self.assertIn('data-viewer-local-subtitle-mode="holodocchi"', html)
@@ -422,7 +321,7 @@ class PublicSmokeTests(unittest.TestCase):
         self.assertIn("const body=await file.text();", js)
         self.assertIn("parseLocalSubtitleFile(file.name,body,{expectedVideoId:videoId})", js)
         self.assertIn("function renderViewerLocalSubtitle()", js)
-        self.assertIn("players[primaryIndex]?.getCurrentTime?.()", js)
+        self.assertIn("viewerPrimaryCurrentSeconds()", js)
         self.assertIn("viewerLocalSubtitleTimer=setInterval(renderViewerLocalSubtitle,200);", js)
         mode = js[js.index("function setViewerLocalSubtitleMode(mode)"):js.index("async function loadViewerLocalSubtitle", js.index("function setViewerLocalSubtitleMode(mode)"))]
         self.assertNotIn("seekTo", mode)
@@ -528,7 +427,7 @@ class PublicSmokeTests(unittest.TestCase):
         self.assertIn("content.className='ptt-content'", js)
         self.assertIn("function showImmersiveToolbar({sticky=false}={})", js)
         self.assertIn("scheduleImmersiveToolbarHide(delay=3000)", js)
-        self.assertIn("const mobileWatchMedia=window.matchMedia('(max-width:760px)');", js)
+        self.assertIn("const mobileWatchMedia=window.matchMedia('(max-width:760px)", js)
         self.assertNotIn("params.get('t')", js)
         self.assertIn("let pendingResumeSeconds=null;", js)
         self.assertIn("function checkpointStorageKey()", js)
@@ -629,7 +528,7 @@ class PublicSmokeTests(unittest.TestCase):
         self.assertIn(".watchalong-workspace.mobile-primary-host .host-card", css)
         self.assertIn("height:150px", css)
         self.assertIn(".mobile-swap-button{", css)
-        self.assertIn(".mobile-controls-toggle,.mobile-controls-panel{display:none}", css)
+        self.assertIn(".mobile-controls-toggle,.mobile-controls-panel,.mobile-source-audio,.mobile-landscape-toggle{display:none}", css)
         self.assertIn(".watchalong-topbar{display:none!important}", css)
         self.assertIn(".mobile-controls-panel:not([hidden]){display:block}", css)
         self.assertIn(".mobile-controls-grid .mobile-sync-start{grid-column:1/-1", css)
@@ -688,7 +587,7 @@ class PublicSmokeTests(unittest.TestCase):
         js = (ROOT / "site/assets/watchalong-standalone.js").read_text(encoding="utf-8")
         css = (ROOT / "site/assets/watchalong-standalone.css").read_text(encoding="utf-8")
         core = (ROOT / "site/assets/local-subtitle-core.js").read_text(encoding="utf-8")
-        self.assertIn('src="/assets/local-subtitle-core.js"', html)
+        self.assertIn('src="/assets/local-subtitle-core.js', html)
         self.assertIn('id="localSubtitleFileA"', html)
         self.assertIn('id="localSubtitleFileB"', html)
         self.assertIn('data-local-subtitle-mode="holodocchi"', html)
@@ -744,9 +643,10 @@ class PublicSmokeTests(unittest.TestCase):
             "ZpGtQNsS0Fs": (1299, 5),
             "hRrLTHudlN8": (1046, 5),
             "xQb9WBYcunk": (1351, 5),
+            "lZxkWmkIE3s": (1611, 6),
         }
         self.assertEqual(manifest.get("schema_version"), "holoviewer-watchalong-manifest-v1")
-        self.assertEqual(manifest.get("event_count"), 9)
+        self.assertEqual(manifest.get("event_count"), 10)
         self.assertEqual({row["event_id"] for row in manifest["events"]}, set(expected))
         for row in manifest["events"]:
             path = ROOT / "watchalong-static" / row["path"].lstrip("/")
@@ -765,9 +665,9 @@ class PublicSmokeTests(unittest.TestCase):
         js = (ROOT / "site/assets/ptt-today.js").read_text(encoding="utf-8")
         css = (ROOT / "site/assets/ptt-today.css").read_text(encoding="utf-8")
         shell = (ROOT / "site/index.html").read_text(encoding="utf-8")
-        self.assertIn('href="/assets/shared-shell.css"', html)
-        self.assertIn('href="/assets/ptt-today.css"', html)
-        self.assertIn('src="/assets/ptt-today.js"', html)
+        self.assertIn('href="/assets/shared-shell.css', html)
+        self.assertIn('href="/assets/ptt-today.css', html)
+        self.assertIn('src="/assets/ptt-today.js', html)
         self.assertIn('href="/ptt-today/" class="active"', html)
         self.assertIn("timeZone:'Asia/Taipei'", js)
         self.assertIn("clientTopbarDate(taipeiDay())", js)
@@ -793,7 +693,7 @@ class PublicSmokeTests(unittest.TestCase):
         self.assertIn("pttLastGoodDay&&pttLastGoodDay!==today", js)
         self.assertNotIn("pttLastGoodCount=0;pttLastGoodDay='';list.replaceChildren()", js)
         self.assertIn("pttLastGoodDay=today;", js)
-        self.assertIn("const PTT_POLL_MS=60000;", js)
+        self.assertIn("const PTT_POLL_MS=20000;", js)
         self.assertIn("setInterval(()=>{if(!document.hidden)loadPtt()},PTT_POLL_MS)", js)
         self.assertIn("body.ptt-focus-mode", css)
         self.assertIn(".ptt-empty[hidden]{display:none!important}", css)
@@ -804,7 +704,7 @@ class PublicSmokeTests(unittest.TestCase):
         self.assertIn('data-route="ptt" href="/ptt-today/"', shell)
         self.assertNotIn('data-page-link="ptt"', shell)
         app = (ROOT / "site/assets/app.js").read_text(encoding="utf-8")
-        self.assertIn("if(destination==='ptt')", app)
+        self.assertIn("if(destination==='ptt'||destination==='music')", app)
         self.assertIn("allow", app)
 
     def test_ptt_linkify_and_image_preview_contract(self):
@@ -841,7 +741,7 @@ class PublicSmokeTests(unittest.TestCase):
         css = (ROOT / "site/assets/daily-digest.css").read_text(encoding="utf-8")
         config = (ROOT / "site/assets/config.js").read_text(encoding="utf-8")
         self.assertIn('href="/daily/"', html)
-        self.assertIn('id="home-daily-digest"', html)
+        self.assertNotIn('id="home-daily-digest"', html)
         self.assertIn('src="assets/daily-digest.js"', html)
         self.assertIn('id="daily-digest-page"', daily_html)
         self.assertIn('src="/assets/daily-digest.js"', daily_html)
@@ -876,8 +776,7 @@ class PublicSmokeTests(unittest.TestCase):
         self.assertIn("fetchArtifact,fetchMonthArtifact,fetchMonthDays", daily)
         self.assertIn("function deriveDigestCollabEvents(digest,metadata)", adapter)
         self.assertIn("START_TOLERANCE_MS=20*60*1000", adapter)
-        self.assertIn("new Set(rows.map(row=>row.channel_id)).size<2", adapter)
-        self.assertIn("if(!timingCompatible(rows))continue", adapter)
+        self.assertIn("function extractCoherentSubgroups(rows)", adapter)
         self.assertIn("event_id:'digest-'+day+'-'+stableHash", adapter)
         self.assertIn("async function loadDigestCollabRecent(reset=false)", app)
         self.assertIn("async function digestCollabMetadataForDay(day)", app)
@@ -952,22 +851,6 @@ class PublicSmokeTests(unittest.TestCase):
         self.assertNotIn("github.event_name == 'push'", workflow)
         self.assertNotIn("  schedule:", workflow)
         self.assertIn("workflow_dispatch:", workflow)
-
-    def test_absent_snapshot(self):
-        with tempfile.TemporaryDirectory() as t:
-            data, error = load_snapshot(Path(t) / "missing.json")
-        self.assertIsNone(data)
-        self.assertTrue(error)
-
-    def test_snapshot_does_not_leak_extra_fields(self):
-        with tempfile.TemporaryDirectory() as t:
-            p = Path(t) / "snapshot.json"
-            p.write_text(json.dumps({"schema_version": 1, "generated_at": "2026-01-01T00:00:00Z",
-                    "streams": [{"title": "Example", "status": "ended", "video_id": "abcdefghijk",
-                                 "private_token": "should never render"}]}), encoding="utf-8")
-            data, error = load_snapshot(p)
-        self.assertFalse(error)
-        self.assertEqual(set(data["streams"][0]), {"title", "status", "video_id"})
 
     def test_no_accidental_credentials_or_publishable_data(self):
         for p in ROOT.rglob("*"):

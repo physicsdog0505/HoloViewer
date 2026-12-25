@@ -26,4 +26,5 @@ jobs:
           node-version: '22'
       - run: |
           node test_viewer_focus_playback.js
-          python -B -m unittest -v test_viewing_timeline_viewer_integration test_discussion_frontend test_4174_ui_parity.ParityContract.test_focus_hidden_players_pause_and_embeds_keep_permission_policies
+          node test_frontend_behavioral_outcomes.mjs
+          python -B -m unittest -v test_viewing_timeline_viewer_integration test_discussion_frontend

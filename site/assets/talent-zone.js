@@ -435,9 +435,10 @@
   function renderMusicVideoCard(m) {
     const isOrig = m.kind === "original";
     const dur = formatDuration(m.duration);
+    const kindMeta = isOrig ? t("mvOriginalMeta") : t("mvCoverMeta");
     return `
       <article class="tz-card">
-        <a class="tz-card-media" href="${ytUrl(m.id)}" data-open-media="${esc(m.id)}" data-media-title="${esc(m.title)}" data-media-meta="${isOrig ? "原創曲 MV" : "翻唱曲 Cover"} · ${esc(m.date)}">
+        <a class="tz-card-media" href="${ytUrl(m.id)}" data-open-media="${esc(m.id)}" data-media-title="${esc(m.title)}" data-media-meta="${esc(kindMeta)} · ${esc(m.date)}">
           <img src="${thumbUrl(m.id)}" alt="${esc(m.title)}" loading="lazy">
           ${dur ? `<span class="tz-badge-br">${dur}</span>` : ""}
         </a>
@@ -445,7 +446,7 @@
           <div class="tz-card-meta">
             <span>${esc(m.date)}</span>
           </div>
-          <a href="${ytUrl(m.id)}" data-open-media="${esc(m.id)}" data-media-title="${esc(m.title)}" data-media-meta="${isOrig ? "原創曲 MV" : "翻唱曲 Cover"} · ${esc(m.date)}">
+          <a href="${ytUrl(m.id)}" data-open-media="${esc(m.id)}" data-media-title="${esc(m.title)}" data-media-meta="${esc(kindMeta)} · ${esc(m.date)}">
             <h3 class="tz-card-title">${esc(m.title)}</h3>
           </a>
         </div>
@@ -456,9 +457,9 @@
   function renderMusicCarousel(items) {
     return `
       <div class="tz-carousel-wrap">
-        <button type="button" class="tz-carousel-arrow is-prev" data-carousel-dir="-1" aria-label="向左滑動" hidden>‹</button>
+        <button type="button" class="tz-carousel-arrow is-prev" data-carousel-dir="-1" aria-label="${esc(t("carouselPrev"))}" hidden>‹</button>
         <div class="tz-carousel-track">${items.map(renderMusicVideoCard).join("")}</div>
-        <button type="button" class="tz-carousel-arrow is-next" data-carousel-dir="1" aria-label="向右滑動" hidden>›</button>
+        <button type="button" class="tz-carousel-arrow is-next" data-carousel-dir="1" aria-label="${esc(t("carouselNext"))}" hidden>›</button>
       </div>
     `;
   }
@@ -571,10 +572,13 @@
     });
 
     const total = matchedGames.length + matchedSongs.length + matchedMv.length + matchedNonLive.length + matchedVods.length;
-    els.status.textContent = `搜尋「${q.trim()}」找到 ${total} 筆相關結果`;
+    els.status.textContent = t("searchSummary", { q: q.trim(), n: total });
 
     if (!total) {
-      els.content.innerHTML = `<div class="tz-empty">找不到符合「${esc(q.trim())}」的內容，試試看其他關鍵字（如：VALORANT、惡靈古堡、雜談、大空昴）。</div>`;
+      const sampleGames = games.slice(0, 2).map((g) => locGame(g.id, g.name));
+      const topCollab = (state.data.collab_roster || [])[0]?.name;
+      const examples = [...sampleGames, t("cat_zatsudan"), topCollab].filter(Boolean).join(isZh() || i18n.getLang() === "ja" ? "、" : ", ");
+      els.content.innerHTML = `<div class="tz-empty">${esc(t("searchEmptyHint", { q: q.trim(), examples: examples || "Minecraft, APEX" }))}</div>`;
       return;
     }
 
@@ -582,7 +586,7 @@
     if (matchedGames.length) {
       parts.push(`
         <section class="tz-section">
-          <div class="tz-section-head"><h2>🎮 相關遊戲系列（${matchedGames.length}）</h2></div>
+          <div class="tz-section-head"><h2>${esc(t("searchGamesHead", { n: matchedGames.length }))}</h2></div>
           <div class="tz-game-grid">${matchedGames.slice(0, 8).map(renderGameCard).join("")}</div>
         </section>
       `);
@@ -590,7 +594,7 @@
     if (matchedSongs.length) {
       parts.push(`
         <section class="tz-section">
-          <div class="tz-section-head"><h2>🎵 符合的歌回曲目（${matchedSongs.length}）</h2><p class="tz-section-sub">點擊直接跳轉開唱秒數</p></div>
+          <div class="tz-section-head"><h2>${esc(t("searchSongsHead", { n: matchedSongs.length }))}</h2><p class="tz-section-sub">${esc(t("searchSongsSub"))}</p></div>
           <div class="tz-song-results">
             ${matchedSongs
               .slice(0, 20)
@@ -603,8 +607,8 @@
                   <div class="tz-track-vod-sub">${esc(vod.date)} · ${esc(vod.title)}</div>
                 </div>
                 <div class="tz-inline-actions">
-                  <button type="button" class="tz-btn tz-btn-ghost" data-play-track="${esc(vod.id)}" data-track-start="${track.t}" data-track-title="${esc(track.title)}" data-vod-title="${esc(vod.title)}">▶ ${formatDuration(track.t)} 播放</button>
-                  <a class="tz-btn tz-btn-ghost" href="${viewerUrl(vod.id)}">繁中 VOD</a>
+                  <button type="button" class="tz-btn tz-btn-ghost" data-play-track="${esc(vod.id)}" data-track-start="${track.t}" data-track-title="${esc(track.title)}" data-vod-title="${esc(vod.title)}">${esc(t("playAtTime", { time: formatDuration(track.t) }))}</button>
+                  <a class="tz-btn tz-btn-ghost" href="${viewerUrl(vod.id)}">${esc(t("zhVodShort"))}</a>
                 </div>
               </div>`
               )
@@ -616,7 +620,7 @@
     if (matchedMv.length) {
       parts.push(`
         <section class="tz-section">
-          <div class="tz-section-head"><h2>🎤 頻道原創＆翻唱 MV（${matchedMv.length}）</h2></div>
+          <div class="tz-section-head"><h2>${esc(t("searchMvHead", { n: matchedMv.length }))}</h2></div>
           <div class="tz-grid-music">${matchedMv.map(renderMusicVideoCard).join("")}</div>
         </section>
       `);
@@ -624,7 +628,7 @@
     if (matchedVods.length) {
       parts.push(`
         <section class="tz-section">
-          <div class="tz-section-head"><h2>📺 直播存檔 VOD（${matchedVods.length}）</h2></div>
+          <div class="tz-section-head"><h2>${esc(t("searchVodsHead", { n: matchedVods.length }))}</h2></div>
           <div class="tz-grid">${matchedVods.slice(0, 48).map((v) => renderVodCard(v)).join("")}</div>
         </section>
       `);
@@ -1058,33 +1062,33 @@
               </div>
               <div class="tz-inline-actions">
                 <a class="tz-btn tz-btn-ghost" href="${musicUrl(vod.id, track.t)}">🎧 ${formatDuration(track.t)}</a>
-                <a class="tz-btn tz-btn-ghost" href="${viewerUrl(vod.id)}">繁中 VOD</a>
+                <a class="tz-btn tz-btn-ghost" href="${viewerUrl(vod.id)}">${esc(t("zhVodShort"))}</a>
               </div>
             </div>`
             )
             .join("")}</div>`
-        : `<div class="tz-empty tz-mt-10">在 ${stats.song_tracks_count} 首已收錄歌回曲目中找不到「${esc(state.songQuery)}」。</div>`;
+        : `<div class="tz-empty tz-mt-10">${esc(t("songSearchEmpty", { total: stats.song_tracks_count, q: state.songQuery }))}</div>`;
     }
 
     els.status.textContent = "";
     els.content.innerHTML = `
       <section class="tz-section">
         <div class="tz-section-head">
-          <h2>Original Songs (${originals.length})</h2>
+          <h2>${esc(t("secOriginalSongs", { n: originals.length }))}</h2>
         </div>
         ${renderMusicCarousel(originals)}
       </section>
 
       <section class="tz-section">
         <div class="tz-section-head">
-          <h2>Cover Songs (${covers.length})</h2>
+          <h2>${esc(t("secCoverSongs", { n: covers.length }))}</h2>
         </div>
         ${renderMusicCarousel(covers)}
       </section>
 
       <section class="tz-section">
         <div class="tz-section-head">
-          <h2>Karaoke & Live (${singingVods.length})</h2>
+          <h2>${esc(t("secKaraokeLive", { n: singingVods.length }))}</h2>
           ${(() => {
             const firstWithTracks = singingVods.find((v) => v.tracks && v.tracks.length);
             return firstWithTracks
@@ -1128,7 +1132,7 @@
         <div class="tz-series-header">
           <div>
             <button type="button" class="tz-link-btn tz-back-games-btn" data-close-game="1">${esc(t("backToGames"))}</button>
-            <h2 class="tz-series-title">${esc(g.name)}</h2>
+            <h2 class="tz-series-title">${esc(locGame(g.id, g.name))}</h2>
             <p class="tz-section-sub tz-mt-4">${esc(t("epTotalMeta", { n: g.count, from: g.earliest_date, to: g.latest_date, genre: genreLabel(g.genre) }))}</p>
           </div>
           <div class="tz-inline-actions">
@@ -1151,14 +1155,14 @@
                   <img class="tz-ep-thumb" src="${thumbUrl(v.id)}" alt="${esc(v.title)}" loading="lazy">
                   <div class="tz-ep-info">
                     <h3>${esc(v.title)}</h3>
-                    ${v.summary_zh ? `<p class="tz-ep-summary">${esc(v.summary_zh)}</p>` : ""}
+                    ${isZh() && v.summary_zh ? `<p class="tz-ep-summary">${esc(v.summary_zh)}</p>` : ""}
                     <div class="tz-ep-sub">
                       <span>${esc(v.date)}</span>
                       ${v.duration ? `<span>⏱ ${formatDuration(v.duration)}</span>` : ""}
                       ${collabTxt}
                     </div>
                   </div>
-                  <span class="tz-btn tz-btn-ghost tz-ep-cta">觀看 →</span>
+                  <span class="tz-btn tz-btn-ghost tz-ep-cta">${esc(t("watchShort"))}</span>
                 </a>
               `;
             })
@@ -1340,21 +1344,21 @@
     els.content.innerHTML = `
       <section class="tz-section">
         <div class="tz-section-head">
-          <h2>Special Videos (${specials.length})</h2>
+          <h2>${esc(t("secSpecialVideos", { n: specials.length }))}</h2>
         </div>
         <div class="tz-grid-music">
           ${specials
             .map(
               (v) => `
             <article class="tz-card">
-              <a class="tz-card-media" href="${ytUrl(v.id)}" data-open-media="${esc(v.id)}" data-media-title="${esc(v.title)}" data-media-meta="非直播特別影片 · ${esc(v.date)}">
+              <a class="tz-card-media" href="${ytUrl(v.id)}" data-open-media="${esc(v.id)}" data-media-title="${esc(v.title)}" data-media-meta="${esc(t("nonliveSpecialMeta"))} · ${esc(v.date)}">
                 <img src="${thumbUrl(v.id)}" alt="${esc(v.title)}" loading="lazy">
-                <span class="tz-badge-tl is-special">特別影片</span>
+                <span class="tz-badge-tl is-special">${esc(t("nonliveSpecialBadge"))}</span>
                 ${v.duration ? `<span class="tz-badge-br">${formatDuration(v.duration)}</span>` : ""}
               </a>
               <div class="tz-card-body">
-                <div class="tz-card-meta"><span>${esc(v.date)}</span><span>頻道非直播</span></div>
-                <a href="${ytUrl(v.id)}" data-open-media="${esc(v.id)}" data-media-title="${esc(v.title)}" data-media-meta="非直播特別影片 · ${esc(v.date)}">
+                <div class="tz-card-meta"><span>${esc(v.date)}</span><span>${esc(t("nonliveChannelTag"))}</span></div>
+                <a href="${ytUrl(v.id)}" data-open-media="${esc(v.id)}" data-media-title="${esc(v.title)}" data-media-meta="${esc(t("nonliveSpecialMeta"))} · ${esc(v.date)}">
                   <h3 class="tz-card-title">${esc(v.title)}</h3>
                 </a>
               </div>
@@ -1366,7 +1370,7 @@
 
       <section class="tz-section">
         <div class="tz-section-head">
-          <h2>Shorts (${shorts.length})</h2>
+          <h2>${esc(t("secShorts", { n: shorts.length }))}</h2>
         </div>
         <div class="tz-shorts-grid">
           ${shorts
@@ -1531,7 +1535,7 @@
   function renderVisitsTab() {
     if (!state.visitsFeed) {
       ensureVisitsFeedLoaded();
-      els.content.innerHTML = `<div class="tz-empty">載入成員串門子紀錄中…</div>`;
+      els.content.innerHTML = `<div class="tz-empty">${esc(t("visitsLoading"))}</div>`;
       return;
     }
 
@@ -1594,10 +1598,11 @@
       const href = buildVisitViewerHref(item.v, item.d, item.sec);
       const who =
         state.visitsDirection === "outgoing"
-          ? `前往 ${item.hc || "其他頻道"}`
-          : item.aname || "成員";
-      const mainText = item.zh || item.orig;
-      const showOrig = item.orig && item.zh && item.orig !== item.zh;
+          ? t("visitsToChannel", { ch: item.hc || t("visitsOtherChannel") })
+          : item.aname || t("visitsMemberFallback");
+      const preferOrig = i18n.getLang() === "ja";
+      const mainText = preferOrig ? item.orig || item.zh : item.zh || item.orig;
+      const subText = preferOrig ? (item.zh && item.orig && item.zh !== item.orig ? item.zh : "") : (item.orig && item.zh && item.orig !== item.zh ? item.orig : "");
       return `
         <a class="tz-visit-card" href="${esc(href)}">
           <div class="tz-visit-meta">
@@ -1606,7 +1611,7 @@
             ${item.d ? `<span class="tz-visit-date">${esc(item.d)}</span>` : ""}
           </div>
           <div class="tz-visit-zh">${renderVisitTextHtml(mainText)}</div>
-          ${showOrig ? `<div class="tz-visit-orig">${renderVisitTextHtml(item.orig)}</div>` : ""}
+          ${subText ? `<div class="tz-visit-orig">${renderVisitTextHtml(subText)}</div>` : ""}
           ${item.t ? `<div class="tz-visit-stream">${esc(item.t)}</div>` : ""}
         </a>
       `;
@@ -1614,21 +1619,21 @@
 
     els.content.innerHTML = `
       <div class="tz-visits-head">
-        <div class="tz-visits-dirs" role="group" aria-label="串門子方向">
-          <button type="button" class="tz-chip ${state.visitsDirection === "incoming" ? "active" : ""}" data-visits-dir="incoming">誰來過她的台 (${incoming.length})</button>
-          <button type="button" class="tz-chip ${state.visitsDirection === "outgoing" ? "active" : ""}" data-visits-dir="outgoing">她去誰的台 (${outgoing.length})</button>
+        <div class="tz-visits-dirs" role="group" aria-label="${esc(t("visitsDirAria"))}">
+          <button type="button" class="tz-chip ${state.visitsDirection === "incoming" ? "active" : ""}" data-visits-dir="incoming">${esc(t("visitsIncomingTab", { n: incoming.length }))}</button>
+          <button type="button" class="tz-chip ${state.visitsDirection === "outgoing" ? "active" : ""}" data-visits-dir="outgoing">${esc(t("visitsOutgoingTab", { n: outgoing.length }))}</button>
         </div>
-        <p class="tz-visits-summary">${
+        <p class="tz-visits-summary">${esc(
           state.visitsDirection === "incoming"
-            ? `共整理 ${incoming.length} 則成員來訪留言（跨 ${uniqueVids} 場直播）· 點擊直接跳到該瞬間`
+            ? t("visitsIncomingSummary", { n: incoming.length, vids: uniqueVids })
             : outgoing.length
-              ? `共整理 ${outgoing.length} 則外出串門子留言（跨 ${uniqueVids} 場直播）· 點擊直接跳到該瞬間`
-              : `目前尚未索引到她前往其他成員頻道的留言紀錄，隨全站 VOD 成員留言補齊會自動出現。`
-        }</p>
+              ? t("visitsOutgoingSummary", { n: outgoing.length, vids: uniqueVids })
+              : t("visitsOutgoingPending")
+        )}</p>
         ${
           topCounters.length > 1
-            ? `<div class="tz-visits-members" role="group" aria-label="篩選成員">
-                <button type="button" class="tz-chip ${state.visitsMember === "all" ? "active" : ""}" data-visits-member="all">全部 (${activePool.length})</button>
+            ? `<div class="tz-visits-members" role="group" aria-label="${esc(t("visitsFilterAria"))}">
+                <button type="button" class="tz-chip ${state.visitsMember === "all" ? "active" : ""}" data-visits-member="all">${esc(t("visitsAllFilter", { n: activePool.length }))}</button>
                 ${topCounters
                   .map(
                     ([name, cnt]) =>
@@ -1642,11 +1647,11 @@
       ${
         visible.length
           ? `<div class="tz-visits-grid" id="tzVisitsGrid">${visible.map(renderVisitCard).join("")}</div>`
-          : `<div class="tz-empty">${
+          : `<div class="tz-empty">${esc(
               state.visitsDirection === "outgoing"
-                ? "目前尚無外出串門子紀錄。"
-                : "沒有符合條件的串門子留言。"
-            }</div>`
+                ? t("visitsOutgoingEmpty")
+                : t("visitsFilterEmpty")
+            )}</div>`
       }
       ${
         filtered.length > visible.length
@@ -1798,7 +1803,9 @@
     const pick = pool[Math.floor(Math.random() * pool.length)];
     if (!pick) return;
 
-    const tag = pick.game_name || (pick.sub_tags && pick.sub_tags[0]) || categoryLabel(pick.category) || "";
+    const tag = pick.game_id
+      ? locGame(pick.game_id, pick.game_name)
+      : (pick.sub_tags && pick.sub_tags[0] ? locTag(pick.sub_tags[0]) : categoryLabel(pick.category) || "");
     const dur = formatDuration(pick.duration);
 
     const lang = i18n.getLang();
@@ -1824,7 +1831,7 @@
             ${tag ? `<span class="tz-tag is-accent">${esc(tag)}</span>` : ""}
           </div>
           <h3>${esc(pick.title)}</h3>
-          ${pick.summary_zh ? `<p class="tz-energy-summary">${esc(pick.summary_zh)}</p>` : ""}
+          ${isZh() && pick.summary_zh ? `<p class="tz-energy-summary">${esc(pick.summary_zh)}</p>` : ""}
           <div class="tz-energy-actions">
             <a class="tz-btn tz-btn-primary" href="${viewerUrl(pick.id)}">${esc(t("watchNow"))}</a>
             <button type="button" class="tz-btn tz-btn-ghost" data-reroll-energy="1">${esc(t("rerollEnergy"))}</button>
@@ -2115,7 +2122,7 @@
         openMediaModal({
           videoId: playTrack.dataset.playTrack,
           title: `${playTrack.dataset.trackTitle} — ${playTrack.dataset.vodTitle}`,
-          meta: `歌回單曲試聽 · 從 ${formatDuration(playTrack.dataset.trackStart)} 開始`,
+          meta: t("trackPreviewMeta", { time: formatDuration(playTrack.dataset.trackStart) }),
           startSec: Number(playTrack.dataset.trackStart || 0),
           vodLink: true,
         });
@@ -2136,6 +2143,60 @@
 
     window.addEventListener("resize", syncCarouselArrows);
 
+    // Prefetch VOD subtitles/chapters on 120ms hover & stash 0ms instant handoff meta on /viewer/ click
+    const prefetchedIds = new Set();
+    let hoverTimer = null;
+    const subBase = String(window.HOLOVIEWER_CONFIG?.vodSubtitleStaticBase || window.HOLOVIEWER_CONFIG?.vodSubtitleAvailability?.base || "").replace(/\/$/, "");
+    const extractViewerStreamId = (anchor) => {
+      if (!anchor || !anchor.href) return "";
+      try {
+        const u = new URL(anchor.href, window.location.origin);
+        if (!u.pathname.startsWith("/viewer")) return "";
+        const sid = u.searchParams.get("stream") || "";
+        return /^[A-Za-z0-9_-]{11}$/.test(sid) ? sid : "";
+      } catch {
+        return "";
+      }
+    };
+    const triggerPrefetch = (vid) => {
+      if (!vid || !subBase || prefetchedIds.has(vid)) return;
+      prefetchedIds.add(vid);
+      const vod = state.vodById.get(vid);
+      if (!vod || vod.has_zh_sub !== false) {
+        fetch(`${subBase}/data/subtitles/videos/${vid}.json`, { mode: "cors", credentials: "omit" }).catch(() => {});
+        fetch(`${subBase}/data/chapters/videos/${vid}.json`, { mode: "cors", credentials: "omit" }).catch(() => {});
+      }
+    };
+    document.addEventListener("pointerover", (e) => {
+      const a = e.target.closest?.('a[href*="/viewer/"]');
+      const vid = extractViewerStreamId(a);
+      if (!vid || prefetchedIds.has(vid)) return;
+      if (hoverTimer) window.clearTimeout(hoverTimer);
+      hoverTimer = window.setTimeout(() => triggerPrefetch(vid), 120);
+    });
+    document.addEventListener("click", (e) => {
+      const a = e.target.closest?.('a[href*="/viewer/"]');
+      const vid = extractViewerStreamId(a);
+      if (!vid) return;
+      triggerPrefetch(vid);
+      const vod = state.vodById.get(vid);
+      const talent = state.data?.talent || {};
+      try {
+        sessionStorage.setItem(
+          "hv_instant_handoff_v1",
+          JSON.stringify({
+            video_id: vid,
+            title: String(vod?.title || ""),
+            channel_id: String(talent.channel_id || ""),
+            channel_name: String(talent.name_ja || talent.name_zh || ""),
+            avatar_url: String(talent.avatar_url || ""),
+            member_accent: String(talent.theme?.accent || ""),
+            saved_at: Date.now(),
+          })
+        );
+      } catch {}
+    });
+
     if (els.modalClose) els.modalClose.addEventListener("click", closeMediaModal);
     if (els.modal) {
       els.modal.addEventListener("click", (e) => {
@@ -2149,7 +2210,7 @@
           openMediaModal({
             videoId: playTrack.dataset.playTrack,
             title: `${playTrack.dataset.trackTitle} — ${playTrack.dataset.vodTitle}`,
-            meta: `歌回單曲試聽 · 從 ${formatDuration(playTrack.dataset.trackStart)} 開始`,
+            meta: t("trackPreviewMeta", { time: formatDuration(playTrack.dataset.trackStart) }),
             startSec: Number(playTrack.dataset.trackStart || 0),
             vodLink: true,
           });
@@ -2302,7 +2363,7 @@
     const hintBtn = document.createElement("button");
     hintBtn.type = "button";
     hintBtn.className = "tz-tabs-scroll-hint";
-    hintBtn.setAttribute("aria-label", "查看更多分頁");
+    hintBtn.setAttribute("aria-label", t("moreTabs"));
     hintBtn.textContent = "›";
     hintBtn.hidden = true;
     wrap.appendChild(hintBtn);
@@ -2321,6 +2382,11 @@
     window.addEventListener("resize", syncHint, { passive: true });
     requestAnimationFrame(syncHint);
     window.setTimeout(syncHint, 400);
+  }
+
+  function hintBtnLabelSync() {
+    const btn = document.querySelector(".tz-tabs-scroll-hint");
+    if (btn) btn.setAttribute("aria-label", t("moreTabs"));
   }
 
   async function init() {
@@ -2342,6 +2408,7 @@
       renderActiveView();
       fetchLiveAndUpcoming();
       i18n.onChange(() => {
+        hintBtnLabelSync();
         renderHero();
         renderNewsStrip();
         renderLiveStrip();
@@ -2349,7 +2416,7 @@
         renderActiveView();
       });
     } catch (err) {
-      els.status.textContent = `載入專區資料失敗：${err.message}`;
+      els.status.textContent = t("loadZoneError", { msg: err.message });
     }
   }
 

@@ -229,6 +229,38 @@ async function runBehavioralAudit() {
     "[DEF-P2-06] HOLODOCCHI TIME calendar must include Robocosan's debut date 2018-03-04"
   );
 
+  // CP-HOME-ENDED & CP-HOME-UPCOMING: Ended section immediately follows Upcoming (before 觀看方式)
+  // and cross-midnight /v1/catalog/today ended rows (with observed_at today, no end_at) stay in 'ended'.
+  assert.ok(
+    homeHtml.indexOf('id="home-ended-section"') < homeHtml.indexOf("<h2>觀看方式</h2>") &&
+      homeHtml.indexOf('id="home-upcoming-section"') < homeHtml.indexOf('id="home-ended-section"'),
+    "[CP-HOME-ENDED] #home-ended-section must sit right below #home-upcoming-section above 觀看方式"
+  );
+  assert.ok(
+    homeHtml.includes('id="home-upcoming-toggle"') && appJs.includes("function syncHomeUpcomingFold()"),
+    "[CP-HOME-UPCOMING] Oversized upcoming / Freechat schedules must fold cleanly behind #home-upcoming-toggle"
+  );
+  const clsStart = appJs.indexOf("function homeLifecycleBucket(item){");
+  const clsEnd = appJs.indexOf("function homeCard(", clsStart);
+  const clsSandbox = { Intl, Date, taipeiDay: () => "2026-12-25" };
+  vm.runInNewContext(appJs.slice(clsStart, clsEnd) + "\nthis.classify = homeTodayLifecycleBucket;", clsSandbox);
+  assert.equal(
+    clsSandbox.classify(
+      { lifecycle_state: "ended", start_at: "2026-12-24T11:55:11Z", observed_at: "2026-12-24T20:32:00Z" },
+      "2026-12-25"
+    ),
+    "ended",
+    "[CP-HOME-ENDED] Cross-midnight stream ending at 04:32 Taipei today (via observed_at) must remain in PAST STREAMS"
+  );
+  assert.equal(
+    clsSandbox.classify(
+      { lifecycle_state: "ended", start_at: "2026-12-24T12:00:00Z", observed_at: "2026-12-24T14:30:00Z" },
+      "2026-12-25"
+    ),
+    "unknown",
+    "[CP-HOME-ENDED] Yesterday-evening stream ending at 22:30 Taipei yesterday must retire after 06:00 AM buffer"
+  );
+
   // Verify Feedback FAB extracts ?stream= / ?host= and /discuss/ consumes ?from= & ?v=
   const fabSandbox = {
     URLSearchParams,
@@ -273,6 +305,57 @@ async function runBehavioralAudit() {
   assert.ok(
     discussJs.includes('initParams.get("from")') && discussJs.includes('initParams.get("v")'),
     "[DEF-P1-07] /discuss/ must consume ?from= and ?v= context forwarded by Feedback FAB"
+  );
+
+  // 5. Stage 1 Guards: Trilingual Talent Zone parity & 2027-01+ New Year rolling window safety
+  const i18nSandbox = {
+    window: {},
+    document: { readyState: "loading", addEventListener: () => {}, querySelector: () => null, querySelectorAll: () => [], documentElement: { lang: "zh-Hant" } },
+    localStorage: { getItem: () => "zh", setItem: () => {} },
+    navigator: { languages: ["zh-TW"], language: "zh-TW" },
+  };
+  vm.runInNewContext(read("site/assets/talent-i18n.js"), i18nSandbox);
+  const ti = i18nSandbox.window.TALENT_I18N;
+  for (const lang of ["zh", "ja", "en"]) {
+    ti.setLang(lang);
+    for (const k of ["searchEmptyHint", "visitsIncomingTab", "visitsOutgoingTab", "nonliveSpecialBadge", "secOriginalSongs", "loadZoneError"]) {
+      const val = ti.t(k, { q: "APEX", examples: "APEX", n: 5, vids: 2, msg: "err" });
+      assert.NotEqual?.(val, k);
+      assert.ok(val && val !== k, `[CP-TALENT-I18N] Key ${k} must have non-fallback translation in ${lang}`);
+    }
+  }
+  assert.equal(
+    viewerJs.includes("startsWith(currentYear)"),
+    false,
+    "[CP-VIEW-2027] resolveStaticVodMetadata must use rolling month window instead of currentYear prefix cliff"
+  );
+
+  // 6. Stage 2 UX Tactile & Speed Guards: Direct-watch pill, 0ms instant handoff, keyboard HUD & /learn/ progress
+  assert.ok(
+    appJs.includes("card-direct-watch-btn") && appJs.includes("hv_instant_handoff_v1"),
+    "[CP-HOME-UX] Stream cards must expose 1-click ▶ 直接看 pill and stash hv_instant_handoff_v1"
+  );
+  assert.ok(
+    viewerJs.includes("hv_instant_handoff_v1") && viewerJs.includes("handleViewerShortcutKeyDown"),
+    "[CP-VIEW-UX] /viewer/ must hydrate hv_instant_handoff_v1 at 0ms and support keyboard shortcut HUD"
+  );
+  const learnJs = read("site/assets/learn.js");
+  assert.ok(
+    learnJs.includes("holodocchi_learn_progress_v1") && learnJs.includes("learn-resume-banner"),
+    "[CP-LRN-UX] /learn/ must persist lesson completion & resume banner in localStorage"
+  );
+
+  // 7. Stage 3 Slimming & Embed Permission Policy Guards (migrated from retired 4174 parity suite)
+  const embedPolicyJs = read("site/assets/youtube-embed-policy.js");
+  assert.ok(
+    embedPolicyJs.includes("media-playback-while-not-visible 'none'") &&
+      embedPolicyJs.includes("focus-without-user-activation 'none'"),
+    "[CP-VIEW-EMBED] YouTube embed policy must enforce background playback & focus activation protections"
+  );
+  assert.equal(
+    homeHtml.includes("4174-shared-viewing") || homeHtml.includes("viewer-4174.css") || homeHtml.includes('id="custom-session"'),
+    false,
+    "[STAGE3-SLIM] Dead 4174 transplant viewer & #custom-session DOM must stay removed from site/index.html"
   );
 
   console.log("FRONTEND_BEHAVIORAL_OUTCOMES=ALL_PASSED (14 pages, CP-SHELL/HOME/HIST/VIEW/MUS/ME/LRN)");

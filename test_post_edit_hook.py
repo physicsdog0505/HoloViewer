@@ -88,8 +88,8 @@ class PostEditHookTests(unittest.TestCase):
 
     def test_clean_repo_files_produce_no_context(self):
         operations = [
-            {"kind": "edit", "path": str(ROOT / "app.py")},
-            {"kind": "edit", "path": str(ROOT / "public_snapshot.py")},
+            {"kind": "edit", "path": str(ROOT / "vod_subtitle_publisher.py")},
+            {"kind": "edit", "path": str(ROOT / "scripts" / "sync_ai_guide.py")},
             {"kind": "write", "path": str(ROOT / "site" / "assets" / "app.js")},
             {"kind": "edit", "path": str(ROOT / "site" / "assets" / "vod-subtitle-core.js")},
             {"kind": "edit", "path": str(ROOT / "cloudflare" / "worker.js")},
@@ -110,11 +110,11 @@ class PostEditHookTests(unittest.TestCase):
             "cwd": str(ROOT),
             "tool_use_id": "tool-2",
             "tool_name": "run_command",
-            "tool_input": {"command": "python3 -m py_compile app.py"},
+            "tool_input": {"command": "python3 -m py_compile vod_subtitle_publisher.py"},
             "tool_result": "ok",
             "tool_profile": {
                 "name": "shell",
-                "input": {"command": "python3 -m py_compile app.py"},
+                "input": {"command": "python3 -m py_compile vod_subtitle_publisher.py"},
                 "result": {"output": "ok", "exit_code": 0},
             },
         }
@@ -128,11 +128,11 @@ class PostEditHookTests(unittest.TestCase):
             "cwd": str(ROOT),
             "tool_use_id": "tool-3",
             "tool_name": "read_file",
-            "tool_input": {"path": str(ROOT / "app.py")},
+            "tool_input": {"path": str(ROOT / "vod_subtitle_publisher.py")},
             "tool_result": "contents",
             "tool_profile": {
                 "name": "file.read",
-                "input": {"path": str(ROOT / "app.py")},
+                "input": {"path": str(ROOT / "vod_subtitle_publisher.py")},
                 "result": {"content": [{"type": "text", "text": "x"}]},
             },
         }
@@ -142,7 +142,7 @@ class PostEditHookTests(unittest.TestCase):
 
     def test_delete_and_paths_outside_the_workspace_are_ignored(self):
         deleted = _run(
-            _modify(ROOT, [{"kind": "delete", "path": str(ROOT / "app.py")}])
+            _modify(ROOT, [{"kind": "delete", "path": str(ROOT / "vod_subtitle_publisher.py")}])
         )
         self.assertEqual(deleted.returncode, 0)
         self.assertEqual(deleted.stdout, "")

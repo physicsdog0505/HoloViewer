@@ -952,6 +952,14 @@ function createPlayerCard(index){
  const subtitleOverlay=node('div',undefined,'viewer-local-subtitle-overlay');
  subtitleOverlay.hidden=true;
  const single=node('div',undefined,'viewer-local-subtitle-single');
+ single.title='點擊展開此句逐字稿';
+ single.addEventListener('click',ev=>{
+  if(ev.target.closest('a,button'))return;
+  if(!activeTranscriptSource())return;
+  ev.stopPropagation();
+  setTranscriptMode(true);
+  syncTranscriptActiveLine(viewerPrimaryCurrentSeconds(),true);
+ });
  const comparison=node('div',undefined,'viewer-local-subtitle-comparison');
  comparison.hidden=true;
  const aRow=node('div');
@@ -3297,8 +3305,7 @@ async function resolveStaticVodMetadata(videoId){
   const ordered=hintMonth
    ?[...months.filter(m=>String(m?.month||'')===hintMonth),...months.filter(m=>String(m?.month||'')!==hintMonth)]
    :months;
-  const currentYear=taipeiDay().slice(0,4);
-  const bounded=ordered.filter(m=>String(m?.month||'').startsWith(currentYear)||String(m?.month||'')===hintMonth).slice(0,12);
+  const bounded=ordered.slice(0,14);
   for(const entry of bounded){
    const path=String(entry?.path||'').replace(/^\/+/,'');
    if(!path.startsWith('youtube/v1/'))continue;
@@ -4103,6 +4110,7 @@ function renderViewerLocalSubtitle(){
  const current=viewerPrimaryCurrentSeconds();
  if(transcriptMode)syncTranscriptActiveLine(current);
  clearViewerLocalSubtitleOverlays();
+ if(viewerSubtitleMutedByKey&&!mobilePortraitMedia.matches)return;
  const overlay=viewerLocalSubtitleOverlay();
  if(!overlay||!Number.isFinite(current))return;
  const single=overlay.querySelector('.viewer-local-subtitle-single');
@@ -4175,8 +4183,80 @@ stage.addEventListener('drop',event=>{
  if(row)addDraggedLive(row);
 });
 
+let viewerSubtitleMutedByKey=false;
+let viewerKeyHudEl=null;
+let viewerKeyHudTimer=null;
+function flashViewerKeyHud(text){
+ if(!viewerKeyHudEl){
+  viewerKeyHudEl=node('div',undefined,'viewer-key-hud');
+  viewerKeyHudEl.id='viewerKeyHud';
+  viewerKeyHudEl.setAttribute('role','status');
+  viewerKeyHudEl.setAttribute('aria-live','polite');
+  document.body.append(viewerKeyHudEl);
+ }
+ viewerKeyHudEl.textContent=text;
+ viewerKeyHudEl.classList.add('is-visible');
+ if(viewerKeyHudTimer)clearTimeout(viewerKeyHudTimer);
+ viewerKeyHudTimer=setTimeout(()=>{viewerKeyHudEl?.classList.remove('is-visible')},1150);
+}
+function handleViewerShortcutKeyDown(event){
+ if(callEnabled||callEditableTarget(event.target)||event.metaKey||event.ctrlKey||event.altKey||event.defaultPrevented||event.isComposing)return;
+ const key=event.key;
+ const primaryId=viewerPrimaryVideoId();
+ const primaryPlayer=players.get(primaryId)||players.values().next().value||null;
+ if(key===' '){
+  if(event.target&&event.target!==document.body&&event.target.closest?.('button,a,input,textarea,select,summary,[role="button"]'))return;
+  if(!primaryPlayer?.getPlayerState)return;
+  event.preventDefault();
+  try{
+   const st=primaryPlayer.getPlayerState();
+   if(st===1){primaryPlayer.pauseVideo?.();flashViewerKeyHud('⏸ 已暫停 (Space)');}
+   else{primaryPlayer.playVideo?.();flashViewerKeyHud('▶ 繼續播放 (Space)');}
+  }catch{}
+  return;
+ }
+ if((key==='m'||key==='M')&&!event.repeat){
+  const audioId=streams[audioIndex]?.videoId||primaryId;
+  const audioPlayer=players.get(audioId)||primaryPlayer;
+  if(!audioPlayer?.isMuted)return;
+  event.preventDefault();
+  try{
+   if(audioPlayer.isMuted()){audioPlayer.unMute?.();flashViewerKeyHud('🔊 已解除靜音 (M)');}
+   else{audioPlayer.mute?.();flashViewerKeyHud('🔇 已靜音 (M)');}
+  }catch{}
+  return;
+ }
+ if((key==='c'||key==='C')&&!event.repeat){
+  const selection=mobileSubtitleSelection(primaryId);
+  if(!selection)return;
+  event.preventDefault();
+  if(mobilePortraitMedia.matches){
+   const next=!mobileSubtitleOpen;
+   setMobileSubtitleOpen(next);
+   flashViewerKeyHud(next?'💬 字幕：開啟 (C)':'💬 字幕：關閉 (C)');
+  }else{
+   viewerSubtitleMutedByKey=!viewerSubtitleMutedByKey;
+   if(viewerSubtitleMutedByKey)clearViewerLocalSubtitleOverlays();
+   else renderViewerLocalSubtitle();
+   flashViewerKeyHud(!viewerSubtitleMutedByKey?'💬 字幕：開啟 (C)':'💬 字幕：關閉 (C)');
+  }
+  return;
+ }
+ if((key==='ArrowLeft'||key==='ArrowRight')&&primaryPlayer?.getCurrentTime&&primaryPlayer?.seekTo){
+  if(event.target?.closest?.('input,textarea,select,[role="slider"]'))return;
+  try{
+   const cur=Number(primaryPlayer.getCurrentTime());
+   if(!Number.isFinite(cur))return;
+   event.preventDefault();
+   const delta=key==='ArrowRight'?5:-5;
+   primaryPlayer.seekTo(Math.max(0,cur+delta),true);
+   flashViewerKeyHud(delta>0?'⏩ 快轉 +5 秒':'⏪ 倒退 -5 秒');
+  }catch{}
+ }
+}
 callModeButton.addEventListener('click',()=>setCallMode(false));
 document.addEventListener('keydown',handleCallKeyDown);
+document.addEventListener('keydown',handleViewerShortcutKeyDown);
 document.addEventListener('keyup',handleCallKeyUp);
 
 settingsButton.addEventListener('click',()=>{
@@ -4410,6 +4490,24 @@ function tryMountPlayers(){
 }
 function applyStashedStreamMeta(){
  let changed=false;
+ try{
+  const handoff=JSON.parse(sessionStorage.getItem('hv_instant_handoff_v1')||'null');
+  if(handoff&&typeof handoff==='object'&&/^[A-Za-z0-9_-]{11}$/.test(String(handoff.video_id||''))){
+   const prev=JSON.parse(sessionStorage.getItem('holoviewer-stream-meta')||'{}');
+   const merged=prev&&typeof prev==='object'?{...prev}:{};
+   merged[handoff.video_id]={...(merged[handoff.video_id]||{}),...handoff,channel_title:handoff.channel_name||handoff.channel_title||''};
+   sessionStorage.setItem('holoviewer-stream-meta',JSON.stringify(merged));
+   if(streams.length===1&&streams[0].videoId===handoff.video_id){
+    if(handoff.title&&!streams[0].title){
+     streams[0].title=String(handoff.title);
+     document.title=String(handoff.title)+' · HoloDocchi';
+    }
+    if(/^#[0-9a-fA-F]{6}$/.test(String(handoff.member_accent||''))){
+     document.documentElement.style.setProperty('--viewer-handoff-accent',String(handoff.member_accent));
+    }
+   }
+  }
+ }catch{}
  try{
   const raw=JSON.parse(sessionStorage.getItem('holoviewer-stream-meta')||'null');
   if(!raw||typeof raw!=='object')return false;

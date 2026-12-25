@@ -1094,11 +1094,56 @@ def build_talent_index(
     }
 
     output_path.parent.mkdir(parents=True, exist_ok=True)
-    output_path.write_text(
+    tmp_path = output_path.with_name(f".{output_path.name}.tmp")
+    tmp_path.write_text(
         json.dumps(payload, ensure_ascii=False, separators=(",", ":")),
         encoding="utf-8",
     )
+    tmp_path.replace(output_path)
     return payload
+
+
+def _extract_guard_counts(doc: dict[str, Any]) -> dict[str, int]:
+    talent = doc.get("talent") or {}
+    return {
+        "hero_slides": len(talent.get("hero_slides") or []),
+        "links": len(talent.get("links") or []),
+        "vods": len(doc.get("vods") or []),
+    }
+
+
+def _fetch_live_talent_json(talent_key: str) -> dict[str, Any] | None:
+    import urllib.request
+
+    url = f"https://holoviewer-talent-static-assets.singlebagel.workers.dev/data/talent/{talent_key}.json"
+    req = urllib.request.Request(url, headers={"User-Agent": "HoloDocchi-TalentIndexGuard/1.0", "Accept": "application/json"})
+    try:
+        with urllib.request.urlopen(req, timeout=15) as resp:
+            if resp.status == 200:
+                return json.loads(resp.read().decode("utf-8"))
+    except Exception:
+        return None
+    return None
+
+
+def _enforce_no_shrink_guard(
+    talent_key: str,
+    new_payload: dict[str, Any],
+    baseline_docs: list[tuple[str, dict[str, Any]]],
+    allow_shrink: bool,
+) -> None:
+    new_counts = _extract_guard_counts(new_payload)
+    regressions: list[str] = []
+    for source_label, base_doc in baseline_docs:
+        old_counts = _extract_guard_counts(base_doc)
+        for field in ("hero_slides", "links", "vods"):
+            if new_counts[field] < old_counts[field]:
+                regressions.append(f"{source_label} {field}: {old_counts[field]} -> {new_counts[field]}")
+    if regressions and not allow_shrink:
+        raise RuntimeError(
+            f"[ANTI-REGRESSION GATE] Refusing to overwrite/deploy {talent_key}.json due to count shrink "
+            f"({'; '.join(regressions)}). Pass --allow-shrink only if intentional."
+        )
 
 
 def main() -> None:
@@ -1111,21 +1156,54 @@ def main() -> None:
     parser.add_argument("--include-unsubtitled", action="store_true", help="Include VODs without zh-TW subtitles")
     parser.add_argument("--out", type=Path, default=None)
     parser.add_argument("--deploy", action="store_true", help="Deploy holoviewer-talent-static-assets via wrangler")
+    parser.add_argument("--allow-shrink", action="store_true", help="Allow shrinking hero_slides, links, or vods count")
     args = parser.parse_args()
 
     out = args.out or (DEFAULT_TALENT_STATIC_DIR / "public" / "data" / "talent" / f"{args.talent}.json")
-    payload = build_talent_index(
-        talent_key=args.talent,
-        sqlite_path=args.sqlite,
-        staged_subs_dir=args.staged_subs,
-        music_streams_dir=args.music_streams,
-        output_path=out,
-        curated_dir=args.curated_dir,
-        only_subtitled_vods=not args.include_unsubtitled,
-    )
+    baselines: list[tuple[str, dict[str, Any]]] = []
+    if out.is_file():
+        try:
+            baselines.append(("local", json.loads(out.read_text(encoding="utf-8"))))
+        except Exception:
+            pass
+    if args.deploy:
+        live_doc = _fetch_live_talent_json(args.talent)
+        if live_doc:
+            baselines.append(("live", live_doc))
+
+    staged_out = out.with_name(f".{out.name}.candidate")
+    try:
+        payload = build_talent_index(
+            talent_key=args.talent,
+            sqlite_path=args.sqlite,
+            staged_subs_dir=args.staged_subs,
+            music_streams_dir=args.music_streams,
+            output_path=staged_out,
+            curated_dir=args.curated_dir,
+            only_subtitled_vods=not args.include_unsubtitled,
+        )
+        _enforce_no_shrink_guard(args.talent, payload, baselines, args.allow_shrink)
+        staged_out.replace(out)
+    finally:
+        if staged_out.exists():
+            staged_out.unlink()
+
     if args.deploy:
         import subprocess
+        import time
+
         subprocess.run(["npx", "wrangler", "deploy"], cwd=str(DEFAULT_TALENT_STATIC_DIR), check=True)
+        expected_counts = _extract_guard_counts(payload)
+        verified = False
+        for _ in range(4):
+            time.sleep(3)
+            readback = _fetch_live_talent_json(args.talent)
+            if readback and _extract_guard_counts(readback) == expected_counts:
+                verified = True
+                break
+        if not verified:
+            raise RuntimeError(f"[READBACK FAILED] Live {args.talent}.json did not match expected counts {expected_counts}")
+        print(f"Live HTTPS readback verified for {args.talent}.json: {expected_counts}")
     size_kb = out.stat().st_size / 1024
     print(f"Wrote {out} ({size_kb:.1f} KB)")
     print("Stats:", json.dumps(payload["stats"], ensure_ascii=False, indent=2))

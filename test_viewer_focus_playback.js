@@ -4,7 +4,6 @@ const assert = require("node:assert/strict");
 const fs = require("node:fs");
 const vm = require("node:vm");
 const clockFactory = require("./site/assets/viewing-timeline-viewer-adapter.js");
-const shared = fs.readFileSync("./site/assets/4174-shared-viewing-a144bb3.js", "utf8");
 const viewer = fs.readFileSync("./site/assets/viewer-standalone.js", "utf8");
 const policy = fs.readFileSync("./site/assets/youtube-embed-policy.js", "utf8");
 const states = { UNSTARTED: -1, ENDED: 0, PLAYING: 1, PAUSED: 2, BUFFERING: 3, CUED: 5 };
@@ -26,80 +25,6 @@ function player(state = states.PLAYING, time = 10, duration = 3600) {
     playVideo() { this.plays++; this.state = states.PLAYING; },
     seekTo(time) { this.seeks.push(time); this.time = time; },
   };
-}
-
-function sharedRuntime() {
-  const players = Array.from({ length: 5 }, () => player());
-  const hidden = new Set();
-  let now = 1000;
-  const context = vm.createContext({
-    players, hidden, window: { YT: { PlayerState: states }, getComputedStyle: () => ({ display: "none" }) },
-    YT: { PlayerState: states }, Date: { now: () => now },
-    advance(ms) { now += ms; },
-    stage: { querySelector(selector) {
-      const index = Number(selector.match(/\d+/)[0]);
-      return { hidden: false, classList: { contains: () => hidden.has(index) }, style: { display: "" } };
-    } },
-    syncPlayback: { checked: true, addEventListener() {} }, manualTimelineAlign: null,
-    playAll: null, pauseAll: null, statusBox: {}, setInterval() {},
-    primaryIndex: 0, syncMaster: 0, syncRunIntent: true, archiveSyncAnchor: null,
-    focusResumePlayers: new WeakSet(), focusSuppressedPlayers: new WeakSet(), focusPausePending: new WeakSet(),
-    syncEchoes: new Map(), pendingArchiveFollowers: new Set(),
-    hasVerifiedTimeline: true, timelineStartFor: () => 0,
-  });
-  vm.runInContext(section(shared, "function readYtState(", "function applyLayout(") +
-    section(shared, "function timelineSeconds(", "function buildCard("), context);
-  return context;
-}
-
-{
-  const c = sharedRuntime();
-  c.syncRunIntent = null;
-  c.players.forEach(p => { p.state = states.UNSTARTED; });
-  c.syncArchiveFollowers();
-  assert(c.players.every(p => p.plays === 0 && p.seeks.length === 0),
-    "initial archive sync cannot initiate playback or seeking");
-}
-
-{
-  const c = sharedRuntime();
-  c.hidden.add(0);
-  c.hidden.add(4);
-  c.primaryIndex = 1;
-  c.syncFocusConcealment();
-  assert.equal(c.syncMaster, 1, "visible player becomes synchronization master");
-  assert.equal(c.players[0].state, states.PAUSED);
-  assert.equal(c.players[4].state, states.PAUSED);
-  c.players[1].time = 25;
-  c.advance(3000);
-  c.handlePlayerState(0, { data: states.PAUSED }); // late induced PAUSED
-  c.syncArchiveFollowers();
-  assert(c.focusResumePlayers.has(c.players[4]));
-  c.hidden.delete(4);
-  c.syncFocusConcealment();
-  assert.equal(c.players[4].state, states.PLAYING);
-  assert.equal(c.players[4].time, 25);
-  c.controlAllPlayback(false);
-  c.handlePlayerState(0, { data: states.PLAYING }); // delayed playback callback
-  c.hidden.clear();
-  c.syncFocusConcealment();
-  assert(c.players.every(p => p.state === states.PAUSED), "group pause cancels concealed resume");
-}
-
-{
-  const c = sharedRuntime();
-  c.hidden.add(0);
-  c.players.slice(1).forEach(p => { p.state = states.PAUSED; p.duration = 5; });
-  c.syncFocusConcealment();
-  assert(c.archiveSyncAnchor, "clock survives without a visible playable master");
-  c.players[3].duration = 3600;
-  c.advance(5000);
-  c.syncArchiveFollowers();
-  assert.equal(c.players[3].time, 15);
-  assert.equal(c.players[3].state, states.PLAYING);
-  c.syncArchiveFollowers();
-  assert.equal(c.syncMaster, 3);
-  assert.equal(c.archiveSyncAnchor, null);
 }
 
 function standaloneRuntime() {

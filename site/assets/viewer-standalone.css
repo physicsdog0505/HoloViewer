@@ -1164,3 +1164,15 @@ body.immersive .viewer-workspace.workspace-focus.layout-primary{
 html[data-theme="dark"] .talent-origin-pill{
   border-color:rgba(232,126,154,.38);background:rgba(232,126,154,.14);color:#f3b0c2;
 }
+.viewer-local-subtitle-single{pointer-events:auto;cursor:pointer}
+.viewer-key-hud{
+  position:fixed;left:50%;top:72px;transform:translate(-50%,-6px) scale(.96);
+  z-index:120;padding:8px 16px;border-radius:999px;
+  background:rgba(16,18,24,.86);border:1px solid rgba(255,255,255,.18);
+  backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+  color:#fff;font-size:13px;font-weight:800;letter-spacing:.02em;
+  box-shadow:0 8px 24px rgba(0,0,0,.32);
+  opacity:0;pointer-events:none;
+  transition:opacity .16s ease,transform .16s cubic-bezier(.2,.8,.2,1);
+}
+.viewer-key-hud.is-visible{opacity:1;transform:translate(-50%,0) scale(1)}

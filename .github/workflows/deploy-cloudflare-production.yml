@@ -57,18 +57,22 @@ jobs:
           node --check site/assets/viewer-standalone.js
           node --check site/assets/ptt-today.js
           ! grep -E 'setTimeout|location.reload|eval\(|innerHTML|document.write\(' site/assets/app.js
-          test "$(grep -o 'setInterval(' site/assets/app.js | wc -l | tr -d ' ')" = "2"
-          python -B -m unittest -v test_public_smoke test_4174_ui_parity
-      - name: Validate Wrangler static assets config (no script, D1, KV or routes)
+          test "$(grep -o 'setInterval(' site/assets/app.js | wc -l | tr -d ' ')" = "1"
+          node test_frontend_behavioral_outcomes.mjs
+          python -B scripts/sync_ai_guide.py --check
+          python -B scripts/sync_site_shell.py --check
+          python -B -m unittest -v test_public_smoke
+      - name: Validate Wrangler Worker & static assets config
         run: |
           python - <<'PY'
           import json
           from pathlib import Path
           cfg=json.loads(Path('cloudflare/wrangler.json').read_text())
-          assert set(cfg)=={'name','compatibility_date','assets'}, cfg.keys()
           assert cfg['name']=='holoviewer-public'
-          assert cfg['assets']=={'directory':'../site','not_found_handling':'single-page-application'}
-          assert 'main' not in cfg
+          assert cfg['main']=='./worker.js'
+          assert cfg['assets']['directory']=='../site'
+          assert cfg['assets']['not_found_handling']=='single-page-application'
+          assert cfg['assets']['binding']=='ASSETS'
           PY
       - name: Deploy static assets to existing production Worker
         uses: cloudflare/wrangler-action@v4

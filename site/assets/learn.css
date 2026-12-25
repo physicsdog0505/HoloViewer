@@ -168,6 +168,69 @@
   font-weight: 850;
 }
 
+.learn-card-progress-badge {
+  position: absolute;
+  right: 10px;
+  top: 10px;
+  padding: 4px 9px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 850;
+  color: #fff;
+  background: rgba(20, 24, 30, 0.82);
+}
+
+.learn-card-progress-badge.is-done {
+  background: #1b7f4b;
+}
+
+.learn-resume-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 12px 16px;
+  margin-bottom: 14px;
+  border-radius: 14px;
+  border: 1px solid color-mix(in srgb, var(--brand-main, #a65788) 32%, var(--line));
+  background: color-mix(in srgb, var(--brand-main, #a65788) 8%, var(--surface));
+}
+
+.learn-resume-copy {
+  min-width: 0;
+  display: grid;
+  gap: 2px;
+}
+
+.learn-resume-eyebrow {
+  font-size: 11px;
+  font-weight: 850;
+  color: var(--brand-main, #a65788);
+  letter-spacing: 0.04em;
+}
+
+.learn-resume-title {
+  font-size: 14px;
+  font-weight: 800;
+  color: var(--text);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.learn-resume-btn {
+  flex: 0 0 auto;
+  min-height: 36px;
+  padding: 0 14px;
+  border-radius: 999px;
+  border: 0;
+  background: var(--text);
+  color: var(--bg, #fff);
+  font-size: 13px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
 .learn-card-body {
   display: flex;
   flex-direction: column;

@@ -20,7 +20,23 @@ verify_candidate(){
    --catalog-root "$catalog_root" >/dev/null \
    || fail "atomic subtitle candidate validation failed"
  [ -f "$ASSET_ROOT/data/subtitles/index.json" ]||fail "global availability index missing"
+ [ -f "$ASSET_ROOT/data/subtitles/catalog.json" ]||fail "subtitle catalog.json missing"
  [ -d "$ASSET_ROOT/data/subtitles/manifests/by-vod-month" ]||fail "by-VOD-month indexes missing"
+ if [ -f "$ASSET_ROOT/data/chapters/index.json" ]; then
+   [ -f "$ASSET_ROOT/data/chapters/search-index.v1.json" ]||fail "chapters search-index.v1.json missing"
+ fi
+ if [ -f "$ASSET_ROOT/data/member-chats/index.json" ]; then
+   [ -f "$ASSET_ROOT/data/member-chats/feed.v1.json" ]||fail "member-chats feed.v1.json missing"
+ fi
+ python3 -c '
+import json, pathlib, sys
+root = pathlib.Path(sys.argv[1])
+for rel in ("data/subtitles/index.json", "data/subtitles/catalog.json", "data/chapters/search-index.v1.json", "data/member-chats/feed.v1.json"):
+    p = root / rel
+    if p.is_file():
+        obj = json.loads(p.read_text(encoding="utf-8"))
+        assert isinstance(obj, dict), f"{rel} must be a JSON object"
+' "$ASSET_ROOT" || fail "JSON structure verification failed on subtitle/sidecar indexes"
  if find "$ASSET_ROOT/data/subtitles/manifests" -maxdepth 1 -type f -name '????-??.json' | grep -q .; then
    fail "old manifests/<YYYY-MM>.json contract is forbidden"
  fi
@@ -43,9 +59,20 @@ case "$mode" in
  smoke)
   [ "$#" -eq 2 ]||fail "usage: $0 smoke INDEX_SHA256"
   require_hex "$2" 64
+  repo_root="$(CDPATH= cd -- "$(dirname "$0")/.." && pwd)"
   tmp="$(mktemp /private/tmp/vod-subtitle-index.XXXXXX)"
   curl -fsS --max-time 30 "$LIVE_ORIGIN/data/subtitles/index.json" -o "$tmp"
   [ "$(sha256_file "$tmp")" = "$2" ]||fail "deployed availability index hash mismatch"
+  curl -fsS --max-time 30 "$LIVE_ORIGIN/data/subtitles/catalog.json" -o "$tmp"
+  python3 -c 'import json,sys; d=json.load(open(sys.argv[1],encoding="utf-8")); assert d.get("schema_version")==1 and isinstance(d.get("videos"),list)' "$tmp" || fail "deployed catalog.json invalid"
+  if [ -f "$repo_root/$ASSET_ROOT/data/chapters/search-index.v1.json" ]; then
+    curl -fsS --max-time 30 "$LIVE_ORIGIN/data/chapters/search-index.v1.json" -o "$tmp"
+    python3 -c 'import json,sys; d=json.load(open(sys.argv[1],encoding="utf-8")); assert isinstance(d,dict)' "$tmp" || fail "deployed chapters search-index.v1.json invalid"
+  fi
+  if [ -f "$repo_root/$ASSET_ROOT/data/member-chats/feed.v1.json" ]; then
+    curl -fsS --max-time 30 "$LIVE_ORIGIN/data/member-chats/feed.v1.json" -o "$tmp"
+    python3 -c 'import json,sys; d=json.load(open(sys.argv[1],encoding="utf-8")); assert isinstance(d,dict)' "$tmp" || fail "deployed member-chats feed.v1.json invalid"
+  fi
   rm -f "$tmp"; printf 'VOD_SUBTITLE_STATIC_READBACK=PASS\n'
   ;;
  *) fail "first argument must be prepare, deploy, or smoke";;

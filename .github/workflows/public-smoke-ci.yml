@@ -22,31 +22,29 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - name: Check compile and boundary tests
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Check compile, sync gates, and boundary tests
         run: |
-          python -B -m py_compile app.py public_snapshot.py test_public_smoke.py test_watchalong_assets.py scripts/export_watchalong_assets.py
-          python -B -m unittest -v test_public_smoke test_4174_ui_parity test_watchalong_assets
-      - name: Static JS syntax and request policy
+          python -B -m py_compile vod_subtitle_publisher.py test_public_smoke.py test_watchalong_assets.py scripts/export_watchalong_assets.py scripts/sync_ai_guide.py scripts/sync_site_shell.py
+          python -B scripts/sync_ai_guide.py --check
+          python -B scripts/sync_site_shell.py --check
+          python -B -m unittest -v test_public_smoke test_watchalong_assets test_ai_guide_discovery
+      - name: Static JS syntax, request policy, and behavioral outcomes
         run: |
           node --check site/assets/app.js
           node --check site/assets/config.js
           node --check site/assets/viewer-standalone.js
           node --check site/assets/ptt-today.js
           ! grep -E 'setTimeout|location.reload|eval\(|innerHTML|document.write\(' site/assets/app.js
-          test "$(grep -o 'setInterval(' site/assets/app.js | wc -l | tr -d ' ')" = "2"
-      - name: Dependency install and Streamlit boot
-        shell: bash
-        run: |
-          set -euo pipefail
-          python -m pip install -r requirements.txt
-          streamlit run app.py --server.headless true --server.address 127.0.0.1 --server.port 8765 --browser.gatherUsageStats false > /tmp/holoviewer-smoke.log 2>&1 &
-          APP_PID=$!
-          trap 'kill "$APP_PID" || true' EXIT
-          for i in $(seq 1 40); do
-            if curl --fail --silent http://127.0.0.1:8765/_stcore/health | grep -q ok; then
-              exit 0
-            fi
-            sleep 1
-          done
-          cat /tmp/holoviewer-smoke.log
-          exit 1
+          test "$(grep -o 'setInterval(' site/assets/app.js | wc -l | tr -d ' ')" = "1"
+          node test_frontend_behavioral_outcomes.mjs
+          node test_local_subtitle_core.js
+          node test_vod_subtitle_core.js
+          node test_vod_chapters.js
+          node test_vod_member_chats.js
+          node test_vod_music_setlist.js
+          node test_multiview_grid24_core.js
+          node test_music_zone_core.js
+          node test_user_auth_system.js
