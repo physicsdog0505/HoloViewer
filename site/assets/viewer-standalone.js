@@ -288,7 +288,7 @@ const viewerMobileMixerToggle=document.getElementById('viewerMobileMixerToggle')
 const viewerSubtitleReportTray=document.getElementById('viewerSubtitleReportTray');
 function syncViewerExternalTray(){
  if(!viewerExternalTray)return;
- const anyOpen=[viewerMobileMultiBar,viewerSubtitleReportTray,viewerMixerPanel,viewerRelayBar].some(el=>el&&!el.hidden);
+ const anyOpen=[viewerMobileMultiBar,viewerSubtitleReportTray,viewerMixerPanel,viewerRelayBar].some(el=>el&&!el.hidden&&el.parentElement===viewerExternalTray&&(el!==viewerMobileMultiBar||mobileViewerMedia.matches));
  viewerExternalTray.hidden=!anyOpen;
  document.body.classList.toggle('has-external-tray',anyOpen);
 }

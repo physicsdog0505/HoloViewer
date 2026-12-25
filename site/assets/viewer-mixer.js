@@ -151,6 +151,12 @@
     let duckMainVideoId = "";
     let playbackRate = 1;
     let panelOpen = false;
+    let popoutWin = null;
+    let popoutMode = "";
+    let popoutPollTimer = null;
+    let homeParentEl = null;
+    let homeNextSiblingEl = null;
+    let pageUnloadBound = false;
 
     const trackMap = new Map(); // videoId -> { base, muted, solo }
     const lruOrder = [...persisted.order];
@@ -554,8 +560,9 @@
     // 200x200px minimum video grid safety guard (Spec 0.3 & 4.2)
     function enforceMinPlayerGeometry() {
       if (typeof document === "undefined") return;
-      document.body.classList.toggle("mixer-open", panelOpen && isMultiActive());
-      if (!panelOpen || !isMultiActive() || !panelEl) {
+      const dockedOpen = panelOpen && isMultiActive() && !isPoppedOut();
+      document.body.classList.toggle("mixer-open", dockedOpen);
+      if (!dockedOpen || !panelEl) {
         panelEl?.classList.remove("is-compact");
         return;
       }
@@ -570,6 +577,166 @@
         }
       });
       panelEl.classList.toggle("is-compact", tooShort);
+    }
+
+    function isPoppedOut() {
+      return Boolean(popoutWin && !popoutWin.closed);
+    }
+
+    function copyStylesToPopout(targetWin) {
+      const targetDoc = targetWin.document;
+      const srcHtml = document.documentElement;
+      if (srcHtml.dataset.theme) {
+        targetDoc.documentElement.dataset.theme = srcHtml.dataset.theme;
+      }
+      targetDoc.title = "🎚 音控台 · HoloDocchi";
+      if (targetDoc.body) {
+        targetDoc.body.className = "mixer-popout-body";
+      }
+      const links = document.querySelectorAll('link[rel="stylesheet"]');
+      links.forEach((lnk) => {
+        if (!lnk.href) return;
+        const copy = targetDoc.createElement("link");
+        copy.rel = "stylesheet";
+        copy.href = lnk.href;
+        targetDoc.head.appendChild(copy);
+      });
+    }
+
+    function dockPopout({ keepOpen = true } = {}) {
+      if (popoutPollTimer) {
+        global.clearInterval(popoutPollTimer);
+        popoutPollTimer = null;
+      }
+      const prevWin = popoutWin;
+      popoutWin = null;
+      popoutMode = "";
+
+      if (panelEl && homeParentEl && panelEl.parentElement !== homeParentEl) {
+        try {
+          if (homeNextSiblingEl && homeNextSiblingEl.parentElement === homeParentEl) {
+            homeParentEl.insertBefore(panelEl, homeNextSiblingEl);
+          } else {
+            homeParentEl.appendChild(panelEl);
+          }
+        } catch {
+          // ignore
+        }
+      }
+      panelEl?.classList.remove("is-popout");
+      if (prevWin && !prevWin.closed) {
+        try {
+          prevWin.close();
+        } catch {
+          // ignore
+        }
+      }
+      panelOpen = Boolean(keepOpen) && isMultiActive();
+      updateDomValues();
+    }
+
+    async function openPopout() {
+      if (!isMultiActive() || !panelEl || typeof document === "undefined") return false;
+      if (isPoppedOut()) {
+        try {
+          popoutWin.focus();
+        } catch {
+          // ignore
+        }
+        return true;
+      }
+
+      if (!homeParentEl && panelEl.parentElement) {
+        homeParentEl = panelEl.parentElement;
+        homeNextSiblingEl = panelEl.nextSibling;
+      } else if (panelEl.parentElement === homeParentEl) {
+        homeNextSiblingEl = panelEl.nextSibling;
+      }
+
+      panelOpen = true;
+      updateDomValues();
+
+      const streamCount = getActiveStreams().length;
+      const desiredW = Math.min(980, Math.max(540, (streamCount + 1) * 102 + 84));
+      const desiredH = 310;
+
+      let win = null;
+      let mode = "";
+      if (
+        global.documentPictureInPicture &&
+        typeof global.documentPictureInPicture.requestWindow === "function"
+      ) {
+        try {
+          win = await global.documentPictureInPicture.requestWindow({
+            width: desiredW,
+            height: desiredH,
+          });
+          mode = "pip";
+        } catch {
+          win = null;
+        }
+      }
+      if (!win && typeof global.open === "function") {
+        try {
+          win = global.open(
+            "",
+            "holodocchi-viewer-mixer",
+            `popup=yes,width=${desiredW},height=${desiredH},resizable=yes,scrollbars=yes`
+          );
+          if (win) mode = "popup";
+        } catch {
+          win = null;
+        }
+      }
+
+      if (!win || !win.document || !win.document.body) {
+        const popBtn = panelEl.querySelector("#mixerPopoutBtn");
+        if (popBtn) {
+          popBtn.textContent = "請允許彈出視窗";
+          global.setTimeout(() => {
+            if (!isPoppedOut()) popBtn.textContent = "↗ 獨立視窗";
+          }, 2500);
+        }
+        return false;
+      }
+
+      popoutWin = win;
+      popoutMode = mode;
+      copyStylesToPopout(win);
+      win.document.body.replaceChildren(panelEl);
+      panelEl.hidden = false;
+      panelEl.classList.add("is-popout");
+      panelEl.classList.remove("is-compact");
+
+      const handlePopoutClosed = () => {
+        if (popoutWin === win) {
+          dockPopout({ keepOpen: true });
+        }
+      };
+      win.addEventListener("pagehide", handlePopoutClosed, { once: true });
+      win.addEventListener("beforeunload", handlePopoutClosed, { once: true });
+      if (popoutPollTimer) global.clearInterval(popoutPollTimer);
+      popoutPollTimer = global.setInterval(() => {
+        if (!popoutWin || popoutWin.closed) {
+          dockPopout({ keepOpen: true });
+        }
+      }, 600);
+
+      if (!pageUnloadBound && typeof global.addEventListener === "function") {
+        pageUnloadBound = true;
+        global.addEventListener("pagehide", () => {
+          if (popoutWin && !popoutWin.closed) {
+            try {
+              popoutWin.close();
+            } catch {
+              // ignore
+            }
+          }
+        });
+      }
+
+      updateDomValues();
+      return true;
     }
 
     function bindFaderInteractions(inputEl, onDeltaValue, getCurrentValue) {
@@ -610,10 +777,16 @@
 
     function updateDomValues() {
       const multi = isMultiActive();
+      if (!multi && isPoppedOut()) {
+        dockPopout({ keepOpen: false });
+        return;
+      }
+      const popped = isPoppedOut();
       if (toggleBtn) {
         toggleBtn.hidden = !multi;
-        toggleBtn.classList.toggle("active", panelOpen && multi);
-        toggleBtn.setAttribute("aria-expanded", String(panelOpen && multi));
+        toggleBtn.classList.toggle("active", (panelOpen || popped) && multi);
+        toggleBtn.setAttribute("aria-expanded", String((panelOpen || popped) && multi));
+        toggleBtn.textContent = popped ? "🎚 音控台（獨立視窗）" : "🎚 音控台";
       }
       if (mobileBarEl) {
         mobileBarEl.hidden = !multi;
@@ -624,7 +797,7 @@
       }
       if (!panelEl) return;
 
-      const showPanel = panelOpen && multi;
+      const showPanel = (panelOpen || popped) && multi;
       panelEl.hidden = !showPanel;
       if (typeof deps.onTrayVisibilityChange === "function") {
         deps.onTrayVisibilityChange();
@@ -639,6 +812,14 @@
       const sig = streams.map((s) => `${s.videoId}:${s.label || ""}:${s.avatarUrl || ""}`).join("|");
       if (sig !== renderedSig) {
         rebuildPanelDom();
+      }
+
+      const popBtn = panelEl.querySelector("#mixerPopoutBtn");
+      if (popBtn) {
+        popBtn.textContent = popped ? "↙ 收回頁內" : "↗ 獨立視窗";
+        popBtn.title = popped
+          ? "關閉獨立視窗並收回至播放器下方"
+          : "彈出為獨立懸浮音控台視窗（可移至副螢幕）";
       }
 
       const anySolo = hasAnySolo();
@@ -661,7 +842,7 @@
         if (!refs) return;
         const t = ensureTrack(stream.videoId);
         const out = getOutputForIndex(idx);
-        const suppressedBySingle = !anySolo && !equalAudioAll && idx !== audioMaster;
+        const suppressedBySingle = !anySolo && !duckingEnabled && !equalAudioAll && idx !== audioMaster;
         const suppressedBySolo = anySolo && !t.solo;
         const isMain = duckMainVideoId === stream.videoId;
 
@@ -669,7 +850,7 @@
         refs.strip.classList.toggle("is-solo", t.solo);
         refs.strip.classList.toggle("is-duck-main", duckingEnabled && isMain);
 
-        if (document.activeElement !== refs.fader) {
+        if ((refs.fader.ownerDocument || document).activeElement !== refs.fader) {
           refs.fader.value = String(t.base);
         }
         refs.fader.setAttribute("aria-valuenow", String(t.base));
@@ -686,7 +867,7 @@
       });
 
       if (masterDomRefs) {
-        if (document.activeElement !== masterDomRefs.fader) {
+        if ((masterDomRefs.fader.ownerDocument || document).activeElement !== masterDomRefs.fader) {
           masterDomRefs.fader.value = String(master);
         }
         masterDomRefs.fader.setAttribute("aria-valuenow", String(master));
@@ -767,15 +948,36 @@
       rateSelect.addEventListener("change", () => setPlaybackRate(Number(rateSelect.value)));
       rateLabel.appendChild(rateSelect);
 
+      const popoutBtn = el(
+        "button",
+        "viewer-mixer-action-btn viewer-mixer-popout-btn",
+        isPoppedOut() ? "↙ 收回頁內" : "↗ 獨立視窗"
+      );
+      popoutBtn.id = "mixerPopoutBtn";
+      popoutBtn.type = "button";
+      popoutBtn.title = isPoppedOut()
+        ? "關閉獨立視窗並收回至播放器下方"
+        : "彈出為獨立懸浮音控台視窗（可移至副螢幕）";
+      popoutBtn.addEventListener("click", () => {
+        if (isPoppedOut()) {
+          dockPopout({ keepOpen: true });
+        } else {
+          void openPopout();
+        }
+      });
+
       const resetBtn = el("button", "viewer-mixer-action-btn", "全部重設");
       resetBtn.type = "button";
       resetBtn.addEventListener("click", resetAll);
 
       const closeBtn = el("button", "viewer-mixer-action-btn", "收合");
       closeBtn.type = "button";
-      closeBtn.addEventListener("click", () => setOpen(false));
+      closeBtn.addEventListener("click", () => {
+        if (isPoppedOut()) dockPopout({ keepOpen: false });
+        else setOpen(false);
+      });
 
-      rightActions.append(rateLabel, resetBtn, closeBtn);
+      rightActions.append(rateLabel, popoutBtn, resetBtn, closeBtn);
       head.append(titleWrap, duckGroup, rightActions);
       panelEl.appendChild(head);
 
@@ -906,6 +1108,14 @@
     }
 
     function toggleOpen() {
+      if (isPoppedOut()) {
+        try {
+          popoutWin.focus();
+        } catch {
+          // ignore
+        }
+        return;
+      }
       setOpen(!panelOpen);
     }
 
@@ -918,6 +1128,10 @@
 
     return {
       isOpen: () => panelOpen,
+      isPoppedOut,
+      getPopoutMode: () => popoutMode,
+      openPopout,
+      dockPopout,
       setOpen,
       toggleOpen,
       getMasterVolume: () => master,

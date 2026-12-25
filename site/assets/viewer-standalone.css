@@ -1360,6 +1360,15 @@ body.mixer-open .viewer-stage .player-card:not(.viewer-hidden):not([hidden]) .pl
  background:#191f2b;color:#e5ebf4;font-size:12px;font-weight:750;cursor:pointer;white-space:nowrap
 }
 .viewer-mixer-action-btn:hover{background:#242c3c}
+.viewer-mixer-popout-btn{border-color:#5b4260;background:#261a2a;color:#f4d4e8}
+.viewer-mixer-popout-btn:hover{background:#37243d;border-color:#a65788;color:#fff}
+body.mixer-popout-body{
+ margin:0;padding:0;background:#0e1118;color:#eef2f8;min-height:100vh;
+ display:flex;flex-direction:column;overflow-x:hidden;overflow-y:auto
+}
+.viewer-mixer-panel.is-popout{
+ flex:1 1 auto;min-height:100vh;border-top:0;padding:10px 12px 12px;box-sizing:border-box
+}
 
 .viewer-mixer-strips{
  display:flex;align-items:stretch;gap:8px;overflow-x:auto;padding:2px 0 4px;
@@ -1514,4 +1523,5 @@ body.mixer-open .viewer-stage .player-card:not(.viewer-hidden):not([hidden]) .pl
  .viewer-mixer-fader{height:54px}
  .viewer-mixer-strip{flex:0 0 78px;width:78px;padding:5px 4px;gap:3px}
  .viewer-mixer-strip.is-master{flex:0 0 82px;width:82px}
+ .viewer-mixer-popout-btn{display:none}
 }
