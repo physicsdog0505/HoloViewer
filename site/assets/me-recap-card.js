@@ -517,6 +517,32 @@
     return "全部來源";
   }
 
+  function buildRecapShareText(snapshot) {
+    const summary = snapshot?.data?.summary || { total_seconds: 0, total_videos: 0, total_channels: 0 };
+    const channels = Array.isArray(snapshot?.data?.channels) ? snapshot.data.channels : [];
+    const rangeText = String(snapshot?.rangeLabel || "全部").trim() || "全部";
+    const sourceText = sourceDisplayLabel(snapshot?.source);
+    const durText = formatDurationCard(summary.total_seconds);
+    const top = channels[0];
+    const topPart = top
+      ? `，最常看 ${String(top.channel_name || top.channel_id || "").trim()}（${Math.round(Number(top.percentage) || 0)}%）`
+      : "";
+    return `我在 HoloDocchi 的推活回顧（${rangeText}・${sourceText}）：累計觀看 ${durText}${topPart}！\nhttps://holodocchi.com/ #HoloDocchi`;
+  }
+
+  function buildXIntentUrl(text) {
+    return `https://x.com/intent/tweet?text=${encodeURIComponent(String(text || ""))}`;
+  }
+
+  function isTouchSharePreferred() {
+    try {
+      if (global.matchMedia && global.matchMedia("(pointer: coarse)").matches) return true;
+    } catch {
+      // ignore
+    }
+    return /Android|iPhone|iPad|iPod/i.test(String(global.navigator?.userAgent || ""));
+  }
+
   function loadCorsAvatarImage(rawUrl) {
     const url = String(rawUrl || "").trim();
     if (!url || !/^https:\/\//i.test(url)) return Promise.resolve(null);
@@ -1003,6 +1029,7 @@
     const statusEl = $("meRecapStatus");
     const dlBtn = $("meRecapDownloadBtn");
     const copyBtn = $("meRecapCopyBtn");
+    const shareXBtn = $("meRecapShareXBtn");
     if (!canvas || !latestSnapshot) return;
 
     document.querySelectorAll("[data-recap-orientation]").forEach((btn) => {
@@ -1014,6 +1041,7 @@
     if (statusEl) statusEl.textContent = "正在產生圖卡…";
     if (dlBtn) dlBtn.disabled = true;
     if (copyBtn) copyBtn.disabled = true;
+    if (shareXBtn) shareXBtn.disabled = true;
 
     try {
       currentBlob = await generateSafePngBlob(canvas, currentOrientation, latestSnapshot);
@@ -1025,6 +1053,7 @@
       }
       if (dlBtn) dlBtn.disabled = false;
       if (copyBtn) copyBtn.disabled = false;
+      if (shareXBtn) shareXBtn.disabled = false;
     } catch {
       if (statusEl) statusEl.textContent = "產生圖卡時發生錯誤，請稍後再試。";
     }
@@ -1202,6 +1231,65 @@
       });
     }
 
+    const shareXBtn = $("meRecapShareXBtn");
+    if (shareXBtn && shareXBtn.dataset.bound !== "1") {
+      shareXBtn.dataset.bound = "1";
+      shareXBtn.addEventListener("click", async () => {
+        const statusEl = $("meRecapStatus");
+        if (!currentBlob || !latestSnapshot) return;
+        const shareText = buildRecapShareText(latestSnapshot);
+        const filename = recapDownloadFilename(latestSnapshot, currentOrientation);
+
+        // Mobile / Tablet: try native Web Share API with PNG file directly (can pick X App with image attached)
+        if (
+          isTouchSharePreferred() &&
+          typeof global.navigator?.share === "function" &&
+          typeof global.File === "function"
+        ) {
+          try {
+            const pngFile = new global.File([currentBlob], filename, { type: "image/png" });
+            if (
+              typeof global.navigator?.canShare !== "function" ||
+              global.navigator.canShare({ files: [pngFile] })
+            ) {
+              await global.navigator.share({
+                title: "HoloDocchi 推活回顧",
+                text: shareText,
+                files: [pngFile],
+              });
+              if (statusEl) statusEl.textContent = "已開啟系統分享，可直接選擇 X 連同圖卡發佈！";
+              return;
+            }
+          } catch (err) {
+            if (err && err.name === "AbortError") return;
+            // fall through to clipboard + X intent
+          }
+        }
+
+        // Desktop / Fallback: copy PNG (or download if clipboard unavailable) + open X intent composer
+        let copied = false;
+        if (canCopyImageToClipboard()) {
+          try {
+            await global.navigator.clipboard.write([
+              new global.ClipboardItem({ "image/png": currentBlob }),
+            ]);
+            copied = true;
+          } catch {
+            copied = false;
+          }
+        }
+        if (!copied) {
+          triggerBlobDownload(currentBlob, filename);
+        }
+        global.open(buildXIntentUrl(shareText), "_blank", "noopener,noreferrer");
+        if (statusEl) {
+          statusEl.textContent = copied
+            ? "已複製圖卡並開啟 X 發文視窗！在 X 發文框按 Ctrl+V / ⌘+V 即可貼上圖片。"
+            : "已下載 PNG 並開啟 X 發文視窗！將剛下載的圖卡拖進 X 發文框即可附圖。";
+        }
+      });
+    }
+
     const closeBtn = $("meRecapCloseBtn");
     const recapDlg = $("meRecapDialog");
     if (closeBtn && closeBtn.dataset.bound !== "1") {
@@ -1355,6 +1443,8 @@
     applyLocalBackupData,
     renderRecapToCanvas,
     generateSafePngBlob,
+    buildRecapShareText,
+    buildXIntentUrl,
     onDashboardRendered,
   };
 });

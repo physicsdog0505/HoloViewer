@@ -46,6 +46,17 @@
 .me-recap-status{font-size:12.5px;color:var(--muted);min-height:18px}
 .me-recap-actions{display:inline-flex;align-items:center;gap:8px;flex-wrap:wrap;margin-left:auto}
 .me-recap-actions button[hidden]{display:none!important}
+.me-x-share-btn{
+ display:inline-flex;align-items:center;justify-content:center;gap:6px;
+ padding:8px 14px;border-radius:10px;border:1px solid #181a1f;
+ background:#111317;color:#ffffff;font:inherit;font-size:13px;font-weight:800;
+ cursor:pointer;transition:opacity .15s ease,transform .15s ease
+}
+.me-x-share-btn:hover:not(:disabled){opacity:.88}
+.me-x-share-btn:disabled{opacity:.45;cursor:not-allowed}
+:root:not([data-theme="light"]) .me-x-share-btn{
+ background:#f4f5f7;color:#111317;border-color:#e2e5ea
+}
 
 /* Local Anonymous JSON Backup & Restore Block in #mePaneSettings .me-setting-footer */
 .me-local-backup-block{

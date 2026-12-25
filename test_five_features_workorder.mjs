@@ -153,9 +153,25 @@ function makeMemoryStorage() {
 }
 
 // ============================================================================
-// 2. Workorder 2: /me/ Local JSON Backup Validation, Merge & Overwrite
+// 2. Workorder 2: /me/ Local JSON Backup Validation, Merge & Overwrite + X Share
 // ============================================================================
 {
+  const shareText = recapBackup.buildRecapShareText({
+    rangeLabel: "近 30 天",
+    source: "all",
+    data: {
+      summary: { total_seconds: 9000, total_videos: 6, total_channels: 3 },
+      channels: [{ channel_id: "UC7fk0CB07ly8oSl0aqKkqFg", channel_name: "百鬼あやめ", percentage: 64 }],
+    },
+  });
+  assert.ok(shareText.includes("近 30 天"));
+  assert.ok(shareText.includes("2 小時 30 分鐘"));
+  assert.ok(shareText.includes("百鬼あやめ（64%）"));
+  assert.ok(shareText.includes("https://holodocchi.com/"));
+  assert.ok(shareText.includes("#HoloDocchi"));
+  const intentUrl = recapBackup.buildXIntentUrl(shareText);
+  assert.ok(intentUrl.startsWith("https://x.com/intent/tweet?text="));
+
   const storage = makeMemoryStorage();
   storage.setItem(
     "hv_anon_watch_v1",
