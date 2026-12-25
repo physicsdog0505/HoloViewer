@@ -593,6 +593,34 @@
       if (targetDoc.body) {
         targetDoc.body.className = "mixer-popout-body";
       }
+      // 1. Adopt same-origin stylesheets immediately via Constructable Stylesheets (instant, works on about:blank & PiP)
+      try {
+        if (typeof targetWin.CSSStyleSheet === "function" && "adoptedStyleSheets" in targetDoc) {
+          const adopted = [];
+          for (const sheet of document.styleSheets) {
+            try {
+              if (!sheet.href) continue;
+              const u = new URL(sheet.href, global.location.href);
+              if (u.origin !== global.location.origin) continue;
+              const rulesText = Array.from(sheet.cssRules || [])
+                .map((r) => r.cssText)
+                .join("\n");
+              if (!rulesText) continue;
+              const cloned = new targetWin.CSSStyleSheet();
+              cloned.replaceSync(rulesText);
+              adopted.push(cloned);
+            } catch {
+              // skip unreadable stylesheet
+            }
+          }
+          if (adopted.length) {
+            targetDoc.adoptedStyleSheets = adopted;
+          }
+        }
+      } catch {
+        // fall through to <link> tags
+      }
+      // 2. Also append <link rel="stylesheet"> tags for browsers without cross-window adoptedStyleSheets
       const links = document.querySelectorAll('link[rel="stylesheet"]');
       links.forEach((lnk) => {
         if (!lnk.href) return;
@@ -603,7 +631,26 @@
       });
     }
 
-    function dockPopout({ keepOpen = true } = {}) {
+    function isMobileViewport() {
+      try {
+        if (global.matchMedia && global.matchMedia("(max-width: 760px)").matches) return true;
+      } catch {
+        // ignore
+      }
+      return false;
+    }
+
+    function computePopoutDimensions(streamCount) {
+      const count = Math.max(2, Number(streamCount) || 2);
+      const availW = (global.screen && Number(global.screen.availWidth)) || 1280;
+      const availH = (global.screen && Number(global.screen.availHeight)) || 800;
+      const neededW = count * 116 + 176;
+      const width = Math.min(Math.max(540, neededW), Math.min(1080, Math.max(540, availW - 80)));
+      const height = Math.min(520, Math.max(460, availH - 120));
+      return { width, height };
+    }
+
+    function dockPopout({ keepOpen = false } = {}) {
       if (popoutPollTimer) {
         global.clearInterval(popoutPollTimer);
         popoutPollTimer = null;
@@ -653,12 +700,7 @@
         homeNextSiblingEl = panelEl.nextSibling;
       }
 
-      panelOpen = true;
-      updateDomValues();
-
-      const streamCount = getActiveStreams().length;
-      const desiredW = Math.min(980, Math.max(540, (streamCount + 1) * 102 + 84));
-      const desiredH = 310;
+      const { width: desiredW, height: desiredH } = computePopoutDimensions(getActiveStreams().length);
 
       let win = null;
       let mode = "";
@@ -681,7 +723,7 @@
           win = global.open(
             "",
             "holodocchi-viewer-mixer",
-            `popup=yes,width=${desiredW},height=${desiredH},resizable=yes,scrollbars=yes`
+            `popup=yes,width=${desiredW},height=${desiredH},resizable=yes,scrollbars=no`
           );
           if (win) mode = "popup";
         } catch {
@@ -690,18 +732,15 @@
       }
 
       if (!win || !win.document || !win.document.body) {
-        const popBtn = panelEl.querySelector("#mixerPopoutBtn");
-        if (popBtn) {
-          popBtn.textContent = "請允許彈出視窗";
-          global.setTimeout(() => {
-            if (!isPoppedOut()) popBtn.textContent = "↗ 獨立視窗";
-          }, 2500);
-        }
+        // Only if browser completely blocks popout windows, fall back to in-page panel so feature stays usable
+        panelOpen = true;
+        updateDomValues();
         return false;
       }
 
       popoutWin = win;
       popoutMode = mode;
+      panelOpen = true;
       copyStylesToPopout(win);
       win.document.body.replaceChildren(panelEl);
       panelEl.hidden = false;
@@ -710,7 +749,7 @@
 
       const handlePopoutClosed = () => {
         if (popoutWin === win) {
-          dockPopout({ keepOpen: true });
+          dockPopout({ keepOpen: false });
         }
       };
       win.addEventListener("pagehide", handlePopoutClosed, { once: true });
@@ -718,9 +757,9 @@
       if (popoutPollTimer) global.clearInterval(popoutPollTimer);
       popoutPollTimer = global.setInterval(() => {
         if (!popoutWin || popoutWin.closed) {
-          dockPopout({ keepOpen: true });
+          dockPopout({ keepOpen: false });
         }
-      }, 600);
+      }, 500);
 
       if (!pageUnloadBound && typeof global.addEventListener === "function") {
         pageUnloadBound = true;
@@ -814,13 +853,8 @@
         rebuildPanelDom();
       }
 
-      const popBtn = panelEl.querySelector("#mixerPopoutBtn");
-      if (popBtn) {
-        popBtn.textContent = popped ? "↙ 收回頁內" : "↗ 獨立視窗";
-        popBtn.title = popped
-          ? "關閉獨立視窗並收回至播放器下方"
-          : "彈出為獨立懸浮音控台視窗（可移至副螢幕）";
-      }
+      const countBadge = panelEl.querySelector("#mixerTrackCountBadge");
+      if (countBadge) countBadge.textContent = `${streams.length} 軌`;
 
       const anySolo = hasAnySolo();
       const equalAudioAll = typeof deps.getEqualAudioAll === "function" ? deps.getEqualAudioAll() : true;
@@ -831,9 +865,15 @@
       const duckSel = panelEl.querySelector("#mixerDuckMainSelect");
       if (duckSel && duckSel.value !== duckMainVideoId) duckSel.value = duckMainVideoId;
       const duckRange = panelEl.querySelector("#mixerDuckRatioInput");
-      if (duckRange) duckRange.value = String(Math.round(duckRatio * 100));
+      if (duckRange) {
+        duckRange.value = String(Math.round(duckRatio * 100));
+        duckRange.disabled = !duckingEnabled;
+      }
+      if (duckSel) duckSel.disabled = !duckingEnabled;
       const duckOut = panelEl.querySelector("#mixerDuckRatioValue");
       if (duckOut) duckOut.textContent = `${Math.round(duckRatio * 100)}%`;
+      const footBar = panelEl.querySelector(".viewer-mixer-foot");
+      if (footBar) footBar.classList.toggle("is-duck-active", duckingEnabled);
       const rateSel = panelEl.querySelector("#mixerRateSelect");
       if (rateSel) rateSel.value = String(playbackRate);
 
@@ -845,18 +885,27 @@
         const suppressedBySingle = !anySolo && !duckingEnabled && !equalAudioAll && idx !== audioMaster;
         const suppressedBySolo = anySolo && !t.solo;
         const isMain = duckMainVideoId === stream.videoId;
+        const isSilenced = t.muted || suppressedBySolo || suppressedBySingle;
 
-        refs.strip.classList.toggle("is-muted", t.muted || suppressedBySolo || suppressedBySingle);
+        refs.strip.classList.toggle("is-muted", isSilenced);
         refs.strip.classList.toggle("is-solo", t.solo);
         refs.strip.classList.toggle("is-duck-main", duckingEnabled && isMain);
 
         if ((refs.fader.ownerDocument || document).activeElement !== refs.fader) {
           refs.fader.value = String(t.base);
         }
+        refs.faderShell.style.setProperty("--fader-pct", `${t.base}%`);
+        refs.faderShell.style.setProperty("--out-pct", `${out}%`);
         refs.fader.setAttribute("aria-valuenow", String(t.base));
         refs.fader.setAttribute("aria-valuetext", `${t.base}%（實際輸出 ${out}%）`);
         refs.pct.textContent = `${t.base}%`;
-        refs.subPct.textContent = t.muted ? "靜音" : out !== t.base ? `輸出 ${out}%` : "\u00a0";
+        refs.subPct.textContent = t.muted
+          ? "已靜音"
+          : suppressedBySolo || suppressedBySingle
+            ? "未發聲"
+            : out !== t.base
+              ? `輸出 ${out}%`
+              : "直出";
 
         refs.muteBtn.classList.toggle("active", t.muted);
         refs.muteBtn.setAttribute("aria-pressed", String(t.muted));
@@ -870,11 +919,31 @@
         if ((masterDomRefs.fader.ownerDocument || document).activeElement !== masterDomRefs.fader) {
           masterDomRefs.fader.value = String(master);
         }
+        masterDomRefs.faderShell.style.setProperty("--fader-pct", `${master}%`);
         masterDomRefs.fader.setAttribute("aria-valuenow", String(master));
         masterDomRefs.pct.textContent = `${master}%`;
       }
 
       enforceMinPlayerGeometry();
+    }
+
+    function buildFaderShell(faderInput, initialPct) {
+      const shell = el("div", "viewer-mixer-fader-shell");
+      shell.style.setProperty("--fader-pct", `${initialPct}%`);
+
+      const scale = el("div", "viewer-mixer-fader-scale");
+      scale.setAttribute("aria-hidden", "true");
+      for (let i = 0; i < 5; i += 1) {
+        scale.appendChild(el("span", "viewer-mixer-tick"));
+      }
+
+      const rail = el("div", "viewer-mixer-fader-rail");
+      rail.setAttribute("aria-hidden", "true");
+      const fill = el("div", "viewer-mixer-fader-fill");
+      rail.appendChild(fill);
+
+      shell.append(scale, rail, faderInput);
+      return shell;
     }
 
     function rebuildPanelDom() {
@@ -886,52 +955,16 @@
       masterDomRefs = null;
       panelEl.replaceChildren();
 
-      // Top Toolbar inside Mixer
+      // Zone 1: Clean Apple-style Top Header Bar
       const head = el("div", "viewer-mixer-head");
       const titleWrap = el("div", "viewer-mixer-title-group");
-      titleWrap.appendChild(el("strong", "viewer-mixer-title", "🎚 音控台"));
+      const brandDot = el("span", "viewer-mixer-brand-dot", "🎚");
+      brandDot.setAttribute("aria-hidden", "true");
+      titleWrap.append(brandDot, el("strong", "viewer-mixer-title", "音控台"));
+      const countBadge = el("span", "viewer-mixer-count-pill", `${streams.length} 軌`);
+      countBadge.id = "mixerTrackCountBadge";
+      titleWrap.appendChild(countBadge);
 
-      // Ducking Controls
-      const duckGroup = el("div", "viewer-mixer-duck-group");
-      const duckToggleLabel = el("label", "viewer-mixer-duck-toggle");
-      const duckChk = document.createElement("input");
-      duckChk.type = "checkbox";
-      duckChk.id = "mixerDuckCheckbox";
-      duckChk.checked = duckingEnabled;
-      duckChk.addEventListener("change", () => setDucking({ enabled: duckChk.checked }));
-      duckToggleLabel.append(duckChk, el("span", "", "主聲道降音"));
-
-      const mainSelect = document.createElement("select");
-      mainSelect.id = "mixerDuckMainSelect";
-      mainSelect.className = "viewer-mixer-select";
-      mainSelect.setAttribute("aria-label", "選擇主聲道");
-      streams.forEach((s, idx) => {
-        const opt = el("option", "", `主聲道：${idx + 1}. ${s.label || s.videoId}`);
-        opt.value = s.videoId;
-        if (s.videoId === duckMainVideoId) opt.selected = true;
-        mainSelect.appendChild(opt);
-      });
-      mainSelect.addEventListener("change", () => setDucking({ mainVideoId: mainSelect.value }));
-
-      const ratioWrap = el("label", "viewer-mixer-ratio-label");
-      ratioWrap.appendChild(el("span", "", "背景比例"));
-      const ratioInput = document.createElement("input");
-      ratioInput.type = "range";
-      ratioInput.id = "mixerDuckRatioInput";
-      ratioInput.min = "10";
-      ratioInput.max = "50";
-      ratioInput.step = "5";
-      ratioInput.value = String(Math.round(duckRatio * 100));
-      ratioInput.setAttribute("aria-label", "背景視角降音比例");
-      const ratioVal = el("output", "viewer-mixer-ratio-out", `${Math.round(duckRatio * 100)}%`);
-      ratioVal.id = "mixerDuckRatioValue";
-      ratioInput.addEventListener("input", () => {
-        setDucking({ ratio: Number(ratioInput.value) / 100 });
-      });
-      ratioWrap.append(ratioInput, ratioVal);
-      duckGroup.append(duckToggleLabel, mainSelect, ratioWrap);
-
-      // Right toolbar actions: VOD Sync Playback Rate + Reset + Close
       const rightActions = el("div", "viewer-mixer-head-actions");
       const rateLabel = el("label", "viewer-mixer-rate-label");
       rateLabel.appendChild(el("span", "", "VOD 倍速"));
@@ -948,46 +981,31 @@
       rateSelect.addEventListener("change", () => setPlaybackRate(Number(rateSelect.value)));
       rateLabel.appendChild(rateSelect);
 
-      const popoutBtn = el(
-        "button",
-        "viewer-mixer-action-btn viewer-mixer-popout-btn",
-        isPoppedOut() ? "↙ 收回頁內" : "↗ 獨立視窗"
-      );
-      popoutBtn.id = "mixerPopoutBtn";
-      popoutBtn.type = "button";
-      popoutBtn.title = isPoppedOut()
-        ? "關閉獨立視窗並收回至播放器下方"
-        : "彈出為獨立懸浮音控台視窗（可移至副螢幕）";
-      popoutBtn.addEventListener("click", () => {
-        if (isPoppedOut()) {
-          dockPopout({ keepOpen: true });
-        } else {
-          void openPopout();
-        }
-      });
-
-      const resetBtn = el("button", "viewer-mixer-action-btn", "全部重設");
+      const resetBtn = el("button", "viewer-mixer-action-btn", "重設");
       resetBtn.type = "button";
+      resetBtn.title = "將所有軌道與主音量恢復預設";
       resetBtn.addEventListener("click", resetAll);
 
-      const closeBtn = el("button", "viewer-mixer-action-btn", "收合");
+      const closeBtn = el("button", "viewer-mixer-action-btn viewer-mixer-close-btn", "關閉");
       closeBtn.type = "button";
       closeBtn.addEventListener("click", () => {
         if (isPoppedOut()) dockPopout({ keepOpen: false });
         else setOpen(false);
       });
 
-      rightActions.append(rateLabel, popoutBtn, resetBtn, closeBtn);
-      head.append(titleWrap, duckGroup, rightActions);
+      rightActions.append(rateLabel, resetBtn, closeBtn);
+      head.append(titleWrap, rightActions);
       panelEl.appendChild(head);
 
-      // Fader Strips Row
+      // Zone 2: Center Studio Channel Strips Deck
       const body = el("div", "viewer-mixer-strips");
+      const deckInner = el("div", "viewer-mixer-deck-inner");
+
       streams.forEach((stream, idx) => {
         const vid = stream.videoId;
         const t = ensureTrack(vid);
         const accent =
-          typeof deps.getStreamAccent === "function" ? deps.getStreamAccent(stream) : "#9ab8c4";
+          typeof deps.getStreamAccent === "function" ? deps.getStreamAccent(stream) : "#6faec9";
         const avatarUrl =
           typeof deps.getStreamAvatar === "function" ? deps.getStreamAvatar(stream) : "";
 
@@ -1016,7 +1034,7 @@
 
         const mainBtn = el("button", "viewer-mixer-main-pin", "主");
         mainBtn.type = "button";
-        mainBtn.title = "設為 Ducking 主聲道";
+        mainBtn.title = "設為主聲道（降音時保持原音量）";
         mainBtn.setAttribute("aria-label", `將 ${stream.label || vid} 設為主聲道`);
         mainBtn.addEventListener("click", () => setDucking({ mainVideoId: vid }));
 
@@ -1041,10 +1059,13 @@
           (nextVal) => setTrackBase(vid, nextVal),
           () => ensureTrack(vid).base
         );
-        faderWrap.appendChild(fader);
+        const faderShell = buildFaderShell(fader, t.base);
+        faderWrap.appendChild(faderShell);
 
+        const readout = el("div", "viewer-mixer-readout");
         const pct = el("output", "viewer-mixer-pct", `${t.base}%`);
-        const subPct = el("small", "viewer-mixer-subpct", "\u00a0");
+        const subPct = el("small", "viewer-mixer-subpct", "直出");
+        readout.append(pct, subPct);
 
         const btnRow = el("div", "viewer-mixer-ms-row");
         const muteBtn = el("button", "viewer-mixer-ms-btn is-m", "M");
@@ -1060,17 +1081,26 @@
         soloBtn.addEventListener("click", () => toggleTrackSolo(vid));
 
         btnRow.append(muteBtn, soloBtn);
-        strip.append(top, faderWrap, pct, subPct, btnRow);
-        body.appendChild(strip);
+        strip.append(top, faderWrap, readout, btnRow);
+        deckInner.appendChild(strip);
 
-        trackDomRefs.set(vid, { strip, fader, pct, subPct, muteBtn, soloBtn, mainBtn });
+        trackDomRefs.set(vid, { strip, fader, faderShell, pct, subPct, muteBtn, soloBtn, mainBtn });
       });
 
-      // Rightmost Master Fader Strip
+      // Subtle Studio Bus Divider between Channel Strips and Master
+      const busDivider = el("div", "viewer-mixer-bus-divider");
+      busDivider.setAttribute("aria-hidden", "true");
+      deckInner.appendChild(busDivider);
+
+      // Dedicated Master Bus Strip
       const masterStrip = el("div", "viewer-mixer-strip is-master");
       const masterTop = el("div", "viewer-mixer-strip-top");
-      masterTop.appendChild(el("strong", "viewer-mixer-master-title", "MASTER"));
-      masterTop.appendChild(el("small", "viewer-mixer-master-sub", "總音量"));
+      const masterBadge = el("span", "viewer-mixer-master-badge", "BUS");
+      masterTop.append(
+        masterBadge,
+        el("strong", "viewer-mixer-master-title", "MASTER"),
+        el("small", "viewer-mixer-master-sub", "總音量")
+      );
 
       const masterFaderWrap = el("div", "viewer-mixer-fader-wrap");
       const masterFader = document.createElement("input");
@@ -1091,15 +1121,63 @@
         (nextVal) => setMasterVolume(nextVal),
         () => master
       );
-      masterFaderWrap.appendChild(masterFader);
+      const masterFaderShell = buildFaderShell(masterFader, master);
+      masterFaderWrap.appendChild(masterFaderShell);
 
+      const masterReadout = el("div", "viewer-mixer-readout");
       const masterPct = el("output", "viewer-mixer-pct", `${master}%`);
       const masterHint = el("small", "viewer-mixer-subpct", "等比縮放");
-      masterStrip.append(masterTop, masterFaderWrap, masterPct, masterHint);
-      body.appendChild(masterStrip);
+      masterReadout.append(masterPct, masterHint);
+      const masterFootTag = el("div", "viewer-mixer-master-foot", "MAIN OUT");
+      masterStrip.append(masterTop, masterFaderWrap, masterReadout, masterFootTag);
+      deckInner.appendChild(masterStrip);
 
-      masterDomRefs = { strip: masterStrip, fader: masterFader, pct: masterPct };
+      body.appendChild(deckInner);
+      masterDomRefs = { strip: masterStrip, fader: masterFader, faderShell: masterFaderShell, pct: masterPct };
       panelEl.appendChild(body);
+
+      // Zone 3: Clean Dedicated Bottom Ducking Dock Bar
+      const foot = el("div", "viewer-mixer-foot");
+      const duckToggleLabel = el("label", "viewer-mixer-duck-toggle");
+      const duckChk = document.createElement("input");
+      duckChk.type = "checkbox";
+      duckChk.id = "mixerDuckCheckbox";
+      duckChk.className = "viewer-mixer-switch";
+      duckChk.checked = duckingEnabled;
+      duckChk.addEventListener("change", () => setDucking({ enabled: duckChk.checked }));
+      duckToggleLabel.append(duckChk, el("span", "", "主聲道降音"));
+
+      const mainSelect = document.createElement("select");
+      mainSelect.id = "mixerDuckMainSelect";
+      mainSelect.className = "viewer-mixer-select viewer-mixer-duck-select";
+      mainSelect.setAttribute("aria-label", "選擇主聲道");
+      streams.forEach((s, idx) => {
+        const opt = el("option", "", `${idx + 1}. ${s.label || s.videoId}`);
+        opt.value = s.videoId;
+        if (s.videoId === duckMainVideoId) opt.selected = true;
+        mainSelect.appendChild(opt);
+      });
+      mainSelect.addEventListener("change", () => setDucking({ mainVideoId: mainSelect.value }));
+
+      const ratioWrap = el("label", "viewer-mixer-ratio-label");
+      ratioWrap.appendChild(el("span", "", "背景比例"));
+      const ratioInput = document.createElement("input");
+      ratioInput.type = "range";
+      ratioInput.id = "mixerDuckRatioInput";
+      ratioInput.min = "10";
+      ratioInput.max = "50";
+      ratioInput.step = "5";
+      ratioInput.value = String(Math.round(duckRatio * 100));
+      ratioInput.setAttribute("aria-label", "背景視角降音比例");
+      const ratioVal = el("output", "viewer-mixer-ratio-out", `${Math.round(duckRatio * 100)}%`);
+      ratioVal.id = "mixerDuckRatioValue";
+      ratioInput.addEventListener("input", () => {
+        setDucking({ ratio: Number(ratioInput.value) / 100 });
+      });
+      ratioWrap.append(ratioInput, ratioVal);
+
+      foot.append(duckToggleLabel, mainSelect, ratioWrap);
+      panelEl.appendChild(foot);
     }
 
     function setOpen(next) {
@@ -1109,10 +1187,14 @@
 
     function toggleOpen() {
       if (isPoppedOut()) {
-        try {
-          popoutWin.focus();
-        } catch {
-          // ignore
+        dockPopout({ keepOpen: false });
+        return;
+      }
+      if (!isMobileViewport()) {
+        if (panelOpen) {
+          setOpen(false);
+        } else {
+          void openPopout();
         }
         return;
       }
@@ -1123,7 +1205,7 @@
       toggleBtn.addEventListener("click", toggleOpen);
     }
     if (mobileToggleBtn) {
-      mobileToggleBtn.addEventListener("click", toggleOpen);
+      mobileToggleBtn.addEventListener("click", () => setOpen(!panelOpen));
     }
 
     return {
