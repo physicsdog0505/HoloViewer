@@ -19,7 +19,7 @@
   "track_count": 4,
   "playable_track_count": 4,
   "talk_chapter_count": 0,
-  "clip_count": 0,
+  "clip_count": 1,
   "tracks": [
     {
       "track_index": 1,
@@ -87,7 +87,21 @@
     }
   ],
   "talk_chapters": [],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "71Zg9O289DA",
+      "title": "메리 크리스마스🎄💛 #오토노세카나데 #카나데 #홀로라이브 #리글로스 #Youand合図 #유앤아이즈",
+      "channel_name": "카나데아카이브",
+      "published_at": null,
+      "duration_seconds": 58,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "P1mfvW3qnEA",
   "source_generated_at": "2026-12-25T01:31:12Z"
 }

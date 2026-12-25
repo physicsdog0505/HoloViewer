@@ -19,7 +19,7 @@
   "track_count": 5,
   "playable_track_count": 5,
   "talk_chapter_count": 0,
-  "clip_count": 1,
+  "clip_count": 2,
   "tracks": [
     {
       "track_index": 1,
@@ -110,6 +110,19 @@
       "channel_name": "Fir3k0",
       "published_at": null,
       "duration_seconds": 258,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "xMlqMJrWz-8",
+      "title": "ローリンガール (mixed ver.) - wowaka【風真いろは】【歌回中文翻譯】",
+      "channel_name": "Fir3k0",
+      "published_at": null,
+      "duration_seconds": 197,
       "source_start_seconds": null,
       "attach_type": "stream",
       "track_index": null,

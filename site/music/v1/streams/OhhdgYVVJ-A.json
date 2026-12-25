@@ -1,0 +1,80 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "OhhdgYVVJ-A",
+  "channel_id": "UCJFZiqLMntJufDCHc6bQixg",
+  "channel_name": "hololive ホロライブ - VTuber Group",
+  "group": "Official",
+  "member_status": "official_group",
+  "title": "【3D LIVE】Merry Go Home【#ホロ0期生ライブ2026】",
+  "published_at": "2026-12-25T10:55:16.000Z",
+  "duration_seconds": 4218,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "hololive ホロライブ - VTuber Group",
+    "さくらみこ",
+    "AZKi",
+    "ときのそら",
+    "星街すいせい",
+    "ロボ子さん"
+  ],
+  "stream_summary_zh_tw": "hololive ホロライブ - VTuber Group 的音樂直播「【3D LIVE】Merry Go Home【#ホロ0期生ライブ2026】」，共收錄 2 首曲目。",
+  "track_count": 2,
+  "playable_track_count": 2,
+  "talk_chapter_count": 0,
+  "clip_count": 1,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_9e6f083c5b",
+      "start_seconds": 1001,
+      "end_seconds": 1241,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "《MCパート》",
+      "title_canonical": "《MCパート》",
+      "original_artist": null,
+      "singers": [
+        "hololive ホロライブ - VTuber Group"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_3b194c3579",
+      "start_seconds": 2865,
+      "end_seconds": 3105,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "《MCパート2》",
+      "title_canonical": "《MCパート2》",
+      "original_artist": null,
+      "singers": [
+        "hololive ホロライブ - VTuber Group"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [],
+  "clips": [
+    {
+      "clip_video_id": "QLuIiY4PB8A",
+      "title": "サンドリヨン (Cendrillon) 10th Anniversary - Dios/シグナルP【miComet/星街すいせい/さくらみこ】【歌詞中文翻譯】",
+      "channel_name": "Fir3k0",
+      "published_at": null,
+      "duration_seconds": 287,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "OhhdgYVVJ-A",
+  "source_generated_at": "2026-12-25T18:10:59Z"
+}

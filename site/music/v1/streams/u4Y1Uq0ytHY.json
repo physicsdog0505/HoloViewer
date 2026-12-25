@@ -1,0 +1,301 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "u4Y1Uq0ytHY",
+  "channel_id": "UCKMWFR6lAstLa7Vbf5dH7ig",
+  "channel_name": "Rindo Chihaya",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【歌枠/KARAOKE】まだまだクリスマスだ~~~!!!【#輪堂千速 / #hololive #FLOWGLOW 】",
+  "published_at": "2026-12-25T14:52:45.000Z",
+  "duration_seconds": 9493,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "holodex",
+  "participants": [
+    "輪堂千速"
+  ],
+  "stream_summary_zh_tw": "輪堂千速 的音樂直播「【歌枠/KARAOKE】まだまだクリスマスだ~~~!!!【#輪堂千速 / #hololive #FLOWGLOW 】」，共收錄 17 首曲目。",
+  "track_count": 17,
+  "playable_track_count": 17,
+  "talk_chapter_count": 0,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_99d70ae68b",
+      "start_seconds": 246,
+      "end_seconds": 581,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "クリスマスソング",
+      "title_canonical": "クリスマスソング",
+      "original_artist": "back number",
+      "singers": [
+        "輪堂千速"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_4aaff12083",
+      "start_seconds": 732,
+      "end_seconds": 983,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "クリスマス・イブ / Christmas Eve",
+      "title_canonical": "クリスマス・イブ / Christmas Eve",
+      "original_artist": "山下達郎",
+      "singers": [
+        "輪堂千速"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_d2d7927be4",
+      "start_seconds": 1078,
+      "end_seconds": 1355,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "白い恋人達 / Shiroi Koibito-tachi",
+      "title_canonical": "白い恋人達 / Shiroi Koibito-tachi",
+      "original_artist": "桑田佳祐 / Keisuke Kuwata",
+      "singers": [
+        "輪堂千速"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_d78f75e5fe",
+      "start_seconds": 1481,
+      "end_seconds": 1809,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "いつかのメリークリスマス / Itsuka no Merry Christmas",
+      "title_canonical": "いつかのメリークリスマス / Itsuka no Merry Christmas",
+      "original_artist": "B'z",
+      "singers": [
+        "輪堂千速"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_bb01bee3ed",
+      "start_seconds": 1907,
+      "end_seconds": 2225,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Winter, again",
+      "title_canonical": "Winter, again",
+      "original_artist": "GLAY",
+      "singers": [
+        "輪堂千速"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_4d380d2cc8",
+      "start_seconds": 2250,
+      "end_seconds": 2556,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "恋人がサンタクロース / Koibito ga Santa Claus",
+      "title_canonical": "恋人がサンタクロース / Koibito ga Santa Claus",
+      "original_artist": "松任谷由実",
+      "singers": [
+        "輪堂千速"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_c04e61bae1",
+      "start_seconds": 2623,
+      "end_seconds": 2860,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "WHITE BREATH",
+      "title_canonical": "WHITE BREATH",
+      "original_artist": "T.M.Revolution",
+      "singers": [
+        "輪堂千速"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_6041449ac6",
+      "start_seconds": 3263,
+      "end_seconds": 3548,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Story",
+      "title_canonical": "Story",
+      "original_artist": "AI",
+      "singers": [
+        "輪堂千速"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_1ff77e2730",
+      "start_seconds": 3860,
+      "end_seconds": 4058,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "好き!雪!本気マジック",
+      "title_canonical": "好き!雪!本気マジック",
+      "original_artist": "Mitchie M feat. 初音ミク",
+      "singers": [
+        "輪堂千速"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_909cca480c",
+      "start_seconds": 4311,
+      "end_seconds": 4486,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "BOW AND ARROW",
+      "title_canonical": "BOW AND ARROW",
+      "original_artist": "米津玄師",
+      "singers": [
+        "輪堂千速"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_3803a032bb",
+      "start_seconds": 4630,
+      "end_seconds": 4828,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "トレモロ / Tremolo",
+      "title_canonical": "トレモロ / Tremolo",
+      "original_artist": "RADWIMPS",
+      "singers": [
+        "輪堂千速"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_5fa9cd3f79",
+      "start_seconds": 4944,
+      "end_seconds": 5233,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夢の続きへ / Yumeno Tsuzukie",
+      "title_canonical": "夢の続きへ / Yumeno Tsuzukie",
+      "original_artist": "SURFACE",
+      "singers": [
+        "輪堂千速"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_8552e366cf",
+      "start_seconds": 5916,
+      "end_seconds": 6247,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "粉雪 / Konayuki",
+      "title_canonical": "粉雪 / Konayuki",
+      "original_artist": "レミオロメン",
+      "singers": [
+        "輪堂千速"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_b4618fa5d5",
+      "start_seconds": 6404,
+      "end_seconds": 6740,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "雪の華 / Yuki No Hana",
+      "title_canonical": "雪の華 / Yuki No Hana",
+      "original_artist": "中島 美嘉",
+      "singers": [
+        "輪堂千速"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_9bb372e9b1",
+      "start_seconds": 7040,
+      "end_seconds": 7364,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Dearest",
+      "title_canonical": "Dearest",
+      "original_artist": "浜崎あゆみ",
+      "singers": [
+        "輪堂千速"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_a400f0d541",
+      "start_seconds": 7890,
+      "end_seconds": 8296,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Everything",
+      "title_canonical": "Everything",
+      "original_artist": "MISIA",
+      "singers": [
+        "輪堂千速"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_9ffdeb475d",
+      "start_seconds": 8738,
+      "end_seconds": 9044,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Subtitle",
+      "title_canonical": "Subtitle",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "輪堂千速"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [],
+  "clips": [],
+  "source_batch_id": "u4Y1Uq0ytHY",
+  "source_generated_at": "2026-12-25T18:11:01Z"
+}

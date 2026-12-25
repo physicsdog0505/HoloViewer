@@ -1,0 +1,118 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "R_GgcM6kL8E",
+  "channel_id": "UCdyqAaZDKHXg4Ahi7VENThQ",
+  "channel_name": "Shirogane Noel",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【ほろよい晩酌歌枠】メリークリスマス🎅🎄💖少しだけ歌ったり晩酌して一緒にパーティー気分あじわお~!【白銀ノエル/ホロライブ】",
+  "published_at": "2026-12-25T10:01:16.000Z",
+  "duration_seconds": 5713,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "白銀ノエル"
+  ],
+  "stream_summary_zh_tw": "白銀ノエル 的音樂直播「【ほろよい晩酌歌枠】メリークリスマス🎅🎄💖少しだけ歌ったり晩酌して一緒にパーティー気分あじわお~!【白銀ノエル/ホロライブ】」，共收錄 5 首曲目。",
+  "track_count": 5,
+  "playable_track_count": 5,
+  "talk_chapter_count": 1,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_db1dd0df8e",
+      "start_seconds": 1782,
+      "end_seconds": 2022,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "🎵IN MY DREAM",
+      "title_canonical": "🎵IN MY DREAM",
+      "original_artist": "真行寺恵里",
+      "singers": [
+        "白銀ノエル"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_cd5a7a5b5a",
+      "start_seconds": 2414,
+      "end_seconds": 2448,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "🎵伯方の塩",
+      "title_canonical": "🎵伯方の塩",
+      "original_artist": "髙城靖雄　１回目",
+      "singers": [
+        "白銀ノエル"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_81644854b7",
+      "start_seconds": 2453,
+      "end_seconds": 2497,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "🎵伯方の塩",
+      "title_canonical": "🎵伯方の塩",
+      "original_artist": "髙城靖雄　２回目",
+      "singers": [
+        "白銀ノエル"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_a5d9dc3a9d",
+      "start_seconds": 2502,
+      "end_seconds": 2742,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "🎵伯方の塩",
+      "title_canonical": "🎵伯方の塩",
+      "original_artist": "髙城靖雄　３回目",
+      "singers": [
+        "白銀ノエル"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_4ed2b6c100",
+      "start_seconds": 3113,
+      "end_seconds": 3353,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "🎵HOT LIMIT",
+      "title_canonical": "🎵HOT LIMIT",
+      "original_artist": "T.M.Revolution",
+      "singers": [
+        "白銀ノエル"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 1359,
+      "end_seconds": null,
+      "title_zh_tw": "🎵あわてんぼうのサンタクロース",
+      "summary_zh_tw": "",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "R_GgcM6kL8E",
+  "source_generated_at": "2026-12-25T18:10:58Z"
+}
