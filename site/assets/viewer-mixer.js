@@ -644,7 +644,7 @@
       const count = Math.max(2, Number(streamCount) || 2);
       const availW = (global.screen && Number(global.screen.availWidth)) || 1280;
       const availH = (global.screen && Number(global.screen.availHeight)) || 800;
-      const neededW = count * 116 + 176;
+      const neededW = count * 97 + 148;
       const width = Math.min(Math.max(540, neededW), Math.min(1080, Math.max(540, availW - 80)));
       const height = Math.min(520, Math.max(460, availH - 120));
       return { width, height };
@@ -874,6 +874,7 @@
       if (duckOut) duckOut.textContent = `${Math.round(duckRatio * 100)}%`;
       const footBar = panelEl.querySelector(".viewer-mixer-foot");
       if (footBar) footBar.classList.toggle("is-duck-active", duckingEnabled);
+      panelEl.classList.toggle("is-ducking-on", duckingEnabled);
       const rateSel = panelEl.querySelector("#mixerRateSelect");
       if (rateSel) rateSel.value = String(playbackRate);
 
@@ -911,8 +912,13 @@
         refs.muteBtn.setAttribute("aria-pressed", String(t.muted));
         refs.soloBtn.classList.toggle("active", t.solo);
         refs.soloBtn.setAttribute("aria-pressed", String(t.solo));
-        refs.mainBtn.classList.toggle("active", isMain);
-        refs.mainBtn.setAttribute("aria-pressed", String(isMain));
+        refs.headBtn.setAttribute("aria-pressed", String(duckingEnabled && isMain));
+        refs.headBtn.title = duckingEnabled
+          ? isMain
+            ? `${stream.label || vid}（目前主聲道）`
+            : `點擊將 ${stream.label || vid} 設為主聲道`
+          : stream.label || vid;
+        refs.mainBadge.hidden = !(duckingEnabled && isMain);
       });
 
       if (masterDomRefs) {
@@ -997,9 +1003,10 @@
       head.append(titleWrap, rightActions);
       panelEl.appendChild(head);
 
-      // Zone 2: Center Studio Channel Strips Deck
+      // Zone 2: Unified Studio Channel Strips Console Rack (zero gap between channels)
       const body = el("div", "viewer-mixer-strips");
       const deckInner = el("div", "viewer-mixer-deck-inner");
+      const channelRack = el("div", "viewer-mixer-rack");
 
       streams.forEach((stream, idx) => {
         const vid = stream.videoId;
@@ -1015,7 +1022,16 @@
           strip.style.setProperty("--mixer-accent", accent);
         }
 
-        const top = el("div", "viewer-mixer-strip-top");
+        const top = el("button", "viewer-mixer-strip-top viewer-mixer-head-btn");
+        top.type = "button";
+        top.setAttribute("aria-label", `${stream.label || vid} 頻道`);
+        top.addEventListener("click", () => {
+          if (duckingEnabled) {
+            setDucking({ mainVideoId: vid });
+          }
+        });
+
+        const avWrap = el("span", "viewer-mixer-avatar-wrap");
         const av = el("span", "viewer-mixer-avatar");
         if (avatarUrl) {
           const img = document.createElement("img");
@@ -1029,16 +1045,25 @@
         } else {
           av.appendChild(el("span", "", [...String(stream.label || "H")][0] || "H"));
         }
+
+        const mainBadge = el("span", "viewer-mixer-main-crown");
+        mainBadge.hidden = true;
+        mainBadge.setAttribute("aria-label", "MAIN");
+        const svgNS = "http://www.w3.org/2000/svg";
+        const crownSvg = document.createElementNS(svgNS, "svg");
+        crownSvg.setAttribute("viewBox", "0 0 16 16");
+        crownSvg.setAttribute("width", "11");
+        crownSvg.setAttribute("height", "11");
+        crownSvg.setAttribute("aria-hidden", "true");
+        const crownPath = document.createElementNS(svgNS, "path");
+        crownPath.setAttribute("fill", "currentColor");
+        crownPath.setAttribute("d", "M2 12.5h12l-1-7-3 2.5L8 3.5 6 8 3 5.5l-1 7z");
+        crownSvg.appendChild(crownPath);
+        mainBadge.appendChild(crownSvg);
+
+        avWrap.append(av, mainBadge);
         const nameEl = el("span", "viewer-mixer-name", stream.label || `視角 ${idx + 1}`);
-        nameEl.title = stream.label || vid;
-
-        const mainBtn = el("button", "viewer-mixer-main-pin", "主");
-        mainBtn.type = "button";
-        mainBtn.title = "設為主聲道（降音時保持原音量）";
-        mainBtn.setAttribute("aria-label", `將 ${stream.label || vid} 設為主聲道`);
-        mainBtn.addEventListener("click", () => setDucking({ mainVideoId: vid }));
-
-        top.append(av, nameEl, mainBtn);
+        top.append(avWrap, nameEl);
 
         const faderWrap = el("div", "viewer-mixer-fader-wrap");
         const fader = document.createElement("input");
@@ -1082,17 +1107,14 @@
 
         btnRow.append(muteBtn, soloBtn);
         strip.append(top, faderWrap, readout, btnRow);
-        deckInner.appendChild(strip);
+        channelRack.appendChild(strip);
 
-        trackDomRefs.set(vid, { strip, fader, faderShell, pct, subPct, muteBtn, soloBtn, mainBtn });
+        trackDomRefs.set(vid, { strip, fader, faderShell, pct, subPct, muteBtn, soloBtn, headBtn: top, mainBadge });
       });
 
-      // Subtle Studio Bus Divider between Channel Strips and Master
-      const busDivider = el("div", "viewer-mixer-bus-divider");
-      busDivider.setAttribute("aria-hidden", "true");
-      deckInner.appendChild(busDivider);
+      deckInner.appendChild(channelRack);
 
-      // Dedicated Master Bus Strip
+      // Dedicated Master Bus Strip (sits right beside the unified channel rack)
       const masterStrip = el("div", "viewer-mixer-strip is-master");
       const masterTop = el("div", "viewer-mixer-strip-top");
       const masterBadge = el("span", "viewer-mixer-master-badge", "BUS");
