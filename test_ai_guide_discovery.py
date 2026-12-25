@@ -199,7 +199,11 @@ console.log("WORKER_AI_NEGOTIATION_OK");
         self.assertIn("WORKER_AI_NEGOTIATION_OK", result.stdout)
 
     def test_all_pages_have_llms_alternate_link_and_ai_help_assets(self):
-        pages = [ROOT / "site/index.html"] + sorted((ROOT / "site").glob("*/index.html"))
+        src = json.loads((ROOT / "data/ai_guide.v1.json").read_text(encoding="utf-8"))
+        excluded = set(src.get("excluded_subpage_dirs") or [])
+        pages = [ROOT / "site/index.html"] + [
+            p for p in sorted((ROOT / "site").glob("*/index.html")) if p.parent.name not in excluded
+        ]
         self.assertGreaterEqual(len(pages), 11)
         for p in pages:
             text = p.read_text(encoding="utf-8")

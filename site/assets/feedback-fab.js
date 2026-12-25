@@ -13,7 +13,7 @@
     }
     try {
       var cur = new URLSearchParams(window.location.search);
-      var vid = (cur.get("v") || cur.get("video") || "").trim();
+      var vid = (cur.get("v") || cur.get("video") || cur.get("stream") || cur.get("host") || "").trim();
       if (/^[A-Za-z0-9_-]{11}$/.test(vid)) {
         qs.set("v", vid);
       }

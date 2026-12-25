@@ -72,7 +72,7 @@ verify_candidate(){
 
   dirty="$(
     git status --porcelain --untracked-files=all |
-      grep -Ev '^.. daily-digest-static/data/daily-digest/(months/[0-9]{4}-[0-9]{2}\.json|[0-9]{4}-[0-9]{2}/[0-9]{4}-[0-9]{2}-[0-9]{2}-related-clips\.json)$' ||
+      grep -Ev '^.. daily-digest-static/data/daily-digest/(months/([a-z]{2}(-[A-Z]{2})?/)?[0-9]{4}-[0-9]{2}\.json|[0-9]{4}-[0-9]{2}/[0-9]{4}-[0-9]{2}-[0-9]{2}-related-clips\.json)$' ||
       true
   )"
   [ -z "$dirty" ]||fail "candidate checkout has non-Daily-Digest runtime drift"

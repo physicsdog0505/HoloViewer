@@ -1299,3 +1299,5 @@ html.home-preboot:not(.home-hydrated) #homeDynamic{visibility:hidden}
  text-overflow:ellipsis;
  white-space:nowrap
 }
+.watchalong-master-field{margin-top:14px}
+.source-choice-label{margin:0 0 8px;font-size:12px;font-weight:800;color:var(--muted,#5e5a54)}

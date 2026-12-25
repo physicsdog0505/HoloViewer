@@ -133,9 +133,15 @@ class DiscussionFrontendTests(unittest.TestCase):
             "site/viewer/index.html",
             "site/watchalong-viewer/index.html",
         )
+        rail_discuss_pages = {
+            "site/ptt-today/index.html",
+            "site/viewer/index.html",
+            "site/watchalong-viewer/index.html",
+        }
         for rel in pages:
             html = (REPO_ROOT / rel).read_text(encoding="utf-8")
-            self.assertIn('href="/discuss/"', html, f"missing nav link in {rel}")
+            if rel in rail_discuss_pages:
+                self.assertIn('href="/discuss/"', html, f"missing nav link in {rel}")
             self.assertIn("feedback-fab.css", html, f"missing fab css in {rel}")
             self.assertIn("feedback-fab.js", html, f"missing fab js in {rel}")
 

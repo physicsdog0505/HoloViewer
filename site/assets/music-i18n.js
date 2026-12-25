@@ -4,14 +4,6 @@
 (function (root) {
   "use strict";
 
-  // Apply persisted theme immediately (CSP-safe, zero inline script)
-  try {
-    const savedTheme = typeof localStorage !== "undefined" ? localStorage.getItem("holodocchi.music.theme") : null;
-    if (savedTheme === "dark" || savedTheme === "light") {
-      document.documentElement.dataset.theme = savedTheme;
-    }
-  } catch (_) {}
-
   function detectUiLang(langs) {
     if (!Array.isArray(langs) && typeof location !== "undefined" && location.search) {
       try {

@@ -24,13 +24,16 @@ CATALOG_INDEX_PATH = "data/subtitles/catalog.json"
 MONTH_INDEX_DIR = "data/subtitles/manifests/by-vod-month"
 MEMBER_CHATS_VIDEOS_DIR = "data/member-chats/videos"
 MEMBER_CHATS_INDEX_PATH = "data/member-chats/index.json"
+MEMBER_CHATS_FEED_PATH = "data/member-chats/feed.v1.json"
 CHAPTERS_VIDEOS_DIR = "data/chapters/videos"
 CHAPTERS_INDEX_PATH = "data/chapters/index.json"
-DEFAULT_CATALOG_MANIFEST = "youtube/v1/manifest.json"
-CATALOG_METADATA_FIELDS = (
+CHAPTERS_SEARCH_INDEX_PATH = "data/chapters/search-index.v1.json"
+SEARCH_TAG_KEYS = ("games", "category", "participants", "events", "keywords")
+CATALOG_ROW_FIELDS = (
     "channel_id",
     "channel_name",
     "channel_title",
+    "group",
     "title",
     "actual_start",
     "actual_end",
@@ -39,8 +42,8 @@ CATALOG_METADATA_FIELDS = (
     "duration",
     "is_live",
     "availability",
-    "group",
 )
+DEFAULT_CATALOG_MANIFEST = "youtube/v1/manifest.json"
 
 
 class VodSubtitlePublishError(ValueError):
@@ -144,7 +147,67 @@ def _validate_member_chats_asset(asset: object, *, expected_video_id: str | None
     return asset
 
 
-def _validate_member_chats_candidate(candidate_root: Path) -> int:
+def _member_chats_feed_payload(
+    mc_assets: list[dict[str, object]],
+    receipts: dict[str, dict[str, object]],
+    records: dict[str, tuple[str, dict[str, object]]],
+) -> dict[str, object]:
+    videos: list[dict[str, object]] = []
+    total_messages = 0
+    for asset in mc_assets:
+        video_id = str(asset["video_id"])
+        found = records.get(video_id)
+        month = found[0] if found is not None else ""
+        row = found[1] if found is not None else {}
+        hcid = str(asset.get("channel_id") or row.get("channel_id") or "")
+        hc = str(row.get("channel_name") or row.get("channel_title") or "")
+        raw_date = str(row.get("actual_start") or row.get("published_at") or "")
+        date_str = raw_date[:10] if len(raw_date) >= 10 else month
+        title = str(row.get("title") or "")
+
+        guest_rows: list[tuple[int, int, list[object]]] = []
+        for idx, msg in enumerate(asset["messages"]):
+            if bool(msg.get("is_owner")):
+                continue
+            author_cid = str(msg.get("author_channel_id") or "")
+            if hcid and author_cid == hcid:
+                continue
+            offset_sec = int(msg["offset_ms"]) // 1000
+            author_name = str(msg.get("author_name") or "")
+            zh_tw = str(msg.get("zh_tw") or "")
+            orig = str(msg.get("original_text") or "")
+            guest_rows.append((offset_sec, idx, [offset_sec, author_cid, author_name, zh_tw, orig]))
+
+        if not guest_rows:
+            continue
+        guest_rows.sort(key=lambda item: (item[0], item[1]))
+        m_list = [item[2] for item in guest_rows]
+        total_messages += len(m_list)
+        videos.append({
+            "v": video_id,
+            "d": date_str,
+            "hcid": hcid,
+            "hc": hc,
+            "t": title,
+            "m": m_list,
+        })
+
+    videos.sort(key=lambda item: (str(item["d"]), str(item["v"])), reverse=True)
+    generated_at = max((str(r.get("staged_at") or "") for r in receipts.values()), default="1970-01-01T00:00:00Z") or "1970-01-01T00:00:00Z"
+    return {
+        "schema_version": 1,
+        "generated_at": generated_at,
+        "video_count": len(videos),
+        "message_count": total_messages,
+        "videos": videos,
+    }
+
+
+def _validate_member_chats_candidate(
+    candidate_root: Path,
+    receipts: dict[str, dict[str, object]],
+    records: dict[str, tuple[str, dict[str, object]]],
+) -> int:
     mc_root = candidate_root / "data/member-chats"
     if not mc_root.exists():
         return 0
@@ -152,10 +215,12 @@ def _validate_member_chats_candidate(candidate_root: Path) -> int:
     if not videos_dir.is_dir():
         raise VodSubtitlePublishError("member-chats videos directory missing")
     expected_rows: list[dict[str, object]] = []
+    mc_assets: list[dict[str, object]] = []
     for path in sorted(videos_dir.glob("*.json")):
         _raw, value = _read_json(path)
         asset = _validate_member_chats_asset(value, expected_video_id=path.stem)
         expected_rows.append({"video_id": str(asset["video_id"]), "message_count": asset["message_count"]})
+        mc_assets.append(asset)
     _idx_raw, idx_value = _read_json(candidate_root / MEMBER_CHATS_INDEX_PATH)
     expected_index = {
         "schema_version": INDEX_SCHEMA_VERSION,
@@ -164,6 +229,10 @@ def _validate_member_chats_candidate(candidate_root: Path) -> int:
     }
     if idx_value != expected_index:
         raise VodSubtitlePublishError("member-chats index contract mismatch")
+    _feed_raw, feed_value = _read_json(candidate_root / MEMBER_CHATS_FEED_PATH)
+    expected_feed = _member_chats_feed_payload(mc_assets, receipts, records)
+    if feed_value != expected_feed:
+        raise VodSubtitlePublishError("member-chats feed contract mismatch")
     return len(expected_rows)
 
 
@@ -186,6 +255,15 @@ def _validate_chapters_asset(asset: object, *, expected_video_id: str | None = N
         for lang, text in overview_i18n.items():
             if not isinstance(lang, str) or not lang.strip() or not isinstance(text, str):
                 raise VodSubtitlePublishError("invalid chapters overview_i18n entry")
+    search_tags = asset.get("search_tags")
+    if search_tags is not None:
+        if not isinstance(search_tags, dict):
+            raise VodSubtitlePublishError("invalid chapters search_tags")
+        for tag_key in SEARCH_TAG_KEYS:
+            vals = search_tags.get(tag_key)
+            if vals is not None:
+                if not isinstance(vals, list) or not all(isinstance(x, str) and x.strip() for x in vals):
+                    raise VodSubtitlePublishError(f"invalid chapters search_tags.{tag_key}")
     count = asset.get("chapter_count")
     chapters = asset.get("chapters")
     if type(count) is not int or count < 1 or not isinstance(chapters, list) or len(chapters) != count:
@@ -228,7 +306,75 @@ def _validate_chapters_asset(asset: object, *, expected_video_id: str | None = N
     return asset
 
 
-def _validate_chapters_candidate(candidate_root: Path, receipts: dict[str, dict[str, object]]) -> int:
+def _flatten_search_tags(search_tags: object) -> list[str]:
+    if not isinstance(search_tags, dict):
+        return []
+    out: list[str] = []
+    seen: set[str] = set()
+    for key in SEARCH_TAG_KEYS:
+        vals = search_tags.get(key)
+        if not isinstance(vals, list):
+            continue
+        for item in vals:
+            s = str(item).strip()
+            if not s:
+                continue
+            cf = s.casefold()
+            if cf in seen:
+                continue
+            seen.add(cf)
+            out.append(s)
+    return out
+
+
+def _chapters_search_index_payload(
+    chapter_assets: list[dict[str, object]],
+    receipts: dict[str, dict[str, object]],
+    records: dict[str, tuple[str, dict[str, object]]],
+) -> dict[str, object]:
+    videos: list[dict[str, object]] = []
+    total_chapters = 0
+    for asset in chapter_assets:
+        video_id = str(asset["video_id"])
+        found = records.get(video_id)
+        month = found[0] if found is not None else ""
+        row = found[1] if found is not None else {}
+        raw_date = str(row.get("actual_start") or row.get("published_at") or "")
+        date_str = raw_date[:10] if len(raw_date) >= 10 else month
+        cid = str(row.get("channel_id") or "")
+        cname = str(row.get("channel_name") or row.get("channel_title") or "")
+        title = str(row.get("title") or "")
+        tags = _flatten_search_tags(asset.get("search_tags"))
+        ch_list = [
+            [int(ch["start_ms"]) // 1000, str(ch["title"]), str(ch["summary"])]
+            for ch in asset["chapters"]
+        ]
+        total_chapters += len(ch_list)
+        videos.append({
+            "v": video_id,
+            "d": date_str,
+            "cid": cid,
+            "c": cname,
+            "t": title,
+            "tags": tags,
+            "ch": ch_list,
+        })
+    videos.sort(key=lambda item: (str(item["d"]), str(item["v"])), reverse=True)
+    generated_at = max((str(r.get("staged_at") or "") for r in receipts.values()), default="1970-01-01T00:00:00Z") or "1970-01-01T00:00:00Z"
+    return {
+        "schema_version": 1,
+        "generated_at": generated_at,
+        "video_count": len(videos),
+        "chapter_count": total_chapters,
+        "videos": videos,
+    }
+
+
+def _validate_chapters_candidate(
+    candidate_root: Path,
+    receipts: dict[str, dict[str, object]],
+    records: dict[str, tuple[str, dict[str, object]]],
+) -> int:
     ch_root = candidate_root / "data/chapters"
     if not ch_root.exists():
         return 0
@@ -236,6 +382,7 @@ def _validate_chapters_candidate(candidate_root: Path, receipts: dict[str, dict[
     if not videos_dir.is_dir():
         raise VodSubtitlePublishError("chapters videos directory missing")
     expected_rows: list[dict[str, object]] = []
+    chapter_assets: list[dict[str, object]] = []
     for path in sorted(videos_dir.glob("*.json")):
         _raw, value = _read_json(path)
         asset = _validate_chapters_asset(value, expected_video_id=path.stem)
@@ -243,6 +390,7 @@ def _validate_chapters_candidate(candidate_root: Path, receipts: dict[str, dict[
         if video_id not in receipts:
             raise VodSubtitlePublishError(f"chapters video_id has no published subtitle: {video_id}")
         expected_rows.append({"video_id": video_id, "chapter_count": asset["chapter_count"]})
+        chapter_assets.append(asset)
     _idx_raw, idx_value = _read_json(candidate_root / CHAPTERS_INDEX_PATH)
     expected_index = {
         "schema_version": INDEX_SCHEMA_VERSION,
@@ -251,6 +399,10 @@ def _validate_chapters_candidate(candidate_root: Path, receipts: dict[str, dict[
     }
     if idx_value != expected_index:
         raise VodSubtitlePublishError("chapters index contract mismatch")
+    _sidx_raw, sidx_value = _read_json(candidate_root / CHAPTERS_SEARCH_INDEX_PATH)
+    expected_search_index = _chapters_search_index_payload(chapter_assets, receipts, records)
+    if sidx_value != expected_search_index:
+        raise VodSubtitlePublishError("chapters search index contract mismatch")
     return len(expected_rows)
 
 
@@ -342,7 +494,7 @@ def _safe_catalog_path(root: Path, raw_path: str) -> Path:
     return root / relative
 
 
-def catalog_video_entries(catalog_root: str | Path, manifest_path: str = DEFAULT_CATALOG_MANIFEST) -> dict[str, tuple[str, dict[str, object]]]:
+def catalog_video_records(catalog_root: str | Path, manifest_path: str = DEFAULT_CATALOG_MANIFEST) -> dict[str, tuple[str, dict[str, object]]]:
     root = Path(catalog_root)
     manifest_file = _safe_catalog_path(root, "/" + manifest_path.lstrip("/"))
     _raw, value = _read_json(manifest_file)
@@ -378,7 +530,7 @@ def catalog_video_entries(catalog_root: str | Path, manifest_path: str = DEFAULT
 
 
 def catalog_video_months(catalog_root: str | Path, manifest_path: str = DEFAULT_CATALOG_MANIFEST) -> dict[str, str]:
-    return {video_id: month for video_id, (month, _row) in catalog_video_entries(catalog_root, manifest_path).items()}
+    return {video_id: month for video_id, (month, _row) in catalog_video_records(catalog_root, manifest_path).items()}
 
 
 def _tree_digest(root: Path) -> str:
@@ -393,29 +545,29 @@ def _index_entry(receipt: dict[str, object]) -> dict[str, object]:
     return {"video_id": receipt["video_id"], "staged_at": receipt["staged_at"]}
 
 
-def _catalog_entry(receipt: dict[str, object], month: str, raw_row: dict[str, object]) -> dict[str, object]:
+def _catalog_entry(receipt: dict[str, object], month: str, row: dict[str, object]) -> dict[str, object]:
     entry: dict[str, object] = {
         "video_id": receipt["video_id"],
         "staged_at": receipt["staged_at"],
         "month": month,
     }
-    for key in CATALOG_METADATA_FIELDS:
-        if key in raw_row and raw_row[key] not in (None, ""):
-            entry[key] = raw_row[key]
+    for key in CATALOG_ROW_FIELDS:
+        if key in row and row[key] is not None:
+            entry[key] = row[key]
     return entry
 
 
 def _catalog_entries_payload(
     receipts: dict[str, dict[str, object]],
-    entries: dict[str, tuple[str, dict[str, object]]],
+    records: dict[str, tuple[str, dict[str, object]]],
 ) -> dict[str, object]:
     rows: list[dict[str, object]] = []
     for video_id in sorted(receipts):
-        found = entries.get(video_id)
+        found = records.get(video_id)
         if found is None:
-            raise VodSubtitlePublishError(f"VOD catalog month lookup failed: {video_id}")
-        month, raw_row = found
-        rows.append(_catalog_entry(receipts[video_id], month, raw_row))
+            continue
+        month, row = found
+        rows.append(_catalog_entry(receipts[video_id], month, row))
     rows.sort(
         key=lambda item: (
             str(item.get("actual_start") or item.get("scheduled_start") or item.get("published_at") or ""),
@@ -433,7 +585,7 @@ def _catalog_entries_payload(
 def _validate_indexes(
     candidate_root: Path,
     receipts: dict[str, dict[str, object]],
-    entries: dict[str, tuple[str, dict[str, object]]],
+    records: dict[str, tuple[str, dict[str, object]]],
 ) -> None:
     _raw, global_value = _read_json(candidate_root / GLOBAL_INDEX_PATH)
     if not isinstance(global_value, dict) or set(global_value) != {"schema_version", "video_count", "videos"}:
@@ -444,19 +596,17 @@ def _validate_indexes(
     if global_value["videos"] != expected_global:
         raise VodSubtitlePublishError("global index is not derived from receipts")
 
-    _catalog_raw, catalog_value = _read_json(candidate_root / CATALOG_INDEX_PATH)
-    expected_catalog = _catalog_entries_payload(receipts, entries)
-    if not isinstance(catalog_value, dict) or set(catalog_value) != {"schema_version", "video_count", "videos"}:
-        raise VodSubtitlePublishError("subtitle catalog index contract mismatch")
+    _cat_raw, catalog_value = _read_json(candidate_root / CATALOG_INDEX_PATH)
+    expected_catalog = _catalog_entries_payload(receipts, records)
     if catalog_value != expected_catalog:
-        raise VodSubtitlePublishError("subtitle catalog index content mismatch")
+        raise VodSubtitlePublishError("catalog index content mismatch")
 
     grouped: dict[str, list[dict[str, object]]] = {}
     for video_id in sorted(receipts):
-        found = entries.get(video_id)
+        found = records.get(video_id)
         if found is None:
-            raise VodSubtitlePublishError(f"VOD catalog month lookup failed: {video_id}")
-        month, _row = found
+            continue
+        month = found[0]
         grouped.setdefault(month, []).append(_index_entry(receipts[video_id]))
     month_dir = candidate_root / MONTH_INDEX_DIR
     actual = sorted(p.name for p in month_dir.glob("*.json")) if month_dir.exists() else []
@@ -474,7 +624,7 @@ def _validate_indexes(
 def validate_candidate(candidate_root: str | Path, receipts_root: str | Path, catalog_root: str | Path, *, catalog_manifest: str = DEFAULT_CATALOG_MANIFEST) -> dict[str, object]:
     root = Path(candidate_root)
     receipts = load_receipts(receipts_root)
-    entries = catalog_video_entries(catalog_root, catalog_manifest)
+    records = catalog_video_records(catalog_root, catalog_manifest)
     if any((root / "data/subtitles/manifests").glob("[0-9][0-9][0-9][0-9]-[0-9][0-9].json")):
         raise VodSubtitlePublishError("old manifests/<YYYY-MM>.json contract is forbidden")
     if (root / "data/subtitles/receipts").exists() or (root / "data/watchalong").exists():
@@ -492,11 +642,15 @@ def validate_candidate(candidate_root: str | Path, receipts_root: str | Path, ca
     expected_assets = [f"{video_id}.json" for video_id in sorted(receipts)]
     if actual_assets != expected_assets:
         raise VodSubtitlePublishError("candidate video asset set does not match receipts")
-    _validate_indexes(root, receipts, entries)
-    member_chats_count = _validate_member_chats_candidate(root)
-    chapters_count = _validate_chapters_candidate(root, receipts)
+    _validate_indexes(root, receipts, records)
+    member_chats_count = _validate_member_chats_candidate(root, receipts, records)
+    chapters_count = _validate_chapters_candidate(root, receipts, records)
+    pending = sorted(video_id for video_id in receipts if video_id not in records)
     return {
         "video_count": len(receipts),
+        "catalog_mapped_video_count": len(receipts) - len(pending),
+        "pending_catalog_mapping_count": len(pending),
+        "pending_catalog_mapping_video_ids": pending,
         "member_chats_video_count": member_chats_count,
         "chapters_video_count": chapters_count,
         "tree_sha256": _tree_digest(root),
@@ -505,10 +659,7 @@ def validate_candidate(candidate_root: str | Path, receipts_root: str | Path, ca
 
 def build_candidate(asset_root: str | Path, receipts_root: str | Path, catalog_root: str | Path, candidate_root: str | Path, *, catalog_manifest: str = DEFAULT_CATALOG_MANIFEST) -> dict[str, object]:
     receipts = load_receipts(receipts_root)
-    entries = catalog_video_entries(catalog_root, catalog_manifest)
-    for video_id in receipts:
-        if video_id not in entries:
-            raise VodSubtitlePublishError(f"VOD catalog month lookup failed: {video_id}")
+    records = catalog_video_records(catalog_root, catalog_manifest)
 
     destination = Path(candidate_root)
     destination.parent.mkdir(parents=True, exist_ok=True)
@@ -538,12 +689,15 @@ def build_candidate(asset_root: str | Path, receipts_root: str | Path, catalog_r
         (temp / GLOBAL_INDEX_PATH).parent.mkdir(parents=True, exist_ok=True)
         (temp / GLOBAL_INDEX_PATH).write_bytes(_canonical_json(global_index))
 
-        catalog_index = _catalog_entries_payload(receipts, entries)
+        catalog_index = _catalog_entries_payload(receipts, records)
         (temp / CATALOG_INDEX_PATH).write_bytes(_canonical_json(catalog_index))
 
         grouped: dict[str, list[dict[str, object]]] = {}
         for video_id in sorted(receipts):
-            month, _row = entries[video_id]
+            found = records.get(video_id)
+            if found is None:
+                continue
+            month = found[0]
             grouped.setdefault(month, []).append(_index_entry(receipts[video_id]))
         month_dir = temp / MONTH_INDEX_DIR
         month_dir.mkdir(parents=True, exist_ok=True)
@@ -558,17 +712,21 @@ def build_candidate(asset_root: str | Path, receipts_root: str | Path, catalog_r
                 mc_dest = temp / MEMBER_CHATS_VIDEOS_DIR
                 mc_dest.mkdir(parents=True, exist_ok=True)
                 mc_rows: list[dict[str, object]] = []
+                mc_assets: list[dict[str, object]] = []
                 for mc_path in mc_files:
                     mc_raw, mc_value = _read_json(mc_path)
                     mc_asset = _validate_member_chats_asset(mc_value, expected_video_id=mc_path.stem)
                     (mc_dest / mc_path.name).write_bytes(mc_raw)
                     mc_rows.append({"video_id": str(mc_asset["video_id"]), "message_count": mc_asset["message_count"]})
+                    mc_assets.append(mc_asset)
                 mc_index = {
                     "schema_version": INDEX_SCHEMA_VERSION,
                     "video_count": len(mc_rows),
                     "videos": mc_rows,
                 }
                 (temp / MEMBER_CHATS_INDEX_PATH).write_bytes(_canonical_json(mc_index))
+                mc_feed = _member_chats_feed_payload(mc_assets, receipts, records)
+                (temp / MEMBER_CHATS_FEED_PATH).write_bytes(_canonical_json(mc_feed))
 
         staged_ch_dir = Path(asset_root) / CHAPTERS_VIDEOS_DIR
         if staged_ch_dir.is_dir():
@@ -577,17 +735,21 @@ def build_candidate(asset_root: str | Path, receipts_root: str | Path, catalog_r
                 ch_dest = temp / CHAPTERS_VIDEOS_DIR
                 ch_dest.mkdir(parents=True, exist_ok=True)
                 ch_rows: list[dict[str, object]] = []
+                ch_assets: list[dict[str, object]] = []
                 for ch_path in ch_files:
                     ch_raw, ch_value = _read_json(ch_path)
                     ch_asset = _validate_chapters_asset(ch_value, expected_video_id=ch_path.stem)
                     (ch_dest / ch_path.name).write_bytes(ch_raw)
                     ch_rows.append({"video_id": str(ch_asset["video_id"]), "chapter_count": ch_asset["chapter_count"]})
+                    ch_assets.append(ch_asset)
                 ch_index = {
                     "schema_version": INDEX_SCHEMA_VERSION,
                     "video_count": len(ch_rows),
                     "videos": ch_rows,
                 }
                 (temp / CHAPTERS_INDEX_PATH).write_bytes(_canonical_json(ch_index))
+                ch_search_index = _chapters_search_index_payload(ch_assets, receipts, records)
+                (temp / CHAPTERS_SEARCH_INDEX_PATH).write_bytes(_canonical_json(ch_search_index))
 
         checked = validate_candidate(temp, receipts_root, catalog_root, catalog_manifest=catalog_manifest)
         if destination.exists() and _tree_digest(destination) == checked["tree_sha256"]:

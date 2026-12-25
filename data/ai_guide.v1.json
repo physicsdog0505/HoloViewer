@@ -4,7 +4,7 @@
     "name": "HoloDocchi",
     "url": "https://holodocchi.com",
     "llms_full_url": "https://holodocchi.com/llms-full.txt",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-25",
     "tagline": "HoloDocchi（https://holodocchi.com）是一個非官方 Hololive 粉絲專案，提供免費、免登入的直播發現、歷史直播檢索、多視角自訂觀看、同時視聽（Watchalong）、歌回純聽歌（HoloDocchi Music）、PTT 專串同步閱讀、繁體中文 AI 字幕、Docchi News 日報、成員典藏館（Oshi Archive）與日文學習功能。",
     "jsonld_description": "非官方 Hololive 粉絲專案：免費、免登入提供今日與歷史直播、24 格多視角自訂觀看、同時視聽（Watchalong）、HoloDocchi Music 歌回純聽歌、PTT 專串同步、繁體中文 AI 字幕、Docchi News 日報、成員典藏館（Oshi Archive）與日文學習功能。",
     "nature": "非官方 Hololive 粉絲專案（免費、免註冊／免登入即可使用所有公開功能）",
@@ -48,7 +48,7 @@
       "summary": "支援歌名、原唱與成員別名查詢，直接回傳可從開唱秒數自動跳雜談播放的 /m/{videoId}/{startSeconds} 連結，0 D1 查詢、邊緣快取 10 分鐘。"
     }
   ],
-  "excluded_subpage_dirs": [],
+  "excluded_subpage_dirs": ["roboco"],
   "features": [
     {
       "id": "home",
@@ -149,24 +149,27 @@
     },
     {
       "id": "music",
-      "title": "HoloDocchi Music 歌回專區",
+      "title": "HoloDocchi Music 歌回專區與同步電台",
       "route": "/m",
       "subpage_dirs": ["m"],
-      "llms_label": "HoloDocchi Music 歌回專區",
-      "llms_summary": "搜尋 Hololive 歌枠與 3D Live 曲目，點擊即播並自動跳過雜談連續聽歌，支援單曲與歌單直連分享。",
-      "jsonld_summary": "HoloDocchi Music 歌回專區（/m）：歌枠與 3D Live 曲目檢索、自動跳過雜談純聽歌連播、單曲（/m/{videoId}/{sec}）與歌單直連分享",
-      "overview": "專為 Hololive 歌枠與 3D Live 設計的曲目檢索與純聽歌播放器。",
+      "llms_label": "HoloDocchi Music 歌回專區與同步電台",
+      "llms_summary": "搜尋 Hololive 歌枠與 3D Live 曲目，自動跳過雜談連續聽歌，支援自訂歌單、Sync Radio 多人同步電台與單曲直連分享。",
+      "jsonld_summary": "HoloDocchi Music 歌回專區（/m）：歌枠與 3D Live 曲目檢索、自動跳過雜談純聽歌連播、自訂歌單（/m/pl/{id}）、Sync Radio 同步電台（/m/radio/{id}）與單曲直連分享",
+      "overview": "專為 Hololive 歌枠與 3D Live 設計的曲目檢索、純聽歌播放器、自訂歌單與多人同步電台（Sync Radio）。",
       "operations": [
         "雜談自動跳過（雑談スキップ）：點擊任一歌曲直接跳到開唱秒數播放，並自動跳過中間雜談片段，連續播放整場或歌單中的歌曲。",
         "多維度檢索與篩選：支援搜尋歌名、原唱歌手、成員名稱（支援多語別名），支援成員群組、複數成員條件（交集／聯集）、直播類型篩選、排序方式與「近期聆聽」紀錄。",
+        "自訂歌單與 Sync Radio 同步電台：支援建立與分享個人歌單（含批次匯入整場歌回、拖曳排序與切點微調），或進入 Sync Radio（/m/?tab=radio）收聽 24H 馬拉松與即時聊天室同步聽歌。",
         "播放介面：支援專注聽歌畫面、本場完整歌單展開／收合、雜談章節跳轉、相關剪片瀏覽、深色模式切換與一鍵分享到 X。"
       ],
       "url_templates": [
         "單曲直連（從開唱秒數播放）：https://holodocchi.com/m/{videoId}/{startSeconds}",
         "整場歌回直連：https://holodocchi.com/m/{videoId}",
-        "成員／關鍵字篩選歌單分享：https://holodocchi.com/m/?member={成員}&q={關鍵字}"
+        "成員／關鍵字篩選歌單分享：https://holodocchi.com/m/?member={成員}&q={關鍵字}",
+        "自訂歌單分享：https://holodocchi.com/m/pl/{playlistId}",
+        "Sync Radio 電台房間直連：https://holodocchi.com/m/radio/{roomId}"
       ],
-      "noscript_summary": "檢索 Hololive 歌枠與 3D Live 曲目，點擊歌曲即跳開唱秒數播放並自動跳過雜談連續聽歌。支援搜歌、搜人（多語別名、群組、複數成員條件）、直播類型篩選、排序、近期聆聽、雜談章節、相關剪片、專注聽歌畫面與深色模式。直連網址：單曲 /m/{videoId}/{startSeconds}、整場 /m/{videoId}、篩選歌單 /m/?member=...&q=...。"
+      "noscript_summary": "檢索 Hololive 歌枠與 3D Live 曲目，點擊歌曲即跳開唱秒數播放並自動跳過雜談連續聽歌；支援自訂歌單（/m/pl/{id}）與 Sync Radio 同步電台（/m/?tab=radio、/m/radio/{id}）。直連網址：單曲 /m/{videoId}/{startSeconds}、整場 /m/{videoId}、篩選歌單 /m/?member=...&q=...。"
     },
     {
       "id": "daily",
@@ -187,18 +190,35 @@
       "id": "oshi",
       "title": "推し專區 / Oshi Archive",
       "route": "/oshi/",
-      "extra_routes": ["/ayame/"],
-      "subpage_dirs": ["oshi", "ayame"],
+      "extra_routes": ["/ayame/", "/robocosan/"],
+      "subpage_dirs": ["oshi", "ayame", "robocosan"],
       "llms_label": "推し專區 / Oshi Archive",
-      "llms_summary": "成員專屬典藏館，現已開放「百鬼組集散地（百鬼あやめ）」（/ayame/），ロボ子さん籌備中。",
-      "jsonld_summary": "推し專區 Oshi Archive（/oshi/、/ayame/）：成員專屬典藏館，已開放百鬼組集散地",
-      "overview": "為特定 Hololive 成員打造的長期主題典藏館，將跨年度內容一次整理完畢。",
+      "llms_summary": "成員專屬典藏館，現已完整開放百鬼あやめ「百鬼組集散地」（/ayame/）與ロボ子さん「電池君充電站」（/robocosan/）。",
+      "jsonld_summary": "推し專區 Oshi Archive（/oshi/、/ayame/、/robocosan/）：成員專屬典藏館，已開放百鬼組集散地與ロボ子さん電池君充電站",
+      "overview": "為特定 Hololive 成員打造的長期主題典藏館，將跨年度繁中字幕直播、歌回、遊戲追劇櫃與成員互動紀錄一次整理完畢。",
       "operations": [
-        "百鬼あやめ（百鬼組集散地：https://holodocchi.com/ayame/）：整理 2018–2026 繁中字幕直播、原創＆翻唱 MV、可檢索歌回曲目、遊戲追劇櫃、非直播短片、官方連結與近期活動。",
-        "ロボ子さん：籌備中（Coming Soon）。",
-        "支援專區分類切換、關鍵字搜尋與統計快捷導覽。"
+        "百鬼あやめ（百鬼組集散地：https://holodocchi.com/ayame/）：整理 2018–2026 繁中字幕直播、原創＆翻唱 MV、可檢索歌回曲目、遊戲追劇櫃、非直播短片、語音包翻譯對照與成員串門子留言。",
+        "ロボ子さん（電池君充電站：https://holodocchi.com/robocosan/）：整理 2018–2026 超過 1,600 場繁中字幕直播、175 款遊戲追劇櫃、原創＆翻唱 MV、歌回曲目、成員串門子留言與官方主帳／小帳連結。",
+        "支援中／日／英三語介面切換、專區分類導覽、關鍵字搜尋與隨機電力／能量補給推薦。"
       ],
-      "noscript_summary": "成員專屬典藏館，已完整開放百鬼あやめ「百鬼組集散地」（/ayame/），整理 2018–2026 繁中字幕直播、原創＆翻唱 MV、可檢索歌回曲目、遊戲追劇櫃與非直播短片；ロボ子さん籌備中。"
+      "noscript_summary": "成員專屬典藏館，已完整開放百鬼あやめ「百鬼組集散地」（/ayame/）與ロボ子さん「電池君充電站」（/robocosan/），整理 2018–2026 繁中字幕直播、原創＆翻唱 MV、可檢索歌回曲目、遊戲追劇櫃、非直播短片與成員串門子留言。"
+    },
+    {
+      "id": "me",
+      "title": "我的觀看儀表板與收藏",
+      "route": "/me/",
+      "extra_routes": ["/privacy/"],
+      "subpage_dirs": ["me", "privacy"],
+      "llms_label": "我的觀看儀表板（/me/）",
+      "llms_summary": "查看個人觀看時數趨勢、68 成員探索星圖、直播與歌回觀看紀錄，登入後支援跨裝置同步與收藏影片中文字幕許願通知。",
+      "jsonld_summary": "我的觀看儀表板（/me/、/privacy/）：支援訪客本機統計與 Google／Discord 登入跨裝置同步、68 成員探索星圖、時數趨勢與收藏影片字幕通知",
+      "overview": "提供個人化的觀看時數統計、68 位成員探索星圖、歷史觀看紀錄與收藏影片管理；免登入即可在瀏覽器本機體驗，登入後可跨裝置同步。",
+      "operations": [
+        "觀看統計與星圖（/me/）：查看總觀看時數、自適應時間粒度趨勢圖、最常觀看成員排行與 68 人探索星圖，支援分開檢視播放器（/viewer/）與歌回專區（/m/）紀錄。",
+        "收藏影片與字幕通知：使用 Google 或 Discord 登入後可收藏單場或多視角組合，尚未有中文字幕的收藏 VOD 會自動排入優先翻譯佇列並於完成時顯示通知徽章。",
+        "隱私控制與政策（/privacy/）：可隨時在 /me/ 暫停紀錄、一鍵清空站內觀看資料或查閱中英雙語隱私權說明。"
+      ],
+      "noscript_summary": "查看個人觀看時數趨勢、最常看成員排行與 68 人探索星圖，支援訪客本機模式與 Google／Discord 登入跨裝置同步、收藏影片字幕優先翻譯通知，並於 /privacy/ 提供完整隱私權與資料刪除控制說明。"
     },
     {
       "id": "ptt_today",
@@ -244,7 +264,7 @@
       "jsonld_summary": "討論／問題回報（/discuss/）：免登入回報問題、功能建議與查看站方更新紀錄",
       "overview": "提供使用者回報問題、許願功能、交流使用心得與查看站方更新紀錄（Changelog）。",
       "operations": [
-        "可從左側導覽列進入 /discuss/，或在全站各頁點擊右下角回饋按鈕快速前往。",
+        "可在全站各頁點擊右下角回饋按鈕快速前往 /discuss/（部分子頁左側導覽列亦設有入口）。",
         "支援切換「討論」與「站方更新」分頁；輸入暱稱與內容即可留言，不需註冊帳號。"
       ],
       "noscript_summary": "免登入即可輸入暱稱發表問題回報或功能建議，並可查看站方更新紀錄（Changelog）；全站各頁右下角亦設有快速回饋按鈕。"

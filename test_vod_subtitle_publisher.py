@@ -7,7 +7,6 @@ import tempfile
 import unittest
 
 from vod_subtitle_publisher import (
-    CATALOG_INDEX_PATH,
     CHAPTERS_INDEX_PATH,
     CHAPTERS_VIDEOS_DIR,
     GLOBAL_INDEX_PATH,
@@ -198,11 +197,51 @@ class VodSubtitlePublisherTests(unittest.TestCase):
         with self.assertRaisesRegex(VodSubtitlePublishError, "receipt contract"):
             build_candidate(self.assets, self.receipts, self.catalog, self.candidate)
 
-    def test_catalog_month_lookup_failure_fails_closed_without_candidate(self):
-        self._stage("DDDDDDDDDDD", "unknown")
-        with self.assertRaisesRegex(VodSubtitlePublishError, "catalog month lookup failed"):
-            build_candidate(self.assets, self.receipts, self.catalog, self.candidate)
-        self.assertFalse(self.candidate.exists())
+    def test_missing_catalog_mapping_publishes_asset_without_month_projection(self):
+        video_id = "DDDDDDDDDDD"
+        self._stage(video_id, "unknown")
+        result = build_candidate(self.assets, self.receipts, self.catalog, self.candidate)
+
+        self.assertTrue(self.candidate.exists())
+        self.assertTrue(
+            (self.candidate / f"data/subtitles/videos/{video_id}.json").is_file()
+        )
+        global_index = json.loads((self.candidate / GLOBAL_INDEX_PATH).read_text())
+        self.assertEqual(
+            [row["video_id"] for row in global_index["videos"]],
+            [video_id],
+        )
+        self.assertEqual(list((self.candidate / MONTH_INDEX_DIR).glob("*.json")), [])
+        self.assertEqual(result["video_count"], 1)
+        self.assertEqual(result["catalog_mapped_video_count"], 0)
+        self.assertEqual(result["pending_catalog_mapping_count"], 1)
+        self.assertEqual(result["pending_catalog_mapping_video_ids"], [video_id])
+        checked = validate_candidate(self.candidate, self.receipts, self.catalog)
+        self.assertEqual(checked["pending_catalog_mapping_video_ids"], [video_id])
+
+    def test_mapped_and_unmapped_receipts_publish_together(self):
+        mapped = "VzgiaEu59Uk"
+        unmapped = "DDDDDDDDDDD"
+        self._stage(mapped, "mapped")
+        self._stage(unmapped, "unmapped")
+
+        result = build_candidate(self.assets, self.receipts, self.catalog, self.candidate)
+
+        global_index = json.loads((self.candidate / GLOBAL_INDEX_PATH).read_text())
+        self.assertEqual(
+            [row["video_id"] for row in global_index["videos"]],
+            [unmapped, mapped],
+        )
+        month_index = json.loads(
+            (self.candidate / MONTH_INDEX_DIR / "2024-06.json").read_text()
+        )
+        self.assertEqual(
+            [row["video_id"] for row in month_index["videos"]],
+            [mapped],
+        )
+        self.assertEqual(result["video_count"], 2)
+        self.assertEqual(result["catalog_mapped_video_count"], 1)
+        self.assertEqual(result["pending_catalog_mapping_video_ids"], [unmapped])
 
     def test_rebuild_from_receipts_is_reproducible(self):
         self._stage("VzgiaEu59Uk", "one")
@@ -248,55 +287,47 @@ class VodSubtitlePublisherTests(unittest.TestCase):
         with self.assertRaisesRegex(VodSubtitlePublishError, "asset set"):
             validate_candidate(self.candidate, self.receipts, self.catalog)
 
-    def test_subtitle_catalog_index_emits_sorted_lightweight_metadata(self):
-        self._write_catalog({
-            "2024-06": ["VzgiaEu59Uk"],
-            "2026-10": ["5cDfZaII0_0"],
-        })
-        older = self.catalog / "youtube/v1/months/2024-06.json"
-        older.write_bytes(canonical({
-            "schema_version": 1,
-            "month": "2024-06",
-            "videos": [{
-                "video_id": "VzgiaEu59Uk",
-                "channel_id": "UC7fk0CB07ly8oSl0aqKkqFg",
-                "title": "Old Ayame Stream",
-                "actual_start": "2024-06-10T12:00:00Z",
-                "actual_end": "2024-06-10T13:30:00Z",
-                "is_live": 1,
-                "availability": "public",
-                "ignored_blob": "should-not-leak",
-            }],
-        }))
-        newer = self.catalog / "youtube/v1/months/2026-10.json"
-        newer.write_bytes(canonical({
-            "schema_version": 1,
-            "month": "2026-10",
-            "videos": [{
-                "video_id": "5cDfZaII0_0",
-                "channel_id": "UCDqI2jOz0weumE8s7paEk6g",
-                "title": "New Roboco Stream",
-                "actual_start": "2026-10-20T12:00:00Z",
-                "actual_end": "2026-10-20T14:00:00Z",
-                "is_live": 1,
-                "availability": "public",
-            }],
-        }))
-        self._stage("VzgiaEu59Uk", "older")
-        self._stage("5cDfZaII0_0", "newer")
-        build_candidate(self.assets, self.receipts, self.catalog, self.candidate)
-        catalog = json.loads((self.candidate / CATALOG_INDEX_PATH).read_text())
-        self.assertEqual(catalog["schema_version"], 1)
-        self.assertEqual(catalog["video_count"], 2)
-        self.assertEqual([row["video_id"] for row in catalog["videos"]], ["5cDfZaII0_0", "VzgiaEu59Uk"])
-        self.assertEqual(catalog["videos"][1]["title"], "Old Ayame Stream")
-        self.assertEqual(catalog["videos"][1]["month"], "2024-06")
-        self.assertNotIn("ignored_blob", catalog["videos"][1])
+    def test_member_chats_are_copied_indexed_and_validated_without_affecting_subtitles(self):
+        self._stage("VzgiaEu59Uk", "sub")
+        mc_payload = {
+            "schema_version": "holodocchi-vod-member-chats-v1",
+            "video_id": "VzgiaEu59Uk",
+            "channel_id": "UC7fk0CB07ly8oSl0aqKkqFg",
+            "message_count": 1,
+            "messages": [
+                {
+                    "id": 0,
+                    "offset_ms": 12000,
+                    "author_channel_id": "UCdn5BQ06XqgXoAxIhbqw5Rg",
+                    "author_name": "@ShirakamiFubuki",
+                    "original_text": "がんばれ！",
+                    "zh_tw": "加油！",
+                    "is_owner": False,
+                    "is_vtuber": True,
+                    "timestamp_ms": 1797586343363,
+                }
+            ],
+        }
+        mc_path = self.assets / MEMBER_CHATS_VIDEOS_DIR / "VzgiaEu59Uk.json"
+        mc_path.parent.mkdir(parents=True, exist_ok=True)
+        mc_path.write_bytes(canonical(mc_payload))
 
-        (self.candidate / CATALOG_INDEX_PATH).write_bytes(canonical({"schema_version": 1, "video_count": 0, "videos": []}))
-        with self.assertRaisesRegex(VodSubtitlePublishError, "subtitle catalog index"):
+        result = build_candidate(self.assets, self.receipts, self.catalog, self.candidate)
+        self.assertEqual(result["video_count"], 1)
+        self.assertEqual(result["member_chats_video_count"], 1)
+        self.assertTrue((self.candidate / MEMBER_CHATS_VIDEOS_DIR / "VzgiaEu59Uk.json").is_file())
+        mc_index = json.loads((self.candidate / MEMBER_CHATS_INDEX_PATH).read_text())
+        self.assertEqual(
+            mc_index,
+            {"schema_version": 1, "video_count": 1, "videos": [{"video_id": "VzgiaEu59Uk", "message_count": 1}]},
+        )
+        global_index = json.loads((self.candidate / GLOBAL_INDEX_PATH).read_text())
+        self.assertEqual(set(global_index.keys()), {"schema_version", "video_count", "videos"})
+
+        # Tampering member-chats index fails validation
+        (self.candidate / MEMBER_CHATS_INDEX_PATH).write_bytes(canonical({"schema_version": 1, "video_count": 0, "videos": []}))
+        with self.assertRaisesRegex(VodSubtitlePublishError, "member-chats index"):
             validate_candidate(self.candidate, self.receipts, self.catalog)
-
 
     def _chapters_payload(self, video_id: str) -> dict[str, object]:
         return {
@@ -330,7 +361,9 @@ class VodSubtitlePublisherTests(unittest.TestCase):
         self._stage("VzgiaEu59Uk", "sub")
         ch_dir = self.assets / CHAPTERS_VIDEOS_DIR
         ch_dir.mkdir(parents=True, exist_ok=True)
+        # Published subtitle video -> should be packaged
         (ch_dir / "VzgiaEu59Uk.json").write_bytes(canonical(self._chapters_payload("VzgiaEu59Uk")))
+        # Unpublished video -> must be skipped
         (ch_dir / "5cDfZaII0_0.json").write_bytes(canonical(self._chapters_payload("5cDfZaII0_0")))
 
         result = build_candidate(self.assets, self.receipts, self.catalog, self.candidate)
@@ -348,12 +381,18 @@ class VodSubtitlePublisherTests(unittest.TestCase):
                 "videos": [{"video_id": "VzgiaEu59Uk", "chapter_count": 2}],
             },
         )
+        # Subtitle global index contract untouched
+        global_index = json.loads((self.candidate / GLOBAL_INDEX_PATH).read_text())
+        self.assertEqual(set(global_index.keys()), {"schema_version", "video_count", "videos"})
+
+        # Tampering chapters index fails validation
         (self.candidate / CHAPTERS_INDEX_PATH).write_bytes(
             canonical({"schema_version": 1, "video_count": 0, "videos": []})
         )
         with self.assertRaisesRegex(VodSubtitlePublishError, "chapters index"):
             validate_candidate(self.candidate, self.receipts, self.catalog)
 
+        # Restoring index, injecting an unpublished video chapter fails validation
         (self.candidate / CHAPTERS_INDEX_PATH).write_bytes(canonical(ch_index))
         (self.candidate / CHAPTERS_VIDEOS_DIR / "5cDfZaII0_0.json").write_bytes(
             canonical(self._chapters_payload("5cDfZaII0_0"))

@@ -14,7 +14,7 @@ const PLAYLIST_ID=validPlaylistId(params.get('playlist'));
 const EVENT_ID=String(params.get('watchalong_event')||params.get('event')||'').trim();
 const STATIC_EVENT_MODE=Boolean(EVENT_ID);
 const WATCHALONG_STATIC_BASE=String(config.watchalongStaticBase||'').replace(/\/$/,'');
-function watchalongStaticUrl(path){if(!/^https:\/\//.test(WATCHALONG_STATIC_BASE))throw new Error('Watchalong Static Assets 未設定');return WATCHALONG_STATIC_BASE+path}
+function watchalongStaticUrl(path){if(!/^https:\/\//.test(WATCHALONG_STATIC_BASE)){if(STATIC_EVENT_MODE)throw new Error('Watchalong Static Assets 未設定');return ''}return WATCHALONG_STATIC_BASE+path}
 const WATCHALONG_MANIFEST_PATH=watchalongStaticUrl('/data/watchalong/manifest.json');
 
 const workspace=document.getElementById('watchalongWorkspace');

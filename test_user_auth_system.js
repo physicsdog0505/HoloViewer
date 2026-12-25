@@ -60,8 +60,11 @@ function createMockD1() {
       return { results: [] };
     }
     if (s.startsWith("INSERT INTO watch_history")) {
-      const [uid, vid, cid, title, chName, sec, pos, firstAt, lastAt] = p;
-      const key = `${uid}:${vid}`;
+      const hasSource = s.includes("(user_id, video_id, source,");
+      const [uid, vid, src, cid, title, chName, sec, pos, firstAt, lastAt] = hasSource
+        ? p
+        : [p[0], p[1], "viewer", p[2], p[3], p[4], p[5], p[6], p[7], p[8]];
+      const key = `${uid}:${vid}:${src}`;
       const prev = watchHistory.get(key);
       if (prev) {
         prev.watch_seconds += sec;
@@ -71,6 +74,7 @@ function createMockD1() {
         watchHistory.set(key, {
           user_id: uid,
           video_id: vid,
+          source: src,
           channel_id: cid,
           video_title: title,
           channel_name: chName,
@@ -84,8 +88,11 @@ function createMockD1() {
       return { results: [] };
     }
     if (s.startsWith("INSERT INTO watch_daily_stats")) {
-      const [uid, cid, chName, statDate, sec] = p;
-      const key = `${uid}:${cid}:${statDate}`;
+      const hasSource = p.length >= 6;
+      const [uid, cid, chName, statDate, src, sec] = hasSource
+        ? p
+        : [p[0], p[1], p[2], p[3], "viewer", p[4]];
+      const key = `${uid}:${cid}:${statDate}:${src}`;
       const prev = watchDaily.get(key);
       if (prev) {
         prev.watch_seconds += sec;
@@ -95,6 +102,7 @@ function createMockD1() {
           channel_id: cid,
           channel_name: chName,
           stat_date: statDate,
+          source: src,
           watch_seconds: sec,
         });
       }
@@ -155,11 +163,14 @@ function createMockD1() {
       return { results: [] };
     }
     if (s.startsWith("DELETE FROM watch_history WHERE user_id = ? AND video_id = ?")) {
-      watchHistory.delete(`${p[0]}:${p[1]}`);
+      for (const k of [...watchHistory.keys()]) {
+        if (k.startsWith(`${p[0]}:${p[1]}:`)) watchHistory.delete(k);
+      }
       return { results: [] };
     }
-    if (s.startsWith("SELECT channel_id, MAX(channel_name) AS channel_name, SUM(watch_seconds) AS watch_seconds, COUNT(*)")) {
+    if (s.startsWith("SELECT channel_id, MAX(channel_name) AS channel_name, SUM(watch_seconds) AS watch_seconds, COUNT(")) {
       const byCh = new Map();
+      const vidsByCh = new Map();
       for (const r of watchHistory.values()) {
         if (r.user_id !== p[0]) continue;
         const cur = byCh.get(r.channel_id) || {
@@ -170,17 +181,20 @@ function createMockD1() {
           last_watched_at: 0,
         };
         cur.watch_seconds += r.watch_seconds;
-        cur.video_count += 1;
+        const seen = vidsByCh.get(r.channel_id) || new Set();
+        seen.add(r.video_id);
+        vidsByCh.set(r.channel_id, seen);
+        cur.video_count = seen.size;
         cur.last_watched_at = Math.max(cur.last_watched_at, r.last_watched_at);
         byCh.set(r.channel_id, cur);
       }
       return { results: [...byCh.values()].sort((a, b) => b.watch_seconds - a.watch_seconds) };
     }
-    if (s.startsWith("SELECT COUNT(*) AS cnt FROM watch_history")) {
-      const cnt = [...watchHistory.values()].filter((r) => r.user_id === p[0]).length;
-      return { results: [{ cnt }] };
+    if (s.startsWith("SELECT COUNT(DISTINCT video_id) AS cnt FROM watch_history") || s.startsWith("SELECT COUNT(*) AS cnt FROM watch_history")) {
+      const vids = new Set([...watchHistory.values()].filter((r) => r.user_id === p[0]).map((r) => r.video_id));
+      return { results: [{ cnt: vids.size }] };
     }
-    if (s.startsWith("SELECT video_id, channel_id")) {
+    if (s.startsWith("SELECT * FROM ( SELECT video_id, source") || s.startsWith("SELECT video_id, channel_id")) {
       const rows = [...watchHistory.values()]
         .filter((r) => r.user_id === p[0])
         .sort((a, b) => b.last_watched_at - a.last_watched_at);

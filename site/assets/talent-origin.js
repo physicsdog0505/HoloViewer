@@ -38,6 +38,8 @@
   function getLang() {
     try {
       const saved =
+        localStorage.getItem("holodocchi.talent.lang") ||
+        localStorage.getItem("holodocchi.daily.lang") ||
         localStorage.getItem("holodocchi_talent_lang") ||
         localStorage.getItem("holodocchi_music_lang") ||
         localStorage.getItem("holodocchi_lang") ||

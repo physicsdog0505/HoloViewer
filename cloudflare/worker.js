@@ -1,11 +1,11 @@
-/* Cloudflare Worker for HoloDocchi Music (/m, /m/*)
- * - Routes /m/{videoId} and /m/{videoId}/{startSeconds} directly to /m/index.html
- *   without relaxing CSP or using inline scripts.
- * - Dynamically injects Open Graph / Twitter Card / canonical metadata from static
- *   /music/v1/ JSON assets (zero external API calls) for:
- *     1. Single track shares (/m/{videoId}/{sec})
- *     2. Full stream shares (/m/{videoId})
- *     3. Member playlists & keyword search shares (/m/?member=...&q=...)
+/* Cloudflare Worker for HoloDocchi (holodocchi.com)
+ * - Serves user auth / watch history / playlists / Sync Radio (/api/*, MusicRadioRoomDO).
+ * - Serves AI Agent Discovery endpoints (/ai/v1/*, /llms*.txt, /robots.txt, /sitemap.xml)
+ *   and markdown content-negotiation on / for AI agents.
+ * - Dynamically injects Open Graph / Twitter Card / canonical metadata for:
+ *     1. /viewer/?stream=... (with edge-cached YouTube oEmbed + subtitle + thumbnail lookup)
+ *     2. /m/pl/{playlistId}, /m/radio/{roomId}, /m/{videoId}, /m/{videoId}/{sec}, /m/?member=...&q=...
+ * - Returns clean JSON 404 for missing /music/v1/* assets.
  */
 
 import { handleUserApiRoute } from "./user-auth-api.js";
@@ -13,6 +13,20 @@ import { fetchPublicPlaylistOgMeta } from "./music-playlists-api.js";
 import { fetchPublicRadioOgMeta, MusicRadioRoomDO } from "./music-radio-api.js";
 
 export { MusicRadioRoomDO };
+
+const CANONICAL_ORIGIN = "https://holodocchi.com";
+const MAX_AI_QUERY_LEN = 120;
+
+function stripConditionalHeaders(headers) {
+  const clean = new Headers(headers);
+  clean.delete("if-none-match");
+  clean.delete("if-modified-since");
+  return clean;
+}
+
+function canonicalOriginFor(url) {
+  return url.hostname.endsWith(".workers.dev") ? CANONICAL_ORIGIN : url.origin;
+}
 
 const MUSIC_PLAYLIST_ROUTE_RE = /^\/m\/pl\/(pl_[A-Za-z0-9_-]{8,32})\/?$/;
 const MUSIC_RADIO_ROUTE_RE = /^\/m\/radio\/(rm_[A-Za-z0-9_-]{8,32})\/?$/;
@@ -191,8 +205,8 @@ function matchesAllTokenGroups(haystack, tokenGroups) {
 
 async function handleAiFindVideo(request, url, env, ctx) {
   const origin = "https://holodocchi.com";
-  const rawMember = String(url.searchParams.get("member") || "").trim();
-  const rawQ = String(url.searchParams.get("q") || "").trim();
+  const rawMember = String(url.searchParams.get("member") || "").trim().slice(0, MAX_AI_QUERY_LEN);
+  const rawQ = String(url.searchParams.get("q") || "").trim().slice(0, MAX_AI_QUERY_LEN);
   const rawYear = String(url.searchParams.get("year") || "").trim();
   const rawFromYear = String(url.searchParams.get("from_year") || "").trim();
   const year = /^\d{4}$/.test(rawYear) ? rawYear : "";
@@ -354,8 +368,8 @@ async function handleAiFindVideo(request, url, env, ctx) {
 
 async function handleAiFindSong(request, url, env, ctx) {
   const origin = "https://holodocchi.com";
-  const rawQ = String(url.searchParams.get("q") || "").trim();
-  const rawMember = String(url.searchParams.get("member") || "").trim();
+  const rawQ = String(url.searchParams.get("q") || "").trim().slice(0, MAX_AI_QUERY_LEN);
+  const rawMember = String(url.searchParams.get("member") || "").trim().slice(0, MAX_AI_QUERY_LEN);
   const limit = Math.max(1, Math.min(20, Number(url.searchParams.get("limit")) || 15));
 
   if (!rawQ && !rawMember) {
@@ -1151,35 +1165,70 @@ export default {
       }
       const indexReq = new Request(new URL("/viewer/index.html", url.origin), {
         method: "GET",
-        headers: request.headers,
+        headers: stripConditionalHeaders(request.headers),
       });
       const htmlRes = await env.ASSETS.fetch(indexReq);
       if (!htmlRes.ok) return htmlRes;
 
       try {
-        const [oembedRes, subHeadRes, maxresHeadRes] = await Promise.allSettled([
-          fetch(`https://www.youtube.com/oembed?url=${encodeURIComponent(`https://www.youtube.com/watch?v=${videoId}`)}&format=json`, {
-            headers: { accept: "application/json" },
-            signal: AbortSignal.timeout(2500),
-          }),
-          fetch(`${VOD_SUBTITLE_BASE}/data/subtitles/videos/${videoId}.json`, {
-            method: "HEAD",
-            signal: AbortSignal.timeout(2000),
-          }),
-          fetch(`https://i.ytimg.com/vi/${videoId}/maxresdefault.jpg`, {
-            method: "HEAD",
-            signal: AbortSignal.timeout(2000),
-          }),
-        ]);
-        if (oembedRes.status !== "fulfilled" || !oembedRes.value.ok) {
-          return htmlRes;
+        const edgeCache = typeof caches !== "undefined" ? caches.default : null;
+        const ogCacheKey = new Request(`${CANONICAL_ORIGIN}/__edge_cache/viewer-og/${encodeURIComponent(videoId)}.json`);
+        let cachedOg = null;
+        if (edgeCache) {
+          try {
+            const hit = await edgeCache.match(ogCacheKey);
+            if (hit && hit.ok) cachedOg = await hit.json();
+          } catch {
+            cachedOg = null;
+          }
         }
-        const info = await oembedRes.value.json();
-        const rawTitle = cleanOneLine(info?.title || "", 90);
-        const author = cleanOneLine(info?.author_name || "Hololive", 40);
-        if (!rawTitle) return htmlRes;
-        const hasSub = subHeadRes.status === "fulfilled" && subHeadRes.value.status === 200;
-        const hasMaxres = maxresHeadRes.status === "fulfilled" && maxresHeadRes.value.ok;
+        let rawTitle = "";
+        let author = "Hololive";
+        let hasSub = false;
+        let hasMaxres = false;
+        if (cachedOg && cachedOg.rawTitle) {
+          rawTitle = cachedOg.rawTitle;
+          author = cachedOg.author || "Hololive";
+          hasSub = Boolean(cachedOg.hasSub);
+          hasMaxres = Boolean(cachedOg.hasMaxres);
+        } else {
+          const [oembedRes, subHeadRes, maxresHeadRes] = await Promise.allSettled([
+            fetch(`https://www.youtube.com/oembed?url=${encodeURIComponent(`https://www.youtube.com/watch?v=${videoId}`)}&format=json`, {
+              headers: { accept: "application/json" },
+              signal: AbortSignal.timeout(2500),
+            }),
+            fetch(`${VOD_SUBTITLE_BASE}/data/subtitles/videos/${videoId}.json`, {
+              method: "HEAD",
+              signal: AbortSignal.timeout(2000),
+            }),
+            fetch(`https://i.ytimg.com/vi/${videoId}/maxresdefault.jpg`, {
+              method: "HEAD",
+              signal: AbortSignal.timeout(2000),
+            }),
+          ]);
+          if (oembedRes.status !== "fulfilled" || !oembedRes.value.ok) {
+            return htmlRes;
+          }
+          const info = await oembedRes.value.json();
+          rawTitle = cleanOneLine(info?.title || "", 90);
+          author = cleanOneLine(info?.author_name || "Hololive", 40);
+          if (!rawTitle) return htmlRes;
+          hasSub = subHeadRes.status === "fulfilled" && subHeadRes.value.status === 200;
+          hasMaxres = maxresHeadRes.status === "fulfilled" && maxresHeadRes.value.ok;
+          if (edgeCache && ctx && typeof ctx.waitUntil === "function") {
+            ctx.waitUntil(
+              edgeCache.put(
+                ogCacheKey,
+                new Response(JSON.stringify({ rawTitle, author, hasSub, hasMaxres }), {
+                  headers: {
+                    "content-type": "application/json; charset=utf-8",
+                    "cache-control": "public, max-age=600",
+                  },
+                })
+              ).catch(() => {})
+            );
+          }
+        }
         const ogImage = hasMaxres
           ? `https://i.ytimg.com/vi/${videoId}/maxresdefault.jpg`
           : `https://i.ytimg.com/vi/${videoId}/hqdefault.jpg`;
@@ -1199,7 +1248,7 @@ export default {
           ogImageWidth: hasMaxres ? "1280" : "480",
           ogImageHeight: hasMaxres ? "720" : "360",
           ogImageAlt: `${author} — ${rawTitle}`,
-          ogUrl: `${url.origin}/viewer/${url.search}`,
+          ogUrl: `${canonicalOriginFor(url)}/viewer/${url.search}`,
         };
         return rewriteHtml(htmlRes, meta);
       } catch {
@@ -1229,7 +1278,7 @@ export default {
     if (plMatch && (request.method === "GET" || request.method === "HEAD")) {
       const indexReq = new Request(new URL("/m/index.html", url.origin), {
         method: "GET",
-        headers: request.headers,
+        headers: stripConditionalHeaders(request.headers),
       });
       const htmlRes = await env.ASSETS.fetch(indexReq);
       if (!htmlRes.ok) return htmlRes;
@@ -1242,7 +1291,7 @@ export default {
     if (radioMatch && (request.method === "GET" || request.method === "HEAD")) {
       const indexReq = new Request(new URL("/m/index.html", url.origin), {
         method: "GET",
-        headers: request.headers,
+        headers: stripConditionalHeaders(request.headers),
       });
       const htmlRes = await env.ASSETS.fetch(indexReq);
       if (!htmlRes.ok) return htmlRes;
@@ -1264,7 +1313,7 @@ export default {
 
       const indexReq = new Request(new URL("/m/index.html", url.origin), {
         method: "GET",
-        headers: request.headers,
+        headers: stripConditionalHeaders(request.headers),
       });
       const htmlRes = await env.ASSETS.fetch(indexReq);
       if (!htmlRes.ok) return htmlRes;
@@ -1304,7 +1353,7 @@ export default {
     const startSec = match[2] !== undefined ? Number(match[2]) : null;
     const indexReq = new Request(new URL("/m/index.html", url.origin), {
       method: "GET",
-      headers: request.headers,
+      headers: stripConditionalHeaders(request.headers),
     });
     const htmlRes = await env.ASSETS.fetch(indexReq);
     if (!htmlRes.ok) {
@@ -1331,7 +1380,7 @@ export default {
       return htmlRes;
     }
 
-    const canonicalUrl = `${url.origin}/m/${videoId}${startSec !== null ? `/${startSec}` : ""}`;
+    const canonicalUrl = `${canonicalOriginFor(url)}/m/${videoId}${startSec !== null ? `/${startSec}` : ""}`;
     const memberLookup = buildMemberLookup(members);
     const meta = buildMetaForStream(detail, videoId, startSec, canonicalUrl, memberLookup);
     return rewriteHtml(htmlRes, meta);
