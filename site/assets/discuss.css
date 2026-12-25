@@ -491,3 +491,49 @@ html,body{height:100%;overflow:hidden}
   font-size:14px;
   line-height:1.55;
 }
+
+.discuss-suberr-card{
+  display:inline-flex;
+  flex-direction:column;
+  gap:3px;
+  vertical-align:top;
+  margin:2px 0;
+  padding:6px 10px;
+  border:1px solid #353042;
+  border-left:3px solid #c973ab;
+  border-radius:8px;
+  background:#15141c;
+  color:#ececf4;
+  font-family:Inter,"Noto Sans TC",sans-serif;
+  font-size:13.5px;
+  line-height:1.45;
+  max-width:100%;
+}
+.discuss-suberr-head{
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  flex-wrap:wrap;
+}
+.discuss-suberr-badge{
+  display:inline-block;
+  padding:1px 7px;
+  border-radius:999px;
+  background:#a65788;
+  color:#fff;
+  font-size:11px;
+  font-weight:800;
+}
+.discuss-suberr-link{
+  color:#9fd4ff;
+  font-weight:700;
+  text-decoration:underline;
+  text-underline-offset:2px;
+}
+.discuss-suberr-line{
+  color:#f2f2f7;
+}
+.discuss-suberr-note{
+  color:#c8c2d6;
+  font-size:12.5px;
+}

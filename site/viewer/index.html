@@ -20,12 +20,12 @@
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="stylesheet" href="/assets/shared-shell.css">
-<link rel="stylesheet" href="/assets/viewer-standalone.css?v=abb88888">
+<link rel="stylesheet" href="/assets/viewer-standalone.css?v=bd22f7ad">
 <link rel="stylesheet" href="/assets/multiview-grid24.css">
 <link rel="stylesheet" href="/assets/ptt-links.css">
 <link rel="stylesheet" href="/assets/feedback-fab.css">
 <link rel="stylesheet" href="/assets/user-system.css?v=e6028585">
-<script src="/assets/site-theme.js"></script><link rel="stylesheet" href="/assets/site-dark.css"><link rel="alternate" type="text/markdown" href="/llms.txt" title="HoloDocchi AI Reference"><link rel="stylesheet" href="/assets/ai-help.css"><link rel="canonical" href="https://holodocchi.com/viewer/"><link rel="icon" type="image/png" sizes="192x192" href="/assets/icon-192.png?v=2"><link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png?v=2"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#050608"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black"><meta name="apple-mobile-web-app-title" content="HoloDocchi"></head>
+<script src="/assets/site-theme.js"></script><link rel="stylesheet" href="/assets/site-dark.css?v=74971a59"><link rel="alternate" type="text/markdown" href="/llms.txt" title="HoloDocchi AI Reference"><link rel="stylesheet" href="/assets/ai-help.css"><link rel="canonical" href="https://holodocchi.com/viewer/"><link rel="icon" type="image/png" sizes="192x192" href="/assets/icon-192.png?v=2"><link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png?v=2"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#050608"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black"><meta name="apple-mobile-web-app-title" content="HoloDocchi"></head>
 <body>
 <aside class="client-rail" aria-label="主要功能">
   <a class="rail-brand" href="/" aria-label="HoloDocchi 首頁"><span class="rail-icon">H</span><span class="rail-label">HoloDocchi</span></a>
@@ -112,6 +112,7 @@
         <input id="focusCarouselInterval" type="range" min="30" max="60" step="5" value="30" aria-label="輪播間隔秒數">
         <output id="focusCarouselIntervalOutput">30s</output>
       </label>
+      <button id="viewerMixerToggle" class="viewer-mixer-toggle-btn" type="button" aria-expanded="false" aria-controls="viewerMixerPanel" hidden>🎚 音控台</button>
     </section>
 
     <div class="viewer-watch-actions">
@@ -141,7 +142,7 @@
             <output id="viewerLocalSubtitleFontValue" for="viewerLocalSubtitleFontSize">28px</output>
           </label>
           <output id="viewerLocalSubtitleStatus" class="viewer-local-subtitle-status" aria-live="polite" hidden></output>
-          <small>內建字幕為 AI 翻譯，可能有誤。<a id="viewerSubtitleReportLink" href="/discuss/?from=/viewer/&topic=subtitle" target="_blank" rel="noopener noreferrer">回報翻譯錯誤</a></small>
+          <small id="viewerSubtitleAiMetaNote">內建字幕為 AI 翻譯，可能有誤。<button id="viewerSubtitleReportLink" class="viewer-subtitle-report-btn" type="button">回報翻譯有誤</button></small>
         </div>
       </details>
       <button id="viewerMemberChatsToggle" type="button" aria-pressed="true" title="顯示或隱藏播放中的同場成員留言氣泡" hidden>成員留言 ✓</button>
@@ -170,7 +171,7 @@
             <span>AI 翻譯，可能有誤</span>
             <div class="mobile-subtitle-ai-actions">
               <button id="mobileSubtitleTranscriptBtn" class="mobile-subtitle-transcript-btn" type="button">全文逐字稿</button>
-              <a id="mobileSubtitleReportLink" href="/discuss/?from=/viewer/&topic=subtitle" target="_blank" rel="noopener noreferrer">回報翻譯錯誤</a>
+              <button id="mobileSubtitleReportLink" class="mobile-subtitle-report-btn" type="button">回報翻譯有誤</button>
             </div>
           </div>
         </section>
@@ -223,6 +224,14 @@
       </aside>
     </section>
   </main>
+  <div id="viewerExternalTray" class="viewer-external-tray" hidden>
+    <div id="viewerMobileMultiBar" class="viewer-mobile-multi-bar" hidden>
+      <button id="viewerMobileMixerToggle" class="viewer-mobile-mixer-btn" type="button" aria-expanded="false" aria-controls="viewerMixerPanel">🎚 音控台</button>
+    </div>
+    <section id="viewerSubtitleReportTray" class="viewer-subtitle-report-tray" hidden aria-label="回報翻譯有誤"></section>
+    <section id="viewerMixerPanel" class="viewer-mixer-panel" hidden aria-label="多視角音控台"></section>
+    <section id="viewerRelayBar" class="viewer-relay-bar" hidden aria-label="接力直播進度"></section>
+  </div>
 </div>
 
 <script src="/assets/config.js"></script>
@@ -237,12 +246,17 @@
 <script src="/assets/vod-music-setlist.js"></script>
 <script src="/assets/vod-chapters.js"></script>
 <script src="/assets/viewing-timeline-core.js"></script>
-<script src="/assets/viewing-timeline-viewer-adapter.js"></script>
+<script src="/assets/viewing-timeline-viewer-adapter.js?v=51f98822"></script>
 <script src="https://www.youtube.com/iframe_api"></script>
 <script src="/assets/youtube-embed-policy.js"></script>
 <script src="/assets/multiview-grid24-core.js"></script>
 <script src="/assets/multiview-grid24-ui.js?v=c2fb4501"></script>
-<script src="/assets/viewer-standalone.js?v=5d0c025a" defer></script>
+<script src="/assets/relay-core.js?v=5bf0b4e1"></script>
+<script src="/assets/viewer-relay-ui.js?v=04a601ab"></script>
+<script src="/assets/viewer-mixer.js?v=65008680"></script>
+<script src="/assets/viewer-subtitle-report.js?v=7e6bb965"></script>
+<script src="/assets/viewer-standalone.js?v=25b5ef92" defer></script>
+<script src="/assets/pwa-launch.js?v=62a18839" defer></script>
 <script src="/assets/feedback-fab.js" defer></script>
 <script src="/assets/clarity-loader.js" defer></script>
 <script src="/assets/ai-help.js" defer></script><script src="/assets/talent-origin.js" defer></script>

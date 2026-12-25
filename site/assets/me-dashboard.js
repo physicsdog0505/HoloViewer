@@ -1498,6 +1498,20 @@
     $("kpiFavorites").textContent = `${favChannels.length} 位 / ${favVideos.length} 支`;
 
     renderConstellation(channels, state);
+    if (global.HoloMeRecapBackup && typeof global.HoloMeRecapBackup.onDashboardRendered === "function") {
+      global.HoloMeRecapBackup.onDashboardRendered({
+        data,
+        state,
+        range: currentRange,
+        rangeLabel,
+        source: currentSource,
+        selectedYear,
+        selectedMonth,
+        memberDirectory,
+        memberById,
+        refreshDashboard: loadDashboard,
+      });
+    }
     renderDailyChart(
       data.daily || [],
       data.daily_by_channel || {},

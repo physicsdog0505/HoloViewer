@@ -431,6 +431,7 @@ function applyHomeFilter(value=homeFilter()){
  document.querySelectorAll('#live-channel-list .live-channel-rail-item').forEach(card=>{card.hidden=value!=='all'&&card.dataset.group!==value});
  document.querySelectorAll('#homeDynamic .stream-filter-button').forEach(button=>button.classList.toggle('active',button.dataset.filter===value));
  renderHomeHighlights(homeCatalogRows,value);
+ window.HoloViewerHomeRelay?.onFilterChange?.(value);
 }
 function homeSelection(){
  document.querySelectorAll('#homeDynamic .stream-card[data-multiview-id],#historyDynamic .stream-card[data-multiview-id]').forEach(card=>{const on=selectedHomeVideos.has(card.dataset.multiviewId);card.classList.toggle('multi-selected',on);card.setAttribute('aria-selected',String(on))});
@@ -1134,6 +1135,7 @@ function renderHomeRows(rows){
  homeSelection();
  homeRail(buckets.live);
  applyHomeFilter();
+ window.HoloViewerHomeRelay?.onCatalogRows?.(rows,homeFilter());
  $('home-empty').textContent=rows.length?'':'目前沒有今天的直播資料。';
  document.documentElement.classList.add('home-hydrated');
  if($('timeHub')?.open)renderTimeHub();

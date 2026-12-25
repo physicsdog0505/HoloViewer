@@ -76,16 +76,18 @@
  function createClock(adapter,{nowMs=0}={}){
   invariant(adapter&&typeof adapter.setMasterTimeMs==='function','timeline adapter missing');
   let lastWallMs=Number.isFinite(Number(nowMs))?Number(nowMs):0;
-  function step({nowMs,running=false,mappedMasterMs=null}={}){
+  function step({nowMs,running=false,mappedMasterMs=null,playbackRate}={}){
    const now=Number(nowMs);
    invariant(Number.isFinite(now),'clock now invalid');
    const elapsed=Math.max(0,now-lastWallMs);
    lastWallMs=now;
+   const rawRate=playbackRate!==undefined?Number(playbackRate):(typeof globalThis!=='undefined'&&Number(globalThis.__hvMixerPlaybackRate))||1;
+   const rate=Number.isFinite(rawRate)&&rawRate>0?rawRate:1;
    const hasMapped=mappedMasterMs!==null&&mappedMasterMs!==undefined&&mappedMasterMs!==''&&Number.isFinite(Number(mappedMasterMs));
    if(hasMapped){
     adapter.setMasterTimeMs(Number(mappedMasterMs));
    }else if(running&&elapsed>0){
-    adapter.setMasterTimeMs(adapter.masterTimeMs+Math.trunc(elapsed));
+    adapter.setMasterTimeMs(adapter.masterTimeMs+Math.trunc(elapsed*rate));
    }
    return adapter.masterTimeMs;
   }

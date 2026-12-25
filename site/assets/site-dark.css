@@ -918,6 +918,12 @@
   :root:not([data-theme="light"]) .vmc-item:hover { background: rgba(255,255,255,.06); }
   :root:not([data-theme="light"]) .vmc-item.is-active { background: rgba(166,87,136,.22); border-color: rgba(227,149,198,.42); border-left-color: var(--vmc-accent, #9ab8c4); }
   :root:not([data-theme="light"]) .vmc-item .vmc-owner-badge { background: rgba(255,216,53,.18); border-color: rgba(255,216,53,.45); color: #ffe46b; }
+  :root:not([data-theme="light"]) .relay-detected-card,
+  :root:not([data-theme="light"]) .home-relay-builder,
+  :root:not([data-theme="light"]) .me-recap-dialog { background: var(--surface); color: var(--text); border-color: var(--line); }
+  :root:not([data-theme="light"]) .relay-leg-pill,
+  :root:not([data-theme="light"]) .relay-history-pick-item,
+  :root:not([data-theme="light"]) .me-local-backup-block { background: var(--surface-2); color: var(--text); border-color: var(--line); }
   :root:not([data-theme="light"]) ::-webkit-scrollbar { width: 8px; height: 8px; }
   :root:not([data-theme="light"]) ::-webkit-scrollbar-track { background: #18181c; }
   :root:not([data-theme="light"]) ::-webkit-scrollbar-thumb { background: #3f3f4c; border-radius: 999px; }

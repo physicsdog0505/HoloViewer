@@ -13,8 +13,9 @@
 <link rel="stylesheet" href="/assets/user-system.css?v=e6028585">
 <link rel="stylesheet" href="/assets/feedback-fab.css">
 <link rel="stylesheet" href="/assets/me-dashboard.css?v=ed00bfa4">
+<link rel="stylesheet" href="/assets/me-recap-card.css?v=594bbe5d">
 <script src="/assets/site-theme.js"></script>
-<link rel="stylesheet" href="/assets/site-dark.css">
+<link rel="stylesheet" href="/assets/site-dark.css?v=74971a59">
 <link rel="stylesheet" href="/assets/oshi/oshi-ui-base.css">
 <link rel="stylesheet" href="/assets/oshi/oshi-skins-all-68.css">
 <script src="/assets/oshi/oshi-theme-engine.js"></script>
@@ -118,6 +119,10 @@
           <div class="me-kpi-label">關注成員 / 收藏影片</div>
           <div id="kpiFavorites" class="me-kpi-value">0 位 / 0 支</div>
         </div>
+      </div>
+      <div class="me-recap-trigger-row">
+        <button id="meOpenRecapBtn" class="me-primary-btn" type="button" disabled>產生推活回顧卡</button>
+        <span id="meRecapEmptyHint" class="me-recap-empty-hint">這個區間還沒有觀看紀錄</span>
       </div>
     </section>
 
@@ -272,6 +277,18 @@
         </div>
       </div>
       <div class="me-setting-footer">
+        <div id="meLocalBackupBlock" class="me-local-backup-block">
+          <div class="me-local-backup-head">
+            <strong class="me-local-backup-title">本機紀錄備份</strong>
+            <div class="me-local-backup-btns">
+              <button id="meBackupExportBtn" class="me-secondary-btn" type="button">匯出備份 JSON</button>
+              <button id="meBackupImportBtn" class="me-secondary-btn" type="button">匯入還原</button>
+              <input id="meBackupFileInput" type="file" accept=".json,application/json" hidden>
+            </div>
+          </div>
+          <p id="meLocalBackupScopeNote" class="me-local-backup-desc">免登入將這台瀏覽器的本機觀看紀錄（最多保留最近 100 筆）、關注成員、收藏影片與主推配色匯出成 JSON 備份，或還原至新瀏覽器。</p>
+          <span id="meLocalBackupStatus" class="me-local-backup-status" role="status" aria-live="polite"></span>
+        </div>
         <a href="/privacy/" class="me-status-text">隱私權政策 (Privacy Policy) →</a>
         <span id="meSettingStatus" class="me-status-text" aria-live="polite"></span>
         <button id="meClearAllBtn" class="me-danger-btn" type="button">清空站內觀看紀錄</button>
@@ -282,9 +299,55 @@
   </div>
 </main>
 
+<dialog id="meRecapDialog" class="me-recap-dialog" aria-labelledby="meRecapDialogTitle">
+  <div class="me-recap-dialog-shell">
+    <div class="me-recap-dialog-head">
+      <h3 id="meRecapDialogTitle">推活回顧圖卡預覽</h3>
+      <div class="me-recap-ratio-tabs" role="group" aria-label="圖卡比例">
+        <button type="button" data-recap-orientation="landscape" class="active" aria-pressed="true">X 橫圖 1200×675</button>
+        <button type="button" data-recap-orientation="portrait" aria-pressed="false">手機直圖 1080×1350</button>
+      </div>
+    </div>
+    <div class="me-recap-preview-wrap">
+      <canvas id="meRecapCanvas" width="1200" height="675" aria-label="推活回顧圖卡預覽畫布"></canvas>
+    </div>
+    <div class="me-recap-dialog-foot">
+      <span id="meRecapStatus" class="me-recap-status" role="status" aria-live="polite"></span>
+      <div class="me-recap-actions">
+        <button id="meRecapDownloadBtn" class="me-primary-btn" type="button">下載 PNG</button>
+        <button id="meRecapCopyBtn" class="me-secondary-btn" type="button">複製圖片</button>
+        <button id="meRecapCloseBtn" class="me-secondary-btn" type="button">關閉</button>
+      </div>
+    </div>
+  </div>
+</dialog>
+
+<dialog id="meBackupImportDialog" class="me-recap-dialog me-backup-dialog" aria-labelledby="meBackupDialogTitle">
+  <div class="me-recap-dialog-shell">
+    <div class="me-recap-dialog-head">
+      <h3 id="meBackupDialogTitle">匯入本機紀錄備份</h3>
+    </div>
+    <div id="meBackupImportSummary" class="me-backup-summary-box"></div>
+    <label class="me-backup-preexport-check">
+      <input id="meBackupAutoExportBefore" type="checkbox" checked>
+      <span>匯入前自動下載一份目前這台瀏覽器的備份 JSON</span>
+    </label>
+    <p class="me-backup-mode-note">「合併」會保留兩邊紀錄且不重複累加同一支影片時長；「覆蓋」會以備份檔完全取代目前這台的本機匿名紀錄。</p>
+    <span id="meBackupDialogStatus" class="me-local-backup-status" role="status" aria-live="polite"></span>
+    <div class="me-recap-dialog-foot">
+      <div class="me-recap-actions">
+        <button id="meBackupMergeBtn" class="me-primary-btn" type="button">合併</button>
+        <button id="meBackupOverwriteBtn" class="me-danger-btn" type="button">覆蓋</button>
+        <button id="meBackupCancelBtn" class="me-secondary-btn" type="button">取消</button>
+      </div>
+    </div>
+  </div>
+</dialog>
+
 <script src="/assets/config.js"></script>
 <script src="/assets/user-system.js?v=099c9511"></script>
-<script src="/assets/me-dashboard.js?v=b419286b"></script>
+<script src="/assets/me-recap-card.js?v=06156d5c"></script>
+<script src="/assets/me-dashboard.js?v=57ab387c"></script>
 <script src="/assets/feedback-fab.js" defer></script>
 <script src="/assets/ai-help.js" defer></script>
 <script src="/assets/talent-origin.js" defer></script>

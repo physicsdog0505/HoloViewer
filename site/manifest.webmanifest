@@ -42,5 +42,17 @@
       "short_name": "討論",
       "url": "/discuss/"
     }
-  ]
+  ],
+  "share_target": {
+    "action": "/viewer/",
+    "method": "GET",
+    "params": {
+      "title": "title",
+      "text": "text",
+      "url": "url"
+    }
+  },
+  "launch_handler": {
+    "client_mode": ["focus-existing", "auto"]
+  }
 }

@@ -147,6 +147,59 @@
     }
   }
 
+  function parseSubtitleReportCard(rawBody) {
+    var text = String(rawBody || "");
+    var lines = text.split(/\r?\n/);
+    if (!lines.length || lines[0].trim() !== "#HD-SUBERR v1") return null;
+    var map = {};
+    for (var i = 1; i < lines.length; i += 1) {
+      var eq = lines[i].indexOf("=");
+      if (eq <= 0) continue;
+      var k = lines[i].slice(0, eq).trim();
+      map[k] = lines[i].slice(eq + 1);
+    }
+    if (!/^[A-Za-z0-9_-]{11}$/.test(String(map.video_id || ""))) return null;
+    return map;
+  }
+
+  function buildSubtitleReportCardNode(parsed) {
+    var card = document.createElement("span");
+    card.className = "discuss-suberr-card";
+
+    var head = document.createElement("span");
+    head.className = "discuss-suberr-head";
+
+    var badge = document.createElement("span");
+    badge.className = "discuss-suberr-badge";
+    badge.textContent = "翻譯回報";
+    head.appendChild(badge);
+
+    var vidLink = document.createElement("a");
+    vidLink.className = "discuss-suberr-link";
+    var secNum = Math.max(0, Math.floor(Number(parsed.sec) || 0));
+    vidLink.href =
+      "/viewer/?stream=" +
+      encodeURIComponent(parsed.video_id) +
+      "&ptt=video" +
+      (secNum > 0 ? "&t=" + String(secNum) : "");
+    vidLink.textContent = "影片 " + parsed.video_id + " · " + (parsed.t || "00:00:00");
+    head.appendChild(vidLink);
+    card.appendChild(head);
+
+    var subLine = document.createElement("span");
+    subLine.className = "discuss-suberr-line";
+    subLine.textContent = "字幕：" + (parsed.text ? parsed.text : "（當下無字幕）");
+    card.appendChild(subLine);
+
+    if (parsed.note) {
+      var noteLine = document.createElement("span");
+      noteLine.className = "discuss-suberr-note";
+      noteLine.textContent = "備註：" + parsed.note;
+      card.appendChild(noteLine);
+    }
+    return card;
+  }
+
   function createPushNode(msg) {
     var row = document.createElement("article");
     row.className = "discuss-push" + (msg.is_official ? " is-official" : "");
@@ -179,7 +232,13 @@
 
     var bodyEl = document.createElement("div");
     bodyEl.className = "discuss-push-body";
-    bodyEl.textContent = msg.body || "";
+    var parsedReport = parseSubtitleReportCard(msg.body);
+    if (parsedReport) {
+      row.classList.add("is-suberr-report");
+      bodyEl.appendChild(buildSubtitleReportCardNode(parsedReport));
+    } else {
+      bodyEl.textContent = msg.body || "";
+    }
     mainEl.appendChild(bodyEl);
 
     var timeEl = document.createElement("time");
@@ -265,6 +324,7 @@
     return added;
   }
 
+  var MOCK_SESSION_KEY = "hv_discuss_mock_store_v1";
   var mockStore = [
     {
       id: 1,
@@ -287,8 +347,40 @@
   ];
   var mockNextId = 3;
 
+  function syncMockStoreFromSession() {
+    if (!useMock) return;
+    try {
+      var extra = JSON.parse(window.sessionStorage.getItem(MOCK_SESSION_KEY) || "[]");
+      if (!Array.isArray(extra)) return;
+      for (var i = 0; i < extra.length; i += 1) {
+        var item = extra[i];
+        if (!item || typeof item.id !== "number") continue;
+        var exists = mockStore.some(function (m) {
+          return m.id === item.id;
+        });
+        if (!exists) {
+          mockStore.push(item);
+        }
+        if (item.id >= mockNextId) {
+          mockNextId = item.id + 1;
+        }
+      }
+    } catch (_e) {}
+  }
+
+  function saveMockItemToSession(item) {
+    if (!useMock) return;
+    try {
+      var extra = JSON.parse(window.sessionStorage.getItem(MOCK_SESSION_KEY) || "[]");
+      if (!Array.isArray(extra)) extra = [];
+      extra.push(item);
+      window.sessionStorage.setItem(MOCK_SESSION_KEY, JSON.stringify(extra));
+    } catch (_e) {}
+  }
+
   async function apiGetMessages(params) {
     if (useMock) {
+      syncMockStoreFromSession();
       var filtered = mockStore.slice();
       if (params.after_id) {
         filtered = filtered.filter(function (m) {
@@ -353,6 +445,7 @@
         role: "user",
       };
       mockStore.push(created);
+      saveMockItemToSession(created);
       return { ok: true, status: 201, data: { ok: true, idempotent_replay: false, message: created } };
     }
 
