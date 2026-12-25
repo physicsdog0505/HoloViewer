@@ -1055,7 +1055,10 @@
   }
 
   function renderTopbarSlot() {
-    const topbar = document.querySelector(".client-topbar") || document.querySelector(".viewer-topbar");
+    const topbar =
+      document.querySelector(".client-topbar") ||
+      document.querySelector(".viewer-topbar") ||
+      document.querySelector(".watchalong-topbar");
     if (!topbar) return;
 
     let slot = document.getElementById("hvUserSlot");
@@ -1174,6 +1177,7 @@
     getState: getPublicState,
     getYtEmbedOrigin,
     refresh: refreshUser,
+    refreshUser,
     updateSettings,
     logout,
     isFavoriteChannel: (cid) => userState.favorites.has(cid),

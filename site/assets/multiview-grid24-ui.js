@@ -713,6 +713,13 @@
     if(parsed.ok){
      cells=parsed.cells;
      activeFamily='custom';
+     const presentVids=new Set(parsed.videoIds||[]);
+     if(presentVids.size>=1){
+      standbyVideoIds.clear();
+      for(const vid of allVideoIds()){
+       if(!presentVids.has(vid))standbyVideoIds.add(vid);
+      }
+     }
     }
    }
    if(!cells.length){
@@ -745,8 +752,60 @@
    }
   }
 
+  let savedCustomWithChat=null;
+  let savedCustomWithoutChat=null;
+
+  function scaleCustomVideoCellsHorizontally(videoCells,fromCols,toCols){
+   if(!videoCells.length||fromCols<=0||toCols<=0)return null;
+   const scaled=videoCells.map(c=>{
+    const x0=Math.round((c.x*toCols)/fromCols);
+    const x1=Math.max(x0+Core.MIN_W,Math.round(((c.x+c.w)*toCols)/fromCols));
+    return Core.clampCell({...c,x:x0,w:Math.min(toCols-x0,x1-x0)});
+   });
+   for(let i=0;i<scaled.length;i++){
+    if(scaled[i].x+scaled[i].w>toCols)return null;
+    for(let j=i+1;j<scaled.length;j++){
+     if(Core.rectsOverlap(scaled[i],scaled[j]))return null;
+    }
+   }
+   return scaled;
+  }
+
   function handleSidebarToggle(hidden){
    if(!active)return;
+   if(activeFamily==='custom'){
+    const vidsOnly=cells.filter(c=>c.kind==='video');
+    const pttCell=cells.find(c=>c.kind==='ptt');
+    if(hidden){
+     savedCustomWithChat=cells.map(c=>({...c}));
+     if(savedCustomWithoutChat&&savedCustomWithoutChat.length===vidsOnly.length){
+      cells=savedCustomWithoutChat.map(c=>({...c}));
+     }else if(pttCell&&pttCell.x>=16&&vidsOnly.every(c=>c.x+c.w<=pttCell.x)){
+      const expanded=scaleCustomVideoCellsHorizontally(vidsOnly,pttCell.x,Core.GRID_COLS);
+      cells=expanded||Core.removeCell(cells,'ptt0',{family:activeFamily});
+     }else{
+      cells=vidsOnly.length?vidsOnly.map(c=>({...c})):Core.removeCell(cells,'ptt0',{family:activeFamily});
+     }
+    }else{
+     savedCustomWithoutChat=vidsOnly.map(c=>({...c}));
+     if(savedCustomWithChat&&savedCustomWithChat.filter(c=>c.kind==='video').length===vidsOnly.length){
+      cells=savedCustomWithChat.map(c=>({...c}));
+     }else{
+      const maxRight=Math.max(1,...vidsOnly.map(c=>c.x+c.w));
+      const shrunk=maxRight<=18
+       ?vidsOnly.map(c=>({...c}))
+       :scaleCustomVideoCellsHorizontally(vidsOnly,Core.GRID_COLS,18);
+      if(shrunk){
+       cells=[...shrunk,{id:'ptt0',kind:'ptt',chatIndex:0,x:18,y:0,w:6,h:Core.GRID_ROWS}];
+      }else{
+       cells=Core.addPttColumn(cells,{family:activeFamily});
+      }
+     }
+    }
+    render();
+    notifyChanged();
+    return;
+   }
    if(hidden){
     cells=Core.removeCell(cells,'ptt0',{family:activeFamily});
    }else{

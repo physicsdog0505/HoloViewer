@@ -502,6 +502,20 @@
     if (!uState.loaded) return;
 
     if (!uState.authenticated) {
+      const meGuestLink = el("a", "mz-auth-btn mz-auth-avatar-only");
+      meGuestLink.href = "/me/";
+      meGuestLink.title = "我的觀看儀表板";
+      meGuestLink.setAttribute("aria-label", "我的觀看儀表板");
+      meGuestLink.appendChild(
+        svgIcon(
+          [
+            { d: "M4 17V9M9.5 17V5M15 17v-7", fill: "none", stroke: "currentColor", "stroke-width": "1.9", "stroke-linecap": "round" },
+          ],
+          "mz-auth-ico"
+        )
+      );
+      host.appendChild(meGuestLink);
+
       const loginBtn = el("button", "mz-auth-btn");
       loginBtn.type = "button";
       loginBtn.appendChild(
@@ -519,11 +533,20 @@
       return;
     }
 
+    const unreadCount =
+      root.HoloUser && typeof root.HoloUser.getUnreadSubtitleNotifs === "function"
+        ? root.HoloUser.getUnreadSubtitleNotifs().length
+        : 0;
     const userLink = el("a", "mz-auth-btn mz-auth-avatar-only");
-    userLink.href = "/me/";
+    userLink.style.position = "relative";
+    userLink.href = unreadCount > 0 ? "/me/?tab=saved" : "/me/";
     const displayName = (uState.user && uState.user.name) || "我的帳號";
-    userLink.title = `${displayName}（前往我的專區）`;
-    userLink.setAttribute("aria-label", `${displayName}（前往我的專區）`);
+    const labelText =
+      unreadCount > 0
+        ? `${displayName}（${unreadCount} 支收藏影片已完成中文字幕）`
+        : `${displayName}（前往我的專區）`;
+    userLink.title = labelText;
+    userLink.setAttribute("aria-label", labelText);
     if (uState.user && uState.user.avatar) {
       const img = el("img", "mz-auth-avatar");
       img.src = uState.user.avatar;
@@ -537,6 +560,9 @@
           "mz-auth-ico"
         )
       );
+    }
+    if (unreadCount > 0) {
+      userLink.appendChild(el("span", "hv-user-notif-dot", unreadCount > 9 ? "9+" : String(unreadCount)));
     }
     host.appendChild(userLink);
   }

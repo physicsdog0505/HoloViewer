@@ -2746,3 +2746,20 @@ html[data-theme="dark"] .tz-hero .tz-stats {
 .tz-tabs-scroll-hint:active {
   transform: translateY(-50%) scale(0.92);
 }
+
+/* CSP-safe component helpers replacing dynamic inline style="..." attributes */
+.tz-modal-vod-cta { margin-top: 12px; display: flex; justify-content: flex-end; }
+.tz-track-artist { color: var(--muted); margin-left: 8px; font-size: 13px; }
+.tz-track-vod-sub { font-size: 12px; color: var(--muted); margin-top: 2px; }
+.tz-inline-actions { display: flex; gap: 8px; align-items: center; }
+.tz-mt-4 { margin-top: 4px; }
+.tz-mt-10 { margin-top: 10px; }
+.tz-mt-14 { margin-top: 14px; }
+.tz-mb-16 { margin-bottom: 16px; }
+.tz-song-search-box { max-width: 480px; margin-bottom: 14px; }
+.tz-back-games-btn { padding-left: 0; margin-bottom: 4px; }
+.tz-series-title { margin: 0; font-size: 22px; }
+.tz-ep-summary { margin: 0 0 5px; font-size: 12.5px; line-height: 1.45; color: var(--muted); }
+.tz-toolbar-end-ctl { margin-left: auto; height: 34px; }
+.tz-short-date { font-size: 11px; color: var(--muted); }
+.tz-modal-tracklist { max-height: 60vh; border-top: 0; padding-top: 0; }

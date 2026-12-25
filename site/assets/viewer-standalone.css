@@ -1141,6 +1141,13 @@ body.immersive .viewer-workspace.workspace-focus.layout-primary{
  word-break:break-word;margin-top:2px
 }
 .vmc-item:hover .vmc-item-orig,.vmc-item:focus-visible .vmc-item-orig{display:block}
+.viewer-ptt .vmc-timeline{background:#12151b;border-color:rgba(255,255,255,.1);color:#e7e9ee}
+.viewer-ptt .vmc-summary{color:#e7e9ee}
+.viewer-ptt .vmc-summary:hover{background:rgba(255,255,255,.05)}
+.viewer-ptt .vmc-item{background:rgba(255,255,255,.04);border-color:rgba(255,255,255,.08);color:#e7e9ee}
+.viewer-ptt .vmc-item:hover{background:rgba(255,255,255,.09)}
+.viewer-ptt .vmc-item-text{color:#f1f3f7}
+.viewer-ptt .vmc-item-orig,.viewer-ptt .vmc-item-time{color:#9aa3b2}
 
 
 /* Contextual return pill when arriving from a Talent Zone (e.g. /ayame/) */

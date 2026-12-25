@@ -353,6 +353,12 @@ function readSavedCheckpoint(){
  const key=checkpointStorageKey();if(!key)return null;
  try{
   const row=JSON.parse(localStorage.getItem(key)||'null');
+  if(!STATIC_EVENT_MODE&&row?.aligned&&Number.isFinite(Number(row.baseOffset))){
+   segmentBaseOffsetSeconds=Number(row.baseOffset);
+   userOffsetSeconds=Number.isFinite(Number(row.userOffset))?Number(row.userOffset):0;
+   timelineAligned=true;
+   refreshOffsetUi();
+  }
   const seconds=parseCheckpointSeconds(row?.t);
   return seconds==null?null:seconds;
  }catch{return null}
@@ -365,9 +371,15 @@ function currentHostSeconds(){
 }
 function saveCheckpoint(){
  const seconds=currentHostSeconds(),key=checkpointStorageKey();
- if(seconds==null||!key||seconds<3)return false;
+ if(seconds==null||!key||(seconds<3&&!timelineAligned))return false;
  try{
-  localStorage.setItem(key,JSON.stringify({t:Math.round(seconds*10)/10,updated_at:new Date().toISOString()}));
+  const payload={t:Math.round(seconds*10)/10,updated_at:new Date().toISOString()};
+  if(!STATIC_EVENT_MODE&&timelineAligned){
+   payload.aligned=true;
+   payload.baseOffset=segmentBaseOffsetSeconds;
+   payload.userOffset=userOffsetSeconds;
+  }
+  localStorage.setItem(key,JSON.stringify(payload));
   return true;
  }catch{return false}
 }

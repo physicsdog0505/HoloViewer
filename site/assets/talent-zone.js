@@ -240,7 +240,7 @@
       : "https://www.youtube-nocookie.com";
     const embedSrc = `${embedOrigin}/embed/${encodeURIComponent(videoId)}?autoplay=1&rel=0${startParam}`;
     const extraBtn = vodLink
-      ? `<div style="margin-top:12px;display:flex;justify-content:flex-end;">
+      ? `<div class="tz-modal-vod-cta">
            <a class="tz-btn tz-btn-primary" href="${viewerUrl(videoId)}">${esc(t("watchWithSub"))}</a>
          </div>`
       : "";
@@ -599,10 +599,10 @@
               <div class="tz-song-row">
                 <div>
                   <strong>${esc(track.title)}</strong>
-                  ${track.artist ? `<span style="color:var(--muted);margin-left:8px;font-size:13px;">${esc(track.artist)}</span>` : ""}
-                  <div style="font-size:12px;color:var(--muted);margin-top:2px;">${esc(vod.date)} · ${esc(vod.title)}</div>
+                  ${track.artist ? `<span class="tz-track-artist">${esc(track.artist)}</span>` : ""}
+                  <div class="tz-track-vod-sub">${esc(vod.date)} · ${esc(vod.title)}</div>
                 </div>
-                <div style="display:flex;gap:8px;align-items:center;">
+                <div class="tz-inline-actions">
                   <button type="button" class="tz-btn tz-btn-ghost" data-play-track="${esc(vod.id)}" data-track-start="${track.t}" data-track-title="${esc(track.title)}" data-vod-title="${esc(vod.title)}">▶ ${formatDuration(track.t)} 播放</button>
                   <a class="tz-btn tz-btn-ghost" href="${viewerUrl(vod.id)}">繁中 VOD</a>
                 </div>
@@ -1053,17 +1053,17 @@
             <div class="tz-song-row">
               <div>
                 <strong>${esc(track.title)}</strong>
-                ${track.artist ? `<span style="color:var(--muted);margin-left:8px;font-size:13px;">${esc(track.artist)}</span>` : ""}
-                <div style="font-size:12px;color:var(--muted);margin-top:2px;">${esc(vod.date)} · ${esc(vod.title)}</div>
+                ${track.artist ? `<span class="tz-track-artist">${esc(track.artist)}</span>` : ""}
+                <div class="tz-track-vod-sub">${esc(vod.date)} · ${esc(vod.title)}</div>
               </div>
-              <div style="display:flex;gap:8px;">
+              <div class="tz-inline-actions">
                 <a class="tz-btn tz-btn-ghost" href="${musicUrl(vod.id, track.t)}">🎧 ${formatDuration(track.t)}</a>
                 <a class="tz-btn tz-btn-ghost" href="${viewerUrl(vod.id)}">繁中 VOD</a>
               </div>
             </div>`
             )
             .join("")}</div>`
-        : `<div class="tz-empty" style="margin-top:10px;">在 ${stats.song_tracks_count} 首已收錄歌回曲目中找不到「${esc(state.songQuery)}」。</div>`;
+        : `<div class="tz-empty tz-mt-10">在 ${stats.song_tracks_count} 首已收錄歌回曲目中找不到「${esc(state.songQuery)}」。</div>`;
     }
 
     els.status.textContent = "";
@@ -1092,12 +1092,12 @@
               : "";
           })()}
         </div>
-        <div class="tz-search-box" style="max-width:480px;margin-bottom:14px;">
+        <div class="tz-search-box tz-song-search-box">
           <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg>
           <input id="tzSongSearchInput" type="search" value="${esc(state.songQuery)}" placeholder="${esc(t("songSearchPlaceholder", { n: stats.song_tracks_count }))}">
         </div>
         ${songSearchHtml}
-        <div class="tz-grid" style="margin-top:14px;">${singingVods.map((v) => renderVodCard(v, { showTracklist: true })).join("")}</div>
+        <div class="tz-grid tz-mt-14">${singingVods.map((v) => renderVodCard(v, { showTracklist: true })).join("")}</div>
       </section>
     `;
 
@@ -1127,11 +1127,11 @@
       els.content.innerHTML = `
         <div class="tz-series-header">
           <div>
-            <button type="button" class="tz-link-btn" data-close-game="1" style="padding-left:0;margin-bottom:4px;">${esc(t("backToGames"))}</button>
-            <h2 style="margin:0;font-size:22px;">${esc(g.name)}</h2>
-            <p class="tz-section-sub" style="margin-top:4px;">${esc(t("epTotalMeta", { n: g.count, from: g.earliest_date, to: g.latest_date, genre: genreLabel(g.genre) }))}</p>
+            <button type="button" class="tz-link-btn tz-back-games-btn" data-close-game="1">${esc(t("backToGames"))}</button>
+            <h2 class="tz-series-title">${esc(g.name)}</h2>
+            <p class="tz-section-sub tz-mt-4">${esc(t("epTotalMeta", { n: g.count, from: g.earliest_date, to: g.latest_date, genre: genreLabel(g.genre) }))}</p>
           </div>
-          <div style="display:flex;gap:8px;align-items:center;">
+          <div class="tz-inline-actions">
             <button type="button" class="tz-btn tz-btn-ghost" data-toggle-series-order="1">
               ${esc(state.seriesOrder === "desc" ? t("sortDesc") : t("sortAsc"))}
             </button>
@@ -1151,7 +1151,7 @@
                   <img class="tz-ep-thumb" src="${thumbUrl(v.id)}" alt="${esc(v.title)}" loading="lazy">
                   <div class="tz-ep-info">
                     <h3>${esc(v.title)}</h3>
-                    ${v.summary_zh ? `<p style="margin:0 0 5px;font-size:12.5px;line-height:1.45;color:var(--muted);">${esc(v.summary_zh)}</p>` : ""}
+                    ${v.summary_zh ? `<p class="tz-ep-summary">${esc(v.summary_zh)}</p>` : ""}
                     <div class="tz-ep-sub">
                       <span>${esc(v.date)}</span>
                       ${v.duration ? `<span>⏱ ${formatDuration(v.duration)}</span>` : ""}
@@ -1195,7 +1195,7 @@
               </button>`
           )
           .join("")}
-        <select id="tzGameSort" class="tz-select" style="height:34px;margin-left:auto;" aria-label="Sort">
+        <select id="tzGameSort" class="tz-select tz-toolbar-end-ctl" aria-label="Sort">
           <option value="count" ${state.gameSort === "count" ? "selected" : ""}>${esc(t("sortCount"))}</option>
           <option value="recent" ${state.gameSort === "recent" ? "selected" : ""}>${esc(t("sortRecent"))}</option>
           <option value="oldest" ${state.gameSort === "oldest" ? "selected" : ""}>${esc(t("sortOldest"))}</option>
@@ -1291,7 +1291,7 @@
               `<button type="button" class="tz-chip ${state.programSub === s.id ? "active" : ""}" data-program-sub="${s.id}">${esc(s.label)}</button>`
           )
           .join("")}
-        <select id="tzProgramYear" class="tz-select" style="height:34px;margin-left:auto;" aria-label="Year">
+        <select id="tzProgramYear" class="tz-select tz-toolbar-end-ctl" aria-label="Year">
           <option value="all" ${state.programYear === "all" ? "selected" : ""}>${esc(t("allYears"))}</option>
           ${years.map((y) => `<option value="${y}" ${state.programYear === y ? "selected" : ""}>${y}</option>`).join("")}
         </select>
@@ -1379,7 +1379,7 @@
                 ${v.duration ? `<span class="tz-badge-br">${formatDuration(v.duration)}</span>` : ""}
               </div>
               <div class="tz-short-body">
-                <span style="font-size:11px;color:var(--muted);">${esc(v.date)}</span>
+                <span class="tz-short-date">${esc(v.date)}</span>
                 <h3>${esc(v.title)}</h3>
               </div>
             </button>`
@@ -1429,7 +1429,7 @@
               </button>`
           )
           .join("")}
-        <button type="button" class="tz-btn tz-btn-ghost" style="margin-left:auto;height:34px;" data-toggle-all-order="1">
+        <button type="button" class="tz-btn tz-btn-ghost tz-toolbar-end-ctl" data-toggle-all-order="1">
           ${esc(state.allOrder === "desc" ? t("sortDesc") : t("sortAsc"))}
         </button>
       </div>
@@ -1712,7 +1712,7 @@
           <h2>Voice Packs (${filtered.length})</h2>
           ${creditHtml}
         </div>
-        <div class="tz-filter-row" style="margin-bottom:16px;">
+        <div class="tz-filter-row tz-mb-16">
           ${[
             ["all", t("voiceAll")],
             ["asmr", t("voiceAsmr")],
@@ -2091,7 +2091,7 @@
           els.modalYtLink.removeAttribute("rel");
           els.modalYtLink.textContent = t("listenStreamOnly");
           els.modalBody.innerHTML = `
-            <ul class="tz-tracklist" style="max-height:60vh;border-top:0;padding-top:0;">
+            <ul class="tz-tracklist tz-modal-tracklist">
               ${vod.tracks
                 .map(
                   (tr) =>

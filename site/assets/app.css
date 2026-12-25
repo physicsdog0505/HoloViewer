@@ -1301,3 +1301,5 @@ html.home-preboot:not(.home-hydrated) #homeDynamic{visibility:hidden}
 }
 .watchalong-master-field{margin-top:14px}
 .source-choice-label{margin:0 0 8px;font-size:12px;font-weight:800;color:var(--muted,#5e5a54)}
+.home-quick-routes{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.home-quick-routes .subtle-action{text-decoration:none;display:inline-flex;align-items:center;min-height:34px;padding:6px 12px;font-size:13px;font-weight:700}

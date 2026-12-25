@@ -1781,8 +1781,8 @@
           if (statusEl) {
             statusEl.textContent = nextVal ? `已儲存暱稱「${nextVal}」` : "已清空，將使用預設名稱";
           }
-          if (global.HoloUser && typeof global.HoloUser.refreshUser === "function") {
-            global.HoloUser.refreshUser().catch(() => {});
+          if (global.HoloUser && typeof global.HoloUser.refresh === "function") {
+            global.HoloUser.refresh().catch(() => {});
           }
         } else if (statusEl) {
           statusEl.textContent = "儲存失敗，請稍後再試";
@@ -1975,16 +1975,10 @@
 
   function updateRangeControlStyles() {
     const sourceTabs = $("meSourceTabs")?.querySelectorAll("button[data-source]") || [];
-    for (const btn of sourceTabs) {
-      btn.addEventListener("click", () => {
-        currentSource = btn.dataset.source || "all";
-        for (const b of sourceTabs) {
-          const active = b.dataset.source === currentSource;
-          b.classList.toggle("active", active);
-          b.setAttribute("aria-selected", String(active));
-        }
-        loadDashboard();
-      });
+    for (const b of sourceTabs) {
+      const active = b.dataset.source === currentSource;
+      b.classList.toggle("active", active);
+      b.setAttribute("aria-selected", String(active));
     }
 
     const tabs = $("meRangeTabs").querySelectorAll("button[data-range]");
@@ -2399,7 +2393,7 @@
         video_title: r?.video_title || m.video_title || fv.target_id,
         channel_id: channelId,
         channel_name: r?.channel_name || m.channel_name || member?.name || "",
-        avatar: member?.avatar || "",
+        avatar: member?.avatar_url || member?.avatar || "",
         accent: member?.accent || "",
         watch_seconds: Number(r?.watch_seconds || 0),
         last_position: Number(r?.last_position || 0),

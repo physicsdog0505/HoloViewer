@@ -11,6 +11,7 @@
 <link rel="stylesheet" href="/assets/shared-shell.css?v=2">
 <link rel="stylesheet" href="/assets/ai-help.css">
 <link rel="stylesheet" href="/assets/user-system.css?v=6">
+<link rel="stylesheet" href="/assets/feedback-fab.css">
 <link rel="stylesheet" href="/assets/me-dashboard.css?v=9">
 <script src="/assets/site-theme.js"></script>
 <link rel="stylesheet" href="/assets/site-dark.css">
@@ -33,6 +34,14 @@
     <a href="/ptt-today/"><span class="rail-icon">PTT</span><span class="rail-label">PTT 今日專串</span></a>
   </nav>
 </aside>
+
+<nav class="mobile-bottom-dock" aria-label="手機主要功能">
+  <a data-mobile-dock-route="home" href="/" aria-label="今日直播"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5M5.5 10.5V20h13v-9.5M9.5 20v-5h5v5"/></svg></a>
+  <a data-mobile-dock-route="history" href="/history" aria-label="歷史直播"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg></a>
+  <a data-mobile-dock-route="music" href="/m" aria-label="HoloDocchi Music"><span aria-hidden="true">♪</span></a>
+  <a href="/daily/" aria-label="Docchi News 日報"><span>報</span></a>
+  <a data-mobile-dock-route="ptt" href="/ptt-today/" aria-label="PTT 今日專串"><span>PTT</span></a>
+</nav>
 
 <header class="client-topbar" data-oshi-slot="shell-topbar">
   <a class="mobile-top-brand" href="/">HoloDocchi</a>
@@ -263,6 +272,7 @@
         </div>
       </div>
       <div class="me-setting-footer">
+        <a href="/privacy/" class="me-status-text">隱私權政策 (Privacy Policy) →</a>
         <span id="meSettingStatus" class="me-status-text" aria-live="polite"></span>
         <button id="meClearAllBtn" class="me-danger-btn" type="button">清空站內觀看紀錄</button>
       </div>
@@ -275,6 +285,8 @@
 <script src="/assets/config.js"></script>
 <script src="/assets/user-system.js?v=12"></script>
 <script src="/assets/me-dashboard.js?v=18"></script>
+<script src="/assets/feedback-fab.js" defer></script>
 <script src="/assets/ai-help.js" defer></script>
+<script src="/assets/talent-origin.js" defer></script>
 </body>
 </html>

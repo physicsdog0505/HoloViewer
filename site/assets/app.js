@@ -42,7 +42,7 @@ function clientTopbarDate(day){
 // No title/name heuristic is allowed here.
 const TIME_HUB_MEMBERS=[
 "UCp6993wxpyDPHUpavwDFqgg|ときのそら|05-15|2017-09-07",
-"UCDqI2jOz0weumE8s7paEk6g|ロボ子さん|05-23|",
+"UCDqI2jOz0weumE8s7paEk6g|ロボ子さん|05-23|2018-03-04",
 "UC0TXe_LYZ4scaW2XMyi5_kw|AZKi|07-01|2018-11-15",
 "UC-hM6YJuNYVAmUWxeIr9FeA|さくらみこ|03-05|2018-08-01",
 "UC5CwaMl1eIgY8h02uZw7u8A|星街すいせい|03-22|2018-03-22",
@@ -256,7 +256,7 @@ function updateClientTopbar(routeName){
 
 
 let activeRoute='';
-function route(r){
+function route(r,{pushHistory=false,skipHistory=false}={}){
  // Hash query belongs to the session, not the route key.
  r=String(r||'').split('?')[0];
  if(!names[r])r='home';
@@ -301,7 +301,11 @@ function route(r){
   :r==='custom-session'&&location.hash.startsWith('#custom-session?')
    ?'/custom-view'+location.hash
    :canonicalPath;
- history.replaceState(null,'',sessionUrl);
+ if(!skipHistory){
+  const curUrl=location.pathname+location.search+location.hash;
+  if(pushHistory&&sessionUrl!==curUrl)history.pushState(null,'',sessionUrl);
+  else history.replaceState(null,'',sessionUrl);
+ }
  const viewerActive=r==='custom-session';
  if(!viewerActive)window.hvStopFocusCarousel?.();
  $('viewer-4174-css').media='not all';
@@ -1583,6 +1587,7 @@ $('historyHubPrev').onclick=()=>historyHubMoveMonth(-1);
 $('historyHubNext').onclick=()=>historyHubMoveMonth(1);
 $('historyHubSelectedAction').onclick=()=>historyHubGoDay(historyHubSelected);
 $('historyHubMemberSearch').addEventListener('keydown',event=>{
+ if(event.isComposing||event.keyCode===229)return;
  if(event.key!=='Enter')return;
  event.preventDefault();
  historyHubMemberQuery=String(event.target.value||'').trim();
@@ -2111,7 +2116,8 @@ function renderHistoryFacetCards({append=false}={}){
   if(id)historyRenderedVideoIds.add(id);
  }
  if(fragment.childNodes.length)list.append(fragment);
- const ids=new Set(rendered.map(item=>item.video_id));for(const id of selectedHomeVideos){if(!ids.has(id))selectedHomeVideos.delete(id)}if(!append||selectedHomeVideos.size)homeSelection();
+ const validPool=historyChannelSelection.size?historyChannelFacetSourceRows:rendered;
+ const ids=new Set(validPool.map(item=>item.video_id));for(const id of selectedHomeVideos){if(!ids.has(id))selectedHomeVideos.delete(id)}if(!append||selectedHomeVideos.size)homeSelection();
  $('history-empty').hidden=Boolean(rendered.length);
  const pagination=$('history-pagination');pagination.replaceChildren();
  if(!historyDiscoveryLoading&&(rendered.length<rows.length||historySearchSourceHasMore)){
@@ -3265,11 +3271,12 @@ function navigateSidebarLink(event,destination){
   if(event.detail>0)event.currentTarget.blur();
   return;
  }
- event.preventDefault();route(destination);
+ event.preventDefault();route(destination,{pushHistory:true});
  // Pointer clicks must not leave :focus-within latched after SPA navigation.
  // Keep keyboard focus for accessible navigation and rail expansion.
  if(event.detail>0)event.currentTarget.blur();
 }
+document.querySelectorAll('[data-home-quick]').forEach(link=>link.addEventListener('click',event=>navigateSidebarLink(event,link.dataset.homeQuick)));
 document.querySelectorAll('[data-route]').forEach(link=>link.addEventListener('click',event=>navigateSidebarLink(event,link.dataset.route)));
 document.querySelectorAll('[data-mobile-route]').forEach(link=>link.addEventListener('click',event=>navigateSidebarLink(event,link.dataset.mobileRoute)));
 document.querySelectorAll('[data-mobile-dock-route]').forEach(link=>link.addEventListener('click',event=>navigateSidebarLink(event,link.dataset.mobileDockRoute)));document.querySelectorAll('.rail-brand,.mobile-top-brand').forEach(link=>link.addEventListener('click',event=>navigateSidebarLink(event,'home')));$('mobileNavButton').onclick=()=>{const opening=$('mobileNav').hidden;$('mobileNav').hidden=!opening;$('mobileNavButton').setAttribute('aria-expanded',String(opening))};{
@@ -3293,6 +3300,7 @@ document.querySelectorAll('[data-mobile-dock-route]').forEach(link=>link.addEven
  $('historyNextDay').onclick=()=>historySetDay(shiftDay($('historyDate').value,1));
  $('historyYesterday').onclick=()=>historySetDay(historyBounds().latest);
  $('historySearch').addEventListener('keydown',event=>{
+  if(event.isComposing||event.keyCode===229)return;
   if(event.key!=='Enter')return;
   event.preventDefault();
   state.offset=0;resetHistoryDiscoveryTarget();
@@ -3305,13 +3313,18 @@ document.querySelectorAll('[data-mobile-dock-route]').forEach(link=>link.addEven
  });
 }
 window.addEventListener('popstate',()=>{
- if(location.pathname!=='/history')return;
- const params=new URLSearchParams(location.search),requested=params.get('date');
- $('historyDate').value=historyDateValid(requested)?requested:historyBounds().latest;
- $('historySearch').value=params.get('q')||'';
- historySubtitleDiscoveryEnabled=params.get(HISTORY_SUBTITLE_DISCOVERY_PARAM)===HISTORY_SUBTITLE_DISCOVERY_VALUE;
- historySubtitleFilterEnabled=!historySubtitleDiscoveryEnabled&&params.get(HISTORY_SUBTITLE_PARAM)===HISTORY_SUBTITLE_VALUE;
- state.offset=0;historyChannelSelection.clear();historyChannelFacetContext='';resetHistoryDiscoveryTarget();loadHistory();
+ const p=location.pathname;
+ const targetRoute=p==='/history'?'history':p==='/custom-view'?'single':p==='/collab'?'multi':p==='/watchalong'?'watchalong':'home';
+ if(targetRoute==='history'){
+  const params=new URLSearchParams(location.search),requested=params.get('date');
+  $('historyDate').value=historyDateValid(requested)?requested:historyBounds().latest;
+  $('historySearch').value=params.get('q')||'';
+  historySubtitleDiscoveryEnabled=params.get(HISTORY_SUBTITLE_DISCOVERY_PARAM)===HISTORY_SUBTITLE_DISCOVERY_VALUE;
+  historySubtitleFilterEnabled=!historySubtitleDiscoveryEnabled&&params.get(HISTORY_SUBTITLE_PARAM)===HISTORY_SUBTITLE_VALUE;
+  renderHistorySubtitleControls();
+  state.offset=0;historyChannelSelection.clear();historyChannelFacetContext='';resetHistoryDiscoveryTarget();
+ }
+ route(targetRoute,{skipHistory:true});
 });
 renderMulti();
 const hashRoute=location.hash.substring(1).split('?')[0];
@@ -3581,6 +3594,7 @@ function renderWatchalongPastRows(curatedHosts=new Set()){
  }
 }
 watchalongPastSearch?.addEventListener('keydown',event=>{
+ if(event.isComposing||event.keyCode===229)return;
  if(event.key!=='Enter')return;
  event.preventDefault();
  renderWatchalongPastRows(new Set((window.hvWatchalongCuratedHosts||[])));

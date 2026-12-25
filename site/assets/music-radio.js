@@ -736,7 +736,7 @@
       launchBtn.disabled = true;
       const nextNick = inNick.value.trim();
       if (nextNick !== savedNick && root.HoloUser && typeof root.HoloUser.updateSettings === "function") {
-        await root.HoloUser.updateSettings({ display_name: nextNick }).catch(() => {});
+        await root.HoloUser.updateSettings({ settings: { display_name: nextNick } }).catch(() => {});
       }
       const res = await apiFetch("/api/radio/rooms", {
         method: "POST",
@@ -1563,8 +1563,8 @@
         radioState.chatDisplayName = effective;
         radioState.chatEditingName = false;
         sendWsJson({ type: "chat_set_name", name: effective });
-        if (root.HoloUser && typeof root.HoloUser.refreshUser === "function") {
-          root.HoloUser.refreshUser().catch(() => {});
+        if (root.HoloUser && typeof root.HoloUser.refresh === "function") {
+          root.HoloUser.refresh().catch(() => {});
         }
         renderRadioChatIdentityBar();
         notify(nextVal ? `暱稱已更新為「${nextVal}」` : "已恢復預設名稱");

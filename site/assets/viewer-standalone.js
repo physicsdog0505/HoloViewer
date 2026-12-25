@@ -39,6 +39,7 @@ const rawStreamParams=[
  ...params.getAll('streams').flatMap(v=>String(v||'').split(','))
 ];
 const streams=[...new Set(rawStreamParams.map(extractStreamIdParam).filter(Boolean))].map(id=>({videoId:id,label:id,channelId:''}));
+const initialPrimaryStreamId=streams[0]?.videoId||'';
 const rawChParam=String(params.get('ch')||'').trim();
 if(streams.length===1&&/^UC[A-Za-z0-9_-]{22}$/.test(rawChParam)){
  streams[0].channelId=rawChParam;
@@ -574,7 +575,11 @@ function applyModeClass(){
 function buildViewerQuery({includeTimestamp=false,timestampSeconds=null}={}){
  const q=new URLSearchParams();
  if(streams.length>1)q.set('streams',streams.map(stream=>stream.videoId).join(','));
- else if(streams.length===1)q.set('stream',streams[0].videoId);
+ else if(streams.length===1){
+  q.set('stream',streams[0].videoId);
+  if(requestedDay&&streams[0].videoId===initialPrimaryStreamId)q.set('day',requestedDay);
+  if(rawChParam&&streams[0].videoId===initialPrimaryStreamId)q.set('ch',rawChParam);
+ }
  const preset=currentLayoutPreset()==='focus'?'focus':'sidebar';
  const resolvedPttMode=pttContext.mode==='live'?'live':(pttContext.mode==='vod'?'video':requestedPttMode);
  const preserveArchiveWindows=collabManaged||streams.length>1||resolvedPttMode==='video';
@@ -1615,6 +1620,11 @@ function commitSingleStream(row,id){
  audioMaster=0;
  const label=playerCards[0]?.querySelector('.player-label');
  if(label)label.textContent=playerDisplayLabel(streams[0]);
+ const bm=playerCards[0]?.querySelector('.player-bookmark');
+ if(bm){
+  bm.dataset.bookmarkVideoId=id;
+  window.HoloUser?.syncBookmarkButtons?.();
+ }
  renderControls();
  applyLayout();
  renderLiveRail(catalogRows);
@@ -1898,6 +1908,11 @@ function replaceTimelinePovSource(index,resolved){
  const row=collabRowFor(stream.videoId);
  stream.label=catalogName(row);
  const label=card?.querySelector('.player-label');if(label)label.textContent=playerDisplayLabel(stream);
+ const bm=card?.querySelector('.player-bookmark');
+ if(bm){
+  bm.dataset.bookmarkVideoId=stream.videoId;
+  window.HoloUser?.syncBookmarkButtons?.();
+ }
  const oldHost=card?.querySelector('.player-host');oldHost?.remove();
  if(card){
   const host=node('div',undefined,'player-host');host.id=playerHostId(stream);card.append(host);
@@ -3603,7 +3618,7 @@ function refreshMobileSubtitleAvailability(){
  }
  if(viewerSubtitleReportLink)viewerSubtitleReportLink.href=subtitleReportHref(videoId);
  if(!available&&mobileSubtitleText)mobileSubtitleText.textContent='';
- if(!available&&transcriptMode)setTranscriptMode(false);
+ if(!selection&&transcriptMode)setTranscriptMode(false);
  else if(transcriptMode&&transcriptVideoId!==videoId)renderTranscriptRows();
 }
 
@@ -3923,6 +3938,11 @@ function setTranscriptMode(open){
  if(vodTranscriptPane)vodTranscriptPane.hidden=!next;
  if(next){
   if(pttPanel)pttPanel.hidden=false;
+  if(vodTranscriptBack){
+   const activeTabBtn=document.querySelector('#discussionTabs [aria-selected="true"], #discussionTabs .active');
+   const tabName=activeTabBtn?String(activeTabBtn.textContent||'').replace(/\s*\(\d+\)\s*$/,'').trim():'';
+   vodTranscriptBack.textContent=tabName?`返回 ${tabName}`:'返回側欄';
+  }
   transcriptAutoFollow=true;
   if(vodTranscriptFollow)vodTranscriptFollow.hidden=true;
   renderTranscriptRows();
@@ -4269,6 +4289,7 @@ if('ResizeObserver' in window){
  pttResizeObserver.observe(pttPanel);
 }
 pttFeed.addEventListener('dblclick',event=>{
+ if(pttContext.mode!=='live')return;
  event.preventDefault();
  window.open('/ptt-today','_blank','noopener,noreferrer');
 });

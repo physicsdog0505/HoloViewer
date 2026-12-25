@@ -136,6 +136,7 @@
   function buildViewerHref(videoId, day, startSec) {
     const params = new URLSearchParams();
     params.set('stream', videoId);
+    params.set('ptt', 'video');
     if (day && /^\d{4}-\d{2}-\d{2}$/.test(day)) params.set('day', day);
     if (startSec > 0) params.set('t', String(Math.floor(startSec)));
     return '/viewer/?' + params.toString();
@@ -551,6 +552,7 @@
     // Sync with app.js: app.js submits search on Enter (or mobile keyboard Search)
     // and resets search when the input is cleared.
     searchInput.addEventListener('keydown', (e) => {
+      if (e.isComposing || e.keyCode === 229) return;
       if (e.key !== 'Enter') return;
       userPinnedTab = false;
       activeTab = 'streams';

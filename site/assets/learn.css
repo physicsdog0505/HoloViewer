@@ -322,8 +322,27 @@ body.learn-lesson-active {
 body.learn-lesson-active .client-rail,
 body.learn-lesson-active .mobile-bottom-dock,
 body.learn-lesson-active .learn-catalog-topbar,
+body.learn-lesson-active .feedback-fab,
 body.learn-lesson-active .feedback-fab-root {
   display: none !important;
+}
+
+.learn-textbook-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 10px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+  color: var(--brand-main, #a43d58);
+  background: color-mix(in srgb, var(--brand-main, #a43d58) 10%, transparent);
+  border: 1px solid color-mix(in srgb, var(--brand-main, #a43d58) 26%, transparent);
+}
+.learn-textbook-cta:hover {
+  background: color-mix(in srgb, var(--brand-main, #a43d58) 17%, transparent);
 }
 
 .learn-lesson-screen {

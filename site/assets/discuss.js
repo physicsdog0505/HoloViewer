@@ -502,6 +502,10 @@
       return;
     }
 
+    var ctxPrefix = String(window.__holodocchiDiscussContextTag || "");
+    if (ctxPrefix && body.indexOf(ctxPrefix.trim()) === -1 && (ctxPrefix.length + body.length) <= 500) {
+      body = ctxPrefix + body;
+    }
     var payload = {
       nickname: nickname,
       push_type: DEFAULT_PUSH_TYPE,
@@ -542,9 +546,28 @@
 
   function init() {
     var savedNick = readSavedNickname();
+    var contextTag = "";
+    try {
+      var initParams = new URLSearchParams(window.location.search);
+      var fromPage = String(initParams.get("from") || "").trim();
+      var fromVid = String(initParams.get("v") || "").trim();
+      var ctxParts = [];
+      if (/^\/[A-Za-z0-9/_-]{0,79}$/.test(fromPage) && fromPage !== "/discuss" && fromPage !== "/discuss/") {
+        ctxParts.push(fromPage);
+      }
+      if (/^[A-Za-z0-9_-]{11}$/.test(fromVid)) {
+        ctxParts.push("影片 " + fromVid);
+      }
+      if (ctxParts.length > 0) {
+        contextTag = "[" + ctxParts.join(" · ") + "] ";
+        setFormStatus("已自動附帶回報來源：" + ctxParts.join(" · "), "");
+      }
+    } catch (_e) {}
+
     if (savedNick && nickInput) {
       nickInput.value = savedNick;
     }
+    window.__holodocchiDiscussContextTag = contextTag;
 
     submitBtn.addEventListener("click", handleSubmit);
     bodyInput.addEventListener("keydown", function (ev) {

@@ -50,16 +50,10 @@
   }
 
   function ensureGoogleFont(fontFamily) {
+    // Strict CSP (`style-src 'self'`) disallows external fonts.googleapis.com stylesheets;
+    // system / local CJK fallback stacks defined on --oshi-font-display render cleanly with zero CSP errors.
     if (!fontFamily || loadedFonts.has(fontFamily)) return;
-    if (["Inter", "Noto Sans TC", "PingFang TC", "system-ui", "sans-serif", "serif", "monospace"].includes(fontFamily)) return;
     loadedFonts.add(fontFamily);
-    const id = "oshi-gfont-" + fontFamily.toLowerCase().replace(/[^a-z0-9]+/g, "-");
-    if (document.getElementById(id)) return;
-    const link = document.createElement("link");
-    link.id = id;
-    link.rel = "stylesheet";
-    link.href = "https://fonts.googleapis.com/css2?family=" + encodeURIComponent(fontFamily).replace(/%20/g, "+") + ":wght@500;700;800&display=swap";
-    document.head.appendChild(link);
   }
 
   function applyToDocument(state, liveChannelIds) {
