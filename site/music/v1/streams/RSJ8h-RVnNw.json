@@ -1,0 +1,93 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "RSJ8h-RVnNw",
+  "channel_id": "UCs9_O1tRPMQTHQ-N_L6FU2g",
+  "channel_name": "Takane Lui",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【 #ホロクリスマス歌枠リレー 】ソロライブのあの曲歌うZE☆【鷹嶺ルイ/ホロライブ】",
+  "published_at": "2026-12-24T10:58:51.000Z",
+  "duration_seconds": 1252,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "holodex",
+  "participants": [
+    "鷹嶺ルイ"
+  ],
+  "stream_summary_zh_tw": "《#ホロクリスマス歌枠リレー》棒次，獻唱個人演唱會曲目在內的〈ホロホーク〉、〈フクロウさん〉、〈ハートにピース〉與〈夢ができたの〉4 曲。",
+  "track_count": 4,
+  "playable_track_count": 4,
+  "talk_chapter_count": 0,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_9b8c6d2c24",
+      "start_seconds": 146,
+      "end_seconds": 349,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ホロホーク / HoloHawk",
+      "title_canonical": "ホロホーク / HoloHawk",
+      "original_artist": "鷹嶺ルイ",
+      "singers": [
+        "鷹嶺ルイ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_e693789431",
+      "start_seconds": 417,
+      "end_seconds": 595,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "フクロウさん / Owl",
+      "title_canonical": "フクロウさん / Owl",
+      "original_artist": "すりぃ",
+      "singers": [
+        "鷹嶺ルイ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_9ee4e9548a",
+      "start_seconds": 691,
+      "end_seconds": 860,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハートにピース / Heart&Peace",
+      "title_canonical": "ハートにピース / Heart&Peace",
+      "original_artist": "鷹嶺ルイ",
+      "singers": [
+        "鷹嶺ルイ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_6cbe0256de",
+      "start_seconds": 990,
+      "end_seconds": 1186,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夢ができたの / Yumegadekitano",
+      "title_canonical": "夢ができたの / Yumegadekitano",
+      "original_artist": "鷹嶺ルイ",
+      "singers": [
+        "鷹嶺ルイ"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [],
+  "clips": [],
+  "source_batch_id": "RSJ8h-RVnNw",
+  "source_generated_at": "2026-12-25T01:31:09Z"
+}

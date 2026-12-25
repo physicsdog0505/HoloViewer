@@ -1,0 +1,93 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "0bSWgylTnQY",
+  "channel_id": "UCgmPnx-EEeOrZSg5Tiw7ZRQ",
+  "channel_name": "Hakos Baelz",
+  "group": "EN",
+  "member_status": "active",
+  "title": "≪#ホロクリスマス歌枠リレー≫ XMAS KARAOKE RELAY!!",
+  "published_at": "2026-12-24T10:36:51.000Z",
+  "duration_seconds": 1406,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "holodex",
+  "participants": [
+    "Hakos Baelz"
+  ],
+  "stream_summary_zh_tw": "《#ホロクリスマス歌枠リレー》棒次，深情獻唱〈粉雪〉、〈momentum〉、〈White Destiny〉與〈アメフラシの歌～Beautiful Rain～〉4 曲。",
+  "track_count": 4,
+  "playable_track_count": 4,
+  "talk_chapter_count": 0,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_8552e366cf",
+      "start_seconds": 244,
+      "end_seconds": 577,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "粉雪 / Konayuki",
+      "title_canonical": "粉雪 / Konayuki",
+      "original_artist": "レミオロメン",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_cb87f5a3eb",
+      "start_seconds": 606,
+      "end_seconds": 858,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "momentum",
+      "title_canonical": "momentum",
+      "original_artist": "浜崎あゆみ",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_50f2a4ad08",
+      "start_seconds": 877,
+      "end_seconds": 1120,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "White Destiny",
+      "title_canonical": "White Destiny",
+      "original_artist": "石田燿子",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_b9dbb0ab66",
+      "start_seconds": 1122,
+      "end_seconds": 1408,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アメフラシの歌〜Beautiful Rain〜 / Amefurashi no Uta ~Beautiful Rain~",
+      "title_canonical": "アメフラシの歌〜Beautiful Rain〜 / Amefurashi no Uta ~Beautiful Rain~",
+      "original_artist": "ニケ・ルメルシエ(CV 前田玲奈) / Nike Lemercier, CV: Maeda Rena",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [],
+  "clips": [],
+  "source_batch_id": "0bSWgylTnQY",
+  "source_generated_at": "2026-12-25T01:31:09Z"
+}

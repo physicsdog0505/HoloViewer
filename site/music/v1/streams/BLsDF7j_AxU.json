@@ -19,7 +19,7 @@
   "track_count": 3,
   "playable_track_count": 3,
   "talk_chapter_count": 6,
-  "clip_count": 4,
+  "clip_count": 12,
   "tracks": [
     {
       "track_index": 1,
@@ -122,11 +122,63 @@
   ],
   "clips": [
     {
+      "clip_video_id": "-WSYZR_L79w",
+      "title": "Korone Told Chat to Never Leave. Not Even ONE of Them【Hololive】",
+      "channel_name": "Fugu Clips",
+      "published_at": null,
+      "duration_seconds": 250,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
       "clip_video_id": "6_KFaiweWwE",
       "title": "ころねまたかなたんに音量と機材調整助けてもらうw【戌神ころね/ホロライブ切り抜き】",
       "channel_name": "ホロDEV_ISの部屋",
       "published_at": null,
       "duration_seconds": 666,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "6xTsNgjc-HM",
+      "title": "【#shorts 切り抜き】旅行に行く新幹線の中でもう悲しくなるころさん【#戌神ころね/#ホロライブ】",
+      "channel_name": "ホロホロぶいちゅーぶch【切り抜き】",
+      "published_at": null,
+      "duration_seconds": 59,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "KjdA6iw8KsQ",
+      "title": "「どこから聞こえてるのこれ」謎の音にパニックのころね【ホロライブ切り抜き/戌神ころね】草コメランキング第2位 #shorts",
+      "channel_name": "ホロライブの草コメ",
+      "published_at": null,
+      "duration_seconds": 31,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "bMH_kIoZBfY",
+      "title": "【12月23日】ねねちは全拒否なのに猫だけ即決のアキロゼサンタ ほか【ホロライブ草コメントランキング TOP10】※ネタバレあり",
+      "channel_name": "ホロライブの草コメ",
+      "published_at": null,
+      "duration_seconds": 612,
       "source_start_seconds": null,
       "attach_type": "stream",
       "track_index": null,
@@ -148,6 +200,19 @@
       "needs_gemini_match": true
     },
     {
+      "clip_video_id": "gHW0eknqbJ8",
+      "title": "[hololive] All I Want For Christmas Is..",
+      "channel_name": "Jinyas Zero",
+      "published_at": null,
+      "duration_seconds": 145,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
       "clip_video_id": "iEYB36b6BZg",
       "title": "【Waterpark Simulator】プールをXmas仕様にした結果 最悪のレビューをされるころね【戌神ころね/ホロライブ切り抜き】",
       "channel_name": "エピログch【ホロライブ切り抜きエピソードログ】",
@@ -161,11 +226,50 @@
       "needs_gemini_match": true
     },
     {
+      "clip_video_id": "qrP98Degpbo",
+      "title": "アクセサリーが外せずケーキも椅子もくっついたままイブを迎えるころさん【ホロライブ切り抜き/戌神ころね】",
+      "channel_name": "ホロホロぶいちゅーぶch【切り抜き】",
+      "published_at": null,
+      "duration_seconds": 669,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
       "clip_video_id": "rIK3vCjmGDw",
       "title": "声が無限反響して増殖するころさんw【戌神ころね】 #Shorts  #ホロライブ #戌神ころね #vtuber #hololive",
       "channel_name": "エピログch【ホロライブ切り抜きエピソードログ】",
       "published_at": null,
       "duration_seconds": 46,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "regIsKGVxzA",
+      "title": "沁音想辦“全員雪花菈米\"企劃於是現場開始揪人ww【戌神沁音/戌神ころね】【ホロライブ切り抜き】【HOLOLIVE中文】",
+      "channel_name": "Teru ch. 大島輝【翻訳切り抜き】",
+      "published_at": null,
+      "duration_seconds": 195,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "wdVHaxTJQPI",
+      "title": "Korone hearing the voices inside her head",
+      "channel_name": "Just Egg-san",
+      "published_at": null,
+      "duration_seconds": 63,
       "source_start_seconds": null,
       "attach_type": "stream",
       "track_index": null,

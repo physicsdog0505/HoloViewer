@@ -1,0 +1,93 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "671VznP581g",
+  "channel_id": "UCqm3BQLlJfvkTsX_hvm0UmA",
+  "channel_name": "Tsunomaki Watame",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【 #ホロクリスマス歌枠リレー 】わためりーくりすます!今年も歌うよ🎤🐑【角巻わため/ホロライブ4期生】",
+  "published_at": "2026-12-24T13:20:17.000Z",
+  "duration_seconds": 1231,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "holodex",
+  "participants": [
+    "角巻わため"
+  ],
+  "stream_summary_zh_tw": "《#ホロクリスマス歌枠リレー》棒次，溫柔獻唱〈白い雪のプリンセスは〉、〈あくあ色ぱれっと〉等 4 首冬季與經典曲目。",
+  "track_count": 4,
+  "playable_track_count": 4,
+  "talk_chapter_count": 0,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_847fc089ff",
+      "start_seconds": 154,
+      "end_seconds": 413,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "白い雪のプリンセスは / The Snow White Princess is",
+      "title_canonical": "白い雪のプリンセスは / The Snow White Princess is",
+      "original_artist": "のぼる↑",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_2ce5e23b8e",
+      "start_seconds": 464,
+      "end_seconds": 733,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "#あくあ色ぱれっと / Aqua Iro Palette",
+      "title_canonical": "#あくあ色ぱれっと / Aqua Iro Palette",
+      "original_artist": "湊あくあ",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_a3e7329568",
+      "start_seconds": 741,
+      "end_seconds": 943,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "リスポーン!! / RESPAWN!!",
+      "title_canonical": "リスポーン!! / RESPAWN!!",
+      "original_artist": "角巻わため",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_7eed48353a",
+      "start_seconds": 962,
+      "end_seconds": 1112,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "MAKE IT, BREAK IT",
+      "title_canonical": "MAKE IT, BREAK IT",
+      "original_artist": "FLOW GLOW",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [],
+  "clips": [],
+  "source_batch_id": "671VznP581g",
+  "source_generated_at": "2026-12-25T01:31:13Z"
+}

@@ -1,0 +1,77 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "jb3byptTok8",
+  "channel_id": "UCt9H_RpQzhxzlyBxFqrdHqA",
+  "channel_name": "Fuwawa Abyssgard / Mococo Abyssgard",
+  "group": "EN",
+  "member_status": "active",
+  "title": "【#ホロクリスマス歌枠リレー】fluffy winter love songs on this christmas eve together  🐾 【FUWAWA SOLO】",
+  "published_at": "2026-12-24T13:55:10.000Z",
+  "duration_seconds": 1499,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "holodex",
+  "participants": [
+    "FUWAMOCO"
+  ],
+  "stream_summary_zh_tw": "《#ホロクリスマス歌枠リレー》Fuwawa 個人獨唱棒次，溫柔獻唱〈届かない恋〉、〈I hope so....〉、〈Powder Snow〉與〈悲しみの向こうへ〉4 首經典冬季戀歌。",
+  "track_count": 3,
+  "playable_track_count": 3,
+  "talk_chapter_count": 0,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_91b214abdd",
+      "start_seconds": 308,
+      "end_seconds": 603,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "届かない恋 / Todokanai Koi",
+      "title_canonical": "届かない恋 / Todokanai Koi",
+      "original_artist": "上原れな",
+      "singers": [
+        "FUWAMOCO"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_e7f886177c",
+      "start_seconds": 743,
+      "end_seconds": 1050,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "I hope so…",
+      "title_canonical": "I hope so…",
+      "original_artist": "池田春菜",
+      "singers": [
+        "FUWAMOCO"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_b43b92a6df",
+      "start_seconds": 1116,
+      "end_seconds": 1419,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "POWDER SNOW",
+      "title_canonical": "POWDER SNOW",
+      "original_artist": "AKKO",
+      "singers": [
+        "FUWAMOCO"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [],
+  "clips": [],
+  "source_batch_id": "jb3byptTok8",
+  "source_generated_at": "2026-12-25T01:31:14Z"
+}

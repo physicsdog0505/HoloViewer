@@ -1,0 +1,397 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "Q4ylzL2e0D4",
+  "channel_id": "UChpRPsAeSZn5DistGacR3iA",
+  "channel_name": "ACHRORA",
+  "group": "",
+  "member_status": "active",
+  "title": "【歌枠】クリスマスイブに、歌とお知らせのプレゼント✨🎁🎄【#あくろらクリスマス歌枠リレー】#ACHRORA",
+  "published_at": "2026-12-24T12:00:07.000Z",
+  "duration_seconds": 9783,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "ACHRORA - mekPark"
+  ],
+  "stream_summary_zh_tw": "ACHRORA 2 小時 42 分聖誕歌回接力，依序由琉海垣りらら（7 曲）、墨汐さやな（8 曲）、由比河ひなみ（6 曲，含電吉他演奏〈あわてんぼうのサンタクロース〉）演唱；發表 12/25 聖誕遊戲派對（13:00 Minecraft、15:00 瑪利歐賽車）、12/26 19:00 JST 半週年新衣裝剪影與發表會，並提醒 holoplus 問卷 12/26 21:59 JST 截止。",
+  "track_count": 23,
+  "playable_track_count": 23,
+  "talk_chapter_count": 0,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_8922d01e0c",
+      "start_seconds": 65,
+      "end_seconds": 305,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "1.クリスマスソング/back number(2015)",
+      "title_canonical": "1.クリスマスソング/back number(2015)",
+      "original_artist": null,
+      "singers": [
+        "ACHRORA - mekPark"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_5f8ae54470",
+      "start_seconds": 507,
+      "end_seconds": 747,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "2.恋人がサンタクロース/松任谷由実(1980)",
+      "title_canonical": "2.恋人がサンタクロース/松任谷由実(1980)",
+      "original_artist": null,
+      "singers": [
+        "ACHRORA - mekPark"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_729577b87e",
+      "start_seconds": 893,
+      "end_seconds": 1133,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "3.もぐもぐYUMMY!/猫又おかゆ(2021)",
+      "title_canonical": "3.もぐもぐYUMMY!/猫又おかゆ(2021)",
+      "original_artist": null,
+      "singers": [
+        "ACHRORA - mekPark"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_955030e500",
+      "start_seconds": 1162,
+      "end_seconds": 1402,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ユメノトビラ/μ's(2014)",
+      "title_canonical": "ユメノトビラ/μ's(2014)",
+      "original_artist": null,
+      "singers": [
+        "ACHRORA - mekPark"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_8be166e65d",
+      "start_seconds": 1464,
+      "end_seconds": 1704,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "5.僕たちはひとつの光/μ's(2015)",
+      "title_canonical": "5.僕たちはひとつの光/μ's(2015)",
+      "original_artist": null,
+      "singers": [
+        "ACHRORA - mekPark"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_2b97575892",
+      "start_seconds": 2071,
+      "end_seconds": 2311,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "6.初めての恋が終わる時/supercell feat.初音ミク(2008)",
+      "title_canonical": "6.初めての恋が終わる時/supercell feat.初音ミク(2008)",
+      "original_artist": null,
+      "singers": [
+        "ACHRORA - mekPark"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_7fac5c7570",
+      "start_seconds": 2465,
+      "end_seconds": 2705,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Our Bright Parade/hololive  IDOL PROJECT(2023)",
+      "title_canonical": "Our Bright Parade/hololive IDOL PROJECT(2023)",
+      "original_artist": null,
+      "singers": [
+        "ACHRORA - mekPark"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_6583644337",
+      "start_seconds": 2981,
+      "end_seconds": 3221,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "1.CHE.R.RY/YUI(2007)",
+      "title_canonical": "1.CHE.R.RY/YUI(2007)",
+      "original_artist": null,
+      "singers": [
+        "ACHRORA - mekPark"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_0e0cb393a3",
+      "start_seconds": 3266,
+      "end_seconds": 3474,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "2.ビビデバ/星街すいせい(2024)",
+      "title_canonical": "2.ビビデバ/星街すいせい(2024)",
+      "original_artist": null,
+      "singers": [
+        "ACHRORA - mekPark"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_fe46b3df51",
+      "start_seconds": 3486,
+      "end_seconds": 3726,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "白い雪のプリンセスは/のぼる↑ feat.初音ミク(2010)",
+      "title_canonical": "白い雪のプリンセスは/のぼる↑ feat.初音ミク(2010)",
+      "original_artist": null,
+      "singers": [
+        "ACHRORA - mekPark"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_eca06fda3f",
+      "start_seconds": 3758,
+      "end_seconds": 3985,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "4.BOW AND ARROW/米津玄師(2025)",
+      "title_canonical": "4.BOW AND ARROW/米津玄師(2025)",
+      "original_artist": null,
+      "singers": [
+        "ACHRORA - mekPark"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_c5155557b6",
+      "start_seconds": 3997,
+      "end_seconds": 4237,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "5.白日/King Gnu(2019)",
+      "title_canonical": "5.白日/King Gnu(2019)",
+      "original_artist": null,
+      "singers": [
+        "ACHRORA - mekPark"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_c177a03b17",
+      "start_seconds": 4301,
+      "end_seconds": 4541,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "6.粉雪/レミオロメン(2006)",
+      "title_canonical": "6.粉雪/レミオロメン(2006)",
+      "original_artist": null,
+      "singers": [
+        "ACHRORA - mekPark"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_7f661e1271",
+      "start_seconds": 4690,
+      "end_seconds": 4930,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "7.赤い糸/新垣結衣(2008)",
+      "title_canonical": "7.赤い糸/新垣結衣(2008)",
+      "original_artist": null,
+      "singers": [
+        "ACHRORA - mekPark"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_a54b1654a8",
+      "start_seconds": 5138,
+      "end_seconds": 5378,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Snow halation/μ's(2010)",
+      "title_canonical": "Snow halation/μ's(2010)",
+      "original_artist": null,
+      "singers": [
+        "ACHRORA - mekPark"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_dcb29af10d",
+      "start_seconds": 6110,
+      "end_seconds": 6350,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "1.あわてんぼうのサンタクロース/ 小林亜星(弾き語り)",
+      "title_canonical": "1.あわてんぼうのサンタクロース/ 小林亜星(弾き語り)",
+      "original_artist": null,
+      "singers": [
+        "ACHRORA - mekPark"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_79a534f868",
+      "start_seconds": 6367,
+      "end_seconds": 6607,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "2.三日月/綾香(2006)",
+      "title_canonical": "2.三日月/綾香(2006)",
+      "original_artist": null,
+      "singers": [
+        "ACHRORA - mekPark"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_bdd6b695c3",
+      "start_seconds": 6769,
+      "end_seconds": 7009,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "3.さくらんぼ/大塚愛(2003)",
+      "title_canonical": "3.さくらんぼ/大塚愛(2003)",
+      "original_artist": null,
+      "singers": [
+        "ACHRORA - mekPark"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 19,
+      "song_id": "song_2177fcfd86",
+      "start_seconds": 7203,
+      "end_seconds": 7443,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "4.Just Be Friends/Dixie Flatline feat.巡音ルカ(2009)",
+      "title_canonical": "4.Just Be Friends/Dixie Flatline feat.巡音ルカ(2009)",
+      "original_artist": null,
+      "singers": [
+        "ACHRORA - mekPark"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 20,
+      "song_id": "song_777a865fc7",
+      "start_seconds": 7630,
+      "end_seconds": 7870,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "なわとび/小泉花陽(CV.久保ユリカ)(2013)",
+      "title_canonical": "なわとび/小泉花陽(CV.久保ユリカ)(2013)",
+      "original_artist": null,
+      "singers": [
+        "ACHRORA - mekPark"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 21,
+      "song_id": "song_c9feb0cd60",
+      "start_seconds": 8059,
+      "end_seconds": 8299,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "6.有心論/RADWIMPS(2006)",
+      "title_canonical": "6.有心論/RADWIMPS(2006)",
+      "original_artist": null,
+      "singers": [
+        "ACHRORA - mekPark"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 22,
+      "song_id": "song_ad88431372",
+      "start_seconds": 8384,
+      "end_seconds": 8624,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "7.ファンサ/mona(CV.夏川椎菜)(2021)",
+      "title_canonical": "7.ファンサ/mona(CV.夏川椎菜)(2021)",
+      "original_artist": null,
+      "singers": [
+        "ACHRORA - mekPark"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 23,
+      "song_id": "song_3d68a0fa46",
+      "start_seconds": 8889,
+      "end_seconds": 9129,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "【お知らせコーナー！】",
+      "title_canonical": "【お知らせコーナー！】",
+      "original_artist": null,
+      "singers": [
+        "ACHRORA - mekPark"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [],
+  "clips": [],
+  "source_batch_id": "Q4ylzL2e0D4",
+  "source_generated_at": "2026-12-25T01:31:11Z"
+}

@@ -1,0 +1,93 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "wi3NqgeoJps",
+  "channel_id": "UCuI_opAVX6qbxZY-a-AxFuQ",
+  "channel_name": "Koganei Niko",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【 #ホロクリスマス歌枠リレー  】聖夜!ソリヤ!トラヤ!【虎金妃笑虎】",
+  "published_at": "2026-12-24T15:19:45.000Z",
+  "duration_seconds": 1221,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "holodex",
+  "participants": [
+    "虎金妃笑虎"
+  ],
+  "stream_summary_zh_tw": "《#ホロクリスマス歌枠リレー》共同主辦倒數第二棒，熱唱〈フライディ・チャイナタウン〉、〈永遠のあくる日〉、〈Amore〉與〈Everything〉4 曲。",
+  "track_count": 4,
+  "playable_track_count": 4,
+  "talk_chapter_count": 0,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_838ecdb3cd",
+      "start_seconds": 34,
+      "end_seconds": 227,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "フライディ・チャイナタウン / Fly-day Chinatown",
+      "title_canonical": "フライディ・チャイナタウン / Fly-day Chinatown",
+      "original_artist": "泰葉",
+      "singers": [
+        "虎金妃笑虎"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_4e9a73181d",
+      "start_seconds": 246,
+      "end_seconds": 485,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "永遠のあくる日 / Eien No Akuruhi",
+      "title_canonical": "永遠のあくる日 / Eien No Akuruhi",
+      "original_artist": "Ado",
+      "singers": [
+        "虎金妃笑虎"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_d2ba1cd3ed",
+      "start_seconds": 523,
+      "end_seconds": 798,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Amore",
+      "title_canonical": "Amore",
+      "original_artist": "ReoNa",
+      "singers": [
+        "虎金妃笑虎"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_a400f0d541",
+      "start_seconds": 863,
+      "end_seconds": 1225,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Everything",
+      "title_canonical": "Everything",
+      "original_artist": "MISIA",
+      "singers": [
+        "虎金妃笑虎"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [],
+  "clips": [],
+  "source_batch_id": "wi3NqgeoJps",
+  "source_generated_at": "2026-12-25T01:31:16Z"
+}

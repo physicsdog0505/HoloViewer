@@ -1,0 +1,123 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "6ygunCcVtdw",
+  "channel_id": "UC_vMYWcDjmfdpH6r4TTn1MQ",
+  "channel_name": "Kazama Iroha",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【#ホロクリスマス歌枠リレー】燃え尽きる魂の歌枠メリークリスマス🎄【風真いろは/ホロライブ】",
+  "published_at": "2026-12-24T08:20:51.000Z",
+  "duration_seconds": 1167,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "holodex",
+  "participants": [
+    "風真いろは"
+  ],
+  "stream_summary_zh_tw": "《#ホロクリスマス歌枠リレー》第 6 棒，全力獻唱〈気まぐれロマンティック〉、〈ローリンガール〉、〈IRIS OUT〉、〈メルト〉與〈白金ディスコ〉5 首燃曲與名曲。",
+  "track_count": 5,
+  "playable_track_count": 5,
+  "talk_chapter_count": 0,
+  "clip_count": 1,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_ab5df6e50f",
+      "start_seconds": 45,
+      "end_seconds": 287,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "気まぐれロマンティック",
+      "title_canonical": "気まぐれロマンティック",
+      "original_artist": "いきものがかり",
+      "singers": [
+        "風真いろは"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_7922ef0361",
+      "start_seconds": 333,
+      "end_seconds": 523,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ローリンガール / Rolling Girl",
+      "title_canonical": "ローリンガール / Rolling Girl",
+      "original_artist": "wowaka",
+      "singers": [
+        "風真いろは"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_6d80fe9722",
+      "start_seconds": 565,
+      "end_seconds": 710,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "IRIS OUT",
+      "title_canonical": "IRIS OUT",
+      "original_artist": "米津玄師",
+      "singers": [
+        "風真いろは"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_fd512b598c",
+      "start_seconds": 722,
+      "end_seconds": 979,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "メルト / Melt",
+      "title_canonical": "メルト / Melt",
+      "original_artist": "ryo (supercell)",
+      "singers": [
+        "風真いろは"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_a0537ab24e",
+      "start_seconds": 989,
+      "end_seconds": 1165,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "白金ディスコ / Platinum Disco (Short ver.)",
+      "title_canonical": "白金ディスコ / Platinum Disco (Short ver.)",
+      "original_artist": "阿良々木月火（井口裕香）",
+      "singers": [
+        "風真いろは"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [],
+  "clips": [
+    {
+      "clip_video_id": "Ndrw2tlz1N8",
+      "title": "メルト (mixed ver.) - ryo (supercell)【風真いろは】【歌回中文翻譯】",
+      "channel_name": "Fir3k0",
+      "published_at": null,
+      "duration_seconds": 258,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "6ygunCcVtdw",
+  "source_generated_at": "2026-12-25T01:31:05Z"
+}

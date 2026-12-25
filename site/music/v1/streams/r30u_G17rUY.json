@@ -1,0 +1,93 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "r30u_G17rUY",
+  "channel_id": "UC1iA6_NT4mtAcIII6ygrvCw",
+  "channel_name": "Todoroki Hajime",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【#ホロクリスマス歌枠リレー】クリスマスは今年もやってくる∼!【轟はじめ】",
+  "published_at": "2026-12-24T15:40:14.000Z",
+  "duration_seconds": 1213,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "holodex",
+  "participants": [
+    "轟はじめ"
+  ],
+  "stream_summary_zh_tw": "《#ホロクリスマス歌枠リレー》壓軸大結局棒次，獻唱〈恋愛サーキュレーション〉、〈また君に恋してる〉、〈白い雪のプリンセスは〉與〈Countach〉4 曲，為逾 9 小時馬拉松劃下句點。",
+  "track_count": 4,
+  "playable_track_count": 4,
+  "talk_chapter_count": 0,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_3c75c46bce",
+      "start_seconds": 124,
+      "end_seconds": 379,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "恋愛サーキュレーション / Renai Circulation",
+      "title_canonical": "恋愛サーキュレーション / Renai Circulation",
+      "original_artist": "千石撫子（花澤香菜）",
+      "singers": [
+        "轟はじめ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_4d8ca22b1e",
+      "start_seconds": 495,
+      "end_seconds": 754,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "また君に恋してる / Mata Kimi ni Koi Shiteru",
+      "title_canonical": "また君に恋してる / Mata Kimi ni Koi Shiteru",
+      "original_artist": "坂本冬美",
+      "singers": [
+        "轟はじめ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_5282f3c239",
+      "start_seconds": 839,
+      "end_seconds": 1011,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "白い雪のプリンセスは / Shiroi Yuki no Princess wa (Short ver.)",
+      "title_canonical": "白い雪のプリンセスは / Shiroi Yuki no Princess wa (Short ver.)",
+      "original_artist": "のぼる↑ feat. 初音ミク",
+      "singers": [
+        "轟はじめ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_550a2c28e9",
+      "start_seconds": 1057,
+      "end_seconds": 1195,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Countach (Short ver.)",
+      "title_canonical": "Countach (Short ver.)",
+      "original_artist": "轟はじめ",
+      "singers": [
+        "轟はじめ"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [],
+  "clips": [],
+  "source_batch_id": "r30u_G17rUY",
+  "source_generated_at": "2026-12-25T01:31:16Z"
+}

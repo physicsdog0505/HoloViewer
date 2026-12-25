@@ -1,0 +1,93 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "nifz9WhmamE",
+  "channel_id": "UCHsx4Hqa-1ORjQTh9TYDhww",
+  "channel_name": "Takanashi Kiara",
+  "group": "EN",
+  "member_status": "active",
+  "title": "【#ホロクリスマス歌枠リレー】karaoke wawa is real!! HO HO HO",
+  "published_at": "2026-12-24T12:20:58.000Z",
+  "duration_seconds": 1121,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "holodex",
+  "participants": [
+    "Takanashi Kiara"
+  ],
+  "stream_summary_zh_tw": "《#ホロクリスマス歌枠リレー》棒次，獻唱〈会いたいロンリークリスマス〉、〈ぴったりしたいX'mas!〉、〈100回のKISS〉與聖誕版〈MIRAGE〉4 曲。",
+  "track_count": 4,
+  "playable_track_count": 4,
+  "talk_chapter_count": 0,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_fd3bef5310",
+      "start_seconds": 154,
+      "end_seconds": 438,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "会いたいロンリークリスマス / Aitai Lonely Christmas",
+      "title_canonical": "会いたいロンリークリスマス / Aitai Lonely Christmas",
+      "original_artist": "℃-ute",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_9744fa61fe",
+      "start_seconds": 443,
+      "end_seconds": 650,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ぴったりしたいX'mas! / Pittari Shitai X'mas!",
+      "title_canonical": "ぴったりしたいX'mas! / Pittari Shitai X'mas!",
+      "original_artist": "プッチモニ",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_bde05ecc32",
+      "start_seconds": 684,
+      "end_seconds": 946,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "100回のKISS / 100 Kai No Kiss",
+      "title_canonical": "100回のKISS / 100 Kai No Kiss",
+      "original_artist": "松浦亜弥",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_2e6b0094e2",
+      "start_seconds": 953,
+      "end_seconds": 1099,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "MIRAGE (Christmas ver.)",
+      "title_canonical": "MIRAGE (Christmas ver.)",
+      "original_artist": "Takanashi Kiara",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [],
+  "clips": [],
+  "source_batch_id": "nifz9WhmamE",
+  "source_generated_at": "2026-12-25T01:31:12Z"
+}

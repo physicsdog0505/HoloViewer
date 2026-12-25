@@ -1,0 +1,109 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "aDeYH_Wp5wk",
+  "channel_id": "UCAWSyEs_Io8MtpY3m-zqILA",
+  "channel_name": "Momosuzu Nene",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【 #ホロクリスマス歌枠リレー 】6時が好きな女のクリスマス歌枠リレー!【 桃鈴ねね / hololive 】",
+  "published_at": "2026-12-24T08:59:48.000Z",
+  "duration_seconds": 1222,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "holodex",
+  "participants": [
+    "桃鈴ねね"
+  ],
+  "stream_summary_zh_tw": "《#ホロクリスマス歌枠リレー》第 8 棒，從〈俺ら東京さ行ぐだ〉搞笑開場，接著唱完〈ホーリーナイト〉、〈ドライフラワー〉、〈同担☆拒否〉與〈初めての恋が終わる時〉5 曲。",
+  "track_count": 5,
+  "playable_track_count": 5,
+  "talk_chapter_count": 0,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_35c4e1664f",
+      "start_seconds": 59,
+      "end_seconds": 232,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "俺ら東京さ行ぐだ / Ora Tokyo sa Iguda",
+      "title_canonical": "俺ら東京さ行ぐだ / Ora Tokyo sa Iguda",
+      "original_artist": "吉幾三",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_d545cff47f",
+      "start_seconds": 248,
+      "end_seconds": 428,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ホーリーナイト / Holy Night",
+      "title_canonical": "ホーリーナイト / Holy Night",
+      "original_artist": "逢坂大河(CV:釘宮理恵) & 川嶋亜美(CV:喜多村英梨)",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_605a34741f",
+      "start_seconds": 432,
+      "end_seconds": 714,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ドライフラワー / Dried Flower",
+      "title_canonical": "ドライフラワー / Dried Flower",
+      "original_artist": "優里",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_7ff2010f21",
+      "start_seconds": 717,
+      "end_seconds": 964,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "同担☆拒否  / Dontankyohi",
+      "title_canonical": "同担☆拒否 / Dontankyohi",
+      "original_artist": "HoneyWorks",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_a0f663c121",
+      "start_seconds": 977,
+      "end_seconds": 1230,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "初めての恋が終わる時 / Hajimeteno koiga owaru toki (Short ver.)",
+      "title_canonical": "初めての恋が終わる時 / Hajimeteno koiga owaru toki (Short ver.)",
+      "original_artist": "supercell & 初音ミク",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [],
+  "clips": [],
+  "source_batch_id": "aDeYH_Wp5wk",
+  "source_generated_at": "2026-12-25T01:31:06Z"
+}

@@ -1,0 +1,93 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "P1mfvW3qnEA",
+  "channel_id": "UCWQtYtq9EOB4-I5P-3fh8lA",
+  "channel_name": "Otonose Kanade",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【 #ホロクリスマス歌枠リレー 】22時から歌うよー!!メリークリスマス!!【音乃瀬奏】#ReGLOSS",
+  "published_at": "2026-12-24T13:00:42.000Z",
+  "duration_seconds": 1161,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "holodex",
+  "participants": [
+    "音乃瀬奏"
+  ],
+  "stream_summary_zh_tw": "《#ホロクリスマス歌枠リレー》棒次，獻唱〈星座になれたら〉、〈結び〉、〈アイシカケ〉與〈You＆合図〉4 曲。",
+  "track_count": 4,
+  "playable_track_count": 4,
+  "talk_chapter_count": 0,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_e8db132cde",
+      "start_seconds": 92,
+      "end_seconds": 345,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "星座になれたら / If I could be a constellation",
+      "title_canonical": "星座になれたら / If I could be a constellation",
+      "original_artist": "結束バンド",
+      "singers": [
+        "音乃瀬奏"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_b7d205ae00",
+      "start_seconds": 411,
+      "end_seconds": 616,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "結び / musubi",
+      "title_canonical": "結び / musubi",
+      "original_artist": "Ayumu Imazu",
+      "singers": [
+        "音乃瀬奏"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_f0ad603001",
+      "start_seconds": 688,
+      "end_seconds": 878,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アイシカケ / Aishikake",
+      "title_canonical": "アイシカケ / Aishikake",
+      "original_artist": "音乃瀬奏",
+      "singers": [
+        "音乃瀬奏"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_67ada46dd4",
+      "start_seconds": 956,
+      "end_seconds": 1112,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "You & 合図 / You & aIzu",
+      "title_canonical": "You & 合図 / You & aIzu",
+      "original_artist": "音乃瀬奏",
+      "singers": [
+        "音乃瀬奏"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [],
+  "clips": [],
+  "source_batch_id": "P1mfvW3qnEA",
+  "source_generated_at": "2026-12-25T01:31:12Z"
+}
