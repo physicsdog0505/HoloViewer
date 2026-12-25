@@ -19,7 +19,7 @@
   "track_count": 10,
   "playable_track_count": 10,
   "talk_chapter_count": 3,
-  "clip_count": 0,
+  "clip_count": 1,
   "tracks": [
     {
       "track_index": 1,
@@ -208,7 +208,21 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "ihX773NJ8CM",
+      "title": "Iofi Forgot What She Wants To Talk #vtuber #hololive #ioLyfe #Airani_Iofifteen #IOFORIA #iomemes",
+      "channel_name": "Tora Clips",
+      "published_at": null,
+      "duration_seconds": 32,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "a0ERhF40KPc",
   "source_generated_at": "2026-12-25T01:31:18Z"
 }

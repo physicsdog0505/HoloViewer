@@ -19,7 +19,7 @@
   "track_count": 4,
   "playable_track_count": 4,
   "talk_chapter_count": 0,
-  "clip_count": 0,
+  "clip_count": 2,
   "tracks": [
     {
       "track_index": 1,
@@ -87,7 +87,34 @@
     }
   ],
   "talk_chapters": [],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "3KL6Gh9dBBM",
+      "title": "聖誕番長祝大家聖誕快樂~#轟一 #轟はじめ#hololive翻譯 #vtuber #hololive中文 #hololive精華 #vtuber中文",
+      "channel_name": "桂の烤肉攤",
+      "published_at": null,
+      "duration_seconds": 22,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "8_MkTLVHlY4",
+      "title": "跟著歌曲搖擺超可愛的番長 #shorts #轟はじめ #hololive精華 #vtuber中文 #hololive #ホロライブ #vtuber #hololive中文",
+      "channel_name": "Mogamigawa",
+      "published_at": null,
+      "duration_seconds": 45,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r30u_G17rUY",
   "source_generated_at": "2026-12-25T01:31:16Z"
 }

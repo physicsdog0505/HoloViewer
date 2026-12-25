@@ -19,7 +19,7 @@
   "track_count": 3,
   "playable_track_count": 3,
   "talk_chapter_count": 4,
-  "clip_count": 4,
+  "clip_count": 5,
   "tracks": [
     {
       "track_index": 1,
@@ -150,6 +150,19 @@
       "channel_name": "【時坂】高性能ロボ子烤肉店【復健模式】",
       "published_at": null,
       "duration_seconds": 86,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "wYpsjAJkmjI",
+      "title": "새벽에 김치 먹고 잠 깬 로보코가 유일하게 쓸 줄 아는 한국어 #shorts [로보코] [홀로라이브]",
+      "channel_name": "홀로라이브 번역 봇",
+      "published_at": null,
+      "duration_seconds": 61,
       "source_start_seconds": null,
       "attach_type": "stream",
       "track_index": null,
