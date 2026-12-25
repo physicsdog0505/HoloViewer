@@ -1469,14 +1469,17 @@
 
   // YouTube Decks: Voice Clip Player, BGM (glory days) Player, and Finale Frosted MV (微熱) Player
   let ytApiRequested = false;
+  let ytSecondaryRequested = false;
   let ytVoicePlayer = null;
   let ytVoiceReady = false;
   let ytBgmPlayer = null;
   let ytBgmReady = false;
+  let ytBgmCuedVid = "";
   let ytFinalePlayer = null;
   let ytFinaleReady = false;
 
-  function ensureYouTubeApi() {
+  function ensureYouTubeApi(includeSecondary) {
+    if (includeSecondary !== false) ytSecondaryRequested = true;
     if (window.YT && window.YT.Player) {
       initYouTubeDecks();
       return;
@@ -1497,6 +1500,47 @@
   function initYouTubeDecks() {
     if (!state.overlayActive || !window.YT || !window.YT.Player) return;
     const originParam = window.location.protocol.startsWith("http") ? window.location.origin : undefined;
+
+    // Always preload the lightweight BGM player first (even on cover gate) so mobile tap gestures can start audio synchronously!
+    if (!ytBgmPlayer) {
+      const bgmVars = { playsinline: 1, controls: 0, rel: 0, loop: 1, modestbranding: 1 };
+      if (originParam) bgmVars.origin = originParam;
+      ytBgmPlayer = new window.YT.Player("rcYtBgmMount", {
+        width: "240",
+        height: "135",
+        videoId: OPENING_SYNC.vid,
+        playerVars: bgmVars,
+        events: {
+          onReady: () => {
+            ytBgmReady = true;
+            ytBgmCuedVid = OPENING_SYNC.vid;
+            ytBgmPlayer.setVolume(58);
+            if (state.muted) ytBgmPlayer.mute();
+            if (state.phase === "flowing" && state.overlayActive) {
+              if (state.bgmClock.active && state.t < BEATS[0].tEnd) {
+                startOpeningGlorySync();
+              } else {
+                syncBgmTrack();
+              }
+            } else {
+              try {
+                ytBgmPlayer.cueVideoById({ videoId: OPENING_SYNC.vid, startSeconds: OPENING_SYNC.ytStart });
+              } catch {}
+            }
+          },
+          onStateChange: (ev) => {
+            if (ev.data === 0 && state.phase === "flowing" && state.bgmStarted && state.overlayActive) {
+              try {
+                ytBgmPlayer.seekTo(OPENING_SYNC.ytStart, true);
+                ytBgmPlayer.playVideo();
+              } catch {}
+            }
+          }
+        }
+      });
+    }
+
+    if (!ytSecondaryRequested) return;
 
     if (!ytVoicePlayer) {
       const voiceVars = { playsinline: 1, controls: 0, disablekb: 1, fs: 0, rel: 0, modestbranding: 1, iv_load_policy: 3 };
@@ -1533,39 +1577,6 @@
             }
           },
           onError: () => stopVoiceClip()
-        }
-      });
-    }
-
-    if (!ytBgmPlayer) {
-      const bgmVars = { playsinline: 1, controls: 0, rel: 0, loop: 1, modestbranding: 1 };
-      if (originParam) bgmVars.origin = originParam;
-      ytBgmPlayer = new window.YT.Player("rcYtBgmMount", {
-        width: "320",
-        height: "180",
-        videoId: OPENING_SYNC.vid,
-        playerVars: bgmVars,
-        events: {
-          onReady: () => {
-            ytBgmReady = true;
-            ytBgmPlayer.setVolume(58);
-            if (state.muted) ytBgmPlayer.mute();
-            if (state.phase === "flowing" && state.overlayActive) {
-              if (state.bgmClock.active && state.t < BEATS[0].tEnd) {
-                startOpeningGlorySync();
-              } else {
-                syncBgmTrack();
-              }
-            }
-          },
-          onStateChange: (ev) => {
-            if (ev.data === 0 && state.phase === "flowing" && state.bgmStarted && state.overlayActive) {
-              try {
-                ytBgmPlayer.seekTo(OPENING_SYNC.ytStart, true);
-                ytBgmPlayer.playVideo();
-              } catch {}
-            }
-          }
         }
       });
     }
@@ -1648,15 +1659,21 @@
     state.bgmCurrentVol = state.muted ? 0 : 58;
     state.bgmTargetVol = state.muted ? 0 : 58;
 
-    ensureYouTubeApi();
-    if (ytBgmReady && ytBgmPlayer && ytBgmPlayer.loadVideoById) {
+    ensureYouTubeApi(true);
+    if (ytBgmReady && ytBgmPlayer && ytBgmPlayer.playVideo) {
       state.currentBgmVid = OPENING_SYNC.vid;
       state.bgmStarted = true;
       try {
         if (state.muted) ytBgmPlayer.mute();
         else ytBgmPlayer.unMute();
         ytBgmPlayer.setVolume(state.muted ? 0 : 58);
-        ytBgmPlayer.loadVideoById({ videoId: OPENING_SYNC.vid, startSeconds: OPENING_SYNC.ytStart });
+        if (ytBgmCuedVid === OPENING_SYNC.vid) {
+          ytBgmPlayer.seekTo(OPENING_SYNC.ytStart, true);
+          ytBgmPlayer.playVideo();
+        } else if (ytBgmPlayer.loadVideoById) {
+          ytBgmCuedVid = OPENING_SYNC.vid;
+          ytBgmPlayer.loadVideoById({ videoId: OPENING_SYNC.vid, startSeconds: OPENING_SYNC.ytStart });
+        }
       } catch {}
     }
   }
@@ -2152,6 +2169,9 @@
     if (state.hold) {
       els.stateTag.textContent = "◈ HOLD";
       els.stateTag.className = "rc-chrono-state-tag locked";
+    } else if (state.bgmClock.active && !state.bgmClock.playing && state.t < 0.05) {
+      els.stateTag.textContent = "♪ SYNCING...";
+      els.stateTag.className = "rc-chrono-state-tag running";
     } else if (info.locked) {
       els.stateTag.textContent = info.beat.id === "b1" ? "★ SSR ORIGIN" : (info.beat.clip ? "● VOICE LIVE" : "● LOCKED");
       els.stateTag.className = "rc-chrono-state-tag locked";
@@ -3167,6 +3187,8 @@
       state.hold = false;
       setPhase("cover");
       updateUI(evaluateTimeline(0));
+      // Preload only the lightweight BGM player on the Cover Gate so mobile tap starts audio synchronously!
+      ensureYouTubeApi(false);
     }
 
     cancelAnimationFrame(state.rafId);
@@ -3323,6 +3345,16 @@
     if (!state.overlayActive || state.phase === "cover" || state.phase === "ended") return;
     if (e.target.closest("button, a, header, .rc-horizon-compass, .rc-live-stage-box")) return;
     ensureAudio();
+    // If mobile browser is still waiting for audio unlock at t=0, use this tap to start BGM synchronously without canceling beat-sync!
+    if (state.bgmClock.active && !state.bgmClock.playing && state.t < 0.1 && ytBgmReady && ytBgmPlayer && ytBgmPlayer.playVideo) {
+      try {
+        if (!state.muted) ytBgmPlayer.unMute();
+        ytBgmPlayer.setVolume(state.muted ? 0 : 58);
+        ytBgmPlayer.seekTo(OPENING_SYNC.ytStart, true);
+        ytBgmPlayer.playVideo();
+      } catch {}
+      return;
+    }
     stopVoiceClip();
     state.bgmClock.active = false;
     state.drag = { wheel: false, startX: e.clientX, startT: state.t };
@@ -3404,7 +3436,7 @@
           } catch {}
         }
         if (!handled) {
-          if (now - state.bgmClock.waitStartAt < 3800) synced = true;
+          if (now - state.bgmClock.waitStartAt < 8500) synced = true;
           else state.bgmClock.active = false;
         }
       }
