@@ -6,11 +6,17 @@
     getLang: () => "zh",
     localizeSubTag: (s) => s,
     localizeGameName: (_id, name) => name,
+    localizeMemberName: (_id, name) => name,
+    localizeUnitPreset: (_id, label) => label,
+    localizeSocialSub: (s) => s,
     onChange: () => {},
   };
   const t = (k, vars) => i18n.t(k, vars);
   const locTag = (s) => (i18n.localizeSubTag ? i18n.localizeSubTag(s) : s);
   const locGame = (id, name) => (i18n.localizeGameName ? i18n.localizeGameName(id, name) : name);
+  const locMember = (id, name) => (i18n.localizeMemberName ? i18n.localizeMemberName(id, name) : name);
+  const locUnit = (id, label) => (i18n.localizeUnitPreset ? i18n.localizeUnitPreset(id, label) : label);
+  const locSocialSub = (s) => (i18n.localizeSocialSub ? i18n.localizeSocialSub(s) : s);
   const isZh = () => i18n.getLang() === "zh";
 
   function genreLabel(key) {
@@ -40,6 +46,8 @@
     searchInput: document.getElementById("tzSearchInput"),
     searchClear: document.getElementById("tzSearchClear"),
     randomBtn: document.getElementById("tzRandomBtn"),
+    replayIntroBtn: document.getElementById("tzReplayIntroBtn"),
+    jumpChronicleBtn: document.getElementById("tzJumpChronicleBtn"),
     newsStrip: document.getElementById("tzNewsStrip"),
     liveStrip: document.getElementById("tzLiveStrip"),
     recentStrip: document.getElementById("tzRecentStrip"),
@@ -96,7 +104,24 @@
     visitsDirection: "incoming",
     visitsMember: "all",
     visitsLimit: 40,
+    // Chronicle ("大事記") tab
+    chrIndexBuilt: false,
+    chrEntries: [],
+    chrDateMap: {},
+    chrMode: "curated",
+    chrSort: "desc",
+    chrHmYear: "2026",
+    chrLimitByYear: {},
+    chrOpenLedger: new Set(),
+    chrSpotlitDate: "",
+    chrBeaconCurDay: 0,
+    chrBeaconDstDay: 0,
+    chrBeaconRaf: 0,
   };
+
+  function hasChronicleTab() {
+    return Boolean(els.tabs && els.tabs.querySelector('[data-tab="chronicle"]'));
+  }
 
   function esc(str) {
     return String(str ?? "")
@@ -132,8 +157,31 @@
   }
 
   function thumbUrl(videoId) {
-    return `https://i.ytimg.com/vi/${encodeURIComponent(videoId)}/hqdefault.jpg`;
+    return `https://i.ytimg.com/vi/${encodeURIComponent(videoId)}/hq720.jpg`;
   }
+
+  function handleYtThumbFallback(img) {
+    if (!img || img.tagName !== "IMG") return;
+    const src = img.getAttribute("src") || "";
+    if (!src.includes("i.ytimg.com/vi/")) return;
+    if (src.endsWith("/hq720.jpg")) {
+      img.src = src.replace(/\/hq720\.jpg$/, "/hqdefault.jpg");
+    } else if (src.endsWith("/hqdefault.jpg") && img.dataset.thumbFallback !== "mq") {
+      img.dataset.thumbFallback = "mq";
+      img.src = src.replace(/\/hqdefault\.jpg$/, "/mqdefault.jpg");
+    }
+  }
+
+  document.addEventListener("error", (e) => {
+    handleYtThumbFallback(e.target);
+  }, true);
+
+  document.addEventListener("load", (e) => {
+    const img = e.target;
+    if (img && img.tagName === "IMG" && img.naturalWidth > 0 && img.naturalWidth <= 120) {
+      handleYtThumbFallback(img);
+    }
+  }, true);
 
   function viewerUrl(videoId) {
     const entry =
@@ -200,8 +248,10 @@
   function readUrlState() {
     const params = new URLSearchParams(location.search);
     const tab = params.get("tab");
-    if (["overview", "all", "music", "games", "programs", "nonlive", "visits", "voices"].includes(tab)) {
-      state.activeTab = tab;
+    if (["overview", "chronicle", "all", "music", "games", "programs", "nonlive", "visits", "voices"].includes(tab)) {
+      if (tab !== "chronicle" || hasChronicleTab()) {
+        state.activeTab = tab;
+      }
     }
     const game = params.get("game");
     if (game) state.selectedGameId = game;
@@ -267,7 +317,7 @@
         <img class="tz-social-avatar" src="${esc(lk.avatar)}" alt="${esc(lk.label)}" loading="eager">
         <span class="tz-social-info">
           <span class="tz-social-name">${esc(lk.label)}</span>
-          <span class="tz-social-handle">${esc(lk.sub || lk.badge || "")}</span>
+          <span class="tz-social-handle">${esc(locSocialSub(lk.sub || lk.badge || ""))}</span>
         </span>
       </a>
     `;
@@ -291,7 +341,9 @@
     const officialUrl = talent.official_url || talent.youtube_url || "#";
     const subName = i18n.getLang() === "en" ? talent.name_en : i18n.getLang() === "ja" ? "" : talent.name_zh;
     els.title.innerHTML = `<a class="tz-title-link" href="${esc(officialUrl)}" target="_blank" rel="noopener noreferrer"><span class="tz-title-main">${esc(talent.name_jp)}</span>${subName ? `<span class="tz-title-sub">${esc(subName)}</span>` : ""}<span class="tz-title-ext" aria-hidden="true">↗</span></a>`;
-    const rawBio = talent.bio || talent.tagline || "";
+    const rawBio =
+      (talent.bio_i18n && (talent.bio_i18n[lang] || talent.bio_i18n.zh)) ||
+      (talent.slug === "roboco" ? t("robocoBio") : (talent.bio || talent.tagline || ""));
     els.tagline.innerHTML = esc(rawBio).replace(
       /@([A-Za-z0-9_]{1,20})/g,
       '<a class="tz-bio-link" href="https://x.com/$1" target="_blank" rel="noopener noreferrer">@$1</a>'
@@ -312,9 +364,10 @@
     const uS = t("unitStream");
     const uM = t("unitSong");
     const uG = t("unitGame");
+    const yearsTargetTab = hasChronicleTab() ? "chronicle" : "all";
     const pills = [
       { label: t("statStreams"), val: `${stats.total_vods}${uS ? " " + uS : ""}`, highlight: true, tab: "all" },
-      { label: t("statYears"), val: stats.year_span, tab: "all" },
+      { label: t("statYears"), val: stats.year_span, highlight: hasChronicleTab(), tab: yearsTargetTab },
       { label: t("statHours"), val: `${stats.total_hours.toLocaleString()} hr`, tab: "programs", sub: "zatsudan" },
       { label: t("statSongs"), val: `${stats.original_songs_count + stats.cover_songs_count}${uM ? " " + uM : ""}`, tab: "music" },
       { label: t("statTracks"), val: `${stats.song_tracks_count}${uM ? " " + uM : ""}`, tab: "music", focusSong: true },
@@ -397,7 +450,7 @@
     if (v.collabs && v.collabs.length) {
       const names = v.collabs
         .slice(0, 2)
-        .map((id) => state.memberNameById.get(id) || id)
+        .map((id) => locMember(id, state.memberNameById.get(id) || id))
         .join("・");
       const extra = v.collabs.length > 2 ? ` +${v.collabs.length - 2}` : "";
       tags.push(`<span class="tz-tag">🤝 ${esc(names)}${extra}</span>`);
@@ -767,15 +820,15 @@
       return;
     }
     const heading = state.liveStreams.length && state.upcomingStreams.length
-      ? "Live & Upcoming Livestreams"
+      ? t("secLiveAndUpcoming")
       : state.liveStreams.length
-      ? "Live Now"
-      : "Upcoming Livestreams";
+      ? t("secLiveNow")
+      : t("secUpcoming");
 
     els.liveStrip.hidden = false;
     els.liveStrip.innerHTML = `
       <div class="tz-section-head">
-        <h2>${heading}</h2>
+        <h2>${esc(heading)}</h2>
       </div>
       <div class="tz-live-grid">
         ${all
@@ -964,7 +1017,7 @@
     }
     els.recentStrip.innerHTML = `
       <div class="tz-section-head">
-        <h2>Latest Streams</h2>
+        <h2>${esc(t("secLatestStreams"))}</h2>
         <button type="button" class="tz-link-btn" data-jump-tab="all">${esc(t("viewAll"))}</button>
       </div>
       <div class="tz-recent-grid">
@@ -997,6 +1050,43 @@
     `;
   }
 
+  function renderChronicleGatewaySection() {
+    if (!hasChronicleTab() || (state.data?.talent?.slug !== "roboco")) return "";
+    const eras = [
+      { dt: t("chrEra1Dt"), ttl: t("chrEra1Ttl"), sub: t("chrEra1Sub"), yr: "2018" },
+      { dt: t("chrEra2Dt"), ttl: t("chrEra2Ttl"), sub: t("chrEra2Sub"), yr: "2019" },
+      { dt: t("chrEra3Dt"), ttl: t("chrEra3Ttl"), sub: t("chrEra3Sub"), yr: "2021" },
+      { dt: t("chrEra4Dt"), ttl: t("chrEra4Ttl"), sub: t("chrEra4Sub"), yr: "2024" },
+      { dt: t("chrEra5Dt"), ttl: t("chrEra5Ttl"), sub: t("chrEra5Sub"), yr: "2026" },
+    ];
+    return `
+      <section class="tz-section">
+        <div class="tz-chr-gateway">
+          <div class="tz-chr-gw-head">
+            <h2>${esc(t("chrGatewayTitle"))}</h2>
+            <div class="tz-chr-gw-actions">
+              <button type="button" class="tz-btn tz-btn-ghost" data-replay-intro="1">${esc(t("chrGatewayReplay"))}</button>
+              <button type="button" class="tz-link-btn" data-jump-tab="chronicle">${esc(t("chrGatewayViewAll"))}</button>
+            </div>
+          </div>
+          <p class="tz-chr-gw-sub">${esc(t("chrGatewaySub"))}</p>
+          <div class="tz-chr-gw-steps">
+            ${eras
+              .map(
+                (er) => `
+              <button type="button" class="tz-chr-gw-step" data-jump-chr-year="${er.yr}">
+                <span class="tz-chr-gw-dt">${esc(er.dt)}</span>
+                <strong class="tz-chr-gw-ttl">${esc(er.ttl)}</strong>
+                <span class="tz-chr-gw-desc">${esc(er.sub)}</span>
+              </button>`
+              )
+              .join("")}
+          </div>
+        </div>
+      </section>
+    `;
+  }
+
   function renderOverview() {
     const { stats, featured_vod_ids, featured_game_ids, music_videos } = state.data;
     const featuredVods = featured_vod_ids.map((id) => state.vodById.get(id)).filter(Boolean);
@@ -1007,7 +1097,7 @@
     els.content.innerHTML = `
       <section class="tz-section">
         <div class="tz-section-head">
-          <h2>3D Live</h2>
+          <h2>${esc(t("sec3dLive"))}</h2>
           <button type="button" class="tz-link-btn" data-jump-tab="music">${esc(t("viewAllMusic"))}</button>
         </div>
         <div class="tz-grid">${featuredVods.map((v) => renderVodCard(v)).join("")}</div>
@@ -1015,7 +1105,7 @@
 
       <section class="tz-section">
         <div class="tz-section-head">
-          <h2>Original Songs</h2>
+          <h2>${esc(t("secOverviewOriginals"))}</h2>
           <button type="button" class="tz-link-btn" data-jump-tab="music">${esc(t("viewAllMusic"))}</button>
         </div>
         ${renderMusicCarousel(originals)}
@@ -1023,11 +1113,13 @@
 
       <section class="tz-section">
         <div class="tz-section-head">
-          <h2>Popular Games</h2>
+          <h2>${esc(t("secPopularGames"))}</h2>
           <button type="button" class="tz-link-btn" data-jump-tab="games">${esc(t("viewAllGames", { n: stats.game_titles_count }))}</button>
         </div>
         <div class="tz-game-grid">${featuredGames.map(renderGameCard).join("")}</div>
       </section>
+
+      ${renderChronicleGatewaySection()}
     `;
   }
 
@@ -1147,7 +1239,7 @@
             .map((v, idx) => {
               const epNum = state.seriesOrder === "asc" ? idx + 1 : eps.length - idx;
               const collabTxt = (v.collabs || []).length
-                ? `<span>🤝 ${esc(v.collabs.slice(0, 3).map((id) => state.memberNameById.get(id) || id).join("・"))}</span>`
+                ? `<span>🤝 ${esc(v.collabs.slice(0, 3).map((id) => locMember(id, state.memberNameById.get(id) || id)).join("・"))}</span>`
                 : "";
               return `
                 <a class="tz-episode-row" href="${viewerUrl(v.id)}">
@@ -1252,7 +1344,7 @@
           ${presets
             .map(
               (u) =>
-                `<button type="button" class="tz-chip ${state.collabUnit === u.id ? "active" : ""}" data-collab-unit="${esc(u.id)}">✨ ${esc(u.label)}</button>`
+                `<button type="button" class="tz-chip ${state.collabUnit === u.id ? "active" : ""}" data-collab-unit="${esc(u.id)}">✨ ${esc(locUnit(u.id, u.label))}</button>`
             )
             .join("")}
         </div>
@@ -1262,7 +1354,7 @@
             .map(
               (m) =>
                 `<button type="button" class="tz-chip ${state.collabMember === m.id ? "active" : ""}" data-collab-member="${esc(m.id)}">
-                  ${esc(m.name)}<span class="tz-chip-count">${m.count}</span>
+                  ${esc(locMember(m.id, m.name))}<span class="tz-chip-count">${m.count}</span>
                 </button>`
             )
             .join("")}
@@ -1714,7 +1806,7 @@
     els.content.innerHTML = `
       <section class="tz-section">
         <div class="tz-section-head tz-voice-head">
-          <h2>Voice Packs (${filtered.length})</h2>
+          <h2>${esc(t("secVoicePacks", { n: filtered.length }))}</h2>
           ${creditHtml}
         </div>
         <div class="tz-filter-row tz-mb-16">
@@ -1755,6 +1847,655 @@
     `;
   }
 
+  // ============================================================================
+  // Chronicle ("大事記") Tab — 52-Week Annual Heatmap + Coordinate Beacon + Timeline
+  // ============================================================================
+  const CHR_DAY_MS = 86400000;
+
+  function syncChronicleToolbarStickyTop() {
+    const subbar = document.querySelector(".tz-subbar");
+    const toolbar = els.content && els.content.querySelector(".tz-chr-toolbar");
+    if (!subbar || !toolbar) return;
+    const subStyle = window.getComputedStyle(subbar);
+    const subTop = parseFloat(subStyle.top) || 58;
+    toolbar.style.top = `${Math.round(subTop + subbar.offsetHeight + 4)}px`;
+  }
+
+  window.addEventListener("resize", syncChronicleToolbarStickyTop, { passive: true });
+  const CHR_ORIGIN_DAY = Math.round(Date.parse("2018-03-09T00:00:00Z") / CHR_DAY_MS);
+
+  const ROBOCO_SUBS_CURVE = [
+    ["2018-03-09", 0],
+    ["2018-05-07", 20000],
+    ["2019-06-02", 100000],
+    ["2020-08-22", 300000],
+    ["2021-03-20", 580000],
+    ["2022-05-02", 780000],
+    ["2023-05-23", 930000],
+    ["2024-04-12", 1000000],
+    ["2025-11-02", 1110000],
+    ["2026-10-10", 1200000],
+    ["2026-12-25", 1210000],
+  ];
+
+  // Trilingual milestone descriptions for flagship chronicle moments
+  const CURATED_NOTES_I18N = {
+    "s9x-a0yB-2g": {
+      ja: "初の全身3D立ち雑談生放送『ロボ子、ついに立ってしゃべる』。",
+      en: "First full-3D standing talk livestream: “Roboco Finally Stands and Talks.”",
+    },
+    "gGliH-d4D44": {
+      ja: "チャンネル登録者2万人突破記念、春夜の全身3Dお花見感謝配信。",
+      en: "Celebrating 20,000 subscribers beneath glowing 3D cherry blossoms.",
+    },
+    "UXuMSLOUhgs": {
+      ja: "初のソロオリジナル楽曲『FICTION』MV公開。透明感とエレクトロが融合した原点。",
+      en: "Debut solo original song “FICTION” MV—airy vocals woven into cool electronic beats.",
+    },
+    "B8y4N63ab8I": {
+      ja: "チャンネル登録者10万人銀盾突破を記念した全身3D配信。",
+      en: "Full-3D celebration stream marking 100,000 subscribers and her Silver Play Button.",
+    },
+    "Eck6xeVUp78": {
+      ja: "登録者30万人突破記念・初の全身3Dソロアイドルライブ開催。",
+      en: "300,000-subscriber celebration & her first full-3D solo idol concert.",
+    },
+    "7xP_6f3v49Q": {
+      ja: "活動3周年記念・全編バラード限定の3Dライブ『Robot Memory』。",
+      en: "3rd Anniversary all-ballad 3D concert “Robot Memory”.",
+    },
+    "5A_RqpENxvg": {
+      ja: "切なく優しい歌声が響くバラードオリジナル曲『コトノハ』MV。",
+      en: "Heartfelt ballad original song “Kotonoha” MV.",
+    },
+    "W2ynaIXlGb8": {
+      ja: "チヂミ料理オフコラボにて誕生した伝説のPON名場面「ネギとニラ事件」。",
+      en: "Legendary pancake off-collab comedy moment: “Green Onion vs. Garlic Chives”.",
+    },
+    "7v-5bEx1oNM": {
+      ja: "新機材歌枠の開幕、髪の毛が丸ごと消えたまま登場した伝説の「はげーぼー」放送事故。",
+      en: "Legendary broadcast PON where she slid onto her karaoke stream completely bald beneath floating cat ears.",
+    },
+    "h514IzBDefM": {
+      ja: "誕生日3Dライブとともに公開された代表オリジナル曲『glory days』MV。",
+      en: "Signature original anthem “glory days” MV released alongside her birthday 3D Live.",
+    },
+    "Ju5HSXJcN-0": {
+      ja: "6年間の軌跡が結実し、ろぼさーと共に登録者100万人金盾を迎えた歴史的歌枠。",
+      en: "Historic endurance karaoke stream crossing 1,000,000 subscribers alongside her fans.",
+    },
+    "b2gMqYqyBbE": {
+      ja: "フルアニメーション映像で描かれるオリジナル楽曲『with∅』MV。",
+      en: "Full-animation original music video “with∅”.",
+    },
+    "Q4CnanSxtLY": {
+      ja: "深夜の定例縦型歌枠『Midnight RBmelody #8』——艶やかな低音ボーカルが初見リスナーを魅了。",
+      en: "Late-night vertical karaoke “Midnight RBmelody #8” showcasing her captivating low register.",
+    },
+    "9uv6ihLUXtQ": {
+      ja: "深海3Dライブにて待望の1stソロアルバム『Jewel Memory』（新曲3曲を含む全10曲）と新曲『現世アリス』を発表。",
+      en: "Deep-sea 3D Live unveiling her 1st solo album “Jewel Memory” (10 tracks including 3 new songs) & “Utsushiyo Alice”.",
+    },
+    "_buc53b7gs8": {
+      ja: "1stアルバム『Jewel Memory』収録のリード新曲『現世アリス』MV。",
+      en: "Lead new track “Utsushiyo Alice” MV from her 1st solo album “Jewel Memory”.",
+    },
+    "L3u53Hflr_k": {
+      ja: "活動8年半の時を越えて実現した、ホロライブ0期生初のLive2D「新人初配信」。",
+      en: "Eight and a half years after launch—hololive Gen 0's miraculous first-ever Live2D “rookie debut stream”.",
+    },
+    "jCy5SoVLZqo": {
+      ja: "Live2Dお披露目翌日の耐久歌枠にてチャンネル登録者120万人を達成。",
+      en: "Endurance karaoke stream surpassing 1,200,000 subscribers the day after her Live2D debut.",
+    },
+    "uUckK82qZkM": {
+      ja: "『hololive Dreams』最新オリジナル楽曲『微熱 (slight fever)』Official Music Video。",
+      en: "“hololive Dreams” latest original song “slight fever (微熱)” Official Music Video.",
+    },
+  };
+
+  function parseChrDay(iso) {
+    const clean = String(iso || "").slice(0, 10).replace(/\./g, "-");
+    const ms = Date.parse(`${clean}T00:00:00Z`);
+    return Number.isFinite(ms) ? Math.round(ms / CHR_DAY_MS) : CHR_ORIGIN_DAY;
+  }
+
+  function formatChrDotDate(dayInt) {
+    return new Date(Math.round(dayInt) * CHR_DAY_MS).toISOString().slice(0, 10).replace(/-/g, ".");
+  }
+
+  function estimateRobocoSubs(iso) {
+    const d = parseChrDay(iso);
+    const firstD = parseChrDay(ROBOCO_SUBS_CURVE[0][0]);
+    if (d <= firstD) return 0;
+    for (let i = 1; i < ROBOCO_SUBS_CURVE.length; i++) {
+      const d0 = parseChrDay(ROBOCO_SUBS_CURVE[i - 1][0]);
+      const d1 = parseChrDay(ROBOCO_SUBS_CURVE[i][0]);
+      if (d <= d1) {
+        const v0 = ROBOCO_SUBS_CURVE[i - 1][1];
+        const v1 = ROBOCO_SUBS_CURVE[i][1];
+        const k = (d - d0) / Math.max(1, d1 - d0);
+        return Math.round(v0 + (v1 - v0) * k);
+      }
+    }
+    return 1210000;
+  }
+
+  function formatWeekdayLabel(iso) {
+    const m = /^(\d{4})-(\d{2})-(\d{2})/.exec(String(iso || ""));
+    if (!m) return "";
+    const dt = new Date(Number(m[1]), Number(m[2]) - 1, Number(m[3]));
+    const idx = dt.getDay();
+    const lang = i18n.getLang();
+    if (lang === "ja") return ["(日)", "(月)", "(火)", "(水)", "(木)", "(金)", "(土)"][idx];
+    if (lang === "en") return ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"][idx];
+    return ["週日", "週一", "週二", "週三", "週四", "週五", "週六"][idx];
+  }
+
+  function monthLabel(m) {
+    const lang = i18n.getLang();
+    if (lang === "en") {
+      return ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"][m - 1];
+    }
+    return `${m}月`;
+  }
+
+  function ensureChronicleIndex() {
+    if (state.chrIndexBuilt || !state.data) return;
+    state.chrIndexBuilt = true;
+
+    const entries = [];
+    const dateMap = {};
+    const seenIds = new Set();
+
+    const bumpDate = (dt, special, title) => {
+      if (!dt) return;
+      if (!dateMap[dt]) dateMap[dt] = { count: 0, special: false, titles: [] };
+      dateMap[dt].count += 1;
+      if (special) dateMap[dt].special = true;
+      if (title && dateMap[dt].titles.length < 2) dateMap[dt].titles.push(title);
+    };
+
+    const tlMilestones = new Set();
+    (state.data.timeline || []).forEach((yObj) => {
+      (yObj.milestones || []).forEach((ms) => {
+        if (ms.id) tlMilestones.add(ms.id);
+      });
+    });
+    const featSet = new Set(state.data.featured_vod_ids || []);
+    Object.keys(CURATED_NOTES_I18N).forEach((id) => tlMilestones.add(id));
+
+    (state.data.vods || []).forEach((v) => {
+      const dt = String(v.date || "").slice(0, 10);
+      const yr = dt.slice(0, 4);
+      if (!yr || yr.length !== 4) return;
+      seenIds.add(v.id);
+      const tags = v.sub_tags || [];
+      const is3d = tags.some((tg) => tg.includes("3D LIVE"));
+      const isOutfit = tags.some((tg) => tg.includes("新衣裝"));
+      const isAnniv = tags.some((tg) => tg.includes("生日／週年"));
+      const isMs = Boolean(v.is_milestone) || tlMilestones.has(v.id) || featSet.has(v.id);
+      const isCurated = isMs || v.category === "event" || is3d || isOutfit || isAnniv;
+      const stampKey = is3d
+        ? "chrStamp3dLive"
+        : isOutfit
+        ? "chrStampOutfit"
+        : isMs
+        ? "chrStampMilestone"
+        : "chrStampEvent";
+      bumpDate(dt, isCurated, v.title);
+      entries.push({
+        uid: `v-${v.id}`,
+        id: v.id,
+        kind: "vod",
+        date: dt,
+        year: yr,
+        mmdd: dt.slice(5).replace("-", "."),
+        title: v.title || "",
+        duration: Number(v.duration || 0),
+        hasZh: Boolean(v.has_zh_sub),
+        category: v.category || "game",
+        isCurated,
+        stampKey,
+        summaryZh: v.summary_zh || "",
+        tracksCount: Array.isArray(v.tracks) ? v.tracks.length : 0,
+      });
+    });
+
+    (state.data.music_videos || []).forEach((m) => {
+      const dt = String(m.date || "").slice(0, 10);
+      const yr = dt.slice(0, 4);
+      if (!yr || yr.length !== 4 || seenIds.has(m.id)) return;
+      seenIds.add(m.id);
+      bumpDate(dt, true, m.title);
+      entries.push({
+        uid: `m-${m.id}`,
+        id: m.id,
+        kind: "mv",
+        date: dt,
+        year: yr,
+        mmdd: dt.slice(5).replace("-", "."),
+        title: m.title || "",
+        duration: Number(m.duration || 0),
+        hasZh: Boolean(m.has_zh_sub),
+        category: "singing",
+        isCurated: true,
+        stampKey: m.kind === "original" ? "chrStampOrigMv" : "chrStampCoverMv",
+        summaryZh: m.summary_zh || "",
+        tracksCount: 0,
+      });
+    });
+
+    // Ensure 『微熱』 Official MV (uUckK82qZkM) is indexed in Chronicle if not yet in music_videos
+    if (state.data.talent?.slug === "roboco" && !seenIds.has("uUckK82qZkM")) {
+      seenIds.add("uUckK82qZkM");
+      bumpDate("2026-11-13", true, "【ホロドリ】『微熱』ロボ子さん (Official Music Video)");
+      entries.push({
+        uid: "m-uUckK82qZkM",
+        id: "uUckK82qZkM",
+        kind: "mv",
+        date: "2026-11-13",
+        year: "2026",
+        mmdd: "11.13",
+        title: "【ホロドリ】『微熱』ロボ子さん (Official Music Video)",
+        duration: 130,
+        hasZh: false,
+        category: "singing",
+        isCurated: true,
+        stampKey: "chrStampOrigMv",
+        summaryZh: "《hololive Dreams》最新個人原創曲《微熱 (slight fever)》官方 MV 公開。",
+        tracksCount: 0,
+      });
+    }
+
+    // Annual March 9 Debut & Anniversary Ceremony Anchors (2018–2026)
+    if (state.data.talent?.slug === "roboco") {
+      for (let y = 2018; y <= 2026; y++) {
+        const dt = `${y}-03-09`;
+        const anniv = y - 2018;
+        bumpDate(dt, true, "03.09");
+        entries.push({
+          uid: `c-${y}`,
+          id: "",
+          kind: "ceremony",
+          anniv,
+          date: dt,
+          year: String(y),
+          mmdd: "03.09",
+          title: "",
+          duration: 0,
+          hasZh: false,
+          category: "event",
+          isCurated: true,
+          stampKey: anniv === 0 ? "chrStampDebut" : "chrStampAnniv",
+          summaryZh: "",
+          tracksCount: 0,
+        });
+      }
+    }
+
+    state.chrEntries = entries;
+    state.chrDateMap = dateMap;
+
+    const latestDate = (state.data.vods && state.data.vods[0] && state.data.vods[0].date) || "2026-12-24";
+    state.chrBeaconCurDay = parseChrDay(latestDate);
+    state.chrBeaconDstDay = state.chrBeaconCurDay;
+    state.chrHmYear = latestDate.slice(0, 4) || "2026";
+  }
+
+  function localizedChrSummary(item) {
+    const lang = i18n.getLang();
+    if (item.kind === "ceremony") {
+      return item.anniv === 0 ? t("chrCeremonyDebutDesc") : t("chrCeremonyAnnivDesc", { n: item.anniv });
+    }
+    const custom = item.id && CURATED_NOTES_I18N[item.id];
+    if (lang !== "zh" && custom && custom[lang]) return custom[lang];
+    if (lang === "zh") return item.summaryZh || "";
+    return "";
+  }
+
+  function updateBeaconDom(dayVal) {
+    const elDate = document.getElementById("tzChrBeaconDate");
+    const elSubs = document.getElementById("tzChrBeaconSubs");
+    const elDay = document.getElementById("tzChrBeaconDay");
+    if (!elDate || !elSubs || !elDay) return;
+    const dotDate = formatChrDotDate(dayVal);
+    const iso = dotDate.replace(/\./g, "-");
+    const subs = estimateRobocoSubs(iso);
+    const relDays = Math.max(0, Math.round(dayVal - CHR_ORIGIN_DAY));
+    elDate.textContent = dotDate;
+    elSubs.textContent = t("chrBeaconSubs", { n: subs.toLocaleString("en-US") });
+    elDay.textContent = t("chrBeaconDay", { n: relDays.toLocaleString("en-US") });
+  }
+
+  function rollChronicleBeaconTo(iso) {
+    if (!iso) return;
+    state.chrBeaconDstDay = parseChrDay(iso);
+    if (state.chrBeaconRaf) return;
+    const step = () => {
+      const diff = state.chrBeaconDstDay - state.chrBeaconCurDay;
+      if (Math.abs(diff) < 0.75) {
+        state.chrBeaconCurDay = state.chrBeaconDstDay;
+        state.chrBeaconRaf = 0;
+      } else {
+        state.chrBeaconCurDay += diff * 0.24;
+        state.chrBeaconRaf = requestAnimationFrame(step);
+      }
+      updateBeaconDom(state.chrBeaconCurDay);
+    };
+    state.chrBeaconRaf = requestAnimationFrame(step);
+  }
+
+  window.addEventListener(
+    "scroll",
+    () => {
+      if (state.activeTab !== "chronicle" || state.query.trim()) return;
+      const rows = els.content.querySelectorAll("[data-tl-dt]");
+      for (let i = 0; i < rows.length; i++) {
+        if (rows[i].getBoundingClientRect().bottom >= 175) {
+          rollChronicleBeaconTo(rows[i].dataset.tlDt);
+          break;
+        }
+      }
+    },
+    { passive: true }
+  );
+
+  function renderChronicleTab() {
+    ensureChronicleIndex();
+    const years = ["2026", "2025", "2024", "2023", "2022", "2021", "2020", "2019", "2018"];
+    const hmYearNum = Number(state.chrHmYear) || 2026;
+    const jan1 = new Date(hmYearNum, 0, 1);
+    const gridStart = new Date(hmYearNum, 0, 1 - ((jan1.getDay() + 6) % 7));
+    const monthCols = {};
+    const sqHtml = [];
+    let activeDays = 0;
+    let annualTotalEntries = 0;
+
+    for (let w = 0; w < 53; w++) {
+      for (let d = 0; d < 7; d++) {
+        const cur = new Date(gridStart.getFullYear(), gridStart.getMonth(), gridStart.getDate() + w * 7 + d);
+        const cy = cur.getFullYear();
+        const cm = cur.getMonth() + 1;
+        const cd = cur.getDate();
+        const iso = `${cy}-${String(cm).padStart(2, "0")}-${String(cd).padStart(2, "0")}`;
+        if (cy === hmYearNum && cd === 1 && !monthCols[cm]) monthCols[cm] = w + 1;
+        if (cy !== hmYearNum) {
+          sqHtml.push('<span class="tz-hm-sq is-out" aria-hidden="true"></span>');
+          continue;
+        }
+        const rec = state.chrDateMap[iso];
+        const cnt = rec ? rec.count : 0;
+        if (cnt > 0) {
+          activeDays += 1;
+          annualTotalEntries += cnt;
+        }
+        const lv = cnt === 0 ? "" : cnt === 1 ? " lv-1" : cnt === 2 ? " lv-2" : cnt === 3 ? " lv-3" : " lv-4";
+        const sp = rec && rec.special ? " is-special" : "";
+        const hasCls = cnt > 0 ? " has-data" : "";
+        const label = cnt > 0
+          ? `${t("chrHeatmapCellCount", { date: iso, n: cnt })}${rec.titles.length ? " — " + rec.titles[0] : ""}`
+          : t("chrHeatmapCellEmpty", { date: iso });
+        sqHtml.push(
+          `<button type="button" class="tz-hm-sq${lv}${sp}${hasCls}" data-chr-date="${iso}" data-chr-tip="${esc(label)}" aria-label="${esc(label)}"></button>`
+        );
+      }
+    }
+
+    const monthBtnsHtml = [];
+    for (let m = 1; m <= 12; m++) {
+      const col = monthCols[m] || (m * 4 - 3);
+      const ym = `${hmYearNum}-${String(m).padStart(2, "0")}`;
+      monthBtnsHtml.push(
+        `<button type="button" class="tz-hm-m-btn" data-hm-col="${col}" data-chr-month="${ym}">${esc(monthLabel(m))}</button>`
+      );
+    }
+
+    const lang = i18n.getLang();
+    const wLabels = lang === "en"
+      ? ["Mon", "", "Wed", "", "Fri", "", ""]
+      : lang === "ja"
+      ? ["月", "", "水", "", "金", "", ""]
+      : ["一", "", "三", "", "五", "", ""];
+
+    const curatedTotal = state.chrEntries.filter((e) => e.isCurated).length;
+    const fullTotal = state.chrEntries.length;
+
+    const list = state.chrEntries
+      .filter((e) => (state.chrMode === "curated" ? e.isCurated : true))
+      .sort((a, b) => (state.chrSort === "desc" ? b.date.localeCompare(a.date) : a.date.localeCompare(b.date)));
+
+    const byYear = {};
+    list.forEach((e) => {
+      if (!byYear[e.year]) byYear[e.year] = [];
+      byYear[e.year].push(e);
+    });
+    const orderedYears = (state.chrSort === "desc" ? years : [...years].reverse()).filter(
+      (y) => byYear[y] && byYear[y].length
+    );
+
+    const chaptersHtml = orderedYears
+      .map((y) => {
+        const arr = byYear[y];
+        const lim = state.chrMode === "curated" ? 999 : (state.chrLimitByYear[y] || 40);
+        const rowsHtml = arr
+          .slice(0, lim)
+          .map((it) => {
+            const spotCls = state.chrSpotlitDate && state.chrSpotlitDate === it.date ? " is-spotlit" : "";
+            const wday = formatWeekdayLabel(it.date);
+            const stampTxt = it.stampKey === "chrStampAnniv" ? t("chrStampAnniv", { n: it.anniv }) : t(it.stampKey);
+            const summary = localizedChrSummary(it);
+            const dtNodeHtml = `
+              <div class="tz-tl-dt-col">
+                <strong>${esc(it.mmdd)}</strong>
+                ${wday ? `<span class="tz-tl-wday">${esc(wday)}</span>` : ""}
+              </div>
+              <div class="tz-tl-node-col"><span class="tz-tl-node"></span></div>
+            `;
+
+            if (it.isCurated) {
+              if (it.kind === "ceremony") {
+                const cerTitle = it.anniv === 0 ? t("chrCeremonyDebutTitle") : t("chrCeremonyAnnivTitle", { n: it.anniv });
+                return `
+                  <article class="tz-tl-row is-feat${spotCls}" data-tl-dt="${esc(it.date)}">
+                    ${dtNodeHtml}
+                    <div class="tz-tl-feat-card is-ceremony">
+                      <div class="tz-tl-body">
+                        <div>
+                          <div class="tz-tl-badges"><span class="tz-tl-stamp">${esc(stampTxt)}</span></div>
+                          <h4 class="tz-tl-title">${esc(cerTitle)}</h4>
+                          ${summary ? `<p class="tz-tl-summary">${esc(summary)}</p>` : ""}
+                        </div>
+                      </div>
+                    </div>
+                  </article>
+                `;
+              }
+
+              const dur = formatDuration(it.duration);
+              const mediaMeta = `${stampTxt} · ${it.date}`;
+              return `
+                <article class="tz-tl-row is-feat${spotCls}" data-tl-dt="${esc(it.date)}">
+                  ${dtNodeHtml}
+                  <div class="tz-tl-feat-card">
+                    <a class="tz-tl-media" href="${ytUrl(it.id)}" data-open-media="${esc(it.id)}" data-media-title="${esc(it.title)}" data-media-meta="${esc(mediaMeta)}" ${it.kind === "vod" ? 'data-media-vod="1"' : ""}>
+                      <img src="${thumbUrl(it.id)}" alt="${esc(it.title)}" loading="lazy">
+                      ${dur ? `<span class="tz-badge-br">${dur}</span>` : ""}
+                    </a>
+                    <div class="tz-tl-body">
+                      <div>
+                        <div class="tz-tl-badges">
+                          <span class="tz-tl-stamp">${esc(stampTxt)}</span>
+                          ${it.hasZh ? `<span class="tz-tl-zh-pill">${esc(t("chrZhSubPill"))}</span>` : ""}
+                          ${it.tracksCount ? `<span class="tz-tag">${esc(t("chrTracksBadge", { n: it.tracksCount }))}</span>` : ""}
+                        </div>
+                        <h4 class="tz-tl-title">${esc(it.title)}</h4>
+                        ${summary ? `<p class="tz-tl-summary">${esc(summary)}</p>` : ""}
+                      </div>
+                      <div class="tz-tl-actions">
+                        <button type="button" class="tz-btn tz-btn-ghost" data-open-media="${esc(it.id)}" data-media-title="${esc(it.title)}" data-media-meta="${esc(mediaMeta)}" ${it.kind === "vod" ? 'data-media-vod="1"' : ""}>${esc(t("chrPreviewBtn"))}</button>
+                        ${it.kind === "vod" ? `<a class="tz-link-btn" href="${viewerUrl(it.id)}">${esc(t("zhVodShort"))} →</a>` : `<a class="tz-link-btn" href="${ytUrl(it.id)}" target="_blank" rel="noopener noreferrer">${esc(t("openYoutube"))}</a>`}
+                      </div>
+                    </div>
+                  </div>
+                </article>
+              `;
+            }
+
+            const isOpen = state.chrOpenLedger.has(it.uid);
+            const dur = formatDuration(it.duration);
+            return `
+              <article class="tz-tl-row${spotCls}" data-tl-dt="${esc(it.date)}">
+                ${dtNodeHtml}
+                <div class="tz-tl-ledger" data-toggle-ledger="${esc(it.uid)}">
+                  <div class="tz-tl-ledger-top">
+                    <span class="tz-tl-ledger-ttl">${esc(it.title)}</span>
+                    <span class="tz-tl-ledger-meta">
+                      ${it.tracksCount ? `<span>${esc(t("chrTracksBadge", { n: it.tracksCount }))}</span>` : ""}
+                      ${it.hasZh ? `<span class="tz-tl-zh-pill">${esc(t("chrZhSubPill"))}</span>` : ""}
+                      ${dur ? `<span>${dur}</span>` : ""}
+                    </span>
+                  </div>
+                  ${
+                    isOpen
+                      ? `<div class="tz-tl-ledger-detail">
+                          <span>${esc(summary || categoryLabel(it.category))}</span>
+                          <div class="tz-inline-actions">
+                            <button type="button" class="tz-btn tz-btn-ghost" data-open-media="${esc(it.id)}" data-media-title="${esc(it.title)}" data-media-meta="${esc(it.date)}" data-media-vod="1">${esc(t("chrPreviewBtn"))}</button>
+                            <a class="tz-link-btn" href="${viewerUrl(it.id)}">${esc(t("zhVodShort"))} →</a>
+                          </div>
+                        </div>`
+                      : ""
+                  }
+                </div>
+              </article>
+            `;
+          })
+          .join("");
+
+        return `
+          <section class="tz-chr-year-sec" id="tz-chr-year-${y}">
+            <div class="tz-chr-year-head">
+              <h3>${esc(t("chrYearHeading", { y }))}</h3>
+              <span class="tz-chr-year-count">${esc(t("chrYearMeta", { n: arr.length }))}</span>
+            </div>
+            <div class="tz-plumb-wrap">${rowsHtml}</div>
+            ${
+              arr.length > lim
+                ? `<div class="tz-chr-more-wrap">
+                    <button type="button" class="tz-btn tz-btn-ghost" data-chr-more-year="${y}">
+                      ${esc(t("chrMoreYear", { y, cur: lim, total: arr.length }))}
+                    </button>
+                  </div>`
+                : ""
+            }
+          </section>
+        `;
+      })
+      .join("");
+
+    const initDotDate = formatChrDotDate(state.chrBeaconCurDay);
+    const initSubs = estimateRobocoSubs(initDotDate.replace(/\./g, "-"));
+    const initRelDays = Math.max(0, Math.round(state.chrBeaconCurDay - CHR_ORIGIN_DAY));
+
+    els.status.textContent = "";
+    els.content.innerHTML = `
+      <section class="tz-chr-matrix" aria-label="${esc(t("chrHeatmapTitle"))}">
+        <div class="tz-chr-matrix-top">
+          <div class="tz-chr-matrix-title-group">
+            <h2>${esc(t("chrHeatmapTitle"))}</h2>
+            <span class="tz-chr-matrix-stats">${esc(t("chrHeatmapStats", { year: state.chrHmYear, days: activeDays, count: annualTotalEntries }))}</span>
+          </div>
+          <div class="tz-chr-year-pills">
+            ${years
+              .map(
+                (y) =>
+                  `<button type="button" class="tz-chr-yr-chip${state.chrHmYear === y ? " active" : ""}" data-chr-hm-year="${y}">${y}</button>`
+              )
+              .join("")}
+          </div>
+        </div>
+        <div class="tz-hm-scroll">
+          <div class="tz-hm-inner">
+            <div class="tz-hm-months">${monthBtnsHtml.join("")}</div>
+            <div class="tz-hm-grid-wrap">
+              <div class="tz-hm-w-lbls" aria-hidden="true">
+                ${wLabels.map((w) => `<span>${esc(w)}</span>`).join("")}
+              </div>
+              <div class="tz-hm-grid">${sqHtml.join("")}</div>
+            </div>
+          </div>
+        </div>
+        <div class="tz-hm-foot">
+          <span class="tz-hm-hover-readout" id="tzHmHoverReadout">${esc(t("chrHeatmapHintDefault"))}</span>
+          <span class="tz-hm-legend">
+            <span>${esc(t("chrLegendLess"))}</span>
+            <span class="tz-hm-leg-sq"></span>
+            <span class="tz-hm-leg-sq lv-1"></span>
+            <span class="tz-hm-leg-sq lv-2"></span>
+            <span class="tz-hm-leg-sq lv-4"></span>
+            <span>${esc(t("chrLegendMore"))}</span>
+            <span class="tz-hm-leg-sq is-special"></span>
+            <span>${esc(t("chrLegendMilestone"))}</span>
+          </span>
+        </div>
+      </section>
+
+      <div class="tz-chr-toolbar">
+        <div class="tz-chr-mode-group">
+          <button type="button" class="tz-chip ${state.chrMode === "curated" ? "active" : ""}" data-chr-mode="curated">${esc(t("chrModeCurated", { n: curatedTotal }))}</button>
+          <button type="button" class="tz-chip ${state.chrMode === "full" ? "active" : ""}" data-chr-mode="full">${esc(t("chrModeFull", { n: fullTotal }))}</button>
+        </div>
+        <div class="tz-coord-beacon" aria-live="off">
+          <span class="tz-cb-bracket">[</span>
+          <span class="tz-cb-date" id="tzChrBeaconDate">${esc(initDotDate)}</span>
+          <span class="tz-cb-bracket">]</span>
+          <span class="tz-cb-sep">·</span>
+          <span class="tz-cb-subs" id="tzChrBeaconSubs">${esc(t("chrBeaconSubs", { n: initSubs.toLocaleString("en-US") }))}</span>
+          <span class="tz-cb-sep">·</span>
+          <span class="tz-cb-day" id="tzChrBeaconDay">${esc(t("chrBeaconDay", { n: initRelDays.toLocaleString("en-US") }))}</span>
+        </div>
+        <div class="tz-inline-actions">
+          <button type="button" class="tz-btn tz-btn-ghost" data-chr-toggle-sort="1">
+            ${esc(state.chrSort === "desc" ? t("chrSortDesc") : t("chrSortAsc"))}
+          </button>
+          <button type="button" class="tz-btn tz-btn-ghost" data-replay-intro="1">${esc(t("replayIntroBtn"))}</button>
+        </div>
+      </div>
+
+      <div class="tz-filter-bar">
+        ${orderedYears
+          .map(
+            (y) =>
+              `<button type="button" class="tz-chip" data-chr-scroll-year="${y}">${esc(t("chrYearJump", { y }))}</button>`
+          )
+          .join("")}
+      </div>
+
+      ${chaptersHtml}
+    `;
+
+    // CSP-safe gridColumn placement via CSSOM (avoids HTML inline styling)
+    els.content.querySelectorAll("[data-hm-col]").forEach((btn) => {
+      btn.style.gridColumn = btn.dataset.hmCol;
+    });
+    syncChronicleToolbarStickyTop();
+
+    const readout = document.getElementById("tzHmHoverReadout");
+    if (readout) {
+      const grid = els.content.querySelector(".tz-hm-grid");
+      if (grid) {
+        grid.addEventListener("pointerover", (e) => {
+          const sq = e.target.closest("[data-chr-tip]");
+          if (sq) readout.textContent = sq.dataset.chrTip;
+        });
+        grid.addEventListener("pointerleave", () => {
+          readout.textContent = t("chrHeatmapHintDefault");
+        });
+      }
+    }
+  }
+
   function renderActiveView() {
     clearInfiniteScroll();
     els.tabs.querySelectorAll(".tz-tab").forEach((btn) => {
@@ -1763,12 +2504,20 @@
       btn.setAttribute("aria-selected", String(on));
     });
 
-    if (state.query.trim()) {
+    const hasSearch = Boolean(state.query.trim());
+    if (els.recentStrip) {
+      els.recentStrip.hidden = hasSearch || state.activeTab === "chronicle";
+    }
+
+    if (hasSearch) {
       renderSearchResults(state.query);
       return;
     }
 
     switch (state.activeTab) {
+      case "chronicle":
+        renderChronicleTab();
+        break;
       case "all":
         renderAllStreamsTab();
         break;
@@ -1891,6 +2640,28 @@
 
     if (els.randomBtn) {
       els.randomBtn.addEventListener("click", pickRandomVod);
+    }
+
+    if (els.replayIntroBtn) {
+      els.replayIntroBtn.addEventListener("click", () => {
+        if (window.RobocoChronicleIntro && typeof window.RobocoChronicleIntro.replay === "function") {
+          window.RobocoChronicleIntro.replay();
+        }
+      });
+    }
+
+    if (els.jumpChronicleBtn) {
+      els.jumpChronicleBtn.addEventListener("click", () => {
+        if (!hasChronicleTab()) return;
+        state.activeTab = "chronicle";
+        state.selectedGameId = null;
+        state.query = "";
+        if (els.searchInput) els.searchInput.value = "";
+        if (els.searchClear) els.searchClear.hidden = true;
+        syncUrl();
+        renderActiveView();
+        scrollToSubbar();
+      });
     }
 
     if (els.energyModal) {
@@ -2129,6 +2900,125 @@
         return;
       }
 
+      if (e.target.closest("[data-replay-intro]")) {
+        if (window.RobocoChronicleIntro && typeof window.RobocoChronicleIntro.replay === "function") {
+          window.RobocoChronicleIntro.replay();
+        }
+        return;
+      }
+
+      const jumpChrYr = e.target.closest("[data-jump-chr-year]");
+      if (jumpChrYr) {
+        const yr = jumpChrYr.dataset.jumpChrYear;
+        state.activeTab = "chronicle";
+        state.chrHmYear = yr;
+        state.selectedGameId = null;
+        syncUrl();
+        renderActiveView();
+        requestAnimationFrame(() => {
+          const sec = document.getElementById(`tz-chr-year-${yr}`);
+          if (sec) {
+            const top = sec.getBoundingClientRect().top + window.scrollY - 168;
+            window.scrollTo({ top: Math.max(0, top), behavior: "smooth" });
+          } else {
+            scrollToSubbar();
+          }
+        });
+        return;
+      }
+
+      const chrHmYearBtn = e.target.closest("[data-chr-hm-year]");
+      if (chrHmYearBtn) {
+        state.chrHmYear = chrHmYearBtn.dataset.chrHmYear;
+        renderChronicleTab();
+        return;
+      }
+
+      const chrModeBtn = e.target.closest("[data-chr-mode]");
+      if (chrModeBtn) {
+        state.chrMode = chrModeBtn.dataset.chrMode === "full" ? "full" : "curated";
+        state.chrSpotlitDate = "";
+        renderChronicleTab();
+        return;
+      }
+
+      if (e.target.closest("[data-chr-toggle-sort]")) {
+        state.chrSort = state.chrSort === "desc" ? "asc" : "desc";
+        renderChronicleTab();
+        return;
+      }
+
+      const chrScrollYr = e.target.closest("[data-chr-scroll-year]");
+      if (chrScrollYr) {
+        const yr = chrScrollYr.dataset.chrScrollYear;
+        state.chrHmYear = yr;
+        const sec = document.getElementById(`tz-chr-year-${yr}`);
+        if (sec) {
+          const top = sec.getBoundingClientRect().top + window.scrollY - 168;
+          window.scrollTo({ top: Math.max(0, top), behavior: "smooth" });
+        }
+        return;
+      }
+
+      const chrMoreYr = e.target.closest("[data-chr-more-year]");
+      if (chrMoreYr) {
+        const yr = chrMoreYr.dataset.chrMoreYear;
+        state.chrLimitByYear[yr] = (state.chrLimitByYear[yr] || 40) + 60;
+        renderChronicleTab();
+        return;
+      }
+
+      const chrMonthBtn = e.target.closest("[data-chr-month]");
+      if (chrMonthBtn) {
+        const ym = chrMonthBtn.dataset.chrMonth;
+        const yr = ym.slice(0, 4);
+        ensureChronicleIndex();
+        const hasCuratedInMonth = state.chrEntries.some((x) => x.isCurated && x.date.startsWith(ym));
+        if (!hasCuratedInMonth && state.chrMode === "curated") {
+          state.chrMode = "full";
+        }
+        state.chrLimitByYear[yr] = 999;
+        renderChronicleTab();
+        requestAnimationFrame(() => {
+          const hit = els.content.querySelector(`[data-tl-dt^="${ym}"]`) || document.getElementById(`tz-chr-year-${yr}`);
+          if (hit) {
+            const top = hit.getBoundingClientRect().top + window.scrollY - 172;
+            window.scrollTo({ top: Math.max(0, top), behavior: "smooth" });
+          }
+        });
+        return;
+      }
+
+      const chrDateBtn = e.target.closest("[data-chr-date]");
+      if (chrDateBtn && chrDateBtn.classList.contains("has-data")) {
+        const dt = chrDateBtn.dataset.chrDate;
+        const yr = dt.slice(0, 4);
+        ensureChronicleIndex();
+        const hasCuratedOnDate = state.chrEntries.some((x) => x.isCurated && x.date === dt);
+        if (!hasCuratedOnDate) state.chrMode = "full";
+        state.chrLimitByYear[yr] = 999;
+        state.chrSpotlitDate = dt;
+        renderChronicleTab();
+        rollChronicleBeaconTo(dt);
+        requestAnimationFrame(() => {
+          const hit = els.content.querySelector(`[data-tl-dt="${dt}"]`);
+          if (hit) {
+            const top = hit.getBoundingClientRect().top + window.scrollY - 176;
+            window.scrollTo({ top: Math.max(0, top), behavior: "smooth" });
+          }
+        });
+        return;
+      }
+
+      const ledgerToggle = e.target.closest("[data-toggle-ledger]");
+      if (ledgerToggle && !e.target.closest("a, button")) {
+        const uid = ledgerToggle.dataset.toggleLedger;
+        if (state.chrOpenLedger.has(uid)) state.chrOpenLedger.delete(uid);
+        else state.chrOpenLedger.add(uid);
+        renderChronicleTab();
+        return;
+      }
+
       const openMedia = e.target.closest("[data-open-media]");
       if (openMedia) {
         e.preventDefault();
@@ -2137,6 +3027,7 @@
           title: openMedia.dataset.mediaTitle,
           meta: openMedia.dataset.mediaMeta,
           isShort: openMedia.dataset.mediaShort === "1",
+          vodLink: openMedia.dataset.mediaVod === "1",
         });
       }
     });
