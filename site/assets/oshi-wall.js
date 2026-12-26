@@ -180,8 +180,11 @@
         mascotBox.appendChild(crestEl);
         mascotBox.appendChild(el("span", "oshi-skin-mascot-sep"));
       }
+      const activeMascot = typeof engine.getMascotVariant === "function"
+        ? engine.getMascotVariant(m.member_key)
+        : null;
       const pixEl = engine.createIconElement(m.member_key, { size: 30, usePixelAsset: true });
-      pixEl.title = `2D 像素吉祥物：${m.icon_slot?.pixel_mascot_available?.mascot_name || m.icon_slot?.pixel_mascot_available?.svg_file || ""}`;
+      pixEl.title = `2D 像素吉祥物：${activeMascot?.label_zh || m.icon_slot?.pixel_mascot_available?.mascot_name || m.icon_slot?.pixel_mascot_available?.svg_file || ""}`;
       mascotBox.appendChild(pixEl);
       head.appendChild(mascotBox);
       card.appendChild(head);
@@ -201,6 +204,39 @@
 
       if (m.greeting) {
         card.appendChild(el("p", "oshi-greeting", m.greeting));
+      }
+
+      // Optional selectable mascot pills (e.g. #09 Matsuri 2 choices, #51 FUWAMOCO 3 choices)
+      const selectableMascots = Array.isArray(m.icon_slot?.selectable_mascots)
+        ? m.icon_slot.selectable_mascots
+        : [];
+      if (selectableMascots.length > 1 && typeof engine.setMascotVariant === "function") {
+        const picker = el("div", "oshi-mascot-picker");
+        picker.setAttribute("role", "group");
+        picker.setAttribute("aria-label", `${m.name_jp} 吉祥物選擇`);
+        const currentId = activeMascot?.id || selectableMascots[0].id;
+        for (const opt of selectableMascots) {
+          const optBtn = el("button", "oshi-mascot-pill");
+          optBtn.type = "button";
+          const isSelected = currentId === opt.id;
+          optBtn.setAttribute("aria-pressed", String(isSelected));
+          optBtn.title = opt.label_zh || opt.mascot_name_jp || opt.id;
+          const preview = engine.createIconElement(m.member_key, {
+            size: 18,
+            usePixelAsset: true,
+            mascotVariantId: opt.id,
+          });
+          optBtn.appendChild(preview);
+          const shortLabel = (opt.label_zh || opt.mascot_name_jp || opt.id)
+            .replace(/^Ruffians?（([^）]+)）$/, "$1")
+            .replace(/（([^）]+)）$/, "");
+          optBtn.appendChild(el("span", "", shortLabel));
+          optBtn.addEventListener("click", () => {
+            engine.setMascotVariant(m.member_key, opt.id);
+          });
+          picker.appendChild(optBtn);
+        }
+        card.appendChild(picker);
       }
 
       // Single clean Primary Oshi action (1st default outfit)

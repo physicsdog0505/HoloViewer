@@ -335,6 +335,43 @@
   color: #ffffff;
 }
 
+.oshi-mascot-picker {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+
+.oshi-mascot-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 8px;
+  border-radius: 999px;
+  border: 1px solid color-mix(in srgb, var(--oshi-primary, #888) 32%, rgba(128, 128, 128, 0.28));
+  background: color-mix(in srgb, var(--oshi-primary, #888) 6%, transparent);
+  color: inherit;
+  font-size: 11.5px;
+  font-weight: 600;
+  line-height: 1.2;
+  cursor: pointer;
+  transition: background 0.14s ease, border-color 0.14s ease, color 0.14s ease;
+}
+
+.oshi-mascot-pill:hover {
+  background: color-mix(in srgb, var(--oshi-primary, #888) 14%, transparent);
+}
+
+.oshi-mascot-pill[aria-pressed="true"] {
+  background: var(--oshi-primary, #1a73e8);
+  border-color: var(--oshi-primary, #1a73e8);
+  color: #ffffff;
+}
+
+.oshi-mascot-pill [data-oshi-slot="icon"] {
+  flex-shrink: 0;
+}
+
 .oshi-card-actions {
   display: flex;
   gap: 8px;

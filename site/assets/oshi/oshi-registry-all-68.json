@@ -1033,7 +1033,7 @@
         "motion_drive_id": null,
         "upgradeable": true,
         "mascot_name_jp": "すこん部",
-        "mascot_name_zh": "玉米部",
+        "mascot_name_zh": "狐友",
         "pixel_mascot_available": {
           "mascot_name": "すこん部",
           "mascot_slug": "sukonbu",
@@ -1164,10 +1164,10 @@
         "motion_svg_file": null,
         "motion_drive_id": null,
         "upgradeable": true,
-        "mascot_name_jp": "えびふらいおん",
+        "mascot_name_jp": "エビフライオン",
         "mascot_name_zh": "炸蝦獅",
         "pixel_mascot_available": {
-          "mascot_name": "えびふらいおん",
+          "mascot_name": "エビフライオン",
           "mascot_slug": "ebifrion",
           "svg_file": "mascot_09_ebifrion.svg",
           "svg_drive_id": "1Z--ovwYGAszIo8v8xtD7MWNM_izWaBGo",
@@ -1177,7 +1177,23 @@
           "local_asset_path": "/assets/oshi/mascots/mascot_09_ebifrion.svg"
         },
         "crest_title_zh": "夏色祭典提燈紋章",
-        "placeholder_crest_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"6\" y=\"6.2\" width=\"12\" height=\"11.6\" rx=\"5.6\" fill=\"currentColor\" fill-opacity=\"0.52\"/><path d=\"M9 4.2h6M9 19.8h6M12 2.5v1.7M12 19.8v2\"/><path d=\"M6.3 10.2h11.4M6.3 13.8h11.4\" stroke-width=\"1.45\"/></svg>"
+        "placeholder_crest_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"6\" y=\"6.2\" width=\"12\" height=\"11.6\" rx=\"5.6\" fill=\"currentColor\" fill-opacity=\"0.52\"/><path d=\"M9 4.2h6M9 19.8h6M12 2.5v1.7M12 19.8v2\"/><path d=\"M6.3 10.2h11.4M6.3 13.8h11.4\" stroke-width=\"1.45\"/></svg>",
+        "selectable_mascots": [
+          {
+            "id": "ebifrion",
+            "mascot_name_jp": "エビフライオン",
+            "label_zh": "エビフライオン（炸蝦獅）",
+            "svg_file": "mascot_09_ebifrion.svg",
+            "local_asset_path": "/assets/oshi/mascots/mascot_09_ebifrion.svg"
+          },
+          {
+            "id": "matsurisu",
+            "mascot_name_jp": "まつりす",
+            "label_zh": "まつりす（祭絲花栗鼠）",
+            "svg_file": "mascot_09_matsurisu.svg",
+            "local_asset_path": "/assets/oshi/mascots/mascot_09_matsurisu.svg"
+          }
+        ]
       },
       "multi_oshi": {
         "blend_primary": "#d96b1f",
@@ -1303,7 +1319,9 @@
           "local_asset_path": "/assets/oshi/mascots/mascot_10_poyoyo.svg"
         },
         "crest_title_zh": "百鬼渦卷鬼火家紋",
-        "placeholder_crest_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12.3 1.4C12.5 3.0 11.4 4.0 10.2 4.8C9.1 5.5 9.2 7.0 10.7 7.5C12.4 8.0 14.1 7.2 14.1 5.9C14.1 5.1 13.4 4.6 13.0 3.9C12.7 3.2 12.9 2.2 12.3 1.4Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M5.4 7.3C7.4 7.6 9.0 8.9 9.6 10.8C7.7 10.4 6.2 9.1 5.4 7.3ZM18.7 7.1C16.7 7.6 15.0 8.9 14.3 10.8C16.2 10.5 17.8 9.1 18.7 7.1Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M4.6 9.5C4.4 12.8 4.0 15.8 4.5 18.3C5.0 20.4 6.7 21.6 9.4 22.0C7.8 20.6 6.8 18.9 6.7 16.8C6.6 15.7 6.9 14.7 7.4 13.9C6.7 14.3 6.1 14.5 5.8 14.1C5.4 12.5 5.2 10.9 4.6 9.5Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M19.6 10.1C18.9 13.1 18.6 16.0 18.1 18.2C17.6 20.4 15.8 21.7 12.2 22.0C14.8 21.2 16.1 19.7 16.4 17.3C16.6 15.9 16.4 14.8 16.0 13.9C16.6 14.3 17.1 14.3 17.4 13.9C18.0 12.4 18.7 11.1 19.6 10.1Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M10.8 8.0C12.5 9.1 13.1 10.7 12.6 12.0C10.3 13.3 9.1 15.0 9.2 16.9C9.3 18.7 10.5 20.0 12.2 20.5C9.2 20.8 7.1 19.0 7.1 16.4C7.1 14.2 8.6 12.8 10.2 11.6C11.1 10.9 11.2 9.4 10.8 8.0Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M11.6 10.6C14.6 10.8 16.7 12.7 16.7 15.3C16.7 17.7 15.0 19.3 13.0 19.3C11.4 19.3 10.4 18.1 10.6 16.6C10.7 15.9 11.2 15.3 11.8 15.3C11.6 16.2 12.1 16.9 12.9 16.9C13.8 16.9 14.4 16.1 14.4 15.2C14.4 13.9 13.1 13.1 11.2 13.3C11.6 12.4 11.8 11.5 11.6 10.6Z\" fill=\"currentColor\" stroke=\"none\"/></svg>"
+        "placeholder_crest_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12.3 1.4C12.5 3.0 11.4 4.0 10.2 4.8C9.1 5.5 9.2 7.0 10.7 7.5C12.4 8.0 14.1 7.2 14.1 5.9C14.1 5.1 13.4 4.6 13.0 3.9C12.7 3.2 12.9 2.2 12.3 1.4Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M5.4 7.3C7.4 7.6 9.0 8.9 9.6 10.8C7.7 10.4 6.2 9.1 5.4 7.3ZM18.7 7.1C16.7 7.6 15.0 8.9 14.3 10.8C16.2 10.5 17.8 9.1 18.7 7.1Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M4.6 9.5C4.4 12.8 4.0 15.8 4.5 18.3C5.0 20.4 6.7 21.6 9.4 22.0C7.8 20.6 6.8 18.9 6.7 16.8C6.6 15.7 6.9 14.7 7.4 13.9C6.7 14.3 6.1 14.5 5.8 14.1C5.4 12.5 5.2 10.9 4.6 9.5Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M19.6 10.1C18.9 13.1 18.6 16.0 18.1 18.2C17.6 20.4 15.8 21.7 12.2 22.0C14.8 21.2 16.1 19.7 16.4 17.3C16.6 15.9 16.4 14.8 16.0 13.9C16.6 14.3 17.1 14.3 17.4 13.9C18.0 12.4 18.7 11.1 19.6 10.1Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M10.8 8.0C12.5 9.1 13.1 10.7 12.6 12.0C10.3 13.3 9.1 15.0 9.2 16.9C9.3 18.7 10.5 20.0 12.2 20.5C9.2 20.8 7.1 19.0 7.1 16.4C7.1 14.2 8.6 12.8 10.2 11.6C11.1 10.9 11.2 9.4 10.8 8.0Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M11.6 10.6C14.6 10.8 16.7 12.7 16.7 15.3C16.7 17.7 15.0 19.3 13.0 19.3C11.4 19.3 10.4 18.1 10.6 16.6C10.7 15.9 11.2 15.3 11.8 15.3C11.6 16.2 12.1 16.9 12.9 16.9C13.8 16.9 14.4 16.1 14.4 15.2C14.4 13.9 13.1 13.1 11.2 13.3C11.6 12.4 11.8 11.5 11.6 10.6Z\" fill=\"currentColor\" stroke=\"none\"/></svg>",
+        "mascot_name_jp": "ぽよ余",
+        "mascot_name_zh": "ぽよ余"
       },
       "multi_oshi": {
         "blend_primary": "#ce263b",
@@ -1938,7 +1956,7 @@
         "motion_drive_id": null,
         "upgradeable": true,
         "mascot_name_jp": "ころねすきー",
-        "mascot_name_zh": "ころねすきー",
+        "mascot_name_zh": "沁音迷",
         "pixel_mascot_available": {
           "mascot_name": "ころねすきー",
           "mascot_slug": "koronesuki",
@@ -2202,7 +2220,7 @@
         "motion_drive_id": null,
         "upgradeable": true,
         "mascot_name_jp": "エルフレンド",
-        "mascot_name_zh": "精靈之友",
+        "mascot_name_zh": "精靈友",
         "pixel_mascot_available": {
           "mascot_name": "エルフレンド",
           "mascot_slug": "elfriend",
@@ -2465,17 +2483,18 @@
         "motion_svg_file": null,
         "motion_drive_id": null,
         "upgradeable": true,
-        "mascot_name_jp": "ドクロくん",
-        "mascot_name_zh": "骷髏君",
+        "mascot_name_jp": "一味クマ",
+        "mascot_name_zh": "一味熊",
         "pixel_mascot_available": {
-          "mascot_name": "ドクロくん",
-          "mascot_slug": "dokurokun",
+          "mascot_name": "一味クマ",
+          "mascot_slug": "ichimi_kuma",
           "svg_file": "mascot_19_dokurokun.svg",
           "svg_drive_id": "1qZzLDtbrcBLmUKk9KcSA4KYraf3adixO",
           "svg_view_url": "https://drive.google.com/file/d/1qZzLDtbrcBLmUKk9KcSA4KYraf3adixO/view?usp=drivesdk",
           "motion_file": null,
           "motion_view_url": null,
-          "local_asset_path": "/assets/oshi/mascots/mascot_19_dokurokun.svg"
+          "local_asset_path": "/assets/oshi/mascots/mascot_19_dokurokun.svg",
+          "canonical_svg_file": "mascot_19_ichimi_kuma.svg"
         },
         "crest_title_zh": "寶鐘海賊團船長三角帽與雙彎刀紋章",
         "placeholder_crest_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path fill-rule=\"evenodd\" d=\"M2.2 12.6C4.0 11.6 5.2 7.8 7.8 7.0C9.4 6.5 10.5 4.2 12 4.2C13.5 4.2 14.6 6.5 16.2 7.0C18.8 7.8 20.0 11.6 21.8 12.6C18.6 14.0 15.3 14.6 12 14.6C8.7 14.6 5.4 14.0 2.2 12.6ZM12 8.5C11.1 7.7 9.8 8.3 9.8 9.5C9.8 10.6 10.9 11.5 12 12.3C13.1 11.5 14.2 10.6 14.2 9.5C14.2 8.3 12.9 7.7 12 8.5Z\" fill=\"currentColor\" fill-opacity=\"0.92\" stroke=\"none\"/><path d=\"M5.5 15.4L18.5 20.8M18.5 15.4L5.5 20.8M4.6 17.4l1.8-2.8M19.4 17.4l-1.8-2.8\" stroke-width=\"1.85\"/></svg>"
@@ -2993,17 +3012,18 @@
         "motion_svg_file": null,
         "motion_drive_id": null,
         "upgradeable": true,
-        "mascot_name_jp": "だいふく",
-        "mascot_name_zh": "大福",
+        "mascot_name_jp": "雪民",
+        "mascot_name_zh": "雪民",
         "pixel_mascot_available": {
-          "mascot_name": "だいふく",
-          "mascot_slug": "daifuku",
+          "mascot_name": "雪民",
+          "mascot_slug": "yukimin",
           "svg_file": "mascot_23_daifuku.svg",
           "svg_drive_id": "1_TnvnBtoOG1ko0X5CLA2SHcuAsjjg8i0",
           "svg_view_url": "https://drive.google.com/file/d/1_TnvnBtoOG1ko0X5CLA2SHcuAsjjg8i0/view?usp=drivesdk",
           "motion_file": null,
           "motion_view_url": null,
-          "local_asset_path": "/assets/oshi/mascots/mascot_23_daifuku.svg"
+          "local_asset_path": "/assets/oshi/mascots/mascot_23_daifuku.svg",
+          "canonical_svg_file": "mascot_23_yukimin.svg"
         },
         "crest_title_zh": "雪花六角冰晶紋章",
         "placeholder_crest_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"12.0,9.4 14.3,10.7 14.3,13.3 12.0,14.6 9.7,13.3 9.7,10.7\" fill=\"currentColor\" fill-opacity=\"0.57\"/><path d=\"M12.0 9.4L12.0 2.8M10.4 4.2L12.0 5.8L13.6 4.2 M14.3 10.7L20.0 7.4M18.0 6.7L17.4 8.9L19.6 9.5 M14.3 13.3L20.0 16.6M19.6 14.5L17.4 15.1L18.0 17.3 M12.0 14.6L12.0 21.2M13.6 19.8L12.0 18.2L10.4 19.8 M9.7 13.3L4.0 16.6M6.0 17.3L6.6 15.1L4.4 14.5 M9.7 10.7L4.0 7.4M4.4 9.5L6.6 8.9L6.0 6.7\"/></svg>"
@@ -6648,8 +6668,8 @@
       "greeting": "I'm not a chihuahua, I'm Fuwawa! I'm not Fuwawa, I'm Mococo! Together, we are FUWAMOCO! BAU BAU!",
       "translated_vods": 1,
       "icon_slot": {
-        "kind": "crest",
-        "static_svg_file": null,
+        "kind": "pixel",
+        "static_svg_file": "mascot_51_pero.svg",
         "static_drive_id": null,
         "motion_svg_file": null,
         "motion_drive_id": null,
@@ -6657,15 +6677,41 @@
         "crest_title_zh": "魔界雙子看門犬雙心肉球（BAU BAU Paw）紋章",
         "placeholder_crest_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 19.5c-2.8 0-4.8-1.6-4.8-3.7 0-1.6 1.5-3.3 3.2-3.3.7 0 1.2.3 1.6.8.4-.5.9-.8 1.6-.8 1.7 0 3.2 1.7 3.2 3.3 0 2.1-2 3.7-4.8 3.7Z\" fill=\"currentColor\" fill-opacity=\"0.52\"/><ellipse cx=\"6.2\" cy=\"10.8\" rx=\"1.6\" ry=\"2.1\" transform=\"rotate(-18 6.2 10.8)\" fill=\"currentColor\" fill-opacity=\"0.54\"/><ellipse cx=\"9.8\" cy=\"7.6\" rx=\"1.6\" ry=\"2.2\" transform=\"rotate(-6 9.8 7.6)\" fill=\"currentColor\" fill-opacity=\"0.54\"/><ellipse cx=\"14.2\" cy=\"7.6\" rx=\"1.6\" ry=\"2.2\" transform=\"rotate(6 14.2 7.6)\" fill=\"currentColor\" fill-opacity=\"0.54\"/><ellipse cx=\"17.8\" cy=\"10.8\" rx=\"1.6\" ry=\"2.1\" transform=\"rotate(18 17.8 10.8)\" fill=\"currentColor\" fill-opacity=\"0.54\"/></svg>",
         "pixel_mascot_available": {
-          "mascot_name": "Pero（ペロ）",
-          "mascot_slug": "pero",
+          "mascot_name": "Ruffians（ラフィアンズ）",
+          "mascot_slug": "ruffian_blue",
           "svg_file": "mascot_51_pero.svg",
           "svg_drive_id": "1Ar1syvAU9zsqHQp5uQ92nDKyyHzwttus",
           "svg_view_url": "https://drive.google.com/file/d/1Ar1syvAU9zsqHQp5uQ92nDKyyHzwttus/view?usp=drivesdk",
           "motion_file": null,
           "motion_view_url": null,
-          "local_asset_path": "/assets/oshi/mascots/mascot_51_pero.svg"
-        }
+          "local_asset_path": "/assets/oshi/mascots/mascot_51_pero.svg",
+          "canonical_svg_file": "mascot_51_ruffian_blue.svg"
+        },
+        "mascot_name_jp": "ラフィアンズ",
+        "mascot_name_zh": "Ruffians",
+        "selectable_mascots": [
+          {
+            "id": "ruffian_blue",
+            "mascot_name_jp": "ラフィアン（ブルー）",
+            "label_zh": "Ruffian（Fuwawa 藍汪）",
+            "svg_file": "mascot_51_ruffian_blue.svg",
+            "local_asset_path": "/assets/oshi/mascots/mascot_51_ruffian_blue.svg"
+          },
+          {
+            "id": "ruffian_pink",
+            "mascot_name_jp": "ラフィアン（ピンク）",
+            "label_zh": "Ruffian（Mococo 粉紅墨鏡汪）",
+            "svg_file": "mascot_51_ruffian_pink.svg",
+            "local_asset_path": "/assets/oshi/mascots/mascot_51_ruffian_pink.svg"
+          },
+          {
+            "id": "ruffians_twin",
+            "mascot_name_jp": "ラフィアンズ（双子）",
+            "label_zh": "Ruffians（BAU BAU 雙子並肩）",
+            "svg_file": "mascot_51_ruffians.svg",
+            "local_asset_path": "/assets/oshi/mascots/mascot_51_ruffians.svg"
+          }
+        ]
       },
       "multi_oshi": {
         "blend_primary": "#1582b5",
@@ -7196,8 +7242,8 @@
       "greeting": "Woah, this place looks delicious! Let's go check it out! / Ciaora!",
       "translated_vods": 2,
       "icon_slot": {
-        "kind": "crest",
-        "static_svg_file": null,
+        "kind": "pixel",
+        "static_svg_file": "mascot_55_chattino.svg",
         "static_drive_id": null,
         "motion_svg_file": null,
         "motion_drive_id": null,
@@ -7213,7 +7259,9 @@
           "motion_file": null,
           "motion_view_url": null,
           "local_asset_path": "/assets/oshi/mascots/mascot_55_chattino.svg"
-        }
+        },
+        "mascot_name_jp": "チャッティーノ",
+        "mascot_name_zh": "Chattino"
       },
       "multi_oshi": {
         "blend_primary": "#d43b7a",

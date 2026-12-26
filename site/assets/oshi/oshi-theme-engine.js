@@ -7,6 +7,8 @@
   "use strict";
 
   const STORAGE_KEY = "holodocchi.oshi.v2";
+  const MASCOT_VARIANT_STORAGE_KEY = "holodocchi_oshi_mascot_variant";
+  const MASCOT_ASSET_VERSION = "20261226";
   const DEFAULT_STATE = {
     mode: "layered",          // "single" | "layered" | "blend" | "live-auto"
     primaryOshi: "none",      // e.g. "02_roboco" or "none"
@@ -104,9 +106,81 @@
     }
   }
 
+  function loadMascotVariants() {
+    try {
+      const raw = localStorage.getItem(MASCOT_VARIANT_STORAGE_KEY);
+      if (!raw) return {};
+      const parsed = JSON.parse(raw);
+      return parsed && typeof parsed === "object" && !Array.isArray(parsed) ? parsed : {};
+    } catch (_) {
+      return {};
+    }
+  }
+
+  function getMascotVariant(memberKey) {
+    const m = membersByKey[memberKey];
+    const list = m && m.icon_slot && Array.isArray(m.icon_slot.selectable_mascots)
+      ? m.icon_slot.selectable_mascots
+      : null;
+    if (!list || list.length === 0) return null;
+    const savedId = loadMascotVariants()[memberKey];
+    return list.find((item) => item && item.id === savedId) || list[0];
+  }
+
+  function setMascotVariant(memberKey, variantId) {
+    if (!memberKey || !variantId) return loadMascotVariants();
+    const next = { ...loadMascotVariants(), [memberKey]: String(variantId) };
+    try {
+      localStorage.setItem(MASCOT_VARIANT_STORAGE_KEY, JSON.stringify(next));
+    } catch (_) {}
+    global.dispatchEvent(new CustomEvent("holodocchi:oshi-change", { detail: loadState() }));
+    return next;
+  }
+
+  function withAssetVersion(path) {
+    if (!path) return "";
+    return path.includes("?") ? path : `${path}?v=${MASCOT_ASSET_VERSION}`;
+  }
+
+  function resolvePixelMascot(memberKey, opts) {
+    const m = membersByKey[memberKey];
+    if (!m) return null;
+    const slot = m.icon_slot || {};
+    const list = Array.isArray(slot.selectable_mascots) ? slot.selectable_mascots : [];
+    const requestedId = (opts && opts.mascotVariantId) || loadMascotVariants()[memberKey];
+    if (list.length > 0) {
+      const chosen = list.find((item) => item && item.id === requestedId) || list[0];
+      if (chosen && (chosen.local_asset_path || chosen.svg_file)) {
+        const rawSrc = opts && opts.assetBase && chosen.svg_file
+          ? opts.assetBase + chosen.svg_file
+          : (chosen.local_asset_path || "/assets/oshi/mascots/" + chosen.svg_file);
+        return {
+          id: chosen.id || "",
+          name: chosen.label_zh || chosen.mascot_name_jp || m.name_jp || memberKey,
+          svg_file: chosen.svg_file || "",
+          src: withAssetVersion(rawSrc),
+        };
+      }
+    }
+    const pInfo = slot.pixel_mascot_available;
+    if (pInfo && (pInfo.local_asset_path || pInfo.svg_file)) {
+      const rawSrc = opts && opts.assetBase && pInfo.svg_file
+        ? opts.assetBase + pInfo.svg_file
+        : (pInfo.local_asset_path || "/assets/oshi/mascots/" + pInfo.svg_file);
+      return {
+        id: pInfo.mascot_slug || "",
+        name: pInfo.mascot_name || slot.mascot_name_jp || m.name_jp || memberKey,
+        svg_file: pInfo.svg_file || "",
+        src: withAssetVersion(rawSrc),
+      };
+    }
+    return null;
+  }
+
   async function init(options) {
     const opts = options || {};
-    const registryUrl = opts.registryUrl || "/assets/oshi/oshi-registry-all-68.json";
+    const baseRegistryUrl = opts.registryUrl || "/assets/oshi/oshi-registry-all-68.json";
+    const registryUrl = withAssetVersion(baseRegistryUrl);
     applyToDocument(loadState());
 
     if (!registry) {
@@ -160,7 +234,7 @@
     if (!m) return span;
 
     const slot = m.icon_slot || {};
-    const pInfo = slot.pixel_mascot_available;
+    const resolvedMascot = resolvePixelMascot(memberKey, opts);
     const crestSvgStr = slot.placeholder_crest_svg || "";
 
     function mountCrest() {
@@ -168,11 +242,11 @@
       span.replaceChildren(parseSafeSvg(crestSvgStr));
     }
 
-    if (opts.usePixelAsset && pInfo && pInfo.svg_file) {
+    if (opts.usePixelAsset && resolvedMascot && resolvedMascot.src) {
       span.setAttribute("data-icon-kind", "pixel");
       const img = document.createElement("img");
-      img.src = (opts.assetBase || "/assets/oshi/mascots/") + pInfo.svg_file;
-      img.alt = `${m.name_jp || memberKey} mascot`;
+      img.src = resolvedMascot.src;
+      img.alt = `${resolvedMascot.name || m.name_jp || memberKey} mascot`;
       img.loading = "lazy";
       img.addEventListener("error", mountCrest, { once: true });
       span.appendChild(img);
@@ -184,11 +258,11 @@
       return span;
     }
 
-    if (pInfo && pInfo.svg_file) {
+    if (resolvedMascot && resolvedMascot.src) {
       span.setAttribute("data-icon-kind", "pixel");
       const img = document.createElement("img");
-      img.src = (opts.assetBase || "/assets/oshi/mascots/") + pInfo.svg_file;
-      img.alt = `${m.name_jp || memberKey} mascot`;
+      img.src = resolvedMascot.src;
+      img.alt = `${resolvedMascot.name || m.name_jp || memberKey} mascot`;
       img.loading = "lazy";
       img.addEventListener("error", mountCrest, { once: true });
       span.appendChild(img);
@@ -233,9 +307,14 @@
 
   global.HoloOshiEngine = {
     STORAGE_KEY,
+    MASCOT_VARIANT_STORAGE_KEY,
     init,
     loadState,
     saveState,
+    loadMascotVariants,
+    getMascotVariant,
+    setMascotVariant,
+    resolvePixelMascot,
     applyToDocument,
     createIconElement,
     renderIconHTML,
