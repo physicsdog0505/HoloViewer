@@ -952,16 +952,11 @@ html.dark .me-danger-btn {
   .me-page-tabs {
     gap: 4px;
     padding: 5px;
-    flex-wrap: nowrap;
-    overflow-x: auto;
-    scrollbar-width: none;
-    -webkit-overflow-scrolling: touch;
-  }
-  .me-page-tabs::-webkit-scrollbar {
-    display: none;
+    flex-wrap: wrap;
   }
   .me-page-tab {
-    flex-shrink: 0;
+    flex: 1 1 auto;
+    justify-content: center;
     padding: 7px 9px;
     font-size: 13px;
     white-space: nowrap;
@@ -1556,5 +1551,22 @@ html.dark .me-sub-badge.is-unavailable {
   :root:not([data-theme="light"]) .me-identity-badge {
     background: rgba(111, 174, 201, 0.2);
     color: #a9d5e8;
+  }
+}
+
+/* Mobile: never allow the page itself to pan sideways */
+@media (max-width: 760px) {
+  html,
+  body {
+    overflow-x: hidden;
+    overflow-x: clip;
+    max-width: 100%;
+  }
+  .me-main,
+  .me-container,
+  .me-tab-pane {
+    max-width: 100%;
+    min-width: 0;
+    overflow-x: clip;
   }
 }

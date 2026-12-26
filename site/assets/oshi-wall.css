@@ -404,18 +404,11 @@ html.dark .oshi-search-input {
     gap: 8px;
   }
   .oshi-branch-tabs {
-    flex-wrap: nowrap;
-    overflow-x: auto;
-    scrollbar-width: none;
-    -webkit-overflow-scrolling: touch;
-    margin: 0 -12px;
-    padding: 0 12px 2px;
-  }
-  .oshi-branch-tabs::-webkit-scrollbar {
-    display: none;
+    flex-wrap: wrap;
+    gap: 5px;
   }
   .oshi-branch-tabs .oshi-ctrl-btn {
-    flex-shrink: 0;
+    padding: 5px 9px;
   }
   .oshi-search-input {
     min-width: 0;
