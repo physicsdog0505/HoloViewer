@@ -33,6 +33,21 @@
         en: "Back to Robocosan Zone",
       },
     },
+    pekora: {
+      href: "/pekora/",
+      channelId: "UC1DCedRgGHBdm81E1llLhOQ",
+      icon: "/assets/oshi/mascots/mascot_16_nousagi.svg",
+      label: {
+        zh: "← 兔田佩克拉專區",
+        ja: "← 兎田ぺこら専区",
+        en: "← Pekora Zone",
+      },
+      ariaLabel: {
+        zh: "返回野兔同盟基地",
+        ja: "兎田ぺこら専区へ戻る",
+        en: "Back to Pekora Zone",
+      },
+    },
   };
 
   function getLang() {

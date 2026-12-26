@@ -315,6 +315,80 @@ TALENT_CONFIGS: dict[str, dict[str, Any]] = {
         "announcements": [],
         "voice_packs": [],
     },
+    "pekora": {
+        "slug": "pekora",
+        "channel_id": "UC1DCedRgGHBdm81E1llLhOQ",
+        "name_zh": "兔田佩克拉",
+        "nickname_zh": "兔田佩克拉",
+        "name_jp": "兎田ぺこら",
+        "name_en": "Usada Pekora",
+        "generation": "hololive JP 3期生",
+        "debut_date": "2019-07-17",
+        "birthday": "01-12",
+        "oshi_mark": "👯",
+        "fan_name": "野兔",
+        "greeting": "こんぺこ！",
+        "zone_subtitle": "野兔同盟基地",
+        "eyebrow_i18n": {
+            "zh": "野兔同盟基地 · HOLOLIVE JP 3期生",
+            "ja": "野うさぎ同盟アーカイブ · HOLOLIVE JP 3期生",
+            "en": "NOUSAGI ARCHIVE · HOLOLIVE JP GEN 3",
+        },
+        "energy_btn_i18n": {
+            "zh": "🥕 隨機來一支 peko",
+            "ja": "🥕 ランダム配信ぺこ",
+            "en": "🥕 Random Stream peko",
+        },
+        "energy_kicker_i18n": {
+            "zh": "🥕 野兔隨機補給",
+            "ja": "🥕 ぺこらランダム補給",
+            "en": "🥕 PEKO RANDOM PICK",
+        },
+        "hero_slides": [],
+        "official_url": "https://hololive.hololivepro.com/talents/usada-pekora/",
+        "bio": "👯こんぺこ！こんぺこ！こんぺこー！ホロライブ3期生の兎田ぺこらぺこ！寂しがり屋なうさ耳の女の子。にんじんをこよなく愛し、いつでも食べられるように持ち歩いているぺこ！",
+        "tagline": "👯こんぺこ！こんぺこ！こんぺこー！ホロライブ3期生の兎田ぺこらぺこ！寂しがり屋なうさ耳の女の子。にんじんをこよなく愛し、いつでも食べられるように持ち歩いているぺこ！",
+        "theme": {
+            "accent": "#4a90d9",
+            "accent_soft": "#ebf4fc",
+            "accent_deep": "#2a5d9e",
+            "gold": "#e88b3a",
+        },
+        "youtube_url": "https://www.youtube.com/@usadapekora",
+        "links": [
+            {"id": "youtube", "label": "Pekora Ch. 兎田ぺこら", "sub": "YouTube · @usadapekora", "avatar": "/assets/oshi/mascots/mascot_16_nousagi.svg", "url": "https://www.youtube.com/@usadapekora"},
+            {"id": "twitter", "label": "兎田ぺこら👯‍♀️", "sub": "X 主帳 · @usadapekora", "avatar": "/assets/oshi/mascots/mascot_16_nousagi.svg", "url": "https://x.com/usadapekora"},
+            {"id": "twitter_sub", "label": "ぺこらサブ", "sub": "X 小帳 · @uraakapeko", "avatar": "/assets/oshi/mascots/mascot_16_nousagi.svg", "url": "https://x.com/uraakapeko"},
+        ],
+        "avatar_url": "/assets/oshi/mascots/mascot_16_nousagi.svg",
+        "unit_presets": [
+            {"id": "gen3", "label": "3期生（hololive Fantasy）", "members": ["marine", "noel", "flare"]},
+            {"id": "pekomari", "label": "兔船（ぺこマリ）", "members": ["marine"]},
+            {"id": "pekovivi", "label": "ぺこヴィヴィ（與薇薇）", "members": ["vivi"]},
+            {"id": "pekomiko", "label": "pekomiko（與咪口）", "members": ["miko"]},
+            {"id": "pekomoona", "label": "兔月（ぺこムーナ）", "members": ["moona"]},
+            {"id": "pekosuba", "label": "兔鴨（ぺこスバ）", "members": ["subaru"]},
+            {"id": "pekokoyo", "label": "ぺここよ（與可佑理）", "members": ["koyori"]},
+        ],
+        "non_live_ids": {
+            "original": [],
+            "cover": [],
+            "special": [],
+            "shorts": [],
+        },
+        "featured_vod_ids": [
+            "WJWg8kGKoP0",  # 出道七週年紀念 3D 演唱會
+            "L2y7a_zMi20",  # 感謝 3D 演唱會
+            "RhUrYtAWENI",  # 首場個人演唱會（有明體育館）免費搶先看
+            "1J1JG99KKCk",  # 24 小時馬拉松壓軸特別 3D 演唱會
+            "jgoJuJiWtf4",  # 生誕祭 3D 演唱會＆新服裝披露
+            "Di8D8BvZZp0",  # 三週年夏日派對 3D 演唱會
+            "D9mQf56453I",  # 百萬訂閱紀念回
+            "i8gf-tM13ao",  # 初配信
+        ],
+        "announcements": [],
+        "voice_packs": [],
+    },
 }
 
 # Canonical game normalization rules: (id, display_name_zh, genre, regex_patterns)

@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>兎田ぺこら — HoloDocchi</title>
+  <meta name="description" content="兎田ぺこら（Usada Pekora）歷年繁中直播、遊戲櫃、音樂與連動典藏專區。">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="stylesheet" href="/assets/shared-shell.css">
+  <link rel="stylesheet" href="/assets/user-system.css?v=3ab8cfe2">
+  <link rel="stylesheet" href="/assets/talent-zone.css?v=254d6b23">
+  <link rel="stylesheet" href="/assets/feedback-fab.css">
+  <script src="/assets/site-theme.js"></script>
+  <link rel="stylesheet" href="/assets/site-dark.css">
+  <link rel="alternate" type="text/markdown" href="/llms.txt" title="HoloDocchi AI Reference">
+  <link rel="stylesheet" href="/assets/ai-help.css">
+  <link rel="canonical" href="https://holodocchi.com/pekora/">
+  <link rel="icon" type="image/png" sizes="192x192" href="/assets/icon-192.png?v=2">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png?v=2">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <meta name="theme-color" content="#f3f8fd" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#141820" media="(prefers-color-scheme: dark)">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="HoloDocchi">
+  <style>
+    /* Pekora Editorial Theme (No-Fanart Clean Layout) */
+    :root {
+      --tz-accent: #4a90d9;
+      --tz-accent-soft: #ebf4fc;
+      --tz-accent-deep: #2a5d9e;
+      --tz-gold: #e88b3a;
+      --tz-gold-soft: #fdf3e7;
+    }
+    html[data-theme="dark"] {
+      --tz-accent: #6eb3f7;
+      --tz-accent-soft: rgba(110, 179, 247, 0.14);
+      --tz-accent-deep: #9ccbf9;
+      --tz-gold: #f4a259;
+      --tz-gold-soft: rgba(244, 162, 89, 0.14);
+    }
+    .tz-hero--no-art {
+      min-height: 268px;
+    }
+    .tz-hero--no-art .tz-hero-inner {
+      max-width: 100%;
+    }
+    .tz-hero--no-art .tz-hero-text {
+      max-width: 780px;
+    }
+    .tz-hero-emblem {
+      position: absolute;
+      right: 36px;
+      bottom: -14px;
+      width: 210px;
+      height: 210px;
+      opacity: 0.13;
+      pointer-events: none;
+      z-index: 0;
+      filter: drop-shadow(0 8px 20px rgba(42, 93, 158, 0.18));
+    }
+    html[data-theme="dark"] .tz-hero-emblem {
+      opacity: 0.16;
+    }
+    @media (max-width: 760px) {
+      .tz-hero-emblem {
+        width: 130px;
+        height: 130px;
+        right: 12px;
+        bottom: -8px;
+        opacity: 0.1;
+      }
+    }
+  </style>
+</head>
+<body>
+  <aside class="client-rail" aria-label="主要功能">
+    <a class="rail-brand" href="/" aria-label="HoloDocchi 首頁"><span class="rail-icon">H</span><span class="rail-label">HoloDocchi</span></a>
+    <nav class="rail-nav">
+      <a href="/"><span class="rail-icon">今</span><span class="rail-label" data-i18n="railToday">今日直播</span></a>
+      <a href="/history"><span class="rail-icon">史</span><span class="rail-label" data-i18n="railHistory">歷史直播</span></a>
+      <a href="/m"><span class="rail-icon">♪</span><span class="rail-label" data-i18n="railMusic">Music</span></a>
+      <a href="/watchalong"><span class="rail-icon">視</span><span class="rail-label" data-i18n="railWatchalong">同時視聽</span></a>
+      <a href="/daily/"><span class="rail-icon">報</span><span class="rail-label" data-i18n="railNews">Docchi News</span></a>
+      <a href="/oshi/" class="active" aria-current="page"><span class="rail-icon">推</span><span class="rail-label" data-i18n="railOshi">推し專區</span></a>
+      <a href="/collab"><span class="rail-icon" aria-hidden="true"></span><span class="rail-label" data-i18n="railCollab">多人連動</span></a>
+      <a href="/ptt-today/"><span class="rail-icon">PTT</span><span class="rail-label" data-i18n="railPtt">PTT 今日專串</span></a>
+    </nav>
+  </aside>
+
+  <nav class="mobile-bottom-dock" aria-label="手機主要功能">
+    <a data-mobile-dock-route="home" href="/" aria-label="今日直播"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5M5.5 10.5V20h13v-9.5M9.5 20v-5h5v5"/></svg></a>
+    <a data-mobile-dock-route="history" href="/history" aria-label="歷史直播"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg></a>
+    <a data-mobile-dock-route="music" href="/m" aria-label="HoloDocchi Music"><span aria-hidden="true">♪</span></a>
+    <a href="/daily/" aria-label="Docchi News 日報"><span>報</span></a>
+    <a data-mobile-dock-route="ptt" href="/ptt-today/" aria-label="PTT 今日專串"><span>PTT</span></a>
+  </nav>
+
+  <header class="client-topbar">
+    <a class="mobile-top-brand" href="/">HoloDocchi</a>
+    <span class="top-status"></span>
+  </header>
+
+  <main class="client-main tz-shell" id="talentZoneRoot" data-talent="pekora" data-index-url="https://holoviewer-talent-static-assets.singlebagel.workers.dev/data/talent/pekora.json">
+    <section class="tz-hero tz-hero--no-art" id="tzHero">
+      <div class="tz-hero-bg" aria-hidden="true"></div>
+      <div class="tz-hero-pattern" aria-hidden="true"></div>
+      <img class="tz-hero-emblem" src="/assets/oshi/mascots/mascot_16_nousagi.svg" alt="" aria-hidden="true">
+      <div class="tz-hero-inner">
+        <div class="tz-hero-identity">
+          <div class="tz-hero-text">
+            <p class="tz-eyebrow" id="tzEyebrow">野兔同盟基地 · HOLOLIVE JP 3期生</p>
+            <div class="tz-title-row">
+              <h1 id="tzTitle">兎田ぺこら</h1>
+              <button id="tzRandomBtn" type="button" class="tz-energy-btn">🥕 隨機來一支 peko</button>
+            </div>
+            <p class="tz-tagline" id="tzTagline">載入兔田佩克拉歷年典藏資料中…</p>
+            <div class="tz-social-links" id="tzSocialLinks" aria-label="官方連結"></div>
+          </div>
+        </div>
+
+        <div class="tz-stats" id="tzStats" aria-label="典藏統計快捷導覽"></div>
+      </div>
+    </section>
+
+    <section class="tz-news-strip" id="tzNewsStrip" aria-label="Upcoming Events" hidden></section>
+    <section class="tz-live-strip" id="tzLiveStrip" aria-label="Live & Upcoming" hidden></section>
+    <section class="tz-recent-strip" id="tzRecentStrip" aria-label="Latest Streams"></section>
+
+    <div class="tz-subbar">
+      <nav class="tz-tabs" id="tzTabs" role="tablist" aria-label="專區分類">
+        <button type="button" role="tab" class="tz-tab active" data-tab="overview" aria-selected="true" data-i18n="tabOverview">精選總覽</button>
+        <button type="button" role="tab" class="tz-tab" data-tab="all" aria-selected="false" data-i18n="tabAll">全部直播</button>
+        <button type="button" role="tab" class="tz-tab" data-tab="music" aria-selected="false" data-i18n="tabMusic">音樂＆歌回</button>
+        <button type="button" role="tab" class="tz-tab" data-tab="games" aria-selected="false" data-i18n="tabGames">遊戲櫃</button>
+        <button type="button" role="tab" class="tz-tab" data-tab="programs" aria-selected="false" data-i18n="tabPrograms">雜談・企劃・連動</button>
+        <button type="button" role="tab" class="tz-tab" data-tab="nonlive" aria-selected="false" data-i18n="tabNonlive">非直播＆Shorts</button>
+        <button type="button" role="tab" class="tz-tab" data-tab="visits" aria-selected="false" data-i18n="tabVisits">串門子紀錄</button>
+        <button type="button" role="tab" class="tz-tab" data-tab="voices" aria-selected="false" data-i18n="tabVoices" hidden>語音一覽</button>
+      </nav>
+      <label class="tz-search-box tz-search-inline">
+        <span class="sr-only">Search</span>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg>
+        <input id="tzSearchInput" type="search" autocomplete="off" data-i18n-placeholder="searchPlaceholder" placeholder="搜尋標題、遊戲、連動成員或曲目…">
+        <button id="tzSearchClear" type="button" class="tz-search-clear" hidden aria-label="Clear">×</button>
+      </label>
+    </div>
+
+    <p id="tzStatus" class="tz-status" role="status" aria-live="polite"></p>
+    <section id="tzContent" class="tz-content" aria-live="polite"></section>
+  </main>
+
+  <dialog id="tzEnergyModal" class="tz-energy-modal" aria-label="Peko Random Pick">
+    <div id="tzEnergyStage" class="tz-energy-stage"></div>
+  </dialog>
+
+  <dialog id="tzMediaModal" class="tz-modal" aria-labelledby="tzModalTitle">
+    <div class="tz-modal-shell">
+      <header class="tz-modal-head">
+        <div>
+          <p id="tzModalMeta" class="tz-modal-meta"></p>
+          <h2 id="tzModalTitle"></h2>
+        </div>
+        <div class="tz-modal-actions">
+          <a id="tzModalYtLink" class="tz-btn tz-btn-ghost" href="#" target="_blank" rel="noopener noreferrer">YouTube ↗</a>
+          <button id="tzModalClose" type="button" class="tz-modal-close" aria-label="Close">×</button>
+        </div>
+      </header>
+      <div id="tzModalBody" class="tz-modal-body"></div>
+    </div>
+  </dialog>
+
+  <script src="/assets/config.js"></script>
+  <script src="/assets/user-system.js?v=23320d6c"></script>
+  <script src="/assets/talent-i18n.js?v=0cbb0364"></script>
+  <script src="/assets/talent-zone.js?v=2f8122ac"></script>
+  <script src="/assets/feedback-fab.js"></script>
+  <script src="/assets/ai-help.js" defer></script>
+  <script src="/assets/talent-origin.js?v=82e4bab5" defer></script>
+</body>
+</html>
