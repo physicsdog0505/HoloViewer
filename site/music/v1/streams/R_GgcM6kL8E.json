@@ -15,11 +15,11 @@
   "participants": [
     "白銀ノエル"
   ],
-  "stream_summary_zh_tw": "白銀ノエル 的音樂直播「【ほろよい晩酌歌枠】メリークリスマス🎅🎄💖少しだけ歌ったり晩酌して一緒にパーティー気分あじわお~!【白銀ノエル/ホロライブ】」，共收錄 5 首曲目。",
+  "stream_summary_zh_tw": "白銀ノエル在喉嚨恢復 8–9 成下舉辦微醺晚酌歌回，小酌精釀濁酒「ハッピー太郎 ハニカムぶどうエクストラ（9%）」並獻唱〈あわてんぼうのサンタクロース〉、〈IN MY DREAM〉（台詞段一度當機）、〈WHITE BREATH〉與三度挑戰〈伯方の塩〉採點（最高 79 分）。",
   "track_count": 5,
   "playable_track_count": 5,
   "talk_chapter_count": 1,
-  "clip_count": 0,
+  "clip_count": 1,
   "tracks": [
     {
       "track_index": 1,
@@ -112,7 +112,21 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "7m4qPzv_uJo",
+      "title": "ぺこらのクリスマス本番。ヴィヴィの凸待ち行ったり、冷めチキ会場だったり怒涛の1日に【ホロライブ切り抜き/兎田ぺこら/綺々羅々ヴィヴィ/宝鐘マリン/白銀ノエル】",
+      "channel_name": "ぺこららら【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 3557,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "R_GgcM6kL8E",
   "source_generated_at": "2026-12-25T18:10:58Z"
 }

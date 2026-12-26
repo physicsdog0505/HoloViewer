@@ -20,11 +20,11 @@
     "星街すいせい",
     "ロボ子さん"
   ],
-  "stream_summary_zh_tw": "hololive ホロライブ - VTuber Group 的音樂直播「【3D LIVE】Merry Go Home【#ホロ0期生ライブ2026】」，共收錄 2 首曲目。",
+  "stream_summary_zh_tw": "hololive 0 期生五人（ときのそら、ロボ子さん、星街すいせい、さくらみこ、AZKi）舉辦 3D 聖誕演唱會《Merry Go Home》，首唱原創曲〈Merry Go Home〉（12/25 24:00 JST 數位發行），並發表 0 期生周邊、そら 2027/12/17–18 橫濱 Arena、ロボ子さん 2027 年 3 月專輯、すいせい新年周邊與 2027 巡演、みこ鳴門鯛焼本舗第 5 彈（2027/02/19）與 K-Arena 演出（2027/01/09–10）。",
   "track_count": 2,
   "playable_track_count": 2,
   "talk_chapter_count": 0,
-  "clip_count": 1,
+  "clip_count": 5,
   "tracks": [
     {
       "track_index": 1,
@@ -62,11 +62,63 @@
   "talk_chapters": [],
   "clips": [
     {
+      "clip_video_id": "BZb4Mgbyxsg",
+      "title": "0期生live上飆出超高音的星街 #vtuber #hololive中文翻譯",
+      "channel_name": "Hololive台灣應援烤肉屋",
+      "published_at": null,
+      "duration_seconds": 7,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Ijo949CUEaw",
+      "title": "0期生牛郎們的「我喜歡你」 #vtuber #hololive中文翻譯",
+      "channel_name": "Hololive台灣應援烤肉屋",
+      "published_at": null,
+      "duration_seconds": 45,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
       "clip_video_id": "QLuIiY4PB8A",
       "title": "サンドリヨン (Cendrillon) 10th Anniversary - Dios/シグナルP【miComet/星街すいせい/さくらみこ】【歌詞中文翻譯】",
       "channel_name": "Fir3k0",
       "published_at": null,
       "duration_seconds": 287,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "dp5Q5mXTMW0",
+      "title": "好きすぎて滅! - M!LK【hololive 0th Generation/ホロライブ0期生】【歌詞中文翻譯】",
+      "channel_name": "Fir3k0",
+      "published_at": null,
+      "duration_seconds": 215,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "m_Xf9U7AeYA",
+      "title": "高低音互補完美配合的miComet #vtuber #hololive中文翻譯",
+      "channel_name": "Hololive台灣應援烤肉屋",
+      "published_at": null,
+      "duration_seconds": 28,
       "source_start_seconds": null,
       "attach_type": "stream",
       "track_index": null,
