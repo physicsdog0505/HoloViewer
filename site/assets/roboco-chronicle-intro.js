@@ -3,6 +3,16 @@
 
   const INTRO_SEEN_KEY = "holodocchi.roboco.intro_seen.v1";
   const DAY_MS = 86400000;
+  // Mobile browsers (iOS Safari / Android Chrome) only allow 1 unmuted video stream at a time.
+  // On mobile, keep Roboco livestream clips muted inline (playing video + synced subtitles) so BGM never interrupts or fights for audio focus.
+  const IS_MOBILE_SINGLE_AUDIO = (() => {
+    try {
+      const ua = navigator.userAgent || "";
+      if (/Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(ua)) return true;
+      if (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1) return true;
+    } catch {}
+    return false;
+  })();
 
   function parseDay(str) {
     return Math.round(Date.parse(str.replace(/\./g, "-") + "T00:00:00Z") / DAY_MS);
@@ -1544,6 +1554,7 @@
 
     if (!ytVoicePlayer) {
       const voiceVars = { playsinline: 1, controls: 0, disablekb: 1, fs: 0, rel: 0, modestbranding: 1, iv_load_policy: 3 };
+      if (IS_MOBILE_SINGLE_AUDIO) voiceVars.mute = 1;
       if (originParam) voiceVars.origin = originParam;
       ytVoicePlayer = new window.YT.Player("rcYtVoiceMount", {
         width: "100%",
@@ -1554,7 +1565,7 @@
           onReady: () => {
             ytVoiceReady = true;
             ytVoicePlayer.setVolume(0);
-            if (state.muted) ytVoicePlayer.mute();
+            if (state.muted || IS_MOBILE_SINGLE_AUDIO) ytVoicePlayer.mute();
             ytVoicePlayer.pauseVideo();
           },
           onStateChange: (ev) => {
@@ -1642,7 +1653,7 @@
     ensureYouTubeApi();
     if (!ytFinaleReady || !ytFinalePlayer || !ytFinalePlayer.loadVideoById) return;
     try {
-      if (state.muted) ytFinalePlayer.mute();
+      if (state.muted || (isPrewarm && IS_MOBILE_SINGLE_AUDIO)) ytFinalePlayer.mute();
       else ytFinalePlayer.unMute();
       ytFinalePlayer.setVolume(isPrewarm || state.muted ? 0 : 12);
       ytFinalePlayer.loadVideoById({ videoId: FINALE_MV.vid, startSeconds: FINALE_MV.start });
@@ -1706,6 +1717,7 @@
   const CLIP_VIS_OUT_SEC = 1.45;
 
   function isTimelineInBgmDuckZone() {
+    if (IS_MOBILE_SINGLE_AUDIO) return false;
     if (state.phase !== "flowing" || state.hold || state.drag) return false;
     for (let i = 0; i < BEATS.length; i++) {
       const b = BEATS[i];
@@ -1783,7 +1795,7 @@
     const inA = Math.min(smoothstep(clipElapsed / CLIP_FADE_IN_SEC), smoothstep(wallElapsed / 0.95));
     const outA = smoothstep(clamp(clipRem / fadeOutSec, 0, 1));
     const curtainAudioScale = curBeat.id === "b15" ? clamp(1 - state.outroBlackAlpha * 0.92, 0, 1) : 1;
-    const targetA = (state.muted ? 0 : (inA * outA)) * curtainAudioScale;
+    const targetA = (state.muted || IS_MOBILE_SINGLE_AUDIO ? 0 : (inA * outA)) * curtainAudioScale;
     state.clipAudioEnv += (targetA - state.clipAudioEnv) * (1 - Math.exp(-safeDt / 0.075));
 
     const voiceVol = Math.round(clamp(state.clipAudioEnv * 92, 0, 95));
@@ -1866,7 +1878,7 @@
     const preStart = Math.max(0, candidate.clip.start - preLead);
     try {
       ytVoicePlayer.setVolume(0);
-      if (state.muted) ytVoicePlayer.mute();
+      if (state.muted || IS_MOBILE_SINGLE_AUDIO) ytVoicePlayer.mute();
       else ytVoicePlayer.unMute();
       ytVoicePlayer.loadVideoById({
         videoId: candidate.clip.vid,
@@ -1908,7 +1920,7 @@
       els.liveBadge.textContent = ui("liveVoicePrefix") + beat.lockDate;
       els.liveBox.classList.remove("prewarming");
       try {
-        if (state.muted) ytVoicePlayer.mute();
+        if (state.muted || IS_MOBILE_SINGLE_AUDIO) ytVoicePlayer.mute();
         else ytVoicePlayer.unMute();
         const pSt = ytVoicePlayer.getPlayerState();
         if (pSt === 1) {
@@ -1941,7 +1953,7 @@
     els.liveBox.style.opacity = "0";
     els.liveBadge.textContent = ui("liveVoicePrefix") + beat.lockDate;
     if (ytVoiceReady && ytVoicePlayer && ytVoicePlayer.loadVideoById) {
-      if (state.muted) ytVoicePlayer.mute();
+      if (state.muted || IS_MOBILE_SINGLE_AUDIO) ytVoicePlayer.mute();
       else ytVoicePlayer.unMute();
       const offset = Math.max(0, state.t - beat.tLock);
       const startAt = Math.min(beat.clip.end - 1.2, beat.clip.start + offset);
@@ -3250,7 +3262,7 @@
     [ytVoicePlayer, ytBgmPlayer, ytFinalePlayer].forEach((pl) => {
       if (!pl) return;
       try {
-        if (state.muted) pl.mute();
+        if (state.muted || (IS_MOBILE_SINGLE_AUDIO && pl === ytVoicePlayer)) pl.mute();
         else pl.unMute();
       } catch {}
     });
