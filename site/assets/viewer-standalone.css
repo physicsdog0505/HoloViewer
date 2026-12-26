@@ -750,7 +750,7 @@ body.immersive .viewer-workspace.workspace-focus.layout-primary{
 /* Portrait-only translation strip: video -> translation -> discussion controls -> feed.
    Landscape and desktop keep the existing in-player subtitle overlay. */
 @media(max-width:760px) and (orientation:portrait){
-  .viewer-local-subtitle-overlay{display:none!important}
+  .viewer-local-subtitle-overlay,.player-chrome-bar .viewer-subtitle-ai-meta{display:none!important}
   .mobile-subtitle-panel{
     display:flex;flex:0 0 auto;flex-direction:column;
     width:100%;background:#101216;border-bottom:1px solid #292c31;color:#f4f4f4
@@ -832,12 +832,12 @@ body.immersive .viewer-workspace.workspace-focus.layout-primary{
 .viewer-local-subtitle-size{display:grid;grid-template-columns:auto minmax(120px,1fr) 44px;gap:8px;align-items:center;font-size:12px;font-weight:800;color:var(--text)}
 .viewer-local-subtitle-size input{width:100%;accent-color:#242321}
 .viewer-local-subtitle-size output{text-align:right;color:var(--muted);font-variant-numeric:tabular-nums}
-.viewer-local-subtitle-overlay{position:absolute;left:4%;right:4%;bottom:6%;z-index:5;padding:0 10px;background:transparent;color:#fff;text-align:center;pointer-events:none;text-shadow:none}
+.viewer-local-subtitle-overlay{position:absolute;left:4%;right:4%;bottom:max(56px,8%);z-index:5;padding:0 10px;background:transparent;color:#fff;text-align:center;pointer-events:none;text-shadow:none}
 .viewer-local-subtitle-overlay[hidden]{display:none}
 .viewer-subtitle-ai-meta{
-  display:inline-flex;align-items:center;gap:8px;margin-top:4px;padding:2px 8px;border-radius:999px;
-  background:rgba(12,14,18,.68);color:#d7dde6;font-size:11px;line-height:1.3;font-weight:600;
-  pointer-events:auto
+  display:inline-flex;align-items:center;gap:6px;margin:0;padding:2px 8px;border-radius:999px;
+  background:rgba(255,255,255,.08);color:#cfd6e0;font-size:11px;line-height:1.3;font-weight:600;
+  flex-shrink:0;white-space:nowrap;pointer-events:auto
 }
 .viewer-subtitle-ai-meta[hidden]{display:none}
 .viewer-subtitle-ai-meta a{color:#f4f7fb;text-decoration:underline;text-underline-offset:2px}
@@ -1164,7 +1164,7 @@ body.immersive .viewer-workspace.workspace-focus.layout-primary{
 html[data-theme="dark"] .talent-origin-pill{
   border-color:rgba(232,126,154,.38);background:rgba(232,126,154,.14);color:#f3b0c2;
 }
-.viewer-local-subtitle-single{pointer-events:auto;cursor:pointer}
+.viewer-local-subtitle-single{pointer-events:none}
 .viewer-key-hud{
   position:fixed;left:50%;top:72px;transform:translate(-50%,-6px) scale(.96);
   z-index:120;padding:8px 16px;border-radius:999px;

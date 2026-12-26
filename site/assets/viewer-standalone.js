@@ -1087,7 +1087,7 @@ function createPlayerCard(index){
   subtitleReportController?.openFromCurrentPlayback?.();
  });
  aiMeta.append(aiNotice,aiTranscriptBtn,aiReport);
- subtitleOverlay.append(single,comparison,aiMeta);
+ subtitleOverlay.append(single,comparison);
  const pager=node('div',undefined,'mobile-secondary-pager');
  const previous=node('button','‹','mobile-secondary-prev');
  previous.type='button';previous.setAttribute('aria-label','上一個副視角');
@@ -1102,7 +1102,7 @@ function createPlayerCard(index){
  const chromeRight=node('div',undefined,'player-chrome-right');
  chromeLeft.append(audioPick,label);
  chromeRight.append(bookmark,reload,remove);
- chromeBar.append(chromeLeft,chromeRight);
+ chromeBar.append(chromeLeft,aiMeta,chromeRight);
  card.append(host,subtitleOverlay,pager,chromeBar);
  playerCards[index]=card;
  return card;
@@ -4288,6 +4288,8 @@ function clearViewerLocalSubtitleOverlays(){
  playerCards.forEach(card=>{
   const overlay=card?.querySelector('.viewer-local-subtitle-overlay');
   if(overlay)overlay.hidden=true;
+  const aiMeta=card?.querySelector('.viewer-subtitle-ai-meta');
+  if(aiMeta)aiMeta.hidden=true;
  });
 }
 function setViewerSubtitleFontSize(value,{persist=true}={}){
@@ -4406,9 +4408,9 @@ function renderViewerLocalSubtitle(){
  );
  if(single){single.hidden=false;single.textContent=String(cue?.translation||'');single.style.color='#fff';single.style.setProperty('--subtitle-stroke-color',viewerSubtitleColorForCue(cue))}
  if(comparison)comparison.hidden=true;
- const aiMeta=overlay.querySelector('.viewer-subtitle-ai-meta');
+ const aiMeta=overlay.closest('.player-card')?.querySelector('.viewer-subtitle-ai-meta');
  if(aiMeta){
-  const showAi=Boolean(cue&&viewerLocalSubtitleMode==='holodocchi');
+  const showAi=Boolean(viewerLocalSubtitleMode==='holodocchi'&&slot&&slot.videoId===videoId);
   aiMeta.hidden=!showAi;
  }
  overlay.hidden=!cue;
