@@ -136,6 +136,7 @@
     }
     const memberId = filters && filters.memberId ? String(filters.memberId) : "all";
     const level = filters && filters.level ? String(filters.level) : "all";
+    const unitId = filters && filters.unitId ? String(filters.unitId) : "all";
     const query = filters && filters.query ? String(filters.query).trim().toLowerCase() : "";
 
     return lessons.filter(function (lesson) {
@@ -144,6 +145,12 @@
       }
       if (level !== "all" && lesson.level !== level) {
         return false;
+      }
+      if (unitId !== "all") {
+        const units = Array.isArray(lesson.textbook_units) ? lesson.textbook_units : [];
+        if (units.indexOf(unitId) === -1) {
+          return false;
+        }
       }
       if (!query) {
         return true;
@@ -154,6 +161,7 @@
         lesson.member_name || "",
         lesson.member_nickname || "",
         lesson.level_label || "",
+        Array.isArray(lesson.textbook_units) ? lesson.textbook_units.join(" ") : "",
         Array.isArray(lesson.key_points) ? lesson.key_points.join(" ") : "",
         lesson.search_text || ""
       ].join(" ").toLowerCase();

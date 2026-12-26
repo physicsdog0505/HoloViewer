@@ -55,7 +55,7 @@ class JapaneseLearningMvpTests(unittest.TestCase):
             self.assertGreaterEqual(len(card.get("vocab", [])), 2)
             self.assertGreaterEqual(len(card.get("grammar", [])), 1)
 
-        for group_key in ("situations", "topics"):
+        for group_key in ("curriculum_units", "situations", "topics"):
             for group in index.get(group_key, []):
                 for item in group.get("items", []):
                     self.assertIn(item["lesson_id"], lesson_ids)

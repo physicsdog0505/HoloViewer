@@ -22,10 +22,13 @@ The feature uses a **decoupled dual-worker static architecture** on Cloudflare W
         │           ├── site/assets/config.js       (registers japaneseLearning endpoints)
         │           └── site/_headers               (CSP connect-src whitelist)
         │
-        ├── GET https://holoviewer-learn-static-assets.singlebagel.workers.dev/data/learn/*
+        ├── GET https://holoviewer-learn-static-assets.singlebagel.workers.dev/data/*
         │       └── Worker: holoviewer-learn-static-assets (cloudflare/learn-static-assets.wrangler.json → learn-static/)
         │           ├── learn-static/_headers                     (CORS: Access-Control-Allow-Origin: *)
-        │           ├── learn-static/data/learn/index.json        (catalog, filters, situations, topics)
+        │           ├── learn-static/data/textbook/index.json     (8-week / 16-unit N5 syllabus, weeks & totals)
+        │           ├── learn-static/data/textbook/units/unit-0..15.json (40 core vocab + 20+ listening phrases + 4 patterns/unit)
+        │           ├── learn-static/data/textbook/reference/*.json (kana, IME, loanwords permanent guides)
+        │           ├── learn-static/data/learn/index.json        (catalog, 8-week curriculum map, situations, topics)
         │           ├── learn-static/data/learn/lessons/*.json    (self-contained per-lesson curriculum + karaoke tokens)
         │           └── learn-static/data/learn/notebooklm-pack.md (table-free Markdown export for NotebookLM)
         │

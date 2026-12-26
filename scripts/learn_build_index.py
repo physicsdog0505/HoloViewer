@@ -18,12 +18,12 @@ LEVEL_ORDER = [
 LEVEL_RANK = {item["id"]: i for i, item in enumerate(LEVEL_ORDER)}
 
 
-def build_index(lessons_dir: Path) -> dict[str, Any]:
+def build_index(lessons_dir: Path, textbook_index_path: Path | None = None) -> dict[str, Any]:
     lesson_files = sorted(lessons_dir.glob("*.json"))
     loaded: list[dict[str, Any]] = []
     for path in lesson_files:
         data = json.loads(path.read_text(encoding="utf-8"))
-        errs = validate_lesson(data, path.name)
+        errs = validate_lesson(data, path.name, strict_counts=True)
         if errs:
             raise ValueError("\n".join(errs))
         loaded.append(data)
@@ -40,6 +40,7 @@ def build_index(lessons_dir: Path) -> dict[str, Any]:
     members_map: dict[str, dict[str, str]] = {}
     situations_map: dict[str, dict[str, Any]] = {}
     topics_map: dict[str, dict[str, Any]] = {}
+    unit_lessons_map: dict[str, list[dict[str, str]]] = {}
     lesson_summaries: list[dict[str, Any]] = []
 
     for lesson in loaded:
@@ -110,6 +111,14 @@ def build_index(lessons_dir: Path) -> dict[str, Any]:
 
         vocab_count = meta.get("vocab_count") or len({t for t in vocab_terms if t})
         grammar_count = meta.get("grammar_count") or sum(len(c.get("grammar", [])) for c in lesson.get("cards", []))
+        tb_units = [str(u) for u in meta.get("textbook_units", []) if str(u).strip()]
+        for uid in tb_units:
+            unit_lessons_map.setdefault(uid, []).append(
+                {
+                    "lesson_id": lid,
+                    "usage_note": meta.get("learning_outcome", ""),
+                }
+            )
 
         lesson_summaries.append(
             {
@@ -122,6 +131,8 @@ def build_index(lessons_dir: Path) -> dict[str, Any]:
                 "member_accent": meta.get("member_accent", "#A65788"),
                 "level": meta["level"],
                 "level_label": meta["level_label"],
+                "week": meta.get("week"),
+                "textbook_units": tb_units,
                 "duration_sec": meta.get("duration_sec") or round(meta["clip_end"] - meta["clip_start"]),
                 "vocab_count": vocab_count,
                 "grammar_count": grammar_count,
@@ -139,6 +150,25 @@ def build_index(lessons_dir: Path) -> dict[str, Any]:
             }
         )
 
+    tb_idx_file = textbook_index_path or (lessons_dir.parents[1] / "textbook" / "index.json")
+    curriculum_units: list[dict[str, Any]] = []
+    if tb_idx_file.is_file():
+        tb_data = json.loads(tb_idx_file.read_text(encoding="utf-8"))
+        for u in tb_data.get("units", []):
+            uid = u["id"]
+            items = unit_lessons_map.get(uid, [])
+            if items:
+                wk_prefix = f"Week {u['week']} · " if u.get("week") else ""
+                curriculum_units.append(
+                    {
+                        "id": f"curr-{uid}",
+                        "unit_id": uid,
+                        "title": f"{wk_prefix}{u['badge']}：{u['title']}",
+                        "description": u.get("can_do", ""),
+                        "items": items,
+                    }
+                )
+
     present_levels = {item["level"] for item in lesson_summaries}
     tz_tpe = timezone(timedelta(hours=8))
     return {
@@ -146,6 +176,7 @@ def build_index(lessons_dir: Path) -> dict[str, Any]:
         "updated_at": datetime.now(tz_tpe).isoformat(timespec="seconds"),
         "levels": [lvl for lvl in LEVEL_ORDER if lvl["id"] in present_levels],
         "members": list(members_map.values()),
+        "curriculum_units": curriculum_units,
         "situations": list(situations_map.values()),
         "topics": list(topics_map.values()),
         "lessons": lesson_summaries,

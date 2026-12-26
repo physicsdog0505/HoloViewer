@@ -53,11 +53,13 @@ assert.strictEqual(Core.getUnitIdFromSearch('?unit=unit-3'), 'unit-3');
 assert.strictEqual(Core.getUnitIdFromSearch(''), '');
 
 const units = [
-  { id: 'unit-1', badge: 'Unit 1', title: '打招呼', level: '零基礎入門', can_do: '開台', grammar_focus: ['～が好き'], featured_members: ['大空スバル'] },
-  { id: 'unit-5', badge: 'Unit 5', title: '萬用て形', level: '基礎日常', can_do: '應援', grammar_focus: ['～ている'], featured_members: ['百鬼あやめ'] }
+  { id: 'unit-1', week: 1, badge: 'Unit 1', title: '打招呼', level: '零基礎入門', can_do: '開台', grammar_focus: ['～が好き'], featured_members: ['大空スバル'] },
+  { id: 'unit-9', week: 5, badge: 'Unit 9', title: '萬用て形', level: '基礎日常', can_do: '應援', grammar_focus: ['～てください'], featured_members: ['百鬼あやめ'] }
 ];
 assert.strictEqual(Core.filterUnits(units, { level: '零基礎入門', query: '' }).length, 1);
-assert.strictEqual(Core.filterUnits(units, { level: 'all', query: 'て形' })[0].id, 'unit-5');
+assert.strictEqual(Core.filterUnits(units, { level: 'all', week: '5', query: '' })[0].id, 'unit-9');
+assert.strictEqual(Core.filterUnits(units, { level: 'all', query: 'て形' })[0].id, 'unit-9');
+assert.strictEqual(Core.groupUnitsByWeek(units, [{ week: 1, title: '破冰' }]).length, 2);
 
 const quiz = [
   { id: 'q1', answer_index: 1 },
@@ -88,8 +90,12 @@ console.log('CORE_OK');
         self.assertIn("japaneseTextbook:", cfg)
 
         index_data = json.loads((ROOT / "learn-static" / "data" / "textbook" / "index.json").read_text(encoding="utf-8"))
-        self.assertEqual(len(index_data["units"]), 8)
-        self.assertEqual([u["id"] for u in index_data["units"]], [f"unit-{i}" for i in range(8)])
+        self.assertEqual(len(index_data["units"]), 16)
+        self.assertEqual([u["id"] for u in index_data["units"]], [f"unit-{i}" for i in range(16)])
+        total_vocab = sum(u["vocab_count"] for u in index_data["units"])
+        total_listening = sum(u.get("listening_count", 0) for u in index_data["units"])
+        self.assertGreaterEqual(total_vocab, 600)
+        self.assertGreaterEqual(total_listening, 300)
 
     def test_textbook_lint_mjs_passes(self):
         res = subprocess.run(
@@ -99,7 +105,7 @@ console.log('CORE_OK');
             text=True,
         )
         self.assertEqual(res.returncode, 0, res.stderr + res.stdout)
-        self.assertIn("OK: linted 8 units", res.stdout)
+        self.assertIn("OK: linted 16 units", res.stdout)
 
     def test_reference_json_files_and_kana_counts(self):
         ref_dir = ROOT / "learn-static" / "data" / "textbook" / "reference"

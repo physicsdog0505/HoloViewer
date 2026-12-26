@@ -62,9 +62,13 @@
   function filterUnits(units, opts) {
     const list = Array.isArray(units) ? units : [];
     const level = (opts && opts.level) || "all";
+    const week = (opts && opts.week) ? String(opts.week) : "all";
     const query = normalizeQuery(opts && opts.query);
     return list.filter(function (unit) {
       if (level !== "all" && unit.level !== level) {
+        return false;
+      }
+      if (week !== "all" && String(unit.week || "") !== week) {
         return false;
       }
       if (!query) {
@@ -72,6 +76,7 @@
       }
       const haystack = [
         unit.badge,
+        unit.week_badge || "",
         unit.title,
         unit.subtitle,
         unit.level,
@@ -81,6 +86,39 @@
       ].join(" ").toLowerCase();
       return haystack.indexOf(query) !== -1;
     });
+  }
+
+  function groupUnitsByWeek(units, weeksMeta) {
+    const list = Array.isArray(units) ? units : [];
+    const metaMap = {};
+    if (Array.isArray(weeksMeta)) {
+      for (let i = 0; i < weeksMeta.length; i += 1) {
+        const wm = weeksMeta[i];
+        if (wm && wm.week) {
+          metaMap[String(wm.week)] = wm;
+        }
+      }
+    }
+    const groups = [];
+    const byWeek = {};
+    for (let i = 0; i < list.length; i += 1) {
+      const u = list[i];
+      const wk = String(u.week || Math.floor(i / 2) + 1);
+      if (!byWeek[wk]) {
+        const wm = metaMap[wk] || {};
+        byWeek[wk] = {
+          week: Number(wk) || 1,
+          title: wm.title || ("Week " + wk),
+          goal: wm.goal || "",
+          month_label: wm.month_label || (Number(wk) <= 4 ? "第 1 個月・零基礎打底" : "第 2 個月・N5 聽力實戰"),
+          units: []
+        };
+        groups.push(byWeek[wk]);
+      }
+      byWeek[wk].units.push(u);
+    }
+    groups.sort(function (a, b) { return a.week - b.week; });
+    return groups;
   }
 
   function scoreQuiz(questions, selections) {
@@ -116,6 +154,7 @@
     getRefIdFromSearch: getRefIdFromSearch,
     formatOriginLang: formatOriginLang,
     filterUnits: filterUnits,
+    groupUnitsByWeek: groupUnitsByWeek,
     scoreQuiz: scoreQuiz
   };
 });

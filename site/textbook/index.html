@@ -6,7 +6,7 @@
   <title>Japanese Basics — HoloDocchi</title><meta name="description" content="Japanese fundamentals through Hololive expressions.">
   <link rel="stylesheet" href="/assets/shared-shell.css">
   <link rel="stylesheet" href="/assets/user-system.css?v=3ab8cfe2">
-  <link rel="stylesheet" href="/assets/textbook.css">
+  <link rel="stylesheet" href="/assets/textbook.css?v=468fe077">
   <link rel="stylesheet" href="/assets/feedback-fab.css">
 <script src="/assets/site-theme.js"></script><link rel="stylesheet" href="/assets/site-dark.css"><link rel="alternate" type="text/markdown" href="/llms.txt" title="HoloDocchi AI Reference"><link rel="stylesheet" href="/assets/ai-help.css"><link rel="canonical" href="https://holodocchi.com/textbook/"><link rel="icon" type="image/png" sizes="192x192" href="/assets/icon-192.png?v=2"><link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png?v=2"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#faf7f3" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#141418" media="(prefers-color-scheme: dark)"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="apple-mobile-web-app-title" content="HoloDocchi"></head>
 <body>
@@ -41,8 +41,9 @@
     <header class="tb-hero">
       <p class="tb-eyebrow">HOLODOCCHI JAPANESE TEXTBOOK</p>
       <h1 id="tbHeroTitle">Hololive 零基礎日文教材</h1>
-      <p id="tbHeroCopy" class="tb-hero-copy">專為想透過 Hololive 學日文的初學者設計。每一課先從核心單字打底，再用學過的單字練習基礎句型、雙版本對話與聊天室實戰留言。</p>
-      <div class="tb-ref-bar" aria-label="永久速查參考頁">
+      <p id="tbHeroCopy" class="tb-hero-copy">專為想透過 Hololive 在兩個月（8 週・16 單元）紮實打通 N5 直播聽力設計。每課配備 40 個核心單字、20+ 句盲聽連播高頻片語、逐詞拆解句型與真實已譯直播原片驗收。</p>
+      <div class="tb-ref-bar" aria-label="永久速查參考頁與原片實戰">
+        <a class="tb-ref-link tb-ref-link-primary" href="/learn/">🎬 原片聽力實戰（35+ 段真實直播） →</a>
         <a class="tb-ref-link" href="?ref=kana" target="_blank" rel="noopener">假名速查（五十音）</a>
         <a class="tb-ref-link" href="?ref=ime" target="_blank" rel="noopener">日文輸入法指南</a>
         <a class="tb-ref-link" href="?ref=loanwords" target="_blank" rel="noopener">高頻外來語速查</a>
@@ -55,6 +56,7 @@
         <input id="tbSearchInput" type="search" placeholder="搜尋單元、文法、成員或單字（例：て形、こんなきり、喜歡、星街）" aria-label="搜尋基礎教材">
       </div>
       <div class="tb-filter-row" id="tbLevelFilters" role="group" aria-label="依程度篩選"></div>
+      <div class="tb-filter-row" id="tbWeekFilters" role="group" aria-label="依週次篩選"></div>
     </section>
 
     <p id="tbCatalogStatus" class="tb-status" role="status" aria-live="polite">正在載入 Hololive 日文基礎教材…</p>
@@ -73,10 +75,12 @@
 
     <nav class="tb-section-nav" id="tbSectionNav" aria-label="單元章節快速跳轉">
       <button type="button" class="tb-sec-tab active" data-sec-target="sec-vocab">精選單字</button>
+      <button type="button" class="tb-sec-tab" data-sec-target="sec-listening">🎧 聽力片語</button>
       <button type="button" class="tb-sec-tab" data-sec-target="sec-patterns">句型文法</button>
       <button type="button" class="tb-sec-tab" data-sec-target="sec-dialogue">雙版對話</button>
       <button type="button" class="tb-sec-tab" data-sec-target="sec-chat">聊天室金句</button>
       <button type="button" class="tb-sec-tab" data-sec-target="sec-quiz">隨堂測驗</button>
+      <button type="button" class="tb-sec-tab" data-sec-target="sec-clips">🎬 原片驗收</button>
     </nav>
 
     <article id="tbUnitBody" class="tb-unit-body" aria-live="polite"></article>
@@ -95,8 +99,8 @@
 
   <script src="/assets/config.js"></script>
   <script src="/assets/user-system.js?v=23320d6c"></script>
-  <script src="/assets/textbook-core.js"></script>
-  <script src="/assets/textbook.js"></script>
+  <script src="/assets/textbook-core.js?v=eb64d838"></script>
+  <script src="/assets/textbook.js?v=405d1ace"></script>
   <script src="/assets/feedback-fab.js"></script>
 <script src="/assets/ai-help.js" defer></script><script src="/assets/talent-origin.js" defer></script>
 </body>

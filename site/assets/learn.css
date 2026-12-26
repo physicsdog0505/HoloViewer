@@ -74,7 +74,7 @@
 
 .learn-view-tabs {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 6px;
   padding: 4px;
   border-radius: 14px;
@@ -311,6 +311,41 @@
   color: #fff;
   font-size: 11px;
   font-weight: 800;
+}
+
+.learn-unit-pill {
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--brand-main, #a65788) 13%, var(--surface));
+  color: var(--brand-main, #a65788);
+  font-size: 11px;
+  font-weight: 850;
+}
+
+.learn-unit-jump {
+  display: inline-flex;
+  align-items: center;
+  width: fit-content;
+  margin: 4px 0 6px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--brand-main, #a65788) 10%, var(--surface));
+  border: 1px solid color-mix(in srgb, var(--brand-main, #a65788) 28%, var(--line));
+  color: var(--brand-main, #a65788);
+  font-size: 12px;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.learn-unit-jump:hover {
+  background: color-mix(in srgb, var(--brand-main, #a65788) 18%, var(--surface));
+}
+
+.lesson-unit-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 4px;
 }
 
 .learn-group-list {
@@ -1194,6 +1229,9 @@ body.learn-lesson-active .feedback-fab-root {
 }
 
 @media (max-width: 760px) {
+  .learn-view-tabs {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
   .learn-shell {
     max-width: none;
     padding: 14px 14px 96px;

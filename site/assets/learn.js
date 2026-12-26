@@ -227,6 +227,9 @@
     if (lesson.has_karaoke) {
       stats.appendChild(el("span", "learn-karaoke-pill", "日文逐詞卡拉OK"));
     }
+    if (Array.isArray(lesson.textbook_units) && lesson.textbook_units.length > 0) {
+      stats.appendChild(el("span", "learn-unit-pill", "對應 " + lesson.textbook_units.map(function (u) { return u.replace("unit-", "U"); }).join(" / ")));
+    }
     if (stats.childNodes.length > 0) {
       body.appendChild(stats);
     }
@@ -262,6 +265,11 @@
       shownGroups += 1;
       const box = el("section", "learn-group-box");
       box.appendChild(el("h2", "", group.title));
+      if (group.unit_id) {
+        const unitLink = el("a", "learn-unit-jump", "📖 先複習基礎教材 " + group.unit_id.replace("unit-", "Unit ") + " 單字與盲聽片語 →");
+        unitLink.href = "/textbook/?unit=" + encodeURIComponent(group.unit_id);
+        box.appendChild(unitLink);
+      }
       if (group.description) {
         box.appendChild(el("p", "learn-group-desc", group.description));
       }
@@ -341,6 +349,8 @@
         grid.appendChild(buildLessonCard(lesson, progress));
       });
       els.catalogContent.appendChild(grid);
+    } else if (state.catalogTab === "curriculum") {
+      renderGroupedCatalog(state.indexData.curriculum_units || [], filtered);
     } else if (state.catalogTab === "situations") {
       renderGroupedCatalog(state.indexData.situations, filtered);
     } else {
@@ -731,6 +741,15 @@
         ul.appendChild(el("li", "", g));
       });
       goalsBox.appendChild(ul);
+      if (Array.isArray(state.activeLesson.meta.textbook_units) && state.activeLesson.meta.textbook_units.length > 0) {
+        const unitLinksRow = el("div", "lesson-unit-links");
+        state.activeLesson.meta.textbook_units.forEach(function (uid) {
+          const a = el("a", "learn-unit-jump", "📖 對應教材 " + uid.replace("unit-", "Unit ") + " →");
+          a.href = "/textbook/?unit=" + encodeURIComponent(uid);
+          unitLinksRow.appendChild(a);
+        });
+        goalsBox.appendChild(unitLinksRow);
+      }
       els.studyPanel.appendChild(goalsBox);
     }
 

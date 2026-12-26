@@ -931,6 +931,176 @@
   color: #fff;
 }
 
+.tb-ref-link-primary {
+  background: var(--brand-main);
+  border-color: var(--brand-main);
+  color: #fff;
+}
+
+.tb-ref-link-primary:hover {
+  opacity: 0.92;
+}
+
+/* 8-Week Roadmap & Grouped Catalog */
+.tb-roadmap-stack {
+  display: grid;
+  gap: 24px;
+}
+
+.tb-week-section {
+  display: grid;
+  gap: 12px;
+}
+
+.tb-week-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px 14px;
+  padding: 12px 16px;
+  border-radius: 14px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--brand-main);
+}
+
+.tb-week-title-wrap {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.tb-week-title {
+  margin: 0;
+  font-size: 16.5px;
+  font-weight: 850;
+  color: var(--text);
+}
+
+.tb-week-goal {
+  margin: 0;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.tb-routine-box {
+  margin-top: 14px;
+  padding: 12px 14px;
+  border-radius: 12px;
+  background: var(--surface-2);
+  border: 1px solid var(--line);
+}
+
+.tb-routine-title {
+  margin: 0 0 6px;
+  font-size: 13.5px;
+  font-weight: 800;
+  color: var(--brand-main);
+}
+
+.tb-subhead {
+  margin: 16px 0 6px;
+  font-size: 15px;
+}
+
+.tb-mt-sm {
+  margin-top: 10px;
+}
+
+.tb-mt-md {
+  margin-top: 12px;
+}
+
+/* Listening Phrases Ear-Training Studio */
+.tb-lp-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 12px 14px;
+  border-radius: 12px;
+  background: var(--surface-2);
+  border: 1px solid var(--line);
+  margin-bottom: 12px;
+}
+
+.tb-lp-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.tb-lp-ctrl-btn {
+  min-height: 34px;
+  padding: 6px 12px;
+  border-radius: 10px;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--text);
+  font-size: 12.5px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.tb-lp-ctrl-btn.active {
+  background: var(--brand-main);
+  border-color: var(--brand-main);
+  color: #fff;
+}
+
+.tb-lp-cats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 14px;
+}
+
+.tb-lp-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 10px;
+}
+
+.tb-lp-card {
+  padding: 12px 14px;
+  border-radius: 12px;
+  background: var(--surface-2);
+  border: 1px solid var(--line);
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  transition: border-color 0.14s ease, box-shadow 0.14s ease;
+}
+
+.tb-lp-card.is-playing {
+  border-color: var(--brand-main);
+  box-shadow: 0 0 0 2px rgba(166, 87, 136, 0.2);
+}
+
+.tb-lp-card.is-masked {
+  cursor: pointer;
+}
+
+.tb-lp-mask-box {
+  padding: 10px 12px;
+  border-radius: 9px;
+  border: 1px dashed var(--line);
+  background: var(--surface);
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 700;
+  text-align: center;
+}
+
+.tb-lp-cue {
+  font-size: 12px;
+  color: var(--muted);
+  line-height: 1.45;
+}
+
 @media (max-width: 900px) {
   .tb-topbar .top-status {
     display: none;

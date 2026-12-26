@@ -41,6 +41,17 @@ def validate_textbook_dir(base_dir: Path) -> list[str]:
             if not unit.get(field):
                 errors.append(f"{prefix}: missing required field '{field}'")
 
+        if unit.get("status") == "draft":
+            errors.append(f"{prefix}: unit must not remain in draft status")
+
+        listening = unit.get("listening_phrases") or []
+        if len(listening) < 18:
+            errors.append(f"{prefix}: listening_phrases must have >= 18 items (got {len(listening)})")
+        for lp_idx, lp in enumerate(listening, 1):
+            for f in ("ja", "reading", "zh", "category"):
+                if not lp.get(f):
+                    errors.append(f"{prefix}: listening_phrases #{lp_idx} missing '{f}'")
+
         patterns = unit.get("patterns") or []
         if not patterns:
             errors.append(f"{prefix}: patterns must be non-empty")
@@ -55,6 +66,8 @@ def validate_textbook_dir(base_dir: Path) -> list[str]:
                 for f in ("style", "ja", "reading", "zh"):
                     if not c.get(f):
                         errors.append(f"{prefix}: pattern #{p_idx} comparison #{c_idx} missing '{f}'")
+                if not c.get("chunks"):
+                    errors.append(f"{prefix}: pattern #{p_idx} comparison #{c_idx} missing word-by-word 'chunks'")
 
         vocab_groups = unit.get("vocab_groups") or []
         vocab_total = 0
@@ -78,6 +91,8 @@ def validate_textbook_dir(base_dir: Path) -> list[str]:
                 for f in ("speaker", "ja", "reading", "zh"):
                     if not line.get(f):
                         errors.append(f"{prefix}: dialogues.{mode} line #{l_idx} missing '{f}'")
+                if not line.get("chunks"):
+                    errors.append(f"{prefix}: dialogues.{mode} line #{l_idx} missing word-by-word 'chunks'")
 
         chats = unit.get("live_chat_phrases") or []
         if len(chats) < 3:
@@ -109,6 +124,8 @@ def validate_textbook_dir(base_dir: Path) -> list[str]:
             errors.append(f"{prefix}: index pattern_count={meta.get('pattern_count')} != {len(patterns)}")
         if meta.get("vocab_count") != vocab_total:
             errors.append(f"{prefix}: index vocab_count={meta.get('vocab_count')} != {vocab_total}")
+        if meta.get("listening_count") is not None and meta.get("listening_count") != len(listening):
+            errors.append(f"{prefix}: index listening_count={meta.get('listening_count')} != {len(listening)}")
         if meta.get("quiz_count") != len(quiz):
             errors.append(f"{prefix}: index quiz_count={meta.get('quiz_count')} != {len(quiz)}")
 

@@ -174,6 +174,7 @@ for (const meta of unitsMeta) {
   }
 
   const patternCount = (unit.patterns || []).length;
+  const listeningCount = (unit.listening_phrases || []).length;
   const quizCount = (unit.quiz || []).length;
 
   if (meta.vocab_count !== vocabCount) {
@@ -182,8 +183,34 @@ for (const meta of unitsMeta) {
   if (meta.pattern_count !== patternCount) {
     errors.push(`${uid}: index pattern_count=${meta.pattern_count} != actual ${patternCount}`);
   }
+  if (typeof meta.listening_count === "number" && meta.listening_count !== listeningCount) {
+    errors.push(`${uid}: index listening_count=${meta.listening_count} != actual ${listeningCount}`);
+  }
   if (meta.quiz_count !== quizCount) {
     errors.push(`${uid}: index quiz_count=${meta.quiz_count} != actual ${quizCount}`);
+  }
+
+  for (const [lpIdx, lp] of (unit.listening_phrases || []).entries()) {
+    if (lp.reading && !KANA_READING_RE.test(lp.reading)) {
+      errors.push(`${uid}: listening_phrases[${lpIdx}] reading has non-kana: "${lp.reading}"`);
+    }
+  }
+  for (const [chIdx, ch] of (unit.live_chat_phrases || []).entries()) {
+    if (ch.reading && !KANA_READING_RE.test(ch.reading)) {
+      errors.push(`${uid}: live_chat_phrases[${chIdx}] reading has non-kana: "${ch.reading}"`);
+    }
+  }
+  for (const [mcIdx, mc] of (unit.mc_corner || []).entries()) {
+    if (mc.reading && !KANA_READING_RE.test(mc.reading)) {
+      errors.push(`${uid}: mc_corner[${mcIdx}] reading has non-kana: "${mc.reading}"`);
+    }
+  }
+  for (const sc of unit.scenes || []) {
+    for (const [phIdx, ph] of (sc.phrases || []).entries()) {
+      if (ph.reading && !KANA_READING_RE.test(ph.reading)) {
+        errors.push(`${uid}: scene ${sc.id} phrase[${phIdx}] reading has non-kana: "${ph.reading}"`);
+      }
+    }
   }
 
   // Quiz integrity (unit quiz + review items)

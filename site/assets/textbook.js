@@ -8,9 +8,16 @@
   const state = {
     indexData: null,
     level: "all",
+    week: "all",
     query: "",
     activeUnit: null,
     dialogueMode: "stream", // "stream" | "polite"
+    blindListening: false,
+    ttsRate: 0.88,
+    lpCategory: "all",
+    revealedPhrases: {},
+    autoPlayActive: false,
+    autoPlayTimer: null,
     quizSelections: {},
     activeTtsBtn: null,
     progress: loadProgress()
@@ -23,6 +30,7 @@
     progressStrip: document.getElementById("tbProgressStrip"),
     searchInput: document.getElementById("tbSearchInput"),
     levelFilters: document.getElementById("tbLevelFilters"),
+    weekFilters: document.getElementById("tbWeekFilters"),
     catalogStatus: document.getElementById("tbCatalogStatus"),
     catalogGrid: document.getElementById("tbCatalogGrid"),
 
@@ -109,7 +117,19 @@
     return node;
   }
 
+  function stopAutoPlay() {
+    state.autoPlayActive = false;
+    if (state.autoPlayTimer) {
+      window.clearTimeout(state.autoPlayTimer);
+      state.autoPlayTimer = null;
+    }
+    document.querySelectorAll(".tb-lp-card.is-playing").forEach(function (c) {
+      c.classList.remove("is-playing");
+    });
+  }
+
   function stopTts() {
+    stopAutoPlay();
     if (window.speechSynthesis) {
       window.speechSynthesis.cancel();
     }
@@ -119,22 +139,32 @@
     }
   }
 
-  function speakJapanese(text, btn) {
+  function speakJapanese(text, btn, customRate, onDone) {
     if (!window.speechSynthesis) {
+      if (typeof onDone === "function") {
+        onDone();
+      }
       return;
     }
-    if (state.activeTtsBtn === btn) {
+    if (btn && state.activeTtsBtn === btn) {
       stopTts();
       return;
     }
-    stopTts();
+    if (!onDone) {
+      stopTts();
+    } else if (window.speechSynthesis) {
+      window.speechSynthesis.cancel();
+    }
     const cleaned = String(text || "").replace(/www+/gi, "").trim();
     if (!cleaned) {
+      if (typeof onDone === "function") {
+        onDone();
+      }
       return;
     }
     const utter = new SpeechSynthesisUtterance(cleaned);
     utter.lang = "ja-JP";
-    utter.rate = 0.88;
+    utter.rate = customRate || state.ttsRate || 0.88;
     const voices = window.speechSynthesis.getVoices();
     const jaVoice = voices.find(function (v) {
       return v.lang && v.lang.toLowerCase().indexOf("ja") === 0;
@@ -142,18 +172,26 @@
     if (jaVoice) {
       utter.voice = jaVoice;
     }
-    state.activeTtsBtn = btn;
-    btn.classList.add("speaking");
+    if (btn) {
+      state.activeTtsBtn = btn;
+      btn.classList.add("speaking");
+    }
     utter.onend = function () {
-      if (state.activeTtsBtn === btn) {
+      if (btn && state.activeTtsBtn === btn) {
         btn.classList.remove("speaking");
         state.activeTtsBtn = null;
       }
+      if (typeof onDone === "function") {
+        onDone();
+      }
     };
     utter.onerror = function () {
-      if (state.activeTtsBtn === btn) {
+      if (btn && state.activeTtsBtn === btn) {
         btn.classList.remove("speaking");
         state.activeTtsBtn = null;
+      }
+      if (typeof onDone === "function") {
+        onDone();
       }
     };
     window.speechSynthesis.speak(utter);
@@ -244,14 +282,49 @@
     }
     const total = state.indexData.units.length;
     let done = 0;
+    let totalVocab = 0;
+    let totalListening = 0;
     for (let i = 0; i < total; i += 1) {
-      const p = state.progress[state.indexData.units[i].id];
+      const u = state.indexData.units[i];
+      totalVocab += Number(u.vocab_count || 0);
+      totalListening += Number(u.listening_count || 0);
+      const p = state.progress[u.id];
       if (p && p.completed) {
         done += 1;
       }
     }
-    els.progressStrip.textContent = "學習進度：已完成 " + done + " / " + total + " 單元（共 " + total + " 課零基礎到 N5）";
+    const lpLabel = totalListening > 0 ? (" · " + totalListening + " 句聽力片語") : "";
+    els.progressStrip.textContent = "8 週（2 個月）N5 實戰進度：已完成 " + done + " / " + total + " 單元（總計 " + totalVocab + " 核心單字" + lpLabel + "）";
     els.progressStrip.hidden = false;
+  }
+
+  function renderWeekFilters() {
+    if (!state.indexData || !els.weekFilters) {
+      return;
+    }
+    clearNode(els.weekFilters);
+    const weeks = ["all"];
+    state.indexData.units.forEach(function (u) {
+      if (u.week && weeks.indexOf(String(u.week)) === -1) {
+        weeks.push(String(u.week));
+      }
+    });
+    if (weeks.length <= 1) {
+      els.weekFilters.hidden = true;
+      return;
+    }
+    els.weekFilters.hidden = false;
+    weeks.forEach(function (wk) {
+      const label = wk === "all" ? "全部 8 週課表" : ("Week " + wk);
+      const btn = el("button", "tb-pill" + (state.week === wk ? " active" : ""), label);
+      btn.type = "button";
+      btn.addEventListener("click", function () {
+        state.week = wk;
+        renderWeekFilters();
+        renderCatalog();
+      });
+      els.weekFilters.appendChild(btn);
+    });
   }
 
   function renderLevelFilters() {
@@ -279,61 +352,97 @@
     });
   }
 
+  function buildUnitCatalogCard(unit) {
+    const card = el("button", "tb-unit-card");
+    card.type = "button";
+    card.addEventListener("click", function () {
+      openUnit(unit.id, true);
+    });
+
+    const top = el("div", "tb-card-top");
+    const leftMeta = el("div", "tb-chip-list");
+    leftMeta.appendChild(el("span", "tb-badge", unit.badge));
+    if (unit.week_badge) {
+      leftMeta.appendChild(el("span", "tb-level-tag", unit.week_badge));
+    }
+    leftMeta.appendChild(el("span", "tb-level-tag", unit.level));
+    if (unit.status === "draft") {
+      leftMeta.appendChild(el("span", "tb-level-tag", "骨架草稿"));
+    }
+    top.appendChild(leftMeta);
+
+    const saved = state.progress[unit.id];
+    if (saved && saved.completed) {
+      top.appendChild(el("span", "tb-done-tag", "✓ 測驗 " + saved.correct + "/" + saved.total));
+    }
+    card.appendChild(top);
+
+    card.appendChild(el("h2", "", unit.title));
+    card.appendChild(el("p", "tb-card-cando", "學完能做到：" + unit.can_do));
+
+    if (Array.isArray(unit.grammar_focus) && unit.grammar_focus.length > 0) {
+      const chips = el("div", "tb-chip-list");
+      unit.grammar_focus.forEach(function (g) {
+        chips.appendChild(el("span", "tb-chip", g));
+      });
+      card.appendChild(chips);
+    }
+
+    const footer = el("div", "tb-card-footer");
+    const lpPart = unit.listening_count ? ("・" + unit.listening_count + " 聽力片語") : "";
+    footer.appendChild(el("span", "", unit.vocab_count + " 單字" + lpPart + "・" + unit.pattern_count + " 句型・" + unit.quiz_count + " 測驗"));
+    footer.appendChild(el("span", "", "約 " + unit.estimated_minutes + " 分鐘"));
+    card.appendChild(footer);
+    return card;
+  }
+
   function renderCatalog() {
     if (!state.indexData) {
       return;
     }
     const units = Core.filterUnits(state.indexData.units, {
       level: state.level,
+      week: state.week,
       query: state.query
     });
     clearNode(els.catalogGrid);
 
     if (units.length === 0) {
+      els.catalogGrid.className = "tb-catalog-grid";
       els.catalogStatus.textContent = "沒有符合篩選條件的單元，試著清空搜尋關鍵字看看。";
       return;
     }
-    els.catalogStatus.textContent = "共 " + units.length + " 個基礎單元・點選任一單元開始學習";
+    els.catalogStatus.textContent = "共 " + units.length + " 個單元・建議進度：每週完成 2 個單元，8 週（2 個月）穩紮穩打完成 N5 聽力實戰";
 
-    units.forEach(function (unit) {
-      const card = el("button", "tb-unit-card");
-      card.type = "button";
-      card.addEventListener("click", function () {
-        openUnit(unit.id, true);
-      });
-
-      const top = el("div", "tb-card-top");
-      const leftMeta = el("div", "tb-chip-list");
-      leftMeta.appendChild(el("span", "tb-badge", unit.badge));
-      leftMeta.appendChild(el("span", "tb-level-tag", unit.level));
-      if (unit.status === "draft") {
-        leftMeta.appendChild(el("span", "tb-level-tag", "骨架草稿"));
-      }
-      top.appendChild(leftMeta);
-
-      const saved = state.progress[unit.id];
-      if (saved && saved.completed) {
-        top.appendChild(el("span", "tb-done-tag", "測驗 " + saved.correct + "/" + saved.total));
-      }
-      card.appendChild(top);
-
-      card.appendChild(el("h2", "", unit.title));
-      card.appendChild(el("p", "tb-card-cando", "學完能做到：" + unit.can_do));
-
-      if (Array.isArray(unit.grammar_focus) && unit.grammar_focus.length > 0) {
-        const chips = el("div", "tb-chip-list");
-        unit.grammar_focus.forEach(function (g) {
-          chips.appendChild(el("span", "tb-chip", g));
+    const hasWeeks = units.some(function (u) { return Boolean(u.week); });
+    if (hasWeeks && !state.query && typeof Core.groupUnitsByWeek === "function") {
+      els.catalogGrid.className = "tb-roadmap-stack";
+      const weekGroups = Core.groupUnitsByWeek(units, state.indexData.weeks || []);
+      weekGroups.forEach(function (wg) {
+        const sec = el("section", "tb-week-section");
+        const head = el("div", "tb-week-header");
+        const titleWrap = el("div", "tb-week-title-wrap");
+        titleWrap.appendChild(el("span", "tb-badge", "Week " + wg.week));
+        titleWrap.appendChild(el("span", "tb-level-tag", wg.month_label));
+        titleWrap.appendChild(el("h3", "tb-week-title", wg.title));
+        head.appendChild(titleWrap);
+        if (wg.goal) {
+          head.appendChild(el("p", "tb-week-goal", "本週目標：" + wg.goal));
+        }
+        sec.appendChild(head);
+        const grid = el("div", "tb-catalog-grid");
+        wg.units.forEach(function (unit) {
+          grid.appendChild(buildUnitCatalogCard(unit));
         });
-        card.appendChild(chips);
-      }
+        sec.appendChild(grid);
+        els.catalogGrid.appendChild(sec);
+      });
+      return;
+    }
 
-      const footer = el("div", "tb-card-footer");
-      footer.appendChild(el("span", "", unit.pattern_count + " 句型・" + unit.vocab_count + " 單字・" + unit.quiz_count + " 測驗"));
-      footer.appendChild(el("span", "", "約 " + unit.estimated_minutes + " 分鐘"));
-      card.appendChild(footer);
-
-      els.catalogGrid.appendChild(card);
+    els.catalogGrid.className = "tb-catalog-grid";
+    units.forEach(function (unit) {
+      els.catalogGrid.appendChild(buildUnitCatalogCard(unit));
     });
   }
 
@@ -365,13 +474,20 @@
     const cando = el("div", "tb-cando-box", "本課學習目標：" + unit.can_do);
     sec.appendChild(cando);
 
+    if (Array.isArray(unit.study_routine) && unit.study_routine.length > 0) {
+      const rBox = el("div", "tb-routine-box");
+      rBox.appendChild(el("p", "tb-routine-title", "⏱️ 建議 3 日微進度（每週 2 課・兩個月無痛達標）"));
+      const rList = el("ul", "tb-mindset-list");
+      unit.study_routine.forEach(function (step) {
+        rList.appendChild(el("li", "", step));
+      });
+      rBox.appendChild(rList);
+      sec.appendChild(rBox);
+    }
+
     if (Array.isArray(unit.mindsets) && unit.mindsets.length > 0) {
       unit.mindsets.forEach(function (m) {
-        const title = el("h3", "", m.title);
-        title.style.marginTop = "16px";
-        title.style.marginBottom = "6px";
-        title.style.fontSize = "15px";
-        sec.appendChild(title);
+        sec.appendChild(el("h3", "tb-subhead", m.title));
         const ul = el("ul", "tb-mindset-list");
         (m.points || []).forEach(function (pt) {
           ul.appendChild(el("li", "", pt));
@@ -467,6 +583,213 @@
       wrap.appendChild(grid);
       sec.appendChild(wrap);
     });
+    return sec;
+  }
+
+  function renderListeningPhrasesSection(unit) {
+    const phrases = Array.isArray(unit.listening_phrases) ? unit.listening_phrases : [];
+    if (phrases.length === 0) {
+      return null;
+    }
+    const sec = el("section", "tb-block");
+    sec.id = "sec-listening";
+    const header = el("div", "tb-block-header");
+    header.appendChild(el("p", "tb-block-kicker", "LISTENING PHRASE STUDIO"));
+    header.appendChild(el("h2", "", "🎧 用耳聽懂：直播高頻片語訓練（共 " + phrases.length + " 句）"));
+    header.appendChild(el("p", "tb-overview-text", "看直播不是靠眼睛讀漢字，而是讓耳朵直接把聲音反射成意思。建議開啟「盲聽猜意」先聽發音猜意思，再用「全組連續跟聽」洗耳朵！"));
+    sec.appendChild(header);
+
+    const toolbar = el("div", "tb-lp-toolbar");
+    const leftCtrls = el("div", "tb-lp-controls");
+    const rightCtrls = el("div", "tb-lp-controls");
+    toolbar.appendChild(leftCtrls);
+    toolbar.appendChild(rightCtrls);
+    sec.appendChild(toolbar);
+
+    const catsRow = el("div", "tb-lp-cats");
+    sec.appendChild(catsRow);
+
+    const grid = el("div", "tb-lp-grid");
+    sec.appendChild(grid);
+
+    const categories = ["all"];
+    phrases.forEach(function (p) {
+      if (p.category && categories.indexOf(p.category) === -1) {
+        categories.push(p.category);
+      }
+    });
+    if (categories.indexOf(state.lpCategory) === -1) {
+      state.lpCategory = "all";
+    }
+
+    function getVisiblePhrases() {
+      return phrases.filter(function (p) {
+        return state.lpCategory === "all" || p.category === state.lpCategory;
+      });
+    }
+
+    function startContinuousPlay() {
+      const list = getVisiblePhrases();
+      if (list.length === 0 || !hasJapaneseTtsVoice()) {
+        return;
+      }
+      stopTts();
+      state.autoPlayActive = true;
+      drawToolbar();
+
+      let idx = 0;
+      function playNext() {
+        if (!state.autoPlayActive || idx >= list.length) {
+          stopAutoPlay();
+          drawToolbar();
+          return;
+        }
+        const item = list[idx];
+        const cardKey = item.id || String(idx);
+        const cards = grid.querySelectorAll(".tb-lp-card");
+        cards.forEach(function (c) {
+          c.classList.toggle("is-playing", c.dataset.lpKey === cardKey);
+        });
+        speakJapanese(item.ja, null, state.ttsRate, function () {
+          if (!state.autoPlayActive) {
+            return;
+          }
+          idx += 1;
+          state.autoPlayTimer = window.setTimeout(playNext, 950);
+        });
+      }
+      playNext();
+    }
+
+    function drawToolbar() {
+      clearNode(leftCtrls);
+      clearNode(rightCtrls);
+
+      const blindBtn = el(
+        "button",
+        "tb-lp-ctrl-btn" + (state.blindListening ? " active" : ""),
+        state.blindListening ? "👁️ 盲聽猜意：開（點卡看字）" : "👁️ 盲聽猜意：關"
+      );
+      blindBtn.type = "button";
+      blindBtn.addEventListener("click", function () {
+        state.blindListening = !state.blindListening;
+        state.revealedPhrases = {};
+        drawToolbar();
+        drawGrid();
+      });
+      leftCtrls.appendChild(blindBtn);
+
+      if (state.blindListening && Object.keys(state.revealedPhrases).length > 0) {
+        const resetMaskBtn = el("button", "tb-lp-ctrl-btn", "全部重新遮住");
+        resetMaskBtn.type = "button";
+        resetMaskBtn.addEventListener("click", function () {
+          state.revealedPhrases = {};
+          drawToolbar();
+          drawGrid();
+        });
+        leftCtrls.appendChild(resetMaskBtn);
+      }
+
+      const slowActive = state.ttsRate < 0.92;
+      const rateBtn = el(
+        "button",
+        "tb-lp-ctrl-btn",
+        slowActive ? "🐢 語速：0.85x 慢速清晰" : "⚡ 語速：1.0x 自然原速"
+      );
+      rateBtn.type = "button";
+      rateBtn.addEventListener("click", function () {
+        state.ttsRate = slowActive ? 1.0 : 0.85;
+        drawToolbar();
+      });
+      rightCtrls.appendChild(rateBtn);
+
+      if (hasJapaneseTtsVoice()) {
+        const autoBtn = el(
+          "button",
+          "tb-lp-ctrl-btn" + (state.autoPlayActive ? " active" : ""),
+          state.autoPlayActive ? "⏹ 停止連續跟聽" : "▶ 全組連續跟聽"
+        );
+        autoBtn.type = "button";
+        autoBtn.addEventListener("click", function () {
+          if (state.autoPlayActive) {
+            stopTts();
+            drawToolbar();
+          } else {
+            startContinuousPlay();
+          }
+        });
+        rightCtrls.appendChild(autoBtn);
+      }
+    }
+
+    function drawCats() {
+      clearNode(catsRow);
+      if (categories.length <= 2) {
+        return;
+      }
+      categories.forEach(function (cat) {
+        const count = cat === "all"
+          ? phrases.length
+          : phrases.filter(function (p) { return p.category === cat; }).length;
+        const label = (cat === "all" ? "全部情境" : cat) + " (" + count + ")";
+        const pill = el("button", "tb-pill" + (state.lpCategory === cat ? " active" : ""), label);
+        pill.type = "button";
+        pill.addEventListener("click", function () {
+          stopTts();
+          state.lpCategory = cat;
+          drawCats();
+          drawToolbar();
+          drawGrid();
+        });
+        catsRow.appendChild(pill);
+      });
+    }
+
+    function drawGrid() {
+      clearNode(grid);
+      const visible = getVisiblePhrases();
+      visible.forEach(function (ph, idx) {
+        const key = ph.id || ("lp-" + idx);
+        const masked = state.blindListening && !state.revealedPhrases[key];
+        const card = el("div", "tb-lp-card" + (masked ? " is-masked" : ""));
+        card.dataset.lpKey = key;
+
+        const top = el("div", "tb-chat-top");
+        top.appendChild(el("span", "tb-style-badge", ph.category || "直播高頻"));
+        appendIf(top, createTtsButton(ph.ja, "🔊 聽這句"));
+        card.appendChild(top);
+
+        if (masked) {
+          const maskBox = el("div", "tb-lp-mask-box", "👂 先點上方「🔊 聽這句」猜意思，點此揭曉文字");
+          card.appendChild(maskBox);
+          if (ph.cue) {
+            card.appendChild(el("p", "tb-lp-cue", ph.cue));
+          }
+          card.addEventListener("click", function () {
+            state.revealedPhrases[key] = true;
+            drawToolbar();
+            drawGrid();
+          });
+        } else {
+          card.appendChild(el("p", "tb-ja-line", ph.ja));
+          if (ph.reading) {
+            card.appendChild(el("p", "tb-reading-line", ph.reading));
+          }
+          card.appendChild(el("p", "tb-zh-line", ph.zh));
+          if (ph.cue) {
+            card.appendChild(el("p", "tb-lp-cue", ph.cue));
+          }
+          if (ph.member_tip) {
+            card.appendChild(el("p", "tb-note-line", "實況語感：" + ph.member_tip));
+          }
+        }
+        grid.appendChild(card);
+      });
+    }
+
+    drawCats();
+    drawToolbar();
+    drawGrid();
     return sec;
   }
 
@@ -712,9 +1035,10 @@
       return null;
     }
     const sec = el("section", "tb-block");
+    sec.id = "sec-clips";
     const header = el("div", "tb-block-header");
-    header.appendChild(el("p", "tb-block-kicker", "OPTIONAL LISTENING"));
-    header.appendChild(el("h2", "", "延伸閱讀：對應 Holodocchi 原片聽力課"));
+    header.appendChild(el("p", "tb-block-kicker", "STEP 3 · REAL LIVESTREAM VERIFICATION"));
+    header.appendChild(el("h2", "", "🎬 真實直播原片驗收（點開直接聽懂本課單字與句型！）"));
     sec.appendChild(header);
 
     const list = el("div", "tb-clips-list");
@@ -769,6 +1093,8 @@
   function renderUnit(unit) {
     state.activeUnit = unit;
     state.quizSelections = {};
+    state.lpCategory = "all";
+    state.revealedPhrases = {};
     els.catalogView.hidden = true;
     els.unitView.hidden = false;
     els.unitBadge.textContent = unit.badge;
@@ -778,6 +1104,10 @@
     clearNode(els.unitBody);
     els.unitBody.appendChild(renderUnitOverview(unit));
     els.unitBody.appendChild(renderVocabSection(unit));
+    const lpSec = renderListeningPhrasesSection(unit);
+    if (lpSec) {
+      els.unitBody.appendChild(lpSec);
+    }
     els.unitBody.appendChild(renderPatternsSection(unit));
     els.unitBody.appendChild(renderDialogueSection(unit));
     els.unitBody.appendChild(renderLiveChatSection(unit));
@@ -815,9 +1145,7 @@
     introBlock.appendChild(linksRow);
 
     if (Array.isArray(data.recommended_tools) && data.recommended_tools.length > 0) {
-      const h3 = el("h3", "", "推薦假名速讀練習工具");
-      h3.style.marginTop = "14px";
-      introBlock.appendChild(h3);
+      introBlock.appendChild(el("h3", "tb-subhead", "推薦假名速讀練習工具"));
       const tList = el("div", "tb-clips-list");
       data.recommended_tools.forEach(function (t) {
         const a = el("a", "tb-clip-link");
@@ -891,8 +1219,7 @@
           });
         } else if (sec.kind === "rules") {
           (sec.rules || []).forEach(function (r) {
-            const box = el("div", "tb-chat-item");
-            box.style.marginTop = "10px";
+            const box = el("div", "tb-chat-item tb-mt-sm");
             box.appendChild(el("p", "tb-ja-line", r.rule));
             const imeRow = el("div", "tb-origin-row");
             imeRow.appendChild(el("span", "tb-note-line", "輸入法：" + r.ime));
@@ -907,8 +1234,7 @@
           });
         } else if (sec.kind === "ext") {
           (sec.rows || []).forEach(function (r) {
-            const box = el("div", "tb-chat-item");
-            box.style.marginTop = "10px";
+            const box = el("div", "tb-chat-item tb-mt-sm");
             const top = el("div", "tb-chat-top");
             top.appendChild(el("strong", "", r.group));
             if (!r.verified) {
@@ -950,8 +1276,7 @@
       const confBlk = el("section", "tb-block");
       confBlk.id = "confusable";
       confBlk.appendChild(el("h2", "", "易混淆字對照"));
-      const list = el("div", "tb-chat-list");
-      list.style.marginTop = "10px";
+      const list = el("div", "tb-chat-list tb-mt-sm");
       data.confusables.forEach(function (c) {
         const box = el("div", "tb-chat-item");
         const top = el("div", "tb-chat-top");
@@ -982,8 +1307,7 @@
 
     const platBlk = el("section", "tb-block");
     platBlk.appendChild(el("h2", "", "1. 切換日文輸入法"));
-    const pList = el("div", "tb-chat-list");
-    pList.style.marginTop = "10px";
+    const pList = el("div", "tb-chat-list tb-mt-sm");
     (data.platforms || []).forEach(function (p) {
       const box = el("div", "tb-chat-item");
       const top = el("div", "tb-chat-top");
@@ -1002,8 +1326,7 @@
 
     const ruleBlk = el("section", "tb-block");
     ruleBlk.appendChild(el("h2", "", "2. 長音、促音、小假名、ん"));
-    const rList = el("div", "tb-chat-list");
-    rList.style.marginTop = "10px";
+    const rList = el("div", "tb-chat-list tb-mt-sm");
     (data.core_rules || []).forEach(function (r) {
       const box = el("div", "tb-chat-item");
       const top = el("div", "tb-chat-top");
@@ -1031,8 +1354,7 @@
       }
       comboBlk.appendChild(kIntro);
     }
-    const cList = el("div", "tb-vocab-grid");
-    cList.style.marginTop = "10px";
+    const cList = el("div", "tb-vocab-grid tb-mt-sm");
     (data.katakana_combos || []).forEach(function (c) {
       const box = el("div", "tb-vocab-card");
       const top = el("div", "tb-chat-top");
@@ -1046,8 +1368,7 @@
     });
     comboBlk.appendChild(cList);
 
-    const kList = el("div", "tb-chat-list");
-    kList.style.marginTop = "12px";
+    const kList = el("div", "tb-chat-list tb-mt-md");
     (data.conversion_keys || []).forEach(function (k) {
       const box = el("div", "tb-chat-item");
       const top = el("div", "tb-chat-top");
@@ -1063,8 +1384,7 @@
 
     const pitBlk = el("section", "tb-block");
     pitBlk.appendChild(el("h2", "", "4. 台灣學習者常見錯誤"));
-    const pitList = el("div", "tb-chat-list");
-    pitList.style.marginTop = "10px";
+    const pitList = el("div", "tb-chat-list tb-mt-sm");
     (data.pitfalls || []).forEach(function (pit) {
       const box = el("div", "tb-chat-item" + (pit.severity === "high" ? " tb-pitfall-high" : ""));
       box.appendChild(el("strong", "", pit.mistake));
@@ -1115,8 +1435,7 @@
       if (activeFilter === "traps") {
         const blk = el("section", "tb-block");
         blk.appendChild(el("h2", "", "最常混淆的和製英語／語意偏移"));
-        const list = el("div", "tb-chat-list");
-        list.style.marginTop = "10px";
+        const list = el("div", "tb-chat-list tb-mt-sm");
         (data.traps || []).forEach(function (t) {
           const box = el("div", "tb-chat-item");
           box.appendChild(el("strong", "", t.ja + "（看起來像：" + t.looks_like + "）"));
@@ -1296,6 +1615,7 @@
       }
       renderProgressStrip();
       renderLevelFilters();
+      renderWeekFilters();
       renderCatalog();
 
       const initialRef = Core.getRefIdFromSearch(window.location.search);

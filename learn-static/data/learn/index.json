@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T01:20:26+08:00",
+  "updated_at": "2026-12-26T16:50:01+08:00",
   "levels": [
     {
       "id": "zero",
@@ -11,6 +11,11 @@
       "id": "basic",
       "label": "基礎日常",
       "description": "完整生活小故事、單字與變化句型更豐富"
+    },
+    {
+      "id": "natural",
+      "label": "自然雜談",
+      "description": "貼近直播原速的互動與吐槽"
     }
   ],
   "members": [
@@ -21,10 +26,10 @@
       "accent": "#c8465d"
     },
     {
-      "id": "mio",
-      "name": "大神ミオ",
-      "nickname": "狼媽",
-      "accent": "#d32f2f"
+      "id": "okayu",
+      "name": "猫又おかゆ",
+      "nickname": "小粥",
+      "accent": "#a66bbe"
     },
     {
       "id": "pekora",
@@ -45,48 +50,543 @@
       "accent": "#3b8bc4"
     },
     {
+      "id": "watame",
+      "name": "角巻わため",
+      "nickname": "綿羊",
+      "accent": "#d4af37"
+    },
+    {
       "id": "fubuki",
       "name": "白上フブキ",
       "nickname": "吹雪",
       "accent": "#4fc3f7"
+    },
+    {
+      "id": "kanade",
+      "name": "音乃瀬奏",
+      "nickname": "奏",
+      "accent": "#e6a817"
+    },
+    {
+      "id": "korone",
+      "name": "戌神ころね",
+      "nickname": "狗勾",
+      "accent": "#d4883a"
+    },
+    {
+      "id": "lui",
+      "name": "鷹嶺ルイ",
+      "nickname": "61",
+      "accent": "#9c4d68"
+    },
+    {
+      "id": "miko",
+      "name": "さくらみこ",
+      "nickname": "咪口",
+      "accent": "#ff6b8b"
+    },
+    {
+      "id": "mio",
+      "name": "大神ミオ",
+      "nickname": "狼媽",
+      "accent": "#d32f2f"
+    },
+    {
+      "id": "chihaya",
+      "name": "輪堂千速",
+      "nickname": "千速",
+      "accent": "#3a8fb7"
+    },
+    {
+      "id": "iroha",
+      "name": "風真いろは",
+      "nickname": "168",
+      "accent": "#4db6ac"
+    },
+    {
+      "id": "sora",
+      "name": "ときのそら",
+      "nickname": "空媽",
+      "accent": "#3f7cac"
+    },
+    {
+      "id": "suisei",
+      "name": "星街すいせい",
+      "nickname": "星街",
+      "accent": "#4a90e2"
     }
   ],
-  "situations": [
+  "curriculum_units": [
     {
-      "id": "stream-opening",
-      "title": "開台打招呼與試音",
-      "description": "直播剛開台時最常出現的問候、音量確認與請觀眾稍等",
+      "id": "curr-unit-0",
+      "unit_id": "unit-0",
+      "title": "Week 1 · Unit 0：五十音聽讀、發音陷阱與基礎數字",
+      "description": "聽辨清濁音、長音與促音的節奏差異，認讀 10 個直播必備片假名外來語與 0–100 基礎數字，並在開台瞬間抓到成員的短反應詞",
       "items": [
         {
-          "lesson_id": "ayame-opening-volume",
-          "usage_note": "用「聞こえますか」「ちょっと待ってね／ください」「大丈夫そう」完成整套開台確認"
+          "lesson_id": "ayame-birthday-count",
+          "usage_note": "學會次數與順序「何回目・8回目・9回目」、倒數數字「5・4・3・2・1」與生日祝賀感謝用語"
         },
         {
-          "lesson_id": "mio-8th-anniv-eve",
-          "usage_note": "收錄大神澪招牌開場與確認直播狀況"
+          "lesson_id": "okayu-repo-panic",
+          "usage_note": "一次聽懂遊戲實況最高頻的指示詞「これ・あれ」、存在句「なんかあるか？」與 6 個直覺い形容詞"
         },
         {
-          "lesson_id": "ayame-year-end-chat",
-          "usage_note": "收錄「こんなきり」與「聞こえておりますでしょうか？」"
+          "lesson_id": "subaru-morning-drink",
+          "usage_note": "學會晨間問候「おはようございます」、日常動詞「飲み物を飲みます」與昨天過去式問答"
         }
       ]
     },
     {
-      "id": "daily-chat",
-      "title": "聊生活趣事與近況",
-      "description": "雜談中分享生活經驗、季節感受、忙碌日常與想法",
+      "id": "curr-unit-1",
+      "unit_id": "unit-1",
+      "title": "Week 1 · Unit 1：開台打招呼、自我介紹與表達喜好",
+      "description": "進直播間用日文打招呼、自我介紹國籍與身分、聽懂成員開台確認麥克風音量，並自然說出自己喜歡的直播類型與興趣",
       "items": [
         {
-          "lesson_id": "mio-8th-anniv-eve",
-          "usage_note": "語句短而清楚，包含確認狀況、靈光一閃與開台原因"
+          "lesson_id": "ayame-morning-tweet",
+          "usage_note": "聽懂晨間開台禮貌確認「おはようございます！声聞こえてますでしょうか？」與機材小插曲常用句"
         },
         {
-          "lesson_id": "pekora-youngest-now",
-          "usage_note": "語速慢、短句多，從正能量吐槽接到聖誕節裝傻，零基礎聽起來超有樂趣"
+          "lesson_id": "ayame-opening-volume",
+          "usage_note": "聽懂開台最常出現的 18 個問候與確認詞＋「ちょっと待って、～そう、～から」"
+        },
+        {
+          "lesson_id": "subaru-morning-drink",
+          "usage_note": "學會晨間問候「おはようございます」、日常動詞「飲み物を飲みます」與昨天過去式問答"
+        },
+        {
+          "lesson_id": "ayame-year-end-chat",
+          "usage_note": "聽懂開台問候「こんなきり」＋ 18 個年末雜談單字＋「～でもしようかな・何にも～ない・～だしね」"
+        },
+        {
+          "lesson_id": "mio-8th-anniv-eve",
+          "usage_note": "聽懂大神澪招牌開場「うちだよ」＋ 19 個開台與回顧單字＋「よかった・そういえば～じゃね？・～てみました」"
+        }
+      ]
+    },
+    {
+      "id": "curr-unit-2",
+      "unit_id": "unit-2",
+      "title": "Week 2 · Unit 2：直播時間表、日期倒數與數量價格",
+      "description": "看懂成員每週直播時間表（星期、幾點到幾點）、聽懂開台與耐久倒數「あと～」、去日本買周邊能問價格並說出要買幾個",
+      "items": [
+        {
+          "lesson_id": "ayame-birthday-count",
+          "usage_note": "學會次數與順序「何回目・8回目・9回目」、倒數數字「5・4・3・2・1」與生日祝賀感謝用語"
+        },
+        {
+          "lesson_id": "subaru-december-busy",
+          "usage_note": "超慢語速（2.5 字/秒）學會 19 個日期與時間高頻字＋「あと～で」「～から～まで」「～すぎて」"
+        },
+        {
+          "lesson_id": "watame-year-end-clean",
+          "usage_note": "聽懂年末時間與日期表達「来週、明日から、12月下旬、連休、21日」與未來計畫句型"
+        },
+        {
+          "lesson_id": "ayame-sudden-zatsudan",
+          "usage_note": "學會 15 個開台與倒數單字＋「なぜ〜かと言うと〜からです」「急に変わっちゃった」「あと何人かな」"
+        },
+        {
+          "lesson_id": "subaru-200yen-fun",
+          "usage_note": "複習 Unit 2 金額指示詞（これ、100円、200円）＋ Unit 10/11 過去經驗與回顧評價「結局楽しかったな」「言っとくわ」"
+        }
+      ]
+    },
+    {
+      "id": "curr-unit-3",
+      "unit_id": "unit-3",
+      "title": "Week 2 · Unit 3：指示詞、方位存在與日本會場問路",
+      "description": "抵達日本演唱會會場時詢問入口、座位、車站與洗手間位置，分清楚「あります（物品）」與「います（人・動物）」，並聽懂遊戲實況中的方位喊話",
+      "items": [
+        {
+          "lesson_id": "okayu-repo-panic",
+          "usage_note": "一次聽懂遊戲實況最高頻的指示詞「これ・あれ」、存在句「なんかあるか？」與 6 個直覺い形容詞"
+        },
+        {
+          "lesson_id": "pekora-outfit-silhouette",
+          "usage_note": "學會連體指示詞「この＋名詞」、疑問句「何なんだ？何の衣装？」與挑選決定句「可愛い！これにしよう」"
+        },
+        {
+          "lesson_id": "pekora-shibuya-ramen",
+          "usage_note": "超實用日本旅遊日文！學 16 個逛街吃飯單字（渋谷、池袋、地下、上、人多い、グッズ、疲れてきた）"
         },
         {
           "lesson_id": "roboco-lost-phone",
-          "usage_note": "39 秒完整小插曲：找手機、猜忘在廁所，最後用「電腦能看 X 就沒差」漂亮收尾"
+          "usage_note": "39 秒完整起承轉合：學 20 個找東西與日常詞＋「置いてきた」「見れるようになる」「～なくてもいい」"
+        }
+      ]
+    },
+    {
+      "id": "curr-unit-4",
+      "unit_id": "unit-4",
+      "title": "Week 3 · Unit 4：誇獎歌枠與日常體感：い形容詞＆な形容詞",
+      "description": "在歌枠與新衣裝發表回誇獎可愛帥氣、聽懂成員聊冷熱辣甜與身體狀態，並正確切換形容詞現在／否定／過去式",
+      "items": [
+        {
+          "lesson_id": "okayu-repo-panic",
+          "usage_note": "一次聽懂遊戲實況最高頻的指示詞「これ・あれ」、存在句「なんかあるか？」與 6 個直覺い形容詞"
+        },
+        {
+          "lesson_id": "pekora-outfit-silhouette",
+          "usage_note": "學會連體指示詞「この＋名詞」、疑問句「何なんだ？何の衣装？」與挑選決定句「可愛い！これにしよう」"
+        },
+        {
+          "lesson_id": "roboco-winter-air",
+          "usage_note": "溫柔語氣學 21 個天氣與感受必背單字（冬、寒い、晴れる、雨、真っ暗、冷たい、気持ちいい、綺麗）"
+        },
+        {
+          "lesson_id": "watame-tokyu-cute-cool",
+          "usage_note": "一次打包誇獎推角的黃金形容詞「かっこいい・可愛い・美しい」、比喻「～みたい」與活動期間「～から～まで」"
+        }
+      ]
+    },
+    {
+      "id": "curr-unit-5",
+      "unit_id": "unit-5",
+      "title": "Week 3 · Unit 5：串聯感想與比較最愛：形容詞連接＆最高級",
+      "description": "把兩個優點串成一句話誇獎成員、聽懂四季與美食喜好比較，並回答自己最愛哪一首歌或哪套衣裝",
+      "items": [
+        {
+          "lesson_id": "roboco-winter-air",
+          "usage_note": "溫柔語氣學 21 個天氣與感受必背單字（冬、寒い、晴れる、雨、真っ暗、冷たい、気持ちいい、綺麗）"
+        },
+        {
+          "lesson_id": "watame-tokyu-cute-cool",
+          "usage_note": "一次打包誇獎推角的黃金形容詞「かっこいい・可愛い・美しい」、比喻「～みたい」與活動期間「～から～まで」"
+        },
+        {
+          "lesson_id": "roboco-healthy-leaf",
+          "usage_note": "學會排除法「～じゃなくて」、味覺形容詞「苦い」、日常動詞否定「買わない・飲まない」與妥協神句「～でいいや」"
+        },
+        {
+          "lesson_id": "pekora-youngest-now",
+          "usage_note": "慢速清楚（3.3 字/秒）學 16 個時間與情緒詞＋「一番～」「～なきゃいけない」「言えません」"
+        }
+      ]
+    },
+    {
+      "id": "curr-unit-6",
+      "unit_id": "unit-6",
+      "title": "Week 4 · Unit 6：追台與日常作息：動詞ます形與助詞 を・で・に",
+      "description": "用禮貌體分享自己的每日追台與生活作息、在聊天室報告「昨天補了存檔／聽了新歌」，並精準區分助詞 を・で・に",
+      "items": [
+        {
+          "lesson_id": "subaru-morning-drink",
+          "usage_note": "學會晨間問候「おはようございます」、日常動詞「飲み物を飲みます」與昨天過去式問答"
+        },
+        {
+          "lesson_id": "watame-year-end-clean",
+          "usage_note": "聽懂年末時間與日期表達「来週、明日から、12月下旬、連休、21日」與未來計畫句型"
+        },
+        {
+          "lesson_id": "fubuki-night-free-talk",
+          "usage_note": "學會 18 個直播雜談與音樂告知單字＋「～ようと思ったけど」「あんまり～ない」「話したいこと色々ある」"
+        },
+        {
+          "lesson_id": "roboco-cheat-day",
+          "usage_note": "熟練願望正反面「忘れたい／絶対食べたくない」、過去時間「昨日・今日～だった」與後悔「食べちゃった」"
+        },
+        {
+          "lesson_id": "roboco-healthy-leaf",
+          "usage_note": "學會排除法「～じゃなくて」、味覺形容詞「苦い」、日常動詞否定「買わない・飲まない」與妥協神句「～でいいや」"
+        }
+      ]
+    },
+    {
+      "id": "curr-unit-7",
+      "unit_id": "unit-7",
+      "title": "Week 4 · Unit 7：日本聖地巡禮與吃播點餐：移動・同伴・邀約",
+      "description": "飛日本看演唱會與聖地巡禮時說出目的地、交通方式與同行夥伴，在聯名咖啡廳與拉麵店獨立完成點餐與結帳，並聽懂吃播與禮貌邀約",
+      "items": [
+        {
+          "lesson_id": "mio-secret-visit",
+          "usage_note": "學會移動目的願望「見に行きたい」、穿戴三動詞「帽子かぶって・サングラスして・マスクつけて」與「～すぎる」"
+        },
+        {
+          "lesson_id": "pekora-shibuya-ramen",
+          "usage_note": "超實用日本旅遊日文！學 16 個逛街吃飯單字（渋谷、池袋、地下、上、人多い、グッズ、疲れてきた）"
+        },
+        {
+          "lesson_id": "roboco-cheat-day",
+          "usage_note": "熟練願望正反面「忘れたい／絶対食べたくない」、過去時間「昨日・今日～だった」與後悔「食べちゃった」"
+        }
+      ]
+    },
+    {
+      "id": "curr-unit-8",
+      "unit_id": "unit-8",
+      "title": "Week 5 · Unit 8：跨進直播自然口語：動詞原形・ない形與因果轉折",
+      "description": "聽懂成員在雜談裡用口語原形與ない形聊日常，並掌握「～から／～ので（因為…）」與「～けど（柔和鋪墊與轉折）」的自然接話節奏",
+      "items": [
+        {
+          "lesson_id": "subaru-december-busy",
+          "usage_note": "超慢語速（2.5 字/秒）學會 19 個日期與時間高頻字＋「あと～で」「～から～まで」「～すぎて」"
+        },
+        {
+          "lesson_id": "ayame-sudden-zatsudan",
+          "usage_note": "學會 15 個開台與倒數單字＋「なぜ〜かと言うと〜からです」「急に変わっちゃった」「あと何人かな」"
+        },
+        {
+          "lesson_id": "ayame-year-end-chat",
+          "usage_note": "聽懂開台問候「こんなきり」＋ 18 個年末雜談單字＋「～でもしようかな・何にも～ない・～だしね」"
+        },
+        {
+          "lesson_id": "fubuki-night-free-talk",
+          "usage_note": "學會 18 個直播雜談與音樂告知單字＋「～ようと思ったけど」「あんまり～ない」「話したいこと色々ある」"
+        },
+        {
+          "lesson_id": "kanade-holiday-nothing",
+          "usage_note": "學會「何も～ない（全面否定）」與「～て／～てよ／～てほしい（請求與撒嬌抗議）」＋ 16 個休假／身體狀況單字"
+        },
+        {
+          "lesson_id": "roboco-penguin-drawing",
+          "usage_note": "學會 16 個講趣事單字（お絵かき、一番、絵が下手、全然、傑作、ただの鳥、時間がかかる、やっと、煽る）＋「～にしか見えない」"
+        },
+        {
+          "lesson_id": "subaru-game-focus",
+          "usage_note": "學會 18 個日常聊天高頻詞＋「めっちゃ、～だから、絶対できない、喋れない」"
+        }
+      ]
+    },
+    {
+      "id": "curr-unit-9",
+      "unit_id": "unit-9",
+      "title": "Week 5 · Unit 9：萬用「て形」上篇：請求、應援、許可與溫柔提醒",
+      "description": "熟練把動詞變換成「て形」，在聊天室與演唱會用「～てね／～ないでね」暖心應援，並聽懂截圖許可「～てもいいよ」與體貼免除「～なくてもいいよ」",
+      "items": [
+        {
+          "lesson_id": "ayame-opening-volume",
+          "usage_note": "聽懂開台最常出現的 18 個問候與確認詞＋「ちょっと待って、～そう、～から」"
+        },
+        {
+          "lesson_id": "kanade-holiday-nothing",
+          "usage_note": "學會「何も～ない（全面否定）」與「～て／～てよ／～てほしい（請求與撒嬌抗議）」＋ 16 個休假／身體狀況單字"
+        },
+        {
+          "lesson_id": "korone-how-to-remove",
+          "usage_note": "一次學會詢問方法與求救的黃金句型：「どうやって～ばいいの？」「～方がわかんない」「暗くなっちゃった」「助けて！」"
+        },
+        {
+          "lesson_id": "lui-volume-request",
+          "usage_note": "聽懂直播看片最常出現的音量提醒：「ちょっと待ってね」「音がやばいかもしれん」「ちょっとちっちゃくしてて」"
+        },
+        {
+          "lesson_id": "roboco-lost-phone",
+          "usage_note": "39 秒完整起承轉合：學 20 個找東西與日常詞＋「置いてきた」「見れるようになる」「～なくてもいい」"
+        }
+      ]
+    },
+    {
+      "id": "curr-unit-10",
+      "unit_id": "unit-10",
+      "title": "Week 6 · Unit 10：萬用「て形」下篇：進行狀態與直播四大口語縮音",
+      "description": "秒懂遊戲實況與開台排障裡出現頻率最高的四大て形延伸句與口語縮音（～てる、～てみる、～てきた、～ちゃった）",
+      "items": [
+        {
+          "lesson_id": "ayame-sudden-zatsudan",
+          "usage_note": "學會 15 個開台與倒數單字＋「なぜ〜かと言うと〜からです」「急に変わっちゃった」「あと何人かな」"
+        },
+        {
+          "lesson_id": "korone-how-to-remove",
+          "usage_note": "一次學會詢問方法與求救的黃金句型：「どうやって～ばいいの？」「～方がわかんない」「暗くなっちゃった」「助けて！」"
+        },
+        {
+          "lesson_id": "miko-drawing-song",
+          "usage_note": "學會 Unit 10 漸進變化句型「～になってきた（漸漸變成…了）」與靈光一閃「分かったかも」「～気がする」"
+        },
+        {
+          "lesson_id": "mio-8th-anniv-eve",
+          "usage_note": "聽懂大神澪招牌開場「うちだよ」＋ 19 個開台與回顧單字＋「よかった・そういえば～じゃね？・～てみました」"
+        },
+        {
+          "lesson_id": "pekora-shibuya-ramen",
+          "usage_note": "超實用日本旅遊日文！學 16 個逛街吃飯單字（渋谷、池袋、地下、上、人多い、グッズ、疲れてきた）"
+        },
+        {
+          "lesson_id": "roboco-penguin-drawing",
+          "usage_note": "學會 16 個講趣事單字（お絵かき、一番、絵が下手、全然、傑作、ただの鳥、時間がかかる、やっと、煽る）＋「～にしか見えない」"
+        },
+        {
+          "lesson_id": "subaru-200yen-fun",
+          "usage_note": "複習 Unit 2 金額指示詞（これ、100円、200円）＋ Unit 10/11 過去經驗與回顧評價「結局楽しかったな」「言っとくわ」"
+        },
+        {
+          "lesson_id": "roboco-lost-phone",
+          "usage_note": "39 秒完整起承轉合：學 20 個找東西與日常詞＋「置いてきた」「見れるようになる」「～なくてもいい」"
+        }
+      ]
+    },
+    {
+      "id": "curr-unit-11",
+      "unit_id": "unit-11",
+      "title": "Week 6 · Unit 11：聊昨天與休假趣事：口語過去「た形」、經驗與列舉",
+      "description": "聽懂成員分享昨天或休假做了哪些事、聊人生經驗「去過台灣／吃過這個」，並用「～たり～たりする」與「～たあとで」描述週末日常行程",
+      "items": [
+        {
+          "lesson_id": "mio-qr-ticketless",
+          "usage_note": "完美掌握 Unit 11 核心句型「～たり～たりする（列舉例子）」＋旅遊搭車與隨身物品 17 個實用單字"
+        },
+        {
+          "lesson_id": "roboco-penguin-drawing",
+          "usage_note": "學會 16 個講趣事單字（お絵かき、一番、絵が下手、全然、傑作、ただの鳥、時間がかかる、やっと、煽る）＋「～にしか見えない」"
+        },
+        {
+          "lesson_id": "subaru-200yen-fun",
+          "usage_note": "複習 Unit 2 金額指示詞（これ、100円、200円）＋ Unit 10/11 過去經驗與回顧評價「結局楽しかったな」「言っとくわ」"
+        },
+        {
+          "lesson_id": "ayame-new-mattress",
+          "usage_note": "聽懂大小姐超可愛的敬語反差＋ 18 個購物／報告單字（新年度、引き続き、感謝、報告、ついに、買い換える、行ったれ）"
+        },
+        {
+          "lesson_id": "subaru-dream-surgery",
+          "usage_note": "完整故事線學 24 個睡眠／身體單字＋「～すぎて、～たら、～くなる、～なくなる」"
+        }
+      ]
+    },
+    {
+      "id": "curr-unit-12",
+      "unit_id": "unit-12",
+      "title": "Week 7 · Unit 12：推活願望、可能限制與成長變化",
+      "description": "表達想去現場看演唱會與抽票願望、聽懂成員聊秘密企劃與能力限制、說出自己學日文與看台後的心境變化，並用口語意向形響應現場號召",
+      "items": [
+        {
+          "lesson_id": "ayame-morning-tweet",
+          "usage_note": "聽懂晨間開台禮貌確認「おはようございます！声聞こえてますでしょうか？」與機材小插曲常用句"
+        },
+        {
+          "lesson_id": "roboco-winter-air",
+          "usage_note": "溫柔語氣學 21 個天氣與感受必背單字（冬、寒い、晴れる、雨、真っ暗、冷たい、気持ちいい、綺麗）"
+        },
+        {
+          "lesson_id": "ayame-year-end-chat",
+          "usage_note": "聽懂開台問候「こんなきり」＋ 18 個年末雜談單字＋「～でもしようかな・何にも～ない・～だしね」"
+        },
+        {
+          "lesson_id": "fubuki-night-free-talk",
+          "usage_note": "學會 18 個直播雜談與音樂告知單字＋「～ようと思ったけど」「あんまり～ない」「話したいこと色々ある」"
+        },
+        {
+          "lesson_id": "mio-secret-visit",
+          "usage_note": "學會移動目的願望「見に行きたい」、穿戴三動詞「帽子かぶって・サングラスして・マスクつけて」與「～すぎる」"
+        },
+        {
+          "lesson_id": "subaru-game-focus",
+          "usage_note": "學會 18 個日常聊天高頻詞＋「めっちゃ、～だから、絶対できない、喋れない」"
+        },
+        {
+          "lesson_id": "chihaya-next-year-plan",
+          "usage_note": "掌握 Unit 12 可能形（楽しめる、やれる）＋ Unit 14 條件與想法表達「もしやれるならやりたいなって思った」"
+        },
+        {
+          "lesson_id": "pekora-youngest-now",
+          "usage_note": "慢速清楚（3.3 字/秒）學 16 個時間與情緒詞＋「一番～」「～なきゃいけない」「言えません」"
+        },
+        {
+          "lesson_id": "roboco-lost-phone",
+          "usage_note": "39 秒完整起承轉合：學 20 個找東西與日常詞＋「置いてきた」「見れるようになる」「～なくてもいい」"
+        },
+        {
+          "lesson_id": "subaru-dream-surgery",
+          "usage_note": "完整故事線學 24 個睡眠／身體單字＋「～すぎて、～たら、～くなる、～なくなる」"
+        }
+      ]
+    },
+    {
+      "id": "curr-unit-13",
+      "unit_id": "unit-13",
+      "title": "Week 7 · Unit 13：粉絲與推的雙向羈絆：授受感謝、義務與程度過頭",
+      "description": "聽懂成員唸 SC 與會員贈禮時的各種感謝句、分清「誰給誰禮物」、聽懂直播收尾的「差不多該睡了（寝なきゃ）」與誇獎吐槽「太可愛了（かわいすぎる）」",
+      "items": [
+        {
+          "lesson_id": "ayame-health-reflect",
+          "usage_note": "掌握 Unit 13 恩惠授受「言ってくれている（為我而說）」＋ Unit 14 義務反省「～のだから、反省しなければと思いました」"
+        },
+        {
+          "lesson_id": "ayame-new-mattress",
+          "usage_note": "聽懂大小姐超可愛的敬語反差＋ 18 個購物／報告單字（新年度、引き続き、感謝、報告、ついに、買い換える、行ったれ）"
+        },
+        {
+          "lesson_id": "iroha-give-meat",
+          "usage_note": "完整學會 Unit 13 授受與感謝互動：「あげます／あげちまった」「ありがとう、嬉しい！」「持っててほしい」「持っておくべき」"
+        },
+        {
+          "lesson_id": "pekora-youngest-now",
+          "usage_note": "慢速清楚（3.3 字/秒）學 16 個時間與情緒詞＋「一番～」「～なきゃいけない」「言えません」"
+        },
+        {
+          "lesson_id": "subaru-dream-surgery",
+          "usage_note": "完整故事線學 24 個睡眠／身體單字＋「～すぎて、～たら、～くなる、～なくなる」"
+        },
+        {
+          "lesson_id": "suisei-live-recording",
+          "usage_note": "掌握 Unit 15 綜合敘事句型（「～した結果」「～に向けて」「～しないといけないのに」「～ながらも」）＋ 18 個演出幕後高頻詞"
+        }
+      ]
+    },
+    {
+      "id": "curr-unit-14",
+      "unit_id": "unit-14",
+      "title": "Week 8 · Unit 14：聽懂雜談的來龍去脈：想法、轉述、時間點與假設",
+      "description": "聽懂雜談台高頻發語詞與話題切換信號、抓取成員的想法推測（～と思う／かも）與幕後轉述（～って言ってた），並聽懂故事的時間點（～とき）與假設邀約（～たら）",
+      "items": [
+        {
+          "lesson_id": "lui-volume-request",
+          "usage_note": "聽懂直播看片最常出現的音量提醒：「ちょっと待ってね」「音がやばいかもしれん」「ちょっとちっちゃくしてて」"
+        },
+        {
+          "lesson_id": "mio-8th-anniv-eve",
+          "usage_note": "聽懂大神澪招牌開場「うちだよ」＋ 19 個開台與回顧單字＋「よかった・そういえば～じゃね？・～てみました」"
+        },
+        {
+          "lesson_id": "ayame-health-reflect",
+          "usage_note": "掌握 Unit 13 恩惠授受「言ってくれている（為我而說）」＋ Unit 14 義務反省「～のだから、反省しなければと思いました」"
+        },
+        {
+          "lesson_id": "chihaya-next-year-plan",
+          "usage_note": "掌握 Unit 12 可能形（楽しめる、やれる）＋ Unit 14 條件與想法表達「もしやれるならやりたいなって思った」"
+        },
+        {
+          "lesson_id": "sora-year-end-fatigue",
+          "usage_note": "掌握 Unit 14 轉折契機「～だと思ったら（才剛覺得…結果就…）」＋疲勞休假與工作日常 17 個高頻詞"
+        }
+      ]
+    },
+    {
+      "id": "curr-unit-15",
+      "unit_id": "unit-15",
+      "title": "Week 8 · Unit 15：兩個月總驗收：演唱會＆3D LIVE MC 8 大場景與無字幕實戰",
+      "description": "在演唱會現地或線上收看 3D LIVE 時，不靠字幕即時聽懂開場、感謝、轉圈截圖、打 Call、報歌名、重大告知、安可與謝幕告別 8 大 MC 場景的完整流程與成員感言",
+      "items": [
+        {
+          "lesson_id": "lui-volume-request",
+          "usage_note": "聽懂直播看片最常出現的音量提醒：「ちょっと待ってね」「音がやばいかもしれん」「ちょっとちっちゃくしてて」"
+        },
+        {
+          "lesson_id": "pekora-7th-anniv-welcome",
+          "usage_note": "掌握 Unit 15 週年回顧與邀約意向形（「～というわけ」「～っきゃない！」「一緒に過ごそう！」）＋ 17 個紀念日必學詞彙"
+        },
+        {
+          "lesson_id": "suisei-live-recording",
+          "usage_note": "掌握 Unit 15 綜合敘事句型（「～した結果」「～に向けて」「～しないといけないのに」「～ながらも」）＋ 18 個演出幕後高頻詞"
+        }
+      ]
+    }
+  ],
+  "situations": [
+    {
+      "id": "daily-chat",
+      "title": "聊生活趣事與近況",
+      "description": "生日跨日倒數直播最歡樂的讀秒與慶生時刻",
+      "items": [
+        {
+          "lesson_id": "ayame-birthday-count",
+          "usage_note": "在真實直播倒數中一次練熟數字、次數「～回目」與祝福寒暄語"
+        },
+        {
+          "lesson_id": "okayu-repo-panic",
+          "usage_note": "全部由 2～5 個字的超短句組成，是零基礎訓練日文直覺聽力的最佳暖身片段"
         },
         {
           "lesson_id": "roboco-winter-air",
@@ -97,8 +597,16 @@
           "usage_note": "用超慢短句聊年末忙碌與時間倒數，最適合零基礎第一堂練聽力"
         },
         {
-          "lesson_id": "ayame-new-mattress",
-          "usage_note": "用鄭重敬語包裝日常購物小事，同時學到禮貌報告句型與口語「行ったれ！」"
+          "lesson_id": "subaru-morning-drink",
+          "usage_note": "自然串起「昨日（昨天）」的過去式回顧與當下「飲み物を飲みます（喝飲料）」的動作"
+        },
+        {
+          "lesson_id": "watame-tokyu-cute-cool",
+          "usage_note": "滿滿的直覺誇獎短句搭配清楚唸出的活動日期，看新立繪或逛快閃店都能直接派上用場"
+        },
+        {
+          "lesson_id": "watame-year-end-clean",
+          "usage_note": "綿羊語速柔和清晰、句子短而完整，是零基礎練習聽取月份與日期的黃金教材"
         },
         {
           "lesson_id": "ayame-sudden-zatsudan",
@@ -113,40 +621,213 @@
           "usage_note": "吹雪語調清晰有節奏，42 秒內從開台原因接到新歌告知"
         },
         {
+          "lesson_id": "kanade-holiday-nothing",
+          "usage_note": "放假完回歸聊天超實用：抱怨放假生病、自嘲都在滑手機什麼都沒做"
+        },
+        {
+          "lesson_id": "miko-drawing-song",
+          "usage_note": "畫圖或猜謎連動最常聽到的驚呼與自信滿滿宣言！"
+        },
+        {
+          "lesson_id": "mio-8th-anniv-eve",
+          "usage_note": "語句短而清楚，包含確認狀況、靈光一閃與開台原因"
+        },
+        {
+          "lesson_id": "roboco-cheat-day",
+          "usage_note": "減肥族最有共鳴的日文真實心聲：一邊喊「絶対食べたくない」，一邊坦白「今日ドーナツも食べちゃった」"
+        },
+        {
           "lesson_id": "roboco-penguin-drawing",
           "usage_note": "完整 40 秒糗事分享，節奏舒服又充滿畫面感"
         },
         {
-          "lesson_id": "subaru-dream-surgery",
-          "usage_note": "完整故事線：從「每晚作夢」到「動完手術變好睡」，適合學完 Lv.0 後進階練長句"
+          "lesson_id": "subaru-200yen-fun",
+          "usage_note": "從小額體驗聊到戰績炫耀，滿滿都是日本人聊回憶的高頻連接詞！"
         },
         {
           "lesson_id": "subaru-game-focus",
           "usage_note": "用「めっちゃ」「～だから」「絶対できない」自然表達個性與極限"
+        },
+        {
+          "lesson_id": "ayame-health-reflect",
+          "usage_note": "大小姐溫柔又有禮貌的自省雜談，能同時學到鄭重句型與親近口語！"
+        },
+        {
+          "lesson_id": "ayame-new-mattress",
+          "usage_note": "用鄭重敬語包裝日常購物小事，同時學到禮貌報告句型與口語「行ったれ！」"
+        },
+        {
+          "lesson_id": "chihaya-next-year-plan",
+          "usage_note": "回顧大型企劃最常聽到的感謝、展望明年與爆笑幕後花絮！"
+        },
+        {
+          "lesson_id": "iroha-give-meat",
+          "usage_note": "Unit 13 授受動詞最鮮活的實戰場景：送禮的人大方、收禮的人驚喜道謝！"
+        },
+        {
+          "lesson_id": "pekora-7th-anniv-welcome",
+          "usage_note": "看 hololive 週年與跨年倒數台必聽懂的感動金句大集合！"
+        },
+        {
+          "lesson_id": "pekora-youngest-now",
+          "usage_note": "語速清楚、短句有戲，從最高級正能量吐槽一路接到義務形與可能否定裝傻"
+        },
+        {
+          "lesson_id": "roboco-lost-phone",
+          "usage_note": "39 秒完整小插曲：找手機、猜忘在廁所，最後用「電腦能看 X 就沒差」漂亮收尾"
+        },
+        {
+          "lesson_id": "sora-year-end-fatigue",
+          "usage_note": "年底忙碌完鬆一口氣時最真實的日文表達，還能學怎麼讓關心你的人放心！"
+        },
+        {
+          "lesson_id": "subaru-dream-surgery",
+          "usage_note": "完整故事線：從「每晚作夢」到「動完手術變好睡」，原速串聯過度原因與狀態變化"
+        },
+        {
+          "lesson_id": "suisei-live-recording",
+          "usage_note": "星街語速俐落、起承轉合極度清晰，是挑戰自然雜談長句聽力的最佳代表作！"
+        }
+      ]
+    },
+    {
+      "id": "stream-opening",
+      "title": "開台打招呼與試音",
+      "description": "發送開台推文、早安問候、調整 BGM 與左右聲道故障排查",
+      "items": [
+        {
+          "lesson_id": "ayame-morning-tweet",
+          "usage_note": "先用超有禮貌的「聞こえてますでしょうか」開場，發現單邊聲道異常後立刻切換成真實可愛的「なぜ？なんで？」"
+        },
+        {
+          "lesson_id": "ayame-opening-volume",
+          "usage_note": "用「聞こえますか」「ちょっと待ってね／ください」「大丈夫そう」完成整套開台確認"
+        },
+        {
+          "lesson_id": "pekora-outfit-silhouette",
+          "usage_note": "兔子用誇張戲劇語氣把「この～は何？」「何の衣装？」唸得字字清楚，聽一次就能記住"
+        },
+        {
+          "lesson_id": "subaru-morning-drink",
+          "usage_note": "486 招牌的「お前ら、おはようございます！」結合粗獷稱呼與禮貌早安，反差感十足"
+        },
+        {
+          "lesson_id": "ayame-year-end-chat",
+          "usage_note": "收錄「こんなきり」與「聞こえておりますでしょうか？」"
+        },
+        {
+          "lesson_id": "korone-how-to-remove",
+          "usage_note": "遇到軟體或設備不會關、畫面跑掉時最真實的日文求救連發！"
+        },
+        {
+          "lesson_id": "lui-volume-request",
+          "usage_note": "直播播影片前必聽到的貼心提醒：怕爆音請大家先把音量調小"
+        },
+        {
+          "lesson_id": "mio-8th-anniv-eve",
+          "usage_note": "收錄大神澪招牌開場與確認直播狀況"
         }
       ]
     },
     {
       "id": "travel-food",
       "title": "旅遊、吃飯與逛街",
-      "description": "去日本逛百貨、吃拉麵、聊人潮與買周邊的超實用日常日文",
+      "description": "日本旅遊搭車、買票、預約與出門必備品話題",
       "items": [
+        {
+          "lesson_id": "mio-qr-ticketless",
+          "usage_note": "聊日本新幹線 QR Code 乘車與網路預約，去日本自由行必懂！"
+        },
+        {
+          "lesson_id": "mio-secret-visit",
+          "usage_note": "狼媽把帽子、墨鏡、口罩三個日常配件串在同一句「～て形」裡，是背熟日文穿戴動詞最歡樂的名場面！"
+        },
         {
           "lesson_id": "pekora-shibuya-ramen",
           "usage_note": "直接現學現賣：點小碗拉麵、說百貨地下／樓上、抱怨人太多好累！"
+        },
+        {
+          "lesson_id": "roboco-healthy-leaf",
+          "usage_note": "當你想不起某種食材的日文名稱時，蘿蔔子這段「排除法＋形容詞子句」就是最自然的母語者繞路表達範本！"
         }
       ]
     }
   ],
   "topics": [
     {
+      "id": "time-countdown",
+      "title": "あと～・～回目（倒數與第幾次）",
+      "description": "用「あと＋時間」倒數剩餘秒數，用「數字＋回目」數第幾次活動",
+      "items": [
+        {
+          "lesson_id": "ayame-birthday-count",
+          "usage_note": "「あと30秒ない」比單純的「あと30秒」更緊張，意思是「剩不到 30 秒了！」"
+        },
+        {
+          "lesson_id": "subaru-december-busy",
+          "usage_note": "同時學到「あと3日で（再 3 天就）」「～から～まで（從…到…）」「あと1ヶ月切ってる（剩不到 1 個月）」"
+        },
+        {
+          "lesson_id": "subaru-morning-drink",
+          "usage_note": "「4時間半ぐらいかな」是日常回答練習或工作時數最自然的說法"
+        },
+        {
+          "lesson_id": "watame-tokyu-cute-cool",
+          "usage_note": "特別注意「4日（よっか）」「24日（にじゅうよっか）」都是日曆必考的特殊讀音"
+        },
+        {
+          "lesson_id": "watame-year-end-clean",
+          "usage_note": "「明日から12月下旬」「21日は配信お休み」都是日常排行程最實用的說法"
+        },
+        {
+          "lesson_id": "ayame-sudden-zatsudan",
+          "usage_note": "「170万人まであと何人かな？（到 170 萬人還剩幾個人呢？）」"
+        },
+        {
+          "lesson_id": "pekora-7th-anniv-welcome",
+          "usage_note": "注意「7周年（滿七週年）」與「8年目突入（正式邁入第八年）」的差別！"
+        }
+      ]
+    },
+    {
       "id": "wait-a-moment",
       "title": "ちょっと待って（請稍等一下）",
-      "description": "看對誰說話切換親切口語與禮貌語氣",
+      "description": "遇到突發狀況時請對方稍候的必備短句",
       "items": [
+        {
+          "lesson_id": "ayame-morning-tweet",
+          "usage_note": "發現麥克風怪怪的時立刻補一句「ちょっと待って」，爭取檢查設定的時間"
+        },
         {
           "lesson_id": "ayame-opening-volume",
           "usage_note": "同一段內同時出現親切的「ちょっと待ってね」與較客氣的「ちょっと待ってくださいね」"
+        },
+        {
+          "lesson_id": "korone-how-to-remove",
+          "usage_note": "搭配「助けて（救命／幫幫我）」就是狗勾經典慌張二連擊"
+        },
+        {
+          "lesson_id": "lui-volume-request",
+          "usage_note": "加上「ね」變成「ちょっと待ってね」，語氣立刻變得親切溫柔"
+        }
+      ]
+    },
+    {
+      "id": "nothing-negative",
+      "title": "何にも～ない（什麼都沒…）",
+      "description": "疑問詞＋も＋否定形，用來喊冤或強調完全沒做某事",
+      "items": [
+        {
+          "lesson_id": "ayame-morning-tweet",
+          "usage_note": "「何もいじってないんだけど」＝「明明什麼設定都沒動啊！」"
+        },
+        {
+          "lesson_id": "ayame-year-end-chat",
+          "usage_note": "「何にも考えてないです（什麼都沒想）」"
+        },
+        {
+          "lesson_id": "kanade-holiday-nothing",
+          "usage_note": "奏連講兩次「何もしてなくて、何もしてないっていう話」，記憶點超強！"
         }
       ]
     },
@@ -164,6 +845,10 @@
           "usage_note": "「年末やからな（因為是年末嘛）」＋「怒涛すぎて（太像驚濤駭浪了以致於…）」"
         },
         {
+          "lesson_id": "subaru-morning-drink",
+          "usage_note": "「ダンスレッスンはあったけど、配信はお休みでした」清楚對比有上課但沒開台"
+        },
+        {
           "lesson_id": "ayame-sudden-zatsudan",
           "usage_note": "「雑談をしたいなと思ったからです（因為覺得好想雜談）」"
         },
@@ -172,16 +857,162 @@
           "usage_note": "本課出現「～だったので」「～と思ったので」"
         },
         {
+          "lesson_id": "mio-secret-visit",
+          "usage_note": "「怪しい（可疑）」去「い」加「すぎる」變成「怪しすぎる（太可疑了）」"
+        },
+        {
+          "lesson_id": "roboco-cheat-day",
+          "usage_note": "「チートデーする気なかったのに食べちゃった」可套用在任何不小心買太多、睡過頭的日常情境"
+        },
+        {
+          "lesson_id": "roboco-healthy-leaf",
+          "usage_note": "前後呼應兩個因果句，完美示範「～から」接句中與「だから」放句首的差別"
+        },
+        {
           "lesson_id": "roboco-penguin-drawing",
           "usage_note": "「理解してくれないから、すごい時間かかって（因為大家看不懂，所以花超久時間）」"
         },
         {
-          "lesson_id": "subaru-dream-surgery",
-          "usage_note": "「夢見すぎて（作太多夢）」「毎晩夢見るから（因為每晚作夢）」"
+          "lesson_id": "subaru-200yen-fun",
+          "usage_note": "「年末だしな（畢竟也是年底嘛）」「勝ったから負けてない（因為贏了所以沒輸過）」"
         },
         {
           "lesson_id": "subaru-game-focus",
           "usage_note": "「飽き性だから」用「名詞＋だから」直接交代玩不久的原因"
+        },
+        {
+          "lesson_id": "ayame-health-reflect",
+          "usage_note": "「体を思って言ってくれているのだから、反省しなければ（既然人家是為我身體好才說的，就得反省才行）」"
+        },
+        {
+          "lesson_id": "subaru-dream-surgery",
+          "usage_note": "「夢見すぎて（作太多夢）」「毎晩夢見るから（因為每晚作夢）」"
+        }
+      ]
+    },
+    {
+      "id": "state-change",
+      "title": "～ちゃった（不知不覺就…了）",
+      "description": "表達出乎意料地全部消失或結束的結果",
+      "items": [
+        {
+          "lesson_id": "okayu-repo-panic",
+          "usage_note": "「みんないなくなっちゃったね」生動表現回過神來對手全倒光的呆萌感"
+        },
+        {
+          "lesson_id": "roboco-winter-air",
+          "usage_note": "「16時には真っ暗になってきて（4 點就漸漸變全黑了）」用「～なってくる」表達漸進變化"
+        },
+        {
+          "lesson_id": "korone-how-to-remove",
+          "usage_note": "「暗くなる（變暗）」＋「～ちゃった（不小心…了）」→「暗くなっちゃった」"
+        },
+        {
+          "lesson_id": "miko-drawing-song",
+          "usage_note": "名詞加「になってきた」表示「從原本看不出來，漸漸變得像某個東西了！」"
+        },
+        {
+          "lesson_id": "pekora-shibuya-ramen",
+          "usage_note": "「疲れてきた（開始覺得累了）」用「動詞て形＋きた」表達體感慢慢浮現！"
+        },
+        {
+          "lesson_id": "roboco-lost-phone",
+          "usage_note": "同時學到「なくなってる（不見了）」與「見れるようになって（變得能看了）」"
+        },
+        {
+          "lesson_id": "sora-year-end-fatigue",
+          "usage_note": "「やっと年末だと思ったら、どっと来た（才想說終於年底了，疲勞就湧上來了）」"
+        },
+        {
+          "lesson_id": "subaru-dream-surgery",
+          "usage_note": "同時學到「深くなる（變深）」與「夢見なくなる（變得不再作夢）」兩種變化"
+        }
+      ]
+    },
+    {
+      "id": "casual-intention",
+      "title": "～にしよう（就決定選…吧）",
+      "description": "點餐、挑衣服或選 BGM 時拍板定案的萬用短句",
+      "items": [
+        {
+          "lesson_id": "pekora-outfit-silhouette",
+          "usage_note": "「あ、可愛い。これにしよう」不管是逛街買東西還是挑音樂都能直接照抄使用"
+        },
+        {
+          "lesson_id": "watame-year-end-clean",
+          "usage_note": "「お休みさせてもらおうと思ってて」既有禮貌又能自然接續休假要做的事"
+        },
+        {
+          "lesson_id": "ayame-year-end-chat",
+          "usage_note": "「雑談でもしようかな（要不要來輕鬆雜談一下呢）」"
+        }
+      ]
+    },
+    {
+      "id": "want-vs-cannot",
+      "title": "～たい・～できない（想做但不能做）",
+      "description": "表達願望「好想…」以及受限「沒辦法…」的對比句",
+      "items": [
+        {
+          "lesson_id": "roboco-winter-air",
+          "usage_note": "「マスク外せないけど、マスクめっちゃ外したい（不能摘口罩，但超想摘）」一次學會對比！"
+        },
+        {
+          "lesson_id": "subaru-game-focus",
+          "usage_note": "「12時間とか絶対できない」「喋れないもん」一次聽懂兩種可能形否定！"
+        },
+        {
+          "lesson_id": "pekora-youngest-now",
+          "usage_note": "「言えません（不能說）」是「言う」的禮貌可能形否定，回答秘密問題超好用"
+        },
+        {
+          "lesson_id": "suisei-live-recording",
+          "usage_note": "「喉の温存と生活リズムの矯正をしないといけないのに、まずいとか思いながら」"
+        }
+      ]
+    },
+    {
+      "id": "want-to-do",
+      "title": "～たい（表達願望）",
+      "description": "表達「想做…」與名詞化用法「～たいこと」",
+      "items": [
+        {
+          "lesson_id": "fubuki-night-free-talk",
+          "usage_note": "「話したいこと色々あるんですよね（有很多想聊的事呢）」"
+        },
+        {
+          "lesson_id": "mio-secret-visit",
+          "usage_note": "「どうせなら見に行きたいじゃん」＝「既然都要去了，當然還是會想去看一下嘛！」"
+        },
+        {
+          "lesson_id": "roboco-cheat-day",
+          "usage_note": "短短十秒內連續出現「絶対食べたくない」與「忘れたい」，正反對照記憶超深刻"
+        },
+        {
+          "lesson_id": "chihaya-next-year-plan",
+          "usage_note": "「来年とかももしやれるならやりたいなって思ったね」是談未來合作最自然的母語句型"
+        }
+      ]
+    },
+    {
+      "id": "casual-request",
+      "title": "～て・～てほしい（口語拜託與請求）",
+      "description": "對熟人或觀眾提出請求、抗議或希望對方聽自己說話",
+      "items": [
+        {
+          "lesson_id": "kanade-holiday-nothing",
+          "usage_note": "「やめて（不要講啦）」「返してよ（還給我喔）」「聞いてほしい（希望你們聽我說）」一次學齊"
+        }
+      ]
+    },
+    {
+      "id": "maybe-conjecture",
+      "title": "～かもしれない（說不定…、可能…）",
+      "description": "對還沒確定的狀況先打預防針、委婉推測",
+      "items": [
+        {
+          "lesson_id": "lui-volume-request",
+          "usage_note": "口語常把「かもしれない」縮成「かもしれん」或「かも」"
         }
       ]
     },
@@ -208,59 +1039,28 @@
       ]
     },
     {
-      "id": "want-vs-cannot",
-      "title": "～たい・～できない（想做但不能做）",
-      "description": "表達願望「好想…」以及受限「沒辦法…」的對比句",
+      "id": "tari-tari-examples",
+      "title": "～たり～たりする（列舉多種情況）",
+      "description": "不把話說死，舉出一兩個代表性的動作或狀態來描述日常趨勢",
       "items": [
         {
-          "lesson_id": "pekora-youngest-now",
-          "usage_note": "「言えません（不能說）」是「言う」的禮貌可能形否定，回答秘密問題超好用"
-        },
-        {
-          "lesson_id": "roboco-winter-air",
-          "usage_note": "「マスク外せないけど、マスクめっちゃ外したい（不能摘口罩，但超想摘）」一次學會對比！"
-        },
-        {
-          "lesson_id": "subaru-game-focus",
-          "usage_note": "「12時間とか絶対できない」「喋れないもん」一次聽懂兩種可能形否定！"
+          "lesson_id": "mio-qr-ticketless",
+          "usage_note": "狼媽連用三次「～だったりとか」「～になってたりとか」「予約したりとか」，堪稱口語教科書！"
         }
       ]
     },
     {
-      "id": "state-change",
-      "title": "～くなる・～てくる（狀態改變）",
-      "description": "表達「變得…」「漸漸變…」的生活必學變化句型",
+      "id": "giving-receiving",
+      "title": "～てくれる（別人為我做…）",
+      "description": "當別人的動作是出於對自己的關心或幫助時，必用「～てくれる」表達感謝",
       "items": [
         {
-          "lesson_id": "roboco-lost-phone",
-          "usage_note": "同時學到「なくなってる（不見了）」與「見れるようになって（變得能看了）」"
+          "lesson_id": "ayame-health-reflect",
+          "usage_note": "如果只說「言っている」只是客觀陳述；說「言ってくれている」則充滿領情與感激！"
         },
         {
-          "lesson_id": "roboco-winter-air",
-          "usage_note": "「16時には真っ暗になってきて（4 點就漸漸變全黑了）」用「～なってくる」表達漸進變化"
-        },
-        {
-          "lesson_id": "pekora-shibuya-ramen",
-          "usage_note": "「疲れてきた（開始覺得累了）」用「動詞て形＋きた」表達體感慢慢浮現！"
-        },
-        {
-          "lesson_id": "subaru-dream-surgery",
-          "usage_note": "同時學到「深くなる（變深）」與「夢見なくなる（變得不再作夢）」兩種變化"
-        }
-      ]
-    },
-    {
-      "id": "time-countdown",
-      "title": "あと～・～から～まで（倒數與日期區間）",
-      "description": "聊日程、倒數節日或說明某段時間範圍",
-      "items": [
-        {
-          "lesson_id": "subaru-december-busy",
-          "usage_note": "同時學到「あと3日で（再 3 天就）」「～から～まで（從…到…）」「あと1ヶ月切ってる（剩不到 1 個月）」"
-        },
-        {
-          "lesson_id": "ayame-sudden-zatsudan",
-          "usage_note": "「170万人まであと何人かな？（到 170 萬人還剩幾個人呢？）」"
+          "lesson_id": "iroha-give-meat",
+          "usage_note": "從確認「え、いいの？」到「あげます！」「ありがとう。嬉しい！」一氣呵成"
         }
       ]
     },
@@ -274,42 +1074,92 @@
           "usage_note": "「買わせていただいた」「ご報告させていただきたい」一次看懂兩次高頻敬語！"
         }
       ]
-    },
-    {
-      "id": "casual-intention",
-      "title": "～しようかな（要不要來做…呢）",
-      "description": "用輕鬆不強迫的語氣提議或分享今天想做的事",
-      "items": [
-        {
-          "lesson_id": "ayame-year-end-chat",
-          "usage_note": "「雑談でもしようかな（要不要來輕鬆雜談一下呢）」"
-        }
-      ]
-    },
-    {
-      "id": "nothing-negative",
-      "title": "何にも～ない（什麼都沒…）",
-      "description": "口語強調「完全沒有…」的高頻否定表達",
-      "items": [
-        {
-          "lesson_id": "ayame-year-end-chat",
-          "usage_note": "「何にも考えてないです（什麼都沒想）」"
-        }
-      ]
-    },
-    {
-      "id": "want-to-do",
-      "title": "～たい（表達願望）",
-      "description": "表達「想做…」與名詞化用法「～たいこと」",
-      "items": [
-        {
-          "lesson_id": "fubuki-night-free-talk",
-          "usage_note": "「話したいこと色々あるんですよね（有很多想聊的事呢）」"
-        }
-      ]
     }
   ],
   "lessons": [
+    {
+      "id": "ayame-birthday-count",
+      "title": "剩 30 秒還在算第幾次生日！大小姐「8回目？9回目？」極限倒數慶生",
+      "subtitle": "距離百鬼あやめ生日只剩不到 30 秒，大小姐卻突然算不清今年到底是第 8 次還是第 9 次生日倒數，看著聊天室刷成一片「88898」手忙腳亂迎來「5、4、3、2、1！」，最後開心地向自己說生日快樂並向大家道謝。",
+      "member_id": "ayame",
+      "member_name": "百鬼あやめ",
+      "member_nickname": "大小姐",
+      "member_accent": "#c8465d",
+      "level": "zero",
+      "level_label": "零基礎入門",
+      "week": 2,
+      "textbook_units": [
+        "unit-0",
+        "unit-2"
+      ],
+      "duration_sec": 67,
+      "vocab_count": 15,
+      "grammar_count": 5,
+      "has_karaoke": true,
+      "learning_outcome": "學會次數與順序「何回目・8回目・9回目」、倒數數字「5・4・3・2・1」與生日祝賀感謝用語",
+      "video_id": "dwm5mJyGS9o",
+      "video_title": "【誕生日カウントダウン】8回目！？9回目！？の誕生日カウントダウンやるぞおおおおお！！【百鬼あやめ/ホロライブ】",
+      "clip_start": 1614,
+      "clip_end": 1681,
+      "thumbnail": "https://i.ytimg.com/vi/dwm5mJyGS9o/hqdefault.jpg",
+      "situations": [
+        "daily-chat"
+      ],
+      "topics": [
+        "time-countdown"
+      ],
+      "key_points": [
+        "あと30秒ない",
+        "何回目",
+        "8回目",
+        "9回目",
+        "お誕生日おめでとう",
+        "ありがとうございます"
+      ],
+      "search_text": "剩 30 秒還在算第幾次生日！大小姐「8回目？9回目？」極限倒數慶生 距離百鬼あやめ生日只剩不到 30 秒，大小姐卻突然算不清今年到底是第 8 次還是第 9 次生日倒數，看著聊天室刷成一片「88898」手忙腳亂迎來「5、4、3、2、1！」，最後開心地向自己說生日快樂並向大家道謝。 百鬼あやめ 大小姐 零基礎入門 學會次數與順序「何回目・8回目・9回目」、倒數數字「5・4・3・2・1」與生日祝賀感謝用語 あと30秒ない！来る、来る！ 剩下不到 30 秒了！來了、來了！ あと 還剩…、再過… 秒 秒（30秒：さんじゅうびょう） 来る 來、到來 あと ＋ 時間／數量（＋ ない） 還剩…（剩不到…） え、で、何回目なんだっけ？8回目？8回目か？9回目？8回目？ 欸，所以到底是第幾次來著？第 8 次？第 8 次嗎？第 9 次？第 8 次？ ～回 …次、…回 ～目 第…（接在助數詞後表順序） 何回目 第幾次 8回目 第 8 次（口語亦常唸 はっかいめ） 數量詞 ＋ 目（め） 第…（順序） ～んだっけ？ 是…來著嗎？ 9！やばい！5、4、3、2、1！お誕生日おめでとう！やった！ 9 秒！完蛋！5、4、3、2、1！祝余生日快樂！太棒了！ お誕生日 生日 おめでとう 恭喜（禮貌形：おめでとうございます） やった 太好了！成功了！ 余 余、本小姐（百鬼あやめ的招牌第一人稱，見 s5） 名詞 ＋ おめでとう（ございます） 祝…快樂／恭喜…！ わあ、みんなありがとうございます！ありがとう、みんな！わあ、スパチャもありがとうございます！ 哇，謝謝大家！謝謝你們，大家！哇，超級留言也謝謝大家！ ありがとう 謝謝（親切口語） ありがとうございます 非常感謝（禮貌敬語） スパチャ 超級留言（Super Chat 的簡稱） ～も …也（表示追加感謝） 名詞 ＋ も ＋ ありがとうございます …也謝謝你們！"
+    },
+    {
+      "id": "ayame-morning-tweet",
+      "title": "傳說中的大小姐晨活！發完開台推文卻發現「只有左耳有聲音」變 ASMR",
+      "subtitle": "百鬼あやめ難得開晨間直播，發好推文向大家道早安並確認音量，調完 BGM 後卻聽見觀眾反映「只有左耳有聲音」，讓大小姐驚呼「為什麼變成 ASMR 了！？昨天睡覺後明明什麼都沒動啊！」",
+      "member_id": "ayame",
+      "member_name": "百鬼あやめ",
+      "member_nickname": "大小姐",
+      "member_accent": "#c8465d",
+      "level": "zero",
+      "level_label": "零基礎入門",
+      "week": 1,
+      "textbook_units": [
+        "unit-1",
+        "unit-12"
+      ],
+      "duration_sec": 60,
+      "vocab_count": 13,
+      "grammar_count": 5,
+      "has_karaoke": true,
+      "learning_outcome": "聽懂晨間開台禮貌確認「おはようございます！声聞こえてますでしょうか？」與機材小插曲常用句",
+      "video_id": "lV5pwvzvcO0",
+      "video_title": "【朝活】とり戻せ健康界隈！まぼろしの朝活【百鬼あやめ/ホロライブ】",
+      "clip_start": 574,
+      "clip_end": 634,
+      "thumbnail": "https://i.ytimg.com/vi/lV5pwvzvcO0/hqdefault.jpg",
+      "situations": [
+        "stream-opening"
+      ],
+      "topics": [
+        "wait-a-moment",
+        "nothing-negative"
+      ],
+      "key_points": [
+        "おはようございます",
+        "声聞こえてますでしょうか",
+        "BGMちょっと下げる",
+        "左だけ聞こえる",
+        "ちょっと待って",
+        "何もいじってない"
+      ],
+      "search_text": "傳說中的大小姐晨活！發完開台推文卻發現「只有左耳有聲音」變 ASMR 百鬼あやめ難得開晨間直播，發好推文向大家道早安並確認音量，調完 BGM 後卻聽見觀眾反映「只有左耳有聲音」，讓大小姐驚呼「為什麼變成 ASMR 了！？昨天睡覺後明明什麼都沒動啊！」 百鬼あやめ 大小姐 零基礎入門 聽懂晨間開台禮貌確認「おはようございます！声聞こえてますでしょうか？」與機材小插曲常用句 ツイートできた。おはようございます！声聞こえてますでしょうか？ 發好推文了。大家早安！請問聽得到聲音嗎？ できる 完成、做好（過去形：できた） 声 聲音（人或動物的嗓音） 聞こえる 聽得見 ～てますでしょうか（～ていますでしょうか） 請問現在有在…嗎？ ん？音量バランスが悪い？あ、BGMちょっと下げる。余の声がでかい？ 嗯？音量平衡不太好嗎？啊，我把 BGM 稍微調小聲一點。余的聲音太大了嗎？ 音量 音量 悪い 不好的、差的（反義：いい） 下げる 調低、降低（音量、溫度等） でかい 很大的、太大聲的（口語） ちょっと ＋ 動詞 稍微…一下 ん？左だけ聞こえる？なんかマイクおかしくなっちゃった。ちょっと待って。 嗯？只有左邊聽得到嗎？總覺得麥克風變怪怪的了。等我一下。 左 左邊（右邊：右 みぎ） おかしい 奇怪的、不正常的 待つ 等待（て形：待って） 名詞 ＋ だけ 只有…、僅僅… い形容詞（去い → く）＋ なっちゃった 變得…了（非預期變化） なぜ？なんで？ASMRになってる？昨日寝てから何もいじってないんだけど。 為什麼？怎麼會？變成 ASMR 了？昨天睡覺之後明明什麼都沒有去動到啊。 なんで 為什麼（日常口語最常用；なぜ 較書面或戲劇感） 寝る 睡覺（て形：寝て） いじる 擺弄、動設定、調整器材 動詞て形 ＋ から …之後、自從…以來"
+    },
     {
       "id": "ayame-opening-volume",
       "title": "開台發現 BGM 太大聲！大小姐手忙腳亂調音量＋好久不見",
@@ -320,11 +1170,16 @@
       "member_accent": "#c8465d",
       "level": "zero",
       "level_label": "零基礎入門",
+      "week": 1,
+      "textbook_units": [
+        "unit-1",
+        "unit-9"
+      ],
       "duration_sec": 72,
-      "vocab_count": 13,
-      "grammar_count": 5,
+      "vocab_count": 18,
+      "grammar_count": 6,
       "has_karaoke": true,
-      "learning_outcome": "聽懂開台最常出現的 13 個問候與確認詞＋「ちょっと待って、～そう、～から」",
+      "learning_outcome": "聽懂開台最常出現的 18 個問候與確認詞＋「ちょっと待って、～そう、～から」",
       "video_id": "5c1t3P3zrAs",
       "video_title": "【雑談】やっと話せる時がきましたね。【百鬼あやめ/ホロライブ】",
       "clip_start": 193,
@@ -344,99 +1199,34 @@
         "ということで",
         "お久しぶり"
       ],
-      "search_text": "開台發現 BGM 太大聲！大小姐手忙腳亂調音量＋好久不見 百鬼あやめ剛開台向觀眾打招呼，發現背景音樂好像太大聲，一邊喊著「よいしょ」一邊調整設定，確認大家聽得清楚之後，安心地正式說聲好久不見。 百鬼あやめ 大小姐 零基礎入門 聽懂開台最常出現的 13 個問候與確認詞＋「ちょっと待って、～そう、～から」 はーい、皆さんこんばんは。声聞こえておりますでしょうか？ 嗨～大家晚安。請問聽得到我的聲音嗎？ 皆さん 大家、各位 声 人聲、講話的聲音 聞こえる 聽得見、傳進耳朵 ～でしょうか 請問…嗎？ ちょっと待ってね。BGMがでかいかしら。どうですか？音量どうですか？ 稍等一下喔。BGM 會不會太大聲了呀？怎麼樣？音量怎麼樣？ ちょっと 一下、稍微 でかい 很大、太大（口語） 音量 音量 名詞 ＋ どうですか …怎麼樣？ よいしょ。ちょっと待ってくださいね。調整しますから。 嘿咻。請稍等一下喔，我馬上調整一下。 よいしょ 嘿咻（做動作時脫口而出） 待つ 等待（て形：待って） 調整する 調整 動詞て形 ＋ くださいね 請…喔 句尾 ＋ から 我會…的（別擔心） 聞こえます？大丈夫？いい感じ？大丈夫そう？よし。 聽得到嗎？沒問題？感覺不錯？看起來沒問題？好！ 大丈夫 沒問題、不要緊 いい感じ 感覺不錯、剛剛好 よし 好！太好了！ 形容詞 ＋ そう 看起來…、好像… はい。ということで、お久しぶりでございます。 好。那麼，好久不見了～ ということで 那麼、總之（雜談轉場必聽） お久しぶり 好久不見 ～でございます 是…（超級禮貌語）"
+      "search_text": "開台發現 BGM 太大聲！大小姐手忙腳亂調音量＋好久不見 百鬼あやめ剛開台向觀眾打招呼，發現背景音樂好像太大聲，一邊喊著「よいしょ」一邊調整設定，確認大家聽得清楚之後，安心地正式說聲好久不見。 百鬼あやめ 大小姐 零基礎入門 聽懂開台最常出現的 18 個問候與確認詞＋「ちょっと待って、～そう、～から」 はーい、皆さんこんばんは。声聞こえておりますでしょうか？ 嗨～大家晚安。請問聽得到我的聲音嗎？ 皆さん 大家、各位 こんばんは 晚安（晚上見面打招呼） 声 人聲、講話的聲音 聞こえる 聽得見、傳進耳朵 ～でしょうか 請問…嗎？ ちょっと待ってね。BGMがでかいかしら。どうですか？聞こえますか？音量どうですか？ 稍等一下喔。BGM 會不會太大聲了呀？怎麼樣？聽得到嗎？音量怎麼樣？ ちょっと 一下、稍微 でかい 很大、太大（口語） どう 如何、怎麼樣 音量 音量 名詞 ＋ どうですか …怎麼樣？ よいしょ。ちょっと待ってくださいね。調整しますから。ちょっとこれをこうして、ちょっと待ってね。よいしょ。 嘿咻。請稍等一下喔，我馬上調整一下。把這個這樣弄一下，稍等一下喔。嘿咻。 よいしょ 嘿咻（做動作或按設定時脫口而出） 待つ 等待（て形：待って） 調整する 調整 これ 這個 動詞て形 ＋ くださいね 請…喔 句尾 ＋ から 我會…的（別擔心） 聞こえます？大丈夫？いい感じ？大丈夫そう？よし。 聽得到嗎？沒問題？感覺不錯？看起來沒問題？好！ 大丈夫 沒問題、不要緊 いい感じ 感覺不錯、剛剛好 よし 好！太好了！ 形容詞 ＋ そう 看起來…、好像… はい。ということで、お久しぶりでございます。 好。那麼，好久不見了～ はい 好、是的（切換話題常用） ということで 那麼、總之（雜談轉場必聽） お久しぶり 好久不見 ～でございます 是…（超級禮貌語）"
     },
     {
-      "id": "mio-8th-anniv-eve",
-      "title": "「うちだよ！」大神澪週年前夕突然想起要跟大家聊聊",
-      "subtitle": "大神ミオ以招牌自我介紹「うちうち、うちだよ！」開場，確認畫面恢復正常後，笑說自己原本還在煩惱今天要播什麼，突然想到「明天不就是 8 週年嗎？」，於是開了這場週年前夜雜談。",
-      "member_id": "mio",
-      "member_name": "大神ミオ",
-      "member_nickname": "狼媽",
-      "member_accent": "#d32f2f",
+      "id": "okayu-repo-panic",
+      "title": "R.E.P.O. 大逃殺開打！小粥找道具「なんかあるか？」＋尖叫形容詞三連發",
+      "subtitle": "猫又おかゆ在《R.E.P.O.》進入大逃殺對決，一邊緊張搜索「これ、なんかあるか？」，一看到敵人拿著大把武器立刻連喊「やばい！危ない！怖い！これでかい！痛い！」，結果混戰過後竟然發現自己莫名獲勝！",
+      "member_id": "okayu",
+      "member_name": "猫又おかゆ",
+      "member_nickname": "小粥",
+      "member_accent": "#a66bbe",
       "level": "zero",
       "level_label": "零基礎入門",
-      "duration_sec": 62,
-      "vocab_count": 8,
-      "grammar_count": 4,
-      "has_karaoke": true,
-      "learning_outcome": "聽懂大神澪招牌開場「うちだよ」＋「よかった・そういえば・～てみました」",
-      "video_id": "EPVQkOm-23c",
-      "video_title": "【雑談】明日で８周年？！みんなとまったりお話したい！【ホロライブ/大神ミオ】",
-      "clip_start": 153,
-      "clip_end": 215,
-      "thumbnail": "https://i.ytimg.com/vi/EPVQkOm-23c/hqdefault.jpg",
-      "situations": [
-        "stream-opening",
-        "daily-chat"
+      "week": 1,
+      "textbook_units": [
+        "unit-0",
+        "unit-3",
+        "unit-4"
       ],
-      "topics": [
-        "try-doing",
-        "remember-topic"
-      ],
-      "key_points": [
-        "うちだよ",
-        "よかった",
-        "そういえば",
-        "取ってみました"
-      ],
-      "search_text": "「うちだよ！」大神澪週年前夕突然想起要跟大家聊聊 大神ミオ以招牌自我介紹「うちうち、うちだよ！」開場，確認畫面恢復正常後，笑說自己原本還在煩惱今天要播什麼，突然想到「明天不就是 8 週年嗎？」，於是開了這場週年前夜雜談。 大神ミオ 狼媽 零基礎入門 聽懂大神澪招牌開場「うちだよ」＋「よかった・そういえば・～てみました」 うちうち、うちだよ！大神ミオだよ！ホロライブゲーマーズの大神ミオです。こんばんみぉーん！ 是我、是我喔！我是大神澪喔！Hololive GAMERS 的大神澪。こんばんみぉーん！ うち 我（親近口語第一人稱） ～だよ vs ～です 口語自我介紹 vs 禮貌自我介紹 はい、メンバーシップありがとうございます。今は大丈夫？あ、よかったよかった。 好的，謝謝加入會員。現在沒問題了嗎？啊，太好了太好了。 メンバーシップ 頻道會員（membership） よかった 太好了（原形：いい） いい → よかった 太好了！ あれ、そういえば明日周年記念じゃね？って思いまして。 咦，對了，明天不就是週年紀念嗎？我這麼想著。 そういえば 對了、說起來 周年 週年 記念 紀念 そういえば 對了、說起來 雑談枠を取ってみました。 就試著開了一場雜談回。 雑談枠 雜談回、聊天直播場次 取る 拿、取（直播圈「枠を取る」＝開台） 動詞て形 ＋ みました 試著做了…"
-    },
-    {
-      "id": "pekora-youngest-now",
-      "title": "兔子正能量金句：「現在就是最年輕的時候！」下一秒卻擔心起聖誕節",
-      "subtitle": "兎田ぺこら反駁觀眾說年紀大了很吃力，大喊「無論何時現在都是最年輕的全盛期！」，結果被問到今年聖誕節會不會辦寂寞會場，馬上裝傻說「不知道、不能說」。",
-      "member_id": "pekora",
-      "member_name": "兎田ぺこら",
-      "member_nickname": "兔子",
-      "member_accent": "#5a9bd4",
-      "level": "zero",
-      "level_label": "零基礎入門",
-      "duration_sec": 56,
-      "vocab_count": 12,
-      "grammar_count": 4,
-      "has_karaoke": true,
-      "learning_outcome": "慢速清楚（3.3 字/秒）學 12 個時間與情緒詞＋「一番～」「～なきゃいけない」「分かりません」",
-      "video_id": "Jgmf6pQhv1c",
-      "video_title": "緊急雑談【ホロライブ/兎田ぺこら】",
-      "clip_start": 2703,
-      "clip_end": 2759,
-      "thumbnail": "https://i.ytimg.com/vi/Jgmf6pQhv1c/hqdefault.jpg",
-      "situations": [
-        "daily-chat"
-      ],
-      "topics": [
-        "want-vs-cannot"
-      ],
-      "key_points": [
-        "一番若い",
-        "きつくない",
-        "考えなきゃいけない",
-        "分かりません",
-        "かわいそうに"
-      ],
-      "search_text": "兔子正能量金句：「現在就是最年輕的時候！」下一秒卻擔心起聖誕節 兎田ぺこら反駁觀眾說年紀大了很吃力，大喊「無論何時現在都是最年輕的全盛期！」，結果被問到今年聖誕節會不會辦寂寞會場，馬上裝傻說「不知道、不能說」。 兎田ぺこら 兔子 零基礎入門 慢速清楚（3.3 字/秒）學 12 個時間與情緒詞＋「一番～」「～なきゃいけない」「分かりません」 何が年齢的にきついだよ。きつくねえよ、別に。 什麼叫年齡上很吃力啊！一點都不吃力好嗎。 年齢 年齡 きつい 吃力的、辛苦的、太緊 別に 並沒（特別怎樣） 別に ＋ 否定 也沒什麼…／才沒有… いつでも最新が一番若いんだから。今が一番若いんだから、この1分1秒。 不管什麼時候，最新的現在就是最年輕的！現在就是最年輕的，此時此刻的每分每秒。 いつでも 隨時、不管何時 一番 最、第一 若い 年輕的 今 現在 名詞 ＋ が一番 ＋ 形容詞 …是最…的 もうやるにしても考えなきゃいけない。大変なのです。そうでしょ。 就算要做也得先好好想想啊。很辛苦的呢。對吧！ 考える 思考、想 大変 辛苦的、麻煩的、不得了 動詞ない形去い ＋ なきゃいけない 必須…才行 今年は寂しい会場ありますか？分かりません。あるかもないとも言えません。 今年會有寂寞會場嗎？不知道！會不會有都不能說喔。 今年 今年 分かる 懂、知道（否定：分かりません） かわいそう 可憐的 言えません（言う 的可能否定） 不能說、說不出口"
-    },
-    {
-      "id": "roboco-lost-phone",
-      "title": "蘿蔔子找手機懷疑忘在廁所，最後瀟灑結論：「電腦能看 X 就不用手機了！」",
-      "subtitle": "ロボ子さん直播到一半想查 1/1 吼鯨王卻發現手機不見了，懷疑自己忘在廁所裡；聊一聊突然想起電腦就能看 X，於是瀟灑地說「沒有手機也沒關係了」。",
-      "member_id": "roboco",
-      "member_name": "ロボ子さん",
-      "member_nickname": "蘿蔔",
-      "member_accent": "#d96b83",
-      "level": "zero",
-      "level_label": "零基礎入門",
-      "duration_sec": 39,
-      "vocab_count": 14,
+      "duration_sec": 53,
+      "vocab_count": 15,
       "grammar_count": 5,
       "has_karaoke": true,
-      "learning_outcome": "39 秒完整起承轉合：學 14 個找東西與日常詞＋「～ようになる」「～なくてもいい」",
-      "video_id": "UnKaVCoOZDM",
-      "video_title": "【 雑談】わちゃ学やら微熱やらホログラやらいろいろおつかれさまああ【ホロライブ/ ロボ子さん #ロボ子生放送】",
-      "clip_start": 927,
-      "clip_end": 966,
-      "thumbnail": "https://i.ytimg.com/vi/UnKaVCoOZDM/hqdefault.jpg",
+      "learning_outcome": "一次聽懂遊戲實況最高頻的指示詞「これ・あれ」、存在句「なんかあるか？」與 6 個直覺い形容詞",
+      "video_id": "ysffLBxQg0E",
+      "video_title": "さ～～～て、R.E.P.O😈🚑🍙【 猫又おかゆ視点 / ホロライブ 】",
+      "clip_start": 1469,
+      "clip_end": 1522,
+      "thumbnail": "https://i.ytimg.com/vi/ysffLBxQg0E/hqdefault.jpg",
       "situations": [
         "daily-chat"
       ],
@@ -444,13 +1234,56 @@
         "state-change"
       ],
       "key_points": [
-        "携帯どこやった",
-        "置いてきた",
-        "なくなってる",
-        "見れるようになる",
-        "なくてもいい"
+        "あれだ",
+        "なんかあるか",
+        "やばい",
+        "危ない",
+        "怖い",
+        "これでかい",
+        "強い"
       ],
-      "search_text": "蘿蔔子找手機懷疑忘在廁所，最後瀟灑結論：「電腦能看 X 就不用手機了！」 ロボ子さん直播到一半想查 1/1 吼鯨王卻發現手機不見了，懷疑自己忘在廁所裡；聊一聊突然想起電腦就能看 X，於是瀟灑地說「沒有手機也沒關係了」。 ロボ子さん 蘿蔔 零基礎入門 39 秒完整起承轉合：學 14 個找東西與日常詞＋「～ようになる」「～なくてもいい」 僕、携帯さ、どこやった？ 我手機啊，放到哪裡去了？ 携帯 手機（也常說 スマホ） どこ 哪裡 名詞 ＋ どこやった？ …放到哪裡去了？ トイレに置いてきた？これもしかして。うわ、絶対トイレに置いてきたから。 忘在廁所裡了嗎？難道說。嗚哇，絕對忘在廁所裡了啦。 トイレ 廁所、洗手間 置いてくる 放在某處（常指忘記帶回來） もしかして 難道、該不會 どっか 某個地方（どこか 的口語） 地點 ＋ に置いてきた 把東西留／忘在（某處）了 なくなってる、僕の携帯が。ま、いいや。 不見了，我的手機！算了啦。 なくなる 不見、用完、消失 ま、いいや 算了啦、沒關係了 なくなってる（＝なくなっている） 不見了／沒有了 え、だってホエルオーってさ、めちゃめちゃでっかいよね。無理じゃない？ 欸，因為吼鯨王超級大的耶，不可能吧？ だって 因為嘛、可是… でっかい 超級大（でかい 的口語強調） 無理 不可能、辦不到、太勉強 無理じゃない？ 不可能吧？／辦不到吧？ ちゃんとXをパソコンから見れるようになってから、別に携帯がなくてもいい。 自從可以好好用電腦看 X 之後，其實沒有手機也沒關係了。 ちゃんと 好好地、確實地 パソコン 電腦（Personal Computer 簡稱） ～なくてもいい 沒有…也沒關係／不用…也可以 動詞可能形 ＋ ようになる 變得能夠… 動詞ない形去い ＋ くてもいい 不用…也可以／沒有…也沒關係"
+      "search_text": "R.E.P.O. 大逃殺開打！小粥找道具「なんかあるか？」＋尖叫形容詞三連發 猫又おかゆ在《R.E.P.O.》進入大逃殺對決，一邊緊張搜索「これ、なんかあるか？」，一看到敵人拿著大把武器立刻連喊「やばい！危ない！怖い！これでかい！痛い！」，結果混戰過後竟然發現自己莫名獲勝！ 猫又おかゆ 小粥 零基礎入門 一次聽懂遊戲實況最高頻的指示詞「これ・あれ」、存在句「なんかあるか？」與 6 個直覺い形容詞 あ、あれだ。バトルロワイヤルだ！これ、なんかあるか？ 啊，是那個啦。大逃殺！這個，有什麼東西嗎？ あれ 那個（離雙方都遠，或剛想起來的事） これ 這個（離自己近） なんか 某個東西、什麼（何か 的口語） ある 有、在（用於物品或事件） なんか ＋ ある？（何かありますか） 有什麼東西嗎？ いて！やばい！危ない！怖い、怖い、怖い！銃持ってる！ 好痛！糟了！好危險！好可怕、好可怕、好可怕！他拿著槍！ やばい 糟了、不妙；超猛、誇張 危ない 危險的 怖い 可怕的、害怕的 持つ 拿、持有（持ってる＝拿著） 動詞て形 ＋ る（～ている） 正在…／維持…狀態 銃やばい！これでかい！痛い、痛い、痛い！ 槍太可怕了！這把超大！好痛、好痛、好痛！ 銃 槍 でかい 很大的、超大的（大きい 的口語） 痛い 痛的、好痛 これ（は）＋ い形容詞 這個很… お、勝ってる！あれ？みんないなくなっちゃったね。強いんだけど！ 喔，我贏了耶！咦？大家都不見了呢。我超強的耶！ 勝つ 贏、獲勝（勝ってる＝贏了） みんな 大家、所有人 いなくなる 消失、不在了（いない → いなく＋なる） 強い 強的、厲害的 動詞ちゃった（～てしまった） 不小心…了、竟然全…了 い形容詞 ＋ んだけど！ 超…的耶！（口語驚嘆）"
+    },
+    {
+      "id": "pekora-outfit-silhouette",
+      "title": "千年一遇新衣裝剪影猜謎！兔子一人分飾兩角「このシルエットは何？何の衣装？」",
+      "subtitle": "兎田ぺこら在新衣裝發表會亮出神祕剪影，自己一人分飾觀眾吐槽「這個剪影究竟是什麼？是什麼衣服啊？快告訴我嘛！」接著發完開播推文請大家幫忙轉推，最後挑了一首超可愛的 BGM 準備揭曉。",
+      "member_id": "pekora",
+      "member_name": "兎田ぺこら",
+      "member_nickname": "兔子",
+      "member_accent": "#5a9bd4",
+      "level": "zero",
+      "level_label": "零基礎入門",
+      "week": 2,
+      "textbook_units": [
+        "unit-3",
+        "unit-4"
+      ],
+      "duration_sec": 58,
+      "vocab_count": 16,
+      "grammar_count": 6,
+      "has_karaoke": true,
+      "learning_outcome": "學會連體指示詞「この＋名詞」、疑問句「何なんだ？何の衣装？」與挑選決定句「可愛い！これにしよう」",
+      "video_id": "B6E5B3uM2O8",
+      "video_title": "【＃兎田ぺこら新衣装】1000年に一度の可愛すぎる新衣装お披露目するよおおおおおおおおおおおおおおおおおおおおおおおおおおおおおお！！！！！！！！！ぺこ！【ホロライブ/兎田ぺこら】",
+      "clip_start": 350,
+      "clip_end": 408,
+      "thumbnail": "https://i.ytimg.com/vi/B6E5B3uM2O8/hqdefault.jpg",
+      "situations": [
+        "stream-opening"
+      ],
+      "topics": [
+        "casual-intention"
+      ],
+      "key_points": [
+        "このシルエットは何",
+        "何の衣装",
+        "教えてくれ",
+        "見たら分かる",
+        "可愛い",
+        "これにしよう"
+      ],
+      "search_text": "千年一遇新衣裝剪影猜謎！兔子一人分飾兩角「このシルエットは何？何の衣装？」 兎田ぺこら在新衣裝發表會亮出神祕剪影，自己一人分飾觀眾吐槽「這個剪影究竟是什麼？是什麼衣服啊？快告訴我嘛！」接著發完開播推文請大家幫忙轉推，最後挑了一首超可愛的 BGM 準備揭曉。 兎田ぺこら 兔子 零基礎入門 學會連體指示詞「この＋名詞」、疑問句「何なんだ？何の衣装？」與挑選決定句「可愛い！これにしよう」 このシルエットは何なんだ？おい、ぺこら！ 這個剪影究竟是什麼呢？喂，ぺこら！ この 這個…（後接名詞；單獨指物則用 これ） シルエット 剪影、輪廓（新衣裝發表必備詞） 何 什麼（接 だ／です／の 前讀作 なん） おい 喂！（粗獷搞笑呼喊，日常請勿對陌生人使用） この ＋ 名詞 ＋ は何ですか（何なんだ？） 這個（名詞）是什麼？ 何の衣装なの？教えてくれよ。え、見たら分かる？見ます。 是什麼衣服啊？快告訴我嘛。欸，看了就知道嗎？那就看囉。 衣装 服裝、造型（新衣装 しんいしょう＝新衣裝） 教える 告訴、教導（て形：教えて） 見る 看（ます形：見ます／た形：見た） 分かる 明白、知道、看得出來 何（なん）の ＋ 名詞 什麼（種類／內容）的…？ 動詞た形 ＋ ら、～ 如果…的話／…了之後就… これでオッケー。よいしょ。開始ツイートした！リツイート頼むぺこ！ 這樣就 OK。嘿咻。發了開播推文！轉推拜託了喔，peko！ オッケー OK、沒問題 開始 開始、開播 リツイート 轉推、轉發 頼む 拜託、有勞了（熟人親切請託） これで ＋ オッケー／大丈夫 這樣就 OK／這樣就沒問題了 BGM変えよう、さすがに。あ、可愛い！これにしよう。 果然還是換個 BGM 吧。啊，好可愛！就用這首吧。 変える 更換、改變（意向形：変えよう） さすがに 果然、畢竟還是… 可愛い 可愛的（追 V 最核心形容詞！） ～にする 決定選…（意向形：～にしよう） 名詞 ＋ にしよう（にします） 就選這個吧！／我要點這個 動詞意向形（～よう／～おう） 來…吧！"
     },
     {
       "id": "roboco-winter-air",
@@ -462,11 +1295,17 @@
       "member_accent": "#d96b83",
       "level": "zero",
       "level_label": "零基礎入門",
+      "week": 3,
+      "textbook_units": [
+        "unit-4",
+        "unit-5",
+        "unit-12"
+      ],
       "duration_sec": 53,
-      "vocab_count": 14,
-      "grammar_count": 4,
+      "vocab_count": 21,
+      "grammar_count": 7,
       "has_karaoke": true,
-      "learning_outcome": "溫柔語氣學 14 個天氣與感受必背單字（冬、寒い、晴れる、雨、冷たい、気持ちいい、綺麗）",
+      "learning_outcome": "溫柔語氣學 21 個天氣與感受必背單字（冬、寒い、晴れる、雨、真っ暗、冷たい、気持ちいい、綺麗）",
       "video_id": "UnKaVCoOZDM",
       "video_title": "【 雑談】わちゃ学やら微熱やらホログラやらいろいろおつかれさまああ【ホロライブ/ ロボ子さん #ロボ子生放送】",
       "clip_start": 402,
@@ -486,7 +1325,7 @@
         "外したい",
         "綺麗"
       ],
-      "search_text": "蘿蔔子超愛冬天晴朗的冷空氣！但為了預防感冒「想摘口罩又不能摘」 ロボ子さん聊到最近變冬天了，她超喜歡晴朗時外面冰涼舒服的空氣，吸一口氣都覺得很讚，唯一的兩難是為了預防感冒不能把口罩摘下來。 ロボ子さん 蘿蔔 零基礎入門 溫柔語氣學 14 個天氣與感受必背單字（冬、寒い、晴れる、雨、冷たい、気持ちいい、綺麗） なんか最近、冬じゃない？僕、冬のこの寒い感じ好きなんだよ。 最近是不是變冬天了？我超喜歡冬天這種冷冷的感覺耶。 冬 冬天 寒い 寒冷的（指氣溫） 感じ 感覺、氛圍 好き 喜歡 名詞 ＋ じゃない？ 不是…嗎？／對吧？ あの晴れてる時に限るんだけど、雨降ってたらもうダメなんだけどさ。 不過僅限於放晴的時候啦，如果下雨的話就不行了。 晴れる 放晴（晴れてる＝正放晴） 雨 雨 降る 下（雨、雪） ダメ 不行、不可以 ～てたら（＝ていたら） 如果正在…的話 なんか外の空気が冷たくて気持ちいいみたいな。息吸ってて気持ちいい。 外面的空氣冰冰涼涼的好舒服。連吸一口氣都覺得很舒服。 外 外面 空気 空氣 冷たい 冰涼的（指觸感／空氣／水） 気持ちいい 舒服、心情愉快 い形容詞去い ＋ くて ＋ 形容詞 又…又… 予防のためにマスク外せないけど、マスクめっちゃ外したいみたいな感じ。 為了預防感冒不能把口罩拿下來，但又超級想摘口罩的那種感覺。 予防 預防 マスク 口罩 外す 摘下、取下（眼鏡、口罩） 動詞ます形去ます ＋ たい 想要做… 名詞 ＋ のために 為了… 最近空気めっちゃ好きなんだよね。美味しい。あと、イルミネーション光ってて綺麗。 我最近真的超愛這個空氣的，好好吸（很清新）。還有燈飾亮晶晶的好漂亮。 美味しい 好吃（日文也常用來形容空氣清新！） 光る 發光、閃亮 綺麗 漂亮、乾淨 あと、～ 還有、另外…"
+      "search_text": "蘿蔔子超愛冬天晴朗的冷空氣！但為了預防感冒「想摘口罩又不能摘」 ロボ子さん聊到最近變冬天了，她超喜歡晴朗時外面冰涼舒服的空氣，吸一口氣都覺得很讚，唯一的兩難是為了預防感冒不能把口罩摘下來。 ロボ子さん 蘿蔔 零基礎入門 溫柔語氣學 21 個天氣與感受必背單字（冬、寒い、晴れる、雨、真っ暗、冷たい、気持ちいい、綺麗） なんか最近、冬じゃない？僕、冬のこの寒い感じ好きなんだよ。 最近是不是變冬天了？我超喜歡冬天這種冷冷的感覺耶。 冬 冬天 寒い 寒冷的（指氣溫） 感じ 感覺、氛圍 好き 喜歡 名詞 ＋ じゃない？ 不是…嗎？／對吧？ あの晴れてる時に限るんだけど、雨降ってたらもうダメなんだけどさ。もう16時には真っ暗になってきて。 不過僅限於放晴的時候啦，如果下雨的話就不行了。下午 4 點就已經開始變全黑了。 晴れる 放晴（晴れてる＝正放晴） 雨 雨 降る 下（雨、雪） ダメ 不行、不可以 真っ暗 一片漆黑、全黑 ～てたら（＝ていたら） 如果正在…的話 な形容詞 ＋ になってくる 漸漸變得…起來 なんか外の空気が冷たくて気持ちいいみたいな。息吸ってて気持ちいい。 外面的空氣冰冰涼涼的好舒服。連吸一口氣都覺得很舒服。 外 外面 空気 空氣 冷たい 冰涼的（指觸感／空氣／水） 気持ちいい 舒服、心情愉快 息を吸う 吸氣、深呼吸（口語常省 を） い形容詞去い ＋ くて ＋ 形容詞 又…又… 予防のためにマスク外せないけど、マスクめっちゃ外したいみたいな感じ。 為了預防感冒不能把口罩拿下來，但又超級想摘口罩的那種感覺。 予防 預防 マスク 口罩 外す 摘下、取下（可能否定：外せない＝不能摘） 動詞ます形去ます ＋ たい 想要做… 名詞 ＋ のために 為了… 最近空気めっちゃ好きなんだよね。美味しい。あと、イルミネーション光ってて綺麗。 我最近真的超愛這個空氣的，好好吸（很清新）。還有燈飾亮晶晶的好漂亮。 美味しい 好吃（日文也常用來形容水好喝、空氣清新！） イルミネーション 冬季街頭燈飾（illumination） 光る 發光、閃亮 綺麗 漂亮、乾淨 あと、～ 還有、另外…"
     },
     {
       "id": "subaru-december-busy",
@@ -498,11 +1337,16 @@
       "member_accent": "#3b8bc4",
       "level": "zero",
       "level_label": "零基礎入門",
+      "week": 2,
+      "textbook_units": [
+        "unit-2",
+        "unit-8"
+      ],
       "duration_sec": 53,
-      "vocab_count": 12,
-      "grammar_count": 4,
+      "vocab_count": 19,
+      "grammar_count": 6,
       "has_karaoke": true,
-      "learning_outcome": "超慢語速（2.5 字/秒）學會 12 個日期與時間高頻字＋「あと～で」「～から～まで」",
+      "learning_outcome": "超慢語速（2.5 字/秒）學會 19 個日期與時間高頻字＋「あと～で」「～から～まで」「～すぎて」",
       "video_id": "Krh-OEeCY7o",
       "video_title": "【#生スバル】おはすば！：FREE TALK【ホロライブ/大空スバル】",
       "clip_start": 374,
@@ -522,42 +1366,134 @@
         "～から～まで",
         "記憶がない"
       ],
-      "search_text": "486 感嘆年末忙到沒記憶：再 3 天就 12 月，聖誕節不到 1 個月！ 大空スバル以超慢超清楚的語速聊到最近好忙，每年年末都是這樣；算一算再 3 天就 12 月了，11 月底忙到完全沒有記憶，離聖誕節也剩不到一個月。 大空スバル 486 零基礎入門 超慢語速（2.5 字/秒）學會 12 個日期與時間高頻字＋「あと～で」「～から～まで」 最近ね、忙しいね。まあでも、もう年末やからな。 最近啊，好忙喔。不過嘛，畢竟已經是年末了呢。 最近 最近 忙しい 忙碌的 もう 已經 年末 年底、年末 名詞 ＋ やから（＝だから） 因為是… 大体、年末は毎年こうよ。 大概每年年末都是這樣喔。 大体 大概、大致上 毎年 每年 こう 這樣、如此 ～よ …喔（告訴對方） もうあと3日で12月。やば！ 再過 3 天就 12 月了。太扯了！ あと 還剩…、再過… 3日 3 天（特別讀音，不是 さんにち！） 12月 12 月 あと ＋ 時間 ＋ で ＋ 名詞 再過（多久）就是… え、なんかマジ誇張なしに、11月20日から26日ぐらいまでの記憶ないんだよね。 欸，真的完全沒誇張，我對 11 月 20 號到 26 號左右完全沒有記憶耶。 20日 20 號（必背特別讀音！） 記憶 記憶 A から B まで 從 A 到 B もうクリスマスまであと1ヶ月切ってます。 距離聖誕節已經剩不到 1 個月了。 クリスマス 聖誕節 1ヶ月 一個月 切る 低於、跌破、剩不到（某個數字） 數字 ＋ を切る（口語常省 を） 不到／低於（某個時間或數值）"
+      "search_text": "486 感嘆年末忙到沒記憶：再 3 天就 12 月，聖誕節不到 1 個月！ 大空スバル以超慢超清楚的語速聊到最近好忙，每年年末都是這樣；算一算再 3 天就 12 月了，11 月底忙到完全沒有記憶，離聖誕節也剩不到一個月。 大空スバル 486 零基礎入門 超慢語速（2.5 字/秒）學會 19 個日期與時間高頻字＋「あと～で」「～から～まで」「～すぎて」 最近ね、忙しいね。まあでも、もう年末やからな。 最近啊，好忙喔。不過嘛，畢竟已經是年末了呢。 最近 最近 忙しい 忙碌的 もう 已經 年末 年底、年末 名詞 ＋ やから（＝だから） 因為是… 大体、年末は毎年こうよ。 大概每年年末都是這樣喔。 大体 大概、大致上 毎年 每年 こう 這樣、如此 ～よ …喔（告訴對方） もうあと3日で12月。やば！ 再過 3 天就 12 月了。太扯了！ あと 還剩…、再過… 3日 3 天／3 號（特別讀音，不是 さんにち！） 12月 12 月 やばい 糟了、太扯了（口語常喊 やば！） あと ＋ 時間 ＋ で ＋ 名詞 再過（多久）就是… え、なんかマジ誇張なしに、11月20日から26日ぐらいまでの記憶ないんだよね。なんかそこ、怒涛すぎてさ、記憶がない。 欸，真的完全沒誇張，我對 11 月 20 號到 26 號左右完全沒有記憶耶。那幾天實在太忙亂、像驚濤駭浪一樣，完全沒記憶。 誇張 誇張（誇張なしに＝毫不誇張地） 11月 11 月 20日 20 號（必背特別讀音！） 記憶 記憶 怒涛 驚濤駭浪（形容行程密集到喘不過氣） A から B まで 從 A 到 B 名詞／形容詞語幹 ＋ すぎて 太…了，以致於… もうクリスマスまであと1ヶ月切ってます。 距離聖誕節已經剩不到 1 個月了。 クリスマス 聖誕節 1ヶ月 一個月 切る 低於、跌破、剩不到（某個數字） 數字 ＋ を切る（口語常省 を） 不到／低於（某個時間或數值）"
     },
     {
-      "id": "ayame-new-mattress",
-      "title": "大小姐超鄭重報告：「懷著感謝的心情宣布…我終於換新床墊了！」",
-      "subtitle": "百鬼あやめ趁著四月新年度，鄭重其事地感謝觀眾並發表重大報告，結果宣布的是繼換椅子之後「終於把床墊也換新了！」。",
-      "member_id": "ayame",
-      "member_name": "百鬼あやめ",
-      "member_nickname": "大小姐",
-      "member_accent": "#c8465d",
-      "level": "basic",
-      "level_label": "基礎日常",
-      "duration_sec": 42,
-      "vocab_count": 13,
-      "grammar_count": 4,
+      "id": "subaru-morning-drink",
+      "title": "早安昴開台喝飲料！昨天請假去上 4 個半小時舞蹈課",
+      "subtitle": "大空スバル在晨間雜談元氣滿滿地向大家道早安，說明昨天雖然直播請假一天，其實還是去上了舞蹈課。她一邊確認吃藥後好轉的喉嚨、一邊喝口飲料，回答觀眾昨天總共跳了四個半小時。",
+      "member_id": "subaru",
+      "member_name": "大空スバル",
+      "member_nickname": "486",
+      "member_accent": "#3b8bc4",
+      "level": "zero",
+      "level_label": "零基礎入門",
+      "week": 1,
+      "textbook_units": [
+        "unit-0",
+        "unit-1",
+        "unit-6"
+      ],
+      "duration_sec": 68,
+      "vocab_count": 16,
+      "grammar_count": 6,
       "has_karaoke": true,
-      "learning_outcome": "聽懂大小姐超可愛的敬語反差＋ 13 個購物／報告單字（新年度、椅子、感謝、報告、ついに、買い換える）",
-      "video_id": "yXjPu4K1Vkg",
-      "video_title": "【雑談】遂にあれが来たッ・・・！【百鬼あやめ/ホロライブ】",
-      "clip_start": 930,
-      "clip_end": 972,
-      "thumbnail": "https://i.ytimg.com/vi/yXjPu4K1Vkg/hqdefault.jpg",
+      "learning_outcome": "學會晨間問候「おはようございます」、日常動詞「飲み物を飲みます」與昨天過去式問答",
+      "video_id": "YfxpFhyM7bU",
+      "video_title": "【#生スバル】おはすば！：FREE TALK【ホロライブ/大空スバル】",
+      "clip_start": 222,
+      "clip_end": 290,
+      "thumbnail": "https://i.ytimg.com/vi/YfxpFhyM7bU/hqdefault.jpg",
+      "situations": [
+        "stream-opening",
+        "daily-chat"
+      ],
+      "topics": [
+        "because-reason",
+        "time-countdown"
+      ],
+      "key_points": [
+        "おはようございます",
+        "昨日",
+        "お休みでした",
+        "飲み物を飲みます",
+        "何時間",
+        "4時間半ぐらい"
+      ],
+      "search_text": "早安昴開台喝飲料！昨天請假去上 4 個半小時舞蹈課 大空スバル在晨間雜談元氣滿滿地向大家道早安，說明昨天雖然直播請假一天，其實還是去上了舞蹈課。她一邊確認吃藥後好轉的喉嚨、一邊喝口飲料，回答觀眾昨天總共跳了四個半小時。 大空スバル 486 零基礎入門 學會晨間問候「おはようございます」、日常動詞「飲み物を飲みます」與昨天過去式問答 お前ら、おはようございます！ということで、今日もやっていきたいと思います。おはしゅばです！ 各位傢伙，大家早安啊！那麼，今天也要來開台囉。早安修巴！ おはようございます 早安（禮貌形；熟人用「おはよう」） 今日 今天 ということで 那麼、因此（開台切入正題常用） 思う 覺得、想（禮貌形：思います） おはよう ／ おはようございます 早安（口語 ／ 禮貌） ダンスレッスンはあったけど、配信はお休みでした。 雖然有舞蹈課，但直播休息了一天。 昨日 昨天（見前句 s1） ある 有（事件、課程；過去式：あった） 配信 直播 お休み 休息、放假（睡前道別也可說おやすみ） 名詞 ＋ でした （過去）是… 句子1 ＋ けど、句子2 雖然…，但是… 喉大丈夫かな。でもなんか薬めっちゃ飲んだら、だいぶ良くなった気はするぞ。 喉嚨還好嗎？不過吃了超多藥之後，感覺好像好轉不少喔。 喉 喉嚨 薬 藥（搭配動詞「飲む」） だいぶ 相當、好轉許多 良くなる 變好、好轉（いい → よく＋なる） 動詞た形 ＋ ら …了之後（發現／結果） 飲み物を飲みます。「何時間踊ったの？」昨日は4時間半ぐらいかな。 我先喝口飲料。「跳了幾個小時？」昨天大概跳了四個半小時左右吧。 飲み物 飲料 飲む 喝（ます形：飲みます） 何時間 幾個小時 踊る 跳舞（た形：踊った） 名詞 ＋ を ＋ 動詞ます 做（某動作） 數量詞 ＋ ぐらい 大約…、…左右"
+    },
+    {
+      "id": "watame-tokyu-cute-cool",
+      "title": "東急聯名視覺圖太帥啦！綿羊誇爆「かっこいい！可愛い！エージェントみたい！」",
+      "subtitle": "角巻わため和觀眾一起欣賞東急電鐵與 hololive 的合作立繪，不斷讚嘆大家又帥又可愛「好像特務一樣！」，結果聊天室開玩笑對成熟風的她打招呼「綿芽的大姊姊初次見面」，讓她哭笑不得吐槽「那就是綿芽本人、是同一個人啦！」",
+      "member_id": "watame",
+      "member_name": "角巻わため",
+      "member_nickname": "綿羊",
+      "member_accent": "#d4af37",
+      "level": "zero",
+      "level_label": "零基礎入門",
+      "week": 3,
+      "textbook_units": [
+        "unit-4",
+        "unit-5"
+      ],
+      "duration_sec": 59,
+      "vocab_count": 15,
+      "grammar_count": 5,
+      "has_karaoke": true,
+      "learning_outcome": "一次打包誇獎推角的黃金形容詞「かっこいい・可愛い・美しい」、比喻「～みたい」與活動期間「～から～まで」",
+      "video_id": "LjT6Qt7Pon4",
+      "video_title": "【雑談＆お礼】今日は！角巻わため New Single『リスポーン!!』発売日です🎉【角巻わため/ホロライブ４期生】",
+      "clip_start": 1086,
+      "clip_end": 1145,
+      "thumbnail": "https://i.ytimg.com/vi/LjT6Qt7Pon4/hqdefault.jpg",
       "situations": [
         "daily-chat"
       ],
       "topics": [
-        "polite-report"
+        "time-countdown"
       ],
       "key_points": [
-        "新年度",
-        "もう一つ",
-        "ご報告",
-        "ついに",
-        "買い換えました"
+        "かっこいい",
+        "可愛い",
+        "エージェントみたい",
+        "美しい",
+        "初めまして",
+        "～から～まで"
       ],
-      "search_text": "大小姐超鄭重報告：「懷著感謝的心情宣布…我終於換新床墊了！」 百鬼あやめ趁著四月新年度，鄭重其事地感謝觀眾並發表重大報告，結果宣布的是繼換椅子之後「終於把床墊也換新了！」。 百鬼あやめ 大小姐 基礎日常 聽懂大小姐超可愛的敬語反差＋ 13 個購物／報告單字（新年度、椅子、感謝、報告、ついに、買い換える） 椅子に引き続き、新しい新年度じゃないですか、4月から。 繼椅子之後，現在不是 4 月開始的新年度了嗎。 椅子 椅子 新しい 新的 4月 4 月（注意讀 しがつ，不是 よんがつ） ～じゃないですか 不是…嗎？（拉近共鳴） 本当にありがとうございますよ。感謝の念を込めてご報告させていただきたいのですが、 真的非常感謝大家喔。我想懷著感謝的心向大家報告一下…… 本当に 真的、非常 感謝 感謝 報告 報告（前加 ご 更禮貌） ～させていただきたいのですが 想容我…一下（重大發表開場白） え、マットレスをついに買い換えました。椅子を買い換えた機に、もうマットレスも行ったれと思って。 我終於換了新床墊！想說趁著換椅子的契機，床墊也乾脆一起衝了吧！ ついに 終於（期待已久實現） 買い換える 換新、淘汰舊的買新的 動詞 ＋ 換える（かえる） 更換…、換成新的"
+      "search_text": "東急聯名視覺圖太帥啦！綿羊誇爆「かっこいい！可愛い！エージェントみたい！」 角巻わため和觀眾一起欣賞東急電鐵與 hololive 的合作立繪，不斷讚嘆大家又帥又可愛「好像特務一樣！」，結果聊天室開玩笑對成熟風的她打招呼「綿芽的大姊姊初次見面」，讓她哭笑不得吐槽「那就是綿芽本人、是同一個人啦！」 角巻わため 綿羊 零基礎入門 一次打包誇獎推角的黃金形容詞「かっこいい・可愛い・美しい」、比喻「～みたい」與活動期間「～から～まで」 あら、みんな美人さんだね。ね、かっこいい！東急線ホロライブ。 哎呀，大家都是大美人呢。對吧，超帥的！東急電鐵 hololive。 美人 美人、美女（口語常親切稱 美人さん） かっこいい 帥氣的、有型的（いい 類形容詞） ～線 …線（鐵道路線，如東急線、山手線） 名詞 ＋ だね 是…呢！（親切尋求共鳴） 可愛い！エージェントみたい。エージェントかっこいい！みんな美しい。 好可愛！好像特務一樣。特務風超帥的！大家都好美。 可愛い 可愛的 エージェント 特務、探員（Agent） ～みたい 像…一樣、看起來像… 美しい 美麗的、優美的（比 きれい 更具藝術莊重感） 名詞 ＋ みたい（だ／です） 好像…一樣 「わためのお姉さん初めまして。」わためなんだよな。同一人物なんだよな。 「綿芽的大姊姊初次見面！」那就是綿芽本人啦，是同一個人啦。 お姉さん 姊姊、成熟大姊姊 初めまして 初次見面 同一人物 同一個人（看到反差太大造型時常出現的吐槽詞！） ～の …的（連接名詞與名詞） 名詞 ＋ なんだよな 明明就是…啦！（無奈又好笑的吐槽） 1月4日月曜日から1月24日日曜日までです。え、みんなかっこいい！ 期間是從 1 月 4 日星期一到 1 月 24 日星期日喔。欸，大家都超帥！ 4日 4 號（特殊促音讀法，非 よんにち） 24日 24 號（尾數也是 よっか！） 月曜日 星期一 日曜日 星期日 A から B までです 從 A 到 B 幾月 ＋ 幾日 ＋ 何曜日 某月某日星期幾"
+    },
+    {
+      "id": "watame-year-end-clean",
+      "title": "明天就 12 月下旬了！綿羊驚覺年末「来週ラスト」與連假大掃除計畫",
+      "subtitle": "角巻わため用溫柔慢速的語調感嘆一年過得好快，下週實質上就是最後一週、明天起就是 12 月下旬了。她看著聊天室有人打算趁連假大掃除，也分享自己 21 號打算休播一天來練習與決定歌單。",
+      "member_id": "watame",
+      "member_name": "角巻わため",
+      "member_nickname": "綿羊",
+      "member_accent": "#d4af37",
+      "level": "zero",
+      "level_label": "零基礎入門",
+      "week": 2,
+      "textbook_units": [
+        "unit-2",
+        "unit-6"
+      ],
+      "duration_sec": 57,
+      "vocab_count": 16,
+      "grammar_count": 5,
+      "has_karaoke": true,
+      "learning_outcome": "聽懂年末時間與日期表達「来週、明日から、12月下旬、連休、21日」與未來計畫句型",
+      "video_id": "hjnSVPcBCCo",
+      "video_title": "【雑談＆お礼】もういくつ寝ると................【角巻わため/ホロライブ４期生】",
+      "clip_start": 773,
+      "clip_end": 830,
+      "thumbnail": "https://i.ytimg.com/vi/hjnSVPcBCCo/hqdefault.jpg",
+      "situations": [
+        "daily-chat"
+      ],
+      "topics": [
+        "time-countdown",
+        "casual-intention"
+      ],
+      "key_points": [
+        "来週",
+        "明日から",
+        "12月下旬",
+        "連休に大掃除",
+        "バタバタ",
+        "21日"
+      ],
+      "search_text": "明天就 12 月下旬了！綿羊驚覺年末「来週ラスト」與連假大掃除計畫 角巻わため用溫柔慢速的語調感嘆一年過得好快，下週實質上就是最後一週、明天起就是 12 月下旬了。她看著聊天室有人打算趁連假大掃除，也分享自己 21 號打算休播一天來練習與決定歌單。 角巻わため 綿羊 零基礎入門 聽懂年末時間與日期表達「来週、明日から、12月下旬、連休、21日」與未來計畫句型 まだ何歌うか決めてない。やばいやばい。来週が実質ラストねえ。 我都還沒決定要唱什麼。糟糕糟糕。下週實質上就是最後一週了呢。 まだ 還、尚未（後接否定表示「還沒…」） 歌う 唱歌 決める 決定（決めてない＝還沒決定） 来週 下週（本週：今週／上週：先週） まだ ＋ 動詞てない（～ていません） 還沒… 明日から12月下旬なんだ。連休に大掃除するんだ。 明天開始就是 12 月下旬了啊。連假要來大掃除啊。 明日 明天 下旬 下旬（上旬 じょうじゅん／中旬 ちゅうじゅん） 連休 連假 大掃除 年末大掃除 時間名詞 ＋ から 從（某時間）開始 普通形 ＋ んだ（～なんだ） 原來是…啊！（恍然大悟／回應對方） まだセトリ決まってない。あ、来週はまあまあバタバタ。まあ、前ほどバタバタじゃないけど。 歌單都還沒決定好。啊，下週應該還蠻忙碌的。嗯，不過沒有之前那麼忙到不可開交就是了。 セトリ 歌單（セットリスト 的簡稱，歌回必聽詞！） まあまあ 還算、頗為、馬馬虎虎 バタバタ 忙得團團轉、手忙腳亂 前 之前、以前 名詞 ＋ ほど ＋ 否定 沒有像…那麼… でも21日は配信お休みさせてもらおうと思ってて。ちょっとそこで練習とかセトリ決めたりやんなきゃな。 不過 21 號我打算暫停直播一天，想在那天稍微練習跟決定歌單之類的。 21日 21 號（注意 20 號讀 はつか，21 號恢復音讀） 練習 練習 ～とか …啦、…之類的（輕鬆舉例） やる 做（やんなきゃ＝やらなきゃ＝得做才行） 動詞意向形 ＋ と思ってて（と思っています） 我正打算要…"
     },
     {
       "id": "ayame-sudden-zatsudan",
@@ -569,11 +1505,17 @@
       "member_accent": "#c8465d",
       "level": "basic",
       "level_label": "基礎日常",
+      "week": 6,
+      "textbook_units": [
+        "unit-2",
+        "unit-8",
+        "unit-10"
+      ],
       "duration_sec": 41,
-      "vocab_count": 12,
-      "grammar_count": 3,
+      "vocab_count": 15,
+      "grammar_count": 6,
       "has_karaoke": true,
-      "learning_outcome": "聽懂「～たいなと思った（覺得好想…）」「急に変わっちゃった（突然變掉了）」「あと何人かな（還剩幾人呢）」",
+      "learning_outcome": "學會 15 個開台與倒數單字＋「なぜ〜かと言うと〜からです」「急に変わっちゃった」「あと何人かな」",
       "video_id": "hhsGMjt_Ix0",
       "video_title": "【雑談】おはなししよ？【百鬼あやめ/ホロライブ】",
       "clip_start": 490,
@@ -592,7 +1534,7 @@
         "変わっちゃった",
         "あと何人かな"
       ],
-      "search_text": "突然開雜談沒理由？大小姐聊到一半 BGM 亂跳＋發現快 170 萬訂閱 百鬼あやめ解釋自己突然開台的原因只是「單純想雜談，沒什麼特別意思」，講到一半 BGM 突然自己換歌讓她慌張喊等一下，接著看到頻道快到 170 萬訂閱，順手查起還差幾個人。 百鬼あやめ 大小姐 基礎日常 聽懂「～たいなと思った（覺得好想…）」「急に変わっちゃった（突然變掉了）」「あと何人かな（還剩幾人呢）」 突然なぜ配信を取ったかと言うと、雑談をしたいなと思ったからです。 為什麼突然開了這場直播呢，是因為覺得好想雜談喔。 突然 突然 なぜ 為什麼 配信 直播 雑談 雜談、聊天 枠を取る 開台、開一個直播場次（此處說「配信を取る」） 思う 想、覺得 なぜ〜かと言うと、〜からです 說起為什麼…呢，是因為… 特に何も意味はないんですけど。ちょっと待って、なんかBGMが急に変わっちゃった。 沒什麼特別的意思啦。等一下，BGM 好像突然（意外地）變掉了。 特に 特別地（常接否定） 意味 意思、意義 急に 突然地 変わる 改變、變換 ～てしまった → ～ちゃった （意外地／無意間）…了 170万人まであと何人かな？お、見てみるか。 距離 170 萬人（訂閱者）還剩幾個人呢？喔，來看看吧。 何人 幾個人 見る 看 動詞て形 ＋ みる 試著做…看看"
+      "search_text": "突然開雜談沒理由？大小姐聊到一半 BGM 亂跳＋發現快 170 萬訂閱 百鬼あやめ解釋自己突然開台的原因只是「單純想雜談，沒什麼特別意思」，講到一半 BGM 突然自己換歌讓她慌張喊等一下，接著看到頻道快到 170 萬訂閱，順手查起還差幾個人。 百鬼あやめ 大小姐 基礎日常 學會 15 個開台與倒數單字＋「なぜ〜かと言うと〜からです」「急に変わっちゃった」「あと何人かな」 よし。ということで、突然、突然なぜ配信を取ったかと言うと、雑談をしたいなと思ったからです。 好。話說回來，突然…為什麼突然開了這場直播呢，是因為覺得好想雜談喔。 突然 突然 なぜ 為什麼 配信 直播 雑談 雜談、聊天 枠を取る 開台、開一個直播場次（此處說「配信を取る」） 思う 想、覺得 なぜ〜かと言うと、〜からです 說起為什麼…呢，是因為… 動詞ます形去ます ＋ たいな 好想…喔 特に何も意味はないんですけど。よいしょ。ちょっと待って、なんかBGMが急に変わっちゃった。 沒什麼特別的意思啦。嘿咻。等一下，BGM 好像突然（意外地）變掉了。 特に 特別地（常接否定：特にない＝沒什麼特別的） 意味 意思、意義 待つ 等待（ちょっと待って＝等一下） 急に 突然地、冷不防地 変わる 改變、變換 ～てしまった → ～ちゃった （意外地／無意間）…了 ～んですけど（句尾柔和留白） 雖然是…啦 170万人まであと何人かな？お、見てみるか。 距離 170 萬人（訂閱者）還剩幾個人呢？喔，來看看吧。 ～まで 距離…、直到…為止 あと 還剩…、再… 何人 幾個人 見る 看、查看 目標 ＋ まであと ＋ 疑問詞 ＋ かな？ 距離…還剩多少呢？ 動詞て形 ＋ みる（か） 試著做…看看（吧）"
     },
     {
       "id": "ayame-year-end-chat",
@@ -604,11 +1546,17 @@
       "member_accent": "#c8465d",
       "level": "basic",
       "level_label": "基礎日常",
+      "week": 5,
+      "textbook_units": [
+        "unit-1",
+        "unit-8",
+        "unit-12"
+      ],
       "duration_sec": 73,
-      "vocab_count": 10,
-      "grammar_count": 4,
+      "vocab_count": 18,
+      "grammar_count": 6,
       "has_karaoke": true,
-      "learning_outcome": "聽懂開台問候「こんなきり・聞こえておりますでしょうか」＋「～でもしようかな・何にも～ない」",
+      "learning_outcome": "聽懂開台問候「こんなきり」＋ 18 個年末雜談單字＋「～でもしようかな・何にも～ない・～だしね」",
       "video_id": "rb-09lBtuAo",
       "video_title": "【雑談】今年最後の【百鬼あやめ/ホロライブ】",
       "clip_start": 201,
@@ -628,7 +1576,7 @@
         "何にも考えてない",
         "最後だしね"
       ],
-      "search_text": "年末最後一場雜談！大小姐開台喊「こんなきり」卻自爆什麼都沒想 百鬼あやめ在年末最後一場雜談開台問候大家，喊出招牌「こんなきり」與「おはようございます」，接著開心宣布今天要跟大家輕鬆聊天，下一秒卻坦承「其實什麼都沒想」。 百鬼あやめ 大小姐 基礎日常 聽懂開台問候「こんなきり・聞こえておりますでしょうか」＋「～でもしようかな・何にも～ない」 はい、ということでこんにちは。どうも、こんなきり！おはようございます。 好，那麼大家午安。安安，こんなきり（安安百鬼）！早安。 こんなきり 百鬼あやめ的開台招呼 どうも 嗨、你好／謝謝（萬用招呼） こんにちは 你好、午安 ということで 那麼、所以就… 本日はですね、年末最後の、みんなでゆるく雑談でもしようかなっていう会です。 今天呢，是年底最後一次，想說跟大家輕鬆雜談一下的聚會。 本日 今天（正式說法） 年末 年底、年末 最後 最後 ゆるく 輕鬆地、悠閒地（原形：ゆるい） ～でもしようかな 要不要來做個…呢 はい。何にも考えてないです。 是的。我什麼都沒想。 何にも 什麼都（不…） 考える 思考、想 何にも ＋ 否定 什麼都沒… ま、最後だしね、ちょっとみんなとおしゃべりなんかしちゃおうかなみたいなね。 不過畢竟是最後一次了嘛，就想說跟大家聊個天之類的呢。 おしゃべり 聊天、閒聊 ～だし（ね） 畢竟…嘛、而且…"
+      "search_text": "年末最後一場雜談！大小姐開台喊「こんなきり」卻自爆什麼都沒想 百鬼あやめ在年末最後一場雜談開台問候大家，喊出招牌「こんなきり」與「おはようございます」，接著開心宣布今天要跟大家輕鬆聊天，下一秒卻坦承「其實什麼都沒想」。 百鬼あやめ 大小姐 基礎日常 聽懂開台問候「こんなきり」＋ 18 個年末雜談單字＋「～でもしようかな・何にも～ない・～だしね」 はーい、皆さん、こんにちは。聞こえておりますでしょうか？はい、ということでこんにちは。どうも、こんなきり！おはようございます。 嗨～大家午安。請問聽得到聲音嗎？好，那麼大家午安。安安，こんなきり（安安百鬼）！早安。 皆さん 大家、各位 こんにちは 你好、午安 どうも 嗨、你好／謝謝（萬用招呼） こんなきり 百鬼あやめ的開台專屬招呼 ということで 那麼、所以就… 本日はですね、年末最後の、みんなでゆるく雑談でもしようかなっていう会です。イエーイ。 今天呢，是年底最後一次，想說跟大家輕鬆雜談一下的聚會。耶～ 本日 今天（比 今日 更正式一點） 年末 年底、年末 最後 最後 ゆるく 輕鬆地、悠閒地（原形：ゆるい） 会 聚會、場次 ～でもしようかな 要不要來做個…呢 はい。何にも考えてないです。 是的。我什麼都沒想。 はい 是的、對 何にも 什麼都（不…） 考える 思考、想（考えてない＝沒想） 何にも ＋ 否定 什麼都沒… ま、とりあえず最後だし、ちょっと振り返り…振り返るものが果たしてあるかみたいなとこあるんですけど、 嘛，總之畢竟是最後一次了，想說稍微回顧一下…雖然也不確定到底有沒有東西好回顧， とりあえず 總之、姑且先 振り返る 回顧、回頭看（名詞：振り返り） 果たして 究竟、到底（常搭配疑問句） ～みたいなとこ（ろ）ある 有點像…的地方／難免有這種感覺 ま、最後だしね、ちょっとみんなとおしゃべりなんかしちゃおうかなみたいなね。 不過畢竟是最後一次了嘛，就想說跟大家聊個天之類的呢。 みんな 大家 おしゃべり 聊天、閒聊 ～なんか …之類的（輕鬆舉例，同 など 的口語） ～だし（ね） 畢竟…嘛、而且… ～ちゃおうかな（＝てしまおうかな） 乾脆就來…吧！"
     },
     {
       "id": "fubuki-night-free-talk",
@@ -640,11 +1588,17 @@
       "member_accent": "#4fc3f7",
       "level": "basic",
       "level_label": "基礎日常",
+      "week": 5,
+      "textbook_units": [
+        "unit-6",
+        "unit-8",
+        "unit-12"
+      ],
       "duration_sec": 42,
-      "vocab_count": 12,
-      "grammar_count": 3,
+      "vocab_count": 18,
+      "grammar_count": 5,
       "has_karaoke": true,
-      "learning_outcome": "聽懂「～ようと思ったけど（原本想做但…）」「あんまり～ない（不太…）」「話したいこと色々ある」",
+      "learning_outcome": "學會 18 個直播雜談與音樂告知單字＋「～ようと思ったけど」「あんまり～ない」「話したいこと色々ある」",
       "video_id": "4NP3kzxGLVc",
       "video_title": "【雑談】夜の雑なTALKをしていくのである。【ホロライブ/白上フブキ】",
       "clip_start": 191,
@@ -663,7 +1617,293 @@
         "話したいこと色々ある",
         "オリ曲"
       ],
-      "search_text": "原本想玩遊戲卻沒體力！白上吹雪夜晚自由雜談＋驚喜宣布新原創曲 白上フブキ分享今晚原本想開遊戲台，但覺得沒有體力玩遊戲，加上最近都在會限聊天、很久沒公開雜談，於是決定輕鬆開一場自由雜談，並馬上端出「白上作詞的新原創曲發行了」的好消息。 白上フブキ 吹雪 基礎日常 聽懂「～ようと思ったけど（原本想做但…）」「あんまり～ない（不太…）」「話したいこと色々ある」 ゲームをしようと思ったんですけど、ちょっとゲームをする体力ではないなという気持ちだったので、 原本想玩遊戲的，但覺得現在好像不是有體力玩遊戲的狀態， 体力 體力 気持ち 心情、感覺 意向形 ＋ と思ったんですけど 原本想做…但是… 最近なんかメン限でよくフリートークをしているんですけども、全体でフリートークあんまりしてないな、最近と思ったので、 最近常常在會員限定開自由雜談，但覺得最近好像不太在公開台開自由雜談了，所以 メン限 會員限定（メンバー限定縮略） フリートーク 自由雜談（free talk） よく 常常、經常 全体 全體（在此語境指公開台） あんまり 不太…（あまり的口語） あんまり ＋ 否定 不太… 話したいこと色々あるんですよね。ま、直近で言うとなんと、白上が作詞したオリ曲が出ました！ 有很多想聊的事呢。嘛，說到最近的事，竟然呢，白上作詞的原創曲發行了！ 色々 各式各樣、很多 直近 最近、近期 なんと 竟然（發表好消息常用） 作詞 作詞 オリ曲 原創曲（オリジナル曲縮略） 動詞～たい ＋ こと 想做的事情"
+      "search_text": "原本想玩遊戲卻沒體力！白上吹雪夜晚自由雜談＋驚喜宣布新原創曲 白上フブキ分享今晚原本想開遊戲台，但覺得沒有體力玩遊戲，加上最近都在會限聊天、很久沒公開雜談，於是決定輕鬆開一場自由雜談，並馬上端出「白上作詞的新原創曲發行了」的好消息。 白上フブキ 吹雪 基礎日常 學會 18 個直播雜談與音樂告知單字＋「～ようと思ったけど」「あんまり～ない」「話したいこと色々ある」 ということで本日はですね、フリートーク。完全フリーで特に何の話をしようみたいな雑談ですね。 那麼今天呢，是自由雜談。完全自由、沒特別決定要聊什麼的雜談呢。 本日 今天（正式又帶點主持感的說法） フリートーク 自由雜談（free talk） 完全 完全、徹底 特に 特別地（此指沒有特別設定主題） 句子 ＋ みたいな ＋ 名詞 像…那樣的… ゲームをしようと思ったんですけど、ちょっとゲームをする体力ではないなという気持ちだったので、 原本想玩遊戲的，但覺得現在好像不是有體力玩遊戲的狀態， ちょっと 有點、稍微（委婉表達做不到時常用） 体力 體力 気持ち 心情、感覺 意向形 ＋ と思ったんですけど 原本想做…但是… ～だったので（原因連接） 因為當時是…所以… 最近なんかメン限でよくフリートークをしているんですけども、全体でフリートークあんまりしてないな、最近と思ったので、 最近常常在會員限定開自由雜談，但覺得最近好像不太在公開台開自由雜談了，所以 最近 最近 メン限 會員限定（メンバー限定縮略） よく 常常、經常 全体 全體（在此語境指公開直播） あんまり 不太…（あまり的口語） あんまり ＋ 否定 不太… たまにはフリートークをしていこうじゃないかという気持ちで。話したいこと色々あるんですよね。ま、直近で言うとなんと、白上が作詞したオリ曲が出ました！ 就抱著「偶爾也來公開自由雜談一下吧」的心情開台了。有很多想聊的事呢。嘛，說到最近的事，竟然呢，白上作詞的原創曲發行了！ たまには 偶爾（換換口味做某事時常用） 色々 各式各樣、很多 直近 最近、近期 なんと 竟然（發表好消息常用） 作詞 作詞 オリ曲 原創曲（オリジナル曲縮略） 動詞～たい ＋ こと 想做的事情"
+    },
+    {
+      "id": "kanade-holiday-nothing",
+      "title": "奏寶放假卻破病狂滑手機：「把奏的假期還來喔！請聽我講這個什麼都沒做的故事！」",
+      "subtitle": "音乃瀬奏回歸雜談時看到觀眾說「一放假就感冒是上班族通病」，立刻崩潰大喊「把奏的假期還來！」，接著搞笑分享自己假期一半都在呆呆盯著手機、真的什麼都沒做的養病日常。",
+      "member_id": "kanade",
+      "member_name": "音乃瀬奏",
+      "member_nickname": "奏",
+      "member_accent": "#e6a817",
+      "level": "basic",
+      "level_label": "基礎日常",
+      "week": 5,
+      "textbook_units": [
+        "unit-8",
+        "unit-9"
+      ],
+      "duration_sec": 56,
+      "vocab_count": 16,
+      "grammar_count": 6,
+      "has_karaoke": true,
+      "learning_outcome": "學會「何も～ない（全面否定）」與「～て／～てよ／～てほしい（請求與撒嬌抗議）」＋ 16 個休假／身體狀況單字",
+      "video_id": "mqnxE_TK-GM",
+      "video_title": "【 雑談 】I am back【音乃瀬奏】#ReGLOSS",
+      "clip_start": 239,
+      "clip_end": 295,
+      "thumbnail": "https://i.ytimg.com/vi/mqnxE_TK-GM/hqdefault.jpg",
+      "situations": [
+        "daily-chat"
+      ],
+      "topics": [
+        "nothing-negative",
+        "casual-request"
+      ],
+      "key_points": [
+        "風邪をひく",
+        "休み返してよ",
+        "何もしてない",
+        "～てほしい",
+        "しょんぼりしちゃう"
+      ],
+      "search_text": "奏寶放假卻破病狂滑手機：「把奏的假期還來喔！請聽我講這個什麼都沒做的故事！」 音乃瀬奏回歸雜談時看到觀眾說「一放假就感冒是上班族通病」，立刻崩潰大喊「把奏的假期還來！」，接著搞笑分享自己假期一半都在呆呆盯著手機、真的什麼都沒做的養病日常。 音乃瀬奏 奏 基礎日常 學會「何も～ない（全面否定）」與「～て／～てよ／～てほしい（請求與撒嬌抗議）」＋ 16 個休假／身體狀況單字 「休みになると風邪をひくのは仕事人あるある。」 （讀留言）「一放假就會感冒，是上班族的通病。」 休み 休假、休息 風邪をひく 感冒 あるある 超常發生的共鳴事、通病 名詞 ＋ になると 一到…的時候就… え、そうなの？やめて。奏の休み返してよ！ 欸，真的嗎？不要這樣啦，把奏的假期還來喔！ やめる 停止、放棄（やめて＝不要這樣） 返す 歸還、還給… そうなの？ 是那樣嗎？真的嗎？ 動詞て形 ＋ よ 請…啦！給我…喔！ 許せない。でもマジで何もしてなくて、何もしてないっていう話を聞いてほしい。 不可原諒！不過我真的什麼都沒做，好希望大家聽我說這個什麼都沒做的故事。 許す 原諒（許せない＝不可原諒） マジで 認真地、真的（口語高頻） 話 話題、故事、說話內容 聞く 聽、傾聽 何も ＋ 否定（～ない） 什麼都沒… 動詞て形 ＋ ほしい 希望（別人）幫我做… 奏の休みの半分ぐらいは、スマホをただただ眺めていた。 奏的假期大概有一半，都只是呆呆地盯著手機看而已。 半分 一半 ただただ 單純只是、一味地 眺める 凝視、呆呆望著 數量詞 ＋ ぐらい 大約…左右 その時になんか仕事入ってたら、しょんぼりしちゃうからね。 要是那時候剛好排了工作，一定會超沮喪的嘛。 仕事が入る 排進工作、接到工作 しょんぼり 垂頭喪氣、沮喪消沉 お熱が出る 發燒（加「お」語氣較可愛柔和） 動詞て形去て ＋ ちゃう（＝てしまう） 不小心就…、忍不住會…"
+    },
+    {
+      "id": "korone-how-to-remove",
+      "title": "狗勾配件全黏在身上拔不下來大恐慌：「等等！這到底要怎麼拆掉啦？救命啊！」",
+      "subtitle": "戌神ころね在平安夜倒數直播操作 Live2D 配件時，不小心把配件全掛到身上卻找不到開關關掉，一邊急喊「這要怎麼拔下來才好？我不知道拆法啊！」一邊把畫面越弄越暗還換了場景，慌張反應笑翻全場。",
+      "member_id": "korone",
+      "member_name": "戌神ころね",
+      "member_nickname": "狗勾",
+      "member_accent": "#d4883a",
+      "level": "basic",
+      "level_label": "基礎日常",
+      "week": 5,
+      "textbook_units": [
+        "unit-9",
+        "unit-10"
+      ],
+      "duration_sec": 62,
+      "vocab_count": 12,
+      "grammar_count": 4,
+      "has_karaoke": true,
+      "learning_outcome": "一次學會詢問方法與求救的黃金句型：「どうやって～ばいいの？」「～方がわかんない」「暗くなっちゃった」「助けて！」",
+      "video_id": "BLsDF7j_AxU",
+      "video_title": "クリスマスイブ🎄カウントダウン！？！？",
+      "clip_start": 1139,
+      "clip_end": 1201,
+      "thumbnail": "https://i.ytimg.com/vi/BLsDF7j_AxU/hqdefault.jpg",
+      "situations": [
+        "stream-opening"
+      ],
+      "topics": [
+        "wait-a-moment",
+        "state-change"
+      ],
+      "key_points": [
+        "どうやって外せばいいの",
+        "外し方がわかんない",
+        "暗くなっちゃった",
+        "助けて",
+        "どうしたらいいの"
+      ],
+      "search_text": "狗勾配件全黏在身上拔不下來大恐慌：「等等！這到底要怎麼拆掉啦？救命啊！」 戌神ころね在平安夜倒數直播操作 Live2D 配件時，不小心把配件全掛到身上卻找不到開關關掉，一邊急喊「這要怎麼拔下來才好？我不知道拆法啊！」一邊把畫面越弄越暗還換了場景，慌張反應笑翻全場。 戌神ころね 狗勾 基礎日常 一次學會詢問方法與求救的黃金句型：「どうやって～ばいいの？」「～方がわかんない」「暗くなっちゃった」「助けて！」 待って。これどうやって外せばいいの？ 等等，這個到底要怎麼拔下來才好啊？ これ 這個 どうやって 如何、用什麼方式 外す 拆下、取下、拔掉 どうやって ＋ 動詞ば形 ＋ いいの？ 要怎麼做才好呢？ ちょっと待って、みんな。これ外し方がわかんないよ。 等一下，大家。我不知道這個的拆法啊。 外し方 拆法、取下來的方法 わかんない 不知道、不懂（わからない 的口語音便） ～方 …的方法、…的方式 動詞ます形去ます ＋ 方（かた） …的方法 どこ？なんか暗くなっちゃったし。助けて。 開關在哪裡？而且畫面還不小心變暗了。救命啊。 どこ 哪裡 暗い 暗的（反義詞：明るい） 助ける 幫助、拯救（助けて＝救命／幫幫我） い形容詞去い ＋ くなっちゃった 不小心變得…了 なんか場所変わっちゃった。これどうしたらいいの？どうやって外すの、これ？ 連場景位置都變掉了。這該怎麼辦才好啊？到底要怎麼拿掉這個？ 場所 場所、位置、場景 変わる 改變、變動 何これ 這是什麼啦？（驚訝吐槽） どうしたらいいの？（／どうすればいいの？） 該怎麼辦才好呢？"
+    },
+    {
+      "id": "lui-volume-request",
+      "title": "61 播演唱會回顧前貼心預警：「聲音可能會很大喔！大家先把音量調小一點！」",
+      "subtitle": "鷹嶺ルイ在 1st LIVE 回顧直播準備播放開場影片時，擔心影片音量爆音，先溫柔請觀眾「等我一下喔」，接著貼心提醒「聲音可能會很大，大家先把音量調小一點著喔！」。",
+      "member_id": "lui",
+      "member_name": "鷹嶺ルイ",
+      "member_nickname": "61",
+      "member_accent": "#9c4d68",
+      "level": "basic",
+      "level_label": "基礎日常",
+      "week": 5,
+      "textbook_units": [
+        "unit-9",
+        "unit-14",
+        "unit-15"
+      ],
+      "duration_sec": 62,
+      "vocab_count": 13,
+      "grammar_count": 5,
+      "has_karaoke": true,
+      "learning_outcome": "聽懂直播看片最常出現的音量提醒：「ちょっと待ってね」「音がやばいかもしれん」「ちょっとちっちゃくしてて」",
+      "video_id": "GxrplB1U1No",
+      "video_title": "【 ソロライブ新衣装お披露目！ 】1st LIVE振り返り！みんな本当にありがとう🌹【鷹嶺ルイ/ホロライブ】#鷹嶺ルイの反逆",
+      "clip_start": 340,
+      "clip_end": 402,
+      "thumbnail": "https://i.ytimg.com/vi/GxrplB1U1No/hqdefault.jpg",
+      "situations": [
+        "stream-opening"
+      ],
+      "topics": [
+        "wait-a-moment",
+        "maybe-conjecture"
+      ],
+      "key_points": [
+        "ちょっと待ってね",
+        "軽量版で行く",
+        "音がやばいかもしれん",
+        "ちっちゃくしてて",
+        "使われてて"
+      ],
+      "search_text": "61 播演唱會回顧前貼心預警：「聲音可能會很大喔！大家先把音量調小一點！」 鷹嶺ルイ在 1st LIVE 回顧直播準備播放開場影片時，擔心影片音量爆音，先溫柔請觀眾「等我一下喔」，接著貼心提醒「聲音可能會很大，大家先把音量調小一點著喔！」。 鷹嶺ルイ 61 基礎日常 聽懂直播看片最常出現的音量提醒：「ちょっと待ってね」「音がやばいかもしれん」「ちょっとちっちゃくしてて」 ちょっと待ってね。よいしょ。 等我一下喔。嘿咻。 ちょっと 稍微、一下 待つ 等待 よいしょ 嘿咻（起身、搬東西或切換畫面時常用） ちょっと ＋ 動詞て形 ＋ ね 稍微幫我…一下喔 軽量版で行くか。ちょ、音がやばいかもしれんけど。 用輕量版來播好了。等等，聲音可能會很大聲就是了。 軽量版 輕量版（檔案較小、不易卡頓的版本） 音 聲音、音量 やばい 糟糕、不妙（此處指音量大到爆音） 普通形 ＋ かもしれん（＝かもしれない） 說不定…、有可能… ちょ、音やばかったらごめん。ちょっとちっちゃくしてて、みんな。 如果聲音太大聲先說聲抱歉喔，大家先把音量調小一點。 ごめん 抱歉、對不起（ごめんなさい 的口語） ちっちゃい 小小的（小さい 的可愛口語音便） みんな 大家 い形容詞去い ＋ かったら 如果…的話 い形容詞去い ＋ くしてて（＝くしていて） 請先把它弄成…的狀態並維持著 分かるかな？前の私のオープニングが使われてて、ホロックスで「サーバーをジャックしました」って出て、 大家看得出來嗎？這裡沿用了我之前的開場動畫，上面出現 holoX「已經劫持了伺服器」的字樣， 分かる 明白、看得出來 オープニング 開場動畫、片頭（OP） 使う 使用（使われる＝被使用） ジャックする 劫持、佔領（hijack 的日式縮略） 「句子」＋ って出る 畫面上顯示出「…」"
+    },
+    {
+      "id": "miko-drawing-song",
+      "title": "咪口畫畫歌大合戰突然開竅：「啊等一下！越來越像那個了！這次連畢卡索都贏得了！」",
+      "subtitle": "さくらみこ在《畫畫歌大合戰》跟著歌詞一筆一筆畫出鬍子與黑芝麻眼睛，從一開始喊「看不懂啦」，到突然靈光一閃大喊「越來越像那個了！超接近的！這次感覺連畢卡索都贏得了！」。",
+      "member_id": "miko",
+      "member_name": "さくらみこ",
+      "member_nickname": "咪口",
+      "member_accent": "#ff6b8b",
+      "level": "basic",
+      "level_label": "基礎日常",
+      "week": 6,
+      "textbook_units": [
+        "unit-10"
+      ],
+      "duration_sec": 58,
+      "vocab_count": 14,
+      "grammar_count": 4,
+      "has_karaoke": true,
+      "learning_outcome": "學會 Unit 10 漸進變化句型「～になってきた（漸漸變成…了）」與靈光一閃「分かったかも」「～気がする」",
+      "video_id": "7YMz-3W2HVs",
+      "video_title": "【えかきうた大合戦】絵心あるおれたちの戦い【#みっころねねち】",
+      "clip_start": 1996,
+      "clip_end": 2054,
+      "thumbnail": "https://i.ytimg.com/vi/7YMz-3W2HVs/hqdefault.jpg",
+      "situations": [
+        "daily-chat"
+      ],
+      "topics": [
+        "state-change"
+      ],
+      "key_points": [
+        "～になってきた",
+        "分かったかも",
+        "これ近いぞ",
+        "いけてる",
+        "～気がする"
+      ],
+      "search_text": "咪口畫畫歌大合戰突然開竅：「啊等一下！越來越像那個了！這次連畢卡索都贏得了！」 さくらみこ在《畫畫歌大合戰》跟著歌詞一筆一筆畫出鬍子與黑芝麻眼睛，從一開始喊「看不懂啦」，到突然靈光一閃大喊「越來越像那個了！超接近的！這次感覺連畢卡索都贏得了！」。 さくらみこ 咪口 基礎日常 學會 Unit 10 漸進變化句型「～になってきた（漸漸變成…了）」與靈光一閃「分かったかも」「～気がする」 あ、ちょっと待って。これ、あれになってきた！ 啊，等一下！這個好像越來越像「那個」了！ あれ 那個（常拿來代稱心裡想到但沒直接講出來的東西） なる 變成、成為 黒ごま 黑芝麻 添える 附上、點綴在旁 名詞／な形容詞 ＋ になってきた 漸漸變得…起來了 最後にふと笑めば、もう終わり。え、なんか分かったかも！ 最後再微微一笑，居然就結束了！欸，我好像猜到是什麼了！ 最後 最後 ふと 不經意地、輕輕地、突然 終わり 結束、完成 動詞た形 ＋ かも（＝かもしれない） 我好像已經…了！ これ近い、これ近いぞ、これ！いけてる、いけてる！ 這樣畫超接近的！超接近的啦這個！很有戲、很有戲！ 絶対 絕對、一定 近い 近的、接近正解的 いけてる 很行、很不錯、有戲 全然 完全（接否定：全然わかんない＝完全不懂） いけてる（＝行けている） 行得通、表現很棒、好看 これ今回ちょっとピカソにも勝ってる気がする。サンタ来る！ 這次我感覺連畢卡索都贏得了！聖誕老人要來囉！ 今回 這一次 勝つ 贏、獲勝（對象用助詞 に） 気がする 總覺得…、有…的感覺 普通形 ＋ 気がする 總覺得…、感覺好像…"
+    },
+    {
+      "id": "mio-8th-anniv-eve",
+      "title": "「うちだよ！」大神澪週年前夕突然想起要跟大家聊聊",
+      "subtitle": "大神ミオ以招牌自我介紹「うちうち、うちだよ！」開場，確認畫面恢復正常後，笑說自己原本還在煩惱今天要播什麼，突然想到「明天不就是 8 週年嗎？」，於是開了這場週年前夜雜談。",
+      "member_id": "mio",
+      "member_name": "大神ミオ",
+      "member_nickname": "狼媽",
+      "member_accent": "#d32f2f",
+      "level": "basic",
+      "level_label": "基礎日常",
+      "week": 5,
+      "textbook_units": [
+        "unit-1",
+        "unit-10",
+        "unit-14"
+      ],
+      "duration_sec": 62,
+      "vocab_count": 19,
+      "grammar_count": 6,
+      "has_karaoke": true,
+      "learning_outcome": "聽懂大神澪招牌開場「うちだよ」＋ 19 個開台與回顧單字＋「よかった・そういえば～じゃね？・～てみました」",
+      "video_id": "EPVQkOm-23c",
+      "video_title": "【雑談】明日で８周年？！みんなとまったりお話したい！【ホロライブ/大神ミオ】",
+      "clip_start": 153,
+      "clip_end": 215,
+      "thumbnail": "https://i.ytimg.com/vi/EPVQkOm-23c/hqdefault.jpg",
+      "situations": [
+        "stream-opening",
+        "daily-chat"
+      ],
+      "topics": [
+        "try-doing",
+        "remember-topic"
+      ],
+      "key_points": [
+        "うちだよ",
+        "よかった",
+        "そういえば",
+        "取ってみました"
+      ],
+      "search_text": "「うちだよ！」大神澪週年前夕突然想起要跟大家聊聊 大神ミオ以招牌自我介紹「うちうち、うちだよ！」開場，確認畫面恢復正常後，笑說自己原本還在煩惱今天要播什麼，突然想到「明天不就是 8 週年嗎？」，於是開了這場週年前夜雜談。 大神ミオ 狼媽 基礎日常 聽懂大神澪招牌開場「うちだよ」＋ 19 個開台與回顧單字＋「よかった・そういえば～じゃね？・～てみました」 うちうち、うちだよ！大神ミオだよ！ホロライブゲーマーズの大神ミオです。こんばんみぉーん！なんかおかしかった。 是我、是我喔！我是大神澪喔！Hololive GAMERS 的大神澪。こんばんみぉーん！剛才好像有點怪怪的。 うち 我（親近口語第一人稱） なんか 總覺得、好像（なんだか 的口語） おかしい 奇怪的、不對勁的（過去形：おかしかった） ～だよ vs ～です 口語自我介紹 vs 禮貌自我介紹 はい、メンバーシップありがとうございます。今は大丈夫？あ、よかったよかった。 好的，謝謝加入會員。現在沒問題了嗎？啊，太好了太好了。 メンバーシップ 頻道會員（membership） 今 現在 大丈夫 沒問題、不要緊 よかった 太好了（原形：いい） いい → よかった 太好了！ 今日はですね、何やろうかな配信って思って悩んでたんだけど、あれ、そういえば明日周年記念じゃね？って思いまして。 今天呢，我原本一直在煩惱「直播要做什麼好呢」，結果突然想到「咦，對了，明天不就是週年紀念嗎？」。 悩む 煩惱、猶豫（悩んでた＝一直在煩惱） そういえば 對了、說起來 明日 明天 周年 週年 記念 紀念 そういえば 對了、說起來 「～じゃね？」って思う 心想「不就是…嗎？」 で、周年記念の前にね、やっぱりみんなと「8年間短かったよな」みたいな話とかね、やっぱしたいなと思って、 然後在週年紀念之前呢，果然還是想跟大家聊一下「8 年好短喔」之類的話題， 前 前面、…之前 やっぱり 果然、還是（口語常縮成 やっぱ） 短い 短的（過去形：短かった） 話 話題、聊天內容 「～」みたいな ＋ 名詞 像「…」之類的… 雑談枠を取ってみました。 就試著開了一場雜談回。 雑談 雜談、閒聊 枠 直播台、節目時段（直播圈高頻詞） 取る 拿、取（枠を取る＝開直播待機室） 動詞て形 ＋ みました 試著做了…"
+    },
+    {
+      "id": "mio-qr-ticketless",
+      "title": "狼媽談現代出門超方便：「新幹線車票都變 QR Code 或無紙化了，就算忘帶東西也船到橋頭自然直！」",
+      "subtitle": "大神ミオ在晨間雜談聊到現代出門旅遊，感嘆現在連新幹線車票都常是 QR Code 或無紙化網路預約，只要有帶手機就超方便，並笑著力推「就算忘了帶東西也總會有辦法」的樂觀學說。",
+      "member_id": "mio",
+      "member_name": "大神ミオ",
+      "member_nickname": "狼媽",
+      "member_accent": "#d32f2f",
+      "level": "basic",
+      "level_label": "基礎日常",
+      "week": 6,
+      "textbook_units": [
+        "unit-11"
+      ],
+      "duration_sec": 57,
+      "vocab_count": 15,
+      "grammar_count": 5,
+      "has_karaoke": true,
+      "learning_outcome": "完美掌握 Unit 11 核心句型「～たり～たりする（列舉例子）」＋旅遊搭車與隨身物品 17 個實用單字",
+      "video_id": "yw2BUGe3_0Q",
+      "video_title": "【#朝ミオ 】月曜日だよ～～！おはみぉーん！",
+      "clip_start": 1403,
+      "clip_end": 1460,
+      "thumbnail": "https://i.ytimg.com/vi/yw2BUGe3_0Q/hqdefault.jpg",
+      "situations": [
+        "travel-food"
+      ],
+      "topics": [
+        "tari-tari-examples"
+      ],
+      "key_points": [
+        "～だったりとか",
+        "チケットレス",
+        "予約したり",
+        "スマホがあれば",
+        "どうにでもなる"
+      ],
+      "search_text": "狼媽談現代出門超方便：「新幹線車票都變 QR Code 或無紙化了，就算忘帶東西也船到橋頭自然直！」 大神ミオ在晨間雜談聊到現代出門旅遊，感嘆現在連新幹線車票都常是 QR Code 或無紙化網路預約，只要有帶手機就超方便，並笑著力推「就算忘了帶東西也總會有辦法」的樂觀學說。 大神ミオ 狼媽 基礎日常 完美掌握 Unit 11 核心句型「～たり～たりする（列舉例子）」＋旅遊搭車與隨身物品 17 個實用單字 新幹線のチケットとかもさ、最近って結構QRコードだったりとか、なんかもうチケットレスになってたりとかするやん。 像新幹線的車票也是啦，最近不是都蠻常用 QR Code 之類的，或是已經變成無紙化車票了嗎。 新幹線 新幹線（日本高速鐵路） チケット 票券、車票、門票 結構 相當、還蠻…的 チケットレス 無紙化車票、免實體票（ticketless） 名詞だったり ～ 動詞てたり ＋ する 有時是…、有時又已經…之類的 ～やん …不是嗎、…對吧 インターネットで予約したりとかしちゃうからさ、スマホがあれば意外と……いや、便利だよね、本当に。 因為都會直接在網路上預約之類的嘛，只要有手機，意外地……哎呀，真的很方便呢。 予約する 預約、訂位、訂票 スマホ 智慧型手機（スマートフォン 縮略） 意外と 意外地、出乎意料地 便利 方便的、便利的 名詞 ＋ があれば 只要有…的話 というわけで、うちは「意外とどうにかなる説」を推したいと思います。 所以呢，我想力推「其實意外地船到橋頭自然直」這個說法。 というわけで 因此、所以呢（總結前面話題用） どうにかなる 總會有辦法的、船到橋頭自然直 ～説 …說、…假說（日本綜藝與聊天超愛用的梗） 推す 推薦、力推、支持（推し 的動詞） 動詞ます形去ます ＋ たいと思います 我想要…（鄭重表達意願） うーん。どうにでもなる。忘れ物をしても、どうにでもなる。 嗯，總會有辦法的。就算忘了帶東西，也總會有辦法的。 忘れ物 忘記帶的東西、遺失物 どうにでもなる 無論如何都總有辦法解決 本当に 真的、實在 動詞て形 ＋ も 就算…也…、即使…也…"
+    },
+    {
+      "id": "mio-secret-visit",
+      "title": "戴帽子墨鏡口罩反而超可疑！狼媽想微服出巡看展「どうせなら見に行きたいじゃん」",
+      "subtitle": "大神ミオ聊到好想去活動現場逛逛，雖然不靠近 hololive 攤位應該沒事，但「既然去了就想去看嘛！」她幻想自己一句話都不說、全副武裝戴上帽子、墨鏡和口罩潛入，隨即吐槽「這樣反而更可疑吧！」，還嘴硬笑說就算被罵也不能限制她的私人行動。",
+      "member_id": "mio",
+      "member_name": "大神ミオ",
+      "member_nickname": "狼媽",
+      "member_accent": "#d32f2f",
+      "level": "basic",
+      "level_label": "基礎日常",
+      "week": 4,
+      "textbook_units": [
+        "unit-7",
+        "unit-12"
+      ],
+      "duration_sec": 58,
+      "vocab_count": 16,
+      "grammar_count": 6,
+      "has_karaoke": true,
+      "learning_outcome": "學會移動目的願望「見に行きたい」、穿戴三動詞「帽子かぶって・サングラスして・マスクつけて」與「～すぎる」",
+      "video_id": "yw2BUGe3_0Q",
+      "video_title": "【#朝ミオ 】月曜日だよ～～！おはみぉーん！",
+      "clip_start": 1833,
+      "clip_end": 1891,
+      "thumbnail": "https://i.ytimg.com/vi/yw2BUGe3_0Q/hqdefault.jpg",
+      "situations": [
+        "travel-food"
+      ],
+      "topics": [
+        "want-to-do",
+        "because-reason"
+      ],
+      "key_points": [
+        "見に行きたい",
+        "帽子かぶって",
+        "サングラスして",
+        "マスクつけて",
+        "怪しすぎる",
+        "バレたら怒られる"
+      ],
+      "search_text": "戴帽子墨鏡口罩反而超可疑！狼媽想微服出巡看展「どうせなら見に行きたいじゃん」 大神ミオ聊到好想去活動現場逛逛，雖然不靠近 hololive 攤位應該沒事，但「既然去了就想去看嘛！」她幻想自己一句話都不說、全副武裝戴上帽子、墨鏡和口罩潛入，隨即吐槽「這樣反而更可疑吧！」，還嘴硬笑說就算被罵也不能限制她的私人行動。 大神ミオ 狼媽 基礎日常 學會移動目的願望「見に行きたい」、穿戴三動詞「帽子かぶって・サングラスして・マスクつけて」與「～すぎる」 別にホロライブのブースに近づかなければ大丈夫なんだろうけど、どうせなら見に行きたいじゃん。 雖然只要不靠近 hololive 的攤位應該就沒問題吧，但既然都去了，還是會想去看嘛。 ブース 攤位、展區（活動展場必備詞） 近づく 靠近、接近（對象助詞用 に） どうせなら 既然都要…的話、乾脆… 見に行く 去看（想去看：見に行きたい） 動詞ます形（去ます）＋ に行きたい 想去（做某事） 一言も何も喋らずに、帽子かぶってサングラスしてマスクつけてればいけるかな？ 如果一句話都不說，戴著帽子、戴著墨鏡、再戴上口罩的話行得通嗎？ 喋る 說話、聊天 帽子をかぶる 戴帽子（套在頭頂上的用 かぶる） サングラスをする 戴墨鏡（飾品、手錶、眼鏡常用 する 或 かける） マスクをつける 戴口罩（貼附在臉或身上的用 つける 或 する） 動詞て形1、動詞て形2、動詞て形3 做 A、做 B、再做 C（動作串聯） 動詞ないで ／ ～ずに 在不做…的情況下 余計怪しくね？怪しすぎるか。一言も発さずに。 這樣反而更可疑對吧？太可疑了嗎？連一句話都不發出來。 余計 更加、反而更…（常接反效果） 怪しい 可疑的、形跡詭異的 一言 一句話（一言も＋否定＝半句話也不…） いける 行得通、沒問題（見 s2） い形容詞（去い）＋ すぎる 太…了（程度超過頭） バレたらさ、怒られるけどさ。絶対怒られます、はい。でもさ、行動は縛れないから！ 要是被發現的話啊，雖然會被罵啦。絕對會被罵的，對。可是啊，又不能限制我的行動嘛！ バレる 曝光、穿幫、被發現 怒られる 被罵（怒る 的被動形） 行動 行動 プライベート 私人生活、私下行程（見 s6） 動詞たら、～（バレたら怒られる） 要是…的話，就會… 普通形 ＋ から！（句尾強調理由） 因為…嘛！"
     },
     {
       "id": "pekora-shibuya-ramen",
@@ -675,11 +1915,17 @@
       "member_accent": "#5a9bd4",
       "level": "basic",
       "level_label": "基礎日常",
+      "week": 4,
+      "textbook_units": [
+        "unit-3",
+        "unit-7",
+        "unit-10"
+      ],
       "duration_sec": 44,
-      "vocab_count": 14,
-      "grammar_count": 4,
+      "vocab_count": 16,
+      "grammar_count": 5,
       "has_karaoke": true,
-      "learning_outcome": "超實用日本旅遊日文！學 14 個逛街吃飯單字（渋谷、地下、上、人多い、グッズ、疲れてきた）",
+      "learning_outcome": "超實用日本旅遊日文！學 16 個逛街吃飯單字（渋谷、池袋、地下、上、人多い、グッズ、疲れてきた）",
       "video_id": "Jgmf6pQhv1c",
       "video_title": "緊急雑談【ホロライブ/兎田ぺこら】",
       "clip_start": 1809,
@@ -698,7 +1944,90 @@
         "人多かった",
         "疲れてきた"
       ],
-      "search_text": "兔子帶媽媽去澀谷 PARCO 吃拉麵逛任天堂，人多到媽媽喊累！ 兎田ぺこら分享和佩可媽去澀谷 PARCO 地下吃拉麵、樓上逛任天堂與卡普空周邊店，結果人潮多到超誇張，連媽媽都說「人太多累起來了」。 兎田ぺこら 兔子 基礎日常 超實用日本旅遊日文！學 14 個逛街吃飯單字（渋谷、地下、上、人多い、グッズ、疲れてきた） マミー何食べた？あ、マミーこれだよ。何も増してない状態のミニラーメン。 媽咪吃了什麼？啊，媽咪吃的是這個喔，什麼都沒加量的小碗拉麵。 食べる 吃（過去形：食べた） 何も～ない 什麼都不… 増す 增加、加量（二郎系拉麵常用「野菜マシ」） 何も ＋ 否定形 什麼都沒… パルコの地下のところのラーメンなんだけど、上が任天堂とかカプコンとかいろんなゲーム会社さんのグッズがあったのよ。 那是在 PARCO 地下樓層的拉麵，樓上有任天堂、卡普空等各種遊戲公司的周邊商店喔。 渋谷 澀谷 地下 地下室、地下樓層 上 上面、樓上 いろんな 各種的（いろいろな 的口語） グッズ 周邊商品（goods） A とか B とか A 啦 B 啦之類的 めちゃんこ人多かったね。マミーも「人多くて疲れてきたね」って言ってたもん。 人真的超級無敵多。連媽咪都說「人太多，開始覺得累了呢」。 多い 多的（過去：多かった） 疲れる 累、疲倦 動詞て形 ＋ きた 漸漸開始…起來了 「～」って言ってた （某人）說了「…」"
+      "search_text": "兔子帶媽媽去澀谷 PARCO 吃拉麵逛任天堂，人多到媽媽喊累！ 兎田ぺこら分享和佩可媽去澀谷 PARCO 地下吃拉麵、樓上逛任天堂與卡普空周邊店，結果人潮多到超誇張，連媽媽都說「人太多累起來了」。 兎田ぺこら 兔子 基礎日常 超實用日本旅遊日文！學 16 個逛街吃飯單字（渋谷、池袋、地下、上、人多い、グッズ、疲れてきた） マミー何食べた？あ、マミーこれだよ。何も増してない状態のミニラーメン。 媽咪吃了什麼？啊，媽咪吃的是這個喔，什麼都沒加量的小碗拉麵。 食べる 吃（過去形：食べた） 増す 增加、加量（二郎系拉麵常用「野菜マシ」） 状態 狀態、樣子 ミニラーメン 小碗拉麵（ミニ＝mini 小份） 何も ＋ 否定形 什麼都沒… これ池袋ですか？うん、これ渋谷かな？渋谷のパルコ。人多かったね。 （讀留言）這是池袋嗎？嗯，這是澀谷吧？澀谷的 PARCO，人真的好多喔。 池袋 池袋（東京動漫與百貨聖地） 渋谷 澀谷（東京逛街聖地） 人 人、人潮 多い 多的（過去形：多かった） 名詞 ＋ かな？ 應該是…吧？／是…嗎？ パルコの地下のところのラーメンなんだけど、上が任天堂とかカプコンとかいろんなゲーム会社さんのグッズがあったのよ。 那是在 PARCO 地下樓層的拉麵，樓上有任天堂、卡普空等各種遊戲公司的周邊商店喔。 地下 地下室、地下街樓層 上 上面、樓上 いろんな 各種的（いろいろな 的口語） ゲーム会社 遊戲公司 グッズ 周邊商品（goods） A とか B とか A 啦 B 啦之類的 めちゃんこ人多かったね。マミーも「人多くて疲れてきたね」って言ってたもん。 人真的超級無敵多。連媽咪都說「人太多，開始覺得累了呢」。 めちゃんこ 超級、非常（兔子愛用的可愛強調詞） 疲れる 累、疲倦 言う 說、講（言ってた＝那樣說了） 動詞て形 ＋ きた 漸漸開始…起來了 「～」って言ってた （某人）說了「…」"
+    },
+    {
+      "id": "roboco-cheat-day",
+      "title": "昨天今天連兩天變放縱日！蘿蔔子偷吃甜甜圈後悔喊「絶対食べたくない！」",
+      "subtitle": "ロボ子さん半夜精神太好開始肚子餓，但因為今天已經破戒吃了甜甜圈，讓昨天和今天不小心連兩天變成放縱日（Cheat Day），只好狂喊「絕對不想再吃了！好想忘記飢餓！」，最後決定跟觀眾一起跳《拜託了肌肉》宅家健身消耗熱量。",
+      "member_id": "roboco",
+      "member_name": "ロボ子さん",
+      "member_nickname": "蘿蔔",
+      "member_accent": "#d96b83",
+      "level": "basic",
+      "level_label": "基礎日常",
+      "week": 4,
+      "textbook_units": [
+        "unit-6",
+        "unit-7"
+      ],
+      "duration_sec": 59,
+      "vocab_count": 15,
+      "grammar_count": 6,
+      "has_karaoke": true,
+      "learning_outcome": "熟練願望正反面「忘れたい／絶対食べたくない」、過去時間「昨日・今日～だった」與後悔「食べちゃった」",
+      "video_id": "CYIuQDlO7_c",
+      "video_title": "【ゲリラ】眠くなるまでうた雑談うう筋トレ酸素運動ちよ【ホロライブ/ ロボ子さん】",
+      "clip_start": 1896,
+      "clip_end": 1955,
+      "thumbnail": "https://i.ytimg.com/vi/CYIuQDlO7_c/hqdefault.jpg",
+      "situations": [
+        "daily-chat"
+      ],
+      "topics": [
+        "want-to-do",
+        "because-reason"
+      ],
+      "key_points": [
+        "絶対食べたくない",
+        "食べちゃった",
+        "忘れたい",
+        "昨日今日",
+        "する気なかったのに",
+        "宅トレやりますか"
+      ],
+      "search_text": "昨天今天連兩天變放縱日！蘿蔔子偷吃甜甜圈後悔喊「絶対食べたくない！」 ロボ子さん半夜精神太好開始肚子餓，但因為今天已經破戒吃了甜甜圈，讓昨天和今天不小心連兩天變成放縱日（Cheat Day），只好狂喊「絕對不想再吃了！好想忘記飢餓！」，最後決定跟觀眾一起跳《拜託了肌肉》宅家健身消耗熱量。 ロボ子さん 蘿蔔 基礎日常 熟練願望正反面「忘れたい／絶対食べたくない」、過去時間「昨日・今日～だった」與後悔「食べちゃった」 絶対食べたくない。今日ドーナツも食べちゃったから、もう絶対食べたくないの。忘れたい。 我絕對不想吃東西。今天連甜甜圈都已經吃掉了，所以絕對不想再吃東西了。好想忘記飢餓。 食べる 吃（想吃：食べたい／不想吃：食べたくない） ドーナツ 甜甜圈 もう 已經；再也（接否定表示「不再…」） 忘れる 忘記（想忘記：忘れたい） 動詞ます形（去ます）＋ たい ／ たくない 想做… ／ 不想做… 動詞ちゃった（～てしまった） 不小心…掉了（後悔／完畢） 何歌えばお腹空かなくなると思う？ 大家覺得唱什麼歌比較不會肚子餓？ お腹が空く 肚子餓 何がいい？ 什麼比較好呢？（見 s4，點歌或問意見超常用） ～なくなる 變得不…了 普通形 ＋ と思う？ 你覺得…嗎？／你覺得哪個好？ だって昨日今日チートデーだったから。僕、今日チートデーする気なかったのに食べちゃったから。 因為昨天跟今天都變放縱日了嘛。我今天本來沒打算放縱的，結果還是吃掉了嘛。 だって 因為…嘛（口語解釋理由時常用） チートデー 放縱日、欺騙餐日（Cheat Day） 僕 我（一般為男性自稱，也是ロボ子さん與猫又おかゆ的招牌自稱） ～する気がない 沒打算做…、無意做… 名詞 ＋ だった（でした 的普通形） （過去）是… 普通形 ＋ のに 明明…卻… 『お願いマッスル』？懐かしい、やばい！宅トレやりますか？ 《拜託了肌肉》？好懷念，糟了！要來做宅家健身嗎？ お願い 拜託、請求 懐かしい 令人懷念的 宅トレ 居家健身、在家運動（自宅トレーニング） やる 做、執行（ます形：やります） 動詞ます形 ＋ か？（輕鬆邀約） 那我們來…嗎？／要來做…嗎？"
+    },
+    {
+      "id": "roboco-healthy-leaf",
+      "title": "餐廳沙拉裡「自己絕對不會買的苦葉子」！蘿蔔子聽完功效秒選香蕉",
+      "subtitle": "ロボ子さん在吃飯雜談時好奇沙拉裡那種「不是高麗菜也不是美生菜、看起來很養生的人吃一堆、自己絕對不會買的苦苦葉子」到底是什麼。聽聊天室說那是青汁原料羽衣甘藍、能補鉀消水腫後，她豪邁宣布：「那我吃香蕉就好啦！」",
+      "member_id": "roboco",
+      "member_name": "ロボ子さん",
+      "member_nickname": "蘿蔔",
+      "member_accent": "#d96b83",
+      "level": "basic",
+      "level_label": "基礎日常",
+      "week": 3,
+      "textbook_units": [
+        "unit-5",
+        "unit-6"
+      ],
+      "duration_sec": 65,
+      "vocab_count": 18,
+      "grammar_count": 6,
+      "has_karaoke": true,
+      "learning_outcome": "學會排除法「～じゃなくて」、味覺形容詞「苦い」、日常動詞否定「買わない・飲まない」與妥協神句「～でいいや」",
+      "video_id": "dbary4r2nQs",
+      "video_title": "【MGMG EAT】作り置きでゲリラごはん！みおしゃBDの雑談も添えて～　【ホロライブ/ロボ子さん】",
+      "clip_start": 933,
+      "clip_end": 998,
+      "thumbnail": "https://i.ytimg.com/vi/dbary4r2nQs/hqdefault.jpg",
+      "situations": [
+        "travel-food"
+      ],
+      "topics": [
+        "because-reason"
+      ],
+      "key_points": [
+        "～っていうのかな",
+        "～じゃなくて",
+        "健康そうな",
+        "絶対買わない",
+        "苦い",
+        "バナナでいいや"
+      ],
+      "search_text": "餐廳沙拉裡「自己絕對不會買的苦葉子」！蘿蔔子聽完功效秒選香蕉 ロボ子さん在吃飯雜談時好奇沙拉裡那種「不是高麗菜也不是美生菜、看起來很養生的人吃一堆、自己絕對不會買的苦苦葉子」到底是什麼。聽聊天室說那是青汁原料羽衣甘藍、能補鉀消水腫後，她豪邁宣布：「那我吃香蕉就好啦！」 ロボ子さん 蘿蔔 基礎日常 學會排除法「～じゃなくて」、味覺形容詞「苦い」、日常動詞否定「買わない・飲まない」與妥協神句「～でいいや」 これなんだろう？これケールっていうのかな？ 這是什麼來著？這叫羽衣甘藍嗎？ なんだろう 是什麼呢？（好奇自言自語時超常用） ケール 羽衣甘藍（常見於養生沙拉與青汁） ～っていう 叫做…（～という 的口語） 名詞 ＋ っていうのかな？ 是叫做…嗎？ キャベツじゃなくて、レタスじゃなくて、パセリじゃなくて、なんか健康そうな人がいっぱい食べてる葉っぱ。 不是高麗菜，也不是美生菜，也不是巴西里，就是那種看起來很養生的人會吃一堆的葉子。 キャベツ 高麗菜 健康 健康、養生 いっぱい 很多、滿滿一堆 葉っぱ 葉子（口語常拿來戲稱生菜葉） 名詞A ＋ じゃなくて、B 不是 A，而是 B な形容詞 ＋ そうな ＋ 名詞 看起來很…的（名詞） 自分じゃ絶対買わない葉っぱ。お店とかだとなんか出てくる葉っぱ。 我自己絕對不會買的葉子，去外面餐廳偶爾會出現的那種葉子。 自分 自己 絶対 絕對（後接否定表示「絕對不…」） 買う 買（否定ない形：買わない，注意是 わ 不是 あ！） お店 店家、餐廳 動詞普通形（買わない／出てくる）＋ 名詞 …的（名詞） なんかちょっと苦いやつ。青汁飲まないからわかんない。これ青汁の素なの？だから苦いの？ 吃起來有點苦苦的那種。我沒喝過青汁所以不知道。這就是青汁的原料喔？難怪這麼苦！ 苦い 苦的（甜：甘い／辣：辛い／酸：酸っぱい） やつ 那個東西（口語萬用代稱，相當於「…的那種」） 青汁 青汁（日本常見的綠色蔬菜健康飲品） 素 原料、基底 だから ＋ 句子 ＋ の（？） 難怪會…喔！／所以才…嗎？ 「カリウムたっぷりでむくみに効くやつ。」え、バナナでいいや。 「富含鉀離子、可以消水腫的東西？」欸，那我吃香蕉就好啦！ たっぷり 滿滿地、含量豐富 効く 有效、見效（對象助詞用 に：～に効く） バナナ 香蕉 名詞 ＋ でいい（や） 用…就好了啦／選…就夠了"
     },
     {
       "id": "roboco-penguin-drawing",
@@ -710,11 +2039,17 @@
       "member_accent": "#d96b83",
       "level": "basic",
       "level_label": "基礎日常",
+      "week": 6,
+      "textbook_units": [
+        "unit-8",
+        "unit-10",
+        "unit-11"
+      ],
       "duration_sec": 40,
-      "vocab_count": 13,
-      "grammar_count": 4,
+      "vocab_count": 16,
+      "grammar_count": 6,
       "has_karaoke": true,
-      "learning_outcome": "學會 13 個講趣事單字（一番、絵が下手、全然、傑作、鳥、時間がかかる、やっと）＋「～にしか見えない」",
+      "learning_outcome": "學會 16 個講趣事單字（お絵かき、一番、絵が下手、全然、傑作、ただの鳥、時間がかかる、やっと、煽る）＋「～にしか見えない」",
       "video_id": "UnKaVCoOZDM",
       "video_title": "【 雑談】わちゃ学やら微熱やらホログラやらいろいろおつかれさまああ【ホロライブ/ ロボ子さん #ロボ子生放送】",
       "clip_start": 1525,
@@ -733,43 +2068,48 @@
         "時間がかかる",
         "やっと分かった"
       ],
-      "search_text": "蘿蔔子自爆畫畫大賽最遜：畫的企鵝被當成普通鳥，被大家笑到最後！ ロボ子さん回顧畫畫大賽彩排，承認自己是全場最不會畫畫的人；她心中的傑作「企鵝」看起來只像普通小鳥，花了超久大家才終於看懂。 ロボ子さん 蘿蔔 基礎日常 學會 13 個講趣事單字（一番、絵が下手、全然、傑作、鳥、時間がかかる、やっと）＋「～にしか見えない」 あのお絵かきバトルで、僕あの中で1番絵が下手だった。 在那個畫畫大賽裡，我是那群人裡面最不會畫畫的。 絵 畫、圖畫 下手 不擅長、拙劣（反義：上手 じょうず） 名詞 ＋ が下手（へた）／上手（じょうず） 不擅長…／擅長… なんか全然分かってもらえなくて、僕の中での1番の傑作はペンギンで。 完全沒有人看得懂，我心目中的第一名傑作是企鵝。 全然 完全（後接否定） 理解する 理解 傑作 傑作 全然 ＋ 否定 完全不…、一點都不… なんかペンギンがただの鳥にしか見えなくて、すっごい時間かかって、後半でやっと分かったんだけど。 企鵝看起來只像普通的鳥，花了超久時間，到後半才終於看懂。 鳥 鳥 時間がかかる 花時間 やっと 好不容易、終於 名詞 ＋ にしか見えない 看起來只像是…"
+      "search_text": "蘿蔔子自爆畫畫大賽最遜：畫的企鵝被當成普通鳥，被大家笑到最後！ ロボ子さん回顧畫畫大賽彩排，承認自己是全場最不會畫畫的人；她心中的傑作「企鵝」看起來只像普通小鳥，花了超久大家才終於看懂。 ロボ子さん 蘿蔔 基礎日常 學會 16 個講趣事單字（お絵かき、一番、絵が下手、全然、傑作、ただの鳥、時間がかかる、やっと、煽る）＋「～にしか見えない」 あのお絵かきバトルで、僕あの中で1番絵が下手だった。 在那個畫畫大賽裡，我是那群人裡面最不會畫畫的。 お絵かき 畫畫、塗鴉（バトル＝對決大賽） 一番 最、第一名 絵 畫、圖畫 下手 不擅長、拙劣（反義：上手 じょうず） 名詞 ＋ が下手（へた）／上手（じょうず） 不擅長…／擅長… なんか全然分かってもらえなくて、全然理解してもらえなくて。で、もう僕の中での1番の傑作はペンギンで。 完全沒有人看得懂，完全沒辦法被大家理解。然後，我心目中的第一名傑作是企鵝。 全然 完全（後接否定） 理解する 理解、看懂 傑作 傑作、得意之作 ペンギン 企鵝 全然 ＋ 否定 完全不…、一點都不… 動詞て形 ＋ もらえない 沒能得到別人幫自己… なんかペンギンがただの鳥にしか見えなくて、みんな理解してくんないからすっごい時間かかって、後半でやっと分かったんだけど。 企鵝看起來只像普通的鳥，大家都不懂所以花了超久時間，到後半才終於看懂。 ただの 普通的、單純只是… 鳥 鳥 時間がかかる 花時間 後半 後半段 やっと 好不容易、終於 名詞 ＋ にしか見えない 看起來只像是… ～から、～て（原因與經過接續） 因為…所以做了…，然後… そうだから一生なんかペンギン煽りされてた、みんなに。 所以我就一直被大家拿企鵝的事調侃嘲笑。 一生 一輩子（直播口語常誇飾表示「一直不停」） 煽る 調侃、嘲諷、起鬨（名詞形：煽り あおり） みんな 大家 ～されてた（＝されていた） 那時候一直被…"
     },
     {
-      "id": "subaru-dream-surgery",
-      "title": "486 以前每晚都狂作夢，動完鼻子手術才發現原來是「缺氧＋睡太淺」！",
-      "subtitle": "大空スバル分享小時候因為每晚都作夢，以為睡覺一定會附帶作夢，後來才發現只是睡眠太淺；動完鼻子手術後睡眠變深、幾乎不再作夢，這才恍然大悟原來呼吸這麼重要。",
+      "id": "subaru-200yen-fun",
+      "title": "486 回憶跟 61 買百圓、兩百圓小試身手：「結果還是很好玩啦！而且スバル G1 還沒輸過！」",
+      "subtitle": "大空スバル聊起年底賽馬話題，分享之前跟鷹嶺ルイ一起只花 100 日圓、200 日圓小額買票試玩，笑說「結果還是滿好玩的啦！」，最後還聽ポルカ的話驕傲宣布：「スバル在 G1 可是還沒輸過喔！」。",
       "member_id": "subaru",
       "member_name": "大空スバル",
       "member_nickname": "486",
       "member_accent": "#3b8bc4",
       "level": "basic",
       "level_label": "基礎日常",
-      "duration_sec": 72,
-      "vocab_count": 20,
-      "grammar_count": 7,
+      "week": 6,
+      "textbook_units": [
+        "unit-2",
+        "unit-10",
+        "unit-11"
+      ],
+      "duration_sec": 61,
+      "vocab_count": 12,
+      "grammar_count": 4,
       "has_karaoke": true,
-      "learning_outcome": "完整故事線學 20 個睡眠／身體單字＋「～すぎて、～たら、～くなる、～なくなる」",
-      "video_id": "KaiCLeB0hWI",
+      "learning_outcome": "複習 Unit 2 金額指示詞（これ、100円、200円）＋ Unit 10/11 過去經驗與回顧評價「結局楽しかったな」「言っとくわ」",
+      "video_id": "QAH7ekY_etM",
       "video_title": "【#生スバル】おはすば！：FREE TALK【ホロライブ/大空スバル】",
-      "clip_start": 608,
-      "clip_end": 680,
-      "thumbnail": "https://i.ytimg.com/vi/KaiCLeB0hWI/hqdefault.jpg",
+      "clip_start": 774,
+      "clip_end": 835,
+      "thumbnail": "https://i.ytimg.com/vi/QAH7ekY_etM/hqdefault.jpg",
       "situations": [
         "daily-chat"
       ],
       "topics": [
-        "state-change",
         "because-reason"
       ],
       "key_points": [
-        "夢を見る",
-        "～すぎて",
-        "眠りが浅い／深い",
-        "～なくなる",
-        "呼吸・酸素"
+        "一緒に",
+        "100円・200円",
+        "結局楽しかったな",
+        "年末だしな",
+        "言っとくわ"
       ],
-      "search_text": "486 以前每晚都狂作夢，動完鼻子手術才發現原來是「缺氧＋睡太淺」！ 大空スバル分享小時候因為每晚都作夢，以為睡覺一定會附帶作夢，後來才發現只是睡眠太淺；動完鼻子手術後睡眠變深、幾乎不再作夢，這才恍然大悟原來呼吸這麼重要。 大空スバル 486 基礎日常 完整故事線學 20 個睡眠／身體單字＋「～すぎて、～たら、～くなる、～なくなる」 夢見ないのかな？え、めっちゃ夢見るぞ。 （讀留言）不會作夢嗎？欸、我超常作夢的耶。 夢を見る 作夢（口語常省略 を 說成 夢見る） めっちゃ 超級、非常 動詞普通形 ＋ のかな …的嗎？是不是…呢？ ～ぞ …喔！…耶！ え、スバル、夢見すぎて、夢見ないこととかないんだと思ってたもん、小さい頃。 欸、スバル我小時候因為太常作夢，還以為根本沒有「不作夢」這種事呢。 小さい 小的、年幼的 頃 …的時候、時期 こと 事情（把動詞變成名詞用） 動詞ます形去ます ＋ すぎて 太…以致於… ～と思ってた（＝と思っていた） 以前一直以為… 毎晩めっちゃ夢見るから、なんか寝ると夢ってものがマストでついてくるもんだと思ってた。 因為每晚都狂作夢，總覺得只要一睡覺，作夢這件事就是一定會附帶跟著來的。 毎晩 每晚 寝る 睡覺、躺下 マスト 必備、一定（must） ついてくる 跟著來、附帶而來 動詞原形 ＋ と 只要一…就必然… ～もんだ（＝ものだ） 本來就是…的東西 そしたら、眠りが浅いだけだった。 結果沒想到，只是睡眠太淺而已。 そしたら 結果、那樣一來 眠り 睡眠（動詞 眠る 的名詞形） 浅い 淺的（反義詞：深い ふかい） だけ 只有、只是 形容詞／動詞 ＋ だけだった 原來只是…而已 で、鼻の手術したら眠りが深くなって、あの、あんま夢見なくなった。 然後，動完鼻子手術之後睡眠變深了，就變得不太作夢了。 鼻 鼻子 手術 手術（手術する＝動手術） 深い 深的 あんま（あんまり） 不太…（後面一定接否定！） い形容詞去い ＋ くなる 變得… 動詞ない形去い ＋ くなる 變得不再… いや、だからね、なんか呼吸って大事なんだなと思った。酸素足りてなかったんか、今まで、となった。 所以啊，我就覺得「原來呼吸這麼重要啊」。心想「原來我到現在為止都缺氧嗎！」。 呼吸 呼吸 大事 重要、寶貴 酸素 氧氣 足りる 足夠（足りてない＝不夠） 今まで 到目前為止、以前一直 ～んだなと思った 這才體悟到原來是…啊 名詞 ＋ って …這件事（口語主題） あんまり見なくなったな。ま、見る時もあるけど。 變得不太會作夢了呢。嘛，雖然有時候還是會作夢啦。 時 時候、場合 ～けど 雖然…、不過… 動詞原形 ＋ 時もある 有時候也會…"
+      "search_text": "486 回憶跟 61 買百圓、兩百圓小試身手：「結果還是很好玩啦！而且スバル G1 還沒輸過！」 大空スバル聊起年底賽馬話題，分享之前跟鷹嶺ルイ一起只花 100 日圓、200 日圓小額買票試玩，笑說「結果還是滿好玩的啦！」，最後還聽ポルカ的話驕傲宣布：「スバル在 G1 可是還沒輸過喔！」。 大空スバル 486 基礎日常 複習 Unit 2 金額指示詞（これ、100円、200円）＋ Unit 10/11 過去經驗與回顧評價「結局楽しかったな」「言っとくわ」 1回やったんだけど、あの、ルイと一緒に100円とかでやってた。 我之前玩過一次，那時候跟ルイ一起下 100 日圓之類的在玩。 1回 一次 一緒に 一起 100円 100 日圓 金額 ＋ とかで 用（大約多少錢）之類的金額來… ま、結局、まあでも楽しかったな。うん。これには200円とかでやってた、これ。 嘛，結果來說，還是滿好玩的啦。嗯，這張是下 200 日圓之類的，這個。 結局 結果、到頭來 楽しい 開心的、好玩的（過去式：楽しかった） 200円 200 日圓 結局 ～ 楽しかったな 結果到頭來還是很好玩呢 年末だしな。有馬記念ってG1だよね？スバル、G1勝ったから負けてないんだよ。 畢竟也是年底了嘛。有馬紀念是 G1 賽事對吧？スバル贏過 G1，所以還沒輸過喔！ 年末 年底、歲末 負ける 輸、落敗（反義詞：勝つ かつ） 有馬記念 有馬紀念（日本每年 12 月底著名的 G1 賽馬大賽） 名詞 ＋ だし（な） 畢竟也是…嘛 で、ポルちゃんに「言いなよ」って言われたから言っとくわ。スバルはG1負けてません！ 而且ポルカ叫我可以拿出來炫耀，所以我就講啦：スバル在 G1 還沒輸過！ 言う 說、講（言われる＝被說） 言いなよ 你就說出來呀！（ます形去ます＋なよ＝親切勸誘） 言っとく 先講好、先聲明（言っておく 的口語音便） 動詞て形去て ＋ とく（＝ておく） 預先做好…、先把…做起來放"
     },
     {
       "id": "subaru-game-focus",
@@ -781,11 +2121,16 @@
       "member_accent": "#3b8bc4",
       "level": "basic",
       "level_label": "基礎日常",
+      "week": 5,
+      "textbook_units": [
+        "unit-8",
+        "unit-12"
+      ],
       "duration_sec": 52,
-      "vocab_count": 13,
-      "grammar_count": 5,
+      "vocab_count": 18,
+      "grammar_count": 6,
       "has_karaoke": true,
-      "learning_outcome": "學會 13 個日常聊天高頻詞＋「めっちゃ、～だから、絶対できない、～切れる」",
+      "learning_outcome": "學會 18 個日常聊天高頻詞＋「めっちゃ、～だから、絶対できない、喋れない」",
       "video_id": "KaiCLeB0hWI",
       "video_title": "【#生スバル】おはすば！：FREE TALK【ホロライブ/大空スバル】",
       "clip_start": 317,
@@ -805,7 +2150,410 @@
         "集中力切れる",
         "喋れない"
       ],
-      "search_text": "486 坦白自己是三分鐘熱度：最多玩 5 小時、12 小時絕對不行！ 大空スバル聊到覺得能無限投入一款遊戲的人超厲害，坦白自己其實很三分鐘熱度（飽き性），平常大概玩 5 小時專注力就會斷掉，絕對沒辦法一個人連玩 12 小時。 大空スバル 486 基礎日常 學會 13 個日常聊天高頻詞＋「めっちゃ、～だから、絶対できない、～切れる」 でもさ、なんか好きなゲームがあるってめっちゃいいよな。 不過啊，能有自己喜歡的遊戲真的超棒的耶。 好き 喜歡（接名詞要加 な） めっちゃ 超級、非常 句 ＋ って ＋ 形容詞 …這件事真是… スバルさ、マジでめっちゃ飽き性だからさ、あんな1つのことをずっとできねえもん、マジで。 スバル我啊，真的超級三分鐘熱度，根本沒辦法像那樣一直做同一件事，說真的。 飽き性 三分鐘熱度、容易膩的個性 ずっと 一直、長久地 マジで 真的、說真的 名詞 ＋ だから 因為是… え、スバルも結構好きなゲームあるけど、12時間とか絶対できない。 雖然我也有滿多喜歡的遊戲，但連玩 12 小時什麼的絕對做不到。 結構 滿…的、相當 絶対 絕對 できる 做得到（否定：できない） ～とか絶対できない …什麼的絕對做不到 集中力切れる。喋れないもん、そんなに。 專注力會斷掉。我沒辦法講那麼久的話啦。 集中力 專注力 切れる 斷掉、沒電、耗盡 喋る 講話、聊天（可能否定：喋れない） そんなに 那麼（常接否定：沒那麼…） そんなに ＋ 否定 沒辦法那麼…／沒有那麼…"
+      "search_text": "486 坦白自己是三分鐘熱度：最多玩 5 小時、12 小時絕對不行！ 大空スバル聊到覺得能無限投入一款遊戲的人超厲害，坦白自己其實很三分鐘熱度（飽き性），平常大概玩 5 小時專注力就會斷掉，絕對沒辦法一個人連玩 12 小時。 大空スバル 486 基礎日常 學會 18 個日常聊天高頻詞＋「めっちゃ、～だから、絶対できない、喋れない」 でもさ、なんか好きなゲームがあるってめっちゃいいよな。え、あんだけさ、無限にできるゲームジャンルが1つあるの、すげえよ。 不過啊，能有自己喜歡的遊戲真的超棒的耶。欸、有一種可以那樣無限玩的遊戲類型，真的超厲害的。 好き 喜歡（接名詞要加 な） めっちゃ 超級、非常 無限 無限（無限に＝無限地） ジャンル 類型、分類（genre） すげえ 超厲害（すごい 的豪爽口語） 句 ＋ って ＋ 形容詞 …這件事真是… スバルさ、マジでめっちゃ飽き性だからさ、あんな1つのことをずっとできねえもん、マジで。 スバル我啊，真的超級三分鐘熱度，根本沒辦法像那樣一直做同一件事，說真的。 飽き性 三分鐘熱度、容易膩的個性 ずっと 一直、長久地 マジで 真的、說真的 名詞 ＋ だから 因為是… え、スバルも結構好きなゲームあるけど、12時間とか絶対できない。 雖然我也有滿多喜歡的遊戲，但連玩 12 小時什麼的絕對做不到。 結構 滿…的、相當 絶対 絕對 できる 做得到（否定：できない） ～とか絶対できない …什麼的絕對做不到 なんか大体やっぱ5時間とかかな、やって。12時間やばい。 大概果然就是玩 5 小時左右吧。12 小時太扯了。 大体 大概、差不多 やっぱ 果然、還是（やっぱり 的口語） やばい 太扯了、不得了、超猛／超糟（萬用感嘆） 時間／數量 ＋ とかかな 大概是…左右吧 集中力切れる。喋れないもん、そんなに。 專注力會斷掉。我沒辦法講那麼久的話啦。 集中力 專注力 切れる 斷掉、沒電、耗盡 喋る 講話、聊天（可能否定：喋れない） そんなに 那麼（常接否定：沒那麼…） 喋る → 喋れない（1類動詞可能否定） 沒辦法講話、聊不動 そんなに ＋ 否定 沒辦法那麼…／沒有那麼…"
+    },
+    {
+      "id": "ayame-health-reflect",
+      "title": "大小姐談被叮嚀要好好吃飯：「人家是為我身體著想才說的，覺得不好好反省不行呢！」",
+      "subtitle": "百鬼あやめ在晨間直播聊起被提醒要正常吃飯的往事，笑說一開始雖然有種「糟了被唸了」的心情，但轉念一想對方是為了自己的身體健康著想才開口的，就真心覺得「不好好反省不行呢！」。",
+      "member_id": "ayame",
+      "member_name": "百鬼あやめ",
+      "member_nickname": "大小姐",
+      "member_accent": "#c8465d",
+      "level": "natural",
+      "level_label": "自然雜談",
+      "week": 7,
+      "textbook_units": [
+        "unit-13",
+        "unit-14"
+      ],
+      "duration_sec": 57,
+      "vocab_count": 17,
+      "grammar_count": 6,
+      "has_karaoke": true,
+      "learning_outcome": "掌握 Unit 13 恩惠授受「言ってくれている（為我而說）」＋ Unit 14 義務反省「～のだから、反省しなければと思いました」",
+      "video_id": "lV5pwvzvcO0",
+      "video_title": "【朝活】とり戻せ健康界隈！まぼろしの朝活【百鬼あやめ/ホロライブ】",
+      "clip_start": 1767,
+      "clip_end": 1824,
+      "thumbnail": "https://i.ytimg.com/vi/lV5pwvzvcO0/hqdefault.jpg",
+      "situations": [
+        "daily-chat"
+      ],
+      "topics": [
+        "giving-receiving",
+        "because-reason"
+      ],
+      "key_points": [
+        "怒られちゃった",
+        "体を思って",
+        "言ってくれているのだから",
+        "反省しなければ",
+        "ちゃんと食べな"
+      ],
+      "search_text": "大小姐談被叮嚀要好好吃飯：「人家是為我身體著想才說的，覺得不好好反省不行呢！」 百鬼あやめ在晨間直播聊起被提醒要正常吃飯的往事，笑說一開始雖然有種「糟了被唸了」的心情，但轉念一想對方是為了自己的身體健康著想才開口的，就真心覺得「不好好反省不行呢！」。 百鬼あやめ 大小姐 自然雜談 掌握 Unit 13 恩惠授受「言ってくれている（為我而說）」＋ Unit 14 義務反省「～のだから、反省しなければと思いました」 ま、最初はね、「怒られちゃった、やばい」みたいな気持ちでもあったけど、 嘛，一開始我也是抱著「糟了、被罵了」那樣的心情啦， 最初 最初、一開始 怒られる 被罵、被唸（怒る 的被動形） 気持ち 心情、感受 「句子」＋ みたいな ＋ 名詞 像是「…」那樣的… 確かになんか、体を思って言ってくれているのだから、反省しなければと思いましたね。 仔細想想，人家確實是為了我的身體著想才說的，所以就覺得不好好反省不行呢。 確かに 確實、的確 体を思う 替身體健康著想 反省する 反省、檢討 動詞て形 ＋ くれている ＋ のだから 正因為對方是為了我而…的，所以… 動詞ない形去ない ＋ なければ（ならない） 必須…、不…不行 マネちゃんとか怒んない？いや、そんな本気では怒んないよ。そんな、「食べな」とか「ちゃんと食べな」みたいな言われるけど。 經紀人不會生氣嗎？不，不會那麼認真發火罵我啦。頂多會被唸說「吃一點啦」或是「要好好吃飯喔」之類的就是了。 マネちゃん 經紀人醬（マネージャー 的親切簡稱） 怒んない 不生氣、不罵人（怒らない 的口語音便） 本気 認真、動真格 ちゃんと 好好地、規規矩矩地 動詞ます形去ます ＋ な（＝なさい 親切簡稱） 要…喔、快去…吧（溫柔叮嚀） みんなに怒られるわ。うん、なんかその、本気でというか、割と真面目に。 真的會被大家唸呢。嗯，與其說是很兇地生氣，不如說是相當正經地勸我。 というか 與其說…不如說…、或者該說… 割と 還算、相當、比想像中更… 真面目 認真的、正經嚴肅的 A というか B 與其說是 A，不如說是 B 更貼切 でも本当は、割とマジで反省した。うん。 不過我心裡其實真的滿認真反省的。嗯。 本当は 其實、說真的 食べる 吃、吃飯 怒る 生氣、責備 体 身體 本当は ～（吐露真心話） 其實我心裡…"
+    },
+    {
+      "id": "ayame-new-mattress",
+      "title": "大小姐超鄭重報告：「懷著感謝的心情宣布…我終於換新床墊了！」",
+      "subtitle": "百鬼あやめ趁著四月新年度，鄭重其事地感謝觀眾並發表重大報告，結果宣布的是繼換椅子之後「終於把床墊也換新了！」。",
+      "member_id": "ayame",
+      "member_name": "百鬼あやめ",
+      "member_nickname": "大小姐",
+      "member_accent": "#c8465d",
+      "level": "natural",
+      "level_label": "自然雜談",
+      "week": 7,
+      "textbook_units": [
+        "unit-11",
+        "unit-13"
+      ],
+      "duration_sec": 42,
+      "vocab_count": 18,
+      "grammar_count": 6,
+      "has_karaoke": true,
+      "learning_outcome": "聽懂大小姐超可愛的敬語反差＋ 18 個購物／報告單字（新年度、引き続き、感謝、報告、ついに、買い換える、行ったれ）",
+      "video_id": "yXjPu4K1Vkg",
+      "video_title": "【雑談】遂にあれが来たッ・・・！【百鬼あやめ/ホロライブ】",
+      "clip_start": 930,
+      "clip_end": 972,
+      "thumbnail": "https://i.ytimg.com/vi/yXjPu4K1Vkg/hqdefault.jpg",
+      "situations": [
+        "daily-chat"
+      ],
+      "topics": [
+        "polite-report"
+      ],
+      "key_points": [
+        "新年度",
+        "もう一つ",
+        "ご報告",
+        "ついに",
+        "買い換えました"
+      ],
+      "search_text": "大小姐超鄭重報告：「懷著感謝的心情宣布…我終於換新床墊了！」 百鬼あやめ趁著四月新年度，鄭重其事地感謝觀眾並發表重大報告，結果宣布的是繼換椅子之後「終於把床墊也換新了！」。 百鬼あやめ 大小姐 自然雜談 聽懂大小姐超可愛的敬語反差＋ 18 個購物／報告單字（新年度、引き続き、感謝、報告、ついに、買い換える、行ったれ） 椅子に引き続き、新しい新年度じゃないですか、4月から。 繼椅子之後，現在不是 4 月開始的新年度了嗎。 椅子 椅子 引き続き 緊接著、繼續 新しい 新的 新年度 新年度（日本學校與職場多從 4 月開始） 4月 4 月（注意讀 しがつ，不是 よんがつ） 名詞 ＋ に引き続き 繼…之後、緊接著… ～じゃないですか 不是…嗎？（拉近共鳴） で、もう1つ、買わせていただいたものがありまして。 然後，還有另一樣我買的東西。 もう1つ 再一個、另外一樣 買う 買、購買 もの 東西、物品 ある 有（ありまして 為禮貌連接形） 動詞使役て形 ＋ いただく 容我…、承蒙允許做…（謙讓敬語） 本当にありがとうございますよ。感謝の念を込めてご報告させていただきたいのですが、 真的非常感謝大家喔。我想懷著感謝的心向大家報告一下…… 本当に 真的、非常 感謝 感謝 込める 傾注、飽含（気持ちを込める＝懷著心意） 報告 報告（前加 ご 更禮貌） ～させていただきたいのですが 想容我…一下（重大發表開場白） え、マットレスをついに買い換えました。椅子を買い換えた機に、もうマットレスも行ったれと思って。 我終於換了新床墊！想說趁著換椅子的契機，床墊也乾脆一起衝了吧！ マットレス 床墊（mattress） ついに 終於（期待已久實現） 買い換える 換新、淘汰舊的買新的 機 契機、機會（常說 ～を機に） 行ったれ 衝了吧！買下去吧！（行ってやれ 的豪爽縮約） 動詞 ＋ 換える（かえる） 更換…、換成新的 ～を機に／～た機に 趁著…的契機"
+    },
+    {
+      "id": "chihaya-next-year-plan",
+      "title": "千速聊大會幕後願望：「以後再跟トワ大人商量，明年如果也能辦的話真想再辦！」",
+      "subtitle": "輪堂千速回顧週末活動，希望維持「既是認真對決、又能讓休閒派開心享受」的形式，以後再跟常闇トワ商量，明年如果能辦還想再辦；接著狂笑回想白銀ノエル前輩跟導播切換畫面鬥智、被弄得團團轉的名場面。",
+      "member_id": "chihaya",
+      "member_name": "輪堂千速",
+      "member_nickname": "千速",
+      "member_accent": "#3a8fb7",
+      "level": "natural",
+      "level_label": "自然雜談",
+      "week": 7,
+      "textbook_units": [
+        "unit-12",
+        "unit-14"
+      ],
+      "duration_sec": 68,
+      "vocab_count": 17,
+      "grammar_count": 6,
+      "has_karaoke": true,
+      "learning_outcome": "掌握 Unit 12 可能形（楽しめる、やれる）＋ Unit 14 條件與想法表達「もしやれるならやりたいなって思った」",
+      "video_id": "YouK0As-9PU",
+      "video_title": "【雑談/CHAT 】いろいろあった週末のざつだん【#輪堂千速 / #hololive #FLOWGLOW 】",
+      "clip_start": 1311,
+      "clip_end": 1379,
+      "thumbnail": "https://i.ytimg.com/vi/YouK0As-9PU/hqdefault.jpg",
+      "situations": [
+        "daily-chat"
+      ],
+      "topics": [
+        "want-to-do"
+      ],
+      "key_points": [
+        "～でありつつも",
+        "楽しめる",
+        "トワ様と相談して",
+        "もしやれるならやりたい",
+        "翻弄される"
+      ],
+      "search_text": "千速聊大會幕後願望：「以後再跟トワ大人商量，明年如果也能辦的話真想再辦！」 輪堂千速回顧週末活動，希望維持「既是認真對決、又能讓休閒派開心享受」的形式，以後再跟常闇トワ商量，明年如果能辦還想再辦；接著狂笑回想白銀ノエル前輩跟導播切換畫面鬥智、被弄得團團轉的名場面。 輪堂千速 千速 自然雜談 掌握 Unit 12 可能形（楽しめる、やれる）＋ Unit 14 條件與想法表達「もしやれるならやりたいなって思った」 ただなんか、ガチ大会でありつつも、エンジョイのみんなも楽しめるような、 不過呢，雖然是認真的比賽，但也希望以連休閒娛樂派的大家都能玩得開心的那種…… ガチ 認真的、動真格的（反義常搭 エンジョイ 休閒派） 大会 大賽、大會 楽しめる 能夠享受、能玩得開心（楽しむ 的可能形） 名詞 ＋ でありつつ（も） 既是…的同時，卻也兼顧… 今後もね、トワ様と相談して、来年とかももしやれるならやりたいなって思ったね。 今後也跟トワ大人商量看看，明年如果還能辦的話，真想再辦一次呢。 今後 今後、往後 相談する 商量、討論、諮詢（對象用 と 或 に） 来年 明年 やれる 能做、能辦（やる 的口語可能形） もし ＋ 可能形 ＋ なら、～たい 如果能…的話，真想… ～なって思った（＝～なと思った） 心裡覺得「真…啊」 本当にノエル先輩は、もう神だったね。めちゃくちゃ面白かったね。面白すぎたね。 ノエル前輩真的是……簡直是神啊！超級無敵好笑的。真的好笑過頭了呢。 先輩 前輩 神 神、神級表現 めちゃくちゃ 超級、非常 面白い 有趣的、好笑的 い形容詞去い ＋ すぎた 太過…了（過去回顧） 運営さんと戦ってたね。たまたまスイッチングされたタイミングがそこで、「運営さんに翻弄されています」とか言ったら、 她一直在跟營運導播鬥智呢。剛好畫面切過去的那個瞬間，我播報說「她正被營運弄得團團轉」， 運営 營運團隊、官方工作人員 戦う 戰鬥、對抗 たまたま 碰巧、偶然 動詞た形 ＋ ら（意外結果的契機） 結果一…之後，沒想到竟然… 本当になんか、そこの前も後ろもずっと翻弄されてた。 結果在那前後，她真的都一直被弄得團團轉。 タイミング 時機、時間點（timing） ずっと 一直、始終 翻弄される 被捉弄、被耍得團團轉 A も B も（ずっと～） A 也好、B 也好（全都…）"
+    },
+    {
+      "id": "iroha-give-meat",
+      "title": "168 把能換分數的肉直接送隊友：「欸，可以嗎？」「送給妳！」「謝謝、好開心！」",
+      "subtitle": "風真いろは在《ホロ幸運研究所》連動中，雖然知道手上的肉留著可以算分數，還是貼心覺得「果然還是希望對方身上帶著肉比較好」而大方送出；兩人你來我往確認「可以嗎？」「我給妳！」「謝謝，好開心！」超暖心。",
+      "member_id": "iroha",
+      "member_name": "風真いろは",
+      "member_nickname": "168",
+      "member_accent": "#4db6ac",
+      "level": "natural",
+      "level_label": "自然雜談",
+      "week": 7,
+      "textbook_units": [
+        "unit-13"
+      ],
+      "duration_sec": 44,
+      "vocab_count": 16,
+      "grammar_count": 6,
+      "has_karaoke": true,
+      "learning_outcome": "完整學會 Unit 13 授受與感謝互動：「あげます／あげちまった」「ありがとう、嬉しい！」「持っててほしい」「持っておくべき」",
+      "video_id": "9E0QAdJiYIo",
+      "video_title": "【#ホロ幸運研究所】ここで使わずどこで使うんだ、この運を！！！！【風真いろは/ホロライブ】",
+      "clip_start": 1082,
+      "clip_end": 1126,
+      "thumbnail": "https://i.ytimg.com/vi/9E0QAdJiYIo/hqdefault.jpg",
+      "situations": [
+        "daily-chat"
+      ],
+      "topics": [
+        "giving-receiving"
+      ],
+      "key_points": [
+        "ありがとうございます",
+        "持っててほしい",
+        "え、いいの？あげます",
+        "ありがとう、嬉しい",
+        "持っておくべき"
+      ],
+      "search_text": "168 把能換分數的肉直接送隊友：「欸，可以嗎？」「送給妳！」「謝謝、好開心！」 風真いろは在《ホロ幸運研究所》連動中，雖然知道手上的肉留著可以算分數，還是貼心覺得「果然還是希望對方身上帶著肉比較好」而大方送出；兩人你來我往確認「可以嗎？」「我給妳！」「謝謝，好開心！」超暖心。 風真いろは 168 自然雜談 完整學會 Unit 13 授受與感謝互動：「あげます／あげちまった」「ありがとう、嬉しい！」「持っててほしい」「持っておくべき」 あ、あった、あった。本当だ。ありがとうございます。 啊，找到了、找到了！真的耶，非常謝謝你！ あった 找到了！有了！（找到東西時一定用過去式 あった） 本当だ 真的耶！（親眼確認對方說的是真的） ありがとうございます 非常感謝 あった！（發現物品的過去式） 找到了！在這裡！ そう、ポイントらしいんだけど、なんかやっぱ肉持っててほしいなと思ってあげちまった。 對，雖然聽說留著會算分數，但還是覺得希望妳身上帶著肉，所以就送出去了。 ポイント 分數、點數、積分 肉 肉 持つ 持有、帶著（持ってて＝持っていて 帶在身上） やっぱ（やっぱり） 果然、想來想去還是… 動詞て形 ＋ ほしい 希望（對方）… 動詞て形去て ＋ ちまった（＝てしまった） 乾脆就…了、不小心就…了 え、いいの？あげます！ありがとう。嬉しい！ 欸，真的可以嗎？那我送給妳！謝謝妳！好開心喔！ いいの？ 可以嗎？真的沒關係嗎？ あげる 給、送給（由我方給對方或第三者） 嬉しい 高興的、開心的 ありがとう ＋ 嬉しい！ 謝謝你，我好開心！ いやいや、やっぱ肉は持っておくべきだよね。 哪裡哪裡，果然肉還是應該留在身上備著對吧。 いやいや 哪裡哪裡、不用客氣（被道謝時的謙虛回應） 持っておく 先帶在身上備用 ～べき 應該…、理當… 動詞原形 ＋ べきだ 應該要做… でもポイントになるらしいぞ。そう、ポイントになるらしいから。でも釣りたいの釣れるかな？ 可是聽說那個會變成加分道具喔。對，聽說會算分數，不過想釣的東西釣得到嗎？ ～らしい 聽說…、據說… 釣る 釣（魚、道具） 釣れる 釣得到 普通形 ＋ らしい 聽說…、好像…（有根據的傳聞）"
+    },
+    {
+      "id": "pekora-7th-anniv-welcome",
+      "title": "兔子迎接 7 週年倒數感性喊話：「在網際網路大海闖蕩 7 年，邁入第 8 年只能衝了 peko！」",
+      "subtitle": "兎田ぺこら在 7 週年倒數直播感嘆自己已經在網際網路這片大海闖蕩了整整 7 年，一邊準備寫短詩一邊熱血高喊「邁入第 8 年的兔子，只能衝了！」，並邀請野兔們一起共度充滿回憶的週年時刻與明天的 3D 演唱會。",
+      "member_id": "pekora",
+      "member_name": "兎田ぺこら",
+      "member_nickname": "兔子",
+      "member_accent": "#5a9bd4",
+      "level": "natural",
+      "level_label": "自然雜談",
+      "week": 8,
+      "textbook_units": [
+        "unit-15"
+      ],
+      "duration_sec": 66,
+      "vocab_count": 17,
+      "grammar_count": 6,
+      "has_karaoke": true,
+      "learning_outcome": "掌握 Unit 15 週年回顧與邀約意向形（「～というわけ」「～っきゃない！」「一緒に過ごそう！」）＋ 17 個紀念日必學詞彙",
+      "video_id": "RLFIqItXwYs",
+      "video_title": "【カウントダウン】みんなと7周年を迎える！！！！！！！【ホロライブ/兎田ぺこら】",
+      "clip_start": 489,
+      "clip_end": 555,
+      "thumbnail": "https://i.ytimg.com/vi/RLFIqItXwYs/hqdefault.jpg",
+      "situations": [
+        "daily-chat"
+      ],
+      "topics": [
+        "time-countdown"
+      ],
+      "key_points": [
+        "大海原",
+        "もう明日で7周年",
+        "8年目突入",
+        "行くっきゃない",
+        "一緒に過ごそう"
+      ],
+      "search_text": "兔子迎接 7 週年倒數感性喊話：「在網際網路大海闖蕩 7 年，邁入第 8 年只能衝了 peko！」 兎田ぺこら在 7 週年倒數直播感嘆自己已經在網際網路這片大海闖蕩了整整 7 年，一邊準備寫短詩一邊熱血高喊「邁入第 8 年的兔子，只能衝了！」，並邀請野兔們一起共度充滿回憶的週年時刻與明天的 3D 演唱會。 兎田ぺこら 兔子 自然雜談 掌握 Unit 15 週年回顧與邀約意向形（「～というわけ」「～っきゃない！」「一緒に過ごそう！」）＋ 17 個紀念日必學詞彙 もう7年、ぺこらはこのインターネットというこの大海原にいるというわけぺこですけども。 已經 7 年了，ぺこら就這樣在網際網路這片汪洋大海裡闖蕩了 7 年 peko。 大海原 汪洋大海、廣闊無際的海洋 ～というわけだ 也就是說…、原來已經是這麼回事了 まずは 首先、第一步先… ポエム 詩、感性短文（poem） 名詞 A ＋ という ＋ 名詞 B 名為 A 的 B、叫做 A 的這個 B まずはポエムからな。うんと、もう明日で7周年。マジぺこか。 首先從寫小短詩開始吧！嗯，到明天就滿 7 週年了。真的假的 peko。 明日 明天 ～周年 滿…週年 マジか 真的假的？！（兔子加上口頭禪變成 マジぺこか） 時間點 ＋ で ＋ ～周年／～年 到（某天）就滿…週年／…年了 8年目突入うさぎや！行くっきゃない！ 準備邁入第 8 年的兔子！只能往前衝了！ ～年目 第…年（注意：滿 7 週年＝進入 8年目） 突入する 邁入、進入（新階段或新年度） うさぎ 兔子 動詞原形 ＋ っきゃない（＝しかない） 只能…了！除了做…別無選擇！ たくさん思い出あるぺこだよね。 真的有好多好多的回憶呢 peko。 たくさん 許多、很多 思い出 回憶、往事 ぺこ 兎田ぺこら招牌句尾口頭禪 普通形 ＋ （ぺこ）だよね 真的是…對吧（喚起共同回憶） みんなでこの時を一緒に過ごそうぺこ！明日は周年ライブもあるし！ 大家一起共度這個重要時刻吧 peko！而且明天還有週年紀念 LIVE 呢！ みんなで 大家一起（助詞 で 表示全員共同行動） この時 這個時刻 過ごす 度過（時間、節日），意向形為 過ごそう 周年ライブ 週年紀念演唱會 動詞意向形（～おう／～よう） 一起…吧！（熱情號召與邀約） ～もあるし！（令人期待的補充列舉） 而且還有…呢！"
+    },
+    {
+      "id": "pekora-youngest-now",
+      "title": "兔子正能量金句：「現在就是最年輕的時候！」下一秒卻擔心起聖誕節",
+      "subtitle": "兎田ぺこら反駁觀眾說年紀大了很吃力，大喊「無論何時現在都是最年輕的全盛期！」，結果被問到今年聖誕節會不會辦寂寞會場，馬上裝傻說「不知道、不能說」。",
+      "member_id": "pekora",
+      "member_name": "兎田ぺこら",
+      "member_nickname": "兔子",
+      "member_accent": "#5a9bd4",
+      "level": "natural",
+      "level_label": "自然雜談",
+      "week": 7,
+      "textbook_units": [
+        "unit-5",
+        "unit-12",
+        "unit-13"
+      ],
+      "duration_sec": 56,
+      "vocab_count": 16,
+      "grammar_count": 6,
+      "has_karaoke": true,
+      "learning_outcome": "慢速清楚（3.3 字/秒）學 16 個時間與情緒詞＋「一番～」「～なきゃいけない」「言えません」",
+      "video_id": "Jgmf6pQhv1c",
+      "video_title": "緊急雑談【ホロライブ/兎田ぺこら】",
+      "clip_start": 2703,
+      "clip_end": 2759,
+      "thumbnail": "https://i.ytimg.com/vi/Jgmf6pQhv1c/hqdefault.jpg",
+      "situations": [
+        "daily-chat"
+      ],
+      "topics": [
+        "want-vs-cannot"
+      ],
+      "key_points": [
+        "一番若い",
+        "きつくない",
+        "考えなきゃいけない",
+        "分かりません",
+        "かわいそうに"
+      ],
+      "search_text": "兔子正能量金句：「現在就是最年輕的時候！」下一秒卻擔心起聖誕節 兎田ぺこら反駁觀眾說年紀大了很吃力，大喊「無論何時現在都是最年輕的全盛期！」，結果被問到今年聖誕節會不會辦寂寞會場，馬上裝傻說「不知道、不能說」。 兎田ぺこら 兔子 自然雜談 慢速清楚（3.3 字/秒）學 16 個時間與情緒詞＋「一番～」「～なきゃいけない」「言えません」 何が年齢的にきついだよ。きつくねえよ、別に。 什麼叫年齡上很吃力啊！一點都不吃力好嗎。 年齢 年齡（年齢的に＝在年齡上） きつい 吃力的、辛苦的、太緊 別に 並沒（特別怎樣） 何が ＋ 引用詞 ＋ だよ 什麼叫做「…」啊！（反駁吐槽） 別に ＋ 否定 也沒什麼…／才沒有… いつでも最新が一番若いんだから。今が一番若いんだから、この1分1秒。 不管什麼時候，最新的現在就是最年輕的！現在就是最年輕的，此時此刻的每分每秒。 いつでも 隨時、不管何時 最新 最新 一番 最、第一 若い 年輕的 今 現在 名詞 ＋ が一番 ＋ 形容詞 …是最…的 もうやるにしても考えなきゃいけない。大変なのです。そうでしょ。 就算要做也得先好好想想啊。很辛苦的呢。對吧！ やる 做、舉辦（する 的日常口語） 考える 思考、想企劃 大変 辛苦的、費力的、不得了 動詞ない形去い ＋ なきゃいけない 必須…才行 今年は寂しい会場ありますか？分かりません。あるかもないとも言えません。今年のクリスマスはどうなるのやら。ぺこらちゃん、かわいそうに。 今年會有寂寞會場嗎？不知道！會不會有都不能說喔。今年的聖誕節會變成怎樣呢？佩克拉醬真可憐呀。 今年 今年 寂しい 寂寞的、孤單的 会場 會場 分かる 懂、知道（否定：分かりません） かわいそう 可憐的（かわいそうに＝真可憐呀） 言えません（言う 的可能否定） 不能說、無可奉告 どうなるのやら 到底會變成怎樣呢…（感嘆未知）"
+    },
+    {
+      "id": "roboco-lost-phone",
+      "title": "蘿蔔子找手機懷疑忘在廁所，最後瀟灑結論：「電腦能看 X 就不用手機了！」",
+      "subtitle": "ロボ子さん直播到一半想查 1/1 吼鯨王卻發現手機不見了，懷疑自己忘在廁所裡；聊一聊突然想起電腦就能看 X，於是瀟灑地說「沒有手機也沒關係了」。",
+      "member_id": "roboco",
+      "member_name": "ロボ子さん",
+      "member_nickname": "蘿蔔",
+      "member_accent": "#d96b83",
+      "level": "natural",
+      "level_label": "自然雜談",
+      "week": 7,
+      "textbook_units": [
+        "unit-3",
+        "unit-9",
+        "unit-10",
+        "unit-12"
+      ],
+      "duration_sec": 39,
+      "vocab_count": 20,
+      "grammar_count": 6,
+      "has_karaoke": true,
+      "learning_outcome": "39 秒完整起承轉合：學 20 個找東西與日常詞＋「置いてきた」「見れるようになる」「～なくてもいい」",
+      "video_id": "UnKaVCoOZDM",
+      "video_title": "【 雑談】わちゃ学やら微熱やらホログラやらいろいろおつかれさまああ【ホロライブ/ ロボ子さん #ロボ子生放送】",
+      "clip_start": 927,
+      "clip_end": 966,
+      "thumbnail": "https://i.ytimg.com/vi/UnKaVCoOZDM/hqdefault.jpg",
+      "situations": [
+        "daily-chat"
+      ],
+      "topics": [
+        "state-change"
+      ],
+      "key_points": [
+        "携帯どこやった",
+        "置いてきた",
+        "なくなってる",
+        "見れるようになる",
+        "なくてもいい"
+      ],
+      "search_text": "蘿蔔子找手機懷疑忘在廁所，最後瀟灑結論：「電腦能看 X 就不用手機了！」 ロボ子さん直播到一半想查 1/1 吼鯨王卻發現手機不見了，懷疑自己忘在廁所裡；聊一聊突然想起電腦就能看 X，於是瀟灑地說「沒有手機也沒關係了」。 ロボ子さん 蘿蔔 自然雜談 39 秒完整起承轉合：學 20 個找東西與日常詞＋「置いてきた」「見れるようになる」「～なくてもいい」 僕、携帯さ、どこやった？ 我手機啊，放到哪裡去了？ 僕 我（蘿蔔子的招牌第一人稱） 携帯 手機（也常說 スマホ） どこ 哪裡 名詞 ＋ どこやった？ …放到哪裡去了？ トイレに置いてきた？これもしかして。うわ、絶対トイレに置いてきたから。どっかに置いてきてんな。 忘在廁所裡了嗎？難道說。嗚哇，絕對忘在廁所裡了啦。一定是忘在哪裡了。 トイレ 廁所、洗手間 置いてくる 放在某處（常指忘記帶回來） もしかして 難道、該不會 絶対 絕對、肯定 どっか 某個地方（どこか 的口語） 地點 ＋ に置いてきた 把東西留／忘在（某處）了 なくなってる、僕の携帯が。ま、いいや。 不見了，我的手機！算了啦。 なくなる 不見、用完、消失 ま（まあ） 嘛、好啦（轉換心情的發語詞） ま、いいや 算了啦、沒關係了 なくなってる（＝なくなっている） 不見了／沒有了 え、だってホエルオーってさ、めちゃめちゃでっかいよね。無理じゃない？1/1ってそのままの等身大サイズってことあるの？ 欸，因為吼鯨王超級大的耶，不可能吧？1/1 難道是指原寸等身大尺寸嗎？ だって 因為嘛、可是… でっかい 超級大（でかい 的口語強調） 無理 不可能、辦不到、太勉強 そのまま 原封不動、照原樣 等身大 等身大、1 比 1 原寸大小 無理じゃない？ 不可能吧？／辦不到吧？ ちゃんとXをパソコンから見れるようになってから、別に携帯がなくてもいい。でかい！ 自從可以好好用電腦看 X 之後，其實沒有手機也沒關係了。好大！ ちゃんと 好好地、確實地 パソコン 電腦（Personal Computer 簡稱） 別に 其實並沒（特別需要） ～なくてもいい 沒有…也沒關係／不用…也可以 動詞可能形 ＋ ようになる 變得能夠… ない形去い ＋ くてもいい 不用…也可以／沒有…也沒關係"
+    },
+    {
+      "id": "sora-year-end-fatigue",
+      "title": "空媽歲末鬆一口氣：「才想說終於到年底了，疲勞就一下子湧上來了喔！」",
+      "subtitle": "ときのそら在年底雜談感嘆「才想說終於到年底了，疲勞就一下子湧上來了！」，看到觀眾擔心她太累，立刻溫柔安撫大家自己沒有勉強、一週都有像大家一樣週休二日，接著親切回答觀眾關於麻將直播與錄音工時的提問。",
+      "member_id": "sora",
+      "member_name": "ときのそら",
+      "member_nickname": "空媽",
+      "member_accent": "#3f7cac",
+      "level": "natural",
+      "level_label": "自然雜談",
+      "week": 8,
+      "textbook_units": [
+        "unit-14"
+      ],
+      "duration_sec": 64,
+      "vocab_count": 17,
+      "grammar_count": 6,
+      "has_karaoke": true,
+      "learning_outcome": "掌握 Unit 14 轉折契機「～だと思ったら（才剛覺得…結果就…）」＋疲勞休假與工作日常 17 個高頻詞",
+      "video_id": "YqhbfkllnTA",
+      "video_title": "【雑談】いっぱいおてて動くかな？【ときのそら/ホロライブ】",
+      "clip_start": 1469,
+      "clip_end": 1533,
+      "thumbnail": "https://i.ytimg.com/vi/YqhbfkllnTA/hqdefault.jpg",
+      "situations": [
+        "daily-chat"
+      ],
+      "topics": [
+        "state-change"
+      ],
+      "key_points": [
+        "疲れがどっと来た",
+        "やっと年末だと思ったら",
+        "無理はしてない",
+        "週休2日",
+        "迷ってるの"
+      ],
+      "search_text": "空媽歲末鬆一口氣：「才想說終於到年底了，疲勞就一下子湧上來了喔！」 ときのそら在年底雜談感嘆「才想說終於到年底了，疲勞就一下子湧上來了！」，看到觀眾擔心她太累，立刻溫柔安撫大家自己沒有勉強、一週都有像大家一樣週休二日，接著親切回答觀眾關於麻將直播與錄音工時的提問。 ときのそら 空媽 自然雜談 掌握 Unit 14 轉折契機「～だと思ったら（才剛覺得…結果就…）」＋疲勞休假與工作日常 17 個高頻詞 なんか疲れ、どっと来たよ。どっと来た。 總覺得疲勞一下子湧上來了喔。一下子全湧上來了。 疲れ 疲勞、疲倦（動詞 疲れる 的名詞形） どっと 一下子湧現、蜂擁而至（常搭 疲れが出る／来る、笑いが起きる） 来る 來、襲來 疲れがどっと来る（／出る） 疲勞一口氣湧上來 やっと年末だと思ったら、どっと来た。 才想說終於到年底了，疲勞就一口氣湧上來了。 やっと 終於、好不容易（盼望已久的事終於實現） 年末 年底、歲末 思う 想、覺得 ～と思ったら 才剛想說…結果緊接著就… 無理はしてない。休めてる。ま、週2ぐらいでは全然、みんなと同じ週休2日って感じ。 我沒有勉強自己啦，有好好休息到喔。嗯，一週大概還是有休到兩天，跟大家一樣是週休二日的感覺。 無理をする 勉強自己、硬撐 休める 能夠休息（休めてる＝有休息到） 同じ 相同的、一樣的（對象用 と） 週休2日 週休二日（口語簡稱 週2） 名詞 ＋ と同じ ＋ 名詞 和…一樣的… ～って感じ（＝という感じ） 是…的感覺、差不多是…這樣 「配信でホロ雀やらない？」こんばんちゃ、こんばんちゃ！え、ホロ雀ね、迷ってるの。 「不會在直播玩 Holo 麻將嗎？」晚安呀、晚安！嗯，Holo 麻將啊，我還在猶豫耶。 配信 直播、線上播出 迷う 猶豫不決、迷路（迷ってる＝正在猶豫） こんばんちゃ 空媽招牌招呼語（こんばんは 的可愛變體） 動詞て形去て ＋ てるの（＝ているの） 我目前正在…呢（柔和說明） 「1日何時間ぐらいなんですか？収録とかある時は。」 （讀留言）「有錄音錄影之類的工作時，一天大概是幾小時呢？」 1日 一天、一日 何時間 幾個小時 収録 錄音、錄影、節目收錄 ～時 …的時候 疑問詞 ＋ ぐらいなんですか？ 請問大約是（多久／多少）左右呢？"
+    },
+    {
+      "id": "subaru-dream-surgery",
+      "title": "486 以前每晚都狂作夢，動完鼻子手術才發現原來是「缺氧＋睡太淺」！",
+      "subtitle": "大空スバル分享小時候因為每晚都作夢，以為睡覺一定會附帶作夢，後來才發現只是睡眠太淺；動完鼻子手術後睡眠變深、幾乎不再作夢，這才恍然大悟原來呼吸這麼重要。",
+      "member_id": "subaru",
+      "member_name": "大空スバル",
+      "member_nickname": "486",
+      "member_accent": "#3b8bc4",
+      "level": "natural",
+      "level_label": "自然雜談",
+      "week": 7,
+      "textbook_units": [
+        "unit-11",
+        "unit-12",
+        "unit-13"
+      ],
+      "duration_sec": 72,
+      "vocab_count": 24,
+      "grammar_count": 8,
+      "has_karaoke": true,
+      "learning_outcome": "完整故事線學 24 個睡眠／身體單字＋「～すぎて、～たら、～くなる、～なくなる」",
+      "video_id": "KaiCLeB0hWI",
+      "video_title": "【#生スバル】おはすば！：FREE TALK【ホロライブ/大空スバル】",
+      "clip_start": 608,
+      "clip_end": 680,
+      "thumbnail": "https://i.ytimg.com/vi/KaiCLeB0hWI/hqdefault.jpg",
+      "situations": [
+        "daily-chat"
+      ],
+      "topics": [
+        "state-change",
+        "because-reason"
+      ],
+      "key_points": [
+        "夢を見る",
+        "～すぎて",
+        "眠りが浅い／深い",
+        "～なくなる",
+        "呼吸・酸素"
+      ],
+      "search_text": "486 以前每晚都狂作夢，動完鼻子手術才發現原來是「缺氧＋睡太淺」！ 大空スバル分享小時候因為每晚都作夢，以為睡覺一定會附帶作夢，後來才發現只是睡眠太淺；動完鼻子手術後睡眠變深、幾乎不再作夢，這才恍然大悟原來呼吸這麼重要。 大空スバル 486 自然雜談 完整故事線學 24 個睡眠／身體單字＋「～すぎて、～たら、～くなる、～なくなる」 夢見ないのかな？え、めっちゃ夢見るぞ。 （讀留言）不會作夢嗎？欸、我超常作夢的耶。 夢を見る 作夢（口語常省略 を 說成 夢見る） めっちゃ 超級、非常 ～ぞ …喔！…耶！（486 招牌的爽朗強調語尾） 動詞普通形 ＋ のかな …的嗎？是不是…呢？ え、スバル、夢見すぎて、夢見ないこととかないんだと思ってたもん、小さい頃。 欸、スバル我小時候因為太常作夢，還以為根本沒有「不作夢」這種事呢。 小さい 小的、年幼的 頃 …的時候、時期（小さい頃＝小時候） こと 事情（把動詞變成名詞用） 動詞ます形去ます ＋ すぎて 太…以致於… 毎晩めっちゃ夢見るから、なんか寝ると夢ってものがマストでついてくるもんだと思ってた。 因為每晚都狂作夢，總覺得只要一睡覺，作夢這件事就是一定會附帶跟著來的。 毎晩 每晚 寝る 睡覺、躺下 マスト 必備、一定（must） ついてくる 跟著來、附帶而來 動詞原形 ＋ と、～もんだ 只要一…，本來就會… そしたら、眠りが浅いだけだった。 結果沒想到，只是睡眠太淺而已。 そしたら 結果、那樣一來 眠り 睡眠（動詞 眠る 的名詞形） 浅い 淺的（反義詞：深い ふかい） 形容詞／動詞 ＋ だけだった 原來只是…而已 で、鼻の手術したら眠りが深くなって、あの、あんま夢見なくなった。 然後，動完鼻子手術之後睡眠變深了，就變得不太作夢了。 鼻 鼻子 手術 手術（手術する＝動手術） 深い 深的 あんま（あんまり） 不太…（後面一定接否定！） い形容詞去い ＋ くなる 變得… 動詞ない形去い ＋ くなる 變得不再… いや、だからね、なんか呼吸って大事なんだなと思った。酸素足りてなかったんか、今まで、となった。 所以啊，我就覺得「原來呼吸這麼重要啊」。心想「原來我到現在為止都缺氧嗎！」。 呼吸 呼吸 大事 重要、寶貴 酸素 氧氣 足りる 足夠（足りてない＝不夠） 名詞 ＋ って ～んだなと思った 這才體悟到原來…是這麼…啊 あんまり見なくなったな。ま、見る時もあるけど。 變得不太會作夢了呢。嘛，雖然有時候還是會作夢啦。 見る 看、（作）夢 時 時候、場合 ～けど 雖然…、不過… 動詞原形 ＋ 時もある 有時候也會…"
+    },
+    {
+      "id": "suisei-live-recording",
+      "title": "星街演唱會前夕幕後秘辛：「預錄到快跨日，明明得保養喉嚨跟調作息，當天還是直接霸氣炸場！」",
+      "subtitle": "星街すいせい分享上週忙到幾乎沒休假，原本兩天假日都砸在瑪利歐賽車上，接著節目改成預錄又一路錄到快跨日，讓她在演唱會前夕急著想「糟了！明明得保護喉嚨跟矯正作息才行！」；幸好演唱會當天依然霸氣炸場、完美演出。",
+      "member_id": "suisei",
+      "member_name": "星街すいせい",
+      "member_nickname": "星街",
+      "member_accent": "#4a90e2",
+      "level": "natural",
+      "level_label": "自然雜談",
+      "week": 8,
+      "textbook_units": [
+        "unit-13",
+        "unit-15"
+      ],
+      "duration_sec": 59,
+      "vocab_count": 18,
+      "grammar_count": 6,
+      "has_karaoke": true,
+      "learning_outcome": "掌握 Unit 15 綜合敘事句型（「～した結果」「～に向けて」「～しないといけないのに」「～ながらも」）＋ 18 個演出幕後高頻詞",
+      "video_id": "fOOfAStGgpg",
+      "video_title": "【雑談/告知アリ】話したかったこといっぱいあるよおおおおおおおおおおお【星街すいせい / ＃ほしまちすたじお】",
+      "clip_start": 590,
+      "clip_end": 649,
+      "thumbnail": "https://i.ytimg.com/vi/fOOfAStGgpg/hqdefault.jpg",
+      "situations": [
+        "daily-chat"
+      ],
+      "topics": [
+        "want-vs-cannot"
+      ],
+      "key_points": [
+        "費やしてしまった",
+        "収録に移行した結果",
+        "日付またぐ",
+        "ライブに向けて喉の温存",
+        "しないといけないのに"
+      ],
+      "search_text": "星街演唱會前夕幕後秘辛：「預錄到快跨日，明明得保養喉嚨跟調作息，當天還是直接霸氣炸場！」 星街すいせい分享上週忙到幾乎沒休假，原本兩天假日都砸在瑪利歐賽車上，接著節目改成預錄又一路錄到快跨日，讓她在演唱會前夕急著想「糟了！明明得保護喉嚨跟矯正作息才行！」；幸好演唱會當天依然霸氣炸場、完美演出。 星街すいせい 星街 自然雜談 掌握 Unit 15 綜合敘事句型（「～した結果」「～に向けて」「～しないといけないのに」「～ながらも」）＋ 18 個演出幕後高頻詞 本当は17、18がお休みだったのよ。でも17、18はマリオカートに費やしてしまったから、休めなかったし。 本來 17、18 號是我放假的日子喔，可是 17、18 號都拿去練瑪利歐賽車了，所以根本沒休息到。 費やす 花費、耗費（時間、精力、金錢，對象用 に） しかも 而且、不僅如此 色々あって 因為發生了種種事情／有各種原因 移行する 轉移、改為（從直播改為預錄等） ～に（時間／お金を）費やしてしまう 把時間／金錢全都砸在…上面了 収録に移行した結果、あの収録結構時間かかったんですよ。日付またぐぐらいまでかかりまして。 改成預錄的結果，那場錄影花了超久時間，一路錄到差不多跨日才結束。 結果 結果 時間がかかる 花費時間、耗時 日付をまたぐ 跨日、超過午夜十二點 動詞た形 ＋ 結果 做了…之後的結果，導致… やばい、ライブに向けて喉の温存と、あの生活リズムの矯正をしないといけないのに、まずいとか思いながら、 我心裡一邊想著「糟了，明明為了演唱會得保養喉嚨、還要矯正生活作息才行，這下不妙」， 喉 喉嚨 温存 保留實力、保養愛惜（體力或喉嚨） 生活リズム 生活作息、生理時鐘 矯正 矯正、調整回正軌 名詞 ＋ に向けて 為了迎接…、朝著（某活動／目標）做準備 ～ないといけないのに 明明必須要…的說（卻事與願違） ちょっとバタバタ忙しかったですけれども、ライブ当日も「いけるか、いけるか」と思いながらも、「いや、かましたったで！」と、 雖然過程有點手忙腳亂地忙成一團，到了演唱會當天雖然心裡也想著「行不行啊、撐得住嗎」，最後還是霸氣地「老娘直接炸場啦！」， バタバタ 手忙腳亂、奔波忙碌的樣子 当日 當天 まずい 不妙、糟糕（除了不好吃，口語超常指狀況不妙） かます 霸氣秀一波、炸場、給對方震撼表現 動詞ます形去ます ＋ ながらも 雖然一邊…但同時還是… はい、いい感じだったんじゃないかなと思いますよ。 嗯，我覺得最後表現得還挺不錯的吧！ いい感じ 感覺很棒、狀態很不錯 いける 行得通、撐得住、沒問題 忙しい 忙碌的 普通形 ＋ んじゃないかなと思います 我覺得應該算是…吧（成熟謙虛的自我肯定）"
     }
   ]
 }
