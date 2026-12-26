@@ -1544,6 +1544,13 @@
                 ytBgmPlayer.seekTo(OPENING_SYNC.ytStart, true);
                 ytBgmPlayer.playVideo();
               } catch {}
+            } else if (ev.data === 0 && state.phase === "ended" && IS_MOBILE_SINGLE_AUDIO && state.finaleSongActive && state.overlayActive) {
+              clearTimeout(state.finaleAutoExitTimer);
+              state.finaleAutoExitTimer = setTimeout(() => {
+                if (state.overlayActive && state.phase === "ended") {
+                  completeAndEnterZone();
+                }
+              }, 1100);
             }
           }
         }
@@ -1594,6 +1601,7 @@
 
     if (!ytFinalePlayer) {
       const mvVars = { playsinline: 1, controls: 0, rel: 0, modestbranding: 1, iv_load_policy: 3, disablekb: 1 };
+      if (IS_MOBILE_SINGLE_AUDIO) mvVars.mute = 1;
       if (originParam) mvVars.origin = originParam;
       ytFinalePlayer = new window.YT.Player("rcYtFinaleMvMount", {
         width: "100%",
@@ -1604,7 +1612,7 @@
           onReady: () => {
             ytFinaleReady = true;
             ytFinalePlayer.setVolume(0);
-            if (state.muted) ytFinalePlayer.mute();
+            if (state.muted || IS_MOBILE_SINGLE_AUDIO) ytFinalePlayer.mute();
             if (state.phase === "ended" && state.overlayActive) {
               startFinaleMvDeck(false);
             } else if (state.finalePrewarmed && state.overlayActive) {
@@ -1632,6 +1640,34 @@
   function startFinaleMvDeck(isPrewarm) {
     if (!isPrewarm) {
       state.finaleSongActive = true;
+      // On mobile (iOS/Android), route 『微熱』 audio through the ALREADY-UNLOCKED ytBgmPlayer deck so
+      // mobile autoplay policy never mutes or blocks the ending song, while ytFinalePlayer plays muted video visually!
+      if (IS_MOBILE_SINGLE_AUDIO) {
+        state.finalePrewarmed = false;
+        state.finaleCurrentVol = 18;
+        state.lastSentFinaleVol = -1;
+        ensureYouTubeApi(true);
+        if (ytBgmReady && ytBgmPlayer && ytBgmPlayer.loadVideoById) {
+          state.currentBgmVid = FINALE_MV.vid;
+          ytBgmCuedVid = FINALE_MV.vid;
+          state.bgmStarted = true;
+          try {
+            if (state.muted) ytBgmPlayer.mute();
+            else ytBgmPlayer.unMute();
+            ytBgmPlayer.setVolume(state.muted ? 0 : 18);
+            ytBgmPlayer.loadVideoById({ videoId: FINALE_MV.vid, startSeconds: FINALE_MV.start });
+          } catch {}
+        }
+        if (ytFinaleReady && ytFinalePlayer && ytFinalePlayer.loadVideoById) {
+          try {
+            ytFinalePlayer.mute();
+            ytFinalePlayer.setVolume(0);
+            ytFinalePlayer.loadVideoById({ videoId: FINALE_MV.vid, startSeconds: FINALE_MV.start });
+          } catch {}
+        }
+        return;
+      }
+
       if (ytBgmReady && ytBgmPlayer && ytBgmPlayer.pauseVideo) {
         try { ytBgmPlayer.pauseVideo(); } catch {}
       }
@@ -1653,9 +1689,9 @@
     ensureYouTubeApi();
     if (!ytFinaleReady || !ytFinalePlayer || !ytFinalePlayer.loadVideoById) return;
     try {
-      if (state.muted || (isPrewarm && IS_MOBILE_SINGLE_AUDIO)) ytFinalePlayer.mute();
+      if (state.muted || IS_MOBILE_SINGLE_AUDIO) ytFinalePlayer.mute();
       else ytFinalePlayer.unMute();
-      ytFinalePlayer.setVolume(isPrewarm || state.muted ? 0 : 12);
+      ytFinalePlayer.setVolume(isPrewarm || state.muted || IS_MOBILE_SINGLE_AUDIO ? 0 : 12);
       ytFinalePlayer.loadVideoById({ videoId: FINALE_MV.vid, startSeconds: FINALE_MV.start });
     } catch {}
   }
@@ -1737,15 +1773,16 @@
       const targetFin = state.muted ? 0 : 84;
       state.finaleCurrentVol += (targetFin - state.finaleCurrentVol) * (1 - Math.exp(-safeDt / 0.85));
       const vInt = Math.round(clamp(state.finaleCurrentVol, 0, 100));
-      if (vInt !== state.lastSentFinaleVol && ytFinaleReady && ytFinalePlayer && ytFinalePlayer.setVolume) {
+      const audioDeck = IS_MOBILE_SINGLE_AUDIO ? (ytBgmReady ? ytBgmPlayer : null) : (ytFinaleReady ? ytFinalePlayer : null);
+      if (vInt !== state.lastSentFinaleVol && audioDeck && audioDeck.setVolume) {
         state.lastSentFinaleVol = vInt;
-        try { ytFinalePlayer.setVolume(vInt); } catch {}
+        try { audioDeck.setVolume(vInt); } catch {}
       }
       return;
     }
 
-    // Smooth J-cut audio bridge: swell 『微熱』 MV gently from 0 -> 46 during the final 1.65s of b15's fade-to-black!
-    if (state.finalePrewarmed && state.phase === "flowing") {
+    // Smooth J-cut audio bridge: swell 『微熱』 MV gently from 0 -> 46 during the final 1.65s of b15's fade-to-black (desktop only)!
+    if (state.finalePrewarmed && state.phase === "flowing" && !IS_MOBILE_SINGLE_AUDIO) {
       const bridgeK = smoothstep(clamp((state.outroBlackAlpha - 0.25) / 0.75, 0, 1));
       const targetBridge = (state.muted || state.hold) ? 0 : (46 * bridgeK);
       state.finaleCurrentVol += (targetBridge - state.finaleCurrentVol) * (1 - Math.exp(-safeDt / 0.35));
@@ -3262,7 +3299,7 @@
     [ytVoicePlayer, ytBgmPlayer, ytFinalePlayer].forEach((pl) => {
       if (!pl) return;
       try {
-        if (state.muted || (IS_MOBILE_SINGLE_AUDIO && pl === ytVoicePlayer)) pl.mute();
+        if (state.muted || (IS_MOBILE_SINGLE_AUDIO && (pl === ytVoicePlayer || pl === ytFinalePlayer))) pl.mute();
         else pl.unMute();
       } catch {}
     });
