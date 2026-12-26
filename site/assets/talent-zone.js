@@ -80,6 +80,7 @@
     // Programs tab
     programSub: "zatsudan",
     zatsudanTag: "all",
+    eventTag: "all",
     collabUnit: "all",
     collabMember: "all",
     programYear: "all",
@@ -1311,16 +1312,40 @@
 
   function renderProgramsTab() {
     const { vods, talent, collab_roster, stats } = state.data;
-    const subTabs = [
-      { id: "zatsudan", label: t("subZatsudan", { n: stats.zatsudan_count }) },
-      { id: "event", label: t("subEvent", { n: stats.event_vod_count }) },
-      { id: "collab", label: t("subCollab", { n: stats.collab_vod_count }) },
-    ];
+    const isPekora = talent && talent.slug === "pekora";
+    const matchVodText = (v, re) => re.test(`${v.title || ""} ${v.summary_zh || ""} ${(v.sub_tags || []).join(" ")}`);
+    const PEKO_MAMA_RE = /(マミー|ペコマミー|兔媽|佩可媽|媽媽|母親)/i;
+    const PEKO_WATCHALONG_RE = /(同時視聴|同時視聽|watchalong)/i;
+    const PEKO_COOK_IRL_RE = /(料理|食堂|下廚|烘焙|實拍|実写|鋼普拉|ガンプラ|組裝|開箱|抽卡|一番賞|クッキング)/i;
+    const PEKO_KEIBA_RE = /(競馬|賽馬|有馬記念|有馬紀念|ダービー|日本德比|菊花賞|天皇賞|宝塚記念)/i;
+    const PEKO_TOTSU_RE = /(凸待|逆凸)/i;
+    const PEKO_MAJOR_RE = /(24時間|24小時|二十四小時|週年|周年|生日|生誕|百萬|兩百萬|演唱會|3D\s*LIVE|新衣裝|新衣装|初配信|重大告知|重大發表)/i;
+
+    const pekoMamaVods = isPekora ? vods.filter((v) => matchVodText(v, PEKO_MAMA_RE)) : [];
+    const pekoWatchalongVods = isPekora ? vods.filter((v) => matchVodText(v, PEKO_WATCHALONG_RE)) : [];
+
+    const subTabs = isPekora
+      ? [
+          { id: "pekomama", label: `💖 兔媽（ぺこらマミー） (${pekoMamaVods.length})` },
+          { id: "event", label: t("subEvent", { n: stats.event_vod_count }) },
+          { id: "watchalong", label: `🎬 同時視聽 (${pekoWatchalongVods.length})` },
+          { id: "zatsudan", label: t("subZatsudan", { n: stats.zatsudan_count }) },
+          { id: "collab", label: t("subCollab", { n: stats.collab_vod_count }) },
+        ]
+      : [
+          { id: "zatsudan", label: t("subZatsudan", { n: stats.zatsudan_count }) },
+          { id: "event", label: t("subEvent", { n: stats.event_vod_count }) },
+          { id: "collab", label: t("subCollab", { n: stats.collab_vod_count }) },
+        ];
 
     let filtered = [];
     let extraFilterHtml = "";
 
-    if (state.programSub === "zatsudan") {
+    if (isPekora && state.programSub === "pekomama") {
+      filtered = pekoMamaVods;
+    } else if (isPekora && state.programSub === "watchalong") {
+      filtered = pekoWatchalongVods;
+    } else if (state.programSub === "zatsudan") {
       const base = vods.filter((v) => v.category === "zatsudan");
       const tagCounts = new Map([["all", base.length]]);
       base.forEach((v) => (v.sub_tags || []).forEach((t) => tagCounts.set(t, (tagCounts.get(t) || 0) + 1)));
@@ -1334,7 +1359,30 @@
         .join("")}</div>`;
       filtered = state.zatsudanTag === "all" ? base : base.filter((v) => (v.sub_tags || []).includes(state.zatsudanTag));
     } else if (state.programSub === "event") {
-      filtered = vods.filter((v) => v.category === "event" || v.is_milestone);
+      const base = vods.filter((v) => v.category === "event" || v.is_milestone);
+      if (isPekora) {
+        const buckets = [
+          { id: "all", label: "全部企劃", list: base },
+          { id: "cook_irl", label: "🍳 料理・實拍・開箱", list: base.filter((v) => matchVodText(v, PEKO_COOK_IRL_RE)) },
+          { id: "keiba", label: "🏇 競馬・有馬記念", list: base.filter((v) => matchVodText(v, PEKO_KEIBA_RE)) },
+          { id: "totsu", label: "📞 凸待企劃", list: base.filter((v) => matchVodText(v, PEKO_TOTSU_RE)) },
+          { id: "major", label: "⏱️ 24小時＆大型紀念", list: base.filter((v) => matchVodText(v, PEKO_MAJOR_RE)) },
+        ];
+        const covered = new Set(buckets.slice(1).flatMap((b) => b.list.map((v) => v.video_id)));
+        buckets.push({ id: "other", label: "✨ 其他特別企劃", list: base.filter((v) => !covered.has(v.video_id)) });
+        extraFilterHtml = `<div class="tz-filter-bar">${buckets
+          .map(
+            (b) =>
+              `<button type="button" class="tz-chip ${state.eventTag === b.id ? "active" : ""}" data-event-tag="${esc(b.id)}">
+                ${esc(b.label)}<span class="tz-chip-count">${b.list.length}</span>
+              </button>`
+          )
+          .join("")}</div>`;
+        const activeBucket = buckets.find((b) => b.id === state.eventTag) || buckets[0];
+        filtered = activeBucket.list;
+      } else {
+        filtered = base;
+      }
     } else {
       const base = vods.filter((v) => (v.collabs || []).length > 0);
       const presets = talent.unit_presets || [];
@@ -2768,6 +2816,14 @@
       const zTag = e.target.closest("[data-zatsudan-tag]");
       if (zTag) {
         state.zatsudanTag = zTag.dataset.zatsudanTag;
+        state.programLimit = 36;
+        renderProgramsTab();
+        return;
+      }
+
+      const evTag = e.target.closest("[data-event-tag]");
+      if (evTag) {
+        state.eventTag = evTag.dataset.eventTag;
         state.programLimit = 36;
         renderProgramsTab();
         return;
