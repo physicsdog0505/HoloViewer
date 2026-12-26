@@ -13,6 +13,14 @@
   --accent: var(--oshi-secondary);
 }
 
+/* Keep all main page content strictly above [data-oshi-slot="ambient"] (z-index: 0) */
+.client-main,
+main,
+footer {
+  position: relative;
+  z-index: 1;
+}
+
 :root[data-oshi]:not([data-oshi="none"]) ::selection {
   background: color-mix(in srgb, var(--oshi-primary) 28%, transparent);
 }

@@ -14,6 +14,7 @@
   font-family:Inter,"Noto Sans TC","PingFang TC",system-ui,-apple-system,sans-serif;
   font-size:13px;
   font-weight:700;
+  white-space:nowrap;
   text-decoration:none;
   box-shadow:0 6px 20px rgba(52,44,36,.12);
   backdrop-filter:blur(12px);

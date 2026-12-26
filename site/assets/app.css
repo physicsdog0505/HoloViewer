@@ -870,20 +870,21 @@ html.home-preboot:not(.home-hydrated) #homeDynamic{visibility:hidden}
 }
 
 
-/* Global topbar hierarchy: brand left, status/date right, consistent sizing. */
+/* Global topbar hierarchy: brand left, status/date & controls grouped right. */
 .client-topbar{
-  justify-content:space-between;
-  gap:16px
+  justify-content:flex-start;
+  gap:12px
 }
 .mobile-top-brand{
   margin-left:0;
+  margin-right:auto;
   font-size:18px;
   font-weight:900;
   letter-spacing:-.02em;
   line-height:1
 }
 .top-status{
-  margin-left:auto;
+  margin-left:0;
   font-size:14px;
   line-height:1;
   white-space:nowrap
@@ -891,6 +892,7 @@ html.home-preboot:not(.home-hydrated) #homeDynamic{visibility:hidden}
 @media(min-width:761px){
   .client-topbar::before{
     content:"HoloDocchi";
+    margin-right:auto;
     color:var(--brand-main);
     font-size:18px;
     font-weight:900;
