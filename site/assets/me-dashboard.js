@@ -873,6 +873,7 @@
     if (state.authenticated && state.user) {
       if (guestBanner) guestBanner.hidden = true;
       if (logoutBtnTop) logoutBtnTop.textContent = "登出";
+      { const m = $("meSettingsLogoutBtn"); if (m) m.textContent = "登出帳號"; }
       if (nickSec) nickSec.hidden = false;
       if (idSec) idSec.hidden = false;
       if (banner) banner.textContent = `已登入：${state.user.name || "Google 帳號"}（資料已同步至雲端帳號）`;
@@ -893,6 +894,7 @@
     } else {
       if (guestBanner) guestBanner.hidden = false;
       if (logoutBtnTop) logoutBtnTop.textContent = "登入";
+      { const m = $("meSettingsLogoutBtn"); if (m) m.textContent = "登入帳號"; }
       if (nickSec) nickSec.hidden = true;
       if (idSec) idSec.hidden = true;
       syncToggle.disabled = true;
@@ -2143,6 +2145,13 @@
       });
     }
     const guestBypassBtn = $("meGuestBypassBtn");
+    const settingsLogoutBtn = $("meSettingsLogoutBtn");
+    if (settingsLogoutBtn) {
+      settingsLogoutBtn.addEventListener("click", () => {
+        const top = $("meLogoutBtn");
+        if (top) top.click();
+      });
+    }
     if (guestBypassBtn) {
       guestBypassBtn.addEventListener("click", () => {
         setGuestMode(true);
