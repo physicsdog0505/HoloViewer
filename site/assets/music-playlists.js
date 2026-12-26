@@ -21,41 +21,51 @@
 
   /* ---------------- Pure Core (Exported for Node Unit Tests) ---------------- */
 
+  function roundTenth(val) {
+    const n = Number(val);
+    if (!Number.isFinite(n)) return 0;
+    return Math.round(n * 10) / 10;
+  }
+
   function formatTimeCode(totalSeconds) {
     if (totalSeconds === null || totalSeconds === undefined || !Number.isFinite(Number(totalSeconds))) {
       return "";
     }
-    const s = Math.max(0, Math.floor(Number(totalSeconds)));
-    const hrs = Math.floor(s / 3600);
-    const mins = Math.floor((s % 3600) / 60);
-    const secs = s % 60;
+    const clamped = Math.max(0, roundTenth(Number(totalSeconds)));
+    const whole = Math.floor(clamped);
+    const tenths = Math.round((clamped - whole) * 10);
+    const hrs = Math.floor(whole / 3600);
+    const mins = Math.floor((whole % 3600) / 60);
+    const secs = whole % 60;
     const mm = String(mins).padStart(2, "0");
     const ss = String(secs).padStart(2, "0");
-    return hrs > 0 ? `${hrs}:${mm}:${ss}` : `${mm}:${ss}`;
+    const frac = tenths > 0 ? `.${tenths}` : "";
+    return hrs > 0 ? `${hrs}:${mm}:${ss}${frac}` : `${mm}:${ss}${frac}`;
   }
 
   function parseFlexibleTimeInput(raw) {
     if (raw === null || raw === undefined) return null;
     const str = String(raw).trim();
     if (!str) return null;
-    if (/^\d+$/.test(str)) {
-      const val = parseInt(str, 10);
-      return Number.isFinite(val) && val >= 0 ? val : null;
+    if (/^\d+(?:\.\d+)?$/.test(str)) {
+      const val = parseFloat(str);
+      return Number.isFinite(val) && val >= 0 ? roundTenth(val) : null;
     }
     const parts = str.split(":").map((p) => p.trim());
-    if (parts.some((p) => !/^\d+$/.test(p))) return null;
     if (parts.length === 2) {
+      if (!/^\d+$/.test(parts[0]) || !/^\d+(?:\.\d+)?$/.test(parts[1])) return null;
       const m = parseInt(parts[0], 10);
-      const s = parseInt(parts[1], 10);
-      if (s >= 60) return null;
-      return m * 60 + s;
+      const s = parseFloat(parts[1]);
+      if (!Number.isFinite(s) || s >= 60) return null;
+      return roundTenth(m * 60 + s);
     }
     if (parts.length === 3) {
+      if (!/^\d+$/.test(parts[0]) || !/^\d+$/.test(parts[1]) || !/^\d+(?:\.\d+)?$/.test(parts[2])) return null;
       const h = parseInt(parts[0], 10);
       const m = parseInt(parts[1], 10);
-      const s = parseInt(parts[2], 10);
-      if (m >= 60 || s >= 60) return null;
-      return h * 3600 + m * 60 + s;
+      const s = parseFloat(parts[2]);
+      if (m >= 60 || !Number.isFinite(s) || s >= 60) return null;
+      return roundTenth(h * 3600 + m * 60 + s);
     }
     return null;
   }
@@ -72,11 +82,11 @@
         durationSeconds: DEFAULT_OPEN_DURATION_SEC,
       };
     }
-    const baseStart = Math.max(0, Math.floor(Number(item.base_start_seconds ?? item.start_seconds ?? 0)));
+    const baseStart = Math.max(0, roundTenth(Number(item.base_start_seconds ?? item.start_seconds ?? 0)));
     const rawBaseEnd = item.base_end_seconds !== undefined ? item.base_end_seconds : item.end_seconds;
     const baseEnd =
       rawBaseEnd !== null && rawBaseEnd !== undefined && Number.isFinite(Number(rawBaseEnd))
-        ? Math.max(baseStart + 1, Math.floor(Number(rawBaseEnd)))
+        ? Math.max(roundTenth(baseStart + 0.1), roundTenth(Number(rawBaseEnd)))
         : null;
 
     const isCustomStart =
@@ -88,14 +98,14 @@
       item.custom_end_seconds !== undefined &&
       Number.isFinite(Number(item.custom_end_seconds));
 
-    const effectiveStart = isCustomStart ? Math.max(0, Math.floor(Number(item.custom_start_seconds))) : baseStart;
-    let effectiveEnd = isCustomEnd ? Math.floor(Number(item.custom_end_seconds)) : baseEnd;
+    const effectiveStart = isCustomStart ? Math.max(0, roundTenth(Number(item.custom_start_seconds))) : baseStart;
+    let effectiveEnd = isCustomEnd ? roundTenth(Number(item.custom_end_seconds)) : baseEnd;
     if (effectiveEnd !== null && effectiveEnd <= effectiveStart) {
       effectiveEnd = baseEnd !== null && baseEnd > effectiveStart ? baseEnd : null;
     }
     const durationSeconds =
       effectiveEnd !== null && effectiveEnd > effectiveStart
-        ? effectiveEnd - effectiveStart
+        ? roundTenth(effectiveEnd - effectiveStart)
         : DEFAULT_OPEN_DURATION_SEC;
 
     return {
@@ -1653,7 +1663,7 @@
     startInput.setAttribute("aria-label", T("plTrimStartLabel"));
 
     const syncStartInput = (nextSec) => {
-      draftStart = Math.max(0, Math.floor(Number(nextSec) || 0));
+      draftStart = Math.max(0, roundTenth(Number(nextSec) || 0));
       startInput.value = formatTimeCode(draftStart);
     };
     startInput.addEventListener("change", () => {
@@ -1663,8 +1673,9 @@
     });
 
     const startSteps = el("div", "mz-trim-step-group");
-    for (const delta of [-5, -1, 1, 5]) {
-      const b = el("button", "mz-trim-step-btn", delta > 0 ? `+${delta}s` : `${delta}s`);
+    for (const delta of [-5, -1, -0.5, -0.1, 0.1, 0.5, 1, 5]) {
+      const isFine = Math.abs(delta) < 1;
+      const b = el("button", "mz-trim-step-btn" + (isFine ? " is-fine" : ""), delta > 0 ? `+${delta}s` : `${delta}s`);
       b.type = "button";
       b.onclick = () => {
         const cur = parseFlexibleTimeInput(startInput.value);
@@ -1677,7 +1688,7 @@
     setCurStartBtn.type = "button";
     setCurStartBtn.onclick = () => {
       const t = getLiveVideoTimeFor(item.video_id);
-      if (t !== null) syncStartInput(Math.floor(t));
+      if (t !== null) syncStartInput(roundTenth(t));
       else notify("請先播放此首歌曲，即可直接抓取目前秒數");
     };
 
@@ -1709,7 +1720,7 @@
         endInput.value = "";
         return;
       }
-      draftEnd = Math.max(draftStart + 1, Math.floor(Number(nextSec) || 0));
+      draftEnd = Math.max(roundTenth(draftStart + 0.1), roundTenth(Number(nextSec) || 0));
       endInput.value = formatTimeCode(draftEnd);
     };
     endInput.addEventListener("change", () => {
@@ -1723,8 +1734,9 @@
     });
 
     const endSteps = el("div", "mz-trim-step-group");
-    for (const delta of [-5, -1, 1, 5]) {
-      const b = el("button", "mz-trim-step-btn", delta > 0 ? `+${delta}s` : `${delta}s`);
+    for (const delta of [-5, -1, -0.5, -0.1, 0.1, 0.5, 1, 5]) {
+      const isFine = Math.abs(delta) < 1;
+      const b = el("button", "mz-trim-step-btn" + (isFine ? " is-fine" : ""), delta > 0 ? `+${delta}s` : `${delta}s`);
       b.type = "button";
       b.onclick = () => {
         const cur = parseFlexibleTimeInput(endInput.value);
@@ -1738,7 +1750,7 @@
     setCurEndBtn.type = "button";
     setCurEndBtn.onclick = () => {
       const t = getLiveVideoTimeFor(item.video_id);
-      if (t !== null) syncEndInput(Math.ceil(t));
+      if (t !== null) syncEndInput(roundTenth(t));
       else notify("請先播放此首歌曲，即可直接抓取目前秒數");
     };
 

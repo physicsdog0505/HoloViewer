@@ -81,6 +81,14 @@ function clampInt(val, min, max) {
   return r;
 }
 
+function clampSec(val, min, max) {
+  const n = Number(val);
+  if (!Number.isFinite(n)) return null;
+  const r = Math.round(n * 10) / 10;
+  if (r < min || r > max) return null;
+  return r;
+}
+
 export function computeEffectiveItemWindow(row) {
   const baseStart = Math.max(0, Number(row.base_start_seconds || 0));
   const baseEnd =
@@ -289,14 +297,15 @@ function sanitizeIncomingItem(raw) {
 
   let customStart = null;
   if (raw.custom_start_seconds !== null && raw.custom_start_seconds !== undefined && raw.custom_start_seconds !== "") {
-    customStart = clampInt(raw.custom_start_seconds, 0, MAX_VIDEO_SECONDS);
+    customStart = clampSec(raw.custom_start_seconds, 0, MAX_VIDEO_SECONDS);
     if (customStart === null) return { error: "invalid_custom_start_seconds" };
   }
 
   let customEnd = null;
   if (raw.custom_end_seconds !== null && raw.custom_end_seconds !== undefined && raw.custom_end_seconds !== "") {
-    const minEnd = (customStart !== null ? customStart : baseStart) + 1;
-    customEnd = clampInt(raw.custom_end_seconds, minEnd, MAX_VIDEO_SECONDS);
+    const effStart = customStart !== null ? customStart : baseStart;
+    const minEnd = Math.round((effStart + 0.1) * 10) / 10;
+    customEnd = clampSec(raw.custom_end_seconds, minEnd, MAX_VIDEO_SECONDS);
     if (customEnd === null) return { error: "invalid_custom_end_seconds" };
   }
 
@@ -348,15 +357,16 @@ async function recalculatePlaylistSummary(env, playlistId, now) {
     totalDuration += computeEffectiveItemWindow(r).durationSeconds;
   }
 
+  const totalDurationRounded = Math.round(totalDuration);
   await env.USER_DB.prepare(
     `UPDATE playlists
      SET item_count = ?, total_duration_seconds = ?, cover_video_id = ?, updated_at = ?
      WHERE id = ?`
   )
-    .bind(itemCount, totalDuration, coverVideoId, now, playlistId)
+    .bind(itemCount, totalDurationRounded, coverVideoId, now, playlistId)
     .run();
 
-  return { itemCount, totalDuration, coverVideoId };
+  return { itemCount, totalDuration: totalDurationRounded, coverVideoId };
 }
 
 /* ---------------- Discord OAuth2 Sign-In & Account Linking ---------------- */
@@ -1354,7 +1364,7 @@ async function handlePatchPlaylistItem(request, env, url, playlistId, itemId, he
     if (body.custom_start_seconds === null || body.custom_start_seconds === "") {
       nextCustomStart = null;
     } else {
-      const parsedStart = clampInt(body.custom_start_seconds, 0, MAX_VIDEO_SECONDS);
+      const parsedStart = clampSec(body.custom_start_seconds, 0, MAX_VIDEO_SECONDS);
       if (parsedStart === null) return helpers.jsonResponse({ error: "invalid_custom_start_seconds" }, 400);
       nextCustomStart = parsedStart === baseStart ? null : parsedStart;
     }
@@ -1364,7 +1374,7 @@ async function handlePatchPlaylistItem(request, env, url, playlistId, itemId, he
     if (body.custom_end_seconds === null || body.custom_end_seconds === "") {
       nextCustomEnd = null;
     } else {
-      const parsedEnd = clampInt(body.custom_end_seconds, 1, MAX_VIDEO_SECONDS);
+      const parsedEnd = clampSec(body.custom_end_seconds, 0.1, MAX_VIDEO_SECONDS);
       if (parsedEnd === null) return helpers.jsonResponse({ error: "invalid_custom_end_seconds" }, 400);
       nextCustomEnd = baseEnd !== null && parsedEnd === baseEnd ? null : parsedEnd;
     }

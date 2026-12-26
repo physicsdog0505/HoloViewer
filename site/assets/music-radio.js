@@ -48,11 +48,12 @@
     const list = Array.isArray(items) ? items : [];
     for (let i = 0; i < list.length; i++) {
       const it = list[i];
-      const baseStart = Math.max(0, Math.floor(Number(it.base_start_seconds ?? it.start_seconds ?? 0)));
+      const roundTenth = (v) => Math.round(Number(v) * 10) / 10;
+      const baseStart = Math.max(0, roundTenth(it.base_start_seconds ?? it.start_seconds ?? 0));
       const rawBaseEnd = it.base_end_seconds !== undefined ? it.base_end_seconds : it.end_seconds;
       const baseEnd =
         rawBaseEnd !== null && rawBaseEnd !== undefined && Number.isFinite(Number(rawBaseEnd))
-          ? Math.max(baseStart + 1, Math.floor(Number(rawBaseEnd)))
+          ? Math.max(roundTenth(baseStart + 0.1), roundTenth(rawBaseEnd))
           : null;
       const hasCustomStart =
         it.custom_start_seconds !== null &&
@@ -62,8 +63,8 @@
         it.custom_end_seconds !== null &&
         it.custom_end_seconds !== undefined &&
         Number.isFinite(Number(it.custom_end_seconds));
-      const effectiveStart = hasCustomStart ? Math.max(0, Math.floor(Number(it.custom_start_seconds))) : baseStart;
-      let effectiveEnd = hasCustomEnd ? Math.floor(Number(it.custom_end_seconds)) : baseEnd;
+      const effectiveStart = hasCustomStart ? Math.max(0, roundTenth(it.custom_start_seconds)) : baseStart;
+      let effectiveEnd = hasCustomEnd ? roundTenth(it.custom_end_seconds) : baseEnd;
       if (effectiveEnd !== null && effectiveEnd <= effectiveStart) {
         effectiveEnd = baseEnd !== null && baseEnd > effectiveStart ? baseEnd : null;
       }

@@ -627,7 +627,7 @@
   color: var(--text);
 }
 .mz-trim-time-input {
-  width: 94px;
+  width: 108px;
   height: 32px;
   padding: 0 8px;
   border-radius: 8px;
@@ -641,11 +641,12 @@
 .mz-trim-step-group {
   display: inline-flex;
   align-items: center;
+  flex-wrap: wrap;
   gap: 4px;
 }
 .mz-trim-step-btn {
   height: 30px;
-  padding: 0 8px;
+  padding: 0 7px;
   border-radius: 7px;
   border: 1px solid var(--line);
   background: var(--surface);
@@ -653,6 +654,10 @@
   font-size: 11.5px;
   font-weight: 700;
   cursor: pointer;
+}
+.mz-trim-step-btn.is-fine {
+  background: var(--surface-2);
+  color: var(--muted);
 }
 .mz-trim-step-btn:hover {
   background: var(--accent-soft);
