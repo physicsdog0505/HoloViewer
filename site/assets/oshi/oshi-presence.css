@@ -1,0 +1,428 @@
+/* HoloDocchi Oshi Deep Color Adaptation, Pixel-Art Particles & Responsive Shell Delights
+ * - Deepens primary oshi color identity across desktop rail, mobile bottom dock, topbar,
+ *   buttons, cards, and selection while keeping main content 100% legible.
+ * - Redesigned crisp geometric pixel-framed "H" brand monogram (no bulky full-width blob).
+ * - Adaptive 68-member pixel-art (dot-matrix) ambient particles & subtle dot grid.
+ * - Desktop rail "推" icon + Mobile dock "Home" icon swap to active Oshi's 2D pixel mascot.
+ * - Bottom-right ambient mascot watermark + Left rail mascot companion perch.
+ */
+
+/* Deepen color identity when any oshi is active (data-oshi != "none") */
+:root[data-oshi]:not([data-oshi="none"]) {
+  --brand-main: var(--oshi-primary);
+  --accent: var(--oshi-secondary);
+}
+
+:root[data-oshi]:not([data-oshi="none"]) ::selection {
+  background: color-mix(in srgb, var(--oshi-primary) 28%, transparent);
+}
+
+/* --------------------------------------------------------------------------
+   1. Redesigned HoloDocchi "H" Brand Mark (Crisp 34x34 Pixel-Framed Monogram)
+   -------------------------------------------------------------------------- */
+:root[data-oshi]:not([data-oshi="none"]) .rail-brand {
+  color: var(--oshi-primary);
+}
+
+:root[data-oshi]:not([data-oshi="none"]) .rail-brand .rail-label {
+  color: var(--oshi-primary);
+}
+
+:root[data-oshi]:not([data-oshi="none"]) .rail-brand .rail-icon {
+  position: relative;
+  background: transparent !important;
+  color: var(--oshi-primary) !important;
+  font-family: var(--oshi-heading-font, Inter, sans-serif);
+  font-size: 19px;
+  font-weight: 900;
+  letter-spacing: -0.04em;
+  box-shadow: none !important;
+  z-index: 1;
+}
+
+/* Crisp 34x34 chamfered/pixel-framed square badge centered in the 54x44 cell */
+:root[data-oshi]:not([data-oshi="none"]) .rail-brand .rail-icon::before {
+  content: "";
+  position: absolute;
+  width: 34px;
+  height: 34px;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  border-radius: 6px;
+  border: 2px solid color-mix(in srgb, var(--oshi-primary) 72%, transparent);
+  background: color-mix(in srgb, var(--oshi-primary) 12%, var(--surface, #fffdfa));
+  box-shadow:
+    inset 0 0 0 2px color-mix(in srgb, var(--surface, #fffdfa) 70%, transparent),
+    2px 2px 0 color-mix(in srgb, var(--oshi-secondary) 55%, transparent);
+  z-index: -1;
+  transition: transform 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease;
+}
+
+/* Tiny 5x5 pixel accent square at top-right corner of the H badge */
+:root[data-oshi]:not([data-oshi="none"]) .rail-brand .rail-icon::after {
+  content: "";
+  position: absolute;
+  width: 5px;
+  height: 5px;
+  right: 8px;
+  top: 4px;
+  background: var(--oshi-secondary);
+  box-shadow: 0 0 6px color-mix(in srgb, var(--oshi-secondary) 70%, transparent);
+  pointer-events: none;
+}
+
+:root[data-oshi]:not([data-oshi="none"]) .rail-brand:hover .rail-icon::before {
+  transform: translate(-50%, -50%) translate(-1px, -1px);
+  border-color: var(--oshi-primary);
+  box-shadow:
+    inset 0 0 0 2px color-mix(in srgb, var(--surface, #fffdfa) 75%, transparent),
+    3px 3px 0 color-mix(in srgb, var(--oshi-secondary) 72%, transparent);
+}
+
+/* --------------------------------------------------------------------------
+   2. Desktop Left Rail Adaptation (All Nav Items + Mascot "推" Icon)
+   -------------------------------------------------------------------------- */
+:root[data-oshi]:not([data-oshi="none"]) .client-rail {
+  border-right-color: color-mix(in srgb, var(--oshi-primary) 28%, var(--line, #e6e1da));
+  background: linear-gradient(
+    180deg,
+    color-mix(in srgb, var(--oshi-primary) 11%, var(--surface, #fffdfa)) 0%,
+    color-mix(in srgb, var(--oshi-secondary) 7%, var(--surface, #fffdfa)) 100%
+  );
+}
+
+:root[data-oshi]:not([data-oshi="none"]) .rail-nav a {
+  position: relative;
+  color: color-mix(in srgb, var(--oshi-primary) 22%, var(--muted, #6f6b64));
+  transition: background 0.16s ease, color 0.16s ease, transform 0.16s ease;
+}
+
+:root[data-oshi]:not([data-oshi="none"]) .rail-nav a .rail-icon {
+  transition: transform 0.16s ease, color 0.16s ease;
+}
+
+:root[data-oshi]:not([data-oshi="none"]) .rail-nav a:hover {
+  background: color-mix(in srgb, var(--oshi-primary) 12%, transparent);
+  color: var(--oshi-primary);
+}
+
+:root[data-oshi]:not([data-oshi="none"]) .rail-nav a:hover .rail-icon {
+  transform: scale(1.08);
+}
+
+:root[data-oshi]:not([data-oshi="none"]) .rail-nav a.active {
+  background: color-mix(in srgb, var(--oshi-primary) 17%, transparent) !important;
+  color: var(--oshi-primary) !important;
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--oshi-primary) 34%, transparent);
+}
+
+/* Crisp pixel-style vertical accent indicator on active rail item */
+:root[data-oshi]:not([data-oshi="none"]) .rail-nav a.active::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 10px;
+  bottom: 10px;
+  width: 3px;
+  background: var(--oshi-primary);
+  box-shadow: 0 0 8px color-mix(in srgb, var(--oshi-primary) 65%, transparent);
+}
+
+/* Collab icon mask inherits active/hover oshi color */
+:root[data-oshi]:not([data-oshi="none"]) .rail-nav a[href="/collab"] .rail-icon,
+:root[data-oshi]:not([data-oshi="none"]) .rail-nav a[data-route="multi"] .rail-icon {
+  color: inherit;
+}
+
+/* Swapped 2D Pixel Mascot inside desktop rail "推" icon (clean, optically centered) */
+.client-rail .rail-nav .oshi-nav-mascot {
+  display: grid;
+  place-items: center;
+  width: 28px !important;
+  height: 28px !important;
+  margin: 0 auto;
+  transform: translateY(-1px);
+}
+
+.client-rail .rail-nav .oshi-nav-mascot img,
+.client-rail .rail-nav .oshi-nav-mascot svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: contain;
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+}
+
+/* --------------------------------------------------------------------------
+   3. Mobile Bottom Dock & Mobile Topbar Full Oshi Adaptation
+   -------------------------------------------------------------------------- */
+@media (max-width: 760px) {
+  :root[data-oshi]:not([data-oshi="none"]) .mobile-top-brand {
+    color: var(--oshi-primary) !important;
+    display: inline-flex !important;
+    align-items: center;
+    gap: 6px;
+  }
+
+  :root[data-oshi]:not([data-oshi="none"]) .mobile-top-brand::before {
+    content: "";
+    width: 7px;
+    height: 7px;
+    background: var(--oshi-primary);
+    box-shadow: 3px 3px 0 var(--oshi-secondary);
+    display: inline-block;
+    flex-shrink: 0;
+  }
+
+  :root[data-oshi]:not([data-oshi="none"]) .mobile-bottom-dock {
+    background: color-mix(in srgb, var(--oshi-primary) 12%, rgba(255, 253, 250, 0.66));
+    border: 1px solid color-mix(in srgb, var(--oshi-primary) 34%, rgba(255, 255, 255, 0.72));
+    box-shadow:
+      0 10px 30px rgba(34, 28, 22, 0.16),
+      0 0 14px color-mix(in srgb, var(--oshi-primary) 16%, transparent),
+      inset 0 1px 0 rgba(255, 255, 255, 0.82);
+  }
+
+  :root[data-theme="dark"][data-oshi]:not([data-oshi="none"]) .mobile-bottom-dock,
+  html.dark[data-oshi]:not([data-oshi="none"]) .mobile-bottom-dock {
+    background: color-mix(in srgb, var(--oshi-primary) 16%, rgba(20, 23, 31, 0.72));
+    border-color: color-mix(in srgb, var(--oshi-primary) 42%, rgba(255, 255, 255, 0.14));
+    box-shadow:
+      0 10px 30px rgba(0, 0, 0, 0.42),
+      0 0 16px color-mix(in srgb, var(--oshi-primary) 22%, transparent);
+  }
+
+  :root[data-oshi]:not([data-oshi="none"]) .mobile-bottom-dock a[data-mobile-dock-route="music"] span {
+    background: linear-gradient(
+      140deg,
+      color-mix(in srgb, var(--oshi-primary) 28%, transparent) 0%,
+      color-mix(in srgb, var(--oshi-secondary) 26%, transparent) 100%
+    );
+    color: var(--oshi-primary);
+    border-color: color-mix(in srgb, var(--oshi-primary) 38%, rgba(168, 148, 176, 0.3));
+  }
+
+  :root[data-oshi]:not([data-oshi="none"]) .mobile-bottom-dock a {
+    position: relative;
+    color: color-mix(in srgb, var(--oshi-primary) 35%, var(--muted, #77736c));
+    transition: background 0.15s ease, color 0.15s ease, transform 0.12s ease;
+  }
+
+  :root[data-oshi]:not([data-oshi="none"]) .mobile-bottom-dock a:active {
+    transform: scale(0.92);
+  }
+
+  :root[data-oshi]:not([data-oshi="none"]) .mobile-bottom-dock a.active {
+    color: var(--oshi-primary) !important;
+    background: color-mix(in srgb, var(--oshi-primary) 18%, transparent) !important;
+    box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--oshi-primary) 36%, transparent);
+  }
+
+  /* Crisp 4x4 pixel dot indicator under active mobile dock item */
+  :root[data-oshi]:not([data-oshi="none"]) .mobile-bottom-dock a.active::after {
+    content: "";
+    position: absolute;
+    bottom: 3px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 4px;
+    height: 4px;
+    background: var(--oshi-primary);
+    box-shadow: 0 0 6px var(--oshi-primary);
+  }
+
+  /* Swapped 2D Pixel Mascot on Mobile Home Button (clean, optically aligned with dock icons) */
+  .mobile-bottom-dock a .oshi-dock-mascot {
+    display: grid !important;
+    place-items: center !important;
+    width: 28px !important;
+    height: 28px !important;
+    margin: 0 auto;
+    transform: translateY(-1.5px);
+  }
+
+  .mobile-bottom-dock a .oshi-dock-mascot img,
+  .mobile-bottom-dock a .oshi-dock-mascot svg {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: contain;
+    image-rendering: pixelated;
+    image-rendering: crisp-edges;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   4. Topbar, Buttons, Progress Bars & Cards (Clean, No Header Stripe)
+   -------------------------------------------------------------------------- */
+:root[data-oshi]:not([data-oshi="none"]) .client-topbar {
+  background: color-mix(in srgb, var(--oshi-primary) 7%, rgba(255, 253, 250, 0.94));
+  border-bottom-color: color-mix(in srgb, var(--oshi-primary) 24%, var(--line, #e6e1da));
+}
+
+:root[data-oshi]:not([data-oshi="none"]) .stream-filter-button.active,
+:root[data-oshi]:not([data-oshi="none"]) .me-primary-btn,
+:root[data-oshi]:not([data-oshi="none"]) .me-range-tabs button.active,
+:root[data-oshi]:not([data-oshi="none"]) .me-follow-btn[aria-pressed="true"],
+:root[data-oshi]:not([data-oshi="none"]) .me-picker-chip[aria-pressed="true"],
+:root[data-oshi]:not([data-oshi="none"]) .me-switch input:checked + .me-switch-slider {
+  background: var(--oshi-primary) !important;
+  border-color: var(--oshi-primary) !important;
+  color: #ffffff !important;
+}
+
+:root[data-oshi]:not([data-oshi="none"]) .me-progress-fill {
+  background: linear-gradient(90deg, var(--oshi-primary), var(--oshi-secondary));
+}
+
+:root[data-oshi]:not([data-oshi="none"]) .me-select.active {
+  border-color: var(--oshi-primary);
+  color: var(--oshi-primary);
+}
+
+:root[data-oshi]:not([data-oshi="none"]) .card-box {
+  border-color: color-mix(in srgb, var(--oshi-primary) 24%, rgba(128, 128, 128, 0.14));
+  box-shadow: 0 2px 14px color-mix(in srgb, var(--oshi-primary) 8%, transparent);
+}
+
+:root[data-theme="dark"][data-oshi]:not([data-oshi="none"]) .client-rail,
+html.dark[data-oshi]:not([data-oshi="none"]) .client-rail {
+  background: linear-gradient(
+    180deg,
+    color-mix(in srgb, var(--oshi-primary) 16%, #14171f) 0%,
+    color-mix(in srgb, var(--oshi-secondary) 10%, #14171f) 100%
+  );
+}
+
+:root[data-theme="dark"][data-oshi]:not([data-oshi="none"]) .client-topbar,
+html.dark[data-oshi]:not([data-oshi="none"]) .client-topbar {
+  background: color-mix(in srgb, var(--oshi-primary) 11%, rgba(20, 23, 31, 0.94));
+}
+
+/* --------------------------------------------------------------------------
+   5. Adaptive Pixel-Art / Dot-Matrix Particle Layer (All 68 Members)
+   -------------------------------------------------------------------------- */
+.oshi-pixel-particles {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+  /* Subtle pixel dot-matrix micro-grid texture across ambient backdrop */
+  background-image: radial-gradient(
+    color-mix(in srgb, var(--oshi-primary) 26%, transparent) 1px,
+    transparent 1px
+  );
+  background-size: 20px 20px;
+  opacity: 0.72;
+}
+
+:root[data-theme="dark"] .oshi-pixel-particles,
+html.dark .oshi-pixel-particles {
+  background-image: radial-gradient(
+    color-mix(in srgb, var(--oshi-primary) 30%, transparent) 1px,
+    transparent 1px
+  );
+  opacity: 0.85;
+}
+
+.oshi-px {
+  position: absolute;
+  pointer-events: none;
+  image-rendering: pixelated;
+  animation: oshiPxFloat var(--px-dur, 18s) ease-in-out var(--px-delay, 0s) infinite;
+  opacity: var(--px-op, 0.34);
+}
+
+/* Color roles bound to active Oshi CSS variables */
+.oshi-px--c1 { color: var(--oshi-primary); }
+.oshi-px--c2 { color: var(--oshi-secondary); }
+.oshi-px--c3 { color: var(--oshi-tertiary); }
+
+/* Shape 1: Crisp 4x4 Pixel Block */
+.oshi-px--dot {
+  width: 4px;
+  height: 4px;
+  background: currentColor;
+  box-shadow: 0 0 6px color-mix(in srgb, currentColor 55%, transparent);
+}
+
+/* Shape 2: 3x3 Pixel Cross / Sparkle (+) */
+.oshi-px--sparkle {
+  width: 3px;
+  height: 3px;
+  background: currentColor;
+  box-shadow:
+    -3px 0 0 currentColor,
+     3px 0 0 currentColor,
+     0 -3px 0 currentColor,
+     0  3px 0 currentColor;
+}
+
+/* Shape 3: Hollow Pixel Diamond */
+.oshi-px--diamond {
+  width: 3px;
+  height: 3px;
+  background: transparent;
+  box-shadow:
+     0 -3px 0 currentColor,
+     0  3px 0 currentColor,
+    -3px 0 0 currentColor,
+     3px 0 0 currentColor;
+}
+
+@keyframes oshiPxFloat {
+  0%, 100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(var(--px-dx, 8px), var(--px-dy, -18px), 0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .oshi-px {
+    animation: none;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   6. Bottom-Right Ambient Mascot Watermark (zero interference)
+   -------------------------------------------------------------------------- */
+.oshi-ambient-watermark {
+  position: fixed;
+  right: 18px;
+  bottom: 14px;
+  width: 156px;
+  height: 156px;
+  pointer-events: none;
+  z-index: 0;
+  opacity: 0.09;
+  filter: drop-shadow(0 0 22px var(--oshi-primary));
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.oshi-ambient-watermark img,
+.oshi-ambient-watermark svg {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+}
+
+:root[data-theme="dark"] .oshi-ambient-watermark,
+html.dark .oshi-ambient-watermark {
+  opacity: 0.13;
+}
+
+@media (max-width: 760px) {
+  .oshi-ambient-watermark {
+    width: 96px;
+    height: 96px;
+    right: 8px;
+    bottom: 68px;
+    opacity: 0.06;
+  }
+}

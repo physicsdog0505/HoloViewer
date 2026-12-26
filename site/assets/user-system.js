@@ -1072,18 +1072,30 @@
     if (!userState.loaded) return;
 
     const unreadCount = userState.authenticated ? getUnreadSubtitleNotifs().length : 0;
+    const oshiEngine = global.HoloOshiEngine;
+    const oshiKey = oshiEngine && typeof oshiEngine.loadState === "function" ? oshiEngine.loadState().primaryOshi : "none";
+    const oshiKitMember =
+      oshiEngine && oshiKey && oshiKey !== "none" && typeof oshiEngine.getMember === "function"
+        ? oshiEngine.getMember(oshiKey)
+        : null;
     const oshiProf = userState.primaryOshi && oshiProfilesCache ? oshiProfilesCache.get(userState.primaryOshi) : null;
-    const link = makeEl("a", oshiProf ? "hv-user-btn has-oshi" : "hv-user-btn");
+    const hasAnyOshi = Boolean(oshiKitMember || oshiProf);
+    const link = makeEl("a", hasAnyOshi ? "hv-user-btn has-oshi" : "hv-user-btn");
     link.href = unreadCount > 0 ? "/me/?tab=saved" : "/me/";
+    const oshiName = oshiKitMember ? (oshiKitMember.name_zh || oshiKitMember.name_jp) : (oshiProf ? oshiProf.name : "");
     const label = userState.authenticated
       ? (unreadCount > 0
           ? `${userState.user?.name || "我的帳號"}（${unreadCount} 支收藏影片已完成中文字幕）`
-          : `${userState.user?.name || "我的帳號"}（前往我的專區）`)
-      : "登入 / 我的專區";
+          : `${userState.user?.name || "我的帳號"}${oshiName ? ` · 主推：${oshiName}` : ""}（前往我的專區）`)
+      : (oshiName ? `我的主推：${oshiName}（前往個人專區）` : "登入 / 我的專區");
     link.setAttribute("aria-label", label);
     link.title = label;
 
-    if (oshiProf && oshiProf.avatar_url) {
+    if (oshiKitMember && typeof oshiEngine.createIconElement === "function") {
+      const mascotEl = oshiEngine.createIconElement(oshiKey, { size: 24, usePixelAsset: true });
+      mascotEl.classList.add("hv-user-mascot");
+      link.appendChild(mascotEl);
+    } else if (oshiProf && oshiProf.avatar_url) {
       const img = makeEl("img", "hv-user-avatar");
       img.src = oshiProf.avatar_url;
       img.alt = "";
@@ -1118,6 +1130,7 @@
         .init({ registryUrl: "/assets/oshi/oshi-registry-all-68.json" })
         .then(() => {
           global.HoloOshiEngine.highlightCardsByChannel(document);
+          renderTopbarSlot();
           const homeRoot = document.getElementById("home") || document.getElementById("history");
           if (homeRoot && typeof MutationObserver !== "undefined") {
             let pending = 0;
@@ -1131,6 +1144,7 @@
           }
         })
         .catch(() => {});
+      global.addEventListener("holodocchi:oshi-ready", renderTopbarSlot);
       global.addEventListener("holodocchi:oshi-change", () => {
         global.HoloOshiEngine.highlightCardsByChannel(document);
         renderTopbarSlot();

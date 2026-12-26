@@ -70,9 +70,14 @@
 }
 [data-icon-size="16"] { width: 16px; height: 16px; }
 [data-icon-size="20"] { width: 20px; height: 20px; }
+[data-icon-size="22"] { width: 22px; height: 22px; }
 [data-icon-size="24"] { width: 24px; height: 24px; }
+[data-icon-size="26"] { width: 26px; height: 26px; }
 [data-icon-size="28"] { width: 28px; height: 28px; }
+[data-icon-size="30"] { width: 30px; height: 30px; }
+[data-icon-size="32"] { width: 32px; height: 32px; }
 [data-icon-size="36"] { width: 36px; height: 36px; }
+[data-icon-size="40"] { width: 40px; height: 40px; }
 [data-icon-size="44"] { width: 44px; height: 44px; }
 [data-icon-size="48"] { width: 48px; height: 48px; }
 [data-icon-size="48-wide"] { width: 60px; height: 48px; }
@@ -97,16 +102,26 @@
   position: absolute;
   inset: 0;
   background:
-    radial-gradient(circle at 10% 14%, color-mix(in srgb, var(--oshi-blend-1) 11%, transparent) 0%, transparent 42%),
-    radial-gradient(circle at 88% 82%, color-mix(in srgb, var(--oshi-blend-2) 12%, transparent) 0%, transparent 44%);
+    /* Subtle geometric triangular / angled facets adapting to all 68 members */
+    linear-gradient(128deg, color-mix(in srgb, var(--oshi-primary) 13%, transparent) 0% 24%, transparent 24.2% 100%),
+    linear-gradient(308deg, color-mix(in srgb, var(--oshi-secondary) 12%, transparent) 0% 22%, transparent 22.2% 100%),
+    linear-gradient(218deg, color-mix(in srgb, var(--oshi-tertiary) 7%, transparent) 0% 16%, transparent 16.2% 100%),
+    radial-gradient(circle at 10% 14%, color-mix(in srgb, var(--oshi-primary) 18%, transparent) 0%, transparent 46%),
+    radial-gradient(circle at 90% 84%, color-mix(in srgb, var(--oshi-secondary) 16%, transparent) 0%, transparent 48%);
 }
 [data-oshi-slot="ambient"]::after {
   content: "";
   position: absolute;
   inset: 0;
   background-image: var(--oshi-pattern-image);
-  background-size: var(--oshi-pattern-size);
-  opacity: var(--oshi-pattern-opacity);
+  background-size: var(--oshi-pattern-size, 88px 88px);
+  opacity: 0.15;
+  -webkit-mask-image: radial-gradient(ellipse 92% 92% at 50% 48%, rgba(0, 0, 0, 0.48) 0%, rgba(0, 0, 0, 0.96) 100%);
+  mask-image: radial-gradient(ellipse 92% 92% at 50% 48%, rgba(0, 0, 0, 0.48) 0%, rgba(0, 0, 0, 0.96) 100%);
+}
+:root[data-theme="dark"] [data-oshi-slot="ambient"]::after,
+html.dark [data-oshi-slot="ambient"]::after {
+  opacity: 0.19;
 }
 
 /* --------------------------------------------------------------------------
@@ -228,25 +243,4 @@
   );
 }
 
-/* --------------------------------------------------------------------------
-   2b. Topbar Trim Rail ([data-oshi-slot="shell-topbar"])
-       Zero-shift bottom accent rail for .client-topbar or any header bar
-   -------------------------------------------------------------------------- */
-[data-oshi-slot="shell-topbar"] {
-  position: relative;
-}
-[data-oshi-slot="shell-topbar"]::after {
-  content: "";
-  position: absolute;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  height: 3px;
-  background: var(--oshi-topbar-trim);
-  opacity: 0.92;
-  pointer-events: none;
-  transition: opacity 0.2s ease;
-}
-:root[data-oshi="none"] [data-oshi-slot="shell-topbar"]::after {
-  opacity: 0;
-}
+/* Topbar stays clean without bottom color stripe and preserves sticky positioning */

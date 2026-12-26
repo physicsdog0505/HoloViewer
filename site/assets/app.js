@@ -280,7 +280,7 @@ function route(r,{pushHistory=false,skipHistory=false}={}){
   }
   r='single';
  }
- if(!names[r])r='home';
+ if(!names[r]||r==='single')r='home';
  if(r!=='home')stopHomeHoverPreview();
  const reenteringHistory=r==='history'&&activeRoute&&activeRoute!=='history';
  if(reenteringHistory){
@@ -2918,7 +2918,7 @@ document.querySelectorAll('[data-mobile-dock-route]').forEach(link=>link.addEven
 }
 window.addEventListener('popstate',()=>{
  const p=location.pathname;
- const targetRoute=p==='/history'?'history':p==='/custom-view'?'single':p==='/collab'?'multi':p==='/watchalong'?'watchalong':'home';
+ const targetRoute=p==='/history'?'history':p==='/collab'?'multi':p==='/watchalong'?'watchalong':'home';
  if(targetRoute==='history'){
   const params=new URLSearchParams(location.search),requested=params.get('date');
   $('historyDate').value=historyDateValid(requested)?requested:historyBounds().latest;
@@ -2934,11 +2934,11 @@ renderMulti();
 const hashRoute=location.hash.substring(1).split('?')[0];
 const pathRoute=location.pathname==='/history'?'history':
  location.pathname==='/ptt-today'?(new URLSearchParams(location.search).get('focus')==='1'?'ptt-focus':'ptt'):
- location.pathname==='/custom-view'?(hashRoute==='custom-session'?'custom-session':'single'):
+ location.pathname==='/custom-view'?(hashRoute==='custom-session'?'custom-session':'home'):
  location.pathname==='/collab'?'multi':
  location.pathname==='/watchalong'?'watchalong':
  location.pathname==='/'?'home':'';
-const legacyHashRoute=['home','history','single','multi','watchalong'].includes(hashRoute)?hashRoute:'';
+const legacyHashRoute=['home','history','multi','watchalong'].includes(hashRoute)?hashRoute:'';
 const initialRoute=hashRoute==='custom-session'?'custom-session':legacyHashRoute||pathRoute||hashRoute||'home';
 route(initialRoute);
 

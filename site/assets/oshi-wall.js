@@ -74,78 +74,25 @@
     if (!engine) return;
     const st = engine.loadState();
     const statusEl = $("oshiTryOnStatus");
-    const modeBox = $("oshiModeButtons");
-    const trayBox = $("oshiMultiTray");
     const themeBtn = $("oshiThemeToggleBtn");
 
     statusEl.replaceChildren();
     if (st.primaryOshi && st.primaryOshi !== "none") {
       const m = engine.getMember(st.primaryOshi);
-      const vId = (st.variants && st.variants[st.primaryOshi]) || "default";
-      const vObj = m && m.variants && m.variants[vId];
       if (m) {
-        statusEl.appendChild(engine.createIconElement(st.primaryOshi, { size: 24, usePixelAsset: true }));
+        statusEl.appendChild(engine.createIconElement(st.primaryOshi, { size: 26, usePixelAsset: true }));
         statusEl.appendChild(
-          el("span", "", `目前試穿：#${m.no} ${m.name_jp}（${vObj?.label_zh || vId}）`)
+          el("span", "", `目前主推：${m.signature_emote || ""} #${m.no} ${m.name_jp}（${m.name_zh || ""}）`)
         );
       } else {
-        statusEl.appendChild(el("span", "", `目前試穿：${st.primaryOshi}`));
+        statusEl.appendChild(el("span", "", `目前主推：${st.primaryOshi}`));
       }
     } else {
-      statusEl.appendChild(el("span", "", "目前為 HoloDocchi 預設主題（點下方任意成員即可即時試穿全站皮膚）"));
+      statusEl.appendChild(el("span", "", "目前為預設主題（點下方任意成員即可即時切換全站應援主題）"));
     }
 
     if (themeBtn) {
       themeBtn.textContent = getCurrentThemeMode() === "dark" ? "☀ 切淺色預覽" : "☾ 切深色預覽";
-    }
-
-    modeBox.replaceChildren();
-    for (const mode of MODE_LABELS) {
-      const btn = el("button", "oshi-ctrl-btn", mode.label);
-      btn.type = "button";
-      btn.setAttribute("aria-pressed", String((st.mode || "layered") === mode.id));
-      btn.addEventListener("click", () => {
-        engine.saveState({ mode: mode.id });
-        renderAll();
-      });
-      modeBox.appendChild(btn);
-    }
-
-    trayBox.replaceChildren();
-    trayBox.appendChild(el("span", "oshi-tray-label", `多推托盤（${st.selectedOshis.length}/5）：`));
-    if (st.selectedOshis.length === 0) {
-      trayBox.appendChild(el("span", "oshi-tray-label", "尚未加入多推，點卡片「＋多推托盤」即可並存 2～5 位主推"));
-    } else {
-      for (const key of st.selectedOshis) {
-        const m = engine.getMember(key);
-        if (!m) continue;
-        const isPrimary = st.primaryOshi === key;
-        const pill = el("span", isPrimary ? "oshi-tray-pill is-primary" : "oshi-tray-pill");
-        pill.setAttribute("data-oshi-scope", key);
-        pill.setAttribute("data-oshi-variant", (st.variants && st.variants[key]) || "default");
-        pill.title = "點擊切換為目前主推視角";
-        pill.appendChild(engine.createIconElement(key, { size: 16, usePixelAsset: true }));
-        pill.appendChild(el("span", "", m.name_zh || m.name_jp));
-        pill.addEventListener("click", (e) => {
-          if (e.target.closest(".oshi-tray-remove")) return;
-          engine.saveState({ primaryOshi: key });
-          syncPrimaryWithUserSystem(key);
-          renderAll();
-        });
-        const rm = el("button", "oshi-tray-remove", "×");
-        rm.type = "button";
-        rm.title = "移出托盤";
-        rm.addEventListener("click", (e) => {
-          e.stopPropagation();
-          const nextSelected = st.selectedOshis.filter((k) => k !== key);
-          const nextPrimary = st.primaryOshi === key ? (nextSelected[0] || "none") : st.primaryOshi;
-          engine.saveState({ selectedOshis: nextSelected, primaryOshi: nextPrimary });
-          syncPrimaryWithUserSystem(nextPrimary);
-          renderAll();
-        });
-        pill.appendChild(rm);
-        trayBox.appendChild(pill);
-      }
     }
   }
 
@@ -191,9 +138,8 @@
 
     const mode = getCurrentThemeMode();
     for (const m of filtered) {
-      const variantKeys = Object.keys(m.variants || { default: {} });
-      const activeVar = cardPreviewVariants[m.member_key] || (st.variants && st.variants[m.member_key]) || variantKeys[0] || "default";
-      const vObj = (m.variants && m.variants[activeVar]) || m.variants.default || {};
+      const activeVar = "default";
+      const vObj = (m.variants && m.variants.default) || {};
       const palette = (mode === "dark" ? vObj.dark : vObj.light) || vObj.light || {};
 
       const isPrimary = st.primaryOshi === m.member_key;
@@ -228,8 +174,15 @@
       head.appendChild(names);
 
       const mascotBox = el("div", "oshi-skin-mascot");
-      mascotBox.title = m.icon_slot?.pixel_mascot_available?.svg_file || "原創幾何紋章";
-      mascotBox.appendChild(engine.createIconElement(m.member_key, { size: 28, usePixelAsset: true }));
+      if (m.icon_slot?.placeholder_crest_svg) {
+        const crestEl = engine.createIconElement(m.member_key, { size: 30, usePixelAsset: false });
+        crestEl.title = `個人紋章：${m.icon_slot.crest_title_zh || "原創紋章"}`;
+        mascotBox.appendChild(crestEl);
+        mascotBox.appendChild(el("span", "oshi-skin-mascot-sep"));
+      }
+      const pixEl = engine.createIconElement(m.member_key, { size: 30, usePixelAsset: true });
+      pixEl.title = `2D 像素吉祥物：${m.icon_slot?.pixel_mascot_available?.mascot_name || m.icon_slot?.pixel_mascot_available?.svg_file || ""}`;
+      mascotBox.appendChild(pixEl);
       head.appendChild(mascotBox);
       card.appendChild(head);
 
@@ -250,50 +203,22 @@
         card.appendChild(el("p", "oshi-greeting", m.greeting));
       }
 
-      // 2-Costume Variant switcher
-      const varRow = el("div", "oshi-variant-row");
-      for (const vk of variantKeys) {
-        const vo = m.variants[vk];
-        const vBtn = el("button", "oshi-variant-btn", vo?.label_zh || vk);
-        vBtn.type = "button";
-        vBtn.setAttribute("aria-pressed", String(activeVar === vk));
-        vBtn.addEventListener("click", () => {
-          cardPreviewVariants[m.member_key] = vk;
-          const nextVariants = { ...(engine.loadState().variants || {}), [m.member_key]: vk };
-          engine.saveState({ variants: nextVariants });
-          renderAll();
-        });
-        varRow.appendChild(vBtn);
-      }
-      card.appendChild(varRow);
-
-      // Actions: Try-On / Set Primary + Add to Multi-Tray
+      // Single clean Primary Oshi action (1st default outfit)
       const actions = el("div", "oshi-card-actions");
-      const primaryBtn = el("button", isPrimary ? "oshi-btn-primary" : "", isPrimary ? "✓ 目前主推" : "試穿／設為主推");
+      const primaryBtn = el("button", isPrimary ? "oshi-btn-primary" : "", isPrimary ? "✓ 目前主推（已套用全站）" : "設為主推並套用全站");
       primaryBtn.type = "button";
       primaryBtn.addEventListener("click", () => {
-        const nextVariants = { ...(engine.loadState().variants || {}), [m.member_key]: activeVar };
-        engine.saveState({ primaryOshi: m.member_key, variants: nextVariants });
+        const nextVariants = { ...(engine.loadState().variants || {}), [m.member_key]: "default" };
+        engine.saveState({
+          primaryOshi: m.member_key,
+          selectedOshis: [m.member_key],
+          variants: nextVariants,
+          mode: "single",
+        });
         syncPrimaryWithUserSystem(m.member_key);
         renderAll();
       });
       actions.appendChild(primaryBtn);
-
-      const trayBtn = el("button", "", inTray ? "✓ 已在托盤" : "＋多推托盤");
-      trayBtn.type = "button";
-      trayBtn.addEventListener("click", () => {
-        const cur = engine.loadState();
-        let nextSelected;
-        if (cur.selectedOshis.includes(m.member_key)) {
-          nextSelected = cur.selectedOshis.filter((k) => k !== m.member_key);
-        } else {
-          nextSelected = [...cur.selectedOshis, m.member_key].slice(0, 5);
-        }
-        const nextPrimary = cur.primaryOshi === "none" && nextSelected.length > 0 ? nextSelected[0] : cur.primaryOshi;
-        engine.saveState({ selectedOshis: nextSelected, primaryOshi: nextPrimary });
-        renderAll();
-      });
-      actions.appendChild(trayBtn);
       card.appendChild(actions);
 
       grid.appendChild(card);

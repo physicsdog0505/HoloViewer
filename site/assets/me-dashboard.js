@@ -1927,10 +1927,13 @@
 
     const loginGate = $("meLoginGate");
     const authedContent = $("meAuthedContent");
-    if (!fresh.authenticated && !isGuestMode()) {
+    const logoutBtn = $("meLogoutBtn");
+    isDashboardUnlocked = Boolean(fresh.authenticated || isGuestMode());
+    if (logoutBtn) logoutBtn.hidden = !isDashboardUnlocked;
+
+    if (!isDashboardUnlocked) {
       if (loginGate) {
-        loginGate.hidden = false;
-        const nextPath = `${global.location.pathname || "/me/"}${global.location.search || ""}`;
+        const nextPath = `${global.location.pathname || "/me/"}${activeMeTab === "oshi" ? "" : (global.location.search || "")}`;
         const btn = $("meLoginGateBtn");
         if (btn) {
           btn.href = `/auth/google/start?next=${encodeURIComponent(nextPath)}`;
@@ -1951,14 +1954,11 @@
           }
         }
       }
-      if (authedContent) authedContent.hidden = true;
-      const bar = $("meSavedSelectBar");
-      if (bar) bar.hidden = true;
+      syncMeGateAndPanes();
       return;
     }
 
-    if (loginGate) loginGate.hidden = true;
-    if (authedContent) authedContent.hidden = false;
+    syncMeGateAndPanes();
     renderHeaderAndSettings(fresh);
 
     if (!fresh.authenticated) {
@@ -2295,20 +2295,39 @@
     return { key: "pending", label: "待排程", title: "等待排程檢查字幕" };
   }
 
-  function setActiveMeTab(tabName, updateUrl) {
-    const valid = new Set(["overview", "saved", "settings"]);
-    activeMeTab = valid.has(tabName) ? tabName : "overview";
-    const tabs = $("mePageTabs")?.querySelectorAll("button[data-me-tab]") || [];
-    for (const btn of tabs) {
-      const on = btn.dataset.meTab === activeMeTab;
-      btn.classList.toggle("active", on);
-      btn.setAttribute("aria-selected", String(on));
-    }
+  let isDashboardUnlocked = false;
+
+  function syncMeGateAndPanes() {
+    const loginGate = $("meLoginGate");
+    const authedContent = $("meAuthedContent");
+    const oshiPane = $("mePaneOshi");
     const panes = {
       overview: $("mePaneOverview"),
       saved: $("mePaneSaved"),
       settings: $("mePaneSettings"),
     };
+
+    // "oshi" tab NEVER requires login or guest-mode bypass!
+    if (activeMeTab === "oshi") {
+      if (oshiPane) oshiPane.hidden = false;
+      if (loginGate) loginGate.hidden = true;
+      if (authedContent) authedContent.hidden = true;
+      const bar = $("meSavedSelectBar");
+      if (bar) bar.hidden = true;
+      return;
+    }
+
+    if (oshiPane) oshiPane.hidden = true;
+    if (!isDashboardUnlocked) {
+      if (loginGate) loginGate.hidden = false;
+      if (authedContent) authedContent.hidden = true;
+      const bar = $("meSavedSelectBar");
+      if (bar) bar.hidden = true;
+      return;
+    }
+
+    if (loginGate) loginGate.hidden = true;
+    if (authedContent) authedContent.hidden = false;
     for (const [k, pane] of Object.entries(panes)) {
       if (pane) pane.hidden = k !== activeMeTab;
     }
@@ -2319,6 +2338,18 @@
       updateSavedSelectionBar();
       syncSavedNewBadge();
     }
+  }
+
+  function setActiveMeTab(tabName, updateUrl) {
+    const valid = new Set(["overview", "saved", "oshi", "settings"]);
+    activeMeTab = valid.has(tabName) ? tabName : "overview";
+    const tabs = $("mePageTabs")?.querySelectorAll("button[data-me-tab]") || [];
+    for (const btn of tabs) {
+      const on = btn.dataset.meTab === activeMeTab;
+      btn.classList.toggle("active", on);
+      btn.setAttribute("aria-selected", String(on));
+    }
+    syncMeGateAndPanes();
     if (updateUrl && global.history && typeof global.history.replaceState === "function") {
       const u = new URL(global.location.href);
       if (activeMeTab === "overview") u.searchParams.delete("tab");

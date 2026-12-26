@@ -21,8 +21,8 @@
   --oshi-mono-font: "JetBrains Mono", ui-monospace, monospace;
   --oshi-topbar-trim: linear-gradient(90deg, #2f74c0 0 42%, #7cc0ff 42% 66%, #ec6aa0 66% 86%, #f0b429 86% 100%);
   /* Original 4-point star & musical staff subtle ambient pattern (Zero Infringement) */
-  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 80 80'%3E%3Cg fill='none' stroke='%232f74c0' stroke-width='1'%3E%3Cpath d='M0 24h80M0 32h80' opacity='.22'/%3E%3Cpath d='M40 8l3 10 10 3-10 3-3 10-3-10-10-3 10-3z' fill='%23f0b429' fill-opacity='.38' stroke='%232f74c0' stroke-opacity='.55'/%3E%3Ccircle cx='14' cy='60' r='2.5' fill='%23ec6aa0' fill-opacity='.55' stroke='none'/%3E%3Ccircle cx='66' cy='58' r='2' fill='%232f74c0' fill-opacity='.45' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
-  --oshi-pattern-size: 80px 80px;
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%232f74c0' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%23ec6aa0' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%232f74c0' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Cpath d='M12 2.2l2.7 7.1 7.1 2.7-7.1 2.7L12 21.8l-2.7-7.1-7.1-2.7 7.1-2.7L12 2.2Z' fill='%232f74c0' fill-opacity='0.95' stroke='none'/%3E%3Ccircle cx='18.6' cy='5.4' r='1.35' fill='%232f74c0' stroke='none'/%3E%3Ccircle cx='5.6' cy='18.4' r='1.15' fill='%232f74c0' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
+  --oshi-pattern-size: 88px 88px;
   --oshi-pattern-opacity: 0.08;
   --oshi-card-inset-shadow:
     inset 0 0 0 1px rgba(47, 116, 192, 0.2),
@@ -61,6 +61,7 @@
   --oshi-card-inset-shadow:
     inset 0 0 0 1px rgba(90, 162, 242, 0.28),
     inset 0 1px 0 rgba(255, 209, 92, 0.32);
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%235aa2f2' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%23ff85b8' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%235aa2f2' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Cpath d='M12 2.2l2.7 7.1 7.1 2.7-7.1 2.7L12 21.8l-2.7-7.1-7.1-2.7 7.1-2.7L12 2.2Z' fill='%235aa2f2' fill-opacity='0.95' stroke='none'/%3E%3Ccircle cx='18.6' cy='5.4' r='1.35' fill='%235aa2f2' stroke='none'/%3E%3Ccircle cx='5.6' cy='18.4' r='1.15' fill='%235aa2f2' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
 }
 
 :root[data-oshi="01_tokino_sora"][data-theme="dark"] {
@@ -123,43 +124,45 @@
    ========================================================================== */
 [data-oshi="02_roboco"],
 [data-oshi-scope="02_roboco"] {
-  --oshi-primary: #ee2845;
-  --oshi-secondary: #ffba26;
-  --oshi-tertiary: #1fc786;
-  --oshi-glow: rgba(238, 40, 69, 0.18);
+  --oshi-primary: #c94b7a;
+  --oshi-secondary: #7b68b8;
+  --oshi-tertiary: #d99b52;
+  --oshi-glow: rgba(201, 75, 122, 0.22);
   --oshi-heading-font: "Chakra Petch", "Noto Sans TC", sans-serif;
-  --oshi-topbar-trim: linear-gradient(90deg, #ee2845 0 36%, #ffba26 36% 76%, #39df9d 76% 100%);
-  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='72' height='72' viewBox='0 0 72 72'%3E%3Cg fill='none' stroke='%23ee2845' stroke-width='1'%3E%3Cpath d='M8 0v22l10 10h24' opacity='.45'/%3E%3Ccircle cx='42' cy='32' r='2.5' fill='%23ffba26'/%3E%3Cpath d='M64 72V48L54 38' opacity='.35'/%3E%3C/g%3E%3C/svg%3E");
-  --oshi-pattern-size: 72px 72px;
-  --oshi-pattern-opacity: 0.075;
-  --oshi-card-inset-shadow: inset 0 0 0 1px rgba(255, 186, 38, 0.22);
+  --oshi-topbar-trim: linear-gradient(90deg, #c94b7a 0 42%, #7b68b8 42% 78%, #d99b52 78% 100%);
+  /* Robosa head lightning bolt & subtle tech spark pattern */
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%23c94b7a' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%237b68b8' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%23c94b7a' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Cpath d='M14.2 2.2L5.5 13.4h5.9l-1.6 8.4 8.7-11.2h-5.9l1.6-8.4Z' fill='%23c94b7a' fill-opacity='0.95' stroke='none'/%3E%3Cpath d='M19.2 3.5l.7 1.6 1.6.7-1.6.7-.7 1.6-.7-1.6-1.6-.7 1.6-.7Z' fill='%23c94b7a' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
+  --oshi-pattern-size: 88px 88px;
+  --oshi-pattern-opacity: 0.08;
+  --oshi-card-inset-shadow: inset 0 0 0 1px rgba(123, 104, 184, 0.24);
   --oshi-card-corner-bg:
-    linear-gradient(to right, rgba(238, 40, 69, 0.5) 2px, transparent 2px),
-    linear-gradient(to bottom, rgba(238, 40, 69, 0.5) 2px, transparent 2px),
-    linear-gradient(to left, rgba(255, 186, 38, 0.6) 2px, transparent 2px),
-    linear-gradient(to top, rgba(255, 186, 38, 0.6) 2px, transparent 2px);
+    linear-gradient(to right, rgba(201, 75, 122, 0.55) 2px, transparent 2px),
+    linear-gradient(to bottom, rgba(201, 75, 122, 0.55) 2px, transparent 2px),
+    linear-gradient(to left, rgba(123, 104, 184, 0.55) 2px, transparent 2px),
+    linear-gradient(to top, rgba(123, 104, 184, 0.55) 2px, transparent 2px);
   --oshi-card-corner-pos: 6px 6px, 6px 6px, calc(100% - 6px) calc(100% - 6px), calc(100% - 6px) calc(100% - 6px);
   --oshi-card-corner-size: 10px 2px, 2px 10px, 10px 2px, 2px 10px;
 }
 
 :root[data-oshi="02_roboco"][data-theme="light"] {
-  --bg: #f3edf5;
+  --bg: #f4f0f7;
   --surface: #fdfbfe;
-  --surface-2: #eae0ef;
-  --brand-main: #d82c66;
+  --surface-2: #ebe4f2;
+  --brand-main: #c94b7a;
 }
 :root[data-oshi="02_roboco"][data-theme="dark"],
 :root[data-theme="dark"] [data-oshi-scope="02_roboco"] {
-  --oshi-primary: #ff4769;
-  --oshi-secondary: #ffbd34;
-  --oshi-tertiary: #39df9d;
-  --oshi-glow: rgba(255, 71, 105, 0.24);
+  --oshi-primary: #e86b99;
+  --oshi-secondary: #a594e0;
+  --oshi-tertiary: #eab46b;
+  --oshi-glow: rgba(232, 107, 153, 0.26);
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%23e86b99' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%23a594e0' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%23e86b99' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Cpath d='M14.2 2.2L5.5 13.4h5.9l-1.6 8.4 8.7-11.2h-5.9l1.6-8.4Z' fill='%23e86b99' fill-opacity='0.95' stroke='none'/%3E%3Cpath d='M19.2 3.5l.7 1.6 1.6.7-1.6.7-.7 1.6-.7-1.6-1.6-.7 1.6-.7Z' fill='%23e86b99' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
 }
 :root[data-oshi="02_roboco"][data-theme="dark"] {
-  --bg: #110d17;
-  --surface: #1b1524;
-  --surface-2: #271e35;
-  --brand-main: #ff5988;
+  --bg: #120f1a;
+  --surface: #1c1726;
+  --surface-2: #282136;
+  --brand-main: #e86b99;
 }
 
 /* Variant 2: Hoodie Cozy (慵懶連帽衫・居家暖光副風格) */
@@ -204,8 +207,8 @@
   --oshi-mono-font: "JetBrains Mono", ui-monospace, monospace;
   --oshi-topbar-trim: repeating-linear-gradient(90deg, #c93b63 0 24px, #d95b96 24px 42px, #2699a8 42px 56px, transparent 56px 60px);
   /* Original Pioneer Geo-Coordinate Grid & Soundwave Pulse SVG pattern */
-  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='84' height='84' viewBox='0 0 84 84'%3E%3Cg fill='none' stroke='%23c93b63' stroke-width='1'%3E%3Cpath d='M42 0v84M0 42h84' stroke-dasharray='2 6' opacity='.35'/%3E%3Ccircle cx='42' cy='42' r='14' stroke='%232699a8' opacity='.42'/%3E%3Cpath d='M36 42h12M42 36v12' stroke='%23c93b63' opacity='.65'/%3E%3Cpath d='M12 70l6-8 6 12 6-10 6 6' stroke='%23d95b96' opacity='.45'/%3E%3C/g%3E%3C/svg%3E");
-  --oshi-pattern-size: 84px 84px;
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%23c93b63' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%232699a8' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%23c93b63' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Cpath d='M5.2 19L18.2 6M18.8 19L5.8 6'/%3E%3Cpath d='M14.5 4.2c2.1.4 3.9 2.2 4.3 4.3l-2.6 1-2.7-2.7 1-2.6ZM9.5 4.2C7.4 4.6 5.6 6.4 5.2 8.5l2.6 1 2.7-2.7-1-2.6Z' fill='%23c93b63' fill-opacity='0.84'/%3E%3Cpath d='M12 15.2l1 2.1 2.1 1-2.1 1-1 2.1-1-2.1-2.1-1 2.1-1 1-2.1Z' fill='%23c93b63' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
+  --oshi-pattern-size: 88px 88px;
   --oshi-pattern-opacity: 0.075;
   --oshi-card-inset-shadow:
     inset 0 0 0 1px rgba(201, 59, 99, 0.22),
@@ -244,6 +247,7 @@
   --oshi-card-inset-shadow:
     inset 0 0 0 1px rgba(242, 87, 130, 0.28),
     inset 0 -2px 0 rgba(67, 204, 217, 0.28);
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%23f25782' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%2343ccd9' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%23f25782' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Cpath d='M5.2 19L18.2 6M18.8 19L5.8 6'/%3E%3Cpath d='M14.5 4.2c2.1.4 3.9 2.2 4.3 4.3l-2.6 1-2.7-2.7 1-2.6ZM9.5 4.2C7.4 4.6 5.6 6.4 5.2 8.5l2.6 1 2.7-2.7-1-2.6Z' fill='%23f25782' fill-opacity='0.84'/%3E%3Cpath d='M12 15.2l1 2.1 2.1 1-2.1 1-1 2.1-1-2.1-2.1-1 2.1-1 1-2.1Z' fill='%23f25782' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
 }
 
 :root[data-oshi="03_azki"][data-theme="dark"] {
@@ -322,8 +326,8 @@
   --oshi-mono-font: "JetBrains Mono", ui-monospace, monospace;
   --oshi-topbar-trim: repeating-linear-gradient(90deg, #e24a84 0 22px, #ff9ec2 22px 34px, #d6334c 34px 48px, #eab032 48px 54px);
   /* Original stylized sakura petals & cyber-shrine lattice SVG pattern */
-  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='76' height='76' viewBox='0 0 76 76'%3E%3Cg fill='none' stroke='%23e24a84' stroke-width='1'%3E%3Cpath d='M0 38h76M38 0v76' stroke-dasharray='2 8' opacity='.26'/%3E%3Cpath d='M22 16c4 0 7 4 4 9-3-1-6-4-4-9z' fill='%23e24a84' fill-opacity='.38' stroke='none'/%3E%3Cpath d='M56 50c4-1 8 3 5 8-3 0-7-3-5-8z' fill='%23d6334c' fill-opacity='.34' stroke='none'/%3E%3Ccircle cx='38' cy='38' r='3' fill='%23eab032' fill-opacity='.52' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
-  --oshi-pattern-size: 76px 76px;
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%23e24a84' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%23d6334c' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%23e24a84' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Cpath d='M12.0 9.0Q8.1 4.1 10.5 2.3L12.0 4.5L13.5 2.3Q15.9 4.1 12.0 9.0Z M14.9 11.1Q18.3 5.9 20.7 7.6L19.1 9.7L21.7 10.5Q20.7 13.2 14.9 11.1Z M13.8 14.4Q19.8 16.1 18.9 18.9L16.4 18.1L16.4 20.7Q13.5 20.7 13.8 14.4Z M10.2 14.4Q10.5 20.7 7.6 20.7L7.6 18.1L5.1 18.9Q4.2 16.1 10.2 14.4Z M9.1 11.1Q3.3 13.2 2.3 10.5L4.9 9.7L3.3 7.6Q5.7 5.9 9.1 11.1Z' fill='%23e24a84' fill-opacity='0.95' stroke='none'/%3E%3Ccircle cx='12' cy='12' r='1.5' fill='%23e24a84' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
+  --oshi-pattern-size: 88px 88px;
   --oshi-pattern-opacity: 0.085;
   --oshi-card-inset-shadow:
     inset 0 0 0 1px rgba(226, 74, 132, 0.24),
@@ -362,6 +366,7 @@
   --oshi-card-inset-shadow:
     inset 0 0 0 1px rgba(255, 107, 163, 0.3),
     inset 0 0 0 3px rgba(255, 208, 89, 0.16);
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%23ff6ba3' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%23ff4d6a' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%23ff6ba3' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Cpath d='M12.0 9.0Q8.1 4.1 10.5 2.3L12.0 4.5L13.5 2.3Q15.9 4.1 12.0 9.0Z M14.9 11.1Q18.3 5.9 20.7 7.6L19.1 9.7L21.7 10.5Q20.7 13.2 14.9 11.1Z M13.8 14.4Q19.8 16.1 18.9 18.9L16.4 18.1L16.4 20.7Q13.5 20.7 13.8 14.4Z M10.2 14.4Q10.5 20.7 7.6 20.7L7.6 18.1L5.1 18.9Q4.2 16.1 10.2 14.4Z M9.1 11.1Q3.3 13.2 2.3 10.5L4.9 9.7L3.3 7.6Q5.7 5.9 9.1 11.1Z' fill='%23ff6ba3' fill-opacity='0.95' stroke='none'/%3E%3Ccircle cx='12' cy='12' r='1.5' fill='%23ff6ba3' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
 }
 
 :root[data-oshi="04_sakura_miko"][data-theme="dark"] {
@@ -435,7 +440,7 @@
   --oshi-mono-font: "JetBrains Mono", ui-monospace, monospace;
   --oshi-topbar-trim: linear-gradient(90deg, #162f78 0 18%, #2451c7 18% 58%, #1fb6e0 58% 86%, #f5cc66 86% 100%);
   /* Original comet diagonal streak & diamond gemstone facet SVG pattern */
-  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cg fill='none' stroke='%232451c7' stroke-width='1'%3E%3Cpath d='M10 78L78 10' stroke='%231fb6e0' stroke-dasharray='4 6' opacity='.38'/%3E%3Cpath d='M44 18l12 18-12 18-12-18z' stroke='%232451c7' opacity='.42'/%3E%3Cpath d='M44 26l4 10 10 4-10 4-4 10-4-10-10-4 10-4z' fill='%23f5cc66' fill-opacity='.34' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%232451c7' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%231fb6e0' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%232451c7' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Cpath d='M15.8 2.8l1.6 3.8 3.8 1.6-3.8 1.6-1.6 3.8-1.6-3.8-3.8-1.6 3.8-1.6 1.6-3.8Z' fill='%232451c7' stroke='none'/%3E%3Cpath d='M12.2 10.8L3.5 19.5M15 13.6l-6.6 6.6M9.4 8L4 13.4' stroke-width='2.1'/%3E%3C/g%3E%3C/svg%3E");
   --oshi-pattern-size: 88px 88px;
   --oshi-pattern-opacity: 0.08;
   --oshi-card-inset-shadow:
@@ -472,6 +477,7 @@
   --oshi-card-inset-shadow:
     inset 0 0 0 1px rgba(78, 138, 255, 0.32),
     inset 0 1px 0 rgba(56, 217, 255, 0.36);
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%234e8aff' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%2338d9ff' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%234e8aff' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Cpath d='M15.8 2.8l1.6 3.8 3.8 1.6-3.8 1.6-1.6 3.8-1.6-3.8-3.8-1.6 3.8-1.6 1.6-3.8Z' fill='%234e8aff' stroke='none'/%3E%3Cpath d='M12.2 10.8L3.5 19.5M15 13.6l-6.6 6.6M9.4 8L4 13.4' stroke-width='2.1'/%3E%3C/g%3E%3C/svg%3E");
 }
 
 :root[data-oshi="05_hoshimachi_suisei"][data-theme="dark"] {
@@ -560,8 +566,8 @@
   --oshi-mono-font: "JetBrains Mono", ui-monospace, monospace;
   --oshi-topbar-trim: linear-gradient(90deg, #2f8f5b 0 46%, #74c997 46% 68%, #d49d2a 68% 90%, #d64b5c 90% 100%);
   /* Original elven geometric arcane ring & leaf-diamond SVG pattern */
-  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 80 80'%3E%3Cg fill='none' stroke='%232f8f5b' stroke-width='1'%3E%3Ccircle cx='40' cy='40' r='18' stroke-dasharray='3 4' opacity='.42'/%3E%3Cpath d='M40 16L64 40L40 64L16 40Z' stroke='%23d49d2a' opacity='.42'/%3E%3Ccircle cx='40' cy='40' r='3' fill='%23d64b5c' fill-opacity='.45' stroke='none'/%3E%3Cpath d='M8 8l6 6M72 72l-6-6' opacity='.35'/%3E%3C/g%3E%3C/svg%3E");
-  --oshi-pattern-size: 80px 80px;
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%232f8f5b' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%23d49d2a' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%232f8f5b' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Cpath d='M12 8.2c-2.6-1.4-6.2.4-6.2 4.4 0 4.2 2.8 7.6 6.2 6.8 3.4.8 6.2-2.6 6.2-6.8 0-4-3.6-5.8-6.2-4.4Z' fill='%232f8f5b' fill-opacity='0.95' stroke='none'/%3E%3Cpath d='M12 8.2c0-2.1 1.1-3.7 2.8-4.4' stroke-width='1.9'/%3E%3Cpath d='M12.1 5.5c-1.9-1.7-3.9-1.4-4.5.4 1.7 1 3.3.8 4.5-.4Z' fill='%232f8f5b' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
+  --oshi-pattern-size: 88px 88px;
   --oshi-pattern-opacity: 0.08;
   --oshi-card-inset-shadow:
     inset 0 0 0 1px rgba(47, 143, 91, 0.24),
@@ -597,6 +603,7 @@
   --oshi-card-inset-shadow:
     inset 0 0 0 1px rgba(82, 201, 135, 0.3),
     inset 0 0 0 3px rgba(240, 194, 89, 0.16);
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%2352c987' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%23f0c259' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%2352c987' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Cpath d='M12 8.2c-2.6-1.4-6.2.4-6.2 4.4 0 4.2 2.8 7.6 6.2 6.8 3.4.8 6.2-2.6 6.2-6.8 0-4-3.6-5.8-6.2-4.4Z' fill='%2352c987' fill-opacity='0.95' stroke='none'/%3E%3Cpath d='M12 8.2c0-2.1 1.1-3.7 2.8-4.4' stroke-width='1.9'/%3E%3Cpath d='M12.1 5.5c-1.9-1.7-3.9-1.4-4.5.4 1.7 1 3.3.8 4.5-.4Z' fill='%2352c987' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
 }
 
 :root[data-oshi="06_aki_rosenthal"][data-theme="dark"] {
@@ -670,8 +677,8 @@
   --oshi-mono-font: "JetBrains Mono", ui-monospace, monospace;
   --oshi-topbar-trim: repeating-linear-gradient(90deg, #d42c47 0 24px, #ff85a1 24px 36px, #e5a429 36px 48px, #fff5f7 48px 54px);
   /* Original crimson heart & travel postcard stitch SVG pattern */
-  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='72' height='72' viewBox='0 0 72 72'%3E%3Cg fill='none' stroke='%23d42c47' stroke-width='1'%3E%3Cpath d='M36 28c-3-6-12-5-12 2 0 7 12 14 12 14s12-7 12-14c0-7-9-8-12-2z' fill='%23d42c47' fill-opacity='.3' stroke='%23d42c47' stroke-opacity='.55'/%3E%3Cpath d='M4 12h16M52 60h16' stroke='%23e5a429' stroke-dasharray='3 3' opacity='.55'/%3E%3C/g%3E%3C/svg%3E");
-  --oshi-pattern-size: 72px 72px;
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%23d42c47' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%23e5a429' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%23d42c47' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Cpath d='M12 20.2C6.8 16.5 4 13.1 4 9.5A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8 2.5c0 3.6-2.8 7-8 10.7Z' fill='%23d42c47' fill-opacity='0.95' stroke='none'/%3E%3Cpath d='M8.8 5.4L9.5 2.6l2.5 1.8 2.5-1.8.7 2.8H8.8Z' fill='%23d42c47' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
+  --oshi-pattern-size: 88px 88px;
   --oshi-pattern-opacity: 0.08;
   --oshi-card-inset-shadow:
     inset 0 0 0 1px rgba(212, 44, 71, 0.24),
@@ -710,6 +717,7 @@
   --oshi-card-inset-shadow:
     inset 0 0 0 1px rgba(255, 77, 109, 0.3),
     inset 0 0 0 3px rgba(255, 194, 71, 0.16);
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%23ff4d6d' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%23ffc247' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%23ff4d6d' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Cpath d='M12 20.2C6.8 16.5 4 13.1 4 9.5A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8 2.5c0 3.6-2.8 7-8 10.7Z' fill='%23ff4d6d' fill-opacity='0.95' stroke='none'/%3E%3Cpath d='M8.8 5.4L9.5 2.6l2.5 1.8 2.5-1.8.7 2.8H8.8Z' fill='%23ff4d6d' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
 }
 
 :root[data-oshi="07_akai_haato"][data-theme="dark"] {
@@ -788,8 +796,8 @@
   --oshi-mono-font: "JetBrains Mono", ui-monospace, monospace;
   --oshi-topbar-trim: linear-gradient(90deg, #2986c4 0 42%, #8ad4f5 42% 68%, #1da892 68% 88%, #e5b32e 88% 100%);
   /* Original hexagonal snow crystal & geometric fox-ear diamond SVG pattern */
-  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 80 80'%3E%3Cg fill='none' stroke='%232986c4' stroke-width='1'%3E%3Cpath d='M40 16v48M19 28l42 24M61 28L19 52' opacity='.32'/%3E%3Cpolygon points='40,26 52,33 52,47 40,54 28,47 28,33' stroke='%231da892' opacity='.42'/%3E%3Ccircle cx='40' cy='40' r='2.5' fill='%23e5b32e' fill-opacity='.55' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
-  --oshi-pattern-size: 80px 80px;
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%232986c4' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%231da892' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%232986c4' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Cpath fill-rule='evenodd' d='M5.2 3.2L9.6 8.2h4.8l4.4-5 1.2 7.6c.4 2.4-.8 4.5-3 5.8L12 20.6l-5-4c-2.2-1.3-3.4-3.4-3-5.8L5.2 3.2ZM6.6 6.2l-.5 3.6 2.6-1.2-2.1-2.4Zm10.8 0l-2.1 2.4 2.6 1.2-.5-3.6Z' fill='%232986c4' fill-opacity='0.95' stroke='none'/%3E%3Cpath d='M19.8 15.2c1 1.3 1.5 2.1 1.5 2.9a1.5 1.5 0 1 1-3 0c0-.8.5-1.6 1.5-2.9Z' fill='%232986c4' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
+  --oshi-pattern-size: 88px 88px;
   --oshi-pattern-opacity: 0.08;
   --oshi-card-inset-shadow:
     inset 0 0 0 1px rgba(41, 134, 196, 0.24),
@@ -828,6 +836,7 @@
   --oshi-card-inset-shadow:
     inset 0 0 0 1px rgba(77, 180, 245, 0.3),
     inset 0 1px 0 rgba(58, 212, 186, 0.34);
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%234db4f5' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%233ad4ba' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%234db4f5' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Cpath fill-rule='evenodd' d='M5.2 3.2L9.6 8.2h4.8l4.4-5 1.2 7.6c.4 2.4-.8 4.5-3 5.8L12 20.6l-5-4c-2.2-1.3-3.4-3.4-3-5.8L5.2 3.2ZM6.6 6.2l-.5 3.6 2.6-1.2-2.1-2.4Zm10.8 0l-2.1 2.4 2.6 1.2-.5-3.6Z' fill='%234db4f5' fill-opacity='0.95' stroke='none'/%3E%3Cpath d='M19.8 15.2c1 1.3 1.5 2.1 1.5 2.9a1.5 1.5 0 1 1-3 0c0-.8.5-1.6 1.5-2.9Z' fill='%234db4f5' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
 }
 
 :root[data-oshi="08_shirakami_fubuki"][data-theme="dark"] {
@@ -906,8 +915,8 @@
   --oshi-mono-font: "JetBrains Mono", ui-monospace, monospace;
   --oshi-topbar-trim: repeating-linear-gradient(90deg, #d96b1f 0 22px, #eab308 22px 38px, #1fa884 38px 50px, #fff4e6 50px 56px);
   /* Original cheerleader pom-pom starburst & festive ribbon SVG pattern */
-  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='76' height='76' viewBox='0 0 76 76'%3E%3Cg fill='none' stroke='%23d96b1f' stroke-width='1.1'%3E%3Cpath d='M22 14v16M14 22h16M16 16l12 12M28 16L16 28' opacity='.38'/%3E%3Ccircle cx='56' cy='54' r='6' stroke='%231fa884' stroke-dasharray='3 2' opacity='.42'/%3E%3Cpath d='M48 18l16-6' stroke='%23eab308' stroke-width='1.5' opacity='.48'/%3E%3C/g%3E%3C/svg%3E");
-  --oshi-pattern-size: 76px 76px;
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%23d96b1f' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%231fa884' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%23d96b1f' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Crect x='6' y='6.2' width='12' height='11.6' rx='5.6' fill='%23d96b1f' fill-opacity='0.82'/%3E%3Cpath d='M9 4.2h6M9 19.8h6M12 2.5v1.7M12 19.8v2'/%3E%3Cpath d='M6.3 10.2h11.4M6.3 13.8h11.4' stroke-width='1.45'/%3E%3C/g%3E%3C/svg%3E");
+  --oshi-pattern-size: 88px 88px;
   --oshi-pattern-opacity: 0.085;
   --oshi-card-inset-shadow:
     inset 0 0 0 1px rgba(217, 107, 31, 0.24),
@@ -946,6 +955,7 @@
   --oshi-card-inset-shadow:
     inset 0 0 0 1px rgba(255, 141, 59, 0.3),
     inset 0 0 0 3px rgba(255, 210, 77, 0.16);
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%23ff8d3b' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%233ad4ab' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%23ff8d3b' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Crect x='6' y='6.2' width='12' height='11.6' rx='5.6' fill='%23ff8d3b' fill-opacity='0.82'/%3E%3Cpath d='M9 4.2h6M9 19.8h6M12 2.5v1.7M12 19.8v2'/%3E%3Cpath d='M6.3 10.2h11.4M6.3 13.8h11.4' stroke-width='1.45'/%3E%3C/g%3E%3C/svg%3E");
 }
 
 :root[data-oshi="09_natsuiro_matsuri"][data-theme="dark"] {
@@ -1015,9 +1025,10 @@
   --oshi-glow: rgba(177, 138, 215, 0.24);
   --oshi-heading-font: "Shippori Mincho", "Noto Serif TC", Georgia, serif;
   --oshi-topbar-trim: repeating-linear-gradient(90deg, #ce263b 0 18px, #e2b76b 18px 26px, #b18ad7 26px 40px, #ffffff 40px 46px);
-  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'%3E%3Cg fill='none' stroke='%23ce263b' stroke-width='1'%3E%3Cpath d='M32 0L64 32L32 64L0 32Z'/%3E%3Ccircle cx='32' cy='32' r='9'/%3E%3C/g%3E%3C/svg%3E");
-  --oshi-pattern-size: 64px 64px;
-  --oshi-pattern-opacity: 0.06;
+  /* Swirling Japanese Onibi soul-flame & diamond lattice subtle crest pattern */
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%23ce263b' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%23b18ad7' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%23ce263b' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Cpath d='M12.3 1.4C12.5 3.0 11.4 4.0 10.2 4.8C9.1 5.5 9.2 7.0 10.7 7.5C12.4 8.0 14.1 7.2 14.1 5.9C14.1 5.1 13.4 4.6 13.0 3.9C12.7 3.2 12.9 2.2 12.3 1.4Z' fill='%23ce263b' stroke='none'/%3E%3Cpath d='M5.4 7.3C7.4 7.6 9.0 8.9 9.6 10.8C7.7 10.4 6.2 9.1 5.4 7.3ZM18.7 7.1C16.7 7.6 15.0 8.9 14.3 10.8C16.2 10.5 17.8 9.1 18.7 7.1Z' fill='%23ce263b' stroke='none'/%3E%3Cpath d='M4.6 9.5C4.4 12.8 4.0 15.8 4.5 18.3C5.0 20.4 6.7 21.6 9.4 22.0C7.8 20.6 6.8 18.9 6.7 16.8C6.6 15.7 6.9 14.7 7.4 13.9C6.7 14.3 6.1 14.5 5.8 14.1C5.4 12.5 5.2 10.9 4.6 9.5Z' fill='%23ce263b' stroke='none'/%3E%3Cpath d='M19.6 10.1C18.9 13.1 18.6 16.0 18.1 18.2C17.6 20.4 15.8 21.7 12.2 22.0C14.8 21.2 16.1 19.7 16.4 17.3C16.6 15.9 16.4 14.8 16.0 13.9C16.6 14.3 17.1 14.3 17.4 13.9C18.0 12.4 18.7 11.1 19.6 10.1Z' fill='%23ce263b' stroke='none'/%3E%3Cpath d='M10.8 8.0C12.5 9.1 13.1 10.7 12.6 12.0C10.3 13.3 9.1 15.0 9.2 16.9C9.3 18.7 10.5 20.0 12.2 20.5C9.2 20.8 7.1 19.0 7.1 16.4C7.1 14.2 8.6 12.8 10.2 11.6C11.1 10.9 11.2 9.4 10.8 8.0Z' fill='%23ce263b' stroke='none'/%3E%3Cpath d='M11.6 10.6C14.6 10.8 16.7 12.7 16.7 15.3C16.7 17.7 15.0 19.3 13.0 19.3C11.4 19.3 10.4 18.1 10.6 16.6C10.7 15.9 11.2 15.3 11.8 15.3C11.6 16.2 12.1 16.9 12.9 16.9C13.8 16.9 14.4 16.1 14.4 15.2C14.4 13.9 13.1 13.1 11.2 13.3C11.6 12.4 11.8 11.5 11.6 10.6Z' fill='%23ce263b' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
+  --oshi-pattern-size: 88px 88px;
+  --oshi-pattern-opacity: 0.075;
   --oshi-card-inset-shadow:
     inset 0 0 0 2px color-mix(in srgb, var(--surface, #fffcf9) 78%, transparent),
     inset 0 0 0 3px rgba(198, 146, 58, 0.28);
@@ -1036,6 +1047,7 @@
   --oshi-secondary: #c8a8ed;
   --oshi-tertiary: #e2b76b;
   --oshi-glow: rgba(200, 168, 237, 0.28);
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%23e83e56' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%23c8a8ed' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%23e83e56' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Cpath d='M12.3 1.4C12.5 3.0 11.4 4.0 10.2 4.8C9.1 5.5 9.2 7.0 10.7 7.5C12.4 8.0 14.1 7.2 14.1 5.9C14.1 5.1 13.4 4.6 13.0 3.9C12.7 3.2 12.9 2.2 12.3 1.4Z' fill='%23e83e56' stroke='none'/%3E%3Cpath d='M5.4 7.3C7.4 7.6 9.0 8.9 9.6 10.8C7.7 10.4 6.2 9.1 5.4 7.3ZM18.7 7.1C16.7 7.6 15.0 8.9 14.3 10.8C16.2 10.5 17.8 9.1 18.7 7.1Z' fill='%23e83e56' stroke='none'/%3E%3Cpath d='M4.6 9.5C4.4 12.8 4.0 15.8 4.5 18.3C5.0 20.4 6.7 21.6 9.4 22.0C7.8 20.6 6.8 18.9 6.7 16.8C6.6 15.7 6.9 14.7 7.4 13.9C6.7 14.3 6.1 14.5 5.8 14.1C5.4 12.5 5.2 10.9 4.6 9.5Z' fill='%23e83e56' stroke='none'/%3E%3Cpath d='M19.6 10.1C18.9 13.1 18.6 16.0 18.1 18.2C17.6 20.4 15.8 21.7 12.2 22.0C14.8 21.2 16.1 19.7 16.4 17.3C16.6 15.9 16.4 14.8 16.0 13.9C16.6 14.3 17.1 14.3 17.4 13.9C18.0 12.4 18.7 11.1 19.6 10.1Z' fill='%23e83e56' stroke='none'/%3E%3Cpath d='M10.8 8.0C12.5 9.1 13.1 10.7 12.6 12.0C10.3 13.3 9.1 15.0 9.2 16.9C9.3 18.7 10.5 20.0 12.2 20.5C9.2 20.8 7.1 19.0 7.1 16.4C7.1 14.2 8.6 12.8 10.2 11.6C11.1 10.9 11.2 9.4 10.8 8.0Z' fill='%23e83e56' stroke='none'/%3E%3Cpath d='M11.6 10.6C14.6 10.8 16.7 12.7 16.7 15.3C16.7 17.7 15.0 19.3 13.0 19.3C11.4 19.3 10.4 18.1 10.6 16.6C10.7 15.9 11.2 15.3 11.8 15.3C11.6 16.2 12.1 16.9 12.9 16.9C13.8 16.9 14.4 16.1 14.4 15.2C14.4 13.9 13.1 13.1 11.2 13.3C11.6 12.4 11.8 11.5 11.6 10.6Z' fill='%23e83e56' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
 }
 :root[data-oshi="10_nakiri_ayame"][data-theme="dark"] {
   --bg: #140d12;
@@ -1087,8 +1099,8 @@
   --oshi-mono-font: "JetBrains Mono", ui-monospace, monospace;
   --oshi-topbar-trim: linear-gradient(90deg, #7e3794 0 28%, #c93b7b 28% 72%, #f48fb1 72% 88%, #d99b38 88% 100%);
   /* Original demonic infirmary heart-ECG wave & winged diamond SVG pattern */
-  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='84' height='84' viewBox='0 0 84 84'%3E%3Cg fill='none' stroke='%23c93b7b' stroke-width='1'%3E%3Cpath d='M6 44h18l5-12 7 22 6-15 4 5h32' opacity='.36'/%3E%3Cpath d='M42 18c-2.5-4.5-9-3.8-9 1.5 0 5.2 9 10.5 9 10.5s9-5.3 9-10.5c0-5.3-6.5-6-9-1.5z' fill='%237e3794' fill-opacity='.28' stroke='%23c93b7b' stroke-opacity='.5'/%3E%3Ccircle cx='66' cy='66' r='2' fill='%23d99b38' fill-opacity='.55' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
-  --oshi-pattern-size: 84px 84px;
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%23c93b7b' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%237e3794' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%23c93b7b' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Cpath d='M12 11.6L8.4 8 2.8 9.3c1.9 2.2 2.4 4.3 2.1 6.4 2.1-.9 3.7-.7 5 .6L12 18.6l2.1-2.3c1.3-1.3 2.9-1.5 5-.6-.3-2.1.2-4.2 2.1-6.4L15.6 8 12 11.6Z' fill='%23c93b7b' fill-opacity='0.95' stroke='none'/%3E%3Cpath d='M10.1 8.2C9.2 6.5 9.4 5 10.5 4.2M13.9 8.2c.9-1.7.7-3.2-.4-4' stroke-width='1.9'/%3E%3C/g%3E%3C/svg%3E");
+  --oshi-pattern-size: 88px 88px;
   --oshi-pattern-opacity: 0.08;
   --oshi-card-inset-shadow:
     inset 0 0 0 1px rgba(201, 59, 123, 0.24),
@@ -1127,6 +1139,7 @@
   --oshi-card-inset-shadow:
     inset 0 0 0 1px rgba(244, 104, 165, 0.3),
     inset 0 0 0 3px rgba(192, 132, 252, 0.16);
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%23f468a5' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%23c084fc' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%23f468a5' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Cpath d='M12 11.6L8.4 8 2.8 9.3c1.9 2.2 2.4 4.3 2.1 6.4 2.1-.9 3.7-.7 5 .6L12 18.6l2.1-2.3c1.3-1.3 2.9-1.5 5-.6-.3-2.1.2-4.2 2.1-6.4L15.6 8 12 11.6Z' fill='%23f468a5' fill-opacity='0.95' stroke='none'/%3E%3Cpath d='M10.1 8.2C9.2 6.5 9.4 5 10.5 4.2M13.9 8.2c.9-1.7.7-3.2-.4-4' stroke-width='1.9'/%3E%3C/g%3E%3C/svg%3E");
 }
 
 :root[data-oshi="11_yuzuki_choco"][data-theme="dark"] {
@@ -1200,8 +1213,8 @@
   --oshi-mono-font: "JetBrains Mono", ui-monospace, monospace;
   --oshi-topbar-trim: repeating-linear-gradient(90deg, #facc15 0 24px, #0d9488 24px 40px, #dc2626 40px 48px, #ffffff 48px 54px);
   /* Original sporty megaphone soundburst & stadium track stripe SVG pattern */
-  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='76' height='76' viewBox='0 0 76 76'%3E%3Cg fill='none' stroke='%23c78806' stroke-width='1.2'%3E%3Cpath d='M10 66L30 46M18 66L38 46' stroke='%230d9488' opacity='.34'/%3E%3Cpath d='M48 24l12-6v16l-12-6z' fill='%23facc15' fill-opacity='.32'/%3E%3Cpath d='M64 19l5-3M64 24h6M64 29l5 3' stroke='%23dc2626' opacity='.48'/%3E%3C/g%3E%3C/svg%3E");
-  --oshi-pattern-size: 76px 76px;
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%23c78806' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%230d9488' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%23c78806' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Cpath d='M3.8 9L16.8 4.4v13.2L3.8 13V9Z' fill='%23c78806' fill-opacity='0.95' stroke='none'/%3E%3Cpath d='M17.2 7.6c1.6 0 2.7 1.5 2.7 3.4s-1.1 3.4-2.7 3.4M7.8 13.8l1.4 4.6a1.4 1.4 0 0 0 2.6-.6l-.7-2.9' stroke-width='1.85'/%3E%3C/g%3E%3C/svg%3E");
+  --oshi-pattern-size: 88px 88px;
   --oshi-pattern-opacity: 0.085;
   --oshi-card-inset-shadow:
     inset 0 0 0 1px rgba(199, 136, 6, 0.26),
@@ -1240,6 +1253,7 @@
   --oshi-card-inset-shadow:
     inset 0 0 0 1px rgba(250, 204, 21, 0.32),
     inset 0 -2px 0 rgba(45, 212, 191, 0.3);
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%23facc15' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%232dd4bf' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%23facc15' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Cpath d='M3.8 9L16.8 4.4v13.2L3.8 13V9Z' fill='%23facc15' fill-opacity='0.95' stroke='none'/%3E%3Cpath d='M17.2 7.6c1.6 0 2.7 1.5 2.7 3.4s-1.1 3.4-2.7 3.4M7.8 13.8l1.4 4.6a1.4 1.4 0 0 0 2.6-.6l-.7-2.9' stroke-width='1.85'/%3E%3C/g%3E%3C/svg%3E");
 }
 
 :root[data-oshi="12_oozora_subaru"][data-theme="dark"] {
@@ -1318,8 +1332,8 @@
   --oshi-mono-font: "JetBrains Mono", ui-monospace, monospace;
   --oshi-topbar-trim: repeating-linear-gradient(90deg, #2b7a4b 0 26px, #c93142 26px 40px, #d49b35 40px 50px, #1e2420 50px 56px);
   /* Original forest shrine shide-diamond & pine leaf SVG pattern */
-  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 80 80'%3E%3Cg fill='none' stroke='%232b7a4b' stroke-width='1'%3E%3Cpath d='M40 12L54 26L40 40L26 26Z' opacity='.4'/%3E%3Cpath d='M40 40L54 54L40 68L26 54Z' stroke='%23c93142' opacity='.35'/%3E%3Ccircle cx='40' cy='40' r='3' fill='%23d49b35' fill-opacity='.52' stroke='none'/%3E%3Cpath d='M10 40h10M60 40h10' opacity='.35'/%3E%3C/g%3E%3C/svg%3E");
-  --oshi-pattern-size: 80px 80px;
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%232b7a4b' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%23c93142' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%232b7a4b' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Cpath d='M11.5 2.6L16 8.2h-2.2l3.1 4.6h-2.4l3.3 4.6H5.2l3.3-4.6H6.1l3.1-4.6H7l4.5-5.6Z' fill='%232b7a4b' fill-opacity='0.95' stroke='none'/%3E%3Crect x='10.2' y='17.4' width='2.6' height='3.8' rx='0.6' fill='%232b7a4b' stroke='none'/%3E%3Cpath d='M19.2 3.4l.6 1.5 1.5.6-1.5.6-.6 1.5-.6-1.5-1.5-.6 1.5-.6.6-1.5Z' fill='%232b7a4b' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
+  --oshi-pattern-size: 88px 88px;
   --oshi-pattern-opacity: 0.08;
   --oshi-card-inset-shadow:
     inset 0 0 0 1px rgba(43, 122, 75, 0.24),
@@ -1358,6 +1372,7 @@
   --oshi-card-inset-shadow:
     inset 0 0 0 1px rgba(77, 194, 124, 0.3),
     inset 0 0 0 3px rgba(240, 190, 89, 0.16);
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%234dc27c' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%23f25568' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%234dc27c' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Cpath d='M11.5 2.6L16 8.2h-2.2l3.1 4.6h-2.4l3.3 4.6H5.2l3.3-4.6H6.1l3.1-4.6H7l4.5-5.6Z' fill='%234dc27c' fill-opacity='0.95' stroke='none'/%3E%3Crect x='10.2' y='17.4' width='2.6' height='3.8' rx='0.6' fill='%234dc27c' stroke='none'/%3E%3Cpath d='M19.2 3.4l.6 1.5 1.5.6-1.5.6-.6 1.5-.6-1.5-1.5-.6 1.5-.6.6-1.5Z' fill='%234dc27c' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
 }
 
 :root[data-oshi="13_ookami_mio"][data-theme="dark"] {
@@ -1432,8 +1447,8 @@
   --oshi-mono-font: "JetBrains Mono", ui-monospace, monospace;
   --oshi-topbar-trim: linear-gradient(90deg, #7c54b8 0 46%, #b48ef2 46% 72%, #2ea399 72% 100%);
   /* Original stylized geometric onigiri triangle & chill cat-wave SVG pattern */
-  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='76' height='76' viewBox='0 0 76 76'%3E%3Cg fill='none' stroke='%237c54b8' stroke-width='1.1'%3E%3Cpath d='M38 14L54 42H22Z' stroke-linejoin='round' opacity='.38'/%3E%3Crect x='32' y='34' width='12' height='8' fill='%237c54b8' fill-opacity='.34' stroke='none'/%3E%3Cpath d='M8 60q10-6 20 0t20 0 20 0' stroke='%232ea399' opacity='.38'/%3E%3C/g%3E%3C/svg%3E");
-  --oshi-pattern-size: 76px 76px;
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%237c54b8' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%232ea399' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%237c54b8' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Cpath d='M12 4.2c3.2 0 8 9.3 7.2 13-.6 2.3-3.4 2.8-7.2 2.8s-6.6-.5-7.2-2.8c-.8-3.7 4-13 7.2-13Z' fill='%237c54b8' fill-opacity='0.78'/%3E%3Crect x='8.8' y='13.6' width='6.4' height='6.2' rx='1' fill='%237c54b8' fill-opacity='0.95'/%3E%3C/g%3E%3C/svg%3E");
+  --oshi-pattern-size: 88px 88px;
   --oshi-pattern-opacity: 0.08;
   --oshi-card-inset-shadow:
     inset 0 0 0 2px color-mix(in srgb, var(--surface, #fdfcff) 74%, transparent),
@@ -1466,6 +1481,7 @@
   --oshi-card-inset-shadow:
     inset 0 0 0 2px color-mix(in srgb, var(--surface, #1c1528) 70%, transparent),
     inset 0 0 0 3px rgba(180, 142, 242, 0.28);
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%23b48ef2' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%234fd6c9' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%23b48ef2' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Cpath d='M12 4.2c3.2 0 8 9.3 7.2 13-.6 2.3-3.4 2.8-7.2 2.8s-6.6-.5-7.2-2.8c-.8-3.7 4-13 7.2-13Z' fill='%23b48ef2' fill-opacity='0.78'/%3E%3Crect x='8.8' y='13.6' width='6.4' height='6.2' rx='1' fill='%23b48ef2' fill-opacity='0.95'/%3E%3C/g%3E%3C/svg%3E");
 }
 
 :root[data-oshi="14_nekomata_okayu"][data-theme="dark"] {
@@ -1544,8 +1560,8 @@
   --oshi-mono-font: "JetBrains Mono", ui-monospace, monospace;
   --oshi-topbar-trim: repeating-linear-gradient(90deg, #f5bd3d 0 24px, #d63848 24px 36px, #8c5228 36px 46px, #fff8eb 46px 54px);
   /* Original bakery cornet spiral & playful bone silhouette SVG pattern */
-  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='76' height='76' viewBox='0 0 76 76'%3E%3Cg fill='none' stroke='%23cc8814' stroke-width='1.1'%3E%3Cpath d='M16 26c6-8 18-8 22 0-6 6-16 6-22 0z' fill='%23f5bd3d' fill-opacity='.28'/%3E%3Cpath d='M22 22v8M28 21v10M34 22v8' opacity='.42'/%3E%3Cpath d='M48 54h14' stroke='%23d63848' stroke-width='2.2' stroke-linecap='round' opacity='.45'/%3E%3Ccircle cx='47' cy='52' r='2.2' fill='%23d63848' fill-opacity='.42' stroke='none'/%3E%3Ccircle cx='47' cy='56' r='2.2' fill='%23d63848' fill-opacity='.42' stroke='none'/%3E%3Ccircle cx='63' cy='52' r='2.2' fill='%23d63848' fill-opacity='.42' stroke='none'/%3E%3Ccircle cx='63' cy='56' r='2.2' fill='%23d63848' fill-opacity='.42' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
-  --oshi-pattern-size: 76px 76px;
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%23cc8814' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%23d63848' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%23cc8814' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Cpath d='M6.5 9.8a2.45 2.45 0 1 1 3.3-3.3l7.7 7.7a2.45 2.45 0 1 1 3.3 3.3 2.45 2.45 0 1 1-3.3 3.3l-7.7-7.7a2.45 2.45 0 1 1-3.3-3.3Z' fill='%23cc8814' fill-opacity='0.95' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
+  --oshi-pattern-size: 88px 88px;
   --oshi-pattern-opacity: 0.085;
   --oshi-card-inset-shadow:
     inset 0 0 0 1px rgba(204, 136, 20, 0.26),
@@ -1584,6 +1600,7 @@
   --oshi-card-inset-shadow:
     inset 0 0 0 1px rgba(245, 189, 61, 0.32),
     inset 0 0 0 3px rgba(255, 92, 108, 0.16);
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%23f5bd3d' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%23ff5c6c' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%23f5bd3d' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Cpath d='M6.5 9.8a2.45 2.45 0 1 1 3.3-3.3l7.7 7.7a2.45 2.45 0 1 1 3.3 3.3 2.45 2.45 0 1 1-3.3 3.3l-7.7-7.7a2.45 2.45 0 1 1-3.3-3.3Z' fill='%23f5bd3d' fill-opacity='0.95' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
 }
 
 :root[data-oshi="15_inugami_korone"][data-theme="dark"] {
@@ -1662,8 +1679,8 @@
   --oshi-mono-font: "JetBrains Mono", ui-monospace, monospace;
   --oshi-topbar-trim: repeating-linear-gradient(90deg, #2b88c9 0 24px, #8ed3fc 24px 36px, #eb7418 36px 50px, #26a668 50px 58px);
   /* Original geometric carrot & bunny-ear star SVG pattern */
-  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 80 80'%3E%3Cg fill='none' stroke='%232b88c9' stroke-width='1.1'%3E%3Cpath d='M22 24l12 6-14 14z' fill='%23eb7418' fill-opacity='.34' stroke='%23eb7418' stroke-opacity='.55'/%3E%3Cpath d='M32 22l4-5M35 26l6-2' stroke='%2326a668' opacity='.55'/%3E%3Cpath d='M54 50c0-8 4-14 6-14s4 6 2 14M62 50c2-8 6-14 8-14s2 6-2 14' opacity='.38'/%3E%3Ccircle cx='58' cy='56' r='5' opacity='.38'/%3E%3C/g%3E%3C/svg%3E");
-  --oshi-pattern-size: 80px 80px;
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%232b88c9' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%23eb7418' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' opacity='0.88'%3E%3Cg transform='translate(12 12) rotate(42)'%3E%3Cpath d='M-5.1 -1.3C-5.3 -3.7 -2.6 -4.7 0 -4.7C2.6 -4.7 5.3 -3.7 5.1 -1.2C5.0 0.0 4.7 1.1 4.4 2.1L1.6 2.1A0.65 0.65 0 0 0 1.6 3.4L3.9 3.4C3.1 5.6 2.2 7.5 1.4 8.6C0.6 9.5 -0.6 9.5 -1.4 8.6C-2.6 7.1 -4.1 3.8 -4.8 0.4L-1.8 0.4A0.65 0.65 0 0 0 -1.8 -0.9L-5.0 -0.9ZM0 -4.9C-1.7 -6.8 -1.5 -9.5 0 -9.6C1.5 -9.5 1.7 -6.8 0 -4.9ZM-0.6 -4.8C-3.1 -5.5 -4.7 -7.7 -3.6 -8.8C-2.4 -9.8 -0.8 -7.6 -0.6 -4.8ZM0.6 -4.8C3.1 -5.5 4.7 -7.7 3.6 -8.8C2.4 -9.8 0.8 -7.6 0.6 -4.8Z' fill='%232b88c9'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+  --oshi-pattern-size: 88px 88px;
   --oshi-pattern-opacity: 0.085;
   --oshi-card-inset-shadow:
     inset 0 0 0 1px rgba(43, 136, 201, 0.24),
@@ -1702,6 +1719,7 @@
   --oshi-card-inset-shadow:
     inset 0 0 0 1px rgba(84, 180, 247, 0.3),
     inset 0 -2px 0 rgba(255, 146, 59, 0.32);
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%2354b4f7' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%23ff923b' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' opacity='0.88'%3E%3Cg transform='translate(12 12) rotate(42)'%3E%3Cpath d='M-5.1 -1.3C-5.3 -3.7 -2.6 -4.7 0 -4.7C2.6 -4.7 5.3 -3.7 5.1 -1.2C5.0 0.0 4.7 1.1 4.4 2.1L1.6 2.1A0.65 0.65 0 0 0 1.6 3.4L3.9 3.4C3.1 5.6 2.2 7.5 1.4 8.6C0.6 9.5 -0.6 9.5 -1.4 8.6C-2.6 7.1 -4.1 3.8 -4.8 0.4L-1.8 0.4A0.65 0.65 0 0 0 -1.8 -0.9L-5.0 -0.9ZM0 -4.9C-1.7 -6.8 -1.5 -9.5 0 -9.6C1.5 -9.5 1.7 -6.8 0 -4.9ZM-0.6 -4.8C-3.1 -5.5 -4.7 -7.7 -3.6 -8.8C-2.4 -9.8 -0.8 -7.6 -0.6 -4.8ZM0.6 -4.8C3.1 -5.5 4.7 -7.7 3.6 -8.8C2.4 -9.8 0.8 -7.6 0.6 -4.8Z' fill='%2354b4f7'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
 }
 
 :root[data-oshi="16_usada_pekora"][data-theme="dark"] {
@@ -1783,8 +1801,8 @@
   --oshi-mono-font: "JetBrains Mono", ui-monospace, monospace;
   --oshi-topbar-trim: linear-gradient(90deg, #2b1a14 0 16%, #b83244 16% 36%, #d65c1a 36% 72%, #e0991f 72% 100%);
   /* Original stylized ember flame & half-elf diamond spark SVG pattern */
-  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 80 80'%3E%3Cg fill='none' stroke='%23d65c1a' stroke-width='1.1'%3E%3Cpath d='M40 16c6 10 12 16 12 24a12 12 0 1 1-24 0c0-8 6-14 12-24z' fill='%23e0991f' fill-opacity='.24' stroke-opacity='.5'/%3E%3Cpath d='M40 30c3 5 5 8 5 12a5 5 0 1 1-10 0c0-4 2-7 5-12z' stroke='%23b83244' opacity='.52'/%3E%3Ccircle cx='16' cy='22' r='2' fill='%23e0991f' fill-opacity='.55' stroke='none'/%3E%3Ccircle cx='66' cy='60' r='2.5' fill='%23d65c1a' fill-opacity='.45' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
-  --oshi-pattern-size: 80px 80px;
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%23d65c1a' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%23e0991f' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%23d65c1a' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Cpath fill-rule='evenodd' d='M12.5 2.4c.9 3.8-2.4 5.8-1.8 8.9.6-1.5 1.9-2.4 2.8-3.6 2.7 2.6 4.4 5.4 4.4 8.1a5.8 5.8 0 0 1-11.6 0c0-3.6 2.3-6.5 6.2-13.4ZM12 13.4c-1.2 1.3-1.9 2.3-1.9 3.4a1.9 1.9 0 0 0 3.8 0c0-1.1-.7-2.1-1.9-3.4Z' fill='%23d65c1a' fill-opacity='0.95' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
+  --oshi-pattern-size: 88px 88px;
   --oshi-pattern-opacity: 0.085;
   --oshi-card-inset-shadow:
     inset 0 0 0 1px rgba(214, 92, 26, 0.26),
@@ -1813,6 +1831,7 @@
   --oshi-card-inset-shadow:
     inset 0 0 0 1px rgba(255, 128, 56, 0.32),
     inset 0 0 0 3px rgba(255, 189, 71, 0.18);
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%23ff8038' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%23ffbd47' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%23ff8038' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Cpath fill-rule='evenodd' d='M12.5 2.4c.9 3.8-2.4 5.8-1.8 8.9.6-1.5 1.9-2.4 2.8-3.6 2.7 2.6 4.4 5.4 4.4 8.1a5.8 5.8 0 0 1-11.6 0c0-3.6 2.3-6.5 6.2-13.4ZM12 13.4c-1.2 1.3-1.9 2.3-1.9 3.4a1.9 1.9 0 0 0 3.8 0c0-1.1-.7-2.1-1.9-3.4Z' fill='%23ff8038' fill-opacity='0.95' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
 }
 
 :root[data-oshi="17_shiranui_flare"][data-theme="dark"] {
@@ -1886,8 +1905,8 @@
   --oshi-mono-font: "JetBrains Mono", ui-monospace, monospace;
   --oshi-topbar-trim: linear-gradient(90deg, #94a3b8 0 28%, #4a6282 28% 54%, #2554b0 54% 80%, #c79428 80% 100%);
   /* Original paladin shield emblem & chainmail diamond SVG pattern */
-  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 80 80'%3E%3Cg fill='none' stroke='%234a6282' stroke-width='1'%3E%3Cpath d='M40 14l14 6v14c0 11-6 18-14 23-8-5-14-12-14-23V20z' opacity='.38'/%3E%3Cpath d='M40 22v26M31 32h18' stroke='%23c79428' opacity='.46'/%3E%3Cpath d='M0 40L10 30L20 40L10 50Z' stroke='%232554b0' opacity='.26'/%3E%3C/g%3E%3C/svg%3E");
-  --oshi-pattern-size: 80px 80px;
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%234a6282' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%232554b0' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%234a6282' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Ccircle cx='13.5' cy='9.5' r='4.4' fill='%234a6282' fill-opacity='0.84'/%3E%3Cpath d='M13.5 2.5v2.6M13.5 13.9v2.6M6.5 9.5h2.6M17.9 9.5h2.6M8.6 4.6l1.8 1.8M16.6 12.6l1.8 1.8M18.4 4.6l-1.8 1.8'/%3E%3Cpath d='M10.4 12.6L4.2 18.8l1.8 1.8 6.2-6.2'/%3E%3C/g%3E%3C/svg%3E");
+  --oshi-pattern-size: 88px 88px;
   --oshi-pattern-opacity: 0.08;
   --oshi-card-inset-shadow:
     inset 0 0 0 1px rgba(74, 98, 130, 0.28),
@@ -1926,6 +1945,7 @@
   --oshi-card-inset-shadow:
     inset 0 0 0 1px rgba(163, 187, 217, 0.32),
     inset 0 0 0 3px rgba(240, 194, 89, 0.18);
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%23a3bbd9' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%235c92ff' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%23a3bbd9' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Ccircle cx='13.5' cy='9.5' r='4.4' fill='%23a3bbd9' fill-opacity='0.84'/%3E%3Cpath d='M13.5 2.5v2.6M13.5 13.9v2.6M6.5 9.5h2.6M17.9 9.5h2.6M8.6 4.6l1.8 1.8M16.6 12.6l1.8 1.8M18.4 4.6l-1.8 1.8'/%3E%3Cpath d='M10.4 12.6L4.2 18.8l1.8 1.8 6.2-6.2'/%3E%3C/g%3E%3C/svg%3E");
 }
 
 :root[data-oshi="18_shirogane_noel"][data-theme="dark"] {
@@ -1999,8 +2019,8 @@
   --oshi-mono-font: "JetBrains Mono", ui-monospace, monospace;
   --oshi-topbar-trim: linear-gradient(90deg, #243a5e 0 18%, #b82538 18% 66%, #c98e1e 66% 100%);
   /* Original nautical compass rose & anchor diamond SVG pattern */
-  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 80 80'%3E%3Cg fill='none' stroke='%23b82538' stroke-width='1.1'%3E%3Ccircle cx='40' cy='40' r='14' stroke-opacity='.38'/%3E%3Cpath d='M40 20l4 16 16 4-16 4-4 16-4-16-16-4 16-4z' fill='%23c98e1e' fill-opacity='.22' stroke-opacity='.52'/%3E%3Ccircle cx='40' cy='40' r='3' fill='%23243a5e' fill-opacity='.45' stroke='none'/%3E%3Cpath d='M12 12h6M15 9v6M62 68h6M65 65v6' stroke='%23c98e1e' stroke-opacity='.45'/%3E%3C/g%3E%3C/svg%3E");
-  --oshi-pattern-size: 80px 80px;
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%23b82538' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%23c98e1e' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%23b82538' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Cpath fill-rule='evenodd' d='M2.2 12.6C4.0 11.6 5.2 7.8 7.8 7.0C9.4 6.5 10.5 4.2 12 4.2C13.5 4.2 14.6 6.5 16.2 7.0C18.8 7.8 20.0 11.6 21.8 12.6C18.6 14.0 15.3 14.6 12 14.6C8.7 14.6 5.4 14.0 2.2 12.6ZM12 8.5C11.1 7.7 9.8 8.3 9.8 9.5C9.8 10.6 10.9 11.5 12 12.3C13.1 11.5 14.2 10.6 14.2 9.5C14.2 8.3 12.9 7.7 12 8.5Z' fill='%23b82538' fill-opacity='0.95' stroke='none'/%3E%3Cpath d='M5.5 15.4L18.5 20.8M18.5 15.4L5.5 20.8M4.6 17.4l1.8-2.8M19.4 17.4l-1.8-2.8' stroke-width='1.85'/%3E%3C/g%3E%3C/svg%3E");
+  --oshi-pattern-size: 88px 88px;
   --oshi-pattern-opacity: 0.085;
   --oshi-card-inset-shadow:
     inset 0 0 0 1px rgba(184, 37, 56, 0.28),
@@ -2029,6 +2049,7 @@
   --oshi-card-inset-shadow:
     inset 0 0 0 1px rgba(242, 85, 106, 0.34),
     inset 0 0 0 3px rgba(245, 194, 82, 0.2);
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%23f2556a' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%23f5c252' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%23f2556a' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Cpath fill-rule='evenodd' d='M2.2 12.6C4.0 11.6 5.2 7.8 7.8 7.0C9.4 6.5 10.5 4.2 12 4.2C13.5 4.2 14.6 6.5 16.2 7.0C18.8 7.8 20.0 11.6 21.8 12.6C18.6 14.0 15.3 14.6 12 14.6C8.7 14.6 5.4 14.0 2.2 12.6ZM12 8.5C11.1 7.7 9.8 8.3 9.8 9.5C9.8 10.6 10.9 11.5 12 12.3C13.1 11.5 14.2 10.6 14.2 9.5C14.2 8.3 12.9 7.7 12 8.5Z' fill='%23f2556a' fill-opacity='0.95' stroke='none'/%3E%3Cpath d='M5.5 15.4L18.5 20.8M18.5 15.4L5.5 20.8M4.6 17.4l1.8-2.8M19.4 17.4l-1.8-2.8' stroke-width='1.85'/%3E%3C/g%3E%3C/svg%3E");
 }
 
 :root[data-oshi="19_houshou_marine"][data-theme="dark"] {
@@ -2102,8 +2123,8 @@
   --oshi-mono-font: "JetBrains Mono", ui-monospace, monospace;
   --oshi-topbar-trim: linear-gradient(90deg, #c78d12 0 46%, #db7d48 46% 78%, #428f82 78% 100%);
   /* Original spiral sheep horn & bard musical note SVG pattern */
-  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='76' height='76' viewBox='0 0 76 76'%3E%3Cg fill='none' stroke='%23c78d12' stroke-width='1.15' stroke-linecap='round'%3E%3Cpath d='M22 30a9 9 0 1 1 9 9 6 6 0 1 1-6-6 3 3 0 1 1 3 3' stroke-opacity='.48'/%3E%3Cpath d='M52 54V38l10-3v13' stroke='%23db7d48' stroke-opacity='.45'/%3E%3Ccircle cx='49' cy='54' r='3' fill='%23db7d48' fill-opacity='.38' stroke='none'/%3E%3Ccircle cx='59' cy='48' r='3' fill='%23428f82' fill-opacity='.38' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
-  --oshi-pattern-size: 76px 76px;
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%23c78d12' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%23db7d48' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%23c78d12' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Cpath d='M8.5 16.8a3.2 3.2 0 0 1-1.2-6.2 4.2 4.2 0 0 1 7.8 0 3.2 3.2 0 0 1-1.2 6.2H8.5Z' fill='%23c78d12' fill-opacity='0.82'/%3E%3Cpath d='M6.8 10.6c-2.4-.8-3.4-3-2.2-4.8 1-1.4 3-.8 3.2.8M15.6 10.6c2.4-.8 3.4-3 2.2-4.8-1-1.4-3-.8-3.2.8'/%3E%3Cpath d='M18.2 14.5v5a1.5 1.5 0 1 1-1.2-1.5L18.2 18v-3.5l2.2.8'/%3E%3C/g%3E%3C/svg%3E");
+  --oshi-pattern-size: 88px 88px;
   --oshi-pattern-opacity: 0.085;
   --oshi-card-inset-shadow:
     inset 0 0 0 2px color-mix(in srgb, var(--surface, #fffffc) 72%, transparent),
@@ -2132,6 +2153,7 @@
   --oshi-card-inset-shadow:
     inset 0 0 0 2px color-mix(in srgb, var(--surface, #221d10) 70%, transparent),
     inset 0 0 0 3px rgba(247, 202, 79, 0.34);
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%23f7ca4f' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%23f7a974' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%23f7ca4f' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Cpath d='M8.5 16.8a3.2 3.2 0 0 1-1.2-6.2 4.2 4.2 0 0 1 7.8 0 3.2 3.2 0 0 1-1.2 6.2H8.5Z' fill='%23f7ca4f' fill-opacity='0.82'/%3E%3Cpath d='M6.8 10.6c-2.4-.8-3.4-3-2.2-4.8 1-1.4 3-.8 3.2.8M15.6 10.6c2.4-.8 3.4-3 2.2-4.8-1-1.4-3-.8-3.2.8'/%3E%3Cpath d='M18.2 14.5v5a1.5 1.5 0 1 1-1.2-1.5L18.2 18v-3.5l2.2.8'/%3E%3C/g%3E%3C/svg%3E");
 }
 
 :root[data-oshi="20_tsunomaki_watame"][data-theme="dark"] {
@@ -2209,8 +2231,8 @@
   --oshi-mono-font: "JetBrains Mono", ui-monospace, monospace;
   --oshi-topbar-trim: linear-gradient(90deg, #261f38 0 18%, #7751a8 18% 72%, #8ae62e 72% 100%);
   /* Original devil tail chevron & pixel diamond SVG pattern */
-  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='76' height='76' viewBox='0 0 76 76'%3E%3Cg fill='none' stroke='%237751a8' stroke-width='1.15'%3E%3Cpath d='M18 46c8-2 14-8 16-16l6 4-2 8-8 2z' fill='%237751a8' fill-opacity='.18' stroke-opacity='.5'/%3E%3Cpath d='M52 20l8 8-8 8-8-8z' stroke='%235c9e10' stroke-opacity='.52'/%3E%3Crect x='50' y='50' width='6' height='6' fill='%23d44b84' fill-opacity='.35' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
-  --oshi-pattern-size: 76px 76px;
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%237751a8' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%235c9e10' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%237751a8' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Cpath d='M6 12.5a6 6 0 0 1 12 0H6Z' fill='%237751a8' fill-opacity='0.82'/%3E%3Cpath d='M4.2 12.5h15.6M7.6 8.2L5.5 4.2l3.8 2.2M16.4 8.2l2.1-4-3.8 2.2'/%3E%3Cpath d='M12 12.5c0 3.2 3.5 2.8 3.5 5.4M15.5 16.8l2 2.2-2.8.4' /%3E%3Cpath d='M15.5 19.8l2.2-2.4.8 2.8-3-.4Z' fill='%237751a8' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
+  --oshi-pattern-size: 88px 88px;
   --oshi-pattern-opacity: 0.085;
   --oshi-card-inset-shadow:
     inset 0 0 0 1px rgba(119, 81, 168, 0.3),
@@ -2239,6 +2261,7 @@
   --oshi-card-inset-shadow:
     inset 0 0 0 1px rgba(180, 142, 242, 0.34),
     inset 0 0 0 3px rgba(163, 242, 68, 0.18);
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%23b48ef2' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%23a3f244' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%23b48ef2' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Cpath d='M6 12.5a6 6 0 0 1 12 0H6Z' fill='%23b48ef2' fill-opacity='0.82'/%3E%3Cpath d='M4.2 12.5h15.6M7.6 8.2L5.5 4.2l3.8 2.2M16.4 8.2l2.1-4-3.8 2.2'/%3E%3Cpath d='M12 12.5c0 3.2 3.5 2.8 3.5 5.4M15.5 16.8l2 2.2-2.8.4' /%3E%3Cpath d='M15.5 19.8l2.2-2.4.8 2.8-3-.4Z' fill='%23b48ef2' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
 }
 
 :root[data-oshi="21_tokoyami_towa"][data-theme="dark"] {
@@ -2312,8 +2335,8 @@
   --oshi-mono-font: "JetBrains Mono", ui-monospace, monospace;
   --oshi-topbar-trim: linear-gradient(90deg, #cc4b89 0 42%, #7e5ac7 42% 76%, #e0a938 76% 100%);
   /* Original wrapped candy & mini royal crown SVG pattern */
-  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='76' height='76' viewBox='0 0 76 76'%3E%3Cg fill='none' stroke='%23cc4b89' stroke-width='1.1'%3E%3Ccircle cx='24' cy='24' r='7' fill='%23cc4b89' fill-opacity='.18' stroke-opacity='.5'/%3E%3Cpath d='M13 19l4 5-4 5M35 19l-4 5 4 5' stroke-opacity='.45'/%3E%3Cpath d='M46 54l3-10 6 5 6-5 3 10z' stroke='%23d19324' fill='%23d19324' fill-opacity='.22' stroke-opacity='.52'/%3E%3Ccircle cx='56' cy='22' r='2.2' fill='%237e5ac7' fill-opacity='.42' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
-  --oshi-pattern-size: 76px 76px;
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%23cc4b89' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%237e5ac7' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%23cc4b89' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Cellipse cx='12' cy='13.2' rx='4.6' ry='3.8' fill='%23cc4b89' fill-opacity='0.84'/%3E%3Cpath d='M7.4 13.2L3.5 10.2v6l3.9-3ZM16.6 13.2l3.9-3v6l-3.9-3Z' fill='%23cc4b89' fill-opacity='0.76'/%3E%3Cpath d='M8.8 6.8L9.6 4l2.4 1.8L14.4 4l.8 2.8H8.8Z' fill='%23cc4b89' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
+  --oshi-pattern-size: 88px 88px;
   --oshi-pattern-opacity: 0.085;
   --oshi-card-inset-shadow:
     inset 0 0 0 2px color-mix(in srgb, var(--surface, #ffffff) 74%, transparent),
@@ -2342,6 +2365,7 @@
   --oshi-card-inset-shadow:
     inset 0 0 0 2px color-mix(in srgb, var(--surface, #251724) 70%, transparent),
     inset 0 0 0 3px rgba(255, 140, 196, 0.34);
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%23ff8cc4' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%23c0a3ff' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%23ff8cc4' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Cellipse cx='12' cy='13.2' rx='4.6' ry='3.8' fill='%23ff8cc4' fill-opacity='0.84'/%3E%3Cpath d='M7.4 13.2L3.5 10.2v6l3.9-3ZM16.6 13.2l3.9-3v6l-3.9-3Z' fill='%23ff8cc4' fill-opacity='0.76'/%3E%3Cpath d='M8.8 6.8L9.6 4l2.4 1.8L14.4 4l.8 2.8H8.8Z' fill='%23ff8cc4' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
 }
 
 :root[data-oshi="22_himemori_luna"][data-theme="dark"] {
@@ -2419,8 +2443,8 @@
   --oshi-mono-font: "JetBrains Mono", ui-monospace, monospace;
   --oshi-topbar-trim: linear-gradient(90deg, #337fb5 0 46%, #5ec2ff 46% 76%, #7f68c9 76% 100%);
   /* Original hexagonal snowflake crystal & frost diamond SVG pattern */
-  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='76' height='76' viewBox='0 0 76 76'%3E%3Cg fill='none' stroke='%23337fb5' stroke-width='1.1' stroke-linecap='round'%3E%3Cpath d='M38 18v24M27.6 24l20.8 12M48.4 24L27.6 36' stroke-opacity='.45'/%3E%3Cpolygon points='38,24 43,27 43,33 38,36 33,33 33,27' stroke='%233b9c9c' stroke-opacity='.42'/%3E%3Cpath d='M16 56l4-6 4 6-4 6z' fill='%237f68c9' fill-opacity='.24' stroke='none'/%3E%3Ccircle cx='60' cy='58' r='2' fill='%23337fb5' fill-opacity='.4' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
-  --oshi-pattern-size: 76px 76px;
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%23337fb5' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%233b9c9c' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%23337fb5' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Cpolygon points='12.0,9.4 14.3,10.7 14.3,13.3 12.0,14.6 9.7,13.3 9.7,10.7' fill='%23337fb5' fill-opacity='0.87'/%3E%3Cpath d='M12.0 9.4L12.0 2.8M10.4 4.2L12.0 5.8L13.6 4.2 M14.3 10.7L20.0 7.4M18.0 6.7L17.4 8.9L19.6 9.5 M14.3 13.3L20.0 16.6M19.6 14.5L17.4 15.1L18.0 17.3 M12.0 14.6L12.0 21.2M13.6 19.8L12.0 18.2L10.4 19.8 M9.7 13.3L4.0 16.6M6.0 17.3L6.6 15.1L4.4 14.5 M9.7 10.7L4.0 7.4M4.4 9.5L6.6 8.9L6.0 6.7'/%3E%3C/g%3E%3C/svg%3E");
+  --oshi-pattern-size: 88px 88px;
   --oshi-pattern-opacity: 0.085;
   --oshi-card-inset-shadow:
     inset 0 0 0 1px rgba(51, 127, 181, 0.28),
@@ -2449,6 +2473,7 @@
   --oshi-card-inset-shadow:
     inset 0 0 0 1px rgba(116, 198, 255, 0.34),
     inset 0 0 0 3px rgba(110, 224, 216, 0.18);
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%2374c6ff' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%236ee0d8' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%2374c6ff' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Cpolygon points='12.0,9.4 14.3,10.7 14.3,13.3 12.0,14.6 9.7,13.3 9.7,10.7' fill='%2374c6ff' fill-opacity='0.87'/%3E%3Cpath d='M12.0 9.4L12.0 2.8M10.4 4.2L12.0 5.8L13.6 4.2 M14.3 10.7L20.0 7.4M18.0 6.7L17.4 8.9L19.6 9.5 M14.3 13.3L20.0 16.6M19.6 14.5L17.4 15.1L18.0 17.3 M12.0 14.6L12.0 21.2M13.6 19.8L12.0 18.2L10.4 19.8 M9.7 13.3L4.0 16.6M6.0 17.3L6.6 15.1L4.4 14.5 M9.7 10.7L4.0 7.4M4.4 9.5L6.6 8.9L6.0 6.7'/%3E%3C/g%3E%3C/svg%3E");
 }
 
 :root[data-oshi="23_yukihana_lamy"][data-theme="dark"] {
@@ -2522,8 +2547,8 @@
   --oshi-mono-font: "JetBrains Mono", ui-monospace, monospace;
   --oshi-topbar-trim: linear-gradient(90deg, #d66316 0 46%, #f2a922 46% 74%, #d94e7f 74% 100%);
   /* Original peach bell & bear paw geometric SVG pattern */
-  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='76' height='76' viewBox='0 0 76 76'%3E%3Cg fill='none' stroke='%23d66316' stroke-width='1.15'%3E%3Cpath d='M24 18c6 0 10 5 10 10 0 6-6 10-10 13-4-3-10-7-10-13 0-5 4-10 10-10z' fill='%23d94e7f' fill-opacity='.18' stroke='%23d94e7f' stroke-opacity='.48'/%3E%3Ccircle cx='54' cy='54' r='5.5' fill='%23d66316' fill-opacity='.22' stroke-opacity='.45'/%3E%3Ccircle cx='47' cy='46' r='2' fill='%23cc9616' fill-opacity='.45' stroke='none'/%3E%3Ccircle cx='54' cy='44' r='2' fill='%23cc9616' fill-opacity='.45' stroke='none'/%3E%3Ccircle cx='61' cy='46' r='2' fill='%23cc9616' fill-opacity='.45' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
-  --oshi-pattern-size: 76px 76px;
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%23d66316' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%23d94e7f' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%23d66316' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Cpath fill-rule='evenodd' d='M12 6.8c3.7-1.4 7.3 1.2 7.3 5.5 0 4.3-3.6 7.3-7.3 8.7-3.7-1.4-7.3-4.4-7.3-8.7 0-4.3 3.6-6.9 7.3-5.5Zm.2 1.8c1.3 2.5 1.3 5.5 0 8.5 2.1-2.5 2.1-6 0-8.5Z' fill='%23d66316' fill-opacity='0.95' stroke='none'/%3E%3Cpath d='M12 6.2c.8-2.3 2.9-3.3 5-2.7-.6 2.1-2.5 3.1-5 2.7Z' fill='%23d66316' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
+  --oshi-pattern-size: 88px 88px;
   --oshi-pattern-opacity: 0.085;
   --oshi-card-inset-shadow:
     inset 0 0 0 2px color-mix(in srgb, var(--surface, #ffffff) 74%, transparent),
@@ -2552,6 +2577,7 @@
   --oshi-card-inset-shadow:
     inset 0 0 0 2px color-mix(in srgb, var(--surface, #251a11) 70%, transparent),
     inset 0 0 0 3px rgba(255, 150, 71, 0.34);
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%23ff9647' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%23ff85b0' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%23ff9647' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Cpath fill-rule='evenodd' d='M12 6.8c3.7-1.4 7.3 1.2 7.3 5.5 0 4.3-3.6 7.3-7.3 8.7-3.7-1.4-7.3-4.4-7.3-8.7 0-4.3 3.6-6.9 7.3-5.5Zm.2 1.8c1.3 2.5 1.3 5.5 0 8.5 2.1-2.5 2.1-6 0-8.5Z' fill='%23ff9647' fill-opacity='0.95' stroke='none'/%3E%3Cpath d='M12 6.2c.8-2.3 2.9-3.3 5-2.7-.6 2.1-2.5 3.1-5 2.7Z' fill='%23ff9647' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
 }
 
 :root[data-oshi="24_momosuzu_nene"][data-theme="dark"] {
@@ -2629,8 +2655,8 @@
   --oshi-mono-font: "JetBrains Mono", ui-monospace, monospace;
   --oshi-topbar-trim: linear-gradient(90deg, #222a32 0 28%, #455361 28% 64%, #1b9686 64% 100%);
   /* Original tactical crosshair reticle & stripe chevron SVG pattern */
-  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='76' height='76' viewBox='0 0 76 76'%3E%3Cg fill='none' stroke='%23455361' stroke-width='1.1'%3E%3Ccircle cx='24' cy='24' r='9' stroke-opacity='.4'/%3E%3Cpath d='M24 11v6M24 31v6M11 24h6M31 24h6' stroke='%231b9686' stroke-opacity='.52'/%3E%3Cpath d='M48 56l10-10M54 58l10-10' stroke-opacity='.35'/%3E%3Ccircle cx='24' cy='24' r='1.8' fill='%23c9841a' fill-opacity='.55' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
-  --oshi-pattern-size: 76px 76px;
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%23455361' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%231b9686' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%23455361' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Ccircle cx='12' cy='12' r='6.8' fill='%23455361' fill-opacity='0.78'/%3E%3Cpath d='M12 2.5v4.2M12 17.3v4.2M2.5 12h4.2M17.3 12h4.2'/%3E%3Cpath d='M12 9.6l2.4 2.4-2.4 2.4-2.4-2.4 2.4-2.4Z' fill='%23455361' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
+  --oshi-pattern-size: 88px 88px;
   --oshi-pattern-opacity: 0.085;
   --oshi-card-inset-shadow:
     inset 0 0 0 1px rgba(69, 83, 97, 0.28),
@@ -2659,6 +2685,7 @@
   --oshi-card-inset-shadow:
     inset 0 0 0 1px rgba(196, 212, 224, 0.28),
     inset 0 0 0 3px rgba(78, 230, 209, 0.2);
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%23c4d4e0' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%234ee6d1' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%23c4d4e0' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Ccircle cx='12' cy='12' r='6.8' fill='%23c4d4e0' fill-opacity='0.78'/%3E%3Cpath d='M12 2.5v4.2M12 17.3v4.2M2.5 12h4.2M17.3 12h4.2'/%3E%3Cpath d='M12 9.6l2.4 2.4-2.4 2.4-2.4-2.4 2.4-2.4Z' fill='%23c4d4e0' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
 }
 
 :root[data-oshi="25_shishiro_botan"][data-theme="dark"] {
@@ -2732,8 +2759,8 @@
   --oshi-mono-font: "JetBrains Mono", ui-monospace, monospace;
   --oshi-topbar-trim: linear-gradient(90deg, #c82d42 0 38%, #f0b122 38% 70%, #1b87a3 70% 100%);
   /* Original circus harlequin diamond, bunting triangle & star SVG pattern */
-  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='76' height='76' viewBox='0 0 76 76'%3E%3Cg fill='none' stroke-width='1.1'%3E%3Cpath d='M22 12l8 12-8 12-8-12z' fill='%23c82d42' fill-opacity='.18' stroke='%23c82d42' stroke-opacity='.48'/%3E%3Cpath d='M54 44l3 7 7 3-7 3-3 7-3-7-7-3 7-3z' fill='%23d18f15' fill-opacity='.25' stroke='%23d18f15' stroke-opacity='.5'/%3E%3Cpolygon points='48,16 60,16 54,26' fill='%231b87a3' fill-opacity='.22' stroke='%231b87a3' stroke-opacity='.45'/%3E%3C/g%3E%3C/svg%3E");
-  --oshi-pattern-size: 76px 76px;
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%23c82d42' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%23d18f15' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%23c82d42' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Cpath d='M12 5.8L4 12.2h16L12 5.8Z' fill='%23c82d42' fill-opacity='0.84'/%3E%3Cpath d='M5.5 12.2v7.6h13v-7.6M12 12.2l-2.6 7.6M12 12.2l2.6 7.6'/%3E%3Cpath d='M12 5.8V2.5l3.6 1.4L12 5.2' fill='%23c82d42' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
+  --oshi-pattern-size: 88px 88px;
   --oshi-pattern-opacity: 0.085;
   --oshi-card-inset-shadow:
     inset 0 0 0 1px rgba(200, 45, 66, 0.28),
@@ -2763,6 +2790,7 @@
   --oshi-card-inset-shadow:
     inset 0 0 0 1px rgba(255, 94, 115, 0.34),
     inset 0 0 0 3px rgba(255, 208, 77, 0.2);
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%23ff5e73' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%23ffd04d' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%23ff5e73' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Cpath d='M12 5.8L4 12.2h16L12 5.8Z' fill='%23ff5e73' fill-opacity='0.84'/%3E%3Cpath d='M5.5 12.2v7.6h13v-7.6M12 12.2l-2.6 7.6M12 12.2l2.6 7.6'/%3E%3Cpath d='M12 5.8V2.5l3.6 1.4L12 5.2' fill='%23ff5e73' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
 }
 
 :root[data-oshi="26_omaru_polka"][data-theme="dark"] {
@@ -2836,8 +2864,8 @@
   --oshi-mono-font: "JetBrains Mono", ui-monospace, monospace;
   --oshi-topbar-trim: linear-gradient(90deg, #171224 0 24%, #5b389e 24% 70%, #d9a326 70% 100%);
   /* Original holoX cross emblem & shackle diamond ring SVG pattern */
-  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='76' height='76' viewBox='0 0 76 76'%3E%3Cg fill='none' stroke='%235b389e' stroke-width='1.15'%3E%3Cpath d='M16 16l14 14M30 16L16 30' stroke-opacity='.48'/%3E%3Cpath d='M23 11l3 5h-6z' fill='%23c7911e' fill-opacity='.42' stroke='none'/%3E%3Crect x='46' y='46' width='14' height='14' rx='3' transform='rotate(45 53 53)' stroke='%23c7911e' stroke-opacity='.48'/%3E%3Ccircle cx='53' cy='53' r='2.5' fill='%23bf3462' fill-opacity='.4' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
-  --oshi-pattern-size: 76px 76px;
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%235b389e' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%23c7911e' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%235b389e' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Cpath d='M10.4 15.8C5.6 15.2 3 11.3 4.1 5.2c1.9 3.5 4.4 5.6 6.9 6.4v4.2h-.6Zm3.2 0c4.8-.6 7.4-4.5 6.3-10.6-1.9 3.5-4.4 5.6-6.9 6.4v4.2h.6Z' fill='%235b389e' fill-opacity='0.95' stroke='none'/%3E%3Cpath d='M12 15.2l1.3 2.6 2.6 1.3-2.6 1.3-1.3 2.6-1.3-2.6-2.6-1.3 2.6-1.3 1.3-2.6Z' fill='%235b389e' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
+  --oshi-pattern-size: 88px 88px;
   --oshi-pattern-opacity: 0.085;
   --oshi-card-inset-shadow:
     inset 0 0 0 1px rgba(91, 56, 158, 0.3),
@@ -2866,6 +2894,7 @@
   --oshi-card-inset-shadow:
     inset 0 0 0 1px rgba(181, 140, 255, 0.35),
     inset 0 0 0 3px rgba(247, 203, 89, 0.2);
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%23b58cff' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%23f7cb59' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%23b58cff' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Cpath d='M10.4 15.8C5.6 15.2 3 11.3 4.1 5.2c1.9 3.5 4.4 5.6 6.9 6.4v4.2h-.6Zm3.2 0c4.8-.6 7.4-4.5 6.3-10.6-1.9 3.5-4.4 5.6-6.9 6.4v4.2h.6Z' fill='%23b58cff' fill-opacity='0.95' stroke='none'/%3E%3Cpath d='M12 15.2l1.3 2.6 2.6 1.3-2.6 1.3-1.3 2.6-1.3-2.6-2.6-1.3 2.6-1.3 1.3-2.6Z' fill='%23b58cff' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
 }
 
 :root[data-oshi="27_laplus_darknesss"][data-theme="dark"] {
@@ -2939,8 +2968,8 @@
   --oshi-mono-font: "JetBrains Mono", ui-monospace, monospace;
   --oshi-topbar-trim: linear-gradient(90deg, #2a2029 0 20%, #a8294a 20% 68%, #d99b26 68% 100%);
   /* Original hawk wing feather & executive compass diamond SVG pattern */
-  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='76' height='76' viewBox='0 0 76 76'%3E%3Cg fill='none' stroke='%23a8294a' stroke-width='1.1'%3E%3Cpath d='M16 32c8-12 20-16 28-14-4 10-14 16-28 14z' fill='%23a8294a' fill-opacity='.16' stroke-opacity='.48'/%3E%3Cpath d='M16 32l18-8' stroke='%23c4881d' stroke-opacity='.48'/%3E%3Cpath d='M54 44l6 10-6 10-6-10z' stroke='%23c4881d' stroke-opacity='.45'/%3E%3Ccircle cx='54' cy='54' r='2' fill='%234f3b5c' fill-opacity='.42' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
-  --oshi-pattern-size: 76px 76px;
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%23a8294a' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%23c4881d' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%23a8294a' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Cpath fill-rule='evenodd' d='M6.4 6.4L9.2 3.8L12 5.6L14.8 3.8L17.6 6.4C18.2 10.8 15.6 14.2 12 14.2C8.4 14.2 5.8 10.8 6.4 6.4ZM9.0 8.2C9.8 9.8 11.4 10.5 13.0 10.2C14.3 9.9 15.1 9.0 15.3 7.8C13.8 8.9 11.1 9.0 9.0 8.2Z' fill='%23a8294a' fill-opacity='0.95' stroke='none'/%3E%3Cpath d='M12 14.0v7.4' stroke-width='1.9'/%3E%3Cpath d='M12 18.0c2.3-.2 4.1-1.4 4.7-3.2-2.0-.2-3.7.9-4.7 3.2ZM12 19.2c-2.0-.2-3.5-1.1-4.1-2.6 1.7-.2 3.2.7 4.1 2.6Z' fill='%23a8294a' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
+  --oshi-pattern-size: 88px 88px;
   --oshi-pattern-opacity: 0.085;
   --oshi-card-inset-shadow:
     inset 0 0 0 1px rgba(168, 41, 74, 0.28),
@@ -2969,6 +2998,7 @@
   --oshi-card-inset-shadow:
     inset 0 0 0 1px rgba(245, 110, 145, 0.34),
     inset 0 0 0 3px rgba(245, 196, 94, 0.2);
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%23f56e91' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%23f5c45e' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%23f56e91' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Cpath fill-rule='evenodd' d='M6.4 6.4L9.2 3.8L12 5.6L14.8 3.8L17.6 6.4C18.2 10.8 15.6 14.2 12 14.2C8.4 14.2 5.8 10.8 6.4 6.4ZM9.0 8.2C9.8 9.8 11.4 10.5 13.0 10.2C14.3 9.9 15.1 9.0 15.3 7.8C13.8 8.9 11.1 9.0 9.0 8.2Z' fill='%23f56e91' fill-opacity='0.95' stroke='none'/%3E%3Cpath d='M12 14.0v7.4' stroke-width='1.9'/%3E%3Cpath d='M12 18.0c2.3-.2 4.1-1.4 4.7-3.2-2.0-.2-3.7.9-4.7 3.2ZM12 19.2c-2.0-.2-3.5-1.1-4.1-2.6 1.7-.2 3.2.7 4.1 2.6Z' fill='%23f56e91' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
 }
 
 :root[data-oshi="28_takane_lui"][data-theme="dark"] {
@@ -3042,8 +3072,8 @@
   --oshi-mono-font: "JetBrains Mono", ui-monospace, monospace;
   --oshi-topbar-trim: linear-gradient(90deg, #cf4282 0 46%, #ff8ab8 46% 72%, #1992a6 72% 100%);
   /* Original lab test-tube flask, rising bubbles & hex molecule SVG pattern */
-  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='76' height='76' viewBox='0 0 76 76'%3E%3Cg fill='none' stroke='%23cf4282' stroke-width='1.1'%3E%3Cpath d='M18 14h8M20 14v12a4 4 0 0 0 8 0V14' stroke-opacity='.48'/%3E%3Ccircle cx='24' cy='10' r='1.8' fill='%231992a6' fill-opacity='.5' stroke='none'/%3E%3Cpolygon points='52,42 59,46 59,54 52,58 45,54 45,46' stroke='%231992a6' stroke-opacity='.44'/%3E%3Ccircle cx='52' cy='50' r='2' fill='%23cf9019' fill-opacity='.45' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
-  --oshi-pattern-size: 76px 76px;
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%23cf4282' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%231992a6' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%23cf4282' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Cpath d='M9.8 4.2h4.4M10.5 4.2v4.6L5.2 18.2A1.6 1.6 0 0 0 6.6 20.5h10.8a1.6 1.6 0 0 0 1.4-2.3L13.5 8.8V4.2'/%3E%3Cpath d='M7.2 14.8h9.6l2 3.5a1.5 1.5 0 0 1-1.3 2.2H6.5a1.5 1.5 0 0 1-1.3-2.2l2-3.5Z' fill='%23cf4282' fill-opacity='0.86' stroke='none'/%3E%3Ccircle cx='14.8' cy='2.8' r='1.2' fill='%23cf4282' stroke='none'/%3E%3Ccircle cx='11.8' cy='12.2' r='1' fill='%23cf4282' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
+  --oshi-pattern-size: 88px 88px;
   --oshi-pattern-opacity: 0.085;
   --oshi-card-inset-shadow:
     inset 0 0 0 1px rgba(207, 66, 130, 0.28),
@@ -3072,6 +3102,7 @@
   --oshi-card-inset-shadow:
     inset 0 0 0 1px rgba(255, 126, 184, 0.34),
     inset 0 0 0 3px rgba(92, 224, 245, 0.2);
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%23ff7eb8' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%235ce0f5' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%23ff7eb8' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Cpath d='M9.8 4.2h4.4M10.5 4.2v4.6L5.2 18.2A1.6 1.6 0 0 0 6.6 20.5h10.8a1.6 1.6 0 0 0 1.4-2.3L13.5 8.8V4.2'/%3E%3Cpath d='M7.2 14.8h9.6l2 3.5a1.5 1.5 0 0 1-1.3 2.2H6.5a1.5 1.5 0 0 1-1.3-2.2l2-3.5Z' fill='%23ff7eb8' fill-opacity='0.86' stroke='none'/%3E%3Ccircle cx='14.8' cy='2.8' r='1.2' fill='%23ff7eb8' stroke='none'/%3E%3Ccircle cx='11.8' cy='12.2' r='1' fill='%23ff7eb8' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
 }
 
 :root[data-oshi="29_hakui_koyori"][data-theme="dark"] {
@@ -3145,8 +3176,8 @@
   --oshi-mono-font: "JetBrains Mono", ui-monospace, monospace;
   --oshi-topbar-trim: linear-gradient(90deg, #171a21 0 28%, #b82535 28% 72%, #355d82 72% 100%);
   /* Original orca dorsal wave & cross-stitch X belt motif SVG pattern */
-  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='76' height='76' viewBox='0 0 76 76'%3E%3Cg fill='none' stroke='%23b82535' stroke-width='1.15'%3E%3Cpath d='M16 18l8 8M24 18l-8 8M28 18l8 8M36 18l-8 8' stroke-opacity='.46'/%3E%3Cpath d='M42 56c6-2 10-8 10-14 4 4 8 10 14 14z' fill='%23355d82' fill-opacity='.2' stroke='%23355d82' stroke-opacity='.48'/%3E%3Ccircle cx='20' cy='52' r='2.2' fill='%235e6775' fill-opacity='.4' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
-  --oshi-pattern-size: 76px 76px;
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%23b82535' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%23355d82' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%23b82535' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Ccircle cx='14.5' cy='4.6' r='2' stroke-width='1.9'/%3E%3Cpath d='M14.5 6.6v7.6a4.1 4.1 0 0 1-8.2 0v-2.6l3.1 2.2' stroke-width='2.05'/%3E%3Cpath d='M3.5 19.8c2.2-1.3 4.5-1.3 6.7 0s4.5 1.3 6.7 0 2.4-.9 3.6-.3' stroke-width='1.75'/%3E%3C/g%3E%3C/svg%3E");
+  --oshi-pattern-size: 88px 88px;
   --oshi-pattern-opacity: 0.085;
   --oshi-card-inset-shadow:
     inset 0 0 0 1px rgba(184, 37, 53, 0.28),
@@ -3178,6 +3209,7 @@
   --oshi-card-inset-shadow:
     inset 0 0 0 1px rgba(245, 91, 108, 0.34),
     inset 0 0 0 3px rgba(124, 180, 232, 0.2);
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%23f55b6c' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%237cb4e8' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%23f55b6c' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Ccircle cx='14.5' cy='4.6' r='2' stroke-width='1.9'/%3E%3Cpath d='M14.5 6.6v7.6a4.1 4.1 0 0 1-8.2 0v-2.6l3.1 2.2' stroke-width='2.05'/%3E%3Cpath d='M3.5 19.8c2.2-1.3 4.5-1.3 6.7 0s4.5 1.3 6.7 0 2.4-.9 3.6-.3' stroke-width='1.75'/%3E%3C/g%3E%3C/svg%3E");
 }
 
 :root[data-oshi="30_sakamata_chloe"][data-theme="dark"] {
@@ -3251,8 +3283,8 @@
   --oshi-mono-font: "JetBrains Mono", ui-monospace, monospace;
   --oshi-topbar-trim: linear-gradient(90deg, #1f8c7d 0 46%, #4f9428 46% 78%, #d9a026 78% 100%);
   /* Original samurai pinwheel (kazaguruma) & breeze leaf SVG pattern */
-  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='76' height='76' viewBox='0 0 76 76'%3E%3Cg fill='none' stroke='%231f8c7d' stroke-width='1.1'%3E%3Cpath d='M24 24l8-8v8zm0 0l8 8h-8zm0 0l-8 8v-8zm0 0l-8-8h8z' fill='%231f8c7d' fill-opacity='.18' stroke-opacity='.48'/%3E%3Cpath d='M48 56c2-8 8-12 16-12-2 8-8 12-16 12z' fill='%234f9428' fill-opacity='.22' stroke='%234f9428' stroke-opacity='.48'/%3E%3Ccircle cx='24' cy='24' r='1.8' fill='%23c48d1d' fill-opacity='.6' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
-  --oshi-pattern-size: 76px 76px;
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%231f8c7d' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%234f9428' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%231f8c7d' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Cpath fill-rule='evenodd' d='M12 12V3.2L17.8 7.8 12 12Zm0 0h8.8l-4.6 5.8L12 12Zm0 0v8.8l-5.8-4.6L12 12Zm0 0H3.2l4.6-5.8L12 12Zm0-1.4a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8Z' fill='%231f8c7d' fill-opacity='0.95' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
+  --oshi-pattern-size: 88px 88px;
   --oshi-pattern-opacity: 0.085;
   --oshi-card-inset-shadow:
     inset 0 0 0 1px rgba(31, 140, 125, 0.28),
@@ -3281,6 +3313,7 @@
   --oshi-card-inset-shadow:
     inset 0 0 0 1px rgba(92, 230, 207, 0.34),
     inset 0 0 0 3px rgba(158, 230, 101, 0.2);
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%235ce6cf' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%239ee665' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%235ce6cf' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Cpath fill-rule='evenodd' d='M12 12V3.2L17.8 7.8 12 12Zm0 0h8.8l-4.6 5.8L12 12Zm0 0v8.8l-5.8-4.6L12 12Zm0 0H3.2l4.6-5.8L12 12Zm0-1.4a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8Z' fill='%235ce6cf' fill-opacity='0.95' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
 }
 
 :root[data-oshi="31_kazama_iroha"][data-theme="dark"] {
@@ -3354,8 +3387,8 @@
   --oshi-mono-font: "JetBrains Mono", ui-monospace, monospace;
   --oshi-topbar-trim: linear-gradient(90deg, #bf5243 0 44%, #c44577 44% 76%, #e0a32e 76% 100%);
   /* Original magical forest acorn & sparkle star SVG pattern */
-  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='76' height='76' viewBox='0 0 76 76'%3E%3Cg fill='none' stroke='%23bf5243' stroke-width='1.1'%3E%3Cpath d='M24 15v3M18 21c0-2 2.7-3.5 6-3.5s6 1.5 6 3.5h-12z' fill='%23bf5243' fill-opacity='.2' stroke-opacity='.5'/%3E%3Cpath d='M19 21c0 5.5 2.2 9 5 10.5 2.8-1.5 5-5 5-10.5' stroke-opacity='.48'/%3E%3Cpath d='M54 46l2 4.5 4.5 2-4.5 2-2 4.5-2-4.5-4.5-2 4.5-2z' fill='%23c78b1e' fill-opacity='.28' stroke='%23c44577' stroke-opacity='.45'/%3E%3C/g%3E%3C/svg%3E");
-  --oshi-pattern-size: 76px 76px;
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%23bf5243' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%23c44577' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%23bf5243' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Cpath d='M12 2.5v2.5'/%3E%3Cpath d='M6.8 8.5c0-2 2.3-3.5 5.2-3.5s5.2 1.5 5.2 3.5c0 1.1-.8 2-2 2H8.8c-1.2 0-2-.9-2-2Z' fill='%23bf5243' fill-opacity='0.8'/%3E%3Cpath d='M7.8 10.5c0 5 1.9 8.6 4.2 9.8 2.3-1.2 4.2-4.8 4.2-9.8'/%3E%3Cpath d='M9.5 7.4l5 3.1M14.5 7.4l-5 3.1' stroke-width='1.25'/%3E%3Cpath d='M19 4l.7 1.6L21.3 6.3l-1.6.7-.7 1.6-.7-1.6-1.6-.7 1.6-.7Z' fill='%23bf5243' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
+  --oshi-pattern-size: 88px 88px;
   --oshi-pattern-opacity: 0.085;
   --oshi-card-inset-shadow:
     inset 0 0 0 2px color-mix(in srgb, var(--surface, #ffffff) 74%, transparent),
@@ -3384,6 +3417,7 @@
   --oshi-card-inset-shadow:
     inset 0 0 0 2px color-mix(in srgb, var(--surface, #241716) 70%, transparent),
     inset 0 0 0 3px rgba(255, 139, 122, 0.34);
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%23ff8b7a' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%23ff82b2' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%23ff8b7a' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Cpath d='M12 2.5v2.5'/%3E%3Cpath d='M6.8 8.5c0-2 2.3-3.5 5.2-3.5s5.2 1.5 5.2 3.5c0 1.1-.8 2-2 2H8.8c-1.2 0-2-.9-2-2Z' fill='%23ff8b7a' fill-opacity='0.8'/%3E%3Cpath d='M7.8 10.5c0 5 1.9 8.6 4.2 9.8 2.3-1.2 4.2-4.8 4.2-9.8'/%3E%3Cpath d='M9.5 7.4l5 3.1M14.5 7.4l-5 3.1' stroke-width='1.25'/%3E%3Cpath d='M19 4l.7 1.6L21.3 6.3l-1.6.7-.7 1.6-.7-1.6-1.6-.7 1.6-.7Z' fill='%23ff8b7a' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
 }
 
 :root[data-oshi="32_ayunda_risu"][data-theme="dark"] {
@@ -3461,8 +3495,8 @@
   --oshi-mono-font: "JetBrains Mono", ui-monospace, monospace;
   --oshi-topbar-trim: linear-gradient(90deg, #2c3e8c 0 22%, #6445b5 22% 68%, #d9a426 68% 100%);
   /* Original crescent moon & milky way constellation star SVG pattern */
-  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='78' height='78' viewBox='0 0 78 78'%3E%3Cg fill='none' stroke='%236445b5' stroke-width='1.05'%3E%3Cpath d='M28 24a9 9 0 1 1-9-9 7 7 0 0 0 9 9z' fill='%236445b5' fill-opacity='.18' stroke-opacity='.48'/%3E%3Cpath d='M54 46l2 5 5 2-5 2-2 5-2-5-5-2 5-2z' fill='%23c79218' fill-opacity='.28' stroke='%23c79218' stroke-opacity='.5'/%3E%3Ccircle cx='56' cy='20' r='1.6' fill='%232c3e8c' fill-opacity='.45' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
-  --oshi-pattern-size: 78px 78px;
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%236445b5' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%23c79218' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%236445b5' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Cpath fill-rule='evenodd' d='M12 3.2a7 7 0 1 1 0 14 7 7 0 0 1 0-14Zm0 3.2l1.2 2.6 2.6 1.2-2.6 1.2-1.2 2.6-1.2-2.6-2.6-1.2 2.6-1.2 1.2-2.6Z' fill='%236445b5' fill-opacity='0.95' stroke='none'/%3E%3Cpath d='M6.2 19.6c1.6-1.8 3.6-2.6 5.8-2.6s4.2.8 5.8 2.6H6.2Z' fill='%236445b5' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
+  --oshi-pattern-size: 88px 88px;
   --oshi-pattern-opacity: 0.085;
   --oshi-card-inset-shadow:
     inset 0 0 0 1px rgba(100, 69, 181, 0.28),
@@ -3491,6 +3525,7 @@
   --oshi-card-inset-shadow:
     inset 0 0 0 1px rgba(178, 148, 255, 0.34),
     inset 0 0 0 3px rgba(245, 204, 100, 0.2);
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%23b294ff' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%23f5cc64' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%23b294ff' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Cpath fill-rule='evenodd' d='M12 3.2a7 7 0 1 1 0 14 7 7 0 0 1 0-14Zm0 3.2l1.2 2.6 2.6 1.2-2.6 1.2-1.2 2.6-1.2-2.6-2.6-1.2 2.6-1.2 1.2-2.6Z' fill='%23b294ff' fill-opacity='0.95' stroke='none'/%3E%3Cpath d='M6.2 19.6c1.6-1.8 3.6-2.6 5.8-2.6s4.2.8 5.8 2.6H6.2Z' fill='%23b294ff' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
 }
 
 :root[data-oshi="33_moona_hoshinova"][data-theme="dark"] {
@@ -3568,8 +3603,8 @@
   --oshi-mono-font: "JetBrains Mono", ui-monospace, monospace;
   --oshi-topbar-trim: linear-gradient(90deg, #188570 0 42%, #c23e7d 42% 76%, #d9a51c 76% 100%);
   /* Original artist paint palette & alien sparkle star SVG pattern */
-  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='76' height='76' viewBox='0 0 76 76'%3E%3Cg fill='none' stroke='%23188570' stroke-width='1.05'%3E%3Ccircle cx='24' cy='24' r='9' fill='%23188570' fill-opacity='.14' stroke-opacity='.46'/%3E%3Ccircle cx='21' cy='21' r='1.6' fill='%23c23e7d' fill-opacity='.65' stroke='none'/%3E%3Ccircle cx='27' cy='21' r='1.6' fill='%23bd8d11' fill-opacity='.65' stroke='none'/%3E%3Ccircle cx='24' cy='27' r='1.6' fill='%23188570' fill-opacity='.65' stroke='none'/%3E%3Cpath d='M54 46l2 4.5 4.5 2-4.5 2-2 4.5-2-4.5-4.5-2 4.5-2z' fill='%23c23e7d' fill-opacity='.24' stroke='%23c23e7d' stroke-opacity='.46'/%3E%3C/g%3E%3C/svg%3E");
-  --oshi-pattern-size: 76px 76px;
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%23188570' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%23c23e7d' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%23188570' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Cpath d='M12 3.5a8.5 8.5 0 1 0 0 17c1.6 0 2.5-.9 2.5-2.1 0-.7-.3-1.3-.7-1.7-.4-.4-.6-.9-.6-1.5 0-1.1.9-2 2-2h2.3a3 3 0 0 0 3-3c0-3.7-3.8-6.7-8.5-6.7Z' fill='%23188570' fill-opacity='0.78'/%3E%3Ccircle cx='8.2' cy='10.2' r='1.1' fill='%23188570' stroke='none'/%3E%3Ccircle cx='11.8' cy='7.8' r='1.1' fill='%23188570' stroke='none'/%3E%3Ccircle cx='15.4' cy='9.6' r='1.1' fill='%23188570' stroke='none'/%3E%3Cpath d='M19 3l.6 1.5 1.5.6-1.5.6-.6 1.5-.6-1.5-1.5-.6 1.5-.6Z' fill='%23188570' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
+  --oshi-pattern-size: 88px 88px;
   --oshi-pattern-opacity: 0.085;
   --oshi-card-inset-shadow:
     inset 0 0 0 2px color-mix(in srgb, var(--surface, #ffffff) 74%, transparent),
@@ -3598,6 +3633,7 @@
   --oshi-card-inset-shadow:
     inset 0 0 0 2px color-mix(in srgb, var(--surface, #122421) 70%, transparent),
     inset 0 0 0 3px rgba(92, 230, 202, 0.34);
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%235ce6ca' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%23ff82be' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%235ce6ca' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Cpath d='M12 3.5a8.5 8.5 0 1 0 0 17c1.6 0 2.5-.9 2.5-2.1 0-.7-.3-1.3-.7-1.7-.4-.4-.6-.9-.6-1.5 0-1.1.9-2 2-2h2.3a3 3 0 0 0 3-3c0-3.7-3.8-6.7-8.5-6.7Z' fill='%235ce6ca' fill-opacity='0.78'/%3E%3Ccircle cx='8.2' cy='10.2' r='1.1' fill='%235ce6ca' stroke='none'/%3E%3Ccircle cx='11.8' cy='7.8' r='1.1' fill='%235ce6ca' stroke='none'/%3E%3Ccircle cx='15.4' cy='9.6' r='1.1' fill='%235ce6ca' stroke='none'/%3E%3Cpath d='M19 3l.6 1.5 1.5.6-1.5.6-.6 1.5-.6-1.5-1.5-.6 1.5-.6Z' fill='%235ce6ca' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
 }
 
 :root[data-oshi="34_airani_iofifteen"][data-theme="dark"] {
@@ -3675,8 +3711,8 @@
   --oshi-mono-font: "JetBrains Mono", ui-monospace, monospace;
   --oshi-topbar-trim: repeating-linear-gradient(90deg, #c9243f 0 36px, #3c4b7d 36px 60px, #e0a319 60px 72px);
   /* Original zombie patchwork cross-stitch & idol ribbon diamond SVG pattern */
-  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='76' height='76' viewBox='0 0 76 76'%3E%3Cg fill='none' stroke='%23c9243f' stroke-width='1.15'%3E%3Cpath d='M14 22h16M19 18v8M25 18v8' stroke-opacity='.48'/%3E%3Cpath d='M48 48l12-12M50 38l8 8' stroke='%233c4b7d' stroke-opacity='.48'/%3E%3Cpath d='M52 16l4 4-4 4-4-4z' fill='%23c48c0e' fill-opacity='.28' stroke='none'/%3E%3Cpath d='M22 48v10M17 53h10' stroke='%23c9243f' stroke-opacity='.42'/%3E%3C/g%3E%3C/svg%3E");
-  --oshi-pattern-size: 76px 76px;
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%23c9243f' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%233c4b7d' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%23c9243f' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Cpath d='M4.5 19.5L18.8 5.2l1.7-.7-.7 1.7L5.5 20.5Z' fill='%23c9243f' fill-opacity='0.8'/%3E%3Cpath d='M6.2 14.2l3.6 3.6'/%3E%3Cpath d='M5.5 6.5h4M7.5 4.5v4'/%3E%3Cpath d='M15.5 15.5h4M17.5 13.5v4'/%3E%3Ccircle cx='12' cy='12' r='2.1' fill='%23c9243f' fill-opacity='0.84'/%3E%3C/g%3E%3C/svg%3E");
+  --oshi-pattern-size: 88px 88px;
   --oshi-pattern-opacity: 0.088;
   --oshi-card-inset-shadow:
     inset 0 0 0 1px rgba(201, 36, 63, 0.32),
@@ -3705,6 +3741,7 @@
   --oshi-card-inset-shadow:
     inset 0 0 0 1px rgba(255, 107, 133, 0.36),
     inset 0 0 0 3px rgba(155, 176, 255, 0.2);
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%23ff6b85' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%239bb0ff' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%23ff6b85' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Cpath d='M4.5 19.5L18.8 5.2l1.7-.7-.7 1.7L5.5 20.5Z' fill='%23ff6b85' fill-opacity='0.8'/%3E%3Cpath d='M6.2 14.2l3.6 3.6'/%3E%3Cpath d='M5.5 6.5h4M7.5 4.5v4'/%3E%3Cpath d='M15.5 15.5h4M17.5 13.5v4'/%3E%3Ccircle cx='12' cy='12' r='2.1' fill='%23ff6b85' fill-opacity='0.84'/%3E%3C/g%3E%3C/svg%3E");
 }
 
 :root[data-oshi="35_kureiji_ollie"][data-theme="dark"] {
@@ -3782,8 +3819,8 @@
   --oshi-mono-font: "JetBrains Mono", ui-monospace, monospace;
   --oshi-topbar-trim: linear-gradient(90deg, #5c3d52 0 26%, #9e5f19 26% 72%, #c49a38 72% 100%);
   /* Original wavy Keris blade curve & mystical ritual diamond SVG pattern */
-  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='76' height='76' viewBox='0 0 76 76'%3E%3Cg fill='none' stroke='%239e5f19' stroke-width='1.1'%3E%3Cpath d='M24 12c3 3-3 6 0 9s-3 6 0 9' stroke-opacity='.5'/%3E%3Cpath d='M19 30h10M24 30v4' stroke='%235c3d52' stroke-opacity='.48'/%3E%3Cpath d='M52 42l6 8-6 8-6-8z' fill='%239e5f19' fill-opacity='.16' stroke='%235c3d52' stroke-opacity='.45'/%3E%3C/g%3E%3C/svg%3E");
-  --oshi-pattern-size: 76px 76px;
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%239e5f19' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%235c3d52' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%239e5f19' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Cpath d='M12 2.5c1.6 2.1-1.4 4.1 1.2 6.2 1.6 1.3-1.4 3.1 1 5.1.8.7.4 1.7-.4 2.2H10.2c-.8-.5-1.2-1.5-.4-2.2 2.4-2-.6-3.8 1-5.1 2.6-2.1-.4-4.1 1.2-6.2Z' fill='%239e5f19' fill-opacity='0.8'/%3E%3Cpath d='M7.2 16h9.6'/%3E%3Cpath d='M12 16v5.2'/%3E%3Cpath d='M10 19.2h4'/%3E%3Cpath d='M18.8 4.2l.7 1.6 1.6.7-1.6.7-.7 1.6-.7-1.6-1.6-.7 1.6-.7Z' fill='%239e5f19' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
+  --oshi-pattern-size: 88px 88px;
   --oshi-pattern-opacity: 0.085;
   --oshi-card-inset-shadow:
     inset 0 0 0 1px rgba(158, 95, 25, 0.3),
@@ -3812,6 +3849,7 @@
   --oshi-card-inset-shadow:
     inset 0 0 0 1px rgba(245, 184, 100, 0.34),
     inset 0 0 0 3px rgba(217, 168, 201, 0.2);
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%23f5b864' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%23d9a8c9' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%23f5b864' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Cpath d='M12 2.5c1.6 2.1-1.4 4.1 1.2 6.2 1.6 1.3-1.4 3.1 1 5.1.8.7.4 1.7-.4 2.2H10.2c-.8-.5-1.2-1.5-.4-2.2 2.4-2-.6-3.8 1-5.1 2.6-2.1-.4-4.1 1.2-6.2Z' fill='%23f5b864' fill-opacity='0.8'/%3E%3Cpath d='M7.2 16h9.6'/%3E%3Cpath d='M12 16v5.2'/%3E%3Cpath d='M10 19.2h4'/%3E%3Cpath d='M18.8 4.2l.7 1.6 1.6.7-1.6.7-.7 1.6-.7-1.6-1.6-.7 1.6-.7Z' fill='%23f5b864' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
 }
 
 :root[data-oshi="36_anya_melfissa"][data-theme="dark"] {
@@ -3889,8 +3927,8 @@
   --oshi-mono-font: "JetBrains Mono", ui-monospace, monospace;
   --oshi-topbar-trim: linear-gradient(90deg, #1c56a8 0 46%, #16857a 46% 80%, #d9a732 80% 100%);
   /* Original peacock feather ocellus & dancing wind plume SVG pattern */
-  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='78' height='78' viewBox='0 0 78 78'%3E%3Cg fill='none' stroke='%231c56a8' stroke-width='1.05'%3E%3Cpath d='M24 13c4 3.5 6 7 6 10.2a6 6 0 1 1-12 0c0-3.2 2-6.7 6-10.2z' fill='%231c56a8' fill-opacity='.15' stroke-opacity='.48'/%3E%3Ccircle cx='24' cy='24' r='2.4' fill='%2316857a' fill-opacity='.38' stroke='%23c49425' stroke-opacity='.55'/%3E%3Cpath d='M44 54c6-6 14 4 20-4' stroke='%2316857a' stroke-linecap='round' stroke-opacity='.46'/%3E%3C/g%3E%3C/svg%3E");
-  --oshi-pattern-size: 78px 78px;
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%231c56a8' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%2316857a' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%231c56a8' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Cpath d='M12 3c4.2 3.2 6.5 7.1 6.5 10.6a6.5 6.5 0 1 1-13 0C5.5 10.1 7.8 6.2 12 3Z' fill='%231c56a8' fill-opacity='0.78'/%3E%3Cpath d='M12 8.2c2 1.8 3.1 3.7 3.1 5.5a3.1 3.1 0 1 1-6.2 0c0-1.8 1.1-3.7 3.1-5.5Z'/%3E%3Ccircle cx='12' cy='14' r='1.2' fill='%231c56a8' stroke='none'/%3E%3Cpath d='M12 19.8v2.2M8.2 4.6L6.5 3.2M15.8 4.6l1.7-1.4'/%3E%3C/g%3E%3C/svg%3E");
+  --oshi-pattern-size: 88px 88px;
   --oshi-pattern-opacity: 0.088;
   --oshi-card-inset-shadow:
     inset 0 0 0 1px rgba(28, 86, 168, 0.28),
@@ -3919,6 +3957,7 @@
   --oshi-card-inset-shadow:
     inset 0 0 0 1px rgba(122, 178, 255, 0.34),
     inset 0 0 0 3px rgba(92, 230, 214, 0.2);
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%237ab2ff' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%235ce6d6' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%237ab2ff' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Cpath d='M12 3c4.2 3.2 6.5 7.1 6.5 10.6a6.5 6.5 0 1 1-13 0C5.5 10.1 7.8 6.2 12 3Z' fill='%237ab2ff' fill-opacity='0.78'/%3E%3Cpath d='M12 8.2c2 1.8 3.1 3.7 3.1 5.5a3.1 3.1 0 1 1-6.2 0c0-1.8 1.1-3.7 3.1-5.5Z'/%3E%3Ccircle cx='12' cy='14' r='1.2' fill='%237ab2ff' stroke='none'/%3E%3Cpath d='M12 19.8v2.2M8.2 4.6L6.5 3.2M15.8 4.6l1.7-1.4'/%3E%3C/g%3E%3C/svg%3E");
 }
 
 :root[data-oshi="37_pavolia_reine"][data-theme="dark"] {
@@ -3996,8 +4035,8 @@
   --oshi-mono-font: "JetBrains Mono", ui-monospace, monospace;
   --oshi-topbar-trim: linear-gradient(90deg, #345982 0 50%, #14829c 50% 84%, #d1a02c 84% 100%);
   /* Original V.7 tactical reticle crosshair & secret archive key-lock SVG pattern */
-  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='76' height='76' viewBox='0 0 76 76'%3E%3Cg fill='none' stroke='%23345982' stroke-width='1.05'%3E%3Ccircle cx='24' cy='24' r='7.5' stroke-opacity='.45'/%3E%3Cpath d='M24 13v4M24 31v4M13 24h4M31 24h4' stroke='%2314829c' stroke-opacity='.5'/%3E%3Cpath d='M48 46h12l-6 10z' fill='%23345982' fill-opacity='.14' stroke-opacity='.44'/%3E%3Ccircle cx='54' cy='42' r='1.7' fill='%23ba8c22' fill-opacity='.55' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
-  --oshi-pattern-size: 76px 76px;
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%23345982' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%2314829c' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%23345982' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Cpath d='M5 4.5h14l1.5 3.5-8.5 13-8.5-13L5 4.5Z' fill='%23345982' fill-opacity='0.78'/%3E%3Cpath d='M8.5 8.5L12 14.5l3.5-6'/%3E%3Cpath d='M4 12h2.5M17.5 12H20'/%3E%3Ccircle cx='12' cy='8.5' r='1.1' fill='%23345982' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
+  --oshi-pattern-size: 88px 88px;
   --oshi-pattern-opacity: 0.088;
   --oshi-card-inset-shadow:
     inset 0 0 0 1px rgba(52, 89, 130, 0.3),
@@ -4026,6 +4065,7 @@
   --oshi-card-inset-shadow:
     inset 0 0 0 1px rgba(138, 188, 247, 0.34),
     inset 0 0 0 3px rgba(92, 232, 255, 0.2);
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%238abcf7' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%235ce8ff' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%238abcf7' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Cpath d='M5 4.5h14l1.5 3.5-8.5 13-8.5-13L5 4.5Z' fill='%238abcf7' fill-opacity='0.78'/%3E%3Cpath d='M8.5 8.5L12 14.5l3.5-6'/%3E%3Cpath d='M4 12h2.5M17.5 12H20'/%3E%3Ccircle cx='12' cy='8.5' r='1.1' fill='%238abcf7' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
 }
 
 :root[data-oshi="38_vestia_zeta"][data-theme="dark"] {
@@ -4103,8 +4143,8 @@
   --oshi-mono-font: "JetBrains Mono", ui-monospace, monospace;
   --oshi-topbar-trim: linear-gradient(90deg, #3d4659 0 22%, #c42b2b 22% 68%, #e09619 68% 100%);
   /* Original blacksmith anvil bevel, hammer head & molten forge spark SVG pattern */
-  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='76' height='76' viewBox='0 0 76 76'%3E%3Cg fill='none' stroke='%23c42b2b' stroke-width='1.1'%3E%3Cpath d='M16 20h16l2 3-2 3H16l-2-3z' fill='%23c42b2b' fill-opacity='.18' stroke-opacity='.48'/%3E%3Cpath d='M24 26v10M20 36h8' stroke='%233d4659' stroke-opacity='.48'/%3E%3Cpath d='M54 44l2 4.5 4.5 2-4.5 2-2 4.5-2-4.5-4.5-2 4.5-2z' fill='%23bd7b0f' fill-opacity='.3' stroke='%23bd7b0f' stroke-opacity='.48'/%3E%3C/g%3E%3C/svg%3E");
-  --oshi-pattern-size: 76px 76px;
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%23c42b2b' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%23bd7b0f' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%23c42b2b' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Cpath d='M6 5h12l1.5 2.5L18 10H6L4.5 7.5 6 5Z' fill='%23c42b2b' fill-opacity='0.82'/%3E%3Cpath d='M12 10v9.5'/%3E%3Cpath d='M8.5 19.5h7'/%3E%3Cpath d='M18.8 13.5l.6 1.5 1.5.6-1.5.6-.6 1.5-.6-1.5-1.5-.6 1.5-.6Z' fill='%23c42b2b' stroke='none'/%3E%3Cpath d='M5.2 13.5l.5 1.2 1.2.5-1.2.5-.5 1.2-.5-1.2-1.2-.5 1.2-.5Z' fill='%23c42b2b' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
+  --oshi-pattern-size: 88px 88px;
   --oshi-pattern-opacity: 0.088;
   --oshi-card-inset-shadow:
     inset 0 0 0 1px rgba(196, 43, 43, 0.3),
@@ -4133,6 +4173,7 @@
   --oshi-card-inset-shadow:
     inset 0 0 0 1px rgba(255, 107, 107, 0.35),
     inset 0 0 0 3px rgba(255, 208, 91, 0.2);
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%23ff6b6b' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%23ffd05b' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%23ff6b6b' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Cpath d='M6 5h12l1.5 2.5L18 10H6L4.5 7.5 6 5Z' fill='%23ff6b6b' fill-opacity='0.82'/%3E%3Cpath d='M12 10v9.5'/%3E%3Cpath d='M8.5 19.5h7'/%3E%3Cpath d='M18.8 13.5l.6 1.5 1.5.6-1.5.6-.6 1.5-.6-1.5-1.5-.6 1.5-.6Z' fill='%23ff6b6b' stroke='none'/%3E%3Cpath d='M5.2 13.5l.5 1.2 1.2.5-1.2.5-.5 1.2-.5-1.2-1.2-.5 1.2-.5Z' fill='%23ff6b6b' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
 }
 
 :root[data-oshi="39_kaela_kovalskia"][data-theme="dark"] {
@@ -4210,8 +4251,8 @@
   --oshi-mono-font: "JetBrains Mono", ui-monospace, monospace;
   --oshi-topbar-trim: linear-gradient(90deg, #1574b8 0 46%, #128799 46% 82%, #e0a622 82% 100%);
   /* Original raindrop splash & concentric water ripple SVG pattern */
-  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='76' height='76' viewBox='0 0 76 76'%3E%3Cg fill='none' stroke='%231574b8' stroke-width='1.05'%3E%3Cpath d='M24 14c3.5 4.5 5.2 7.4 5.2 9.8a5.2 5.2 0 1 1-10.4 0c0-2.4 1.7-5.3 5.2-9.8z' fill='%231574b8' fill-opacity='.17' stroke-opacity='.48'/%3E%3Cellipse cx='52' cy='52' rx='11' ry='4.5' stroke='%23128799' stroke-opacity='.45'/%3E%3Cellipse cx='52' cy='52' rx='5.5' ry='2.2' stroke='%231574b8' stroke-opacity='.4'/%3E%3Ccircle cx='52' cy='22' r='1.8' fill='%23c48f16' fill-opacity='.5' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
-  --oshi-pattern-size: 76px 76px;
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%231574b8' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%23128799' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%231574b8' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Cpath d='M4 12a8 8 0 0 1 16 0Z' fill='%231574b8' fill-opacity='0.8'/%3E%3Cpath d='M12 4v13.5a2 2 0 0 1-4 0'/%3E%3Cpath d='M17.5 15.2c1.1 1.4 1.7 2.3 1.7 3.1a1.7 1.7 0 0 1-3.4 0c0-.8.6-1.7 1.7-3.1Z' fill='%231574b8' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
+  --oshi-pattern-size: 88px 88px;
   --oshi-pattern-opacity: 0.088;
   --oshi-card-inset-shadow:
     inset 0 0 0 2px color-mix(in srgb, var(--surface, #ffffff) 74%, transparent),
@@ -4240,6 +4281,7 @@
   --oshi-card-inset-shadow:
     inset 0 0 0 2px color-mix(in srgb, var(--surface, #0f1e2e) 70%, transparent),
     inset 0 0 0 3px rgba(102, 194, 255, 0.34);
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%2366c2ff' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%235ce8f5' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%2366c2ff' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Cpath d='M4 12a8 8 0 0 1 16 0Z' fill='%2366c2ff' fill-opacity='0.8'/%3E%3Cpath d='M12 4v13.5a2 2 0 0 1-4 0'/%3E%3Cpath d='M17.5 15.2c1.1 1.4 1.7 2.3 1.7 3.1a1.7 1.7 0 0 1-3.4 0c0-.8.6-1.7 1.7-3.1Z' fill='%2366c2ff' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
 }
 
 :root[data-oshi="40_kobo_kanaeru"][data-theme="dark"] {
@@ -4317,8 +4359,8 @@
   --oshi-mono-font: "JetBrains Mono", ui-monospace, monospace;
   --oshi-topbar-trim: linear-gradient(90deg, #463052 0 24%, #c42557 24% 72%, #d9a326 72% 100%);
   /* Original reaper crescent scythe arc & rap equalizer bars SVG pattern */
-  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='76' height='76' viewBox='0 0 76 76'%3E%3Cg fill='none' stroke='%23c42557' stroke-width='1.1'%3E%3Cpath d='M16 32L30 14M28 16c-6-3-12-1-15 4 4-2 9-1 13 1z' fill='%23c42557' fill-opacity='.18' stroke-opacity='.5'/%3E%3Cpath d='M48 56V46M53 56V41M58 56V48M63 56V44' stroke='%23463052' stroke-width='1.6' stroke-linecap='round' stroke-opacity='.45'/%3E%3Ccircle cx='55' cy='22' r='1.8' fill='%23c4911d' fill-opacity='.55' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
-  --oshi-pattern-size: 76px 76px;
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%23c42557' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%23463052' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%23c42557' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Cpath d='M5.5 20L17.5 4.5'/%3E%3Cpath d='M16.2 6.2C11.5 3.2 6.2 4.4 3.8 8.8c3.4-1.8 7.5-1.5 11.1.8Z' fill='%23c42557' fill-opacity='0.82'/%3E%3Cpath d='M17.8 13.8c1.1 1.4 1.7 2.4 1.7 3.2a1.7 1.7 0 1 1-3.4 0c0-.8.6-1.8 1.7-3.2Z' fill='%23c42557' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
+  --oshi-pattern-size: 88px 88px;
   --oshi-pattern-opacity: 0.088;
   --oshi-card-inset-shadow:
     inset 0 0 0 1px rgba(196, 37, 87, 0.3),
@@ -4347,6 +4389,7 @@
   --oshi-card-inset-shadow:
     inset 0 0 0 1px rgba(255, 112, 158, 0.35),
     inset 0 0 0 3px rgba(207, 168, 240, 0.2);
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%23ff709e' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%23cfa8f0' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%23ff709e' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Cpath d='M5.5 20L17.5 4.5'/%3E%3Cpath d='M16.2 6.2C11.5 3.2 6.2 4.4 3.8 8.8c3.4-1.8 7.5-1.5 11.1.8Z' fill='%23ff709e' fill-opacity='0.82'/%3E%3Cpath d='M17.8 13.8c1.1 1.4 1.7 2.4 1.7 3.2a1.7 1.7 0 1 1-3.4 0c0-.8.6-1.8 1.7-3.2Z' fill='%23ff709e' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
 }
 
 :root[data-oshi="41_mori_calliope"][data-theme="dark"] {
@@ -4424,8 +4467,8 @@
   --oshi-mono-font: "JetBrains Mono", ui-monospace, monospace;
   --oshi-topbar-trim: linear-gradient(90deg, #cf4819 0 48%, #e09f19 48% 74%, #12858f 74% 100%);
   /* Original phoenix flame plume & turquoise shield core diamond SVG pattern */
-  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='76' height='76' viewBox='0 0 76 76'%3E%3Cg fill='none' stroke='%23cf4819' stroke-width='1.1'%3E%3Cpath d='M24 13c4 5 7 8 7 12a7 7 0 1 1-14 0c0-4 3-7 7-12z' fill='%23cf4819' fill-opacity='.17' stroke-opacity='.48'/%3E%3Cpath d='M52 42l7 9-7 9-7-9z' fill='%2312858f' fill-opacity='.2' stroke='%2312858f' stroke-opacity='.5'/%3E%3Ccircle cx='24' cy='26' r='2' fill='%23c48d12' fill-opacity='.55' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
-  --oshi-pattern-size: 76px 76px;
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%23cf4819' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%2312858f' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%23cf4819' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Cpath d='M12 3.2L15 8l5.5-2.5c-.4 5.2-3 9.4-8.5 11.8C6.5 14.9 3.9 10.7 3.5 5.5L9 8l3-4.8Z' fill='%23cf4819' fill-opacity='0.8'/%3E%3Cpath d='M12 8.2v12.3'/%3E%3Cpath d='M9.2 18.2h5.6'/%3E%3C/g%3E%3C/svg%3E");
+  --oshi-pattern-size: 88px 88px;
   --oshi-pattern-opacity: 0.088;
   --oshi-card-inset-shadow:
     inset 0 0 0 1px rgba(207, 72, 25, 0.3),
@@ -4454,6 +4497,7 @@
   --oshi-card-inset-shadow:
     inset 0 0 0 1px rgba(255, 138, 92, 0.35),
     inset 0 0 0 3px rgba(92, 232, 242, 0.22);
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%23ff8a5c' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%235ce8f2' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%23ff8a5c' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Cpath d='M12 3.2L15 8l5.5-2.5c-.4 5.2-3 9.4-8.5 11.8C6.5 14.9 3.9 10.7 3.5 5.5L9 8l3-4.8Z' fill='%23ff8a5c' fill-opacity='0.8'/%3E%3Cpath d='M12 8.2v12.3'/%3E%3Cpath d='M9.2 18.2h5.6'/%3E%3C/g%3E%3C/svg%3E");
 }
 
 :root[data-oshi="42_takanashi_kiara"][data-theme="dark"] {
@@ -4531,8 +4575,8 @@
   --oshi-mono-font: "JetBrains Mono", ui-monospace, monospace;
   --oshi-topbar-trim: linear-gradient(90deg, #583ea3 0 50%, #e08222 50% 82%, #1a7e8c 82% 100%);
   /* Original priestess halo ellipse, grimoire diamond & gentle tentacle wave SVG pattern */
-  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='76' height='76' viewBox='0 0 76 76'%3E%3Cg fill='none' stroke='%23583ea3' stroke-width='1.05'%3E%3Cellipse cx='24' cy='18' rx='9' ry='3.2' stroke='%23c76d14' stroke-opacity='.52'/%3E%3Cpath d='M24 24l5 6.5-5 6.5-5-6.5z' fill='%23583ea3' fill-opacity='.17' stroke-opacity='.48'/%3E%3Cpath d='M44 52c5-6 10 6 16 0' stroke-linecap='round' stroke-opacity='.45'/%3E%3C/g%3E%3C/svg%3E");
-  --oshi-pattern-size: 76px 76px;
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%23583ea3' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%23c76d14' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%23583ea3' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Cellipse cx='12' cy='5' rx='5.5' ry='1.8' fill='%23583ea3' fill-opacity='0.82'/%3E%3Cpath d='M4.5 9.5c2.8 0 5.2.8 7.5 2.4 2.3-1.6 4.7-2.4 7.5-2.4v8.5c-2.8 0-5.2.8-7.5 2.4-2.3-1.6-4.7-2.4-7.5-2.4V9.5Z' fill='%23583ea3' fill-opacity='0.78'/%3E%3Cpath d='M12 11.9v8.5'/%3E%3C/g%3E%3C/svg%3E");
+  --oshi-pattern-size: 88px 88px;
   --oshi-pattern-opacity: 0.088;
   --oshi-card-inset-shadow:
     inset 0 0 0 1px rgba(88, 62, 163, 0.3),
@@ -4561,6 +4605,7 @@
   --oshi-card-inset-shadow:
     inset 0 0 0 1px rgba(184, 158, 255, 0.34),
     inset 0 0 0 3px rgba(255, 184, 102, 0.2);
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%23b89eff' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%23ffb866' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%23b89eff' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Cellipse cx='12' cy='5' rx='5.5' ry='1.8' fill='%23b89eff' fill-opacity='0.82'/%3E%3Cpath d='M4.5 9.5c2.8 0 5.2.8 7.5 2.4 2.3-1.6 4.7-2.4 7.5-2.4v8.5c-2.8 0-5.2.8-7.5 2.4-2.3-1.6-4.7-2.4-7.5-2.4V9.5Z' fill='%23b89eff' fill-opacity='0.78'/%3E%3Cpath d='M12 11.9v8.5'/%3E%3C/g%3E%3C/svg%3E");
 }
 
 :root[data-oshi="43_ninomae_inanis"][data-theme="dark"] {
@@ -4638,8 +4683,8 @@
   --oshi-mono-font: "JetBrains Mono", ui-monospace, monospace;
   --oshi-topbar-trim: linear-gradient(90deg, #a66b12 0 48%, #b83232 48% 78%, #5e4630 78% 100%);
   /* Original detective magnifying glass & British houndstooth check cross SVG pattern */
-  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='76' height='76' viewBox='0 0 76 76'%3E%3Cg fill='none' stroke='%23a66b12' stroke-width='1.1'%3E%3Ccircle cx='22' cy='22' r='6.5' fill='%23a66b12' fill-opacity='.15' stroke-opacity='.48'/%3E%3Cpath d='M26.8 26.8L33 33' stroke='%235e4630' stroke-width='1.8' stroke-linecap='round' stroke-opacity='.5'/%3E%3Cpath d='M46 46h14M53 39v14M49 42l8 8' stroke='%23b83232' stroke-width='.95' stroke-opacity='.4'/%3E%3C/g%3E%3C/svg%3E");
-  --oshi-pattern-size: 76px 76px;
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%23a66b12' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%23b83232' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%23a66b12' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Ccircle cx='10.5' cy='10.5' r='6.5' fill='%23a66b12' fill-opacity='0.78'/%3E%3Cpath d='M10.5 7.2v3.5l2.4 1.6'/%3E%3Cpath d='M15.3 15.3L20.5 20.5' stroke-width='2.2'/%3E%3Cpath d='M9 2.5h3'/%3E%3C/g%3E%3C/svg%3E");
+  --oshi-pattern-size: 88px 88px;
   --oshi-pattern-opacity: 0.088;
   --oshi-card-inset-shadow:
     inset 0 0 0 1px rgba(166, 107, 18, 0.32),
@@ -4668,6 +4713,7 @@
   --oshi-card-inset-shadow:
     inset 0 0 0 1px rgba(247, 194, 94, 0.35),
     inset 0 0 0 3px rgba(255, 122, 122, 0.2);
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%23f7c25e' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%23ff7a7a' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%23f7c25e' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Ccircle cx='10.5' cy='10.5' r='6.5' fill='%23f7c25e' fill-opacity='0.78'/%3E%3Cpath d='M10.5 7.2v3.5l2.4 1.6'/%3E%3Cpath d='M15.3 15.3L20.5 20.5' stroke-width='2.2'/%3E%3Cpath d='M9 2.5h3'/%3E%3C/g%3E%3C/svg%3E");
 }
 
 :root[data-oshi="44_watson_amelia"][data-theme="dark"] {
@@ -4745,8 +4791,8 @@
   --oshi-mono-font: "JetBrains Mono", ui-monospace, monospace;
   --oshi-topbar-trim: linear-gradient(90deg, #b81d5c 0 46%, #5b3ba1 46% 82%, #d9a42b 82% 100%);
   /* Original faceted Hope diamond crystal & dual angel/demon sparkle SVG pattern */
-  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='76' height='76' viewBox='0 0 76 76'%3E%3Cg fill='none' stroke='%23b81d5c' stroke-width='1.1'%3E%3Cpath d='M24 12l7 9-7 13-7-13z' fill='%23b81d5c' fill-opacity='.17' stroke-opacity='.5'/%3E%3Cpath d='M17 21h14' stroke-opacity='.44'/%3E%3Cpath d='M52 44l2.2 5.3 5.3 2.2-5.3 2.2L52 59l-2.2-5.3-5.3-2.2 5.3-2.2z' fill='%235b3ba1' fill-opacity='.2' stroke='%235b3ba1' stroke-opacity='.48'/%3E%3Ccircle cx='53' cy='22' r='1.7' fill='%23c49325' fill-opacity='.55' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
-  --oshi-pattern-size: 76px 76px;
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%23b81d5c' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%235b3ba1' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%23b81d5c' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Cpath d='M12 3.5l4.8 6.5L12 20.5 7.2 10 12 3.5Z' fill='%23b81d5c' fill-opacity='0.82'/%3E%3Cpath d='M7.2 10C4.5 8.5 3 6.2 3 4.2c2.5.4 4.4 1.6 5.8 3.5'/%3E%3Cpath d='M16.8 10c2.7-1.5 4.2-3.8 4.2-5.8-2.5.4-4.4 1.6-5.8 3.5l2.2 4.8'/%3E%3Cpath d='M7.2 10h9.6'/%3E%3C/g%3E%3C/svg%3E");
+  --oshi-pattern-size: 88px 88px;
   --oshi-pattern-opacity: 0.088;
   --oshi-card-inset-shadow:
     inset 0 0 0 1px rgba(184, 29, 92, 0.3),
@@ -4775,6 +4821,7 @@
   --oshi-card-inset-shadow:
     inset 0 0 0 1px rgba(255, 110, 168, 0.35),
     inset 0 0 0 3px rgba(184, 158, 255, 0.22);
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%23ff6ea8' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%23b89eff' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%23ff6ea8' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Cpath d='M12 3.5l4.8 6.5L12 20.5 7.2 10 12 3.5Z' fill='%23ff6ea8' fill-opacity='0.82'/%3E%3Cpath d='M7.2 10C4.5 8.5 3 6.2 3 4.2c2.5.4 4.4 1.6 5.8 3.5'/%3E%3Cpath d='M16.8 10c2.7-1.5 4.2-3.8 4.2-5.8-2.5.4-4.4 1.6-5.8 3.5l2.2 4.8'/%3E%3Cpath d='M7.2 10h9.6'/%3E%3C/g%3E%3C/svg%3E");
 }
 
 :root[data-oshi="45_irys"][data-theme="dark"] {
@@ -4852,8 +4899,8 @@
   --oshi-mono-font: "JetBrains Mono", ui-monospace, monospace;
   --oshi-topbar-trim: linear-gradient(90deg, #1b4ca8 0 50%, #d9a326 50% 82%, #197d96 82% 100%);
   /* Original 12-tick clockwork halo dial & twin sword hands SVG pattern */
-  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='76' height='76' viewBox='0 0 76 76'%3E%3Cg fill='none' stroke='%231b4ca8' stroke-width='1.05'%3E%3Ccircle cx='24' cy='24' r='9' stroke='%23c4911d' stroke-opacity='.52'/%3E%3Cpath d='M24 17v7l4.5 2.5' stroke-width='1.3' stroke-linecap='round' stroke-opacity='.52'/%3E%3Cpath d='M48 44h10l-5 6 5 6H48l5-6z' fill='%231b4ca8' fill-opacity='.15' stroke='%23197d96' stroke-opacity='.46'/%3E%3C/g%3E%3C/svg%3E");
-  --oshi-pattern-size: 76px 76px;
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%231b4ca8' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%23c4911d' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%231b4ca8' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Ccircle cx='12' cy='12' r='8.5' fill='%231b4ca8' fill-opacity='0.77'/%3E%3Cpath d='M12 3.5v2M12 18.5v2M3.5 12h2M18.5 12h2'/%3E%3Cpath d='M12 6.8v5.2l3.8 2.4' stroke-width='2'/%3E%3Ccircle cx='12' cy='12' r='1.4' fill='%231b4ca8' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
+  --oshi-pattern-size: 88px 88px;
   --oshi-pattern-opacity: 0.088;
   --oshi-card-inset-shadow:
     inset 0 0 0 1px rgba(27, 76, 168, 0.3),
@@ -4882,6 +4929,7 @@
   --oshi-card-inset-shadow:
     inset 0 0 0 1px rgba(117, 173, 255, 0.35),
     inset 0 0 0 3px rgba(255, 210, 105, 0.2);
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%2375adff' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%23ffd269' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%2375adff' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Ccircle cx='12' cy='12' r='8.5' fill='%2375adff' fill-opacity='0.77'/%3E%3Cpath d='M12 3.5v2M12 18.5v2M3.5 12h2M18.5 12h2'/%3E%3Cpath d='M12 6.8v5.2l3.8 2.4' stroke-width='2'/%3E%3Ccircle cx='12' cy='12' r='1.4' fill='%2375adff' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
 }
 
 :root[data-oshi="46_ouro_kronii"][data-theme="dark"] {
@@ -4959,8 +5007,8 @@
   --oshi-mono-font: "JetBrains Mono", ui-monospace, monospace;
   --oshi-topbar-trim: linear-gradient(90deg, #cf2338 0 42%, #f0ad16 42% 68%, #0f8599 68% 100%);
   /* Original chaos dice face, pop X-mark & cheese triangle SVG pattern */
-  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='76' height='76' viewBox='0 0 76 76'%3E%3Cg fill='none' stroke='%23cf2338' stroke-width='1.15'%3E%3Crect x='15' y='15' width='16' height='16' rx='3' fill='%23cf2338' fill-opacity='.15' stroke-opacity='.5'/%3E%3Ccircle cx='19.5' cy='19.5' r='1.3' fill='%23cf2338' fill-opacity='.65' stroke='none'/%3E%3Ccircle cx='26.5' cy='26.5' r='1.3' fill='%23cf2338' fill-opacity='.65' stroke='none'/%3E%3Cpath d='M48 18l8 8M56 18l-8 8' stroke='%230f8599' stroke-linecap='round' stroke-opacity='.5'/%3E%3Cpath d='M46 56l10-14 6 14z' fill='%23c48a0c' fill-opacity='.22' stroke='%23c48a0c' stroke-opacity='.5'/%3E%3C/g%3E%3C/svg%3E");
-  --oshi-pattern-size: 76px 76px;
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%23cf2338' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%230f8599' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%23cf2338' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Cpath d='M12 3l8 4.5v9L12 21l-8-4.5v-9L12 3Z' fill='%23cf2338' fill-opacity='0.79'/%3E%3Cpath d='M4 7.5L12 12l8-4.5M12 12v9'/%3E%3Ccircle cx='12' cy='7.5' r='1' fill='%23cf2338' stroke='none'/%3E%3Ccircle cx='8' cy='14' r='1' fill='%23cf2338' stroke='none'/%3E%3Ccircle cx='16' cy='13' r='0.9' fill='%23cf2338' stroke='none'/%3E%3Ccircle cx='16' cy='16.2' r='0.9' fill='%23cf2338' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
+  --oshi-pattern-size: 88px 88px;
   --oshi-pattern-opacity: 0.09;
   --oshi-card-inset-shadow:
     inset 0 0 0 1px rgba(207, 35, 56, 0.32),
@@ -4989,6 +5037,7 @@
   --oshi-card-inset-shadow:
     inset 0 0 0 1px rgba(255, 102, 120, 0.35),
     inset 0 0 0 3px rgba(92, 232, 255, 0.22);
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%23ff6678' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%235ce8ff' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%23ff6678' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Cpath d='M12 3l8 4.5v9L12 21l-8-4.5v-9L12 3Z' fill='%23ff6678' fill-opacity='0.79'/%3E%3Cpath d='M4 7.5L12 12l8-4.5M12 12v9'/%3E%3Ccircle cx='12' cy='7.5' r='1' fill='%23ff6678' stroke='none'/%3E%3Ccircle cx='8' cy='14' r='1' fill='%23ff6678' stroke='none'/%3E%3Ccircle cx='16' cy='13' r='0.9' fill='%23ff6678' stroke='none'/%3E%3Ccircle cx='16' cy='16.2' r='0.9' fill='%23ff6678' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
 }
 
 :root[data-oshi="47_hakos_baelz"][data-theme="dark"] {
@@ -5066,8 +5115,8 @@
   --oshi-mono-font: "JetBrains Mono", ui-monospace, monospace;
   --oshi-topbar-trim: linear-gradient(90deg, #3b4254 0 24%, #4c3878 24% 68%, #d99718 68% 100%);
   /* Original ribbon bookmark (shiori), golden archiver eye & ink quill nib SVG pattern */
-  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='76' height='76' viewBox='0 0 76 76'%3E%3Cg fill='none' stroke='%234c3878' stroke-width='1.05'%3E%3Cpath d='M18 13h10v16l-5-3.5-5 3.5z' fill='%234c3878' fill-opacity='.17' stroke-opacity='.5'/%3E%3Cpath d='M44 50c3.5-4 9.5-4 13 0-3.5 4-9.5 4-13 0z' stroke='%23bd8211' stroke-opacity='.55'/%3E%3Ccircle cx='50.5' cy='50' r='1.8' fill='%23bd8211' fill-opacity='.65' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
-  --oshi-pattern-size: 76px 76px;
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%234c3878' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%23bd8211' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%234c3878' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Cpath d='M6.5 3.5h11v17l-5.5-3.6-5.5 3.6v-17Z' fill='%234c3878' fill-opacity='0.78'/%3E%3Cpath d='M8.8 10.2c1.8-2 4.6-2 6.4 0-1.8 2-4.6 2-6.4 0Z'/%3E%3Ccircle cx='12' cy='10.2' r='1.1' fill='%234c3878' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
+  --oshi-pattern-size: 88px 88px;
   --oshi-pattern-opacity: 0.088;
   --oshi-card-inset-shadow:
     inset 0 0 0 1px rgba(76, 56, 120, 0.3),
@@ -5096,6 +5145,7 @@
   --oshi-card-inset-shadow:
     inset 0 0 0 1px rgba(184, 161, 255, 0.35),
     inset 0 0 0 3px rgba(255, 208, 89, 0.22);
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%23b8a1ff' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%23ffd059' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%23b8a1ff' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Cpath d='M6.5 3.5h11v17l-5.5-3.6-5.5 3.6v-17Z' fill='%23b8a1ff' fill-opacity='0.78'/%3E%3Cpath d='M8.8 10.2c1.8-2 4.6-2 6.4 0-1.8 2-4.6 2-6.4 0Z'/%3E%3Ccircle cx='12' cy='10.2' r='1.1' fill='%23b8a1ff' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
 }
 
 :root[data-oshi="48_shiori_novella"][data-theme="dark"] {
@@ -5173,8 +5223,8 @@
   --oshi-mono-font: "JetBrains Mono", ui-monospace, monospace;
   --oshi-topbar-trim: linear-gradient(90deg, #6838b8 0 46%, #1485a3 46% 80%, #e0a522 80% 100%);
   /* Original multi-faceted crystal prism & refracted sparkle star SVG pattern */
-  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='76' height='76' viewBox='0 0 76 76'%3E%3Cg fill='none' stroke='%236838b8' stroke-width='1.05'%3E%3Cpath d='M18 16h12l4 5-10 13-10-13z' fill='%236838b8' fill-opacity='.16' stroke-opacity='.5'/%3E%3Cpath d='M14 21h20' stroke='%231485a3' stroke-opacity='.46'/%3E%3Cpath d='M52 44l2 5 5 2-5 2-2 5-2-5-5-2 5-2z' fill='%23c48f18' fill-opacity='.28' stroke='%231485a3' stroke-opacity='.48'/%3E%3C/g%3E%3C/svg%3E");
-  --oshi-pattern-size: 76px 76px;
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%236838b8' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%231485a3' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%236838b8' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Cpath d='M8.5 4.5L10.3 6 12 3.5 13.7 6l1.8-1.5-.8 3H9.3l-.8-3Z' fill='%236838b8' fill-opacity='0.84'/%3E%3Cpath d='M6 10.5l3.2-3h5.6l3.2 3L12 20.5 6 10.5Z' fill='%236838b8' fill-opacity='0.78'/%3E%3Cpath d='M6 10.5h12M9.5 7.5L12 20.5l2.5-13'/%3E%3C/g%3E%3C/svg%3E");
+  --oshi-pattern-size: 88px 88px;
   --oshi-pattern-opacity: 0.088;
   --oshi-card-inset-shadow:
     inset 0 0 0 1px rgba(104, 56, 184, 0.3),
@@ -5203,6 +5253,7 @@
   --oshi-card-inset-shadow:
     inset 0 0 0 1px rgba(194, 158, 255, 0.35),
     inset 0 0 0 3px rgba(99, 232, 255, 0.22);
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%23c29eff' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%2363e8ff' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%23c29eff' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Cpath d='M8.5 4.5L10.3 6 12 3.5 13.7 6l1.8-1.5-.8 3H9.3l-.8-3Z' fill='%23c29eff' fill-opacity='0.84'/%3E%3Cpath d='M6 10.5l3.2-3h5.6l3.2 3L12 20.5 6 10.5Z' fill='%23c29eff' fill-opacity='0.78'/%3E%3Cpath d='M6 10.5h12M9.5 7.5L12 20.5l2.5-13'/%3E%3C/g%3E%3C/svg%3E");
 }
 
 :root[data-oshi="49_koseki_bijou"][data-theme="dark"] {
@@ -5280,8 +5331,8 @@
   --oshi-mono-font: "JetBrains Mono", ui-monospace, monospace;
   --oshi-topbar-trim: linear-gradient(90deg, #193e8f 0 48%, #4f3ba3 48% 82%, #d9a329 82% 100%);
   /* Original musical eighth-note, tuning resonance wave & raven feather SVG pattern */
-  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='76' height='76' viewBox='0 0 76 76'%3E%3Cg fill='none' stroke='%23193e8f' stroke-width='1.1'%3E%3Ccircle cx='20' cy='28' r='3' fill='%23193e8f' fill-opacity='.25' stroke-opacity='.52'/%3E%3Cpath d='M23 28V15l7 3' stroke-opacity='.52'/%3E%3Cpath d='M44 50q6-7 12 0t12 0' stroke='%234f3ba3' stroke-opacity='.48'/%3E%3Ccircle cx='54' cy='22' r='1.7' fill='%23bf8e21' fill-opacity='.55' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
-  --oshi-pattern-size: 76px 76px;
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%23193e8f' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%234f3ba3' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%23193e8f' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Cpath d='M9 4.5v6a3 3 0 0 0 6 0v-6'/%3E%3Cpath d='M12 13.5v7'/%3E%3Cpath d='M8.5 7.5C5.2 6.8 3.5 8.8 3.5 11.5c2.2-.6 4-.2 5.5 1' fill='%23193e8f' fill-opacity='0.8'/%3E%3Cpath d='M15.5 7.5c3.3-.7 5 1.3 5 4-2.2-.6-4-.2-5.5 1' fill='%23193e8f' fill-opacity='0.8'/%3E%3C/g%3E%3C/svg%3E");
+  --oshi-pattern-size: 88px 88px;
   --oshi-pattern-opacity: 0.088;
   --oshi-card-inset-shadow:
     inset 0 0 0 1px rgba(25, 62, 143, 0.3),
@@ -5310,6 +5361,7 @@
   --oshi-card-inset-shadow:
     inset 0 0 0 1px rgba(115, 166, 255, 0.35),
     inset 0 0 0 3px rgba(181, 161, 255, 0.22);
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%2373a6ff' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%23b5a1ff' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%2373a6ff' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Cpath d='M9 4.5v6a3 3 0 0 0 6 0v-6'/%3E%3Cpath d='M12 13.5v7'/%3E%3Cpath d='M8.5 7.5C5.2 6.8 3.5 8.8 3.5 11.5c2.2-.6 4-.2 5.5 1' fill='%2373a6ff' fill-opacity='0.8'/%3E%3Cpath d='M15.5 7.5c3.3-.7 5 1.3 5 4-2.2-.6-4-.2-5.5 1' fill='%2373a6ff' fill-opacity='0.8'/%3E%3C/g%3E%3C/svg%3E");
 }
 
 :root[data-oshi="50_nerissa_ravencroft"][data-theme="dark"] {
@@ -5388,8 +5440,8 @@
   --oshi-mono-font: "JetBrains Mono", ui-monospace, monospace;
   --oshi-topbar-trim: linear-gradient(90deg, #157eb0 0 46%, #f0b022 46% 54%, #c9387c 54% 100%);
   /* Original twin dog paw-print & 8-bead Pon-de-Ring donut ring SVG pattern */
-  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='76' height='76' viewBox='0 0 76 76'%3E%3Cg fill='none' stroke='%23157eb0' stroke-width='1.05'%3E%3Ccircle cx='24' cy='26' r='4.2' fill='%23157eb0' fill-opacity='.18' stroke-opacity='.48'/%3E%3Ccircle cx='18.5' cy='20' r='1.7' fill='%23157eb0' fill-opacity='.48' stroke='none'/%3E%3Ccircle cx='22.2' cy='17.5' r='1.7' fill='%23157eb0' fill-opacity='.48' stroke='none'/%3E%3Ccircle cx='26.2' cy='17.5' r='1.7' fill='%23c9387c' fill-opacity='.48' stroke='none'/%3E%3Ccircle cx='29.8' cy='20' r='1.7' fill='%23c9387c' fill-opacity='.48' stroke='none'/%3E%3Ccircle cx='52' cy='50' r='7.5' stroke='%23c48b16' stroke-width='2.4' stroke-dasharray='2 3.8' stroke-linecap='round' stroke-opacity='.52'/%3E%3C/g%3E%3C/svg%3E");
-  --oshi-pattern-size: 76px 76px;
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%23157eb0' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%23c9387c' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%23157eb0' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Cpath d='M12 19.5c-2.8 0-4.8-1.6-4.8-3.7 0-1.6 1.5-3.3 3.2-3.3.7 0 1.2.3 1.6.8.4-.5.9-.8 1.6-.8 1.7 0 3.2 1.7 3.2 3.3 0 2.1-2 3.7-4.8 3.7Z' fill='%23157eb0' fill-opacity='0.82'/%3E%3Cellipse cx='6.2' cy='10.8' rx='1.6' ry='2.1' transform='rotate(-18 6.2 10.8)' fill='%23157eb0' fill-opacity='0.84'/%3E%3Cellipse cx='9.8' cy='7.6' rx='1.6' ry='2.2' transform='rotate(-6 9.8 7.6)' fill='%23157eb0' fill-opacity='0.84'/%3E%3Cellipse cx='14.2' cy='7.6' rx='1.6' ry='2.2' transform='rotate(6 14.2 7.6)' fill='%23157eb0' fill-opacity='0.84'/%3E%3Cellipse cx='17.8' cy='10.8' rx='1.6' ry='2.1' transform='rotate(18 17.8 10.8)' fill='%23157eb0' fill-opacity='0.84'/%3E%3C/g%3E%3C/svg%3E");
+  --oshi-pattern-size: 88px 88px;
   --oshi-pattern-opacity: 0.09;
   --oshi-card-inset-shadow:
     inset 0 0 0 2px color-mix(in srgb, var(--surface, #ffffff) 74%, transparent),
@@ -5418,6 +5470,7 @@
   --oshi-card-inset-shadow:
     inset 0 0 0 2px color-mix(in srgb, var(--surface, #111f2e) 70%, transparent),
     inset 0 0 0 3px rgba(107, 224, 255, 0.34);
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%236be0ff' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%23ff85be' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%236be0ff' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Cpath d='M12 19.5c-2.8 0-4.8-1.6-4.8-3.7 0-1.6 1.5-3.3 3.2-3.3.7 0 1.2.3 1.6.8.4-.5.9-.8 1.6-.8 1.7 0 3.2 1.7 3.2 3.3 0 2.1-2 3.7-4.8 3.7Z' fill='%236be0ff' fill-opacity='0.82'/%3E%3Cellipse cx='6.2' cy='10.8' rx='1.6' ry='2.1' transform='rotate(-18 6.2 10.8)' fill='%236be0ff' fill-opacity='0.84'/%3E%3Cellipse cx='9.8' cy='7.6' rx='1.6' ry='2.2' transform='rotate(-6 9.8 7.6)' fill='%236be0ff' fill-opacity='0.84'/%3E%3Cellipse cx='14.2' cy='7.6' rx='1.6' ry='2.2' transform='rotate(6 14.2 7.6)' fill='%236be0ff' fill-opacity='0.84'/%3E%3Cellipse cx='17.8' cy='10.8' rx='1.6' ry='2.1' transform='rotate(18 17.8 10.8)' fill='%236be0ff' fill-opacity='0.84'/%3E%3C/g%3E%3C/svg%3E");
 }
 
 :root[data-oshi="51_fuwamoco"][data-theme="dark"] {
@@ -5532,8 +5585,8 @@
   --oshi-mono-font: "JetBrains Mono", ui-monospace, monospace;
   --oshi-topbar-trim: linear-gradient(90deg, #c22335 0 48%, #d9a326 48% 74%, #147a9e 74% 100%);
   /* Original geometric rose bloom, greatsword crossguard & blue-core flame SVG pattern */
-  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='76' height='76' viewBox='0 0 76 76'%3E%3Cg fill='none' stroke='%23c22335' stroke-width='1.1'%3E%3Ccircle cx='24' cy='24' r='7.5' fill='%23c22335' fill-opacity='.16' stroke-opacity='.5'/%3E%3Cpath d='M20 24c2-3 6-3 8 0-2 3-6 3-8 0z' stroke='%23c4911d' stroke-opacity='.55'/%3E%3Cpath d='M52 40v18M47 45h10' stroke='%23147a9e' stroke-opacity='.5'/%3E%3C/g%3E%3C/svg%3E");
-  --oshi-pattern-size: 76px 76px;
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%23c22335' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%23147a9e' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%23c22335' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Cpath d='M12 2.5v19'/%3E%3Cpath d='M7.2 7.5h9.6'/%3E%3Cpath d='M12 10c2.6 0 4.5 1.8 4.5 4.2 0 2.6-2.1 4.3-4.5 5.3-2.4-1-4.5-2.7-4.5-5.3 0-2.4 1.9-4.2 4.5-4.2Z' fill='%23c22335' fill-opacity='0.82'/%3E%3Ccircle cx='12' cy='14.2' r='1.4' fill='%23c22335' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
+  --oshi-pattern-size: 88px 88px;
   --oshi-pattern-opacity: 0.088;
   --oshi-card-inset-shadow:
     inset 0 0 0 1px rgba(194, 35, 53, 0.32),
@@ -5562,6 +5615,7 @@
   --oshi-card-inset-shadow:
     inset 0 0 0 1px rgba(255, 107, 125, 0.35),
     inset 0 0 0 3px rgba(92, 227, 255, 0.22);
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%23ff6b7d' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%235ce3ff' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%23ff6b7d' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Cpath d='M12 2.5v19'/%3E%3Cpath d='M7.2 7.5h9.6'/%3E%3Cpath d='M12 10c2.6 0 4.5 1.8 4.5 4.2 0 2.6-2.1 4.3-4.5 5.3-2.4-1-4.5-2.7-4.5-5.3 0-2.4 1.9-4.2 4.5-4.2Z' fill='%23ff6b7d' fill-opacity='0.82'/%3E%3Ccircle cx='12' cy='14.2' r='1.4' fill='%23ff6b7d' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
 }
 
 :root[data-oshi="52_elizabeth_rose_bloodflame"][data-theme="dark"] {
@@ -5639,8 +5693,8 @@
   --oshi-mono-font: "JetBrains Mono", ui-monospace, monospace;
   --oshi-topbar-trim: repeating-linear-gradient(90deg, #d45311 0 38px, #2c2e38 38px 52px, #c43173 52px 76px);
   /* Original gauntlet impact star burst & grem shoebox cube SVG pattern */
-  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='76' height='76' viewBox='0 0 76 76'%3E%3Cg fill='none' stroke='%23d45311' stroke-width='1.15'%3E%3Cpath d='M24 12l3 7 7-2-4 6 6 5-7 1-1 7-4-6-7 2 3-7-5-5 7-1z' fill='%23d45311' fill-opacity='.17' stroke-opacity='.5'/%3E%3Crect x='46' y='46' width='14' height='10' rx='1.5' fill='%23c43173' fill-opacity='.15' stroke='%23c43173' stroke-opacity='.48'/%3E%3Cpath d='M44 46h18' stroke='%23b88416' stroke-width='1.6' stroke-opacity='.55'/%3E%3C/g%3E%3C/svg%3E");
-  --oshi-pattern-size: 76px 76px;
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%23d45311' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%23c43173' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%23d45311' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Cpath d='M6.5 9.5A2.5 2.5 0 0 1 9 7h6.5A2.5 2.5 0 0 1 18 9.5v5a4.5 4.5 0 0 1-4.5 4.5h-3A4.5 4.5 0 0 1 6 14.5v-5Z' fill='%23d45311' fill-opacity='0.8'/%3E%3Cpath d='M9.2 7v3.8M12.2 7v3.8M15.2 7v3.8M6.5 11.2h11'/%3E%3Cpath d='M19 3.5l.7 1.6 1.6.7-1.6.7-.7 1.6-.7-1.6-1.6-.7 1.6-.7Z' fill='%23d45311' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
+  --oshi-pattern-size: 88px 88px;
   --oshi-pattern-opacity: 0.088;
   --oshi-card-inset-shadow:
     inset 0 0 0 1px rgba(212, 83, 17, 0.32),
@@ -5669,6 +5723,7 @@
   --oshi-card-inset-shadow:
     inset 0 0 0 1px rgba(255, 148, 82, 0.36),
     inset 0 0 0 3px rgba(255, 125, 184, 0.22);
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%23ff9452' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%23ff7db8' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%23ff9452' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Cpath d='M6.5 9.5A2.5 2.5 0 0 1 9 7h6.5A2.5 2.5 0 0 1 18 9.5v5a4.5 4.5 0 0 1-4.5 4.5h-3A4.5 4.5 0 0 1 6 14.5v-5Z' fill='%23ff9452' fill-opacity='0.8'/%3E%3Cpath d='M9.2 7v3.8M12.2 7v3.8M15.2 7v3.8M6.5 11.2h11'/%3E%3Cpath d='M19 3.5l.7 1.6 1.6.7-1.6.7-.7 1.6-.7-1.6-1.6-.7 1.6-.7Z' fill='%23ff9452' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
 }
 
 :root[data-oshi="53_gigi_murin"][data-theme="dark"] {
@@ -5746,8 +5801,8 @@
   --oshi-mono-font: "JetBrains Mono", ui-monospace, monospace;
   --oshi-topbar-trim: linear-gradient(90deg, #1c8259 0 48%, #d49a24 48% 80%, #246da3 80% 100%);
   /* Original clockwork wind-up key loops, gear wheel & Himalayan poppy petal SVG pattern */
-  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='76' height='76' viewBox='0 0 76 76'%3E%3Cg fill='none' stroke='%231c8259' stroke-width='1.05'%3E%3Ccircle cx='20' cy='18' r='3.5' fill='%23b8841c' fill-opacity='.18' stroke='%23b8841c' stroke-opacity='.52'/%3E%3Ccircle cx='28' cy='18' r='3.5' fill='%23b8841c' fill-opacity='.18' stroke='%23b8841c' stroke-opacity='.52'/%3E%3Cpath d='M24 18v14M24 28h4' stroke='%23b8841c' stroke-opacity='.52'/%3E%3Ccircle cx='52' cy='50' r='7.5' fill='%231c8259' fill-opacity='.14' stroke-opacity='.48'/%3E%3Ccircle cx='52' cy='50' r='2.2' fill='%23246da3' fill-opacity='.48' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
-  --oshi-pattern-size: 76px 76px;
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%231c8259' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%23b8841c' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%231c8259' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Ccircle cx='8.2' cy='7.5' r='3.2' fill='%231c8259' fill-opacity='0.8'/%3E%3Ccircle cx='15.8' cy='7.5' r='3.2' fill='%231c8259' fill-opacity='0.8'/%3E%3Cpath d='M12 7.5v13'/%3E%3Cpath d='M12 16.5h3.5M12 19.5h2.5'/%3E%3C/g%3E%3C/svg%3E");
+  --oshi-pattern-size: 88px 88px;
   --oshi-pattern-opacity: 0.088;
   --oshi-card-inset-shadow:
     inset 0 0 0 1px rgba(28, 130, 89, 0.3),
@@ -5776,6 +5831,7 @@
   --oshi-card-inset-shadow:
     inset 0 0 0 1px rgba(92, 230, 174, 0.35),
     inset 0 0 0 3px rgba(255, 210, 102, 0.2);
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%235ce6ae' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%23ffd266' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%235ce6ae' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Ccircle cx='8.2' cy='7.5' r='3.2' fill='%235ce6ae' fill-opacity='0.8'/%3E%3Ccircle cx='15.8' cy='7.5' r='3.2' fill='%235ce6ae' fill-opacity='0.8'/%3E%3Cpath d='M12 7.5v13'/%3E%3Cpath d='M12 16.5h3.5M12 19.5h2.5'/%3E%3C/g%3E%3C/svg%3E");
 }
 
 :root[data-oshi="54_cecilia_immergreen"][data-theme="dark"] {
@@ -5853,8 +5909,8 @@
   --oshi-mono-font: "JetBrains Mono", ui-monospace, monospace;
   --oshi-topbar-trim: linear-gradient(90deg, #cc3573 0 46%, #1f74b0 46% 80%, #d99b26 80% 100%);
   /* Original God-Eye diamond iris, artist palette curve & pizza wedge SVG pattern */
-  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='76' height='76' viewBox='0 0 76 76'%3E%3Cg fill='none' stroke='%23cc3573' stroke-width='1.1'%3E%3Cpath d='M14 22c3-4 6.5-6 10-6s7 2 10 6c-3 4-6.5 6-10 6s-7-2-10-6z' fill='%23cc3573' fill-opacity='.14' stroke-opacity='.5'/%3E%3Ccircle cx='24' cy='22' r='2.2' fill='%231f74b0' fill-opacity='.52' stroke='none'/%3E%3Cpath d='M48 44l14 5-10 12z' fill='%23bd8415' fill-opacity='.18' stroke='%23bd8415' stroke-opacity='.52'/%3E%3Ccircle cx='54' cy='50' r='1.4' fill='%23cc3573' fill-opacity='.55' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
-  --oshi-pattern-size: 76px 76px;
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%23cc3573' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%231f74b0' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%23cc3573' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Cpath d='M5.5 10.5L7 5.5l3.5 2.3h3L17 5.5l1.5 5a7.5 7.5 0 0 1-6.5 9.5 7.5 7.5 0 0 1-6.5-9.5Z' fill='%23cc3573' fill-opacity='0.78'/%3E%3Cpath d='M8.5 13c1.1-1.6 2.3-2.4 3.5-2.4s2.4.8 3.5 2.4c-1.1 1.6-2.3 2.4-3.5 2.4s-2.4-.8-3.5-2.4Z'/%3E%3Ccircle cx='12' cy='13' r='1.15' fill='%23cc3573' stroke='none'/%3E%3Cpath d='M18.8 16.2l2.7 2.7'/%3E%3C/g%3E%3C/svg%3E");
+  --oshi-pattern-size: 88px 88px;
   --oshi-pattern-opacity: 0.088;
   --oshi-card-inset-shadow:
     inset 0 0 0 1px rgba(204, 53, 115, 0.3),
@@ -5883,6 +5939,7 @@
   --oshi-card-inset-shadow:
     inset 0 0 0 1px rgba(255, 128, 181, 0.36),
     inset 0 0 0 3px rgba(112, 196, 255, 0.2);
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%23ff80b5' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%2370c4ff' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%23ff80b5' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Cpath d='M5.5 10.5L7 5.5l3.5 2.3h3L17 5.5l1.5 5a7.5 7.5 0 0 1-6.5 9.5 7.5 7.5 0 0 1-6.5-9.5Z' fill='%23ff80b5' fill-opacity='0.78'/%3E%3Cpath d='M8.5 13c1.1-1.6 2.3-2.4 3.5-2.4s2.4.8 3.5 2.4c-1.1 1.6-2.3 2.4-3.5 2.4s-2.4-.8-3.5-2.4Z'/%3E%3Ccircle cx='12' cy='13' r='1.15' fill='%23ff80b5' stroke='none'/%3E%3Cpath d='M18.8 16.2l2.7 2.7'/%3E%3C/g%3E%3C/svg%3E");
 }
 
 :root[data-oshi="55_raora_panthera"][data-theme="dark"] {
@@ -5960,8 +6017,8 @@
   --oshi-mono-font: "JetBrains Mono", ui-monospace, monospace;
   --oshi-topbar-trim: repeating-linear-gradient(90deg, #e09f1f 0 34px, #283859 34px 48px, #d45622 48px 68px);
   /* Original crescendo hairpin, beamed eighth-note & piano sparkle SVG pattern */
-  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='76' height='76' viewBox='0 0 76 76'%3E%3Cg fill='none' stroke='%23b87a04' stroke-width='1.15'%3E%3Cpath d='M14 22l16-5M14 22l16 5' stroke-linecap='round' stroke-opacity='.52'/%3E%3Cpath d='M50 54V42l10-2v11' stroke='%23283859' stroke-opacity='.5'/%3E%3Ccircle cx='48.5' cy='54' r='2.2' fill='%23b87a04' fill-opacity='.45' stroke='none'/%3E%3Ccircle cx='58.5' cy='51' r='2.2' fill='%23d45622' fill-opacity='.45' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
-  --oshi-pattern-size: 76px 76px;
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%23b87a04' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%23283859' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%23b87a04' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Crect x='3.5' y='13.5' width='17' height='6.5' rx='1.5' fill='%23b87a04' fill-opacity='0.78'/%3E%3Cpath d='M8 13.5v4M12 13.5v4M16 13.5v4'/%3E%3Cpath d='M11 10.5V4.5l6-1.2v5.7'/%3E%3Ccircle cx='9.6' cy='10.5' r='1.4' fill='%23b87a04' stroke='none'/%3E%3Ccircle cx='15.6' cy='9' r='1.4' fill='%23b87a04' stroke='none'/%3E%3Cpath d='M5.5 5l.6 1.3 1.3.6-1.3.6-.6 1.3-.6-1.3-1.3-.6 1.3-.6Z' fill='%23b87a04' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
+  --oshi-pattern-size: 88px 88px;
   --oshi-pattern-opacity: 0.088;
   --oshi-card-inset-shadow:
     inset 0 0 0 1px rgba(184, 122, 4, 0.32),
@@ -5990,6 +6047,7 @@
   --oshi-card-inset-shadow:
     inset 0 0 0 1px rgba(255, 216, 77, 0.38),
     inset 0 0 0 3px rgba(148, 180, 255, 0.2);
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%23ffd84d' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%2394b4ff' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%23ffd84d' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Crect x='3.5' y='13.5' width='17' height='6.5' rx='1.5' fill='%23ffd84d' fill-opacity='0.78'/%3E%3Cpath d='M8 13.5v4M12 13.5v4M16 13.5v4'/%3E%3Cpath d='M11 10.5V4.5l6-1.2v5.7'/%3E%3Ccircle cx='9.6' cy='10.5' r='1.4' fill='%23ffd84d' stroke='none'/%3E%3Ccircle cx='15.6' cy='9' r='1.4' fill='%23ffd84d' stroke='none'/%3E%3Cpath d='M5.5 5l.6 1.3 1.3.6-1.3.6-.6 1.3-.6-1.3-1.3-.6 1.3-.6Z' fill='%23ffd84d' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
 }
 
 :root[data-oshi="56_otonose_kanade"][data-theme="dark"] {
@@ -6067,8 +6125,8 @@
   --oshi-mono-font: "JetBrains Mono", ui-monospace, monospace;
   --oshi-topbar-trim: linear-gradient(90deg, #d12a6b 0 48%, #2b386b 48% 80%, #d99b26 80% 100%);
   /* Original metropolis night skyline towers & genius diamond star SVG pattern */
-  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='76' height='76' viewBox='0 0 76 76'%3E%3Cg fill='none' stroke='%23d12a6b' stroke-width='1.1'%3E%3Cpath d='M14 30V18l5-2v14M19 30V13l6-2v19M12 30h16' stroke='%232b386b' stroke-opacity='.48'/%3E%3Cpath d='M52 43l2.2 5.3 5.3 2.2-5.3 2.2L52 58l-2.2-5.3-5.3-2.2 5.3-2.2z' fill='%23d12a6b' fill-opacity='.18' stroke-opacity='.52'/%3E%3Ccircle cx='28' cy='14' r='1.5' fill='%23bd8517' fill-opacity='.6' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
-  --oshi-pattern-size: 76px 76px;
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%23d12a6b' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%232b386b' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%23d12a6b' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Cpath d='M4 20V10.5l4-2v11.5M8 20V6l5-2.5V20M13 20v-8.5l4 1.5V20' fill='%23d12a6b' fill-opacity='0.78'/%3E%3Cpath d='M2.5 20h19'/%3E%3Cpath d='M18.2 4.2l.7 1.6 1.6.7-1.6.7-.7 1.6-.7-1.6-1.6-.7 1.6-.7Z' fill='%23d12a6b' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
+  --oshi-pattern-size: 88px 88px;
   --oshi-pattern-opacity: 0.088;
   --oshi-card-inset-shadow:
     inset 0 0 0 1px rgba(209, 42, 107, 0.3),
@@ -6097,6 +6155,7 @@
   --oshi-card-inset-shadow:
     inset 0 0 0 1px rgba(255, 125, 179, 0.36),
     inset 0 0 0 3px rgba(142, 168, 255, 0.2);
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%23ff7db3' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%238ea8ff' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%23ff7db3' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Cpath d='M4 20V10.5l4-2v11.5M8 20V6l5-2.5V20M13 20v-8.5l4 1.5V20' fill='%23ff7db3' fill-opacity='0.78'/%3E%3Cpath d='M2.5 20h19'/%3E%3Cpath d='M18.2 4.2l.7 1.6 1.6.7-1.6.7-.7 1.6-.7-1.6-1.6-.7 1.6-.7Z' fill='%23ff7db3' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
 }
 
 :root[data-oshi="57_ichijou_ririka"][data-theme="dark"] {
@@ -6174,8 +6233,8 @@
   --oshi-mono-font: "JetBrains Mono", ui-monospace, monospace;
   --oshi-topbar-trim: linear-gradient(90deg, #186956 0 44%, #6e44a3 44% 76%, #cf9825 76% 100%);
   /* Original mother-of-pearl (Raden) diamond inlay facets & rakugo fan arc SVG pattern */
-  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='76' height='76' viewBox='0 0 76 76'%3E%3Cg fill='none' stroke='%23186956' stroke-width='1.05'%3E%3Cpath d='M22 28l-8-8a11.3 11.3 0 0 1 16 0l-8 8z' fill='%23186956' fill-opacity='.16' stroke-opacity='.52'/%3E%3Cpath d='M52 42l6 8-6 8-6-8z' fill='%236e44a3' fill-opacity='.16' stroke='%236e44a3' stroke-opacity='.5'/%3E%3Ccircle cx='52' cy='50' r='1.7' fill='%23b58218' fill-opacity='.58' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
-  --oshi-pattern-size: 76px 76px;
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%23186956' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%236e44a3' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%23186956' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Cpath d='M12 19L3.5 10.5a12 12 0 0 1 17 0L12 19Z' fill='%23186956' fill-opacity='0.8'/%3E%3Cpath d='M12 19V7M12 19L7.5 8M12 19l4.5-11'/%3E%3Ccircle cx='12' cy='19' r='1.5' fill='%23186956' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
+  --oshi-pattern-size: 88px 88px;
   --oshi-pattern-opacity: 0.09;
   --oshi-card-inset-shadow:
     inset 0 0 0 1px rgba(24, 105, 86, 0.32),
@@ -6204,6 +6263,7 @@
   --oshi-card-inset-shadow:
     inset 0 0 0 1px rgba(82, 224, 190, 0.36),
     inset 0 0 0 3px rgba(197, 158, 255, 0.22);
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%2352e0be' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%23c59eff' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%2352e0be' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Cpath d='M12 19L3.5 10.5a12 12 0 0 1 17 0L12 19Z' fill='%2352e0be' fill-opacity='0.8'/%3E%3Cpath d='M12 19V7M12 19L7.5 8M12 19l4.5-11'/%3E%3Ccircle cx='12' cy='19' r='1.5' fill='%2352e0be' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
 }
 
 :root[data-oshi="58_juufuutei_raden"][data-theme="dark"] {
@@ -6281,8 +6341,8 @@
   --oshi-mono-font: "JetBrains Mono", ui-monospace, monospace;
   --oshi-topbar-trim: repeating-linear-gradient(90deg, #5a3fd1 0 36px, #e0a319 36px 52px, #177ea3 52px 72px);
   /* Original Bancho thunderbolt zigzag & straight-path chevron SVG pattern */
-  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='76' height='76' viewBox='0 0 76 76'%3E%3Cg fill='none' stroke='%235a3fd1' stroke-width='1.15'%3E%3Cpath d='M25 11l-7 11h6l-2 10 9-12h-6z' fill='%23b8820b' fill-opacity='.18' stroke='%23b8820b' stroke-opacity='.52'/%3E%3Cpath d='M46 50l6-6 6 6M46 56l6-6 6 6' stroke-linecap='round' stroke-linejoin='round' stroke-opacity='.48'/%3E%3C/g%3E%3C/svg%3E");
-  --oshi-pattern-size: 76px 76px;
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%235a3fd1' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%23b8820b' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%235a3fd1' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Cpath fill-rule='evenodd' d='M11.2 4.4c3.5 0 5.8 2.5 6.1 6.4l2.2 3.2-2.2.5c-.5 3.4-2.5 5.7-6.1 5.7s-5.6-2.3-6.1-5.7l-2.2-.5 2.2-3.2c.3-3.9 2.6-6.4 6.1-6.4Zm-2 4.8a1 1 0 1 0 0 2 1 1 0 0 0 0-2Zm4 0a1 1 0 1 0 0 2 1 1 0 0 0 0-2Zm-2 2.3l-1.6 1.2 1.6 1.1 1.6-1.1-1.6-1.2Z' fill='%235a3fd1' fill-opacity='0.95' stroke='none'/%3E%3Cpath d='M20.2 2.6l-2.5 3.7h2l-.8 3.3 2.9-3.9h-2l.4-3.1Z' fill='%235a3fd1' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
+  --oshi-pattern-size: 88px 88px;
   --oshi-pattern-opacity: 0.088;
   --oshi-card-inset-shadow:
     inset 0 0 0 1px rgba(90, 63, 209, 0.3),
@@ -6311,6 +6371,7 @@
   --oshi-card-inset-shadow:
     inset 0 0 0 1px rgba(166, 148, 255, 0.36),
     inset 0 0 0 3px rgba(255, 224, 92, 0.2);
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%23a694ff' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%23ffe05c' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%23a694ff' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Cpath fill-rule='evenodd' d='M11.2 4.4c3.5 0 5.8 2.5 6.1 6.4l2.2 3.2-2.2.5c-.5 3.4-2.5 5.7-6.1 5.7s-5.6-2.3-6.1-5.7l-2.2-.5 2.2-3.2c.3-3.9 2.6-6.4 6.1-6.4Zm-2 4.8a1 1 0 1 0 0 2 1 1 0 0 0 0-2Zm4 0a1 1 0 1 0 0 2 1 1 0 0 0 0-2Zm-2 2.3l-1.6 1.2 1.6 1.1 1.6-1.1-1.6-1.2Z' fill='%23a694ff' fill-opacity='0.95' stroke='none'/%3E%3Cpath d='M20.2 2.6l-2.5 3.7h2l-.8 3.3 2.9-3.9h-2l.4-3.1Z' fill='%23a694ff' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
 }
 
 :root[data-oshi="59_todoroki_hajime"][data-theme="dark"] {
@@ -6388,8 +6449,8 @@
   --oshi-mono-font: "JetBrains Mono", ui-monospace, monospace;
   --oshi-topbar-trim: linear-gradient(90deg, #c92655 0 48%, #d99b21 48% 78%, #2f3d59 78% 100%);
   /* Original leader crown & hip-hop stage soundwave SVG pattern */
-  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='76' height='76' viewBox='0 0 76 76'%3E%3Cg fill='none' stroke='%23c92655' stroke-width='1.15'%3E%3Cpath d='M14 25l3-8 5 5 5-5 3 8z' fill='%23ba8212' fill-opacity='.18' stroke='%23ba8212' stroke-opacity='.52'/%3E%3Cpath d='M45 50h3l3-7 4 14 4-10 3 3h4' stroke-linecap='round' stroke-linejoin='round' stroke-opacity='.5'/%3E%3C/g%3E%3C/svg%3E");
-  --oshi-pattern-size: 76px 76px;
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%23c92655' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%23ba8212' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%23c92655' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Cpath d='M7.5 6.5l2.2-2.5 2.3 2 2.3-2 2.2 2.5v2h-9v-2Z' fill='%23c92655' fill-opacity='0.84'/%3E%3Crect x='9' y='9' width='6' height='7' rx='3' fill='%23c92655' fill-opacity='0.78'/%3E%3Cpath d='M6.5 13.5a5.5 5.5 0 0 0 11 0M12 19v2.5M9.5 21.5h5'/%3E%3C/g%3E%3C/svg%3E");
+  --oshi-pattern-size: 88px 88px;
   --oshi-pattern-opacity: 0.088;
   --oshi-card-inset-shadow:
     inset 0 0 0 1px rgba(201, 38, 85, 0.32),
@@ -6418,6 +6479,7 @@
   --oshi-card-inset-shadow:
     inset 0 0 0 1px rgba(255, 102, 156, 0.36),
     inset 0 0 0 3px rgba(255, 212, 102, 0.2);
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%23ff669c' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%23ffd466' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%23ff669c' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Cpath d='M7.5 6.5l2.2-2.5 2.3 2 2.3-2 2.2 2.5v2h-9v-2Z' fill='%23ff669c' fill-opacity='0.84'/%3E%3Crect x='9' y='9' width='6' height='7' rx='3' fill='%23ff669c' fill-opacity='0.78'/%3E%3Cpath d='M6.5 13.5a5.5 5.5 0 0 0 11 0M12 19v2.5M9.5 21.5h5'/%3E%3C/g%3E%3C/svg%3E");
 }
 
 :root[data-oshi="60_isaki_riona"][data-theme="dark"] {
@@ -6495,8 +6557,8 @@
   --oshi-mono-font: "JetBrains Mono", ui-monospace, monospace;
   --oshi-topbar-trim: repeating-linear-gradient(120deg, #c94a0a 0 28px, #2c3440 28px 36px, #d99518 36px 56px);
   /* Original tiger-stripe slash & cheerful smile arc SVG pattern */
-  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='76' height='76' viewBox='0 0 76 76'%3E%3Cg fill='none' stroke='%23c94a0a' stroke-width='1.2'%3E%3Cpath d='M13 18l8-4-3 9 7-3' stroke-linecap='round' stroke-linejoin='round' stroke-opacity='.52'/%3E%3Cpath d='M45 48a9 9 0 0 0 16 0' stroke='%23b57b09' stroke-width='1.35' stroke-linecap='round' stroke-opacity='.56'/%3E%3Ccircle cx='49' cy='43' r='1.2' fill='%232c3440' fill-opacity='.42' stroke='none'/%3E%3Ccircle cx='57' cy='43' r='1.2' fill='%232c3440' fill-opacity='.42' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
-  --oshi-pattern-size: 76px 76px;
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%23c94a0a' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%23b57b09' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%23c94a0a' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Cpath d='M5.5 7.5 4 3.5l4.2 1.8A8.2 8.2 0 0 1 12 4.5c1.4 0 2.7.3 3.8.8L20 3.5l-1.5 4a7.5 7.5 0 1 1-13 0Z' fill='%23c94a0a' fill-opacity='0.8'/%3E%3Cpath d='M8.5 13.8a4.2 4.2 0 0 0 7 0'/%3E%3Cpath d='M9.5 7.5v2M14.5 7.5v2M12 6.8v2.2'/%3E%3C/g%3E%3C/svg%3E");
+  --oshi-pattern-size: 88px 88px;
   --oshi-pattern-opacity: 0.088;
   --oshi-card-inset-shadow:
     inset 0 0 0 1px rgba(201, 74, 10, 0.32),
@@ -6525,6 +6587,7 @@
   --oshi-card-inset-shadow:
     inset 0 0 0 1px rgba(255, 140, 66, 0.36),
     inset 0 0 0 3px rgba(255, 214, 92, 0.2);
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%23ff8c42' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%23ffd65c' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%23ff8c42' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Cpath d='M5.5 7.5 4 3.5l4.2 1.8A8.2 8.2 0 0 1 12 4.5c1.4 0 2.7.3 3.8.8L20 3.5l-1.5 4a7.5 7.5 0 1 1-13 0Z' fill='%23ff8c42' fill-opacity='0.8'/%3E%3Cpath d='M8.5 13.8a4.2 4.2 0 0 0 7 0'/%3E%3Cpath d='M9.5 7.5v2M14.5 7.5v2M12 6.8v2.2'/%3E%3C/g%3E%3C/svg%3E");
 }
 
 :root[data-oshi="61_koganei_niko"][data-theme="dark"] {
@@ -6602,8 +6665,8 @@
   --oshi-mono-font: "JetBrains Mono", ui-monospace, monospace;
   --oshi-topbar-trim: linear-gradient(90deg, #0b7b99 0 46%, #1e8268 46% 78%, #d99a1e 78% 100%);
   /* Original sparkling soda bubble & SNS repost-wave SVG pattern */
-  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='74' height='74' viewBox='0 0 74 74'%3E%3Cg fill='none' stroke='%230b7b99' stroke-width='1.1'%3E%3Crect x='13' y='14' width='16' height='12' rx='4' fill='%230b7b99' fill-opacity='.14' stroke-opacity='.5'/%3E%3Ccircle cx='52' cy='48' r='5.5' fill='%231e8268' fill-opacity='.14' stroke='%231e8268' stroke-opacity='.5'/%3E%3Ccircle cx='60' cy='41' r='2' fill='%23b87e0b' fill-opacity='.42' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
-  --oshi-pattern-size: 74px 74px;
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%230b7b99' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%231e8268' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%230b7b99' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Cpath d='M5 6.5A3.5 3.5 0 0 1 8.5 3h7A3.5 3.5 0 0 1 19 6.5v6a3.5 3.5 0 0 1-3.5 3.5H11l-4.5 3.5V16A3.5 3.5 0 0 1 5 12.5v-6Z' fill='%230b7b99' fill-opacity='0.8'/%3E%3Cpath d='M12 6.8l.9 2 2 .9-2 .9-.9 2-.9-2-2-.9 2-.9.9-2Z' fill='%230b7b99' stroke='none'/%3E%3Ccircle cx='15.8' cy='12.6' r='1.1' fill='%230b7b99' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
+  --oshi-pattern-size: 88px 88px;
   --oshi-pattern-opacity: 0.088;
   --oshi-card-inset-shadow:
     inset 0 0 0 1px rgba(11, 123, 153, 0.3),
@@ -6632,6 +6695,7 @@
   --oshi-card-inset-shadow:
     inset 0 0 0 1px rgba(100, 221, 247, 0.36),
     inset 0 0 0 3px rgba(107, 232, 197, 0.2);
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%2364ddf7' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%236be8c5' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%2364ddf7' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Cpath d='M5 6.5A3.5 3.5 0 0 1 8.5 3h7A3.5 3.5 0 0 1 19 6.5v6a3.5 3.5 0 0 1-3.5 3.5H11l-4.5 3.5V16A3.5 3.5 0 0 1 5 12.5v-6Z' fill='%2364ddf7' fill-opacity='0.8'/%3E%3Cpath d='M12 6.8l.9 2 2 .9-2 .9-.9 2-.9-2-2-.9 2-.9.9-2Z' fill='%2364ddf7' stroke='none'/%3E%3Ccircle cx='15.8' cy='12.6' r='1.1' fill='%2364ddf7' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
 }
 
 :root[data-oshi="62_mizumiya_su"][data-theme="dark"] {
@@ -6709,8 +6773,8 @@
   --oshi-mono-font: "JetBrains Mono", ui-monospace, monospace;
   --oshi-topbar-trim: repeating-linear-gradient(125deg, #177574 0 30px, #2e3b4e 30px 40px, #d98c1c 40px 58px);
   /* Original 300HP tachometer arc & DJ turntable vinyl ring SVG pattern */
-  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='76' height='76' viewBox='0 0 76 76'%3E%3Cg fill='none' stroke='%23177574' stroke-width='1.15'%3E%3Ccircle cx='22' cy='22' r='8' stroke-opacity='.48'/%3E%3Ccircle cx='22' cy='22' r='2.4' fill='%23bd740e' fill-opacity='.35' stroke='none'/%3E%3Cpath d='M44 56a11 11 0 0 1 20 0M54 56l5-7' stroke='%23bd740e' stroke-linecap='round' stroke-opacity='.52'/%3E%3C/g%3E%3C/svg%3E");
-  --oshi-pattern-size: 76px 76px;
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%23177574' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%23bd740e' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%23177574' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Ccircle cx='12' cy='13' r='7.2' fill='%23177574' fill-opacity='0.78'/%3E%3Ccircle cx='12' cy='13' r='2.2'/%3E%3Cpath d='M12 10.8V7.6M13.8 11.7l3.2-2.4M7.2 13h2.6'/%3E%3Cpath d='M4.5 9.8A8.2 8.2 0 0 1 19.5 9.8'/%3E%3C/g%3E%3C/svg%3E");
+  --oshi-pattern-size: 88px 88px;
   --oshi-pattern-opacity: 0.088;
   --oshi-card-inset-shadow:
     inset 0 0 0 1px rgba(23, 117, 116, 0.32),
@@ -6739,6 +6803,7 @@
   --oshi-card-inset-shadow:
     inset 0 0 0 1px rgba(82, 224, 222, 0.36),
     inset 0 0 0 3px rgba(255, 190, 85, 0.2);
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%2352e0de' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%23ffbe55' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%2352e0de' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Ccircle cx='12' cy='13' r='7.2' fill='%2352e0de' fill-opacity='0.78'/%3E%3Ccircle cx='12' cy='13' r='2.2'/%3E%3Cpath d='M12 10.8V7.6M13.8 11.7l3.2-2.4M7.2 13h2.6'/%3E%3Cpath d='M4.5 9.8A8.2 8.2 0 0 1 19.5 9.8'/%3E%3C/g%3E%3C/svg%3E");
 }
 
 :root[data-oshi="63_rindo_chihaya"][data-theme="dark"] {
@@ -6816,8 +6881,8 @@
   --oshi-mono-font: "JetBrains Mono", ui-monospace, monospace;
   --oshi-topbar-trim: linear-gradient(90deg, #c4237a 0 46%, #6e1ec7 46% 80%, #d4991c 80% 100%);
   /* Original cosmetic prism diamond & four-point glam sparkle SVG pattern */
-  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='76' height='76' viewBox='0 0 76 76'%3E%3Cg fill='none' stroke='%23c4237a' stroke-width='1.1'%3E%3Cpath d='M22 12l8 10-8 10-8-10z' fill='%23c4237a' fill-opacity='.14' stroke-opacity='.5'/%3E%3Cpath d='M54 44l2.2 5.2 5.3 2.3-5.3 2.2L54 59l-2.2-5.3-5.3-2.2 5.3-2.3z' fill='%236e1ec7' fill-opacity='.18' stroke='%236e1ec7' stroke-opacity='.5'/%3E%3C/g%3E%3C/svg%3E");
-  --oshi-pattern-size: 76px 76px;
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%23c4237a' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%236e1ec7' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%23c4237a' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Cpath d='M12 3.2 19.5 12 12 20.8 4.5 12 12 3.2Z' fill='%23c4237a' fill-opacity='0.78'/%3E%3Cpath d='M12 7.5l1.3 3.2 3.2 1.3-3.2 1.3L12 16.5l-1.3-3.2L7.5 12l3.2-1.3L12 7.5Z' fill='%23c4237a' stroke='none'/%3E%3Ccircle cx='18.2' cy='5.8' r='1.2' fill='%23c4237a' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
+  --oshi-pattern-size: 88px 88px;
   --oshi-pattern-opacity: 0.088;
   --oshi-card-inset-shadow:
     inset 0 0 0 1px rgba(196, 35, 122, 0.32),
@@ -6846,6 +6911,7 @@
   --oshi-card-inset-shadow:
     inset 0 0 0 1px rgba(255, 133, 200, 0.36),
     inset 0 0 0 3px rgba(185, 133, 255, 0.2);
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%23ff85c8' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%23b985ff' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%23ff85c8' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Cpath d='M12 3.2 19.5 12 12 20.8 4.5 12 12 3.2Z' fill='%23ff85c8' fill-opacity='0.78'/%3E%3Cpath d='M12 7.5l1.3 3.2 3.2 1.3-3.2 1.3L12 16.5l-1.3-3.2L7.5 12l3.2-1.3L12 7.5Z' fill='%23ff85c8' stroke='none'/%3E%3Ccircle cx='18.2' cy='5.8' r='1.2' fill='%23ff85c8' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
 }
 
 :root[data-oshi="64_kikirara_vivi"][data-theme="dark"] {
@@ -6923,8 +6989,8 @@
   --oshi-mono-font: "JetBrains Mono", ui-monospace, monospace;
   --oshi-topbar-trim: repeating-linear-gradient(125deg, #1463d9 0 30px, #c9580e 30px 44px, #d49a1a 44px 60px);
   /* Original firefighter hydro-drop & safety wave SVG pattern */
-  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='76' height='76' viewBox='0 0 76 76'%3E%3Cg fill='none' stroke='%231463d9' stroke-width='1.15'%3E%3Cpath d='M22 12c3.5 4.8 5.5 7.8 5.5 10.4a5.5 5.5 0 1 1-11 0c0-2.6 2-5.6 5.5-10.4z' fill='%231463d9' fill-opacity='.14' stroke-opacity='.5'/%3E%3Cpath d='M44 52q5-5 10 0t10 0' stroke='%23c9580e' stroke-linecap='round' stroke-opacity='.52'/%3E%3C/g%3E%3C/svg%3E");
-  --oshi-pattern-size: 76px 76px;
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%231463d9' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%23c9580e' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%231463d9' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Cpath d='M12 2.8C16.2 7.8 18.5 11.2 18.5 14.5a6.5 6.5 0 1 1-13 0c0-3.3 2.3-6.7 6.5-11.7Z' fill='%231463d9' fill-opacity='0.78'/%3E%3Cpath d='M12 10.2c1.6 1.9 2.4 3.2 2.4 4.5a2.4 2.4 0 1 1-4.8 0c0-1.3.8-2.6 2.4-4.5Z' fill='%231463d9' fill-opacity='0.94'/%3E%3Cpath d='M9.5 19.5h5'/%3E%3C/g%3E%3C/svg%3E");
+  --oshi-pattern-size: 88px 88px;
   --oshi-pattern-opacity: 0.088;
   --oshi-card-inset-shadow:
     inset 0 0 0 1px rgba(20, 99, 217, 0.32),
@@ -6953,6 +7019,7 @@
   --oshi-card-inset-shadow:
     inset 0 0 0 1px rgba(102, 184, 255, 0.36),
     inset 0 0 0 3px rgba(255, 148, 77, 0.2);
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%2366b8ff' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%23ff944d' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%2366b8ff' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Cpath d='M12 2.8C16.2 7.8 18.5 11.2 18.5 14.5a6.5 6.5 0 1 1-13 0c0-3.3 2.3-6.7 6.5-11.7Z' fill='%2366b8ff' fill-opacity='0.78'/%3E%3Cpath d='M12 10.2c1.6 1.9 2.4 3.2 2.4 4.5a2.4 2.4 0 1 1-4.8 0c0-1.3.8-2.6 2.4-4.5Z' fill='%2366b8ff' fill-opacity='0.94'/%3E%3Cpath d='M9.5 19.5h5'/%3E%3C/g%3E%3C/svg%3E");
 }
 
 :root[data-oshi="65_achichi_mela"][data-theme="dark"] {
@@ -7030,8 +7097,8 @@
   --oshi-mono-font: "JetBrains Mono", ui-monospace, monospace;
   --oshi-topbar-trim: linear-gradient(90deg, #4c56d6 0 46%, #d9a70d 46% 78%, #0f8299 78% 100%);
   /* Original parabolic radio wave & planetary orbit SVG pattern */
-  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='76' height='76' viewBox='0 0 76 76'%3E%3Cg fill='none' stroke='%234c56d6' stroke-width='1.1'%3E%3Cellipse cx='22' cy='22' rx='10' ry='4.5' transform='rotate(-25 22 22)' stroke-opacity='.5'/%3E%3Ccircle cx='22' cy='22' r='2.8' fill='%23ad8405' fill-opacity='.32' stroke='none'/%3E%3Cpath d='M48 56a6 6 0 0 1 6-6M48 56a10 10 0 0 1 10-10' stroke='%230f8299' stroke-linecap='round' stroke-opacity='.52'/%3E%3C/g%3E%3C/svg%3E");
-  --oshi-pattern-size: 76px 76px;
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%234c56d6' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%23ad8405' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%234c56d6' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Cpath d='M5.5 9.5a8.5 8.5 0 0 0 9 9L5.5 9.5Z' fill='%234c56d6' fill-opacity='0.8'/%3E%3Cpath d='M9.8 14.2 14.5 9.5M7 20.5h7M10.5 17.5v3'/%3E%3Cpath d='M13.5 6.2a4.5 4.5 0 0 1 4.3 4.3M15.8 3.5a7.5 7.5 0 0 1 4.7 4.7'/%3E%3Ccircle cx='15' cy='9' r='1.2' fill='%234c56d6' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
+  --oshi-pattern-size: 88px 88px;
   --oshi-pattern-opacity: 0.088;
   --oshi-card-inset-shadow:
     inset 0 0 0 1px rgba(76, 86, 214, 0.32),
@@ -7060,6 +7127,7 @@
   --oshi-card-inset-shadow:
     inset 0 0 0 1px rgba(138, 148, 255, 0.36),
     inset 0 0 0 3px rgba(255, 242, 102, 0.2);
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%238a94ff' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%23fff266' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%238a94ff' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Cpath d='M5.5 9.5a8.5 8.5 0 0 0 9 9L5.5 9.5Z' fill='%238a94ff' fill-opacity='0.8'/%3E%3Cpath d='M9.8 14.2 14.5 9.5M7 20.5h7M10.5 17.5v3'/%3E%3Cpath d='M13.5 6.2a4.5 4.5 0 0 1 4.3 4.3M15.8 3.5a7.5 7.5 0 0 1 4.7 4.7'/%3E%3Ccircle cx='15' cy='9' r='1.2' fill='%238a94ff' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
 }
 
 :root[data-oshi="66_sorashina_sopia"][data-theme="dark"] {
@@ -7137,8 +7205,8 @@
   --oshi-mono-font: "JetBrains Mono", ui-monospace, monospace;
   --oshi-topbar-trim: repeating-linear-gradient(135deg, #b51f26 0 18px, #ffeecf 18px 26px, #2d4d6b 26px 44px, #ffeecf 44px 52px);
   /* Original vintage airmail envelope & wax seal postmark SVG pattern */
-  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='76' height='76' viewBox='0 0 76 76'%3E%3Cg fill='none' stroke='%23b51f26' stroke-width='1.1'%3E%3Crect x='12' y='15' width='18' height='12' rx='2' fill='%23b51f26' fill-opacity='.12' stroke-opacity='.5'/%3E%3Cpath d='M13 16l8 6 8-6' stroke-opacity='.5'/%3E%3Ccircle cx='54' cy='52' r='6.5' stroke='%23b07a19' stroke-dasharray='2.5 2' stroke-opacity='.55'/%3E%3Ccircle cx='54' cy='52' r='2.2' fill='%23b07a19' fill-opacity='.35' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
-  --oshi-pattern-size: 76px 76px;
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%23b51f26' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%23b07a19' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%23b51f26' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Crect x='3.2' y='6.2' width='17.6' height='12.6' rx='2.4' fill='%23b51f26' fill-opacity='0.78'/%3E%3Cpath d='M4 7.5 12 13l8-5.5'/%3E%3Ccircle cx='12' cy='13.2' r='2.2' fill='%23b51f26' stroke='none'/%3E%3Cpath d='M9 4.5c.8-1 2-.8 2.4.2M15 4.5c-.8-1-2-.8-2.4.2'/%3E%3C/g%3E%3C/svg%3E");
+  --oshi-pattern-size: 88px 88px;
   --oshi-pattern-opacity: 0.088;
   --oshi-card-inset-shadow:
     inset 0 0 0 1px rgba(181, 31, 38, 0.32),
@@ -7167,6 +7235,7 @@
   --oshi-card-inset-shadow:
     inset 0 0 0 1px rgba(255, 122, 130, 0.36),
     inset 0 0 0 3px rgba(255, 224, 148, 0.2);
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%23ff7a82' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%23ffe094' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%23ff7a82' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Crect x='3.2' y='6.2' width='17.6' height='12.6' rx='2.4' fill='%23ff7a82' fill-opacity='0.78'/%3E%3Cpath d='M4 7.5 12 13l8-5.5'/%3E%3Ccircle cx='12' cy='13.2' r='2.2' fill='%23ff7a82' stroke='none'/%3E%3Cpath d='M9 4.5c.8-1 2-.8 2.4.2M15 4.5c-.8-1-2-.8-2.4.2'/%3E%3C/g%3E%3C/svg%3E");
 }
 
 :root[data-oshi="67_suzuna_tsuzuri"][data-theme="dark"] {
@@ -7244,8 +7313,8 @@
   --oshi-mono-font: "JetBrains Mono", ui-monospace, monospace;
   --oshi-topbar-trim: repeating-linear-gradient(125deg, #c94c08 0 30px, #c92216 30px 46px, #19785a 46px 60px);
   /* Original megaphone soundwave & hero badge star SVG pattern */
-  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='76' height='76' viewBox='0 0 76 76'%3E%3Cg fill='none' stroke='%23c94c08' stroke-width='1.2'%3E%3Cpath d='M16 20a6 6 0 0 1 0 10M20 17a10 10 0 0 1 0 16' stroke-linecap='round' stroke-opacity='.52'/%3E%3Cpath d='M54 44l2 4.6 4.8.4-3.6 3.2 1 4.8-4.2-2.5-4.2 2.5 1-4.8-3.6-3.2 4.8-.4z' fill='%23c92216' fill-opacity='.16' stroke='%23c92216' stroke-opacity='.5'/%3E%3C/g%3E%3C/svg%3E");
-  --oshi-pattern-size: 76px 76px;
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%23c94c08' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%23c92216' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%23c94c08' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Cpath fill-rule='evenodd' d='M7.2 10.6C7.2 7.4 9.2 5.6 12 5.6s4.8 1.8 4.8 5v6.2H7.2v-6.2Zm4.8-.2l.9 2 2 .9-2 .9-.9 2-.9-2-2-.9 2-.9.9-2Z' fill='%23c94c08' fill-opacity='0.95' stroke='none'/%3E%3Crect x='5.4' y='17.2' width='13.2' height='2.8' rx='1.2' fill='%23c94c08' stroke='none'/%3E%3Cpath d='M12 2.2v1.8M5.4 4.8l1.4 1.3M18.6 4.8l-1.4 1.3' stroke-width='1.85'/%3E%3C/g%3E%3C/svg%3E");
+  --oshi-pattern-size: 88px 88px;
   --oshi-pattern-opacity: 0.088;
   --oshi-card-inset-shadow:
     inset 0 0 0 1px rgba(201, 76, 8, 0.32),
@@ -7274,6 +7343,7 @@
   --oshi-card-inset-shadow:
     inset 0 0 0 1px rgba(255, 148, 71, 0.36),
     inset 0 0 0 3px rgba(255, 107, 97, 0.2);
+  --oshi-pattern-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cpath d='M44 4L84 44L44 84L4 44Z' fill='none' stroke='%23ff9447' stroke-width='0.9' stroke-opacity='0.18'/%3E%3Cpath d='M4 1.5L6.5 4L4 6.5L1.5 4Z' fill='%23ff6b61' fill-opacity='0.55'/%3E%3Cg transform='translate(29 29) scale(1.25)' fill='none' stroke='%23ff9447' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.88'%3E%3Cpath fill-rule='evenodd' d='M7.2 10.6C7.2 7.4 9.2 5.6 12 5.6s4.8 1.8 4.8 5v6.2H7.2v-6.2Zm4.8-.2l.9 2 2 .9-2 .9-.9 2-.9-2-2-.9 2-.9.9-2Z' fill='%23ff9447' fill-opacity='0.95' stroke='none'/%3E%3Crect x='5.4' y='17.2' width='13.2' height='2.8' rx='1.2' fill='%23ff9447' stroke='none'/%3E%3Cpath d='M12 2.2v1.8M5.4 4.8l1.4 1.3M18.6 4.8l-1.4 1.3' stroke-width='1.85'/%3E%3C/g%3E%3C/svg%3E");
 }
 
 :root[data-oshi="68_hyakuto_kyoko"][data-theme="dark"] {

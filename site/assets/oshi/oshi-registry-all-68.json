@@ -118,7 +118,7 @@
       "illustrator": "おるだん",
       "fan_name": "そらとも（空友）",
       "greeting": "そらとものみんなー！元気ー？ときのそらです！",
-      "signature_emote": "(๑╹ᆺ╹)ぬんぬん",
+      "signature_emote": "🐻💿",
       "translated_vods": 0,
       "icon_slot": {
         "kind": "pixel",
@@ -138,7 +138,9 @@
           "motion_file": null,
           "motion_view_url": null,
           "local_asset_path": "/assets/oshi/mascots/mascot_01_ankimo.svg"
-        }
+        },
+        "crest_title_zh": "偶像四芒星耀與星塵紋章",
+        "placeholder_crest_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 2.2l2.7 7.1 7.1 2.7-7.1 2.7L12 21.8l-2.7-7.1-7.1-2.7 7.1-2.7L12 2.2Z\" fill=\"currentColor\" fill-opacity=\"0.88\" stroke=\"none\"/><circle cx=\"18.6\" cy=\"5.4\" r=\"1.35\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"5.6\" cy=\"18.4\" r=\"1.15\" fill=\"currentColor\" stroke=\"none\"/></svg>"
       },
       "multi_oshi": {
         "blend_primary": "#397fc4",
@@ -261,31 +263,33 @@
           "motion_file": "Robosa_charging_2D.svg",
           "motion_view_url": "https://drive.google.com/file/d/1WvFKBtGJtnjJK0ixL9GF_2cSvSV_1h0t/view?usp=drivesdk",
           "local_asset_path": "/assets/oshi/mascots/mascot_02_robosa.svg"
-        }
+        },
+        "crest_title_zh": "電池君頭頂閃電標誌（ろぼさー稲妻）",
+        "placeholder_crest_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M14.2 2.2L5.5 13.4h5.9l-1.6 8.4 8.7-11.2h-5.9l1.6-8.4Z\" fill=\"currentColor\" fill-opacity=\"0.92\" stroke=\"none\"/><path d=\"M19.2 3.5l.7 1.6 1.6.7-1.6.7-.7 1.6-.7-1.6-1.6-.7 1.6-.7Z\" fill=\"currentColor\" stroke=\"none\"/></svg>"
       },
       "multi_oshi": {
-        "blend_primary": "#ee2845",
-        "blend_secondary": "#ffba26",
+        "blend_primary": "#c94b7a",
+        "blend_secondary": "#7b68b8",
         "penlight_color": "#d85a8a"
       },
       "variants": {
         "default": {
           "variant_id": "default",
           "label_zh": "高性能機甲 HUD（預設）",
-          "concept": "高性能機器人 × 電池君（ろぼさー）三格電力系統與復古科技準星刻度",
+          "concept": "高性能機器人 × 電池君（ろぼさー）玫瑰莓粉與賽博薰衣草紫科技準星",
           "light": {
-            "bg": "#f3edf5",
+            "bg": "#f4f0f7",
             "surface": "#fdfbfe",
-            "primary": "#ee2845",
-            "secondary": "#ffba26",
-            "accent_mint": "#1fc786"
+            "primary": "#c94b7a",
+            "secondary": "#7b68b8",
+            "accent_mint": "#d99b52"
           },
           "dark": {
-            "bg": "#110d17",
-            "surface": "#1b1524",
-            "primary": "#ff4769",
-            "secondary": "#ffbd34",
-            "accent_mint": "#39df9d"
+            "bg": "#120f1a",
+            "surface": "#1c1726",
+            "primary": "#e86b99",
+            "secondary": "#a594e0",
+            "accent_mint": "#eab46b"
           },
           "fonts": {
             "heading": "Chakra Petch",
@@ -336,7 +340,8 @@
         }
       ],
       "name_en": "Robocosan",
-      "youtube_url": "https://www.youtube.com/channel/UCDqI2jOz0weumE8s7paEk6g"
+      "youtube_url": "https://www.youtube.com/channel/UCDqI2jOz0weumE8s7paEk6g",
+      "signature_emote": "🤖"
     },
     {
       "schema_version": "2.0",
@@ -375,7 +380,9 @@
           "motion_file": null,
           "motion_view_url": null,
           "local_asset_path": "/assets/oshi/mascots/mascot_03_kaitakusha.svg"
-        }
+        },
+        "crest_title_zh": "開拓者雙鎬與歌姬星芒紋章",
+        "placeholder_crest_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5.2 19L18.2 6M18.8 19L5.8 6\"/><path d=\"M14.5 4.2c2.1.4 3.9 2.2 4.3 4.3l-2.6 1-2.7-2.7 1-2.6ZM9.5 4.2C7.4 4.6 5.6 6.4 5.2 8.5l2.6 1 2.7-2.7-1-2.6Z\" fill=\"currentColor\" fill-opacity=\"0.54\"/><path d=\"M12 15.2l1 2.1 2.1 1-2.1 1-1 2.1-1-2.1-2.1-1 2.1-1 1-2.1Z\" fill=\"currentColor\" stroke=\"none\"/></svg>"
       },
       "multi_oshi": {
         "blend_primary": "#c94a52",
@@ -465,7 +472,8 @@
           "description": "透過 [data-oshi-slot='divider'] 呈現音軌分段頻譜感，支援雙推混色模式自動銜接第二主推代表色。"
         }
       ],
-      "name_en": "AZKi"
+      "name_en": "AZKi",
+      "signature_emote": "⚒️"
     },
     {
       "schema_version": "2.0",
@@ -505,7 +513,9 @@
           "motion_file": null,
           "motion_view_url": null,
           "local_asset_path": "/assets/oshi/mascots/mascot_04_35p.svg"
-        }
+        },
+        "crest_title_zh": "精英巫女五瓣櫻花家紋",
+        "placeholder_crest_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12.0 9.0Q8.1 4.1 10.5 2.3L12.0 4.5L13.5 2.3Q15.9 4.1 12.0 9.0Z M14.9 11.1Q18.3 5.9 20.7 7.6L19.1 9.7L21.7 10.5Q20.7 13.2 14.9 11.1Z M13.8 14.4Q19.8 16.1 18.9 18.9L16.4 18.1L16.4 20.7Q13.5 20.7 13.8 14.4Z M10.2 14.4Q10.5 20.7 7.6 20.7L7.6 18.1L5.1 18.9Q4.2 16.1 10.2 14.4Z M9.1 11.1Q3.3 13.2 2.3 10.5L4.9 9.7L3.3 7.6Q5.7 5.9 9.1 11.1Z\" fill=\"currentColor\" fill-opacity=\"0.88\" stroke=\"none\"/><circle cx=\"12\" cy=\"12\" r=\"1.5\" fill=\"currentColor\" stroke=\"none\"/></svg>"
       },
       "multi_oshi": {
         "blend_primary": "#e24a84",
@@ -595,7 +605,8 @@
           "description": "沿用 [data-oshi-slot='callout']，以櫻粉與朱紅雙色邊條強調開播預告、企劃活動或紀念直播。"
         }
       ],
-      "name_en": "Sakura Miko"
+      "name_en": "Sakura Miko",
+      "signature_emote": "🌸"
     },
     {
       "schema_version": "2.0",
@@ -635,7 +646,9 @@
           "motion_file": null,
           "motion_view_url": null,
           "local_asset_path": "/assets/oshi/mascots/mascot_05_takoyaki.svg"
-        }
+        },
+        "crest_title_zh": "星街流光彗星與星軌紋章",
+        "placeholder_crest_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M15.8 2.8l1.6 3.8 3.8 1.6-3.8 1.6-1.6 3.8-1.6-3.8-3.8-1.6 3.8-1.6 1.6-3.8Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M12.2 10.8L3.5 19.5M15 13.6l-6.6 6.6M9.4 8L4 13.4\" stroke-width=\"2.1\"/></svg>"
       },
       "multi_oshi": {
         "blend_primary": "#2451c7",
@@ -725,7 +738,8 @@
           "description": "沿用 [data-oshi-slot='divider']，呈現由深藍曳尾至冰晶青與星金的高速光束感。"
         }
       ],
-      "name_en": "Hoshimachi Suisei"
+      "name_en": "Hoshimachi Suisei",
+      "signature_emote": "☄️"
     },
     {
       "schema_version": "2.0",
@@ -764,7 +778,9 @@
           "motion_file": null,
           "motion_view_url": null,
           "local_asset_path": "/assets/oshi/mascots/mascot_06_rosetai.svg"
-        }
+        },
+        "crest_title_zh": "羅森塔爾蘋果與浮遊光環紋章",
+        "placeholder_crest_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 8.2c-2.6-1.4-6.2.4-6.2 4.4 0 4.2 2.8 7.6 6.2 6.8 3.4.8 6.2-2.6 6.2-6.8 0-4-3.6-5.8-6.2-4.4Z\" fill=\"currentColor\" fill-opacity=\"0.82\" stroke=\"none\"/><path d=\"M12 8.2c0-2.1 1.1-3.7 2.8-4.4\" stroke-width=\"1.9\"/><path d=\"M12.1 5.5c-1.9-1.7-3.9-1.4-4.5.4 1.7 1 3.3.8 4.5-.4Z\" fill=\"currentColor\" stroke=\"none\"/></svg>"
       },
       "multi_oshi": {
         "blend_primary": "#2f8f5b",
@@ -854,7 +870,8 @@
           "description": "沿用 [data-oshi-slot='callout']，以翡翠綠與香檳金雙色光帶凸顯開播預告、原創曲或晚酌直播資訊。"
         }
       ],
-      "name_en": "Aki Rosenthal"
+      "name_en": "Aki Rosenthal",
+      "signature_emote": "🍎"
     },
     {
       "schema_version": "2.0",
@@ -894,7 +911,9 @@
           "motion_file": null,
           "motion_view_url": null,
           "local_asset_path": "/assets/oshi/mascots/mascot_07_haaton.svg"
-        }
+        },
+        "crest_title_zh": "赤心皇冠愛心紋章",
+        "placeholder_crest_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 20.2C6.8 16.5 4 13.1 4 9.5A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8 2.5c0 3.6-2.8 7-8 10.7Z\" fill=\"currentColor\" fill-opacity=\"0.88\" stroke=\"none\"/><path d=\"M8.8 5.4L9.5 2.6l2.5 1.8 2.5-1.8.7 2.8H8.8Z\" fill=\"currentColor\" stroke=\"none\"/></svg>"
       },
       "multi_oshi": {
         "blend_primary": "#d42c47",
@@ -984,7 +1003,8 @@
           "description": "沿用 [data-oshi-slot='callout']，以紅金緞帶或午夜紫紅左光條強調環球企劃、歌回或雜談預告。"
         }
       ],
-      "name_en": "Akai Haato"
+      "name_en": "Akai Haato",
+      "signature_emote": "❣️"
     },
     {
       "schema_version": "2.0",
@@ -1023,7 +1043,9 @@
           "motion_file": null,
           "motion_view_url": null,
           "local_asset_path": "/assets/oshi/mascots/mascot_08_sukonbu.svg"
-        }
+        },
+        "crest_title_zh": "白上白狐雙耳剪影與狐火紋章",
+        "placeholder_crest_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path fill-rule=\"evenodd\" d=\"M5.2 3.2L9.6 8.2h4.8l4.4-5 1.2 7.6c.4 2.4-.8 4.5-3 5.8L12 20.6l-5-4c-2.2-1.3-3.4-3.4-3-5.8L5.2 3.2ZM6.6 6.2l-.5 3.6 2.6-1.2-2.1-2.4Zm10.8 0l-2.1 2.4 2.6 1.2-.5-3.6Z\" fill=\"currentColor\" fill-opacity=\"0.9\" stroke=\"none\"/><path d=\"M19.8 15.2c1 1.3 1.5 2.1 1.5 2.9a1.5 1.5 0 1 1-3 0c0-.8.5-1.6 1.5-2.9Z\" fill=\"currentColor\" stroke=\"none\"/></svg>"
       },
       "multi_oshi": {
         "blend_primary": "#2986c4",
@@ -1113,7 +1135,8 @@
           "description": "沿用 [data-oshi-slot='callout']，以冰晶藍或緋紅狐火左光條凸顯開播預告、聯動企劃或歌單活動。"
         }
       ],
-      "name_en": "Shirakami Fubuki"
+      "name_en": "Shirakami Fubuki",
+      "signature_emote": "🌽"
     },
     {
       "schema_version": "2.0",
@@ -1152,7 +1175,9 @@
           "motion_file": null,
           "motion_view_url": null,
           "local_asset_path": "/assets/oshi/mascots/mascot_09_ebifrion.svg"
-        }
+        },
+        "crest_title_zh": "夏色祭典提燈紋章",
+        "placeholder_crest_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"6\" y=\"6.2\" width=\"12\" height=\"11.6\" rx=\"5.6\" fill=\"currentColor\" fill-opacity=\"0.52\"/><path d=\"M9 4.2h6M9 19.8h6M12 2.5v1.7M12 19.8v2\"/><path d=\"M6.3 10.2h11.4M6.3 13.8h11.4\" stroke-width=\"1.45\"/></svg>"
       },
       "multi_oshi": {
         "blend_primary": "#d96b1f",
@@ -1242,7 +1267,8 @@
           "description": "沿用 [data-oshi-slot='divider']，呈現節慶彩旗漸層條紋，支援複數主推混色模式自動接軌。"
         }
       ],
-      "name_en": "Natsuiro Matsuri"
+      "name_en": "Natsuiro Matsuri",
+      "signature_emote": "🏮"
     },
     {
       "schema_version": "2.0",
@@ -1275,7 +1301,9 @@
           "motion_file": "Poyoyo_onibi_v2_2D.svg",
           "motion_view_url": "https://drive.google.com/file/d/1opXam4W6i-3izjPi7XHwxoSmg6CIn7SR/view?usp=drivesdk",
           "local_asset_path": "/assets/oshi/mascots/mascot_10_poyoyo.svg"
-        }
+        },
+        "crest_title_zh": "百鬼渦卷鬼火家紋",
+        "placeholder_crest_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12.3 1.4C12.5 3.0 11.4 4.0 10.2 4.8C9.1 5.5 9.2 7.0 10.7 7.5C12.4 8.0 14.1 7.2 14.1 5.9C14.1 5.1 13.4 4.6 13.0 3.9C12.7 3.2 12.9 2.2 12.3 1.4Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M5.4 7.3C7.4 7.6 9.0 8.9 9.6 10.8C7.7 10.4 6.2 9.1 5.4 7.3ZM18.7 7.1C16.7 7.6 15.0 8.9 14.3 10.8C16.2 10.5 17.8 9.1 18.7 7.1Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M4.6 9.5C4.4 12.8 4.0 15.8 4.5 18.3C5.0 20.4 6.7 21.6 9.4 22.0C7.8 20.6 6.8 18.9 6.7 16.8C6.6 15.7 6.9 14.7 7.4 13.9C6.7 14.3 6.1 14.5 5.8 14.1C5.4 12.5 5.2 10.9 4.6 9.5Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M19.6 10.1C18.9 13.1 18.6 16.0 18.1 18.2C17.6 20.4 15.8 21.7 12.2 22.0C14.8 21.2 16.1 19.7 16.4 17.3C16.6 15.9 16.4 14.8 16.0 13.9C16.6 14.3 17.1 14.3 17.4 13.9C18.0 12.4 18.7 11.1 19.6 10.1Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M10.8 8.0C12.5 9.1 13.1 10.7 12.6 12.0C10.3 13.3 9.1 15.0 9.2 16.9C9.3 18.7 10.5 20.0 12.2 20.5C9.2 20.8 7.1 19.0 7.1 16.4C7.1 14.2 8.6 12.8 10.2 11.6C11.1 10.9 11.2 9.4 10.8 8.0Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M11.6 10.6C14.6 10.8 16.7 12.7 16.7 15.3C16.7 17.7 15.0 19.3 13.0 19.3C11.4 19.3 10.4 18.1 10.6 16.6C10.7 15.9 11.2 15.3 11.8 15.3C11.6 16.2 12.1 16.9 12.9 16.9C13.8 16.9 14.4 16.1 14.4 15.2C14.4 13.9 13.1 13.1 11.2 13.3C11.6 12.4 11.8 11.5 11.6 10.6Z\" fill=\"currentColor\" stroke=\"none\"/></svg>"
       },
       "multi_oshi": {
         "blend_primary": "#ce263b",
@@ -1350,7 +1378,8 @@
         }
       ],
       "name_en": "Nakiri Ayame",
-      "youtube_url": "https://www.youtube.com/channel/UC7fk0CB07ly8oSl0aqKkqFg"
+      "youtube_url": "https://www.youtube.com/channel/UC7fk0CB07ly8oSl0aqKkqFg",
+      "signature_emote": "😈"
     },
     {
       "schema_version": "2.0",
@@ -1389,7 +1418,9 @@
           "motion_file": null,
           "motion_view_url": null,
           "local_asset_path": "/assets/oshi/mascots/mascot_11_chocolat.svg"
-        }
+        },
+        "crest_title_zh": "癒月惡魔雙翼愛心紋章",
+        "placeholder_crest_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 11.6L8.4 8 2.8 9.3c1.9 2.2 2.4 4.3 2.1 6.4 2.1-.9 3.7-.7 5 .6L12 18.6l2.1-2.3c1.3-1.3 2.9-1.5 5-.6-.3-2.1.2-4.2 2.1-6.4L15.6 8 12 11.6Z\" fill=\"currentColor\" fill-opacity=\"0.9\" stroke=\"none\"/><path d=\"M10.1 8.2C9.2 6.5 9.4 5 10.5 4.2M13.9 8.2c.9-1.7.7-3.2-.4-4\" stroke-width=\"1.9\"/></svg>"
       },
       "multi_oshi": {
         "blend_primary": "#c93b7b",
@@ -1479,7 +1510,8 @@
           "description": "沿用 [data-oshi-slot='callout']，以薔薇粉紫或可可焦糖左光條凸顯深夜雜談、ASMR 或料理聯動預告。"
         }
       ],
-      "name_en": "Yuzuki Choco"
+      "name_en": "Yuzuki Choco",
+      "signature_emote": "💋"
     },
     {
       "schema_version": "2.0",
@@ -1519,7 +1551,9 @@
           "motion_file": null,
           "motion_view_url": null,
           "local_asset_path": "/assets/oshi/mascots/mascot_12_subarudoduck.svg"
-        }
+        },
+        "crest_title_zh": "大空昴應援大聲公紋章",
+        "placeholder_crest_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3.8 9L16.8 4.4v13.2L3.8 13V9Z\" fill=\"currentColor\" fill-opacity=\"0.86\" stroke=\"none\"/><path d=\"M17.2 7.6c1.6 0 2.7 1.5 2.7 3.4s-1.1 3.4-2.7 3.4M7.8 13.8l1.4 4.6a1.4 1.4 0 0 0 2.6-.6l-.7-2.9\" stroke-width=\"1.85\"/></svg>"
       },
       "multi_oshi": {
         "blend_primary": "#d99b08",
@@ -1609,7 +1643,8 @@
           "description": "沿用 [data-oshi-slot='divider']，於大空警察模式下自動呈現黃藍警示斜紋質感。"
         }
       ],
-      "name_en": "Oozora Subaru"
+      "name_en": "Oozora Subaru",
+      "signature_emote": "🚑"
     },
     {
       "schema_version": "2.0",
@@ -1648,7 +1683,9 @@
           "motion_file": null,
           "motion_view_url": null,
           "local_asset_path": "/assets/oshi/mascots/mascot_13_miofa.svg"
-        }
+        },
+        "crest_title_zh": "大神之森三層松杉與星芒紋章",
+        "placeholder_crest_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M11.5 2.6L16 8.2h-2.2l3.1 4.6h-2.4l3.3 4.6H5.2l3.3-4.6H6.1l3.1-4.6H7l4.5-5.6Z\" fill=\"currentColor\" fill-opacity=\"0.88\" stroke=\"none\"/><rect x=\"10.2\" y=\"17.4\" width=\"2.6\" height=\"3.8\" rx=\"0.6\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M19.2 3.4l.6 1.5 1.5.6-1.5.6-.6 1.5-.6-1.5-1.5-.6 1.5-.6.6-1.5Z\" fill=\"currentColor\" stroke=\"none\"/></svg>"
       },
       "multi_oshi": {
         "blend_primary": "#2b7a4b",
@@ -1738,7 +1775,8 @@
           "description": "沿用 [data-oshi-slot='callout']，以森綠朱紅或靛紫星金左光條凸顯朝間雜談、占卜配信或音樂發佈情報。"
         }
       ],
-      "name_en": "Ookami Mio"
+      "name_en": "Ookami Mio",
+      "signature_emote": "🌲"
     },
     {
       "schema_version": "2.0",
@@ -1778,7 +1816,9 @@
           "motion_file": null,
           "motion_view_url": null,
           "local_asset_path": "/assets/oshi/mascots/mascot_14_onigirya.svg"
-        }
+        },
+        "crest_title_zh": "貓又海苔三角飯糰紋章",
+        "placeholder_crest_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 4.2c3.2 0 8 9.3 7.2 13-.6 2.3-3.4 2.8-7.2 2.8s-6.6-.5-7.2-2.8c-.8-3.7 4-13 7.2-13Z\" fill=\"currentColor\" fill-opacity=\"0.48\"/><rect x=\"8.8\" y=\"13.6\" width=\"6.4\" height=\"6.2\" rx=\"1\" fill=\"currentColor\" fill-opacity=\"0.74\"/></svg>"
       },
       "multi_oshi": {
         "blend_primary": "#7c54b8",
@@ -1868,7 +1908,8 @@
           "description": "沿用 [data-oshi-slot='divider']，呈現薰衣草至薄荷青的柔和漸層，並支援複數主推混色。"
         }
       ],
-      "name_en": "Nekomata Okayu"
+      "name_en": "Nekomata Okayu",
+      "signature_emote": "🍙"
     },
     {
       "schema_version": "2.0",
@@ -1907,7 +1948,9 @@
           "motion_file": null,
           "motion_view_url": null,
           "local_asset_path": "/assets/oshi/mascots/mascot_15_koronesuki.svg"
-        }
+        },
+        "crest_title_zh": "沁音狗狗骨頭紋章",
+        "placeholder_crest_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6.5 9.8a2.45 2.45 0 1 1 3.3-3.3l7.7 7.7a2.45 2.45 0 1 1 3.3 3.3 2.45 2.45 0 1 1-3.3 3.3l-7.7-7.7a2.45 2.45 0 1 1-3.3-3.3Z\" fill=\"currentColor\" fill-opacity=\"0.9\" stroke=\"none\"/></svg>"
       },
       "multi_oshi": {
         "blend_primary": "#d49017",
@@ -1997,7 +2040,8 @@
           "description": "沿用 [data-oshi-slot='callout']，以烤金赤紅或街機紅綠左光條凸顯耐久實況、復古遊戲企劃或聯動預告。"
         }
       ],
-      "name_en": "Inugami Korone"
+      "name_en": "Inugami Korone",
+      "signature_emote": "🥐"
     },
     {
       "schema_version": "2.0",
@@ -2036,7 +2080,9 @@
           "motion_file": null,
           "motion_view_url": null,
           "local_asset_path": "/assets/oshi/mascots/mascot_16_nousagi.svg"
-        }
+        },
+        "crest_title_zh": "佩克拉圓潤紅蘿蔔紋章",
+        "placeholder_crest_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\"><g transform=\"translate(12 12) rotate(42)\"><path d=\"M-5.1 -1.3C-5.3 -3.7 -2.6 -4.7 0 -4.7C2.6 -4.7 5.3 -3.7 5.1 -1.2C5.0 0.0 4.7 1.1 4.4 2.1L1.6 2.1A0.65 0.65 0 0 0 1.6 3.4L3.9 3.4C3.1 5.6 2.2 7.5 1.4 8.6C0.6 9.5 -0.6 9.5 -1.4 8.6C-2.6 7.1 -4.1 3.8 -4.8 0.4L-1.8 0.4A0.65 0.65 0 0 0 -1.8 -0.9L-5.0 -0.9ZM0 -4.9C-1.7 -6.8 -1.5 -9.5 0 -9.6C1.5 -9.5 1.7 -6.8 0 -4.9ZM-0.6 -4.8C-3.1 -5.5 -4.7 -7.7 -3.6 -8.8C-2.4 -9.8 -0.8 -7.6 -0.6 -4.8ZM0.6 -4.8C3.1 -5.5 4.7 -7.7 3.6 -8.8C2.4 -9.8 0.8 -7.6 0.6 -4.8Z\" fill=\"currentColor\"/></g></svg>"
       },
       "multi_oshi": {
         "blend_primary": "#2b88c9",
@@ -2126,7 +2172,8 @@
           "description": "沿用 [data-oshi-slot='divider']，於囚人副風格下呈現黑白橘斜紋警戒導軌感。"
         }
       ],
-      "name_en": "Usada Pekora"
+      "name_en": "Usada Pekora",
+      "signature_emote": "👯"
     },
     {
       "schema_version": "2.0",
@@ -2165,7 +2212,9 @@
           "motion_file": null,
           "motion_view_url": null,
           "local_asset_path": "/assets/oshi/mascots/mascot_17_elfriend.svg"
-        }
+        },
+        "crest_title_zh": "不知火精靈聖火紋章",
+        "placeholder_crest_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path fill-rule=\"evenodd\" d=\"M12.5 2.4c.9 3.8-2.4 5.8-1.8 8.9.6-1.5 1.9-2.4 2.8-3.6 2.7 2.6 4.4 5.4 4.4 8.1a5.8 5.8 0 0 1-11.6 0c0-3.6 2.3-6.5 6.2-13.4ZM12 13.4c-1.2 1.3-1.9 2.3-1.9 3.4a1.9 1.9 0 0 0 3.8 0c0-1.1-.7-2.1-1.9-3.4Z\" fill=\"currentColor\" fill-opacity=\"0.9\" stroke=\"none\"/></svg>"
       },
       "multi_oshi": {
         "blend_primary": "#d65c1a",
@@ -2255,7 +2304,8 @@
           "description": "沿用 [data-oshi-slot='callout']，以熾焰橘金或拿鐵抹茶左光條凸顯歌回、建築實況或聯動預告。"
         }
       ],
-      "name_en": "Shiranui Flare"
+      "name_en": "Shiranui Flare",
+      "signature_emote": "🔥"
     },
     {
       "schema_version": "2.0",
@@ -2294,7 +2344,9 @@
           "motion_file": null,
           "motion_view_url": null,
           "local_asset_path": "/assets/oshi/mascots/mascot_18_danin.svg"
-        }
+        },
+        "crest_title_zh": "白銀騎士團晨星鎚紋章",
+        "placeholder_crest_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"13.5\" cy=\"9.5\" r=\"4.4\" fill=\"currentColor\" fill-opacity=\"0.54\"/><path d=\"M13.5 2.5v2.6M13.5 13.9v2.6M6.5 9.5h2.6M17.9 9.5h2.6M8.6 4.6l1.8 1.8M16.6 12.6l1.8 1.8M18.4 4.6l-1.8 1.8\"/><path d=\"M10.4 12.6L4.2 18.8l1.8 1.8 6.2-6.2\"/></svg>"
       },
       "multi_oshi": {
         "blend_primary": "#4a6282",
@@ -2384,7 +2436,8 @@
           "description": "沿用 [data-oshi-slot='divider']，呈現鍛銀、皇家藍與聖盾金的金屬光澤分段。"
         }
       ],
-      "name_en": "Shirogane Noel"
+      "name_en": "Shirogane Noel",
+      "signature_emote": "⚔️"
     },
     {
       "schema_version": "2.0",
@@ -2423,7 +2476,9 @@
           "motion_file": null,
           "motion_view_url": null,
           "local_asset_path": "/assets/oshi/mascots/mascot_19_dokurokun.svg"
-        }
+        },
+        "crest_title_zh": "寶鐘海賊團船長三角帽與雙彎刀紋章",
+        "placeholder_crest_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path fill-rule=\"evenodd\" d=\"M2.2 12.6C4.0 11.6 5.2 7.8 7.8 7.0C9.4 6.5 10.5 4.2 12 4.2C13.5 4.2 14.6 6.5 16.2 7.0C18.8 7.8 20.0 11.6 21.8 12.6C18.6 14.0 15.3 14.6 12 14.6C8.7 14.6 5.4 14.0 2.2 12.6ZM12 8.5C11.1 7.7 9.8 8.3 9.8 9.5C9.8 10.6 10.9 11.5 12 12.3C13.1 11.5 14.2 10.6 14.2 9.5C14.2 8.3 12.9 7.7 12 8.5Z\" fill=\"currentColor\" fill-opacity=\"0.92\" stroke=\"none\"/><path d=\"M5.5 15.4L18.5 20.8M18.5 15.4L5.5 20.8M4.6 17.4l1.8-2.8M19.4 17.4l-1.8-2.8\" stroke-width=\"1.85\"/></svg>"
       },
       "multi_oshi": {
         "blend_primary": "#c84b55",
@@ -2513,7 +2568,8 @@
           "description": "沿用 [data-oshi-slot='callout']，以紅金雙色或酒紅絲絨左光條凸顯新曲 MV、紀念回或聯動出航預告。"
         }
       ],
-      "name_en": "Houshou Marine"
+      "name_en": "Houshou Marine",
+      "signature_emote": "🏴‍☠️"
     },
     {
       "schema_version": "2.0",
@@ -2552,7 +2608,9 @@
           "motion_file": null,
           "motion_view_url": null,
           "local_asset_path": "/assets/oshi/mascots/mascot_20_watamate.svg"
-        }
+        },
+        "crest_title_zh": "角卷綿羊捲角與音符紋章",
+        "placeholder_crest_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M8.5 16.8a3.2 3.2 0 0 1-1.2-6.2 4.2 4.2 0 0 1 7.8 0 3.2 3.2 0 0 1-1.2 6.2H8.5Z\" fill=\"currentColor\" fill-opacity=\"0.52\"/><path d=\"M6.8 10.6c-2.4-.8-3.4-3-2.2-4.8 1-1.4 3-.8 3.2.8M15.6 10.6c2.4-.8 3.4-3 2.2-4.8-1-1.4-3-.8-3.2.8\"/><path d=\"M18.2 14.5v5a1.5 1.5 0 1 1-1.2-1.5L18.2 18v-3.5l2.2.8\"/></svg>"
       },
       "multi_oshi": {
         "blend_primary": "#d49b1a",
@@ -2642,7 +2700,8 @@
           "description": "沿用 [data-oshi-slot='callout']，以暖陽金或霓虹紫金左光條凸顯「わためぇ Night Fever!!」歌回、原創曲或翻唱發布。"
         }
       ],
-      "name_en": "Tsunomaki Watame"
+      "name_en": "Tsunomaki Watame",
+      "signature_emote": "🐏"
     },
     {
       "schema_version": "2.0",
@@ -2681,7 +2740,9 @@
           "motion_file": null,
           "motion_view_url": null,
           "local_asset_path": "/assets/oshi/mascots/mascot_21_bibi.svg"
-        }
+        },
+        "crest_title_zh": "常闇小惡魔角與黑桃尾紋章",
+        "placeholder_crest_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6 12.5a6 6 0 0 1 12 0H6Z\" fill=\"currentColor\" fill-opacity=\"0.52\"/><path d=\"M4.2 12.5h15.6M7.6 8.2L5.5 4.2l3.8 2.2M16.4 8.2l2.1-4-3.8 2.2\"/><path d=\"M12 12.5c0 3.2 3.5 2.8 3.5 5.4M15.5 16.8l2 2.2-2.8.4\" /><path d=\"M15.5 19.8l2.2-2.4.8 2.8-3-.4Z\" fill=\"currentColor\" stroke=\"none\"/></svg>"
       },
       "multi_oshi": {
         "blend_primary": "#7751a8",
@@ -2771,7 +2832,8 @@
           "description": "沿用 [data-oshi-slot='callout']，以紫綠電競光條或天藍金邊凸顯歌回、大會賽事或聯動開台預告。"
         }
       ],
-      "name_en": "Tokoyami Towa"
+      "name_en": "Tokoyami Towa",
+      "signature_emote": "👾"
     },
     {
       "schema_version": "2.0",
@@ -2810,7 +2872,9 @@
           "motion_file": null,
           "motion_view_url": null,
           "local_asset_path": "/assets/oshi/mascots/mascot_22_luknight.svg"
-        }
+        },
+        "crest_title_zh": "糖果王國公主糖果紋章",
+        "placeholder_crest_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><ellipse cx=\"12\" cy=\"13.2\" rx=\"4.6\" ry=\"3.8\" fill=\"currentColor\" fill-opacity=\"0.54\"/><path d=\"M7.4 13.2L3.5 10.2v6l3.9-3ZM16.6 13.2l3.9-3v6l-3.9-3Z\" fill=\"currentColor\" fill-opacity=\"0.46\"/><path d=\"M8.8 6.8L9.6 4l2.4 1.8L14.4 4l.8 2.8H8.8Z\" fill=\"currentColor\" stroke=\"none\"/></svg>"
       },
       "multi_oshi": {
         "blend_primary": "#d95b96",
@@ -2900,7 +2964,8 @@
           "description": "沿用 [data-oshi-slot='callout']，以粉紫糖果或皇家紫金左光條凸顯電子琴演奏回、遊戲實況或紀念直播。"
         }
       ],
-      "name_en": "Himemori Luna"
+      "name_en": "Himemori Luna",
+      "signature_emote": "🍬"
     },
     {
       "schema_version": "2.0",
@@ -2939,7 +3004,9 @@
           "motion_file": null,
           "motion_view_url": null,
           "local_asset_path": "/assets/oshi/mascots/mascot_23_daifuku.svg"
-        }
+        },
+        "crest_title_zh": "雪花六角冰晶紋章",
+        "placeholder_crest_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"12.0,9.4 14.3,10.7 14.3,13.3 12.0,14.6 9.7,13.3 9.7,10.7\" fill=\"currentColor\" fill-opacity=\"0.57\"/><path d=\"M12.0 9.4L12.0 2.8M10.4 4.2L12.0 5.8L13.6 4.2 M14.3 10.7L20.0 7.4M18.0 6.7L17.4 8.9L19.6 9.5 M14.3 13.3L20.0 16.6M19.6 14.5L17.4 15.1L18.0 17.3 M12.0 14.6L12.0 21.2M13.6 19.8L12.0 18.2L10.4 19.8 M9.7 13.3L4.0 16.6M6.0 17.3L6.6 15.1L4.4 14.5 M9.7 10.7L4.0 7.4M4.4 9.5L6.6 8.9L6.0 6.7\"/></svg>"
       },
       "multi_oshi": {
         "blend_primary": "#4b97c8",
@@ -3029,7 +3096,8 @@
           "description": "沿用 [data-oshi-slot='callout']，以冰晶藍或吟釀琥珀金左光條凸顯晚酌雜談、日本酒企劃或朝活直播。"
         }
       ],
-      "name_en": "Yukihana Lamy"
+      "name_en": "Yukihana Lamy",
+      "signature_emote": "☃️"
     },
     {
       "schema_version": "2.0",
@@ -3068,7 +3136,9 @@
           "motion_file": null,
           "motion_view_url": null,
           "local_asset_path": "/assets/oshi/mascots/mascot_24_nekko.svg"
-        }
+        },
+        "crest_title_zh": "桃鈴蜜桃與嫩葉紋章",
+        "placeholder_crest_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path fill-rule=\"evenodd\" d=\"M12 6.8c3.7-1.4 7.3 1.2 7.3 5.5 0 4.3-3.6 7.3-7.3 8.7-3.7-1.4-7.3-4.4-7.3-8.7 0-4.3 3.6-6.9 7.3-5.5Zm.2 1.8c1.3 2.5 1.3 5.5 0 8.5 2.1-2.5 2.1-6 0-8.5Z\" fill=\"currentColor\" fill-opacity=\"0.88\" stroke=\"none\"/><path d=\"M12 6.2c.8-2.3 2.9-3.3 5-2.7-.6 2.1-2.5 3.1-5 2.7Z\" fill=\"currentColor\" stroke=\"none\"/></svg>"
       },
       "multi_oshi": {
         "blend_primary": "#e07020",
@@ -3158,7 +3228,8 @@
           "description": "沿用 [data-oshi-slot='callout']，以維他命橘粉或翠綠桃花左光條凸顯歌回、繪畫雜談或昆蟲觀察企劃。"
         }
       ],
-      "name_en": "Momosuzu Nene"
+      "name_en": "Momosuzu Nene",
+      "signature_emote": "🍑"
     },
     {
       "schema_version": "2.0",
@@ -3197,7 +3268,9 @@
           "motion_file": null,
           "motion_view_url": null,
           "local_asset_path": "/assets/oshi/mascots/mascot_25_ssrb.svg"
-        }
+        },
+        "crest_title_zh": "獅白戰術狙擊準星紋章",
+        "placeholder_crest_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"6.8\" fill=\"currentColor\" fill-opacity=\"0.48\"/><path d=\"M12 2.5v4.2M12 17.3v4.2M2.5 12h4.2M17.3 12h4.2\"/><path d=\"M12 9.6l2.4 2.4-2.4 2.4-2.4-2.4 2.4-2.4Z\" fill=\"currentColor\" stroke=\"none\"/></svg>"
       },
       "multi_oshi": {
         "blend_primary": "#5b6875",
@@ -3287,7 +3360,8 @@
           "description": "沿用 [data-oshi-slot='callout']，以戰術青灰或暖簾朱紅金條凸顯射擊遊戲實況、大型賽事主辦或拉麵企劃。"
         }
       ],
-      "name_en": "Shishiro Botan"
+      "name_en": "Shishiro Botan",
+      "signature_emote": "♌"
     },
     {
       "schema_version": "2.0",
@@ -3326,7 +3400,9 @@
           "motion_file": null,
           "motion_view_url": null,
           "local_asset_path": "/assets/oshi/mascots/mascot_26_zain.svg"
-        }
+        },
+        "crest_title_zh": "尾丸馬戲團大帳篷紋章",
+        "placeholder_crest_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 5.8L4 12.2h16L12 5.8Z\" fill=\"currentColor\" fill-opacity=\"0.54\"/><path d=\"M5.5 12.2v7.6h13v-7.6M12 12.2l-2.6 7.6M12 12.2l2.6 7.6\"/><path d=\"M12 5.8V2.5l3.6 1.4L12 5.2\" fill=\"currentColor\" stroke=\"none\"/></svg>"
       },
       "multi_oshi": {
         "blend_primary": "#c84b55",
@@ -3416,7 +3492,8 @@
           "description": "沿用 [data-oshi-slot='callout']，以馬戲團紅金青或綜藝霓虹光條凸顯「ポルカの伝説」新片、歌回或特別公演。"
         }
       ],
-      "name_en": "Omaru Polka"
+      "name_en": "Omaru Polka",
+      "signature_emote": "🎪"
     },
     {
       "schema_version": "2.0",
@@ -3455,7 +3532,9 @@
           "motion_file": null,
           "motion_view_url": null,
           "local_asset_path": "/assets/oshi/mascots/mascot_27_karasu.svg"
-        }
+        },
+        "crest_title_zh": "秘密結社總帥雙巨角與十字星紋章",
+        "placeholder_crest_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M10.4 15.8C5.6 15.2 3 11.3 4.1 5.2c1.9 3.5 4.4 5.6 6.9 6.4v4.2h-.6Zm3.2 0c4.8-.6 7.4-4.5 6.3-10.6-1.9 3.5-4.4 5.6-6.9 6.4v4.2h.6Z\" fill=\"currentColor\" fill-opacity=\"0.9\" stroke=\"none\"/><path d=\"M12 15.2l1.3 2.6 2.6 1.3-2.6 1.3-1.3 2.6-1.3-2.6-2.6-1.3 2.6-1.3 1.3-2.6Z\" fill=\"currentColor\" stroke=\"none\"/></svg>"
       },
       "multi_oshi": {
         "blend_primary": "#663ea6",
@@ -3545,7 +3624,8 @@
           "description": "沿用 [data-oshi-slot='callout']，以深淵紫金或電光青紫左光條凸顯新曲 MV、射擊實況或總帥重大布告。"
         }
       ],
-      "name_en": "La+ Darknesss"
+      "name_en": "La+ Darknesss",
+      "signature_emote": "🛸"
     },
     {
       "schema_version": "2.0",
@@ -3584,7 +3664,9 @@
           "motion_file": null,
           "motion_view_url": null,
           "local_asset_path": "/assets/oshi/mascots/mascot_28_ganmo.svg"
-        }
+        },
+        "crest_title_zh": "鷹嶺幹部赤薔薇紋章",
+        "placeholder_crest_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path fill-rule=\"evenodd\" d=\"M6.4 6.4L9.2 3.8L12 5.6L14.8 3.8L17.6 6.4C18.2 10.8 15.6 14.2 12 14.2C8.4 14.2 5.8 10.8 6.4 6.4ZM9.0 8.2C9.8 9.8 11.4 10.5 13.0 10.2C14.3 9.9 15.1 9.0 15.3 7.8C13.8 8.9 11.1 9.0 9.0 8.2Z\" fill=\"currentColor\" fill-opacity=\"0.92\" stroke=\"none\"/><path d=\"M12 14.0v7.4\" stroke-width=\"1.9\"/><path d=\"M12 18.0c2.3-.2 4.1-1.4 4.7-3.2-2.0-.2-3.7.9-4.7 3.2ZM12 19.2c-2.0-.2-3.5-1.1-4.1-2.6 1.7-.2 3.2.7 4.1 2.6Z\" fill=\"currentColor\" stroke=\"none\"/></svg>"
       },
       "multi_oshi": {
         "blend_primary": "#ad2d4e",
@@ -3674,7 +3756,8 @@
           "description": "沿用 [data-oshi-slot='callout']，以煙燻薔薇金或琥珀孔雀綠左光條凸顯歌回、料理企劃或大型主持節目。"
         }
       ],
-      "name_en": "Takane Lui"
+      "name_en": "Takane Lui",
+      "signature_emote": "🥀"
     },
     {
       "schema_version": "2.0",
@@ -3713,7 +3796,9 @@
           "motion_file": null,
           "motion_view_url": null,
           "local_asset_path": "/assets/oshi/mascots/mascot_29_joshukun.svg"
-        }
+        },
+        "crest_title_zh": "博衣實驗三角燒瓶紋章",
+        "placeholder_crest_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M9.8 4.2h4.4M10.5 4.2v4.6L5.2 18.2A1.6 1.6 0 0 0 6.6 20.5h10.8a1.6 1.6 0 0 0 1.4-2.3L13.5 8.8V4.2\"/><path d=\"M7.2 14.8h9.6l2 3.5a1.5 1.5 0 0 1-1.3 2.2H6.5a1.5 1.5 0 0 1-1.3-2.2l2-3.5Z\" fill=\"currentColor\" fill-opacity=\"0.56\" stroke=\"none\"/><circle cx=\"14.8\" cy=\"2.8\" r=\"1.2\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"11.8\" cy=\"12.2\" r=\"1\" fill=\"currentColor\" stroke=\"none\"/></svg>"
       },
       "multi_oshi": {
         "blend_primary": "#d64b8a",
@@ -3803,7 +3888,8 @@
           "description": "沿用 [data-oshi-slot='callout']，以櫻花粉青或晴空晨曦左光條凸顯「朝こよ！」新聞回、耐久遊戲實況或研究企劃。"
         }
       ],
-      "name_en": "Hakui Koyori"
+      "name_en": "Hakui Koyori",
+      "signature_emote": "🧪"
     },
     {
       "schema_version": "2.0",
@@ -3842,7 +3928,9 @@
           "motion_file": null,
           "motion_view_url": null,
           "local_asset_path": "/assets/oshi/mascots/mascot_30_inu.svg"
-        }
+        },
+        "crest_title_zh": "沙花叉釣鉤與海浪紋章",
+        "placeholder_crest_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"14.5\" cy=\"4.6\" r=\"2\" stroke-width=\"1.9\"/><path d=\"M14.5 6.6v7.6a4.1 4.1 0 0 1-8.2 0v-2.6l3.1 2.2\" stroke-width=\"2.05\"/><path d=\"M3.5 19.8c2.2-1.3 4.5-1.3 6.7 0s4.5 1.3 6.7 0 2.4-.9 3.6-.3\" stroke-width=\"1.75\"/></svg>"
       },
       "multi_oshi": {
         "blend_primary": "#b82535",
@@ -3932,7 +4020,8 @@
           "description": "沿用 [data-oshi-slot='callout']，以虎鯨黑紅或深海青藍左光條凸顯歌回精華、原創曲或雜談回顧。"
         }
       ],
-      "name_en": "Sakamata Chloe"
+      "name_en": "Sakamata Chloe",
+      "signature_emote": "🎣"
     },
     {
       "schema_version": "2.0",
@@ -3971,7 +4060,9 @@
           "motion_file": null,
           "motion_view_url": null,
           "local_asset_path": "/assets/oshi/mascots/mascot_31_pokobee.svg"
-        }
+        },
+        "crest_title_zh": "風真四葉風車家紋",
+        "placeholder_crest_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path fill-rule=\"evenodd\" d=\"M12 12V3.2L17.8 7.8 12 12Zm0 0h8.8l-4.6 5.8L12 12Zm0 0v8.8l-5.8-4.6L12 12Zm0 0H3.2l4.6-5.8L12 12Zm0-1.4a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8Z\" fill=\"currentColor\" fill-opacity=\"0.9\" stroke=\"none\"/></svg>"
       },
       "multi_oshi": {
         "blend_primary": "#239686",
@@ -4061,7 +4152,8 @@
           "description": "沿用 [data-oshi-slot='callout']，以青葉薄荷綠或焙茶水藍左光條凸顯動作遊戲挑戰、歌回或武者修行企劃。"
         }
       ],
-      "name_en": "Kazama Iroha"
+      "name_en": "Kazama Iroha",
+      "signature_emote": "🍃"
     },
     {
       "schema_version": "2.0",
@@ -4091,7 +4183,7 @@
         "motion_drive_id": null,
         "upgradeable": true,
         "crest_title_zh": "魔法森林松果與星芒紋章",
-        "placeholder_crest_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 2.5v2.5\"/><path d=\"M6.8 8.5c0-2 2.3-3.5 5.2-3.5s5.2 1.5 5.2 3.5c0 1.1-.8 2-2 2H8.8c-1.2 0-2-.9-2-2Z\" fill=\"currentColor\" fill-opacity=\"0.18\"/><path d=\"M7.8 10.5c0 5 1.9 8.6 4.2 9.8 2.3-1.2 4.2-4.8 4.2-9.8\"/><path d=\"M9.5 7.4l5 3.1M14.5 7.4l-5 3.1\" stroke-width=\"1.25\"/><path d=\"M19 4l.7 1.6L21.3 6.3l-1.6.7-.7 1.6-.7-1.6-1.6-.7 1.6-.7Z\" fill=\"currentColor\" stroke=\"none\"/></svg>",
+        "placeholder_crest_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 2.5v2.5\"/><path d=\"M6.8 8.5c0-2 2.3-3.5 5.2-3.5s5.2 1.5 5.2 3.5c0 1.1-.8 2-2 2H8.8c-1.2 0-2-.9-2-2Z\" fill=\"currentColor\" fill-opacity=\"0.5\"/><path d=\"M7.8 10.5c0 5 1.9 8.6 4.2 9.8 2.3-1.2 4.2-4.8 4.2-9.8\"/><path d=\"M9.5 7.4l5 3.1M14.5 7.4l-5 3.1\" stroke-width=\"1.25\"/><path d=\"M19 4l.7 1.6L21.3 6.3l-1.6.7-.7 1.6-.7-1.6-1.6-.7 1.6-.7Z\" fill=\"currentColor\" stroke=\"none\"/></svg>",
         "pixel_mascot_available": {
           "mascot_name": "Risuner（リスナー）",
           "mascot_slug": "risuner",
@@ -4190,7 +4282,8 @@
           "title_zh": "Risuners 魔法森林與歌回公告橫幅",
           "description": "沿用 [data-oshi-slot='callout']，以栗紅玫瑰或暮光紫金左光條凸顯歌回、原創曲或 AREA15 聯動企劃。"
         }
-      ]
+      ],
+      "signature_emote": "🐿️"
     },
     {
       "schema_version": "2.0",
@@ -4219,8 +4312,8 @@
         "motion_svg_file": null,
         "motion_drive_id": null,
         "upgradeable": true,
-        "crest_title_zh": "新月星辰與銀河光芒紋章",
-        "placeholder_crest_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M16.8 14.8A7.2 7.2 0 0 1 9.2 7.2a7.2 7.2 0 0 1 .9-3.5 7.8 7.8 0 1 0 10.2 10.2 7.2 7.2 0 0 1-3.5.9Z\" fill=\"currentColor\" fill-opacity=\"0.18\"/><path d=\"M17.2 3.4l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8Z\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"13.5\" cy=\"4.2\" r=\"1\" fill=\"currentColor\" stroke=\"none\"/></svg>",
+        "crest_title_zh": "星月女神占星水晶球紋章",
+        "placeholder_crest_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path fill-rule=\"evenodd\" d=\"M12 3.2a7 7 0 1 1 0 14 7 7 0 0 1 0-14Zm0 3.2l1.2 2.6 2.6 1.2-2.6 1.2-1.2 2.6-1.2-2.6-2.6-1.2 2.6-1.2 1.2-2.6Z\" fill=\"currentColor\" fill-opacity=\"0.88\" stroke=\"none\"/><path d=\"M6.2 19.6c1.6-1.8 3.6-2.6 5.8-2.6s4.2.8 5.8 2.6H6.2Z\" fill=\"currentColor\" stroke=\"none\"/></svg>",
         "pixel_mascot_available": {
           "mascot_name": "Moonabito（ムーナびと）",
           "mascot_slug": "moonabito",
@@ -4319,7 +4412,8 @@
           "title_zh": "Moonafic 銀河舞台與歌回公告橫幅",
           "description": "沿用 [data-oshi-slot='callout']，以月影紫金或霓虹潮汐青左光條凸顯原創曲發布、歌回或建築實況企劃。"
         }
-      ]
+      ],
+      "signature_emote": "🔮"
     },
     {
       "schema_version": "2.0",
@@ -4349,7 +4443,7 @@
         "motion_drive_id": null,
         "upgradeable": true,
         "crest_title_zh": "異星畫師調色盤與宇宙星芒紋章",
-        "placeholder_crest_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 3.5a8.5 8.5 0 1 0 0 17c1.6 0 2.5-.9 2.5-2.1 0-.7-.3-1.3-.7-1.7-.4-.4-.6-.9-.6-1.5 0-1.1.9-2 2-2h2.3a3 3 0 0 0 3-3c0-3.7-3.8-6.7-8.5-6.7Z\" fill=\"currentColor\" fill-opacity=\"0.16\"/><circle cx=\"8.2\" cy=\"10.2\" r=\"1.1\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"11.8\" cy=\"7.8\" r=\"1.1\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"15.4\" cy=\"9.6\" r=\"1.1\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M19 3l.6 1.5 1.5.6-1.5.6-.6 1.5-.6-1.5-1.5-.6 1.5-.6Z\" fill=\"currentColor\" stroke=\"none\"/></svg>",
+        "placeholder_crest_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 3.5a8.5 8.5 0 1 0 0 17c1.6 0 2.5-.9 2.5-2.1 0-.7-.3-1.3-.7-1.7-.4-.4-.6-.9-.6-1.5 0-1.1.9-2 2-2h2.3a3 3 0 0 0 3-3c0-3.7-3.8-6.7-8.5-6.7Z\" fill=\"currentColor\" fill-opacity=\"0.48\"/><circle cx=\"8.2\" cy=\"10.2\" r=\"1.1\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"11.8\" cy=\"7.8\" r=\"1.1\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"15.4\" cy=\"9.6\" r=\"1.1\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M19 3l.6 1.5 1.5.6-1.5.6-.6 1.5-.6-1.5-1.5-.6 1.5-.6Z\" fill=\"currentColor\" stroke=\"none\"/></svg>",
         "pixel_mascot_available": {
           "mascot_name": "Ioforia",
           "mascot_slug": "ioforia",
@@ -4448,7 +4542,8 @@
           "title_zh": "IOFORIA 繪圖企劃與多語聯動橫幅",
           "description": "沿用 [data-oshi-slot='callout']，以薄荷翠綠或星雲紫左光條凸顯繪圖實況、設計雜談或 AREA15 跨語系聯動。"
         }
-      ]
+      ],
+      "signature_emote": "🎨"
     },
     {
       "schema_version": "2.0",
@@ -4478,7 +4573,7 @@
         "motion_drive_id": null,
         "upgradeable": true,
         "crest_title_zh": "殭屍偶像穿髮長劍與拼布縫線紋章",
-        "placeholder_crest_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4.5 19.5L18.8 5.2l1.7-.7-.7 1.7L5.5 20.5Z\" fill=\"currentColor\" fill-opacity=\"0.18\"/><path d=\"M6.2 14.2l3.6 3.6\"/><path d=\"M5.5 6.5h4M7.5 4.5v4\"/><path d=\"M15.5 15.5h4M17.5 13.5v4\"/><circle cx=\"12\" cy=\"12\" r=\"2.1\" fill=\"currentColor\" fill-opacity=\"0.22\"/></svg>",
+        "placeholder_crest_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4.5 19.5L18.8 5.2l1.7-.7-.7 1.7L5.5 20.5Z\" fill=\"currentColor\" fill-opacity=\"0.5\"/><path d=\"M6.2 14.2l3.6 3.6\"/><path d=\"M5.5 6.5h4M7.5 4.5v4\"/><path d=\"M15.5 15.5h4M17.5 13.5v4\"/><circle cx=\"12\" cy=\"12\" r=\"2.1\" fill=\"currentColor\" fill-opacity=\"0.54\"/></svg>",
         "pixel_mascot_available": {
           "mascot_name": "UDIN",
           "mascot_slug": "udin",
@@ -4577,7 +4672,8 @@
           "title_zh": "ZOMRADE 突擊應援與企劃橫幅",
           "description": "沿用 [data-oshi-slot='callout']，以緋紅拼布或山茶玫瑰左光條凸顯大型聯動企劃、西洋棋／數學台或原創曲舞台。"
         }
-      ]
+      ],
+      "signature_emote": "🧟‍♀️"
     },
     {
       "schema_version": "2.0",
@@ -4607,7 +4703,7 @@
         "motion_drive_id": null,
         "upgradeable": true,
         "crest_title_zh": "古兵器克里斯波刃短劍（Keris）與秘儀星芒紋章",
-        "placeholder_crest_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 2.5c1.6 2.1-1.4 4.1 1.2 6.2 1.6 1.3-1.4 3.1 1 5.1.8.7.4 1.7-.4 2.2H10.2c-.8-.5-1.2-1.5-.4-2.2 2.4-2-.6-3.8 1-5.1 2.6-2.1-.4-4.1 1.2-6.2Z\" fill=\"currentColor\" fill-opacity=\"0.18\"/><path d=\"M7.2 16h9.6\"/><path d=\"M12 16v5.2\"/><path d=\"M10 19.2h4\"/><path d=\"M18.8 4.2l.7 1.6 1.6.7-1.6.7-.7 1.6-.7-1.6-1.6-.7 1.6-.7Z\" fill=\"currentColor\" stroke=\"none\"/></svg>",
+        "placeholder_crest_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 2.5c1.6 2.1-1.4 4.1 1.2 6.2 1.6 1.3-1.4 3.1 1 5.1.8.7.4 1.7-.4 2.2H10.2c-.8-.5-1.2-1.5-.4-2.2 2.4-2-.6-3.8 1-5.1 2.6-2.1-.4-4.1 1.2-6.2Z\" fill=\"currentColor\" fill-opacity=\"0.5\"/><path d=\"M7.2 16h9.6\"/><path d=\"M12 16v5.2\"/><path d=\"M10 19.2h4\"/><path d=\"M18.8 4.2l.7 1.6 1.6.7-1.6.7-.7 1.6-.7-1.6-1.6-.7 1.6-.7Z\" fill=\"currentColor\" stroke=\"none\"/></svg>",
         "pixel_mascot_available": {
           "mascot_name": "Toaster-kun",
           "mascot_slug": "toaster_kun",
@@ -4706,7 +4802,8 @@
           "title_zh": "Melfriends 遊戲實況與低音歌回橫幅",
           "description": "沿用 [data-oshi-slot='callout']，以古銅琥珀金或乾燥玫瑰莓紅左光條凸顯硬派獨立遊戲、音遊挑戰或翻唱／原創曲發布。"
         }
-      ]
+      ],
+      "signature_emote": "🍂"
     },
     {
       "schema_version": "2.0",
@@ -4736,7 +4833,7 @@
         "motion_drive_id": null,
         "upgradeable": true,
         "crest_title_zh": "皇家孔雀翎羽眼紋與微風冠冕紋章",
-        "placeholder_crest_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 3c4.2 3.2 6.5 7.1 6.5 10.6a6.5 6.5 0 1 1-13 0C5.5 10.1 7.8 6.2 12 3Z\" fill=\"currentColor\" fill-opacity=\"0.16\"/><path d=\"M12 8.2c2 1.8 3.1 3.7 3.1 5.5a3.1 3.1 0 1 1-6.2 0c0-1.8 1.1-3.7 3.1-5.5Z\"/><circle cx=\"12\" cy=\"14\" r=\"1.2\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M12 19.8v2.2M8.2 4.6L6.5 3.2M15.8 4.6l1.7-1.4\"/></svg>",
+        "placeholder_crest_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 3c4.2 3.2 6.5 7.1 6.5 10.6a6.5 6.5 0 1 1-13 0C5.5 10.1 7.8 6.2 12 3Z\" fill=\"currentColor\" fill-opacity=\"0.48\"/><path d=\"M12 8.2c2 1.8 3.1 3.7 3.1 5.5a3.1 3.1 0 1 1-6.2 0c0-1.8 1.1-3.7 3.1-5.5Z\"/><circle cx=\"12\" cy=\"14\" r=\"1.2\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M12 19.8v2.2M8.2 4.6L6.5 3.2M15.8 4.6l1.7-1.4\"/></svg>",
         "pixel_mascot_available": {
           "mascot_name": "Tatang",
           "mascot_slug": "tatang",
@@ -4835,7 +4932,8 @@
           "title_zh": "MERAKyats 皇家茶會與原創曲舞台橫幅",
           "description": "沿用 [data-oshi-slot='callout']，以孔雀寶藍或西瓜珊瑚紅左光條凸顯電音原創曲、早午餐雜談或推理冒險遊戲實況。"
         }
-      ]
+      ],
+      "signature_emote": "🦚"
     },
     {
       "schema_version": "2.0",
@@ -4865,7 +4963,7 @@
         "motion_drive_id": null,
         "upgradeable": true,
         "crest_title_zh": "秘密檔案局代號 V.7 特務稜盾與準星紋章",
-        "placeholder_crest_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5 4.5h14l1.5 3.5-8.5 13-8.5-13L5 4.5Z\" fill=\"currentColor\" fill-opacity=\"0.16\"/><path d=\"M8.5 8.5L12 14.5l3.5-6\"/><path d=\"M4 12h2.5M17.5 12H20\"/><circle cx=\"12\" cy=\"8.5\" r=\"1.1\" fill=\"currentColor\" stroke=\"none\"/></svg>",
+        "placeholder_crest_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5 4.5h14l1.5 3.5-8.5 13-8.5-13L5 4.5Z\" fill=\"currentColor\" fill-opacity=\"0.48\"/><path d=\"M8.5 8.5L12 14.5l3.5-6\"/><path d=\"M4 12h2.5M17.5 12H20\"/><circle cx=\"12\" cy=\"8.5\" r=\"1.1\" fill=\"currentColor\" stroke=\"none\"/></svg>",
         "pixel_mascot_available": {
           "mascot_name": "BAZO",
           "mascot_slug": "bazo",
@@ -4964,7 +5062,8 @@
           "title_zh": "Zecretary 機密任務簡報與遊戲實況橫幅",
           "description": "沿用 [data-oshi-slot='callout']，以特務鋼藍或暖霧玫瑰粉左光條凸顯射擊／恐怖遊戲實況、ASMR 雜談或 holoh3ro 聯動。"
         }
-      ]
+      ],
+      "signature_emote": "📜"
     },
     {
       "schema_version": "2.0",
@@ -4994,7 +5093,7 @@
         "motion_drive_id": null,
         "upgradeable": true,
         "crest_title_zh": "鍛冶師熔岩戰鎚與鐵砧火星紋章",
-        "placeholder_crest_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6 5h12l1.5 2.5L18 10H6L4.5 7.5 6 5Z\" fill=\"currentColor\" fill-opacity=\"0.2\"/><path d=\"M12 10v9.5\"/><path d=\"M8.5 19.5h7\"/><path d=\"M18.8 13.5l.6 1.5 1.5.6-1.5.6-.6 1.5-.6-1.5-1.5-.6 1.5-.6Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M5.2 13.5l.5 1.2 1.2.5-1.2.5-.5 1.2-.5-1.2-1.2-.5 1.2-.5Z\" fill=\"currentColor\" stroke=\"none\"/></svg>",
+        "placeholder_crest_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6 5h12l1.5 2.5L18 10H6L4.5 7.5 6 5Z\" fill=\"currentColor\" fill-opacity=\"0.52\"/><path d=\"M12 10v9.5\"/><path d=\"M8.5 19.5h7\"/><path d=\"M18.8 13.5l.6 1.5 1.5.6-1.5.6-.6 1.5-.6-1.5-1.5-.6 1.5-.6Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M5.2 13.5l.5 1.2 1.2.5-1.2.5-.5 1.2-.5-1.2-1.2-.5 1.2-.5Z\" fill=\"currentColor\" stroke=\"none\"/></svg>",
         "pixel_mascot_available": {
           "mascot_name": "Pemaloe",
           "mascot_slug": "pemaloe",
@@ -5093,7 +5192,8 @@
           "title_zh": "Pemaloe 深夜耐久實況與獨立遊戲推薦橫幅",
           "description": "沿用 [data-oshi-slot='callout']，以鍛爐緋紅或耐久霓虹青左光條凸顯超長耐久農素材台、獨立遊戲挑戰或 holoh3ro 聯動。"
         }
-      ]
+      ],
+      "signature_emote": "🔨"
     },
     {
       "schema_version": "2.0",
@@ -5123,7 +5223,7 @@
         "motion_drive_id": null,
         "upgradeable": true,
         "crest_title_zh": "燈塔雨薩滿晴雨傘與水滴波紋紋章",
-        "placeholder_crest_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 12a8 8 0 0 1 16 0Z\" fill=\"currentColor\" fill-opacity=\"0.18\"/><path d=\"M12 4v13.5a2 2 0 0 1-4 0\"/><path d=\"M17.5 15.2c1.1 1.4 1.7 2.3 1.7 3.1a1.7 1.7 0 0 1-3.4 0c0-.8.6-1.7 1.7-3.1Z\" fill=\"currentColor\" stroke=\"none\"/></svg>",
+        "placeholder_crest_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 12a8 8 0 0 1 16 0Z\" fill=\"currentColor\" fill-opacity=\"0.5\"/><path d=\"M12 4v13.5a2 2 0 0 1-4 0\"/><path d=\"M17.5 15.2c1.1 1.4 1.7 2.3 1.7 3.1a1.7 1.7 0 0 1-3.4 0c0-.8.6-1.7 1.7-3.1Z\" fill=\"currentColor\" stroke=\"none\"/></svg>",
         "pixel_mascot_available": {
           "mascot_name": "Cilus（チルス）",
           "mascot_slug": "cilus",
@@ -5222,7 +5322,8 @@
           "title_zh": "Kobokerz 燈塔彈唱與遊戲實況橫幅",
           "description": "沿用 [data-oshi-slot='callout']，以晴雨天藍或暮光晚霞紫左光條凸顯吉他自彈自唱、原創曲發布或跨分支爆笑聯動。"
         }
-      ]
+      ],
+      "signature_emote": "☔"
     },
     {
       "schema_version": "2.0",
@@ -5252,7 +5353,7 @@
         "motion_drive_id": null,
         "upgradeable": true,
         "crest_title_zh": "冥界死神新月巨鐮與靈魂火紋章",
-        "placeholder_crest_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5.5 20L17.5 4.5\"/><path d=\"M16.2 6.2C11.5 3.2 6.2 4.4 3.8 8.8c3.4-1.8 7.5-1.5 11.1.8Z\" fill=\"currentColor\" fill-opacity=\"0.2\"/><path d=\"M17.8 13.8c1.1 1.4 1.7 2.4 1.7 3.2a1.7 1.7 0 1 1-3.4 0c0-.8.6-1.8 1.7-3.2Z\" fill=\"currentColor\" stroke=\"none\"/></svg>",
+        "placeholder_crest_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5.5 20L17.5 4.5\"/><path d=\"M16.2 6.2C11.5 3.2 6.2 4.4 3.8 8.8c3.4-1.8 7.5-1.5 11.1.8Z\" fill=\"currentColor\" fill-opacity=\"0.52\"/><path d=\"M17.8 13.8c1.1 1.4 1.7 2.4 1.7 3.2a1.7 1.7 0 1 1-3.4 0c0-.8.6-1.8 1.7-3.2Z\" fill=\"currentColor\" stroke=\"none\"/></svg>",
         "pixel_mascot_available": {
           "mascot_name": "Death-sensei",
           "mascot_slug": "death_sensei",
@@ -5351,7 +5452,8 @@
           "title_zh": "Dead Beats 新曲發布與演唱會橫幅",
           "description": "沿用 [data-oshi-slot='callout']，以死神櫻玫紅或街頭電光洋紅左光條凸顯 EP／專輯首播、饒舌歌回或耐久遊戲挑戰。"
         }
-      ]
+      ],
+      "signature_emote": "💀"
     },
     {
       "schema_version": "2.0",
@@ -5381,7 +5483,7 @@
         "motion_drive_id": null,
         "upgradeable": true,
         "crest_title_zh": "不死鳥雙翼聖火與劍盾核心紋章",
-        "placeholder_crest_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 3.2L15 8l5.5-2.5c-.4 5.2-3 9.4-8.5 11.8C6.5 14.9 3.9 10.7 3.5 5.5L9 8l3-4.8Z\" fill=\"currentColor\" fill-opacity=\"0.18\"/><path d=\"M12 8.2v12.3\"/><path d=\"M9.2 18.2h5.6\"/></svg>",
+        "placeholder_crest_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 3.2L15 8l5.5-2.5c-.4 5.2-3 9.4-8.5 11.8C6.5 14.9 3.9 10.7 3.5 5.5L9 8l3-4.8Z\" fill=\"currentColor\" fill-opacity=\"0.5\"/><path d=\"M12 8.2v12.3\"/><path d=\"M9.2 18.2h5.6\"/></svg>",
         "pixel_mascot_available": {
           "mascot_name": "KFP（或 Kotori）",
           "mascot_slug": "kfp",
@@ -5480,7 +5582,8 @@
           "title_zh": "KFP 員工召集與唱跳舞台公告橫幅",
           "description": "沿用 [data-oshi-slot='callout']，以不死鳥烈焰橘或霓虹紫紅左光條凸顯大型 3D 唱跳舞台、RPG 長篇實況或跨語系訪談企劃。"
         }
-      ]
+      ],
+      "signature_emote": "🐔"
     },
     {
       "schema_version": "2.0",
@@ -5510,7 +5613,7 @@
         "motion_drive_id": null,
         "upgradeable": true,
         "crest_title_zh": "古神祭司光環與魔導書（AO-chan）紋章",
-        "placeholder_crest_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><ellipse cx=\"12\" cy=\"5\" rx=\"5.5\" ry=\"1.8\" fill=\"currentColor\" fill-opacity=\"0.2\"/><path d=\"M4.5 9.5c2.8 0 5.2.8 7.5 2.4 2.3-1.6 4.7-2.4 7.5-2.4v8.5c-2.8 0-5.2.8-7.5 2.4-2.3-1.6-4.7-2.4-7.5-2.4V9.5Z\" fill=\"currentColor\" fill-opacity=\"0.16\"/><path d=\"M12 11.9v8.5\"/></svg>",
+        "placeholder_crest_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><ellipse cx=\"12\" cy=\"5\" rx=\"5.5\" ry=\"1.8\" fill=\"currentColor\" fill-opacity=\"0.52\"/><path d=\"M4.5 9.5c2.8 0 5.2.8 7.5 2.4 2.3-1.6 4.7-2.4 7.5-2.4v8.5c-2.8 0-5.2.8-7.5 2.4-2.3-1.6-4.7-2.4-7.5-2.4V9.5Z\" fill=\"currentColor\" fill-opacity=\"0.48\"/><path d=\"M12 11.9v8.5\"/></svg>",
         "pixel_mascot_available": {
           "mascot_name": "Takodachi",
           "mascot_slug": "takodachi",
@@ -5609,7 +5712,8 @@
           "title_zh": "Tentacult 繪圖實況與雙關冷笑話橫幅",
           "description": "沿用 [data-oshi-slot='callout']，以深淵紫羅蘭或餅乾焦糖棕左光條凸顯專業繪圖實況、療癒雜談或 RPG 故事探索。"
         }
-      ]
+      ],
+      "signature_emote": "🐙"
     },
     {
       "schema_version": "2.0",
@@ -5639,7 +5743,7 @@
         "motion_drive_id": null,
         "upgradeable": true,
         "crest_title_zh": "首席偵探放大鏡與時空懷錶指針紋章",
-        "placeholder_crest_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"10.5\" cy=\"10.5\" r=\"6.5\" fill=\"currentColor\" fill-opacity=\"0.16\"/><path d=\"M10.5 7.2v3.5l2.4 1.6\"/><path d=\"M15.3 15.3L20.5 20.5\" stroke-width=\"2.2\"/><path d=\"M9 2.5h3\"/></svg>",
+        "placeholder_crest_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"10.5\" cy=\"10.5\" r=\"6.5\" fill=\"currentColor\" fill-opacity=\"0.48\"/><path d=\"M10.5 7.2v3.5l2.4 1.6\"/><path d=\"M15.3 15.3L20.5 20.5\" stroke-width=\"2.2\"/><path d=\"M9 2.5h3\"/></svg>",
         "pixel_mascot_available": {
           "mascot_name": "Bubba",
           "mascot_slug": "bubba",
@@ -5738,7 +5842,8 @@
           "title_zh": "teamates 調查檔案與 AmeWay 企劃橫幅",
           "description": "沿用 [data-oshi-slot='callout']，以琥珀駝金或時空青藍左光條凸顯 FPS／解謎實況紀錄、3D 創意企劃或 Myth 經典回顧。"
         }
-      ]
+      ],
+      "signature_emote": "🔎"
     },
     {
       "schema_version": "2.0",
@@ -5768,7 +5873,7 @@
         "motion_drive_id": null,
         "upgradeable": true,
         "crest_title_zh": "半神半魔希望結晶鑽石與雙生單翼紋章",
-        "placeholder_crest_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 3.5l4.8 6.5L12 20.5 7.2 10 12 3.5Z\" fill=\"currentColor\" fill-opacity=\"0.2\"/><path d=\"M7.2 10C4.5 8.5 3 6.2 3 4.2c2.5.4 4.4 1.6 5.8 3.5\"/><path d=\"M16.8 10c2.7-1.5 4.2-3.8 4.2-5.8-2.5.4-4.4 1.6-5.8 3.5l2.2 4.8\"/><path d=\"M7.2 10h9.6\"/></svg>",
+        "placeholder_crest_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 3.5l4.8 6.5L12 20.5 7.2 10 12 3.5Z\" fill=\"currentColor\" fill-opacity=\"0.52\"/><path d=\"M7.2 10C4.5 8.5 3 6.2 3 4.2c2.5.4 4.4 1.6 5.8 3.5\"/><path d=\"M16.8 10c2.7-1.5 4.2-3.8 4.2-5.8-2.5.4-4.4 1.6-5.8 3.5l2.2 4.8\"/><path d=\"M7.2 10h9.6\"/></svg>",
         "pixel_mascot_available": {
           "mascot_name": "Bloom & Gloom",
           "mascot_slug": "bloom_gloom",
@@ -5867,7 +5972,8 @@
           "title_zh": "IRyStocrats 歌回與 Eurobeat 舞台橫幅",
           "description": "沿用 [data-oshi-slot='callout']，以紅寶石洋紅或賽道電光青左光條凸顯新專輯／單曲發布、歌回或鍵盤／音響發燒雜談。"
         }
-      ]
+      ],
+      "signature_emote": "💎"
     },
     {
       "schema_version": "2.0",
@@ -5897,7 +6003,7 @@
         "motion_drive_id": null,
         "upgradeable": true,
         "crest_title_zh": "時間典獄長十二刻鐘環與雙劍指針紋章",
-        "placeholder_crest_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"8.5\" fill=\"currentColor\" fill-opacity=\"0.15\"/><path d=\"M12 3.5v2M12 18.5v2M3.5 12h2M18.5 12h2\"/><path d=\"M12 6.8v5.2l3.8 2.4\" stroke-width=\"2\"/><circle cx=\"12\" cy=\"12\" r=\"1.4\" fill=\"currentColor\" stroke=\"none\"/></svg>",
+        "placeholder_crest_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"8.5\" fill=\"currentColor\" fill-opacity=\"0.47\"/><path d=\"M12 3.5v2M12 18.5v2M3.5 12h2M18.5 12h2\"/><path d=\"M12 6.8v5.2l3.8 2.4\" stroke-width=\"2\"/><circle cx=\"12\" cy=\"12\" r=\"1.4\" fill=\"currentColor\" stroke=\"none\"/></svg>",
         "pixel_mascot_available": {
           "mascot_name": "Boros",
           "mascot_slug": "boros",
@@ -5996,7 +6102,8 @@
           "title_zh": "Kronies 準時報到（#krotime）與雜談歌回橫幅",
           "description": "沿用 [data-oshi-slot='callout']，以克洛諾鈷藍或暗夜軍裝緋紅左光條凸顯深夜冷面幽默雜談、低音歌回或 Promise 聯動企劃。"
         }
-      ]
+      ],
+      "signature_emote": "⏳"
     },
     {
       "schema_version": "2.0",
@@ -6026,7 +6133,7 @@
         "motion_drive_id": null,
         "upgradeable": true,
         "crest_title_zh": "混沌立體六面骰子（Chaos Dice）紋章",
-        "placeholder_crest_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 3l8 4.5v9L12 21l-8-4.5v-9L12 3Z\" fill=\"currentColor\" fill-opacity=\"0.17\"/><path d=\"M4 7.5L12 12l8-4.5M12 12v9\"/><circle cx=\"12\" cy=\"7.5\" r=\"1\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"8\" cy=\"14\" r=\"1\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"16\" cy=\"13\" r=\"0.9\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"16\" cy=\"16.2\" r=\"0.9\" fill=\"currentColor\" stroke=\"none\"/></svg>",
+        "placeholder_crest_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 3l8 4.5v9L12 21l-8-4.5v-9L12 3Z\" fill=\"currentColor\" fill-opacity=\"0.49\"/><path d=\"M4 7.5L12 12l8-4.5M12 12v9\"/><circle cx=\"12\" cy=\"7.5\" r=\"1\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"8\" cy=\"14\" r=\"1\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"16\" cy=\"13\" r=\"0.9\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"16\" cy=\"16.2\" r=\"0.9\" fill=\"currentColor\" stroke=\"none\"/></svg>",
         "pixel_mascot_available": {
           "mascot_name": "Mr. Squeaks",
           "mascot_slug": "mr_squeaks",
@@ -6125,7 +6232,8 @@
           "title_zh": "Brats 唱跳舞台與企劃召集橫幅",
           "description": "沿用 [data-oshi-slot='callout']，以混沌緋紅或王座酒紅左光條凸顯高難度舞蹈 MV、原創曲發布或 Promise 綜藝企劃。"
         }
-      ]
+      ],
+      "signature_emote": "🎲"
     },
     {
       "schema_version": "2.0",
@@ -6155,7 +6263,7 @@
         "motion_drive_id": null,
         "upgradeable": true,
         "crest_title_zh": "禁忌收藏家書籤（栞）與黃金之瞳紋章",
-        "placeholder_crest_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6.5 3.5h11v17l-5.5-3.6-5.5 3.6v-17Z\" fill=\"currentColor\" fill-opacity=\"0.16\"/><path d=\"M8.8 10.2c1.8-2 4.6-2 6.4 0-1.8 2-4.6 2-6.4 0Z\"/><circle cx=\"12\" cy=\"10.2\" r=\"1.1\" fill=\"currentColor\" stroke=\"none\"/></svg>",
+        "placeholder_crest_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6.5 3.5h11v17l-5.5-3.6-5.5 3.6v-17Z\" fill=\"currentColor\" fill-opacity=\"0.48\"/><path d=\"M8.8 10.2c1.8-2 4.6-2 6.4 0-1.8 2-4.6 2-6.4 0Z\"/><circle cx=\"12\" cy=\"10.2\" r=\"1.1\" fill=\"currentColor\" stroke=\"none\"/></svg>",
         "pixel_mascot_available": {
           "mascot_name": "Novelite",
           "mascot_slug": "novelite",
@@ -6254,7 +6362,8 @@
           "title_zh": "Novelites 讀書會與奇想雜談橫幅",
           "description": "沿用 [data-oshi-slot='callout']，以墨紫琥珀金或古羊皮紙棕左光條凸顯長篇故事型遊戲、奇聞科普雜談或 Advent 合唱企劃。"
         }
-      ]
+      ],
+      "signature_emote": "👁️‍🗨️"
     },
     {
       "schema_version": "2.0",
@@ -6284,7 +6393,7 @@
         "motion_drive_id": null,
         "upgradeable": true,
         "crest_title_zh": "感情結晶紫水晶皇冠與多面稜鏡紋章",
-        "placeholder_crest_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M8.5 4.5L10.3 6 12 3.5 13.7 6l1.8-1.5-.8 3H9.3l-.8-3Z\" fill=\"currentColor\" fill-opacity=\"0.22\"/><path d=\"M6 10.5l3.2-3h5.6l3.2 3L12 20.5 6 10.5Z\" fill=\"currentColor\" fill-opacity=\"0.16\"/><path d=\"M6 10.5h12M9.5 7.5L12 20.5l2.5-13\"/></svg>",
+        "placeholder_crest_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M8.5 4.5L10.3 6 12 3.5 13.7 6l1.8-1.5-.8 3H9.3l-.8-3Z\" fill=\"currentColor\" fill-opacity=\"0.54\"/><path d=\"M6 10.5l3.2-3h5.6l3.2 3L12 20.5 6 10.5Z\" fill=\"currentColor\" fill-opacity=\"0.48\"/><path d=\"M6 10.5h12M9.5 7.5L12 20.5l2.5-13\"/></svg>",
         "pixel_mascot_available": {
           "mascot_name": "Pebble",
           "mascot_slug": "pebble",
@@ -6383,7 +6492,8 @@
           "title_zh": "Pebbles 高難度討伐與歡樂迷因橫幅",
           "description": "沿用 [data-oshi-slot='callout']，以紫水晶紫或風暴洋紅左光條凸顯魂系／狩獵耐久挑戰、歌回或 Advent 聯動企劃。"
         }
-      ]
+      ],
+      "signature_emote": "🗿"
     },
     {
       "schema_version": "2.0",
@@ -6413,7 +6523,7 @@
         "motion_drive_id": null,
         "upgradeable": true,
         "crest_title_zh": "音之魔人音叉共鳴與渡鴉雙翼紋章",
-        "placeholder_crest_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M9 4.5v6a3 3 0 0 0 6 0v-6\"/><path d=\"M12 13.5v7\"/><path d=\"M8.5 7.5C5.2 6.8 3.5 8.8 3.5 11.5c2.2-.6 4-.2 5.5 1\" fill=\"currentColor\" fill-opacity=\"0.18\"/><path d=\"M15.5 7.5c3.3-.7 5 1.3 5 4-2.2-.6-4-.2-5.5 1\" fill=\"currentColor\" fill-opacity=\"0.18\"/></svg>",
+        "placeholder_crest_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M9 4.5v6a3 3 0 0 0 6 0v-6\"/><path d=\"M12 13.5v7\"/><path d=\"M8.5 7.5C5.2 6.8 3.5 8.8 3.5 11.5c2.2-.6 4-.2 5.5 1\" fill=\"currentColor\" fill-opacity=\"0.5\"/><path d=\"M15.5 7.5c3.3-.7 5 1.3 5 4-2.2-.6-4-.2-5.5 1\" fill=\"currentColor\" fill-opacity=\"0.5\"/></svg>",
         "pixel_mascot_available": {
           "mascot_name": "Jailbird",
           "mascot_slug": "jailbird",
@@ -6512,7 +6622,8 @@
           "title_zh": "Jailbirds 歌回與音樂劇企劃橫幅",
           "description": "沿用 [data-oshi-slot='callout']，以渡鴉寶藍或安可螢光洋紅左光條凸顯美聲歌回、合唱翻唱 MV 或溫馨家庭話題雜談。"
         }
-      ]
+      ],
+      "signature_emote": "🎼"
     },
     {
       "schema_version": "2.0",
@@ -6544,7 +6655,7 @@
         "motion_drive_id": null,
         "upgradeable": true,
         "crest_title_zh": "魔界雙子看門犬雙心肉球（BAU BAU Paw）紋章",
-        "placeholder_crest_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 19.5c-2.8 0-4.8-1.6-4.8-3.7 0-1.6 1.5-3.3 3.2-3.3.7 0 1.2.3 1.6.8.4-.5.9-.8 1.6-.8 1.7 0 3.2 1.7 3.2 3.3 0 2.1-2 3.7-4.8 3.7Z\" fill=\"currentColor\" fill-opacity=\"0.2\"/><ellipse cx=\"6.2\" cy=\"10.8\" rx=\"1.6\" ry=\"2.1\" transform=\"rotate(-18 6.2 10.8)\" fill=\"currentColor\" fill-opacity=\"0.22\"/><ellipse cx=\"9.8\" cy=\"7.6\" rx=\"1.6\" ry=\"2.2\" transform=\"rotate(-6 9.8 7.6)\" fill=\"currentColor\" fill-opacity=\"0.22\"/><ellipse cx=\"14.2\" cy=\"7.6\" rx=\"1.6\" ry=\"2.2\" transform=\"rotate(6 14.2 7.6)\" fill=\"currentColor\" fill-opacity=\"0.22\"/><ellipse cx=\"17.8\" cy=\"10.8\" rx=\"1.6\" ry=\"2.1\" transform=\"rotate(18 17.8 10.8)\" fill=\"currentColor\" fill-opacity=\"0.22\"/></svg>",
+        "placeholder_crest_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 19.5c-2.8 0-4.8-1.6-4.8-3.7 0-1.6 1.5-3.3 3.2-3.3.7 0 1.2.3 1.6.8.4-.5.9-.8 1.6-.8 1.7 0 3.2 1.7 3.2 3.3 0 2.1-2 3.7-4.8 3.7Z\" fill=\"currentColor\" fill-opacity=\"0.52\"/><ellipse cx=\"6.2\" cy=\"10.8\" rx=\"1.6\" ry=\"2.1\" transform=\"rotate(-18 6.2 10.8)\" fill=\"currentColor\" fill-opacity=\"0.54\"/><ellipse cx=\"9.8\" cy=\"7.6\" rx=\"1.6\" ry=\"2.2\" transform=\"rotate(-6 9.8 7.6)\" fill=\"currentColor\" fill-opacity=\"0.54\"/><ellipse cx=\"14.2\" cy=\"7.6\" rx=\"1.6\" ry=\"2.2\" transform=\"rotate(6 14.2 7.6)\" fill=\"currentColor\" fill-opacity=\"0.54\"/><ellipse cx=\"17.8\" cy=\"10.8\" rx=\"1.6\" ry=\"2.1\" transform=\"rotate(18 17.8 10.8)\" fill=\"currentColor\" fill-opacity=\"0.54\"/></svg>",
         "pixel_mascot_available": {
           "mascot_name": "Pero（ペロ）",
           "mascot_slug": "pero",
@@ -6671,7 +6782,8 @@
           "title_zh": "FUWAMOCO Morning 晨間報與雙子歌回橫幅",
           "description": "沿用 [data-oshi-slot='callout']，以水藍櫻粉雙色漸層凸顯 #FWMCMORNING 晨間新聞、雙子同步遊戲實況或復古動畫歌回。"
         }
-      ]
+      ],
+      "signature_emote": "🐾"
     },
     {
       "schema_version": "2.0",
@@ -6701,7 +6813,7 @@
         "motion_drive_id": null,
         "upgradeable": true,
         "crest_title_zh": "緋紅女王荊棘大劍（Thorn）與薔薇胸火紋章",
-        "placeholder_crest_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 2.5v19\"/><path d=\"M7.2 7.5h9.6\"/><path d=\"M12 10c2.6 0 4.5 1.8 4.5 4.2 0 2.6-2.1 4.3-4.5 5.3-2.4-1-4.5-2.7-4.5-5.3 0-2.4 1.9-4.2 4.5-4.2Z\" fill=\"currentColor\" fill-opacity=\"0.2\"/><circle cx=\"12\" cy=\"14.2\" r=\"1.4\" fill=\"currentColor\" stroke=\"none\"/></svg>",
+        "placeholder_crest_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 2.5v19\"/><path d=\"M7.2 7.5h9.6\"/><path d=\"M12 10c2.6 0 4.5 1.8 4.5 4.2 0 2.6-2.1 4.3-4.5 5.3-2.4-1-4.5-2.7-4.5-5.3 0-2.4 1.9-4.2 4.5-4.2Z\" fill=\"currentColor\" fill-opacity=\"0.52\"/><circle cx=\"12\" cy=\"14.2\" r=\"1.4\" fill=\"currentColor\" stroke=\"none\"/></svg>",
         "pixel_mascot_available": {
           "mascot_name": "Rosarian（ロザリアン）",
           "mascot_slug": "rosarian",
@@ -6800,7 +6912,8 @@
           "title_zh": "Rosarians 皇家歌回與 Justice 任務橫幅",
           "description": "沿用 [data-oshi-slot='callout']，以薔薇緋紅或勃艮第酒紅左光條凸顯不留檔／留檔歌回、多聲線模仿或 Justice 四人聯動。"
         }
-      ]
+      ],
+      "signature_emote": "💄"
     },
     {
       "schema_version": "2.0",
@@ -6830,7 +6943,7 @@
         "motion_drive_id": null,
         "upgradeable": true,
         "crest_title_zh": "自由追跡者重裝鐵拳（Gauntlet）與閃耀星紋章",
-        "placeholder_crest_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6.5 9.5A2.5 2.5 0 0 1 9 7h6.5A2.5 2.5 0 0 1 18 9.5v5a4.5 4.5 0 0 1-4.5 4.5h-3A4.5 4.5 0 0 1 6 14.5v-5Z\" fill=\"currentColor\" fill-opacity=\"0.18\"/><path d=\"M9.2 7v3.8M12.2 7v3.8M15.2 7v3.8M6.5 11.2h11\"/><path d=\"M19 3.5l.7 1.6 1.6.7-1.6.7-.7 1.6-.7-1.6-1.6-.7 1.6-.7Z\" fill=\"currentColor\" stroke=\"none\"/></svg>",
+        "placeholder_crest_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6.5 9.5A2.5 2.5 0 0 1 9 7h6.5A2.5 2.5 0 0 1 18 9.5v5a4.5 4.5 0 0 1-4.5 4.5h-3A4.5 4.5 0 0 1 6 14.5v-5Z\" fill=\"currentColor\" fill-opacity=\"0.5\"/><path d=\"M9.2 7v3.8M12.2 7v3.8M15.2 7v3.8M6.5 11.2h11\"/><path d=\"M19 3.5l.7 1.6 1.6.7-1.6.7-.7 1.6-.7-1.6-1.6-.7 1.6-.7Z\" fill=\"currentColor\" stroke=\"none\"/></svg>",
         "pixel_mascot_available": {
           "mascot_name": "Grem（グレム）",
           "mascot_slug": "grem",
@@ -6929,7 +7042,8 @@
           "title_zh": "grems 鞋盒集會與即興 RP 劇場橫幅",
           "description": "沿用 [data-oshi-slot='callout']，以小惡魔亮橘或騎士珍珠藍左光條凸顯爆笑多人聯動、TRPG／RP 劇情名場面或突發歌回。"
         }
-      ]
+      ],
+      "signature_emote": "👧"
     },
     {
       "schema_version": "2.0",
@@ -6959,7 +7073,7 @@
         "motion_drive_id": null,
         "upgradeable": true,
         "crest_title_zh": "古代自動人偶雙環發條鑰匙（Wind-Up Key）紋章",
-        "placeholder_crest_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"8.2\" cy=\"7.5\" r=\"3.2\" fill=\"currentColor\" fill-opacity=\"0.18\"/><circle cx=\"15.8\" cy=\"7.5\" r=\"3.2\" fill=\"currentColor\" fill-opacity=\"0.18\"/><path d=\"M12 7.5v13\"/><path d=\"M12 16.5h3.5M12 19.5h2.5\"/></svg>",
+        "placeholder_crest_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"8.2\" cy=\"7.5\" r=\"3.2\" fill=\"currentColor\" fill-opacity=\"0.5\"/><circle cx=\"15.8\" cy=\"7.5\" r=\"3.2\" fill=\"currentColor\" fill-opacity=\"0.5\"/><path d=\"M12 7.5v13\"/><path d=\"M12 16.5h3.5M12 19.5h2.5\"/></svg>",
         "pixel_mascot_available": {
           "mascot_name": "Otomo",
           "mascot_slug": "otomo",
@@ -7058,7 +7172,8 @@
           "title_zh": "Otomos 綠茶音樂沙龍與手作企劃橫幅",
           "description": "沿用 [data-oshi-slot='callout']，以常春翡翠綠或小提琴木棕左光條凸顯小提琴現場演奏、自製遊戲／模型改造企劃或率真吐嘈雜談。"
         }
-      ]
+      ],
+      "signature_emote": "🍵"
     },
     {
       "schema_version": "2.0",
@@ -7088,7 +7203,7 @@
         "motion_drive_id": null,
         "upgradeable": true,
         "crest_title_zh": "神眼畫家粉豹輪廓與觀測神眼畫筆（God-Eye Artist）紋章",
-        "placeholder_crest_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5.5 10.5L7 5.5l3.5 2.3h3L17 5.5l1.5 5a7.5 7.5 0 0 1-6.5 9.5 7.5 7.5 0 0 1-6.5-9.5Z\" fill=\"currentColor\" fill-opacity=\"0.16\"/><path d=\"M8.5 13c1.1-1.6 2.3-2.4 3.5-2.4s2.4.8 3.5 2.4c-1.1 1.6-2.3 2.4-3.5 2.4s-2.4-.8-3.5-2.4Z\"/><circle cx=\"12\" cy=\"13\" r=\"1.15\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M18.8 16.2l2.7 2.7\"/></svg>",
+        "placeholder_crest_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5.5 10.5L7 5.5l3.5 2.3h3L17 5.5l1.5 5a7.5 7.5 0 0 1-6.5 9.5 7.5 7.5 0 0 1-6.5-9.5Z\" fill=\"currentColor\" fill-opacity=\"0.48\"/><path d=\"M8.5 13c1.1-1.6 2.3-2.4 3.5-2.4s2.4.8 3.5 2.4c-1.1 1.6-2.3 2.4-3.5 2.4s-2.4-.8-3.5-2.4Z\"/><circle cx=\"12\" cy=\"13\" r=\"1.15\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M18.8 16.2l2.7 2.7\"/></svg>",
         "pixel_mascot_available": {
           "mascot_name": "Chattino",
           "mascot_slug": "chattino",
@@ -7187,7 +7302,8 @@
           "title_zh": "Chattini 繪圖工坊與披薩美食探店橫幅",
           "description": "沿用 [data-oshi-slot='callout']，以粉豹玫瑰粉或窯烤赤陶紅左光條凸顯專業繪圖直播、新衣裝設計發表或正統義式美食雜談。"
         }
-      ]
+      ],
+      "signature_emote": "🐱"
     },
     {
       "schema_version": "2.0",
@@ -7217,7 +7333,7 @@
         "motion_drive_id": null,
         "upgradeable": true,
         "crest_title_zh": "漸強音階鋼琴鍵與閃耀雙八分音符（Crescendo Piano）紋章",
-        "placeholder_crest_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"3.5\" y=\"13.5\" width=\"17\" height=\"6.5\" rx=\"1.5\" fill=\"currentColor\" fill-opacity=\"0.16\"/><path d=\"M8 13.5v4M12 13.5v4M16 13.5v4\"/><path d=\"M11 10.5V4.5l6-1.2v5.7\"/><circle cx=\"9.6\" cy=\"10.5\" r=\"1.4\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"15.6\" cy=\"9\" r=\"1.4\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M5.5 5l.6 1.3 1.3.6-1.3.6-.6 1.3-.6-1.3-1.3-.6 1.3-.6Z\" fill=\"currentColor\" stroke=\"none\"/></svg>",
+        "placeholder_crest_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"3.5\" y=\"13.5\" width=\"17\" height=\"6.5\" rx=\"1.5\" fill=\"currentColor\" fill-opacity=\"0.48\"/><path d=\"M8 13.5v4M12 13.5v4M16 13.5v4\"/><path d=\"M11 10.5V4.5l6-1.2v5.7\"/><circle cx=\"9.6\" cy=\"10.5\" r=\"1.4\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"15.6\" cy=\"9\" r=\"1.4\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M5.5 5l.6 1.3 1.3.6-1.3.6-.6 1.3-.6-1.3-1.3-.6 1.3-.6Z\" fill=\"currentColor\" stroke=\"none\"/></svg>",
         "pixel_mascot_available": {
           "mascot_name": "小雞吉祥物（音楽家の卵・ひよこ）",
           "mascot_slug": "kanade_chick",
@@ -7316,7 +7432,8 @@
           "title_zh": "音の勢高音域歌回舞台與直笛反差名場面橫幅",
           "description": "沿用 [data-oshi-slot='callout']，以奏陽金或舞台夜藍左光條凸顯高難度歌回、多語雜談（日／韓／英）或 ReGLOSS 唱跳企劃。"
         }
-      ]
+      ],
+      "signature_emote": "🎹"
     },
     {
       "schema_version": "2.0",
@@ -7346,7 +7463,7 @@
         "motion_drive_id": null,
         "upgradeable": true,
         "crest_title_zh": "一条コーポレーション摩天夜景與天才閃星（CEO Night Skyline）紋章",
-        "placeholder_crest_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 20V10.5l4-2v11.5M8 20V6l5-2.5V20M13 20v-8.5l4 1.5V20\" fill=\"currentColor\" fill-opacity=\"0.16\"/><path d=\"M2.5 20h19\"/><path d=\"M18.2 4.2l.7 1.6 1.6.7-1.6.7-.7 1.6-.7-1.6-1.6-.7 1.6-.7Z\" fill=\"currentColor\" stroke=\"none\"/></svg>",
+        "placeholder_crest_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 20V10.5l4-2v11.5M8 20V6l5-2.5V20M13 20v-8.5l4 1.5V20\" fill=\"currentColor\" fill-opacity=\"0.48\"/><path d=\"M2.5 20h19\"/><path d=\"M18.2 4.2l.7 1.6 1.6.7-1.6.7-.7 1.6-.7-1.6-1.6-.7 1.6-.7Z\" fill=\"currentColor\" stroke=\"none\"/></svg>",
         "pixel_mascot_available": {
           "mascot_name": "ウニ（Uni）",
           "mascot_slug": "uni",
@@ -7445,7 +7562,8 @@
           "title_zh": "秘書見習い社長朝會（#莉々華ミーティング）與限界飯企劃橫幅",
           "description": "沿用 [data-oshi-slot='callout']，以社長桃粉或居家暖桃左光條凸顯高溝通力雜談、英語海外連動或限界飯料理挑戰。"
         }
-      ]
+      ],
+      "signature_emote": "🌃"
     },
     {
       "schema_version": "2.0",
@@ -7475,7 +7593,7 @@
         "motion_drive_id": null,
         "upgradeable": true,
         "crest_title_zh": "儒烏風亭高座折扇與螺鈿貝母虹彩（Raden Folding Fan）紋章",
-        "placeholder_crest_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 19L3.5 10.5a12 12 0 0 1 17 0L12 19Z\" fill=\"currentColor\" fill-opacity=\"0.18\"/><path d=\"M12 19V7M12 19L7.5 8M12 19l4.5-11\"/><circle cx=\"12\" cy=\"19\" r=\"1.5\" fill=\"currentColor\" stroke=\"none\"/></svg>",
+        "placeholder_crest_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 19L3.5 10.5a12 12 0 0 1 17 0L12 19Z\" fill=\"currentColor\" fill-opacity=\"0.5\"/><path d=\"M12 19V7M12 19L7.5 8M12 19l4.5-11\"/><circle cx=\"12\" cy=\"19\" r=\"1.5\" fill=\"currentColor\" stroke=\"none\"/></svg>",
         "pixel_mascot_available": {
           "mascot_name": "でん同士",
           "mascot_slug": "dendoshi",
@@ -7574,7 +7692,8 @@
           "title_zh": "でん同士美術館特展解說與落語高座企劃橫幅",
           "description": "沿用 [data-oshi-slot='callout']，以螺鈿翡翠綠或美術館胭脂紅左光條凸顯博物館／美術館深度導覽、落語創作口演或洗腦短曲企劃。"
         }
-      ]
+      ],
+      "signature_emote": "🐚"
     },
     {
       "schema_version": "2.0",
@@ -7603,8 +7722,8 @@
         "motion_svg_file": null,
         "motion_drive_id": null,
         "upgradeable": true,
-        "crest_title_zh": "宇宙一番長閃電與ばんぺん動感徽章（Bancho Thunder）紋章",
-        "placeholder_crest_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M13.5 2.5L5.5 13h5.5l-1 8.5L18.5 11H13l.5-8.5Z\" fill=\"currentColor\" fill-opacity=\"0.18\"/><circle cx=\"18.2\" cy=\"5.8\" r=\"1.4\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M4.5 18.5h4.5\"/></svg>",
+        "crest_title_zh": "轟番長ばんぺん企鵝與雷光徽章",
+        "placeholder_crest_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path fill-rule=\"evenodd\" d=\"M11.2 4.4c3.5 0 5.8 2.5 6.1 6.4l2.2 3.2-2.2.5c-.5 3.4-2.5 5.7-6.1 5.7s-5.6-2.3-6.1-5.7l-2.2-.5 2.2-3.2c.3-3.9 2.6-6.4 6.1-6.4Zm-2 4.8a1 1 0 1 0 0 2 1 1 0 0 0 0-2Zm4 0a1 1 0 1 0 0 2 1 1 0 0 0 0-2Zm-2 2.3l-1.6 1.2 1.6 1.1 1.6-1.1-1.6-1.2Z\" fill=\"currentColor\" fill-opacity=\"0.9\" stroke=\"none\"/><path d=\"M20.2 2.6l-2.5 3.7h2l-.8 3.3 2.9-3.9h-2l.4-3.1Z\" fill=\"currentColor\" stroke=\"none\"/></svg>",
         "pixel_mascot_available": {
           "mascot_name": "ばんぺん",
           "mascot_slug": "banpen",
@@ -7703,7 +7822,8 @@
           "title_zh": "真っす組道場公告與 3D 舞蹈練習橫幅",
           "description": "沿用 [data-oshi-slot='callout']，以番長靛紫或舞室薄荷青左光條凸顯高燃舞蹈 Shorts、體能運動企劃或率真雜談直播。"
         }
-      ]
+      ],
+      "signature_emote": "🐧"
     },
     {
       "schema_version": "2.0",
@@ -7733,7 +7853,7 @@
         "motion_drive_id": null,
         "upgradeable": true,
         "crest_title_zh": "FLOW GLOW 領導者王冠麥克風（Crown Mic）紋章",
-        "placeholder_crest_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M7.5 6.5l2.2-2.5 2.3 2 2.3-2 2.2 2.5v2h-9v-2Z\" fill=\"currentColor\" fill-opacity=\"0.22\"/><rect x=\"9\" y=\"9\" width=\"6\" height=\"7\" rx=\"3\" fill=\"currentColor\" fill-opacity=\"0.16\"/><path d=\"M6.5 13.5a5.5 5.5 0 0 0 11 0M12 19v2.5M9.5 21.5h5\"/></svg>",
+        "placeholder_crest_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M7.5 6.5l2.2-2.5 2.3 2 2.3-2 2.2 2.5v2h-9v-2Z\" fill=\"currentColor\" fill-opacity=\"0.54\"/><rect x=\"9\" y=\"9\" width=\"6\" height=\"7\" rx=\"3\" fill=\"currentColor\" fill-opacity=\"0.48\"/><path d=\"M6.5 13.5a5.5 5.5 0 0 0 11 0M12 19v2.5M9.5 21.5h5\"/></svg>",
         "pixel_mascot_available": {
           "mascot_name": "連合さん",
           "mascot_slug": "rengousan",
@@ -7832,7 +7952,8 @@
           "title_zh": "響咲連合現場演出（#リオNOW）與歌回通知橫幅",
           "description": "沿用 [data-oshi-slot='callout']，以緋紅洋紅或薰衣草紫左光條凸顯 FLOW GLOW 唱跳排練、超強實力歌回或熱血遊戲挑戰。"
         }
-      ]
+      ],
+      "signature_emote": "🎤"
     },
     {
       "schema_version": "2.0",
@@ -7862,7 +7983,7 @@
         "motion_drive_id": null,
         "upgradeable": true,
         "crest_title_zh": "笑虎笑顏虎紋徽章（Tiger Smile Crest）紋章",
-        "placeholder_crest_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5.5 7.5 4 3.5l4.2 1.8A8.2 8.2 0 0 1 12 4.5c1.4 0 2.7.3 3.8.8L20 3.5l-1.5 4a7.5 7.5 0 1 1-13 0Z\" fill=\"currentColor\" fill-opacity=\"0.18\"/><path d=\"M8.5 13.8a4.2 4.2 0 0 0 7 0\"/><path d=\"M9.5 7.5v2M14.5 7.5v2M12 6.8v2.2\"/></svg>",
+        "placeholder_crest_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5.5 7.5 4 3.5l4.2 1.8A8.2 8.2 0 0 1 12 4.5c1.4 0 2.7.3 3.8.8L20 3.5l-1.5 4a7.5 7.5 0 1 1-13 0Z\" fill=\"currentColor\" fill-opacity=\"0.5\"/><path d=\"M8.5 13.8a4.2 4.2 0 0 0 7 0\"/><path d=\"M9.5 7.5v2M14.5 7.5v2M12 6.8v2.2\"/></svg>",
         "pixel_mascot_available": {
           "mascot_name": "ちび虎マスコット（ニコ担虎頭套）",
           "mascot_slug": "nikotan_tiger",
@@ -7961,7 +8082,8 @@
           "title_zh": "ニコ担笑顏集合（#ニコたん配信中）與企劃預告橫幅",
           "description": "沿用 [data-oshi-slot='callout']，以虎紋橘或舞台祖母綠左光條凸顯爆笑綜藝企劃、FLOW GLOW 連動與雜談直播。"
         }
-      ]
+      ],
+      "signature_emote": "☺️"
     },
     {
       "schema_version": "2.0",
@@ -7991,7 +8113,7 @@
         "motion_drive_id": null,
         "upgradeable": true,
         "crest_title_zh": "氣泡對話與SNS閃耀徽章（Soda Buzz Crest）紋章",
-        "placeholder_crest_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5 6.5A3.5 3.5 0 0 1 8.5 3h7A3.5 3.5 0 0 1 19 6.5v6a3.5 3.5 0 0 1-3.5 3.5H11l-4.5 3.5V16A3.5 3.5 0 0 1 5 12.5v-6Z\" fill=\"currentColor\" fill-opacity=\"0.18\"/><path d=\"M12 6.8l.9 2 2 .9-2 .9-.9 2-.9-2-2-.9 2-.9.9-2Z\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"15.8\" cy=\"12.6\" r=\"1.1\" fill=\"currentColor\" stroke=\"none\"/></svg>",
+        "placeholder_crest_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5 6.5A3.5 3.5 0 0 1 8.5 3h7A3.5 3.5 0 0 1 19 6.5v6a3.5 3.5 0 0 1-3.5 3.5H11l-4.5 3.5V16A3.5 3.5 0 0 1 5 12.5v-6Z\" fill=\"currentColor\" fill-opacity=\"0.5\"/><path d=\"M12 6.8l.9 2 2 .9-2 .9-.9 2-.9-2-2-.9 2-.9.9-2Z\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"15.8\" cy=\"12.6\" r=\"1.1\" fill=\"currentColor\" stroke=\"none\"/></svg>",
         "pixel_mascot_available": {
           "mascot_name": "れきおー",
           "mascot_slug": "rekio",
@@ -8090,7 +8212,8 @@
           "title_zh": "すうりす宣傳擴散（#すう成長中）與充電通知橫幅",
           "description": "沿用 [data-oshi-slot='callout']，以汽水天藍或莓果靛藍左光條凸顯 FLOW GLOW 宣傳特報、成長記錄與可愛雜談直播。"
         }
-      ]
+      ],
+      "signature_emote": "💬"
     },
     {
       "schema_version": "2.0",
@@ -8120,7 +8243,7 @@
         "motion_drive_id": null,
         "upgradeable": true,
         "crest_title_zh": "300馬力ターンテーブル＆ステアリング徽章（Turbo DJ Crest）紋章",
-        "placeholder_crest_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"13\" r=\"7.2\" fill=\"currentColor\" fill-opacity=\"0.16\"/><circle cx=\"12\" cy=\"13\" r=\"2.2\"/><path d=\"M12 10.8V7.6M13.8 11.7l3.2-2.4M7.2 13h2.6\"/><path d=\"M4.5 9.8A8.2 8.2 0 0 1 19.5 9.8\"/></svg>",
+        "placeholder_crest_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"13\" r=\"7.2\" fill=\"currentColor\" fill-opacity=\"0.48\"/><circle cx=\"12\" cy=\"13\" r=\"2.2\"/><path d=\"M12 10.8V7.6M13.8 11.7l3.2-2.4M7.2 13h2.6\"/><path d=\"M4.5 9.8A8.2 8.2 0 0 1 19.5 9.8\"/></svg>",
         "pixel_mascot_available": {
           "mascot_name": "ふぐ太郎",
           "mascot_slug": "fugutarou",
@@ -8219,7 +8342,8 @@
           "title_zh": "ちはニック維修站公告與 DJ／兜風歌回橫幅",
           "description": "沿用 [data-oshi-slot='callout']，以競速青綠或夜幕靛藍左光條凸顯無剎車歌回、DJ 混音企劃或競速遊戲實況。"
         }
-      ]
+      ],
+      "signature_emote": "🎧"
     },
     {
       "schema_version": "2.0",
@@ -8249,7 +8373,7 @@
         "motion_drive_id": null,
         "upgradeable": true,
         "crest_title_zh": "美の求道者コンパクト＆キラ星徽章（Vivid Glam Crest）紋章",
-        "placeholder_crest_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 3.2 19.5 12 12 20.8 4.5 12 12 3.2Z\" fill=\"currentColor\" fill-opacity=\"0.16\"/><path d=\"M12 7.5l1.3 3.2 3.2 1.3-3.2 1.3L12 16.5l-1.3-3.2L7.5 12l3.2-1.3L12 7.5Z\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"18.2\" cy=\"5.8\" r=\"1.2\" fill=\"currentColor\" stroke=\"none\"/></svg>",
+        "placeholder_crest_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 3.2 19.5 12 12 20.8 4.5 12 12 3.2Z\" fill=\"currentColor\" fill-opacity=\"0.48\"/><path d=\"M12 7.5l1.3 3.2 3.2 1.3-3.2 1.3L12 16.5l-1.3-3.2L7.5 12l3.2-1.3L12 7.5Z\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"18.2\" cy=\"5.8\" r=\"1.2\" fill=\"currentColor\" stroke=\"none\"/></svg>",
         "pixel_mascot_available": {
           "mascot_name": "vivid 貓耳愛心吉祥物（代表モチーフ）",
           "mascot_slug": "vivid_motif",
@@ -8348,7 +8472,8 @@
           "title_zh": "vivid 美妝特報（#ヴィヴィライブ）與變身企劃橫幅",
           "description": "沿用 [data-oshi-slot='callout']，以高光魅粉或珍珠薰衣草左光條凸顯美妝分享、直率關西腔雜談與 FLOW GLOW 舞台演出。"
         }
-      ]
+      ],
+      "signature_emote": "💅"
     },
     {
       "schema_version": "2.0",
@@ -8378,7 +8503,7 @@
         "motion_drive_id": null,
         "upgradeable": true,
         "crest_title_zh": "火消しサラマンダー水滴與火種徽章（Hikeshi Hydro-Flame Crest）紋章",
-        "placeholder_crest_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 2.8C16.2 7.8 18.5 11.2 18.5 14.5a6.5 6.5 0 1 1-13 0c0-3.3 2.3-6.7 6.5-11.7Z\" fill=\"currentColor\" fill-opacity=\"0.16\"/><path d=\"M12 10.2c1.6 1.9 2.4 3.2 2.4 4.5a2.4 2.4 0 1 1-4.8 0c0-1.3.8-2.6 2.4-4.5Z\" fill=\"currentColor\" fill-opacity=\"0.32\"/><path d=\"M9.5 19.5h5\"/></svg>",
+        "placeholder_crest_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 2.8C16.2 7.8 18.5 11.2 18.5 14.5a6.5 6.5 0 1 1-13 0c0-3.3 2.3-6.7 6.5-11.7Z\" fill=\"currentColor\" fill-opacity=\"0.48\"/><path d=\"M12 10.2c1.6 1.9 2.4 3.2 2.4 4.5a2.4 2.4 0 1 1-4.8 0c0-1.3.8-2.6 2.4-4.5Z\" fill=\"currentColor\" fill-opacity=\"0.64\"/><path d=\"M9.5 19.5h5\"/></svg>",
         "pixel_mascot_available": {
           "mascot_name": "火消しサラマンダー（めら組モチーフ）",
           "mascot_slug": "achichi_mela_salamander",
@@ -8477,7 +8602,8 @@
           "title_zh": "めら組出動特報（#めら組出動中）與防災巡邏橫幅",
           "description": "沿用 [data-oshi-slot='callout']，以水柱天藍或火消し朱紅左光條凸顯熱鬧連動、人間觀察深掘り與元氣雜談直播。"
         }
-      ]
+      ],
+      "signature_emote": "🔥"
     },
     {
       "schema_version": "2.0",
@@ -8507,7 +8633,7 @@
         "motion_drive_id": null,
         "upgradeable": true,
         "crest_title_zh": "パラボラ電波與ビッグバン軌道徽章（Cosmic Dish Crest）紋章",
-        "placeholder_crest_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5.5 9.5a8.5 8.5 0 0 0 9 9L5.5 9.5Z\" fill=\"currentColor\" fill-opacity=\"0.18\"/><path d=\"M9.8 14.2 14.5 9.5M7 20.5h7M10.5 17.5v3\"/><path d=\"M13.5 6.2a4.5 4.5 0 0 1 4.3 4.3M15.8 3.5a7.5 7.5 0 0 1 4.7 4.7\"/><circle cx=\"15\" cy=\"9\" r=\"1.2\" fill=\"currentColor\" stroke=\"none\"/></svg>",
+        "placeholder_crest_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5.5 9.5a8.5 8.5 0 0 0 9 9L5.5 9.5Z\" fill=\"currentColor\" fill-opacity=\"0.5\"/><path d=\"M9.8 14.2 14.5 9.5M7 20.5h7M10.5 17.5v3\"/><path d=\"M13.5 6.2a4.5 4.5 0 0 1 4.3 4.3M15.8 3.5a7.5 7.5 0 0 1 4.7 4.7\"/><circle cx=\"15\" cy=\"9\" r=\"1.2\" fill=\"currentColor\" stroke=\"none\"/></svg>",
         "pixel_mascot_available": {
           "mascot_name": "胸口太空小機體（SopiCrew モチーフ）",
           "mascot_slug": "sopia_pod",
@@ -8606,7 +8732,8 @@
           "title_zh": "SopiCrew 航行日誌（#SopiLive）與科學特報橫幅",
           "description": "沿用 [data-oshi-slot='callout']，以宇宙藍紫或深空天文青左光條凸顯科學科普企劃、宇宙探索雜談與 ASOBI★MAWARI-TAI! 團體連動。"
         }
-      ]
+      ],
+      "signature_emote": "🪐"
     },
     {
       "schema_version": "2.0",
@@ -8636,7 +8763,7 @@
         "motion_drive_id": null,
         "upgradeable": true,
         "crest_title_zh": "ヤギの郵便屋・封蠟エンベロープ徽章（Postal Wax Seal Crest）紋章",
-        "placeholder_crest_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"3.2\" y=\"6.2\" width=\"17.6\" height=\"12.6\" rx=\"2.4\" fill=\"currentColor\" fill-opacity=\"0.16\"/><path d=\"M4 7.5 12 13l8-5.5\"/><circle cx=\"12\" cy=\"13.2\" r=\"2.2\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M9 4.5c.8-1 2-.8 2.4.2M15 4.5c-.8-1-2-.8-2.4.2\"/></svg>",
+        "placeholder_crest_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"3.2\" y=\"6.2\" width=\"17.6\" height=\"12.6\" rx=\"2.4\" fill=\"currentColor\" fill-opacity=\"0.48\"/><path d=\"M4 7.5 12 13l8-5.5\"/><circle cx=\"12\" cy=\"13.2\" r=\"2.2\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M9 4.5c.8-1 2-.8 2.4.2M15 4.5c-.8-1-2-.8-2.4.2\"/></svg>",
         "pixel_mascot_available": {
           "mascot_name": "ポス（Posu）",
           "mascot_slug": "posu",
@@ -8735,7 +8862,8 @@
           "title_zh": "配達員收件通知（#つづり配達中）與溫柔雜談橫幅",
           "description": "沿用 [data-oshi-slot='callout']，以郵筒緋紅或暗夜深藍左光條凸顯溫柔 ASMR、治癒雜談與高戰鬥力動作遊戲實況。"
         }
-      ]
+      ],
+      "signature_emote": "📮"
     },
     {
       "schema_version": "2.0",
@@ -8764,8 +8892,8 @@
         "motion_svg_file": null,
         "motion_drive_id": null,
         "upgradeable": true,
-        "crest_title_zh": "情熱ヒーローポリス・メガホン聲波徽章（Hero Megaphone Crest）紋章",
-        "placeholder_crest_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4.5 10.5h3.2l7.8-4v11l-7.8-4H4.5a1.5 1.5 0 0 1 0-3Z\" fill=\"currentColor\" fill-opacity=\"0.18\"/><path d=\"M7.5 13.5 9 19h2.2l-1-5.5\"/><path d=\"M18 9.2a3.6 3.6 0 0 1 0 5.6M20 7.2a6.4 6.4 0 0 1 0 9.6\"/></svg>",
+        "crest_title_zh": "熱血英雄警察警燈與星章徽章",
+        "placeholder_crest_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path fill-rule=\"evenodd\" d=\"M7.2 10.6C7.2 7.4 9.2 5.6 12 5.6s4.8 1.8 4.8 5v6.2H7.2v-6.2Zm4.8-.2l.9 2 2 .9-2 .9-.9 2-.9-2-2-.9 2-.9.9-2Z\" fill=\"currentColor\" fill-opacity=\"0.88\" stroke=\"none\"/><rect x=\"5.4\" y=\"17.2\" width=\"13.2\" height=\"2.8\" rx=\"1.2\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M12 2.2v1.8M5.4 4.8l1.4 1.3M18.6 4.8l-1.4 1.3\" stroke-width=\"1.85\"/></svg>",
         "pixel_mascot_available": {
           "mascot_name": "パトメガホン／百灯一課モチーフ",
           "mascot_slug": "kyoko_megaphone",
@@ -8864,7 +8992,8 @@
           "title_zh": "百灯一課緊急通報（#キョーコ見回り中）與熱血企劃橫幅",
           "description": "沿用 [data-oshi-slot='callout']，以熾熱英雄橘或巡邏警藍左光條凸顯熱血實況、爆笑綜藝與 ASOBI★MAWARI-TAI! 全員連動。"
         }
-      ]
+      ],
+      "signature_emote": "📣"
     }
   ]
 }

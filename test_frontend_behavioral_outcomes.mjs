@@ -115,7 +115,7 @@ async function runBehavioralAudit() {
   const homeHtml = read("site/index.html");
   const learnHtml = read("site/learn/index.html");
   assert.ok(homeHtml.includes('href="/textbook/"') && learnHtml.includes('href="/textbook/"'), "[DEF-P1-03] /textbook/ must be reachable from both / and /learn/");
-  for (const mobileTarget of ['href="/oshi/"', 'href="/robocosan/"', 'href="/collab"', 'href="/watchalong"', 'href="/custom-view"']) {
+  for (const mobileTarget of ['href="/oshi/"', 'href="/robocosan/"', 'href="/collab"', 'href="/watchalong"']) {
     assert.ok(homeHtml.includes(mobileTarget), `[DEF-P1-02] Homepage must expose mobile-accessible entry ${mobileTarget}`);
   }
   const learnCss = read("site/assets/learn.css");

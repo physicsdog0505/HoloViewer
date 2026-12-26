@@ -47,6 +47,30 @@
   display: block;
 }
 
+.hv-user-mascot {
+  width: 24px !important;
+  height: 24px !important;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  transform: translateY(-0.5px);
+}
+
+.hv-user-mascot img,
+.hv-user-mascot svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: contain;
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+}
+
+:root[data-oshi]:not([data-oshi="none"]) .hv-user-btn.has-oshi {
+  border-color: var(--oshi-primary);
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--surface, #ffffff) 72%, transparent), 0 0 10px color-mix(in srgb, var(--oshi-primary) 35%, transparent);
+}
+
 .hv-user-icon-svg {
   width: 19px;
   height: 19px;
