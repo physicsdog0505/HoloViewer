@@ -357,8 +357,7 @@ TALENT_CONFIGS: dict[str, dict[str, Any]] = {
         "youtube_url": "https://www.youtube.com/@usadapekora",
         "links": [
             {"id": "youtube", "label": "Pekora Ch. 兎田ぺこら", "sub": "YouTube · @usadapekora", "avatar": "/assets/talent/pekora/avatar-yt.jpg", "url": "https://www.youtube.com/@usadapekora"},
-            {"id": "twitter", "label": "兎田ぺこら👯‍♀️", "sub": "X 主帳 · @usadapekora", "avatar": "/assets/talent/pekora/avatar-x-main.jpg", "url": "https://x.com/usadapekora"},
-            {"id": "twitter_sub", "label": "ぺこらサブ", "sub": "X 小帳 · @uraakapeko", "avatar": "/assets/talent/pekora/avatar-x-sub.jpg", "url": "https://x.com/uraakapeko"},
+            {"id": "twitter", "label": "兎田ぺこら👯‍♀️", "sub": "X · @usadapekora", "avatar": "/assets/talent/pekora/avatar-x-main.jpg", "url": "https://x.com/usadapekora"},
         ],
         "avatar_url": "/assets/talent/pekora/avatar-yt.jpg",
         "unit_presets": [
