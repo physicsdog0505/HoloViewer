@@ -94,7 +94,17 @@
 
   async function setPrimaryOshi(channelId) {
     const next = CHANNEL_ID_RE.test(String(channelId || "")) ? String(channelId) : null;
+    const prev = userState.primaryOshi;
     userState.primaryOshi = next;
+    if (!next && prev && userState.authenticated && CHANNEL_ID_RE.test(String(prev))) {
+      // Clear cloud primary flag so other devices also reset to the default theme
+      fetch("/api/user/favorites", {
+        method: "POST",
+        credentials: "same-origin",
+        headers: { "content-type": "application/json" },
+        body: JSON.stringify({ target_type: "channel", target_id: prev, is_primary: false }),
+      }).catch(() => {});
+    }
     try {
       if (next) global.localStorage.setItem(PRIMARY_OSHI_KEY, next);
       else global.localStorage.removeItem(PRIMARY_OSHI_KEY);
@@ -482,6 +492,7 @@
     writeMeCache(true);
     document.documentElement.classList.toggle("hv-authenticated", Boolean(userState.authenticated));
     applyPrimaryOshiTheme();
+    syncOshiEngineWithAccount();
     renderTopbarSlot();
     syncHomeFavoriteCards();
     syncBookmarkButtons();
@@ -863,6 +874,27 @@
     }
   }
 
+  // Cross-device sync: logged-in accounts store the primary oshi in D1 (favorites.is_primary).
+  // - Cloud has a primary -> apply it to the local Oshi theme engine on this device.
+  // - Cloud has none but this device picked one -> upload it to the account.
+  function syncOshiEngineWithAccount() {
+    const engine = global.HoloOshiEngine;
+    if (!userState.authenticated || !engine || typeof engine.getRegistry !== "function" || !engine.getRegistry()) return;
+    const local = engine.loadState();
+    const cloudCid = userState.primaryOshi;
+    if (cloudCid && CHANNEL_ID_RE.test(String(cloudCid))) {
+      const m = engine.getMemberByChannel(cloudCid);
+      if (m && local.primaryOshi !== m.member_key) {
+        engine.saveState({ primaryOshi: m.member_key, selectedOshis: [m.member_key], mode: "single" });
+      }
+      return;
+    }
+    if (local.primaryOshi && local.primaryOshi !== "none") {
+      const m = engine.getMember(local.primaryOshi);
+      if (m && m.channel_id) setPrimaryOshi(m.channel_id);
+    }
+  }
+
   function makeEl(tag, cls, text) {
     const el = document.createElement(tag);
     if (cls) el.className = cls;
@@ -1130,6 +1162,7 @@
         .init({ registryUrl: "/assets/oshi/oshi-registry-all-68.json" })
         .then(() => {
           global.HoloOshiEngine.highlightCardsByChannel(document);
+          syncOshiEngineWithAccount();
           renderTopbarSlot();
           const homeRoot = document.getElementById("home") || document.getElementById("history");
           if (homeRoot && typeof MutationObserver !== "undefined") {
@@ -1182,6 +1215,7 @@
           renderTopbarSlot();
         });
       }
+      syncOshiEngineWithAccount();
       return;
     }
     refreshUser();

@@ -82,13 +82,13 @@
       if (m) {
         statusEl.appendChild(engine.createIconElement(st.primaryOshi, { size: 26, usePixelAsset: true }));
         statusEl.appendChild(
-          el("span", "", `目前主推：${m.signature_emote || ""} #${m.no} ${m.name_jp}（${m.name_zh || ""}）`)
+          el("span", "", `主推：${m.signature_emote || ""} ${m.name_jp}`)
         );
       } else {
         statusEl.appendChild(el("span", "", `目前主推：${st.primaryOshi}`));
       }
     } else {
-      statusEl.appendChild(el("span", "", "目前為預設主題（點下方任意成員即可即時切換全站應援主題）"));
+      statusEl.appendChild(el("span", "", "尚未設定主推"));
     }
 
     if (themeBtn) {

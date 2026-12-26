@@ -953,8 +953,15 @@ html.dark .me-danger-btn {
     gap: 4px;
     padding: 5px;
     flex-wrap: nowrap;
+    overflow-x: auto;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+  }
+  .me-page-tabs::-webkit-scrollbar {
+    display: none;
   }
   .me-page-tab {
+    flex-shrink: 0;
     padding: 7px 9px;
     font-size: 13px;
     white-space: nowrap;
