@@ -19,7 +19,7 @@
   "track_count": 10,
   "playable_track_count": 10,
   "talk_chapter_count": 3,
-  "clip_count": 1,
+  "clip_count": 2,
   "tracks": [
     {
       "track_index": 1,
@@ -215,6 +215,19 @@
       "channel_name": "Tora Clips",
       "published_at": null,
       "duration_seconds": 32,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "srgrI8PA0nA",
+      "title": "Iofi and Sopia got a \"Little Drama\" during their DATE IRL in Japan",
+      "channel_name": "Ninja Zombie ch",
+      "published_at": null,
+      "duration_seconds": 132,
       "source_start_seconds": null,
       "attach_type": "stream",
       "track_index": null,

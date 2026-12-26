@@ -11,7 +11,7 @@
   "category": "3d_live",
   "type_bucket": "3d_live",
   "verification_status": "verified_setlist",
-  "setlist_source": "comment_verified",
+  "setlist_source": "comment",
   "participants": [
     "hololive ホロライブ - VTuber Group",
     "さくらみこ",
@@ -21,351 +21,59 @@
     "ロボ子さん"
   ],
   "stream_summary_zh_tw": "hololive 0 期生五人（ときのそら、ロボ子さん、星街すいせい、さくらみこ、AZKi）舉辦 3D 聖誕演唱會《Merry Go Home》，首唱原創曲〈Merry Go Home〉（12/25 24:00 JST 數位發行），並發表 0 期生周邊、そら 2027/12/17–18 橫濱 Arena、ロボ子さん 2027 年 3 月專輯、すいせい新年周邊與 2027 巡演、みこ鳴門鯛焼本舗第 5 彈（2027/02/19）與 K-Arena 演出（2027/01/09–10）。",
-  "track_count": 18,
-  "playable_track_count": 18,
-  "talk_chapter_count": 3,
-  "clip_count": 5,
+  "track_count": 2,
+  "playable_track_count": 2,
+  "talk_chapter_count": 0,
+  "clip_count": 10,
   "tracks": [
     {
       "track_index": 1,
-      "song_id": "song_1463625ff8",
-      "start_seconds": 338,
-      "end_seconds": 428,
-      "end_confidence": "verified",
+      "song_id": "song_9e6f083c5b",
+      "start_seconds": 1001,
+      "end_seconds": 1241,
+      "end_confidence": "estimated",
       "auto_skip_eligible": true,
-      "title_raw": "好き、泣いちゃいそうだ",
-      "title_canonical": "好き、泣いちゃいそうだ",
-      "original_artist": "ときのそら",
+      "title_raw": "《MCパート》",
+      "title_canonical": "《MCパート》",
+      "original_artist": null,
       "singers": [
-        "ときのそら"
+        "hololive ホロライブ - VTuber Group"
       ],
       "version_note": null,
       "clips": []
     },
     {
       "track_index": 2,
-      "song_id": "song_48f74dd1d1",
-      "start_seconds": 430,
-      "end_seconds": 493,
-      "end_confidence": "verified",
-      "auto_skip_eligible": true,
-      "title_raw": "Pong de Ding",
-      "title_canonical": "Pong de Ding",
-      "original_artist": "ロボ子さん",
-      "singers": [
-        "ロボ子さん"
-      ],
-      "version_note": null,
-      "clips": []
-    },
-    {
-      "track_index": 3,
-      "song_id": "song_98f1806a29",
-      "start_seconds": 495,
-      "end_seconds": 569,
-      "end_confidence": "verified",
-      "auto_skip_eligible": true,
-      "title_raw": "ビビデバ",
-      "title_canonical": "ビビデバ",
-      "original_artist": "星街すいせい",
-      "singers": [
-        "星街すいせい"
-      ],
-      "version_note": null,
-      "clips": []
-    },
-    {
-      "track_index": 4,
-      "song_id": "song_722008436b",
-      "start_seconds": 571,
-      "end_seconds": 642,
-      "end_confidence": "verified",
-      "auto_skip_eligible": true,
-      "title_raw": "シンデレラ・ストーリー",
-      "title_canonical": "シンデレラ・ストーリー",
-      "original_artist": "さくらみこ",
-      "singers": [
-        "さくらみこ"
-      ],
-      "version_note": null,
-      "clips": []
-    },
-    {
-      "track_index": 5,
-      "song_id": "song_1226f2a08c",
-      "start_seconds": 644,
-      "end_seconds": 723,
-      "end_confidence": "verified",
-      "auto_skip_eligible": true,
-      "title_raw": "オキドキ",
-      "title_canonical": "オキドキ",
-      "original_artist": "AZKi",
-      "singers": [
-        "AZKi"
-      ],
-      "version_note": null,
-      "clips": []
-    },
-    {
-      "track_index": 6,
-      "song_id": "song_1aa47a8f60",
-      "start_seconds": 725,
-      "end_seconds": 995,
-      "end_confidence": "verified",
-      "auto_skip_eligible": true,
-      "title_raw": "Our Bright Parade",
-      "title_canonical": "Our Bright Parade",
-      "original_artist": "hololive IDOL PROJECT",
-      "singers": [
-        "ときのそら",
-        "ロボ子さん",
-        "AZKi",
-        "さくらみこ",
-        "星街すいせい"
-      ],
-      "version_note": null,
-      "clips": []
-    },
-    {
-      "track_index": 7,
-      "song_id": "song_05c5bf9ad8",
-      "start_seconds": 1114,
-      "end_seconds": 1390,
-      "end_confidence": "verified",
-      "auto_skip_eligible": true,
-      "title_raw": "初めての恋が終わるとき",
-      "title_canonical": "初めての恋が終わるとき",
-      "original_artist": "supercell",
-      "singers": [
-        "ときのそら",
-        "ロボ子さん",
-        "AZKi"
-      ],
-      "version_note": null,
-      "clips": []
-    },
-    {
-      "track_index": 8,
-      "song_id": "song_b937df805f",
-      "start_seconds": 1470,
-      "end_seconds": 1720,
-      "end_confidence": "verified",
-      "auto_skip_eligible": true,
-      "title_raw": "サンドリヨン 10th Anniversary",
-      "title_canonical": "サンドリヨン 10th Anniversary",
-      "original_artist": "Dios/シグナルP",
-      "singers": [
-        "さくらみこ",
-        "星街すいせい"
-      ],
-      "version_note": null,
-      "clips": []
-    },
-    {
-      "track_index": 9,
-      "song_id": "song_520261c389",
-      "start_seconds": 1757,
-      "end_seconds": 2010,
-      "end_confidence": "verified",
-      "auto_skip_eligible": true,
-      "title_raw": "白い雪のプリンセスは",
-      "title_canonical": "白い雪のプリンセスは",
-      "original_artist": "のぼる↑",
-      "singers": [
-        "ときのそら",
-        "ロボ子さん",
-        "AZKi",
-        "さくらみこ",
-        "星街すいせい"
-      ],
-      "version_note": null,
-      "clips": []
-    },
-    {
-      "track_index": 10,
-      "song_id": "song_37aaa935f1",
-      "start_seconds": 2033,
-      "end_seconds": 2295,
-      "end_confidence": "verified",
-      "auto_skip_eligible": true,
-      "title_raw": "月のワルツ",
-      "title_canonical": "月のワルツ",
-      "original_artist": "諫山実生",
-      "singers": [
-        "ロボ子さん",
-        "さくらみこ"
-      ],
-      "version_note": null,
-      "clips": []
-    },
-    {
-      "track_index": 11,
-      "song_id": "song_9ffdeb475d",
-      "start_seconds": 2327,
-      "end_seconds": 2620,
-      "end_confidence": "verified",
-      "auto_skip_eligible": true,
-      "title_raw": "Subtitle",
-      "title_canonical": "Subtitle",
-      "original_artist": "Official髭男dism",
-      "singers": [
-        "ときのそら",
-        "星街すいせい",
-        "AZKi"
-      ],
-      "version_note": null,
-      "clips": []
-    },
-    {
-      "track_index": 12,
-      "song_id": "song_3c32b3bdd3",
-      "start_seconds": 2636,
-      "end_seconds": 2860,
-      "end_confidence": "verified",
-      "auto_skip_eligible": true,
-      "title_raw": "好きすぎて滅",
-      "title_canonical": "好きすぎて滅",
-      "original_artist": "M!LK",
-      "singers": [
-        "ときのそら",
-        "ロボ子さん",
-        "AZKi",
-        "さくらみこ",
-        "星街すいせい"
-      ],
-      "version_note": null,
-      "clips": []
-    },
-    {
-      "track_index": 13,
-      "song_id": "song_b50e9b16e8",
-      "start_seconds": 3202,
-      "end_seconds": 3273,
-      "end_confidence": "verified",
-      "auto_skip_eligible": true,
-      "title_raw": "現世アリス",
-      "title_canonical": "現世アリス",
-      "original_artist": "ロボ子さん",
-      "singers": [
-        "AZKi",
-        "ロボ子さん"
-      ],
-      "version_note": null,
-      "clips": []
-    },
-    {
-      "track_index": 14,
-      "song_id": "song_7d4d3f3a11",
-      "start_seconds": 3275,
-      "end_seconds": 3333,
-      "end_confidence": "verified",
-      "auto_skip_eligible": true,
-      "title_raw": "プリマドンナ",
-      "title_canonical": "プリマドンナ",
-      "original_artist": "星街すいせい",
-      "singers": [
-        "ロボ子さん",
-        "星街すいせい"
-      ],
-      "version_note": null,
-      "clips": []
-    },
-    {
-      "track_index": 15,
-      "song_id": "song_0af71e92b0",
-      "start_seconds": 3335,
-      "end_seconds": 3389,
-      "end_confidence": "verified",
-      "auto_skip_eligible": true,
-      "title_raw": "PON-DERFUL",
-      "title_canonical": "PON-DERFUL",
-      "original_artist": "さくらみこ",
-      "singers": [
-        "星街すいせい",
-        "さくらみこ"
-      ],
-      "version_note": null,
-      "clips": []
-    },
-    {
-      "track_index": 16,
-      "song_id": "song_0e6a13e9b6",
-      "start_seconds": 3391,
-      "end_seconds": 3488,
-      "end_confidence": "verified",
-      "auto_skip_eligible": true,
-      "title_raw": "Beyond",
-      "title_canonical": "Beyond",
-      "original_artist": "ときのそら",
-      "singers": [
-        "さくらみこ",
-        "ときのそら"
-      ],
-      "version_note": null,
-      "clips": []
-    },
-    {
-      "track_index": 17,
-      "song_id": "song_4b9debc950",
-      "start_seconds": 3490,
-      "end_seconds": 3580,
-      "end_confidence": "verified",
-      "auto_skip_eligible": true,
-      "title_raw": "未来カンパネラ",
-      "title_canonical": "未来カンパネラ",
-      "original_artist": "AZKi",
-      "singers": [
-        "ときのそら",
-        "AZKi"
-      ],
-      "version_note": null,
-      "clips": []
-    },
-    {
-      "track_index": 18,
-      "song_id": "song_8a98262bee",
-      "start_seconds": 3583,
-      "end_seconds": 3835,
-      "end_confidence": "verified",
-      "auto_skip_eligible": true,
-      "title_raw": "Merry Go Home",
-      "title_canonical": "Merry Go Home",
-      "original_artist": "ホロライブ0期生",
-      "singers": [
-        "ときのそら",
-        "ロボ子さん",
-        "AZKi",
-        "さくらみこ",
-        "星街すいせい"
-      ],
-      "version_note": null,
-      "clips": []
-    }
-  ],
-  "talk_chapters": [
-    {
-      "talk_index": 1,
-      "start_seconds": 1001,
-      "end_seconds": 1113,
-      "title": "MCパート（聖夜の舞踏会）",
-      "summary": null
-    },
-    {
-      "talk_index": 2,
+      "song_id": "song_3b194c3579",
       "start_seconds": 2865,
-      "end_seconds": 3201,
-      "title": "MCパート2（スクショタイム・0期生新曲發表）",
-      "summary": null
-    },
-    {
-      "talk_index": 3,
-      "start_seconds": 3840,
-      "end_seconds": 4110,
-      "title": "告知パート（0期生グッズ・個人活動告知）",
-      "summary": null
+      "end_seconds": 3105,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "《MCパート2》",
+      "title_canonical": "《MCパート2》",
+      "original_artist": null,
+      "singers": [
+        "hololive ホロライブ - VTuber Group"
+      ],
+      "version_note": null,
+      "clips": []
     }
   ],
+  "talk_chapters": [],
   "clips": [
+    {
+      "clip_video_id": "554QZl9JrUc",
+      "title": "跟著彗醬跑結果跑錯退場方向PON的35 #vtuber #hololive中文翻譯",
+      "channel_name": "Hololive台灣應援烤肉屋",
+      "published_at": null,
+      "duration_seconds": 13,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
     {
       "clip_video_id": "BZb4Mgbyxsg",
       "title": "0期生live上飆出超高音的星街 #vtuber #hololive中文翻譯",
@@ -411,6 +119,19 @@
       "channel_name": "Fir3k0",
       "published_at": null,
       "duration_seconds": 215,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "l4YN3iPUTtM",
+      "title": "MiComet Mix Up Directions In Gen 0 Live (Sora, Roboco, Suisei, Miko, AZKi / Hololive) [Eng Subs]",
+      "channel_name": "Yura",
+      "published_at": null,
+      "duration_seconds": 307,
       "source_start_seconds": null,
       "attach_type": "stream",
       "track_index": null,
