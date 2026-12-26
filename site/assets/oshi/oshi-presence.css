@@ -257,9 +257,27 @@
 /* --------------------------------------------------------------------------
    4. Topbar, Buttons, Progress Bars & Cards (Clean, No Header Stripe)
    -------------------------------------------------------------------------- */
-:root[data-oshi]:not([data-oshi="none"]) .client-topbar {
+:root[data-oshi]:not([data-oshi="none"]) .client-topbar,
+:root[data-oshi]:not([data-oshi="none"]) .viewer-topbar,
+:root[data-oshi]:not([data-oshi="none"]) .watchalong-topbar {
   background: color-mix(in srgb, var(--oshi-primary) 7%, rgba(255, 253, 250, 0.94));
   border-bottom-color: color-mix(in srgb, var(--oshi-primary) 24%, var(--line, #e6e1da));
+}
+
+:root[data-oshi]:not([data-oshi="none"]) .viewer-live-rail {
+  border-right-color: color-mix(in srgb, var(--oshi-primary) 24%, var(--line, #e6e1da));
+  background: color-mix(in srgb, var(--oshi-primary) 5%, var(--surface, #fffdfa));
+}
+
+:root[data-oshi]:not([data-oshi="none"]) .viewer-topbar .layout-segment button[aria-pressed="true"],
+:root[data-oshi]:not([data-oshi="none"]) .watchalong-topbar .layout-segment button[aria-pressed="true"],
+:root[data-oshi]:not([data-oshi="none"]) .watchalong-topbar .subtitle-mode-controls button[aria-pressed="true"],
+:root[data-oshi]:not([data-oshi="none"]) .viewer-topbar .mode-switch input:checked + .mode-switch-track,
+:root[data-oshi]:not([data-oshi="none"]) .viewer-topbar .control-toggle input:checked + .toggle-ui,
+:root[data-oshi]:not([data-oshi="none"]) .watchalong-topbar .control-toggle input:checked + .toggle-ui {
+  background: var(--oshi-primary) !important;
+  border-color: var(--oshi-primary) !important;
+  color: #ffffff !important;
 }
 
 :root[data-oshi]:not([data-oshi="none"]) .stream-filter-button.active,
@@ -297,8 +315,18 @@ html.dark[data-oshi]:not([data-oshi="none"]) .client-rail {
 }
 
 :root[data-theme="dark"][data-oshi]:not([data-oshi="none"]) .client-topbar,
-html.dark[data-oshi]:not([data-oshi="none"]) .client-topbar {
+html.dark[data-oshi]:not([data-oshi="none"]) .client-topbar,
+:root[data-theme="dark"][data-oshi]:not([data-oshi="none"]) .viewer-topbar,
+html.dark[data-oshi]:not([data-oshi="none"]) .viewer-topbar,
+:root[data-theme="dark"][data-oshi]:not([data-oshi="none"]) .watchalong-topbar,
+html.dark[data-oshi]:not([data-oshi="none"]) .watchalong-topbar {
   background: color-mix(in srgb, var(--oshi-primary) 11%, rgba(20, 23, 31, 0.94));
+}
+
+:root[data-theme="dark"][data-oshi]:not([data-oshi="none"]) .viewer-live-rail,
+html.dark[data-oshi]:not([data-oshi="none"]) .viewer-live-rail {
+  background: color-mix(in srgb, var(--oshi-primary) 8%, #14171f);
+  border-right-color: color-mix(in srgb, var(--oshi-primary) 26%, rgba(255, 255, 255, 0.08));
 }
 
 /* --------------------------------------------------------------------------
