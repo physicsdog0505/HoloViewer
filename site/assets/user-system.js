@@ -1104,6 +1104,12 @@
     if (!userState.loaded) return;
 
     const unreadCount = userState.authenticated ? getUnreadSubtitleNotifs().length : 0;
+    const tzRoot = document.getElementById("talentZoneRoot");
+    const pageMascotSrc = tzRoot && tzRoot.dataset ? tzRoot.dataset.oshiMascot : "";
+    const pageOshiAccent = tzRoot && tzRoot.dataset ? tzRoot.dataset.oshiAccent : "";
+    if (pageOshiAccent) {
+      document.documentElement.style.setProperty("--hv-oshi-accent", pageOshiAccent);
+    }
     const oshiEngine = global.HoloOshiEngine;
     const oshiKey = oshiEngine && typeof oshiEngine.loadState === "function" ? oshiEngine.loadState().primaryOshi : "none";
     const oshiKitMember =
@@ -1111,7 +1117,7 @@
         ? oshiEngine.getMember(oshiKey)
         : null;
     const oshiProf = userState.primaryOshi && oshiProfilesCache ? oshiProfilesCache.get(userState.primaryOshi) : null;
-    const hasAnyOshi = Boolean(oshiKitMember || oshiProf);
+    const hasAnyOshi = Boolean(pageMascotSrc || oshiKitMember || oshiProf);
     const link = makeEl("a", hasAnyOshi ? "hv-user-btn has-oshi" : "hv-user-btn");
     link.href = unreadCount > 0 ? "/me/?tab=saved" : "/me/";
     const oshiName = oshiKitMember ? (oshiKitMember.name_zh || oshiKitMember.name_jp) : (oshiProf ? oshiProf.name : "");
@@ -1123,7 +1129,14 @@
     link.setAttribute("aria-label", label);
     link.title = label;
 
-    if (oshiKitMember && typeof oshiEngine.createIconElement === "function") {
+    if (pageMascotSrc) {
+      const img = makeEl("img", "hv-user-mascot");
+      img.src = pageMascotSrc;
+      img.alt = "";
+      img.width = 24;
+      img.height = 24;
+      link.appendChild(img);
+    } else if (oshiKitMember && typeof oshiEngine.createIconElement === "function") {
       const mascotEl = oshiEngine.createIconElement(oshiKey, { size: 24, usePixelAsset: true });
       mascotEl.classList.add("hv-user-mascot");
       link.appendChild(mascotEl);
