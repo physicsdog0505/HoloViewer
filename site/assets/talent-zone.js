@@ -1317,7 +1317,7 @@
     const PEKO_MAMA_RE = /(マミー|ペコマミー|兔媽|佩可媽|媽媽|母親)/i;
     const PEKO_WATCHALONG_RE = /(同時視聴|同時視聽|watchalong)/i;
     const PEKO_COOK_IRL_RE = /(料理|食堂|下廚|烘焙|實拍|実写|鋼普拉|ガンプラ|組裝|開箱|抽卡|一番賞|クッキング)/i;
-    const PEKO_KEIBA_RE = /(競馬|賽馬|有馬記念|有馬紀念|ダービー|日本德比|菊花賞|天皇賞|宝塚記念)/i;
+    const PEKO_KEIBA_RE = /(競馬|賽馬|有馬記念|有馬紀念|ジャパンカップ|日本盃|ダービー|日本德比|菊花賞|天皇賞|宝塚記念|寶塚紀念|皐月賞|オークス)/i;
     const PEKO_TOTSU_RE = /(凸待|逆凸)/i;
     const PEKO_MAJOR_RE = /(24時間|24小時|二十四小時|週年|周年|生日|生誕|百萬|兩百萬|演唱會|3D\s*LIVE|新衣裝|新衣装|初配信|重大告知|重大發表)/i;
 
@@ -1359,7 +1359,10 @@
         .join("")}</div>`;
       filtered = state.zatsudanTag === "all" ? base : base.filter((v) => (v.sub_tags || []).includes(state.zatsudanTag));
     } else if (state.programSub === "event") {
-      const base = vods.filter((v) => v.category === "event" || v.is_milestone);
+      const rawBase = vods.filter((v) => v.category === "event" || v.is_milestone);
+      const base = isPekora
+        ? rawBase.filter((v) => !matchVodText(v, PEKO_WATCHALONG_RE) || matchVodText(v, PEKO_KEIBA_RE))
+        : rawBase;
       if (isPekora) {
         const buckets = [
           { id: "all", label: "全部企劃", list: base },

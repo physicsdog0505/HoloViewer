@@ -1021,6 +1021,7 @@ def build_talent_index(
             }
         else:
             meta = classify_vod(title, desc, bool(tracks))
+            meta["collabs"] = [c for c in meta.get("collabs", []) if c != talent_key]
 
         vod_entry: dict[str, Any] = {
             "id": vid,
