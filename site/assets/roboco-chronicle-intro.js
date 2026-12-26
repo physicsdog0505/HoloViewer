@@ -1311,6 +1311,11 @@
     activeClipBeatId: "",
     prewarmBeatId: "",
     ytVoiceShowing: false,
+    lastStopVoiceAt: 0,
+    clipTriggeredAt: 0,
+    clipRetryCount: 0,
+    lastWatchdogAt: 0,
+    tipHideTimer: null,
     finalePrewarmed: false,
     blackoutSnapped: false,
     originSlammed: false,
@@ -1591,7 +1596,10 @@
                 els.liveBox.classList.add("active");
               }
             } else if (ev.data === 0 && state.activeClipBeatId) {
-              stopVoiceClip();
+              // Ignore stale ENDED events emitted by the previous clip right after loadVideoById() switches videos!
+              if (performance.now() - state.clipTriggeredAt > 1800) {
+                stopVoiceClip();
+              }
             }
           },
           onError: () => stopVoiceClip()
@@ -1832,7 +1840,7 @@
     const inA = Math.min(smoothstep(clipElapsed / CLIP_FADE_IN_SEC), smoothstep(wallElapsed / 0.95));
     const outA = smoothstep(clamp(clipRem / fadeOutSec, 0, 1));
     const curtainAudioScale = curBeat.id === "b15" ? clamp(1 - state.outroBlackAlpha * 0.92, 0, 1) : 1;
-    const targetA = (state.muted || IS_MOBILE_SINGLE_AUDIO ? 0 : (inA * outA)) * curtainAudioScale;
+    const targetA = (shouldMuteVoiceClip() ? 0 : (inA * outA)) * curtainAudioScale;
     state.clipAudioEnv += (targetA - state.clipAudioEnv) * (1 - Math.exp(-safeDt / 0.075));
 
     const voiceVol = Math.round(clamp(state.clipAudioEnv * 92, 0, 95));
@@ -1861,6 +1869,8 @@
     state.activeClipBeatId = "";
     state.prewarmBeatId = "";
     state.ytVoiceShowing = false;
+    state.lastStopVoiceAt = performance.now();
+    state.clipRetryCount = 0;
     state.clipAudioEnv = 0;
     state.clipVisEnv = 0;
     state.clipPlayStartedAt = 0;
@@ -1883,6 +1893,8 @@
 
   function prewarmUpcomingVoiceClip() {
     if (state.phase !== "flowing" || state.hold || state.drag || state.activeClipBeatId) return;
+    // Wait 380ms after stopVoiceClip() pauseVideo() so YouTube's iframe finishes pausing before loading the next clip!
+    if (performance.now() - state.lastStopVoiceAt < 380) return;
     let candidate = null;
     for (let i = 0; i < BEATS.length; i++) {
       const b = BEATS[i];
@@ -1898,6 +1910,7 @@
     if (!ytVoiceReady || !ytVoicePlayer || !ytVoicePlayer.loadVideoById) return;
 
     state.prewarmBeatId = candidate.id;
+    state.clipTriggeredAt = performance.now();
     state.ytVoiceShowing = false;
     state.clipAudioEnv = 0;
     state.clipVisEnv = 0;
@@ -1940,24 +1953,74 @@
     }
   }
 
+  function shouldMuteVoiceClip() {
+    if (state.muted) return true;
+    if (!IS_MOBILE_SINGLE_AUDIO) return false;
+    // On mobile, mute voice clips ONLY when BGM is actually playing so LINE WebView users aren't left in total silence if BGM was blocked!
+    try {
+      if (ytBgmReady && ytBgmPlayer && ytBgmPlayer.getPlayerState && ytBgmPlayer.getPlayerState() === 1) {
+        return true;
+      }
+    } catch {}
+    return false;
+  }
+
   function triggerVoiceClipForBeat(beat) {
     if (!beat.clip) {
       stopVoiceClip();
       return;
     }
-    if (state.activeClipBeatId === beat.id) return;
+    if (state.activeClipBeatId === beat.id) {
+      // Self-healing watchdog: if clip is active but hasn't become visible yet, poll state & kick/retry if YouTube stalled!
+      if (!state.ytVoiceShowing && ytVoiceReady && ytVoicePlayer && ytVoicePlayer.getPlayerState) {
+        const nowMs = performance.now();
+        if (nowMs - state.lastWatchdogAt >= 280) {
+          state.lastWatchdogAt = nowMs;
+          try {
+            const pSt = ytVoicePlayer.getPlayerState();
+            const waitedMs = nowMs - state.clipTriggeredAt;
+            if (pSt === 1) {
+              state.ytVoiceShowing = true;
+              state.clipPlayStartedAt = nowMs;
+              els.liveBox.classList.remove("prewarming");
+              els.liveBox.classList.add("active");
+            } else if ((pSt === 2 || pSt === 5 || pSt === -1) && waitedMs > 420 && waitedMs <= 1650) {
+              if (shouldMuteVoiceClip()) ytVoicePlayer.mute();
+              else ytVoicePlayer.unMute();
+              ytVoicePlayer.playVideo();
+            } else if (pSt !== 1 && waitedMs > 1650 && state.clipRetryCount < 2 && ytVoicePlayer.loadVideoById) {
+              state.clipRetryCount++;
+              state.clipTriggeredAt = nowMs;
+              const offset = Math.max(0, state.t - beat.tLock);
+              const startAt = Math.min(beat.clip.end - 1.2, beat.clip.start + offset);
+              if (shouldMuteVoiceClip()) ytVoicePlayer.mute();
+              else ytVoicePlayer.unMute();
+              ytVoicePlayer.setVolume(0);
+              ytVoicePlayer.loadVideoById({
+                videoId: beat.clip.vid,
+                startSeconds: startAt,
+                endSeconds: beat.clip.end + 1.5
+              });
+            }
+          } catch {}
+        }
+      }
+      return;
+    }
 
     // Seamless promotion from background pre-play (zero reload, zero YouTube pause/play icon flash!)
     if (state.prewarmBeatId === beat.id && ytVoiceReady && ytVoicePlayer && ytVoicePlayer.getPlayerState) {
       state.prewarmBeatId = "";
       state.activeClipBeatId = beat.id;
+      state.clipTriggeredAt = performance.now();
+      state.clipRetryCount = 0;
       state.clipAudioEnv = 0;
       state.clipVisEnv = 0;
       state.lastSentVoiceVol = -1;
       els.liveBadge.textContent = ui("liveVoicePrefix") + beat.lockDate;
       els.liveBox.classList.remove("prewarming");
       try {
-        if (state.muted || IS_MOBILE_SINGLE_AUDIO) ytVoicePlayer.mute();
+        if (shouldMuteVoiceClip()) ytVoicePlayer.mute();
         else ytVoicePlayer.unMute();
         const pSt = ytVoicePlayer.getPlayerState();
         if (pSt === 1) {
@@ -1972,7 +2035,7 @@
           return;
         }
         if (pSt === 3) {
-          // Still finishing buffer from prewarm; let onStateChange promote to active as soon as ev.data === 1
+          // Still finishing buffer from prewarm; watchdog + onStateChange will promote cleanly
           return;
         }
       } catch {}
@@ -1981,6 +2044,8 @@
     ensureYouTubeApi();
     state.prewarmBeatId = "";
     state.activeClipBeatId = beat.id;
+    state.clipTriggeredAt = performance.now();
+    state.clipRetryCount = 0;
     state.ytVoiceShowing = false;
     state.clipAudioEnv = 0;
     state.clipVisEnv = 0;
@@ -1990,7 +2055,7 @@
     els.liveBox.style.opacity = "0";
     els.liveBadge.textContent = ui("liveVoicePrefix") + beat.lockDate;
     if (ytVoiceReady && ytVoicePlayer && ytVoicePlayer.loadVideoById) {
-      if (state.muted || IS_MOBILE_SINGLE_AUDIO) ytVoicePlayer.mute();
+      if (shouldMuteVoiceClip()) ytVoicePlayer.mute();
       else ytVoicePlayer.unMute();
       const offset = Math.max(0, state.t - beat.tLock);
       const startAt = Math.min(beat.clip.end - 1.2, beat.clip.start + offset);
@@ -2093,10 +2158,15 @@
         els.tip.textContent = beatText(b).pin;
         els.tip.style.left = clamp(pct, 14, 86) + "%";
         els.tip.classList.add("show");
+        if (IS_MOBILE_SINGLE_AUDIO) {
+          clearTimeout(state.tipHideTimer);
+          state.tipHideTimer = setTimeout(() => els.tip.classList.remove("show"), 1400);
+        }
       });
       pin.addEventListener("mouseleave", () => els.tip.classList.remove("show"));
       pin.addEventListener("click", (ev) => {
         ev.stopPropagation();
+        els.tip.classList.remove("show");
         ensureAudio();
         warpToTime(b.id === "b1" ? (OPENING_SYNC.lockAt + 0.03) : b.tStart + 0.02);
       });
