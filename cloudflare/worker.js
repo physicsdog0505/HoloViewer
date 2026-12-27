@@ -37,6 +37,7 @@ const VIEWER_VIDEO_ID_RE = /^[A-Za-z0-9_-]{11}$/;
 const PUBLIC_API_BASE = "https://holoviewer-public-api.singlebagel.workers.dev";
 const YOUTUBE_STATIC_BASE = "https://holoviewer-youtube-static-assets.singlebagel.workers.dev";
 const VOD_SUBTITLE_BASE = "https://holoviewer-vod-subtitles-static-assets.singlebagel.workers.dev";
+const DAILY_DIGEST_BASE = "https://holoviewer-daily-digest-static-assets.singlebagel.workers.dev";
 const SEARCH_ENGINE_BOT_RE = /\b(googlebot|bingbot|slurp|baiduspider|yandexbot|duckduckbot|sogou|applebot(?!-extended))\b/i;
 const AI_AGENT_UA_RE = /\b(chatgpt-user|oai-searchbot|gptbot|claude-user|claudebot|claude-web|anthropic-ai|perplexity-user|perplexitybot|google-extended|gemini-deep-research|mistralai-user|deepseek|meta-externalagent|meta-externalfetcher|cohere-ai|youbot|duckassistbot|diffbot|firecrawl|jina|tavily|exa)\b/i;
 
@@ -203,6 +204,154 @@ function matchesAllTokenGroups(haystack, tokenGroups) {
   const hay = normQueryText(haystack);
   if (!hay) return false;
   return tokenGroups.every((aliases) => aliases.some((a) => hay.includes(a)));
+}
+
+function stepMonthStr(ym, deltaMonths) {
+  const m = String(ym || "").match(/^(\d{4})-(\d{2})$/);
+  if (!m) return null;
+  const dt = new Date(Date.UTC(Number(m[1]), Number(m[2]) - 1 + deltaMonths, 1));
+  const y = dt.getUTCFullYear();
+  const mo = String(dt.getUTCMonth() + 1).padStart(2, "0");
+  return `${y}-${mo}`;
+}
+
+async function handleAiFindCollab(request, url, env, ctx) {
+  const origin = "https://holodocchi.com";
+  const rawMember = String(url.searchParams.get("member") || "").trim().slice(0, MAX_AI_QUERY_LEN);
+  const rawQ = String(url.searchParams.get("q") || "").trim().slice(0, MAX_AI_QUERY_LEN);
+  const rawMonth = String(url.searchParams.get("month") || "").trim();
+  const rawDay = String(url.searchParams.get("day") || "").trim();
+  const dayFilter = /^\d{4}-\d{2}-\d{2}$/.test(rawDay) ? rawDay : "";
+  const monthParam = /^\d{4}-\d{2}$/.test(rawMonth) ? rawMonth : dayFilter ? dayFilter.slice(0, 7) : "";
+  const limit = Math.max(1, Math.min(40, Number(url.searchParams.get("limit")) || 15));
+
+  const nowTpe = new Date(Date.now() + 8 * 3600 * 1000);
+  const currentYm = `${nowTpe.getUTCFullYear()}-${String(nowTpe.getUTCMonth() + 1).padStart(2, "0")}`;
+  const monthsToScan = monthParam
+    ? [monthParam]
+    : [currentYm, stepMonthStr(currentYm, -1), stepMonthStr(currentYm, -2)].filter(Boolean);
+
+  const normKey = `${url.origin}/ai/v1/find-collab.json?m=${encodeURIComponent(normQueryText(rawMember))}&q=${encodeURIComponent(normQueryText(rawQ))}&mo=${monthParam}&d=${dayFilter}&l=${limit}`;
+
+  return withEdgeCache(request, url, ctx, 300, 600, async () => {
+    const [resolvedMember, tokenGroups, monthPayloads] = await Promise.all([
+      rawMember ? resolveMemberChannel(rawMember, url, env) : Promise.resolve(null),
+      rawQ ? expandQueryTokens(rawQ, url, env) : Promise.resolve([]),
+      Promise.all(
+        monthsToScan.map(async (ym) => ({
+          ym,
+          data: await fetchUpstreamJson(`${DAILY_DIGEST_BASE}/data/daily-digest/months/${ym}.json`, 4500).catch(() => null),
+        }))
+      ),
+    ]);
+
+    const memberTokens = resolvedMember
+      ? [resolvedMember.canonical_name, ...(resolvedMember.aliases || [])].map(normQueryText).filter(Boolean)
+      : rawMember
+        ? [normQueryText(rawMember)].filter(Boolean)
+        : [];
+
+    const scannedMonths = [];
+    const results = [];
+
+    for (const { ym, data } of monthPayloads) {
+      if (!data || !data.days || typeof data.days !== "object") continue;
+      scannedMonths.push(ym);
+      const dayKeys = Object.keys(data.days).sort().reverse();
+      for (const dayKey of dayKeys) {
+        if (dayFilter && dayKey !== dayFilter) continue;
+        const dayObj = data.days[dayKey];
+        if (!dayObj || !Array.isArray(dayObj.stories)) continue;
+
+        const streamById = new Map();
+        for (const s of Array.isArray(dayObj.streams) ? dayObj.streams : []) {
+          if (s && s.video_id) streamById.set(s.video_id, s);
+        }
+
+        for (const st of dayObj.stories) {
+          const vids = Array.isArray(st?.video_ids)
+            ? [...new Set(st.video_ids.map((x) => String(x || "").trim()).filter((x) => /^[A-Za-z0-9_-]{11}$/.test(x)))]
+            : [];
+          if (vids.length < 2) continue;
+
+          const members = Array.isArray(st.member_names) ? st.member_names.map((x) => String(x || "").trim()).filter(Boolean) : [];
+          const streamsMeta = vids.map((vid) => {
+            const s = streamById.get(vid);
+            return {
+              video_id: vid,
+              channel_name: s?.channel_name || "",
+              channel_id: s?.channel_id || "",
+              title: s?.title || "",
+            };
+          });
+
+          if (memberTokens.length > 0) {
+            const memberHay = normQueryText(
+              [...members, ...streamsMeta.map((s) => s.channel_name), ...streamsMeta.map((s) => s.title)].join(" ")
+            );
+            const chMatch = resolvedMember?.channel_id && streamsMeta.some((s) => s.channel_id === resolvedMember.channel_id);
+            const txtMatch = memberTokens.some((tok) => memberHay.includes(tok));
+            if (!chMatch && !txtMatch) continue;
+          }
+
+          if (tokenGroups.length > 0) {
+            const hay = [
+              st.title || "",
+              st.short_title || "",
+              st.public_summary || "",
+              st.editorial_summary || "",
+              ...members,
+              ...streamsMeta.map((s) => s.title),
+            ].join(" ");
+            if (!matchesAllTokenGroups(hay, tokenGroups)) continue;
+          }
+
+          const rawSummary = String(st.public_summary || st.editorial_summary || "").replace(/\*\*|[\r\n\t]+/g, " ").replace(/\s+/g, " ").trim();
+          results.push({
+            day: dayKey,
+            title: st.title || st.short_title || "",
+            short_title: st.short_title || "",
+            program_type: st.program_type || "collab",
+            member_names: members,
+            stream_count: vids.length,
+            video_ids: vids,
+            streams: streamsMeta.map(({ video_id, channel_name, title }) => ({ video_id, channel_name, title })),
+            summary: rawSummary.slice(0, 180),
+            viewer_url: `${origin}/viewer/?streams=${vids.join(",")}&day=${dayKey}`,
+          });
+          if (results.length >= limit) break;
+        }
+        if (results.length >= limit) break;
+      }
+      if (results.length >= limit) break;
+    }
+
+    const oldestScanned = monthsToScan[monthsToScan.length - 1];
+    const prevYm = oldestScanned ? stepMonthStr(oldestScanned, -1) : null;
+    const nextMonthUrl = prevYm
+      ? `${origin}/ai/v1/find-collab.json?${new URLSearchParams({
+          ...(rawMember ? { member: rawMember } : {}),
+          ...(rawQ ? { q: rawQ } : {}),
+          month: prevYm,
+          limit: String(limit),
+        }).toString()}`
+      : null;
+
+    return {
+      schema_version: 1,
+      status: results.length > 0 ? "ok" : "empty",
+      query: {
+        member: resolvedMember ? resolvedMember.canonical_name : rawMember || null,
+        q: rawQ || null,
+        month: monthParam || null,
+        day: dayFilter || null,
+      },
+      scanned_months: scannedMonths,
+      result_count: results.length,
+      results,
+      next_month_url: nextMonthUrl,
+    };
+  }, normKey);
 }
 
 async function handleAiFindVideo(request, url, env, ctx) {
@@ -1107,6 +1256,9 @@ export default {
       }
       if (url.pathname === "/ai/v1/find-video.json") {
         return handleAiFindVideo(request, url, env, ctx);
+      }
+      if (url.pathname === "/ai/v1/find-collab.json") {
+        return handleAiFindCollab(request, url, env, ctx);
       }
       if (url.pathname === "/ai/v1/find-song.json") {
         return handleAiFindSong(request, url, env, ctx);

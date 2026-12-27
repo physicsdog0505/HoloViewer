@@ -5160,7 +5160,17 @@ if(mixerController && window.createHoloViewerControls && window.crypto?.randomUU
    const action=String(cmd.action||'').trim().toLowerCase();
    const multi=watchMode==='multi'&&streams.length>1;
 
-   if(action==='set_main'){
+   if(action==='open_streams'){
+    const vids=Array.isArray(cmd.video_ids)?cmd.video_ids.filter(x=>/^[A-Za-z0-9_-]{11}$/.test(String(x||''))):[];
+    if(!vids.length)throw new Error('invalid_video_ids');
+    const qs=new URLSearchParams();
+    if(vids.length===1)qs.set('stream',vids[0]);
+    else qs.set('streams',vids.join(','));
+    if(cmd.day&&/^\d{4}-\d{2}-\d{2}$/.test(String(cmd.day)))qs.set('day',String(cmd.day));
+    const nextUrl=`/viewer/?${qs.toString()}`;
+    setTimeout(()=>{window.location.assign(nextUrl);},60);
+    return {navigating_to:nextUrl,video_ids:vids};
+   }else if(action==='set_main'){
     const idx=resolveTargetIndex(cmd);
     if(idx<0)throw new Error('target_not_found');
     const preserveAudio=cmd.follow_audio===false;
@@ -5314,6 +5324,11 @@ if(mixerController && window.createHoloViewerControls && window.crypto?.randomUU
   window.HoloViewerControl={
    getState:buildViewerSnapshot,
    execute:executeViewerCommand,
+   openStreams:(videoIds,day)=>executeViewerCommand({
+    action:'open_streams',
+    video_ids:Array.isArray(videoIds)?videoIds:[videoIds],
+    ...(day?{day}:{}),
+   }),
    setMain:(memberOrId,followAudio=true)=>executeViewerCommand(
     /^[A-Za-z0-9_-]{11}$/.test(String(memberOrId||''))
      ? {action:'set_main',video_id:memberOrId,follow_audio:followAudio}

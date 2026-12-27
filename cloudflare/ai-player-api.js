@@ -121,6 +121,7 @@ function validateAndNormalizeCommand(body) {
 }
 
 const ALLOWED_VIEWER_ACTIONS = new Set([
+  "open_streams",
   "set_main",
   "set_volume",
   "adjust_volume",
@@ -170,7 +171,25 @@ function validateAndNormalizeViewerCommand(body) {
   const cmd = { command_id: makeCommandId(), action, issued_at: Date.now() };
   const target = normalizeViewerTarget(body);
 
-  if (action === "set_main") {
+  if (action === "open_streams") {
+    const rawList = Array.isArray(body.video_ids)
+      ? body.video_ids
+      : body.video_id
+        ? [body.video_id]
+        : [];
+    const vids = [...new Set(rawList.map((x) => String(x || "").trim()).filter((x) => VIDEO_ID_RE.test(x)))].slice(0, 24);
+    if (vids.length === 0) {
+      return { error: "invalid_video_ids", hint: "請提供 1–24 支有效的 11 碼 YouTube video_ids（或單支 video_id）。" };
+    }
+    cmd.video_ids = vids;
+    const rawDay = String(body.day || "").trim();
+    if (/^\d{4}-\d{2}-\d{2}$/.test(rawDay)) cmd.day = rawDay;
+    const qs = new URLSearchParams();
+    if (vids.length === 1) qs.set("stream", vids[0]);
+    else qs.set("streams", vids.join(","));
+    if (cmd.day) qs.set("day", cmd.day);
+    cmd.viewer_url = `https://holodocchi.com/viewer/?${qs.toString()}`;
+  } else if (action === "set_main") {
     if (!hasViewerTarget(target)) return { error: "missing_target", hint: "請提供 member、video_id 或 index。" };
     Object.assign(cmd, target);
     cmd.follow_audio = body.follow_audio !== false;

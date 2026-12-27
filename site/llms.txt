@@ -9,6 +9,7 @@
 - [今日直播與連動速查表](https://holodocchi.com/ai/v1/today.json): 回傳今日正在直播（live）、即將開始（upcoming）、進行中連動（live_collabs）與稍後預定連動（upcoming_collabs）的精簡 JSON，含完整筆數統計（counts.total = live + upcoming + ended + unknown）與現成單窗／多視窗觀看網址，邊緣快取 2 分鐘。
 - [公開系統體檢與資料新鮮度摘要](https://holodocchi.com/ai/v1/status.json): 回傳今日直播與今日 PTT 專串狀態（統一採用 ok／delayed／empty／unavailable 四種狀態，PTT 附帶 activity 活躍度與最新推文時間 latest_push_at）、歷史直播涵蓋月份區間、中文字幕影片總數與歌回成員數，邊緣快取 3 分鐘。
 - [歷史影片輕量查詢（?member=&q=&year=）](https://holodocchi.com/ai/v1/find-video.json): 支援成員別名（如 大小姐、486、兔子）與複合關鍵字別名（如 96貓 APEX），回傳精簡歷史影片清單與直接帶入 PTT／中文字幕的 /viewer/ 觀看網址，0 D1 查詢、邊緣快取 10 分鐘。
+- [歷史多人連動整組查詢（?member=&q=&month=&day=）](https://holodocchi.com/ai/v1/find-collab.json): 直接搜尋 /collab 整理好的多人連動卡片（預設掃描近 3 個月，附 next_month_url 往前查），一次回傳該場連動全部成員的 video_ids 與整組多視角 /viewer/ 網址，0 D1 查詢、邊緣快取 10 分鐘。
 - [歌回與歌曲輕量查詢（?q=&member=）](https://holodocchi.com/ai/v1/find-song.json): 支援歌名、原唱與成員別名查詢，直接回傳可從開唱秒數自動跳雜談播放的 /m/{videoId}/{startSeconds} 連結，0 D1 查詢、邊緣快取 10 分鐘。
 
 ## AI 操作 API（代理可直接呼叫，取代多輪 UI 點擊）
@@ -55,6 +56,7 @@
 - **下達多視角／混音指令**：`POST https://holodocchi.com/ai/v1/viewer/command`
   - 目標支援 `member`（支援暱稱與多語別名，如 `486`、`蘿蔔子`、`35`、`miko`、`兔子`）、`video_id` 或 `index`（0-based）。
   - 支援 `action`：
+    - `open_streams`：直接把已開啟的 `/viewer/` 頁切換播放指定 1 支歷史直播或多支多人連動（`video_ids`: 1–24 支陣列或單支 `video_id`，選填 `day`: `YYYY-MM-DD`）。例：`{ "action": "open_streams", "video_ids": ["V21gyEuwdzQ", "fazvmuyUG10"], "day": "2026-12-26" }`
     - `set_main`：切主畫面（可選 `follow_audio: true/false` 預設 `true`、`pin: true/false` 預設 `true`）。例：`{ "action": "set_main", "member": "蘿蔔子", "follow_audio": true }`
     - `set_volume` / `adjust_volume`：設單台絕對音量（`volume`: 0–100）或相對增減（`delta`: 如 `-30`、`+20`）。例：`{ "action": "adjust_volume", "member": "486", "delta": -30 }`
     - `mix_audio`：**全開聲音並自訂各台大小聲混音**（`default_volume`: 其餘各台音量、`overrides`: 指定成員音量清單、`master_volume`: 選填總音量）。例：`{ "action": "mix_audio", "default_volume": 25, "overrides": [{ "member": "486", "volume": 100 }, { "member": "蘿蔔子", "volume": 80 }] }`
