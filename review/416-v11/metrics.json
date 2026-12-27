@@ -1,0 +1,58 @@
+[
+  {
+    "task": "live pair",
+    "fullCalls": 2,
+    "compactCalls": 1,
+    "fullBytes": 876,
+    "compactBytes": 279
+  },
+  {
+    "task": "task guide",
+    "fullCalls": 1,
+    "compactCalls": 1,
+    "fullBytes": 1305,
+    "compactBytes": 253
+  },
+  {
+    "task": "known volume",
+    "fullCalls": 2,
+    "compactCalls": 2,
+    "fullBytes": 2598,
+    "compactBytes": 592
+  },
+  {
+    "task": "next song",
+    "fullCalls": 2,
+    "compactCalls": 2,
+    "fullBytes": 1616,
+    "compactBytes": 551
+  },
+  {
+    "task": "3 songs read",
+    "fullCalls": 1,
+    "compactCalls": 1,
+    "fullBytes": 1109,
+    "compactBytes": 162
+  },
+  {
+    "task": "30 songs read",
+    "fullCalls": 1,
+    "compactCalls": 1,
+    "fullBytes": 8384,
+    "compactBytes": 163
+  },
+  {
+    "task": "100 songs read",
+    "fullCalls": 1,
+    "compactCalls": 1,
+    "fullBytes": 27391,
+    "compactBytes": 164
+  },
+  {
+    "task": "500 songs read",
+    "fullCalls": 1,
+    "compactCalls": 1,
+    "fullBytes": 137040,
+    "compactBytes": 164
+  }
+]

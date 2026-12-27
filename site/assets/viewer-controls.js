@@ -151,6 +151,19 @@
       return result(action, videoId, value, before, first.targetSeconds);
     }
 
+    // Only trim the response after the existing per-player checks finish.
+    async function control(command,options){
+      const result=await executeAndCheck(command,options);
+      if(command?.compact!==true)return result;
+      const {state,...receipt}=result;
+      if(!state||result.code!=='confirmed')return receipt;
+      const target=state.tracks.find(t=>t.videoId===command.videoId);
+      const track=target?{videoId:target.videoId,base:target.base,volume:target.playerVolume,
+        muted:target.playerMuted,playerState:target.playerState}:undefined;
+      return {...receipt,revision:state.revision,primary:state.primary,audioMaster:state.audioMaster,
+        sidebar:state.sidebar,track};
+    }
+
     async function register(doc) {
       if (!doc?.modelContext?.registerTool || window.self !== window.top) return;
       const ctx = doc.modelContext;
@@ -166,9 +179,9 @@
       const writer = tool('holodocchi_viewer_control',
         'Use the latest revision and a unique requestId. setTrackVolume takes an integer 0-100. setTrackMuted takes a boolean. pinPicture locks the picture. resumeCarousel resumes rotation from videoId. listenOnly solos one track. addStream accepts one videoId from candidates and joins muted. removeStream drops the selected view. seekTo and seekBy take integer seconds (absolute or signed delta) for verified VOD only. playAll, pauseAll, hideSidebar, showPtt, showChat, showGuide and showTranscript omit videoId. Use only advertised actions. Re-read after unconfirmed. Never guess a target.',
         { action:{type:'string',enum:[...trackActions,...groupActions]},
-          revision:{type:'string'},requestId:{type:'string'},videoId:{type:'string'},
+          revision:{type:'string'},requestId:{type:'string'},videoId:{type:'string'},compact:{type:'boolean'},
           value:{anyOf:[{type:'integer'},{type:'boolean'}]} },
-        ['action','revision','requestId'],executeAndCheck);
+        ['action','revision','requestId'],control);
       try {
         await ctx.registerTool(reader);
         await ctx.registerTool(writer);
@@ -282,6 +295,6 @@
       load();
       box.showModal();
     }
-    return Object.freeze({ read, execute, executeAndCheck, open, register });
+    return Object.freeze({ read, execute, executeAndCheck:control, open, register });
   };
 })();
