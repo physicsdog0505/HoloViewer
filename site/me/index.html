@@ -12,7 +12,7 @@
 <link rel="stylesheet" href="/assets/ai-help.css">
 <link rel="stylesheet" href="/assets/user-system.css?v=3ab8cfe2">
 <link rel="stylesheet" href="/assets/feedback-fab.css?v=c4d0aa54">
-<link rel="stylesheet" href="/assets/me-dashboard.css?v=408037e6">
+<link rel="stylesheet" href="/assets/me-dashboard.css?v=33181131">
 <link rel="stylesheet" href="/assets/me-recap-card.css?v=ae271a01">
 <script src="/assets/site-theme.js"></script>
 <link rel="stylesheet" href="/assets/site-dark.css?v=74971a59">
@@ -108,6 +108,11 @@
           <h2>觀看總覽</h2>
         </div>
         <div class="me-filter-bar">
+          <div id="meMetricTabs" class="me-range-tabs me-metric-tabs" role="tablist" aria-label="統計指標切換">
+            <button type="button" data-metric="seconds" class="active" role="tab" aria-selected="true">時長</button>
+            <button type="button" data-metric="views" role="tab" aria-selected="false">點擊次數</button>
+            <button type="button" data-metric="videos" role="tab" aria-selected="false">影片數</button>
+          </div>
           <div id="meSourceTabs" class="me-range-tabs me-source-tabs" role="tablist" aria-label="資料來源篩選">
             <button type="button" data-source="all" class="active" role="tab" aria-selected="true">全部</button>
             <button type="button" data-source="viewer" role="tab" aria-selected="false">直播</button>
@@ -128,7 +133,7 @@
       </div>
 
       <div class="me-kpi-grid">
-        <div class="me-kpi-card card-box">
+        <div id="kpiPrimaryCard" class="me-kpi-card card-box me-kpi-clickable" role="button" tabindex="0" title="點擊切換統計指標（時長 / 點擊次數 / 影片數）">
           <div id="kpiHoursLabel" class="me-kpi-label">累計總觀看時長（全部）</div>
           <div id="kpiHours" class="me-kpi-value">0 分鐘</div>
         </div>
@@ -171,7 +176,7 @@
       </section>
 
       <section class="card-box me-panel">
-        <h2>最常看成員與觀看佔比</h2>
+        <h2 id="meChannelRankHeading">最常看成員與觀看佔比</h2>
         <div id="meChannelRank" class="me-rank-list"></div>
       </section>
     </div>
@@ -375,7 +380,7 @@
 <script src="/assets/config.js"></script>
 <script src="/assets/user-system.js?v=23320d6c"></script>
 <script src="/assets/me-recap-card.js?v=aa21b35a"></script>
-<script src="/assets/me-dashboard.js?v=d6565a09"></script>
+<script src="/assets/me-dashboard.js?v=11f2a2d8"></script>
 <script src="/assets/oshi-wall.js?v=dcfc2acb"></script>
 <script src="/assets/feedback-fab.js" defer></script>
 <script src="/assets/ai-help.js" defer></script>

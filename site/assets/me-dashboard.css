@@ -123,6 +123,17 @@
   max-width: 100%;
 }
 
+.me-kpi-clickable {
+  cursor: pointer;
+  transition: border-color 0.14s ease, transform 0.12s ease, box-shadow 0.14s ease;
+}
+
+.me-kpi-clickable:hover {
+  border-color: rgba(26, 115, 232, 0.42);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
 .me-hero {
   display: flex;
   flex-wrap: wrap;

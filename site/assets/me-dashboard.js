@@ -29,6 +29,8 @@
     }
   }
   let currentSource = "all"; // all | viewer | music
+  let currentMetric = "seconds"; // seconds | views | videos
+  const METRIC_ORDER = ["seconds", "views", "videos"];
   let selectedYear = "";
   let selectedMonth = "";
   const selectedChannelIds = new Set(); // multi-select member overlay for trend chart & recent list
@@ -65,6 +67,36 @@
     if (h > 0) return m > 0 ? `${h} 小時 ${m} 分鐘` : `${h} 小時`;
     if (m > 0) return `${m} 分鐘`;
     return "不到 1 分鐘";
+  }
+
+  function getChannelMetricValue(c, metric) {
+    if (!c) return 0;
+    if (metric === "views") return Math.max(0, Number(c.watch_count || 0));
+    if (metric === "videos") return Math.max(0, Number(c.video_count || 0));
+    return Math.max(0, Number(c.watch_seconds || 0));
+  }
+
+  function formatMetricValue(val, metric) {
+    const n = Math.max(0, Math.round(Number(val) || 0));
+    if (metric === "views") return `${n} 次`;
+    if (metric === "videos") return `${n} 支`;
+    return formatDuration(n);
+  }
+
+  function computeChannelsForMetric(channels, metric) {
+    const list = Array.isArray(channels) ? channels : [];
+    const total = list.reduce((sum, c) => sum + getChannelMetricValue(c, metric), 0);
+    return list
+      .map((c) => {
+        const val = getChannelMetricValue(c, metric);
+        return {
+          ...c,
+          metric_value: val,
+          percentage: total > 0 ? Math.round((val / total) * 1000) / 10 : 0,
+        };
+      })
+      .filter((c) => c.metric_value > 0)
+      .sort((a, b) => b.metric_value - a.metric_value || Number(b.watch_seconds || 0) - Number(a.watch_seconds || 0));
   }
 
   function formatShortDuration(sec) {
@@ -251,18 +283,23 @@
     const byHourTotal = new Map(); // "YYYY-MM-DD|hour" -> sec
     const byHourByCh = new Map(); // cid -> Map("YYYY-MM-DD|hour" -> sec)
     let totalSec = 0;
+    let totalViews = 0;
     for (const it of filtered) {
       const cid = it.channel_id;
       const sec = Math.max(0, Number(it.watch_seconds || 0));
+      const cnt = Math.max(1, Number(it.watch_count || 1));
       totalSec += sec;
+      totalViews += cnt;
       const prev = byCh.get(cid) || {
         channel_id: cid,
         channel_name: it.channel_name || memberById.get(cid)?.name || cid,
         watch_seconds: 0,
+        watch_count: 0,
         video_count: 0,
         last_watched_at: 0,
       };
       prev.watch_seconds += sec;
+      prev.watch_count += cnt;
       prev.video_count += 1;
       prev.last_watched_at = Math.max(prev.last_watched_at, Number(it.last_watched_at || 0));
       if (it.channel_name) prev.channel_name = it.channel_name;
@@ -340,6 +377,7 @@
     return {
       summary: {
         total_seconds: totalSec,
+        total_watch_count: totalViews,
         total_videos: filtered.length,
         total_channels: channels.length,
       },
@@ -359,7 +397,7 @@
     box.replaceChildren();
     const left = el("div");
     const statusText = stat
-      ? `${memberInfo.name} · ${stat.percentage}%（${formatDuration(stat.watch_seconds)}）`
+      ? `${memberInfo.name} · ${stat.percentage}%（${formatMetricValue(stat.metric_value ?? getChannelMetricValue(stat, currentMetric), currentMetric)}）`
       : `${memberInfo.name} · 尚未探索（去首頁或歷史直播點開她的影片就能點亮這顆星！）`;
     left.appendChild(el("strong", "", statusText));
     box.appendChild(left);
@@ -404,7 +442,7 @@
     defs.appendChild(pinGrad);
 
     const statByCh = new Map(channels.map((c) => [c.channel_id, c]));
-    const maxSec = Math.max(1, ...channels.map((c) => Number(c.watch_seconds || 0)));
+    const maxSec = Math.max(1, ...channels.map((c) => Number(c.metric_value ?? getChannelMetricValue(c, currentMetric))));
 
     // Build full list of members (from directory, plus any watched channel not in directory)
     const roster = [...memberDirectory];
@@ -416,7 +454,7 @@
 
     const watched = roster
       .filter((m) => statByCh.has(m.channel_id))
-      .sort((a, b) => Number(statByCh.get(b.channel_id).watch_seconds) - Number(statByCh.get(a.channel_id).watch_seconds));
+      .sort((a, b) => Number(statByCh.get(b.channel_id).metric_value ?? statByCh.get(b.channel_id).watch_seconds) - Number(statByCh.get(a.channel_id).metric_value ?? statByCh.get(a.channel_id).watch_seconds));
     const unwatched = roster.filter((m) => !statByCh.has(m.channel_id));
 
     // Clean starry backdrop (no nebula clouds) + outer astrolabe ticks
@@ -798,7 +836,7 @@
       g.appendChild(label);
 
       const title = svgEl("title");
-      title.textContent = `${m.name}：${st.percentage}%（${formatDuration(st.watch_seconds)}）— 點擊複選疊加趨勢`;
+      title.textContent = `${m.name}：${st.percentage}%（${formatMetricValue(st.metric_value ?? getChannelMetricValue(st, currentMetric), currentMetric)}）— 點擊複選疊加趨勢`;
       g.appendChild(title);
       g.addEventListener("click", () => {
         if (selectedChannelIds.has(m.channel_id)) selectedChannelIds.delete(m.channel_id);
@@ -1478,26 +1516,60 @@
   function renderDashboardData(data, state) {
     cachedCloudData = data;
     const rangeLabel = rangeDisplayLabel();
-    const summary = data.summary || { total_seconds: 0, total_videos: 0, total_channels: 0 };
-    const channels = Array.isArray(data.channels) ? data.channels : [];
+    const summary = data.summary || { total_seconds: 0, total_watch_count: 0, total_videos: 0, total_channels: 0 };
+    const rawChannels = Array.isArray(data.channels) ? data.channels : [];
+    const channels = computeChannelsForMetric(rawChannels, currentMetric);
     const recent = Array.isArray(data.recent) ? data.recent : [];
     const favChannels = Array.isArray(data.favorites) ? data.favorites.filter((f) => f.target_type === "channel") : [];
     const favVideos = Array.isArray(data.favorites) ? data.favorites.filter((f) => f.target_type === "video") : [];
     const totalRoster = Math.max(68, memberDirectory.length);
 
-    const srcLabel = currentSource === "viewer" ? "直播觀看時長" : currentSource === "music" ? "歌回聆聽時長" : "累計總觀看時長";
+    const totalViews =
+      summary.total_watch_count !== undefined
+        ? Number(summary.total_watch_count || 0)
+        : rawChannels.reduce((sum, c) => sum + Number(c.watch_count || 0), 0);
+
+    const srcPrefix = currentSource === "viewer" ? "直播" : currentSource === "music" ? "歌回" : "累計總";
+    const kpiTitleByMetric =
+      currentMetric === "views"
+        ? `${srcPrefix}點擊次數`
+        : currentMetric === "videos"
+          ? `${srcPrefix}不重複影片`
+          : currentSource === "viewer"
+            ? "直播觀看時長"
+            : currentSource === "music"
+              ? "歌回聆聽時長"
+              : "累計總觀看時長";
     const vidLabel = currentSource === "viewer" ? "區間觀看直播" : currentSource === "music" ? "區間聆聽歌回" : "區間觀看影片";
     const rangeHintEl = $("meRangeHint");
-    if (rangeHintEl) rangeHintEl.textContent = `目前統計範圍：${rangeLabel}（總時長、探索星圖、每日趨勢與成員佔比皆同步連動）`;
-    $("kpiHoursLabel").textContent = `${srcLabel}（${rangeLabel}）`;
+    if (rangeHintEl) rangeHintEl.textContent = `目前統計範圍：${rangeLabel}（總統計、探索星圖與成員佔比皆同步連動）`;
+    $("kpiHoursLabel").textContent = `${kpiTitleByMetric}（${rangeLabel}）`;
     const vidLblEl = $("kpiVideosLabel");
     if (vidLblEl) vidLblEl.textContent = vidLabel;
-    $("kpiHours").textContent = formatDuration(summary.total_seconds);
-    $("kpiVideos").textContent = `${summary.total_videos} 支`;
+    $("kpiHours").textContent =
+      currentMetric === "views"
+        ? `${totalViews} 次`
+        : currentMetric === "videos"
+          ? `${Number(summary.total_videos || 0)} 支`
+          : formatDuration(summary.total_seconds);
+    $("kpiVideos").textContent =
+      currentMetric === "videos"
+        ? `${totalViews} 次點擊`
+        : `${summary.total_videos} 支`;
     const explored = Math.min(totalRoster, Number(summary.total_channels || 0));
     $("kpiExplored").textContent = `${explored} / ${totalRoster}`;
     $("kpiExploredBar").style.width = `${Math.round((explored / totalRoster) * 100)}%`;
     $("kpiFavorites").textContent = `${favChannels.length} 位 / ${favVideos.length} 支`;
+
+    const rankHead = $("meChannelRankHeading");
+    if (rankHead) {
+      rankHead.textContent =
+        currentMetric === "views"
+          ? "最常看成員與點擊佔比"
+          : currentMetric === "videos"
+            ? "最常看成員與不重複影片佔比"
+            : "最常看成員與觀看佔比";
+    }
 
     renderConstellation(channels, state);
     if (global.HoloMeRecapBackup && typeof global.HoloMeRecapBackup.onDashboardRendered === "function") {
@@ -1548,7 +1620,7 @@
         top.appendChild(el("span", "me-rank-name", c.channel_name || memberById.get(c.channel_id)?.name || c.channel_id));
 
         const meta = el("span", "me-rank-meta");
-        meta.appendChild(el("span", "", `${c.percentage}% · ${formatDuration(c.watch_seconds)}`));
+        meta.appendChild(el("span", "", `${c.percentage}% · ${formatMetricValue(c.metric_value, currentMetric)}`));
         const isFav = state.favorites.has(c.channel_id);
         const followBtn = el("button", "me-follow-btn", isFav ? "✓ 已關注" : "+ 關注");
         followBtn.type = "button";
@@ -1673,6 +1745,9 @@
           r.channel_name || memberById.get(r.channel_id)?.name || r.channel_id,
           `累計 ${formatDuration(r.watch_seconds)}`,
         ];
+        if (Number(r.watch_count || 0) > 1) {
+          subParts.push(`觀看 ${Number(r.watch_count)} 次`);
+        }
         if (posSec > 10) {
           subParts.push(`${isMusic ? "續聽點" : "續看點"} ${formatPosition(posSec)}`);
         }
@@ -1990,6 +2065,13 @@
   }
 
   function updateRangeControlStyles() {
+    const metricTabs = $("meMetricTabs")?.querySelectorAll("button[data-metric]") || [];
+    for (const b of metricTabs) {
+      const active = b.dataset.metric === currentMetric;
+      b.classList.toggle("active", active);
+      b.setAttribute("aria-selected", String(active));
+    }
+
     const sourceTabs = $("meSourceTabs")?.querySelectorAll("button[data-source]") || [];
     for (const b of sourceTabs) {
       const active = b.dataset.source === currentSource;
@@ -2050,6 +2132,40 @@
       $("meSettingStatus").textContent = "已清空站內觀看紀錄";
       loadDashboard();
     });
+
+    const applyMetricSwitch = (nextMetric) => {
+      if (!METRIC_ORDER.includes(nextMetric)) return;
+      currentMetric = nextMetric;
+      updateRangeControlStyles();
+      if (cachedCloudData) {
+        const st = global.HoloUser ? global.HoloUser.getState() : { authenticated: false, favorites: new Set(), favoriteVideos: new Set() };
+        renderDashboardData(cachedCloudData, st);
+      } else {
+        loadDashboard();
+      }
+    };
+
+    const metricTabs = $("meMetricTabs")?.querySelectorAll("button[data-metric]") || [];
+    for (const btn of metricTabs) {
+      btn.addEventListener("click", () => {
+        applyMetricSwitch(btn.dataset.metric || "seconds");
+      });
+    }
+
+    const kpiPrimaryCard = $("kpiPrimaryCard");
+    if (kpiPrimaryCard) {
+      const cycleMetric = () => {
+        const idx = METRIC_ORDER.indexOf(currentMetric);
+        applyMetricSwitch(METRIC_ORDER[(idx + 1) % METRIC_ORDER.length]);
+      };
+      kpiPrimaryCard.addEventListener("click", cycleMetric);
+      kpiPrimaryCard.addEventListener("keydown", (ev) => {
+        if (ev.key === "Enter" || ev.key === " ") {
+          ev.preventDefault();
+          cycleMetric();
+        }
+      });
+    }
 
     const sourceTabs = $("meSourceTabs")?.querySelectorAll("button[data-source]") || [];
     for (const btn of sourceTabs) {

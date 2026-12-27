@@ -765,8 +765,53 @@ async function handleGetDashboard(request, env, url) {
 
   let channelRows = [];
   let totalVideos = 0;
+  let totalWatchCount = 0;
   let dailyStartDate = cutoffDateStr(30);
   let dailyEndDate = "9999-12-31";
+
+  function mergeHistoryCountsIntoChannels(dailyRowsList, histRowsList) {
+    const byCh = new Map();
+    for (const r of dailyRowsList || []) {
+      byCh.set(r.channel_id, {
+        channel_id: r.channel_id,
+        channel_name: r.channel_name || r.channel_id,
+        watch_seconds: Number(r.watch_seconds || 0),
+        watch_count: 0,
+        video_count: 0,
+        last_watched_at: 0,
+      });
+    }
+    let vidsSum = 0;
+    let viewsSum = 0;
+    for (const h of histRowsList || []) {
+      const vc = Number(h.video_count || 0);
+      const wc = Number(h.watch_count || 0);
+      vidsSum += vc;
+      viewsSum += wc;
+      const existing = byCh.get(h.channel_id);
+      if (existing) {
+        existing.watch_count = wc;
+        existing.video_count = vc;
+        existing.last_watched_at = Number(h.last_watched_at || 0);
+        if (h.channel_name && (!existing.channel_name || existing.channel_name === existing.channel_id)) {
+          existing.channel_name = h.channel_name;
+        }
+      } else {
+        byCh.set(h.channel_id, {
+          channel_id: h.channel_id,
+          channel_name: h.channel_name || h.channel_id,
+          watch_seconds: 0,
+          watch_count: wc,
+          video_count: vc,
+          last_watched_at: Number(h.last_watched_at || 0),
+        });
+      }
+    }
+    const merged = Array.from(byCh.values()).sort(
+      (a, b) => b.watch_seconds - a.watch_seconds || b.watch_count - a.watch_count
+    );
+    return { merged, vidsSum, viewsSum };
+  }
 
   if (range === "year" && /^\d{4}$/.test(yearParam)) {
     const startStr = `${yearParam}-01-01`;
@@ -775,7 +820,7 @@ async function handleGetDashboard(request, env, url) {
     dailyEndDate = endStr;
     const startTs = Math.floor(Date.parse(`${startStr}T00:00:00Z`) / 1000);
     const endTs = Math.floor(Date.parse(`${endStr}T23:59:59Z`) / 1000);
-    const [chRes, vidCountRow] = await Promise.all([
+    const [chRes, histRes] = await Promise.all([
       env.USER_DB.prepare(
         `SELECT channel_id, MAX(channel_name) AS channel_name, SUM(watch_seconds) AS watch_seconds
          FROM watch_daily_stats
@@ -786,13 +831,20 @@ async function handleGetDashboard(request, env, url) {
         .bind(userId, startStr, endStr, ...srcBind)
         .all(),
       env.USER_DB.prepare(
-        `SELECT COUNT(DISTINCT video_id) AS cnt FROM watch_history WHERE user_id = ? AND last_watched_at >= ? AND last_watched_at <= ?${srcClause}`
+        `SELECT channel_id, MAX(channel_name) AS channel_name,
+                SUM(watch_count) AS watch_count, COUNT(DISTINCT video_id) AS video_count,
+                MAX(last_watched_at) AS last_watched_at
+         FROM watch_history
+         WHERE user_id = ? AND last_watched_at >= ? AND last_watched_at <= ?${srcClause}
+         GROUP BY channel_id`
       )
         .bind(userId, startTs, endTs, ...srcBind)
-        .first(),
+        .all(),
     ]);
-    channelRows = chRes.results || [];
-    totalVideos = Number(vidCountRow?.cnt || 0);
+    const { merged, vidsSum, viewsSum } = mergeHistoryCountsIntoChannels(chRes.results, histRes.results);
+    channelRows = merged;
+    totalVideos = vidsSum;
+    totalWatchCount = viewsSum;
   } else if (range === "month" && /^\d{4}-\d{2}$/.test(monthParam)) {
     const startStr = `${monthParam}-01`;
     const endStr = `${monthParam}-31`;
@@ -800,7 +852,7 @@ async function handleGetDashboard(request, env, url) {
     dailyEndDate = endStr;
     const startTs = Math.floor(Date.parse(`${startStr}T00:00:00Z`) / 1000);
     const endTs = startTs + 32 * 86400;
-    const [chRes, vidCountRow] = await Promise.all([
+    const [chRes, histRes] = await Promise.all([
       env.USER_DB.prepare(
         `SELECT channel_id, MAX(channel_name) AS channel_name, SUM(watch_seconds) AS watch_seconds
          FROM watch_daily_stats
@@ -811,19 +863,26 @@ async function handleGetDashboard(request, env, url) {
         .bind(userId, startStr, endStr, ...srcBind)
         .all(),
       env.USER_DB.prepare(
-        `SELECT COUNT(DISTINCT video_id) AS cnt FROM watch_history WHERE user_id = ? AND last_watched_at >= ? AND last_watched_at <= ?${srcClause}`
+        `SELECT channel_id, MAX(channel_name) AS channel_name,
+                SUM(watch_count) AS watch_count, COUNT(DISTINCT video_id) AS video_count,
+                MAX(last_watched_at) AS last_watched_at
+         FROM watch_history
+         WHERE user_id = ? AND last_watched_at >= ? AND last_watched_at <= ?${srcClause}
+         GROUP BY channel_id`
       )
         .bind(userId, startTs, endTs, ...srcBind)
-        .first(),
+        .all(),
     ]);
-    channelRows = chRes.results || [];
-    totalVideos = Number(vidCountRow?.cnt || 0);
+    const { merged, vidsSum, viewsSum } = mergeHistoryCountsIntoChannels(chRes.results, histRes.results);
+    channelRows = merged;
+    totalVideos = vidsSum;
+    totalWatchCount = viewsSum;
   } else if (range === "7d" || range === "30d") {
     const days = range === "7d" ? 7 : 30;
     const cutoffDate = cutoffDateStr(days);
     dailyStartDate = cutoffDate;
     const cutoffTs = now - days * 86400;
-    const [chRes, vidCountRow] = await Promise.all([
+    const [chRes, histRes] = await Promise.all([
       env.USER_DB.prepare(
         `SELECT channel_id, MAX(channel_name) AS channel_name, SUM(watch_seconds) AS watch_seconds
          FROM watch_daily_stats
@@ -834,18 +893,26 @@ async function handleGetDashboard(request, env, url) {
         .bind(userId, cutoffDate, ...srcBind)
         .all(),
       env.USER_DB.prepare(
-        `SELECT COUNT(DISTINCT video_id) AS cnt FROM watch_history WHERE user_id = ? AND last_watched_at >= ?${srcClause}`
+        `SELECT channel_id, MAX(channel_name) AS channel_name,
+                SUM(watch_count) AS watch_count, COUNT(DISTINCT video_id) AS video_count,
+                MAX(last_watched_at) AS last_watched_at
+         FROM watch_history
+         WHERE user_id = ? AND last_watched_at >= ?${srcClause}
+         GROUP BY channel_id`
       )
         .bind(userId, cutoffTs, ...srcBind)
-        .first(),
+        .all(),
     ]);
-    channelRows = chRes.results || [];
-    totalVideos = Number(vidCountRow?.cnt || 0);
+    const { merged, vidsSum, viewsSum } = mergeHistoryCountsIntoChannels(chRes.results, histRes.results);
+    channelRows = merged;
+    totalVideos = vidsSum;
+    totalWatchCount = viewsSum;
   } else {
     const [chRes, vidCountRow] = await Promise.all([
       env.USER_DB.prepare(
         `SELECT channel_id, MAX(channel_name) AS channel_name,
-                SUM(watch_seconds) AS watch_seconds, COUNT(DISTINCT video_id) AS video_count,
+                SUM(watch_seconds) AS watch_seconds, SUM(watch_count) AS watch_count,
+                COUNT(DISTINCT video_id) AS video_count,
                 MAX(last_watched_at) AS last_watched_at
          FROM watch_history
          WHERE user_id = ?${srcClause}
@@ -860,6 +927,7 @@ async function handleGetDashboard(request, env, url) {
     ]);
     channelRows = chRes.results || [];
     totalVideos = Number(vidCountRow?.cnt || 0);
+    totalWatchCount = channelRows.reduce((sum, r) => sum + Number(r.watch_count || 0), 0);
   }
 
   const chPlaceholders = filterChannelIds.map(() => "?").join(",");
@@ -993,6 +1061,7 @@ async function handleGetDashboard(request, env, url) {
       channel_id: r.channel_id,
       channel_name: r.channel_name || r.channel_id,
       watch_seconds: sec,
+      watch_count: Number(r.watch_count || 0),
       percentage: totalSeconds > 0 ? Math.round((sec / totalSeconds) * 1000) / 10 : 0,
       video_count: Number(r.video_count || 0),
       last_watched_at: Number(r.last_watched_at || 0),
@@ -1006,6 +1075,7 @@ async function handleGetDashboard(request, env, url) {
     source: sourceFilter,
     summary: {
       total_seconds: totalSeconds,
+      total_watch_count: totalWatchCount,
       total_videos: totalVideos,
       total_channels: channels.length,
     },
