@@ -416,10 +416,13 @@ const desktopSidebarMedia=window.matchMedia('(min-width:901px)');
 let mobileSubtitleOpen=false;
 let sidebarHidden=false;
 function isTraditionalChineseLocale(){
- const raw=String((navigator.languages&&navigator.languages[0])||navigator.language||'').trim().toLowerCase();
- if(!raw)return true;
- if(/^zh-(tw|hk|mo|hant)\b/.test(raw))return true;
- if(raw==='zh'){
+ const list=Array.isArray(navigator.languages)&&navigator.languages.length
+  ?navigator.languages
+  :[navigator.language||''];
+ const cleaned=list.map(x=>String(x||'').trim().toLowerCase()).filter(Boolean);
+ if(!cleaned.length)return true;
+ if(cleaned.some(lang=>/^zh-(tw|hk|mo|hant)\b/.test(lang)))return true;
+ if(cleaned[0]==='zh'){
   try{
    const tz=Intl.DateTimeFormat().resolvedOptions().timeZone||'';
    return tz==='Asia/Taipei'||tz==='Asia/Hong_Kong'||tz==='Asia/Macau';
