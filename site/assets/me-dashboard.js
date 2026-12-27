@@ -83,6 +83,20 @@
     return formatDuration(n);
   }
 
+  function formatShortMetricValue(val, metric) {
+    const n = Math.max(0, Math.round(Number(val) || 0));
+    if (metric === "views") return n > 0 ? `${n}次` : "0";
+    if (metric === "videos") return n > 0 ? `${n}支` : "0";
+    return formatShortDuration(n);
+  }
+
+  function pickRowMetricValue(row, metric) {
+    if (!row) return 0;
+    if (metric === "views") return Math.max(0, Number(row.watch_count || 0));
+    if (metric === "videos") return Math.max(0, Number(row.video_count || 0));
+    return Math.max(0, Number(row.watch_seconds || 0));
+  }
+
   function computeChannelsForMetric(channels, metric) {
     const list = Array.isArray(channels) ? channels : [];
     const total = list.reduce((sum, c) => sum + getChannelMetricValue(c, metric), 0);
@@ -278,10 +292,17 @@
     });
 
     const byCh = new Map();
-    const byDayTotal = new Map();
-    const byDayByCh = new Map(); // cid -> Map(date -> sec)
-    const byHourTotal = new Map(); // "YYYY-MM-DD|hour" -> sec
-    const byHourByCh = new Map(); // cid -> Map("YYYY-MM-DD|hour" -> sec)
+    const byDayTotal = new Map(); // date -> { watch_seconds, watch_count, video_count }
+    const byDayByCh = new Map(); // cid -> Map(date -> { watch_seconds, watch_count, video_count })
+    const byHourTotal = new Map(); // "YYYY-MM-DD|hour" -> { watch_seconds, watch_count, video_count }
+    const byHourByCh = new Map(); // cid -> Map("YYYY-MM-DD|hour" -> { watch_seconds, watch_count, video_count })
+    const addBucket = (map, key, secVal, cntVal) => {
+      const b = map.get(key) || { watch_seconds: 0, watch_count: 0, video_count: 0 };
+      b.watch_seconds += secVal;
+      b.watch_count += cntVal;
+      b.video_count += 1;
+      map.set(key, b);
+    };
     let totalSec = 0;
     let totalViews = 0;
     for (const it of filtered) {
@@ -307,25 +328,25 @@
 
       const dStr = it.stat_date || formatDate(it.last_watched_at);
       if (dStr) {
-        byDayTotal.set(dStr, (byDayTotal.get(dStr) || 0) + sec);
+        addBucket(byDayTotal, dStr, sec, cnt);
         const hr = Number.isInteger(Number(it.stat_hour))
           ? Number(it.stat_hour)
           : new Date(Number(it.last_watched_at || now) * 1000).getHours();
         const hk = `${dStr}|${hr}`;
-        byHourTotal.set(hk, (byHourTotal.get(hk) || 0) + sec);
+        addBucket(byHourTotal, hk, sec, cnt);
         if (selectedChannelIds.has(cid)) {
           let chMap = byDayByCh.get(cid);
           if (!chMap) {
             chMap = new Map();
             byDayByCh.set(cid, chMap);
           }
-          chMap.set(dStr, (chMap.get(dStr) || 0) + sec);
+          addBucket(chMap, dStr, sec, cnt);
           let chHMap = byHourByCh.get(cid);
           if (!chHMap) {
             chHMap = new Map();
             byHourByCh.set(cid, chHMap);
           }
-          chHMap.set(hk, (chHMap.get(hk) || 0) + sec);
+          addBucket(chHMap, hk, sec, cnt);
         }
       }
     }
@@ -339,28 +360,28 @@
 
     const daily = Array.from(byDayTotal.entries())
       .sort((a, b) => a[0].localeCompare(b[0]))
-      .map(([stat_date, watch_seconds]) => ({ stat_date, watch_seconds }));
+      .map(([stat_date, b]) => ({ stat_date, ...b }));
 
     const daily_by_channel = {};
     for (const [cid, chMap] of byDayByCh.entries()) {
       daily_by_channel[cid] = Array.from(chMap.entries())
         .sort((a, b) => a[0].localeCompare(b[0]))
-        .map(([stat_date, watch_seconds]) => ({ stat_date, watch_seconds }));
+        .map(([stat_date, b]) => ({ stat_date, ...b }));
     }
 
     const hourly = Array.from(byHourTotal.entries())
-      .map(([hk, watch_seconds]) => {
+      .map(([hk, b]) => {
         const [stat_date, hrStr] = hk.split("|");
-        return { stat_date, stat_hour: Number(hrStr), watch_seconds };
+        return { stat_date, stat_hour: Number(hrStr), ...b };
       })
       .sort((a, b) => a.stat_date.localeCompare(b.stat_date) || a.stat_hour - b.stat_hour);
 
     const hourly_by_channel = {};
     for (const [cid, chHMap] of byHourByCh.entries()) {
       hourly_by_channel[cid] = Array.from(chHMap.entries())
-        .map(([hk, watch_seconds]) => {
+        .map(([hk, b]) => {
           const [stat_date, hrStr] = hk.split("|");
-          return { stat_date, stat_hour: Number(hrStr), watch_seconds };
+          return { stat_date, stat_hour: Number(hrStr), ...b };
         })
         .sort((a, b) => a.stat_date.localeCompare(b.stat_date) || a.stat_hour - b.stat_hour);
     }
@@ -982,12 +1003,13 @@
   function renderDailyChart(dailyTotalRows, dailyByChannelObj, hourlyMeta, recentRows) {
     const box = $("meDailyChart");
     box.replaceChildren();
-    const totalMap = new Map((dailyTotalRows || []).map((r) => [r.stat_date, Number(r.watch_seconds || 0)]));
+    const metric = currentMetric;
+    const totalMap = new Map((dailyTotalRows || []).map((r) => [r.stat_date, pickRowMetricValue(r, metric)]));
     const activeIds = Array.from(selectedChannelIds);
     const memberMaps = new Map();
     for (const cid of activeIds) {
       const rows = (dailyByChannelObj && dailyByChannelObj[cid]) || [];
-      memberMaps.set(cid, new Map(rows.map((r) => [r.stat_date, Number(r.watch_seconds || 0)])));
+      memberMaps.set(cid, new Map(rows.map((r) => [r.stat_date, pickRowMetricValue(r, metric)])));
     }
 
     const parseDayMs = (dStr) => {
@@ -1128,10 +1150,10 @@
       for (const r of rawHourly) {
         const d = String(r.stat_date || (dayList.length === 1 ? dayList[0] : ""));
         const hr = Number(r.stat_hour);
-        const sec = Number(r.watch_seconds || 0);
-        if (daySet.has(d) && hr >= 0 && hr <= 23 && sec > 0) {
+        const val = pickRowMetricValue(r, metric);
+        if (daySet.has(d) && hr >= 0 && hr <= 23 && val > 0) {
           const k = `${d}|${hr}`;
-          hTotalMap.set(k, (hTotalMap.get(k) || 0) + sec);
+          hTotalMap.set(k, (hTotalMap.get(k) || 0) + val);
           coveredDays.add(d);
         }
       }
@@ -1140,11 +1162,11 @@
         for (const r of hByCh[cid] || []) {
           const d = String(r.stat_date || (dayList.length === 1 ? dayList[0] : ""));
           const hr = Number(r.stat_hour);
-          const sec = Number(r.watch_seconds || 0);
-          if (daySet.has(d) && hr >= 0 && hr <= 23 && sec > 0) {
+          const val = pickRowMetricValue(r, metric);
+          if (daySet.has(d) && hr >= 0 && hr <= 23 && val > 0) {
             const k = `${d}|${hr}`;
             const mm = hMemberMaps.get(cid);
-            mm.set(k, (mm.get(k) || 0) + sec);
+            mm.set(k, (mm.get(k) || 0) + val);
           }
         }
       }
@@ -1160,14 +1182,18 @@
           const dStr = `${dt.getFullYear()}-${String(dt.getMonth() + 1).padStart(2, "0")}-${String(dt.getDate()).padStart(2, "0")}`;
           if (!uncoveredDays.has(dStr)) continue;
           const hr = dt.getHours();
-          const sec = Number(r.watch_seconds || 0);
-          if (sec <= 0) continue;
+          const val = metric === "views"
+            ? Math.max(1, Number(r.watch_count || 1))
+            : metric === "videos"
+              ? 1
+              : Number(r.watch_seconds || 0);
+          if (val <= 0) continue;
           const k = `${dStr}|${hr}`;
-          hTotalMap.set(k, (hTotalMap.get(k) || 0) + sec);
+          hTotalMap.set(k, (hTotalMap.get(k) || 0) + val);
           coveredDays.add(dStr);
           if (hMemberMaps.has(r.channel_id)) {
             const mm = hMemberMaps.get(r.channel_id);
-            mm.set(k, (mm.get(k) || 0) + sec);
+            mm.set(k, (mm.get(k) || 0) + val);
           }
         }
       }
@@ -1217,11 +1243,12 @@
     const headingEl = $("meTrendHeading");
     const clearBtn = $("meTrendClearFilter");
     const legend = el("div", "me-trend-legend");
+    const metricNoun = metric === "views" ? "點擊次數" : metric === "videos" ? "不重複影片數" : "觀看時長";
     const bucketNote = bucketHours === 1
-      ? `${hourlyViewDate} 每小時觀看趨勢`
+      ? `${hourlyViewDate} 每小時${metricNoun}趨勢`
       : bucketHours > 1
-        ? `觀看時長趨勢（${hourlyViewDate} · 每 ${bucketHours} 小時）`
-        : "近期每日觀看時長趨勢";
+        ? `${metricNoun}趨勢（${hourlyViewDate} · 每 ${bucketHours} 小時）`
+        : `近期每日${metricNoun}趨勢`;
     if (hasOverlay) {
       headingEl.textContent = `${bucketNote} · 已複選 ${activeIds.length} 位成員`;
       clearBtn.hidden = false;
@@ -1264,10 +1291,13 @@
     const plotW = W - padL - padR;
     const plotH = H - padT - padB;
     const baseY = padT + plotH;
-    const maxSec = Math.max(600, ...keys.map((s) => s.totalSec));
+    const rawMaxVal = Math.max(0, ...keys.map((s) => s.totalSec));
+    const maxSec = metric === "seconds"
+      ? Math.max(600, rawMaxVal)
+      : Math.max(2, Math.ceil(rawMaxVal / 2) * 2);
     const useBarChart = isHourlyView || keys.length <= 7;
 
-    const svg = svgEl("svg", { viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": "觀看時長趨勢圖" });
+    const svg = svgEl("svg", { viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": `${metricNoun}趨勢圖` });
     const defs = svgEl("defs");
 
     const totalGrad = svgEl("linearGradient", { id: "hv-total-grad", x1: "0", y1: "0", x2: "0", y2: "1" });
@@ -1296,7 +1326,7 @@
         x: padL - 8, y: (y + 3.5).toFixed(1),
         "text-anchor": "end", fill: "currentColor", "fill-opacity": "0.55", "font-size": "10.5",
       });
-      lbl.textContent = frac === 0 ? "0" : formatShortDuration(maxSec * frac);
+      lbl.textContent = frac === 0 ? "0" : formatShortMetricValue(maxSec * frac, metric);
       svg.appendChild(lbl);
     }
 
@@ -1331,7 +1361,7 @@
           class: pt.drillMonth ? "me-trend-dot" : "",
         });
         const t = svgEl("title");
-        t.textContent = `${pt.key}：${formatDuration(pt.totalSec)}${pt.drillMonth ? "（點擊切換至該月）" : ""}`;
+        t.textContent = `${pt.key}：${formatMetricValue(pt.totalSec, metric)}${pt.drillMonth ? "（點擊切換至該月）" : ""}`;
         rect.appendChild(t);
         if (pt.drillMonth) {
           rect.addEventListener("click", () => {
@@ -1356,7 +1386,7 @@
             "font-size": "11",
             "font-weight": "700",
           });
-          valLbl.textContent = formatShortDuration(pt.totalSec);
+          valLbl.textContent = formatShortMetricValue(pt.totalSec, metric);
           svg.appendChild(valLbl);
         }
       });
@@ -1389,7 +1419,7 @@
             });
             const pct = pt.totalSec > 0 ? Math.round((mSec / pt.totalSec) * 100) : 0;
             const t = svgEl("title");
-            t.textContent = `${pt.key} · ${info?.name || cid}：${formatDuration(mSec)} / 全體 ${formatDuration(pt.totalSec)}（${pct}%）`;
+            t.textContent = `${pt.key} · ${info?.name || cid}：${formatMetricValue(mSec, metric)} / 全體 ${formatMetricValue(pt.totalSec, metric)}（${pct}%）`;
             rect.appendChild(t);
             svg.appendChild(rect);
             if (n <= 2 && keys.length <= 14) {
@@ -1401,7 +1431,7 @@
                 "font-size": "10.5",
                 "font-weight": "700",
               });
-              valLbl.textContent = formatShortDuration(mSec);
+              valLbl.textContent = formatShortMetricValue(mSec, metric);
               svg.appendChild(valLbl);
             }
           });
@@ -1457,7 +1487,7 @@
             });
             const pct = pt.totalSec > 0 ? Math.round((pt.mSec / pt.totalSec) * 100) : 0;
             const t = svgEl("title");
-            t.textContent = `${pt.key} · ${info?.name || cid}：${formatDuration(pt.mSec)} / 全體 ${formatDuration(pt.totalSec)}（${pct}%）`;
+            t.textContent = `${pt.key} · ${info?.name || cid}：${formatMetricValue(pt.mSec, metric)} / 全體 ${formatMetricValue(pt.totalSec, metric)}（${pct}%）`;
             dot.appendChild(t);
             svg.appendChild(dot);
           });
@@ -1475,7 +1505,7 @@
             class: "me-trend-dot",
           });
           const t = svgEl("title");
-          t.textContent = `${pt.key}：${formatDuration(pt.totalSec)}${pt.drillMonth ? "（點擊切換至該月）" : ""}`;
+          t.textContent = `${pt.key}：${formatMetricValue(pt.totalSec, metric)}${pt.drillMonth ? "（點擊切換至該月）" : ""}`;
           dot.appendChild(t);
           if (pt.drillMonth) {
             dot.addEventListener("click", () => {

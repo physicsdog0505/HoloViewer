@@ -985,10 +985,37 @@ async function handleGetDashboard(request, env, url) {
       ).bind(userId, ...filterChannelIds, dailyStartDate, dailyEndDate, ...srcBind)
     : null;
 
-  const [recentRes, dailyRes, dailyMembersRes, favRes] = await Promise.all([
+  const dailyStartTs = Math.floor(Date.parse(`${dailyStartDate}T00:00:00+08:00`) / 1000);
+  const dailyEndTs = dailyEndDate === "9999-12-31"
+    ? now + 86400
+    : Math.floor(Date.parse(`${dailyEndDate}T23:59:59+08:00`) / 1000);
+
+  const dailyCountsStmt = env.USER_DB.prepare(
+    `SELECT strftime('%Y-%m-%d', last_watched_at + 28800, 'unixepoch') AS stat_date,
+            SUM(watch_count) AS watch_count, COUNT(DISTINCT video_id) AS video_count
+     FROM watch_history
+     WHERE user_id = ? AND last_watched_at >= ? AND last_watched_at <= ?${srcClause}
+     GROUP BY stat_date
+     ORDER BY stat_date ASC`
+  ).bind(userId, dailyStartTs, dailyEndTs, ...srcBind);
+
+  const dailyCountsMembersStmt = filterChannelIds.length > 0
+    ? env.USER_DB.prepare(
+        `SELECT channel_id, strftime('%Y-%m-%d', last_watched_at + 28800, 'unixepoch') AS stat_date,
+                SUM(watch_count) AS watch_count, COUNT(DISTINCT video_id) AS video_count
+         FROM watch_history
+         WHERE user_id = ? AND channel_id IN (${chPlaceholders}) AND last_watched_at >= ? AND last_watched_at <= ?${srcClause}
+         GROUP BY channel_id, stat_date
+         ORDER BY stat_date ASC`
+      ).bind(userId, ...filterChannelIds, dailyStartTs, dailyEndTs, ...srcBind)
+    : null;
+
+  const [recentRes, dailyRes, dailyMembersRes, dailyCountsRes, dailyCountsMembersRes, favRes] = await Promise.all([
     recentStmt.all(),
     dailyTotalStmt.all(),
     dailyMembersStmt ? dailyMembersStmt.all() : Promise.resolve({ results: [] }),
+    dailyCountsStmt.all(),
+    dailyCountsMembersStmt ? dailyCountsMembersStmt.all() : Promise.resolve({ results: [] }),
     env.USER_DB.prepare(
       "SELECT target_type, target_id, is_primary, meta_json, created_at FROM favorites WHERE user_id = ? ORDER BY created_at DESC"
     )
@@ -996,10 +1023,48 @@ async function handleGetDashboard(request, env, url) {
       .all(),
   ]);
 
-  const dailyByChannel = {};
+  const dailyByDateMap = new Map();
+  for (const r of dailyRes.results || []) {
+    dailyByDateMap.set(r.stat_date, {
+      stat_date: r.stat_date,
+      watch_seconds: Number(r.watch_seconds || 0),
+      watch_count: 0,
+      video_count: 0,
+    });
+  }
+  for (const r of dailyCountsRes.results || []) {
+    const d = r.stat_date;
+    if (!d || d < dailyStartDate || d > dailyEndDate) continue;
+    const prev = dailyByDateMap.get(d) || { stat_date: d, watch_seconds: 0, watch_count: 0, video_count: 0 };
+    prev.watch_count = Number(r.watch_count || 0);
+    prev.video_count = Number(r.video_count || 0);
+    dailyByDateMap.set(d, prev);
+  }
+  const mergedDailyRows = Array.from(dailyByDateMap.values()).sort((a, b) => a.stat_date.localeCompare(b.stat_date));
+
+  const dailyByChannelMap = new Map();
   for (const r of dailyMembersRes.results || []) {
-    if (!dailyByChannel[r.channel_id]) dailyByChannel[r.channel_id] = [];
-    dailyByChannel[r.channel_id].push({ stat_date: r.stat_date, watch_seconds: Number(r.watch_seconds || 0) });
+    if (!dailyByChannelMap.has(r.channel_id)) dailyByChannelMap.set(r.channel_id, new Map());
+    dailyByChannelMap.get(r.channel_id).set(r.stat_date, {
+      stat_date: r.stat_date,
+      watch_seconds: Number(r.watch_seconds || 0),
+      watch_count: 0,
+      video_count: 0,
+    });
+  }
+  for (const r of dailyCountsMembersRes.results || []) {
+    const d = r.stat_date;
+    if (!d || d < dailyStartDate || d > dailyEndDate) continue;
+    if (!dailyByChannelMap.has(r.channel_id)) dailyByChannelMap.set(r.channel_id, new Map());
+    const chMap = dailyByChannelMap.get(r.channel_id);
+    const prev = chMap.get(d) || { stat_date: d, watch_seconds: 0, watch_count: 0, video_count: 0 };
+    prev.watch_count = Number(r.watch_count || 0);
+    prev.video_count = Number(r.video_count || 0);
+    chMap.set(d, prev);
+  }
+  const dailyByChannel = {};
+  for (const [cid, chMap] of dailyByChannelMap.entries()) {
+    dailyByChannel[cid] = Array.from(chMap.values()).sort((a, b) => a.stat_date.localeCompare(b.stat_date));
   }
 
   // When the user has <= 6 days of span in this range, also return hourly breakdown
@@ -1007,7 +1072,7 @@ async function handleGetDashboard(request, env, url) {
   let hourlyDate = null;
   let hourly = [];
   const hourlyByChannel = {};
-  const dailyRows = dailyRes.results || [];
+  const dailyRows = mergedDailyRows;
   const firstDay = dailyRows.length > 0 ? dailyRows[0]?.stat_date : null;
   const lastDay = dailyRows.length > 0 ? dailyRows[dailyRows.length - 1]?.stat_date : null;
   const spanDays = firstDay && lastDay
@@ -1016,6 +1081,8 @@ async function handleGetDashboard(request, env, url) {
   if (firstDay && lastDay && spanDays >= 1 && spanDays <= 6) {
     hourlyDate = dailyRows.length === 1 ? firstDay : `${firstDay}..${lastDay}`;
     try {
+      const hStartTs = Math.floor(Date.parse(`${firstDay}T00:00:00+08:00`) / 1000);
+      const hEndTs = Math.floor(Date.parse(`${lastDay}T23:59:59+08:00`) / 1000);
       const hourlyTotalStmt = env.USER_DB.prepare(
         `SELECT stat_date, stat_hour, SUM(watch_seconds) AS watch_seconds
          FROM watch_hourly_stats
@@ -1032,22 +1099,68 @@ async function handleGetDashboard(request, env, url) {
              ORDER BY stat_date ASC, stat_hour ASC`
           ).bind(userId, ...filterChannelIds, firstDay, lastDay, ...srcBind)
         : null;
-      const [hRes, hMemRes] = await Promise.all([
+      const hourlyCountsStmt = env.USER_DB.prepare(
+        `SELECT strftime('%Y-%m-%d', last_watched_at + 28800, 'unixepoch') AS stat_date,
+                CAST(strftime('%H', last_watched_at + 28800, 'unixepoch') AS INTEGER) AS stat_hour,
+                SUM(watch_count) AS watch_count, COUNT(DISTINCT video_id) AS video_count
+         FROM watch_history
+         WHERE user_id = ? AND last_watched_at >= ? AND last_watched_at <= ?${srcClause}
+         GROUP BY stat_date, stat_hour`
+      ).bind(userId, hStartTs, hEndTs, ...srcBind);
+      const hourlyCountsMembersStmt = filterChannelIds.length > 0
+        ? env.USER_DB.prepare(
+            `SELECT channel_id,
+                    strftime('%Y-%m-%d', last_watched_at + 28800, 'unixepoch') AS stat_date,
+                    CAST(strftime('%H', last_watched_at + 28800, 'unixepoch') AS INTEGER) AS stat_hour,
+                    SUM(watch_count) AS watch_count, COUNT(DISTINCT video_id) AS video_count
+             FROM watch_history
+             WHERE user_id = ? AND channel_id IN (${chPlaceholders}) AND last_watched_at >= ? AND last_watched_at <= ?${srcClause}
+             GROUP BY channel_id, stat_date, stat_hour`
+          ).bind(userId, ...filterChannelIds, hStartTs, hEndTs, ...srcBind)
+        : null;
+      const [hRes, hMemRes, hCntRes, hCntMemRes] = await Promise.all([
         hourlyTotalStmt.all(),
         hourlyMembersStmt ? hourlyMembersStmt.all() : Promise.resolve({ results: [] }),
+        hourlyCountsStmt.all(),
+        hourlyCountsMembersStmt ? hourlyCountsMembersStmt.all() : Promise.resolve({ results: [] }),
       ]);
-      hourly = (hRes.results || []).map((r) => ({
-        stat_date: String(r.stat_date || firstDay),
-        stat_hour: Number(r.stat_hour || 0),
-        watch_seconds: Number(r.watch_seconds || 0),
-      }));
+      const hMap = new Map();
+      for (const r of hRes.results || []) {
+        const sd = String(r.stat_date || firstDay);
+        const hr = Number(r.stat_hour || 0);
+        hMap.set(`${sd}|${hr}`, { stat_date: sd, stat_hour: hr, watch_seconds: Number(r.watch_seconds || 0), watch_count: 0, video_count: 0 });
+      }
+      for (const r of hCntRes.results || []) {
+        const sd = String(r.stat_date || firstDay);
+        const hr = Number(r.stat_hour || 0);
+        const key = `${sd}|${hr}`;
+        const prev = hMap.get(key) || { stat_date: sd, stat_hour: hr, watch_seconds: 0, watch_count: 0, video_count: 0 };
+        prev.watch_count = Number(r.watch_count || 0);
+        prev.video_count = Number(r.video_count || 0);
+        hMap.set(key, prev);
+      }
+      hourly = Array.from(hMap.values()).sort((a, b) => a.stat_date.localeCompare(b.stat_date) || a.stat_hour - b.stat_hour);
+
+      const hChMap = new Map();
       for (const r of hMemRes.results || []) {
-        if (!hourlyByChannel[r.channel_id]) hourlyByChannel[r.channel_id] = [];
-        hourlyByChannel[r.channel_id].push({
-          stat_date: String(r.stat_date || firstDay),
-          stat_hour: Number(r.stat_hour || 0),
-          watch_seconds: Number(r.watch_seconds || 0),
-        });
+        const sd = String(r.stat_date || firstDay);
+        const hr = Number(r.stat_hour || 0);
+        if (!hChMap.has(r.channel_id)) hChMap.set(r.channel_id, new Map());
+        hChMap.get(r.channel_id).set(`${sd}|${hr}`, { stat_date: sd, stat_hour: hr, watch_seconds: Number(r.watch_seconds || 0), watch_count: 0, video_count: 0 });
+      }
+      for (const r of hCntMemRes.results || []) {
+        const sd = String(r.stat_date || firstDay);
+        const hr = Number(r.stat_hour || 0);
+        if (!hChMap.has(r.channel_id)) hChMap.set(r.channel_id, new Map());
+        const chMap = hChMap.get(r.channel_id);
+        const key = `${sd}|${hr}`;
+        const prev = chMap.get(key) || { stat_date: sd, stat_hour: hr, watch_seconds: 0, watch_count: 0, video_count: 0 };
+        prev.watch_count = Number(r.watch_count || 0);
+        prev.video_count = Number(r.video_count || 0);
+        chMap.set(key, prev);
+      }
+      for (const [cid, chMap] of hChMap.entries()) {
+        hourlyByChannel[cid] = Array.from(chMap.values()).sort((a, b) => a.stat_date.localeCompare(b.stat_date) || a.stat_hour - b.stat_hour);
       }
     } catch {
       // Graceful fallback if watch_hourly_stats table is not yet migrated
@@ -1081,7 +1194,7 @@ async function handleGetDashboard(request, env, url) {
     },
     channels,
     recent: recentRes.results || [],
-    daily: dailyRes.results || [],
+    daily: mergedDailyRows,
     daily_by_channel: dailyByChannel,
     hourly_date: hourlyDate,
     hourly,
