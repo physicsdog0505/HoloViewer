@@ -1263,6 +1263,117 @@
     },
   });
 
+  // Site-wide AI remote navigation bridge for non-/m/ and non-/viewer/ pages (e.g. /, /history, /collab, /daily/, /oshi/, /me/)
+  (function installSiteAiNavigateBridge() {
+    const p = location.pathname || "/";
+    if (p === "/m" || p.startsWith("/m/") || p === "/viewer" || p.startsWith("/viewer/")) return;
+    let ws = null;
+    let reconnectTimer = null;
+    let retryMs = 3000;
+    let shouldConnect = false;
+
+    function sendSiteState() {
+      if (!ws || ws.readyState !== 1) return;
+      try {
+        ws.send(
+          JSON.stringify({
+            type: "state",
+            state: {
+              url: `${location.pathname}${location.search}${location.hash}`,
+              pathname: location.pathname,
+              title: document.title || "",
+              client_version: "20261228-site1",
+            },
+          })
+        );
+      } catch {}
+    }
+
+    function teardown() {
+      if (reconnectTimer) {
+        clearTimeout(reconnectTimer);
+        reconnectTimer = null;
+      }
+      if (ws) {
+        try {
+          ws.close(1000, "logout_or_unload");
+        } catch {}
+        ws = null;
+      }
+    }
+
+    function connect() {
+      if (!shouldConnect || ws) return;
+      const proto = location.protocol === "https:" ? "wss:" : "ws:";
+      try {
+        const sock = new WebSocket(`${proto}//${location.host}/ai/v1/site/ws?v=20261228-site1&caps=navigate`);
+        ws = sock;
+        sock.addEventListener("open", () => {
+          retryMs = 3000;
+          sendSiteState();
+        });
+        sock.addEventListener("message", (ev) => {
+          let msg;
+          try {
+            msg = JSON.parse(ev.data);
+          } catch {
+            return;
+          }
+          if (msg?.type === "ai_ctrl_command" && msg.command) {
+            const cmd = msg.command;
+            const cmdId = cmd.command_id || "";
+            const action = String(cmd.action || "").trim().toLowerCase();
+            if (action === "navigate") {
+              const targetPath = String(cmd.url || cmd.path || "").trim();
+              if (!targetPath.startsWith("/") || targetPath.startsWith("//") || /[\r\n\t\\]/.test(targetPath)) {
+                if (sock.readyState === 1) {
+                  sock.send(JSON.stringify({ type: "ack", command_id: cmdId, ok: false, error: "invalid_internal_url" }));
+                }
+                return;
+              }
+              if (sock.readyState === 1) {
+                sock.send(JSON.stringify({ type: "ack", command_id: cmdId, ok: true }));
+              }
+              setTimeout(() => {
+                window.location.assign(targetPath);
+              }, 60);
+            } else if (sock.readyState === 1) {
+              sock.send(JSON.stringify({ type: "ack", command_id: cmdId, ok: false, error: `unsupported_action:${action}` }));
+            }
+          }
+        });
+        sock.addEventListener("close", () => {
+          if (ws === sock) ws = null;
+          if (shouldConnect) {
+            reconnectTimer = setTimeout(() => {
+              reconnectTimer = null;
+              connect();
+            }, retryMs);
+            retryMs = Math.min(30000, Math.round(retryMs * 1.6));
+          }
+        });
+        sock.addEventListener("error", () => {
+          try {
+            sock.close();
+          } catch {}
+        });
+      } catch {
+        ws = null;
+      }
+    }
+
+    const syncAuth = (st) => {
+      const authed = Boolean(st?.authenticated);
+      shouldConnect = authed;
+      if (authed) connect();
+      else teardown();
+    };
+    listeners.add(syncAuth);
+    syncAuth(getPublicState());
+    window.addEventListener("popstate", sendSiteState);
+    window.addEventListener("beforeunload", teardown);
+  })();
+
   if (document.readyState === "loading") {
     document.addEventListener("DOMContentLoaded", boot, { once: true });
   } else {

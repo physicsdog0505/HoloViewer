@@ -1244,6 +1244,7 @@ export default {
     if (
       url.pathname.startsWith("/ai/v1/player/") ||
       url.pathname.startsWith("/ai/v1/viewer/") ||
+      url.pathname.startsWith("/ai/v1/site/") ||
       url.pathname === "/ai/v1/navigate" ||
       url.pathname === "/ai/v1/navigate/"
     ) {

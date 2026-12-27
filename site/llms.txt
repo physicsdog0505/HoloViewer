@@ -66,13 +66,13 @@
       - Grid24 8 種預設版型：`auto`（自動滿版＋右側聊天室）、`focus-2`（1 大＋2 小＋聊天室）、`focus-4`（1 大＋4 小＋聊天室）、`stage-strip`（1 大＋底排小窗＋右側聊天室）、`dual-chat`（雙主畫面＋右側聊天室）、`twin-4`（2 大＋4 小＋右側聊天室）、`grid-5-center`（5 窗＋中下聊天室）、`equal-full`（全畫面等分／無聊天室）。切換版型時預設保留目前大窗與已顯示成員，亦可選帶 `members`（成員別名或 `video_id` 陣列）指定各格順序。例：`{ "action": "set_layout", "layout": "dual-chat", "members": ["蘿蔔子", "水宮樞"] }`
   - 同分頁瀏覽器代理亦可直接呼叫 `window.HoloViewerControl.setMain('蘿蔔子')`、`window.HoloViewerControl.adjustVolume('486', -30)`、`window.HoloViewerControl.mixAudio(25, [{ member: '486', volume: 100 }])`。
 
-### 5. 跨頁面分頁導航（只用同一個分頁在 `/m/`、`/viewer/` 與全站間切換）
+### 5. 跨頁面分頁導航（只用同一個分頁在首頁、`/m/`、`/viewer/` 與全站間自由切換）
 - **統一導航端點（推薦）**：`POST https://holodocchi.com/ai/v1/navigate`
-  - 自動將導航指令送往任一已連線的 HoloDocchi 分頁（`/m/` 或 `/viewer/`），不需先猜使用者目前停在哪一頁；亦可在 `/ai/v1/player/command` 或 `/ai/v1/viewer/command` 中送 `{ "action": "navigate", "url": "/viewer/?streams=..." }`。
-  - **請求範例**：`{ "url": "/viewer/?streams=V21gyEuwdzQ,fazvmuyUG10&day=2026-12-26" }` 或 `{ "url": "/m/pl/pl_6ApP5oOWETeZiAMQ" }`
+  - 全站所有頁面（首頁 `/`、`/history`、`/collab`、`/daily/`、`/oshi/`、`/me/`、`/m/`、`/viewer/`）在登入後皆會自動連線遙控通道不斷線；`POST /ai/v1/navigate` 會自動把導航指令送到最新活躍分頁（亦可查 `GET https://holodocchi.com/ai/v1/site/state` 確認非播放器頁面目前所在路徑）。
+  - **請求範例**：`{ "url": "/viewer/?streams=V21gyEuwdzQ,fazvmuyUG10&day=2026-12-26" }`、`{ "url": "/" }` 或 `{ "url": "/m/pl/pl_6ApP5oOWETeZiAMQ" }`
   - **安全限制**：只允許站內相對路徑（`/` 開頭）或 `https://holodocchi.com` 同源網址，任何外部網域、`//` 或非安全協定一律回 `400 external_url_forbidden`。
-  - **自動重連**：跳轉至 `/viewer/` 或 `/m/` 後，新頁面會自動重新連線對應通道，請稍候 1–2 秒呼叫 `GET /ai/v1/viewer/state` 或 `GET /ai/v1/player/state` 確認 `connected_clients >= 1` 後即可繼續下指令（全程不需開新分頁、不需手動重整）。
-  - **無連線分頁**：若目前沒有任何已連線分頁，會回傳 HTTP `409` 與 `error: "no_connected_client"`，請提示使用者先在已登入瀏覽器開啟 `https://holodocchi.com/m/` 或 `https://holodocchi.com/viewer/`。
+  - **自動重連**：跳轉至目標頁面後會自動重新連線對應通道（`viewer` / `player` / `site`），請稍候 1–2 秒呼叫對應 `state` 端點確認 `connected_clients >= 1` 後即可繼續下指令（全程不需開新分頁、不需手動重整）。
+  - **無連線分頁**：若目前沒有任何已連線分頁，會回傳 HTTP `409` 與 `error: "no_connected_client"`，請提示使用者先在已登入瀏覽器開啟 `https://holodocchi.com/`。
 
 ### 6. 授權方式（寫入、播放控制、多視角控制、導航與讀取私人歌單必備，必須為擁有者）
 - **方式 A（外部 AI / 腳本推薦）**：請使用者登入後前往 https://holodocchi.com/me/ →「隱私與設定」→「AI 代理存取權杖（AI Token）」產生個人權杖（`hdat_...`，有效 90 天，可隨時重發或撤銷），呼叫時帶入 Header：`Authorization: Bearer hdat_...`（或 `X-HoloDocchi-Token: hdat_...`）。

@@ -372,10 +372,11 @@ export async function handleAiPlayerApiRoute(request, env, url) {
   const isNavigate = url.pathname === "/ai/v1/navigate" || url.pathname === "/ai/v1/navigate/";
   const isPlayer = url.pathname.startsWith("/ai/v1/player/");
   const isViewer = url.pathname.startsWith("/ai/v1/viewer/");
-  if (!isNavigate && !isPlayer && !isViewer) return null;
-  const channel = isNavigate ? "any" : isViewer ? "viewer" : "player";
-  const prefix = isViewer ? "/ai/v1/viewer/" : "/ai/v1/player/";
-  const pageHintUrl = isViewer ? "https://holodocchi.com/viewer/" : "https://holodocchi.com/m/";
+  const isSite = url.pathname.startsWith("/ai/v1/site/");
+  if (!isNavigate && !isPlayer && !isViewer && !isSite) return null;
+  const channel = isNavigate ? "any" : isViewer ? "viewer" : isSite ? "site" : "player";
+  const prefix = isViewer ? "/ai/v1/viewer/" : isSite ? "/ai/v1/site/" : "/ai/v1/player/";
+  const pageHintUrl = isViewer ? "https://holodocchi.com/viewer/" : isSite ? "https://holodocchi.com/" : "https://holodocchi.com/m/";
 
   if (request.method === "OPTIONS") {
     return new Response(null, {

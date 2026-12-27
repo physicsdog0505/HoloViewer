@@ -1509,12 +1509,12 @@ export class MusicRadioRoomDO {
 
   async handleAiControlFetch(request, url) {
     const rawChannel = url.searchParams.get("channel");
-    const channel = rawChannel === "viewer" ? "viewer" : rawChannel === "any" ? "any" : "player";
-    const targetKind = channel === "viewer" ? "ai_viewer" : "ai_player";
+    const channel = rawChannel === "viewer" ? "viewer" : rawChannel === "site" ? "site" : rawChannel === "any" ? "any" : "player";
+    const targetKind = channel === "viewer" ? "ai_viewer" : channel === "site" ? "ai_site" : "ai_player";
     const getChannelSockets = () =>
       this.getActiveSockets().filter((ws) => {
         const k = this.getSocketMeta(ws)?.kind;
-        if (channel === "any") return k === "ai_player" || k === "ai_viewer";
+        if (channel === "any") return k === "ai_player" || k === "ai_viewer" || k === "ai_site";
         return k === targetKind;
       });
 
@@ -1557,8 +1557,18 @@ export class MusicRadioRoomDO {
 
     if (url.pathname === "/_ai-ctrl/state" && request.method === "GET") {
       const sockets = getChannelSockets();
-      const st = channel === "viewer" ? this.aiViewerState || null : this.aiPlayerState || null;
-      const ack = channel === "viewer" ? this.aiViewerLastAck || null : this.aiLastAck || null;
+      const st =
+        channel === "viewer"
+          ? this.aiViewerState || null
+          : channel === "site"
+            ? this.aiSiteState || null
+            : this.aiPlayerState || null;
+      const ack =
+        channel === "viewer"
+          ? this.aiViewerLastAck || null
+          : channel === "site"
+            ? this.aiSiteLastAck || null
+            : this.aiLastAck || null;
       return new Response(
         JSON.stringify({
           ok: true,
@@ -1627,13 +1637,15 @@ export class MusicRadioRoomDO {
       return;
     }
     const aiMeta = this.getSocketMeta(ws);
-    if (aiMeta?.kind === "ai_player" || aiMeta?.kind === "ai_viewer") {
+    if (aiMeta?.kind === "ai_player" || aiMeta?.kind === "ai_viewer" || aiMeta?.kind === "ai_site") {
       const isViewer = aiMeta.kind === "ai_viewer";
+      const isSite = aiMeta.kind === "ai_site";
       if (msg?.type === "ping") {
         this.sendToSocket(ws, { type: "pong", server_now_ms: Date.now() });
       } else if (msg?.type === "state" && msg.state && typeof msg.state === "object") {
         const nextSt = { ...msg.state, updated_at: Math.floor(Date.now() / 1000) };
         if (isViewer) this.aiViewerState = nextSt;
+        else if (isSite) this.aiSiteState = nextSt;
         else this.aiPlayerState = nextSt;
       } else if (msg?.type === "ack" && msg.command_id) {
         const nextAck = {
@@ -1643,6 +1655,7 @@ export class MusicRadioRoomDO {
           at: Math.floor(Date.now() / 1000),
         };
         if (isViewer) this.aiViewerLastAck = nextAck;
+        else if (isSite) this.aiSiteLastAck = nextAck;
         else this.aiLastAck = nextAck;
       }
       return;
@@ -1908,7 +1921,7 @@ export class MusicRadioRoomDO {
     try {
       ws.close(1000, "closed");
     } catch {}
-    if (meta?.kind === "ai_player" || meta?.kind === "ai_viewer") return;
+    if (meta?.kind === "ai_player" || meta?.kind === "ai_viewer" || meta?.kind === "ai_site") return;
 
     const nowMs = Date.now();
     if (meta.role === "host" && this.findHostSockets().length === 0) {
