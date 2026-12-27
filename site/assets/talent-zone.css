@@ -1183,9 +1183,30 @@ html[data-theme="dark"] .tz-art-switcher {
   }
 }
 
-@media (max-width: 580px) {
+@media (max-width: 760px) {
+  .tz-recent-strip {
+    margin: 4px 0 18px;
+  }
   .tz-recent-grid {
-    grid-template-columns: 1fr;
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 12px;
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    scroll-snap-type: x mandatory;
+    scroll-padding-left: 14px;
+    -webkit-overflow-scrolling: touch;
+    margin: 0 -14px;
+    padding: 2px 14px 10px;
+    scrollbar-width: none;
+  }
+  .tz-recent-grid::-webkit-scrollbar {
+    display: none;
+  }
+  .tz-recent-grid > * {
+    flex: 0 0 82%;
+    max-width: 320px;
+    scroll-snap-align: start;
   }
 }
 
