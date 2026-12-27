@@ -5324,7 +5324,35 @@ if(mixerController && window.createHoloViewerControls && window.crypto?.randomUU
    }else if(action==='set_master_volume'){
     const vol=Math.max(0,Math.min(100,Math.round(Number(cmd.volume))));
     if(mixerController?.setMasterVolume)mixerController.setMasterVolume(vol);
-    else if(players[0])try{players[0].setVolume(vol);}catch{}
+    const applyNow=()=>{
+     if(watchMode==='multi'&&streams.length>1&&mixerController){
+      for(let i=0;i<streams.length;i++){
+       const p=players[i];
+       if(!p||typeof p.setVolume!=='function')continue;
+       const card=playerCards[i];
+       const concealed=focusConcealsIndex(i)||(layout==='grid24'&&card&&!card.classList.contains('grid24-cell'));
+       if(concealed)continue;
+       const out=Number(mixerController.getOutputForIndex?.(i));
+       const targetVol=Number.isFinite(out)?out:vol;
+       try{
+        p.setVolume(targetVol);
+        if(targetVol>0&&p.isMuted?.()!==false)p.unMute?.();
+        else if(targetVol===0&&p.isMuted?.()!==true)p.mute?.();
+       }catch{}
+      }
+     }else{
+      const p=players[primaryIndex]||players[0];
+      if(p&&typeof p.setVolume==='function'){
+       try{
+        p.setVolume(vol);
+        if(vol>0&&p.isMuted?.()!==false)p.unMute?.();
+        else if(vol===0&&p.isMuted?.()!==true)p.mute?.();
+       }catch{}
+      }
+     }
+    };
+    applyNow();
+    setTimeout(applyNow,150);
    }else if(action==='play_all'){
     playViewerAll();
    }else if(action==='pause_all'){
