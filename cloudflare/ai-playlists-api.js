@@ -171,7 +171,7 @@ function computeTrackBoundaryHints(cues, effectiveStart, effectiveEnd) {
     if (!lastLyricCue) {
       for (let i = aroundEndRaw.length - 1; i >= 0; i--) {
         const c = aroundEndRaw[i];
-        if (c.start_ms > (effectiveEnd + 2) * 1000) continue;
+        if (c.start_ms > (effectiveEnd - 0.5) * 1000) continue;
         const text = cleanCueText(c.zh_tw || c.text || "");
         if (!text) continue;
         lastLyricCue = formatCueCompact(c);
