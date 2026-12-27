@@ -5352,8 +5352,25 @@ if(mixerController && window.createHoloViewerControls && window.crypto?.randomUU
     if(streams.length>1&&watchMode!=='multi'){
      switchWatchMode('multi');
     }
+    let preferredVids=null;
+    if(Array.isArray(cmd.members)&&cmd.members.length){
+     preferredVids=[];
+     for(const m of cmd.members){
+      const s=String(m||'').trim();
+      const idx=/^[A-Za-z0-9_-]{11}$/.test(s)
+       ? resolveTargetIndex({video_id:s})
+       : resolveTargetIndex({member:s});
+      if(idx>=0&&streams[idx]?.videoId&&!preferredVids.includes(streams[idx].videoId)){
+       preferredVids.push(streams[idx].videoId);
+      }
+     }
+    }
     if(['primary','equal','focus','grid24'].includes(lay)){
      setLayoutPreset(lay);
+     if(lay==='grid24'&&preferredVids&&preferredVids.length&&grid24Controller?.applyPreset){
+      grid24Controller.applyPreset(grid24Controller.getActivePreset?.()||'auto',preferredVids);
+      updateUrl();
+     }
     }else if(GRID24_PRESET_ID_SET.has(lay)){
      if(layout!=='grid24'||!grid24Controller?.isActive?.()){
       setLayoutPreset('grid24');
@@ -5361,7 +5378,11 @@ if(mixerController && window.createHoloViewerControls && window.crypto?.randomUU
      if(!grid24Controller?.isActive?.()){
       throw new Error('grid24_unavailable_in_current_viewport');
      }
-     grid24Controller.applyPreset(lay);
+     grid24Controller.applyPreset(lay,preferredVids);
+     if(preferredVids&&preferredVids.length){
+      const firstIdx=streams.findIndex(s=>s.videoId===preferredVids[0]);
+      if(firstIdx>=0)primaryIndex=firstIdx;
+     }
      updateUrl();
     }else{
      throw new Error(`invalid_layout:${lay}`);

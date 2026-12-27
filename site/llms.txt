@@ -63,7 +63,7 @@
     - `listen_only`（只聽該台）、`set_muted`（`muted`: true/false）、`set_master_volume`（`volume`: 0–100）、`play_all`、`pause_all`、`resume_carousel`、`set_carousel`（`enabled`: true/false, `interval_seconds`: 10–60）、`set_immersive`（`enabled`: true/false）、`set_ptt_font_size`（`size`: 12–26 px）、`set_subtitle`（`enabled`: true/false）、`seek`（`seconds`，省略目標時預設對主視角與全部可見視角依開播時間差同步跳秒並對齊 PTT 歷史推文；可選 `member`/`video_id`、`sync_all`、`autoplay`）、`set_sidebar`（`hidden`/`ptt`/`youtube`/`music`/`transcript`）。
     - `set_layout`（切換多視角版型，清單亦會回傳於 `GET /ai/v1/viewer/state` 的 `available_layouts`）：
       - 基礎版型：`primary`（主視角輪播）、`equal`（平均排列）、`focus`（鎖定主視角）、`grid24`（24 格自由排版）
-      - Grid24 8 種預設版型：`auto`（自動滿版＋右側聊天室）、`focus-2`（1 大＋2 小＋聊天室）、`focus-4`（1 大＋4 小＋聊天室）、`stage-strip`（1 大＋底排小窗＋右側聊天室）、`dual-chat`（雙主畫面＋右側聊天室）、`twin-4`（2 大＋4 小＋右側聊天室）、`grid-5-center`（5 窗＋中下聊天室）、`equal-full`（全畫面等分／無聊天室）。例：`{ "action": "set_layout", "layout": "focus-4" }`
+      - Grid24 8 種預設版型：`auto`（自動滿版＋右側聊天室）、`focus-2`（1 大＋2 小＋聊天室）、`focus-4`（1 大＋4 小＋聊天室）、`stage-strip`（1 大＋底排小窗＋右側聊天室）、`dual-chat`（雙主畫面＋右側聊天室）、`twin-4`（2 大＋4 小＋右側聊天室）、`grid-5-center`（5 窗＋中下聊天室）、`equal-full`（全畫面等分／無聊天室）。切換版型時預設保留目前大窗與已顯示成員，亦可選帶 `members`（成員別名或 `video_id` 陣列）指定各格順序。例：`{ "action": "set_layout", "layout": "dual-chat", "members": ["蘿蔔子", "水宮樞"] }`
   - 同分頁瀏覽器代理亦可直接呼叫 `window.HoloViewerControl.setMain('蘿蔔子')`、`window.HoloViewerControl.adjustVolume('486', -30)`、`window.HoloViewerControl.mixAudio(25, [{ member: '486', volume: 100 }])`。
 
 ### 5. 跨頁面分頁導航（只用同一個分頁在 `/m/`、`/viewer/` 與全站間切換）

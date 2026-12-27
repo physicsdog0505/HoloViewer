@@ -327,6 +327,17 @@ function validateAndNormalizeViewerCommand(body, requestOrigin) {
       return { error: "invalid_layout", allowed_layouts: Array.from(ALLOWED_VIEWER_LAYOUTS) };
     }
     cmd.layout = lay;
+    const rawMembers = Array.isArray(body.members)
+      ? body.members
+      : Array.isArray(body.video_ids)
+        ? body.video_ids
+        : null;
+    if (rawMembers && rawMembers.length > 0) {
+      cmd.members = rawMembers
+        .map((m) => String(m || "").trim().slice(0, 60))
+        .filter(Boolean)
+        .slice(0, 24);
+    }
   } else if (action === "set_immersive") {
     if (typeof body.enabled !== "boolean") return { error: "invalid_enabled", hint: "enabled 必須為 true 或 false。" };
     cmd.enabled = body.enabled;

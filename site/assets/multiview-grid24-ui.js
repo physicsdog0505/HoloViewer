@@ -676,15 +676,35 @@
    'twin-4':6
   };
 
-  function applyPreset(presetName){
+  function applyPreset(presetName,preferredVideoIds=null){
    activeFamily=presetName||'auto';
    const avail=allAvailableVideoIds();
-   if(PRESET_CAPS[presetName]){
-    const cap=PRESET_CAPS[presetName];
+   const availSet=new Set(avail);
+   // Build ordered video list: explicit preferredVideoIds > currently visible cells (largest first) > remaining avail
+   const ordered=[];
+   const seen=new Set();
+   const pushVid=vid=>{
+    if(vid&&availSet.has(vid)&&!seen.has(vid)){seen.add(vid);ordered.push(vid);}
+   };
+   if(Array.isArray(preferredVideoIds)&&preferredVideoIds.length){
+    preferredVideoIds.forEach(pushVid);
+   }else{
+    const curVisible=cells
+     .filter(c=>c&&c.kind==='video'&&c.videoId)
+     .slice()
+     .sort((a,b)=>((Number(b.w)||0)*(Number(b.h)||0))-((Number(a.w)||0)*(Number(a.h)||0))||a.y-b.y||a.x-b.x);
+    curVisible.forEach(c=>pushVid(c.videoId));
+   }
+   avail.forEach(pushVid);
+
+   const cap=PRESET_CAPS[presetName]||null;
+   let shownVids=ordered;
+   if(cap){
+    shownVids=ordered.slice(0,cap);
     standbyVideoIds.clear();
     const players=getPlayers()||[];
     const streams=getStreams()||[];
-    avail.slice(cap).forEach(vid=>{
+    ordered.slice(cap).forEach(vid=>{
      standbyVideoIds.add(vid);
      const idx=streams.findIndex(s=>s.videoId===vid);
      if(idx>=0){try{players[idx]?.pauseVideo?.()}catch{}}
@@ -696,7 +716,7 @@
    if(typeof onSyncSidebarHidden==='function'){
     onSyncSidebarHidden(!wantChat);
    }
-   cells=Core.buildDefaultLayout(currentVideoIds(),{
+   cells=Core.buildDefaultLayout(shownVids,{
     includePtt:wantChat,
     preset:presetName
    });
