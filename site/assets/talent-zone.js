@@ -1314,7 +1314,7 @@
     const { vods, talent, collab_roster, stats, program_tabs } = state.data;
     const customTabs = Array.isArray(program_tabs) && program_tabs.length ? program_tabs : null;
 
-    const subTabs = customTabs
+    const rawSubTabs = customTabs
       ? customTabs.map((pt) => {
           if (pt.kind === "zatsudan") return { id: pt.id, kind: pt.kind, label: t("subZatsudan", { n: stats.zatsudan_count }), cfg: pt };
           if (pt.kind === "collab") return { id: pt.id, kind: pt.kind, label: t("subCollab", { n: stats.collab_vod_count }), cfg: pt };
@@ -1326,6 +1326,9 @@
           { id: "event", kind: "event", label: t("subEvent", { n: stats.event_vod_count }), cfg: null },
           { id: "collab", kind: "collab", label: t("subCollab", { n: stats.collab_vod_count }), cfg: null },
         ];
+
+    const kindRank = (k) => (k === "zatsudan" ? 0 : k === "event" ? 1 : k === "collab" ? 2 : 3);
+    const subTabs = [...rawSubTabs].sort((a, b) => kindRank(a.kind) - kindRank(b.kind));
 
     const activeTabObj = subTabs.find((s) => s.id === state.programSub) || subTabs[0];
     if (activeTabObj && activeTabObj.id !== state.programSub) {
@@ -1340,9 +1343,13 @@
       filtered = vods.filter((v) => idSet.has(v.id));
     } else if (activeTabObj.kind === "zatsudan") {
       const base = vods.filter((v) => v.category === "zatsudan");
-      const tagCounts = new Map([["all", base.length]]);
-      base.forEach((v) => (v.sub_tags || []).forEach((t) => tagCounts.set(t, (tagCounts.get(t) || 0) + 1)));
-      extraFilterHtml = `<div class="tz-filter-bar">${[...tagCounts.entries()]
+      const tagCounts = new Map();
+      base.forEach((v) => (v.sub_tags || []).forEach((tg) => tagCounts.set(tg, (tagCounts.get(tg) || 0) + 1)));
+      const sortedTags = [
+        ["all", base.length],
+        ...[...tagCounts.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])),
+      ];
+      extraFilterHtml = `<div class="tz-filter-bar tz-subfilter-rail">${sortedTags
         .map(
           ([tg, c]) =>
             `<button type="button" class="tz-chip ${state.zatsudanTag === tg ? "active" : ""}" data-zatsudan-tag="${esc(tg)}">
@@ -1365,7 +1372,7 @@
           { id: "all", label: "全部企劃", ids: null, count: base.length },
           ...subFilters.map((sf) => ({ id: sf.id, label: sf.label, ids: new Set(sf.video_ids || []), count: (sf.video_ids || []).length })),
         ];
-        extraFilterHtml = `<div class="tz-filter-bar">${buckets
+        extraFilterHtml = `<div class="tz-filter-bar tz-subfilter-rail">${buckets
           .map(
             (b) =>
               `<button type="button" class="tz-chip ${state.eventTag === b.id ? "active" : ""}" data-event-tag="${esc(b.id)}">
@@ -1423,13 +1430,15 @@
     els.status.textContent = "";
 
     els.content.innerHTML = `
-      <div class="tz-filter-bar">
-        ${subTabs
-          .map(
-            (s) =>
-              `<button type="button" class="tz-chip ${state.programSub === s.id ? "active" : ""}" data-program-sub="${s.id}">${esc(s.label)}</button>`
-          )
-          .join("")}
+      <div class="tz-program-bar">
+        <div class="tz-filter-bar tz-program-subtabs">
+          ${subTabs
+            .map(
+              (s) =>
+                `<button type="button" class="tz-chip ${state.programSub === s.id ? "active" : ""}" data-program-sub="${s.id}">${esc(s.label)}</button>`
+            )
+            .join("")}
+        </div>
         <select id="tzProgramYear" class="tz-select tz-toolbar-end-ctl" aria-label="Year">
           <option value="all" ${state.programYear === "all" ? "selected" : ""}>${esc(t("allYears"))}</option>
           ${years.map((y) => `<option value="${y}" ${state.programYear === y ? "selected" : ""}>${y}</option>`).join("")}

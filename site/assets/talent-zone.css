@@ -1453,12 +1453,58 @@ html[data-theme="dark"] .tz-art-switcher {
 }
 
 /* Filter chips */
+.tz-program-bar {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.tz-program-bar .tz-program-subtabs {
+  flex: 1 1 auto;
+  min-width: 0;
+  margin-bottom: 0;
+}
+
 .tz-filter-bar {
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
   align-items: center;
   margin-bottom: 16px;
+}
+
+@media (max-width: 760px) {
+  .tz-program-bar {
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 10px;
+  }
+  .tz-program-bar .tz-program-subtabs,
+  .tz-filter-bar.tz-subfilter-rail {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    padding-bottom: 2px;
+  }
+  .tz-program-bar .tz-program-subtabs::-webkit-scrollbar,
+  .tz-filter-bar.tz-subfilter-rail::-webkit-scrollbar {
+    display: none;
+  }
+  .tz-program-bar .tz-program-subtabs .tz-chip,
+  .tz-filter-bar.tz-subfilter-rail .tz-chip {
+    flex: 0 0 auto;
+    white-space: nowrap;
+  }
+  .tz-filter-bar.tz-subfilter-rail {
+    margin-bottom: 12px;
+  }
+  .tz-program-bar .tz-toolbar-end-ctl {
+    flex: 0 0 auto;
+    margin-left: 0;
+  }
 }
 
 .tz-chip {
