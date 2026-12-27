@@ -815,9 +815,23 @@
    notifyChanged();
   }
 
+   function getMainVideoId(){
+    const videoCells=cells.filter(c=>c&&c.kind==='video');
+    if(!videoCells.length)return null;
+    let mainCell=videoCells[0];
+    for(const c of videoCells){
+     const areaC=(Number(c.w)||0)*(Number(c.h)||0);
+     const areaM=(Number(mainCell.w)||0)*(Number(mainCell.h)||0);
+     if(areaC>areaM||(areaC===areaM&&((c.y<mainCell.y)||(c.y===mainCell.y&&c.x<mainCell.x)))){
+      mainCell=c;
+     }
+    }
+    return mainCell?.videoId||null;
+   }
+
    function promoteVideo(videoId){
     const vid=String(videoId||'').trim();
-    if(!vid)return false;
+    if(!vid||!active)return false;
     const videoCells=cells.filter(c=>c&&c.kind==='video');
     if(!videoCells.length)return false;
     // Pick the largest video slot (tie-break by top-left: smallest y, then smallest x)
@@ -832,10 +846,10 @@
     if(mainCell.videoId===vid)return true;
     const targetCell=videoCells.find(c=>c.videoId===vid);
     if(targetCell){
-     // Swap geometry (x, y, w, h) between mainCell and targetCell so target takes the main slot
-     const tmp={x:mainCell.x,y:mainCell.y,w:mainCell.w,h:mainCell.h};
-     mainCell.x=targetCell.x;mainCell.y=targetCell.y;mainCell.w=targetCell.w;mainCell.h=targetCell.h;
-     targetCell.x=tmp.x;targetCell.y=tmp.y;targetCell.w=tmp.w;targetCell.h=tmp.h;
+     // Swap videoId between mainCell and targetCell so target occupies the big main slot cleanly
+     const oldMainVid=mainCell.videoId;
+     mainCell.videoId=vid;
+     targetCell.videoId=oldMainVid;
     }else{
      // Target is currently in standby: swap it into the main slot
      standbyVideoIds.delete(vid);
@@ -858,6 +872,7 @@
     renderRoster,
     applyPreset,
     promoteVideo,
+    getMainVideoId,
     setEditMode,
    setCells,
    handleSidebarToggle,

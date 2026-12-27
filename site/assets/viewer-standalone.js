@@ -5117,10 +5117,15 @@ if(mixerController && window.createHoloViewerControls && window.crypto?.randomUU
 
   function buildViewerSnapshot(){
    const raw=controls.read();
-   const g24Preset=layout==='grid24'?(grid24Controller?.getActivePreset?.()||'auto'):null;
+   const g24Active=Boolean(layout==='grid24'&&grid24Controller?.isActive?.());
+   const g24Preset=g24Active?(grid24Controller?.getActivePreset?.()||'auto'):null;
+   const g24MainVid=g24Active?(grid24Controller?.getMainVideoId?.()||null):null;
    return {
     layout:raw.layout,
+    watch_mode:watchMode,
+    grid24_active:g24Active,
     grid24_preset:g24Preset,
+    grid24_main_video_id:g24MainVid,
     available_layouts:VIEWER_AVAILABLE_LAYOUTS,
     master_volume:raw.master,
     mix_all:Boolean(raw.mixAll),
@@ -5201,10 +5206,10 @@ if(mixerController && window.createHoloViewerControls && window.crypto?.randomUU
     if(idx<0)throw new Error('target_not_found');
     const preserveAudio=cmd.follow_audio===false;
     lockedIndex=cmd.pin===false?null:idx;
+    setPrimary(idx,{preserveAudio});
     if(layout==='grid24'&&grid24Controller?.promoteVideo&&streams[idx]){
      grid24Controller.promoteVideo(streams[idx].videoId);
     }
-    setPrimary(idx,{preserveAudio});
     if(!preserveAudio&&multi&&mixerController&&streams[idx]){
      try{mixerController.listenOnly(streams[idx].videoId);}catch{}
     }
@@ -5313,11 +5318,20 @@ if(mixerController && window.createHoloViewerControls && window.crypto?.randomUU
    }else if(action==='set_layout'){
     const rawLay=String(cmd.layout||'').trim().toLowerCase();
     const lay=rawLay.startsWith('grid24:')?rawLay.slice(7):rawLay;
+    if(streams.length>1&&watchMode!=='multi'){
+     switchWatchMode('multi');
+    }
     if(['primary','equal','focus','grid24'].includes(lay)){
      setLayoutPreset(lay);
     }else if(GRID24_PRESET_ID_SET.has(lay)){
-     if(layout!=='grid24')setLayoutPreset('grid24');
-     if(grid24Controller?.applyPreset)grid24Controller.applyPreset(lay);
+     if(layout!=='grid24'||!grid24Controller?.isActive?.()){
+      setLayoutPreset('grid24');
+     }
+     if(!grid24Controller?.isActive?.()){
+      throw new Error('grid24_unavailable_in_current_viewport');
+     }
+     grid24Controller.applyPreset(lay);
+     updateUrl();
     }else{
      throw new Error(`invalid_layout:${lay}`);
     }
@@ -5427,6 +5441,7 @@ if(mixerController && window.createHoloViewerControls && window.crypto?.randomUU
       const cmdId=msg.command.command_id||'';
       try{
        await executeViewerCommand(msg.command);
+       sendState(true);
        if(sock.readyState===1)sock.send(JSON.stringify({type:'ack',command_id:cmdId,ok:true}));
        setTimeout(()=>sendState(true),350);
       }catch(err){
