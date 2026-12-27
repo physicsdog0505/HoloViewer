@@ -4484,6 +4484,7 @@
         playlist_id: state.activePlaylist?.id || null,
         track_id: activeItem?.id || null,
         playlist_index: activeItem ? state.activePlaylistCursor : null,
+        client_version: "20261228-nav2",
       };
     }
 
@@ -4629,7 +4630,7 @@
       if (!shouldConnect || ws) return;
       const proto = location.protocol === "https:" ? "wss:" : "ws:";
       try {
-        const sock = new WebSocket(`${proto}//${location.host}/ai/v1/player/ws`);
+        const sock = new WebSocket(`${proto}//${location.host}/ai/v1/player/ws?v=20261228-nav2&caps=navigate`);
         ws = sock;
         sock.addEventListener("open", () => {
           retryMs = 3000;

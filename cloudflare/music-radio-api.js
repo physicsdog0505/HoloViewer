@@ -1520,12 +1520,17 @@ export class MusicRadioRoomDO {
 
     if (url.pathname === "/_ai-ctrl/ws") {
       const userId = request.headers.get("x-ai-ctrl-user-id") || "";
+      const caps = String(url.searchParams.get("caps") || "").split(",").map((s) => s.trim()).filter(Boolean);
+      const clientVer = String(url.searchParams.get("v") || "");
       const pair = new WebSocketPair();
       const [client, server] = Object.values(pair);
       const metaObj = {
         kind: targetKind,
         channel,
         userId,
+        connectedAt: Date.now(),
+        clientVer,
+        supportsNavigate: caps.includes("navigate"),
         peerId: `ai_${channel}_${Date.now().toString(36)}_${Math.random().toString(36).slice(2, 6)}`,
       };
       if (typeof this.state.acceptWebSocket === "function") {
@@ -1575,9 +1580,15 @@ export class MusicRadioRoomDO {
       }
       if (channel === "viewer") this.aiViewerLastCommand = cmd;
       else this.aiLastCommand = cmd;
-      const sockets = getChannelSockets();
-      // For cross-channel `navigate`, target the single most-recently-connected socket to avoid hijacking multiple tabs
-      const targetSockets = channel === "any" && sockets.length > 1 ? [sockets[sockets.length - 1]] : sockets;
+      const sockets = getChannelSockets().sort(
+        (a, b) => Number(this.getSocketMeta(b)?.connectedAt || 0) - Number(this.getSocketMeta(a)?.connectedAt || 0)
+      );
+      const navCapable = cmd?.action === "navigate"
+        ? sockets.filter((ws) => this.getSocketMeta(ws)?.supportsNavigate)
+        : sockets;
+      const pool = navCapable.length > 0 ? navCapable : sockets;
+      // For cross-channel or navigate commands, target the single newest capable socket
+      const targetSockets = (channel === "any" || cmd?.action === "navigate") && pool.length > 1 ? [pool[0]] : pool;
       let delivered = 0;
       let deliveredChannel = null;
       const payloadStr = JSON.stringify({ type: "ai_ctrl_command", channel, command: cmd });
@@ -1591,7 +1602,13 @@ export class MusicRadioRoomDO {
         }
       }
       return new Response(
-        JSON.stringify({ ok: true, channel, delivered_clients: delivered, delivered_channel: deliveredChannel }),
+        JSON.stringify({
+          ok: true,
+          channel,
+          delivered_clients: delivered,
+          delivered_channel: deliveredChannel,
+          navigate_capable_clients: navCapable.length,
+        }),
         { status: 200, headers: { "content-type": "application/json" } }
       );
     }

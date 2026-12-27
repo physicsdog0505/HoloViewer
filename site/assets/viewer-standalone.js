@@ -5114,6 +5114,7 @@ if(mixerController && window.createHoloViewerControls && window.crypto?.randomUU
     subtitle_enabled:!viewerSubtitleMutedByKey,
     carousel_enabled:Boolean(carousel?.checked),
     carousel_interval_seconds:Number(carouselInterval?.value)||30,
+    client_version:'20261228-nav2',
     tracks:(raw.tracks||[]).map((t,idx)=>({
      index:idx,
      video_id:t.videoId,
@@ -5381,7 +5382,7 @@ if(mixerController && window.createHoloViewerControls && window.crypto?.randomUU
    if(!shouldConnect||ws)return;
    const proto=location.protocol==='https:'?'wss:':'ws:';
    try{
-    const sock=new WebSocket(`${proto}//${location.host}/ai/v1/viewer/ws`);
+    const sock=new WebSocket(`${proto}//${location.host}/ai/v1/viewer/ws?v=20261228-nav2&caps=navigate`);
     ws=sock;
     sock.addEventListener('open',()=>{
      retryMs=3000;

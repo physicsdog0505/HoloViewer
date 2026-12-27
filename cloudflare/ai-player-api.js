@@ -445,7 +445,12 @@ export async function handleAiPlayerApiRoute(request, env, url) {
     const headers = new Headers(request.headers);
     headers.set("x-ai-ctrl-user-id", auth.userId);
     headers.set("x-ai-ctrl-channel", channel);
-    return stub.fetch(new Request(`https://ai-ctrl.internal/_ai-ctrl/ws?channel=${channel}`, { method: "GET", headers }));
+    const caps = String(url.searchParams.get("caps") || "").trim().slice(0, 120);
+    const clientVer = String(url.searchParams.get("v") || "").trim().slice(0, 32);
+    const qs = new URLSearchParams({ channel });
+    if (caps) qs.set("caps", caps);
+    if (clientVer) qs.set("v", clientVer);
+    return stub.fetch(new Request(`https://ai-ctrl.internal/_ai-ctrl/ws?${qs.toString()}`, { method: "GET", headers }));
   }
 
   // 2. Read current state
