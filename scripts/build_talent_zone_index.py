@@ -1202,23 +1202,40 @@ def build_talent_index(
         return f"{v.get('title', '')} {v.get('summary_zh', '')} {' '.join(v.get('sub_tags') or [])}"
 
     program_tabs: list[dict[str, Any]] = []
+    # Pass 1: Evaluate all custom signature tabs first so each VOD belongs cleanly
+    # to at most one signature series tab, and record claimed_custom_ids so the
+    # catch-all `event` tab never duplicates signature series episodes.
+    claimed_custom_ids: set[str] = set()
+    custom_results: dict[str, list[str]] = {}
+    for rule in cfg.get("program_tab_rules") or []:
+        if rule.get("kind", "custom") != "custom":
+            continue
+        inc_re = re.compile(rule["include_re"], re.I) if rule.get("include_re") else None
+        exc_re = re.compile(rule["exclude_re"], re.I) if rule.get("exclude_re") else None
+        inc_ids = set(rule.get("include_ids") or [])
+        exc_cats = set(rule.get("exclude_categories") or [])
+        matched_ids = []
+        for v in vods:
+            if v["id"] in claimed_custom_ids:
+                continue
+            if v.get("category") in exc_cats:
+                continue
+            blob = _vod_blob(v)
+            if exc_re and exc_re.search(blob):
+                continue
+            if v["id"] in inc_ids or (inc_re and inc_re.search(blob)):
+                matched_ids.append(v["id"])
+                claimed_custom_ids.add(v["id"])
+        custom_results[rule["id"]] = matched_ids
+
+    # Pass 2: Emit tabs in configured order; `event` auto-excludes claimed_custom_ids
+    # (unless explicitly retained via `keep_re`).
     for rule in cfg.get("program_tab_rules") or []:
         kind = rule.get("kind", "custom")
         if kind == "custom":
-            inc_re = re.compile(rule["include_re"], re.I) if rule.get("include_re") else None
-            exc_re = re.compile(rule["exclude_re"], re.I) if rule.get("exclude_re") else None
-            inc_ids = set(rule.get("include_ids") or [])
-            exc_cats = set(rule.get("exclude_categories") or [])
-            matched_ids = []
-            for v in vods:
-                if v.get("category") in exc_cats:
-                    continue
-                blob = _vod_blob(v)
-                if exc_re and exc_re.search(blob):
-                    continue
-                if v["id"] in inc_ids or (inc_re and inc_re.search(blob)):
-                    matched_ids.append(v["id"])
-            program_tabs.append({"id": rule["id"], "kind": "custom", "label": rule["label"], "video_ids": matched_ids})
+            matched_ids = custom_results.get(rule["id"], [])
+            if matched_ids:
+                program_tabs.append({"id": rule["id"], "kind": "custom", "label": rule["label"], "video_ids": matched_ids})
         elif kind == "event":
             exc_re = re.compile(rule["exclude_re"], re.I) if rule.get("exclude_re") else None
             keep_re = re.compile(rule["keep_re"], re.I) if rule.get("keep_re") else None
@@ -1227,7 +1244,12 @@ def build_talent_index(
                 if not (v.get("category") == "event" or v.get("is_milestone")):
                     continue
                 blob = _vod_blob(v)
-                if exc_re and exc_re.search(blob) and not (keep_re and keep_re.search(blob)):
+                if keep_re and keep_re.search(blob):
+                    base_vods.append(v)
+                    continue
+                if v["id"] in claimed_custom_ids:
+                    continue
+                if exc_re and exc_re.search(blob):
                     continue
                 base_vods.append(v)
             sub_filters_out = []
