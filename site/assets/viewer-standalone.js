@@ -1434,7 +1434,7 @@ function setAudioMaster(index){
  syncAudioVisualState();
  updateUrl();
 }
-function setPrimary(index){
+function setPrimary(index,{preserveAudio=false}={}){
  if(index<0||index>=streams.length)return;
  const previousIndex=primaryIndex;
  const primaryChanged=index!==previousIndex;
@@ -1445,7 +1445,7 @@ function setPrimary(index){
  if(viewingTimelineActive()&&streams[index]?.povId){
   try{viewingAdapter.setPrimaryPov(streams[index].povId)}catch{}
  }
- setAudioMaster(index);
+ if(!preserveAudio)setAudioMaster(index);
  applyLayout();
  mountCallOverlay();
  // Shared-session PTT follows the session absolute clock, never the selected POV.
@@ -1951,7 +1951,7 @@ function showCollabWaiting(message='目前沒有符合這個多人連動狀態�
  stage.replaceChildren(node('div',message,'ptt-empty collab-waiting'));
  controls.hidden=true;
 }
-function removeMultiStreamInternal(index,{allowEmpty=false,deferUi=false}={}){
+function removeMultiStreamInternal(index,{allowEmpty=false,deferUi=false,keepLevels=false}={}){
  if(watchMode!=='multi'||(!allowEmpty&&streams.length<=1)||index<0||index>=streams.length)return;
  const removedWasPrimary=index===primaryIndex;
  const removedWasAudioMaster=index===audioMaster;
@@ -1987,17 +1987,23 @@ function removeMultiStreamInternal(index,{allowEmpty=false,deferUi=false}={}){
  if(deferUi)return;
  renderControls();
  applyLayout();
- if(streams.length===1){
-  try{
-   players[0]?.setVolume?.(100);
-   if(!confirmedLiveIds.has(streams[0]?.videoId||''))players[0]?.setPlaybackRate?.(1);
-  }catch{}
- }
- if(equalAudioAll&&currentLayoutPreset()==='equal'&&streams.length>1){
-  mixerController?.applyAllOutputs?.({syncExternalUi:false});
+ if(keepLevels){
+  // Do not rewrite surviving players, even on the 2 -> 1 transition.
+  mixerController?.refreshUi();
   syncAudioVisualState();
  }else{
-  setAudioMaster(audioMaster);
+  if(streams.length===1){
+   try{
+    players[0]?.setVolume?.(100);
+    if(!confirmedLiveIds.has(streams[0]?.videoId||''))players[0]?.setPlaybackRate?.(1);
+   }catch{}
+  }
+  if(equalAudioAll&&currentLayoutPreset()==='equal'&&streams.length>1){
+   mixerController?.applyAllOutputs?.({syncExternalUi:false});
+   syncAudioVisualState();
+  }else{
+   setAudioMaster(audioMaster);
+  }
  }
  renderLiveRail(catalogRows);
  updateUrl();
@@ -4616,7 +4622,7 @@ collabAutoSyncInput?.addEventListener('change',()=>{
  setCollabAutoSync(collabAutoSyncInput.checked,{runNow:collabAutoSyncInput.checked});
 });
 function flashTransport(button){button.classList.add('is-feedback');clearTimeout(button._feedbackTimer);button._feedbackTimer=setTimeout(()=>button.classList.remove('is-feedback'),300)}
-playAll.addEventListener('click',()=>{
+function playViewerAll(){
  flashTransport(playAll);
  multiPlaybackIntent=true;
  if(viewingTimelineActive())viewingRunIntent=true;
@@ -4629,8 +4635,8 @@ playAll.addEventListener('click',()=>{
   }
   try{player.playVideo()}catch{}
  });
-});
-pauseAll.addEventListener('click',()=>{
+}
+function pauseViewerAll(){
  flashTransport(pauseAll);
  multiPlaybackIntent=false;
  if(viewingTimelineActive())viewingRunIntent=false;
@@ -4638,7 +4644,9 @@ pauseAll.addEventListener('click',()=>{
   if(player){focusResumePlayers.delete(player);focusSuppressedPlayers.add(player);}
   try{player?.pauseVideo()}catch{}
  });
-});
+}
+playAll.addEventListener('click',playViewerAll);
+pauseAll.addEventListener('click',pauseViewerAll);
 carousel.addEventListener('change',()=>{
  carouselIntervalGroup.hidden=!carousel.checked;
  startCarousel();
@@ -4789,8 +4797,10 @@ document.addEventListener('fullscreenchange',()=>{
 });
 
 readSettings();
+let openIndependentControls;
 if(window.HoloViewerMixer){
  mixerController=window.HoloViewerMixer.createController({
+  openControls:doc=>openIndependentControls?.(doc),
   panelEl:viewerMixerPanel,
   toggleBtn:viewerMixerToggle,
   mobileBarEl:viewerMobileMultiBar,
@@ -4839,6 +4849,131 @@ if(window.HoloViewerMixer){
  if(mixerController.getDuckingState().enabled&&watchMode==='multi'&&streams.length>1){
   equalAudioAll=true;
  }
+}
+if(mixerController && window.createHoloViewerControls && window.crypto?.randomUUID){
+ const controls=window.createHoloViewerControls({
+  snapshot(){
+   const multi=watchMode==='multi'&&streams.length>1;
+   const master=mixerController.getMasterVolume();
+   const canPin=multi&&layout==='primary'&&!viewingTimelineActive()&&
+     streams.length<=(mobileViewerMedia.matches?2:FOCUS_VISIBLE_SLOTS)&&
+     streams.every((s,i)=>playerCards[i]&&!focusConcealsIndex(i));
+   const sidebar=desktopSidebarMedia.matches?
+     (isSidebarEffectivelyHidden()||pttPanel.hidden?'hidden':transcriptMode?'transcript':discussionSource):'mobile';
+   const panels=desktopSidebarMedia.matches?['hideSidebar','showPtt','showChat',
+     ...(activeTranscriptSource()?['showTranscript']:[]),...(hasVodGuide()?['showGuide']:[])]:[];
+   const independent=!collabManaged&&!viewingTimelineActive()&&!relayController?.isActive?.()&&!archiveWindows.size;
+   const editable=independent&&layout!=='grid24'&&!archiveVodEntry;
+   const canAdd=editable&&streams.length>0&&streams.length<(mobileViewerMedia.matches?2:FOCUS_VISIBLE_SLOTS)
+     &&streams.every((_,i)=>!focusConcealsIndex(i)&&players[i]);
+   const candidates=canAdd?catalogRows.filter(row=>collabState(row)==='live'&&
+     /^[A-Za-z0-9_-]{11}$/.test(row.video_id)&&!streams.some(s=>s.videoId===row.video_id))
+     .map(row=>({videoId:row.video_id,label:catalogName(row),channelId:String(row.channel_id||'')})):[];
+   const allReady=streams.length>0&&streams.every((s,i)=>playerCards[i]&&!focusConcealsIndex(i)&&
+     typeof players[i]?.playVideo==='function'&&typeof players[i]?.pauseVideo==='function'&&
+     readViewerPlayerState(players[i])!==null);
+   return {
+    candidates,sidebar,
+    actions:[...panels,...(allReady?['playAll','pauseAll']:[]),...(candidates.length?['addStream']:[])],
+    layout:layout==='grid24'?'grid24':currentLayoutPreset(),
+    primary:streams[primaryIndex]?.videoId, audioMaster:streams[audioMaster]?.videoId,
+    mixAll:equalAudioAll&&currentLayoutPreset()==='equal', master,
+    ducking:mixerController.getDuckingState(),
+    tracks:streams.map((s,i)=>{
+     const {videoId,channelId}=s;
+     const player=players[i];
+     const visible=!!playerCards[i]&&!focusConcealsIndex(i);
+     const track=mixerController.getTrackState(videoId);
+     const output=multi&&visible?mixerController.getOutputForIndex(i):null;
+     let playerVolume=null,playerMuted=null;
+     try{
+      const v=player?.getVolume(), m=player?.isMuted();
+      if(Number.isFinite(v)&&typeof m==='boolean'){playerVolume=v;playerMuted=m}
+     }catch{}
+     const actions=[];
+     if(editable&&multi&&streams.length<=(mobileViewerMedia.matches?2:FOCUS_VISIBLE_SLOTS))actions.push('removeStream');
+     let seconds=null,duration=null;
+     const lifecycle=collabState(streamCatalogRow(s));
+     const isVod=independent&&!confirmedLiveIds.has(videoId)&&!['live','upcoming','waiting'].includes(lifecycle)&&
+       !(pttContext.videoId===videoId&&pttContext.mode==='live')&&
+       (lifecycle==='ended'||(pttContext.videoId===videoId&&pttContext.mode==='vod'));
+     if(isVod&&visible&&typeof player?.seekTo==='function'&&[1,2].includes(readViewerPlayerState(player))){
+      try{
+       const now=player.getCurrentTime(),end=player.getDuration();
+       if(Number.isFinite(now)&&now>=0&&Number.isFinite(end)&&end>=1){
+        seconds=now;duration=end;
+        actions.push('seekTo','seekBy');
+       }
+      }catch{}
+     }
+     if(streams.length===1&&visible&&playerVolume!==null)actions.push('setTrackMuted');
+     if(multi&&visible&&playerVolume!==null){
+      actions.push('setTrackVolume','setTrackMuted');
+      if(allReady&&master>0&&track.base>0)actions.push('listenOnly');
+      if(canPin)actions.push('pinPicture','resumeCarousel');
+     }
+     return {videoId,channelId,seconds,duration,label:playerDisplayLabel(s)||videoId,visible,...track,
+      muted:multi?track.muted:playerMuted,output:multi?output:(playerMuted?0:playerVolume),
+      expectedVolume:output===0?Math.round(track.base*master/100):output,
+      playerVolume,playerMuted,playerState:readViewerPlayerState(player),actions};
+    })
+   };
+  },
+  panel(name){
+   if(name==='hidden'){setSidebarHidden(true);return}
+   setSidebarHidden(false);
+   if(name==='transcript'){
+    if(!transcriptMode)setTranscriptMode(true);
+   }else{
+    if(transcriptMode)setTranscriptMode(false);
+    setDiscussionSource(name);
+   }
+  },
+  add(id){
+   const row=catalogRows.find(r=>r.video_id===id&&collabState(r)==='live');
+   if(!row||streams.some(s=>s.videoId===id))return;
+   mixerController.prepareQuietTrack(id);
+   addDraggedLive(row);
+  },
+  remove(id){
+   const index=streams.findIndex(s=>s.videoId===id);
+   if(index<0||streams.length<2)return;
+   setCollabAutoSync(false);
+   removeMultiStreamInternal(index,{keepLevels:true});
+  },
+  seek(id,seconds){
+   const player=players[streams.findIndex(s=>s.videoId===id)];
+   player.seekTo(seconds,true);
+  },
+  playAll:playViewerAll,
+  pauseAll:pauseViewerAll,
+  mute(id,value){
+   if(streams.length===1){
+    if(value)players[0].mute();else players[0].unMute();
+   }else mixerController.setIsolatedMute(id,value);
+  },
+  listenOnly:id=>mixerController.listenOnly(id),
+  volume:(id,value)=>mixerController.setTrackBase(id,value,{preserveMix:true}),
+  resumeCarousel(id){
+   lockedIndex=null;
+   setPrimary(streams.findIndex(s=>s.videoId===id),{preserveAudio:true});
+   startCarousel();
+  },
+  pin(id){
+   const index=streams.findIndex(s=>s.videoId===id);
+   lockedIndex=index;
+   setPrimary(index,{preserveAudio:true});
+   startCarousel();
+  }
+ });
+ window.HoloDocchiViewer=Object.freeze({read:controls.read,execute:controls.execute,executeAndCheck:controls.executeAndCheck});
+ openIndependentControls=controls.open;
+ const directControls=document.getElementById('viewerIndependentControls');
+ if(directControls){
+  directControls.hidden=false;
+  directControls.addEventListener('click',()=>controls.open(document));
+ }
+ void controls.register(window.document);
 }
 carousel.checked=currentLayoutPreset()!=='equal';
 renderShell();

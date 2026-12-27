@@ -72,6 +72,7 @@
       <span>多人</span>
     </div>
 
+    <button id="viewerIndependentControls" type="button" class="viewer-mixer-toggle-btn" hidden>視角與時間</button>
     <div id="persistentPlaybackControls" class="persistent-playback-controls" hidden>
       <label class="control-toggle compact-toggle" title="任一視角播放或暫停時，其餘視角跟著同步">
         <input id="syncPlayback" type="checkbox" checked>
@@ -83,7 +84,7 @@
     </div>
 
     <section id="viewerControls" class="viewer-controls" hidden>
-      <div class="layout-segment" id="layoutGroup" role="group" aria-label="觀看版型">
+      <button type="button" class="subtle-action" id="playbackTabs" hidden>播放分頁</button><div class="layout-segment" id="layoutGroup" role="group" aria-label="觀看版型">
         <button type="button" data-layout-preset="equal" aria-pressed="false">預設</button>
         <button type="button" data-layout-preset="primary" aria-pressed="false">輪播</button>
         <button type="button" data-layout-preset="grid24" aria-pressed="false" title="24×24 自由多窗（支援拖拉縮放與匯入 Holodex 網址）">自由多窗</button>
@@ -253,12 +254,15 @@
 <script src="/assets/multiview-grid24-ui.js?v=c2fb4501"></script>
 <script src="/assets/relay-core.js?v=5bf0b4e1"></script>
 <script src="/assets/viewer-relay-ui.js?v=04a601ab"></script>
-<script src="/assets/viewer-mixer.js?v=ac8c2219"></script>
+<script src="/assets/viewer-mixer.js?v=9cfa8ac8"></script>
 <script src="/assets/viewer-subtitle-report.js?v=7e6bb965"></script>
-<script src="/assets/viewer-standalone.js?v=4375ab97" defer></script>
+<script src="/assets/viewer-controls.js?v=d0a8d76d" defer></script>
+<script src="/assets/viewer-standalone.js?v=cc108a51" defer></script>
 <script src="/assets/pwa-launch.js?v=62a18839" defer></script>
 <script src="/assets/feedback-fab.js" defer></script>
 <script src="/assets/clarity-loader.js" defer></script>
 <script src="/assets/ai-help.js" defer></script><script src="/assets/talent-origin.js" defer></script>
+<script src="/assets/playback-tabs.js?v=cc163912" data-page="viewer" defer></script>
+<script src="/assets/agent-session.js?v=2b8871f3" defer></script>
 </body>
 </html>

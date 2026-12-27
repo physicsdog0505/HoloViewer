@@ -1,0 +1,23 @@
+#songLab{box-sizing:border-box;width:min(980px,96vw);max-height:94dvh;overflow:auto;padding:clamp(12px,3vw,28px);color:#e9eff9;background:#121923;border:1px solid #394456;border-radius:20px;font:15px/1.55 system-ui;text-align:left}
+#songLab::backdrop{background:#070b14bb}
+#songLab *{box-sizing:border-box}
+#songLab .labLine{display:flex;align-items:center;flex-wrap:wrap;gap:6px;margin:7px 0}
+#songLab .labCols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:16px}
+#songLab section{min-width:0}#songLab h3{font-size:16px;margin:18px 0 10px;color:#98edda}
+#songLab input,#songLab button{max-width:100%;margin:0;font:inherit;border-radius:8px;border:1px solid #455062;background:#202b3a;color:inherit;padding:7px 10px}
+#songLab input:not([type=file],[type=checkbox]){flex:1;min-width:80px;width:110px;background:#0e141d}
+#songLab button{cursor:pointer;font-size:14px}#songLab button:hover{border-color:#86e5cd}
+#songLab button:disabled{opacity:.45;cursor:default}
+#songLab #labSave,#songLab #labAdd,#songLab button[aria-pressed=true]{background:#86e5cd;color:#0c2b25}
+#songLab .labList{max-height:195px;overflow:auto;display:grid;gap:5px;margin:10px 0}
+#songLab .labList button{text-align:left}#songLab .labList label{display:flex;gap:6px;align-items:center;padding:6px 0;overflow-wrap:anywhere;flex:1}
+#songLab .labHint,#songLab #labOrigin{color:#a4b7ce;font-size:14px}#labTitle{font-size:21px;flex:1}
+#songLab fieldset{min-width:0;border:1px solid #394456;border-radius:12px;margin:12px 0;padding:10px}
+#songLab legend,#labReason,#labStatus{color:#95e5d0;overflow-wrap:anywhere}#labStatus{margin:16px 0 8px;padding:10px;background:#1e2c39;border-radius:8px}
+#songLab button:focus-visible,#songLab input:focus-visible{outline:2px solid #91ebd6}
+#songLab #labReason{white-space:pre-line}
+#songLab textarea{width:100%;margin-top:8px;background:#0e141d;color:inherit;border:1px solid #455062;border-radius:8px;padding:10px;font:inherit}
+#labHistory{white-space:pre-wrap;overflow-wrap:anywhere;max-height:12em;overflow:auto;color:#bcd0e8}
+#labPreview iframe{width:100%;height:auto;aspect-ratio:16/9;min-height:200px;border:0}
+#songLab #labEdges .labLine:nth-of-type(2){display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+#songLab #labEdges .labLine:nth-of-type(2) button{padding:8px 1px;font-variant-numeric:tabular-nums}

@@ -232,6 +232,7 @@
         if (!item) return null;
         const win = resolvePlaylistItemWindow(item);
         return {
+          precise: driverType === "local" && (item.precise ?? (win.isCustomStart || win.isCustomEnd)),
           customStartSeconds: win.isCustomStart ? win.effectiveStart : null,
           customEndSeconds: win.isCustomEnd ? win.effectiveEnd : null,
           effectiveStartSeconds: win.effectiveStart,
@@ -1974,6 +1975,22 @@
 
   root.HoloMusicPlaylists = Object.freeze({
     ...PLAYLIST_CORE_API,
+    ownedDraftSource() {
+      const b = uiState.editingPlaylist;
+      return isAuthenticated() && b?.playlist?.is_owner ? structuredClone(b) : null;
+    },
+    async createPrivateCopy(request) {
+      if (!isAuthenticated()) return { ok:false, status:401 };
+      const res = await apiFetch("/api/user/playlists", {
+        method:"POST",
+        json:{ title:request.title, visibility:"private", initial_items:request.initial_items },
+      });
+      if (res.ok) {
+        uiState.playlistsLoaded = false;
+        void loadMyPlaylists(true).then(renderPlaylistsPanel).catch(() => {});
+      }
+      return res;
+    },
     bindMusicApp,
     createAddTrackButton,
     createBulkAddStreamButton,
