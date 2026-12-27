@@ -1101,7 +1101,7 @@
           <h2>${esc(t("sec3dLive"))}</h2>
           <button type="button" class="tz-link-btn" data-jump-tab="music">${esc(t("viewAllMusic"))}</button>
         </div>
-        <div class="tz-grid">${featuredVods.map((v) => renderVodCard(v)).join("")}</div>
+        <div class="tz-grid tz-mobile-swipe-grid">${featuredVods.map((v) => renderVodCard(v)).join("")}</div>
       </section>
 
       <section class="tz-section">

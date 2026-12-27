@@ -1184,10 +1184,13 @@ html[data-theme="dark"] .tz-art-switcher {
 }
 
 @media (max-width: 760px) {
-  .tz-recent-strip {
+  .tz-recent-strip,
+  .tz-live-strip {
     margin: 4px 0 18px;
   }
-  .tz-recent-grid {
+  .tz-recent-grid,
+  .tz-live-grid,
+  .tz-mobile-swipe-grid {
     display: flex;
     flex-wrap: nowrap;
     gap: 12px;
@@ -1200,13 +1203,22 @@ html[data-theme="dark"] .tz-art-switcher {
     padding: 2px 14px 10px;
     scrollbar-width: none;
   }
-  .tz-recent-grid::-webkit-scrollbar {
+  .tz-recent-grid::-webkit-scrollbar,
+  .tz-live-grid::-webkit-scrollbar,
+  .tz-mobile-swipe-grid::-webkit-scrollbar {
     display: none;
   }
-  .tz-recent-grid > * {
+  .tz-recent-grid > *,
+  .tz-live-grid > *,
+  .tz-mobile-swipe-grid > * {
     flex: 0 0 82%;
     max-width: 320px;
     scroll-snap-align: start;
+  }
+  .tz-live-grid > :only-child,
+  .tz-mobile-swipe-grid > :only-child {
+    flex: 0 0 100%;
+    max-width: none;
   }
 }
 
