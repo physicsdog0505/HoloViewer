@@ -1290,15 +1290,17 @@
 
     els.status.textContent = "";
     els.content.innerHTML = `
-      <div class="tz-filter-bar">
-        ${genres
-          .map(
-            (g) =>
-              `<button type="button" class="tz-chip ${state.gameGenre === g ? "active" : ""}" data-game-genre="${g}">
-                ${esc(genreLabel(g))}<span class="tz-chip-count">${genreCounts.get(g)}</span>
-              </button>`
-          )
-          .join("")}
+      <div class="tz-program-bar">
+        <div class="tz-filter-bar tz-program-subtabs">
+          ${genres
+            .map(
+              (g) =>
+                `<button type="button" class="tz-chip ${state.gameGenre === g ? "active" : ""}" data-game-genre="${g}">
+                  ${esc(genreLabel(g))}<span class="tz-chip-count">${genreCounts.get(g)}</span>
+                </button>`
+            )
+            .join("")}
+        </div>
         <select id="tzGameSort" class="tz-select tz-toolbar-end-ctl" aria-label="Sort">
           <option value="count" ${state.gameSort === "count" ? "selected" : ""}>${esc(t("sortCount"))}</option>
           <option value="recent" ${state.gameSort === "recent" ? "selected" : ""}>${esc(t("sortRecent"))}</option>
@@ -1572,18 +1574,20 @@
     ];
 
     els.content.innerHTML = `
-      <div class="tz-filter-bar">
-        <button type="button" class="tz-chip ${state.allYear === "all" ? "active" : ""}" data-all-year="all">
-          ${esc(t("allYears"))}<span class="tz-chip-count">${vods.length}</span>
-        </button>
-        ${years
-          .map(
-            (y) =>
-              `<button type="button" class="tz-chip ${state.allYear === y ? "active" : ""}" data-all-year="${y}">
-                ${y}<span class="tz-chip-count">${yearCounts.get(y)}</span>
-              </button>`
-          )
-          .join("")}
+      <div class="tz-program-bar">
+        <div class="tz-filter-bar tz-program-subtabs">
+          <button type="button" class="tz-chip ${state.allYear === "all" ? "active" : ""}" data-all-year="all">
+            ${esc(t("allYears"))}<span class="tz-chip-count">${vods.length}</span>
+          </button>
+          ${years
+            .map(
+              (y) =>
+                `<button type="button" class="tz-chip ${state.allYear === y ? "active" : ""}" data-all-year="${y}">
+                  ${y}<span class="tz-chip-count">${yearCounts.get(y)}</span>
+                </button>`
+            )
+            .join("")}
+        </div>
         <button type="button" class="tz-btn tz-btn-ghost tz-toolbar-end-ctl" data-toggle-all-order="1">
           ${esc(state.allOrder === "desc" ? t("sortDesc") : t("sortAsc"))}
         </button>
@@ -2555,7 +2559,15 @@
     }
   }
 
+  let lastRenderedTab = null;
+
   function renderActiveView() {
+    const prevFilterScrolls =
+      lastRenderedTab === state.activeTab && els.content
+        ? [...els.content.querySelectorAll(".tz-filter-bar")].map((bar) => bar.scrollLeft)
+        : [];
+    lastRenderedTab = state.activeTab;
+
     clearInfiniteScroll();
     els.tabs.querySelectorAll(".tz-tab").forEach((btn) => {
       const on = btn.dataset.tab === state.activeTab;
@@ -2602,7 +2614,24 @@
         renderOverview();
         break;
     }
-    requestAnimationFrame(syncCarouselArrows);
+    requestAnimationFrame(() => {
+      syncCarouselArrows();
+      if (!els.content) return;
+      const bars = els.content.querySelectorAll(".tz-filter-bar");
+      bars.forEach((bar, idx) => {
+        if (prevFilterScrolls[idx] > 0) {
+          bar.scrollLeft = prevFilterScrolls[idx];
+        }
+        const activeChip = bar.querySelector(".tz-chip.active");
+        if (activeChip && bar.scrollWidth > bar.clientWidth + 4) {
+          const chipLeft = activeChip.offsetLeft;
+          const chipRight = chipLeft + activeChip.offsetWidth;
+          if (chipLeft < bar.scrollLeft || chipRight > bar.scrollLeft + bar.clientWidth) {
+            bar.scrollLeft = Math.max(0, chipLeft - (bar.clientWidth - activeChip.offsetWidth) / 2);
+          }
+        }
+      });
+    });
   }
 
   function pickRandomVod() {

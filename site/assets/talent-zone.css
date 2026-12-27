@@ -1480,30 +1480,29 @@ html[data-theme="dark"] .tz-art-switcher {
     gap: 8px;
     margin-bottom: 10px;
   }
-  .tz-program-bar .tz-program-subtabs,
-  .tz-filter-bar.tz-subfilter-rail {
+  .tz-filter-bar {
     flex-wrap: nowrap;
     overflow-x: auto;
     overscroll-behavior-x: contain;
     -webkit-overflow-scrolling: touch;
     scrollbar-width: none;
     padding-bottom: 2px;
+    margin-bottom: 12px;
   }
-  .tz-program-bar .tz-program-subtabs::-webkit-scrollbar,
-  .tz-filter-bar.tz-subfilter-rail::-webkit-scrollbar {
+  .tz-filter-bar::-webkit-scrollbar {
     display: none;
   }
-  .tz-program-bar .tz-program-subtabs .tz-chip,
-  .tz-filter-bar.tz-subfilter-rail .tz-chip {
+  .tz-filter-bar .tz-chip {
     flex: 0 0 auto;
     white-space: nowrap;
   }
-  .tz-filter-bar.tz-subfilter-rail {
-    margin-bottom: 12px;
+  .tz-program-bar .tz-program-subtabs {
+    margin-bottom: 0;
   }
   .tz-program-bar .tz-toolbar-end-ctl {
     flex: 0 0 auto;
     margin-left: 0;
+    white-space: nowrap;
   }
 }
 
