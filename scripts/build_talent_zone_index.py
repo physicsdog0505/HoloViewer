@@ -720,7 +720,7 @@ def auto_pick_featured_lives(vods: list[dict[str, Any]], limit: int = 6) -> list
         t = unicodedata.normalize("NFKC", v.get("title") or "").replace("ホロライブ", "")
         if re.search(r"振り返り|カウントダウン|countdown|凸待ち|同時視聴|感想会|裏トーク", t, re.I):
             continue
-        is_3d_live = bool(re.search(r"3d\s*live|3dライブ|idol\s*live|3d.*ライブ|バラードオンリーライブ|生誕ライブ|記念live|記念ライブ", t, re.I))
+        is_3d_live = bool(re.search(r"3d\s*live|3dライブ|idol\s*live|3d.*ライブ|バラードオンリーライブ|生誕ライブ|記念live|記念ライブ|anniversary\s*live|birthday.*live|new\s*3d\s*costume", t, re.I))
         is_bd_anniv = bool(re.search(r"生誕|爆誕|誕生|周年|週年|birthday|anniv", t, re.I))
         if is_3d_live and is_bd_anniv:
             scored.append((3, v.get("date", ""), v["id"]))
@@ -980,14 +980,20 @@ def build_talent_index(
     conn.row_factory = sqlite3.Row
     rows = conn.execute(
         """
-        SELECT video_id, title, description, published_at, duration, actual_start, actual_end
+        SELECT video_id, title, description, published_at, duration, actual_start, actual_end, availability
         FROM videos
         WHERE channel_id = ?
+          AND COALESCE(availability, '') != 'unavailable'
         ORDER BY published_at DESC
         """,
         (channel_id,),
     ).fetchall()
     conn.close()
+
+    members_only_re = re.compile(
+        r"(メン限|メンバー限定|メンバーシップ限定|メンバーシップ配信|member\s*ship\s*only|members\s*only)",
+        re.I,
+    )
 
     non_live_lookup: dict[str, str] = {}
     for kind, ids in cfg["non_live_ids"].items():
@@ -1002,6 +1008,8 @@ def build_talent_index(
     for r in rows:
         vid = r["video_id"]
         title = (r["title"] or "").strip()
+        if members_only_re.search(title):
+            continue
         desc = r["description"] or ""
         pub = (r["published_at"] or "")[:10]
         year = pub[:4] if len(pub) >= 4 else "unknown"
