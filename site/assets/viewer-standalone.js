@@ -5022,82 +5022,103 @@ if(mixerController && window.createHoloViewerControls && window.crypto?.randomUU
 
  // AI Remote Multi-View Control Bridge (/ai/v1/viewer/* & window.HoloViewerControl)
  (function installViewerAiRemoteControl(){
-  const ALIAS_GROUPS=[
-   ['486','subaru','大空','スバル','昂','鴨'],
-   ['蘿蔔','蘿蔔子','roboco','ロボ子','rbc'],
-   ['35','miko','巫女','みこ','櫻巫女'],
-   ['兔子','pekora','佩克拉','ぺこら','兔田'],
-   ['大小姐','百鬼','ayame','あやめ','綾目','余'],
-   ['阿火','flare','フレア','不知火'],
-   ['船長','marine','マリン','瑪琳','寶鐘'],
-   ['彗星','suisei','星街','すいせい','sui'],
-   ['狗','korone','ころね','沁音','戌神'],
-   ['貓','okayu','おかゆ','小粥','貓又'],
-   ['狐','fubuki','吹雪','フブキ','白上','fbk'],
-   ['狼','mio','大神','ミオ','澪'],
-   ['團長','noel','ノエル','諾艾爾','白銀'],
-   ['天使','kanata','かなた','彼方','天音'],
-   ['羊','watame','綿芽','わため','角卷'],
-   ['towa','永遠','トワ','常闇','tmt'],
-   ['獅白','botan','ぼたん','牡丹'],
-   ['菈米','lamy','ラミィ','雪花'],
-   ['座長','polka','ポルカ','波爾卡','尾丸'],
-   ['nene','ねね','桃鈴','音音'],
-   ['露依','lui','ルイ','鷹嶺'],
-   ['博士','koyori','こより','博衣'],
-   ['總帥','laplus','ラプラス','拉普拉斯'],
-   ['風真','iroha','いろは','伊呂波'],
-   ['拉電','raden','らでん','儒烏風亭'],
-   ['奏','kanade','音乃瀬','音乃瀨'],
-   ['社長','ririka','莉莉華','一条'],
-   ['番長','hajime','はじめ','轟'],
-   ['vivi','vv','薇薇','ヴィヴィ','綺綺羅羅'],
-   ['su','樞','水宮','すう'],
-   ['chihaya','千速','輪堂'],
-   ['niko','笑虎','虎金妃'],
-   ['riona','響咲','リオナ'],
-   ['sora','空媽','ときのそら','時乃空'],
-   ['azki','あずき'],
-   ['aki','亞綺','アキ'],
-   ['matsuri','祭','夏色','まつり'],
-   ['haato','haachama','赤井','はあと'],
-   ['choco','巧可','ちょこ','癒月'],
-   ['luna','璐娜','ルーナ','姬森'],
-   ['calli','mori','死神'],
-   ['kiara','火雞','店長'],
-   ['ina','章魚'],
-   ['irys','晶'],
-   ['kronii','時鐘'],
-   ['bae','老鼠'],
-   ['shiori','詩織'],
-   ['bijou','biboo','石頭'],
-   ['nerissa','鳥'],
-   ['fuwamoco','fuwawa','mococo','雙子'],
-   ['elizabeth','erb','女王'],
-   ['gigi','gg'],
-   ['cecilia','cc'],
-   ['raora','豹'],
-   ['kaela','鐵匠'],
-   ['kobo','雨薩'],
-   ['zeta','貓貓'],
-   ['moona','月神'],
-   ['risu','松鼠'],
-   ['iofi','外星'],
-   ['ollie','殭屍'],
-   ['anya','短劍'],
-   ['reine','孔雀'],
+  // Each entry: [triggers (user input aliases), matchers (safe channel/label substrings, no short numeric/2-letter false positives)]
+  const ALIAS_RULES=[
+   [['486','subaru','大空','スバル','昂','鴨'],['subaru','大空','スバル','oozora']],
+   [['蘿蔔','蘿蔔子','roboco','ロボ子','rbc'],['roboco','ロボ子','蘿蔔']],
+   [['35','miko','巫女','みこ','櫻巫女','sakura'],['miko','みこ','巫女','sakura']],
+   [['兔子','pekora','佩克拉','ぺこら','兔田'],['pekora','ぺこら','佩克拉','兔田']],
+   [['大小姐','百鬼','ayame','あやめ','綾目','余'],['ayame','あやめ','百鬼','綾目']],
+   [['阿火','flare','フレア','不知火'],['flare','フレア','不知火','阿火']],
+   [['船長','marine','マリン','瑪琳','寶鐘'],['marine','マリン','寶鐘','瑪琳']],
+   [['彗星','suisei','星街','すいせい','sui'],['suisei','星街','すいせい']],
+   [['狗','korone','ころね','沁音','戌神'],['korone','ころね','戌神','沁音']],
+   [['貓','okayu','おかゆ','小粥','貓又'],['okayu','おかゆ','貓又','小粥']],
+   [['狐','fubuki','吹雪','フブキ','白上','fbk'],['fubuki','フブキ','白上','吹雪']],
+   [['狼','mio','大神','ミオ','澪'],['mio','ミオ','大神']],
+   [['團長','noel','ノエル','諾艾爾','白銀'],['noel','ノエル','白銀','諾艾爾']],
+   [['天使','kanata','かなた','彼方','天音'],['kanata','かなた','天音','彼方']],
+   [['羊','watame','綿芽','わため','角卷'],['watame','わため','角卷','綿芽']],
+   [['towa','永遠','トワ','常闇','tmt'],['towa','トワ','常闇','永遠']],
+   [['獅白','botan','ぼたん','牡丹'],['botan','ぼたん','獅白','牡丹']],
+   [['菈米','lamy','ラミィ','雪花'],['lamy','ラミィ','雪花','菈米']],
+   [['座長','polka','ポルカ','波爾卡','尾丸'],['polka','ポルカ','尾丸','波爾卡']],
+   [['nene','ねね','桃鈴','音音'],['nene','ねね','桃鈴']],
+   [['露依','lui','ルイ','鷹嶺'],['lui','ルイ','鷹嶺','露依']],
+   [['博士','koyori','こより','博衣'],['koyori','こより','博衣']],
+   [['總帥','laplus','ラプラス','拉普拉斯'],['laplus','ラプラス','拉普拉斯']],
+   [['風真','iroha','いろは','伊呂波'],['iroha','いろは','風真']],
+   [['拉電','raden','らでん','儒烏風亭'],['raden','らでん','儒烏風亭']],
+   [['奏','kanade','音乃瀬','音乃瀨'],['kanade','音乃瀬','音乃瀨']],
+   [['社長','ririka','莉莉華','一条'],['ririka','一条','莉莉華']],
+   [['番長','hajime','はじめ','轟'],['hajime','はじめ','轟']],
+   [['vivi','vv','薇薇','ヴィヴィ','綺綺羅羅'],['vivi','ヴィヴィ','綺綺羅羅','薇薇']],
+   [['su','樞','水宮','すう','mizumiya'],['mizumiya','水宮','すう']],
+   [['chihaya','千速','輪堂','rindo'],['chihaya','輪堂','千速']],
+   [['niko','笑虎','虎金妃','koganei'],['niko','虎金妃','笑虎']],
+   [['riona','響咲','リオナ','isaki'],['riona','リオナ','響咲']],
+   [['sora','空媽','ときのそら','時乃空'],['sora','ときのそら','時乃空']],
+   [['azki','あずき'],['azki','あずき']],
+   [['aki','亞綺','アキ','rosenthal'],['rosenthal','アキ','亞綺']],
+   [['matsuri','祭','夏色','まつり'],['matsuri','夏色','まつり']],
+   [['haato','haachama','赤井','はあと'],['haato','haachama','赤井','はあと']],
+   [['choco','巧可','ちょこ','癒月'],['choco','ちょこ','癒月','巧可']],
+   [['luna','璐娜','ルーナ','姬森'],['luna','ルーナ','姬森','璐娜']],
+   [['calli','mori','死神'],['calliope','mori']],
+   [['kiara','火雞','店長'],['kiara','takanashi']],
+   [['ina','章魚'],['ninomae','ina\'nis','inanis']],
+   [['irys','晶'],['irys']],
+   [['kronii','時鐘'],['kronii','ouro']],
+   [['bae','老鼠'],['baelz','hakos']],
+   [['shiori','詩織'],['shiori','novella']],
+   [['bijou','biboo','石頭'],['bijou','koseki']],
+   [['nerissa','鳥'],['nerissa','ravencroft']],
+   [['fuwamoco','fuwawa','mococo','雙子'],['fuwamoco','fuwawa','mococo']],
+   [['elizabeth','erb','女王'],['elizabeth','bloodflame']],
+   [['gigi','gg'],['gigi','murin']],
+   [['cecilia','cc'],['cecilia','immergreen']],
+   [['raora','豹'],['raora','panthera']],
+   [['kaela','鐵匠'],['kaela','kovalskia']],
+   [['kobo','雨薩'],['kobo','kanaeru']],
+   [['zeta','貓貓'],['zeta','vestia']],
+   [['moona','月神'],['moona','hoshinova']],
+   [['risu','松鼠'],['risu','ayunda']],
+   [['iofi','外星'],['iofi','airani']],
+   [['ollie','殭屍'],['ollie','kureiji']],
+   [['anya','短劍'],['anya','melfissa']],
+   [['reine','孔雀'],['reine','pavolia']],
   ];
 
-  function expandMemberTokens(rawQuery){
+  function expandMemberMatchers(rawQuery){
    const q=String(rawQuery||'').trim().toLowerCase();
    if(!q)return [];
-   const tokens=new Set([q]);
-   for(const grp of ALIAS_GROUPS){
-    if(grp.some(a=>q===a||q.includes(a)||a.includes(q))){
-     for(const a of grp)tokens.add(a);
+   for(const [triggers,matchers] of ALIAS_RULES){
+    if(triggers.some(a=>q===a)){
+     return matchers;
     }
    }
-   return Array.from(tokens);
+   for(const [triggers,matchers] of ALIAS_RULES){
+    if(triggers.some(a=>a.length>=2&&(q.includes(a)||a.includes(q)))){
+     return [...new Set([q,...matchers])];
+    }
+   }
+   return [q];
+  }
+
+  function resolveTrackMeta(s){
+   const row=streamCatalogRow(s);
+   const chName=String(row?.channel_name||s?.channelName||'').trim();
+   const dispLabel=String(playerDisplayLabel(s)||'').trim();
+   const cleanMember=(chName||dispLabel||s?.videoId||'')
+    .replace(/\s*(?:Ch\.?|Channel)\s*.*$/i,'')
+    .replace(/\s*hololive.*$/i,'')
+    .trim();
+   return {
+    channel_name:chName||dispLabel||'',
+    member_name:cleanMember||dispLabel||chName||'',
+    label:dispLabel||chName||s?.videoId||'',
+    title:String(row?.title||s?.title||'').trim(),
+   };
   }
 
   const VIEWER_AVAILABLE_LAYOUTS=[
@@ -5117,6 +5138,7 @@ if(mixerController && window.createHoloViewerControls && window.crypto?.randomUU
 
   function buildViewerSnapshot(){
    const raw=controls.read();
+   const rawTrackById=new Map((raw.tracks||[]).map(t=>[t.videoId,t]));
    const g24Active=Boolean(layout==='grid24'&&grid24Controller?.isActive?.());
    const g24Preset=g24Active?(grid24Controller?.getActivePreset?.()||'auto'):null;
    const g24MainVid=g24Active?(grid24Controller?.getMainVideoId?.()||null):null;
@@ -5129,30 +5151,37 @@ if(mixerController && window.createHoloViewerControls && window.crypto?.randomUU
     available_layouts:VIEWER_AVAILABLE_LAYOUTS,
     master_volume:raw.master,
     mix_all:Boolean(raw.mixAll),
-    primary_video_id:raw.primary||null,
-    audio_master_video_id:raw.audioMaster||null,
+    primary_video_id:raw.primary||streams[primaryIndex]?.videoId||null,
+    audio_master_video_id:raw.audioMaster||streams[audioMaster]?.videoId||null,
     sidebar:raw.sidebar,
     immersive:document.body.classList.contains('immersive'),
     ptt_font_size:Number(pttFontSize?.value)||14,
     subtitle_enabled:!viewerSubtitleMutedByKey,
     carousel_enabled:Boolean(carousel?.checked),
     carousel_interval_seconds:Number(carouselInterval?.value)||30,
-    client_version:'20261228-nav2',
-    tracks:(raw.tracks||[]).map((t,idx)=>({
-     index:idx,
-     video_id:t.videoId,
-     label:t.label,
-     channel_id:t.channelId||'',
-     volume:t.base,
-     muted:Boolean(t.muted),
-     solo:Boolean(t.solo),
-     output_volume:t.output,
-     is_primary:t.videoId===raw.primary,
-     is_audio_master:t.videoId===raw.audioMaster,
-     playing:t.playerState===1,
-     seconds:Number.isFinite(t.seconds)?Math.round(t.seconds*10)/10:null,
-     duration:Number.isFinite(t.duration)?Math.round(t.duration*10)/10:null,
-    })),
+    client_version:'20261228-nav3',
+    tracks:streams.map((s,idx)=>{
+     const t=rawTrackById.get(s.videoId)||{};
+     const meta=resolveTrackMeta(s);
+     return {
+      index:idx,
+      video_id:s.videoId,
+      member_name:meta.member_name,
+      channel_name:meta.channel_name,
+      label:meta.label,
+      title:meta.title,
+      channel_id:t.channelId||s.channelId||'',
+      volume:t.base??null,
+      muted:Boolean(t.muted),
+      solo:Boolean(t.solo),
+      output_volume:t.output??null,
+      is_primary:s.videoId===(g24MainVid||raw.primary||streams[primaryIndex]?.videoId),
+      is_audio_master:s.videoId===(raw.audioMaster||streams[audioMaster]?.videoId),
+      playing:t.playerState===1,
+      seconds:Number.isFinite(t.seconds)?Math.round(t.seconds*10)/10:null,
+      duration:Number.isFinite(t.duration)?Math.round(t.duration*10)/10:null,
+     };
+    }),
    };
   }
 
@@ -5166,14 +5195,16 @@ if(mixerController && window.createHoloViewerControls && window.crypto?.randomUU
     return target.index;
    }
    if(target.member){
-    const tokens=expandMemberTokens(target.member);
-    // Exact label match first, then substring match with alias expansion
-    const labels=streams.map(s=>`${playerDisplayLabel(s)||''} ${s.channelName||''} ${s.title||''} ${s.videoId||''}`.toLowerCase());
-    for(let i=0;i<labels.length;i++){
-     if(tokens.some(tok=>tok.length>=2&&labels[i].includes(tok)))return i;
+    const matchers=expandMemberMatchers(target.member);
+    // Match ONLY against channel_name / member_name / display label (NEVER against videoId!)
+    const metas=streams.map(s=>resolveTrackMeta(s));
+    const primaryNames=metas.map(m=>`${m.member_name} ${m.channel_name} ${m.label}`.toLowerCase());
+    for(let i=0;i<primaryNames.length;i++){
+     if(matchers.some(tok=>primaryNames[i].includes(tok)))return i;
     }
-    for(let i=0;i<labels.length;i++){
-     if(tokens.some(tok=>labels[i].includes(tok)))return i;
+    const titles=metas.map(m=>m.title.toLowerCase());
+    for(let i=0;i<titles.length;i++){
+     if(matchers.some(tok=>tok.length>=2&&titles[i].includes(tok)))return i;
     }
    }
    return -1;
