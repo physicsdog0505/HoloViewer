@@ -815,13 +815,50 @@
    notifyChanged();
   }
 
-  return Object.freeze({
-   activate,
-   deactivate,
-   render,
-   renderRoster,
-   applyPreset,
-   setEditMode,
+   function promoteVideo(videoId){
+    const vid=String(videoId||'').trim();
+    if(!vid)return false;
+    const videoCells=cells.filter(c=>c&&c.kind==='video');
+    if(!videoCells.length)return false;
+    // Pick the largest video slot (tie-break by top-left: smallest y, then smallest x)
+    let mainCell=videoCells[0];
+    for(const c of videoCells){
+     const areaC=(Number(c.w)||0)*(Number(c.h)||0);
+     const areaM=(Number(mainCell.w)||0)*(Number(mainCell.h)||0);
+     if(areaC>areaM||(areaC===areaM&&((c.y<mainCell.y)||(c.y===mainCell.y&&c.x<mainCell.x)))){
+      mainCell=c;
+     }
+    }
+    if(mainCell.videoId===vid)return true;
+    const targetCell=videoCells.find(c=>c.videoId===vid);
+    if(targetCell){
+     // Swap geometry (x, y, w, h) between mainCell and targetCell so target takes the main slot
+     const tmp={x:mainCell.x,y:mainCell.y,w:mainCell.w,h:mainCell.h};
+     mainCell.x=targetCell.x;mainCell.y=targetCell.y;mainCell.w=targetCell.w;mainCell.h=targetCell.h;
+     targetCell.x=tmp.x;targetCell.y=tmp.y;targetCell.w=tmp.w;targetCell.h=tmp.h;
+    }else{
+     // Target is currently in standby: swap it into the main slot
+     standbyVideoIds.delete(vid);
+     if(mainCell.videoId)standbyVideoIds.add(mainCell.videoId);
+     mainCell.videoId=vid;
+    }
+    render();
+    renderRoster();
+    notifyChanged();
+    if(typeof onStreamActivated==='function'){
+     try{onStreamActivated(vid);}catch{}
+    }
+    return true;
+   }
+
+   return Object.freeze({
+    activate,
+    deactivate,
+    render,
+    renderRoster,
+    applyPreset,
+    promoteVideo,
+    setEditMode,
    setCells,
    handleSidebarToggle,
    getCells:()=>cells.map(c=>({...c})),

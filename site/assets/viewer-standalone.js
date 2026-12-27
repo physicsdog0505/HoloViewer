@@ -5201,6 +5201,9 @@ if(mixerController && window.createHoloViewerControls && window.crypto?.randomUU
     if(idx<0)throw new Error('target_not_found');
     const preserveAudio=cmd.follow_audio===false;
     lockedIndex=cmd.pin===false?null:idx;
+    if(layout==='grid24'&&grid24Controller?.promoteVideo&&streams[idx]){
+     grid24Controller.promoteVideo(streams[idx].videoId);
+    }
     setPrimary(idx,{preserveAudio});
     if(!preserveAudio&&multi&&mixerController&&streams[idx]){
      try{mixerController.listenOnly(streams[idx].videoId);}catch{}
