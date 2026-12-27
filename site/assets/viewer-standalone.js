@@ -5353,10 +5353,49 @@ if(mixerController && window.createHoloViewerControls && window.crypto?.randomUU
     if(viewerSubtitleMutedByKey)clearViewerLocalSubtitleOverlays();
     flashViewerKeyHud?.(!viewerSubtitleMutedByKey?'💬 字幕：開啟':'💬 字幕：關閉');
    }else if(action==='seek'){
-    const idx=resolveTargetIndex(cmd);
-    if(idx<0)throw new Error('target_not_found');
     const sec=Math.max(0,Number(cmd.seconds||0));
-    players[idx]?.seekTo?.(sec,true);
+    const hasExplicitTarget=Boolean(cmd.video_id||cmd.member||cmd.index!==undefined);
+    let idx=hasExplicitTarget?resolveTargetIndex(cmd):-1;
+    if(hasExplicitTarget&&idx<0)throw new Error('target_not_found');
+    if(idx<0){
+     const g24MainVid=layout==='grid24'?grid24Controller?.getMainVideoId?.():null;
+     const g24Idx=g24MainVid?streams.findIndex(s=>s.videoId===g24MainVid):-1;
+     idx=g24Idx>=0?g24Idx:(primaryIndex>=0&&primaryIndex<streams.length?primaryIndex:0);
+    }
+    const shouldPlay=cmd.autoplay!==false;
+    const syncAll=typeof cmd.sync_all==='boolean'?cmd.sync_all:!hasExplicitTarget;
+    const targetIndices=[];
+    if(syncAll&&streams.length>1){
+     for(let i=0;i<streams.length;i++){
+      const card=playerCards[i];
+      const isVisible=Boolean(card&&!card.hidden&&!focusConcealsIndex(i)&&(layout!=='grid24'||card.classList.contains('grid24-cell')));
+      if(i===idx||isVisible)targetIndices.push(i);
+     }
+    }else{
+     targetIndices.push(idx);
+    }
+    // Compute optional per-stream start offset when archive/collab start timestamps exist
+    const refStartMs=Number(Date.parse(streamCatalogRow(streams[idx])?.actual_start||''));
+    for(const ti of targetIndices){
+     const p=players[ti];
+     if(!p||typeof p.seekTo!=='function')continue;
+     let tSec=sec;
+     if(ti!==idx&&Number.isFinite(refStartMs)){
+      const sStartMs=Number(Date.parse(streamCatalogRow(streams[ti])?.actual_start||''));
+      if(Number.isFinite(sStartMs)){
+       tSec=Math.max(0,sec+Math.round((refStartMs-sStartMs)/1000));
+      }
+     }
+     try{
+      p.seekTo(tSec,true);
+      if(shouldPlay&&typeof p.playVideo==='function')p.playVideo();
+     }catch{}
+    }
+    if(typeof pttVodHasPlayed!=='undefined')pttVodHasPlayed=true;
+    if(typeof syncVodPttTimeline==='function'){
+     try{syncVodPttTimeline({forceFollow:true});}catch{}
+     setTimeout(()=>{try{syncVodPttTimeline({forceFollow:true});}catch{}},700);
+    }
    }else if(action==='set_sidebar'){
     const p=String(cmd.panel||'').toLowerCase();
     userManuallyToggledSidebar=true;

@@ -340,11 +340,12 @@ function validateAndNormalizeViewerCommand(body, requestOrigin) {
     if (typeof body.enabled !== "boolean") return { error: "invalid_enabled", hint: "enabled 必須為 true 或 false。" };
     cmd.enabled = body.enabled;
   } else if (action === "seek") {
-    if (!hasViewerTarget(target)) return { error: "missing_target", hint: "請提供 member、video_id 或 index。" };
     const sec = Number(body.seconds ?? body.position);
     if (!Number.isFinite(sec) || sec < 0 || sec > MAX_VIDEO_SECONDS) return { error: "invalid_seconds" };
-    Object.assign(cmd, target);
+    if (hasViewerTarget(target)) Object.assign(cmd, target);
     cmd.seconds = round1(sec);
+    if (typeof body.sync_all === "boolean") cmd.sync_all = body.sync_all;
+    if (typeof body.autoplay === "boolean") cmd.autoplay = body.autoplay;
   } else if (action === "set_sidebar") {
     const panel = String(body.panel || "").trim().toLowerCase();
     if (!ALLOWED_SIDEBAR_PANELS.has(panel)) {
