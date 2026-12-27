@@ -131,10 +131,16 @@ const ALLOWED_VIEWER_ACTIONS = new Set([
   "play_all",
   "pause_all",
   "resume_carousel",
+  "set_carousel",
+  "set_layout",
+  "set_immersive",
+  "set_ptt_font_size",
+  "set_subtitle",
   "seek",
   "set_sidebar",
 ]);
 
+const ALLOWED_VIEWER_LAYOUTS = new Set(["primary", "equal", "focus"]);
 const ALLOWED_SIDEBAR_PANELS = new Set(["hidden", "ptt", "youtube", "music", "transcript"]);
 
 function normalizeViewerTarget(obj) {
@@ -225,6 +231,36 @@ function validateAndNormalizeViewerCommand(body) {
     cmd.volume = Math.round(vol);
   } else if (action === "resume_carousel") {
     if (hasViewerTarget(target)) Object.assign(cmd, target);
+  } else if (action === "set_carousel") {
+    if (typeof body.enabled === "boolean") cmd.enabled = body.enabled;
+    if (body.interval_seconds !== undefined && body.interval_seconds !== null) {
+      const iv = Number(body.interval_seconds);
+      if (!Number.isFinite(iv) || iv < 10 || iv > 60) {
+        return { error: "invalid_interval_seconds", hint: "interval_seconds 必須為 10–60。" };
+      }
+      cmd.interval_seconds = Math.round(iv);
+    }
+    if (cmd.enabled === undefined && cmd.interval_seconds === undefined) {
+      return { error: "missing_carousel_params", hint: "請提供 enabled (true/false) 或 interval_seconds (10–60)。" };
+    }
+  } else if (action === "set_layout") {
+    const lay = String(body.layout || "").trim().toLowerCase();
+    if (!ALLOWED_VIEWER_LAYOUTS.has(lay)) {
+      return { error: "invalid_layout", allowed_layouts: Array.from(ALLOWED_VIEWER_LAYOUTS) };
+    }
+    cmd.layout = lay;
+  } else if (action === "set_immersive") {
+    if (typeof body.enabled !== "boolean") return { error: "invalid_enabled", hint: "enabled 必須為 true 或 false。" };
+    cmd.enabled = body.enabled;
+  } else if (action === "set_ptt_font_size") {
+    const sz = Number(body.size ?? body.font_size);
+    if (!Number.isFinite(sz) || sz < 12 || sz > 26) {
+      return { error: "invalid_size", hint: "size 必須為 12–26（px）。" };
+    }
+    cmd.size = Math.round(sz);
+  } else if (action === "set_subtitle") {
+    if (typeof body.enabled !== "boolean") return { error: "invalid_enabled", hint: "enabled 必須為 true 或 false。" };
+    cmd.enabled = body.enabled;
   } else if (action === "seek") {
     if (!hasViewerTarget(target)) return { error: "missing_target", hint: "請提供 member、video_id 或 index。" };
     const sec = Number(body.seconds ?? body.position);

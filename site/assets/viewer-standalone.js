@@ -5109,6 +5109,11 @@ if(mixerController && window.createHoloViewerControls && window.crypto?.randomUU
     primary_video_id:raw.primary||null,
     audio_master_video_id:raw.audioMaster||null,
     sidebar:raw.sidebar,
+    immersive:document.body.classList.contains('immersive'),
+    ptt_font_size:Number(pttFontSize?.value)||14,
+    subtitle_enabled:!viewerSubtitleMutedByKey,
+    carousel_enabled:Boolean(carousel?.checked),
+    carousel_interval_seconds:Number(carouselInterval?.value)||30,
     tracks:(raw.tracks||[]).map((t,idx)=>({
      index:idx,
      video_id:t.videoId,
@@ -5254,6 +5259,38 @@ if(mixerController && window.createHoloViewerControls && window.crypto?.randomUU
     const idx=resolveTargetIndex(cmd);
     if(idx>=0)setPrimary(idx,{preserveAudio:true});
     startCarousel();
+   }else if(action==='set_carousel'){
+    if(typeof cmd.enabled==='boolean'){
+     carousel.checked=cmd.enabled;
+     lockedIndex=cmd.enabled?null:primaryIndex;
+     carousel.dispatchEvent(new Event('change'));
+    }
+    if(Number.isFinite(Number(cmd.interval_seconds))&&carouselInterval){
+     const iv=Math.max(10,Math.min(60,Math.round(Number(cmd.interval_seconds))));
+     carouselInterval.value=String(iv);
+     carouselInterval.dispatchEvent(new Event('input'));
+    }
+    startCarousel();
+   }else if(action==='set_layout'){
+    const lay=String(cmd.layout||'').toLowerCase();
+    if(['primary','equal','focus'].includes(lay))setLayoutPreset(lay);
+   }else if(action==='set_immersive'){
+    const on=Boolean(cmd.enabled);
+    document.body.classList.toggle('immersive',on);
+    if(fullscreenButton)fullscreenButton.textContent=on?'退出沉浸模式':'沉浸模式';
+    if(!on&&document.fullscreenElement){try{await document.exitFullscreen();}catch{}}
+    if(on&&!sidebarHidden)flashImmersiveBar(2600);
+    repinPttAfterLayout?.({force:true});
+   }else if(action==='set_ptt_font_size'){
+    const sz=Math.max(12,Math.min(26,Math.round(Number(cmd.size)||14)));
+    if(pttFontSize){
+     pttFontSize.value=String(sz);
+     pttFontSize.dispatchEvent(new Event('input'));
+    }
+   }else if(action==='set_subtitle'){
+    viewerSubtitleMutedByKey=!Boolean(cmd.enabled);
+    if(viewerSubtitleMutedByKey)clearViewerLocalSubtitleOverlays();
+    flashViewerKeyHud?.(!viewerSubtitleMutedByKey?'💬 字幕：開啟':'💬 字幕：關閉');
    }else if(action==='seek'){
     const idx=resolveTargetIndex(cmd);
     if(idx<0)throw new Error('target_not_found');
