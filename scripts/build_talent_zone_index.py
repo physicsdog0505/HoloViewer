@@ -646,14 +646,14 @@ ZATSUDAN_TAG_RULES: list[tuple[str, str]] = [
 ]
 
 SINGING_TAG_RULES: list[tuple[str, str]] = [
-    ("3D LIVE／紀念", r"3d|live|ライブ|紀念|記念|週年|周年|生日|生誕|爆誕|演唱"),
     ("耐久／接力", r"耐久|接力|リレー|萬人|万人|衝刺"),
+    ("3D LIVE／紀念", r"3d\s*live|3dライブ|3d.*演唱|生誕祭|爆誕|週年|周年|anniv|birthday\s*live|生誕ライブ|紀念live|記念ライブ"),
 ]
 
 EVENT_TAG_RULES: list[tuple[str, str]] = [
-    ("生日／週年", r"生日|生誕|爆誕|週年|周年|anniv|birthday|倒數|紀念|記念"),
-    ("新衣裝／3D", r"新衣裝|新衣装|衣裝|髮型|3d|模型|披露|發表|造型|初配信"),
     ("同時視聽", r"同時視聽|同時視聴|鑑賞|同看|watchalong"),
+    ("生日／週年", r"生日|生誕|爆誕|週年|周年|anniv|birthday|倒數|カウントダウン"),
+    ("新衣裝／3D", r"新衣裝|新衣装|新髮型|新髪型|3dお披露目|3d披露|3d化|新3d|衣裝披露|衣装披露|新造型"),
     ("凸待", r"凸待|逆凸|リア凸|電話"),
 ]
 
@@ -666,7 +666,7 @@ GAME_TAG_RULES: list[tuple[str, str]] = [
 
 def normalize_sub_tags(category: str, raw_tags: list[str], title: str = "") -> list[str]:
     joined = " ".join(str(x or "") for x in raw_tags)
-    title_clean = str(title or "").replace("ホロライブ", "")
+    title_clean = re.sub(r"ホロライブ|hololive", "", str(title or ""), flags=re.I)
     out: list[str] = []
 
     if category == "zatsudan":
@@ -1060,6 +1060,19 @@ def build_talent_index(
                 music_videos.append(item)
             else:
                 non_live_videos.append(item)
+            continue
+
+        # Route #shorts promos and ultra-short test clips (<= 65s) out of live VODs
+        if re.search(r"#shorts\b", title, re.I) or (0 < dur_sec <= 65):
+            non_live_videos.append({
+                "id": vid,
+                "title": title,
+                "date": pub,
+                "year": year,
+                "duration": dur_sec,
+                "kind": "shorts" if re.search(r"#shorts\b", title, re.I) else "special",
+                "has_zh_sub": has_sub,
+            })
             continue
 
         tracks = load_music_tracks(music_streams_dir, vid)

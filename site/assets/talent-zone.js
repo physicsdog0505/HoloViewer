@@ -819,6 +819,20 @@
     return `${mm}/${dd} ${hh}:${mi}`;
   }
 
+  function inferRecentCategory(title) {
+    const t = String(title || "").replace(/ホロライブ|hololive/gi, "");
+    if (/歌枠|歌回|カラオケ|歌リレー|歌う|3d\s*live|3dライブ|ミニライブ|生誕ライブ|周年ライブ/i.test(t)) {
+      return "singing";
+    }
+    if (/同時視聴|同時視聽|watchalong|鑑賞会|生誕祭|誕生日|カウントダウン|新衣装|新衣裝|3dお披露目|凸待ち|逆凸/i.test(t)) {
+      return "event";
+    }
+    if (/asmr|雑談|雜談|朝活|おはすば|晩酌|晚酌|メン限|メンバー限定|振り返り|マシュマロ|質問|お話し|おはなし|食レポ|開封|料理/i.test(t)) {
+      return "zatsudan";
+    }
+    return "game";
+  }
+
   function renderLiveStrip() {
     if (!els.liveStrip) return;
     const all = [...state.liveStreams, ...state.upcomingStreams];
@@ -924,7 +938,7 @@
             year: dateStr.slice(0, 4),
             duration: Number(r.duration_seconds || 0) || (startIso && endIso ? Math.max(0, Math.round((Date.parse(endIso) - Date.parse(startIso)) / 1000)) : 0),
             has_zh_sub: subIds.size ? subIds.has(r.video_id) : false,
-            category: "game",
+            category: inferRecentCategory(r.title),
             sub_tags: [],
             collabs: [],
             w: encodeCompactWindow(r.video_id, startIso, endIso),
@@ -959,7 +973,7 @@
                 year: dateStr.slice(0, 4),
                 duration: parseIsoDurationSec(v.duration) || Math.max(0, Math.round((Date.parse(v.actual_end) - Date.parse(v.actual_start)) / 1000)),
                 has_zh_sub: subIds.size ? subIds.has(v.video_id) : false,
-                category: "game",
+                category: inferRecentCategory(v.title),
                 sub_tags: [],
                 collabs: [],
                 w: encodeCompactWindow(v.video_id, v.actual_start, v.actual_end),
