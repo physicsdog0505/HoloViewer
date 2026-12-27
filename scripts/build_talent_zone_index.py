@@ -385,6 +385,38 @@ TALENT_CONFIGS: dict[str, dict[str, Any]] = {
             "D9mQf56453I",  # 百萬訂閱紀念回
             "i8gf-tM13ao",  # 初配信
         ],
+        "program_tab_rules": [
+            {
+                "id": "pekomama",
+                "kind": "custom",
+                "label": "💖 兔媽（ぺこらマミー）",
+                "exclude_categories": ["game"],
+                "include_re": r"(マミー|ペコマミー|ママライブ|兔媽|佩可媽|兔田媽咪)",
+                "exclude_re": r"(スナック兎田|媽媽桑|ママにゲーム隠された|賭けた)",
+                "include_ids": ["IW2t52ps27s"],
+            },
+            {
+                "id": "event",
+                "kind": "event",
+                "label": "🎉 企劃＆紀念",
+                "exclude_re": r"(同時視聴|同時視聽|watchalong)",
+                "keep_re": r"(競馬|賽馬|有馬記念|有馬紀念|ジャパンカップ|日本盃|ダービー|日本德比|菊花賞|天皇賞|宝塚記念|寶塚紀念|皐月賞|オークス)",
+                "sub_filters": [
+                    {"id": "cook_irl", "label": "🍳 料理・實拍・開箱", "include_re": r"(料理|食堂|下廚|烘焙|實拍|実写|鋼普拉|ガンプラ|組裝|開箱|抽卡|一番賞|クッキング)"},
+                    {"id": "keiba", "label": "🏇 競馬・有馬記念", "include_re": r"(競馬|賽馬|有馬記念|有馬紀念|ジャパンカップ|日本盃|ダービー|日本德比|菊花賞|天皇賞|宝塚記念|寶塚紀念|皐月賞|オークス)"},
+                    {"id": "totsu", "label": "📞 凸待企劃", "include_re": r"(凸待|逆凸)"},
+                    {"id": "major", "label": "⏱️ 24小時＆大型紀念", "include_re": r"(24時間|24小時|二十四小時|週年|周年|生日|生誕|百萬|兩百萬|演唱會|3D\s*LIVE|新衣裝|新衣装|初配信|重大告知|重大發表)"},
+                ],
+            },
+            {
+                "id": "watchalong",
+                "kind": "custom",
+                "label": "🎬 同時視聽",
+                "include_re": r"(同時視聴|同時視聽|watchalong)",
+            },
+            {"id": "zatsudan", "kind": "zatsudan", "label": "💬 雜談"},
+            {"id": "collab", "kind": "collab", "label": "🤝 多人連動"},
+        ],
         "announcements": [],
         "voice_packs": [],
     },
@@ -1144,16 +1176,69 @@ def build_talent_index(
 
     featured_vod_ids = cfg.get("featured_vod_ids") or auto_pick_featured_lives(vods, limit=6)
 
+    def _vod_blob(v: dict[str, Any]) -> str:
+        return f"{v.get('title', '')} {v.get('summary_zh', '')} {' '.join(v.get('sub_tags') or [])}"
+
+    program_tabs: list[dict[str, Any]] = []
+    for rule in cfg.get("program_tab_rules") or []:
+        kind = rule.get("kind", "custom")
+        if kind == "custom":
+            inc_re = re.compile(rule["include_re"], re.I) if rule.get("include_re") else None
+            exc_re = re.compile(rule["exclude_re"], re.I) if rule.get("exclude_re") else None
+            inc_ids = set(rule.get("include_ids") or [])
+            exc_cats = set(rule.get("exclude_categories") or [])
+            matched_ids = []
+            for v in vods:
+                if v.get("category") in exc_cats:
+                    continue
+                blob = _vod_blob(v)
+                if exc_re and exc_re.search(blob):
+                    continue
+                if v["id"] in inc_ids or (inc_re and inc_re.search(blob)):
+                    matched_ids.append(v["id"])
+            program_tabs.append({"id": rule["id"], "kind": "custom", "label": rule["label"], "video_ids": matched_ids})
+        elif kind == "event":
+            exc_re = re.compile(rule["exclude_re"], re.I) if rule.get("exclude_re") else None
+            keep_re = re.compile(rule["keep_re"], re.I) if rule.get("keep_re") else None
+            base_vods = []
+            for v in vods:
+                if not (v.get("category") == "event" or v.get("is_milestone")):
+                    continue
+                blob = _vod_blob(v)
+                if exc_re and exc_re.search(blob) and not (keep_re and keep_re.search(blob)):
+                    continue
+                base_vods.append(v)
+            sub_filters_out = []
+            covered: set[str] = set()
+            for sf in rule.get("sub_filters") or []:
+                sf_re = re.compile(sf["include_re"], re.I)
+                sf_ids = [v["id"] for v in base_vods if sf_re.search(_vod_blob(v))]
+                covered.update(sf_ids)
+                sub_filters_out.append({"id": sf["id"], "label": sf["label"], "video_ids": sf_ids})
+            if sub_filters_out:
+                other_ids = [v["id"] for v in base_vods if v["id"] not in covered]
+                sub_filters_out.append({"id": "other", "label": "✨ 其他特別企劃", "video_ids": other_ids})
+            program_tabs.append({
+                "id": rule["id"],
+                "kind": "event",
+                "label": rule["label"],
+                "video_ids": [v["id"] for v in base_vods],
+                "sub_filters": sub_filters_out,
+            })
+        else:
+            program_tabs.append({"id": rule["id"], "kind": kind, "label": rule["label"]})
+
     payload = {
         "schema_version": 1,
         "generated_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "talent": {
             k: v
             for k, v in cfg.items()
-            if k not in ("non_live_ids", "featured_vod_ids", "voice_packs", "voice_packs_credit")
+            if k not in ("non_live_ids", "featured_vod_ids", "voice_packs", "voice_packs_credit", "program_tab_rules")
         },
         "stats": stats,
         "featured_vod_ids": featured_vod_ids,
+        "program_tabs": program_tabs,
         "announcements": cfg.get("announcements", []),
         "voice_packs_credit": cfg.get("voice_packs_credit"),
         "voice_packs": cfg.get("voice_packs", []),
