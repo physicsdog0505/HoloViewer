@@ -5160,7 +5160,14 @@ if(mixerController && window.createHoloViewerControls && window.crypto?.randomUU
    const action=String(cmd.action||'').trim().toLowerCase();
    const multi=watchMode==='multi'&&streams.length>1;
 
-   if(action==='open_streams'){
+   if(action==='navigate'){
+    const targetPath=String(cmd.url||cmd.path||'').trim();
+    if(!targetPath.startsWith('/')||targetPath.startsWith('//')||/[\r\n\t\\]/.test(targetPath)){
+     throw new Error('invalid_internal_url');
+    }
+    setTimeout(()=>{window.location.assign(targetPath);},60);
+    return {navigating_to:targetPath};
+   }else if(action==='open_streams'){
     const vids=Array.isArray(cmd.video_ids)?cmd.video_ids.filter(x=>/^[A-Za-z0-9_-]{11}$/.test(String(x||''))):[];
     if(!vids.length)throw new Error('invalid_video_ids');
     const qs=new URLSearchParams();
@@ -5324,6 +5331,7 @@ if(mixerController && window.createHoloViewerControls && window.crypto?.randomUU
   window.HoloViewerControl={
    getState:buildViewerSnapshot,
    execute:executeViewerCommand,
+   navigate:(url)=>executeViewerCommand({action:'navigate',url}),
    openStreams:(videoIds,day)=>executeViewerCommand({
     action:'open_streams',
     video_ids:Array.isArray(videoIds)?videoIds:[videoIds],

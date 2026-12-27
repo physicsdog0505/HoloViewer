@@ -32,7 +32,46 @@ const ALLOWED_ACTIONS = new Set([
   "unmute",
   "play_video",
   "play_playlist",
+  "navigate",
 ]);
+
+function sanitizeInternalNavigateUrl(raw, requestOrigin) {
+  const s = String(raw || "").trim();
+  if (!s || s.length > 2048 || /[\r\n\t\\]/.test(s)) {
+    return { error: "invalid_url", hint: "只允許站內相對路徑（例如 /viewer/?streams=...）或 https://holodocchi.com 同源網址。" };
+  }
+  const allowedOrigins = new Set(["https://holodocchi.com", "https://www.holodocchi.com"]);
+  if (requestOrigin) allowedOrigins.add(requestOrigin);
+
+  if (s.startsWith("/")) {
+    if (s.startsWith("//")) {
+      return { error: "external_url_forbidden", hint: "安全限制：不允許 protocol-relative（//）或外部網址，只允許站內路徑。" };
+    }
+    try {
+      const parsed = new URL(s, "https://holodocchi.com");
+      if (parsed.origin !== "https://holodocchi.com") {
+        return { error: "external_url_forbidden", hint: "安全限制：只允許導向 holodocchi.com 站內路徑。" };
+      }
+      return { path: `${parsed.pathname}${parsed.search}${parsed.hash}` };
+    } catch {
+      return { error: "invalid_url" };
+    }
+  }
+
+  // Full URL: strictly enforce allowed same-origin HTTPS
+  try {
+    const parsed = new URL(s);
+    if (parsed.protocol !== "https:" && parsed.origin !== requestOrigin) {
+      return { error: "external_url_forbidden", hint: "安全限制：只允許導向 holodocchi.com 站內同源網址，拒絕外部或非安全協定連結。" };
+    }
+    if (!allowedOrigins.has(parsed.origin)) {
+      return { error: "external_url_forbidden", hint: "安全限制：只允許導向 holodocchi.com 站內同源網址，拒絕外部網域。" };
+    }
+    return { path: `${parsed.pathname}${parsed.search}${parsed.hash}` };
+  } catch {
+    return { error: "invalid_url", hint: "網址格式不合法，請使用站內路徑如 /viewer/?streams=... 或 /m/。" };
+  }
+}
 
 function round1(n) {
   return Math.round(Number(n) * 10) / 10;
@@ -50,7 +89,7 @@ function makeCommandId() {
   return "cmd_" + Array.from(bytes, (b) => b.toString(16).padStart(2, "0")).join("");
 }
 
-function validateAndNormalizeCommand(body) {
+function validateAndNormalizeCommand(body, requestOrigin) {
   if (!body || typeof body !== "object") return { error: "invalid_json" };
   const action = String(body.action || "").trim().toLowerCase();
   if (!ALLOWED_ACTIONS.has(action)) {
@@ -62,7 +101,11 @@ function validateAndNormalizeCommand(body) {
 
   const cmd = { command_id: makeCommandId(), action, issued_at: Date.now() };
 
-  if (action === "seek") {
+  if (action === "navigate") {
+    const checked = sanitizeInternalNavigateUrl(body.url ?? body.path, requestOrigin);
+    if (checked.error) return checked;
+    cmd.url = checked.path;
+  } else if (action === "seek") {
     const sec = Number(body.seconds ?? body.start_seconds ?? body.position);
     if (!Number.isFinite(sec) || sec < 0 || sec > MAX_VIDEO_SECONDS) {
       return { error: "invalid_seconds", hint: "請提供有效的 seconds（0 以上數字，支援小數）。" };
@@ -121,6 +164,7 @@ function validateAndNormalizeCommand(body) {
 }
 
 const ALLOWED_VIEWER_ACTIONS = new Set([
+  "navigate",
   "open_streams",
   "set_main",
   "set_volume",
@@ -162,7 +206,7 @@ function hasViewerTarget(t) {
   return Boolean(t.video_id || t.member || t.index !== undefined);
 }
 
-function validateAndNormalizeViewerCommand(body) {
+function validateAndNormalizeViewerCommand(body, requestOrigin) {
   if (!body || typeof body !== "object") return { error: "invalid_json" };
   const action = String(body.action || "").trim().toLowerCase();
   if (!ALLOWED_VIEWER_ACTIONS.has(action)) {
@@ -171,7 +215,11 @@ function validateAndNormalizeViewerCommand(body) {
   const cmd = { command_id: makeCommandId(), action, issued_at: Date.now() };
   const target = normalizeViewerTarget(body);
 
-  if (action === "open_streams") {
+  if (action === "navigate") {
+    const checked = sanitizeInternalNavigateUrl(body.url ?? body.path, requestOrigin);
+    if (checked.error) return checked;
+    cmd.url = checked.path;
+  } else if (action === "open_streams") {
     const rawList = Array.isArray(body.video_ids)
       ? body.video_ids
       : body.video_id
@@ -298,10 +346,11 @@ function validateAndNormalizeViewerCommand(body) {
 }
 
 export async function handleAiPlayerApiRoute(request, env, url) {
+  const isNavigate = url.pathname === "/ai/v1/navigate" || url.pathname === "/ai/v1/navigate/";
   const isPlayer = url.pathname.startsWith("/ai/v1/player/");
   const isViewer = url.pathname.startsWith("/ai/v1/viewer/");
-  if (!isPlayer && !isViewer) return null;
-  const channel = isViewer ? "viewer" : "player";
+  if (!isNavigate && !isPlayer && !isViewer) return null;
+  const channel = isNavigate ? "any" : isViewer ? "viewer" : "player";
   const prefix = isViewer ? "/ai/v1/viewer/" : "/ai/v1/player/";
   const pageHintUrl = isViewer ? "https://holodocchi.com/viewer/" : "https://holodocchi.com/m/";
 
@@ -314,6 +363,70 @@ export async function handleAiPlayerApiRoute(request, env, url) {
         "access-control-allow-headers": "Authorization, Content-Type, X-HoloDocchi-Token",
         "access-control-max-age": "86400",
       },
+    });
+  }
+
+  // 0. Unified cross-channel navigate endpoint (POST /ai/v1/navigate)
+  if (isNavigate) {
+    if (request.method !== "POST") return jsonResponse({ error: "method_not_allowed" }, 405, { allow: "POST, OPTIONS" });
+    const auth = await resolveAiOrSessionAuth(request, env);
+    if (auth.invalidToken) {
+      return jsonResponse(
+        { error: "invalid_ai_token", hint: "AI Token 無效、已過期或已撤銷，請至 https://holodocchi.com/me/ 重新產生。" },
+        401
+      );
+    }
+    if (!auth.userId) {
+      return jsonResponse(
+        {
+          error: "unauthorized",
+          hint: "請帶入 Authorization: Bearer <AI Token>（可於 https://holodocchi.com/me/ 產生），或於已登入的同源瀏覽器分頁呼叫。",
+        },
+        401
+      );
+    }
+    if (auth.authMethod === "session" && !isSameOriginMutation(request, url)) {
+      return jsonResponse({ error: "forbidden_origin" }, 403);
+    }
+    const body = await parseJsonBody(request);
+    const checked = sanitizeInternalNavigateUrl(body?.url ?? body?.path, url.origin);
+    if (checked.error) return jsonResponse(checked, 400);
+
+    const cmd = { command_id: makeCommandId(), action: "navigate", url: checked.path, issued_at: Date.now() };
+    const stub = getUserControlStub(env, auth.userId);
+    if (!stub) return jsonResponse({ error: "relay_not_configured" }, 503);
+
+    const res = await stub.fetch(
+      new Request("https://ai-ctrl.internal/_ai-ctrl/command?channel=any", {
+        method: "POST",
+        headers: { "content-type": "application/json" },
+        body: JSON.stringify(cmd),
+      })
+    );
+    const data = await res.json().catch(() => ({ ok: false }));
+    if (!data.delivered_clients) {
+      return jsonResponse(
+        {
+          ok: false,
+          error: "no_connected_client",
+          delivered_clients: 0,
+          target_url: `https://holodocchi.com${checked.path}`,
+          hint: "目前沒有任何已連線的 HoloDocchi 分頁（/m/ 或 /viewer/）；請先請使用者在已登入狀態下開啟 https://holodocchi.com/m/ 或 https://holodocchi.com/viewer/。",
+        },
+        409
+      );
+    }
+    return jsonResponse({
+      ok: true,
+      delivered_clients: data.delivered_clients,
+      delivered_channel: data.delivered_channel || null,
+      target_url: `https://holodocchi.com${checked.path}`,
+      command: cmd,
+      next_step: checked.path.startsWith("/viewer")
+        ? "目標頁面載入後會自動連線 viewer 通道，請稍候 1–2 秒呼叫 GET /ai/v1/viewer/state 確認 connected_clients >= 1。"
+        : checked.path.startsWith("/m")
+          ? "目標頁面載入後會自動連線 player 通道，請稍候 1–2 秒呼叫 GET /ai/v1/player/state 確認 connected_clients >= 1。"
+          : "分頁已開始導向指定站內頁面。",
     });
   }
 
@@ -383,7 +496,9 @@ export async function handleAiPlayerApiRoute(request, env, url) {
     }
 
     const body = await parseJsonBody(request);
-    const parsed = isViewer ? validateAndNormalizeViewerCommand(body) : validateAndNormalizeCommand(body);
+    const parsed = isViewer
+      ? validateAndNormalizeViewerCommand(body, url.origin)
+      : validateAndNormalizeCommand(body, url.origin);
     if (parsed.error) return jsonResponse(parsed, 400);
 
     const stub = getUserControlStub(env, auth.userId);
@@ -397,6 +512,18 @@ export async function handleAiPlayerApiRoute(request, env, url) {
       })
     );
     const data = await res.json().catch(() => ({ ok: false }));
+    if (parsed.cmd.action === "navigate" && !data.delivered_clients) {
+      return jsonResponse(
+        {
+          ok: false,
+          error: "no_connected_client",
+          delivered_clients: 0,
+          command: parsed.cmd,
+          hint: `目前沒有已連線的 ${isViewer ? "/viewer/" : "/m/"} 分頁；請先請使用者在已登入狀態下開啟 ${pageHintUrl}，或改用 POST /ai/v1/navigate 自動偵測任一已連線分頁。`,
+        },
+        409
+      );
+    }
     return jsonResponse(
       {
         ...data,

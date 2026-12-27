@@ -63,7 +63,15 @@
     - `listen_only`（只聽該台）、`set_muted`（`muted`: true/false）、`set_master_volume`（`volume`: 0–100）、`play_all`、`pause_all`、`resume_carousel`、`set_carousel`（`enabled`: true/false, `interval_seconds`: 10–60）、`set_layout`（`layout`: `primary`/`equal`/`focus`）、`set_immersive`（`enabled`: true/false）、`set_ptt_font_size`（`size`: 12–26 px）、`set_subtitle`（`enabled`: true/false）、`seek`（`seconds`）、`set_sidebar`（`hidden`/`ptt`/`youtube`/`music`/`transcript`）。
   - 同分頁瀏覽器代理亦可直接呼叫 `window.HoloViewerControl.setMain('蘿蔔子')`、`window.HoloViewerControl.adjustVolume('486', -30)`、`window.HoloViewerControl.mixAudio(25, [{ member: '486', volume: 100 }])`。
 
-### 5. 授權方式（寫入、播放控制、多視角控制與讀取私人歌單必備，必須為擁有者）
+### 5. 跨頁面分頁導航（只用同一個分頁在 `/m/`、`/viewer/` 與全站間切換）
+- **統一導航端點（推薦）**：`POST https://holodocchi.com/ai/v1/navigate`
+  - 自動將導航指令送往任一已連線的 HoloDocchi 分頁（`/m/` 或 `/viewer/`），不需先猜使用者目前停在哪一頁；亦可在 `/ai/v1/player/command` 或 `/ai/v1/viewer/command` 中送 `{ "action": "navigate", "url": "/viewer/?streams=..." }`。
+  - **請求範例**：`{ "url": "/viewer/?streams=V21gyEuwdzQ,fazvmuyUG10&day=2026-12-26" }` 或 `{ "url": "/m/pl/pl_6ApP5oOWETeZiAMQ" }`
+  - **安全限制**：只允許站內相對路徑（`/` 開頭）或 `https://holodocchi.com` 同源網址，任何外部網域、`//` 或非安全協定一律回 `400 external_url_forbidden`。
+  - **自動重連**：跳轉至 `/viewer/` 或 `/m/` 後，新頁面會自動重新連線對應通道，請稍候 1–2 秒呼叫 `GET /ai/v1/viewer/state` 或 `GET /ai/v1/player/state` 確認 `connected_clients >= 1` 後即可繼續下指令（全程不需開新分頁、不需手動重整）。
+  - **無連線分頁**：若目前沒有任何已連線分頁，會回傳 HTTP `409` 與 `error: "no_connected_client"`，請提示使用者先在已登入瀏覽器開啟 `https://holodocchi.com/m/` 或 `https://holodocchi.com/viewer/`。
+
+### 6. 授權方式（寫入、播放控制、多視角控制、導航與讀取私人歌單必備，必須為擁有者）
 - **方式 A（外部 AI / 腳本推薦）**：請使用者登入後前往 https://holodocchi.com/me/ →「隱私與設定」→「AI 代理存取權杖（AI Token）」產生個人權杖（`hdat_...`，有效 90 天，可隨時重發或撤銷），呼叫時帶入 Header：`Authorization: Bearer hdat_...`（或 `X-HoloDocchi-Token: hdat_...`）。
 - **方式 B（瀏覽器同源代理，如 Muse）**：在使用者已登入 HoloDocchi 的瀏覽器分頁中，直接以同源 `fetch('/ai/v1/playlists/{id}/tracks', { method: 'PATCH', credentials: 'same-origin', headers: { 'content-type': 'application/json' }, body: ... })` 呼叫即可，無需另貼權杖。
 - 公開（`public`）與不公開連結（`unlisted`）歌單可免授權執行 `GET`，但 `PATCH` 寫入一律驗證歌單擁有者身分。

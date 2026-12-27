@@ -1508,10 +1508,15 @@ export class MusicRadioRoomDO {
   }
 
   async handleAiControlFetch(request, url) {
-    const channel = url.searchParams.get("channel") === "viewer" ? "viewer" : "player";
+    const rawChannel = url.searchParams.get("channel");
+    const channel = rawChannel === "viewer" ? "viewer" : rawChannel === "any" ? "any" : "player";
     const targetKind = channel === "viewer" ? "ai_viewer" : "ai_player";
     const getChannelSockets = () =>
-      this.getActiveSockets().filter((ws) => this.getSocketMeta(ws)?.kind === targetKind);
+      this.getActiveSockets().filter((ws) => {
+        const k = this.getSocketMeta(ws)?.kind;
+        if (channel === "any") return k === "ai_player" || k === "ai_viewer";
+        return k === targetKind;
+      });
 
     if (url.pathname === "/_ai-ctrl/ws") {
       const userId = request.headers.get("x-ai-ctrl-user-id") || "";
@@ -1571,18 +1576,22 @@ export class MusicRadioRoomDO {
       if (channel === "viewer") this.aiViewerLastCommand = cmd;
       else this.aiLastCommand = cmd;
       const sockets = getChannelSockets();
+      // For cross-channel `navigate`, target the single most-recently-connected socket to avoid hijacking multiple tabs
+      const targetSockets = channel === "any" && sockets.length > 1 ? [sockets[sockets.length - 1]] : sockets;
       let delivered = 0;
+      let deliveredChannel = null;
       const payloadStr = JSON.stringify({ type: "ai_ctrl_command", channel, command: cmd });
-      for (const ws of sockets) {
+      for (const ws of targetSockets) {
         try {
           ws.send(payloadStr);
           delivered += 1;
+          deliveredChannel = this.getSocketMeta(ws)?.channel || channel;
         } catch {
           // ignore broken socket
         }
       }
       return new Response(
-        JSON.stringify({ ok: true, channel, delivered_clients: delivered }),
+        JSON.stringify({ ok: true, channel, delivered_clients: delivered, delivered_channel: deliveredChannel }),
         { status: 200, headers: { "content-type": "application/json" } }
       );
     }

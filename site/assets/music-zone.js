@@ -4490,7 +4490,16 @@
     async function executeCommand(cmd) {
       if (!cmd || typeof cmd !== "object") throw new Error("invalid_command");
       const action = String(cmd.action || "").trim().toLowerCase();
-      if (action === "play") {
+      if (action === "navigate") {
+        const targetPath = String(cmd.url || cmd.path || "").trim();
+        if (!targetPath.startsWith("/") || targetPath.startsWith("//") || /[\r\n\t\\]/.test(targetPath)) {
+          throw new Error("invalid_internal_url");
+        }
+        setTimeout(() => {
+          window.location.assign(targetPath);
+        }, 60);
+        return { navigating_to: targetPath };
+      } else if (action === "play") {
         if (!state.ytPlayer || typeof state.ytPlayer.playVideo !== "function") throw new Error("player_not_ready");
         state.ytPlayer.playVideo();
       } else if (action === "pause") {
@@ -4560,6 +4569,7 @@
     root.HoloMusicControl = {
       getState: getPlaybackSnapshot,
       execute: executeCommand,
+      navigate: (url) => executeCommand({ action: "navigate", url }),
       play: () => executeCommand({ action: "play" }),
       pause: () => executeCommand({ action: "pause" }),
       seek: (seconds, autoplay = true) => executeCommand({ action: "seek", seconds, autoplay }),

@@ -1241,7 +1241,12 @@ export default {
       const aiPlRes = await handleAiPlaylistsApiRoute(request, env, url);
       if (aiPlRes) return aiPlRes;
     }
-    if (url.pathname.startsWith("/ai/v1/player/") || url.pathname.startsWith("/ai/v1/viewer/")) {
+    if (
+      url.pathname.startsWith("/ai/v1/player/") ||
+      url.pathname.startsWith("/ai/v1/viewer/") ||
+      url.pathname === "/ai/v1/navigate" ||
+      url.pathname === "/ai/v1/navigate/"
+    ) {
       const aiPlayerRes = await handleAiPlayerApiRoute(request, env, url);
       if (aiPlayerRes) return aiPlayerRes;
     }
