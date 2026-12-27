@@ -1508,14 +1508,21 @@ export class MusicRadioRoomDO {
   }
 
   async handleAiControlFetch(request, url) {
-    const getAiSockets = () =>
-      this.getActiveSockets().filter((ws) => this.getSocketMeta(ws)?.kind === "ai_player");
+    const channel = url.searchParams.get("channel") === "viewer" ? "viewer" : "player";
+    const targetKind = channel === "viewer" ? "ai_viewer" : "ai_player";
+    const getChannelSockets = () =>
+      this.getActiveSockets().filter((ws) => this.getSocketMeta(ws)?.kind === targetKind);
 
     if (url.pathname === "/_ai-ctrl/ws") {
       const userId = request.headers.get("x-ai-ctrl-user-id") || "";
       const pair = new WebSocketPair();
       const [client, server] = Object.values(pair);
-      const metaObj = { kind: "ai_player", userId, peerId: `ai_${Date.now().toString(36)}_${Math.random().toString(36).slice(2, 6)}` };
+      const metaObj = {
+        kind: targetKind,
+        channel,
+        userId,
+        peerId: `ai_${channel}_${Date.now().toString(36)}_${Math.random().toString(36).slice(2, 6)}`,
+      };
       if (typeof this.state.acceptWebSocket === "function") {
         this.state.acceptWebSocket(server);
         if (typeof server.serializeAttachment === "function") {
@@ -1530,7 +1537,7 @@ export class MusicRadioRoomDO {
         server.addEventListener("close", () => this.webSocketClose(server));
         server.addEventListener("error", () => this.webSocketError(server));
       }
-      this.sendToSocket(server, { type: "ai_ctrl_hello", connected: true, server_now_ms: Date.now() });
+      this.sendToSocket(server, { type: "ai_ctrl_hello", channel, connected: true, server_now_ms: Date.now() });
       try {
         return new Response(null, { status: 101, webSocket: client });
       } catch {
@@ -1539,13 +1546,16 @@ export class MusicRadioRoomDO {
     }
 
     if (url.pathname === "/_ai-ctrl/state" && request.method === "GET") {
-      const sockets = getAiSockets();
+      const sockets = getChannelSockets();
+      const st = channel === "viewer" ? this.aiViewerState || null : this.aiPlayerState || null;
+      const ack = channel === "viewer" ? this.aiViewerLastAck || null : this.aiLastAck || null;
       return new Response(
         JSON.stringify({
           ok: true,
+          channel,
           connected_clients: sockets.length,
-          state: this.aiPlayerState || null,
-          last_ack: this.aiLastAck || null,
+          state: st,
+          last_ack: ack,
         }),
         { status: 200, headers: { "content-type": "application/json" } }
       );
@@ -1558,10 +1568,11 @@ export class MusicRadioRoomDO {
       } catch {
         return new Response(JSON.stringify({ error: "invalid_json" }), { status: 400 });
       }
-      this.aiLastCommand = cmd;
-      const sockets = getAiSockets();
+      if (channel === "viewer") this.aiViewerLastCommand = cmd;
+      else this.aiLastCommand = cmd;
+      const sockets = getChannelSockets();
       let delivered = 0;
-      const payloadStr = JSON.stringify({ type: "ai_ctrl_command", command: cmd });
+      const payloadStr = JSON.stringify({ type: "ai_ctrl_command", channel, command: cmd });
       for (const ws of sockets) {
         try {
           ws.send(payloadStr);
@@ -1571,7 +1582,7 @@ export class MusicRadioRoomDO {
         }
       }
       return new Response(
-        JSON.stringify({ ok: true, delivered_clients: delivered }),
+        JSON.stringify({ ok: true, channel, delivered_clients: delivered }),
         { status: 200, headers: { "content-type": "application/json" } }
       );
     }
@@ -1590,18 +1601,23 @@ export class MusicRadioRoomDO {
       return;
     }
     const aiMeta = this.getSocketMeta(ws);
-    if (aiMeta?.kind === "ai_player") {
+    if (aiMeta?.kind === "ai_player" || aiMeta?.kind === "ai_viewer") {
+      const isViewer = aiMeta.kind === "ai_viewer";
       if (msg?.type === "ping") {
         this.sendToSocket(ws, { type: "pong", server_now_ms: Date.now() });
       } else if (msg?.type === "state" && msg.state && typeof msg.state === "object") {
-        this.aiPlayerState = { ...msg.state, updated_at: Math.floor(Date.now() / 1000) };
+        const nextSt = { ...msg.state, updated_at: Math.floor(Date.now() / 1000) };
+        if (isViewer) this.aiViewerState = nextSt;
+        else this.aiPlayerState = nextSt;
       } else if (msg?.type === "ack" && msg.command_id) {
-        this.aiLastAck = {
+        const nextAck = {
           command_id: String(msg.command_id),
           ok: Boolean(msg.ok),
           error: msg.error ? String(msg.error) : null,
           at: Math.floor(Date.now() / 1000),
         };
+        if (isViewer) this.aiViewerLastAck = nextAck;
+        else this.aiLastAck = nextAck;
       }
       return;
     }
@@ -1866,7 +1882,7 @@ export class MusicRadioRoomDO {
     try {
       ws.close(1000, "closed");
     } catch {}
-    if (meta?.kind === "ai_player") return;
+    if (meta?.kind === "ai_player" || meta?.kind === "ai_viewer") return;
 
     const nowMs = Date.now();
     if (meta.role === "host" && this.findHostSockets().length === 0) {

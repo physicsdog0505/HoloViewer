@@ -5019,6 +5019,352 @@ if(mixerController && window.createHoloViewerControls && window.crypto?.randomUU
   }
  });
  window.HoloDocchiViewer=Object.freeze({read:controls.read,execute:controls.execute,executeAndCheck:controls.executeAndCheck});
+
+ // AI Remote Multi-View Control Bridge (/ai/v1/viewer/* & window.HoloViewerControl)
+ (function installViewerAiRemoteControl(){
+  const ALIAS_GROUPS=[
+   ['486','subaru','大空','スバル','昂','鴨'],
+   ['蘿蔔','蘿蔔子','roboco','ロボ子','rbc'],
+   ['35','miko','巫女','みこ','櫻巫女'],
+   ['兔子','pekora','佩克拉','ぺこら','兔田'],
+   ['大小姐','百鬼','ayame','あやめ','綾目','余'],
+   ['阿火','flare','フレア','不知火'],
+   ['船長','marine','マリン','瑪琳','寶鐘'],
+   ['彗星','suisei','星街','すいせい','sui'],
+   ['狗','korone','ころね','沁音','戌神'],
+   ['貓','okayu','おかゆ','小粥','貓又'],
+   ['狐','fubuki','吹雪','フブキ','白上','fbk'],
+   ['狼','mio','大神','ミオ','澪'],
+   ['團長','noel','ノエル','諾艾爾','白銀'],
+   ['天使','kanata','かなた','彼方','天音'],
+   ['羊','watame','綿芽','わため','角卷'],
+   ['towa','永遠','トワ','常闇','tmt'],
+   ['獅白','botan','ぼたん','牡丹'],
+   ['菈米','lamy','ラミィ','雪花'],
+   ['座長','polka','ポルカ','波爾卡','尾丸'],
+   ['nene','ねね','桃鈴','音音'],
+   ['露依','lui','ルイ','鷹嶺'],
+   ['博士','koyori','こより','博衣'],
+   ['總帥','laplus','ラプラス','拉普拉斯'],
+   ['風真','iroha','いろは','伊呂波'],
+   ['拉電','raden','らでん','儒烏風亭'],
+   ['奏','kanade','音乃瀬','音乃瀨'],
+   ['社長','ririka','莉莉華','一条'],
+   ['番長','hajime','はじめ','轟'],
+   ['vivi','vv','薇薇','ヴィヴィ','綺綺羅羅'],
+   ['su','樞','水宮','すう'],
+   ['chihaya','千速','輪堂'],
+   ['niko','笑虎','虎金妃'],
+   ['riona','響咲','リオナ'],
+   ['sora','空媽','ときのそら','時乃空'],
+   ['azki','あずき'],
+   ['aki','亞綺','アキ'],
+   ['matsuri','祭','夏色','まつり'],
+   ['haato','haachama','赤井','はあと'],
+   ['choco','巧可','ちょこ','癒月'],
+   ['luna','璐娜','ルーナ','姬森'],
+   ['calli','mori','死神'],
+   ['kiara','火雞','店長'],
+   ['ina','章魚'],
+   ['irys','晶'],
+   ['kronii','時鐘'],
+   ['bae','老鼠'],
+   ['shiori','詩織'],
+   ['bijou','biboo','石頭'],
+   ['nerissa','鳥'],
+   ['fuwamoco','fuwawa','mococo','雙子'],
+   ['elizabeth','erb','女王'],
+   ['gigi','gg'],
+   ['cecilia','cc'],
+   ['raora','豹'],
+   ['kaela','鐵匠'],
+   ['kobo','雨薩'],
+   ['zeta','貓貓'],
+   ['moona','月神'],
+   ['risu','松鼠'],
+   ['iofi','外星'],
+   ['ollie','殭屍'],
+   ['anya','短劍'],
+   ['reine','孔雀'],
+  ];
+
+  function expandMemberTokens(rawQuery){
+   const q=String(rawQuery||'').trim().toLowerCase();
+   if(!q)return [];
+   const tokens=new Set([q]);
+   for(const grp of ALIAS_GROUPS){
+    if(grp.some(a=>q===a||q.includes(a)||a.includes(q))){
+     for(const a of grp)tokens.add(a);
+    }
+   }
+   return Array.from(tokens);
+  }
+
+  function buildViewerSnapshot(){
+   const raw=controls.read();
+   return {
+    layout:raw.layout,
+    master_volume:raw.master,
+    mix_all:Boolean(raw.mixAll),
+    primary_video_id:raw.primary||null,
+    audio_master_video_id:raw.audioMaster||null,
+    sidebar:raw.sidebar,
+    tracks:(raw.tracks||[]).map((t,idx)=>({
+     index:idx,
+     video_id:t.videoId,
+     label:t.label,
+     channel_id:t.channelId||'',
+     volume:t.base,
+     muted:Boolean(t.muted),
+     solo:Boolean(t.solo),
+     output_volume:t.output,
+     is_primary:t.videoId===raw.primary,
+     is_audio_master:t.videoId===raw.audioMaster,
+     playing:t.playerState===1,
+     seconds:Number.isFinite(t.seconds)?Math.round(t.seconds*10)/10:null,
+     duration:Number.isFinite(t.duration)?Math.round(t.duration*10)/10:null,
+    })),
+   };
+  }
+
+  function resolveTargetIndex(target){
+   if(!target||!streams.length)return -1;
+   if(target.video_id){
+    const idx=streams.findIndex(s=>s.videoId===target.video_id);
+    if(idx>=0)return idx;
+   }
+   if(Number.isInteger(target.index)&&target.index>=0&&target.index<streams.length){
+    return target.index;
+   }
+   if(target.member){
+    const tokens=expandMemberTokens(target.member);
+    // Exact label match first, then substring match with alias expansion
+    const labels=streams.map(s=>`${playerDisplayLabel(s)||''} ${s.channelName||''} ${s.title||''} ${s.videoId||''}`.toLowerCase());
+    for(let i=0;i<labels.length;i++){
+     if(tokens.some(tok=>tok.length>=2&&labels[i].includes(tok)))return i;
+    }
+    for(let i=0;i<labels.length;i++){
+     if(tokens.some(tok=>labels[i].includes(tok)))return i;
+    }
+   }
+   return -1;
+  }
+
+  async function executeViewerCommand(cmd){
+   if(!cmd||typeof cmd!=='object')throw new Error('invalid_command');
+   const action=String(cmd.action||'').trim().toLowerCase();
+   const multi=watchMode==='multi'&&streams.length>1;
+
+   if(action==='set_main'){
+    const idx=resolveTargetIndex(cmd);
+    if(idx<0)throw new Error('target_not_found');
+    const preserveAudio=cmd.follow_audio===false;
+    lockedIndex=cmd.pin===false?null:idx;
+    setPrimary(idx,{preserveAudio});
+    if(!preserveAudio&&multi&&mixerController&&streams[idx]){
+     try{mixerController.listenOnly(streams[idx].videoId);}catch{}
+    }
+    startCarousel();
+   }else if(action==='set_volume'){
+    const idx=resolveTargetIndex(cmd);
+    if(idx<0)throw new Error('target_not_found');
+    const vid=streams[idx].videoId;
+    const vol=Math.max(0,Math.min(100,Math.round(Number(cmd.volume))));
+    if(multi&&mixerController){
+     if(vol>0&&cmd.unmute!==false){
+      try{mixerController.setIsolatedMute(vid,false);}catch{}
+     }
+     mixerController.setTrackBase(vid,vol,{preserveMix:true});
+    }else if(players[idx]){
+     if(vol>0&&cmd.unmute!==false)try{players[idx].unMute();}catch{}
+     try{players[idx].setVolume(vol);}catch{}
+    }
+   }else if(action==='adjust_volume'){
+    const idx=resolveTargetIndex(cmd);
+    if(idx<0)throw new Error('target_not_found');
+    const vid=streams[idx].videoId;
+    const delta=Math.round(Number(cmd.delta||0));
+    if(multi&&mixerController){
+     const cur=Number(mixerController.getTrackState(vid)?.base ?? 100);
+     const nextVol=Math.max(0,Math.min(100,cur+delta));
+     if(nextVol>0&&delta>0){
+      try{mixerController.setIsolatedMute(vid,false);}catch{}
+     }
+     mixerController.setTrackBase(vid,nextVol,{preserveMix:true});
+    }else if(players[idx]){
+     const cur=Number(players[idx].getVolume?.() ?? 100);
+     const nextVol=Math.max(0,Math.min(100,cur+delta));
+     try{players[idx].setVolume(nextVol);}catch{}
+    }
+   }else if(action==='set_muted'){
+    const idx=resolveTargetIndex(cmd);
+    if(idx<0)throw new Error('target_not_found');
+    const vid=streams[idx].videoId;
+    const muted=Boolean(cmd.muted);
+    if(multi&&mixerController){
+     mixerController.setIsolatedMute(vid,muted);
+    }else if(players[idx]){
+     if(muted)players[idx].mute();else players[idx].unMute();
+    }
+   }else if(action==='listen_only'){
+    const idx=resolveTargetIndex(cmd);
+    if(idx<0)throw new Error('target_not_found');
+    if(multi&&mixerController){
+     mixerController.listenOnly(streams[idx].videoId);
+    }else if(players[idx]){
+     try{players[idx].unMute();}catch{}
+    }
+   }else if(action==='mix_audio'){
+    if(Number.isFinite(Number(cmd.master_volume))&&mixerController?.setMasterVolume){
+     mixerController.setMasterVolume(Math.max(0,Math.min(100,Math.round(Number(cmd.master_volume)))));
+    }
+    const defVol=Number.isFinite(Number(cmd.default_volume))?Math.max(0,Math.min(100,Math.round(Number(cmd.default_volume)))):35;
+    if(multi&&mixerController){
+     equalAudioAll=true;
+     // Unmute all and apply default volume first
+     for(const s of streams){
+      try{mixerController.setIsolatedMute(s.videoId,false);}catch{}
+      try{mixerController.setTrackBase(s.videoId,defVol,{preserveMix:true});}catch{}
+     }
+     // Apply per-member overrides
+     for(const ov of (Array.isArray(cmd.overrides)?cmd.overrides:[])){
+      const idx=resolveTargetIndex(ov);
+      if(idx<0)continue;
+      const vid=streams[idx].videoId;
+      if(typeof ov.muted==='boolean'){
+       try{mixerController.setIsolatedMute(vid,ov.muted);}catch{}
+      }
+      if(Number.isFinite(Number(ov.volume))){
+       const v=Math.max(0,Math.min(100,Math.round(Number(ov.volume))));
+       if(v>0&&ov.muted!==true)try{mixerController.setIsolatedMute(vid,false);}catch{}
+       try{mixerController.setTrackBase(vid,v,{preserveMix:true});}catch{}
+      }
+     }
+    }
+   }else if(action==='set_master_volume'){
+    const vol=Math.max(0,Math.min(100,Math.round(Number(cmd.volume))));
+    if(mixerController?.setMasterVolume)mixerController.setMasterVolume(vol);
+    else if(players[0])try{players[0].setVolume(vol);}catch{}
+   }else if(action==='play_all'){
+    playViewerAll();
+   }else if(action==='pause_all'){
+    pauseViewerAll();
+   }else if(action==='resume_carousel'){
+    lockedIndex=null;
+    const idx=resolveTargetIndex(cmd);
+    if(idx>=0)setPrimary(idx,{preserveAudio:true});
+    startCarousel();
+   }else if(action==='seek'){
+    const idx=resolveTargetIndex(cmd);
+    if(idx<0)throw new Error('target_not_found');
+    const sec=Math.max(0,Number(cmd.seconds||0));
+    players[idx]?.seekTo?.(sec,true);
+   }else if(action==='set_sidebar'){
+    const p=String(cmd.panel||'').toLowerCase();
+    userManuallyToggledSidebar=true;
+    if(p==='hidden'){setSidebarHidden(true);}
+    else{
+     setSidebarHidden(false);
+     if(p==='transcript'){if(!transcriptMode)setTranscriptMode(true);}
+     else{if(transcriptMode)setTranscriptMode(false);userManuallyPickedDiscussion=true;setDiscussionSource(p);}
+    }
+   }else{
+    throw new Error(`unsupported_action:${action}`);
+   }
+   return buildViewerSnapshot();
+  }
+
+  window.HoloViewerControl={
+   getState:buildViewerSnapshot,
+   execute:executeViewerCommand,
+   setMain:(memberOrId,followAudio=true)=>executeViewerCommand(
+    /^[A-Za-z0-9_-]{11}$/.test(String(memberOrId||''))
+     ? {action:'set_main',video_id:memberOrId,follow_audio:followAudio}
+     : {action:'set_main',member:String(memberOrId||''),follow_audio:followAudio}
+   ),
+   setVolume:(memberOrId,volume)=>executeViewerCommand(
+    /^[A-Za-z0-9_-]{11}$/.test(String(memberOrId||''))
+     ? {action:'set_volume',video_id:memberOrId,volume}
+     : {action:'set_volume',member:String(memberOrId||''),volume}
+   ),
+   adjustVolume:(memberOrId,delta)=>executeViewerCommand(
+    /^[A-Za-z0-9_-]{11}$/.test(String(memberOrId||''))
+     ? {action:'adjust_volume',video_id:memberOrId,delta}
+     : {action:'adjust_volume',member:String(memberOrId||''),delta}
+   ),
+   mixAudio:(defaultVolume=35,overrides=[])=>executeViewerCommand({action:'mix_audio',default_volume:defaultVolume,overrides}),
+   listenOnly:(memberOrId)=>executeViewerCommand(
+    /^[A-Za-z0-9_-]{11}$/.test(String(memberOrId||''))
+     ? {action:'listen_only',video_id:memberOrId}
+     : {action:'listen_only',member:String(memberOrId||'')}
+   ),
+   playAll:()=>executeViewerCommand({action:'play_all'}),
+   pauseAll:()=>executeViewerCommand({action:'pause_all'}),
+  };
+
+  // Lightweight authenticated WebSocket bridge for HTTP /ai/v1/viewer/command
+  let ws=null,reconnectTimer=null,stateTimer=null,retryMs=3000,shouldConnect=false,lastStateJson='';
+  function sendState(force=false){
+   if(!ws||ws.readyState!==1)return;
+   const snap=buildViewerSnapshot();
+   const s=JSON.stringify(snap);
+   if(!force&&s===lastStateJson)return;
+   lastStateJson=s;
+   try{ws.send(JSON.stringify({type:'state',state:snap}));}catch{}
+  }
+  function teardownWs(){
+   if(reconnectTimer){clearTimeout(reconnectTimer);reconnectTimer=null;}
+   if(stateTimer){clearInterval(stateTimer);stateTimer=null;}
+   if(ws){try{ws.close(1000,'logout_or_unload');}catch{}ws=null;}
+  }
+  function connectWs(){
+   if(!shouldConnect||ws)return;
+   const proto=location.protocol==='https:'?'wss:':'ws:';
+   try{
+    const sock=new WebSocket(`${proto}//${location.host}/ai/v1/viewer/ws`);
+    ws=sock;
+    sock.addEventListener('open',()=>{
+     retryMs=3000;
+     sendState(true);
+     if(!stateTimer){
+      stateTimer=setInterval(()=>{if(document.visibilityState!=='hidden')sendState(false);},6000);
+     }
+    });
+    sock.addEventListener('message',async ev=>{
+     let msg;try{msg=JSON.parse(ev.data);}catch{return;}
+     if(msg?.type==='ai_ctrl_command'&&msg.command){
+      const cmdId=msg.command.command_id||'';
+      try{
+       await executeViewerCommand(msg.command);
+       if(sock.readyState===1)sock.send(JSON.stringify({type:'ack',command_id:cmdId,ok:true}));
+       setTimeout(()=>sendState(true),350);
+      }catch(err){
+       if(sock.readyState===1)sock.send(JSON.stringify({type:'ack',command_id:cmdId,ok:false,error:String(err?.message||err)}));
+      }
+     }
+    });
+    sock.addEventListener('close',()=>{
+     if(ws===sock)ws=null;
+     if(stateTimer){clearInterval(stateTimer);stateTimer=null;}
+     if(shouldConnect){
+      reconnectTimer=setTimeout(()=>{reconnectTimer=null;connectWs();},retryMs);
+      retryMs=Math.min(30000,Math.round(retryMs*1.6));
+     }
+    });
+    sock.addEventListener('error',()=>{try{sock.close();}catch{}});
+   }catch{ws=null;}
+  }
+  const syncAuth=st=>{
+   const authed=Boolean(st?.authenticated);
+   shouldConnect=authed;
+   if(authed)connectWs();else teardownWs();
+  };
+  if(window.HoloUser){
+   syncAuth(window.HoloUser.getState?.());
+   window.HoloUser.subscribe?.(syncAuth);
+  }
+  window.addEventListener('beforeunload',teardownWs);
+ })();
  openIndependentControls=controls.open;
  const directControls=document.getElementById('viewerIndependentControls');
  if(directControls){

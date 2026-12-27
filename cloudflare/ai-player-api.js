@@ -120,8 +120,135 @@ function validateAndNormalizeCommand(body) {
   return { cmd };
 }
 
+const ALLOWED_VIEWER_ACTIONS = new Set([
+  "set_main",
+  "set_volume",
+  "adjust_volume",
+  "set_muted",
+  "listen_only",
+  "mix_audio",
+  "set_master_volume",
+  "play_all",
+  "pause_all",
+  "resume_carousel",
+  "seek",
+  "set_sidebar",
+]);
+
+const ALLOWED_SIDEBAR_PANELS = new Set(["hidden", "ptt", "youtube", "music", "transcript"]);
+
+function normalizeViewerTarget(obj) {
+  const out = {};
+  if (obj.video_id && VIDEO_ID_RE.test(String(obj.video_id).trim())) {
+    out.video_id = String(obj.video_id).trim();
+  }
+  if (obj.member !== undefined && obj.member !== null && String(obj.member).trim()) {
+    out.member = String(obj.member).trim().slice(0, 60);
+  }
+  if (obj.index !== undefined && obj.index !== null && Number.isInteger(Number(obj.index)) && Number(obj.index) >= 0) {
+    out.index = Number(obj.index);
+  }
+  return out;
+}
+
+function hasViewerTarget(t) {
+  return Boolean(t.video_id || t.member || t.index !== undefined);
+}
+
+function validateAndNormalizeViewerCommand(body) {
+  if (!body || typeof body !== "object") return { error: "invalid_json" };
+  const action = String(body.action || "").trim().toLowerCase();
+  if (!ALLOWED_VIEWER_ACTIONS.has(action)) {
+    return { error: "invalid_action", allowed_actions: Array.from(ALLOWED_VIEWER_ACTIONS) };
+  }
+  const cmd = { command_id: makeCommandId(), action, issued_at: Date.now() };
+  const target = normalizeViewerTarget(body);
+
+  if (action === "set_main") {
+    if (!hasViewerTarget(target)) return { error: "missing_target", hint: "請提供 member、video_id 或 index。" };
+    Object.assign(cmd, target);
+    cmd.follow_audio = body.follow_audio !== false;
+    cmd.pin = body.pin !== false;
+  } else if (action === "set_volume") {
+    if (!hasViewerTarget(target)) return { error: "missing_target", hint: "請提供 member、video_id 或 index。" };
+    const vol = Number(body.volume);
+    if (!Number.isFinite(vol) || vol < 0 || vol > 100) return { error: "invalid_volume", hint: "volume 必須為 0–100。" };
+    Object.assign(cmd, target);
+    cmd.volume = Math.round(vol);
+    if (typeof body.unmute === "boolean") cmd.unmute = body.unmute;
+  } else if (action === "adjust_volume") {
+    if (!hasViewerTarget(target)) return { error: "missing_target", hint: "請提供 member、video_id 或 index。" };
+    const delta = Number(body.delta ?? body.delta_volume);
+    if (!Number.isFinite(delta) || Math.abs(delta) > 100 || delta === 0) {
+      return { error: "invalid_delta", hint: "請提供 -100 到 +100 的非零 delta（例如 -30 或 +20）。" };
+    }
+    Object.assign(cmd, target);
+    cmd.delta = Math.round(delta);
+  } else if (action === "set_muted") {
+    if (!hasViewerTarget(target)) return { error: "missing_target", hint: "請提供 member、video_id 或 index。" };
+    if (typeof body.muted !== "boolean") return { error: "invalid_muted", hint: "muted 必須為 true 或 false。" };
+    Object.assign(cmd, target);
+    cmd.muted = body.muted;
+  } else if (action === "listen_only") {
+    if (!hasViewerTarget(target)) return { error: "missing_target", hint: "請提供 member、video_id 或 index。" };
+    Object.assign(cmd, target);
+  } else if (action === "mix_audio") {
+    if (body.default_volume !== undefined && body.default_volume !== null) {
+      const dv = Number(body.default_volume);
+      if (!Number.isFinite(dv) || dv < 0 || dv > 100) return { error: "invalid_default_volume" };
+      cmd.default_volume = Math.round(dv);
+    } else {
+      cmd.default_volume = 35;
+    }
+    if (body.master_volume !== undefined && body.master_volume !== null) {
+      const mv = Number(body.master_volume);
+      if (!Number.isFinite(mv) || mv < 0 || mv > 100) return { error: "invalid_master_volume" };
+      cmd.master_volume = Math.round(mv);
+    }
+    const rawOverrides = Array.isArray(body.overrides) ? body.overrides.slice(0, 32) : [];
+    cmd.overrides = [];
+    for (const ov of rawOverrides) {
+      if (!ov || typeof ov !== "object") continue;
+      const ovTarget = normalizeViewerTarget(ov);
+      if (!hasViewerTarget(ovTarget)) continue;
+      const entry = { ...ovTarget };
+      if (ov.volume !== undefined && ov.volume !== null) {
+        const v = Number(ov.volume);
+        if (Number.isFinite(v) && v >= 0 && v <= 100) entry.volume = Math.round(v);
+      }
+      if (typeof ov.muted === "boolean") entry.muted = ov.muted;
+      cmd.overrides.push(entry);
+    }
+  } else if (action === "set_master_volume") {
+    const vol = Number(body.volume);
+    if (!Number.isFinite(vol) || vol < 0 || vol > 100) return { error: "invalid_volume", hint: "volume 必須為 0–100。" };
+    cmd.volume = Math.round(vol);
+  } else if (action === "resume_carousel") {
+    if (hasViewerTarget(target)) Object.assign(cmd, target);
+  } else if (action === "seek") {
+    if (!hasViewerTarget(target)) return { error: "missing_target", hint: "請提供 member、video_id 或 index。" };
+    const sec = Number(body.seconds ?? body.position);
+    if (!Number.isFinite(sec) || sec < 0 || sec > MAX_VIDEO_SECONDS) return { error: "invalid_seconds" };
+    Object.assign(cmd, target);
+    cmd.seconds = round1(sec);
+  } else if (action === "set_sidebar") {
+    const panel = String(body.panel || "").trim().toLowerCase();
+    if (!ALLOWED_SIDEBAR_PANELS.has(panel)) {
+      return { error: "invalid_panel", allowed_panels: Array.from(ALLOWED_SIDEBAR_PANELS) };
+    }
+    cmd.panel = panel;
+  }
+
+  return { cmd };
+}
+
 export async function handleAiPlayerApiRoute(request, env, url) {
-  if (!url.pathname.startsWith("/ai/v1/player/")) return null;
+  const isPlayer = url.pathname.startsWith("/ai/v1/player/");
+  const isViewer = url.pathname.startsWith("/ai/v1/viewer/");
+  if (!isPlayer && !isViewer) return null;
+  const channel = isViewer ? "viewer" : "player";
+  const prefix = isViewer ? "/ai/v1/viewer/" : "/ai/v1/player/";
+  const pageHintUrl = isViewer ? "https://holodocchi.com/viewer/" : "https://holodocchi.com/m/";
 
   if (request.method === "OPTIONS") {
     return new Response(null, {
@@ -135,8 +262,8 @@ export async function handleAiPlayerApiRoute(request, env, url) {
     });
   }
 
-  // 1. WebSocket connection from logged-in /m/ browser tab
-  if (url.pathname === "/ai/v1/player/ws") {
+  // 1. WebSocket connection from logged-in /m/ or /viewer/ browser tab
+  if (url.pathname === `${prefix}ws`) {
     if ((request.headers.get("upgrade") || "").toLowerCase() !== "websocket") {
       return jsonResponse({ error: "upgrade_required" }, 426);
     }
@@ -149,11 +276,12 @@ export async function handleAiPlayerApiRoute(request, env, url) {
 
     const headers = new Headers(request.headers);
     headers.set("x-ai-ctrl-user-id", auth.userId);
-    return stub.fetch(new Request("https://ai-ctrl.internal/_ai-ctrl/ws", { method: "GET", headers }));
+    headers.set("x-ai-ctrl-channel", channel);
+    return stub.fetch(new Request(`https://ai-ctrl.internal/_ai-ctrl/ws?channel=${channel}`, { method: "GET", headers }));
   }
 
-  // 2. Read current player state
-  if (url.pathname === "/ai/v1/player/state" && request.method === "GET") {
+  // 2. Read current state
+  if (url.pathname === `${prefix}state` && request.method === "GET") {
     const auth = await resolveAiOrSessionAuth(request, env);
     if (auth.invalidToken) {
       return jsonResponse(
@@ -172,13 +300,13 @@ export async function handleAiPlayerApiRoute(request, env, url) {
     }
     const stub = getUserControlStub(env, auth.userId);
     if (!stub) return jsonResponse({ error: "relay_not_configured" }, 503);
-    const res = await stub.fetch(new Request("https://ai-ctrl.internal/_ai-ctrl/state", { method: "GET" }));
+    const res = await stub.fetch(new Request(`https://ai-ctrl.internal/_ai-ctrl/state?channel=${channel}`, { method: "GET" }));
     const data = await res.json().catch(() => ({ ok: false }));
     return jsonResponse(data, res.status);
   }
 
-  // 3. Dispatch remote playback command
-  if (url.pathname === "/ai/v1/player/command" && request.method === "POST") {
+  // 3. Dispatch remote command
+  if (url.pathname === `${prefix}command` && request.method === "POST") {
     const auth = await resolveAiOrSessionAuth(request, env);
     if (auth.invalidToken) {
       return jsonResponse(
@@ -200,14 +328,14 @@ export async function handleAiPlayerApiRoute(request, env, url) {
     }
 
     const body = await parseJsonBody(request);
-    const parsed = validateAndNormalizeCommand(body);
+    const parsed = isViewer ? validateAndNormalizeViewerCommand(body) : validateAndNormalizeCommand(body);
     if (parsed.error) return jsonResponse(parsed, 400);
 
     const stub = getUserControlStub(env, auth.userId);
     if (!stub) return jsonResponse({ error: "relay_not_configured" }, 503);
 
     const res = await stub.fetch(
-      new Request("https://ai-ctrl.internal/_ai-ctrl/command", {
+      new Request(`https://ai-ctrl.internal/_ai-ctrl/command?channel=${channel}`, {
         method: "POST",
         headers: { "content-type": "application/json" },
         body: JSON.stringify(parsed.cmd),
@@ -219,7 +347,7 @@ export async function handleAiPlayerApiRoute(request, env, url) {
         ...data,
         command: parsed.cmd,
         ...(data.delivered_clients === 0
-          ? { hint: "目前沒有已連線的 /m/ 播放分頁；請先在已登入 HoloDocchi 的瀏覽器打開 https://holodocchi.com/m/。" }
+          ? { hint: `目前沒有已連線的播放分頁；請先在已登入 HoloDocchi 的瀏覽器打開 ${pageHintUrl}。` }
           : {}),
       },
       res.status

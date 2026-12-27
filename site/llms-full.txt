@@ -38,6 +38,9 @@
 - **遠端播放控制（操控使用者已開啟的 `/m/` 歌回播放器）**：
   - `GET https://holodocchi.com/ai/v1/player/state`：讀取目前播放進度、曲目、秒數與音量。
   - `POST https://holodocchi.com/ai/v1/player/command`：支援 `play`、`pause`、`seek`（`seconds`）、`seek_relative`（`delta_seconds`）、`next`、`prev`、`set_volume`、`mute`、`unmute`、`play_video`、`play_playlist`（帶 `playlist_id` 與可選 `track_id`/`index`）。同分頁瀏覽器代理亦可直接呼叫 `window.HoloMusicControl`。
+- **多視角直播遠端控制與多台混音（操控使用者已開啟的 `/viewer/` 多視角頁，支援 16+ 台）**：
+  - `GET https://holodocchi.com/ai/v1/viewer/state`：一次讀取目前所有視角的成員名、`video_id`、主畫面、各台音量與靜音狀態。
+  - `POST https://holodocchi.com/ai/v1/viewer/command`：支援以成員暱稱（如 `486`、`蘿蔔子`、`35`）或 `video_id` 執行 `set_main`（切主畫面＋聲音跟隨）、`set_volume`、`adjust_volume`（相對增減音量如 `-30`）、`mix_audio`（全開聲音＋自訂每台大小聲 `default_volume` + `overrides`）、`listen_only`、`set_muted`、`set_master_volume`、`play_all`、`pause_all`、`resume_carousel`、`seek`、`set_sidebar`。同分頁代理亦可直接呼叫 `window.HoloViewerControl`。
 - **授權**：寫入、播放控制與讀取私人歌單須驗證為擁有者。支援於 https://holodocchi.com/me/ 「隱私與設定」產生的個人 AI Token（`Authorization: Bearer hdat_...`），或於已登入 HoloDocchi 的同源瀏覽器分頁直接帶 Session Cookie（`credentials: 'same-origin'`）呼叫。
 
 ---
