@@ -415,6 +415,21 @@ const mobilePortraitMedia=window.matchMedia('(max-width:760px) and (orientation:
 const desktopSidebarMedia=window.matchMedia('(min-width:901px)');
 let mobileSubtitleOpen=false;
 let sidebarHidden=false;
+function isTraditionalChineseLocale(){
+ const raw=String((navigator.languages&&navigator.languages[0])||navigator.language||'').trim().toLowerCase();
+ if(!raw)return true;
+ if(/^zh-(tw|hk|mo|hant)\b/.test(raw))return true;
+ if(raw==='zh'){
+  try{
+   const tz=Intl.DateTimeFormat().resolvedOptions().timeZone||'';
+   return tz==='Asia/Taipei'||tz==='Asia/Hong_Kong'||tz==='Asia/Macau';
+  }catch{return true;}
+ }
+ return false;
+}
+const isNonZhTwUser=!isTraditionalChineseLocale();
+let userManuallyPickedDiscussion=false;
+let userManuallyToggledSidebar=false;
 let immersiveBarTimer=null;
 let pttFollowing=true;
 let pttLoaded=false;
@@ -2882,6 +2897,24 @@ function syncVodGuideUI(){
  }
  if(hasAny&&discussionSource==='youtube')setDiscussionSource('music');
  if(!hasAny&&discussionSource==='music')setDiscussionSource('ptt');
+ applyNonZhTwDefaultPanel();
+}
+function applyNonZhTwDefaultPanel(){
+ if(!isNonZhTwUser)return;
+ const mode=pttContext.mode;
+ if(mode==='live'){
+  if(!userManuallyPickedDiscussion)setDiscussionSource('youtube');
+  if(!userManuallyToggledSidebar)setSidebarHidden(false);
+  return;
+ }
+ if(mode==='vod'||mode==='unavailable'){
+  if(hasVodGuide()){
+   if(!userManuallyPickedDiscussion)setDiscussionSource('music');
+   if(!userManuallyToggledSidebar)setSidebarHidden(false);
+  }else{
+   if(!userManuallyToggledSidebar)setSidebarHidden(true);
+  }
+ }
 }
 const vodMusicSetlist=window.HoloViewerVodMusicSetlist?.createController?.({
  tabEl:null,
@@ -2958,9 +2991,9 @@ function setDiscussionSource(next){
   youtubeChatPane?.classList.remove('ready');
  }
 }
-discussionPttTab?.addEventListener('click',()=>setDiscussionSource('ptt'));
-discussionYoutubeTab?.addEventListener('click',()=>setDiscussionSource('youtube'));
-discussionMusicTab?.addEventListener('click',()=>setDiscussionSource('music'));
+discussionPttTab?.addEventListener('click',()=>{userManuallyPickedDiscussion=true;setDiscussionSource('ptt')});
+discussionYoutubeTab?.addEventListener('click',()=>{userManuallyPickedDiscussion=true;setDiscussionSource('youtube')});
+discussionMusicTab?.addEventListener('click',()=>{userManuallyPickedDiscussion=true;setDiscussionSource('music')});
 youtubeChatFrame?.addEventListener('load',()=>{
  if(discussionSource==='youtube'&&pttContext.mode==='vod'){
   try{window.HoloViewerYouTubeChat?.sync?.(youtubeChatFrame,players[primaryIndex]?.getCurrentTime?.())}catch{}
@@ -3540,6 +3573,7 @@ async function resolveViewingSessionPtt(){
  pttContext={mode:'vod',videoId:'',start,end,scheduledStart:'',
              day:taipeiDayForDate(start),anchorSource:PTT_ARCHIVE_ANCHOR};
  updateUrl();
+ applyNonZhTwDefaultPanel();
  await loadCoverageDrivenVodPtt(pttContext,token);
  return true;
 }
@@ -3610,6 +3644,7 @@ async function resolvePrimaryPtt(){
               scheduledStart:suppliedWindow.scheduledStart||'',
               day:taipeiDayForDate(suppliedWindow.start),anchorSource:suppliedWindow.anchorSource};
   updateUrl();
+  applyNonZhTwDefaultPanel();
   await loadCoverageDrivenVodPtt(pttContext,token);
   return;
  }
@@ -3643,12 +3678,14 @@ async function resolvePrimaryPtt(){
    vodMemberChats?.clear?.();
    pttContext={mode:'live',videoId:id,start:'',end:'',day:taipeiDay()};
    updateUrl();
+   applyNonZhTwDefaultPanel();
    await loadLivePtt();
    return;
   }
   if(['upcoming','waiting'].includes(lifecycle)){
    pttContext={mode:'unavailable',videoId:id,start:'',end:'',day:''};
    updateUrl();
+   applyNonZhTwDefaultPanel();
    showPttUnavailable('這支影片尚未開始，沒有可連接的 PTT 時間軸。','尚未開始');
    return;
   }
@@ -3662,16 +3699,19 @@ async function resolvePrimaryPtt(){
     pttContext={mode:'vod',videoId:id,start:cached.start,end:cached.end,
                 scheduledStart:cached.scheduledStart,day:vodWindow.day,anchorSource:cached.anchorSource};
     updateUrl();
+    applyNonZhTwDefaultPanel();
     await loadCoverageDrivenVodPtt(pttContext,token);
     return;
    }
    pttContext={mode:'unavailable',videoId:id,start:'',end:'',day:''};
    updateUrl();
+   applyNonZhTwDefaultPanel();
    showPttUnavailable('這支已結束影片缺少可信的 actualStartTime / actualEndTime，因此不會猜測 PTT 時間軸。','VOD 時間窗不足');
    return;
   }
   pttContext={mode:'unavailable',videoId:id,start:'',end:'',day:''};
   updateUrl();
+  applyNonZhTwDefaultPanel();
   showPttUnavailable('目前無法判定這支影片的直播狀態，因此不會連接可能錯誤的 PTT。','狀態無法判定');
  }catch{
   if(token!==pttResolveToken)return;
@@ -3681,6 +3721,7 @@ async function resolvePrimaryPtt(){
    vodMemberChats?.clear?.();
    pttContext={mode:'live',videoId:id,start:'',end:'',day:taipeiDay()};
    updateUrl();
+   applyNonZhTwDefaultPanel();
    await loadLivePtt();
    return;
   }
@@ -3691,11 +3732,13 @@ async function resolvePrimaryPtt(){
                scheduledStart:vodWindow.scheduledStart||'',
                day:vodWindow.day,anchorSource:vodWindow.anchorSource};
    updateUrl();
+   applyNonZhTwDefaultPanel();
    await loadCoverageDrivenVodPtt(pttContext,token);
    return;
   }
   pttContext={mode:'unavailable',videoId:id,start:'',end:'',day:''};
   updateUrl();
+  applyNonZhTwDefaultPanel();
   showPttUnavailable('暫時無法取得這支影片的可信 lifecycle / actual time，因此不會誤接其他日期的 PTT。','無法判定');
  }
 }
@@ -4276,10 +4319,11 @@ function renderMobileSubtitlePanel(){
  mobileSubtitleText.style.setProperty('--subtitle-stroke-color',viewerSubtitleColorForCue(cue));
 }
 function readMobileSubtitlePreference(){
- let open=true;
+ let open=!isNonZhTwUser;
  try{
   const saved=localStorage.getItem('holoviewer-mobile-subtitle-open');
   if(saved==='0')open=false;
+  else if(saved==='1')open=true;
  }catch{}
  setMobileSubtitleOpen(open,{persist:false});
  refreshMobileSubtitleAvailability();
@@ -4489,7 +4533,7 @@ stage.addEventListener('drop',event=>{
  if(row)addDraggedLive(row);
 });
 
-let viewerSubtitleMutedByKey=false;
+let viewerSubtitleMutedByKey=isNonZhTwUser;
 let viewerKeyHudEl=null;
 let viewerKeyHudTimer=null;
 function flashViewerKeyHud(text){
@@ -4717,8 +4761,9 @@ function flashImmersiveBar(ms=2600){
   document.body.classList.remove('immersive-bar-visible');
  },ms);
 }
-toggleSidebarButton?.addEventListener('click',()=>setSidebarHidden(!sidebarHidden));
+toggleSidebarButton?.addEventListener('click',()=>{userManuallyToggledSidebar=true;setSidebarHidden(!sidebarHidden)});
 immersiveToggleSidebarButton?.addEventListener('click',()=>{
+ userManuallyToggledSidebar=true;
  setSidebarHidden(!sidebarHidden);
  immersiveToggleSidebarButton.blur();
  clearTimeout(immersiveBarTimer);
