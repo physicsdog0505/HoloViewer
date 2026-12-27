@@ -20,8 +20,10 @@ body.sidebar-hidden .viewer-workspace.layout-grid24{
  min-width:0;
  min-height:0;
 }
-/* Never let an unplaced PTT panel create an implicit 25th grid row */
-.viewer-workspace.layout-grid24 > .viewer-ptt:not(.grid24-cell){
+/* Never let unplaced video cards or PTT panel create an implicit 25th grid row */
+.viewer-workspace.layout-grid24 > .viewer-ptt:not(.grid24-cell),
+.viewer-workspace.layout-grid24 .viewer-stage > *:not(.grid24-cell),
+.viewer-workspace.layout-grid24 [hidden]{
  display:none!important;
 }
 
