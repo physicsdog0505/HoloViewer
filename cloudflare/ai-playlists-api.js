@@ -29,6 +29,7 @@ import {
 } from "./user-auth-api.js";
 
 const VOD_SUBTITLE_BASE = "https://holoviewer-vod-subtitles-static-assets.singlebagel.workers.dev";
+const RAW_TRANSCRIPT_BASE = "https://holoviewer-raw-transcripts-static-assets.singlebagel.workers.dev";
 const VIDEO_ID_RE = /^[A-Za-z0-9_-]{11}$/;
 const MAX_BATCH_UPDATES = 200;
 const MAX_SUBTITLE_FETCHES_PER_REQ = 30;
@@ -207,18 +208,38 @@ function computeTrackBoundaryHints(cues, effectiveStart, effectiveEnd) {
 }
 
 async function fetchVideoSubtitleCues(videoId) {
-  if (!VIDEO_ID_RE.test(videoId)) return null;
+  if (!VIDEO_ID_RE.test(videoId)) return { cues: null, source: "none", url: null };
+  const zhUrl = `${VOD_SUBTITLE_BASE}/data/subtitles/videos/${videoId}.json`;
   try {
-    const res = await fetch(`${VOD_SUBTITLE_BASE}/data/subtitles/videos/${videoId}.json`, {
+    const res = await fetch(zhUrl, {
       cf: { cacheEverything: true, cacheTtl: 600 },
-      signal: AbortSignal.timeout(4500),
+      signal: AbortSignal.timeout(4000),
     });
-    if (!res.ok) return null;
-    const data = await res.json();
-    return Array.isArray(data?.cues) && data.cues.length > 0 ? data.cues : null;
+    if (res.ok) {
+      const data = await res.json();
+      if (Array.isArray(data?.cues) && data.cues.length > 0) {
+        return { cues: data.cues, source: "zh_tw", url: zhUrl };
+      }
+    }
   } catch {
-    return null;
+    // Fallback to raw transcript
   }
+  const rawUrl = `${RAW_TRANSCRIPT_BASE}/data/raw-transcripts/${videoId}.json`;
+  try {
+    const res = await fetch(rawUrl, {
+      cf: { cacheEverything: true, cacheTtl: 600 },
+      signal: AbortSignal.timeout(4000),
+    });
+    if (res.ok) {
+      const data = await res.json();
+      if (Array.isArray(data?.cues) && data.cues.length > 0) {
+        return { cues: data.cues, source: "raw_transcript", url: rawUrl };
+      }
+    }
+  } catch {
+    // No transcript available
+  }
+  return { cues: null, source: "none", url: null };
 }
 
 async function handleGetAiPlaylistTracks(request, env, url, playlistId) {
@@ -289,8 +310,8 @@ async function handleGetAiPlaylistTracks(request, env, url, playlistId) {
     const fetched = await Promise.all(
       toFetch.map(async (vid) => [vid, await fetchVideoSubtitleCues(vid)])
     );
-    for (const [vid, cues] of fetched) {
-      cuesByVideo.set(vid, cues);
+    for (const [vid, subInfo] of fetched) {
+      cuesByVideo.set(vid, subInfo);
     }
   }
 
@@ -300,7 +321,8 @@ async function handleGetAiPlaylistTracks(request, env, url, playlistId) {
   const tracks = pageItems.map((row, idx) => {
     const win = computeEffectiveItemWindow(row);
     const vid = row.video_id;
-    const cues = includeBoundaries ? cuesByVideo.get(vid) || null : null;
+    const subInfo = includeBoundaries ? cuesByVideo.get(vid) || { cues: null, source: "none", url: null } : null;
+    const cues = subInfo?.cues || null;
     const hasSubtitles = Boolean(cues);
     if (hasSubtitles) subtitledTrackCount += 1;
 
@@ -344,6 +366,8 @@ async function handleGetAiPlaylistTracks(request, env, url, playlistId) {
       effective_start_seconds: round1(win.effectiveStart),
       effective_end_seconds: win.effectiveEnd !== null ? round1(win.effectiveEnd) : null,
       has_subtitles: includeBoundaries ? hasSubtitles : null,
+      subtitle_source: includeBoundaries ? subInfo.source : null,
+      transcript_url: includeBoundaries ? subInfo.url : null,
       boundary_hints: boundaryHints,
       ...(includeBoundaries && !hasSubtitles ? { search_window: searchWindow } : {}),
     };
