@@ -1219,7 +1219,75 @@
     }
   }
 
+  let lastFilterBarTab = null;
+
+  function captureFilterScrolls(tabKey) {
+    const prev =
+      lastFilterBarTab === tabKey && els.content
+        ? [...els.content.querySelectorAll(".tz-filter-bar")].map((bar) => bar.scrollLeft)
+        : [];
+    lastFilterBarTab = tabKey;
+    return prev;
+  }
+
+  function enhanceFilterBars(prevScrolls = []) {
+    if (!els.content) return;
+    const bars = els.content.querySelectorAll(".tz-filter-bar");
+    const applyScroll = () => {
+      bars.forEach((bar, idx) => {
+        if (prevScrolls[idx] > 0) {
+          bar.scrollLeft = prevScrolls[idx];
+        }
+        const activeChip = bar.querySelector(".tz-chip.active");
+        if (activeChip && bar.scrollWidth > bar.clientWidth + 4) {
+          const chipLeft = activeChip.offsetLeft;
+          const chipRight = chipLeft + activeChip.offsetWidth;
+          if (chipLeft < bar.scrollLeft || chipRight > bar.scrollLeft + bar.clientWidth) {
+            bar.scrollLeft = Math.max(0, chipLeft - (bar.clientWidth - activeChip.offsetWidth) / 2);
+          }
+        }
+      });
+    };
+
+    bars.forEach((bar) => {
+      if (!bar.parentElement || bar.parentElement.classList.contains("tz-filter-rail-wrap")) return;
+      const wrap = document.createElement("div");
+      wrap.className = bar.classList.contains("tz-program-subtabs")
+        ? "tz-filter-rail-wrap is-inline"
+        : "tz-filter-rail-wrap";
+      bar.parentNode.insertBefore(wrap, bar);
+      wrap.appendChild(bar);
+      const hintBtn = document.createElement("button");
+      hintBtn.type = "button";
+      hintBtn.className = "tz-tabs-scroll-hint tz-filter-scroll-hint";
+      hintBtn.setAttribute("aria-label", "往右查看更多篩選");
+      hintBtn.textContent = "›";
+      hintBtn.hidden = true;
+      wrap.appendChild(hintBtn);
+      const syncBarHint = () => {
+        const canRight = bar.scrollWidth - bar.clientWidth - bar.scrollLeft > 6;
+        const canLeft = bar.scrollLeft > 6;
+        hintBtn.hidden = !canRight;
+        bar.classList.toggle("is-fade-right", canRight);
+        bar.classList.toggle("is-fade-left", canLeft);
+      };
+      bar._syncBarHint = syncBarHint;
+      hintBtn.addEventListener("click", () => {
+        bar.scrollBy({ left: Math.max(140, Math.round(bar.clientWidth * 0.65)), behavior: "smooth" });
+      });
+      bar.addEventListener("scroll", syncBarHint, { passive: true });
+    });
+
+    applyScroll();
+    bars.forEach((bar) => bar._syncBarHint && bar._syncBarHint());
+    requestAnimationFrame(() => {
+      applyScroll();
+      bars.forEach((bar) => bar._syncBarHint && bar._syncBarHint());
+    });
+  }
+
   function renderGamesTab() {
+    const prevScrolls = captureFilterScrolls("games");
     const { games } = state.data;
 
     if (state.selectedGameId && state.gameById.has(state.selectedGameId)) {
@@ -1317,9 +1385,11 @@
         renderGamesTab();
       });
     }
+    enhanceFilterBars(prevScrolls);
   }
 
   function renderProgramsTab() {
+    const prevScrolls = captureFilterScrolls("programs");
     const { vods, talent, collab_roster, stats, program_tabs } = state.data;
     const customTabs = Array.isArray(program_tabs) && program_tabs.length ? program_tabs : null;
 
@@ -1486,6 +1556,7 @@
         renderProgramsTab();
       });
     }
+    enhanceFilterBars(prevScrolls);
   }
 
   function renderNonLiveTab() {
@@ -1548,6 +1619,7 @@
   }
 
   function renderAllStreamsTab() {
+    const prevScrolls = captureFilterScrolls("all");
     const { vods } = state.data;
     const yearCounts = new Map([["all", vods.length]]);
     vods.forEach((v) => {
@@ -1625,6 +1697,7 @@
         state.allLimit = n;
       },
     });
+    enhanceFilterBars(prevScrolls);
   }
 
   function formatVisitTime(sec) {
@@ -2559,15 +2632,7 @@
     }
   }
 
-  let lastRenderedTab = null;
-
   function renderActiveView() {
-    const prevFilterScrolls =
-      lastRenderedTab === state.activeTab && els.content
-        ? [...els.content.querySelectorAll(".tz-filter-bar")].map((bar) => bar.scrollLeft)
-        : [];
-    lastRenderedTab = state.activeTab;
-
     clearInfiniteScroll();
     els.tabs.querySelectorAll(".tz-tab").forEach((btn) => {
       const on = btn.dataset.tab === state.activeTab;
@@ -2614,50 +2679,7 @@
         renderOverview();
         break;
     }
-    requestAnimationFrame(() => {
-      syncCarouselArrows();
-      if (!els.content) return;
-      const bars = els.content.querySelectorAll(".tz-filter-bar");
-      bars.forEach((bar, idx) => {
-        if (prevFilterScrolls[idx] > 0) {
-          bar.scrollLeft = prevFilterScrolls[idx];
-        }
-        const activeChip = bar.querySelector(".tz-chip.active");
-        if (activeChip && bar.scrollWidth > bar.clientWidth + 4) {
-          const chipLeft = activeChip.offsetLeft;
-          const chipRight = chipLeft + activeChip.offsetWidth;
-          if (chipLeft < bar.scrollLeft || chipRight > bar.scrollLeft + bar.clientWidth) {
-            bar.scrollLeft = Math.max(0, chipLeft - (bar.clientWidth - activeChip.offsetWidth) / 2);
-          }
-        }
-        if (!bar.parentElement || bar.parentElement.classList.contains("tz-filter-rail-wrap")) return;
-        const wrap = document.createElement("div");
-        wrap.className = bar.classList.contains("tz-program-subtabs")
-          ? "tz-filter-rail-wrap is-inline"
-          : "tz-filter-rail-wrap";
-        bar.parentNode.insertBefore(wrap, bar);
-        wrap.appendChild(bar);
-        const hintBtn = document.createElement("button");
-        hintBtn.type = "button";
-        hintBtn.className = "tz-tabs-scroll-hint tz-filter-scroll-hint";
-        hintBtn.setAttribute("aria-label", "往右查看更多篩選");
-        hintBtn.textContent = "›";
-        hintBtn.hidden = true;
-        wrap.appendChild(hintBtn);
-        const syncBarHint = () => {
-          const canRight = bar.scrollWidth - bar.clientWidth - bar.scrollLeft > 6;
-          const canLeft = bar.scrollLeft > 6;
-          hintBtn.hidden = !canRight;
-          bar.classList.toggle("is-fade-right", canRight);
-          bar.classList.toggle("is-fade-left", canLeft);
-        };
-        hintBtn.addEventListener("click", () => {
-          bar.scrollBy({ left: Math.max(140, Math.round(bar.clientWidth * 0.65)), behavior: "smooth" });
-        });
-        bar.addEventListener("scroll", syncBarHint, { passive: true });
-        syncBarHint();
-      });
-    });
+    requestAnimationFrame(syncCarouselArrows);
   }
 
   function pickRandomVod() {
