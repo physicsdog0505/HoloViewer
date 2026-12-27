@@ -8,17 +8,17 @@
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="alternate" type="text/markdown" href="/llms.txt" title="HoloDocchi AI Reference">
-<link rel="stylesheet" href="/assets/shared-shell.css?v=c0a476f3">
+<link rel="stylesheet" href="/assets/shared-shell.css?v=b6bafc5e">
 <link rel="stylesheet" href="/assets/ai-help.css">
 <link rel="stylesheet" href="/assets/user-system.css?v=3ab8cfe2">
-<link rel="stylesheet" href="/assets/feedback-fab.css">
-<link rel="stylesheet" href="/assets/me-dashboard.css?v=408037e6">
+<link rel="stylesheet" href="/assets/feedback-fab.css?v=aa4369f9">
+<link rel="stylesheet" href="/assets/me-dashboard.css?v=da455c73">
 <link rel="stylesheet" href="/assets/me-recap-card.css?v=ae271a01">
 <script src="/assets/site-theme.js"></script>
 <link rel="stylesheet" href="/assets/site-dark.css?v=74971a59">
 <link rel="stylesheet" href="/assets/oshi/oshi-ui-base.css?v=edd9ac5b">
 <link rel="stylesheet" href="/assets/oshi/oshi-skins-all-68.css?v=ddf68d87">
-<link rel="stylesheet" href="/assets/oshi/oshi-presence.css?v=0c6823db">
+<link rel="stylesheet" href="/assets/oshi/oshi-presence.css?v=a1008e24">
 <link rel="stylesheet" href="/assets/oshi-wall.css?v=1bfd77d3">
 <script src="/assets/oshi/oshi-theme-engine.js?v=57acfc24"></script>
 <script src="/assets/oshi/oshi-presence.js?v=9f60da9b" defer></script>
@@ -32,7 +32,7 @@
     <a href="/history"><span class="rail-icon">史</span><span class="rail-label">歷史直播</span></a>
     <a href="/m"><span class="rail-icon">♪</span><span class="rail-label">Music</span></a>
     <a href="/watchalong"><span class="rail-icon">視</span><span class="rail-label">同時視聽</span></a>
-    <a href="/daily/"><span class="rail-icon">報</span><span class="rail-label">Docchi News</span></a>
+    <a href="/daily/"><span class="rail-icon">News</span><span class="rail-label">Docchi News</span></a>
     <a href="/oshi/"><span class="rail-icon">推</span><span class="rail-label">推し專區</span></a>
     <a href="/collab"><span class="rail-icon" aria-hidden="true"></span><span class="rail-label">多人連動</span></a>
     <a href="/ptt-today/"><span class="rail-icon">PTT</span><span class="rail-label">PTT 今日專串</span></a>
@@ -43,7 +43,7 @@
   <a data-mobile-dock-route="home" href="/" aria-label="今日直播"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5M5.5 10.5V20h13v-9.5M9.5 20v-5h5v5"/></svg></a>
   <a data-mobile-dock-route="history" href="/history" aria-label="歷史直播"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg></a>
   <a data-mobile-dock-route="music" href="/m" aria-label="HoloDocchi Music"><span aria-hidden="true">♪</span></a>
-  <a href="/daily/" aria-label="Docchi News 日報"><span>報</span></a>
+  <a href="/daily/" aria-label="Docchi News 日報"><span>News</span></a>
   <a data-mobile-dock-route="ptt" href="/ptt-today/" aria-label="PTT 今日專串"><span>PTT</span></a>
 </nav>
 
@@ -108,6 +108,11 @@
           <h2>觀看總覽</h2>
         </div>
         <div class="me-filter-bar">
+          <div id="meMetricTabs" class="me-range-tabs me-metric-tabs" role="tablist" aria-label="統計指標切換">
+            <button type="button" data-metric="seconds" class="active" role="tab" aria-selected="true">時長</button>
+            <button type="button" data-metric="views" role="tab" aria-selected="false">點擊次數</button>
+            <button type="button" data-metric="videos" role="tab" aria-selected="false">影片數</button>
+          </div>
           <div id="meSourceTabs" class="me-range-tabs me-source-tabs" role="tablist" aria-label="資料來源篩選">
             <button type="button" data-source="all" class="active" role="tab" aria-selected="true">全部</button>
             <button type="button" data-source="viewer" role="tab" aria-selected="false">直播</button>
@@ -128,7 +133,7 @@
       </div>
 
       <div class="me-kpi-grid">
-        <div class="me-kpi-card card-box">
+        <div id="kpiPrimaryCard" class="me-kpi-card card-box me-kpi-clickable" role="button" tabindex="0" title="點擊切換統計指標（時長 / 點擊次數 / 影片數）">
           <div id="kpiHoursLabel" class="me-kpi-label">累計總觀看時長（全部）</div>
           <div id="kpiHours" class="me-kpi-value">0 分鐘</div>
         </div>
@@ -171,7 +176,7 @@
       </section>
 
       <section class="card-box me-panel">
-        <h2>最常看成員與觀看佔比</h2>
+        <h2 id="meChannelRankHeading">最常看成員與觀看佔比</h2>
         <div id="meChannelRank" class="me-rank-list"></div>
       </section>
     </div>
@@ -229,6 +234,14 @@
           </div>
           <div id="meSavedGrid" class="me-saved-grid"></div>
         </div>
+      </section>
+
+      <section id="meSavedPlaylistsSection" class="card-box me-panel" hidden>
+        <div class="me-panel-head-row">
+          <h2>我的歌回歌單</h2>
+          <a class="me-secondary-btn" href="/m/?tab=playlists">前往管理歌單 →</a>
+        </div>
+        <div id="meSavedPlaylistsGrid" class="me-pl-grid"></div>
       </section>
 
       <div id="meSavedSelectBar" class="me-saved-select-bar" hidden>
@@ -373,9 +386,9 @@
 </dialog>
 
 <script src="/assets/config.js"></script>
-<script src="/assets/user-system.js?v=23320d6c"></script>
+<script src="/assets/user-system.js?v=04ed7900"></script>
 <script src="/assets/me-recap-card.js?v=aa21b35a"></script>
-<script src="/assets/me-dashboard.js?v=d6565a09"></script>
+<script src="/assets/me-dashboard.js?v=e327f966"></script>
 <script src="/assets/oshi-wall.js?v=dcfc2acb"></script>
 <script src="/assets/feedback-fab.js" defer></script>
 <script src="/assets/ai-help.js" defer></script>

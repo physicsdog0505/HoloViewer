@@ -72,8 +72,9 @@
       if (state.primary !== before.primary || t.solo !== previous.solo) return done(false);
       if (action === 'setTrackMuted' && state.tracks.length===1) return done(t.playerMuted === value);
       if (action === 'setTrackMuted') return done(t.base === previous.base && t.muted === value && audioMatches(t));
+      const raisedFromZero = !t.muted && previous.base === 0 && t.base > 0 && t.output > 0;
       return done(t.muted === previous.muted && t.base === value && t.playerVolume === t.expectedVolume &&
-        t.playerMuted === (previous.playerMuted || t.output === 0));
+        t.playerMuted === (raisedFromZero ? false : (previous.playerMuted || t.output === 0)));
     }
 
     function execute(command) {
@@ -180,15 +181,15 @@
     function open(doc) {
       const box = doc.createElement('dialog');
       box.setAttribute('aria-label', '視角、時間與聲音');
-      box.style.cssText = 'color:CanvasText;background:Canvas;color-scheme:light dark;border:1px solid #8888;border-radius:16px;padding:20px;width:min(340px,80vw);font:16px/1.6 system-ui';
-      box.innerHTML = '<strong>視角、時間與聲音</strong><p><label>視角 <select style="max-width:75%"></select></label></p>' +
-        '<p><label>分軌音量 <input type="number" min="0" max="100" required style="width:5em"> %</label></p>' +
+      box.className = 'hd-viewer-controls';
+      box.innerHTML = '<strong>視角、時間與聲音</strong><p><label>視角 <select></select></label></p>' +
+        '<p><label>分軌音量 <input type="number" min="0" max="100" required> %</label></p>' +
         '<button>只調音量</button> <button>只換主畫面並鎖定</button>' +
         '<p><button>分軌靜音</button> <button>解除分軌靜音</button> <button>只聽這一軌</button></p>' +
         '<button>全部播放</button> <button>全部暫停</button>' +
-        '<fieldset><legend>視角與時間</legend><label>直播 <select aria-label="可加入的直播" style="max-width:72%"></select></label>' +
+        '<fieldset><legend>視角與時間</legend><label>直播 <select aria-label="可加入的直播"></select></label>' +
         '<p><button>靜音加入</button> <button>移除所選視角</button></p>' +
-        '<label>影片秒數 <input type="number" min="0" step="1" required style="width:6em"></label>' +
+        '<label>影片秒數 <input type="number" min="0" step="1" required></label>' +
         '<button>跳轉</button><p><button>倒退 30 秒</button> <button>快轉 30 秒</button></p></fieldset>' +
         '<div data-panels></div><p role="status"></p><button>重新讀取</button> <button>關閉</button>';
       const select = box.querySelector('select'), input = box.querySelector('input');

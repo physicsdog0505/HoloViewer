@@ -123,6 +123,17 @@
   max-width: 100%;
 }
 
+.me-kpi-clickable {
+  cursor: pointer;
+  transition: border-color 0.14s ease, transform 0.12s ease, box-shadow 0.14s ease;
+}
+
+.me-kpi-clickable:hover {
+  border-color: rgba(26, 115, 232, 0.42);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
 .me-hero {
   display: flex;
   flex-wrap: wrap;
@@ -735,6 +746,124 @@
 
 .me-empty-cta-ico {
   flex-shrink: 0;
+}
+
+/* Saved Music Playlists inside /me/ Saved Tab */
+.me-pl-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 14px;
+}
+
+.me-pl-card {
+  display: flex;
+  flex-direction: column;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid var(--border, rgba(128, 128, 128, 0.2));
+  background: var(--surface, var(--card-bg, #fff));
+  transition: transform 0.14s ease, border-color 0.14s ease;
+}
+
+.me-pl-card:hover {
+  transform: translateY(-1px);
+  border-color: rgba(139, 92, 246, 0.45);
+}
+
+.me-pl-cover {
+  position: relative;
+  display: block;
+  aspect-ratio: 16 / 9;
+  background: linear-gradient(135deg, rgba(139, 92, 246, 0.16), rgba(59, 130, 246, 0.14));
+  overflow: hidden;
+  text-decoration: none;
+}
+
+.me-pl-cover-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.me-pl-cover-empty {
+  width: 100%;
+  height: 100%;
+  display: grid;
+  place-items: center;
+  font-size: 32px;
+  color: #8b5cf6;
+  opacity: 0.7;
+}
+
+.me-pl-vis-badge,
+.me-pl-count-badge {
+  position: absolute;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: rgba(16, 18, 24, 0.76);
+  color: #fff;
+  backdrop-filter: blur(4px);
+}
+
+.me-pl-vis-badge {
+  top: 8px;
+  left: 8px;
+}
+
+.me-pl-count-badge {
+  right: 8px;
+  bottom: 8px;
+}
+
+.me-pl-body {
+  padding: 10px 12px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  flex: 1 1 auto;
+}
+
+.me-pl-title {
+  font-size: 14.5px;
+  font-weight: 700;
+  color: inherit;
+  text-decoration: none;
+  line-height: 1.35;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.me-pl-title:hover {
+  text-decoration: underline;
+}
+
+.me-pl-desc {
+  font-size: 12px;
+  color: var(--muted, #666);
+  line-height: 1.4;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.me-pl-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: auto;
+  padding-top: 4px;
+}
+
+.me-pl-btn {
+  font-size: 12px !important;
+  padding: 5px 11px !important;
+  text-decoration: none;
 }
 
 .me-daily-chart {

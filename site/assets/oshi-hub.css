@@ -96,6 +96,45 @@ html[data-theme="dark"] .oshi-card--roboco {
   box-shadow: 0 16px 36px rgba(110, 47, 79, 0.14);
 }
 
+.oshi-card--pekora {
+  background: linear-gradient(125deg, var(--surface) 0%, #eaf4fc 70%, #fdf2e6 100%);
+  border-color: rgba(74, 144, 217, 0.28);
+}
+
+html[data-theme="dark"] .oshi-card--pekora {
+  background: linear-gradient(125deg, #191e26 0%, #1d293a 72%, #29221a 100%);
+  border-color: rgba(110, 179, 247, 0.34);
+}
+
+.oshi-card--pekora:hover {
+  transform: translateY(-3px);
+  border-color: #4a90d9;
+  box-shadow: 0 16px 36px rgba(42, 93, 158, 0.15);
+}
+
+.oshi-card-emblem {
+  position: absolute;
+  right: 22px;
+  bottom: -10px;
+  width: 148px;
+  height: 148px;
+  pointer-events: none;
+  opacity: 0.22;
+  transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.oshi-card-emblem img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+.oshi-card--pekora:hover .oshi-card-emblem {
+  transform: scale(1.06) rotate(-3deg);
+  opacity: 0.3;
+}
+
 .oshi-card-art {
   position: absolute;
   top: 0;

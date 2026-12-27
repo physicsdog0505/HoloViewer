@@ -1,0 +1,63 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "PWUsSmafuTY",
+  "channel_id": "UCK9V2B22uJYu3N7eR_BT9QA",
+  "channel_name": "Omaru Polka",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【有馬記念】夢に始まり、夢で締めくくる。【尾丸ポルカ/ホロライブ】",
+  "published_at": "2026-12-27T05:30:56Z",
+  "duration_seconds": 5146,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "尾丸ポルカ",
+    "鷹嶺ルイ",
+    "輪堂千速"
+  ],
+  "stream_summary_zh_tw": "尾丸ポルカ 的音樂直播「【有馬記念】夢に始まり、夢で締めくくる。【尾丸ポルカ/ホロライブ】」，共收錄 2 首曲目。",
+  "track_count": 2,
+  "playable_track_count": 2,
+  "talk_chapter_count": 0,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_c591281b3c",
+      "start_seconds": 105,
+      "end_seconds": 345,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "有馬記念だ！（声入り",
+      "title_canonical": "有馬記念だ！（声入り",
+      "original_artist": null,
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_088b405cd8",
+      "start_seconds": 3784,
+      "end_seconds": 4024,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ホロ競馬部集合！",
+      "title_canonical": "ホロ競馬部集合！",
+      "original_artist": null,
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [],
+  "clips": [],
+  "source_batch_id": "PWUsSmafuTY",
+  "source_generated_at": "2026-12-27T07:31:14Z"
+}

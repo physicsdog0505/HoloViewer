@@ -797,6 +797,12 @@
   .mz-topbar-pl-btn {
     padding: 0 9px;
   }
+  #playbackTabs.mz-topbar-pl-btn {
+    max-width: 4.8em;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
 }
 
 /* Dark Mode Overrides */

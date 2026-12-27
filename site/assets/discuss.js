@@ -594,6 +594,23 @@
       bodyInput.focus();
       return;
     }
+    var urlMatches = body.match(/https?:\/\/\S+/gi);
+    if (urlMatches && urlMatches.length >= 3) {
+      setFormStatus("單則留言請勿包含過多外部連結（最多 2 個）。", "error");
+      bodyInput.focus();
+      return;
+    }
+    if (/(.)\1{19,}/.test(body)) {
+      setFormStatus("請勿輸入重複洗版字元。", "error");
+      bodyInput.focus();
+      return;
+    }
+    var nowMs = Date.now();
+    if (window.__hvDiscussLastPostAt && (nowMs - window.__hvDiscussLastPostAt) < 15000) {
+      var waitSec = Math.ceil((15000 - (nowMs - window.__hvDiscussLastPostAt)) / 1000);
+      setFormStatus("發言過於頻繁，請於 " + waitSec + " 秒後再試。", "error");
+      return;
+    }
 
     var ctxPrefix = String(window.__holodocchiDiscussContextTag || "");
     if (ctxPrefix && body.indexOf(ctxPrefix.trim()) === -1 && (ctxPrefix.length + body.length) <= 500) {
@@ -614,6 +631,7 @@
     try {
       var result = await apiPostMessage(payload, pendingIdempotencyKey);
       if (result.ok && result.data && result.data.ok && result.data.message) {
+        window.__hvDiscussLastPostAt = Date.now();
         saveNickname(nickname);
         bodyInput.value = "";
         pendingIdempotencyKey = generateIdempotencyKey();

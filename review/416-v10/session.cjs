@@ -82,6 +82,23 @@ function music(){
  eq(await m.do('pause'),'unconfirmed','unacknowledged pause');
  m.player.getVideoData=()=>({video_id:'other'});
  eq(await m.do('next'),'not_ready','video mismatch');
+ const delayed=music();
+ let polls=0;
+ const beginBuffer=(fixture,start,track)=>{
+  fixture.player.time=start;fixture.state.currentTrackIndex=track;fixture.player.status=3;
+ };
+ delayed.host.selectTrackInCurrentStream=t=>beginBuffer(delayed,t.start_seconds,t.track_index);
+ delayed.host.openPlayerRoute=(id,start)=>beginBuffer(delayed,start,start/100);
+ delayed.player.getPlayerState=function(){
+  polls++;
+  if(polls>=10)this.status=1;
+  return this.status;
+ };
+ eq(await delayed.do('select',{position:2}),'confirmed','select waits through buffering');
+ const loading=music();
+ loading.host.selectTrackInCurrentStream=t=>beginBuffer(loading,t.start_seconds,t.track_index);
+ loading.host.openPlayerRoute=(id,start)=>beginBuffer(loading,start,start/100);
+ eq(await loading.do('select',{position:2}),'loading','select reports buffering instead of hard failure');
  const [a,x,y]=v.read().tracks.map(t=>t.videoId);
  const levels=[x,y].map(videoId=>({videoId,value:30}));
  eq(await v.do('mix',{levels,tabId:'other'}),'wrong_tab','cross-tab guard');

@@ -113,7 +113,7 @@ assert.equal(adapter.masterFromSource('A','AAAAAAAAAAA',45000),40000);
         self.assertNotIn("const primaryStream=streams[primaryIndex];\n  if(samplePrimary", VIEWER)
 
     def test_primary_switch_does_not_reassign_clock_owner(self):
-        start = VIEWER.index("function setPrimary(index){")
+        start = VIEWER.index("function setPrimary(index")
         end = VIEWER.index("function handleFocusAvatarClick", start)
         body = VIEWER[start:end]
         self.assertIn("viewingAdapter.setPrimaryPov(streams[index].povId)", body)

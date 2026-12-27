@@ -12,7 +12,8 @@
     radio_active:'同步電台由房間控制', boundary:'已到清單邊界', invalid:'請核對參數與曲序',
     unavailable:'此狀態不支援該操作', unconfirmed:'重新讀取播放器，未確認前請勿重送',
     partial:'部分動作可能已生效，請核對狀態再決定是否還原', changed:'組合已改變，停止還原',
-    cancelled:'操作已取消', preview:'請先完成試聽', empty:'沒有可還原的配置'
+    cancelled:'操作已取消', preview:'請先完成試聽', empty:'沒有可還原的配置',
+    loading:'播放器仍在載入或緩衝，請稍後再讀取'
   };
   const actions=kind==='viewer'?['mix','restore']:kind==='music'?['previous','next','select','pause','resume','order']:[];
   Object.freeze(actions);Object.freeze(orders);Object.freeze(recovery);
@@ -106,7 +107,8 @@
       action='select';
     }
     await app().transportRun(action,value);
-    for(let attempt=0;attempt<6;attempt++){
+    const attempts=action==='select'?20:6;
+    for(let attempt=0;attempt<attempts;attempt++){
       if(signal?.aborted)return 'unconfirmed';
       const now=read();
       if(now.code==='radio_active')return 'unconfirmed';
@@ -120,7 +122,12 @@
             now.seconds>=Math.max(0,now.targetStart-1)&&now.seconds<=now.targetStart+3&&
             (now.targetEnd==null||now.seconds<now.targetEnd)))))return 'confirmed';
       }
-      if(attempt<5)await sleep(250);
+      if(attempt<attempts-1)await sleep(250);
+    }
+    if(action==='select'){
+      const now=read();
+      if(now.code==='not_ready'||now.pending||now.playerState===3||now.playerState===-1||now.playerState==null)
+        return 'loading';
     }
     return 'unconfirmed';
   }

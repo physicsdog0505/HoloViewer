@@ -44,6 +44,18 @@
       .filter(Boolean);
   }
 
+  function makeTokenMatcher(tok) {
+    // For pure ASCII alphanumeric tokens (e.g. "holy", "night", "peko"), require a word-start
+    // boundary so "holy" does not falsely match "Melancholy" and "night" does not match "Knight",
+    // while still supporting prefix search like "peko" -> "pekora" or "holo" -> "hololive".
+    if (/^[a-z0-9]+$/.test(tok)) {
+      const escaped = tok.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+      const re = new RegExp(`(?:^|[^a-z0-9])${escaped}`);
+      return (blob) => re.test(blob);
+    }
+    return (blob) => blob.includes(tok);
+  }
+
   function formatTime(totalSeconds) {
     const s = Math.max(0, Math.floor(Number(totalSeconds) || 0));
     const hrs = Math.floor(s / 3600);
@@ -231,6 +243,7 @@
   function searchStreamsAndTracks(streams, songMap, memberIndex, options) {
     const opts = options || {};
     const tokens = tokenizeQuery(opts.query || "");
+    const tokenMatchers = tokens.map(makeTokenMatcher);
     const typeFilter = opts.typeFilter || "all";
     // Support both legacy single `memberFilter` string and multi-member `memberFilters` array + `memberMode` ("or" | "and")
     const memberFilters = Array.isArray(opts.memberFilters)
@@ -353,8 +366,12 @@
 
       if (tokens.length > 0) {
         // Check which tokens match stream-level metadata vs track-level metadata
-        const nonStreamTokens = tokens.filter((tok) => !streamBlob.includes(tok));
-        onlyStreamTokens = nonStreamTokens.length === 0;
+        const streamTokenHits = tokenMatchers.map((fn) => fn(streamBlob));
+        const nonStreamIndices = [];
+        for (let ti = 0; ti < streamTokenHits.length; ti++) {
+          if (!streamTokenHits[ti]) nonStreamIndices.push(ti);
+        }
+        onlyStreamTokens = nonStreamIndices.length === 0;
 
         for (const t of stream.tracks || []) {
           // Strict intersection: when member filters are active, only test tracks sung by selected member(s)
@@ -375,19 +392,23 @@
           }
           const trackBlob = t._trackBlob;
 
-          // Fast check: every token must be in streamBlob or trackBlob (avoids string concat per track)
-          const trackSatisfiesAll = tokens.every(
-            (tok) => streamBlob.includes(tok) || trackBlob.includes(tok)
-          );
+          // Every token must match either streamBlob or trackBlob
+          let trackSatisfiesAll = true;
+          for (let ti = 0; ti < tokenMatchers.length; ti++) {
+            if (!streamTokenHits[ti] && !tokenMatchers[ti](trackBlob)) {
+              trackSatisfiesAll = false;
+              break;
+            }
+          }
           if (!trackSatisfiesAll) continue;
           const trackHitsDirect =
-            nonStreamTokens.length > 0 || tokens.some((tok) => trackBlob.includes(tok));
+            nonStreamIndices.length > 0 || tokenMatchers.some((fn) => fn(trackBlob));
           if (trackHitsDirect) {
             keywordTrackMatchIds.add(t.i);
           }
         }
 
-        if (nonStreamTokens.length > 0 && keywordTrackMatchIds.size === 0) {
+        if (nonStreamIndices.length > 0 && keywordTrackMatchIds.size === 0) {
           streamMatchesAllTokens = false;
         }
       }
@@ -1557,10 +1578,19 @@
     thumbBtn.onclick = () => openPlayerRoute(stream.video_id, firstStart, true, { fromBrowse: true });
 
     const img = document.createElement("img");
-    img.src = `https://i.ytimg.com/vi/${stream.video_id}/mqdefault.jpg`;
+    img.src = `https://i.ytimg.com/vi/${stream.video_id}/hq720.jpg`;
     img.alt = stream.title;
     img.loading = "lazy";
     img.decoding = "async";
+    const fallbackThumb = () => {
+      if (img.dataset.thumbFallback === "1") return;
+      img.dataset.thumbFallback = "1";
+      img.src = `https://i.ytimg.com/vi/${stream.video_id}/mqdefault.jpg`;
+    };
+    img.addEventListener("error", fallbackThumb);
+    img.addEventListener("load", () => {
+      if (img.naturalWidth > 0 && img.naturalWidth <= 120) fallbackThumb();
+    });
     thumbBtn.appendChild(img);
 
     if (stream.duration_seconds) {
@@ -4348,7 +4378,9 @@
           onStateChange(e){
             if (labPreview !== active) return;
             if (e.data===1) state.ytPlayer?.pauseVideo?.();
-            if (e.data===0) stopLabPreview();
+            if (e.data===0) {
+              try { active.player?.pauseVideo?.(); } catch {}
+            }
           },
           onError(){
             if (labPreview !== active) return;

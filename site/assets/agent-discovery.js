@@ -152,17 +152,7 @@ globalThis.mountHoloDiscovery = function(discovery, trigger) {
   trigger.onclick=()=>{
     const d=document.createElement('dialog');
     d.setAttribute('aria-label','找台與組合視角');
-    d.style.cssText='width:min(620px,94vw);max-height:90dvh;padding:20px;box-sizing:border-box;color-scheme:light dark;color:CanvasText;background:Canvas;border:1px solid #8886;border-radius:16px;font:15px/1.6 system-ui;overflow:auto';
-    d.innerHTML=`<style>
-    .hd-find::backdrop{background:#08112588}.hd-find label{display:block;min-width:0}
-    .hd-find button,.hd-find select,.hd-find input{font:inherit;padding:6px;border:1px solid #8888;border-radius:8px;max-width:100%;box-sizing:border-box}
-    .hd-find .fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px;margin:10px 0}
-    .hd-find .fields input,.hd-find select{width:100%}.hd-find strong{font-size:19px}
-    .hd-find button,.hd-find a{cursor:pointer;padding:7px 12px}.hd-find .accent{background:#166d64;color:white;border-radius:8px}
-    .hd-find [data-list]{max-height:30vh;overflow:auto;overflow-wrap:anywhere}
-    .hd-find article{padding:9px 0;border-top:1px solid #8886}.hd-find [role=status]{margin:8px 0}
-    </style>
-    <button type="button" style="float:right" data-close>關閉</button><strong>找台與組合視角</strong>
+    d.innerHTML=`<button type="button" data-close>關閉</button><strong>找台與組合視角</strong>
     <form><div class="fields">
     <label>成員（以逗號分隔）<input name="members" placeholder="35、大小姐"></label>
     <label>標題關鍵字<input name="keyword" maxlength="100"></label>

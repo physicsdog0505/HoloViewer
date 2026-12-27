@@ -497,9 +497,20 @@
       const vid = (room.now_playing && room.now_playing.video_id) || room.cover_video_id;
       if (vid) {
         const img = el("img", "mz-radio-cover-img");
-        img.src = `https://i.ytimg.com/vi/${encodeURIComponent(vid)}/mqdefault.jpg`;
+        const vidEnc = encodeURIComponent(vid);
+        img.src = `https://i.ytimg.com/vi/${vidEnc}/hq720.jpg`;
         img.alt = room.title;
         img.loading = "lazy";
+        img.decoding = "async";
+        const fb = () => {
+          if (img.dataset.thumbFallback === "1") return;
+          img.dataset.thumbFallback = "1";
+          img.src = `https://i.ytimg.com/vi/${vidEnc}/mqdefault.jpg`;
+        };
+        img.addEventListener("error", fb);
+        img.addEventListener("load", () => {
+          if (img.naturalWidth > 0 && img.naturalWidth <= 120) fb();
+        });
         cover.appendChild(img);
       }
       const modeBadge = el(

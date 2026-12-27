@@ -415,6 +415,24 @@ const mobilePortraitMedia=window.matchMedia('(max-width:760px) and (orientation:
 const desktopSidebarMedia=window.matchMedia('(min-width:901px)');
 let mobileSubtitleOpen=false;
 let sidebarHidden=false;
+function isTraditionalChineseLocale(){
+ const list=Array.isArray(navigator.languages)&&navigator.languages.length
+  ?navigator.languages
+  :[navigator.language||''];
+ const cleaned=list.map(x=>String(x||'').trim().toLowerCase()).filter(Boolean);
+ if(!cleaned.length)return true;
+ if(cleaned.some(lang=>/^zh-(tw|hk|mo|hant)\b/.test(lang)))return true;
+ if(cleaned[0]==='zh'){
+  try{
+   const tz=Intl.DateTimeFormat().resolvedOptions().timeZone||'';
+   return tz==='Asia/Taipei'||tz==='Asia/Hong_Kong'||tz==='Asia/Macau';
+  }catch{return true;}
+ }
+ return false;
+}
+const isNonZhTwUser=!isTraditionalChineseLocale();
+let userManuallyPickedDiscussion=false;
+let userManuallyToggledSidebar=false;
 let immersiveBarTimer=null;
 let pttFollowing=true;
 let pttLoaded=false;
@@ -1087,7 +1105,7 @@ function createPlayerCard(index){
   subtitleReportController?.openFromCurrentPlayback?.();
  });
  aiMeta.append(aiNotice,aiTranscriptBtn,aiReport);
- subtitleOverlay.append(single,comparison,aiMeta);
+ subtitleOverlay.append(single,comparison);
  const pager=node('div',undefined,'mobile-secondary-pager');
  const previous=node('button','‹','mobile-secondary-prev');
  previous.type='button';previous.setAttribute('aria-label','上一個副視角');
@@ -1102,7 +1120,7 @@ function createPlayerCard(index){
  const chromeRight=node('div',undefined,'player-chrome-right');
  chromeLeft.append(audioPick,label);
  chromeRight.append(bookmark,reload,remove);
- chromeBar.append(chromeLeft,chromeRight);
+ chromeBar.append(chromeLeft,aiMeta,chromeRight);
  card.append(host,subtitleOverlay,pager,chromeBar);
  playerCards[index]=card;
  return card;
@@ -2888,6 +2906,24 @@ function syncVodGuideUI(){
  }
  if(hasAny&&discussionSource==='youtube')setDiscussionSource('music');
  if(!hasAny&&discussionSource==='music')setDiscussionSource('ptt');
+ applyNonZhTwDefaultPanel();
+}
+function applyNonZhTwDefaultPanel(){
+ if(!isNonZhTwUser)return;
+ const mode=pttContext.mode;
+ if(mode==='live'){
+  if(!userManuallyPickedDiscussion)setDiscussionSource('youtube');
+  if(!userManuallyToggledSidebar)setSidebarHidden(false);
+  return;
+ }
+ if(mode==='vod'||mode==='unavailable'){
+  if(hasVodGuide()){
+   if(!userManuallyPickedDiscussion)setDiscussionSource('music');
+   if(!userManuallyToggledSidebar)setSidebarHidden(false);
+  }else{
+   if(!userManuallyToggledSidebar)setSidebarHidden(true);
+  }
+ }
 }
 const vodMusicSetlist=window.HoloViewerVodMusicSetlist?.createController?.({
  tabEl:null,
@@ -2964,9 +3000,9 @@ function setDiscussionSource(next){
   youtubeChatPane?.classList.remove('ready');
  }
 }
-discussionPttTab?.addEventListener('click',()=>setDiscussionSource('ptt'));
-discussionYoutubeTab?.addEventListener('click',()=>setDiscussionSource('youtube'));
-discussionMusicTab?.addEventListener('click',()=>setDiscussionSource('music'));
+discussionPttTab?.addEventListener('click',()=>{userManuallyPickedDiscussion=true;setDiscussionSource('ptt')});
+discussionYoutubeTab?.addEventListener('click',()=>{userManuallyPickedDiscussion=true;setDiscussionSource('youtube')});
+discussionMusicTab?.addEventListener('click',()=>{userManuallyPickedDiscussion=true;setDiscussionSource('music')});
 youtubeChatFrame?.addEventListener('load',()=>{
  if(discussionSource==='youtube'&&pttContext.mode==='vod'){
   try{window.HoloViewerYouTubeChat?.sync?.(youtubeChatFrame,players[primaryIndex]?.getCurrentTime?.())}catch{}
@@ -3546,6 +3582,7 @@ async function resolveViewingSessionPtt(){
  pttContext={mode:'vod',videoId:'',start,end,scheduledStart:'',
              day:taipeiDayForDate(start),anchorSource:PTT_ARCHIVE_ANCHOR};
  updateUrl();
+ applyNonZhTwDefaultPanel();
  await loadCoverageDrivenVodPtt(pttContext,token);
  return true;
 }
@@ -3616,6 +3653,7 @@ async function resolvePrimaryPtt(){
               scheduledStart:suppliedWindow.scheduledStart||'',
               day:taipeiDayForDate(suppliedWindow.start),anchorSource:suppliedWindow.anchorSource};
   updateUrl();
+  applyNonZhTwDefaultPanel();
   await loadCoverageDrivenVodPtt(pttContext,token);
   return;
  }
@@ -3649,12 +3687,14 @@ async function resolvePrimaryPtt(){
    vodMemberChats?.clear?.();
    pttContext={mode:'live',videoId:id,start:'',end:'',day:taipeiDay()};
    updateUrl();
+   applyNonZhTwDefaultPanel();
    await loadLivePtt();
    return;
   }
   if(['upcoming','waiting'].includes(lifecycle)){
    pttContext={mode:'unavailable',videoId:id,start:'',end:'',day:''};
    updateUrl();
+   applyNonZhTwDefaultPanel();
    showPttUnavailable('這支影片尚未開始，沒有可連接的 PTT 時間軸。','尚未開始');
    return;
   }
@@ -3668,16 +3708,19 @@ async function resolvePrimaryPtt(){
     pttContext={mode:'vod',videoId:id,start:cached.start,end:cached.end,
                 scheduledStart:cached.scheduledStart,day:vodWindow.day,anchorSource:cached.anchorSource};
     updateUrl();
+    applyNonZhTwDefaultPanel();
     await loadCoverageDrivenVodPtt(pttContext,token);
     return;
    }
    pttContext={mode:'unavailable',videoId:id,start:'',end:'',day:''};
    updateUrl();
+   applyNonZhTwDefaultPanel();
    showPttUnavailable('這支已結束影片缺少可信的 actualStartTime / actualEndTime，因此不會猜測 PTT 時間軸。','VOD 時間窗不足');
    return;
   }
   pttContext={mode:'unavailable',videoId:id,start:'',end:'',day:''};
   updateUrl();
+  applyNonZhTwDefaultPanel();
   showPttUnavailable('目前無法判定這支影片的直播狀態，因此不會連接可能錯誤的 PTT。','狀態無法判定');
  }catch{
   if(token!==pttResolveToken)return;
@@ -3687,6 +3730,7 @@ async function resolvePrimaryPtt(){
    vodMemberChats?.clear?.();
    pttContext={mode:'live',videoId:id,start:'',end:'',day:taipeiDay()};
    updateUrl();
+   applyNonZhTwDefaultPanel();
    await loadLivePtt();
    return;
   }
@@ -3697,11 +3741,13 @@ async function resolvePrimaryPtt(){
                scheduledStart:vodWindow.scheduledStart||'',
                day:vodWindow.day,anchorSource:vodWindow.anchorSource};
    updateUrl();
+   applyNonZhTwDefaultPanel();
    await loadCoverageDrivenVodPtt(pttContext,token);
    return;
   }
   pttContext={mode:'unavailable',videoId:id,start:'',end:'',day:''};
   updateUrl();
+  applyNonZhTwDefaultPanel();
   showPttUnavailable('暫時無法取得這支影片的可信 lifecycle / actual time，因此不會誤接其他日期的 PTT。','無法判定');
  }
 }
@@ -4282,10 +4328,11 @@ function renderMobileSubtitlePanel(){
  mobileSubtitleText.style.setProperty('--subtitle-stroke-color',viewerSubtitleColorForCue(cue));
 }
 function readMobileSubtitlePreference(){
- let open=true;
+ let open=!isNonZhTwUser;
  try{
   const saved=localStorage.getItem('holoviewer-mobile-subtitle-open');
   if(saved==='0')open=false;
+  else if(saved==='1')open=true;
  }catch{}
  setMobileSubtitleOpen(open,{persist:false});
  refreshMobileSubtitleAvailability();
@@ -4294,6 +4341,8 @@ function clearViewerLocalSubtitleOverlays(){
  playerCards.forEach(card=>{
   const overlay=card?.querySelector('.viewer-local-subtitle-overlay');
   if(overlay)overlay.hidden=true;
+  const aiMeta=card?.querySelector('.viewer-subtitle-ai-meta');
+  if(aiMeta)aiMeta.hidden=true;
  });
 }
 function setViewerSubtitleFontSize(value,{persist=true}={}){
@@ -4412,9 +4461,9 @@ function renderViewerLocalSubtitle(){
  );
  if(single){single.hidden=false;single.textContent=String(cue?.translation||'');single.style.color='#fff';single.style.setProperty('--subtitle-stroke-color',viewerSubtitleColorForCue(cue))}
  if(comparison)comparison.hidden=true;
- const aiMeta=overlay.querySelector('.viewer-subtitle-ai-meta');
+ const aiMeta=overlay.closest('.player-card')?.querySelector('.viewer-subtitle-ai-meta');
  if(aiMeta){
-  const showAi=Boolean(cue&&viewerLocalSubtitleMode==='holodocchi');
+  const showAi=Boolean(viewerLocalSubtitleMode==='holodocchi'&&slot&&slot.videoId===videoId);
   aiMeta.hidden=!showAi;
  }
  overlay.hidden=!cue;
@@ -4493,7 +4542,7 @@ stage.addEventListener('drop',event=>{
  if(row)addDraggedLive(row);
 });
 
-let viewerSubtitleMutedByKey=false;
+let viewerSubtitleMutedByKey=isNonZhTwUser;
 let viewerKeyHudEl=null;
 let viewerKeyHudTimer=null;
 function flashViewerKeyHud(text){
@@ -4723,8 +4772,9 @@ function flashImmersiveBar(ms=2600){
   document.body.classList.remove('immersive-bar-visible');
  },ms);
 }
-toggleSidebarButton?.addEventListener('click',()=>setSidebarHidden(!sidebarHidden));
+toggleSidebarButton?.addEventListener('click',()=>{userManuallyToggledSidebar=true;setSidebarHidden(!sidebarHidden)});
 immersiveToggleSidebarButton?.addEventListener('click',()=>{
+ userManuallyToggledSidebar=true;
  setSidebarHidden(!sidebarHidden);
  immersiveToggleSidebarButton.blur();
  clearTimeout(immersiveBarTimer);
@@ -4920,12 +4970,14 @@ if(mixerController && window.createHoloViewerControls && window.crypto?.randomUU
    };
   },
   panel(name){
+   userManuallyToggledSidebar=true;
    if(name==='hidden'){setSidebarHidden(true);return}
    setSidebarHidden(false);
    if(name==='transcript'){
     if(!transcriptMode)setTranscriptMode(true);
    }else{
     if(transcriptMode)setTranscriptMode(false);
+    userManuallyPickedDiscussion=true;
     setDiscussionSource(name);
    }
   },

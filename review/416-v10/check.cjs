@@ -56,6 +56,7 @@ function fixture(n=2,doc){
   focusSuppressedPlayers:new Set(),focusResumePlayers:new Set(),crypto:require('node:crypto').webcrypto,streams,players,primaryIndex:0,audioMaster:0,
   FOCUS_VISIBLE_SLOTS:4,lockedIndex:null,layout:'primary',watchMode:'multi',equalAudioAll:false,
   mobileViewerMedia:{matches:false},viewingTimelineActive:()=>false,pttFollowing:true,
+  userManuallyToggledSidebar:false,userManuallyPickedDiscussion:false,
   playerCards:streams.map(card),setAudioMaster:i=>c.audioMaster=i,
   applyLayout:noop,mountCallOverlay:noop,resolvePrimaryPtt:noop,repinPttAfterLayout:noop,startCarousel:noop};
  c.window=c;
@@ -299,6 +300,24 @@ test('restore sound after removing exclusive source',f=>{
  send(f,'listenOnly');f.execute(request(f,'removeStream',f.b));
  const r=f.execute(request(f,'setTrackMuted','00000000000',false));
  assert.equal(r.code,'confirmed');assert.equal(f.players[0].m,false)
+});
+test('raise volume from zero unmutes player',f=>{
+ f.c.layout='equal';f.c.equalAudioAll=true;f.mix.applyAllOutputs();
+ assert.equal(f.execute(f.cmd(0)).code,'confirmed');
+ assert.equal(f.read().tracks[1].base,0);assert(f.players[1].m);
+ const r=f.execute(f.cmd(50));
+ assert.equal(r.code,'confirmed');assert.equal(r.state.tracks[1].base,50);
+ assert.equal(r.state.tracks[1].muted,false);assert.equal(f.players[1].m,false);
+ assert.equal(r.state.tracks[1].playerMuted,false);
+});
+test('panel marks manual sidebar and discussion choice',f=>{
+ assert.equal(panel(f,'showChat').code,'confirmed');
+ assert.equal(f.c.userManuallyToggledSidebar,true);
+ assert.equal(f.c.userManuallyPickedDiscussion,true);
+ f.c.userManuallyPickedDiscussion=false;
+ assert.equal(panel(f,'hideSidebar').code,'confirmed');
+ assert.equal(f.c.userManuallyToggledSidebar,true);
+ assert.equal(f.c.userManuallyPickedDiscussion,false);
 });
 (async()=>{
  const tools={};

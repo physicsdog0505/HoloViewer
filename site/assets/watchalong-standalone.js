@@ -104,6 +104,22 @@ let pttRows=[];
 let pttVisible=0;
 let pttFollowing=true;
 let pttUserScrollIntentUntil=0;
+function isTraditionalChineseLocale(){
+ const list=Array.isArray(navigator.languages)&&navigator.languages.length
+  ?navigator.languages
+  :[navigator.language||''];
+ const cleaned=list.map(x=>String(x||'').trim().toLowerCase()).filter(Boolean);
+ if(!cleaned.length)return true;
+ if(cleaned.some(lang=>/^zh-(tw|hk|mo|hant)\b/.test(lang)))return true;
+ if(cleaned[0]==='zh'){
+  try{
+   const tz=Intl.DateTimeFormat().resolvedOptions().timeZone||'';
+   return tz==='Asia/Taipei'||tz==='Asia/Hong_Kong'||tz==='Asia/Macau';
+  }catch{return true;}
+ }
+ return false;
+}
+const isNonZhTwUser=!isTraditionalChineseLocale();
 let discussionSource='ptt';
 let youtubeChatSyncTimer=null;
 let youtubeChatIdentity='';
@@ -122,7 +138,7 @@ let staticArtifactsReady=!STATIC_EVENT_MODE;
 let staticArtifactsFailed=false;
 let watchalongSessionDay='';
 let subtitleTimeline='source';
-let subtitleEnabled=true;
+let subtitleEnabled=!isNonZhTwUser;
 let danmakuEnabled=false;
 let activeSubtitleCueId='';
 let lastDanmakuCueId='';
@@ -295,6 +311,7 @@ function setDiscussionSource(next){
 }
 discussionPttTab?.addEventListener('click',()=>setDiscussionSource('ptt'));
 discussionYoutubeTab?.addEventListener('click',()=>setDiscussionSource('youtube'));
+if(isNonZhTwUser)setDiscussionSource('youtube');
 youtubeChatFrame?.addEventListener('load',()=>youtubeChatPane?.classList.add('ready'));
 youtubeChatSyncTimer=setInterval(()=>{
  if(discussionSource!=='youtube'||hostLifecycle!=='ended')return;

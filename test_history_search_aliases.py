@@ -38,6 +38,9 @@ class HistorySearchAliasTests(unittest.TestCase):
             "normalizeHistorySearchText",
             "historyAliasTokens",
             "historyAliasIndex",
+            "historyContentAliasGroups",
+            "historyContentAliasPhrases",
+            "historyCollapseContentAliasPhrases",
             "parseHistorySearchQuery",
         ]
         functions = []

@@ -290,4 +290,45 @@ const memberIndex = core.buildMemberSearchIndex(members);
   assert.strictEqual(core.resolveMemberDisplayName(memberIndex, "Nakiri Ayame", null), "百鬼あやめ");
 }
 
+// 9. Test ASCII word-start boundary (prevent "holy" matching "Melancholy" or "night" matching "Knight")
+{
+  const extraSongs = core.buildSongMap([
+    {
+      song_id: "song_god_knows",
+      title_canonical: "God knows...",
+      original_artist: "涼宮ハルヒ",
+      aliases: ["The Melancholy of Haruhi Suzumiya", "God knows..."],
+    },
+    {
+      song_id: "song_holy_night",
+      title_canonical: "ホーリーナイト",
+      original_artist: "逢坂大河",
+      aliases: ["ホーリーナイト", "Holy Night"],
+    },
+  ]);
+  const extraStreams = [
+    {
+      video_id: "TESTNIGHT01",
+      channel_id: "UC_AYAME",
+      channel_name: "Nakiri Ayame",
+      title: "Night Fever Singing Stream",
+      published_at: "2026-12-25T12:00:00Z",
+      type_bucket: "karaoke",
+      participants: ["Nakiri Ayame"],
+      track_count: 2,
+      tracks: [
+        { i: 1, sid: "song_god_knows", s: 60, e: 260, ec: "verified", t: "God knows...", a: "涼宮ハルヒ", sg: ["Nakiri Ayame"] },
+        { i: 2, sid: "song_holy_night", s: 300, e: 500, ec: "verified", t: "ホーリーナイト", a: "逢坂大河", sg: ["Nakiri Ayame"] },
+      ],
+    },
+  ];
+  const res = core.searchStreamsAndTracks(extraStreams, extraSongs, memberIndex, { query: "holy night" });
+  assert.strictEqual(res.matchedStreams.length, 1);
+  assert.strictEqual(res.matchedSongs.length, 1);
+  assert.strictEqual(res.matchedSongs[0].song_id, "song_holy_night", "Must NOT match Melancholy as holy");
+  // Prefix search still works ("clari" -> "ClariS")
+  const resPrefix = core.searchStreamsAndTracks(streams, songMap, memberIndex, { query: "clari" });
+  assert.strictEqual(resPrefix.matchedStreams.length, 2);
+}
+
 console.log("ALL music-zone core tests passed!");

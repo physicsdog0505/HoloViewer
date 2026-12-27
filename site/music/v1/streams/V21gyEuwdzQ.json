@@ -1,0 +1,125 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "V21gyEuwdzQ",
+  "channel_id": "UCuI_opAVX6qbxZY-a-AxFuQ",
+  "channel_name": "Koganei Niko",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【 AR LIVE 】 #ニコしぃアコースティックライブ 【虎金妃笑虎/まらしぃ】",
+  "published_at": "2026-12-26T09:55:14.000Z",
+  "duration_seconds": 4125,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "holodex",
+  "participants": [
+    "虎金妃笑虎"
+  ],
+  "stream_summary_zh_tw": "虎金妃笑虎與鋼琴家まらしぃ於 Cover 全新 AR 攝影棚舉辦免費試驗特別演出《#ニコしぃアコースティックライブ》（逾 17.1 萬次觀看），暢聊東方、魔法氣泡與 Fuji Rock 並由まらしぃ現場即興創作專屬旋律，獻唱〈unravel〉、〈変わらないもの〉、〈地球最後の告白を〉、〈アマツキツネ〉與笑虎原創曲等 6 首曲目。",
+  "track_count": 6,
+  "playable_track_count": 6,
+  "talk_chapter_count": 0,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_f59f4f235a",
+      "start_seconds": 314,
+      "end_seconds": 553,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "unravel (Acoustic)",
+      "title_canonical": "unravel (Acoustic)",
+      "original_artist": "TK",
+      "singers": [
+        "虎金妃笑虎"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_46b8bf2e21",
+      "start_seconds": 554,
+      "end_seconds": 770,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Jane Doe (Acoustic)",
+      "title_canonical": "Jane Doe (Acoustic)",
+      "original_artist": "米津玄師 & 宇多田ヒカル",
+      "singers": [
+        "虎金妃笑虎"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_abcd5f7835",
+      "start_seconds": 1611,
+      "end_seconds": 1883,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "変わらないもの (Acoustic)",
+      "title_canonical": "変わらないもの (Acoustic)",
+      "original_artist": "奥華子",
+      "singers": [
+        "虎金妃笑虎"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_47f1c7ed19",
+      "start_seconds": 1886,
+      "end_seconds": 2162,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "地球最後の告白を(Acoustic)",
+      "title_canonical": "地球最後の告白を(Acoustic)",
+      "original_artist": "kemu",
+      "singers": [
+        "虎金妃笑虎"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_1ec853da71",
+      "start_seconds": 3531,
+      "end_seconds": 3790,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アマツキツネ (Acoustic)",
+      "title_canonical": "アマツキツネ (Acoustic)",
+      "original_artist": "marasy",
+      "singers": [
+        "虎金妃笑虎"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_55ed1eb65b",
+      "start_seconds": 3795,
+      "end_seconds": 4058,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "星炎  (Acoustic)",
+      "title_canonical": "星炎 (Acoustic)",
+      "original_artist": "虎金妃笑虎",
+      "singers": [
+        "虎金妃笑虎"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [],
+  "clips": [],
+  "source_batch_id": "V21gyEuwdzQ",
+  "source_generated_at": "2026-12-27T01:31:08Z"
+}

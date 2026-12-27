@@ -387,12 +387,14 @@
     // Track mutations from Mixer UI
     function setTrackBase(videoId, nextBase, { preserveMix = false } = {}) {
       const track = ensureTrack(videoId);
+      const previousBase = track.base;
       track.base = clampInt(nextBase, 0, 100, 100);
       if (preserveMix) {
         // Change only the selected fader. Leave routing, Solo and Mute untouched.
         persist();
         const index = getActiveStreams().findIndex(s => s.videoId === videoId);
-        if (index >= 0) applyToPlayerAt(index, { volumeOnly: true });
+        const raiseFromZero = !track.muted && previousBase === 0 && track.base > 0;
+        if (index >= 0) applyToPlayerAt(index, { volumeOnly: true, preservePlayerMute: !raiseFromZero });
         updateDomValues();
         deps.onAudioStateChanged?.();
         return;

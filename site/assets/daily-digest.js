@@ -601,6 +601,29 @@ function renderOverview(target,artifact,byId){
   }
   target.append(wrap);
 }
+const VALID_OTHER_CLIP_LANGS=new Set(['id','ko','es','fr','de','th','vi','ru','pt','tl','fil','ms','it','pl','tr']);
+function normalizeClipLang(raw){
+  const v=publicText(raw).toLowerCase().trim();
+  if(!v)return '';
+  if(v==='zh'||v.startsWith('zh-'))return 'zh';
+  if(v==='ja'||v==='jp'||v.startsWith('ja-'))return 'ja';
+  if(v==='en'||v.startsWith('en-'))return 'en';
+  if(VALID_OTHER_CLIP_LANGS.has(v))return v;
+  return '';
+}
+function sortClipsForLang(clips,uiLang){
+  const order=uiLang==='en'?['en','ja','zh']:uiLang==='ja'?['ja','en','zh']:['zh','ja','en'];
+  const rankOf=clip=>{
+    const norm=normalizeClipLang(clip?.lang);
+    if(!norm)return order.length+1;
+    const idx=order.indexOf(norm);
+    return idx>=0?idx:order.length;
+  };
+  return clips
+    .map((clip,idx)=>({clip,idx,rank:rankOf(clip)}))
+    .sort((a,b)=>(a.rank-b.rank)||(a.idx-b.idx))
+    .map(item=>item.clip);
+}
 function relatedClipLink(clip){
   const videoId=text(clip?.video_id);
   const href=text(clip?.youtube_url)||youtubeUrl(videoId);
@@ -617,9 +640,9 @@ function relatedClipLink(clip){
   }
   const body=el('span','daily-related-clip-copy');
   const meta=el('span','daily-related-clip-meta');
-  const lang=publicText(clip?.lang);
+  const normLang=normalizeClipLang(clip?.lang);
   const channel=publicText(clip?.channel_name);
-  if(lang)meta.append(el('span','daily-related-clip-lang',lang));
+  if(normLang)meta.append(el('span','daily-related-clip-lang',normLang.toUpperCase()));
   if(channel)meta.append(el('span','daily-related-clip-channel',channel));
   if(meta.childElementCount)body.append(meta);
   body.append(el('strong','daily-related-clip-title',clampText(clip?.title||'YouTube clip',86)));
@@ -628,8 +651,9 @@ function relatedClipLink(clip){
 }
 function renderRelatedClips(card,storyRow){
   if(!card||!storyRow)return;
-  const clips=Array.isArray(storyRow.clips)?storyRow.clips.filter(item=>item&&typeof item==='object'):[];
-  if(!clips.length)return;
+  const rawClips=Array.isArray(storyRow.clips)?storyRow.clips.filter(item=>item&&typeof item==='object'):[];
+  if(!rawClips.length)return;
+  const clips=sortClipsForLang(rawClips,activeLang());
   card.querySelector('.daily-related-clips')?.remove();
 
   const section=el('section','daily-related-clips');

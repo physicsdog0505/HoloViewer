@@ -1101,6 +1101,74 @@ export default {
       }
     }
 
+    // -2.5 Canonical redirects for trailing-slash / alias deep links + /og.png alias + SPA route metadata
+    if (request.method === "GET" || request.method === "HEAD") {
+      const ALIAS_REDIRECTS = {
+        "/news": "/daily/",
+        "/news/": "/daily/",
+        "/music": "/m",
+        "/music/": "/m",
+        "/history/": "/history",
+        "/collab/": "/collab",
+        "/watchalong/": "/watchalong",
+        "/custom-view/": "/custom-view",
+        "/terms": "/terms/",
+        "/privacy": "/privacy/",
+      };
+      const redirectTarget = ALIAS_REDIRECTS[url.pathname];
+      if (redirectTarget) {
+        return Response.redirect(`${canonicalOriginFor(url)}${redirectTarget}${url.search}`, 301);
+      }
+
+      if (url.pathname === "/og.png") {
+        return env.ASSETS.fetch(new Request(new URL("/assets/og-home.png", url.origin), { method: request.method }));
+      }
+
+      const SPA_ROUTE_META = {
+        "/history": {
+          title: "歷史直播搜尋與存檔 — HoloDocchi",
+          ogTitle: "歷史直播搜尋與存檔 — HoloDocchi",
+          description: "依日期、月曆、成員多語別名與中文字幕快速搜尋 2017–2026 Hololive 歷史直播存檔，一鍵多視角開啟。",
+        },
+        "/collab": {
+          title: "多人連動視角 — HoloDocchi",
+          ogTitle: "多人連動視角 — HoloDocchi",
+          description: "彙整進行中與近期 Hololive 多人連動視角，一鍵開啟所有連動成員多視角同步觀看。",
+        },
+        "/watchalong": {
+          title: "同時視聽 Watchalong — HoloDocchi",
+          ogTitle: "同時視聽 Watchalong — HoloDocchi",
+          description: "整理 Hololive 精選與今日同時視聽活動，支援 YouTube 單片／清單與外部平台時間軸對齊。",
+        },
+        "/custom-view": {
+          title: "自訂多視角觀看 — HoloDocchi",
+          ogTitle: "自訂多視角觀看 — HoloDocchi",
+          description: "貼上任意 YouTube 連結或從影片庫挑選，自由組裝最多 24 格多視角播放器與 PTT 推文同步。",
+        },
+      };
+      const spaMeta = SPA_ROUTE_META[url.pathname];
+      if (spaMeta) {
+        const indexReq = new Request(new URL("/index.html", url.origin), {
+          method: "GET",
+          headers: stripConditionalHeaders(request.headers),
+        });
+        const htmlRes = await env.ASSETS.fetch(indexReq);
+        if (!htmlRes.ok) return htmlRes;
+        const origin = canonicalOriginFor(url);
+        const rewritten = rewriteHtml(htmlRes, {
+          title: spaMeta.title,
+          ogTitle: spaMeta.ogTitle,
+          description: spaMeta.description,
+          ogImage: `${origin}/assets/og-home.png`,
+          ogImageWidth: "1200",
+          ogImageHeight: "630",
+          ogImageAlt: spaMeta.ogTitle,
+          ogUrl: `${origin}${url.pathname}`,
+        });
+        return request.method === "HEAD" ? new Response(null, { status: rewritten.status, headers: rewritten.headers }) : rewritten;
+      }
+    }
+
     // -2. Explicit UTF-8 content-types & CDN caching for /llms.txt, /llms-full.txt, /robots.txt, /sitemap.xml
     //     so browsers render Traditional Chinese without mojibake and CDN absorbs repeat AI fetches.
     if (

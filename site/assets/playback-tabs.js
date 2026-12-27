@@ -69,7 +69,7 @@
   const button=document.getElementById('playbackTabs');
   if (button) {
     button.hidden=false;
-    button.textContent='播放分頁與控制';
+    button.textContent=kind==='music'?'播放分頁':'播放分頁與控制';
     button.title='檢查播放分頁、控制目前播放器、查看 Agent 操作指引';
     button.onclick=async()=>{
       const dialog=document.createElement('dialog');
