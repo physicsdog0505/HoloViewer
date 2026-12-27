@@ -68,7 +68,8 @@
   document.documentElement.dataset.playbackTab=tabId;
   const button=document.getElementById('playbackTabs');
   if (button) {
-    button.hidden=false;
+    // Keep agent tab-control button hidden from human UI; tools remain registered on window/modelContext.
+    button.hidden=true;
     button.textContent=kind==='music'?'播放分頁':'播放分頁與控制';
     button.title='檢查播放分頁、控制目前播放器、查看 Agent 操作指引';
     button.onclick=async()=>{

@@ -1008,6 +1008,10 @@
   }
 
   function mountSwitcher() {
+    if (/^\/oshi\/?$/.test(location.pathname)) {
+      applyStaticDom();
+      return;
+    }
     const topbar = document.querySelector(".client-topbar");
     if (!topbar || document.getElementById("tzLangSwitcher")) return;
     const wrap = document.createElement("div");

@@ -148,7 +148,8 @@ globalThis.mountHoloDiscovery = function(discovery, trigger) {
   }
   void register();
   if(!trigger)return;
-  trigger.hidden=false;
+  // Keep agent discovery button hidden from human UI; discovery API remains registered.
+  trigger.hidden=true;
   trigger.onclick=()=>{
     const d=document.createElement('dialog');
     d.setAttribute('aria-label','找台與組合視角');
