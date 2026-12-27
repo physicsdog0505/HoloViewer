@@ -927,6 +927,7 @@
     const logoutBtnTop = $("meLogoutBtn");
     const nickSec = $("meNicknameSection");
     const idSec = $("meIdentitiesSection");
+    const aiTokenSec = $("meAiTokenSection");
     if (actions) actions.replaceChildren();
 
     if (state.authenticated && state.user) {
@@ -935,6 +936,7 @@
       { const m = $("meSettingsLogoutBtn"); if (m) m.textContent = "登出帳號"; }
       if (nickSec) nickSec.hidden = false;
       if (idSec) idSec.hidden = false;
+      if (aiTokenSec) aiTokenSec.hidden = false;
       if (banner) banner.textContent = `已登入：${state.user.name || "Google 帳號"}（資料已同步至雲端帳號）`;
       syncToggle.disabled = false;
       syncToggle.checked = Boolean(state.user.sync_yt_embed);
@@ -956,6 +958,7 @@
       { const m = $("meSettingsLogoutBtn"); if (m) m.textContent = "登入帳號"; }
       if (nickSec) nickSec.hidden = true;
       if (idSec) idSec.hidden = true;
+      if (aiTokenSec) aiTokenSec.hidden = true;
       syncToggle.disabled = true;
       syncToggle.checked = false;
       pauseToggle.disabled = false;
@@ -1925,6 +1928,103 @@
     });
   }
 
+  let aiTokenBound = false;
+  async function initAiTokenSetting() {
+    const sec = $("meAiTokenSection");
+    const issueBtn = $("meAiTokenIssueBtn");
+    const revokeBtn = $("meAiTokenRevokeBtn");
+    const copyBtn = $("meAiTokenCopyBtn");
+    const outWrap = $("meAiTokenOutputWrap");
+    const outInput = $("meAiTokenValue");
+    const statusEl = $("meAiTokenStatus");
+    if (!sec || !issueBtn) return;
+
+    const refreshStatus = async () => {
+      try {
+        const res = await fetch("/api/user/ai-token", { credentials: "same-origin" });
+        if (!res.ok) return;
+        const data = await res.json();
+        if (data && data.has_token) {
+          const ts = data.issued_at ? new Date(data.issued_at * 1000).toLocaleString("zh-TW") : "";
+          if (statusEl && (!outWrap || outWrap.hidden)) {
+            statusEl.textContent = ts ? `已啟用（版本 #${data.token_version}，產生於 ${ts}）` : `已啟用（版本 #${data.token_version}）`;
+          }
+          issueBtn.textContent = "重新產生 AI Token";
+          if (revokeBtn) revokeBtn.hidden = false;
+        } else {
+          if (statusEl && (!outWrap || outWrap.hidden)) statusEl.textContent = "尚未產生權杖";
+          issueBtn.textContent = "產生 AI Token";
+          if (revokeBtn) revokeBtn.hidden = true;
+        }
+      } catch {
+        // non-fatal
+      }
+    };
+
+    await refreshStatus();
+    if (aiTokenBound) return;
+    aiTokenBound = true;
+
+    issueBtn.addEventListener("click", async () => {
+      issueBtn.disabled = true;
+      if (statusEl) statusEl.textContent = "產生中…";
+      try {
+        const res = await fetch("/api/user/ai-token", { method: "POST", credentials: "same-origin" });
+        const data = await res.json().catch(() => ({}));
+        if (res.ok && data.token) {
+          if (outInput) outInput.value = data.token;
+          if (outWrap) outWrap.hidden = false;
+          if (revokeBtn) revokeBtn.hidden = false;
+          issueBtn.textContent = "重新產生 AI Token";
+          if (statusEl) statusEl.textContent = "已產生新權杖（僅顯示這一次，請立刻複製；舊權杖已失效）";
+        } else if (statusEl) {
+          statusEl.textContent = "產生失敗，請重新登入後再試";
+        }
+      } catch {
+        if (statusEl) statusEl.textContent = "網路錯誤，請稍後再試";
+      } finally {
+        issueBtn.disabled = false;
+      }
+    });
+
+    if (copyBtn && outInput) {
+      copyBtn.addEventListener("click", async () => {
+        if (!outInput.value) return;
+        try {
+          await navigator.clipboard.writeText(outInput.value);
+          if (statusEl) statusEl.textContent = "已複製到剪貼簿！可貼給 AI 代理（Authorization: Bearer ...）";
+        } catch {
+          outInput.select();
+          if (statusEl) statusEl.textContent = "已選取權杖，請按 Ctrl/Cmd+C 複製";
+        }
+      });
+    }
+
+    if (revokeBtn) {
+      revokeBtn.addEventListener("click", async () => {
+        if (!global.confirm("確定要撤銷目前的 AI Token 嗎？外部 AI 代理將立即失去寫入權限。")) return;
+        revokeBtn.disabled = true;
+        if (statusEl) statusEl.textContent = "撤銷中…";
+        try {
+          const res = await fetch("/api/user/ai-token", { method: "DELETE", credentials: "same-origin" });
+          if (res.ok) {
+            if (outInput) outInput.value = "";
+            if (outWrap) outWrap.hidden = true;
+            revokeBtn.hidden = true;
+            issueBtn.textContent = "產生 AI Token";
+            if (statusEl) statusEl.textContent = "已撤銷權杖，舊權杖已失效";
+          } else if (statusEl) {
+            statusEl.textContent = "撤銷失敗，請稍後再試";
+          }
+        } catch {
+          if (statusEl) statusEl.textContent = "網路錯誤，請稍後再試";
+        } finally {
+          revokeBtn.disabled = false;
+        }
+      });
+    }
+  }
+
   async function loadAndRenderIdentities() {
     const listEl = $("meIdentitiesList");
     const statusEl = $("meIdentityStatus");
@@ -2075,6 +2175,7 @@
 
     setGuestMode(false);
     initDisplayNameSetting(fresh);
+    initAiTokenSetting();
     loadAndRenderIdentities();
 
     try {

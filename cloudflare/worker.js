@@ -10,6 +10,7 @@
 
 import { handleUserApiRoute } from "./user-auth-api.js";
 import { fetchPublicPlaylistOgMeta } from "./music-playlists-api.js";
+import { handleAiPlaylistsApiRoute } from "./ai-playlists-api.js";
 import { fetchPublicRadioOgMeta, MusicRadioRoomDO } from "./music-radio-api.js";
 
 export { MusicRadioRoomDO };
@@ -1083,6 +1084,12 @@ export default {
     ) {
       const apiRes = await handleUserApiRoute(request, env, url);
       if (apiRes) return apiRes;
+    }
+
+    // -3.5 AI Operational API (/ai/v1/playlists/{id}/tracks — GET with transcript boundary hints & PATCH batch update)
+    if (url.pathname.startsWith("/ai/v1/playlists/")) {
+      const aiPlRes = await handleAiPlaylistsApiRoute(request, env, url);
+      if (aiPlRes) return aiPlRes;
     }
 
     // -3. Edge-cached lightweight AI quick-lookup endpoints (/ai/v1/today.json, /ai/v1/status.json, find-video, find-song)

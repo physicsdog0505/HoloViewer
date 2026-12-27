@@ -14,6 +14,8 @@ import { handleMusicRadioApiRoute } from "./music-radio-api.js";
 const SESSION_COOKIE = "hv_session";
 const OAUTH_STATE_COOKIE = "hv_oauth_state";
 const SESSION_TTL_SEC = 60 * 60 * 24 * 30; // 30 days
+const AI_TOKEN_PREFIX = "hdat_";
+const AI_TOKEN_TTL_SEC = 60 * 60 * 24 * 90; // 90 days
 const STATE_TTL_SEC = 60 * 10; // 10 minutes
 const VIDEO_ID_RE = /^[A-Za-z0-9_-]{11}$/;
 const CHANNEL_ID_RE = /^UC[A-Za-z0-9_-]{20,30}$/;
@@ -159,6 +161,58 @@ async function getSessionUserId(request, env) {
   const payload = await verifySessionToken(token, env.SESSION_SECRET);
   return payload ? payload.sub : null;
 }
+
+function parseUserSettingsObj(raw) {
+  try {
+    const parsed = JSON.parse(raw || "{}");
+    if (parsed && typeof parsed === "object" && !Array.isArray(parsed)) return parsed;
+  } catch {
+    // ignore
+  }
+  return {};
+}
+
+function extractAiTokenFromRequest(request) {
+  const authHeader = String(request.headers.get("authorization") || "").trim();
+  if (/^bearer\s+/i.test(authHeader)) {
+    const raw = authHeader.replace(/^bearer\s+/i, "").trim();
+    if (raw) return raw;
+  }
+  const altHeader = String(request.headers.get("x-holodocchi-token") || "").trim();
+  if (altHeader) return altHeader;
+  return "";
+}
+
+export async function resolveAiOrSessionAuth(request, env) {
+  const rawToken = extractAiTokenFromRequest(request);
+  if (rawToken) {
+    if (!env?.SESSION_SECRET || !env?.USER_DB || !rawToken.startsWith(AI_TOKEN_PREFIX)) {
+      return { userId: null, authMethod: "ai_token", invalidToken: true };
+    }
+    const jwt = rawToken.slice(AI_TOKEN_PREFIX.length);
+    const payload = await verifySessionToken(jwt, env.SESSION_SECRET);
+    if (!payload || payload.typ !== "ai_token" || !Number.isInteger(payload.ver) || payload.ver < 1) {
+      return { userId: null, authMethod: "ai_token", invalidToken: true };
+    }
+    const row = await env.USER_DB.prepare("SELECT settings_json FROM users WHERE id = ?")
+      .bind(payload.sub)
+      .first();
+    if (!row) return { userId: null, authMethod: "ai_token", invalidToken: true };
+    const settings = parseUserSettingsObj(row.settings_json);
+    if (settings.ai_token_active !== true || Number(settings.ai_token_ver) !== payload.ver) {
+      return { userId: null, authMethod: "ai_token", invalidToken: true };
+    }
+    return { userId: payload.sub, authMethod: "ai_token", invalidToken: false };
+  }
+  const sessionUserId = await getSessionUserId(request, env);
+  return {
+    userId: sessionUserId,
+    authMethod: sessionUserId ? "session" : "none",
+    invalidToken: false,
+  };
+}
+
+export { isSameOriginMutation, parseJsonBody, jsonResponse };
 
 function utcDateStr(nowSec) {
   const d = new Date(nowSec * 1000);
@@ -547,6 +601,13 @@ async function handlePatchSettings(request, env, url) {
       baseObj = {};
     }
     const merged = { ...baseObj, ...body.settings };
+    // Preserve server-managed AI token state against accidental overwrite via /api/user/settings
+    if ("ai_token_ver" in baseObj) merged.ai_token_ver = baseObj.ai_token_ver;
+    else delete merged.ai_token_ver;
+    if ("ai_token_active" in baseObj) merged.ai_token_active = baseObj.ai_token_active;
+    else delete merged.ai_token_active;
+    if ("ai_token_issued_at" in baseObj) merged.ai_token_issued_at = baseObj.ai_token_issued_at;
+    else delete merged.ai_token_issued_at;
     if ("display_name" in body.settings) {
       const cleaned = String(body.settings.display_name || "")
         .replace(/[\r\n\t]+/g, " ")
@@ -578,6 +639,82 @@ async function handlePatchSettings(request, env, url) {
     pause_history: Boolean(pauseHist),
     settings: parsedNextSettings,
   });
+}
+
+async function handleGetAiTokenStatus(request, env) {
+  if (!env?.USER_DB || !env?.SESSION_SECRET) return jsonResponse({ error: "auth_not_configured" }, 503);
+  const userId = await getSessionUserId(request, env);
+  if (!userId) return jsonResponse({ error: "unauthorized" }, 401);
+  const row = await env.USER_DB.prepare("SELECT settings_json FROM users WHERE id = ?")
+    .bind(userId)
+    .first();
+  if (!row) return jsonResponse({ error: "user_not_found" }, 404);
+  const settings = parseUserSettingsObj(row.settings_json);
+  const active = settings.ai_token_active === true && Number(settings.ai_token_ver) >= 1;
+  return jsonResponse({
+    ok: true,
+    has_token: active,
+    token_version: active ? Number(settings.ai_token_ver) : 0,
+    issued_at: active && Number(settings.ai_token_issued_at) ? Number(settings.ai_token_issued_at) : null,
+  });
+}
+
+async function handleIssueAiToken(request, env, url) {
+  if (!isSameOriginMutation(request, url)) return jsonResponse({ error: "forbidden_origin" }, 403);
+  if (!env?.USER_DB || !env?.SESSION_SECRET) return jsonResponse({ error: "auth_not_configured" }, 503);
+  const userId = await getSessionUserId(request, env);
+  if (!userId) return jsonResponse({ error: "unauthorized" }, 401);
+  const row = await env.USER_DB.prepare("SELECT settings_json FROM users WHERE id = ?")
+    .bind(userId)
+    .first();
+  if (!row) return jsonResponse({ error: "user_not_found" }, 404);
+  const settings = parseUserSettingsObj(row.settings_json);
+  const now = Math.floor(Date.now() / 1000);
+  const nextVer = Math.max(0, Number(settings.ai_token_ver) || 0) + 1;
+  const nextSettings = {
+    ...settings,
+    ai_token_ver: nextVer,
+    ai_token_active: true,
+    ai_token_issued_at: now,
+  };
+  await env.USER_DB.prepare("UPDATE users SET settings_json = ?, updated_at = ? WHERE id = ?")
+    .bind(JSON.stringify(nextSettings), now, userId)
+    .run();
+  const exp = now + AI_TOKEN_TTL_SEC;
+  const jwt = await signSessionToken(
+    { sub: userId, typ: "ai_token", ver: nextVer, iat: now, exp },
+    env.SESSION_SECRET
+  );
+  return jsonResponse({
+    ok: true,
+    token: `${AI_TOKEN_PREFIX}${jwt}`,
+    token_version: nextVer,
+    issued_at: now,
+    expires_at: exp,
+  });
+}
+
+async function handleRevokeAiToken(request, env, url) {
+  if (!isSameOriginMutation(request, url)) return jsonResponse({ error: "forbidden_origin" }, 403);
+  if (!env?.USER_DB || !env?.SESSION_SECRET) return jsonResponse({ error: "auth_not_configured" }, 503);
+  const userId = await getSessionUserId(request, env);
+  if (!userId) return jsonResponse({ error: "unauthorized" }, 401);
+  const row = await env.USER_DB.prepare("SELECT settings_json FROM users WHERE id = ?")
+    .bind(userId)
+    .first();
+  if (!row) return jsonResponse({ error: "user_not_found" }, 404);
+  const settings = parseUserSettingsObj(row.settings_json);
+  const now = Math.floor(Date.now() / 1000);
+  const nextSettings = {
+    ...settings,
+    ai_token_ver: Math.max(0, Number(settings.ai_token_ver) || 0) + 1,
+    ai_token_active: false,
+    ai_token_issued_at: null,
+  };
+  await env.USER_DB.prepare("UPDATE users SET settings_json = ?, updated_at = ? WHERE id = ?")
+    .bind(JSON.stringify(nextSettings), now, userId)
+    .run();
+  return jsonResponse({ ok: true, revoked: true });
 }
 
 async function handlePostWatch(request, env, url) {
@@ -1423,6 +1560,15 @@ export async function handleUserApiRoute(request, env, url) {
   }
   if (pathname === "/api/user/settings" && (request.method === "PATCH" || request.method === "POST")) {
     return handlePatchSettings(request, env, url);
+  }
+  if (pathname === "/api/user/ai-token" && request.method === "GET") {
+    return handleGetAiTokenStatus(request, env);
+  }
+  if (pathname === "/api/user/ai-token" && request.method === "POST") {
+    return handleIssueAiToken(request, env, url);
+  }
+  if (pathname === "/api/user/ai-token" && request.method === "DELETE") {
+    return handleRevokeAiToken(request, env, url);
   }
   if (pathname === "/api/user/watch" && request.method === "POST") {
     return handlePostWatch(request, env, url);

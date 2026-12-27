@@ -1,6 +1,6 @@
 # HoloDocchi — 全站公開功能、操作指南與使用規範（Full AI Reference）
 
-- **文件更新日期**：2026-12-25
+- **文件更新日期**：2026-12-28
 - **網站網址**：https://holodocchi.com
 - **性質**：非官方 Hololive 粉絲專案（免費、免註冊／免登入即可使用所有公開功能）
 - **語系**：繁體中文為主，部分歌回與成員檢索支援日文、英文與多語別名
@@ -26,6 +26,16 @@
 - **公開系統體檢與資料新鮮度摘要**：`https://holodocchi.com/ai/v1/status.json` — 回傳今日直播與今日 PTT 專串狀態（統一採用 ok／delayed／empty／unavailable 四種狀態，PTT 附帶 activity 活躍度與最新推文時間 latest_push_at）、歷史直播涵蓋月份區間、中文字幕影片總數與歌回成員數，邊緣快取 3 分鐘。
 - **歷史影片輕量查詢（?member=&q=&year=）**：`https://holodocchi.com/ai/v1/find-video.json` — 支援成員別名（如 大小姐、486、兔子）與複合關鍵字別名（如 96貓 APEX），回傳精簡歷史影片清單與直接帶入 PTT／中文字幕的 /viewer/ 觀看網址，0 D1 查詢、邊緣快取 10 分鐘。
 - **歌回與歌曲輕量查詢（?q=&member=）**：`https://holodocchi.com/ai/v1/find-song.json` — 支援歌名、原唱與成員別名查詢，直接回傳可從開唱秒數自動跳雜談播放的 /m/{videoId}/{startSeconds} 連結，0 D1 查詢、邊緣快取 10 分鐘。
+
+## AI 操作 API（歌單切點批次讀寫）
+- **適用場景**：當外部 AI 代理需要替使用者批次微調歌單起訖秒數（切點）時，請直接使用下列操作型 API，取代逐筆點擊瀏覽器 UI。
+- **批次讀取（含逐字稿邊界提示）**：`GET https://holodocchi.com/ai/v1/playlists/{playlistId}/tracks?offset=0&limit=50&include_boundaries=1`
+  - 支援 `offset`、`limit`（含邊界最大 100；`include_boundaries=0` 最大 500）、`video_id` 篩選，大歌單請沿 `pagination.next_page_url` 分頁讀取。
+  - 站內有中文字幕的影片由後端自動計算 `boundary_hints`（`last_talk_before_start`、`first_lyric_cue`、`last_lyric_cue`、`first_talk_after_end` 與精簡周邊字幕 `start_window_cues` / `end_window_cues`）。
+  - 站內無字幕的影片會標註 `has_subtitles: false`、每曲 `search_window` 與頂層分組 `subtitle_coverage.missing_subtitle_videos`；建議每個 `video_id` 只抓取一次 YouTube 逐字稿（自帶 Transcript 工具或開啟 `youtube_url` 的「顯示轉錄稿」），計算整場全部曲目切點後一次寫回。
+- **批次寫入**：`PATCH https://holodocchi.com/ai/v1/playlists/{playlistId}/tracks`
+  - Body：`{ "updates": [{ "track_id": "pli_xxx", "start_seconds": 162.8, "end_seconds": 348.9 }] }`（單次最多 200 首，支援 0.1 秒小數，`null` 代表還原預設切點，支援部分成功並逐首回報狀態）。
+- **授權**：寫入與讀取私人歌單須驗證為歌單擁有者。支援於 https://holodocchi.com/me/ 「隱私與設定」產生的個人 AI Token（`Authorization: Bearer hdat_...`），或於已登入 HoloDocchi 的同源瀏覽器分頁直接帶 Session Cookie（`credentials: 'same-origin'`）呼叫。
 
 ---
 

@@ -1,6 +1,6 @@
 # HoloDocchi
 
-文件更新日期：2026-12-25
+文件更新日期：2026-12-28
 
 > HoloDocchi（https://holodocchi.com）是一個非官方 Hololive 粉絲專案，提供免費、免登入的直播發現、歷史直播檢索、多視角自訂觀看、同時視聽（Watchalong）、歌回純聽歌（HoloDocchi Music）、PTT 專串同步閱讀、繁體中文 AI 字幕、Docchi News 日報、成員典藏館（Oshi Archive）與日文學習功能。
 
@@ -10,6 +10,40 @@
 - [公開系統體檢與資料新鮮度摘要](https://holodocchi.com/ai/v1/status.json): 回傳今日直播與今日 PTT 專串狀態（統一採用 ok／delayed／empty／unavailable 四種狀態，PTT 附帶 activity 活躍度與最新推文時間 latest_push_at）、歷史直播涵蓋月份區間、中文字幕影片總數與歌回成員數，邊緣快取 3 分鐘。
 - [歷史影片輕量查詢（?member=&q=&year=）](https://holodocchi.com/ai/v1/find-video.json): 支援成員別名（如 大小姐、486、兔子）與複合關鍵字別名（如 96貓 APEX），回傳精簡歷史影片清單與直接帶入 PTT／中文字幕的 /viewer/ 觀看網址，0 D1 查詢、邊緣快取 10 分鐘。
 - [歌回與歌曲輕量查詢（?q=&member=）](https://holodocchi.com/ai/v1/find-song.json): 支援歌名、原唱與成員別名查詢，直接回傳可從開唱秒數自動跳雜談播放的 /m/{videoId}/{startSeconds} 連結，0 D1 查詢、邊緣快取 10 分鐘。
+
+## AI 操作 API（代理可直接呼叫，取代多輪 UI 點擊）
+> 執行歌單切點微調等批次操作時，**優先呼叫下列操作 API，勿逐筆點擊瀏覽器 UI**。
+
+### 1. 批次讀取歌單曲目與逐字稿邊界提示
+- **Endpoint**：`GET https://holodocchi.com/ai/v1/playlists/{playlistId}/tracks`
+- **查詢參數**：
+  - `offset`（選填，預設 `0`）：分頁起始索引。
+  - `limit`（選填，預設 `50`，最大 `100`；若 `include_boundaries=0` 最大 `500`）：每頁回傳曲數。大歌單（如 1,000+ 首）請依回應中的 `pagination.next_page_url` 分頁讀取。
+  - `include_boundaries`（選填，預設 `1`）：設 `1` 時，後端自動計算站內有字幕影片的切點邊界；設 `0` 僅回傳曲目清單與目前秒數。
+  - `video_id`（選填）：僅篩選特定 11 碼 YouTube 影片 ID 的曲目。
+- **回傳重點**：
+  - 每首回傳 `track_id`、`title`、`video_id`、`youtube_url`、`effective_start_seconds`、`effective_end_seconds`（支援小數點至 0.1 秒）。
+  - 若站內有中文字幕（`has_subtitles: true`），`boundary_hints` 直接提供四個邊界時間點：`last_talk_before_start`（開唱前最後一句雜談）、`first_lyric_cue`（第一句歌詞／`[音樂]`）、`last_lyric_cue`（最後一句歌詞／`[音樂]`）、`first_talk_after_end`（唱完後第一句雜談），並附精簡周邊字幕 `start_window_cues` / `end_window_cues`，代理不需另開逐字稿頁面刮資料。
+  - 若站內尚無字幕（`has_subtitles: false`），會提供每首的 `search_window` 與頂層按場次分組的 `subtitle_coverage.missing_subtitle_videos`：請對每個 `video_id` **只抓一次** YouTube 逐字稿（透過代理自身 YouTube Transcript 工具或開啟 `youtube_url` 的「顯示轉錄稿」），依各曲 `search_window` 記下該場全部新起訖秒數，再一次批次寫回。
+
+### 2. 批次更新歌單切點
+- **Endpoint**：`PATCH https://holodocchi.com/ai/v1/playlists/{playlistId}/tracks`
+- **上限**：單次最多 `200` 首（支援部分成功，每首各自回報 `ok: true/false` 與錯誤原因）。
+- **請求範例**：
+```json
+{
+  "updates": [
+    { "track_id": "pli_xxxxxxxxxxxx", "start_seconds": 162.8, "end_seconds": 348.9 },
+    { "track_id": "pli_yyyyyyyyyyyy", "start_seconds": 510.2, "end_seconds": null }
+  ]
+}
+```
+  （`start_seconds` / `end_seconds` 支援小數 0.1 秒；傳 `null` 表示還原為系統預設切點；也相容 `id`、`custom_start_seconds`、`custom_end_seconds` 欄位名。）
+
+### 3. 授權方式（寫入與讀取私人歌單必備，必須為歌單擁有者）
+- **方式 A（外部 AI / 腳本推薦）**：請使用者登入後前往 https://holodocchi.com/me/ →「隱私與設定」→「AI 代理存取權杖（AI Token）」產生個人權杖（`hdat_...`，有效 90 天，可隨時重發或撤銷），呼叫時帶入 Header：`Authorization: Bearer hdat_...`（或 `X-HoloDocchi-Token: hdat_...`）。
+- **方式 B（瀏覽器同源代理，如 Muse）**：在使用者已登入 HoloDocchi 的瀏覽器分頁中，直接以同源 `fetch('/ai/v1/playlists/{id}/tracks', { method: 'PATCH', credentials: 'same-origin', headers: { 'content-type': 'application/json' }, body: ... })` 呼叫即可，無需另貼權杖。
+- 公開（`public`）與不公開連結（`unlisted`）歌單可免授權執行 `GET`，但 `PATCH` 寫入一律驗證歌單擁有者身分。
 
 ## 主要功能入口
 - [今日直播（首頁）](https://holodocchi.com/): 即時查看 Hololive、HOLOSTARS、mekPark 正在直播、即將開始與已結束的節目，含月份生日／紀念日行程表與卡片單擊多選開啟多視角。

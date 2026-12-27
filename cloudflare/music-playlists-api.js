@@ -19,15 +19,15 @@ const STATE_TTL_SEC = 60 * 10; // 10 minutes
 const SESSION_TTL_SEC = 60 * 60 * 24 * 30; // 30 days
 const VIDEO_ID_RE = /^[A-Za-z0-9_-]{11}$/;
 const CHANNEL_ID_RE = /^UC[A-Za-z0-9_-]{20,30}$/;
-const PLAYLIST_ID_RE = /^pl_[A-Za-z0-9_-]{8,32}$/;
-const ITEM_ID_RE = /^pli_[A-Za-z0-9_-]{8,32}$/;
+export const PLAYLIST_ID_RE = /^pl_[A-Za-z0-9_-]{8,32}$/;
+export const ITEM_ID_RE = /^pli_[A-Za-z0-9_-]{8,32}$/;
 const SONG_ID_RE = /^[A-Za-z0-9_:-]{1,64}$/;
 
 const MAX_PLAYLISTS_PER_USER = 50;
 const MAX_ITEMS_PER_PLAYLIST = 3000;
 const MAX_ITEMS_JSON_BYTES = 950000;
 const D1_BATCH_CHUNK_SIZE = 100;
-const MAX_VIDEO_SECONDS = 86400 * 2; // 48 hours upper bound
+export const MAX_VIDEO_SECONDS = 86400 * 2; // 48 hours upper bound
 const PUBLIC_PLAYLISTS_CACHE_KEY = "https://holodocchi-playlists-cache.internal/public-list";
 const PLAYLIST_DETAIL_CACHE_PREFIX = "https://holodocchi-playlists-cache.internal/detail/";
 const PLAYLIST_EDGE_CACHE_TTL_SEC = 60;
@@ -170,7 +170,7 @@ function normalizeItemsForStorage(items, playlistId) {
   }));
 }
 
-async function savePlaylistItemsSingleRow(env, playlistId, items, now, extraStmts = []) {
+export async function savePlaylistItemsSingleRow(env, playlistId, items, now, extraStmts = []) {
   const normalized = normalizeItemsForStorage(items, playlistId);
   const serialized = JSON.stringify(normalized.map(compactItemForStorage));
   if (serialized.length > MAX_ITEMS_JSON_BYTES) {
@@ -245,7 +245,7 @@ function clampInt(val, min, max) {
   return r;
 }
 
-function clampSec(val, min, max) {
+export function clampSec(val, min, max) {
   const n = Number(val);
   if (!Number.isFinite(n)) return null;
   const r = Math.round(n * 10) / 10;

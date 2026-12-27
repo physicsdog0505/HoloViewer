@@ -289,6 +289,20 @@
       </div>
     </section>
 
+    <section id="meAiTokenSection" class="me-settings card-box" aria-labelledby="meAiTokenHeading" hidden>
+      <h2 id="meAiTokenHeading">AI 代理存取權杖（AI Token）</h2>
+      <p class="me-panel-note">提供給外部 AI 代理（如 Muse、Claude、腳本工具）透過 <code>/ai/v1/playlists/{id}/tracks</code> 批次讀寫你擁有的歌單切點；若代理直接在已登入的瀏覽器分頁中呼叫則不需貼權杖。權杖有效 90 天，重發或撤銷後舊權杖立即失效。</p>
+      <div id="meAiTokenOutputWrap" class="me-setting-footer" hidden>
+        <input id="meAiTokenValue" class="me-search-input" type="text" readonly aria-label="產生的 AI Token（僅顯示一次）">
+        <button id="meAiTokenCopyBtn" class="me-secondary-btn" type="button">複製權杖</button>
+      </div>
+      <div class="me-setting-footer">
+        <button id="meAiTokenIssueBtn" class="me-primary-btn" type="button">產生 AI Token</button>
+        <button id="meAiTokenRevokeBtn" class="me-danger-btn" type="button" hidden>撤銷權杖</button>
+        <span id="meAiTokenStatus" class="me-status-text" aria-live="polite"></span>
+      </div>
+    </section>
+
     <section class="me-settings card-box" aria-labelledby="meSettingsHeading">
       <h2 id="meSettingsHeading">隱私與播放器同步設定</h2>
       <div class="me-setting-list">
