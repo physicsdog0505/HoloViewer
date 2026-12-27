@@ -2630,6 +2630,32 @@
             bar.scrollLeft = Math.max(0, chipLeft - (bar.clientWidth - activeChip.offsetWidth) / 2);
           }
         }
+        if (!bar.parentElement || bar.parentElement.classList.contains("tz-filter-rail-wrap")) return;
+        const wrap = document.createElement("div");
+        wrap.className = bar.classList.contains("tz-program-subtabs")
+          ? "tz-filter-rail-wrap is-inline"
+          : "tz-filter-rail-wrap";
+        bar.parentNode.insertBefore(wrap, bar);
+        wrap.appendChild(bar);
+        const hintBtn = document.createElement("button");
+        hintBtn.type = "button";
+        hintBtn.className = "tz-tabs-scroll-hint tz-filter-scroll-hint";
+        hintBtn.setAttribute("aria-label", "往右查看更多篩選");
+        hintBtn.textContent = "›";
+        hintBtn.hidden = true;
+        wrap.appendChild(hintBtn);
+        const syncBarHint = () => {
+          const canRight = bar.scrollWidth - bar.clientWidth - bar.scrollLeft > 6;
+          const canLeft = bar.scrollLeft > 6;
+          hintBtn.hidden = !canRight;
+          bar.classList.toggle("is-fade-right", canRight);
+          bar.classList.toggle("is-fade-left", canLeft);
+        };
+        hintBtn.addEventListener("click", () => {
+          bar.scrollBy({ left: Math.max(140, Math.round(bar.clientWidth * 0.65)), behavior: "smooth" });
+        });
+        bar.addEventListener("scroll", syncBarHint, { passive: true });
+        syncBarHint();
       });
     });
   }

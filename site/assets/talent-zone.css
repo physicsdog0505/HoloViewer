@@ -1474,6 +1474,22 @@ html[data-theme="dark"] .tz-art-switcher {
   margin-bottom: 16px;
 }
 
+.tz-filter-rail-wrap {
+  position: relative;
+  min-width: 0;
+  max-width: 100%;
+}
+
+.tz-filter-rail-wrap.is-inline {
+  flex: 1 1 auto;
+}
+
+.tz-filter-scroll-hint {
+  width: 24px;
+  height: 24px;
+  font-size: 15px;
+}
+
 @media (max-width: 760px) {
   .tz-program-bar {
     align-items: center;
@@ -1489,12 +1505,27 @@ html[data-theme="dark"] .tz-art-switcher {
     padding-bottom: 2px;
     margin-bottom: 12px;
   }
+  .tz-filter-bar.is-fade-right {
+    padding-right: 28px;
+    -webkit-mask-image: linear-gradient(to right, #000 0%, #000 84%, transparent 100%);
+    mask-image: linear-gradient(to right, #000 0%, #000 84%, transparent 100%);
+  }
+  .tz-filter-bar.is-fade-left {
+    -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 10%, #000 100%);
+    mask-image: linear-gradient(to right, transparent 0%, #000 10%, #000 100%);
+  }
+  .tz-filter-bar.is-fade-left.is-fade-right {
+    -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 10%, #000 84%, transparent 100%);
+    mask-image: linear-gradient(to right, transparent 0%, #000 10%, #000 84%, transparent 100%);
+  }
   .tz-filter-bar::-webkit-scrollbar {
     display: none;
   }
   .tz-filter-bar .tz-chip {
     flex: 0 0 auto;
     white-space: nowrap;
+    padding: 5px 10px;
+    font-size: 12.5px;
   }
   .tz-program-bar .tz-program-subtabs {
     margin-bottom: 0;
