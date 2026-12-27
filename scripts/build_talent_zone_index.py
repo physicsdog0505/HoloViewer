@@ -1075,6 +1075,10 @@ def build_talent_index(
             })
             continue
 
+        # Skip unstarted/upcoming placeholder rows (no duration and no actual_start) from archived VODs
+        if dur_sec == 0 and not r["actual_start"] and not has_sub:
+            continue
+
         tracks = load_music_tracks(music_streams_dir, vid)
         if curated and curated.get("category") in ("game", "zatsudan", "singing", "event"):
             cat = curated["category"]
@@ -1097,6 +1101,38 @@ def build_talent_index(
         else:
             meta = classify_vod(title, desc, bool(tracks))
             meta["collabs"] = [c for c in meta.get("collabs", []) if c != talent_key]
+
+        # Enforce consistent cross-talent primary category boundaries:
+        # 1) Full 3D LIVE concerts -> singing (歌回＆Live)
+        # 2) Watchalongs (同時視聴) -> event (紀念＆企劃)
+        # 3) Pure New Outfit reveals (non-concert, non-game) -> event (紀念＆企劃)
+        t_clean = re.sub(r"ホロライブ|hololive", "", title, flags=re.I)
+        is_concert_3d = bool(
+            dur_sec >= 1200
+            and re.search(r"3d\s*live|3dライブ|生誕ライブ|周年ライブ|anniversary\s*live|birthday.*live", t_clean, re.I)
+            and not re.search(r"振り返り|カウントダウン|countdown|凸待ち|同時視聴|同時視聽|感想会|裏トーク", t_clean, re.I)
+        )
+        is_watchalong_title = bool(re.search(r"同時視聴|同時視聽|watchalong|鑑賞会", t_clean, re.I))
+        is_pure_outfit = bool(
+            re.search(r"新衣装|新衣裝", t_clean, re.I)
+            and not is_concert_3d
+            and not re.search(r"歌枠|歌回|カラオケ", t_clean, re.I)
+        )
+        raw_cur_tags = list(curated.get("sub_tags") or []) if curated else meta["sub_tags"]
+        if is_concert_3d and meta["category"] != "singing":
+            meta["category"] = "singing"
+            meta["game_id"] = meta["game_name"] = meta["game_genre"] = None
+            meta["is_milestone"] = True
+            meta["sub_tags"] = normalize_sub_tags("singing", raw_cur_tags, title)
+        elif is_watchalong_title and meta["category"] not in ("game", "event"):
+            meta["category"] = "event"
+            meta["game_id"] = meta["game_name"] = meta["game_genre"] = None
+            meta["sub_tags"] = normalize_sub_tags("event", raw_cur_tags, title)
+        elif is_pure_outfit and meta["category"] not in ("game", "event"):
+            meta["category"] = "event"
+            meta["game_id"] = meta["game_name"] = meta["game_genre"] = None
+            meta["is_milestone"] = True
+            meta["sub_tags"] = normalize_sub_tags("event", raw_cur_tags, title)
 
         vod_entry: dict[str, Any] = {
             "id": vid,
