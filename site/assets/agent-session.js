@@ -4,6 +4,8 @@
   const tabs=window.HoloPlaybackTabs;
   if(!tabs || window.HoloSession)return;
   const {kind,tabId}=tabs.here();
+  const flags=window.HOLOVIEWER_AGENT_FLAGS;
+  if(flags && ((kind==='viewer'&&flags.viewerControl===false)||(kind==='music'&&flags.musicTransport===false)||(kind==='home'&&flags.tabs===false)))return;
   const orders=['normal','one','all','shuffle'];
   const recovery={
     wrong_tab:'切回指定分頁，核對完整分頁代碼', stale:'重新讀取並核對目標，不要重送原指令',
@@ -119,7 +121,7 @@
         if(same&&(action==='order'?now.order===value:action==='pause'?now.playerState===2:
           now.playerState===1&&(action!=='select'||(now.position===value&&!now.pending&&
             Number.isFinite(now.seconds)&&Number.isFinite(now.targetStart)&&
-            now.seconds>=Math.max(0,now.targetStart-1)&&now.seconds<=now.targetStart+3&&
+            now.seconds>=Math.max(0,now.targetStart-1)&&now.seconds<=now.targetStart+5&&
             (now.targetEnd==null||now.seconds<now.targetEnd)))))return 'confirmed';
       }
       if(attempt<attempts-1)await sleep(250);

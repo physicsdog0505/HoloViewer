@@ -1042,7 +1042,7 @@
         else setOpen(false);
       });
 
-      if (deps.openControls && global.createHoloViewerControls && global.crypto?.randomUUID) {
+      if (deps.openControls && global.createHoloViewerControls && global.crypto?.randomUUID && global.HOLOVIEWER_AGENT_FLAGS?.showHumanButtons === true) {
         head.style.flexWrap = "wrap";
         rightActions.style.flexWrap = "wrap";
         rightActions.style.maxWidth = "100%";

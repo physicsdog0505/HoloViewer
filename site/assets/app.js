@@ -3408,7 +3408,7 @@ watchForm.addEventListener('submit',event=>{
 })();
 
 // #416: reuse the public catalog, aliases, event evidence, and archive windows.
-if(window.createHoloDiscovery){
+if(window.createHoloDiscovery && window.HOLOVIEWER_AGENT_FLAGS?.discovery !== false){
  const discovery=window.createHoloDiscovery({
   today:taipeiDay,
   normalize:normalizeHistorySearchText,

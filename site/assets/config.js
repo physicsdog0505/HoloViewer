@@ -1,3 +1,12 @@
+window.HOLOVIEWER_AGENT_FLAGS = Object.freeze({
+  discovery: true,
+  tabs: true,
+  viewerControl: true,
+  musicTransport: true,
+  musicStudio: true,
+  showHumanButtons: false
+});
+
 window.HOLOVIEWER_CONFIG = Object.freeze({
   apiBase: "https://holoviewer-public-api.singlebagel.workers.dev",
   youtubeStaticBase: "https://holoviewer-youtube-static-assets.singlebagel.workers.dev",

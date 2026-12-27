@@ -75,7 +75,7 @@
    const raw=scope&&host.store?.getItem(storageKey);
    if(raw){
     const d=JSON.parse(raw);
-    if(typeof d.title!=='string'||!Array.isArray(d.items)||d.items.length>5000||
+    if(typeof d.title!=='string'||!Array.isArray(d.items)||d.items.length>3000||
        !d.items.every(t=>check(t)&&typeof t.title==='string'&&Array.isArray(t.singers)&&
         /^[\w-]{11}$/.test(t.video_id)&&Number.isInteger(t.base_start_seconds))||
        (d.items.length&&!d.items.some(t=>key(t)===d.selected)))throw Error();
@@ -145,7 +145,7 @@
     const seen=new Set(items.map(key));
     const fresh=additions.filter(x=>!seen.has(key(x))&&seen.add(key(x)));
     if(!fresh.length)return fail('duplicate');
-    if(items.length+fresh.length>5000)return fail('limit');
+    if(items.length+fresh.length>3000)return fail('limit');
     items.push(...fresh);selected=key(fresh[0]);
    }else if(action==='rename'){
     if(typeof q.title!=='string'||!q.title.trim()||q.title.length>80)return fail('invalid_title');
@@ -319,7 +319,7 @@ globalThis.mountSongLab=function(host){
  const edit=(action,values={})=>{
   const r=lab.read();report(lab.modify({action,id:r.selected,revision:r.revision,...values},'手動'));
  };
- let last=null;
+ let last=null,lastQueueSig='',queueBtns=new Map();
  async function listen(action,edge,variant){
   const r=lab.read();
   report(await lab.play({revision:r.revision,id:r.selected,action,edge,variant}));
@@ -329,11 +329,25 @@ globalThis.mountSongLab=function(host){
   $('Prompt').value='';$('Prompt').hidden=true;$('Ask').disabled=!t;
   if(last!==r.selected){host.stopPreview?.();$('From').value=$('To').value='';$('File').value='';$('Anchor').value='';last=r.selected}
   $('Name').value=r.title;
-  $('Count').textContent='草稿 · '+r.items.length+' 首';
-  $('Queue').replaceChildren(...r.items.map((x,n)=>{
-   const b=btn((n+1)+'　'+x.title+' · '+(x.singers.join('、')||x.channel_name)+'　'+fmt(x.custom_start_seconds??x.base_start_seconds),()=>edit('select',{id:key(x)}));
-   b.setAttribute('aria-pressed',String(i===n));return b
-  }));
+  const total=r.items.length,winSize=100;
+  const winStart=total>winSize?Math.max(0,Math.min(total-winSize,(i>=0?i:0)-Math.floor(winSize/2))):0;
+  const winEnd=Math.min(total,winStart+winSize);
+  $('Count').textContent=total>winSize?'草稿 · '+total+' 首（顯示第 '+(winStart+1)+'–'+winEnd+' 首）':'草稿 · '+total+' 首';
+  const slice=r.items.slice(winStart,winEnd);
+  const sig=winStart+':'+total+'|'+slice.map(x=>key(x)+'@'+(x.custom_start_seconds??x.base_start_seconds)).join(',');
+  if(sig!==lastQueueSig){
+   lastQueueSig=sig;
+   queueBtns=new Map();
+   $('Queue').replaceChildren(...slice.map((x,offset)=>{
+    const n=winStart+offset,k=key(x);
+    const b=btn((n+1)+'　'+x.title+' · '+(x.singers.join('、')||x.channel_name)+'　'+fmt(x.custom_start_seconds??x.base_start_seconds),()=>edit('select',{id:k}));
+    b.setAttribute('aria-pressed',String(i===n));
+    queueBtns.set(k,b);
+    return b;
+   }));
+  }else{
+   for(const [k,b] of queueBtns)b.setAttribute('aria-pressed',String(k===r.selected));
+  }
   $('Undo').disabled=!r.canUndo;
   $('Undo').textContent='復原 ('+r.undoDepth+')';
   $('Storage').textContent=r.storage==='session'?'草稿已暫存於此分頁，重新整理可接續。':'草稿僅在記憶體，請勿重新整理。';
@@ -452,7 +466,7 @@ globalThis.mountSongLab=function(host){
   status(n===answer?'次數相符。一次答對不能確認 Agent 具備音訊理解能力。':'次數不符，請檢查 Agent 的分頁音訊輸入。');
   clearProbe();
  };
- $('Open').hidden=false;
+ $('Open').hidden=window.HOLOVIEWER_AGENT_FLAGS?.showHumanButtons!==true;
  $('Open').onclick=()=>{
   syncScope();
   render();dialog.showModal();status('搜尋後勾選曲目，或複製自己正在編輯的歌單。')
@@ -491,7 +505,7 @@ globalThis.mountSongLab=function(host){
   $('Save').disabled=true;
   try{report(await lab.save(r.revision))}finally{render()}
  };
- window.HoloSongLab=Object.freeze({capabilities,playback:()=>lab.playback(),setTimes:q=>lab.modify({...q,action:'setTimes'}),read:()=>lab.read(),find:q=>lab.find(q),modify:q=>lab.modify(q),play:q=>lab.play(q)});
+ window.HoloSongLab=Object.freeze({capabilities,playback:()=>lab.playback(),setTimes:q=>lab.modify({...q,action:'setTimes'}),read:()=>lab.read(),find:q=>lab.find(q),modify:q=>q?.action==='import'?failImport():lab.modify(q),play:q=>lab.play(q)});
  if(!document.modelContext?.registerTool||window.self!==window.top)return;
  const str={type:'string'},num={type:'number'};
  const tool=(name,description,properties,required,run)=>({

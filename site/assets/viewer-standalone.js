@@ -4900,7 +4900,7 @@ if(window.HoloViewerMixer){
   equalAudioAll=true;
  }
 }
-if(mixerController && window.createHoloViewerControls && window.crypto?.randomUUID){
+if(mixerController && window.createHoloViewerControls && window.crypto?.randomUUID && window.HOLOVIEWER_AGENT_FLAGS?.viewerControl !== false){
  const controls=window.createHoloViewerControls({
   snapshot(){
    const multi=watchMode==='multi'&&streams.length>1;
@@ -5022,7 +5022,7 @@ if(mixerController && window.createHoloViewerControls && window.crypto?.randomUU
  openIndependentControls=controls.open;
  const directControls=document.getElementById('viewerIndependentControls');
  if(directControls){
-  directControls.hidden=false;
+  directControls.hidden=window.HOLOVIEWER_AGENT_FLAGS?.showHumanButtons!==true;
   directControls.addEventListener('click',()=>controls.open(document));
  }
  void controls.register(window.document);

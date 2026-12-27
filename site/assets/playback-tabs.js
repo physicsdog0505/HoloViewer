@@ -1,7 +1,7 @@
 // Discovery only. Player commands and revisions stay in the target document.
 (() => {
   'use strict';
-  if (window.top !== window || window.HoloPlaybackTabs || !crypto.randomUUID) return;
+  if (window.top !== window || window.HoloPlaybackTabs || !crypto.randomUUID || window.HOLOVIEWER_AGENT_FLAGS?.tabs === false) return;
   const tabId = crypto.randomUUID();
   const kind = document.currentScript.dataset.page;
   const pending = new Map();
@@ -16,10 +16,20 @@
             playerState:t.playerState,seconds:t.seconds,volume:t.playerVolume,muted:t.playerMuted,
             base:t.base,actions:t.actions}))};
       }
-      if (kind === 'music' && window.HoloSongLab) {
-        const d = window.HoloSongLab.playback();
-        const p = d.playing;
-        return {...info, ready:true, revision:d.revision, selected:d.current, tracks:p?[p]:[]};
+      if (kind === 'music') {
+        const lab = window.HoloSongLab?.playback?.();
+        const app = window.__HOLODOCCHI_MUSIC_APP__;
+        const snap = app?.transportSnapshot?.();
+        if (lab) {
+          const p = lab.playing || (snap && snap.playerState === 1 ? {videoId:snap.videoId||null,playing:true,playerState:1,seconds:snap.seconds} : null);
+          return {...info, ready:true, revision:lab.revision, selected:lab.current, tracks:p?[p]:[]};
+        }
+        if (snap && (snap.code === 'ok' || snap.playerState === 1 || snap.code === 'no_queue' || snap.code === 'radio_active')) {
+          const p = snap.videoId || snap.playerState === 1
+            ? {videoId:snap.videoId||null,playing:snap.playerState===1,playerState:snap.playerState??null,seconds:snap.seconds??null}
+            : null;
+          return {...info, ready:snap.code!=='not_ready'||snap.playerState===1, tracks:p?[p]:[]};
+        }
       }
     } catch { return info; }
     return {...info,ready:kind==='home'};

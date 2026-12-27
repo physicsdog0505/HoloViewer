@@ -4369,17 +4369,30 @@
             if (labPreview !== active) return;
             active.ready=true;
             e.target.loadVideoById({videoId,startSeconds:start,endSeconds:end});
-            active.timer=setInterval(()=>{
-              if (labPreview !== active) return;
-              const clock = previewClock();
-              if (clock && clock.seconds >= end && clock.playing) active.player.pauseVideo();
-            }, AUTO_SKIP_POLL_MS);
           },
           onStateChange(e){
             if (labPreview !== active) return;
-            if (e.data===1) state.ytPlayer?.pauseVideo?.();
-            if (e.data===0) {
-              try { active.player?.pauseVideo?.(); } catch {}
+            if (e.data===1) {
+              state.ytPlayer?.pauseVideo?.();
+              if (!active.timer) {
+                active.timer=setInterval(()=>{
+                  if (labPreview !== active) return;
+                  const clock = previewClock();
+                  if (clock && clock.seconds >= end && clock.playing) {
+                    clearInterval(active.timer);
+                    active.timer=null;
+                    active.player.pauseVideo();
+                  }
+                }, AUTO_SKIP_POLL_MS);
+              }
+            } else {
+              if (active.timer) {
+                clearInterval(active.timer);
+                active.timer=null;
+              }
+              if (e.data===0) {
+                try { active.player?.pauseVideo?.(); } catch {}
+              }
             }
           },
           onError(){
@@ -4392,7 +4405,7 @@
     } catch(e){stopLabPreview();throw e}
   }
   function installSongLab() {
-    if (!root.mountSongLab || !root.HoloMusicPlaylists) return;
+    if (!root.mountSongLab || !root.HoloMusicPlaylists || root.HOLOVIEWER_AGENT_FLAGS?.musicStudio === false) return;
     const library = root.HoloMusicPlaylists;
     root.mountSongLab({
       catalog: () => state,
