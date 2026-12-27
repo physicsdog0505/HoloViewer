@@ -1347,6 +1347,11 @@ export class MusicRadioRoomDO {
   async fetch(request) {
     const url = new URL(request.url);
 
+    // Isolated AI remote player control channel (used only by `ai-ctrl:{userId}` DO instances)
+    if (url.pathname.startsWith("/_ai-ctrl/")) {
+      return this.handleAiControlFetch(request, url);
+    }
+
     // Internal broadcast triggered by Worker REST mutation (/command, PATCH, DELETE, /internal/*/speaking)
     if (url.pathname === "/internal/broadcast" && request.method === "POST") {
       let payload = null;
@@ -1502,6 +1507,78 @@ export class MusicRadioRoomDO {
     return ws.__meta || { roomId: this.roomId || "", role: "listener", userId: "", peerId: "" };
   }
 
+  async handleAiControlFetch(request, url) {
+    const getAiSockets = () =>
+      this.getActiveSockets().filter((ws) => this.getSocketMeta(ws)?.kind === "ai_player");
+
+    if (url.pathname === "/_ai-ctrl/ws") {
+      const userId = request.headers.get("x-ai-ctrl-user-id") || "";
+      const pair = new WebSocketPair();
+      const [client, server] = Object.values(pair);
+      const metaObj = { kind: "ai_player", userId, peerId: `ai_${Date.now().toString(36)}_${Math.random().toString(36).slice(2, 6)}` };
+      if (typeof this.state.acceptWebSocket === "function") {
+        this.state.acceptWebSocket(server);
+        if (typeof server.serializeAttachment === "function") {
+          server.serializeAttachment(metaObj);
+        }
+      } else {
+        if (!this._fallbackSockets) this._fallbackSockets = new Set();
+        server.accept();
+        server.__meta = metaObj;
+        this._fallbackSockets.add(server);
+        server.addEventListener("message", (ev) => this.webSocketMessage(server, ev.data));
+        server.addEventListener("close", () => this.webSocketClose(server));
+        server.addEventListener("error", () => this.webSocketError(server));
+      }
+      this.sendToSocket(server, { type: "ai_ctrl_hello", connected: true, server_now_ms: Date.now() });
+      try {
+        return new Response(null, { status: 101, webSocket: client });
+      } catch {
+        return { status: 101, webSocket: client, headers: new Headers() };
+      }
+    }
+
+    if (url.pathname === "/_ai-ctrl/state" && request.method === "GET") {
+      const sockets = getAiSockets();
+      return new Response(
+        JSON.stringify({
+          ok: true,
+          connected_clients: sockets.length,
+          state: this.aiPlayerState || null,
+          last_ack: this.aiLastAck || null,
+        }),
+        { status: 200, headers: { "content-type": "application/json" } }
+      );
+    }
+
+    if (url.pathname === "/_ai-ctrl/command" && request.method === "POST") {
+      let cmd = null;
+      try {
+        cmd = await request.json();
+      } catch {
+        return new Response(JSON.stringify({ error: "invalid_json" }), { status: 400 });
+      }
+      this.aiLastCommand = cmd;
+      const sockets = getAiSockets();
+      let delivered = 0;
+      const payloadStr = JSON.stringify({ type: "ai_ctrl_command", command: cmd });
+      for (const ws of sockets) {
+        try {
+          ws.send(payloadStr);
+          delivered += 1;
+        } catch {
+          // ignore broken socket
+        }
+      }
+      return new Response(
+        JSON.stringify({ ok: true, delivered_clients: delivered }),
+        { status: 200, headers: { "content-type": "application/json" } }
+      );
+    }
+
+    return new Response("Not Found", { status: 404 });
+  }
+
   async webSocketMessage(ws, rawMessage) {
     const text = typeof rawMessage === "string" ? rawMessage : new TextDecoder().decode(rawMessage);
     if (!text || text.length > MAX_RTC_SIGNAL_BYTES) return;
@@ -1510,6 +1587,22 @@ export class MusicRadioRoomDO {
     try {
       msg = JSON.parse(text);
     } catch {
+      return;
+    }
+    const aiMeta = this.getSocketMeta(ws);
+    if (aiMeta?.kind === "ai_player") {
+      if (msg?.type === "ping") {
+        this.sendToSocket(ws, { type: "pong", server_now_ms: Date.now() });
+      } else if (msg?.type === "state" && msg.state && typeof msg.state === "object") {
+        this.aiPlayerState = { ...msg.state, updated_at: Math.floor(Date.now() / 1000) };
+      } else if (msg?.type === "ack" && msg.command_id) {
+        this.aiLastAck = {
+          command_id: String(msg.command_id),
+          ok: Boolean(msg.ok),
+          error: msg.error ? String(msg.error) : null,
+          at: Math.floor(Date.now() / 1000),
+        };
+      }
       return;
     }
     if (!msg || typeof msg !== "object") return;
@@ -1773,6 +1866,7 @@ export class MusicRadioRoomDO {
     try {
       ws.close(1000, "closed");
     } catch {}
+    if (meta?.kind === "ai_player") return;
 
     const nowMs = Date.now();
     if (meta.role === "host" && this.findHostSockets().length === 0) {

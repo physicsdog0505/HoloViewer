@@ -40,7 +40,16 @@
 ```
   （`start_seconds` / `end_seconds` 支援小數 0.1 秒；傳 `null` 表示還原為系統預設切點；也相容 `id`、`custom_start_seconds`、`custom_end_seconds` 欄位名。）
 
-### 3. 授權方式（寫入與讀取私人歌單必備，必須為歌單擁有者）
+### 3. 遠端播放控制（操作使用者已開啟的 `/m/` 歌回播放器）
+- **查詢目前播放狀態**：`GET https://holodocchi.com/ai/v1/player/state`
+  - 回傳 `connected_clients` 與目前播放進度（`playing`、`video_id`、`title`、`current_seconds`、`start_seconds`、`end_seconds`、`volume`、`playlist_id`、`track_id`）。
+- **下達播放指令**：`POST https://holodocchi.com/ai/v1/player/command`
+  - 支援 `action`：`play`、`pause`、`seek`（`seconds`，支援 0.1s 小數）、`seek_relative`（`delta_seconds`）、`next`、`prev`、`set_volume`（`volume`: 0–100）、`mute`、`unmute`、`play_video`（`video_id`, `start_seconds`, `end_seconds`）、`play_playlist`（`playlist_id`, 選填 `track_id` 或 `index`）。
+  - 範例：`{ "action": "seek", "seconds": 176.5 }` 或 `{ "action": "play_playlist", "playlist_id": "pl_xxx", "track_id": "pli_yyy" }`。
+  - 若代理就在同一個 `/m/` 瀏覽器分頁中，也可直接呼叫 `window.HoloMusicControl.seek(176.5)`、`window.HoloMusicControl.playPlaylist(pid, tid)`、`window.HoloMusicControl.getState()`。
+  - 註：YouTube 瀏覽器政策要求首次有聲播放須由使用者手動點擊過畫面一次；之後跳秒、暫停、切歌皆可全自動遠端執行。
+
+### 4. 授權方式（寫入、播放控制與讀取私人歌單必備，必須為歌單擁有者）
 - **方式 A（外部 AI / 腳本推薦）**：請使用者登入後前往 https://holodocchi.com/me/ →「隱私與設定」→「AI 代理存取權杖（AI Token）」產生個人權杖（`hdat_...`，有效 90 天，可隨時重發或撤銷），呼叫時帶入 Header：`Authorization: Bearer hdat_...`（或 `X-HoloDocchi-Token: hdat_...`）。
 - **方式 B（瀏覽器同源代理，如 Muse）**：在使用者已登入 HoloDocchi 的瀏覽器分頁中，直接以同源 `fetch('/ai/v1/playlists/{id}/tracks', { method: 'PATCH', credentials: 'same-origin', headers: { 'content-type': 'application/json' }, body: ... })` 呼叫即可，無需另貼權杖。
 - 公開（`public`）與不公開連結（`unlisted`）歌單可免授權執行 `GET`，但 `PATCH` 寫入一律驗證歌單擁有者身分。

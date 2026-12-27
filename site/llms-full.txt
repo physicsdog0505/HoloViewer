@@ -35,7 +35,10 @@
   - 站內無字幕的影片會標註 `has_subtitles: false`、每曲 `search_window` 與頂層分組 `subtitle_coverage.missing_subtitle_videos`；建議每個 `video_id` 只抓取一次 YouTube 逐字稿（自帶 Transcript 工具或開啟 `youtube_url` 的「顯示轉錄稿」），計算整場全部曲目切點後一次寫回。
 - **批次寫入**：`PATCH https://holodocchi.com/ai/v1/playlists/{playlistId}/tracks`
   - Body：`{ "updates": [{ "track_id": "pli_xxx", "start_seconds": 162.8, "end_seconds": 348.9 }] }`（單次最多 200 首，支援 0.1 秒小數，`null` 代表還原預設切點，支援部分成功並逐首回報狀態）。
-- **授權**：寫入與讀取私人歌單須驗證為歌單擁有者。支援於 https://holodocchi.com/me/ 「隱私與設定」產生的個人 AI Token（`Authorization: Bearer hdat_...`），或於已登入 HoloDocchi 的同源瀏覽器分頁直接帶 Session Cookie（`credentials: 'same-origin'`）呼叫。
+- **遠端播放控制（操控使用者已開啟的 `/m/` 歌回播放器）**：
+  - `GET https://holodocchi.com/ai/v1/player/state`：讀取目前播放進度、曲目、秒數與音量。
+  - `POST https://holodocchi.com/ai/v1/player/command`：支援 `play`、`pause`、`seek`（`seconds`）、`seek_relative`（`delta_seconds`）、`next`、`prev`、`set_volume`、`mute`、`unmute`、`play_video`、`play_playlist`（帶 `playlist_id` 與可選 `track_id`/`index`）。同分頁瀏覽器代理亦可直接呼叫 `window.HoloMusicControl`。
+- **授權**：寫入、播放控制與讀取私人歌單須驗證為擁有者。支援於 https://holodocchi.com/me/ 「隱私與設定」產生的個人 AI Token（`Authorization: Bearer hdat_...`），或於已登入 HoloDocchi 的同源瀏覽器分頁直接帶 Session Cookie（`credentials: 'same-origin'`）呼叫。
 
 ---
 

@@ -4440,10 +4440,260 @@
     });
   }
 
+  function installAiRemoteControl() {
+    function getPlaybackSnapshot() {
+      let info = {};
+      try {
+        info = MUSIC_APP_BRIDGE.getCurrentPlaybackInfo() || {};
+      } catch {}
+      const activeItem = typeof getActivePlaylistItem === "function" ? getActivePlaylistItem() : null;
+      const track = typeof getCurrentTrack === "function" ? getCurrentTrack() : null;
+      const vid =
+        (state.ytPlayer && typeof state.ytPlayer.getVideoData === "function"
+          ? state.ytPlayer.getVideoData()?.video_id
+          : null) ||
+        info.videoId ||
+        state.currentStream?.video_id ||
+        null;
+      let curSec = Number.isFinite(info.currentTime) ? Math.round(info.currentTime * 10) / 10 : null;
+      if (curSec === null && state.ytPlayer && typeof state.ytPlayer.getCurrentTime === "function") {
+        try {
+          const t = Number(state.ytPlayer.getCurrentTime());
+          if (Number.isFinite(t)) curSec = Math.round(t * 10) / 10;
+        } catch {}
+      }
+      let vol = null;
+      let muted = null;
+      try {
+        if (state.ytPlayer && typeof state.ytPlayer.getVolume === "function") vol = Math.round(Number(state.ytPlayer.getVolume()));
+        if (state.ytPlayer && typeof state.ytPlayer.isMuted === "function") muted = Boolean(state.ytPlayer.isMuted());
+      } catch {}
+      return {
+        playing: Boolean(info.isPlaying ?? state.isPlaying),
+        buffering: Boolean(info.isBuffering),
+        video_id: vid,
+        title: activeItem?.title || track?.title_canonical || null,
+        artist: activeItem?.artist || track?.artist_canonical || null,
+        channel_name: activeItem?.channel_name || state.currentStream?.channel_name || null,
+        current_seconds: curSec,
+        start_seconds: activeItem ? activeItem.effective_start_seconds : (track?.start_seconds ?? null),
+        end_seconds: activeItem ? activeItem.effective_end_seconds : (track?.end_seconds ?? null),
+        volume: vol,
+        muted,
+        play_mode: state.playMode || null,
+        playlist_id: state.activePlaylist?.id || null,
+        track_id: activeItem?.id || null,
+        playlist_index: activeItem ? state.activePlaylistCursor : null,
+      };
+    }
+
+    async function executeCommand(cmd) {
+      if (!cmd || typeof cmd !== "object") throw new Error("invalid_command");
+      const action = String(cmd.action || "").trim().toLowerCase();
+      if (action === "play") {
+        if (!state.ytPlayer || typeof state.ytPlayer.playVideo !== "function") throw new Error("player_not_ready");
+        state.ytPlayer.playVideo();
+      } else if (action === "pause") {
+        if (!state.ytPlayer || typeof state.ytPlayer.pauseVideo !== "function") throw new Error("player_not_ready");
+        state.ytPlayer.pauseVideo();
+      } else if (action === "seek") {
+        if (!state.ytPlayer || typeof state.ytPlayer.seekTo !== "function") throw new Error("player_not_ready");
+        const sec = Math.max(0, Number(cmd.seconds ?? 0));
+        state.ytPlayer.seekTo(sec, true);
+        if (cmd.autoplay !== false && typeof state.ytPlayer.playVideo === "function") {
+          state.ytPlayer.playVideo();
+        }
+      } else if (action === "seek_relative") {
+        if (!state.ytPlayer || typeof state.ytPlayer.seekTo !== "function") throw new Error("player_not_ready");
+        const cur = Number(state.ytPlayer.getCurrentTime?.() || 0);
+        const nextSec = Math.max(0, cur + Number(cmd.delta_seconds || 0));
+        state.ytPlayer.seekTo(nextSec, true);
+      } else if (action === "next") {
+        await advanceToNext("manual_next");
+      } else if (action === "prev") {
+        await goToPreviousTrack();
+      } else if (action === "set_volume") {
+        if (!state.ytPlayer || typeof state.ytPlayer.setVolume !== "function") throw new Error("player_not_ready");
+        const v = Math.max(0, Math.min(100, Math.round(Number(cmd.volume))));
+        state.ytPlayer.setVolume(v);
+        if (v > 0 && typeof state.ytPlayer.unMute === "function") state.ytPlayer.unMute();
+      } else if (action === "mute") {
+        if (!state.ytPlayer || typeof state.ytPlayer.mute !== "function") throw new Error("player_not_ready");
+        state.ytPlayer.mute();
+      } else if (action === "unmute") {
+        if (!state.ytPlayer || typeof state.ytPlayer.unMute !== "function") throw new Error("player_not_ready");
+        state.ytPlayer.unMute();
+      } else if (action === "play_video") {
+        const vid = String(cmd.video_id || "").trim();
+        const startSec = Math.max(0, Number(cmd.start_seconds || 0));
+        const endSec = cmd.end_seconds !== undefined && cmd.end_seconds !== null ? Number(cmd.end_seconds) : null;
+        const customOverride =
+          endSec !== null && Number.isFinite(endSec) && endSec > startSec
+            ? { customStart: startSec, customEnd: endSec }
+            : null;
+        await openPlayerRoute(vid, startSec, false, {
+          keepMini: state.miniPlayerActive,
+          ...(customOverride ? { customOverride } : {}),
+        });
+      } else if (action === "play_playlist") {
+        const pid = String(cmd.playlist_id || "").trim();
+        if (!pid) throw new Error("invalid_playlist_id");
+        const res = await fetch(`/api/playlists/${encodeURIComponent(pid)}`, { credentials: "same-origin" });
+        if (!res.ok) throw new Error(`playlist_load_failed_${res.status}`);
+        const bundle = await res.json();
+        const items = Array.isArray(bundle?.items) ? bundle.items : [];
+        let startIndex = 0;
+        if (cmd.track_id) {
+          const found = items.findIndex((it) => it && it.id === cmd.track_id);
+          if (found >= 0) startIndex = found;
+        } else if (Number.isInteger(cmd.index) && cmd.index >= 0 && cmd.index < items.length) {
+          startIndex = cmd.index;
+        }
+        await playCustomPlaylist(bundle, startIndex, { keepMini: state.miniPlayerActive });
+      } else {
+        throw new Error(`unsupported_action:${action}`);
+      }
+      return getPlaybackSnapshot();
+    }
+
+    // Expose direct same-tab API for browser agents (e.g. Muse) & DevTools
+    root.HoloMusicControl = {
+      getState: getPlaybackSnapshot,
+      execute: executeCommand,
+      play: () => executeCommand({ action: "play" }),
+      pause: () => executeCommand({ action: "pause" }),
+      seek: (seconds, autoplay = true) => executeCommand({ action: "seek", seconds, autoplay }),
+      seekRelative: (delta_seconds) => executeCommand({ action: "seek_relative", delta_seconds }),
+      next: () => executeCommand({ action: "next" }),
+      prev: () => executeCommand({ action: "prev" }),
+      setVolume: (volume) => executeCommand({ action: "set_volume", volume }),
+      mute: () => executeCommand({ action: "mute" }),
+      unmute: () => executeCommand({ action: "unmute" }),
+      playVideo: (video_id, start_seconds = 0, end_seconds = null) =>
+        executeCommand({ action: "play_video", video_id, start_seconds, end_seconds }),
+      playPlaylist: (playlist_id, trackIdOrIndex) =>
+        executeCommand(
+          typeof trackIdOrIndex === "string"
+            ? { action: "play_playlist", playlist_id, track_id: trackIdOrIndex }
+            : { action: "play_playlist", playlist_id, index: Number.isInteger(trackIdOrIndex) ? trackIdOrIndex : 0 }
+        ),
+    };
+
+    // Lightweight authenticated WebSocket bridge for HTTP /ai/v1/player/command
+    let ws = null;
+    let reconnectTimer = null;
+    let stateTimer = null;
+    let retryMs = 3000;
+    let shouldConnect = false;
+    let lastStateJson = "";
+
+    function sendState(force = false) {
+      if (!ws || ws.readyState !== 1) return;
+      const snap = getPlaybackSnapshot();
+      const serialized = JSON.stringify(snap);
+      if (!force && serialized === lastStateJson) return;
+      lastStateJson = serialized;
+      try {
+        ws.send(JSON.stringify({ type: "state", state: snap }));
+      } catch {}
+    }
+
+    function teardownWs() {
+      if (reconnectTimer) {
+        clearTimeout(reconnectTimer);
+        reconnectTimer = null;
+      }
+      if (stateTimer) {
+        clearInterval(stateTimer);
+        stateTimer = null;
+      }
+      if (ws) {
+        try {
+          ws.close(1000, "logout_or_unload");
+        } catch {}
+        ws = null;
+      }
+    }
+
+    function connectWs() {
+      if (!shouldConnect || ws) return;
+      const proto = location.protocol === "https:" ? "wss:" : "ws:";
+      try {
+        const sock = new WebSocket(`${proto}//${location.host}/ai/v1/player/ws`);
+        ws = sock;
+        sock.addEventListener("open", () => {
+          retryMs = 3000;
+          sendState(true);
+          if (!stateTimer) {
+            stateTimer = setInterval(() => {
+              if (document.visibilityState !== "hidden") sendState(false);
+            }, 6000);
+          }
+        });
+        sock.addEventListener("message", async (ev) => {
+          let msg;
+          try {
+            msg = JSON.parse(ev.data);
+          } catch {
+            return;
+          }
+          if (msg?.type === "ai_ctrl_command" && msg.command) {
+            const cmdId = msg.command.command_id || "";
+            try {
+              await executeCommand(msg.command);
+              if (sock.readyState === 1) {
+                sock.send(JSON.stringify({ type: "ack", command_id: cmdId, ok: true }));
+              }
+              setTimeout(() => sendState(true), 400);
+            } catch (err) {
+              if (sock.readyState === 1) {
+                sock.send(JSON.stringify({ type: "ack", command_id: cmdId, ok: false, error: String(err?.message || err) }));
+              }
+            }
+          }
+        });
+        sock.addEventListener("close", () => {
+          if (ws === sock) ws = null;
+          if (stateTimer) {
+            clearInterval(stateTimer);
+            stateTimer = null;
+          }
+          if (shouldConnect) {
+            reconnectTimer = setTimeout(() => {
+              reconnectTimer = null;
+              connectWs();
+            }, retryMs);
+            retryMs = Math.min(30000, Math.round(retryMs * 1.6));
+          }
+        });
+        sock.addEventListener("error", () => {
+          try {
+            sock.close();
+          } catch {}
+        });
+      } catch {
+        ws = null;
+      }
+    }
+
+    const syncAuth = (authState) => {
+      const authed = Boolean(authState?.authenticated);
+      shouldConnect = authed;
+      if (authed) connectWs();
+      else teardownWs();
+    };
+    if (root.HoloUser) {
+      syncAuth(root.HoloUser.getState?.());
+      root.HoloUser.subscribe?.(syncAuth);
+    }
+    window.addEventListener("beforeunload", teardownWs);
+  }
+
   async function boot() {
     I18N.applyDomI18n();
     loadLocalPrefs();
     wireEvents();
+    installAiRemoteControl();
     if (root.HoloMusicPlaylists && typeof root.HoloMusicPlaylists.bindMusicApp === "function") {
       root.HoloMusicPlaylists.bindMusicApp(MUSIC_APP_BRIDGE);
     }
