@@ -16,7 +16,7 @@
  *       remain 100% functional even when WebSockets are blocked or DO binding is absent in local dev.
  */
 
-import { computeEffectiveItemWindow } from "./music-playlists-api.js";
+import { computeEffectiveItemWindow, loadPlaylistItemRows, parsePlaylistItemsJson } from "./music-playlists-api.js";
 
 export const RADIO_ROOM_ID_RE = /^rm_[A-Za-z0-9_-]{8,32}$/;
 const PLAYLIST_ID_RE = /^pl_[A-Za-z0-9_-]{8,32}$/;
@@ -352,7 +352,8 @@ export async function fetchRoomWithPlaylistItems(env, roomId) {
             COALESCE(p.title, '') AS playlist_title,
             COALESCE(p.cover_video_id, '') AS cover_video_id,
             COALESCE(p.item_count, 0) AS item_count,
-            COALESCE(p.total_duration_seconds, 0) AS total_duration_seconds
+            COALESCE(p.total_duration_seconds, 0) AS total_duration_seconds,
+            p.items_json AS playlist_items_json
      FROM radio_rooms r
      LEFT JOIN users u ON u.id = r.owner_user_id
      LEFT JOIN playlists p ON p.id = r.playlist_id
@@ -363,17 +364,14 @@ export async function fetchRoomWithPlaylistItems(env, roomId) {
 
   if (!roomRow) return null;
 
-  const itemsRes = await env.USER_DB.prepare(
-    `SELECT * FROM playlist_items
-     WHERE playlist_id = ?
-     ORDER BY sort_order ASC, created_at ASC`
-  )
-    .bind(roomRow.playlist_id)
-    .all();
+  const itemRows = await loadPlaylistItemRows(env, {
+    id: roomRow.playlist_id,
+    items_json: roomRow.playlist_items_json,
+  });
 
   return {
     roomRow,
-    itemRows: itemsRes.results || [],
+    itemRows,
   };
 }
 
@@ -487,12 +485,7 @@ export async function applyDjCommandToRoom(env, loaded, commandBody, nowMs) {
     if (plRow.owner_user_id !== roomRow.owner_user_id && plRow.visibility === "private") {
       return { error: "forbidden_playlist", status: 403 };
     }
-    const newItemsRes = await env.USER_DB.prepare(
-      "SELECT * FROM playlist_items WHERE playlist_id = ? ORDER BY sort_order ASC, created_at ASC"
-    )
-      .bind(targetPlId)
-      .all();
-    const newItems = newItemsRes.results || [];
+    const newItems = await loadPlaylistItemRows(env, plRow);
     if (newItems.length === 0) return { error: "playlist_empty", status: 400 };
     nextPlaylistId = targetPlId;
     activeItemRows = newItems;
@@ -592,7 +585,8 @@ async function handleListRadioRooms(request, env, url, helpers) {
                 COALESCE(p.title, '') AS playlist_title,
                 COALESCE(p.cover_video_id, '') AS cover_video_id,
                 COALESCE(p.item_count, 0) AS item_count,
-                COALESCE(p.total_duration_seconds, 0) AS total_duration_seconds
+                COALESCE(p.total_duration_seconds, 0) AS total_duration_seconds,
+                p.items_json AS playlist_items_json
          FROM radio_rooms r
          LEFT JOIN users u ON u.id = r.owner_user_id
          LEFT JOIN playlists p ON p.id = r.playlist_id
@@ -609,7 +603,8 @@ async function handleListRadioRooms(request, env, url, helpers) {
                 COALESCE(p.title, '') AS playlist_title,
                 COALESCE(p.cover_video_id, '') AS cover_video_id,
                 COALESCE(p.item_count, 0) AS item_count,
-                COALESCE(p.total_duration_seconds, 0) AS total_duration_seconds
+                COALESCE(p.total_duration_seconds, 0) AS total_duration_seconds,
+                p.items_json AS playlist_items_json
          FROM radio_rooms r
          LEFT JOIN users u ON u.id = r.owner_user_id
          LEFT JOIN playlists p ON p.id = r.playlist_id
@@ -620,12 +615,21 @@ async function handleListRadioRooms(request, env, url, helpers) {
 
   const roomRows = res.results || [];
 
-  // Batch fetch items for listed playlists so every room card shows live Now Playing song!
-  const plIds = [...new Set(roomRows.map((r) => r.playlist_id).filter(Boolean))];
+  // Prefer inline playlists.items_json (0 extra queries); fallback to playlist_items only for unmigrated rows
   const itemsByPlaylist = new Map();
-  if (plIds.length > 0) {
+  const fallbackIds = new Set();
+  for (const r of roomRows) {
+    if (!r.playlist_id || itemsByPlaylist.has(r.playlist_id)) continue;
+    const parsed = parsePlaylistItemsJson(r.playlist_items_json);
+    if (parsed !== null) {
+      itemsByPlaylist.set(r.playlist_id, parsed);
+    } else {
+      fallbackIds.add(r.playlist_id);
+    }
+  }
+  if (fallbackIds.size > 0) {
     const itemFetches = await Promise.all(
-      plIds.map((pid) =>
+      Array.from(fallbackIds).map((pid) =>
         env.USER_DB.prepare(
           "SELECT * FROM playlist_items WHERE playlist_id = ? ORDER BY sort_order ASC, created_at ASC"
         )
@@ -691,12 +695,7 @@ async function handleCreateRadioRoom(request, env, url, helpers) {
   if (!plRow) return helpers.jsonResponse({ error: "playlist_not_found" }, 404);
   if (plRow.owner_user_id !== userId) return helpers.jsonResponse({ error: "forbidden_not_playlist_owner" }, 403);
 
-  const itemsRes = await env.USER_DB.prepare(
-    "SELECT * FROM playlist_items WHERE playlist_id = ? ORDER BY sort_order ASC, created_at ASC"
-  )
-    .bind(playlistId)
-    .all();
-  const itemRows = itemsRes.results || [];
+  const itemRows = await loadPlaylistItemRows(env, plRow);
   if (itemRows.length === 0) {
     return helpers.jsonResponse({ error: "playlist_empty" }, 400);
   }

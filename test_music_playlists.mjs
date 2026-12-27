@@ -114,7 +114,7 @@ function createPlaylistMockD1() {
       const cnt = [...playlists.values()].filter((r) => r.owner_user_id === p[0]).length;
       return { results: [{ cnt }] };
     }
-    if (s.startsWith("SELECT * FROM playlists WHERE owner_user_id = ?")) {
+    if (s.includes("FROM playlists WHERE owner_user_id = ?")) {
       const rows = [...playlists.values()]
         .filter((r) => r.owner_user_id === p[0])
         .sort((a, b) => b.updated_at - a.updated_at);
@@ -136,12 +136,20 @@ function createPlaylistMockD1() {
       if (!r) return { results: [] };
       return { results: [{ ...r, owner_name: users.get(r.owner_user_id)?.name || "" }] };
     }
-    if (s.startsWith("SELECT * FROM playlists WHERE id = ?") || s.startsWith("SELECT id, owner_user_id FROM playlists WHERE id = ?")) {
+    if (
+      s.startsWith("SELECT * FROM playlists WHERE id = ?") ||
+      s.startsWith("SELECT id, owner_user_id FROM playlists WHERE id = ?") ||
+      s.startsWith("SELECT id, owner_user_id, items_json FROM playlists WHERE id = ?")
+    ) {
       const r = playlists.get(p[0]);
       return { results: r ? [r] : [] };
     }
     if (s.startsWith("INSERT INTO playlists")) {
-      const [id, ownerId, title, desc, vis, coverVid, itemCnt, totalDur, createdAt, updatedAt] = p;
+      const hasItemsJson = s.includes("items_json");
+      const [id, ownerId, title, desc, vis, coverVid, itemCnt, totalDur] = p;
+      const itemsJson = hasItemsJson ? p[8] : null;
+      const createdAt = hasItemsJson ? p[9] : p[8];
+      const updatedAt = hasItemsJson ? p[10] : p[9];
       playlists.set(id, {
         id,
         owner_user_id: ownerId,
@@ -153,9 +161,22 @@ function createPlaylistMockD1() {
         total_duration_seconds: totalDur,
         voice_source: "none",
         voice_config_json: "{}",
+        items_json: itemsJson,
         created_at: createdAt,
         updated_at: updatedAt,
       });
+      return { results: [] };
+    }
+    if (s.startsWith("UPDATE playlists SET items_json = ?")) {
+      const [itemsJson, cnt, dur, cover, updatedAt, id] = p;
+      const r = playlists.get(id);
+      if (r) {
+        r.items_json = itemsJson;
+        r.item_count = cnt;
+        r.total_duration_seconds = dur;
+        r.cover_video_id = cover;
+        r.updated_at = updatedAt;
+      }
       return { results: [] };
     }
     if (s.startsWith("UPDATE playlists SET item_count = ?")) {

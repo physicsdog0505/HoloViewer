@@ -114,6 +114,7 @@ CREATE TABLE IF NOT EXISTS playlists (
   total_duration_seconds INTEGER NOT NULL DEFAULT 0,
   voice_source TEXT NOT NULL DEFAULT 'none' CHECK (voice_source IN ('none', 'discord', 'native_webrtc')),
   voice_config_json TEXT NOT NULL DEFAULT '{}',
+  items_json TEXT,
   created_at INTEGER NOT NULL,
   updated_at INTEGER NOT NULL
 );

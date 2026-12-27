@@ -1637,17 +1637,20 @@
     return wrap;
   }
 
-  async function movePlaylistItem(bundle, fromIdx, toIdx) {
-    if (toIdx < 0 || toIdx >= bundle.items.length) return;
-    const arr = bundle.items.slice();
-    const [moved] = arr.splice(fromIdx, 1);
-    arr.splice(toIdx, 0, moved);
-    bundle.items = arr;
-    renderPlaylistsPanel();
+  let pendingReorderTimer = null;
+  let pendingReorderBundle = null;
 
+  async function flushPendingReorder() {
+    if (pendingReorderTimer) {
+      clearTimeout(pendingReorderTimer);
+      pendingReorderTimer = null;
+    }
+    const bundle = pendingReorderBundle;
+    pendingReorderBundle = null;
+    if (!bundle || !bundle.playlist || !Array.isArray(bundle.items) || bundle.items.length === 0) return;
     const r = await apiFetch(`/api/user/playlists/${encodeURIComponent(bundle.playlist.id)}/reorder`, {
       method: "PUT",
-      json: { item_ids: arr.map((x) => x.id) },
+      json: { item_ids: bundle.items.map((x) => x.id) },
     });
     if (r.ok) {
       if (r.data && r.data.playlist_summary) {
@@ -1656,6 +1659,22 @@
       await loadMyPlaylists(true);
       syncActivePlaylistIfMatching(bundle);
     }
+  }
+
+  function movePlaylistItem(bundle, fromIdx, toIdx) {
+    if (toIdx < 0 || toIdx >= bundle.items.length) return;
+    const arr = bundle.items.slice();
+    const [moved] = arr.splice(fromIdx, 1);
+    arr.splice(toIdx, 0, moved);
+    bundle.items = arr;
+    syncActivePlaylistIfMatching(bundle);
+    renderPlaylistsPanel();
+
+    pendingReorderBundle = bundle;
+    if (pendingReorderTimer) clearTimeout(pendingReorderTimer);
+    pendingReorderTimer = setTimeout(() => {
+      flushPendingReorder().catch(() => {});
+    }, 800);
   }
 
   function buildInlineTrimDrawer(bundle, item) {

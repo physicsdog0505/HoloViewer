@@ -24,9 +24,173 @@ const ITEM_ID_RE = /^pli_[A-Za-z0-9_-]{8,32}$/;
 const SONG_ID_RE = /^[A-Za-z0-9_:-]{1,64}$/;
 
 const MAX_PLAYLISTS_PER_USER = 50;
-const MAX_ITEMS_PER_PLAYLIST = 5000;
+const MAX_ITEMS_PER_PLAYLIST = 3000;
+const MAX_ITEMS_JSON_BYTES = 950000;
 const D1_BATCH_CHUNK_SIZE = 100;
 const MAX_VIDEO_SECONDS = 86400 * 2; // 48 hours upper bound
+const PUBLIC_PLAYLISTS_CACHE_KEY = "https://holodocchi-playlists-cache.internal/public-list";
+const PLAYLIST_DETAIL_CACHE_PREFIX = "https://holodocchi-playlists-cache.internal/detail/";
+const PLAYLIST_EDGE_CACHE_TTL_SEC = 60;
+const PLAYLIST_META_COLS =
+  "id, owner_user_id, title, description, visibility, cover_video_id, item_count, total_duration_seconds, voice_source, voice_config_json, created_at, updated_at";
+const PLAYLIST_META_COLS_P =
+  "p.id, p.owner_user_id, p.title, p.description, p.visibility, p.cover_video_id, p.item_count, p.total_duration_seconds, p.voice_source, p.voice_config_json, p.created_at, p.updated_at";
+
+async function purgePlaylistEdgeCache(playlistId) {
+  if (typeof caches === "undefined" || !caches?.default) return;
+  try {
+    const tasks = [caches.default.delete(new Request(PUBLIC_PLAYLISTS_CACHE_KEY))];
+    if (playlistId) {
+      tasks.push(caches.default.delete(new Request(`${PLAYLIST_DETAIL_CACHE_PREFIX}${playlistId}`)));
+    }
+    await Promise.all(tasks);
+  } catch {
+    // Non-fatal in local/test runtimes without Cloudflare Cache API
+  }
+}
+
+function expandStoredItem(raw, playlistId, idx) {
+  if (!raw || typeof raw !== "object") return null;
+  // Already expanded full row format
+  if ("video_id" in raw) {
+    return {
+      ...raw,
+      playlist_id: raw.playlist_id || playlistId || "",
+      sort_order: raw.sort_order !== undefined ? Number(raw.sort_order) : idx,
+    };
+  }
+  // Compact single-row JSON format
+  return {
+    id: raw.id,
+    playlist_id: playlistId || "",
+    video_id: raw.v,
+    track_index: Number(raw.ti || 1),
+    song_id: raw.si || "",
+    base_start_seconds: Number(raw.bs || 0),
+    base_end_seconds: raw.be !== undefined ? raw.be : null,
+    custom_start_seconds: raw.cs !== undefined ? raw.cs : null,
+    custom_end_seconds: raw.ce !== undefined ? raw.ce : null,
+    title_snapshot: raw.t || "",
+    artist_snapshot: raw.a || "",
+    channel_id_snapshot: raw.ci || "",
+    channel_name_snapshot: raw.cn || "",
+    singers_json: Array.isArray(raw.sg) ? JSON.stringify(raw.sg) : typeof raw.sg === "string" ? raw.sg : "[]",
+    sort_order: idx,
+    created_at: Number(raw.ca || 0),
+    updated_at: Number(raw.ua || 0),
+  };
+}
+
+function compactItemForStorage(r) {
+  let singers = [];
+  if (Array.isArray(r.singers)) singers = r.singers;
+  else if (typeof r.singers_json === "string") {
+    try {
+      const p = JSON.parse(r.singers_json);
+      if (Array.isArray(p)) singers = p;
+    } catch {}
+  }
+  const obj = {
+    id: r.id,
+    v: r.video_id,
+    bs: Number(r.base_start_seconds || 0),
+    t: r.title_snapshot || "",
+  };
+  if (Number(r.track_index || 1) !== 1) obj.ti = Number(r.track_index);
+  if (r.song_id) obj.si = r.song_id;
+  if (r.base_end_seconds !== null && r.base_end_seconds !== undefined) obj.be = r.base_end_seconds;
+  if (r.custom_start_seconds !== null && r.custom_start_seconds !== undefined) obj.cs = r.custom_start_seconds;
+  if (r.custom_end_seconds !== null && r.custom_end_seconds !== undefined) obj.ce = r.custom_end_seconds;
+  if (r.artist_snapshot) obj.a = r.artist_snapshot;
+  if (r.channel_id_snapshot) obj.ci = r.channel_id_snapshot;
+  if (r.channel_name_snapshot) obj.cn = r.channel_name_snapshot;
+  if (singers.length > 0) obj.sg = singers;
+  if (r.created_at) obj.ca = Number(r.created_at);
+  if (r.updated_at && Number(r.updated_at) !== Number(r.created_at || 0)) obj.ua = Number(r.updated_at);
+  return obj;
+}
+
+export function parsePlaylistItemsJson(rawJson, playlistId = "") {
+  if (typeof rawJson !== "string") return null;
+  try {
+    const parsed = JSON.parse(rawJson);
+    if (!Array.isArray(parsed)) return null;
+    return parsed.map((r, idx) => expandStoredItem(r, playlistId, idx)).filter(Boolean);
+  } catch {
+    return null;
+  }
+}
+
+export async function loadPlaylistItemRows(env, plRow) {
+  if (!plRow) return [];
+  const pid = plRow.id || plRow.playlist_id || "";
+  const fromJson = parsePlaylistItemsJson(plRow.items_json, pid);
+  if (fromJson !== null) return fromJson;
+  if (!pid || !env?.USER_DB) return [];
+  const itemsRes = await env.USER_DB.prepare(
+    `SELECT * FROM playlist_items
+     WHERE playlist_id = ?
+     ORDER BY sort_order ASC, created_at ASC`
+  )
+    .bind(pid)
+    .all();
+  return itemsRes.results || [];
+}
+
+function computeSummaryFromItems(items) {
+  const rows = Array.isArray(items) ? items : [];
+  const itemCount = rows.length;
+  const coverVideoId = itemCount > 0 ? String(rows[0].video_id || "") : "";
+  let totalDuration = 0;
+  for (const r of rows) {
+    totalDuration += computeEffectiveItemWindow(r).durationSeconds;
+  }
+  return { itemCount, totalDuration: Math.round(totalDuration), coverVideoId };
+}
+
+function normalizeItemsForStorage(items, playlistId) {
+  return (Array.isArray(items) ? items : []).map((r, idx) => ({
+    id: r.id,
+    playlist_id: playlistId,
+    video_id: r.video_id,
+    track_index: Number(r.track_index || 1),
+    song_id: r.song_id || "",
+    base_start_seconds: Number(r.base_start_seconds || 0),
+    base_end_seconds: r.base_end_seconds !== undefined ? r.base_end_seconds : null,
+    custom_start_seconds: r.custom_start_seconds !== undefined ? r.custom_start_seconds : null,
+    custom_end_seconds: r.custom_end_seconds !== undefined ? r.custom_end_seconds : null,
+    title_snapshot: r.title_snapshot || "",
+    artist_snapshot: r.artist_snapshot || "",
+    channel_id_snapshot: r.channel_id_snapshot || "",
+    channel_name_snapshot: r.channel_name_snapshot || "",
+    singers_json: typeof r.singers_json === "string" ? r.singers_json : JSON.stringify(r.singers || []),
+    sort_order: idx,
+    created_at: Number(r.created_at || 0),
+    updated_at: Number(r.updated_at || 0),
+  }));
+}
+
+async function savePlaylistItemsSingleRow(env, playlistId, items, now, extraStmts = []) {
+  const normalized = normalizeItemsForStorage(items, playlistId);
+  const serialized = JSON.stringify(normalized.map(compactItemForStorage));
+  if (serialized.length > MAX_ITEMS_JSON_BYTES) {
+    return { error: "playlist_storage_limit_reached" };
+  }
+  const summary = computeSummaryFromItems(normalized);
+  const updateStmt = env.USER_DB.prepare(
+    `UPDATE playlists
+     SET items_json = ?, item_count = ?, total_duration_seconds = ?, cover_video_id = ?, updated_at = ?
+     WHERE id = ?`
+  ).bind(serialized, summary.itemCount, summary.totalDuration, summary.coverVideoId, now, playlistId);
+
+  if (extraStmts.length > 0) {
+    await env.USER_DB.batch([updateStmt, ...extraStmts]);
+  } else {
+    await updateStmt.run();
+  }
+  await purgePlaylistEdgeCache(playlistId);
+  return { summary, items: normalized };
+}
 
 async function runD1BatchChunked(db, stmts, chunkSize = D1_BATCH_CHUNK_SIZE) {
   if (!Array.isArray(stmts) || stmts.length === 0) return;
@@ -683,8 +847,24 @@ async function handleListPlaylists(request, env, url, helpers) {
   const currentUserId = await helpers.getSessionUserId(request, env);
 
   if (discover === "public") {
+    const canUseEdgeCache = typeof caches !== "undefined" && Boolean(caches?.default);
+    if (canUseEdgeCache) {
+      try {
+        const cached = await caches.default.match(new Request(PUBLIC_PLAYLISTS_CACHE_KEY));
+        if (cached) {
+          const payload = await cached.json();
+          const playlists = (payload.playlists || []).map((pl) => ({
+            ...pl,
+            is_owner: Boolean(currentUserId && currentUserId === pl.owner_user_id),
+          }));
+          return helpers.jsonResponse({ ok: true, cached: true, playlists });
+        }
+      } catch {
+        // Fallback to D1
+      }
+    }
     const res = await env.USER_DB.prepare(
-      `SELECT p.*,
+      `SELECT ${PLAYLIST_META_COLS_P},
               COALESCE(u.settings_json, '{}') AS owner_settings_json,
               (SELECT ui.provider_username FROM user_identities ui WHERE ui.user_id = u.id AND ui.provider = 'discord' LIMIT 1) AS owner_dc_name
        FROM playlists p
@@ -693,16 +873,36 @@ async function handleListPlaylists(request, env, url, helpers) {
        ORDER BY p.updated_at DESC
        LIMIT 50`
     ).all();
+    const basePlaylists = (res.results || []).map((r) => serializePlaylistRow(r, null));
+    if (canUseEdgeCache) {
+      try {
+        await caches.default.put(
+          new Request(PUBLIC_PLAYLISTS_CACHE_KEY),
+          new Response(JSON.stringify({ playlists: basePlaylists }), {
+            status: 200,
+            headers: {
+              "content-type": "application/json; charset=utf-8",
+              "cache-control": `public, max-age=${PLAYLIST_EDGE_CACHE_TTL_SEC}`,
+            },
+          })
+        );
+      } catch {
+        // Ignore cache write errors
+      }
+    }
     return helpers.jsonResponse({
       ok: true,
-      playlists: (res.results || []).map((r) => serializePlaylistRow(r, currentUserId)),
+      playlists: basePlaylists.map((pl) => ({
+        ...pl,
+        is_owner: Boolean(currentUserId && currentUserId === pl.owner_user_id),
+      })),
     });
   }
 
   if (!currentUserId) return helpers.jsonResponse({ error: "unauthorized" }, 401);
 
   const res = await env.USER_DB.prepare(
-    `SELECT * FROM playlists WHERE owner_user_id = ? ORDER BY updated_at DESC LIMIT 100`
+    `SELECT ${PLAYLIST_META_COLS} FROM playlists WHERE owner_user_id = ? ORDER BY updated_at DESC LIMIT 100`
   )
     .bind(currentUserId)
     .all();
@@ -759,87 +959,55 @@ async function handleCreatePlaylist(request, env, url, helpers) {
     initialItems.push(parsedItem.value);
   }
 
-  const itemCount = initialItems.length;
-  const coverVideoId = itemCount > 0 ? initialItems[0].videoId : "";
-  let initialDuration = 0;
-  for (const it of initialItems) {
-    initialDuration += computeEffectiveItemWindow({
-      base_start_seconds: it.baseStart,
-      base_end_seconds: it.baseEnd,
-      custom_start_seconds: it.customStart,
-      custom_end_seconds: it.customEnd,
-    }).durationSeconds;
-  }
+  const createdItemRows = initialItems.map((it, idx) => ({
+    id: makePrefixedId("pli", helpers.randomToken),
+    playlist_id: playlistId,
+    video_id: it.videoId,
+    track_index: it.trackIndex,
+    song_id: it.songId,
+    base_start_seconds: it.baseStart,
+    base_end_seconds: it.baseEnd,
+    custom_start_seconds: it.customStart,
+    custom_end_seconds: it.customEnd,
+    title_snapshot: it.title,
+    artist_snapshot: it.artist,
+    channel_id_snapshot: it.channelId,
+    channel_name_snapshot: it.channelName,
+    singers_json: it.singersJson,
+    sort_order: idx,
+    created_at: now,
+    updated_at: now,
+  }));
 
-  const stmts = [
-    env.USER_DB.prepare(
-      `INSERT INTO playlists
-         (id, owner_user_id, title, description, visibility, cover_video_id, item_count, total_duration_seconds, voice_source, voice_config_json, created_at, updated_at)
-       VALUES (?, ?, ?, ?, ?, ?, ?, ?, 'none', '{}', ?, ?)`
-    ).bind(
+  const itemsJsonStr = JSON.stringify(createdItemRows.map(compactItemForStorage));
+  if (itemsJsonStr.length > MAX_ITEMS_JSON_BYTES) {
+    return helpers.jsonResponse({ error: "playlist_storage_limit_reached" }, 409);
+  }
+  const summary = computeSummaryFromItems(createdItemRows);
+
+  await env.USER_DB.prepare(
+    `INSERT INTO playlists
+       (id, owner_user_id, title, description, visibility, cover_video_id, item_count, total_duration_seconds, voice_source, voice_config_json, items_json, created_at, updated_at)
+     VALUES (?, ?, ?, ?, ?, ?, ?, ?, 'none', '{}', ?, ?, ?)`
+  )
+    .bind(
       playlistId,
       userId,
       title,
       description,
       visibility,
-      coverVideoId,
-      itemCount,
-      initialDuration,
+      summary.coverVideoId,
+      summary.itemCount,
+      summary.totalDuration,
+      itemsJsonStr,
       now,
       now
-    ),
-  ];
+    )
+    .run();
 
-  const createdItemRows = [];
-  initialItems.forEach((it, idx) => {
-    const itemId = makePrefixedId("pli", helpers.randomToken);
-    stmts.push(
-      env.USER_DB.prepare(
-        `INSERT INTO playlist_items
-           (id, playlist_id, video_id, track_index, song_id, base_start_seconds, base_end_seconds, custom_start_seconds, custom_end_seconds, title_snapshot, artist_snapshot, channel_id_snapshot, channel_name_snapshot, singers_json, sort_order, created_at, updated_at)
-         VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`
-      ).bind(
-        itemId,
-        playlistId,
-        it.videoId,
-        it.trackIndex,
-        it.songId,
-        it.baseStart,
-        it.baseEnd,
-        it.customStart,
-        it.customEnd,
-        it.title,
-        it.artist,
-        it.channelId,
-        it.channelName,
-        it.singersJson,
-        idx,
-        now,
-        now
-      )
-    );
-    createdItemRows.push({
-      id: itemId,
-      playlist_id: playlistId,
-      video_id: it.videoId,
-      track_index: it.trackIndex,
-      song_id: it.songId,
-      base_start_seconds: it.baseStart,
-      base_end_seconds: it.baseEnd,
-      custom_start_seconds: it.customStart,
-      custom_end_seconds: it.customEnd,
-      title_snapshot: it.title,
-      artist_snapshot: it.artist,
-      channel_id_snapshot: it.channelId,
-      channel_name_snapshot: it.channelName,
-      singers_json: it.singersJson,
-      sort_order: idx,
-      created_at: now,
-      updated_at: now,
-    });
-  });
-
-  await runD1BatchChunked(env.USER_DB, stmts);
+  if (visibility === "public") {
+    await purgePlaylistEdgeCache(playlistId);
+  }
 
   const playlistObj = serializePlaylistRow(
     {
@@ -848,9 +1016,9 @@ async function handleCreatePlaylist(request, env, url, helpers) {
       title,
       description,
       visibility,
-      cover_video_id: coverVideoId,
-      item_count: itemCount,
-      total_duration_seconds: initialDuration,
+      cover_video_id: summary.coverVideoId,
+      item_count: summary.itemCount,
+      total_duration_seconds: summary.totalDuration,
       voice_source: "none",
       voice_config_json: "{}",
       created_at: now,
@@ -875,6 +1043,30 @@ async function handleGetPlaylistDetail(request, env, playlistId, helpers) {
   if (!PLAYLIST_ID_RE.test(playlistId)) return helpers.jsonResponse({ error: "invalid_playlist_id" }, 400);
 
   const currentUserId = await helpers.getSessionUserId(request, env);
+  const canUseEdgeCache = typeof caches !== "undefined" && Boolean(caches?.default);
+  const detailCacheKey = `${PLAYLIST_DETAIL_CACHE_PREFIX}${playlistId}`;
+
+  if (canUseEdgeCache) {
+    try {
+      const cached = await caches.default.match(new Request(detailCacheKey));
+      if (cached) {
+        const data = await cached.json();
+        const isOwner = Boolean(currentUserId && data?.playlist && currentUserId === data.playlist.owner_user_id);
+        // Only serve cached payload to non-owners (owners always see fresh state after edits)
+        if (!isOwner && data?.playlist && data.playlist.visibility !== "private") {
+          return helpers.jsonResponse({
+            ok: true,
+            cached: true,
+            playlist: { ...data.playlist, is_owner: false },
+            items: data.items || [],
+          });
+        }
+      }
+    } catch {
+      // Fallback to D1
+    }
+  }
+
   const plRow = await env.USER_DB.prepare(
     `SELECT p.*,
             COALESCE(u.settings_json, '{}') AS owner_settings_json,
@@ -893,18 +1085,37 @@ async function handleGetPlaylistDetail(request, env, playlistId, helpers) {
     return helpers.jsonResponse({ error: "playlist_private" }, 403);
   }
 
-  const itemsRes = await env.USER_DB.prepare(
-    `SELECT * FROM playlist_items
-     WHERE playlist_id = ?
-     ORDER BY sort_order ASC, created_at ASC`
-  )
-    .bind(playlistId)
-    .all();
+  const itemRows = await loadPlaylistItemRows(env, plRow);
+  const serializedPlaylist = serializePlaylistRow(plRow, currentUserId, plRow.owner_name);
+  const serializedItems = itemRows.map(serializePlaylistItemRow);
+
+  if (canUseEdgeCache && plRow.visibility !== "private") {
+    try {
+      await caches.default.put(
+        new Request(detailCacheKey),
+        new Response(
+          JSON.stringify({
+            playlist: { ...serializedPlaylist, is_owner: false },
+            items: serializedItems,
+          }),
+          {
+            status: 200,
+            headers: {
+              "content-type": "application/json; charset=utf-8",
+              "cache-control": `public, max-age=${PLAYLIST_EDGE_CACHE_TTL_SEC}`,
+            },
+          }
+        )
+      );
+    } catch {
+      // Ignore cache write errors
+    }
+  }
 
   return helpers.jsonResponse({
     ok: true,
-    playlist: serializePlaylistRow(plRow, currentUserId, plRow.owner_name),
-    items: (itemsRes.results || []).map(serializePlaylistItemRow),
+    playlist: serializedPlaylist,
+    items: serializedItems,
   });
 }
 
@@ -960,6 +1171,8 @@ async function handlePatchPlaylist(request, env, url, playlistId, helpers) {
     .bind(nextTitle, nextDesc, nextVis, nextVoiceSource, nextVoiceConfigJson, now, playlistId)
     .run();
 
+  await purgePlaylistEdgeCache(playlistId);
+
   return helpers.jsonResponse({
     ok: true,
     playlist: serializePlaylistRow(
@@ -1003,12 +1216,7 @@ async function handleClonePlaylist(request, env, url, sourcePlaylistId, helpers)
     return helpers.jsonResponse({ error: "playlist_limit_reached", max: MAX_PLAYLISTS_PER_USER }, 409);
   }
 
-  const srcItemsRes = await env.USER_DB.prepare(
-    `SELECT * FROM playlist_items WHERE playlist_id = ? ORDER BY sort_order ASC, created_at ASC LIMIT ${MAX_ITEMS_PER_PLAYLIST}`
-  )
-    .bind(sourcePlaylistId)
-    .all();
-  const srcItems = srcItemsRes.results || [];
+  const srcItems = (await loadPlaylistItemRows(env, srcPl)).slice(0, MAX_ITEMS_PER_PLAYLIST);
 
   const body = (await helpers.parseJsonBody(request)) || {};
   const newTitle = cleanLine(body.title || `${srcPl.title}（副本）`, 80) || "未命名歌單";
@@ -1016,70 +1224,55 @@ async function handleClonePlaylist(request, env, url, sourcePlaylistId, helpers)
   const now = Math.floor(Date.now() / 1000);
   const newPlaylistId = makePrefixedId("pl", helpers.randomToken);
 
-  let totalDuration = 0;
-  for (const r of srcItems) {
-    totalDuration += computeEffectiveItemWindow(r).durationSeconds;
-  }
-  const coverVideoId = srcItems.length > 0 ? String(srcItems[0].video_id || "") : "";
+  const clonedItems = srcItems.map((it, idx) => ({
+    id: makePrefixedId("pli", helpers.randomToken),
+    playlist_id: newPlaylistId,
+    video_id: it.video_id,
+    track_index: Number(it.track_index || 1),
+    song_id: it.song_id || "",
+    base_start_seconds: Number(it.base_start_seconds || 0),
+    base_end_seconds: it.base_end_seconds !== undefined ? it.base_end_seconds : null,
+    custom_start_seconds: it.custom_start_seconds !== undefined ? it.custom_start_seconds : null,
+    custom_end_seconds: it.custom_end_seconds !== undefined ? it.custom_end_seconds : null,
+    title_snapshot: it.title_snapshot || "",
+    artist_snapshot: it.artist_snapshot || "",
+    channel_id_snapshot: it.channel_id_snapshot || "",
+    channel_name_snapshot: it.channel_name_snapshot || "",
+    singers_json: typeof it.singers_json === "string" ? it.singers_json : JSON.stringify(it.singers || []),
+    sort_order: idx,
+    created_at: now,
+    updated_at: now,
+  }));
 
-  const stmts = [
-    env.USER_DB.prepare(
-      `INSERT INTO playlists
-         (id, owner_user_id, title, description, visibility, cover_video_id, item_count, total_duration_seconds, voice_source, voice_config_json, created_at, updated_at)
-       VALUES (?, ?, ?, ?, ?, ?, ?, ?, 'none', '{}', ?, ?)`
-    ).bind(
+  const clonedJsonStr = JSON.stringify(clonedItems.map(compactItemForStorage));
+  if (clonedJsonStr.length > MAX_ITEMS_JSON_BYTES) {
+    return helpers.jsonResponse({ error: "playlist_storage_limit_reached" }, 409);
+  }
+  const summary = computeSummaryFromItems(clonedItems);
+
+  await env.USER_DB.prepare(
+    `INSERT INTO playlists
+       (id, owner_user_id, title, description, visibility, cover_video_id, item_count, total_duration_seconds, voice_source, voice_config_json, items_json, created_at, updated_at)
+     VALUES (?, ?, ?, ?, ?, ?, ?, ?, 'none', '{}', ?, ?, ?)`
+  )
+    .bind(
       newPlaylistId,
       userId,
       newTitle,
       srcPl.description || "",
       newVisibility,
-      coverVideoId,
-      srcItems.length,
-      totalDuration,
+      summary.coverVideoId,
+      summary.itemCount,
+      summary.totalDuration,
+      clonedJsonStr,
       now,
       now
-    ),
-  ];
+    )
+    .run();
 
-  const clonedItems = [];
-  srcItems.forEach((it, idx) => {
-    const newItemId = makePrefixedId("pli", helpers.randomToken);
-    stmts.push(
-      env.USER_DB.prepare(
-        `INSERT INTO playlist_items
-           (id, playlist_id, video_id, track_index, song_id, base_start_seconds, base_end_seconds, custom_start_seconds, custom_end_seconds, title_snapshot, artist_snapshot, channel_id_snapshot, channel_name_snapshot, singers_json, sort_order, created_at, updated_at)
-         VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`
-      ).bind(
-        newItemId,
-        newPlaylistId,
-        it.video_id,
-        Number(it.track_index || 1),
-        it.song_id || "",
-        Number(it.base_start_seconds || 0),
-        it.base_end_seconds !== undefined ? it.base_end_seconds : null,
-        it.custom_start_seconds !== undefined ? it.custom_start_seconds : null,
-        it.custom_end_seconds !== undefined ? it.custom_end_seconds : null,
-        it.title_snapshot || "",
-        it.artist_snapshot || "",
-        it.channel_id_snapshot || "",
-        it.channel_name_snapshot || "",
-        it.singers_json || "[]",
-        idx,
-        now,
-        now
-      )
-    );
-    clonedItems.push({
-      ...it,
-      id: newItemId,
-      playlist_id: newPlaylistId,
-      sort_order: idx,
-      created_at: now,
-      updated_at: now,
-    });
-  });
-
-  await runD1BatchChunked(env.USER_DB, stmts);
+  if (newVisibility === "public") {
+    await purgePlaylistEdgeCache(newPlaylistId);
+  }
 
   return helpers.jsonResponse(
     {
@@ -1091,9 +1284,9 @@ async function handleClonePlaylist(request, env, url, sourcePlaylistId, helpers)
           title: newTitle,
           description: srcPl.description || "",
           visibility: newVisibility,
-          cover_video_id: coverVideoId,
-          item_count: srcItems.length,
-          total_duration_seconds: totalDuration,
+          cover_video_id: summary.coverVideoId,
+          item_count: summary.itemCount,
+          total_duration_seconds: summary.totalDuration,
           voice_source: "none",
           voice_config_json: "{}",
           created_at: now,
@@ -1125,6 +1318,7 @@ async function handleDeletePlaylist(request, env, url, playlistId, helpers) {
     env.USER_DB.prepare("DELETE FROM playlist_items WHERE playlist_id = ?").bind(playlistId),
     env.USER_DB.prepare("DELETE FROM playlists WHERE id = ?").bind(playlistId),
   ]);
+  await purgePlaylistEdgeCache(playlistId);
 
   return helpers.jsonResponse({ ok: true, deleted: playlistId });
 }
@@ -1145,26 +1339,20 @@ async function handleAddPlaylistItem(request, env, url, playlistId, helpers) {
     return helpers.jsonResponse({ error: "playlist_item_limit_reached", max: MAX_ITEMS_PER_PLAYLIST }, 409);
   }
 
+  const existingRows = await loadPlaylistItemRows(env, plRow);
   const body = await helpers.parseJsonBody(request);
   if (body && Array.isArray(body.items)) {
     if (body.items.length === 0) {
       return helpers.jsonResponse({ error: "items_required" }, 400);
     }
-    const existingRes = await env.USER_DB.prepare(
-      "SELECT video_id, base_start_seconds, sort_order FROM playlist_items WHERE playlist_id = ? ORDER BY sort_order ASC"
-    )
-      .bind(playlistId)
-      .all();
-    const existingRows = existingRes.results || [];
     const existingKeys = new Set(existingRows.map((r) => `${r.video_id}:${Number(r.base_start_seconds || 0)}`));
     const remainingSlots = Math.max(0, MAX_ITEMS_PER_PLAYLIST - existingRows.length);
     if (remainingSlots === 0) {
       return helpers.jsonResponse({ error: "playlist_item_limit_reached", max: MAX_ITEMS_PER_PLAYLIST }, 409);
     }
 
-    let nextOrder = existingRows.length > 0 ? Math.max(...existingRows.map((r) => Number(r.sort_order || 0))) + 1 : 0;
     const now = Math.floor(Date.now() / 1000);
-    const toInsert = [];
+    const createdRows = [];
     let skippedCount = 0;
     let truncatedCount = 0;
 
@@ -1177,66 +1365,36 @@ async function handleAddPlaylistItem(request, env, url, playlistId, helpers) {
         skippedCount += 1;
         continue;
       }
-      if (toInsert.length >= remainingSlots) {
+      if (createdRows.length >= remainingSlots) {
         truncatedCount += 1;
         continue;
       }
       existingKeys.add(key);
-      toInsert.push(it);
-    }
-
-    const createdRows = [];
-    if (toInsert.length > 0) {
-      const stmts = toInsert.map((it) => {
-        const itemId = makePrefixedId("pli", helpers.randomToken);
-        const sortOrder = nextOrder++;
-        createdRows.push({
-          id: itemId,
-          playlist_id: playlistId,
-          video_id: it.videoId,
-          track_index: it.trackIndex,
-          song_id: it.songId,
-          base_start_seconds: it.baseStart,
-          base_end_seconds: it.baseEnd,
-          custom_start_seconds: it.customStart,
-          custom_end_seconds: it.customEnd,
-          title_snapshot: it.title,
-          artist_snapshot: it.artist,
-          channel_id_snapshot: it.channelId,
-          channel_name_snapshot: it.channelName,
-          singers_json: it.singersJson,
-          sort_order: sortOrder,
-          created_at: now,
-          updated_at: now,
-        });
-        return env.USER_DB.prepare(
-          `INSERT INTO playlist_items
-             (id, playlist_id, video_id, track_index, song_id, base_start_seconds, base_end_seconds, custom_start_seconds, custom_end_seconds, title_snapshot, artist_snapshot, channel_id_snapshot, channel_name_snapshot, singers_json, sort_order, created_at, updated_at)
-           VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`
-        ).bind(
-          itemId,
-          playlistId,
-          it.videoId,
-          it.trackIndex,
-          it.songId,
-          it.baseStart,
-          it.baseEnd,
-          it.customStart,
-          it.customEnd,
-          it.title,
-          it.artist,
-          it.channelId,
-          it.channelName,
-          it.singersJson,
-          sortOrder,
-          now,
-          now
-        );
+      createdRows.push({
+        id: makePrefixedId("pli", helpers.randomToken),
+        playlist_id: playlistId,
+        video_id: it.videoId,
+        track_index: it.trackIndex,
+        song_id: it.songId,
+        base_start_seconds: it.baseStart,
+        base_end_seconds: it.baseEnd,
+        custom_start_seconds: it.customStart,
+        custom_end_seconds: it.customEnd,
+        title_snapshot: it.title,
+        artist_snapshot: it.artist,
+        channel_id_snapshot: it.channelId,
+        channel_name_snapshot: it.channelName,
+        singers_json: it.singersJson,
+        sort_order: existingRows.length + createdRows.length,
+        created_at: now,
+        updated_at: now,
       });
-      await runD1BatchChunked(env.USER_DB, stmts);
     }
 
-    const summary = await recalculatePlaylistSummary(env, playlistId, now);
+    const nextItems = [...existingRows, ...createdRows];
+    const saved = await savePlaylistItemsSingleRow(env, playlistId, nextItems, now);
+    if (saved.error) return helpers.jsonResponse({ error: saved.error }, 409);
+
     return helpers.jsonResponse(
       {
         ok: true,
@@ -1244,7 +1402,7 @@ async function handleAddPlaylistItem(request, env, url, playlistId, helpers) {
         skipped_count: skippedCount,
         truncated_count: truncatedCount,
         items: createdRows.map(serializePlaylistItemRow),
-        playlist_summary: summary,
+        playlist_summary: saved.summary,
       },
       201
     );
@@ -1254,46 +1412,9 @@ async function handleAddPlaylistItem(request, env, url, playlistId, helpers) {
   if (parsed.error) return helpers.jsonResponse({ error: parsed.error }, 400);
   const it = parsed.value;
 
-  const maxOrderRow = await env.USER_DB.prepare(
-    "SELECT COALESCE(MAX(sort_order), -1) AS max_order FROM playlist_items WHERE playlist_id = ?"
-  )
-    .bind(playlistId)
-    .first();
-  const nextOrder = Number(maxOrderRow?.max_order ?? -1) + 1;
-
   const now = Math.floor(Date.now() / 1000);
-  const itemId = makePrefixedId("pli", helpers.randomToken);
-
-  await env.USER_DB.prepare(
-    `INSERT INTO playlist_items
-       (id, playlist_id, video_id, track_index, song_id, base_start_seconds, base_end_seconds, custom_start_seconds, custom_end_seconds, title_snapshot, artist_snapshot, channel_id_snapshot, channel_name_snapshot, singers_json, sort_order, created_at, updated_at)
-     VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`
-  )
-    .bind(
-      itemId,
-      playlistId,
-      it.videoId,
-      it.trackIndex,
-      it.songId,
-      it.baseStart,
-      it.baseEnd,
-      it.customStart,
-      it.customEnd,
-      it.title,
-      it.artist,
-      it.channelId,
-      it.channelName,
-      it.singersJson,
-      nextOrder,
-      now,
-      now
-    )
-    .run();
-
-  const summary = await recalculatePlaylistSummary(env, playlistId, now);
-
   const newRow = {
-    id: itemId,
+    id: makePrefixedId("pli", helpers.randomToken),
     playlist_id: playlistId,
     video_id: it.videoId,
     track_index: it.trackIndex,
@@ -1307,16 +1428,19 @@ async function handleAddPlaylistItem(request, env, url, playlistId, helpers) {
     channel_id_snapshot: it.channelId,
     channel_name_snapshot: it.channelName,
     singers_json: it.singersJson,
-    sort_order: nextOrder,
+    sort_order: existingRows.length,
     created_at: now,
     updated_at: now,
   };
+
+  const saved = await savePlaylistItemsSingleRow(env, playlistId, [...existingRows, newRow], now);
+  if (saved.error) return helpers.jsonResponse({ error: saved.error }, 409);
 
   return helpers.jsonResponse(
     {
       ok: true,
       item: serializePlaylistItemRow(newRow),
-      playlist_summary: summary,
+      playlist_summary: saved.summary,
     },
     201
   );
@@ -1332,15 +1456,16 @@ async function handlePatchPlaylistItem(request, env, url, playlistId, itemId, he
   const userId = await helpers.getSessionUserId(request, env);
   if (!userId) return helpers.jsonResponse({ error: "unauthorized" }, 401);
 
-  const [plRow, itemRow] = await Promise.all([
-    env.USER_DB.prepare("SELECT id, owner_user_id FROM playlists WHERE id = ?").bind(playlistId).first(),
-    env.USER_DB.prepare("SELECT * FROM playlist_items WHERE id = ? AND playlist_id = ?")
-      .bind(itemId, playlistId)
-      .first(),
-  ]);
-
-  if (!plRow || !itemRow) return helpers.jsonResponse({ error: "not_found" }, 404);
+  const plRow = await env.USER_DB.prepare("SELECT id, owner_user_id, items_json FROM playlists WHERE id = ?")
+    .bind(playlistId)
+    .first();
+  if (!plRow) return helpers.jsonResponse({ error: "not_found" }, 404);
   if (plRow.owner_user_id !== userId) return helpers.jsonResponse({ error: "forbidden" }, 403);
+
+  const allItems = await loadPlaylistItemRows(env, plRow);
+  const itemIdx = allItems.findIndex((r) => r.id === itemId);
+  if (itemIdx < 0) return helpers.jsonResponse({ error: "not_found" }, 404);
+  const itemRow = allItems[itemIdx];
 
   const body = await helpers.parseJsonBody(request);
   if (!body || typeof body !== "object") return helpers.jsonResponse({ error: "invalid_json" }, 400);
@@ -1387,13 +1512,7 @@ async function handlePatchPlaylistItem(request, env, url, playlistId, itemId, he
   }
 
   const now = Math.floor(Date.now() / 1000);
-  const stmts = [
-    env.USER_DB.prepare(
-      `UPDATE playlist_items
-       SET custom_start_seconds = ?, custom_end_seconds = ?, updated_at = ?
-       WHERE id = ? AND playlist_id = ?`
-    ).bind(nextCustomStart, nextCustomEnd, now, itemId, playlistId),
-  ];
+  const extraStmts = [];
 
   // Crowdsourced Timestamp Calibration Signal (Component 1 seam)
   const cal = evaluateTimestampCalibration({
@@ -1406,7 +1525,7 @@ async function handlePatchPlaylistItem(request, env, url, playlistId, itemId, he
   let calibrationRecorded = false;
   if (cal.action === "record") {
     calibrationRecorded = true;
-    stmts.push(
+    extraStmts.push(
       env.USER_DB.prepare(
         `INSERT INTO timestamp_feedbacks
            (video_id, base_start_seconds, user_id, track_index, song_id, base_end_seconds, suggested_start_seconds, suggested_end_seconds, start_delta_seconds, end_delta_seconds, updated_at)
@@ -1435,15 +1554,12 @@ async function handlePatchPlaylistItem(request, env, url, playlistId, itemId, he
       )
     );
   } else if (cal.action === "clear" || (cal.action === "skip" && cal.reason === "outside_calibration_threshold")) {
-    stmts.push(
+    extraStmts.push(
       env.USER_DB.prepare(
         "DELETE FROM timestamp_feedbacks WHERE video_id = ? AND base_start_seconds = ? AND user_id = ?"
       ).bind(itemRow.video_id, baseStart, userId)
     );
   }
-
-  await env.USER_DB.batch(stmts);
-  const summary = await recalculatePlaylistSummary(env, playlistId, now);
 
   const updatedRow = {
     ...itemRow,
@@ -1451,13 +1567,18 @@ async function handlePatchPlaylistItem(request, env, url, playlistId, itemId, he
     custom_end_seconds: nextCustomEnd,
     updated_at: now,
   };
+  const nextItems = allItems.slice();
+  nextItems[itemIdx] = updatedRow;
+
+  const saved = await savePlaylistItemsSingleRow(env, playlistId, nextItems, now, extraStmts);
+  if (saved.error) return helpers.jsonResponse({ error: saved.error }, 409);
 
   return helpers.jsonResponse({
     ok: true,
     item: serializePlaylistItemRow(updatedRow),
     calibration_recorded: calibrationRecorded,
     calibration_status: cal.action,
-    playlist_summary: summary,
+    playlist_summary: saved.summary,
   });
 }
 
@@ -1469,7 +1590,7 @@ async function handleReorderPlaylistItems(request, env, url, playlistId, helpers
   const userId = await helpers.getSessionUserId(request, env);
   if (!userId) return helpers.jsonResponse({ error: "unauthorized" }, 401);
 
-  const plRow = await env.USER_DB.prepare("SELECT id, owner_user_id FROM playlists WHERE id = ?")
+  const plRow = await env.USER_DB.prepare("SELECT id, owner_user_id, items_json FROM playlists WHERE id = ?")
     .bind(playlistId)
     .first();
   if (!plRow) return helpers.jsonResponse({ error: "playlist_not_found" }, 404);
@@ -1481,46 +1602,30 @@ async function handleReorderPlaylistItems(request, env, url, playlistId, helpers
     : [];
   if (orderedIds.length === 0) return helpers.jsonResponse({ error: "invalid_item_ids" }, 400);
 
-  const existingRes = await env.USER_DB.prepare(
-    "SELECT id, sort_order FROM playlist_items WHERE playlist_id = ? ORDER BY sort_order ASC, created_at ASC"
-  )
-    .bind(playlistId)
-    .all();
-  const existingRows = existingRes.results || [];
-  const existingIds = existingRows.map((r) => r.id);
-  const existingOrderById = new Map(existingRows.map((r) => [r.id, Number(r.sort_order)]));
-  const existingSet = new Set(existingIds);
+  const existingRows = await loadPlaylistItemRows(env, plRow);
+  const byId = new Map(existingRows.map((r) => [r.id, r]));
 
-  const finalOrder = [];
+  const reordered = [];
   const seen = new Set();
   for (const id of orderedIds) {
-    if (existingSet.has(id) && !seen.has(id)) {
+    if (byId.has(id) && !seen.has(id)) {
       seen.add(id);
-      finalOrder.push(id);
+      reordered.push(byId.get(id));
     }
   }
-  for (const id of existingIds) {
-    if (!seen.has(id)) finalOrder.push(id);
+  for (const row of existingRows) {
+    if (!seen.has(row.id)) reordered.push(row);
   }
 
   const now = Math.floor(Date.now() / 1000);
-  const stmts = [];
-  finalOrder.forEach((id, idx) => {
-    if (existingOrderById.get(id) !== idx) {
-      stmts.push(
-        env.USER_DB.prepare(
-          "UPDATE playlist_items SET sort_order = ?, updated_at = ? WHERE id = ? AND playlist_id = ?"
-        ).bind(idx, now, id, playlistId)
-      );
-    }
+  const saved = await savePlaylistItemsSingleRow(env, playlistId, reordered, now);
+  if (saved.error) return helpers.jsonResponse({ error: saved.error }, 409);
+
+  return helpers.jsonResponse({
+    ok: true,
+    item_ids: reordered.map((r) => r.id),
+    playlist_summary: saved.summary,
   });
-
-  if (stmts.length > 0) {
-    await runD1BatchChunked(env.USER_DB, stmts);
-  }
-  const summary = await recalculatePlaylistSummary(env, playlistId, now);
-
-  return helpers.jsonResponse({ ok: true, item_ids: finalOrder, playlist_summary: summary });
 }
 
 async function handleDeletePlaylistItem(request, env, url, playlistId, itemId, helpers) {
@@ -1533,19 +1638,19 @@ async function handleDeletePlaylistItem(request, env, url, playlistId, itemId, h
   const userId = await helpers.getSessionUserId(request, env);
   if (!userId) return helpers.jsonResponse({ error: "unauthorized" }, 401);
 
-  const plRow = await env.USER_DB.prepare("SELECT id, owner_user_id FROM playlists WHERE id = ?")
+  const plRow = await env.USER_DB.prepare("SELECT id, owner_user_id, items_json FROM playlists WHERE id = ?")
     .bind(playlistId)
     .first();
   if (!plRow) return helpers.jsonResponse({ error: "playlist_not_found" }, 404);
   if (plRow.owner_user_id !== userId) return helpers.jsonResponse({ error: "forbidden" }, 403);
 
-  await env.USER_DB.prepare("DELETE FROM playlist_items WHERE id = ? AND playlist_id = ?")
-    .bind(itemId, playlistId)
-    .run();
-
+  const existingRows = await loadPlaylistItemRows(env, plRow);
+  const nextItems = existingRows.filter((r) => r.id !== itemId);
   const now = Math.floor(Date.now() / 1000);
-  const summary = await recalculatePlaylistSummary(env, playlistId, now);
-  return helpers.jsonResponse({ ok: true, deleted: itemId, playlist_summary: summary });
+  const saved = await savePlaylistItemsSingleRow(env, playlistId, nextItems, now);
+  if (saved.error) return helpers.jsonResponse({ error: saved.error }, 409);
+
+  return helpers.jsonResponse({ ok: true, deleted: itemId, playlist_summary: saved.summary });
 }
 
 /* ---------------- Internal Sync / Bot Endpoints ---------------- */
@@ -1680,16 +1785,7 @@ export async function fetchPublicPlaylistOgMeta(playlistId, url, env) {
       .first();
     if (!plRow) return null;
 
-    const itemsRes = await env.USER_DB.prepare(
-      `SELECT title_snapshot, channel_name_snapshot, video_id
-       FROM playlist_items
-       WHERE playlist_id = ?
-       ORDER BY sort_order ASC, created_at ASC
-       LIMIT 6`
-    )
-      .bind(playlistId)
-      .all();
-    const items = itemsRes.results || [];
+    const items = (await loadPlaylistItemRows(env, plRow)).slice(0, 6);
     const coverVid = plRow.cover_video_id || (items[0] && items[0].video_id) || "";
     const ogImage = VIDEO_ID_RE.test(coverVid)
       ? `https://i.ytimg.com/vi/${coverVid}/hqdefault.jpg`

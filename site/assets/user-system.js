@@ -736,7 +736,7 @@
       session.playingSince = nowMs;
     }
     const delta = Math.min(1800, Math.round(session.pendingSec));
-    if (delta < 3) return;
+    if (delta < 10) return;
 
     const meta = videoMetaCache.get(session.videoId) || {};
     if (!CHANNEL_ID_RE.test(meta.channel_id || "")) return;
