@@ -32,6 +32,52 @@ def norm(s: str) -> str:
     return " ".join(unicodedata.normalize("NFKC", str(s or "")).lower().split())
 
 
+def build_member_alias_lookup(repo: Path) -> dict[str, str]:
+    """Map normalized member names / aliases -> YouTube channel_id."""
+    lookup: dict[str, str] = {}
+
+    def register(name: str | None, cid: str | None) -> None:
+        key = norm(name or "")
+        if key and cid and key not in lookup:
+            lookup[key] = cid
+
+    # 1. Music members index (canonical_name, display_name, aliases)
+    music_members_path = repo / "site/music/v1/index/members.json"
+    if music_members_path.exists():
+        try:
+            payload = json.loads(music_members_path.read_text(encoding="utf-8"))
+            for m in payload.get("members") or []:
+                cid = str(m.get("channel_id") or "").strip()
+                if not cid:
+                    continue
+                register(m.get("canonical_name"), cid)
+                register(m.get("display_name"), cid)
+                for a in m.get("aliases") or []:
+                    register(a, cid)
+        except Exception:
+            pass
+
+    # 2. Site-wide member aliases index
+    aliases_path = repo / "site/data/search/member-aliases.v1.json"
+    if aliases_path.exists():
+        try:
+            payload = json.loads(aliases_path.read_text(encoding="utf-8"))
+            for m in payload.get("members") or []:
+                cid = str(m.get("channel_id") or "").strip()
+                if not cid:
+                    continue
+                register(m.get("canonical_name"), cid)
+                for a in m.get("aliases") or []:
+                    if isinstance(a, dict) and a.get("enabled", True) is not False:
+                        register(a.get("value"), cid)
+                    elif isinstance(a, str):
+                        register(a, cid)
+        except Exception:
+            pass
+
+    return lookup
+
+
 def build_shards(repo: Path = ROOT) -> dict:
     streams_dir = repo / "site/music/v1/streams"
     out_dir = repo / "site/ai/v1/music"
@@ -45,10 +91,13 @@ def build_shards(repo: Path = ROOT) -> dict:
         for old in d.glob("*.json"):
             old.unlink()
 
+    alias_to_cid = build_member_alias_lookup(repo)
     member_tracks: dict[str, list[list]] = defaultdict(list)
+    member_seen: dict[str, set[tuple[str, int]]] = defaultdict(set)
     song_map: dict[str, dict] = {}
     stream_count = 0
     track_count = 0
+    guest_indexed_count = 0
 
     for p in sorted(streams_dir.glob("*.json")):
         try:
@@ -71,9 +120,28 @@ def build_shards(repo: Path = ROOT) -> dict:
                 continue
             start_int = max(0, int(start_sec))
             track_count += 1
-            if channel_id:
+
+            # Resolve target member channel_ids from track.singers (including guest collabs);
+            # fall back to stream host channel_id when singers are absent or unresolved.
+            target_cids: list[str] = []
+            seen_target: set[str] = set()
+            for raw_singer in tr.get("singers") or []:
+                s_cid = alias_to_cid.get(norm(raw_singer))
+                if s_cid and s_cid not in seen_target:
+                    seen_target.add(s_cid)
+                    target_cids.append(s_cid)
+            if not target_cids and channel_id:
+                target_cids.append(channel_id)
+
+            dedup_key = (video_id, start_int)
+            for cid in target_cids:
+                if dedup_key in member_seen[cid]:
+                    continue
+                member_seen[cid].add(dedup_key)
+                if cid != channel_id:
+                    guest_indexed_count += 1
                 # [video_id, start_seconds, title, artist, published_day]
-                member_tracks[channel_id].append([video_id, start_int, title, artist, pub])
+                member_tracks[cid].append([video_id, start_int, title, artist, pub])
 
             key = norm(title)
             if not key:
@@ -120,6 +188,7 @@ def build_shards(repo: Path = ROOT) -> dict:
         "status": "OK",
         "streams": stream_count,
         "tracks": track_count,
+        "guest_indexed_tracks": guest_indexed_count,
         "member_shards": len(member_tracks),
         "max_member_shard_bytes": max_member_bytes,
         "unique_songs": len(song_map),
