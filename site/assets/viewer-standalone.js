@@ -5376,9 +5376,11 @@ if(mixerController && window.createHoloViewerControls && window.crypto?.randomUU
     }
     // Compute optional per-stream start offset when archive/collab start timestamps exist
     const refStartMs=Number(Date.parse(streamCatalogRow(streams[idx])?.actual_start||''));
+    let seekedCount=0;
     for(const ti of targetIndices){
      const p=players[ti];
-     if(!p||typeof p.seekTo!=='function')continue;
+     const vid=streams[ti]?.videoId;
+     if(!p||!vid)continue;
      let tSec=sec;
      if(ti!==idx&&Number.isFinite(refStartMs)){
       const sStartMs=Number(Date.parse(streamCatalogRow(streams[ti])?.actual_start||''));
@@ -5387,14 +5389,27 @@ if(mixerController && window.createHoloViewerControls && window.crypto?.randomUU
       }
      }
      try{
-      p.seekTo(tSec,true);
-      if(shouldPlay&&typeof p.playVideo==='function')p.playVideo();
+      const pst=readViewerPlayerState(p);
+      if(pst===1||pst===2||pst===3){
+       if(typeof p.seekTo==='function')p.seekTo(tSec,true);
+       if(shouldPlay&&pst!==1&&typeof p.playVideo==='function')p.playVideo();
+      }else if(shouldPlay&&typeof p.loadVideoById==='function'){
+       p.loadVideoById({videoId:vid,startSeconds:tSec});
+      }else if(!shouldPlay&&typeof p.cueVideoById==='function'){
+       p.cueVideoById({videoId:vid,startSeconds:tSec});
+      }else if(typeof p.seekTo==='function'){
+       p.seekTo(tSec,true);
+       if(shouldPlay&&typeof p.playVideo==='function')p.playVideo();
+      }
+      seekedCount+=1;
      }catch{}
     }
+    if(seekedCount===0)throw new Error('no_ready_players_to_seek');
     if(typeof pttVodHasPlayed!=='undefined')pttVodHasPlayed=true;
     if(typeof syncVodPttTimeline==='function'){
      try{syncVodPttTimeline({forceFollow:true});}catch{}
-     setTimeout(()=>{try{syncVodPttTimeline({forceFollow:true});}catch{}},700);
+     setTimeout(()=>{try{syncVodPttTimeline({forceFollow:true});}catch{}},800);
+     setTimeout(()=>{try{syncVodPttTimeline({forceFollow:true});}catch{}},1800);
     }
    }else if(action==='set_sidebar'){
     const p=String(cmd.panel||'').toLowerCase();

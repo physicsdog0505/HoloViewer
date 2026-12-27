@@ -716,7 +716,7 @@
      const presentVids=new Set(parsed.videoIds||[]);
      if(presentVids.size>=1){
       standbyVideoIds.clear();
-      for(const vid of allVideoIds()){
+      for(const vid of allAvailableVideoIds()){
        if(!presentVids.has(vid))standbyVideoIds.add(vid);
       }
      }
