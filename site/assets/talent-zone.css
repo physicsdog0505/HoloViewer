@@ -1190,7 +1190,7 @@ html[data-theme="dark"] .tz-art-switcher {
   }
   .tz-recent-grid,
   .tz-live-grid,
-  .tz-mobile-swipe-grid {
+  .tz-grid.tz-mobile-swipe-grid {
     display: flex;
     flex-wrap: nowrap;
     gap: 12px;
@@ -1205,18 +1205,18 @@ html[data-theme="dark"] .tz-art-switcher {
   }
   .tz-recent-grid::-webkit-scrollbar,
   .tz-live-grid::-webkit-scrollbar,
-  .tz-mobile-swipe-grid::-webkit-scrollbar {
+  .tz-grid.tz-mobile-swipe-grid::-webkit-scrollbar {
     display: none;
   }
   .tz-recent-grid > *,
   .tz-live-grid > *,
-  .tz-mobile-swipe-grid > * {
+  .tz-grid.tz-mobile-swipe-grid > * {
     flex: 0 0 82%;
     max-width: 320px;
     scroll-snap-align: start;
   }
   .tz-live-grid > :only-child,
-  .tz-mobile-swipe-grid > :only-child {
+  .tz-grid.tz-mobile-swipe-grid > :only-child {
     flex: 0 0 100%;
     max-width: none;
   }
