@@ -1570,10 +1570,19 @@
     thumbBtn.onclick = () => openPlayerRoute(stream.video_id, firstStart, true, { fromBrowse: true });
 
     const img = document.createElement("img");
-    img.src = `https://i.ytimg.com/vi/${stream.video_id}/mqdefault.jpg`;
+    img.src = `https://i.ytimg.com/vi/${stream.video_id}/hq720.jpg`;
     img.alt = stream.title;
     img.loading = "lazy";
     img.decoding = "async";
+    const fallbackThumb = () => {
+      if (img.dataset.thumbFallback === "1") return;
+      img.dataset.thumbFallback = "1";
+      img.src = `https://i.ytimg.com/vi/${stream.video_id}/mqdefault.jpg`;
+    };
+    img.addEventListener("error", fallbackThumb);
+    img.addEventListener("load", () => {
+      if (img.naturalWidth > 0 && img.naturalWidth <= 120) fallbackThumb();
+    });
     thumbBtn.appendChild(img);
 
     if (stream.duration_seconds) {

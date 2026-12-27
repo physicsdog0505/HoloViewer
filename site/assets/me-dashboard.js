@@ -2537,12 +2537,116 @@
     if (watchBtn) watchBtn.textContent = n > 1 ? "開始多視角觀看" : "觀看選取影片";
   }
 
+  function renderSavedMusicPlaylistsSection(state) {
+    const section = $("meSavedPlaylistsSection");
+    const grid = $("meSavedPlaylistsGrid");
+    if (!section || !grid) return;
+    if (!state.authenticated) {
+      section.hidden = true;
+      return;
+    }
+    section.hidden = false;
+
+    const renderList = (playlists) => {
+      grid.replaceChildren();
+      if (!Array.isArray(playlists) || playlists.length === 0) {
+        const emptyWrap = el("div", "me-empty");
+        emptyWrap.appendChild(el("div", "me-empty-text", "尚未建立任何自訂歌單，去 HoloDocchi Music 收藏喜歡的歌曲就能在這裡快速開啟。"));
+        const cta = el("a", "me-empty-cta is-music", "♪ 前往 HoloDocchi Music 建立歌單");
+        cta.href = "/m/?tab=playlists";
+        emptyWrap.appendChild(cta);
+        grid.appendChild(emptyWrap);
+        return;
+      }
+
+      const visLabel = (v) => (v === "public" ? "公開" : v === "unlisted" ? "不公開連結" : "私人");
+      for (const pl of playlists) {
+        const card = el("article", "me-pl-card");
+
+        const coverLink = el("a", "me-pl-cover");
+        coverLink.href = Number(pl.item_count || 0) > 0
+          ? `/m/playlist/${encodeURIComponent(pl.id)}`
+          : "/m/?tab=playlists";
+        if (pl.cover_video_id) {
+          const img = el("img", "me-pl-cover-img");
+          const vidEnc = encodeURIComponent(pl.cover_video_id);
+          img.src = `https://i.ytimg.com/vi/${vidEnc}/hq720.jpg`;
+          img.alt = pl.title || "";
+          img.loading = "lazy";
+          img.decoding = "async";
+          const fb = () => {
+            if (img.dataset.thumbFallback === "1") return;
+            img.dataset.thumbFallback = "1";
+            img.src = `https://i.ytimg.com/vi/${vidEnc}/mqdefault.jpg`;
+          };
+          img.addEventListener("error", fb);
+          img.addEventListener("load", () => {
+            if (img.naturalWidth > 0 && img.naturalWidth <= 120) fb();
+          });
+          coverLink.appendChild(img);
+        } else {
+          coverLink.appendChild(el("div", "me-pl-cover-empty", "♪"));
+        }
+        coverLink.appendChild(el("span", "me-pl-vis-badge", visLabel(pl.visibility)));
+        const countText = `${Number(pl.item_count || 0)} 首` + (pl.total_duration_seconds ? ` · ${formatDuration(pl.total_duration_seconds)}` : "");
+        coverLink.appendChild(el("span", "me-pl-count-badge", countText));
+        card.appendChild(coverLink);
+
+        const body = el("div", "me-pl-body");
+        const titleLink = el("a", "me-pl-title", pl.title || "未命名歌單");
+        titleLink.href = coverLink.href;
+        body.appendChild(titleLink);
+        if (pl.description) {
+          body.appendChild(el("div", "me-pl-desc", pl.description));
+        }
+
+        const actions = el("div", "me-pl-actions");
+        if (Number(pl.item_count || 0) > 0) {
+          const playLink = el("a", "me-primary-btn me-pl-btn", "▶ 純聽歌開播");
+          playLink.href = `/m/playlist/${encodeURIComponent(pl.id)}`;
+          actions.appendChild(playLink);
+        }
+        const manageLink = el("a", "me-secondary-btn me-pl-btn", "編輯歌單");
+        manageLink.href = "/m/?tab=playlists";
+        actions.appendChild(manageLink);
+        body.appendChild(actions);
+
+        card.appendChild(body);
+        grid.appendChild(card);
+      }
+    };
+
+    if (Array.isArray(window.__meMusicPlaylistsCache)) {
+      renderList(window.__meMusicPlaylistsCache);
+      return;
+    }
+
+    if (window.__meMusicPlaylistsLoading) return;
+    window.__meMusicPlaylistsLoading = true;
+    grid.replaceChildren(el("div", "me-empty", "載入歌回歌單中…"));
+    fetch("/api/user/playlists", { credentials: "same-origin" })
+      .then((r) => (r.ok ? r.json() : null))
+      .then((data) => {
+        const list = data && Array.isArray(data.playlists) ? data.playlists : [];
+        window.__meMusicPlaylistsCache = list;
+        renderList(list);
+      })
+      .catch(() => {
+        grid.replaceChildren(el("div", "me-empty", "暫時無法載入歌回歌單。"));
+      })
+      .finally(() => {
+        window.__meMusicPlaylistsLoading = false;
+      });
+  }
+
   function renderSavedVideosTab(favVideos, recent, state) {
     const badge = $("meSavedTabCount");
     const workspace = $("meSavedWorkspace");
     const savedGate = $("meSavedLoginGate");
     const grid = $("meSavedGrid");
     if (!workspace || !grid) return;
+
+    renderSavedMusicPlaylistsSection(state);
 
     if (!state.authenticated) {
       if (badge) badge.hidden = true;

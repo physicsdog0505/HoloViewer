@@ -437,9 +437,20 @@
       const cover = el("div", "mz-pl-cover-wrap");
       if (pl.cover_video_id) {
         const img = el("img", "mz-pl-cover-img");
-        img.src = `https://i.ytimg.com/vi/${encodeURIComponent(pl.cover_video_id)}/mqdefault.jpg`;
+        const vidEnc = encodeURIComponent(pl.cover_video_id);
+        img.src = `https://i.ytimg.com/vi/${vidEnc}/hq720.jpg`;
         img.alt = pl.title;
         img.loading = "lazy";
+        img.decoding = "async";
+        const fb = () => {
+          if (img.dataset.thumbFallback === "1") return;
+          img.dataset.thumbFallback = "1";
+          img.src = `https://i.ytimg.com/vi/${vidEnc}/mqdefault.jpg`;
+        };
+        img.addEventListener("error", fb);
+        img.addEventListener("load", () => {
+          if (img.naturalWidth > 0 && img.naturalWidth <= 120) fb();
+        });
         cover.appendChild(img);
       } else {
         cover.appendChild(el("div", "mz-pl-cover-empty", "♪"));
@@ -1140,9 +1151,20 @@
       const cover = el("div", "mz-pl-cover-wrap");
       if (pl.cover_video_id) {
         const img = el("img", "mz-pl-cover-img");
-        img.src = `https://i.ytimg.com/vi/${encodeURIComponent(pl.cover_video_id)}/mqdefault.jpg`;
+        const vidEnc = encodeURIComponent(pl.cover_video_id);
+        img.src = `https://i.ytimg.com/vi/${vidEnc}/hq720.jpg`;
         img.alt = pl.title;
         img.loading = "lazy";
+        img.decoding = "async";
+        const fb = () => {
+          if (img.dataset.thumbFallback === "1") return;
+          img.dataset.thumbFallback = "1";
+          img.src = `https://i.ytimg.com/vi/${vidEnc}/mqdefault.jpg`;
+        };
+        img.addEventListener("error", fb);
+        img.addEventListener("load", () => {
+          if (img.naturalWidth > 0 && img.naturalWidth <= 120) fb();
+        });
         cover.appendChild(img);
       } else {
         cover.appendChild(el("div", "mz-pl-cover-empty", "♪"));
