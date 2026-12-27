@@ -5100,10 +5100,28 @@ if(mixerController && window.createHoloViewerControls && window.crypto?.randomUU
    return Array.from(tokens);
   }
 
+  const VIEWER_AVAILABLE_LAYOUTS=[
+   {id:'primary',label:'主視角輪播',mode:'standard'},
+   {id:'equal',label:'平均排列',mode:'standard'},
+   {id:'focus',label:'鎖定主視角',mode:'standard'},
+   {id:'auto',label:'自動滿版＋右側聊天室',mode:'grid24'},
+   {id:'focus-2',label:'1 大＋2 小＋聊天室',mode:'grid24'},
+   {id:'focus-4',label:'1 大＋4 小＋聊天室',mode:'grid24'},
+   {id:'stage-strip',label:'1 大＋底排小窗＋右側聊天室',mode:'grid24'},
+   {id:'dual-chat',label:'雙主畫面＋右側聊天室',mode:'grid24'},
+   {id:'twin-4',label:'2 大＋4 小＋右側聊天室',mode:'grid24'},
+   {id:'grid-5-center',label:'5 窗＋中下聊天室',mode:'grid24'},
+   {id:'equal-full',label:'全畫面等分（無聊天室）',mode:'grid24'},
+  ];
+  const GRID24_PRESET_ID_SET=new Set(['auto','focus-2','focus-4','stage-strip','dual-chat','twin-4','grid-5-center','equal-full']);
+
   function buildViewerSnapshot(){
    const raw=controls.read();
+   const g24Preset=layout==='grid24'?(grid24Controller?.getActivePreset?.()||'auto'):null;
    return {
     layout:raw.layout,
+    grid24_preset:g24Preset,
+    available_layouts:VIEWER_AVAILABLE_LAYOUTS,
     master_volume:raw.master,
     mix_all:Boolean(raw.mixAll),
     primary_video_id:raw.primary||null,
@@ -5290,8 +5308,16 @@ if(mixerController && window.createHoloViewerControls && window.crypto?.randomUU
     }
     startCarousel();
    }else if(action==='set_layout'){
-    const lay=String(cmd.layout||'').toLowerCase();
-    if(['primary','equal','focus'].includes(lay))setLayoutPreset(lay);
+    const rawLay=String(cmd.layout||'').trim().toLowerCase();
+    const lay=rawLay.startsWith('grid24:')?rawLay.slice(7):rawLay;
+    if(['primary','equal','focus','grid24'].includes(lay)){
+     setLayoutPreset(lay);
+    }else if(GRID24_PRESET_ID_SET.has(lay)){
+     if(layout!=='grid24')setLayoutPreset('grid24');
+     if(grid24Controller?.applyPreset)grid24Controller.applyPreset(lay);
+    }else{
+     throw new Error(`invalid_layout:${lay}`);
+    }
    }else if(action==='set_immersive'){
     const on=Boolean(cmd.enabled);
     document.body.classList.toggle('immersive',on);
@@ -5361,6 +5387,7 @@ if(mixerController && window.createHoloViewerControls && window.crypto?.randomUU
    ),
    playAll:()=>executeViewerCommand({action:'play_all'}),
    pauseAll:()=>executeViewerCommand({action:'pause_all'}),
+   setLayout:(layout)=>executeViewerCommand({action:'set_layout',layout}),
   };
 
   // Lightweight authenticated WebSocket bridge for HTTP /ai/v1/viewer/command

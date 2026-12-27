@@ -185,7 +185,17 @@ const ALLOWED_VIEWER_ACTIONS = new Set([
   "set_sidebar",
 ]);
 
-const ALLOWED_VIEWER_LAYOUTS = new Set(["primary", "equal", "focus"]);
+const GRID24_PRESET_IDS = new Set([
+  "auto",
+  "focus-2",
+  "focus-4",
+  "stage-strip",
+  "dual-chat",
+  "twin-4",
+  "grid-5-center",
+  "equal-full",
+]);
+const ALLOWED_VIEWER_LAYOUTS = new Set(["primary", "equal", "focus", "grid24", ...GRID24_PRESET_IDS]);
 const ALLOWED_SIDEBAR_PANELS = new Set(["hidden", "ptt", "youtube", "music", "transcript"]);
 
 function normalizeViewerTarget(obj) {
@@ -311,7 +321,8 @@ function validateAndNormalizeViewerCommand(body, requestOrigin) {
       return { error: "missing_carousel_params", hint: "請提供 enabled (true/false) 或 interval_seconds (10–60)。" };
     }
   } else if (action === "set_layout") {
-    const lay = String(body.layout || "").trim().toLowerCase();
+    const rawLay = String(body.layout || "").trim().toLowerCase();
+    const lay = rawLay.startsWith("grid24:") ? rawLay.slice(7) : rawLay;
     if (!ALLOWED_VIEWER_LAYOUTS.has(lay)) {
       return { error: "invalid_layout", allowed_layouts: Array.from(ALLOWED_VIEWER_LAYOUTS) };
     }

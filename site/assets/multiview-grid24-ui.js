@@ -825,6 +825,7 @@
    setCells,
    handleSidebarToggle,
    getCells:()=>cells.map(c=>({...c})),
+   getActivePreset:()=>activeFamily,
    getEncodedParam,
    isActive:()=>active
   });

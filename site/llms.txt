@@ -60,7 +60,10 @@
     - `set_main`：切主畫面（可選 `follow_audio: true/false` 預設 `true`、`pin: true/false` 預設 `true`）。例：`{ "action": "set_main", "member": "蘿蔔子", "follow_audio": true }`
     - `set_volume` / `adjust_volume`：設單台絕對音量（`volume`: 0–100）或相對增減（`delta`: 如 `-30`、`+20`）。例：`{ "action": "adjust_volume", "member": "486", "delta": -30 }`
     - `mix_audio`：**全開聲音並自訂各台大小聲混音**（`default_volume`: 其餘各台音量、`overrides`: 指定成員音量清單、`master_volume`: 選填總音量）。例：`{ "action": "mix_audio", "default_volume": 25, "overrides": [{ "member": "486", "volume": 100 }, { "member": "蘿蔔子", "volume": 80 }] }`
-    - `listen_only`（只聽該台）、`set_muted`（`muted`: true/false）、`set_master_volume`（`volume`: 0–100）、`play_all`、`pause_all`、`resume_carousel`、`set_carousel`（`enabled`: true/false, `interval_seconds`: 10–60）、`set_layout`（`layout`: `primary`/`equal`/`focus`）、`set_immersive`（`enabled`: true/false）、`set_ptt_font_size`（`size`: 12–26 px）、`set_subtitle`（`enabled`: true/false）、`seek`（`seconds`）、`set_sidebar`（`hidden`/`ptt`/`youtube`/`music`/`transcript`）。
+    - `listen_only`（只聽該台）、`set_muted`（`muted`: true/false）、`set_master_volume`（`volume`: 0–100）、`play_all`、`pause_all`、`resume_carousel`、`set_carousel`（`enabled`: true/false, `interval_seconds`: 10–60）、`set_immersive`（`enabled`: true/false）、`set_ptt_font_size`（`size`: 12–26 px）、`set_subtitle`（`enabled`: true/false）、`seek`（`seconds`）、`set_sidebar`（`hidden`/`ptt`/`youtube`/`music`/`transcript`）。
+    - `set_layout`（切換多視角版型，清單亦會回傳於 `GET /ai/v1/viewer/state` 的 `available_layouts`）：
+      - 基礎版型：`primary`（主視角輪播）、`equal`（平均排列）、`focus`（鎖定主視角）、`grid24`（24 格自由排版）
+      - Grid24 8 種預設版型：`auto`（自動滿版＋右側聊天室）、`focus-2`（1 大＋2 小＋聊天室）、`focus-4`（1 大＋4 小＋聊天室）、`stage-strip`（1 大＋底排小窗＋右側聊天室）、`dual-chat`（雙主畫面＋右側聊天室）、`twin-4`（2 大＋4 小＋右側聊天室）、`grid-5-center`（5 窗＋中下聊天室）、`equal-full`（全畫面等分／無聊天室）。例：`{ "action": "set_layout", "layout": "focus-4" }`
   - 同分頁瀏覽器代理亦可直接呼叫 `window.HoloViewerControl.setMain('蘿蔔子')`、`window.HoloViewerControl.adjustVolume('486', -30)`、`window.HoloViewerControl.mixAudio(25, [{ member: '486', volume: 100 }])`。
 
 ### 5. 跨頁面分頁導航（只用同一個分頁在 `/m/`、`/viewer/` 與全站間切換）
